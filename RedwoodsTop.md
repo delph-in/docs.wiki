@@ -97,7 +97,7 @@ experimentation.
 See the [LkbInstallation](LkbInstallation) instructions for details, but
 the following should just be sufficient to obtain a full installation of
 the LKB, ERG, \[incr tsdb()\], and Redwoods Fifth Growth data for Linux
-(x86) and Solaris (sparc) environments (the choide of DELPHINHOME, the
+(x86) and Solaris (sparc) environments (the choice of DELPHINHOME, the
 root directory for the DELPH-IN source tree, can be varied, of course;
 the example below assumes a sub-directory \`delphin' in the user home
 directory):
