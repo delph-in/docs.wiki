@@ -88,7 +88,7 @@ CVS repository.
 
 (The final step copies the contents of lexdb.rev into the database table
 **public.revision**. You can view this table using the tool
-[PgAccess](PgAccess).)
+[LexDbPgAccess](LexDbPgAccess).)
 
 ### Convert TDL lexicon file to LexDB dump format
 
