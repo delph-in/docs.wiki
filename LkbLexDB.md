@@ -6,9 +6,9 @@ If running the LKB runtime binary:
 
 -   Download and install ([LkbInstallation](LkbInstallation)) the latest
     LKB, taking care to install/extract the lkb\_data.tgz archive into
-    the lkb installation directory (henceforth lkb).
+    the lkb installation directory (henceforth \[Linux\] \~/lkb).
 
--   Ensure the environment variable PSQL is set: e.g. (Linux) set
+-   Ensure the environment variable PSQL is set: e.g. \[Linux\] set
     export PSQL=t in .bashrc.
 
 If running the LKB from source:
@@ -56,13 +56,14 @@ lexdb.dfn, and lexdb.fld) [BR](/BR)(Note: a TDL dump will be performed
 also unless you set \*lexdb-dump-tdl\* to nil) [BR](/BR)(Note: the
 database dump files are tab-separated with null as \\N)
 
-2\. Run the cvs commit command. Eg.
+2\. Run the cvs commit command. E.g. \[Linux\]
 
 -   cvs commit \~/erg/lexdb.\*
 
 ## HOW TO retrieve LexDB from CVS
 
-1\. Run the cvs update command to retrieve the latest dump file. Eg.
+1\. Run the cvs update command to retrieve the latest dump file. E.g.
+\[Linux\]
 
 -   cvs update \~/erg/lexdb.\*
 
