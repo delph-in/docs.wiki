@@ -55,7 +55,7 @@ Updating is a two step process: Fully Automatic (which will annotate all
 trees that are uniquely determined) and Interactive (which will present
 the annotator with any new decisions that need to be made).
 
-===Fully Automatic Update===
+### Fully Automatic Update
 
 1.  Select the gold standard profile (middle button) \[&lt;font
     color="gold"&gt;something.n&lt;/font&gt;\]
@@ -69,9 +69,9 @@ the annotator with any new decisions that need to be made).
 
 5.  Select Trees:Update
 
-6.  Wait for a tree comparison window to pop up ...
+6.  Wait for a tree annotation window to pop up ...
 
-7.  Watch the pretty colors
+7.  The updates are color coded:
     -   Magenta: A single correct parse was found
     -   Blue: There was only one parse but it was not one that was
         determined by the gold annotations
@@ -91,59 +91,47 @@ annotation window to appear, and begin zooming through your items,
 incorporating all annotations that it can from the original treebank in
 Run 1, and adding those annotations to Run 2.
 
-The updates are color coded: \\begin{description} \\item\[Magenta\] A
-single correct parse was found. \\item\[Blue\] There was only one parse
-but it was not one that was
+This will give all the sentences that satisfy the update-match-p()
+predicate (defined in lkb/src/tsdb/lisp/redwoods.lisp). The default is
+inputs for which the recorded discriminants fully disambiguate, where
+there is more than one reading, or those where there is only one
+reading, and it is the same as before.
 
--   determined by the gold annotations.
-
-\\item\[Black\] There are still remaining ambiguities.
-\\end{description}
-
-This will give all the sentences that satisfy the
-\\lisp{update-match-p()} predicate (defined in
-\\url{lkb/src/tsdb/lisp/redwoods.lisp}). The default is inputs for which
-the recorded discriminants fully disambiguate, where there is more than
-one reading, or those where there is only one reading, and it is the
-same as before.
-
-&lt;pre&gt;
-
--   ;; during updates, a \`save' match is indicated by the following
-    conditions: ;; ;; - the current item has not been tree annotated
-    already; ;; - the number of active trees in the current set equals
-    the number of ;; active trees in the gold set; ;; - either the
-    current item has more than one reading, or that single one ;;
-    reading has the exact same derivation as the preferred tree from the
-    ;; gold set. ;; - also, when in \`exact-match' update mode, be
-    content if there is one ;; unique result. ;;
-
-&lt;/pre&gt;
+      ;; during updates, a `save' match is indicated by the following conditions:
+      ;;
+      ;;   - the current item has not been tree annotated already;
+      ;;   - the number of active trees in the current set equals the number of
+      ;;     active trees in the gold set;
+      ;;   - either the current item has more than one reading, or that single one
+      ;;     reading has the exact same derivation as the preferred tree from the
+      ;;     gold set.
+      ;;   - also, when in `exact-match' update mode, be content if there is one
+      ;;     unique result.
+      ;;
 
 Note, that has not been tree annotated *does not mean the same as
 unannotated*. The former means has not been touched before (e.g. there
 is no entry in the tree file) the latter means that it has been touched
 (e.g. there is an entry in the tree file with the value $-1$).
 
-===Interactive Update===
+### Interactive Update
 
-&lt;ol&gt; &lt;li&gt; Select the gold standard profile (middle button)
-\[&lt;font color="gold"&gt;something.n&lt;/font&gt;\] &lt;li&gt; Select
-the target profile (Left button) \[&lt;font
-color="lightblue"&gt;something/grammar&lt;/font&gt;\] &lt;li&gt; Load
-the same grammar as the target profile \[(rsa "japanese")\] &lt;li&gt;
-&lt;b&gt;Unset&lt;/b&gt; &lt;tt&gt;Trees:Switches:Automatic
-Update&lt;/tt&gt; &lt;li&gt; &lt;b&gt;Set&lt;/b&gt;
-&lt;tt&gt;Options:TSQL Condition:Unannotated&lt;/tt&gt; &lt;li&gt;
-Select &lt;tt&gt;Trees:Update&lt;/tt&gt; &lt;li&gt; Treebank only those
-paces that have changed &lt;/ol&gt;
+Treebank only those paces that have changed
+
+1.  Select the gold standard profile (middle button) something.n
+
+2.  Select the target profile (Left button) something/grammar
+
+3.  Load the same grammar as the target profile (rsa "japanese")
+
+4.  **Unset** Trees:Switches:Automatic Update
+
+5.  **Set** Options:TSQL Condition:Unannotated
+
+6.  Select Trees:Update
 
 In this stage, the annotator can annotate any trees that have changed,
 exploiting any relevant existing decisions.
-
-Unselect \\menuuu{Trees}{Switches}{Automatic Update}, and set
-\\menuuu{Options}{TSQL Condition}{Unannotated}. Then select
-\\menuu{Trees}{Update} again (with a suitable reference selected).
 
 ## Debugging Aids
 
