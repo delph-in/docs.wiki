@@ -111,3 +111,10 @@
 -log=\[+\]file::
 
 -   log server mode activity to file' (+' appends)
+
+## More Detailed Information
+
+### Packing
+
+There are three kinds of packing: retro-active, pro-active and
+equi-active. Turn all three on with -packing=7 (0111).
