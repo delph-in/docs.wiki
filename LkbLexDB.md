@@ -4,9 +4,9 @@ Before you start: suitable for POWER USERS only.
 
 If running the LKB runtime binary:
 
--   Download and install ([LkbInstallation](LkbInstallation)) the LKB,
-    taking care to install/extract the lkb\_data.tgz archive into the
-    lkb installation directory (henceforth lkb).
+-   Download and install ([LkbInstallation](LkbInstallation)) the latest
+    LKB, taking care to install/extract the lkb\_data.tgz archive into
+    the lkb installation directory (henceforth lkb).
 
 -   Ensure the environment variable PSQL is set: e.g. (Linux) set
     export PSQL=t in .bashrc.
@@ -16,10 +16,9 @@ If running the LKB from source:
 -   Download and compile ([LkbCompilation](LkbCompilation)) the LKB,
     ensuring that
 
-    -   your .clinit.cl file contains the following:
-        (pushnew :psql \*features\*)
+    -   your .clinit.cl file contains (pushnew :psql \*features\*)
 
-    -   your .lkbrc file contains the following: (psql-initialize)
+    -   your .lkbrc file contains (psql-initialize)
 
 \["Initialize PostgreSQL Server"\] [BR](/BR) \["Initialize LexDB"\]
 
