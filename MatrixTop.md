@@ -24,6 +24,12 @@ ebender at u dot washington dot edu.
     (which is in early development stages), a suite of tools to assist
     in the documentation of grammars of underdescribed languages.
 
+-   The
+    \[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/GrammarEngineeringFAQ>
+    LKB Grammar Engineering/FAQ\] on the
+    \[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/WebHome>
+    UW Treehouse wiki\] may be useful to those working with the Matrix.
+
 # Current events
 
 -   We are currently working on an initial set of modules to handle
