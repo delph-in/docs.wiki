@@ -61,7 +61,7 @@
 In case of problems, first look at the detailed download instructions.
 Also see [LkbFaq](LkbFaq). If you have [CommonLisp](/CommonLisp) and
 want to try running the LKB source code, please see
-[LkbCompile](/LkbCompile).
+[LkbCompilation](LkbCompilation).
 
 See also:
 
