@@ -43,6 +43,30 @@ the [LkbSppp](LkbSppp) page.
 
 # Feature Structure Unfilling
 
+Unfilling of feature structures is the removal of redundant information
+from feature structures, in order to make them smaller. When only
+redundant information is removed, they contain precisely the same
+information as the original feature structures, but with less room.
+
+One application for unfilling is the display of feature structures, such
+as the ones associated with chart edges. When they are displayed in
+full, they can be huge, but a lot of the information is redundant.
+Unfilled, the feature structure becomes much clearer.
+
+The menus that display feature structures have been extended with menu
+entries to display unfilled feature structures (in the "Parse Tree" and
+"Chart" windows). The best way to get familiar with unfilled feature
+structures is to compare a few with the unfilled variants.
+
+##### Unfilling more technically
+
+Unfilling is in some sense the opposite operation of "Expand type". The
+latter takes a type and recursively adds all constraints that have been
+added to the types. Unfilling takes a feature structure and recursively
+removes all information that "Expand type" would have added. Unfilling
+an expanded type, for instance, returns the original type (note though
+that it is not always that simple).
+
 # Linguistic User Interface (LUI)
 
 The Linguistic User Interface (LUI) is an on-going project to build a
