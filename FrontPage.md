@@ -1,53 +1,46 @@
-# MoinMoin Wiki
+# Overview
 
-A [WikiWikiWeb](WikiWikiWeb) is a collaborative hypertext environment,
-with an emphasis on easy access to and modification of information. This
-wiki can also link to [InterWiki](InterWiki) space.
+These pages (will at some point, we hope) document the *Linguistic
+Knowledge Builder* (LKB) grammar development system. The use of a wiki
+forum is intended to enable LKB developers and users alike to contribute
+to the available on-line documentation. Some of the pages here will be
+writable to a restricted set of users only (initially the LKB
+developers), others are meant for truly collaborative editing. If you
+are new to the wiki paradigm, please familiarize yourself with some of
+the etiquettes and formatting guidelines before you start editing pages,
+create a wiki user name for yourself, and register to the server.
 
-[MoinMoin](MoinMoin) is a Python
-[WikiClone](http://c2.com/cgi/wiki?WikiClone "Wiki"), based on
-[PikiPiki](http://c2.com/cgi/wiki?PikiPiki "Wiki"). The name is a common
-German slang expression explained on the [MoinMoin](MoinMoin) page. If
-you run a Wiki using [MoinMoin](MoinMoin), please add it to the
-[MoinMoinWikis](http://moinmoin.wikiwikiweb.de/MoinMoinWikis "MoinMoin")
-page. Contributed code is on the
-[MacroMarket](http://moinmoin.wikiwikiweb.de/MacroMarket "MoinMoin"),
-[ActionMarket](http://moinmoin.wikiwikiweb.de/ActionMarket "MoinMoin")
-and
-[ParserMarket](http://moinmoin.wikiwikiweb.de/ParserMarket "MoinMoin")
-pages. For more details and further topics, see the [MoinMoin](MoinMoin)
-page.
+# Background
 
-------------------------------------------------------------------------
+The (new) LKB has been in active use since around 2001, and there is a
+set of slightly dated \[<http://www.delph-in.net/lkb/> web pages\]
+(originally created by [AnnCopestake](AnnCopestake) and later very midly
+updated by Stephan Oepen) that provide information on obtaining,
+installing, and using the LKB.
 
-You can edit any page by pressing the link at the bottom of the page.
-Capitalized words joined together form a [WikiName](WikiName), which
-hyperlinks to another page. The highlighted title searches for all pages
-that link to the current page. Pages which do not yet exist are linked
-with a question mark: just follow the link and you can add a definition.
+We are in the process of migrating the available on-line documentation
+into this wiki and expect to correct, update, and extend the available
+information during the migration.
 
-To get an overview over this site and what it contains, see the
-[SiteNavigation](SiteNavigation) page.
+These new pages will (minimally) include documentation on the following
+topics:
 
-To learn more about what a [WikiWikiWeb](WikiWikiWeb) is, read about
-[WhyWikiWorks](http://moinmoin.wikiwikiweb.de/WhyWikiWorks "MoinMoin")
-and the
-[WikiNature](http://moinmoin.wikiwikiweb.de/WikiNature "MoinMoin").
-Also, consult the
-[WikiWikiWebFaq](http://moinmoin.wikiwikiweb.de/WikiWikiWebFaq "MoinMoin").
+-   [LkbCopyright](LkbCopyright)
 
-------------------------------------------------------------------------
+-   [LkbDownload](LkbDownload)
 
-Interesting starting points:
+-   [LkbInstallation](LkbInstallation)
 
--   [RecentChanges](RecentChanges): see where people are currently
-    working
+-   [LkbEmacs](LkbEmacs)
 
--   [HelpForBeginners](/HelpForBeginners): to get you going
+-   [LkbUserGroup](LkbUserGroup)
 
--   [WikiSandBox](WikiSandBox): feel free to change this page and
-    experiment with editing
+-   [LkbCourses](LkbCourses)
 
--   [FindPage](FindPage): search or browse the database in various ways
+-   [LkbFaq](LkbFaq)
 
--   [SyntaxReference](SyntaxReference)
+-   [LkbUpdates](LkbUpdates)
+
+Please check this site regularly over the next couple of weeks to see
+the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
+some volunteer work in creating up-to-date on-line documentation.
