@@ -71,10 +71,10 @@ As of February 2005, there are no binary distributions of PET, and users
 should expect to compile their own executable files from source code
 (with the one exception of the flop binary for the older *main* and *oe*
 branches). Current PET development is always exclusively carried out on
-Linux (x86.32) environments, hence most (reasonably) recent
+Linux (x86.32) environments, hence most (reasonably) recent Linux
 distributions should work well. PET ports for Solaris (sparc, using gcc)
-and Windows (x86.32, using either [CygWin](/CygWin) or Borland C++) used
-to be available, and in principle any platform for which a suitable C++
+and Windows (x86.32, using either CygWin or Borland C++) used to be
+supported, and in principle any platform for which a suitable C++
 compiler is available (and for which external libraries used by PET
 exist) should allow successful compilation. Your mileage may vary.
 
@@ -105,8 +105,9 @@ directories for [PetDependencies](PetDependencies) packages, e.g.
 Once these settings corresponds to the local directory structure, the
 following should re-build the compiled library of MRS (Common-Lisp) code
 from the LKB (within the LKB directory tree, e.g. in
-lkb/lib/linux.x86.32 on Linux x86.32) and generate a link rmrs.h,
-pointing to the auto-generated header file for the library:
+lkb/lib/linux.x86.32 on Linux x86.32) and generate a link rmrs.h (in the
+current directory, i.e. \`cheap/' of the PET tree), pointing to the
+auto-generated header file for the library:
 
       make mrs
 
