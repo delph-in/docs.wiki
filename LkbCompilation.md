@@ -56,12 +56,31 @@ the process from within that directory should suffice) or expand the
 path values in these examples to full directory names relative to your
 system.
 
+-   If your default image does not include CLIM, then you need to load
+    it; either *\[Linux\]*
+
+<!-- -->
+
+       (require :climxm)
+
+-   or *\[M$ Windows\]*:
+
+<!-- -->
+
+       (require :climnt)
+
+If you don't have CLIM at all, you can still compile the LKB, but will
+only be able to use the tty mode.
+
+Now enter:
+
       (load "lkb/src/general/loadup") 
 
 There should be no error messages from this step. Next, request that the
-complete LKB code base be compiled:
+complete LKB code base be compiled within the MRS system:
 
-      (compile-system "lkb" :force t)
+      (pushnew :lkb *features*)
+      (compile-system "mrs" :force t)
 
 This compiles and loads all the LKB files that are appropriate for your
 system. There may be some warning messages from the compiler -- these
@@ -76,7 +95,7 @@ loading the LKB for the first time and every time you obtain updates to
 the LKB source tree. Once all files are compiled on your local system,
 however, it will be faster to just load the LKB code into Lisp, using:
 
-      (load-system "lkb")
+      (load-system "mrs")
 
 # Macintosh Common Lisp (MCL)
 
