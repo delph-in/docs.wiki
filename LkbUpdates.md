@@ -15,9 +15,9 @@ translation).
 # Lexical Database Integration
 
 Versions of the LKB since about 2004 come with an optional interface to
-an external database storing the lexicon. See the
-[LkbLexicalDb](/LkbLexicalDb) page for more information and instructions
-on how to set up the database and maintaining it.
+an external database storing the lexicon. See the [LkbLexDb](/LkbLexDb)
+page for more information and instructions on how to set up the database
+and maintaining it.
 
 # XML-Based Interface to External (Morphological) Preprocessor
 
