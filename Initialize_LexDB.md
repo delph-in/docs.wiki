@@ -12,18 +12,18 @@ database structures must then be initialized. For the purpose of these
 instructions assume the LexDB will be called erg with field definition
 file \~/erg/lexdb.fld (see [FieldMappings](FieldMappings)).
 
--   At shell prompt:
+-   (Linux) At shell prompt:
 
 <!-- -->
 
-     $ cd lkb/lexdb
+     $ cd ~/lkb/lexdb
      $ chmod u+x install-lexdb.sh
      $ ./install-lexdb.sh erg ~/erg/lexdb.fld
 
 (Note: to use a non-default character encoding modify script along the
 following lines: createdb -U lexdb -E EUC\_JP jap)
 
--   Copy field mappings into new LexDB:
+-   (Linux) Copy field mappings into new LexDB:
 
 <!-- -->
 
@@ -133,7 +133,7 @@ Specify the name of the lexical database we will connect to:
 shell login; :port overrides the PGPORT default; :host may specify a
 non-local host)
 
-\* Edit the script file to replace call of form
+-   Edit the script file to replace call of form
 
 {{{ (read-cached-lex-if-available
 
@@ -152,11 +152,13 @@ with the following
         -   (list
             -   (lkb-pathname (parent-directory) "lexicon.tdl") )))}}}
 
-\* Load the grammar using modified script file.
+<!-- -->
+
+-   Load the grammar using modified script file.
 
 ## HOW TO update DB structure
 
-From the lexdb directory, load the updated import files:
+From the lexdb directory, load the updated import files. E.g. (Linux)
 
 -    $ cd lexdb
          $ psql -f su-setup.sql -U postgres erg
