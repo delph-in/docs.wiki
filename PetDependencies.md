@@ -21,13 +21,13 @@ hosts that are to run PET.
 
 To process anything that exceeds 7-bit ASCII (which is no longer
 sufficient, even, for the \[<http://www.delph-in.net/erg/> English
-Resource Grammar\], PET makes use of the
+Resource Grammar\]), PET makes use of the
 \[<http://ibm.com/software/globalization/icu/> International Components
 for [UniCode](/UniCode)\] (ICU) library which is available in
 open-source from IBM. As of February 2005, ICU version 3.2 is known to
 work, but earlier revisions (starting from, say, 2.6 upwards) should
-also be good. The build process for ICU is simple; the following worked
-for me (in its source/ sub-directory):
+also be suitable. The build process for ICU is simple; the following
+worked for me (in its source/ sub-directory):
 
       ./configure --prefix=/lingo/local
       make
@@ -40,8 +40,8 @@ to install it in a location that will be easily accessible to others,
 but where write permission for system directories is not an option, any
 path should be suitable as the value of -prefix in the above example.
 Note that the choice of -prefix during ICU installation needs to be
-reflected as the value of ICUROOT in Makefile settings when building PET
-(at least for the *oe* branch).
+reflected as the value of the ICUROOT variable in Makefile settings when
+building PET (at least for the *oe* branch).
 
 # \[incr tsdb()\] Integration
 
@@ -84,7 +84,7 @@ shell is bash or another Bourne-compatible shell):
       bash install
 
 Assuming a directory choice as above, the value of the LKBROOT variable
-in PET Makefile settings should then be the directory corresponding to
+in PET Makefile settings should then be the path corresponding to
 ${HOME}/delphin/lkb/. For futher information on installing the LKB and
 \[incr tsdb()\], watch the [LkbTop](LkbTop) and [ItsdbTop](ItsdbTop)
 pages, where more detailed instructions should become available over
@@ -124,9 +124,8 @@ RH9):
       make install
 
 See the remarks on installation into system directories above. As with
-the other external libraries, the value of --prefix in the configure
-call must later be used as the ECLROOT variable in PET Makefile
-settings.
+the other external libraries, the value of --prefix when building ECL
+must later be used as the ECLROOT variable in PET Makefile settings.
 
 # Boost C++ Libraries
 
