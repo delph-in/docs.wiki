@@ -251,8 +251,8 @@ proceed to make sure the system is really functional.
 -   In the *LKB Top* window, select *Load \| Complete grammar* and
     select one of the example grammars that come with the installation
     (viz. in the lkb\_data.tgz archive). These grammars are located in
-    the sub-directory lkb/src/data/', relative to DELPHINHOME\`. Within
-    the grammar directory, itfs/ contains the examples from the
+    the sub-directory lkb/src/data/, relative to DELPHINHOME. Within the
+    grammar directory, itfs/ contains the examples from the
     *Implementing Typed Feature Structure Grammars* (Copestake, 2002);
     in the file selection dialogue that should have popped up, select
     the file script from within the directory lkb/src/data/itfs/g7sem/.
