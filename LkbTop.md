@@ -45,9 +45,9 @@ topics:
     Teaching;
 
 -   [LkbFaq](LkbFaq): Frequently Asked Questions Related to Using the
-    LKB;
+    LKB; and
 
--   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB; and
+-   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB.
 
 Please check this site regularly over the next couple of weeks to see
 the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
