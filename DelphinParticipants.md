@@ -53,11 +53,11 @@ Committee.
 -   [DelphinWashington](DelphinWashington): The Tree House (University
     of Washington, US)
 
-Initially, most of the site-specific pages do *not* exist, i.e. wait for
-someone from the site to create the page and supply some content. Note
-that most pages in the DELPH-IN wiki require that users are registered
-with the server and have write access to the pages they want to change
-(or create). The standing committee expects to send out instructions on
-how to augment participant summaries sometime in April (yes, 2005), but
-in case you are impatient to fill in information on your group, please
-contact info *at* delph-in.net.
+Initially, most of the site-specific pages do *not* exist (or are
+empty), i.e. wait for someone from the site to create the page and
+supply some content. Note that most pages in the DELPH-IN wiki require
+that users are registered with the server and have write access to the
+pages they want to change (or create). The standing committee expects to
+send out instructions on how to augment participant summaries sometime
+in April (yes, 2005), but in case you are eager to fill in information
+on your group, please contact info *at* delph-in.net.
