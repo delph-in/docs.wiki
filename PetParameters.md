@@ -1,5 +1,9 @@
 # Overview
 
+The Cheap Parameters are defined in grammar.set, written in pseudo TDL
+syntax. It is normally placed in a directory pet/grammar.set in the same
+directory as the grammar.grm file.
+
 # flop Parameters
 
 # cheap Parameters
@@ -28,7 +32,9 @@ orthographemics-cohesive-chains::
 
 sm::
 
--   Name of the scoring model used to rank the results.
+-   Name of the file containing the scoring model used to rank the
+    results. The file should be put in the same directory as the
+    grammar.grm.
 
 <!-- -->
 
