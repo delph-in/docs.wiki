@@ -5,21 +5,18 @@
     -   \[<http://www.delph-in.net/courses/04/fs/> Formal Syntax and
         Grammar Engineering\] (Stephan Oepen and Lilja Øvrelid)
 
--   \[<http://www.stanford.edu/> Stanford University\] course on
+-   \[<http://www.stanford.edu/> Stanford University\] courses on
 
     -   \[<http://lingo.stanford.edu/courses/05/ge/> Grammar
         Engineering\] (Dan Flickinger and Stephan Oepen)
+        \[<http://lingo.stanford.edu/courses/04/pg/> Parsing and
+        Generation\] (Stephan Oepen and Dan Flickinger)
 
 -   \[<http://www.uni-sb.de/> Saarland University\] course on
 
     -   \[<http://www.coli.uni-sb.de/cl/courses/grammar-engineering-04/>
         Practical Grammar Engineering Using HPSG\] (Frederik Fouvry,
         Petter Haugereid, Valia Kordoni, and Melanie Siegel)
-
--   \[<http://www.stanford.edu/> Stanford University\] course on
-
-    -   \[<http://lingo.stanford.edu/courses/04/pg/> Parsing and
-        Generation\] (Stephan Oepen and Dan Flickinger)
 
 -   \[<http://www.washington.edu/> University of Washington\] course on
 
