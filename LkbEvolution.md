@@ -17,6 +17,32 @@ seems important to maintain a conceptual distinction between the
 plus updates on, say, the [LkbUpdates](LkbUpdates) page) and system
 internals.
 
+## Fri Dec 31 13:28:52 PST 2004
+
+Selective Unpacking::
+
+-   the unpacking code has moved into a new file \`main/unpack.lsp', the
+
+    (unused) *id* argument to unpack-edge!() et al. has been deleted,
+    and a new selective unpacking mode added: selectively-unpack-edges()
+    searches for the *n* best consistent results (as determined by a
+    Redwoods-style ME model) without exploring the complete forest;
+    generate-from-mrs() takes a new *nanalyses* keyword argument to
+    enable selective unpacking.
+
+64-Bit Support::
+
+-   to add support for 64-bit Linux (on AMD64 and EM64T), all binary
+    directories
+
+    formerly called linux have been broken up into linux.x86.32 and
+    linux.x86.64; a small number of code changes was required to add
+    support for the (new) Allegro CL 7.0 and allow the LKB to run in
+    true 64-bit mode; the PVM et al. binaries and .so files bundled with
+    \[incr tsdb()\] have been recompiled against PVM 3.4.5 and are
+    included in the distribution in both a 32-bit and 64-bit version
+    each.
+
 ## Fri Nov 26 15:16:31 GMT 2004
 
 Redwoods-Style MRS Banking::
