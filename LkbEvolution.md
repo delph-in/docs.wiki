@@ -21,8 +21,7 @@ internals.
 
 Selective Unpacking::
 
--   the unpacking code has moved into a new file \`main/unpack.lsp', the
-
+-   the unpacking code has moved into a new file main/unpack.lsp\`', the
     (unused) *id* argument to unpack-edge!() et al. has been deleted,
     and a new selective unpacking mode added: selectively-unpack-edges()
     searches for the *n* best consistent results (as determined by a
