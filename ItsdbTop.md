@@ -1,11 +1,11 @@
-**Itsdb** is a hard to pronounce, powerful tool for profiling and
+[itsdb](/itsdb) is a hard to pronounce, powerful tool for profiling and
 treebanking.
 
 ## Installation
 
 The automated installation procedure explained on the
-[LkbInstallation](LkbInstallation) page includes itsdb. To invoke itsdb
-if you've installed the system this way:
+[LkbInstallation](LkbInstallation) page includes [itsdb](/itsdb). To
+invoke [itsdb](/itsdb) if you've installed the system this way:
 
        M-x lkb RET
        M-x itsdb RET
@@ -22,15 +22,15 @@ than the original one. But this version annotation is not dynamically
 queried when you impose conditions, so to make the version information
 usable you have to periodically "normalize" the database.
 
-You normalize by selecting Trees:Normalize} and give a name for the new
-normalized database (since the old one will not be overwritten). This
-step should not be too time-consuming as long as your databases has
+You normalize by selecting *Trees \| Normalize* and give a name for the
+new normalized database (since the old one will not be overwritten).
+This step should not be too time-consuming as long as your databases has
 fewer than 3000 items in them (recommended). In Hinoki, we find a
 database with 2000 items and a maximum of 5,000 results is quite slow,
 taking several hours (2005-03-25).
 
-**NOTE:** Remember to set the Options:TSQL Condition to no condition,
-otherwise only some trees will be normalized.
+**NOTE:** Remember to set the *Options \| TSQL Condition* to no
+condition, otherwise only some trees will be normalized.
 
 #### Thinning Normalizing
 
@@ -38,16 +38,17 @@ This saves only the results for good trees, making a much smaller
 profile.
 
 It is possible to save MRSs for the treebanked sentences by setting
-(setq tsdb::\*redwoods-semantix-hook\* "mrs::mrs-get-string") .
+(setf tsdb::\*redwoods-semantix-hook\* "mrs::mrs-get-string").
 
 ### Clear Cutting
 
 If you for some reason you wish to delete all the trees (e.g., you made
 a false start with the update process for Run 2) you can (verrrrryyyy
-carefully) discard the new annotations by selecting Trees:Clear Cut. Be
-certain (as in positive) that you are removing these annotations for Run
-2, not the hand-coded real annotations you constructed painstakingly for
-Run 1, as clear cutting fells all the trees.
+carefully) discard the new annotations by selecting *Trees \| Clear
+Cut*. Be certain (as in positive) that you are removing these
+annotations for Run 2, not the hand-coded real annotations you
+constructed painstakingly for Run 1, as clear cutting fells all the
+trees.
 
 ## Updating
 
@@ -74,9 +75,9 @@ the annotator with any new decisions that need to be made).
 
 3.  Load the same grammar as the target profile \[(rsa "japanese")\]
 
-4.  Set Trees:Switches:Automatic Update, and nothing else.
+4.  Set *Trees \| Switches \| Automatic Update*, and nothing else.
 
-5.  Select Trees:Update
+5.  Select *Trees \| Update*
 
 6.  Wait for a tree annotation window to pop up ...
 
@@ -88,9 +89,9 @@ the annotator with any new decisions that need to be made).
 
 You do your annotation on Run 1 of some test suite TS with version A of
 the grammar. Then change the grammar to produce version B. Create a new
-instance of the test suite TS for Run 2, and \\menuu{Process}{All
+instance of the test suite TS for Run 2, and *Process \| All Items*
 
--   Items} using grammar version B. Next, select Run 1 as your gold
+-   using grammar version B. Next, select Run 1 as your gold
 
 standard (middle click), select Run 2 as the current database (left
 click), make sure version B of the grammar is loaded into the \\lkb,
@@ -133,11 +134,11 @@ Treebank only those paces that have changed
 
 3.  Load the same grammar as the target profile (rsa "japanese")
 
-4.  **Unset** Trees:Switches:Automatic Update
+4.  **Unset** *Trees \| Switches \| Automatic Update*
 
-5.  **Set** Options:TSQL Condition:Unannotated
+5.  **Set** *Options \| TSQL Condition \| Unannotated*
 
-6.  Select Trees:Update
+6.  Select *Trees \| Update*
 
 In this stage, the annotator can annotate any trees that have changed,
 exploiting any relevant existing decisions.
@@ -147,8 +148,8 @@ exploiting any relevant existing decisions.
 ### MRS Checking
 
 If your profile has MRSs scored, you can check whether they scope or not
-by setting the switch \[Options::result filter::mrs scoping\] and then
-browsing the results: \[Browse::Results\]. Helpful diagnostic messages
+by setting the switch *Options \| Result Filter \| Mrs Scoping* and then
+browsing the results: *Browse \| Results*. Helpful diagnostic messages
 should be ouptut in the \*common-lisp\* buffer.
 
 Note, if you have too many results stored, then this will be either very
