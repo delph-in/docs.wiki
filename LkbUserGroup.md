@@ -16,8 +16,8 @@ great deal of influence on LKB system design. As part of the EU
 (specifically, he took over development of the lexical database; see the
 [LkbLexDb](/LkbLexDb) page) and has since been an active contributor.
 The current distribution includes code by others, most notably
-[BernardJones](/BernardJones), [BerndKiefer](BerndKiefer), and
-[FrederikFouvry](FrederikFouvry).
+[BernardJones](/BernardJones), [BerndKiefer](BerndKiefer),
+[FrederikFouvry](FrederikFouvry), and [EmilyBender](EmilyBender).
 
 The LKB appears to have a reasonably active user base with an estimated
 several hundred installations world-wide. Part of the LKB source code is
