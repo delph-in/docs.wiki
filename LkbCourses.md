@@ -9,7 +9,8 @@
 
     -   \[<http://lingo.stanford.edu/courses/05/ge/> Grammar
         Engineering\] (Dan Flickinger and Stephan Oepen)
-        \[<http://lingo.stanford.edu/courses/04/pg/> Parsing and
+
+    -   \[<http://lingo.stanford.edu/courses/04/pg/> Parsing and
         Generation\] (Stephan Oepen and Dan Flickinger)
 
 -   \[<http://www.uni-sb.de/> Saarland University\] course on
@@ -21,8 +22,8 @@
 -   \[<http://www.washington.edu/> University of Washington\] course on
 
     -   \[<http://courses.washington.edu/ling471/> Multilingual Grammar
-        Engineering\] taught by
-        \[<http://faculty.washington.edu/ebender> Emily Bender\]
+        Engineering\] (\[<http://faculty.washington.edu/ebender> Emily
+        Bender\])
 
 -   \[<http://www.ug.edu.gh/> University of Ghana, Accra\] course on
 
