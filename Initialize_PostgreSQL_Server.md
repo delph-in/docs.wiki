@@ -13,7 +13,7 @@
 
 ## Create User Accounts
 
--   Open a shell as user postgres:
+-   Open a shell as user postgres. E.g. (Linux)
 
 <!-- -->
 
@@ -37,7 +37,7 @@ Enter password for new user: Enter it again: CREATE USER}}}
 USERNAME Enter password for new user: Enter it again: CREATE USER}}}
 
 -   (Note: setting the password to match the username will save bother
-    later)
+    later.)
 
 ## SET ACCESS PRIVILEGES
 
