@@ -17,10 +17,49 @@ file \~/erg/lexdb.fld (see [FieldMappings](FieldMappings)).
 <!-- -->
 
      $ cd lkb/lexdb
-     $ ./install-lexdb erg ~/erg/lexdb.fld
+     $ chmod u+x install-lexdb.sh
+     $ ./install-lexdb.sh erg ~/erg/lexdb.fld
 
 (Note: to use a non-default character encoding modify script along the
 following lines: createdb -U lexdb -E EUC\_JP jap)
+
+-   Copy field mappings into new LexDB:
+
+<!-- -->
+
+     $ psql -U lexdb nor
+    Welcome to psql 7.4.7, the PostgreSQL interactive terminal.
+
+    Type:  \copyright for distribution terms
+           \h for help with SQL commands
+           \? for help on internal slash commands
+           \g or terminate with semicolon to execute query
+           \q to quit
+
+    nor=> \copy defn from lexdb.dfn
+    \.
+    nor=> 
+
+-   and view the field mappings in the field **defn** just to make sure:
+
+<!-- -->
+
+    nor=> select * from defn;
+     mode | slot  |   field    |               path               |    type
+    ------+-------+------------+----------------------------------+-------------
+     nor  | id    | name       |                                  | symbol
+     nor  | orth  | orth       |                                  | string-list
+     nor  | unifs | cargs      | (synsem local cont rels)         | (dlst carg)
+     nor  | unifs | infl       | (inflection)                     | mixed
+     nor  | unifs | keyrel     | (synsem local cat head keys key) | mixed
+     nor  | unifs | keyrelpred | (synsem lkeys keyrel pred)       | mixed
+     nor  | unifs | nklid      | (nkl-id)                         | mixed
+     nor  | unifs | orth       | (stem)                           | string-fs
+     nor  | unifs | preds      | (synsem local cont rels)         | (dlst pred)
+     nor  | unifs | type       | nil                              | symbol
+    (10 rows)
+
+    nor=>
 
 ## HOW TO populate LexDB
 
@@ -33,13 +72,15 @@ database skeleton. This must be populated. Either:
 
 ### Populate LexDB using existing dump files
 
--   Retrieve the LexDB dump files from your CVS repository.
-    -   Run the LKB.
+Retrieve the LexDB dump files from your CVS repository.
 
-    -   Load the grammar script file as normal.
+-   Run the LKB.
 
-    -   From LexDB menu (*Options-&gt;Expand Menu*), select *Merge new
-        entries* and choose the .rev file to load.
+-   Load the grammar script file, ensuring LKB lexicon is set to LexDB
+    (below).
+
+-   From *LexDB menu* (*Options-&gt;Expand Menu*), select *Merge new
+    entries* and choose the .rev file to load.
 
 ### Convert TDL lexicon file to LexDB dump format
 
@@ -53,8 +94,8 @@ lexicon :
 
 -   Load the grammar with the existing .tdl lexicon in normal manner.
 
--   Set lkb::\*psql-lexicon-parameters\* and connect to the skeletal
-    LexDB: (lkb::initialize-psql-lexicon :dbname "erg")
+-   Connect to the skeletal LexDB:
+    (lkb::initialize-psql-lexicon :dbname "erg")
 
 -   Evaluate (lkb::export-lexicon) to create LexDB dump files. You will
     be asked to provide values for certain meta-level database fields.
