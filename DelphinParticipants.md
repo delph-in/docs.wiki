@@ -53,6 +53,9 @@ Committee.
 -   [DelphinWashington](DelphinWashington): The Tree House (University
     of Washington, US)
 
+-   [DelphinTokyo](DelphinTokyo): Tsujii Laboratory (University of
+    Tokyo, Japan)
+
 Initially, most of the site-specific pages do *not* exist (or are
 empty), i.e. wait for someone from the site to create the page and
 supply some content. Note that most pages in the DELPH-IN wiki require
