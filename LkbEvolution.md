@@ -17,6 +17,21 @@ seems important to maintain a conceptual distinction between the
 plus updates on, say, the [LkbUpdates](LkbUpdates) page) and system
 internals.
 
+## Wed Feb 9 12:35:40 PST 2005
+
+Portability::
+
+-   to allow compilation on SBCL (a variant of CMUCL that apears to be
+    very actively developed currently and is available for many
+    platforms, including
+
+    Linux on PPC and MacOS X) i had to rename the LKB structure type to
+    ltype. this change is trivial in nature but affects a large number
+    of source files; it is possible that i introduced errors as i worked
+    through the renaming. furthermore, i moved to the latest versions of
+    PPCRE (the regular expression library) and the defsystem() facility;
+    i can now compile and run on SBCL on Linux (x86.32).
+
 ## Fri Dec 31 13:28:52 PST 2004
 
 Selective Unpacking::
