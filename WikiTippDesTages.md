@@ -1,0 +1,119 @@
+|                                                                     |
+|---------------------------------------------------------------------|
+| [RandomQuote(WikiTippDesTages)](/RandomQuote%28WikiTippDesTages%29) |
+
+-   Auf [BenutzerEinstellungen](BenutzerEinstellungen) die Sprache auf
+    "Deutsch" stellen, dann sind auch Emails in Deutsch.
+
+-   Rechts oben auf [BenutzerEinstellungen](BenutzerEinstellungen)
+    klicken, um eine Benutzerkennung zu erstellen und weitere Funktionen
+    zu aktivieren.
+
+-   Als Benutzerkennung am besten einen [WikiName](WikiName)n wählen
+    (VornameNachname).
+
+-   In den [BenutzerEinstellungen](BenutzerEinstellungen) kann man sich
+    die Menüleiste individuell einrichten.
+
+-   In den [BenutzerEinstellungen](BenutzerEinstellungen) kann man die
+    Größe des Editorfensters festlegen.
+
+-   Im Browser oder in den
+    [BenutzerEinstellungen](BenutzerEinstellungen) die Sprache auf "de"
+    stellen, dann sind die Wiki-Menüs und Hilfetexte auf Deutsch!
+
+-   In den [BenutzerEinstellungen](BenutzerEinstellungen) kann man auch
+    eigenes CSS definieren (beliebige URL!), wenn einem die Vorgabe
+    nicht gefällt.
+
+-   Durch Setzen des Lesezeichens auf
+    [AktuelleÄnderungen](/Aktuelle%C3%84nderungen) sieht man leicht, was
+    seit dem letzten Besuch geändert wurde.
+
+-   [GesuchteSeiten](GesuchteSeiten) zeigt jeden [WikiName](WikiName),
+    zu dem es noch keine Seite gibt.
+
+-   [VerwaisteSeiten](VerwaisteSeiten) zeigt Seiten, die von nirgendwo
+    per [WikiName](WikiName) referenziert werden.
+
+-   Die Verwendung eines sogenannten [WikiBadge](/WikiBadge) hilft, den
+    Überblick zu bewahren.
+
+-   Mit [KategorieKategorie](KategorieKategorie) bekommt man eine
+    Übersicht über verfügbare Kategorien.
+
+-   Ein [WikiWort](/WikiWort) ist ein einzelnes Teilwort eines
+    [WikiName](WikiName). Ein [WikiName](WikiName) ist ein aus mehreren,
+    jeweils vorne groß geschriebenen Worten zusammengesetztes Wort.
+
+-   Den [WikiName](WikiName) IMMER in der Einzahl verwenden, sonst
+    entstehen mehrere Seiten zu einem Thema!
+
+-   Man darf auf Wikiseiten und auch in den Seitennamen Umlaute
+    verwenden.
+
+-   Mit "@SIG@" unterschreibt man einen Text.
+
+-   Traut Euch, Inhalte hinzuzufügen - man kann nichts kaputt machen,
+    denn die Seiten werden automatisch gesichert!
+
+-   Mit ! kann man verhindern, dass ein nachfolgender
+    [WikiName](WikiName) ungewollt zu einem Link wird.
+
+-   Mit SpellCheck kann man eine Rechtschreibprüfung auslösen. Wichtig:
+    unbekannte Worte nur dann hinzufügen, wenn man sich 100%ig sicher
+    ist, dass sie richtig geschrieben sind.
+
+-   Mit attachment:meinedatei.txt kann man einen Verweis auf einen
+    Dateianhang erzeugen (und den dann auch zum Hochladen der Datei
+    benutzen).
+
+-   Email-Adressen und Spam-Vermeidung:
+    \[\[MailTo(Vorname DOT Nachname AT example DOT net)\]\]
+
+-   Web-Adressen einfach eintippen (<http://wo.auch.immer.de/>), Wiki
+    macht automatisch einen anklickbaren Link daraus.
+
+-   Innerhalb des Wiki keine http-URLs verwenden, sondern
+    [WikiName](WikiName)n.
+
+-   Bilder werden automatisch eingefügt, wenn man eine URL (oder ein
+    attachment) auf ein Bild eingibt.
+
+-   Keine neuen, sehr kleinen Seiten für Unterthemen anlegen, wenn das
+    Thema auch erschöpfend in wenigen Zeilen auf einer schon
+    vorhandenen, passenden Seite behandelt werden kann.
+
+-   Wikis sind toll - vor allem wenn man die Hilfe gelesen hat (siehe
+    [HilfeInhalt](/HilfeInhalt)). :wink:
+
+-   [WikiWiki](/WikiWiki) = hawaiianisch für "schnell".
+
+-   Mit der Lupe ([Icon(find)](/Icon%28find%29) oben rechts) kann man
+    Titel oder Volltext durchsuchen und auch reguläre Ausdrücke
+    verwenden.
+
+-   Mit dem Brief ([Icon(subscribe)](/Icon%28subscribe%29) oben rechts)
+    kann man Seiten abonnieren, so dass man bei Änderungen per Email
+    benachrichtigt wird.
+
+-   Die blaurote Brille ([Icon(diff)](/Icon%28diff%29) oben rechts)
+    zeigt Änderungen hervorgehoben an, so dass man nicht alles
+    durchlesen muss.
+
+-   Mit dem Info-Icon ([Icon(info)](/Icon%28info%29) oben rechts)
+    bekommt man die Lebensgeschichte der aktuellen Seite, also Zugriff
+    auf alte Revisionen.
+
+-   [TitelIndex](TitelIndex) ist ein normaler Index aller Seiten,
+    [WortIndex](WortIndex) führt jedes Teilwort eines Seitennamen auf.
+
+-   Man kann auch andere Seiten als die [StartSeite](StartSeite) als
+    persönliche Einstiegsseite benutzen, z.B.
+    [AktuelleÄnderungen](/Aktuelle%C3%84nderungen) oder die eigene
+    Homepage.
+
+-   Eine Seite kann durch die "View"-Funktion des Wiki
+    ([Icon(view)](/Icon%28view%29) oben rechts) schneller und
+    effizienter neu geladen werden als durch die Reload-Funktion des
+    Browsers.
