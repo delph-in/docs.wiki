@@ -25,21 +25,24 @@ information during the migration.
 These new pages will (minimally) include documentation on the following
 topics:
 
--   [LkbCopyright](LkbCopyright)
+-   [LkbCopyright](LkbCopyright): Copyright and Licensing
 
--   [LkbDownload](LkbDownload)
+-   [LkbDownload](LkbDownload): Obtaining Binary and Source Code
+    Versions
 
--   [LkbInstallation](LkbInstallation)
+-   [LkbInstallation](LkbInstallation): Installing and Running the LKB
 
--   [LkbEmacs](LkbEmacs)
+-   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor
 
--   [LkbUserGroup](LkbUserGroup)
+-   [LkbUserGroup](LkbUserGroup): Communication with LKb Developers and
+    Other Users
 
--   [LkbCourses](LkbCourses)
+-   [LkbCourses](LkbCourses): Information on the Use of the LKb in
+    Teaching
 
--   [LkbFaq](LkbFaq)
+-   [LkbFaq](LkbFaq): Frequently Asked Questions
 
--   [LkbUpdates](LkbUpdates)
+-   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB
 
 Please check this site regularly over the next couple of weeks to see
 the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
