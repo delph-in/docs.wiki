@@ -187,9 +187,59 @@ the LKB source code repository (versioned accoding to build dates); the
 most recent snapshot of these can be retrieved from
 \[<http://lingo.stanford.edu/ftp/latest/>\]. While the LKB team is
 preparing an updated *stable* release, right now, we recommend that all
-new users consider using the *latest* version.
+new users consider using the *latest* version. The automated installer
+by default picks the *latest* snapshot, thus can be run repeatedly to
+obtain updates.
 
 # Manual Installation
+
+For users who cannot use the automated installer for some reason,
+following is a step-by-step account of what needs to be done for a full
+LKB installation.
+
+1.  Check the supported platforms and decide on which version to
+    install;
+
+2.  Check system requirements and third-party software (e.g. OpenMotif
+    on Linux);
+
+3.  Create a top-level directory to hold the DELPH-IN software and
+    resources;
+
+4.  Create a directory for the LKB to create temporary files;
+
+5.  Download the appropriate selection of archive files and unpack each;
+
+6.  Add LKB-specific settings to your shell and *emacs* start-up files.
+
+For the following, we will refer to the top-level directory as
+DELPHINHOME. Good choices for this directory could be c:\\delphin in
+Windows and \~/delphin on Unix systems. Decide on where you want your
+DELPH-IN files and make sure the target directory exists (and is
+writable to you). Also, for successful operation, the LKB will need a
+writable directory to store its temporary files. In Windows, make sure
+that the environment variable TEMP (or TMP) points to a valid and
+writable directory, or create a new directory c:\\tmp. For Unix, make
+sure a directory called \~/tmp exists in your home directory.
+
+Next, download the archive lkb\_data.tgz plus either (i) a binary
+archive for your hardware (e.g. lkb\_windows.tgz or
+lkb\_linux.x86.32.tgz) or (ii) the LKB source code as lkb\_source.tgz.
+Getting all three is fine too, of course. Unpack all archives into the
+DELPHINHOME, e.g. using a tool like \[<http://www.powerarchiver.com>
+[PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
+[WinZip](/WinZip)\] on Windows or the Unix *gzip* and *tar* shell
+commands (which are also included in the free CygWin package for
+Windows), e.g.
+
+      gunzip -c lkb_data.tgz | tar xvf -
+
+If doing a binary install, at this point, you should be able to locate
+the LKB precompiled binary (lkb.exe in Windows and lkb on Unix; also see
+the automated install section above) and just execute it. Confirm that
+the *LKB Top* window pops up and is functional and then proceed to
+adding settings to your .emacs and .bashrc (or .tcshrc) files; see
+above.
 
 # Further Pointers
 
