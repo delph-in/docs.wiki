@@ -32,15 +32,6 @@ topics:
 
 -   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor;
 
--   [LkbLexDb](/LkbLexDb): Setting up and using a lexical database
-    (optional);
-
--   [LkbSemi](/LkbSemi): SEM-I (Semantic Interface) support in the LKB;
-
--   [LkbOwl](/LkbOwl): Interfacing the LKB to an (OWL) ontology;
-
--   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional);
-
 -   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
     Other Users;
 
@@ -51,9 +42,6 @@ topics:
     LKB;
 
 -   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB; and
-
--   [LkbEvolution](LkbEvolution): Detailed Development Log of Code
-    Changes.
 
 Please check this site regularly over the next couple of weeks to see
 the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
