@@ -145,6 +145,5 @@ from Emacs LexDB major mode: *M-vs*
 
 ## Further Topics
 
-\["InternalLexDBStructure"\] [BR](/BR)\["MWEs and Idiomatic
-Expressions"\] [BR](/BR) \[<http://www.cl.cam.ac.uk/~bmw20/DT/Papers/>
-Papers\]
+\["LexDB Internals"\] [BR](/BR)\["MWEs and Idiomatic Expressions"\]
+[BR](/BR) \[<http://www.cl.cam.ac.uk/~bmw20/DT/Papers/> Papers\]
