@@ -9,10 +9,10 @@ because they have code of their own that requires interation with the
 LKB, we recommend you start out with a binary installation. It will be
 easier to set up and run. The complete LKB software is
 \[<http://www.opensource.org/> Open Source\], see the
-[LkbLicense](/LkbLicense) page for details. Users running a precompiled
-binary may choose to install the source code too, of course, for example
-when trying to decide how to customize LKB behavior, or simply as a
-somewhat low-level form of reference documentation.
+[LkbCopyright](LkbCopyright) page for details. Users running a
+precompiled binary may choose to install the source code too, of course,
+for example when trying to decide how to customize LKB behavior, or
+simply as a somewhat low-level form of reference documentation.
 
 # Supported Hard- and Software Platforms
 
@@ -88,7 +88,7 @@ CygWin installer in order to add *wget*), please see the instructions
 for manual installation below.
 
 Assuming you want all DELPH-IN tools and resources in a sub-directory
-\`delphin/' to your own home directory, try the following:
+delphin/ to your own home directory, try the following:
 
       wget http://lingo.stanford.edu/ftp/etc/install
       bash install --home ~/delphin
@@ -140,8 +140,8 @@ that you set up *emacs*, the standard editor, for use with the LKB.
 Integration of the LKB and *emacs* will simplify starting the LKB and
 makes available some improved editing functionality for LKB grammars.
 Following the instructions provided by the installer, use an editor to
-open the file \~/.emacs from your home directory and add past the block
-of lines suggested by the installer into this file, e.g.
+open the file \~/.emacs from your home directory and paste the block of
+lines suggested by the installer into this file, e.g.
 
       (let ((root (or (getenv "DELPHINHOME")
                       "/home/oe/delphin")))
@@ -170,7 +170,7 @@ resides in $DELPHINHOME/lkb/windows) and double-clicking on it.
 
 # Which Version to Use: Stable vs. Latest
 
-The LKB systems evolves constantly. On-going development adds new
+The LKB system evolves constantly. On-going development adds new
 features and makes bug fixes as problems are discovered. Aiming to (i)
 make both the latest functionality and fixes available to all users and
 (ii) guarantee a functional baseline system at all times, the LKB
@@ -213,14 +213,14 @@ LKB installation.
 6.  Add LKB-specific settings to your shell and *emacs* start-up files.
 
 For the following, we will refer to the top-level directory as
-DELPHINHOME. Good choices for this directory could be c:\\delphin in
-Windows and \~/delphin on Unix systems. Decide on where you want your
+DELPHINHOME. Good choices for this directory could be c:\\delphin\\ in
+Windows and \~/delphin/ on Unix systems. Decide on where you want your
 DELPH-IN files and make sure the target directory exists (and is
 writable to you). Also, for successful operation, the LKB will need a
 writable directory to store its temporary files. In Windows, make sure
 that the environment variable TEMP (or TMP) points to a valid and
 writable directory, or create a new directory c:\\tmp. For Unix, make
-sure a directory called \~/tmp exists in your home directory.
+sure a directory called \~/tmp/ exists in your home directory.
 
 Next, download the archive lkb\_data.tgz plus either (i) a binary
 archive for your hardware (e.g. lkb\_windows.zip or
