@@ -1,0 +1,35 @@
+# Overview
+
+The LinGO Grammar Matrix is an open-source starter-kit for rapid
+prototyping of precision broad-coverage grammars compatible with the
+LKB. The Matrix thrives on input from users working on varied languages.
+If you're interested, please contact us --- through the mailing list, or
+by emailing \[<http://faculty.washington.edu/ebender> Emily Bender\] at
+ebender at u dot washington dot edu.
+
+# Details
+
+-   \[<http://www.delph-in.net> Matrix web site\], includes publications
+    and a list of languages
+
+-   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
+    mailing list \]
+
+-   Matrix-based multilingual grammar engineering
+    \[<http://courses.washington.edu/ling471> course\] at the University
+    of Washington.
+
+-   The Matrix is a key component of the
+    \[<http://depts.washington.edu/uwcl/Montage> Montage\] toolkit
+    (which is in early development stages), a suite of tools to assist
+    in the documentation of grammars of underdescribed languages.
+
+# Current events
+
+-   We are currently working on an initial set of modules to handle
+    recurring yet non-universal patterns, including word order systems,
+    different strategies for sentential negation, and different
+    strategies for yes-no questions.
+-   The Grammar Matrix is unfortunatley presently incompatible with the
+    PET system, until PET catches up with Matrix-inspired changes to tdl
+    as interpreted by the LKB (namely :+).
