@@ -27,7 +27,7 @@ for [UniCode](/UniCode)\] (ICU) library which is available in
 open-source from IBM. As of February 2005, ICU version 3.2 is known to
 work, but earlier revisions (starting from, say, 2.6 upwards) should
 also be good. The build process for ICU is simple; the following worked
-for me:
+for me (in its source/ sub-directory):
 
       ./configure --prefix=/lingo/local
       make
@@ -40,8 +40,8 @@ to install it in a location that will be easily accessible to others,
 but where write permission for system directories is not an option, any
 path should be suitable as the value of -prefix in the above example.
 Note that the choice of -prefix during ICU installation needs to be
-reflected as the value of ICUROOT in Makefiles when building PET (at
-least for the *oe* branch).
+reflected as the value of ICUROOT in Makefile settings when building PET
+(at least for the *oe* branch).
 
 # \[incr tsdb()\] Integration
 
@@ -83,12 +83,51 @@ shell is bash or another Bourne-compatible shell):
       wget http://lingo.stanford.edu/ftp/etc/install
       bash install
 
-For futher information on installing the LKB and \[incr tsdb()\], watch
-[LkbTop](LkbTop) and [ItsdbTop](ItsdbTop), where more detailed
-instructions should become available over time.
+Assuming a directory choice as above, the value of the LKBROOT variable
+in PET Makefile settings should then be the directory corresponding to
+${HOME}/delphin/lkb/. For futher information on installing the LKB and
+\[incr tsdb()\], watch the [LkbTop](LkbTop) and [ItsdbTop](ItsdbTop)
+pages, where more detailed instructions should become available over
+time.
 
 # Embedded Common-Lisp and MRS Output
+
+For PET to output MRSs in various formats, the current solution is to
+compile in the MRS code used in the \[<http://www.delph-in.net/lkb/>
+LKB\] too. The MRS Common-Lisp code is first compiled into a function
+library (libmrs.a, see instructions on the [PetTop](PetTop) page) which
+is subsequently linked into the main PET parser executable cheap. To
+allow cheap to invoke Lisp code at run-time, the
+\[<http://ecls.sourceforge.net> Embedded Common Lisp\] (ECL) package
+serves to first compile the MRS sources into standard C code, then use
+gcc to translate it into architecture-specific binary code, and finally
+combine the set of resulting object files into a standard C-callable
+library (using the Unix ar utility). These steps are performed off-line
+and require a working ecl binary. At run-time, cheap will use code from
+the ECL library (typically libecl.so) to invoke the compiled MRS code;
+thus, in the default dynamic compilation regime, the ECL run-time
+library will need to be accesible to cheap.
+
+To install ECL, download a recent version from the project
+\[<http://sourceforge.net/projects/ecls/> download page\]; as of
+February 2005, the latest available version is 0.9e which appears to
+work well. Earlier versions (starting from 0.9b) seemed to sufficient
+too, although there still is non-trivial variation in how the library is
+built and what needs to be done to sucessfully link it into cheap. Thus,
+we strongly recommend the use of ECL 0.9e. With the one exception of the
+(apparently) mandatory --with-cmuformat option, ECL configures and
+builds straightforwardly. The following worked for me (on stock FC1 and
+RH9):
 
       ./configure --prefix=/usr/local --with-cmuformat
       make
       make install
+
+See the remarks on installation into system directories above. As with
+the other external libraries, the value of --prefix in the configure
+call must later be used as the ECLROOT variable in PET Makefile
+settings.
+
+# Boost C++ Libraries
+
+# Apache Xerces XML Parser
