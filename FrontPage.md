@@ -24,6 +24,9 @@ active DELPH-IN users will contribute to these pages over time.
 -   [MatrixTop](MatrixTop): Starter-Kit for rapid prototyping of
     LKB-compatible precision grammars
 
+-   [RmrsTop](RmrsTop): (Robust) Minimal Recursion Semantics --- Theory
+    and Implementation
+
 -   [RedwoodsTop](RedwoodsTop): HPSG Treebank Comprised of Analyses from
     the ERG
 
