@@ -16,6 +16,8 @@ sub-process to *emacs* (so as to compile the LKB source code).
 
 # Working with other scripts in Emacs
 
+### Working with Greek (UTF-8)
+
 This is the documentation of how to use LKB and Emacs with Greek
 (grammar files in UTF-8). You need an Emacs upwards of 21.3 (I do not
 know about the requirements for XEmacs).
@@ -69,3 +71,68 @@ Common Lisp 6.2. A recent change in Emacs seems to be causing some
 problems (for Greek keyboard input, input-method 'greek-jis seems to be
 working, but 'greek is not (anymore); the final sigma in the generation
 of the temporary lexicon files is problematic). We are investigating.
+
+### Working with Japanese (EUC)
+
+The setting are similar for Japanese, although we typically do them
+slightly differently.
+
+#### Settings for Emacs
+
+Define a function to set a buffer's encoding japanify.
+
+    ;;; this sets up an encoding
+    (defun japanify (buffer encoding)
+      (save-excursion
+        (switch-to-buffer buffer)
+        (set-language-environment 'japanese)
+        (set-buffer-file-coding-system encoding)
+        (set-buffer-process-coding-system encoding encoding))
+      (setq default-buffer-file-coding-system encoding))
+
+Use this when calling lisp (for Japanese):
+
+    (defun lisp (&optional prefix)
+      (setq lkb-tmp-dir "/tmp")
+      (interactive "P")
+      (load "/usr/local/delphin/acl/eli/fi-site-init")
+      (setq fi:common-lisp-image-name "/usr/local/delphin/acl/alisp")
+      (setq fi:common-lisp-image-file "/usr/local/delphin/acl/bclim.dxl")
+      (setq fi:common-lisp-image-arguments 
+        (list 
+         "-locale" "japan.EUC"
+         "-qq" "-L" "/usr/local/delphin/cl-init.cl"))
+      (fi:common-lisp)
+      (japanify "*common-lisp*" 'euc-jp))
+
+We have found that for the latest eli and emacs 21.4, that it always
+sets the (stream-external-format \*terminal-io\*) to :emacs-mule. We
+prefer it to be EUC-JP, so we evaluate the following in the lisp buffer:
+
+    (setf excl:*default-external-format*
+     (setf (stream-external-format *terminal-io*) :euc))
+
+We also need to change lkb/globals.lsp by adding the following:
+
+    ;; Write CDB temporary files as binary
+    (defparameter cdb::*cdb-ascii-p* nil)
+
+While not strictly necessary, we also make a point of explicitly marking
+the encoding in the grammar and lexicon files. This is because some
+users prefer their defult to be euc-jp, others to be junet and others to
+be utf-8. The grammar, however, must be uniformly euc-jp.
+
+    ;;; -*- Mode: TDL; Coding: euc-jp -*-
+
+##### Other Components
+
+If you are working with [PetTop](PetTop), don't forget to specify the
+encoding in grammar.set as well:
+
+    ;;;; settings for CHEAP                 -*- Mode: TDL; Coding: euc-jp -*-
+    encoding := EUC-JP.
+
+If you use the [LkbLexDb](/LkbLexDb), don't forget to specify the
+encoding when you create the database:
+
+    createdb -E EUC_JP DATABASE
