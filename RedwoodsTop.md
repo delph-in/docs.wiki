@@ -74,8 +74,8 @@ difficult to apply such rules consistently.
     | **Total** |     **572**     | **12.8** | **3697** |    **16782**    | **7.3** | **213** |      **299**       | **9.0** | **138** |
 
 Earlier relevant Redwoods revisions include the
-\[<http://redwoods.stanford.edu/ftp/5th/> Second Growth\] and
-\[<http://redwoods.stanford.edu/ftp/5th/> Third Growth\].
+\[<http://redwoods.stanford.edu/ftp/2nd/> Second Growth\] and
+\[<http://redwoods.stanford.edu/ftp/3rd/> Third Growth\].
 
 # Data Format
 
@@ -95,9 +95,9 @@ the substantial reduction in overall size will actually benefit
 experimentation.
 
 See the [LkbInstallation](LkbInstallation) instructions for details, but
-the following should work to obtain a full installation of the LKB, ERG,
-\[incr tsdb()\], and Redwoods Fifth Growth data for Linux (x86) and
-Solaris (sparc) environments:
+the following should just be sufficient to obtain a full installation of
+the LKB, ERG, \[incr tsdb()\], and Redwoods Fifth Growth data for Linux
+(x86) and Solaris (sparc) environments:
 
       export DELPHINHOME=${HOME}/delphin
       wget http://lingo.stanford.edu/ftp/etc/install
@@ -149,30 +149,31 @@ Following is a selection of publications on the creation and use of the
 Redwoods treebank.
 
 -   Oepen, Stephan, Kristina Toutanova, Stuart Shieber, Christopher
-    Manning,
-    -   Dan Flickinger and Thorsten Brants (2002).
+    Manning, Dan Flickinger, and Thorsten Brants (2002).
+    \[<http://lingo.stanford.edu/pubs/oe/coling2002.ps> The LinGO
+    Redwoods Treebank: Motivation and Preliminary Applications\]. In
+    *Proceedings of the 19th International Conference on Computational
+    Linguistics (COLING 2002)*, Taipei, Taiwan (pages 1253-1257).
 
-        \[<http://lingo.stanford.edu/pubs/oe/coling2002.ps> The LinGO
-        Redwoods Treebank: Motivation and Preliminary Applications\]. In
-        *Proceedings of the 19th International Conference on
-        Computational Linguistics (COLING 2002)*, Taipei, Taiwan (pages
-        1253-1257).
--   Oepen, Stephan, Dan Flickinger, Kristina Toutanova, Christoper D.
-    Manning
-    -   (2002). \[<http://lingo.stanford.edu/pubs/oe/tlt02.pdf> LinGO
-        Redwoods. A Rich and Dynamic Treebank for HPSG\]. In
-        *Proceedings of The First Workshop on Treebanks and Linguistic
-        Theories (TLT 2002)*, Sozopol, Bulgaria.
--   Toutanova, Kristina, Christoper D. Manning, Stephan Oepen (2002).
-    -   \[<http://www.stanford.edu/~krist/papers/Sozopol-Toutanova-2002.pdf>
-        Parse Ranking for a Rich HPSG Grammar\]. In *Proceedings of The
-        First Workshop on Treebanks and Linguistic Theories (TLT 2002)*,
-        Sozopol, Bulgaria.
--   Kristina Toutanova and Christopher D. Manning (2002).
-    -   \[<http://nlp.stanford.edu/~manning/papers/conll02-35.pdf>
-        Feature Selection for a Rich HPSG Grammar Using Decision
-        Trees\]. In *Proceedings of the Sixth Conference on Natural
-        Language Learning (CoNLL 2002)*, Taipei, Taiwan.
+-   Oepen, Stephan, Dan Flickinger, Kristina Toutanova, and
+    Christoper D. Manning (2002).
+    \[<http://lingo.stanford.edu/pubs/oe/tlt02.pdf> LinGO Redwoods. A
+    Rich and Dynamic Treebank for HPSG\]. In *Proceedings of The First
+    Workshop on Treebanks and Linguistic Theories (TLT 2002)*, Sozopol,
+    Bulgaria.
+
+-   Toutanova, Kristina, Christoper D. Manning, and Stephan Oepen
+    (2002).
+    \[<http://www.stanford.edu/~krist/papers/Sozopol-Toutanova-2002.pdf>
+    Parse Ranking for a Rich HPSG Grammar\]. In *Proceedings of The
+    First Workshop on Treebanks and Linguistic Theories (TLT 2002)*,
+    Sozopol, Bulgaria.
+
+-   Toutanova, Kristina and Christopher D. Manning (2002).
+    \[<http://nlp.stanford.edu/~manning/papers/conll02-35.pdf> Feature
+    Selection for a Rich HPSG Grammar Using Decision Trees\]. In
+    *Proceedings of the Sixth Conference on Natural Language Learning
+    (CoNLL 2002)*, Taipei, Taiwan.
 
 # Acknowledgements
 
