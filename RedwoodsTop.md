@@ -204,9 +204,9 @@ technology. Marty Mayberry, Jason Baldridge, Alex Lascarides, and Miles
 Osborne, as active users of the ERG and Redwoods data, have provided
 crucial feedback on the representations and software and positively
 contributed to recent developments. Tim Baldwin, Emily M. Bender,
-Kathryn Campbell-Kibler, Ann Copestake, Rob Malouf, Rebecca Neil, Ivan
-Sag, Erik Velldal, and Tom Wasow have all helped through advice and
-productive critique in various stages of the project.
+Kathryn Campbell-Kibler, Ann Copestake, Andreas Eisele, Rob Malouf,
+Rebecca Neil, Ivan Sag, Erik Velldal, and Tom Wasow have all helped
+through advice and productive critique in various stages of the project.
 
 The development of the Redwoods treebank was financed opportunistically
 from numerous sources, including multiple donations to CSLI from YY
