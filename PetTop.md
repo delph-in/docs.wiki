@@ -120,6 +120,15 @@ compiling cheap itself:
 The latter step should result in a dynamically-linked binary cheap that
 implements the PET run-time parser.
 
+The equivalent configuration for the *main* branch would be to call
+configure as follows:
+
+     ./configure --with-tsdb=/home/oe/src/delphin/lkb --with-eclmrs=/usr/local --with-icu=/usr/local
+
+Configure should tell you whether all the necessary libraries can be
+found, and then you can compile cheap itself with make. There is no need
+for a seperate make mrs.
+
 # Running PET
 
 The PET software has been used in a range of projects (and one
