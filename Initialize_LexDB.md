@@ -37,30 +37,32 @@ following lines: createdb -U lexdb -E EUC\_JP jap)
            \g or terminate with semicolon to execute query
            \q to quit
 
-    nor=> \copy defn from lexdb.dfn
+    erg=> \copy defn from lexdb.dfn
     \.
-    nor=> 
+    erg=> 
 
 -   and view the field mappings in the field **defn** just to make sure:
 
 <!-- -->
 
-    nor=> select * from defn;
+    erg=> select * from defn;
      mode | slot  |   field    |               path               |    type
     ------+-------+------------+----------------------------------+-------------
-     nor  | id    | name       |                                  | symbol
-     nor  | orth  | orth       |                                  | string-list
-     nor  | unifs | cargs      | (synsem local cont rels)         | (dlst carg)
-     nor  | unifs | infl       | (inflection)                     | mixed
-     nor  | unifs | keyrel     | (synsem local cat head keys key) | mixed
-     nor  | unifs | keyrelpred | (synsem lkeys keyrel pred)       | mixed
-     nor  | unifs | nklid      | (nkl-id)                         | mixed
-     nor  | unifs | orth       | (stem)                           | string-fs
-     nor  | unifs | preds      | (synsem local cont rels)         | (dlst pred)
-     nor  | unifs | type       | nil                              | symbol
+     erg  | id    | name          |                                  | symbol
+     erg  | orth  | orthography   |                                  | string-list
+     erg  | unifs | alt2key       | (synsem lkeys alt2keyrel pred)   | mixed
+     erg  | unifs | altkey        | (synsem lkeys altkeyrel pred)    | mixed
+     erg  | unifs | altkeytag     | (synsem lkeys altkeyrel carg)    | string
+     erg  | unifs | compkey       | (synsem lkeys --compkey)         | symbol
+     erg  | unifs | keyrel        | (synsem lkeys keyrel pred)       | mixed
+     erg  | unifs | keytag        | (synsem lkeys keyrel carg)       | string
+     erg  | unifs | ocompkey      | (synsem lkeys --ocompkey)        | symbol
+     erg  | unifs | orthography   | (stem)                           | string-fs
+     erg  | unifs | pronunciation | (synsem phon onset)              | symbol
+     erg  | unifs | type          | nil                              | symbol
     (10 rows)
 
-    nor=>
+    erg=>
 
 ## HOW TO populate LexDB
 
