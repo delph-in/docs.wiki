@@ -13,7 +13,7 @@ create a wiki user name for yourself, and register to the server.
 # Background
 
 The (new) LKB has been in active use since around 2001, and there is a
-set of slightly dated \[<http://www.delph-in.net/lkb/> web pages\]
+set of slightly dated \[<http://lingo.stanford.edu/lkb/> web pages\]
 (originally created by [AnnCopestake](AnnCopestake) and later very midly
 updated by [StephanOepen](StephanOepen)) that provide information on
 obtaining, installing, and using the LKB.
@@ -25,36 +25,35 @@ information during the migration.
 These new pages will (minimally) include documentation on the following
 topics:
 
--   [LkbCopyright](LkbCopyright): Copyright and Licensing
+-   [LkbCopyright](LkbCopyright): Copyright and Licensing;
 
--   [LkbDownload](LkbDownload): Obtaining Binary and Source Code
-    Versions
+-   [LkbInstallation](LkbInstallation): Obtaining, Installing and
+    Running the LKB;
 
--   [LkbInstallation](LkbInstallation): Installing and Running the LKB
-
--   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor
+-   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor;
 
 -   [LkbLexDb](/LkbLexDb): Setting up and using a lexical database
-    (optional)
+    (optional);
 
--   [LkbSemi](/LkbSemi): SEM-I (Semantic Interface) support in the LKB
+-   [LkbSemi](/LkbSemi): SEM-I (Semantic Interface) support in the LKB;
 
--   [LkbOwl](/LkbOwl): Interfacing the LKB to an (OWL) ontology
+-   [LkbOwl](/LkbOwl): Interfacing the LKB to an (OWL) ontology;
 
--   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional)
+-   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional);
 
 -   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
-    Other Users
+    Other Users;
 
 -   [LkbCourses](LkbCourses): Information on the Use of the LKB in
-    Teaching
+    Teaching;
 
--   [LkbFaq](LkbFaq): Frequently Asked Questions
+-   [LkbFaq](LkbFaq): Frequently Asked Questions Related to Using the
+    LKB;
 
--   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB
+-   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB; and
 
 -   [LkbEvolution](LkbEvolution): Detailed Development Log of Code
-    Changes
+    Changes.
 
 Please check this site regularly over the next couple of weeks to see
 the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
