@@ -4,58 +4,110 @@
 
 # cheap Command-Line Options
 
--   -nsolutions\[=n\] find best n only, 1 if n is not given
+-nsolutions\[=n\]::
 
--   -verbose\[=n\] set verbosity level to n
+-   find best n only, 1 if n is not given
 
--   -limit=n maximum number of passive edges
+-verbose\[=n\]::
 
--   -memlimit=n maximum amount of fs memory (in MB)
+-   set verbosity level to n
 
--   -no-shrink-mem don't shrink process size after huge items
+-limit=n::
 
--   -no-filter disable rule filter
+-   maximum number of passive edges
 
--   -qc-unif=n use only top n quickcheck paths (unification)
+-memlimit=n::
 
--   -qc-subs=n use only top n quickcheck paths (subsumption)
+-   maximum amount of fs memory (in MB)
 
--   -compute-qc\[=file\] compute quickcheck paths (output to file,
-    default /tmp/qc.tdl)
+-no-shrink-mem::
 
--   -mrs\[=mode\] compute MRS semantics (in specified mode)
+-   don't shrink process size after huge items
 
--   -key=n select key mode (0=key-driven, 1=l-r, 2=r-l, 3=head-driven)
+-packing\[=n\]::
 
--   -no-hyper disable hyper-active parsing
+-   set packing to n (bit coded; default: 7)
 
--   -tsdb\[=n\] enable \[incr tsdb()\] slave mode (protocol version = n)
+-qc-unif=n::
 
--   -no-derivation disable output of derivations
+-   use only top n quickcheck paths (unification)
 
--   -rulestats enable tsdb output of rule statistics
+-qc-subs=n::
 
--   -no-chart-man disable chart manipulation
+-   use only top n quickcheck paths (subsumption)
 
--   -default-les enable use of default lexical entries
+-yy::
 
--   -lattice word lattice parsing
+-   YY input mode (highly experimental)
 
--   -server\[=n\] go into server mode, bind to port \`n' (default: 4711)
+-default-les::
 
--   -yy YY input mode (highly experimental)
+-   enable use of default lexical entries
 
--   -failure-print print failure paths
+-mrs\[=mode\]::
 
--   -interactive-online-morph morphology only
+-   compute MRS semantics (in specified mode)
 
--   -no-online-morph disable online morphology
+-no-filter::
 
--   -no-fullform-morph disable full form morphology
+-   disable rule filter
 
--   -packing\[=n\] set packing to n (bit coded; default: 7)
+-no-chart-man::
 
--   -log=\[+\]file log server mode activity to file' (+' appends)
+-   disable chart manipulation
 
--   -comment-passthrough\[=1\] allow input comments (-1 to suppress
-    output)
+-no-online-morph::
+
+-   disable online morphology
+
+-no-fullform-morph::
+
+-   disable full form morphology
+
+-no-hyper::
+
+-   disable hyper-active parsing
+
+-tsdb\[=n\]::
+
+-   enable \[incr tsdb()\] slave mode (protocol version = n)
+
+-no-derivation::
+
+-   disable output of derivations
+
+-rulestats::
+
+-   enable tsdb output of rule statistics
+
+-key=n::
+
+-   select key mode (0=key-driven, 1=l-r, 2=r-l, 3=head-driven)
+
+-comment-passthrough\[=1\]::
+
+-   allow input comments (-1 to suppress output)
+
+-server\[=n\]::
+
+-   go into server mode, bind to port \`n' (default: 4711)
+
+-lattice::
+
+-   word lattice parsing
+
+-interactive-online-morph::
+
+-   morphology only
+
+-compute-qc\[=file\]::
+
+-   compute quickcheck paths (output to file, default /tmp/qc.tdl)
+
+-failure-print::
+
+-   print failure paths
+
+-log=\[+\]file::
+
+-   log server mode activity to file' (+' appends)
