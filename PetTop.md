@@ -2,12 +2,12 @@
 
 The PET system for efficient processing of unification based grammars is
 an industrial strength implementation of the typed feature structure
-formalism used in DELPH-IN grammars. PET reads the exact same source
-files (modulo some configuration options) as the
-\[<http://www.delph-in.net/lkb/> LKB\] grammar development environment
-and produces identical results. In a nutshell, PET can be viewed as a
-high-efficiency batch processing and application delivery engine, while
-the LKB mainly targets interactive grammar development.
+formalism used in \[<http://www.delph-in.net> DELPH-IN\] grammars. PET
+reads the exact same source files (modulo some configuration options) as
+the \[<http://www.delph-in.net/lkb/> LKB\] grammar development
+environment and produces identical results. In a nutshell, PET can be
+viewed as a high-efficiency batch processing and application delivery
+engine, while the LKB mainly targets interactive grammar development.
 
 PET was originally developed by [UlrichCallmeier](/UlrichCallmeier) at
 DFKI GmbH and Saarland University, and some of its design is documented
@@ -17,25 +17,27 @@ auto response product (by YY Technologies, Mountain View, CA), ported to
 Windows NT, generally \`hardened' (eliminating memory leakage,
 increasing robustness to exceptional situations, et al.), and extended
 in functionality and interfaces (including [UniCode](/UniCode) support,
-server and API library mode, lattice input, and initial MRS support);
-most of this work was done by Ulrich with some help from
-[StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer) (of DFKI
-GmbH). As part of the EU-funded \[<http://www.project-deepthought.net/>
-Deep Thought\] project, Ulrich and Stephan later added (a) support for
-subsumption-based ambiguity factoring (giving a significant improvement
-in parsing efficiency for long inputs), (b) facilities to rank alternate
-parses according to a statistical ([MaxEnt](/MaxEnt)) parse selection
-model (which, typically, one would obtain using the Redwoods tools and a
-hand-constructed treebank), and (c) the ability to compile in the
-(Common-Lisp) MRS code base also used in the LKB, thus enableing output
-of MRSs in various standard formats.
+unknown word support, server and API library modes, lattice input, and
+initial MRS support); most of this work was done by Ulrich with some
+help from [StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer)
+(of DFKI GmbH). As part of the EU-funded
+\[<http://www.project-deepthought.net/> Deep Thought\] project, Ulrich
+and Stephan later added support for subsumption-based ambiguity
+factoring (giving a significant improvement in parsing efficiency for
+long inputs), facilities to rank alternate parses according to a
+statistical (Maximum Entropy) parse selection model (which, typically,
+one would obtain using the \[<http://www.delph-in.net/redwoods>
+Redwoods\] tools and a hand-constructed treebank), and the ability to
+compile in the (Common-Lisp) MRS code base also used in the LKB, thus
+enableing output of (R)MRSs in various standard formats.
 
 Towards the end of 2003, Ulrich retired from active PET development, and
 Bernd has since been the main developers (with occassional help from
 others, specifically [FrederikFouvry](FrederikFouvry) of Saarland
-University and Stephan, still). PET has seen a range of substantial
-additions in functionality since, including the ability to add (leaf)
-types at run-time and an XML-based input format that generalizes the
+University and Stephan). PET has seen a range of substantial additions
+in functionality since, including the ability to add (leaf) types at
+run-time, output fragmentary analysis hypotheses in case of parse
+failurs, and an XML-based input format that generalizes the
 lattice-oriented YY input mode.
 
 # Obtaining and Installing
@@ -59,6 +61,8 @@ version of PET already, while the ERG continues to be developed on the
 implement the same formalism, individual grammars may take advantage of
 facilities only available in specific PET revisions. Hence, we suggest
 users to choose appropriately, but encourage all new users to start off
-from the *main* branch.
+from the *main* branch. The descriptions of individual revisions
+provides more detailed information on the [PetEvolution](PetEvolution)
+at the source code level.
 
 # Tips and Tricks
