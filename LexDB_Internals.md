@@ -1,8 +1,8 @@
 # Fields of the LexDB
 
-The main DB table (public.revision) contains an entry for each revision
-of each lexical entry. The fields which make up each revision entry are
-defined when the LexDB is initialized.
+The main DB table **public.revision** contains an entry for each
+revision of each lexical entry. The fields which make up each revision
+entry are defined when the LexDB is initialized.
 
 The following fields (used internally) occur in any LexDB:
 
@@ -45,9 +45,9 @@ Additional fields are defined by the user. Eg.
 A unique entry is specified by *&lt;name,userid,version&gt;* (the
 primary key).
 
-The entries in public.revision are available to all users. In addition,
-for each user the table userid.revision stores entries available only to
-that user (eg. new edits).
+The entries in **public.revision** are available to all users. In
+addition, for each user the table **USERID.revision** stores entries
+available only to that user (eg. new edits).
 
 Before using the LexDB in the context of a parsing or generating
 applicationit is necessary to select the set of revisions constituting
@@ -59,7 +59,7 @@ userid = 'danf'
 would restrict us to using only entries created by the user danf. When
 multiple instances of the same name pass the filter, we take the most
 recent (by modstamp). This filtered view is stored (for efficicent
-lookup) in userid.current\_grammar.
+lookup) in **USERID.current\_grammar**.
 
 -   A number of indexes are required for efficient lookup:
 
