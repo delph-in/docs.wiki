@@ -269,9 +269,9 @@ proceed to make sure the system is really functional.
     the grammar in g7sem/ grammar) by clicking *OK*. A new window should
     pop up showing a parse tree. Click on the tree, selecting *Show
     Enlarged Tree* to get a detailed view of the same tree with
-    clickable nodes. Confirm the functionality of pop-up menues
-    available on individual nodes, for example inspecting the feature
-    structure of the top node.
+    clickable nodes. Confirm the functionality of pop-up menus available
+    on individual nodes, for example inspecting the feature structure of
+    the top node.
 
 A more detailed account of a first-time tour is available as an
 \[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf> excerpt\]
