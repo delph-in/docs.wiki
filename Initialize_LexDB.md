@@ -75,7 +75,8 @@ database skeleton. This must be populated. Either:
 
 ### Populate LexDB using existing dump files
 
-Retrieve the LexDB dump files from your CVS repository.
+Retrieve the LexDB dump files (lexdb.rev,lexdb.dfn,lexdb.fld) from your
+CVS repository.
 
 -   Run the LKB.
 
@@ -83,19 +84,23 @@ Retrieve the LexDB dump files from your CVS repository.
     (below).
 
 -   From *LexDB menu* (*Options-&gt;Expand Menu*), select *Merge new
-    entries* and choose the .rev file to load.
+    entries* and choose the lexdb.rev file to load.
+
+(The final step copies the contents of lexdb.rev into the database table
+**public.revision**.)
 
 ### Convert TDL lexicon file to LexDB dump format
 
 (Note: generate such a file only for the purpose of **initializing** the
-database contents).
+database contents.)
 
 Follow these steps to generate a new .rev file from an existing .tdl
 lexicon :
 
 -   Run the LKB.
 
--   Load the grammar with the existing .tdl lexicon in normal manner.
+-   Load the grammar with the existing lexicon.tdl file in normal
+    manner.
 
 -   Connect to the skeletal LexDB:
     (lkb::initialize-psql-lexicon :dbname "erg")
@@ -104,7 +109,7 @@ lexicon :
     be asked to provide values for certain meta-level database fields.
 
 A .rev file will then be created in \~/tmp containing the exported
-lexicon. Any entries which could no be exported (eg. their structure
+lexicon. Any entries which could not be exported (eg. their structure
 could not be fully described using the mapping in the .dfn field mapping
 file) will appear in a corresponding .skip file (which can be treated as
 a standard TDL lexicon file).
