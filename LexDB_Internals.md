@@ -6,7 +6,7 @@ defined when the LexDB is initialized.
 
 The following fields (used internally) occur in any LexDB:
 
-    name TEXT NOT NULL,
+     name TEXT NOT NULL,
      userid TEXT,
      modstamp TIMESTAMP WITH TIME ZONE,
      orthkey TEXT NOT NULL,
@@ -14,7 +14,7 @@ The following fields (used internally) occur in any LexDB:
 
 Additional fields are defined by the user. Eg.
 
-    type TEXT
+     type TEXT
      orthography TEXT
      keyrel TEXT
      altkey TEXT
