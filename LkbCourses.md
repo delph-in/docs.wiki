@@ -1,29 +1,28 @@
 # Course Pages for Courses Using the LKB
 
--   \[<http://www.delph-in.net/courses/04/fs/> Göteborg University\]
-    course on
+-   \[<http://www.gu.se> Göteborg University\] course on
 
-    -   Formal Syntax and Grammar Engineering (Stephan Oepen and Lilja
-        Øvrelid)
+    -   \[<http://www.delph-in.net/courses/04/fs/> Formal Syntax and
+        Grammar Engineering\] (Stephan Oepen and Lilja Øvrelid)
 
--   \[<http://lingo.stanford.edu/courses/05/ge/> Stanford University\]
-    course
+-   \[<http://www.stanford.edu/> Stanford University\] course on
 
-    -   on Grammar Engineering (Dan Flickinger and Stephan Oepen)
+    -   \[<http://lingo.stanford.edu/courses/05/ge/> Grammar
+        Engineering\] (Dan Flickinger and Stephan Oepen)
 
--   \[<http://www.coli.uni-sb.de/cl/courses/grammar-engineering-04/>
-    Saarland University\] course on
+-   \[<http://www.uni-sb.de/> Saarland University\] course on
 
-    -   Practical Grammar Engineering Using HPSG (Frederik Fouvry,
+    -   \[<http://www.coli.uni-sb.de/cl/courses/grammar-engineering-04/>
+        Practical Grammar Engineering Using HPSG\] (Frederik Fouvry,
         Petter Haugereid, Valia Kordoni, and Melanie Siegel)
 
--   \[<http://lingo.stanford.edu/courses/04/pg/> Stanford University\]
-    course
+-   \[<http://www.stanford.edu/> Stanford University\] course on
 
-    -   on Parsing and Generation (Stephan Oepen and Dan Flickinger)
+    -   \[<http://lingo.stanford.edu/courses/04/pg/> Parsing and
+        Generation\] (Stephan Oepen and Dan Flickinger)
 
--   \[<http://courses.washington.edu/ling471/> University of
-    Washington\] course on
+-   \[<http://www.washington.edu/> University of Washington\] course on
 
-    -   multilingual grammar engineering taught by
+    -   \[<http://courses.washington.edu/ling471/> Multilingual Grammar
+        Engineering\] taught by
         \[<http://faculty.washington.edu/ebender> Emily Bender\]
