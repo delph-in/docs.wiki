@@ -53,19 +53,25 @@ as the ones associated with chart edges. When they are displayed in
 full, they can be huge, but a lot of the information is redundant.
 Unfilled, the feature structure becomes much clearer.
 
-The menus that display feature structures have been extended with menu
-entries to display unfilled feature structures (in the "Parse Tree" and
-"Chart" windows). The best way to get familiar with unfilled feature
+The LKB menus that display feature structures have been extended with
+menu entries to display unfilled feature structures (in the "Parse Tree"
+and "Chart" windows). The best way to get familiar with unfilled feature
 structures is to compare a few with the unfilled variants.
 
-##### Unfilling more technically
+As unfilling does not throw away any information from the feature
+structures, they can also be used for manual unification (as used for
+debugging). Note however that the results are not necessarily unfilled.
+
+#### Unfilling more technically
 
 Unfilling is in some sense the opposite operation of "Expand type". The
-latter takes a type and recursively adds all constraints that have been
-added to the types. Unfilling takes a feature structure and recursively
-removes all information that "Expand type" would have added. Unfilling
-an expanded type, for instance, returns the original type (note though
-that it is not always that simple).
+latter takes a type and make a feature structure out of it by
+recursively adding all constraints that have been defined with the used
+types. (Sometimes, this is called "filling".) Unfilling takes a feature
+structure and recursively removes all information that "Expand type"
+would have added (this is the redundant information). Unfilling an
+expanded type, for instance, returns a feature structure displaying only
+the type name (note though that it is not always that simple).
 
 # Linguistic User Interface (LUI)
 
