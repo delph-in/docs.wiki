@@ -242,6 +242,41 @@ adding settings to your .emacs and .bashrc (or .tcshrc) files; see
 above. Should you need or want to compile the LKB source code, please
 consult the instructions on the [LkbCompilation](LkbCompilation) page.
 
+# First-Time Use
+
+Once you can run the LKB and get the *LKB Top* window (or alternatively
+a version of the LKB source code loaded into Lisp in *tty* mode),
+proceed to make sure the system is really functional.
+
+-   In the *LKB Top* window, select *Load \| Complete grammar* and
+    select one of the example grammars that come with the installation
+    (viz. in the lkb\_data.tgz archive). These grammars are located in
+    the sub-directory lkb/src/data/', relative to DELPHINHOME\`. Within
+    the grammar directory, itfs/ contains the examples from the
+    *Implementing Typed Feature Structure Grammars* (Copestake, 2002);
+    in the file selection dialogue that should have popped up, select
+    the file script from within the directory lkb/src/data/itfs/g7sem/.
+
+-   Once you have selected the script file to load the grammar, click
+    *OK* to request that the grammar be loaded (compiled, in a sense) by
+    the LKB. Watch the status messages that scroll by in the *LKB Top*
+    window and make sure there are no error or warning messages. Also,
+    check the Lisp console (the buffer called \*common-lisp\* when
+    running the LKB from *emacs*) for unexpected messages.
+
+-   Use the *Parse \| Parse input* command to analyze a first sentence
+    and confirm the default input (which should be *the dog barks* for
+    the grammar in g7sem/ grammar) by clicking *OK*. A new window should
+    pop up showing a parse tree. Click on the tree, selecting *Show
+    Enlarged Tree* to get a detailed view of the same tree with
+    clickable nodes. Confirm the functionality of pop-up menues
+    available on individual nodes, for example inspecting the feature
+    structure of the top node.
+
+A more detailed account of a first-time tour is available as an
+\[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf> excerpt\]
+from Copestake (2002).
+
 # Further Pointers
 
 In case of problems, first look at the detailed download instructions.
