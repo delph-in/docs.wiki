@@ -1,5 +1,11 @@
 # Overview
 
+The LKB system is a grammar and lexicon development environment for use
+with unification-based linguistic formalisms. While not restricted to
+HPSG, the LKB implements the DELPH-IN reference formalism of typed
+feature structures (jointly with other DELPH-IN software using the same
+formalism).
+
 These pages (will at some point, we hope) document the *Linguistic
 Knowledge Builder* (LKB) grammar development system. The use of a wiki
 forum is intended to enable LKB developers and users alike to contribute
