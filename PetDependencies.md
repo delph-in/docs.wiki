@@ -119,7 +119,7 @@ we strongly recommend the use of ECL 0.9e. With the one exception of the
 builds straightforwardly. The following worked for me (on stock FC1 and
 RH9):
 
-      ./configure --prefix=/usr/local --with-cmuformat
+      ./configure --prefix=/lingo/local --with-cmuformat
       make
       make install
 
