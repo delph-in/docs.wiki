@@ -64,6 +64,8 @@ Remain to do:
 -   Greek characters in the menus of the parse tree window (e.g.
     specifying what rules or lexicon entries were used)
 
-Note: this setup was working with Emacs 21.3 and Allegro Common Lisp
-6.2. After the change to ACL 7.0, it does not work as completely
-anymore. We are investigating.
+Note: this setup was working as described with Emacs 21.3 and Allegro
+Common Lisp 6.2. A recent change in Emacs seems to be causing some
+problems (for Greek keyboard input, input-method 'greek-jis seems to be
+working, but 'greek is not (anymore); the final sigma in the generation
+of the temporary lexicon files is problematic). We are investigating.
