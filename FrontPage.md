@@ -1,14 +1,14 @@
 # Overview
 
-Welcome to the on-line wiki forum for DELPH-IN software and resources.
-It serves to enable both developers and users to incrementally create
-further documentation and up-to-date information on aspects of
-installation or usage of DELPH-IN technology. Mostly to enforce some
-discipline among ourselves, these pages require that users are
-registered to the wiki server in order to obtain write access. Plese
-create a [WikiName](WikiName) for yourself and contact info@delph-in.net
-to request write access. The developers do hope that active DELPH-IN
-users will contribute to these pages over time.
+Welcome to the on-line wiki forum for \[<http://www.delph-in.net/>
+DELPH-IN\] software and resources. It serves to enable both developers
+and users to incrementally create further documentation and up-to-date
+information on aspects of installation or usage of DELPH-IN technology.
+Mostly to enforce some discipline among ourselves, these pages require
+that users are registered to the wiki server in order to obtain write
+access. Plese create a [WikiName](WikiName) for yourself and contact
+info@delph-in.net to request write access. The developers do hope that
+active DELPH-IN users will contribute to these pages over time.
 
 # Components and Resources
 
@@ -26,3 +26,16 @@ users will contribute to these pages over time.
 
 -   [RedwoodsTop](RedwoodsTop): HPSG Treebank Comprised of Analyses from
     the ERG
+
+# Further Information
+
+Additional information about the Deep Linguistic Processing with HPSG
+Initiative (DELPH-IN) is available from the \[<http://www.delph-in.net/>
+DELPH-IN home page\], including pointers to on-line information for most
+of the DELPH-IN resources, a bibliography of select background
+publications, and links to electronic copies in most cases.
+
+There is a collection of \[DELPH-IN <http://lists.delph-in.net/>
+mailings lists\] to which users can subscribe on-line and browse
+archives of previous postings through the \[DELPH-IN
+<http://lists.delph-in.net/> mailing list\] manager.
