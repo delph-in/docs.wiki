@@ -23,7 +23,7 @@ and maintaining it.
 
 # Semantic Interface (SEM-I) Support
 
-= Interfacing the LKB to an OWL Ontology =
+# Interfacing the LKB to an OWL Ontology
 
 # XML-Based Interface to External (Morphological) Preprocessor
 
