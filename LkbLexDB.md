@@ -19,8 +19,7 @@ following:
 
  (pushnew :psql \*features\*) 
 
-[InitializePostgres](/InitializePostgres) [BR](/BR)
-\["InitializeSkeletalLexDB"\]
+\["Initialize PostgreSQL Server"\] [BR](/BR) \["Create Skeletal LexDB"\]
 
 ## HOW TO set the filter
 
