@@ -15,8 +15,8 @@ create a wiki user name for yourself, and register to the server.
 The (new) LKB has been in active use since around 2001, and there is a
 set of slightly dated \[<http://www.delph-in.net/lkb/> web pages\]
 (originally created by [AnnCopestake](AnnCopestake) and later very midly
-updated by Stephan Oepen) that provide information on obtaining,
-installing, and using the LKB.
+updated by [StephanOepen](StephanOepen)) that provide information on
+obtaining, installing, and using the LKB.
 
 We are in the process of migrating the available on-line documentation
 into this wiki and expect to correct, update, and extend the available
