@@ -44,6 +44,9 @@ topics:
 
 -   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB
 
+-   [LkbEvolution](LkbEvolution): Detailed Development Log of Code
+    Changes
+
 Please check this site regularly over the next couple of weeks to see
 the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
 some volunteer work in creating up-to-date on-line documentation.
