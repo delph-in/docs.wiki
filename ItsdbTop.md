@@ -109,10 +109,10 @@ reading, and it is the same as before.
       ;;     unique result.
       ;;
 
-Note, that has not been tree annotated *does not mean the same as
+*Note* that has not been tree annotated *does not mean the same as
 unannotated*. The former means has not been touched before (e.g. there
 is no entry in the tree file) the latter means that it has been touched
-(e.g. there is an entry in the tree file with the value $-1$).
+(e.g. there is an entry in the tree file with the value -1).
 
 ### Interactive Update
 
