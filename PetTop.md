@@ -32,7 +32,7 @@ hand-constructed treebank), and the ability to compile in the
 of (R)MRSs in various standard formats.
 
 Towards the end of 2003, Ulrich retired from active PET development, and
-Bernd has since been the main developer (with occassional help from
+Bernd has since been the main developer (with occasional help from
 others, specifically [FrederikFouvry](FrederikFouvry) of Saarland
 University and Stephan). PET has seen a range of substantial additions
 in functionality since, including the ability to add (leaf) types at
