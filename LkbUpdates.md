@@ -10,7 +10,9 @@ components. All of them are optional, in the sense that basic grammar
 writing and processing can be achieved without using extra facilities;
 in fact, some of the new components target \`power' users (building very
 large-scale grammars) and specific applications (e.g. machine
-translation).
+translation). A more detailed summary of code changes to the LKB is
+available from the CVS source repository logs and the
+[LkbEvolution](LkbEvolution) page.
 
 # Lexical Database Integration
 
@@ -19,31 +21,21 @@ an external database storing the lexicon. See the [LkbLexDb](/LkbLexDb)
 page for more information and instructions on how to set up the database
 and maintaining it.
 
+# Semantic Interface (SEM-I) Support
+
+= Interfacing the LKB to an OWL Ontology =
+
 # XML-Based Interface to External (Morphological) Preprocessor
 
-    <?xml version="1.0" encoding="utf-8"?>
-    <segment>
-      <token form="la" from="0" path="1" to="2">
-        <analysis cat="articolo" format="" inflection="fem_sing"
-                  probability="0.0" stem="det_art" tag="articolo"/>
-        <analysis cat="clitico" format="" inflection="fem_sing"
-                  probability="1.0" stem="la_cli" tag="clitico"/>
-      </token>
-      <token form="il" from="3" path="1" to="5">
-        <analysis cat="articolo" format="" inflection="masc_sing"
-                  probability="1.0" stem="det_art" tag="articolo"/>
-      </token>
-      <token form="letto" from="6" path="1" to="11">
-        <analysis cat="nome-maschile" format="" inflection="masc_sing"
-                  probability="1.0" stem="letto_nm" tag="nome-masc-sing"/>
-        <analysis cat="verbo" format="" inflection="partic_passato_masc_sing"
-                  probability="0.0" stem="leggere_v" tag="verbo-partpass"/>
-      </token>
-      <token form="cigola" from="12" path="1" to="18">
-        <analysis cat="verbo" format="" inflection="indic_pres_third_sing"
-                  probability="1.0" stem="cigolare_v" tag="verbo-fin"/>
-      </token>
-    </segment>
+As part of the EU-funded \[<http://www.project-deepthought.net>
+Deep-Thought\] project, the LKB was interfaced to an external
+finite-state preprocessor, morphological analyzer, and tagger using an
+XML-based interface. This interface could serve to harmonize existing
+connections to external preprocessors (e.g. to
+\[<http://chasen.aist-nara.ac.jp> [ChaSen](/ChaSen)\] in the Japanese
+grammar) over time, and probably should be used as the role model for
+future integrations. The *Simple PreProcessor Protocol* is documented on
+the [LkbSppp](LkbSppp) page.
 
 # Finite-State Preprocessing
 
@@ -52,6 +44,15 @@ and maintaining it.
 # Feature Structure Unfilling
 
 # Linguistic User Interface (LUI)
+
+The Linguistic User Interface (LUI) is an on-going project to build a
+visualization tool for the most common object types in constraint-based
+grammars, i.e. trees, feature structures, MRSs, charts, et al. While the
+LKB comes with built-in browsers for all of these, the current use of
+the CLIM (Common-Lisp Interface Manager) toolkit in the LKB severely
+limits portability, ease of use, and programmatic extension. The
+[LkbLui](LkbLui) pages describe the current state of play for
+integration of LUI with the LKB.
 
 # Linguistic Server Protocol (LSP)
 
