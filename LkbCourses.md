@@ -12,7 +12,7 @@
     -   on Grammar Engineering (Dan Flickinger and Stephan Oepen)
 
 -   \[<http://www.coli.uni-sb.de/cl/courses/grammar-engineering-04/>
-    Saarland University course on
+    Saarland University\] course on
 
     -   Practical Grammar Engineering Using HPSG (Frederik Fouvry,
         Petter Haugereid, Valia Kordoni, and Melanie Siegel)
