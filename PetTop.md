@@ -133,7 +133,7 @@ separate [PetInput](PetInput) and [PetOutput](PetOutput) pages,
 respectively. Many other aspects of PET run-time behavior can be
 controlled using command-line options (see the [PetOptions](PetOptions)
 page), given to the flop or cheap binaries upon invocation, and
-grammar-specific settings (see the [PetParamters](/PetParamters) page),
+grammar-specific settings (see the [PetParameters](PetParameters) page),
 supplied in TDL syntax as part of each grammar. Finally, when using PET
 as a processing client to the \[incr tsdb()\]
 \[<http://www.delph-in.net/itsdb/> profiler\], some of the options and
