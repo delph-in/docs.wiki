@@ -6,6 +6,27 @@ utterance from a corpus, the treebank records (in principle) all
 analyses hypothesized by the grammar, together with an annotator
 decision as to which reading is preferred in context.
 
+The key innovative aspect of the Redwoods approach to treebanking is the
+anchoring of all linguistic data captured in the treebank to the HPSG
+framework and a generally-available broad-coverage grammar of English,
+viz. the \[<http://www.delph-in.net/erg/> LinGO English Resource
+Grammar\]. Unlike existing treebanks, there is no need to define a (new)
+form of grammatical representation specific to the treebank (and,
+consequently, less dissemination effort in establishing this
+representation). Instead, the treebank records complete
+syntacto-semantic analyses as defined by the LinGO ERG; tools are
+provided to extract many different types of linguistic information at
+varying granularity.
+
+Other relevant aspects of the Redwoods treebank include the integration
+of alternate, though dis-preferred analyses for each utterance and the
+dynamic nature of the annotations: as the underlying grammar evolves and
+improves its analyses, there is a provision for a (nearly) fully
+automated update of the treebank against a version of the original
+corpus analysed with the revised grammar. As a methodological results,
+part of the Redwoods data are now regularly maintained as part of the
+grammar regression cycle with each new release of the ERG.
+
 # Current Development Status
 
 As of January 2005, we have released the
@@ -52,6 +73,10 @@ difficult to apply such rules consistently.
     | **HIKE**  |        1        |   22.0   |   888    |       317       |  12.9   |   216   |         0          |   0.0   |    0    |
     | **Total** |     **572**     | **12.8** | **3697** |    **16782**    | **7.3** | **213** |      **299**       | **9.0** | **138** |
 
+Earlier relevant Redwoods revisions include the
+\[<http://redwoods.stanford.edu/ftp/5th/> Second Growth\] and
+\[<http://redwoods.stanford.edu/ftp/5th/> Third Growth\].
+
 # Data Format
 
 Unlike in previous Redwoods revisions, the Fifth Growth is distributed
@@ -76,9 +101,47 @@ Solaris (sparc) environments:
 
       export DELPHINHOME=${HOME}/delphin
       wget http://lingo.stanford.edu/ftp/etc/install
-      bash ./install --redwoods
+      bash install --redwoods
 
 # Expanding and Exporting
+
+Assuming a functional installation of the LKB, ERG, and \[incr tsdb()\],
+the process of exporting all or parts of the Redwoods Fifth Growth data
+into a collection of plain text files can be fully automated by virtue
+of a shell script provided in the \[incr tsdb()\] data directory. By
+default, the script will include the following representations in the
+export
+
+-   derivation tree: primary, labeled in terms of grammar-internal
+    identifiers;
+
+-   phrase structure tree: derived, labeled using a set of abbreviatory
+    symbols;
+
+-   attibute value matrix: derived, the full HPSG sign, including all
+    daughters;
+
+-   MRS: derived, in two flavours (raw' and indexed'), meaning
+    representation;
+
+-   dependencies: derived, elementary dependency relations (reduced form
+    of MRS).
+
+Setting the parameter \*redwoods-export-values\* in the script (see
+below) to a sub-set of the above may result in significant savings in
+export time and disk space requirements. The default set of (close to
+all) export representations requires several cpu days and around 20
+gbytes of disk space (as a set of gzip(1)-compressed files) for the full
+Redwoods Fifth Growth. Following is an example session to export just
+the VM6 section:
+
+      cd $DELPHINHOME/lkb/src/tsdb/home
+      ./export redwoods/jun-04/vm6/04-06-11
+
+A full export can be fairly memory-intense for highly ambiguous items,
+i.e. it is advisable to run the above in a suitable machine (with, say,
+two gbytes of RAM or above). Consult the export script for further
+configuration options.
 
 # Bibliography
 
