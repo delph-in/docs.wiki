@@ -1,74 +1,213 @@
-# HOW TO install LKB (runtime binary)
+# Overview
 
-\[largely copied from <http://www.delph-in.net/lkb/>\]
+This pages summarizes the procedure of obtaining and installing the LKB
+software. The LKB is available as either a precompiled binary (for
+select platforms) or as Common-Lisp source code. Unless users do not
+have access to one of the hard- and software configurations for which
+ready-to-run binaries are provided or need to compile the sources
+because they have code of their own that requires interation with the
+LKB, we recommend you start out with a binary installation. It will be
+easier to set up and run. The entire LKB software is
+\[<http://www.opensource.org/> Open Source\], see the
+[LkbLicense](/LkbLicense) page for details. Users running a precompiled
+binary may choose to install the source code too, of course, for example
+when trying to decide how to customize LKB behavior, or simply as a
+somewhat low-level form of reference documentation.
 
--   Check the system requirements (you need at least 128 MByte of memory
-    and about 40 Megabytes of free disk space). On Linux, obtain and
-    install [OpenMotif](/OpenMotif) 2.x if you don't already have it.
+# Supported Hard- and Software Platforms
 
--   Make a new directory/folder (e.g., lkb) and download the appropriate
-    LKB version from [LkbDownload](LkbDownload) into that directory.
-    E.g.
+As of March 2005, ready-to-run binaries are available for the following
+platforms:
 
-    -   (Linux with [OpenMotif](/OpenMotif)) Download
-        lkb\_linux.x86.32.tgz
+-   M$ Windows (x86; 98, ME, 2000, XP, Server 2003) in 32-bit mode;
+-   Linux (x86, AMD64, and EM64T; glibc version 2.3) in 32- and 64-bit
+    mode; and
+-   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode.
 
-    -   (Windows) Download lkb\_windows.tgz
+Note that, on Linux, \[<http://www.openmotif.com>
+[OpenMotif](/OpenMotif)\] version 2.1 or later is required; the somewhat
+older LessTif that still ships with some Linux distributions is known to
+not work. You may require system administrator support when
+un-installing LessTif or adding OpenMotif to your Linux installation.
+But maybe just try the LKB first: OpenMotif is fairly common by now.
+Additionally, there is an experimental binary distribution for MacOS X
+(based on Macintosh Common-Lisp) which can be obtained upon request from
+[JohnCarroll](JohnCarroll).
 
-    -   otherwise see the details on the ftp site.
+The main development environment for the LKB is \[<http://www.franz.com>
+Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
+CL on MacOS X and will likely compile with ease on other platforms for
+which Allegro CL and CLIM are available. Most current development
+targets Allegro CL versions 6.2 and 7.0 primarily, but older versions
+back to, at least, Allegro CL and CLIM 5.0 should still work. The
+current LKB user interface is built atop CLIM (the Common-Lisp Interface
+Manager), such that graphical interactions and visualization will only
+be available with Allegro CLIM; there is partial support for
+\[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM and
+\[<http://www.digitool.com> Macintosh Common Lisp\], but your mileage
+may vary when it comes to graphic capabilities. The core of the LKB is
+ANSI Common-Lisp and is known to compile in a variety of free Lisp
+implementations, including
 
-    <!-- -->
+-   \[<http://openmcl.clozure.com/> OpenMCL\] on MacOS X and Linux
+    (PPC);
 
-    -   Please note that the versions at the top level of the directory
-        are the *stable* ones: more recent versions will typically be
-        available in the latest directory on the ftp site but they have
-        not been so thoroughly tested (though may be required for extra
-        functionality or support for newer OS releases by some users).
+-   \[<http://sbcl.sourceforge.net/> Steel Bank Common Lisp\] on Linux
+    (x86 and PPC), possibly others;
 
--   Uncompress and untar the LKB (for Windows, see
-    [WinZip/PowerArchiver](/WinZip/PowerArchiver)).
+-   \[<http://www.cons.org/cmucl/> CMUCL\] on Linux (x86) and Solaris
+    (sparc), possibly others;
 
--   Download lkb\_data.tgz and uncompress and untar. All example
-    grammars for the ITFSG book are in src/data/itfs.
+-   \[<http://clisp.cons.org/> CLISP\] on Linux (x86) and probably
+    others.
 
--   Create a new directory/folder for the temporary files that are
-    created while the LKB is running:
-    -   Windows: make a folder called C:\\tmp
+The above list is ordered according to recent experience of LKB
+developers. These free, open-source Lisp implementations typically vary
+in which features are available on which platforms (e.g. native code
+compilation, UniCode support, multi-threading, or socket support), and
+users may need to experiment a little. The LKB provides a non-graphical
+mode of interactions (called *tty mode*; see the [LkbTty](/LkbTty) page)
+that enables basic grammar writing or deployment of an existing grammar.
+Also, there is experimental support to provide graphical tools without
+CLIM for select platforms; see the [LkbLui](LkbLui) pages. For
+instructions on compiling the LKB source code, please see the
+[LkbCompilation](LkbCompilation) pages.
 
-    -   Linux or Solaris: make a directory called tmp in your home
-        directory.
+# Automated Installation
 
-    -   (See the
-        \["[LkbInstallationDetailed](/LkbInstallationDetailed)"\] if you
-        need to use another location for the temporary directory.)
+For Linux (x86) and Solaris (sparc), there is experimental support to
+perform a semi-automated installation. In a nutshell, users designate a
+top-level directory for DELPH-IN resources (which we will refer to as
+DELPHINHOME), download the installer, and then have everything
+downloaded and installed for them. This procedure will also work in
+Windows environments when the free \[<http://www.cygwin.com>
+[CygWin](/CygWin)\] environment is installed, but note that the *wget*
+utility must be requested explicity when installing CygWin. For Windows
+users without CygWin (or ones who cannot work out how to re-run the
+CygWin installer in order to add *wget*), please see the instructions
+for manual installation below.
 
--   Start the LKB:
-    -   Windows: doubleclick the LKB icon
+Assuming you want all DELPH-IN tools and resources in a sub-directory
+\`delphin/' to your own home directory, try the following:
 
-    -   Linux or Solaris: use the command lkb in the appropriate
-        directory, e.g.:
+      wget http://lingo.stanford.edu/ftp/etc/install
+      bash install --home ~/delphin
 
-<!-- -->
+The installer should successively retrieve archive files from the LKB
+download site and generate reassuring messages like:
 
-     $ cd lkb/linux
-     $ lkb &
+      install: `lkb_data.tgz' ... done.
+      install: `lkb_linux.x86.32.tgz' ... done.
+      install: `lkb_source.tgz' ... done.
+      install: `itsdb_libraries.tgz' ... done.
+      install: `itsdb_tsdb.tgz' ... done.
+      install: `itsdb_capi.tgz' ... done.
+      install: `itsdb_linux.x86.32.tgz' ... done.
+      install: `itsdb_data.tgz' ... done.
+      install: `itsdb_documentation.tgz' ... done.
+      install: `itsdb_source.tgz' ... done.
+      install: `eli.tgz' ... done.
+      install: `erg.tgz' ... done.
+      install: `matrix.tgz' ... done.
+      install: `spanish.tgz' ... done.
 
--   A window called *LKB Top* should appear. You should be able to load
-    a grammar by choosing the *Load/Complete Grammar ...* menu item and
-    selecting the script file from a grammar directory (e.g.,
-    src/data/itfs/g8gap/script).
+Towards the end of the procedure, the installer will instruct you to add
+a few lines to your shell initialization file (called .bashrc or .cshrc,
+typically) and *emacs* start-up file, respectively. To record the choice
+of the DELPH-IN top-level directory for future sessions, add a line
+like:
+
+      export DELPHINHOME=~/delphin
+
+to the file \~/.bashrc in your home directory, in case your Unix login
+shell is *bash* (the default in Linux), or use:
+
+      setenv DELPHINHOME ~/delphin
+
+in the file \~/.cshrc (or sometimes \~/.tcshrc) if you were using *tcsh*
+or another *csh* derivative. Should you not know the type of your Unix
+login shell, try:
+
+      echo $SHELL
+
+In case you are installing on Windows using CygWin, the DELPHINHOME
+environment variable will need to be set in the global environment, i.e.
+somewhere in the *Properties* dialogue that you get from left-clicking
+on *My Computer* on the Windows desktop.
+
+This much should suffice to run the LKB, but the installer also suggests
+that you set up *emacs*, the standard editor, for use with the LKB.
+Integration of the LKB and *emacs* will simplify starting the LKB and
+makes available some improved editing functionality for LKB grammars.
+Following the instructions provided by the installer, use an editor to
+open the file \~/.emacs from your home directory and add past the block
+of lines suggested by the installer into this file, e.g.
+
+      (let ((root (or (getenv "DELPHINHOME")
+                      "/home/oe/delphin")))
+        (if (file-exists-p (format "%s/lkb/etc/dot.emacs" root))
+          (load (format "%s/lkb/etc/dot.emacs" root) nil t t)))
+
+Save the file, then exit the editor and start a fresh *emacs* for the
+changes to take effect. Assuming there were no further error messages,
+the following command in *emacs* will start the LKB:
+
+      M-x lkb RET
+
+where M-x means pressing the Alt and x keys simultaneously, and RET
+means pressing the Enter (or Return on some keyboards) key. A new window
+named *LKB Top* show pop up. Hooray!
+
+Those who prefer running the LKB without *emacs*, the LKB can be started
+from a Unix command shell by executing the file lkb in a
+platform-specific sub-directory of the DELPHINHOME tree, e.g. (for
+32-bit Linux on x86):
+
+      $DELPHINHOME/lkb/linux.x86.32/lkb
+
+In Windows, you can launch the LKB by locating the file lkb.exe (which
+resides in $DELPHINHOME/lkb/windows) and double-clicking on it.
+
+# Which Version to Use: Stable vs. Latest
+
+The LKB systems evolves constantly. On-going development adds new
+features and makes bug fixes as problems are discovered. Aiming to (i)
+make both the latest functionality and fixes available to all users and
+(ii) guarantee a functional baseline system at all times, the LKB
+developers team maintains the system in two versions, *stable* and
+*latest*. The *stable* version, usually, has been more thoroughly tested
+than later code snapshots but may lack newer functionality or support
+for recent versions of some operating systems (notably Linux). As of
+March 2005, the current LKB *stable* release was frozen in November 2002
+and will likely not work on recent Linux distributions; this version of
+the LKB is available for download from
+\[<http://lingo.stanford.edu/ftp/stable/>\]. Also available from the
+download site are regular code snapshots of the current head revision in
+the LKB source code repository (versioned accoding to build dates); the
+most recent snapshot of these can be retrieved from
+\[<http://lingo.stanford.edu/ftp/latest/>\]. While the LKB team is
+preparing an updated *stable* release, right now, we recommend that all
+new users consider using the *latest* version.
+
+# Manual Installation
+
+# Further Pointers
 
 In case of problems, first look at the detailed download instructions.
-Also see [LkbFaq](LkbFaq). If you have [CommonLisp](/CommonLisp) and
-want to try running the LKB source code, please see
-[LkbCompilation](LkbCompilation).
-
-See also:
+Also see the [LkbFaq](LkbFaq) page (once we get around to creating one).
+For additional information on obtaining, installing, and running the
+LKB, see:
 
 -   [LkbEmacs](LkbEmacs): Intructions on interfacing the LKB to the
-    emacs(1) editor.
+    emacs(1) editor;
 
--   \["[LkbLexDb](/LkbLexDb)"\]: Setting up and using a lexical database
-    (optional).
+-   [LkbCompilation](LkbCompilation): Compiling the LKB source code (in
+    various Lisps);
+
+-   [LkbFaq](LkbFaq): Frequently Asked Questions related to using the
+    LKB;
+
+-   [LkbLexDb](/LkbLexDb): Setting up and using a lexical database
+    (optional); and
 
 -   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional).
