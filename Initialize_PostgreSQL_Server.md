@@ -15,7 +15,11 @@
 
 -   Open a shell as user postgres:
 
-{{{\[user@localhost\]$ su postgres \[postgres@localhost\]$}}}
+<!-- -->
+
+    [user@localhost]$ su
+    [root@localhost]$ su postgres
+    [postgres@localhost]$
 
 -   Create a user (lexdb) who will manage the database:
 
