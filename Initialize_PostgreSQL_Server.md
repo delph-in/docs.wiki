@@ -41,7 +41,7 @@
 -   \[Optional\] If you wish to use password authentication add the -P
     option.
 
-## SET ACCESS PRIVILEGES
+## Configure Access Privileges
 
 ### PostgreSQL server running on local machine
 
