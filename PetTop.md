@@ -122,4 +122,21 @@ implements the PET run-time parser.
 
 # Running PET
 
+The PET software has been used in a range of projects (and one
+commercial product), using grammars of several languages. There is a
+relatively large number of options and run-time parameters that allow
+customization of PET behavior to various tasks. Maybe the biggest factor
+of variation is in (a) how input to the cheap parser is prepared for
+PET-internal processing and in (b) what form analysis results are output
+(or returned to the caller) after parsing; these are discussed on
+separate [PetInput](PetInput) and [PetOutput](PetOutput) pages,
+respectively. Many other aspects of PET run-time behavior can be
+controlled using command-line options (see the [PetOptions](PetOptions)
+page), given to the flop or cheap binaries upon invocation, and
+grammar-specific settings (see the [PetParamters](/PetParamters) page),
+supplied in TDL syntax as part of each grammar. Finally, when using PET
+as a processing client to the \[incr tsdb()\]
+\[<http://www.delph-in.net/itsdb/> profiler\], some of the options and
+parameters are controlled from within the \[incr tsdb()\] environment.
+
 # Tips and Tricks
