@@ -2,22 +2,24 @@
 
 Before you start: suitable for POWER USERS only.
 
-You must be running a LexDB-enabled build of the LKB:
+If running the LKB runtime binary:
 
-1.  download the \[<http://lingo.stanford.edu/ftp/> LKB binary\] and the
-    \[<http://www.cl.cam.ac.uk/~bmw20/DT/lkb/latest/> LexDB setup
-    files\]; or
+-   Download and install ([LkbInstallation](LkbInstallation)) the LKB,
+    taking care to install/extract the lkb\_data.tgz archive into the
+    lkb installation directory (henceforth lkb).
 
-2.  download the \[<http://lingo.stanford.edu/ftp/> LKB source code\].
+-   Ensure the environment variable PSQL is set: e.g. (Linux) set
+    export PSQL=t in .bashrc.
 
-If running the binary, ensure the environment variable PSQL is set:
+If running the LKB from source:
 
- export PSQL=t 
+-   Download and compile ([LkbCompilation](LkbCompilation)) the LKB,
+    ensuring that
 
-If building from source, ensure your .clinit.cl file contains the
-following:
+    -   your .clinit.cl file contains the following:
+        (pushnew :psql \*features\*)
 
- (pushnew :psql \*features\*) 
+    -   your .lkbrc file contains the following: (psql-initialize)
 
 \["Initialize PostgreSQL Server"\] [BR](/BR) \["Initialize LexDB"\]
 
