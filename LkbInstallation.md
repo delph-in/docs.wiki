@@ -68,6 +68,7 @@ See also:
 -   [LkbEmacs](LkbEmacs): Intructions on interfacing the LKB to the
     emacs(1) editor.
 
--   \["LkbLexDB"\]: Setting up and using a lexical database (optional).
+-   \["[LkbLexDb](/LkbLexDb)"\]: Setting up and using a lexical database
+    (optional).
 
 -   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional).
