@@ -25,3 +25,11 @@ orthographemics-cohesive-chains::
     license all feeding relations in a chain, i.e. assuming that there
     will not be interspersed applications of non-orthographemic lexical
     rules.
+
+sm::
+
+-   Name of the scoring model used to rank the results.
+
+<!-- -->
+
+    sm := "vm6p.mem".
