@@ -26,3 +26,8 @@
     -   \[<http://courses.washington.edu/ling471/> Multilingual Grammar
         Engineering\] taught by
         \[<http://faculty.washington.edu/ebender> Emily Bender\]
+
+-   \[<http://www.ntnu.no/> NTNU Trondheim\] course on
+
+    -   Introduction to Grammar Engineering (Ola Huseth and Dorothee
+        Beermann)
