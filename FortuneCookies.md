@@ -1,0 +1,2 @@
+-   Edit the FortuneCookies page to display randomly selected wisdom
+    here.
