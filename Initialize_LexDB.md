@@ -106,8 +106,8 @@ lexicon :
 -   Connect to the skeletal LexDB:
     (lkb::initialize-psql-lexicon :dbname "erg")
 
--   Evaluate (lkb::export-lexicon) to create LexDB dump files. You will
-    be asked to provide values for certain meta-level database fields.
+-   Evaluate (lkb::export-lexicon) to create LexDB dump files. (You will
+    be asked to provide values for certain meta-level database fields.)
 
 A .rev file will then be created in \~/tmp containing the exported
 lexicon. Any entries which could not be exported (eg. their structure
