@@ -4,15 +4,9 @@ This page is intended as a relatively technical log of changes to the
 LKB source code, in a sense a condensed summary of the CVS revision
 history. LKB developers will likely find this information most
 interesting, but it may also help some users to stay up-to-date on
-latest LKB development.
-
-# Detailed Development Log of Code Changes
-
-This page is intended as a relatively technical log of changes to the
-LKB source code, in a sense a condensed summary of the CVS revision
-history. LKB developers will likely find this information most
-interesting, but it may also help some users to stay up-to-date on
-latest LKB development.
+latest LKB development. For a more high-level summary of changes to LKB
+functionality and additions of new facilities, see
+[LkbUpdates](LkbUpdates) instead.
 
 ## Fri Nov 26 15:16:31 GMT 2004
 
