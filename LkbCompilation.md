@@ -99,11 +99,13 @@ however, it will be faster to just load the LKB code into Lisp, using:
 
 # Macintosh Common Lisp (MCL)
 
-*Warning: these instructions may be out of date.* Using MCL on the
-Macintosh, you may have to edit the definition of lkb-tmp-dir() in the
-file user-fns.lsp in the lkb/src/main/ directory, unless your system
-disk is called Macintosh HD and you have a top-level directory tmp there
-that you want the LKB to use for its temporary files.
+*Warning: these instructions may be out of date.*
+
+Using MCL on the Macintosh, you may have to edit the definition of
+lkb-tmp-dir() in the file user-fns.lsp in the lkb/src/main/ directory,
+unless your system disk is called Macintosh HD and you have a top-level
+directory tmp there that you want the LKB to use for its temporary
+files.
 
 # Building Images
 
