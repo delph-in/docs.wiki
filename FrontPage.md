@@ -35,7 +35,7 @@ DELPH-IN home page\], including pointers to on-line information for most
 of the DELPH-IN resources, a bibliography of select background
 publications, and links to electronic copies in most cases.
 
-There is a collection of \[DELPH-IN <http://lists.delph-in.net/>
+There is a collection of \[<http://lists.delph-in.net/> DELPH-IN
 mailings lists\] to which users can subscribe on-line and browse
-archives of previous postings through the \[DELPH-IN
-<http://lists.delph-in.net/> mailing list\] manager.
+archives of previous postings through the \[<http://lists.delph-in.net/>
+DELPH-IN mailing list\] manager.
