@@ -27,7 +27,7 @@ platforms:
 Note that, on Linux, \[<http://www.openmotif.com>
 [OpenMotif](/OpenMotif)\] version 2.1 or later is required; the somewhat
 older LessTif that still ships with some Linux distributions is known to
-not work. You may require system administrator support when
+*not* work. You may require system administrator support when
 un-installing LessTif or adding OpenMotif to your Linux installation.
 But maybe just try the LKB first: OpenMotif is fairly common by now.
 Additionally, there is an experimental binary distribution for MacOS X
@@ -154,9 +154,9 @@ the following command in *emacs* will start the LKB:
 
       M-x lkb RET
 
-where M-x means pressing the Alt and x keys simultaneously, and RET
-means pressing the Enter (or Return on some keyboards) key. A new window
-named *LKB Top* show pop up. Hooray!
+where M-x means pressing the *Alt* and *x* keys simultaneously, and RET
+means pressing the *Enter* key (*Return* on some keyboards). A new
+window named *LKB Top* should pop up. Hooray!
 
 Those who prefer running the LKB without *emacs*, the LKB can be started
 from a Unix command shell by executing the file lkb in a
@@ -223,7 +223,7 @@ writable directory, or create a new directory c:\\tmp. For Unix, make
 sure a directory called \~/tmp exists in your home directory.
 
 Next, download the archive lkb\_data.tgz plus either (i) a binary
-archive for your hardware (e.g. lkb\_windows.tgz or
+archive for your hardware (e.g. lkb\_windows.zip or
 lkb\_linux.x86.32.tgz) or (ii) the LKB source code as lkb\_source.tgz.
 Getting all three is fine too, of course. Unpack all archives into the
 DELPHINHOME, e.g. using a tool like \[<http://www.powerarchiver.com>
@@ -239,12 +239,13 @@ the LKB precompiled binary (lkb.exe in Windows and lkb on Unix; also see
 the automated install section above) and just execute it. Confirm that
 the *LKB Top* window pops up and is functional and then proceed to
 adding settings to your .emacs and .bashrc (or .tcshrc) files; see
-above.
+above. Should you need or want to compile the LKB source code, please
+consult the instructions on the [LkbCompilation](LkbCompilation) page.
 
 # Further Pointers
 
 In case of problems, first look at the detailed download instructions.
-Also see the [LkbFaq](LkbFaq) page (once we get around to creating one).
+Also see the [LkbFaq](LkbFaq) page (once we get around to creating it).
 For additional information on obtaining, installing, and running the
 LKB, see:
 
