@@ -115,6 +115,7 @@ Watch compilation messages (from ECL and gcc) carefully and confirm that
 the library and header file were correctly built before moving on to
 compiling cheap itself:
 
+      make depend
       make
 
 The latter step should result in a dynamically-linked binary cheap that
