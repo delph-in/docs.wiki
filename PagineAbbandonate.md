@@ -1,0 +1,5 @@
+Pagine che non sono più state modificate dall'inizio dei tempi
+(letteramente); si tratta delle voci più vecchie presenti nel registro
+delle modifiche.
+
+[AbandonedPages](AbandonedPages)
