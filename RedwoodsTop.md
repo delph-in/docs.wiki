@@ -185,10 +185,12 @@ presentation\] at the 2003 Treebanks and Linguistic Theories workshop.
 The Redwoods treebank has been under active development at the CSLI
 \[<http://lingo.stanford.edu/> LinGO Laboratory\] since sometime early
 in 2001. The annotation environment was built from the combination of
-the LKB tree comparison window (originally developed by Rob Malouf) and
-the \[incr tsdb()\] profiling tools; Stephan Oepen did the bulk of the
-Redwoods software development. Dan Flickinger, as the main developer of
-the ERG, has been an invaluable source of inspiration on the treebank
+the \[<http://www.delph-in.net/lkb> LKB\] tree comparison window
+(originally developed by Rob Malouf) and the
+\[<http://www.delph-in.net/itsdb/> \[incr tsdb()\]\] profiling tools;
+Stephan Oepen did the bulk of the Redwoods software development. Dan
+Flickinger, as the main developer of the \[<http://www.delph-in.net/erg>
+ERG\], has been an invaluable source of inspiration on the treebank
 design and has also been the main treebanker since Redwoods Second
 Growth. Chris Manning and Kristina Toutanova, and Stuart Shieber, as
 early adopters and consultants on the overall design of the resource and
@@ -199,14 +201,16 @@ Growth during a ten-week summer internship. John Beavers did the
 annotations of the new ecommerce sections. Francis Bond and his
 colleagues at the \[<http://www.kecl.ntt.co.jp/icl/mtg/> NTT Research
 Laboratory\] have been vigorous supporters, adapted the Redwoods
-approach for Japanese, and thus helped a lot in scaling up the
-technology. Marty Mayberry, Jason Baldridge, Alex Lascarides, and Miles
-Osborne, as active users of the ERG and Redwoods data, have provided
-crucial feedback on the representations and software and positively
-contributed to recent developments. Tim Baldwin, Emily M. Bender,
-Kathryn Campbell-Kibler, Ann Copestake, Andreas Eisele, Rob Malouf,
-Rebecca Neil, Ivan Sag, Erik Velldal, and Tom Wasow have all helped
-through advice and productive critique in various stages of the project.
+approach for Japanese (dubbing their treebank
+\[<http://www.kecl.ntt.co.jp/icl/mtg/bib/exp-nlu.php> Hinoki\]), and
+thus helped a lot in scaling up the technology. Marty Mayberry, Jason
+Baldridge, Alex Lascarides, and Miles Osborne, as active users of the
+ERG and Redwoods data, have provided crucial feedback on the
+representations and software and positively contributed to recent
+developments. Tim Baldwin, Emily M. Bender, Kathryn Campbell-Kibler, Ann
+Copestake, Andreas Eisele, Rob Malouf, Rebecca Neil, Ivan Sag, Erik
+Velldal, and Tom Wasow have all helped through advice and productive
+critique in various stages of the project.
 
 The development of the Redwoods treebank was financed opportunistically
 from numerous sources, including multiple donations to CSLI from YY
