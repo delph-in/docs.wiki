@@ -57,23 +57,25 @@ the annotator with any new decisions that need to be made).
 
 ===Fully Automatic Update===
 
-&lt;ol&gt; &lt;li&gt; Select the gold standard profile (middle button)
-\[&lt;font color="gold"&gt;something.n&lt;/font&gt;\] &lt;li&gt; Select
-the target profile (Left button) \[&lt;font
-color="lightblue"&gt;something/grammar&lt;/font&gt;\] &lt;li&gt; Load
-the same grammar as the target profile \[(rsa "japanese")\] &lt;li&gt;
-Set &lt;tt&gt;Trees:Switches:Automatic Update&lt;/tt&gt;, and nothing
-else. &lt;li&gt; Select &lt;tt&gt;Trees:Update&lt;/tt&gt; &lt;li&gt;
-Wait ... &lt;li&gt; Watch the pretty colors &lt;ul&gt;
-&lt;li&gt;&lt;font color="magenta"&gt;Magenta&lt;/font&gt;: A single
-correct parse was found &lt;li&gt;&lt;font
-color="blue"&gt;Blue&lt;/font&gt;: There was only one parse but it was
-not one that was
+1.  Select the gold standard profile (middle button) \[&lt;font
+    color="gold"&gt;something.n&lt;/font&gt;\]
 
--   determined by the gold annotations
+2.  Select the target profile (Left button) \[&lt;font
+    color="lightblue"&gt;something/grammar&lt;/font&gt;\]
 
-&lt;li&gt;Black: There are still remaining ambiguities &lt;/ul&gt;
-&lt;/ol&gt;
+3.  Load the same grammar as the target profile \[(rsa "japanese")\]
+
+4.  Set Trees:Switches:Automatic Update, and nothing else.
+
+5.  Select Trees:Update
+
+6.  Wait for a tree comparison window to pop up ...
+
+7.  Watch the pretty colors
+    -   Magenta: A single correct parse was found
+    -   Blue: There was only one parse but it was not one that was
+        determined by the gold annotations
+    -   Black: There are still remaining ambiguities
 
 You do your annotation on Run 1 of some test suite TS with version A of
 the grammar. Then change the grammar to produce version B. Create a new
