@@ -10,30 +10,54 @@ the Lisbon meeting, ordered lexicographically. If you find your name is
 missing, please email standing *at* delph-in.net, the DELPH-IN Standing
 Committee.
 
-# Center for Sprogteknologi (Denmark)
+-   [DelphinCst](DelphinCst): Center for Sprogteknologi (Denmark)
 
-# Communication Science Research Laboratory (NTT, Japan)
+-   [DelphinNtt](DelphinNtt): Communication Science Research Laboratory
+    (NTT, Japan)
 
-# Computer Laboratory (University of Cambridge, UK)
+-   [DelphinCambridge](DelphinCambridge): Computer Laboratory
+    (University of Cambridge, UK)
 
-# Department of Computational Linguistics (Saarland University, Germany)
+-   [DelphinSaarland](DelphinSaarland): Department of Computational
+    Linguistics (Saarland University, Germany)
 
-# Institute for Language and Communication (Trondheim University, Norway)
+-   [DelphinNtnu](DelphinNtnu): Institute for Language and Communication
+    (Trondheim University, Norway)
 
-# Langue et Dialogue Group (LORIA, France)
+-   [DelphinLoria](DelphinLoria): Langue et Dialogue Group (LORIA,
+    France)
 
-# Language Technology Laboratory (DFKI, Germany)
+-   [DelphinMelbourne](DelphinMelbourne): Language Technology Group
+    (University of Melbourne, Australia)
 
-# LinGO Laboratory (CSLI Stanford, US)
+-   [DelphinDfki](DelphinDfki): Language Technology Laboratory (DFKI,
+    Germany)
 
-# Machine Translation Research Group (Oslo University, Norway)
+-   [DelphinLingo](DelphinLingo) LinGO Laboratory (CSLI Stanford, US)
 
-# NLX Group (University of Lisbon, Portugal)
+-   [DelphinOslo](DelphinOslo): Machine Translation Research Group (Oslo
+    University, Norway)
 
-# School of English (Kyung Hee University, Korea)
+-   [DelphinLisbon](DelphinLisbon): NLX Group (University of Lisbon,
+    Portugal)
 
-# Shool of Informatics (University of Edinburgh, UK)
+-   [DelphinSeoul](DelphinSeoul): School of English (Kyung Hee
+    University, Korea)
 
-# School of Informatics (University of Sussex, UK)
+-   [DelphinEdinburgh](DelphinEdinburgh): Shool of Informatics
+    (University of Edinburgh, UK)
 
-# The Tree House (University of Washington, US)
+-   [DelphinSussex](DelphinSussex): School of Informatics (University of
+    Sussex, UK)
+
+-   [DelphinWashington](DelphinWashington): The Tree House (University
+    of Washington, US)
+
+Initially, most of the site-specific pages do *not* exist, i.e. wait for
+someone from the site to create the page and supply some content. Note
+that most pages in the DELPH-IN wiki require that users are registered
+with the server and have write access to the pages they want to change
+(or create). The standing committee expects to send out instructions on
+how to augment participant summaries sometime in April (yes, 2005), but
+in case you are impatient to fill in information on your group, please
+contact info *at* delph-in.net.
