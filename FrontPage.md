@@ -6,9 +6,9 @@ further documentation and up-to-date information on aspects of
 installation or usage of DELPH-IN technology. Mostly to enforce some
 discipline among ourselves, these pages require that users are
 registered to the wiki server in order to obtain write access. Plese
-create a [WikiUserName](/WikiUserName) for yourself and contact
-info@delph-in.net to request write access. The developers do hope that
-active DELPH-IN users will contribute to these pages over time.
+create a [WikiName](WikiName) for yourself and contact info@delph-in.net
+to request write access. The developers do hope that active DELPH-IN
+users will contribute to these pages over time.
 
 # Components and Resources
 
