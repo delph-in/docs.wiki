@@ -18,7 +18,7 @@ Windows NT, generally \`hardened' (eliminating memory leakage,
 increasing robustness to exceptional situations, et al.), and extended
 in functionality and interfaces (including UniCode support, unknown word
 support, server and API library modes, lattice input, and initial MRS
-support); most of this work was done by Ulrich with some help from
+support); most of this work was done by Ulrich with help from
 [StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer) (of DFKI).
 As part of the EU-funded \[<http://www.project-deepthought.net/> Deep
 Thought\] project, Ulrich and Stephan later added support for
@@ -66,6 +66,58 @@ more detailed information on [PetEvolution](PetEvolution) at the source
 code level.
 
 # Compiling and Installing PET
+
+As of February 2005, there are no binary distributions of PET, and users
+should expect to compile their own executable files from source code
+(with the one exception of the flop binary for the older *main* and *oe*
+branches). Current PET development is always exclusively carried out on
+Linux (x86.32) environments, hence most (reasonably) recent
+distributions should work well. PET ports for Solaris (sparc, using gcc)
+and Windows (x86.32, using either [CygWin](/CygWin) or Borland C++) used
+to be available, and in principle any platform for which a suitable C++
+compiler is available (and for which external libraries used by PET
+exist) should allow successful compilation. Your mileage may vary.
+
+In order to compile PET with complete functionality, a number of
+external packages ([PetDependencies](PetDependencies)) need to be
+installed; in general, see the documentation for each of these packages,
+but some coarse instructions on versions that are known to work are
+available from the [PetDependencies](PetDependencies) page. Compiling
+without some of these packages should also be possible (giving up, for
+example, UniCode support, \[incr tsdb()\] integration, or the embedded
+MRS code), although these configurations have not been tested for quite
+some time. See the compile-time parameters -DICU, -DTSDBAPI, and -DECL).
+
+The current *main* source branch uses GNU autoconf and hence requires
+less manual configuration than earlier versions. For the *oe* branch, in
+order to compile the cheap parser executable, editing the Makefile in
+the cheap/ sub-directory will be needed. Near the top of the file are
+three variables that need to be adjusted to reflect the installation
+directories for [PetDependencies](PetDependencies) packages, e.g.
+
+      #
+      # site-specific directory settings
+      #
+      ICUROOT = /usr/local
+      ECLROOT = /usr/local
+      LKBROOT = /home/oe/src/delphin/lkb
+
+Once these settings corresponds to the local directory structure, the
+following should re-build the compiled library of MRS (Common-Lisp) code
+from the LKB (within the LKB directory tree, e.g. in
+lkb/lib/linux.x86.32 on Linux x86.32) and generate a link rmrs.h,
+pointing to the auto-generated header file for the library:
+
+      make mrs
+
+Watch compilation messages (from ECL and gcc) carefully and confirm that
+the library and header file were correctly built before moving on to
+compiling cheap itself:
+
+      make
+
+The latter step should result in a dynamically-linked binary cheap that
+implements the PET run-time parser.
 
 # Running PET
 
