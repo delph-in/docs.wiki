@@ -6,6 +6,14 @@ history. LKB developers will likely find this information most
 interesting, but it may also help some users to stay up-to-date on
 latest LKB development.
 
+# Detailed Development Log of Code Changes
+
+This page is intended as a relatively technical log of changes to the
+LKB source code, in a sense a condensed summary of the CVS revision
+history. LKB developers will likely find this information most
+interesting, but it may also help some users to stay up-to-date on
+latest LKB development.
+
 ## Fri Nov 26 15:16:31 GMT 2004
 
 Redwoods-Style MRS Banking::
@@ -36,7 +44,7 @@ Generation from Fragmented MRSs::
     encode a binary tree. generation from fragmented MRSs is triggered
     by fragmentp() of the input MRS to generation, then aims to extract
     *connected* fragments, generate from each individually, and
-    cross-multiply the resulting strings. new globals:
+    cross-multiply the resulting strings. new variables:
     \*semi-fragment-relations\* and \*fragment-start-symbols\*.
 
 Discovery of Orthographic Variants::
@@ -47,6 +55,63 @@ Discovery of Orthographic Variants::
     and ONSET and outputs an ordered list of (identifiers of) such
     lexical entries, with the additional information of whether or not
     they occur in \*duplicate-lex-ids\* (the ones following the colon in
-    variants.tab), i.e. are disabled for generation. new global:
+    variants.tab), i.e. are disabled for generation. new variable:
     \*orthographic-variants\* (a hash table relating such sets); new
-    functions: find-orthographic-variants(), orthographic-variants-p().
+    functions: find-orthographic-variants() and
+    orthographic-variants-p().
+
+MRS Internals::
+
+-   the scratch slot has been removed from the psoa structure (it was
+    unused, and the transfer component which had originally introduced
+    it no longer has a need for it). a new link slot was added to the
+    rel structure, jointly with support in the MRS reader and printer(s)
+    to support a LNK property on EPs, viz. a list of (token) identifiers
+    corresponding to this bit of MRS. the idea is the same as with
+    characterization' (i.e. the CFROM and CTO\` properties on EPs), but
+    in some set-ups (i.e. the XLE, [VerbMobil](/VerbMobil), YY) there is
+    no way of obtaining (or defining) character positions; new variable:
+    \*rel-link-feature\*. other minor changes to MRS internals include a
+    new variable \*mrs-equalp-ignored-roles\* to further parameterize
+    mrs-equalp() (i.e. allow an application to specify a set of roles to
+    be ignored for the test) and a means of color-coding individual EPs
+    in MRS HTML output, see changes in basemrs.lisp and interface.lisp.
+
+Minor LKB-Internal Changes::
+
+-   the edge structure now has an additional slot string to allow
+    recording the surface form associated to an edge explicitly, i.e. on
+    generator outputs. the cache in unpack-edge()! has been simplified
+    to no longer incur each unpacking failure (which was done
+    exclusively for accounting purposes) for each context that embeds an
+    edge; the effect is that some of the problematic items in generation
+    from the new Rondane corpus no longer cause apparent non-termination
+    in upacking (viz. where there are huge numbers of globally
+    inconsistent hypothesis in the forest as a result of the latest ERG
+    move to restrict the syntactic information associated to
+    punctuation).
+
+\[incr tsdb()\] Functionality::
+
+-   for PVM communication, a new variable \*pvm-encoding\* or additional
+    slot encoding on cpu definitions can be used to force a certain
+    encoding for \[incr tsdb()\] to client communication; for backwards
+    compatibility, the default is nil, in which case the encoding
+    continues to be determined by arbitrary environment factors, e.g.
+    value of LANG and -locale option on Lisp start-up. furthermore,
+    there is emerging support for an alternative Redwoods update mode,
+    looking for an exact match to the \`gold' target rather than using
+    discriminants; also, the stochastic experimentation tools have been
+    significantly extended to support scripting of series of experiments
+    and the type of set-up documented in the TLT04 paper (see
+    redwoods.lisp and maxent.lisp).
+
+Extension of Transfer Engine::
+
+-   the MRS rewrite engine has seen a couple of bug fixes and extensions
+    that are
+
+    all backwards-compatible (e.g. the addition of EQUAL and SUBSUME
+    flags) since its last release from the LOGON source code repository.
+    while this add-on component is still exclusively used within LOGON,
+    hope that there will be separate documentation at some point.
