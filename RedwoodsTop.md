@@ -145,4 +145,73 @@ configuration options.
 
 # Bibliography
 
+Following is a selection of publications on the creation and use of the
+Redwoods treebank.
+
+-   Oepen, Stephan, Kristina Toutanova, Stuart Shieber, Christopher
+    Manning,
+    -   Dan Flickinger and Thorsten Brants (2002).
+
+        \[<http://lingo.stanford.edu/pubs/oe/coling2002.ps> The LinGO
+        Redwoods Treebank: Motivation and Preliminary Applications\]. In
+        *Proceedings of the 19th International Conference on
+        Computational Linguistics (COLING 2002)*, Taipei, Taiwan (pages
+        1253-1257).
+-   Oepen, Stephan, Dan Flickinger, Kristina Toutanova, Christoper D.
+    Manning
+    -   (2002). \[<http://lingo.stanford.edu/pubs/oe/tlt02.pdf> LinGO
+        Redwoods. A Rich and Dynamic Treebank for HPSG\]. In
+        *Proceedings of The First Workshop on Treebanks and Linguistic
+        Theories (TLT 2002)*, Sozopol, Bulgaria.
+-   Toutanova, Kristina, Christoper D. Manning, Stephan Oepen (2002).
+    -   \[<http://www.stanford.edu/~krist/papers/Sozopol-Toutanova-2002.pdf>
+        Parse Ranking for a Rich HPSG Grammar\]. In *Proceedings of The
+        First Workshop on Treebanks and Linguistic Theories (TLT 2002)*,
+        Sozopol, Bulgaria.
+-   Kristina Toutanova and Christopher D. Manning (2002).
+    -   \[<http://nlp.stanford.edu/~manning/papers/conll02-35.pdf>
+        Feature Selection for a Rich HPSG Grammar Using Decision
+        Trees\]. In *Proceedings of the Sixth Conference on Natural
+        Language Learning (CoNLL 2002)*, Taipei, Taiwan.
+
 # Acknowledgements
+
+The Redwoods treebank has been under active development at the CSLI
+\[<http://lingo.stanford.edu/> LinGO Laboratory\] since sometime early
+in 2001. The annotation environment was built from the combination of
+the LKB tree comparison window (originally developed by Rob Malouf) and
+the \[incr tsdb()\] profiling tools; Stephan Oepen did the bulk of the
+Redwoods software development. Dan Flickinger, as the main developer of
+the ERG, has been an invaluable source of inspiration on the treebank
+design and has also been the main treebanker since Redwoods Second
+Growth. Chris Manning and Kristina Toutanova, and Stuart Shieber, as
+early adopters and consultants on the overall design of the resource and
+representations, have greatly influenced the evolution of the treebank
+and pioneered its use for stochastic parse selection. Ezra Callahan was
+the first annotator, constructing what has been released as the First
+Growth during a ten-week summer internship. John Beavers did the
+annotations of the new ecommerce sections. Francis Bond and his
+colleagues at the \[<http://www.kecl.ntt.co.jp/icl/mtg/> NTT Research
+Laboratory\] have been vigorous supporters, adapted the Redwoods
+approach for Japanese, and thus helped a lot in scaling up the
+technology. Marty Mayberry, Jason Baldridge, Alex Lascarides, and Miles
+Osborne, as active users of the ERG and Redwoods data, have provided
+crucial feedback on the representations and software and positively
+contributed to recent developments. Tim Baldwin, Emily M. Bender,
+Kathryn Campbell-Kibler, Ann Copestake, Rob Malouf, Rebecca Neil, Ivan
+Sag, Erik Velldal, and Tom Wasow have all helped through advice and
+productive critique in various stages of the project.
+
+The development of the Redwoods treebank was financed opportunistically
+from numerous sources, including multiple donations to CSLI from YY
+Technologies (Mountain View, CA), a CSLI Seeding Grant, the Stanford
+\[<http://symsys.stanford.edu/> Symbolic Systems Program\] (through
+multiple sponsored summer internships), the Commission of the European
+Community (through the \[<http://www.project-deepthought.net/>
+Deep-Thought\] project), Scottish Enterprise (through the
+\[<http://www.edinburghstanfordlink.org/projects/intro.html> ROSIE
+project\]), \[<http://www.ntt.co.jp/> Nippon Telegraph and Telephone
+Corporation (NTT)\] (through a sponsored research contract to the LinGO
+Laboratory), and the \[<http://www.emmtee.net/> Norwegian LOGON
+Initiative\] (through financial support to Dan Flickinger and Stephan
+Oepen).
