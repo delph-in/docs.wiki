@@ -53,9 +53,14 @@ Remain to do:
 
 -   Greek input in the "Parse..." window
 -   Greek characters in the title bars (an UTF-8-capable window manager
-    is probably enough to solve this problem)
+    is
+
+probably enough to solve this problem)
+
 -   Greek characters in the menus of the parse tree window (e.g.
-    specifying what rules or lexicon entries were used)
+    specifying
+
+what rules or lexicon entries were used)
 
 Note: this setup was working with Emacs 21.3 and Allegro Common Lisp
 6.2. After the change to ACL 7.0, it does not work as completely
