@@ -13,7 +13,7 @@
 
 ## Create User Accounts
 
--   Open a shell as user postgres. E.g. (Linux)
+-   \[Linux\] Open a shell as user postgres. E.g.
 
 <!-- -->
 
@@ -21,23 +21,25 @@
     [root@localhost]$ su postgres
     [postgres@localhost]$
 
--   Create a user (lexdb) who will manage the database:
+-   Create a database user lexdb who will manage the database. E.g.
+    \[Linux\]
 
-{{{\[postgres@localhost\]$ createuser --createdb --no-adduser -P lexdb
-Enter password for new user: Enter it again: CREATE USER}}}
+{{{\[postgres@localhost\]$ createuser -U postgres --createdb
+--no-adduser lexdb CREATE USER}}}
 
--   (Note: setting the password to lexdb will save bother later.)
+-   \[Optional\] If you wish to use password authentication add the -P
+    option.
 
 <!-- -->
 
 -   Create a user account for yourself (substitute your shell login for
-    USERNAME below):
+    USERNAME below). E.g. \[Linux\]
 
-{{{\[postgres@localhost\]$ createuser --no-createdb --no-adduser -P
-USERNAME Enter password for new user: Enter it again: CREATE USER}}}
+{{{\[postgres@localhost\]$ createuser -U postgres --no-createdb
+--no-adduser USERNAME CREATE USER}}}
 
--   (Note: setting the password to match the username will save bother
-    later.)
+-   \[Optional\] If you wish to use password authentication add the -P
+    option.
 
 ## SET ACCESS PRIVILEGES
 
@@ -45,14 +47,19 @@ USERNAME Enter password for new user: Enter it again: CREATE USER}}}
 
 -   Ensure the
     \[<http://www.postgresql.org/docs/7.4/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
-    access privilege configuration file\] $PGDATA/pg\_hba.conf contains
-    the following lines:
+    access privilege configuration file\] \[Linux\] $PGDATA/pg\_hba.conf
+    contains the following lines:
 
 {{{\# TYPE DATABASE USER IP-ADDRESS IP-MASK METHOD
 
-local all all md5 host all all 127.0.0.1 255.255.255.255 md5}}}
+local all all trust host all all 127.0.0.1 255.255.255.255 trust}}}
 
--   TCP/IP must be enabled. Uncomment the line for TCP/IP in
+-   \[Optional\] If you wish to use password authentication replace
+    trust with md5.
+
+<!-- -->
+
+-   TCP/IP must be enabled. Uncomment the line for TCP/IP in \[Linux\]
     $PGDATA/postgresql.conf so that it reads:
 
      tcpip\_socket = true
@@ -65,14 +72,20 @@ local all all md5 host all all 127.0.0.1 255.255.255.255 md5}}}
 ### PostgreSQL server on remote machine
 
 -   Allow remote access to the server by adding lines of the following
-    form to access privilege configuration file $PGDATA/pg\_hba.conf:
+    form to access privilege configuration file \[Linux\]
+    $PGDATA/pg\_hba.conf:
 
 host    all         all        IP\_ADDRESS    255.255.255.255     md5
 
--   TCP/IP must be enabled. Uncomment the line for TCP/IP in
+-   \[Optional\] If you wish to use password authentication replace
+    trust with md5.
+
+<!-- -->
+
+-   TCP/IP must be enabled. Uncomment the line for TCP/IP in \[Linux\]
     $PGDATA/postgresql.conf so that it reads:
 
-    -   tcpip\_socket = true
+     tcpip\_socket = true
 
 -   By default the server will run on port 5432. To use another port set
     the environment variable PGPORT.
