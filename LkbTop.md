@@ -34,7 +34,8 @@ topics:
 
 -   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor
 
--   \["LkbLexDB"\]: Setting up and using a lexical database (optional)
+-   [LkbLexDb](/LkbLexDb): Setting up and using a lexical database
+    (optional)
 
 -   [LkbSemi](/LkbSemi): SEM-I (Semantic Interface) support in the LKB
 
