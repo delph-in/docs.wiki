@@ -175,6 +175,12 @@ use of the Redwoods treebank.
     *Proceedings of the Sixth Conference on Natural Language Learning
     (CoNLL 2002)*, Taipei, Taiwan.
 
+-   Velldal, Erik, Stephan Oepen, and Dan Flickinger (2004).
+    \[<http://www.emmtee.net/bib/Vel:Oep:Fli:04.pdf> Paraphrasing
+    Treebanks for Stochastic Realization Ranking\]. In *Proceedings of
+    The Third Workshop on Treebanks and Linguistic Theories (TLT 2004)*,
+    Tuebingen, Germany.
+
 An overview presentation on many of the methodological aspects of the
 Redwoods initiative is available from
 \[<http://www.masda.vxu.se/~rics/TLT2003/doc/oepen.ps> an invited
