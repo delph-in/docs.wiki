@@ -27,6 +27,10 @@
         Engineering\] taught by
         \[<http://faculty.washington.edu/ebender> Emily Bender\]
 
+-   \[<http://www.ug.edu.gh/> University of Ghana, Accra\] course on
+
+    -   Introduction to Grammar Engineering (Lars Hellan)
+
 -   \[<http://www.ntnu.no/> NTNU Trondheim\] course on
 
     -   Introduction to Grammar Engineering (Ola Huseth and Dorothee
