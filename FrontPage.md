@@ -34,10 +34,10 @@ topics:
 
 -   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor
 
--   [LkbUserGroup](LkbUserGroup): Communication with LKb Developers and
+-   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
     Other Users
 
--   [LkbCourses](LkbCourses): Information on the Use of the LKb in
+-   [LkbCourses](LkbCourses): Information on the Use of the LKB in
     Teaching
 
 -   [LkbFaq](LkbFaq): Frequently Asked Questions
