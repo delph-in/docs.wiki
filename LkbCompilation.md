@@ -2,8 +2,8 @@
 
 This page details the procedure for compiling LKB source code in a
 suitable Common-Lisp environment. If you have a license for Allegro CL
-with CLIM or Macintosh Common Lisp (without CLIM), you can download the
-source files and compile the LKB yourself (including graphics). Using a
+with CLIM or Macintosh Common Lisp (*sans* CLIM), you can download the
+source files and compile the LKB yourself, including graphics. Using a
 range of other Lisps (see the list on the
 [LkbInstallation](LkbInstallation) page) is possible too, but then the
 default graphical user interface will not be available. However, recent
@@ -14,12 +14,12 @@ CLIM, and some source code is available for the Windows version of
 Allegro Common Graphics (rather than CLIM), but the port is incomplete
 and this will only be useful for someone who is experienced with Lisp
 and prepared to do substantial programming: please contact
-[AnnCopestake](AnnCopestake) some more details.
+[AnnCopestake](AnnCopestake) for some more details.
 
-When compiling the LKB in a Lisp without CLIM (which is not MCL), the
-system will operate in what is called *tty* mode, an ASCII-only
-environment that still provides access to most basic functionality. See
-the [LkbTty](/LkbTty) page for more information on *tty* mode.
+When compiling the LKB in a Lisp without CLIM (and not MCL), the system
+will operate in what is called *tty* mode, an ASCII-only environment
+that still allows access to most basic functionality. See the
+[LkbTty](/LkbTty) page for more information on *tty* mode.
 
 # Preparatory Steps
 
@@ -56,7 +56,7 @@ the process from within that directory should suffice) or expand the
 path values in these examples to full directory names relative to your
 system.
 
-      (load "general/loadup") 
+      (load "lkb/src/general/loadup") 
 
 There should be no error messages from this step. Next, request that the
 complete LKB code base be compiled:
