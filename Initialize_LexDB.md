@@ -12,7 +12,7 @@ database structures must then be initialized. For the purpose of these
 instructions assume the LexDB will be called erg with field definition
 file \~/erg/lexdb.fld (see [FieldMappings](FieldMappings)).
 
--   (Linux) At shell prompt:
+-   \[Linux\] At shell prompt:
 
 <!-- -->
 
@@ -23,7 +23,7 @@ file \~/erg/lexdb.fld (see [FieldMappings](FieldMappings)).
 (Note: to use a non-default character encoding modify script along the
 following lines: createdb -U lexdb -E EUC\_JP jap)
 
--   (Linux) Copy field mappings into new LexDB:
+-   \[Linux\] Copy field mappings into new LexDB:
 
 <!-- -->
 
@@ -158,7 +158,7 @@ with the following
 
 ## HOW TO update DB structure
 
-From the lexdb directory, load the updated import files. E.g. (Linux)
+From the lexdb directory, load the updated import files. E.g. \[Linux\]
 
 -    $ cd lexdb
          $ psql -f su-setup.sql -U postgres erg
