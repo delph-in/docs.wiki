@@ -16,12 +16,13 @@ and navigation through multiple feature structure incompatibilities, and
 creation of screen dumps in (for now) PostScript or !LaTeX formats.
 
 LUI is an application of the \[<http://yz-windows.sourceforge.net/> YZ
-Windows\] API, developed mainly by Woodley Packard who is also the main
-LUI developer (with LKB-side support from [StephanOepen](StephanOepen)).
+Windows\] API, developed mainly by [WoodleyPackard](/WoodleyPackard),
+who is also the main LUI developer (with LKB-side support by
+[StephanOepen](StephanOepen)).
 
 # Existing LUI Browsers
 
-= Obtaining and Running LUI =
+# Obtaining and Running LUI
 
 # Ongoing Development
 
