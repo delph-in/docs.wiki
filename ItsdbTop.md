@@ -1,6 +1,15 @@
 **Itsdb** is a hard to pronounce, powerful tool for profiling and
 treebanking.
 
+## Installation
+
+The automated installation procedure explained on the
+[LkbInstallation](LkbInstallation) page includes itsdb. To invoke itsdb
+if you've installed the system this way:
+
+       M-x lkb RET
+       M-x itsdb RET
+
 ## Treebanking
 
 ### Normalizing
