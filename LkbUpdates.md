@@ -49,4 +49,10 @@ and maintaining it.
 
 # MRS Rewrite System (Transfer Component)
 
+# Feature Structure Unfilling
+
+# Linguistic User Interface (LUI)
+
+# Linguistic Server Protocol (LSP)
+
 # Robust Minimal Recursion Semantics
