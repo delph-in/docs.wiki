@@ -105,7 +105,9 @@ call
 will activate external preprocessing. Try parsing a sentence and observe
 the results. Typically, the setting of \*sppp-application\* could be
 done as part of the globals.lsp in an LKB grammar, and calling
-initialize-sppp() might be done in the grammar load script.
+initialize-sppp() might be done in the grammar load script. To stop
+using SPPP (and go back to the default LKB-internal processing), use the
+function shutdown-sppp().
 
 # SPPP Debugging
 
