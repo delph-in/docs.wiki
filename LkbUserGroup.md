@@ -19,11 +19,11 @@ great deal of influence on LKB system design. As part of the EU
 The LKB appears to have a reasonably active user base with an estimated
 several hundred installations world-wide. Part of the LKB source code is
 used as a post-processor in the \[<http://www.delph-in.net/pet> PET\]
-run-time engine and for the creation of MRS representations derived from
-an LFG grammar (developed on the Xerox Linguistic Environment) in the
-Norwegian-English \[<http://www.emmtee.net> LOGON\] machine translation
-effort. Accordingly, there is a variety of channels that may be suited
-for communication regarding LKB matters.
+run-time engine (used by several active projects) and for the creation
+of MRS representations on top of the Xerox Linguistic Environment (XLE)
+in the \[<http://www.emmtee.net> LOGON\] machine translation effort.
+Accordingly, there is a variety of channels that may be suited for
+communication regarding LKB matters.
 
 # Communication with (LKB) Developers
 
