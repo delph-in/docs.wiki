@@ -9,8 +9,8 @@ ebender at u dot washington dot edu.
 
 # Details
 
--   \[<http://www.delph-in.net> Matrix web site\], includes publications
-    and a list of languages
+-   \[<http://www.delph-in.net/matrix> Matrix web site\], includes
+    publications and a list of languages
 
 -   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
     mailing list \]
