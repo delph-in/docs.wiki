@@ -27,7 +27,8 @@ following lines: createdb -U lexdb -E EUC\_JP jap)
 
 <!-- -->
 
-     $ psql -U lexdb nor
+     $ cd ~/erg
+     $ psql -U lexdb erg
     Welcome to psql 7.4.7, the PostgreSQL interactive terminal.
 
     Type:  \copyright for distribution terms
