@@ -145,8 +145,8 @@ configuration options.
 
 # Bibliography
 
-Following is a selection of publications on the creation and use of the
-Redwoods treebank.
+Following is an incomplete selection of publications on the creation and
+use of the Redwoods treebank.
 
 -   Oepen, Stephan, Kristina Toutanova, Stuart Shieber, Christopher
     Manning, Dan Flickinger, and Thorsten Brants (2002).
@@ -174,6 +174,11 @@ Redwoods treebank.
     Selection for a Rich HPSG Grammar Using Decision Trees\]. In
     *Proceedings of the Sixth Conference on Natural Language Learning
     (CoNLL 2002)*, Taipei, Taiwan.
+
+An overview presentation on many of the methodological aspects of the
+Redwoods initiative is available from
+\[<http://www.masda.vxu.se/~rics/TLT2003/doc/oepen.ps> an invited
+presentation\] at the 2003 Treebanks and Linguistic Theories workshop.
 
 # Acknowledgements
 
