@@ -20,3 +20,6 @@ users will contribute to these pages over time.
 
 -   [PetTop](PetTop): Platform for Experimentation with efficient HPSG
     processing Techniques (PET)
+
+-   [MatrixTop](MatrixTop): Starter-Kit for rapid prototyping of
+    LKB-compatible precision grammars
