@@ -7,7 +7,7 @@ have access to one of the hard- and software configurations for which
 ready-to-run binaries are provided or need to compile the sources
 because they have code of their own that requires interation with the
 LKB, we recommend you start out with a binary installation. It will be
-easier to set up and run. The entire LKB software is
+easier to set up and run. The complete LKB software is
 \[<http://www.opensource.org/> Open Source\], see the
 [LkbLicense](/LkbLicense) page for details. Users running a precompiled
 binary may choose to install the source code too, of course, for example
@@ -198,16 +198,16 @@ Also see the [LkbFaq](LkbFaq) page (once we get around to creating one).
 For additional information on obtaining, installing, and running the
 LKB, see:
 
--   [LkbEmacs](LkbEmacs): Intructions on interfacing the LKB to the
-    emacs(1) editor;
+-   [LkbEmacs](LkbEmacs): Intructions on Interfacing the LKB to the
+    emacs(1) Editor;
 
--   [LkbCompilation](LkbCompilation): Compiling the LKB source code (in
-    various Lisps);
+-   [LkbCompilation](LkbCompilation): Compiling the LKB Source Code (in
+    Various Lisps);
 
--   [LkbFaq](LkbFaq): Frequently Asked Questions related to using the
+-   [LkbFaq](LkbFaq): Frequently Asked Questions Related to Using the
     LKB;
 
--   [LkbLexDb](/LkbLexDb): Setting up and using a lexical database
+-   [LkbLexDb](/LkbLexDb): Setting up and Using a Lexical Database
     (optional); and
 
--   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional).
+-   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional).
