@@ -141,6 +141,6 @@ Should the sppp() call not return, then most likely the preprocessor is
 not including a trailing formfeed to terminate its output. In case the
 function does return but reports errors, e.g. problems parsing the XML,
 then inspect the value of the global variable \*sppp-input-buffer\* to
-confirm the output from the external process actually confirms to the
+confirm the output from the external process actually adheres to the
 SPPP protocol. Should everything else fail, consult the source code in
 sppp.lsp, which is in the same directory as the fake sppp script.
