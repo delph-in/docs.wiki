@@ -24,14 +24,20 @@ Start the LKB in Emacs.
 
 In your Emacs startup file, add the following settings:
 
+    ;; Sets character set to greek-iso8859-7, and coding system to greek-iso-8bit
+    ;; Also sets a default input method (Greek)
     (set-language-environment 'Greek)
     (set-default-coding-systems 'mule-utf-8)
-    (setq fi:common-lisp-image-arguments (list "-locale" "el_GR.utf8"))
+    (unless (boundp 'fi:common-lisp-image-arguments)
+      (setq fi:common-lisp-image-arguments nil))
+    (setq fi:common-lisp-image-arguments
+          (nconc (list "-locale" "el_GR.utf8") fi:common-lisp-image-arguments))
 
-The first line sets most required values. The second one changes some
-settings (the default in the Greek language environment is ISO-8859-7,
-not UTF-8) so that the grammar and test files are read with the correct
-encoding. The last line tells Allegro Common Lisp to use Greek.
+The first line sets most required values. The second one changes the
+default coding systems (the default in the Greek language environment is
+ISO-8859-7, not UTF-8) so that the grammar and test suite files are read
+with the correct encoding. The remaining lines tells Allegro Common Lisp
+to use Greek.
 
 At the end of lkb/globals.lsp, add the following:
 
@@ -47,7 +53,8 @@ characters) in the chart window, parse tree windows, etc.
 
 For other languages, the settings are probably analogous: choose an
 appropriate language environment in Emacs, and choose the appropriate
-file coding system.
+file coding system (if it is different from the default in the language
+environment - see M-x describe-language-environment).
 
 Remain to do:
 
