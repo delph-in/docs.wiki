@@ -1,0 +1,12 @@
+Ceci est un index de toutes les pages dans ce wiki
+
+Voir également :
+
+-   [IndexMot](IndexMot) -- un index permuté de toutes les occurences
+    d'un mot dans les titres
+
+-   [NavigationSite](NavigationSite) -- autres schémas d'indexation
+
+------------------------------------------------------------------------
+
+[TitleIndex](TitleIndex)
