@@ -38,6 +38,8 @@ topics:
 
 -   [LkbSemi](/LkbSemi): SEM-I (Semantic Interface) support in the LKB
 
+-   [LkbOwl](/LkbOwl): Interfacing the LKB to an (OWL) ontology
+
 -   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional)
 
 -   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
