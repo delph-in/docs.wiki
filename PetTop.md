@@ -1,0 +1,64 @@
+# Overview
+
+The PET system for efficient processing of unification based grammars is
+an industrial strength implementation of the typed feature structure
+formalism used in DELPH-IN grammars. PET reads the exact same source
+files (modulo some configuration options) as the
+\[<http://www.delph-in.net/lkb/> LKB\] grammar development environment
+and produces identical results. In a nutshell, PET can be viewed as a
+high-efficiency batch processing and application delivery engine, while
+the LKB mainly targets interactive grammar development.
+
+PET was originally developed by [UlrichCallmeier](/UlrichCallmeier) at
+DFKI GmbH and Saarland University, and some of its design is documented
+in his 2001 \[<http://www.coli.uni-sb.de/~uc/thesis/thesis.pdf> MSc
+thesis\]. The software subsequently served to build a commercial email
+auto response product (by YY Technologies, Mountain View, CA), ported to
+Windows NT, generally \`hardened' (eliminating memory leakage,
+increasing robustness to exceptional situations, et al.), and extended
+in functionality and interfaces (including [UniCode](/UniCode) support,
+server and API library mode, lattice input, and initial MRS support);
+most of this work was done by Ulrich with some help from
+[StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer) (of DFKI
+GmbH). As part of the EU-funded \[<http://www.project-deepthought.net/>
+Deep Thought\] project, Ulrich and Stephan later added (a) support for
+subsumption-based ambiguity factoring (giving a significant improvement
+in parsing efficiency for long inputs), (b) facilities to rank alternate
+parses according to a statistical ([MaxEnt](/MaxEnt)) parse selection
+model (which, typically, one would obtain using the Redwoods tools and a
+hand-constructed treebank), and (c) the ability to compile in the
+(Common-Lisp) MRS code base also used in the LKB, thus enableing output
+of MRSs in various standard formats.
+
+Towards the end of 2003, Ulrich retired from active PET development, and
+Bernd has since been the main developers (with occassional help from
+others, specifically [FrederikFouvry](FrederikFouvry) of Saarland
+University and Stephan, still). PET has seen a range of substantial
+additions in functionality since, including the ability to add (leaf)
+types at run-time and an XML-based input format that generalizes the
+lattice-oriented YY input mode.
+
+# Obtaining and Installing
+
+As of February 2005, PET distributions still somewhat reflect its
+development history, and there are three branches of source code (in
+principle) available to users: the *main*
+\[<http://www.dfki.de/~kiefer/pet-0.99.7.tar.gz> branch\] (maintained by
+Bernd) is the current head revision and includes all of the latest code
+additions, a branch called *stable* preserves the state as of November
+2003 (for the transitory phase), and a branch called called *oe*
+(maintained by Stephan) provides some conservative extension over
+*stable* but does not included any of the more recent additions.
+\[<http://www.delph-in.net/ftp/pet/> Source snapshots\] of the latter
+two branches are available, but users are encouraged to migrate to the
+*main* revision. We plan to further consolidate branches and eventually
+have all PET users work off the head revision. For the time being,
+development of the German and Japanese grammars is against the *main*
+version of PET already, while the ERG continues to be developed on the
+*oe* branch for a little while; although in principle, all versions
+implement the same formalism, individual grammars may take advantage of
+facilities only available in specific PET revisions. Hence, we suggest
+users to choose appropriately, but encourage all new users to start off
+from the *main* branch.
+
+# Tips and Tricks
