@@ -71,7 +71,7 @@ character to terminate the XML document returned by the preprocessor.
 Following is an example input
 
       <?xml version="1.0" encoding="utf-8"?>
-      <text>kim sleeps in the house</text>
+      <text>kim sleeps</text>
       ^L
 
 Note that the formfeed characters sent to the preprocessor input and
