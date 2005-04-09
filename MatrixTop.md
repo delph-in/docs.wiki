@@ -15,9 +15,10 @@ ebender at u dot washington dot edu.
 -   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
     mailing list \]
 
--   Matrix-based multilingual grammar engineering
-    \[<http://courses.washington.edu/ling471> course\] at the University
-    of Washington.
+-   Matrix-based multilingual grammar engineering at the University of
+    Washington. \[<http://courses.washington.edu/ling471> 2004 course,
+    Matrix v0.7\] \[<http://courses.washington.edu/ling567> 2005 course,
+    Matrix v0.8\]
 
 -   The Matrix is a key component of the
     \[<http://depts.washington.edu/uwcl/Montage> Montage\] toolkit
