@@ -19,11 +19,12 @@
         Practical Grammar Engineering Using HPSG\] (Frederik Fouvry,
         Petter Haugereid, Valia Kordoni, and Melanie Siegel)
 
--   \[<http://www.washington.edu/> University of Washington\] course on
+-   \[<http://www.washington.edu/> University of Washington\] courses on
 
     -   \[<http://courses.washington.edu/ling471/> Multilingual Grammar
-        Engineering\] (\[<http://faculty.washington.edu/ebender> Emily
-        Bender\])
+        Engineering, 2004\] \[<http://courses.washington.edu/ling567>
+        Multilingual Grammar Engineering, 2005\]
+        (\[<http://faculty.washington.edu/ebender> Emily Bender\])
 
 -   \[<http://www.ug.edu.gh/> University of Ghana, Accra\] course on
 
