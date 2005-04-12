@@ -13,30 +13,25 @@
 
 ## Create User Accounts
 
--   \[Linux\] Open a shell as user postgres. E.g.
+-   Ensure there exists a database user postgres with superuser
+    privileges.
 
-<!-- -->
+-   As the superuser, create a database user lexdb who will manage the
+    database. E.g.
 
-    [user@localhost]$ su
-    [root@localhost]$ su postgres
-    [postgres@localhost]$
-
--   Create a database user lexdb who will manage the database. E.g.
-    \[Linux\]
-
-{{{\[postgres@localhost\]$ createuser -U postgres --createdb
---no-adduser lexdb CREATE USER}}}
+{{{ $ createuser -U postgres --createdb --no-adduser lexdb CREATE
+USER}}}
 
 -   \[Optional\] If you wish to use password authentication add the -P
     option.
 
 <!-- -->
 
--   Create a user account for yourself (substitute your shell login for
-    USERNAME below). E.g. \[Linux\]
+-   As the superuser, create a user account for yourself (substitute
+    your shell login for USERNAME below). E.g.
 
-{{{\[postgres@localhost\]$ createuser -U postgres --no-createdb
---no-adduser USERNAME CREATE USER}}}
+{{{ $ createuser -U postgres --no-createdb --no-adduser USERNAME CREATE
+USER}}}
 
 -   \[Optional\] If you wish to use password authentication add the -P
     option.
