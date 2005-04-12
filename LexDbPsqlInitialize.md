@@ -43,11 +43,17 @@ USER}}}
 -   Ensure the
     \[<http://www.postgresql.org/docs/7.4/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
     access privilege configuration file\] \[Linux\] $PGDATA/pg\_hba.conf
-    contains the following lines:
+    is set appropriately. E.g.
 
-{{{\# TYPE DATABASE USER IP-ADDRESS IP-MASK METHOD
+    -   \[PostgreSQL 7\] {{{\# TYPE DATABASE USER IP-ADDRESS IP-MASK
+        METHOD
 
 local all all trust host all all 127.0.0.1 255.255.255.255 trust}}}
+
+-   \[PostgreSQL 8\] {{{\# TYPE DATABASE USER CIDR-ADDRESS METHOD
+
+local all all trust host all all 127.0.0.1/32 trust host all all ::1/128
+trust}}}
 
 -   \[Optional\] If you wish to use password authentication replace
     trust with md5.
