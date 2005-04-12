@@ -48,7 +48,8 @@ USER}}}
     -   \[PostgreSQL 7\] {{{\# TYPE DATABASE USER IP-ADDRESS IP-MASK
         METHOD
 
-local all all trust host all all 127.0.0.1 255.255.255.255 trust}}}
+local all all trust host all all 127.0.0.1 255.255.255.255 trust host
+all all ::1 ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff trust}}}
 
 -   \[PostgreSQL 8\] {{{\# TYPE DATABASE USER CIDR-ADDRESS METHOD
 
