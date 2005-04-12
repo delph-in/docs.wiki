@@ -22,7 +22,7 @@
     privileges.
 
 -   As the superuser, create a database user lexdb who will manage the
-    database. E.g.
+    database:
 
     -   {{{ $ createuser -U postgres --createdb --no-adduser lexdb
 
@@ -34,7 +34,7 @@ CREATE USER}}}
 <!-- -->
 
 -   As the superuser, create a user account for yourself (substitute
-    your shell login for USERNAME below). E.g.
+    your shell login for USERNAME below):
 
     -   {{{ $ createuser -U postgres --no-createdb --no-adduser USERNAME
 
@@ -70,19 +70,19 @@ trust}}}
 ### PostgreSQL server on remote machine
 
 -   Allow remote access to the server by adding lines of the following
-    form (replace IP\_ADDRESS with the actual numbers) to your
-    pg\_hba.conf file:
+    form to your pg\_hba.conf file (replace IP\_ADDRESS with the actual
+    numbers):
 
-host    all         all         IP\_ADDRESS/32          md5
+    -   host    all         all         IP\_ADDRESS/32          md5
 
--   You should require password authentication for remote access.
+    -   You should require password authentication for remote access.
 
 <!-- -->
 
 -   On a PostgreSQL 7 server, TCP/IP must be enabled. Uncomment the line
     for TCP/IP in the postgresql.conf file so that it reads:
 
-     tcpip\_socket = true
+    -   tcpip\_socket = true
 
 -   On a PostgreSQL 8 server, remote machines will not be able to
     connect unless you modify listen\_addresses in the postgresql.conf
