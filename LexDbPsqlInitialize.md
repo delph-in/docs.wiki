@@ -9,6 +9,11 @@
 
 -   Configure access privileges.
 
+-   By default the server will run on port 5432. To use another port set
+    the PSQL
+    \[<http://www.postgresql.org/docs/7.4/interactive/libpq-envars.html>
+    environment variable\] PGPORT.
+
 -   Restart PostgreSQL server.
 
 ## Create User Accounts
@@ -19,8 +24,9 @@
 -   As the superuser, create a database user lexdb who will manage the
     database. E.g.
 
-{{{ $ createuser -U postgres --createdb --no-adduser lexdb CREATE
-USER}}}
+    -   {{{ $ createuser -U postgres --createdb --no-adduser lexdb
+
+CREATE USER}}}
 
 -   \[Optional\] If you wish to use password authentication add the -P
     option.
@@ -30,8 +36,9 @@ USER}}}
 -   As the superuser, create a user account for yourself (substitute
     your shell login for USERNAME below). E.g.
 
-{{{ $ createuser -U postgres --no-createdb --no-adduser USERNAME CREATE
-USER}}}
+    -   {{{ $ createuser -U postgres --no-createdb --no-adduser USERNAME
+
+CREATE USER}}}
 
 -   \[Optional\] If you wish to use password authentication add the -P
     option.
@@ -42,16 +49,10 @@ USER}}}
 
 -   Ensure the
     \[<http://www.postgresql.org/docs/7.4/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
-    access privilege configuration file\] \[Linux\] $PGDATA/pg\_hba.conf
-    is set appropriately. E.g.
+    access privilege configuration file\] pg\_hba.conf is set
+    appropriately. E.g.
 
-    -   \[PostgreSQL 7\] {{{\# TYPE DATABASE USER IP-ADDRESS IP-MASK
-        METHOD
-
-local all all trust host all all 127.0.0.1 255.255.255.255 trust host
-all all ::1 ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff trust}}}
-
--   \[PostgreSQL 8\] {{{\# TYPE DATABASE USER CIDR-ADDRESS METHOD
+    -   {{{\# TYPE DATABASE USER CIDR-ADDRESS METHOD
 
 local all all trust host all all 127.0.0.1/32 trust host all all ::1/128
 trust}}}
@@ -61,33 +62,29 @@ trust}}}
 
 <!-- -->
 
--   TCP/IP must be enabled. Uncomment the line for TCP/IP in \[Linux\]
-    $PGDATA/postgresql.conf so that it reads:
+-   On a PostgreSQL 7 server, TCP/IP must be enabled. Uncomment the line
+    for TCP/IP in your postgresql.conf file so that it reads:
 
      tcpip\_socket = true
-
--   By default the server will run on port 5432. To use another port set
-    the PSQL
-    \[<http://www.postgresql.org/docs/7.4/interactive/libpq-envars.html>
-    environment variable\] PGPORT.
 
 ### PostgreSQL server on remote machine
 
 -   Allow remote access to the server by adding lines of the following
-    form to access privilege configuration file \[Linux\]
-    $PGDATA/pg\_hba.conf:
+    form (replace IP\_ADDRESS with the actual numbers) to your
+    pg\_hba.conf file:
 
-host    all         all        IP\_ADDRESS    255.255.255.255     md5
+host    all         all         IP\_ADDRESS/32          md5
 
--   \[Optional\] If you wish to use password authentication replace
-    trust with md5.
+-   You should require password authentication for remote access.
 
 <!-- -->
 
--   TCP/IP must be enabled. Uncomment the line for TCP/IP in \[Linux\]
-    $PGDATA/postgresql.conf so that it reads:
+-   On a PostgreSQL 7 server, TCP/IP must be enabled. Uncomment the line
+    for TCP/IP in the postgresql.conf file so that it reads:
 
      tcpip\_socket = true
 
--   By default the server will run on port 5432. To use another port set
-    the environment variable PGPORT.
+-   On a PostgreSQL 8 server, remote machines will not be able to
+    connect unless you modify listen\_addresses in the postgresql.conf
+    file. (The value takes the form of a comma-separated list of host
+    names and/or numeric IP addresses.)
