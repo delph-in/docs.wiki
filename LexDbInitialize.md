@@ -18,7 +18,7 @@ file \~/erg/lexdb.fld (see [LexDbFieldMappings](LexDbFieldMappings)).
 
      $ cd ~/lkb/lexdb
      $ chmod u+x install-lexdb.sh
-     $ ./install-lexdb.sh erg ~/erg/lexdb.fld
+     $ bash install-lexdb.sh erg ~/erg/lexdb.fld
 
 (Note: to use a non-default character encoding modify script along the
 following lines: createdb -U lexdb -E EUC\_JP jap)
