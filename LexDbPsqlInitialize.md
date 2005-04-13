@@ -75,7 +75,8 @@ trust}}}
 
     -   host    all         all         IP\_ADDRESS/32          md5
 
-    -   You should require password authentication for remote access.
+    -   It is advisable to require password authentication (ie. md5
+        instead of trust) for remote access.
 
 <!-- -->
 
