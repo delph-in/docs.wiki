@@ -46,7 +46,8 @@
 
 -mrs\[=mode\]::
 
--   compute MRS semantics (in specified mode)
+-   compute MRS semantics (in specified mode) modes are mrs (default);
+    rmrs (rmrs as text); xml (rmrs as xml)
 
 -no-filter::
 
@@ -86,7 +87,8 @@
 
 -comment-passthrough\[=1\]::
 
--   allow input comments (-1 to suppress output)
+-   allow input comments (-1 to suppress output) comments are marked by
+    a "\#" or "//" at the start of a line
 
 -server\[=n\]::
 
