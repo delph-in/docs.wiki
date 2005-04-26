@@ -38,6 +38,9 @@ topics:
 
 -   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor;
 
+-   [LkbLexDb](/LkbLexDb): Using the lexical database machinery to build
+    and maintain large lexicons;
+
 -   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
     Other Users;
 
