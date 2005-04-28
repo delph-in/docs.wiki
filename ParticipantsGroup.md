@@ -1,3 +1,9 @@
+-   [LarsAhrenberg](/LarsAhrenberg)
+
+-   [ToniBadia](/ToniBadia)
+
+-   [SergioBalari](/SergioBalari)
+
 -   [TimBaldwin](TimBaldwin)
 
 -   [EmilyBender](EmilyBender)
@@ -38,6 +44,8 @@
 
 -   [JanToreLonning](/JanToreLonning)
 
+-   [MontserratMarimon](/MontserratMarimon)
+
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
@@ -64,6 +72,10 @@
 
 -   [HansUszkoreit](HansUszkoreit)
 
+-   [EnricVallduvi](/EnricVallduvi)
+
 -   [ErikVelldal](ErikVelldal)
 
 -   [BenjaminWaldron](BenjaminWaldron)
+
+-   [YiZhang](YiZhang)
