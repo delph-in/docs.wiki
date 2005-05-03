@@ -43,6 +43,11 @@ Note that the choice of -prefix during ICU installation needs to be
 reflected as the value of the ICUROOT variable in Makefile settings when
 building PET (at least for the *oe* branch).
 
+For **debian** based distributions, the following puts the libraries
+where pet can find them:
+
+    sudo apt-get install libicu28-dev
+
 # \[incr tsdb()\] Integration
 
 The \[incr tsdb()\] \[<http://www.delph-in.net/itsdb/> Competence and
@@ -129,4 +134,16 @@ must later be used as the ECLROOT variable in PET Makefile settings.
 
 # Boost C++ Libraries
 
+For **debian** based distributions, the following puts the libraries
+where pet can find them:
+
+    sudo apt-get install libboost-graph-dev 
+
 # Apache Xerces XML Parser
+
+For **debian** based distributions, the following installs the
+libraries:
+
+    sudo apt-get install libxerces26-dev
+
+Configure pet with ./configure --with-xml=/usr/lib.
