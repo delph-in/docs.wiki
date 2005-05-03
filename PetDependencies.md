@@ -44,7 +44,7 @@ reflected as the value of the ICUROOT variable in Makefile settings when
 building PET (at least for the *oe* branch).
 
 For **debian** based distributions, the following puts the libraries
-where pet can find them:
+where cheap can find them:
 
     sudo apt-get install libicu28-dev
 
@@ -95,6 +95,15 @@ ${HOME}/delphin/lkb/. For futher information on installing the LKB and
 pages, where more detailed instructions should become available over
 time.
 
+**NOTE:** Currently the lkb libraries are distributed for both 32 and 64
+bit linuxes. This means that the relevant files are in:
+
+    lkb/lib/linux.x86.32
+    lkb/lib/linux.x86.64
+
+However cheap looks for them in lkb/lib/linux. You may need to symbolic
+link the relevant libraries to compile cheap.
+
 # Embedded Common-Lisp and MRS Output
 
 For PET to output MRSs in various formats, the current solution is to
@@ -135,7 +144,7 @@ must later be used as the ECLROOT variable in PET Makefile settings.
 # Boost C++ Libraries
 
 For **debian** based distributions, the following puts the libraries
-where pet can find them:
+where flop can find them:
 
     sudo apt-get install libboost-graph-dev 
 
