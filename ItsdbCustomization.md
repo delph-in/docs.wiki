@@ -1,6 +1,6 @@
 Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
-## The {{{.tsdbrc}}} file
+## The .tsdbrc file
 
 -   To make treebanking faster:
 
