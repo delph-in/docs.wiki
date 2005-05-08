@@ -95,15 +95,15 @@ ${HOME}/delphin/lkb/. For futher information on installing the LKB and
 pages, where more detailed instructions should become available over
 time.
 
-**NOTE:** Currently the lkb libraries are distributed for both 32 and 64
-bit linuxes. This means that the relevant files are in:
+*NOTE:* Since late in 2004, the LKB libraries are provided for both 32-
+and 64-bit architectures. This means that the relevant files are in:
 
     lkb/lib/linux.x86.32/
     lkb/lib/linux.x86.64/
 
-However, the version of cheap from the PET *main* branch looks for them
-in lkb/lib/linux/. You may need to symbolic link the relevant libraries
-to compile cheap.
+However, the version of cheap from the PET *main* branch for the time
+being still looks for them in lkb/lib/linux/. You may need to symbolic
+link the relevant libraries to compile cheap.
 
 # Embedded Common-Lisp and MRS Output
 
