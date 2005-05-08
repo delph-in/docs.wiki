@@ -98,11 +98,12 @@ time.
 **NOTE:** Currently the lkb libraries are distributed for both 32 and 64
 bit linuxes. This means that the relevant files are in:
 
-    lkb/lib/linux.x86.32
-    lkb/lib/linux.x86.64
+    lkb/lib/linux.x86.32/
+    lkb/lib/linux.x86.64/
 
-However cheap looks for them in lkb/lib/linux. You may need to symbolic
-link the relevant libraries to compile cheap.
+However, the version of cheap from the PET *main* branch looks for them
+in lkb/lib/linux/. You may need to symbolic link the relevant libraries
+to compile cheap.
 
 # Embedded Common-Lisp and MRS Output
 
@@ -143,12 +144,18 @@ must later be used as the ECLROOT variable in PET Makefile settings.
 
 # Boost C++ Libraries
 
+In addition to the above, the *main* branch of PET requires also the
+Boost C++ libraries to compile the flop grammar preprocessor.
+
 For **debian** based distributions, the following puts the libraries
 where flop can find them:
 
     sudo apt-get install libboost-graph-dev 
 
 # Apache Xerces XML Parser
+
+In addition to the above, the *main* branch of PET requires also the
+Apache Xerces XML Parser to compile the cheap parser.
 
 For **debian** based distributions, the following installs the
 libraries:
