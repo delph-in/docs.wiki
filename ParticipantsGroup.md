@@ -8,7 +8,9 @@
 
 -   [EmilyBender](EmilyBender)
 
--   [FrancisBond](FrancisBond) (confirmed)
+-   [FrancisBond](FrancisBond)
+
+    -   (confirmed)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -70,7 +72,9 @@
 
 -   [JesseTseng](JesseTseng)
 
--   [TestUser](/TestUser) (confirmed)
+-   [TestUser](/TestUser)
+
+    -   (confirmed)
 
 -   [HansUszkoreit](HansUszkoreit) (confirmed)
 
