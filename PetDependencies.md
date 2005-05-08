@@ -43,8 +43,8 @@ Note that the choice of -prefix during ICU installation needs to be
 reflected as the value of the ICUROOT variable in Makefile settings when
 building PET (at least for the *oe* branch).
 
-For **debian** based distributions, the following puts the libraries
-where cheap can find them:
+For Debian-based distributions, the following puts the libraries where
+cheap can find them:
 
     sudo apt-get install libicu28-dev
 
@@ -96,14 +96,11 @@ pages, where more detailed instructions should become available over
 time.
 
 *NOTE:* Since late in 2004, the LKB libraries are provided for both 32-
-and 64-bit architectures. This means that the relevant files are in:
-
-    lkb/lib/linux.x86.32/
-    lkb/lib/linux.x86.64/
-
-However, the version of cheap from the PET *main* branch for the time
-being still looks for them in lkb/lib/linux/. You may need to symbolic
-link the relevant libraries to compile cheap.
+and 64-bit architectures. This means that the relevant files are in
+lkb/lib/linux.x86.32/ and lkb/lib/linux.x86.64/, respectively. However,
+the version of cheap from the PET *main* branch for the time being still
+looks for them in lkb/lib/linux/. You may need to symbolic link the
+relevant libraries to compile cheap.
 
 # Embedded Common-Lisp and MRS Output
 
@@ -147,19 +144,20 @@ must later be used as the ECLROOT variable in PET Makefile settings.
 In addition to the above, the *main* branch of PET requires also the
 Boost C++ libraries to compile the flop grammar preprocessor.
 
-For **debian** based distributions, the following puts the libraries
-where flop can find them:
+For Debian-based distributions, the following puts the libraries where
+flop can find them:
 
-    sudo apt-get install libboost-graph-dev 
+      sudo apt-get install libboost-graph-dev 
 
 # Apache Xerces XML Parser
 
 In addition to the above, the *main* branch of PET requires also the
 Apache Xerces XML Parser to compile the cheap parser.
 
-For **debian** based distributions, the following installs the
-libraries:
+For Debian-based distributions, the following installs the libraries:
 
-    sudo apt-get install libxerces26-dev
+      sudo apt-get install libxerces26-dev
 
-Configure pet with ./configure --with-xml=/usr/lib.
+Then configure PET with:
+
+      ./configure --with-xml=/usr/lib
