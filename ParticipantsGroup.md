@@ -8,7 +8,7 @@
 
 -   [EmilyBender](EmilyBender)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (confirmed)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -20,7 +20,7 @@
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (confirmed)
 
 -   [FrederikFouvry](FrederikFouvry)
 
@@ -30,27 +30,29 @@
 
 -   [JeffGood](JeffGood)
 
+-   [TakaoGunji](/TakaoGunji) (confirmed)
+
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
 
 -   [BerndKiefer](BerndKiefer)
 
--   [JonBokKim](/JonBokKim)
+-   [JongBokKim](JongBokKim)
 
--   [ValiaKordoni](ValiaKordoni)
+-   [ValiaKordoni](ValiaKordoni) (confirmed)
 
 -   [AlexLascarides](AlexLascarides)
 
 -   [JanToreLonning](/JanToreLonning)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (confirmed)
 
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
 
--   [StephanOepen](StephanOepen)
+-   [StephanOepen](StephanOepen) (confirmed)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -68,9 +70,9 @@
 
 -   [JesseTseng](JesseTseng)
 
--   [TestUser](/TestUser)
+-   [TestUser](/TestUser) (confirmed)
 
--   [HansUszkoreit](HansUszkoreit)
+-   [HansUszkoreit](HansUszkoreit) (confirmed)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
