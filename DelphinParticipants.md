@@ -38,6 +38,9 @@ Committee.
 -   [DelphinOslo](DelphinOslo): Machine Translation Research Group (Oslo
     University, Norway)
 
+-   [DelphinLinkoeping](DelphinLinkoeping): Natural Language Processing
+    Laboratory (Linköping University, Sweden)
+
 -   [DelphinLisbon](DelphinLisbon): NLX Group (University of Lisbon,
     Portugal)
 
@@ -50,11 +53,17 @@ Committee.
 -   [DelphinSussex](DelphinSussex): School of Informatics (University of
     Sussex, UK)
 
+-   [DelphinKobe](DelphinKobe): Shoin Institute for Linguistic Sciences
+    (Kobe Shoin Graduate School, Japan)
+
 -   [DelphinWashington](DelphinWashington): The Tree House (University
     of Washington, US)
 
 -   [DelphinTokyo](DelphinTokyo): Tsujii Laboratory (University of
     Tokyo, Japan)
+
+-   [DelphinBarcelona](DelphinBarcelona): Universitat Pompeu Fabra &
+    Universitat Autònoma de Barcelona (Spain)
 
 Initially, most of the site-specific pages do *not* exist (or are
 empty), i.e. wait for someone from the site to create the page and
