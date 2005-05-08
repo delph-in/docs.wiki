@@ -1,3 +1,10 @@
+The following is the list of people invited for the first DELPH-IN
+meeting, August 18 - 20, 2005, in Lisbon. At the same time, this page
+provides the access control list for private pages in the DELPH-IN Wiki,
+hence annotations to individual participants need to go on a separate
+line (and not be prefixed with an asterisk), so as to not interfere with
+access control.
+
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [ToniBadia](/ToniBadia)
@@ -10,7 +17,7 @@
 
 -   [FrancisBond](FrancisBond)
 
-    -   (confirmed)
+    -   (confirmed, full meeting)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -22,7 +29,9 @@
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [DanFlickinger](DanFlickinger) (confirmed)
+-   [DanFlickinger](DanFlickinger)
+
+    -   (confirmed, full meeting)
 
 -   [FrederikFouvry](FrederikFouvry)
 
@@ -32,7 +41,9 @@
 
 -   [JeffGood](JeffGood)
 
--   [TakaoGunji](/TakaoGunji) (confirmed)
+-   [TakaoGunji](/TakaoGunji)
+
+    -   (confirmed)
 
 -   [PetterHaugereid](PetterHaugereid)
 
@@ -42,19 +53,25 @@
 
 -   [JongBokKim](JongBokKim)
 
--   [ValiaKordoni](ValiaKordoni) (confirmed)
+-   [ValiaKordoni](ValiaKordoni)
+
+    -   (confirmed)
 
 -   [AlexLascarides](AlexLascarides)
 
 -   [JanToreLonning](/JanToreLonning)
 
--   [MontserratMarimon](/MontserratMarimon) (confirmed)
+-   [MontserratMarimon](/MontserratMarimon)
+
+    -   (confirmed)
 
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
 
--   [StephanOepen](StephanOepen) (confirmed)
+-   [StephanOepen](StephanOepen)
+
+    -   (confirmed, full meeting)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -76,7 +93,9 @@
 
     -   (confirmed)
 
--   [HansUszkoreit](HansUszkoreit) (confirmed)
+-   [HansUszkoreit](HansUszkoreit)
+
+    -   (confirmed, full meeting)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
