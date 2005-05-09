@@ -34,3 +34,6 @@
 
     -   Introduction to Grammar Engineering (Ola Huseth and Dorothee
         Beermann)
+
+    -   \[<http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html>
+        HPSG Grammar Engineering\] (Petter Haugereid)
