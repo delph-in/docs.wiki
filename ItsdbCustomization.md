@@ -41,7 +41,9 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
     (setq *tree-discriminants-separator* " || ")
 
-\* To customize instance names proposed for new test suites
+-   To customize instance names proposed for new test suites
+
+<!-- -->
 
     (setf *tsdb-instance-template* "hinoki/%t/%d")
 
