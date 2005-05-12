@@ -20,8 +20,9 @@ file \~/erg/lexdb.fld (see [LexDbFieldMappings](LexDbFieldMappings)).
      $ chmod u+x install-lexdb.sh
      $ bash install-lexdb.sh erg ~/erg/lexdb.fld
 
-(Note: to use a non-default character encoding modify script along the
-following lines: createdb -U lexdb -E EUC\_JP jap)
+(Note: The default encoding for the lexical database is UNICODE. To
+override this default provide a third argument to the *install-lexdb*
+script. Eg. : bash install-lexdb.sh jap \~/jap/lexdb.fld "-E EUC\_JP")
 
 -   Copy field mappings into new LexDB:
 
