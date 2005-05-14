@@ -60,10 +60,10 @@ version of PET already, while the ERG continues to be developed on the
 *oe* branch for a little while; although, in principle, all versions
 implement the same formalism, individual grammars may take advantage of
 facilities only available in specific PET revisions. Hence, we suggest
-users choose appropriately, but encourage all new users to start off
-from the *main* branch. The descriptions of individual revisions provide
-more detailed information on [PetEvolution](PetEvolution) at the source
-code level.
+users choose appropriately, but encourage all new users (of grammars
+other than the ERG) to start off from the *main* branch. The
+descriptions of individual revisions provide more detailed information
+on [PetEvolution](PetEvolution) at the source code level.
 
 # Compiling and Installing PET
 
