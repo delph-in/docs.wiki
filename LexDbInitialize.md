@@ -159,12 +159,10 @@ with the following
 
 ## HOW TO update DB structure
 
-From the lexdb directory, load the updated import files. E.g. \[Linux\]
+-   dump all data in LexDB
 
--    $ cd lexdb
-         $ psql -f su-setup.sql -U postgres erg
-         $ psql -f import.sql -U lexdb erg
+-   drop database. eg. dropdb -U lexdb erg
 
-(NOTE: existing private schemas will be renamed: eg. schema -&gt;
-old\_schema) [BR](/BR) (NOTE: existing data is backed up as
-lexdb-temp.BACKUP-BEFORE-LEXDB-UPDATE.\*)
+-   run new install-lexdb script
+
+-   repopulate lexdb
