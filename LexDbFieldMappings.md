@@ -1,8 +1,61 @@
+## HOW TO create initial .fld file
+
+Modify the example file in lkb/lexdb/example.fld to fit your needs. A
+sample file is shown below:
+
+    type TEXT
+    orthography TEXT
+    keyrel TEXT
+    altkey TEXT
+    alt2key TEXT
+    keytag TEXT
+    altkeytag TEXT
+    compkey TEXT
+    ocompkey TEXT
+    pronunciation TEXT
+    complete TEXT
+    semclasses TEXT
+    preferences TEXT
+    classifier TEXT
+    selectrest TEXT
+    jlink TEXT
+    comments TEXT
+    exemplars TEXT
+    usages TEXT
+    lang TEXT
+    country TEXT
+    dialect TEXT
+    domains TEXT
+    genres TEXT
+    register TEXT
+    confidence real DEFAULT 1
+    source TEXT
+
+## UNDERSTANDING the FLD table
+
+This table provides field definitions for the rev table.
+
+The rev table is built by taking the following built-in field
+definitions
+
+            name TEXT NOT NULL,
+            userid TEXT DEFAULT user NOT NULL,
+            modstamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL,
+            orthkey TEXT NOT NULL,
+            flags INTEGER DEFAULT 0 NOT NULL
+
+and defining further fields using the contents of the .fld file provided
+to the install-lexdb initialization script. We store these user-defined
+field definitinos in the table fld for later reference. \[NOTE: since
+field order in rev is critical, whilst entries in the fld table are
+conceptually *unordered*, this approach is not strictly correct. FIX
+ME\]
+
 ## HOW TO create initial .dfn file
 
 Modify the example file in lkb/lexdb/example.dfn to fit your needs.
 
-## UNDERSTANDING the DEFN table
+## UNDERSTANDING the DFN table
 
 Lexical entries in the database are stored as a collection of field
 values. These field values must be mapped to AVMs before use in a
