@@ -4,73 +4,70 @@ description of the internal (but "public") database functions used by a
 client connected to the LexDB. See also [LexDbInternals](LexDbInternals)
 for some documentation on the structure of the database itself.
 
-# check\_psql\_server\_version RETURNS SETOF text
+-   **check\_psql\_server\_version RETURNS SETOF text** Returns nothing
+    if psql server version is compatible with the LexDB. Else returns
+    message text.
 
-Returns nothing if psql server version is compatible with the LexDB.
-Else returns message text.
+-   **clear\_rev() RETURNS boolean**
 
-# clear\_rev() RETURNS boolean
+    Empty *rev* and *rev\_key* tables. Register updated modstamp.
 
-Empty *rev* and *rev\_key* tables. Register updated modstamp.
+    Returns t.
 
-Returns t.
+-   **commit\_rev(user text) RETURNS boolean**
 
-# commit\_rev(user text) RETURNS boolean
+    Call as user lexdb.
 
-Call as user lexdb.
+    Update public schema with contents of *rev* and *rev\_key*. Register
+    updated modstamp.
 
-Update public schema with contents of *rev* and *rev\_key*. Register
-updated modstamp.
+    Does NOT empty contents of *rev* and *rev\_key*. Call clear\_rev()
+    as standard user to do this.
 
-Does NOT empty contents of *rev* and *rev\_key*. Call clear\_rev() as
-standard user to do this.
+    Returns t.
 
-Returns t.
+-   **complete(field text, val text) RETURNS SETOF text**
 
-# complete('''field''' text,'''val''' text) RETURNS SETOF text
+    Returns possible completions of **val** amongst values taken by
+    **field** in table *lex*.
 
-Returns possible completions of **val** amongst values taken by
-**field** in table *lex*.
+-   **current\_timestamp() RETURNS text** Returns current timestamp.
 
-# current\_timestamp() RETURNS text
+-   **db\_owner() RETURNS text**
 
-Returns current timestamp.
+    Returns name of database owner (default lexdb).
 
-# db\_owner() RETURNS text
+-   **dump\_public\_rev\_rev\_key\_to\_tmp\_tmp\_key() RETURNS boolean**
 
-Returns name of database owner (default lexdb).
+    Places sorted copy of *rev* table in *tmp*. Places sorted copy of
+    *rev\_key* in *tmp\_key*. These tables may then be accessed by the
+    client (and placed in a file on client's local filesystem).
 
-# dump\_public\_rev\_rev\_key\_to\_tmp\_tmp\_key() RETURNS boolean
+    Returns t.
 
-Places sorted copy of *rev* table in *tmp*. Places sorted copy of
-*rev\_key* in *tmp\_key*. These tables may then be accessed by the
-client (and placed in a file on client's local filesystem).
+-   **filter() RETURNS text**
 
-Returns t.
+    Returns filter of user (stored in *meta* table).
 
-# filter() RETURNS text
+-   **initialize\_user\_schema() RETURNS boolean**
 
-Returns filter of user (stored in *meta* table).
+    Creates and initializes private schema for user. Registers schema in
+    *public.meta*.
 
-# initialize\_user\_schema() RETURNS boolean
+    Returns t if a new schema is created. If the schema already exists,
+    or is the user is the database owner (lexdb), returns f.
 
-Creates and initializes private schema for user. Registers schema in
-*public.meta*.
+-   **lex\_id\_set() RETURNS SETOF text**
 
-Returns t if a new schema is created. If the schema already exists, or
-is the user is the database owner (lexdb), returns f.
+    Returns set of *name* field values in *lex* table.
 
-# lex\_id\_set() RETURNS SETOF text
+-   **lexdb\_version() RETURNS text**
 
-Returns set of *name* field values in *lex* table.
+    Returns lexdb\_version from *meta* table.
 
-# lexdb\_version() RETURNS text
+-   **list\_fld() RETURNS SETOF text**
 
-Returns lexdb\_version from *meta* table.
-
-# list\_fld() RETURNS SETOF text
-
-Returns (ordered) field names for *rev* tables.
+    Returns (ordered) field names for *rev* tables.
 
 # lookup\_general('''field''' text,'''val''' text) RETURNS SETOF text
 
@@ -145,7 +142,17 @@ Returns contents of *rev\_new* table. This table is populated with new
 entries merged on calling the function
 **merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key()**.
 
-TO DO ...
+# semi\_out\_of\_date() RETURNS SETOF rev
 
--   semi\_out\_of\_date semi\_setup\_post semi\_setup\_pre
-    semi\_up\_to\_date\_p
+Returns set of entries in *lex* for which entries in the *semi\_...*
+tables are either stale or do not exist.
+
+# semi\_setup\_pre() RETURNS boolean
+
+# semi\_setup\_post() RETURNS boolean
+
+Set up the *semi\_...* tables.
+
+# semi\_up\_to\_date\_p() RETURNS boolean
+
+Returns t if all entries in the *semi\_...* tables are up to date.
