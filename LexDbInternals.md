@@ -1,17 +1,22 @@
-# Fields of the LexDB
+The LexDB uses a PostgreSQL database to provide a source of lexical
+items for client applications such as the LKB. These lexical items are
+stored as *revisions* in a table named *rev*.
 
-The main DB table **public.rev** contains an entry for each revision of
-each lexical entry. The fields which make up each revision entry are
-defined when the LexDB is initialized.
+# The ''rev'' table
 
-The following fields occur in every LexDB
+This has the following structure. The first 4 fields, which hard-coded
+into every LexDB, have the following definitions:
 
     name TEXT NOT NULL,
     userid TEXT DEFAULT user NOT NULL,
     modstamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL,
     dead BOOLEAN DEFAULT 'f' NOT NULL
 
-Additional fields are defined by the user. Eg.
+Following these are the user-defined fields specific to a particular
+LexDB. These are obtained from the .fld file provided to the script
+install-lexdb. They are also stored in the *public.fld* table of the
+LexDB for later reference. The following are the user-defined fields
+used by the ERG LexDB:
 
      type TEXT
      orthography TEXT
@@ -41,21 +46,4 @@ Additional fields are defined by the user. Eg.
      confidence real DEFAULT 1
      source TEXT
 
-A unique entry is specified by *&lt;name,userid,version&gt;* (the
-primary key).
-
-The entries in **public.rev** are available to all users. In addition,
-for each user the table **USERID.rev** stores entries available only to
-that user (eg. new edits).
-
-Before using the LexDB in the context of a parsing or generating
-applicationit is necessary to select the set of revisions constituting
-the current grammar. This is achieved by means of the user's FILTER. For
-example, the filter
-
-userid = 'danf'
-
-would restrict us to using only entries created by the user danf. When
-multiple instances of the same name pass the filter, we take the most
-recent (by modstamp). This filtered view is stored (to speed lookup) in
-**USERID.lex**.
+... TO DO
