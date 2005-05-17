@@ -139,6 +139,8 @@ A private schema also contains a *lex* and a *lex\_key* tables. These
 have the same structure as a *rev* / *rev\_key* table and are used to
 provide a cache of the user's *current lexicon* -- that is, we take the
 union of *public.rev* with the user's private *rev*, pass the entries
-though the user's filter, and take head (most recent) revisions.
+though the user's filter, and take head (most recent) revisions. (The
+views *filt* and *head* correspond to stages in this process, but should
+not generally be accessed directly.)
 
 ... TO DO
