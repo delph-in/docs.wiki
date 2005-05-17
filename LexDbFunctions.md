@@ -40,10 +40,21 @@ Returns current timestamp.
 
 Returns name of database owner (default lexdb).
 
+# dump\_public\_rev\_rev\_key\_to\_tmp\_tmp\_key() RETURNS boolean
+
+Places sorted copy of *rev* table in *tmp*. Places sorted copy of
+*rev\_key* in *tmp\_key*. These tables may then be accessed by the
+client (and placed in a file on client's local filesystem).
+
+Returns t.
+
+# filter() RETURNS text
+
+Returns filter of user (stored in *meta* table).
+
 TO DO...
 
--   dump\_public\_rev\_rev\_key\_to\_tmp\_tmp\_key filter
-    initialize\_user\_schema lex\_id\_set lexdb\_version list\_fld
+-   initialize\_user\_schema lex\_id\_set lexdb\_version list\_fld
     lookup\_general lookup\_general\_null lookup\_word
     merge\_dfn\_from\_tmp\_dfn
     merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key mneum\_f\_map
