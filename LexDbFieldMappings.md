@@ -41,8 +41,7 @@ definitions
             name TEXT NOT NULL,
             userid TEXT DEFAULT user NOT NULL,
             modstamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL,
-            orthkey TEXT NOT NULL,
-            flags INTEGER DEFAULT 0 NOT NULL
+            flags INTEGER DEFAULT 'f' NOT NULL
 
 and defining further fields using the contents of the .fld file provided
 to the install-lexdb initialization script. We store these user-defined
@@ -66,51 +65,60 @@ the TDL notation) to take over.
 For example, we map the following entry from the database
 
                NAME: bombard_v1                                         
+             USERID: danf
+           MODSTAMP: 2003-11-01 00:00:00+00
+               DEAD: f                                                  
                TYPE: v_np_trans_le                                      
         ORTHOGRAPHY: bombard                                            
              KEYREL: "_bombard_v_rel"                                   
-             KEYTAG:                                                    
              ALTKEY:                                                    
-          ALTKEYTAG:                                                    
             ALT2KEY:                                                    
+             KEYTAG:                                                    
+          ALTKEYTAG:                                                    
             COMPKEY:                                                    
            OCOMPKEY:                                                    
-             SOURCE: LinGO                                              
+      PRONUNCIATION: con                                                
+           COMPLETE:                                                    
+         SEMCLASSES:                                                    
+        PREFERENCES:                                                    
+         CLASSIFIER:                                                    
+         SELECTREST:                                                    
+              JLINK:                                                    
+           COMMENTS:                                                    
+          EXEMPLARS:                                                    
+             USAGES:                                                    
                LANG: EN                                                 
-            COUNTRY: UK                                                 
+            COUNTRY: US                                                 
             DIALECT:                                                    
             DOMAINS:                                                    
              GENRES:                                                    
            REGISTER:                                                    
          CONFIDENCE: 1                                                  
-           COMMENTS:                                                    
-          EXEMPLARS:                                                    
-              FLAGS: 1                                                  
-            VERSION: 0
-             USERID: bmw20
-           MODSTAMP: 2004-06-11 00:00:00+01
+             SOURCE: LinGO                                              
 
 to the following TDL entry
 
     bombard_v1 := v_np_trans_le &
      [ STEM < "bombard" >,
-       SYNSEM.LKEYS.KEYREL.PRED "_bombard_v_rel" ].
+       SYNSEM [ LKEYS.KEYREL.PRED "_bombard_v_rel",
+                PHON.ONSET con ] ].
 
 by means of the following field mappings:
 
-     mode | slot  |    field    |              path              |    type
-    ------+-------+-------------+--------------------------------+-------------
-     erg  | id    | name        |                                | sym
-     erg  | orth  | orthography |                                | str-rawlst
-     erg  | unifs | alt2key     | (synsem lkeys alt2keyrel pred) | mixed
-     erg  | unifs | altkey      | (synsem lkeys altkeyrel pred)  | mixed
-     erg  | unifs | altkeytag   | (synsem lkeys altkeyrel carg)  | str
-     erg  | unifs | compkey     | (synsem lkeys --compkey)       | sym
-     erg  | unifs | keyrel      | (synsem lkeys keyrel pred)     | mixed
-     erg  | unifs | keytag      | (synsem lkeys keyrel carg)     | str
-     erg  | unifs | ocompkey    | (synsem lkeys --ocompkey)      | sym
-     erg  | unifs | orthography | (stem)                         | str-lst
-     erg  | unifs | type        | nil                            | sym
+     mode | slot  |     field     |              path              |    type
+    ------+-------+---------------+--------------------------------+-------------
+     erg  | id    | name          |                                | symbol
+     erg  | orth  | orthography   |                                | string-list
+     erg  | unifs | alt2key       | (synsem lkeys alt2keyrel pred) | mixed
+     erg  | unifs | altkey        | (synsem lkeys altkeyrel pred)  | mixed
+     erg  | unifs | altkeytag     | (synsem lkeys altkeyrel carg)  | string
+     erg  | unifs | compkey       | (synsem lkeys --compkey)       | symbol
+     erg  | unifs | keyrel        | (synsem lkeys keyrel pred)     | mixed
+     erg  | unifs | keytag        | (synsem lkeys keyrel carg)     | string
+     erg  | unifs | ocompkey      | (synsem lkeys --ocompkey)      | symbol
+     erg  | unifs | orthography   | (stem)                         | string-fs
+     erg  | unifs | pronunciation | (synsem phon onset)            | symbol
+     erg  | unifs | type          | nil                            | symbol
 
 The mode should be set to the name of the lexical database in use. slot
 takes values id, orth, and unifs (these relate to internal LKB
