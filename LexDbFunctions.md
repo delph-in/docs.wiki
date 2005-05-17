@@ -97,12 +97,28 @@ Updates *rev*/*rev\_key* tables to include all entries in
 
 Returns number of new entries.
 
+# register\_modstamp() RETURNS text
+
+Updates modstamp.
+
+Returns current timestamp.
+
+# retrieve\_all\_entries() RETURNS SETOF rev
+
+Returns contents of *lex*.
+
+# retrieve\_entries\_by\_orthkey('''key''' text) RETURNS SETOF rev
+
+Returns entries in *lex* for with corresponding **key** in table
+*rev\_key*.
+
+# retrieve\_entry('''name''' text)
+
+Returns entries in *lex* matching **name**.
+
 TO DO...
 
--   mneum\_f\_map orthography\_set register\_modstamp
-    retrieve\_all\_entries retrieve\_entries\_by\_orthkey
-    retrieve\_entry retrieve\_head\_entry retrieve\_private\_revs
-    retrieve\_semi\_extra retrieve\_semi\_frame retrieve\_semi\_pred
-    retrieve\_semi\_var return\_field\_info2 rev\_key\_p rev\_new
-    semi\_out\_of\_date semi\_setup\_post semi\_setup\_pre
-    semi\_up\_to\_date\_p
+-   retrieve\_head\_entry retrieve\_private\_revs retrieve\_semi\_extra
+    retrieve\_semi\_frame retrieve\_semi\_pred retrieve\_semi\_var
+    return\_field\_info2 rev\_key\_p rev\_new semi\_out\_of\_date
+    semi\_setup\_post semi\_setup\_pre semi\_up\_to\_date\_p
