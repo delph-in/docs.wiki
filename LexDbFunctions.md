@@ -52,11 +52,37 @@ Returns t.
 
 Returns filter of user (stored in *meta* table).
 
+# initialize\_user\_schema() RETURNS boolean
+
+Creates and initializes private schema for user. Registers schema in
+*public.meta*.
+
+Returns t if a new schema is created. If the schema already exists, or
+is the user is the database owner (lexdb), returns f.
+
+# lex\_id\_set() RETURNS SETOF text
+
+Returns set of *name* field values in *lex* table.
+
+# lexdb\_version() RETURNS text
+
+Returns lexdb\_version from *meta* table.
+
+# list\_fld() RETURNS SETOF text
+
+Returns (ordered) field names for *rev* tables.
+
+# lookup\_general('''field''' text,'''val''' text) RETURNS SETOF text
+
+Returns set of *name* for records in which **field** has value **val**.
+
+# lookup\_general\_null(text) RETURNS SETOF text
+
+Returns set of *name* for records in which **field** is null.
+
 TO DO...
 
--   initialize\_user\_schema lex\_id\_set lexdb\_version list\_fld
-    lookup\_general lookup\_general\_null lookup\_word
-    merge\_dfn\_from\_tmp\_dfn
+-   lookup\_word merge\_dfn\_from\_tmp\_dfn
     merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key mneum\_f\_map
     orthography\_set register\_modstamp retrieve\_all\_entries
     retrieve\_entries\_by\_orthkey retrieve\_entry retrieve\_head\_entry
