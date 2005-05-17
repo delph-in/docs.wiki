@@ -13,10 +13,36 @@ Else returns message text.
 
 Empty *rev* and *rev\_key* tables. Register updated modstamp.
 
+Returns t.
+
+# commit\_rev(user text) RETURNS boolean
+
+Call as user lexdb.
+
+Update public schema with contents of *rev* and *rev\_key*. Register
+updated modstamp.
+
+Does NOT empty contents of *rev* and *rev\_key*. Call clear\_rev() as
+standard user to do this.
+
+Returns t.
+
+# complete('''field''' text,'''val''' text) RETURNS SETOF text
+
+Returns possible completions of **val** amongst values taken by
+**field** in table *lex*.
+
+# current\_timestamp() RETURNS text
+
+Returns current timestamp.
+
+# db\_owner() RETURNS text
+
+Returns name of database owner (default lexdb).
+
 TO DO...
 
--   commit\_rev complete current\_timestamp db\_owner
-    dump\_public\_rev\_rev\_key\_to\_tmp\_tmp\_key filter
+-   dump\_public\_rev\_rev\_key\_to\_tmp\_tmp\_key filter
     initialize\_user\_schema lex\_id\_set lexdb\_version list\_fld
     lookup\_general lookup\_general\_null lookup\_word
     merge\_dfn\_from\_tmp\_dfn
@@ -27,3 +53,7 @@ TO DO...
     retrieve\_semi\_pred retrieve\_semi\_var return\_field\_info2
     rev\_key\_p rev\_new semi\_out\_of\_date semi\_setup\_post
     semi\_setup\_pre semi\_up\_to\_date\_p
+
+------------------------------------------------------------------------
+
+:warning:
