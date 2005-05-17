@@ -93,7 +93,7 @@ Call as database owner. Tables *tmp* and *tmp\_key* must contain *rev*
 and *rev\_key* entries to be merged.
 
 Updates *rev*/*rev\_key* tables to include all entries in
-'tmp*/*tmp\_key *fields. Register updated modstamp.*
+*tmp*/*tmp\_key* fields. Register updated modstamp.
 
 Returns number of new entries.
 
