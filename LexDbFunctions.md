@@ -69,90 +69,87 @@ for some documentation on the structure of the database itself.
 
     Returns (ordered) field names for *rev* tables.
 
-# lookup\_general('''field''' text,'''val''' text) RETURNS SETOF text
+-   **lookup\_general(field text, val text) RETURNS SETOF text**
 
-Returns set of *name* for records in which **field** has value **val**.
+    Returns set of *name* for records in which **field** has value
+    **val**.
 
-# lookup\_general\_null(text) RETURNS SETOF text
+-   **lookup\_general\_null(text) RETURNS SETOF text**
 
-Returns set of *name* for records in which **field** is null.
+    Returns set of *name* for records in which **field** is null.
 
-# merge\_dfn\_from\_tmp\_dfn() RETURNS integer
+-   **merge\_dfn\_from\_tmp\_dfn() RETURNS integer**
 
-Call as database owner.Tables *tmp\_dfn* must contain *dfn* entries to
-be merged.
+    Call as database owner.Tables *tmp\_dfn* must contain *dfn* entries
+    to be merged. Returns number of new entries.
 
-Returns number of new entries.
+-   **merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key() RETURNS
+    integer**
 
-# merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key() RETURNS integer
+    Call as database owner. Tables *tmp* and *tmp\_key* must contain
+    *rev* and *rev\_key* entries to be merged.
 
-Call as database owner. Tables *tmp* and *tmp\_key* must contain *rev*
-and *rev\_key* entries to be merged.
+    Updates *rev*/*rev\_key* tables to include all entries in
+    *tmp*/*tmp\_key* fields. Register updated modstamp. Returns number
+    of new entries.
 
-Updates *rev*/*rev\_key* tables to include all entries in
-*tmp*/*tmp\_key* fields. Register updated modstamp.
+-   **register\_modstamp() RETURNS text**
 
-Returns number of new entries.
+    Updates modstamp. Returns current timestamp.
 
-# register\_modstamp() RETURNS text
+-   **retrieve\_all\_entries() RETURNS SETOF rev**
 
-Updates modstamp.
+    Returns contents of *lex*.
 
-Returns current timestamp.
+-   **retrieve\_entries\_by\_orthkey(**key **text) RETURNS SETOF rev**
 
-# retrieve\_all\_entries() RETURNS SETOF rev
+    Returns entries in *lex* for with corresponding **key** in table
+    *rev\_key*.
 
-Returns contents of *lex*.
+-   **retrieve\_entry(**name **text)**
 
-# retrieve\_entries\_by\_orthkey('''key''' text) RETURNS SETOF rev
+    Returns entries in *lex* matching **name**.
 
-Returns entries in *lex* for with corresponding **key** in table
-*rev\_key*.
+-   **rev() RETURNS SETOF rev**
 
-# retrieve\_entry('''name''' text)
+    Returns contents of *rev* table.
 
-Returns entries in *lex* matching **name**.
+-   **semi\_extra() RETURNS SETOF semi\_extra**
 
-# rev() RETURNS SETOF rev
+-   **semi\_frame() RETURNS SETOF semi\_frame**
 
-Returns contents of *rev* table.
+-   **semi\_pred() RETURNS SETOF semi\_pred**
 
-# semi\_extra() RETURNS SETOF semi\_extra
+-   **semi\_var() RETURNS SETOF semi\_var** Returns contents of
+    corresponding table.
 
-# semi\_frame() RETURNS SETOF semi\_frame
+-   **return\_field\_info(**schema **text,**table **text) RETURNS SETOF
+    attname\_typename\_atttypmod**
 
-# semi\_pred() RETURNS SETOF semi\_pred
+    Returns psql database internal field definitions for
+    **schema**.**table**.
 
-# semi\_var() RETURNS SETOF semi\_var
+-   **rev\_key\_p() RETURNS boolean**
 
-Returns contents of corresponding table.
+    Returns f if *rev\_key* is empty.
 
-# return\_field\_info('''schema''' text,'''table''' text) RETURNS SETOF attname\_typename\_atttypmod
+-   **rev\_new() RETURNS SETOF rev**
 
-Returns psql database internal field definitions for
-**schema**.**table**.
+    Returns contents of *rev\_new* table. This table is populated with
+    new entries merged on calling the function
+    **merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key()**.
 
-# rev\_key\_p() RETURNS boolean
+-   **semi\_out\_of\_date() RETURNS SETOF rev**
 
-Returns f if *rev\_key* is empty.
+    Returns set of entries in *lex* for which entries in the *semi\_...*
+    tables are either stale or do not exist.
 
-# rev\_new() RETURNS SETOF rev
+-   **semi\_setup\_pre() RETURNS boolean**
 
-Returns contents of *rev\_new* table. This table is populated with new
-entries merged on calling the function
-**merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key()**.
+-   **semi\_setup\_post() RETURNS boolean**
 
-# semi\_out\_of\_date() RETURNS SETOF rev
+    Set up the *semi\_...* tables.
 
-Returns set of entries in *lex* for which entries in the *semi\_...*
-tables are either stale or do not exist.
+-   **semi\_up\_to\_date\_p() RETURNS boolean**
 
-# semi\_setup\_pre() RETURNS boolean
-
-# semi\_setup\_post() RETURNS boolean
-
-Set up the *semi\_...* tables.
-
-# semi\_up\_to\_date\_p() RETURNS boolean
-
-Returns t if all entries in the *semi\_...* tables are up to date.
+    Returns t if all entries in the *semi\_...* tables are up to date.
