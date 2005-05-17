@@ -130,13 +130,22 @@ Returns contents of *rev* table.
 
 Returns contents of corresponding table.
 
-TO DO...
+# return\_field\_info('''schema''' text,'''table''' text) RETURNS SETOF attname\_typename\_atttypmod
 
--   return\_field\_info2 rev\_key\_p = rev\_new() RETURNS SETOF rev =
+Returns psql database internal field definitions for
+**schema**.**table**.
+
+# rev\_key\_p() RETURNS boolean
+
+Returns f if *rev\_key* is empty.
+
+-   = rev\_new() RETURNS SETOF rev =
 
 Returns contents of *rev\_new* table. This table is populated with new
 entries merged on calling the function
 **merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key()**.
+
+TO DO ...
 
 -   semi\_out\_of\_date semi\_setup\_post semi\_setup\_pre
     semi\_up\_to\_date\_p
