@@ -116,9 +116,27 @@ Returns entries in *lex* for with corresponding **key** in table
 
 Returns entries in *lex* matching **name**.
 
+# rev() RETURNS SETOF rev
+
+Returns contents of *rev* table.
+
+# semi\_extra() RETURNS SETOF semi\_extra
+
+# semi\_frame() RETURNS SETOF semi\_frame
+
+# semi\_pred() RETURNS SETOF semi\_pred
+
+# semi\_var() RETURNS SETOF semi\_var
+
+Returns contents of corresponding table.
+
 TO DO...
 
--   retrieve\_head\_entry retrieve\_private\_revs retrieve\_semi\_extra
-    retrieve\_semi\_frame retrieve\_semi\_pred retrieve\_semi\_var
-    return\_field\_info2 rev\_key\_p rev\_new semi\_out\_of\_date
-    semi\_setup\_post semi\_setup\_pre semi\_up\_to\_date\_p
+-   return\_field\_info2 rev\_key\_p = rev\_new() RETURNS SETOF rev =
+
+Returns contents of *rev\_new* table. This table is populated with new
+entries merged on calling the function
+**merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key()**.
+
+-   semi\_out\_of\_date semi\_setup\_post semi\_setup\_pre
+    semi\_up\_to\_date\_p
