@@ -139,7 +139,7 @@ Returns psql database internal field definitions for
 
 Returns f if *rev\_key* is empty.
 
--   = rev\_new() RETURNS SETOF rev =
+# rev\_new() RETURNS SETOF rev
 
 Returns contents of *rev\_new* table. This table is populated with new
 entries merged on calling the function
