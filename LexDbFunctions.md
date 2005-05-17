@@ -80,17 +80,29 @@ Returns set of *name* for records in which **field** has value **val**.
 
 Returns set of *name* for records in which **field** is null.
 
+# merge\_dfn\_from\_tmp\_dfn() RETURNS integer
+
+Call as database owner.Tables *tmp\_dfn* must contain *dfn* entries to
+be merged.
+
+Returns number of new entries.
+
+# merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key() RETURNS integer
+
+Call as database owner. Tables *tmp* and *tmp\_key* must contain *rev*
+and *rev\_key* entries to be merged.
+
+Updates *rev*/*rev\_key* tables to include all entries in
+'tmp*/*tmp\_key *fields. Register updated modstamp.*
+
+Returns number of new entries.
+
 TO DO...
 
--   lookup\_word merge\_dfn\_from\_tmp\_dfn
-    merge\_public\_rev\_rev\_key\_from\_tmp\_tmp\_key mneum\_f\_map
-    orthography\_set register\_modstamp retrieve\_all\_entries
-    retrieve\_entries\_by\_orthkey retrieve\_entry retrieve\_head\_entry
-    retrieve\_private\_revs retrieve\_semi\_extra retrieve\_semi\_frame
-    retrieve\_semi\_pred retrieve\_semi\_var return\_field\_info2
-    rev\_key\_p rev\_new semi\_out\_of\_date semi\_setup\_post
-    semi\_setup\_pre semi\_up\_to\_date\_p
-
-------------------------------------------------------------------------
-
-:warning:
+-   mneum\_f\_map orthography\_set register\_modstamp
+    retrieve\_all\_entries retrieve\_entries\_by\_orthkey
+    retrieve\_entry retrieve\_head\_entry retrieve\_private\_revs
+    retrieve\_semi\_extra retrieve\_semi\_frame retrieve\_semi\_pred
+    retrieve\_semi\_var return\_field\_info2 rev\_key\_p rev\_new
+    semi\_out\_of\_date semi\_setup\_post semi\_setup\_pre
+    semi\_up\_to\_date\_p
