@@ -76,8 +76,8 @@ database skeleton. This must be populated. Either:
 
 ### Populate LexDB using existing dump files
 
-Retrieve the LexDB dump files (lexdb.rev,lexdb.dfn,lexdb.fld) from your
-CVS repository.
+Retrieve the LexDB dump files (lexdb.rev, lexdb.rev\_key, lexdb.dfn,
+lexdb.fld, lexdb.meta) from your CVS repository.
 
 -   Run the LKB.
 
@@ -88,7 +88,7 @@ CVS repository.
     entries* and choose the lexdb.rev file to load.
 
 (The final step copies the contents of lexdb.rev into the database table
-**public.revision**. You can view this table using the tool
+**public.rev**. You can view this table using the tool
 [LexDbPgAccess](LexDbPgAccess).)
 
 ### Convert TDL lexicon file to LexDB dump format
@@ -123,12 +123,11 @@ separately.)
 
 The LexDB functions as an alternative to the textual lexicon.tdl file.
 The lexical database functionality is configured via the LKB user
-parameter \*psql-lexicon-parameters\* (*LKB menu-&gt;Options-&gt;Set
-Options*).
+parameter \*lexdb-params\* (*LKB menu-&gt;Options-&gt;Set Options*).
 
 Specify the name of the lexical database we will connect to:
 
-   lkb::\*psql-lexicon-parameters\* : ((:db "erg"))
+   lkb::\*lexdb-params\* : ((:db "erg"))
 
 (Note: :user may be specified to force a username different to your
 shell login; :port overrides the PGPORT default; :host may specify a
@@ -148,7 +147,7 @@ with the following
 {{{ ;; optionally, use a lexical database;
 
 -   ;; to activate the DB set \*psql-lexicon-parameters\* (see
-    globals.lsp) (if \*psql-lexicon-parameters\*
+    globals.lsp) (if \*lexdb-params\*
     -   (load-psql-lexicon-from-script) (read-cached-lex-if-available
         -   (list
             -   (lkb-pathname (parent-directory) "lexicon.tdl") )))}}}
