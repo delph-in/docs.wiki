@@ -35,6 +35,8 @@ access control.
 
 -   [FrederikFouvry](FrederikFouvry)
 
+    -   (confirmed)
+
 -   [SanaeFujita](/SanaeFujita)
 
 -   [AnetteFrank](/AnetteFrank)
