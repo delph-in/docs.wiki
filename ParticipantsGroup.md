@@ -13,11 +13,15 @@ access control.
 
 -   [TimBaldwin](TimBaldwin)
 
+    -   (declined)
+
 -   [EmilyBender](EmilyBender)
+
+    -   (declined)
 
 -   [FrancisBond](FrancisBond)
 
-    -   (confirmed, full meeting)
+    -   (confirmed)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -31,7 +35,7 @@ access control.
 
 -   [DanFlickinger](DanFlickinger)
 
-    -   (confirmed, full meeting)
+    -   (confirmed)
 
 -   [FrederikFouvry](FrederikFouvry)
 
@@ -42,6 +46,8 @@ access control.
 -   [AnetteFrank](/AnetteFrank)
 
 -   [JeffGood](JeffGood)
+
+    -   (confirmed)
 
 -   [TakaoGunji](/TakaoGunji)
 
@@ -67,13 +73,17 @@ access control.
 
     -   (confirmed)
 
+-   [YusukeMiyao](/YusukeMiyao)
+
+    -   (confirmed)
+
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
 
 -   [StephanOepen](StephanOepen)
 
-    -   (confirmed, full meeting)
+    -   (confirmed)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -89,6 +99,8 @@ access control.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
+    -   (confirmed)
+
 -   [JesseTseng](JesseTseng)
 
 -   [TestUser](/TestUser)
@@ -97,7 +109,7 @@ access control.
 
 -   [HansUszkoreit](HansUszkoreit)
 
-    -   (confirmed, full meeting)
+    -   (confirmed)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
@@ -106,3 +118,5 @@ access control.
 -   [BenjaminWaldron](BenjaminWaldron)
 
 -   [YiZhang](YiZhang)
+
+    -   (confirmed)
