@@ -111,6 +111,40 @@ A sample private *meta* is shown below:
      mod_time   | 2005-05-17 09:48:59.422795+01
      build_time | 2005-05-17 10:04:37.91322+01
 
-------------------------------------------------------------------------
+-   pub-fn names the database functions (SQL and plpgsql) designed to be
+    called from the client application;
 
-:warning:
+-   user is set for each user for whom a private schema has been
+    initialized;
+
+-   filter is an SQL WHERE-clause which determines which *rev* entries
+    are visible to a user's *lex* table;
+
+-   mod-time stores the time at which data in the schema was last
+    modified;
+
+-   build\_time stores the time at which the (private schema) *lex*
+    table was last rebuilt.
+
+# Public and private schemas
+
+The PostgreSQL database is created and owner by the database user lexdb.
+This user is the owner of the schema public. In order to make use of the
+LexDB a client must log on as a separate user. The first time such a
+user connects to the LexDB a private database schema will be
+initialized.
+
+A private schema contains a private *rev*, *rev\_key* and *meta* tables.
+When lexical items are modified by the user (or new items created)
+changes are stored in the private schema. When a user is happy with any
+changes the new *rev* (and associated *rev\_key*) entries are then
+transferred to the public schema. (This requires a lexdb login
+authorization.)
+
+A private schema also contains a *lex* and a *lex\_key* tables. These
+have the same structure as a *rev* / *rev\_key* table and are used to
+provide a cache of the user's *current lexicon* -- that is, we take the
+union of *public.rev* with the user's private *rev*, pass the entries
+though the user's filter, and take head (most recent) revisions. (The
+views *filt* and *head* correspond to stages in this process, but should
+not generally be accessed directly.)
