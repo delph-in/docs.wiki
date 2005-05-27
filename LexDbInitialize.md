@@ -104,8 +104,7 @@ lexicon :
 -   Load the grammar with the existing lexicon.tdl file in normal
     manner.
 
--   Connect to the skeletal LexDB:
-    (lkb::initialize-psql-lexicon :dbname "erg")
+-   Connect to the skeletal LexDB: (lkb::initialize-lexdb :dbname "erg")
 
 -   Evaluate (lkb::export-lexicon) to create LexDB dump files. (You will
     be asked to provide values for certain meta-level database fields.)
@@ -146,9 +145,9 @@ with the following
 
 {{{ ;; optionally, use a lexical database;
 
--   ;; to activate the DB set \*psql-lexicon-parameters\* (see
-    globals.lsp) (if \*lexdb-params\*
-    -   (load-psql-lexicon-from-script) (read-cached-lex-if-available
+-   ;; to activate the DB set \*lexdb-params\* (see globals.lsp) (if
+    \*lexdb-params\*
+    -   (load-lexdb-from-script) (read-cached-lex-if-available
         -   (list
             -   (lkb-pathname (parent-directory) "lexicon.tdl") )))}}}
 
