@@ -41,7 +41,7 @@ definitions
             name TEXT NOT NULL,
             userid TEXT DEFAULT user NOT NULL,
             modstamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL,
-            flags INTEGER DEFAULT 'f' NOT NULL
+            dead INTEGER DEFAULT 'f' NOT NULL
 
 and defining further fields using the contents of the .fld file provided
 to the install-lexdb initialization script. We store these user-defined
