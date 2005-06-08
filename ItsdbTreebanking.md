@@ -1,3 +1,7 @@
+-   /Annotation
+-   /Updating
+-   /Exporting
+
 # Treebanking
 
 This page describes how to treebank with [itsdb](/itsdb)
