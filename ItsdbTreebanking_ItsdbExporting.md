@@ -5,7 +5,7 @@ This outputs the data in one gzipped file per tree.
 
 If you set the switch to thinning normalize, the system only outputs
 results for selected trees (*Trees \| Export \| Thinning Export* or
-(setf tsdb::\*redwoods-thinning-export\* t)).
+(setf tsdb::\*redwoods-thinning-export-p\* t)).
 
 -   Possible output formats are: tree, derivation, avm, mrs, rmrs.
 
