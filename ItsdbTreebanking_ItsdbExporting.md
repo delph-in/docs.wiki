@@ -38,5 +38,9 @@ You can set what information gets output in '.tsdbrc'
 
     (setf *redwoods-export-values* '(:derivation :tree :mrs :prolog))
 
+**Note:** Some of these data structures may require reconstruction. In
+this case you need to have the same version of the grammar loaded (in
+the LKB) that was used to parse the profile.
+
 Exporting can be memory intensive. Use a batch instead for large
 profiles. There is an example described on [RedwoodsTop](RedwoodsTop).
