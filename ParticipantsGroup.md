@@ -53,7 +53,13 @@ access control.
 
     -   (confirmed)
 
+-   [ChikaraHashimoto](ChikaraHashimoto)
+
+    -   (confirmed)
+
 -   [PetterHaugereid](PetterHaugereid)
+
+    -   (confirmed: last two days 19-29)
 
 -   [LarsHellan](/LarsHellan)
 
