@@ -1,6 +1,8 @@
--   /Annotation
--   /Updating
--   /Exporting
+-   [/ItsdbAnnotation](ItsdbTreebanking_ItsdbAnnotation)
+
+-   [/ItsdbUpdating](ItsdbTreebanking_ItsdbUpdating)
+
+-   [/ItsdbExporting](ItsdbTreebanking_ItsdbExporting)
 
 # Treebanking
 
