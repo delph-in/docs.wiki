@@ -127,11 +127,19 @@ parameter \*lexdb-params\* (*LKB menu-&gt;Options-&gt;Set Options*).
 
 Specify the name of the lexical database we will connect to:
 
-   lkb::\*lexdb-params\* : ((:db "erg"))
+   lkb::\*lexdb-params\* : ((:dbname "erg"))
 
-(Note: :user may be specified to force a username different to your
-shell login; :port overrides the PGPORT default; :host may specify a
-non-local host)
+In addition to :dbname, the following may also be set:
+
+-   :user - username for database server login - default is your shell
+    login
+
+-   :port - port of database server - defaults to PGPORT
+
+-   :host - specify a non-local host
+
+-   :table - specify active mode (see dfn table) - default is value of
+    :dbname
 
 -   Edit the script file to replace call of form
 
