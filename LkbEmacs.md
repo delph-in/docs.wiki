@@ -133,6 +133,6 @@ encoding in grammar.set as well:
     encoding := EUC-JP.
 
 If you use the [LkbLexDb](/LkbLexDb), don't forget to specify the
-encoding when you create the database:
+encoding when you install the lexical database:
 
-    createdb -E EUC_JP DATABASE
+    bash install-lexdb.sh jap ~/jap/lexdb.fld ~/jap/lexdb.dfn "-E EUC_JP"
