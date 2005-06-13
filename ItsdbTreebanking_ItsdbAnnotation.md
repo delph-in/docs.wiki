@@ -62,6 +62,9 @@ taking several hours (2005-03-25).
 **NOTE:** Remember to set the *Options \| TSQL Condition* to no
 condition, otherwise only some trees will be normalized.
 
+**NOTE:** Normalizing gets slightly quicker if you iconicize emacs, and
+is much quicker if you run it as a batch.
+
 ### Thinning Normalizing
 
 This saves only the results for good trees, making a much smaller
