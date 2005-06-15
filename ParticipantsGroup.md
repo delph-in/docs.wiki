@@ -17,7 +17,9 @@ access control.
 
 -   [EmilyBender](EmilyBender)
 
-    -   (declined)
+    -   (declined) --- If anyone has a mac with iChat AV (and maybe even
+        an iSight?) I'd love to be able to listen to/watch some of the
+        talks, time zones and certain other timing permitting.
 
 -   [FrancisBond](FrancisBond)
 
@@ -102,6 +104,8 @@ access control.
 -   [WoodleyPackard](/WoodleyPackard)
 
 -   [LauriePoulson](LauriePoulson)
+
+    -   (declined)
 
 -   [IvanSag](/IvanSag)
 
