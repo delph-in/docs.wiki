@@ -1,0 +1,73 @@
+This page has some ideas about a possible schedule for the Lisbon
+meeting. The schedule below (built around oe's suggested open times for
+the cafeteria) has 39 half-hour slots in it. Based on the stated goals
+of the meeting, it seems to me (Emily) that something over half of those
+should be participant presentations on current research. The first
+should be a presentation by a standing committee member about the goals
+of DELPH-IN, and perhaps the last could be reserved for some concluding
+remarks.
+
+Based on the success of the EMELD conferences at getting interesting
+work done during scheduled small group discussions, I suggest that some
+of the time (perhaps in larger increments) be used for organized
+discussion. Depending on the size of the group, we may wish to break up
+into slightly smaller crowds. Possible discussion topics, unordered,
+spanning both general and specific (though I think that the more
+specific we can be, the more useful the discussion is likely to be)...
+
+-   Specific steps we as DELPH-IN can take to
+    -   ... improve collaboration
+    -   ... raise the stature of robust, deep processing in the NLP
+        community
+    -   ... become visible as an organization
+-   Which applications benefit most from deep processing?
+-   What research avenues are interesting but presently closed for lack
+    of relevant technology?
+
+August 18
+
+9:00 Introduction, what is DELPH-IN, what are we doing here? 9:30 10:00
+
+10:30-11:00 Coffee break
+
+11:00 11:30 12:00
+
+12:30-14:00 Lunch
+
+14:00 14:30 15:00 15:30
+
+16:00-16:30 Coffee break
+
+16:30 17:00 17:30
+
+August 19
+
+9:00 9:30 10:00
+
+10:30-11:00 Coffee break
+
+11:00 11:30 12:00
+
+12:30-14:00 Lunch
+
+14:00 14:30 15:00 15:30
+
+16:00-16:30 Coffee break
+
+16:30 17:00 17:30
+
+August 20
+
+9:00 9:30 10:00
+
+10:30-11:00 Coffee break
+
+11:00 11:30 12:00
+
+12:30-14:00 Lunch
+
+14:00 14:30 15:00 15:30
+
+16:00-16:30 Coffee break
+
+16:30 17:00 17:30 Concluding remarks
