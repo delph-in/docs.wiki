@@ -43,6 +43,8 @@ access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
+    -   (declined)
+
 -   [AnetteFrank](/AnetteFrank)
 
 -   [JeffGood](JeffGood)
@@ -104,6 +106,8 @@ access control.
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
+
+    -   (declined)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
