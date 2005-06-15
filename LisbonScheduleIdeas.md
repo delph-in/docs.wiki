@@ -38,12 +38,8 @@ specific we can be, the more useful the discussion is likely to be)...
 | 14:00         |                                                         |
 | 14:30         |                                                         |
 | 15:00         |                                                         |
-
-\|\| 15:30 \|\| \|\|
-
-|             |              |
-|-------------|--------------|
-| 16:00-16:30 | Coffee break |
+| 15:30         |                                                         |
+| 16:00-16:30   | Coffee break                                            |
 
 \|\| 16:30 \|\| \|\|
 
