@@ -1,9 +1,10 @@
 The following is the list of people invited for the first DELPH-IN
-meeting, August 18 - 20, 2005, in Lisbon. At the same time, this page
-provides the access control list for private pages in the DELPH-IN Wiki,
-hence annotations to individual participants need to go on a separate
-line (and not be prefixed with an asterisk), so as to not interfere with
-access control.
+meeting, August 18 - 20, 2005, in Lisbon
+([LisbonScheduleIdeas](LisbonScheduleIdeas)). At the same time, this
+page provides the access control list for private pages in the DELPH-IN
+Wiki, hence annotations to individual participants need to go on a
+separate line (and not be prefixed with an asterisk), so as to not
+interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
