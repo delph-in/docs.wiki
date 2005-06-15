@@ -24,11 +24,13 @@ specific we can be, the more useful the discussion is likely to be)...
 -   What research avenues are interesting but presently closed for lack
     of relevant technology?
 
-August 18
-
-9:00 Introduction, what is DELPH-IN, what are we doing here? 9:30 10:00
-
-10:30-11:00 Coffee break
+|                               |                                                         |
+|-------------------------------|---------------------------------------------------------|
+| &lt;rowspan = 2&gt; August 18 |                                                         |
+| 9:00                          | Introduction, what is DELPH-IN, what are we doing here? |
+| 9:30                          |                                                         |
+| 10:00                         |                                                         |
+| 10:30-11:00                   | Coffee break                                            |
 
 11:00 11:30 12:00
 
