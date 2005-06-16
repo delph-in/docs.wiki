@@ -44,9 +44,9 @@ back to, at least, Allegro CL and CLIM 5.0 should still work. The
 current LKB user interface is built atop CLIM (the Common-Lisp Interface
 Manager), such that graphical interactions and visualization will only
 be available with Allegro CLIM; there is partial support for
-\[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM and
-\[<http://www.digitool.com> Macintosh Common Lisp\], but your mileage
-may vary when it comes to graphic capabilities. The core of the LKB is
+\[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM. The
+Macintosh OS X binary is built using \[<http://www.digitool.com>
+Macintosh Common Lisp\], with native graphics. The core of the LKB is
 ANSI Common-Lisp and is known to compile in a variety of free Lisp
 implementations, including
 
