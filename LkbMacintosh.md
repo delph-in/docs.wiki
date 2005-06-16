@@ -1,4 +1,4 @@
-Macintosh version differences
+# Macintosh Version Differences
 
 On the Macintosh, the LKB does not use CLIM for graphics but instead
 uses native OS X graphics. The Macintosh LKB graphics code base is
