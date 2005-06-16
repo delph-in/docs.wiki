@@ -16,7 +16,7 @@ simply as a somewhat low-level form of reference documentation.
 
 # Supported Hard- and Software Platforms
 
-As of March 2005, ready-to-run binaries are available for the following
+As of June 2005, ready-to-run binaries are available for the following
 platforms:
 
 -   M$ Windows (x86; 98, ME, 2000, XP, Server 2003) in 32-bit mode;
