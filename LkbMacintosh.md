@@ -32,3 +32,6 @@ memory allocation by doing "Get Info" on it, selecting the check box
 "Open in the Classic environment", clicking on the "Memory" triangle,
 changing the minimum and preferred sizes, and finally unselecting the
 "Open in the Classic environment" check box.
+
+There is only minimal support for this version, so do not expect quick
+fixes for any bugs you might find.
