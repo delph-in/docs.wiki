@@ -22,7 +22,8 @@ platforms:
 -   M$ Windows (x86; 98, ME, 2000, XP, Server 2003) in 32-bit mode;
 -   Linux (x86, AMD64, and EM64T; glibc version 2.3) in 32- and 64-bit
     mode; and
--   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode.
+-   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode; and
+-   Macintosh OS X (10.3 or newer).
 
 Note that, on Linux, \[<http://www.openmotif.com>
 [OpenMotif](/OpenMotif)\] version 2.1 or later is required; the somewhat
@@ -30,9 +31,9 @@ older LessTif that still ships with some Linux distributions is known to
 *not* work. You may require system administrator support when
 un-installing LessTif or adding OpenMotif to your Linux installation.
 But maybe just try the LKB first: OpenMotif is fairly common by now.
-Additionally, there is an experimental binary distribution for MacOS X
-(based on Macintosh Common-Lisp) which can be obtained upon request from
-[JohnCarroll](JohnCarroll).
+There is only limited support from the LKB developers for the Macintosh
+version; see [LkbMacintosh](LkbMacintosh) for differences between this
+version and the LKB documentation.
 
 The main development environment for the LKB is \[<http://www.franz.com>
 Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
@@ -220,7 +221,8 @@ writable to you). Also, for successful operation, the LKB will need a
 writable directory to store its temporary files. In Windows, make sure
 that the environment variable TEMP (or TMP) points to a valid and
 writable directory, or create a new directory c:\\tmp. For Unix, make
-sure a directory called \~/tmp/ exists in your home directory.
+sure a directory called \~/tmp/ exists in your home directory (or
+\~/Documents/tmp/ on the Macintosh).
 
 Next, download the archive lkb\_data.tgz plus either (i) a binary
 archive for your hardware (e.g. lkb\_windows.zip or
@@ -228,19 +230,21 @@ lkb\_linux.x86.32.tgz) or (ii) the LKB source code as lkb\_source.tgz.
 Getting all three is fine too, of course. Unpack all archives into the
 DELPHINHOME, e.g. using a tool like \[<http://www.powerarchiver.com>
 [PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
-[WinZip](/WinZip)\] on Windows or the Unix *gzip* and *tar* shell
-commands (which are also included in the free CygWin package for
-Windows), e.g.
+[WinZip](/WinZip)\] on Windows,
+\[<http://www.stuffit.com/mac/downloads.html> Stuffit Expander\] on
+Macintosh, or the Unix *gzip* and *tar* shell commands (which are also
+included in the free CygWin package for Windows), e.g.
 
       gunzip -c lkb_data.tgz | tar xvf -
 
 If doing a binary install, at this point, you should be able to locate
-the LKB precompiled binary (lkb.exe in Windows and lkb on Unix; also see
-the automated install section above) and just execute it. Confirm that
-the *LKB Top* window pops up and is functional and then proceed to
-adding settings to your .emacs and .bashrc (or .tcshrc) files; see
-above. Should you need or want to compile the LKB source code, please
-consult the instructions on the [LkbCompilation](LkbCompilation) page.
+the LKB precompiled binary (lkb.exe in Windows and lkb on Unix/Mac OS X;
+also see the automated install section above) and just execute it.
+Confirm that the *LKB Top* window pops up and is functional and then
+proceed to adding settings to your .emacs and .bashrc (or .tcshrc)
+files; see above. Should you need or want to compile the LKB source
+code, please consult the instructions on the
+[LkbCompilation](LkbCompilation) page.
 
 # First-Time Use
 
@@ -296,4 +300,8 @@ LKB, see:
 -   [LkbLexDb](/LkbLexDb): Setting up and Using a Lexical Database
     (optional); and
 
--   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional).
+-   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional);
+    and
+
+-   [LkbMacintosh](LkbMacintosh): Differences between the Mac version
+    and the LKB documentation.
