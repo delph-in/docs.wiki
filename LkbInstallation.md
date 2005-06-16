@@ -83,10 +83,10 @@ DELPHINHOME), download the installer, and then have everything
 downloaded and installed for them. This procedure will also work in
 Windows environments when the free \[<http://www.cygwin.com>
 [CygWin](/CygWin)\] environment is installed, but note that the *wget*
-utility must be requested explicity when installing CygWin. For Windows
-users without CygWin (or ones who cannot work out how to re-run the
-CygWin installer in order to add *wget*), please see the instructions
-for manual installation below.
+utility must be requested explicity when installing CygWin. For
+Macintosh users, and Windows users without CygWin (or ones who cannot
+work out how to re-run the CygWin installer in order to add *wget*),
+please see the instructions for manual installation below.
 
 Assuming you want all DELPH-IN tools and resources in a sub-directory
 delphin/ to your own home directory, try the following:
