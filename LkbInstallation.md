@@ -179,7 +179,7 @@ developers team maintains the system in two versions, *stable* and
 *latest*. The *stable* version, usually, has been more thoroughly tested
 than later code snapshots but may lack newer functionality or support
 for recent versions of some operating systems (notably Linux). As of
-March 2005, the current LKB *stable* release was frozen in November 2002
+June 2005, the current LKB *stable* release was frozen in November 2002
 and will likely not work on recent Linux distributions; this version of
 the LKB is available for download from
 \[<http://lingo.stanford.edu/ftp/stable/>\]. Also available from the
