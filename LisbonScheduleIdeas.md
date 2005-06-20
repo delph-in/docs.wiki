@@ -30,6 +30,8 @@ And now some further topics suggested by participants:
 -   Further developments in RMRS
 -   How to approach potential future participants of DELPH-IN: Should
     we? To what extent? Under which criteria?
+-   Getting generation to work
+-   DELPH-IN tools and morphology/phonology
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
@@ -91,3 +93,4 @@ Talks with tentative titles to fill in to the schedule above:
     and Valia Kordoni
 -   Montage: HPSG Grammar Engineering for Language Documentation.
     Emily M. Bender and Jeff Good
+-   French. Jesse Tseng.
