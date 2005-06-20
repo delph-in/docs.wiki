@@ -24,6 +24,13 @@ specific we can be, the more useful the discussion is likely to be)...
 -   What research avenues are interesting but presently closed for lack
     of relevant technology?
 
+And now some further topics suggested by participants:
+
+-   Questions on use of latest Matrix
+-   Further developments in RMRS
+-   How to approach potential future participants of DELPH-IN: Should
+    we? To what extent? Under which criteria?
+
 |               |                                                         |
 |---------------|---------------------------------------------------------|
 | **August 18** |                                                         |
@@ -77,3 +84,8 @@ specific we can be, the more useful the discussion is likely to be)...
 | 16:30         |                                                         |
 | 17:00         |                                                         |
 | 17:30         | Concluding remarks                                      |
+
+Talks with tentative titles to fill in to the schedule above:
+
+-   Modern Greek Resource Grammar: Present and Future. Alexandros Poulis
+    and Valia Kordoni
