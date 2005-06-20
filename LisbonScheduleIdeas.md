@@ -89,3 +89,5 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   Modern Greek Resource Grammar: Present and Future. Alexandros Poulis
     and Valia Kordoni
+-   Montage: HPSG Grammar Engineering for Language Documentation.
+    Emily M. Bender and Jeff Good
