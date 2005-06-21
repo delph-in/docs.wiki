@@ -98,10 +98,17 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   Modern Greek Resource Grammar: Present and Future. Alexandros Poulis
     and Valia Kordoni
+
 -   Montage: HPSG Grammar Engineering for Language Documentation.
     Emily M. Bender and Jeff Good
+
 -   French. Jesse Tseng
+
 -   Challenges and Opportunities for Hybrid Deep and Shallow Processing
     Approaches. Applications and Chances for Cooperation. Hans Uszkoreit
+
 -   HPSG Processing at DFKI and Saarland University: Summary of Results
     and Plans. Hans Uszkoreit
+
+-   [NorSource](/NorSource) - current developments. Lars Hellan and
+    Dorothee Beermann
