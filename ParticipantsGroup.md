@@ -122,6 +122,8 @@ interfere with access control.
 
 -   [MelanieSiegel](/MelanieSiegel)
 
+    -   (confirmed)
+
 -   [TakaakiTanaka](/TakaakiTanaka)
 
     -   (declined)
