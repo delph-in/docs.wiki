@@ -32,6 +32,13 @@ And now some further topics suggested by participants:
     we? To what extent? Under which criteria?
 -   Getting generation to work
 -   DELPH-IN tools and morphology/phonology
+-   Development of DELPHIN repository (systems, tools, data, lingware)
+-   Comparative evaluation
+-   Multilingual applications, including MT
+-   Prospects for joint projects
+-   Partnerships, membership and outreach
+-   Visibility, joint PR, presence at international events
+-   DELPH-IN web site
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
@@ -93,4 +100,8 @@ Talks with tentative titles to fill in to the schedule above:
     and Valia Kordoni
 -   Montage: HPSG Grammar Engineering for Language Documentation.
     Emily M. Bender and Jeff Good
--   French. Jesse Tseng.
+-   French. Jesse Tseng
+-   Challenges and Opportunities for Hybrid Deep and Shallow Processing
+    Approaches. Applications and Chances for Cooperation. Hans Uszkoreit
+-   HPSG Processing at DFKI and Saarland University: Summary of Results
+    and Plans. Hans Uszkoreit
