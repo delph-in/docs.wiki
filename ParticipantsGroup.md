@@ -34,6 +34,8 @@ interfere with access control.
 
 -   [AnnCopestake](AnnCopestake)
 
+    -   (declined)
+
 -   [ScottDrellishak](ScottDrellishak)
 
     -   (confirmed)
