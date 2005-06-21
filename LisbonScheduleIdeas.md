@@ -39,6 +39,17 @@ And now some further topics suggested by participants:
 -   Partnerships, membership and outreach
 -   Visibility, joint PR, presence at international events
 -   DELPH-IN web site
+-   Future development of deep processing software: licence issues, new
+    features, extension of existing tools
+-   Documentation of grammars and tools: Efficient ways and standard
+    tests
+-   Strategies for coverage, new domains, lexical acquisition,
+    robustness and evaluation
+-   Recent developments and ideas in the Grammar Matrix
+-   Propogation of our ideas: usage of DELPH-IN, teaching, publication
+    efforts
+-   Joined work and possible project ideas
+-   Open source licenses: a common DELPH-IN standard?
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
@@ -112,3 +123,8 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   [NorSource](/NorSource) - current developments. Lars Hellan and
     Dorothee Beermann
+
+-   Statistical Approach towards Deep Lexical Acquisition. Yi Zhang
+
+-   JACY development and/or HoG architecture demonstration. Melanie
+    Siegel
