@@ -50,6 +50,9 @@ And now some further topics suggested by participants:
     efforts
 -   Joined work and possible project ideas
 -   Open source licenses: a common DELPH-IN standard?
+-   Current developments in statistical modeling (primarily parse
+    selection): particularly refining or retraining models for
+    applications in specific domains
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
@@ -107,8 +110,8 @@ And now some further topics suggested by participants:
 
 Talks with tentative titles to fill in to the schedule above:
 
--   Modern Greek Resource Grammar: Present and Future. Alexandros Poulis
-    and Valia Kordoni
+-   Modern Greek Resource Grammar: Present and Future. Alexandros
+    Poulis, Valia Kordoni, and Frederik Fouvry
 
 -   Montage: HPSG Grammar Engineering for Language Documentation.
     Emily M. Bender and Jeff Good
@@ -124,7 +127,12 @@ Talks with tentative titles to fill in to the schedule above:
 -   [NorSource](/NorSource) - current developments. Lars Hellan and
     Dorothee Beermann
 
+-   Multi-verb constructions in a West African Language. Lars Hellan and
+    Dorothee Beermann (if time allows)
+
 -   Statistical Approach towards Deep Lexical Acquisition. Yi Zhang
 
--   JACY development and/or HoG architecture demonstration. Melanie
-    Siegel
+-   JACY development. Melanie Siegel
+
+-   Construction of an MRS Treebank for the TIGER Dependency Corpus.
+    Anette Frank and Kathrin Spreyer
