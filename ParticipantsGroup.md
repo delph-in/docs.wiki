@@ -36,6 +36,10 @@ interfere with access control.
 
     -   (declined)
 
+-   [BertholdCrysmann](BertholdCrysmann)
+
+    -   (confirmed)
+
 -   [ScottDrellishak](ScottDrellishak)
 
     -   (confirmed)
@@ -55,6 +59,8 @@ interfere with access control.
     -   (declined)
 
 -   [AnetteFrank](/AnetteFrank)
+
+    -   (confirmed)
 
 -   [JeffGood](JeffGood)
 
@@ -122,6 +128,8 @@ interfere with access control.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
+    -   (confirmed)
+
 -   [MelanieSiegel](/MelanieSiegel)
 
     -   (confirmed)
@@ -132,9 +140,11 @@ interfere with access control.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
-    -   (confirmed)
+    -   (declined)
 
 -   [JesseTseng](JesseTseng)
+
+    -   (confirmed)
 
 -   [TestUser](/TestUser)
 
