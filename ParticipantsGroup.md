@@ -118,6 +118,8 @@ interfere with access control.
 
 -   [IvanSag](/IvanSag)
 
+    -   (confirmed --- arriving late 8/19)
+
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MelanieSiegel](/MelanieSiegel)
