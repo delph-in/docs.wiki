@@ -59,6 +59,8 @@ And now some further topics suggested by participants:
     ways of integrating statistical scope resolution and resolution of
     modifier attachment (MRS-based), weighting of transfer rules
     (MRS-based MT), realization-banking/selection in generation.
+-   Matrix updates: What would the community like to see? What makes it
+    feasible to integrate new Matrix versions?
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
