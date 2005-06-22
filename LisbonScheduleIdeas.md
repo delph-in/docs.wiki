@@ -53,6 +53,12 @@ And now some further topics suggested by participants:
 -   Current developments in statistical modeling (primarily parse
     selection): particularly refining or retraining models for
     applications in specific domains
+-   Generation from RMRS (what's planned, what's available)
+-   Integration of symbolic and stochastic processing: Prase selection
+    (integretation into both development and runtime systems), possible
+    ways of integrating statistical scope resolution and resolution of
+    modifier attachment (MRS-based), weighting of transfer rules
+    (MRS-based MT), realization-banking/selection in generation.
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
@@ -136,3 +142,14 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   Construction of an MRS Treebank for the TIGER Dependency Corpus.
     Anette Frank and Kathrin Spreyer
+
+-   Spanish and Catalan Grammars: Lexical Clustering. Montserrat Marimon
+    and Nuria Bel
+
+-   German Grammar: Morphological Component, MRS Output, First Results
+    in Generation. Berthold Crysmann
+
+-   Heart of Gold overview. Ulli Schaefer
+
+-   Matrix Modules: Development and User Interface. Dan Flickinger and
+    Emily M. Bender
