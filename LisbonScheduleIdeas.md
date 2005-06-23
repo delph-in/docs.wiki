@@ -60,7 +60,8 @@ And now some further topics suggested by participants:
     modifier attachment (MRS-based), weighting of transfer rules
     (MRS-based MT), realization-banking/selection in generation.
 -   Matrix updates: What would the community like to see? What makes it
-    feasible to integrate new Matrix versions?
+    feasible to integrate new Matrix versions? What kinds of community
+    input to Matrix development are likely to be most effective?
 -   Delph-In infrastructures
 -   Parallel grammars and MT
 -   Integration of deep and shallow grammars
@@ -135,8 +136,8 @@ Talks with tentative titles to fill in to the schedule above:
 -   HPSG Processing at DFKI and Saarland University: Summary of Results
     and Plans. Hans Uszkoreit
 
--   [NorSource](/NorSource) - current developments. Lars Hellan and
-    Dorothee Beermann
+-   [NorSource](/NorSource) - current developments (preposition
+    semantics). Lars Hellan and Dorothee Beermann
 
 -   Multi-verb constructions in a West African Language. Lars Hellan and
     Dorothee Beermann (if time allows)
