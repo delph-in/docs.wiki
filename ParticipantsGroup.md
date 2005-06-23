@@ -8,6 +8,8 @@ interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
+    -   (confirmed)
+
 -   [ToniBadia](/ToniBadia)
 
 -   [SergioBalari](/SergioBalari)
@@ -15,6 +17,10 @@ interfere with access control.
 -   [TimBaldwin](TimBaldwin)
 
     -   (declined)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+    -   (possible)
 
 -   [EmilyBender](EmilyBender)
 
