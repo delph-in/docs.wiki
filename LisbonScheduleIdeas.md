@@ -61,6 +61,9 @@ And now some further topics suggested by participants:
     (MRS-based MT), realization-banking/selection in generation.
 -   Matrix updates: What would the community like to see? What makes it
     feasible to integrate new Matrix versions?
+-   Delph-In infrastructures
+-   Parallel grammars and MT
+-   Integration of deep and shallow grammars
 
 |               |                                                         |
 |---------------|---------------------------------------------------------|
@@ -155,3 +158,5 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   Matrix Modules: Development and User Interface. Dan Flickinger and
     Emily M. Bender
+
+-   Scandinavian Matrix Swedish Grammars. Lars Ahrenberg and Sara Styme
