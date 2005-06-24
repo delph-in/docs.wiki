@@ -25,13 +25,15 @@ Windows versions. The main differences are:
     clickable.
 
 When it starts up, the LKB tries to allocate around 400MB for itself --
-this should be plenty to work with the LinGO ERG. Smaller grammars will
-require less space, and if you find that your machine doesn't have
-enough memory or swap space to start up the LKB you can reduce its
-memory allocation by doing "Get Info" on it, selecting the check box
-"Open in the Classic environment", clicking on the "Memory" triangle,
-changing the minimum and preferred sizes, and finally unselecting the
-"Open in the Classic environment" check box.
+this should be plenty to work with the LinGO ERG (but be aware that if
+your machine has only 512MB memory then you might see significant
+slow-downs if you try to run other applications at the same time).
+Smaller grammars will require less than 400MB, and if you find that your
+machine doesn't have enough memory or swap space to start up the LKB you
+can reduce its memory allocation by doing "Get Info" on it, selecting
+the check box "Open in the Classic environment", clicking on the
+"Memory" triangle, changing the minimum and preferred sizes, and finally
+unselecting the "Open in the Classic environment" check box.
 
 There is only minimal support for this version, so do not expect quick
 fixes for any bugs you might find.
