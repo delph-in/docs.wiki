@@ -18,8 +18,8 @@ Windows versions. The main differences are:
     Applications/Utilities). See the Grab Help topic "Taking a picture
     of a window".
 -   When parsing a sentence, each parse tree is displayed in a separate
-    window. A command to show the chart parse chart is available in the
-    Parse menu, not in the parse result window.
+    window. A command to show the parse chart is available in the Parse
+    menu, not in the parse result window.
 -   The MRS windows that can be obtained from parse windows contain just
     a simple textual display, so type names within them are not
     clickable.
