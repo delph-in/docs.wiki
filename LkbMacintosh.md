@@ -1,6 +1,4 @@
-# Macintosh Version
-
-## Differences from the LKB Documentation
+# Differences from the LKB Documentation
 
 On the Macintosh, the LKB does not use CLIM for graphics but instead
 uses native OS X graphics. The Macintosh LKB graphics code base is
@@ -38,7 +36,7 @@ changing the minimum and preferred sizes, and finally unselecting the
 There is only minimal support for this version, so do not expect quick
 fixes for any bugs you might find.
 
-## Legal Stuff
+# Legal Stuff
 
 This version of the LKB is built in Macintosh Common Lisp ("MCL").
 DIGITOOL holds the copyright to MCL.
