@@ -303,5 +303,5 @@ LKB, see:
 -   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional);
     and
 
--   [LkbMacintosh](LkbMacintosh): Differences between the Mac version
-    and the LKB documentation.
+-   [LkbMacintosh](LkbMacintosh): Additional documentation for the Mac
+    version of the LKB.
