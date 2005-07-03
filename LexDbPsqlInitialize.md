@@ -21,7 +21,11 @@
 
 -   Selecting a non-C locale hurts performance by disabling index
     optimizations for certain operators -- see
-    <http://www.postgresql.org/docs/8.0/static/charset.html>.
+    <http://www.postgresql.org/docs/8.0/static/charset.html>. The
+    environment variables LC\_COLLATE and LC\_CTYPE are recorded during
+    server initialization and automatically adopted at server startup.
+    It is perfectly safe to later select a different (non-C) locale when
+    creating a database within the server.
 
 ## Create User Accounts
 
