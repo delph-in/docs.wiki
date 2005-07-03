@@ -2,8 +2,8 @@
 
 -   \[<http://www.postgresql.org/download/> PostgreSQL server\] version
     7.4 or above must be running either on the local machine or remotely
-    over a TCP/IP port. You should set the database locale to C: use the
-    --locale=C option when initializing the server with initdb, or
+    over a TCP/IP port. You should set the database locale to C; eg. use
+    the --locale=C option when initializing the server with initdb, or
     select the C locale when prompted by the M$ Windows installer.
 
 -   Create user accounts.
@@ -16,6 +16,12 @@
     environment variable\] PGPORT.
 
 -   Restart PostgreSQL server.
+
+*Notes:*
+
+-   Selecting a non-C locale hurts performance by disabling index
+    optimizations for certain operators -- see
+    <http://www.postgresql.org/docs/8.0/static/charset.html>.
 
 ## Create User Accounts
 
