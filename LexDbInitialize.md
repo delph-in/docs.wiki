@@ -25,29 +25,12 @@ override this default provide a further argument to the *install-lexdb*
 script. Eg. :
 bash install-lexdb.sh jap \~/jap/lexdb.fld \~/jap/lexdb.dfn "-E EUC\_JP")
 
--   Copy field mappings into new LexDB:
+-   You can view the field mappings in the field **dfn** just to make
+    sure:
 
 <!-- -->
 
-     $ cd ~/erg
-     $ psql -U lexdb erg
-    Welcome to psql 7.4.7, the PostgreSQL interactive terminal.
-
-    Type:  \copyright for distribution terms
-           \h for help with SQL commands
-           \? for help on internal slash commands
-           \g or terminate with semicolon to execute query
-           \q to quit
-
-    erg=> \copy defn from lexdb.dfn
-    \.
-    erg=> 
-
--   and view the field mappings in the field **defn** just to make sure:
-
-<!-- -->
-
-    erg=> select * from defn;
+    erg=> select * from dfn;
      mode | slot  |   field    |               path               |    type
     ------+-------+------------+----------------------------------+-------------
      erg  | id    | name          |                                  | symbol
