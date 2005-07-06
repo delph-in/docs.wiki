@@ -126,7 +126,7 @@ Talks with tentative titles to fill in to the schedule above:
     Poulis, Valia Kordoni, and Frederik Fouvry
 
 -   Montage: HPSG Grammar Engineering for Language Documentation.
-    Emily M. Bender and Jeff Good
+    Emily M. Bender and Jeff Good (schedule for 18th or 19th)
 
 -   French. Jesse Tseng
 
@@ -161,3 +161,9 @@ Talks with tentative titles to fill in to the schedule above:
     Emily M. Bender
 
 -   Scandinavian Matrix Swedish Grammars. Lars Ahrenberg and Sara Styme
+
+-   Recent and upcoming extensions to the LKB and \[incr tsdb()\].
+    Stephan Oepen
+
+-   The Spanish grammar and tools for lexical encoding. Montserrat
+    Marimon and Nuria Bel
