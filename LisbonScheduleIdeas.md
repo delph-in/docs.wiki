@@ -173,3 +173,6 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   A "text interface" for deep linguistic processing: General input
     text. Ben Waldron
+
+-   Brief presentation on [GramaXing](/GramaXing) Project and new
+    Portuguese Grammar. Antonio Branco
