@@ -168,8 +168,8 @@ Talks with tentative titles to fill in to the schedule above:
 -   The Spanish grammar and tools for lexical encoding. Montserrat
     Marimon and Nuria Bel
 
--   Korean Resource Grammar: Present and Future. Jong-Bok Kim and
-    Jaehyung Yang
+-   Status Quo of Korean Resource Grammar and A Korean-Japanese Joint
+    Project. Jong-Bok Kim and Jaehyung Yang (schedule for 19th or 20th)
 
 -   A "text interface" for deep linguistic processing: General input
     text. Ben Waldron
