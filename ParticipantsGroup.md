@@ -94,7 +94,7 @@ interfere with access control.
 
 -   [JongBokKim](JongBokKim)
 
-    -   (confirmed)
+    -   (confirmed: last two days 19-20)
 
 -   [ValiaKordoni](ValiaKordoni)
 
