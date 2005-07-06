@@ -167,3 +167,9 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   The Spanish grammar and tools for lexical encoding. Montserrat
     Marimon and Nuria Bel
+
+-   Korean Resource Grammar: Present and Future. Jong-Bok Kim and
+    Jaehyung Yang
+
+-   A "text interface" for deep linguistic processing: General input
+    text. Ben Waldron
