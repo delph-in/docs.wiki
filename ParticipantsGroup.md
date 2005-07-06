@@ -34,6 +34,8 @@ interfere with access control.
 
 -   [AntonioBranco](AntonioBranco)
 
+    -   (confirmed)
+
 -   [JohnCarroll](JohnCarroll)
 
     -   (declined)
