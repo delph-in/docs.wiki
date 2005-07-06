@@ -70,7 +70,7 @@ interfere with access control.
 
 -   [JeffGood](JeffGood)
 
-    -   (confirmed)
+    -   (confirmed -- leaving the afternoon of 8/20)
 
 -   [TakaoGunji](/TakaoGunji)
 
@@ -91,6 +91,8 @@ interfere with access control.
 -   [BerndKiefer](BerndKiefer)
 
 -   [JongBokKim](JongBokKim)
+
+    -   (confirmed)
 
 -   [ValiaKordoni](ValiaKordoni)
 
@@ -163,6 +165,8 @@ interfere with access control.
 -   [EnricVallduvi](/EnricVallduvi)
 
 -   [ErikVelldal](ErikVelldal)
+
+    -   (declined, though might change at last minute)
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
