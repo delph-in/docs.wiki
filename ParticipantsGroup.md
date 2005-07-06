@@ -84,7 +84,7 @@ interfere with access control.
 
 -   [PetterHaugereid](PetterHaugereid)
 
-    -   (confirmed: last two days 19-29)
+    -   (confirmed: last two days 19-20)
 
 -   [LarsHellan](/LarsHellan)
 
