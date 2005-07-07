@@ -104,6 +104,8 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
+    -   (declined; someone has to kick of the semester back at UiO)
+
 -   [MontserratMarimon](/MontserratMarimon)
 
     -   (confirmed)
