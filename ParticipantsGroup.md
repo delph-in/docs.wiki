@@ -54,6 +54,8 @@ interfere with access control.
 
 -   [LivEllingsen](/LivEllingsen)
 
+    -   (declined)
+
 -   [DanFlickinger](DanFlickinger)
 
     -   (confirmed)
@@ -125,6 +127,8 @@ interfere with access control.
 -   [PatriziaPaggio](/PatriziaPaggio)
 
 -   [WoodleyPackard](/WoodleyPackard)
+
+    -   (likely)
 
 -   [AlexandrosPoulis](/AlexandrosPoulis)
 
