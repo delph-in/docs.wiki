@@ -176,3 +176,6 @@ Talks with tentative titles to fill in to the schedule above:
 
 -   Brief presentation on GramaXing Project and new Portuguese Grammar.
     Antonio Branco
+
+-   A methodoogy for the development of wide-coverage HPSG grammars.
+    Yusuke Miyao
