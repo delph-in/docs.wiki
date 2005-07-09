@@ -66,59 +66,59 @@ And now some further topics suggested by participants:
 -   Parallel grammars and MT
 -   Integration of deep and shallow grammars
 
-|               |                                                                                  |                                    |
-|---------------|----------------------------------------------------------------------------------|------------------------------------|
-| **August 18** |                                                                                  |                                    |
-| 9:00          | Introduction, what is DELPH-IN, what are we doing here?                          |                                    |
-| 9:30          | Construction of an MRS Treebank for the TIGER Dependency Corpus                  | Anette Frank and Kathrin Spreyer   |
-| 10:00         | A "text interface" for deep linguistic processing: General input text            | Ben Waldron                        |
-| 10:30-11:00   | Coffee break                                                                     |                                    |
-| 11:00         | German Grammar: Morphological Component, MRS Output, First Results in Generation | Berthold Crysmann                  |
-| 11:30         | [NorSource](/NorSource) - current developments (preposition semantics)           | Lars Hellan and Dorothee Beermann  |
-| 12:00         | Scandinavian Matrix Swedish Grammars                                             | Lars Ahrenberg and Sara Styme      |
-| 12:30-14:00   | Lunch                                                                            |                                    |
-| 14:00         |                                                                                  |                                    |
-| 14:30         |                                                                                  |                                    |
-| 15:00         |                                                                                  |                                    |
-| 15:30         |                                                                                  |                                    |
-| 16:00-16:30   | Coffee break                                                                     |                                    |
-| 16:30         | Statistical Approach towards Deep Lexical Acquisition                            | Yi Zhang                           |
-| 17:00         | A methodoogy for the development of wide-coverage HPSG grammars                  | Yusuke Miyao                       |
-| 17:30         | Matrix Modules: Development and User Interface                                   | Emily M. Bender and Dan Flickinger |
-| **August 19** |                                                                                  |                                    |
-| 9:00          |                                                                                  |                                    |
-| 9:30          |                                                                                  |                                    |
-| 10:00         |                                                                                  |                                    |
-| 10:30-11:00   | Coffee break                                                                     |                                    |
-| 11:00         |                                                                                  |                                    |
-| 11:30         |                                                                                  |                                    |
-| 12:00         |                                                                                  |                                    |
-| 12:30-14:00   | Lunch                                                                            |                                    |
-| 14:00         |                                                                                  |                                    |
-| 14:30         |                                                                                  |                                    |
-| 15:00         |                                                                                  |                                    |
-| 15:30         |                                                                                  |                                    |
-| 16:00-16:30   | Coffee break                                                                     |                                    |
-| 16:30         |                                                                                  |                                    |
-| 17:00         |                                                                                  |                                    |
-| 17:30         |                                                                                  |                                    |
-| **August 20** |                                                                                  |                                    |
-| 9:00          |                                                                                  |                                    |
-| 9:30          |                                                                                  |                                    |
-| 10:00         |                                                                                  |                                    |
-| 10:30-11:00   | Coffee break                                                                     |                                    |
-| 11:00         |                                                                                  |                                    |
-| 11:30         |                                                                                  |                                    |
-| 12:00         |                                                                                  |                                    |
-| 12:30-14:00   | Lunch                                                                            |                                    |
-| 14:00         |                                                                                  |                                    |
-| 14:30         |                                                                                  |                                    |
-| 15:00         |                                                                                  |                                    |
-| 15:30         |                                                                                  |                                    |
-| 16:00-16:30   | Coffee break                                                                     |                                    |
-| 16:30         |                                                                                  |                                    |
-| 17:00         |                                                                                  |                                    |
-| 17:30         | Concluding remarks                                                               |                                    |
+|               |                                                                                                                          |                                    |
+|---------------|--------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| **August 18** |                                                                                                                          |                                    |
+| 9:00          | Introduction, what is DELPH-IN, what are we doing here?                                                                  |                                    |
+| 9:30          | HPSG Processing at DFKI and Saarland University: Summary of Results and Plans                                            | Hans Uszkoreit                     |
+| 10:00         | A "text interface" for deep linguistic processing: General input text                                                    | Ben Waldron                        |
+| 10:30-11:00   | Coffee break                                                                                                             |                                    |
+| 11:00         | German Grammar: Morphological Component, MRS Output, First Results in Generation                                         | Berthold Crysmann                  |
+| 11:30         | [NorSource](/NorSource) - current developments (preposition semantics)                                                   | Lars Hellan and Dorothee Beermann  |
+| 12:00         | Scandinavian Matrix Swedish Grammars                                                                                     | Lars Ahrenberg and Sara Styme      |
+| 12:30-14:00   | Lunch                                                                                                                    |                                    |
+| 14:00         |                                                                                                                          |                                    |
+| 14:30         |                                                                                                                          |                                    |
+| 15:00         |                                                                                                                          |                                    |
+| 15:30         |                                                                                                                          |                                    |
+| 16:00-16:30   | Coffee break                                                                                                             |                                    |
+| 16:30         | Statistical Approach towards Deep Lexical Acquisition                                                                    | Yi Zhang                           |
+| 17:00         | A methodoogy for the development of wide-coverage HPSG grammars                                                          | Yusuke Miyao                       |
+| 17:30         | Matrix Modules: Development and User Interface                                                                           | Emily M. Bender and Dan Flickinger |
+| **August 19** |                                                                                                                          |                                    |
+| 9:00          | Construction of an MRS Treebank for the TIGER Dependency Corpus                                                          | Anette Frank and Kathrin Spreyer   |
+| 9:30          | Recent and upcoming extensions to the LKB and \[incr tsdb()\]                                                            | Stephan Oepen                      |
+| 10:00         |                                                                                                                          |                                    |
+| 10:30-11:00   | Coffee break                                                                                                             |                                    |
+| 11:00         | French                                                                                                                   | Jesse Tseng                        |
+| 11:30         | Spanish and Catalan Grammars: Lexical Clustering                                                                         | Montserrat Marimon and Nuria Bel   |
+| 12:00         | GramaXing Project and new Portuguese Grammar                                                                             | Antonio Branco                     |
+| 12:30-14:00   | Lunch                                                                                                                    |                                    |
+| 14:00         |                                                                                                                          |                                    |
+| 14:30         |                                                                                                                          |                                    |
+| 15:00         |                                                                                                                          |                                    |
+| 15:30         |                                                                                                                          |                                    |
+| 16:00-16:30   | Coffee break                                                                                                             |                                    |
+| 16:30         |                                                                                                                          |                                    |
+| 17:00         | Heart of Gold overview                                                                                                   | Ulli Schaefer                      |
+| 17:30         | Montage: HPSG Grammar Engineering for Language Documentation                                                             | Emily M. Bender and Jeff Good      |
+| **August 20** |                                                                                                                          |                                    |
+| 9:00          |                                                                                                                          |                                    |
+| 9:30          |                                                                                                                          |                                    |
+| 10:00         |                                                                                                                          |                                    |
+| 10:30-11:00   | Coffee break                                                                                                             |                                    |
+| 11:00         |                                                                                                                          |                                    |
+| 11:30         |                                                                                                                          |                                    |
+| 12:00         |                                                                                                                          |                                    |
+| 12:30-14:00   | Lunch                                                                                                                    |                                    |
+| 14:00         |                                                                                                                          |                                    |
+| 14:30         |                                                                                                                          |                                    |
+| 15:00         |                                                                                                                          |                                    |
+| 15:30         |                                                                                                                          |                                    |
+| 16:00-16:30   | Coffee break                                                                                                             |                                    |
+| 16:30         |                                                                                                                          |                                    |
+| 17:00         |                                                                                                                          |                                    |
+| 17:30         | Challenges and Opportunities for Hybrid Deep and Shallow Processing Approaches: Applications and Chances for Cooperation | Hans Uszkoreit                     |
 
 Talks with tentative titles to fill in to the schedule above:
 
