@@ -12,13 +12,13 @@
 | 12:00         | Scandinavian Matrix Swedish Grammars                                             | Lars Ahrenberg and Sara Styme     |
 | 12:30-14:00   | Lunch                                                                            |                                   |
 
-\|\| 14:00-15:00\|\| Discussion I: What do we want to get out of
+\|\| 14:00-15:00 \|\| Discussion I: What do we want to get out of
 Delph-In? Given that, how should we decide who else to approach, and how
-should we approach them? \|\| Moderator: TBD&lt;br&gt; Scribe: TBD\|\|
+should we approach them? \|\| Moderator: TBD Scribe: TBD\|\|
 
 |               |                                                                                                                                                                                                                                              |                                                       |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| 15:00-16:00   | Discussion II: What can we do to promote the visibility of Delph-In and its agenda within the field of computational linguistics? (Subtopic: What material should we add to the website, and how can this be done in a distributed fashion?) | Moderator: TBD&lt;br&gt;Scribe: TBD                   |
+| 15:00-16:00   | Discussion II: What can we do to promote the visibility of Delph-In and its agenda within the field of computational linguistics? (Subtopic: What material should we add to the website, and how can this be done in a distributed fashion?) | Moderator: TBD Scribe: TBD                            |
 | 16:00-16:30   | Coffee break                                                                                                                                                                                                                                 |                                                       |
 | 16:30         | Statistical Approach towards Deep Lexical Acquisition                                                                                                                                                                                        | Yi Zhang                                              |
 | 17:00         | A methodoogy for the development of wide-coverage HPSG grammars                                                                                                                                                                              | Yusuke Miyao                                          |
