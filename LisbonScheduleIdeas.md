@@ -1,4 +1,28 @@
-[LisbonDiscussionSuggestions](LisbonDiscussionSuggestions)
+The schedule below represents (I believe) all of the presentations which
+have been volunteered, along with a selection of the suggested
+discussion topics (namely those judged by Emily to be most likely to be
+productive). Each discussion topic needs a moderator to present the
+topic and some starting points for discussion (probably in the form of
+specific questions) and a scribe to note down the ideas that come out of
+the discussion. The scribe and the moderator should be different people,
+and the scribe will also have the responsibility for posting his/her
+notes to the wiki.
+
+We need two standing committee volunteers to take the introduction and
+concluding remarks.
+
+This schedule is (obviously) open to being edited, and there are a few
+open slots available for other presentations which might come in. The
+original discussion ideas can be found at
+[LisbonDiscussionSuggestions](LisbonDiscussionSuggestions), if anyone
+wants to look them over and use them as inspiration to revise the
+planned discussions below.
+
+One possibility not represented by this schedule is the idea of smaller
+discussions, or break-outs. It looks like there's going to be about 30
+people in attendance, which is a little large for group discussions. On
+the other hand, I suspect that many folks won't want to miss any of the
+discussions.
 
 |               |                                                                                                                                                                                                                                                                                                                             |                                                       |
 |---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
@@ -40,68 +64,9 @@
 | 11:00         | Challenges and Opportunities for Hybrid Deep and Shallow Processing Approaches: Applications and Chances for Cooperation                                                                                                                                                                                                    | Hans Uszkoreit                                        |
 | 11:30-12:30   | Discussion V: Research avenues: Future applications, resources, tools, additional features for existing tools. What's ripe to work on now? What other appropriate avenues are waiting on what prerequisite developments? What strategies seem promising for moving grammars to new domains, and what technology would help? | Moderator: TBD Scribe: TBD                            |
 | 12:30-14:00   | Lunch                                                                                                                                                                                                                                                                                                                       |                                                       |
-| 14:00-15:00   | Discussion VI: TBD                                                                                                                                                                                                                                                                                                          | Moderator: TBD Scribe: TBD                            |
-| 15:00-16:00   | Discussion VII: Developing a standard Delph-In open source license                                                                                                                                                                                                                                                          | Moderator: TBD Scribe TBD                             |
+| 14:00-14:45   | Discussion VI: Designing and creating a Delph-In repository (systems, tools, data, lingware)                                                                                                                                                                                                                                | Moderator: TBD Scribe: TBD                            |
+| 14:45-15:15   | Discussion VII: Developing a standard Delph-In open source license                                                                                                                                                                                                                                                          | Moderator: TBD Scribe: TBD                            |
+| 15:15-16:00   | Discussion VIII: Comparative evaluation                                                                                                                                                                                                                                                                                     | Moderator: TBD Scribe TBD                             |
 | 16:00-16:30   | Coffee break                                                                                                                                                                                                                                                                                                                |                                                       |
-| 16:30-17:30   | Discussion VIII: Matrix updates: What would the community like to see? What makes it feasible to integrate new Matrix versions? What kinds of community input to Matrix developers would be most effective?                                                                                                                 | Moderator: TBD Scribe TBD                             |
+| 16:30-17:30   | Discussion IX: Matrix updates: What would the community like to see? What makes it feasible to integrate new Matrix versions? What kinds of community input to Matrix developers would be most effective?                                                                                                                   | Moderator: TBD Scribe TBD                             |
 | 17:30         | Concluding Remarks                                                                                                                                                                                                                                                                                                          | Standing Committee member                             |
-
-Talks with tentative titles to fill in to the schedule above:
-
--   Modern Greek Resource Grammar: Present and Future. Alexandros
-    Poulis, Valia Kordoni, and Frederik Fouvry
-
--   Montage: HPSG Grammar Engineering for Language Documentation.
-    Emily M. Bender and Jeff Good (schedule for 18th or 19th)
-
--   French. Jesse Tseng
-
--   Challenges and Opportunities for Hybrid Deep and Shallow Processing
-    Approaches. Applications and Chances for Cooperation. Hans Uszkoreit
-
--   HPSG Processing at DFKI and Saarland University: Summary of Results
-    and Plans. Hans Uszkoreit
-
--   [NorSource](/NorSource) - current developments (preposition
-    semantics). Lars Hellan and Dorothee Beermann
-
--   Multi-verb constructions in a West African Language. Lars Hellan and
-    Dorothee Beermann (if time allows)
-
--   Statistical Approach towards Deep Lexical Acquisition. Yi Zhang
-
--   JACY development. Melanie Siegel
-
--   Construction of an MRS Treebank for the TIGER Dependency Corpus.
-    Anette Frank and Kathrin Spreyer
-
--   Spanish and Catalan Grammars: Lexical Clustering. Montserrat Marimon
-    and Nuria Bel
-
--   German Grammar: Morphological Component, MRS Output, First Results
-    in Generation. Berthold Crysmann
-
--   Heart of Gold overview. Ulli Schaefer
-
--   Matrix Modules: Development and User Interface. Dan Flickinger and
-    Emily M. Bender
-
--   Scandinavian Matrix Swedish Grammars. Lars Ahrenberg and Sara Styme
-
--   Recent and upcoming extensions to the LKB and \[incr tsdb()\].
-    Stephan Oepen
-
--   The Spanish grammar and tools for lexical encoding. Montserrat
-    Marimon and Nuria Bel
-
--   Status Quo of Korean Resource Grammar and A Korean-Japanese Joint
-    Project. Jong-Bok Kim and Jaehyung Yang (schedule for 19th or 20th)
-
--   A "text interface" for deep linguistic processing: General input
-    text. Ben Waldron
-
--   Brief presentation on GramaXing Project and new Portuguese Grammar.
-    Antonio Branco
-
--   A methodoogy for the development of wide-coverage HPSG grammars.
-    Yusuke Miyao
