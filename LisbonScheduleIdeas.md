@@ -66,59 +66,59 @@ And now some further topics suggested by participants:
 -   Parallel grammars and MT
 -   Integration of deep and shallow grammars
 
-|               |                                                         |
-|---------------|---------------------------------------------------------|
-| **August 18** |                                                         |
-| 9:00          | Introduction, what is DELPH-IN, what are we doing here? |
-| 9:30          |                                                         |
-| 10:00         |                                                         |
-| 10:30-11:00   | Coffee break                                            |
-| 11:00         |                                                         |
-| 11:30         |                                                         |
-| 12:00         |                                                         |
-| 12:30-14:00   | Lunch                                                   |
-| 14:00         |                                                         |
-| 14:30         |                                                         |
-| 15:00         |                                                         |
-| 15:30         |                                                         |
-| 16:00-16:30   | Coffee break                                            |
-| 16:30         |                                                         |
-| 17:00         |                                                         |
-| 17:30         |                                                         |
-| **August 19** |                                                         |
-| 9:00          |                                                         |
-| 9:30          |                                                         |
-| 10:00         |                                                         |
-| 10:30-11:00   | Coffee break                                            |
-| 11:00         |                                                         |
-| 11:30         |                                                         |
-| 12:00         |                                                         |
-| 12:30-14:00   | Lunch                                                   |
-| 14:00         |                                                         |
-| 14:30         |                                                         |
-| 15:00         |                                                         |
-| 15:30         |                                                         |
-| 16:00-16:30   | Coffee break                                            |
-| 16:30         |                                                         |
-| 17:00         |                                                         |
-| 17:30         |                                                         |
-| **August 20** |                                                         |
-| 9:00          |                                                         |
-| 9:30          |                                                         |
-| 10:00         |                                                         |
-| 10:30-11:00   | Coffee break                                            |
-| 11:00         |                                                         |
-| 11:30         |                                                         |
-| 12:00         |                                                         |
-| 12:30-14:00   | Lunch                                                   |
-| 14:00         |                                                         |
-| 14:30         |                                                         |
-| 15:00         |                                                         |
-| 15:30         |                                                         |
-| 16:00-16:30   | Coffee break                                            |
-| 16:30         |                                                         |
-| 17:00         |                                                         |
-| 17:30         | Concluding remarks                                      |
+|               |                                                                                  |                                    |
+|---------------|----------------------------------------------------------------------------------|------------------------------------|
+| **August 18** |                                                                                  |                                    |
+| 9:00          | Introduction, what is DELPH-IN, what are we doing here?                          |                                    |
+| 9:30          | Construction of an MRS Treebank for the TIGER Dependency Corpus                  | Anette Frank and Kathrin Spreyer   |
+| 10:00         | A "text interface" for deep linguistic processing: General input text            | Ben Waldron                        |
+| 10:30-11:00   | Coffee break                                                                     |                                    |
+| 11:00         | German Grammar: Morphological Component, MRS Output, First Results in Generation | Berthold Crysmann                  |
+| 11:30         | [NorSource](/NorSource) - current developments (preposition semantics)           | Lars Hellan and Dorothee Beermann  |
+| 12:00         | Scandinavian Matrix Swedish Grammars                                             | Lars Ahrenberg and Sara Styme      |
+| 12:30-14:00   | Lunch                                                                            |                                    |
+| 14:00         |                                                                                  |                                    |
+| 14:30         |                                                                                  |                                    |
+| 15:00         |                                                                                  |                                    |
+| 15:30         |                                                                                  |                                    |
+| 16:00-16:30   | Coffee break                                                                     |                                    |
+| 16:30         | Statistical Approach towards Deep Lexical Acquisition                            | Yi Zhang                           |
+| 17:00         | A methodoogy for the development of wide-coverage HPSG grammars                  | Yusuke Miyao                       |
+| 17:30         | Matrix Modules: Development and User Interface                                   | Emily M. Bender and Dan Flickinger |
+| **August 19** |                                                                                  |                                    |
+| 9:00          |                                                                                  |                                    |
+| 9:30          |                                                                                  |                                    |
+| 10:00         |                                                                                  |                                    |
+| 10:30-11:00   | Coffee break                                                                     |                                    |
+| 11:00         |                                                                                  |                                    |
+| 11:30         |                                                                                  |                                    |
+| 12:00         |                                                                                  |                                    |
+| 12:30-14:00   | Lunch                                                                            |                                    |
+| 14:00         |                                                                                  |                                    |
+| 14:30         |                                                                                  |                                    |
+| 15:00         |                                                                                  |                                    |
+| 15:30         |                                                                                  |                                    |
+| 16:00-16:30   | Coffee break                                                                     |                                    |
+| 16:30         |                                                                                  |                                    |
+| 17:00         |                                                                                  |                                    |
+| 17:30         |                                                                                  |                                    |
+| **August 20** |                                                                                  |                                    |
+| 9:00          |                                                                                  |                                    |
+| 9:30          |                                                                                  |                                    |
+| 10:00         |                                                                                  |                                    |
+| 10:30-11:00   | Coffee break                                                                     |                                    |
+| 11:00         |                                                                                  |                                    |
+| 11:30         |                                                                                  |                                    |
+| 12:00         |                                                                                  |                                    |
+| 12:30-14:00   | Lunch                                                                            |                                    |
+| 14:00         |                                                                                  |                                    |
+| 14:30         |                                                                                  |                                    |
+| 15:00         |                                                                                  |                                    |
+| 15:30         |                                                                                  |                                    |
+| 16:00-16:30   | Coffee break                                                                     |                                    |
+| 16:30         |                                                                                  |                                    |
+| 17:00         |                                                                                  |                                    |
+| 17:30         | Concluding remarks                                                               |                                    |
 
 Talks with tentative titles to fill in to the schedule above:
 
