@@ -9,5 +9,5 @@ Work at Sussex related to DELPH-IN includes the
 parsing system for English (which includes a module for output of Robust
 MRS), and the \[<http://www.informatics.susx.ac.uk/research/nlp/cogent/>
 COGENT project\] on wide-coverage generation; as part of the latter,
-John Carroll is collaborating with Stephan Oepen at Oslo on further
-development of the LKB generation component.
+John Carroll is collaborating with Stephan Oepen (Oslo and Stanford) on
+further development of the LKB generation component.
