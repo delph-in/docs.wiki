@@ -32,5 +32,5 @@ addition to benefitting from the DELPH-IN collaboration, Montage also
 has links to the computer-assisted linguistics and language archive
 communities, including \[<http://emeld.org> E-MELD\],
 \[<http://www.language-archives.org> OLAC\],
-\[<http://wave.ldc.upenn.edu/Projects/QLDB> QLDB\], and the
+\[<http://waves.ldc.upenn.edu/Projects/QLDB> QLDB\], and the
 \[<http://www.rosettaproject.org> Rosetta Project\].
