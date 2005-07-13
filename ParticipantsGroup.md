@@ -1,10 +1,9 @@
 The following is the list of people invited for the first DELPH-IN
-meeting, August 18 - 20, 2005, in Lisbon
-([LisbonScheduleIdeas](LisbonScheduleIdeas)). At the same time, this
-page provides the access control list for private pages in the DELPH-IN
-Wiki, hence annotations to individual participants need to go on a
-separate line (and not be prefixed with an asterisk), so as to not
-interfere with access control.
+meeting, August 18 - 20, 2005, in Lisbon ([LisbonTop](LisbonTop)). At
+the same time, this page provides the access control list for private
+pages in the DELPH-IN Wiki, hence annotations to individual participants
+need to go on a separate line (and not be prefixed with an asterisk), so
+as to not interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
@@ -28,9 +27,8 @@ interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
-    -   (declined) --- If anyone has a mac with iChat AV (and maybe even
-        an iSight?) I'd love to be able to listen to/watch some of the
-        talks, time zones and certain other timing permitting.
+    -   (declined; hoping to do iChat AV, time zones and certain other
+        constraints permitting).
 
 -   [FrancisBond](FrancisBond)
 
@@ -78,7 +76,7 @@ interfere with access control.
 
 -   [JeffGood](JeffGood)
 
-    -   (confirmed -- leaving the afternoon of 8/20)
+    -   (confirmed; leaving during the afternoon of 08/20)
 
 -   [TakaoGunji](/TakaoGunji)
 
@@ -90,7 +88,7 @@ interfere with access control.
 
 -   [PetterHaugereid](PetterHaugereid)
 
-    -   (confirmed: last two days 19-20)
+    -   (confirmed: 08/19 and 08/20 only)
 
 -   [LarsHellan](/LarsHellan)
 
@@ -100,7 +98,7 @@ interfere with access control.
 
 -   [JongBokKim](JongBokKim)
 
-    -   (confirmed: last two days 19-20)
+    -   (confirmed: 08/19 and 08/20 only)
 
 -   [AliKnott](/AliKnott)
 
@@ -112,7 +110,7 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
-    -   (declined; someone has to kick of the semester back at UiO)
+    -   (declined)
 
 -   [MontserratMarimon](/MontserratMarimon)
 
@@ -146,7 +144,7 @@ interfere with access control.
 
 -   [IvanSag](/IvanSag)
 
-    -   (confirmed --- arriving late 8/19)
+    -   (confirmed; arriving late on 08/19)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
@@ -184,7 +182,7 @@ interfere with access control.
 
 -   [ErikVelldal](ErikVelldal)
 
-    -   (declined, though might change at last minute)
+    -   (declined; though might change at last minute)
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
