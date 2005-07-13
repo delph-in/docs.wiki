@@ -46,6 +46,10 @@ as to not interfere with access control.
 
     -   (declined)
 
+-   [FranciscoCosta](FranciscoCosta)
+
+    -   (confirmed)
+
 -   [BertholdCrysmann](BertholdCrysmann)
 
     -   (confirmed)
@@ -151,6 +155,10 @@ as to not interfere with access control.
     -   (confirmed)
 
 -   [MelanieSiegel](/MelanieSiegel)
+
+    -   (confirmed)
+
+-   [JoaoSilva](JoaoSilva)
 
     -   (confirmed)
 
