@@ -27,7 +27,7 @@ as to not interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
-    -   (declined; hoping to do iChat AV, time zones and certain other
+    -   (declined; hoping to use iChat AV, time zones and certain other
         constraints permitting).
 
 -   [FrancisBond](FrancisBond)
