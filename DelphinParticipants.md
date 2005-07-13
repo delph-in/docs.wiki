@@ -10,6 +10,9 @@ the Lisbon meeting, ordered lexicographically. If you find your name is
 missing, please email standing *at* delph-in.net, the DELPH-IN Standing
 Committee.
 
+-   [DelphinOtago](DelphinOtago): Artificial Intelligence Research Group
+    (New Zealand)
+
 -   [DelphinCst](DelphinCst): Center for Sprogteknologi (Denmark)
 
 -   [DelphinNtt](DelphinNtt): Communication Science Research Laboratory
