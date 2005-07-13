@@ -1,10 +1,10 @@
 The \[<http://www.informatics.susx.ac.uk/research/nlp/Natural> Language
 and Computational Linguistics\] group at
 \[<http://www.sussex.ac.uk/informatics/> Informatics, University of
-Sussex\] comprise around 20 researchers woking on machine learning and
+Sussex\] comprises around 20 researchers woking on machine learning and
 hybrid symbolic-statistical approaches to NLP.
 
-Work related to DELPH-IN includes the
+Work at Sussex related to DELPH-IN includes the
 \[<http://www.informatics.sussex.ac.uk/research/nlp/rasp/> RASP\]
 parsing system for English (which includes a module for output of Robust
 MRS), and the \[<http://www.informatics.susx.ac.uk/research/nlp/cogent/>
