@@ -160,13 +160,17 @@ interfere with access control.
 
     -   (declined)
 
--   [JunichiTsujii](/JunichiTsujii)
+-   [ShigenoriTaya](/ShigenoriTaya)
 
-    -   (declined)
+    -   (confirmed)
 
 -   [JesseTseng](JesseTseng)
 
     -   (confirmed)
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+    -   (declined)
 
 -   [TestUser](/TestUser)
 
@@ -187,6 +191,10 @@ interfere with access control.
     -   (confirmed)
 
 -   [JaehyungYang](/JaehyungYang)
+
+-   [KazuhiroYoshida](/KazuhiroYoshida)
+
+    -   (confirmed)
 
 -   [YiZhang](YiZhang)
 
