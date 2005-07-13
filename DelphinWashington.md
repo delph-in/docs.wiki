@@ -7,7 +7,7 @@ Grammar Matrix\] and the \[<http://depts.washington.edu/uwcl/Montage>
 the Montage project\].
 
 The LinGO Grammar Matrix, developed in collaboration with
-[DelphinStanford](/DelphinStanford) and [DelphinOslo](DelphinOslo), is a
+[DelphinLingo](DelphinLingo) and [DelphinOslo](DelphinOslo), is a
 starter-kit for the rapid prototyping of scaleable precision grammars.
 Initial development of the Matrix was based on the
 \[<http://www.delph-in.net/erg/> LinGO English Resource Grammar\] and
