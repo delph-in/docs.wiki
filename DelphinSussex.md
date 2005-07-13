@@ -1,4 +1,4 @@
-The \[<http://www.informatics.susx.ac.uk/research/nlp/Natural> Language
+The \[<http://www.informatics.susx.ac.uk/research/nlp/> Natural Language
 and Computational Linguistics\] group at
 \[<http://www.sussex.ac.uk/informatics/> Informatics, University of
 Sussex\] comprises around 20 researchers woking on machine learning and
