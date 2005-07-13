@@ -59,8 +59,8 @@ Committee.
 -   [DelphinKobe](DelphinKobe): Shoin Institute for Linguistic Sciences
     (Kobe Shoin Graduate School, Japan)
 
--   [DelphinWashington](DelphinWashington): The Tree House (University
-    of Washington, US)
+-   [DelphinWashington](DelphinWashington): The Treehouse Computational
+    Linguistics Laboratory (University of Washington, US)
 
 -   [DelphinTokyo](DelphinTokyo): Tsujii Laboratory (University of
     Tokyo, Japan)
