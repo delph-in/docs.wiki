@@ -13,13 +13,15 @@ Initial development of the Matrix was based on the
 \[<http://www.delph-in.net/erg/> LinGO English Resource Grammar\] and
 the \[<http://www.delph-in.net/jacy> JACY Japanese grammar\]. Early
 versions of the Matrix were used in the development of the
-[NorSource](/NorSource) and Modern Greek grammars, and feedback from
-these projects has spurred various refinements. More recently,
-development has also been driven by the application of the Matix to a
-variety of languages in the \[<http://courses.washington.edu/ling567>
-multilingual grammar engineering course\] at UW. Matrix-based grammars
-are all compatible with the \[<http://www.delph-in.net/lkb> LKB\] and
-all map surface strings to MRS representations.
+\[<http://www.ling.hf.ntnu.no/forskning/norsource/>
+[NorSource](/NorSource)\] and \[<http://www.delph-in.net/mgrg/> Modern
+Greek\] grammars, and feedback from these projects has spurred various
+refinements. More recently, development has also been driven by the
+application of the Matix to a variety of languages in the
+\[<http://courses.washington.edu/ling567> multilingual grammar
+engineering course\] at UW. Matrix-based grammars are all compatible
+with the \[<http://www.delph-in.net/lkb> LKB\] and all map surface
+strings to MRS representations.
 
 The Montage project, involving UW, Stanford, and MPI Leipzig, aims to
 leverage recent advances in grammar engineering methodology and
