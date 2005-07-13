@@ -2,7 +2,7 @@
 
 This page is intended as an up-to-date summary of research groups and
 individuals associated to the DELPH-IN open-source repository. While
-preparing for a first general meeting (at Lisbon, in August 2005), we
+preparing for a first general meeting (at Lisboa, in August 2005), we
 hope to encourage all participants to provide a brief, high-level
 summary of their own R&D activities as they relate to DELPH-IN goals.
 Following is a list of participating groups that have been invited to
