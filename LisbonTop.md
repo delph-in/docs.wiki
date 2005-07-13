@@ -1,0 +1,36 @@
+# Overview
+
+The \[<http://www.delph-in.net> DELPH-IN\] Standing Committee proposed
+to hold a first internal working meeting, aiming to bring together
+developers and active users of DELPH-IN resources to date. The meeting
+will be held prior to the \[<http://hpsg2005.di.fc.ul.pt/> International
+HPSG Conference\] in Lisboa (Portugal); participants will meet for three
+full days, between Thursday, August 18, and Saturday, August 20, 2005.
+
+Based on introspection about DELPH-IN distribution, the Standing
+Committee invited researchers from some twenty R&D sites to participate
+in the meeting, and around 35 individuals are expected to be present for
+the meeting. An up-to-date summary of expected participants can be found
+on the [ParticipantsGroup](ParticipantsGroup) page.
+
+# Aims of the Meeting
+
+# Organizational
+
+The DELPH-IN meeting is borrowing infrastructure from the HPSG
+Conference organizers; specifically, Antonio Branco helped a great deal
+in preparing the meeting. DELPH-IN participants will meet at the same
+site as the main HPSG Conference:
+\[<http://hpsg2005.di.fc.ul.pt/venue.htm> detailed instructions\] are
+available from the HPSG web pages. Participants will need to make their
+own hotel arrangements, but again the HPSG conference site provides some
+\[<http://hpsg2005.di.fc.ul.pt/registration.htm#accommodation>
+recommendations\].
+
+DELPH-IN participants will be served a warm lunch on all three days of
+the meeting. Drinks and snacks will be available for individual purchase
+at the meeting site throughout the day. To recover the cost of renting a
+room and network service from the University of Lisbon and to pay for
+the lunches, participants will be charged a registration fee of EUR 70,
+to be paid (cash) during the meeting. We will supply receipts for the
+registration fee.
