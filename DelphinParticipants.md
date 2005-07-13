@@ -50,11 +50,11 @@ Committee.
 -   [DelphinSeoul](DelphinSeoul): School of English (Kyung Hee
     University, Korea)
 
--   [DelphinEdinburgh](DelphinEdinburgh): Shool of Informatics
+-   [DelphinEdinburgh](DelphinEdinburgh): School of Informatics
     (University of Edinburgh, UK)
 
--   [DelphinSussex](DelphinSussex): School of Informatics (University of
-    Sussex, UK)
+-   [DelphinSussex](DelphinSussex): Department of Informatics
+    (University of Sussex, UK)
 
 -   [DelphinKobe](DelphinKobe): Shoin Institute for Linguistic Sciences
     (Kobe Shoin Graduate School, Japan)
