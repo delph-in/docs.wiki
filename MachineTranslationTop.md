@@ -15,14 +15,18 @@ for the time being.
 
 -   MRS property mappings (oe)
 
--   MT bach processing and BLEU scoring
+-   MT bach processing and BLEU scoring (intro: oe, use: fcb)
 
 -   SEM-I interactions (use of hierarchy, look up information, et al.)
 
--   [EnJa](/EnJa) and [JaJa](/JaJa) prorotypes
+-   [EnJa](/EnJa) and [JaJa](/JaJa) prototypes (oe&fcb)
 
--   sharing types across transfer grammars
+-   sharing types across transfer grammars (oe, testing fcb)
 
--   gold JaCY profiles in CVS
+-   gold JaCY profiles in CVS DONE
 
 -   web demonstrator
+
+## Not strictly MT
+
+-   unknown words and numbers
