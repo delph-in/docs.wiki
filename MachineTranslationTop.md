@@ -23,10 +23,11 @@ for the time being.
 
 -   sharing types across transfer grammars (oe, testing fcb)
 
--   gold JaCY profiles in CVS DONE
-
--   web demonstrator
+-   draft documention [TransferRules](TransferRules) (fcb, should really
+    be oe)
 
 ## Not strictly MT
 
 -   unknown words and numbers
+-   gold JaCY profiles in CVS DONE
+-   web demonstrator
