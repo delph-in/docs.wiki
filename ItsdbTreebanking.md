@@ -11,7 +11,7 @@
     -   Exporting data from treebanks, as trees, (R)MRSs, dependencies
         and so on
 
--   [/ItsdbModelling](/ItsdbTreebanking/ItsdbModelling)
+-   [/ItsdbModeling](ItsdbTreebanking_ItsdbModeling)
 
     -   Creating and scoring stochastic models
 
