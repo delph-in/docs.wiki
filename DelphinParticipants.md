@@ -68,6 +68,10 @@ Committee.
 -   [DelphinBarcelona](DelphinBarcelona): Universitat Pompeu Fabra &
     Universitat Autònoma de Barcelona (Spain)
 
+-   [DelphinLeipzig](DelphinLeipzig): Max Planck Insitute for
+    Evolutionary Anthropology, Department of Linguistics (Leipzig,
+    Germany)
+
 Initially, most of the site-specific pages do *not* exist (or are
 empty), i.e. wait for someone from the site to create the page and
 supply some content. Note that most pages in the DELPH-IN wiki require
