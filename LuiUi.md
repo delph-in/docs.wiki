@@ -1,3 +1,5 @@
+# LUI User Interface Notes
+
 Effort was taken to keep the keyboard and mouse interpretations
 consistant across the various browsers. Right clicking will generally
 provide a contextual popup menu, and on active areas, left clicking has
