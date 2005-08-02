@@ -83,10 +83,12 @@ below).
 LUI can also run in remote mode, communicating with an LKB host on a
 different machine. First, the LKB host must be told to accept
 connections. This is accomplished by a command like:
-  (lui-initialize :port 4001) Then, LUI must be launched with a special
-commandline option. The executable lives in the
-lkb/bin/linux.x86.32/yzlui location inside the DELPH-IN top-level source
-directory (for Linux, x86, 32-bit) or the
+
+      (lui-initialize :port 4001)
+
+Then, LUI must be launched with a special commandline option. The
+executable lives in the lkb/bin/linux.x86.32/yzlui location inside the
+DELPH-IN top-level source directory (for Linux, x86, 32-bit) or the
 bin/macos.ppc.32/yzlui.app/Contents/MacOS/yzlui location for Mac OS X. A
 remote connection is established by launching a LUI process (manually)
 from a shell, and directing it to talk to a running LKB session and the
