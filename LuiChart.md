@@ -19,7 +19,7 @@ chart extends downwards in a similar fashion, with shorter edges on each
 row, terminating in the bottom row with edges of length 1, and a cell
 for each starting string position.
 
-<http://www.delph-in.net/lui/chart.png>
+-   <http://www.delph-in.net/lui/chart.png>
 
 The parent/child relationship between edges is not immediately visible
 in the display; charts tend to be rather large even without adding
