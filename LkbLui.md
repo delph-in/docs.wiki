@@ -13,7 +13,7 @@ options, scalability, user parameterization, display effiency. While
 preserving all existing LKB display functionality, LUI adds some new
 facilities, including drag-and-drop interactive unification, display of,
 and navigation through multiple feature structure incompatibilities, and
-creation of screen dumps in (for now) PostScript or !LaTeX formats.
+creation of screen dumps in (for now) PostScript or LaTeX formats.
 
 LUI is an application of the \[<http://yz-windows.sourceforge.net/> YZ
 Windows\] API, developed mainly by [WoodleyPackard](/WoodleyPackard),
@@ -101,7 +101,7 @@ following might work:
 # Testing and Bug Reporting
 
 The first public LUI release is in August 2005. For a few months prior
-to the release data, the new tools have only been tested by one active
+to the release date, the new tools have only been tested by one active
 LKB grammarian (our thanks go to [DanFlickinger](DanFlickinger)).
 Unexpected behavior may comprise a bug. LUI maintains a log file
 describing your session in the file /tmp/yzlui.debug.username (where
