@@ -38,7 +38,7 @@ ways of activating LUI, e.g. (a) manually within a running LKB session,
 (b) from within the \`.lkbrc' user-specific LKB configuration file, or
 (c) by means of a shell environment variable.
 
-### Turning LUI Support On and Off
+### Activating (or Deactivating) LUI Support
 
 To enable LUI during an LKB session, at the Common-Lisp prompt evaluate
 the command
@@ -96,12 +96,17 @@ numeric port used as the argument to the lui-initialize() call.
 Assumming the LKB session runs on host cypriot.stanford.edu, say, the
 following might work:
 
-      $YZLUI -c cypriot.stanford.edu:4001
+      $DELPHINHOME/lkb/bin/linux.x86.32/yzlui -c cypriot.stanford.edu:4001
 
 # Testing and Bug Reporting
 
+The first public LUI release is in August 2005. For a few months prior
+to the release data, the new tools have only been tested by one active
+LKB grammarian (our thanks go to [DanFlickinger](DanFlickinger)).
 Unexpected behavior may comprise a bug. LUI maintains a log file
 describing your session in the file /tmp/yzlui.debug.username (where
-*username* corresponds to your own user id).
+*username* corresponds to your own user id). Please report bugs to the
+DELPH-IN *developers* mailing list and always attach a corresponding LUI
+log file from the \`/tmp/' directory.
 
 # Ongoing Development
