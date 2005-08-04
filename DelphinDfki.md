@@ -1,5 +1,5 @@
 \[<http://www.dfki.de/lt> DFKI Language Technology Lab\] is working on
-HPSG Grammar development for German, \[<http://www.delph-in.net/jacy>
+HPSG Grammar development for German and \[<http://www.delph-in.net/jacy>
 Japanese\]. Software contributions to \[<http://www.delph-in.net>
 Delph-In\] include the further development and extensions to
 \[<http://www.delph-in.net/pet> PET\], the
