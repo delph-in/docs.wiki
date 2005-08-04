@@ -1,4 +1,4 @@
-# DFKI Language Technology Lab
+# DELPH-IN at DFKI Language Technology Lab
 
 \[<http://www.dfki.de/lt> DFKI Language Technology Lab\] is working on
 HPSG Grammar development for German and \[<http://www.delph-in.net/jacy>
