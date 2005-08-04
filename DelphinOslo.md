@@ -1,17 +1,17 @@
-The Machine Translation Research Group and \[<http://www.hf.uio.no/inl>
-Department of Nordic Studies and Linguistics\] at the
-\[<http://www.uio.no> University of Oslo\] (UiO) combine an active,
-state-of-the art research profile in hybrid NLP with the leading
-computational linguistics training program in Norway. The group is the
-co-ordinator of the national \[<http://www.emmtee.net> LOGON
-initiative\], a five-year flagship project working towards high-quality
-Norwegian -- English machine translation. The LOGON architecture
-incorporates both *deep* LFG and HPSG grammars, more *shallow* NLP
-components (including a PoS tagger, chunker, and NE recognizer), as well
-as stochastic processes for disambiguation and robustness at all
-processing levels. The group currently has nine members, of which four
-are graduate students, and participates in an array of national and
-international training and research initiatives.
+# DELPH-IN at the University of Oslo
+
+The Oslo Machine Translation Research Group is part of the
+\[<http://www.hf.uio.no/inl> Department of Nordic Studies and
+Linguistics\] at the \[<http://www.uio.no> University of Oslo\] (UiO).
+The group is the co-ordinator of the national \[<http://www.emmtee.net>
+LOGON initiative\], a five-year basic research project working towards
+high-quality Norwegian -- English machine translation. The LOGON
+architecture incorporates both *deep* LFG and HPSG grammars, more
+*shallow* NLP components (including a PoS tagger, chunker, and NE
+recognizer), as well as stochastic processes for disambiguation and
+robustness at all processing levels. The group currently has seven
+members, of which four are graduate students, and participates in an
+array of national and international training and research initiatives.
 
 One of the central research questions in LOGON is on the utility of
 current language technology for machine translation, as the project is
