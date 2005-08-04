@@ -4,7 +4,7 @@ Japanese\].
 
 Software contributions to \[<http://www.delph-in.net> Delph-In\] include
 the further development and extensions to
-\[<http://www.delph-in.net/pet> PET\], the
+\[<http://www.delph-in.net/pet> PET\] and the
 \[<http://www.delph-in.net/heartofgold> Heart of Gold\] middleware for
 the integration of deep and shallow natural language processing
 components including adapters to various components such as
