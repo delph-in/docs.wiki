@@ -5,7 +5,8 @@ team directed by \[<http://www.dfki.de/~hansu> Hans Uszkoreit\] at
 \[<http://www.dfki.de> DFKI\] (German Research Center for Artificial
 Intelligence) in Saarbrücken, Germany. The approximately 25 members of
 the team closely cooperate with [DelphinSaarland](DelphinSaarland)
-(Computational Linguistics Department at Saarland University).
+(Department of Computational Linguistics and Phonetics at Saarland
+University).
 
 DFKI LT is working on various topics in language technology, including
 HPSG Grammar development for German and \[<http://www.delph-in.net/jacy>
