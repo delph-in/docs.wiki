@@ -1,8 +1,8 @@
 The \[<http://www.coli.uni-saarland.de/> Department of Computational
-Linguistics\] and Phonetics at \[<http://www.uni-saarland.de/> Saarland
+Linguistics and Phonetics\] at \[<http://www.uni-saarland.de/> Saarland
 University\].
 
-Delphin-related work comprises:
+\[<http://www.delph-in.net/> DELPH-IN\]-related work comprises:
 
 -   The Modern Greek grammar
 
