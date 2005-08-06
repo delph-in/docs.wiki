@@ -31,7 +31,7 @@ viz. constituent trees ([LuiTree](LuiTree)), feature structures
 
 Recent LUI binaries for Linux (x86 in 32- and 64-bit mode) and Mac OS X
 are part of the LinGO LKB CVS repository. As of August 2005, LUI support
-is also included in LKB builds (see the
+is also included in LKB binary builds (see the
 [LkbInstallation](LkbInstallation) pages). During an initial testing
 phase, LUI support is *not* turned on by default. There are multiple
 ways of activating LUI, e.g. (a) manually within a running LKB session,
