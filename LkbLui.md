@@ -25,7 +25,9 @@ who is also the main LUI developer (with LKB-side support by
 LUI currently provides browsers for four types of linguistic structures,
 viz. constituent trees ([LuiTree](LuiTree)), feature structures
 ([LuiAvm](LuiAvm)), MRSs ([LuiMrs](LuiMrs)), and parse charts
-([LuiChart](LuiChart)).
+([LuiChart](LuiChart)). For other types of linguistic objects, a
+LUI-enabled LKB session will just fall back on the default, built-in
+display methods from the LKB.
 
 # Obtaining and Running LUI
 
