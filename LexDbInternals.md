@@ -64,7 +64,7 @@ dead is used to marks dead revisions.
 This table provides keys for the lookup of lexical items by component
 words. Eg. a revision with orthography 'a few' will be keyed on both 'a'
 and 'few'. Keys are in normalized (lower case) form as provided by the
-clinet application. (We do not use the PostgreSQL lower() function as it
+client application. (We do not use the PostgreSQL lower() function as it
 may differ to the equivalent function used in the client application.)
 
     name TEXT NOT NULL,
