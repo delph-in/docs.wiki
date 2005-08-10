@@ -2,11 +2,11 @@ The Natural Language and Information Processing
 (\[<http://www.cl.cam.ac.uk/Research/NL/index.html> NLIP\]) group within
 \[<http://www.cl.cam.ac.uk> Cambridge University Computer Laboratory\]
 conducts research over a wide spectrum of currently active NLP research.
-In the area of Constraint-Based Processing we work on the development of
-the LKB system ([LkbTop](LkbTop)) and the LinGO English Resource
-Grammar, as well as work on underspecified compositional semantics,
-representation issues (defaults, lexical rules, multilinguality) and
-lexical acquisition. In the past we have been involved with
+In the area of Constraint-Based Processing we are working on the
+development of the LKB system ([LkbTop](LkbTop)) and the LinGO English
+Resource Grammar, underspecified compositional semantics, representation
+issues (defaults, lexical rules, multilinguality) and lexical
+acquisition. In the past we have been involved with
 \[<http://www.cl.cam.ac.uk/Research/NL/anlt.html> Alvey Natural Language
 Tools\]. Other areas of research include Information Retrieval, Robust
 Parsing Technology (\[<http://www.cogs.susx.ac.uk/lab/nlp/rasp> RASP\]),
