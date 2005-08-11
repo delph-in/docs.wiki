@@ -18,11 +18,14 @@ create a wiki user name for yourself, and register to the server.
 
 # Background
 
-The (new) LKB has been in active use since around 2001, and there is a
-set of slightly dated \[<http://lingo.stanford.edu/lkb/> web pages\]
-(originally created by [AnnCopestake](AnnCopestake) and later very midly
-updated by [StephanOepen](StephanOepen)) that provide information on
-obtaining, installing, and using the LKB.
+The LKB has been in active use since around 1991, with a substantially
+new version in use from about 1997. There is a set of slightly dated
+\[<http://lingo.stanford.edu/lkb/> web pages\] (originally created by
+[AnnCopestake](AnnCopestake) and later very mildly updated by
+[StephanOepen](StephanOepen)) that provide information on obtaining,
+installing, and using the LKB. The primary documentation on the LKB is
+provided by the book \[<http://cslipublications.stanford.edu/lkb.html>
+Implementing Typed Feature Structure Grammars\].
 
 We are in the process of migrating the available on-line documentation
 into this wiki and expect to correct, update, and extend the available
