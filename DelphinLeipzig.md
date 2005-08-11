@@ -1,6 +1,7 @@
-At the \[<http://eva.mpg.de/lingua> MPI for Evolutionary Anthropology\]
-work on the \[<http://depts.washington.edu/uwcl/Montage/> Montage\]
-project is being carried out in collaboration with the
+At the \[<http://www.eva.mpg.de/lingua/> MPI for Evolutionary
+Anthropology Linguistics Department\] work on the
+\[<http://depts.washington.edu/uwcl/Montage/> Montage\] project is being
+carried out in collaboration with the
 \[<http://depts.washington.edu/uwcl/> University of Washington
 Computational Linguistics Laboratory\]. The goal of Montage is to
 develop a toolkit to assist field linguists in doing descriptive
