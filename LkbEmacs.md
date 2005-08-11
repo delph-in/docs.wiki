@@ -14,6 +14,18 @@ you), the following paragraphs provide some more background on using the
 LKB with *emacs*, including help on running a Lisp environment as a
 sub-process to *emacs* (so as to compile the LKB source code).
 
+# About emacs
+
+See \[<http://www.gnu.org/software/emacs/emacs.html> Gnu emacs\] or
+\[<http://www.xemacs.org/> Xemacs\] which give information and download
+instructions. Note that these notes concern Gnu emacs.
+
+# After you have emacs installed
+
+To be completed. If you use the full installation process as in
+[LkbInstallation](LkbInstallation) then all the emacs files will
+magically be in the correct place and it will all work!
+
 # Working with other scripts in Emacs
 
 ### Working with Greek (UTF-8)
