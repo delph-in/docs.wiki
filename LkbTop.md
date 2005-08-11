@@ -6,30 +6,31 @@ HPSG, the LKB implements the DELPH-IN reference formalism of typed
 feature structures (jointly with other DELPH-IN software using the same
 formalism).
 
-These pages (will at some point, we hope) document the *Linguistic
-Knowledge Builder* (LKB) grammar development system. The use of a wiki
-forum is intended to enable LKB developers and users alike to contribute
-to the available on-line documentation. Some of the pages here will be
-writable to a restricted set of users only (initially the LKB
-developers), others are meant for truly collaborative editing. If you
-are new to the wiki paradigm, please familiarize yourself with some of
-the etiquettes and formatting guidelines before you start editing pages,
-create a wiki user name for yourself, and register to the server.
+The primary documentation on the LKB is provided by the book
+\[<http://cslipublications.stanford.edu/lkb.html> Implementing Typed
+Feature Structure Grammars\]. These pages (will at some point, we hope)
+provide full documentation for aspects of the LKB not covered by the
+book, including recent developments. The use of a wiki forum is intended
+to enable LKB developers and users alike to contribute to the available
+on-line documentation. Some of the pages here will be writable to a
+restricted set of users only (initially the LKB developers), others are
+meant for truly collaborative editing. If you are new to the wiki
+paradigm, please familiarize yourself with some of the etiquettes and
+formatting guidelines before you start editing pages, create a wiki user
+name for yourself, and register to the server.
 
 # Background
 
 The LKB has been in active use since around 1991, with a substantially
-new version in use from about 1997. There is a set of slightly dated
+new version in use from about 1997. There is a set of dated
 \[<http://lingo.stanford.edu/lkb/> web pages\] (originally created by
 [AnnCopestake](AnnCopestake) and later very mildly updated by
 [StephanOepen](StephanOepen)) that provide information on obtaining,
-installing, and using the LKB. The primary documentation on the LKB is
-provided by the book \[<http://cslipublications.stanford.edu/lkb.html>
-Implementing Typed Feature Structure Grammars\].
+installing, and using the LKB.
 
-We are in the process of migrating the available on-line documentation
-into this wiki and expect to correct, update, and extend the available
-information during the migration.
+We are in the process of migrating this documentation into this wiki and
+expect to correct, update, and extend the available information during
+the migration.
 
 These new pages will (minimally) include documentation on the following
 topics:
@@ -55,6 +56,20 @@ topics:
 
 -   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB.
 
-Please check this site regularly over the next couple of weeks to see
-the LKB wiki grow. Or, if you are a knowledgeable LKB user, consider
-some volunteer work in creating up-to-date on-line documentation.
+Please check this site regularly to see the LKB wiki grow. Or, if you
+are a knowledgeable LKB user, consider some volunteer work in creating
+up-to-date on-line documentation.
+
+### Acknowledgements
+
+Work on the LKB has been supported by a number of grants, including:
+
+-   The National Science Foundation under Grant No. IRI-9612682;
+-   NTT;
+-   Boeing, grant to University of Cambridge;
+-   Deep Thought funded under the 5th Framework Programme of the
+    European Commission IST-2001-37836.
+
+Any opinions, findings and conclusions or recommendations expressed in
+this material are those of the author(s) and do not necessarily reflect
+the views of the funding bodies.
