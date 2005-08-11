@@ -67,8 +67,10 @@ up-to-date on-line documentation.
 
 ### Acknowledgements
 
-Work on the LKB has been supported by a number of grants, including:
+Work on the LKB has been supported by a number of grants and funding
+sources, including:
 
+-   ACQUILEX I and II (funded by the European Commission);
 -   The National Science Foundation under Grant No. IRI-9612682;
 -   NTT;
 -   Boeing, grant to University of Cambridge;
