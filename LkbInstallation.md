@@ -35,44 +35,39 @@ There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
 version and the LKB documentation.
 
-The main development environment for the LKB is \[<http://www.franz.com>
-Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
-CL on MacOS X and will likely compile with ease on other platforms for
-which Allegro CL and CLIM are available. Most current development
-targets Allegro CL versions 6.2 and 7.0 primarily, but older versions
-back to, at least, Allegro CL and CLIM 5.0 should still work. The
-current LKB user interface is built atop CLIM (the Common-Lisp Interface
-Manager), such that graphical interactions and visualization will only
-be available with Allegro CLIM; there is partial support for
-\[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM. The
-Macintosh binary is built using \[<http://www.digitool.com> Macintosh
-Common Lisp\], with native OS X graphics. The core of the LKB is ANSI
-Common-Lisp and is known to compile in a variety of free Lisp
-implementations, including
+# Quick installation on Windows
 
--   \[<http://openmcl.clozure.com/> OpenMCL\] on MacOS X and Linux
-    (PPC);
+These instructions are designed for Windows users who want to get a
+working LKB with minimal fuss. If you have [CygWin](/CygWin) installed,
+you may prefer to use the automated installation instructions below.
 
--   \[<http://sbcl.sourceforge.net/> Steel Bank Common Lisp\] on Linux
-    (x86 and PPC), possibly others;
+1.  To extract the LKB files you will need a a tool such as
+    \[<http://www.7-zip.org/> 7-zip\], \[<http://www.powerarchiver.com>
+    [PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
+    [WinZip](/WinZip)\]
 
--   \[<http://www.cons.org/cmucl/> CMUCL\] on Linux (x86) and Solaris
-    (sparc), possibly others;
+2.  Download the
+    \[<http://lingo.stanford.edu/ftp/stable/lkb_windows.zip> LKB\]
 
--   \[<http://clisp.cons.org/> CLISP\] on Linux (x86) and probably
-    others.
+3.  Unzip it into a suitable folder. This will create a folder called
+    windows containing a variety of files including lkb.exe.
 
-The above list is ordered according to recent experience of LKB
-developers. These free, open-source Lisp implementations typically vary
-in which features are available on which platforms (e.g. native code
-compilation, UniCode support, multi-threading, or socket support), and
-users may need to experiment a little. The LKB provides a non-graphical
-mode of interactions (called *tty mode*; see the [LkbTty](/LkbTty) page)
-that enables basic grammar writing or deployment of an existing grammar.
-Also, there is experimental support to provide graphical tools without
-CLIM for select platforms; see the [LkbLui](LkbLui) pages. For
-instructions on compiling the LKB source code, please see the
-[LkbCompilation](LkbCompilation) pages.
+4.  Download the \[<http://lingo.stanford.edu/ftp/stable/lkb_data.tgz>
+    grammar files\]
+
+5.  Extract this to give a folder src containing a folder data with a
+    variety of grammar files
+
+6.  Create a new folder in C: called tmp
+
+7.  Double-click on lkb.exe and try loading a grammar as described in
+    this\[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf>
+    excerpt\] from the LKB book.
+
+If you have problems, see the more detailed instructions below. To write
+your own grammars or modify the existing ones, we recommend emacs: see
+[LkbEmacs](LkbEmacs). You may also wish to upgrade your LKB to the
+latest version (see below).
 
 # Automated Installation
 
@@ -280,6 +275,47 @@ proceed to make sure the system is really functional.
 A more detailed account of a first-time tour is available as an
 \[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf> excerpt\]
 from Copestake (2002).
+
+# Development and supported Lisp environments
+
+The main development environment for the LKB is \[<http://www.franz.com>
+Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
+CL on MacOS X and will likely compile with ease on other platforms for
+which Allegro CL and CLIM are available. Most current development
+targets Allegro CL versions 6.2 and 7.0 primarily, but older versions
+back to, at least, Allegro CL and CLIM 5.0 should still work. The
+current LKB user interface is built atop CLIM (the Common-Lisp Interface
+Manager), such that graphical interactions and visualization will only
+be available with Allegro CLIM; there is partial support for
+\[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM. The
+Macintosh binary is built using \[<http://www.digitool.com> Macintosh
+Common Lisp\], with native OS X graphics. The core of the LKB is ANSI
+Common-Lisp and is known to compile in a variety of free Lisp
+implementations, including
+
+-   \[<http://openmcl.clozure.com/> OpenMCL\] on MacOS X and Linux
+    (PPC);
+
+-   \[<http://sbcl.sourceforge.net/> Steel Bank Common Lisp\] on Linux
+    (x86 and PPC), possibly others;
+
+-   \[<http://www.cons.org/cmucl/> CMUCL\] on Linux (x86) and Solaris
+    (sparc), possibly others;
+
+-   \[<http://clisp.cons.org/> CLISP\] on Linux (x86) and probably
+    others.
+
+The above list is ordered according to recent experience of LKB
+developers. These free, open-source Lisp implementations typically vary
+in which features are available on which platforms (e.g. native code
+compilation, UniCode support, multi-threading, or socket support), and
+users may need to experiment a little. The LKB provides a non-graphical
+mode of interactions (called *tty mode*; see the [LkbTty](/LkbTty) page)
+that enables basic grammar writing or deployment of an existing grammar.
+Also, there is experimental support to provide graphical tools without
+CLIM for select platforms; see the [LkbLui](LkbLui) pages. For
+instructions on compiling the LKB source code, please see the
+[LkbCompilation](LkbCompilation) pages.
 
 # Further Pointers
 
