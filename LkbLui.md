@@ -63,7 +63,7 @@ single session.
 
 ### Turning on LUI by Default
 
-One options for requesting LUI activation at LKB start-up is to place a
+One option for requesting LUI activation at LKB start-up is to place a
 call to lui-initialize() (see above) into the file .lkbrc in a user home
 directory. The .lkbrc file is a user-specific configuration file that is
 read when the LKB starts up.
