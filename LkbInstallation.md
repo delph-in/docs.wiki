@@ -355,7 +355,7 @@ In case of problems, please see the [LkbFaq](LkbFaq) page. For
 additional information on obtaining, installing, and running the LKB,
 see:
 
--   [LkbEmacs](LkbEmacs): Intructions on Interfacing the LKB to the
+-   [LkbEmacs](LkbEmacs): Instructions on Interfacing the LKB to the
     emacs(1) Editor;
 
 -   [LkbCompilation](LkbCompilation): Compiling the LKB Source Code (in
@@ -371,4 +371,6 @@ see:
     and
 
 -   [LkbMacintosh](LkbMacintosh): Additional documentation for the Mac
-    version of the LKB.
+    version of the LKB;
+
+-   other Lkb pages - use the wiki search facilities to find them.
