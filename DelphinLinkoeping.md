@@ -1,5 +1,5 @@
-\[<http://www.ida.liu.se/~nlplab/> NLPLAB\] is a research group at
-\[<http://www.ida.liu.se/index.en.shtml> the Department of Computer and
+\[<http://www.ida.liu.se/~nlplab/> NLPLAB\] is a research group at the
+\[<http://www.ida.liu.se/index.en.shtml> Department of Computer and
 Information Science\], Linköpings universitet, that works on natural
 language processing (NLP) and related areas of cognitive science.
 
