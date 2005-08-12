@@ -1,5 +1,3 @@
-# Natural Language Processing Laboratory, Linköpings universitet
-
 \[<http://www.ida.liu.se/~nlplab/> NLPLAB\] is a research group at the
 \[<http://www.ida.liu.se/index.en.shtml> Department of Computer and
 Information Science\], Linköpings universitet, that works on natural
