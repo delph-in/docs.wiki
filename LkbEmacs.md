@@ -22,9 +22,25 @@ instructions. Note that these notes concern Gnu emacs.
 
 # After you have emacs installed
 
-To be completed. If you use the full installation process as in
+If you use the semi-automated installation process as in
 [LkbInstallation](LkbInstallation) then all the emacs files will
-magically be in the correct place and it will all work!
+magically be in the correct place and it will all work! If you are
+unable to use this, or if something doesn't work, here are instructions:
+
+-   Get the additional LKB files:
+    \[<http://lingo.stanford.edu/ftp/etc/dot.emacs> dot.emacs\]and
+    \[<http://lingo.stanford.edu/ftp/etc/eli.tgz> eli.tgz\]
+
+-   Unpack \`eli.tgz' into the LKB directory.
+
+-   Start emacs, open \~/.emacs (C:\\.emacs) and edit it to load the
+    dot.emacs file as described in the comments at the start of that
+    file.
+
+-   Save and restart emacs.
+
+-   If all is well, you should now be able to run the LKB as \`M-x lkb
+    RET' in emacs.
 
 # Working with other scripts in Emacs
 
