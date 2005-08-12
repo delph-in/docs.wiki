@@ -40,27 +40,26 @@ version and the LKB documentation.
 These instructions are designed for Windows users who want to get a
 working LKB with minimal fuss. If you have [CygWin](/CygWin) installed,
 you may prefer to use the automated installation instructions below.
+Note that to extract the LKB files you will need a a tool such as
+\[<http://www.7-zip.org/> 7-zip\], \[<http://www.powerarchiver.com>
+[PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
+[WinZip](/WinZip)\]
 
-1.  To extract the LKB files you will need a a tool such as
-    \[<http://www.7-zip.org/> 7-zip\], \[<http://www.powerarchiver.com>
-    [PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
-    [WinZip](/WinZip)\]
+1.  Download the stable version of
+    the\[<http://lingo.stanford.edu/ftp/stable/lkb_windows.zip> LKB\].
 
-2.  Download the
-    \[<http://lingo.stanford.edu/ftp/stable/lkb_windows.zip> LKB\]
-
-3.  Unzip it into a suitable folder. This will create a folder called
+2.  Unzip it into a suitable folder. This will create a folder called
     windows containing a variety of files including lkb.exe.
 
-4.  Download the \[<http://lingo.stanford.edu/ftp/stable/lkb_data.tgz>
+3.  Download the \[<http://lingo.stanford.edu/ftp/stable/lkb_data.tgz>
     grammar files\]
 
-5.  Extract this to give a folder src containing a folder data with a
-    variety of grammar files
+4.  Extract this to give a folder src containing a folder data with a
+    variety of grammar files including itfs for the LKB book grammars.
 
-6.  Create a new folder in C: called tmp
+5.  Create a new folder in C: called tmp.
 
-7.  Double-click on lkb.exe and try loading a grammar as described in
+6.  Double-click on lkb.exe and try loading a grammar as described in
     this\[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf>
     excerpt\] from the LKB book.
 
@@ -179,13 +178,17 @@ and will likely not work on recent Linux distributions; this version of
 the LKB is available for download from
 \[<http://lingo.stanford.edu/ftp/stable/>\]. Also available from the
 download site are regular code snapshots of the current head revision in
-the LKB source code repository (versioned accoding to build dates); the
+the LKB source code repository (versioned according to build dates); the
 most recent snapshot of these can be retrieved from
 \[<http://lingo.stanford.edu/ftp/latest/>\]. While the LKB team is
 preparing an updated *stable* release, right now, we recommend that all
 new users consider using the *latest* version. The automated installer
 by default picks the *latest* snapshot, thus can be run repeatedly to
 obtain updates.
+
+Note that there will not always be a Windows version of the latest
+release and that you may have to work backwards to find a Windows
+version.
 
 # Manual Installation
 
