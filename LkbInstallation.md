@@ -322,10 +322,9 @@ instructions on compiling the LKB source code, please see the
 
 # Further Pointers
 
-In case of problems, first look at the detailed download instructions.
-Also see the [LkbFaq](LkbFaq) page (once we get around to creating it).
-For additional information on obtaining, installing, and running the
-LKB, see:
+In case of problems, please see the [LkbFaq](LkbFaq) page. For
+additional information on obtaining, installing, and running the LKB,
+see:
 
 -   [LkbEmacs](LkbEmacs): Intructions on Interfacing the LKB to the
     emacs(1) Editor;
