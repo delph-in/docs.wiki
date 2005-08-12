@@ -95,6 +95,21 @@ prohibitive to LKB users.
 
 # General LKB problems
 
+### Loading a second grammar in a session
+
+Although the LKB is generally robust to loading revised versions of the
+same grammar, loading a completely different grammar into an LKB session
+may cause problems (because of incompatible globals or user-fns files.
+Before sending bug reports, check that the problem is reproducible when
+you load the grammar into a fresh LKB session.
+
+### Temporary lexicon files / Unknown structure error
+
+Various error messages may occur if a new version of the LKB is used but
+the old temporary lexicon files are not first removed. In general,
+remove all temporary lexicon files and restart the LKB as the first step
+in investigating any problem.
+
 ### A supplied grammar gives error messages on loading or won't parse test sentences
 
 The grammars supplied are not all mutually compatible, in the sense that
@@ -200,15 +215,16 @@ attempt to create a temporary file.
 # Emacs related
 
 There is a message from emacs when starting that it cannot find
-"tdl-mode" tdl-mode.el' and lkb.el' are add-on files for emacs that
+tdl-mode. tdl-mode.el' and lkb.el' are add-on files for emacs that
 provide some extra functionality: structured editing of TDL files (e.g.
 indentation) and locate source file from the LKB. Details of how to set
-this up are in Using emacs with the LKB but their absence won't cause
+this up are in [LkbEmacs](LkbEmacs) but their absence won't cause
 serious problems.
 
-= Compilation = When trying to compile with Allegro Common Lisp, the
-following error appears: Error: "COMMON-LISP" is not the name of a
-package.
+= Compilation =
+
+When trying to compile with Allegro Common Lisp, the following error
+appears: Error: "COMMON-LISP" is not the name of a package.
 
 -   \[condition type: package-error\]
 
