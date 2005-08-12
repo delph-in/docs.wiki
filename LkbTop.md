@@ -68,7 +68,8 @@ up-to-date on-line documentation.
 # Grammars
 
 Small sample grammars are downloadable as described in
-[LkbInstallation](LkbInstallation). You may also want to look at:
+[LkbInstallation](LkbInstallation). Larger scale resources which may be
+freely downloadable include:
 
 -   The Matrix (see [MatrixTop](MatrixTop)): a starter kit for devloping
     grammars.
@@ -82,6 +83,8 @@ Small sample grammars are downloadable as described in
 -   JACY is a broad-coverage linguistically precise grammar for Japanese
     which may be downloaded via \[<http://www.delph-in.net/jacy/> JACY
     page\].
+
+-   \[<http://www.delph-in.net/mgrg/> Modern Greek Resource Grammar\]
 
 ### Acknowledgements
 
