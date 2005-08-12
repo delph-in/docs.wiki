@@ -27,11 +27,11 @@ If you use the semi-automated installation process as in
 magically be in the correct place and it will all work! If you are
 unable to use this, or if something doesn't work, here are instructions:
 
--   Get the additional LKB files:
-    \[<http://lingo.stanford.edu/ftp/etc/dot.emacs> dot.emacs\]and
+-   Get the additional files:
+    \[<http://lingo.stanford.edu/ftp/etc/dot.emacs> dot.emacs\] and
     \[<http://lingo.stanford.edu/ftp/etc/eli.tgz> eli.tgz\]
 
--   Unpack \`eli.tgz' into the LKB directory.
+-   Unpack eli.tgz' into your DELPHINHOME\` directory.
 
 -   Start emacs, open \~/.emacs (C:\\.emacs) and edit it to load the
     dot.emacs file as described in the comments at the start of that
