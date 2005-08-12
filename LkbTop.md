@@ -65,6 +65,24 @@ Please check this site regularly to see the LKB wiki grow. Or, if you
 are a knowledgeable LKB user, consider some volunteer work in creating
 up-to-date on-line documentation.
 
+# Grammars
+
+Small sample grammars are downloadable as described in
+[LkbInstallation](LkbInstallation). You may also want to look at:
+
+-   The Matrix (see [MatrixTop](MatrixTop)): a starter kit for devloping
+    grammars.
+
+-   The English Resource Grammar (ERG) may be downloaded via the
+    \[<http://www.delph-in.net/erg/> ERG page\]. Note that it requires
+    at least 500 MBytes of RAM to run with the LKB. The latest version
+    of the ERG may require the latest version of the LKB and not run on
+    earlier versions.
+
+-   JACY is a broad-coverage linguistically precise grammar for Japanese
+    which may be downloaded via \[<http://www.delph-in.net/jacy/> JACY
+    page\].
+
 ### Acknowledgements
 
 Work on the LKB has been supported by a number of grants and funding
