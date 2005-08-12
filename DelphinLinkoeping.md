@@ -1,5 +1,6 @@
-NLPLAB is a research group at the Department of Computer and Information
-Science, Division for Human-Centered Systems, that works on natural
+\[<http://www.ida.liu.se/~nlplab/> NLPLAB\] is a research group at
+\[<http://www.ida.liu.se/en/> the Department of Computer and Information
+Science\], Division for Human-Centered Systems, that works on natural
 language processing (NLP) and related areas of cognitive science.
 
 Our main research areas are dialogue systems, multi-lingual data
