@@ -31,11 +31,11 @@ unable to use this, or if something doesn't work, here are instructions:
     \[<http://lingo.stanford.edu/ftp/etc/dot.emacs> dot.emacs\] and
     \[<http://lingo.stanford.edu/ftp/etc/eli.tgz> eli.tgz\]
 
--   Unpack eli.tgz' into your DELPHINHOME\` directory.
+-   Unpack eli.tgz into your DELPHINHOME directory.
 
--   Start emacs, open \~/.emacs (C:\\.emacs) and edit it to load the
-    dot.emacs file as described in the comments at the start of that
-    file.
+-   Start emacs, open \~/.emacs (probably C:\\.emacs on Windows) and
+    edit it to load the dot.emacs file as described in the comments at
+    the start of that file.
 
 -   Save and restart emacs.
 
