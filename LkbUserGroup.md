@@ -50,3 +50,21 @@ subscriber (of course you can unsubscribe at any time). The list is
 currently not moderated but will be if there is a significant level of
 spam. Anything you post to the list will be
 \[<http://lists.delph-in.net/archive/lkb/> archived\].
+
+# Bug reporting
+
+Before reporting a bug, please read the manual carefully (it may be a
+feature ...). Then check [LkbFaq](LkbFaq) to see if someone has raised
+your problem already. If you are running a non-current version of the
+LKB, you might like to upgrade to the latest version and see whether the
+bug has been fixed. (You do not absolutely have to do this before
+reporting a bug, but we do not provide patches for earlier versions, and
+we will only try and debug problems that we can reproduce in the current
+version.) If none of this answers your question, please send a
+description of the problem to lkb-bugs@csli.stanford.edu with as much
+detail as possible and in particular giving a verbatim report of any
+error messages. Make sure you mention whether you are running source or
+one of the images and state the operating system. You may be asked to
+provide sample grammars that illustrate the problem. Do not send bug
+reports to any individual developer: at best they will be forwarded to
+lkb-bugs and at worst ignored.
