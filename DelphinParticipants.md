@@ -15,8 +15,9 @@ Committee.
 
 -   [DelphinCst](DelphinCst): Center for Sprogteknologi (Denmark)
 
--   [DelphinNtt](DelphinNtt): Communication Science Research Laboratory
-    (NTT, Japan)
+-   [DelphinNtt](DelphinNtt): \[<http://www.kecl.ntt.co.jp/icl/mtg>
+    Machine Translation Research Group\], Communication Science Research
+    Laboratory (NTT, Japan)
 
 -   [DelphinCambridge](DelphinCambridge): Computer Laboratory
     (University of Cambridge, UK)
