@@ -4,7 +4,8 @@ University\].
 
 \[<http://www.delph-in.net/> DELPH-IN\]-related work comprises:
 
--   The Modern Greek grammar
+-   \[<http://www.delph-in.net/mgrg/index.html> The Modern Greek
+    grammar\]
 
 -   Robust unification
 
