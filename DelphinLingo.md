@@ -15,7 +15,7 @@ translation project, as well as in a National Science Foundation project
 on computer-aided speech generation for people who cannot speak because
 of disability. The LinGO Laboratory also gave rise to the development of
 Minimal Recursion Semantics (MRS), a semantic representation language
-employed in many Delph-in systems.
+employed in many \[<http://www.delph-in.net> Delph-in\] systems.
 
 The ERG has been used in research on multiword expressions (MWEs)
 jointly funded by the NSF and NTT Communication Science Laboratories,
