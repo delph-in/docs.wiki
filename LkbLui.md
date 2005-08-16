@@ -29,6 +29,9 @@ viz. constituent trees ([LuiTree](LuiTree)), feature structures
 LUI-enabled LKB session will just fall back on the default, built-in
 display methods from the LKB.
 
+LUI browsers exhibit certain common interface characteristics, described
+on the [LuiUi](LuiUi) page.
+
 # Obtaining and Running LUI
 
 Recent LUI binaries for Linux (x86 in 32- and 64-bit mode) and Mac OS X
