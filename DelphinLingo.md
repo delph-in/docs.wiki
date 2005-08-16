@@ -3,8 +3,8 @@ Study of Language and Information (\[<http://www-csli.stanford.edu>
 CSLI\]) is committed to the development of linguistically precise
 grammars based on the HPSG framework, and general-purpose tools for use
 in grammar engineering, profiling, parsing and generation. Early work in
-the CSLI LinGO Lab focused on the construction of a general-purpose
-grammar of English in the form of the English Resource Grammar (or
+the LinGO Lab focused on the construction of a general-purpose grammar
+of English in the form of the English Resource Grammar (or
 \[<http://www.delph-in.net/erg/> ERG\]), and on further development of
 the LKB ([LkbTop](LkbTop)) grammar engineering system. The LKB was also
 used at CSLI as the testbed for a number of teaching grammars and
