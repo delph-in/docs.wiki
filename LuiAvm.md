@@ -18,9 +18,12 @@ clicking on type names (in the top left corner of each sub-AVM) will
 toggle the display state of that sub-structure, i.e. implode on first
 click and explode again subsequently.
 
-Type names and reentrancy tags have contextual menus accessible by
-right-clicking (or control-clicking) on them. The menus allow you to
-perform various tasks relating to the corresponding structures.
+When the mouse is moved over a reentrancy tag, the tags on all other
+locations reentrant to that tag are highlighted, to facilitate
+visualization of coreferencing. Type names and reentrancy tags have
+contextual menus accessible by right-clicking (or control-clicking) on
+them. The menus allow you to perform various tasks relating to the
+corresponding structures.
 
 The type popup menu mostly contains accessors for information about the
 type.
