@@ -21,16 +21,17 @@ The ERG has been used in research on multiword expressions (MWEs)
 jointly funded by the NSF and NTT Communication Science Laboratories,
 Nippon Telegraph and Telephone Corporation, and the ERG was also
 extended for use in hybrid information extraction as part of the
-[DeepThought](/DeepThought) project. It is currently being used and
-further developed in a project funded by NTT to extract ontological
-information from dictionaries by parsing dictionary definitions to
-produce MRS representations as the basis for extraction rules. The ERG
-is also being deployed in the construction of a novel, rich and dynamic
-treebank for HPSG, the LinGO Redwoods initiative. It is also being used
-for generation (realization) within the \[<http://www.emmtee.net>
-LOGON\] Norwegian-English machine translation project.
+\[<http://www.project-deepthought.net> Deep Thought\] project. It is
+currently being used and further developed in a project funded by NTT to
+extract ontological information from dictionaries by parsing dictionary
+definitions to produce MRS representations as the basis for extraction
+rules. The ERG is also being deployed in the construction of a novel,
+rich and dynamic treebank for HPSG, the LinGO Redwoods
+([RedwoodsTop](RedwoodsTop)) initiative. It is also being used for
+generation (realization) within the \[<http://www.emmtee.net> LOGON\]
+Norwegian-English machine translation project.
 
 We are separately bringing together our grammar writing experience
-across a variety of languages in devising a
-[GrammarMatrix](/GrammarMatrix) to aid in the development of
-broad-coverage, precision, implemented grammars for natural languages.
+across a variety of languages in devising a grammar Matrix to aid in the
+development of broad-coverage, precision, implemented grammars for
+natural languages.
