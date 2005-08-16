@@ -1,29 +1,3 @@
-The schedule below represents (I believe) all of the presentations which
-have been volunteered, along with a selection of the suggested
-discussion topics (namely those judged by Emily to be most likely to be
-productive). Each discussion topic needs a moderator to present the
-topic and some starting points for discussion (probably in the form of
-specific questions) and a scribe to note down the ideas that come out of
-the discussion. The scribe and the moderator should be different people,
-and the scribe will also have the responsibility for posting his/her
-notes to the wiki.
-
-We need two standing committee volunteers to take the introduction and
-concluding remarks.
-
-This schedule is (obviously) open to being edited, and there are a few
-open slots available for other presentations which might come in. The
-original discussion ideas can be found at
-[LisbonDiscussionSuggestions](LisbonDiscussionSuggestions), if anyone
-wants to look them over and use them as inspiration to revise the
-planned discussions below.
-
-One possibility not represented by this schedule is the idea of smaller
-discussions, or break-outs. It looks like there's going to be about 30
-people in attendance, which is a little large for group discussions. On
-the other hand, I suspect that many folks won't want to miss any of the
-discussions.
-
 |               |                                                                                                                                                                                                                                                                                                                               |                                                       |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
 | **August 18** |                                                                                                                                                                                                                                                                                                                               |                                                       |
@@ -67,7 +41,7 @@ discussions.
 | 11:30-12:30   | Discussion VII: Research avenues: Future applications, resources, tools, additional features for existing tools. What's ripe to work on now? What other appropriate avenues are waiting on what prerequisite developments? What strategies seem promising for moving grammars to new domains, and what technology would help? | Moderator: A. Frank, Scribe: P. Haugereid             |
 | 12:30-14:00   | Lunch                                                                                                                                                                                                                                                                                                                         |                                                       |
 | 14:00         | German Grammar: Morphological Component, MRS Output, First Results in Generation                                                                                                                                                                                                                                              | Berthold Crysmann                                     |
-| 14:30         | [NorSource](/NorSource) - current developments (preposition semantics)                                                                                                                                                                                                                                                        | Lars Hellan and Dorothee Beermann                     |
+| 14:30         | NorSource - current developments (preposition semantics)                                                                                                                                                                                                                                                                      | Lars Hellan and Dorothee Beermann                     |
 | 15:00         | Scandinavian Matrix Swedish Grammars                                                                                                                                                                                                                                                                                          | Lars Ahrenberg and Sara Styme                         |
 | 15:30-16:00   | Discussion VIII: Comparative evaluation                                                                                                                                                                                                                                                                                       | Moderator: Y. Miyao, Scribe: Y. Zhang                 |
 | 16:00-16:30   | Coffee break                                                                                                                                                                                                                                                                                                                  |                                                       |
