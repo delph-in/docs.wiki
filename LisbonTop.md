@@ -27,14 +27,10 @@ primarily of time for participants to present their current activities
 (20 minutes + 10 minutes for discussion), in addition to some organized
 discussions.
 
-# Preliminary Schedule
+# Schedule
 
-A preliminary schedule is available at
-[LisbonScheduleIdeas](LisbonScheduleIdeas). Each of the discussions
-needs two volunteers: a moderator and a scribe. The moderator will lead
-the dicussion, kicking things off with specific questions and generally
-keep things moving in an orderly fashion. The scribe will take notes on
-the suggestions that emerge and post them afterwards to the wiki.
+A more-or-less finalized schedule is available at
+[LisbonScheduleIdeas](LisbonScheduleIdeas).
 
 # Organizational
 
