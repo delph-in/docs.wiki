@@ -23,7 +23,7 @@ Nippon Telegraph and Telephone Corporation, and the ERG was also
 extended for use in hybrid information extraction as part of the
 \[<http://www.project-deepthought.net> Deep Thought\] project. It is
 currently being used and further developed in a project funded by NTT to
-extract ontological information from dictionaries by parsing dictionary
+extract ontological information from dictionaries, by parsing dictionary
 definitions to produce MRS representations as the basis for extraction
 rules. The ERG is also being deployed in the construction of a novel,
 rich and dynamic treebank for HPSG, the LinGO Redwoods
