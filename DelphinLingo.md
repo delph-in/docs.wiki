@@ -32,6 +32,7 @@ generation (realization) within the \[<http://www.emmtee.net> LOGON\]
 Norwegian-English machine translation project.
 
 We are separately bringing together our grammar writing experience
-across a variety of languages in devising a grammar Matrix to aid in the
+across a variety of languages in devising a
+\[<http://www.delph-in.net/matrix> Grammar Matrix\] to aid in the
 development of broad-coverage, precision, implemented grammars for
 natural languages.
