@@ -8,9 +8,10 @@ development of the LKB grammar engineering system. The LKB was also used
 at CSLI as the testbed for a number of teaching grammars and
 smaller-scale grammars for other languages including Japanese and
 Spanish. Early development of the ERG was carried out as part of the
-Verbmobil machine translation project, as well as in a National Science
-Foundation project on computer-aided speech generation for people who
-cannot speak because of disability.
+\[<http://verbmobil.dfki.de/overview-us.html> Verbmobil\] machine
+translation project, as well as in a National Science Foundation project
+on computer-aided speech generation for people who cannot speak because
+of disability.
 
 The ERG has been used in research on multiword expressions (MWEs)
 jointly funded by the NSF and NTT Communication Science Laboratories,
