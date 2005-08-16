@@ -100,6 +100,8 @@ as to not interfere with access control.
 
 -   [BerndKiefer](BerndKiefer)
 
+    -   (declined)
+
 -   [JongBokKim](JongBokKim)
 
     -   (confirmed: 08/19 and 08/20 only)
@@ -192,7 +194,7 @@ as to not interfere with access control.
 
 -   [ErikVelldal](ErikVelldal)
 
-    -   (declined; though might change at last minute)
+    -   (declined)
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
@@ -203,6 +205,8 @@ as to not interfere with access control.
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
     -   (confirmed)
+
+-   [PingXue](/PingXue)
 
 -   [YiZhang](YiZhang)
 
