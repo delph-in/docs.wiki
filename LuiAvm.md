@@ -17,3 +17,33 @@ The AVM browser allows imploding and exploding sub-structures. Left
 clicking on type names (in the top left corner of each sub-AVM) will
 toggle the display state of that sub-structure, i.e. implode on first
 click and explode again subsequently.
+
+Type names and reentrancy tags have contextual menus accessible by
+right-clicking (or control-clicking) on them. The menus allow you to
+perform various tasks relating to the corresponding structures.
+
+The type popup menu mostly contains accessors for information about the
+type.
+
+|                          |                                                                                         |
+|--------------------------|-----------------------------------------------------------------------------------------|
+| **Item**                 | **Description**                                                                         |
+| *Collapse / Expand*      | Toggles the display of information contained inside the structure whose type you click. |
+| *Banish / Reveal Hidden* | Toggles display of hidden information inside the structure.                             |
+| *Type Hierarchy*         | Opens a new browser for the type subhierarchy dominated by the selected type.           |
+| *Type Definition*        | Opens a new browser showing the grammar's definition of the type.                       |
+| *Expanded Type*          | Opens a new browser showing the fully expanded AVM for the type.                        |
+| *Show Source*            | Displays the grammar source code for the type in Emacs.                                 |
+
+The reentrancy tag popup menu contains navigational helpers.
+
+|                   |                                                                                                     |
+|-------------------|-----------------------------------------------------------------------------------------------------|
+| **Item**          | **Description**                                                                                     |
+| *Find Next*       | Recenters the display around the next occurance of the selected tag.                                |
+| *Find Previous*   | Recenters the display around the previous occurance of the selected tag.                            |
+| *Find Definition* | Recenters the display around the occurance of the tag which show type and substructure information. |
+
+If the AVM being browsed contains unification failure information, then
+there are a few more interesting options to explore. For more
+information see [LuiUnification](LuiUnification).
