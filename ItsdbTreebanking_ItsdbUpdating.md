@@ -1,3 +1,5 @@
+[TableOfContents](/TableOfContents)
+
 # Updating
 
 One of the defining properties of the Redwoods treebanks is that they
