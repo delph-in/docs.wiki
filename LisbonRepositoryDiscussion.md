@@ -20,33 +20,39 @@ Stephan introduces motivation for the discussion.
     -   give the consortium a visible platform with a name
 
 Start with what's on the current webpage on
-\[www.delph-in.net/index.php?page=3 Systems & Grammars\]
+\[<http://www.delph-in.net/index.php?page=3> Systems & Grammars\]
 
--   \[<http://www.delph-in.net/lkb/> LKB\]: development environment
+-   Core components
+    -   \[<http://www.delph-in.net/lkb/> LKB\]: development environment
 
--   \[<http://www.delph-in.net/pet/> PET\]: fast parser
+    -   \[<http://www.delph-in.net/pet/> PET\]: fast parser
 
--   \[<http://www.delph-in.net/itsdb/> incr tsdb()\]: evaluation and
-    benchmarking tool for both
+    -   \[<http://www.delph-in.net/itsdb/> incr tsdb()\]: evaluation and
+        benchmarking tool for both
+-   Linguistic components
+    -   \[<http://www.delph-in.net/matrix> Matrix\] : starter kit for
+        new grammars / bottom-up crosslingual
 
-Linguistic components
+    -   \[<http://www.delph-in.net/erg> ERG\] : English Resource Grammar
 
--   \[<http://www.delph-in.net/matrix> Matrix\] : starter kit for new
-    grammars / bottom-up crosslingual
+    -   \[<http://www.delph-in.net/jacy> Jacy\] : Japanese Grammar
 
--   \[<http://www.delph-in.net/erg> ERG\] : English Resource Grammar
+    -   \[<http://www.delph-in.net/mgrg> Modern Greek\]
 
--   \[<http://www.delph-in.net/jacy> Jacy\] :
+    -   \[<http://www.ling.hf.ntnu.no/forskning/norsource>
+        [NorSource](/NorSource)\] : Norwegian Grammar
 
--   \[<http://www.delph-in.net/mgrg> Modern Greek\] :
+    -   German grammar to be available as open source in 2006 (already
+        available for DELPH-IN members now)
 
--   [NorSource](/NorSource)
+    -   plus more candidates: Korean, French, Spanish, Catalan, ... ?
+-   a
+    -   \[<http://www.delph-in.net/heartofgold> Heart of Gold\] :
+        framework for hybrid processing applications
 
--   German grammar soon be available
+(language technology)
 
--   plus more candidates: Korean, French, Spanish, Catalan, ... ?
-
-Heart of Gold: framework for hybrid processing applications (language
-technology)
-
-treebanks (redwoods, eiche, tiger 700)
+-   treebanks
+    -   Redwoods
+    -   Eiche
+    -   Tiger 700
