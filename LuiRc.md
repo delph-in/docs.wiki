@@ -108,3 +108,48 @@ space-delimited sequence of values, bracketed by \[ and \], for example
     parameter text-active-font #F[Helvetica 14 roman black]
     parameter text-leading 4
     parameter text-highlight-color green
+
+### Sample .luirc for displaying Japanese
+
+This is a minimal set of changes that allows lui to display Japanese
+characters. It assumes that x has the sazanami fonts available
+\[<http://sourceforge.jp/projects/efont/files/>\]. If you don't then
+either (i) install them or (ii) find another font and use that instead.
+You can check what fonts you have with xlsfonts. To find those that can
+display Japanese you can do xlsfonts \*jis\*, although lui actually uses
+the **iso10646-1** encoding.
+
+Note that the multi-byte display still isn't super beautiful, blame it
+on X.
+
+    #
+    # LUI configuration file (install as `~/.luirc').
+    # example for showing Japanese (assuming you have the sazanami fonts)
+    # http://sourceforge.jp/projects/efont/files/
+
+    #
+    # the feature structure browser
+    #
+    # this makes the avm hard to read but shows the ORTH
+    # parameter avm-feature-font #F[sazanami 12 roman black]
+
+    #
+    # the summary browser for trees, showing all trees in a single window
+    #
+    parameter tree-summary-surface-font #F[sazanami 12 roman black]
+
+    #
+    # the detailed tree browser, showing one single tree at a time
+    #
+    parameter tree-detail-surface-font #F[sazanami 12 roman black]
+
+    #
+    # the chart browser
+    #
+    parameter chart-bar-font #F[sazanami 12 roman black]
+    parameter chart-word-font #F[sazanami 12 roman black]
+    #
+    # the text browser
+    #
+    parameter text-plain-font #F[sazanami 12 roman black]
+    parameter text-active-font #F[sazanami 12 roman black]
