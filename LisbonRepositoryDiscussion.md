@@ -3,14 +3,13 @@
 ## systems, tools, data, lingware
 
 LisbonRepositoryDiscussion is the transcript of Discussion I on Thu
-2005-08-18 (11:00-11:45) in the \[[LisbonTop](LisbonTop)\] meeting.
+2005-08-18 (11:00-11:45) in the [LisbonTop](LisbonTop) meeting.
 
-Moderation: \[[StephanOepen](StephanOepen)\]
+Moderation: [StephanOepen](StephanOepen)
 
-Scribe: \[[UlrichSchaefer](UlrichSchaefer)\]
+Scribe: [UlrichSchaefer](UlrichSchaefer)
 
-\[[StephanOepen](StephanOepen) Stephan\] introduces motivation for the
-discussion.
+Stephan introduces motivation for the discussion.
 
 -   delph-in is a community effort
 -   exchange not only ideas, but also tools and resources
