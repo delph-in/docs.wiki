@@ -9,9 +9,12 @@ Scribe: [UlrichSchaefer](UlrichSchaefer)
 
 Stephan introduces motivation for the discussion.
 
--   \[www.delph-in.net DELPH-IN\] is a community effort
+-   \[<http://www.delph-in.net> DELPH-IN\] is a community effort
+
 -   central is the common repository
+
 -   internal goal: exchange not only ideas, but also tools and resources
+
 -   external goal: increase visibility, marketing
     -   attract new contributors and funding
     -   give the consortium a visible platform with a name
@@ -19,20 +22,29 @@ Stephan introduces motivation for the discussion.
 Start with what's on the current webpage on
 \[www.delph-in.net/index.php?page=3 Systems & Grammars\]
 
--   \[www.delph-in.net/lkb/ LKB\]: development environment
--   \[www.delph-in.net/pet/ PET\]: fast parser
--   \[www.delph-in.net/itsdb/ incr tsdb()\]: evaluation and benchmarking
-    tool for both
+-   \[<http://www.delph-in.net/lkb/> LKB\]: development environment
 
-linguistic components
+-   \[<http://www.delph-in.net/pet/> PET\]: fast parser
 
--   Matrix : starter kit for new grammars / bottom-up crosslingual
--   ERG
+-   \[<http://www.delph-in.net/itsdb/> incr tsdb()\]: evaluation and
+    benchmarking tool for both
 
-Jacy Modern Greek [NorSource](/NorSource) German grammar soon be
-available
+Linguistic components
 
-... plus more candidates: Korean, French, Spanish, Catalan
+-   \[<http://www.delph-in.net/matrix> Matrix\] : starter kit for new
+    grammars / bottom-up crosslingual
+
+-   \[<http://www.delph-in.net/erg> ERG\] : English Resource Grammar
+
+-   \[<http://www.delph-in.net/jacy> Jacy\] :
+
+-   \[<http://www.delph-in.net/mgrg> Modern Greek\] :
+
+-   [NorSource](/NorSource)
+
+-   German grammar soon be available
+
+-   plus more candidates: Korean, French, Spanish, Catalan, ... ?
 
 Heart of Gold: framework for hybrid processing applications (language
 technology)
