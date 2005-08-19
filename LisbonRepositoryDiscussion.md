@@ -28,8 +28,8 @@ Start with what's on the current webpage on
 
     -   \[<http://www.delph-in.net/pet/> PET\]: fast parser
 
-    -   \[<http://www.delph-in.net/itsdb/> incr tsdb()\]: evaluation and
-        benchmarking tool for both
+    -   \[<http://www.delph-in.net/itsdb/> \[incr tsdb()\]\]: evaluation
+        and benchmarking tool for both
 
 -   Lingware
     -   \[<http://www.delph-in.net/matrix> Matrix\] : starter kit for
