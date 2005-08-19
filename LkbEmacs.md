@@ -44,6 +44,12 @@ unable to use this, or if something doesn't work, here are instructions:
 
 # Working with other scripts in Emacs
 
+### Proposal to Standardize Configuration Settings
+
+-   [LkbGrammarEncodingProposal](LkbGrammarEncodingProposal)
+
+-   ...
+
 ### Working with Greek (UTF-8)
 
 This is the documentation of how to use LKB and Emacs with Greek
