@@ -154,6 +154,10 @@ as to not interfere with access control.
 
     -   (confirmed)
 
+-   [MikaPoss](/MikaPoss)
+
+    -   (confirmed: 08/19 and 08/20 only)
+
 -   [AlexandrosPoulis](/AlexandrosPoulis)
 
     -   (confirmed)
@@ -216,6 +220,9 @@ as to not interfere with access control.
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
+    -   (confirmed)
+
+-   Feiyu Xu
     -   (confirmed)
 
 -   [PingXue](/PingXue)
