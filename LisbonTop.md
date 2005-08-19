@@ -51,3 +51,29 @@ room and network service from the University of Lisbon and to pay for
 the lunches, participants will be charged a registration fee of EUR 70,
 to be paid (cash) during the meeting. We will supply receipts for the
 registration fee.
+
+# Materials
+
+Participants: Please link your slides to your presentations in
+[LisbonScheduleIdeas](LisbonScheduleIdeas).
+
+Scribes: Please fill in the following pages with the notes you took from
+your discussions:
+
+-   [DelphinRepository](/DelphinRepository)
+
+-   [DocumentationStrategies](/DocumentationStrategies)
+
+-   [DelphinGoals](/DelphinGoals)
+
+-   [DelphinVisibility](/DelphinVisibility)
+
+-   [DistributedTesting](/DistributedTesting)
+
+-   [DelphinLicenses](/DelphinLicenses)
+
+-   [ResearchAvenues](/ResearchAvenues)
+
+-   [ComparativeEvaluation](/ComparativeEvaluation)
+
+-   [MatrixUpdates](/MatrixUpdates)
