@@ -119,4 +119,6 @@ describing your session in the file /tmp/yzlui.debug.username (where
 DELPH-IN *developers* mailing list and always attach a corresponding LUI
 log file from the \`/tmp/' directory.
 
+Please add wishlist requests to [LuiWishlist](LuiWishlist).
+
 # Ongoing Development
