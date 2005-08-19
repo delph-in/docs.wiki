@@ -11,7 +11,11 @@ as to not interfere with access control.
 
 -   [ToniBadia](/ToniBadia)
 
+    -   (declined)
+
 -   [SergioBalari](/SergioBalari)
+
+    -   (declined)
 
 -   [TimBaldwin](TimBaldwin)
 
@@ -19,7 +23,7 @@ as to not interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
-    -   (possible)
+    -   (declined)
 
 -   [NuriaBel](/NuriaBel)
 
@@ -108,11 +112,15 @@ as to not interfere with access control.
 
 -   [AliKnott](/AliKnott)
 
+    -   (declined)
+
 -   [ValiaKordoni](ValiaKordoni)
 
     -   (confirmed)
 
 -   [AlexLascarides](AlexLascarides)
+
+    -   (declined)
 
 -   [JanToreLonning](/JanToreLonning)
 
@@ -128,7 +136,11 @@ as to not interfere with access control.
 
 -   [JuliaNeu](/JuliaNeu)
 
+    -   (declined)
+
 -   [EricNichols](/EricNichols)
+
+    -   (declined)
 
 -   [StephanOepen](StephanOepen)
 
@@ -182,15 +194,13 @@ as to not interfere with access control.
 
     -   (declined)
 
--   [TestUser](/TestUser)
-
-    -   (confirmed)
-
 -   [HansUszkoreit](HansUszkoreit)
 
     -   (confirmed)
 
 -   [EnricVallduvi](/EnricVallduvi)
+
+    -   (declined)
 
 -   [ErikVelldal](ErikVelldal)
 
@@ -202,11 +212,15 @@ as to not interfere with access control.
 
 -   [JaehyungYang](/JaehyungYang)
 
+    -   (confirmed: 08/19 and 08/20 only)
+
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
     -   (confirmed)
 
 -   [PingXue](/PingXue)
+
+    -   (confirmed: 08/19 and 08/20 only)
 
 -   [YiZhang](YiZhang)
 
