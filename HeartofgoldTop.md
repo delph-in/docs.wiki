@@ -12,15 +12,14 @@ processing components.
 
 The main purpose Heart of Gold was developed for is integration of
 various shallow natural language processors with the highly efficient
-\[<http://hpsg.stanford.edu> HPSG\] parser
-\[<http://www.coli.uni-saarland.de/pet> PET\] in order to increase
-robustness of HPSG grammars for various languages such as
-\[<http://www.delph-in.net/erg> English\], German,
+\[<http://hpsg.stanford.edu> HPSG\] parser \[wiki:[PetTop](PetTop) PET\]
+in order to increase robustness of HPSG grammars for various languages
+such as \[<http://www.delph-in.net/erg> English\], German,
 \[<http://www.delph-in.net/jacy> Japanese\],
 \[<http://www.delph-in.net/mgrg> Greek\] and Norwegian. HPSG grammars
-can be developed with \[<http://www.delph-in.net/lkb> LKB\], compiled to
-a binary grammar image, and at runtime executed by PET within the Heart
-of Gold.
+can be developed with \[wiki:[LkbTop](LkbTop) LKB\], compiled to a
+binary grammar image, and at runtime executed by PET within the Heart of
+Gold.
 
 Although the focus of Heart of Gold is deep-shallow integration, the
 framework itself is generic and hence could also be used to, e.g.,
