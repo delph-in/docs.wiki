@@ -94,7 +94,7 @@ Questions
                     \[wiki:[DocumentationStrategies](/DocumentationStrategies)
                     Strategies for documentation of grammars and tools\]
 
-            -   quality assurance; see also Discussion IV:
+            -   quality assurance; see also Discussion V:
                 \[wiki:[DistributedTesting](/DistributedTesting)
                 Developing a distributed means of testing LKB updates\]
                 on Friday
@@ -127,6 +127,6 @@ Questions
         -   funding agencies/companies (e.g. visibility of already
             funded projects to potential funders)
 
-    -   licensing: see Discussion IV:
+    -   licensing: see Discussion VI:
         \[wiki:[DelphinLicenses](/DelphinLicenses) Developing a standard
         DELPH-IN open source license\] on Friday
