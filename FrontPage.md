@@ -30,6 +30,9 @@ that active DELPH-IN users will contribute to these pages over time.
 -   [RedwoodsTop](RedwoodsTop): HPSG Treebank Comprised of Analyses from
     the ERG
 
+-   [HeartofgoldTop](HeartofgoldTop): XML-based middleware for
+    integration of deep and shallow NLP components
+
 # Further Information
 
 Additional information about the Deep Linguistic Processing with HPSG
