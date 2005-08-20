@@ -60,7 +60,7 @@ Participants: Please link your slides to your presentations in
 Scribes: Please fill in the following pages with the notes you took from
 your discussions:
 
--   [DelphinRepositoryDiscussion](/DelphinRepositoryDiscussion)
+-   [LisbonRepositoryDiscussion](LisbonRepositoryDiscussion)
 
 -   [DocumentationStrategies](/DocumentationStrategies)
 
