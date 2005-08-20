@@ -17,7 +17,10 @@ Stephan introduces motivation for the discussion.
     experiences
 
 -   external goal: increase visibility, marketing; this is closely
-    related to Discussion IV: Visibility in the afternoon (LINK)
+    related to Discussion IV:
+    \[wiki:[DelphinVisibility](/DelphinVisibility) Visibility\] in the
+    afternoon
+
     -   attract new contributors and funding
     -   give the consortium a visible platform with a name
 
@@ -87,12 +90,14 @@ Questions
                 \[<http://www.project-deepthought.net>
                 [DeepThought](/DeepThought)\] deliverables
 
-                -   see also follow-up Discussion II: Strategies for
-                    documentation of grammars and tools (LINK)
+                -   see also follow-up Discussion II:
+                    \[wiki:[DocumentationStrategies](/DocumentationStrategies)
+                    Strategies for documentation of grammars and tools\]
 
-            -   quality assurance; see also Discussion IV: Developing a
-                distributed means of testing LKB updates on Friday
-                (LINK)
+            -   quality assurance; see also Discussion IV:
+                \[wiki:[DistributedTesting](/DistributedTesting)
+                Developing a distributed means of testing LKB updates\]
+                on Friday
 
             -   ways of obtaining DELPH-IN components
                 -   release vs. full CVS access (development tracking)
@@ -105,15 +110,23 @@ Questions
 -   marketing
     -   is it a good idea to separate into wiki and static 'official'
         web page? (yes)
+
     -   color and design of the current webpage
+
     -   logo
+
     -   online demos (holistic demonstrator / showcase app / killer app)
+
     -   educational material
+
     -   presentations (e.g. DELPH-IN corporate overview, tools,
         available resources)
+
     -   target audience:
         -   attract new contributors (members)
         -   funding agencies/companies (e.g. visibility of already
             funded projects to potential funders)
-    -   licensing: see Discussion IV: Developing a standard DELPH-IN
-        open source license on Friday (LINK)
+
+    -   licensing: see Discussion IV:
+        \[wiki:[DelphinLicenses](/DelphinLicenses) Developing a standard
+        DELPH-IN open source license\] on Friday
