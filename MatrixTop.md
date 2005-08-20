@@ -7,6 +7,10 @@ If you're interested, please contact us --- through the mailing list, or
 by emailing \[<http://faculty.washington.edu/ebender> Emily Bender\] at
 ebender at u dot washington dot edu.
 
+The [MatrixWishList](MatrixWishList) page serves as a forum for
+relatively informal exchange among developers and consumers, in addition
+to the Matrix mailing list.
+
 # Details
 
 -   \[<http://www.delph-in.net/matrix> Matrix web site\], includes
