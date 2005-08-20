@@ -17,9 +17,7 @@ Stephan introduces motivation for the discussion.
     experiences
 
 -   external goal: increase visibility, marketing (this is closely
-    related to Discussion IV: Visibility in the afternoon, and
-    Discussion IV: Developing a standard DELPH-IN open source license on
-    Friday)
+    related to Discussion IV: Visibility in the afternoon (LINK))
     -   attract new contributors and funding
     -   give the consortium a visible platform with a name
 
@@ -61,7 +59,7 @@ Start with what's on the current webpage on
 
 Questions
 
--   how to organize exchange and delivery:
+-   how to organize exchange and delivery
     -   communication
         -   wiki
         -   mailing list(s)
@@ -89,25 +87,31 @@ Questions
                 \[<http://www.project-deepthought.net>
                 [DeepThought](/DeepThought)\] deliverables
 
-            -   quality assurance
+                -   see also follow-up Discussion II: Strategies for
+                    documentation of grammars and tools (LINK)
 
-            -   release vs. full CVS access (development tracking)
+            -   quality assurance (see also Discussion IV: Developing a
+                distributed means of testing LKB updates) on Friday
+                (LINK)
+
+            -   ways of obtaining DELPH-In components
+                -   release vs. full CVS access (development tracking)
 
             -   domain adaptation support
-
-            -   licensing: see
         -   which platforms (operating systems, development
             environments) to support
             -   what OSes are currently used?
             -   which systems available via DELPH-IN are currently used?
-    -   marketing
-        -   is it a good idea to separate into wiki and static
-            'official' web page (yes)
-        -   online demos (holistic demonstrator / showcase app / killer
-            app)
-        -   educational material
-        -   presentations (e.g. DELPH-IN corporate)
-        -   target audience:
-            -   attract new contributors (members)
-            -   funding agencies/companies (e.g. visibility of already
-                funded projects to potential funders)
+-   marketing
+    -   is it a good idea to separate into wiki and static 'official'
+        web page (yes)
+    -   color and design of the current webpage
+    -   online demos (holistic demonstrator / showcase app / killer app)
+    -   educational material
+    -   presentations (e.g. DELPH-IN corporate)
+    -   target audience:
+        -   attract new contributors (members)
+        -   funding agencies/companies (e.g. visibility of already
+            funded projects to potential funders)
+    -   licensing: see Discussion IV: Developing a standard DELPH-IN
+        open source license on Friday (LINK)
