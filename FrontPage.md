@@ -45,3 +45,7 @@ There is a collection of \[<http://lists.delph-in.net/> DELPH-IN
 mailings lists\] to which users can subscribe on-line and browse
 archives of previous postings through the \[<http://lists.delph-in.net/>
 DELPH-IN mailing list\] manager.
+
+# Site Map
+
+[Navigation(children,10)](/Navigation%28children%2C10%29)
