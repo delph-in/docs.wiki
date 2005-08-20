@@ -16,8 +16,8 @@ Stephan introduces motivation for the discussion.
 -   internal goal: exchange not only ideas, but also tools, resources,
     experiences
 
--   external goal: increase visibility, marketing (this is closely
-    related to Discussion IV: Visibility in the afternoon (LINK))
+-   external goal: increase visibility, marketing; this is closely
+    related to Discussion IV: Visibility in the afternoon (LINK)
     -   attract new contributors and funding
     -   give the consortium a visible platform with a name
 
@@ -73,10 +73,10 @@ Questions
     -   repository
         -   what is missing?
             -   common morphology component (finite state) for
-                integration with LKB and PET, (e.g. Spanish, Portuguese,
+                integration with LKB and PET, e.g. Spanish, Portuguese,
                 German, Japanese: availability vs. usage of internal
                 morphology, LKB optimization/lex. rules problem: more
-                readings than necessary,
+                readings than necessary
 
             -   better interface to e.g. ambigous external
                 tokenization/preprocessing
@@ -90,11 +90,11 @@ Questions
                 -   see also follow-up Discussion II: Strategies for
                     documentation of grammars and tools (LINK)
 
-            -   quality assurance (see also Discussion IV: Developing a
-                distributed means of testing LKB updates) on Friday
+            -   quality assurance; see also Discussion IV: Developing a
+                distributed means of testing LKB updates on Friday
                 (LINK)
 
-            -   ways of obtaining DELPH-In components
+            -   ways of obtaining DELPH-IN components
                 -   release vs. full CVS access (development tracking)
 
             -   domain adaptation support
@@ -104,11 +104,13 @@ Questions
             -   which systems available via DELPH-IN are currently used?
 -   marketing
     -   is it a good idea to separate into wiki and static 'official'
-        web page (yes)
+        web page? (yes)
     -   color and design of the current webpage
+    -   logo
     -   online demos (holistic demonstrator / showcase app / killer app)
     -   educational material
-    -   presentations (e.g. DELPH-IN corporate)
+    -   presentations (e.g. DELPH-IN corporate overview, tools,
+        available resources)
     -   target audience:
         -   attract new contributors (members)
         -   funding agencies/companies (e.g. visibility of already
