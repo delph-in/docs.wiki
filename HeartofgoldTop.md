@@ -6,9 +6,9 @@ can find documentation, downloads and papers.
 The \[<http://heartofgold.dfki.de> Heart of Gold\] is a middleware for
 the integration of deep and shallow natural language processing
 components. It provides a uniform and flexible infrastructure for
-building applications that use Robust Minimal Recursion Semantics (RMRS)
-and/or general XML standoff annotation produced by natural language
-processing components.
+building applications that use Robust Minimal Recursion Semantics
+(\[wiki:[RmrsTop](RmrsTop) RMRS\]) and/or general XML standoff
+annotation produced by natural language processing components.
 
 The main purpose Heart of Gold was developed for is integration of
 various shallow natural language processors with the highly efficient
