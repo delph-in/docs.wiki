@@ -25,24 +25,24 @@ are available in many cases, linked from the title cell in each slot.
 
 ## Friday, August 19
 
-|             |                                                                                                                                 |                                                                                     |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| 9:00        | TIGER 700 RMRS Bank: RMRS Construction from TIGER Dependencies                                                                  | [AnetteFrank](/AnetteFrank) and [KathrinSpreyer](/KathrinSpreyer)                   |
-| 9:30        | A "text interface" for deep linguistic processing: General input text                                                           | [BenWaldron](BenWaldron)                                                            |
-| 10:00       | Multi-verb constructions in a West African Language                                                                             | [LarsHellan](/LarsHellan) and [DorotheeBeermann](/DorotheeBeermann)                 |
-| 10:30-11:00 | Coffee break                                                                                                                    |                                                                                     |
-| 11:00       | French                                                                                                                          | [JesseTseng](JesseTseng)                                                            |
-| 11:30       | Spanish and Catalan Grammars: Lexical Clustering                                                                                | [MontserratMarimon](/MontserratMarimon) and [NuriaBel](/NuriaBel)                   |
-| 12:00       | Ontology Extraction from Machine-Readable Dictionaries with RMRS                                                                | [FrancisBond](FrancisBond)                                                          |
-| 12:30-14:00 | Lunch                                                                                                                           |                                                                                     |
-| 14:00-14:30 | SEM-I                                                                                                                           | [AnnCopestake](AnnCopestake) and [DanFlickinger](DanFlickinger)                     |
-| 14:30-15:00 | \[<http://www.dfki.de/~uschaefer/heartofgold_delph-in.pdf> Heart of Gold Overview\]                                             | [UlrichSchaefer](UlrichSchaefer)                                                    |
-| 15:00-15:45 | \[wiki:[LisbonTestingDiscussion](LisbonTestingDiscussion) Discussion V: Developing a distributed means of testing LKB updates\] | Moderator: [FrancisBond](FrancisBond), Scribe: [ChikaraHashimoto](ChikaraHashimoto) |
-| 15:45-16:00 | Discussion VI: Developing a standard DELPH-IN open source license                                                               | Moderator: [WoodleyPackard](/WoodleyPackard), Scribe: [JeffGood](JeffGood)          |
-| 16:00-16:30 | Coffee break                                                                                                                    |                                                                                     |
-| 16:30       | GramaXing Project and new Portuguese Grammar                                                                                    | [AntonioBranco](AntonioBranco)                                                      |
-| 17:00       | Montage: HPSG Grammar Engineering for Language Documentation                                                                    | [EmilyBender](EmilyBender) and [JeffGood](JeffGood)                                 |
-| 17:30       | Business meeting                                                                                                                |                                                                                     |
+|             |                                                                                                                                   |                                                                                     |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| 9:00        | TIGER 700 RMRS Bank: RMRS Construction from TIGER Dependencies                                                                    | [AnetteFrank](/AnetteFrank) and [KathrinSpreyer](/KathrinSpreyer)                   |
+| 9:30        | A "text interface" for deep linguistic processing: General input text                                                             | [BenWaldron](BenWaldron)                                                            |
+| 10:00       | Multi-verb constructions in a West African Language                                                                               | [LarsHellan](/LarsHellan) and [DorotheeBeermann](/DorotheeBeermann)                 |
+| 10:30-11:00 | Coffee break                                                                                                                      |                                                                                     |
+| 11:00       | French                                                                                                                            | [JesseTseng](JesseTseng)                                                            |
+| 11:30       | Spanish and Catalan Grammars: Lexical Clustering                                                                                  | [MontserratMarimon](/MontserratMarimon) and [NuriaBel](/NuriaBel)                   |
+| 12:00       | Ontology Extraction from Machine-Readable Dictionaries with RMRS                                                                  | [FrancisBond](FrancisBond)                                                          |
+| 12:30-14:00 | Lunch                                                                                                                             |                                                                                     |
+| 14:00-14:30 | SEM-I                                                                                                                             | [AnnCopestake](AnnCopestake) and [DanFlickinger](DanFlickinger)                     |
+| 14:30-15:00 | \[<http://www.dfki.de/~uschaefer/heartofgold_delph-in.pdf> Heart of Gold Overview\]                                               | [UlrichSchaefer](UlrichSchaefer)                                                    |
+| 15:00-15:45 | \[wiki:[LisbonTestingDiscussion](LisbonTestingDiscussion) Discussion V: Developing a distributed means of testing LKB updates\]   | Moderator: [FrancisBond](FrancisBond), Scribe: [ChikaraHashimoto](ChikaraHashimoto) |
+| 15:45-16:00 | \[wiki:[LisbonLicensingDiscussion](LisbonLicensingDiscussion) Discussion VI: Developing a standard DELPH-IN open source license\] | Moderator: [WoodleyPackard](/WoodleyPackard), Scribe: [JeffGood](JeffGood)          |
+| 16:00-16:30 | Coffee break                                                                                                                      |                                                                                     |
+| 16:30       | GramaXing Project and new Portuguese Grammar                                                                                      | [AntonioBranco](AntonioBranco)                                                      |
+| 17:00       | Montage: HPSG Grammar Engineering for Language Documentation                                                                      | [EmilyBender](EmilyBender) and [JeffGood](JeffGood)                                 |
+| 17:30       | Business meeting                                                                                                                  |                                                                                     |
 
 ## Saturday, August 20
 
