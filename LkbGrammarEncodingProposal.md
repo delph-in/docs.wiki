@@ -1,17 +1,24 @@
-\* in grammar's global.lsp
+-   **(Ensure Lisp/LKB reads grammar files using correct encoding)**
 
-\#+:allegro (defparameter excl:\*locale\* (excl::find-locale "el\_GR.utf8"))
+    -   In grammar's global.lsp use a Lisp function to set the character
+        encoding. Something like (grammar-encoding "utf-8")
 
-\* in .emacs
+    -   if running Allegro something like the following will then be
+        executed (setf excl:\*locale\* (excl::find-locale ".utf8"))
 
-(set-default-coding-systems 'mule-utf-8)
+    -   ISSUES: *canonical encoding (take from Emacs? or PET?), mapping
+        into encoding names used by specific Lisps*
 
-And EITHER
+-   **(Ensure Emacs and Lisp/LKB communicate in compatible and
+    sufficient character encoding)**
 
-\* in .emacs
+    -   In .emacs require (set-default-coding-systems 'mule-utf-8)
 
-(set-language-environment “utf-8”)
+    -   ISSUES:
 
-\- OR in every grammar file
+-   **(Ensure Emacs reads grammar files using correct encoding)**
 
-;;; -\*- Mode: TDL; Coding: utf8 -\*-
+    -   In every grammar file require header
+        ;;; -\*- Mode: TDL; Coding: utf-8 -\*-
+
+    -   ISSUES: *all files must have correct header*
