@@ -1,5 +1,9 @@
 # DELPH-IN First Working Meeting (Lisbon, 2005)
 
+Following is the schedule for the DELPH-IN working meeting held from
+August 18 to 21 in Lisbon, Portugal. Slide copies and discussion notes
+are available in many cases, linked from the title cell in each slot.
+
 ## Thursday, August 18
 
 |             |                                                                                                                                                                                                                                              |                                                                                          |
