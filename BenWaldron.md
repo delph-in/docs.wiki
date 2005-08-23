@@ -3,7 +3,7 @@ University Computer Laboratory\]
 \[<http://www.cl.cam.ac.uk/Research/NL/> Natural Language And
 Information Processing Group\].
 
-My home page is \[<http://www.cl.cam.ac.uk/~bmw20> here.\]
+You can find my home page \[<http://www.cl.cam.ac.uk/~bmw20> here.\]
 
 Some slides:
 
