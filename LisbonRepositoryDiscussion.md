@@ -18,8 +18,8 @@ Stephan introduces motivation for the discussion.
 
 -   external goal: increase visibility, marketing; this is closely
     related to Discussion IV:
-    \[wiki:[DelphinVisibility](/DelphinVisibility) Visibility\] in the
-    afternoon
+    \[wiki:[LisbonVisibilityDiscussion](LisbonVisibilityDiscussion)
+    Visibility\] in the afternoon
 
     -   attract new contributors and funding
     -   give the consortium a visible platform with a name
@@ -91,11 +91,11 @@ Questions
                 [DeepThought](/DeepThought)\] deliverables
 
                 -   see also follow-up Discussion II:
-                    \[wiki:[DocumentationStrategies](/DocumentationStrategies)
+                    \[wiki:[LisbonDocumentationDiscussion](LisbonDocumentationDiscussion)
                     Strategies for documentation of grammars and tools\]
 
             -   quality assurance; see also Discussion V:
-                \[wiki:[DistributedTesting](/DistributedTesting)
+                \[wiki:[LisbonTestingDiscussion](LisbonTestingDiscussion)
                 Developing a distributed means of testing LKB updates\]
                 on Friday
 
@@ -128,5 +128,5 @@ Questions
             funded projects to potential funders)
 
     -   licensing: see Discussion VI:
-        \[wiki:[DelphinLicenses](/DelphinLicenses) Developing a standard
-        DELPH-IN open source license\] on Friday
+        \[wiki:[LisbonLicensingDiscussion](LisbonLicensingDiscussion)
+        Developing a standard DELPH-IN open source license\] on Friday
