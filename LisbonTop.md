@@ -24,8 +24,8 @@ The purposes of this meeting are:
 
 In order to meet these goals, we are designing a program which consists
 primarily of time for participants to present their current activities
-(20 minutes + 10 minutes for discussion), in addition to some organized
-discussions.
+(20 minutes + 10 minutes for discussion), in addition to several
+organized discussions.
 
 # Schedule & Materials
 
