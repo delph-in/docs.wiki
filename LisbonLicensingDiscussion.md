@@ -38,12 +38,20 @@ Greek Grammar are not currently under any specific license
 
 ## Which licenses might be suitable for DelphIn resources
 
+All of the discussion in this section should be prefaced by the
+disclaimer that no one participating was a lawyer and, therefore, none
+of the comments or advice given here should be understood to be
+completely accurate. Only a lawyer can give completely competent advice
+in the area of licensing.
+
 There was general agreement that there should not be one required
 license for all [DelphIn](/DelphIn) resources. Rather, individual
 projects could choose the license or licenses most appropriate for their
 needs.
 
-A summary of different software licenses can be found on \[
+A summary of different software licenses can be found on the
+\[<http://www.gnu.org/philosophy/license-list.html> GNU Project's
+software licensing page\].
 
 For projects where open source licenses are a possibility, it was
 discussed that the \[<http://www.gnu.org/copyleft/gpl.html> GNU General
@@ -53,4 +61,11 @@ library licensed under the GPL to also be open source. This might be
 considered too restrictive by corporate sponsors of [DelphIn](/DelphIn)
 research. The LGPL and MIT licenses adopted by some of the
 [DelphIn](/DelphIn) projects are free software licenses which do not
-have this added requirement.
+have this added requirement. (For example, NTT was satisfied with the
+LGPL but not the GPL.) It was also suggested that the
+\[<http://www.opensource.org/licenses/bsd-license.php> BSD\] license
+might be appropriate for [DelphIn](/DelphIn) resources. This license
+allows the source code of a project based on open source software to be
+closed if major changes are made to it.
+
+Since choosing an approp
