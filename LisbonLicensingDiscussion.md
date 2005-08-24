@@ -121,4 +121,11 @@ be minimized to the extent possible
 ### Licensing the wiki
 
 One of the more pressing concerns with regard to licenses and Delph-In
-is associated with Delph-In wiki with an appropriate license.
+is associated with Delph-In wiki with an appropriate license. One of the
+\[<http://creativecommons.org/> Creative Commons\] licenses might be
+appropriate for the Wiki.
+
+[AnnCopestake](AnnCopestake) was unanimously approved as the Delph-In
+member in charge of doing further research on a license for the wiki.
+She is encouraged to contact those who have already contributed to the
+wiki in deciding on a license for it.
