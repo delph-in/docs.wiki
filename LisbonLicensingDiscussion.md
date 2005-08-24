@@ -11,7 +11,7 @@ needs to make with respect to software and documentation licenses.
 
 ### The current state of affairs
 
-Many of the projects affiliated with DDELPH-IN have already adopted
+Many of the projects affiliated with DELPH-IN have already adopted
 licenses of one sort or another. Some have no license. This is
 summarized here:
 
