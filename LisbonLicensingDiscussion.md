@@ -7,10 +7,7 @@ Scribe: \[wiki:[JeffGood](JeffGood) Jeff Good\]
 ### Background
 
 The purpose of this discussion was to discuss what decisions Delph-In
-needs to make with respect to software and product licenses. Two
-important classes of resources were discussed: the actual computational
-tools and resources used by Delph-In in language processing and the
-documentation in the Delph-In wiki.
+needs to make with respect to software and documentation licenses.
 
 ### The current state of affairs
 
