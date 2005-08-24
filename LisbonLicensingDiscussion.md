@@ -47,7 +47,8 @@ in the area of licensing.
 There was general agreement that there should not be one required
 license for all [DelphIn](/DelphIn) resources. Rather, individual
 projects could choose the license or licenses most appropriate for their
-needs.
+needs. Furthermore, since [DelphIn](/DelphIn) is not a legal entity in
+any sense, [DelphIn](/DelphIn) itself can not license any resources.
 
 A summary of different software licenses can be found on the
 \[<http://www.gnu.org/philosophy/license-list.html> GNU Project's
@@ -68,4 +69,9 @@ might be appropriate for [DelphIn](/DelphIn) resources. This license
 allows the source code of a project based on open source software to be
 closed if major changes are made to it.
 
-Since choosing an approp
+Since choosing an appropriate license may be difficult for many
+[DelphIn](/DelphIn) members, it was suggested that members from projects
+who have chosen a license discuss why they chose a particular license on
+the wiki. This discussion may be helpful to projects which have not yet
+chosen a license. The relevant wiki articles can be linked to from the
+[LicensingChoices](LicensingChoices) page.
