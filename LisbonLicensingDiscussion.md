@@ -2,7 +2,7 @@ Moderator: [WoodleyPackard](/WoodleyPackard)
 
 Scribe: \[wiki:[JeffGood](JeffGood) Jeff Good\]
 
-**Background**
+### Background
 
 The purpose of this discussion was to discuss what decisions
 [DelphIn](/DelphIn) needs to make with respect to software and product
@@ -11,7 +11,7 @@ computational tools and resources used by [DelphIn](/DelphIn) in
 language processing and the documentation in the [DelphIn](/DelphIn)
 wiki.
 
-**The current state of affairs**
+### The current state of affairs
 
 Many of the projects affiliated with [DelphIn](/DelphIn) have already
 adopted licenses of one sort or another. Some have no license. This is
@@ -32,7 +32,7 @@ License (LGPL)\]
 \* The [DelphIn](/DelphIn) wikis, the Norwegian Grammar, and the Modern
 Greek Grammar are not currently under any specific license.
 
-**Which licenses might be suitable for [DelphIn](/DelphIn) resources**
+## Which licenses might be suitable for DelphIn resources
 
 There was general agreement that there should not be one required
 license for all [DelphIn](/DelphIn) resources. Rather, individual
