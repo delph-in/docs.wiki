@@ -1,3 +1,5 @@
+## Discussion on Open Source Licensing and Delph-In Resources
+
 Moderator: [WoodleyPackard](/WoodleyPackard)
 
 Scribe: \[wiki:[JeffGood](JeffGood) Jeff Good\]
