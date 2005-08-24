@@ -42,3 +42,15 @@ There was general agreement that there should not be one required
 license for all [DelphIn](/DelphIn) resources. Rather, individual
 projects could choose the license or licenses most appropriate for their
 needs.
+
+A summary of different software licenses can be found on \[
+
+For projects where open source licenses are a possibility, it was
+discussed that the \[<http://www.gnu.org/copyleft/gpl.html> GNU General
+Public License (GPL)\] it was probably not ideal for many
+[DelphIn](/DelphIn) projects since it requires that any software using a
+library licensed under the GPL to also be open source. This might be
+considered too restrictive by corporate sponsors of [DelphIn](/DelphIn)
+research. The LGPL and MIT licenses adopted by some of the
+[DelphIn](/DelphIn) projects are free software licenses which do not
+have this added requirement.
