@@ -14,8 +14,27 @@ wiki.
 **The current state of affairs**
 
 Many of the projects affiliated with [DelphIn](/DelphIn) have already
-adopted licenses of one sort or another. This is summarized here.
+adopted licenses of one sort or another. Some have no license. This is
+summarized here.
 
 \* \[wiki:[PetTop](PetTop) PET\],
-\[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\], and \[wiki:xxx
-\[incr tdsb()\]\]
+\[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\], and
+\[wiki:[ItsdbTop](ItsdbTop) Itsdb\] are all licensed under the
+\[<http://www.gnu.org/copyleft/lesser.html> GNU Lesser General Public
+License (LGPL)\]
+
+\* The \[wiki:[LkbTop](LkbTop) LKB\], ERG, and the
+\[wiki:[MatrixTop](MatrixTop) Matrix\] are all licensed under the
+\[<http://www.opensource.org/licenses/mit-license.php> MIT license\]
+
+\* Hinoki and the German Grammar are closed
+
+\* The [DelphIn](/DelphIn) wikis, the Norwegian Grammar, and the Modern
+Greek Grammar are not currently under any specific license.
+
+**Which licenses might be suitable for [DelphIn](/DelphIn) resources**
+
+There was general agreement that there should not be one required
+license for all [DelphIn](/DelphIn) resources. Rather, individual
+projects could choose the license or licenses most appropriate for their
+needs.
