@@ -13,7 +13,7 @@ needs to make with respect to software and documentation licenses.
 
 Many of the projects affiliated with Delph-In have already adopted
 licenses of one sort or another. Some have no license. This is
-summarized here.
+summarized here:
 
 \* \[wiki:[PetTop](PetTop) PET\],
 \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\], and
@@ -36,8 +36,8 @@ Greek Grammar are not currently under any specific license
 
 ### Aspects of licensing to consider
 
-It was suggested that in choosing a license, resource creators at least
-these three aspects of licensing:
+It was suggested that in choosing a license, resource creators consider
+at least these three aspects of licensing:
 
 \* Attribution: Who must be cited when a Delph-In resource is used by
 another project (either a project which is part of Delph-In or not)? An
