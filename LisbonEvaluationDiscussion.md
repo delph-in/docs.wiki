@@ -42,13 +42,16 @@ algorithm can be standardized and publicly available, to avoid the
 duplicated work.
 
 The potential problems of using \[<http://www.cis.upenn.edu/~ace/>
-[PropBank](/PropBank)\] (or alike) for evaluation are: \*
-\[<http://www.cis.upenn.edu/~ace/> [PropBank](/PropBank)\] is not a
-multi-lingual resource \* \[<http://www.cis.upenn.edu/~ace/>
-[PropBank](/PropBank)\] mainly focuses on verbs only \* Evaluation based
-on newspaper texts might potentially
+[PropBank](/PropBank)\] (or alike) for evaluation are:
 
--   divert, even jeopardize the deep grammar development.
+-   \[<http://www.cis.upenn.edu/~ace/> [PropBank](/PropBank)\] is not a
+    multi-lingual resource
+
+-   \[<http://www.cis.upenn.edu/~ace/> [PropBank](/PropBank)\] mainly
+    focuses on verbs only
+
+-   Evaluation based on newspaper texts might potentially divert, even
+    jeopardize the deep grammar development.
 
 Creating (small) testing resources (corpus/treebank) and sharing among
 \[<http://www.delph-in.net/> DELPH-IN\] members is a good suggestion
