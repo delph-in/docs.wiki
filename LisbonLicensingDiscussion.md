@@ -30,7 +30,11 @@ License (LGPL)\]
 \* Hinoki and the German Grammar are closed
 
 \* The [DelphIn](/DelphIn) wikis, the Norwegian Grammar, and the Modern
-Greek Grammar are not currently under any specific license.
+Greek Grammar are not currently under any specific license
+
+\* The group was unsure of the licenses used in tsdb and
+\[<http://yz-windows.sourceforge.net/> YZ Windows\] (which is used in
+\[wiki:[LkbLui](LkbLui) LUI\])
 
 ## Which licenses might be suitable for DelphIn resources
 
