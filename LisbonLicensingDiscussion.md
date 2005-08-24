@@ -1,4 +1,4 @@
-## Discussion on Open Source Licensing and Delph-In Resources
+## Discussion on Open Source Licensing and DELPH-IN Resources
 
 Moderator: [WoodleyPackard](/WoodleyPackard)
 
