@@ -35,7 +35,29 @@ Greek Grammar are not currently under any specific license
 \[<http://yz-windows.sourceforge.net/> YZ Windows\] (which is used in
 \[wiki:[LkbLui](LkbLui) LUI\])
 
-## Which licenses might be suitable for Delph-In resources
+### Aspects of licensing to consider
+
+It was suggested that in choosing a license, resource creators at least
+these three aspects of licensing:
+
+\* Attribution: Who must be cited when a Delph-In resource is used by
+another project (either a project which is part of Delph-In or not)? An
+open question is whether or not the Delph-In name should be encouraged
+as being used in appropriate attribution of Delph-In resources.
+
+\* Sharing: If a resource is to be distributed using an open source
+license, do the resource creators also want to stipulate that any new
+resources using that resource also be open source?
+
+\* Usage: Are there different requirements for commercial versus
+non-commerical use of the resource?
+
+Delph-In has not adopted any specific policies for any of these three
+aspects of licensing. As discussed below, the current consensus is that
+Delph-In should leave most licensing decisions up to those working on
+the individual Delph-In projects.
+
+### Which licenses might be suitable for Delph-In resources
 
 All of the discussion in this section should be prefaced by the
 disclaimer that no one participating was a lawyer and, therefore, none
