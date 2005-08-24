@@ -1,8 +1,9 @@
 ## Training a Stochastic Model
 
 If you have treebanked a profile, and have Rob Malouf's maxent package
-(in particular the program estimate) installed, then you can train a
-scoring model which pet ([PetTop](PetTop)) can use.
+(in particular the program estimate:
+\[<http://bulba.sdsu.edu/malouf/software/maxent.tar.gz>\]) installed,
+then you can train a scoring model which pet ([PetTop](PetTop)) can use.
 
 Select the treebanked profile (left-click), or profiles (click in the
 radio buttons) and then select *Trees \| Train* from the menus. It will
