@@ -1,6 +1,6 @@
-[WoodleyPackard](/WoodleyPackard) (moderator)
+Moderator: \[wiki:[WoodleyPackard](/WoodleyPackard) Woodley Packard\]
 
-[JeffGood](JeffGood) (scribe)
+Scribe: \[wiki:[JeffGood](JeffGood) Jeff Good\]
 
 **Background**
 
@@ -16,4 +16,4 @@ wiki.
 Many of the projects affiliated with [DelphIn](/DelphIn) have already
 adopted licenses of one sort or another. This is summarized here.
 
-\* PET, Heart Of Gold ([HeartofgoldTop](HeartofgoldTop)),
+\* PET, \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\],
