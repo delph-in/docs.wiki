@@ -1,8 +1,6 @@
 The LexDB uses a PostgreSQL database to provide a source of lexical
 items for client applications such as the LKB. This page provides some
-documentation on the structure of the database itself. See also
-[LexDbFunctions](LexDbFunctions) for a description of the internal (but
-"public") database functions used by a client connected to the LexDB.
+minimal documentation on the structure of the database.
 
 # The ''fld'' table
 
