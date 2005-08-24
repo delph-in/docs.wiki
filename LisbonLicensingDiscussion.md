@@ -16,4 +16,4 @@ wiki.
 Many of the projects affiliated with [DelphIn](/DelphIn) have already
 adopted licenses of one sort or another. This is summarized here.
 
-\* PET, [HeartOfGold](/HeartOfGold),
+\* PET, Heart Of Gold ([HeartofgoldTop](HeartofgoldTop)),
