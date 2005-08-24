@@ -1,4 +1,4 @@
-Moderator: \[wiki:[WoodleyPackard](/WoodleyPackard) Woodley Packard\]
+Moderator: [WoodleyPackard](/WoodleyPackard)
 
 Scribe: \[wiki:[JeffGood](JeffGood) Jeff Good\]
 
