@@ -35,11 +35,11 @@ accuracy of deep parsers. Semantic output based evaluation provides a
 relatively good metric. More specific,
 \[<http://www.cis.upenn.edu/~ace/> [PropBank](/PropBank)\] provides
 partial semantic representation in predicate argument structure. By
-mapping the \[[RmrsTop](RmrsTop) (R)MRS\] output of deep parser to the
-predicate argument structure, we can compare and evaluate the
-preciseness of the output. It would be even better if the mapping
-algorithm can be standardized and publicly available, to avoid the
-duplicated work.
+mapping the \[<http://wiki.delph-in.net/moin/RmrsTop> (R)MRS\] output of
+deep parser to the predicate argument structure, we can compare and
+evaluate the preciseness of the output. It would be even better if the
+mapping algorithm can be standardized and publicly available, to avoid
+the duplicated work.
 
 The potential problems of using \[<http://www.cis.upenn.edu/~ace/>
 [PropBank](/PropBank)\] (or alike) for evaluation are:
