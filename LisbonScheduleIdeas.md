@@ -27,7 +27,7 @@ are available in many cases, linked from the title cell in each slot.
 
 |             |                                                                                                                                   |                                                                                     |
 |-------------|-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| 9:00        | TIGER 700 RMRS Bank: RMRS Construction from TIGER Dependencies                                                                    | [AnetteFrank](/AnetteFrank) and [KathrinSpreyer](/KathrinSpreyer)                   |
+| 9:00        | \[<http://www.dfki.de/~frank/delphin-tiger_700_rmrs.pdf> TIGER 700 RMRS Bank: RMRS Construction from TIGER Dependencies\]         | [KathrinSpreyer](/KathrinSpreyer) and [AnetteFrank](/AnetteFrank)                   |
 | 9:30        | A "text interface" for deep linguistic processing: General input text                                                             | [BenWaldron](BenWaldron)                                                            |
 | 10:00       | \[<http://www.ling.hf.ntnu.no/nufu/DELPH-IN2005.pdf> Multi-verb constructions in a West African Language\]                        | [LarsHellan](/LarsHellan) and [DorotheeBeermann](/DorotheeBeermann)                 |
 | 10:30-11:00 | Coffee break                                                                                                                      |                                                                                     |
