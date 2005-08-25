@@ -1,1 +1,1 @@
-\[<http://www.dfki.uni-sb.de/~frank/dephin-disc-VII.pdf> Introduction\]
+\[<http://www.dfki.de/~frank/dephin-disc-VII.pdf> Introduction\]
