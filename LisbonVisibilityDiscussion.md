@@ -1,4 +1,4 @@
-Delph-In Discussion IV: Visibility
+DELPH-IN Discussion IV: Visibility
 
 18 August 2005[BR](/BR) 15:15-16:00
 
@@ -15,7 +15,7 @@ move more content into wiki? but formatting limitations, esthetic and
 content
 
 V Kordoni: [BR](/BR) very useful (for funding applications) to have a
-grammar listed on official Delph-In site and not on personal page.
+grammar listed on official DELPH-IN site and not on personal page.
 
 S Drellishak: [BR](/BR) up to now we are not using very complex content
 (dynamic html etc.) so wiki is realistic
@@ -43,19 +43,19 @@ D Flickinger: [BR](/BR) self-selected publications list could be part of
 externally visible site-specific descriptions part of wiki
 
 F Fouvry: [BR](/BR) aside from our website, make sure to have links on
-related pages (work using Delph-In tools)
+related pages (work using DELPH-IN tools)
 
-D Flickinger: [BR](/BR) make a habit of inserting Delph-In into
+D Flickinger: [BR](/BR) make a habit of inserting DELPH-IN into
 presentations, logo on slides, etc. (i.e. not only in published
 work)[BR](/BR) Maybe standardize practice?
 
 A Frank: [BR](/BR) and personal web pages
 
-V Kordoni: [BR](/BR) would be useful to get feedback from Delph-In, a
+V Kordoni: [BR](/BR) would be useful to get feedback from DELPH-IN, a
 committee who could look at tutorial slides, coaching
 
 S Oepen: [BR](/BR) recent paper for MT summit workshop, marketed
-forcefully as a Delph-In result
+forcefully as a DELPH-IN result
 
 traffic.delph-in.net statistics, try to get your institution into the
 top ten!
