@@ -1,6 +1,6 @@
-Discussion III
+**Discussion III**
 
--   [ValiaKordoni](ValiaKordoni) : Announcement of subject ""Questions""
+-   [ValiaKordoni](ValiaKordoni) : Announcement of subject **Questions**
     :
 
 -   Integration of other research groups and systems
