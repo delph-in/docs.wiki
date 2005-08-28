@@ -122,6 +122,10 @@ as to not interfere with access control.
 
     -   (declined)
 
+-   [DomgjunLee](/DomgjunLee)
+
+    -   (confirmed: 08/19 and 08/20 only)
+
 -   [JanToreLonning](/JanToreLonning)
 
     -   (declined)
