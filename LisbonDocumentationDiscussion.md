@@ -1,9 +1,10 @@
 ## Discussion II: Strategies for documentation of grammars and tools
 
 [FrancisBond](FrancisBond) presented a brief introduction and a related
-work that is in progress in NTT ([TheSlides](/TheSlides)). After that,
-the participants discussed how to document, how to motivate people to
-write documents, among others.
+work that is in progress in NTT
+([SlidesOnDocumentation](/SlidesOnDocumentation)). After that, the
+participants discussed how to document, how to motivate people to write
+documents, among others.
 
 ### Introduction
 
