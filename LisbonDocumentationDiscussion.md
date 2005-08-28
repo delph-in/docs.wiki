@@ -69,7 +69,7 @@ documents, among others.
 -   A reason for documentation is also to keep track for oneselves,
     another is to keep track of Matrix adaptations, to support the
     Matrix development.
--   Interests for documentation it to set up a standard, discussion in
+-   Interests for documentation is to set up a standard, discussion in
     the community, comparability of the grammars (how do we want to
     compare?)
 
