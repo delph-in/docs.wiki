@@ -15,13 +15,14 @@ mailing list\] and will be asked from time to time to check a new
 release against a standard release, using whatever test set is
 appropriate for their grammar.
 
-|           |                                       |
-|:----------|:--------------------------------------|
-| ERG       | [DanFlickinger](DanFlickinger)        |
-| German    | [BertholdCrysmann](BertholdCrysmann)  |
-| Greek     | [AlexandrosPoulis](/AlexandrosPoulis) |
-| JACY      | [FrancisBond](FrancisBond)            |
-| Norsource | [LarsHellan](/LarsHellan)             |
+|                               |                                       |
+|:------------------------------|:--------------------------------------|
+| English Resource Grammar      | [DanFlickinger](DanFlickinger)        |
+| German                        | [BertholdCrysmann](BertholdCrysmann)  |
+| Modern Greek Resource Grammar | [AlexandrosPoulis](/AlexandrosPoulis) |
+| JACY                          | [FrancisBond](FrancisBond)            |
+| Norsource                     | [LarsHellan](/LarsHellan)             |
+| Korean Resource Grammar       | [JongbokKim](/JongbokKim)             |
 
 The advantage to each group of having a designated tester is that it
 will be much easier to make sure that their grammar is compatible with
