@@ -186,6 +186,8 @@ as to not interfere with access control.
 
     -   (confirmed)
 
+-   [AndersSøgaard](/AndersS%C3%B8gaard)
+
 -   [TakaakiTanaka](/TakaakiTanaka)
 
     -   (declined)
