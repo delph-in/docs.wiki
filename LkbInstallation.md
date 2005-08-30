@@ -186,9 +186,8 @@ new users consider using the *latest* version. The automated installer
 by default picks the *latest* snapshot, thus can be run repeatedly to
 obtain updates.
 
-Note that there will not always be a Windows version of the latest
-release and that you may have to work backwards to find a Windows
-version.
+Note that there will not always be a Windows of Macintosh version of the
+latest release and that you may have to work backwards to find it.
 
 # Manual Installation
 
@@ -213,14 +212,14 @@ LKB installation.
 
 For the following, we will refer to the top-level directory as
 DELPHINHOME. Good choices for this directory could be c:\\delphin\\ in
-Windows and \~/delphin/ on Unix systems. Decide on where you want your
-DELPH-IN files and make sure the target directory exists (and is
-writable to you). Also, for successful operation, the LKB will need a
-writable directory to store its temporary files. In Windows, make sure
-that the environment variable TEMP (or TMP) points to a valid and
-writable directory, or create a new directory c:\\tmp. For Unix, make
-sure a directory called \~/tmp/ exists in your home directory (or
-\~/Documents/tmp/ on the Macintosh).
+Windows, \~/delphin/ on Unix systems, or \~/Documents/delphin/ on
+Macintosh. Decide on where you want your DELPH-IN files and make sure
+the target directory exists (and is writable to you). Also, for
+successful operation, the LKB will need a writable directory to store
+its temporary files. In Windows, make sure that the environment variable
+TEMP (or TMP) points to a valid and writable directory, or create a new
+directory c:\\tmp. For Unix, make sure a directory called \~/tmp/ exists
+in your home directory (or \~/Documents/tmp/ on the Macintosh).
 
 Next, download the archive lkb\_data.tgz plus either (i) a binary
 archive for your hardware (e.g. lkb\_windows.zip or
@@ -292,7 +291,7 @@ and Linux, the default location for the files is in a directory tmp in
 the user's home directory. For Windows, the default location is
 whereever the environment variable TEMP or TMP points or if that is not
 a valid directory C:\\tmp. For Macintosh, the default location is
-Documents/tmp. If it is possible to use these locations, then simply
+\~/Documents/tmp. If it is possible to use these locations, then simply
 create the requisite directory before loading the first grammar. If it
 is not convenient to have these directories, and you are using a binary,
 then you need to add a lkb-tmp-dir function to the user-fns file for
