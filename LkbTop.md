@@ -92,8 +92,7 @@ sources, including:
 
 -   ACQUILEX I and II (funded by the European Commission);
 
--   [VerbMobil](/VerbMobil) (funded by the German Ministry of Education
-    and Science);
+-   VerbMobil (funded by the German Ministry of Education and Science);
 
 -   The National Science Foundation under Grant No. IRI-9612682;
 
