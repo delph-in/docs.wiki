@@ -107,5 +107,5 @@ DELPH-IN Documentation: Grammars and Treebanks\].
 #### Future Work
 
 -   Set up a standard for peer reviewd documentation
--   Make DELPH-In documenation available to the wider community
+-   Make DELPH-IN documenation available to the wider community
 -   Compare the grammars (how do we want to compare?)
