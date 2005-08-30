@@ -291,7 +291,7 @@ be created in a sensible place for every user on every system. For Unix
 and Linux, the default location for the files is in a directory tmp in
 the user's home directory. For Windows, the default location is
 whereever the environment variable TEMP or TMP points or if that is not
-a valid directory C:\\tmp. For MCL, the default location is
+a valid directory C:\\tmp. For Macintosh, the default location is
 Documents/tmp. If it is possible to use these locations, then simply
 create the requisite directory before loading the first grammar. If it
 is not convenient to have these directories, and you are using a binary,
