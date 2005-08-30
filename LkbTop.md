@@ -30,12 +30,12 @@ yourself, and register to the server.
 
 The LKB has been in active use since around 1991, with a substantially
 new version in use from about 1997. These wiki pages are intended to
-replace the \[<http://lingo.stanford.edu/lkb/> old web pages\]
-(originally created by [AnnCopestake](AnnCopestake) and later very
-mildly updated by [StephanOepen](StephanOepen)) that provide information
-on obtaining, installing, and using the LKB. We are in the process of
-migrating into this wiki and we are correcting, updating and extending
-the available information during the migration.
+replace the old LKB web pages (originally created by
+[AnnCopestake](AnnCopestake) and later very mildly updated by
+[StephanOepen](StephanOepen)) that provide information on obtaining,
+installing, and using the LKB. We are in the process of migrating into
+this wiki and we are correcting, updating and extending the available
+information during the migration.
 
 These new pages will (minimally) include documentation on the following
 topics:
@@ -71,20 +71,19 @@ Small sample grammars are downloadable as described in
 [LkbInstallation](LkbInstallation). Larger scale resources which may be
 freely downloadable include:
 
--   The Matrix (see [MatrixTop](MatrixTop)): a starter kit for devloping
-    grammars.
+-   The \[<http://www.delph-in.net/matrix/> Matrix\]: a starter kit for
+    developing HPSG grammars.
 
--   The English Resource Grammar (ERG) may be downloaded via the
-    \[<http://www.delph-in.net/erg/> ERG page\]. Note that it requires
-    at least 500 MBytes of RAM to run with the LKB. The latest version
-    of the ERG may require the latest version of the LKB and not run on
-    earlier versions.
+-   The \[<http://www.delph-in.net/erg/> English Resource Grammar\]
+    (ERG). Note that it requires at least 500 MBytes of RAM to run with
+    the LKB. The latest version of the ERG may require the latest
+    version of the LKB and not run on earlier versions.
 
--   JACY is a broad-coverage linguistically precise grammar for Japanese
-    which may be downloaded via \[<http://www.delph-in.net/jacy/> JACY
-    page\].
+-   The \[<http://www.delph-in.net/jacy/> JACY\] grammar: a
+    broad-coverage HPSG implementation for Japanese.
 
--   \[<http://www.delph-in.net/mgrg/> Modern Greek Resource Grammar\]
+-   The \[<http://www.delph-in.net/mgrg/> Modern Greek Resource
+    Grammar\]: a medium-size grammar at this point (August 2005).
 
 ### Acknowledgements
 
@@ -92,11 +91,23 @@ Work on the LKB has been supported by a number of grants and funding
 sources, including:
 
 -   ACQUILEX I and II (funded by the European Commission);
+
+-   [VerbMobil](/VerbMobil) (funded by the German Ministry of Education
+    and Science);
+
 -   The National Science Foundation under Grant No. IRI-9612682;
--   NTT;
--   Boeing, grant to University of Cambridge;
+
+-   The German Research Foundation (DFG) through the project PERFORM;
+
 -   Deep Thought funded under the 5th Framework Programme of the
-    European Commission IST-2001-37836.
+    European Commission IST-2001-37836;
+
+-   NTT Communication Science Laboratory (through joint research with
+    CSLI);
+
+-   The Norwegian Research Council through the LOGON initiative;
+
+-   Boeing, grant to University of Cambridge.
 
 Any opinions, findings and conclusions or recommendations expressed in
 this material are those of the author(s) and do not necessarily reflect
