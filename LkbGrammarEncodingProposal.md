@@ -23,10 +23,7 @@
 -   3\. **(Ensure Emacs and Lisp/LKB communicate in compatible and
     sufficient character encoding)**
 
-    -   In .emacs require (set-default-coding-systems 'utf-8)
-
-    -   ISSUES: *could use set-buffer-process-coding-system, UTF-8 is
-        sufficient and should be hard-wired*
+    -   fi:common-lisp already takes care of this
 
 Above assumes UTF-8 as the character encoding used of the grammar files.
 This should be strongly recommended, but any other (GNU Emacs supported)
