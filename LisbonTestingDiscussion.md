@@ -22,7 +22,7 @@ appropriate for their grammar.
 | Modern Greek Resource Grammar | [AlexandrosPoulis](/AlexandrosPoulis) |
 | JACY                          | [FrancisBond](FrancisBond)            |
 | Norsource                     | [LarsHellan](/LarsHellan)             |
-| Korean Resource Grammar       | [JongbokKim](/JongbokKim)             |
+| Korean Resource Grammar       | [JongBokKim](JongBokKim)              |
 
 The advantage to each group of having a designated tester is that it
 will be much easier to make sure that their grammar is compatible with
