@@ -2,7 +2,8 @@ DELPH-IN Discussion IV: Visibility
 
 18 August 2005[BR](/BR) 15:15-16:00
 
-Frederik's slides
+\[<http://www.coli.uni-saarland.de/~fouvry/files/visibility.pdf>
+Frederik's slides\]
 
 ### Discussion
 
