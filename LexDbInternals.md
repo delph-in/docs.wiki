@@ -95,9 +95,8 @@ A sample *public.meta* is shown below:
      supported-psql-server | 7.4
      supported-psql-server | 8.0
      filter                | TRUE
-     pub-fn                | check_psql_server_version
+     pub-fn                | update_lex
     ...
-     pub-fn                | dump_public_rev_rev_key_to_tmp_tmp_key
      user                  | bmw20
      mod_time              | 2005-05-17 09:48:59.415022+01
 
