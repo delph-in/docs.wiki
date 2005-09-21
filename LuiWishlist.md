@@ -3,7 +3,10 @@ This is the page to add wishlist items for the Lui interface
 
 ## Open
 
--   2005-09-20 Use fontsets rather than fonts (FCB)
+-   2005-09-21 Convert the treebanking tool to LUI (FCB and the NTT
+    treebankers)
+-   2005-09-21 Use fontsets rather than fonts to allow greater language
+    coverage (FCB)
 -   2005-08-20 make the ordering of features in the avm display
     configurable (WP).
     -   I am not sure this needs to be configurable. I would rather have
