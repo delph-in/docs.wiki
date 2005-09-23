@@ -44,10 +44,14 @@ Scoring Beam value.
 
 ## Using a Scoring Model in PET and the LKB
 
+### Scoring in PET
+
 The scoring model is referenced in cheap's grammar.set for PET:
 
     ;;; scoring mechanism (fairly embryonic, for now)
     sm := "hinoki.mem".
+
+### Scoring in the LKB
 
 The scoring model is referenced in the script and globals.lsp for the
 LKB:
