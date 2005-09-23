@@ -1,4 +1,6 @@
-## Training a Stochastic Model
+[TableOfContents(2)](/TableOfContents%282%29)
+
+## Training a Scoring Model
 
 If you have treebanked a profile, and have Rob Malouf's
 \[<http://bulba.sdsu.edu/malouf/software/maxent.tar.gz>
@@ -12,13 +14,6 @@ prompt you for the filename to put the scoring model in. The tradtion is
 something like corpus-version.mem. You should have the grammar used for
 treebanking loaded into the LKB ([LkbTop](LkbTop)). Training is normally
 fairly fast.
-
-The scoring model is referenced in cheap's grammar.set:
-
-    ;;;
-    ;;; scoring mechanism (fairly embryonic, for now)
-    ;;;
-    sm := "hinoki-050417.mem".
 
 ## Scoring
 
@@ -46,3 +41,25 @@ on the gold profile for comparison first. This thins (implicitly) to
 only those trees marked as good by the annotator, i.e. you thin out all
 dis-preferred trees. To get a 5-best comparison, play with the
 Scoring Beam value.
+
+## Using a Scoring Model in PET and the LKB
+
+The scoring model is referenced in cheap's grammar.set for PET:
+
+    ;;; scoring mechanism (fairly embryonic, for now)
+    sm := "hinoki.mem".
+
+The scoring model is referenced in the script and globals.lsp for the
+LKB:
+
+script
+
+    ;;; if you have [incr tsdb()], load a Maximum Entropy parse selection model
+    #+:tsdb
+    (tsdb::read-mem (lkb-pathname (parent-directory) "hinoki.mem"))
+
+globals.lsp
+
+    ;;; use the parse selection model for selective unpacking
+    #+:tsdb
+    (setf *unpacking-scoring-hook* #'tsdb::mem-score-configuration)
