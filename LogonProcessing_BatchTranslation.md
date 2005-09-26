@@ -207,3 +207,19 @@ these is 0.66 (pretty good) and over the total set it droppes to 0.34,
 as the 50 items with no system output are counted as a BLEU score of 0
 (we could probably increase this score by outputting a selection of
 high-frequency function words of English, e.g. \`a the of').
+
+# Resource Consumption
+
+The LOGON demonstrator is comprised of three heavy-duty components. The
+parser, transfer component, and generator, each, will at times grow to
+multiple gigabytes in process size. The system will likely fail
+miserably when computing resources, specifically main memory, are
+insufficient. The current (September 2005) release of the LOGON software
+should run on sufficiently modern x86 Linux installations with either
+32- or 64-bit kernels (always using 32-bit mode, though). A
+site-specific Lisp license file is required (see the installation
+instructions). We would recommend against running the system on machines
+with less than, say, three gbytes of main memory. In order to use
+parallelization of batch processing (e.g. using the --count switch to
+the batch script), four to six gbytes of RAM and at least two cpus
+should be available.
