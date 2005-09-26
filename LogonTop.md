@@ -6,6 +6,14 @@ indipendent components, each with its own set of parameters and quirks.
 
 # Table of Contents
 
+Following is a list of topics for which documentation exists (or should
+be ported from LOGON-internal workspace postings). Feel free to add
+additional materials, but pleae make sure to create adequate wiki names
+for new pages, all prefixed with *Logon*.
+
+-   [LogonInstallation](LogonInstallation): System Requirements,
+    Download and Installation Notes
+
 -   [LogonMrs](LogonMrs): Background on the Specific Use of the MRS
     Formalism in LOGON
 
