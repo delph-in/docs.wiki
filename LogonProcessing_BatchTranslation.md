@@ -121,8 +121,8 @@ summary on the current input file:
 
       10:0 of 10 {100.0 0.0}; 10:0 of 10:0 {100.0 0.0}; 9:0 of 10:0 {90.0 0.0} @ 9 of 10 {90.0}
 
-All *i*:*j pairs of numbers are in terms of full vs. fragmented
-analyses, i.e. at this point (translating item \# 10 from* tur.txt*),
+All *i*:*j* pairs of numbers are in terms of full vs. fragmented
+analyses, i.e. at this point (translating item \# 10 from *tur.txt*),
 there were 10 full and 0 fragmented parser outputs for an analysis
 coverage of 100%. following are transfer and generation coverage, each
 relative to the number of available inputs (full or fragmented) to that
@@ -131,7 +131,7 @@ outputs, but for one of them we were unable to generate. the final
 number, following the @ sign, is accumulated end-to-end coverage, aka
 the product of the three individual coverage numbers. In other words,
 the number of inputs that went all the way through the system
-successfully.*
+successfully.
 
 # BLEU Scores
 
@@ -148,10 +148,8 @@ over only those for which the system produced one or more outputs, e.g.
       |= 69:21 of 104 {66.3 20.2}; 54:8 of 69:21 {78.3 38.1}; 46:8 of 54:8 {85.2 100.0} @ 54 of 104 {51.9} <0.34 0.66>.
 
 This is to say that, according to the above (August 2004), we produce
-outputs for 51.9 per cent of the
-
-tur *items, our BLEU average over these is 0.66 (pretty good) and over
-the total set it droppes to 0.34, as the 50 items with no system output
-are counted as a BLEU score of 0 (we could probably increase this score
-by outputting a selection of high-frequency function words of English,
-e.g. \`a the of').*
+outputs for 51.9 per cent of the *tur* items, our BLEU average over
+these is 0.66 (pretty good) and over the total set it droppes to 0.34,
+as the 50 items with no system output are counted as a BLEU score of 0
+(we could probably increase this score by outputting a selection of
+high-frequency function words of English, e.g. \`a the of').
