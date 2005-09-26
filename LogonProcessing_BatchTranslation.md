@@ -1,3 +1,31 @@
+# Batch Fan-Out
+
+As of LOGON 0.5 (knut'), the default behaviour of the batch\` script has
+changed slightly: as it is now using \[incr tsdb()\] facilities
+internally, it assumes that by default the intention is to process an
+\[incr tsdb()\] skeleton. Thus, a command like
+
+      $LOGONROOT/batch vei
+
+will operate on the *vei* skeleton (for which there is no ASCII fan-out
+input file, actually). To obtain the original functionality of the batch
+script, i.e. process an input file in ASCII fan-out input format (see
+below), do the following:
+
+      $LOGONROOT/batch --ascii $LOGONROOT/ntnu/data/mrs.txt
+
+There will be more to say on the new batch script, but two additional
+(new) options may be relevant immediately: --count *n* will parallelize
+processing and start-up *n* full instantiations of the LOGON pipeline;
+--limit *n* will prune the fan-out space to at most *n* alternatives
+that, at each stage (i.e post-analysis and -transfer) get passed on
+downstream. There actually is a default value for the --limit option of
+(currently) 25. Thus, in order to get full fan-out (if you think you
+have the cpu cycles :-), use --limit 0.
+
+Note that option processing to the batch script is not very robust;
+hence, please make sure you get the option syntax exactly right.
+
 # Fan-Out ASCII Input
 
 Jointly with Torbjørn, we confirmed (August 2004) that the fan-out batch
