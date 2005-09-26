@@ -1,5 +1,41 @@
 # Batch Fan-Out
 
+As is documented in the LOGON EAMT 2005 article (Oepen, et al., 2005),
+batch fan-out is a central facility in development, regression testing,
+and end-to-end evaluation. Internally, batch fan-out mode deploys \[incr
+tsdb()\] facilities in a layered fashion, i.e. the top layer is
+comprised of one or more \[incr tsdb()\] clients that perform
+translation, and each client internally uses \[incr tsdb()\] to
+decompose itself into the trinity of parsing, transfer, and generation
+clients. \[incr tsdb()\] failure detection and roll-over apply at both
+layers, i.e. as a component terminates unexpectedly, it will be
+automatically restarted. Depending on the value of the \[incr tsdb()\]
+parameter \*process-client-retries\* (default: 0), the item that caused
+failure may or may not be re-scheduled for processing, until the maximum
+number of retries is exhausted. Likewise, all standard \[incr tsdb()\]
+options for distributed and parallel processing apply to bach fan-out.
+
+In the standard LOGON set-up, the \[incr tsdb()\] cpu definition that
+instantiates the top-level translation client is termed :logon. Thus,
+the command
+
+      (tsdb :cpu :logon)
+
+will create the four interconnected processes needed for batch
+translation, i.e. one parsing, transfer, and generation client each,
+plus the top-level controller. Once loaded, the client will register
+itself; e.g.
+
+      wait-for-clients(): `ld.uio.no' registered as tid <40044> [1:40].
+
+In order to run batch fan-out from the \[incr tsdb()\] podium, toggle
+*Process \| Switches* to *Translation* and then execute one of the
+processing commands, e.g. *Process \| All Items*. Fan-out depth, in this
+mode, is controlled by the value of *Process \| Variables \| Analyses
+Limit*, where a value of, say, 20 would restrict fan-out at each level
+to at most twenty hypotheses that are pursued in downstream processing
+(see the --limit command line option to the batch script).
+
 As of LOGON 0.5 (knut), the default behaviour of the batch script has
 changed slightly: as it is now using \[incr tsdb()\] facilities
 internally, it assumes that by default the intention is to process an
