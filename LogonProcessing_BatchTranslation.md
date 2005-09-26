@@ -1,6 +1,6 @@
 # Batch Fan-Out
 
-As of LOGON 0.5 (knut'), the default behaviour of the batch\` script has
+As of LOGON 0.5 (knut), the default behaviour of the batch script has
 changed slightly: as it is now using \[incr tsdb()\] facilities
 internally, it assumes that by default the intention is to process an
 \[incr tsdb()\] skeleton. Thus, a command like
