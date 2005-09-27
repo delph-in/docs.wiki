@@ -1,10 +1,7 @@
 ## João Silva
 
-Email: [MailTo(you AT SPAMFREE example DOT
-com)](/MailTo%28you%20AT%20SPAMFREE%20example%20DOT%20com%29)
+Email: [MailTo(jsilva AT SPAMFREE di DOT fc DOT ul DOT
+pt)](/MailTo%28jsilva%20AT%20SPAMFREE%20di%20DOT%20fc%20DOT%20ul%20DOT%20pt%29)
 
-See the [LisbonPictures](LisbonPictures)
-
-------------------------------------------------------------------------
-
-[CategoryHomepage](CategoryHomepage)
+Do you need proof that the DELPH-IN meeting in Lisbon actually occurred?
+:slightly\_smiling\_face:
