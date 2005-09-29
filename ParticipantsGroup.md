@@ -186,6 +186,8 @@ as to not interfere with access control.
 
     -   (confirmed)
 
+-   [SaraStymne](SaraStymne)
+
 -   [AndersSøgaard](/AndersS%C3%B8gaard)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
