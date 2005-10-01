@@ -54,3 +54,8 @@ room and network service from the University of Lisbon and to pay for
 the lunches, participants will be charged a registration fee of EUR 70,
 to be paid (cash) during the meeting. We will supply receipts for the
 registration fee.
+
+# Pictures of the event
+
+See the pictures from the DELPH-IN meeting held in Lisbon on the
+[LisbonPictures](LisbonPictures) page.
