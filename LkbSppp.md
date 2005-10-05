@@ -20,41 +20,49 @@ namespace).
 # XML Examples
 
 Below is an example of the SPPP representation that might be returned
-from the preprocessor for the input *kim sleeps* (and assuming the
+from the preprocessor for the input *kim sleeps.* (and assuming the
 inflectional rules as found in the \[<http://www.delph-in.net/erg/>
 ERG\]). The top-level XML document is a segment object that contains a
 sequence of token entities. Each token encodes the string that is its
 surface form and the character start and end positions (from and to,
 respectively) corresponding to it. Preprocessing results are keyed off
 individual tokens in the form of one or more analysis entities embedded
-in token.
+in tokens. Where appropriate, an analysis can embed one or more rule
+entities corresponding to orthographemic rules.
 
       <?xml version="1.0" encoding="utf-8"?>
       <segment>
         <token form="kim" from="0" to="3">
-          <analysis inflection="zero" stem="kim" probability="1.0" tag="NNP"/>
+          <analysis stem="kim"/>
         </token>
-        <token form="sleeps" from="4" to="10">
-          <analysis inflection="plur_noun" probability="0.1" stem="sleep" tag="NN"/>
-          <analysis inflection="third_sg_fin_verb" probability="0.9" stem="sleep" tag="VBZ"/>
+        <token form="sleeps." from="4" to="10">
+          <analysis stem="sleep">
+            <rule id="plur_noun_infl_rule" form="sleeps"/>
+            <rule id="punct_period_rule" form="sleeps."/>
+          </analysis>
+          <analysis stem="sleep">
+            <rule id="third_sg_fin_verb_infl_rule" form="sleeps"/>
+            <rule id="punct_period_rule" form="sleeps."/>
+          </analysis>
         </token>
       </segment>
       ^L
 
-Each analysis needs to supply at least two bits of information, viz. the
-stem resulting from morphological analysis and the identifier of the
-inflection to be applied. The latter is encoded as the identifier of an
-orthographemic lexical rule in the LKB, where rule name is looked up as
-the value of inflection in preprocessor output concatenated with the
-value of the LKB parameter \*lex-rule-suffix\*. Thus, in order to make
-LKB grammars work well with SPPP, make sure to match the setting of
-\*lex-rule-suffix\* (typically in globals.lsp) to the naming conventions
-used for orthographemic rules. As of March 2005, the value of inflection
-is constrained to a singleton identifier, thus there is no way of
-triggering chains of orthographemic rules from SPPP output; the special
-value zero can be used to indicate that no orthographemic rules shall be
-applied. Other, optional elements of the analysis entity are probability
-and tag to encode PoS tagger output, but in the current LKB back-end
+Each analysis needs to supply at least one bit of information, viz. the
+*stem* resulting from morphological analysis. Where zero morphology
+suggests that the *stem* and *form* values are identical, nothing else
+is required. For morphologically more interesting cases, the rule
+elements embedded in each analysis encode a chain of one more
+orthographemic operations that relate the analysis *stem* and token
+(surface) *form*. Each rule element needs to provide the rule identifier
+(the name of a lexical rule in the LKB) and the corresponding
+intermediate form. In the example above, one of the analyses is to
+derive the surface form sleeps. from the underlying stem sleep by virtue
+of chaining the *punct\_period\_rule* and
+*third\_sg\_fin\_verb\_infl\_rule* lexical rules.
+
+Other, optional elements of the analysis entity are *probability* and
+*tag* to encode PoS tagger output, but in the current LKB back-end
 processing these remain unused.
 
 # SPPP Configuration
