@@ -143,7 +143,7 @@ separate file (note that logging must not occur on standard output, as
 that will be read by the LKB as preprocessor results). On the LKB side,
 try calling something like
 
-      (sppp "kim sleeps")
+      (sppp "kim sleeps.")
 
 Should the sppp() call not return, then most likely the preprocessor is
 not including a trailing formfeed to terminate its output. In case the
