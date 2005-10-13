@@ -2,13 +2,13 @@
 
 These pages, over time, will provide documentation on the LOGON machine
 translation infrastructure. The system is comprised of several
-indipendent components, each with its own set of parameters and quirks.
+independent components, each with its own set of parameters and quirks.
 
 # Table of Contents
 
 Following is a list of topics for which documentation exists (or should
 be ported from LOGON-internal workspace postings). Feel free to add
-additional materials, but pleae make sure to create adequate wiki names
+additional materials, but please make sure to create adequate wiki names
 for new pages, all prefixed with *Logon*.
 
 -   [LogonInstallation](LogonInstallation): System Requirements,
