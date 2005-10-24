@@ -17,7 +17,7 @@ in order to increase robustness of HPSG grammars for various languages
 such as \[<http://www.delph-in.net/erg> English\], German,
 \[<http://www.delph-in.net/jacy> Japanese\],
 \[<http://www.delph-in.net/mgrg> Greek\] and Norwegian. HPSG grammars
-can be developed with \[wiki:[LkbTop](LkbTop) LKB\], compiled to a
+can be developed with the \[wiki:[LkbTop](LkbTop) LKB\], compiled to a
 binary grammar image, and at runtime executed by PET within the Heart of
 Gold.
 
