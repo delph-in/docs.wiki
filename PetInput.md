@@ -70,24 +70,6 @@ some settings that determine the treatment of unknown words:
       posmapping :=
         UpperAndLowerCase $genericname
         UpperAndLowerCaseInitial $genericname
-      #|
-        JJ $generic_adj
-        JJR $generic_adj_compar
-        JJS $generic_adj_superl
-        NN $generic_sg_noun
-        NN $generic_mass_noun
-        NNS $generic_pl_noun
-        NNPS $generic_pl_noun
-        NNP $genericname
-        FW $generic_mass_noun
-        RB $generic_adverb
-        VB $generic_trans_verb_bse
-        VBD $generic_trans_verb_past
-        VBG $generic_trans_verb_prp
-        VBN $generic_trans_verb_psp
-        VBP $generic_trans_verb_presn3sg
-        VBZ $generic_trans_verb_pres3sg
-      |#
         JJ $generic_adj
         JA $generic_adj
         JB $generic_adj
@@ -140,31 +122,27 @@ A very simple example entry is given below:
     <!DOCTYPE pet-input-chart
      SYSTEM "/use/local/lib/xml/pic.dtd">
     <pet-input-chart>
-    <!-- &#12402;&#12398;&#12365;&#31185;&#12398;&#24120;&#32209;&#39640;&#26408;&#12290; -->
-      <w id="W1" cstart="1" cend="3">
-        <surface>&#12402;&#12398;&#12365;</surface>
-        <pos tag="&#21517;&#35422;-&#19968;&#33324;+n-n" prio = "1.0" />
+    <!-- This FAQ is short -->
+      <w id="W1" cstart="1" cend="5">
+        <surface>This</surface>
+        <pos tag="DD1" prio = "1.0" />
       </w>
-      <w id="W2" cstart="4" cend="4">
-        <surface>&#31185;</surface>
-        <pos tag="&#21517;&#35422;-&#25509;&#23614;-&#19968;&#33324;+n-n" prio = "1.0" />
+      <w id="W2" cstart="7" cend="9">
+        <surface>FAQ</surface>
+        <pos tag="NP1" prio = "1.0" />
       </w>
-      <w id="W3" cstart="5" cend="5">
-        <surface>&#12398;</surface>
-        <pos tag="&#21161;&#35422;-&#36899;&#20307;&#21270;+n-n" prio = "1.0" />
+      <w id="W3" cstart="11" cend="12">
+        <surface>is</surface>
+        <pos tag="BE" prio = "1.0" />
       </w>
-      <w id="W4" cstart="6" cend="7">
-        <surface>&#24120;&#32209;</surface>
-        <pos tag="&#21517;&#35422;-&#19968;&#33324;+n-n" prio = "1.0" />
-      </w>
-      <w id="W5" cstart="8" cend="9">
-        <surface>&#39640;&#26408;</surface>
-        <pos tag="&#21517;&#35422;-&#19968;&#33324;+n-n" prio = "1.0" />
+      <w id="W4" cstart="14" cend="18">
+        <surface>short</surface>
+        <pos tag="JJ" prio = "1.0" />
       </w>
      </pet-input-chart>
 
 The input is broken up into tokens &lt;w&gt;...&lt;/w&gt;, which must
-have unique *id*s. Each token gives its start cstart and end cend
+have unique **id**s. Each token gives its start (cstart) and end (cend)
 character position. It can also include a pos element, with the tag and
 confidence (priority).
 
@@ -226,3 +204,17 @@ Heart of Gold\].
       <!-- reference to a base token -->
       <!ELEMENT ref  EMPTY >
       <!ATTLIST ref      dtr IDREF   #REQUIRED >
+
+### Encoding issues
+
+By default the XML parser used with cheap libxerces can handle
+iso-8859-1 and utf-8. To get other encodings, such as euc-jp, you need
+to link it against the icu libraries.
+
+For **debian** and derivatives this means:
+
+    apt-get install sudo apt-get install libxercesicu25 
+
+rather than:
+
+    apt-get install sudo apt-get install libxerces25 
