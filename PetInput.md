@@ -116,7 +116,12 @@ XML input also allows the use of a chart. It is called with
 -tok=xml\_counts and can be used in combination with -default-les to
 trigger unknown words with POS tags, like in YY mode.
 
-A very simple example entry is given below:
+A typical way of calling it, with xml input and the best ranked xml rmrs
+output) would be:
+
+    cat input.xml | cheap -tok=xml_counts -default-les -packing -mrs=xml -results=1 grammar.grm
+
+A simple example input is given below:
 
     <?xml version="1.0" encoding="utf-8" standalone="no" ?>
     <!DOCTYPE pet-input-chart
@@ -205,7 +210,7 @@ Heart of Gold\].
       <!ELEMENT ref  EMPTY >
       <!ATTLIST ref      dtr IDREF   #REQUIRED >
 
-### Encoding issues
+## Encoding issues
 
 By default the XML parser used with cheap libxerces can handle
 iso-8859-1 and utf-8. To get other encodings, such as euc-jp, you need
