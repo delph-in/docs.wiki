@@ -1,3 +1,5 @@
+[TableOfContents](/TableOfContents)
+
 # Overview
 
 This page discusses available input formats to the PET parser cheap,
@@ -20,8 +22,6 @@ recognizer) into the parser.
 
 There are at least three existing descriptions of YY input mode that we
 should merge into one for this page. Here is mine (oe, 06/10/04).
-
-let me introduce the format that we mentioned yesterday by example:
 
       (42, 0, 1, 1, "This" "This", 0, "null", "DD1" 1.00)
       (43, 1, 2, 1, "FAQ" "FAQ", 0, "null", "NP1" 1.00)
@@ -61,6 +61,8 @@ analysis to PET. the rest is a sequence of tag plus probability pairs.
 we used to include the probabilities in parse ranking; these days they
 are plain ignored. it is legitimate to have multiple tokens for a
 position, or tokens spanning multiple positions.
+
+## Guessing Unknown Word Lexical Types from the input POS
 
 if you look at pet/english.set in the ERG distribution, you will find
 some settings that determine the treatment of unknown words:
@@ -127,3 +129,100 @@ hence the above still fails to parse. changing its tag to NN or NN1 we
 get nine readings, the first of which looks plausible.
 
 # XML Input
+
+XML input also allows the use of a chart. It is called with
+-tok=xml\_counts and can be used in combination with -default-les to
+trigger unknown words with POS tags, like in YY mode.
+
+A very simple example entry is given below:
+
+    <?xml version="1.0" encoding="utf-8" standalone="no" ?>
+    <!DOCTYPE pet-input-chart
+     SYSTEM "/use/local/lib/xml/pic.dtd">
+    <pet-input-chart>
+    <!-- &#12402;&#12398;&#12365;&#31185;&#12398;&#24120;&#32209;&#39640;&#26408;&#12290; -->
+      <w id="W1" cstart="1" cend="3">
+        <surface>&#12402;&#12398;&#12365;</surface>
+        <pos tag="&#21517;&#35422;-&#19968;&#33324;+n-n" prio = "1.0" />
+      </w>
+      <w id="W2" cstart="4" cend="4">
+        <surface>&#31185;</surface>
+        <pos tag="&#21517;&#35422;-&#25509;&#23614;-&#19968;&#33324;+n-n" prio = "1.0" />
+      </w>
+      <w id="W3" cstart="5" cend="5">
+        <surface>&#12398;</surface>
+        <pos tag="&#21161;&#35422;-&#36899;&#20307;&#21270;+n-n" prio = "1.0" />
+      </w>
+      <w id="W4" cstart="6" cend="7">
+        <surface>&#24120;&#32209;</surface>
+        <pos tag="&#21517;&#35422;-&#19968;&#33324;+n-n" prio = "1.0" />
+      </w>
+      <w id="W5" cstart="8" cend="9">
+        <surface>&#39640;&#26408;</surface>
+        <pos tag="&#21517;&#35422;-&#19968;&#33324;+n-n" prio = "1.0" />
+      </w>
+     </pet-input-chart>
+
+The input is broken up into tokens &lt;w&gt;...&lt;/w&gt;, which must
+have unique *id*s. Each token gives its start cstart and end cend
+character position. It can also include a pos element, with the tag and
+confidence (priority).
+
+It also allows more detailed specifications (named entities, modified
+feature structures, ...).
+
+## PIC (pet-input-chart) DTD
+
+This is the pic.dtd from the \[wiki:[HeartofgoldTop](HeartofgoldTop)
+Heart of Gold\].
+
+    <!ELEMENT pet-input-chart ( w | ne )* >
+      <!-- base input token -->
+      <!ELEMENT w ( surface, path*, pos*, typeinfo* ) >
+      <!ATTLIST w         id ID      #REQUIRED
+                      cstart NMTOKEN #REQUIRED
+                        cend NMTOKEN #REQUIRED
+                        prio CDATA   #IMPLIED
+                    constant (yes | no) "no" >
+      <!-- constant "yes" means: do not analyse, i.e., if the tag contains
+           no typeinfo, no lexical item will be build by the token -->
+     
+      <!-- The surface string -->
+      <!ELEMENT surface ( #PCDATA ) >
+
+      <!-- numbers that encode valid paths through the input graph (optional) -->
+      <!ELEMENT path EMPTY >
+      <!ATTLIST path     num NMTOKEN #REQUIRED >
+     
+      <!-- every typeinfo generates a lexical token -->
+      <!ELEMENT typeinfo ( stem, infl*, fsmod* ) >
+      <!ATTLIST typeinfo   id ID     #REQUIRED
+                         prio CDATA  #IMPLIED
+                     baseform (yes | no) "yes" >
+      <!-- Baseform yes: lexical base form; no: type name -->
+
+      <!-- lexical base form or type name -->
+      <!ELEMENT stem ( #PCDATA ) >
+
+      <!-- type name of an inflection rule-->
+      <!ELEMENT infl  EMPTY >
+      <!ATTLIST infl    name CDATA   #REQUIRED >
+
+      <!-- put type value under path into the lexical feature structure -->
+      <!ELEMENT fsmod  EMPTY >
+      <!ATTLIST fsmod   path CDATA   #REQUIRED
+                       value CDATA   #REQUIRED >
+
+      <!-- part-of-speech tags with priorities -->
+      <!ELEMENT pos  EMPTY >
+      <!ATTLIST pos      tag CDATA   #REQUIRED
+                        prio CDATA   #IMPLIED >
+
+      <!-- structured input items, mostly to encode named entities -->
+      <!ELEMENT ne  ( ref+, pos*, typeinfo+ )  >
+      <!ATTLIST ne        id ID      #REQUIRED
+                        prio CDATA   #IMPLIED >
+     
+      <!-- reference to a base token -->
+      <!ELEMENT ref  EMPTY >
+      <!ATTLIST ref      dtr IDREF   #REQUIRED >
