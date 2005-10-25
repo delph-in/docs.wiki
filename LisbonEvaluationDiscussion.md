@@ -61,7 +61,7 @@ Another possible evaluation task brought into discussion is
 paraphrasing. It can evaluate both parsing and generation. It also
 provides a possible way of cross-lingual evaluation, and eventually
 helps the applications like machine translation. However, considering
-the fact that many grammars under development still overgenerates
+the fact that many grammars under development still overgenerate
 massively, the practicability of adopting paraphrasing as evaluation
 task is still to be explored.
 
