@@ -186,7 +186,7 @@ new users consider using the *latest* version. The automated installer
 by default picks the *latest* snapshot, thus can be run repeatedly to
 obtain updates.
 
-Note that there will not always be a Windows of Macintosh version of the
+Note that there will not always be a Windows or Macintosh version of the
 latest release and that you may have to work backwards to find it.
 
 # Manual Installation
