@@ -40,8 +40,9 @@ fixes for any bugs you might find.
 
 # Legal Stuff
 
-This version of the LKB is built in Macintosh Common Lisp ("MCL").
-DIGITOOL holds the copyright to MCL.
+This version of the LKB is built with Macintosh Common Lisp ("MCL")
+under the terms of a "redistribution" licence, so to use it you do not
+need to buy a licence for MCL. DIGITOOL holds the copyright to MCL.
 
 DIGITOOL, INC. ("DIGITOOL") AND ITS LICENSOR MAKE NO WARRANTIES, EXPRESS
 OR IMPLIED, INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF
