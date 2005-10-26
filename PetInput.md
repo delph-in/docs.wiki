@@ -217,9 +217,9 @@ Heart of Gold\].
 
 ## Encoding issues
 
-By default the XML parser used with cheap libxerces can handle
+By default the XML parser used with cheap (libxerces) can handle
 iso-8859-1 and utf-8. To get other encodings, such as euc-jp, you need
-to link it against the icu libraries.
+to link the xml parser against the icu libraries.
 
 For **debian** and derivatives this means:
 
