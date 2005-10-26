@@ -154,6 +154,11 @@ confidence (priority).
 It also allows more detailed specifications (named entities, modified
 feature structures, ...).
 
+You can only enter a single pet-input-chart in a stream, and it must
+start with the xml declaration and finish with at least two empty lines.
+Alternatively, you can give the name of a file consisting of a single
+pet-input-chart, or a list of such filenames, one on each line.
+
 ## PIC (pet-input-chart) DTD
 
 This is the pic.dtd from the \[wiki:[HeartofgoldTop](HeartofgoldTop)
