@@ -131,15 +131,15 @@ TDL substructure.
 
 Possible values of type:
 
--   sym, symbol: eg. sym 'value' -&gt; VALUE
+-   sym: eg. sym 'value' -&gt; VALUE
 
--   str, string: eg. str '"value"' -&gt; "value"
+-   str: eg. str '"value"' -&gt; "value"
 
 -   mixed: eg. mixed '"value"' -&gt; "value"; mixed 'value' -&gt; VALUE
 
--   str-rawlst, string-list: str-rawlst 'one two' -&gt; ("one" "two")
+-   str-rawlst: str-rawlst 'one two' -&gt; ("one" "two")
 
--   str-lst, string-fs:
+-   str-lst:
 
 <!-- -->
 
@@ -153,7 +153,7 @@ Possible values of type:
 
 <!-- -->
 
--   str-dlst, string-diff-fs:
+-   str-dlst:
 
 <!-- -->
 
@@ -167,7 +167,7 @@ Possible values of type:
 
 <!-- -->
 
--   lst, mixed-fs:
+-   lst:
 
 <!-- -->
 
@@ -183,7 +183,7 @@ Possible values of type:
 
 <!-- -->
 
--   dlst, mixed-diff-fs:
+-   dlst:
 
 <!-- -->
 
@@ -205,3 +205,6 @@ Possible values of type:
 
 -   dlst-t: as dlst, but format is (dlst-t TOP-MARKER PATH) where
     (dlst-t '\* PATH) is equivalent to (dlst PATH)
+
+(The following type names are obsolete: symbol, string, string-list,
+string-fs, string-diff-fs, mixed-fs, mixed-diff-fs.)
