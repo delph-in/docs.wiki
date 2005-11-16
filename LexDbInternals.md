@@ -76,7 +76,7 @@ textual TDL lexicon file). See [LexDbFieldMappings](LexDbFieldMappings).
 
 # The ''meta'' table
 
-This table stored assorted configuration settings and other data.
+This table stored miscellaneos configuration settings and other data.
 
 A sample *public.meta* is shown below:
 
