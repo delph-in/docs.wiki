@@ -11,9 +11,9 @@ been created.
 
 # The ''rev'' table
 
-The *rev* table stores *revisions* of lexical items. It has the
-following structure. The first 4 fields, which hard-coded into every
-LexDB, have the following definitions:
+The *rev* table stores revisions of lexical items. It has the following
+structure. The first 4 fields, which hard-coded, have the following
+definitions:
 
         Column     |           Type           | Modifiers
     ---------------+--------------------------+-----------
@@ -24,9 +24,9 @@ LexDB, have the following definitions:
 
 Following these are the user-defined fields specific to a particular
 LexDB. These are obtained from the .fld file provided to the script
-install-lexdb. They are also stored in the *public.fld* table of the
-LexDB for later reference. The following are the user-defined fields
-used by the ERG LexDB:
+install-lexdb (and stored in the *public.fld* table of the LexDB for
+later reference). The following are the user-defined fields used by the
+ERG LexDB:
 
      type          | text                     |
      orthography   | text                     |
@@ -61,10 +61,9 @@ dead marks dead revisions.
 
 # The ''dfn'' table
 
-The *dfn* table stores the mapping used to construct TDL lexical entries
-from fields of a revision in *rev* (the entry can then be processed by
-the client application in the same manner as entries obtained from a
-textual TDL lexicon file). See [LexDbFieldMappings](LexDbFieldMappings).
+The *dfn* table stores the mapping used to construct FS lexical entries
+from fields of a revision entry. See
+[LexDbFieldMappings](LexDbFieldMappings).
 
      Column | Type | Modifiers
     --------+------+-----------
@@ -101,29 +100,27 @@ A sample private *meta* is shown below:
 -   user is set for each user for whom a private schema has been
     initialized;
 
--   filter is an SQL WHERE-clause which determines which *rev* entries
-    are visible to a user's *lex* table;
+-   filter is an SQL WHERE-clause which determines which revision
+    entries are accessible to a user (*lex* view);
 
 -   mod-time stores the time at which data in the schema was last
     modified;
 
--   build\_time stores the time at which the (private schema) *lex*
-    table was last rebuilt.
+-   build\_time stores the time at which the (private schema) *lex* view
+    was last "rebuilt".
 
 # Public and private schemas
 
 The PostgreSQL database is created and owner by the database user lexdb.
 This user is the owner of the schema public. In order to make use of the
-LexDB a client must log on as a separate user. The first time such a
-user connects to the LexDB a private database schema will be
-initialized.
+LexDB a client must connect as a separate user. The first time a user
+connects their private database schema will be initialized.
 
-A private schema contains a private *rev*, *rev\_key* and *meta* tables.
-When lexical items are modified by the user (or new items created)
-changes are stored in the private schema. When a user is happy with any
-changes the new *rev* (and associated *rev\_key*) entries are then
-transferred to the public schema. (This requires a lexdb login
-authorization.)
+A private schema contains a private versions of the *rev* and *meta*
+tables. When lexical items are modified by the user (or new items
+created) changes are stored in the private schema and, when ready, these
+new revision entries are then transferred to the public schema (this
+requires a lexdb login authorization).
 
 A private schema also contains *lex\_cache* and *lex\_key* tables, and a
 *lex* view with the same structure as the *rev* table. The *lex* view
