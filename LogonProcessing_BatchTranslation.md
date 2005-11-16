@@ -63,12 +63,14 @@ below), do the following:
 
       $LOGONROOT/batch --ascii $LOGONROOT/ntnu/data/mrs.txt
 
-There will be more to say on the new batch script, but two additional
-(new) options may be relevant immediately: --count *n* will parallelize
+There will be more to say on the new batch script, but a few (new)
+options may be relevant immediately: --count *n* will parallelize
 processing and start-up *n* full instantiations of the LOGON pipeline;
 --limit *n* will prune the fan-out space to at most *n* alternatives
 that, at each stage (i.e post-analysis and -transfer) get passed on
-downstream. There actually is a default value for the --limit option of
+downstream; and --suffix *string* will append *suffix* to the name for
+the newly created profile, e.g. when more than one run per day needs to
+be recorded. There actually is a default value for the --limit option of
 (currently) 25. Thus, in order to get full fan-out (if you think you
 have the cpu cycles :-), use --limit 0.
 
