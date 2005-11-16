@@ -86,7 +86,8 @@ A sample *public.meta* is shown below:
      supported-psql-server | 7.4
      supported-psql-server | 8.0
      supported-psql-server | 8.1
-     user                  | bmw20
+     user                  | foo
+     user                  | bar
      mod_time              | 2005-11-16 19:12:16.798424+00
 
 A sample private *meta* is shown below:
