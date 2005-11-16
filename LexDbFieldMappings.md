@@ -31,6 +31,11 @@ sample file is shown below:
     confidence real DEFAULT 1
     source TEXT
 
+Note: This text is injected verbatim inside a CREATE TABLE statement as
+part of the initialization script. If the script spits out an error you
+may need to double quote certain field names (for example, case must be
+quoted when used as a field name: "case").
+
 ## UNDERSTANDING the FLD table
 
 This table provides field definitions for the rev table.
