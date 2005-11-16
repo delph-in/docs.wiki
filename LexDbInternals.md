@@ -15,10 +15,12 @@ The *rev* table stores *revisions* of lexical items. It has the
 following structure. The first 4 fields, which hard-coded into every
 LexDB, have the following definitions:
 
-    name TEXT NOT NULL,
-    userid TEXT DEFAULT user NOT NULL,
-    modstamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL,
-    dead BOOLEAN DEFAULT 'f' NOT NULL
+        Column     |           Type           | Modifiers
+    ---------------+--------------------------+-----------
+     name          | text                     |
+     userid        | text                     |
+     modstamp      | timestamp with time zone |
+     dead          | boolean                  |
 
 Following these are the user-defined fields specific to a particular
 LexDB. These are obtained from the .fld file provided to the script
@@ -26,49 +28,36 @@ install-lexdb. They are also stored in the *public.fld* table of the
 LexDB for later reference. The following are the user-defined fields
 used by the ERG LexDB:
 
-     type TEXT
-     orthography TEXT
-     keyrel TEXT
-     altkey TEXT
-     alt2key TEXT
-     keytag TEXT
-     altkeytag TEXT
-     compkey TEXT
-     ocompkey TEXT
-     pronunciation TEXT
-     complete TEXT
-     semclasses TEXT
-     preferences TEXT
-     classifier TEXT
-     selectrest TEXT
-     jlink TEXT
-     comments TEXT
-     exemplars TEXT
-     usages TEXT
-     lang TEXT
-     country TEXT
-     dialect TEXT
-     domains TEXT
-     genres TEXT
-     register TEXT
-     confidence real DEFAULT 1
-     source TEXT
+     type          | text                     |
+     orthography   | text                     |
+     keyrel        | text                     |
+     altkey        | text                     |
+     alt2key       | text                     |
+     keytag        | text                     |
+     altkeytag     | text                     |
+     compkey       | text                     |
+     ocompkey      | text                     |
+     pronunciation | text                     |
+     complete      | text                     |
+     semclasses    | text                     |
+     preferences   | text                     |
+     classifier    | text                     |
+     selectrest    | text                     |
+     jlink         | text                     |
+     comments      | text                     |
+     exemplars     | text                     |
+     usages        | text                     |
+     lang          | text                     |
+     country       | text                     |
+     dialect       | text                     |
+     domains       | text                     |
+     genres        | text                     |
+     register      | text                     |
+     confidence    | real                     |
+     source        | text                     |
 
 The fields (name,userid,modstamp) provide the primary key. The field
-dead is used to marks dead revisions.
-
-# The ''rev\_key'' table
-
-This table provides keys for the lookup of lexical items by component
-words. Eg. a revision with orthography 'a few' will be keyed on both 'a'
-and 'few'. Keys are in normalized (lower case) form as provided by the
-client application. (We do not use the PostgreSQL lower() function as it
-may differ to the equivalent function used in the client application.)
-
-    name TEXT NOT NULL,
-    userid TEXT DEFAULT user NOT NULL,
-    modstamp TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL,
-    key text NOT NULL
+dead marks dead revisions.
 
 # The ''dfn'' table
 
@@ -77,11 +66,13 @@ from fields of a revision in *rev* (the entry can then be processed by
 the client application in the same manner as entries obtained from a
 textual TDL lexicon file). See [LexDbFieldMappings](LexDbFieldMappings).
 
-    mode TEXT NOT NULL,
-    slot TEXT NOT NULL,
-    field TEXT NOT NULL,
-    path TEXT,
-    type TEXT
+     Column | Type | Modifiers
+    --------+------+-----------
+     mode   | text | not null
+     slot   | text | not null
+     field  | text | not null
+     path   | text |
+     type   | text |
 
 # The ''meta'' table
 
@@ -89,27 +80,22 @@ This table stored assorted configuration settings and other data.
 
 A sample *public.meta* is shown below:
 
-              var          |                    val
-    -----------------------+-------------------------------------------
-     lexdb-version         | 4.00
+              var          |              val
+    -----------------------+-------------------------------
+     lexdb-version         | 4.80
      supported-psql-server | 7.4
      supported-psql-server | 8.0
-     filter                | TRUE
-     pub-fn                | update_lex
-    ...
+     supported-psql-server | 8.1
      user                  | bmw20
-     mod_time              | 2005-05-17 09:48:59.415022+01
+     mod_time              | 2005-11-16 19:12:16.798424+00
 
 A sample private *meta* is shown below:
 
         var     |              val
     ------------+-------------------------------
-     filter     | TRUE
-     mod_time   | 2005-05-17 09:48:59.422795+01
-     build_time | 2005-05-17 10:04:37.91322+01
-
--   pub-fn names the database functions (SQL and plpgsql) designed to be
-    called from the client application;
+     filter     | true
+     build_time | 2005-11-16 19:12:32.446169+00
+     mod_time   | 2005-11-16 19:11:18.955607+00
 
 -   user is set for each user for whom a private schema has been
     initialized;
@@ -138,10 +124,75 @@ changes the new *rev* (and associated *rev\_key*) entries are then
 transferred to the public schema. (This requires a lexdb login
 authorization.)
 
-A private schema also contains a *lex* and a *lex\_key* tables. These
-have the same structure as a *rev* / *rev\_key* table and are used to
-provide a cache of the user's *current lexicon* -- that is, we take the
-union of *public.rev* with the user's private *rev*, pass the entries
-though the user's filter, and take head (most recent) revisions. (The
-views *filt* and *head* correspond to stages in this process, but should
-not generally be accessed directly.)
+A private schema also contains *lex\_cache* and *lex\_key* tables, and a
+*lex* view with the same structure as the *rev* table. The *lex* view
+contains full details of all entries directly accessible for lexical
+lookup (that is, for each named entry, the most recent revision to pass
+the filter). The *lex\_cache* and *lex\_key* tables contain cached
+details of these entries in order to allow efficient lookup.
+
+# The ''lex\_cache'' table
+
+       Column    |           Type           | Modifiers
+    -------------+--------------------------+-----------
+     name        | text                     |
+     userid      | text                     |
+     modstamp    | timestamp with time zone |
+     orthography | text                     |
+
+# The ''lex\_key'' table
+
+This table provides keys for the lookup of lexical items by component
+words. Eg. a revision with orthography 'a few' will be keyed on both 'a'
+and 'few'. Keys are in normalized (lower case) form as provided by the
+client application. (We do not use the PostgreSQL lower() function as it
+may differ to the equivalent function used in the client application.)
+
+      Column  |           Type           |                          Modifiers
+    ----------+--------------------------+-------------------------------------------------------------
+     name     | text                     | not null
+     userid   | text                     | not null default "current_user"()
+     modstamp | timestamp with time zone | not null default ('now'::text)::timestamp(6) with time zone
+     key      | text                     | not null
+
+# The ''lex'' view
+
+Eg.
+
+        Column     |           Type           | Modifiers
+    ---------------+--------------------------+-----------
+     name          | text                     |
+     userid        | text                     |
+     modstamp      | timestamp with time zone |
+     dead          | boolean                  |
+     type          | text                     |
+     orthography   | text                     |
+     keyrel        | text                     |
+     altkey        | text                     |
+     alt2key       | text                     |
+     keytag        | text                     |
+     altkeytag     | text                     |
+     compkey       | text                     |
+     ocompkey      | text                     |
+     pronunciation | text                     |
+     complete      | text                     |
+     semclasses    | text                     |
+     preferences   | text                     |
+     classifier    | text                     |
+     selectrest    | text                     |
+     jlink         | text                     |
+     comments      | text                     |
+     exemplars     | text                     |
+     usages        | text                     |
+     lang          | text                     |
+     country       | text                     |
+     dialect       | text                     |
+     domains       | text                     |
+     genres        | text                     |
+     register      | text                     |
+     confidence    | real                     |
+     source        | text                     |
+    View definition:
+     SELECT rev_all.*
+       FROM lex_cache
+       JOIN rev_all USING (name, userid, modstamp);
