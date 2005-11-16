@@ -1,7 +1,15 @@
--   [/BatchParsing](LogonProcessing_BatchParsing)
+# Overview
 
--   [/BatchTransfer](/LogonProcessing/BatchTransfer)
+This page documents facilities available for batch processing in LOGON.
 
--   [/BatchGeneration](LogonProcessing_BatchGeneration)
+-   [/BatchParsing](LogonProcessing_BatchParsing) --- Running the
+    Analysis Component
 
--   [/BatchTranslation](LogonProcessing_BatchTranslation)
+-   [/BatchTransfer](/LogonProcessing/BatchTransfer) --- Running the
+    Transfer Component
+
+-   [/BatchGeneration](LogonProcessing_BatchGeneration) --- Running the
+    Generation Component
+
+-   [/BatchTranslation](LogonProcessing_BatchTranslation) --- Running
+    the Full Fan-Out Pipeline
