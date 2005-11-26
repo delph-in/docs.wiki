@@ -101,8 +101,8 @@ sources, including:
 -   Deep Thought funded under the 5th Framework Programme of the
     European Commission IST-2001-37836;
 
--   NTT Communication Science Laboratories, through joint research with
-    CSLI);
+-   NTT Communication Science Laboratories, Nippon Telegraph and
+    Telephone Corporation (through joint research with CSLI);
 
 -   The Norwegian Research Council through the LOGON initiative;
 
