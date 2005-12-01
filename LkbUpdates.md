@@ -25,19 +25,11 @@ and maintaining it.
 
 # Interfacing the LKB to an OWL Ontology
 
-# XML-Based Interface to External (Morphological) Preprocessor
+# Preprocessor Support
 
-As part of the EU-funded \[<http://www.project-deepthought.net>
-Deep-Thought\] project, the LKB was interfaced to an external
-finite-state preprocessor, morphological analyzer, and tagger using an
-XML-based interface. This interface could serve to harmonize existing
-connections to external preprocessors (e.g. to
-\[<http://chasen.aist-nara.ac.jp> [ChaSen](/ChaSen)\] in the Japanese
-grammar) over time, and probably should be used as the role model for
-future integrations. The *Simple PreProcessor Protocol* is documented on
-the [LkbSppp](LkbSppp) page.
-
-# Finite-State Preprocessing
+See [LkbPreprocessing](LkbPreprocessing). Topics covered include:
+XML-Based Interface to External Preprocessors, (Internal) Finite State
+Preprocessing, Characterization.
 
 # MRS Rewrite System (Transfer Component)
 
