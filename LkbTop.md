@@ -104,6 +104,10 @@ sources, including:
 -   NTT Communication Science Laboratories, Nippon Telegraph and
     Telephone Corporation (through joint research with CSLI);
 
+-   Engineering and Physical Sciences Research Council (EPSRC, UK).
+    COGENT: Controlled generation of text and [SciBorg](/SciBorg):
+    Extracting the Science from Scientific Publications;
+
 -   The Norwegian Research Council through the LOGON initiative;
 
 -   Boeing, grant to University of Cambridge.
