@@ -1,4 +1,8 @@
-Sample MAF standoff annotation document:
+# Current MAF draft
+
+<http://www.tc37sc4.org/new_doc/ISO_TC_37-4_N225_CD_MAF.pdf>
+
+# Sample MAF/LKB standoff annotation document
 
     <?xml version='1.0' encoding='UTF8'?>
      <!DOCTYPE maf SYSTEM 'maf.dtd' [<!ENTITY text SYSTEM 'text.xml'>]>
@@ -44,4 +48,4 @@ Sample MAF standoff annotation document:
       </fsm>
      </maf>
 
-Page under construction...
+This page under construction...
