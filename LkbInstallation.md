@@ -35,7 +35,7 @@ There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
 version and the LKB documentation.
 
-# Quick installation on Windows
+# Quick Installation on Windows
 
 These instructions are designed for Windows users who want to get a
 working LKB with minimal fuss. If you have [CygWin](/CygWin) installed,
@@ -278,7 +278,7 @@ A more detailed account of a first-time tour is available as an
 \[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf> excerpt\]
 from Copestake (2002).
 
-## Directory for temporary files
+## Directory for LKB Temporary Files
 
 These details can be ignored by most users.
 
@@ -294,20 +294,21 @@ a valid directory C:\\tmp. For Macintosh, the default location is
 \~/Documents/tmp. If it is possible to use these locations, then simply
 create the requisite directory before loading the first grammar. If it
 is not convenient to have these directories, and you are using a binary,
-then you need to add a lkb-tmp-dir function to the user-fns file for
-every grammar you use. For instance, you can add something like the
-following to the user-fns file (or replace the function lkb-tmp-dir if
-it exists already):
+then you need to add a function lkb-tmp-dir() to the user-fns.lsp file
+for every grammar you use. For instance, you can add something like the
+following to user-fns.lsp (or replace the function lkb-tmp-dir() if it
+exists already):
 
-    (defun lkb-tmp-dir nil (make-pathname :device "D" :directory "tmp"))
+      (defun lkb-tmp-dir ()
+        (make-pathname :device "D" :directory "tmp"))
 
 If you are compiling the LKB yourself from the source files, you can
-edit the file main/user-fns.lsp so that the function lkb-tmp-dir
-identifies a more suitable directory, rather than change it in every
-grammar. Or you may want to add the function definition to a file that
-you use to load the LKB.
+edit the file $DELPHINHOME/lkb/src/main/user-fns.lsp so that the
+function lkb-tmp-dir() identifies a more suitable directory, rather than
+change it in every grammar. Or you may want to add the function
+definition to a file that you use to load the LKB.
 
-# Development and supported Lisp environments
+# Development and Supported Lisp Environments
 
 The main development environment for the LKB is \[<http://www.franz.com>
 Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
