@@ -1,7 +1,8 @@
 # Overview
 
-\[itsdb\] is a tool for grammar and system profiling and treebanking;
-Some people find its name hard to pronounce, specifically novice users.
+The [itsdb](/itsdb) environment is a tool for grammar and system
+profiling and treebanking; Some people find its name hard to pronounce,
+specifically novice users.
 
 ## Installation
 
