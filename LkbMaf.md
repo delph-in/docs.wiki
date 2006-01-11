@@ -1,5 +1,5 @@
-We have integrated into the LKB a (modification of) the Morpho-syntactic
-Annotation Framework (MAF). MAF is currently an ISO Working Draft
+A (modification of) the Morpho-syntactic Annotation Framework (MAF) has
+been integrated into the LKB. MAF is currently an ISO Working Draft
 (<http://www.tc37sc4.org/new_doc/ISO_TC_37-4_N225_CD_MAF.pdf>), and
 provides a framework in which an (XML) standoff annotation document is
 used to describe annotations with regard to a processed document. Our
@@ -46,7 +46,7 @@ these pointers must be specified in the &lt;maf/&gt; header. Each
 to record the contents of the span (eg. that between the from and to
 pointers).
 
-Sample &lt;token/&gt; element:
+Sample &lt;token/&gt; element (incomplete -- see below):
 
       <token id='t2' from='4' to='7' value='dog'/>
 
@@ -74,7 +74,7 @@ Additional &lt;wordForm/&gt; attributes are provided by the MAF draft,
 primarily for the purposes of convenience (eg. form, tag). We find these
 additional attributes unnecessary for our purposes.
 
-Sample &lt;wordForm/&gt; element:
+Sample &lt;wordForm/&gt; element (incomplete -- see below):
 
      <wordForm id='w2' daughters='t1'>
       <fs>
@@ -82,4 +82,35 @@ Sample &lt;wordForm/&gt; element:
       <fs>
      <wordForm/>
 
-... UNDER CONSTRUCTION ...
+The &lt;token/&gt; / &lt;wordForm/&gt; elements live as edges on a
+global lattice for the full document. This provides an elegant
+representation of structural ambiguity, able to scale to the complexity
+which may be produced by, say, a speech recoginiser. (NOTE: The MAF
+draft allows a simple sequential listing of &lt;token/&gt;'s /
+&lt;wordForm/&gt;'s -- for the purposes of machine processing we find it
+simpler to work solely with the normative global lattice.) The lattice
+is defined via a set of &lt;state/&gt; elements, and via source/target
+attributes on edges referencing ids of &lt;state/&gt; elements. (NOTE:
+The MAF draft defines a separate &lt;transition/&gt; element, having a
+source and a target attribute, for the purpose of defining edges.)
+
+Sample edge elements:
+
+      <token id='t2' from='4' to='7' value='dog' source='s1' target='s2'/>
+
+     <wordForm id='w2' daughters='t1' source='s1' target='s2'>
+      <fs>
+       <f name='stem'>dog</f>
+      <fs>
+     <wordForm/>
+
+The full lattice is encapsulated in an &lt;fsm/&gt; element. E.g.
+
+      <fsm init='v0' final='v3'>
+       <state id='v0'/>
+       <state id='v1'/>
+       <state id='v2'/>
+       <state id='v3'/>
+    ...
+
+... PAGE UNDER CONSTRUCTION ...
