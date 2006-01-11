@@ -1,51 +1,72 @@
-# Current MAF draft
+We have integrated into the LKB a (modification of) the Morpho-syntactic
+Annotation Framework (MAF). MAF is currently an ISO Working Draft
+(<http://www.tc37sc4.org/new_doc/ISO_TC_37-4_N225_CD_MAF.pdf>), and
+provides a framework in which an (XML) standoff annotation document is
+used to describe annotations with regard to a processed document. Our
+modification of the MAF XML format is conceptually compatible with the
+MAF draft, and syntactically our MAF/LKB XML format is largely
+compatible with the MAF XML format. Using MAF/LKB we are able to ease
+the integration of preprocessing components into the LKB setup (work on
+other DELPH-IN components, such as PET, is ongoing).
 
-<http://www.tc37sc4.org/new_doc/ISO_TC_37-4_N225_CD_MAF.pdf>
+The MAF/LKB XML serialization format consists of a &lt;maf/&gt; header
+followed by &lt;token/&gt; and &lt;wordForm/&gt; annotation definitions.
+The annotation elements live in a lattice (directed acyclic graph). (MAF
+XML allows the annotation elements to be listed sequentially, but we
+insist on the catch-all lattice representation for ease of machine
+processing.)
 
-# Sample MAF/LKB standoff annotation document
+The global &lt;maf/&gt; element carries global metadata relative to the
+annotated document as a whole. Mandatory document and addressing
+elements reference the document to which the standoff annotations refer,
+and the pointer addressing scheme used (eg. character offsets,
+xpoint-based addressing, ... ). Non-mandatory metadata are handled
+following the recommendations of the OLAC Metadata Standard
+(<http://www.language-archives.org/OLAC/metadata.html>).
 
-    <?xml version='1.0' encoding='UTF8'?>
-     <!DOCTYPE maf SYSTEM 'maf.dtd' [<!ENTITY text SYSTEM 'text.xml'>]>
-     <maf addressing='xchar' creator='lkb-maf-tokens' date='12:11:43 12/12/2005 (UTC)' language='en.US'>
-      <token id='t1' from='.0' to='.3' value='the'/>
-      <token id='t2' from='.4' to='.7' value='dog'/>
-      <token id='t3' from='.8' to='.13' value='barks'/>
-      <fsm init='v0' final='v3'>
-       <state id='v0'/>
-       <state id='v1'/>
-       <state id='v2'/>
-       <state id='v3'/>
-       <transition source='v0' target='v1'>
-        <wordForm form='the' tag='' tokens='t1'>
-         <fs>
-          <f name='stem'>THE</f>
-         </fs>
-        </wordForm>
-       </transition>
-       <transition source='v1' target='v2'>
-        <wordForm form='dog' tag='' tokens='t2'>
-         <fs>
-          <f name='stem'>DOG</f>
-         </fs>
-        </wordForm>
-       </transition>
-       <transition source='v2' target='v3'>
-        <wordForm form='barks' tag='PLUR_NOUN_ORULE' tokens='t3'>
-         <fs>
-          <f name='stem'>BARK</f>
-          <f name='partial-tree'>((PLUR_NOUN_ORULE &quot;BARKS&quot;))</f>
-         </fs>
-        </wordForm>
-       </transition>
-       <transition source='v2' target='v3'>
-        <wordForm form='barks' tag='THIRD_SG_FIN_VERB_ORULE' tokens='t3'>
-         <fs>
-          <f name='stem'>BARK</f>
-          <f name='partial-tree'>((THIRD_SG_FIN_VERB_ORULE &quot;BARKS&quot;))</f>
-         </fs>
-        </wordForm>
-       </transition>
-      </fsm>
+Sample MAF header:
+
+     <maf document='text.xml' addressing='xchar'>
+      <olac:olac xmlns:olac="http://www.language-archives.org/OLAC/1.0/"
+       xmlns="http://purl.org/dc/elements/1.1/"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.language-archives.org/OLAC/1.0/ 
+          http://www.language-archives.org/OLAC/1.0/olac.xsd">
+       <creator>LKB</creator>
+       <created>12:11:43 12/12/2005 (UTC)</created>
+      ...
      </maf>
 
-This page under construction...
+The standoff annotations are grounded via &lt;token/&gt; elements. A
+&lt;token/&gt; element anchors annotations to a contiguous span of text,
+defined via pointers in from/to attributes. The addressing scheme for
+these pointers must be specified in the &lt;maf/&gt; header. Each
+&lt;token/&gt; element possesses an id attribute for reference by
+&lt;wordForm/&gt; elements. Additionally, a value attribute may be used
+to record the contents of the span (eg. that between the from and to
+pointers).
+
+Sample &lt;token/&gt; element:
+
+      <token id='t2' from='4' to='7' value='dog'/>
+
+The annotation content is provided by &lt;wordForm/&gt; elements. This
+content is represented as a typed feature structure... \[UNDER
+CONSTRUCTION\]
+
+Each word form is built on top of one or more &lt;token/&gt; or other
+&lt;wordForm/&gt; elements -- eg. they define a hierarchical structure
+with &lt;token/&gt; elements forming the leaves. The tokens associated
+in this manner with a &lt;wordForm/&gt; must form a contiguous sequence.
+(The MAF draft allows a &lt;wordForm/&gt; to reference zero tokens; our
+approach is to instead introduce pointlike &lt;token/&gt;'s in such
+cases.) The annotation hierarchy is defined via a daughter attribute on
+&lt;wordForm&gt; elements (NOTE: this is our generalisation of the MAF
+draft's tokens attribute -- the MAF draft allows only for explicit XML
+nesting of &lt;wordForm/&gt;'s, but we find this inadequate in the
+general case). The daughters attribute is a space-separated list of
+token and/or wordForm ids; each &lt;wordForm/&gt; element possesses an
+id attribute for this purpose (NOTE: the MAF draft does not define such
+an attribute).
+
+... \[UNDER CONSTRUCTION\]
