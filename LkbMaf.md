@@ -51,8 +51,9 @@ Sample &lt;token/&gt; element:
       <token id='t2' from='4' to='7' value='dog'/>
 
 The annotation content is provided by &lt;wordForm/&gt; elements. This
-content is represented as a typed feature structure... \[UNDER
-CONSTRUCTION\]
+content is represented as a typed feature structure following the
+TEI/ISO XML format. This structure should contain a meta component
+describing the component which produced the annotation content.
 
 Each word form is built on top of one or more &lt;token/&gt; or other
 &lt;wordForm/&gt; elements -- eg. they define a hierarchical structure
@@ -69,4 +70,16 @@ token and/or wordForm ids; each &lt;wordForm/&gt; element possesses an
 id attribute for this purpose (NOTE: the MAF draft does not define such
 an attribute).
 
-... \[UNDER CONSTRUCTION\]
+Additional &lt;wordForm/&gt; attributes are provided by the MAF draft,
+primarily for the purposes of convenience (eg. form, tag). We find these
+additional attributes unnecessary for our purposes.
+
+Sample &lt;wordForm/&gt; element:
+
+     <wordForm id='w2' daughters='t1'>
+      <fs>
+       <f name='stem'>dog</f>
+      <fs>
+     <wordForm/>
+
+... UNDER CONSTRUCTION ...
