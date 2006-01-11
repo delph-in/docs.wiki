@@ -7,6 +7,35 @@ where the order of presentation is largely reflects historical order of
 PET development, but also corresponds to increasing complexity (and,
 thus, control of system behavior).
 
+## punctuation
+
+punctuation-characters, found in grammar.set are ignored by PET (removed
+from the input chart), at least for line-oriented input and one branch
+of YY-mode.
+
+An example of the punctuation-characters found in pet/japanese.set.
+
+    punctuation-characters := "\"!&'()*+,-−./;<=>?@[\]^_`{|}~。？…．，　○●◎＊".
+
+Note that punctuation-characters are defined separately for the LKB (in
+lkb/globals.lsp):
+
+    (defparameter *punctuation-characters*
+      (append
+       '(#\space #\! #\" #\& #\' #\(
+         #\) #\* #\+ #\, #\- #\. #\/ #\;
+         #\< #\= #\> #\? #\@ #\[ #\\ #\] #\^
+         #\_ #\` #\{ #\| #\} #\~)
+       #+:ics
+       '(#\ideographic_full_stop #\fullwidth_question_mark 
+         #\horizontal_ellipsis #\fullwidth_full_stop
+         #\fullwidth_exclamation_mark #\black_circle
+         #\fullwidth_comma #\ideographic_space
+         #\katakana_middle_dot #\white_circle)))
+
+They are currently not removed from the xml input (pet-input-chart).
+This is probably a bug.
+
 # Line-Oriented Input
 
 # YY Input Mode
