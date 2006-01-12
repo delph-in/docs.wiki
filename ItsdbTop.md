@@ -1,8 +1,8 @@
 # Overview
 
 The [itsdb](/itsdb) environment is a tool for grammar and system
-profiling and treebanking; Some people find its name hard to pronounce,
-specifically novice users.
+profiling and treebanking. It is meant to be pronounced as though it
+were written *T S D B + +*, it is also known as *the fine system*.
 
 ## Installation
 
