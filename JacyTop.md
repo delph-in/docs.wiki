@@ -31,7 +31,8 @@ extensions, especially for verbal compounds and relative sentence
 constructions, and many lexicon entries.
 
 -   NEW: A presentation explaining grammar fundamentals can be
-    downloaded (ppt, pdf).
+    downloaded (<http://www.delph-in.net/jacy/JACY-basics.ppt>,
+    <http://www.delph-in.net/jacy/JACY-basics.pdf>).
 
 DOWNLOAD THE GRAMMAR( version of 2004-01-27):
 <http://www.delph-in.net/jacy/japanese.tar.gz>
@@ -83,12 +84,13 @@ This is needed for running the JACY grammar :
 
 -   Basic requirements: Installation of ACL6.0 with CLIM and all
     patches, Linux installed with Japanese, Open Motif
+    (<http://www.openmotif.org>)
 
 -   The LKB grammar development system (You will find detailed
     installation instructions there)
 
 -   The [ChaSen](/ChaSen) morphological analyzer (You will find detailed
-    installation instructions there)
+    installation instructions there) (<http://chasen.aist-nara.ac.jp>)
 
 Although the lkb will run standalone, there are problems with Japanese
 input. The recommended way to run it is from inside emacs, using the eli
@@ -100,14 +102,17 @@ Problems or questions concerning LKB in general can be directed to
 
 You need to run Lisp with the EUC locale (ja\_JP.EUC-JP) and be sure
 emacs uses EUC for the process encoding in the \*common-lisp\* buffer.
-Use the .emacs.jp file here and adapt the paths. Then, your .emacs must
-be told that the .emacs.jp exists:
+Use the .emacs.jp file here (<http://www.delph-in.net/.emacs.jp>) and
+adapt the paths. Then, your .emacs must be told that the .emacs.jp
+exists:
 
 (when (file-exists-p (concat user-home "/.emacs.jp")) (load (concat
 user-home "/.emacs.jp") nil t t))
 
-You will also need the file .clinit.cl. Finally, for running \[incr
-tsdb()\] and PET on the Japanese grammar, you will need .tsdbrc.
+You will also need the file .clinit.cl
+(<http://www.delph-in.net/jacy/.clinit.cl>). Finally, for running \[incr
+tsdb()\] and PET on the Japanese grammar, you will need .tsdbrc
+(<http://www.delph-in.net/jacy/.tsdbrc>)
 
 Now load everything, LKB, MRS, plus \[incr tsdb()\]:
 
@@ -124,9 +129,9 @@ Load the grammar with (read-script-file-aux "\~/japanese/lkb/ascript")
 You can parse a sentence by typing (do-parse-tty "SENTENCE") in the
 emacs window.
 
-If you have any questions, please write an email to: <siegel@dfki.de>
-Using JACY with itsdb Install itsdb from the CSLI ftp site, following
-the instructions in the manual.
+If you have any questions, please write an email to:
+<siegel.melanie@gmail.com> Using JACY with itsdb Install itsdb,
+following the instructions in the manual.
 
 The latest version of JACY and versions of itsdb later than 2003-05-20
 should work as is with Japanese.
