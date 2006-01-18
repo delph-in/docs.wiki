@@ -33,6 +33,8 @@ that active DELPH-IN users will contribute to these pages over time.
 -   [HeartofgoldTop](HeartofgoldTop): XML-based middleware for
     integration of deep and shallow NLP components
 
+-   [JacyTop](JacyTop): Japanese HPSG
+
 # Further Information
 
 Additional information about the Deep Linguistic Processing with HPSG
