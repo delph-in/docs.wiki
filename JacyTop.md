@@ -130,8 +130,11 @@ You can parse a sentence by typing (do-parse-tty "SENTENCE") in the
 emacs window.
 
 If you have any questions, please write an email to:
-<siegel.melanie@gmail.com> Using JACY with itsdb Install itsdb,
-following the instructions in the manual.
+<siegel.melanie@gmail.com>
+
+**Using JACY with itsdb**
+
+Install itsdb, following the instructions in the manual.
 
 The latest version of JACY and versions of itsdb later than 2003-05-20
 should work as is with Japanese.
