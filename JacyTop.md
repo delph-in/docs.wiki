@@ -33,7 +33,8 @@ constructions, and many lexicon entries.
 -   NEW: A presentation explaining grammar fundamentals can be
     downloaded (ppt, pdf).
 
-DOWNLOAD THE GRAMMAR( version of 2004-01-27)
+DOWNLOAD THE GRAMMAR( version of 2004-01-27):
+<http://www.delph-in.net/jacy/japanese.tar.gz>
 
 The following license applies to the JACY grammar:
 
