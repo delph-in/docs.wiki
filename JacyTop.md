@@ -103,8 +103,8 @@ Problems or questions concerning LKB in general can be directed to
 
 You need to run Lisp with the EUC locale (ja\_JP.EUC-JP) and be sure
 emacs uses EUC for the process encoding in the \*common-lisp\* buffer.
-Use the .emacs.jp file here (<http://www.delph-in.net/.emacs.jp>) and
-adapt the paths. Then, your .emacs must be told that the .emacs.jp
+Use the .emacs.jp file here (<http://www.delph-in.net/jacy/.emacs.jp>)
+and adapt the paths. Then, your .emacs must be told that the .emacs.jp
 exists:
 
 (when (file-exists-p (concat user-home "/.emacs.jp")) (load (concat
