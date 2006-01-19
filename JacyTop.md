@@ -1,4 +1,4 @@
--   **The JACY Grammar**
+# The JACY Grammar
 
 The Jacy grammar is a broad-coverage linguistically precise grammar of
 Japanese. It is based on the HPSG formalism with MRS semantics. LKB is
@@ -20,57 +20,50 @@ grammars.
 Melanie Siegel is the principal JACY developer. Major contributions came
 from Emily Bender (University of Washington), especially concerning the
 MRS construction and numeral expressions. Stephan Oepen (Universitetet i
-Oslo) contributed support on the grammar development environment,
-Japanese font encodings and inclusion of [ChaSen](/ChaSen). Ulrich
-Callmeier (acrolinx GmbH) contributed the requirements for letting the
-grammar run on his fast and efficient PET system. Akira Ohtani, Chikara
-Hashimoto ( Kobe Shoin Graduate School), Francis Bond, Sanae Fujita,
-Shigeko Nariyama and Takaaki Tanaka ( NTT Communication Science
-Laboratories - Machine Translation Research Group ) contributed grammar
-extensions, especially for verbal compounds and relative sentence
-constructions, and many lexicon entries.
+Oslo & CSLI Stanford) contributed support on the grammar development
+environment, Japanese font encodings and inclusion of [ChaSen](/ChaSen).
+Ulrich Callmeier (acrolinx GmbH) contributed the requirements for
+letting the grammar run on his fast and efficient PET system. Akira
+Ohtani, Chikara Hashimoto (Kobe Shoin Graduate School), Francis Bond,
+Sanae Fujita, Shigeko Nariyama and Takaaki Tanaka (NTT Communication
+Science Laboratories - Machine Translation Research Group) contributed
+grammar extensions, especially for verbal compounds and relative
+sentence constructions, and many lexicon entries.
 
--   NEW: A presentation explaining grammar fundamentals can be
-    downloaded (<http://www.delph-in.net/jacy/JACY-basics.ppt>,
-    <http://www.delph-in.net/jacy/JACY-basics.pdf>).
+A presentation explaining grammar fundamentals can be downloaded
+(<http://www.delph-in.net/jacy/jacy.pdf>).
 
-DOWNLOAD THE GRAMMAR( version of 2004-01-27):
+DOWNLOAD THE GRAMMAR (version of 2004-01-27):
 <http://www.delph-in.net/jacy/japanese.tar.gz>
 
 The following license applies to the JACY grammar:
 
-Copyright (c) 1997-2004 Melanie Siegel, Emily Bender, Stephan Oepen
-
-Permission is hereby granted, free of charge, to any person obtaining a
-copy of this software, to deal in the Software without restriction,
-including without limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of the Software, and
-to permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
--   The above copyright notice and this permission notice shall be
-    included in all copies or substantial portions of the Software.
-
-You may modify your copy or copies of the grammar or any portion of it,
-thus forming a work based on the grammar, and copy and distribute such
-modifications or work under the terms described above, provided that you
-also meet all of these conditions:
-
-a\) You must cause the modified files to carry prominent notices stating
-that you changed the files and the date of any change.
-
-b\) You must cause any work that you distribute or publish, that in
-whole or in part contains or is derived from the grammar or any part
-thereof, to be licensed as a whole at no charge to all third parties
-under the terms of this License.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+-   Copyright (c) 1997-2004 Melanie Siegel, Emily Bender, Stephan Oepen
+    Permission is hereby granted, free of charge, to any person
+    obtaining a copy of this software, to deal in the Software without
+    restriction, including without limitation the rights to use, copy,
+    modify, merge, publish, distribute, sublicense, and/or sell copies
+    of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions: The above
+    copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software. You may modify your
+    copy or copies of the grammar or any portion of it, thus forming a
+    work based on the grammar, and copy and distribute such
+    modifications or work under the terms described above, provided that
+    you also meet all of these conditions: a) You must cause the
+    modified files to carry prominent notices stating that you changed
+    the files and the date of any change. b) You must cause any work
+    that you distribute or publish, that in whole or in part contains or
+    is derived from the grammar or any part thereof, to be licensed as a
+    whole at no charge to all third parties under the terms of this
+    License. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+    KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+    WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+    NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+    BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+    ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+    CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
 
 It would be nice if you'd give me a short feedback about the usage of
 the grammar. I could also offer to write email, when there is a new
@@ -132,14 +125,14 @@ emacs window.
 If you have any questions, please write an email to:
 <siegel.melanie@gmail.com>
 
-**Using JACY with itsdb**
+# Using JACY with \[incr tsdb()\]
 
 Install itsdb, following the instructions in the manual.
 
 The latest version of JACY and versions of itsdb later than 2003-05-20
 should work as is with Japanese.
 
-M-x tsdb
+      M-x itsdb
 
 Note: Japanese test sentences should be in euc-jp.
 
@@ -165,7 +158,7 @@ during the import from text file function (this does not work on
 versions older than 2003-06),
 
 There is an example of
-user-fns.lsp' for JaCY that enables the \*tsdb-preprocessing-hook\*, when \[incr tsdb()\] is loaded \_before\_ the grammar. (You could also set this in \~/.tsdbrc',
+user-fns.lsp' for JaCY that enables the \*tsdb-preprocessing-hook\*, when \[incr tsdb()\] is loaded \_before\_ the grammar. (You could also set this in \~/.tsdbrc\`,
 but then it would affect everything you do, no matter which grammar was
 used.)
 
