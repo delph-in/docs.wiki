@@ -1,4 +1,4 @@
-# The JACY Grammar
+# Overview
 
 The Jacy grammar is a broad-coverage linguistically precise grammar of
 Japanese. It is based on the HPSG formalism with MRS semantics. LKB is
@@ -33,8 +33,11 @@ sentence constructions, and many lexicon entries.
 A presentation explaining grammar fundamentals can be downloaded
 (<http://www.delph-in.net/jacy/jacy.pdf>).
 
-DOWNLOAD THE GRAMMAR (version of 2004-01-27):
-<http://www.delph-in.net/jacy/japanese.tar.gz>
+# Download and Licensing
+
+Regular snapshots of all grammar source files are made available for
+\[<http://www.delph-in.net/jacy/japanese.tar.gz> download\] (version of
+2005-12-21).
 
 The following license applies to the JACY grammar:
 
@@ -46,28 +49,33 @@ The following license applies to the JACY grammar:
     of the Software, and to permit persons to whom the Software is
     furnished to do so, subject to the following conditions: The above
     copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software. You may modify your
-    copy or copies of the grammar or any portion of it, thus forming a
-    work based on the grammar, and copy and distribute such
-    modifications or work under the terms described above, provided that
-    you also meet all of these conditions: a) You must cause the
-    modified files to carry prominent notices stating that you changed
-    the files and the date of any change. b) You must cause any work
-    that you distribute or publish, that in whole or in part contains or
-    is derived from the grammar or any part thereof, to be licensed as a
-    whole at no charge to all third parties under the terms of this
-    License. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
-    KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
-    WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-    NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
-    BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
-    ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-    CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE.
+    copies or substantial portions of the Software.
+
+<!-- -->
+
+-   You may modify your copy or copies of the grammar or any portion of
+    it, thus forming a work based on the grammar, and copy and
+    distribute such modifications or work under the terms described
+    above, provided that you also meet all of these conditions: a) You
+    must cause the modified files to carry prominent notices stating
+    that you changed the files and the date of any change. b) You must
+    cause any work that you distribute or publish, that in whole or in
+    part contains or is derived from the grammar or any part thereof, to
+    be licensed as a whole at no charge to all third parties under the
+    terms of this License. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT
+    WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+    TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+    PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+    COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+    ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+    OR OTHER DEALINGS IN THE SOFTWARE.
 
 It would be nice if you'd give me a short feedback about the usage of
 the grammar. I could also offer to write email, when there is a new
 version available.
+
+# Using the Grammar
 
 Here are some instructions on how to install and run the grammar. Thanks
 to Francis Bond, Stephan Oepen, Atsuko Shimada, Ulrich Callmeier and
@@ -207,10 +215,12 @@ The preprocessor calls a function defined in usr-fns.lisp that runs
 chasen on the input, the combination of "-yy" "-default-les" takes the
 output and produces default lexical types for unknown words.
 
-References Siegel, Melanie and Emily M. Bender (2002): Efficient Deep
-Processing of Japanese. In Proceedings of the 3rd Workshop on Asian
-Language Resources and International Standardization. Coling 2002
-Post-Conference Workshop. Taipei, Taiwan.
+# References
+
+Siegel, Melanie and Emily M. Bender (2002): Efficient Deep Processing of
+Japanese. In Proceedings of the 3rd Workshop on Asian Language Resources
+and International Standardization. Coling 2002 Post-Conference Workshop.
+Taipei, Taiwan.
 
 Oepen, Stephan, Emily M. Bender, Uli Callmeier, Dan Flickinger and
 Melanie Siegel (2002): Parallel Distributed Grammar Engineering for
