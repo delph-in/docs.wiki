@@ -35,7 +35,6 @@ Sample MAF header:
        <creator>LKB</creator>
        <created>12:11:43 12/12/2005 (UTC)</created>
       ...
-     </maf>
 
 The standoff annotations are grounded via &lt;token/&gt; elements. A
 &lt;token/&gt; element anchors annotations to a contiguous span of text,
