@@ -31,7 +31,8 @@ grammar extensions, especially for verbal compounds and relative
 sentence constructions, and many lexicon entries.
 
 A presentation explaining grammar fundamentals can be downloaded
-(<http://www.delph-in.net/jacy/jacy.pdf>).
+(<http://www.delph-in.net/jacy/jacy.pdf>). There is some on-line
+documentation available at [JacyDoc](JacyDoc).
 
 # Download and Licensing
 
