@@ -252,7 +252,7 @@ to link the xml parser against the icu libraries.
 
 For **debian** and derivatives this means:
 
-    apt-get install sudo apt-get install libxercesicu25 
+    apt-get install sudo apt-get install libxercesicu25 icu
 
 rather than:
 
