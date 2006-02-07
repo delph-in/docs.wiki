@@ -1,19 +1,25 @@
-These are the valencies currently used in JACY:
+These are the main verb valencies currently used in JACY (2006-02-07):
 
-|            |      |      |               |      |      |      |
-|------------|------|------|---------------|------|------|------|
-| TYPE       | ARG1 | OBL1 | ARG2          | OBL2 | ARG3 | OBL3 |
-| intrans    | が   | 1    |               |      |      |      |
-| to-intrans | と   | 0    |               |      |      |      |
-| v1         | が   | 1    | を            | 0    |      |      |
-| v1a        | が   | 1    | を            | 1    |      |      |
-| v2         | が   | 1    | に            | 0    |      |      |
-| v2a        | が   | 1    | に/と         | 1    |      |      |
-| v3         | が   | 1    | と            | 1    |      |      |
-| v4         | が   | 1    | を            | 0    | に   | 0    |
-| v5         | が   | 1    | と            | 0    |      |      |
-| v5a        | が   | 1    | と            | 1    |      |      |
-| v6         | が   | 1    | に/と         | 0    |      |      |
-| v7         | が   | 1    | を            | 0    | と   | 1    |
-| v8         | が   | 1    | noun argument | 1    |      |      |
-| mental     | が   | 1    | が/を         | 0    |      |      |
+|                           |        |     |        |     |       |     |                        |
+|---------------------------|--------|-----|--------|-----|-------|-----|------------------------|
+| VALENCE                   | ARG1   | OBL | ARG2   | OBL | ARG3  | OBL | Example                |
+| cop-id\_transitive        | が/COP |     | NOUN   | \+  |       |     | だ, です、で は ない   |
+| cop-stem\_transitive      | が     |     | NA-ADJ | \+  |       |     | だ, です、で は ない   |
+| cop\_transitive           | が     |     | COP    | \+  |       |     | だ, な                 |
+| intransitive              | が     |     |        |     |       |     | 歯みがき\[する\], 座る |
+| ga-ni\_transitive         | が     |     | に     |     |       |     | 絡まる                 |
+| ga-to-ni\_transitive1     | が     |     | と/に  |     |       |     | 似る                   |
+| ga-to-ni\_transitive2     | が     |     | と/に  | \+  |       |     | なる, 成る、 為る      |
+| ga-to\_transitive1        | が     |     | と     | \+  |       |     | 考える                 |
+| ga-to\_transitive2        | が     |     | と     |     |       |     | 思う, 確認\[する\]     |
+| ga-wo\_transitive         | が     |     | を     |     |       |     | 飲食, 食べる           |
+| ga-wo-toni-ditransitive   | が     |     | を     |     | と/に |     | 題する, 略する         |
+| ditransitive              | が     |     | を     |     | に    |     | 提供\[する\], 頼む     |
+| mental\_state\_transitive | に/が  |     | が/を  |     |       |     | 信じる, 分かる         |
+| naru\_adv\_transitive     | が     |     | ADV    |     |       |     | なる, 成る、 為る      |
+| suru\_adv\_ditransitive   | が     |     | を     |     | ADV   | \+  | する, なさる           |
+| suru\_noun\_ditransitive  | が     |     | を     |     | に/と | \+  | する, なさる           |
+| to\_intransitive-opt      | と     |     |        |     |       |     | \[と\]いう             |
+| sbj-narg\_transitive      | が     |     | NOUN   | \+  |       |     | かかる                 |
+
+They can also be found in Documentation/transitivity.
