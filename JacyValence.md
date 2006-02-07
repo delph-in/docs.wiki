@@ -1,25 +1,37 @@
 These are the main verb valencies currently used in JACY (2006-02-07):
 
-|                           |        |     |        |     |       |     |                        |
-|---------------------------|--------|-----|--------|-----|-------|-----|------------------------|
-| VALENCE                   | ARG1   | OBL | ARG2   | OBL | ARG3  | OBL | Example                |
-| cop-id\_transitive        | が/COP |     | NOUN   | \+  |       |     | だ, です、で は ない   |
-| cop-stem\_transitive      | が     |     | NA-ADJ | \+  |       |     | だ, です、で は ない   |
-| cop\_transitive           | が     |     | COP    | \+  |       |     | だ, な                 |
-| intransitive              | が     |     |        |     |       |     | 歯みがき\[する\], 座る |
-| ga-ni\_transitive         | が     |     | に     |     |       |     | 絡まる                 |
-| ga-to-ni\_transitive1     | が     |     | と/に  |     |       |     | 似る                   |
-| ga-to-ni\_transitive2     | が     |     | と/に  | \+  |       |     | なる, 成る、 為る      |
-| ga-to\_transitive1        | が     |     | と     | \+  |       |     | 考える                 |
-| ga-to\_transitive2        | が     |     | と     |     |       |     | 思う, 確認\[する\]     |
-| ga-wo\_transitive         | が     |     | を     |     |       |     | 飲食, 食べる           |
-| ga-wo-toni-ditransitive   | が     |     | を     |     | と/に |     | 題する, 略する         |
-| ditransitive              | が     |     | を     |     | に    |     | 提供\[する\], 頼む     |
-| mental\_state\_transitive | に/が  |     | が/を  |     |       |     | 信じる, 分かる         |
-| naru\_adv\_transitive     | が     |     | ADV    |     |       |     | なる, 成る、 為る      |
-| suru\_adv\_ditransitive   | が     |     | を     |     | ADV   | \+  | する, なさる           |
-| suru\_noun\_ditransitive  | が     |     | を     |     | に/と | \+  | する, なさる           |
-| to\_intransitive-opt      | と     |     |        |     |       |     | \[と\]いう             |
-| sbj-narg\_transitive      | が     |     | NOUN   | \+  |       |     | かかる                 |
+|                              |        |     |        |     |       |     |                        |
+|------------------------------|--------|-----|--------|-----|-------|-----|------------------------|
+| VALENCE                      | ARG1   | OBL | ARG2   | OBL | ARG3  | OBL | Example                |
+| cop-id\_transitive           | が/COP |     | NOUN   | \+  |       |     | だ, です、で は ない   |
+| cop-stem\_transitive         | が     |     | NA-ADJ | \+  |       |     | だ, です、で は ない   |
+| cop\_transitive              | が     |     | COP    | \+  |       |     | だ, な                 |
+| intransitive                 | が     |     |        |     |       |     | 歯みがき\[する\], 座る |
+| ga-ni\_transitive            | が     |     | に     |     |       |     | 絡まる                 |
+| ga-to-ni\_transitive1        | が     |     | と/に  |     |       |     | 似る                   |
+| ga-to-ni\_transitive2        | が     |     | と/に  | \+  |       |     | なる, 成る、 為る      |
+| ga-to\_transitive1           | が     |     | と     | \+  |       |     | 考える                 |
+| ga-to\_transitive2           | が     |     | と     |     |       |     | 思う, 確認\[する\]     |
+| ga-wo\_transitive            | が     |     | を     |     |       |     | 飲食, 食べる           |
+| ga-wo-toni-ditransitive      | が     |     | を     |     | と/に |     | 題する, 略する         |
+| ditransitive                 | が     |     | を     |     | に    |     | 提供\[する\], 頼む     |
+| mental\_state\_transitive    | に/が  |     | が/を  |     |       |     | 信じる, 分かる         |
+| naru\_adv\_transitive        | が     |     | ADV    |     |       |     | なる, 成る、 為る      |
+| suru\_adv\_ditransitive      | が     |     | を     |     | ADV   | \+  | する, なさる           |
+| suru\_noun\_ditransitive     | が     |     | を     |     | に/と | \+  | する, なさる           |
+| to\_intransitive-opt         | と     |     |        |     |       |     | \[と\]いう             |
+| sbj-narg\_transitive         | が     |     | NOUN   | \+  |       |     | かかる                 |
+| aspect\_transitive           | が     |     | S      | \+  |       |     | \[やり\]かねる         |
+| syn-vv-vbar-stem\_transitive | が     |     | を     |     | S     | \+  | \[やり\]まくる         |
 
-They can also be found in Documentation/transitivity.
+COP includes post-positions like "：".
+
+NOUN is a bare noun argument.
+
+NA-ADJ is a na-adjective (like きれい).
+
+ADV is an adverbial such as 美しし-く or きれい-に.
+
+S is a sentence argument.
+
+This information can also be found in Documentation/transitivity.
