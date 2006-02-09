@@ -23,6 +23,9 @@ These are the main verb valencies currently used in JACY (2006-02-07):
 | sbj-narg\_transitive         | が     |     | NOUN   | \+  |       |     | かかる                 |
 | aspect\_transitive           | が     |     | V      | \+  |       |     | \[やり\]かねる         |
 | syn-vv-vbar-stem\_transitive | が     |     | を     |     | V     | \+  | \[やり\]まくる         |
+| adj\_sc                      | が/COP |     |        |     |       |     | 美しい, 奇麗\[な\]     |
+| perspective\_transitive      | が     |     | に     |     | V     | \+  | \[あげる, 下さる       |
+| saturated                    | MOD    |     |        |     |       |     | たまたま               |
 
 COP includes post-positions like "：".
 
@@ -33,5 +36,7 @@ NA-ADJ is a na-adjective (like きれい).
 ADV is an adverbial such as 美しし-く or きれい-に.
 
 V is a predicate argument (VP or S).
+
+MOD is the predicate modified by an adverb.
 
 This information can also be found in Documentation/transitivity.
