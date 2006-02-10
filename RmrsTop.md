@@ -6,3 +6,5 @@ implemented MRS and RMRS support in the LKB and other DELPHIN tools, as
 well as the use of RMRS with shallow processors.
 
 These pages are very much under development: additions would be welcome.
+
+RMRS defines a list of coarse POS distinctions: [RmrsPos](RmrsPos).
