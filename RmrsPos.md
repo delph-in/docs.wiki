@@ -1,16 +1,17 @@
 These are the POS labels in the RMRS.
 
-|        |                                                         |
-|--------|---------------------------------------------------------|
-| n := u | verb                                                    |
-| v := u | noun                                                    |
-| a := u | adjective or adverb (i.e. supertype of j and r)         |
-| j := a | adjective                                               |
-| r := a | adverb                                                  |
-| s := n | verbal noun (used in Japanese and Korean)               |
-| s := v |                                                         |
-| c := u | conjunction                                             |
-| p := u | preposition                                             |
-| q := u | quantifier (needs to be distinguished for scoping code) |
-| x := u | other closed class                                      |
-| u      | unknown                                                 |
+|        |                                                         |                |
+|--------|---------------------------------------------------------|----------------|
+| Label  | Explanation                                             | Example        |
+| n := u | verb                                                    | *banana\_n\_1* |
+| v := u | noun                                                    |                |
+| a := u | adjective or adverb (i.e. supertype of j and r)         |                |
+| j := a | adjective                                               |                |
+| r := a | adverb                                                  |                |
+| s := n | verbal noun (used in Japanese and Korean)               |                |
+| s := v |                                                         |                |
+| c := u | conjunction                                             |                |
+| p := u | preposition                                             |                |
+| q := u | quantifier (needs to be distinguished for scoping code) |                |
+| x := u | other closed class                                      |                |
+| u      | unknown                                                 |                |
