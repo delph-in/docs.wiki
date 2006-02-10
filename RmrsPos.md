@@ -3,8 +3,8 @@ These are the POS labels in the RMRS.
 |        |                                                         |                |
 |--------|---------------------------------------------------------|----------------|
 | Label  | Explanation                                             | Example        |
-| n := u | verb                                                    | *banana\_n\_1* |
-| v := u | noun                                                    |                |
+| n := u | noun                                                    | *banana\_n\_1* |
+| v := u | verb                                                    |                |
 | a := u | adjective or adverb (i.e. supertype of j and r)         |                |
 | j := a | adjective                                               |                |
 | r := a | adverb                                                  |                |
