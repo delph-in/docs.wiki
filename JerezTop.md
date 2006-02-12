@@ -3,12 +3,17 @@
 This page contains some information about the Delph-in developers
 meeting to be held in Jerez 2006-02.
 
-Date:: February 20--24, 2006
+Date  
+February 20--24, 2006
 
-Place:: \[<http://www.jandalos.com/Jerez_EN/hotel.html> Hotel los
-Jandalos Jerez\]
+Place  
+\[<http://www.jandalos.com/Jerez_EN/hotel.html> Hotel los Jandalos
+Jerez\]
 
-Cost:: There will be a 70 EUR fee to cover workshop expenses.
+Cost  
+There will be a 70 EUR fee to cover workshop expenses.
+
+[TableOfContents](/TableOfContents)
 
 ## Proposed Timetable
 
@@ -21,10 +26,15 @@ Cost:: There will be a 70 EUR fee to cover workshop expenses.
 | Thursday  | Large Lexicons | Free hacking      |
 | Friday    | Free hacking   | Sharing Results   |
 
+## Topics
+
 ### MT
 
-Goal - get J-E running on the Lingo branch. People - Stephan, Ann,
-Francis
+Goal  
+get J-E running on the Lingo branch.
+
+People  
+Stephan, Ann, Francis
 
 ### What's new
 
