@@ -38,53 +38,71 @@ Stephan, Ann, Francis
 
 ### What's new
 
-BRIEF (10-20 minute) intros of new stuff Eric - RMRS2sql, ontology,
-packaging FCB - parse ranking, Itsdb perl modules, Cabocha RMRS TT -
-Chasen PIC Ben - MAF ?
+BRIEF (10-20 minute) intros of new stuff (maybe these should be part of
+the other sessions)
+
+-   Eric - RMRS2sql, ontology, packaging
+-   FCB - parse ranking, Itsdb perl modules, Cabocha RMRS
+-   TT - Chasen PIC
+-   Ben - MAF
+-   Ulrich - latest HoG
+-   Stephan Parse/Ranking
 
 ### Preprocessors
 
-People - Ben, Ann, Stephan, Ulrich Consolidation - MAF/PIC/YY/SPPP
-\*preprocessors\*
+Goal  
+one usable, general preprocessor, supported in LKB, PET, iTSDB
 
--   \- getting the same results with/without \[incr tsdb()\]
-
-LKB - unknown words? Characterization Passing information through
+People  
+\- Ben, Ann, Stephan, Ulrich
 
 ### PET bug squashing/LKB harmonization
 
-Goal: squash them
+Goal  
+squash bugs, merge branches if possible, 64 bit if possible
 
--   merge branches if possible 64 bit if possible
+People  
+Bernd, Eric, Stephan
 
-People: Bernd, Eric, Stephan
+Bugs:
 
-Bugs: flop slowness MMAP 2.6 kernels punctuation gcc 4.0 64bit (ECL &gt;
-0.9e) mrs.system synchronization
+-   flop slowness
+
+-   MMAP
+
+-   2.6 kernels
+
+-   punctuation
+
+-   gcc 4.0
+
+-   64bit (ECL &gt; 0.9e)
+
+-   mrs.system synchronization
+
+Should also get Eric CVS access
 
 ### Parse Ranking
 
-Goal - allow cheap to use the new models \* incorporating more
-sophisticated scoring models In both lkb and pet
+Goal  
+allow cheap to use the new models
 
 ### Large Lexicons
 
-Goal - allow efficient use of large lexicons \* efficiency with large
-lexicons, PET interface to an SQL database
+Goal  
+allow efficient use of large lexicons
 
 ### Enhancements
 
-Goal: discuss and set priorities
+Goal  
+discuss and set priorities
 
--   PET Generation
--   PET Transfer
--   shared configuration between LKB/PET(/ACE?) - e.g., the quick check
-    paths, punctuation characters, ...
--   packaging (.deb, .rpm)
--   integration with testing tools, test environments
-    -   \- utool, ANT/HoG
--   cheap server mode
--   swig modules
+### Still More
+
+-   Encoding
+-   Automatic Documentation
+
+## Detailed Ideas
 
 -&gt; Preprocessors
 
