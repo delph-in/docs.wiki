@@ -280,7 +280,7 @@ from Copestake (2002).
 
 ## Directory for LKB Temporary Files
 
-These details can be ignored by most users.
+These details can be ignored by most non-Windows users.
 
 The LKB requires some temporary files be created for lexicon handling
 (unless you use the [LkbLexDb](/LkbLexDb), which is recommended for
