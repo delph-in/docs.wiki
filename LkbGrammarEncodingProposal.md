@@ -1,11 +1,11 @@
 -   1\. **(Ensure Lisp/LKB reads grammar files using correct encoding)**
 
-    -   In grammar's global.lsp use a Lisp function or macro to set the
-        character encoding. Something like (grammar-encoding "utf-8") or
-        (set-coding-system utf-8) at the start of the script file.
+    -   In grammar's global.lsp use the set-coding-system macro to set
+        the character encoding. Eg. (set-coding-system utf-8) at the top
+        of the file.
 
-    -   if running Allegro something like the following will then be
-        executed (setf excl:\*locale\* (excl::find-locale ".utf8"))
+    -   if running Allegro the following will then be executed
+        (setf excl:\*locale\* (excl::find-locale ".utf8"))
 
     -   ISSUES: *canonical encoding (take from Emacs?), mapping into
         encoding names used by specific Lisps, Lisp function
