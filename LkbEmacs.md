@@ -17,8 +17,10 @@ sub-process to *emacs* (so as to compile the LKB source code).
 # About emacs
 
 See \[<http://www.gnu.org/software/emacs/emacs.html> Gnu emacs\] or
-\[<http://www.xemacs.org/> Xemacs\] which give information and download
-instructions. Note that these notes concern Gnu emacs.
+\[<http://www.xemacs.org/> Xemacs\] (or
+<http://www.cs.iupui.edu/~n241/faqs/faq0.html> for Windows users) which
+give information and download instructions. Note that these notes
+concern Gnu emacs.
 
 # After you have emacs installed
 
