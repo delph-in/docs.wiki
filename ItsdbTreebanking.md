@@ -14,5 +14,3 @@
 -   [/ItsdbModeling](ItsdbTreebanking_ItsdbModeling)
 
     -   Creating and scoring stochastic models
-
--   [/ItsdbTrouble](ItsdbTreebanking_ItsdbTrouble)
