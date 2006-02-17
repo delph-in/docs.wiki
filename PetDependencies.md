@@ -127,9 +127,8 @@ work well. Earlier versions (starting from 0.9b) seemed to sufficient
 too, although there still is non-trivial variation in how the library is
 built and what needs to be done to sucessfully link it into cheap. Thus,
 we strongly recommend the use of ECL 0.9e. With the one exception of the
-(apparently) mandatory --with-cmuformat option, ECL configures and
-builds straightforwardly. The following worked for me (on stock FC1 and
-RH9):
+**mandatory** --with-cmuformat option, ECL configures and builds
+straightforwardly. The following worked for me (on stock FC1 and RH9):
 
       ./configure --prefix=/lingo/local --with-cmuformat
       make
@@ -138,6 +137,15 @@ RH9):
 See the remarks on installation into system directories above. As with
 the other external libraries, the value of --prefix when building ECL
 must later be used as the ECLROOT variable in PET Makefile settings.
+
+After compiling ECL you must create the file rmrs.h which is needed to
+build PET. One way to do this is to chdir to your LKB root directory and
+then run the following:
+
+    ( echo "(load \"src/general/loadup.lisp\")"; echo "(compile-system \"mrs\" :force t
+    )"; ) | ecl
+    rm include/rmrs.h
+    ln -s mrs.h include/rmrs.h
 
 # Boost C++ Libraries
 
