@@ -66,7 +66,7 @@ Bernd, Eric, Stephan
 
 Bugs:
 
--   flop slowness
+-   flop slowness **fixed** --- check accuracy
 
 -   MMAP
 
@@ -76,7 +76,7 @@ Bugs:
 
 -   gcc 4.0
 
--   64bit (ECL &gt; 0.9e)
+-   64bit (ECL &gt; 0.9e) **almost fixed**
 
 -   mrs.system synchronization
 
@@ -97,10 +97,18 @@ allow efficient use of large lexicons
 Goal  
 discuss and set priorities
 
+### (Automated) Testing
+
+-   See also [LisbonTestingDiscussion](LisbonTestingDiscussion)
+
 ### Still More
 
 -   Encoding
 -   Automatic Documentation
+-   ITSDB robustness/flexibility
+    -   \- continue treebanking even if parses fail to unify (just warn
+        and lose that parse) - restart cheap if it dies - handling
+        different parsers (e.g. Cabocha2RMRS)
 
 ## Detailed Ideas
 
