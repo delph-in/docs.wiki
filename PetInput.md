@@ -175,6 +175,9 @@ A simple example input is given below:
       </w>
      </pet-input-chart>
 
+\[note: the two empty lines at the end of the input file appear
+necessary when piping data into PET using the above command\]
+
 The input is broken up into tokens &lt;w&gt;...&lt;/w&gt;, which must
 have unique **id**s. Each token gives its start (cstart) and end (cend)
 character position. It can also include a pos element, with the tag and
