@@ -44,24 +44,24 @@ lattice-oriented YY input mode.
 
 As of February 2005, PET distributions still somewhat reflect its
 development history, and there are three branches of source code (in
-principle) available to users: the *main*
-\[<http://www.dfki.de/~kiefer/pet-0.99.7.tar.gz> branch\] (maintained by
-Bernd) is the current head revision and includes all of the latest code
-additions; a branch called *stable* preserves the state of the world as
-of November 2003 (for the transitory phase); and a branch called *oe*
-(maintained by Stephan) provides some conservative extensions over
-*stable* but does not include any of the more recent additions. Source
-\[<http://www.delph-in.net/ftp/pet/> snapshots\] of the latter two
-branches are available, but users are encouraged to migrate to the
-*main* revision. We plan to further consolidate branches and eventually
-have all PET users work off the head revision. For the time being,
-development of the German and Japanese grammars is against the *main*
-version of PET already, while the ERG continues to be developed on the
-*oe* branch for a little while; although, in principle, all versions
-implement the same formalism, individual grammars may take advantage of
-facilities only available in specific PET revisions. Hence, we suggest
-users choose appropriately, but encourage all new users (of grammars
-other than the ERG) to start off from the *main* branch. The
+principle) available to users: the
+\[<http://www.dfki.de/~kiefer/pet-0.99.10.tar.gz> main\] branch
+(maintained by Bernd) is the current head revision and includes all of
+the latest code additions; a branch called *stable* preserves the state
+of the world as of November 2003 (for the transitory phase); and a
+branch called *oe* (maintained by Stephan) provides some conservative
+extensions over *stable* but does not include any of the more recent
+additions. Source \[<http://www.delph-in.net/ftp/pet/> snapshots\] of
+the latter two branches are available, but users are encouraged to
+migrate to the *main* revision. We plan to further consolidate branches
+and eventually have all PET users work off the head revision. For the
+time being, development of the German and Japanese grammars is against
+the *main* version of PET already, while the ERG continues to be
+developed on the *oe* branch for a little while; although, in principle,
+all versions implement the same formalism, individual grammars may take
+advantage of facilities only available in specific PET revisions. Hence,
+we suggest users choose appropriately, but encourage all new users (of
+grammars other than the ERG) to start off from the *main* branch. The
 descriptions of individual revisions provide more detailed information
 on [PetEvolution](PetEvolution) at the source code level.
 
@@ -89,11 +89,20 @@ MRS code), although these configurations have not been tested for quite
 some time. See the compile-time parameters -DICU, -DTSDBAPI, and -DECL).
 
 The current *main* source branch uses GNU autoconf and hence requires
-less manual configuration than earlier versions. For the *oe* branch, in
-order to compile the cheap parser executable, editing the Makefile in
-the cheap/ sub-directory will be needed. Near the top of the file are
-three variables that need to be adjusted to reflect the installation
-directories for [PetDependencies](PetDependencies) packages, e.g.
+less manual configuration than earlier versions. Call the configure
+script as follows:
+
+     ./configure --with-tsdb=~/lkb --with-eclmrs=/usr/local --with-icu=/usr/local --with-xml=/usr/local --with-mrsdir=~/lkb/
+
+Configure should tell you whether all the necessary libraries can be
+found, and then you can compile flop and cheap with make. There is no
+need for a seperate make mrs.
+
+For the *oe* branch, in order to compile the cheap parser executable,
+editing the Makefile in the cheap/ sub-directory will be needed. Near
+the top of the file are three variables that need to be adjusted to
+reflect the installation directories for
+[PetDependencies](PetDependencies) packages, e.g.
 
       #
       # site-specific directory settings
@@ -121,15 +130,6 @@ compiling cheap itself:
 The latter step should result in a dynamically-linked binary cheap that
 implements the PET run-time parser.
 
-The equivalent configuration for the *main* branch would be to call
-configure as follows:
-
-     ./configure --with-tsdb=/home/oe/src/delphin/lkb --with-eclmrs=/usr/local --with-icu=/usr/local
-
-Configure should tell you whether all the necessary libraries can be
-found, and then you can compile cheap itself with make. There is no need
-for a seperate make mrs.
-
 # Running PET
 
 The PET software has been used in a range of projects (and one
@@ -150,3 +150,27 @@ as a processing client to the \[incr tsdb()\]
 parameters are controlled from within the \[incr tsdb()\] environment.
 
 # Tips and Tricks
+
+The PET build process attempts to set appropriate mmap setting for your
+architecture. However, this automation is not always successful. If on
+running flop or cheap you get an error message like
+
+    alloc: no space (up = b7f35000d, down = b7f35000d)
+    terminate called after throwing an instance of 'tError'
+    Aborted
+
+then you should try changing your mmap settings, followed by
+recompilation. If you look in common/chunk-alloc.cpp, you will find a
+section like:
+
+    #define _MMAP_ANONYMOUS
+    #define _CORE_LOW  0x50000000
+    #define _CORE_HIGH 0xbf429fff
+    #define _MMAP_DOWN
+
+On my IBM T41 laptop running SuSE 9.2 the settings below work. But trial
+and error may be necessary!
+
+    #define _MMAP_ANONYMOUS
+    #define _CORE_LOW  0x50000000
+    #define _CORE_HIGH 0xbff00000
