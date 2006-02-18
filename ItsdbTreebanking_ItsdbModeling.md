@@ -3,10 +3,11 @@
 ## Training a Scoring Model
 
 If you have treebanked a profile, and have Rob Malouf's
-\[<http://bulba.sdsu.edu/malouf/software/maxent.tar.gz>
-[MaxEnt](/MaxEnt) package\] (in particular the program estimate)
-installed, then you can train a scoring model which PET
-([PetTop](PetTop)) can use.
+\[<http://tadm.sourceforge.net/> TADM: Toolkit for Advanced
+Discriminative Modeling\], in particular the program tadm installed,
+then you can train a scoring model which PET ([PetTop](PetTop)) can use.
+This used to be called estimate from
+\[<http://bulba.sdsu.edu/malouf/software/maxent.tar.gz> Maxent\].
 
 Select the treebanked profile (left-click), or profiles (click in the
 radio buttons) and then select *Trees \| Train* from the menus. It will
