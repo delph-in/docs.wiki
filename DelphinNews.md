@@ -14,8 +14,9 @@
     defines a procedure for selective enumeration of n-best results, and
     presents an in-depth empirical evaluation.
 
--   AUG-06 The inaugural DELPH-IN meeting is held after HPSG-2005 in
-    Lisbon, Portugal. Over 30 participants attended the 3 day event.
+-   AUG-06 The inaugural DELPH-IN meeting is held after
+    \[<http://hpsg2005.di.fc.ul.pt/> HPSG-2005\] in Lisbon, Portugal.
+    Almost 40 participants attended the 3 day event.
 
 -   OCT-04 The \[<http://www.project-deepthought.net/> Deep-Thought
     Consortium\] holds its Final Project Review in Lido di Camaiore
