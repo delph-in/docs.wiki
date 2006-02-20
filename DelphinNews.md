@@ -1,4 +1,5 @@
--   FEB-06 Delphin Developers Meeting (Jerez, Spain)
+-   FEB-06 \[<http://wiki.delph-in.net/moin/JerezTop> Delphin Developers
+    Meeting\] (Jerez, Spain)
 
 -   AUG-06 Inaugural Delphin Meeting (Lisbon, Portugal)
 
