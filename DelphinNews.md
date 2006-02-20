@@ -6,13 +6,13 @@
     IJCNLP-05\]), DELPH-IN members organize the 6th International
     Workshop on Linguistically Interpreted Corpora
     (\[<http://www.delph-in.net/events/05/linc/> LINC-2005\]) in Jeju
-    (Switzerland). At the same conference, John Carroll and Stephan
-    Oepen receive the IJCNLP Best Paper award for their joint work on
-    the LOGON generation component. Their paper *High-Efficiency
-    Realization for a Wide-Coverage Unification Grammar* reviews a
-    series of novel algorithmic contributions to chart generation,
-    defines a procedure for selective enumeration of n-best results, and
-    presents an in-depth empirical evaluation.
+    (Korea). At the same conference, John Carroll and Stephan Oepen
+    receive the IJCNLP Best Paper award for their joint work on the
+    LOGON generation component. Their paper *High-Efficiency Realization
+    for a Wide-Coverage Unification Grammar* reviews a series of novel
+    algorithmic contributions to chart generation, defines a procedure
+    for selective enumeration of n-best results, and presents an
+    in-depth empirical evaluation.
 
 -   AUG-05 The inaugural DELPH-IN meeting is held after
     \[<http://hpsg2005.di.fc.ul.pt/> HPSG-2005\] in Lisbon, Portugal.
