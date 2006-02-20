@@ -28,14 +28,16 @@
     Hans Uszkoreit and Melanie Siegel), completes the integration of its
     \[<http://www.delph-in.net/hog/> Heart of Gold\] core architecture
     framework, an ensemble of ‘shallow’ and ‘deep’ NLP engines for
-    (currently) six major languages; see the on-line demonstration.
+    (currently) six major languages; see the
+    \[<http://www.delph-in.net/hog/> on-line\] demonstration.
 
--   AUG-04 As part of the 20th International Conference on Computational
-    Linguistics, DELPH-IN members organize the 5th International
-    Workshop on Linguistically Interpreted Corpora (LINC-04) in Geneva
-    (Switzerland). Reflecting the large number of high-quality
-    presentations at the workshop, the organizers prepare a follow-up
-    publication as a journal special issue.
+-   AUG-04 As part of the \[<http://www.issco.unige.ch/coling2004/> 20th
+    International Conference on Computational Linguistics\], DELPH-IN
+    members organize the 5th International Workshop on Linguistically
+    Interpreted Corpora (\[<http://www.coli.uni-sb.de/linc04/>
+    LINC-04\]) in Geneva (Switzerland). Reflecting the large number of
+    high-quality presentations at the workshop, the organizers prepare a
+    follow-up publication as a journal special issue.
 
 -   AUG-04 DELPH-IN members organize a workshop on Semantics in Grammar
     Engineering in conjunction with the 11th International Conference on
