@@ -3,28 +3,32 @@
 
 -   AUG-06 Inaugural Delphin Meeting (Lisbon, Portugal)
 
--   OCT-04 The Deep-Thought Consortium holds its Final Project Review in
-    Lido di Camaiore (Italy) and receives high acclaim for its Heart of
-    Gold integration and innovative applications; the project has used
-    and improved DELPH-IN resources and prepares to contribute
-    additional technology to the open-source repository. Following the
-    review, the consortium organizes a Roadmap Workshop on future
-    applications of hybrid text understanding with some 20 participants
-    from both academia and industry.
+-   OCT-04 The \[<http://www.project-deepthought.net/> Deep-Thought
+    Consortium\] holds its Final Project Review in Lido di Camaiore
+    (Italy) and receives high acclaim for its
+    \[<http://www.delph-in.net/hog/> Heart of Gold\] integration and
+    innovative applications; the project has used and improved DELPH-IN
+    resources and prepares to contribute additional technology to the
+    open-source repository. Following the review, the consortium
+    organizes a Roadmap Workshop on future applications of hybrid text
+    understanding with some 20 participants from both academia and
+    industry.
 
 -   SEP-04 As part of an on-going effort to harmonize distribution and
     documentation of DELPH-IN resources, the infrastructure relocates to
-    a new server provided by the Oslo University MT Research Group. New
-    services go on-line, including a unified mailing list manager,
-    concise web access statistics, and a
-    \[<http://wiki.delph-in.net/moin/> wiki forum\] for collaborative
-    publishing.
+    a new server provided by the Oslo University
+    \[<http://www.emmtee.net/> MT Research Group\]. New services go
+    on-line, including a unified \[<http://lists.delph-in.net/> mailing
+    list manager\], \[<http://traffic.delph-in.net/> concise web access
+    statistics\], and a \[<http://wiki.delph-in.net/moin/> wiki forum\]
+    for collaborative publishing.
 
--   SEP-04 The EU-funded Deep-Thought Consortium (coordinated at
-    Saarland University by Hans Uszkoreit and Melanie Siegel), completes
-    the integration of its Heart of Gold core architecture framework, an
-    ensemble of ‘shallow’ and ‘deep’ NLP engines for (currently) six
-    major languages; see the on-line demonstration.
+-   SEP-04 The EU-funded \[<http://www.project-deepthought.net/>
+    Deep-Thought Consortium\] (coordinated at Saarland University by
+    Hans Uszkoreit and Melanie Siegel), completes the integration of its
+    \[<http://www.delph-in.net/hog/> Heart of Gold\] core architecture
+    framework, an ensemble of ‘shallow’ and ‘deep’ NLP engines for
+    (currently) six major languages; see the on-line demonstration.
 
 -   AUG-04 As part of the 20th International Conference on Computational
     Linguistics, DELPH-IN members organize the 5th International
