@@ -14,7 +14,7 @@
     defines a procedure for selective enumeration of n-best results, and
     presents an in-depth empirical evaluation.
 
--   AUG-06 The inaugural DELPH-IN meeting is held after
+-   AUG-05 The inaugural DELPH-IN meeting is held after
     \[<http://hpsg2005.di.fc.ul.pt/> HPSG-2005\] in Lisbon, Portugal.
     Almost 40 participants attended the 3 day event.
 
@@ -54,9 +54,12 @@
     high-quality presentations at the workshop, the organizers prepare a
     follow-up publication as a journal special issue.
 
--   AUG-04 DELPH-IN members organize a workshop on Semantics in Grammar
-    Engineering in conjunction with the 11th International Conference on
-    Head-Driven Phrase Structure Grammar in Leuven (Belgium).
+-   AUG-04 DELPH-IN members organize a workshop on
+    \[<http://www.ccl.kuleuven.ac.be/hpsg2004/workshop.php> Semantics in
+    Grammar Engineering\] in conjunction with the 11th International
+    Conference on Head-Driven Phrase Structure Grammar
+    (\[<http://www.ccl.kuleuven.ac.be/hpsg2004/index.php> HPSG-2005\])
+    in Leuven (Belgium).
 
 -   SEP-03 As part of the Second International Workshop on Treebanks and
     Linguistic Theory, Stephan Oepen gives an invited overview
