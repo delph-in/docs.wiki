@@ -1,7 +1,21 @@
 -   FEB-06 \[<http://wiki.delph-in.net/moin/JerezTop> Delphin Developers
     Meeting\] (Jerez, Spain)
 
--   AUG-06 Inaugural Delphin Meeting (Lisbon, Portugal)
+-   OCT-05 As part of the Second International Joint Conference on
+    Natural Language Processing (\[<http://www.afnlp.org/IJCNLP05/>
+    IJCNLP-05\]), DELPH-IN members organize the 6th International
+    Workshop on Linguistically Interpreted Corpora
+    (\[<http://www.delph-in.net/events/05/linc/> LINC-2005\]) in Jeju
+    (Switzerland). At the same conference, John Carroll and Stephan
+    Oepen receive the IJCNLP Best Paper award for their joint work on
+    the LOGON generation component. Their paper *High-Efficiency
+    Realization for a Wide-Coverage Unification Grammar* reviews a
+    series of novel algorithmic contributions to chart generation,
+    defines a procedure for selective enumeration of n-best results, and
+    presents an in-depth empirical evaluation.
+
+-   AUG-06 The inaugural DELPH-IN meeting is held after HPSG-2005 in
+    Lisbon, Portugal. Over 30 participants attended the 3 day event.
 
 -   OCT-04 The \[<http://www.project-deepthought.net/> Deep-Thought
     Consortium\] holds its Final Project Review in Lido di Camaiore
