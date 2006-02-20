@@ -17,14 +17,14 @@ There will be a 70 EUR fee to cover workshop expenses.
 
 ## Proposed Timetable
 
-|           |                |                                  |
-|-----------|----------------|----------------------------------|
-|           | Morning        | Afternoon                        |
-| Monday    | MT             | What's new/ Joint Agenda Setting |
-| Tuesday   | Preprocessors  | PET bug squashing                |
-| Wednesday | Parse Ranking  | Free hacking                     |
-| Thursday  | Large Lexicons | Free hacking                     |
-| Friday    | Free hacking   | Sharing Results                  |
+|           |                   |                   |
+|-----------|-------------------|-------------------|
+|           | Morning           | Afternoon         |
+| Monday    | MT                | Automated Testing |
+| Tuesday   | Preprocessors     | PET bug squashing |
+| Wednesday | Parse Ranking     | API/Stand Off     |
+| Thursday  | MT/Large Lexicons | Free hacking      |
+| Friday    | Free hacking      | Sharing Results   |
 
 ## Topics
 
