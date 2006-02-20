@@ -20,7 +20,7 @@ There will be a 70 EUR fee to cover workshop expenses.
 |           |                            |                               |
 |-----------|----------------------------|-------------------------------|
 |           | Morning                    | Afternoon                     |
-| Monday    | MT                         | Automated Testing             |
+| Monday    | Agenda Setting             | Automated Testing/Delivery    |
 | Tuesday   | API/Standoff/Preprocessors | PET bug squashing             |
 | Wednesday | Parse Ranking              | API/Stand Off/Post processors |
 | Thursday  | MT/Large Lexicons          | Free hacking                  |
