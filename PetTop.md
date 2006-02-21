@@ -180,7 +180,7 @@ linux-distro. The above SuSE 9.2 setting also works under Ubuntu 5.10
 with kernel &gt;= 2.6.10 and has been tested on an IBM Thinkpad T42 and
 a Dell Precision 4100.
 
-=PET Bugs =
+# PET Bugs
 
 -   PET 0.99.11 + ECL 0.9h Compiler Warnings (GCC 4.0.2, Ubuntu 5.10)
 
