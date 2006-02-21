@@ -10,8 +10,7 @@ thus, control of system behavior).
 ## punctuation
 
 punctuation-characters, found in grammar.set are ignored by PET (removed
-from the input chart), at least for line-oriented input and one branch
-of YY-mode.
+from the input chart) for line-oriented input.
 
 An example of the punctuation-characters found in pet/japanese.set.
 
@@ -33,8 +32,9 @@ lkb/globals.lsp):
          #\fullwidth_comma #\ideographic_space
          #\katakana_middle_dot #\white_circle)))
 
-They are currently not removed from the xml input (pet-input-chart).
-This is probably a bug.
+They are not removed from the other input modes (yy-mode,
+pet-input-chart or MAF). They should be removed by the preprocessor that
+creates the YY/PIC/MAF if they are not needed.
 
 # Line-Oriented Input
 
