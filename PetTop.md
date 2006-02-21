@@ -180,11 +180,11 @@ linux-distro. The above SuSE 9.2 setting also works under Ubuntu 5.10
 with kernel &gt;= 2.6.10 and has been tested on an IBM Thinkpad T42 and
 a Dell Precision 4100.
 
-# PET 0.99.11 + ECL 0.9h Compiler Warnings
+=PET Bugs =
 
-GCC 4.0.2 under Ubuntu 5.10:
+-   PET 0.99.11 + ECL 0.9h Compiler Warnings (GCC 4.0.2, Ubuntu 5.10)
 
-\* 32-bit machine
+32-bit machine
 
     dag-tomabechi.cpp: In function ‘void dag_print_rec_safe(FILE*, dag_node*, int, bool, int)’:
     dag-tomabechi.cpp:1573: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
@@ -199,7 +199,7 @@ GCC 4.0.2 under Ubuntu 5.10:
     petmrs.c: In function ‘ecl_decode_string’:
     petmrs.c:36: warning: pointer targets in return differ in signedness
 
-\* 64-bit machine
+64-bit machine
 
     flop.cpp: In function ‘void mem_checkpoint(char*)’:
     flop.cpp:72: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘long unsigned int’
@@ -254,3 +254,6 @@ GCC 4.0.2 under Ubuntu 5.10:
     ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 6 has type ‘size_t’
     ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
     ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
+
+-   Can't find ecl.h on some 64-bit machines
+-   Can't find LKB source on some 64-bit machines
