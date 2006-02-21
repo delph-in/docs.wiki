@@ -48,7 +48,7 @@ the other sessions)
 -   Ulrich - latest HoG
 -   Stephan Parse/Ranking
 
-### Preprocessors
+### API/StandOff/Preprocessors
 
 Goal  
 one usable, general preprocessor, supported in LKB, PET, iTSDB
