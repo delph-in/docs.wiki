@@ -174,3 +174,83 @@ and error may be necessary!
     #define _MMAP_ANONYMOUS
     #define _CORE_LOW  0x50000000
     #define _CORE_HIGH 0xbff00000
+
+Mmap errors are likely kernel-specific, rather than tied to a particular
+linux-distro. The above SuSE 9.2 setting also works under Ubuntu 5.10
+with kernel &gt;= 2.6.10 and has been tested on an IBM Thinkpad T42 and
+a Dell Precision 4100.
+
+# PET 0.99.11 + ECL 0.9h Compiler Warnings
+
+GCC 4.0.2 under Ubuntu 5.10:
+
+\* 32-bit machine
+
+    dag-tomabechi.cpp: In function ‘void dag_print_rec_safe(FILE*, dag_node*, int, bool, int)’:
+    dag-tomabechi.cpp:1573: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
+    dag-tomabechi.cpp:1574: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
+    dag-tomabechi.cpp: In function ‘dag_node* dag_expand_rec(dag_node*)’:
+    dag-tomabechi.cpp:1710: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
+    dag-tomabechi.cpp: In function ‘bool dag_valid_rec(dag_node*)’:
+    dag-tomabechi.cpp:1744: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
+    dag-tomabechi.cpp:1752: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
+    dag-tomabechi.cpp:1769: warning: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘long int’
+
+    petmrs.c: In function ‘ecl_decode_string’:
+    petmrs.c:36: warning: pointer targets in return differ in signedness
+
+\* 64-bit machine
+
+    flop.cpp: In function ‘void mem_checkpoint(char*)’:
+    flop.cpp:72: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘long unsigned int’
+    flop.cpp:72: 警告: format ‘%d’ expects type ‘int’, but argument 4 has type ‘long unsigned int’
+
+    full-form.cpp: In function ‘void read_morph(std::string)’:
+    full-form.cpp:202: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
+
+    ../common/chunk-alloc.cpp: In member function ‘void chunk_allocator::print_check()’:
+    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 2 has type ‘size_t’
+    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    ../common/chunk-alloc.cpp: In member function ‘void* chunk_allocator::_core_alloc(int)’:
+    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 5 has type ‘size_t’
+    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 6 has type ‘size_t’
+    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
+
+    morph.cpp: In member function ‘void morph_lettersets::print(FILE*)’:
+    morph.cpp:502: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    morph.cpp: In member function ‘void morph_subrule::print(FILE*)’:
+    morph.cpp:600: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    morph.cpp: In member function ‘void trie_node::print(FILE*, int)’:
+    morph.cpp:674: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    morph.cpp: In member function ‘void morph_trie::print(FILE*)’:
+    morph.cpp:852: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    morph.cpp: In member function ‘void tMorphAnalyzer::print(FILE*)’:
+    morph.cpp:1022: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+
+    dag-tomabechi.cpp: In function ‘void dag_print_rec_safe(FILE*, dag_node*, int, bool, int)’:
+    dag-tomabechi.cpp:1573: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    dag-tomabechi.cpp:1574: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    dag-tomabechi.cpp: In function ‘dag_node* dag_expand_rec(dag_node*)’:
+    dag-tomabechi.cpp:1710: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    dag-tomabechi.cpp: In function ‘bool dag_valid_rec(dag_node*)’:
+    dag-tomabechi.cpp:1744: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    dag-tomabechi.cpp:1752: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    dag-tomabechi.cpp:1769: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
+
+    qc.cpp:88: 警告: format ‘%d’ expects type ‘int’, but argument 6 has type ‘size_t’
+    qc.cpp:102: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
+    qc.cpp:105: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
+    qc.cpp:140: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
+    qc.cpp: In function ‘void compute_qc_sets(FILE*, const char*, std::map<list_int*, int, list_int_compare, std::allocator<std::pair<list_int* const, int> > >&, double)’:
+    qc.cpp:211: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
+    qc.cpp:313: 警告: format ‘%d’ expects type ‘int’, but argument 4 has type ‘size_t’
+
+    ../common/chunk-alloc.cpp: In member function ‘void chunk_allocator::print_check()’:
+    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 2 has type ‘size_t’
+    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    ../common/chunk-alloc.cpp: In member function ‘void* chunk_allocator::_core_alloc(int)’:
+    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 5 has type ‘size_t’
+    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 6 has type ‘size_t’
+    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
+    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
