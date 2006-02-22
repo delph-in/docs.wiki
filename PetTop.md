@@ -45,7 +45,7 @@ lattice-oriented YY input mode.
 As of February 2005, PET distributions still somewhat reflect its
 development history, and there are three branches of source code (in
 principle) available to users: the
-\[<http://www.dfki.de/~kiefer/pet-0.99.10.tar.gz> main\] branch
+\[<http://www.dfki.de/~kiefer/pet-0.99.11.tar.gz> main\] branch
 (maintained by Bernd) is the current head revision and includes all of
 the latest code additions; a branch called *stable* preserves the state
 of the world as of November 2003 (for the transitory phase); and a
