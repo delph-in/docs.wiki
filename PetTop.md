@@ -168,15 +168,15 @@ section like:
     #define _CORE_HIGH 0xbf429fff
     #define _MMAP_DOWN
 
-On my IBM T41 laptop running SuSE 9.2 the settings below work. But trial
-and error may be necessary!
+The settings below were successful on an IBM T41 laptop running SuSE
+9.3. But trial and error may be necessary!
 
     #define _MMAP_ANONYMOUS
     #define _CORE_LOW  0x50000000
     #define _CORE_HIGH 0xbff00000
 
 Mmap errors are likely kernel-specific, rather than tied to a particular
-linux-distro. The above SuSE 9.2 setting also works under Ubuntu 5.10
+linux-distro. The above SuSE 9.3 setting also works under Ubuntu 5.10
 with kernel &gt;= 2.6.10 and has been tested on an IBM Thinkpad T42 and
 a Dell Precision 4100.
 
