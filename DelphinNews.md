@@ -1,5 +1,18 @@
 -   FEB-06 \[<http://wiki.delph-in.net/moin/JerezTop> Delphin Developers
-    Meeting\] (Jerez, Spain)
+    Meeting\] (Jerez, Spain).
+
+<!-- -->
+
+-   OCT-05 Francis Bond hosts the fourth workshop of the
+    \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html> A
+    Contrastive Study of Korean and Japanese Syntax and Semantics:
+    Feasibility of Porting and Cross-Development of Grammars between Two
+    Different Multilingual Processing Systems\] at
+    \[<http://www.kecl.ntt.co.jp/> NTT Communications Research
+    Laboratories\], Kyoto, Japan. At this workshop Jong-Bok Kim
+    announces the offical release of the
+    \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> Korean Resource
+    Grammar\].
 
 -   OCT-05 As part of the Second International Joint Conference on
     Natural Language Processing (\[<http://www.afnlp.org/IJCNLP05/>
@@ -13,6 +26,13 @@
     algorithmic contributions to chart generation, defines a procedure
     for selective enumeration of n-best results, and presents an
     in-depth empirical evaluation.
+
+-   OCT-05 Jong-Bok Kim hosts the third workshop of the
+    \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html> A
+    Contrastive Study of Korean and Japanese Syntax and Semantics:
+    Feasibility of Porting and Cross-Development of Grammars between Two
+    Different Multilingual Processing Systems\] in Seoul, Korea,
+    bringing together researchers from both HPSG and LFG.
 
 -   AUG-05 The inaugural DELPH-IN meeting is held after
     \[<http://hpsg2005.di.fc.ul.pt/> HPSG-2005\] in Lisbon, Portugal.
@@ -61,42 +81,53 @@
     (\[<http://www.ccl.kuleuven.ac.be/hpsg2004/index.php> HPSG-2005\])
     in Leuven (Belgium).
 
--   SEP-03 As part of the Second International Workshop on Treebanks and
-    Linguistic Theory, Stephan Oepen gives an invited overview
-    presentation of the LinGO Redwoods treebank initiative: Treebanks
-    versus Linguistic Theory. — Anyone Need Grammars?
+-   SEP-03 As part of the \[<http://www.masda.vxu.se/~rics/TLT2003/>
+    Second International Workshop on Treebanks and Linguistic Theory\],
+    Stephan Oepen gives an invited overview presentation of the LinGO
+    Redwoods treebank initiative: *Treebanks versus Linguistic Theory.
+    --- Anyone Need Grammars?*
 
--   AUG-03 DELPH-IN members organize the International Workshop on
-    Multilingual Grammar Engineering during the European Summer School
-    for Logic, Language, and Information 2003 in Vienna (Austria).
+-   AUG-03 DELPH-IN members organize the
+    \[<http://www.dfki.de/~siegel/esslli/index.html> International
+    Workshop on Multilingual Grammar Engineering\] during the
+    \[<http://www.logic.at/esslli03/> European Summer School for Logic,
+    Language, and Information 2003\] in Vienna (Austria).
 
--   JUL-03 NTT Communications Research Laboratories launches a project
-    on parsing Japanese dictionary definitions using the DELPH-IN JaCY
-    grammar in conjunction with the LKB, PET, and \[incr tsdb()\]; based
-    on the LinGO Redwoods approach, the project expects to treebank
-    several tens of thousands of definitions and use the analysis
-    results for knowledge acquisition.
+-   JUL-03 \[<http://www.kecl.ntt.co.jp/> NTT Communications Research
+    Laboratories\] launches a project on parsing Japanese dictionary
+    definitions using the DELPH-IN JaCY grammar in conjunction with the
+    LKB, PET, and \[incr tsdb()\]; inspired by the LinGO Redwoods
+    approach, the project expects to treebank several tens of thousands
+    of definitions and use the analysis results for knowledge
+    acquisition.
 
--   APR-03 The LinGO Laboratory at CSLI Stanford (re-)activates its
-    on-line web interface to the English Resource Grammar.
+-   APR-03 The \[<http://lingo.stanford.edu> LinGO Laboratory\] at
+    \[<http://www-csli.stanford.edu> CSLI Stanford\] (re-)activates its
+    \[<http://lingo.stanford.edu:8000/erg> on-line web interface\] to
+    the \[<http://www.delph-in.net/erg/> English Resource Grammar\].
 
--   JAN-03 The Norwegian LOGON Consortium, a machine translation effort
-    funded by the Norwegian government and (proportional to capita)
-    twice the size of Verbmobil starts a four-year grant; LOGON has
-    decided to use MRS for meaning representation and the LKB and LinGO
-    ERG for transfer and generation.
+-   JAN-03 The Norwegian \[<http://www.emmtee.net/> LOGON Consortium\],
+    a machine translation effort funded by the Norwegian government and
+    (proportional to capita) twice the size of Verbmobil starts a
+    four-year grant; LOGON has decided to use MRS for meaning
+    representation and the LKB and LinGO ERG for transfer and
+    generation.
 
--   OCT-02 The EU-funded IST consortium Deep-Thought starts a two-year
-    grant for research into the use of ‘deep’ processing in innovative
-    information extraction, email management, and creative authoring
-    applications.
+-   OCT-02 The EU-funded IST consortium
+    \[<http://www.project-deepthought.net/> Deep-Thought\] starts a
+    two-year grant for research into the use of **deep** processing in
+    innovative information extraction, email management, and creative
+    authoring applications.
 
 -   SEP-02 Edinburgh and Stanford Universities start a joint three-year
-    grant on Robust Semantic Interpretation (ROSIE), using the LKB,
-    LinGO ERG, and Reedwoods treebank for research on the integration of
+    grant on
+    \[<http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6>
+    Robust Semantic Interpretation (ROSIE)\], using the LKB, LinGO ERG,
+    and Reedwoods treebank for research on the integration of
     discourse-level modelling and stochastic and active learning
     approaches to disambiguation.
 
 -   AUG-02 Hans Uszkoreit presents an invited presentation on DELPH-IN
-    research and resources to the 19th International Conference on
-    Computational Linguistics in Taipei (Taiwain).
+    research and resources to the
+    \[<http://www.coling2002.sinica.edu.tw/> 19th International
+    Conference on Computational Linguistics\] in Taipei (Taiwain).
