@@ -11,7 +11,7 @@ Place
 Jerez\]
 
 Cost  
-There will be a 70 EUR fee to cover workshop expenses.
+There will be a 100 EUR fee to cover workshop expenses.
 
 [TableOfContents](/TableOfContents)
 
