@@ -68,17 +68,21 @@ Bugs:
 
 -   flop slowness **fixed** --- check accuracy
 
--   MMAP
+-   merge **done**
+
+-   MMAP --- document on wiki
 
 -   2.6 kernels
 
--   punctuation
+-   punctuation --- documented
 
 -   gcc 4.0
 
--   64bit (ECL &gt; 0.9e) **almost fixed**
+-   64bit (ECL &gt; 0.9h) **todo: bernd**
 
 -   mrs.system synchronization
+
+-   selective unpacking 'todo: eric
 
 Should also get Eric CVS access
 
