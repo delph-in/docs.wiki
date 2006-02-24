@@ -82,7 +82,7 @@ Bugs:
 
 -   mrs.system synchronization
 
--   selective unpacking 'todo: eric
+-   selective unpacking **todo: eric**
 
 Should also get Eric CVS access
 
