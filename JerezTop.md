@@ -84,6 +84,8 @@ Bugs:
 
 -   selective unpacking **todo: eric**
 
+-   :+, comment string **todo: oe,bernd**
+
 Should also get Eric CVS access
 
 ### Parse Ranking
