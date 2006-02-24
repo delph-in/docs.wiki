@@ -13,6 +13,13 @@ Jerez\]
 Cost  
 There will be a 100 EUR fee to cover workshop expenses.
 
+Participants  
+[FrancisBond](FrancisBond), Ann Copestake,
+[DanFlickinger](DanFlickinger), [ChikaraHashimoto](ChikaraHashimoto),
+[BerndKiefer](BerndKiefer), [EricNichols](/EricNichols),
+[StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer),
+[TakaakiTanaka](/TakaakiTanaka), [BenWaldron](BenWaldron)
+
 [TableOfContents](/TableOfContents)
 
 ## Proposed Timetable
