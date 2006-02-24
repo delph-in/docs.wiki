@@ -110,8 +110,11 @@ discuss and set priorities
 ### Still More
 
 -   Encoding
+
 -   Automatic Documentation
--   ITSDB robustness/flexibility
+
+-   ITSDB robustness/flexibility **done: oe**
+
     -   \- continue treebanking even if parses fail to unify (just warn
         and lose that parse) - restart cheap if it dies - handling
         different parsers (e.g. Cabocha2RMRS)
