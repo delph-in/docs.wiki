@@ -1,4 +1,4 @@
-# Using Apache ant for Testing DELPH-IN tools and resources
+# Using Apache Ant for Testing DELPH-IN Tools and Resources
 
 ([UlrichSchaefer](UlrichSchaefer))
 
@@ -6,8 +6,8 @@ A short description of \[<http://www.dfki.de/~uschaefer/sproutomat/>
 SProUTomat\] can be found \[<http://www.dfki.de/~uschaefer/sproutomat/>
 here\].
 
-I start with a short description of ant copied from
-<http://ant.apache.org>
+I start with a short description of ant I copied from
+<http://ant.apache.org> :
 
 ------------------------------------------------------------------------
 
