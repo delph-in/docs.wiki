@@ -114,6 +114,9 @@ discuss and set priorities
 
 -   See also [LisbonTestingDiscussion](LisbonTestingDiscussion)
 
+-   \[[TestingWithAnt](TestingWithAnt) Using Apache Ant for Testing
+    DELPH-IN Tools and Resources\]
+
 ### Still More
 
 -   Encoding
