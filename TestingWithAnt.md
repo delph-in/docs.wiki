@@ -1,6 +1,11 @@
 # Using Apache ant for Testing
 
-I start with a short description copied from <http://ant.apache.org>
+A short description of \[<http://www.dfki.de/~uschaefer/sproutomat/>
+SProUTomat\] can be found \[<http://www.dfki.de/~uschaefer/sproutomat/>
+here\].
+
+I start with a short description of ant copied from
+<http://ant.apache.org>
 
 ------------------------------------------------------------------------
 
@@ -40,14 +45,11 @@ executing on.*
 
 ------------------------------------------------------------------------
 
-Here is a short description of
-\[<http://www.dfki.de/~uschaefer/sproutomat/> SProUTomat\]
+The only prerequisite for running ant is a Java JRE (JDK if Java
+compilation is required), and via Java, the most important platforms are
+supported, like Windows, Linux, Solaris, Mac OS etc.
 
-The only prerequisite is a Java JRE (JDK if Java compilation is
-required), and via Java, the most important platforms are supported,
-like Windows, Linux, Solaris, Mac OS etc.
-
-Advantages:
+Advantages I see in the DELPH-IN context:
 
 -   platform-independent (except for some very special external tasks)
 -   widely used, e.g. standard in Eclipse
@@ -77,5 +79,6 @@ Disadvantages:
 -   svn support still only via plug-in (will probably be integrated in
     the near future)
 
-BTW HoG uses a (quite) small ant build script for compiling, starting,
-generating stylsheets etc.: file hog/build.xml
+BTW Heart of Gold already uses a (quite) small ant build script for
+compiling, starting, generating stylsheets etc.: file hog/build.xml in
+the source tree
