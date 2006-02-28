@@ -1,4 +1,4 @@
-# Using Apache ant for Testing
+# Using Apache ant for Testing DELPH-IN tools and resources
 
 ([UlrichSchaefer](UlrichSchaefer))
 
