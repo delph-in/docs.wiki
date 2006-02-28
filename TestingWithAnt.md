@@ -1,5 +1,7 @@
 # Using Apache ant for Testing
 
+([UlrichSchaefer](UlrichSchaefer))
+
 A short description of \[<http://www.dfki.de/~uschaefer/sproutomat/>
 SProUTomat\] can be found \[<http://www.dfki.de/~uschaefer/sproutomat/>
 here\].
@@ -65,14 +67,15 @@ Advantages I see in the DELPH-IN context:
         operations, ftp, perforce, scp, sshexec, telnet, checksum,
         buildnumber
 -   pre-defined external platform-dependent tasks: rpm, cab etc.
--   built-in integration of XSLT, + XML-Validation
--   parallelism, sequence, waitfor
--   configuration via property files
+-   built-in integration of XSLT and XML validation
+-   parallelism (using Java threads), sequence, waitfor
+-   configuration (e.g. default values for properties/variables) via
+    property files
 
 Disadvantages:
 
 -   variables are write-once only (first setting wins e.g. command line
-    args overwrite internal defaults)
+    args overwrite internal defaults; i.e. similar to XSLT variables)
 
 -   no &lt;if&gt; construct (could be added using a plug-in)
 
