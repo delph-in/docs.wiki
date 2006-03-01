@@ -71,8 +71,10 @@ that, at each stage (i.e post-analysis and -transfer) get passed on
 downstream; and --suffix *string* will append *suffix* to the name for
 the newly created profile, e.g. when more than one run per day needs to
 be recorded. There actually is a default value for the --limit option of
-(currently) 25. Thus, in order to get full fan-out (if you think you
-have the cpu cycles :-), use --limit 0.
+(currently) 10. Thus, in order to get full fan-out (if you think you
+have the cpu cycles :-), use --limit 0. As of March 2006, the --count
+option is disabled due to issues in robust client restarts with
+parallelization (LOGON PR itsdb/323).
 
 Note that option processing to the batch script is not very robust;
 hence, please make sure you get the option syntax exactly right.
