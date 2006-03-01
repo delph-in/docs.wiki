@@ -223,7 +223,7 @@ should run on sufficiently modern x86 Linux installations with either
 32- or 64-bit kernels (always using 32-bit mode, though). A
 site-specific Lisp license file is required (see the installation
 instructions). We would recommend against running the system on machines
-with less than, say, three gbytes of main memory. In order to use
+with less than, say, four gbytes of main memory. In order to use
 parallelization of batch processing (e.g. using the --count switch to
-the batch script), four to six gbytes of RAM and at least two cpus
+the batch script), six or more gbytes of RAM and at least two cpus
 should be available.
