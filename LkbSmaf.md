@@ -1,101 +1,139 @@
 THIS PAGE IS UNDER CONSTRUCTION
 
-Sample SMAF:
+SMAF DTD:
 
-{{{&lt;?xml version='1.0' encoding='UTF-8'?&gt;
+    <?xml version="1.0" encoding="UTF-8"?>
 
--   &lt;!DOCTYPE smaf SYSTEM 'smaf.dtd'&gt; &lt;!-- "SMAF" BRAINSTORMING
-    --&gt; &lt;smaf document='URL'&gt;
+    <!-- DTD for SMAF -->
+            
+    <!ELEMENT smaf   (text?, olac:olac? , lattice ) >
+    <!ATTLIST smaf   document CDATA #REQUIRED >
 
-    -   &lt;text&gt;OPTIONAL INLINE TEXT&lt;/text&gt; &lt;olac:olac
-        xmlns:olac='<http://www.language-archives.org/OLAC/1.0/>'
-        xmlns='<http://purl.org/dc/elements/1.1/>'
-        xmlns:xsi='<http://www.w3.org/2001/XMLSchema-instance>'
-        xsi:schemaLocation='<http://www.language-archives.org/OLAC/1.0/>
-        <http://www.language-archives.org/OLAC/1.0/olac.xsd'%3E>
+    <!ELEMENT text (#PCDATA) >
 
-        -   &lt;creator&gt;CREATOR&lt;/creator&gt;
-            &lt;created&gt;TIMESTAMP&lt;/created&gt; &lt;id&gt;HOG-LIKE
-            ID&lt;/id&gt; &lt;!-- more OLAC metadata possible --&gt;
+    <!ELEMENT lattice   (edge*)>
+    <!ATTLIST lattice   init CDATA #IMPLIED
+                        final CDATA #IMPLIED
+                        cfrom CDATA #IMPLIED
+                        cto CDATA #IMPLIED>
 
-        &lt;/olac:olac&gt; &lt;lattice init='v0' final='v89' cfrom='0'
-        cto='100'&gt;
+    <!ELEMENT edge (slot*, fs*, rmrs*) >
+    <!ATTLIST edge id ID #REQUIRED
+                   type CDATA #REQUIRED
+                   cfrom CDATA #IMPLIED
+                   cto CDATA #IMPLIED
+                   source CDATA #IMPLIED
+                   target CDATA #IMPLIED
+                   deps IDREFS #IMPLIED >
 
-        -   &lt;!-- some simple tokens--&gt; &lt;edge type='token'
-            id='t1' cfrom='0' cto='6' source='v0'
-            target='v1'&gt;Andrew&lt;/edge&gt; &lt;edge type='token'
-            id='t2' cfrom='7' cto='13' source='v0'
-            target='v1'&gt;smiles&lt;/edge&gt;
+    <!ELEMENT slot (#PCDATA) >
+    <!ATTLIST slot name CDATA #REQUIRED >
 
-            &lt;!-- part-of-speech --&gt; &lt;edge type='pos' id='p1'
-            deps='t1' source='v0' target='v1'&gt;
+    <!ELEMENT fs (f*) >
+    <!ATTLIST fs type CDATA #IMPLIED>
+    <!ELEMENT f (#PCDATA|fs)* >
+    <!ATTLIST f name CDATA #REQUIRED>
 
-            -   &lt;meta name='weight'&gt;0.5&lt;/meta&gt; &lt;slot
-                name='tagset'&gt;CLAWS&lt;/slot&gt; &lt;f
-                name='tag'&gt;NNP&lt;/f&gt;
+    <!--!ELEMENT olac:olac (dc:creator?,created?,dc:identifier)-->
 
-&lt;!-- for grammar... &lt;f name='type'&gt;$a\_noun\_type&lt;/f&gt;
---&gt;
+    <!-- it's too tedious to specify all possible permutations in a DTD, so use ANY instead! -->
+    <!ELEMENT olac:olac ANY> 
 
--   &lt;/edge&gt;
+    <!ATTLIST olac:olac
+        xmlns:olac CDATA #FIXED "http://www.language-archives.org/OLAC/1.0/"
+        xmlns:dc CDATA #FIXED "http://purl.org/dc/elements/1.1/"
+    >
 
-    &lt;!-- sample named entity --&gt; &lt;edge type='namedEntity'
-    id='n1' cfrom='10' cto='20' source='v0' target='v1'&gt;
+    <!ELEMENT created (#PCDATA)>
 
-    -   &lt;meta&gt;
+    <!--
+    THE FOLLOWING IS A TAKEN FROM...
 
-        -   &lt;f name='weight'&gt;0.567&lt;/f&gt;
+         DTD for the OLAC Metadata Set, version 1.0
+         Gary Simons and Steven Bird, 8 April 2003
+         
+         The definitive definition for an OLAC metadata record is the XML schema
+         at:  http://www.language-archives.org/OLAC/1.0/olac.xsd
+         
+         This DTD is offerred for the convenience of users who need to use DTD-based 
+         software.  However, since schemas have more functionality than DTDs, validation
+         with this DTD does not guarantee that the document is valid with respect to the schema.
 
-&lt;!-- for grammar... &lt;f name='type'&gt;$generic\_timespan&lt;/f&gt;
---&gt;
+    -->
+        
+    <!ELEMENT dc:creator (#PCDATA)>
+    <!ATTLIST dc:creator
+            %attributes;
+    >
 
--   &lt;f name='surface'&gt;1987 to 1997&lt;/f&gt;
+    <!ELEMENT dc:description (#PCDATA)>
+    <!ATTLIST dc:description
+            %attributes;
+    >
 
-<!-- -->
+    <!ELEMENT dc:identifier (#PCDATA)>
+    <!ATTLIST dc:identifier
+            %attributes;
+    >
+    <!ELEMENT dc:language (#PCDATA)>
+    <!ATTLIST dc:language
+            %attributes;
+    >
 
--   &lt;/meta&gt; &lt;fs type='timespan'&gt;
+Sample SMAF document:
 
-    -   &lt;f name='from'&gt;
+    <?xml version='1.0' encoding='UTF-8'?>
+     <!DOCTYPE smaf SYSTEM 'smaf.dtd'>
+     <smaf document='URL'>
+      <text>OPTIONAL INLINE TEXT</text>
+      <olac:olac xmlns:olac='http://www.language-archives.org/OLAC/1.0/' xmlns:dc='http://purl.org/dc/elements/1.1/'>
+       <dc:creator>CREATOR</dc:creator>
+       <created>TIMESTAMP</created>
+       <dc:identifier>HOG-LIKE ID</dc:identifier>
+       <!-- more OLAC metadata possible -->
+      </olac:olac>
+      <lattice init='v0' final='v89' cfrom='0' cto='100'>
 
-        -   &lt;fs type='point'&gt;
+       <!-- some simple tokens-->
+       <edge type='token' id='t1' cfrom='0' cto='6' source='v0' target='v1'>
+        <slot name='surface'>Andrew</slot>
+       </edge>
+       <edge type='token' id='t2' cfrom='7' cto='13' source='v0' target='v1'>
+        <slot name='surface'>smiles</slot>
+       </edge>
 
-            -   &lt;f name='year'&gt;
+       <!-- part-of-speech -->
+       <edge type='pos' id='p1' deps='t1' source='v0' target='v1'>
+         <slot name='weight'>0.5</slot>
+         <slot name='tagset'>CLAWS</slot>
+         <slot name='tag'>NNP</slot>
+    <!-- for grammar...  <f name='type'>$a_noun_type</f> -->
+       </edge>
 
-                -   &lt;fs type='1987'/&gt;
+       <!-- sample named entity -->
+       <edge type='namedEntity' id='n1' cfrom='10' cto='20' source='v0' target='v1'>
+        <slot name='weight'>0.567</slot>
+    <!-- for grammar...  <f name='type'>$generic_timespan</f> -->
+        <slot name='surface'>1987 to 1997</slot>
+        <fs type='timespan'>
+           <f name='from'>
+              <fs type='point'>
+                <f name='year'>
+                  <fs type='1987'/>
+                </f>
+              </fs>
+           </f>
+           <f name='to'>
+              <fs type='point'>
+                <f name='year'>
+                  <fs type='1997'/>
+                </f>
+              </fs>
+           </f>
+         </fs>
+         <!-- OR: can we use RMRS in place of above FS? -->
+       </edge>
 
-                &lt;/f&gt;
-
-            &lt;/fs&gt;
-
-        &lt;/f&gt; &lt;f name='to'&gt;
-
-        -   &lt;fs type='point'&gt;
-
-            -   &lt;f name='year'&gt;
-
-                -   &lt;fs type='1997'/&gt;
-
-                &lt;/f&gt;
-
-            &lt;/fs&gt;
-
-        &lt;/f&gt;
-
-    <!-- -->
-
-    -   &lt;/fs&gt; &lt;!-- OR: can we use RMRS in place of above FS?
-        --&gt;
-
-<!-- -->
-
--   &lt;/edge&gt;
-
-    &lt;!-- ... --&gt;
-
-<!-- -->
-
--   &lt;/lattice&gt;
-
-<!-- -->
-
--   &lt;/smaf&gt;}}}
+       <!-- ... -->
+      </lattice>
+     </smaf>
