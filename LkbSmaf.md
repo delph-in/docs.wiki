@@ -87,11 +87,13 @@ named-entity edge etc.).
 
 Suitable content:
 
--   single slot named *surface*
+-   slot named *surface*
+
+-   (slot named *weight* ???) \[should in fact all edges allow this???\]
 
 Map to:
 
--   internal token edge value
+-   software-component-internal token edge value
 
 # SAMPLE pos EDGE
 
@@ -111,9 +113,123 @@ Suitable content:
 
 Map to:
 
--   *weight* and *tag* to corresponding internal data structures
+-   *weight* to software-component-internal edge value
+
+-   *tag* to grammar-specific type
+
+# SAMPLE named entity EDGE
+
+       <edge type='namedEntity' id='n1' cfrom='10' cto='20' source='v0' target='v1'>
+        <slot name='weight'>0.567</slot>
+        <slot name='surface'>1987 to 1997</slot>
+        <fs type='timespan'>
+           <f name='from'>
+              <fs type='point'>
+                <f name='year'>
+                  <fs type='1987'/>
+                </f>
+              </fs>
+           </f>
+           <f name='to'>
+              <fs type='point'>
+                <f name='year'>
+                  <fs type='1997'/>
+                </f>
+              </fs>
+           </f>
+         </fs>
+         <!-- OR: can we use RMRS in place of above FS? -->
+       </edge>
+
+Suitable content:
+
+-   slot *weight* \[real number\]
+
+-   slot *surface*
+
+-   single typed FS
+
+Maps to:
+
+-   *weight*, *surface* to software-component-internal data value
+
+-   top type of FS to grammar-specific type
+
+-   ... + individual path-value pairs of SMAF FS to grammar-specific
+    path-value pairs ???
+
+-   ... could FS above equally well be RMRS ???
+
+# SAMPLE external morphosyntax EDGE
+
+       <edge type='morph' deps='t1' source='v0' target='v1'>
+        <slot name='weight'>0.5</slot>
+        <slot name='tagset'>morph</slot>
+        <slot name='reduced'>SMILE</slot>
+        <!-- plus... FS along lines of MAF? -->
+        <!-- or... RMRS encoding morpho info? -->
+       </edge>
+
+Suitable content:
+
+-   slot *weight*
+
+-   slot *tagset*
+
+-   slot *reduced* (reduced form, generally lemms)
+
+-   FS describing morphosyntactic features
+
+-   ... OR RMRS describing morphosyntactic features (if applicable)
+
+Maps to:
+
+-   *weight*, *reduced* to software-component-internal data values
+
+-   *tagset* specifies how FS should be interpreted???
+
+-   FS maps to grammar-specific type, according to *tagset*
+
+-   ... OR RMRS injected at grammar-specific internal FS path ?
 
 ...
+
+# software-component-specific SMAF mappings
+
+Each deep processor implementing SMAF XML input implements a set of
+"closed" mappings, and a partially-configurable set of "open" mappings.
+The "closed" set of mappings is applicable to those aspects of SMAF
+hardwired into the SMAF spec (read DTD). The "open" set of mappings must
+be specified per edge type. Eg. \[format=TYPE:SLOT\] \*.weight,
+\*.surface, morph.reduced must map to specific internal values,
+independent of the grammar running.
+
+Specify "open" mappings in a config file such as: smaf\_config.lkb,
+smaf\_config.pet, ...
+
+# grammar-specific SMAF mappings
+
+Each grammar must specify mappings appropriate to the type system of an
+individual grammar. Eg.
+
+-   pos.\[tag='SPECIFIC\_VALUE', tagset='SPECIFIC\_TAGSET'\] =&gt;
+    GRAMMAR\_SPECIFIC\_TYPE
+
+-   namedEntity.\[fs\_path=*, fs\_type='SPECIFIC\_TYPE'\] =&gt;
+    GRAMMAR.SPECIFIC.PATH GRAMMAR\_SPECIFIC\_TYPE*
+
+-   namedEntity.\[fs\_path='from.year' fs\_type=\*1\] =&gt;
+    GRAMMAR.SPECIFIC.PATH2 \*1
+
+-   morph.\[tagset='SPECIFIC\_TAGSET', fs\_path='SPECIFIC.PATH',
+    fs\_type='SPECIFIC\_TYPE'\] =&gt; grammar.specific.type
+    GRAMMAR\_SPECIFIC\_TYPE
+
+\[expand me...\]
+
+Specify these mappings in a config file such as:
+smaf\_config.erg,smaf\_config.norsource, smaf\_config.jacy,
+smaf\_config.jap, ...
 
 # SMAF DTD
 
