@@ -1,47 +1,121 @@
-THIS PAGE IS UNDER CONSTRUCTION
+# Overview
 
-SMAF is the name we have given to the XML-input format for use with the
-DELPH-IN deep processors. A SMAF document describes some segment
-(generally, a sentence) of data packaged for input to a deep
-processor/parser such as the LKB or PET. (Question: what does SMAF stand
-for??? "Sentence MAF", "Silly MAF", "Something-like MAF", "[SoMe](/SoMe)
-Annotation Format" ??? My vote goes to "Sentence MAF".)
+SMAF is the name given to the XML-input format for use with the DELPH-IN
+deep processors. A SMAF document describes a segment (generally, a
+sentence) of data packaged for input to a deep processor/parser such as
+the LKB or PET. (Question: what does SMAF stand for? "Sentence MAF",
+"Silly MAF", "Something-like MAF", "[SoMe](/SoMe) Annotation Format" ???
+My vote goes to "Sentence MAF" \[bmw\].)
 
-SMAF is follows the principles of standoff-annotation. This means:
+SMAF follows the principles of standoff annotation. This means:
 
--   the SMAF standoff document exists separately to the "primary data"
+-   the SMAF standoff document exists separately to the *primary data*
     document;
+
 -   standoff pointers (in SMAF, character pointers) link annotations in
-    the standoff document to regions (spans) of the "primary data".
+    the standoff document to regions of the *primary data*.
 
-Each SMAF document describes a segment of the primary data suitable for
-processing by a deep parser -- i.e. this segment should typically
-correspond to the notion of sentence. Properties global to a SMAF
-document:
+Each SMAF document describes a segment of the primary data for input to
+a deep parser (such a segment typically corresponds to the notion of a
+sentence). The following properties are global to a SMAF document:
 
--   either document (URL link to primary data) or text (embedded primary
-    data, for convenience)... or both (in which case document takes
-    precedence)!
--   OLAC-compatible metadata: document identifier, plus optional
-    creator,created \[timestamp\],...
--   a global span (cfrom/cto) for this SMAF document
--   a single global lattice, consisting of
-    -   specified init(ial) and final nodes
-    -   a set of edges, each describing an annotation over the primary
-        data
+-   either **document** (URL link to primary data) or **text** (embedded
+    primary data, for convenience)... (or both, in which case document
+    takes precedence)
 
-Properties of each edge:
+-   OLAC-compatible metadata: document **identifier**, plus optional
+    **creator**, **created** \[timestamp\],...
 
--   an identifier
--   a type (eg. token, pos, named-entity, morphosyntax, ...)
--   a source and a target node
--   \[optional\] a span (defined by character pointers cfrm/cto)
--   \[optional\] deps, a set of edge ids corresponding to edges on which
-    the current edge has a dependency
+-   a global span (**cfrom**/**cto**)
+
+-   a single global **lattice**, consisting of
+
+    -   specified **init**(ial) and **final** nodes
+
+    -   a set of **edge**s, each describing an annotation over the
+        primary data
+
+Properties of each **edge**:
+
+-   an **id**entifier
+
+-   a **type** (eg. token, pos, named-entity, morphosyntax, ...)
+
+-   a **source** and a **target** node in lattice
+
+-   \[optional\] a span (defined by character pointers
+    **cfrom**/**cto**)
+
+-   \[optional\] **deps**, a set of edge ids corresponding to edges on
+    which the current edge has a dependency
+
+-   plus the actual content of the annotation, consisting of a
+    combination of the following elements:
+    -   **slot** elements: each consists of a **name** part (eg.
+        surface, weight, tagset, tag, ...) and a **value** string
+
+    -   features structure (**fs**) elements: these may be typed, and
+        the format is compatible with the TEI/ISO standard (FSR)
+
+    -   **rmrs** elements: following the RMRS DTD.
+
+On receiving a SMAF document as input, a deep parser will map the SMAF
+object into internal data structures. The format has been designed so
+that this mapping is reasonably straightforward for specific deep parser
+implementation + grammar combinations (but also general enough to
+abstract over the specifics of individual software components and
+grammars). Although many SMAF properties map fairly directly into the
+internal data structures of individual processors, a certain amount of
+configuration is required to make this go smoothly.
+
+The lattice structure of the edges (source, target) and inter-edge
+dependencies (deps) can be mapped straightforwardly into internal data
+structures of a chart parser. The cfrom/cto properties of edges may be
+copied as is.
+
+However, configuration is necessary to correctly map content (slots,
+fs's, rmrs's) into internal data structures. The edge type may be used
+to configure and constrain this mapping (eg. the content expected for a
+token edge sill differ to that for a pos edge will differ to that for a
+named-entity edge etc.).
+
+# SAMPLE token EDGE
+
+       <edge type='token' id='t1' cfrom='0' cto='6' source='v0' target='v1'>
+        <slot name='surface'>Andrew</slot>
+       </edge>
+
+Suitable content:
+
+-   single slot named *surface*
+
+Map to:
+
+-   internal token edge value
+
+# SAMPLE pos EDGE
+
+       <edge type='pos' id='p1' deps='t1' source='v0' target='v1'>
+         <slot name='weight'>0.5</slot>
+         <slot name='tagset'>CLAWS</slot>
+         <slot name='tag'>NNP</slot>
+       </edge>
+
+Suitable content:
+
+-   slot *weight* \[real number\]
+
+-   slot *tagset*
+
+-   slot *tag*
+
+Map to:
+
+-   *weight* and *tag* to corresponding internal data structures
 
 ...
 
-SMAF DTD:
+# SMAF DTD
 
     <?xml version="1.0" encoding="UTF-8"?>
 
@@ -121,7 +195,7 @@ SMAF DTD:
             %attributes;
     >
 
-Sample SMAF document:
+# Sample SMAF document
 
     <?xml version='1.0' encoding='UTF-8'?>
      <!DOCTYPE smaf SYSTEM 'smaf.dtd'>
