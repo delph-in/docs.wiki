@@ -1,6 +1,3 @@
-\#acl StandingCommitteeGroup:read,write,admin,delete,revert
-ParticipantsGroup:read,write,admin All:read
-
 The following is the list of people invited for the second annual
 DELPH-IN meeting, June 13 - 17, 2006, in Norway. At the same time, this
 page provides the access control list for private pages in the DELPH-IN
