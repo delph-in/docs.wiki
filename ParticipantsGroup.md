@@ -19,6 +19,8 @@ interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
+    -   (confirmed!)
+
 -   [FrancisBond](FrancisBond)
 
 -   [AntonioBranco](AntonioBranco)
@@ -33,6 +35,8 @@ interfere with access control.
 
 -   [ScottDrellishak](ScottDrellishak)
 
+    -   (declined)
+
 -   [LivEllingsen](/LivEllingsen)
 
 -   [DanFlickinger](DanFlickinger)
@@ -44,6 +48,8 @@ interfere with access control.
 -   [AnetteFrank](/AnetteFrank)
 
 -   [JeffGood](JeffGood)
+
+-   [DavidGossGrubbs](/DavidGossGrubbs)
 
 -   [TakaoGunji](/TakaoGunji)
 
@@ -70,6 +76,8 @@ interfere with access control.
 -   [MontserratMarimon](/MontserratMarimon)
 
 -   [YusukeMiyao](/YusukeMiyao)
+
+-   [SteveMoran](/SteveMoran)
 
 -   [JuliaNeu](/JuliaNeu)
 
