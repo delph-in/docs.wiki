@@ -1,5 +1,46 @@
 THIS PAGE IS UNDER CONSTRUCTION
 
+SMAF is the name we have given to the XML-input format for use with the
+DELPH-IN deep processors. A SMAF document describes some segment
+(generally, a sentence) of data packaged for input to a deep
+processor/parser such as the LKB or PET. (Question: what does SMAF stand
+for??? "Sentence MAF", "Silly MAF", "Something-like MAF", "[SoMe](/SoMe)
+Annotation Format" ??? My vote goes to "Sentence MAF".)
+
+SMAF is follows the principles of standoff-annotation. This means:
+
+-   the SMAF standoff document exists separately to the "primary data"
+    document;
+-   standoff pointers (in SMAF, character pointers) link annotations in
+    the standoff document to regions (spans) of the "primary data".
+
+Each SMAF document describes a segment of the primary data suitable for
+processing by a deep parser -- i.e. this segment should typically
+correspond to the notion of sentence. Properties global to a SMAF
+document:
+
+-   either document (URL link to primary data) or text (embedded primary
+    data, for convenience)... or both (in which case document takes
+    precedence)!
+-   OLAC-compatible metadata: document identifier, plus optional
+    creator,created \[timestamp\],...
+-   a global span (cfrom/cto) for this SMAF document
+-   a single global lattice, consisting of
+    -   specified init(ial) and final nodes
+    -   a set of edges, each describing an annotation over the primary
+        data
+
+Properties of each edge:
+
+-   an identifier
+-   a type (eg. token, pos, named-entity, morphosyntax, ...)
+-   a source and a target node
+-   \[optional\] a span (defined by character pointers cfrm/cto)
+-   \[optional\] deps, a set of edge ids corresponding to edges on which
+    the current edge has a dependency
+
+...
+
 SMAF DTD:
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -22,8 +63,8 @@ SMAF DTD:
                    type CDATA #REQUIRED
                    cfrom CDATA #IMPLIED
                    cto CDATA #IMPLIED
-                   source CDATA #IMPLIED
-                   target CDATA #IMPLIED
+                   source CDATA #REQUIRED
+                   target CDATA #REQUIRED
                    deps IDREFS #IMPLIED >
 
     <!ELEMENT slot (#PCDATA) >
