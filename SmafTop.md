@@ -3,7 +3,7 @@
 SMAF is the name given to the XML-input format for use with the DELPH-IN
 deep processors. A SMAF document describes a segment (generally, a
 sentence) of data packaged for input to a deep processor/parser such as
-the LKB or PET. SMAF is an amalgamation of ideas found in
+the LKB or PET. SMAF is an amalgamation of ideas taken from
 \[<http://atoll.inria.fr/perl/maf/mafhelp.html> MAF\], the HoG system
 ([HeartofgoldTop](HeartofgoldTop)), and
 \[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
@@ -13,13 +13,14 @@ incorporates RMRS XML.
 "Something-like MAF", "[SoMe](/SoMe) Annotation Format" ??? My vote goes
 to "Segment/Sentence MAF" \[bmw\])
 
-SMAF follows the principles of standoff annotation. This means:
+SMAF follows the principles of standoff annotation. This means that:
 
 -   the SMAF standoff document exists separately to the *primary data*
     document;
 
--   standoff pointers (in SMAF, character pointers) link annotations in
-    the standoff document to regions of the *primary data*.
+-   standoff pointers (in SMAF these are character pointers) link
+    annotations in the standoff document to regions of the *primary
+    data*.
 
 Each SMAF document describes a segment of the primary data for input to
 a deep parser (such a segment typically corresponds to the notion of a
@@ -45,7 +46,8 @@ Properties of each **edge**:
 
 -   an **id**entifier
 
--   a **type** (eg. token, pos, named-entity, morphosyntax, ...)
+-   a **type** (eg. **token**, **pos**, **namedEntity**,
+    **morpho**syntax, ...)
 
 -   a **source** and a **target** node in lattice
 
@@ -57,13 +59,14 @@ Properties of each **edge**:
 
 -   plus the actual content of the annotation, consisting of a
     combination of the following elements:
-    -   **slot** elements: each consists of a **name** part (eg.
+    -   simple **slot** elements: each consists of a **name** part (eg.
         surface, weight, tagset, tag, ...) and a **value** string
 
-    -   features structure (**fs**) elements: these may be typed, and
-        the format is compatible with the TEI/ISO standard (FSR)
+    -   complex features structure (**fs**) elements: these may be
+        typed, and the format is compatible with the TEI/ISO standard
+        (FSR)
 
-    -   **rmrs** elements: following the RMRS DTD.
+    -   complex **rmrs** elements: following the [RmrsDtd](RmrsDtd).
 
 On receiving a SMAF document as input, a deep parser will map the SMAF
 object into internal data structures. The format has been designed so
