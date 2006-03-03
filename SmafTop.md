@@ -7,7 +7,7 @@ the LKB or PET. SMAF is an amalgamation of ideas found in
 \[<http://atoll.inria.fr/perl/maf/mafhelp.html> MAF\], the HoG system
 ([HeartofgoldTop](HeartofgoldTop)), and
 \[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
-utilies RMRS XML.
+incorporates RMRS XML.
 
 (Aside: what does SMAF stand for? "Sentence MAF", "Silly MAF",
 "Something-like MAF", "[SoMe](/SoMe) Annotation Format" ??? My vote goes
