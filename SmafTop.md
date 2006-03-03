@@ -3,9 +3,15 @@
 SMAF is the name given to the XML-input format for use with the DELPH-IN
 deep processors. A SMAF document describes a segment (generally, a
 sentence) of data packaged for input to a deep processor/parser such as
-the LKB or PET. (Question: what does SMAF stand for? "Sentence MAF",
-"Silly MAF", "Something-like MAF", "[SoMe](/SoMe) Annotation Format" ???
-My vote goes to "Sentence MAF" \[bmw\].)
+the LKB or PET. SMAF is an amalgamation of ideas found in
+\[<http://atoll.inria.fr/perl/maf/mafhelp.html> MAF\], the HoG system
+([HeartofgoldTop](HeartofgoldTop)), and
+\[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
+utilies RMRS XML.
+
+(Aside: what does SMAF stand for? "Sentence MAF", "Silly MAF",
+"Something-like MAF", "[SoMe](/SoMe) Annotation Format" ??? My vote goes
+to "Segment/Sentence MAF" \[bmw\])
 
 SMAF follows the principles of standoff annotation. This means:
 
