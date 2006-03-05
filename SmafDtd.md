@@ -1,7 +1,5 @@
 # SMAF DTD
 
-    <?xml version="1.0" encoding="UTF-8"?>
-
     <!-- DTD for SMAF -->
             
     <!ELEMENT smaf   (text?, olac:olac? , lattice ) >
