@@ -30,6 +30,10 @@ sentence). The following properties are global to a SMAF document:
     primary data, for convenience)... (or both, in which case document
     takes precedence)
 
+-   an optional **addressing** scheme, defaulting to **char** (**char**
+    = Unicode character pointer; **xpoint** = xpoint-based consisting of
+    XPath-expression and character/node offset)
+
 -   OLAC-compatible metadata: document **identifier**, plus optional
     **creator**, **created** \[timestamp\],...
 
@@ -51,8 +55,7 @@ Properties of each **edge**:
 
 -   a **source** and a **target** node in lattice
 
--   \[optional\] a span (defined by character pointers
-    **cfrom**/**cto**)
+-   \[optional\] a span (defined by standoff pointers **cfrom**/**cto**)
 
 -   \[optional\] **deps**, a set of edge ids corresponding to edges on
     which the current edge has a dependency
