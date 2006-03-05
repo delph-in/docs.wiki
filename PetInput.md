@@ -191,6 +191,10 @@ start with the xml declaration and finish with at least two empty lines.
 Alternatively, you can give the name of a file consisting of a single
 pet-input-chart, or a list of such filenames, one on each line.
 
+## SMAF
+
+See [SmafTop](SmafTop).
+
 ## PIC (pet-input-chart) DTD
 
 This is the pic.dtd from the \[wiki:[HeartofgoldTop](HeartofgoldTop)
