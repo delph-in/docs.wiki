@@ -5,7 +5,8 @@
     <!-- DTD for SMAF -->
             
     <!ELEMENT smaf   (text?, olac:olac? , lattice ) >
-    <!ATTLIST smaf   document CDATA #REQUIRED >
+    <!ATTLIST smaf   document CDATA #REQUIRED
+                     addressing CDATA "char" >
 
     <!ELEMENT text (#PCDATA) >
 
