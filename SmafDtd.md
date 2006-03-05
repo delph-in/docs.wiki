@@ -33,6 +33,9 @@
     <!ELEMENT f (#PCDATA|fs)* >
     <!ATTLIST f name CDATA #REQUIRED>
 
+    <!ENTITY % rmrs SYSTEM "rmrs.dtd">
+    #rmrs;
+
     <!--!ELEMENT olac:olac (dc:creator?,created?,dc:identifier)-->
 
     <!-- it's too tedious to specify all possible permutations in a DTD, so use ANY instead! -->
