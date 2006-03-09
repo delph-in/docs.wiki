@@ -47,6 +47,9 @@ The reentrancy tag popup menu contains navigational helpers.
 | *Find Previous*   | Recenters the display around the previous occurance of the selected tag.                            |
 | *Find Definition* | Recenters the display around the occurance of the tag which show type and substructure information. |
 
-If the AVM being browsed contains unification failure information, then
-there are a few more interesting options to explore. For more
-information see [LuiUnification](LuiUnification).
+# Interactive Unification
+
+The LUI AVM browser supports interactive unification (for debugging
+purposes), and if the AVM being browsed contains unification failure
+information, then there are a few more interesting options to explore.
+For more information see the [LuiUnification](LuiUnification) page.
