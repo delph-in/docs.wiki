@@ -41,8 +41,8 @@ is also included in LKB binary builds (see the
 phase, LUI support is *not* turned on by default. There are multiple
 ways of activating LUI, e.g. (a) manually within a running LKB session,
 (b) from within the \`.lkbrc' user-specific LKB configuration file, or
-(c) by means of a shell environment variable. You can customize lui with
-the .luirc ([LuiRc](LuiRc)).
+(c) by means of a shell environment variable. You can customize LUI by
+means of a per-user .luirc file ([LuiRc](LuiRc)).
 
 ### Activating (or Deactivating) LUI Support
 
@@ -72,8 +72,8 @@ call to lui-initialize() (see above) into the file .lkbrc in a user home
 directory. The .lkbrc file is a user-specific configuration file that is
 read when the LKB starts up.
 
-Another option is to set (and export) a shell variable LUI to a positive
-value, e.g. (in your user-specific .bashrc file):
+The recommended option, however, is to set (and export) a shell variable
+LUI to a positive value, e.g. (in your user-specific .bashrc file):
 
       export LUI=on
 
