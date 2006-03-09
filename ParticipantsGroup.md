@@ -51,6 +51,8 @@ interfere with access control.
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
+    -   (confirmed)
+
 -   [TakaoGunji](/TakaoGunji)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
@@ -79,6 +81,8 @@ interfere with access control.
 
 -   [SteveMoran](/SteveMoran)
 
+    -   (confirmed)
+
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
@@ -96,6 +100,8 @@ interfere with access control.
 -   [AlexandrosPoulis](/AlexandrosPoulis)
 
 -   [LauriePoulson](LauriePoulson)
+
+    -   (confirmed)
 
 -   [IvanSag](/IvanSag)
 
