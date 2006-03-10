@@ -16,6 +16,8 @@ invoke [itsdb](/itsdb) if you've installed the system this way:
 
 \* [ItsdbProfiling](ItsdbProfiling)
 
+-   \- [ItsdbDistributedProcessing](ItsdbDistributedProcessing)
+
 \* [ItsdbTerminology](/ItsdbTerminology)
 
 \* [ItsdbTreebanking](ItsdbTreebanking)
