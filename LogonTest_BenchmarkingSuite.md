@@ -22,10 +22,19 @@ tools). The suite is intended as a cross-platform performance meter.
 -   **cheap** Unification-Based Parsing using the
     \[<http://www.delph-in.net/pet> PET\] parser and
     \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\].
-    Using the 1154 inputs from the first section of the
+    Using 1154 inputs from the first section of the
     \[<http://www.emmtee.net> LOGON\] Jotunheimen corpus, the parser is
     run in exhaustive mode with pro- and retro-active packing (imposing
-    a maximum chart size of 100,000 edges).
+    a maximum chart size of 100,000 edges). Results are enumerated from
+    the parse forest and scored, though not recorded. The specific
+    *cheap* binary used for this benchmark (i.e. the one in the LOGON
+    tree) is compiled off the PET *main* branch with mmap() disabled.
+    This task has virtually no floating point activity but is almost
+    exclusively occupied with unifying and copying relatively large
+    feature structures: blocks of memory are allocated, initialized,
+    traversed, compared to other feature structures (where values are
+    exclusively ints), and eventually either copied or released. PET is
+    implemented in C++ with the feature structure core in pure C.
 
 -   **ape**
 
