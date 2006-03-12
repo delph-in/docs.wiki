@@ -11,14 +11,15 @@ tools). The suite is intended as a cross-platform performance meter.
 
 # Benchmarkin Results
 
--   |                                                            |          |                   |              |                       |         |                  |           |
-    |:----------------------------------------------------------:|:--------:|:-----------------:|:------------:|:---------------------:|:-------:|:----------------:|:---------:|
-    |                           *node*                           | **tadm** | **tadm (32-bit)** | **generate** | **generate (32-bit)** | **ape** | **ape (32-bit)** | **cheap** |
-    |       *cc* (two single Xeon, 3.4ghz, 6gbyte, 32-bit)       |          |                   |              |                       |         |                  |           |
-    |       *nm* (two single Xeon, 3.4ghz, 6gbyte, 64-bit)       |   292    |        406        |              |                       |         |                  |           |
-    | *tiger* (four single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |          |                   |              |                       |         |                  |           |
-    |     *teflon* (two single Xeon, 3.4ghz, 4gbyte, 64-bit)     |          |                   |              |                       |         |                  |           |
-    |   *c0-4* (two dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |          |                   |              |                       |         |                  |           |
+-   |                                                         |          |                   |              |                       |         |                  |           |
+    |:-------------------------------------------------------:|:--------:|:-----------------:|:------------:|:---------------------:|:-------:|:----------------:|:---------:|
+    |                         *node*                          | **tadm** | **tadm (32-bit)** | **generate** | **generate (32-bit)** | **ape** | **ape (32-bit)** | **cheap** |
+    |      *cc* (2 single Xeon, 3.4ghz, 6gbyte, 32-bit)       |          |                   |              |                       |         |                  |           |
+    |      *nm* (2 single Xeon, 3.4ghz, 6gbyte, 64-bit)       |   292    |        406        |              |                       |         |                  |           |
+    | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |          |                   |              |                       |         |                  |           |
+    |    *teflon* (2 single Xeon, 3.4ghz, 4gbyte, 64-bit)     |          |                   |              |                       |         |                  |           |
+    |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |          |                   |              |                       |         |                  |           |
+    | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |          |                   |              |                       |         |                  |           |
 
     |        |                  |                  |                      |                      |                |             |               |               |
     |:------:|:----------------:|:----------------:|:--------------------:|:--------------------:|:--------------:|:-----------:|:-------------:|:-------------:|
