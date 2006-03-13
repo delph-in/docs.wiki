@@ -102,7 +102,16 @@ on the node.
     |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   345    |      419      |              |                   |   159   |     133      |      846       |
     | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |          |               |              |                   |         |              |                |
 
-    |          |                  |                  |                      |                      |                 |                 |                   |                   |
+Oddly, the *generate* task appears to benefit from having to re-compile
+its sources (typically upon the first execution following a
+make update): timings vary between 557s vs. 974s (on *mt*, comparing the
+first and second runs, respectively). Possibly there is an effect on the
+garbage collector when the compiler is loaded, and somehow we may end up
+avoiding an extra full gc(), weird. To make these measurements
+comparable, we would then have to make sure that either no runs need to
+compile or that all do.
+
+-   |          |                  |                  |                      |                      |                 |                 |                   |                   |
     |:--------:|:----------------:|:----------------:|:--------------------:|:--------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|
     |  *node*  | **tadm (2-way)** | **tadm (4-way)** | **generate (2-way)** | **generate (4-way)** | **ape (2-way)** | **ape (4-way)** | **cheap (2-way)** | **cheap (4-way)** |
     |   *mt*   |                  |                  |                      |                      |                 |                 |                   |                   |
