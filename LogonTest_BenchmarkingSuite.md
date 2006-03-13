@@ -42,6 +42,13 @@ The benchmark suite comprises the following tasks:
 
 -   **generate**
 
+To date, there are no tasks that are heavy on (disk) i/o, nor are we
+executing any large-core processes. The above were designed so as to run
+on relatively dated equipment with small-ish amounts of physical memory.
+However, we should probably add a large-core SVM run (for select nodes)
+and possibly also something reading and writing a disk-based
+([AllegroCache](/AllegroCache)) BTree of at least several gigabytes.
+
 # Running the Suite
 
 Execution of individual tasks, parallelization, and general control are
