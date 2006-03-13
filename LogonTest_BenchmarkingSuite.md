@@ -7,6 +7,8 @@ tools). The suite is intended as a cross-platform performance meter.
 
 # Benchmarking Tasks
 
+The benchmark suite comprises the following tasks:
+
 -   **tadm** Maximum Entropy Estimation using the
     \[<http://tadm.sourceforge.net> TADM\] learner. Given a training
     sample of 98109 events in 1317 contexts (using 323665 features),
@@ -42,7 +44,33 @@ tools). The suite is intended as a cross-platform performance meter.
 
 # Running the Suite
 
+Execution of individual tasks, parallelization, and general control are
+all implemented in a simple shell script. To run the complete benchmark
+suite (see below), use:
+
+      $LOGONROOT/uio/test/run
+
+Alternatively, the script accepts a command-line option --count to
+enable parallelization and an option --32 to run 32-bit binaries on
+64-bit kernels; furthermore, a task identifier can be provided as the
+final command-line argument. To execute a four-way run of the 32-bit
+*tadm* task, for example, use:
+
+      $LOGONROOT/uio/test/run --32 --count 2 tadm
+
+By default, each task is executed four times, using a round-robin
+strategy: thus, execution of other tasks is interleaved with the
+repetition of a token task. Upon completion of each task, its output is
+validated against the expected result, and the log file is marked
+invalid in case validation fails.
+
 # Benchmarkin Results
+
+All timing results are in wall-clock seconds, i.e. reflecting real time
+for the completion of each task. Typically, the benchmarking suite
+should be run on otherwise unloaded nodes, so as to make sure that real
+time for task execution is not affected by other, simultaenous demands
+on the node.
 
 -   |                                                         |          |               |              |                   |         |              |                |
     |:-------------------------------------------------------:|:--------:|:-------------:|:------------:|:-----------------:|:-------:|:------------:|:--------------:|
