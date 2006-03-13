@@ -100,7 +100,7 @@ on the node.
     |      *nm* (2 single Xeon, 3.4ghz, 6gbyte, 64-bit)       |   292    |      406      |     455      |        881        |         |              |      895       |
     | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |   367    |      463      |     383      |                   |   162   |              |      797       |
     |    *teflon* (2 single Xeon, 3.4ghz, 4gbyte, 64-bit)     |   290    |      406      |     402      |        642        |   192   |     169      |      880       |
-    |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   345    |      419      |              |                   |   159   |     133      |      846       |
+    |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   339    |      420      |     411      |        494        |   155   |     157      |      831       |
     | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |   328    |               |              |                   |   167   |              |      845       |
 
 Oddly, the *generate* task appears to benefit from having to re-compile
@@ -120,7 +120,7 @@ to execution of the task.
     |   *nm*   |                  |                  |                      |                      |                 |                 |                   |                   |
     | *tiger*  |       383        |       415        |         396          |         450          |       160       |       178       |        815        |        890        |
     | *teflon* |       327        |       556        |         416          |         743          |       186       |       309       |        869        |       1795        |
-    |  *c0-4*  |                  |                  |                      |                      |                 |                 |                   |                   |
+    |  *c0-4*  |       339        |       420        |         411          |         494          |       155       |       157       |                   |                   |
     | *dalco*  |                  |                  |                      |                      |                 |                 |                   |                   |
 
 # Discussion
