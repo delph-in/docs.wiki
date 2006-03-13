@@ -71,7 +71,7 @@ repetition of a token task. Upon completion of each task, its output is
 validated against the expected result, and the log file is marked
 invalid in case validation fails.
 
-# Benchmarkin Results
+# Benchmarking Results
 
 All timing results are in wall-clock seconds, i.e. reflecting real time
 for the completion of each task. Typically, the benchmarking suite
@@ -100,3 +100,7 @@ on the node.
     | *teflon* |                  |                  |                      |                      |                 |                 |                   |                   |
     |  *c0-4*  |                  |                  |                      |                      |                 |                 |                   |                   |
     | *dalco*  |                  |                  |                      |                      |                 |                 |                   |                   |
+
+# Discussion
+
+# Acknowledgements
