@@ -29,7 +29,7 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 <!-- -->
 
 -   To save MRSes when you parse (recommended only if you save few
-    results: tsdb-maximal-number-of-results\*)
+    results: see \*tsdb-maximal-number-of-results\*)
 
 {{{(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string") }}}
 
