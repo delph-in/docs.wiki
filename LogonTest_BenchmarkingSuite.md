@@ -47,7 +47,7 @@ tools). The suite is intended as a cross-platform performance meter.
 -   |                                                         |          |               |              |                   |         |              |                |
     |:-------------------------------------------------------:|:--------:|:-------------:|:------------:|:-----------------:|:-------:|:------------:|:--------------:|
     |                         *node*                          | **tadm** | **tadm (32)** | **generate** | **generate (32)** | **ape** | **ape (32)** | **cheap (32)** |
-    |      *mt* (2 single Xeon, 2.8ghz, 3gbyte, 32-bit)       |          |               |              |                   |         |              |                |
+    |      *mt* (2 single Xeon, 2.8ghz, 3gbyte, 32-bit)       |          |      450      |              |                   |         |              |                |
     |      *cc* (2 single Xeon, 3.4ghz, 6gbyte, 32-bit)       |          |               |              |                   |         |              |                |
     |      *nm* (2 single Xeon, 3.4ghz, 6gbyte, 64-bit)       |          |               |              |                   |         |              |                |
     | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |          |               |              |                   |         |              |                |
