@@ -108,8 +108,8 @@ make update): timings vary between 557s vs. 974s (on *mt*, comparing the
 first and second runs, respectively). Possibly there is an effect on the
 garbage collector when the compiler is loaded, and somehow we may end up
 avoiding an extra full gc(), weird. To make these measurements
-comparable, we would then have to make sure that either no runs need to
-compile or that all do.
+comparable, we attempt to make sure the generator code is compiled prior
+to execution of the task.
 
 -   |          |                  |                  |                      |                      |                 |                 |                   |                   |
     |:--------:|:----------------:|:----------------:|:--------------------:|:--------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|
