@@ -47,7 +47,11 @@ executing any large-core processes. The above were designed so as to run
 on relatively dated equipment with small-ish amounts of physical memory.
 However, we should probably add a large-core SVM run (for select nodes)
 and possibly also something reading and writing a disk-based
-([AllegroCache](/AllegroCache)) BTree of at least several gigabytes.
+(AllegroCache) BTree of at least several gigabytes. Finally, it would
+seem tempting to include end-to-end processing through the LOGON
+pipeline, say on the *base* test suite, because that will exercise
+context switching heavily (and is likely to benefit from hyperthreading
+and multi-core cpus).
 
 # Running the Suite
 
@@ -70,6 +74,14 @@ strategy: thus, execution of other tasks is interleaved with the
 repetition of a token task. Upon completion of each task, its output is
 validated against the expected result, and the log file is marked
 invalid in case validation fails.
+
+The default parallelization tests will execute all tasks (though
+skipping the 32-bit runs on 64-bit installations) again, running two,
+four, eight, et al. processes (executing the same task) concurrently.
+The maximum parallelization factor is determined from /proc/cpuinfo as
+the number of cpus reported by the kernel. Thus, for a dual-cpu
+(single-core) node with hyperthreading enabled, parallel tests will
+execute both two-way and four-way runs.
 
 # Benchmarking Results
 
