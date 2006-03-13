@@ -101,7 +101,7 @@ on the node.
     | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |   367    |      463      |     383      |                   |   162   |              |      797       |
     |    *teflon* (2 single Xeon, 3.4ghz, 4gbyte, 64-bit)     |   290    |      406      |     402      |        642        |   192   |     169      |      880       |
     |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   345    |      419      |              |                   |   159   |     133      |      846       |
-    | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |          |               |              |                   |         |              |                |
+    | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |   328    |               |              |                   |   167   |              |      845       |
 
 Oddly, the *generate* task appears to benefit from having to re-compile
 its sources (typically upon the first execution following a
