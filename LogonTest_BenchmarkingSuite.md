@@ -114,7 +114,7 @@ node.
     |:-------------------------------------------------------:|:--------:|:-------------:|:------------:|:-----------------:|:-------:|:------------:|:--------------:|
     |                         *node*                          | **tadm** | **tadm (32)** | **generate** | **generate (32)** | **ape** | **ape (32)** | **cheap (32)** |
     |    *mv* (1 single Pentium M, 1.7ghz, 2gbyte, 32-bit)    |          |               |              |                   |         |              |                |
-    |      *mt* (2 single Xeon, 2.8ghz, 3gbyte, 32-bit)       |          |      450      |              |        870        |         |              |      1073      |
+    |      *mt* (2 single Xeon, 2.8ghz, 3gbyte, 32-bit)       |          |      463      |              |        980        |         |              |      1083      |
     |      *cc* (2 single Xeon, 3.4ghz, 6gbyte, 32-bit)       |          |               |              |                   |         |              |                |
     |      *nm* (2 single Xeon, 3.4ghz, 6gbyte, 64-bit)       |   292    |      406      |     455      |        881        |         |              |      895       |
     | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |   367    |      463      |     383      |                   |   162   |              |      797       |
