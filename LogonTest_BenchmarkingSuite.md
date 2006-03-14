@@ -23,8 +23,8 @@ The benchmark suite comprises the following tasks:
 
 -   **cheap** Unification-Based Parsing using the
     \[<http://www.delph-in.net/pet> PET\] parser and
-    \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\].
-    Using 1154 inputs from the first section of the
+    \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\]
+    (ERG). Using 1154 inputs from the first section of the
     \[<http://www.emmtee.net> LOGON\] Jotunheimen corpus, the parser is
     run in exhaustive mode with pro- and retro-active packing (imposing
     a maximum chart size of 100,000 edges). Results are enumerated from
