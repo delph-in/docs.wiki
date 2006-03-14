@@ -40,7 +40,25 @@ The benchmark suite comprises the following tasks:
 
 -   **ape**
 
--   **generate**
+-   **generate** Again using the ERG, exhaustively generate from the 326
+    stored semantic forms in the ERG *hike* treebank. This task is
+    calling into the standard
+    [LogonProcessing/BatchGeneration](LogonProcessing_BatchGeneration)
+    script, i.e. is using a chart size limit of 50,000 edges and
+    selective unpacking (and storage) of the top-50 results. Although
+    computing the inverse relation, this task is similar in nature to
+    the *cheap* and *ape* tasks but using the
+    \[<http://www.delph-in.net/lkb/> LKB\] generator implemented in
+    Common-Lisp (and executing in Allegro CL 8.0).
+
+    Oddly, the *generate* task appears to benefit from having to
+    re-compile its sources (typically upon the first execution following
+    a make update): timings varied between 557s vs. 974s (on *mt*,
+    comparing the first and second runs, respectively). Possibly there
+    is an effect on the garbage collector when the compiler is loaded,
+    and somehow we may ended up avoiding an extra full gc(); weird. To
+    make measurements comparable, we now make sure the generator code is
+    compiled prior to execution of the task.
 
 To date, there are no tasks that are heavy on (disk) i/o, nor are we
 executing any large-core processes. The above were designed so as to run
@@ -86,10 +104,11 @@ execute both two-way and four-way runs.
 # Benchmarking Results
 
 All timing results are in wall-clock seconds, i.e. reflecting real time
-for the completion of each task. Typically, the benchmarking suite
-should be run on otherwise unloaded nodes, so as to make sure that real
-time for task execution is not affected by other, simultaenous demands
-on the node.
+for the completion of each task. Execution times reported are averaged
+over four runs for each task. Typically, the benchmarking suite should
+be run on otherwise unloaded nodes, so as to make sure that real time
+for task execution is not affected by other, simultaenous demands on the
+node.
 
 -   |                                                         |          |               |              |                   |         |              |                |
     |:-------------------------------------------------------:|:--------:|:-------------:|:------------:|:-----------------:|:-------:|:------------:|:--------------:|
@@ -103,14 +122,9 @@ on the node.
     |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   339    |      420      |     411      |        494        |   155   |     157      |      831       |
     | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |   328    |               |              |                   |   167   |              |      845       |
 
-Oddly, the *generate* task appears to benefit from having to re-compile
-its sources (typically upon the first execution following a
-make update): timings vary between 557s vs. 974s (on *mt*, comparing the
-first and second runs, respectively). Possibly there is an effect on the
-garbage collector when the compiler is loaded, and somehow we may end up
-avoiding an extra full gc(), weird. To make these measurements
-comparable, we attempt to make sure the generator code is compiled prior
-to execution of the task.
+Following are timing results for parallel execution, again averaged over
+four runs runs per task. In this set-up, the wall-clock time for a
+parallel task is counted until the completion of all sub-tasks.
 
 -   |          |                  |                  |                      |                      |                 |                 |                   |                   |
     |:--------:|:----------------:|:----------------:|:--------------------:|:--------------------:|:---------------:|:---------------:|:-----------------:|:-----------------:|
