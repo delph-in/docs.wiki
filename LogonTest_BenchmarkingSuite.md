@@ -117,7 +117,7 @@ node.
     |      *mt* (2 single Xeon, 2.8ghz, 3gbyte, 32-bit)       |          |      463      |              |        980        |         |              |      1083      |
     |      *cc* (2 single Xeon, 3.4ghz, 6gbyte, 32-bit)       |          |               |              |                   |         |              |                |
     |      *nm* (2 single Xeon, 3.4ghz, 6gbyte, 64-bit)       |   292    |      406      |     455      |        881        |         |              |      895       |
-    | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |   367    |      463      |     383      |                   |   162   |              |      797       |
+    | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |   355    |      452      |     383      |                   |   160   |              |      800       |
     |    *teflon* (2 single Xeon, 3.4ghz, 4gbyte, 64-bit)     |   290    |      406      |     402      |        642        |   192   |     169      |      880       |
     |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   339    |      420      |     411      |        494        |   155   |     157      |      831       |
     | *dalco* (8 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit)  |   328    |               |              |                   |   167   |              |      845       |
@@ -132,12 +132,12 @@ parallel task is counted until the completion of all sub-tasks.
     |   *mt*   |       516        |                  |         1280         |                      |                 |                 |       1593        |                   |
     |   *cc*   |                  |                  |                      |                      |                 |                 |                   |                   |
     |   *nm*   |                  |                  |                      |                      |                 |                 |                   |                   |
-    | *tiger*  |       383        |       415        |         396          |         450          |       160       |       178       |        815        |        890        |
+    | *tiger*  |       380        |       416        |         391          |         455          |       166       |       175       |        831        |        892        |
     | *teflon* |       327        |       556        |         416          |         743          |       186       |       309       |        869        |       1795        |
     |  *c0-4*  |       336        |       348        |                      |                      |       155       |       159       |        828        |        837        |
     | *dalco*  |                  |                  |                      |                      |                 |                 |                   |                   |
 
-Finally, if only to demonstrate that it can be done :-):
+Finally, looking further at a somewhat unusual hardware configuration:
 
 -   |         |                  |                   |                      |                       |                 |                  |                   |                    |
     |:-------:|:----------------:|:-----------------:|:--------------------:|:---------------------:|:---------------:|:----------------:|:-----------------:|:------------------:|
