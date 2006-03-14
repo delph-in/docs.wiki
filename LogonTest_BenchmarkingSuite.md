@@ -120,7 +120,7 @@ node.
     | *tiger* (4 single Opteron 850, 2.4ghz, 32gbyte, 64-bit) |   367    |      463      |     383      |                   |   162   |              |      797       |
     |    *teflon* (2 single Xeon, 3.4ghz, 4gbyte, 64-bit)     |   290    |      406      |     402      |        642        |   192   |     169      |      880       |
     |  *c0-4* (2 dual Opteron 275, 2.2ghz, 16gbyte, 64-bit)   |   339    |      420      |     411      |        494        |   155   |     157      |      831       |
-    | *dalco* (16 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit) |   328    |               |              |                   |   167   |              |      845       |
+    | *dalco* (8 dual Opteron 880, 2.4ghz, 128gbyte, 64-bit)  |   328    |               |              |                   |   167   |              |      845       |
 
 Following are timing results for parallel execution, again averaged over
 four runs runs per task. In this set-up, the wall-clock time for a
