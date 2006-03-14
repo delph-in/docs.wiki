@@ -137,6 +137,13 @@ parallel task is counted until the completion of all sub-tasks.
     |  *c0-4*  |       336        |       348        |                      |                      |       155       |       159       |        828        |        837        |
     | *dalco*  |                  |                  |                      |                      |                 |                 |                   |                   |
 
+Finally, if only to demonstrate that it can be done :-):
+
+-   |         |                  |                   |                      |                       |                 |                  |                   |                    |
+    |:-------:|:----------------:|:-----------------:|:--------------------:|:---------------------:|:---------------:|:----------------:|:-----------------:|:------------------:|
+    | *node*  | **tadm (8-way)** | **tadm (16-way)** | **generate (8-way)** | **generate (16-way)** | **ape (8-way)** | **ape (16-way)** | **cheap (8-way)** | **cheap (16-way)** |
+    | *dalco* |                  |                   |                      |                       |                 |                  |                   |                    |
+
 # Discussion
 
 # Acknowledgements
