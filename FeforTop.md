@@ -23,7 +23,7 @@ The purposes of this meeting are to:
 -   update each other on recent developments and current activities;
 -   discuss more what we actually expect from DELPH-IN (and each other);
 -   create the opportunity for some contentful exchange on computational
-    -   grammar research in the DELPH-IN spirit
+    grammar research in the DELPH-IN spirit
 
 In order to meet these goals, we are designing a program which consists
 primarily of time for participants to present their current activities
