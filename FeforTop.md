@@ -46,8 +46,8 @@ to Vinstra, the train station closest to Fefor.
     |----------|---------------|-------------|
     | **Date** | **Gardemoen** | **Vinstra** |
 
-    |          |             |            |
-    |----------|-------------|------------|
-    | **Date** | **Vinstra** | **Oslo S** |
+    |          |             |               |            |
+    |----------|-------------|---------------|------------|
+    | **Date** | **Vinstra** | **Gardemoen** | **Oslo S** |
 
 # Pictures of the event
