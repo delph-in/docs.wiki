@@ -1,7 +1,9 @@
 # Heart of Gold
 
 <http://heartofgold.dfki.de> is the current 'official' website where you
-can find documentation, downloads and papers.
+can find \[<http://heartofgold.dfki.de/Documentation.html>
+documentation\], <http://heartofgold.dfki.de/Download.html> downloads\]
+and \[<http://heartofgold.dfki.de/Publications.html> papers\].
 
 The \[<http://heartofgold.dfki.de> Heart of Gold\] is a middleware
 architecture for the integration of deep and shallow natural language
