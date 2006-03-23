@@ -36,7 +36,7 @@ future activities (and possibly including tutorial elements).
 
 # Schedule & Materials
 
-The following members of the standing committee have volunteered to help
+The following members of the Standing Committee have volunteered to help
 put together the programme for each of the sections:
 
 -   |                |                |                  |                                      |                                                             |
@@ -84,9 +84,11 @@ departures.
     | 15-jun   | 08:33         | 11:12       |
     | 15-jun   | 11:05         | 13:59       |
 
-It will be possible to leave right after completion of the meeting on
-Saturday, but train connections on the following day are somewhat
-better.
+It should be possible to catch a train back to Oslo (or Gardemoen
+airport for those not staying for the \[<http://eamt.emmtee.net> EAMT
+conference\]) right after completion of the meeting on Saturday;
+however, train connections on the following day leave somewhat greater
+flexibility.
 
 -   |          |             |               |            |
     |----------|-------------|---------------|------------|
@@ -95,5 +97,9 @@ better.
     | 18-jun   | 11:54       | 14:43         | 15:13      |
     | 18-jun   | 17:38       | 20:14         | 20:42      |
     | 18-jun   | 19:45       | 22:14         | 22:42      |
+
+Should people want to explore some more of Norway, the
+\[<http://eamt.emmtee.net/index.php?page=5#fun> EAMT\] pages have some
+suggestions and pointers.
 
 # Pictures of the event
