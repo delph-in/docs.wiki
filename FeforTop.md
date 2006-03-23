@@ -6,7 +6,7 @@ developers and active users of DELPH-IN resources to date. The meeting
 will be held prior to the \[<http://eamt.emmtee.net/> 11th Annual
 conference of the European Association for Machine Translation\] EAMT)
 at \[<http://www.fefor.no/> Fefor Høifjellshotell\] in Norway.
-Participants will meet for five days, between Thursday, June 12, and
+Participants will meet for five days, between Tuesday, June 12, and
 Saturday, June 17, 2006.
 
 Based on earlier meeting participation and introspection about DELPH-IN
