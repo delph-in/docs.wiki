@@ -44,7 +44,7 @@ put together the programme for each of the sections:
     | **Start**      | **End**        | **Session**      | **Schedule**                         | **Coordinator**                                             |
     | 13-jun         | 15-jun (lunch) | Grammars         | [FeforGrammarians](FeforGrammarians) | [DanFlickinger](DanFlickinger)                              |
     | 13-jun         | 15-jun (lunch) | Processing Tools | [FeforProcessors](FeforProcessors)   | [AnnCopestake](AnnCopestake)                                |
-    | 15-jun (lunch) | 17-jun         | Plenary Session  | [FeforPlenum](FeforPlenum)           | [EmilyBender](EmilyBender) and [StephanOepen](StephanOepen) |
+    | 15-jun (lunch) | 17-jun         | Plenary Session  | [FeforPlenum](FeforPlenum)           | [StephanOepen](StephanOepen) and [EmilyBender](EmilyBender) |
 
 We expect that the coordinators will initiate discussion of topics and
 schedule on the *participants* mailing list in the near future.
