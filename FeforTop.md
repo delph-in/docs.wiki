@@ -100,7 +100,7 @@ flexibility.
 
 Should people want to explore some more of Norway, the
 \[<http://eamt.emmtee.net/index.php?page=5#fun> EAMT\] pages have some
-suggestions and pointers. Fefor is close to the
+suggestions and pointers. Fefor is also quite close to the
 \[<http://www.rondane.info/> Rondane\] and
 \[<http://en.wikipedia.org/wiki/Dovrefjell> Dovre\] mountain ranges for
 those who enjoy hiking.
