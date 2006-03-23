@@ -11,8 +11,8 @@ Saturday, June 17, 2006.
 
 Based on earlier meeting participation and introspection about DELPH-IN
 distribution, the Standing Committee invites researchers from some
-twenty R&D sites to participate in the meeting, and between 30 and 45
-individuals are expected to be present for the meeting. An up-to-date
+twenty five R&D sites to participate in the meeting, and between 30 and
+45 individuals are expected to be present for the meeting. An up-to-date
 summary of expected participants can be found on the
 [ParticipantsGroup](ParticipantsGroup) page.
 
