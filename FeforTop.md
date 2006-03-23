@@ -42,7 +42,7 @@ put together the programme for each of the sections:
 -   |                |                |                  |                                      |                                                             |
     |----------------|----------------|------------------|--------------------------------------|-------------------------------------------------------------|
     | **Start**      | **End**        | **Session**      | **Schedule**                         | **Coordinator**                                             |
-    | 13-jun         | 15-jun (lunch) | Grammars         | [FeforGrammarians](FeforGrammarians) | Dan Flickinger                                              |
+    | 13-jun         | 15-jun (lunch) | Grammars         | [FeforGrammarians](FeforGrammarians) | [DanFlickinger](DanFlickinger)                              |
     | 13-jun         | 15-jun (lunch) | Processing Tools | [FeforProcessors](FeforProcessors)   | [AnnCopestake](AnnCopestake)                                |
     | 15-jun (lunch) | 17-jun         | Plenary Session  | [FeforPlenum](FeforPlenum)           | [EmilyBender](EmilyBender) and [StephanOepen](StephanOepen) |
 
@@ -57,15 +57,15 @@ from Oslo airport, please see the \[<http://eamt.emmtee.net> EAMT\]
 conference pages.
 
 We have obtained a preliminary group booking at Fefor at a discounted
-rate of NOK 890 per person. This rate includes accomodation in a single
+rate of NOK 890 per person. This rate includes accommodation in a single
 room (with lake view), breakfast, lunch, and dinner, use of the
-conference facilities, and coffee breaks during the day. Participants
-need to register directly with the hotel no later than May 1, 2006.
-Please mention your participation in the DELPH-IN Summit 2006 and
-confirm your arrival and departure dates, room arrangements, and dietary
-constraints (if any). At the same time, we will be using the
-[ParticipantsGroup](ParticipantsGroup) wiki page to keep track of
-participants, so please sign yourself up there too.
+conference facilities (including wireless internet access), and coffee
+breaks during the day. Participants need to register directly with the
+hotel no later than May 1, 2006. Please mention your participation in
+the DELPH-IN Summit 2006 and confirm your arrival and departure dates,
+room arrangements, and dietary constraints (if any). At the same time,
+we will be using the [ParticipantsGroup](ParticipantsGroup) wiki page to
+keep track of participants, so please sign yourself up there too.
 
 From Oslo airport (called Gardemoen) there is a direct train connection
 to Vinstra, the train station closest to Fefor. From Vinstra, Fefor is
