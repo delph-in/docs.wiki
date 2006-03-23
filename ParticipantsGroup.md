@@ -41,6 +41,8 @@ interfere with access control.
 
 -   [DanFlickinger](DanFlickinger)
 
+    -   (confirmed, arr 12 June, dep 17 June)
+
 -   [FrederikFouvry](FrederikFouvry)
 
 -   [SanaeFujita](/SanaeFujita)
