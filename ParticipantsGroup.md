@@ -89,13 +89,11 @@ interfere with access control.
 
 -   [StephanOepen](StephanOepen)
 
-    -   (confirmed)
+    -   (arriving 12-jun; leaving 17-jun)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
 -   [WoodleyPackard](/WoodleyPackard)
-
--   [MikaPoss](/MikaPoss)
 
 -   [AlexandrosPoulis](/AlexandrosPoulis)
 
@@ -113,7 +111,7 @@ interfere with access control.
 
 -   [SaraStymne](SaraStymne)
 
--   AndersSÃ¸gaard
+-   [AndersSaagaard](/AndersSaagaard)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
@@ -131,15 +129,11 @@ interfere with access control.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
--   [BenWaldron](BenWaldron)
-
-    -   (cloned)
-
 -   [JaehyungYang](/JaehyungYang)
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
--   Feiyu Xu
+-   [FeiyuXu](FeiyuXu)
 
 -   [PingXue](/PingXue)
 
