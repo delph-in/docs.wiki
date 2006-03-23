@@ -7,11 +7,15 @@ interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
+-   [DougArnold](/DougArnold)
+
 -   [ToniBadia](/ToniBadia)
 
 -   [SergioBalari](/SergioBalari)
 
 -   [TimBaldwin](TimBaldwin)
+
+-   [PatrickBlackbrun](/PatrickBlackbrun)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
@@ -43,8 +47,6 @@ interfere with access control.
 
     -   (confirmed, arr 12 June, dep 17 June)
 
--   [FrederikFouvry](FrederikFouvry)
-
 -   [SanaeFujita](/SanaeFujita)
 
 -   [AnetteFrank](/AnetteFrank)
@@ -69,6 +71,8 @@ interfere with access control.
 
 -   [AliKnott](/AliKnott)
 
+-   [AlexanderKoller](AlexanderKoller)
+
 -   [ValiaKordoni](ValiaKordoni)
 
 -   [AlexLascarides](AlexLascarides)
@@ -77,7 +81,13 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
+-   [RobMalouf](/RobMalouf)
+
 -   [MontserratMarimon](/MontserratMarimon)
+
+-   [YujiMatsumoto](/YujiMatsumoto)
+
+-   [NuritMelnik](NuritMelnik)
 
 -   [YusukeMiyao](/YusukeMiyao)
 
@@ -109,15 +119,19 @@ interfere with access control.
 
 -   [MelanieSiegel](/MelanieSiegel)
 
+-   [DavidSchlangen](/DavidSchlangen)
+
 -   [JoaoSilva](JoaoSilva)
 
 -   [SaraStymne](SaraStymne)
 
--   [AndersSaagaard](/AndersSaagaard)
+-   [AndersSoegaard](/AndersSoegaard)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
 -   [ShigenoriTaya](/ShigenoriTaya)
+
+-   [StefanThater](/StefanThater)
 
 -   [JesseTseng](JesseTseng)
 
@@ -128,6 +142,8 @@ interfere with access control.
 -   [EnricVallduvi](/EnricVallduvi)
 
 -   [ErikVelldal](ErikVelldal)
+
+-   [AlineVillavicencio](/AlineVillavicencio)
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
