@@ -24,11 +24,11 @@ Oslo & CSLI Stanford) contributed support on the grammar development
 environment, Japanese font encodings and inclusion of [ChaSen](/ChaSen).
 Ulrich Callmeier (acrolinx GmbH) contributed the requirements for
 letting the grammar run on his fast and efficient PET system. Akira
-Ohtani, Chikara Hashimoto (Kobe Shoin Graduate School), Francis Bond,
-Sanae Fujita, Shigeko Nariyama and Takaaki Tanaka (NTT Communication
-Science Laboratories - Machine Translation Research Group) contributed
-grammar extensions, especially for verbal compounds and relative
-sentence constructions, and many lexicon entries.
+Ohtani, Chikara Hashimoto (Kyoto University), Francis Bond, Sanae
+Fujita, Shigeko Nariyama and Takaaki Tanaka (NTT Communication Science
+Laboratories - Machine Translation Research Group) contributed grammar
+extensions, especially for verbal compounds and relative sentence
+constructions, and many lexicon entries.
 
 A presentation explaining grammar fundamentals can be downloaded
 (<http://www.delph-in.net/jacy/jacy.pdf>). There is some on-line
