@@ -36,6 +36,20 @@ future activities (and possibly including tutorial elements).
 
 # Schedule & Materials
 
+The following members of the standing committee have volunteered to help
+put together the programme for each of the sections:
+
+-   |                |                |                  |                                      |                                                             |
+    |----------------|----------------|------------------|--------------------------------------|-------------------------------------------------------------|
+    | *Start*        | *End*          | *Session*        | *Schedule*                           | *Coordinator*                                               |
+    | 13-jun         | 15-jun (lunch) | Grammars         | [FeforGrammarians](FeforGrammarians) | Dan Flickinger                                              |
+    | 13-jun         | 15-jun (lunch) | Processing Tools | [FeforProcessors](FeforProcessors)   | [AnnCopestake](AnnCopestake)                                |
+    | 15-jun (lunch) | 17-jun         | Plenary Session  | [FeforPlenum](FeforPlenum)           | [EmilyBender](EmilyBender) and [StephanOepen](StephanOepen) |
+
+We expect that the coordinators will initiate discussion of topics and
+schedule on the *participants* mailing list within the foreseeable
+future.
+
 # Organizational
 
 The \[<http://www.fefor.no/> Fefor\] conference hotel is located in the
@@ -49,9 +63,18 @@ to Vinstra, the train station closest to Fefor.
 -   |          |               |             |
     |----------|---------------|-------------|
     | **Date** | **Gardemoen** | **Vinstra** |
+    | 12-jun   | 08:33         | 11:12       |
+    | 12-jun   | 11:05         | 13:59       |
+    | 12-jun   | 15:24         | 18:00       |
+    | 12-jun   | 16:33         | 19:12       |
+    | 12-jun   | 23:46         | 02:55       |
 
     |          |             |               |            |
     |----------|-------------|---------------|------------|
     | **Date** | **Vinstra** | **Gardemoen** | **Oslo S** |
+    | 17-jun   | 19:45       | 22:14         | 22:42      |
+    | 18-jun   | 11:54       | 14:43         | 15:13      |
+    | 18-jun   | 17:38       | 20:14         | 20:42      |
+    | 18-jun   | 19:45       | 22:14         | 22:42      |
 
 # Pictures of the event
