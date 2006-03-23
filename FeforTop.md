@@ -87,7 +87,7 @@ departures.
 It should be possible to catch a train back to Oslo (or Gardemoen
 airport for those not staying for the \[<http://eamt.emmtee.net> EAMT
 conference\]) right after completion of the meeting on Saturday;
-however, train connections on the following day leave somewhat greater
+however, train connections on the following day may afford greater
 flexibility.
 
 -   |          |             |               |            |
