@@ -4,7 +4,7 @@ The \[<http://www.delph-in.net> DELPH-IN\] Standing Committee proposes
 to hold its second internal working meeting, aiming to bring together
 developers and active users of DELPH-IN resources to date. The meeting
 will be held prior to the \[<http://eamt.emmtee.net/> 11th Annual
-conference of the European Association for Machine Translation\] EAMT)
+conference of the European Association for Machine Translation\] (EAMT)
 at \[<http://www.fefor.no/> Fefor Høifjellshotell\] in Norway.
 Participants will meet for five days, between Tuesday, June 12, and
 Saturday, June 17, 2006.
