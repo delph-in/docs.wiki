@@ -81,6 +81,8 @@ departures.
     | 12-jun   | 15:24         | 18:00       |
     | 12-jun   | 16:33         | 19:12       |
     | 12-jun   | 23:46         | 02:55       |
+    | 15-jun   | 08:33         | 11:12       |
+    | 15-jun   | 11:05         | 13:59       |
 
 It will be possible to leave right after completion of the meeting on
 Saturday, but train connections on the following day are somewhat
