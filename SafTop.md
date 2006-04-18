@@ -87,4 +87,4 @@ See [SafDtd](SafDtd).
 
 # Sample SMAF Document
 
-...
+See [SafSample](/SafSample).
