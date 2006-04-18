@@ -25,6 +25,8 @@ Properties of each **annot**:
 
 -   plus the actual content of the annotation, consisting of a
     combination of the following elements:
+    -   a simple **value** attribute
+
     -   simple **slot** elements: each consists of a **name** part (eg.
         surface, weight, tagset, tag, ...) and a **value** string
 
@@ -32,7 +34,7 @@ Properties of each **annot**:
         typed, and the format is compatible with the TEI/ISO standard
         (FSR)
 
-    -   complex **rmrs** elements: following the [RmrsDtd](RmrsDtd).
+    -   complex **rmrs** elements: following the [RmrsDtd](RmrsDtd)
 
 # SAMPLE token EDGE
 
