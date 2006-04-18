@@ -33,6 +33,8 @@ interfere with access control.
 
 -   [JohnCarroll](JohnCarroll)
 
+    -   (confirmed, arr 12 June, dep 15 June late morning)
+
 -   [AnnCopestake](AnnCopestake)
 
 -   [FranciscoCosta](FranciscoCosta)
