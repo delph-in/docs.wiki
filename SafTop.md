@@ -1,13 +1,12 @@
 # Overview
 
-SMAF follows the principles of standoff annotation. This means that:
+SAF follows the principles of standoff annotation. This means that:
 
--   the SMAF standoff document exists separately to the *primary data*
+-   the SAF standoff document exists separately to the *primary data*
     document;
 
--   standoff pointers (in SMAF these are character pointers) link
-    annotations in the standoff document to regions of the *primary
-    data*.
+-   standoff pointers link annotations in the standoff document to
+    regions of the *primary data*.
 
 Properties of each **annot**:
 
@@ -85,6 +84,6 @@ Properties of each **annot**:
 
 See [SafDtd](SafDtd).
 
-# Sample SMAF Document
+# Sample SAF Document
 
 See [SafSample](/SafSample).
