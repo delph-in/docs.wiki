@@ -129,6 +129,8 @@ interfere with access control.
 
 -   [JoaoSilva](JoaoSilva)
 
+-   [KathrinSpreyer](/KathrinSpreyer)
+
 -   [SaraStymne](SaraStymne)
 
 -   [AndersSoegaard](/AndersSoegaard)
