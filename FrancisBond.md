@@ -2,9 +2,9 @@
 
 I am a researcher at the \[<http://www.kecl.ntt.co.jp/> NTT
 Communication Science Laboratories\], in particular the
-\[<http://www.kecl.ntt.co.jp/icl/mtg> Machine Translation Research
-Group\], who host my \[<http://www.kecl.ntt.co.jp/icl/mtg/members/bond>
-main homepage\].
+\[<http://www.kecl.ntt.co.jp/icl/mtg> Natural Language Research Group\],
+who host my \[<http://www.kecl.ntt.co.jp/icl/mtg/members/bond> main
+homepage\].
 
 We have a small \[wiki:[DelphinNtt](DelphinNtt) local page\] describing
 what we are doing within DELPH-IN,
