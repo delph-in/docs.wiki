@@ -61,11 +61,12 @@ rate of NOK 890 per person. This rate includes accommodation in a single
 room (with lake view), breakfast, lunch, and dinner, use of the
 conference facilities (including wireless internet access), and coffee
 breaks during the day. Participants need to register directly with the
-hotel no later than May 1, 2006. Please mention your participation in
-the DELPH-IN Summit 2006 and confirm your arrival and departure dates,
-room arrangements, and dietary constraints (if any). At the same time,
-we will be using the [ParticipantsGroup](ParticipantsGroup) wiki page to
-keep track of participants, so please sign yourself up there too.
+hotel (email: <informasjon@feforhotell.no>) no later than May 1, 2006.
+Please mention your participation in the DELPH-IN Summit 2006 and
+confirm your arrival and departure dates, room arrangements, and dietary
+constraints (if any). At the same time, we will be using the
+[ParticipantsGroup](ParticipantsGroup) wiki page to keep track of
+participants, so please sign yourself up there too.
 
 From Oslo airport (called Gardemoen) there is a direct train connection
 to Vinstra, the train station closest to Fefor. From Vinstra, Fefor is
