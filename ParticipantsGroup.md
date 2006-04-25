@@ -23,7 +23,7 @@ interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
-    -   (confirmed!)
+    -   (confirmed! arr 12 June dep 17 June)
 
 -   [FrancisBond](FrancisBond)
 
