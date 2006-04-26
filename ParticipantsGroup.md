@@ -27,7 +27,7 @@ interfere with access control.
 
 -   [FrancisBond](FrancisBond)
 
-    -   (confirmed)
+    -   (confirmed, arr 12 June dep 17 June)
 
 -   [AntonioBranco](AntonioBranco)
 
