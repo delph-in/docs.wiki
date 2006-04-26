@@ -65,6 +65,8 @@ interfere with access control.
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
+    -   (confirmed)
+
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
