@@ -161,7 +161,7 @@ interfere with access control.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
-    -   (arr 12, dep 18 June)
+    -   (confirmed)
 
 -   [JaehyungYang](/JaehyungYang)
 
