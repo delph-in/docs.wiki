@@ -57,6 +57,8 @@ interfere with access control.
 
 -   [AnetteFrank](/AnetteFrank)
 
+    -   (arr 12 June, dep 17 June)
+
 -   [JeffGood](JeffGood)
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
