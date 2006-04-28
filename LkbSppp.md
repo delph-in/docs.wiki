@@ -25,14 +25,16 @@ inflectional rules as found in the \[<http://www.delph-in.net/erg/>
 ERG\]). The top-level XML document is a segment object that contains a
 sequence of token entities. Each token encodes the string that is its
 surface form and the character start and end positions (from and to,
-respectively) corresponding to it. Preprocessing results are keyed off
-individual tokens in the form of one or more analysis entities embedded
-in tokens. Where appropriate, an analysis can embed one or more rule
-entities corresponding to orthographemic rules.
+respectively) corresponding to it; character positions are interpreted
+as indices into a zero-based array of characters (not bytes)
+corresponding to the original input string. Preprocessing results are
+keyed off individual tokens in the form of one or more analysis entities
+embedded in tokens. Where appropriate, an analysis can embed one or more
+rule entities corresponding to orthographemic rules.
 
       <?xml version="1.0" encoding="utf-8"?>
       <segment>
-        <token form="kim" from="0" to="3">
+        <token form="kim" from="0" to="2">
           <analysis stem="kim"/>
         </token>
         <token form="sleeps." from="4" to="10">
