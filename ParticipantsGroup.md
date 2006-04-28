@@ -7,6 +7,8 @@ interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
+    -   (confirmed! arr 12 June dep 17 June)
+
 -   [DougArnold](/DougArnold)
 
 -   [ToniBadia](/ToniBadia)
