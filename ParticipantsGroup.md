@@ -49,6 +49,8 @@ interfere with access control.
 
 -   [LivEllingsen](/LivEllingsen)
 
+    -   (confirmed, arr 12 June, dep 17 June)
+
 -   [DanFlickinger](DanFlickinger)
 
     -   (confirmed, arr 12 June, dep 17 June)
