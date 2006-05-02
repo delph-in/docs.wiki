@@ -99,6 +99,8 @@ interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
+    -   (confirmed, arr 12 June, dep 17 June)
+
 -   [YujiMatsumoto](/YujiMatsumoto)
 
 -   [NuritMelnik](NuritMelnik)
