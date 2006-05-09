@@ -33,6 +33,8 @@ interfere with access control.
 
 -   [AntonioBranco](AntonioBranco)
 
+    -   (confirmed 13-17 June)
+
 -   [JohnCarroll](JohnCarroll)
 
     -   (arr 12 June, dep 15 June late morning)
@@ -40,6 +42,8 @@ interfere with access control.
 -   [AnnCopestake](AnnCopestake)
 
 -   [FranciscoCosta](FranciscoCosta)
+
+    -   (confirmed 13-17 June)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
