@@ -17,6 +17,8 @@ interfere with access control.
 
 -   [TimBaldwin](TimBaldwin)
 
+    -   (arriving 14-jun; leaving 17-jun)
+
 -   [PatrickBlackbrun](/PatrickBlackbrun)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
@@ -46,6 +48,8 @@ interfere with access control.
     -   (confirmed 13-17 June)
 
 -   [BertholdCrysmann](BertholdCrysmann)
+
+    -   (arriving 12-jun; leaving 17-jun)
 
 -   [ScottDrellishak](ScottDrellishak)
 
@@ -82,6 +86,8 @@ interfere with access control.
 -   [LarsHellan](/LarsHellan)
 
 -   [BerndKiefer](BerndKiefer)
+
+    -   (declined)
 
 -   [JongBokKim](JongBokKim)
 
@@ -137,11 +143,15 @@ interfere with access control.
 
 -   [IvanSag](/IvanSag)
 
+    -   (declined)
+
 -   [UlrichSchaefer](UlrichSchaefer)
 
     -   (arriving 12-jun; leaving 17-jun)
 
 -   [MelanieSiegel](/MelanieSiegel)
+
+    -   (declined)
 
 -   [DavidSchlangen](/DavidSchlangen)
 
@@ -166,6 +176,8 @@ interfere with access control.
 -   [JunichiTsujii](/JunichiTsujii)
 
 -   [HansUszkoreit](HansUszkoreit)
+
+    -   (arriving 14-jun; leaving 17-jun)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
