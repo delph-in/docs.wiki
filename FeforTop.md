@@ -99,6 +99,17 @@ flexibility.
     | 18-jun   | 17:38       | 20:14         | 20:42      |
     | 18-jun   | 19:45       | 22:14         | 22:42      |
 
+For those having to stay overnight in Oslo prior to their departing
+flight, the
+\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzr>
+Radisson Gardemoen\] hotel at the airport may be the most convenient.
+Using a little more time to explore Oslo, the
+\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzh>
+Radisson Plaza\] or \[<http://www.thonhotels.no/astoria> Astoria\]
+hotels are both very close to the downtain train station. The
+\[<http://www.flytoget.no> airport express train\] takes approximately
+twenty minutes back to Gardemoen.
+
 Should people want to explore some more of Norway, the
 \[<http://eamt.emmtee.net/index.php?page=5#fun> EAMT\] pages have some
 suggestions and pointers. Fefor is also quite close to the
