@@ -87,6 +87,8 @@ interfere with access control.
 
 -   [PetterHaugereid](PetterHaugereid)
 
+    -   (arr 12 June, dep 17 June)
+
 -   [LarsHellan](/LarsHellan)
 
 -   [BerndKiefer](BerndKiefer)
