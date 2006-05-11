@@ -45,6 +45,8 @@ interfere with access control.
 
 -   [AnnCopestake](AnnCopestake)
 
+    -   (arriving 12 June, leaving 18 June)
+
 -   [FranciscoCosta](FranciscoCosta)
 
     -   (confirmed 13-17 June)
@@ -142,6 +144,8 @@ interfere with access control.
     -   (confirmed)
 
 -   [CjRupp](/CjRupp)
+
+    -   (confirmed)
 
 -   [IvanSag](/IvanSag)
 
