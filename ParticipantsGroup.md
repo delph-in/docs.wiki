@@ -19,7 +19,9 @@ interfere with access control.
 
     -   (arriving 14-jun; leaving 17-jun)
 
--   [PatrickBlackbrun](/PatrickBlackbrun)
+-   [PatrickBlackburn](/PatrickBlackburn)
+
+    -   (declined)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
