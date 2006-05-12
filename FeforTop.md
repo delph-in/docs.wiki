@@ -26,13 +26,13 @@ The purposes of this meeting are to:
     grammar research in the DELPH-IN spirit
 
 In order to meet these goals, we are breaking the meeting into two
-parts: the first half will be organized as two parallel, in-depth
-sessions of active software developers and grammarians, respectively.
-Discussion in these slots will likely be technical and presuppose some
-earlier experience with DELPH-IN resources and software. The second half
-of the week will be plenary and (likely) more varied in content: ranging
-from site and project updates to strategic and tactical discussion of
-future activities (and possibly including tutorial elements).
+parts: the first half will be organized with in-depth sessions, some
+held in parallel. Discussion in these slots will be technical and will
+presuppose significant earlier experience with DELPH-IN resources and
+software. The second half of the week will be plenary and (likely) more
+varied in content: ranging from site and project updates to strategic
+and tactical discussion of future activities (and possibly including
+tutorial elements).
 
 # Schedule & Materials
 
