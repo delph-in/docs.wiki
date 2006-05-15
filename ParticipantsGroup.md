@@ -103,6 +103,8 @@ interfere with access control.
 
 -   [ValiaKordoni](ValiaKordoni)
 
+    -   (confirmed, arr 13 June, dep 17 June)
+
 -   [AlexLascarides](AlexLascarides)
 
     -   (declined)
