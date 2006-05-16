@@ -95,6 +95,21 @@ prohibitive to LKB users.
 
 # General LKB problems
 
+### Memory problems
+
+For instance, you get a message such as:
+
+Memory allocation problem: An allocation request for XXXXX bytes caused
+a need for XXXXXXXX more bytes of heap. The operating system will not
+make the space available because the address space reserved for the heap
+could not be increased.
+
+One possibility is that your computer has insufficient memory. Large
+grammars, such as the ERG, now (May 2006) require at least 0.5 GByte
+(and more to build the generator index). The problem also happens with
+the default Allegro images if you are compiling your own LKB with 32-bit
+Allegro Common Lisp. Please see $DELPHINHOME/lkb/etc/bclim.lisp.
+
 ### Loading a second grammar in a session
 
 Although the LKB is generally robust to loading revised versions of the
