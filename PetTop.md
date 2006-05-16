@@ -42,28 +42,16 @@ lattice-oriented YY input mode.
 
 # Obtaining PET
 
-As of February 2005, PET distributions still somewhat reflect its
-development history, and there are three branches of source code (in
-principle) available to users: the
-\[<http://www.dfki.de/~kiefer/pet-0.99.12.tar.gz> main\] branch
-(maintained by Bernd) is the current head revision and includes all of
-the latest code additions; a branch called *stable* preserves the state
-of the world as of November 2003 (for the transitory phase); and a
-branch called *oe* (maintained by Stephan) provides some conservative
-extensions over *stable* but does not include any of the more recent
-additions. Source \[<http://www.delph-in.net/ftp/pet/> snapshots\] of
-the latter two branches are available, but users are encouraged to
-migrate to the *main* revision. We plan to further consolidate branches
-and eventually have all PET users work off the head revision. For the
-time being, development of the German and Japanese grammars is against
-the *main* version of PET already, while the ERG continues to be
-developed on the *oe* branch for a little while; although, in principle,
-all versions implement the same formalism, individual grammars may take
-advantage of facilities only available in specific PET revisions. Hence,
-we suggest users choose appropriately, but encourage all new users (of
-grammars other than the ERG) to start off from the *main* branch. The
-descriptions of individual revisions provide more detailed information
-on [PetEvolution](PetEvolution) at the source code level.
+The different branches of PET source code that existed until lately have
+now been merged into one *main* branch. Instead of the old perforce
+repository, there is now a trec development directory at
+\[<http://pet.opendfki.de>\]. There you can find the most recent tarball
+distribution as well as the current state of the development tree.
+Instructions on how to access the subversion repository directly using a
+subversion client can also be found there.
+
+Please use the trec page also to report bugs and feature request via the
+integrated ticketing system.
 
 # Compiling and Installing PET
 
