@@ -4,10 +4,11 @@ mtr.lsp and trigger.mtr. They are loaded by the script file.
 
 [TableOfContents](/TableOfContents)
 
-# Empty Predicates (trigger.mtr)
+# Generating Semantically Empty Lexical Entries (trigger.mtr)
 
-This file controls when to add predicates with empty semantics. If they
-were all added all the time then the generator chart gets too big.
+This file controls when to add lexical entries with empty semantics to
+the generator chart. If they were all added all the time then the chart
+gets too big.
 
 -   example of a rule for the past tense ending:
 
