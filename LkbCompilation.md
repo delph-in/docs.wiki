@@ -42,6 +42,10 @@ directory. While you are at it, consider getting the latest patches from
 Franz and re-building your images (see the release notes for
 instructions).
 
+If you want to run the ERG with the generator and have 32-bit Lisp, you
+may need to build an image with more room for Lisp heap growth (see
+lkb/etc/bclim.lisp).
+
 # Compilation of LKB Source Code
 
 Start your Lisp environment, preferably as a sub-process to *emacs*.
