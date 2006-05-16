@@ -50,7 +50,7 @@ distribution as well as the current state of the development tree.
 Instructions on how to access the subversion repository directly using a
 subversion client can also be found there.
 
-Please use the trec page also to report bugs and feature request via the
+Please use the trec page to report bugs and feature request via the
 integrated ticketing system.
 
 # Compiling and Installing PET
