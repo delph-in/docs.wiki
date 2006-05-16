@@ -71,7 +71,7 @@ interfere with access control.
 
 -   [AnetteFrank](/AnetteFrank)
 
-    -   (arr 15 June, dep 17 June)
+    -   (arr 15 June late afternoon/evening, dep 17 June)
 
 -   [JeffGood](JeffGood)
 
