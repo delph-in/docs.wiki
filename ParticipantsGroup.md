@@ -91,6 +91,8 @@ interfere with access control.
 
 -   [LarsHellan](/LarsHellan)
 
+-   [MichaJellinghaus](/MichaJellinghaus)
+
 -   [BerndKiefer](BerndKiefer)
 
     -   (declined)
@@ -123,6 +125,8 @@ interfere with access control.
 
 -   [NuritMelnik](NuritMelnik)
 
+-   [PavelMihaylov](PavelMihaylov)
+
 -   [YusukeMiyao](/YusukeMiyao)
 
 -   [SteveMoran](/SteveMoran)
@@ -132,6 +136,8 @@ interfere with access control.
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
+
+-   [LarsNygaard](/LarsNygaard)
 
 -   [StephanOepen](StephanOepen)
 
