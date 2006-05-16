@@ -1,12 +1,10 @@
-# Generation in JACY
-
 \[wiki:[JacyTop](JacyTop) JACY\] generates using the mtr rule formalism
 developed in the LOGON project. Three files control the process mt.lsp,
 mtr.lsp and trigger.mtr. They are loaded by the script file.
 
 [TableOfContents](/TableOfContents)
 
-## Empty Predicates (trigger.mtr)
+# Empty Predicates (trigger.mtr)
 
 This file controls when to add predicates with empty semantics. If they
 were all added all the time then the generator chart gets too big.
@@ -36,7 +34,7 @@ were all added all the time then the generator chart gets too big.
       FLAGS [SUBSUME < #i >,
              TRIGGER "ga" ]].
 
-### How to list semantically empty lexical entries
+## How to list semantically empty lexical entries
 
 ;;; ;;; automatically generated rules for all semantically empty lexical
 entries: ;;; ;;; (loop ;;; with \*package\* = (find-package :lkb) ;;;
@@ -45,7 +43,7 @@ for id in mrs::\*empty-semantics-lexical-entries\* ;;; do ;;; (format
 RELS &lt;! \[ PRED \\"non\_existing\_rel\\" \] !&gt; \],\~% \~ ;;;
 FLAGS.TRIGGER \\"\~(\~a\~)\\" \].\~%\~%" ;;; id id)) ;;; (25-dec-04; oe)
 
-### ToDo
+## ToDo
 
 -   JACY really needs to access the CONTEXT to decide whether to
     generate formal or informal versions of words.
@@ -55,7 +53,7 @@ FLAGS.TRIGGER \\"\~(\~a\~)\\" \].\~%\~%" ;;; id id)) ;;; (25-dec-04; oe)
 -   It would be nice to be able to access the grammar's type hierarchy
     when writing trigger rules.
 
-## Blocking Generation (globals.lisp)
+# Blocking Generation (globals.lisp)
 
 You can block generation of non-empty predicate by putting it in the
 list \*duplicate-lex-ids\* in globals.lisp. Jacy currently does this to
@@ -78,15 +76,15 @@ Note that this is a list of lex-ids, not predicate names.
         donna douiu dono-det
         ))
 
-## Other Notes
+# Other Notes
 
-### make generation faster (globals.lsp)
+## Make generation faster (globals.lsp)
 
     (setf *gen-packing-p* t)
     (setf *gen-filtering-p* t)
     (setf *packing-restrictor*  '(RELS HCONS ORTH STEM RULE-NAME))
 
-### Fixup MRS (mrsglobals.lsp)
+## Fixup MRS (mrsglobals.lsp)
 
     ;;; Filter out uninformative information on the MRS attributes
     ;;; This will probably change soon
@@ -103,7 +101,9 @@ Note that this is a list of lex-ids, not predicate names.
              (cons (vsym "E.ASPECT") (vsym "default_aspect"))
              (cons (vsym "E.PASS") (vsym "-")))))
 
-### reload generation rules without reindexing
+## Reload generation rules without reindexing
+
+This is useful when you are debugging.
 
     (progn 
       (mt:initialize-transfer) 
