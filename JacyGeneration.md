@@ -36,12 +36,20 @@ were all added all the time then the generator chart gets too big.
 
 ## How to list semantically empty lexical entries
 
-;;; ;;; automatically generated rules for all semantically empty lexical
-entries: ;;; ;;; (loop ;;; with \*package\* = (find-package :lkb) ;;;
-for id in mrs::\*empty-semantics-lexical-entries\* ;;; do ;;; (format
-;;; t ;;; "\~(\~a\~)\_gr := generator\_rule &\~%\~ ;;; \[ CONTEXT \[
-RELS &lt;! \[ PRED \\"non\_existing\_rel\\" \] !&gt; \],\~% \~ ;;;
-FLAGS.TRIGGER \\"\~(\~a\~)\\" \].\~%\~%" ;;; id id)) ;;; (25-dec-04; oe)
+    ;;;
+    ;;; automatically generated rules for all semantically empty lexical entries:
+    ;;;
+    ;;; (loop
+    ;;;     with *package* = (find-package :lkb)
+    ;;;     for id in mrs::*empty-semantics-lexical-entries*
+    ;;;     do
+    ;;;       (format
+    ;;;        t
+    ;;;        "~(~a~)_gr := generator_rule &~%~
+    ;;;         [ CONTEXT [ RELS <! [ PRED \"non_existing_rel\" ] !> ],~%  ~
+    ;;;           FLAGS.TRIGGER \"~(~a~)\" ].~%~%"
+    ;;;        id id))
+    ;;;                                           (25-dec-04; oe)
 
 ## ToDo
 
@@ -60,18 +68,18 @@ list \*duplicate-lex-ids\* in globals.lisp. Jacy currently does this to
 block informal and variant forms for which we have no available filter.
 Note that this is a list of lex-ids, not predicate names.
 
-    (setf *duplicate-lex-ids* 
+    (setf *duplicate-lex-ids*
       '(;; s-end1-decl-lex - emphatic sentence enders
-        ga-sap keredomo-send kedomo-send ga-sap kedo-send shi-send 
-        yo-2 yo-3 keredo-send exclamation-mark ze zo zo-2 
+        ga-sap keredomo-send kedomo-send ga-sap kedo-send shi-send
+        yo-2 yo-3 keredo-send exclamation-mark ze zo zo-2
         ;; s-end1-decl-minusahon-lex - emphatic sentence enders
         i-emp
         ;; variant forms of numbers (hankaku)
-        zero_card_a one_card_a two_card_a three_card_a four_card_a 
-        five_card_a six_card_a seven_card_a eight_card_a nine_card_a 
+        zero_card_a one_card_a two_card_a three_card_a four_card_a
+        five_card_a six_card_a seven_card_a eight_card_a nine_card_a
         ;; variant forms of numbers (zenkaku)
-        zero_card one_card two_card three_card four_card 
-        five_card six_card seven_card eight_card nine_card 
+        zero_card one_card two_card three_card four_card
+        five_card six_card seven_card eight_card nine_card
         ;;; indefinite pronouns FIXME - improve semantics
         donna douiu dono-det
         ))
@@ -97,7 +105,7 @@ Note that this is a list of lex-ids, not predicate names.
     ;;; Fix defaults for unspecified attributes
     (defparameter %mrs-extras-defaults%
       (list
-       (list (vsym "E") 
+       (list (vsym "E")
              (cons (vsym "E.ASPECT") (vsym "default_aspect"))
              (cons (vsym "E.PASS") (vsym "-")))))
 
@@ -105,9 +113,9 @@ Note that this is a list of lex-ids, not predicate names.
 
 This is useful when you are debugging.
 
-    (progn 
-      (mt:initialize-transfer) 
-      (mt:read-transfer-rules 
+    (progn
+      (mt:initialize-transfer)
+      (mt:read-transfer-rules
        (list
         "~/delphin/grammars/japanese/generation.mtr")
        "Generator Triggger Rules"
