@@ -127,6 +127,8 @@ interfere with access control.
 
 -   [PavelMihaylov](PavelMihaylov)
 
+    -   (confirmed)
+
 -   [YusukeMiyao](/YusukeMiyao)
 
 -   [SteveMoran](/SteveMoran)
@@ -220,7 +222,3 @@ interfere with access control.
 -   [YiZhang](YiZhang)
 
     -   (arr 12, dep 17 June)
-
--   [PavelMihaylov](PavelMihaylov)
-
-    -   (confirmed)
