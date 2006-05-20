@@ -83,7 +83,7 @@ interfere with access control.
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
-    -   (confirmed)
+    -   (confirmed, arrving 12 June, leaving 16 June)
 
 -   [PetterHaugereid](PetterHaugereid)
 
