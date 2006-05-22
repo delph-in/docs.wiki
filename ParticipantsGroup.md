@@ -25,6 +25,8 @@ interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
+    -   (confirmed, arr 12, dep 17)
+
 -   [NuriaBel](/NuriaBel)
 
 -   [EmilyBender](EmilyBender)
@@ -90,6 +92,8 @@ interfere with access control.
     -   (arr 12 June, dep 17 June)
 
 -   [LarsHellan](/LarsHellan)
+
+    -   (confirmed, arr 14, dep 16 or 17)
 
 -   [MichaJellinghaus](/MichaJellinghaus)
 
