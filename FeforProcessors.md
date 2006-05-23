@@ -32,9 +32,20 @@ pro-drop (aka null instantiation).
     here. Lexical acquisition, esp. for immature grammars
     ([EmilyBender](EmilyBender))
 
-## Heart of Gold
+## Preprocessors and standoff annotation
 
--   Tutorial requested by [TimBaldwin](TimBaldwin)
+\[Ben Waldron (Processing Tools Session)\] Standoff Annotation Interface
+- use in integrating: shallow and deep linguistic processors, speech
+input
+
+## Tools
+
+-   Heart of Gold Tutorial requested by [TimBaldwin](TimBaldwin)
+
+    [PavelMihaylov](PavelMihaylov) (Processing Tools Session)\] Trollet:
+    tool for multilingual
+
+grammar engineering - a wrapper around the LKB
 
 ## Working sessions
 
