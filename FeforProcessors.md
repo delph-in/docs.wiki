@@ -15,13 +15,28 @@
 -   Tense/aspect/plurality etc features in MRS and RMRS
 
 -   Representations of discourse status ([EmilyBender](EmilyBender))
+    Representations of discourse status (taking Kaja's work as a
+    starting point) that improve on the current def\_q\_rel-style mess
 
 -   Quantifiers with nominal relation ([EmilyBender](EmilyBender))
 
--   Pronouns vs prodrop ([EmilyBender](EmilyBender))
+-   Pronoun rels vs prodrop ([EmilyBender](EmilyBender)) Inserting
+    pronoun-rels v. leaving unbound indices in
+
+pro-drop (aka null instantiation).
 
 ## Lexicon building
 
 -   [TimBaldwin](TimBaldwin) witll talk in plenary session, but useful
     to have an informal discussion about what different groups are doing
-    here
+    here. Lexical acquisition, esp. for immature grammars
+    ([EmilyBender](EmilyBender))
+
+## Heart of Gold
+
+-   Tutorial requested by [TimBaldwin](TimBaldwin)
+
+## Working sessions
+
+-   LexDB: [BenWaldron](BenWaldron) (tutorial requested by
+    [TimBaldwin](TimBaldwin))
