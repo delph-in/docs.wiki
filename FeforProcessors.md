@@ -60,7 +60,7 @@ pro-drop (aka null instantiation).
 
 -   large lexicons ([FrancisBond](FrancisBond))
 
-## Preprocessors and standoff annotation
+## Interfaces, preprocessors and standoff annotation
 
 -   Standoff Annotation Interface - use in integrating: shallow and deep
     linguistic processors, speech input ([BenWaldron](BenWaldron))
@@ -69,10 +69,35 @@ pro-drop (aka null instantiation).
 
 -   Preprocessors ([FrancisBond](FrancisBond))
 
+-   coordination/discussion on SMAF ([UlrichSchafer](/UlrichSchafer))
+
+-   preprocessor implementation and integration
+    ([UlrichSchafer](/UlrichSchafer))
+
+-   PET API (proposal, discussion) ([UlrichSchafer](/UlrichSchafer))
+
+-   grammar interfaces: clear interface for robustness-related grammar
+    elements
+    -   (paths/types/pos-tags/expected tokenization/punctuation etc.)
+        -   e.g. specified in the inline documentation in such a way
+            that it could be processed/extracted automatically from
+            grammar sources.
+
+([UlrichSchafer](/UlrichSchafer))
+
 ## Tools
 
 -   Heart of Gold Tutorial requested by [TimBaldwin](TimBaldwin),
-    [LarsAhrenberg](/LarsAhrenberg)
+    [LarsAhrenberg](/LarsAhrenberg), [FrancisBond](FrancisBond)
+
+If somebody is interested in, I could show how to define SDL cascades in
+HoG (20-30 min.), e.g. taking the recently integrated RMRS-merging
+stylesheets (developed by Anette) as an example. But maybe that's too
+special; an alternative would be a general HoG intro or 'installation
+party'. [UlrichSchafer](/UlrichSchafer))
+
+-   Tutorial on web server requested by [FrancisBond](FrancisBond), with
+    a view to other grammars being put online
 
 -   PET tutorial requested by [LarsAhrenberg](/LarsAhrenberg)
 
@@ -91,7 +116,8 @@ grammar engineering - a wrapper around the LKB
 -   NL1 project by Martin Magnusson, integrated LKB with the theorem
     -   prover SNARK and Temporal Action Logic. Lars Ahrenberg
 
--   Automated testing ([FrancisBond](FrancisBond))
+-   Automated testing ([FrancisBond](FrancisBond),
+    [UlrichSchafer](/UlrichSchafer))
 
 ## Working sessions
 
