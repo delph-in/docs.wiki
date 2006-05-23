@@ -6,7 +6,7 @@ prepared to present:
 -   [NorSource](/NorSource): current state, development issues (Lars
     Hellan, Dorothee Beermann)
 
--   update on what has been done in LinkÃ¶ping since we last met. This
+-   update on what has been done in Linköping since we last met. This
     would basically include the work on the BiTSE Swedish-English
     grammar and the NL1 project by Martin Magnusson, a PhD student here,
     who has integrated LKB with the theorem prover SNARK and Temporal
