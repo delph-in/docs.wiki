@@ -147,6 +147,8 @@ interfere with access control.
 
 -   [LarsNygaard](/LarsNygaard)
 
+    -   (unable to attend)
+
 -   [StephanOepen](StephanOepen)
 
     -   (arriving 12-jun; leaving 17-jun)
