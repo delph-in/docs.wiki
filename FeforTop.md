@@ -116,3 +116,7 @@ suggestions and pointers. Fefor is also quite close to the
 \[<http://www.rondane.info/> Rondane\] and
 \[<http://en.wikipedia.org/wiki/Dovrefjell> Dovre\] mountain ranges for
 those who enjoy hiking.
+
+The weather in Fefor this time of year is usually \[???\]. When you're
+packing, don't forget to bring your \[???\] because the hotel has/is
+close to \[???\].
