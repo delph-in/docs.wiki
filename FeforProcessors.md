@@ -32,10 +32,14 @@ pro-drop (aka null instantiation).
 
 -   MRS wellformedness issues (NTNU)
 
-MRSs in translation
+-   MRSs in translation and the prospects for MRS-based interlinguas vs
+    MRS-based transfer. [LarsAhrenberg](/LarsAhrenberg)
 
--   and the prospects for MRS-based interlinguas vs MRS-based transfer.
-    [LarsAhrenberg](/LarsAhrenberg)
+-   Messages: what are they good for? [FrancisBond](FrancisBond)
+    (absolutely nothing, say it again [AnnCopestake](AnnCopestake))
+
+-   Algebra and composition ([AnnCopestake](AnnCopestake)) the status of
+    the HOOK.INDEX in MRS/RMRS ([FrancisBond](FrancisBond))
 
 ## Lexicon building
 
@@ -54,13 +58,16 @@ MRSs in translation
 
 -   large lexica and LexDB (NTNU)
 
+-   large lexicons ([FrancisBond](FrancisBond))
+
 ## Preprocessors and standoff annotation
 
-\[Ben Waldron (Processing Tools Session)\] Standoff Annotation Interface
-- use in integrating: shallow and deep linguistic processors, speech
-input
+-   Standoff Annotation Interface - use in integrating: shallow and deep
+    linguistic processors, speech input ([BenWaldron](BenWaldron))
 
-fspp (simple preprocessor) module, usage in specific grammars
+-   fspp (simple preprocessor) module, usage in specific grammars
+
+-   Preprocessors ([FrancisBond](FrancisBond))
 
 ## Tools
 
@@ -76,10 +83,15 @@ fspp (simple preprocessor) module, usage in specific grammars
 
 grammar engineering - a wrapper around the LKB
 
--   LKB/PET compatibility issues (NTNU)
+-   LKB/PET compatibility issues (NTNU), shared configuration, reducing
+    and documenting the globals ([FrancisBond](FrancisBond))
+
 -   multilingual grammar engineering issues (NTNU)
+
 -   NL1 project by Martin Magnusson, integrated LKB with the theorem
     -   prover SNARK and Temporal Action Logic. Lars Ahrenberg
+
+-   Automated testing ([FrancisBond](FrancisBond))
 
 ## Working sessions
 
