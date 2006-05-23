@@ -1,5 +1,10 @@
 # Current topics
 
+## Applications
+
+-   application of HPSG parser to textretrieval
+    [MiyaoYusuke](/MiyaoYusuke) (probably in plenary session)
+
 ## SEM-I
 
 -   Current progress
@@ -25,12 +30,29 @@
 
 pro-drop (aka null instantiation).
 
+-   MRS wellformedness issues (NTNU)
+
+MRSs in translation
+
+-   and the prospects for MRS-based interlinguas vs MRS-based transfer.
+    [LarsAhrenberg](/LarsAhrenberg)
+
 ## Lexicon building
 
--   [TimBaldwin](TimBaldwin) witll talk in plenary session, but useful
-    to have an informal discussion about what different groups are doing
-    here. Lexical acquisition, esp. for immature grammars
+[TimBaldwin](TimBaldwin) talk in plenary session?
+
+-   Joint Force Deep Lexical Acquisition: Prospect and Rumination
+    ([YiZhang](YiZhang)) The talk will cover i) some new experiment
+    results of the deep lexical acquisition (joint work with Valia
+    Kordoni), ii) the acquisition of MWE lexical entries (joint work
+    with Aline Villavicencio and Valia Kordoni), and iii) the evaluation
+    metrics for deep lexical acquisition (joint work with Timothy
+    Baldwin and Valia Kordoni).
+
+-   Lexical acquisition, esp. for immature grammars
     ([EmilyBender](EmilyBender))
+
+-   large lexica and LexDB (NTNU)
 
 ## Preprocessors and standoff annotation
 
@@ -38,16 +60,28 @@ pro-drop (aka null instantiation).
 - use in integrating: shallow and deep linguistic processors, speech
 input
 
+fspp (simple preprocessor) module, usage in specific grammars
+
 ## Tools
 
--   Heart of Gold Tutorial requested by [TimBaldwin](TimBaldwin)
+-   Heart of Gold Tutorial requested by [TimBaldwin](TimBaldwin),
+    [LarsAhrenberg](/LarsAhrenberg)
+
+-   PET tutorial requested by [LarsAhrenberg](/LarsAhrenberg)
+
+-   \[incr tsdb()\] requested by [LarsAhrenberg](/LarsAhrenberg)
 
     [PavelMihaylov](PavelMihaylov) (Processing Tools Session)\] Trollet:
     tool for multilingual
 
 grammar engineering - a wrapper around the LKB
 
+-   LKB/PET compatibility issues (NTNU)
+-   multilingual grammar engineering issues (NTNU)
+-   NL1 project by Martin Magnusson, integrated LKB with the theorem
+    -   prover SNARK and Temporal Action Logic. Lars Ahrenberg
+
 ## Working sessions
 
 -   LexDB: [BenWaldron](BenWaldron) (tutorial requested by
-    [TimBaldwin](TimBaldwin))
+    [TimBaldwin](TimBaldwin), [LarsAhrenberg](/LarsAhrenberg))
