@@ -5,6 +5,8 @@ prepared to present:
 
 -   morphology (Ann Copestake)
 
+-   Whence the Matrix? (Emily Bender)
+
 -   [NorSource](/NorSource): current state, development issues (Lars
     Hellan, Dorothee Beermann)
 
@@ -56,6 +58,9 @@ like to see discussion of:
     hardly ever) express quantifiers overtly within NPs (Emily Bender)
 
 -   Best practices for documenting grammars (Emily Bender)
+
+-   Inserting pronoun-rels v. leaving unbound indices in pro-drop (Emily
+    Bender)
 
 -   snapshot of where the different grammars are at, in terms of lexical
     items, lexical types, etc., but also development of treebank data,
