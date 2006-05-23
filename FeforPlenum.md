@@ -3,6 +3,8 @@ prepared to present:
 -   update on various bits and pieces I've been doing relating to deep
     lexical acquisition for the ERG and JACY (Tim Baldwin)
 
+-   morphology (Ann Copestake)
+
 -   [NorSource](/NorSource): current state, development issues (Lars
     Hellan, Dorothee Beermann)
 
@@ -25,6 +27,8 @@ prepared to present:
     linguists and how these can benefit their fieldwork, data
     collection, and descriptive analyses (Steven Moran)
 
+-   update of the French grammar (Jesse Tseng)
+
 -   prospects and challenges for deep processing (Hans Uszkoreit)
 
 -   overview of where we are in LOGON and our bi-directional exchange of
@@ -38,6 +42,20 @@ prepared to present:
 like to see discussion of:
 
 -   how morphology is handled in the different languages (Tim Baldwin)
+
+-   Whether to propose an ACL SIG on deep linguistic processing (Emily
+    Bender)
+
+-   epresentations of discourse status that improve on the current
+    def\_q\_rel-style-mess (Emily Bender)
+
+-   Lexical acquisition, esp. for immature grammars (Emily Bender)
+
+-   Pondering the constraint that all noun-relations must have an
+    associated quantifier, in light of languages that don't ever (or
+    hardly ever) express quantifiers overtly within NPs (Emily Bender)
+
+-   Best practices for documenting grammars (Emily Bender)
 
 -   snapshot of where the different grammars are at, in terms of lexical
     items, lexical types, etc., but also development of treebank data,
