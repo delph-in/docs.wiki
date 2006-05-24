@@ -182,7 +182,7 @@ attempt has been made to align this with
 -   Lexical Database (Tim Baldwin, Lars Ahrenberg)
 -   \[incr tsdb()\] (Lars Ahrenberg)
 -   PET (Lars Ahrenberg)
--   DELPH-IN web demo (Francis Bond)
+-   DELPH-IN web demo (Francis Bond, Emily Bender)
 -   SEM-I (Emily Bender)
 
 # Willing to provide tutorial on:
