@@ -1,4 +1,4 @@
-=prepared to present=
+# Prepared to present
 
 -   summary of Grammarians session
 
@@ -45,9 +45,9 @@
 
 -   Turing Center at UW (Emily Bender)
 
-=Discussion topics=
+# Discussion topics
 
-==For Plenum==
+## For Plenum
 
 -   Whether to propose an ACL SIG on deep linguistic processing (Emily
     Bender)
@@ -131,7 +131,7 @@
     list and maybe set functionality? (Stephan Oepen) \[lists yay sets
     ick --EB\]
 
-==Move to Grammarians==
+## Move to Grammarians
 
 -   Best practices for documenting grammars (Emily Bender)
 -   questions/requests that have emerged out of Sara's work on the BiTSE
@@ -140,7 +140,7 @@
     and support for lexemes with more than one semantic relation (Lars
     Ahrenberg)
 
-==Move to Processors==
+## Move to Processors
 
 -   LKB/PET compatibility issues (Ben Waldron)
 -   Shared configuration between LKB/PET: reducing and documenting the
@@ -153,7 +153,7 @@
     identify an appropriate generalization and implement it (Stephan
     Oepen)
 
-==Correspond to Talks==
+## Correspond to Talks
 
 -   snapshot of where the different grammars are at, in terms of lexical
     items, lexical types, etc., but also development of treebank data,
@@ -168,7 +168,7 @@
     morphology in the other grammars, especially the "newer" ones (Tim
     Baldwin; Ben Waldron; Valia Kordoni)
 
-=would welcome tutorial on:=
+# Would welcome tutorial on:
 
 -   Heart of Gold (Tim Baldwin, Lars Ahrenberg, Francis Bond
 -   Lexical Database (Tim Baldwin, Lars Ahrenberg)
@@ -177,7 +177,7 @@
 -   DELPH-IN web demo (Francis Bond)
 -   SEM-I (Emily Bender)
 
-=willing to provide tutorial on:=
+# Willing to provide tutorial on:
 
 -   how to define SDL cascades in HoG or general HoG intro or
     'installation party' (Ulrich Schaefer)
