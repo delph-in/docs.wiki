@@ -94,7 +94,7 @@ If somebody is interested in, I could show how to define SDL cascades in
 HoG (20-30 min.), e.g. taking the recently integrated RMRS-merging
 stylesheets (developed by Anette) as an example. But maybe that's too
 special; an alternative would be a general HoG intro or 'installation
-party'. ([UlrichSchaefer](UlrichSchaefer): then let's do the latter)
+party'. ([UlrichSchaefer](UlrichSchaefer): then let's do a HoG tutorial)
 
 -   Tutorial on web server requested by [FrancisBond](FrancisBond), with
     a view to other grammars being put online
