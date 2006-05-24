@@ -1,4 +1,8 @@
-prepared to present:
+=prepared to present=
+
+-   summary of Grammarians session
+
+-   summary of Processors session
 
 -   update on various bits and pieces I've been doing relating to deep
     lexical acquisition for the ERG and JACY (Tim Baldwin)
@@ -41,79 +45,59 @@ prepared to present:
 
 -   Turing Center at UW (Emily Bender)
 
-like to see discussion of:
+=Discussion topics=
 
--   how morphology is handled in the different languages (Tim Baldwin)
+==For Plenum==
 
 -   Whether to propose an ACL SIG on deep linguistic processing (Emily
     Bender)
 
--   epresentations of discourse status that improve on the current
-    def\_q\_rel-style-mess (Emily Bender)
-
--   Lexical acquisition, esp. for immature grammars (Emily Bender)
-
--   Pondering the constraint that all noun-relations must have an
-    associated quantifier, in light of languages that don't ever (or
-    hardly ever) express quantifiers overtly within NPs (Emily Bender)
-
--   Best practices for documenting grammars (Emily Bender)
-
--   Inserting pronoun-rels v. leaving unbound indices in pro-drop (Emily
-    Bender)
-
--   snapshot of where the different grammars are at, in terms of lexical
-    items, lexical types, etc., but also development of treebank data,
-    generation, production of MRSs, compatibility with the Matrix, etc
-    (Tim Baldwin)
-
--   standoff annotation interface standard (Ben Waldron)
-
--   FSPP (simple preprocessor) module, usage in specific grammars (Ben
-    Waldron)
-
--   LKB/PET compatibility issues (Ben Waldron)
-
--   large lexica and LexDB (Ben Waldron)
-
--   multilingual grammar engineering issues (Ben Waldron)
-
--   morphology module (Ben Waldron)
-
--   MRS well-formedness conditions (Ben Waldron)
-
 -   MRSs in translation and the prospects for MRS-based interlinguas vs
     MRS-based transfer (Lars Ahrenberg; volunteer)
 
--   questions/requests that have emerged out of Sara's work on the BiTSE
-    grammar, and may be linked to priorities in the development of the
-    Matrix, such as empty elements, trigger rules for empty elements,
-    and support for lexemes with more than one semantic relation (Lars
-    Ahrenberg)
+-   representations of discourse status that improve on the current
+    def\_q\_rel-style-mess (Emily Bender)
+
+-   MRS design issues
+    -   Lexical acquisition, esp. for immature grammars (Emily Bender)
+    -   Pondering the constraint that all noun-relations must have an
+        associated quantifier, in light of languages that don't ever (or
+        hardly ever) express quantifiers overtly within NPs (Emily
+        Bender)
+    -   Inserting pronoun-rels v. leaving unbound indices in pro-drop
+        (Emily Bender)
+
+-   encoding of information structure and general discourse-level bits
+    of information; context modeling in (R)MRS: anaphora, ... (Stephan
+    Oepen; Anette Frank)
+
+-   MRS well-formedness conditions (Ben Waldron)
 
 -   messages: what are they good for? (Francis Bond)
 
--   the status of the HOOK.INDEX in MRS/RMRS (Francis Bond)
+-   the status of the HOOK.INDEX in MRS/RMRS (Francis Bond) \[? What
+    does this one mean? --EB\]
 
--   automated testing (Francis Bond)
+-   Semantics: for instance, in Lisbon one proposal in relation to
+    semantics was to have a test suite of sentences created, which would
+    then be translated into all the languages currently in use in
+    DELPH-IN, in order to be able to have a better overview of the
+    semantic representations and see whether these could be further used
+    in parallel in applications; design, availability and uses for
+    cross-linguistic evaluation resources, particularly semantics-based
+    resources (Valia Kordoni; Laurie Poulson)
 
--   Matrix plans (when will there be a new release? what will it
-    contain?) (Francis Bond)
+-   interfaces to ontologies (Anette Frank)
 
--   preprocessors (Francis Bond)
+-   finer-grained lexical semantics (Anette Frank)
 
--   large lexicons (Francis Bond)
+-   FSPP (simple preprocessor) module, usage in specific grammars;
+    preprocessors; preprocessor implementation and integration (Ben
+    Waldron; Francis Bond; Ulrich Schaefer)
 
--   Shared configuration between LKB/PET: reducing and documenting the
-    globals (Francis Bond)
+-   large lexica and LexDB (Ben Waldron; Francis Bond)
 
--   coordination/discussion on SMAF (Ulrich Schaefer)
-
--   preprocessor implementation and integration (Ulrich Schaefer)
-
--   PET API: proposal and discussion (Ulrich Schaefer)
-
--   automated testing (Ulrich Schaefer)
+-   automated testing (Francis Bond; Ulrich Schaefer)
 
 -   grammar interfaces: clear interface for robustness-related grammar
     elements (paths/types/pos-tags/expected tokenization/punctuation
@@ -121,26 +105,11 @@ like to see discussion of:
     it could be processed/extracted automatically from grammar sources
     (Ulrich Schaefer)
 
--   Matrix plans: what's coming next and when? (Valia Kordoni)
-
--   Semantics: for instance, in Lisbon one proposal in relation to
-    semantics was to have a test suite of sentences created, which would
-    then be translated into all the languages currently in use in
-    DELPH-IN, in order to be able to have a better overview of the
-    semantic representations and see whether these could be further used
-    in parallel in applications (Valia Kordoni)
-
--   Morphology: recent developments in LKB; treatment of morphology in
-    the other grammars, especially the "newer" ones (Valia Kordoni)
-
--   context modeling in (R)MRS: anaphora, ... (Anette Frank)
-
--   interfaces to ontologies (Anette Frank)
-
--   finer-grained lexical semantics (Anette Frank)
-
--   design, availability and uses for cross-linguistic evaluation
-    resources, particularly semantics-based resources (Laurie Poulson)
+-   both berthold and dan have been interested in modifier attachment
+    underspecification for a while; i expect a good solution may need
+    support in the processors and new types of MRS post-processing; can
+    we set things up for generation from underspecified inputs? (Stephan
+    Oepen)
 
 -   with the german grammar, ambiguity packing is far less effective
     than for the ERG (or JaCY, for all i know); berthold would like to
@@ -149,41 +118,66 @@ like to see discussion of:
     PVP fronting cases (seemingly) obscure indices too early (Stephan
     Oepen)
 
--   for the german grammar, chart dependencies are used heavily but the
-    current LKB and PET behavior differs. maybe we should try to
-    identify an appropriate generalization and implement it (Stephan
-    Oepen)
-
--   both berthold and dan have been interested in modifier attachment
-    underspecification for a while; i expect a good solution may need
-    support in the processors and new types of MRS post-processing; can
-    we set things up for generation from underspecified inputs? (Stephan
-    Oepen)
-
 -   how strong is the desire for discontinuous parsing as an option? an
     implementation could actually be straightforward, but what is needed
     in terms of the formalism and processing efficiency? (Stephan Oepen)
-
--   how do grammarians and developers feel about a limited library of
-    relational constraints? would we know how to provide, say, basic
-    list and maybe set functionality? (Stephan Oepen)
 
 -   we should review the [ToDo](/ToDo) list(s) from previous meetings
     and make sure we maintain a shared inventory of known issues and
     candidate extensions (Stephan Oepen)
 
--   encoding of information structure and general discourse-level bits
-    of information (Stephan Oepen)
+-   how do grammarians and developers feel about a limited library of
+    relational constraints? would we know how to provide, say, basic
+    list and maybe set functionality? (Stephan Oepen) \[lists yay sets
+    ick --EB\]
 
-would welcome tutorial on:
+==Move to Grammarians==
+
+-   Best practices for documenting grammars (Emily Bender)
+-   questions/requests that have emerged out of Sara's work on the BiTSE
+    grammar, and may be linked to priorities in the development of the
+    Matrix, such as empty elements, trigger rules for empty elements,
+    and support for lexemes with more than one semantic relation (Lars
+    Ahrenberg)
+
+==Move to Processors==
+
+-   LKB/PET compatibility issues (Ben Waldron)
+-   Shared configuration between LKB/PET: reducing and documenting the
+    globals (Francis Bond)
+-   standoff annotation interface standard (Ben Waldron)
+-   coordination/discussion on SMAF (Ulrich Schaefer)
+-   PET API: proposal and discussion (Ulrich Schaefer)
+-   for the german grammar, chart dependencies are used heavily but the
+    current LKB and PET behavior differs. maybe we should try to
+    identify an appropriate generalization and implement it (Stephan
+    Oepen)
+
+==Correspond to Talks==
+
+-   snapshot of where the different grammars are at, in terms of lexical
+    items, lexical types, etc., but also development of treebank data,
+    generation, production of MRSs, compatibility with the Matrix, etc
+    (Tim Baldwin)
+-   multilingual grammar engineering issues (Ben Waldron) \[? Not sure
+    what this means --EB\]
+-   Matrix plans (when will there be a new release? what will it
+    contain?) (Francis Bond; Valia Kordoni)
+-   how morphology is handled in the different languages; morphology
+    module; Morphology: recent developments in LKB; treatment of
+    morphology in the other grammars, especially the "newer" ones (Tim
+    Baldwin; Ben Waldron; Valia Kordoni)
+
+=would welcome tutorial on:=
 
 -   Heart of Gold (Tim Baldwin, Lars Ahrenberg, Francis Bond
 -   Lexical Database (Tim Baldwin, Lars Ahrenberg)
 -   \[incr tsdb()\] (Lars Ahrenberg)
 -   PET (Lars Ahrenberg)
 -   DELPH-IN web demo (Francis Bond)
+-   SEM-I (Emily Bender)
 
-willing to provide tutorial on:
+=willing to provide tutorial on:=
 
 -   how to define SDL cascades in HoG or general HoG intro or
     'installation party' (Ulrich Schaefer)
