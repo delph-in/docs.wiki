@@ -65,14 +65,6 @@ attempt has been made to align this with
 
 -   MRSs in translation and the prospects for MRS-based interlinguas vs
     MRS-based transfer (Lars Ahrenberg; volunteer)
--   Semantics: for instance, in Lisbon one proposal in relation to
-    semantics was to have a test suite of sentences created, which would
-    then be translated into all the languages currently in use in
-    DELPH-IN, in order to be able to have a better overview of the
-    semantic representations and see whether these could be further used
-    in parallel in applications; design, availability and uses for
-    cross-linguistic evaluation resources, particularly semantics-based
-    resources (Valia Kordoni; Laurie Poulson)
 -   interfaces to ontologies (Anette Frank)
 -   finer-grained lexical semantics (Anette Frank)
 
@@ -138,6 +130,14 @@ attempt has been made to align this with
     Matrix, such as empty elements, trigger rules for empty elements,
     and support for lexemes with more than one semantic relation (Lars
     Ahrenberg)
+-   Evaluation: for instance, in Lisbon one proposal in relation to
+    semantics was to have a test suite of sentences created, which would
+    then be translated into all the languages currently in use in
+    DELPH-IN, in order to be able to have a better overview of the
+    semantic representations and see whether these could be further used
+    in parallel in applications; design, availability and uses for
+    cross-linguistic evaluation resources, particularly semantics-based
+    resources (Valia Kordoni; Laurie Poulson)
 
 ## Move to Processors
 
