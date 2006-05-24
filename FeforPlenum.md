@@ -1,8 +1,13 @@
 # Prepared to present
 
--   summary of Grammarians session
+This initial list of talks include those that were proposed for the
+plenary session, those that were proposed in general without preference
+to session, and a few that we thought would do well in the plenary
+session despite what the proposer indicated.
 
--   summary of Processors session
+-   summary of Grammarians session (? Dan Flickinger)
+
+-   summary of Processors session (? Ann Copestake)
 
 -   update on various bits and pieces I've been doing relating to deep
     lexical acquisition for the ERG and JACY (Tim Baldwin)
@@ -47,16 +52,16 @@
 
 # Discussion topics
 
+A compilation of the topics proposed by participants. Overlapping topics
+have been merged. Some of the topics looked more requests for talks by
+others, and have been categorized as such. This classification gives an
+initial proposal about which session to put each discussion into. No
+attempt has been made to align this with
+[FeforProcessors](FeforProcessors) yet.
+
 ## For Plenum
 
--   Whether to propose an ACL SIG on deep linguistic processing (Emily
-    Bender)
-
--   MRSs in translation and the prospects for MRS-based interlinguas vs
-    MRS-based transfer (Lars Ahrenberg; volunteer)
-
--   representations of discourse status that improve on the current
-    def\_q\_rel-style-mess (Emily Bender)
+### (R)MRS details
 
 -   MRS design issues
     -   Lexical acquisition, esp. for immature grammars (Emily Bender)
@@ -66,18 +71,21 @@
         Bender)
     -   Inserting pronoun-rels v. leaving unbound indices in pro-drop
         (Emily Bender)
-
--   encoding of information structure and general discourse-level bits
-    of information; context modeling in (R)MRS: anaphora, ... (Stephan
-    Oepen; Anette Frank)
-
+    -   encoding of information structure and general discourse-level
+        bits of information; context modeling in (R)MRS: anaphora, ...;
+        reprsentations of discourse status that improve on current
+        def\_q\_rel mess (Stephan Oepen; Anette Frank; Emily Bender)
 -   MRS well-formedness conditions (Ben Waldron)
-
 -   messages: what are they good for? (Francis Bond)
-
 -   the status of the HOOK.INDEX in MRS/RMRS (Francis Bond) \[? What
     does this one mean? --EB\]
 
+### (R)MRS external
+
+-   Whether to propose an ACL SIG on deep linguistic processing (Emily
+    Bender)
+-   MRSs in translation and the prospects for MRS-based interlinguas vs
+    MRS-based transfer (Lars Ahrenberg; volunteer)
 -   Semantics: for instance, in Lisbon one proposal in relation to
     semantics was to have a test suite of sentences created, which would
     then be translated into all the languages currently in use in
@@ -86,10 +94,10 @@
     in parallel in applications; design, availability and uses for
     cross-linguistic evaluation resources, particularly semantics-based
     resources (Valia Kordoni; Laurie Poulson)
-
 -   interfaces to ontologies (Anette Frank)
-
 -   finer-grained lexical semantics (Anette Frank)
+
+### Other
 
 -   FSPP (simple preprocessor) module, usage in specific grammars;
     preprocessors; preprocessor implementation and integration (Ben
@@ -122,14 +130,14 @@
     implementation could actually be straightforward, but what is needed
     in terms of the formalism and processing efficiency? (Stephan Oepen)
 
--   we should review the [ToDo](/ToDo) list(s) from previous meetings
-    and make sure we maintain a shared inventory of known issues and
-    candidate extensions (Stephan Oepen)
-
 -   how do grammarians and developers feel about a limited library of
     relational constraints? would we know how to provide, say, basic
     list and maybe set functionality? (Stephan Oepen) \[lists yay sets
     ick --EB\]
+
+-   we should review the [ToDo](/ToDo) list(s) from previous meetings
+    and make sure we maintain a shared inventory of known issues and
+    candidate extensions (Stephan Oepen)
 
 ## Move to Grammarians
 
