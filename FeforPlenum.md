@@ -61,29 +61,8 @@ attempt has been made to align this with
 
 ## For Plenum
 
-### (R)MRS details
-
--   MRS design issues
-    -   Lexical acquisition, esp. for immature grammars (Emily Bender)
-    -   Pondering the constraint that all noun-relations must have an
-        associated quantifier, in light of languages that don't ever (or
-        hardly ever) express quantifiers overtly within NPs (Emily
-        Bender)
-    -   Inserting pronoun-rels v. leaving unbound indices in pro-drop
-        (Emily Bender)
-    -   encoding of information structure and general discourse-level
-        bits of information; context modeling in (R)MRS: anaphora, ...;
-        reprsentations of discourse status that improve on current
-        def\_q\_rel mess (Stephan Oepen; Anette Frank; Emily Bender)
--   MRS well-formedness conditions (Ben Waldron)
--   messages: what are they good for? (Francis Bond)
--   the status of the HOOK.INDEX in MRS/RMRS (Francis Bond) \[? What
-    does this one mean? --EB\]
-
 ### (R)MRS external
 
--   Whether to propose an ACL SIG on deep linguistic processing (Emily
-    Bender)
 -   MRSs in translation and the prospects for MRS-based interlinguas vs
     MRS-based transfer (Lars Ahrenberg; volunteer)
 -   Semantics: for instance, in Lisbon one proposal in relation to
@@ -99,11 +78,16 @@ attempt has been made to align this with
 
 ### Other
 
+-   Whether to propose an ACL SIG on deep linguistic processing (Emily
+    Bender)
+
 -   FSPP (simple preprocessor) module, usage in specific grammars;
     preprocessors; preprocessor implementation and integration (Ben
     Waldron; Francis Bond; Ulrich Schaefer)
 
 -   large lexica and LexDB (Ben Waldron; Francis Bond)
+
+-   Lexical acquisition, esp. for immature grammars (Emily Bender)
 
 -   automated testing (Francis Bond; Ulrich Schaefer)
 
@@ -112,19 +96,6 @@ attempt has been made to align this with
     etc.) e.g. specified in the inline documentation in such a way that
     it could be processed/extracted automatically from grammar sources
     (Ulrich Schaefer)
-
--   both berthold and dan have been interested in modifier attachment
-    underspecification for a while; i expect a good solution may need
-    support in the processors and new types of MRS post-processing; can
-    we set things up for generation from underspecified inputs? (Stephan
-    Oepen)
-
--   with the german grammar, ambiguity packing is far less effective
-    than for the ERG (or JaCY, for all i know); berthold would like to
-    see a richer restrictor mechanism. related to this, in generation he
-    cannot combine packing and index filtering correctly, because some
-    PVP fronting cases (seemingly) obscure indices too early (Stephan
-    Oepen)
 
 -   how strong is the desire for discontinuous parsing as an option? an
     implementation could actually be straightforward, but what is needed
@@ -140,6 +111,26 @@ attempt has been made to align this with
     candidate extensions (Stephan Oepen)
 
 ## Move to Grammarians
+
+### (R)MRS details
+
+-   MRS design issues
+    -   Pondering the constraint that all noun-relations must have an
+        associated quantifier, in light of languages that don't ever (or
+        hardly ever) express quantifiers overtly within NPs (Emily
+        Bender)
+    -   Inserting pronoun-rels v. leaving unbound indices in pro-drop
+        (Emily Bender)
+    -   encoding of information structure and general discourse-level
+        bits of information; context modeling in (R)MRS: anaphora, ...;
+        reprsentations of discourse status that improve on current
+        def\_q\_rel mess (Stephan Oepen; Anette Frank; Emily Bender)
+-   MRS well-formedness conditions (Ben Waldron)
+-   messages: what are they good for? (Francis Bond)
+-   the status of the HOOK.INDEX in MRS/RMRS (Francis Bond) \[? What
+    does this one mean? --EB\]
+
+### Other
 
 -   Best practices for documenting grammars (Emily Bender)
 -   questions/requests that have emerged out of Sara's work on the BiTSE
@@ -159,6 +150,17 @@ attempt has been made to align this with
 -   for the german grammar, chart dependencies are used heavily but the
     current LKB and PET behavior differs. maybe we should try to
     identify an appropriate generalization and implement it (Stephan
+    Oepen)
+-   with the german grammar, ambiguity packing is far less effective
+    than for the ERG (or JaCY, for all i know); berthold would like to
+    see a richer restrictor mechanism. related to this, in generation he
+    cannot combine packing and index filtering correctly, because some
+    PVP fronting cases (seemingly) obscure indices too early (Stephan
+    Oepen)
+-   both berthold and dan have been interested in modifier attachment
+    underspecification for a while; i expect a good solution may need
+    support in the processors and new types of MRS post-processing; can
+    we set things up for generation from underspecified inputs? (Stephan
     Oepen)
 
 ## Correspond to Talks
