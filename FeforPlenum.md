@@ -61,14 +61,14 @@ attempt has been made to align this with
 
 ## For Plenum
 
-### (R)MRS external
-
 -   MRSs in translation and the prospects for MRS-based interlinguas vs
-    MRS-based transfer (Lars Ahrenberg; volunteer)
--   interfaces to ontologies (Anette Frank)
--   finer-grained lexical semantics (Anette Frank)
+    MRS-based transfer (Lars Ahrenberg;
 
-### Other
+volunteer)
+
+-   interfaces to ontologies (Anette Frank)
+
+-   finer-grained lexical semantics (Anette Frank)
 
 -   Whether to propose an ACL SIG on deep linguistic processing (Emily
     Bender)
@@ -102,7 +102,7 @@ attempt has been made to align this with
     and make sure we maintain a shared inventory of known issues and
     candidate extensions (Stephan Oepen)
 
-## Move to Grammarians
+## Candidates for discussion topics in Grammarians session
 
 ### (R)MRS details
 
@@ -139,7 +139,7 @@ attempt has been made to align this with
     cross-linguistic evaluation resources, particularly semantics-based
     resources (Valia Kordoni; Laurie Poulson)
 
-## Move to Processors
+## Candidates for discussion topics in Processors session
 
 -   LKB/PET compatibility issues (Ben Waldron)
 -   Shared configuration between LKB/PET: reducing and documenting the
