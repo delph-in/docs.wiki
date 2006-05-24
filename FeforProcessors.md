@@ -69,12 +69,12 @@ pro-drop (aka null instantiation).
 
 -   Preprocessors ([FrancisBond](FrancisBond))
 
--   coordination/discussion on SMAF ([UlrichSchafer](/UlrichSchafer))
+-   coordination/discussion on SMAF ([UlrichSchaefer](UlrichSchaefer))
 
 -   preprocessor implementation and integration
-    ([UlrichSchafer](/UlrichSchafer))
+    ([UlrichSchaefer](UlrichSchaefer))
 
--   PET API (proposal, discussion) ([UlrichSchafer](/UlrichSchafer))
+-   PET API (proposal, discussion) ([UlrichSchaefer](UlrichSchaefer))
 
 -   grammar interfaces: clear interface for robustness-related grammar
     elements
@@ -83,7 +83,7 @@ pro-drop (aka null instantiation).
             that it could be processed/extracted automatically from
             grammar sources.
 
-([UlrichSchafer](/UlrichSchafer))
+([UlrichSchaefer](UlrichSchaefer))
 
 ## Tools
 
@@ -94,7 +94,7 @@ If somebody is interested in, I could show how to define SDL cascades in
 HoG (20-30 min.), e.g. taking the recently integrated RMRS-merging
 stylesheets (developed by Anette) as an example. But maybe that's too
 special; an alternative would be a general HoG intro or 'installation
-party'. [UlrichSchafer](/UlrichSchafer))
+party'. ([UlrichSchaefer](UlrichSchaefer): then let's do the latter)
 
 -   Tutorial on web server requested by [FrancisBond](FrancisBond), with
     a view to other grammars being put online
@@ -117,7 +117,8 @@ grammar engineering - a wrapper around the LKB
     -   prover SNARK and Temporal Action Logic. Lars Ahrenberg
 
 -   Automated testing ([FrancisBond](FrancisBond),
-    [UlrichSchafer](/UlrichSchafer))
+    [UlrichSchaefer](UlrichSchaefer), cf. also
+    [TestingWithAnt](TestingWithAnt))
 
 ## Working sessions
 
