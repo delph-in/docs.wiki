@@ -62,9 +62,7 @@ attempt has been made to align this with
 ## For Plenum
 
 -   MRSs in translation and the prospects for MRS-based interlinguas vs
-    MRS-based transfer (Lars Ahrenberg;
-
-volunteer)
+    MRS-based transfer (Lars Ahrenberg; volunteer)
 
 -   interfaces to ontologies (Anette Frank)
 
