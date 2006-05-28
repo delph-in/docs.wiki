@@ -1,57 +1,13 @@
 # Current topics
 
-## Applications
+See also [FeforRmrs](FeforRmrs)
 
--   application of HPSG parser to textretrieval
-    [MiyaoYusuke](/MiyaoYusuke) (probably in plenary session)
-
-## SEM-I
-
--   Current progress
--   Hierarchies in the SEM-I: type hierarcies versus OWL
-
-## MRS and RMRS
-
-(Joint with grammarians session)
-
--   Scoping constraints: beyond qeqs
-    ([BertholdCrysmann](BertholdCrysmann))
-
--   Tense/aspect/plurality etc features in MRS and RMRS
-
--   Representations of discourse status ([EmilyBender](EmilyBender))
-    Representations of discourse status (taking Kaja's work as a
-    starting point) that improve on the current def\_q\_rel-style mess
-
--   Quantifiers with nominal relation ([EmilyBender](EmilyBender))
-
--   Pronoun rels vs prodrop ([EmilyBender](EmilyBender)) Inserting
-    pronoun-rels v. leaving unbound indices in
-
-pro-drop (aka null instantiation).
-
--   MRS wellformedness issues (NTNU)
-
--   MRSs in translation and the prospects for MRS-based interlinguas vs
-    MRS-based transfer. [LarsAhrenberg](/LarsAhrenberg)
-
--   Messages: what are they good for? [FrancisBond](FrancisBond)
-    (absolutely nothing, say it again [AnnCopestake](AnnCopestake))
-
--   Algebra and composition ([AnnCopestake](AnnCopestake)) the status of
-    the HOOK.INDEX in MRS/RMRS ([FrancisBond](FrancisBond))
+Warning: this page is in a highly unstable state: best not to edit
+unless you're one of the organisers! Thanks, Ann.
 
 ## Lexicon building
 
-[TimBaldwin](TimBaldwin) talk in plenary session?
-
--   Joint Force Deep Lexical Acquisition: Prospect and Rumination
-    ([YiZhang](YiZhang)) The talk will cover i) some new experiment
-    results of the deep lexical acquisition (joint work with Valia
-    Kordoni), ii) the acquisition of MWE lexical entries (joint work
-    with Aline Villavicencio and Valia Kordoni), and iii) the evaluation
-    metrics for deep lexical acquisition (joint work with Timothy
-    Baldwin and Valia Kordoni).
+There will be at least two talks about this in the plenary session.
 
 -   Lexical acquisition, esp. for immature grammars
     ([EmilyBender](EmilyBender))
@@ -120,7 +76,33 @@ grammar engineering - a wrapper around the LKB
     [UlrichSchaefer](UlrichSchaefer), cf. also
     [TestingWithAnt](TestingWithAnt))
 
-## Working sessions
+## Working groups
 
--   LexDB: [BenWaldron](BenWaldron) (tutorial requested by
-    [TimBaldwin](TimBaldwin), [LarsAhrenberg](/LarsAhrenberg))
+The aim of a working group is to get something working! Working groups
+are intended for topics that involve a small group that needs to sort
+out something specific/technical. For instance: there's some tool that
+the leader developed, the participants have an active interest in and
+have used at a novice level, but they want it to get it to work on a new
+grammar etc. We will try to identify possible group leaders, who will
+sort out the topic and group composition before Fefor. Scheduling is
+done by the group on an ad-hoc basis.
+
+-   LexDB: [BenWaldron](BenWaldron)
+
+## Installation parties
+
+Suggested by [UlrichSchaefer](UlrichSchaefer). Leaders have expertise in
+some resource. The objective is to get particular resource running on
+participants' computers AND to document on the Wiki on an ongoing basis.
+i.e, rather than take notes on pieces of paper, the installers write
+notes on the Wiki. In an ideal world, later installers have a go at
+installation from the Wiki instructions alone while still at Fefor so we
+get successive stages of refinement. Leaders need to circulate info
+about hardware/software requirements in advance. We will schedule some
+time for these events and identify potential leaders.
+
+\* HoG: [UlrichSchaefer](UlrichSchaefer)
+
+## Tours of resources
+
+Short descriptions of particular resources.
