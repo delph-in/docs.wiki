@@ -32,7 +32,7 @@ Afternoon of June 14th
 -   MRS test suite: extension ([DanFlickinger](DanFlickinger)) and
     parallel test suites ([ValiaKordoni](ValiaKordoni))
 
-## MRS and RMRS and the outside world
+## MRS/RMRS and the outside world
 
 Morning of June 15th
 
