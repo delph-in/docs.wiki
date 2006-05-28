@@ -4,7 +4,9 @@
 unless you're one of the organisers! Thanks, Ann.*
 
 Joint discussion session including (some) grammarians and (some)
-processing folk.
+processing folk. Very roughly divided into topics that are more-or-less
+grammar internal and those which are more related to the external use of
+MRS/RMRS.
 
 ## MRS in grammars
 
