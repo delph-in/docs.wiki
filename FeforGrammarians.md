@@ -1,3 +1,3 @@
-=Grammar Summaries=
+# Grammar Summaries
 
 -   [ErgSummary](ErgSummary)
