@@ -2,9 +2,10 @@
 
 ([UlrichSchaefer](UlrichSchaefer))
 
-A short description of \[<http://www.dfki.de/~uschaefer/sproutomat/>
-SProUTomat\] can be found \[<http://www.dfki.de/~uschaefer/sproutomat/>
-here\].
+A short description of SProUTomat can be found
+\[<http://www.dfki.de/~uschaefer/sproutomat/> here\]. Here is the
+\[<http://www.dfki.de/dfkibib/publications/docs/sproutomat.pdf> LREC-06
+paper\].
 
 I start with a short description of ant I copied from
 <http://ant.apache.org> :
