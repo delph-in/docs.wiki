@@ -39,13 +39,14 @@ tutorial elements).
 The following members of the Standing Committee have volunteered to help
 put together the programme for each of the sections:
 
--   |                |                |                  |                                      |                                                                 |
-    |----------------|----------------|------------------|--------------------------------------|-----------------------------------------------------------------|
-    | **Start**      | **End**        | **Session**      | **Schedule**                         | **Coordinator**                                                 |
-    | 13-jun         | 14-jun (lunch) | Grammars         | [FeforGrammarians](FeforGrammarians) | [DanFlickinger](DanFlickinger)                                  |
-    | 13-jun         | 14-jun (lunch) | Processing Tools | [FeforProcessors](FeforProcessors)   | [AnnCopestake](AnnCopestake)                                    |
-    | 14-jun         | 15-jun (lunch) | Processing Tools | [FeforRmrs](FeforRmrs)               | [AnnCopestake](AnnCopestake) and [DanFlickinger](DanFlickinger) |
-    | 15-jun (lunch) | 17-jun         | Plenary Session  | [FeforPlenum](FeforPlenum)           | [StephanOepen](StephanOepen) and [EmilyBender](EmilyBender)     |
+-   |                        |                  |                                           |                                      |                                                                 |
+    |------------------------|------------------|-------------------------------------------|--------------------------------------|-----------------------------------------------------------------|
+    | **Start**              | **End**          | **Session**                               | **Schedule**                         | **Coordinator**                                                 |
+    | 13-jun after breakfast | 30 minutes later | Organisation meeting for all participants |                                      |                                                                 |
+    | 13-jun                 | 14-jun (lunch)   | Grammars                                  | [FeforGrammarians](FeforGrammarians) | [DanFlickinger](DanFlickinger)                                  |
+    | 13-jun                 | 14-jun (lunch)   | Processing Tools                          | [FeforProcessors](FeforProcessors)   | [AnnCopestake](AnnCopestake)                                    |
+    | 14-jun                 | 15-jun (lunch)   | Processing Tools                          | [FeforRmrs](FeforRmrs)               | [AnnCopestake](AnnCopestake) and [DanFlickinger](DanFlickinger) |
+    | 15-jun (lunch)         | 17-jun           | Plenary Session                           | [FeforPlenum](FeforPlenum)           | [StephanOepen](StephanOepen) and [EmilyBender](EmilyBender)     |
 
 We expect that the coordinators will initiate discussion of topics and
 schedule on the *participants* mailing list in the near future.
@@ -119,5 +120,5 @@ suggestions and pointers. Fefor is also quite close to the
 those who enjoy hiking.
 
 The weather in Fefor this time of year is usually \[???\]. When you're
-packing, don't forget to bring your \[???\] because the hotel has/is
-close to \[???\].
+packing, don't forget to bring your \[???, insect repellant\] because
+the hotel has/is close to \[???\].
