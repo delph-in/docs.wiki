@@ -1,9 +1,63 @@
-# Current topics
+# Processing session
 
 See also [FeforRmrs](FeforRmrs)
 
-Warning: this page is in a highly unstable state: best not to edit
-unless you're one of the organisers! Thanks, Ann.
+*Warning: this page is in a highly unstable state: best not to edit
+unless you're one of the organisers! Thanks, Ann.*
+
+## Suggested timetable
+
+### Morning of the 13th
+
+1.  Plenary meeting to discuss organisation, working groups etc.
+2.  Initial working group meetings over coffee
+3.  Session on testing
+
+### Afternoon of the 13th
+
+1.  Interfaces, preprocessors and standoff annotation.
+2.  Working group meetings etc
+
+### Morning of the 14th
+
+1.  Tools and lexicon building
+
+## Testing (technology and practice for developers)
+
+-   Automated testing ([FrancisBond](FrancisBond),
+    [UlrichSchaefer](UlrichSchaefer), cf. also
+    [TestingWithAnt](TestingWithAnt))
+
+## Interfaces, preprocessors and standoff annotation
+
+-   Standoff Annotation Interface / SMAF ([BenWaldron](BenWaldron) and
+    [UlrichSchaefer](UlrichSchaefer))
+
+-   Preprocessors ([FrancisBond](FrancisBond))
+
+-   PET API (proposal, discussion) ([UlrichSchaefer](UlrichSchaefer))
+
+-   Grammar interfaces: clear interface for robustness-related grammar
+    elements (paths/types/pos-tags/expected tokenization/punctuation
+    etc.) e.g. specified in the inline documentation in such a way that
+    it could be processed/extracted automatically from grammar sources.
+    ([UlrichSchaefer](UlrichSchaefer))
+
+## Tools
+
+-   Presentation/Demonstration: Trollet: tool for multilingual grammar
+    engineering - a wrapper around the LKB
+    ([PavelMihaylov](PavelMihaylov))
+
+-   Presentation/Demonstration: NL1 project by Martin Magnusson,
+    integrated LKB with the theorem prover SNARK and Temporal Action
+    Logic. [LarsAhrenberg](/LarsAhrenberg)
+
+-   Discussion: LKB/PET compatibility issues: shared configuration,
+    reducing and documenting the globals ([FrancisBond](FrancisBond))
+
+-   Multilingual grammar engineering issues (NTNU) \[ not currently sure
+    what this means, have asked - AAC \]
 
 ## Lexicon building
 
@@ -15,66 +69,6 @@ There will be at least two talks about this in the plenary session.
 -   large lexica and LexDB (NTNU)
 
 -   large lexicons ([FrancisBond](FrancisBond))
-
-## Interfaces, preprocessors and standoff annotation
-
--   Standoff Annotation Interface - use in integrating: shallow and deep
-    linguistic processors, speech input ([BenWaldron](BenWaldron))
-
--   fspp (simple preprocessor) module, usage in specific grammars
-
--   Preprocessors ([FrancisBond](FrancisBond))
-
--   coordination/discussion on SMAF ([UlrichSchaefer](UlrichSchaefer))
-
--   preprocessor implementation and integration
-    ([UlrichSchaefer](UlrichSchaefer))
-
--   PET API (proposal, discussion) ([UlrichSchaefer](UlrichSchaefer))
-
--   grammar interfaces: clear interface for robustness-related grammar
-    elements
-    -   (paths/types/pos-tags/expected tokenization/punctuation etc.)
-        -   e.g. specified in the inline documentation in such a way
-            that it could be processed/extracted automatically from
-            grammar sources.
-
-([UlrichSchaefer](UlrichSchaefer))
-
-## Tools
-
--   Heart of Gold Tutorial requested by [TimBaldwin](TimBaldwin),
-    [LarsAhrenberg](/LarsAhrenberg), [FrancisBond](FrancisBond)
-
-If somebody is interested in, I could show how to define SDL cascades in
-HoG (20-30 min.), e.g. taking the recently integrated RMRS-merging
-stylesheets (developed by Anette) as an example. But maybe that's too
-special; an alternative would be a general HoG intro or 'installation
-party'. ([UlrichSchaefer](UlrichSchaefer): then let's do a HoG tutorial)
-
--   Tutorial on web server requested by [FrancisBond](FrancisBond), with
-    a view to other grammars being put online
-
--   PET tutorial requested by [LarsAhrenberg](/LarsAhrenberg)
-
--   \[incr tsdb()\] requested by [LarsAhrenberg](/LarsAhrenberg)
-
-    [PavelMihaylov](PavelMihaylov) (Processing Tools Session)\] Trollet:
-    tool for multilingual
-
-grammar engineering - a wrapper around the LKB
-
--   LKB/PET compatibility issues (NTNU), shared configuration, reducing
-    and documenting the globals ([FrancisBond](FrancisBond))
-
--   multilingual grammar engineering issues (NTNU)
-
--   NL1 project by Martin Magnusson, integrated LKB with the theorem
-    -   prover SNARK and Temporal Action Logic. Lars Ahrenberg
-
--   Automated testing ([FrancisBond](FrancisBond),
-    [UlrichSchaefer](UlrichSchaefer), cf. also
-    [TestingWithAnt](TestingWithAnt))
 
 ## Working groups
 
@@ -89,6 +83,9 @@ done by the group on an ad-hoc basis.
 
 -   LexDB: [BenWaldron](BenWaldron)
 
+-   web server: [StephanOepen](StephanOepen) (objective putting other
+    grammars online)
+
 ## Installation parties
 
 Suggested by [UlrichSchaefer](UlrichSchaefer). Leaders have expertise in
@@ -101,8 +98,26 @@ get successive stages of refinement. Leaders need to circulate info
 about hardware/software requirements in advance. We will schedule some
 time for these events and identify potential leaders.
 
-\* HoG: [UlrichSchaefer](UlrichSchaefer)
+-   HoG: [UlrichSchaefer](UlrichSchaefer)
+
+-   PET: [UlrichSchaefer](UlrichSchaefer)
+
+-   \[incr tsdb()\]: [StephanOepen](StephanOepen)
 
 ## Tours of resources
 
-Short descriptions of particular resources.
+Short descriptions of particular resources. Possibly including:
+
+-   [DanFlickinger](DanFlickinger): Semantic test suite (for people who
+    haven't seen it, in advance of discussion in [FeforRmrs](FeforRmrs))
+
+-   [AnnCopestake](AnnCopestake): Algebra checking tool (for people who
+    haven't seen it, preferably in advance of discussion of algebra in
+    [FeforRmrs](FeforRmrs))
+
+-   [UlrichSchaefer](UlrichSchaefer): Defining SDL cascades in HoG e.g.
+    taking the recently integrated RMRS-merging stylesheets (developed
+    by [AnetteFrank](/AnetteFrank))
+
+Also the resources listed above under working groups or installation
+parties, for people who just want a introduction.
