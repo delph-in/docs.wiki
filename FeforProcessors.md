@@ -50,7 +50,8 @@ volunteer.
     elements (paths/types/pos-tags/expected tokenization/punctuation
     etc.) e.g. specified in the inline documentation in such a way that
     it could be processed/extracted automatically from grammar sources.
-    ([UlrichSchaefer](UlrichSchaefer))
+    ([UlrichSchaefer](UlrichSchaefer): this should obviously be moved to
+    the grammar session or a common discussion group)
 
 ## Tools
 
@@ -129,9 +130,9 @@ Leaders are asked to circulate info about hardware/software requirements
 in advance (this may just take the form of an appropriate link).
 Participants may wish to sign up with leaders in advance of Fefor.
 
--   HoG: [UlrichSchaefer](UlrichSchaefer)
-
--   PET: [UlrichSchaefer](UlrichSchaefer) (???)
+-   HoG: [UlrichSchaefer](UlrichSchaefer) (cf.
+    \[<http://heartofgold.dfki.de/doc/heartofgolddoc.pdf> Heart of Gold
+    documentation\])
 
 -   \[incr tsdb()\]: [StephanOepen](StephanOepen)
 
