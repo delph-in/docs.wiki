@@ -1,12 +1,19 @@
 # MRS and RMRS
 
-*Warning: this page is in a highly unstable state: best not to edit
-unless you're one of the organisers! Thanks, Ann.*
-
 Joint discussion session including (some) grammarians and (some)
 processing folk. Very roughly divided into topics that are more-or-less
 grammar internal and those which are more related to the external use of
 MRS/RMRS.
+
+Scheduled for the afternoon of June 14th and morning of June 15th.
+Participants should email [AnnCopestake](AnnCopestake) before making
+major changes but feel free to make minor additions. People identified
+are possible discussion leaders (in most cases, these are the people who
+suggested a topic). Topics may start with a short presentation, but
+please let [AnnCopestake](AnnCopestake) know if substantial presentation
+time is required (more than 10-15 minutes). Please let
+[AnnCopestake](AnnCopestake) know of any missing topics. Note that this
+schedule is quite packed.
 
 ## MRS in grammars
 
@@ -36,9 +43,8 @@ Afternoon of June 14th
 
 Morning of June 15th
 
--   Tense/aspect/plurality etc features in MRS and RMRS.
-
--   MRS wellformedness issues???(NTNU).
+-   Tense/aspect/plurality etc features in MRS and RMRS
+    ([DanFlickinger](DanFlickinger)).
 
 -   MRSs in translation and the prospects for MRS-based interlinguas vs
     MRS-based transfer ([LarsAhrenberg](/LarsAhrenberg)).
