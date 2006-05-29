@@ -12,6 +12,7 @@
 | Documentation online (link) | No                                       |
 | Online demo (link)          | \[<http://www.delph-in.net/erg>\]        |
 | License                     | MIT                                      |
+| Version                     | 24-May-06                                |
 
 |                                  |       |
 |----------------------------------|------:|
@@ -46,7 +47,7 @@
 | Paraphrasing rules         | Yes                                                                                                                           |
 | SEM-I                      | Yes                                                                                                                           |
 | Application(s)             | MT, email response                                                                                                            |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\], \[wiki:[PetTop](PetTop) PET\], ACE, (\[<http://www-tsujii.is.s.u-tokyo.ac.jp/lilfes> LiLFeS\]) |
+| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\], \[wiki:[PetTop](PetTop) PET\], ACE, (\[<http://www-tsujii.is.s.u-tokyo.ac.jp/lilfes> LILFES\]) |
 | Operating systems          | Linux, Windows, MacOS                                                                                                         |
 | Notes                      |                                                                                                                               |
 
