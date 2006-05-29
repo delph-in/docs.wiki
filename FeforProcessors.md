@@ -1,26 +1,35 @@
 # Processing session
 
-See also [FeforRmrs](FeforRmrs)
+To take place on the 13th and the morning of the 14th, with small group
+activities (see below) proceeding throughout the week at Fefor.
+[FeforRmrs](FeforRmrs) will take place on the afternoon of the 14th and
+morning of the 15th. The emphasis in the processing sessions is intended
+to be on practical activities that are best done face-to-face and where
+we can achieve concrete results while at Fefor. In particular, getting
+existing resources working more widely and improving the wiki
+documentation. We also hope to make progress on ongoing collaborative
+activities, especially those that require negotiations of interface
+standards and so on.
 
-*Warning: this page is in a highly unstable state: best not to edit
-unless you're one of the organisers! Thanks, Ann.*
+Participants should feel free to add additional information to sessions
+(obviously large scale additions are best done with new pages), but
+should email [AnnCopestake](AnnCopestake) with suggestions of changes to
+schedule and topics. Names below are of presenters and also of proposers
+of discussion topics: leaders of discussions and scribes will be added
+when we can work out load. Please email [AnnCopestake](AnnCopestake) to
+volunteer.
 
-## Suggested timetable
+## Preliminary timetable
 
-### Morning of the 13th
-
-1.  Plenary meeting to discuss organisation, working groups etc.
-2.  Initial working group meetings over coffee
-3.  Session on testing
-
-### Afternoon of the 13th
-
-1.  Interfaces, preprocessors and standoff annotation.
-2.  Working group meetings etc
-
-### Morning of the 14th
-
-1.  Tools and lexicon building
+|                       |                                                              |
+|-----------------------|--------------------------------------------------------------|
+| Morning of the 13th   | Plenary meeting to discuss organisation, working groups etc. |
+|                       | Initial working group meetings over coffee                   |
+|                       | Session on testing for developers                            |
+| Afternoon of the 13th | Interfaces, preprocessors and standoff annotation            |
+|                       | Small group activities                                       |
+| Morning of the 14th   | Tools                                                        |
+|                       | Lexicon building                                             |
 
 ## Testing (technology and practice for developers)
 
@@ -54,21 +63,31 @@ unless you're one of the organisers! Thanks, Ann.*
     Logic. [LarsAhrenberg](/LarsAhrenberg)
 
 -   Discussion: LKB/PET compatibility issues: shared configuration,
-    reducing and documenting the globals ([FrancisBond](FrancisBond))
+    reducing and documenting the globals (NTNU,
+    [FrancisBond](FrancisBond)). \[ AAC - would this be better as a
+    Working Group? \]
 
 -   Multilingual grammar engineering issues (NTNU) \[ not currently sure
     what this means, have asked - AAC \]
 
-## Lexicon building
+## Discussion on lexicon building
 
-There will be at least two talks about this in the plenary session.
+-   Requested by [FrancisBond](FrancisBond) and NTNU: details to be
+    decided. (Note that there will be at least two talks about this in
+    the plenary session and that some issues need to be discussed with
+    the grammarians, so this session would be for processing issues and
+    technology development.)
 
--   Lexical acquisition, esp. for immature grammars
-    ([EmilyBender](EmilyBender))
+# Small group activities
 
--   large lexica and LexDB (NTNU)
-
--   large lexicons ([FrancisBond](FrancisBond))
+Much of what we might accomplish at Fefor will be best done in small
+groups. The distinctions made below are not meant to be hard and fast,
+but are intended to help to achieve concrete results. In all cases,
+leaders are named (if leaders have been specified inappropriately,
+please let [AnnCopestake](AnnCopestake) know as soon as possible). Other
+people who may wish to volunteer to lead an activity are asked to add
+themselves and to email [AnnCopestake](AnnCopestake) as soon as
+possible.
 
 ## Working groups
 
@@ -77,26 +96,34 @@ are intended for topics that involve a small group that needs to sort
 out something specific/technical. For instance: there's some tool that
 the leader developed, the participants have an active interest in and
 have used at a novice level, but they want it to get it to work on a new
-grammar etc. We will try to identify possible group leaders, who will
-sort out the topic and group composition before Fefor. Scheduling is
-done by the group on an ad-hoc basis.
+grammar. Group leaders will sort out the topics and group composition
+before Fefor (as far as possible). Scheduling is done by the group on an
+ad-hoc basis. Leaders are asked to add a page to the wiki for their
+groups. Groups will report back to the plenary session.
 
--   LexDB: [BenWaldron](BenWaldron)
+-   LexDB: [BenWaldron](BenWaldron) (objective to get more grammars
+    using the LexDB)
 
--   web server: [StephanOepen](StephanOepen) (objective putting other
-    grammars online)
+-   web server: [StephanOepen](StephanOepen) (suggested by
+    [FrancisBond](FrancisBond): objective is putting other grammars
+    online)
 
 ## Installation parties
 
 Suggested by [UlrichSchaefer](UlrichSchaefer). Leaders have expertise in
 some resource. The objective is to get particular resource running on
-participants' computers AND to document on the Wiki on an ongoing basis.
-i.e, rather than take notes on pieces of paper, the installers write
-notes on the Wiki. In an ideal world, later installers have a go at
-installation from the Wiki instructions alone while still at Fefor so we
-get successive stages of refinement. Leaders need to circulate info
-about hardware/software requirements in advance. We will schedule some
-time for these events and identify potential leaders.
+participants' computers **AND** to document the instructions on the Wiki
+on an ongoing basis. That is, rather than take notes on pieces of paper,
+the **installers** write detailed notes on the Wiki. We would like later
+installers to try installation from the Wiki instructions alone while
+still at Fefor so that if things go wrong they can get help easily and
+then refine the wiki instructions. This is intended for situations less
+complex than those to be addressed by working groups: the leaders should
+believe they can get the software working relatively straightforwardly.
+
+Leaders are asked to circulate info about hardware/software requirements
+in advance (this may just take the form of an appropriate link).
+Participants may wish to sign up with leaders in advance of Fefor.
 
 -   HoG: [UlrichSchaefer](UlrichSchaefer)
 
@@ -106,7 +133,8 @@ time for these events and identify potential leaders.
 
 ## Tours of resources
 
-Short descriptions of particular resources. Possibly including:
+Short descriptions of particular resources for small groups. Possibly
+including:
 
 -   [DanFlickinger](DanFlickinger): Semantic test suite (for people who
     haven't seen it, in advance of discussion in [FeforRmrs](FeforRmrs))
@@ -119,5 +147,6 @@ Short descriptions of particular resources. Possibly including:
     taking the recently integrated RMRS-merging stylesheets (developed
     by [AnetteFrank](/AnetteFrank))
 
-Also the resources listed above under working groups or installation
-parties, for people who just want a introduction.
+Also, if time permits, tours could be given of the resources listed
+above under working groups or installation parties, for people who just
+want a introduction.
