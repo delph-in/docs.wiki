@@ -13,17 +13,17 @@
 | Online demo (link)          | \[<http://www.delph-in.net/erg>\]        |
 | License                     | MIT                                      |
 
-|                                 |       |
-|---------------------------------|------:|
-| Number of lexical leaf types    |   864 |
-| Total number of lexical types   |  1822 |
-| Number of lexical rules         |    26 |
-| Number of syntactic rules       |   153 |
-| Total number of types (no GLBs) |  4303 |
-| Lexical entries - Hand-built    | 24191 |
-| Lexical entries - External src  |     0 |
-| Lines of TDL (excl lexicon)     | 28610 |
-| Lines of comments               |  5757 |
+|                                  |       |
+|----------------------------------|------:|
+| Number of lexical leaf types     |   864 |
+| Total number of lexical types    |  1822 |
+| Number of lexical rules          |    26 |
+| Number of syntactic rules        |   153 |
+| Total number of types (no GLBs)  |  4303 |
+| Lexical entries: Hand-built      | 24191 |
+| Lexical entries: External source |     0 |
+| Lines of TDL (excl lexicon)      | 28610 |
+| Lines of comments                |  5757 |
 
 |                            |                                                                           |
 |----------------------------|:--------------------------------------------------------------------------|
