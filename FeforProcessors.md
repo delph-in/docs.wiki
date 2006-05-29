@@ -110,16 +110,20 @@ groups. Groups will report back to the plenary session.
 
 ## Installation parties
 
-Suggested by [UlrichSchaefer](UlrichSchaefer). Leaders have expertise in
-some resource. The objective is to get particular resource running on
-participants' computers **AND** to document the instructions on the Wiki
-on an ongoing basis. That is, rather than take notes on pieces of paper,
-the **installers** write detailed notes on the Wiki. We would like later
-installers to try installation from the Wiki instructions alone while
-still at Fefor so that if things go wrong they can get help easily and
-then refine the wiki instructions. This is intended for situations less
-complex than those to be addressed by working groups: the leaders should
-believe they can get the software working relatively straightforwardly.
+Suggested by [UlrichSchaefer](UlrichSchaefer). (I suggested this as an
+alternative pharmaceutical form for or addendum to tutorials, BTW HoG
+installation is already documented in this way, and I am not the author
+of the following extended definition of installation party. -Uli)
+Leaders have expertise in some resource. The objective is to get
+particular resource running on participants' computers **AND** to
+document the instructions on the Wiki on an ongoing basis. That is,
+rather than take notes on pieces of paper, the **installers** write
+detailed notes on the Wiki. We would like later installers to try
+installation from the Wiki instructions alone while still at Fefor so
+that if things go wrong they can get help easily and then refine the
+wiki instructions. This is intended for situations less complex than
+those to be addressed by working groups: the leaders should believe they
+can get the software working relatively straightforwardly.
 
 Leaders are asked to circulate info about hardware/software requirements
 in advance (this may just take the form of an appropriate link).
@@ -127,7 +131,7 @@ Participants may wish to sign up with leaders in advance of Fefor.
 
 -   HoG: [UlrichSchaefer](UlrichSchaefer)
 
--   PET: [UlrichSchaefer](UlrichSchaefer)
+-   PET: [UlrichSchaefer](UlrichSchaefer) (???)
 
 -   \[incr tsdb()\]: [StephanOepen](StephanOepen)
 
@@ -145,7 +149,8 @@ including:
 
 -   [UlrichSchaefer](UlrichSchaefer): Defining SDL cascades in HoG e.g.
     taking the recently integrated RMRS-merging stylesheets (developed
-    by [AnetteFrank](/AnetteFrank))
+    by [AnetteFrank](/AnetteFrank)) (could be part of HoG tutorial or
+    installation party)
 
 Also, if time permits, tours could be given of the resources listed
 above under working groups or installation parties, for people who just
