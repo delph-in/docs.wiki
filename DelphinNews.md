@@ -1,8 +1,8 @@
 -   FEB-06 \[<http://wiki.delph-in.net/moin/JerezTop> Delphin Developers
     Meeting\] (Jerez, Spain). At this meeting we made some progress on
     merging the two branches of \[[PetTop](PetTop) PET\] (main and oe),
-    as well as harmonizing the \[[PetTop](PetTop) PET\] and the
-    \[[LkbTop](LkbTop) LKB\].
+    as well as harmonizing the \[wiki:[PetTop](PetTop) PET\] and the
+    \[wiki:[LkbTop](LkbTop) LKB\].
 
 -   OCT-05 NTT (in the person of Francis Bond) hosts the fourth workshop
     of the \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html>
