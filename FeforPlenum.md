@@ -46,7 +46,7 @@
 | 12:30-14:30 | Lunch                                                                                               |                                   |
 | 14:30-15:00 | Prospects and Challenges for Deep Processing                                                        | Hans Uszkoreit                    |
 | 15:00-15:30 | *Discussion* Whether to Propose an ACL SIG on Deep Linguistic Processing                            | Moderator: Emily Bender Scribe:   |
-| 15:30-16:00 |                                                                                                     |                                   |
+| 15:30-16:00 | *Discussion* Towards a Parallel DELPH-IN Corpus                                                     | Moderator: Scribe: Stephan Oepen  |
 | 16:00-16:30 | Coffee Break                                                                                        |                                   |
 | 16:30-17:00 |                                                                                                     |                                   |
 | 17:00-17:30 |                                                                                                     |                                   |
