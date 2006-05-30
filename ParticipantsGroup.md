@@ -71,6 +71,8 @@ interfere with access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
+    -   (confirmed)
+
 -   [AnetteFrank](/AnetteFrank)
 
     -   (arr 15 June late afternoon/evening, dep 17 June)
