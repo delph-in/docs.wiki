@@ -2,55 +2,55 @@
 
 ## 15-Jun
 
-|             |                                                                                                           |                     |
-|-------------|-----------------------------------------------------------------------------------------------------------|---------------------|
-| 12:30-14:30 | Lunch                                                                                                     |                     |
-| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                                                              | Dan Flickinger      |
-| 15:00-15:30 | [FeforProcessors](FeforProcessors) / [FeforRmrs](FeforRmrs) Summary                                       | Ann Copestake       |
-| 15:30-16:00 | Prospects and challenges for deep processing                                                              | Hans Uszkoreit      |
-| 16:00-16:30 | Coffee break                                                                                              |                     |
-| 16:30-17:00 | Overview of where we are in LOGON and our bi-directional exchange of software and resources with DELPH-IN | Stephan Oepen       |
-| 17:00-17:30 | Heart of Gold developments and future plans                                                               | Ulrich Schaefer     |
-| 17:30-18:00 | Latest results from the Hinoki project at NTT                                                             | Francis Bond et al. |
+|             |                                                                       |                     |
+|-------------|-----------------------------------------------------------------------|---------------------|
+| 12:30-14:30 | Lunch                                                                 |                     |
+| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                          | Dan Flickinger      |
+| 15:00-15:30 | [FeforProcessors](FeforProcessors) and [FeforRmrs](FeforRmrs) Summary | Ann Copestake       |
+| 15:30-16:00 |                                                                       |                     |
+| 16:00-16:30 | Coffee Break                                                          |                     |
+| 16:30-17:00 |                                                                       |                     |
+| 17:00-17:30 | Heart of Gold Developments and Future Plans                           | Ulrich Schaefer     |
+| 17:30-18:00 | Latest Results from the Hinoki Project at NTT                         | Francis Bond et al. |
 
 ## 16-Jun
 
-|             |                                                                                                                                                                                                                                                                                     |                                  |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
-| 9:00-9:30   | update on various bits and pieces I've been doing relating to deep lexical acquisition for the ERG and JACY                                                                                                                                                                         | Tim Baldwin                      |
-| 9:30-10:00  | Discussion: Lexical acquisition for immature grammars                                                                                                                                                                                                                               | Moderator: Emily Bender Scribe:  |
-| 10:00-10:30 | Morphology                                                                                                                                                                                                                                                                          | Ann Copestake                    |
-| 10:30-11:00 | Coffee Break                                                                                                                                                                                                                                                                        |                                  |
-| 11:00-11:30 | Whence the Matrix?                                                                                                                                                                                                                                                                  | Emily Bender                     |
-| 11:30-12:00 | [NorSource](/NorSource): current state, development issues                                                                                                                                                                                                                          | Lars Hellan, Dorothee Beermann   |
-| 12:00-12:30 | benefits of using the LKB and grammar engineering for field linguists and how these can benefit their fieldwork, data collection, and descriptive analyses                                                                                                                          | Steven Moran                     |
-| 12:30-14:30 | Lunch                                                                                                                                                                                                                                                                               |                                  |
-| 14:30-15:00 | update on what has been done in Linköping since we last met. This would basically include the work on the BiTSE Swedish-English grammar and the NL1 project by Martin Magnusson, a PhD student here, who has integrated LKB with the theorem prover SNARK and Temporal Action Logic | Lars Ahrenberg                   |
-| 15:00-15:30 | application of our HPSG parser to text retrieval                                                                                                                                                                                                                                    | Yusuke Miyao                     |
-| 15:30-15:45 | Turing Center at UW                                                                                                                                                                                                                                                                 | Emily Bender                     |
-| 15:45-16:30 | Coffee Break                                                                                                                                                                                                                                                                        |                                  |
-| 16:30-17:00 | how strong is the desire for discontinuous parsing as an option? an implementation could actually be straightforward, but what is needed in terms of the formalism and processing efficiency?                                                                                       | Moderator: Stephan Oepen Scribe: |
-| 17:00-17:30 | how do grammarians and developers feel about a limited library of relational constraints? would we know how to provide, say, basic list and maybe set functionality?                                                                                                                | Moderator: Stephan Oepen Scribe: |
-| 17:30-18:00 | Open Issues: How we can best channel DELPH-IN effort to areas of research benefitting futher DELPH-IN work                                                                                                                                                                          | Moderator: Ann Copestake Scribe: |
+|             |                                                                                                                                                                                                            |                                  |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| 9:00-9:30   | Deep Lexical Acquisition for the ERG and JACY                                                                                                                                                              | Tim Baldwin                      |
+| 9:30-10:00  | *Discussion* Lexical Acquisition for Immature Grammars                                                                                                                                                     | Moderator: Emily Bender Scribe:  |
+| 10:00-10:30 | Morphology                                                                                                                                                                                                 | Ann Copestake                    |
+| 10:30-11:00 | Coffee Break                                                                                                                                                                                               |                                  |
+| 11:00-11:30 | Whence the Matrix?                                                                                                                                                                                         | Emily Bender                     |
+| 11:30-12:00 | [NorSource](/NorSource): Current State, Development Issues                                                                                                                                                 | Lars Hellan, Dorothee Beermann   |
+| 12:00-12:30 | Benefits of Using the LKB and Grammar Engineering for Field Linguists                                                                                                                                      | Steven Moran                     |
+| 12:30-14:30 | Lunch                                                                                                                                                                                                      |                                  |
+| 14:30-15:00 | Update on What has been Done in Linköping since we Last Met                                                                                                                                                | Lars Ahrenberg                   |
+| 15:00-15:30 | Application of our HPSG parser to Text Retrieval                                                                                                                                                           | Yusuke Miyao                     |
+| 15:30-15:45 | Turing Center at UW                                                                                                                                                                                        | Emily Bender                     |
+| 15:45-16:30 | Coffee Break                                                                                                                                                                                               |                                  |
+| 16:30-17:00 | *Discussion* How strong is the desire for discontinuous parsing as an option? an implementation could actually be straightforward, but what is needed in terms of the formalism and processing efficiency? | Moderator: Stephan Oepen Scribe: |
+| 17:00-17:30 | *Discussion* How do grammarians and developers feel about a limited library of relational constraints? would we know how to provide, say, basic list and maybe set functionality?                          | Moderator: Stephan Oepen Scribe: |
+| 17:30-18:00 | *Discussion* Open Issues: How we can best channel DELPH-IN effort to areas of research benefitting futher DELPH-IN work                                                                                    | Moderator: Ann Copestake Scribe: |
 
 ## 17-Jun
 
-|             |                                                                                        |                                 |
-|-------------|----------------------------------------------------------------------------------------|---------------------------------|
-| 9:30-10:00  | update of the French grammar                                                           | Jesse Tseng                     |
-| 10:00-10:30 | update of the Spanish grammar, including integration of external shallow NLP component | Montserrat Marimon              |
-| 10:30-11:00 | Coffee Break                                                                           |                                 |
-| 11:00-11:30 | realization ranking and [MaxEnt](/MaxEnt) (and SVM) experimentation \[incr tsdb()\]    | Erik Velldal                    |
-| 11:30-12:00 |                                                                                        |                                 |
-| 12:00-12:30 | Whether to propose an ACL SIG on deep linguistic processing                            | Moderator: Emily Bender Scribe: |
-| 12:30-14:30 | Lunch                                                                                  |                                 |
-| 14:30-15:00 |                                                                                        |                                 |
-| 15:00-15:30 |                                                                                        |                                 |
-| 15:30-16:00 |                                                                                        |                                 |
-| 16:00-16:30 | Coffee Break                                                                           |                                 |
-| 16:30-17:00 |                                                                                        |                                 |
-| 17:00-17:30 |                                                                                        |                                 |
-| 17:30-18:00 |                                                                                        |                                 |
+|             |                                                                                                     |                                   |
+|-------------|-----------------------------------------------------------------------------------------------------|-----------------------------------|
+| 09:30-10:00 | Update of the French Grammar                                                                        | Jesse Tseng                       |
+| 10:00-10:30 | Update of the Spanish Grammar, Including the Integration of an External Shallow NLP Component       | Montserrat Marimon                |
+| 10:30-11:00 | Coffee Break                                                                                        |                                   |
+| 11:00-11:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                       | Stephan Oepen                     |
+| 11:30-12:00 | Realization Ranking and Experimentation in \[incr tsdb()\]                                          | Erik Velldal                      |
+| 12:00-12:30 | *Discussion* MRS in Translation and the Prospects for MRS-Based Interlinguas vs. MRS-Based Transfer | Moderator: Lars Ahrenberg Scribe: |
+| 12:30-14:30 | Lunch                                                                                               |                                   |
+| 14:30-15:00 | Prospects and Challenges for Deep Processing                                                        | Hans Uszkoreit                    |
+| 15:00-15:30 | *Discussion* Whether to Propose an ACL SIG on Deep Linguistic Processing                            | Moderator: Emily Bender Scribe:   |
+| 15:30-16:00 |                                                                                                     |                                   |
+| 16:00-16:30 | Coffee Break                                                                                        |                                   |
+| 16:30-17:00 |                                                                                                     |                                   |
+| 17:00-17:30 |                                                                                                     |                                   |
+| 17:30-18:00 |                                                                                                     |                                   |
 
 NB: Train for Gardemoen/Oslo leaves Vinstra at 19:45
 
@@ -258,7 +258,8 @@ see [FeforProcessors](FeforProcessors)
 
 \[ see [FeforProcessors](FeforProcessors) - AAC \]
 
--   Heart of Gold (Tim Baldwin, Lars Ahrenberg, Francis Bond
+-   Heart of Gold (Tim Baldwin, Lars Ahrenberg, Francis Bond, Stephan
+    Oepen)
 -   Lexical Database (Tim Baldwin, Lars Ahrenberg)
 -   \[incr tsdb()\] (Lars Ahrenberg)
 -   PET (Lars Ahrenberg)
