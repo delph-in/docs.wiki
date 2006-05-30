@@ -1,12 +1,16 @@
--   FEB-06 \[<http://wiki.delph-in.net/moin/JerezTop> Delphin Developers
-    Meeting\] (Jerez, Spain). At this meeting we made some progress on
-    merging the two branches of \[wiki:[PetTop](PetTop) PET\] (main and
-    oe), as well as harmonizing the \[wiki:[PetTop](PetTop) PET\] and
-    the \[wiki:[LkbTop](LkbTop) LKB\].
+-   **Jun-06** The \[wiki:[FeforTop](FeforTop) Second Delphin Meeting\]
+    will be held in Fefor, Norway.
 
--   OCT-05 NTT (in the person of Francis Bond) hosts the fourth workshop
-    of the \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html>
-    A Contrastive Study of Korean and Japanese Syntax and Semantics:
+-   **FEB-06** \[wiki:[JerezTop](JerezTop) Delphin Developers Meeting\]
+    (Jerez, Spain). At this meeting we made some progress on merging the
+    two branches of \[wiki:[PetTop](PetTop) PET\] (main and oe), as well
+    as harmonizing the \[wiki:[PetTop](PetTop) PET\] and the
+    \[wiki:[LkbTop](LkbTop) LKB\].
+
+-   **OCT-05** NTT (in the person of Francis Bond) hosts the fourth
+    workshop of the
+    \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html> A
+    Contrastive Study of Korean and Japanese Syntax and Semantics:
     Feasibility of Porting and Cross-Development of Grammars between Two
     Different Multilingual Processing Systems\] at
     \[<http://www.kecl.ntt.co.jp/> NTT Communications Research
@@ -15,7 +19,7 @@
     \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> Korean Resource
     Grammar\].
 
--   OCT-05 As part of the Second International Joint Conference on
+-   **OCT-05** As part of the Second International Joint Conference on
     Natural Language Processing (\[<http://www.afnlp.org/IJCNLP05/>
     IJCNLP-05\]), DELPH-IN members organize the 6th International
     Workshop on Linguistically Interpreted Corpora
@@ -28,18 +32,18 @@
     for selective enumeration of n-best results, and presents an
     in-depth empirical evaluation.
 
--   OCT-05 Jong-Bok Kim hosts the third workshop of the
+-   **OCT-05** Jong-Bok Kim hosts the third workshop of the
     \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html> A
     Contrastive Study of Korean and Japanese Syntax and Semantics:
     Feasibility of Porting and Cross-Development of Grammars between Two
     Different Multilingual Processing Systems\] in Seoul, Korea,
     bringing together researchers from both HPSG and LFG.
 
--   AUG-05 The inaugural DELPH-IN meeting is held after
+-   **AUG-05** The inaugural DELPH-IN meeting is held after
     \[<http://hpsg2005.di.fc.ul.pt/> HPSG-2005\] in Lisbon, Portugal.
     Almost 40 participants attended the 3 day event.
 
--   OCT-04 The \[<http://www.project-deepthought.net/> Deep-Thought
+-   **OCT-04** The \[<http://www.project-deepthought.net/> Deep-Thought
     Consortium\] holds its Final Project Review in Lido di Camaiore
     (Italy) and receives high acclaim for its
     \[<http://www.delph-in.net/hog/> Heart of Gold\] integration and
@@ -50,16 +54,16 @@
     understanding with some 20 participants from both academia and
     industry.
 
--   SEP-04 As part of an on-going effort to harmonize distribution and
-    documentation of DELPH-IN resources, the infrastructure relocates to
-    a new server provided by the Oslo University
+-   **SEP-04** As part of an on-going effort to harmonize distribution
+    and documentation of DELPH-IN resources, the infrastructure
+    relocates to a new server provided by the Oslo University
     \[<http://www.emmtee.net/> MT Research Group\]. New services go
     on-line, including a unified \[<http://lists.delph-in.net/> mailing
     list manager\], \[<http://traffic.delph-in.net/> concise web access
     statistics\], and a \[<http://wiki.delph-in.net/moin/> wiki forum\]
     for collaborative publishing.
 
--   SEP-04 The EU-funded \[<http://www.project-deepthought.net/>
+-   **SEP-04** The EU-funded \[<http://www.project-deepthought.net/>
     Deep-Thought Consortium\] (coordinated at Saarland University by
     Hans Uszkoreit and Melanie Siegel), completes the integration of its
     \[<http://www.delph-in.net/hog/> Heart of Gold\] core architecture
@@ -67,68 +71,68 @@
     (currently) six major languages; see the
     \[<http://www.delph-in.net/hog/> on-line\] demonstration.
 
--   AUG-04 As part of the \[<http://www.issco.unige.ch/coling2004/> 20th
-    International Conference on Computational Linguistics\], DELPH-IN
-    members organize the 5th International Workshop on Linguistically
-    Interpreted Corpora (\[<http://www.coli.uni-sb.de/linc04/>
-    LINC-04\]) in Geneva (Switzerland). Reflecting the large number of
-    high-quality presentations at the workshop, the organizers prepare a
-    follow-up publication as a journal special issue.
+-   **AUG-04** As part of the \[<http://www.issco.unige.ch/coling2004/>
+    20th International Conference on Computational Linguistics\],
+    DELPH-IN members organize the 5th International Workshop on
+    Linguistically Interpreted Corpora
+    (\[<http://www.coli.uni-sb.de/linc04/> LINC-04\]) in Geneva
+    (Switzerland). Reflecting the large number of high-quality
+    presentations at the workshop.
 
--   AUG-04 DELPH-IN members organize a workshop on
+-   **AUG-04** DELPH-IN members organize a workshop on
     \[<http://www.ccl.kuleuven.ac.be/hpsg2004/workshop.php> Semantics in
     Grammar Engineering\] in conjunction with the 11th International
     Conference on Head-Driven Phrase Structure Grammar
     (\[<http://www.ccl.kuleuven.ac.be/hpsg2004/index.php> HPSG-2005\])
     in Leuven (Belgium).
 
--   SEP-03 As part of the \[<http://www.masda.vxu.se/~rics/TLT2003/>
+-   **SEP-03** As part of the \[<http://www.masda.vxu.se/~rics/TLT2003/>
     Second International Workshop on Treebanks and Linguistic Theory\],
     Stephan Oepen gives an invited overview presentation of the LinGO
     Redwoods treebank initiative: *Treebanks versus Linguistic Theory.
     --- Anyone Need Grammars?*
 
--   AUG-03 DELPH-IN members organize the
+-   **AUG-03** DELPH-IN members organize the
     \[<http://www.dfki.de/~siegel/esslli/index.html> International
     Workshop on Multilingual Grammar Engineering\] during the
     \[<http://www.logic.at/esslli03/> European Summer School for Logic,
     Language, and Information 2003\] in Vienna (Austria).
 
--   JUL-03 \[<http://www.kecl.ntt.co.jp/> NTT Communications Research
-    Laboratories\] launches a project on parsing Japanese dictionary
-    definitions using the DELPH-IN JaCY grammar in conjunction with the
-    LKB, PET, and \[incr tsdb()\]; inspired by the LinGO Redwoods
-    approach, the project expects to treebank several tens of thousands
-    of definitions and use the analysis results for knowledge
-    acquisition.
+-   **JUL-03** \[<http://www.kecl.ntt.co.jp/> NTT Communications
+    Research Laboratories\] launches a project on parsing Japanese
+    dictionary definitions using the DELPH-IN JaCY grammar in
+    conjunction with the LKB, PET, and \[incr tsdb()\]; inspired by the
+    LinGO Redwoods approach, the project expects to treebank several
+    tens of thousands of definitions and use the analysis results for
+    knowledge acquisition.
 
--   APR-03 The \[<http://lingo.stanford.edu> LinGO Laboratory\] at
+-   **APR-03** The \[<http://lingo.stanford.edu> LinGO Laboratory\] at
     \[<http://www-csli.stanford.edu> CSLI Stanford\] (re-)activates its
     \[<http://lingo.stanford.edu:8000/erg> on-line web interface\] to
     the \[<http://www.delph-in.net/erg/> English Resource Grammar\].
 
--   JAN-03 The Norwegian \[<http://www.emmtee.net/> LOGON Consortium\],
-    a machine translation effort funded by the Norwegian government and
-    (proportional to capita) twice the size of Verbmobil starts a
-    four-year grant; LOGON has decided to use MRS for meaning
+-   **JAN-03** The Norwegian \[<http://www.emmtee.net/> LOGON
+    Consortium\], a machine translation effort funded by the Norwegian
+    government and (proportional to capita) twice the size of Verbmobil
+    starts a four-year grant; LOGON has decided to use MRS for meaning
     representation and the LKB and LinGO ERG for transfer and
     generation.
 
--   OCT-02 The EU-funded IST consortium
+-   **OCT-02** The EU-funded IST consortium
     \[<http://www.project-deepthought.net/> Deep-Thought\] starts a
     two-year grant for research into the use of **deep** processing in
     innovative information extraction, email management, and creative
     authoring applications.
 
--   SEP-02 Edinburgh and Stanford Universities start a joint three-year
-    grant on
+-   **SEP-02** Edinburgh and Stanford Universities start a joint
+    three-year grant on
     \[<http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6>
     Robust Semantic Interpretation (ROSIE)\], using the LKB, LinGO ERG,
     and Reedwoods treebank for research on the integration of
     discourse-level modelling and stochastic and active learning
     approaches to disambiguation.
 
--   AUG-02 Hans Uszkoreit presents an invited presentation on DELPH-IN
-    research and resources to the
+-   **AUG-02** Hans Uszkoreit presents an invited presentation on
+    DELPH-IN research and resources to the
     \[<http://www.coling2002.sinica.edu.tw/> 19th International
     Conference on Computational Linguistics\] in Taipei (Taiwain).
