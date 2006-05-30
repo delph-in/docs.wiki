@@ -15,23 +15,23 @@
 
 ## 16-Jun
 
-|             |              |     |
-|-------------|:------------:|:---:|
-| 9:00-9:30   |              |     |
-| 9:30-10:00  |              |     |
-| 10:00-10:30 |              |     |
-| 10:30-11:00 | Coffee Break |     |
-| 11:00-11:30 |              |     |
-| 11:30-12:00 |              |     |
-| 12:00-12:30 |              |     |
-| 12:30-14:30 |    Lunch     |     |
-| 14:30-15:00 |              |     |
-| 15:00-15:30 |              |     |
-| 15:30-16:00 |              |     |
-| 16:00-16:30 | Coffee Break |     |
-| 16:30-17:00 |              |     |
-| 17:00-17:30 |              |     |
-| 17:30-18:00 |              |     |
+|             |                                                                                                                                                                                                                                                                                     |                                           |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
+| 9:00-9:30   | update on various bits and pieces I've been doing relating to deep lexical acquisition for the ERG and JACY                                                                                                                                                                         | Tim Baldwin)                              |
+| 9:30-10:00  | Discussion: Lexical acquisition for immature grammars                                                                                                                                                                                                                               | Moderator: Emily Bender&lt;br&gt;Scribe:  |
+| 10:00-10:30 | Morphology                                                                                                                                                                                                                                                                          | Ann Copestake                             |
+| 10:30-11:00 | Coffee Break                                                                                                                                                                                                                                                                        |                                           |
+| 11:00-11:30 | Whence the Matrix?                                                                                                                                                                                                                                                                  | Emily Bender                              |
+| 11:30-12:00 | [NorSource](/NorSource): current state, development issues                                                                                                                                                                                                                          | Lars Hellan, Dorothee Beermann)           |
+| 12:00-12:30 | benefits of using the LKB and grammar engineering for field linguists and how these can benefit their fieldwork, data collection, and descriptive analyses                                                                                                                          | Steven Moran                              |
+| 12:30-14:30 | Lunch                                                                                                                                                                                                                                                                               |                                           |
+| 14:30-15:00 | update on what has been done in Linköping since we last met. This would basically include the work on the BiTSE Swedish-English grammar and the NL1 project by Martin Magnusson, a PhD student here, who has integrated LKB with the theorem prover SNARK and Temporal Action Logic | Lars Ahrenberg                            |
+| 15:00-15:30 | application of our HPSG parser to text retrieval                                                                                                                                                                                                                                    | Yusuke Miyao                              |
+| 15:30-15:45 | Turing Center at UW (Emily Bender)                                                                                                                                                                                                                                                  |                                           |
+| 15:45-16:30 | Coffee Break                                                                                                                                                                                                                                                                        |                                           |
+| 16:30-17:00 | how strong is the desire for discontinuous parsing as an option? an implementation could actually be straightforward, but what is needed in terms of the formalism and processing efficiency?                                                                                       | Moderator: Stephan Oepen&lt;br&gt;Scribe: |
+| 17:00-17:30 |                                                                                                                                                                                                                                                                                     |                                           |
+| 17:30-18:00 |                                                                                                                                                                                                                                                                                     |                                           |
 
 ## 17-Jun
 
@@ -65,23 +65,23 @@ session despite what the proposer indicated.
 
 -   /summary of Processors session (? Ann Copestake)
 
--   update on various bits and pieces I've been doing relating to deep
+-   /update on various bits and pieces I've been doing relating to deep
     lexical acquisition for the ERG and JACY (Tim Baldwin)
 
--   morphology (Ann Copestake)
+-   /morphology (Ann Copestake)
 
--   Whence the Matrix? (Emily Bender)
+-   /Whence the Matrix? (Emily Bender)
 
--   [NorSource](/NorSource): current state, development issues (Lars
-    Hellan, Dorothee Beermann)
+-   [/NorSource](/FeforPlenum/NorSource): current state, development
+    issues (Lars Hellan, Dorothee Beermann)
 
--   update on what has been done in Linköping since we last met. This
+-   /update on what has been done in Linköping since we last met. This
     would basically include the work on the BiTSE Swedish-English
     grammar and the NL1 project by Martin Magnusson, a PhD student here,
     who has integrated LKB with the theorem prover SNARK and Temporal
     Action Logic (Lars Ahrenberg)
 
--   application of our HPSG parser to text retrieval (Yusuke Miyao)
+-   /application of our HPSG parser to text retrieval (Yusuke Miyao)
 
 -   /latest results from the Hinoki project at NTT (Francis Bond et al.)
 
@@ -90,7 +90,7 @@ session despite what the proposer indicated.
 -   update of the Spanish grammar, including integration of external
     shallow NLP component (Montserrat Marimon)
 
--   benefits of using the LKB and grammar engineering for field
+-   /benefits of using the LKB and grammar engineering for field
     linguists and how these can benefit their fieldwork, data
     collection, and descriptive analyses (Steven Moran)
 
@@ -104,7 +104,7 @@ session despite what the proposer indicated.
 -   realization ranking and [MaxEnt](/MaxEnt) (and SVM) experimentation
     \[incr tsdb()\] (Erik Velldal)
 
--   Turing Center at UW (Emily Bender)
+-   /Turing Center at UW (Emily Bender)
 
 # Discussion topics
 
@@ -138,7 +138,7 @@ attempt has been made to align this with
 -   large lexica and LexDB (Ben Waldron; Francis Bond) \[ AAC -
     [FeforProcessors](FeforProcessors) \]
 
--   Lexical acquisition, esp. for immature grammars (Emily Bender)
+-   /Lexical acquisition, esp. for immature grammars (Emily Bender)
 
 -   automated testing (Francis Bond; Ulrich Schaefer) \[ AAC - initial
     session in [FeforProcessors](FeforProcessors) \]
