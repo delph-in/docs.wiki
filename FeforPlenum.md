@@ -9,7 +9,7 @@
 | 15:00-15:30 | [FeforProcessors](FeforProcessors) and [FeforRmrs](FeforRmrs) Summary | Ann Copestake       |
 | 15:30-16:00 |                                                                       |                     |
 | 16:00-16:30 | Coffee Break                                                          |                     |
-| 16:30-17:00 |                                                                       |                     |
+| 16:30-17:00 | Whence the Matrix?                                                    | Emily Bender        |
 | 17:00-17:30 | Heart of Gold Developments and Future Plans                           | Ulrich Schaefer     |
 | 17:30-18:00 | Latest Results from the Hinoki Project at NTT                         | Francis Bond et al. |
 
@@ -19,9 +19,9 @@
 |-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
 | 9:00-9:30   | Deep Lexical Acquisition for the ERG and JACY                                                                                                                                                              | Tim Baldwin                      |
 | 9:30-10:00  | *Discussion* Lexical Acquisition for Immature Grammars                                                                                                                                                     | Moderator: Emily Bender Scribe:  |
-| 10:00-10:30 | Morphology                                                                                                                                                                                                 | Ann Copestake                    |
+| 10:00-10:30 | Joint Force Deep Lexical Acquisition: Prospect and Rumination                                                                                                                                              | Yi Zhang                         |
 | 10:30-11:00 | Coffee Break                                                                                                                                                                                               |                                  |
-| 11:00-11:30 | Whence the Matrix?                                                                                                                                                                                         | Emily Bender                     |
+| 11:00-11:30 | Morphology                                                                                                                                                                                                 | Ann Copestake                    |
 | 11:30-12:00 | [NorSource](/NorSource): Current State, Development Issues                                                                                                                                                 | Lars Hellan, Dorothee Beermann   |
 | 12:00-12:30 | Benefits of Using the LKB and Grammar Engineering for Field Linguists                                                                                                                                      | Steven Moran                     |
 | 12:30-14:30 | Lunch                                                                                                                                                                                                      |                                  |
