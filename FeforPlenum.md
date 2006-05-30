@@ -2,16 +2,23 @@
 
 ## 15-Jun
 
-|             |                                                                 |                                |
-|-------------|-----------------------------------------------------------------|--------------------------------|
-| 12:30-14:30 | Lunch                                                           |                                |
-| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                    | [DanFlickinger](DanFlickinger) |
-| 15:00-15:30 | [FeforProcessors/FeforRmrs](/FeforProcessors/FeforRmrs) Summary | [AnnCopestake](AnnCopestake)   |
-| 15:30-16:00 |                                                                 |                                |
-| 16:00-16:30 | Coffee break                                                    |                                |
-| 16:30-17:00 |                                                                 |                                |
-| 17:00-17:30 |                                                                 |                                |
-| 17:30-18:00 |                                                                 |                                |
+|             |                                                                     |                |
+|-------------|---------------------------------------------------------------------|----------------|
+| 12:30-14:30 | Lunch                                                               |                |
+| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                        | Dan Flickinger |
+| 15:00-15:30 | [FeforProcessors](FeforProcessors) / [FeforRmrs](FeforRmrs) Summary | Ann Copestake  |
+| 15:30-16:00 | Prospects and challenges for deep processing                        | Hans Uszkoreit |
+| 16:00-16:30 | Coffee break                                                        |                |
+
+\|\| 16:30-17:00 \|\| Overview of where we are in LOGON and our
+bi-directional exchange of
+
+-   software and resources with DELPH-IN \|\|Stephan Oepen\|\|
+
+|             |                                               |                     |
+|-------------|-----------------------------------------------|---------------------|
+| 17:00-17:30 | Heart of Gold developments and future plans   | Ulrich Schaefer     |
+| 17:30-18:00 | Latest results from the Hinoki project at NTT | Francis Bond et al. |
 
 ## 16-Jun
 
@@ -61,9 +68,9 @@ plenary session, those that were proposed in general without preference
 to session, and a few that we thought would do well in the plenary
 session despite what the proposer indicated.
 
--   summary of Grammarians session (? Dan Flickinger)
+-   /summary of Grammarians session (? Dan Flickinger)
 
--   summary of Processors session (? Ann Copestake)
+-   /summary of Processors session (? Ann Copestake)
 
 -   update on various bits and pieces I've been doing relating to deep
     lexical acquisition for the ERG and JACY (Tim Baldwin)
@@ -83,9 +90,9 @@ session despite what the proposer indicated.
 
 -   application of our HPSG parser to text retrieval (Yusuke Miyao)
 
--   latest results from the Hinoki project at NTT (Francis Bond et al.)
+-   /latest results from the Hinoki project at NTT (Francis Bond et al.)
 
--   the Heart of Gold developments and future plans (Ulrich Schaefer)
+-   /the Heart of Gold developments and future plans (Ulrich Schaefer)
 
 -   update of the Spanish grammar, including integration of external
     shallow NLP component (Montserrat Marimon)
@@ -96,10 +103,10 @@ session despite what the proposer indicated.
 
 -   update of the French grammar (Jesse Tseng)
 
--   prospects and challenges for deep processing (Hans Uszkoreit)
+-   /prospects and challenges for deep processing (Hans Uszkoreit)
 
--   overview of where we are in LOGON and our bi-directional exchange of
-    software and resources with DELPH-IN (Stephan Oepen)
+-   /overview of where we are in LOGON and our bi-directional exchange
+    of software and resources with DELPH-IN (Stephan Oepen)
 
 -   realization ranking and [MaxEnt](/MaxEnt) (and SVM) experimentation
     \[incr tsdb()\] (Erik Velldal)
