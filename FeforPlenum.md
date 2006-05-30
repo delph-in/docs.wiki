@@ -1,3 +1,36 @@
+# Draft Schedule
+
+## 15-Jun
+
+|             |                                                                 |                                |
+|-------------|-----------------------------------------------------------------|--------------------------------|
+| 12:30-14:30 | Lunch                                                           |                                |
+| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                    | [DanFlickinger](DanFlickinger) |
+| 15:00-15:30 | [FeforProcessors/FeforRmrs](/FeforProcessors/FeforRmrs) Summary | [AnnCopestake](AnnCopestake)   |
+| 15:30-16:00 |                                                                 |                                |
+| 16:00-16:30 | Coffee break                                                    |                                |
+| 16:30-17:00 |                                                                 |                                |
+| 17:00-17:30 |                                                                 |                                |
+| 17:30-18:00 |                                                                 |                                |
+
+## 16-Jun
+
+|             |              |     |
+|-------------|:------------:|:---:|
+| 9:00-9:30   |              |     |
+| 9:30-10:00  |              |     |
+| 10:00-10:30 |              |     |
+| 10:30-11:00 | Coffee Break |     |
+| 11:00-11:30 |              |     |
+| 11:30-12:00 |              |     |
+| 12:00-12:30 |              |     |
+| 12:30-14:30 |    Lunch     |     |
+| 14:30-15:00 |              |     |
+| 15:00-15:30 |              |     |
+| 15:30-16:00 |              |     |
+
+## 17-Jun
+
 # Prepared to present
 
 This initial list of talks include those that were proposed for the
