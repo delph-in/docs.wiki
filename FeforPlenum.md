@@ -2,23 +2,16 @@
 
 ## 15-Jun
 
-|             |                                                                     |                |
-|-------------|---------------------------------------------------------------------|----------------|
-| 12:30-14:30 | Lunch                                                               |                |
-| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                        | Dan Flickinger |
-| 15:00-15:30 | [FeforProcessors](FeforProcessors) / [FeforRmrs](FeforRmrs) Summary | Ann Copestake  |
-| 15:30-16:00 | Prospects and challenges for deep processing                        | Hans Uszkoreit |
-| 16:00-16:30 | Coffee break                                                        |                |
-
-\|\| 16:30-17:00 \|\| Overview of where we are in LOGON and our
-bi-directional exchange of
-
--   software and resources with DELPH-IN \|\|Stephan Oepen\|\|
-
-|             |                                               |                     |
-|-------------|-----------------------------------------------|---------------------|
-| 17:00-17:30 | Heart of Gold developments and future plans   | Ulrich Schaefer     |
-| 17:30-18:00 | Latest results from the Hinoki project at NTT | Francis Bond et al. |
+|             |                                                                                                           |                     |
+|-------------|-----------------------------------------------------------------------------------------------------------|---------------------|
+| 12:30-14:30 | Lunch                                                                                                     |                     |
+| 14:30-15:00 | [FeforGrammarians](FeforGrammarians) Summary                                                              | Dan Flickinger      |
+| 15:00-15:30 | [FeforProcessors](FeforProcessors) / [FeforRmrs](FeforRmrs) Summary                                       | Ann Copestake       |
+| 15:30-16:00 | Prospects and challenges for deep processing                                                              | Hans Uszkoreit      |
+| 16:00-16:30 | Coffee break                                                                                              |                     |
+| 16:30-17:00 | Overview of where we are in LOGON and our bi-directional exchange of software and resources with DELPH-IN | Stephan Oepen       |
+| 17:00-17:30 | Heart of Gold developments and future plans                                                               | Ulrich Schaefer     |
+| 17:30-18:00 | Latest results from the Hinoki project at NTT                                                             | Francis Bond et al. |
 
 ## 16-Jun
 
