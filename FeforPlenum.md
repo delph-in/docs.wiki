@@ -35,22 +35,22 @@
 
 ## 17-Jun
 
-|             |              |     |
-|-------------|:------------:|:---:|
-| 9:30-10:00  |              |     |
-| 10:00-10:30 |              |     |
-| 10:30-11:00 | Coffee Break |     |
-| 11:00-11:30 |              |     |
-| 11:30-12:00 |              |     |
-| 12:00-12:30 |              |     |
-| 12:30-14:30 |    Lunch     |     |
-| 14:30-15:00 |              |     |
-| 15:00-15:30 |              |     |
-| 15:30-16:00 |              |     |
-| 16:00-16:30 | Coffee Break |     |
-| 16:30-17:00 |              |     |
-| 17:00-17:30 |              |     |
-| 17:30-18:00 |              |     |
+|             |                                                                                        |                                 |
+|-------------|----------------------------------------------------------------------------------------|---------------------------------|
+| 9:30-10:00  | update of the French grammar                                                           | Jesse Tseng                     |
+| 10:00-10:30 | update of the Spanish grammar, including integration of external shallow NLP component | Montserrat Marimon              |
+| 10:30-11:00 | Coffee Break                                                                           |                                 |
+| 11:00-11:30 | realization ranking and [MaxEnt](/MaxEnt) (and SVM) experimentation \[incr tsdb()\]    | Erik Velldal                    |
+| 11:30-12:00 |                                                                                        |                                 |
+| 12:00-12:30 | Whether to propose an ACL SIG on deep linguistic processing                            | Moderator: Emily Bender Scribe: |
+| 12:30-14:30 | Lunch                                                                                  |                                 |
+| 14:30-15:00 |                                                                                        |                                 |
+| 15:00-15:30 |                                                                                        |                                 |
+| 15:30-16:00 |                                                                                        |                                 |
+| 16:00-16:30 | Coffee Break                                                                           |                                 |
+| 16:30-17:00 |                                                                                        |                                 |
+| 17:00-17:30 |                                                                                        |                                 |
+| 17:30-18:00 |                                                                                        |                                 |
 
 NB: Train for Gardemoen/Oslo leaves Vinstra at 19:45
 
@@ -87,21 +87,21 @@ session despite what the proposer indicated.
 
 -   /the Heart of Gold developments and future plans (Ulrich Schaefer)
 
--   update of the Spanish grammar, including integration of external
+-   /update of the Spanish grammar, including integration of external
     shallow NLP component (Montserrat Marimon)
 
 -   /benefits of using the LKB and grammar engineering for field
     linguists and how these can benefit their fieldwork, data
     collection, and descriptive analyses (Steven Moran)
 
--   update of the French grammar (Jesse Tseng)
+-   /update of the French grammar (Jesse Tseng)
 
 -   /prospects and challenges for deep processing (Hans Uszkoreit)
 
 -   /overview of where we are in LOGON and our bi-directional exchange
     of software and resources with DELPH-IN (Stephan Oepen)
 
--   realization ranking and [MaxEnt](/MaxEnt) (and SVM) experimentation
+-   /realization ranking and [MaxEnt](/MaxEnt) (and SVM) experimentation
     \[incr tsdb()\] (Erik Velldal)
 
 -   /Turing Center at UW (Emily Bender)
@@ -127,7 +127,7 @@ attempt has been made to align this with
 -   finer-grained lexical semantics (Anette Frank) \[ AAC -
     [FeforRmrs](FeforRmrs) \]
 
--   Whether to propose an ACL SIG on deep linguistic processing (Emily
+-   /Whether to propose an ACL SIG on deep linguistic processing (Emily
     Bender)
 
 -   FSPP (simple preprocessor) module, usage in specific grammars;
