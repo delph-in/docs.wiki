@@ -46,9 +46,6 @@ Morning of June 15th
 -   Tense/aspect/plurality etc features in MRS and RMRS
     ([DanFlickinger](DanFlickinger)).
 
--   MRSs in translation and the prospects for MRS-based interlinguas vs
-    MRS-based transfer ([LarsAhrenberg](/LarsAhrenberg)).
-
 -   Lexical semantics and the SEM-I. Hierarchies: type hierarcies versus
     OWL. ([AnnCopestake](AnnCopestake), [AnetteFrank](/AnetteFrank))
 
