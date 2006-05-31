@@ -50,9 +50,8 @@ volunteer.
     elements (paths/types/pos-tags/expected tokenization/punctuation
     etc.) e.g. specified in the inline documentation in such a way that
     it could be processed/extracted automatically from grammar sources.
-    Initial discussion here: later discussion
-
-in plenary session if appropriate.
+    Initial discussion here: later discussion in plenary session if
+    appropriate.
 
 ## Tools
 
@@ -70,7 +69,7 @@ in plenary session if appropriate.
     Working Group? \]
 
 -   Multilingual grammar engineering issues (NTNU) \[ not currently sure
-    what this means, have asked - AAC \]
+    what this means - AAC \]
 
 ## Discussion on lexicon building
 
