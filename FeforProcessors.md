@@ -50,8 +50,9 @@ volunteer.
     elements (paths/types/pos-tags/expected tokenization/punctuation
     etc.) e.g. specified in the inline documentation in such a way that
     it could be processed/extracted automatically from grammar sources.
-    ([UlrichSchaefer](UlrichSchaefer): this should obviously be moved to
-    the grammar session or a common discussion group)
+    Initial discussion here: later discussion
+
+in plenary session if appropriate.
 
 ## Tools
 
@@ -109,28 +110,24 @@ groups. Groups will report back to the plenary session.
     [FrancisBond](FrancisBond): objective is putting other grammars
     online)
 
--   deep/shallow integration: [BenWaldron](BenWaldron) and
+-   deep/shallow integration via S(M)AF: [BenWaldron](BenWaldron) and
     [MontserratMarimon](/MontserratMarimon) and ??
 
 ## Installation parties
 
-Suggested by [UlrichSchaefer](UlrichSchaefer). (I suggested this as an
-alternative pharmaceutical form for or addendum to tutorials, BTW HoG
-installation is already documented in this way, and I am not the author
-of the following extended definition of installation party. -Uli)
 Leaders have expertise in some resource. The objective is to get
 particular resource running on participants' computers **AND** to
-document the instructions on the Wiki on an ongoing basis. That is,
-rather than take notes on pieces of paper, the **installers** write
-detailed notes on the Wiki. We would like later installers to try
-installation from the Wiki instructions alone while still at Fefor so
-that if things go wrong they can get help easily and then refine the
-wiki instructions. This is intended for situations less complex than
-those to be addressed by working groups: the leaders should believe they
-can get the software working relatively straightforwardly.
+further document the instructions on the Wiki on an ongoing basis. That
+is, if the participants feel they needed extra instructions for the
+installation, they write detailed notes on the Wiki. We would like later
+installers to try installation from the Wiki instructions alone while
+still at Fefor so that if things go wrong they can get help easily and
+then refine the wiki instructions. This is intended for situations less
+complex than those to be addressed by working groups: the leaders should
+believe they can get the software working relatively straightforwardly.
 
 Leaders are asked to circulate info about hardware/software requirements
-in advance (this may just take the form of an appropriate link).
+in advance (this may just take the form of an appropriate link below).
 Participants may wish to sign up with leaders in advance of Fefor.
 
 -   HoG: [UlrichSchaefer](UlrichSchaefer) (cf.
@@ -155,6 +152,8 @@ including:
     taking the recently integrated RMRS-merging stylesheets (developed
     by [AnetteFrank](/AnetteFrank)) (could be part of HoG tutorial or
     installation party)
+
+-   [UlrichSchaefer](UlrichSchaefer): Tour/tutorial on HoG.
 
 Also, if time permits, tours could be given of the resources listed
 above under working groups or installation parties, for people who just
