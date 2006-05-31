@@ -109,6 +109,9 @@ groups. Groups will report back to the plenary session.
     [FrancisBond](FrancisBond): objective is putting other grammars
     online)
 
+-   deep/shallow integration: [BenWaldron](BenWaldron) and
+    [MontserratMarimon](/MontserratMarimon) and ??
+
 ## Installation parties
 
 Suggested by [UlrichSchaefer](UlrichSchaefer). (I suggested this as an
