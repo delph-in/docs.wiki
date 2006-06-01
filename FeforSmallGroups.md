@@ -40,9 +40,39 @@ groups. Groups will report back to the plenary session.
     documenting the globals: NTNU, [FrancisBond](FrancisBond) (follow-up
     from Jerez)
 
+## Tours of resources
+
+Short descriptions of particular resources for small groups. Possibly
+including:
+
+-   [DanFlickinger](DanFlickinger): Semantic test suite (for people who
+    haven't seen it, in advance of discussion in [FeforRmrs](FeforRmrs))
+
+-   [AnnCopestake](AnnCopestake): Algebra checking tool (for people who
+    haven't seen it, preferably in advance of discussion of algebra in
+    [FeforRmrs](FeforRmrs))
+
+-   [UlrichSchaefer](UlrichSchaefer): (could be part of HoG tutorial or
+    installation party)
+
+-   [DanFlickinger](DanFlickinger): LUI (alternative user interface for
+    LKB)
+
+-   [DanFlickinger](DanFlickinger): Generation - trigger rules,
+    debugging techniques, batch testing
+
+-   [FrancisBond](FrancisBond): Treebanking with Redwoods
+
+-   [BenWaldron](BenWaldron): Preprocessor usage (now supported in both
+    LKB and PET)
+
+Also, if time permits, tours could be given of the resources listed
+above under working groups or installation parties, for people who just
+want a introduction.
+
 ## Installation parties
 
-Leaders have expertise in some resource. The objective is to get
+Leaders have expertise in some resource. The objective is to get the
 particular resource running on participants' computers **AND** to
 further document the instructions on the Wiki on an ongoing basis. That
 is, if the participants feel they needed extra instructions for the
@@ -65,37 +95,3 @@ Participants may wish to sign up with leaders in advance of Fefor.
     \[wiki:[ItsdbTop](ItsdbTop) On-Line Documentation\])
 
 -   LexDB: [BenWaldron](BenWaldron)
-
-## Tours of resources
-
-Short descriptions of particular resources for small groups. Possibly
-including:
-
--   [DanFlickinger](DanFlickinger): Semantic test suite (for people who
-    haven't seen it, in advance of discussion in [FeforRmrs](FeforRmrs))
-
--   [AnnCopestake](AnnCopestake): Algebra checking tool (for people who
-    haven't seen it, preferably in advance of discussion of algebra in
-    [FeforRmrs](FeforRmrs))
-
--   [UlrichSchaefer](UlrichSchaefer): Defining SDL cascades in HoG e.g.
-    taking the recently integrated RMRS-merging stylesheets (developed
-    by [AnetteFrank](/AnetteFrank)) (could be part of HoG tutorial or
-    installation party)
-
--   [DanFlickinger](DanFlickinger): LUI (alternative user interface for
-    LKB)
-
--   [DanFlickinger](DanFlickinger): Generation - trigger rules,
-    debugging techniques, batch testing
-
--   [FrancisBond](FrancisBond): Treebanking with Redwoods
-
--   [BenWaldron](BenWaldron): Preprocessor usage (now supported in both
-    LKB and PET)
-
--   [StephanOepen](StephanOepen): Machine translation prototype
-
-Also, if time permits, tours could be given of the resources listed
-above under working groups or installation parties, for people who just
-want a introduction.
