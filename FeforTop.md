@@ -48,8 +48,7 @@ put together the programme for each of the sections:
     | 14-jun                 | 15-jun (lunch)   | Processing Tools                          | [FeforRmrs](FeforRmrs)               | [AnnCopestake](AnnCopestake) and [DanFlickinger](DanFlickinger) |
     | 15-jun (lunch)         | 17-jun           | Plenary Session                           | [FeforPlenum](FeforPlenum)           | [StephanOepen](StephanOepen) and [EmilyBender](EmilyBender)     |
 
-We expect that the coordinators will initiate discussion of topics and
-schedule on the *participants* mailing list in the near future.
+[FeforDiscussionCompilations](FeforDiscussionCompilations)
 
 # Organizational
 
