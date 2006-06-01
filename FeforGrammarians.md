@@ -38,18 +38,15 @@ be added when we can work out load. Please email
 
 ## 14-Jun
 
-|               |                |
-|---------------|----------------|
-| 09:30 - 10:30 | Presentations: |
+\|\| 09:30 - 10:30 \|\| HoG tutorial: [UlrichSchaefer](UlrichSchaefer)
+\|\| \|\| \|\| \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group
+activities\] \|\|
 
-\|\| \|\| HoG tutorial: [UlrichSchaefer](UlrichSchaefer) \|\| \|\| \|\|
-??? \|\|
-
-|               |                                                                      |                      |
-|---------------|----------------------------------------------------------------------|----------------------|
-| 10:30 - 11:00 | Coffee                                                               | to describe coverage |
-| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |                      |
-| 12:30 - 14:00 | Lunch                                                                |                      |
+|               |                                                                      |
+|---------------|----------------------------------------------------------------------|
+| 10:30 - 11:00 | Coffee                                                               |
+| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
+| 12:30 - 14:00 | Lunch                                                                |
 
 # Grammar Summaries
 
