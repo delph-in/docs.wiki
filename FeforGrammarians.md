@@ -1,4 +1,4 @@
-# Grammarian session
+# Grammarians' session
 
 To take place on the 13th and the morning of the 14th, with small group
 activities (see [FeforSmallGroups](FeforSmallGroups)) proceeding
