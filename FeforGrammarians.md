@@ -34,7 +34,8 @@ be added when we can work out load. Please email
 |               | Also grammar tours: French: [JesseTseng](JesseTseng), Greek: [ValiaKordoni](ValiaKordoni), |
 |               | Norwegian: [LarsHellan](/LarsHellan), others                                               |
 | 16:00 - 16:30 | Coffee                                                                                     |
-| 16:30 - 18:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                       |
+| 16:30 - 18:30 | Methodology for Evaluating Matrix Typology Modules: [LauriePoulson](LauriePoulson)         |
+|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                       |
 
 ## 14-Jun
 
