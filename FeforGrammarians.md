@@ -35,6 +35,7 @@ be added when we can work out load. Please email
 |               | Norwegian: [LarsHellan](/LarsHellan), others                                               |
 | 16:00 - 16:30 | Coffee                                                                                     |
 | 16:30 - 18:30 | Methodology for Evaluating Matrix Typology Modules: [LauriePoulson](LauriePoulson)         |
+|               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                             |
 |               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                       |
 
 ## 14-Jun
