@@ -1,4 +1,4 @@
-# Draft Schedule
+# Fefor Plenary Session: Draft Schedule
 
 ## 15-Jun
 
@@ -44,6 +44,7 @@
 | 15:30-16:00 | *Discussion* Towards a Parallel DELPH-IN Corpus and Increased Comparability                         | Moderator: Scribe: Stephan Oepen  |     |
 | 16:00-16:30 | Coffee Break                                                                                        |                                   |     |
 | 16:30-17:00 | [NorSource](/NorSource): Current State, Development Issues                                          | Lars Hellan, Dorothee Beermann    |     |
-| 17:00-17:30 | The [SciBorg](/SciBorg) Project at the University of Cambridge                                      |                                   |     |
-| 17:30-18:00 | *Discussion* Open Issues, Bugs, Wishes, Requests, and Priorities                                    |                                   |     |
+| 17:00-17:30 | German Grammar: Current Applications to MT and Prosody Planning                                     | Berthold Crysmann                 |     |
+| 17:30-18:00 | The [SciBorg](/SciBorg) Project at the University of Cambridge                                      |                                   |     |
+| 18:00-18:30 | *Discussion* Open Issues, Bugs, Wishes, Requests, and Priorities                                    |                                   |     |
 | 19:45-22:14 | Vinstra -- Gardemoen                                                                                |                                   |     |
