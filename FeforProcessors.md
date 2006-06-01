@@ -59,10 +59,6 @@ volunteer.
     engineering - a wrapper around the LKB
     ([PavelMihaylov](PavelMihaylov))
 
--   Presentation/Demonstration: NL1 project by Martin Magnusson,
-    integrated LKB with the theorem prover SNARK and Temporal Action
-    Logic. [LarsAhrenberg](/LarsAhrenberg)
-
 -   Discussion: LKB/PET compatibility issues: shared configuration,
     reducing and documenting the globals (NTNU,
     [FrancisBond](FrancisBond)). \[ AAC - would this be better as a
@@ -112,6 +108,28 @@ groups. Groups will report back to the plenary session.
 -   deep/shallow integration via S(M)AF: [BenWaldron](BenWaldron) and
     [MontserratMarimon](/MontserratMarimon) and ??
 
+## Tours of resources
+
+Several people asked for a Heart of Gold tutorial, and
+[UlrichSchaefer](UlrichSchaefer) volunteered to provide one (optionally
+including information on defining SDL cascades in HoG, e.g. taking the
+recently integrated RMRS-merging stylesheets developed by
+[AnetteFrank](/AnetteFrank)).
+
+In parallel, tour guides offer short descriptions of particular
+resources for small groups. Possibly including:
+
+-   [DanFlickinger](DanFlickinger): Semantic test suite (for people who
+    haven't seen it, in advance of discussion in [FeforRmrs](FeforRmrs))
+
+-   [AnnCopestake](AnnCopestake): Algebra checking tool (for people who
+    haven't seen it, preferably in advance of discussion of algebra in
+    [FeforRmrs](FeforRmrs))
+
+Also, if time permits, tours could be given of the resources listed
+above under working groups or installation parties, for people who just
+want a introduction.
+
 ## Installation parties
 
 Leaders have expertise in some resource. The objective is to get
@@ -133,27 +151,5 @@ Participants may wish to sign up with leaders in advance of Fefor.
     \[<http://heartofgold.dfki.de/doc/heartofgolddoc.pdf> Heart of Gold
     documentation\])
 
--   \[incr tsdb()\]: [StephanOepen](StephanOepen)
-
-## Tours of resources
-
-Short descriptions of particular resources for small groups. Possibly
-including:
-
--   [DanFlickinger](DanFlickinger): Semantic test suite (for people who
-    haven't seen it, in advance of discussion in [FeforRmrs](FeforRmrs))
-
--   [AnnCopestake](AnnCopestake): Algebra checking tool (for people who
-    haven't seen it, preferably in advance of discussion of algebra in
-    [FeforRmrs](FeforRmrs))
-
--   [UlrichSchaefer](UlrichSchaefer): Defining SDL cascades in HoG e.g.
-    taking the recently integrated RMRS-merging stylesheets (developed
-    by [AnetteFrank](/AnetteFrank)) (could be part of HoG tutorial or
-    installation party)
-
--   [UlrichSchaefer](UlrichSchaefer): Tour/tutorial on HoG.
-
-Also, if time permits, tours could be given of the resources listed
-above under working groups or installation parties, for people who just
-want a introduction.
+-   \[incr tsdb()\]: [StephanOepen](StephanOepen) (see
+    \[<http://wiki.delph-in.net/moin/ItsdbTop> On-Line Documentation\])
