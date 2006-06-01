@@ -38,13 +38,13 @@ be added when we can work out load. Please email
 
 ## 14-Jun
 
-|               |                                                                      |
-|---------------|----------------------------------------------------------------------|
-| 09:30 - 10:30 | HoG tutorial: [UlrichSchaefer](UlrichSchaefer)                       |
-|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
-| 10:30 - 11:00 | Coffee                                                               |
-| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
-| 12:30 - 14:00 | Lunch                                                                |
+|               |                                                                                                                                                                                                                                                                                                                                                                              |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 09:30 - 10:30 | HoG tutorial: [UlrichSchaefer](UlrichSchaefer) [FootNote(Includes defining SDL cascades in HoG e.g. taking the recently integrated RMRS-merging stylesheets, as developed by AnetteFrank)](/FootNote%28Includes%20defining%20SDL%20cascades%20in%20HoG%20e.g.%20taking%20the%20recently%20integrated%20RMRS-merging%20stylesheets%2C%20as%20developed%20by%20AnetteFrank%29) |
+|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                                                                                                                                                                                                                                         |
+| 10:30 - 11:00 | Coffee                                                                                                                                                                                                                                                                                                                                                                       |
+| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                                                                                                                                                                                                                                         |
+| 12:30 - 14:00 | Lunch                                                                                                                                                                                                                                                                                                                                                                        |
 
 # Grammar Summaries
 
