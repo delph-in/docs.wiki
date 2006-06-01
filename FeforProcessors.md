@@ -1,15 +1,15 @@
 # Processing session
 
 To take place on the 13th and the morning of the 14th, with small group
-activities (see below) proceeding throughout the week at Fefor.
-[FeforRmrs](FeforRmrs) will take place on the afternoon of the 14th and
-morning of the 15th. The emphasis in the processing sessions is intended
-to be on practical activities that are best done face-to-face and where
-we can achieve concrete results while at Fefor. In particular, getting
-existing resources working more widely and improving the wiki
-documentation. We also hope to make progress on ongoing collaborative
-activities, especially those that require negotiations of interface
-standards and so on.
+activities (see [FeforSmallGroups](FeforSmallGroups)) proceeding
+throughout the week at Fefor. [FeforRmrs](FeforRmrs) will take place on
+the afternoon of the 14th and morning of the 15th. The emphasis in the
+processing sessions is intended to be on practical activities that are
+best done face-to-face and where we can achieve concrete results while
+at Fefor. In particular, getting existing resources working more widely
+and improving the wiki documentation. We also hope to make progress on
+ongoing collaborative activities, especially those that require
+negotiations of interface standards and so on.
 
 Participants should feel free to add additional information to sessions
 (obviously large scale additions are best done with new pages), but
@@ -58,11 +58,6 @@ volunteer.
 -   Presentation/Demonstration: Trollet: tool for multilingual grammar
     engineering - a wrapper around the LKB
     ([PavelMihaylov](PavelMihaylov))
-
--   Discussion: LKB/PET compatibility issues: shared configuration,
-    reducing and documenting the globals (NTNU,
-    [FrancisBond](FrancisBond)). \[ AAC - would this be better as a
-    Working Group? \]
 
 -   Multilingual grammar engineering issues (NTNU) \[ not currently sure
     what this means - AAC \]
