@@ -42,16 +42,14 @@ be added when we can work out load. Please email
 |---------------|----------------|
 | 09:30 - 10:30 | Presentations: |
 
-\|\| \|\| HoG tutorial: [UlrichSchaefer](UlrichSchaefer)
-\[footnote(Includes defining SDL cascades in HoG e.g. taking the
-recently integrated RMRS-merging stylesheets, as developed by
-[AnetteFrank](/AnetteFrank))\]\|\| \|\| \|\| ??? \|\| \|\| 10:30 - 11:00
-\|\| Coffee \|\| to describe coverage
+\|\| \|\| HoG tutorial: [UlrichSchaefer](UlrichSchaefer) \|\| \|\| \|\|
+??? \|\|
 
-|               |                                                                      |
-|---------------|----------------------------------------------------------------------|
-| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
-| 12:30 - 14:00 | Lunch                                                                |
+|               |                                                                      |                      |
+|---------------|----------------------------------------------------------------------|----------------------|
+| 10:30 - 11:00 | Coffee                                                               | to describe coverage |
+| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |                      |
+| 12:30 - 14:00 | Lunch                                                                |                      |
 
 # Grammar Summaries
 
