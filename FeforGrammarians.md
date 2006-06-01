@@ -38,12 +38,10 @@ be added when we can work out load. Please email
 
 ## 14-Jun
 
-\|\| 09:30 - 10:30 \|\| HoG tutorial: [UlrichSchaefer](UlrichSchaefer)
-\|\| \|\| \|\| \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group
-activities\] \|\|
-
 |               |                                                                      |
 |---------------|----------------------------------------------------------------------|
+| 09:30 - 10:30 | HoG tutorial: [UlrichSchaefer](UlrichSchaefer)                       |
+|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
 | 10:30 - 11:00 | Coffee                                                               |
 | 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
 | 12:30 - 14:00 | Lunch                                                                |
