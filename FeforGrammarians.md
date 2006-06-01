@@ -1,4 +1,62 @@
+# Grammarian session
+
+To take place on the 13th and the morning of the 14th, with small group
+activities (see [FeforSmallGroups](FeforSmallGroups)) proceeding
+throughout the week at Fefor. [FeforRmrs](FeforRmrs) will take place on
+the afternoon of the 14th and morning of the 15th. The four areas of
+emphasis in the grammarian sessions will be the following:
+
+-   identifying immediate challenges in implementing our grammars
+-   considering potentially re-usable analyses or techniques (e.g
+    underspecification of modifier ambiguity, re-ordering of
+    complements/modifiers, coordination, etc.)
+-   harmonizing our implementations where possible (via Matrix, naming
+    conventions, file organization, etc.)
+-   expanding our inventory of exchangeable test suites and profiles
+
+Participants should feel free to add additional information to sessions
+(obviously large scale additions are best done with new pages), but
+should email [DanFlickinger](DanFlickinger) with suggestions of changes
+to schedule and topics. Names below are of presenters and also of
+proposers of discussion topics: leaders of discussions and scribes will
+be added when we can work out load. Please email
+[DanFlickinger](DanFlickinger) to volunteer.
+
+## 13-Jun
+
+|               |                                                                                            |
+|---------------|--------------------------------------------------------------------------------------------|
+| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.                                 |
+| 10:30 - 11:00 | Initial working group meetings over coffee                                                 |
+| 11:00 - 12:30 | Grammar status reports and identification of immediate challenges                          |
+| 12:30 - 14:00 | Lunch                                                                                      |
+| 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                       |
+|               | Also grammar tours: French: [JesseTseng](JesseTseng), Greek: [ValiaKordoni](ValiaKordoni), |
+|               | Norwegian: [LarsHellan](/LarsHellan), others                                               |
+| 16:00 - 16:30 | Coffee                                                                                     |
+| 16:30 - 18:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                       |
+
+## 14-Jun
+
+|               |                |
+|---------------|----------------|
+| 09:30 - 10:30 | Presentations: |
+
+\|\| \|\| HoG tutorial: [UlrichSchaefer](UlrichSchaefer)
+\[footnote(Includes defining SDL cascades in HoG e.g. taking the
+recently integrated RMRS-merging stylesheets, as developed by
+[AnetteFrank](/AnetteFrank))\]\|\| \|\| \|\| ??? \|\| \|\| 10:30 - 11:00
+\|\| Coffee \|\| to describe coverage
+
+|               |                                                                      |
+|---------------|----------------------------------------------------------------------|
+| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
+| 12:30 - 14:00 | Lunch                                                                |
+
 # Grammar Summaries
+
+Each grammarian is encouraged to provide a summary of their grammar here
+by analogy with the one for the English grammar.
 
 -   [ErgSummary](ErgSummary)
 
