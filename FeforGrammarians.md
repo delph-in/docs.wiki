@@ -9,7 +9,8 @@ emphasis in the grammarian sessions will be the following:
 -   identifying immediate challenges in implementing our grammars
 -   considering potentially re-usable analyses or techniques (e.g
     underspecification of modifier ambiguity, re-ordering of
-    complements/modifiers, coordination, etc.)
+    complements/modifiers, coordination, long-distance dependencies,
+    etc.)
 -   harmonizing our implementations where possible (via Matrix, naming
     conventions, file organization, etc.)
 -   expanding our inventory of exchangeable test suites and profiles
