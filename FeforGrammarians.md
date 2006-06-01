@@ -55,3 +55,5 @@ by analogy with the one for the English grammar.
 -   [ErgSummary](ErgSummary)
 
 -   [JacySummary](JacySummary)
+
+------------------------------------------------------------------------
