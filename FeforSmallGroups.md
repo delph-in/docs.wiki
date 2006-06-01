@@ -52,9 +52,6 @@ including:
     haven't seen it, preferably in advance of discussion of algebra in
     [FeforRmrs](FeforRmrs))
 
--   [UlrichSchaefer](UlrichSchaefer): (could be part of HoG tutorial or
-    installation party)
-
 -   [DanFlickinger](DanFlickinger): LUI (alternative user interface for
     LKB)
 
