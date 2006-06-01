@@ -44,7 +44,8 @@ Afternoon of June 14th
 Morning of June 15th
 
 -   Tense/aspect/plurality etc features in MRS and RMRS
-    ([DanFlickinger](DanFlickinger)).
+    ([DavidGossGrubbs](/DavidGossGrubbs),
+    [DanFlickinger](DanFlickinger)).
 
 -   Lexical semantics and the SEM-I. Hierarchies: type hierarcies versus
     OWL. ([AnnCopestake](AnnCopestake), [AnetteFrank](/AnetteFrank))
