@@ -53,7 +53,7 @@ You need following configuration.
 -   List all idioms in idioms.mtr (and mtr.tdl).
 
 -   For each idiom, add one of its constituents in the lexicon file. In
-    the case of *yaku-ni tatsu*, *tatu* is newly entered into the
+    the case of *yaku-ni tatsu*, *tatsu* is newly entered into the
     lexicon as tatsu\_idiom. So there are tatsu\_lit and tatsu\_idiom in
     the lexicon. Note that the newly entered lexical item for an idiom
     introduces \[IDIOM  +\] into the feature structure of sentence.
