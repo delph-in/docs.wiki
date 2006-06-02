@@ -36,7 +36,7 @@
 |                            |                                                                                              |
 | Test suites                | Location                                                                                     |
 | \- name:domain (items)     | test.items:general (156) nkl.items:argument frames (107) ex.items:examples from thesis (134) |
-| Treebanks                  |                                                                                              |
+| Treebanks                  | No                                                                                           |
 | Parse-ranking model        | No                                                                                           |
 | Generation (trigger rules) | No                                                                                           |
 | Realization-ranking model  | No                                                                                           |
