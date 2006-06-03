@@ -26,23 +26,23 @@
 | Lines of TDL (excl lexicon)      | 5581 |
 | Lines of comments                |  565 |
 
-|                            |                                                                                              |
-|----------------------------|:---------------------------------------------------------------------------------------------|
-| External morphology        | No                                                                                           |
-| Preprocessor               | No                                                                                           |
-| Lexical database           | No                                                                                           |
-| Unknown word mechanism     | Yes (Frederik Fouvry's ukwords)                                                              |
-| Idioms                     | No                                                                                           |
-|                            |                                                                                              |
-| Test suites                | Location                                                                                     |
-| \- name:domain (items)     | test.items:general (156) nkl.items:argument frames (107) ex.items:examples from thesis (134) |
-| Treebanks                  | No                                                                                           |
-| Parse-ranking model        | No                                                                                           |
-| Generation (trigger rules) | No                                                                                           |
-| Realization-ranking model  | No                                                                                           |
-| Paraphrasing rules         | No                                                                                           |
-| SEM-I                      | No                                                                                           |
-| Application(s)             |                                                                                              |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\]                                                                |
-| Operating systems          | Linux/Windows/MacOS/Solaris                                                                  |
-| Notes                      |                                                                                              |
+|                            |                                                                                                   |
+|----------------------------|:--------------------------------------------------------------------------------------------------|
+| External morphology        | No                                                                                                |
+| Preprocessor               | No                                                                                                |
+| Lexical database           | No                                                                                                |
+| Unknown word mechanism     | Yes (Frederik Fouvry's ukwords)                                                                   |
+| Idioms                     | No                                                                                                |
+|                            |                                                                                                   |
+| Test suites                | In the grammar directory                                                                          |
+| \- name:domain (items)     | test.items:phenomena (156) nkl.items:argument frames (107) ex.items:examples from my thesis (134) |
+| Treebanks                  | No                                                                                                |
+| Parse-ranking model        | No                                                                                                |
+| Generation (trigger rules) | No                                                                                                |
+| Realization-ranking model  | No                                                                                                |
+| Paraphrasing rules         | No                                                                                                |
+| SEM-I                      | No                                                                                                |
+| Application(s)             |                                                                                                   |
+| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\]                                                                     |
+| Operating systems          | Linux/Windows/MacOS/Solaris                                                                       |
+| Notes                      |                                                                                                   |
