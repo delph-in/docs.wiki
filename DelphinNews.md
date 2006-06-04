@@ -7,6 +7,13 @@
     as harmonizing the \[wiki:[PetTop](PetTop) PET\] and the
     \[wiki:[LkbTop](LkbTop) LKB\].
 
+-   **OCT-05** The EPSRC-funded \[<http://www.sciborg.org.uk>
+    [SciBorg](/SciBorg) project\] starts at the University of Cambridge,
+    using integrated deep and shallow techniques in processing
+    scientific text, building on the work on \[wiki:[RmrsTop](RmrsTop)
+    RMRS\] that was begun on the \[<http://www.project-deepthought.net/>
+    Deep-Thought Project\].
+
 -   **OCT-05** NTT (in the person of Francis Bond) hosts the fourth
     workshop of the
     \[<http://web.khu.ac.kr/~jongbok/projects/kor-jap-joint.html> A
@@ -83,7 +90,7 @@
     \[<http://www.ccl.kuleuven.ac.be/hpsg2004/workshop.php> Semantics in
     Grammar Engineering\] in conjunction with the 11th International
     Conference on Head-Driven Phrase Structure Grammar
-    (\[<http://www.ccl.kuleuven.ac.be/hpsg2004/index.php> HPSG-2005\])
+    (\[<http://www.ccl.kuleuven.ac.be/hpsg2004/index.php> HPSG-2004\])
     in Leuven (Belgium).
 
 -   **SEP-03** As part of the \[<http://www.masda.vxu.se/~rics/TLT2003/>
