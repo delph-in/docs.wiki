@@ -121,4 +121,5 @@ those who enjoy hiking.
 When you're packing, don't forget to bring your \[???, hiking shoes,
 insect repellant\] because the hotel has/is close to \[???\]. A local
 weather forcast can be found
-\[<http://tux.aftenposten.no/weathersearch/weathersearch.do?name=feforvatnet&sok=limnor%5D%5Bhere>\].
+\[<http://tux.aftenposten.no/weathersearch/weathersearch.do?name=feforvatnet&sok=limnor>
+here\].
