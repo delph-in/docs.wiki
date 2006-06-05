@@ -118,6 +118,7 @@ suggestions and pointers. Fefor is also quite close to the
 \[<http://en.wikipedia.org/wiki/Dovrefjell> Dovre\] mountain ranges for
 those who enjoy hiking.
 
-The weather in Fefor this time of year is usually \[???\]. When you're
-packing, don't forget to bring your \[???, insect repellant\] because
-the hotel has/is close to \[???\].
+When you're packing, don't forget to bring your \[???, hiking shoes,
+insect repellant\] because the hotel has/is close to \[???\]. A local
+weather forcast can be found
+\[<http://tux.aftenposten.no/weathersearch/weathersearch.do?name=feforvatnet&sok=limnor%5D%5Bhere>\].
