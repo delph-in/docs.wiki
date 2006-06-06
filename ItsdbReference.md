@@ -50,7 +50,7 @@ information about the headword being defined or exemplified.
 | Value | Meaning       |
 | 0     | Ungrammatical |
 | 1     | Grammatical   |
-| 2     | Ignorable     |
+| 2     | Dubious       |
 
 The grammticality judgements can be used to measure lack of coverage and
 overgeneration, respectively:
@@ -68,9 +68,9 @@ overgeneration, respectively:
 
 ------------------------------------------------------------------------
 
--   **ignorable** is used to mark items in a profile that should
-    currently be ignored (for example when processing or treebanking).
-    For example, a Japanese newspaper corpus my contain
+-   **Dubious** is used to mark items in a profile that should currently
+    be ignored (for example when processing or treebanking). For
+    example, a Japanese newspaper corpus my contain
     *[http://en.wikipedia.org/wiki/Senryu
     senryuu](http://en.wikipedia.org/wiki/Senryu%20senryuu)*, which are
     currently beyond the scope of the grammar, and so should not be
