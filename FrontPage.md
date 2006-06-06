@@ -47,3 +47,6 @@ There is a collection of \[<http://lists.delph-in.net/> DELPH-IN
 mailings lists\] to which users can subscribe on-line and browse
 archives of previous postings through the \[<http://lists.delph-in.net/>
 DELPH-IN mailing list\] manager.
+
+Recent news from the project participants can be found at
+[DelphinNews](DelphinNews).
