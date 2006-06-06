@@ -45,12 +45,12 @@ information about the headword being defined or exemplified.
 
 ## Well Formedness (i-wf)
 
-|       |               |
-|-------|:--------------|
-| Value | Meaning       |
-| 0     | Ungrammatical |
-| 1     | Grammatical   |
-| 2     | Ignored       |
+|       |                           |
+|-------|:--------------------------|
+| Value | Meaning                   |
+| 0     | Illformed (Ungrammatical) |
+| 1     | Wellformed (Grammatical)  |
+| 2     | Ignored                   |
 
 -   **Grammatical** is used to mark items that a grammar should parse.
 
