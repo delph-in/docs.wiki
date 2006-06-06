@@ -52,10 +52,11 @@ information about the headword being defined or exemplified.
 | 1     | Wellformed (Grammatical)  |
 | 2     | Ignored                   |
 
--   **Grammatical** is used to mark items that a grammar should parse.
+-   **Wellformed** (Grammatical) is used to mark items that a grammar
+    should parse.
 
--   **Ungrammatical** is used to mark items that a grammar should not
-    parse.
+-   **Illformed** (Ungrammatical) is used to mark items that a grammar
+    should not parse.
 
 -   **Ignored** is used to mark items in a profile that should currently
     be ignored. For example, a Japanese newspaper corpus may contain
