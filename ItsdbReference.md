@@ -54,27 +54,27 @@ information about the headword being defined or exemplified.
 
 -   **Grammatical** is used to mark items that a grammar should parse.
 
--   *Ungrammatical **is used to mark items that a grammar should not
-    parse.***
+-   **Ungrammatical** is used to mark items that a grammar should not
+    parse.
 
--   Dubious **is used to mark items in a profile that should currently
+-   **Dubious** is used to mark items in a profile that should currently
     be ignored. For example, a Japanese newspaper corpus my contain
-    [http://en.wikipedia.org/wiki/Senryu
+    *[http://en.wikipedia.org/wiki/Senryu
     senryuu](http://en.wikipedia.org/wiki/Senryu%20senryuu)*, which are
     currently beyond the scope of the grammar, and so should not be
-    counted when analyzing performance, or treebanked.***
+    counted when analyzing performance, or treebanked.
 
 ------------------------------------------------------------------------
 
 The grammticality judgements can be used to measure lack of coverage and
 overgeneration, respectively:
 
--   Lack of Coverage
+-   **Lack of Coverage**
 
     -   test items (plus relevant properties) that are annotated as
         grammatical but failed to parse;
 
--   Overgeneration
+-   **Overgeneration**
 
     -   list test items (plus relevant properties) that are tagged
         ill-formed but accepted by the parser (i.e. were assigned at
