@@ -51,8 +51,9 @@ Morning of June 15th
     ([DavidGossGrubbs](/DavidGossGrubbs),
     [DanFlickinger](DanFlickinger)).
 
--   Lexical semantics and the SEM-I. Hierarchies: type hierarcies versus
-    OWL. ([AnnCopestake](AnnCopestake), [AnetteFrank](/AnetteFrank))
+-   Lexical semantics and the SEM-I. Hierarchies: type hierarchies
+    versus OWL. ([AnnCopestake](AnnCopestake),
+    [AnetteFrank](/AnetteFrank))
 
 -   Context modelling in (R)MRS: anaphora etc
     ([AnetteFrank](/AnetteFrank), [AnnCopestake](AnnCopestake))
