@@ -1,7 +1,7 @@
--   **Jun-06** The \[wiki:[FeforTop](FeforTop) Second Delphin Meeting\]
+-   **Jun-06** The \[wiki:[FeforTop](FeforTop) Second DELPH-IN Meeting\]
     will be held in Fefor, Norway.
 
--   **FEB-06** \[wiki:[JerezTop](JerezTop) Delphin Developers Meeting\]
+-   **FEB-06** \[wiki:[JerezTop](JerezTop) DELPH-IN Developers Meeting\]
     (Jerez, Spain). At this meeting we made some progress on merging the
     two branches of \[wiki:[PetTop](PetTop) PET\] (main and oe), as well
     as harmonizing the \[wiki:[PetTop](PetTop) PET\] and the
@@ -146,3 +146,21 @@
     DELPH-IN research and resources to the
     \[<http://www.coling2002.sinica.edu.tw/> 19th International
     Conference on Computational Linguistics\] in Taipei (Taiwain).
+
+------------------------------------------------------------------------
+
+### Policy
+
+-   This is the News page for \[wiki:[FrontPage](FrontPage) DELPH-IN\].
+    Please use it to add relevant new items which you think will be of
+    general interest.
+
+-   In general, please only add new entries and update and add comments
+    to entries from your group. Please do not delete or add comments to
+    other groups' entries.
+
+-   [FrancisBond](FrancisBond) is currently acting janitor. That is, I
+    will check the page when it is updated and may reformat new entries,
+    including removing any material excessive in length or of marginal
+    relevance. Note that I would normally check with the original author
+    if I did this, but may not for very minor changes.
