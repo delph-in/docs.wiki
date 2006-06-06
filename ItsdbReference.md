@@ -50,19 +50,19 @@ information about the headword being defined or exemplified.
 | Value | Meaning       |
 | 0     | Ungrammatical |
 | 1     | Grammatical   |
-| 2     | Dubious       |
+| 2     | Ignored       |
 
 -   **Grammatical** is used to mark items that a grammar should parse.
 
 -   **Ungrammatical** is used to mark items that a grammar should not
     parse.
 
--   **Dubious** is used to mark items in a profile that should currently
-    be ignored. For example, a Japanese newspaper corpus my contain
+-   **Ignored** is used to mark items in a profile that should currently
+    be ignored. For example, a Japanese newspaper corpus may contain
     *[http://en.wikipedia.org/wiki/Senryu
-    senryuu](http://en.wikipedia.org/wiki/Senryu%20senryuu)*, which are
-    currently beyond the scope of the grammar, and so should not be
-    counted when analyzing performance, or treebanked.
+    senryuu](http://en.wikipedia.org/wiki/Senryu%20senryuu)*, which is
+    currently beyond the scope of the grammar, and can be excluded when
+    treebanking or analyzing performance.
 
 ------------------------------------------------------------------------
 
