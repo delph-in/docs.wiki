@@ -39,7 +39,7 @@ interfere with access control.
 
 -   [AntonioBranco](AntonioBranco)
 
-    -   (confirmed 13-17 June)
+    -   (arr 14 June, dep 17 June)
 
 -   [JohnCarroll](JohnCarroll)
 
@@ -50,8 +50,6 @@ interfere with access control.
     -   (arriving 12 June, leaving 18 June)
 
 -   [FranciscoCosta](FranciscoCosta)
-
-    -   (confirmed 13-17 June)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
