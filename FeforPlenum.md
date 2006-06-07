@@ -2,16 +2,16 @@
 
 ## 15-Jun
 
-|             |                                                                                                             |                                 |
-|-------------|-------------------------------------------------------------------------------------------------------------|---------------------------------|
-| 12:30-14:30 | Lunch                                                                                                       |                                 |
-| 14:30-15:30 | [FeforGrammarians](FeforGrammarians),[FeforProcessors](FeforProcessors), and [FeforRmrs](FeforRmrs) Summary | Ann Copestake, Dan Flickinger   |
-| 15:30-16:00 | Whence the Matrix?                                                                                          | Emily Bender                    |
-| 16:00-16:30 | Coffee Break                                                                                                |                                 |
-| 16:30-17:00 | Deep Lexical Acquisition for the ERG and JACY                                                               | Tim Baldwin                     |
-| 17:00-17:30 | Joint Force Deep Lexical Acquisition: Prospect and Rumination                                               | Yi Zhang                        |
-| 17:30-18:00 | *Discussion* Lexical Acquisition for Immature Grammars                                                      | Moderator: Emily Bender Scribe: |
-| 18:00-18:30 | Morphology                                                                                                  | Ann Copestake                   |
+|             |                                                                                                             |                                             |
+|-------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------|
+| 12:30-14:30 | Lunch                                                                                                       |                                             |
+| 14:30-15:30 | [FeforGrammarians](FeforGrammarians),[FeforProcessors](FeforProcessors), and [FeforRmrs](FeforRmrs) Summary | Ann Copestake, Dan Flickinger               |
+| 15:30-16:00 | Whence the Matrix?                                                                                          | Emily Bender                                |
+| 16:00-16:30 | Coffee Break                                                                                                |                                             |
+| 16:30-17:00 | Deep Lexical Acquisition for the ERG and JACY                                                               | Tim Baldwin                                 |
+| 17:00-17:30 | Joint Force Deep Lexical Acquisition: Prospect and Rumination                                               | Yi Zhang                                    |
+| 17:30-18:00 | *Discussion* Lexical Acquisition for Immature Grammars                                                      | Moderator: Emily Bender Scribe: Steve Moran |
+| 18:00-18:30 | Morphology                                                                                                  | Ann Copestake                               |
 
 ## 16-Jun
 
