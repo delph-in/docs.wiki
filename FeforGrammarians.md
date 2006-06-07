@@ -33,7 +33,8 @@ be added when we can work out load. Please email
 | 12:30 - 14:00 | Lunch                                                                                             |
 | 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                              |
 |               | Also grammar tours: French: [JesseTseng](JesseTseng), Modern Greek: [ValiaKordoni](ValiaKordoni), |
-|               | Norwegian: [DorotheeBeermann](/DorotheeBeermann), others                                          |
+|               | Norwegian - determiner system: [DorotheeBeermann](/DorotheeBeermann)                              |
+|               | others...                                                                                         |
 | 16:00 - 16:30 | Coffee                                                                                            |
 | 16:30 - 18:30 | Methodology for Evaluating Matrix Typology Modules: [LauriePoulson](LauriePoulson)                |
 |               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                                    |
