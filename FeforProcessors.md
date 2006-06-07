@@ -59,9 +59,6 @@ volunteer.
     engineering - a wrapper around the LKB
     ([PavelMihaylov](PavelMihaylov))
 
--   Multilingual grammar engineering issues (NTNU) \[ not currently sure
-    what this means - AAC \]
-
 ## Discussion on lexicon building
 
 -   Requested by [FrancisBond](FrancisBond) and NTNU: details to be
