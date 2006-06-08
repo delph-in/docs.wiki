@@ -199,7 +199,7 @@ interfere with access control.
 
 -   [JesseTseng](JesseTseng)
 
-    -   (arr 12, dep 17 June)
+    -   (arr 12 June - 16:33 train from Gardemoen, dep 17 June)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
