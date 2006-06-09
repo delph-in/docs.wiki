@@ -13,7 +13,25 @@ mean the authors will always be able to helpfully answer questions
 We recomment you have at least 3GB of RAM. Even more memory wouldn't
 hurt.
 
--   start transfer and generation in one emacs (M-x noja)
+1.  start transfer and generation in one emacs (M-x noja)
 
--   start a generator server - trollet - load
-    \~/logon/dfki/jacy/lkb/script - index for generator - start server
+2.  start a generator server
+    -   trollet
+    -   load \~/logon/dfki/jacy/lkb/script
+    -   index for generator
+    -   start server
+
+3.  translate
+    -   (mt::parse-interactively "overset meg") (C-c r)
+
+    -   a parse window appears
+
+    -   select the parse (with next/previous) and click transfer
+
+    -   select the translation (with next/previous) and click generate
+
+    -   the translation should magically popup in a little window
+
+You can also run it as a
+\[wiki:[LogonProcessing/BatchTranslation](LogonProcessing_BatchTranslation)
+batch\] with a bit more undocumented setup.
