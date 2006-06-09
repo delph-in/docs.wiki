@@ -133,11 +133,11 @@ interfere with access control.
 
 -   [PavelMihaylov](PavelMihaylov)
 
-    -   (confirmed)
+    -   (arriving 12 June @ 18:00, leaving 17 June)
 
 -   [YusukeMiyao](/YusukeMiyao)
 
-    -   (confirmed)
+    -   (arr 12 June@19:)
 
 -   [SteveMoran](/SteveMoran)
 
