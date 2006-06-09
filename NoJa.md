@@ -32,6 +32,12 @@ You can also run it as a
 \[wiki:[LogonProcessing/BatchTranslation](LogonProcessing_BatchTranslation)
 batch\] with a bit more undocumented setup.
 
+# Trouble shooting suggestions
+
+-   start afresh from a new emacs
+-   are the predicates strings or types? (it is easy to confuse the two)
+-   do you have INPUT and OUTPUT the right way round?
+
 # Set Up
 
 Not all of the bits have been publically released yet (2006-06-09).
