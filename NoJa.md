@@ -6,8 +6,6 @@ mean the authors will always be able to helpfully answer questions
 
 [TableOfContents](/TableOfContents)
 
-## Set Up
-
 ## Running No/Ja
 
 We recomment you have at least 3GB of RAM. Even more memory wouldn't
@@ -35,3 +33,18 @@ hurt.
 You can also run it as a
 \[wiki:[LogonProcessing/BatchTranslation](LogonProcessing_BatchTranslation)
 batch\] with a bit more undocumented setup.
+
+## Set Up
+
+Not all of the bits have been publically released yet (2006-06-09).
+
+-   get a recent LOGON CVS
+    -   fulfill your licensing requirements
+        -   put your ACL licence in
+        -   delete any bits you shouldn't have
+-   add in norsource
+-   add in noja
+-   setup various files
+    -   .bashrc
+    -   .emacs
+    -   logon/dot.tsbrc
