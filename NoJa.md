@@ -49,6 +49,108 @@ Not all of the bits have been publically released yet (2006-06-09).
     -   .emacs
     -   logon/dot.tsbrc
 
+### .bashrc
+
+    LOGONROOT=~/logon
+    if [ -f ${LOGONROOT}/dot.bashrc ]; then
+        . ${LOGONROOT}/dot.bashrc
+    fi
+
+### .emacs
+
+    ;;;
+    ;;; LOGON-specific settings
+
+    (defun log ()
+      (interactive)
+      (if (getenv "LOGONROOT")
+          (let ((logon (substitute-in-file-name "$LOGONROOT")))
+            (if (file-exists-p (format "%s/dot.emacs" logon))
+                (load (format "%s/dot.emacs" logon) nil t t)))))
+
+    (defun jacy ()
+      (interactive)
+      ;; set up logon
+      (log)
+      ;; load lisp
+      (lisp)
+      ;; make the encoding suitable for japanese (EUC-JP)
+      (japanese)
+      ;; load the common-lisp commands
+      (insert (format ":ld %s/dot.clinit.cl\n" logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the machine translation controller
+      (fi:eval-in-lisp "(lmt)")
+      ;; load the tsdb settings
+      (insert (format ":ld %s/dot.tsdbrc\n" logon-root))
+      (fi:inferior-lisp-newline)
+      ;;set tsdb home and skeleton home
+      (insert "(tsdb::tsdb :home \"/home/bond/treebank/mrs\")")
+      (fi:inferior-lisp-newline)
+      (insert (format 
+               "(tsdb::tsdb :skeleton \"%s/dfki/jacy/tsdb/skeletons\")"
+               logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the grammar
+      (insert 
+       (format "(read-script-file-aux  \"%s/dfki/jacy/lkb/script\")" 
+               logon-root))
+      (fi:inferior-lisp-newline))
+
+
+    (defun norse ()
+      (interactive)
+      ;; set up logon
+      (log)
+      ;; load lisp
+      (lisp)
+      ;; load the common-lisp commands
+      (insert (format ":ld %s/dot.clinit.cl\n" logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the machine translation controller
+      (fi:eval-in-lisp "(lmt)")
+      ;; load the tsdb settings
+      (insert (format ":ld %s/dot.tsdbrc\n" logon-root))
+      (fi:inferior-lisp-newline)
+      ;;set tsdb home and skeleton home
+      (insert "(tsdb::tsdb :home \"/home/bond/treebank/norse\")")
+      (fi:inferior-lisp-newline)
+      (insert (format 
+               "(tsdb::tsdb :skeleton \"%s/ntnu/norsource/tsdb/skeletons\")"
+               logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the grammar
+      (insert 
+       (format "(read-script-file-aux  \"%s/ntnu/norsource/lkb/scribet\")" 
+               logon-root))
+      (fi:inferior-lisp-newline))
+
+    (defun noja ()
+      (interactive)
+      ;; set up logon
+      (log)
+      ;; load lisp
+      (lisp)
+      ;; load the common-lisp commands
+      (insert (format ":ld %s/dot.clinit.cl\n" logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the machine translation controller
+      (fi:eval-in-lisp "(lmt)")
+      ;; load the tsdb settings
+      (insert (format ":ld %s/dot.tsdbrc\n" logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the parser
+      (insert "(tsdb:tsdb :cpu :norse-parse :file t)")
+      (fi:inferior-lisp-newline)
+      ;; load the transfer grammar
+       (insert 
+        (format "(read-script-file-aux  \"%s/ntnu/noja/lkb/script\")" logon-root))
+       (fi:inferior-lisp-newline))
+
+### dot.tsdbrc
+
+### client.lisp
+
 ### To Do
 
 Gain the admiration and respect of many by:
