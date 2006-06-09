@@ -24,7 +24,24 @@ a partial MRS, with:
     -   into the MRS, respecting variable bindings that have been
         established in matching earlier components.
 
+There is also a mysterious fifth element FLAGS, which has three subtypes
+(OPTIONAL, EQUAL, SUBSUME).
+
 An example transfer rule (from [JaEn](/JaEn)):
+
+This takes an input ep with a predicate of "\_inu\_n\_rel" (犬) and
+transfers it to one with a predicate of "\_dog\_n\_1\_rel" (*dog*),
+preserving the values of the LBL and ARG0.
+
+    inu_n := noun_mtr &
+    [ INPUT.RELS < [ PRED "_inu_n_rel" ] >,
+      OUTPUT.RELS < [ PRED "_dog_n_1_rel" ] > ].
+
+which is a subtype of:
+
+    noun_mtr := monotonic_mtr &
+    [ INPUT.RELS < [ LBL #h1, ARG0 #x1 ] >,
+      OUTPUT.RELS < [ LBL #h1, ARG0 #x1 ] > ].
 
 # Interlingua
 
