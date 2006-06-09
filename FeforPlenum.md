@@ -22,8 +22,8 @@
 | 14:30-14:45 | ... and what you can do with HoG                                                                                        | Anette Frank                                       |
 | 14:45-15:15 | The [SciBorg](/SciBorg) Project at the University of Cambridge                                                          | Ann Copestake, CJ Rupp, Ben Waldron                |
 | 15:15-15:45 | Update on What has been Done in Linköping since we Last Met                                                             | Lars Ahrenberg                                     |
-| 16:00-16:00 | Turing Center at UW                                                                                                     | Emily Bender                                       |
-| 15:45-16:30 | Coffee Break                                                                                                            |                                                    |
+| 15:45-16:00 | Turing Center at UW                                                                                                     | Emily Bender                                       |
+| 16:00-16:30 | Coffee Break                                                                                                            |                                                    |
 | 16:30-17:00 | *Discussion* Formalism Extensions: Is there a Need for Discontinuous Parsing? Can it be Done Efficiently?               | Moderator: Stephan Oepen Scribe: Berthold Crysmann |
 | 17:00-17:30 | *Discussion* MRS in Translation and the Prospects for MRS-Based Interlinguas vs. MRS-Based Transfer                     | Moderator: Lars Ahrenberg Scribe: Valia Kordoni    |
 | 17:30-18:00 | *Discussion* Open Issues: How we can best channel DELPH-IN effort to areas of research benefitting futher DELPH-IN work | Moderator: Ann Copestake Scribe:                   |
