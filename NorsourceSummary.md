@@ -1,13 +1,10 @@
-\#acl StandingCommitteeGroup:read,write,admin
-ParticipantsGroup:read,write,admin
-
-# Grammar Summary for YourGrammar
+# Grammar Summary for NorSource
 
 |             |                             |
 |:------------|:----------------------------|
 | **Grammar** | **[NorSource](/NorSource)** |
 
-# Grammar Summary for YourGrammar
+# Grammar Summary for NorSource
 
 |                             |                                             |
 |:----------------------------|:--------------------------------------------|
