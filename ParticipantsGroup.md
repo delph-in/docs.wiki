@@ -175,7 +175,7 @@ interfere with access control.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
-    -   (arriving 12-jun; leaving 17-jun)
+    -   (arriving 12-jun @ 18:00; leaving 17-jun @ 19:45)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
