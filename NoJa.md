@@ -190,7 +190,7 @@ Not all of the bits have been publically released yet (2006-06-09).
       (set (intern "*TSDB-SEMANTIX-HOOK*" :tsdb) "mrs::get-mrs-string")
       (funcall (symbol-function (find-symbol "SLAVE" :tsdb))))
 
-### To Do
+## To Do
 
 Gain the admiration and respect of many by:
 
