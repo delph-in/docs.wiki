@@ -25,7 +25,7 @@ interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
-    -   (confirmed, arr 12, dep 17)
+    -   (confirmed, arr 12 @ 17:37; dep 17)
 
 -   [NuriaBel](/NuriaBel)
 
@@ -35,7 +35,7 @@ interfere with access control.
 
 -   [FrancisBond](FrancisBond)
 
-    -   (confirmed, arr 12 June dep 17 June)
+    -   (confirmed, arr 12 @ 17:37; June dep 17 June)
 
 -   [AntonioBranco](AntonioBranco)
 
