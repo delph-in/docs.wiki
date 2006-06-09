@@ -1,9 +1,7 @@
 # Norwegian Japanese Machine Translation "NoJa"
 
 **Disclaimer:** These pages are meant to be helpful, but that doesn't
-mean the authors will always be able to helpfully answer questions
-(<sup>\_</sup>).
-
+mean the authors will always be prepared to helpfully answer questions.
 [TableOfContents](/TableOfContents)
 
 # Running No/Ja
@@ -147,9 +145,50 @@ Not all of the bits have been publically released yet (2006-06-09).
         (format "(read-script-file-aux  \"%s/ntnu/noja/lkb/script\")" logon-root))
        (fi:inferior-lisp-newline))
 
-## dot.tsdbrc
+## logon/dot.tsdbrc
 
-## client.lisp
+           ;;;
+           ;;; for NoJa (Norsource/Jacy)
+           ;;; 
+           (make-cpu 
+            :host (short-site-name)
+            :spawn binary
+            :options (list "-I" base "-qq" "-locale" "no_NO.UTF-8" 
+                           "-L" (format nil "~a/ntnu/norse-parse.lisp" %logon%))
+            :class :norse-parse :name "norse-parse" :grammar "Norsource"
+            :task '(:parse) :wait wait :quantum quantum)       
+
+## logon/ntnu/norse-parse.lisp
+
+    (in-package :common-lisp-user)
+    ;;
+    ;; make sure we have enough space available
+    ;;
+    (system:resize-areas :old 256 :new 256)
+    (let* ((logon (system:getenv "LOGONROOT"))
+           (lingo (namestring (parse-namestring (format nil "~a/lingo" logon)))))
+      ;;
+      ;; load MK defsystem() and LinGO load-up library first
+      ;;
+      (load (format nil "~a/lingo/lkb/src/general/loadup" logon))
+      ;;
+      ;; for NorSource, we need (close to) the full scoop
+      ;;
+      (pushnew :lkb *features*)
+      (pushnew :mrs *features*)
+      (pushnew :tsdb *features*)
+      (pushnew :logon *features*)
+      (pushnew :slave *features*)
+      (excl:tenuring 
+       (funcall (intern "COMPILE-SYSTEM" :make) "tsdb")
+       (funcall 
+        (intern "READ-SCRIPT-FILE-AUX" :lkb)
+        (format nil "~a/ntnu/norsource/lkb/scribet" logon)))
+      (set (intern "*MAXIMUM-NUMBER-OF-EDGES*" :lkb) 10000)
+      (excl:gc :tenure) (excl:gc) (excl:gc t) (excl:gc)
+      (setf (sys:gsgc-parameter :auto-step) nil)
+      (set (intern "*TSDB-SEMANTIX-HOOK*" :tsdb) "mrs::get-mrs-string")
+      (funcall (symbol-function (find-symbol "SLAVE" :tsdb))))
 
 ### To Do
 
