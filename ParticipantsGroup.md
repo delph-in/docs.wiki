@@ -7,7 +7,7 @@ interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
-    -   (confirmed! arr 12 June dep 17 June)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 11:54)
 
 -   [DougArnold](/DougArnold)
 
@@ -43,13 +43,15 @@ interfere with access control.
 
 -   [JohnCarroll](JohnCarroll)
 
-    -   (arr 12 June, dep 15 June late morning)
+    -   (declined)
 
 -   [AnnCopestake](AnnCopestake)
 
-    -   (arriving 12 June, leaving 18 June)
+    -   (arriving 12-jun @ 19:12; leaving 18-jun)
 
 -   [FranciscoCosta](FranciscoCosta)
+
+    -   (arriving 12-jun; leaving 18-jun)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
@@ -61,11 +63,11 @@ interfere with access control.
 
 -   [LivEllingsen](/LivEllingsen)
 
-    -   (confirmed, arr 12 June, dep 17 June)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [DanFlickinger](DanFlickinger)
 
-    -   (confirmed, arr 12 June, dep 17 June)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [SanaeFujita](/SanaeFujita)
 
@@ -123,7 +125,7 @@ interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
-    -   (confirmed, arr 12 June, dep 17 June)
+    -   (arriving 12-jun; leaving 17-jun)
 
 -   [YujiMatsumoto](/YujiMatsumoto)
 
@@ -151,7 +153,7 @@ interfere with access control.
 
 -   [StephanOepen](StephanOepen)
 
-    -   (arriving 12-jun; leaving 17-jun)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -165,7 +167,7 @@ interfere with access control.
 
 -   [CjRupp](/CjRupp)
 
-    -   (confirmed)
+    -   (arriving 12-jun; leaving 18-jun)
 
 -   [IvanSag](/IvanSag)
 
@@ -199,7 +201,7 @@ interfere with access control.
 
 -   [JesseTseng](JesseTseng)
 
-    -   (arr 12 June - 16:33 train from Gardemoen, dep 17 June)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
@@ -221,12 +223,16 @@ interfere with access control.
 
 -   [JaehyungYang](/JaehyungYang)
 
+    -   (declined)
+
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
 -   [FeiyuXu](FeiyuXu)
+
+    -   (arriving 14-jun; leaving 17-jun)
 
 -   [PingXue](/PingXue)
 
 -   [YiZhang](YiZhang)
 
-    -   (arr 12 19:12, dep 17 June)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun)
