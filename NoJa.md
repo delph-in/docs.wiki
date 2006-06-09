@@ -1,4 +1,4 @@
-# Norwegian Japanese Machine Translation
+# Norwegian Japanese Machine Translation "NoJa"
 
 **Disclaimer:** These pages are meant to be helpful, but that doesn't
 mean the authors will always be able to helpfully answer questions
@@ -6,7 +6,7 @@ mean the authors will always be able to helpfully answer questions
 
 [TableOfContents](/TableOfContents)
 
-## Running No/Ja
+# Running No/Ja
 
 We recomment you have at least 3GB of RAM. Even more memory wouldn't
 hurt.
@@ -34,7 +34,7 @@ You can also run it as a
 \[wiki:[LogonProcessing/BatchTranslation](LogonProcessing_BatchTranslation)
 batch\] with a bit more undocumented setup.
 
-## Set Up
+# Set Up
 
 Not all of the bits have been publically released yet (2006-06-09).
 
@@ -49,14 +49,14 @@ Not all of the bits have been publically released yet (2006-06-09).
     -   .emacs
     -   logon/dot.tsbrc
 
-### .bashrc
+## .bashrc
 
     LOGONROOT=~/logon
     if [ -f ${LOGONROOT}/dot.bashrc ]; then
         . ${LOGONROOT}/dot.bashrc
     fi
 
-### .emacs
+## .emacs
 
     ;;;
     ;;; LOGON-specific settings
@@ -147,9 +147,9 @@ Not all of the bits have been publically released yet (2006-06-09).
         (format "(read-script-file-aux  \"%s/ntnu/noja/lkb/script\")" logon-root))
        (fi:inferior-lisp-newline))
 
-### dot.tsdbrc
+## dot.tsdbrc
 
-### client.lisp
+## client.lisp
 
 ### To Do
 
@@ -157,3 +157,4 @@ Gain the admiration and respect of many by:
 
 -   running things from the DELPH-IN CVS
 -   running the parser using a cheap client instead of lisp
+-   setting up the tsdb cpus as a list append...
