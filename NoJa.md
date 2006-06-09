@@ -48,3 +48,10 @@ Not all of the bits have been publically released yet (2006-06-09).
     -   .bashrc
     -   .emacs
     -   logon/dot.tsbrc
+
+### To Do
+
+Gain the admiration and respect of many by:
+
+-   running things from the DELPH-IN CVS
+-   running the parser using a cheap client instead of lisp
