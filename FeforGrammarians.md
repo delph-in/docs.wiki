@@ -60,6 +60,8 @@ by analogy with the one for the English grammar.
 
 -   [JacySummary](JacySummary)
 
+-   [NorsourceSummary](NorsourceSummary)
+
 -   [PhdgramSummary](PhdgramSummary)
 
 ------------------------------------------------------------------------
