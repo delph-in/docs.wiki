@@ -25,7 +25,7 @@ interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
-    -   (confirmed, arr 12 @ 17:37; dep 17)
+    -   (arriving 12-jun @ 17:37; leaving 17-jun)
 
 -   [NuriaBel](/NuriaBel)
 
@@ -35,7 +35,7 @@ interfere with access control.
 
 -   [FrancisBond](FrancisBond)
 
-    -   (confirmed, arr 12 @ 17:37; June dep 17 June)
+    -   (arriving 12-jun @ 17:37; leaving 17-jun @ 19:45)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -55,7 +55,7 @@ interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
-    -   (arriving 12-jun; leaving 17-jun)
+    -   (arriving 12-jun @ 18:00; leaving 17-jun)
 
 -   [ScottDrellishak](ScottDrellishak)
 
@@ -135,11 +135,11 @@ interfere with access control.
 
 -   [PavelMihaylov](PavelMihaylov)
 
-    -   (arriving 12 June @ 18:00, leaving 17 June)
+    -   (arriving 12-jun @ 18:00, leaving 17-jun)
 
 -   [YusukeMiyao](/YusukeMiyao)
 
-    -   (arr 12 June@19:)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [SteveMoran](/SteveMoran)
 
