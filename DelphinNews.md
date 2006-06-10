@@ -1,11 +1,14 @@
--   **Jun-06** The \[wiki:[FeforTop](FeforTop) Second DELPH-IN Meeting\]
-    will be held in Fefor, Norway.
+-   **JUN-06** The \[wiki:[FeforTop](FeforTop) Second Annual DELPH-IN
+    Meeting\] will be held in Fefor, Norway.
 
--   **FEB-06** \[wiki:[JerezTop](JerezTop) DELPH-IN Developers Meeting\]
-    (Jerez, Spain). At this meeting we made some progress on merging the
-    two branches of \[wiki:[PetTop](PetTop) PET\] (main and oe), as well
-    as harmonizing the \[wiki:[PetTop](PetTop) PET\] and the
-    \[wiki:[LkbTop](LkbTop) LKB\].
+-   **FEB-06** A group of ten developers of DELPH-IN resources meets for
+    a focussed \[wiki:[JerezTop](JerezTop) Developers Meeting\] in Jerez
+    (Spain). Among the main results of the meeting are the merging of
+    the two historic \[wiki:[PetTop](PetTop) PET\] branches, the design
+    for stand-alone FSPP use and integration of conflicting tokenization
+    views into \[wiki:[HeartofgoldTop](HeartofgoldTop) HoG\], as well as
+    initial rsults on harmonizing the configuration of
+    \[wiki:[PetTop](PetTop) PET\] and the \[wiki:[LkbTop](LkbTop) LKB\].
 
 -   **OCT-05** The EPSRC-funded \[<http://www.sciborg.org.uk>
     [SciBorg](/SciBorg) project\] starts at the University of Cambridge,
