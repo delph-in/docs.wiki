@@ -17,22 +17,16 @@ The MAF-based XML annotation scheme is documented on the
 
 # (Internal) Finite-State Preprocessing
 
-To use the built-in finite-state preprocessor please a line such as (one
-of) the following in your grammar's script file:
+To use the built-in finite-state preprocessor please a line such as the
+following in your grammar's script file:
 
-    (read-preprocessor (lkb-pathname (parent-directory) "preprocessor.fsr"))
-    (x-read-preprocessor (lkb-pathname (parent-directory) "preprocessor.fsr"))
-
-(Note: these function calls are equivalent, except that characterization
-support (see below) will only be available if you have called:
-x-read-preprocessor.)
+      (read-preprocessor (lkb-pathname (parent-directory) "preprocessor.fsr"))
 
 Once a preprocessor has been loaded, preprocess-sentence-string will
-automatically send input to the correct finite-state preprocessor (be
-this an x-preprocessor/preprocessor or an SPPP preprocessor). If no
+automatically send input to the correct finite-state preprocessor. If no
 preprocessor has been loaded, you get the LKB's default built-in
-preprocessor (this throws away punctuation - modulo \*bracketing-p\* -
-and creates a sequence of tokens by splitting on space characters).
+preprocessor (this throws away punctuation, modulo \*bracketing-p\*. and
+creates a sequence of tokens by splitting on space characters).
 
 # Characterization
 
@@ -41,13 +35,13 @@ of the linguistic analysis to the input text. To enable simple
 (character-point based) characterization support, set the following in
 your grammar's globals.lsp:
 
-(setf \*characterize-p\* t)
+  (setf \*characterize-p\* t)
 
 You must also ensure that CFROM/CTO features (of type lkb::\*toptype\*)
 are provided in the (R)MRS semantics component of your grammar. Eg.
 \[from the ERG\]
 
-    relation := relation_min &
+      relation := relation_min &
       [ PRED predsort,
         LBL handle,
         WLINK *list*,
