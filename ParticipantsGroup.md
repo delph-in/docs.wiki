@@ -31,7 +31,7 @@ interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
-    -   (confirmed! arr 12 June dep 17 June)
+    -   (confirmed! arr 12 June @ 19:12 dep 17 June @ 19:45)
 
 -   [FrancisBond](FrancisBond)
 
