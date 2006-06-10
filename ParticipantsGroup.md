@@ -235,4 +235,4 @@ interfere with access control.
 
 -   [YiZhang](YiZhang)
 
-    -   (arriving 12-jun @ 19:12; leaving 17-jun)
+    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
