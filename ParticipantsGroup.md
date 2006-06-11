@@ -165,7 +165,7 @@ interfere with access control.
 
 -   [LauriePoulson](LauriePoulson)
 
-    -   (confirmed)
+    -   (arriving 13-jun @ 02:55; departing 17-jun 19:45)
 
 -   [CjRupp](/CjRupp)
 
