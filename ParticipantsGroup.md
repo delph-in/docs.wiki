@@ -31,7 +31,7 @@ interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
-    -   (confirmed! arr 12 June @ 19:12 dep 17 June @ 19:45)
+    -   (arriving 12-jun @ 19:12 leaving 17-jun @ 19:45)
 
 -   [FrancisBond](FrancisBond)
 
@@ -81,13 +81,13 @@ interfere with access control.
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
-    -   (confirmed arr 12 June 13:59, dep 17 June)
+    -   (arriving 12-jun @ 13:59, leaving 17-jun)
 
 -   [TakaoGunji](/TakaoGunji)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
-    -   (confirmed, arrving 12 June, leaving 16 June)
+    -   (arriving 12 June, leaving 16 June)
 
 -   [PetterHaugereid](PetterHaugereid)
 
