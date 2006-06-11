@@ -81,7 +81,7 @@ interfere with access control.
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
-    -   (confirmed)
+    -   (confirmed arr 12 June 13:59, dep 17 June)
 
 -   [TakaoGunji](/TakaoGunji)
 
