@@ -87,7 +87,7 @@ interfere with access control.
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
-    -   (arriving 12 June, leaving 16 June)
+    -   (arriving 12-jun, leaving 16-jun)
 
 -   [PetterHaugereid](PetterHaugereid)
 
@@ -143,7 +143,7 @@ interfere with access control.
 
 -   [SteveMoran](/SteveMoran)
 
-    -   (confirmed)
+    -   (arriving 12-jun @ 19:12)
 
 -   [JuliaNeu](/JuliaNeu)
 
