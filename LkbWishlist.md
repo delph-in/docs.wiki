@@ -10,3 +10,10 @@ you.
     constructions, either by a thicker branch to it or maybe an arrow.
     An alternative would be to label the arcs (H for head, S for
     subject, etc) but that would probably be overdoing things).
+
+-   **Some treatment of Capitali(z\|s)ation**
+
+-   **Normalization of Numbers** e.g. PLUS (CARG 20 CARG 3) =&gt; CARG
+    23
+
+-   **Robust Generation of Numbers** CARG 23 =&gt; PLUS (CARG 20 CARG 3)
