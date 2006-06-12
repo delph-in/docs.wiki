@@ -35,7 +35,7 @@
 |                            |                                      |
 |----------------------------|--------------------------------------|
 | External morphology        | no                                   |
-| Preprocessor               | Yes/no                               |
+| Preprocessor               | Yes - inbuilt(LKB)fs                 |
 | Lexical database           | Yes                                  |
 | Unknown word mechanism     | no                                   |
 | Idioms                     | no                                   |
