@@ -54,7 +54,7 @@ gets too big.
              [ CONTEXT [ RELS <! [ PRED \"non_existing_rel\" ] !> ],~%  ~
                FLAGS.TRIGGER \"~(~a~)\" ].~%~%"
             id id)))
-    ;;;                                           (25-dec-04; oe, 13-Jun-06 FCB)
+    ;;;                              (25-dec-04; oe, 13-Jun-06 FCB)
 
 This produces trigger rules of the form:
 
