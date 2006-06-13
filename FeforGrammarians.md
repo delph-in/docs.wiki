@@ -7,12 +7,16 @@ the afternoon of the 14th and morning of the 15th. The four areas of
 emphasis in the grammarian sessions will be the following:
 
 -   identifying immediate challenges in implementing our grammars
+    (\[[FeforImmediateChallenges](FeforImmediateChallenges)\])
+
 -   considering potentially re-usable analyses or techniques (e.g
     underspecification of modifier ambiguity, re-ordering of
     complements/modifiers, coordination, long-distance dependencies,
     etc.)
+
 -   harmonizing our implementations where possible (via Matrix, naming
     conventions, file organization, etc.)
+
 -   expanding our inventory of exchangeable test suites and profiles
 
 Participants should feel free to add additional information to sessions
