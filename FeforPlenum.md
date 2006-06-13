@@ -26,7 +26,7 @@
 | 16:00-16:30 | Coffee Break                                                                                                            |                                                    |
 | 16:30-17:00 | *Discussion* Formalism Extensions: Is there a Need for Discontinuous Parsing? Can it be Done Efficiently?               | Moderator: Stephan Oepen Scribe: Berthold Crysmann |
 | 17:00-17:30 | *Discussion* MRS in Translation and the Prospects for MRS-Based Interlinguas vs. MRS-Based Transfer                     | Moderator: Lars Ahrenberg Scribe: Valia Kordoni    |
-| 17:30-18:00 | *Discussion* Open Issues: How we can best channel DELPH-IN effort to areas of research benefitting futher DELPH-IN work | Moderator: Ann Copestake Scribe:                   |
+| 17:30-18:00 | *Discussion* Open Issues: How we can best channel DELPH-IN effort to areas of research benefitting futher DELPH-IN work | Moderator: Ann Copestake Scribe: Ben Waldron       |
 | 18:00-18:30 | Latest Results from the Hinoki Project at NTT                                                                           | Francis Bond et al.                                |
 
 ## 17-Jun
