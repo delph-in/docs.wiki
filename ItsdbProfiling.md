@@ -1,3 +1,15 @@
+[TableOfContents](/TableOfContents)
+
+### Generation
+
+You can, in theory, generate from a profile with stored MRSes (by, e.g.
+thinning normalize with
+(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string").
+
+First select the profile with MRSes as the Gold Profile (middle click).
+Then create a new profile with the same skeleton, and select it (left
+click). Set Process---Switches---generate. Then do Process--All Items.
+
 ### Preprocessing
 
 You can pass the items to be parsed through a preprocessor by defining
