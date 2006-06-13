@@ -35,6 +35,11 @@ to the Matrix mailing list.
     \[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/WebHome>
     UW Treehouse wiki\] may be useful to those working with the Matrix.
 
+<!-- -->
+
+-   We have some examples in the short and sweet
+    [MatrixMrsTestSuite](MatrixMrsTestSuite).
+
 # Current events
 
 -   We are currently working on an initial set of modules to handle
