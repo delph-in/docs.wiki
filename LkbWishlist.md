@@ -17,3 +17,18 @@ you.
     23
 
 -   **Robust Generation of Numbers** CARG 23 =&gt; PLUS (CARG 20 CARG 3)
+
+-   **Redundancy Rule Check** define a conventional syntax in the
+    comments to suggest that a type is the combination of another type
+    and a rule (or rules) and create a batch check to see if they are
+    really the same.
+
+    -   e.g.
+
+<!-- -->
+
+    generic_adj_te_infl-lex := generic-i-adj-lex &
+    "combine: i-adj-stem-lex + adj-te-t-lexeme-c-stem-infl-rule;"
+    [RMORPH-BIND-TYPE t-morph,
+     SYNSEM.LOCAL.CAT.HEAD i-adj_head & [MARK < [LOCAL.CAT.HEAD.H-TENSE te] > ],
+     J-NEEDS-AFFIX +].
