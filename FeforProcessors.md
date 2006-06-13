@@ -27,8 +27,7 @@ volunteer.
 | 10:30 - 11:00 | Initial working group meetings over coffee                           |
 | 11:00 - 12:30 | Session on testing for developers                                    |
 | 12:30 - 14:00 | Lunch                                                                |
-| 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
-|               | Interfaces, preprocessors and standoff annotation                    |
+| 14:00 - 16:00 | Interfaces, preprocessors and standoff annotation                    |
 | 16:00 - 16:30 | Coffee                                                               |
 | 16:30 - 18:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
 
