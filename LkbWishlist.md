@@ -28,7 +28,7 @@ you.
 <!-- -->
 
     generic_adj_te_infl-lex := generic-i-adj-lex &
-    "combine: i-adj-stem-lex + adj-te-t-lexeme-c-stem-infl-rule;"
+    "combine: i-adj-stem-lex + adj-te-t-lexeme-c-stem-infl-rule; I am the generic type for te inflected adjectives, e.g. 美しく"
     [RMORPH-BIND-TYPE t-morph,
      SYNSEM.LOCAL.CAT.HEAD i-adj_head & [MARK < [LOCAL.CAT.HEAD.H-TENSE te] > ],
      J-NEEDS-AFFIX +].
