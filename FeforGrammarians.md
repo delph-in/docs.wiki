@@ -66,4 +66,6 @@ by analogy with the one for the English grammar.
 
 -   [GrenouilleSummary](GrenouilleSummary)
 
+-   [MgrgSummary](MgrgSummary)
+
 ------------------------------------------------------------------------
