@@ -19,17 +19,35 @@ of discussion topics: leaders of discussions and scribes will be added
 when we can work out load. Please email [AnnCopestake](AnnCopestake) to
 volunteer.
 
-## Preliminary timetable
+## 13-Jun
 
-|                       |                                                              |
-|-----------------------|--------------------------------------------------------------|
-| Morning of the 13th   | Plenary meeting to discuss organisation, working groups etc. |
-|                       | Initial working group meetings over coffee                   |
-|                       | Session on testing for developers                            |
-| Afternoon of the 13th | Interfaces, preprocessors and standoff annotation            |
-|                       | Small group activities                                       |
-| Morning of the 14th   | Tools                                                        |
-|                       | Lexicon building                                             |
+|               |                                                                      |
+|---------------|----------------------------------------------------------------------|
+| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.           |
+| 10:30 - 11:00 | Initial working group meetings over coffee                           |
+| 11:00 - 12:30 | Session on testing for developers                                    |
+| 12:30 - 14:00 | Lunch                                                                |
+| 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
+|               | Interfaces, preprocessors and standoff annotation                    |
+| 16:00 - 16:30 | Coffee                                                               |
+| 16:30 - 18:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
+
+## 14-Jun
+
+|               |                                                                      |
+|---------------|----------------------------------------------------------------------|
+| 09:30 - 10:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
+| 10:30 - 11:00 | Coffee                                                               |
+
+\|\| 11:00 - 12:30 \|\| Presentation/Demonstration: Trollet: tool for
+multilingual \|\|
+
+|               |                                                                                 |
+|---------------|---------------------------------------------------------------------------------|
+|               | grammar engineering - a wrapper around the LKB ([PavelMihaylov](PavelMihaylov)) |
+|               | Other tools, lexicon building                                                   |
+| 12:30 - 14:00 | Lunch                                                                           |
+| 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]              |
 
 ## Testing (technology and practice for developers)
 
