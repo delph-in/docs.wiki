@@ -65,6 +65,9 @@ volunteer.
 -   Standoff Annotation Interface / SMAF ([BenWaldron](BenWaldron) and
     [UlrichSchaefer](UlrichSchaefer))
 
+    -   Everyone: collect examples of deep/shallow interface issues so
+        we can design a language for the interface
+
 -   Preprocessors ([FrancisBond](FrancisBond))
 
 -   PET API (proposal, discussion) ([UlrichSchaefer](UlrichSchaefer))
@@ -79,7 +82,7 @@ volunteer.
     appropriate.
     -   General Issues discussed, more specific issues → working group
         (led by Ben)
-    -   document the proposed lexical type naming
+    -   Document the proposed lexical type naming (Dan?)
 
 ## Tools
 
