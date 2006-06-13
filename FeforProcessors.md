@@ -48,6 +48,18 @@ volunteer.
     [UlrichSchaefer](UlrichSchaefer), cf. also
     [TestingWithAnt](TestingWithAnt))
 
+    -   Everyone agreed it was a good idea, and that we neeed a
+        framework people can add too
+    -   Ulrich described some of their success with ant, and noone
+        objected to its use
+
+-   Action Points
+    -   Ulrich and Oe: look at getting HoG and PET into the standard
+        distribution tree
+
+    -   CJ and Ann: look at building a framework based on ANT for
+        testing with [SciBorg](/SciBorg) at Cambridge
+
 ## Interfaces, preprocessors and standoff annotation
 
 -   Standoff Annotation Interface / SMAF ([BenWaldron](BenWaldron) and
