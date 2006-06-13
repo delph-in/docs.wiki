@@ -69,12 +69,17 @@ volunteer.
 
 -   PET API (proposal, discussion) ([UlrichSchaefer](UlrichSchaefer))
 
+    -   Uli to start outline on the wiki
+
 -   Grammar interfaces: clear interface for robustness-related grammar
     elements (paths/types/pos-tags/expected tokenization/punctuation
     etc.) e.g. specified in the inline documentation in such a way that
     it could be processed/extracted automatically from grammar sources.
     Initial discussion here: later discussion in plenary session if
     appropriate.
+    -   General Issues discussed, more specific issues → working group
+        (led by Ben)
+    -   document the proposed lexical type naming
 
 ## Tools
 
