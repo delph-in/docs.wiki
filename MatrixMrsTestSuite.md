@@ -1,8 +1,8 @@
 The MatrixMrsTestSuite is a short but representative set of sentences
 designed to show some of the MRS phenomena.
 
-The original set of 107 sentences are in [wiki:MatrixMrsTestSuiteEn
-English](/wiki%3AMatrixMrsTestSuiteEn%20English).
+The original set of 107 sentences are in
+\[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\].
 
 There current set of languages is:
 
