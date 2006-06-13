@@ -38,7 +38,7 @@ volunteer.
 | 09:30 - 10:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                       |
 | 10:30 - 11:00 | Coffee                                                                                                                                     |
 | 11:00 - 12:30 | Presentation/Demonstration: Trollet: tool for multilingual grammar engineering - a wrapper around the LKB ([PavelMihaylov](PavelMihaylov)) |
-|               | Other tools, lexicon building                                                                                                              |
+|               | Other tools, small groups                                                                                                                  |
 | 12:30 - 14:00 | Lunch                                                                                                                                      |
 | 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]                                                                         |
 
@@ -72,8 +72,4 @@ volunteer.
 
 ## Discussion on lexicon building
 
--   Requested by [FrancisBond](FrancisBond) and NTNU: details to be
-    decided. (Note that there will be at least two talks about this in
-    the plenary session and that some issues need to be discussed with
-    the grammarians, so this session would be for processing issues and
-    technology development.)
+-   Now plenary session only
