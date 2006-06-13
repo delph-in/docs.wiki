@@ -33,7 +33,8 @@ Afternoon of June 14th
 
 -   Representations of discourse status ([EmilyBender](EmilyBender)).
 
--   Messages: what are they good for? ([FrancisBond](FrancisBond),
+-   Messages: what are they good for?
+    ([BertholdCrysmann](BertholdCrysmann), [FrancisBond](FrancisBond),
     [AnnCopestake](AnnCopestake), [DanFlickinger](DanFlickinger))
 
 -   MRS test suite: extension ([DanFlickinger](DanFlickinger)) and
