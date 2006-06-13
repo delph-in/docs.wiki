@@ -62,7 +62,8 @@ volunteer.
 
 ## Interfaces, preprocessors and standoff annotation
 
--   Standoff Annotation Interface / SMAF ([BenWaldron](BenWaldron) and
+-   [FeforStandoffAnnotationInterface](FeforStandoffAnnotationInterface)
+    / SMAF ([BenWaldron](BenWaldron) and
     [UlrichSchaefer](UlrichSchaefer))
 
     -   Everyone: collect examples of deep/shallow interface issues so
