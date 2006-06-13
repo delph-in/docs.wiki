@@ -38,19 +38,32 @@ gets too big.
 ## How to list semantically empty lexical entries
 
     ;;;
-    ;;; automatically generated rules for all semantically empty lexical entries:
+    ;;; automatically generate rules for all semantically empty lexical entries
+    ;;; which don't already have trigger rules
     ;;;
-    ;;; (loop
-    ;;;     with *package* = (find-package :lkb)
-    ;;;     for id in mrs::*empty-semantics-lexical-entries*
-    ;;;     do
-    ;;;       (format
-    ;;;        t
-    ;;;        "~(~a~)_gr := generator_rule &~%~
-    ;;;         [ CONTEXT [ RELS <! [ PRED \"non_existing_rel\" ] !> ],~%  ~
-    ;;;           FLAGS.TRIGGER \"~(~a~)\" ].~%~%"
-    ;;;        id id))
-    ;;;                                           (25-dec-04; oe)
+     (loop
+         with *package* = (find-package :lkb)
+         for id in mrs::*empty-semantics-lexical-entries*
+         do
+         (unless (or #+:mt
+                     (gethash id mt::*transfer-triggers*)
+                     (member id mrs::*gen-rule-ids*))
+           (format
+            t
+            "~(~a~)_gr := generator_rule &~%~
+             [ CONTEXT [ RELS <! [ PRED \"non_existing_rel\" ] !> ],~%  ~
+               FLAGS.TRIGGER \"~(~a~)\" ].~%~%"
+            id id)))
+    ;;;                                           (25-dec-04; oe, 13-Jun-06 FCB)
+
+This produces trigger rules of the form:
+
+    tomae_numcl_gr := generator_rule &
+    [ CONTEXT [ RELS <! [ PRED "non_existing_rel" ] !> ],
+      FLAGS.TRIGGER "tomae_numcl" ].
+
+which should go into the trigger.mtr file until you decide how to
+trigger them..
 
 ## ToDo
 
