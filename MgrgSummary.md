@@ -4,7 +4,7 @@
 |:----------------------------|:--------------------------------------------------------------|
 | **Grammar**                 | **Modern Greek Resource Grammar**                             |
 | Language/Dialect            | Modern Greek                                                  |
-| Authors                     | Julia Neu, Alexandros Poulis, Valia Kordoni                   |
+| Authors                     | Valia Kordoni, Julia Neu, Alexandros Poulis                   |
 | Start date                  | 2003                                                          |
 | Person-years to date        | &lt;2                                                         |
 | Source available (link)     | \[<http://www.delph-in.net/mgrg/>\]                           |
@@ -33,7 +33,7 @@
 | Unknown word mechanism     | Yes                           |
 | Idioms                     | no                            |
 |                            |                               |
-| Test suites                | \[DELPHINHOME/mgrg\]          |
+| Test suites                | DELPHINHOME/mgrg              |
 | Treebanks                  | NO                            |
 | Parse-ranking model        | no                            |
 | Generation (trigger rules) | no                            |
