@@ -22,7 +22,7 @@ Currently there are test suites for the following languages:
 
 -   \[wiki:[MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish\]
 
-== Multilingual Test Suite ===
+## Multilingual Test Suite
 
 |        |                                                        |             |
 |--------|--------------------------------------------------------|-------------|
