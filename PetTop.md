@@ -50,8 +50,10 @@ distribution as well as the current state of the development tree.
 Instructions on how to access the subversion repository directly using a
 subversion client can also be found there.
 
-Please use the trec page to report bugs and feature request via the
-integrated ticketing system.
+Please use the \[<http://pet.opendfki.de> trac\] page to report bugs and
+feature request via the integrated ticketing system. There is also an
+ongoing discussion on a PET API that shall replace the cheap binary one
+day, cf. [FeforPetApi](FeforPetApi).
 
 # Compiling and Installing PET
 
