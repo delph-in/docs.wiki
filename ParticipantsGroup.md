@@ -215,7 +215,7 @@ interfere with access control.
 
 -   [ErikVelldal](ErikVelldal)
 
-    -   (arr 15-jun morning, dep 17-jun)
+    -   (arr 15-jun 11:12, dep 17-jun 19:45)
 
 -   [AlineVillavicencio](/AlineVillavicencio)
 
