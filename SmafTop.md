@@ -224,18 +224,19 @@ smaf\_config.pet, ...
 Each grammar must specify mappings appropriate to the type system of an
 individual grammar. Eg.
 
--   pos.\[tag='SPECIFIC\_VALUE', tagset='SPECIFIC\_TAGSET'\] =&gt;
-    GRAMMAR\_SPECIFIC\_TYPE
+    # define gMap.* mappings
+    define gMap.type ()
+    define gMap.fromYear (foo bar)
 
--   namedEntity.\[fs\_path=*, fs\_type='SPECIFIC\_TYPE'\] =&gt;
-    GRAMMAR.SPECIFIC.PATH GRAMMAR\_SPECIFIC\_TYPE*
+    # define sMap.* mappings
+    define sFsMap.type ()
+    define sFsMap.fromYear (some path)
+    define sFsMap.morphA (some2 path2)
 
--   namedEntity.\[fs\_path='from.year' fs\_type=\*1\] =&gt;
-    GRAMMAR.SPECIFIC.PATH2 \*1
-
--   morph.\[tagset='SPECIFIC\_TAGSET', fs\_path='SPECIFIC.PATH',
-    fs\_type='SPECIFIC\_TYPE'\] =&gt; grammar.specific.type
-    GRAMMAR\_SPECIFIC\_TYPE
+    pos.[tag='NN' tagset='CLAWS4'] -> gMap.type=some_grammar_type
+    namedEntity.[sFsMap.type='city'] -> gMap.type=some_other_grammar_type
+    namedEntity.[sFsMap.fromYear='from.year'] ->  gType.fromYear=content.fstype
+    morph.[tagset='CLAWS5' sFsMap.morphA=fs_type='xxx'] => gMap.type=another_grammar_type
 
 \[expand me...\]
 
