@@ -1,6 +1,6 @@
 # Time
 
-1130 to 1200 Weds 14th.
+1200 to ??? Weds 14th.
 
 # Topics
 
@@ -14,7 +14,8 @@ Sketch:
 PREPROCESSING --.--&gt; SMAF XML <span class="strike">x</span>&gt; deep
 parser
 
-\* Current SMAF looks something like:
+\* Current SMAF looks something like (see also
+[SmafExample](/SmafExample)):
 
 {{{&lt;?xml version='1.0' encoding='UTF-8'?&gt;
 
@@ -51,6 +52,25 @@ parser
         &lt;/fsm&gt;
 
     &lt;/smaf&gt;}}}
+
+\* SMAF edges may take a variety of types: Eg.
+
+-   token
+-   morph
+-   named-entity
+-   pos
+-   oscar
+
+\* SMAF edges possess a number of properties: id, standoff from/to,
+lattice source/target + a content blob
+
+\* A content blob consists of
+
+-   either TEXT
+-   or one or more of the following:
+    -   RMRS
+    -   slots
+    -   (typed feature structure)
 
 \* \[[SciBorg](/SciBorg)\] We have been playing with the use of a config
 file to define the mapping (x). This looks something like:
