@@ -19,3 +19,5 @@ Currently there are test suites for the following languages:
 -   [MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
 
 -   [MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German
+
+-   [MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish
