@@ -20,4 +20,4 @@ Currently there are test suites for the following languages:
 
 -   [MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German
 
--   [MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish
+-   \[wiki:[MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish\]
