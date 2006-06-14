@@ -75,7 +75,7 @@ lattice source/target + a content blob
 \* \[[SciBorg](/SciBorg)\] We have been playing with the use of a config
 file to define the mapping (x). This looks something like:
 
-    ;;;; PROCESSOR settings (LKB) (but same for PET?)
+    ;;;; PROCESSOR settings (LKB) (share with PET?)
 
     ;; "instantiate chart" with edges of following form:
     ;; token edges (edgeType='tok'), possess: a string (tokenStr)
