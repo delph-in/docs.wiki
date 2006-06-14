@@ -16,6 +16,9 @@ in addition to the Matrix mailing list.
 -   \[<http://www.delph-in.net/matrix> Matrix web site\], includes
     publications and a list of languages
 
+-   \[<http://www.delph-in.net/matrix/moduls.html> Customization page\],
+    to customize and download a current copy of the Matrix
+
 -   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
     mailing list \]
 
