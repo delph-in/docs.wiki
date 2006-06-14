@@ -12,10 +12,10 @@ Currently there are test suites for the following languages:
 
 -   [MatrixMrsTestSuiteNo](MatrixMrsTestSuiteNo) Norwegian
 
--   wiki:[MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek
+-   [MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek
 
--   wiki:[MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French
+-   [MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French
 
--   wiki:[MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
+-   [MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
 
--   wiki:[MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German
+-   [MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German
