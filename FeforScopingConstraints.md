@@ -9,4 +9,5 @@ Not, should: Underspecify which is higher. Both say their LTOP is geq
 their actual LBL (same LTOP).
 
 But: How will yesterday see both events and know which one to take so
-that it gets only legitimate event-handle pairs.
+that it gets only legitimate event-handle pairs. Want to avoid
+multiplying out the possible LTOP/HOOK pairs.
