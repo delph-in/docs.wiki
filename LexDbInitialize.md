@@ -16,7 +16,7 @@ file \~/erg/lexdb.fld (see [LexDbFieldMappings](LexDbFieldMappings)).
 
 <!-- -->
 
-     $ cd ~/lkb/lexdb
+     $ cd lkb/lexdb
      $ chmod u+x install-lexdb.sh
      $ bash install-lexdb.sh erg ~/erg/lexdb.fld ~/erg/lexdb.dfn
 
