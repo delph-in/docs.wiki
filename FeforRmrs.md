@@ -24,6 +24,7 @@ Afternoon of June 14th
 
 -   Scoping constraints: beyond qeqs
     ([BertholdCrysmann](BertholdCrysmann))
+    [FeforScopingConstraints](FeforScopingConstraints)
 
 -   Quantifiers with nominal relation ([EmilyBender](EmilyBender)).
 
