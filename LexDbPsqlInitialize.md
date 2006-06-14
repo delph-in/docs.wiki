@@ -32,8 +32,8 @@
 -   Ensure there exists a database user postgres with superuser
     privileges.
 
--   As the superuser, create a database user lexdb who will manage the
-    database:
+-   As the database superuser, create a database user lexdb who will
+    manage the database:
 
     -   {{{ $ createuser -U postgres --createdb --no-adduser lexdb
 
@@ -44,8 +44,8 @@ CREATE USER}}}
 
 <!-- -->
 
--   As the superuser, create a user account for yourself (substitute
-    your shell login for USERNAME below):
+-   As the database superuser, create a user account for yourself
+    (substitute your shell login for USERNAME below):
 
     -   {{{ $ createuser -U postgres --no-createdb --no-adduser USERNAME
 
