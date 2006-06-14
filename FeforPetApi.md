@@ -19,18 +19,34 @@ code.
 
 ## Elements of the API
 
--   basic configuration like grammar
--   MRS globals
--   access to type hierarchy (sub/supertype, name/code, but no feature
-    structure unification)
+-   basic configuration like which grammar image to load, cheap command
+    line options that cannot be modified at runtime
+
+-   cheap command line options that can be modified at runtime
+
+-   MRS globals (shared with LKB, readable also from file via pseudo TDL
+    parser; cf. [JerezTop](JerezTop) discussion)
+
+-   parse from preprocessor (SMAF) input, raw text input obsolete?
+
+-   retrieve result chart in different formats
+    -   MRS
+    -   MRS-XML
+    -   RMRS
+    -   tree
+    -   HTML (?)
+    -   typed FS (FS-XML?), with feature path to sub-FS
+    -   fragments
+
+-   access to type hierarchy
+    -   sub/supertype
+    -   type subsumption
+    -   type name and code
+    -   FS prototype (FS-XML?), but no feature structure unification
 
 ## Feature requests
 
 -   configurable start symbol for parsing ([FrancisBond](FrancisBond))
-
--   pseudo TDL syntax for settings (common with LKB), as discussed in
-    [JerezTop](JerezTop). A pseudo TDL parser could simply call the
-    setting methods of the API then
 
 -   change lexicon during runtime (not possible for the built-in
     lexicon, but probably for lexDB)
