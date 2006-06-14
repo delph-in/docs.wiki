@@ -2,20 +2,20 @@ The MatrixMrsTestSuite is a short but representative set of sentences
 designed to show some of the MRS phenomena.
 
 The original set of 107 sentences are in
-[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English.
+\[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\].
 
-There current set of languages is:
+Currently there are test suites for the following languages:
 
--   [MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English
+-   \[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\]
 
--   [MatrixMrsTestSuiteJa](MatrixMrsTestSuiteJa) Japanese
+-   \[wiki:[MatrixMrsTestSuiteJa](MatrixMrsTestSuiteJa) Japanese\]
 
--   [MatrixMrsTestSuiteNo](MatrixMrsTestSuiteNo) Norwegian
+-   \[wiki:[MatrixMrsTestSuiteNo](MatrixMrsTestSuiteNo) Norwegian\]
 
--   [MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek
+-   \[wiki:[MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek\]
 
--   [MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French
+-   \[wiki:[MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French\]
 
--   [MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
+-   \[wiki:[MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish\]
 
--   [MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German
+-   \[wiki:[MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German\]
