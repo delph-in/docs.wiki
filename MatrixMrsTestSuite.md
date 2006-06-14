@@ -14,7 +14,7 @@ Currently there are test suites for the following languages:
 
 -   [MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek
 
--   \[wiki:[MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French\]
+-   [MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French
 
 -   [MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
 
