@@ -12,10 +12,14 @@ loading) each time the number of readings to return is to be changed,
 for example. Using the new API, this option could be modified for each
 parse individually.
 
-Generally, no new features will be added, just the interface should be
-made explicit. For example, it will not be possible to exchange the
-grammar during runtime, as this would require fundamental changes in the
-code.
+Moreover, the different configuration sources (command line, pseudo TDL
+config file, partly true TDL definitions in the grammar) should be
+unified.
+
+Generally, no new features will be added, just the implicit interface
+will be made explicit and streamlined. For example, it will not be
+possible to exchange the grammar during runtime, as this would require
+fundamental changes in the code (and is not considered necessary).
 
 ## Elements of the API
 
