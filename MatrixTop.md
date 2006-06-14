@@ -7,9 +7,9 @@ If you're interested, please contact us --- through the mailing list, or
 by emailing \[<http://faculty.washington.edu/ebender> Emily Bender\] at
 ebender at u dot washington dot edu.
 
-The [MatrixWishList](MatrixWishList) page serves as a forum for
-relatively informal exchange among developers and consumers, in addition
-to the Matrix mailing list.
+The \[wiki:[MatrixWishList](MatrixWishList) Wish List\] page serves as a
+forum for relatively informal exchange among developers and consumers,
+in addition to the Matrix mailing list.
 
 # Details
 
@@ -38,7 +38,8 @@ to the Matrix mailing list.
 <!-- -->
 
 -   We have some examples in the short and sweet
-    [MatrixMrsTestSuite](MatrixMrsTestSuite).
+    \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRs Test Suite\]s,
+    which now exist for mulitple languages.
 
 # Current events
 
