@@ -1,9 +1,6 @@
 This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
 Suite\] for \[wiki:[JacyTop](JacyTop) Jacy\].
 
-It may still be tweaked a little to get more representative examples
-(2006-06-14).
-
 ## Test Suite
 
 It may still be tweaked a little to get more representative examples
