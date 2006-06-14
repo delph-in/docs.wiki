@@ -22,6 +22,8 @@ Currently there are test suites for the following languages:
 
 -   \[wiki:[MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish\]
 
+== Multilingual Test Suite ===
+
 |        |                                                        |             |
 |--------|--------------------------------------------------------|-------------|
 | **Lg** | **Phenomena/Sentence**                                 | **Comment** |
@@ -405,3 +407,6 @@ Currently there are test suites for the following languages:
 | 1071   |                                                        |             |
 | en     | The dog arrived barking.                               |             |
 | ja     | 犬 が 吠え ながら 着い た ．                           |             |
+
+Canonical examples are all numbered with X1. Extra examples finish with
+X\[2-9\].
