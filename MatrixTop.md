@@ -24,8 +24,9 @@ in addition to the Matrix mailing list.
 
 -   Matrix-based multilingual grammar engineering at the University of
     Washington. \[<http://courses.washington.edu/ling471> 2004 course,
-    Matrix v0.7\] \[<http://courses.washington.edu/ling567> 2005 course,
-    Matrix v0.8\]
+    Matrix v0.7\] \[<http://courses.washington.edu/ling567/2005> 2005
+    course, Matrix v0.8\] \[<http://courses.washington.edu/ling567> 2005
+    course, Matrix v0.9ish\]
 
 -   The Matrix is a key component of the
     \[<http://depts.washington.edu/uwcl/Montage> Montage\] toolkit
