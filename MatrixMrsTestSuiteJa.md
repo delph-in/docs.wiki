@@ -1,3 +1,11 @@
+This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
+Suite\] for \[wiki:[JacyTop](JacyTop) Jacy\].
+
+It may still be tweaked a little to get more representative examples
+(2006-06-14).
+
+## Test Suite
+
 雨 が 降っ た ． It rained.
 
 太郎 が 吠え た ． Abrams barked.
