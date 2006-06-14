@@ -1,7 +1,7 @@
 # HOW TO initialize PostgreSQL server
 
 -   \[<http://www.postgresql.org/download/> PostgreSQL server\] version
-    7.4 or above must be running either on the local machine or remotely
+    8.0 or above must be running either on the local machine or remotely
     over a TCP/IP port. You should set the database locale to C; eg. use
     the --locale=C option when initializing the server with initdb, or
     select the C locale when prompted by the M$ Windows installer.
@@ -59,7 +59,7 @@ CREATE USER}}}
 ### PostgreSQL server running on local machine
 
 -   Ensure the
-    \[<http://www.postgresql.org/docs/7.4/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
+    \[<http://www.postgresql.org/docs/8.1/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
     access privilege configuration file\] pg\_hba.conf is set
     appropriately. E.g.
 
@@ -70,13 +70,6 @@ trust}}}
 
 -   \[Optional\] If you wish to use password authentication replace
     trust with md5.
-
-<!-- -->
-
--   On a PostgreSQL 7 server, TCP/IP must be enabled. Uncomment the line
-    for TCP/IP in your postgresql.conf file so that it reads:
-
-     tcpip\_socket = true
 
 ### PostgreSQL server on remote machine
 
@@ -90,11 +83,6 @@ trust}}}
         instead of trust) for remote access.
 
 <!-- -->
-
--   On a PostgreSQL 7 server, TCP/IP must be enabled. Uncomment the line
-    for TCP/IP in the postgresql.conf file so that it reads:
-
-    -   tcpip\_socket = true
 
 -   On a PostgreSQL 8 server, remote machines will not be able to
     connect unless you modify listen\_addresses in the postgresql.conf
