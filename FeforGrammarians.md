@@ -16,6 +16,9 @@ emphasis in the grammarian sessions will be the following:
 
 -   harmonizing our implementations where possible (via Matrix, naming
     conventions, file organization, etc.)
+    -   To aid in this we are building a publically available set of
+        \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
+        Suite\]s
 
 -   expanding our inventory of exchangeable test suites and profiles
 
