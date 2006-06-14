@@ -26,7 +26,9 @@
 | 16:00-16:30 | Coffee Break                                                                                                                                                        |                                                                          |
 | 16:30-17:15 | *Discussion* Formalism Extensions: Discontinuous Parsing? Can it be Done Efficiently? Relational Constraints (Basic List and Maybe Set Functionality, Say)? Others? | Moderators: Berthold Crysmann and Stephan Oepen Scribe: Petter Haugereid |
 | 17:15-17:45 | *Discussion* MRS in Translation and the Prospects for MRS-Based Interlinguas vs. MRS-Based Transfer                                                                 | Moderator: Lars Ahrenberg Scribe: Valia Kordoni                          |
-| 17:45-18:15 | Latest Results from the Hinoki Project at NTT                                                                                                                       | Francis Bond et al.                                                      |
+
+\|\|17:45-18:15\|\|Latest Results from the Hinoki Project at
+NTT\|\|Sanae Fujita & Francis Bond\|
 
 ## 17-Jun
 
