@@ -9,7 +9,7 @@ Interface between standoff XML interface (SMAF) and the deep parser
 
 Sketch:
 
-\* We need a standard for the process (x) below:
+\* Discuss the standard for the process (x) below:
 
 PREPROCESSING --.--&gt; SMAF XML <span class="strike">x</span>&gt; deep
 parser
@@ -29,7 +29,7 @@ parser
         <http://www.language-archives.org/OLAC/1.0/olac.xsd'%3E>
 
         -   &lt;dc:identifier&gt;s1&lt;/dc:identifier&gt;
-            &lt;creator&gt;x-preprocessor 1.00&lt;/creator&gt;
+            &lt;creator&gt;sciborg 1.00&lt;/creator&gt;
             &lt;created&gt;16:18:08 6/07/2006 (UTC)&lt;/created&gt;
 
         &lt;/olac:olac&gt; &lt;fsm init='v0' final='v3'&gt;
@@ -41,14 +41,12 @@ parser
             -   &lt;fs&gt;
 
                 -   &lt;f name='type'&gt;compound&lt;/f&gt; &lt;f
-                    name='surface'&gt;choc&lt;/f&gt;
+                    name='surface'&gt;[A1S2D34F5](/A1S2D34F5)&lt;/f&gt;
 
                 &lt;/fs&gt;
 
-            &lt;/edge&gt; &lt;edge type='token' id='t2' from='4' to='13'
-            value='chocolate' source='v1' target='v2'/&gt; &lt;edge
-            type='token' id='t3' from='14' to='19' value='melts'
-            source='v2' target='v3'/&gt;
+            &lt;/edge&gt; &lt;edge type='token' id='t3' from='14'
+            to='19' value='melts' source='v2' target='v3'/&gt;
 
         &lt;/fsm&gt;
 
@@ -75,12 +73,39 @@ file to define the mapping (x). This looks something like:
     ;; map SMAF type into type in grammar's type hierarchy
     ;; map SMAF RMRS content into lexical entry
 
-    oscar.[] -> gRmrs=content.rmrs
-    oscar.[type='compound'] -> gType='n_proper_nale'
-    oscar.[type='substance'] -> gType='n_proper_nale'
-    oscar.[type='element'] -> gType='n_proper_nale'
-    oscar.[type='namender'] -> gType='n_proper_nale'
+    ;; "slot" definitions
 
-    oscar.[type='adjective'] -> gType='adj_intrans_nale'
+    define gMap.type ()
+    define gMap.pred (synsem lkeys keyrel pred)
+    define gMap.carg (synsem lkeys keyrel carg) STRING
+    define gMap.rel (synsem lkeys keyrel)
+
+    ;; syn(sem) type
+
+    oscar.[type='compound'] -> gMap.type='n_proper_nale'
+    oscar.[type='substance'] -> gMap.type='n_proper_nale'
+    oscar.[type='element'] -> gMap.type='n_proper_nale'
+    oscar.[type='namender'] -> gMap.type='n_proper_nale'
+    oscar.[type='adjective'] -> gMap.type='adj_intrans_nale'
+
+    ;; semantics 
+
+    ;; either pure native RMRS
+
+    oscar.[] -> gRmrs=content.rmrs
+
+    ;; or slots (REL + CARG)
+
+    oscar.[type='compound'] -> gMap.pred='chem_compound_rel'
+    oscar.[type='substance'] -> gMap.pred='chem_substance_rel'
+    oscar.[type='element'] -> gMap.pred='chem_element_rel'
+    oscar.[type='namender'] -> gMap.pred='named_rel'
+
+    oscar.[type='compound'] -> gMap.carg=content.surface
+    oscar.[type='substance'] -> gMap.carg=content.surface
+    oscar.[type='element'] -> gMap.carg=content.surface
+    oscar.[type='namender'] ->  gMap.carg=content.surface
+
+    ;; or feature structures as in MAF??? no
 
 \* Collect and examine some examples...
