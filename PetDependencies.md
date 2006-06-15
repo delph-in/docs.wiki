@@ -148,11 +148,11 @@ then run the following:
     rm include/rmrs.h
     ln -s mrs.h include/rmrs.h
 
-A short note for Fedora users. There is a RPM package for fedora linux
+A note for Fedora users. There is a RPM package for fedora linux
 available at \[<http://fedoraproject.org/wiki/Extras> Fedora Extra\].
 Unfortunately the package is currently compiled with "--with-cxx"
-configuration, which force the use of c++ compiler. This is breaks the
-ecl for me with GCC 4.1.1. so DO NOT USE IT.
+configuration, which force the use of c++ compiler. This breaks the ecl
+for me with GCC 4.1.1.
 
 # Boost C++ Libraries
 
