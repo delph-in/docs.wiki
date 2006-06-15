@@ -6,7 +6,7 @@
 |-------------|-------------------------------------------------------------------------------------------------------------|---------------------------------------------|
 | 12:30-14:30 | Lunch                                                                                                       |                                             |
 | 14:30-15:30 | [FeforGrammarians](FeforGrammarians),[FeforProcessors](FeforProcessors), and [FeforRmrs](FeforRmrs) Summary | Ann Copestake, Dan Flickinger               |
-| 15:30-16:00 | Whence the Matrix?                                                                                          | Emily Bender                                |
+| 15:30-16:00 | \[<http://faculty.washingotn.edu/ebender/Whence_the_Matrix.pdf> Whence the Matrix?\]                        | Emily Bender                                |
 | 16:00-16:30 | Coffee Break                                                                                                |                                             |
 | 16:30-17:00 | Deep Lexical Acquisition for the ERG and JACY                                                               | Tim Baldwin                                 |
 | 17:00-17:30 | Joint Force Deep Lexical Acquisition: Prospect and Rumination                                               | Yi Zhang                                    |
