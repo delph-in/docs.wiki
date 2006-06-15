@@ -9,8 +9,10 @@
 
 You must create a new database to hold the LexDB. The LexDB-specific
 database structures must then be initialized. For the purpose of these
-instructions assume the LexDB will be called erg with field definition
-file \~/erg/lexdb.fld (see [LexDbFieldMappings](LexDbFieldMappings)).
+instructions assume the LexDB will be called erg with LexDB config files
+\~/erg/lexdb.\*; if you do not yet have a .fld and a .dfn file you must
+create these before proceeding (see
+[LexDbFieldMappings](LexDbFieldMappings)).
 
 -   At shell prompt (M$ Windows users will need Cygwin):
 
