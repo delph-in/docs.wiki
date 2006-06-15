@@ -32,20 +32,25 @@
 
 ## 17-Jun
 
-|             |                                                                                                                          |                                               |     |
-|-------------|--------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-----|
-| 09:00-09:30 | Portuguese LXGram: Advances so far and plans                                                                             | Antonio Branco                                |     |
-| 09:30-10:00 | Benefits of Using the LKB and Grammar Engineering for Field Linguists                                                    | Steven Moran                                  |     |
-| 10:00-10:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                                            | Stephan Oepen                                 |     |
-| 10:30-11:00 | Coffee Break                                                                                                             |                                               |     |
-| 11:00-11:30 | Realization Ranking and Experimentation in \[incr tsdb()\]                                                               | Erik Velldal                                  |     |
-| 11:30-12:00 | Accurate Retrieval of Relational Concepts from Huge Textbases                                                            | Yusuke Miyao                                  |     |
-| 12:00-12:30 | *Discussion* Open Issues: How we Can Best Channel DELPH-IN Effort to Areas of Research Benefitting Further DELPH-IN Work | Moderator: Ann Copestake Scribe: Ben Waldron  |     |
-| 12:30-14:30 | Lunch                                                                                                                    |                                               |     |
-| 14:30-15:00 | [NorSource](/NorSource): Current State, Development Issues                                                               | Lars Hellan, Dorothee Beermann                |     |
-| 15:00-15:30 | *Discussion* Whether to Propose an ACL SIG on Deep Linguistic Processing                                                 | Moderator: Emily Bender Scribe:               |     |
-| 15:30-16:00 | German Grammar: Current Applications to MT and Prosody Planning                                                          | Berthold Crysmann                             |     |
-| 16:00-16:30 | Coffee Break                                                                                                             |                                               |     |
-| 16:30-17:00 | *Discussion* Towards a Parallel DELPH-IN Corpus and Increased Comparability                                              | Moderator: Anette Frank Scribe: Stephan Oepen |     |
-| 17:00-17:30 | *Discussion* Open Issues, Bugs, Wishes, Requests, and Priorities                                                         | Moderator: Francis Bond Scribe: Emily Bender  |     |
-| 19:45-22:14 | Vinstra -- Gardemoen                                                                                                     |                                               |     |
+|             |                                                                                                                          |                                               |
+|-------------|--------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
+| 09:00-09:30 | Portuguese LXGram: Advances so far and plans                                                                             | Antonio Branco                                |
+| 09:30-10:00 | Benefits of Using the LKB and Grammar Engineering for Field Linguists                                                    | Steven Moran                                  |
+| 10:00-10:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                                            | Stephan Oepen                                 |
+| 10:30-11:00 | Coffee Break                                                                                                             |                                               |
+| 11:00-11:30 | Realization Ranking and Experimentation in \[incr tsdb()\]                                                               | Erik Velldal                                  |
+| 11:30-12:00 | Accurate Retrieval of Relational Concepts from Huge Textbases                                                            | Yusuke Miyao                                  |
+| 12:00-12:30 | *Discussion* Open Issues: How we Can Best Channel DELPH-IN Effort to Areas of Research Benefitting Further DELPH-IN Work | Moderator: Ann Copestake Scribe: Ben Waldron  |
+| 12:30-14:30 | Lunch                                                                                                                    |                                               |
+| 14:30-15:00 | [NorSource](/NorSource): Current State, Development Issues                                                               | Lars Hellan, Dorothee Beermann                |
+| 15:00-15:30 | *Discussion* Whether to Propose an ACL SIG on Deep Linguistic Processing                                                 | Moderator: Emily Bender Scribe:               |
+| 15:30-16:00 | German Grammar: Current Applications to MT and Prosody Planning                                                          | Berthold Crysmann                             |
+| 16:00-16:30 | Coffee Break                                                                                                             |                                               |
+| 16:30-17:00 | *Discussion* Towards a Parallel DELPH-IN Corpus and Increased Comparability                                              | Moderator: Anette Frank Scribe: Stephan Oepen |
+
+\|\|17:00-17:30\|\|*Discussion* Open Issues, Bugs, Wishes, Requests, and
+Priorities\|\|Moderator:
+
+|             |                      |     |     |
+|-------------|----------------------|:---:|:---:|
+| 19:45-22:14 | Vinstra -- Gardemoen |     |     |
