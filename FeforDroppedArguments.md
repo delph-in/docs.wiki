@@ -1,3 +1,6 @@
+\[<http://faculty.washington.edu/ebender/prodrop.pdf> Emily's slides
+(pdf)\]
+
 Notes from the discussion on dropped arguments: To include or not
 include pronoun rels? Is it sufficient to constrain the u variable with
 e.g., png or definiteness information?
