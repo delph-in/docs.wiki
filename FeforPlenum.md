@@ -17,6 +17,7 @@
 
 |             |                                                                                                                                                                     |                                                                          |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| 10:00-12:30 | Optional LOGON Field Studies: Hike to *Feforkampen*                                                                                                                 |                                                                          |
 | 12:30-14:00 | Lunch                                                                                                                                                               |                                                                          |
 | 14:00-14:30 | \[<http://wiki.delph-in.net/moin/HeartofgoldTop> Heart of Gold\] Developments and Future Plans                                                                      | Ulrich Schaefer                                                          |
 | 14:30-14:45 | ... and what you can do with HoG                                                                                                                                    | Anette Frank                                                             |
@@ -27,6 +28,7 @@
 | 16:30-17:15 | *Discussion* Formalism Extensions: Discontinuous Parsing? Can it be Done Efficiently? Relational Constraints (Basic List and Maybe Set Functionality, Say)? Others? | Moderators: Berthold Crysmann and Stephan Oepen Scribe: Petter Haugereid |
 | 17:15-17:45 | *Discussion* MRS in Translation and the Prospects for MRS-Based Interlinguas vs. MRS-Based Transfer                                                                 | Moderator: Lars Ahrenberg Scribe: Valia Kordoni                          |
 | 17:45-18:15 | Latest Results from the Hinoki Project at NTT                                                                                                                       | Sanae Fujita & Francis Bond                                              |
+| 19:30       | *festmiddag* (Joint Dinner)                                                                                                                                         |                                                                          |
 
 ## 17-Jun
 
