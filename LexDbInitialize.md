@@ -1,9 +1,42 @@
 # HOW TO initialize LexDB
 
+-   Obtain lexicon in LexDB dump format
 -   Create skeletal LexDB
 -   Populate LexDB
 -   Set LKB lexicon to LexDB
--   Update LexDB version as necessary
+
+## Obtain lexicon in LexDB dump format
+
+Either
+
+-   you have an existing grammar for which these are provided; or
+-   you must convert TDL lexicon (files) to LexDB dump format.
+
+### Convert TDL lexicon to LexDB dump format
+
+(Note: only for the purpose of **initializing** the database contents.)
+
+Follow these steps to generate dump files (.rev, .dfn, .fld, .meta) from
+an existing .tdl lexicon :
+
+-   Run the LKB.
+
+-   Load the grammar with the existing .tdl lexicon file(s) in normal
+    manner.
+
+-   Connect to the skeletal LexDB: (lkb::initialize-lexdb :dbname "erg")
+
+-   Evaluate (lkb::export-lexicon) to create LexDB dump files. (You will
+    be asked to provide values for certain meta-level database fields.)
+
+The dump files will then be created in your "LKB temp" directory. Any
+entries which could not be exported (eg. their structure could not be
+fully described using the mapping in the .dfn field mapping file) will
+appear in a corresponding .skip file (which can be treated as a standard
+TDL lexicon file).
+
+(Note: If the grammar contains more than one lexicon each will be dumped
+separately.)
 
 ## HOW TO create skeletal LexDB
 
@@ -19,7 +52,6 @@ create these before proceeding (see
 <!-- -->
 
      $ cd lkb/lexdb
-     $ chmod u+x install-lexdb.sh
      $ bash install-lexdb.sh erg ~/erg/lexdb.fld ~/erg/lexdb.dfn
 
 (Note: The encoding for the lexical database will be set to UNICODE.)
@@ -48,19 +80,11 @@ create these before proceeding (see
 
     erg=>
 
-## HOW TO populate LexDB
+== HOW TO populate LexDB using dump files==
 
 After performing the above initialization steps you have an empty
-database skeleton. This must be populated. Either:
-
--   Populate LexDB using existing dump files;
--   Convert TDL lexicon file to LexDB dump format, then populate LexDB
-    using newly created dump files.
-
-### Populate LexDB using existing dump files
-
-Retrieve the LexDB dump files (lexdb.rev, lexdb.rev\_key, lexdb.dfn,
-lexdb.fld, lexdb.meta) from your CVS repository.
+database skeleton. This must be populated using existing dump files
+(.rev, .dfn, .fld, .meta).
 
 -   Run the LKB.
 
@@ -73,33 +97,6 @@ lexdb.fld, lexdb.meta) from your CVS repository.
 (The final step copies the contents of lexdb.rev into the database table
 **public.rev**. You can view this table using the tool
 [LexDbPgAccess](LexDbPgAccess).)
-
-### Convert TDL lexicon file to LexDB dump format
-
-(Note: generate such a file only for the purpose of **initializing** the
-database contents.)
-
-Follow these steps to generate a new .rev file from an existing .tdl
-lexicon :
-
--   Run the LKB.
-
--   Load the grammar with the existing lexicon.tdl file in normal
-    manner.
-
--   Connect to the skeletal LexDB: (lkb::initialize-lexdb :dbname "erg")
-
--   Evaluate (lkb::export-lexicon) to create LexDB dump files. (You will
-    be asked to provide values for certain meta-level database fields.)
-
-A .rev file will then be created in \~/tmp containing the exported
-lexicon. Any entries which could not be exported (eg. their structure
-could not be fully described using the mapping in the .dfn field mapping
-file) will appear in a corresponding .skip file (which can be treated as
-a standard TDL lexicon file).
-
-(Note: If the grammar contains more than one lexicon each will be dumped
-separately.)
 
 ## HOW TO set LKB lexicon to LexDB
 
@@ -145,13 +142,3 @@ with the following
 <!-- -->
 
 -   Load the grammar using modified script file.
-
-## HOW TO update DB structure
-
--   dump all data in LexDB
-
--   drop database. eg. dropdb -U lexdb erg
-
--   run new install-lexdb script
-
--   repopulate lexdb
