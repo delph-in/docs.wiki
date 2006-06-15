@@ -30,9 +30,10 @@ Afternoon of June 14th
 
 -   Pronoun rels vs prodrop ([EmilyBender](EmilyBender)) Inserting
     pronoun-rels v. leaving unbound indices in pro-drop (aka null
-    instantiation). ([FeforDroppedArguments](FeforDroppedArguments))
+    instantiation). [FeforDroppedArguments](FeforDroppedArguments)
 
 -   Representations of discourse status ([EmilyBender](EmilyBender)).
+    [FeforDiscourseStatus](FeforDiscourseStatus)
 
 -   Messages: what are they good for?
     ([BertholdCrysmann](BertholdCrysmann), [FrancisBond](FrancisBond),
