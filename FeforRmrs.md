@@ -41,8 +41,7 @@ Afternoon of June 14th
 
 -   MRS test suite: extension ([DanFlickinger](DanFlickinger)) and
     parallel test suites ([ValiaKordoni](ValiaKordoni)).
-
-[MatrixMrsTestSuite](MatrixMrsTestSuite)
+    [MatrixMrsTestSuite](MatrixMrsTestSuite)
 
 ## MRS/RMRS and the outside world
 
