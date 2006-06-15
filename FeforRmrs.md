@@ -41,10 +41,6 @@ Afternoon of June 14th
 -   MRS test suite: extension ([DanFlickinger](DanFlickinger)) and
     parallel test suites ([ValiaKordoni](ValiaKordoni))
 
--   Person, number, gender features in (R)MRS
-    ([BertholdCrysmann](BertholdCrysmann), [AnnCopestake](AnnCopestake),
-    [DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender))
-
 ## MRS/RMRS and the outside world
 
 Morning of June 15th
@@ -53,9 +49,9 @@ Morning of June 15th
     ([DavidGossGrubbs](/DavidGossGrubbs),
     [DanFlickinger](DanFlickinger)).
 
--   Lexical semantics and the SEM-I. Hierarchies: type hierarchies
-    versus OWL. ([AnnCopestake](AnnCopestake),
-    [AnetteFrank](/AnetteFrank))
+-   Person, number, gender features in (R)MRS
+    ([BertholdCrysmann](BertholdCrysmann),
+    [DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender))
 
--   Context modelling in (R)MRS: anaphora etc
-    ([AnetteFrank](/AnetteFrank), [AnnCopestake](AnnCopestake))
+-   The SEM-I ([StephanOepen](StephanOepen),
+    [DanFlickinger](DanFlickinger), [AnnCopestake](AnnCopestake))
