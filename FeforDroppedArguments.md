@@ -15,19 +15,15 @@ underspecification.
 
 This leaves:
 
-&lt;pre&gt; \[ \_eat\_v\_1\_rel
+\[ \_eat\_v\_1\_rel
 
 -   ARG1 x ARG2 u \]
 
-&lt;/pre&gt;
-
 or
 
-&lt;pre&gt; \[ \_eat\_v\_2\_rel
+\[ \_eat\_v\_2\_rel
 
 -   ARG1 x \]
-
-&lt;/pre&gt;
 
 But cf 'earlier' examples where it seems less plausibile to posit two
 separate relations.
