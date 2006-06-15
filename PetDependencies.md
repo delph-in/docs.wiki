@@ -127,7 +127,8 @@ work well. Earlier versions (starting from 0.9b) seemed to sufficient
 too, although there still is non-trivial variation in how the library is
 built and what needs to be done to sucessfully link it into cheap. Thus,
 we strongly recommend the use of ECL 0.9e. With the one exception of the
-**mandatory** --with-cmuformat option, ECL configures and builds
+**mandatory** --with-cmuformat option (with the version of 0.9h, this
+has become the default configuration), ECL configures and builds
 straightforwardly. The following worked for me (on stock FC1 and RH9):
 
       ./configure --prefix=/lingo/local --with-cmuformat
@@ -146,6 +147,12 @@ then run the following:
     )"; ) | ecl
     rm include/rmrs.h
     ln -s mrs.h include/rmrs.h
+
+A short note for Fedora users. There is a RPM package for fedora linux
+available at \[<http://fedoraproject.org/wiki/Extras> Fedora Extra\].
+Unfortunately the package is currently compiled with "--with-cxx"
+configuration, which force the use of c++ compiler. This is breaks the
+ecl for me with GCC 4.1.1. so DO NOT USE IT.
 
 # Boost C++ Libraries
 
