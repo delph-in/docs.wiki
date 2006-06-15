@@ -47,5 +47,5 @@
 | 15:30-16:00 | German Grammar: Current Applications to MT and Prosody Planning                                                          | Berthold Crysmann                             |     |
 | 16:00-16:30 | Coffee Break                                                                                                             |                                               |     |
 | 16:30-17:00 | *Discussion* Towards a Parallel DELPH-IN Corpus and Increased Comparability                                              | Moderator: Anette Frank Scribe: Stephan Oepen |     |
-| 17:00-17:30 | *Discussion* Open Issues, Bugs, Wishes, Requests, and Priorities                                                         | Moderator: Scribe: Emily Bender               |     |
+| 17:00-17:30 | *Discussion* Open Issues, Bugs, Wishes, Requests, and Priorities                                                         | Moderator: Francis Bond Scribe: Emily Bender  |     |
 | 19:45-22:14 | Vinstra -- Gardemoen                                                                                                     |                                               |     |
