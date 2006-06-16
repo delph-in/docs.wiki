@@ -50,6 +50,9 @@ topics:
 -   [LkbLexDb](/LkbLexDb): Using the lexical database machinery to build
     and maintain large lexicons;
 
+-   [LkbTrollet](LkbTrollet): Trollet, a wrapper around LKB providing
+    better multilingual support and a cleaner interface
+
 -   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
     Other Users;
 
