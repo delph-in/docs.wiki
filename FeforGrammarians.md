@@ -43,7 +43,7 @@ be added when we can work out load. Please email
 |               | Norwegian - determiner system: [DorotheeBeermann](/DorotheeBeermann)                                                                                         |
 |               | others...                                                                                                                                                    |
 | 16:00 - 16:30 | Coffee                                                                                                                                                       |
-| 16:30 - 18:30 | \[<http://faculty.washington.edu/ebender/Fefor_Matrix_Modules_Eval.ptt> Methodology for Evaluating Matrix Typology Modules\]: [LauriePoulson](LauriePoulson) |
+| 16:30 - 18:30 | \[<http://faculty.washington.edu/ebender/Fefor_Matrix_Modules_Eval.ppt> Methodology for Evaluating Matrix Typology Modules\]: [LauriePoulson](LauriePoulson) |
 |               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                                                                                               |
 |               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                         |
 
