@@ -32,20 +32,20 @@ be added when we can work out load. Please email
 
 ## 13-Jun
 
-|               |                                                                                                                          |
-|---------------|--------------------------------------------------------------------------------------------------------------------------|
-| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.                                                               |
-| 10:30 - 11:00 | Initial working group meetings over coffee                                                                               |
-| 11:00 - 12:30 | Grammar status reports and identification of immediate challenges ([FeforImmediateChallenges](FeforImmediateChallenges)) |
-| 12:30 - 14:00 | Lunch                                                                                                                    |
-| 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                     |
-|               | Also grammar tours: French: [JesseTseng](JesseTseng), Modern Greek: [ValiaKordoni](ValiaKordoni),                        |
-|               | Norwegian - determiner system: [DorotheeBeermann](/DorotheeBeermann)                                                     |
-|               | others...                                                                                                                |
-| 16:00 - 16:30 | Coffee                                                                                                                   |
-| 16:30 - 18:30 | Methodology for Evaluating Matrix Typology Modules: [LauriePoulson](LauriePoulson)                                       |
-|               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                                                           |
-|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                     |
+|               |                                                                                                                                                              |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.                                                                                                   |
+| 10:30 - 11:00 | Initial working group meetings over coffee                                                                                                                   |
+| 11:00 - 12:30 | Grammar status reports and identification of immediate challenges ([FeforImmediateChallenges](FeforImmediateChallenges))                                     |
+| 12:30 - 14:00 | Lunch                                                                                                                                                        |
+| 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                         |
+|               | Also grammar tours: French: [JesseTseng](JesseTseng), Modern Greek: [ValiaKordoni](ValiaKordoni),                                                            |
+|               | Norwegian - determiner system: [DorotheeBeermann](/DorotheeBeermann)                                                                                         |
+|               | others...                                                                                                                                                    |
+| 16:00 - 16:30 | Coffee                                                                                                                                                       |
+| 16:30 - 18:30 | \[<http://faculty.washington.edu/ebender/Fefor_Matrix_Modules_Eval.ptt> Methodology for Evaluating Matrix Typology Modules\]: [LauriePoulson](LauriePoulson) |
+|               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                                                                                               |
+|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                         |
 
 ## 14-Jun
 
