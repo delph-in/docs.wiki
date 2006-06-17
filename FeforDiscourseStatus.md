@@ -3,6 +3,15 @@ it from quantifier rels.
 
 \[<http://faculty.washington.edu/ebender/def_q_rel.pdf> Emily's slides\]
 
+Lars and Dorothee's presentation on the treatment of definiteness in
+[NorSource](/NorSource): We show how the morpho-syntactic encoding of
+definiteness is treated in [NorSource](/NorSource). Semantically
+[NorSource](/NorSource) treats definiteness through interlingua
+relations accounting for deixis, discourse status and genericity.
+
+\[<http://www.hf.ntnu.no/hf/isk/Ansatte/dorothee.beermann/fefor2006-2.ppt>
+Lars & Dorothee's slides\]
+
 Everyone seemed convinced that it was worthwhile to unpack definiteness
 (also demonstratives, other indications of discourse status) from the
 quantifier rels and into features, most likely features of indices. As
