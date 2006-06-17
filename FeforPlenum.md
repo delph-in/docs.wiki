@@ -46,6 +46,6 @@
 | 15:00-15:30 | *Discussion* Whether to Propose an ACL SIG on Deep Linguistic Processing                                                                      | Moderator: Emily Bender Scribe: David Goss-Grubbs |     |
 | 15:30-16:00 | German Grammar: Current Applications to MT and Prosody Planning                                                                               | Berthold Crysmann                                 |     |
 | 16:00-16:30 | Coffee Break                                                                                                                                  |                                                   |     |
-| 16:30-17:00 | *Discussion* Towards a Parallel DELPH-IN Corpus and Increased Comparability                                                                   | Moderator: Anette Frank Scribe: Stephan Oepen     |     |
+| 16:30-17:00 | \[<http://www.dfki.de/~frank/fefor_par_corp.ppt> *Discussion* Towards a Parallel DELPH-IN Corpus and Increased Comparability\]                | Moderator: Anette Frank Scribe: Stephan Oepen     |     |
 | 17:00-17:30 | *Wrap up*                                                                                                                                     |                                                   |     |
 | 19:45-22:14 | Vinstra -- Gardemoen                                                                                                                          |                                                   |     |
