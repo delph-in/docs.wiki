@@ -36,7 +36,7 @@
 |-------------|--------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|-----|
 | 09:00-09:30 | Portuguese LXGram: Advances so far and plans                                                                             | Antonio Branco                                    |     |
 | 09:30-10:00 | Benefits of Using the LKB and Grammar Engineering for Field Linguists                                                    | Steven Moran                                      |     |
-| 10:00-10:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                                            | Stephan Oepen                                     |     |
+| 10:00-10:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                                            | Stephan Oepen, Dan Flickinger                     |     |
 | 10:30-11:00 | Coffee Break                                                                                                             |                                                   |     |
 | 11:00-11:30 | Realization Ranking and Experimentation in \[incr tsdb()\]                                                               | Erik Velldal                                      |     |
 | 11:30-12:00 | Accurate Retrieval of Relational Concepts from Huge Textbases                                                            | Yusuke Miyao                                      |     |
