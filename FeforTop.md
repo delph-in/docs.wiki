@@ -133,5 +133,5 @@ See links from [FeforGrammarians](FeforGrammarians),
 [FeforPlenum](FeforPlenum).
 
 The conference was widely enjoyed. A few
-\[[FeforSuggestions](FeforSuggestions) suggestions for future
+\[wiki:[FeforSuggestions](FeforSuggestions) suggestions for future
 organizers\].
