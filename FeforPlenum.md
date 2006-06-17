@@ -40,7 +40,7 @@
 | 10:30-11:00 | Coffee Break                                                                                                                                  |                                                   |     |
 | 11:00-11:30 | Realization Ranking and Experimentation in \[incr tsdb()\]                                                                                    | Erik Velldal                                      |     |
 | 11:30-12:00 | Accurate Retrieval of Relational Concepts from Huge Textbases                                                                                 | Yusuke Miyao                                      |     |
-| 12:00-12:30 | *Discussion* Open Issues                                                                                                                      | Moderator: Francis Bond Scribe: Ben Waldron       |     |
+| 12:00-12:30 | *Discussion* Open Issues                                                                                                                      | Moderator: Francis Bond Scribe: Emily Bender      |     |
 | 12:30-14:30 | Lunch                                                                                                                                         |                                                   |     |
 | 14:30-15:00 | [NorSource](/NorSource): Current State, Development Issues                                                                                    | Lars Hellan, Dorothee Beermann                    |     |
 | 15:00-15:30 | *Discussion* Whether to Propose an ACL SIG on Deep Linguistic Processing                                                                      | Moderator: Emily Bender Scribe: David Goss-Grubbs |     |
