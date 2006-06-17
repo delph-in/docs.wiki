@@ -32,3 +32,10 @@ you.
     [RMORPH-BIND-TYPE t-morph,
      SYNSEM.LOCAL.CAT.HEAD i-adj_head & [MARK < [LOCAL.CAT.HEAD.H-TENSE te] > ],
      J-NEEDS-AFFIX +].
+
+-   Proper support in the display/entry for non-ascii encodings
+    -   entering text in the parse window
+    -   sentence display in the window-name
+    -   correct display in trees/feature structures
+    -   currently some support in linux with trollet, doesn't work in
+        windows for some (most?) encodings
