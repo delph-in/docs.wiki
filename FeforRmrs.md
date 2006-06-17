@@ -38,6 +38,7 @@ Afternoon of June 14th
 -   Messages: what are they good for?
     ([BertholdCrysmann](BertholdCrysmann), [FrancisBond](FrancisBond),
     [AnnCopestake](AnnCopestake), [DanFlickinger](DanFlickinger))
+    [FeforMessageDemise](FeforMessageDemise)
 
 -   MRS test suite: extension ([DanFlickinger](DanFlickinger)) and
     parallel test suites ([ValiaKordoni](ValiaKordoni)).
