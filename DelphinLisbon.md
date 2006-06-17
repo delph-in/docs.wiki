@@ -1,10 +1,15 @@
-The \[<http://nlxgroup.di.fc.ul.pt/> NLX - Natural Language and Speech
-Group\] of the Department of Informatics, Faculty of Sciences ensures
-the participation of the University of Lisbon in DELPH-IN.
+The mission of \[<http://nlxgroup.di.fc.ul.pt/> NLX - Natural Language
+and Speech Group\] of the \[<http://www.di.fc.ul.pt> Department of
+Informatics, Faculty of Sciences\] is to undertake research on Cognitive
+Science and Artificial Intelligence, with special focus on Speech and
+Natural Language Processing. It ensures the participation of the
+\[<http://www.ul.pt> University\] of Lisbon in DELPH-IN.
 
-NLX mission is to undertake research on Cognitive Science and Artificial
-Intelligence, with special focus on Speech and Natural Language
-Processing.
+NLX Group is commited to the development of the DELPH-IN grammar for the
+Portuguese language, under the direction of
+\[<http://www.di.fc.ul.pt/~ahb> António Branco\].
 
-It is commited to the development of the DELPH-IN grammar for the
-Portuguese language.
+The development of the grammar for Portuguese is supported by the
+Portuguese \[<http://www.mces.pt/> MCTES - Ministério da Ciência,
+Tecnologia e Ensino Superior, via de FCT - Fundação para a Ciência e
+Tecnologia, under the contract .
