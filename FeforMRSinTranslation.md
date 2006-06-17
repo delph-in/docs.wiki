@@ -78,8 +78,12 @@ rules when there are differences among the languages. But if there are
 not, then what might be needed more is a better harmonisation. Semantics
 closer to languages or abstract away from the argument structure.
 
-AF: Why would you need an interlingua? Would you want to write a machine
-translation system by writing manual rules?
+AF: If one decides to go for an interlingua, one needs to define a
+difficult target, and also confronts the problem of generation from a
+rather abstract layer. It seems more advisable to stick to a (maybe
+slightly more normalised) transfer on MRS, and deal with the complexity
+of the transfer patterns by moving from manually written to
+automatically acquired transfer rules.
 
 LA: What are the relevant semantic aspects that we should encode?
 
