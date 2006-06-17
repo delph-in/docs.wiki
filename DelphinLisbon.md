@@ -5,8 +5,8 @@ Science and Artificial Intelligence, with special focus on Speech and
 Natural Language Processing. It ensures the participation of the
 \[<http://www.ul.pt> University of Lisbon\] in DELPH-IN.
 
-NLX Group is commited to the development of the DELPH-IN grammar for the
-Portuguese language, under the direction of
+The University of Lisbon is commited to the development of the DELPH-IN
+grammar for the Portuguese language, under the direction of
 \[<http://www.di.fc.ul.pt/~ahb> António Branco\].
 
 The development of the grammar for Portuguese is supported by the
