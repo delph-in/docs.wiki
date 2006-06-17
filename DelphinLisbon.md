@@ -3,7 +3,7 @@ and Speech Group\] of the \[<http://www.di.fc.ul.pt> Department of
 Informatics, Faculty of Sciences\] is to undertake research on Cognitive
 Science and Artificial Intelligence, with special focus on Speech and
 Natural Language Processing. It ensures the participation of the
-\[<http://www.ul.pt> University\] of Lisbon in DELPH-IN.
+\[<http://www.ul.pt> University of Lisbon\] in DELPH-IN.
 
 NLX Group is commited to the development of the DELPH-IN grammar for the
 Portuguese language, under the direction of
@@ -11,5 +11,5 @@ Portuguese language, under the direction of
 
 The development of the grammar for Portuguese is supported by the
 Portuguese \[<http://www.mces.pt/> MCTES - Ministério da Ciência,
-Tecnologia e Ensino Superior, via de FCT - Fundação para a Ciência e
-Tecnologia, under the contract .
+Tecnologia e Ensino Superior\], via de \[<http://www.fct.mctes.pt/> FCT
+- Fundação para a Ciência e Tecnologia\], under the contract .
