@@ -8,13 +8,10 @@ and comparison of implemented/implementable solutions.
 Contributions from non-Romance developers are also welcome and
 appreciated!
 
--   [RomParallel](/RomParallel): Issues of parallelism. Modern Greek
-    also involved.
+-   \[wiki:[RomClitics](RomClitics) Clitics\] in Romance, Modern Greek
+    (and elsewhere)
 
--   [RomClitics](RomClitics): Clitics in Romance, Modern Greek (and
-    elsewhere)
+-   Uses of \[wiki:[RomSe](RomSe) SE\]
 
--   [RomSe](RomSe): **SE**
-
--   [RomContract](RomContract): P+Det contractions. Also very relevant
-    to Modern Greek.
+-   \[wiki:[RomContract](RomContract) P+Det contractions\] Also very
+    relevant to Modern Greek.
