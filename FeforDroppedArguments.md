@@ -59,3 +59,11 @@ other words haven't been used in the local discourse context. Also
 French "le machin/la machine" --- translations of 'thingamajig' with
 grammatical gender, often used to match the grammatical gender of words
 that the speaker can't retrieve.
+
+It's clear from languages which show agreement for gender that we need a
+featural representation of gender to handle that agreement (e.g., French
+"Je l'ai cuite" where the past participle is agreeing with the preverbal
+direct object, in fact in this case, being the only exponence of that
+gender). It seems to be an open issue to what extent gender needs to be
+in the MRS (somewhat, for pronoun resolution, at least), and whether it
+should be represented in addition as a syntactic feature.
