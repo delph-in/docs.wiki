@@ -38,6 +38,9 @@ that active DELPH-IN users will contribute to these pages over time.
 -   [RomanceTop](RomanceTop): Discussion space for implementations of
     French/Portuguese/Spanish/...
 
+-   [ParallelCorp](ParallelCorp): Discussion space for parallel
+    corpus/corpora
+
 # Further Information
 
 Additional information about the Deep Linguistic Processing with HPSG
