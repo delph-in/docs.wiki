@@ -1,4 +1,4 @@
-## Antonio Branco
+## António Branco
 
 Homepage : \[<http://www.di.fc.ul.pt/~ahb>\]
 
