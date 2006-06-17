@@ -34,7 +34,7 @@
 
 |             |                                                                                                                                               |                                                   |     |
 |-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|-----|
-| 09:00-09:30 | Portuguese LXGram: Advances so far and plans                                                                                                  | Antonio Branco                                    |     |
+| 09:00-09:30 | Portuguese LXGram: Advances so far and plans                                                                                                  | António Branco                                    |     |
 | 09:30-10:00 | \[<http://staff.washington.edu/stiv/presentations/Moran-Fefor-06.pdf> Benefits of Using the LKB and Grammar Engineering for Field Linguists\] | Steven Moran                                      |     |
 | 10:00-10:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                                                                 | Stephan Oepen, Dan Flickinger                     |     |
 | 10:30-11:00 | Coffee Break                                                                                                                                  |                                                   |     |
