@@ -17,3 +17,5 @@ These conditions are rarely satisfied, perhaps in Spanish?
 ## French
 
 ## Portuguese
+
+## Modern Greek ston/stin/sto
