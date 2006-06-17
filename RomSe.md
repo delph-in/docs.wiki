@@ -17,11 +17,13 @@ syntax/semantics interface.
 -   **SE** (in all uses) is incompatible with the verb *avoir* (temporal
     auxiliary or main verb 'have').
 
-Ex. *Je lui ai dit, il m'a dit* but *Je me suis dit, il s'est dit*
+    Ex. *Je lui ai dit, il m'a dit* (I told her, he told me) but *Je me
+    suis dit, il s'est dit* (I told myself, he told himself)
 
 -   Only accusative **SE** triggers past participle agreement.
 
-Ex. *Elles se sont rencontrées* but *Elles se sont parlé*
+    Ex. *Elles se sont rencontrées* (They met (each other)) but *Elles
+    se sont parlé* (They talked to each other)
 
 ### Special remarks for Portuguese
 
@@ -63,13 +65,25 @@ common properties
 
 ### Expletive SE in French
 
-*se taire*, *se rire*
+*se taire*, *se suicider*
+
+-   Normative rule: **se** triggers past participle agreement (i.e.,
+    analyzed as accusative) Les voix se sont tues/\*tu. (The voices fell
+    silent) currently enforced in the grammar (perhaps should apply
+    strictly only for generation)
+
+-   But, the caused agent in the *faire*-causative is generally
+    accusative, not dative (as expected when the embedded verb is
+    transitive):
+
+    L'auteur fait se suicider <span class="u">(\*à) son
+    personnage</span> (The author makes his character kill himself)
 
 ### Expletive SE in Portuguese
 
 ### Expletive SE in Spanish
 
-## Mediopassive '''SE'''
+## Mediopassive SE
 
 common properties
 
