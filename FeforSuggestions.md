@@ -9,3 +9,6 @@ Some suggestions for future organizers:
     until you know what they've said in their talk (don't want to make
     people repeat themselves).
 -   Mountain location/intensive retreat format was very enjoyable.
+-   Start planning of sessions sufficiently early, so that there is a
+    first draft ready when people have to start planning trips. This
+    also helps for people to argue for funding.
