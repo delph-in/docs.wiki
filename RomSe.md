@@ -67,7 +67,7 @@ common properties
 
 *se taire*, *se suicider*
 
--   Normative rule: **se** triggers past participle agreement (i.e.,
+-   Normative rule: **SE** triggers past participle agreement (i.e.,
     analyzed as accusative) Les voix se sont tues/\*tu. (The voices fell
     silent) currently enforced in the grammar (perhaps should apply
     strictly only for generation)
@@ -78,6 +78,9 @@ common properties
 
     L'auteur fait se suicider <span class="u">(\*à) son
     personnage</span> (The author makes his character kill himself)
+
+Possible cases of dative expletive **SE**: *se dire* *se demander*
+(sense shift: 'tell oneself --&gt; think', 'ask oneself --&gt; wonder')
 
 ### Expletive SE in Portuguese
 
@@ -99,3 +102,11 @@ common properties
 ### Mediopassive SE in Portuguese
 
 ### Mediopassive SE in Spanish
+
+## Other uses?
+
+E.g., melt/break/sink alternations
+
+-   how productive?
+-   how regular?
+-   how to analyze...?
