@@ -38,7 +38,7 @@
 | 09:30-10:00 | \[<http://staff.washington.edu/stiv/presentations/Moran-Fefor-06.pdf> Benefits of Using the LKB and Grammar Engineering for Field Linguists\] | Steven Moran                                      |     |
 | 10:00-10:30 | The LOGON MT Project and its Use of (and Contributions to) DELPH-IN Resources                                                                 | Stephan Oepen, Dan Flickinger                     |     |
 | 10:30-11:00 | Coffee Break                                                                                                                                  |                                                   |     |
-| 11:00-11:30 | Realization Ranking and Experimentation in \[incr tsdb()\]                                                                                    | Erik Velldal                                      |     |
+| 11:00-11:30 | \[<http://folk.uio.no/erikve/pubs/delphin06-slides.pdf> Realization Ranking and Experimentation in \[incr tsdb()\]\]                          | Erik Velldal                                      |     |
 | 11:30-12:00 | Accurate Retrieval of Relational Concepts from Huge Textbases                                                                                 | Yusuke Miyao                                      |     |
 | 12:00-12:30 | *Discussion* Open Issues                                                                                                                      | Moderator: Francis Bond Scribe: Emily Bender      |     |
 | 12:30-14:30 | Lunch                                                                                                                                         |                                                   |     |
