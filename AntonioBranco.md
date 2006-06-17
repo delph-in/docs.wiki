@@ -11,4 +11,3 @@ Phone: +351 21 750 06 06
 ------------------------------------------------------------------------
 
 [CategoryHomepage](CategoryHomepage)
-[CategoryHomepage](CategoryHomepage)
