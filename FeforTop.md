@@ -123,3 +123,15 @@ insect repellant\] because the hotel has/is close to \[???\]. A local
 weather forcast can be found
 \[<http://tux.aftenposten.no/weathersearch/weathersearch.do?name=feforvatnet&sok=limnor>
 here\].
+
+# Results
+
+The wiki has been populated (and should continue to be populated) with
+the results of many of the discussions and the slides from the talks.
+See links from [FeforGrammarians](FeforGrammarians),
+[FeforProcessors](FeforProcessors), [FeforRmrs](FeforRmrs),
+[FeforPlenum](FeforPlenum).
+
+The conference was widely enjoyed. A few
+\[[FeforSuggestions](FeforSuggestions) suggestions for future
+organizers\].
