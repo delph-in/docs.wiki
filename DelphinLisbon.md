@@ -10,7 +10,7 @@ Portuguese language, under the direction of
 \[<http://www.di.fc.ul.pt/~ahb> António Branco\].
 
 The development of the grammar for Portuguese is supported by the
-Portuguese \[<http://www.mces.pt/> MCTES - Ministério da Ciência,
-Tecnologia e Ensino Superior\], via de \[<http://www.fct.mctes.pt/> FCT
-- Fundação para a Ciência e Tecnologia\], under the contract
-PLUS/PLP/50301/2003.
+Portuguese Government, \[<http://www.mces.pt/> MCTES - Ministério da
+Ciência, Tecnologia e Ensino Superior\], via de
+\[<http://www.fct.mctes.pt/> FCT - Fundação para a Ciência e
+Tecnologia\], under the contract PLUS/PLP/50301/2003.
