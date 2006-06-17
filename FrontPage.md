@@ -35,6 +35,9 @@ that active DELPH-IN users will contribute to these pages over time.
 
 -   [JacyTop](JacyTop): Japanese HPSG
 
+-   [RomanceTop](RomanceTop): Discussion space for implementations of
+    French/Portuguese/Spanish/...
+
 # Further Information
 
 Additional information about the Deep Linguistic Processing with HPSG
