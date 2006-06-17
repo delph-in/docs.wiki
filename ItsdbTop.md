@@ -5,6 +5,8 @@ profiling and treebanking. Most people find its name unintuitive. It is
 meant to be pronounced as though it were written *tee ess dee bee plus
 plus*, to some, it is also known as *The Fine System*.
 
+There is a [ItsdbWishlist](ItsdbWishlist).
+
 ## Installation
 
 The automated installation procedure explained on the
