@@ -8,8 +8,8 @@ and comparison of implemented/implementable solutions.
 Contributions from non-Romance developers are also welcome and
 appreciated!
 
--   \[wiki:[RomClitics](RomClitics) Clitics\] in Romance, Modern Greek
-    (and elsewhere)
+-   \[wiki:[RomClitics](RomClitics) Clitics\] in Romance,
+    \[wiki:[MgrgSummary](MgrgSummary) Modern Greek\] (and elsewhere)
 
 -   Uses of \[wiki:[RomSe](RomSe) SE\]
 
