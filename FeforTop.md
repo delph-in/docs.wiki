@@ -135,3 +135,7 @@ See links from [FeforGrammarians](FeforGrammarians),
 The conference was widely enjoyed. A few
 \[wiki:[FeforSuggestions](FeforSuggestions) suggestions for future
 organizers\].
+
+# Photos
+
+Please post conference photos on [FeforPhotos](FeforPhotos)!
