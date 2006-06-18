@@ -49,15 +49,16 @@ be added when we can work out load. Please email
 
 ## 14-Jun
 
-|               |                                                                                                                                            |
-|---------------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| 09:30 - 10:30 | \[<http://www.dfki.de/~uschaefer/delph-in/heartofgold-tutorial-fefor.pdf> Heart of Gold (HoG) tutorial\]: [UlrichSchaefer](UlrichSchaefer) |
-|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                       |
-|               | On-Line Grammar Demos (Peer Gynt)                                                                                                          |
-| 10:30 - 11:00 | Coffee                                                                                                                                     |
-| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                       |
-| 12:30 - 14:00 | Lunch                                                                                                                                      |
-| 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]                                                                         |
+|               |                                                                                                                                                                        |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 09:30 - 10:30 | \[<http://www.dfki.de/~uschaefer/delph-in/heartofgold-tutorial-fefor.pdf> Heart of Gold (HoG) tutorial\]: [UlrichSchaefer](UlrichSchaefer)                             |
+|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                                   |
+|               | On-Line Grammar Demos (Peer Gynt)                                                                                                                                      |
+| 10:30 - 11:00 | Coffee                                                                                                                                                                 |
+| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                                   |
+|               | \[<http://pine.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/delphin060614.pdf> Idioms in a Constraint-based Grammar of Japanese\]: [ChikaraHashimoto](ChikaraHashimoto) |
+| 12:30 - 14:00 | Lunch                                                                                                                                                                  |
+| 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]                                                                                                     |
 
 # Grammar Summaries
 
