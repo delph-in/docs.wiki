@@ -1,4 +1,4 @@
-# Fefor Plenary Session: Draft Schedule
+# Fefor Plenary Session
 
 ## 15-Jun
 
