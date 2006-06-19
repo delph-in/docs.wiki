@@ -2,7 +2,7 @@
 
 ## Collections/Samples of available parallel corpora
 
-\* Europarl Corpus
+\* **Europarl Corpus**
 
 \- URL: <http://people.csail.mit.edu/koehn/publications/europarl/>
 
