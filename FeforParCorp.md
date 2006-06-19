@@ -21,3 +21,7 @@ sentence-separated ascii files
 \- Todo: complete cross-lingual alignment (currently only pair-wise
 implicit alignment). Possibly we can get something along these lines
 from Andreas Eisele.
+
+\* **OPUS: Technical Documentation (and Europarl)**
+
+\- URL: <http://logos.uio.no/opus/>
