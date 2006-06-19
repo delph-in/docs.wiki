@@ -8,3 +8,14 @@ Corpus\]
 \- Languages: da, de, en, el, es, fi, fr, it, nl, pt, sv
 
 \- Size per language: 600-700k sents
+
+\- Format: currently distributed over approx. 400 files
+
+\- Alignment: implicit by basename of file and relative position in raw
+sentence-separated ascii files
+
+\- Todo: reformatting, preferrably in xml:
+
+-   &lt;sent&gt; element with embedded elements for the different
+    languages (da, .. sv), with attributes for length (tokens), and
+    reference to original filename
