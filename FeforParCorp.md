@@ -21,5 +21,9 @@ sentence-separated ascii files
 \- Todo: reformatting, preferrably in xml:
 
 -   &lt;sent&gt; element with embedded elements for the different
-    languages (da, .. sv), with attributes for length (tokens), and
-    reference to original filename
+    languages (da, .. sv), where each one specifies attributes for
+    sentence length (tokens), and reference to original filename. This
+    way, one could easily extract different testsuites (different
+    sentence lengths, different languages, etc.)
+
+\- **Please send me suggestions for formatting (<frank@dfki.de>)**
