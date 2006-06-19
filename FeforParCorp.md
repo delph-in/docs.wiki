@@ -22,6 +22,7 @@ sentence-separated ascii files
 implicit alignment). Possibly we can get something along these lines
 from Andreas Eisele.
 
-\* **OPUS: Technical Documentation (and Europarl)**
+\* **OPUS: Technical Documentation (plus Europarl and European
+Constitution)**
 
 \- URL: <http://logos.uio.no/opus/>
