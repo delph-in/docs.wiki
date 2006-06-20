@@ -42,3 +42,7 @@ The core middleware (and also the PET system) is available under an LGPL
 open source license. However, some of the components for which we
 provide adapters are only available for research purposes or have their
 own licenses different from LGPL.
+
+There is also a \[<http://lists.delph-in.net/mailman/listinfo/hog>
+mailing list\] for discussions and announcements concerning Heart of
+Gold.
