@@ -18,4 +18,10 @@ These conditions are rarely satisfied, perhaps in Spanish?
 
 ## Portuguese
 
+For Portuguese, we developed an approach that relies on tagging to
+resolve ambiguity, scoring 99.44% accuracy.
+
+All the details are reported this
+\[<http://www.di.fc.ul.pt/tech-reports/03-4.pdf> working paper\].
+
 ## Modern Greek ston/stin/sto
