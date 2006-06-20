@@ -1,18 +1,18 @@
 # Grammar Summary for La Grenouille
 
-|                             |                                                     |
-|:----------------------------|:----------------------------------------------------|
-| **Grammar**                 | **La Grenouille (French Resource Grammar)**         |
-| Language/Dialect            | French, Standard (France)                           |
-| Authors                     | Jesse Tseng                                         |
-| Start date                  | January 2001                                        |
-| Person-years to date        | 2                                                   |
-| Source available (link)     | coming soon, check \[<http://www.loria.fr/~tseng>\] |
-| Documentation: publications | \[<http://www.loria.fr/~tseng>\]                    |
-| Documentation online (link) | in preparation                                      |
-| Online demo (link)          | not available                                       |
-| License                     | LGPL (?)                                            |
-| Version                     | May 2006                                            |
+|                             |                                                       |
+|:----------------------------|:------------------------------------------------------|
+| **Grammar**                 | **La Grenouille (French Resource Grammar)**           |
+| Language/Dialect            | French, Standard (France)                             |
+| Authors                     | Jesse Tseng                                           |
+| Start date                  | January 2001                                          |
+| Person-years to date        | 2                                                     |
+| Source available (link)     | **now available** at \[<http://www.loria.fr/~tseng>\] |
+| Documentation: publications | \[<http://www.loria.fr/~tseng>\]                      |
+| Documentation online (link) | in preparation                                        |
+| Online demo (link)          | not available                                         |
+| License                     | LGPL-LR                                               |
+| Version                     | June 2006 (numbers below are not up to date)          |
 
 |                                  |      |
 |----------------------------------|-----:|
