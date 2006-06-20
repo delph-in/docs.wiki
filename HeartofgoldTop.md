@@ -19,7 +19,8 @@ The main purpose Heart of Gold was developed for is integration of
 various shallow natural language processors with the highly efficient
 \[<http://hpsg.stanford.edu> HPSG\] parser \[wiki:[PetTop](PetTop) PET\]
 in order to increase robustness of HPSG grammars for various languages
-such as \[<http://www.delph-in.net/erg> English\], German,
+such as \[<http://www.delph-in.net/erg> English\],
+\[<http://www.dfki.de/~crysmann/gg/> German\],
 \[<http://www.delph-in.net/jacy> Japanese\],
 \[<http://www.delph-in.net/mgrg> Greek\] and Norwegian. HPSG grammars
 can be developed with the \[wiki:[LkbTop](LkbTop) LKB\], compiled to a
