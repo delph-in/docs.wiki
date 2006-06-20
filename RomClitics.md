@@ -29,7 +29,7 @@ Issues to be addressed:
 -   preverbal clitics appear in a fixed order, with 5 slots
     |                                          |                         |                 |       |        |
     |------------------------------------------|-------------------------|-----------------|-------|--------|
-    | { m(e) \| t(e) \| s(e) \| nous \| vous } | { l(a) \| l(e) \| les } | { lui \| leur } | { y } | { en } |
+    | { m(e) \| t(e) \| s(e) \| nous \| vous } | { l(a) \| l(e) \| les } | { lui \| leur } | { y } | { en } |
 
     -   maximum cluster length = 4 (at most one clitic per slot, and
         slots 1 and 3 cannot both be filled)
@@ -41,9 +41,9 @@ Issues to be addressed:
 
 -   post-verbal clitics
     -   non-negated imperatives
-        |                       |                                                   |       |         |
-        |-----------------------|---------------------------------------------------|-------|---------|
-        | { la \| l(e) \| les } | { lui \| leur \| m(oi) \| t(oi) \| nous \| vous } | { y } |  { en } |
+        |                       |                                                   |       |        |
+        |-----------------------|---------------------------------------------------|-------|--------|
+        | { la \| l(e) \| les } | { lui \| leur \| m(oi) \| t(oi) \| nous \| vous } | { y } | { en } |
     -   post-verbal clitics (pronominal subject inversion) \[not
         implemented\]
 
@@ -68,7 +68,20 @@ Issues to be addressed:
     (auxiliaries *être* and *avoir*) and under some conditions with
     causative *faire* and *laisser*.
 
--   no clitic doubling in standard French, but widespread left and right
-    dislocation with clitic realization \[not implemented\]
+-   Clitic doubling in standard French is limited to the following
+    cases:
+    -   obligatory *les* in combination with direct object *tous* (all):
+
+        -   *Je vais \[tous (\*les) massacrer, (\*les) massacrer tous\]*
+            (I'm going to slaughter them all)
+
+    -   *en* in combination with direct object quantifiers (especially
+        numerals)
+
+        -   *Je vais (\*en) massacrer deux* (I will slaughter two (of
+            them))
+
+-   widespread left and right dislocation with clitic realization \[not
+    implemented\]
 
 ## Modern Greek
