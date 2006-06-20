@@ -27,14 +27,15 @@ syntax/semantics interface.
 
 ### Special remarks for Portuguese
 
-This is not a special remark abour Portuguese, but a hint about a paper
+This is not a special remark about Portuguese, but a hint for a paper
 that addresses the exact issue of the present page from the perspective
-fo computational grammar (it's about Spanish, but its result can be
-extrapolated to a large extent to other languages):
+fo computational grammar (it's about Spanish, but its results can to a
+large extent be extrapolated to other languages):
 
-Randy Sharp, 2005, A Unified Treatment of Spanish "se". In Branco,
-[McEnery](/McEnery) and Mitkov (eds) Anaphora Processing: Linguistic,
-Cogntive and Computational Modelling
+Randy Sharp, 2005, "A Unified Treatment of Spanish *se*". In Branco,
+[McEnery](/McEnery) and Mitkov (eds)*Anaphora Processing: Linguistic,
+Cogntive and Computational Modelling*. Amsterdam: John Benjamins,
+isbn9027247773, pp.113-138.
 
 ### Special remarks for Spanish
 
