@@ -1,3 +1,7 @@
+## Notes on representations of PNG in (R)MRS
+
+### Considering transfer, monolingual, and transfer-level underspecification
+
 This topic arose because of an issue at the intersection of transfer
 (harmonizing (R)MRSs across languages) and within-language efficiency.
 In many languages, the agreement facts motivate underspecification
@@ -30,9 +34,9 @@ the basis of the properties of the referent/antecedent.
 
 However, the solution proposed here should allow gender to be included
 in the types used for underspecification within languages (e.g., German
-&lt;i&gt;sie&lt;/i&gt; which is 3sg feminine or 3pl) --- the mapping out
-could 'lose' the gender information. Doing this would require including
-gender in the MRS, which is perhaps controversial.
+"sie" which is 3sg feminine or 3pl) --- the mapping out could 'lose' the
+gender information. Doing this would require including gender in the
+MRS, which is perhaps controversial.
 
 The alternative proposal for gender is to include it not as a feature
 but by subtyping pronoun relations (such that gender in effect only
