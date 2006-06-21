@@ -53,7 +53,8 @@ feature. Representing (semantic) gender via rel subtyping does put some
 constraints on analyses of pronoun incorporation in certain cases.
 Consider the French example:
 
-Je l'ai cuite I 3sg-have cook-perf-fem 'I cooked it (fem sg)'
+Je l'ai cuite&lt;br&gt; I 3sg-have cook-perf-fem&lt;br&gt; 'I cooked it
+(fem sg)'
 
 In this case (assuming we're introducing pronoun relations for
 pronominal affixes like so-called clitics in French) the pronoun
@@ -64,4 +65,5 @@ a local ambiguity at *l'ai*, where there are in fact two constituents,
 one introducing \_le\_n\_rel and one introducing \_la\_n\_rel. They are
 also distinguished in their value for the GENDER feature, and *cuite*
 constrains the GENDER value of its argument to be feminine. This seems
-somewhat redundant.
+somewhat redundant. (See also
+[FeforDroppedArguments](FeforDroppedArguments).)
