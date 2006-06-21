@@ -44,7 +44,9 @@ appears in the MRS in pronouns). Thus English would have \_he\_n\_rel,
 \_she\_n\_rel, \_it\_n\_rel, \_they\_n\_rel (briefly worry about
 redundant specification of number contrast in feature and type). This
 information is of value for reference resolution, which operates on
-(R)MRSs.
+(R)MRSs. Using subtyping instead of a feature is meant to suggest that
+this information is a constraint on the resolution of the pronoun: not a
+property of the referent but a property of how it's being referred to.
 
 It's clear that gender must be represented as a feature **somewhere**
 because many languages show agreement in gender (or more generally, noun
