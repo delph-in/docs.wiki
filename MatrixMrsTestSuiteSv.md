@@ -109,7 +109,7 @@ Suite\] for Swedish.
 | 1011 | Någon jagade Annika.                                      | Somebody chased Abrams.                       |
 | 1021 | Hur glad var Annika?                                      | How happy was Abrams?                         |
 | 1031 | Femman bekymrar Tommy.                                    | The number five bothers Browne.               |
-| 1041 | Annika kunde.                                             | Abrams could.                                 |
+| 1041 | Annika skulle kunna.                                      | Abrams could.                                 |
 | 1051 | Tommy försökte.                                           | Browne tried to.                              |
 | 1061 | Skäll inte!                                               | Don't bark!                                   |
 | 1071 | Hunden kom skällande.                                     | The dog arrived barking.                      |
