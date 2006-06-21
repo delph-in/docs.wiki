@@ -23,7 +23,7 @@ Suite\] for Swedish.
 | 161  | Katten jagade sig själv.                                  | The cat chased itself.                        |
 | 171  | Katten jagade en.                                         | The cat chased one.                           |
 | 181  | Min skällde.                                              | Mine barked.                                  |
-| 191  | That opened.                                              | That opened.                                  |
+| 191  | Det där gick upp.                                         | That opened.                                  |
 | 201  | Katter skäller.                                           | Cats bark.                                    |
 | 211  | Det kom tobak.                                            | Tobacco arrived.                              |
 | 221  | Några skäller.                                            | Some bark.                                    |
