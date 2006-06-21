@@ -15,6 +15,7 @@ Suite\] for Swedish.
 | 81   | Annika visste att det regnade.                            | Abrams knew that it rained.                   |
 | 91   | Annika avsåg att skälla.                                  | Abrams intended to bark.                      |
 | 101  | Annika avsåg att Tommy skulle skälla.                     | Abrams intended Browne to bark.               |
+| 102  | Annika bad Tommy att skälla.                              | Abrams asked Browne to bark.                  |
 | 111  | Varenda katt skällde.                                     | Every cat barked.                             |
 | 121  | Varje katt jagade någon hund.                             | Every cat chased some dog.                    |
 | 131  | Min katt skällde.                                         | My cat barked.                                |
@@ -89,8 +90,8 @@ Suite\] for Swedish.
 | 821  | Det bekymrade Annika att Tommy skällde.                   | It bothered Abrams that Browne barked.        |
 | 831  | Det tog Annika tio minuter att komma.                     | It took Abrams ten minutes to arrive.         |
 | 841  | Annika lämnade åt Tommy att skälla.                       | Abrams left it to Browne to bark.             |
-| 851  | Annika strikes Tommy as old.                              | Abrams strikes Browne as old.                 |
-| 861  | Tommy anser Annika vara gammal.                           | Browne considers Abrams old.                  |
+| 851  | Annika framstår för Tommy som gammal.                     | Abrams strikes Browne as old.                 |
+| 861  | Tommy anser Annika gammal.                                | Browne considers Abrams old.                  |
 | 871  | Annika gillade iden att Tommy skulle kunna skälla.        | Abrams liked the idea that Browne could bark. |
 | 881  | Annika skällde från tio till tre.                         | Abrams barked from ten to three.              |
 | 891  | Annika var mycket gammal.                                 | Abrams was very old.                          |
