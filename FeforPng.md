@@ -34,7 +34,7 @@ the basis of the properties of the referent/antecedent.
 
 However, the solution proposed here should allow gender to be included
 in the types used for underspecification within languages (e.g., German
-"sie" which is 3sg feminine or 3pl) --- the mapping out could 'lose' the
+*sie* which is 3sg feminine or 3pl) --- the mapping out could 'lose' the
 gender information. Doing this would require including gender in the
 MRS, which is perhaps controversial.
 
