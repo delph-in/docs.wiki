@@ -27,6 +27,7 @@ Afternoon of June 14th
     [FeforScopingConstraints](FeforScopingConstraints)
 
 -   Quantifiers with nominal relation ([EmilyBender](EmilyBender)).
+    [FeforQuantifiers](FeforQuantifiers)
 
 -   Pronoun rels vs prodrop ([EmilyBender](EmilyBender)) Inserting
     pronoun-rels v. leaving unbound indices in pro-drop (aka null
