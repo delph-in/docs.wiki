@@ -18,15 +18,15 @@ underspecification.
 
 This leaves:
 
-\[ \_eat\_v\_1\_rel
+{{{\[ \_eat\_v\_1\_rel
 
--   ARG1 x ARG2 u \]
+-   ARG1 x ARG2 u \]}}}
 
 or
 
-\[ \_eat\_v\_2\_rel
+{{{\[ \_eat\_v\_2\_rel
 
--   ARG1 x \]
+-   ARG1 x \]}}}
 
 But cf 'earlier' examples where it seems less plausibile to posit two
 separate relations.
@@ -50,8 +50,8 @@ representation have an ARG role for the sunscreen?
 Spent some time looking for cases where the verb or other constraints
 provides information about u that is 'genuinely semantic':
 
-Bought a book, did he? Cut well, don't they? (scissors) Cut well,
-doesn't it? (scissors)
+{{{Bought a book, did he? Cut well, don't they? (scissors) Cut well,
+doesn't it? (scissors)}}}
 
 ... relationship to other kinds of anaphora that seem sensitive to
 grammatical properties of other words for their referents, even if the
@@ -60,10 +60,31 @@ French "le machin/la machine" --- translations of 'thingamajig' with
 grammatical gender, often used to match the grammatical gender of words
 that the speaker can't retrieve.
 
-It's clear from languages which show agreement for gender that we need a
-featural representation of gender to handle that agreement (e.g., French
-"Je l'ai cuite" where the past participle is agreeing with the preverbal
-direct object, in fact in this case, being the only exponence of that
-gender). It seems to be an open issue to what extent gender needs to be
-in the MRS (somewhat, for pronoun resolution, at least), and whether it
-should be represented in addition as a syntactic feature.
+We want to have pron\_rel in the cases where there is an overt pronoun
+because that information is important for coreference resolution. On the
+other hand, there is already a feature PRON-TYPE which can be used to
+encode whether or not there was an overt pronoun, and if so, of which
+type. At the moment, there is a close relationship between pronoun
+variables and unique EPs. This raises the worry about duplicating the
+work done by handles with variables, but at least some approaches to
+information structure require us to talk about relations , not
+variables. For example, focusing *big* in *big dog* is different from
+focusing *dog*. (But: they have the same LBL, so how do we get our hands
+on just one of the relations?)
+
+This raises the question: Does the label of a pronoun\_n\_rel ever get
+identified with anything else, or is it always only qeq the RESTR of a
+pronoun\_q\_rel? If EPs are what is focused or topicalized, then you
+can't focus zero pronouns (assuming they don't introduce any EPs). If
+there is indeed such a distinction between overt and zero pronouns (in
+some languages at least), do we need the contrast between introducing
+and not introducing the pronoun\_n\_rel to capture it? Will PRON-TYPE be
+sufficient?
+
+What about pronoun resolution in languages which have
+pronoun-incorporation? (E.g., Bantu but also Romance) Do we require
+pronoun\_n\_rel to be introduced by the verbal affixes in order to do
+pronoun resolution? What about languages like Japanese that have no
+morphological reflex of pro-drop?
+
+See also [FeforPng](FeforPng).
