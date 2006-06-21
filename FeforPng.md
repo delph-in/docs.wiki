@@ -46,7 +46,22 @@ redundant specification of number contrast in feature and type). This
 information is of value for reference resolution, which operates on
 (R)MRSs.
 
-It's clear that gender must be represented as a feature \*somewhere\*
+It's clear that gender must be represented as a feature **somewhere**
 because many languages show agreement in gender (or more generally, noun
 class). On the other hand, this could be done with a syntactic AGR
-feature.
+feature. Representing (semantic) gender via rel subtyping does put some
+constraints on analyses of pronoun incorporation in certain cases.
+Consider the French example:
+
+Je l'ai cuite I 3sg-have cook-perf-fem 'I cooked it (fem sg)'
+
+In this case (assuming we're introducing pronoun relations for
+pronominal affixes like so-called clitics in French) the pronoun
+relation will be introduced by the prefix on the finite verb. However,
+before a vowel, the contrast between *le* and *la* neutralizes. The past
+participle shows feminine agreement. This can be handled by introducing
+a local ambiguity at *l'ai*, where there are in fact two constituents,
+one introducing \_le\_n\_rel and one introducing \_la\_n\_rel. They are
+also distinguished in their value for the GENDER feature, and *cuite*
+constrains the GENDER value of its argument to be feminine. This seems
+somewhat redundant.
