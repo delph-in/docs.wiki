@@ -53,8 +53,7 @@ feature. Representing (semantic) gender via rel subtyping does put some
 constraints on analyses of pronoun incorporation in certain cases.
 Consider the French example:
 
-Je l'ai cuite&lt;br&gt; I 3sg-have cook-perf-fem&lt;br&gt; 'I cooked it
-(fem sg)'
+{{{Je l'ai cuite I 3sg-have cook-perf-fem 'I cooked it (fem sg)'}}}
 
 In this case (assuming we're introducing pronoun relations for
 pronominal affixes like so-called clitics in French) the pronoun
