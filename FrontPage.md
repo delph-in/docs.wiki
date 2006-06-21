@@ -12,34 +12,38 @@ that active DELPH-IN users will contribute to these pages over time.
 
 # Components and Resources
 
--   [LkbTop](LkbTop): Lexical Knowledge Builder (LKB) Grammar
+-   \[wiki:[LkbTop](LkbTop) LKB\]: Lexical Knowledge Builder --- Grammar
     Engineering Environment
 
--   [ItsdbTop](ItsdbTop): \[incr tsdb()\] Competence and Performance
-    Profiler
+-   \[wiki:[ItsdbTop](ItsdbTop) \[incr tsdb()\]\]: Competence and
+    Performance Profiler
 
--   [PetTop](PetTop): Platform for Experimentation with efficient HPSG
-    processing Techniques (PET)
+-   \[wiki:[PetTop](PetTop) Pet\]: Platform for Experimentation with
+    efficient HPSG processing Techniques
 
--   [MatrixTop](MatrixTop): Starter-Kit for rapid prototyping of
-    LKB-compatible precision grammars
+-   \[wiki:[MatrixTop](MatrixTop) Matrix\]: Starter-Kit for rapid
+    prototyping of LKB-compatible precision grammars
 
--   [RmrsTop](RmrsTop): (Robust) Minimal Recursion Semantics --- Theory
-    and Implementation
+-   \[wiki:[RmrsTop](RmrsTop) RMRS\]: (Robust) Minimal Recursion
+    Semantics --- Theory and Implementation
 
--   [RedwoodsTop](RedwoodsTop): HPSG Treebank Comprised of Analyses from
-    the ERG
+-   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
+    Comprised of Analyses from the ERG
 
--   [HeartofgoldTop](HeartofgoldTop): XML-based middleware for the
-    integration of deep and shallow NLP components
+-   \[wiki:[HeartofgoldTop](HeartofgoldTop) Hog\]: Heart of Gold ---
+    XML-based middleware for the integration of deep and shallow NLP
+    components
 
--   [JacyTop](JacyTop): Japanese HPSG
+-   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG
 
--   [RomanceTop](RomanceTop): Discussion space for implementations of
-    French/Portuguese/Spanish/...
+-   \[wiki:[RomanceTop](RomanceTop) Romance\]: Discussion space for
+    implementations of French/Portuguese/Spanish/...
 
--   [FeforParCorp](FeforParCorp): Discussion space for parallel
-    corpus/corpora
+-   \[wiki:[FeforParCorp](FeforParCorp) Corpora\]: Discussion space for
+    parallel corpus/corpora
+
+-   \[wiki:[LogonTop](LogonTop) LOGON\]: Information about the LOGON
+    machine translation infrastructure.
 
 # Further Information
 
