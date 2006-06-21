@@ -87,4 +87,6 @@ pronoun\_n\_rel to be introduced by the verbal affixes in order to do
 pronoun resolution? What about languages like Japanese that have no
 morphological reflex of pro-drop?
 
+A final worry: How does this affect the MRS to RMRS conversion?
+
 See also [FeforPng](FeforPng).
