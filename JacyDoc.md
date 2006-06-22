@@ -3,9 +3,13 @@
 See [JacyTop](JacyTop) for a general discussion and installation
 instructions.
 
-\* [JacyValence](JacyValence): Information on verb subcategorization.
+-   [JacyValence](JacyValence): Information on verb subcategorization.
 
-\* [JacyGeneration](JacyGeneration): Some Notes on Generation.
+-   [JacyGeneration](JacyGeneration): Some Notes on Generation.
 
-\* [JacyIdiom](JacyIdiom): Description of how to implement idioms in a
-DELPH-IN grammar.
+-   [JacyIdiom](JacyIdiom): Description of how to implement idioms in a
+    DELPH-IN grammar.
+
+-   [JacyPragmatics](JacyPragmatics): some ideas about making the
+    pragmatic information (honorification, empathy and so on) more
+    availabel to processing.
