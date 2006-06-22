@@ -12,4 +12,4 @@ instructions.
 
 -   [JacyPragmatics](JacyPragmatics): some ideas about making the
     pragmatic information (honorification, empathy and so on) more
-    availabel to processing.
+    available to processing.
