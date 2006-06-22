@@ -43,6 +43,36 @@ which is a subtype of:
     [ INPUT.RELS < [ LBL #h1, ARG0 #x1 ] >,
       OUTPUT.RELS < [ LBL #h1, ARG0 #x1 ] > ].
 
+## Regular Expressions
+
+You can use regular expressions in predicate names, by starting them
+with a tilde **\~**. They cannot be used with variables. Regular
+expressions are commonly used in the CONTEXT element, both for transfer
+and generation.
+
+Here is an example of a pair of rules to switch the arguments of
+prepositions. The first rule identifies prepositions using a regular
+expression \~\_p\_ and marks them with a special predicate. The second
+rule removes the special predicate, and reverses the arguments.
+
+    prep_mark_jf := monotonic_mtr &
+    [ CONTEXT.RELS < [ PRED "~_p_", LBL #h0, ARG0 #e1 & e ] >,
+      FILTER.RELS < [ PRED "prep_swap_mark", LBL #h0, ARG0 #e1 ] >,
+      OUTPUT.RELS < [ PRED "prep_swap_mark", LBL #h0, ARG0 #e1 ] >,
+      FLAGS.EQUAL < #e1 > ].
+
+    prep_swap_jf := monotonic_mtr &
+    [ INPUT.RELS < [ LBL #h1, PRED #pred, 
+                     ARG0 #e1, ARG1 #1, ARG2 #2 ],
+                   [ PRED "prep_swap_mark", LBL #h1, ARG0 #e1 ] >,
+      OUTPUT.RELS < [ LBL #h1, PRED #pred, 
+                      ARG0 #e1, ARG1 #2, ARG2 #1 ] > ].
+
+A filter makes sure no special predicates remain:
+
+    mark_ditch_cf := elision_mtr &
+    [ INPUT.RELS < [ PRED "~_mark$" ] > ].
+
 # Interlingua
 
 In MT, if you choose predicate names and definitions wisely, you can
