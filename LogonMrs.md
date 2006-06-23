@@ -30,3 +30,9 @@ the LOGON documentation upon project completion.
 -   [/MessageRelations](LogonMrs_MessageRelations)
 
 -   [/InformationStructure](LogonMrs_InformationStructure)
+
+# Computational Support
+
+-   [LogonVpm](LogonVpm) --- Variable Property Mapping: this is used to
+    convert the language internal mapping of properties to the SEM-I and
+    back again.
