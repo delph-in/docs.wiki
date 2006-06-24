@@ -41,7 +41,7 @@ Currently there are test suites for the following languages:
 | ja     | 太郎 が 次郎 を 追っ た ．                             |             |     |
 | 42     |                                                        |             |     |
 | ja     | 次郎 を 太郎 が 追っ た ．                             |             |     |
-| 51     | 2 Arguments                                            |             |     |
+| 51     | 3 Arguments                                            |             |     |
 | en     | Abrams handed Browne the cigarette.                    |             |     |
 | ja     | 太郎 が 次郎 に タバコ を 渡し た ．                   |             |     |
 | 61     | 3 Arguments                                            |             |     |
