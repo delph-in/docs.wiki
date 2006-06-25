@@ -24,7 +24,8 @@ connection to the empty LexDB...\]
 
     LKB(): (export-lexicon)
 
-\[import the dump file into the database...\]
+\[import the dump file into the database...\] \[NOTE: encoding of
+lexicon/dump files must be UTF-8\]
 
     $ psql $MyLexDB
     => \copy lex from /home/bmw20/tmp/LinGO.rev
@@ -135,3 +136,6 @@ trust}}}
     names and/or numeric IP addresses.)
 
 <!-- -->
+
+    TODO:
+    - encoding
