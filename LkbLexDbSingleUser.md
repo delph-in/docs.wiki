@@ -140,3 +140,5 @@ trust}}}
     TODO:
     - generics
     - encoding
+    - *lexicon* default
+    - psql-quote-literal / with-lexdb-locale
