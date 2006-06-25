@@ -10,41 +10,42 @@
     $ psql $MyLexDB
     => \i su-init.sql
 
-    [now load the field mappings...]
+\[now load the field mappings...\]
 
     => \copy dfn from lexdb.dfn
     => \q
 
-    [NOW load your grammar, as normal, in the LKB]
-    [then open a connection to the empty LexDB...]
+\[NOW load your grammar, as normal, in the LKB\] \[then open a
+connection to the empty LexDB...\]
 
     LKB(): (initialize-lexdb :type :single-user :dbname "MYLEXDB")
 
-    [and export you lexicon to dump files for the database...]
+\[and export you lexicon to dump files for the database...\]
 
     LKB(): (export-lexicon)
 
-    [import the dump file into the database...]
+\[import the dump file into the database...\]
 
     $ psql $MyLexDB
     => \copy lex from /home/bmw20/tmp/LinGO.rev
 
     LKB->Set Options->*LEXDB-PARAMS* = ((:dbname "MYLEXDB") (:type :single-user))
 
-    [NOW reload grammar in LKB,
-    and you should see a messages similar to the following:
+\[NOW reload grammar in LKB, and you should see a messages similar to
+the following:
 
     ...
     (LexDB) connected to LexDB erg2@localhost:5432 as database user bmw20
     (LexDB) total 'lex' entries available: 23055
     ...
-    ]
 
-    [now we initialize the table of orthography keys...]
+\]
+
+\[now we initialize the table of orthography keys...\]
 
     LKB(): (new-lex-key-table *lexicon*)
 
-    [and the database SEMI...]
+\[and the database SEMI...\]
 
     LKB(): (new-semi *lexicon*)
 
