@@ -1,11 +1,11 @@
-See lkb/lexdb/README.single-user
-
 ## SETUP INSTRUCTIONS for SINGLE USER LexDB
+
+\[see lkb/lexdb/README.single-user\]
 
     $ export MyLexDB=erg
     $ createdb $MyLexDB
 
-    [NOW edit SQL script file 'su-init.sql' to specify the LexDB fields]
+\[NOW edit SQL script file 'su-init.sql' to specify the LexDB fields\]
 
     $ psql $MyLexDB
     => \i su-init.sql
