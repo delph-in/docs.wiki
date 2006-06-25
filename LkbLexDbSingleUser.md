@@ -138,7 +138,13 @@ trust}}}
 <!-- -->
 
     TODO:
+
+    ---- /!\ '''Edit conflict - other version:''' ----
     - generics
     - encoding
     - *lexicon* default
     - psql-quote-literal / with-lexdb-locale
+
+------------------------------------------------------------------------
+
+:warning:
