@@ -143,3 +143,4 @@ trust}}}
     - *lexicon* default [n]
     - psql-quote-literal / with-lexdb-locale [y]
     - Emacs interface
+     * cle-check-pg-interface-version
