@@ -138,13 +138,8 @@ trust}}}
 <!-- -->
 
     TODO:
-
-    ---- /!\ '''Edit conflict - other version:''' ----
-    - generics
-    - encoding
-    - *lexicon* default
-    - psql-quote-literal / with-lexdb-locale
-
-------------------------------------------------------------------------
-
-:warning:
+    - generics [?]
+    - encoding [y]
+    - *lexicon* default [n]
+    - psql-quote-literal / with-lexdb-locale [y]
+    - Emacs interface
