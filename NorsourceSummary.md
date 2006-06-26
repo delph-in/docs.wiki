@@ -13,7 +13,7 @@
 | Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron |
 | Start date                  | 2002                                        |
 | Person-years to date        | 3                                           |
-| Source available (link)     | \[<http://www.location>\]                   |
+| Source available            | [NorsourceDownload](NorsourceDownload)      |
 | Documentation: publications | \[<http://www.location>\]                   |
 | Documentation online (link) | \[<http://www.location>\]                   |
 | Online demo (link)          | \[<http://www.location>\]                   |
