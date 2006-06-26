@@ -10,6 +10,12 @@ First select the profile with MRSes as the Gold Profile (middle click).
 Then create a new profile with the same skeleton, and select it (left
 click). Set Process---Switches---generate. Then do Process--All Items.
 
+You can check whether the generated output includes the input parse as
+follows. Select the profile with MRSes as the Gold Profile (middle
+click), and then select the generated profile. Change the
+Compare --- Switches to Subset Comparison and Best Parse Only. Change
+Compare   --- Intersection to derivation, and select Compare --- Detail.
+
 ### Preprocessing
 
 You can pass the items to be parsed through a preprocessor by defining
