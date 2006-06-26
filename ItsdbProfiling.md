@@ -2,8 +2,8 @@
 
 ### Generation
 
-You can, in theory, generate from a profile with stored MRSes (by, e.g.
-thinning normalize with
+You can generate from a profile with stored MRSes (by, e.g. thinning
+normalize with
 (setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string").
 
 First select the profile with MRSes as the Gold Profile (middle click).
