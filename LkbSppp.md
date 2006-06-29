@@ -155,7 +155,9 @@ confirm the output from the external process actually adheres to the
 SPPP protocol. Should everything else fail, consult the source code in
 sppp.lsp, which is in the same directory as the fake sppp script.
 
-       sppp DTD (inferred from the above example - UlrichSchaefer):
+# SPPP DTD
+
+(inferred from the above example - [UlrichSchaefer](UlrichSchaefer)):
 
       <!ELEMENT segment ( token )* >
 
