@@ -154,3 +154,21 @@ then inspect the value of the global variable \*sppp-input-buffer\* to
 confirm the output from the external process actually adheres to the
 SPPP protocol. Should everything else fail, consult the source code in
 sppp.lsp, which is in the same directory as the fake sppp script.
+
+       sppp DTD (inferred from the above example - UlrichSchaefer):
+
+      <!ELEMENT segment ( token )* >
+
+      <!ELEMENT token ( analysis )* >
+      <!ATTLIST token form CDATA #REQUIRED 
+                      from NMTOKEN #REQUIRED
+                      to NMTOKEN #REQUIRED >
+
+      <!ELEMENT analysis ( rule )* >
+      <!ATTLIST analysis stem CDATA #REQUIRED
+                         probability NMTOKEN #IMPLIED
+                         pos NMTOKEN #IMPLIED >
+                
+      <!ELEMENT rule EMPTY >
+      <!ATTLIST rule id NMTOKEN #REQUIRED
+                     form CDATA #REQUIRED >
