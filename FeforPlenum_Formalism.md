@@ -4,6 +4,9 @@ Moderators: Berthold Crysmann and Stephan Oepen Scribe: Petter Haugereid
 
 ### Stephan's list of possible formalism extensions:
 
+\[<http://www.emmtee.net/oe/delphin.jun-06.formalism.pdf> Introductory
+Slides\]
+
 Default unification
 
 -   in LKB
