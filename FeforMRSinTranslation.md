@@ -64,7 +64,11 @@ d\. Architecture
 
 -- Contributions from the floor:
 
-EB: Is MRS interlingua? Of what level of granularity
+EB: When asked by colleagues if MRS is an interlingua, I say it's not.
+This is because given our constraints on compositionality, we can't get
+from surface strings to interlingua representations in one (monstratal)
+step. That doesn't preclude doing postprocessing from grammar-produced
+MRSs to an interlingua.
 
 FB: To do the interlingua, you need to have more info about senses than
 we currently have. There will be very few concepts that are markable
