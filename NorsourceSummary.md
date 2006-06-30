@@ -1,24 +1,24 @@
 # Grammar Summary for NorSource
 
-|             |                             |
-|:------------|:----------------------------|
-| **Grammar** | **[NorSource](/NorSource)** |
+|             |                                                                                             |
+|:------------|:--------------------------------------------------------------------------------------------|
+| **Grammar** | **\[<http://www.ling.hf.ntnu.no/forskning/norsource/index.html> [NorSource](/NorSource)\]** |
 
 # Grammar Summary for NorSource
 
-|                             |                                             |
-|:----------------------------|:--------------------------------------------|
-| **Grammar**                 | **Norwegian HPSG Resource Grammar**         |
-| Language/Dialect            | Norwegian                                   |
-| Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron |
-| Start date                  | 2002                                        |
-| Person-years to date        | 3                                           |
-| Source available            | \[<http://www.location>\]                   |
-| Documentation: publications | \[<http://www.location>\]                   |
-| Documentation online (link) | \[<http://www.location>\]                   |
-| Online demo (link)          | \[<http://www.location>\]                   |
-| License                     | LGPL                                        |
-| Version                     | 06-June-06                                  |
+|                             |                                                                        |
+|:----------------------------|:-----------------------------------------------------------------------|
+| **Grammar**                 | **Norwegian HPSG Resource Grammar**                                    |
+| Language/Dialect            | Norwegian                                                              |
+| Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron                            |
+| Start date                  | 2002                                                                   |
+| Person-years to date        | 3                                                                      |
+| Source available            | \[<http://www.location>\]                                              |
+| Documentation: publications | \[<http://www.ling.hf.ntnu.no/forskning/norsource/publications.html>\] |
+| Documentation online (link) | \[<http://www.location>\]                                              |
+| Online demo (link)          | \[<http://www.location>\]                                              |
+| License                     | LGPL                                                                   |
+| Version                     | 06-June-06                                                             |
 
 |                                  |             |
 |----------------------------------|------------:|
