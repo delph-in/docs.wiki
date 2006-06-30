@@ -1,7 +1,9 @@
 # Open Issue: Tense and Aspect
 
 Mentor: [EmilyBender](EmilyBender) (ebender at u dot washington dot edu,
-<http://faculty.washington.edu/ebender>) Co-mentors welcome!
+<http://faculty.washington.edu/ebender>)
+
+Co-mentors welcome!
 
 ## Problem statement
 
