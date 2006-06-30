@@ -7,8 +7,9 @@ pointers to such topics. Some topics may be of interest to students as
 potential subjects for research. Each topic has an associated contact
 person (\`mentor') who will be responsible for helping people who may be
 interested in carrying out the research, at least with respect to its
-DELPH-IN related aspects. The Wiki will give brief details of the
-DELPH-IN specific aspects of the topic.
+DELPH-IN related aspects. DELPH-IN members supervising students should
+check this page regularly as a source of potential student
+projects/direct students to this page.
 
 # The role of the mentor
 
@@ -28,9 +29,35 @@ of to monitor them for updates.
 
 # Open Issues
 
+## Grammar Matrix Extensions
+
+-   \[wiki:[OpenissuesTop/GrammarMatrixTenseAspect](OpenissuesTop_GrammarMatrixTenseAspect)
+    Tense and aspect\]
+
+-   \[wiki:[OpenissuesTop/GrammarMatrixClitic](OpenissuesTop_GrammarMatrixClitic)
+    Clitics\]
+
+-   \[wiki:[OpenissuesTop/GrammarMatrixSerialVerbConstructions](OpenissuesTop_GrammarMatrixSerialVerbConstructions)
+    Serial Verb Constructions\]
+
 # Open Issues in Need of Mentors
 
 \[The following list was developed during the
 [FeforOpenIssues](FeforOpenIssues) discussion. Additional topics can be
 listed here but should also be announced/discussed on
 <participants@delph-in.net>.\]
+
+-   Information structure
+    -   Representation of topic (and focus) in MT experiments
+-   Word sense disambiguation
+-   CLIM-free DELPH-IN: multiplatform; graphics package we like that
+    works across platforms. Need page outlining current obstacles, and
+    known best practices for future work (e.g., abstracting menus in
+    some way that will be interpretable by multiple GUIs) List of
+    demands on the software -- 30GB memory processes but also laptops.
+-   TDL extension: "strict" types (i.e., the ability to require
+    resolution to leaf types)
+-   List operations
+-   Discontinuous parsing
+-   Means of turning of subsets of large grammars to facilitate their
+    initial exploration by new developers
