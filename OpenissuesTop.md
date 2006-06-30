@@ -34,10 +34,10 @@ of to monitor them for updates.
 -   \[wiki:[OpenissuesTop/GrammarMatrixTenseAspect](OpenissuesTop_GrammarMatrixTenseAspect)
     Tense and aspect\]
 
--   \[[OpenissuesTop/GrammarMatrixClitic](OpenissuesTop_GrammarMatrixClitic)
+-   \[wiki:[OpenissuesTop/GrammarMatrixClitic](OpenissuesTop_GrammarMatrixClitic)
     Clitics\]
 
--   \[[OpenissuesTop/GrammarMatrixSerialVerbConstructions](OpenissuesTop_GrammarMatrixSerialVerbConstructions)
+-   \[wiki:[OpenissuesTop/GrammarMatrixSerialVerbConstructions](OpenissuesTop_GrammarMatrixSerialVerbConstructions)
     Serial Verb Constructions\]
 
 # Open Issues in Need of Mentors
