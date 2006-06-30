@@ -31,7 +31,7 @@ of to monitor them for updates.
 
 ## Grammar Matrix Extensions
 
--   \[[OpenissuesTop/GrammarMatrixTenseAspect](OpenissuesTop_GrammarMatrixTenseAspect)
+-   \[wiki:[OpenissuesTop/GrammarMatrixTenseAspect](OpenissuesTop_GrammarMatrixTenseAspect)
     Tense and aspect\]
 
 -   \[[OpenissuesTop/GrammarMatrixClitic](OpenissuesTop_GrammarMatrixClitic)
