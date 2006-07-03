@@ -60,32 +60,23 @@ be added when we can work out load. Please email
 | 12:30 - 14:00 | Lunch                                                                                                                                                                  |
 | 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]                                                                                                     |
 
-# Grammar Summaries
-
-Each grammarian is encouraged to provide a summary of their grammar here
-by analogy with the one for the English grammar.
-
--   [ErgSummary](ErgSummary)
-
--   [JacySummary](JacySummary)
-
--   [NorsourceSummary](NorsourceSummary)
-
--   [PhdgramSummary](PhdgramSummary)
-
--   [GrenouilleSummary](GrenouilleSummary)
-
--   [MgrgSummary](MgrgSummary)
-
 # Grammars (2006)
 
 This is a list of DELPH-IN grammars, including links to the grammar
-summaries (if they exist), the home pgaes and the MRS test suites.
+summaries (if they exist), the home pages and (eventually) the MRS test
+suites.
 
-|      |               |                                             |                                              |                |
-|------|---------------|---------------------------------------------|----------------------------------------------|----------------|
-| Name | Lang          | Summary                                     | Home Page                                    | License        |
-| ERG  | English (En)  | \[wiki:[ErgSummary](ErgSummary) Summary\]   | \[<http://www.delph-in.net/erg/%5D%7C%7CMIT> |                |
-| Jacy | Japanese (Ja) | \[wiki:[JacySummary](JacySummary) Summary\] | \[wiki:[JacyTop](JacyTop) Jacy\]             | Non-commercial |
+|               |                |                                                         |                                                               |                |     |
+|---------------|----------------|---------------------------------------------------------|---------------------------------------------------------------|----------------|-----|
+| Name          | Lang           | Summary                                                 | Home Page                                                     | License        |     |
+| ERG           | English (En)   | \[wiki:[ErgSummary](ErgSummary) Summary\]               | \[<http://www.delph-in.net/erg/> home\]                       | MIT            |     |
+| Jacy          | Japanese (Ja)  | \[wiki:[JacySummary](JacySummary) Summary\]             | \[wiki:[JacyTop](JacyTop) Jacy\]                              | Non-commercial |     |
+| GG            | German (De)    |                                                         |                                                               | lgpl           |     |
+| Norsource     | Norwegian (No) | \[wiki:[NorsourceSummary](NorsourceSummary) Summary\]   |                                                               |                |     |
+| PhD Gram      | Norwegian (No) | \[wiki:[PhdgramSummary](PhdgramSummary) Summary\]       |                                                               |                |     |
+| La Grenouille | French (Fr)    | \[wiki:[GrenouilleSummary](GrenouilleSummary) Summary\] | \[<http://www.loria.fr/~tseng/grenouille/index.html> home\]   |                |     |
+| MGRG          | Greek (Gr)     | \[wiki:[MgrgSummary](MgrgSummary) Summary\]             |                                                               |                |     |
+| MSG           | Spanish (Es)   |                                                         | \[<http://www.upf.edu/pdi/iula/nuria.bel/MSG/MSG.html> home\] |                |     |
+| KRG           | Korean (Ko)    |                                                         | \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> KRG\]     |                |     |
 
 ------------------------------------------------------------------------
