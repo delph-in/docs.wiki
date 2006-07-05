@@ -32,6 +32,8 @@ Constitution)**
 \- The treebank was developed by the participants of the Nordic Treebank
 Network, in which academic institutions from Denmark, Estonia, Finland,
 Iceland, Norway, and Sweden took part. Information about status,
-availability, formats and analyses can be found at
+availability, formats and analyses can be found at - URL:
+<http://www.hf.uio.no/tekstlab/prosjekter/SOFIE.html>
 
-\- URL: <http://www.hf.uio.no/tekstlab/prosjekter/SOFIE.html>
+\* The JRC-Acquis Multilingual Parallel Corpus - URL:
+<http://langtech.jrc.it/JRC-Acquis.html#Introduction>
