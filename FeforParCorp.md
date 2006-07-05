@@ -35,5 +35,5 @@ Iceland, Norway, and Sweden took part. Information about status,
 availability, formats and analyses can be found at - URL:
 <http://www.hf.uio.no/tekstlab/prosjekter/SOFIE.html>
 
-\* The JRC-Acquis Multilingual Parallel Corpus - URL:
+\* **The JRC-Acquis Multilingual Parallel Corpus** - URL:
 <http://langtech.jrc.it/JRC-Acquis.html#Introduction>
