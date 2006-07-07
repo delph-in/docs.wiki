@@ -27,14 +27,8 @@
 | 16:00-16:30 | Coffee Break                                                                                                                                                                                                        |                                                                          |
 | 16:30-17:15 | *Discussion* \[<http://wiki.delph-in.net/moin/FeforPlenum/Formalism> Extensions: Discontinuous Parsing? Can it be Done Efficiently? Relational Constraints (Basic List and Maybe Set Functionality, Say)? Others?\] | Moderators: Berthold Crysmann and Stephan Oepen Scribe: Petter Haugereid |
 | 17:15-17:45 | \[wiki:FeforMRSinTranslation *Discussion* MRS in Translation and the Prospects for MRS-Based Interlinguas vs. MRS-Based Transfer\] \[<http://www.ida.liu.se/~lah/delphin/Fefor-MrsInTransl.pdf> Slides\]            | Moderator: Lars Ahrenberg Scribe: Valia Kordoni                          |
-
-\|\|17:45-18:15\|\|\[<http://www.kecl.ntt.co.jp/icl/mtg/members/sanae/pubs/hinoki-lexeed-status2006.pdf>\]
-Latest Results from the Hinoki Project at NTT\|\|Sanae Fujita & Francis
-Bond\|\|
-
-|       |                             |
-|-------|-----------------------------|
-| 19:30 | *festmiddag* (Joint Dinner) |
+| 17:45-18:15 | \[<http://www.kecl.ntt.co.jp/icl/mtg/members/sanae/pubs/hinoki-lexeed-status2006.pdf%5DLatest> Results from the Hinoki Project at NTT                                                                               | Sanae Fujita & Francis Bond                                              |
+| 19:30       | *festmiddag* (Joint Dinner)                                                                                                                                                                                         |                                                                          |
 
 ## 17-Jun
 
