@@ -61,15 +61,15 @@ Issues to be addressed:
     and verb:
     -   elision (reflected in orthography): deletion of *e*, *a*, *oi*
 
-    -   liaison: \[t\]-insertion (reflected in orthography),
-        \[z\]-insertion (not reflected)
+    -   liaison: \[t\]-insertion (sometimes reflected in orthography),
+        \[z\]-insertion (non-standard)
 
 -   Clitic climbing is found systematically in compound past tenses
     (auxiliaries *être* and *avoir*) and under some conditions with
     causative *faire* and *laisser*.
 
--   Clitic doubling in standard French is limited to the following
-    cases:
+-   Clitic doubling in standard French is limited to the following cases
+    \[none implemented\]:
     -   obligatory *les* in combination with direct object *tous* (all):
 
         -   *Je vais \[tous (\*les) massacrer, (\*les) massacrer tous\]*
@@ -81,7 +81,44 @@ Issues to be addressed:
         -   *Je vais (\*en) massacrer deux* (I will slaughter two (of
             them))
 
+    -   NP subject in combination with clitic inversion:
+        -   *A quelle heure Paul va-t-il arriver ?* (At what time will
+            Paul arrive?)
+
 -   widespread left and right dislocation with clitic realization \[not
     implemented\]
+
+### Implementation
+
+Miller and Sag (1997) established that French pronominal clitics are
+bound affixes (pre-verbal subject clitics are possibly less bound). This
+approach is not uniformly adopted in the LKB grammar, in order to
+reflect conventional French orthography. Pre-verbal clitics are analyzed
+as *lexemes* and inserted in syntax by "compounding" rules (which must
+apply lower than ordinary syntactic rules). This is made possible by the
+following hierarchy under *sign*:
+
+    gram-cat := sign.
+    lexical := sign.
+      word := lexical & gram-cat.
+      lexeme := lexical.
+    phrasal := gram-cat.
+      phrase := phrasal.
+    compound := phrasal & lexical.
+
+Post-verbal clitics are realized morphologically using inflectional
+lexical rules.
+
+Although vowel elision is correctly analyzed, the apostrophe is
+currently thrown out (not generated). The hyphen is treated as a normal
+character. Neither one of these approaches is adequate.
+
+Clitic climbing is analyzed using Abeillé, Godard, and Sag's argument
+raising analysis: temporal and causative auxiliaries systematically
+inherit all complements of the participle/infinitive (which is not
+allowed to project a VP). Currently untreated: downstairs cliticization
+with causative *faire* and "clitic trapping".
+
+Currently no analysis for any cases of clitic doubling.
 
 ## Modern Greek
