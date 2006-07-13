@@ -80,7 +80,7 @@ in the input or insert whatever was matched into the output; conversely,
 ! will not insert the corresponding property into the output, e.g. the
 sub-rule from our example above
 
-      `1per <> 1 !`
+      1per <> 1 !
 
 will have the effect of only inserting \[PERS 1\] into the output, while
 the NUM property will be omitted. When applied in backward direction, !
