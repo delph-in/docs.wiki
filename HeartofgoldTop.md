@@ -4,7 +4,8 @@
 can find \[<http://heartofgold.dfki.de/Documentation.html>
 documentation\], \[<http://heartofgold.dfki.de/Download.html>
 downloads\] and \[<http://heartofgold.dfki.de/Publications.html>
-papers\].
+papers\]. There is some additional documentation about installation and
+troubleshooting at [HogInstallation](HogInstallation).
 
 The \[<http://heartofgold.dfki.de> Heart of Gold\] is a middleware
 architecture for the integration of deep and shallow natural language
