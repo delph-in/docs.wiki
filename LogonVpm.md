@@ -65,9 +65,13 @@ prototypical mapping rule is bi-directional, there may be special cases.
 the VPM machinery provides the following operators:
 
 -   &lt;&gt; defines an equivalence mapping, i.e. operates in either
-    direction &gt;&gt; provides a forward-only mapping, i.e. in left to
-    right direction &lt;&lt; provides a backward-only mapping, i.e. in
-    right to left direction
+    direction
+
+    &gt;&gt; provides a forward-only mapping, i.e. in left to right
+    direction
+
+    &lt;&lt; provides a backward-only mapping, i.e. in right to left
+    direction
 
 By default, values are compared by subsumption (against the type
 hierarchy of the grammar, for the time being). There are variants of the
