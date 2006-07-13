@@ -22,7 +22,7 @@ Consider a grammar which records information about person and number in
 a single sortal hierarchy, with values like 1sg, 2per, et al. The
 grammar makes use of a feature PN as the home for the combined person
 and number values, and for grammar-internal reasons, PN is embedded
-below a feature PN inside of the feature structures that correspond to
+below a feature PNG inside of the feature structures that correspond to
 semantic variables in the MRS (keep in mind that MRSs are not feature
 structures, yet for each grammar there is a known bijection between the
 AVM and the MRS universes). Following is a mapping to convert the
