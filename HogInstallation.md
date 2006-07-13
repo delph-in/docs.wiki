@@ -1,6 +1,6 @@
 Here are some note about installing the HoG on different distributions.
 
-== Japanese Configuration ===
+## Japanese Configuration
 
 ### ChaSen
 
