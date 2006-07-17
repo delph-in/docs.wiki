@@ -10,7 +10,9 @@ specific to this mode of delivery. At the same time,
 \[<http://www.emmtee.net/ftp> regular source snapshots\] are available
 for public download already, although functionality may be limited (for
 the time being), and we will need to update and extend the
-documentation.
+documentation. Should you be interested in actively using LOGON
+technology at this point, we kindly encourage making contact with the
+project management (see below).
 
 # Table of Contents
 
