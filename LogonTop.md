@@ -3,10 +3,14 @@
 These pages, over time, will provide documentation on the
 \[<http://www.emmtee.net> LOGON\] machine translation infrastructure.
 The system is comprised of several independent components, each with its
-own set of parameters and quirks. While access to LOGON technology at
-present (i.e. as of October 2005) is restricted to consortium members
-and cooperating partners, we expect to release large parts of the system
-under an open-source license in the first half of 2007.
+own set of parameters and quirks. Access to LOGON technology at present
+(i.e. as of June 2006) is provided to consortium members and cooperating
+partners through CVS, and most of the available documentation is
+specific to this mode of delivery. At the same time,
+\[<http://www.emmtee.net/ftp> regular source snapshots\] are available
+for public download already, although functionality may be limited (for
+the time being), and we will need to update and extend the
+documentation.
 
 # Table of Contents
 
