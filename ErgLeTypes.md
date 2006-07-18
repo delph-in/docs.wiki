@@ -86,22 +86,6 @@ reduce table size when storing the lexicon in a relational database.
 
 ## Complete inventory of ERG lexical types
 
-|     |
-|-----|
-|     |
-
-------------------------------------------------------------------------
-
-\|\|
-
-------------------------------------------------------------------------
-
-\|\|
-
-------------------------------------------------------------------------
-
-\|\|
-
 |         |             |         |
 |---------|-------------|---------|
 | LE type | Annotations | Example |
@@ -974,16 +958,3 @@ reduce table size when storing the lexicon in a relational database.
 | pt\_-\_3dots-lft\_le    | Punct, three dots S-initial      | ... C left.                |
 | pt\_-\_dbl-hyphn\_le    | Punct, double hyphen             | B arrived -- C left.       |
 | pt\_-\_hyphn-rgt\_le    | Punct, single hyphen             | B - the winner - arrived.  |
-|                         |                                  |                            |
-
-------------------------------------------------------------------------
-
-\|\|
-
-------------------------------------------------------------------------
-
-\|\|
-
-------------------------------------------------------------------------
-
-\|\|
