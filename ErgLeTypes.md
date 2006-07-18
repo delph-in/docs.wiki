@@ -86,25 +86,9 @@ reduce table size when storing the lexicon in a relational database.
 
 ## Complete inventory of ERG lexical types
 
-|         |             |         |
-|---------|-------------|---------|
-| LE type | Annotations | Example |
-|         |             |         |
-
-------------------------------------------------------------------------
-
-\|\|
-
-------------------------------------------------------------------------
-
-\|\|
-
-------------------------------------------------------------------------
-
-\|\|
-
 |                         |                                  |                            |
 |-------------------------|----------------------------------|----------------------------|
+| LE type                 | Annotations                      | Example                    |
 | v\_-\_it\_le            | It-subj                          | It rains.                  |
 | v\_vp\_it\_le           | It-subj, Comps: VP (inf)         | It sufficed to wait.       |
 | v\_cp\_le               | Cmps S (fin, +/-Q, opt cmplzr)   | B proved (that) C won.     |
