@@ -1,4 +1,4 @@
-## ERG Lexical Types
+# ERG Lexical Types
 
 Each lexical entry in the ERG is assigned to exactly one (leaf) lexical
 type, which determines most of its properties. These leaf types
@@ -6,7 +6,7 @@ themselves inherit their properties from the full hierarchy of types
 defined in the ERG, but only the leaf types and those identified in the
 SEM-I (semantic interface) should be relevant for external applications.
 
-# Names of types
+## Names of types
 
 As of the renaming in July 2006, all leaf types have names consisting of
 three or four fields, as follows, each separated by an underscore:
@@ -84,7 +84,7 @@ necessitated by the design decision to restrict the number of attributes
 which a lexical entry can idiosyncratically constrain, in order to
 reduce table size when storing the lexicon in a relational database.
 
-# Complete inventory of ERG lexical types
+## Complete inventory of ERG lexical types
 
 |     |
 |-----|
