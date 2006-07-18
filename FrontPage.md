@@ -45,7 +45,8 @@ that active DELPH-IN users will contribute to these pages over time.
 -   \[wiki:[LogonTop](LogonTop) LOGON\]: Information about the LOGON
     machine translation infrastructure.
 
--   \[wiki:[ErgTop](ErgTop) ERG\] English Resource Grammar documentation
+-   \[wiki:[ErgTop](ErgTop) ERG\]: English Resource Grammar
+    documentation
 
 # Further Information
 
