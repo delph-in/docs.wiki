@@ -5,4 +5,6 @@ The ERG (English Resource Grammar) has its home page
 point for documentation on the grammar, including the external
 specifications needed for application development.
 
-## \[wiki:ErgLeTypes Lexical types\]
+## Lexical types
+
+\[wiki:[ErgLeTypes](ErgLeTypes) Lexical types\]
