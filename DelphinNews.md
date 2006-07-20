@@ -1,5 +1,5 @@
 -   **JUN-06** The \[wiki:[FeforTop](FeforTop) Second Annual DELPH-IN
-    Meeting\] will be held in Fefor, Norway.
+    Meeting\] was held in Fefor, Norway.
 
 -   **FEB-06** A group of ten developers of DELPH-IN resources meets for
     a focussed \[wiki:[JerezTop](JerezTop) Developers Meeting\] in Jerez
