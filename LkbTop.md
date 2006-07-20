@@ -91,6 +91,29 @@ freely downloadable include:
 -   The \[<http://www.delph-in.net/mgrg/> Modern Greek Resource
     Grammar\]: a medium-size grammar at this point (August 2005).
 
+# Projects
+
+Projects which have made extensive use of the LKB include:
+
+-   \[<http://www.emmtee.net/> LOGON\]
+
+-   \[<http://www.sciborg.org.uk> [SciBorg](/SciBorg)\]
+
+-   \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> Korean Resource
+    Grammar\]
+
+-   COGENT
+
+-   \[<http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6>
+    Robust Semantic Interpretation (ROSIE)\]
+
+-   \[<http://www.project-deepthought.net/>
+    [DeepThought](/DeepThought)\]
+
+-   VerbMobil
+
+-   ACQUILEX I and II
+
 ### Acknowledgements
 
 Work on the LKB has been supported by a number of grants and funding
