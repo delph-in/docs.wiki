@@ -102,7 +102,7 @@ Projects which have made extensive use of the LKB include:
 -   \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> Korean Resource
     Grammar\]
 
--   COGENT
+-   \[<http://www.informatics.susx.ac.uk/research/nlp/cogent/> COGENT\]
 
 -   \[<http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6>
     Robust Semantic Interpretation (ROSIE)\]
@@ -110,7 +110,7 @@ Projects which have made extensive use of the LKB include:
 -   \[<http://www.project-deepthought.net/>
     [DeepThought](/DeepThought)\]
 
--   VerbMobil
+-   \[<http://verbmobil.dfki.de/> VerbMobil\]
 
 -   ACQUILEX I and II
 
