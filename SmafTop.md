@@ -67,6 +67,20 @@ Properties of each **edge**:
 
     -   complex **rmrs** elements: following the [RmrsDtd](RmrsDtd).
 
+# SMAF/LKB
+
+-   The function parse will take SMAF XML as input directly.
+
+-   The function run-parse-server will cause the LKB to enter a socket
+    server mode. Input: SMAF XML. Output: XML containing RMRS analyses.
+    Input/output segment delimiter: CONTROL-Q.
+
+# SMAF/PET
+
+\[in progress...\]
+
+# SMAF configuration
+
 On receiving a SMAF document as input, a deep parser will map the SMAF
 object into internal data structures. The format has been designed so
 that this mapping is reasonably straightforward for specific deep parser
