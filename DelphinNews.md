@@ -7,7 +7,7 @@
     the two historic \[wiki:[PetTop](PetTop) PET\] branches, the design
     for stand-alone FSPP use and integration of conflicting tokenization
     views into \[wiki:[HeartofgoldTop](HeartofgoldTop) HoG\], as well as
-    initial rsults on harmonizing the configuration of
+    initial results on harmonizing the configuration of
     \[wiki:[PetTop](PetTop) PET\] and the \[wiki:[LkbTop](LkbTop) LKB\].
 
 -   **OCT-05** The EPSRC-funded \[<http://www.sciborg.org.uk>
