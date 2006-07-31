@@ -9,10 +9,6 @@ the LKB or PET. SMAF is an amalgamation of ideas taken from
 \[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
 incorporates RMRS XML.
 
-(Aside: what does SMAF stand for? "Sentence MAF", "Silly MAF",
-"Something-like MAF", "[SoMe](/SoMe) Annotation Format" ??? My vote goes
-to "Segment/Sentence MAF" \[bmw\])
-
 SMAF follows the principles of standoff annotation. This means that:
 
 -   the SMAF standoff document exists separately to the *primary data*
