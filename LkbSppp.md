@@ -133,7 +133,7 @@ preprocessor for the ERG. The script is called sppp and resides in the
 lkb/src/glue/ sub-directory of the DELPH-IN tree (assuming your
 installation includes source code for the LKB; see the
 [LkbInstallation](LkbInstallation) pages). Maybe start out by loading
-the ERG and making sure you understand the SPPP basic by activating the
+the ERG and making sure you understand the SPPP basics by activating the
 fake SPPP script; note that, no matter what input you parse, this script
 will always return the example XML shown above as the preprocessor
 output.
