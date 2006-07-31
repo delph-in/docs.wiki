@@ -101,6 +101,33 @@ to configure and constrain this mapping (eg. the content expected for a
 token edge sill differ to that for a pos edge will differ to that for a
 named-entity edge etc.).
 
+Sample SMAF configuration settings:
+
+    ;; PROCESSOR settings
+
+    token.[] -> edgeType='tok' tokenStr=content
+    wordForm.[] -> edgeType='morph' stem=content.stem partialTree=content.partial-tree
+    pos.[] -> edgeType='morph'
+    oscar.[] -> edgeType='tok+morph' tokenStr=content.surface
+
+    ;; GRAMMAR settings
+
+    ;; "slot" definitions
+
+    define gMap.type ()
+
+    ;; syn(sem) type
+
+    oscar.[type='compound'] -> gMap.type='n_proper_nale'
+    oscar.[type='substance'] -> gMap.type='n_proper_nale'
+    oscar.[type='element'] -> gMap.type='n_proper_nale'
+    oscar.[type='namender'] -> gMap.type='n_proper_nale'
+    oscar.[type='adjective'] -> gMap.type='adj_intrans_nale'
+
+    ;; semantics (REL + CARG)
+
+    oscar.[] -> rmrs=rmrs
+
 # SAMPLE token EDGE
 
        <edge type='token' id='t1' cfrom='0' cto='6' source='v0' target='v1'>
