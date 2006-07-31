@@ -1,9 +1,9 @@
 # Overview
 
-SMAF is the name given to the XML-input format for use with the DELPH-IN
-deep processors. A SMAF document describes a segment (generally, a
-sentence) of data packaged for input to a deep processor/parser such as
-the LKB or PET. SMAF is an amalgamation of ideas taken from
+SMAF is: the proposed XML-input format for use with the DELPH-IN deep
+processors. A SMAF document describes a segment (generally, a sentence)
+of data packaged for input to a deep processor/parser such as the LKB or
+PET. SMAF is an amalgamation of ideas taken from
 \[<http://atoll.inria.fr/perl/maf/mafhelp.html> MAF\], the HoG system
 ([HeartofgoldTop](HeartofgoldTop)), and
 \[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
@@ -128,163 +128,24 @@ Sample SMAF configuration settings:
 
     oscar.[] -> rmrs=rmrs
 
-# SAMPLE token EDGE
+# SAMPLE SMAF XML
 
-       <edge type='token' id='t1' cfrom='0' cto='6' source='v0' target='v1'>
-        <slot name='surface'>Andrew</slot>
-       </edge>
-
-Suitable content:
-
--   slot named *surface*
-
--   (slot named *weight* ???) \[should in fact all edges allow this???\]
-
-Map to:
-
--   software-component-internal token edge value
-
-# SAMPLE pos EDGE
-
-       <edge type='pos' id='p1' deps='t1' source='v0' target='v1'>
-         <slot name='weight'>0.5</slot>
-         <slot name='tagset'>CLAWS</slot>
-         <slot name='tag'>NNP</slot>
-       </edge>
-
-Suitable content:
-
--   slot *weight* \[real number\]
-
--   slot *tagset*
-
--   slot *tag*
-
-Map to:
-
--   *weight* to software-component-internal edge value
-
--   *tag* to grammar-specific type
-
-# SAMPLE named entity EDGE
-
-       <edge type='namedEntity' id='n1' cfrom='10' cto='20' source='v0' target='v1'>
-        <slot name='weight'>0.567</slot>
-        <slot name='surface'>1987 to 1997</slot>
-        <fs type='timespan'>
-           <f name='from'>
-              <fs type='point'>
-                <f name='year'>
-                  <fs type='1987'/>
-                </f>
-              </fs>
-           </f>
-           <f name='to'>
-              <fs type='point'>
-                <f name='year'>
-                  <fs type='1997'/>
-                </f>
-              </fs>
-           </f>
-         </fs>
-         <!-- OR: can we use RMRS in place of above FS? -->
-       </edge>
-
-Suitable content:
-
--   slot *weight* \[real number\]
-
--   slot *surface*
-
--   single typed FS
-
-Maps to:
-
--   *weight*, *surface* to software-component-internal data value
-
--   top type of FS to grammar-specific type
-
--   ... + individual path-value pairs of SMAF FS to grammar-specific
-    path-value pairs ???
-
--   ... could FS above equally well be RMRS ???
-
-# SAMPLE external morphosyntax EDGE
-
-       <edge type='morph' deps='t1' source='v0' target='v1'>
-        <slot name='weight'>0.5</slot>
-        <slot name='tagset'>morph</slot>
-        <slot name='reduced'>SMILE</slot>
-        <!-- plus... FS along lines of MAF? -->
-        <!-- or... RMRS encoding morpho info? -->
-       </edge>
-
-Suitable content:
-
--   slot *weight*
-
--   slot *tagset*
-
--   slot *reduced* (reduced form, generally lemms)
-
--   FS describing morphosyntactic features
-
--   ... OR RMRS describing morphosyntactic features (if applicable)
-
-Maps to:
-
--   *weight*, *reduced* to software-component-internal data values
-
--   *tagset* specifies how FS should be interpreted???
-
--   FS maps to grammar-specific type, according to *tagset*
-
--   ... OR RMRS injected at grammar-specific internal FS path ?
-
-...
-
-# Software-component-specific SMAF mappings
-
-Each deep processor implementing SMAF XML input implements a set of
-"closed" mappings, and a partially-configurable set of "open" mappings.
-The "closed" set of mappings is applicable to those aspects of SMAF
-hardwired into the SMAF spec (read DTD). The "open" set of mappings must
-be specified per edge type. Eg. \[format=TYPE:SLOT\] \*.weight,
-\*.surface, morph.reduced must map to specific internal values,
-independent of the grammar running.
-
-Specify "open" mappings in a config file such as: smaf\_config.lkb,
-smaf\_config.pet, ...
-
-# Grammar-specific SMAF mappings
-
-Each grammar must specify mappings appropriate to the type system of an
-individual grammar. Eg.
-
-    # define gMap.* mappings
-    define gMap.type ()
-    define gMap.fromYear (foo bar)
-
-    # define sMap.* mappings
-    define sFsMap.type ()
-    define sFsMap.fromYear (some path)
-    define sFsMap.morphA (some2 path2)
-
-    pos.[tag='NN' tagset='CLAWS4'] -> gMap.type=some_grammar_type
-    namedEntity.[sFsMap.type='city'] -> gMap.type=some_other_grammar_type
-    namedEntity.[sFsMap.fromYear='from.year'] ->  gType.fromYear=content.fstype
-    morph.[tagset='CLAWS5' sFsMap.morphA=fs_type='xxx'] => gMap.type=another_grammar_type
-
-\[expand me...\]
-
-Specify these mappings in a config file such as:
-smaf\_config.erg,smaf\_config.norsource, smaf\_config.jacy,
-smaf\_config.jap, ...
+    <?xml version='1.0' encoding='UTF-8'?>
+    <!DOCTYPE smaf SYSTEM 'smaf.dtd'>
+    <smaf>
+     <text>The dog barks.</text>
+     <olac:olac xmlns:olac='http://www.language-archives.org/OLAC/1.0/' xmlns='http://purl.org/dc/elements/1.1/' xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xsi:schemaLocation='http://www.language-archives.org/OLAC/1.0/ http://www.language-archives.org/OLAC/1.0/olac.xsd'>
+      <dc:identifier>s3</dc:identifier>
+      <creator>x-preprocessor 1.00</creator>
+      <created>17:05:49 7/31/2006 (UTC)</created>
+     </olac:olac>
+     <lattice init='v0' final='v3' cfrom='0' cto='14'>
+      <edge type='token' id='t1' cfrom='0' cto='3' source='v0' target='v1'>The</edge>
+      <edge type='token' id='t2' cfrom='4' cto='7' source='v1' target='v2'>dog</edge>
+      <edge type='token' id='t3' cfrom='8' cto='14' source='v2' target='v3'>barks.</edge>
+     </lattice>
+    </smaf> 
 
 # SMAF DTD
 
 See [SmafDtd](SmafDtd).
-
-# Sample SMAF Document
-
-See [SmafSample](SmafSample).
