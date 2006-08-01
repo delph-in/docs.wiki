@@ -17,6 +17,9 @@ functions in the following are within the lkb package, i.e. users need
 to make sure they are setting things up in the right package (aka
 namespace).
 
+For hooking up external tokenizers and morphological analyzers, you may
+also be intrested in SMAF (see [LkbSmaf](LkbSmaf)).
+
 # XML Examples
 
 Below is an example of the SPPP representation that might be returned
