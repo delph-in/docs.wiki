@@ -49,5 +49,5 @@ availability, formats and analyses can be found at - URL:
     translations)
 4.  availability --- we need to be able to share the data
 5.  multilinguality --- it would be nice to have exisiting translations
-6.  relevance --- the genere should be one you are interested in
+6.  relevance --- the genre should be one you are interested in
 7.  synergy --- it is nice to reuse/complement existing markup
