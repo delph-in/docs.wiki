@@ -29,6 +29,17 @@ Iceland, Norway, and Sweden took part. Information about status,
 availability, formats and analyses can be found at - URL:
 <http://www.hf.uio.no/tekstlab/prosjekter/SOFIE.html>
 
+This is not redistributable:
+
+-   "Permission to use the corpus can be given to those signing an
+    agreement that they will only use the corpus for research,
+    development and teaching. A web-form will be available soon, in the
+    meantime, contact Lars Nygaard. If you already have got a
+    permission, click here to use the corpus."
+
+Translations in other languages exist (including Japanese), which we may
+be able to get permission for.
+
 ### The JRC-Acquis Multilingual Parallel Corpus
 
 -   \- URL: <http://langtech.jrc.it/JRC-Acquis.html#Introduction>
@@ -37,9 +48,28 @@ availability, formats and analyses can be found at - URL:
 
 -   \- URL: <http://catb.org/~esr/writings/cathedral-bazaar/>
 
-### Universal Devlaration of Human Rights
+This is an early essay on Open Source. It is a little difficult (a lot
+of parentheticals and run-on sentences), but quite fun to read. It is
+about 800 sentences, which is small, but there are more essays if we
+want more data. There are several good translations (not all linked to
+the main page: e.g. a Spanish translation at
+&lt;<http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-00.html%3E>.
+It is freely available, but I (FCB) checked with the author anyway as a
+matter of courtesy and he was enthusiastic about us using it. There may
+be some clean up work involved in getting the translations aligned
+(there are several versions of the essay).
+
+### Universal Declaration of Human Rights
 
 -   \- URL: <http://www.unhchr.ch/udhr/navigate/alpha.htm>
+
+The preamble (a multi paragraph sentence) is impossible, but apart from
+that it isn't too difficult, and gets some nice universal quantifiers
+and modals. It is a little short, but there are many other declarations.
+There are 365 different translations, most of excellent quality --- the
+multilinguality is the main selling point. It is freely available. There
+is a little synergy as it is the de facto standard for testing Unicode
+fonts --- it should print nicely.
 
 ## Some criteria for choosing a corpus
 
