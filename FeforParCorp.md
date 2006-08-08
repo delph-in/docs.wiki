@@ -59,6 +59,10 @@ matter of courtesy and he was enthusiastic about us using it. There may
 be some clean up work involved in getting the translations aligned
 (there are several versions of the essay).
 
+Wikipedia has a number of links to different translations:
+<http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar> (see on the
+left) It's not a huge corpus, though. (AF)
+
 ### Universal Declaration of Human Rights
 
 -   \- URL: <http://www.unhchr.ch/udhr/navigate/alpha.htm>
