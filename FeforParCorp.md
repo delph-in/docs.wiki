@@ -61,7 +61,7 @@ be some clean up work involved in getting the translations aligned
 
 Wikipedia has a number of links to different translations:
 <http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar> (see on the
-left) It's not a huge corpus, though. (AF)
+left) (AF)
 
 ### Universal Declaration of Human Rights
 
