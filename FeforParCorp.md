@@ -85,3 +85,5 @@ fonts --- it should print nicely.
 5.  multilinguality --- it would be nice to have exisiting translations
 6.  relevance --- the genre should be one you are interested in
 7.  synergy --- it is nice to reuse/complement existing markup
+8.  diversity --- it can be interesting to experiment with a mixture of
+    corpora, of different text types
