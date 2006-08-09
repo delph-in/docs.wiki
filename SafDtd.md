@@ -10,7 +10,7 @@
     <!ATTLIST fsm   initial IDREF #IMPLIED
                     final IDREF #IMPLIED>
 
-    <!ELEMENT annot (slot*, fs*, rmrs*) >
+    <!ELEMENT annot (slot|fs|rmrs)* >
     <!ATTLIST annot id ID #REQUIRED
                     from CDATA #IMPLIED
                     to CDATA #IMPLIED
