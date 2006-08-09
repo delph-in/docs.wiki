@@ -30,7 +30,7 @@
     <!ATTLIST f name CDATA #REQUIRED>
 
     <!ENTITY % rmrs SYSTEM "rmrs.dtd">
-    #rmrs;
+    <!-- rmrs -->
 
     <!--!ELEMENT olac:olac (dc:creator?,created?,dc:identifier)-->
 
