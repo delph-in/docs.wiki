@@ -10,7 +10,7 @@
     <!ATTLIST fsm   initial IDREF #IMPLIED
                     final IDREF #IMPLIED>
 
-    <!ELEMENT annot (fs?) >
+    <!ELEMENT annot (slot*, fs*, rmrs*) >
     <!ATTLIST annot id ID #REQUIRED
                     from CDATA #IMPLIED
                     to CDATA #IMPLIED
@@ -28,6 +28,9 @@
     <!ATTLIST fs type CDATA #IMPLIED>
     <!ELEMENT f (#PCDATA|fs)* >
     <!ATTLIST f name CDATA #REQUIRED>
+
+    <!ENTITY % rmrs SYSTEM "rmrs.dtd">
+    #rmrs;
 
     <!--!ELEMENT olac:olac (dc:creator?,created?,dc:identifier)-->
 
