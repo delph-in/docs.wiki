@@ -14,7 +14,7 @@
                         cfrom CDATA #IMPLIED
                         cto CDATA #IMPLIED>
 
-    <!ELEMENT edge (slot*, fs*, rmrs*) >
+    <!ELEMENT edge (slot,fs,rmrs)* >
     <!ATTLIST edge id ID #REQUIRED
                    type CDATA #REQUIRED
                    cfrom CDATA #IMPLIED
@@ -32,7 +32,7 @@
     <!ATTLIST f name CDATA #REQUIRED>
 
     <!ENTITY % rmrs SYSTEM "rmrs.dtd">
-    #rmrs;
+    <!-- rmrs -->
 
     <!--!ELEMENT olac:olac (dc:creator?,created?,dc:identifier)-->
 
