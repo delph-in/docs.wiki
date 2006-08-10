@@ -116,17 +116,3 @@ Grammar: ERG 2006-05-24
 | \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1051.html> 1051\] | Browne tried to.                              |                |
 | \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1061.html> 1061\] | Don't bark!                                   |                |
 | \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1071.html> 1071\] | The dog arrived barking.                      |                |
-
-|      |                                 |
-|------|---------------------------------|
-| 971  | The cats found a way to bark.   |
-| 981  | The happier dog chased Browne.  |
-| 991  | There were cats in the garden.  |
-| 1001 | That dog chased Browne.         |
-| 1011 | Somebody chased Abrams.         |
-| 1021 | How happy was Abrams?           |
-| 1031 | The number five bothers Browne. |
-| 1041 | Abrams could.                   |
-| 1051 | Browne tried to.                |
-| 1061 | Don't bark!                     |
-| 1071 | The dog arrived barking.        |
