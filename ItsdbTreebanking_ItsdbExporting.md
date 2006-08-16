@@ -31,6 +31,9 @@ Possible output formats are listed below:
 -   **dependencies**---dependencies: derived, elementary dependency
     relations (reduced form of MRS);
 
+    -   print all relations with
+        (setf mrs::\*eds-include-vacuous-relations-p\* t)
+
 -   **all**---All the representations.
 
 You can set what information gets output in '.tsdbrc'
