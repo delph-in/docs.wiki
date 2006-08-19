@@ -1,8 +1,10 @@
-This page describes the transfer rules used for, among other things,
-\[wiki:[MachineTranslationTop](MachineTranslationTop) MT\] and
+This page describes the transfer rule formalism used for, among other
+things, \[wiki:[MachineTranslationTop](MachineTranslationTop) MT\] and
 \[wiki:[JacyGeneration](JacyGeneration) Generation\].
 
-# Transfer Rules
+[TableOfContents](/TableOfContents)
+
+# Basic Structure
 
 A transfer rule is a quadruple &lt;F, C, I, O&gt;, where each element is
 a partial MRS, with:
@@ -72,6 +74,31 @@ A filter makes sure no special predicates remain:
 
     mark_ditch_cf := elision_mtr &
     [ INPUT.RELS < [ PRED "~_mark$" ] > ].
+
+## Optional Rules
+
+Optional rules cause the transfer to fork. This produces one branch
+where the rule applied, and one where it didn't.
+
+They are conventionally written as rule-name-omtr and are defined as
+follows:
+
+    optional_mtr := mrs_transfer_rule &
+    [ FLAGS.OPTIONAL + ].
+
+The last rule in a set of transfer rules should be terminated. That is,
+the last rule for a word's translation should be an mtr, not an omtr. If
+this isn't done, then many spurious transfer outputs will be produced.
+
+e.g.
+
+    hoeru_v_1-bark_v_1-omtr := arg1_v_omtr &
+    [ INPUT.RELS < [ PRED "_hoeru_v_1_rel" ] >,
+     OUTPUT.RELS < [ PRED "_bark_v_1_rel" ] > ].
+
+    hoeru_v_1-roar_v_1-mtr := arg1_v_mtr &
+    [ INPUT.RELS < [ PRED "_hoeru_v_1_rel" ] >,
+     OUTPUT.RELS < [ PRED "_roar_v_1_rel" ] > ].
 
 # Interlingua
 
