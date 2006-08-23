@@ -14,4 +14,5 @@ instructions.
     pragmatic information (honorification, empathy and so on) more
     available to processing.
 
--   Jacy [LexTypes](/LexTypes): Some documentation on the lexical types.
+-   [JacyLexTypes](JacyLexTypes): Some documentation on the lexical
+    types.
