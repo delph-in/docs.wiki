@@ -128,7 +128,9 @@ login shell, try:
 In case you are installing on Windows using CygWin, the DELPHINHOME
 environment variable will need to be set in the global environment, i.e.
 somewhere in the *Properties* dialogue that you get from left-clicking
-on *My Computer* on the Windows desktop.
+on *My Computer* on the Windows desktop. Note that the DELPHINHOME path
+must not include a trailing slash (or back slash depending on your OS),
+i.e. it should be something like \~/delphin and not \~/delphin/.
 
 This much should suffice to run the LKB, but the installer also suggests
 that you set up *emacs*, the standard editor, for use with the LKB.
