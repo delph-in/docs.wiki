@@ -23,10 +23,11 @@ in order to increase robustness of HPSG grammars for various languages
 such as \[<http://www.delph-in.net/erg> English\],
 \[<http://www.dfki.de/~crysmann/gg/> German\],
 \[<http://www.delph-in.net/jacy> Japanese\],
-\[<http://www.delph-in.net/mgrg> Greek\] and Norwegian. HPSG grammars
-can be developed with the \[wiki:[LkbTop](LkbTop) LKB\], compiled to a
-binary grammar image, and at runtime executed by PET within the Heart of
-Gold.
+\[<http://www.delph-in.net/mgrg> Greek\] and
+\[<http://wiki.delph-in.net/moin/NorsourceSummary> Norwegian\]. HPSG
+grammars can be developed with the \[wiki:[LkbTop](LkbTop) LKB\],
+compiled to a binary grammar image, and at runtime executed by PET
+within the Heart of Gold.
 
 Although the focus of Heart of Gold is deep-shallow integration, the
 framework itself is generic and hence could also be used to, e.g.,
