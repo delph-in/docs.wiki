@@ -30,9 +30,8 @@ that active DELPH-IN users will contribute to these pages over time.
 -   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
     Comprised of Analyses from the ERG
 
--   \[wiki:[HeartofgoldTop](HeartofgoldTop) Hog\]: Heart of Gold ---
-    XML-based middleware for the integration of deep and shallow NLP
-    components
+-   \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\]: XML-based
+    middleware for the integration of deep and shallow NLP components
 
 -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG
 
