@@ -13,42 +13,42 @@
 | Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron                            |
 | Start date                  | 2002                                                                   |
 | Person-years to date        | 3                                                                      |
-| Source available            | \[<http://www.location>\]                                              |
+| Source available            | [NorsourceDownload](NorsourceDownload)                                 |
 | Documentation: publications | \[<http://www.ling.hf.ntnu.no/forskning/norsource/publications.html>\] |
-| Documentation online (link) | \[<http://www.location>\]                                              |
-| Online demo (link)          | \[<http://www.location>\]                                              |
-| License                     | LGPL                                                                   |
-| Version                     | 06-June-06                                                             |
+| Documentation online (link) |                                                                        |
+| Online demo (link)          |                                                                        |
+| License                     | LGPLLR                                                                 |
+| Version                     | CVS                                                                    |
 
-|                                  |             |
-|----------------------------------|------------:|
-| Number of lexical leaf types     |      Number |
-| Total number of lexical types    |      Number |
-| Number of lexical rules          |         180 |
-| Number of syntactic rules        |         181 |
-| Total number of types (no GLBs)  |      Number |
-| Lexical entries: Hand-built      | 900 + 12000 |
-| Lexical entries: External source |      70 000 |
-| Lines of TDL (excl lexicon)      |       16798 |
-| Lines of comments                |      Number |
+|                                  |       |
+|----------------------------------|------:|
+| Number of lexical leaf types     |     ? |
+| Total number of lexical types    |     ? |
+| Number of lexical rules          |    49 |
+| Number of syntactic rules        |   278 |
+| Total number of types (no GLBs)  |  3293 |
+| Lexical entries: Hand-built      |  1691 |
+| Lexical entries: External source |       |
+| Lines of TDL (excl lexicon)      | 16745 |
+| Lines of comments                |  3177 |
 
-|                            |                                      |
-|----------------------------|--------------------------------------|
-| External morphology        | no                                   |
-| Preprocessor               | Yes - inbuilt(LKB)fs                 |
-| Lexical database           | Yes                                  |
-| Unknown word mechanism     | no                                   |
-| Idioms                     | no                                   |
-|                            |                                      |
-| Test suites                | Location                             |
-| \- name:domain (items)     | mrs:semantics (107)                  |
-| Treebanks                  | \[<http://www.location>\]            |
-| Parse-ranking model        | no                                   |
-| Generation (trigger rules) | Yes                                  |
-| Realization-ranking model  | no                                   |
-| Paraphrasing rules         | no                                   |
-| SEM-I                      | no                                   |
-| Application(s)             | Text                                 |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\], Other |
-| Operating systems          | Linux/Windows/MacOS/Solaris          |
-| Notes                      |                                      |
+|                            |                                           |
+|----------------------------|-------------------------------------------|
+| External morphology        | No                                        |
+| Preprocessor               | Yes                                       |
+| Lexical database           | (not released)                            |
+| Unknown word mechanism     | Yes                                       |
+| Idioms                     | No                                        |
+|                            |                                           |
+| Test suites                |                                           |
+| \- name:domain (items)     | mrs:semantics (107)                       |
+| Treebanks                  | \[<http://www.location>\]                 |
+| Parse-ranking model        | No                                        |
+| Generation (trigger rules) | Yes                                       |
+| Realization-ranking model  | No                                        |
+| Paraphrasing rules         | No                                        |
+| SEM-I                      | No                                        |
+| Application(s)             | Text                                      |
+| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\]             |
+| Operating systems          | any for which processing engine available |
+| Notes                      |                                           |
