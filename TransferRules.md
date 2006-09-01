@@ -33,10 +33,10 @@ There is also a mysterious fifth element FLAGS, which has three subtypes
     comparison instead of a subsumsion
     -   test whereever they appear in the rule.
 
-    \- OPTIONAL: makes application of the rule optional. if the rule
-    matches, the MT system will fork
-    -   creating an instance where the rule applied and another where it
-        didn't.
+    \- OPTIONAL: has value of + or - and makes application of the rule
+    optional. if the rule matches,
+    -   the MT system will fork creating an instance where the rule
+        applied and another where it didn't.
 
 An example transfer rule (from [JaEn](/JaEn)):
 
