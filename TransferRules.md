@@ -29,6 +29,15 @@ a partial MRS, with:
 There is also a mysterious fifth element FLAGS, which has three subtypes
 (OPTIONAL, EQUAL, SUBSUME).
 
+-   \- EQUAL: takes a list of identifiers and forces an equality
+    comparison instead of a subsumsion
+    -   test whereever they appear in the rule.
+
+    \- OPTIONAL: makes application of the rule optional. if the rule
+    matches, the MT system will fork
+    -   creating an instance where the rule applied and another where it
+        didn't.
+
 An example transfer rule (from [JaEn](/JaEn)):
 
 This takes an input ep with a predicate of "\_inu\_n\_rel" (犬) and
