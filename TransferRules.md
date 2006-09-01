@@ -31,7 +31,7 @@ There is also a mysterious fifth element FLAGS, which has three subtypes
 
 -   \- EQUAL: takes a list of identifiers and forces an equality
     comparison instead of a subsumsion
-    -   test whereever they appear in the rule.
+    -   test wherever they appear in the rule.
 
     \- OPTIONAL: has value of + or - and makes application of the rule
     optional. if the rule matches,
