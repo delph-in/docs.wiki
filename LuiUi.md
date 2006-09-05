@@ -17,8 +17,14 @@ the effect of selecting the top element from that menu.
 | AVM browser | Right   | Next Unification Failure       |
 | AVM browser | Left    | Previous Unification Failure   |
 
-The LaTeX printout uses avm.sty for avms and qobitree.tex (or qtree.sty)
-for trees.
+### LaTeX Style Files
+
+The LaTeX printout uses \[<http://nlp.stanford.edu/~manning/tex/avm.sty>
+avm.sty\] for avms and
+\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qobitree/>
+qobitree.tex\] (or
+\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
+qtree.sty\]) for trees.
 
 ### Overview of Mouse Functions
 
