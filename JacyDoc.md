@@ -16,3 +16,6 @@ instructions.
 
 -   [JacyLexTypes](JacyLexTypes): Some documentation on the lexical
     types.
+
+-   [JacyLexDb](JacyLexDb): Documentation on the structure of the
+    lexicon used with the \[wiki:[LkbLexDb](/LkbLexDb) LexDB\].
