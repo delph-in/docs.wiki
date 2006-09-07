@@ -51,6 +51,30 @@ Defined in japanese/lex/su-init.sql
 
 # Lexicon Interaction with CVS
 
+-   Before updating the lexicon file lex/Jacy.rev
+
+-   \* do your normal checks
+
+-   \*\* (lkb::batch-check-lexicon)
+
+-   \*\* dump to tdl and flop
+
+-   \* optionally back up your existing lexicon
+
+-   \* dump the lexical database
+
+         jacy=# \\copy lex to japanese/lex/Jacy.rev 
+
+-   Merge using normal CVS update
+
+-   \* Check things again
+
+-   \*\* load the revisions, reindex, run the grammar etc
+
+-   \*\* dump the tdl
+
+-   Update the Jacy.rev and tdl lexicon
+
 # Set Up
 
 Set up the database as described in the
