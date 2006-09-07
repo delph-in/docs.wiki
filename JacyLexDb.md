@@ -1,6 +1,6 @@
 Jacy uses the light weight version of the lexical database
 (\[wiki:[LkbLexDbSingleUser](LkbLexDbSingleUser) Single User\] mode).
-(2006-09-06: incomplete initial documentation)
+(2006-09-06: incomplete initial documentation --- details may change)
 
 [TableOfContents](/TableOfContents)
 
@@ -52,6 +52,40 @@ Defined in japanese/lex/su-init.sql
 # Lexicon Interaction with CVS
 
 # Set Up
+
+Set up the database as described in the
+\[wiki:[LkbLexDbSingleUser](LkbLexDbSingleUser) Single User\] page, then
+load the lexicon from CVS.
+
+-   Connect to the database (normally called jacy)
+
+         psql jacy 
+
+-   Create the Databases
+
+         jacy=# \i japanese/lex/su-init.sql 
+
+    -   Load the definitions
+
+    <!-- -->
+
+         jacy=# \copy dfn from  japanese/lex/lexdb.dfn 
+
+    -   Load the lexical entries
+
+    <!-- -->
+
+         jacy=# \\copy lex from japanese/lex/Jacy.rev 
+
+-   Load Jacy and set up the **\*lexdb-params\*** through the LKB
+    Options::Set Options... menu
+
+         ((:DBNAME "jacy") (:TYPE :SINGLE-USER)) 
+
+-   Index for parsing and generation
+
+         (lkb::new-lex-key-table lkb::*lexicon*)
+         (lkb::new-semi lkb::*lexicon*)
 
 # ToDo
 
