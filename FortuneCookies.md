@@ -8,3 +8,6 @@
 
 -   "To a first approximation, all multicellular species are insects."
     --- W. Wayt Gibbs, *Scientific American* November, 2001
+
+-   "There is no such thing as bad weather, only inappriopriate
+    clothing." --- Sir Rannulph Fiennes
