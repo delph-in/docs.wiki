@@ -316,7 +316,7 @@ The main development environment for the LKB is \[<http://www.franz.com>
 Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
 CL on MacOS X and will likely compile with ease on other platforms for
 which Allegro CL and CLIM are available. Most current development
-targets Allegro CL versions 6.2 and 7.0 primarily, but older versions
+targets Allegro CL versions 8.0 and 7.0 primarily, but older versions
 back to, at least, Allegro CL and CLIM 5.0 should still work. The
 current LKB user interface is built atop CLIM (the Common-Lisp Interface
 Manager), such that graphical interactions and visualization will only
@@ -327,11 +327,11 @@ Common Lisp\], with native OS X graphics. The core of the LKB is ANSI
 Common-Lisp and is known to compile in a variety of free Lisp
 implementations, including
 
--   \[<http://openmcl.clozure.com/> OpenMCL\] on MacOS X and Linux
-    (PPC);
-
 -   \[<http://sbcl.sourceforge.net/> Steel Bank Common Lisp\] on Linux
     (x86 and PPC), possibly others;
+
+-   \[<http://openmcl.clozure.com/> OpenMCL\] on MacOS X and Linux
+    (PPC);
 
 -   \[<http://www.cons.org/cmucl/> CMUCL\] on Linux (x86) and Solaris
     (sparc), possibly others;
