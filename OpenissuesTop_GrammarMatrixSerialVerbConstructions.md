@@ -94,3 +94,8 @@ in \[wiki:[JacyTop](JacyTop) Jacy\].
     pdf\]
     \[<http://www-lab25.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/thesis.ps>
     ps\]).
+
+-   *A Computational Treatment of V-V Compounds in Japanese.* Chikara
+    Hashimoto and Francis Bond. In Proceedings of the 12th International
+    Conference on HPSG, pp.143-156. 2005 8.
+    <http://hpsg2005.di.fc.ul.pt/>
