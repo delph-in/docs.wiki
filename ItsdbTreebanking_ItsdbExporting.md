@@ -39,7 +39,7 @@ Possible output formats are listed below:
 You can set what information gets output in '.tsdbrc'
 ([ItsdbCustomization](ItsdbCustomization)).
 
-    (setf *redwoods-export-values* '(:derivation :tree :mrs :prolog))
+    (setf rsdb::*redwoods-export-values* '(:derivation :tree :mrs :prolog))
 
 **Note:** Some of these data structures may require reconstruction. In
 this case you need to have the same version of the grammar loaded (in
@@ -48,5 +48,7 @@ the LKB) that was used to parse the profile.
 **Note:** To get the cfrom/cto working in xml and dependencies you need
 to set lkb::\*characterize-p\* to non-null before you export.
 
+    (setf lkb::*characterize-p* t)
+
 Exporting can be memory intensive. Use a batch instead for large
-profiles. There is an example described on [RedwoodsTop](RedwoodsTop).
+profiles. There is an example described in [RedwoodsTop](RedwoodsTop).
