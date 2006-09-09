@@ -81,10 +81,9 @@ Now enter:
       (load "lkb/src/general/loadup") 
 
 There should be no error messages from this step. Next, request that the
-complete LKB code base be compiled within the MRS system:
+complete LKB code base be compiled (this now includes the MRS code):
 
-      (pushnew :lkb *features*)
-      (compile-system "mrs" :force t)
+      (compile-system "lkb" :force t)
 
 This compiles and loads all the LKB files that are appropriate for your
 system. There may be some warning messages from the compiler -- these
@@ -99,7 +98,7 @@ loading the LKB for the first time and every time you obtain updates to
 the LKB source tree. Once all files are compiled on your local system,
 however, it will be faster to just load the LKB code into Lisp, using:
 
-      (load-system "mrs")
+      (load-system "lkb")
 
 # Macintosh Common Lisp (MCL)
 
