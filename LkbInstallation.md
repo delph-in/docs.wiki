@@ -25,12 +25,6 @@ platforms:
 -   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode; and
 -   Macintosh OS X (10.3 or newer).
 
-Note that, on Linux, \[<http://www.openmotif.com>
-[OpenMotif](/OpenMotif)\] version 2.1 or later is required; the somewhat
-older LessTif that still ships with some Linux distributions is known to
-*not* work. You may require system administrator support when
-un-installing LessTif or adding OpenMotif to your Linux installation.
-But maybe just try the LKB first: OpenMotif is fairly common by now.
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
 version and the LKB documentation.
