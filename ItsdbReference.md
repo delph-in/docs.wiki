@@ -1,6 +1,6 @@
 # Reference
 
-[TableOf Contents](/TableOf%20Contents)
+[TableOfContents](/TableOfContents)
 
 This page include some low level information about [itsdb](/itsdb)
 ([ItsdbTop](ItsdbTop)).
