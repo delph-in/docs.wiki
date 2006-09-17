@@ -1,5 +1,14 @@
 [TableOfContents](/TableOfContents)
 
+### Parsing
+
+You can generate from a profile by selecting it, loading a gramamr and
+then doing Process--All Items.
+
+The default is to parse with the grammar loaded in the lkb/tsdb
+combination, but you can also parse with client grammars (see
+[ItsdbDistributedProcessing](ItsdbDistributedProcessing)).
+
 ### Generation
 
 You can generate from a profile with stored MRSes (by, e.g. thinning
@@ -8,13 +17,29 @@ normalize with
 
 First select the profile with MRSes as the Gold Profile (middle click).
 Then create a new profile with the same skeleton, and select it (left
-click). Set Process---Switches---generate. Then do Process--All Items.
+click). Set Process---Switches---generate. Make sure you have a grammar
+loaded that can generate. Then do Process--All Items.
 
 You can check whether the generated output includes the input parse as
 follows. Select the profile with MRSes as the Gold Profile (middle
 click), and then select the generated profile. Change the
 Compare --- Switches to Subset Comparison and Best Parse Only. Change
 Compare   --- Intersection to derivation, and select Compare --- Detail.
+
+### Transfer
+
+You can transfer (MRS to MRS translation) from a profile with stored
+MRSes.
+
+First select the profile with MRSes as the Gold Profile (middle click).
+Then create a new profile with the same skeleton, and select it (left
+click). Set Process---Switches---transfer. Make sure you have a trasnfer
+grammar loaded. Then do Process--All Items.
+
+### Translation
+
+In theory, you can translate (parse, transfer and generate) in one fell
+swoop.
 
 ### Preprocessing
 
