@@ -1,5 +1,7 @@
 # Reference
 
+[TableOf Contents](/TableOf%20Contents)
+
 This page include some low level information about [itsdb](/itsdb)
 ([ItsdbTop](ItsdbTop)).
 
@@ -23,7 +25,7 @@ Here is the structure, along with some examples of values.
 | 4:    | i-format     | Format                | none          |
 | 5:    | i-difficulty | Difficulty            | 1             |
 | 6:    | i-category   | Category              | S,XP          |
-| 7:    | i-input      | String                |               |
+| 7:    | i-input      | String                | *parse me*    |
 | 8:    | i-wf         | Well Formedness       | 0,1,2         |
 | 9:    | i-length     | String length (words) | integer       |
 | 10:   | i-comment    | Comment               |               |
@@ -42,6 +44,29 @@ In the Hinoki project, the i-comment is used to give the source of the
 utterance (definition sentence, example, other corpus), the ID in the
 source corpus, and, for definition and examples sentences, some
 information about the headword being defined or exemplified.
+
+### Output File Format
+
+It is possible to store information about desired outputs, for example
+translations. They are stored in a skeleton's **output** file.
+
+A minimal example of (Japanese) translations of the sentence shown in
+the item file format is:
+
+    1@@@@-1@-1@@エーブラズ が 働く 。@@@-1@@
+    1@@@@-1@-1@@エーブラズ が 仕事 する 。@@@-1@@
+
+|       |           |                                    |               |
+|-------|-----------|------------------------------------|---------------|
+| Field | Name      | Explanation                        | Example Value |
+| 1:    | i-id      | Item for this output specification | integer       |
+| 8:    | o-surface | Expected surface string            | string        |
+
+All the fields are described in the **relations** file found in each
+skeleton.
+
+It is possible to have multiple correct outputs (e.g., multiple
+reference translations).
 
 ## Well Formedness (i-wf)
 
