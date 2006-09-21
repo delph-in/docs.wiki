@@ -1,12 +1,16 @@
 # Norwegian Japanese Machine Translation "NoJa"
 
+These are some notes to set up a system using the
+\[wiki:[LogonTop](LogonTop) logon\] architecture for a new langauge
+pair. This is not officially supported by anyone at the moment.
+
 **Disclaimer:** These pages are meant to be helpful, but that doesn't
-mean the authors will always be prepared to helpfully answer questions.
+mean the authors will always be able to helpfully answer questions.
 [TableOfContents](/TableOfContents)
 
 # Running No/Ja
 
-We recomment you have at least 3GB of RAM. Even more memory wouldn't
+We recommend you have at least 3GB of RAM. Even more memory wouldn't
 hurt.
 
 1.  start transfer and generation in one emacs (M-x noja)
@@ -42,12 +46,16 @@ batch\] with a bit more undocumented setup.
 
 Not all of the bits have been publically released yet (2006-06-09).
 
--   get a recent LOGON CVS
+-   get a recent LOGON CVS (see [LogonInstallation](LogonInstallation))
+
     -   fulfill your licensing requirements
         -   put your ACL licence in
         -   delete any bits you shouldn't have
+
 -   add in norsource
+
 -   add in noja
+
 -   setup various files
     -   .bashrc
     -   .emacs
