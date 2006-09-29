@@ -63,6 +63,7 @@ Defined in japanese/lex/su-init.sql
 
 -   \* dump the lexical database
 
+         psql jacy
          jacy=# \copy lex to japanese/lex/Jacy.rev 
 
 -   Merge using normal CVS update
