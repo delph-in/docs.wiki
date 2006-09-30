@@ -5,4 +5,6 @@ discussion.
 
 -   Change the name to something more easily pronounced by non-TCL
     speakers.
+-   Find a user base able to appreciate the beauty and simplicity in the
+    software \_and\_ its name
 -   An undo button when treebanking.
