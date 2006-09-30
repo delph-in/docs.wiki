@@ -39,8 +39,8 @@ Note that to extract the LKB files you will need a a tool such as
 [PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
 [WinZip](/WinZip)\]
 
-1.  Download the stable version of
-    the\[<http://lingo.stanford.edu/ftp/stable/lkb_windows.zip> LKB\].
+1.  Download the current version of
+    the\[<http://lingo.stanford.edu/ftp/latest/lkb_windows.zip> LKB\].
 
 2.  Unzip it into a suitable folder. This will create a folder called
     windows containing a variety of files including lkb.exe.
@@ -59,8 +59,7 @@ Note that to extract the LKB files you will need a a tool such as
 
 If you have problems, see the more detailed instructions below. To write
 your own grammars or modify the existing ones, we recommend emacs: see
-[LkbEmacs](LkbEmacs). You may also wish to upgrade your LKB to the
-latest version (see below).
+[LkbEmacs](LkbEmacs).
 
 # Automated Installation
 
