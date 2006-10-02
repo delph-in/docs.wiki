@@ -8,3 +8,5 @@ discussion.
 -   Find a user base able to appreciate the beauty and simplicity in the
     software \_and\_ its name
 -   An undo button when treebanking.
+-   A way to create a skeleton from within the UI, rather than copying
+    files around in directories.
