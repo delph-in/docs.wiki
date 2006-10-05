@@ -35,12 +35,17 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 -   To save MRSes when you export (recommended for thinning exports)
 
-{{{(setf tsdb::\*redwoods-semantix-hook\* "mrs::get-mrs-string") }}} \*
-Maximum number of (passive) edges used when parsing
+{{{(setf tsdb::\*redwoods-semantix-hook\* "mrs::get-mrs-string") }}}
+
+-   Maximum number of (passive) edges used when parsing
+
+<!-- -->
 
     (setf *tsdb-maximal-number-of-edges* 10000) 
 
-\* Maximum number of detailed results saved (derivation trees etc.)
+-   Maximum number of detailed results saved (derivation trees etc.)
+
+<!-- -->
 
     (setf *tsdb-maximal-number-of-results* 1000)
 
