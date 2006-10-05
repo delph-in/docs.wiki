@@ -105,3 +105,40 @@ overgeneration, respectively:
     -   list test items (plus relevant properties) that are tagged
         ill-formed but accepted by the parser (i.e. were assigned at
         least one analysis).
+
+## How to make a new Skeleton
+
+-   Make an **item** file
+
+-   Make a new sub-directory with the **item** and **relations** files
+    in it
+
+-   Add the skeleton to **skeletons/Index.lisp**
+
+<!-- -->
+
+      ((:path . "newtest") (:content . "example test suite"))
+
+### How to make an item file
+
+Make a quick perl script.
+
+You can use itsdb to make the item file:
+
+-   Create a text file with the sentences (one per line), e.g.
+    **newtest**
+
+    -   Make sure the encoding is what you want it to be (utf-8 is
+        recommended)
+
+-   Import the items in the testsuite using itsdb
+
+<!-- -->
+
+       file > import > test items
+       in-path/newtest
+       out-dir/newtest
+
+This makes a directory (**out-dir/newtest**) with an **item** file (with
+default results for the fields, and numbering starting from 0 or 1) and
+a **relations** file.
