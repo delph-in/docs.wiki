@@ -10,3 +10,7 @@ discussion.
 -   An undo button when treebanking.
 -   A way to create a skeleton from within the UI, rather than copying
     files around in directories.
+-   Check the Relations file in Skeletons when the Skeletons root is set
+    and give a user-friendly error message when it is out of date.
+    Indeed, the fine system could even offer to update it to the current
+    version.
