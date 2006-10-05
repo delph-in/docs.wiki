@@ -53,8 +53,8 @@ translations. They are stored in a skeleton's **output** file.
 A minimal example of (Japanese) translations of the sentence shown in
 the item file format is:
 
-    1@@@@-1@-1@@エーブラズ が 働く 。@@@-1@@
-    1@@@@-1@-1@@エーブラズ が 仕事 する 。@@@-1@@
+    1@@@@-1@-1@@エーブラムズ が 働く 。@@@-1@@
+    1@@@@-1@-1@@エーブラムズ が 仕事 する 。@@@-1@@
 
 |       |           |                                    |               |
 |-------|-----------|------------------------------------|---------------|
