@@ -2,8 +2,9 @@
 
 [TableOfContents](/TableOfContents)
 
-This page include some low level information about [itsdb](/itsdb)
-([ItsdbTop](ItsdbTop)).
+This page includes some low level information about [itsdb](/itsdb)
+([ItsdbTop](ItsdbTop)). You may also be interested in
+[ItsdbCustomization](ItsdbCustomization).
 
 ## tsdb database format
 
