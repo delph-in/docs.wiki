@@ -2,7 +2,7 @@
 
 ### Parsing
 
-You can generate from a profile by selecting it, loading a gramamr and
+You can generate from a profile by selecting it, loading a grammar and
 then doing Process--All Items.
 
 The default is to parse with the grammar loaded in the lkb/tsdb
