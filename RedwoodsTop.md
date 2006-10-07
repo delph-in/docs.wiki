@@ -117,16 +117,12 @@ export
 
 -   derivation tree: primary, labeled in terms of grammar-internal
     identifiers;
-
 -   phrase structure tree: derived, labeled using a set of abbreviatory
     symbols;
-
 -   attibute value matrix: derived, the full HPSG sign, including all
     daughters;
-
--   MRS: derived, in two flavours (raw' and indexed'), meaning
+-   MRS: derived, in two flavours ('raw' and 'indexed'), meaning
     representation;
-
 -   dependencies: derived, elementary dependency relations (reduced form
     of MRS).
 
