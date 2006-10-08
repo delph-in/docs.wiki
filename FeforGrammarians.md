@@ -78,6 +78,6 @@ suites.
 | MGRG          | Greek (Gr)              | \[wiki:[MgrgSummary](MgrgSummary) Summary\]             |                                                               |                |     |
 | MSG           | Spanish (Es)            |                                                         | \[<http://www.upf.edu/pdi/iula/nuria.bel/MSG/MSG.html> home\] |                |     |
 | KRG           | Korean (Ko)             |                                                         | \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> KRG\]     |                |     |
-| BiTSE         | Swedish/English (Sw/En) |                                                         | \[<http://www.ida.liu.se/~sarst/bitse> BiTSE\]                | LGPL-LR        |     |
+| BiTSE         | Swedish/English (Sw/En) | \[wiki:[BitseSummary](BitseSummary) Summary\]           | \[<http://www.ida.liu.se/~sarst/bitse> BiTSE\]                | LGPL-LR        |     |
 
 ------------------------------------------------------------------------
