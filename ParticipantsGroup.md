@@ -61,6 +61,8 @@ interfere with access control.
 
     -   (declined)
 
+-   [ShaunaEggers](/ShaunaEggers)
+
 -   [LivEllingsen](/LivEllingsen)
 
     -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
