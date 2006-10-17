@@ -23,7 +23,7 @@ platforms:
 -   Linux (x86, AMD64, and EM64T; glibc version 2.3) in 32- and 64-bit
     mode; and
 -   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode; and
--   Macintosh OS X (10.3 or newer).
+-   Macintosh OS X (powerpc; 10.3 or newer).
 
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
@@ -316,7 +316,8 @@ Manager), such that graphical interactions and visualization will only
 be available with Allegro CLIM; there is partial support for
 \[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM. The
 Macintosh binary is built using \[<http://www.digitool.com> Macintosh
-Common Lisp\], with native OS X graphics. The core of the LKB is ANSI
+Common Lisp\], with native OS X graphics; note that this only runs on
+PowerPC-based platforms, not the newer x86. The core of the LKB is ANSI
 Common-Lisp and is known to compile in a variety of free Lisp
 implementations, including
 
