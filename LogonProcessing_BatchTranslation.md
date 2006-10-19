@@ -1,5 +1,3 @@
-[TableOfContents](/TableOfContents)
-
 # Overview
 
 As is documented in the LOGON EAMT 2005 article (Oepen, et al., 2005),
