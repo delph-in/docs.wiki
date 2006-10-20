@@ -70,4 +70,8 @@ resolve ambiguity, scoring 99.44% accuracy.
 All the details are reported this
 \[<http://www.di.fc.ul.pt/tech-reports/03-4.pdf> working paper\].
 
-## Modern Greek ston/stin/sto
+## Modern Greek
+
+You can find a detailed description of our approach in the documentation
+of the Modern Greek Resource Grammar at
+\[<http://www.delph-in.net/mgrg/>\]
