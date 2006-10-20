@@ -121,7 +121,8 @@
 There are three kinds of packing: retro-active, pro-active and
 equi-active. Turn all three on with -packing=7 (0111).
 
-There are two kinds of unpacking: exhaustive, selective. Exhaustive
-unpacking is the default. Turn on selective unpacking with -packing=15.
-Note: -nsolutions must be set to &gt;0 when using selective unpacking.
-Read [PetSelectiveUnpacking](PetSelectiveUnpacking) for more details.
+There are two kinds of unpacking (only for the SVN version as of
+2006-10-20): exhaustive, selective. Exhaustive unpacking is the default.
+Turn on selective unpacking with -packing=15. Note: -nsolutions must be
+set to &gt;0 when using selective unpacking. Read
+[PetSelectiveUnpacking](PetSelectiveUnpacking) for more details.
