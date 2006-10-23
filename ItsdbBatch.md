@@ -59,7 +59,21 @@ to write scores et al. In late 2006, it is suggested that people should
 use the LOGON tree for parse selection experiments. It also includes
 suitable TADM (and SVM) binaries.
 
-See also the note on memory requirements toward the bottom of
+## Memory Use
+
+Batch processing is much faster for some tasks (e.g. automatic treebank
+updates and normalization).
+
+However, some task remain challenging. See the note on memory
+requirements for exporting toward the bottom of
 [RedwoodsTop](RedwoodsTop). In the Hinoki project, we are now forced to
 use a 64 bit machine to export, as we often run out of memory with the
 32 bit lisp.
+
+## Customization
+
+You can discover which function calls to use by tracing them while using
+the podium. For example, in the \*common-lisp\* buffer type
+:trace tsdb::browse-trees then run the sequence of commands you want to
+batch from the menus and look at the output in the buffer. This can then
+be converted into a script.
