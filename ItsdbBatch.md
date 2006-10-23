@@ -41,8 +41,10 @@ It is called as follows, to export a single profile:
 
       ./export redwoods/jun-04/vm6/04-06-11
 
-There are other batch scripts in the logon build. In the top directory
-are scripts for parsing, generating and transfering.
+There are other batch scripts in the
+\[<http://www.emmtee.net/ftp/builds> LOGON builds\]. In the top
+directory are scripts for parsing, generating and transfering. See the
+[LogonProcessing](LogonProcessing) for further instructions.
 
 There are more scripts under lingo/redwoods/ for training stochastic
 models.
