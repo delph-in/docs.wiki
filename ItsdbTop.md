@@ -24,6 +24,8 @@ invoke [itsdb](/itsdb) if you've installed the system this way:
 
 \* [ItsdbTreebanking](ItsdbTreebanking)
 
+\* \[wiki:[ItsdbBatch](ItsdbBatch) Batch Processing\]
+
 \* [ItsdbCustomization](ItsdbCustomization)
 
 \* [ItsdbReference](ItsdbReference)
@@ -42,3 +44,7 @@ should be ouptut in the \*common-lisp\* buffer.
 Note, if you have too many results stored, then this will be either very
 slow, or crash. You should only really do it for profiles with 1 or 2
 results per item.
+
+## Misc
+
+There is a macro for writing [itsdb](/itsdb) in the wiki: \[\[itsdb\]\].
