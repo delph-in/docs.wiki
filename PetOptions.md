@@ -4,114 +4,90 @@
 
 # cheap Command-Line Options
 
--nsolutions\[=n\]::
-
+\`-nsolutions\[=n\]\`  
 -   find best n only, 1 if n is not given
 
--verbose\[=n\]::
-
+\`-verbose\[=n\]\`  
 -   set verbosity level to n
 
--limit=n::
-
+\`-limit=n\`  
 -   maximum number of passive edges
 
--memlimit=n::
-
+\`-memlimit=n\`  
 -   maximum amount of fs memory (in MB)
 
--no-shrink-mem::
-
+\`-no-shrink-mem\`  
 -   don't shrink process size after huge items
 
--packing\[=n\]::
-
+\`-packing\[=n\]\`  
 -   set packing to n (bit coded; default: 7)
 
--qc-unif=n::
-
+\`-qc-unif=n\`  
 -   use only top n quickcheck paths (unification)
 
--qc-subs=n::
-
+\`-qc-subs=n\`  
 -   use only top n quickcheck paths (subsumption)
 
--yy::
-
+\`-yy\`  
 -   YY input mode (highly experimental)
 
--default-les::
-
+\`-default-les\`  
 -   enable use of default lexical entries
 
--mrs\[=mode\]::
+\`-mrs\[=mode\]\`  
+-   compute MRS semantics (in specified mode).
 
--   compute MRS semantics (in specified mode) modes are mrs (default);
-    rmrs (rmrs as text); xml (rmrs as xml)
+    Modes are **mrs**: MRS as text (default); **mrx**: MRS as xml;
 
--no-filter::
+    **rmrs**: MRS as text; **xml**: RMRS as xml
 
+\`-no-filter\`  
 -   disable rule filter
 
--no-chart-man::
-
+\`-no-chart-man\`  
 -   disable chart manipulation
 
--no-online-morph::
-
+\`-no-online-morph\`  
 -   disable online morphology
 
--no-fullform-morph::
-
+\`-no-fullform-morph\`  
 -   disable full form morphology
 
--no-hyper::
-
+\`-no-hyper\`  
 -   disable hyper-active parsing
 
--tsdb\[=n\]::
-
+\`-tsdb\[=n\]\`  
 -   enable \[incr tsdb()\] slave mode (protocol version = n)
 
--no-derivation::
-
+\`-no-derivation\`  
 -   disable output of derivations
 
--rulestats::
-
+\`-rulestats\`  
 -   enable tsdb output of rule statistics
 
--key=n::
-
+\`-key=n\`  
 -   select key mode (0=key-driven, 1=l-r, 2=r-l, 3=head-driven)
 
--comment-passthrough\[=1\]::
-
+\`-comment-passthrough\[=1\]\`  
 -   allow input comments (-1 to suppress output) comments are marked by
     a "\#" or "//" at the start of a line
 
--server\[=n\]::
-
+\`-server\[=n\]\`  
 -   go into server mode, bind to port \`n' (default: 4711)
 
--lattice::
-
+\`-lattice\`  
 -   word lattice parsing
 
--interactive-online-morph::
-
+\`-interactive-online-morph\`  
 -   morphology only
 
--compute-qc\[=file\]::
-
+\`-compute-qc\[=file\]\`  
 -   compute quickcheck paths (output to file, default /tmp/qc.tdl)
 
--failure-print::
-
+\`-failure-print\`  
 -   print failure paths
 
--log=\[+\]file::
-
+\`-log=\[+\]file\`  
 -   log server mode activity to file' (+' appends)
 
 ## More Detailed Information
