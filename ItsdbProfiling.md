@@ -9,11 +9,15 @@ The default is to parse with the grammar loaded in the lkb/tsdb
 combination, but you can also parse with client grammars (see
 [ItsdbDistributedProcessing](ItsdbDistributedProcessing)).
 
+You can store MRSs when you parse with either
+(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string") or by
+selecting **Process\|Switches\|write 'mrs' Field**.
+
 ### Generation
 
 You can generate from a profile with stored MRSes (by, e.g. thinning
 normalize with
-(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string").
+(setf tsdb::\*redwoods-semantix-hook\* "mrs::get-mrs-string").
 
 First select the profile with MRSes as the Gold Profile (middle click).
 Then create a new profile with the same skeleton, and select it (left
