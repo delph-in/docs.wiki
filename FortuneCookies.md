@@ -11,3 +11,10 @@
 
 -   "There is no such thing as bad weather, only inappriopriate
     clothing." --- Sir Rannulph Fiennes
+
+-   "Be alert. The world could use more lerts."
+
+-   "You rush the miracle man, you get rotten miracles" --- Miracle Max
+
+-   "You keep using that word. I do not think it means what you think it
+    means." --- Inigo Montoya
