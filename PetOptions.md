@@ -90,6 +90,21 @@
 \`-log=\[+\]file\`  
 -   log server mode activity to file' (+' appends)
 
+\`-tsdbdump directory\`  
+-   write incr\[tsdb\] item, result and parse files to directory
+
+\`-jxchgdump directory\`  
+-   write jxchg/approximation chart files to directory
+
+\`-partial\`  
+-   print partial results in case of parse failure
+
+\`-results=n\`  
+-   print at most n (full) results
+
+\`-tok=(string\|yy\|yy\_counts\|xml\|xml\_counts)\`  
+-   select input method (default string)
+
 ## More Detailed Information
 
 ### Packing and Unpacking
