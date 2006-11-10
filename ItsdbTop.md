@@ -16,6 +16,8 @@ invoke [itsdb](/itsdb) if you've installed the system this way:
        M-x lkb RET
        M-x itsdb RET
 
+\* [ItsdbProfileManipulation](ItsdbProfileManipulation)
+
 \* [ItsdbProfiling](ItsdbProfiling)
 
 -   \- [ItsdbDistributedProcessing](ItsdbDistributedProcessing)
