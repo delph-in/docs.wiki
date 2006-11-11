@@ -83,7 +83,7 @@ binaries for Linux (x86 and AMD64), combined with pre-compiled versions
 of other tools (e.g. PET, TADM, and SVMlight) for these platforms.
 
 While for the time being there is no installer script, grab at least the
-files logon\_general.tgz' and logon\_linux\_x86\_32.tgz\`. For AMD64
+files logon\_general.tgz and logon\_linux\_x86\_32.tgz. For AMD64
 platforms, also add the archive logon\_linux\_x86\_64.tgz (but note that
 the 32-bit binaries are also required). When unpacked, these archives
 will create a LOGON source tree near-identical to what can be retrieved
