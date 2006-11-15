@@ -39,7 +39,7 @@ Possible output formats are listed below:
 You can set what information gets output in '.tsdbrc'
 ([ItsdbCustomization](ItsdbCustomization)).
 
-    (setf rsdb::*redwoods-export-values* '(:derivation :tree :mrs :prolog))
+    (setf tsdb::*redwoods-export-values* '(:derivation :tree :mrs :prolog))
 
 **Note:** Some of these data structures may require reconstruction. In
 this case you need to have the same version of the grammar loaded (in
