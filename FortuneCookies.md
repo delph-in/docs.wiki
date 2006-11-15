@@ -18,3 +18,6 @@
 
 -   "You keep using that word. I do not think it means what you think it
     means." --- Inigo Montoya
+
+-   "What is the sound of one hand clapping?" "A noun phrase." --- Wendy
+    Bannister
