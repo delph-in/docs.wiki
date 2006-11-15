@@ -1,3 +1,5 @@
+[TableOfContents](/TableOfContents)
+
 # Overview
 
 The PET system for efficient processing of unification-based grammars is
@@ -9,36 +11,16 @@ environment and produces identical results. In a nutshell, PET can be
 viewed as a high-efficiency batch processing and application delivery
 engine, while the LKB mainly targets interactive grammar development.
 
-PET was originally developed by [UlrichCallmeier](/UlrichCallmeier) at
-DFKI GmbH and Saarland University, and some of its design is documented
-in his \[<http://www.coli.uni-sb.de/~uc/thesis/thesis.pdf> 2001 MSc
-thesis\]. The software subsequently served to build a commercial email
-auto response product (by YY Technologies, Mountain View, CA), ported to
-Windows NT, generally \`hardened' (eliminating memory leakage,
-increasing robustness to exceptional situations, et al.), and extended
-in functionality and interfaces (including UniCode support, unknown word
-support, server and API library modes, lattice input, and initial MRS
-support); most of this work was done by Ulrich with help from
-[StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer) (of DFKI).
-As part of the EU-funded \[<http://www.project-deepthought.net/> Deep
-Thought\] project, Ulrich and Stephan later added support for
-subsumption-based ambiguity factoring (giving a significant improvement
-in parsing efficiency for long inputs), facilities to rank alternate
-parses according to a statistical (Maximum Entropy) parse selection
-model (which, typically, one would obtain using the
-\[<http://www.delph-in.net/redwoods> Redwoods\] tools and a
-hand-constructed treebank), and the ability to compile in the
-(Common-Lisp) MRS code base also used in the LKB, thus enabling output
-of (R)MRSs in various standard formats.
+Some features of PET include:
 
-Towards the end of 2003, Ulrich retired from active PET development, and
-Bernd has since been the main developer (with occasional help from
-others, specifically [FrederikFouvry](FrederikFouvry) of Saarland
-University and Stephan). PET has seen a range of substantial additions
-in functionality since, including the ability to add (leaf) types at
-run-time, output fragmentary analysis hypotheses in case of parse
-failures, and an XML-based input format that generalizes the
-lattice-oriented YY input mode.
+-   \- unknown word support, adding (leaf) types at run-time -
+    subsumption-based ambiguity factoring (giving a significant
+    improvement in parsing efficiency for long inputs) - parse ranking
+    according to a statistical parse selection model - compilation of
+    the (Common-Lisp) MRS LKB code base, enabling output of (R)MRSs -
+    output of fragmentary analysis hypotheses in case of parse
+    failures - lattice input (yy-mode) - a variety of XML-based input
+    formats that generalize the lattice-oriented YY input mode
 
 # Obtaining PET
 
@@ -170,80 +152,40 @@ linux-distro. The above SuSE 9.3 setting also works under Ubuntu 5.10
 with kernel &gt;= 2.6.10 and has been tested on an IBM Thinkpad T42 and
 a Dell Precision 4100.
 
-# PET Bugs
+# History
 
--   PET 0.99.11 + ECL 0.9h Compiler Warnings (GCC 4.0.2, Ubuntu 5.10)
+PET was originally developed by [UlrichCallmeier](/UlrichCallmeier) at
+DFKI GmbH and Saarland University, and some of its design is documented
+in his \[<http://www.coli.uni-sb.de/~uc/thesis/thesis.pdf> 2001 MSc
+thesis\]. The software subsequently served to build a commercial email
+auto response product (by YY Technologies, Mountain View, CA), ported to
+Windows NT, generally \`hardened' (eliminating memory leakage,
+increasing robustness to exceptional situations, et al.), and extended
+in functionality and interfaces (including UniCode support, unknown word
+support, server and API library modes, lattice input, and initial MRS
+support); most of this work was done by Ulrich with help from
+[StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer) (of DFKI).
+As part of the EU-funded \[<http://www.project-deepthought.net/> Deep
+Thought\] project, Ulrich and Stephan later added support for
+subsumption-based ambiguity factoring (giving a significant improvement
+in parsing efficiency for long inputs), facilities to rank alternate
+parses according to a statistical (Maximum Entropy) parse selection
+model (which, typically, one would obtain using the
+\[<http://www.delph-in.net/redwoods> Redwoods\] tools and a
+hand-constructed treebank), and the ability to compile in the
+(Common-Lisp) MRS code base also used in the LKB, thus enabling output
+of (R)MRSs in various standard formats.
 
-32-bit machine
+Towards the end of 2003, Ulrich retired from active PET development, and
+Bernd has since been the main developer (with occasional help from
+others, specifically [FrederikFouvry](FrederikFouvry) of Saarland
+University and Stephan). PET has seen a range of substantial additions
+in functionality since, including the ability to add (leaf) types at
+run-time, output fragmentary analysis hypotheses in case of parse
+failures, and an XML-based input format that generalizes the
+lattice-oriented YY input mode.
 
-    dag-tomabechi.cpp: In function ‘void dag_print_rec_safe(FILE*, dag_node*, int, bool, int)’:
-    dag-tomabechi.cpp:1573: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
-    dag-tomabechi.cpp:1574: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
-    dag-tomabechi.cpp: In function ‘dag_node* dag_expand_rec(dag_node*)’:
-    dag-tomabechi.cpp:1710: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
-    dag-tomabechi.cpp: In function ‘bool dag_valid_rec(dag_node*)’:
-    dag-tomabechi.cpp:1744: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
-    dag-tomabechi.cpp:1752: warning: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘long int’
-    dag-tomabechi.cpp:1769: warning: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘long int’
-
-    petmrs.c: In function ‘ecl_decode_string’:
-    petmrs.c:36: warning: pointer targets in return differ in signedness
-
-64-bit machine
-
-    flop.cpp: In function ‘void mem_checkpoint(char*)’:
-    flop.cpp:72: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘long unsigned int’
-    flop.cpp:72: 警告: format ‘%d’ expects type ‘int’, but argument 4 has type ‘long unsigned int’
-
-    full-form.cpp: In function ‘void read_morph(std::string)’:
-    full-form.cpp:202: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
-
-    ../common/chunk-alloc.cpp: In member function ‘void chunk_allocator::print_check()’:
-    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 2 has type ‘size_t’
-    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    ../common/chunk-alloc.cpp: In member function ‘void* chunk_allocator::_core_alloc(int)’:
-    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 5 has type ‘size_t’
-    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 6 has type ‘size_t’
-    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
-
-    morph.cpp: In member function ‘void morph_lettersets::print(FILE*)’:
-    morph.cpp:502: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    morph.cpp: In member function ‘void morph_subrule::print(FILE*)’:
-    morph.cpp:600: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    morph.cpp: In member function ‘void trie_node::print(FILE*, int)’:
-    morph.cpp:674: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    morph.cpp: In member function ‘void morph_trie::print(FILE*)’:
-    morph.cpp:852: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    morph.cpp: In member function ‘void tMorphAnalyzer::print(FILE*)’:
-    morph.cpp:1022: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-
-    dag-tomabechi.cpp: In function ‘void dag_print_rec_safe(FILE*, dag_node*, int, bool, int)’:
-    dag-tomabechi.cpp:1573: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    dag-tomabechi.cpp:1574: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    dag-tomabechi.cpp: In function ‘dag_node* dag_expand_rec(dag_node*)’:
-    dag-tomabechi.cpp:1710: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    dag-tomabechi.cpp: In function ‘bool dag_valid_rec(dag_node*)’:
-    dag-tomabechi.cpp:1744: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    dag-tomabechi.cpp:1752: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    dag-tomabechi.cpp:1769: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
-
-    qc.cpp:88: 警告: format ‘%d’ expects type ‘int’, but argument 6 has type ‘size_t’
-    qc.cpp:102: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
-    qc.cpp:105: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
-    qc.cpp:140: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
-    qc.cpp: In function ‘void compute_qc_sets(FILE*, const char*, std::map<list_int*, int, list_int_compare, std::allocator<std::pair<list_int* const, int> > >&, double)’:
-    qc.cpp:211: 警告: format ‘%d’ expects type ‘int’, but argument 3 has type ‘size_t’
-    qc.cpp:313: 警告: format ‘%d’ expects type ‘int’, but argument 4 has type ‘size_t’
-
-    ../common/chunk-alloc.cpp: In member function ‘void chunk_allocator::print_check()’:
-    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 2 has type ‘size_t’
-    ../common/chunk-alloc.cpp:139: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    ../common/chunk-alloc.cpp: In member function ‘void* chunk_allocator::_core_alloc(int)’:
-    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 5 has type ‘size_t’
-    ../common/chunk-alloc.cpp:288: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 6 has type ‘size_t’
-    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 3 has type ‘size_t’
-    ../common/chunk-alloc.cpp:312: 警告: format ‘%x’ expects type ‘unsigned int’, but argument 4 has type ‘size_t’
-
--   Can't find ecl.h on some 64-bit machines
--   Can't find LKB source on some 64-bit machines
+In 2006 [YiZhang](YiZhang) (Saarland University) added the ability to do
+\[wiki:[PetSelectiveUnpacking](PetSelectiveUnpacking) selective
+unpacking\], greatly decreasing the memory consumption for n-best
+parsing.
