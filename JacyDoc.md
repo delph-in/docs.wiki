@@ -19,3 +19,6 @@ instructions.
 
 -   [JacyLexDb](JacyLexDb): Documentation on the structure of the
     lexicon used with the \[wiki:[LkbLexDb](/LkbLexDb) LexDB\].
+
+-   [JacyPerformance](JacyPerformance): Documentation on how to improve
+    the grammar's performance.
