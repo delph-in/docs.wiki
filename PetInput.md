@@ -52,6 +52,10 @@ recognizer) into the parser.
 There are at least three existing descriptions of YY input mode that we
 should merge into one for this page. Here is mine (oe, 06/10/04).
 
+In this example, the words are shown on seperate lines for clarity. In
+the actual input, each line is a seperate utterence, so the words must
+all be on the same line with a trailing carriage return.
+
       (42, 0, 1, 1, "This" "This", 0, "null", "DD1" 1.00)
       (43, 1, 2, 1, "FAQ" "FAQ", 0, "null", "NP1" 1.00)
       (44, 2, 3, 1, "will" "will", 0, "null", "VM" 1.00)
@@ -71,9 +75,9 @@ all of this i can feed into PET as follows
 
       cheap -yy -packing -verbose=4 -default-les english.grm
 
-where -yy turns on the partial chart input mode, we virtually always use
-packing nowadays, we want some verbosity of output, and we enable the
-use of default lexical entries for unknown tokens.
+where -yy or -tok=yy turns on the partial chart input mode, we virtually
+always use packing nowadays, we want some verbosity of output, and we
+enable the use of default lexical entries for unknown tokens.
 
 each token in the above example has the following format:
 
