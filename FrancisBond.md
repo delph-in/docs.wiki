@@ -1,16 +1,10 @@
 ## Francis Bond
 
-I am a researcher at the \[<http://www.kecl.ntt.co.jp/> NTT
-Communication Science Laboratories\], in particular the
-\[<http://www.kecl.ntt.co.jp/icl/mtg> Natural Language Research Group\],
-who host my \[<http://www.kecl.ntt.co.jp/icl/mtg/members/bond> main
-homepage\].
+I am a researcher at the \[<http://www2.nict.go.jp/x/x161/en/index.html>
+NICT Computational Linguistics Group\].
 
-We have a small \[wiki:[DelphinNtt](DelphinNtt) local page\] describing
-what we are doing within DELPH-IN,
-
-Email: [MailTo(bond AT SPAMFREE cslab DOT kecl DOT ntt DOT co DOT
-jp)](/MailTo%28bond%20AT%20SPAMFREE%20cslab%20DOT%20kecl%20DOT%20ntt%20DOT%20co%20DOT%20jp%29)
+Email: [MailTo(bond AT SPAMFREE ieee DOT
+org)](/MailTo%28bond%20AT%20SPAMFREE%20ieee%20DOT%20org%29)
 
 ...
 
