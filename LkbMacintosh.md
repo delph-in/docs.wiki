@@ -1,3 +1,27 @@
+# Running recent versions of the LKB on MacOS
+
+Currently (December 2006) there is no binary distribution of the LKB for
+MacOS in the "latest" tree. This is because the LKB developers don't
+have a Lisp licence for the Mac that would allow them to redistribute
+the binary.
+
+One way to run LKB on the Mac is to buy your own Lisp licence and
+compile from source. (But I have not tried this myself, perhaps someone
+can confirm it.)
+
+If you have an Intel Mac with lots of memory, you have another
+alternative. First, install Windows on the Mac using
+\[<http://www.parallels.com/en/products/desktop/> Parallels Desktop\].
+This will let you run a virtual Windows machine in a window on your
+running MacOS system. Then you can install the Windows binary of LKB
+into Parallels. This seems to work flawlessly and quite efficiently. One
+caveat is that the virtual Windows machine will want to allocate its own
+chunk of memory when it is started, in order to emulate physical memory
+for Windows. You can control how much memory you want it to take; 512 MB
+has worked well for me. But of course this means that Parallels will use
+a bit over 512 MB on your computer, i.e. you'd better have 1 GB or more
+of physical memory if you want to do this.
+
 # Differences from the LKB Documentation
 
 On the Macintosh, the LKB does not use CLIM for graphics but instead
