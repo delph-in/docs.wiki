@@ -63,23 +63,21 @@ create these before proceeding (see
 <!-- -->
 
     erg=> select * from dfn;
-     mode | slot  |   field    |               path               |    type
-    ------+-------+------------+----------------------------------+-------------
-     erg  | id    | name          |                                  | symbol
-     erg  | orth  | orthography   |                                  | string-list
-     erg  | unifs | alt2key       | (synsem lkeys alt2keyrel pred)   | mixed
-     erg  | unifs | altkey        | (synsem lkeys altkeyrel pred)    | mixed
-     erg  | unifs | altkeytag     | (synsem lkeys altkeyrel carg)    | string
-     erg  | unifs | compkey       | (synsem lkeys --compkey)         | symbol
-     erg  | unifs | keyrel        | (synsem lkeys keyrel pred)       | mixed
-     erg  | unifs | keytag        | (synsem lkeys keyrel carg)       | string
-     erg  | unifs | ocompkey      | (synsem lkeys --ocompkey)        | symbol
-     erg  | unifs | orthography   | (stem)                           | string-fs
-     erg  | unifs | pronunciation | (synsem phon onset)              | symbol
-     erg  | unifs | type          | nil                              | symbol
-    (10 rows)
-
-    erg=>
+     slot  |     field     |              path              |    type
+    -------+---------------+--------------------------------+------------
+     id    | name          |                                | sym
+     orth  | orthography   |                                | str-rawlst
+     unifs | alt2key       | (synsem lkeys alt2keyrel pred) | mixed
+     unifs | altkey        | (synsem lkeys altkeyrel pred)  | mixed
+     unifs | altkeytag     | (synsem lkeys altkeyrel carg)  | str
+     unifs | compkey       | (synsem lkeys --compkey)       | sym
+     unifs | keyrel        | (synsem lkeys keyrel pred)     | mixed
+     unifs | keytag        | (synsem lkeys keyrel carg)     | str
+     unifs | ocompkey      | (synsem lkeys --ocompkey)      | sym
+     unifs | orthography   | (stem)                         | str-lst
+     unifs | pronunciation | (synsem phon onset)            | sym
+     unifs | type          | nil                            | sym
+    (12 rows)
 
 == HOW TO populate LexDB using dump files==
 
