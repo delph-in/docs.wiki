@@ -77,7 +77,7 @@ suites.
 | La Grenouille | French (Fr)             | \[wiki:[GrenouilleSummary](GrenouilleSummary) Summary\] | \[<http://www.loria.fr/~tseng/grenouille/index.html> home\]   |                |
 | MGRG          | Greek (Gr)              | \[wiki:[MgrgSummary](MgrgSummary) Summary\]             |                                                               |                |
 | MSG           | Spanish (Es)            |                                                         | \[<http://www.upf.edu/pdi/iula/nuria.bel/MSG/MSG.html> home\] |                |
-| KRG           | Korean (Ko)             |                                                         | \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> KRG\]     |                |
+| KRG           | Korean (Ko)             |                                                         | \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> KRG\]     | MIT            |
 | BiTSE         | Swedish/English (Sw/En) | \[wiki:[BitseSummary](BitseSummary) Summary\]           | \[<http://www.ida.liu.se/~sarst/bitse> BiTSE\]                | LGPL-LR        |
 
 ------------------------------------------------------------------------
