@@ -14,7 +14,8 @@ Either
 
 ### Convert TDL lexicon to LexDB dump format
 
-(Note: only for the purpose of **initializing** the database contents.)
+(Note: only for the purpose of **initializing** the database contents.
+You must create a **skeletal** LexDB first -- see below.)
 
 Follow these steps to generate dump files (.rev, .dfn, .fld, .meta) from
 an existing .tdl lexicon :
