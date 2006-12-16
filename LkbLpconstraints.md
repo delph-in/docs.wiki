@@ -46,12 +46,9 @@ The general condition on **phrase** is:
            BEFORE [1]
            ME append ([2],span-list) unify append(span-list,[3])
            AFTER [4] ]
-
-
       DTR1.LP [ pos-constraint
                 BEFORE [1] 
                 ME [2] ]
-
       DTR2.LP [ pos-constraint
                 ME [3]
                 AFTER [4] ]  ]
@@ -78,7 +75,7 @@ value of LP which is a feature found on all signs.
     meA := me.
     meB := me.
 
-and so on
+and so on.
 
 If we are parsing a five word sentence, the type **posvec** which is the
 appropriate value of POSVEC is set to the list
@@ -140,12 +137,10 @@ consider the formation of S:
             ;;   < meA, span, meC, span, span> unify  <span, meB, span, meD, meE > 
             ;;   < meA, meB, meC, meD, meE >
            AFTER [2] <> ]
-
       DTR1.LP [ POSVEC append([1],[4],[5]) ;;; X
                 BEFORE [1] <>
                 ME [4] < meA, span, meC>
                 AFTER [5] < after, after> ]
-
       DTR2.LP [ POSVEC append([6],[7],[2]) ;;; Y
                 BEFORE [6] < before >
                 ME [7] < meB, span, meD, meE > 
@@ -229,13 +224,15 @@ then any **span** values in the PV1 **posvec** have to be matched by
 situation where the PV1 phrase has to be before the PV2 phrase in the
 input.
 
-e.g. PV1 &lt; meA, span, meC, after, after &gt; PV2 &lt; before, before,
-before, meD, after &gt;
+e.g.
+
+    PV1 < meA, span, meC, after, after > 
+    PV2 < before, before, before, meD, after > 
 
 satisfies **afterme**
 
-PV1 &lt; meA, span, meC, after, after &gt; PV2 &lt; before, meB, span,
-meD, after &gt;
+    PV1 < meA, span, meC, after, after > 
+    PV2 < before, meB, span, meD, after > 
 
 fails **afterme**.
 
