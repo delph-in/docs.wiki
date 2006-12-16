@@ -49,15 +49,22 @@ listed here but should also be announced/discussed on
 
 -   Information structure
     -   Representation of topic (and focus) in MT experiments
+
 -   Word sense disambiguation
+
 -   CLIM-free DELPH-IN: multiplatform; graphics package we like that
     works across platforms. Need page outlining current obstacles, and
     known best practices for future work (e.g., abstracting menus in
     some way that will be interpretable by multiple GUIs) List of
     demands on the software -- 30GB memory processes but also laptops.
+
 -   TDL extension: "strict" types (i.e., the ability to require
     resolution to leaf types)
+
 -   List operations
--   Discontinuous parsing
+
+-   Discontinuous parsing (see [LkbLpconstraints](LkbLpconstraints) for
+    a possible approach)
+
 -   Means of turning of subsets of large grammars to facilitate their
     initial exploration by new developers
