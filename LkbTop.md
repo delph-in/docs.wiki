@@ -56,8 +56,9 @@ the following topics:
 -   [LkbWishlist](LkbWishlist): suggestions/request for extensions to
     the LKB.
 
-Please check this site regularly to see the LKB wiki grow. Or, if you
-are a knowledgeable LKB user, consider some volunteer work in creating
+Other pages can be found by entering Lkb in the wiki search box. Please
+check this site regularly to see the LKB wiki grow. Or, if you are a
+knowledgeable LKB user, consider some volunteer work in creating
 up-to-date on-line documentation.
 
 # Grammars
