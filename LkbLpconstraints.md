@@ -39,7 +39,7 @@ can enforce LP constraints.
 
 ## A. Types encoding the vector
 
-The general condition on phrase is:
+The general condition on **phrase** is:
 
     [ phrase
       LP [ pos-constraint
@@ -56,7 +56,7 @@ The general condition on phrase is:
                 ME [3]
                 AFTER [4] ]  ]
 
-where the general constraint on pos-constraint is:
+where the general constraint on **pos-constraint** is:
 
     [ pos-constraint
       POSVEC append([1],[2],[3])
@@ -64,10 +64,10 @@ where the general constraint on pos-constraint is:
       ME [2] span-list
       AFTER [3] after-list ]
 
-where before-list is defined as a list of zero or more elements of type
-before, after-list is a list of type after and span list of type span.
-pos-constraint is the appropriate value of LP which is a feature found
-on all signs.
+where **before-list** is defined as a list of zero or more elements of
+type **before**, **after-list** is a list of type **after** and
+**span-list** of type **span**. **pos-constraint** is the appropriate
+value of LP which is a feature found on all signs.
 
     pos := top.
     outside := pos.
@@ -80,10 +80,10 @@ on all signs.
 
 and so on
 
-If we are parsing a five word sentence, the type posvec which is the
+If we are parsing a five word sentence, the type **posvec** which is the
 appropriate value of POSVEC is set to the list
-&lt;pos,pos,pos,pos,pos&gt;. Thus all signs have a 5-element posvec. The
-idea that types can be varied according to the input sentence is
+&lt;pos,pos,pos,pos,pos&gt;. Thus all signs have a 5-element **posvec**.
+The idea that types can be varied according to the input sentence is
 unfamiliar, but formally does not seem to be problematic, since we
 define parsing of a sentence with respect to a type system.
 
@@ -93,13 +93,13 @@ in the input (see below).
 The root condition is that the POSVEC value is &lt;me,me,me,me,me&gt;
 (i.e., that the phrase spans all the input).
 
-It follows logically from the append condition above, that
-before' may not follow a me' etc, but this would not follow in the
-feature structure formalism without some additional constraint.
+It follows logically from the append condition above, that **before**
+may not follow a **me** etc, but this would not follow in the feature
+structure formalism without some additional constraint.
 
 ## B. An example of vectors in phrases
 
-Assuming we are parsing the input \`A B C D E'
+Assuming we are parsing the input A B C D E
 
 initial POSVEC values are set as follows:
 
@@ -120,14 +120,14 @@ Suppose we have a parse tree such that:
     Y dominates B and Z
     Z dominates D and E
 
-phrase X has POSVEC &lt; meA, span, meC, after, after&gt; (indicating
+phrase X has POSVEC &lt; meA, span, meC, after, after&gt; (indicating
 that it dominates A and C)
 
-phrase Y has POSVEC &lt; before, meB, span, meD, meE &gt;
+phrase Y has POSVEC &lt; before, meB, span, meD, meE &gt;
 
-phrase Z has POSVEC &lt; before, before, before, meD, meE &gt;
+phrase Z has POSVEC &lt; before, before, before, meD, meE &gt;
 
-S has &lt; meA, meB, meC, meD, meE &gt;
+S has &lt; meA, meB, meC, meD, meE &gt;
 
 The phrasal POSVEC values arise from the initial values by virtue of the
 constraint on type phrase. To see this in a relatively complex case,
@@ -156,25 +156,25 @@ it is the unification of the filled-in values of the MEs of the
 daughters. The assumption is that DTR1 has a leftmost element which
 precedes the leftmost element of DTR2. In all cases, the length of ME of
 the phrase will be known, since the POSVEC is constrained to be the
-length of the sentence and the lengths of the before and after lists are
-known (the before list coming from the BEFORE of DTR1 and the after list
-form the AFTER of DTR2). Thus, although the append constraints on ME
-specify that the filler is a span-list of indefinite length (possibly
-zero) the length will actually be known when the rule is applied
-(assuming we're operating bottom-up). In this case, DTR1 and DTR2
-overlap, but the rule also allows for them to be contiguous (corresponds
-to the situation where ME of the phrase is the append of the ME of the
-DTRs) or to have some stuff in between (corresponds to an append of the
-ME of DTR1, some spanning elements, and the ME of DTR2). The use of the
-different me subtypes (meA etc) allows for failure of unification in
-cases where we attempt to combine two phrases which each contain the
-same constituent. Thus this formalisation encodes the no-overlap
-constraint reqired in parsing.
+length of the sentence and the lengths of the BEFORE and AFTER lists are
+known (the BEFORE list coming from the BEFORE of DTR1 and the AFTER list
+from the AFTER of DTR2). Thus, although the append constraints on ME
+specify that the filler is a **span-list** of indefinite length
+(possibly zero) the length will actually be known when the rule is
+applied (assuming we're operating bottom-up). In this case, DTR1 and
+DTR2 overlap, but the rule also allows for them to be contiguous
+(corresponds to the situation where ME of the phrase is the append of
+the ME of the DTRs) or to have some stuff in between (corresponds to an
+append of the ME of DTR1, some spanning elements, and the ME of DTR2).
+The use of the different me subtypes (**meA** etc) allows for failure of
+unification in cases where we attempt to combine two phrases which each
+contain the same constituent. Thus this formalisation encodes the
+no-overlap constraint reqired in parsing.
 
 ## C. LP constraints
 
 To allow lexical signs to specify that they select for signs that
-preceed/follow them, we use the type afterme (other types could be
+preceed/follow them, we use the type **afterme** (other types could be
 defined for before / immediately before / immediately after but these
 won't be considered here).
 
@@ -186,11 +186,12 @@ For instance:
     LP.CONSTRAINTS < afterme([1],[3]),afterme([1],[4]),
                      afterme([3],[4]),afterme([2],[1])>
 
-corresponds to the order: subj &lt; sign &lt; comp1 &lt; comp2
+corresponds to the order: subj &lt; sign &lt; comp1 &lt; comp2
 
-To implement this, afterme is defined in terms of posvecs, so that any
-span values in the first posvec in an afterme are matched by before
-values in the second. This can be done with a recursive type definition.
+To implement this, **afterme** is defined in terms of **posvec**s, so
+that any **span** values in the first **posvec** in an **afterme** are
+matched by **before** values in the second **posvec**. This can be done
+with a recursive type definition.
 
     [ afterme
       PV1 posvec
@@ -222,20 +223,21 @@ and
     [ afterme-other
       PV1.FIRST outside ]
 
-Thus, if there is a afterme constraint between two posvecs, then any
-span values in the PV1 posvec have to be matched by before values in the
-PV2 posvec. This corresponds to the situation where the PV1 phrase has
-to be before the PV2 phrase in the input.
+Thus, if there is an **afterme** constraint between two **posvec**s,
+then any **span** values in the PV1 **posvec** have to be matched by
+**before** values in the PV2 **posvec**. This corresponds to the
+situation where the PV1 phrase has to be before the PV2 phrase in the
+input.
 
 e.g. PV1 &lt; meA, span, meC, after, after &gt; PV2 &lt; before, before,
 before, meD, after &gt;
 
-satisfies afterme
+satisfies **afterme**
 
 PV1 &lt; meA, span, meC, after, after &gt; PV2 &lt; before, meB, span,
 meD, after &gt;
 
-fails afterme.
+fails **afterme**.
 
 Consider the A B C D E example as before, and assume that C somehow
 selects for Y and that we know afterme(C,Y)
@@ -258,18 +260,17 @@ Y has
 
 so instantiating SELECTED with Y will give
 
-afterme(&lt; before, before, meC, after, after &gt;, &lt; before, meB,
-span, meD, meE &gt;)
+    afterme(< before, before, meC, after, after >, < before, meB, span, meD, meE >)
 
 and this will fail.
 
 The general requirement to implement this is that the constraints can be
 specified between two signs whose POSVECs can be accessed. This works in
 cases where the signs are selected for (including cases where the two
-signs in an afterme relationship are specified by a third sign, as in
-the two COMP example above), but does not allow for global constraints
-of the type considered by Reape, although it's possible that these could
-be encoded somehow as constraints on phrases.
+signs in an **afterme** relationship are specified by a third sign, as
+in the two COMP example above), but does not allow for global
+constraints of the type considered by Reape, although it's possible that
+these could be encoded somehow as constraints on phrases.
 
 ## D. Implementation prospects
 
@@ -279,24 +280,27 @@ be implemented as special cases in a bottom-up parser. By keeping the
 vectors in the feature structure rather than having a separate LP layer,
 we might obtain the following advantages:
 
-1\) formally, this seems straightforward and relatively clean
+1.  formally, this seems straightforward and relatively clean
+2.  existing techniques for efficient parsing can be reused.
+    Specifically, the POSVEC constraints can be checked by the a variant
 
-2\) existing techniques for efficient parsing can be reused.
-Specifically, the POSVEC constraints can be checked by the a variant of
-the quick-check mechanism and the rule filter might also operate
+of the quick-check mechanism and the rule filter might also operate
 reasonably directly. The parser itself is a simplification of existing
 algorithms. Basically, to implement this within the current LKB one
-would have to make use of a \`hacky' way of setting the POSVECs instead
-of the append and also directly set the vectors for the afterme types
-(cf setting the ORTH value in morphology via evaluate-unifications).
+would have to make use of a hacky way of setting the POSVECs instead of
+the append and also directly set the vectors for the afterme types (cf
+setting the ORTH value in morphology via evaluate-unifications).
 
-3\) there is no need to expand the TDL formalism to include a new
+1.  there is no need to expand the TDL formalism to include a new
+
 notation for LP constraints and there is some scope for experimentation
 by the grammar writer with different approaches to constraints, since
 they are part of the FS (provided the afterme hack is implemented
 sufficiently generically).
 
-4\) constraint effects propagate directly. Consider this example again:
+1.  constraint effects propagate directly. Consider this example again:
+
+<!-- -->
 
     LP.POSVEC [1]
     SUBJ.LP.POSVEC [2]
@@ -312,6 +316,6 @@ we get \[3\] is &lt; before, before, me, after, after &gt;
 
 Bad things:
 
--   POSVECs in feature structures could be confusing. This is a very
+1.  POSVECs in feature structures could be confusing. This is a very
     low-level sort of thing to have in a grammar.
--   This may not be expressive enough.
+2.  The approach may not be expressive enough.
