@@ -1,17 +1,17 @@
-Encoding LP constraints in a constraint-based framework without adding
-LP constraints to the formalism.
+# Encoding LP constraints in a constraint-based framework without adding LP constraints to the formalism.
 
-This sketch illustrates how an encoding of a bit-vector style
-implementation of linear precedence could be done directly in a
-constraint-based formalism. The approach is inspired by Daniels and
-Meurers: I realised that the bit-vector approach might be directly
-implemented in the typed feature structure logic and wanted to work out
-what this would entail. Unlike normal HPSG parsing, the conditions that
-apply to phrasal spanning are fully encoded in the feature structure
-constraints with no additional requirements. (Since I don't know the
-literature in this area well, it is entirely possible that something
-similar has been done before - I would appreciate pointers to such
-work.)
+This sketch (initially written by [AnnCopestake](AnnCopestake))
+illustrates how an encoding of a bit-vector style implementation of
+linear precedence could be done directly in a constraint-based
+formalism. The approach is inspired by Daniels and Meurers. The point is
+that the bit-vector approach could be directly implemented in the typed
+feature structure logic and this is an attempt to work out what this
+would entail. Unlike normal HPSG parsing, the conditions that apply to
+phrasal spanning are fully encoded in the feature structure constraints
+with no additional requirements.
+
+(It is entirely possible that something similar has been done before -
+it would be good if pointers to such work could be added to this page.)
 
 The encoding here requires:
 
@@ -37,7 +37,7 @@ after the phrase, or part of the phrase, or spanned by the phrase but
 not a constituent part. By comparing vectors for different phrases, we
 can enforce LP constraints.
 
-A. Types encoding the vector
+## A. Types encoding the vector
 
 The general condition on phrase is:
 
@@ -97,7 +97,7 @@ It follows logically from the append condition above, that
 before' may not follow a me' etc, but this would not follow in the
 feature structure formalism without some additional constraint.
 
-B. An example of vectors in phrases
+## B. An example of vectors in phrases
 
 Assuming we are parsing the input \`A B C D E'
 
@@ -115,8 +115,10 @@ of token-strings) and signs: this just complicated that notion a little.
 
 Suppose we have a parse tree such that:
 
-S dominates X and Y X dominates A and C Y dominates B and Z Z dominates
-D and E
+    S dominates X and Y
+    X dominates A and C
+    Y dominates B and Z
+    Z dominates D and E
 
 phrase X has POSVEC &lt; meA, span, meC, after, after&gt; (indicating
 that it dominates A and C)
@@ -149,27 +151,27 @@ consider the formation of S:
                 ME [7] < meB, span, meD, meE > 
                 AFTER [2] <> ]  ]
 
-The
-trick' here is the specification of ME on the phrase.  This says that it is the unification of the filled-in'
-values of the MEs of the daughters. The assumption is that DTR1 has a
-leftmost element which precedes the leftmost element of DTR2. In all
-cases, the length of ME of the phrase will be known, since the POSVEC is
-constrained to be the length of the sentence and the lengths of the
-before and after lists are known (the before list coming from the BEFORE
-of DTR1 and the after list form the AFTER of DTR2). Thus, although the
-append constraints on ME specify that the filler is a span-list of
-indefinite length (possibly zero) the length will actually be known when
-the rule is applied (assuming we're operating bottom-up). In this case,
-DTR1 and DTR2 overlap, but the rule also allows for them to be
-contiguous (corresponds to the situation where ME of the phrase is the
-append of the ME of the DTRs) or to have some stuff in between
-(corresponds to an append of the ME of DTR1, some spanning elements, and
-the ME of DTR2). The use of the different me subtypes (meA etc) allows
-for failure of unification in cases where we attempt to combine two
-phrases which each contain the same constituent. Thus this formalisation
-encodes the no-overlap constraint reqired in parsing.
+The trick here is the specification of ME on the phrase. This says that
+it is the unification of the filled-in values of the MEs of the
+daughters. The assumption is that DTR1 has a leftmost element which
+precedes the leftmost element of DTR2. In all cases, the length of ME of
+the phrase will be known, since the POSVEC is constrained to be the
+length of the sentence and the lengths of the before and after lists are
+known (the before list coming from the BEFORE of DTR1 and the after list
+form the AFTER of DTR2). Thus, although the append constraints on ME
+specify that the filler is a span-list of indefinite length (possibly
+zero) the length will actually be known when the rule is applied
+(assuming we're operating bottom-up). In this case, DTR1 and DTR2
+overlap, but the rule also allows for them to be contiguous (corresponds
+to the situation where ME of the phrase is the append of the ME of the
+DTRs) or to have some stuff in between (corresponds to an append of the
+ME of DTR1, some spanning elements, and the ME of DTR2). The use of the
+different me subtypes (meA etc) allows for failure of unification in
+cases where we attempt to combine two phrases which each contain the
+same constituent. Thus this formalisation encodes the no-overlap
+constraint reqired in parsing.
 
-C. LP constraints
+## C. LP constraints
 
 To allow lexical signs to specify that they select for signs that
 preceed/follow them, we use the type afterme (other types could be
@@ -269,7 +271,7 @@ the two COMP example above), but does not allow for global constraints
 of the type considered by Reape, although it's possible that these could
 be encoded somehow as constraints on phrases.
 
-D. Implementation prospects
+## D. Implementation prospects
 
 At one level, this is a theoretical exercise, since it requires
 recursive constraints. However, both the use of append and afterme could
