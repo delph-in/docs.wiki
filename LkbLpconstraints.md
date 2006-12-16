@@ -283,13 +283,14 @@ we might obtain the following advantages:
 1.  formally, this seems straightforward and relatively clean
 2.  existing techniques for efficient parsing can be reused.
     Specifically, the POSVEC constraints can be checked by the a variant
+    of the quick-check mechanism and the rule filter might also operate
+    reasonably directly. The parser itself is a simplification of
 
-of the quick-check mechanism and the rule filter might also operate
-reasonably directly. The parser itself is a simplification of existing
-algorithms. Basically, to implement this within the current LKB one
-would have to make use of a hacky way of setting the POSVECs instead of
-the append and also directly set the vectors for the afterme types (cf
-setting the ORTH value in morphology via evaluate-unifications).
+existing algorithms. Basically, to implement this within the current LKB
+one would have to make use of a hacky way of setting the POSVECs instead
+of the append and also directly set the vectors for the **afterme**
+types (cf setting the ORTH value in morphology via
+evaluate-unifications).
 
 1.  there is no need to expand the TDL formalism to include a new
 
