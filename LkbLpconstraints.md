@@ -13,14 +13,18 @@ literature in this area well, it is entirely possible that something
 similar has been done before - I would appreciate pointers to such
 work.)
 
-The encoding here requires: a) a full append; b) one additional type of
-recursive constraint (here called afterme), which is used as a linear
-precedence constraint although defined in terms of the vectors; c) the
-ability to specify types on a per sentence basis (necessary because the
-length of the vector has to be fixed); d) initial settings of the vector
-on lexical signs according to their position in the input; e) the
-ability to define an indefinitely large set of constant types (cf
-instloc values in generation).
+The encoding here requires:
+
+-   a full append;
+-   one additional type of recursive constraint (here called afterme),
+    which is used as a linear precedence constraint although defined in
+    terms of the vectors;
+-   the ability to specify types on a per sentence basis (necessary
+    because the length of the vector has to be fixed);
+-   initial settings of the vector on lexical signs according to their
+    position in the input;
+-   the ability to define an indefinitely large set of constant types
+    (cf instloc values in generation).
 
 The encoding would allow a quick-check style mechanism to be used to
 enforce LP constraints. Constituents may be discontinuous.
@@ -65,11 +69,19 @@ before, after-list is a list of type after and span list of type span.
 pos-constraint is the appropriate value of LP which is a feature found
 on all signs.
 
-pos := top. outside := pos. after := outside. before := outside. span :=
-pos. me := span. meA := me. meB := me. and so on
+    pos := top.
+    outside := pos.
+    after := outside.
+    before := outside.
+    span := pos.
+    me := span.
+    meA := me.
+    meB := me.
+
+and so on
 
 If we are parsing a five word sentence, the type posvec which is the
-appropiate value of POSVEC is set to the list
+appropriate value of POSVEC is set to the list
 &lt;pos,pos,pos,pos,pos&gt;. Thus all signs have a 5-element posvec. The
 idea that types can be varied according to the input sentence is
 unfamiliar, but formally does not seem to be problematic, since we
@@ -81,18 +93,21 @@ in the input (see below).
 The root condition is that the POSVEC value is &lt;me,me,me,me,me&gt;
 (i.e., that the phrase spans all the input).
 
-It follows logically from the append condition above, that \`before' may
-not follow a \`me' etc, but this would not follow in the feature
-structure formalism without some additional constraint.
+It follows logically from the append condition above, that
+before' may not follow a me' etc, but this would not follow in the
+feature structure formalism without some additional constraint.
 
 B. An example of vectors in phrases
 
 Assuming we are parsing the input \`A B C D E'
 
-initial POSVEC values are set as follows: A &lt;meA, after, after,
-after, after&gt; B &lt;before, meB, after, after, after&gt; C
-&lt;before, before, meC, after, after&gt; D &lt;before, before, before,
-meD, after&gt; E &lt;before, before, before, before, meE&gt;
+initial POSVEC values are set as follows:
+
+    A  <meA, after, after, after, after>
+    B  <before, meB, after, after, after>
+    C  <before, before, meC, after, after>
+    D  <before, before, before, meD, after>
+    E  <before, before, before, before, meE>
 
 The setting of the POSVEC values should not cause any formal worries -
 there has to be some notion of mapping between an input string (or list
@@ -116,44 +131,43 @@ The phrasal POSVEC values arise from the initial values by virtue of the
 constraint on type phrase. To see this in a relatively complex case,
 consider the formation of S:
 
-\[ phrase
+    [ phrase
+      LP [ POSVEC append([1],[3],[2])
+           BEFORE [1] <>
+           ME [3] append ([4],span-list) unify append(span-list,[7]) 
+            ;;   < meA, span, meC, span, span> unify  <span, meB, span, meD, meE > 
+            ;;   < meA, meB, meC, meD, meE >
+           AFTER [2] <> ]
 
--   LP \[ POSVEC append(\[1\],\[3\],\[2\])
-    -   BEFORE \[1\] &lt;&gt; ME \[3\] append (\[4\],span-list) unify
-        append(span-list,\[7\])
+      DTR1.LP [ POSVEC append([1],[4],[5]) ;;; X
+                BEFORE [1] <>
+                ME [4] < meA, span, meC>
+                AFTER [5] < after, after> ]
 
-        -   ;; &lt; meA, span, meC, span, span&gt; unify &lt;span, meB,
-            span, meD, meE &gt; ;; &lt; meA, meB, meC, meD, meE &gt;
+      DTR2.LP [ POSVEC append([6],[7],[2]) ;;; Y
+                BEFORE [6] < before >
+                ME [7] < meB, span, meD, meE > 
+                AFTER [2] <> ]  ]
 
-        AFTER \[2\] &lt;&gt; \]
-
-    DTR1.LP \[ POSVEC append(\[1\],\[4\],\[5\]) ;;; X
-    -   BEFORE \[1\] &lt;&gt; ME \[4\] &lt; meA, span, meC&gt; AFTER
-        \[5\] &lt; after, after&gt; \]
-
-    DTR2.LP \[ POSVEC append(\[6\],\[7\],\[2\]) ;;; Y
-    -   BEFORE \[6\] &lt; before &gt; ME \[7\] &lt; meB, span, meD,
-        meE &gt; AFTER \[2\] &lt;&gt; \] \]
-
-The \`trick' here is the specification of ME on the phrase. This says
-that it is the unification of the \`filled-in' values of the MEs of the
-daughters. The assumption is that DTR1 has a leftmost element which
-precedes the leftmost element of DTR2. In all cases, the length of ME of
-the phrase will be known, since the POSVEC is constrained to be the
-length of the sentence and the lengths of the before and after lists are
-known (the before list coming from the BEFORE of DTR1 and the after list
-form the AFTER of DTR2). Thus, although the append constraints on ME
-specify that the filler is a span-list of indefinite length (possibly
-zero) the length will actually be known when the rule is applied
-(assuming we're operating bottom-up). In this case, DTR1 and DTR2
-overlap, but the rule also allows for them to be contiguous (corresponds
-to the situation where ME of the phrase is the append of the ME of the
-DTRs) or to have some stuff in between (corresponds to an append of the
-ME of DTR1, some spanning elements, and the ME of DTR2). The use of the
-different me subtypes (meA etc) allows for failure of unification in
-cases where we attempt to combine two phrases which each contain the
-same constituent. Thus this formalisation encodes the no-overlap
-constraint reqired in parsing.
+The
+trick' here is the specification of ME on the phrase.  This says that it is the unification of the filled-in'
+values of the MEs of the daughters. The assumption is that DTR1 has a
+leftmost element which precedes the leftmost element of DTR2. In all
+cases, the length of ME of the phrase will be known, since the POSVEC is
+constrained to be the length of the sentence and the lengths of the
+before and after lists are known (the before list coming from the BEFORE
+of DTR1 and the after list form the AFTER of DTR2). Thus, although the
+append constraints on ME specify that the filler is a span-list of
+indefinite length (possibly zero) the length will actually be known when
+the rule is applied (assuming we're operating bottom-up). In this case,
+DTR1 and DTR2 overlap, but the rule also allows for them to be
+contiguous (corresponds to the situation where ME of the phrase is the
+append of the ME of the DTRs) or to have some stuff in between
+(corresponds to an append of the ME of DTR1, some spanning elements, and
+the ME of DTR2). The use of the different me subtypes (meA etc) allows
+for failure of unification in cases where we attempt to combine two
+phrases which each contain the same constituent. Thus this formalisation
+encodes the no-overlap constraint reqired in parsing.
 
 C. LP constraints
 
@@ -164,11 +178,11 @@ won't be considered here).
 
 For instance:
 
-LP.POSVEC \[1\] SUBJ.LP.POSVEC \[2\] COMPS &lt;LP.POSVEC \[3\],
-LP.POSVEC \[4\]&gt; LP.CONSTRAINTS &lt;
-afterme(\[1\],\[3\]),afterme(\[1\],\[4\]),
-
--   afterme(\[3\],\[4\]),afterme(\[2\],\[1\])&gt;
+    LP.POSVEC [1]
+    SUBJ.LP.POSVEC [2]
+    COMPS <LP.POSVEC [3], LP.POSVEC [4]>
+    LP.CONSTRAINTS < afterme([1],[3]),afterme([1],[4]),
+                     afterme([3],[4]),afterme([2],[1])>
 
 corresponds to the order: subj &lt; sign &lt; comp1 &lt; comp2
 
@@ -176,38 +190,35 @@ To implement this, afterme is defined in terms of posvecs, so that any
 span values in the first posvec in an afterme are matched by before
 values in the second. This can be done with a recursive type definition.
 
-\[ afterme
-
--   PV1 posvec PV2 posvec \]
+    [ afterme
+      PV1 posvec
+      PV2 posvec ]
 
 has two subtypes
 
-\[ afterme-elist
+    [ afterme-elist
+      PV1 elist
+      PV2 elist ]
 
--   PV1 elist PV2 elist \]
-
-\[ afterme-ne
-
--   PV1 \[ FIRST pos
-    -   REST \[1\]\]
-
-    PV2 \[ FIRST pos
-    -   REST \[2\] \]
-
-    JUNK \[ afterme
-    -   PV1 \[1\] PV2 \[2\]\]\]
+    [ afterme-ne
+      PV1 [ FIRST pos
+            REST [1]]
+      PV2 [ FIRST pos
+            REST [2] ]
+      JUNK [ afterme
+             PV1 [1]
+             PV2 [2]]]
 
 where afterme-ne has two subtypes
 
-\[ afterme-me
-
--   PV1.FIRST span PV2.FIRST before \]
+    [ afterme-me
+      PV1.FIRST span
+      PV2.FIRST before ]
 
 and
 
-\[ afterme-other
-
--   PV1.FIRST outside \]
+    [ afterme-other
+      PV1.FIRST outside ]
 
 Thus, if there is a afterme constraint between two posvecs, then any
 span values in the PV1 posvec have to be matched by before values in the
@@ -229,20 +240,19 @@ selects for Y and that we know afterme(C,Y)
 
 X is
 
--   \[ LP \[ POSVEC append(\[1\],\[4\],\[5\])
-    -   BEFORE \[1\] &lt;&gt; ME \[4\] &lt; meA, span, meC&gt; AFTER
-        \[5\] &lt; after, after&gt; CONSTRAINTS afterme(&lt; before,
-        before, meC, after, after &gt;, \[8\]) \]
-
-    <!-- -->
-
-    -   SELECTED.LP.POSVEC \[8\]\]
+       [ LP [ POSVEC append([1],[4],[5]) 
+               BEFORE [1] <>
+               ME [4] < meA, span, meC>
+               AFTER [5] < after, after>
+               CONSTRAINTS afterme(< before, before, meC, after, after >, [8]) ]
+         SELECTED.LP.POSVEC [8]] 
 
 Y has
 
--   \[ LP \[ POSVEC append(\[6\],\[7\],\[2\])
-    -   BEFORE \[6\] &lt; before &gt; ME \[7\] &lt; meB, span, meD,
-        meE &gt; AFTER \[2\] &lt;&gt; \] \]
+       [ LP [ POSVEC append([6],[7],[2]) 
+                BEFORE [6] < before >
+                ME [7] < meB, span, meD, meE > 
+                AFTER [2] <> ]  ]
 
 so instantiating SELECTED with Y will give
 
@@ -301,7 +311,5 @@ we get \[3\] is &lt; before, before, me, after, after &gt;
 Bad things:
 
 -   POSVECs in feature structures could be confusing. This is a very
-
-low-level sort of thing to have in a grammar.
-
+    low-level sort of thing to have in a grammar.
 -   This may not be expressive enough.
