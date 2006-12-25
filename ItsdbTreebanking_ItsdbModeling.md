@@ -61,7 +61,7 @@ script
 
     ;;; if you have [incr tsdb()], load a Maximum Entropy parse selection model
     #+:tsdb
-    (tsdb::read-mem (lkb-pathname (parent-directory) "hinoki.mem"))
+    (tsdb::read-model (lkb-pathname (parent-directory) "hinoki.mem"))
 
 globals.lsp
 
