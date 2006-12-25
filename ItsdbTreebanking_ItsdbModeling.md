@@ -71,7 +71,7 @@ globals.lsp
 
 ## Calculating a Baseline
 
-You can caluclate the baseline for a profile (the probability of a
+You can calculate the baseline for a profile (the probability of a
 random parse being correct) as follows:
 
     (tsdb::baseline "profile-name")
