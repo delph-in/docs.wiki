@@ -68,3 +68,20 @@ globals.lsp
     ;;; use the parse selection model for selective unpacking
     #+:tsdb
     (setf *unpacking-scoring-hook* #'tsdb::mem-score-configuration)
+
+## Calculating a Baseline
+
+You can caluclate the baseline for a profile (the probability of a
+random parse being correct) as follows:
+
+    (tsdb::baseline "profile-name")
+    (0.18341358 1.4064516 104.56272 1395)
+
+The four numbers are the baseline itself, the average number of selected
+trees, ??? and the number of items considered. The default condition is
+readings &gt; 1 && t-active &gt;= 1, that is, all ambiguous parses that
+have been reduced. You can add extra conditions, for example to only
+consider items where the results are resolved to a single parse:
+
+    (tsdb::baseline "profile-name" :condition "t-active = 1")
+    (0.20147601 1.0 64.88867 1015)
