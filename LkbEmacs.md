@@ -84,7 +84,7 @@ Also:
 
 -   4\. **(Links to PET, Lexdb and Lui settings)**
 
-Also it might be friendly to mention some of the known issues:
+Some of the known issues:
 
 -   text input doesn't work for multibyte characters in CLIM;
 -   not all character sets display properly (e.g. Korean);
@@ -199,6 +199,19 @@ users prefer their defult to be euc-jp, others to be junet and others to
 be utf-8. The grammar, however, must be uniformly euc-jp.
 
     ;;; -*- Mode: TDL; Coding: euc-jp -*-
+
+##### ACL 8.0
+
+In newer versions of allegro lisp, you can reset the locale in the
+grammar itself (we also set the locale for pvm here). In lkb/globals.lsp
+
+    #+:allegro
+    (setf excl:*locale* (excl:find-locale "japan.EUC"))
+    #+:allegro
+    (setf *pvm-encoding* :euc-base)
+
+In 2007 JACY intends to move to utf-8, and much of this will become
+redundent.
 
 ##### Other Components
 
