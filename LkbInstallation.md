@@ -153,7 +153,7 @@ from a Unix command shell by executing the file lkb in a
 platform-specific sub-directory of the DELPHINHOME tree, e.g. (for
 32-bit Linux on x86):
 
-      $DELPHINHOME/lkb/linux.x86.32/lkb
+      $DELPHINHOME/bin/lkb
 
 In Windows, you can launch the LKB by locating the file lkb.exe (which
 resides in $DELPHINHOME/lkb/windows) and double-clicking on it.
