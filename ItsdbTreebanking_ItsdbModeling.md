@@ -8,6 +8,18 @@ Discriminative Modeling\], in particular the program tadm installed,
 then you can train a scoring model which PET ([PetTop](PetTop)) can use.
 This used to be called estimate from
 \[<http://bulba.sdsu.edu/malouf/software/maxent.tar.gz> Maxent\].
+However, current [itsdb](/itsdb) training and evaluation code assumes a
+small number of patches to TADM that have yet to be incorporated into
+the \[<http://tadm.sourceforge.net/> [SourceForge](/SourceForge)
+repository\]; feel free to contact [StephanOepen](StephanOepen) for
+details. A pre-compiled binary is available as part of the
+\[wiki:[LogonTop](LogonTop) LOGON tree\], and quite generally all
+[itsdb](/itsdb) machine learning and experimentation (MLE) functionality
+is best supported in the LOGON environment. Look in the sub-directory
+lingo/redwoods/ for examples of how to create virtual profiles and run
+extensive batch runs, e.g. populating a feature cache, training models,
+and executing a grid search for optimal feature selection and estimation
+parameters.
 
 Select the treebanked profile (left-click), or profiles (click in the
 radio buttons) and then select *Trees \| Train* from the menus. It will
