@@ -43,8 +43,30 @@ publication provides an overview of most of the core pieces:
     \[<http://mt.uio.no/pub/bscw.cgi/d23044/tmi04.pdf> Som å kapp-ete
     med trollet? Towards MRS-based Norwegian–English Machine
     Translation\]. In *Proceedings of the 10th International Conference
-    on Theoretical and Methodological Issues in Machine Translation*,
-    Baltimore, MD, October 2004.
+    on Theoretical and Methodological Issues in Machine Translation*, pp
+    11-20, Baltimore, MD, October 2004.
+
+The first paper discussing the use of minimal recursion semantics in
+machine translation is:
+
+-   Ann Copestake, Dan Flickinger, Rob Malouf, Susanne Riehemann and
+    Ivan Sag, 1995.
+
+    \[<http://www.cl.cam.ac.uk/~aac10/papers/tmi95.ps.gz> Translation
+    using Minimal Recursion Semantics\] (ACQUILEX II WP NO. 61) In
+    *Proceedings of The Sixth International Conference on Theoretical
+    and Methodological Issues in Machine Translation (TMI95)* pp 15--32
+    Leuven, Belgium.
+
+An example of the extension of the Logon machinery to a new language
+pair can be seen in
+
+-   Francis Bond, Stephan Oepen, Melanie Siegel, Ann Copestake, and Dan
+    Flickinger (2005)
+
+    \[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-summit-osmt.pdf>
+    Open source machine translation with DELPH-IN\]. In *Open-Source
+    Machine Translation: Workshop at MT Summit X*, pp 15--22, Phuket.
 
 For additional information, please email Jan Tore Lønning (jtl *at*
 hf.uio.no), the director of the consortium, and Stephan Oepen (oe *at*
