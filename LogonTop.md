@@ -40,8 +40,8 @@ publication provides an overview of most of the core pieces:
     Beermann, John Carroll, Dan Flickinger, Lars Hellan, Janne Bondi
     Johannessen, Paul Meurer, Torbjørn Nordgård, and Victoria Rosén.
 
-    \[<http://mt.uio.no/pub/bscw.cgi/d23044/tmi04.pdf> Som å kapp-ete
-    med trollet? Towards MRS-based Norwegian–English Machine
+    \[<http://share.emmtee.net/pub/bscw.cgi/d23044/tmi04.pdf> Som å
+    kapp-ete med trollet? Towards MRS-based Norwegian-English Machine
     Translation\]. In *Proceedings of the 10th International Conference
     on Theoretical and Methodological Issues in Machine Translation*, pp
     11-20, Baltimore, MD, October 2004.
