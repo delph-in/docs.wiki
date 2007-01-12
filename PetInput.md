@@ -7,7 +7,7 @@ where the order of presentation is largely reflects historical order of
 PET development, but also corresponds to increasing complexity (and,
 thus, control of system behavior).
 
-## punctuation
+## Punctuation
 
 punctuation-characters, found in grammar.set are ignored by PET (removed
 from the input chart) for line-oriented input.
@@ -143,7 +143,7 @@ this case, $genericname does not allow combination with a specifier,
 hence the above still fails to parse. changing its tag to NN or NN1 we
 get nine readings, the first of which looks plausible.
 
-# XML Input
+# Pet Input Chart (XML Input)
 
 XML input mode is very similar to YY input mode. It allows you to
 specify only simple tokens that get analysed internally by \\cheap or to
@@ -158,6 +158,8 @@ tokens. It also allows to specify modifications to feature structures
 
 It is called with -tok=xml\_counts and can be used in combination with
 -default-les to trigger unknown words with POS tags, like in YY mode.
+
+## Examples
 
 A typical way of calling it, with xml input and the best ranked xml rmrs
 output) would be:
@@ -296,10 +298,6 @@ reading of XML from standard input. The end of the data is marked by an
 empty line (two consecutive newline characters), therefore, the data
 itself, including an eventually given DTD, may not contain empty lines.
 
-## SMAF
-
-See [SmafTop](SmafTop).
-
 ## PIC (pet-input-chart) DTD
 
 This is the pic.dtd from the \[wiki:[HeartofgoldTop](HeartofgoldTop)
@@ -369,3 +367,7 @@ For **debian** and derivatives this means:
 rather than:
 
     apt-get install sudo apt-get install libxerces25 
+
+# SMAF
+
+See [SmafTop](SmafTop).
