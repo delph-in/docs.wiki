@@ -179,9 +179,12 @@ A simple example input is given below:
         <surface>FAQ</surface>
         <pos tag="NP1 prio = "1.0" />
       </w>
-     <w id="W2a" cstart="7" cend="9">
+       <w id="W2" cstart="7" cend="9" constant="yes">
         <surface>FAQ</surface>
-        <pos tag="NNP" prio = "1.0" />
+        <typeinfo id="n_-_pn_le" baseform="no" prio="1.0">
+          <stem>$genericname</stem>
+          <fsmod path="SYNSEM.LKEYS.KEYREL.CARG" value="F.A.Q."/>
+          </typeinfo>
       </w>
       <w id="W3" cstart="11" cend="12">
         <surface>is</surface>
