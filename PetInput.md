@@ -145,9 +145,19 @@ get nine readings, the first of which looks plausible.
 
 # XML Input
 
-XML input also allows the use of a chart. It is called with
--tok=xml\_counts and can be used in combination with -default-les to
-trigger unknown words with POS tags, like in YY mode.
+XML input mode is very similar to YY input mode. It allows you to
+specify only simple tokens that get analysed internally by \\cheap or to
+put all kinds of preprocessing information \\cheap can handle into the
+input directly, namely POS, morphology, lexicon lookup and
+multi-component entries.
+
+It extends the YY mode in that it allows to have structured input tokens
+to provide a means to encode, say, named entities resulting from base
+tokens. It also allows to specify modifications to feature structures
+(coming from lexicon entries.
+
+It is called with -tok=xml\_counts and can be used in combination with
+-default-les to trigger unknown words with POS tags, like in YY mode.
 
 A typical way of calling it, with xml input and the best ranked xml rmrs
 output) would be:
@@ -167,7 +177,11 @@ A simple example input is given below:
       </w>
       <w id="W2" cstart="7" cend="9">
         <surface>FAQ</surface>
-        <pos tag="NP1" prio = "1.0" />
+        <pos tag="NP1 prio = "1.0" />
+      </w>
+     <w id="W2a" cstart="7" cend="9">
+        <surface>FAQ</surface>
+        <pos tag="NNP" prio = "1.0" />
       </w>
       <w id="W3" cstart="11" cend="12">
         <surface>is</surface>
@@ -194,6 +208,90 @@ You can only enter a single pet-input-chart in a stream, and it must
 start with the xml declaration and finish with at least two empty lines.
 Alternatively, you can give the name of a file consisting of a single
 pet-input-chart, or a list of such filenames, one on each line.
+
+The example given below illustrates most of the available features.
+Tokens **W0** and **W1** are not analysed at all by **cheap** because
+the (boolean) **constant** attribute is **yes**.
+
+-   The default value of this attribute is {\\tt no}, which means that
+
+the token **W3** will be analysed by all of the activated preprocessing
+modules in **cheap**.
+
+    <?xml version="1.0" encoding="ISO-8859-1" standalone="no" ?>
+    <!DOCTYPE pet-input-chart
+      SYSTEM "/path/to/src/pet/doc/pic.dtd">
+    <pet-input-chart>
+      <w id="W0" cstart="1" cend="3" constant="yes">
+        <surface>Kim</surface>
+      </w>
+      <w id="W1" cstart="5" cend="9" constant="yes">
+        <surface>Novak</surface>
+      </w>
+      <ne id="NE0" prio="1.0">
+        <ref id="W0">
+        <ref id="W1">
+        <pos tag="PN" prio="1.0">
+        <typeinfo id="TNE0" baseform="no">
+          <stem>$generic_name</stem>
+          <fsmod path="SYNSEM.LOCAL.HEAD.FORM" value="Kim Novak"/>
+        </typeinfo>
+      </ne>
+      <w id="W2" cstart="11" cend="16" constant="yes">
+        <surface>sleeps</surface>
+        <pos tag="VVFIN" prio="7.80000e-1"/>
+        <pos tag="NN" prio="2.30000e-2"/>
+        <typeinfo id="W1A1">
+          <stem>sleep</stem>
+          <infl name="$third_sg_fin_verb_infl_rule"/>
+        </typeinfo>
+        <typeinfo id="W1A2">
+          <stem>sleep</stem>
+          <infl name="$plur_noun_infl_rule"/>
+        </typeinfo>
+      </w>
+      <w id="W3" cstart="18" cend="22">
+        <surface>badly</surface>
+        <pos tag="ADV" prio="1.00000e+1"/>
+      </w>
+    </pet-input-chart>
+
+Token **NE0** is an example of a complex token referencing a sequence of
+two base tokens. Its **typeinfo** directly gives the HPSG type name
+whose feature structure should be used as lexical item in **cheap**.
+While in YY mode this was triggered by a leading special character, in
+XML the attribute **baseform** decides if the string enclosed by the
+**&lt;stem&gt;** tag is to be interpreted as lexical base form or as
+type name. The default value of **baseform** is **yes**. In this token,
+the surface string is unified into the feature structure under path
+**SYNSEM.LOCAL.HEAD.FORM**, which is specified with the
+**&lt;fsmod&gt;** tag. The value of an **&lt;fsmod&gt;** may be an
+arbitrary string. **cheap** will add a dynamic symbol if the string is
+not a known type or symbol name.
+
+Every **&lt;typeinfo&gt;** tag potentially generates a lexical item (if
+it leads to a valid lexical feature structure). Thus, there will be two
+readings for the token **W2** (*sleeps*), whereas internal analysis of
+the surface form has been inhibited. This need not be necessarily so. It
+is possible to provide external analyses and have a **&lt;w&gt;** token
+also being analysed internally if the **constant** flag is omitted or
+set to **no**.
+
+The XML tag **&lt;surface&gt;** encloses the surface string,
+**&lt;pos&gt;** and **&lt;path&gt;** tags are analogous to YY mode;
+multiple **&lt;infl&gt;** rules in a **&lt;typeinfo&gt;** will have to
+be considered from first to last.
+
+XML input mode can be used in two different ways, either by specifying a
+file name containing the XML data (preferably with correct XML header
+and DTD or DTD URL specification) or by giving the XML data directly.
+
+If the XML data is put directly into the standard input, it *must* start
+with a valid XML header **&lt;?xml version="1.0" ... ?&gt;** with no
+leading whitespace, because recognition of the header triggers the
+reading of XML from standard input. The end of the data is marked by an
+empty line (two consecutive newline characters), therefore, the data
+itself, including an eventually given DTD, may not contain empty lines.
 
 ## SMAF
 
