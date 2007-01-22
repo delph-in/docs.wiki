@@ -1,6 +1,6 @@
-# Delph-in Developers Meeting
+# DELPH-IN Developers Meeting
 
-This page contains some information about the Delph-in developers
+This page contains some information about the DELPH-IN developers
 meeting to be held at CSLI in 2007-03. We are trying a shorter meeting
 where people can talk about what they are doing and what they want to
 do, in an attempt to coordinate our efforts. Many potential participants
