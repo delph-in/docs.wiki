@@ -1,0 +1,35 @@
+# Delph-in Developers Meeting
+
+This page contains some information about the Delph-in developers
+meeting to be held at CSLI in 2007-03. We are trying a shorter meeting
+where people can talk about what they are doing and what they want to
+do, in an attempt to coordinate our efforts. Many potential participants
+are likely to be at CSLI a bit before/after the meeting, so individual
+issues can be worked on then.
+
+Date  
+Mar 1--2, 2007
+
+Place  
+CSLI, Stanford University
+
+Participants  
+[EmilyBender](EmilyBender), [FrancisBond](FrancisBond), Ann Copestake,
+[DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen),
+[UlrichSchaefer](UlrichSchaefer), [TimothyBaldwin](/TimothyBaldwin), ...
+(unconfirmed, more welcome)
+
+## Proposed Timetable
+
+The timetable has been left deliberately underspecified.
+
+|          |                                   |                             |
+|----------|-----------------------------------|-----------------------------|
+|          | Morning                           | Afternoon                   |
+| Thursday | Agenda Setting/What have we done? | What are we planning to do? |
+| Friday   | Funding possibilities             | Wrap up                     |
+
+## Topics
+
+-   When and where should the next summit be?
+-   incorporating WSD with parsing (FCB)
