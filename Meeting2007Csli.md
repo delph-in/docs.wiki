@@ -14,10 +14,10 @@ Place
 CSLI, Stanford University
 
 Participants  
-[EmilyBender](EmilyBender), [FrancisBond](FrancisBond), Ann Copestake,
-[DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen),
-[UlrichSchaefer](UlrichSchaefer), [TimothyBaldwin](/TimothyBaldwin), ...
-(unconfirmed, more welcome)
+[EmilyBender](EmilyBender), [FrancisBond](FrancisBond),
+[AnnCopestake](AnnCopestake), [DanFlickinger](DanFlickinger),
+[StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer),
+[TimothyBaldwin](/TimothyBaldwin), ... (unconfirmed, more welcome)
 
 ## Proposed Timetable
 
