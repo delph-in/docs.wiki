@@ -33,7 +33,7 @@ supports two different \`.mem' file formats. Both should work with the
 selective unpacking. But you will need the new format for
 grand-parenting features.
 
-Here is an sample session, where only the best 10 analyses are unpacked.
+Here is a sample session, where only the best 10 analyses are unpacked.
 
     [yzhang@takeshi erg.sep-06]$ cheap -packing=15 -nsolutions=10 english.grm
     reading `pet/english.set'... including `pet/common.set'... `pet/global.set'...
