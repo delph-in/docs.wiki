@@ -41,7 +41,6 @@ day, cf. [FeforPetApi](FeforPetApi).
 
 As of February 2005, there are no binary distributions of PET, and users
 should expect to compile their own executable files from source code
-(with the one exception of the flop binary for the older *main* and *oe*
 branches). Current PET development is always exclusively carried out on
 Linux (x86.32) environments, hence most (reasonably) recent Linux
 distributions should work well. PET ports for Solaris (sparc, using gcc)
@@ -58,17 +57,27 @@ available from the [PetDependencies](PetDependencies) page. Compiling
 without some of these packages should also be possible (giving up, for
 example, UniCode support, \[incr tsdb()\] integration, or the embedded
 MRS code), although these configurations have not been tested for quite
-some time. See the compile-time parameters -DICU, -DTSDBAPI, and -DECL).
+some time. See the configuration parameters --with-icu, --with-ecl,
+'--with-tsdb\`, etc.
 
 The current *main* source branch uses GNU autoconf and hence requires
-less manual configuration than earlier versions. Call the configure
-script as follows:
+less manual configuration than earlier versions. If you use a freshly
+checked out version from the svn repository, you should call
 
-     ./configure --with-tsdb=~/lkb --with-eclmrs=/usr/local --with-icu=/usr/local --with-xml=/usr/local --with-mrsdir=~/lkb/
+    aclocal && automake -a && autoconf
 
-Configure should tell you whether all the necessary libraries can be
-found, and then you can compile flop and cheap with make. There is no
-need for a seperate make mrs.
+in the directory containing configure.ac.
+
+If you have the boost, xerces-c, icu and ecl packages installed in
+system default locations, you should call the the configure script as
+follows:
+
+     ./configure --with-tsdb=~/lkb --with-xml --enable-qccomp
+
+The last two options are disabled by default, this is why they are
+listed here. Configure should tell you whether all the necessary
+libraries can be found, and then you can compile flop and cheap with
+make. There is no need for a seperate make mrs.
 
 For the *oe* branch, in order to compile the cheap parser executable,
 editing the Makefile in the cheap/ sub-directory will be needed. Near
