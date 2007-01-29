@@ -58,7 +58,7 @@ without some of these packages should also be possible (giving up, for
 example, UniCode support, \[incr tsdb()\] integration, or the embedded
 MRS code), although these configurations have not been tested for quite
 some time. See the configuration parameters --with-icu, --with-ecl,
-'--with-tsdb\`, etc.
+--with-tsdb, etc.
 
 The current *main* source branch uses GNU autoconf and hence requires
 less manual configuration than earlier versions. If you use a freshly
