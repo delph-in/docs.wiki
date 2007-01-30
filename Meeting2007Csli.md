@@ -17,7 +17,8 @@ Participants
 [EmilyBender](EmilyBender), [FrancisBond](FrancisBond),
 [AnnCopestake](AnnCopestake), [DanFlickinger](DanFlickinger),
 [StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer),
-[TimothyBaldwin](/TimothyBaldwin), ... (unconfirmed, more welcome)
+[TimothyBaldwin](/TimothyBaldwin),[ValiaKordoni](ValiaKordoni)
+(tentative; to be confirmed!) ... (unconfirmed, more welcome)
 
 ## Proposed Timetable
 
