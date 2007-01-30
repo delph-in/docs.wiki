@@ -21,3 +21,10 @@
 
 -   "What is the sound of one hand clapping?" "A noun phrase." --- Wendy
     Bannister
+
+-   "Unfortunately, no one can be told what the Matrix is. You have to
+    see it for yourself." --- Morpheus
+
+-   "Do not try and bend the spoon. That's impossible. Instead... only
+    try to realize the truth. ... Then you'll see, that it is not the
+    spoon that bends, it is only yourself." --- Spoon Boy
