@@ -24,11 +24,11 @@ Participants
 
 The timetable has been left deliberately underspecified.
 
-|          |                                   |                             |
-|----------|-----------------------------------|-----------------------------|
-|          | Morning                           | Afternoon                   |
-| Thursday | Agenda Setting/What have we done? | What are we planning to do? |
-| Friday   | Funding possibilities             | Wrap up                     |
+|                        |                                   |                             |
+|------------------------|-----------------------------------|-----------------------------|
+|                        | Morning                           | Afternoon                   |
+| Thursday (Cordura 104) | Agenda Setting/What have we done? | What are we planning to do? |
+| Friday (Cordura 100)   | Funding possibilities             | Wrap up                     |
 
 ## Topics
 
