@@ -46,9 +46,8 @@ respond to, bug reports of general interest (please always copy to
 lkb-bugs), announcements of fixes, new releases etc. All LKB users are
 encouraged to \[<http://lists.delph-in.net/mailman/listinfo/lkb>
 subscribe\]. Note that you cannot mail to the list without being a
-subscriber (of course you can unsubscribe at any time). The list is
-currently not moderated but will be if there is a significant level of
-spam. Anything you post to the list will be
+subscriber (of course you can unsubscribe at any time). Messages may be
+held for moderation. Anything you post to the list will be
 \[<http://lists.delph-in.net/archive/lkb/> archived\].
 
 # Bug reporting
