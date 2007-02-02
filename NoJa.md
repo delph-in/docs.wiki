@@ -92,7 +92,7 @@ Not all of the bits have been publically released yet (2006-06-09).
       (insert (format ":ld %s/dot.clinit.cl\n" logon-root))
       (fi:inferior-lisp-newline)
       ;; load the machine translation controller
-      (fi:eval-in-lisp "(lmt)")
+      (insert "(lmt)") 
       ;; load the tsdb settings
       (insert (format ":ld %s/dot.tsdbrc\n" logon-root))
       (fi:inferior-lisp-newline)
