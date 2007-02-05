@@ -9,7 +9,7 @@ SMAF XML can be sent directly to the PET input stream. Eg.
 Alternatively the SMAF XML may be provided as the contents of a file.
 Syntax: '@' + FILENAME. Eg.
 
-    ~/tmp/sample.smaf
+    @/tmp/sample.smaf
 
 SMAF configuration support (as in the LKB) is currently pending. At
 present only two, hard-coded, edge types are handled, allowing a simple
