@@ -63,6 +63,9 @@ Wikipedia has a number of links to different translations:
 <http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar> (see on the
 left) (AF)
 
+Thai version:
+<http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html>
+
 ### Universal Declaration of Human Rights
 
 -   \- URL: <http://www.unhchr.ch/udhr/navigate/alpha.htm>
