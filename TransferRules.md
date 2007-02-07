@@ -121,3 +121,16 @@ the predicates in **\*transfer-interlingua-predicates\***.
 
     (defparameter *transfer-interlingua-predicates*
       '(lkb::named_rel lkb::proposition_m_rel))
+
+# Trouble Shooting
+
+When you are transferring and then generating and get a message like
+this:
+
+    [10:59:24] translate(): read 1 MRS as generator input.
+    [10:59:24] translate(): processing MRS # 0 (4 EPs).
+    [10:59:24] translate(): error `Problem in create-liszt-fs-from-rels'.
+
+The most likely cause is types in the MRS being read that aren't in the
+feature structure of the grammar used to generate. You need to transfer
+them or delete them using the \[wiki:[LogonVpm](LogonVpm) VPM\].
