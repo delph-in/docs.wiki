@@ -22,3 +22,6 @@ instructions.
 
 -   [JacyPerformance](JacyPerformance): Documentation on how to improve
     the grammar's performance.
+
+-   [MatrixMrsTestSuiteJa](MatrixMrsTestSuiteJa): Results of parsing the
+    MRS test suite.
