@@ -14,6 +14,8 @@ precompiled binary may choose to install the source code too, of course,
 for example when trying to decide how to customize LKB behavior, or
 simply as a somewhat low-level form of reference documentation.
 
+[TableOfContents](/TableOfContents)
+
 # Supported Hard- and Software Platforms
 
 As of June 2005, ready-to-run binaries are available for the following
@@ -370,3 +372,23 @@ see:
     version of the LKB;
 
 -   other Lkb pages - use the wiki search facilities to find them.
+
+# Trouble Shooting
+
+## amd64 Version
+
+(2007-02-08) On ubuntu edgy the latest amd64 binaries require you to
+
+-   install your own libXm.so.3 (sudo apt-get install libmotif3)
+
+    -   This solves the following error
+
+<!-- -->
+
+    Warning: Loading clim2:climxm.so failed with error: libXm.so.3: wrong
+    ELF class: ELFCLASS32.
+
+-   install the lib32 compatibility libraries
+    (sudo apt-get install lib32stdc++6 lib32gcc1)
+
+    -   This allows swish++ and so on to work.
