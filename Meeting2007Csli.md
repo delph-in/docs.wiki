@@ -25,13 +25,20 @@ Participants
 
 The timetable has been left deliberately underspecified.
 
-|                        |                                   |                             |
-|------------------------|-----------------------------------|-----------------------------|
-|                        | Morning                           | Afternoon                   |
-| Thursday (Cordura 104) | Agenda Setting/What have we done? | What are we planning to do? |
-| Friday (Cordura 100)   | Funding possibilities             | Wrap up                     |
+|                        |                                                        |                             |
+|------------------------|--------------------------------------------------------|-----------------------------|
+|                        | Morning                                                | Afternoon                   |
+| Thursday (Cordura 104) | What have we done: 15+ minutes/site --- Agenda Setting | What are we planning to do? |
+| Friday (Cordura 100)   | Funding possibilities                                  | Wrap up                     |
 
 ## Topics
 
+-   Site reports
+    -   DPF/Oe: Oslo and CSLI (maybe two)
+    -   FCB: NTT and NICT
+    -   AAC: Cambridge
+    -   US: DFKI
+    -   TB: Melbourne
 -   When and where should the next summit be?
 -   incorporating WSD with parsing (FCB)
+-   Idiom checking in pet
