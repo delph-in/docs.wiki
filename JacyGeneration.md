@@ -108,6 +108,8 @@ Note that this is a list of lex-ids, not predicate names.
 
 ## Fixup MRS (mrsglobals.lsp)
 
+## Fixup MRS (mrsglobals.lsp)
+
     ;;; Filter out uninformative information on the MRS attributes
     ;;; This will probably change soon
     (setf %mrs-extras-filter%
@@ -134,3 +136,16 @@ This is useful when you are debugging.
         "~/delphin/grammars/japanese/generation.mtr")
        "Generator Triggger Rules"
        :filter nil :task :trigger :recurse nil :subsume nil))
+
+## MRS Semantic Equivalence Check
+
+At the end of generation, the lkb checks that the MRS of the generated
+string is subsumed by the input MRS. That is, it contains all the
+information in the input. You can omit the check entirely by setting
+\*bypass-equality-check\* to t. You can relax the check by setting the
+post-generation semantic equivalence check to filter mode, i.e. prefer
+results that satisfy the test when available, but if no outputs pass the
+equivalence test at all, then output all complete generator results.
+This is set in lkb/globals.lsp.
+
+    (setf *bypass-equality-check* :filter)
