@@ -30,7 +30,7 @@ There is also a mysterious fifth element FLAGS, which has three subtypes
 (OPTIONAL, EQUAL, SUBSUME).
 
 -   \- EQUAL: takes a list of identifiers and forces an equality
-    comparison instead of a subsumsion
+    comparison instead of a subsumption
     -   test wherever they appear in the rule.
 
     \- OPTIONAL: has value of + or - and makes application of the rule
@@ -134,3 +134,11 @@ this:
 The most likely cause is types in the MRS being read that aren't in the
 feature structure of the grammar used to generate. You need to transfer
 them or delete them using the \[wiki:[LogonVpm](LogonVpm) VPM\].
+
+## To ensure something is a noun
+
+Check that its in the scope of a quantifier.
+
+    CONTEXT.HCONS < qeq & [ LARG #h0 ] >,
+      INPUT.RELS < [ PRED #pred, LBL #h0, ARG0 #x1 & x & [ NUM pl ] ],
+                   [ PRED mass_noun_mark, LBL #h0, ARG0 #x1 ] >,
