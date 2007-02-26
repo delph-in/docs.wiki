@@ -34,11 +34,13 @@ The timetable has been left deliberately underspecified.
 ## Topics
 
 -   Site reports
-    -   DPF/Oe: Oslo and CSLI (maybe two)
+    -   DPF: CSLI
+    -   Oe: Oslo/Logon
     -   FCB: NTT and NICT
     -   AAC: Cambridge
     -   US: DFKI
     -   TB: Melbourne
+    -   EB: Washington (afternoon)
 -   When and where should the next summit be?
 -   incorporating WSD with parsing (FCB)
 -   Idiom checking in pet
