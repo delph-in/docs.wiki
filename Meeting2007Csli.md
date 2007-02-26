@@ -27,7 +27,7 @@ The timetable has been left deliberately underspecified.
 
 |                        |                                                        |                             |
 |------------------------|--------------------------------------------------------|-----------------------------|
-|                        | Morning                                                | Afternoon                   |
+|                        | Morning (10:00-12:00)                                  | Afternoon (13:30-17:30)     |
 | Thursday (Cordura 104) | What have we done: 15+ minutes/site --- Agenda Setting | What are we planning to do? |
 | Friday (Cordura 100)   | Funding possibilities                                  | Wrap up                     |
 
