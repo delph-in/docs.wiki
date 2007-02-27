@@ -38,7 +38,7 @@ The timetable has been left deliberately underspecified.
     -   Oe: Oslo/Logon
     -   FCB: NTT and NICT
     -   AAC: Cambridge
-    -   US: DFKI
+    -   US: DFKI and UdS
     -   TB: Melbourne
     -   EB: Washington (afternoon)
 -   When and where should the next summit be?
