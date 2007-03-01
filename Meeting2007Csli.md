@@ -42,5 +42,11 @@ The timetable has been left deliberately underspecified.
     -   TB: Melbourne
     -   EB: Washington (afternoon)
 -   When and where should the next summit be?
--   incorporating WSD with parsing (FCB)
--   Idiom checking in pet
+    -   incorporating WSD with parsing (FCB)
+    -   Idiom checking in pet
+    -   pragmatics
+    -   SBCL
+    -   lextype DB
+    -   parse-selection (unsupervised)
+    -   testing
+    -   Delphin Acknowledgments
