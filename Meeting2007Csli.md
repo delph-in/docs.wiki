@@ -53,6 +53,11 @@ The timetable has been left deliberately underspecified.
     -   multilingual super tagging
     -   harmonizing analayses
     -   authorship
-        -   broad support for the idea of page ownership
-        -   "developer notes" vs. "user notes" to differentiate implicit
-            level of support/commitment to content of page
+        -   broad support for the idea of page ownership for core pages
+        -   (loose concept of) "developer notes" vs. "user notes" to
+            differentiate implicit level of support/commitment to
+            content of page
+        -   quality control of user notes not by explicit
+            checking/correction on the part of the developer(s) but by
+            developer(s) giving (time-stamped) endorsement to pages iff
+            they agree that the content is correct
