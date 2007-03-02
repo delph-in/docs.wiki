@@ -1,3 +1,8 @@
+# Page Authorship
+
+This page is written and maintained by [EmilyBender](EmilyBender).
+Please send comments by email.
+
 # Overview
 
 The LinGO Grammar Matrix is an open-source starter-kit for rapid
