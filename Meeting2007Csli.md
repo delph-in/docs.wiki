@@ -52,3 +52,7 @@ The timetable has been left deliberately underspecified.
     -   Delphin Acknowledgments
     -   multilingual super tagging
     -   harmonizing analayses
+    -   authorship
+        -   broad support for the idea of page ownership
+        -   "developer notes" vs. "user notes" to differentiate implicit
+            level of support/commitment to content of page
