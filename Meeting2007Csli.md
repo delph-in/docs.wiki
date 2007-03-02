@@ -39,12 +39,16 @@ The timetable has been left deliberately underspecified.
     -   US: DFKI and UdS
     -   TB: Melbourne
     -   EB: Washington (afternoon)
--   When and where should the next summit be?
+-   Agenda
+    -   When and where should the next summit be?
     -   incorporating WSD with parsing (FCB)
     -   Idiom checking in pet
     -   pragmatics
+    -   font issues
     -   SBCL
     -   lextype DB
     -   parse-selection (unsupervised)
     -   testing
     -   Delphin Acknowledgments
+    -   multilingual super tagging
+    -   harmonizing analayses
