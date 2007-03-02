@@ -17,9 +17,7 @@ Participants
 [EmilyBender](EmilyBender), [FrancisBond](FrancisBond),
 [AnnCopestake](AnnCopestake), [DanFlickinger](DanFlickinger),
 [StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer) (arr
-28feb afternoon, dep 04mar noon),
-[TimothyBaldwin](/TimothyBaldwin),[ValiaKordoni](ValiaKordoni)
-(tentative; to be confirmed!) ... (unconfirmed, more welcome)
+28feb afternoon, dep 04mar noon), [TimothyBaldwin](/TimothyBaldwin).
 
 ## Proposed Timetable
 
