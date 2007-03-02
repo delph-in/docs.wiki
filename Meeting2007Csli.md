@@ -69,4 +69,6 @@ The timetable has been left deliberately underspecified.
         -   co-laboratories/cyber-infrastructure as means for future
             funding?
         -   application areas: ontology extraction? natural language
-            querying of DBs?
+            querying of DBs? intelligent bots?
+        -   JHU style workshop where we build an application over a
+            period of weeks?
