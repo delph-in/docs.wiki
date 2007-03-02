@@ -61,3 +61,6 @@ The timetable has been left deliberately underspecified.
             checking/correction on the part of the developer(s) but by
             developer(s) giving (time-stamped) endorsement to pages iff
             they agree that the content is correct
+    -   funding
+        -   make list of grants which make use of DELPH-IN resources/are
+            carried out under the DELPH-IN banner
