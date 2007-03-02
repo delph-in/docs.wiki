@@ -64,3 +64,9 @@ The timetable has been left deliberately underspecified.
     -   funding
         -   make list of grants which make use of DELPH-IN resources/are
             carried out under the DELPH-IN banner
+        -   loose mechanism for synchronising on grant applications to
+            facilitate co-funding grant opportunities
+        -   co-laboratories/cyber-infrastructure as means for future
+            funding?
+        -   application areas: ontology extraction? natural language
+            querying of DBs?
