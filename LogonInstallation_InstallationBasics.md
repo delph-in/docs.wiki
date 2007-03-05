@@ -89,6 +89,12 @@ the 32-bit binaries are also required). When unpacked, these archives
 will create a LOGON source tree near-identical to what can be retrieved
 via the project-internal CVS server.
 
+For the 64bit version, you also need the 32bit compatibility libraries,
+and the [OpenMotif](/OpenMotif) libraries. On Ubuntu 6.10 you can get
+them with:
+
+    sudo apt-get install lib32gcc1 lib32stdc++6 libmotif3 
+
 # (2) Adjusting your Account Settings for LOGON Parameters
 
 Edit the file \~/.bashrc (your shell start-up configuration file) and
