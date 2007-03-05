@@ -90,10 +90,10 @@ will create a LOGON source tree near-identical to what can be retrieved
 via the project-internal CVS server.
 
 For the 64bit version, you also need the 32bit compatibility libraries,
-and the [OpenMotif](/OpenMotif) libraries. On Ubuntu 6.10 you can get
-them with:
+and possibly some other libraries, such as libmotif and gtk1.2 to get
+yzlui working. On Ubuntu 6.10 you can get them with:
 
-    sudo apt-get install lib32gcc1 lib32stdc++6 libmotif3 
+    sudo apt-get install ia32-libs lib32gcc1 lib32stdc++6 libmotif3 
 
 # (2) Adjusting your Account Settings for LOGON Parameters
 
