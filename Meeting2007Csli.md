@@ -16,8 +16,8 @@ CSLI, Stanford University
 Participants  
 [EmilyBender](EmilyBender), [FrancisBond](FrancisBond),
 [AnnCopestake](AnnCopestake), [DanFlickinger](DanFlickinger),
-[StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer) (arr
-28feb afternoon, dep 04mar noon), [TimothyBaldwin](/TimothyBaldwin).
+[StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer),
+[TimothyBaldwin](/TimothyBaldwin).
 
 ## Proposed Timetable
 
