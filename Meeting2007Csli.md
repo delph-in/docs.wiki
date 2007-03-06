@@ -72,3 +72,5 @@ The timetable has been left deliberately underspecified.
             querying of DBs? intelligent bots?
         -   JHU style workshop where we build an application over a
             period of weeks?
+
+<http://www.dfki.de/~uschaefer/delph-in/csli_whiteboard.jpg>
