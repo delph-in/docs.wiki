@@ -44,3 +44,13 @@ mailing list (e.g., non-ascii encodings).
 
 -   **Linear precedence constraints**: see
     [LkbLpconstraints](LkbLpconstraints) for a discussion document.
+
+-   Control over font size in show-gen-output windows (for demo
+    purposes).
+
+-   Filter in the generator that refrains from applying lex rules which
+    add constraints to e.g., PNG which are incompatible with the input.
+    (This should keep edges corresponding to verbs inflection for the
+    "wrong" agreement from overpopulating the gen-chart.) This turned
+    out to be particularly problematic in Zulu, which inflects for both
+    objects and subjects and makes a \~18-way distinction in each case.
