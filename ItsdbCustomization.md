@@ -12,13 +12,13 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 <!-- -->
 
-    (tsdb :home "/home/oe/src/itsdb/src/tsdb/home")
+    (tsdb:tsdb :home "/home/oe/src/itsdb/src/tsdb/home")
 
 -   To set the location of skeletons
 
 <!-- -->
 
-    (tsdb :skeletons "/home/oe/src/lkb/src/tsdb/skeletons/english")
+    (tsdb:tsdb :skeletons "/home/oe/src/lkb/src/tsdb/skeletons/english")
 
 -   To set what gets exported:
 
