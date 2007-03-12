@@ -22,12 +22,12 @@ hosts that are to run PET.
 To process anything that exceeds 7-bit ASCII (which is no longer
 sufficient, even, for the \[<http://www.delph-in.net/erg/> English
 Resource Grammar\]), PET makes use of the
-\[<http://ibm.com/software/globalization/icu/> International Components
-for [UniCode](/UniCode)\] (ICU) library which is available in
-open-source from IBM. As of February 2005, ICU version 3.2 is known to
-work, but earlier revisions (starting from, say, 2.6 upwards) should
-also be suitable. The build process for ICU is simple; the following
-worked for me (in its source/ sub-directory):
+\[<http://icu.sourceforge.net/download/> International Components for
+[UniCode](/UniCode)\] (ICU) library which is available in open-source
+from IBM. As of February 2005, ICU version 3.2 is known to work, but
+earlier revisions (starting from, say, 2.6 upwards) should also be
+suitable. The build process for ICU is simple; the following worked for
+me (in its source/ sub-directory):
 
       ./configure --prefix=/lingo/local
       make
