@@ -5,6 +5,9 @@ instructions.
 
 -   [JacyValence](JacyValence): Information on verb subcategorization.
 
+-   [JacyMorphology](JacyMorphology): Some notes on the Jacy
+    inflectional classes
+
 -   [JacyGeneration](JacyGeneration): Some Notes on Generation.
 
 -   [JacyIdiom](JacyIdiom): Description of how to implement idioms in a
