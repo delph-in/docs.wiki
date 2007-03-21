@@ -22,6 +22,9 @@ Some features of PET include:
     failures - lattice input (yy-mode) - a variety of XML-based input
     formats that generalize the lattice-oriented YY input mode
 
+When installed, PET comprises the executable files cheap (bottom-up
+chart parser), flop (the grammar compiler) and fspp (tokenizer).
+
 # Obtaining PET
 
 The different branches of PET source code that existed until lately have
@@ -110,6 +113,21 @@ compiling cheap itself:
 
 The latter step should result in a dynamically-linked binary cheap that
 implements the PET run-time parser.
+
+As of December 2006, a patch is necessary in order to use the PET svn
+repository version with the latest version of LKB. See the following
+thread in the developers mailing list:
+
+\[<http://lists.delph-in.net/archive/developers/2006/000691.html>\]
+
+# Compiling a grammar
+
+One needs to preprocess the grammar files (for example english.tdl for
+the ERG grammar) to be used with pet:
+
+     flop english.tdl
+
+This command generates the compiled grammar english.grm.
 
 # Running PET
 
