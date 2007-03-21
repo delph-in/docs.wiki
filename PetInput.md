@@ -52,9 +52,10 @@ recognizer) into the parser.
 There are at least three existing descriptions of YY input mode that we
 should merge into one for this page. Here is mine (oe, 06/10/04).
 
-In this example, the words are shown on seperate lines for clarity. In
-the actual input, each line is a seperate utterence, so the words must
-all be on the same line with a trailing carriage return.
+In this example, the words are shown on separate lines for clarity. In
+the actual input, each line is a separate utterance, so **the words must
+all be on the same line with a trailing carriage return at the end of
+the utterance**.
 
       (42, 0, 1, 1, "This" "This", 0, "null", "DD1" 1.00)
       (43, 1, 2, 1, "FAQ" "FAQ", 0, "null", "NP1" 1.00)
