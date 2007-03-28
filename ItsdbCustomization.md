@@ -22,7 +22,7 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 -   To set what gets exported:
 
-{{{(setf \*redwoods-export-values\*
+{{{(setf tsdb::\*redwoods-export-values\*
 
 -   '(:derivation :tree :avm :mrs :prolog))}}}
 
@@ -41,13 +41,13 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 <!-- -->
 
-    (setf *tsdb-maximal-number-of-edges* 10000) 
+    (setf tsdb::*tsdb-maximal-number-of-edges* 10000) 
 
 -   Maximum number of detailed results saved (derivation trees etc.)
 
 <!-- -->
 
-    (setf *tsdb-maximal-number-of-results* 1000)
+    (setf tsdb::*tsdb-maximal-number-of-results* 1000)
 
 -   To include (or not) parses marked as dis-preferred when exporting:
 
@@ -66,7 +66,7 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 <!-- -->
 
-    (setf *tsdb-instance-template* "hinoki/%t/%d")
+    (setf tsdb::*tsdb-instance-template* "hinoki/%t/%d")
 
 Values include:
 
