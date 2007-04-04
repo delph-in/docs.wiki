@@ -37,3 +37,8 @@
 
     -   \[<http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html>
         HPSG Grammar Engineering\] (Petter Haugereid)
+
+-   \[<http://www.sdsu.edu/> San Diego State University\] course on
+
+    -   \[<http://bulba.sdsu.edu/cl/Members/rmalouf/courses/ling-620-advanced-formal-syntax-spring-2007>
+        Advanced Formal Syntax\] (Rob Malouf)
