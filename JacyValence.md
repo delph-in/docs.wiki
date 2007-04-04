@@ -7,7 +7,7 @@ These are the main verb valencies currently used in JACY (2006-02-07):
 | cop-stem\_transitive         | が     |     | NA-ADJ | \+  |       |     | だ, です、で は ない   |                                        |
 | cop\_transitive              | が     |     | COP    | \+  |       |     | だ, な                 |                                        |
 | intransitive                 | が     |     |        |     |       |     | 歯みがき\[する\], 座る | intrans-{v,c}-stem-lex, vn-intrans-lex |
-| ga-ni\_transitive            | が     |     | に     |     |       |     | 絡まる                 |                                        |
+| ga-ni\_transitive            | が     |     | に     |     |       |     | 絡まる                 | v2-{v,c,kurusuru,infinitive}-stem-lex  |
 | ga-to-ni\_transitive1        | が     |     | と/に  |     |       |     | 似る                   |                                        |
 | ga-to-ni\_transitive2        | が     |     | と/に  | \+  |       |     | なる, 成る、 為る      |                                        |
 | ga-to\_transitive1           | が     |     | と     | \+  |       |     | 考える                 |                                        |
