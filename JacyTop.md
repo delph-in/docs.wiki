@@ -17,18 +17,24 @@ multilingual approaches to grammatical phenomena and building a matrix
 grammar that can be used as the basis for the development of further
 grammars.
 
-Melanie Siegel is the principal JACY developer. Major contributions came
-from Emily Bender (University of Washington), especially concerning the
-MRS construction and numeral expressions. Stephan Oepen (Universitetet i
-Oslo & CSLI Stanford) contributed support on the grammar development
-environment, Japanese font encodings and inclusion of [ChaSen](/ChaSen).
-Ulrich Callmeier (acrolinx GmbH) contributed the requirements for
-letting the grammar run on his fast and efficient PET system. Akira
-Ohtani, Chikara Hashimoto (Kyoto University), Francis Bond, Sanae
-Fujita, Shigeko Nariyama and Takaaki Tanaka (NTT Communication Science
-Laboratories - Machine Translation Research Group) contributed grammar
-extensions, especially for verbal compounds and relative sentence
-constructions, and many lexicon entries.
+Current development is mainly being done by [FrancisBond](FrancisBond)
+at \[<http://www2.nict.go.jp/x/x161/en/index.html> NiCT\], with help
+from Takayuki Kuribayashi and Chikara Hshimoto. We plan to commit a new
+major release sometime in 2007-04.
+
+Melanie Siegel is the original principal JACY developer. Major
+contributions came from [EmilyBender](EmilyBender) (University of
+Washington), especially concerning the MRS construction and numeral
+expressions. [StephanOepen](StephanOepen) (Universitetet i Oslo & CSLI
+Stanford) contributed support on the grammar development environment,
+Japanese font encodings and inclusion of [ChaSen](/ChaSen). Ulrich
+Callmeier (acrolinx GmbH) contributed the requirements for letting the
+grammar run on his fast and efficient PET system. Akira Ohtani,
+[ChikaraHashimoto](ChikaraHashimoto) (Kyoto University),
+[FrancisBond](FrancisBond), Sanae Fujita, Shigeko Nariyama and Takaaki
+Tanaka (NTT Communication Science Laboratories - Machine Translation
+Research Group) contributed grammar extensions, especially for verbal
+compounds and relative sentence constructions, and many lexicon entries.
 
 A presentation explaining grammar fundamentals can be downloaded
 (<http://www.delph-in.net/jacy/jacy.pdf>). There is some on-line
@@ -78,9 +84,13 @@ version available.
 
 # Using the Grammar
 
-Here are some instructions on how to install and run the grammar. Thanks
-to Francis Bond, Stephan Oepen, Atsuko Shimada, Ulrich Callmeier and
-Yoshihiro Morimoto for helping to set these up.
+Here are some slightly out of date instructions on how to install and
+run the grammar. Currently the easiest way to install it is through the
+automated installation ([LkbInstallation](LkbInstallation)) with the
+option --jacy.
+
+Thanks to Francis Bond, Stephan Oepen, Atsuko Shimada, Ulrich Callmeier
+and Yoshihiro Morimoto for helping to set these up.
 
 This is needed for running the JACY grammar :
 
