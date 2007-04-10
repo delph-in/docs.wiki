@@ -19,7 +19,7 @@ grammars.
 
 Current development is mainly being done by [FrancisBond](FrancisBond)
 at \[<http://www2.nict.go.jp/x/x161/en/index.html> NiCT\], with help
-from Takayuki Kuribayashi and Chikara Hshimoto. We plan to commit a new
+from Takayuki Kuribayashi and Chikara Hashimoto. We plan to commit a new
 major release sometime in 2007-04.
 
 Melanie Siegel is the original principal JACY developer. Major
