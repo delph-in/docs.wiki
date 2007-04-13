@@ -4,3 +4,5 @@ We should start documenting:
 
 -   Matrixdef file syntax
 -   MatrixTDB procedures
+-   Our current thoughts/worries about affixes and eliciting information
+    about them.
