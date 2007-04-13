@@ -52,10 +52,13 @@ in addition to the Matrix mailing list.
 
 # Current events
 
--   We are currently working on an initial set of modules to handle
-    recurring yet non-universal patterns, including word order systems,
-    different strategies for sentential negation, and different
-    strategies for yes-no questions.
--   The Grammar Matrix is unfortunatley presently incompatible with the
+-   We are currently expanding the phenomenon libraries to include case,
+    agreement, tense and aspect, as well as extensions to the existing
+    libraries for word order, sentential negation, yes-no questions and
+    coordination.
+
+-   The Grammar Matrix is unfortunately presently incompatible with the
     PET system, until PET catches up with Matrix-inspired changes to tdl
     as interpreted by the LKB (namely :+).
+
+-   [MatrixDevTop](MatrixDevTop): Notes for Matrix developers
