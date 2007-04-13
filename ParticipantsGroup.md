@@ -155,6 +155,8 @@ interfere with access control.
 
     -   (unable to attend)
 
+-   KellyO'Hara
+
 -   [StephanOepen](StephanOepen)
 
     -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
