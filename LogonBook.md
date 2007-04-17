@@ -116,4 +116,6 @@ Once typeset and processed by BibTeX, this will yield:
 To create additional BibTeX entries, please add to the chapter-local
 file, within the same sub-directory as the chapter.tex file. The name of
 each per-chapter BibTeX file reflects the chapter name, e.g.
-introduction/introduction.bib for the first chapter.
+introduction/introduction.bib for the first chapter. The editors will
+compare per-chapter entries and over time unify new entries into the
+shared master.bib.
