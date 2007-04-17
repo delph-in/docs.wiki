@@ -49,3 +49,71 @@ simply invoke the following within the submission/ directory:
 # Common Acronyms and Abbreviations
 
 # Bibliographic References
+
+For all citations and bibliographic references, we will use the BibTeX
+facilities, specifically, the
+\[<http://www.dante.de/CTAN//biblio/bibtex/contrib/apacite/apacite.pdf>
+APA citation style\]. Please consult the files logon.bib and master.bib
+(in the top-level submission/ directory of the book source tree) for
+existing entries and inspiration in creating new entries. Specifically,
+please obey the following format in creating citation keys:
+
+-   for references with a single author, use the last name suffixed with
+    the last two
+
+    digits of the year of publication, e.g. Alshawi:92. In case there
+    are multiple entries by the same name in any given year, add
+    additional letter suffices, e.g. Erbach:91a.
+
+-   for multi-authored references, compose the first three letter of the
+    first three
+
+    authors, plus the two-digit year, e.g. Ber:Hel:04 for Beermann and
+    Hellan (2004) and Bon:Oep:Sie:05 for Bond, Oepen, Siegel, Copestake,
+    and Flickinger (2005).
+
+We plan to continually grow our collection of BibTeX entries and share
+it with all contributors, therefore consistency of entries is important.
+Also, note that master.bib provides a set of pre-defined strings, e.g.
+for the names of conferences and institutions; where applicable, please
+make good use of these or add additional ones, e.g.
+
+      @string{MONS:04 = {Rapport fra det 10. møte om norsk språk}}
+
+      @inproceedings{Joh:Nyg:04b,
+        author = {Janne Bondi Johannessen and Lars Nygaard},
+        title = {Oslo-skogen. {E}n trebank for norsk},
+        booktitle = MONS:04,
+        address = {Kristiansand, Norway},
+        pages = {},
+        year = 2004
+      }
+
+As regards in-text bibliographic references, the APA citation package
+provides three basic macros: \\cite{}, \\citeA{}, and \\citeNP{}. The
+first form yields a reference enclosed in parenthesis, suitable for
+citations that serve as background information, i.e. typically act like
+parentheticals to their context of use. The second form only
+parenthesizes the year of publication and is suitable for references
+that serve a grammatical function in their context of use. Finally, the
+third form lacks all parentheses and can be used to avoid double
+embedding, i.e. when used within an enclosing set of parentheses.
+Consider the following example to see the three distinct forms:
+
+      \citeA{Lon:Oep:Ber:04} sketch the LOGON MT system, which has some superficial similarity
+      to the earlier VerbMobil effort \cite{Wahlster:00} and employs semantic transfer in the
+      framework of Minimal Recursion Semantics (MRS; \citeNP{Cop:Fli:Pol:05}).
+
+Once typeset and processed by BibTeX, this will yield:
+
+-   Lønning, et al. (2004) sketch the LOGON MT system, which has some
+    superficial similarity
+
+    to the earlier VerbMobil effort (Wahlster, 2000) and employs
+    semantic transfer in the framework of Minimal Recursion Semantics
+    (MRS; Copestake, et al., 2005).
+
+To create additional BibTeX entries, please add to the chapter-local
+file, within the same sub-directory as the chapter.tex file. The name of
+each per-chapter BibTeX file reflects the chapter name, e.g.
+introduction/introduction.bib for the first chapter.
