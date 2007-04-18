@@ -106,12 +106,19 @@ Consider the following example to see the three distinct forms:
 
 Once typeset and processed by BibTeX, this will yield:
 
--   Lønning, et al. (2004) sketch the LOGON MT system, which has some
-    superficial similarity
+-   *Lønning, et al. (2004) sketch the LOGON MT system, which has some
+    superficial similarity to the earlier VerbMobil effort
+    (Wahlster, 2000) and employs semantic transfer in the framework of
+    Minimal Recursion Semantics (MRS; Copestake, et al., 2005).*
 
-    to the earlier VerbMobil effort (Wahlster, 2000) and employs
-    semantic transfer in the framework of Minimal Recursion Semantics
-    (MRS; Copestake, et al., 2005).
+As we aim to cross-reference within the book, we will frequently want to
+refer to other chapters in the LOGON volume. Our LaTeX set-up includes
+mock citation commands for in-volume references analoguous to the APA
+citation commands, viz. \\Cite{}, \\CiteA{}, and \\CiteNP{}. Valid
+citation keys for these commands, are chapter identifiers (corresponding
+to each sub-directory below submission/, e.g. *introduction*,
+*fundamentals*, *demonstrator*, *norgram*, *parsing*, *trepil*, *erg*,
+*redwoods*, et al.
 
 To create additional BibTeX entries, please add to the chapter-local
 file, within the same sub-directory as the chapter.tex file. The name of
