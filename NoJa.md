@@ -210,4 +210,6 @@ Gain the admiration and respect of many by:
 
 -   running things from the DELPH-IN CVS
 -   running the parser using a cheap client instead of lisp
--   setting up the tsdb cpus as a list append...
+-   setting up the tsdb cpus as a list append... + Japanese grammar
+    overgenerates passive (passive is PASS +, non-passive is boolean) -
+    fix in vpm
