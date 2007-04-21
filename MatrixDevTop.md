@@ -6,3 +6,5 @@ We should start documenting:
 -   MatrixTDB procedures
 -   Our current thoughts/worries about affixes and eliciting information
     about them.
+
+\["4-16 Meeting Notes"\]
