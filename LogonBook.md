@@ -48,6 +48,54 @@ simply invoke the following within the submission/ directory:
 
 # Common Acronyms and Abbreviations
 
+People, even within our homogeneous consortium, differ in their
+aesthetic judgment, specifically when it comes to typography. The
+publishing house and its copy editor(s) will have the final decision on
+all aspects of typesetting, including sentence-final spacing, the use of
+commas or not following common abbreviations like *e.g.*, *i.e.*, *viz.*
+et al., the conventions used for quote marks, spacing around dashes, and
+even the choice of font attributes in various contexts. During the final
+copy editing phase of the volume, we will all have to devote some effort
+to making our LaTeX sources conformant to specific instructions provided
+by the copy editors. However, for some known sources of variation, we
+can proactively use LaTeX macros to simplify this task. Specifically, we
+ask that you use the existing \\eg, \\ie, \\viz, et al. macros, combined
+with pre-defined macros for all-caps acronyms for example:
+
+      \mrs\ is the common meaning representation language in \logon, \ie\ the
+      interface representation between components.
+
+Note the trailing backslash following all macros that are followed by a
+space, which is required for the space to appear in the output. In the
+case of a non-alpha, non-space character following the macro, there is
+no need for the extra backslash, hence the comma follows the \\logon
+macro directly in this example. This requirement implies that the plural
+of macros has to be formed as, say, \\xle{}s, because without the
+intervening empty parameter list {}, the macro name would appear to be
+*xles*, which is undefined. For convenience, \\mrss is an exception to
+this rule, where we provide a plural form of the macro already, because
+it is quite common. Please consult the macro definitions in logon.sty
+for the names of existing macros, and please do not hesitate to define
+more (typically at the top of your own chapter.tex, though you might
+also nominate them for inclusion in the global macro file).
+
+Following are a few more general LaTeX recommendations (with more to
+come, surely):
+
+-   For emphasis in running text, use the \\emph{} macro rather than the
+    deprecated \\em, e.g.
+    We define \\emph{coverage} as the ratio of ...; the benefit of
+    \\emph{} over \\em is that it automatically inserts what is know as
+    *italic correction*, i.e. what would otherwise have to be typeset as
+    {\\em coverage\\/}.
+
+-   Avoid the use of bold face in running text; bold can be suitable in
+    the keys of itemized definitions or table headings, but it should
+    not be used in running text for emphasis.
+
+-   Avoid simple double quotes ("); use LaTeX-style opening and closing
+    sequences of back and single quotes, respectively, instead.
+
 # Bibliographic References
 
 For all citations and bibliographic references, we will use the BibTeX
