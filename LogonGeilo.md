@@ -32,15 +32,15 @@ Oslo or Bergen. For travel to and from Oslo airport, please see the
 twenty minutes between Oslo S (the main train station) and Gardermoen
 (the airport).
 
--   |          |            |           |
-    |----------|------------|-----------|
-    | **Date** | **Oslo S** | **Geilo** |
-    | 6-jun    | 08:11      | 11:42     |
-    | 6-jun    | 10:33      | 14:37     |
-    | 6-jun    | 16:07      | 19:33     |
-    | 6-jun    | 23:11      | 03:25     |
-    | 7-jun    | 08:11      | 11:42     |
-    | 7-jun    | 10:33      | 14:37     |
+-   |          |            |              |           |
+    |----------|------------|--------------|-----------|
+    | **Date** | **Oslo S** | **Hønefoss** | **Geilo** |
+    | 6-jun    | 08:11      | 09:38        | 11:42     |
+    | 6-jun    | 10:33      | 12:25        | 14:37     |
+    | 6-jun    | 16:07      | 17:37        | 19:33     |
+    | 6-jun    | 23:11      | 00:56        | 03:25     |
+    | 7-jun    | 08:11      | 09:38        | 11:42     |
+    | 7-jun    | 10:33      | 12:25        | 14:37     |
 
     |          |            |           |
     |----------|------------|-----------|
@@ -56,14 +56,14 @@ It will be possible to catch a train back to Bergen or Oslo right after
 completion of the meeting on Friday; however, train connections on the
 following day may afford greater flexibility for those traveling abroad.
 
--   |          |           |            |
-    |----------|-----------|------------|
-    | **Date** | **Geilo** | **Oslo S** |
-    | 8-jun    | 18:12     | 22:12      |
-    | 8-jun    | 18:57     | 22:32      |
-    | 9-jun    | 02:22     | 06:26      |
-    | 9-jun    | 10:59     | 14:32      |
-    | 9-jun    | 13:39     | 17:32      |
+-   |          |           |              |            |
+    |----------|-----------|--------------|------------|
+    | **Date** | **Geilo** | **Hønefoss** | **Oslo S** |
+    | 8-jun    | 18:12     | 20:21        | 22:12      |
+    | 8-jun    | 18:57     | 20:58        | 22:32      |
+    | 9-jun    | 02:22     | 04:43        | 06:26      |
+    | 9-jun    | 10:59     | 13:03        | 14:32      |
+    | 9-jun    | 13:39     | 15:52        | 17:32      |
 
     |          |           |            |
     |----------|-----------|------------|
