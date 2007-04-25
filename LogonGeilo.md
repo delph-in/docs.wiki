@@ -5,7 +5,20 @@ from June 6 through June 8, 2007, in \[<http://www.geilo.no/> Geilo\],
 Norway. These pages will, over time, provide useful information to
 participants, both organizational and content-wise.
 
-# Aims of the Meeting
+# Structure of the Meeting
+
+The meeting will be broken into two parts, of which the first day
+(Wednesday) is an internal meeting of contributors to the LOGON book.
+For the second half of the meeting (Thursday and Friday), the project
+has invited a number of former LOGON participants, including recipients
+of MSc stipends, and a small number of external guests. Thursday will
+focus on project results, including the presentation (and discussion) of
+a quality evaluation, by virtue of human judgments on held-out data,
+which the consortium is currently gathering. The final day of the
+meeting will be more workshop-like, jointly reflecting on perspectives
+for further hybridization of MT approaches and our views on the utility
+(if any) of \`deep' NLP paradigms in general. Guests will be invited to
+contribute presentations on their own work and visions.
 
 # Organizational
 
