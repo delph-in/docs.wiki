@@ -1,0 +1,76 @@
+# Overview
+
+The \[<http://www.emmtee.net> LOGON\] consortium holds its final meeting
+from June 6 through June 8, 2007, in \[<http://www.geilo.no/> Geilo\],
+Norway. These pages will, over time, provide useful information to
+participants, both organizational and content-wise.
+
+# Aims of the Meeting
+
+# Organizational
+
+The meeting will be held at \[<http://www.drholms.no/> Dr. Holms Hotel\]
+in \[<http://www.geilo.no/> Geilo\], Norway. Geilo is a mountain village
+in Southern Norway and traditional winter resort. It is best reached in
+a little over three hours by \[<http://www.nsb.no> train\] from either
+Oslo or Bergen. For travel to and from Oslo airport, please see the
+\[<http://eamt.emmtee.net> EAMT 2006\] conference pages. The
+\[<http://www.flytoget.no> airport express train\] takes approximately
+twenty minutes between Oslo S (the main train station) and Gardermoen
+(the airport).
+
+-   |          |            |           |
+    |----------|------------|-----------|
+    | **Date** | **Oslo S** | **Geilo** |
+    | 6-jun    | 08:11      | 11:42     |
+    | 6-jun    | 10:33      | 14:37     |
+    | 6-jun    | 16:07      | 19:33     |
+    | 6-jun    | 23:11      | 03:25     |
+    | 7-jun    | 08:11      | 11:42     |
+    | 7-jun    | 10:33      | 14:37     |
+
+    |          |            |           |
+    |----------|------------|-----------|
+    | **Date** | **Bergen** | **Geilo** |
+    | 6-jun    | 07:58      | 10:56     |
+    | 6-jun    | 10:28      | 13:36     |
+    | 6-jun    | 15:58      | 18:54     |
+    | 6-jun    | 22:58      | 02:19     |
+    | 7-jun    | 07:58      | 10:56     |
+    | 7-jun    | 10:28      | 13:36     |
+
+It will be possible to catch a train back to Bergen or Oslo right after
+completion of the meeting on Friday; however, train connections on the
+following day may afford greater flexibility for those traveling abroad.
+
+-   |          |           |            |
+    |----------|-----------|------------|
+    | **Date** | **Geilo** | **Oslo S** |
+    | 8-jun    | 18:12     | 22:12      |
+    | 8-jun    | 18:57     | 22:32      |
+    | 9-jun    | 02:22     | 06:26      |
+    | 9-jun    | 10:59     | 14:32      |
+    | 9-jun    | 13:39     | 17:32      |
+
+    |          |           |            |
+    |----------|-----------|------------|
+    | **Date** | **Geilo** | **Bergen** |
+    | 8-jun    | 18:56     | 22:04      |
+    | 8-jun    | 19:42     | 22:35      |
+    | 9-jun    | 03:28     | 06:57      |
+    | 9-jun    | 11:45     | 14:52      |
+    | 9-jun    | 14:40     | 17:52      |
+
+For those having to stay overnight in Oslo prior to their departing
+flight, the
+\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzr>
+Radisson Gardemoen\] hotel at the airport may be the most convenient.
+Using a little more time to explore Oslo, the
+\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzh>
+Radisson Plaza\] or \[<http://www.thonhotels.no/astoria> Astoria\]
+hotels are both very close to the downtain train station.
+
+Should people want to explore some more of Norway, the
+\[<http://eamt.emmtee.net/index.php?page=5#fun> EAMT\] pages have some
+suggestions and pointers. Geilo is a good starting location for the
+famed \[<http://www.norwaynutshell.com/> Norway in a Nutshell\] tour.
