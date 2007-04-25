@@ -3,7 +3,8 @@
 The \[<http://www.emmtee.net> LOGON\] consortium holds its final meeting
 from June 6 through June 8, 2007, in \[<http://www.geilo.no/> Geilo\],
 Norway. These pages will, over time, provide useful information to
-participants, both organizational and content-wise.
+participants, both organizational and content-wise. Please check
+regularly for updates and additional information.
 
 # Structure of the Meeting
 
