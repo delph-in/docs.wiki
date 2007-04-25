@@ -29,8 +29,8 @@ a little over three hours by \[<http://www.nsb.no> train\] from either
 Oslo or Bergen. For travel to and from Oslo airport, please see the
 \[<http://eamt.emmtee.net> EAMT 2006\] conference pages. The
 \[<http://www.flytoget.no> airport express train\] takes approximately
-twenty minutes between Oslo S (the main train station) and Gardermoen
-(the airport).
+twenty minutes between Gardermoen (the airport) and Oslo S (the main
+train station).
 
 -   |          |            |              |           |
     |----------|------------|--------------|-----------|
