@@ -96,6 +96,58 @@ come, surely):
 -   Avoid simple double quotes ("); use LaTeX-style opening and closing
     sequences of back and single quotes, respectively, instead.
 
+# Feature Structures, Trees, and Hierarchies
+
+There is a wide variety of macro packages for linguistic data, and it is
+important that we make a consistent selection throughout the book, both
+for aesthetic and technical reasons.
+
+Feature structures (including f-structures), should be typeset using the
+avm.sty package by Chris Manning; the package provides fairly extensive
+\[<http://nlp.stanford.edu/~manning/tex/avm-doc.pdf> package on-line
+documentation\]. By default, all \\avmoptions{} are enabled; thus, in
+case you wanted to use *active* or *centered* mode, say, you should
+place a command like
+
+      \avmoptions{active,centered}
+
+at the start of your own file chapter.tex. Note that *active* and
+*centered* are enabled by default in the derived package avm+.sty by
+Walt Detmar Meurers, so in case you are used to this package, make sure
+to add the right \\avmoptions{} to the preamble of you chapter source
+file.
+
+For the construction of trees, there are several options, and your
+choice may vary according to parameters like the complexity of
+individual nodes and your requirements on fine-grained control over node
+placement, labeling of arcs, et al. Our default suggestion for tree
+drawing is the \[<http://www.ling.upenn.edu/advice/latex/qtree/> QTree\]
+package, which strikes a good balance in ease of use and control
+options; QTree comes with good
+\[<http://www.ling.upenn.edu/advice/latex/qtree/qtreenotes.pdf>
+documentation\], including many examples. Note that QTree is an
+extension of the earlier
+\[<http://tug.ctan.org/cgi-bin/ctanPackageInformation.py?id=qobitree>
+[QobiTree](/QobiTree)\] package, and if you prefer the original
+(somewhat more verbose) syntax of QobiTree, that is available too.
+
+A fairly traditional tree drawing package that we do *not* want to
+include is tree-dvips.sty by Emma Pease (of CSLI). Its main limitations
+are the relatively crude node placement and exclusive support for
+PostScript generation only. However, we provide two closely related
+packages, viz.
+\[<http://arts.anu.edu.au/linguistics/people/averyandrews/software/latex>
+[LingTrees](/LingTrees)\] by Avery Andrews and the allmighty
+\[<http://tug.org/PSTricks> PSTricks\] by Timothy van Zandt. Both
+packages include comprehensive documentation (available from the links
+above); in many respects, LingTrees is a front-end to PSTricks, aiming
+to make partially automate the generation of complex tree descriptions
+by virtue of a specialized description language and pre-processor script
+(named trees.py and included in our CVS tree). Furthermore, LingTrees
+provides a legacy layer of compatibility macros for the most common
+commands of tree-dvips.sty, so in some cases you might not even have to
+adapt existing tree code (much).
+
 # Bibliographic References
 
 For all citations and bibliographic references, we will use the BibTeX
