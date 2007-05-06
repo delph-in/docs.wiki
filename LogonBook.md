@@ -218,7 +218,15 @@ citation commands, viz. \\Cite{}, \\CiteA{}, and \\CiteNP{}. Valid
 citation keys for these commands, are chapter identifiers (corresponding
 to each sub-directory below submission/, e.g. *introduction*,
 *fundamentals*, *demonstrator*, *norgram*, *parsing*, *trepil*, *erg*,
-*redwoods*, et al.
+*redwoods*, et al. Consider the following example
+
+      This chapter extends the discussion of \CiteA{parsing} and assumes basic notions
+      from the \mrs\ overview chapter \Cite{fundamentals}. 
+
+The above code, when typeset, yields:
+
+-   *This chapter extends the discussion of Chapter 5 and assumes basic
+    notions from the MRS overview chapter (Chapter 2).*
 
 To create additional BibTeX entries, please add to the chapter-local
 file, within the same sub-directory as the chapter.tex file. The name of
