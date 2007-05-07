@@ -392,3 +392,8 @@ see:
     (sudo apt-get install lib32stdc++6 lib32gcc1)
 
     -   This allows swish++ and so on to work.
+
+On a redhat based system you need to install something like
+
+-   openmotif-2.2.3-\*.rpm (the exact details depend on your
+    distribution)
