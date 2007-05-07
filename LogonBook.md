@@ -148,6 +148,8 @@ provides a legacy layer of compatibility macros for the most common
 commands of tree-dvips.sty, so in some cases you might not even have to
 adapt existing tree code (much).
 
+# Examples, Glosses, and Such
+
 # Bibliographic References
 
 For all citations and bibliographic references, we will use the BibTeX
