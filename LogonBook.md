@@ -103,8 +103,8 @@ important that we make a consistent selection throughout the book, both
 for aesthetic and technical reasons.
 
 Feature structures (including f-structures), should be typeset using the
-avm.sty package by Chris Manning; the package provides fairly extensive
-\[<http://nlp.stanford.edu/~manning/tex/avm-doc.pdf> package on-line
+avm.sty package by Chris Manning; the package provides reasonably
+extensive \[<http://nlp.stanford.edu/~manning/tex/avm-doc.pdf> on-line
 documentation\]. By default, all \\avmoptions{} are enabled; thus, in
 case you wanted to use *active* or *centered* mode, say, you should
 place a command like
