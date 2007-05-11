@@ -7,7 +7,7 @@ Here are some note about installing the HoG on different distributions.
 You must have [ChaSen](/ChaSen) installed, and it must use the IPA
 dictionaries.
 
-You then configure the path names in {hog/conf/ja/chasen.cfg.
+You then configure the path names in hog/conf/ja/chasen.cfg.
 
     # path to server binary
     chasen.binary=/usr/bin/chasen
