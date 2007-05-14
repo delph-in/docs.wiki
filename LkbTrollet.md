@@ -5,25 +5,38 @@ can help, see \[<http://lingua.bash.info/trollet/trollet.pdf>\].
 
 # Installation
 
-First of all you need to have LKB installed and working. It will be
-easiest if you have it in your path, so that Trollet can find it
-automatically. You can check that by opening a terminal window and
-typing lkb. If LKB starts then it's in your path, if you get a message
-like *bash: lkb: command not found* then it's not.
+To start the program type trollet. Trollet will determine what LKB
+binary to start by examining some environment variables in the following
+order:
 
-Alternatively you can set an environment variable TROLLET\_LISP to the
-full path to the LKB binary (e.g. /home/username/delphin/bin/lkb) or to
-Allegro in case you use LKB from source. To do that you need to add
+1.  If DELPHINHOME is set (i.e. LKB was installed according to the
+    recommen-
+
+    -   dations), $DELPHINHOME/bin/lkb is started
+
+2.  If TROLLET\_LISP is set, it is used as the binary to start
+    (non-standard
+
+    -   LKB setups)
+
+3.  If nothing is set, try to start lkb (i.e. lkb is in your path)
+
+If your installation is non-standard you can set the environment
+variable TROLLET\_LISP to the full path to the LKB binary (e.g.
+/home/username/delphin/bin/lkb) or to Allegro in case you use LKB from
+source. To do that you need to add
 export TROLLET\_LISP=/full/path/here/lkb to your .bash\_profile file.
 
-## On Ubuntu Linux (will probably also work on other Debian-based distributions):
+## On Ubuntu Linux (should also work on other Debian-based distributions):
 
 Add this to your /etc/apt/sources.list:
 
+deb http://lingua.bash.info/feisty/trollet binary/ *(if you have Ubuntu
+Feisty)* [BR](/BR) deb http://lingua.bash.info/edgy/trollet binary/ *(if
+you have Ubuntu Edgy)* [BR](/BR)
 deb http://lingua.bash.info/dapper/trollet binary/ *(if you have Ubuntu
-Dapper)* [BR](/BR)or[BR](/BR)
-deb http://lingua.bash.info/breezy/trollet binary/ *(if you have Ubuntu
-Breezy)*
+Dapper)* [BR](/BR) deb http://lingua.bash.info/breezy/trollet binary/
+*(if you have Ubuntu Breezy)*
 
 Alternatively you can use the Synaptic package manager: go to
 System/Administration/Synaptic package manager; then choose
@@ -38,10 +51,12 @@ updates enabled you will get automatic updates for Trollet too.
 Once you have it installed you can start it either via the menu
 (Applications/Development/Trollet) or by typing trollet in the shell.
 
-You can install LKB the same way too (package **lkb**). The updated
-version of LUI is provided by package **lkb-yzlui**. This is
-experimental and it works, but I haven't tested all the LKB (and helper
-programs') features out are. Hopefully I will release updates regularly.
+You can install LKB the same way too (package **lkb**) (*note: the
+current lkb package in the repository is old and using it is not
+recommended*). The updated version of LUI is provided by package
+**lkb-yzlui**. This is experimental and it works, but I haven't tested
+all the LKB (and helper programs') features out there. Hopefully I will
+release updates regularly.
 
 ## On other Linux distributions:
 
@@ -51,9 +66,9 @@ number). You can unpack that file anywhere and you'll get a directory
 called trollet-NNN. Run the trollet file in that directory (e.g. type
 ./trollet from within the directory).
 
-Most probaly you will need to install the Perl modules Gtk2 and IPC::Run
-(available standardly in most newer Linux distributions). Ask the local
-Linux/Perl guru if you need help.
+Most probably you will need to install the Perl modules Gtk2 and
+IPC::Run (available standardly in most newer Linux distributions). Ask
+the local Linux/Perl guru if you need help.
 
 # The updated LUI
 
