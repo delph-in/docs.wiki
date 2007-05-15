@@ -141,6 +141,9 @@ Sample SMAF configuration settings:
       <edge type='token' id='t1' cfrom='0' cto='3' source='v0' target='v1'>The</edge>
       <edge type='token' id='t2' cfrom='4' cto='7' source='v1' target='v2'>dog</edge>
       <edge type='token' id='t3' cfrom='8' cto='14' source='v2' target='v3'>barks.</edge>
+      <edge type='pos' id='p1' deps='t1'><slot name="tag">DET</slot></edge>
+      <edge type='pos' id='p2' deps='t2'><slot name="tag">NN</slot></edge>
+      <edge type='pos' id='p3' deps='t3'><<slot name="tag">VBZ</slot>/edge>
      </lattice>
     </smaf> 
 
