@@ -89,11 +89,9 @@ the 32-bit binaries are also required). When unpacked, these archives
 will create a LOGON source tree near-identical to what can be retrieved
 via the project-internal CVS server.
 
-For the 64bit version, you also need the 32bit compatibility libraries,
-and possibly some other libraries, such as libmotif and gtk1.2 to get
-yzlui working. On Ubuntu 6.10 you can get them with:
-
-    sudo apt-get install ia32-libs lib32gcc1 lib32stdc++6 libmotif3 libgtk1.2
+For the 64bit version, you might also need the 32bit compatibility
+libraries, and possibly some other libraries, such as gtk1.2 to get
+yzlui working.
 
 # (2) Adjusting your Account Settings for LOGON Parameters
 
@@ -145,3 +143,61 @@ LKB MRS browser should pop up, and the *Previous* and *Next* buttons
 navigate through results in case of multiple MRSs.
 
 # (4) Interactive Development
+
+LOGON uses PVM and distributed computing quite heavily, which makes
+interactive debugging more interesting than it would be in a single,
+monolithic process. Typically, while working on one language pair, a
+comfortable development environment will comprise two instances of the
+LOGON core (see above) running interactively, one for transfer, one for
+generation. The third component, analysis, in this scenario is best run
+as a client to the transfer system.
+
+For Norwegian -- English, for example, launch the first interactive
+LOGON session (from within emacs(1)). Then, load the [NoEn](/NoEn)
+transfer grammar, either by using the LKB menu entry *Load \| Complete
+Grammar*, or the LOGON short-hand command (rsa :noen). Still in the same
+session, create an \[itsdb\] parsing client for Norwegian, using the
+command
+
+      (tsdb:tsdb :cpu :norgram :task :parse :file t)
+
+Once the client has been successfully registered, confirm parsing
+functionality:
+
+      (mt:parse-interactively "Bodø er tett befolket.")
+
+This command should yield a new window, showing the MRS(s) corresponding
+to parsing results. Use the buttons labeled *Previous* and *Next* to
+cycle through multiple results; click *Transfer* to invoke the current
+transfer grammar on the active MRS.
+
+In order to generate from transfer results, launch another interactive
+LOGON session, load the generation grammar (for example using the
+short-hand(rsa :erg t) in our current example scenario), make sure the
+generator is initialized, and running in server mode. The second,
+optional t argument to rsa() will create the generator indices already,
+but to turn on server mode, issue
+
+      (lkb::start-generator-server)
+
+At this point, clicking the *Generate* button on the transfer result
+window (which looks much like the analysis result window), should send
+the active MRS to the generator server, which should display messages of
+the form:
+
+      [12:54:19] translate(): read 1 MRS as generator input.
+      [12:54:19] translate(): processing MRS # 0 (3 EPs).
+      [12:54:19] translate(): 18 generation results.
+
+Note that, for this way of running the generator in server mode, the
+values of \*translate-grid\* (in the LKB package) need to be compatible.
+The [NoEn](/NoEn) transfer grammar, for example, includes the global
+parameter
+
+      (setf *translate-grid* '(nil . (en)))
+
+which means that it cannot run as a generator server (obviously, being a
+transfer process), and will look for a generator server for English.
+Correspondingly, the ERG generation grammar includes the setting:
+
+      (setf *translate-grid* '(en))
