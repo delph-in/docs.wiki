@@ -27,7 +27,7 @@ semantic variables in the MRS (keep in mind that MRSs are not feature
 structures, yet for each grammar there is a known bijection between the
 AVM and the MRS universes). Following is a mapping to convert the
 grammar-internal, conflated encoding of person and number into an
-external representation that is compatible to the MRS best practice in
+external representation that is compatible with the MRS best practice in
 LOGON and the RMRS TDT.
 
       PNG.PN : PERS NUM
