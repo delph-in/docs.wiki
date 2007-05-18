@@ -198,6 +198,7 @@ parameter
 
 which means that it cannot run as a generator server (obviously, being a
 transfer process), and will look for a generator server for English.
-Correspondingly, the ERG generation grammar includes the setting:
+Correspondingly, the ERG generation grammar includes the setting,
+declaring itself as a suitable generation grammar for English:
 
       (setf *translate-grid* '(en))
