@@ -89,9 +89,9 @@ the 32-bit binaries are also required). When unpacked, these archives
 will create a LOGON source tree near-identical to what can be retrieved
 via the project-internal CVS server.
 
-For the 64bit version, you might also need the 32bit compatibility
-libraries, and possibly some other libraries, such as gtk1.2 to get
-yzlui working.
+For the 64bit version, you might also need the 32-bit compatibility
+libraries to be installed on your system, and possibly some other
+libraries, such as gtk1.2 to get yzlui working.
 
 # (2) Adjusting your Account Settings for LOGON Parameters
 
@@ -130,7 +130,7 @@ through emacs(1), the standard editor. Start emacs and type:
 If the command sounds cryptic, get some help on emacs(1).
 
 Two new windows should pop up, one labelled *LKB Top*, the other
-labelled *\[incr tsdb()\] podium* --- great news!
+labelled *\[incr tsdb()\] Podium* --- great news!
 
 Ideally, you will see a number of entries in the body of the \[incr
 tsdb()\] podium window; select (by clicking once):
@@ -153,10 +153,10 @@ generation. The third component, analysis, in this scenario is best run
 as a client to the transfer system.
 
 For Norwegian -- English, for example, launch the first interactive
-LOGON session (from within emacs(1)). Then, load the [NoEn](/NoEn)
-transfer grammar, either by using the LKB menu entry *Load \| Complete
-Grammar*, or the LOGON short-hand command (rsa :noen). Still in the same
-session, create an \[itsdb\] parsing client for Norwegian, using the
+LOGON session (from within emacs(1)). Then, load the NoEn transfer
+grammar, either by using the LKB menu entry *Load \| Complete Grammar*,
+or the LOGON short-hand command (rsa :noen). Still in the same session,
+create an [itsdb](/itsdb) parsing client for Norwegian, using the
 command
 
       (tsdb:tsdb :cpu :norgram :task :parse :file t)
