@@ -5,9 +5,9 @@ Wiki, hence annotations to individual participants need to go on a
 separate line (and not be prefixed with an asterisk), so as to not
 interfere with access control.
 
--   [LarsAhrenberg](/LarsAhrenberg)
+-   [PeterAdolphs](PeterAdolphs)
 
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 11:54)
+-   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [DougArnold](/DougArnold)
 
@@ -17,55 +17,31 @@ interfere with access control.
 
 -   [TimBaldwin](TimBaldwin)
 
-    -   (arriving 14-jun; leaving 17-jun)
-
 -   [PatrickBlackburn](/PatrickBlackburn)
 
-    -   (declined)
-
 -   [DorotheeBeermann](/DorotheeBeermann)
-
-    -   (arriving 12-jun @ 17:37; leaving 17-jun)
 
 -   [NuriaBel](/NuriaBel)
 
 -   [EmilyBender](EmilyBender)
 
-    -   (arriving 12-jun @ 19:12 leaving 17-jun @ 19:45)
-
 -   [FrancisBond](FrancisBond)
-
-    -   (arriving 12-jun @ 17:37; leaving 17-jun @ 19:45)
 
 -   [AntonioBranco](AntonioBranco)
 
-    -   (arr 14 June, dep 17 June)
-
 -   [JohnCarroll](JohnCarroll)
-
-    -   (declined)
 
 -   [AnnCopestake](AnnCopestake)
 
-    -   (arriving 12-jun @ 19:12; leaving 18-jun)
-
 -   [FranciscoCosta](FranciscoCosta)
-
-    -   (arriving 12-jun; leaving 18-jun)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
-    -   (arriving 12-jun @ 18:00; leaving 17-jun)
-
 -   [ScottDrellishak](ScottDrellishak)
-
-    -   (declined)
 
 -   [ShaunaEggers](/ShaunaEggers)
 
 -   [LivEllingsen](/LivEllingsen)
-
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [DanFlickinger](DanFlickinger)
 
