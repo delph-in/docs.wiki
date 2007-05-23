@@ -45,43 +45,25 @@ interfere with access control.
 
 -   [DanFlickinger](DanFlickinger)
 
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
-
 -   [SanaeFujita](/SanaeFujita)
 
-    -   (confirmed)
-
 -   [AnetteFrank](/AnetteFrank)
-
-    -   (arr 15 June late afternoon/evening, dep 17 June)
 
 -   [JeffGood](JeffGood)
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
-    -   (arriving 12-jun @ 13:59, leaving 17-jun)
-
 -   [TakaoGunji](/TakaoGunji)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
-    -   (arriving 12-jun, leaving 16-jun)
-
 -   [PetterHaugereid](PetterHaugereid)
-
-    -   (arr 12 June, dep 17 June)
 
 -   [LarsHellan](/LarsHellan)
 
-    -   (confirmed, arr 14, dep 16 or 17)
-
 -   [MichaJellinghaus](/MichaJellinghaus)
 
-    -   (declined)
-
 -   [BerndKiefer](BerndKiefer)
-
-    -   (declined)
 
 -   [JongBokKim](JongBokKim)
 
@@ -91,11 +73,7 @@ interfere with access control.
 
 -   [ValiaKordoni](ValiaKordoni)
 
-    -   (confirmed, arr 13 June, dep 17 June)
-
 -   [AlexLascarides](AlexLascarides)
-
-    -   (declined)
 
 -   [DomgjunLee](/DomgjunLee)
 
@@ -105,23 +83,15 @@ interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
-    -   (arriving 12-jun; leaving 17-jun)
-
 -   [YujiMatsumoto](/YujiMatsumoto)
 
 -   [NuritMelnik](NuritMelnik)
 
 -   [PavelMihaylov](PavelMihaylov)
 
-    -   (arriving 12-jun @ 18:00, leaving 17-jun)
-
 -   [YusukeMiyao](/YusukeMiyao)
 
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
-
 -   [StevenMoran](/StevenMoran)
-
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [JuliaNeu](/JuliaNeu)
 
@@ -129,13 +99,9 @@ interfere with access control.
 
 -   [LarsNygaard](/LarsNygaard)
 
-    -   (unable to attend)
-
 -   KellyO'Hara
 
 -   [StephanOepen](StephanOepen)
-
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -145,23 +111,13 @@ interfere with access control.
 
 -   [LauriePoulson](LauriePoulson)
 
-    -   (arriving 13-jun @ 02:55; departing 17-jun 19:45)
-
 -   [CjRupp](/CjRupp)
-
-    -   (arriving 12-jun; leaving 18-jun)
 
 -   [IvanSag](/IvanSag)
 
-    -   (declined)
-
 -   [UlrichSchaefer](UlrichSchaefer)
 
-    -   (arriving 12-jun @ 18:00; leaving 17-jun @ 19:45)
-
 -   [MelanieSiegel](/MelanieSiegel)
-
-    -   (declined)
 
 -   [DavidSchlangen](/DavidSchlangen)
 
@@ -170,8 +126,6 @@ interfere with access control.
 -   [KathrinSpreyer](/KathrinSpreyer)
 
 -   [SaraStymne](SaraStymne)
-
-    -   (declined)
 
 -   [AndersSoegaard](/AndersSoegaard)
 
@@ -183,40 +137,26 @@ interfere with access control.
 
 -   [JesseTseng](JesseTseng)
 
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
-
 -   [JunichiTsujii](/JunichiTsujii)
 
 -   [HansUszkoreit](HansUszkoreit)
-
-    -   (arriving 14-jun; leaving 17-jun)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
 -   [ErikVelldal](ErikVelldal)
 
-    -   (arr 15-jun 11:12, dep 17-jun 19:45)
-
 -   [AlineVillavicencio](/AlineVillavicencio)
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
-    -   (confirmed)
-
 -   [JaehyungYang](/JaehyungYang)
-
-    -   (declined)
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
 -   [FeiyuXu](FeiyuXu)
-
-    -   (arriving 14-jun; leaving 17-jun)
 
 -   [PingXue](/PingXue)
 
 -   [MargalitZabludowski](/MargalitZabludowski)
 
 -   [YiZhang](YiZhang)
-
-    -   (arriving 12-jun @ 19:12; leaving 17-jun @ 19:45)
