@@ -22,7 +22,7 @@ a partial MRS, with:
     -   was matched in the input will be replaced by the OUTPUT part;
 
     \- O: the output description; everything in the OUTPUT part is
-    inserting
+    inserted
     -   into the MRS, respecting variable bindings that have been
         established in matching earlier components.
 
