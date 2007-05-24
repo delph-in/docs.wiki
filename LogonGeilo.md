@@ -31,23 +31,23 @@ invited to contribute presentations on their own work and visions.
     |       16:30        |  18:30  | Chapter Harmonization |     *all*     |
     |       19:00        |         |        Dinner         |               |
 
-    |                    |         |                                                    |                                                                              |
-    |:------------------:|:-------:|:--------------------------------------------------:|:----------------------------------------------------------------------------:|
-    | *Thursday, June 7* |         |                                                    |                                                                              |
-    |     **Start**      | **End** |                     **Topic**                      |                                **Presenter**                                 |
-    |       09:30        |  10:00  |               Welcome & Introduction               |                               Jan Tore Lønning                               |
-    |       10:00        |  11:00  |          The LOGON Demonstrator: Summary           |                                Stephan Oepen                                 |
-    |       11:00        |  11:30  |                       Coffee                       |                                                                              |
-    |       11:30        |  12:30  |            Black-Box Evaluation Results            |                  Torbjørn Nordgård, Janne Bondi Johannessen                  |
-    |       12:30        |  13:00  |                     Discussion                     |                                                                              |
-    |       13:00        |  14:00  |                       Lunch                        |                                                                              |
-    |       14:00        |  14:45  |  NorGram In-Depth: Semantic Parsing for Norwegian  |                   Helge Dyvik, Victoria Rosén, Paul Meurer                   |
-    |       14:45        |  15:30  | ERG In-Depth: Adapting a Mature Resource for LOGON |                                Dan Flickinger                                |
-    |       15:30        |  16:00  |                       Coffee                       |                                                                              |
-    |       16:00        |  16:30  |        Discriminative End-to-End Re-Ranking        |                Stephan Oepen, Erik Velldal, Jan Tore Lønning                 |
-    |       16:30        |  17:00  |     Glass-Box Evaluation: Where we Went Astray     | Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen, Dan Flickinger |
-    |       17:30        |  18:00  |                                                    |                                                                              |
-    |       19:30        |         |          Banquet (*takk for prosjektet*)           |                                                                              |
+    |                    |         |                                                     |                                                                              |
+    |:------------------:|:-------:|:---------------------------------------------------:|:----------------------------------------------------------------------------:|
+    | *Thursday, June 7* |         |                                                     |                                                                              |
+    |     **Start**      | **End** |                      **Topic**                      |                                **Presenter**                                 |
+    |       09:30        |  10:00  |               Welcome & Introduction                |                               Jan Tore Lønning                               |
+    |       10:00        |  11:00  |           The LOGON Demonstrator: Summary           |                                Stephan Oepen                                 |
+    |       11:00        |  11:30  |                       Coffee                        |                                                                              |
+    |       11:30        |  12:30  |            Black-Box Evaluation Results             |                  Torbjørn Nordgård, Janne Bondi Johannessen                  |
+    |       12:30        |  13:00  |                     Discussion                      |                                                                              |
+    |       13:00        |  14:00  |                        Lunch                        |                                                                              |
+    |       14:00        |  14:45  |  NorGram In-Depth: Semantic Parsing for Norwegian   |                   Helge Dyvik, Victoria Rosén, Paul Meurer                   |
+    |       14:45        |  15:30  | ERG In-Depth: Adapting a Resource Grammar for LOGON |                                Dan Flickinger                                |
+    |       15:30        |  16:00  |                       Coffee                        |                                                                              |
+    |       16:00        |  16:30  |        Discriminative End-to-End Re-Ranking         |                Stephan Oepen, Erik Velldal, Jan Tore Lønning                 |
+    |       16:30        |  17:00  |     Glass-Box Evaluation: Where we Went Astray      | Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen, Dan Flickinger |
+    |       17:30        |  18:00  |                                                     |                                                                              |
+    |       19:30        |         |           Banquet (*takk for prosjektet*)           |                                                                              |
 
     |                  |         |           |               |
     |:----------------:|:-------:|:---------:|:-------------:|
