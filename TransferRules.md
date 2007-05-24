@@ -26,8 +26,8 @@ a partial MRS, with:
     -   into the MRS, respecting variable bindings that have been
         established in matching earlier components.
 
-There is also a mysterious fifth element FLAGS, which has three subtypes
-(OPTIONAL, EQUAL, SUBSUME).
+There is also a mysterious fifth element FLAGS, which has several
+subtypes (OPTIONAL, EQUAL, SUBSUME, BLOCK).
 
 -   \- EQUAL: takes a list of identifiers and forces an equality
     comparison instead of a subsumption
@@ -37,6 +37,10 @@ There is also a mysterious fifth element FLAGS, which has three subtypes
     optional. if the rule matches,
     -   the MT system will fork creating an instance where the rule
         applied and another where it didn't.
+
+    \- BLOCK: takes a documentation string. A rule marked with
+    FLAGS.BLOCK will prune that path from the
+    -   transfer process.
 
 An example transfer rule (from [JaEn](/JaEn)):
 
