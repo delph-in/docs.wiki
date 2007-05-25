@@ -2,7 +2,11 @@
 
 The \[<http://www.emmtee.net> LOGON\] consortium holds its final meeting
 from June 6 through June 8, 2007, in \[<http://www.geilo.no/> Geilo\],
-Norway. These pages will, over time, provide useful information to
+Norway. Focussing on its Norwegian-English MT demonstrator, the
+consortium will highlight scientific accomplishments, present and
+discuss black- and glass-box evaluation results on held-out data,
+reflect on strong and weak points of the approach, and discuss follow-up
+activities. These pages will, over time, provide useful information to
 participants, both organizational and content-wise. Please check
 regularly for updates and additional information.
 
@@ -11,8 +15,8 @@ regularly for updates and additional information.
 The meeting will be broken into two parts, of which the first day
 (Wednesday) is an internal meeting of contributors to the LOGON book.
 For the second half of the meeting (Thursday and Friday), the project
-has invited a number of former LOGON participants, including recipients
-of MSc stipends, and a small number of external guests. Thursday will
+has invited a number of former LOGON participants (including recipients
+of MSc stipends), and a small number of external experts. Thursday will
 focus on project results, including the presentation (and discussion) of
 an in-depth output quality evaluation, by virtue of human judgments on
 held-out data, which the consortium is currently gathering. The final
