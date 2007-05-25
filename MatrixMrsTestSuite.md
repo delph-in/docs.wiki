@@ -94,9 +94,6 @@ Currently there are test suites for the following languages:
 | ja     | 猫 は 吠える ．                                     |             |     |
 | 202    |                                                     |             |     |
 | ja     | 猫 が 吠える ．                                     |             |     |
-| 203    |                                                     |             |     |
-| en     | Cats bark.                                          |             |     |
-| ja     | 猫 と は 吠える ．                                  |             |     |
 | 211    |                                                     |             |     |
 | en     | Tobacco arrived.                                    |             |     |
 | ja     | タバコ が 着い た ．                                |             |     |
@@ -177,8 +174,14 @@ Currently there are test suites for the following languages:
 | ja     | 犬 が 吠える ところ だ ．                           |             |     |
 | 411    |                                                     |             |     |
 | en     | The dog could bark.                                 |             |     |
+| ja     | 犬 が 吠える こと が できる ．                      |             |     |
+| 412    |                                                     |             |     |
+| en     | The dog could bark.                                 |             |     |
 | ja     | 犬 が 吠え られる ．                                |             |     |
 | 421    |                                                     |             |     |
+| en     | The dog couldn't bark.                              |             |     |
+| ja     | 犬 が 吠える こと が でき ない ．                   |             |     |
+| 422    |                                                     |             |     |
 | en     | The dog couldn't bark.                              |             |     |
 | ja     | 犬 が 吠え られ ない ．                             |             |     |
 | 431    |                                                     |             |     |
@@ -238,7 +241,7 @@ Currently there are test suites for the following languages:
 | ja     | 犬 が 毎日 吠え た ．                               |             |     |
 | 581    |                                                     |             |     |
 | en     | When did the dog bark?                              |             |     |
-| ja     | 犬 が 何時 吠え た か ．                            |             |     |
+| ja     | 犬 が いつ 吠え た か ．                            |             |     |
 | 591    |                                                     |             |     |
 | en     | Three of the dogs bark.                             |             |     |
 | ja     | 犬 の ３ 匹 が 吠える ．                            |             |     |
@@ -379,7 +382,7 @@ Currently there are test suites for the following languages:
 | ja     | 次郎 が 火曜日 の 朝 に 着い た ．                  |             |     |
 | 971    |                                                     |             |     |
 | en     | The cats found a way to bark.                       |             |     |
-| ja     | 猫 が 吠え 方 が 見付かっ た ．                     |             |     |
+| ja     | 猫 が 吠え 方 が 分かっ た ．                       |             |     |
 | 981    |                                                     |             |     |
 | en     | The happier dog chased Browne.                      |             |     |
 | ja     | より 幸せ な 犬 が 次郎 を 追っ た ．               |             |     |
@@ -397,7 +400,7 @@ Currently there are test suites for the following languages:
 | ja     | 太郎 が どの ぐらい 幸せ だっ た か ．              |             |     |
 | 1031   |                                                     |             |     |
 | en     | The number five bothers Browne.                     |             |     |
-| ja     | 次郎 が 第 五 番 を 気 に なる ．                   |             |     |
+| ja     | 次郎 が 第 五 番 が　嫌　だ ．                      |             |     |
 | 1041   |                                                     |             |     |
 | en     | Abrams could.                                       |             |     |
 | ja     | 太郎 が できる ．                                   |             |     |
