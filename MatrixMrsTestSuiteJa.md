@@ -40,7 +40,7 @@ examples (2006-06-14).
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/223.html> 223\]   | 吠える もの も いる ．                             | No cat barked.                                      |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/231.html> 231\]   | 猫 の 何 匹 か が 吠える ．                        | Some of the cats bark.                              |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/241.html> 241\]   | 猫 が 一 匹 も 吠え なかっ た ．                   | No cat barked.                                      |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/242.html> 242\]   | 吠える 猫 が 一 匹 も い　なかっ た ．             | No cat barked.                                      |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/242.html> 242\]   | 吠える 猫 が 一 匹 も い なかっ た ．              | No cat barked.                                      |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/251.html> 251\]   | 犬 は 吠え た か ．                                | Did the dog bark?                                   |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/252.html> 252\]   | 犬 は 吠え た か ？                                | Did the dog bark?                                   |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/261.html> 261\]   | どの 犬 が 吠え た か ．                           | Which dog barked?                                   |             |
