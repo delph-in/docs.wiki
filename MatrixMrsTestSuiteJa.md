@@ -33,7 +33,6 @@ examples (2006-06-14).
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/191.html> 191\]   | それ が 開い た                                    | That opened.                                        |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/201.html> 201\]   | 猫 は 吠える ．                                    | Cats bark.                                          |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/202.html> 202\]   | 猫 が 吠える ．                                    | Cats bark.                                          |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/203.html> 203\]   | 猫 と は 吠える ．                                 | Cats bark.                                          |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/211.html> 211\]   | タバコ が 着い た ．                               | Tobacco arrived.                                    |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/221.html> 221\]   | 何 匹 か が 吠える ．                              | Some bark.                                          |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/222.html> 222\]   | 幾つか が 吠える ．                                | Some bark.                                          |             |
@@ -60,8 +59,10 @@ examples (2006-06-14).
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/381.html> 381\]   | 犬 が 吠え て い た ．                             | The dog had been barking.                           |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/391.html> 391\]   | 犬 が 吠える だろ う ．                            | The dog will bark.                                  |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/401.html> 401\]   | 犬 が 吠える ところ だ ．                          | The dog is about to bark. The dog is going to bark. |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/411.html> 411\]   | 犬 が 吠え られる ．                               | The dog could bark.                                 |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/421.html> 421\]   | 犬 が 吠え られ ない ．                            | The dog couldn't bark.                              |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/411.html> 411\]   | 犬 が 吠える こと が できる ．                     | The dog could bark.                                 |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/412.html> 412\]   | 犬 が 吠え られる ．                               | The dog could bark.                                 |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/421.html> 421\]   | 犬 が 吠えること が でき ない ．                   | The dog couldn't bark.                              |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/422.html> 422\]   | 犬 が 吠え られ ない ．                            | The dog couldn't bark.                              |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/431.html> 431\]   | 年寄り の 犬 が 吠え た ．                         | The old dog barked.                                 |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/432.html> 432\]   | 古い 犬 が 吠え た ．                              | The old dog barked.                                 |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/441.html> 441\]   | 犬 が 静か に 吠え た ．                           | The dog barked softly.                              |             |
@@ -82,7 +83,7 @@ examples (2006-06-14).
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/551.html> 551\]   | 猫 が 次郎 を 追う こと が 古い ．                 | That the cat chases Browne is old.                  |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/561.html> 561\]   | 犬 は 吠える もの を 何でも 追う ．                | Dogs chase whatever barks.                          |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/571.html> 571\]   | 犬 が 毎日 吠え た ．                              | The dog barked every day.                           |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/581.html> 581\]   | 犬 が 何時 吠え た か ．                           | When did the dog bark?                              |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/581.html> 581\]   | 犬 が いつ 吠え た か ．                           | When did the dog bark?                              |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/591.html> 591\]   | 犬 の ３ 匹 が 吠える ．                           | Three of the dogs bark.                             |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/601.html> 601\]   | ３ 匹 が 吠える ．                                 | Three bark.                                         |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/611.html> 611\]   | 次郎 の 犬 が 吠える ．                            | Browne's dog barks.                                 |             |
@@ -119,7 +120,7 @@ examples (2006-06-14).
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/831.html> 831\]   | 太郎 が 着く の が 十 分 かかっ た ．              | It took Abrams ten minutes to arrive.               |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/841.html> 841\]   | 太郎 が 次郎 に 吠える こと を 任せ た ．          | Abrams left it to Browne to bark.                   |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/851.html> 851\]   | 太郎 が 次郎 に は 年寄り に 見える ．             | Abrams strikes Browne as old.                       |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/851.html> 852\]   | 次郎 に は 太郎 が 年寄り に 見える ．             | Abrams strikes Browne as old.                       |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/852.html> 852\]   | 次郎 に は 太郎 が 年寄り に 見える ．             | Abrams strikes Browne as old.                       |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/861.html> 861\]   | 次郎 は 太郎 が 年寄り だ と 思う ．               | Browne considers Abrams old.                        |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/871.html> 871\]   | 太郎 が 次郎 が 吠える 考え を 好ん だ ．          | Abrams liked the idea that Browne could bark.       |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/881.html> 881\]   | 太郎 が 十 時 から 三 時 まで 吠え た ．           | Abrams barked from ten to three.                    |             |
@@ -132,13 +133,13 @@ examples (2006-06-14).
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/941.html> 941\]   | ６月 ３ 日 が 来 た ．                             | June third arrived.                                 |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/951.html> 951\]   | 太郎 が ３ 時 ２０ 分 に 着い た ．                | Abrams arrived at three twenty.                     |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/961.html> 961\]   | 次郎 が 火曜日 の 朝 に 着い た ．                 | Browne arrived on Tuesday morning.                  |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/971.html> 971\]   | 猫 が 吠え 方 が 見付かっ た ．                    | The cats found a way to bark.                       |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/971.html> 971\]   | 猫 が 吠え 方 が 分かっ た ．                      | The cats found a way to bark.                       |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/981.html> 981\]   | より 幸せ な 犬 が 次郎 を 追っ た ．              | The happier dog chased Browne.                      |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/991.html> 991\]   | 庭 に は 猫 が 居 た ．                            | There were cats in the garden.                      |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1001.html> 1001\] | あの 犬 が 次郎 を 追っ た ．                      | That dog chased Browne.                             |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1011.html> 1011\] | 誰 か が 太郎 を 追っ た 。                        | Somebody chased Abrams.                             |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1021.html> 1021\] | 太郎 が どの ぐらい 幸せ だっ た か ．             | How happy was Abrams?                               |             |
-| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1031.html> 1031\] | 次郎 が 第 五 番 を 気 に なる ．                  | The number five bothers Browne.                     |             |
+| \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1031.html> 1031\] | 次郎 が 第 五 番 が 嫌 だ ．                       | The number five bothers Browne.                     |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1041.html> 1041\] | 太郎 が できる ．                                  | Abrams could.                                       |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1051.html> 1051\] | 次郎 が やっ て み た ．                           | Browne tried to.                                    |             |
 | \[<http://cypriot.stanford.edu/~bond/mrs-jp060615/1061.html> 1061\] | 吠える な ．                                       | Don't bark!                                         |             |
