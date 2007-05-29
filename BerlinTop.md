@@ -26,6 +26,7 @@ TBA
 -   0930 - 1230 two parallel meetings
 -   1230 - 1430 lunch
 -   1430 - 1800 plenary general
+    -   interfacing grammar and software
 
 #### Wednesday
 
