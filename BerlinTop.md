@@ -1,4 +1,4 @@
-# DELPH-In Summit Berlin 2007
+# DELPH-IN Summit Berlin 2007
 
 20\. - 24. August 2007
 
