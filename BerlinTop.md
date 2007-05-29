@@ -2,50 +2,40 @@
 
 20\. - 24. August 2007
 
-#### Location
+### Location
 
 TBA
 
-#### Accomodation
+### Accomodation
 
 TBA
 
 ------------------------------------------------------------------------
 
-Schedule (preliminary)
+### Schedule (preliminary)
 
 #### Monday
 
-1400 - 1430 welcome
+\* 1400 - 1430 welcome \* 1430 - 1800 two parallel sessions
 
-\* grammar developers \* software developers
+-   grammar developers
+-   software developers
 
 #### Tuesday
 
-0930 - 1230 two parallel meetings
-
-1230 - 1430 lunch
-
-1430 - 1800 plenary general
+\* 0930 - 1230 two parallel meetings \* 1230 - 1430 lunch \* 1430 - 1800
+plenary general
 
 #### Wednesday
 
-0930 - 1300 plenary
-
-1300 - 1430 lunch
-
-1530 - 1900 excursion (Spree?)
-
-1930 - end DELPH-IN dinner
+\* 0930 - 1300 plenary \* 1300 - 1430 lunch \* 1530 - 1900 excursion
+(Spree?) \* 1930 - end DELPH-IN dinner
 
 #### Thursday
 
-0930 - 1230 parallel meetings
-
-1230 - 1430 lunch
-
-1430 - 1800 plenary
+\* 0930 - 1230 parallel meetings \* 1230 - 1430 lunch \* 1430 - 1800
+plenary
 
 #### Friday
 
-0930 - 1330 plenary
+\* 0930 - 1330 plenary
