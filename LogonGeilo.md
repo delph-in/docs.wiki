@@ -33,7 +33,7 @@ invited to contribute presentations on their own work and visions.
     |       13:30        |  15:30  | Chapter Harmonization |     *all*     |
     |       15:30        |  16:00  |        Coffee         |               |
     |       16:30        |  18:30  | Chapter Harmonization |     *all*     |
-    |       19:00        |         |        Dinner         |               |
+    |       19:30        |         |        Dinner         |               |
 
     |                    |         |                                                     |                                                                              |
     |:------------------:|:-------:|:---------------------------------------------------:|:----------------------------------------------------------------------------:|
