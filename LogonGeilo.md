@@ -50,7 +50,6 @@ invited to contribute presentations on their own work and visions.
     |       15:30        |  16:00  |                       Coffee                        |                                                                              |
     |       16:00        |  16:30  |        Discriminative End-to-End Re-Ranking         |                Stephan Oepen, Erik Velldal, Jan Tore Lønning                 |
     |       16:30        |  17:00  |     Glass-Box Evaluation: Where we Went Astray      | Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen, Dan Flickinger |
-    |       17:30        |  18:00  |                                                     |                                                                              |
     |       19:30        |         |           Banquet (*takk for prosjektet*)           |                                                                              |
 
     |                  |         |           |               |
