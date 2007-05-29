@@ -42,4 +42,4 @@ TBA
 
 #### Friday
 
-\* 0930 - 1330 plenary
+-   0930 - 1330 plenary
