@@ -1,6 +1,9 @@
 # DELPH-IN Summit Berlin 2007
 
-20\. - 24. August 2007
+The third \[<http://www.delph-in.net> DELPH-IN\] internal working
+meeting will be held between August 20 - 24, 2007 at Berlin, Germany.
+Details of the meeting will be announced very soon. Suggestions about
+the program are welcomed.
 
 ### Location
 
