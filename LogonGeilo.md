@@ -35,39 +35,39 @@ invited to contribute presentations on their own work and visions.
     |       16:30        |  18:30  | Chapter Harmonization |     *all*     |
     |       19:30        |         |        Dinner         |               |
 
-    |                    |         |                                                     |                                                                              |
-    |:------------------:|:-------:|:---------------------------------------------------:|:----------------------------------------------------------------------------:|
-    | *Thursday, June 7* |         |                                                     |                                                                              |
-    |     **Start**      | **End** |                      **Topic**                      |                                **Presenter**                                 |
-    |       09:30        |  10:00  |               Welcome & Introduction                |                               Jan Tore Lønning                               |
-    |       10:00        |  11:00  |           The LOGON Demonstrator: Summary           |                                Stephan Oepen                                 |
-    |       11:00        |  11:30  |                       Coffee                        |                                                                              |
-    |       11:30        |  12:30  |            Black-Box Evaluation Results             |                  Torbjørn Nordgård, Janne Bondi Johannessen                  |
-    |       12:30        |  13:00  |                     Discussion                      |                                                                              |
-    |       13:00        |  14:00  |                        Lunch                        |                                                                              |
-    |       14:00        |  14:45  |  NorGram In-Depth: Semantic Parsing for Norwegian   |                   Helge Dyvik, Victoria Rosén, Paul Meurer                   |
-    |       14:45        |  15:30  | ERG In-Depth: Adapting a Resource Grammar for LOGON |                                Dan Flickinger                                |
-    |       15:30        |  16:00  |                       Coffee                        |                                                                              |
-    |       16:00        |  16:30  |        Discriminative End-to-End Re-Ranking         |                Stephan Oepen, Erik Velldal, Jan Tore Lønning                 |
-    |       16:30        |  17:00  |     Glass-Box Evaluation: Where we Went Astray      | Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen, Dan Flickinger |
-    |       19:30        |         |           Banquet (*takk for prosjektet*)           |                                                                              |
+    |                    |         |                                                  |                                                                              |
+    |:------------------:|:-------:|:------------------------------------------------:|:----------------------------------------------------------------------------:|
+    | *Thursday, June 7* |         |                                                  |                                                                              |
+    |     **Start**      | **End** |                    **Topic**                     |                                **Presenter**                                 |
+    |       09:30        |  10:00  |              Welcome & Introduction              |                               Jan Tore Lønning                               |
+    |       10:00        |  11:00  |         The LOGON Demonstrator: Summary          |                                Stephan Oepen                                 |
+    |       11:00        |  11:30  |                      Coffee                      |                                                                              |
+    |       11:30        |  12:30  |           Black-Box Evaluation Results           |                  Torbjørn Nordgård, Janne Bondi Johannessen                  |
+    |       12:30        |  13:00  |                    Discussion                    |                                                                              |
+    |       13:00        |  14:00  |                      Lunch                       |                                                                              |
+    |       14:00        |  14:45  | NorGram In-Depth: Semantic Parsing for Norwegian |                   Helge Dyvik, Victoria Rosén, Paul Meurer                   |
+    |       14:45        |  15:30  |    ERG: Adapting a Resource Grammar for LOGON    |                                Dan Flickinger                                |
+    |       15:30        |  16:00  |                      Coffee                      |                                                                              |
+    |       16:00        |  16:30  |       Discriminative End-to-End Re-Ranking       |                Stephan Oepen, Erik Velldal, Jan Tore Lønning                 |
+    |       16:30        |  17:00  |    Glass-Box Evaluation: Where we Went Astray    | Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen, Dan Flickinger |
+    |       19:30        |         |         Banquet (*takk for prosjektet*)          |                                                                              |
 
-    |                  |         |           |               |
-    |:----------------:|:-------:|:---------:|:-------------:|
-    | *Friday, June 8* |         |           |               |
-    |    **Start**     | **End** | **Topic** | **Presenter** |
-    |      09:00       |         |           |               |
-    |                  |         |           |               |
-    |                  |         |           |               |
-    |      10:30       |  11:00  |  Coffee   |               |
-    |                  |         |           |               |
-    |                  |         |           |               |
-    |      12:30       |  14:00  |   Lunch   |               |
-    |                  |         |           |               |
-    |                  |         |           |               |
-    |      15:30       |  16:00  |  Coffee   |               |
-    |                  |         |           |               |
-    |                  |  17:30  |           |               |
+    |                  |         |                                                             |                   |
+    |:----------------:|:-------:|:-----------------------------------------------------------:|:-----------------:|
+    | *Friday, June 8* |         |                                                             |                   |
+    |    **Start**     | **End** |                          **Topic**                          |   **Presenter**   |
+    |      09:00       |  09:30  |                      Data and Domains                       |   John Carroll    |
+    |      09:30       |  10:00  |   Treebanks, Translation, Information and Grammaticality    | Koenraad de Smedt |
+    |      10:00       |  10:30  |      Discussion: Portability across Domains and Genres      |       *all*       |
+    |      10:30       |  11:00  |                           Coffee                            |                   |
+    |      11:00       |  11:30  |      Some Issues in Adapting the LOGON Infrastructure       |   Francis Bond    |
+    |      11:30       |  12:00  |   [EuroMatrix](/EuroMatrix): Architectures for Hybrid MT    |  Andreas Eisele   |
+    |      12:00       |  12:30  |             Discussion: Lessons Learned Lately              |       *all*       |
+    |      12:30       |  14:00  |                            Lunch                            |                   |
+    |      14:00       |  14:45  | Some Remarks on Translation, Machine Translation, and LOGON |    Martin Kay     |
+    |      14:45       |  15:30  |     Discussion: Advances and Regression in MT Research      |       *all*       |
+    |      15:30       |  16:00  |                           Coffee                            |                   |
+    |      16:00       |  17:00  |                Discussion: Where to Go Next?                |       *all*       |
 
 # Organizational
 
