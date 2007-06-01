@@ -40,6 +40,29 @@ option from 1-3 above. The deadline for reservations is July 9, 2007.
 Free-of-charge reservation cancellations are accepted up to 72 hours
 before the arranged arrival date.
 
+### Feedback needed
+
+In order for the preliminary schedule below to get more substance and
+become more specific, we would like to ask you to send us and the
+standing committee as soon as possible now and not later than June 30,
+2007, your preferences and suggestions on the following:
+
+1\. topics that you'd like to see discussed at the summit;
+
+2\. topics that you'd like to present at the summit;
+
+3\. the type of your presentation: to be more specific, we are currently
+thinking of including in the program (a) shorter status reports on the
+research carried out in our various DELPH-IN participating institutions,
+and (b) longer detailed presentations on specialised DELPH-IN research
+issues; (c) demos of systems, tools, lingware and resources
+
+4\. your preference on tutorials; should we have a couple in this year's
+summit, as well?
+
+Please send proposals, queries and other mail relating to the Summit to
+<kordoni@coli.uni-sb.de>
+
 # Schedule (preliminary)
 
 ### Monday
