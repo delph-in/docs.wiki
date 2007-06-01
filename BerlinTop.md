@@ -3,13 +3,14 @@
 The third \[<http://www.delph-in.net> DELPH-IN\] internal working
 meeting will be held between August 20 - 24, 2007 in Berlin, Germany.
 Details of the meeting will be announced very soon. Suggestions about
-the program are welcomed.
+the program are welcome.
 
 ### Location
 
-TBA
+Information about the venue of the meeting will follow in the next
+couple of weeks.
 
-### Accommodation
+### Accommodation and Organisational
 
 A sufficient number of rooms for the participants has been reserved at
 the Hotel Art'Otel Berlin Mitte Wallstrasse 70-73 D-10179 Berlin Germany
