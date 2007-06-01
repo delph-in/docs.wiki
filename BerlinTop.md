@@ -13,7 +13,9 @@ couple of weeks.
 ### Accommodation and Organisational
 
 A sufficient number of rooms for the participants has been reserved at
-the Hotel Art'Otel Berlin Mitte Wallstrasse 70-73 D-10179 Berlin Germany
+the hotel
+
+Art'Otel Berlin Mitte, Wallstrasse 70-73, D-10179 Berlin, Germany
 (<http://www.artotel.de/berlin_mitte/berlin.html>).
 
 Single Room Price: 92 EURO per room and night / Double Room Price: 107
