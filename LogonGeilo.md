@@ -42,7 +42,7 @@ invited to contribute presentations on their own work and visions.
     |       09:30        |  10:00  |              Welcome & Introduction              |                               Jan Tore Lønning                               |
     |       10:00        |  11:00  |         The LOGON Demonstrator: Summary          |                                Stephan Oepen                                 |
     |       11:00        |  11:30  |                      Coffee                      |                                                                              |
-    |       11:30        |  12:30  |           Black-Box Evaluation Results           |                  Torbjørn Nordgård, Janne Bondi Johannessen                  |
+    |       11:30        |  12:30  |           Black-Box Evaluation Results           |           Torbjørn Nordgård, Janne Bondi Johannessen, Lars Nygaard           |
     |       12:30        |  13:00  |                    Discussion                    |                                                                              |
     |       13:00        |  14:00  |                      Lunch                       |                                                                              |
     |       14:00        |  14:45  | NorGram In-Depth: Semantic Parsing for Norwegian |                   Helge Dyvik, Victoria Rosén, Paul Meurer                   |
