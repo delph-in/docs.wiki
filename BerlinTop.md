@@ -11,9 +11,33 @@ TBA
 
 ### Accommodation
 
-TBA
+A sufficient number of rooms for the participants has been reserved at
+the Hotel Art'Otel Berlin Mitte Wallstrasse 70-73 D-10179 Berlin Germany
+(<http://www.artotel.de/berlin_mitte/berlin.html>).
 
-------------------------------------------------------------------------
+Single Room Price: 92 EURO per room and night / Double Room Price: 107
+EURO per room and night
+
+The above prices include breakfast and wireless interned access 24/7.
+VAT is also included in the prices.
+
+You are kindly requested to make a room reservation directly with the
+hotel in one of the following ways:
+
+1\. by calling +49 30 400 557 700 and giving the passwd "delph-in 2007"
+for your reservation;
+
+2\. by sending a fax to +49 30 400 557 777 with your reservation
+request. Also with this option, you need the "delph-in 2007" passwd;
+
+3\. by sending an email to: <aobmres@artotels.de> with your reservation
+request and the passwd "delph-in 2007".
+
+Unfortunately, the aforementioned prices are not available for
+reservations made over the hotel's web page. So, please, choose one
+option from 1-3 above. The deadline for reservations is July 9, 2007.
+Free-of-charge reservation cancellations are accepted up to 72 hours
+before the arranged arrival date.
 
 # Schedule (preliminary)
 
