@@ -39,7 +39,7 @@ interfere with access control.
 
 -   [ScottDrellishak](ScottDrellishak)
 
--   Rebecca Dridan
+-   [RebeccaDridan](RebeccaDridan)
 
 -   [ShaunaEggers](/ShaunaEggers)
 
