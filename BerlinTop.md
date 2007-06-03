@@ -56,8 +56,8 @@ standing committee as soon as possible now and not later than June 30,
 3\. the type of your presentation: to be more specific, we are currently
 thinking of including in the program (a) shorter status reports on the
 research carried out in our various DELPH-IN participating institutions,
-and (b) longer detailed presentations on specialised DELPH-IN research
-issues; (c) demos of systems, tools, lingware and resources
+(b) longer detailed presentations on specialised DELPH-IN research
+issues, and (c) demos of systems, tools, lingware and resources;
 
 4\. your preference on tutorials; should we have a couple in this year's
 summit, as well?
