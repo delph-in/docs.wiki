@@ -21,7 +21,7 @@ Art'Otel Berlin Mitte, Wallstrasse 70-73, D-10179 Berlin, Germany
 Single Room Price: 92 EURO per room and night / Double Room Price: 107
 EURO per room and night
 
-The above prices include breakfast and wireless interned access 24/7.
+The above prices include breakfast and wireless internet access 24/7.
 VAT is also included in the prices.
 
 You are kindly requested to make a room reservation directly with the
