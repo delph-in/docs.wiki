@@ -39,6 +39,8 @@ interfere with access control.
 
 -   [ScottDrellishak](ScottDrellishak)
 
+-   Rebecca Dridan
+
 -   [ShaunaEggers](/ShaunaEggers)
 
 -   [LivEllingsen](/LivEllingsen)
@@ -96,6 +98,8 @@ interfere with access control.
 -   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
+
+-   [JeremyNicholson](/JeremyNicholson)
 
 -   [LarsNygaard](/LarsNygaard)
 
