@@ -75,7 +75,11 @@ The meeting will be held at \[<http://www.drholms.no/> Dr. Holms Hotel\]
 in \[<http://www.geilo.no/> Geilo\], Norway. Geilo is a mountain village
 in Southern Norway and traditional winter resort. It is best reached in
 a little over three hours by \[<http://www.nsb.no> train\] from either
-Oslo or Bergen. For travel to and from Oslo airport, please see the
+Oslo or Bergen. In Geilo, the hotel is within easy walking distance from
+the train station (around 250 meters, according to Jan Tore). The hotel
+is prepared to pick up participants from the station; please make prior
+arrangements with the hotel directly, in case you require transfer
+assistance in Geilo. For travel to and from Oslo airport, please see the
 \[<http://eamt.emmtee.net> EAMT 2006\] conference pages. The
 \[<http://www.flytoget.no> airport express train\] takes approximately
 twenty minutes between Gardermoen (the airport) and Oslo S (the main
