@@ -7,4 +7,7 @@ We should start documenting:
 -   Our current thoughts/worries about affixes and eliciting information
     about them.
 
-\["4-16 Meeting Notes"\]
+Some things we have started documenting:
+
+-   \["4-16 Meeting Notes"\]
+-   MatrixTDBProcedures
