@@ -61,7 +61,7 @@ invited to contribute presentations on their own work and visions.
     |      10:00       |  10:30  |                                    Discussion: Portability across Domains and Genres                                    |       *all*       |
     |      10:30       |  11:00  |                                                         Coffee                                                          |                   |
     |      11:00       |  11:30  |       \[<http://share.emmtee.net/pub/bscw.cgi/d64137/jaen.pdf> Some Issues in Adapting the LOGON Infrastructure\]       |   Francis Bond    |
-    |      11:30       |  12:00  | \[<http://share.emmtee.net/pub/bscw.cgi/d64213/euromatrix.pdf>\] [EuroMatrix](/EuroMatrix): Architectures for Hybrid MT |  Andreas Eisele   |
+    |      11:30       |  12:00  | \[<http://share.emmtee.net/pub/bscw.cgi/d64213/euromatrix.pdf> [EuroMatrix](/EuroMatrix): Architectures for Hybrid MT\] |  Andreas Eisele   |
     |      12:00       |  12:30  |                                           Discussion: Lessons Learned Lately                                            |       *all*       |
     |      12:30       |  14:00  |                                                          Lunch                                                          |                   |
     |      14:00       |  14:45  |                               Some Remarks on Translation, Machine Translation, and LOGON                               |    Martin Kay     |
