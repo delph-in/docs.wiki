@@ -11,6 +11,8 @@ interfere with access control.
 
 -   [DougArnold](/DougArnold)
 
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
 -   [ToniBadia](/ToniBadia)
 
 -   [SergioBalari](/SergioBalari)
@@ -24,6 +26,8 @@ interfere with access control.
 -   [NuriaBel](/NuriaBel)
 
 -   [EmilyBender](EmilyBender)
+
+-   [RichardBergmair](RichardBergmair)
 
 -   [FrancisBond](FrancisBond)
 
