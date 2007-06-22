@@ -39,6 +39,8 @@ interfere with access control.
 
 -   [FranciscoCosta](FranciscoCosta)
 
+-   [PeterCorbett](/PeterCorbett)
+
 -   [BertholdCrysmann](BertholdCrysmann)
 
 -   [ScottDrellishak](ScottDrellishak)
@@ -66,6 +68,8 @@ interfere with access control.
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
 
 -   [MichaJellinghaus](/MichaJellinghaus)
 
