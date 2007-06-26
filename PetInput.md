@@ -144,6 +144,13 @@ this case, $genericname does not allow combination with a specifier,
 hence the above still fails to parse. changing its tag to NN or NN1 we
 get nine readings, the first of which looks plausible.
 
+As of December 2006, the following lines need to be added to the
+gen-lex.tdl file in the erg grammar and then compile the grammar again
+(the generic\_mass\_count\_noun rule is missing):
+
+      generic_mass_count_noun := n_-_mc-unk_le &
+        [ STEM < *top* > ].
+
 # Pet Input Chart (XML Input)
 
 XML input mode is very similar to YY input mode. It allows you to
