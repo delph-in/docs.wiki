@@ -101,33 +101,25 @@ position, or tokens spanning multiple positions.
 if you look at pet/english.set in the ERG distribution, you will find
 some settings that determine the treatment of unknown words:
 
-      posmapping :=
-        UpperAndLowerCase $genericname
-        UpperAndLowerCaseInitial $genericname
-        JJ $generic_adj
-        JA $generic_adj
-        JB $generic_adj
-        JBR $generic_adj_compar
-        JBT $generic_adj_superl
-        JJT $generic_adj_superl
-        NN $generic_mass_noun
-        NN1 $generic_sg_noun
-        NN2 $generic_pl_noun
-        NP1 $genericname
-        NP2 $genericname
-        NNSB $generic_title_noun
-        NNSB1 $generic_title_noun
-        NNSB2 $generic_title_noun
-        RR $generic_adverb
-        VV0 $generic_trans_verb_bse
-        VV0 $generic_trans_verb_presn3sg
-        VVD $generic_trans_verb_past
-        VVD $generic_trans_verb_psp
-        VVN $generic_trans_verb_psp
-        VVN $generic_trans_verb_past
-        VVG $generic_trans_verb_prp
-        VVZ $generic_trans_verb_pres3sg
-      .
+    posmapping :=
+      UpperAndLowerCase $genericname
+      UpperAndLowerCaseInitial $genericname
+      JJ $generic_adj
+      JJR $generic_adj_compar
+      JJS $generic_adj_superl
+      NN $generic_mass_count_noun
+      NNS $generic_pl_noun
+      NNPS $generic_pl_noun
+      NNP $genericname
+      FW $generic_mass_noun
+      RB $generic_adverb
+      VB $generic_trans_verb_bse
+      VBD $generic_trans_verb_past
+      VBG $generic_trans_verb_prp
+      VBN $generic_trans_verb_psp
+      VBP $generic_trans_verb_presn3sg
+      VBZ $generic_trans_verb_pres3sg
+    .
 
 which determines what happens for unknown words, i.e. tokens whose form
 is not found in the native lexicon. the top part of the mapping (which
