@@ -12,4 +12,3 @@ Some things we have started documenting:
 -   \["MatrixTDBProcedures"\]
 -   \["MatrixTDBTables"\]
 -   \["matrixdef File Syntax"\]
--   \["matrixdef Naming Conventions"\]
