@@ -9,15 +9,15 @@ To start the program type trollet. Trollet will determine what LKB
 binary to start by examining some environment variables in the following
 order:
 
-1.  If DELPHINHOME is set (i.e. LKB was installed according to the
-    recommen-
-
-    -   dations), $DELPHINHOME/bin/lkb is started
-
-2.  If TROLLET\_LISP is set, it is used as the binary to start
+1.  If TROLLET\_LISP is set, it is used as the binary to start
     (non-standard
 
     -   LKB setups)
+
+2.  If DELPHINHOME is set (i.e. LKB was installed according to the
+    recommen-
+
+    -   dations), $DELPHINHOME/bin/lkb is started
 
 3.  If nothing is set, try to start lkb (i.e. lkb is in your path)
 
