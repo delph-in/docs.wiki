@@ -16,6 +16,14 @@ The \[wiki:[MatrixWishList](MatrixWishList) Wish List\] page serves as a
 forum for relatively informal exchange among developers and consumers,
 in addition to the Matrix mailing list.
 
+There is an excellent
+[http://faculty.washington.edu/ebender/papers/userguide.pdf
+guide](http://faculty.washington.edu/ebender/papers/userguide.pdf%20guide)
+available (Flickinger, Dan, Emily M. Bender and Stephan Oepen. 2003.
+*MRS in the LinGO Grammar Matrix: A Practical User's Guide*. ms. Some of
+it is out of date, but it is still the best single source of
+information.
+
 # Details
 
 -   \[<http://www.delph-in.net/matrix> Matrix web site\], includes
@@ -48,7 +56,7 @@ in addition to the Matrix mailing list.
 
 -   We have some examples in the short and sweet
     \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRs Test Suite\]s,
-    which now exist for mulitple languages.
+    which now exist for multiple languages.
 
 # Current events
 
