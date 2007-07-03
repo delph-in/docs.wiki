@@ -18,11 +18,15 @@ We set [ChaSen](/ChaSen) to join numbers together:
 ## Work Around
 
 Until we have a proper preprocessor, we just add all numbers from
-0--999, using the script utils/make-num.perl. We could add more as
-needed.
+0--999, using the script utils/make-num.perl. We add fullwidth and
+halfwidth (marked -a for ascii) versions. We could add more as needed.
 
     n_card-42 := card_2_no_valence &
      [ STEM < "４２" >,
+       SYNSEM.LKEYS.KEYREL.CARG "42" ].
+
+    n_card-42-a := card_2_no_valence &
+     [ STEM < "42" >,
        SYNSEM.LKEYS.KEYREL.CARG "42" ].
 
 # References
