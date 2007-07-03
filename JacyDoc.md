@@ -20,6 +20,9 @@ instructions.
 -   [JacyLexTypes](JacyLexTypes): Some documentation on the lexical
     types.
 
+-   [JacyNumbers](JacyNumbers): Some documentation on how numbers are
+    treated in Jact.
+
 -   [JacyLexDb](JacyLexDb): Documentation on the structure of the
     lexicon used with the \[wiki:[LkbLexDb](/LkbLexDb) LexDB\].
 
