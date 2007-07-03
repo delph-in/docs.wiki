@@ -1,6 +1,9 @@
 # Numbers, Numeral Classifiers and more
 
-# Kanji NUmbers
+# Kanji Numbers
+
+These are parsed using the normal grammar, as described in Bender
+(2002).
 
 # Hindu-Arabic numbers
 
