@@ -81,8 +81,9 @@ interfere with access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni) (Arrival: 20.08.07 - Departure:
-    25.08.07)
+-   [ValiaKordoni](ValiaKordoni)
+
+    -   (Arrival: 20.08.07 - Departure: 25.08.07)
 
 -   [AlexLascarides](AlexLascarides)
 
@@ -124,7 +125,9 @@ interfere with access control.
 
 -   [LauriePoulson](LauriePoulson)
 
--   [CjRupp](/CjRupp) (Arrival: 20.08.07 - Departure: 24.08.07)
+-   [CjRupp](/CjRupp)
+
+    -   (Arrival: 20.08.07 - Departure: 24.08.07)
 
 -   [IvanSag](/IvanSag)
 
