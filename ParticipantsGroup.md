@@ -81,7 +81,8 @@ interfere with access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni)
+-   [ValiaKordoni](ValiaKordoni) (Arrival: 20.08.07 - Departure:
+    25.08.07)
 
 -   [AlexLascarides](AlexLascarides)
 
