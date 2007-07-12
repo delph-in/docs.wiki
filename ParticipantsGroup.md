@@ -45,6 +45,8 @@ interfere with access control.
 
 -   [ScottDrellishak](ScottDrellishak)
 
+    -   (Arrival: 19.08.07 - Departure: 25.08.07)
+
 -   [RebeccaDridan](RebeccaDridan)
 
 -   [ShaunaEggers](/ShaunaEggers)
