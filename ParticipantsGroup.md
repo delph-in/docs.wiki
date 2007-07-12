@@ -124,7 +124,7 @@ interfere with access control.
 
 -   [LauriePoulson](LauriePoulson)
 
--   [CjRupp](/CjRupp)
+-   [CjRupp](/CjRupp) (Arrival: 20.08.07 - Departure: 24.08.07)
 
 -   [IvanSag](/IvanSag)
 
