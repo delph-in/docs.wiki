@@ -127,4 +127,12 @@ forward direction) and, conversely, for the reverse mapping of MRSs
 given as input to the generator. Additional VPMs can be put to use in
 transfer, as an input or output filter for example.
 
+You can get the same effect in pet with the following setting:
+
+    vpm := "semi".
+
+This says that there is a VPM for the read-out of MRSs from parsing
+results in the file semi.vpm. It looks for this in the same directory as
+the grammar.
+
 # ToDo
