@@ -127,12 +127,14 @@ forward direction) and, conversely, for the reverse mapping of MRSs
 given as input to the generator. Additional VPMs can be put to use in
 transfer, as an input or output filter for example.
 
-You can get the same effect in pet with the following setting:
+In PET, there is provisional support for loading the SEM-I VPM, i.e. the
+VPM that applies to the extraction of MRSs from feature structures
+obtained from parsing results; add a statement like the following to
+your settings file:
 
     vpm := "semi".
 
-This says that there is a VPM for the read-out of MRSs from parsing
-results in the file semi.vpm. It looks for this in the same directory as
-the grammar.
+To provide multi-VPM support in PET, this interface will likely change
+in the future.
 
 # ToDo
