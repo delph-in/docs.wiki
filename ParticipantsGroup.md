@@ -1,8 +1,8 @@
-The following is the list of people invited for the second annual
-DELPH-IN meeting, June 13 - 17, 2006, in Norway. At the same time, this
-page provides the access control list for private pages in the DELPH-IN
-Wiki, hence annotations to individual participants need to go on a
-separate line (and not be prefixed with an asterisk), so as to not
+The following is the list of people invited for the third annual
+DELPH-IN meeting, August 20 - 24, 2007, in Berlin. At the same time,
+this page provides the access control list for private pages in the
+DELPH-IN Wiki, hence annotations to individual participants need to go
+on a separate line (and not be prefixed with an asterisk), so as to not
 interfere with access control.
 
 -   [PeterAdolphs](PeterAdolphs)
