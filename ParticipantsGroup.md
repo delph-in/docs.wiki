@@ -145,6 +145,8 @@ interfere with access control.
 
 -   [SaraStymne](SaraStymne)
 
+    -   (Arrival: 20.08.07 - Departure: 25.08.07)
+
 -   [AndersSoegaard](/AndersSoegaard)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
