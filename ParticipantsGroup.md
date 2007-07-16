@@ -75,6 +75,8 @@ interfere with access control.
 
 -   [MichaJellinghaus](/MichaJellinghaus)
 
+    -   (Arrival: 20.08.07 - Departure: 23.08.07)
+
 -   [BerndKiefer](BerndKiefer)
 
 -   [JongBokKim](JongBokKim)
