@@ -135,6 +135,8 @@ interfere with access control.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
+    -   (Arrival: 20.08.07 - Departure: 24.08.07)
+
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [DavidSchlangen](/DavidSchlangen)
