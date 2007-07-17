@@ -73,6 +73,8 @@ interfere with access control.
 
 -   [LarsHellan](/LarsHellan)
 
+    -   (Arrival: 20.08.07 - Departure: 23.08.07)
+
 -   [AurelieHerbelot](/AurelieHerbelot)
 
 -   [MichaJellinghaus](/MichaJellinghaus)
