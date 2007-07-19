@@ -145,7 +145,7 @@ interfere with access control.
 
 -   [CjRupp](/CjRupp)
 
-    -   (Arrival: 20.08.07 - Departure: 24.08.07)
+    -   (Arrival: 20.08.07 pm - Departure: 24.08.07 pm)
 
 -   [IvanSag](/IvanSag)
 
