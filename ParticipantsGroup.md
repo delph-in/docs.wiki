@@ -167,6 +167,8 @@ interfere with access control.
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
+    -   (Arrival: 22.08.07 - Departure: 25.08.07)
+
 -   [TakaakiTanaka](/TakaakiTanaka)
 
 -   [ShigenoriTaya](/ShigenoriTaya)
