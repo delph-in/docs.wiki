@@ -85,6 +85,8 @@ interfere with access control.
 
 -   [BerndKiefer](BerndKiefer)
 
+    -   (Arrival: 20.08.07 - Departure: 24.08.07)
+
 -   [JongBokKim](JongBokKim)
 
 -   [AliKnott](/AliKnott)
