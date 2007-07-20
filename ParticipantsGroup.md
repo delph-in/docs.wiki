@@ -121,7 +121,7 @@ interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
-    -   (Arrival: 19.08.07 - Departure: 24.08.07 pm)
+    -   (Arrival: 19.08.07 - Departure: 24.08.07)
 
 -   [YujiMatsumoto](/YujiMatsumoto)
 
