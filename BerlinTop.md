@@ -7,8 +7,24 @@ the program are welcome.
 
 ### Location
 
-Information about the venue of the meeting will follow in the next
-couple of weeks.
+The meeting will take place in the rooms 1.404 und 1.405 of the
+
+Institute of German Language and Linguistics
+(\[<http://www.linguistik.hu-berlin.de/> Institut für deutsche Sprache
+und Linguistik\])
+
+Humboldt University in Berlin (\[<http://www.hu-berlin.de/>
+Humboldt-Universität zu Berlin\])
+
+\[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140> Dorotheenstraße
+24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2)
+
+The meeting rooms are equipped with wireless internet access.
+
+We do thank \[<http://amor.rz.hu-berlin.de/~h2816i3x/lehrstuhl.html>
+Prof. Manfred Krifka\] very kindly for making these rooms in his
+institute available to us and for all his help and support with various
+aspects of the Summit organisation.
 
 ### Accommodation and Organisational
 
