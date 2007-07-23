@@ -7,7 +7,7 @@ the program are welcome.
 
 ### Location
 
-The meeting will take place in the rooms 1.404 und 1.405 of the
+The meeting will take place in rooms 1.404 and 1.405 at the
 
 Institute of German Language and Linguistics
 (\[<http://www.linguistik.hu-berlin.de/> Institut für deutsche Sprache
