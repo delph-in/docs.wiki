@@ -135,6 +135,8 @@ interfere with access control.
 
 -   [YusukeMiyao](/YusukeMiyao)
 
+    -   (Arrival: 22.08.07 - Departure: 25.08.07)
+
 -   [StevenMoran](/StevenMoran)
 
 -   [JuliaNeu](/JuliaNeu)
