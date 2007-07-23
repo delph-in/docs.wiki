@@ -1,10 +1,10 @@
 ## Yi Zhang
 
-I am a Ph.D. student at the Department of Computational Linguistics,
-Saarland University, Saarbruecken, Germany.
+I work at the LT-Lab DFKI and the Department of Computational
+Linguistics, Saarland University, Saarbruecken, Germany.
 
-I am interested in deep lexical acquisition, and more general, robust
-deep processing.
+I am interested in robust deep linguistic processing, including lexical
+acquisition, partial parsing, grammar acquisition, etc.
 
 [http://www.coli.uni-saarland.de/\~yzhang
 Homepage](http://www.coli.uni-saarland.de/~yzhang%20Homepage)
