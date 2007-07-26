@@ -5,10 +5,65 @@ parsing and generation.
 
 # Quick Check
 
+Make sure the two quick-check files are kept up to date.
+
+-   LKB: ${JACY}/lkb/checkpaths.lsp PET: ${JACY}/pet/qc.tdl
+
+## PET
+
+Make sure:
+
+-   \- you are using compatible versions of flop and cheap - your
+    grammar is up-to-date:
+
+See ${JACY}/utils/make-qc.bash
+
+    flop japanese.tdl 
+    mv pet/qc.tdl pet/qc.tdl.old
+    flop japanese
+    cut -d@ -f7 tsdb/skeletons/kinou1/item | cheap -limit=100000 -packing -compute-qc=pet/qc.tdl japanese;
+    flop japanese
+
+-   Using a text file (you need to segment it)
+
+<!-- -->
+
+    grep -v '#' testsuites/mt-test-set-1.txt | chasen -F "%m " |\ 
+    cheap -limit=100000 -packing -compute-qc=pet/qc.tdl japanese 
+
+After you have made the quick check file, you need to rebuild the
+grammar
+
+Note: This is slow, as quick-check is, off course, turned off. In
+general, you should use the mode you would normally use (e.g. with
+packing if you use packing).
+
+## LKB
+
+(see Copestake (2002), indexed under checkpaths)
+
+    mv lkb/checkpaths.lsp pet/checkpaths.lsp.old
+
+from within the \*common-lisp\* buffer:
+
+    (lkb::with-check-path-list-collection 
+       "~/delphin/grammars/japanese/lkb/checkpaths" 
+       (parse-sentences 
+          "~/delphin/grammars/japanese/testsuites/hinoki-test-a.100" 
+          "~/delphin/grammars/japanese/testsuites/hinoki-test-a.100.results"))
+
+### ToDo
+
+-   This would be nice to automate
+-   It would be nice to share the config between PET and the LKB (or
+    convert)
+-   It may be worth doing a grid search to optimize how many quick-check
+    paths should actually be checkd.
+
 # Key Arguments
 
 You can gain some performance increase by setting the order in which the
-daughters of rules are checked (Oepen + Carroll 2002: pp 204--206). The
+daughters of rules are checked (Oepen & Carroll 2002: pp 204--206). The
 order can be specified in the grammar or in the configuation files for
 the lkb and pet.
 
