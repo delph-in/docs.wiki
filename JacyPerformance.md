@@ -66,11 +66,11 @@ Key mode in cheap is set with:
 default is 0.
 
 You get the data by creating two profiles one with -key=1 and one with
-key=2, turning on -rulestats. First enable \[Process,switches:write rule
-relation\] in [itsdb](/itsdb). Use the mode you would normally use (e.g.
-with packing if you use packing).
+key=2, turning on -rulestats. First enable
+\[Process,switches:write rule relation\] in [itsdb](/itsdb). Use the
+mode you would normally use (e.g. with packing if you use packing).
 
-Then \[Analyze:rule table\] for both profiles and you want to check the
+Then \[Analyze:rule table\] for both profiles and you want to check the
 daughter with the least number of active edges (the passive edges should
 be the same modulo memory overflow errors).
 
