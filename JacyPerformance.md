@@ -137,7 +137,22 @@ be the same modulo memory overflow errors).
 
 # Spanning Only Rules
 
+In PET only, you can set rules to only apply over the entire span.
+
+    spanning-only-rules := $frg-np $frg-pp $frg-s-adv $frg-i-adv
+                           $frg-pp-np $frg-i-adv-np $frg-pp-int 
+                           $runon_s.
+
+Making the rules spanning only for pet reduces the number of tasks by
+7.2%, and speeds things up by 5.1%. And we have only a few fragment
+rules at the moment, compared to the ERG's almost 20.
+
+Ann suggests that this could also be done using special start/end
+tokens...
+
 # Ambiguity Packing
+
+See [PetSelectiveUnpacking](PetSelectiveUnpacking).
 
 # Restrictions on the application of morphological rules
 
