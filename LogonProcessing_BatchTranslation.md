@@ -212,6 +212,12 @@ as the 50 items with no system output are counted as a BLEU score of 0
 (we could probably increase this score by outputting a selection of
 high-frequency function words of English, e.g. \`a the of').
 
+**CHECK ME** 2007-07-27 The fan out now appears to record two sets of
+bleu scores: :fbleu, the first system output and :tbleu, the top ranked
+bleu score:
+
+    <first-output first-total | top-output top-total>.
+
 # Resource Consumption
 
 The LOGON demonstrator is comprised of three heavy-duty components. The
