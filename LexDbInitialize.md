@@ -6,37 +6,33 @@
 
 ## Obtain lexicon in LexDB dump format
 
-Either
+**Either**
 
--   you have an existing grammar for which these are provided; or
--   you must convert TDL lexicon (files) to LexDB dump format.
+-   you have an existing grammar for which these are provided; **or**
 
-### Convert TDL lexicon to LexDB dump format
+-   you must convert an existing .tdl lexicon to LexDB dump format:
 
-(Note: only for the purpose of **initializing** the database contents.
-You must create a **skeletal** LexDB first -- see below.)
+    -   Run the LKB.
 
-Follow these steps to generate dump files (.rev, .dfn, .fld, .meta) from
-an existing .tdl lexicon :
+    -   Load the grammar with the existing .tdl lexicon file(s) in
+        normal manner.
 
--   Run the LKB.
+    -   Connect to the skeletal LexDB:
+        (lkb::initialize-lexdb :dbname "erg")
 
--   Load the grammar with the existing .tdl lexicon file(s) in normal
-    manner.
+    -   Evaluate (lkb::export-lexicon) to create LexDB dump files. (You
+        will be asked to provide values for certain meta-level database
+        fields.)
 
--   Connect to the skeletal LexDB: (lkb::initialize-lexdb :dbname "erg")
+    -   The dump files (.rev, .dfn, .fld, .meta) will be created in your
+        "LKB temp" directory. Any entries which could not be exported
+        (eg. their structure could not be fully described using the
+        mapping in the .dfn field mapping file) will appear in a
+        corresponding .skip file (which can be treated as a standard TDL
+        lexicon file).
 
--   Evaluate (lkb::export-lexicon) to create LexDB dump files. (You will
-    be asked to provide values for certain meta-level database fields.)
-
-The dump files will then be created in your "LKB temp" directory. Any
-entries which could not be exported (eg. their structure could not be
-fully described using the mapping in the .dfn field mapping file) will
-appear in a corresponding .skip file (which can be treated as a standard
-TDL lexicon file).
-
-(Note: If the grammar contains more than one lexicon each will be dumped
-separately.)
+    -   (Note: If the grammar contains more than one lexicon each will
+        be dumped separately.)
 
 ## HOW TO initialise LexDB
 
