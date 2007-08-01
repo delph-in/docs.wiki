@@ -1,8 +1,7 @@
-# HOW TO initialize LexDB
+# HOW TO set up LexDB for use
 
 -   Obtain lexicon in LexDB dump format
--   Create skeletal LexDB
--   Populate LexDB
+-   Create initialise PostgreSQL LexDB
 -   Set LKB lexicon to LexDB
 
 ## Obtain lexicon in LexDB dump format
@@ -39,21 +38,22 @@ TDL lexicon file).
 (Note: If the grammar contains more than one lexicon each will be dumped
 separately.)
 
-## HOW TO create skeletal LexDB
+## HOW TO initialise LexDB
 
 You must create a new database to hold the LexDB. The LexDB-specific
 database structures must then be initialized. For the purpose of these
 instructions assume the LexDB will be called erg with LexDB config files
 \~/erg/lexdb.\*; if you do not yet have a .fld and a .dfn file you must
 create these before proceeding (see
-[LexDbFieldMappings](LexDbFieldMappings)).
+[LexDbFieldMappings](LexDbFieldMappings)); you also need a .rev file
+with which to populate the database.
 
 -   At shell prompt (M$ Windows users will need Cygwin):
 
 <!-- -->
 
      $ cd lkb/lexdb
-     $ bash install-lexdb.sh erg ~/erg/lexdb.fld ~/erg/lexdb.dfn
+     $ bash install-lexdb.sh erg ~/erg lexdb
 
 (Note: The encoding for the lexical database will be set to UNICODE.)
 
@@ -79,23 +79,12 @@ create these before proceeding (see
      unifs | type          | nil                            | sym
     (12 rows)
 
-== HOW TO populate LexDB using dump files==
+## HOW TO create skelatal (empty) LexDB
 
-After performing the above initialization steps you have an empty
-database skeleton. This must be populated using existing dump files
-(.rev, .dfn, .fld, .meta).
+As above, but use an empty .rev file. This can be created with a shell
+command such as the following:
 
--   Run the LKB.
-
--   Load the grammar script file, ensuring LKB lexicon is set to LexDB
-    (below).
-
--   From *LexDB menu* (*Options-&gt;Expand Menu*), select *Merge new
-    entries* and choose the lexdb.rev file to load.
-
-(The final step copies the contents of lexdb.rev into the database table
-**public.rev**. You can view this table using the tool
-[LexDbPgAccess](LexDbPgAccess).)
+    echo '' > lexdb.rev
 
 ## HOW TO set LKB lexicon to LexDB
 
