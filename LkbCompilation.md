@@ -125,3 +125,10 @@ result in a precompiled development image.
 For MCL, the function dump-lkb() provides a similar functionality. The
 source for this is in the file topmenu.lsp in the lkb/src/MCL\_specific/
 directory.
+
+# CVS Repository
+
+If you want to take a look at the most current source code of LKB+tsdb,
+you can download it from the CVS repository system:
+
+       cvs -d :pserver:public@lingo.stanford.edu:/lingo/CVS co lkb
