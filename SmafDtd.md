@@ -1,6 +1,7 @@
 # SMAF DTD
 
     <!-- DTD for SMAF -->
+    <!-- 07/08/2007-->
             
     <!ELEMENT smaf   (text?, olac:olac? , lattice ) >
     <!ATTLIST smaf   document CDATA #REQUIRED
@@ -14,7 +15,7 @@
                         cfrom CDATA #IMPLIED
                         cto CDATA #IMPLIED>
 
-    <!ELEMENT edge (slot,fs,rmrs)* >
+    <!ELEMENT edge (#PCDATA|slot|fs|rmrs)* >
     <!ATTLIST edge id ID #REQUIRED
                    type CDATA #REQUIRED
                    cfrom CDATA #IMPLIED
@@ -61,6 +62,12 @@
 
     -->
         
+    <!ENTITY % attributes  
+       "xml:lang CDATA #IMPLIED
+        xsi:type CDATA #IMPLIED
+        olac:code CDATA #IMPLIED"
+     >
+
     <!ELEMENT dc:creator (#PCDATA)>
     <!ATTLIST dc:creator
             %attributes;
