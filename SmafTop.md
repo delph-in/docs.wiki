@@ -1,11 +1,11 @@
 # Overview
 
-SMAF is: the proposed XML-input format for use with the DELPH-IN deep
+SMAF is the proposed XML-input format for use with the DELPH-IN deep
 processors. A SMAF document describes a segment (generally, a sentence)
 of data packaged for input to a deep processor/parser such as the LKB or
-PET. SMAF is an amalgamation of ideas taken from (and intended to
-subsume) \[<http://atoll.inria.fr/perl/maf/mafhelp.html> MAF\], the Pet
-Input Chart implemented in the HoG
+PET. This XML-input format is an amalgamation of ideas taken from (and
+intended to subsume) \[<http://atoll.inria.fr/perl/maf/mafhelp.html>
+MAF\], the Pet Input Chart implemented in the HoG
 system([HeartofgoldTop](HeartofgoldTop)) and the ERG, the SPPP
 ([LkbSppp](LkbSppp)) mode implemented in the LKB, and
 \[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
@@ -13,16 +13,17 @@ incorporates RMRS XML.
 
 SMAF follows the principles of standoff annotation. This means that:
 
--   the SMAF standoff document exists separately to the *primary data*
+-   the standoff document exists separately to the *primary data*
     document;
 
--   standoff pointers (in SMAF these are character pointers) link
+-   standoff pointers (here these are character pointers) link
     annotations in the standoff document to regions of the *primary
     data*.
 
 Each SMAF document describes a segment of the primary data for input to
 a deep parser (such a segment typically corresponds to the notion of a
-sentence). The following properties are global to a SMAF document:
+sentence). The following properties are global to each standoff
+document:
 
 -   either **document** (URL link to primary data) or **text** (embedded
     primary data, for convenience)... (or both, in which case document
@@ -130,7 +131,7 @@ Sample SMAF configuration settings:
 
     <?xml version='1.0' encoding='UTF-8'?>
     <!DOCTYPE smaf SYSTEM 'smaf.dtd'>
-    <smaf>
+    <smaf document='/some/path/x.txt'>
      <text>The dog barks.</text>
      <lattice init='v0' final='v3' cfrom='0' cto='14'>
       <edge type='token' id='t1' cfrom='0' cto='3' source='v0' target='v1'>The</edge>
