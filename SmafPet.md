@@ -38,5 +38,6 @@ token string is "simple content", that is the text content of the XML
 element) ; and of the edge type pos (linked to a token element via its
 deps attribute, with part-of-speech tag stored in the slot named tag,
 and with semantics obtained from the content of the associated token).
+
 For interpretation of part-of-speech tags, see the PET config setting
-posmapping.
+posmapping (enabled via command line option -default-les).
