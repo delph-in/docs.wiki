@@ -132,13 +132,18 @@ Please send proposals, queries and other mail relating to the Summit to
 | 11:00-11:30 | Enhancing deep parsing with input annotation from shallow tools                             | [RebeccaDridan](RebeccaDridan)      |
 | 11:30-12:00 | Theory neutral evaluation of deep parsing results                                           | [YusukeMiyao](/YusukeMiyao)         |
 
-\|\| 12:00-13:00 \|\| Discusion to decide topics and schedule for
-Thursday and Friday
+\|\| 12:00-13:00 \|\| Session to decide on the discussion topics and
+schedule for Thursday and Friday \|\| \|\|
 
--   0930 - 1300 plenary
--   1300 - 1430 lunch
--   1530 - 1900 excursion (Spree?)
--   1930 - end DELPH-IN dinner
+|             |                    |     |
+|-------------|--------------------|-----|
+|             |                    |     |
+| 13:00-14:30 | Lunch              |     |
+|             |                    |     |
+| 15:30-19:00 | Excursion -- Spree |     |
+|             |                    |     |
+
+\|\| 19:30-end \|\| DELPH-IN Dinner
 
 ### Thursday
 
