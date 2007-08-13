@@ -107,6 +107,12 @@ through Wednesday. We will have the chance to discuss the schedule of
 the last 2 days and possible re-adjustments in the last pre-lunch
 Wednesday slot (12:00-13:00).
 
+NB2: Please, consider volunteering as scribes for the various discussion
+slots. It is really important that the discussions we will be having in
+Berlin get documented for the future reference and for enabling the
+colleagues who are not going to be present in the Summit to follow the
+latest developments and decisions.
+
 ### Monday, August 20
 
 |             |                                                                                                             |                                    |
