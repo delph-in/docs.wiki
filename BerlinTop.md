@@ -97,20 +97,23 @@ Please send proposals, queries and other mail relating to the Summit to
 
 ### Tuesday, August 21
 
-|             |                                                                                               |                                         |
-|-------------|-----------------------------------------------------------------------------------------------|-----------------------------------------|
-| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                         | [BertholdCrysmann](BertholdCrysmann)    |
-| 10:00-10:30 | Spanish Grammar: status report                                                                | [MontserratMarimon](/MontserratMarimon) |
-| 10:30-11:00 | Coffee break                                                                                  |                                         |
-| 11:00-11:30 | La Grenouille: status report and the implementation of verb conjugation in the French grammar | [JesseTseng](JesseTseng)                |
-| 11:30-12:00 | LXGram: status report and the handling of language variants                                   | [AntonioBranco](AntonioBranco)          |
-| 12:00-12:30 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                    | [ValiaKordoni](ValiaKordoni)            |
-|             |                                                                                               |                                         |
-| 12:30-14:30 | Lunch break                                                                                   |                                         |
-|             |                                                                                               |                                         |
-| 14:30-15:00 | Norsource: Glimpses from the Norwegian-Japanese MT System                                     | [LarsHellan](/LarsHellan)               |
-
-\|\| 15:00-15:30
+|             |                                                                                               |                                           |
+|-------------|-----------------------------------------------------------------------------------------------|-------------------------------------------|
+| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                         | [BertholdCrysmann](BertholdCrysmann)      |
+| 10:00-10:30 | Spanish Grammar: status report                                                                | [MontserratMarimon](/MontserratMarimon)   |
+| 10:30-11:00 | Coffee break                                                                                  |                                           |
+| 11:00-11:30 | La Grenouille: status report and the implementation of verb conjugation in the French grammar | [JesseTseng](JesseTseng)                  |
+| 11:30-12:00 | LXGram: status report and the handling of language variants                                   | [AntonioBranco](AntonioBranco)            |
+| 12:00-12:30 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                    | [ValiaKordoni](ValiaKordoni)              |
+|             |                                                                                               |                                           |
+| 12:30-14:30 | Lunch break                                                                                   |                                           |
+|             |                                                                                               |                                           |
+| 14:30-15:00 | New Developments in the Heart of Gold (HoG)                                                   | [UlrichSchaefer](UlrichSchaefer)          |
+| 15:00-15:30 | Norsource: Glimpses from the Norwegian-Japanese MT System                                     | [LarsHellan](/LarsHellan)                 |
+| 15:30-16:00 | Hybrid Approaches to Machine Translation                                                      | [SaraStymne](SaraStymne)                  |
+| 16:00-16:30 | Coffee break                                                                                  |                                           |
+| 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                       | [MichaelJellinghaus](/MichaelJellinghaus) |
+| 17:00-17:30 | The University of Washington 10x10 MT System                                                  | [ScottDrellishak](ScottDrellishak)        |
 
 ### Wednesday
 
