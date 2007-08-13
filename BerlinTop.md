@@ -154,7 +154,7 @@ Proposed discussion topics:
 |             |                                                                                                                                               |                                                                                 |
 | 14:30-16:30 | Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni) |
 | 16:30-17:00 | Coffee break                                                                                                                                  |                                                                                 |
-| 17:00-18:30 | Current and future research plans - Modes of cooperation among the DELPH-IN Partners - Discussion                                             | Speaker/Moderator: Hans Uszkoreit, Scribe: [YiZhang](YiZhang)                   |
+| 17:00-18:30 | Current and future research plans - Modes of cooperation among the DELPH-IN Partners - Discussion                                             | Speaker/Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [YiZhang](YiZhang)   |
 
 ### Friday
 
