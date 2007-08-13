@@ -83,6 +83,23 @@ Please send proposals, queries and other mail relating to the Summit to
 
 # Schedule (preliminary)
 
+Below you will find a preliminary schedule for the meeting. This
+schedule has been based on your feedback, your expressed interests, the
+topics you have indicated that you would like to see presented and
+discussed throughout the week, as well as the time restrictions you have
+indicated for your presence in Berlin. We tried to take all these into
+account.
+
+Please, do check and indicate to me (<kordoni@coli.uni-sb.de>) all
+mistakes, conflicts, problems, etc., that the schedule still contains.
+
+NB: On the schedule of Thursday and Friday we have included the topics
+that you have proposed for discussion during the Summit. BUT the
+schedule for Thursday and Friday is still open to re-adjustment on the
+basis of the talks we will be hearing from Monday through Wednesday.
+Such re-adjustments will be discussed in a pre-lunch Wednesday session
+from 12:00-13:00.
+
 ### Monday, August 20
 
 |             |                                                                                                             |                                    |
