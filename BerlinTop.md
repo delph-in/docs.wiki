@@ -83,12 +83,17 @@ Please send proposals, queries and other mail relating to the Summit to
 
 # Schedule (preliminary)
 
-### Monday
+=== Monday, August 20===
 
--   1400 - 1430 welcome
--   1430 - 1800 two parallel sessions
-    -   grammar developers
-    -   software developers
+|             |                                                                                                             |                                |
+|-------------|-------------------------------------------------------------------------------------------------------------|--------------------------------|
+| 14:00-14:30 | Introduction                                                                                                | [HansUszkoreit](HansUszkoreit) |
+| 14:30-16:00 | "Teaser" short presentations on what's going to follow during the week                                      | N.N.                           |
+| 16:00-16:30 | Coffee break                                                                                                |                                |
+| 16:30:17:00 | [NorSource](/NorSource): Recent Developments on Semantic Resources, Compound Analysis, and deep Test Suites | [LarsHellan](/LarsHellan)      |
+| 17:00-17:30 | LXGram: status report and the handling of language variants                                                 | [AntonioBranco](AntonioBranco) |
+
+\|\| 17:30-18:30 \|\|
 
 ### Tuesday
 
