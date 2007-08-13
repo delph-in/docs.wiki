@@ -91,16 +91,17 @@ discussed throughout the week, as well as the time restrictions you have
 inserted on the [ParticipantsGroup](ParticipantsGroup) for your presence
 in Berlin. We tried to take all these into account.
 
-Please, do check and indicate to me (<kordoni@coli.uni-sb.de>), """till
-Thursday, August 16""", all mistakes, conflicts, problems, etc., that
-the schedule still contains.
+Please, do check and indicate to me (<kordoni@coli.uni-sb.de>), till
+Thursday, August 16, all mistakes, conflicts, problems, etc., that the
+schedule still contains.
 
-NB: On the schedule of Thursday and Friday we have included the topics
-that you have proposed for discussion during the Summit. BUT the
-schedule for Thursday and Friday is still open to re-adjustment on the
-basis of the talks we will be hearing from Monday through Wednesday.
-Such re-adjustments will be discussed in a pre-lunch Wednesday session
-from 12:00-13:00.
+NB: On the schedule of Thursday, August 23, and Friday, August 24, we
+have included the topics that you have proposed for discussion during
+the Summit. BUT the schedule for Thursday and Friday is still open to
+re-adjustment on the basis of the talks we will be hearing from Monday
+through Wednesday. We will have the chance to discuss the schedule of
+the last 2 days and possible re-adjustments in the last pre-lunch
+Wednesday slot (12:00-13:00).
 
 ### Monday, August 20
 
