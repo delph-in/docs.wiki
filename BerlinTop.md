@@ -85,17 +85,16 @@ Please send proposals, queries and other mail relating to the Summit to
 
 ### Monday, August 20
 
-|             |                                                                                                                   |                                |
-|-------------|-------------------------------------------------------------------------------------------------------------------|--------------------------------|
-| 14:00-14:30 | Introduction                                                                                                      | [HansUszkoreit](HansUszkoreit) |
-| 14:30-16:00 | "Teaser" short presentations on what's going to follow during the week                                            | N.N.                           |
-| 16:00-16:30 | Coffee break                                                                                                      |                                |
-| 16:30:17:00 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites       | [LarsHellan](/LarsHellan)      |
-| 17:00-17:30 | LXGram: status report and the handling of language variants                                                       | [AntonioBranco](AntonioBranco) |
-| 17:30-18:30 | Parallel demos:                                                                                                   |                                |
-|             | a\. Norsource: Norwegian compound analyser, Norsource deep test suite format and the Norwegian-Japanese MT System | [LarsHellan](/LarsHellan)      |
-|             | b\. LXGram                                                                                                        | [AntonioBranco](AntonioBranco) |
-|             | Free time for break-out sessions                                                                                  |                                |
+|             |                                                                                                                   |                                    |
+|-------------|-------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| 14:00-14:30 | Introduction                                                                                                      | [HansUszkoreit](HansUszkoreit)     |
+| 14:30-16:00 | "Teaser" short presentations on what's going to follow during the week                                            | N.N.                               |
+| 16:00-16:30 | Coffee break                                                                                                      |                                    |
+| 16:30-17:00 | New Libraries for the Matrix                                                                                      | [ScottDrellishak](ScottDrellishak) |
+| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites       | [LarsHellan](/LarsHellan)          |
+| 17:30-18:30 | Parallel demos:                                                                                                   |                                    |
+|             | b\. Norsource: Norwegian compound analyser, Norsource deep test suite format and the Norwegian-Japanese MT System | [LarsHellan](/LarsHellan)          |
+|             | Free time for break-out sessions                                                                                  |                                    |
 
 ### Tuesday, August 21
 
