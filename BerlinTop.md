@@ -91,8 +91,9 @@ discussed throughout the week, as well as the time restrictions you have
 inserted on the [ParticipantsGroup](ParticipantsGroup) for your presence
 in Berlin. We tried to take all these into account.
 
-Please, do check and indicate to me (<kordoni@coli.uni-sb.de>) all
-mistakes, conflicts, problems, etc., that the schedule still contains.
+Please, do check and indicate to me (<kordoni@coli.uni-sb.de>), """till
+Thursday, August 16""", all mistakes, conflicts, problems, etc., that
+the schedule still contains.
 
 NB: On the schedule of Thursday and Friday we have included the topics
 that you have proposed for discussion during the Summit. BUT the
