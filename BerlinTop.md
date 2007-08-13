@@ -92,8 +92,8 @@ Please send proposals, queries and other mail relating to the Summit to
 | 16:00-16:30 | Coffee break                                                                                                |                                    |
 | 16:30-17:00 | New Libraries for the Matrix (case and person/number/gender)                                                | [ScottDrellishak](ScottDrellishak) |
 | 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites | [LarsHellan](/LarsHellan)          |
-| 17:30-18:30 | Demo: Norsource compound analyser and deep test suite format                                                | [LarsHellan](/LarsHellan)          |
-|             | Free time for break-out sessions                                                                            |                                    |
+| 17:30-18:00 | Demo: Norsource compound analyser and deep test suite format                                                | [LarsHellan](/LarsHellan)          |
+| 17:30-18:30 | Free time for break-out sessions                                                                            |                                    |
 
 ### Tuesday, August 21
 
