@@ -139,7 +139,7 @@ Please send proposals, queries and other mail relating to the Summit to
 |             |                                                                                                                          |                                     |
 | 19:30-end   | DELPH-IN Dinner: to take place in the Christosaal (reception) and the Fechhelmsaal (dinner) of the Art'Otel Berlin Mitte |                                     |
 
-=== Thursday, August 23===
+### Thursday, August 23
 
 Proposed discussion topics:
 
