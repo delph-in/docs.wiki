@@ -123,10 +123,17 @@ Please send proposals, queries and other mail relating to the Summit to
 
 ### Wednesday, August 22
 
-|            |                                                                                             |                                     |
-|------------|---------------------------------------------------------------------------------------------|-------------------------------------|
-| 9:00-9:30  | Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse selection | [YiZhang](YiZhang)                  |
-| 9:30-10:00 | Efficient parsing with supertagging and CFG-filtering                                       | [MatsuzakiTakuya](/MatsuzakiTakuya) |
+|             |                                                                                             |                                     |
+|-------------|---------------------------------------------------------------------------------------------|-------------------------------------|
+| 9:00-9:30   | Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse Selection | [YiZhang](YiZhang)                  |
+| 9:30-10:00  | Efficient parsing with supertagging and CFG-filtering                                       | [MatsuzakiTakuya](/MatsuzakiTakuya) |
+| 10:00-10:30 | Deep Parsing with Shallow Dependency Constraints                                            | [SagaeKenji](/SagaeKenji)           |
+| 10:30-11:00 | Coffee break                                                                                |                                     |
+| 11:00-11:30 | Enhancing deep parsing with input annotation from shallow tools                             | [RebeccaDridan](RebeccaDridan)      |
+| 11:30-12:00 | Theory neutral evaluation of deep parsing results                                           | [YusukeMiyao](/YusukeMiyao)         |
+
+\|\| 12:00-13:00 \|\| Discusion to decide topics and schedule for
+Thursday and Friday
 
 -   0930 - 1300 plenary
 -   1300 - 1430 lunch
