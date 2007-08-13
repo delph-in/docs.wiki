@@ -121,7 +121,12 @@ Please send proposals, queries and other mail relating to the Summit to
 |             | d\. LXGram                                                                                    | [AntonioBranco](AntonioBranco)            |
 | 17:30-18:30 | Time for break-out sessions                                                                   |                                           |
 
-### Wednesday
+### Wednesday, August 22
+
+|            |                                                                                             |                                     |
+|------------|---------------------------------------------------------------------------------------------|-------------------------------------|
+| 9:00-9:30  | Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse selection | [YiZhang](YiZhang)                  |
+| 9:30-10:00 | Efficient parsing with supertagging and CFG-filtering                                       | [MatsuzakiTakuya](/MatsuzakiTakuya) |
 
 -   0930 - 1300 plenary
 -   1300 - 1430 lunch
