@@ -26,7 +26,11 @@ Prof. Manfred Krifka\] very kindly for making these rooms in his
 institute available to us and for all his help and support with various
 aspects of the Summit organisation.
 
-### Accommodation and Organisational
+### Organisational and Accommodation
+
+The participation fee for this year's Summit has been set to 50 EURO,
+which can be paid at the beginning of the meeting or upon your arrival
+to the venue.
 
 A sufficient number of rooms for the participants has been reserved at
 the hotel
@@ -57,10 +61,6 @@ reservations made over the hotel's web page. So, please, choose one
 option from 1-3 above. The deadline for reservations is July 9, 2007.
 Free-of-charge reservation cancellations are accepted up to 72 hours
 before the arranged arrival date.
-
-The participation fee for this year's Summit has been set to 50 EURO,
-which can be paid at the beginning of the meeting or upon your arrival
-to the venue.
 
 ### Feedback needed
 
