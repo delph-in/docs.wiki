@@ -30,7 +30,7 @@ aspects of the Summit organisation.
 
 The participation fee for this year's Summit has been set to 50 EURO,
 which can be paid at the beginning of the meeting or upon your arrival
-to the venue.
+at the venue.
 
 A sufficient number of rooms for the participants has been reserved at
 the hotel
