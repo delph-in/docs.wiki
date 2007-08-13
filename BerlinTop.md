@@ -156,6 +156,13 @@ Proposed discussion topics:
 | 16:30-17:00 | Coffee break                                                                                                                                  |                                                                                 |
 | 17:00-18:30 | Current and future research plans - Modes of cooperation among the DELPH-IN Partners - Discussion                                             | Speaker/Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [YiZhang](YiZhang)   |
 
-### Friday
+### Friday, August 24
 
--   0930 - 1330 plenary
+Proposed discussion topics:
+
+|             |                                                                                          |                                                                          |
+|-------------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| 9:00-10:00  | Parallel Development Corpus for Parallel Grammar Development, Treebanking and Evaluation | Moderator: [DanFlickinger](DanFlickinger) (to be confirmed), Scribe: tba |
+| 10:00-11:00 | MRS and the Removal of messages                                                          | Moderator: [DanFlickinger](DanFlickinger) (to be confirmed), Scribe: tba |
+| 11:00-11:30 | Coffee break                                                                             |                                                                          |
+| 11:30-12:00 | Experiences and Prospects for extending DELPH-IN technology to whole document processing | Moderator: [AnnCopestake](AnnCopestake) (to be confirmed), Scribe: tba   |
