@@ -142,8 +142,7 @@ schedule for Thursday and Friday \|\| \|\|
 |             |                    |     |
 | 15:30-19:00 | Excursion -- Spree |     |
 |             |                    |     |
-
-\|\| 19:30-end \|\| DELPH-IN Dinner
+| 19:30-end   | DELPH-IN Dinner    |     |
 
 ### Thursday
 
