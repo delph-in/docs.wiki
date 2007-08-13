@@ -99,10 +99,16 @@ Please send proposals, queries and other mail relating to the Summit to
 
 ### Tuesday, August 21
 
--   0930 - 1230 two parallel meetings
--   1230 - 1430 lunch
--   1430 - 1800 plenary general
-    -   interfacing grammar and software
+|             |                                                                                               |                                         |
+|-------------|-----------------------------------------------------------------------------------------------|-----------------------------------------|
+| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                         | [BertholdCrysmann](BertholdCrysmann)    |
+| 10:00-10:30 | Spanish Grammar: status report                                                                | [MontserratMarimon](/MontserratMarimon) |
+| 10:30-11:00 | Coffee break                                                                                  |                                         |
+| 11:00-11:30 | La Grenouille: status report and the implementation of verb conjugation in the French grammar | [JesseTseng](JesseTseng)                |
+| 11:30-12:00 | LXGram: status report and the handling of language variants                                   | [AntonioBranco](AntonioBranco)          |
+| 12:00-12:30 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                    | [ValiaKordoni](ValiaKordoni)            |
+|             |                                                                                               |                                         |
+| 12:30-14:30 | Lunch break                                                                                   |                                         |
 
 ### Wednesday
 
