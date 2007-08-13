@@ -83,12 +83,13 @@ Please send proposals, queries and other mail relating to the Summit to
 
 # Schedule (preliminary)
 
-Below you will find a preliminary schedule for the meeting. This
-schedule has been based on your feedback, your expressed interests, the
-topics you have indicated that you would like to see presented and
+Below you will find a preliminary schedule for the meeting.
+
+This schedule has been based on your feedback, your expressed interests,
+the topics you have indicated that you would like to see presented and
 discussed throughout the week, as well as the time restrictions you have
-indicated for your presence in Berlin. We tried to take all these into
-account.
+inserted on the [ParticipantsGroup](ParticipantsGroup) for your presence
+in Berlin. We tried to take all these into account.
 
 Please, do check and indicate to me (<kordoni@coli.uni-sb.de>) all
 mistakes, conflicts, problems, etc., that the schedule still contains.
