@@ -139,7 +139,18 @@ Please send proposals, queries and other mail relating to the Summit to
 |             |                                                                                                                          |                                     |
 | 19:30-end   | DELPH-IN Dinner: to take place in the Christosaal (reception) and the Fechhelmsaal (dinner) of the Art'Otel Berlin Mitte |                                     |
 
-### Thursday
+=== Thursday, August 23===
+
+Proposed discussion topics:
+
+|             |                                                 |                             |
+|-------------|-------------------------------------------------|-----------------------------|
+| 9:00-10:30  | HPSG Processing Strategies                      | Moderator: tba, Scribe: tba |
+| 10:30-11:00 | Coffee break                                    |                             |
+| 11:00-12:30 | Across Framework Evaluation Metrics             | Moderator: tba, Scribe: tba |
+| 12:30-13:00 | Availability of DELPH-IN Tools for Online Demos | Moderator: tba, Scribe: tba |
+|             |                                                 |                             |
+| 13:00-14:30 | Lunch break                                     |                             |
 
 -   0930 - 1230 parallel meetings
 -   1230 - 1430 lunch
