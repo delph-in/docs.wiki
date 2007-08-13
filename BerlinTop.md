@@ -58,6 +58,10 @@ option from 1-3 above. The deadline for reservations is July 9, 2007.
 Free-of-charge reservation cancellations are accepted up to 72 hours
 before the arranged arrival date.
 
+The participation fee for this year's Summit has been set to 50 EURO,
+which can be paid at the beginning of the meeting or upon your arrival
+to the venue.
+
 ### Feedback needed
 
 In order for the preliminary schedule below to get more substance and
@@ -83,7 +87,7 @@ Please send proposals, queries and other mail relating to the Summit to
 
 # Schedule (preliminary)
 
-Below you will find a preliminary schedule for the meeting.
+Below you will find the preliminary schedule for the meeting.
 
 This schedule has been based on your feedback, your expressed interests,
 the topics you have indicated that you would like to see presented and
@@ -92,8 +96,8 @@ inserted on the [ParticipantsGroup](ParticipantsGroup) for your presence
 in Berlin. We tried to take all these into account.
 
 Please, do check and indicate to me (<kordoni@coli.uni-sb.de>), till
-Thursday, August 16, all mistakes, conflicts, problems, etc., that the
-schedule still contains.
+Thursday, August 16, all mistakes, omissions, conflicts, problems, etc.,
+that the schedule still contains.
 
 NB: On the schedule of Thursday, August 23, and Friday, August 24, we
 have included the topics that you have proposed for discussion during
