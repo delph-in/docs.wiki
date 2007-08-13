@@ -95,6 +95,7 @@ Please send proposals, queries and other mail relating to the Summit to
 | 17:30-18:30 | Parallel demos:                                                                                                   |                                |
 |             | a\. Norsource: Norwegian compound analyser, Norsource deep test suite format and the Norwegian-Japanese MT System | [LarsHellan](/LarsHellan)      |
 |             | b\. LXGram                                                                                                        | [AntonioBranco](AntonioBranco) |
+|             | Free time for break-out sessions                                                                                  |                                |
 
 ### Tuesday, August 21
 
