@@ -83,7 +83,7 @@ Please send proposals, queries and other mail relating to the Summit to
 
 # Schedule (preliminary)
 
-=== Monday, August 20===
+### Monday, August 20
 
 |             |                                                                                               |                                |
 |-------------|-----------------------------------------------------------------------------------------------|--------------------------------|
@@ -92,10 +92,9 @@ Please send proposals, queries and other mail relating to the Summit to
 | 16:00-16:30 | Coffee break                                                                                  |                                |
 | 16:30:17:00 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and deep Test Suites | [LarsHellan](/LarsHellan)      |
 | 17:00-17:30 | LXGram: status report and the handling of language variants                                   | [AntonioBranco](AntonioBranco) |
+| 17:30-18:30 | Parallel demos of the Norsource and the LXGram                                                |                                |
 
-\|\| 17:30-18:30 \|\| Parallel demos of the Norsource and the LXGram
-
-### Tuesday
+### Tuesday, August 21
 
 -   0930 - 1230 two parallel meetings
 -   1230 - 1430 lunch
