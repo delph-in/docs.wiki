@@ -85,17 +85,15 @@ Please send proposals, queries and other mail relating to the Summit to
 
 ### Monday, August 20
 
-|             |                                                                                                                   |                                    |
-|-------------|-------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| 14:00-14:30 | Introduction                                                                                                      | [HansUszkoreit](HansUszkoreit)     |
-| 14:30-16:00 | "Teaser" short presentations on what's going to follow during the week                                            | N.N.                               |
-| 16:00-16:30 | Coffee break                                                                                                      |                                    |
-| 16:30-17:00 | New Libraries for the Matrix (case and person/number/gender)                                                      | [ScottDrellishak](ScottDrellishak) |
-| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites       | [LarsHellan](/LarsHellan)          |
-| 17:30-18:30 | Parallel demos:                                                                                                   |                                    |
-|             | a\. University of Washington MT System                                                                            | [ScottDrellishak](ScottDrellishak) |
-|             | b\. Norsource: Norwegian compound analyser, Norsource deep test suite format and the Norwegian-Japanese MT System | [LarsHellan](/LarsHellan)          |
-|             | Free time for break-out sessions                                                                                  |                                    |
+|             |                                                                                                             |                                    |
+|-------------|-------------------------------------------------------------------------------------------------------------|------------------------------------|
+| 14:00-14:30 | Introduction                                                                                                | [HansUszkoreit](HansUszkoreit)     |
+| 14:30-16:00 | "Teaser" short presentations on what's going to follow during the week                                      | N.N.                               |
+| 16:00-16:30 | Coffee break                                                                                                |                                    |
+| 16:30-17:00 | New Libraries for the Matrix (case and person/number/gender)                                                | [ScottDrellishak](ScottDrellishak) |
+| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites | [LarsHellan](/LarsHellan)          |
+| 17:30-18:30 | Demo: Norsource compound analyser and deep test suite format                                                | [LarsHellan](/LarsHellan)          |
+|             | Free time for break-out sessions                                                                            |                                    |
 
 ### Tuesday, August 21
 
@@ -109,6 +107,10 @@ Please send proposals, queries and other mail relating to the Summit to
 | 12:00-12:30 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                    | [ValiaKordoni](ValiaKordoni)            |
 |             |                                                                                               |                                         |
 | 12:30-14:30 | Lunch break                                                                                   |                                         |
+|             |                                                                                               |                                         |
+| 14:30-15:00 | Norsource: Glimpses from the Norwegian-Japanese MT System                                     | [LarsHellan](/LarsHellan)               |
+
+\|\| 15:00-15:30
 
 ### Wednesday
 
