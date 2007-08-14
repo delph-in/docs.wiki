@@ -143,12 +143,13 @@ latest developments and decisions.
 | 15:30-16:00 | Hybrid Approaches to Machine Translation                                                      | [SaraStymne](SaraStymne)                  |
 | 16:00-16:30 | Coffee break                                                                                  |                                           |
 | 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                       | [MichaelJellinghaus](/MichaelJellinghaus) |
-| 17:00-18:30 | Parallel Demos of                                                                             |                                           |
+| 17:00-17:30 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text | CJRupp                                    |
+| 17:30-18:30 | Parallel Demos of                                                                             |                                           |
 |             | a\. Norsource: Norwegian-Japanese MT System                                                   | [LarsHellan](/LarsHellan)                 |
 |             | b\. University of Washington 10x10 MT System                                                  | [ScottDrellishak](ScottDrellishak)        |
 |             | c\. Heart of Gold (HoG)                                                                       | [UlrichSchaefer](UlrichSchaefer)          |
 |             | d\. LXGram                                                                                    | [AntonioBranco](AntonioBranco)            |
-| 17:00-18:30 | Time for break-out sessions                                                                   |                                           |
+| 17:30-18:30 | Time for break-out sessions                                                                   |                                           |
 
 ### Wednesday, August 22
 
