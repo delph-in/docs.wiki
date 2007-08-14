@@ -173,29 +173,11 @@ latest developments and decisions.
 
 Proposed discussion topics:
 
-|             |                                                                                                                                               |                                                                                 |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| 9:00-10:30  | HPSG Processing Strategies                                                                                                                    | Moderator: [StephanOepen](StephanOepen) (to be confirmed), Scribe: tba          |
-| 10:30-11:00 | Coffee break                                                                                                                                  |                                                                                 |
-| 11:00-12:30 | Across Framework Evaluation Metrics                                                                                                           | Moderator: tba, Scribe: [RebeccaDridan](RebeccaDridan)                          |
-| 12:30-13:00 | Availability of DELPH-IN Tools for Online Demos                                                                                               | Moderator: [LarsHellan](/LarsHellan) (to be confirmed), Scribe: tba             |
-|             |                                                                                                                                               |                                                                                 |
-| 13:00-14:30 | Lunch break                                                                                                                                   |                                                                                 |
-|             |                                                                                                                                               |                                                                                 |
-| 14:30-16:30 | Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni) |
-| 16:30-17:00 | Coffee break                                                                                                                                  |                                                                                 |
-| 17:00-18:30 | Current and future research plans - Modes of cooperation among the DELPH-IN Partners - Discussion                                             | Speaker/Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [YiZhang](YiZhang)   |
+|             |                            |                                                                        |
+|-------------|----------------------------|------------------------------------------------------------------------|
+| 9:00-10:30  | HPSG Processing Strategies | Moderator: [StephanOepen](StephanOepen) (to be confirmed), Scribe: tba |
+| 10:30-11:00 | Coffee break               |                                                                        |
 
-### Friday, August 24
+------------------------------------------------------------------------
 
-Proposed discussion topics:
-
-|             |                                                                                          |                                                                                                       |
-|-------------|------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| 9:00-10:00  | Parallel Development Corpus for Parallel Grammar Development, Treebanking and Evaluation | Moderator: [DanFlickinger](DanFlickinger) (to be confirmed), Scribe: tba                              |
-| 10:00-11:00 | MRS and the removal of messages                                                          | Moderator: [DanFlickinger](DanFlickinger) (to be confirmed), Scribe: tba                              |
-| 11:00-11:30 | Coffee break                                                                             |                                                                                                       |
-| 11:30-12:00 | Experiences and prospects for extending DELPH-IN technology to whole document processing | Moderator: [AnnCopestake](AnnCopestake) (to be confirmed), Scribe: [ScottDrellishak](ScottDrellishak) |
-| 12:00-12:30 | LKB Morphology                                                                           | Moderator: [AnnCopestake](AnnCopestake) (to be confirmed), Scribe: tba                                |
-| 12:30-13:00 | Machine Translation in DELPH-IN                                                          | Moderator: tba, Scribe: tba                                                                           |
-| 13:00-13:30 | Closing Remarks                                                                          |                                                                                                       |
+:warning:
