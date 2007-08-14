@@ -175,7 +175,7 @@ Proposed discussion topics:
 
 |             |                                                                                                                                               |                                                                                 |
 |-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| 9:00-10:30  | HPSG Processing Strategies                                                                                                                    | Moderator: [StephanOepen](StephanOepen) (to be confirmed), Scribe: tba          |
+| 9:00-10:30  | HPSG Processing Strategies                                                                                                                    | Moderator: [StephanOepen](StephanOepen), Scribe: tba                            |
 | 10:30-11:00 | Coffee break                                                                                                                                  |                                                                                 |
 | 11:00-12:30 | Across Framework Evaluation Metrics                                                                                                           | Moderator: tba, Scribe: [RebeccaDridan](RebeccaDridan)                          |
 | 12:30-13:00 | Availability of DELPH-IN Tools for Online Demos                                                                                               | Moderator: [LarsHellan](/LarsHellan) (to be confirmed), Scribe: tba             |
