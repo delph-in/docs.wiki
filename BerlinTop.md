@@ -26,25 +26,30 @@ Prof. Manfred Krifka\] very kindly for making these rooms in his
 institute available to us and for all his help and support with various
 aspects of the Summit organisation.
 
-### Organisational (including transportation) and Accommodation
+### Organisational (including info on transportation) and Accommodation
 
 The participation fee for this year's Summit has been set to 50 EURO,
 which can be paid at the beginning of the meeting or upon your arrival
 at the venue.
 
-From Art'Otel (see below; the Metro station, which is directly outside
-the hotel, is the 'Märkisches Museum' station) to the venue at the
-\[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140> Dorotheenstraße
-24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2; see above; the
-closest station is the 'Friedrichstrasse' station) it is a 10 to 15-min
-ride. As an example, please, look at
+From the Art'Otel (see below; the Metro station, which is directly
+outside the hotel, is the 'Märkisches Museum' station) to the venue at
+the \[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140>
+Dorotheenstraße 24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2;
+see above; the closest station is the 'Friedrichstrasse' station) it is
+a 10 to 15-min ride. As an example, please, look at
 
 \[<http://www.fahrinfo-berlin.de/Fahrinfo/bin/query.bin/en?ld=0.1&seqnr=2&ident=ob.0217841.1187197102&>\]
 
-For whatever info on public transportation you might need for Berlin,
+For whatever info you might need about public transportation in Berlin,
 please, visit the EXCELLENT webpage of the
 \[<http://www.bvg.de/index.php/en/Bvg/Start> Berlin Transportation
-Organisation\]
+Organisation\]. Detailed information about single tickets, day passes,
+as well as 7-day passes, can be found at
+\[<http://www.bvg.de/index.php/en/Bvg/Index/folder/709/name/Fares+Overview>
+Tickets and Fares Overview\]. Please, do not hesitate to contact me
+(<kordoni@coli.uni-sb.de>; and (+49 0)172 7689722 (mobile phone number))
+for all questions, etc.
 
 A sufficient number of rooms for the participants has been reserved at
 the hotel
