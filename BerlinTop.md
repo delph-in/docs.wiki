@@ -41,6 +41,11 @@ ride. As an example, please, look at
 
 \[<http://www.fahrinfo-berlin.de/Fahrinfo/bin/query.bin/en?ld=0.1&seqnr=2&ident=ob.0217841.1187197102&>\]
 
+For whatever info on public transportation you might need for Berlin,
+please, visit the EXCELLENT webpage of the
+\[<http://www.bvg.de/index.php/en/Bvg/Start> Berlin Transportation
+Organisation\]
+
 A sufficient number of rooms for the participants has been reserved at
 the hotel
 
