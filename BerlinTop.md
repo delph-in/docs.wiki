@@ -26,11 +26,17 @@ Prof. Manfred Krifka\] very kindly for making these rooms in his
 institute available to us and for all his help and support with various
 aspects of the Summit organisation.
 
-### Organisational and Accommodation
+### Organisational (including transportation) and Accommodation
 
 The participation fee for this year's Summit has been set to 50 EURO,
 which can be paid at the beginning of the meeting or upon your arrival
 at the venue.
+
+From Art'Otel (see below; the Metro station, which is directly outside
+the hotel, is the 'Mä) to the venue at the
+\[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140> Dorotheenstraße
+24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2; see above) it is a
+10 to 15-min ride. As an example, please, look at
 
 A sufficient number of rooms for the participants has been reserved at
 the hotel
