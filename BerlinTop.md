@@ -192,8 +192,8 @@ Proposed discussion topics:
 
 |             |                                                                                          |                                                                                                       |
 |-------------|------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| 9:00-10:00  | Parallel Development Corpus for Parallel Grammar Development, Treebanking and Evaluation | Moderator: [DanFlickinger](DanFlickinger) (to be confirmed), Scribe: tba                              |
-| 10:00-11:00 | MRS and the removal of messages                                                          | Moderator: [DanFlickinger](DanFlickinger) (to be confirmed), Scribe: tba                              |
+| 9:00-10:00  | Parallel Development Corpus for Parallel Grammar Development, Treebanking and Evaluation | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                                                |
+| 10:00-11:00 | MRS and the removal of messages                                                          | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                                                |
 | 11:00-11:30 | Coffee break                                                                             |                                                                                                       |
 | 11:30-12:00 | Experiences and prospects for extending DELPH-IN technology to whole document processing | Moderator: [AnnCopestake](AnnCopestake) (to be confirmed), Scribe: [ScottDrellishak](ScottDrellishak) |
 | 12:00-12:30 | LKB Morphology                                                                           | Moderator: [AnnCopestake](AnnCopestake) (to be confirmed), Scribe: tba                                |
