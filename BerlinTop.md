@@ -47,9 +47,11 @@ please, visit the EXCELLENT webpage of the
 Organisation\]. Detailed information about single tickets, day passes,
 as well as 7-day passes, can be found at
 \[<http://www.bvg.de/index.php/en/Bvg/Index/folder/709/name/Fares+Overview>
-Tickets and Fares Overview\]. Please, do not hesitate to contact me
-(<kordoni@coli.uni-sb.de>; and (+49 0)172 7689722 (mobile phone number))
-for all questions, etc.
+Tickets and Fares Overview\].
+
+Please, do not hesitate to contact me (<kordoni@coli.uni-sb.de>; and
+(+49 0)172 7689722 (mobile phone number)) for all questions, problems,
+etc.
 
 A sufficient number of rooms for the participants has been reserved at
 the hotel
