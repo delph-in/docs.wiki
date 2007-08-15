@@ -36,7 +36,7 @@ From Art'Otel (see below; the Metro station, which is directly outside
 the hotel, is the 'Märkisches Museum' station) to the venue at the
 \[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140> Dorotheenstraße
 24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2; see above; the
-closest station is the 'Friedrichsstrasse' station) it is a 10 to 15-min
+closest station is the 'Friedrichstrasse' station) it is a 10 to 15-min
 ride. As an example, please, look at
 
 \[<http://www.fahrinfo-berlin.de/Fahrinfo/bin/query.bin/en?ld=0.1&seqnr=2&ident=ob.0217841.1187197102&>\]
