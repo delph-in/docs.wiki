@@ -37,7 +37,9 @@ outside the hotel, is the 'Märkisches Museum' station) to the venue at
 the \[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140>
 Dorotheenstraße 24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2;
 see above; the closest station is the 'Friedrichstrasse' station) it is
-a 10 to 15-min ride.
+a 10 to 15-min ride, or a 20-min walk
+(\[<http://maps.google.com/maps?f=d&hl=en&geocode=&saddr=wallstr.+70,+10179+berlin&daddr=Dorotheenstra%C3%9Fe+24,+10117+Berlin&sll=52.516378,13.402419&sspn=0.012405,0.043259&ie=UTF8&ll=52.515594,13.401432&spn=0.012405,0.029182&z=15&om=1>
+map\]).
 
 For service timetables/"journey planners" and all info you might need
 about public transportation in Berlin, please, visit the EXCELLENT
