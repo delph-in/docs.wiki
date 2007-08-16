@@ -163,7 +163,7 @@ latest developments and decisions.
 | 15:00-15:30 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text | [CjRupp](/CjRupp)                         |
 | 15:30-16:00 | Norsource: Glimpses from the Norwegian-Japanese MT System                                     | [LarsHellan](/LarsHellan)                 |
 | 16:00-16:30 | Coffee break                                                                                  |                                           |
-| 16:30-17:00 | Hybrid Approaches to Machine Translation                                                      | [SaraStymne](SaraStymne)                  |
+| 16:30-17:00 | Swedish grammars and MT: status report                                                        | [SaraStymne](SaraStymne)                  |
 | 17:00-17:30 | Automatic Acquisition of Transfer Rules                                                       | [MichaelJellinghaus](/MichaelJellinghaus) |
 | 17:30-18:30 | Parallel Demos of                                                                             |                                           |
 |             | a\. Norsource: Norwegian-Japanese MT System                                                   | [LarsHellan](/LarsHellan)                 |
