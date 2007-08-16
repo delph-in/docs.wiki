@@ -39,10 +39,10 @@ Dorotheenstraße 24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2;
 see above; the closest station is the 'Friedrichstrasse' station) it is
 a 10 to 15-min ride.
 
-For service timetables and all info you might need about public
-transportation in Berlin, please, visit the EXCELLENT webpage of the
-\[<http://www.bvg.de/index.php/en/Bvg/Start> Berlin Transportation
-Organisation\].
+For service timetables/"journey planners" and all info you might need
+about public transportation in Berlin, please, visit the EXCELLENT
+webpage of the \[<http://www.bvg.de/index.php/en/Bvg/Start> Berlin
+Transportation Organisation\].
 
 Detailed information about single tickets, day passes, as well as 7-day
 passes, can be found at
