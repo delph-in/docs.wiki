@@ -156,17 +156,17 @@ latest developments and decisions.
 | 10:00-10:30 | Spanish Grammar: status report                                                                | [MontserratMarimon](/MontserratMarimon)   |
 | 10:30-11:00 | Coffee break                                                                                  |                                           |
 | 11:00-11:30 | La Grenouille: status report and the implementation of verb conjugation in the French grammar | [JesseTseng](JesseTseng)                  |
-| 11:30-12:00 | LXGram: status report and the handling of language variants                                   | [AntonioBranco](AntonioBranco)            |
-| 12:00-12:30 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                    | [ValiaKordoni](ValiaKordoni)              |
+| 11:30-12:00 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                    | [ValiaKordoni](ValiaKordoni)              |
 |             |                                                                                               |                                           |
-| 12:30-14:30 | Lunch break                                                                                   |                                           |
+| 12:00-14:00 | Lunch break                                                                                   |                                           |
 |             |                                                                                               |                                           |
-| 14:30-15:00 | New Developments in the Heart of Gold (HoG)                                                   | [UlrichSchaefer](UlrichSchaefer)          |
-| 15:00-15:30 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text | [CjRupp](/CjRupp)                         |
-| 15:30-16:00 | Norsource: Glimpses from the Norwegian-Japanese MT System                                     | [LarsHellan](/LarsHellan)                 |
+| 14:00-14:30 | New Developments in the Heart of Gold (HoG)                                                   | [UlrichSchaefer](UlrichSchaefer)          |
+| 14:30-15:00 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text | [CjRupp](/CjRupp)                         |
+| 15:00-15:30 | Norsource: Glimpses from the Norwegian-Japanese MT System                                     | [LarsHellan](/LarsHellan)                 |
+| 15:30-16:00 | Swedish grammars and MT: status report                                                        | [SaraStymne](SaraStymne)                  |
 | 16:00-16:30 | Coffee break                                                                                  |                                           |
-| 16:30-17:00 | Swedish grammars and MT: status report                                                        | [SaraStymne](SaraStymne)                  |
-| 17:00-17:30 | Automatic Acquisition of Transfer Rules                                                       | [MichaelJellinghaus](/MichaelJellinghaus) |
+| 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                       | [MichaelJellinghaus](/MichaelJellinghaus) |
+| 17:00-17:30 | LXGram: status report and the handling of language variants                                   | [FranciscoCosta](FranciscoCosta)          |
 | 17:30-18:30 | Parallel Demos of                                                                             |                                           |
 |             | a\. Norsource: Norwegian-Japanese MT System                                                   | [LarsHellan](/LarsHellan)                 |
 |             | b\. University of Washington 10x10 MT System                                                  | [ScottDrellishak](ScottDrellishak)        |
