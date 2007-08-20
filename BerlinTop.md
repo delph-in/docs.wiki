@@ -188,7 +188,7 @@ latest developments and decisions.
 |             |                                                                                                                          |                                     |
 | 13:00-14:30 | Lunch                                                                                                                    |                                     |
 |             |                                                                                                                          |                                     |
-| 15:30-19:00 | Excursion -- Spree                                                                                                       |                                     |
+| 14:30-19:00 | Excursion                                                                                                                |                                     |
 |             |                                                                                                                          |                                     |
 | 19:30-end   | DELPH-IN Dinner: to take place in the Christosaal (reception) and the Fechhelmsaal (dinner) of the Art'Otel Berlin Mitte |                                     |
 
