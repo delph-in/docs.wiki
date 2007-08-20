@@ -222,3 +222,9 @@ Proposed discussion topics:
 | 12:00-12:30 | LKB Morphology                                                                           | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng)           |
 | 12:30-13:00 | Machine Translation in DELPH-IN                                                          | Moderator: [SaraStymne](SaraStymne), Scribe: tba                                    |
 | 13:00-13:30 | Closing Remarks                                                                          |                                                                                     |
+
+# Related Pages
+
+-   [BerlinSlides](BerlinSlides)
+
+-   [BerlinTopics](BerlinTopics)
