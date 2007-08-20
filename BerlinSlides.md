@@ -1,5 +1,5 @@
 Participants of the DELPH-IN summit 2007 are welcome to link your slides
-(both for full talks and teasers) on this page.
+(both for longer talks and teasers) on this page.
 
 |                                  |                                                                                                                                                                                                       |
 |----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
