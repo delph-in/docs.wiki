@@ -138,40 +138,40 @@ latest developments and decisions.
 
 ### Monday, August 20
 
-|             |                                                                                                             |                                    |
-|-------------|-------------------------------------------------------------------------------------------------------------|------------------------------------|
-| 14:00-14:30 | Introduction                                                                                                | [HansUszkoreit](HansUszkoreit)     |
-| 14:30-16:00 | "Teaser" short presentations on what's going to follow during the week                                      | N.N.                               |
-| 16:00-16:30 | Coffee break                                                                                                |                                    |
-| 16:30-17:00 | New Libraries for the Matrix (case and person/number/gender)                                                | [ScottDrellishak](ScottDrellishak) |
-| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites | [LarsHellan](/LarsHellan)          |
-| 17:30-18:30 | Time for break-out sessions                                                                                 |                                    |
+|             |                                                                                                              |                                    |
+|-------------|--------------------------------------------------------------------------------------------------------------|------------------------------------|
+| 14:00-14:30 | Introduction                                                                                                 | [HansUszkoreit](HansUszkoreit)     |
+| 14:30-16:00 | \[wiki:[BerlinSlides](BerlinSlides) "Teaser" short presentations\] on what's going to follow during the week | N.N.                               |
+| 16:00-16:30 | Coffee break                                                                                                 |                                    |
+| 16:30-17:00 | New Libraries for the Matrix (case and person/number/gender)                                                 | [ScottDrellishak](ScottDrellishak) |
+| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites  | [LarsHellan](/LarsHellan)          |
+| 17:30-18:30 | Time for break-out sessions                                                                                  |                                    |
 
 ### Tuesday, August 21
 
-|             |                                                                                                      |                                           |
-|-------------|------------------------------------------------------------------------------------------------------|-------------------------------------------|
-| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                                | [BertholdCrysmann](BertholdCrysmann)      |
-| 10:00-10:30 | Spanish Grammar: status report                                                                       | [MontserratMarimon](/MontserratMarimon)   |
-| 10:30-11:00 | Coffee break                                                                                         |                                           |
-| 11:00-11:30 | La Grenouille: status report and the implementation of verb conjugation in the French grammar        | [JesseTseng](JesseTseng)                  |
-| 11:30-12:00 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                           | [ValiaKordoni](ValiaKordoni)              |
-|             |                                                                                                      |                                           |
-| 12:00-14:00 | Lunch break                                                                                          |                                           |
-|             |                                                                                                      |                                           |
-| 14:00-14:30 | New Developments in the Heart of Gold (HoG)                                                          | [UlrichSchaefer](UlrichSchaefer)          |
-| 14:30-15:00 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text        | [CjRupp](/CjRupp)                         |
-| 15:00-15:30 | Norsource: Glimpses from the Norwegian-Japanese MT System                                            | [LarsHellan](/LarsHellan)                 |
-| 15:30-16:00 | Swedish grammars and MT: status report                                                               | [SaraStymne](SaraStymne)                  |
-| 16:00-16:30 | Coffee break                                                                                         |                                           |
-| 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                              | [MichaelJellinghaus](/MichaelJellinghaus) |
-| 17:00-17:30 | LXGram: status report and the handling of language variants                                          | [FranciscoCosta](FranciscoCosta)          |
-| 17:30-18:30 | Parallel Demos of                                                                                    |                                           |
-|             | a\. Norsource: Norwegian-Japanese MT System + Norsource compound analyser and deep test suite format | [LarsHellan](/LarsHellan)                 |
-|             | b\. University of Washington 10x10 MT System                                                         | [ScottDrellishak](ScottDrellishak)        |
-|             | c\. Heart of Gold (HoG)                                                                              | [UlrichSchaefer](UlrichSchaefer)          |
-|             | d\. LXGram                                                                                           | [AntonioBranco](AntonioBranco)            |
-| 17:30-18:30 | Time for break-out sessions                                                                          |                                           |
+|             |                                                                                                                                                           |                                           |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
+| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                                                                                     | [BertholdCrysmann](BertholdCrysmann)      |
+| 10:00-10:30 | Spanish Grammar: status report                                                                                                                            | [MontserratMarimon](/MontserratMarimon)   |
+| 10:30-11:00 | Coffee break                                                                                                                                              |                                           |
+| 11:00-11:30 | \[<http://www.loria.fr/~tseng/Pubs/tseng-delphin2007.pdf> La Grenouille: status report and the implementation of verb conjugation in the French grammar\] | [JesseTseng](JesseTseng)                  |
+| 11:30-12:00 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                                                                                | [ValiaKordoni](ValiaKordoni)              |
+|             |                                                                                                                                                           |                                           |
+| 12:00-14:00 | Lunch break                                                                                                                                               |                                           |
+|             |                                                                                                                                                           |                                           |
+| 14:00-14:30 | New Developments in the Heart of Gold (HoG)                                                                                                               | [UlrichSchaefer](UlrichSchaefer)          |
+| 14:30-15:00 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text                                                             | [CjRupp](/CjRupp)                         |
+| 15:00-15:30 | Norsource: Glimpses from the Norwegian-Japanese MT System                                                                                                 | [LarsHellan](/LarsHellan)                 |
+| 15:30-16:00 | Swedish grammars and MT: status report                                                                                                                    | [SaraStymne](SaraStymne)                  |
+| 16:00-16:30 | Coffee break                                                                                                                                              |                                           |
+| 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                                                                                   | [MichaelJellinghaus](/MichaelJellinghaus) |
+| 17:00-17:30 | LXGram: status report and the handling of language variants                                                                                               | [FranciscoCosta](FranciscoCosta)          |
+| 17:30-18:30 | Parallel Demos of                                                                                                                                         |                                           |
+|             | a\. Norsource: Norwegian-Japanese MT System + Norsource compound analyser and deep test suite format                                                      | [LarsHellan](/LarsHellan)                 |
+|             | b\. University of Washington 10x10 MT System                                                                                                              | [ScottDrellishak](ScottDrellishak)        |
+|             | c\. Heart of Gold (HoG)                                                                                                                                   | [UlrichSchaefer](UlrichSchaefer)          |
+|             | d\. LXGram                                                                                                                                                | [AntonioBranco](AntonioBranco)            |
+| 17:30-18:30 | Time for break-out sessions                                                                                                                               |                                           |
 
 ### Wednesday, August 22
 
@@ -224,6 +224,6 @@ Proposed discussion topics:
 
 # Related Pages
 
--   [BerlinSlides](BerlinSlides)
+-   [BerlinSlides](BerlinSlides) (for teaser presentations, demos, etc.)
 
 -   [BerlinTopics](BerlinTopics)
