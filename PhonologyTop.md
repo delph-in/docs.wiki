@@ -37,6 +37,7 @@ Depending on the level of detail required:
 
 -   segmental information:
     -   either list of segments mapped to onset-nucleus-coda structure
+        (with possibility of unsyllabified "floating" segments)
 
             segmental := avm &
               [SEGMENTS list-of-phons,
@@ -46,7 +47,8 @@ Depending on the level of detail required:
               [NUCLEUS list-of-phons,
                CODA list-of-phons].
 
-    -   or simpler: \[SEG list-of-phons\] or \[SEG string\]
+    -   or more simply: declare syllable with \[SEG list-of-phons\] or
+        \[SEG string\]
 
 -   suprasegmental features associated with entire syllable
     (problematic?)
@@ -54,5 +56,14 @@ Depending on the level of detail required:
         suprasegmental := avm &
           [STRESS stress,
            TONE tone].
+
+# PHON value
+
+List of syllables, but also PHONS attribute for flat list of (realized)
+phonemes or some other conveniently accessible representation.
+
+    phonology := avm &
+      [PHONS list-of-phons,
+       SYLBS list-of-syllables].
 
 # Prosodic structure
