@@ -175,21 +175,21 @@ latest developments and decisions.
 
 ### Wednesday, August 22
 
-|             |                                                                                                                          |                                     |
-|-------------|--------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
-| 9:00-9:30   | Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse Selection                              | [YiZhang](YiZhang)                  |
-| 9:30-10:00  | Efficient parsing with supertagging and CFG-filtering                                                                    | [MatsuzakiTakuya](/MatsuzakiTakuya) |
-| 10:00-10:30 | Deep Parsing with Shallow Dependency Constraints                                                                         | [SagaeKenji](/SagaeKenji)           |
-| 10:30-11:00 | Coffee break                                                                                                             |                                     |
-| 11:00-11:30 | Enhancing deep parsing with input annotation from shallow tools                                                          | [RebeccaDridan](RebeccaDridan)      |
-| 11:30-12:00 | Theory neutral evaluation of deep parsing results                                                                        | [YusukeMiyao](/YusukeMiyao)         |
-| 12:00-13:00 | Session to decide on the discussion topics and schedule for Thursday and Friday                                          |                                     |
-|             |                                                                                                                          |                                     |
-| 13:00-14:30 | Lunch                                                                                                                    |                                     |
-|             |                                                                                                                          |                                     |
-| 14:30-19:00 | Excursion                                                                                                                |                                     |
-|             |                                                                                                                          |                                     |
-| 19:30-end   | DELPH-IN Dinner: to take place in the Christosaal (reception) and the Fechhelmsaal (dinner) of the Art'Otel Berlin Mitte |                                     |
+|             |                                                                                                                          |                                                                                                                                               |
+|-------------|--------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| 9:00-9:30   | Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse Selection                              | [YiZhang](YiZhang)                                                                                                                            |
+| 9:30-10:00  | Efficient parsing with supertagging and CFG-filtering                                                                    | [MatsuzakiTakuya](/MatsuzakiTakuya)                                                                                                           |
+| 10:00-10:30 | Deep Parsing with Shallow Dependency Constraints                                                                         | [SagaeKenji](/SagaeKenji)                                                                                                                     |
+| 10:30-11:00 | Coffee break                                                                                                             |                                                                                                                                               |
+| 11:00-11:30 | Enhancing deep parsing with input annotation from shallow tools                                                          | [RebeccaDridan](RebeccaDridan)                                                                                                                |
+| 11:30-12:00 | Theory neutral evaluation of deep parsing results                                                                        | [YusukeMiyao](/YusukeMiyao)                                                                                                                   |
+| 12:00-13:00 | Session to decide on the discussion topics and schedule for Thursday and Friday                                          |                                                                                                                                               |
+|             |                                                                                                                          |                                                                                                                                               |
+| 13:00-14:30 | Lunch                                                                                                                    |                                                                                                                                               |
+|             |                                                                                                                          |                                                                                                                                               |
+| 14:30-19:00 | Excursion                                                                                                                | \[<http://www.uni-kassel.de/hrz/db4/extern/iwu/pics/IWU2006/thesanssoucicastleinpotsdamwestofberlin.html> The 'Sanssouci' Castle in Potsdam\] |
+|             |                                                                                                                          |                                                                                                                                               |
+| 19:30-end   | DELPH-IN Dinner: to take place in the Christosaal (reception) and the Fechhelmsaal (dinner) of the Art'Otel Berlin Mitte |                                                                                                                                               |
 
 ### Thursday, August 23
 
