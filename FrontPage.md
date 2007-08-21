@@ -35,17 +35,22 @@ that active DELPH-IN users will contribute to these pages over time.
 
 -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG
 
+-   \[wiki:[LogonTop](LogonTop) LOGON\]: Information about the LOGON
+    machine translation infrastructure.
+
+-   \[wiki:[ErgTop](ErgTop) ERG\]: English Resource Grammar
+    documentation
+
+# Ongoing Discussions
+
 -   \[wiki:[RomanceTop](RomanceTop) Romance\]: Discussion space for
     implementations of French/Portuguese/Spanish/...
 
 -   \[wiki:[FeforParCorp](FeforParCorp) Corpora\]: Discussion space for
     parallel corpus/corpora
 
--   \[wiki:[LogonTop](LogonTop) LOGON\]: Information about the LOGON
-    machine translation infrastructure.
-
--   \[wiki:[ErgTop](ErgTop) ERG\]: English Resource Grammar
-    documentation
+-   \[wiki:[PhonologyTop](PhonologyTop) Phonology\]: adding phonological
+    information to LKB grammars
 
 # Further Information
 
