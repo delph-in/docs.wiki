@@ -1,3 +1,5 @@
+[StudentDiscussionTopics](/StudentDiscussionTopics)
+
 Students working with DELPH-IN tools, or in DELPH-IN related research
 
 |                |                     |                      |                                                    |                                                |
