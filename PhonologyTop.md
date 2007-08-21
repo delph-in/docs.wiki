@@ -23,6 +23,10 @@ Depending on the level of detail required:
           consonant := consonantal.
           glide := vocalic & consonantal.
 
+    -   place: {bilabial, labiodental, dental, alveolar, postalveolar,
+        velar, glottal, …}
+    -   manner: {stop, nasal, trill, fricative, approximant, …}
+
 # Syllabic structure
 
 -   division into segmental and suprasegmental features:
@@ -32,18 +36,20 @@ Depending on the level of detail required:
            SUPSEG suprasegmental].
 
 -   segmental information:
-    -   either onset-nucleus-coda structure
+    -   either list of segments mapped to onset-nucleus-coda structure
 
-                 segmental := avm &
-                   [ONSET list-of-phons,
-                    RIME rime].
-                 rime := avm &
-                   [NUCLEUS list-of-phons,
-                    CODA list-of-phons].
+            segmental := avm &
+              [SEGMENTS list-of-phons,
+               ONSET list-of-phons,
+               RIME rime].
+            rime := avm &
+              [NUCLEUS list-of-phons,
+               CODA list-of-phons].
 
-    -   or simpler (single list-of-phons, or string)
+    -   or simpler: \[SEG list-of-phons\] or \[SEG string\]
 
--   suprasegmental features associated with entire syllable.
+-   suprasegmental features associated with entire syllable
+    (problematic?)
 
         suprasegmental := avm &
           [STRESS stress,
