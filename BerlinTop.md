@@ -138,14 +138,14 @@ latest developments and decisions.
 
 ### Monday, August 20
 
-|             |                                                                                                              |                                    |
-|-------------|--------------------------------------------------------------------------------------------------------------|------------------------------------|
-| 14:00-14:30 | Introduction                                                                                                 | [HansUszkoreit](HansUszkoreit)     |
-| 14:30-16:00 | \[wiki:[BerlinSlides](BerlinSlides) "Teaser" short presentations\] on what's going to follow during the week | N.N.                               |
-| 16:00-16:30 | Coffee break                                                                                                 |                                    |
-| 16:30-17:00 | New Libraries for the Matrix (case and person/number/gender)                                                 | [ScottDrellishak](ScottDrellishak) |
-| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites  | [LarsHellan](/LarsHellan)          |
-| 17:30-18:30 | Time for break-out sessions                                                                                  |                                    |
+|             |                                                                                                                                                            |                                    |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| 14:00-14:30 | Introduction                                                                                                                                               | [HansUszkoreit](HansUszkoreit)     |
+| 14:30-16:00 | \[wiki:[BerlinSlides](BerlinSlides) "Teaser" short presentations\] on what's going to follow during the week                                               | N.N.                               |
+| 16:00-16:30 | Coffee break                                                                                                                                               |                                    |
+| 16:30-17:00 | \[<http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202007%20-%20Libraries.pdf> New Libraries for the Matrix (case and person/number/gender)\] | [ScottDrellishak](ScottDrellishak) |
+| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites                                                | [LarsHellan](/LarsHellan)          |
+| 17:30-18:30 | Time for break-out sessions                                                                                                                                |                                    |
 
 ### Tuesday, August 21
 
@@ -160,7 +160,7 @@ latest developments and decisions.
 |             |                                                                                                                                                           |                                           |
 | 12:00-14:00 | Lunch break                                                                                                                                               |                                           |
 |             |                                                                                                                                                           |                                           |
-| 14:00-14:30 | New Developments in the Heart of Gold (HoG)                                                                                                               | [UlrichSchaefer](UlrichSchaefer)          |
+| 14:00-14:30 | \[<http://www.dfki.de/~uschaefer/delph-in/hogintroupdate.pdf> New Developments in the Heart of Gold (HoG)\]                                               | [UlrichSchaefer](UlrichSchaefer)          |
 | 14:30-15:00 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text                                                             | [CjRupp](/CjRupp)                         |
 | 15:00-15:30 | Swedish grammars and MT: status report                                                                                                                    | [SaraStymne](SaraStymne)                  |
 | 15:30-16:30 | Break-out session + Coffee break at 16:00                                                                                                                 |                                           |
