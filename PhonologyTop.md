@@ -14,18 +14,23 @@ Depending on the level of detail required:
 -   articulatory feature bundles
 
         phoneme := avm &
+           [NASAL bool].
+        consonantal := phoneme &
           [PLACE place-of-articulation,
            MANNER manner-of-articulation,
            VOICING voicing].
-        vocalic := phoneme.
-        consonantal := phoneme.
+        vocalic := phoneme &
+          [HEIGHT vowel-height,
+           BACK vowel-backness,
+           PHONATION phonation,
+           ROUND bool].   
           vowel := vocalic.
           consonant := consonantal.
           glide := vocalic & consonantal.
 
     -   place: {bilabial, labiodental, dental, alveolar, postalveolar,
         velar, glottal, …}
-    -   manner: {stop, nasal, trill, fricative, approximant, …}
+    -   manner: {stop, trill, fricative, approximant, …}
 
 # Syllabic structure
 
