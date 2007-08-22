@@ -195,18 +195,17 @@ latest developments and decisions.
 
 Proposed discussion topics:
 
-|             |                                                                                                                                               |                                                                                 |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| 9:00-10:30  | HPSG Processing Strategies                                                                                                                    | Moderator: [StephanOepen](StephanOepen), Scribe: tba                            |
-| 10:30-11:00 | Coffee break                                                                                                                                  |                                                                                 |
-| 11:00-12:30 | Across Framework Evaluation Metrics                                                                                                           | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)  |
-| 12:30-13:00 | Availability of DELPH-IN Tools for Online Demos                                                                                               | Moderator: [LarsHellan](/LarsHellan), Scribe: [UlrichSchaefer](UlrichSchaefer)  |
-|             |                                                                                                                                               |                                                                                 |
-| 13:00-14:30 | Lunch break                                                                                                                                   |                                                                                 |
-|             |                                                                                                                                               |                                                                                 |
-| 14:30-16:30 | Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni) |
-| 16:30-17:00 | Coffee break                                                                                                                                  |                                                                                 |
-| 17:00-18:30 | Current and future research plans - Modes of cooperation among the DELPH-IN Partners - Discussion                                             | Speaker/Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [YiZhang](YiZhang)   |
+|             |                                                                                                                                               |                                                                                                    |
+|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| 9:30-11:00  | Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni)                    |
+| 11:00-11:30 | Coffee break                                                                                                                                  |                                                                                                    |
+| 11:30-12:30 | Availability of DELPH-IN Tools for Online Demos / Modes of cooperation among the DELPH-IN Partners                                            | Moderators: [LarsHellan](/LarsHellan) and Hans Uszkoreit, Scribe: [UlrichSchaefer](UlrichSchaefer) |
+|             |                                                                                                                                               |                                                                                                    |
+| 12:30-14:00 | Lunch break                                                                                                                                   |                                                                                                    |
+|             |                                                                                                                                               |                                                                                                    |
+| 14:00-16:00 | Across Framework Evaluation Metrics                                                                                                           | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)                     |
+| 16:00-16:30 | Coffee break                                                                                                                                  |                                                                                                    |
+| 16:30-17:30 | Parallel Development Corpus for Parallel Grammar Development, Treebanking and Evaluation                                                      | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                                             |
 
 ### Friday, August 24
 
