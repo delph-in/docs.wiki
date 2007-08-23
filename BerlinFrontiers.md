@@ -48,7 +48,7 @@ Shared corpora:
         various participating languages/grammars
 
         HU's proposed strategy to be adopted for the near future: a.
-        collect the languages we want to participate, b. get the
+        collect the languages which will participate, b. get the
         people/sites who will be responsible for annotating/parsing the
         corpus, c. choose the corpus, which is not too highly marked
         stylistically and has been translated to many other languages
