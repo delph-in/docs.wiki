@@ -32,6 +32,6 @@ detection)
 Important steps towards applications:
 
 HU: generation, exploitation of application semantics for getting to the
-meaning of applications
+meaning of applications;
 
 AC: we should work on resource semantics for different applications
