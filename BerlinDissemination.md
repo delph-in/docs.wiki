@@ -118,8 +118,13 @@ Thu 23, Aug 1135-1300
     -   visibility at international conferences (thank DELPH-IN in
         papers)
 -   AC:
-    -   DELPH-IN web page, mention on homepage of members
-    -   automatically grasp
+    -   \[<http://www.delph-in.net> DELPH-IN web page\]
+
+    -   mention DELPH-IN on homepage of members
+
+    -   automatically grasp DELPH-IN-related bibliography data from
+        member web pages?
+
     -   official maintainer of DELPH-IN web page?
 -   OE: facelift, wikify
 -   AB: Lisbon got a second funding, almost maximum in Portugal, thanks
