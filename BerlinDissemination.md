@@ -33,7 +33,10 @@ Thu 23, Aug 1135-1300
 -   DF: show simplified, flattened result, tools exist, partly
     grammar-specific
 
--   AC: XSLT not for linguists, CSist necessary in addition
+-   AC: \[<http://www.w3c.org/TR/XSLT> XSLT\] is not for linguists,
+    CSist necessary in addition
+
+-   SD: useful generic tree transformation language
 
 -   OE, LH: avm button , configurable filtering important, but end-user
     or grammar-writer specific.
