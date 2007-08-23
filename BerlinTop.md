@@ -187,7 +187,7 @@ latest developments and decisions.
 |                      |                                                                                                                                                                       |                                     |
 | 13:00-14:30          | Lunch                                                                                                                                                                 |                                     |
 |                      |                                                                                                                                                                       |                                     |
-| 14:30-19:00          | Excursion \[<http://www.potsdam-tourism.com/pages/highlights_sanssouci.html> The 'Sanssouci' Castle in Potsdam\]                                                      |                                     |
+| 14:30-19:00          | Excursion \[<http://www.potsdam-tourism.com/pages/highlights_sanssouci.html> The 'Sanssouci' Castle in Potsdam\] (cf. [BerlinPhotos](BerlinPhotos))                   |                                     |
 |                      |                                                                                                                                                                       |                                     |
 | from 19:30- open end | DELPH-IN Dinner: to take place in the Christosaal and the Fechhelmsaal of the Art'Otel Berlin Mitte                                                                   |                                     |
 
