@@ -38,6 +38,8 @@ AC: we should work on resource semantics for different applications
 
 Steps towards shared tasks and resources:
 
-Shared corpora: Europarl, parallel corpora based on touristic brochures,
-guides, etc., which are translated in many languages, but which will
-also have to be translated to many more languages
+Shared corpora:
+
+-   -- Europarl, -- parallel corpora based on touristic brochures,
+    guides, etc., which are translated in many languages,
+    -   but which will also have to be translated to many more languages
