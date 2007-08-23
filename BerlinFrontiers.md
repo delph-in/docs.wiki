@@ -51,6 +51,8 @@ Shared corpora:
         been translated to many other languages --&gt; city/region
         descriptions, cathedral essay (on Francis' suggestion,
         translated into all the languages we are working on, approx. 800
-        sentences), novels, everything DF: we collect the corpus by
-        picking up parts/sentences from different kinds of texts for the
-        various participating languages/grammars
+        sentences), novels, linux/technical documentation, everything;
+        do the languages' matrix and see whether there would still be
+        gaps; en, DF: we collect the corpus by picking up
+        parts/sentences from different kinds of texts for the various
+        participating languages/grammars
