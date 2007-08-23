@@ -49,12 +49,12 @@ Shared corpora:
 
         HU's proposed strategy to be adopted for the near future: a.
         collect the languages which will participate, b. get the
-        people/sites who will be responsible for annotating/parsing the
-        corpus, c. choose the corpus, which is not too highly marked
-        stylistically and has been translated to many other languages
-        --&gt; city/region descriptions, cathedral essay (on Francis'
-        suggestion, translated into all the languages we are working on,
-        approx. 800 sentences), novels, linux/technical documentation,
+        people/sites who will be responsible for finding the corpus, c.
+        choose texts, which are not too highly marked stylistically and
+        have been translated to many other languages --&gt; city/region
+        descriptions, cathedral essay (on Francis' suggestion,
+        translated into all the languages we are working on, approx. 800
+        sentences), novels, linux/technical documentation,
         everything, d. do the languages' matrix and see whether there
         would still be gaps; Tasks: -- languages: en (Stanford/Oslo), no
         (Trondheim), pt (Lisbon), es/ca (Barcelona), ja (Kyoto), de
