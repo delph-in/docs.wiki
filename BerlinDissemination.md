@@ -39,8 +39,8 @@ in these minutes for online examples
 -   \[<http://erg.emmtee.net/> ERG online demo\]
 
 -   \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet> SProUTput
-    applet\] (contained in \[[HeartofgoldTop](HeartofgoldTop) Heart of
-    Gold\];
+    applet\] (contained in \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart
+    of Gold\];
     \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet/sproutputdtd.txt>
     DTD\])
 
