@@ -70,3 +70,8 @@ information.
     as interpreted by the LKB (namely :+).
 
 -   [MatrixDevTop](MatrixDevTop): Notes for Matrix developers
+
+# Acknowledgments
+
+Work on the Grammar Matrix is currently supported by an NSF CAREER grant
+(BCS-0644097).
