@@ -34,7 +34,14 @@ could be implemented in LKB US: applet in heart of gold, DTD OE: mori-5
 tsuji HTML rendering -&gt; ADD LINK YM: less for linguists US: see table
 in these minutes for online examples
 
-GG, ERG, www, tsuji, sproutfs (DTD)
+-   \[<http://www-tsujii.is.s.u-tokyo.ac.jp/moriv/> MoriV\]
+
+-   \[<http://erg.emmtee.net/> ERG online demo\]
+
+-   \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet> SProUTput
+    applet\] (contained in [HeartOfGold](/HeartOfGold);
+    \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet/sproutputdtd.txt>
+    DTD\])
 
 ### Modes of cooperation
 
@@ -94,8 +101,7 @@ AC:
 
 -   DELPH-IN web page, mention on homepage of members
 -   automatically grasp
-
-official maintainer of DELPH-IN web page
+-   official maintainer of DELPH-IN web page?
 
 OE: facelift, wikify
 
