@@ -29,11 +29,15 @@ detection)
 
 \- Others?
 
-Important steps towards applications:
+Steps towards applications:
 
 HU: generation, exploitation of application semantics for getting to the
 meaning of applications;
 
 AC: we should work on resource semantics for different applications
 
-Important steps towards shared tasks and resources:
+Steps towards shared tasks and resources:
+
+Shared corpora: Europarl, parallel corpora based on touristic brochures,
+guides, etc., which are translated in many languages, but which will
+also have to be translated to many more languages
