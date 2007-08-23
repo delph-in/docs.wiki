@@ -62,6 +62,6 @@ Shared corpora:
         (Saarbrücken), ko (Seoul?); -- Saarbrücken builds the Wiki page
         by the 1st of September; -- the groups mentioned above submit
         the texts and translations to the Wiki page by mid October,
-        accompanying them, in a prose field, with a short description in
+        accompanying them, in a prose field, with short description in
         order to know how the text in the various translations correlate
         to each other; -- guidelines Wiki subpage to be created by Oslo;
