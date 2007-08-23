@@ -42,4 +42,5 @@ Shared corpora:
     guides, etc., which are already translated in many languages, but
     which will also have to be translated to many more languages
     -   AC: we should start with setting up the necessary machinery,
-        even with smaller treebanks
+        even with smaller treebanks, even of different kinds of texts
+        SO:
