@@ -54,9 +54,9 @@ Shared corpora:
         descriptions, cathedral essay (on Francis' suggestion,
         translated into all the languages we are working on, approx. 800
         sentences), novels, linux/technical documentation, everything;
-        Tasks: -- do the languages' matrix and see whether there would
-        still be gaps; en (Stanford/Oslo), no (Trondheim), pt (Lisbon),
-        es/ca (Barcelona), ja/jp (Kyoto), de (Saarbrücken), el/gr
+        do the languages' matrix and see whether there would still be
+        gaps; Tasks: -- languages: en (Stanford/Oslo), no (Trondheim),
+        pt (Lisbon), es/ca (Barcelona), ja (Kyoto), de (Saarbrücken), el
         (Saarbrücken/Athens), sw (Linköping), fr (Toulouse), zh
         (Saarbrücken), ko (Seoul?) -- Saarbrücken builds the Wiki page
         by the 1st of September; -- the groups mentioned above submit
