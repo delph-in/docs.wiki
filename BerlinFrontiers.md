@@ -1,8 +1,6 @@
-Discussion on
-
-Pushing the Frontiers: Expanding our research to new languages and
-applications and setting new research goals - Strategies for
-Dissemination (Moderator: [HansUszoreit](/HansUszoreit))
+Discussion -- Pushing the Frontiers: Expanding our research to new
+languages and applications and setting new research goals - Strategies
+for Dissemination (Moderator: [HansUszoreit](/HansUszoreit))
 
 Shared tasks and resources:
 
