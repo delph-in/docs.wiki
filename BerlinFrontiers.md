@@ -58,6 +58,6 @@ Shared corpora:
         still be gaps; en (Stanford/Oslo), no (Trondheim), pt (Lisbon),
         es/ca (Barcely tona), ja/jp (Kyoto), de (Saarbrücken), el/gr
         (Saarbrücken/Athens), sw (Linköping), fr (Toulouse), zh
-        (Saarbrücken) ko (Seoul?) -- Saarbrücken builds the Wiki page by
-        the 1st of September; -- the groups mentioned above submit text
-        to the Wiki page by mid October
+        (Saarbrücken), ko (Seoul?) -- Saarbrücken builds the Wiki page
+        by the 1st of September; -- the groups mentioned above submit
+        text to the Wiki page by mid October
