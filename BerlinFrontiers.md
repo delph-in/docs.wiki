@@ -58,8 +58,9 @@ Shared corpora:
         gaps; Tasks: -- languages: en (Stanford/Oslo), no (Trondheim),
         pt (Lisbon), es/ca (Barcelona), ja (Kyoto), de (Saarbrücken), el
         (Saarbrücken/Athens), sw (Linköping), fr (Toulouse), zh
-        (Saarbrücken), ko (Seoul?) -- Saarbrücken builds the Wiki page
+        (Saarbrücken), ko (Seoul?); -- Saarbrücken builds the Wiki page
         by the 1st of September; -- the groups mentioned above submit
-        text to the Wiki page by mid October, accompanying them with a
-        short description in order to know how the text in the various
-        translations correlate to each other
+        the texts and translations to the Wiki page by mid October,
+        accompanying them, in a prose field, with a short description in
+        order to know how the text in the various translations correlate
+        to each other; -- guidelines Wiki subpage to be created by Oslo;
