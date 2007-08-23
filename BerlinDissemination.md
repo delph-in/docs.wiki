@@ -60,27 +60,27 @@ GG, ERG, www, tsuji, sproutfs (DTD)
     applications, too generic?
 -   AC: rewrite rules; learn or hand-write
 -   HU: entailment
--   HU, AC: delph-in as forum for seeing which groups are interested
+-   HU, AC: DELPH-IN as forum for seeing which groups are interested
 -   learn about preferences of the groups (e.g. dialogue)
 -   interest in dialogue, question answering:
     -   Lisbon
     -   Saarbrücken
     -   Trondheim
 
-OE: research interest (also) depend on funding opportunities delph-in
+OE: research interest (also) depend on funding opportunities DELPH-IN
 goal: get funding (depends on whether application-oriented or scientific
 vision)
 
-HU: delph-in as a whole did not and (because of missing formal frame)
+HU: DELPH-IN as a whole did not and (because of missing formal frame)
 can not get funding (compared to ACE, CLEF), but groups individually got
-funding with the help of delph-in in background, e.g. lisbon,
+funding with the help of DELPH-IN in background, e.g. lisbon,
 saarbrücken (PIRE)
 
 gain reputation and credibility
 
-bilateral grants (NSF, BMBF) possible within delph-in partners
+bilateral grants (NSF, BMBF) possible within DELPH-IN partners
 
-AC: what could delph-in do specifically to help people get funding?
+AC: what could DELPH-IN do specifically to help people get funding?
 
 ### Dissemination
 
@@ -88,21 +88,21 @@ HU:
 
 -   common evaluation tasks
 -   connection with (larger) companies, SME
--   visibility at international conferences (thank delph-in in papers)
+-   visibility at international conferences (thank DELPH-IN in papers)
 
 AC:
 
--   delph-in web page, mention on homepage of members
+-   DELPH-IN web page, mention on homepage of members
 -   automatically grasp
 
-official maintainer of delph-in web page
+official maintainer of DELPH-IN web page
 
 OE: facelift, wikify
 
 AB: Lisbon got a second funding, almost maximum in Portugal, thanks to
-delph-in support
+DELPH-IN support
 
-Google visibility: pargram vs. delph-in
+Google visibility: pargram vs. DELPH-IN
 
 web page: color scheme, content, news, publications
 
