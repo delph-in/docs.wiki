@@ -54,6 +54,8 @@ Shared corpora:
         sentences), novels, linux/technical documentation, everything;
         do the languages' matrix and see whether there would still be
         gaps; en (Stanford/Oslo), no (Trondheim), pt (Lisbon), es/ca
-        (Barcelona), DF: we collect the corpus by picking up
-        parts/sentences from different kinds of texts for the various
+        (Barcelona), ja/jp (Kyoto), de (Saarbrücken), el/gr
+        (Saarbrücken/Athens), sw (Linköping), fr (Toulouse), zh
+        (Saarbrücken) ko (Seoul?) DF: we collect the corpus by picking
+        up parts/sentences from different kinds of texts for the various
         participating languages/grammars
