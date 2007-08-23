@@ -49,7 +49,7 @@ Shared corpora:
         will be responsible for annotating/parsing the corpus, choose
         the corpus, which is not too highly marked stylistically and has
         been translated to many other languages --&gt; city/region
-        descriptions, cathedral essay (on Francis' suggestion, novels,
+        descriptions, cathedral essay (on Francis' suggestion), novels,
         everything) DF: we collect the corpus by picking up
         parts/sentences from different kinds of texts for the various
         participating languages/grammars
