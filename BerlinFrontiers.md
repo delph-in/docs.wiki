@@ -43,10 +43,13 @@ Shared corpora:
     which will also have to be translated to many more languages
     -   AC: we should start with setting up the necessary machinery,
         even with smaller treebanks, even of different kinds of texts
-        SO: a single coherent corpus HU: collect the languages we want
-        to participate, people who will be responsible for
-        annotating/parsing the corpus, choose the corpus, which is not
-        too highly marked stylistically and has been translated to many
-        other languages DF: we collect the corpus by picking up
+        SO: a single coherent corpus
+
+        HU: collect the languages we want to participate, people who
+        will be responsible for annotating/parsing the corpus, choose
+        the corpus, which is not too highly marked stylistically and has
+        been translated to many other languages --&gt; city/region
+        descriptions, cathedral essay (on Francis' suggestion, novels,
+        everything) DF: we collect the corpus by picking up
         parts/sentences from different kinds of texts for the various
         participating languages/grammars
