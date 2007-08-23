@@ -47,21 +47,21 @@ Shared corpora:
         picking up parts/sentences from different kinds of texts for the
         various participating languages/grammars
 
-        HU: a. collect the languages we want to participate, b. get the
-        people/sites who will be responsible for annotating/parsing the
-        corpus, c. choose the corpus, which is not too highly marked
-        stylistically and has been translated to many other languages
-        --&gt; city/region descriptions, cathedral essay (on Francis'
-        suggestion, translated into all the languages we are working on,
-        approx. 800 sentences), novels, linux/technical documentation,
-        everything, d. do the languages' matrix and see whether there
-        would still be gaps; Tasks: -- languages: en (Stanford/Oslo), no
-        (Trondheim), pt (Lisbon), es/ca (Barcelona), ja (Kyoto), de
-        (Saarbrücken), el (Saarbrücken/Athens), sw (Linköping), fr
-        (Toulouse), zh (Saarbrücken), ko (Seoul?); -- Saarbrücken builds
-        the Wiki page by the 1st of September; -- the groups mentioned
-        above submit the texts and translations to the Wiki page by mid
-        October, accompanying them, in a prose field, with a short
-        description in order to know how the text in the various
-        translations correlate to each other; -- guidelines Wiki subpage
-        to be created by Oslo;
+        HU's proposed strategy: a. collect the languages we want to
+        participate, b. get the people/sites who will be responsible for
+        annotating/parsing the corpus, c. choose the corpus, which is
+        not too highly marked stylistically and has been translated to
+        many other languages --&gt; city/region descriptions, cathedral
+        essay (on Francis' suggestion, translated into all the languages
+        we are working on, approx. 800 sentences), novels,
+        linux/technical documentation, everything, d. do the languages'
+        matrix and see whether there would still be gaps; Tasks: --
+        languages: en (Stanford/Oslo), no (Trondheim), pt (Lisbon),
+        es/ca (Barcelona), ja (Kyoto), de (Saarbrücken), el
+        (Saarbrücken/Athens), sw (Linköping), fr (Toulouse), zh
+        (Saarbrücken), ko (Seoul?); -- Saarbrücken builds the Wiki page
+        by the 1st of September; -- the groups mentioned above submit
+        the texts and translations to the Wiki page by mid October,
+        accompanying them, in a prose field, with a short description in
+        order to know how the text in the various translations correlate
+        to each other; -- guidelines Wiki subpage to be created by Oslo;
