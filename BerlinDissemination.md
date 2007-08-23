@@ -33,7 +33,7 @@ Thu 23, Aug 1135-1300
 -   DF: show simplified, flattened result, tools exist, partly
     grammar-specific
 
--   AC: \[<http://www.w3c.org/TR/XSLT> XSLT\] is not for linguists,
+-   AC: \[<http://www.w3c.org/TR/xslt> XSLT\] is not for linguists,
     CSist necessary in addition
 
 -   SD: useful generic tree transformation language
@@ -54,7 +54,7 @@ Thu 23, Aug 1135-1300
 
 -   US: applet in heart of gold, DTD
 
--   OE: mori-5 tsuji HTML rendering -&gt; ADD LINK
+-   OE: Mori V feature structure rendering in HTML
 
 -   YM: less for linguists
 
