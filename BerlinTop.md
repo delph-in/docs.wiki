@@ -227,3 +227,5 @@ Proposed discussion topics:
 -   [BerlinTopics](BerlinTopics)
 
 -   [BerlinPhotos](BerlinPhotos) (photos taken during the summit)
+
+-   [BerlinFrontiers](BerlinFrontiers)
