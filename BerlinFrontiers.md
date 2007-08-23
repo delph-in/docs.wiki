@@ -52,10 +52,12 @@ Shared corpora:
         descriptions, cathedral essay (on Francis' suggestion,
         translated into all the languages we are working on, approx. 800
         sentences), novels, linux/technical documentation, everything;
-        do the languages' matrix and see whether there would still be
-        gaps; en (Stanford/Oslo), no (Trondheim), pt (Lisbon), es/ca
-        (Barcelona), ja/jp (Kyoto), de (Saarbrücken), el/gr
+        Tasks: -- do the languages' matrix and see whether there would
+        still be gaps; en (Stanford/Oslo), no (Trondheim), pt (Lisbon),
+        es/ca (Barcely tona), ja/jp (Kyoto), de (Saarbrücken), el/gr
         (Saarbrücken/Athens), sw (Linköping), fr (Toulouse), zh
-        (Saarbrücken) ko (Seoul?) DF: we collect the corpus by picking
-        up parts/sentences from different kinds of texts for the various
-        participating languages/grammars
+        (Saarbrücken) ko (Seoul?) -- Saarbrücken builds the Wiki page by
+        the 1st of September; -- the groups mentioned above submit text
+        to the Wiki page by mid October DF: we collect the corpus by
+        picking up parts/sentences from different kinds of texts for the
+        various participating languages/grammars
