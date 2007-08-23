@@ -8,17 +8,14 @@ Thu 23, Aug 1135-1300
 
 ### Tools for Online Demos
 
-\* LH:
-
--   for presentation to outside world and among grammar writers
--   testsuite, document covered phenomena
--   selected demo sentences showing coverage of grammar
--   online interface
--   display "small feature" structure with result
--   morphology, syntax, semantics
--   show details details interesting for MT/IE
-
-<!-- -->
+-   LH:
+    -   for presentation to outside world and among grammar writers
+    -   testsuite, document covered phenomena
+    -   selected demo sentences showing coverage of grammar
+    -   online interface
+    -   display "small feature" structure with result
+    -   morphology, syntax, semantics
+    -   show details details interesting for MT/IE
 
 -   OE: market to community, have more semantics, show less?
 
