@@ -38,11 +38,11 @@ GG, ERG, www, tsuji, sproutfs (DTD)
 
 ### Modes of cooperation
 
--   applications
+-   HU: applications
     -   groups that are interested in / working on Information
         Management, IE, event, relation extraction: tokyo, cambridge,
         saarbrücken, oslo, melbourne
--   paraphrase task (as proposed by Ann): interesting task with nice
+-   AC: paraphrase task (as proposed before): interesting task with nice
     properties:
     -   take existing machinery to showcase (using parser + generator +
         some simple idioms)
@@ -51,22 +51,27 @@ GG, ERG, www, tsuji, sproutfs (DTD)
         people judge whether OK or not to get data
     -   set as common task?
     -   IE in chemistry/medical domain too special as common task
+-   HU currently event/relation detection corpus-based
+-   if with deep processing: make sure that it works with paraphrasing
+-   paraphrasing as support for MT
+-   AC: learning paraphrase is learning semantic equivalences
+-   also in grammar, style checking
+-   JC: text to text paraphrasing, summarization, compression as generic
+    applications, too generic?
+-   AC: rewrite rules; learn or hand-write
+-   HU: entailment
+-   HU, AC: delph-in as forum for seeing which groups are interested
+-   learn about preferences of the groups (e.g. dialogue)
+-   interest in dialogue, question answering:
+    -   Lisbon
+    -   Saarbrücken
+    -   Trondheim
 
-\* HU currently event/relation detection corpus-based \* if with deep
-processing: make sure that it works with paraphrasing \* paraphrasing as
-support for MT \* Ann: learning paraphrase is learning semantic
-equivalences \* also in grammar, style checking \* John: text to text
-paraphrasing, summarization, compression as generic applications, too
-generic? \* ann: rewrite rules; learn or hand-write \* hans: entailment
-\* hans/ann: delph-in as forum for seeing which groups are interested \*
-learn about preferences of the groups (e.g. dialogue)
+OE: research interest (also) depend on funding opportunities delph-in
+goal: get funding (depends on whether application-oriented or scientific
+vision)
 
-dialogue, question answering \* Lisbon \* Saarbrücken \* Trondheim
-
-oe: depends on funding opportunities delph-in goal: get funding
-(dependends on whether application-oriented or scientific vision)
-
-Hans: delph-in as a whole did not and (because of missing formal frame)
+HU: delph-in as a whole did not and (because of missing formal frame)
 can not get funding (compared to ACE, CLEF), but groups individually got
 funding with the help of delph-in in background, e.g. lisbon,
 saarbrücken (PIRE)
@@ -75,7 +80,7 @@ gain reputation and credibility
 
 bilateral grants (NSF, BMBF) possible within delph-in partners
 
-Ann: what could delph-in do specifically to help people get funding?
+AC: what could delph-in do specifically to help people get funding?
 
 ### Dissemination
 
@@ -92,14 +97,12 @@ AC:
 
 official maintainer of delph-in web page
 
-oe: facelift, wikify
+OE: facelift, wikify
 
-Antonio: second funding, almost maximum in Portugal, thanks to delph-in
-support
+AB: Lisbon got a second funding, almost maximum in Portugal, thanks to
+delph-in support
 
 Google visibility: pargram vs. delph-in
-
-Hans: mention in papers!
 
 web page: color scheme, content, news, publications
 
