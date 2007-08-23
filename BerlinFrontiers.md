@@ -3,3 +3,28 @@ Discussion on
 Pushing the Frontiers: Expanding our research to new languages and
 applications and setting new research goals - Strategies for
 Dissemination (Moderator: [HansUszoreit](/HansUszoreit))
+
+Shared tasks and resources:
+
+\- common benchmark for base coverage: parallel corpora treebanks for
+the participating languages
+
+\- shared tasks for HPSG processing: a. abstract processing exercises,
+b. processing with respect to concrete applications
+
+\- shared tasks for applications
+
+\- cross-framework evaluations
+
+Applications:
+
+\- information management (relation extraction, incl. event and opinion
+detection)
+
+\- machine translation (in combination with other checking methods)
+
+\- grammar checking (in combination with other checking methods)
+
+\- dialogue systems (e.g., for web agents and computer games)
+
+\- Others?
