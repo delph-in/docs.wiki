@@ -225,3 +225,5 @@ Proposed discussion topics:
 -   [BerlinSlides](BerlinSlides) (for teaser presentations, demos, etc.)
 
 -   [BerlinTopics](BerlinTopics)
+
+-   [BerlinPhotos](BerlinPhotos) (photos taken during the summit)
