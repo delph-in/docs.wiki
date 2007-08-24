@@ -2,53 +2,54 @@
 
 Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit)
 
-Scribe: [UlrichSchaefer](UlrichSchaefer)
+Scribe: [UlrichSchaefer](UlrichSchaefer) (do not forget to add
+wiki(-internal) comment if you make changes)
 
 Thu 23, Aug 1135-1300
 
 ### Tools for Online Demos
 
 -   LH:
-    -   for presentation to outside world and among grammar writers
-    -   testsuite, document covered phenomena
-    -   selected demo sentences showing coverage of grammar
-    -   online interface
-    -   display "small feature" structure with result
+    -   online presentation of grammars to outside world and among
+        grammar writers
+    -   selected demo sentences showing coverage of grammar, specific
+        phenomena
+    -   display "small" feature structures with interesting part of
+        parse result, e.g. details interesting to MT/IE
     -   morphology, syntax, semantics
-    -   show details details interesting for MT/IE
 
--   OE: market to community, have more semantics, show less?
+-   Oe: market to community, have more semantics, but show less?
 
 -   BC: parse selection not shown in LKB interface
 
 -   US/BC: ERG+GG online demo only displays tree + MRS
 
--   AC/DF/OE: treebanked parse selection possible
+-   AC/DF/Oe: treebanked parse selection possible
 
--   LH: online, BC: more for internal, development purposes
-    (co-developers)
+-   BC: online demos important for internal, development purposes (show
+    co-developers changes, progress on specific phenomena)
 
--   VK: and for teaching
+-   VK: online demo are important for teaching
 
 -   DF: show simplified, flattened result, tools exist, partly
     grammar-specific
 
 -   AC: \[<http://www.w3c.org/TR/xslt> XSLT\] is not for linguists,
-    CSist necessary in addition
+    computer scientist necessary in addition
 
--   SD: useful generic tree transformation language
+-   SD/RB: useful generic tree transformation language
 
--   OE, LH: avm button , configurable filtering important, but end-user
-    or grammar-writer specific.
+-   Oe, LH: avm button greyed out, configurable filtering important, but
+    end-user or grammar-writer specific.
 
 -   AC: display sub-FS under paths
 
 -   AC/LH/OE: not only hiding/showing sub-FSes, but also displaying
     differently
 
--   OE: XSLT / stylesheets to display in browser
+-   Oe: XSLT / stylesheets to display in browser
 
--   OE: what tools do exist?
+-   Oe: what tools do exist?
 
 -   AC: TFS DTD, ISO, could be implemented in LKB
 
@@ -56,9 +57,9 @@ Thu 23, Aug 1135-1300
 
 -   OE: Mori V feature structure rendering in HTML
 
--   YM: less for linguists
+-   YM: less for grammar development
 
--   US: see table in these minutes for online examples
+-   US: here are some (online) examples for displaying parsing results:
     -   \[wiki:[LkbTop](LkbTop) LKB\] (X11)
 
     -   \[<http://www-tsujii.is.s.u-tokyo.ac.jp/moriv/> MoriV\]
@@ -99,7 +100,7 @@ Thu 23, Aug 1135-1300
 -   learn about preferences of the groups (e.g. dialogue)
 -   interest in dialogue, question answering: Lisbon, Saarbrücken,
     Trondheim
--   OE: research interest (also) depend on funding opportunities
+-   Oe: research interest (also) depend on funding opportunities
 -   DELPH-IN goal: get funding (depends on whether application-oriented
     or scientific vision)
 -   HU: DELPH-IN as a whole did not and (because of missing formal
@@ -126,7 +127,7 @@ Thu 23, Aug 1135-1300
         member web pages?
 
     -   official maintainer of DELPH-IN web page?
--   OE: facelift, wikify
+-   Oe: facelift, wikify
 -   AB: Lisbon got a second funding, almost maximum in Portugal, thanks
     to DELPH-IN support
 -   Google visibility: pargram vs. DELPH-IN
