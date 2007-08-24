@@ -2,8 +2,7 @@
 
 Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit)
 
-Scribe: [UlrichSchaefer](UlrichSchaefer) (do not forget to add
-wiki(-internal) comment if you make changes)
+Scribe: [UlrichSchaefer](UlrichSchaefer)
 
 Thu 23, Aug 1135-1300
 
