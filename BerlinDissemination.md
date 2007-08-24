@@ -114,20 +114,14 @@ Thu 23, Aug 1135-1300
     -   connection with both large companies and SMEs
     -   visibility at international conferences (thank DELPH-IN in
         papers)
--   Discussion on DELPH-IN web page
-    -   \[<http://www.delph-in.net> DELPH-IN web page\]
+
+-   Discussion on \[<http://www.delph-in.net> DELPH-IN web page\]
 
     -   mention DELPH-IN on homepage of members
-
     -   automatically gather DELPH-IN-related bibliography data from
         member web pages?
-
     -   official maintainer of DELPH-IN web page?
-
     -   Oe: facelift, wikify
-
     -   Google visibility: PARGRAM vs. DELPH-IN
-
     -   web page: color scheme, content, news, publications
-
     -   cf. Fefor 2006 discussion ...
