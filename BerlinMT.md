@@ -9,3 +9,11 @@ used for a demo with a graphical interface. Such a corpus might come
 from a Wizard-of-Oz experiment, or some already existing source corpus,
 like Verbmobil, or data from MT competitions, which can be obtained by
 (having students, mainly) participating to such competitions.
+
+Partners interested in Machine Translation: Linköping, Saarbrücken,
+Trondheim, Kyoto, Washington
+
+But the question of interlingua remains, also in relation to parallel
+corpora for the languages we are working on. There is room to play,
+either looking at LOGON, or following the way things are done in
+Washington, where interlingua is based on pairs of languages.
