@@ -210,14 +210,14 @@ Proposed discussion topics:
 
 Proposed discussion topics:
 
-|             |                                 |                                                                           |
-|-------------|---------------------------------|---------------------------------------------------------------------------|
-| 9:30-10:00  | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)       |
-| 10:00-11:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                    |
-| 11:00-11:30 | Coffee break                    |                                                                           |
-| 11:30-12:30 | LKB Morphology                  | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng) |
-| 12:30-13:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                          |
-| 13:00-13:30 | Closing Remarks                 |                                                                           |
+|             |                                 |                                                                                         |
+|-------------|---------------------------------|-----------------------------------------------------------------------------------------|
+| 9:30-10:00  | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
+| 10:00-11:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
+| 11:00-11:30 | Coffee break                    |                                                                                         |
+| 11:30-12:30 | LKB Morphology                  | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng)               |
+| 12:30-13:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                                        |
+| 13:00-13:30 | Closing Remarks                 |                                                                                         |
 
 # Related Pages
 
