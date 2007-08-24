@@ -210,14 +210,14 @@ Proposed discussion topics:
 
 Proposed discussion topics:
 
-|             |                                 |                                                                                         |
-|-------------|---------------------------------|-----------------------------------------------------------------------------------------|
-| 9:30-10:00  | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
-| 10:00-11:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
-| 11:00-11:30 | Coffee break                    |                                                                                         |
-| 11:30-12:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
-| 12:00-12:30 | Business Meeting                |                                                                                         |
-| 12:30-13:00 | Closing Remarks                 |                                                                                         |
+|             |                                                                              |                                                                                         |
+|-------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| 9:30-10:00  | HPSG Processing Strategies                                                   | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
+| 10:00-11:00 | MRS and the removal of messages                                              | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
+| 11:00-11:30 | Coffee break                                                                 |                                                                                         |
+| 11:30-12:00 | \[<http://wiki.delph-in.net/moin/BerlinMT> Machine Translation in DELPH-IN\] | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
+| 12:00-12:30 | Business Meeting                                                             |                                                                                         |
+| 12:30-13:00 | Closing Remarks                                                              |                                                                                         |
 
 # Related Pages
 
@@ -228,5 +228,3 @@ Proposed discussion topics:
 -   [BerlinPhotos](BerlinPhotos) (photos taken during the summit)
 
 -   Discussion: [BerlinFrontiers](BerlinFrontiers)
-
--   Discussion: BerlinMT
