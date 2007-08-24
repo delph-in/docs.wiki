@@ -1,6 +1,6 @@
 BerlinBusinessMeeting
 
--- Modus of participation of students in the meeting and the community
+-- Modus of participation of students in the meetings and the community
 
 -   \- students should take their own initiatives and create a student
     DELPH-IN wiki page(s) - use the Washington grad students mailing
