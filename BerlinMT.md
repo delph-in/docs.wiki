@@ -13,7 +13,7 @@ like Verbmobil, or data from MT competitions, which can be obtained by
 Partners interested in Machine Translation: Linköping, Saarbrücken,
 Trondheim, Kyoto, Washington
 
-But the question of interlingua remains, also in relation to parallel
-corpora for the languages we are working on. There is room to play,
-either looking at LOGON, or following the way things are done in
-Washington, where interlingua is based on pairs of languages.
+The question of interlingua remains, in relation to parallel corpora for
+the languages we are working on. There is room to play, either looking
+at LOGON, or following the way things are done in Washington, where
+interlingua is based on pairs of languages.
