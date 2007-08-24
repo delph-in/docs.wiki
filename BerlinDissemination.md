@@ -93,7 +93,7 @@ Thu 23, Aug 1135-1300
     -   interest in dialogue, question answering: Lisbon, Saarbrücken,
         Trondheim
     -   Oe: research interest (also) depends on funding opportunities
--   Discussion on funding for DELPH-In members
+-   Discussion on funding for DELPH-IN members
     -   Oe: getting funding depends on whether application-oriented or
         scientific vision
     -   HU: DELPH-IN as a whole did not and (because of missing formal
