@@ -215,7 +215,7 @@ Proposed discussion topics:
 | 9:30-10:00  | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
 | 10:00-11:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
 | 11:00-11:30 | Coffee break                    |                                                                                         |
-| 11:30-12:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                                        |
+| 11:30-12:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
 | 12:00-12:30 | Business Meeting                |                                                                                         |
 | 12:30-13:00 | Closing Remarks                 |                                                                                         |
 
