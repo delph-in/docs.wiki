@@ -217,7 +217,7 @@ Proposed discussion topics:
 | 11:00-11:30 | Coffee break                    |                                                                                         |
 | 11:30-12:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                                        |
 | 12:00-12:30 | Business Meeting                |                                                                                         |
-| 13:00-13:30 | Closing Remarks                 |                                                                                         |
+| 12:30-13:00 | Closing Remarks                 |                                                                                         |
 
 # Related Pages
 
