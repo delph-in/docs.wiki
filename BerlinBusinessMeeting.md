@@ -13,3 +13,10 @@ CIL\] (Seoul 2008)
 
 -- The suggestion from Francis Bond is to have the next DELPH-IN Summit
 in conjunction to HPSG 2008 in Kyoto
+
+-- General question(s):
+
+-   -- should the event be collocated with other meetings?: an idea is
+    maybe to have a shorter Summit and have some of the informal
+    discussions, that are now taking place during our 5-day Summit, take
+    place during the collocated event(s)
