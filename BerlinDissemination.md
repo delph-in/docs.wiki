@@ -9,7 +9,7 @@ Thu 23, Aug 1135-1300
 
 ### Tools for Online Demos
 
--   LH:
+-   Intro by LH:
     -   online presentation of grammars to outside world and among
         grammar writers
     -   selected demo sentences showing coverage of grammar, specific
@@ -17,67 +17,62 @@ Thu 23, Aug 1135-1300
     -   display "small" feature structures with interesting part of
         parse result, e.g. details interesting to MT/IE
     -   morphology, syntax, semantics
+-   Discussion on motivation:
+    -   Oe: market to community, have more semantics, but show less?
+    -   BC: online demos important for internal, development purposes
+        (show co-developers changes, progress on specific phenomena)
+    -   VK: online demos are also important for teaching
+    -   DF: show simplified, flattened result, tools exist, partly
+        grammar-specific
+-   Discussion on filtering and displaying specific parts of parse
+    result differently
+    -   BC: parse selection not shown in LKB interface
 
--   Oe: market to community, have more semantics, but show less?
+    -   AC/DF/Oe: showing treebanked parse selection is possible
 
--   BC: parse selection not shown in LKB interface
+    -   US/BC: ERG+GG online demo only displays tree + MRS
 
--   US/BC: ERG+GG online demo only displays tree + MRS
+    -   AC: \[<http://www.w3c.org/TR/xslt> XSLT\] is not for linguists,
+        computer scientist necessary in addition
 
--   AC/DF/Oe: treebanked parse selection possible
+    -   SD/RB: useful generic tree transformation language
 
--   BC: online demos important for internal, development purposes (show
-    co-developers changes, progress on specific phenomena)
+    -   Oe, LH: LKB avm button greyed out, configurable filtering
+        important, but is end-user or grammar-writer specific
 
--   VK: online demo are important for teaching
+    -   AC: display sub-FS under paths
 
--   DF: show simplified, flattened result, tools exist, partly
-    grammar-specific
+    -   AC/LH/OE: not only hiding/showing sub-FSes, but also displaying
+        differently
 
--   AC: \[<http://www.w3c.org/TR/xslt> XSLT\] is not for linguists,
-    computer scientist necessary in addition
+    -   Oe: XSLT stylesheets to display in browser (HTML)
 
--   SD/RB: useful generic tree transformation language
+    -   AC: TFS DTD, ISO could be implemented in LKB
 
--   Oe, LH: avm button greyed out, configurable filtering important, but
-    end-user or grammar-writer specific.
+    -   US: applet in Heart of Gold, TFS DTD in documentation
 
--   AC: display sub-FS under paths
+    -   OE: Mori V feature structure rendering in HTML
 
--   AC/LH/OE: not only hiding/showing sub-FSes, but also displaying
-    differently
+    -   YM: meant less for grammar development
 
--   Oe: XSLT / stylesheets to display in browser
+    -   Oe: what tools do exist?
+        -   \[wiki:[LkbTop](LkbTop) LKB\] (X11)
 
--   Oe: what tools do exist?
+        -   \[<http://www-tsujii.is.s.u-tokyo.ac.jp/moriv/> MoriV\]
 
--   AC: TFS DTD, ISO, could be implemented in LKB
+        -   \[<http://erg.emmtee.net/> ERG online demo\]
 
--   US: applet in heart of gold, DTD
+        -   \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet>
+            SProUTput applet\]
 
--   OE: Mori V feature structure rendering in HTML
-
--   YM: less for grammar development
-
--   US: here are some (online) examples for displaying parsing results:
-    -   \[wiki:[LkbTop](LkbTop) LKB\] (X11)
-
-    -   \[<http://www-tsujii.is.s.u-tokyo.ac.jp/moriv/> MoriV\]
-
-    -   \[<http://erg.emmtee.net/> ERG online demo\]
-
-    -   \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet>
-        SProUTput applet\] (contained in
-        \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\];
-        \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet/sproutputdtd.txt>
-        DTD\])
+        -   ... ?
 
 ### Modes of cooperation
 
 -   HU: applications
     -   groups that are interested in / working on Information
-        Management, IE, event, relation extraction: tokyo, cambridge,
-        saarbrücken, oslo, melbourne
+        Management, IE, event, relation extraction: Tokyo, Cambridge,
+        Saarbrücken, Oslo, Melbourne
 -   AC: paraphrase task (as proposed before): interesting task with nice
     properties:
     -   take existing machinery to showcase (using parser + generator +
