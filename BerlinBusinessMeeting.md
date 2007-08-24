@@ -14,6 +14,9 @@ CIL\] (Seoul 2008)
 -- The suggestion from Francis Bond is to have the next DELPH-IN Summit
 in conjunction to HPSG 2008 in Kyoto
 
+-- Other possible events that the Summit can be collocated with: COLING
+2008 (Manchester), ACL 2008 (Ohio)
+
 -- General question(s):
 
 -   -- should the event be collocated with other meetings? -- an idea is
