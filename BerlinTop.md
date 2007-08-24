@@ -205,7 +205,6 @@ Proposed discussion topics:
 |             |                                                                                                                                                                                                                  |                                                                                                                    |
 | 14:00-16:00 | \["Across Framework Evaluation Metrics"\]                                                                                                                                                                        | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)                                     |
 | 16:00-16:30 | Coffee break                                                                                                                                                                                                     |                                                                                                                    |
-| 16:30-17:30 | Parallel Development Corpus for Parallel Grammar Development, Treebanking and Evaluation                                                                                                                         | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                                                             |
 
 ### Friday, August 24
 
@@ -213,11 +212,11 @@ Proposed discussion topics:
 
 |             |                                 |                                                                           |
 |-------------|---------------------------------|---------------------------------------------------------------------------|
-| 09:30-10:30 | LKB Morphology                  | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng) |
-| 10:30-11:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                          |
+| 9:30-10:00  | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)       |
+| 10:00-11:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                    |
 | 11:00-11:30 | Coffee break                    |                                                                           |
-| 11:30-12:30 | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: tba                      |
-| 12:30-13:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                    |
+| 11:30-12:30 | LKB Morphology                  | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng) |
+| 12:30-13:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                          |
 | 13:00-13:30 | Closing Remarks                 |                                                                           |
 
 # Related Pages
