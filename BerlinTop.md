@@ -213,11 +213,11 @@ Proposed discussion topics:
 
 |             |                                 |                                                                           |
 |-------------|---------------------------------|---------------------------------------------------------------------------|
-| 9:30-       | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: tba                      |
-| 10:00-11:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                    |
+| 09:30-10:30 | LKB Morphology                  | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng) |
+| 10:30-11:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                          |
 | 11:00-11:30 | Coffee break                    |                                                                           |
-| 12:00-12:30 | LKB Morphology                  | Moderator: [AnnCopestake](AnnCopestake), Scribe: [JesseTseng](JesseTseng) |
-| 12:30-13:00 | Machine Translation in DELPH-IN | Moderator: [SaraStymne](SaraStymne), Scribe: tba                          |
+| 11:30-12:30 | HPSG Processing Strategies      | Moderator: [StephanOepen](StephanOepen), Scribe: tba                      |
+| 12:30-13:00 | MRS and the removal of messages | Moderator: [DanFlickinger](DanFlickinger), Scribe: tba                    |
 | 13:00-13:30 | Closing Remarks                 |                                                                           |
 
 # Related Pages
