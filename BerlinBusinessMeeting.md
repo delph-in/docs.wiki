@@ -28,7 +28,8 @@ in conjunction to HPSG 2008 in Kyoto
 
 Comments
 
-EB:
+-- EB:
 
--- CIL 2008 is 7/21-7/26 (Seoul) -- HPSG 2008 is likely to be 7/28-7/29
-(Keihana) -- Even if DELPH-IN is in Japan, that's pretty close to Seoul.
+-   -- CIL 2008 is 7/21-7/26 (Seoul) -- HPSG 2008 is likely to be
+    7/28-7/29 (Keihana) -- Even if DELPH-IN is in Japan, that's pretty
+    close to Seoul.
