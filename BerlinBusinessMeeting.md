@@ -25,3 +25,10 @@ in conjunction to HPSG 2008 in Kyoto
     place during the collocated event(s) -- should we have retreat-like
     meetings like in Fefor or meetings organised in the heart of cities
     like this year's summit?
+
+Comments
+
+EB:
+
+-- CIL 2008 is 7/21-7/26 (Seoul) -- HPSG 2008 is likely to be 7/28-7/29
+(Keihana) -- Even if DELPH-IN is in Japan, that's pretty close to Seoul.
