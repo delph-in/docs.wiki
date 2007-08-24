@@ -23,5 +23,5 @@ in conjunction to HPSG 2008 in Kyoto
     maybe to have a shorter Summit and have some of the informal
     discussions, that are now taking place during our 5-day Summit, take
     place during the collocated event(s) -- should we have retreat-like
-    meetings like in Fefor or meetings organised in mid of cities like
-    this year's summit?
+    meetings like in Fefor or meetings organised in the heart of cities
+    like this year's summit?
