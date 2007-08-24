@@ -93,9 +93,9 @@ Thu 23, Aug 1135-1300
     -   interest in dialogue, question answering: Lisbon, Saarbrücken,
         Trondheim
     -   Oe: research interest (also) depends on funding opportunities
--   Discussion on funding
-    -   DELPH-IN goal: get funding (depends on whether
-        application-oriented or scientific vision)
+-   Discussion on funding for DELPH-In members
+    -   Oe: getting funding depends on whether application-oriented or
+        scientific vision
     -   HU: DELPH-IN as a whole did not and (because of missing formal
         frame) can not get funding (compared to ACE, CLEF), but groups
         individually got funding with the help of DELPH-IN in
