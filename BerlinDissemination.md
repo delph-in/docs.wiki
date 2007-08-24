@@ -79,7 +79,7 @@ Thu 23, Aug 1135-1300
     -   set as common task?
     -   information extraction in chemistry/medical domain is too
         special as common task
--   HU currently event/relation detection corpus-based
+-   HU: currently event/relation detection corpus-based
     -   if with deep processing: make sure that it works with
         paraphrasing
     -   paraphrasing as support for MT
@@ -100,9 +100,10 @@ Thu 23, Aug 1135-1300
     -   HU: DELPH-IN as a whole did not and (because of missing formal
         frame) can not get funding (compared to ACE, CLEF), but groups
         individually got funding with the help of DELPH-IN in
-        background, e.g. Lisbon (national), Saarbrücken (PIRE)
+        background, e.g. Lisbon (national, twice), Saarbrücken (PIRE)
     -   gain reputation and credibility
-    -   bilateral grants (NSF, BMBF) possible within DELPH-IN partners
+    -   bilateral grants (e.g. NSF, BMBF, ...) possible for DELPH-IN
+        partners
     -   AC: what could DELPH-IN do specifically to help people get
         funding?
 
@@ -113,18 +114,20 @@ Thu 23, Aug 1135-1300
     -   connection with both large companies and SMEs
     -   visibility at international conferences (thank DELPH-IN in
         papers)
--   AC:
+-   Discussion on DELPH-IN web page
     -   \[<http://www.delph-in.net> DELPH-IN web page\]
 
     -   mention DELPH-IN on homepage of members
 
-    -   automatically grasp DELPH-IN-related bibliography data from
+    -   automatically gather DELPH-IN-related bibliography data from
         member web pages?
 
     -   official maintainer of DELPH-IN web page?
--   Oe: facelift, wikify
--   AB: Lisbon got a second funding, almost maximum in Portugal, thanks
-    to DELPH-IN support
--   Google visibility: pargram vs. DELPH-IN
--   web page: color scheme, content, news, publications
--   cf. Fefor discussion ...
+
+    -   Oe: facelift, wikify
+
+    -   Google visibility: PARGRAM vs. DELPH-IN
+
+    -   web page: color scheme, content, news, publications
+
+    -   cf. Fefor 2006 discussion ...
