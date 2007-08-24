@@ -1,10 +1,10 @@
-# Availability of DELPH-IN Tools for Online Demos, Dissemination, and Modes of Cooperation among the DELPH-IN Partners
+# Availability of DELPH-IN Tools for Online Demos, Modes of Cooperation among the DELPH-IN Partners, Dissemination
 
 Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit)
 
 Scribe: [UlrichSchaefer](UlrichSchaefer)
 
-Thu 23, Aug 1135-1300
+Thu, 23 Aug 1135-1300
 
 ### Tools for Online Demos
 
