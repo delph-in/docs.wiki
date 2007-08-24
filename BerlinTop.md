@@ -216,7 +216,7 @@ Proposed discussion topics:
 | 10:00-11:00 | MRS and the removal of messages                                              | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
 | 11:00-11:30 | Coffee break                                                                 |                                                                                         |
 | 11:30-12:00 | \[<http://wiki.delph-in.net/moin/BerlinMT> Machine Translation in DELPH-IN\] | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
-| 12:00-12:30 | Business Meeting                                                             |                                                                                         |
+| 12:00-12:30 | \[<http://wiki.delph-in.net/moin/BerlinBusinessMeeting> Business Meeting\]   |                                                                                         |
 | 12:30-13:00 | Closing Remarks                                                              |                                                                                         |
 
 # Related Pages
