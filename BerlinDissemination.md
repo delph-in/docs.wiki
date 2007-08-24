@@ -42,7 +42,7 @@ Thu 23, Aug 1135-1300
 
     -   AC: display sub-FS under paths
 
-    -   AC/LH/OE: not only hiding/showing sub-FSes, but also displaying
+    -   AC/LH/Oe: not only hiding/showing sub-FSes, but also displaying
         differently
 
     -   Oe: XSLT stylesheets to display in browser (HTML)
@@ -50,10 +50,6 @@ Thu 23, Aug 1135-1300
     -   AC: TFS DTD, ISO could be implemented in LKB
 
     -   US: applet in Heart of Gold, TFS DTD in documentation
-
-    -   OE: Mori V feature structure rendering in HTML
-
-    -   YM: meant less for grammar development
 
     -   Oe: what tools do exist?
         -   \[wiki:[LkbTop](LkbTop) LKB\] (X11)
@@ -69,48 +65,52 @@ Thu 23, Aug 1135-1300
 
 ### Modes of cooperation
 
--   HU: applications
-    -   groups that are interested in / working on Information
-        Management, IE, event, relation extraction: Tokyo, Cambridge,
-        Saarbrücken, Oslo, Melbourne
--   AC: paraphrase task (as proposed before): interesting task with nice
-    properties:
+-   HU: Common applications
+    -   groups that are interested in / working on information
+        management, information extraction, event and relation
+        extraction: Tokyo, Cambridge, Saarbrücken, Oslo, Melbourne
+-   AC: paraphrase task (as proposed in the session before): interesting
+    task with nice properties:
     -   take existing machinery to showcase (using parser + generator +
         some simple idioms)
     -   types of phenomena in paraphrasing (example): light verbs
     -   demo system: type in sentences, let system paraphrase, let
-        people judge whether OK or not to get data
+        people judge whether OK or not to get training data
     -   set as common task?
-    -   IE in chemistry/medical domain too special as common task
+    -   information extraction in chemistry/medical domain is too
+        special as common task
 -   HU currently event/relation detection corpus-based
--   if with deep processing: make sure that it works with paraphrasing
--   paraphrasing as support for MT
+    -   if with deep processing: make sure that it works with
+        paraphrasing
+    -   paraphrasing as support for MT
 -   AC: learning paraphrase is learning semantic equivalences
--   also in grammar, style checking
--   JC: text to text paraphrasing, summarization, compression as generic
-    applications, too generic?
--   AC: rewrite rules; learn or hand-write
--   HU: entailment
+    -   also in grammar, style checking
+    -   JC: text to text paraphrasing, summarization, compression as
+        generic applications, maybe too generic?
+    -   AC: rewrite rules; learn or hand-write
+    -   HU: semantic entailment is also related
 -   HU, AC: DELPH-IN as forum for seeing which groups are interested
--   learn about preferences of the groups (e.g. dialogue)
--   interest in dialogue, question answering: Lisbon, Saarbrücken,
-    Trondheim
--   Oe: research interest (also) depend on funding opportunities
--   DELPH-IN goal: get funding (depends on whether application-oriented
-    or scientific vision)
--   HU: DELPH-IN as a whole did not and (because of missing formal
-    frame) can not get funding (compared to ACE, CLEF), but groups
-    individually got funding with the help of DELPH-IN in background,
-    e.g. lisbon, saarbrücken (PIRE)
--   gain reputation and credibility
--   bilateral grants (NSF, BMBF) possible within DELPH-IN partners
--   AC: what could DELPH-IN do specifically to help people get funding?
+    -   learn about preferences of the groups (e.g. dialogue)
+    -   interest in dialogue, question answering: Lisbon, Saarbrücken,
+        Trondheim
+    -   Oe: research interest (also) depends on funding opportunities
+-   Discussion on funding
+    -   DELPH-IN goal: get funding (depends on whether
+        application-oriented or scientific vision)
+    -   HU: DELPH-IN as a whole did not and (because of missing formal
+        frame) can not get funding (compared to ACE, CLEF), but groups
+        individually got funding with the help of DELPH-IN in
+        background, e.g. Lisbon (national), Saarbrücken (PIRE)
+    -   gain reputation and credibility
+    -   bilateral grants (NSF, BMBF) possible within DELPH-IN partners
+    -   AC: what could DELPH-IN do specifically to help people get
+        funding?
 
 ### Dissemination
 
--   HU:
+-   HU: various ways of dissemination to increase DELPH-IN visibility
     -   common evaluation tasks
-    -   connection with (larger) companies, SME
+    -   connection with both large companies and SMEs
     -   visibility at international conferences (thank DELPH-IN in
         papers)
 -   AC:
