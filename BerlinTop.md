@@ -195,29 +195,29 @@ latest developments and decisions.
 
 Proposed discussion topics:
 
-|             |                                                                                                                                                                                                                  |                                                                                                                    |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| 9:30-11:00  | \[<http://www.coli.uni-saarland.de/~kordoni/DELPH-IN-BERLIN.ppt> Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination\] | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni)                                    |
-| 11:00-11:30 | Coffee break                                                                                                                                                                                                     |                                                                                                                    |
-| 11:30-12:30 | \[wiki:[BerlinDissemination](BerlinDissemination) Availability of DELPH-IN Tools for Online Demos / Dissemination / Modes of cooperation among the DELPH-IN Partners\]                                           | Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit), Scribe: [UlrichSchaefer](UlrichSchaefer) |
-|             |                                                                                                                                                                                                                  |                                                                                                                    |
-| 12:30-14:00 | Lunch break                                                                                                                                                                                                      |                                                                                                                    |
-|             |                                                                                                                                                                                                                  |                                                                                                                    |
-| 14:00-16:00 | \["Across Framework Evaluation Metrics"\]                                                                                                                                                                        | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)                                     |
-| 16:00-16:30 | Coffee break                                                                                                                                                                                                     |                                                                                                                    |
+|             |                                                                                                                                                                                           |                                                                                                                    |
+|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| 9:30-11:00  | \[wiki:[BerlinFrontiers](BerlinFrontiers) Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination\] | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni)                                    |
+| 11:00-11:30 | Coffee break                                                                                                                                                                              |                                                                                                                    |
+| 11:30-12:30 | \[wiki:[BerlinDissemination](BerlinDissemination) Availability of DELPH-IN Tools for Online Demos / Dissemination / Modes of cooperation among the DELPH-IN Partners\]                    | Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit), Scribe: [UlrichSchaefer](UlrichSchaefer) |
+|             |                                                                                                                                                                                           |                                                                                                                    |
+| 12:30-14:00 | Lunch break                                                                                                                                                                               |                                                                                                                    |
+|             |                                                                                                                                                                                           |                                                                                                                    |
+| 14:00-16:00 | \["Across Framework Evaluation Metrics"\]                                                                                                                                                 | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)                                     |
+| 16:00-16:30 | Coffee break                                                                                                                                                                              |                                                                                                                    |
 
 ### Friday, August 24
 
 Proposed discussion topics:
 
-|             |                                                                              |                                                                                         |
-|-------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| 9:30-10:00  | HPSG Processing Strategies                                                   | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
-| 10:00-11:00 | MRS and the removal of messages                                              | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
-| 11:00-11:30 | Coffee break                                                                 |                                                                                         |
-| 11:30-12:00 | \[<http://wiki.delph-in.net/moin/BerlinMT> Machine Translation in DELPH-IN\] | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
-| 12:00-12:30 | \[<http://wiki.delph-in.net/moin/BerlinBusinessMeeting> Business Meeting\]   |                                                                                         |
-| 12:30-13:00 | Closing Remarks                                                              |                                                                                         |
+|             |                                                                          |                                                                                         |
+|-------------|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| 9:30-10:00  | \[wiki:[BerlinProcessing](BerlinProcessing) HPSG Processing Strategies\] | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
+| 10:00-11:00 | MRS and the removal of messages                                          | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
+| 11:00-11:30 | Coffee break                                                             |                                                                                         |
+| 11:30-12:00 | \[wiki:BerlinMT Machine Translation in DELPH-IN\]                        | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
+| 12:00-12:30 | \[wiki:[BerlinBusinessMeeting](BerlinBusinessMeeting) Business Meeting\] |                                                                                         |
+| 12:30-13:00 | Closing Remarks                                                          |                                                                                         |
 
 # Related Pages
 
@@ -226,5 +226,3 @@ Proposed discussion topics:
 -   [BerlinTopics](BerlinTopics)
 
 -   [BerlinPhotos](BerlinPhotos) (photos taken during the summit)
-
--   Discussion: [BerlinFrontiers](BerlinFrontiers)
