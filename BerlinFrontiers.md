@@ -1,6 +1,12 @@
-Discussion -- Pushing the Frontiers: Expanding our research to new
-languages and applications and setting new research goals - Strategies
-for Dissemination (Moderator: [HansUszoreit](/HansUszoreit))
+# Discussion: Pushing the Frontiers, Strategies for Dissemination
+
+## Expanding our research to new languages and applications and setting new research goals
+
+Moderator: [HansUszoreit](/HansUszoreit) Scribe:
+[ValiaKordoni](ValiaKordoni)
+
+\[<http://www.coli.uni-saarland.de/~kordoni/DELPH-IN-BERLIN.ppt>
+slides\]
 
 Shared tasks and resources:
 
