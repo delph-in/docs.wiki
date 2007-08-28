@@ -40,3 +40,16 @@ V is a predicate argument (VP or S).
 MOD is the predicate modified by an adverb.
 
 This information can also be found in Documentation/transitivity.
+
+# Other Sources of Information about Japanese Verb Subcategorization
+
+-   LCS - Takeuchi and Inui have quite a few verbs classified using LCS
+    -   \[<http://cl.it.okayama-u.ac.jp/rsc/lcs/>\]
+-   Japanese frame-net: few verbs with very detailed info
+    -   \[<http://jfn.st.hc.keio.ac.jp/>\]
+-   Japanese Semantic Roles
+    -   \[<http://www2.nict.go.jp/x/x161/en/research_project/project004.html>\]
+-   Automactially constructed case frames:
+    -   \[<http://nlp.kuee.kyoto-u.ac.jp/nl-resource/caseframe.html>\]
+-   日本語構文辞典 (日本語語彙大系)
+    -   \[<http://www.kecl.ntt.co.jp/mtg/resources/GoiTaikei/>\]
