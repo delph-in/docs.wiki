@@ -12,10 +12,10 @@ Summit in July 2008 in conjunction to \[<http://www.cil18.org> 18th
 CIL\] (Seoul 2008)
 
 -- The suggestion from Francis Bond is to have the next DELPH-IN Summit
-in conjunction to HPSG 2008 in Kyoto
+in conjunction with HPSG 2008 in Kyoto
 
 -- Other possible events that the Summit can be collocated with: COLING
-2008 (Manchester), ACL 2008 (Ohio)
+2008 (18-22 August, Manchester), ACL 2008 (June 15-20, Ohio)
 
 -- General question(s):
 
