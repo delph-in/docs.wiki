@@ -1,3 +1,6 @@
+-   **AUG-07** The \[wiki:[BerlinTop](BerlinTop) Third Annual DELPH-IN
+    Meeting\] was held in Berlin, Germany.
+
 -   **JUN-06** The \[wiki:[FeforTop](FeforTop) Second Annual DELPH-IN
     Meeting\] was held in Fefor, Norway.
 
