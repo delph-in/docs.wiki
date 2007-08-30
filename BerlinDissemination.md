@@ -120,7 +120,8 @@ Thu, 23 Aug 1135-1300
     -   automatically gather DELPH-IN-related bibliography data from
         member web pages?
     -   official maintainer of DELPH-IN web page?
-    -   Oe: facelift, wikify
+    -   Oe: facelift, content management system?, distributed
+        responsibility?
     -   Google visibility: PARGRAM vs. DELPH-IN
     -   web page: color scheme, content, news, publications
     -   cf. Fefor 2006 discussion ...
