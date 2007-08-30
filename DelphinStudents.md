@@ -2,8 +2,9 @@
 
 Students working with DELPH-IN tools, or in DELPH-IN related research
 
-|                  |                         |                      |                                                    |                                                |
-|------------------|-------------------------|----------------------|----------------------------------------------------|------------------------------------------------|
-| Name             | Affiliation             | Stage of Research    | Topic/Field/Focus                                  | Link                                           |
-| Rebecca Dridan   | Saarland University     | started PhD Oct 2006 | Integrating deep and shallow NLP tools, evaluation | \[<http://www.dridan.com/research> Home Page\] |
-| Richard Bergmair | University of Cambridge | started PhD Oct 2006 | Robust Textual Inference with RMRS                 | \[<http://richard.bergmair.eu/> Home Page\]    |
+|                  |                          |                      |                                                                                          |                                                     |
+|------------------|--------------------------|----------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------|
+| Name             | Affiliation              | Stage of Research    | Topic/Field/Focus                                                                        | Link                                                |
+| Rebecca Dridan   | Saarland University      | started PhD Oct 2006 | Integrating deep and shallow NLP tools, evaluation                                       | \[<http://www.dridan.com/research> Home Page\]      |
+| Richard Bergmair | University of Cambridge  | started PhD Oct 2006 | Robust Textual Inference with RMRS                                                       | \[<http://richard.bergmair.eu/> Home Page\]         |
+| Scott Drellishak | University of Washington | started PhD Jan 2005 | \[<http://wiki.delph-in.net/moin/MatrixTop> The Grammar Matrix\] and linguistic typology | \[<http://students.washington.edu/sfd/> Home Page\] |
