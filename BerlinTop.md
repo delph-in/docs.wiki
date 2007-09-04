@@ -165,7 +165,7 @@ latest developments and decisions.
 | 15:00-15:30 | Swedish grammars and MT: status report                                                                                                                    | [SaraStymne](SaraStymne)                  |
 | 15:30-16:30 | Break-out session + Coffee break at 16:00                                                                                                                 |                                           |
 | 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                                                                                   | [MichaelJellinghaus](/MichaelJellinghaus) |
-| 17:00-17:30 | LXGram: status report and the handling of language variants                                                                                               | [FranciscoCosta](FranciscoCosta)          |
+| 17:00-17:30 | \[<http://nlx.di.fc.ul.pt/2007DelphinBerlinLxgram.ppt> LXGram: status report\]                                                                            | [FranciscoCosta](FranciscoCosta)          |
 | 17:30-18:30 | Parallel Demos of                                                                                                                                         |                                           |
 |             | a\. Norsource: Norwegian-Japanese MT System + Norsource compound analyser and deep test suite format                                                      | [LarsHellan](/LarsHellan)                 |
 |             | b\. University of Washington 10x10 MT System                                                                                                              | [ScottDrellishak](ScottDrellishak)        |
