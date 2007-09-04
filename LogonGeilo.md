@@ -25,21 +25,21 @@ perspectives for further hybridization of MT approaches and our views on
 the utility (if any) of \`deep' NLP paradigms in general. Guests will be
 invited to contribute presentations on their own work and visions.
 
--   |                    |         |                       |               |
-    |:------------------:|:-------:|:---------------------:|:-------------:|
-    | *Wedneday, June 6* |         |                       |               |
-    |     **Start**      | **End** |       **Topic**       | **Presenter** |
-    |       12:30        |  13:30  |         Lunch         |               |
-    |       13:30        |  15:30  | Chapter Harmonization |     *all*     |
-    |       15:30        |  16:00  |        Coffee         |               |
-    |       16:00        |  18:00  | Chapter Harmonization |     *all*     |
-    |       19:30        |         |        Dinner         |               |
+-   |                    |         |                                                                                   |               |
+    |:------------------:|:-------:|:---------------------------------------------------------------------------------:|:-------------:|
+    | *Wedneday, June 6* |         |                                                                                   |               |
+    |     **Start**      | **End** |                                     **Topic**                                     | **Presenter** |
+    |       12:30        |  13:30  |                                       Lunch                                       |               |
+    |       13:30        |  15:30  |                               Chapter Harmonization                               |     *all*     |
+    |       15:30        |  16:00  |                                      Coffee                                       |               |
+    |       16:00        |  18:00  | \[<http://share.emmtee.net/pub/bscw.cgi/d64412/book.pdf> Chapter Harmonization \] |     *all*     |
+    |       19:30        |         |                                      Dinner                                       |               |
 
     |                    |         |                                                                                                                            |                                                                              |
     |:------------------:|:-------:|:--------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|
     | *Thursday, June 7* |         |                                                                                                                            |                                                                              |
     |     **Start**      | **End** |                                                         **Topic**                                                          |                                **Presenter**                                 |
-    |       09:30        |  10:00  |                                                   Welcome & Introduction                                                   |                               Jan Tore Lønning                               |
+    |       09:30        |  10:00  |                    \[<http://share.emmtee.net/pub/bscw.cgi/d64416/welcome.pdf> Welcome & Introduction\]                    |                               Jan Tore Lønning                               |
     |       10:00        |  11:00  |               \[<http://share.emmtee.net/pub/bscw.cgi/d64124/overview.pdf> The LOGON Demonstrator: Summary\]               |                                Stephan Oepen                                 |
     |       11:00        |  11:30  |                                                           Coffee                                                           |                                                                              |
     |       11:30        |  12:30  |                                                Black-Box Evaluation Results                                                |           Torbjørn Nordgård, Janne Bondi Johannessen, Lars Nygaard           |
