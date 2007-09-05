@@ -34,3 +34,27 @@ Important (for various reasons) that everyone can do well, by some
 measurement, on the test set. (Or else no one will use it)
 
 ##### WSJ
+
+Advantage: Comparison with other results, particularly
+[DepBank](/DepBank) (from sec 23)
+
+Disadvantage: We can't parse it at the moment. A suggestion was made to
+modify the sentences to parsable form to get the 'correct' analyses, but
+there were concerns that we would be then contaminating it against
+future use.
+
+Suggestion: Use section 0, which is always used for development. We
+should still be able to get comparisons with other systems, without
+making future use of sec 23 impossible.
+
+##### QA data
+
+It was suggested that it would be good to have QA (and other application
+specific?) data in any new gold standard we develop, since the Penn
+Treebank contains very few questions.
+
+##### Wikipedia
+
+Stephan: "parsing Wikipedia has a certain sex appeal"
+
+Proposal to parse a selection of Wikipedia. We can select domains
