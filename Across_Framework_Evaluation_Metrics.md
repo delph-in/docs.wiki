@@ -43,6 +43,10 @@ modify the sentences to parsable form to get the 'correct' analyses, but
 there were concerns that we would be then contaminating it against
 future use.
 
+Recent thesis describes mappings between RMRS and PropBank, VerbNet and
+FrameNet: \[<http://www.informatik.uni-freiburg.de/~roa/thesis.pdf>
+Sergio Roa's Masters Thesis\]
+
 Suggestion: Use section 0, which is always used for development. We
 should still be able to get comparisons with other systems, without
 making future use of sec 23 impossible.
@@ -73,3 +77,47 @@ Advantages:
 Disadvantage:
 
 -   Bad punctuation a big problem.
+
+#### Gold Standard Annotation
+
+-   We need different levels of annotation. Perhaps a way to incorporate
+    competing analyses (of, for example, co-ordination), so a user of
+    the gold standard can select the analyses they agree with.
+-   Can we get an annotation format that is general across languages?
+    Should we try?
+-   Use semantics as a common ground
+-   What is annotated should possibly be decided after (or while) the
+    common analysis base is being decided. (ie after we have the gold
+    standard parses, in their native formats, for each formalism)
+
+##### PropBank and FrameNet
+
+Can these resources be used? Using the PropBank annotations would be
+very fiddly, since the role designations are fairly arbitrary. Maybe
+worth looking at annotation formats from these resources?
+
+Recent thesis on mapping from RMRS to PropBank, VerbNet and FrameNet:
+\[<http://www.informatik.uni-freiburg.de/~roa/thesis.pdf> Sergio Roa's
+Master's thesis\]
+
+An off-topic (for this session) suggestion that parsing the FrameNet
+example sentences would be worth considering.
+
+### Generation
+
+What do we evaluate? At least from the ERG, realisation should be
+trivial and the difficult bit is coming up with the input to the
+generator.
+
+Producing input from the parser creates a circular evaluation, but what
+else do you use? How specific do you make it?
+
+Perhaps the earlier discussed paraphrase task is a good way to start
+evaluating generation?
+
+### Conclusion
+
+Although there seemed to be agreement that we should try and produce
+data sets (from WSJ sec 0, Wikipedia and maybe some TREC question sets),
+and get gold standard treebanks from DELPH-IN HPSG, Tokyo HPSG, CCG and
+Rasp at least, there were no concrete action points decided on....
