@@ -35,8 +35,8 @@ measurement, on the test set. (Or else no one will use it)
 
 ##### WSJ
 
-Advantage: Comparison with other results, particularly
-[DepBank](/DepBank) (from sec 23)
+Advantage: Comparison with other results, particularly DepBank (from sec
+23)
 
 Disadvantage: We can't parse it at the moment. A suggestion was made to
 modify the sentences to parsable form to get the 'correct' analyses, but
@@ -57,4 +57,19 @@ Treebank contains very few questions.
 
 Stephan: "parsing Wikipedia has a certain sex appeal"
 
-Proposal to parse a selection of Wikipedia. We can select domains
+Proposal to parse a selection of Wikipedia.
+
+Advantages:
+
+-   We can select domains according to our needs (lexical coverage,
+    multiple domains).
+-   Sentences are generally shorter.
+-   Difficult terms are often links and so can be identified for
+    pre-processing (or ignoring).
+-   If a sentence is unparseable, we can fix it...
+-   Potential for comparable corpora, through the different languages
+    links
+
+Disadvantage:
+
+-   Bad punctuation a big problem.
