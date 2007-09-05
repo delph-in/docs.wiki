@@ -1,7 +1,9 @@
 Minutes from the Across Framework Evaluation Metrics discussion on
 23/08/07.
 
-Intro: slides
+Intro:
+\[<http://www.coli.uni-saarland.de/~rdrid/delphinsummit/DELPH-INevaluation.ppt>
+Yusuke Miyao's slides\]
 
 ### Parse Evaluation
 
