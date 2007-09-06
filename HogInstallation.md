@@ -4,8 +4,7 @@ Here are some note about installing the HoG on different distributions.
 
 ### ChaSen
 
-You must have [ChaSen](/ChaSen) installed, and it must use the IPA
-dictionaries.
+You must have ChaSen installed, and it must use the IPA dictionaries.
 
 You then configure the path names in hog/conf/ja/chasen.cfg.
 
@@ -26,6 +25,6 @@ And in hog/components/sprout/Project:
 
 #### Debian/Ubuntu
 
-How to get [ChaSen](/ChaSen):
+How to get ChaSen:
 
     sudo apt-get install chasen ipadic
