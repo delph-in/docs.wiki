@@ -42,9 +42,15 @@ documentation available at [JacyDoc](JacyDoc).
 
 # Download and Licensing
 
-Regular snapshots of all grammar source files are made available for
-\[<http://www.delph-in.net/jacy/japanese.tar.gz> download\] (version of
-2005-12-21).
+The grammar sources are available under \[<http://jacy.opendfki.de>
+jacy.opendfki.de\].
+
+Use
+
+    svn checkout https://jacy.opendfki.de/repos
+
+to get the source tree (append /trunk for only the current stable
+version).
 
 The following license applies to the JACY grammar:
 
