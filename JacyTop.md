@@ -27,14 +27,21 @@ contributions came from [EmilyBender](EmilyBender) (University of
 Washington), especially concerning the MRS construction and numeral
 expressions. [StephanOepen](StephanOepen) (Universitetet i Oslo & CSLI
 Stanford) contributed support on the grammar development environment,
-Japanese font encodings and inclusion of [ChaSen](/ChaSen). Ulrich
-Callmeier (acrolinx GmbH) contributed the requirements for letting the
-grammar run on his fast and efficient PET system. Akira Ohtani,
-[ChikaraHashimoto](ChikaraHashimoto) (Kyoto University),
-[FrancisBond](FrancisBond), Sanae Fujita, Shigeko Nariyama and Takaaki
-Tanaka (NTT Communication Science Laboratories - Machine Translation
-Research Group) contributed grammar extensions, especially for verbal
-compounds and relative sentence constructions, and many lexicon entries.
+Japanese font encodings and inclusion of \[<http://chasen.naist.jp>
+[ChaSen](/ChaSen)\]. Ulrich Callmeier (acrolinx GmbH) contributed the
+requirements for letting the grammar run on his fast and efficient PET
+system. Akira Ohtani, [ChikaraHashimoto](ChikaraHashimoto) (Kyoto
+University), [FrancisBond](FrancisBond), Sanae Fujita, Shigeko Nariyama
+and Takaaki Tanaka (NTT Communication Science Laboratories - Machine
+Translation Research Group) contributed grammar extensions, especially
+for verbal compounds and relative sentence constructions, and many
+lexicon entries. [UlrichSchaefer](UlrichSchaefer) integrated
+\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\], Japanese Named Entity
+Recognition via \[<http://sprout.dfki.de> SProUT\] and
+\[<http://wiki.delph-in.net/moin/PetTop> PET\] with the Jacy grammar
+into the \[<http://heartofgold.dfki.de> Heart of Gold\] middleware for
+robust parsing of Japanese text, adding automatic translations of
+Chasen's EUC-JP byte offsets to Unicode character counts.
 
 A presentation explaining grammar fundamentals can be downloaded
 (<http://www.delph-in.net/jacy/jacy.pdf>). There is some on-line
@@ -107,8 +114,8 @@ This is needed for running the JACY grammar :
 -   The LKB grammar development system (You will find detailed
     installation instructions there)
 
--   The [ChaSen](/ChaSen) morphological analyzer (You will find detailed
-    installation instructions there) (<http://chasen.aist-nara.ac.jp>)
+-   The \[<http://chasen.naist.jp> [ChaSen](/ChaSen)\] morphological
+    analyzer (You will find detailed installation instructions there)
 
 Although the lkb will run standalone, there are problems with Japanese
 input. The recommended way to run it is from inside emacs, using the eli
@@ -174,7 +181,7 @@ sentences at some stage. This can be done during import.
     variable \_after\_ using the destructive nreverse() on it :-{), you
     will notice that (i) imports from text files are much slower
     and (ii)
-    Browse -- Test Items' will show ChaSen word counts for the i-length'
+    Browse -- Test Items' will show \[http://chasen.naist.jp ChaSen\] word counts for the i-length'
     field.
 
 Note that because the import can now take actual time (half a second per
@@ -206,7 +213,7 @@ following the instructions at
 <http://www.coli.uni-sb.de/pet/documentation.php3>.
 
 You need to segment the Japanese, for example by preprocessing with
-chasen:
+\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\]:
 
 &gt; chasen -F"%m " \| cheap \~/japanese/japanese.grm
 
