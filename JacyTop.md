@@ -49,7 +49,7 @@ documentation available at [JacyDoc](JacyDoc).
 
 # Download and Licensing
 
-The grammar sources are available under \[<http://jacy.opendfki.de>
+The grammar sources are available at \[<http://jacy.opendfki.de>
 jacy.opendfki.de\].
 
 Use
