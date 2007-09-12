@@ -54,10 +54,10 @@ jacy.opendfki.de\].
 
 Use
 
-    svn checkout https://jacy.opendfki.de/repos
+    svn checkout https://jacy.opendfki.de/repos/trunk jacy
 
-to get the source tree (append /trunk for only the current stable
-version).
+This checks out the current stable version (trunk) to the local
+directory jacy.
 
 The following license applies to the JACY grammar:
 
