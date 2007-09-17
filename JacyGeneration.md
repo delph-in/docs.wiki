@@ -108,23 +108,6 @@ Note that this is a list of lex-ids, not predicate names.
 
 ## Fixup MRS (mrsglobals.lsp)
 
-## Fixup MRS (mrsglobals.lsp)
-
-    ;;; Filter out uninformative information on the MRS attributes
-    ;;; This will probably change soon
-    (setf %mrs-extras-filter%
-      (list
-       (cons (mrs::vsym "SORT") (mrs::vsym "semsort"))
-       (cons (mrs::vsym "E.ASPECT") (mrs::vsym "aspect"))
-       (cons (mrs::vsym "E.PASS") (mrs::vsym "bool"))))
-
-    ;;; Fix defaults for unspecified attributes
-    (defparameter %mrs-extras-defaults%
-      (list
-       (list (vsym "E")
-             (cons (vsym "E.ASPECT") (vsym "default_aspect"))
-             (cons (vsym "E.PASS") (vsym "-")))))
-
 ## Reload generation rules without reindexing
 
 This is useful when you are debugging.
