@@ -166,10 +166,24 @@ flop can find them:
 
 # Apache Xerces XML Parser
 
-In addition to the above, the *main* branch of PET requires also the
-Apache Xerces XML Parser to compile the cheap parser.
+In addition to the above, the \[<http://xerces.apache.org/xerces-c/>
+Apache Xerces\] XML Parser may be required to compile the cheap parser,
+in case PiC or SMAF support (i.e. XML-formatted input to the parser) is
+to be compiled in.
 
-For Debian-based distributions, the following installs the libraries:
+Building and installing Xerces from source is reasonably
+straightforward, much like for ICU and ECL (if in doubt, see the
+detailed instructions on the \[<http://xerces.apache.org/xerces-c/>
+Apache Xerces\] site). The following example should work on reasonably
+modern Linux installations, assuming the current working directory is
+the top of the Xerces source tree:
+
+      export XERCESCROOT=`pwd`
+      cd src/xercesc
+      ./runConfigure -plinux -cgcc -xg++ -minmem -nsocket -tnative -rpthread
+
+Precompiled packages are available for most distributions. For
+Debian-based distributions, the following installs the libraries:
 
       sudo apt-get install libxerces26-dev
 
