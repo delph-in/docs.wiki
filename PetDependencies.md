@@ -180,7 +180,9 @@ the top of the Xerces source tree:
 
       export XERCESCROOT=`pwd`
       cd src/xercesc
-      ./runConfigure -plinux -cgcc -xg++ -minmem -nsocket -tnative -rpthread
+      ./runConfigure -P/lingo/local -plinux -cgcc -xg++ -minmem -nsocket -tnative -rpthread
+      make
+      make install
 
 Precompiled packages are available for most distributions. For
 Debian-based distributions, the following installs the libraries:
