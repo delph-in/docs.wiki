@@ -66,7 +66,7 @@ derive the surface form sleeps. from the underlying stem sleep by virtue
 of chaining the *punct\_period\_rule* and
 *third\_sg\_fin\_verb\_infl\_rule* lexical rules.
 
-Other, optional elements of the analysis entity are *probability* and
+Other, optional attributes of the analysis entity are *probability* and
 *tag* to encode PoS tagger output, but in the current LKB back-end
 processing these remain unused.
 
