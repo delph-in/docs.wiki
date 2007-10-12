@@ -18,9 +18,11 @@ grammar that can be used as the basis for the development of further
 grammars.
 
 Current development is mainly being done by [FrancisBond](FrancisBond)
-at \[<http://www2.nict.go.jp/x/x161/en/index.html> NiCT\], with help
-from Takayuki Kuribayashi and Chikara Hashimoto. We plan to commit a new
-major release sometime in 2007-04.
+(\[<http://www2.nict.go.jp/x/x161/en/index.html> NiCT\]), with help from
+Takayuki Kuribayashi and Chikara Hashimoto
+(\[<http://www.eie.yz.yamagata-u.ac.jp/i/english/hashimoto.html>
+Yamagata University\]). We plan to commit a new major release sometime
+in 2007-04.
 
 Melanie Siegel is the original principal JACY developer. Major
 contributions came from [EmilyBender](EmilyBender) (University of
@@ -30,14 +32,14 @@ Stanford) contributed support on the grammar development environment,
 Japanese font encodings and inclusion of \[<http://chasen.naist.jp>
 [ChaSen](/ChaSen)\]. Ulrich Callmeier (acrolinx GmbH) contributed the
 requirements for letting the grammar run on his fast and efficient PET
-system. Akira Ohtani, [ChikaraHashimoto](ChikaraHashimoto) (Kyoto
-University), [FrancisBond](FrancisBond), Sanae Fujita, Shigeko Nariyama
-and Takaaki Tanaka (NTT Communication Science Laboratories - Machine
-Translation Research Group) contributed grammar extensions, especially
-for verbal compounds and relative sentence constructions, and many
-lexicon entries. [UlrichSchaefer](UlrichSchaefer) integrated
-\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\], Japanese Named Entity
-Recognition via \[<http://sprout.dfki.de> SProUT\] and
+system. Akira Ohtani, [ChikaraHashimoto](ChikaraHashimoto),
+[FrancisBond](FrancisBond), Sanae Fujita, Shigeko Nariyama and Takaaki
+Tanaka (NTT Communication Science Laboratories - Machine Translation
+Research Group) contributed grammar extensions, especially for verbal
+compounds and relative sentence constructions, and many lexicon entries.
+[UlrichSchaefer](UlrichSchaefer) integrated \[<http://chasen.naist.jp>
+[ChaSen](/ChaSen)\], Japanese Named Entity Recognition via
+\[<http://sprout.dfki.de> SProUT\] and
 \[<http://wiki.delph-in.net/moin/PetTop> PET\] with the Jacy grammar
 into the \[<http://heartofgold.dfki.de> Heart of Gold\] middleware for
 robust parsing of Japanese text, adding automatic translations of
