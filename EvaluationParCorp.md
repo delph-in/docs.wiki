@@ -8,17 +8,17 @@ to link to their collected texts, and provide basic description of the
 data.
 
 |                    |                    |             |           |
-|--------------------|--------------------|:-----------:|-----------|
+|--------------------|:------------------:|:-----------:|-----------|
 | Language           | Participant Group  | Description | Data Link |
-| Catalan (ca)       | Barcelona          |             | TBA       |
-| Chinese (zh)       | Saarbrücken        |             | TBA       |
-| English (en)       | Stanford/Oslo      |             | TBA       |
-| French (fr)        | Toulouse           |             | TBA       |
-| German (de)        | Saarbrücken        |             | TBA       |
+| Catalan (ca)       |     Barcelona      |             | TBA       |
+| Chinese (zh)       |    Saarbrücken     |             | TBA       |
+| English (en)       |   Stanford/Oslo    |             | TBA       |
+| French (fr)        |      Toulouse      |             | TBA       |
+| German (de)        |    Saarbrücken     |             | TBA       |
 | Greek, Modern (el) | Saarbrücken/Athens |             | TBA       |
-| Japanese (ja)      | Kyoto              |             | TBA       |
-| Korean (ko)        | Seoul              |             | TBA       |
-| Norwegian (no)     | Trondheim          |             | TBA       |
-| Portuguese (pt)    | Lisbon             |             | TBA       |
-| Spanish (es)       | Barcelona          |             |           |
-| Swedish (sv)       | Linköping          |             |           |
+| Japanese (ja)      |       Kyoto        |             | TBA       |
+| Korean (ko)        |       Seoul        |             | TBA       |
+| Norwegian (no)     |     Trondheim      |             | TBA       |
+| Portuguese (pt)    |       Lisbon       |             | TBA       |
+| Spanish (es)       |     Barcelona      |             | TBA       |
+| Swedish (sv)       |     Linköping      |             | TBA       |
