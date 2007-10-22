@@ -84,7 +84,8 @@ I would recommend the following criteria in looking for candidate texts:
     disambiguation, i.e. in stochastic parse selection we have reason to
     expect that it is better to train domain-specific models, assuming
     some reasonably coherent notion of domain (and genre). Hence, I
-    would recommend looking for running text.
+    would recommend looking for running text from one source or a
+    coherent set of sources.
 -   To the extent that participants are interested in applications of
     DELPH-IN technology, I find it attractive to search for a parallel
     corpus where the domain and genre potentially carry a well-defined
@@ -104,6 +105,13 @@ parallel text, and being able to process it would have obvious applied
 value. However, often (computer) manuals are not produced as direct
 translations, hence there may be limits to parallelism; plus linguistic
 variation may be somewhat restricted.
+
+Works of art, specifically ones where the copyright has expired could be
+candidate sources, e.g. *Pride and Prejudice*, although it is not
+obvious to me which translations exist (freely), and how relevant
+variation in national copyright laws would be. Also, a large number of
+free translations of the bible are available, some probably in
+contemporary language variants.
 
 My personal favorite are tourism-related texts, e.g. the materials
 produced for international events (say The Olympics or World Cup) or
