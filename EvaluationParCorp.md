@@ -107,11 +107,11 @@ translations, hence there may be limits to parallelism; plus linguistic
 variation may be somewhat restricted.
 
 Works of art, specifically ones where the copyright has expired could be
-candidate sources, e.g. *Pride and Prejudice*, although it is not
-obvious to me which translations exist (freely), and how relevant
-variation in national copyright laws would be. Also, a large number of
-free translations of the bible are available, some probably in
-contemporary language variants.
+candidate sources, e.g. *Pride and Prejudice* or *A doll's House*,
+although it is not obvious to me which translations exist (freely), and
+how relevant variation in national copyright laws would be. Also, a
+large number of free translations of the bible are available, some
+probably in contemporary language variants.
 
 My personal favorite are tourism-related texts, e.g. the materials
 produced for international events (say The Olympics or World Cup) or
