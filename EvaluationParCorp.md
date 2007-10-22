@@ -6,11 +6,11 @@ for multiple languages, in order to facilitate cross-lingual grammar
 evaluation. As a first step, participants may edit this page to link to
 their collected texts, and provide a basic description of the data
 (addressing, among other things, the source of the texts, license
-status, level of cross-lingual parallelism etc.). You are also welcomed
+status, level of cross-lingual parallelism, etc.). You are also welcome
 to contribute your ideas under the section *Individual Reflections*.
 Please bear the following time table in mind.
 
--   Raw Text Collection Deadline: **30th November, 2007**
+-   Raw Text Collection Deadline: 30th November, 2007
 
 |                    |                    |             |           |
 |--------------------|:------------------:|:-----------:|-----------|
