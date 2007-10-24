@@ -66,6 +66,26 @@ left) (AF)
 Thai version:
 <http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html>
 
+|                          |                    |                                                                                    |         |
+|--------------------------|:------------------:|------------------------------------------------------------------------------------|---------|
+| Language                 | Participant Group  | URL                                                                                | Version |
+| Catalan (ca)             |     Barcelona      | <http://www.danielclemente.com/apuntes/asai/recensio/catb.html>                    | ?       |
+| Chinese (zh) traditional |    Saarbrücken     | <http://www.linux.org.tw/CLDP/OLD/doc/Cathedral-Bazaar.html> (big5)                | 1.42    |
+| Chinese (zh) simplifiedt |    Saarbrücken     | <http://www.angeloliu.org/read-37.html>                                            | ?       |
+| English (en)             |   Stanford/Oslo    | <http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/>             | 1.57    |
+| French (fr)              |      Toulouse      | <http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html> | 1.4     |
+| German (de)              |    Saarbrücken     | <http://gnuwin.epfl.ch/articles/de/Kathedrale/>                                    | 1.45    |
+| Greek, Modern (el)       | Saarbrücken/Athens | <http://howto.hellug.gr/howto/pub/html/cathedral-bazaar.html>                      | ?       |
+| Japanese (ja)            |       Kyoto        | <http://cruel.org/freeware/cathedral.html>                                         | 1.40    |
+| Korean (ko)              |       Seoul        | <http://wiki.kldp.org/wiki.php/DocbookSgml/Cathedral-Bazaar-TRANS>                 | 1.32    |
+| Norwegian (no)           |     Trondheim      | NTNU                                                                               | TBA     |
+| Portuguese (pt)          |       Lisbon       | <http://www.geocities.com/CollegePark/Union/3590/pt-cathedral-bazaar.html>         | 1.42    |
+| Spanish (es)             |     Barcelona      | <http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-13.html>               | 1.28    |
+| Swedish (sv)             |     Linköping      | <http://home.swipnet.se/swi/KatB-se.html>                                          | 1.51    |
+
+At NiCT we also have a 201 sentence aligned subset of
+en,ko,zh,de,pt,it,fr we use for MT testing.
+
 ### Universal Declaration of Human Rights
 
 -   \- URL: <http://www.unhchr.ch/udhr/navigate/alpha.htm>
