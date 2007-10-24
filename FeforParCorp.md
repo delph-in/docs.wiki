@@ -71,7 +71,7 @@ Thai version:
 | Language                 | Participant Group  | URL                                                                                | Version |
 | Catalan (ca)             |     Barcelona      | <http://www.danielclemente.com/apuntes/asai/recensio/catb.html>                    | ?       |
 | Chinese (zh) traditional |    Saarbrücken     | <http://www.linux.org.tw/CLDP/OLD/doc/Cathedral-Bazaar.html> (big5)                | 1.42    |
-| Chinese (zh) simplifiedt |    Saarbrücken     | <http://www.angeloliu.org/read-37.html>                                            | ?       |
+| Chinese (zh) simplified  |    Saarbrücken     | <http://www.angeloliu.org/read-37.html>                                            | ?       |
 | English (en)             |   Stanford/Oslo    | <http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/>             | 1.57    |
 | French (fr)              |      Toulouse      | <http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html> | 1.4     |
 | German (de)              |    Saarbrücken     | <http://gnuwin.epfl.ch/articles/de/Kathedrale/>                                    | 1.45    |
@@ -85,6 +85,21 @@ Thai version:
 
 At NiCT we also have a 201 sentence aligned subset of
 en,ko,zh,de,pt,it,fr which we use for MT testing.
+
+Treebanking this text leads to several interesting issues with text
+cleansing: italics, embedded quotations, list numbers and so forth, that
+it would be goodto discuss more generally:
+
+1.  Treating your users as co-developers is your least-hassle route to
+    rapid code improvement and effective debugging.
+
+2.  When I expressed this opinion in his presence once, he smiled and
+    quietly repeated something he has often said: "I'm basically a very
+    lazy person who likes to get credit for things other people actually
+    do."
+
+3.  And loosely-coupled collaborations enabled by the Internet, *a la*
+    Linux, were frequent.
 
 ### Universal Declaration of Human Rights
 
