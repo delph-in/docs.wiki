@@ -84,7 +84,7 @@ Thai version:
 | Swedish (sv)             |     Linköping      | <http://home.swipnet.se/swi/KatB-se.html>                                          | 1.51    |
 
 At NiCT we also have a 201 sentence aligned subset of
-en,ko,zh,de,pt,it,fr we use for MT testing.
+en,ko,zh,de,pt,it,fr which we use for MT testing.
 
 ### Universal Declaration of Human Rights
 
