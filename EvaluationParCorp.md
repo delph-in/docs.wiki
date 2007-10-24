@@ -28,6 +28,10 @@ Please bear the following time table in mind.
 | Spanish (es)       |     Barcelona      |             | TBA       |
 | Swedish (sv)       |     Linköping      |             | TBA       |
 
+There was some discussion of this subject at Fefor in 2006:
+[FeforParCorp](FeforParCorp). This includes several candidate corpora,
+and some desiderata for chosing a text.
+
 # Individual Reflections
 
 ## Stephan Oepen
