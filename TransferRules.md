@@ -146,3 +146,7 @@ Check that its in the scope of a quantifier.
     CONTEXT.HCONS < qeq & [ LARG #h0 ] >,
       INPUT.RELS < [ PRED #pred, LBL #h0, ARG0 #x1 & x & [ NUM pl ] ],
                    [ PRED mass_noun_mark, LBL #h0, ARG0 #x1 ] >,
+
+## Limit the effort in transfer
+
+    (setf mt::*transfer-edge-limit* 1000)
