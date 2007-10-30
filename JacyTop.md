@@ -64,7 +64,7 @@ directory jacy.
 JACY is licensed under the
 \[<http://www.opensource.org/licenses/mit-license.php> MIT license\].
 
-Copyright (c) 1997-2006 Melanie Siegel, Emily Bender, Stephan Oepen
+Copyright (c) 1997-2006 Melanie Siegel, Emily Bender, Stephan Oepen;
 Copyright (c) 2007- Francis Bond, Chikara Hashimoto
 
 Maintainer: Francis Bond &lt;<bond@ieee.org>&gt;
