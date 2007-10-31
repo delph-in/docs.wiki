@@ -65,9 +65,7 @@ information.
     libraries for word order, sentential negation, yes-no questions and
     coordination.
 
--   The Grammar Matrix is unfortunately presently incompatible with the
-    PET system, until PET catches up with Matrix-inspired changes to tdl
-    as interpreted by the LKB (namely :+).
+-   PET now has :+.
 
 -   [MatrixDevTop](MatrixDevTop): Notes for Matrix developers
 
