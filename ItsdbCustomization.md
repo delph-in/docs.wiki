@@ -28,10 +28,12 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 <!-- -->
 
--   To save MRSes when you parse (recommended only if you save few
-    results: see \*tsdb-maximal-number-of-results\*)
+-   To save MRSes when you parse (or generate) (recommended only if you
+    save few results: see \*tsdb-maximal-number-of-results\*)
 
-{{{(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string") }}}
+{{{(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string") }}} \* To
+save phrase structure trees when you parse (or generate) {{{(setf
+\*tsdb-trees-hook\* "lkb::parse-tree-structure") }}}
 
 -   To save MRSes when you export (recommended for thinning exports)
 
