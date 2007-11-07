@@ -28,3 +28,5 @@
 -   "Do not try and bend the spoon. That's impossible. Instead... only
     try to realize the truth. ... Then you'll see, that it is not the
     spoon that bends, it is only yourself." --- Spoon Boy
+
+-   Recursive, adj: See "recursive"
