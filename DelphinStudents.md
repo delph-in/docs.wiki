@@ -13,3 +13,7 @@ Students working with DELPH-IN tools, or in DELPH-IN related research
 | Aurelie Herbelot                   | University of Cambridge  | started PhD Oct 2006                        | Ontology Extraction with RMRS                                                                           | \[<http://www.cl.cam.ac.uk/~ah433/> Home Page (in need of updating!)\] |
 | [FranciscoCosta](FranciscoCosta)   | University of Lisbon     | will start PhD soon                         | Recently: grammar development, integration of shallow tools                                             |                                                                        |
 | [SaraStymne](SaraStymne)           | Linköping University     | started PhD Jan 2007                        | Bilingual grammars in machine translation                                                               | \[<http://www.ida.liu.se/~sarst> Home Page\]                           |
+
+\|\| Antske Fokkens \|\| Saarland University \|\| started PhD Juin 2007
+\|\| Stochastic Disambiguation \|\|
+\[<http://www.coli.uni-saarland.de/~afokkens> Home Page\] \|\|
