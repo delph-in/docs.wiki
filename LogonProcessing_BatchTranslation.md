@@ -108,8 +108,10 @@ translations. Blocks are separated from each other by two consecutive
 newlines. Since we are running this on Unix, it is important to produce
 Unix-style linebreaks, i.e. either create the file in a Unix environment
 itself or make sure the linebreaks are ^L (linefeed) and not ^M
-(carriage return). Incidentally, we got reasonable coverage on the above
-baby test file and stellar BLEU scores.
+(carriage return). The character encoding of ASCII fan-out input files
+needs to match the default coding system of the translation system; for
+all current configurations, this is UTF-8. Incidentally, we got
+reasonable coverage on the above baby test file and stellar BLEU scores.
 
 # Fan-Out Log File Format
 
