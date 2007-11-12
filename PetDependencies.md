@@ -25,7 +25,8 @@ header-only libraries, it would suffice to put the Boost header files
 into an appropriate location were the compiler can find them.
 
 For Debian-based distributions, the following is the easiest way to
-install the required headers into a standard location:
+install the required headers into a standard location (if administrator
+privileges are available):
 
       sudo apt-get install libboost-graph-dev 
 
