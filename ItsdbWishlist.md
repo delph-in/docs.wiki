@@ -14,3 +14,10 @@ discussion.
     and give a user-friendly error message when it is out of date.
     Indeed, the fine system could even offer to update it to the current
     version.
+-   Hybrid compare\|detail and compare parses functionality: In the
+    compare\|detail window a button that would send all of the parses
+    for a particular sentence from both the (g)old and new profiles,
+    color coded so that (g)old-only, shared, and new parses could be
+    distinguished. Requires a new version of the discriminants tool that
+    does not rely on rebuilding the trees but works only from the
+    derivations as stored.
