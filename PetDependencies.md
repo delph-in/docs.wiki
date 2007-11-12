@@ -17,6 +17,22 @@ and its external dependencies to be installed into directories that are
 visible (using the same naming scheme and directory structure) on all
 hosts that are to run PET.
 
+# Boost C++ Libraries
+
+In the most recent version, PET requires the Boost C++ graph libraries
+to compile both flop' and cheap'. Since the Boost Graph libraries are
+header-only libraries, it would suffice to put the Boost header files
+into an appropriate location were the compiler can find them.
+
+For Debian-based distributions, the following is the easiest way to
+install the required headers into a standard location:
+
+      sudo apt-get install libboost-graph-dev 
+
+Boost packages are also available for most of the other distributions.
+If the package has been installed, it is usually not necessary to
+specify a path for Boost during ./configure
+
 # UniCode Support
 
 To process anything that exceeds 7-bit ASCII (which is no longer
@@ -153,16 +169,6 @@ available at \[<http://fedoraproject.org/wiki/Extras> Fedora Extra\].
 Unfortunately the package is currently compiled with "--with-cxx"
 configuration, which force the use of c++ compiler. This breaks the ecl
 for me with GCC 4.1.1.
-
-# Boost C++ Libraries
-
-In addition to the above, the *main* branch of PET requires also the
-Boost C++ libraries to compile the flop grammar preprocessor.
-
-For Debian-based distributions, the following puts the libraries where
-flop can find them:
-
-      sudo apt-get install libboost-graph-dev 
 
 # Apache Xerces XML Parser
 
