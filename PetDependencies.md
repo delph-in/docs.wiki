@@ -20,7 +20,7 @@ hosts that are to run PET.
 # Boost C++ Libraries
 
 In the most recent version, PET requires the Boost C++ graph libraries
-to compile both flop' and cheap'. Since the Boost Graph libraries are
+to compile both 'flop' and 'cheap'. Since the Boost Graph libraries are
 header-only libraries, it would suffice to put the Boost header files
 into an appropriate location were the compiler can find them.
 
