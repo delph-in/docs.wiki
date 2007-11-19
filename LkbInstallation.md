@@ -397,3 +397,7 @@ On a redhat based system you need to install something like
 
 -   openmotif-2.2.3-\*.rpm (the exact details depend on your
     distribution)
+
+For example, vinelinux 4.1 requires
+
+-   openMotif-2.2.3-0vl6.i386.rpm
