@@ -5,9 +5,9 @@ processors. A SMAF document describes a segment (generally, a sentence)
 of data packaged for input to a deep processor/parser such as the LKB or
 PET. This XML-input format is an amalgamation of ideas taken from (and
 intended to subsume) \[<http://atoll.inria.fr/perl/maf/mafhelp.html>
-MAF\], the Pet Input Chart implemented in the HoG
-system([HeartofgoldTop](HeartofgoldTop)) and the ERG, the SPPP
-([LkbSppp](LkbSppp)) mode implemented in the LKB, and
+MAF\], the Pet Input Chart used in the HoG system
+([HeartofgoldTop](HeartofgoldTop)), the SPPP ([LkbSppp](LkbSppp)) mode
+implemented in the LKB, and
 \[<http://www.cl.cam.ac.uk/~bmw20/Papers/NLPXML06-SAF.pdf> SAF\], and
 incorporates RMRS XML.
 
