@@ -45,9 +45,13 @@ into the \[<http://heartofgold.dfki.de> Heart of Gold\] middleware for
 robust parsing of Japanese text, adding automatic translations of
 Chasen's EUC-JP byte offsets to Unicode character counts.
 
-A presentation explaining grammar fundamentals can be downloaded
-(<http://www.delph-in.net/jacy/jacy.pdf>). There is some on-line
-documentation available at [JacyDoc](JacyDoc).
+-   A presentation explaining grammar fundamentals can be downloaded
+    (<http://www.delph-in.net/jacy/jacy.pdf>).
+
+-   There is some on-line documentation available at [JacyDoc](JacyDoc).
+
+-   Instructions for installation are at
+    [JacyInstallation](JacyInstallation).
 
 # Download and Licensing
 
@@ -93,150 +97,6 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. &lt;hr&gt;
 It would be nice if you'd give me a short feedback about the usage of
 the grammar. I could also offer to write email, when there is a new
 version available.
-
-# Using the Grammar
-
-Here are some slightly out of date instructions on how to install and
-run the grammar. Currently the easiest way to install it is through the
-automated installation ([LkbInstallation](LkbInstallation)) with the
-option --jacy.
-
-Thanks to Francis Bond, Stephan Oepen, Atsuko Shimada, Ulrich Callmeier
-and Yoshihiro Morimoto for helping to set these up.
-
-This is needed for running the JACY grammar :
-
--   Basic requirements: Installation of ACL6.0 with CLIM and all
-    patches, Linux installed with Japanese, Open Motif
-    (<http://www.openmotif.org>)
-
--   The LKB grammar development system (You will find detailed
-    installation instructions there)
-
--   The \[<http://chasen.naist.jp> [ChaSen](/ChaSen)\] morphological
-    analyzer (You will find detailed installation instructions there)
-
-Although the lkb will run standalone, there are problems with Japanese
-input. The recommended way to run it is from inside emacs, using the eli
-interface. Install the lkb and eli (following the instructions in
-<http://www-csli.stanford.edu/~aac/emacslkb.html>)
-
-Problems or questions concerning LKB in general can be directed to
-<lkb-bugs@csli.stanford.edu>
-
-You need to run Lisp with the EUC locale (ja\_JP.EUC-JP) and be sure
-emacs uses EUC for the process encoding in the \*common-lisp\* buffer.
-Use the .emacs.jp file here (<http://www.delph-in.net/jacy/.emacs.jp>)
-and adapt the paths. Then, your .emacs must be told that the .emacs.jp
-exists:
-
-(when (file-exists-p (concat user-home "/.emacs.jp")) (load (concat
-user-home "/.emacs.jp") nil t t))
-
-You will also need the file .clinit.cl
-(<http://www.delph-in.net/jacy/.clinit.cl>). Finally, for running \[incr
-tsdb()\] and PET on the Japanese grammar, you will need .tsdbrc
-(<http://www.delph-in.net/jacy/.tsdbrc>)
-
-Now load everything, LKB, MRS, plus \[incr tsdb()\]:
-
-Open emacs
-
-Start Lisp with M-x japanese
-
-:ld \~/src/lkb/src/general/loadup (pushnew :lkb \*features\*) (pushnew
-:mrs \*features\*) (compile-system "tsdb" :force t)
-
-Load the grammar with (read-script-file-aux "\~/japanese/lkb/ascript")
-(your path to the grammar)
-
-You can parse a sentence by typing (do-parse-tty "SENTENCE") in the
-emacs window.
-
-If you have any questions, please write an email to:
-<siegel.melanie@gmail.com>
-
-# Using JACY with \[incr tsdb()\]
-
-Install itsdb, following the instructions in the manual.
-
-The latest version of JACY and versions of itsdb later than 2003-05-20
-should work as is with Japanese.
-
-      M-x itsdb
-
-Note: Japanese test sentences should be in euc-jp.
-
-To get itsdb to count Japanese words, you need to segment the test
-sentences at some stage. This can be done during import.
-
--   if there is a \_global\_
-    preprocessing hook', \[incr tsdb()\] import will pipe everything through it and use the \_second\_ value that it returns as the i-length'
-    field; e.g. (setf \*tsdb-preprocessing-hook\*
-    "lkb::chasen-preprocess-for-pet")
-
-    will enable that hook globally, and once you use a definition of
-    this function that counts correctly (no good doing length() on a
-    variable \_after\_ using the destructive nreverse() on it :-{), you
-    will notice that (i) imports from text files are much slower
-    and (ii)
-    Browse -- Test Items' will show \[http://chasen.naist.jp ChaSen\] word counts for the i-length'
-    field.
-
-Note that because the import can now take actual time (half a second per
-item or so), the \[incr tsdb()\] progress meter should advance correctly
-during the import from text file function (this does not work on
-versions older than 2003-06),
-
-There is an example of
-user-fns.lsp' for JaCY that enables the \*tsdb-preprocessing-hook\*, when \[incr tsdb()\] is loaded \_before\_ the grammar. (You could also set this in \~/.tsdbrc\`,
-but then it would affect everything you do, no matter which grammar was
-used.)
-
-from user-fns.lsp:
-
-;;; ;;; hook for \[incr tsdb()\] to call when preprocessing input (going
-to the PET ;;; parser or when counting \`words' while import test items
-from a text file). ;;;
-
-(defun chasen-preprocess-for-pet (input)
-
-(preprocess-sentence-string input :verbose nil :posp t))
-
-\#+(or :pvm :itsdb)
-
-(setf tsdb::\*tsdb-preprocessing-hook\*
-"lkb::chasen-preprocess-for-pet") Using JACY with PET: Install PET
-following the instructions at
-
-<http://www.coli.uni-sb.de/pet/documentation.php3>.
-
-You need to segment the Japanese, for example by preprocessing with
-\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\]:
-
-&gt; chasen -F"%m " \| cheap \~/japanese/japanese.grm
-
-reading \`pet/japanese.set'...
-
-loading \`japanese.grm' (Japanese (jan-03))
-
-16674 types in 1.7 s Using JACY with itsdb and PET: Install itsdb and
-PET.
-
-You can run Japanese with a cpu defined in your .tsdbrc (substituting
-your pathnames).
-
-After starting lkb-ja and itsdb in emacs:
-
-Choose the cpu in the normal way by evaluating
-
-(tsdb::tsdb :cpu :nihongo :file t) in the \*common-lisp\* buffer:
-
-LKB(2): (tsdb::tsdb :cpu :nihongo :file t)
-
-The preprocessor calls a function defined in usr-fns.lisp that runs
-chasen on the input, the combination of "-yy" "-default-les" takes the
-output and produces default lexical types for unknown words.
 
 # References
 
