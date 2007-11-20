@@ -107,11 +107,12 @@ it would be goodto discuss more generally:
 
 The preamble (a multi paragraph sentence) is impossible, but apart from
 that it isn't too difficult, and gets some nice universal quantifiers
-and modals. It is a little short, but there are many other declarations.
-There are 365 different translations, most of excellent quality --- the
-multilinguality is the main selling point. It is freely available. There
-is a little synergy as it is the de facto standard for testing Unicode
-fonts --- it should print nicely.
+and modals. It is a little short (65 sentences), but there are many
+other declarations. There are 369 different translations (4 more than
+last year), most of excellent quality --- the multilinguality is the
+main selling point. It is freely available. There is a little synergy as
+it is the de facto standard for testing Unicode fonts --- it should
+print nicely.
 
 ## Some criteria for choosing a corpus
 
