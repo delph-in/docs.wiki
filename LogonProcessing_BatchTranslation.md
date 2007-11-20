@@ -114,10 +114,10 @@ scores.
 
 # Fan-Out Log File Format
 
-Running the batch' script, whether in --ascii\` or default mode will
-create a fan-out log file, providing detailed information about
-processing results. For each of the Norwegian sentences from the input
-file, there will be one block of lines like these:
+Running the batch script, whether in --ascii or default mode will create
+a fan-out log file, providing detailed information about processing
+results. For each of the Norwegian sentences from the input file, there
+will be one block of lines like these:
 
       [14:24:29] (10) |Vi skal møte Ask på mandag.| --- 8 (2.45|0.00:2.41 s) <:> () [0].
       |
@@ -231,6 +231,57 @@ of the reference translations, hence the oracle BLEU averages are 1.0,
 both when computed for the entire document and when averaged only for
 inputs that actually succeeded (again, these were all in this tiny
 example).
+
+# Post-Processing of Output
+
+The format used for printing candidate translations in fan-out log files
+preserves some debugging information that is useful for analysis
+purposes but should be eliminated when extracting translations for
+evaluation, i.e. for the purpose of human judgments. Specifically,
+output strings can include fragment boundaries (\|\|), omission marks
+(...), and unknown word delimiters (/ ... /). For example:
+
+      |> |Hallingskarvet and Finse || /1:50/ || 000| {0.88} <0.00> (0:0:0).
+
+or
+
+      |> |... || On || There may be a little chilly one || At this time of the year| {0.69} <0.00> (0:3:5).
+
+Post-processing of system outputs amounts to removing these marks. The
+LOGON tree includes a script to perform this task (and others). For
+example, assuming the two sample outputs above occured in a fan-out log
+file named logon.mark.07-11-18.fan, the following command can be used to
+(a) extract translations with debug information stripped and (b)
+suppress intermediate processing information, e.g. eliminate the
+detailed presentation of each fan-out branch and only show the summary
+lines: {{
+
+-   $LOGONROOT/summarize -o all logon.mark.07-11-18.fan
+
+}}
+
+The result for the two examples assumed here will be:
+
+      |> |Hallingskarvet and Finse 1:50 000| {0.88} <0.00> (0:0:0).
+
+and
+
+      |> |... On There may be a little chilly one At this time of the year| {0.69} <0.00> (0:3:5).
+
+Note that, by default, the summarize script will only show results for
+input blocks that actually succeeded in end-to-end translation. To ask
+for outputs of all blocks, including those without any translations, add
+the --all command-line option to the example invocation above. Finally,
+note the all argument to the -o option in our example, which requests
+that for each block all unique translations that were computed be
+included in the summary. To limit output to only a subset of n-best
+translations, replace all with the desired *n*, for example to only show
+the top-ranked five translations for each input block (and to also
+include blocks that failed), use: {{
+
+-   $LOGONROOT/summarize --all -o 5 logon.mark.07-11-18.fan
+
+}}
 
 # Resource Consumption
 
