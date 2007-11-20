@@ -1,8 +1,8 @@
 # Setting up Jacy
 
 Here are some incomplete and sometime out-of-date instructions on how to
-install and run the grammar. First you must install the
-\[wiki:[LkbTop](LkbTop) LKB\] or \[wiki:[PetTop](PetTop) PET\]. Note
+install and run \[wiki:[JacyTop](JacyTop) Jacy\]. First you must install
+the \[wiki:[LkbTop](LkbTop) LKB\] or \[wiki:[PetTop](PetTop) PET\]. Note
 that currently the automated installation
 ([LkbInstallation](LkbInstallation)) with the option --jacy gives an old
 version of the grammar.
