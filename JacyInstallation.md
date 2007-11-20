@@ -13,20 +13,22 @@ segementation and unknown word handling, then you must also install it.
 Although the lkb will run standalone, there are problems with Japanese
 input. The recommended way to run it is from inside emacs, using the eli
 interface. Install the lkb and eli (following the instructions in
-<http://www-csli.stanford.edu/~aac/emacslkb.html>)
-
-You should run Lisp with a UTF locale (ja\_JP.UTF-8).
+[LkbEmacs](LkbEmacs)), you can run Lisp with a UTF locale
+(ja\_JP.UTF-8), but we change it internally anyway.
 
 Now load everything, LKB, MRS, plus \[incr tsdb()\]:
 
 Open emacs
 
-Start Lisp with M-x japanese
+Start Lisp with M-x lkb for the precompiled binaries, or with M-x lisp
+if you have Allegro Common Lisp. Inside the common-lisp buffer:
 
     :ld ~/src/lkb/src/general/loadup
     (pushnew :lkb *features*)
     (pushnew :mrs *features*)
     (compile-system "tsdb" :force t)
+
+Jacy also works with Steel Bank Common Lisp (sbcl).
 
 Load the grammar with:
 
