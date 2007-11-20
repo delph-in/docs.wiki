@@ -1,10 +1,11 @@
 # Setting up Jacy
 
-Here are some instructions on how to install and run the grammar. First
-you must install the \[wiki:[LkbTop](LkbTop) LKB\] or
-\[wiki:[PetTop](PetTop) PET\]. Note that currently the automated
-installation ([LkbInstallation](LkbInstallation)) with the option --jacy
-gives an old version of the grammar.
+Here are some incomplete and sometime out-of-date instructions on how to
+install and run the grammar. First you must install the
+\[wiki:[LkbTop](LkbTop) LKB\] or \[wiki:[PetTop](PetTop) PET\]. Note
+that currently the automated installation
+([LkbInstallation](LkbInstallation)) with the option --jacy gives an old
+version of the grammar.
 
 If you want to use \[<http://chasen.naist.jp> [ChaSen](/ChaSen)\] for
 segementation and unknown word handling, then you must also install it.
