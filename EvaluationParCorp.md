@@ -144,3 +144,31 @@ often prepared and translated with great care (at great expense). The
 producers want such texts to be widely distributed, so getting
 permission should be possible. And, over time and around the world, such
 texts are produced in many source languages.
+
+## Francis Bond
+
+I would support work on multiple corpora if we can find them. If we
+can't find anything better, then let's start with the Cathedral and the
+Bazaar, it fulfills our most important requirements (multi-linguality,
+availability) even though I agree it is hard to link it to an
+application.
+
+I am afraid that finding a corpus containing all the current languages
+for which we have grammars is extremely difficult. The Opus corpus's
+approach of looking at open-source manual documentation seems to be the
+most promising, but our experience with the KDE corpus was that the
+Japanese translations were not well aligned at all, normally being one
+or two versions behind the English. Because annotation is so expensive,
+I think it would be important to look for an application whose
+documentation translations are up-to-date for most of the languages we
+want. One candidate is the Emacs tutorial emacs/etc/tutorial, which is
+about 600 sentences. It is available for most (but not all) of the
+languages we want (bg, cn, cs, de, es, en, fr, it, ja, ko, nl, pl,
+pt\_BR, ro, ru, sk, sl, sv, th, zh: missing ca, el, no, pt) translating
+it into more would be a public service. As do most such documents, it
+has a fair bit of hairy non-text.
+
+I would welcome a freely redistributable corpus of tourism-related
+texts, but am slightly skeptical of our chances of finding a collection
+including Catalan, Norwegian and Korean, even without worrying about
+licenses.
