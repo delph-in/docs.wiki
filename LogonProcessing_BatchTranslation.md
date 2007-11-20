@@ -58,7 +58,7 @@ internally, it assumes that by default the intention is to process an
 \[incr tsdb()\] skeleton. Thus, the command in the above example will
 operate on the *vei* skeleton (for which there is no ASCII fan-out input
 file, actually). To obtain the alternate way of provding input to the
-batch script, viz. process an input file in ASCII fan-out input format
+batch script, viz. process an input file in textual fan-out input format
 (see below), do the following:
 
       $LOGONROOT/batch --ascii $LOGONROOT/ntnu/data/mrs.txt
@@ -70,20 +70,20 @@ prune the fan-out space to at most *n* alternatives that, at each stage
 (i.e post-analysis and -transfer) get passed on downstream; and --suffix
 *string* will append *suffix* to the name for the newly created profile,
 e.g. when more than one run per day needs to be recorded. There actually
-is a default value for the --limit option of (currently) 10. Thus, in
-order to get full fan-out (if you think you have the cpu cycles :-), use
---limit 0. As of March 2006, the --count option is disabled due to
-issues in robust client restarts with parallelization (LOGON PR
+is a default value for the --limit option of (currently) 5. Thus, in
+order to get full fan-out (if you really think you have the cpu cycles
+:-), use --limit 0. As of March 2006, the --count option is disabled due
+to issues in robust client restarts with parallelization (LOGON PR
 itsdb/323).
 
 Note that option processing to the batch script is not very robust;
 hence, please make sure you get the option syntax exactly right.
 
-# Fan-Out ASCII Input
+# Fan-Out Textual Input
 
 When using the --ascii option to the LOGON batch script or the \[incr
 tsdb()\] *File \| Import \| Bi-Text Items* command, processing will
-first construct the target profile from an ASCII fan-out input file,
+first construct the target profile from a textual fan-out input file,
 essentially a sentence-aligned bi-text.
 
 Following is a sample input file to the batch script in --ascii mode:
@@ -162,20 +162,21 @@ will be one block of lines like these:
       |> |We must meet Abrams on Monday.| {0.55} <0.49> (0:1:0).
       |= 1:0 of 1 {100.0+0.0}; 1:0 of 1:0 {100.0 0.0}; 1:0 of 1:0 {100.0 0.0} @ 1 of 1 {100.0} <1.00 1.00|1.00 1.00>.
 
-The first line is the input sentence, followed by --- and the number of
-readings returned by the analysis grammar. The remaining numbers on that
-line are timing and memory measures; see the \[incr tsdb()\] manual.
-Subsequent lines show results from running each output, in turn, through
-downstream components, using tree-like \`branch' lines and indentation
-to indicate the flow of control. The third line states that the first
-parsing output (\# 0) had 2 transfer outputs, of which (in turn) the
-first gave rise to one generator output. Upon successfull completion of
-generation, all realizations are presented, one per line, each followed
-by various probabilistic scores and, where applicable, a sentence-level
-BLEU score against the reference translation(s). For each new branch,
-the initial number in square brackets is the elapsed real time since the
-start of translating this sentence, i.e. at time \[8.31\] we started
-transfer for the second (of a total of eight) parsing results.
+The first line is the input sentence, followed by three hyphens (---)
+and the number of readings returned by the analysis grammar. The
+remaining numbers on that line are timing and memory measures; see the
+\[incr tsdb()\] manual. Subsequent lines show results from running each
+output, in turn, through downstream components, using tree-like
+\`branch' lines and indentation to indicate the flow of control. The
+third line states that the first parsing output (\# 0) had 2 transfer
+outputs, of which (in turn) the first gave rise to one generator output.
+Upon successfull completion of generation, all realizations are
+presented, one per line, each followed by various probabilistic scores
+and, where applicable, a sentence-level BLEU score against the reference
+translation(s). For each new branch, the initial number in square
+brackets is the elapsed real time since the start of translating this
+sentence, i.e. at time \[8.31\] we started transfer for the second (of a
+total of eight) parsing results.
 
 Once all combinatorics has been explored for one input, there follows a
 block of summary lines. The first (prefixed by \|&lt; repeats the
