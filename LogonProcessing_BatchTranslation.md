@@ -26,7 +26,7 @@ translation, i.e. one parsing, transfer, and generation client each,
 plus the top-level controller. Once loaded, the client will register
 itself; e.g.
 
-      wait-for-clients(): `ld.uio.no' registered as tid <40044> [1:40].
+      wait-for-clients(): `ps.titan.uio.no' registered as tid <40044> [1:40].
 
 In order to run batch fan-out from the \[incr tsdb()\] podium, toggle
 *Process \| Switches* to *Translation* and then execute one of the
@@ -119,6 +119,49 @@ create a fan-out log file, providing detailed information about
 processing results. For each of the Norwegian sentences from the input
 file, there will be one block of lines like these:
 
+      [14:24:29] (10) |Vi skal møte Ask på mandag.| --- 8 (2.45|0.00:2.41 s) <:> () [0].
+      |
+      |-[3.28] # 0 {0.09} --- 2 (0.06|0.00:0.00 s) <:14> (832.9K 22.6M = 23.4M) [0].
+      | |
+      | |-[7.28] # 0 {-2583.76} --- 1 (0.88|0.00:0.88 s) <83:1194> {3674:1155} (7.1M 553.0M = 560.1M) [0].
+      | |   |We should meet Abrams on Monday.| {-53.87|-55.97|0.00|-4.60|-4.44} <1.00>
+      | |
+      | |-[8.16] # 1 {-2696.24} --- 1 (0.79|0.00:0.79 s) <83:1194> {3674:1155} (6.5M 505.7M = 512.2M) [0].
+      | |   |We must meet Abrams on Monday.| {-53.34|-56.58|0.00|-5.45|-5.36} <0.49>
+      |
+      |-[8.31] # 1 {0.04} --- 2 (0.06|0.00:0.00 s) <:14> (815.2K 22.4M = 23.2M) [0].
+      | |
+      | |-[10.32] # 0 {-2583.76} --- 1 (0.78|0.00:0.78 s) <83:1194> {3674:1155} (6.5M 711.0M = 717.6M) [0].
+      | |   |We should meet Abrams on Monday.| {-53.87|-55.97|0.00|-4.60|-4.44} <1.00>
+      | |
+      | |-[11.13] # 1 {-2696.24} --- 1 (0.79|0.00:0.78 s) <83:1194> {3674:1155} (6.5M 720.0M = 726.5M) [0].
+      | |   |We must meet Abrams on Monday.| {-53.34|-56.58|0.00|-5.45|-5.36} <0.49>
+      |
+      |-[11.21] # 2 {0.00} --- 1 (0.04|0.00:0.00 s) <:10> (582.4K 15.2M = 15.8M) [0].
+      | |
+      | |-[13.21] # 0 {-2583.76} --- 1 (0.78|0.00:0.78 s) <83:1194> {3674:1155} (6.5M 720.3M = 726.8M) [0].
+      | |   |We should meet Abrams on Monday.| {-53.87|-55.97|0.00|-4.60|-4.44} <1.00>
+      |
+      |-[13.31] # 3 {-0.04} --- 2 (0.06|0.00:0.00 s) <:14> (819.5K 22.6M = 23.4M) [0].
+      | |
+      | |-[13.86] # 0 {-2523.60} --- 1 (0.53|0.00:0.52 s) <75:708> {2151:692} (5.1M 461.1M = 466.3M) [0].
+      | |   |We should meet Abrams on Monday.| {-53.87|-57.16|1.60|-4.60|-4.44} <1.00>
+      | |
+      | |-[14.69] # 1 {-2633.46} --- 1 (0.52|0.00:0.51 s) <75:708> {2151:692} (5.1M 460.8M = 466.0M) [0].
+      | |   |We must meet Abrams on Monday.| {-53.34|-57.90|1.60|-5.45|-5.36} <0.49>
+      |
+      |-[14.77] # 4 {-0.05} --- 1 (0.03|0.00:0.00 s) <:10> (580.8K 15.2M = 15.7M) [0].
+      | |
+      | |-[16.77] # 0 {-2583.76} --- 1 (0.79|0.00:0.79 s) <83:1194> {3674:1155} (6.5M 720.3M = 726.8M) [0].
+      | |   |We should meet Abrams on Monday.| {-53.87|-55.97|0.00|-4.60|-4.44} <1.00>
+      |
+      |< |Vi skal møte Ask på mandag.| (10) --- 8 x 8 x 8 = 2 [8]
+      |@ |We should meet Abrams on Monday.|
+      |@ |Vi shall meet Abrams on Monday.|
+      |> |We should meet Abrams on Monday.| {0.62} <1.00> (0:0:0).
+      |> |We must meet Abrams on Monday.| {0.55} <0.49> (0:1:0).
+      |= 1:0 of 1 {100.0+0.0}; 1:0 of 1:0 {100.0 0.0}; 1:0 of 1:0 {100.0 0.0} @ 1 of 1 {100.0} <1.00 1.00|1.00 1.00>.
+
 The first line is the input sentence, followed by --- and the number of
 readings returned by the analysis grammar. The remaining numbers on that
 line are timing and memory measures; see the \[incr tsdb()\] manual.
@@ -126,38 +169,41 @@ Subsequent lines show results from running each output, in turn, through
 downstream components, using tree-like \`branch' lines and indentation
 to indicate the flow of control. The third line states that the first
 parsing output (\# 0) had 2 transfer outputs, of which (in turn) the
-first gave rise to four generator outputs. Upon successfull completion
-of generation, all realizations are presented, one per line, each
-followed by their language model and [MaxEnt](/MaxEnt) realization
-ranker scores. For each new branch, the initial number in square
-brackets is the elapsed real time since the start of translating this
-sentence, i.e. at time \[1.49\] we started generation from the second
-transfer output for the first (and only) parsing result.
+first gave rise to one generator output. Upon successfull completion of
+generation, all realizations are presented, one per line, each followed
+by various probabilistic scores and, where applicable, a sentence-level
+BLEU score against the reference translation(s). For each new branch,
+the initial number in square brackets is the elapsed real time since the
+start of translating this sentence, i.e. at time \[8.31\] we started
+transfer for the second (of a total of eight) parsing results.
 
 Once all combinatorics has been explored for one input, there follows a
 block of summary lines. The first (prefixed by \|&lt; repeats the
-Norwegian input string, followed by two numbers (9 \[12\] in this case):
-there were a total of 12 translations output from all branches, of which
-9 are actually distinct strings. Next follow nine lines, ordered by
-cross-perplexity, presenting the various unique output translations,
-followed by an index into the branching process in terms of parse,
-transfer, and realization output identifiers. finally, the last line in
-the example above (prefixed by \|=) is a running, accumulated coverage
-summary on the current input file:
+Norwegian input string, followed by two numbers (2 \[8\] in this case):
+there were a total of 8 translations output from all branches, of which
+2 are actually distinct strings. Next, prefixed by \`\|@' follow(s) the
+reference translation(s); note that it is legitimate to use the \`batch'
+script without reference translations, in which case this block in the
+fan-out log file will be supressed. Next follow, one per line, the
+various unique translation candidates, ordered by their combined,
+end-to-end re-ranker score; each such candidate is followed by its
+combined score (in braces), sentence-level BLEU score (in angle
+brackets), and (in parentheses) an index into the branching process in
+terms of parse, transfer, and realization output identifiers. Finally,
+the last line in the example above (prefixed by \|=) is a running,
+accumulated coverage summary on the current input file:
 
-      10:0 of 10 {100.0 0.0}; 10:0 of 10:0 {100.0 0.0}; 9:0 of 10:0 {90.0 0.0} @ 9 of 10 {90.0}
+      |= 1:0 of 1 {100.0+0.0}; 1:0 of 1:0 {100.0 0.0}; 1:0 of 1:0 {100.0 0.0} @ 1 of 1 {100.0} <1.00 1.00|1.00 1.00>.
 
 All *i*:*j* pairs of numbers are in terms of full vs. fragmented
-analyses, i.e. at this point (translating item \# 10 from *tur.txt*),
-there were 10 full and 0 fragmented parser outputs for an analysis
+analyses, i.e. at this point (translating item \# 1 from *sample.txt*),
+there were 1 full and 0 fragmented parser outputs for an analysis
 coverage of 100%. following are transfer and generation coverage, each
 relative to the number of available inputs (full or fragmented) to that
-component. In the above example, transfer succeeded on all 10 parser
-outputs, but for one of them we were unable to generate. the final
-number, following the @ sign, is accumulated end-to-end coverage, aka
-the product of the three individual coverage numbers. In other words,
-the number of inputs that went all the way through the system
-successfully.
+component. The final number, following the @ sign, is accumulated
+end-to-end coverage, aka (in some sense) the product of the three
+individual coverage numbers, or, in other words, the number of inputs
+that went all the way through the system successfully.
 
 # BLEU Scores
 
@@ -165,26 +211,26 @@ The BLEU scoring script is integrated in the fan-out batch script (and
 in CVS). In the fan-out log, BLEU scores are printed in angle brackets,
 e.g.
 
-      |> |be careful about use of an open fire in the backcountry| [71.6] <0.49> (0:4:1).
+      |We must meet Abrams on Monday.| {-53.34|-56.58|0.00|-5.45|-5.36} <0.49>
 
 Additionally, the running summary lines include the average
 document-level BLEU score, once averaged over all inputs, once averaged
 over only those for which the system produced one or more outputs, e.g.
 
-      |= 69:21 of 104 {66.3 20.2}; 54:8 of 69:21 {78.3 38.1}; 46:8 of 54:8 {85.2 100.0} @ 54 of 104 {51.9} <0.34 0.66>.
+      |= 3:0 of 3 {100.0+0.0}; 3:0 of 3:0 {100.0 0.0}; 3:0 of 3:0 {100.0 0.0} @ 3 of 3 {100.0} <0.94 0.94|1.00 1.00>.
 
-This is to say that, according to the above (August 2004), we produce
-outputs for 51.9 per cent of the *tur* items, our BLEU average over
-these is 0.66 (pretty good) and over the total set it droppes to 0.34,
-as the 50 items with no system output are counted as a BLEU score of 0
-(we could probably increase this score by outputting a selection of
-high-frequency function words of English, e.g. \`a the of').
-
-**CHECK ME** 2007-07-27 The fan out now appears to record two sets of
-bleu scores: :fbleu, the first system output and :tbleu, the top ranked
-bleu score:
-
-    <first-output first-total | top-output top-total>.
+Here, the first pair of numbers is for the top-ranked system outputs,
+i.e. taking into account the end-to-end re-ranker performance. As in our
+sample session all three outputs succeed end-to-end (i.e. produce at
+least one output), the document-level and output-level averages are
+identical, 0.94 in this case. Finally, the second pair of BLEU scores
+assumes an oracle ranker, i.e. for each input will score the output with
+the maximal sentence-level BLEU value; in our current example, for all
+three inputs there was at least one translation that exactly matched one
+of the reference translations, hence the oracle BLEU averages are 1.0,
+both when computed for the entire document and when averaged only for
+inputs that actually succeeded (again, these were all in this tiny
+example).
 
 # Resource Consumption
 
@@ -192,12 +238,12 @@ The LOGON demonstrator is comprised of three heavy-duty components. The
 parser, transfer component, and generator, each, will at times grow to
 multiple gigabytes in process size. The system will likely fail
 miserably when computing resources, specifically main memory, are
-insufficient. The current (September 2005) release of the LOGON software
+insufficient. The current (January 2007) release of the LOGON software
 should run on sufficiently modern x86 Linux installations with either
 32- or 64-bit kernels (always using 32-bit mode, though). A
 site-specific Lisp license file is required (see the installation
 instructions). We would recommend against running the system on machines
-with less than, say, four gbytes of main memory. In order to use
+with less than, say, six gbytes of main memory. In order to use
 parallelization of batch processing (e.g. using the --count switch to
-the batch script), six or more gbytes of RAM and at least two cpus
+the batch script), twelve or more gbytes of RAM and at least two cpus
 should be available.
