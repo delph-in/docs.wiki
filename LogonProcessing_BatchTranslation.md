@@ -254,11 +254,9 @@ file named logon.mark.07-11-18.fan, the following command can be used to
 (a) extract translations with debug information stripped and (b)
 suppress intermediate processing information, e.g. eliminate the
 detailed presentation of each fan-out branch and only show the summary
-lines: {{
+lines:
 
--   $LOGONROOT/summarize -o all logon.mark.07-11-18.fan
-
-}}
+      $LOGONROOT/summarize -o all logon.mark.07-11-18.fan
 
 The result for the two examples assumed here will be:
 
@@ -277,11 +275,9 @@ that for each block all unique translations that were computed be
 included in the summary. To limit output to only a subset of n-best
 translations, replace all with the desired *n*, for example to only show
 the top-ranked five translations for each input block (and to also
-include blocks that failed), use: {{
+include blocks that failed), use:
 
--   $LOGONROOT/summarize --all -o 5 logon.mark.07-11-18.fan
-
-}}
+      $LOGONROOT/summarize --all -o 5 logon.mark.07-11-18.fan
 
 # Resource Consumption
 
