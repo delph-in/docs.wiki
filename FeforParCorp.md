@@ -48,11 +48,11 @@ be able to get permission for.
 
 -   \- URL: <http://catb.org/~esr/writings/cathedral-bazaar/>
 
-This is an early essay on Open Source. It is a little difficult (a lot
-of parentheticals and run-on sentences), but quite fun to read. It is
-about 800 sentences, which is small, but there are more essays if we
-want more data. There are several good translations (not all linked to
-the main page: e.g. a Spanish translation at
+\[\#candb This\] is an early essay on Open Source. It is a little
+difficult (a lot of parentheticals and run-on sentences), but quite fun
+to read. It is about 800 sentences, which is small, but there are more
+essays if we want more data. There are several good translations (not
+all linked to the main page: e.g. a Spanish translation at
 &lt;<http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-00.html%3E>.
 It is freely available, but I (FCB) checked with the author anyway as a
 matter of courtesy and he was enthusiastic about us using it. There may
