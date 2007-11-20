@@ -30,13 +30,25 @@ Please bear the following time table in mind.
 
 There was some discussion of this subject at Fefor in 2006:
 [FeforParCorp](FeforParCorp). This includes several candidate corpora,
-and some desiderata for chosing a text.
+and some desiderata for choosing a text.
 
--   I have filled out the description of the "Cathedral and the Bazaar"
-    test set at: [FeforParCorp\#candb](/FeforParCorp#candb)
+-   I ([FrancisBond](FrancisBond)) have filled out the description of
+    the "Cathedral and the Bazaar" test set at
+    [FeforParCorp](FeforParCorp).
 
     -   This is an essay on open source software, consisting of about
-        800 sentences.
+        800 sentences. The main advantages are (a) it is released under
+        a free license, and the author is happy for us to use it; (b)
+        there are existing translations in all the languages we
+        currently want (and more); (c) other similar essays exist if we
+        want more data; (c) it is not as mind-boggling dull as some
+        corpora. The main disadvantages are (a) the source (English) has
+        gone through many versions, not all translations are up-to-date.
+        It would require a little work to make all the translations
+        match the current English version, I estimate about 1-200
+        sentences may need to be translated for some languages. (b) not
+        everyone wants to read one person's opinions about open source
+        software.
 
 # Individual Reflections
 
