@@ -32,6 +32,12 @@ There was some discussion of this subject at Fefor in 2006:
 [FeforParCorp](FeforParCorp). This includes several candidate corpora,
 and some desiderata for chosing a text.
 
+-   I have filled out the description of the "Cathedral and the Bazaar"
+    test set at: [FeforParCorp\#candb](/FeforParCorp#candb)
+
+    -   This is an essay on open source software, consisting of about
+        800 sentences.
+
 # Individual Reflections
 
 ## Stephan Oepen
