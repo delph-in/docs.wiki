@@ -38,7 +38,8 @@ The Heart of Gold has been developed under the wings of the EU-funded
 project \[<http://www.project-deepthought.net/>
 [DeepThought](/DeepThought)\] and the BMBF-funded project
 \[<http://quetal.dfki.de> QUETAL\] and in the context of the DELPH-IN
-collaboration.
+collaboration. The main developer of Heart of Gold is
+[UlrichSchaefer](UlrichSchaefer).
 
 The core middleware (and also the PET system) is available under an LGPL
 open source license. However, some of the components for which we
