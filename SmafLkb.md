@@ -11,5 +11,3 @@
     -   Output: XML containing RMRS analyses.
     -   Input/output segment delimiter: CONTROL-Q.
     -   The default port is 9876
-
--   Read the conf file with (lkb::read-smaf-conf "/path/to/smaf.conf").
