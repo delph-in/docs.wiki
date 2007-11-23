@@ -6,4 +6,4 @@
     server mode. Input: SMAF XML. Output: XML containing RMRS analyses.
     Input/output segment delimiter: CONTROL-Q.
 
--   Read the conf file with (lkb::read-smaf-conf "/path/to/smaf.conf")
+-   Read the conf file with (lkb::read-smaf-conf "/path/to/smaf.conf").
