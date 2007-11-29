@@ -12,34 +12,38 @@ that active DELPH-IN users will contribute to these pages over time.
 
 # Components and Resources
 
--   \[wiki:[LkbTop](LkbTop) LKB\]: Lexical Knowledge Builder --- Grammar
-    Engineering Environment
+-   Tools and Architectures
+    -   \[wiki:[LkbTop](LkbTop) LKB\]: Lexical Knowledge Builder ---
+        Grammar Engineering Environment
 
--   \[wiki:[ItsdbTop](ItsdbTop) \[incr tsdb()\]\]: Competence and
-    Performance Profiler
+    -   \[wiki:[ItsdbTop](ItsdbTop) \[incr tsdb()\]\]: Competence and
+        Performance Profiler
 
--   \[wiki:[PetTop](PetTop) Pet\]: Platform for Experimentation with
-    efficient HPSG processing Techniques
+    -   \[wiki:[PetTop](PetTop) Pet\]: Platform for Experimentation with
+        efficient HPSG processing Techniques
 
--   \[wiki:[MatrixTop](MatrixTop) Matrix\]: Starter-Kit for rapid
-    prototyping of LKB-compatible precision grammars
+    -   \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\]:
+        XML-based middleware for the integration of deep and shallow NLP
+        components
 
--   \[wiki:[RmrsTop](RmrsTop) RMRS\]: (Robust) Minimal Recursion
-    Semantics --- Theory and Implementation
+    -   \[wiki:[LogonTop](LogonTop) LOGON\]: Information about the LOGON
+        machine translation infrastructure.
+-   Grammars, Frameworks and Treebanks
+    -   \[wiki:[MatrixTop](MatrixTop) Matrix\]: Starter-Kit for rapid
+        prototyping of LKB-compatible precision grammars
 
--   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
-    Comprised of Analyses from the ERG
+    -   \[wiki:[ErgTop](ErgTop) ERG\]: English Resource Grammar
+        documentation
 
--   \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\]: XML-based
-    middleware for the integration of deep and shallow NLP components
+        -   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
+            Comprised of Analyses from the ERG
 
--   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG
+    -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG
 
--   \[wiki:[LogonTop](LogonTop) LOGON\]: Information about the LOGON
-    machine translation infrastructure.
+        -   Hinoki: HPSG treebank and sensebank based on Jacy and Lexeed
 
--   \[wiki:[ErgTop](ErgTop) ERG\]: English Resource Grammar
-    documentation
+    -   \[wiki:[RmrsTop](RmrsTop) RMRS\]: (Robust) Minimal Recursion
+        Semantics --- Theory and Implementation
 
 # Ongoing Discussions
 
