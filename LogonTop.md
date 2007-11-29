@@ -30,7 +30,7 @@ for new pages, all prefixed with *Logon*.
 -   [LogonProcessing](LogonProcessing): Documentation of Various Batch
     Processing Facilities
 
--   [LogonWishlisst](/LogonWishlisst): Feature requests by LOGON users
+-   [LogonWishlist](LogonWishlist): Feature requests by LOGON users
 
 # Background Materials
 
