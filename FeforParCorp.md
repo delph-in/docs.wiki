@@ -1,4 +1,4 @@
-# Parallel Corpora for Delph-In
+# Parallel Corpora for DELPH-IN
 
 [TableOfContents](/TableOfContents)
 
