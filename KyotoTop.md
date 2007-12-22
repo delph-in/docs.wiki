@@ -1,8 +1,7 @@
 # Overview
 
-The fourth \[<http://www.delph-in.net> DELPH-IN\] internal working
-meeting will be held between July 31 and Aug 3rd, 2008 in Kyoto, Japan,
-directly following
+The fourth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
+between July 31 and Aug 3rd, 2008 in Kyoto, Japan, directly following
 \[<http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/> HPSG-2008\].
 
 [TableOfContents](/TableOfContents)
@@ -60,10 +59,19 @@ Please email me (<bond@ieee.org>) or add them directly to the wiki here:
 
 ### Sunday (Aug 3)
 
-## Previous Meetings
+# Previous Meetings
 
 -   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
 
 -   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
 
 -   2006 \[wiki:[LisbonTop](LisbonTop) Lisbon\]
+
+# Contact
+
+If you have any questions or comments, please email
+[FrancisBond](FrancisBond) (<bond@ieee.org>):
+
+    Francis Bond                            Tel: 0774-98-6847 (Japan +81)
+    NICT Computational Linguistics Group    Fax: 0774-98-6961 (Japan +81)
+    3-5 Hikaridai, Seika-cho, Soraku-gun, Kyoto, 619-0289 Japan  
