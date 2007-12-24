@@ -17,8 +17,14 @@ The purposes of this meeting are to:
 
 ## Location
 
-The meeting will take place in Keihanna, near the
-\[<http://www.atr.jp/html/access/access.html> ATR research labs\].
+The meeting will take place in
+\[<http://www.keihanna-park.jp/kouen_taniai.html#kouen_bizitasenta>
+Keihanna Commerative Park Visitor's center\], in the Kansai Science and
+Culture City. This is near the
+\[<http://www.atr.jp/html/access/access.html> ATR\],
+\[<http://www.kecl.ntt.co.jp/rps/index.html> NTT Communication Science
+\] and \[<http://www2.nict.go.jp/x/x151/index_en.html> NICT\] research
+labs\].
 
 ## Accommodation
 
