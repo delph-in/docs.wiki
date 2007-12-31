@@ -21,3 +21,12 @@ discussion.
     distinguished. Requires a new version of the discriminants tool that
     does not rely on rebuilding the trees but works only from the
     derivations as stored.
+-   Compare\|detail under tsql condition not hiding numbers that don't
+    match. In particular, when tsql condition is unanalyzed and
+    compare\|detail is invoked, it would be nice to see the number of
+    parses that were there in the other profile.
+-   Canned queries for items which parsed in the (g)old profile but not
+    in the new, items which parse in the new profile but not in the
+    (g)old one, items which parse in both but have increased in
+    ambiguity, items which parse in both but have decreased in
+    ambiguity.
