@@ -121,18 +121,18 @@ log file from the \`/tmp/' directory.
 
 Please add wishlist requests to [LuiWishlist](LuiWishlist).
 
-# More Documentation
+# LUI Documentation at a Glance
 
--   [LuiUnification](LuiUnification)
-
--   [LuiAvm](LuiAvm)
-
--   [LuiMrs](LuiMrs)
+-   [LuiUi](LuiUi)
 
 -   [LuiTree](LuiTree)
 
--   [LuiRc](LuiRc)
+-   [LuiAvm](LuiAvm)
 
--   [LuiUi](LuiUi)
+-   [LuiUnification](LuiUnification)
+
+-   [LuiMrs](LuiMrs)
+
+-   [LuiRc](LuiRc)
 
 # Ongoing Development
