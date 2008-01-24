@@ -118,7 +118,8 @@ print nicely.
 
 <http://craphound.com/?p=1902>
 
-A short story with many free translations.
+A short story with many free translations. It is a bit short: about 500
+sentences.
 
 ## Some criteria for choosing a corpus
 
