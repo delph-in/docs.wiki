@@ -114,6 +114,12 @@ main selling point. It is freely available. There is a little synergy as
 it is the de facto standard for testing Unicode fonts --- it should
 print nicely.
 
+### Scroogled
+
+<http://craphound.com/?p=1902>
+
+A short story with many free translations.
+
 ## Some criteria for choosing a corpus
 
 1.  difficulty -- we need to have some hope of parsing it
