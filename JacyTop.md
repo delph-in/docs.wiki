@@ -21,8 +21,7 @@ Current development is mainly being done by [FrancisBond](FrancisBond)
 (\[<http://www2.nict.go.jp/x/x161/en/index.html> NiCT\]), with help from
 Takayuki Kuribayashi and Chikara Hashimoto
 (\[<http://www.eie.yz.yamagata-u.ac.jp/i/english/hashimoto.html>
-Yamagata University\]). We plan to commit a new major release sometime
-in 2007-04.
+Yamagata University\]).
 
 Melanie Siegel is the original principal JACY developer. Major
 contributions came from [EmilyBender](EmilyBender) (University of
