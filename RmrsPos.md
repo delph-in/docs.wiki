@@ -68,20 +68,20 @@ Instead, use a number or two or more characters.
 
 # (R)MRS POS codes
 
-These are the POS labels in the RMRS.
+These are the POS labels in the RMRS. They form a rough set of POS tags,
+suitable for exchange between different POS inventories.
 
-|        |                                                         |                |
-|--------|---------------------------------------------------------|----------------|
-| Label  | Explanation                                             | Example        |
-| n := u | noun                                                    | *banana\_n\_1* |
-| v := u | verb                                                    |                |
-| a := u | adjective or adverb (i.e. supertype of j and r)         |                |
-| j := a | adjective                                               |                |
-| r := a | adverb                                                  |                |
-| s := n | verbal noun (used in Japanese and Korean)               |                |
-| s := v |                                                         |                |
-| c := u | conjunction                                             |                |
-| p := u | preposition                                             |                |
-| q := u | quantifier (needs to be distinguished for scoping code) |                |
-| x := u | other closed class                                      |                |
-| u      | unknown                                                 |                |
+|               |                                                         |                                     |                           |
+|---------------|---------------------------------------------------------|-------------------------------------|---------------------------|
+| Label         | Explanation                                             | Example                             | Comment                   |
+| n := u        | noun                                                    | *banana\_n\_1*                      | [WordNet](/WordNet) **n** |
+| v := u        | verb                                                    |                                     | [WordNet](/WordNet) **v** |
+| a := u        | adjective or adverb (i.e. supertype of j and r)         |                                     |                           |
+| j := a        | adjective                                               |                                     | [WordNet](/WordNet) **a** |
+| r := a        | adverb                                                  |                                     | [WordNet](/WordNet) **r** |
+| s := n, s:= v | verbal noun (used in Japanese and Korean)               | benkyou\_s\_1                       |                           |
+| c := u        | conjunction                                             |                                     | and\_c\_1                 |
+| p := u        | adposition (preposition, postposition)                  | from\_p\_1, kara\_p\_1 (から\_p\_1) |                           |
+| q := u        | quantifier (needs to be distinguished for scoping code) | this\_q\_1                          |                           |
+| x := u        | other closed class                                      | ahem\_x\_1                          |                           |
+| u             | unknown                                                 |                                     |                           |
