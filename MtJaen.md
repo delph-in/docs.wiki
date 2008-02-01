@@ -5,8 +5,9 @@ This page describes the Jaen MT system, an MT system based on the
 \[wiki:[JacyTop](JacyTop) Jacy\] for the source language analysis and
 the \[wiki:[ErgTop](ErgTop) ERG\] for the target language generation. In
 order to degrade gracefully in the presence of input we cannot yet
-translate, we are also working on a backup ([MtJaenSmt](MtJaenSmt))
-Statistical MT system based on \[<http://www.statmt.org/moses/> Moses\].
+translate, we are also working on a backup \[wiki:[MtJaenSmt](MtJaenSmt)
+Statistical MT system\] based on \[<http://www.statmt.org/moses/>
+Moses\].
 
 Jaen is the elder sibling of \[wiki:[NoJa](NoJa) Noja\], the
 Norwegian-Japanese MT system.
