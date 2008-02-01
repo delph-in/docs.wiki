@@ -4,6 +4,17 @@
 progress on SMT between Japanese and English. It is unlikely to be
 understandable or useful to anyone outside the project.
 
+-   next step -- Model 2 (Darren)
+
+Results:
+
+|            |      |            |          |
+|------------|------|------------|----------|
+| Model      | BLEU | Time taken | Comments |
+| Model 1 JE |      | 2 weeks    | JST data |
+
+-   JST data 100,000 sentence pairs
+
 ## Models Under Construction
 
 Model 1: (Lowercase English, No Punctuation; Mecab Tokenized Japanese,
@@ -30,8 +41,10 @@ Model 6: (best of 1-5 + NE) do NE on both languages and add as a factor
 Francis\|n\|name-B Bond\|n\|name-M was\|v\|O here\|n\|O (or
 here\|n\|place-B, depending on your tagger)
 
-Sort of inspired by work at ATR *Introducing Translation Dictionary Into
-Phrase-based SMT*.
+-   Sort of inspired by work at ATR *Introducing Translation Dictionary
+    Into Phrase-based SMT*.
+
+-   Which NE? Try \[<http://nlp.cs.nyu.edu/ene> Sekine's\]
 
 Model 7: (best of 1-5 + NE variant) do NE on both languages and filter
 out NEs that don't align in preprocessing. e.g: compare the results
@@ -45,3 +58,10 @@ from Juman dicm = Root Form from MORPH English Morphological Tagger pose
 posm = POS [MeCab](/MeCab) en = english ja = japanese
 
 Sample File Names: sentences.lc.p.pose.en sentences.p.tokm.posm.ja
+
+## Other Ideas
+
+-   Use French from <http://wwwcyg.utc.fr/tatoeba/> to cross align on
+    Tanaka Corpus
+
+## Data Sources
