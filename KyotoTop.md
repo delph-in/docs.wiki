@@ -54,6 +54,15 @@ Please email me (<bond@ieee.org>) or add them directly to the wiki here:
 *Suggestions*:
 
 -   outreach activities with the HPSG participants (FCB)
+-   student session
+    -   try to get (constructive) feedback for PhD work, rather than
+        just give a status update.
+    -   see how new work can be fed back to the mainstream
+    -   mentoring ? it may be good to have comments/support from a
+        DELPH-IN member not from your school
+-   parallel corpus comparison?
+    -   try to parse some text beforehand and look at issues
+        cross-lingusitically
 
 ## Schedule
 
@@ -81,3 +90,9 @@ If you have any questions or comments, please email
     Francis Bond                            Tel: 0774-98-6847 (Japan +81)
     NICT Computational Linguistics Group    Fax: 0774-98-6961 (Japan +81)
     3-5 Hikaridai, Seika-cho, Soraku-gun, Kyoto, 619-0289 Japan  
+
+## Local Organizers
+
+-   Sanae Fujita (NTT)
+-   Kyoko Kanzaki (NICT)
+-   Takayuki Kuribayashi (NICT)
