@@ -1,7 +1,7 @@
 # Norwegian Japanese Machine Translation "NoJa"
 
 These are some notes to set up a system using the
-\[wiki:[LogonTop](LogonTop) logon\] architecture for a new langauge
+\[wiki:[LogonTop](LogonTop) LOGON\] architecture for a new langauge
 pair. This is not officially supported by anyone at the moment.
 
 **Disclaimer:** These pages are meant to be helpful, but that doesn't
