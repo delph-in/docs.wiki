@@ -24,7 +24,8 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 {{{(setf tsdb::\*redwoods-export-values\*
 
--   '(:derivation :tree :avm :mrs :prolog))}}}
+-   '(:derivation :tree :avm :mrs :indexed :prolog :xml :rmrs
+    :dependencies :triples))}}}
 
 <!-- -->
 
