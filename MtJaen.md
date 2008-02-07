@@ -1,7 +1,7 @@
 # Japanese English Machine Translation
 
 This page describes the Jaen MT system, an MT system based on the
-\[wiki:[LogonTop](LogonTop) logon architecture\], using
+\[wiki:[LogonTop](LogonTop) LOGON architecture\], using
 \[wiki:[JacyTop](JacyTop) Jacy\] for the source language analysis and
 the \[wiki:[ErgTop](ErgTop) ERG\] for the target language generation. In
 order to degrade gracefully in the presence of input we cannot yet
