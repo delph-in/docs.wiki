@@ -6,7 +6,8 @@ especially novice users. It is meant to be pronounced as though it were
 written *tee ess dee bee plus plus*, to some, it is also known as *The
 Fine System*.
 
-There is a \[wiki:[ItsdbWishlist](ItsdbWishlist) wish list\].
+There is a \[<http://lists.delph-in.net/archive/itsdb/> mailing list\]
+and a \[wiki:[ItsdbWishlist](ItsdbWishlist) wish list\].
 
 ## Installation
 
