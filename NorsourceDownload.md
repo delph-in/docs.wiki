@@ -1,7 +1,8 @@
 ## CVS
 
-To download \[wikiNorsourceTop [NorSource](/NorSource)\] from the CVS
-repository perform the following steps:
+To download \[wiki:[NorsourceTop](NorsourceTop)
+[NorSource](/NorSource)\] from the CVS repository perform the following
+steps:
 
 cvs -q -z9 -d :pserver:anonymous@august.hf.ntnu.no:/var/cvs login
 
