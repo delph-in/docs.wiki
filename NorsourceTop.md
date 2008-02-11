@@ -1,6 +1,7 @@
 Norsource is an HPSG-based grammar of Norwegian developed at NTNU.
 
 -   \[wiki:[NorsourceDownload](NorsourceDownload) Download Information\]
+    (LGPL-LR)
 
 -   \[wiki:[NorsourceSummary](NorsourceSummary) Grammar Summary\]
 
