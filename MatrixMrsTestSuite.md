@@ -414,5 +414,17 @@ Currently there are test suites for the following languages:
 | en     | The dog arrived barking.                            |             |     |
 | ja     | 犬 が 吠え ながら 着い た ．                        |             |     |
 
-Canonical examples are all numbered with X1. Extra examples finish with
-X\[2-9\].
+#### Some comments on numbering
+
+The MRS test suite is currently used both as a collection of phenomena,
+and as a collection of translation equivalents.
+
+As not all languages have exactly the same phenomena as English, we make
+the following distinctions .
+
+-   Canonical examples are all numbered with X1.
+-   Extra examples finish with X\[2-5\].
+    -   That is X\[1-5\] should all have roughly the same MRS as the
+        English
+-   Similar constructions that aren't translations end with X\[6-9\].
+    -   This may have a different MRS, but a similar phenomemum.
