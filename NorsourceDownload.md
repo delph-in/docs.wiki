@@ -15,3 +15,8 @@ To load the grammar, use the script file norsource/lkb/script
 ## TGZ archive
 
 <http://www.hf.ntnu.no/hf/isk/Ansatte/lars.hellan/norsource.tgz>
+
+## License
+
+\[<http://infolingu.univ-mlv.fr/DonneesLinguistiques/Lexiques-Grammaires/lgpllr.html>
+Lesser General Public License For Linguistic Resources\]
