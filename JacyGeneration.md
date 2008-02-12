@@ -98,6 +98,12 @@ Note that this is a list of lex-ids, not predicate names.
         donna douiu dono-det
         ))
 
+You can also block rules from being used in generation by adding them to
+\*gen-ignore-rules\*, also in globals.lisp.
+
+    (setf *gen-ignore-rules*
+      '(punct_bang_orule)
+
 # Other Notes
 
 ## Make generation faster (globals.lsp)
