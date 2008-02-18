@@ -20,6 +20,10 @@ Windows\] API, developed mainly by [WoodleyPackard](/WoodleyPackard),
 who is also the main LUI developer (with LKB-side support by
 [StephanOepen](StephanOepen)).
 
+A LUI binary compiled with pango (which gives better font support) is
+available as part of \[wiki:[LkbTrollet](LkbTrollet) Trollet\],
+developed by [PavelMihaylov](PavelMihaylov).
+
 # Existing LUI Browsers
 
 LUI currently provides browsers for four types of linguistic structures,
@@ -83,6 +87,21 @@ value of the LUI environment variable to a positive integer will cause
 the LKB to activate LUI support but wait for an external (typically
 remote) LUI to connect to the port named by its numeric value (see
 below).
+
+#### Selecting a different LUI
+
+The LOGON tree allows you to select a different LUI binary by placing it
+in the same directory as the original, and setting the environment
+variable LUI to its name.
+
+For example, on a 32 bit linux machine:
+
+    $ ls logon/lingo/lkb/bin/linux.x86.32/yz*
+    logon/lingo/lkb/bin/linux.x86.32/yzlui
+    logon/lingo/lkb/bin/linux.x86.32/yzlui-pango
+    $ export LUI=yzlui-pango
+
+**Note:** you cannot specify the absolute path, only the binary name.
 
 ### LUI Remote Mode
 
