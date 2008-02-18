@@ -79,7 +79,7 @@ read when the LKB starts up.
 The recommended option, however, is to set (and export) a shell variable
 LUI to a positive value, e.g. (in your user-specific .bashrc file):
 
-      export LUI=on
+      export LUI=yzlui
 
 Note that for shells other than bash(1) (or the MacOS environment), the
 syntax of setting environment variables may differ. Finally, setting the
@@ -88,20 +88,37 @@ the LKB to activate LUI support but wait for an external (typically
 remote) LUI to connect to the port named by its numeric value (see
 below).
 
-#### Selecting a different LUI
+### Alternate LUI Implementations
 
-The LOGON tree allows you to select a different LUI binary by placing it
-in the same directory as the original, and setting the environment
-variable LUI to its name.
+The LUI design foresees the option of having alternate implementation of
+the LUI functionality and protocol. For exampke,
+[PavelMihaylov](PavelMihaylov) has adapted the original LUI source code
+to use the \[<http://wiki.delph-in.net/moin/LkbLui?action=edit> Pango\]
+font rendering engine, for better international character support. Each
+alternate implementation should define its own application name, say
+pangolui instead of yzlui. Accordingly, the \`pangolui' binary should
+read the user configuration files .pangoluirc and .luirc (and a
+corresponding file name for its log file). The general idea here is to
+put configuration options that are specific to a token LUI
+implementation into .yzluirc or .pangoluirc (for example font selection
+commands), and use the general .luirc for configuration options that
+should apply to any LUI implementation.
 
-For example, on a 32 bit linux machine:
+Although as of February 2008 no source code is availabe, Pavel
+distributes \[<http://lingua.bash.info/trollet/> alternate LUI
+binaries\] for Linx (x86, 32- and 64-bit). Currently, these binaries do
+*not* yet define their own application name, thus (somewhat sloppily)
+read .yzluirc (rather than .pangoluirc) and .luirc. The recommended way
+of installing these binaries is as pangolui in the platform-specific
+binary directory of the LKB tree, for example lkb/bin/linux.x86.32/ on a
+32-bit, Linux (x86) installation. To activate an alternate binary, use
+the LUI shell variable, e.g.
 
-    $ ls logon/lingo/lkb/bin/linux.x86.32/yz*
-    logon/lingo/lkb/bin/linux.x86.32/yzlui
-    logon/lingo/lkb/bin/linux.x86.32/yzlui-pango
-    $ export LUI=yzlui-pango
+      export LUI=pangolui
 
-**Note:** you cannot specify the absolute path, only the binary name.
+**Note** One cannot specify an absolute path using this method, only the
+binary name. Hence, alternate LUI binaries need to be copied into the
+correct, platform-specific LKB binary directory.
 
 ### LUI Remote Mode
 
