@@ -15,14 +15,14 @@ facilities, including drag-and-drop interactive unification, display of,
 and navigation through multiple feature structure incompatibilities, and
 creation of screen dumps in (for now) PostScript or LaTeX formats.
 
-LUI is an application of the \[<http://yz-windows.sourceforge.net/> YZ
-Windows\] API, developed mainly by [WoodleyPackard](/WoodleyPackard),
-who is also the main LUI developer (with LKB-side support by
-[StephanOepen](StephanOepen)).
-
-A LUI binary compiled with pango (which gives better font support) is
-available as part of \[wiki:[LkbTrollet](LkbTrollet) Trollet\],
-developed by [PavelMihaylov](PavelMihaylov).
+The standard implementation of LUI is an application of the
+\[<http://yz-windows.sourceforge.net/> YZ Windows\] API, developed
+mainly by [WoodleyPackard](/WoodleyPackard), who is also the main LUI
+developer (with LKB-side support by [StephanOepen](StephanOepen)). An
+alternate LUI binary compiled with Pango (which gives better font
+support for various international character sets) is available as part
+of \[wiki:[LkbTrollet](LkbTrollet) Trollet\], developed by
+[PavelMihaylov](PavelMihaylov); see below.
 
 # Existing LUI Browsers
 
