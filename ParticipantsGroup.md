@@ -11,6 +11,8 @@ interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
+-   [DarrenAppling](DarrenAppling)
+
 -   [DougArnold](/DougArnold)
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
