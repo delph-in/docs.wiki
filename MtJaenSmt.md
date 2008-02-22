@@ -8,10 +8,11 @@ understandable or useful to anyone outside the project.
 
 Results:
 
-|            |      |            |          |
-|------------|------|------------|----------|
-| Model      | BLEU | Time taken | Comments |
-| Model 1 JE |      | 2 weeks    | JST data |
+|            |                    |            |          |
+|------------|--------------------|------------|----------|
+| Model      | BLEU               | Time taken | Comments |
+| Model 1 JE |                    | 2 weeks    | JST data |
+| Model 3 JE | 12.25 without MERT |            |          |
 
 -   JST data 100,000 sentence pairs
 
