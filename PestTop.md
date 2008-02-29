@@ -14,3 +14,9 @@ participate.
 # Motivation
 
 # Available Data Sets
+
+# Organizers
+
+The lightweight shared task is organized by Yusuke Miyao and Kenji
+Sagae, with kind assistance by Ted Briscoe, Tracy Holloway King, Joakim
+Nivre, and the organizing committee of the workshop.
