@@ -62,17 +62,17 @@ can proactively use LaTeX macros to simplify this task. Specifically, we
 ask that you use the existing \\eg, \\ie, \\viz, et al. macros, combined
 with pre-defined macros for all-caps acronyms for example:
 
-      \mrs\ is the common meaning representation language in \logon, \ie\ the
+      \MRS\ is the common meaning representation language in \LOGON, \ie\ the
       interface representation between components.
 
 Note the trailing backslash following all macros that are followed by a
 space, which is required for the space to appear in the output. In the
 case of a non-alpha, non-space character following the macro, there is
-no need for the extra backslash, hence the comma follows the \\logon
+no need for the extra backslash, hence the comma follows the \\LOGON
 macro directly in this example. This requirement implies that the plural
-of macros has to be formed as, say, \\xle{}s, because without the
+of macros has to be formed as, say, \\XLE{}s, because without the
 intervening empty parameter list {}, the macro name would appear to be
-*xles*, which is undefined. For convenience, \\mrss is an exception to
+*XLEs*, which is undefined. For convenience, \\MRSs is an exception to
 this rule, where we provide a plural form of the macro already, because
 it is quite common. Please consult the macro definitions in logon.sty
 for the names of existing macros, and please do not hesitate to define
