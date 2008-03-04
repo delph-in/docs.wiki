@@ -223,7 +223,7 @@ to each sub-directory below submission/, e.g. *introduction*,
 *redwoods*, et al. Consider the following example
 
       This chapter extends the discussion of \CiteA{parsing} and assumes basic notions
-      from the \mrs\ overview chapter \Cite{fundamentals}. 
+      from the \MRS\ overview chapter \Cite{fundamentals}. 
 
 The above code, when typeset, yields:
 
