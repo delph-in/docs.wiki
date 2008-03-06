@@ -204,7 +204,7 @@ Consider the following example to see the three distinct forms:
 
       \citeA{Lon:Oep:Ber:04} sketch the LOGON MT system, which has some superficial similarity
       to the earlier VerbMobil effort \cite{Wahlster:00} and employs semantic transfer in the
-      framework of Minimal Recursion Semantics (MRS; \citeNP{Cop:Fli:Pol:05}).
+      framework of Minimal Recursion Semantics (\MRS; \citeNP{Cop:Fli:Pol:05}).
 
 Once typeset and processed by BibTeX, this will yield:
 
