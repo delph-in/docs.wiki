@@ -236,3 +236,5 @@ each per-chapter BibTeX file reflects the chapter name, e.g.
 introduction/introduction.bib for the first chapter. The editors will
 compare per-chapter entries and over time unify new entries into the
 shared master.bib.
+
+# Labels: Protecting the Global Name Space
