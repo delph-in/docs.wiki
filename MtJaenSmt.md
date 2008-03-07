@@ -4,8 +4,6 @@
 progress on SMT between Japanese and English. It is unlikely to be
 understandable or useful to anyone outside the project.
 
--   next step -- Model 2 (Darren)
-
 Results:
 
 |            |                    |                    |                    |            |          |
