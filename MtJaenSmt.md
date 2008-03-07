@@ -11,7 +11,7 @@ Results:
 | Model      | Test 1 BLEU        | Test 2 BLEU        | Test 3 BLEU        | Time taken | Comments |
 | Model 1 JE |                    |                    |                    | 2 weeks    | JST data |
 | Model 3 JE | 18.39 without MERT | 18.30 without MERT | 18.55 without MERT |            |          |
-| Model 4 JE | without MERT       | without MERT       | without MERT       |            |          |
+| Model 4 JE | 17.50 without MERT | 18.63 without MERT | 20.01 without MERT |            |          |
 
 -   JST data 100,000 sentence pairs
 
