@@ -115,7 +115,18 @@ at the start of your own file chapter.tex. Note that *active* and
 *centered* are enabled by default in the derived package avm+.sty by
 Walt Detmar Meurers, so in case you are used to this package, make sure
 to add the right \\avmoptions{} to the preamble of you chapter source
-file.
+file. Please note that your feature structures should *not* contain font
+selection instructions, as these are determined globally for the book as
+a whole; accordingly, please always typeset feature names in all
+uppercase letters (unlike the examples given in the documentation for
+this package, which assumes that the font used for features is set to
+small caps). For in-text occurences of AVM elements, the LOGON book
+setup augments the AVM package by commands \\avmsort{}, \\avmfeature{},
+and \\avmvalue{}, which each take one argument and typeset it using the
+appropriate font. For example:
+
+      In \begin{avm}\[ \asort{foo} BAR & baz \]\end{avm}, the type of the structure is
+      \avmsort{foo}, and it has one feature \avmfeature{BAR} with value \avmvalue{baz}.
 
 For the construction of trees, there are several options, and your
 choice may vary according to parameters like the complexity of
