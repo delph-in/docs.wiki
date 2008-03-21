@@ -29,8 +29,9 @@ information.
 -   \[<http://www.delph-in.net/matrix> Matrix web site\], includes
     publications and a list of languages
 
--   \[<http://www.delph-in.net/matrix/moduls.html> Customization page\],
-    to customize and download a current copy of the Matrix
+-   \[<http://www.delph-in.net/matrix/customize/matrix.cgi>
+    Customization page\], to customize and download a current copy of
+    the Matrix
 
 -   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
     mailing list \]
