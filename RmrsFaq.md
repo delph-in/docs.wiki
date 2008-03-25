@@ -1,0 +1,1 @@
+-   Q Are MRS predicates fixed arity? A Yes
