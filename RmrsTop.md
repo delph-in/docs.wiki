@@ -12,3 +12,5 @@ RMRS defines a list of coarse POS distinctions: [RmrsPos](RmrsPos).
 RMRS predicates are decorated with the start and end points of the input
 text they correspond to ([RmrsSpan](RmrsSpan)). This makes it easier to
 link RMRS to other annotations, including RMRS from different sources.
+
+Some discussion of topics related to (R)MRS: [RmrsDesign](RmrsDesign)
