@@ -1,4 +1,4 @@
----+++ Sets of interests or constituencies that have a stake in the
+===+++ Sets of interests or constituencies that have a stake in the
 design of (R)MRS representations:
 
 -   parsing/underspecification
@@ -11,7 +11,7 @@ design of (R)MRS representations:
 -   transfer
 -   anaphora
 
----+++ Demise of pronoun\_q\_rel:
+===+++ Demise of pronoun\_q\_rel:
 
 When we remove pronoun\_q\_rel, we run into the problem that the tree
 gets smaller, and the labels of the pronoun relation have to get
