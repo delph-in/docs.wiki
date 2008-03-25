@@ -15,4 +15,4 @@ link RMRS to other annotations, including RMRS from different sources.
 
 Some discussion of topics related to (R)MRS: [RmrsDesign](RmrsDesign)
 
-And some Frequently Asked Questions ([RmrsFaq](RmrsFaq)).
+And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
