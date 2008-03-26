@@ -65,4 +65,6 @@ Sample File Names: sentences.lc.p.pose.en sentences.p.tokm.posm.ja
 -   Use French from <http://wwwcyg.utc.fr/tatoeba/> to cross align on
     Tanaka Corpus
 
+-   Parse and generate both sides and train off the expanded corpus.
+
 ## Data Sources
