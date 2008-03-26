@@ -10,6 +10,22 @@
 -   transfer
 -   anaphora
 
+### Agenda items
+
+-   cross-linguistic similarity
+-   paraphrase
+-   robustness, underspecifiability
+    -   predicate names
+-   stability, documentation (core phenomena)
+-   abstract predicates
+-   decomposition
+-   near-equivalences
+-   clean IE
+-   sense mapping
+-   \`real' documentation
+-   naming conventions for unknown word predicates
+    -   proper names
+
 ### Demise of pronoun\_q\_rel:
 
 When we remove pronoun\_q\_rel, we run into the problem that the tree
