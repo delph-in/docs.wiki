@@ -4,12 +4,12 @@ For compatibility with RMRS and software designed to integrate deep and
 shallow processing, all MRS **pred** values should conform to the
 following templates:
 
-    _orth_pos_sense_rel  (lexically introduced predicates)
+    _lemma_pos_sense_rel  (lexically introduced predicates)
     sense_rel            (abstract predicates introduced by constructions)
 
-## orth
+## lemma
 
-The orth component is a string corresponding to the (stem) orthography
+The lemma component is a string corresponding to the (stem) orthogrophy
 of the lexical entry, at least for all open-class words, and typically
 also for closed-class words. By using the stem orthography, we ensure
 that predicate names used in MRSs produced by deep grammars will be
@@ -19,6 +19,11 @@ forms in the input. The leading underscore is used to distinguish
 predicate names introduced by specific lexical entries from those
 introduced by constructions or by lexical types supplying a common
 predicate for a class of lexical entries.
+
+The mapping from string to lemma is not necessarily one-to-one, for
+example, some spelling variants are combined here. For example, in one
+version of the ERG, *color* and *colour* both produce the predicate
+\_color\_n\_1\_rel.
 
 ## pos
 
