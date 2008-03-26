@@ -130,3 +130,22 @@ l4:generic\_nom(x2)
 l4:bark\_v(e1,x2)
 
 l5:sleep\_v(e2,x1)
+
+### Predicate Hierarchies
+
+It would be interesting to add external hierarchies (for descriptions or
+denotations) to the current predicates. However, this is a non-trivial
+extension to the current software.
+
+These hierarchies would have to be made available to MRS manipulation
+routines such as MRS comparison and generation.
+
+Currently at last two kinds of groupings have been proposed: (a)
+subsumption relations
+
+-   (a-1) subsumption relations with fixed arity (can be used to
+    underspecify generation)
+
+\(b\) lemma-pos-sense underspecification
+
+FCB volunteers to cheerfully test this in MT.
