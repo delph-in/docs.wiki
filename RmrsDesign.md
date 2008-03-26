@@ -76,8 +76,7 @@ the following structure: "\_LEMMA\_POS\_SENSE"
 We explored a proposal to change PRED so its value is no longer a string
 for open-class lexical entries, but a type with the following structure:
 
--   \[ LEMMA string
-    -   POS type SENSE type \]
+-   \[ LEMMA string, POS type, SENSE type \]
 
 There are several possible benefits of this increased transparency: (1)
 More direct comparison of MRS and RMRS structures (2) Enabling of
@@ -105,6 +104,6 @@ lexical redundancy rules like causative-inchoative in
     something like the following, in order to capture the
     causative-inchoative alternation for "wake up".
     -   up caus
-        -   \\ / \\
+        -   \\ /
 
         up-caus
