@@ -104,3 +104,27 @@ There are several possible benefits of this increased transparency:
     -   \\ /
 
     up-caus
+
+### Non-restrictive relative clauses
+
+The following MRS is proposed for non-restrictive relatives, making them
+analogous to appositions. For this example:
+
+Dogs, which bark, sleep.
+
+the target MRS will be roughly as follows, introducing a distinguished
+quantifier (ignoring HCONS here):
+
+l1:dog\_n(x1)
+
+l2:udef\_q(x1,h1,h2)
+
+l1:appos(x1,x2)
+
+l3:nonrestr\_q(x2,h3,h4)
+
+l4:generic\_nom(x2)
+
+l5:bark\_v(e1,x2)
+
+l6:sleep\_v(e2,x1)
