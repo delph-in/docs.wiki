@@ -7,6 +7,8 @@ following templates:
     _orth_pos_sense_rel  (lexically introduced predicates)
     sense_rel            (abstract predicates introduced by constructions)
 
+## orth
+
 The orth component is a string corresponding to the (stem) orthography
 of the lexical entry, at least for all open-class words, and typically
 also for closed-class words. By using the stem orthography, we ensure
@@ -18,15 +20,19 @@ predicate names introduced by specific lexical entries from those
 introduced by constructions or by lexical types supplying a common
 predicate for a class of lexical entries.
 
-The pos component is one of a closed set of single lowercase letters
-interpreted as described in the following section.
+## pos
 
-This POS-based information (such as might be accessible from a
-POS-tagger) is used for coarse-grained sense distinctions. Finer-grained
-distinctions can be made (in a precision grammar) via the sense
-component. The sense component can consist of any sequence of characters
-(letters, numbers, etc.), excluding the underscore which is used to
-separate the components of the name. In the ERG, verb particle
+The pos component is one of a closed set of single lowercase letters
+interpreted as described in the following section. This POS-based
+information (such as might be accessible from a POS-tagger) is used for
+coarse-grained sense distinctions.
+
+## sense
+
+Finer-grained distinctions can be made (in a precision grammar) via the
+sense component. The sense component can consist of any sequence of
+characters (letters, numbers, etc.), excluding the underscore which is
+used to separate the components of the name. In the ERG, verb particle
 constructions are handled semantically by having the verb contribute a
 relation particular to that combination. We distinguish these relations
 by placing the particle's orthography in the sense field. Unlike the
