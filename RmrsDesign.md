@@ -100,8 +100,4 @@ There are several possible benefits of this increased transparency:
     with semi-productive "up" as in "wake up". Here it is good to have
     SENSE as a type, since we could arrange its value here to be
     something like the following, in order to capture the
-    causative-inchoative alternation for "wake up".
-    -   up caus
-        -   \\ /
-
-        up-caus
+    causative-inchoative alternation for "wake up". up caus \\ / up-caus
