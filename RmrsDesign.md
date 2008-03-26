@@ -78,11 +78,11 @@ for open-class lexical entries, but a type with the following structure:
 
 -   \[ LEMMA string, POS type, SENSE type \]
 
-There are several possible benefits of this increased transparency: \*
-More direct comparison of MRS and RMRS structures \* Enabling of lexical
-redundancy rules like causative-inchoative in
+There are several possible benefits of this increased transparency:
 
--   English, where each of the entries has a single EP, and where the
+-   More direct comparison of MRS and RMRS structures
+-   Enabling of lexical redundancy rules like causative-inchoative in
+    English, where each of the entries has a single EP, and where the
     PRED value in one entry is systematically related to that of the
     other entry. For example, with "open", the ERG has two entries, the
     intransitive verb with "\_open\_v\_1", and the transitive verb wtih
@@ -96,10 +96,8 @@ redundancy rules like causative-inchoative in
     that this monotonicity could be preserved if the entry for 'open'
     were underspecified for SENSE, with two rules, one for inchoative
     and one for causative.))
-
-\* Improving treatment of subregularities for verb-particles, such as
-
--   with semi-productive "up" as in "wake up". Here it is good to have
+-   Improving treatment of subregularities for verb-particles, such as
+    with semi-productive "up" as in "wake up". Here it is good to have
     SENSE as a type, since we could arrange its value here to be
     something like the following, in order to capture the
     causative-inchoative alternation for "wake up".
