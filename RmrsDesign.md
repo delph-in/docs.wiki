@@ -125,6 +125,6 @@ l3:nonrestr\_q(x2,h3,h4)
 
 l4:generic\_nom(x2)
 
-l5:bark\_v(e1,x2)
+l4:bark\_v(e1,x2)
 
-l6:sleep\_v(e2,x1)
+l5:sleep\_v(e2,x1)
