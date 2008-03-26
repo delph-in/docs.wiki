@@ -27,3 +27,25 @@ that variable.
 Proper names can go without quantifiers, but might get them when they
 are overt ("Every Kim I've met"). "John in Paris" doesn't need a
 quantifier.
+
+### Optionality of pronoun\_n\_rel
+
+In languages with pro-drop (of various kinds), dropped arguments often
+fill the role of unstressed pronouns in a language like English (used
+for reference to discourse entities currently in focus). But dropped
+arguments can also have other uses (e.g., like indefinite null
+instantiation in English). The question is what would break if we didn't
+put in any ep for these dropped arguments.
+
+Raises questions about the notion of characteristic variables/eps: Every
+ep has an ARG0 and every non-u index is the ARG0 of exactly one ep (with
+special exceptions). The rmrs matching code uses this notion, and drops
+those variables that can't be grounded in an ep for which they are the
+characteristic variable. The notion of characteristic variable is also
+relevant to dependency extraction code and potentially to filtering
+lexical edges based on information from other lexical edges in the
+gender.
+
+In terms of the model theory, both sleep(e,u) and sleep(e,x) are fine,
+but the lack of any characteristic ep affects the complexity of tasks
+such as deciding the mutual satisfiability of two rmrs.
