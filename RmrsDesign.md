@@ -57,7 +57,7 @@ Raises questions about the notion of characteristic variables/eps: Every
 ep has an ARG0 and every non-u index is the ARG0 of exactly one ep (with
 special exceptions). The rmrs matching code uses this notion, and drops
 those variables that can't be grounded in an ep for which they are the
-characteristic variable. The notion of characteristic ariable is also
+characteristic variable. The notion of characteristic variable is also
 relevant to dependency extraction code (used e.g., in producing n-gram
 models against which to rank transfer outputs) and potentially to
 filtering lexical edges based on information from other lexical edges in
@@ -66,3 +66,45 @@ the gender.
 In terms of the model theory, both sleep(e,u) and sleep(e,x) are fine,
 but the lack of any characteristic ep affects the complexity of tasks
 such as deciding the mutual satisfiability of two rmrs.
+
+### PRED with internal structure
+
+It may be useful to make explicit the internal structure of (open-class)
+PRED values, which by common consent are currently strings which have
+the following structure: "\_LEMMA\_POS\_SENSE"
+
+We explored a proposal to change PRED so its value is no longer a string
+for open-class lexical entries, but a type with the following structure:
+
+-   \[ LEMMA string
+    -   POS type SENSE type \]
+
+There are several possible benefits of this increased transparency: (1)
+More direct comparison of MRS and RMRS structures (2) Enabling of
+lexical redundancy rules like causative-inchoative in
+
+-   English, where each of the entries has a single EP, and where the
+    PRED value in one entry is systematically related to that of the
+    other entry. For example, with "open", the ERG has two entries, the
+    intransitive verb with "\_open\_v\_1", and the transitive verb wtih
+    "\_open\_v\_caus". On this proposal, the redundancy rule would
+    replace just the SENSE value '1' with 'caus'. (Note that the LKB
+    does not yet have TDL notation defined to support a definition of a
+    lexentry1 as lexentry2+lexrule3, but this is not expected to be
+    hard. Note also that such a redundancy rule is a descriptive device,
+    not a unary rule to be applied in parsing or generation, since it
+    does not preserve monotonicity of the MRS. (But it was suggested
+    that this monotonicity could be preserved if the entry for 'open'
+    were underspecified for SENSE, with two rules, one for inchoative
+    and one for causative.))
+
+\(3\) Improving treatment of subregularities for verb-particles, such as
+
+-   with semi-productive "up" as in "wake up". Here it is good to have
+    SENSE as a type, since we could arrange its value here to be
+    something like the following, in order to capture the
+    causative-inchoative alternation for "wake up".
+    -   up caus
+        -   \\ / \\
+
+        up-caus
