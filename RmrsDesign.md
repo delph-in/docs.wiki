@@ -58,9 +58,10 @@ ep has an ARG0 and every non-u index is the ARG0 of exactly one ep (with
 special exceptions). The rmrs matching code uses this notion, and drops
 those variables that can't be grounded in an ep for which they are the
 characteristic variable. The notion of characteristic variable is also
-relevant to dependency extraction code and potentially to filtering
-lexical edges based on information from other lexical edges in the
-gender.
+relevant to dependency extraction code (used e.g., in producing n-gram
+models against which to rank transfer outputs) and potentially to
+filtering lexical edges based on information from other lexical edges in
+the gender.
 
 In terms of the model theory, both sleep(e,u) and sleep(e,x) are fine,
 but the lack of any characteristic ep affects the complexity of tasks
