@@ -57,8 +57,12 @@ Raises questions about the notion of characteristic variables/eps: Every
 ep has an ARG0 and every non-u index is the ARG0 of exactly one ep (with
 special exceptions). The rmrs matching code uses this notion, and drops
 those variables that can't be grounded in an ep for which they are the
-characteristic variable. The notion of characteristic
+characteristic variable. The notion of characteristic ariable is also
+relevant to dependency extraction code (used e.g., in producing n-gram
+models against which to rank transfer outputs) and potentially to
+filtering lexical edges based on information from other lexical edges in
+the gender.
 
-------------------------------------------------------------------------
-
-:warning:
+In terms of the model theory, both sleep(e,u) and sleep(e,x) are fine,
+but the lack of any characteristic ep affects the complexity of tasks
+such as deciding the mutual satisfiability of two rmrs.
