@@ -140,12 +140,19 @@ extension to the current software.
 These hierarchies would have to be made available to MRS manipulation
 routines such as MRS comparison and generation.
 
-Currently at last two kinds of groupings have been proposed: (a)
-subsumption relations
+Currently at last two kinds of groupings have been proposed:
+
+\(a\) subsumption relations
 
 -   (a-1) subsumption relations with fixed arity (can be used to
     underspecify generation)
 
 \(b\) lemma-pos-sense underspecification
+
+Such hierarchies could be description level (bottoming out in MRSs) or
+denotation level (bearing a relationship to ontological truth within
+some domain). They would also be application/domain/MT-pair dependent,
+which particular applications calling the appropriate hierarchies at
+appropriate points.
 
 FCB volunteers to cheerfully test this in MT.
