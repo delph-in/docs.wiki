@@ -156,3 +156,25 @@ which particular applications calling the appropriate hierarchies at
 appropriate points.
 
 FCB volunteers to cheerfully test this in MT.
+
+### EPs v. properties
+
+How do we decide for any piece of information we would like to encode in
+the MRS whether it should be a variable property or an EP? Some
+guidelines:
+
+1.  If it is constrained by multiple things in the syntax, it is more
+    convenient
+
+for it to be a feature. It may be possible to specialize PRED values
+from multiple sources, but that might also violate compositionality.
+
+1.  If it takes more than one argument, it should be an EP.
+2.  Quantifiers have to be EPs, even though compositionally they only
+    take one
+
+argument (never directly associating their BODY element with anything),
+because it's not enough to know which variable they are associated with:
+In "All brown dogs bark", there are 'x's appearing in brown, dog, and
+bark, and we need to know which belong in the definition of which of the
+sets that the quantifier is comparing (RSTR/BODY).
