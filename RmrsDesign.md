@@ -175,3 +175,7 @@ guidelines:
     appearing in brown, dog, and bark, and we need to know which belong
     in the definition of which of the sets that the quantifier is
     comparing (RSTR/BODY).
+4.  Being scope-taking, however, is not enough to require something to
+    be an EP: Tense can bear scope, but knowing which event the tense is
+    associated with is enough to know what its scope possibilities are,
+    so tense can be a variable property.
