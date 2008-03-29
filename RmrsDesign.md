@@ -28,7 +28,7 @@
 -   naming conventions for unknown word predicates
     -   proper names
 
-### Demise of pronoun\_q\_rel:
+### Demise of pronoun\_q\_rel
 
 When we remove pronoun\_q\_rel, we run into the problem that the tree
 gets smaller, and the labels of the pronoun relation have to get
