@@ -77,7 +77,11 @@ this rule, where we provide a plural form of the macro already, because
 it is quite common. Please consult the macro definitions in logon.sty
 for the names of existing macros, and please do not hesitate to define
 more (typically at the top of your own chapter.tex, though you might
-also nominate them for inclusion in the global macro file).
+also nominate them for inclusion in the global macro file). For acronyms
+that you plan to use only one or a few times, you can also just enclose
+them in the globally provided \\acronym macro. For example,
+\\acronym{HMM} will display HMM using the globally defined style for
+all-caps acronyms.
 
 Following are a few more general LaTeX recommendations (with more to
 come, surely):
