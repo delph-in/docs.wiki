@@ -6,13 +6,14 @@ understandable or useful to anyone outside the project.
 
 Results:
 
-|           |     |               |               |               |         |            |                |
-|-----------|-----|---------------|---------------|---------------|---------|------------|----------------|
-| Model     |     | Test 1 BLEU   | Test 2 BLEU   | Test 3 BLEU   | Average | Time taken | Comments       |
-| 1         | JE  |               |               |               | 1-3     | 2 weeks    | JST data       |
-| 2         | JE  |               |               |               |         |            |                |
-| 3 (Mecab) | JE  | 18.39 no MERT | 18.30 no MERT | 18.55 no MERT | 18.41   |            | \*Mecab Errors |
-| 4 (Juman) | JE  | 17.50 no MERT | 18.63 no MERT | 20.01 no MERT | 18.71   |            |                |
+|              |     |               |               |               |         |            |                |
+|--------------|-----|---------------|---------------|---------------|---------|------------|----------------|
+| Model        |     | Test 1 BLEU   | Test 2 BLEU   | Test 3 BLEU   | Average | Time taken | Comments       |
+| 1            | JE  |               |               |               | 1-3     | 2 weeks    | JST data       |
+| 2            | JE  |               |               |               |         |            |                |
+| 3 (Mecab)    | JE  | 18.39 no MERT | 18.30 no MERT | 18.55 no MERT | 18.41   |            | \*Mecab Errors |
+| 4 (Juman)    | JE  | 17.50 no MERT | 18.63 no MERT | 20.01 no MERT | 18.71   |            |                |
+| 3 (reversed) | EJ  | 24.67 no MERT |               |               |         |            |                |
 
 -   JST data 100,000 sentence pairs
 
