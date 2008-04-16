@@ -46,6 +46,19 @@ simply invoke the following within the submission/ directory:
 
       make
 
+The current setup uses per-chapter bibliographies, which means that
+bibtex runs need to be performed for each (active) chapter. The make
+command will do that automatically, but it appears that some MacOS TeX
+installation do not include all of the command-line utilities. Assuming
+that *fundamentals* were your active chapter (by means of an
+\\includeonly declaration, see above), the following sequence of
+commands should correspond to the effects of running make:
+
+      latex master
+      bibtex fundamental
+      latex master
+      latex master
+
 # Common Acronyms and Abbreviations
 
 People, even within our homogeneous consortium, differ in their
