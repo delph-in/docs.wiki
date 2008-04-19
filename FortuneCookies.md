@@ -30,3 +30,8 @@
     spoon that bends, it is only yourself." --- Spoon Boy
 
 -   Recursive, adj: See "recursive"
+
+-   "I like an escalator because an escalator can never break, it can
+    only become stairs. There would never be an escalator temporarily
+    out of order sign, only an escalator temporarily stairs. Sorry for
+    the convenience." --- Mitch Hedberg
