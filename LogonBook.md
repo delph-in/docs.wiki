@@ -176,7 +176,85 @@ provides a legacy layer of compatibility macros for the most common
 commands of tree-dvips.sty, so in some cases you might not even have to
 adapt existing tree code (much).
 
+# MRS Expressions
+
+The LOGON book setup includes a new set of macros for typesetting MRSs.
+As with many of the other macros we provide, the main goal here is to
+separate the structural description of an MRS (or parts of an MRS) from
+decisions about typography or aesthetics. Please try to avoid all direct
+format control in MRSs (and AVMs, trees, et al.), e.g. do not select a
+specific font, font attributes, or size. The MRS macros essentially
+provide one command per MRS component type, e.g. (working from the
+smaller to the larger) for a single variable, one role--value pair, one
+EP, and so on. At the top-level, there is a choice as to whether a full
+MRS should be typeset in standard, running-text mode (which is only
+feasible for quite short expressions) or in multi-line, aligned mode.
+Consider the following sample (see below for details on the example
+environment):
+
+      \begin{exe}
+        \ex\label{ex:generation:athlete}
+        \sblock{\sh{0}}{%
+          \slep{0}{proposition\_m}{\srv{ARG0}{e}{0}{}, \srv{MARG}{h}{1}{}},
+          \slep{2}{\_run\_v}{%
+            \srv{ARG0}{e}{0}{\svp{TENSE}{past}}, \srv{ARG1}{x}{0}{}},\\
+          \sep{\srule}{\_the\_q}{%
+            \srole{ARG0}{\svar{x}{0}{}}, \srv{RSTR}{h}{4}{}, \srv{BODY}{h}{5}{}},
+          \slep{6}{\_athlete\_n}{\srv{ARG0}{x}{0}{}},\\
+          \slep{6}{\_young\_a}{\srole{ARG0}{\srule}, \srv{ARG1}{x}{0}{}},
+          \slep{6}{\_polish\_a}{\srole{ARG0}{\srule}, \srv{ARG1}{x}{0}{
+
+%
+
+-   {\\sqeq{1}{2}, \\sqeq{4}{6}}
+
+<!-- -->
+
+-   \\end{exe}
+
+}}} This example deliberately uses several variants of the macros: the
+general command to typeset one EP, for example, is sep{}{}{}, where the
+three arguments are the handle, predicate, and roles, respectively. The
+variant command \\slep{}{}{} is an abbreviation for convenience: instead
+of an arbitrary first argument, it expects as its first argument the
+variable identifier of the handle, i.e. \\slep{0}{foo}{...} translates
+into \\sep{\\sh{0}}{foo}{...}. Likewise, \\sh{0} is an abbreviation of
+\\svar{h}{0}{}, i.e. a variable of type *h*, with identifier 0, and an
+empty set of variable properties. Please see the style file mrs.sty in
+the top-level book directory for more examples and the full inventory of
+MRS macros.
+
 # Examples, Glosses, and Such
+
+For numbered linguistic examples and other in-text numbered and
+displayed material, we provide the fairly standard package
+\[<http://www.ctan.org/tex-archive/macros/latex/contrib/gb4e/gb4e-doc.pdf>
+gb4e\]. Among other things, it provides nested examples, flexible
+referencing to examples or sub-examples, and aligned glosses. For a
+simple example, including an in-text reference, consider the following
+
+      Examples \refx{ex:erg:bridge} and \refx{ex:erg:shelter} below are taken from
+      the development corpus.
+      \begin{exe}
+        \ex\label{ex:erg:bridge}
+          We asked him about the classic bridge.
+        \ex\label{ex:erg:shelter}
+          He recommended that the club build a shelter.
+      \end{exe}
+
+To provide an aligned gloss, and optionally a translation, there are
+some additional commands, e.g.
+
+      \begin{exe}
+        \ex\label{ex:erg:vei}
+        \gll
+          Veien         mot     Bergen er kort.\\
+          Road\sub{def} towards Bergen is short.\\
+        \trans The road towards Bergen is short.
+      \end{exe}
+
+Note that the commands \\refx{} and \\sub{} are LOGON-specific
+extensions to the gb4e package.
 
 # Bibliographic References
 
