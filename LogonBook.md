@@ -202,17 +202,12 @@ environment):
             \srole{ARG0}{\svar{x}{0}{}}, \srv{RSTR}{h}{4}{}, \srv{BODY}{h}{5}{}},
           \slep{6}{\_athlete\_n}{\srv{ARG0}{x}{0}{}},\\
           \slep{6}{\_young\_a}{\srole{ARG0}{\srule}, \srv{ARG1}{x}{0}{}},
-          \slep{6}{\_polish\_a}{\srole{ARG0}{\srule}, \srv{ARG1}{x}{0}{
+          \slep{6}{\_polish\_a}{\srole{ARG0}{\srule}, \srv{ARG1}{x}{0}{}}%
+        }%
+        {\sqeq{1}{2}, \sqeq{4}{6}}
+      \end{exe}
 
-%
-
--   {\\sqeq{1}{2}, \\sqeq{4}{6}}
-
-<!-- -->
-
--   \\end{exe}
-
-}}} This example deliberately uses several variants of the macros: the
+This example deliberately uses several variants of the macros: the
 general command to typeset one EP, for example, is sep{}{}{}, where the
 three arguments are the handle, predicate, and roles, respectively. The
 variant command \\slep{}{}{} is an abbreviation for convenience: instead
