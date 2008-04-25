@@ -15,6 +15,14 @@ Results:
 | 4 (Juman)    | JE  | 17.50 no MERT | 18.63 no MERT | 20.01 no MERT | 18.71   |            |                |
 | 3 (reversed) | EJ  | 24.67 no MERT |               |               |         |            |                |
 
+|           |     |             |             |             |         |            |          |
+|-----------|-----|-------------|-------------|-------------|---------|------------|----------|
+| Model     |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average | Time taken | Comments |
+| 1         | EJ  |             |             |             |         |            | JST data |
+| 2         | EJ  |             |             |             |         |            |          |
+| 3 (Mecab) | EJ  |             |             |             |         |            |          |
+| 4 (Juman) | EJ  |             |             |             |         |            |          |
+
 -   JST data 100,000 sentence pairs
 
 ## Models Under Construction
