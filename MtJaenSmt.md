@@ -6,22 +6,22 @@ understandable or useful to anyone outside the project.
 
 Results (no MERT):
 
-|              |     |             |             |             |         |            |          |
-|--------------|-----|-------------|-------------|-------------|---------|------------|----------|
-| Model        |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average | Time taken | Comments |
-| 1            | JE  |             |             |             | 1-3     | 2 weeks    | JST data |
-| 2            | JE  |             |             |             |         |            |          |
-| 3 (Mecab)    | JE  | 18.39       | 18.30       | 18.55       | 18.41   |            |          |
-| 4 (Juman)    | JE  |             |             |             |         |            |          |
-| 3 (reversed) | EJ  | 24.67       |             |             |         |            |          |
+|              |     |             |             |             |              |            |          |
+|--------------|-----|-------------|-------------|-------------|--------------|------------|----------|
+| Model        |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments |
+| 1            | JE  |             |             |             |              |            | JST data |
+| 2            | JE  |             |             |             |              |            |          |
+| 3 (Mecab)    | JE  | 18.39       | 18.30       | 18.55       | 18.41        |            |          |
+| 4 (Juman)    | JE  |             |             |             |              |            |          |
+| 3 (reversed) | EJ  | 24.67       |             |             |              |            |          |
 
-|                  |     |             |             |             |         |            |                 |
-|------------------|-----|-------------|-------------|-------------|---------|------------|-----------------|
-| Model            |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average | Time taken | Comments        |
-| 1                | EJ  |             |             |             |         |            | JST data        |
-| 2                | EJ  |             |             |             |         |            |                 |
-| 3 (Mecab-Chasen) | EJ  | 9.32        | 9.23        | 10.30       | 9.61    |            | Strange Numbers |
-| 4 (Juman)        | EJ  | 18.98       | 17.55       | 17.66       | 18.71   |            |                 |
+|                  |     |             |             |             |              |            |                 |
+|------------------|-----|-------------|-------------|-------------|--------------|------------|-----------------|
+| Model            |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments        |
+| 1                | EJ  |             |             |             |              |            | JST data        |
+| 2                | EJ  |             |             |             |              |            |                 |
+| 3 (Mecab-Chasen) | EJ  | 9.32        | 9.23        | 10.30       | 9.61         |            | Strange Numbers |
+| 4 (Juman)        | EJ  | 18.98       | 17.55       | 17.66       | 18.71        |            |                 |
 
 -   JST data 100,000 sentence pairs
 
