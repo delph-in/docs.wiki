@@ -20,7 +20,7 @@ Results (no MERT):
 | Model            |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average | Time taken | Comments |
 | 1                | EJ  |             |             |             |         |            | JST data |
 | 2                | EJ  |             |             |             |         |            |          |
-| 3 (Mecab-Chasen) | EJ  |             | 9.32        | 9.23        | 10.30   | 9.61       |          |
+| 3 (Mecab-Chasen) | EJ  | 9.32        | 9.23        | 10.30       | 9.61    |            |          |
 | 4 (Juman)        | EJ  | 18.98       | 17.55       | 17.66       | 18.71   | 18.063     |          |
 
 -   JST data 100,000 sentence pairs
