@@ -18,10 +18,10 @@ Results (no MERT):
 |                  |     |             |             |             |              |            |                 |
 |------------------|-----|-------------|-------------|-------------|--------------|------------|-----------------|
 | Model            |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments        |
-| 1                | EJ  |             |             |             |              |            | JST data        |
-| 2                | EJ  |             |             |             |              |            |                 |
-| 3 (Mecab-Chasen) | EJ  | 9.32        | 9.23        | 10.30       | 9.61         |            | Strange Numbers |
-| 4 (Juman)        | EJ  | 18.98       | 17.55       | 17.66       | 18.71        |            |                 |
+| 1                | JE  |             |             |             |              |            | JST data        |
+| 2                | JE  |             |             |             |              |            |                 |
+| 3 (Mecab-Chasen) | JE  | 9.32        | 9.23        | 10.30       | 9.61         |            | Strange Numbers |
+| 4 (Juman)        | JE  | 18.98       | 17.55       | 17.66       | 18.71        |            |                 |
 
 -   JST data 100,000 sentence pairs
 
