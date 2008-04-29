@@ -348,4 +348,14 @@ introduction/introduction.bib for the first chapter. The editors will
 compare per-chapter entries and over time unify new entries into the
 shared master.bib.
 
+# Test Suites and Corpora
+
+The are pre-defined macros for the various testsuites and corpora used
+in LOGON; please always refer to these data sets by use of these macros,
+e.g. \\base, \\mrs, \\tur, \\JH, \\PS, \\TG, or \\JHPSTG. For the
+development corpus, there are further variants to refer to the test
+sets, for example \\JHk (known vocabulary), \\PSu (unknown vocabulary),
+or \\JHPSTGt (the union of all test sets, including the known and
+unknown vocabulary sub-divisions).
+
 # Labels: Protecting the Global Name Space
