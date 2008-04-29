@@ -9,7 +9,7 @@ Results (no MERT):
 |              |     |             |             |             |              |            |          |
 |--------------|-----|-------------|-------------|-------------|--------------|------------|----------|
 | Model        |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments |
-| 1            | EJ  |             |             |             |              |            | JST data |
+| 1            | EJ  | 19.76       | 19.36       | 20.44       |              |            | JST data |
 | 2            | EJ  |             |             |             |              |            |          |
 | 3 (Mecab)    | EJ  | 24.67       |             |             |              |            |          |
 | 4 (Juman)    | EJ  |             |             |             |              |            |          |
