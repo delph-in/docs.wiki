@@ -15,13 +15,13 @@ Results (no MERT):
 | 4 (Juman)    | EJ  |             |             |             |              |            |          |
 | 3 (reversed) | EJ  |             |             |             |              |            |          |
 
-|                  |     |             |             |             |              |            |                 |
-|------------------|-----|-------------|-------------|-------------|--------------|------------|-----------------|
-| Model            |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments        |
-| 1                | JE  | 19.76       | 19.36       | 20.44       | 19.85        | JST data   |                 |
-| 2                | JE  | 21.11       | 21.39       | 21.84       | 21.45        |            |                 |
-| 3 (Mecab-Chasen) | JE  | 9.32        | 9.23        | 10.30       | 9.61         |            | Strange Numbers |
-| 4 (Juman)        | JE  | 18.98       | 17.55       | 17.66       | 18.71        |            |                 |
+|                                     |     |             |             |             |              |            |                 |
+|-------------------------------------|-----|-------------|-------------|-------------|--------------|------------|-----------------|
+| Model                               |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments        |
+| 1 (Mecab; No Punctuation)           | JE  | 19.76       | 19.36       | 20.44       | 19.85        | JST data   |                 |
+| 2 (Mecab; Punctuation)              | JE  | 21.11       | 21.39       | 21.84       | 21.45        |            |                 |
+| 3 (Mecab Tokenization & Chasen POS) | JE  | 9.32        | 9.23        | 10.30       | 9.61         |            | Strange Numbers |
+| 4 (Juman Tok & Punctuation)         | JE  | 18.98       | 17.55       | 17.66       | 18.71        |            |                 |
 
 -   JST data 100,000 sentence pairs
 
