@@ -19,6 +19,9 @@
         Practical Grammar Engineering Using HPSG\] (Frederik Fouvry,
         Petter Haugereid, Valia Kordoni, and Melanie Siegel)
 
+    -   \[<http://www.coli.uni-saarland.de/~yzhang/ge/> Introduction to
+        Grammar Engineering with HPSG\] (Yi Zhang)
+
 -   \[<http://www.washington.edu/> University of Washington\] courses on
 
     -   \[<http://courses.washington.edu/ling471/> Multilingual Grammar
