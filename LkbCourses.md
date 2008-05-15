@@ -26,7 +26,7 @@
 
     -   \[<http://courses.washington.edu/ling471/> Multilingual Grammar
         Engineering, 2004\] \[<http://courses.washington.edu/ling567>
-        Multilingual Grammar Engineering, 2005\]
+        Multilingual Grammar Engineering, yearly since 2005\]
         (\[<http://faculty.washington.edu/ebender> Emily Bender\])
 
 -   \[<http://www.ug.edu.gh/> University of Ghana, Accra\] course on
