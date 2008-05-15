@@ -13,7 +13,7 @@ Results (no MERT):
 | 2 (Mecab; Punctuation)              | JE  | 21.11       | 21.39       | 21.84       | 21.45        |            |          |
 | 3 (Mecab Tokenization & Chasen POS) | JE  | 19.14       | 19.56       | 20.14       | 19.58        |            |          |
 | 4 (Juman Tok & No Punctuation)      | JE  | 18.98       | 17.55       | 17.66       | 18.71        |            |          |
-| 5 (Model 4 but with Lemmas too)     | JE  |             |             |             |              |            |          |
+| 5 (Model 4 but with Lemmas too)     | JE  | 20.72       | 21.44       | 21.72       | 21.29        |            |          |
 
 Next:
 
