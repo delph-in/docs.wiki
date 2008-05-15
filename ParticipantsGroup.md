@@ -53,8 +53,6 @@ interfere with access control.
 
 -   [RebeccaDridan](RebeccaDridan)
 
--   [ShaunaEggers](/ShaunaEggers)
-
 -   [LivEllingsen](/LivEllingsen)
 
 -   [DanFlickinger](DanFlickinger)
