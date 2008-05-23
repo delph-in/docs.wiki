@@ -12,7 +12,7 @@ the lkb/script file.
     (mt:read-transfer-rules 
      (list
       (lkb-pathname (parent-directory) "paraphraser.mtr"))
-     "Paraphrasin Rules"
+     "Paraphrasing Rules"
      :filter nil :task :paraphrase)
 
 Then when you parse something, a menu item **Rephrase** should appear,
