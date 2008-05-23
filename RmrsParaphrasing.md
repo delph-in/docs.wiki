@@ -19,9 +19,6 @@ Then when you parse something, a menu item **Rephrase** should appear,
 and this will apply the paraphrase rules to the selected parse, and then
 generate.
 
-**FIXME**: This only works in the CLIM interface for me (FCB) not with
-LUI.
-
 Paraphrasing rules are done with the same
 \[wiki:[TransferRules](TransferRules) transfer rules\] used in MT and
 generation. An example is given below. This will paraphrase *we gave a
