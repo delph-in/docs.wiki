@@ -7,12 +7,16 @@ well as the use of RMRS with shallow processors.
 
 These pages are very much under development: additions would be welcome.
 
-RMRS defines a list of coarse POS distinctions: [RmrsPos](RmrsPos).
-
 RMRS predicates are decorated with the start and end points of the input
 text they correspond to ([RmrsSpan](RmrsSpan)). This makes it easier to
 link RMRS to other annotations, including RMRS from different sources.
 
-Some discussion of topics related to (R)MRS: [RmrsDesign](RmrsDesign)
+-   \[wiki:[RmrsDesign](RmrsDesign) Design\]: Some discussion of topics
+    related to (R)MRS.
+
+-   [RmrsPos](RmrsPos): RMRS defines a list of coarse POS distinctions.
+
+-   [RmrsParaphrasing](RmrsParaphrasing): A discussion of how to
+    paraphrase using (R)MRS
 
 And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
