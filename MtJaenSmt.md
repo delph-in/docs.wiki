@@ -26,7 +26,7 @@ Next:
 | 4 (Juman)    | EJ  |             |             |             |              |            |          |
 | 3 (reversed) | EJ  |             |             |             |              |            |          |
 
--   JST data 100,000 sentence pairs
+-   \[<http://feast.atr.jp/nonverbal/> JST data\] 100,000 sentence pairs
 
 ## Models Under Construction
 
