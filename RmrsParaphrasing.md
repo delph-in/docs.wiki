@@ -17,12 +17,12 @@ the lkb/script file.
 
 Then when you parse something, a menu item **Rephrase** should appear,
 and this will apply the paraphrase rules to the selected parse, and then
-generate.
+generate from the paraphrase.
 
 Paraphrasing rules are done with the same
 \[wiki:[TransferRules](TransferRules) transfer rules\] used in MT and
-generation. An example is given below. This will paraphrase *we gave a
-demo of the system* -&gt; *we demoed the system*.
+generation. An example is given below. This will paraphrase "*We gave a
+demo of the system*" -&gt; "*We demoed the system*".
 
     give+demo_mtr := light_verb_mtr &
     [ INPUT.RELS <! [ PRED "_give_v_1_rel" ],
