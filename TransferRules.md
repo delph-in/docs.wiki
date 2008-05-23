@@ -1,6 +1,7 @@
 This page describes the transfer rule formalism used for, among other
-things, \[wiki:[MachineTranslationTop](MachineTranslationTop) MT\] and
-\[wiki:[JacyGeneration](JacyGeneration) Generation\].
+things, \[wiki:[MachineTranslationTop](MachineTranslationTop) MT\],
+\[wiki:[RmrsParaphrasing](RmrsParaphrasing) paraphrasing\] and
+\[wiki:[JacyGeneration](JacyGeneration) generation\].
 
 [TableOfContents](/TableOfContents)
 
