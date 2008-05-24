@@ -19,4 +19,9 @@ link RMRS to other annotations, including RMRS from different sources.
 -   [RmrsParaphrasing](RmrsParaphrasing): A discussion of how to
     paraphrase using (R)MRS
 
+-   [RmrsModel](RmrsModel): A discussion of the Model Theory of (R)MRS
+
+-   [RmrsDistributional](RmrsDistributional): A discussion of
+    distributional techniques
+
 And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
