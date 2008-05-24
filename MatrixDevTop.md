@@ -12,3 +12,4 @@ Some things we have started documenting:
 -   \["MatrixTDBProcedures"\]
 -   \["MatrixTDBTables"\]
 -   \["matrixdef File Syntax"\]
+-   \["Updating the Customization System"\]
