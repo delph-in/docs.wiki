@@ -33,6 +33,21 @@ demo of the system*" -&gt; "*We demoed the system*".
                     [ PRED _a_q_rel ] !>,
       OUTPUT.RELS <! [ PRED "_demo_v_rel", ARG2 #arg1 ] !> ].
 
+You also need to add the type definitions for the rules, in a file
+called mtr.tdl and load it in the script file. **Note**: copying this
+from the ERG is a good start, although your definition of \*list\* may
+be different (e.g., list).
+
+You may also have to set up the translation grid parameter. For Jacy it
+is:
+
+    (setf *translate-grid* '(:ja . (:ja)))
+
+This says that the grammar can act as a generator server for Japanese
+ourselves and will send off generation requests (from selection
+\`Rephrase' on the parse summary view or \`Generate' on the LOGON MRS
+browser) to a Japanese server, i.e. ourselves. likewise,
+
 ### Paraphrasing using Underspecification
 
 -   Underspecified lexical types (or rules) effectively lead to
