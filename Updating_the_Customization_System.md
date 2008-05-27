@@ -20,12 +20,46 @@ are:
 -   matrix.cgi, a CGI script written in Python. The entry point for the
     customization system.
 
--   deffile.py
+-   deffile.py, which defines the MatrixDefFile class. This class is
+    responsible for creating web pages based on the contents of
+    matrixdef.
 
--   choices.py
+-   choices.py, which defines the ChoicesFile class. This class is
+    responsible for loading, saving, and providing access to the choices
+    file, which contains the user's answers to the questionnaire.
 
--   validate.py
+-   validate.py, which contains code to confirm that the user's current
+    choices are describe a coherent language. (For example, if the user
+    says the language contains no determiners, they must not have
+    defined one.)
 
--   customize.py
+-   customize.py, which contains the code that creates an LKB-compatible
+    grammar based on the current choices.
 
--   tdl.py
+-   tdl.py, which defines the TDLFile class.
+
+Generally speaking, the procedure that must be followed when adding to
+the customization is as follows, assuming the developer is adding to the
+typological range of the system:
+
+1.  The linguistic phenomenon to be covered must be identified, along
+    with its range of possible patterns in the world's languages, and
+    based on this range a set of new choices (names and values) must be
+    defined.
+
+2.  Form fields for the new choices must be added to the matrixdef file.
+
+    1.  If necessary, support for new form field types or behavior (e.g.
+        a drop-down box) must be added to deffile.py.
+
+3.  If any old choices have become obsolete, the version number in
+    choices.py must be incremented. Furthermore, a new up-revving method
+    that converts choices files of version *n-1* to the current version
+    *n* must be added. See the comments in choices.py for details.
+
+4.  New code must be added to validate.py to enforce any constraints on
+    the new choices that must be satisfied before a grammar is created.
+
+5.  Finally, new code must be added to customize.py to create the
+    grammar rules and lexical entries associated with the new
+    phenomenon, based on the new choices.
