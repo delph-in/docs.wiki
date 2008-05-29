@@ -51,7 +51,7 @@ interfere with access control.
 
 -   [ScottDrellishak](ScottDrellishak)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) (July 30--Aug 3)
 
 -   [LivEllingsen](/LivEllingsen)
 
