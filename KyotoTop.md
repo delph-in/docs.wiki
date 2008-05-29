@@ -15,6 +15,13 @@ The purposes of this meeting are to:
 -   create the opportunity for contentful exchange on computational
     grammar research in the DELPH-IN spirit
 
+## Registration
+
+Please register on the [ParticipantsGroup](ParticipantsGroup) page by
+adding the times when you plan to arrive and depart. Note that this is a
+closed summit, you need to be on the
+[ParticipantsGroup](ParticipantsGroup) page to edit it.
+
 ## Location
 
 The meeting will take place in
