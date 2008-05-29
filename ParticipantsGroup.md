@@ -31,7 +31,7 @@ interfere with access control.
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (July 31--Aug 4: I am local)
 
 -   [AntonioBranco](AntonioBranco)
 
