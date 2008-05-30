@@ -27,7 +27,7 @@ interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) (July 27-August 4)
 
 -   [RichardBergmair](RichardBergmair)
 
