@@ -35,3 +35,6 @@
     only become stairs. There would never be an escalator temporarily
     out of order sign, only an escalator temporarily stairs. Sorry for
     the convenience." --- Mitch Hedberg
+
+-   "Telepathy is just the limiting case of ambiguity resolution." ---
+    EMB
