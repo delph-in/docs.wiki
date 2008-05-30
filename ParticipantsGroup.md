@@ -55,7 +55,7 @@ interfere with access control.
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (July 27--Aug 10)
 
 -   [AntskeFokkens](AntskeFokkens)
 
