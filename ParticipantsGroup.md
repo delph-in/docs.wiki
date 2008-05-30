@@ -79,7 +79,7 @@ interfere with access control.
 
 -   [AurelieHerbelot](/AurelieHerbelot)
 
--   [MichaJellinghaus](/MichaJellinghaus)
+-   [MichaJellinghaus](/MichaJellinghaus) (July 31--Aug 3)
 
 -   [BerndKiefer](BerndKiefer)
 
