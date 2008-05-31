@@ -37,4 +37,4 @@
     the convenience." --- Mitch Hedberg
 
 -   "Telepathy is just the limiting case of ambiguity resolution." ---
-    EMB
+    EMB; "I'm in two minds about that." --- FCB
