@@ -28,6 +28,8 @@ Next:
 
 -   \[<http://feast.atr.jp/nonverbal/> JST data\] 100,000 sentence pairs
 
+Eric's systems:
+
 |                        |                         |        |      |      |       |                                            |
 |------------------------|-------------------------|--------|------|------|-------|--------------------------------------------|
 | Model                  | Factors                 | Corpus | Pair | MERT | BLEU  | Comments                                   |
