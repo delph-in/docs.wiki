@@ -30,12 +30,13 @@ Next:
 
 Eric's systems:
 
-|                        |                         |        |      |      |       |                                            |
-|------------------------|-------------------------|--------|------|------|-------|--------------------------------------------|
-| Model                  | Factors                 | Corpus | Pair | MERT | BLEU  | Comments                                   |
-| punctuation; lowercase | none                    | Tanaka | JE   | yes  | 14.39 | tokenization: Mecab; Moses baseline script |
-| punctuation; lowercase | none                    | Tanaka | EJ   | yes  | 26.87 | tokenization: Moses baseline script; Mecab |
-| punctuation; lowercase | surface-&gt;surface+pos | Tanaka | JE   | no   | 11.39 | EN factors: tree tagger                    |
+|                        |                         |         |      |      |       |                                            |
+|------------------------|-------------------------|---------|------|------|-------|--------------------------------------------|
+| Model                  | Factors                 | Corpus  | Pair | MERT | BLEU  | Comments                                   |
+| punctuation; lowercase | none                    | IWSLT06 | JE   | yes  | 36.36 | tokenization: Mecab; Moses baseline script |
+| punctuation; lowercase | none                    | Tanaka  | JE   | yes  | 14.39 | tokenization: Mecab; Moses baseline script |
+| punctuation; lowercase | none                    | Tanaka  | EJ   | yes  | 26.87 | tokenization: Moses baseline script; Mecab |
+| punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | JE   | no   | 11.39 | EN factors: tree tagger                    |
 
 ## Models Under Construction
 
