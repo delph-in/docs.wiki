@@ -19,7 +19,8 @@ the lkb/script file.
 
 Then when you parse something, a menu item **Rephrase** should appear,
 and this will apply the paraphrase rules to the selected parse, and then
-generate from the paraphrase.
+generate from the paraphrase. If you don't get generated output, try
+**Start Server** from the **Generate** menu.
 
 Paraphrasing rules are done with the same
 \[wiki:[TransferRules](TransferRules) transfer rules\] used in MT and
