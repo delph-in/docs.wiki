@@ -35,9 +35,9 @@ Eric's systems:
 | Model                  | Factors                 | Corpus  | Pair | MERT | BLEU  | Comments                                   |
 | punctuation; lowercase | none                    | IWSLT06 | JE   | yes  | --    | tokenization: Mecab; Moses baseline script |
 | punctuation; lowercase | none                    | Tanaka  | JE   | yes  | 14.39 | tokenization: Mecab; Moses baseline script |
-| punctuation; lowercase | none                    | Tanaka  | EJ   | yes  | 26.87 | tokenization: Moses baseline script; Mecab |
 | punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | JE   | no   | 11.39 | EN factors: tree tagger                    |
 | punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | JE   | yes  | 19.06 | EN factors: tree tagger                    |
+| punctuation; lowercase | none                    | Tanaka  | EJ   | yes  | 26.87 | tokenization: Moses baseline script; Mecab |
 | punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | EJ   | yes  | 26.10 | JA factors: [MeCab](/MeCab)                |
 
 ## Models Under Construction
