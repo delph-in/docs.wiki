@@ -161,9 +161,7 @@ interfere with access control.
 
 -   [StefanThater](/StefanThater)
 
--   [JesseTseng](JesseTseng)
-
-(July 28--Aug 3)
+-   [JesseTseng](JesseTseng) (July 28--Aug 3)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
