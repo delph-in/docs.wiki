@@ -38,7 +38,7 @@ Eric's systems:
 | punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | JE   | no   | 11.39 | EN factors: tree tagger                    |
 | punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | JE   | yes  | 19.06 | EN factors: tree tagger                    |
 | punctuation; lowercase | none                    | Tanaka  | EJ   | yes  | 26.87 | tokenization: Moses baseline script; Mecab |
-| punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | EJ   | yes  | 26.10 | JA factors: [MeCab](/MeCab)                |
+| punctuation; lowercase | surface-&gt;surface+pos | Tanaka  | EJ   | yes  | 26.10 | JA factors: Mecab                          |
 
 ## Models Under Construction
 
