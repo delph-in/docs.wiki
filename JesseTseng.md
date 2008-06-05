@@ -1,7 +1,7 @@
 I develop \[wiki:[GrenouilleSummary](GrenouilleSummary) La Grenouille\],
 the French Resource Grammar.
 
-\[<http://www.loria.fr/~tseng/> My web page at Loria\]
+I work at \[<http://w3.univ-tlse2.fr/erss/> CLLE-ERSS\], a joint
+research group of the CNRS & the University of Toulouse.
 
-Moving to \[<http://w3.univ-tlse2.fr/erss/> ERSS\] (Toulouse) in
-September 2007.
+\[<http://www.loria.fr/~tseng/> My old web page at Loria\]
