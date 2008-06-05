@@ -1,6 +1,7 @@
 ## SMAF XML Interface to PET
 
-The SML XML interface to PET is enabled via the -tok=smaf option to PET.
+The SMAF XML interface to PET is enabled via the -tok=smaf option to
+PET.
 
 SMAF XML can be sent directly to the PET input stream (unfortunately,
 each complete input must correspond to a single line -- no newlines!).
