@@ -25,8 +25,8 @@ references in the original parse treebank.
 -   Initialize the generator: (from the LKB top panel): *Options \|
     Expand menu*, and then *Generate \| Index*
 
--   Select appropriate skeletons (e.g. english): (from the itsdb podium)
-    *Options \| Skeleton Root*
+-   Select appropriate skeletons (e.g. english): (from the \[incr
+    tsdb()\] podium) *Options \| Skeleton Root*
 
 -   Select the skeleton you want to use and create the target profile:
     *File \| Create*
