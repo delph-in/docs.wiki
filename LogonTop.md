@@ -30,6 +30,9 @@ for new pages, all prefixed with *Logon*.
 -   [LogonProcessing](LogonProcessing): Documentation of Various Batch
     Processing Facilities
 
+-   [LogonModeling](LogonModeling): Information on training and applying
+    statistical models in LOGON
+
 -   [LogonWishlist](LogonWishlist): Feature requests by LOGON users
 
 # Background Materials
