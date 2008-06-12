@@ -60,7 +60,7 @@ Estimate and export a maxent model:
           (*feature-frequency-threshold* (make-counts :relevant 1)))
       (train "jhpstg.g" "jhpstg.g.mem" :fcp nil :type :mem))
 
-Apply the model trained above to the "rondane" generation treebank:
+Apply the model trained above to a generation treebank rondane.g:
 
     (tsdb :create "rondane-test-profile"
            :skeleton "rondane")
