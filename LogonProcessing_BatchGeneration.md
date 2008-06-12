@@ -56,10 +56,10 @@ references in the original parse treebank.
 
 -   Then perform the labeling step: *Trees \| Update*
 
-PS: Some \[incr tsdb()\] Lisp variables that are relevant for the
-matching/labeling of references include the following:
-\*redwoods-update-exact-p\*, tsdb::\*derivations-comparison-level\*, and
-\*derivations-yield-skews\* (all in the tsdbpackage).
+(ps: Some \[incr tsdb()\] Lisp variables that are relevant for the
+matching/labeling of references include the following (all in the
+tsdbpackage): \*redwoods-update-exact-p\*,
+\*derivations-comparison-level\*, and \*derivations-yield-skews\*.)
 
 # Using the command-line script
 
@@ -80,11 +80,11 @@ related and relevant Lisp varibles.
 -   Parallelize processing and start-up *n* full instantiations of the
     parser client.
 
---limit
+--limit n
 
 -   Sets tsdb::\*tsdb-maximal-number-of-results\*
 
---best
+--best n
 
 --is
 
@@ -102,7 +102,7 @@ related and relevant Lisp varibles.
 -   Changes the grammar from the default ERG and sets the appropriate
     language for skeletons correspondingly.
 
---gold
+--gold string
 
 -   Specify the gold profile (the default being
     gold/${grammar}/${skeleton})
@@ -118,8 +118,6 @@ related and relevant Lisp varibles.
     generation treebank using default feature settings (this can take a
     while) and then train a [MaxEnt](/MaxEnt) realization ranker (again
     using only default estimation settings).
-
---cat
 
 Note that in order to control the maximum number of edges allowed in the
 chart during generation, look for tsdb::\*tsdb-maximal-number-of-edges\*
