@@ -68,8 +68,10 @@ $LOGONROOT/generate script.
 
     generate [ skeleton ]
 
-We document the available command-line options below, as well as some of
-related and relevant Lisp varibles.
+The skeleton argument should name the skeleton you want to use for the
+new target profile that will be created. We document the available
+command-line options below, as well as some related and relevant Lisp
+variables.
 
 --source
 
