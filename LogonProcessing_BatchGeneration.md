@@ -57,9 +57,9 @@ references in the original parse treebank.
 -   Then perform the labeling step: *Trees \| Update*
 
 (ps: Some \[incr tsdb()\] Lisp variables that are relevant for the
-matching/labeling of references include the following (all in the
-tsdbpackage): \*redwoods-update-exact-p\*,
-\*derivations-comparison-level\*, and \*derivations-yield-skews\*.)
+matching/labeling of references include the following:[BR](/BR)
+\*redwoods-update-exact-p\*, \*derivations-comparison-level\*, and
+\*derivations-yield-skews\*.)
 
 # Using the command-line script
 
