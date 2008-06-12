@@ -31,7 +31,8 @@ references in the original parse treebank.
 -   Select the skeleton you want to use and create the target profile:
     *File \| Create*
 
--   Select the corresponding gold profile
+-   Select the corresponding gold profile (assumed to be thinned, i.e.
+    containing the MRSs for the preferred parses).
 
 -   Select generation as batch processing mode: *Process \| Switches \|
     Generation*
@@ -55,9 +56,71 @@ references in the original parse treebank.
 
 -   Then perform the labeling step: *Trees \| Update*
 
+PS: Some \[incr tsdb()\] Lisp variables that are relevant for the
+matching/labeling of references include the following:
+\*redwoods-update-exact-p\*, tsdb::\*derivations-comparison-level\*, and
+\*derivations-yield-skews\* (all in the tsdbpackage).
+
 # Using the command-line script
 
-The procedure described above can also be performed using the
-$LOGONROOT/generate script, which also makes some additional options
-available. We document the command-line options below, as well as some
-of related and relevant Lisp varibles.
+The procedure described above can also be performed by using the
+$LOGONROOT/generate script.
+
+    generate [ skeleton ]
+
+We document the available command-line options below, as well as some of
+related and relevant Lisp varibles.
+
+--source
+
+-   Compile the LOGON system from source.
+
+--count n
+
+-   Parallelize processing and start-up *n* full instantiations of the
+    parser client.
+
+--limit
+
+-   Sets tsdb::\*tsdb-maximal-number-of-results\*
+
+--best
+
+--is
+
+-   Surpress MRS specification about information structure in
+    generation. Controlled by way of the variable
+    mrs::\*ignored-sem-features\*.
+
+--suffix string
+
+-   Append string to the name for the newly created profile (e.g. when
+    more than one run per day needs to be recorded).
+
+--jacy [BR](/BR) --gg
+
+-   Changes the grammar from the default ERG and sets the appropriate
+    language for skeletons correspondingly.
+
+--gold
+
+-   Specify the gold profile (the default being
+    gold/${grammar}/${skeleton})
+
+--update
+
+-   Do *not* perform the update step (i.e. automatically identifying and
+    labeling references).
+
+--cache
+
+-   In the same pass, create a feature cache for the newly created
+    generation treebank using default feature settings (this can take a
+    while) and then train a [MaxEnt](/MaxEnt) realization ranker (again
+    using only default estimation settings).
+
+--cat
+
+Note that in order to control the maximum number of edges allowed in the
+chart during generation, look for tsdb::\*tsdb-maximal-number-of-edges\*
+in $LOGONROOT/generate (currently defaults to 100,000).
