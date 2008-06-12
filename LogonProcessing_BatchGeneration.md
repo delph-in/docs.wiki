@@ -75,17 +75,6 @@ related and relevant Lisp varibles.
 
 -   Compile the LOGON system from source.
 
---count n
-
--   Parallelize processing and start-up *n* full instantiations of the
-    parser client.
-
---limit n
-
--   Sets tsdb::\*tsdb-maximal-number-of-results\*
-
---best n
-
 --is
 
 -   Surpress MRS specification about information structure in
@@ -119,6 +108,19 @@ related and relevant Lisp varibles.
     while) and then train a [MaxEnt](/MaxEnt) realization ranker (again
     using only default estimation settings).
 
-Note that in order to control the maximum number of edges allowed in the
+--count n
+
+-   Parallelize processing and start-up *n* full instantiations of the
+    parser client.
+
+--limit n
+
+-   Sets tsdb::\*tsdb-maximal-number-of-results\*.
+
+--best n
+
+-   Sets tsdb::\*tsdb-maximal-number-of-analyses\*.
+
+(PS: In order to control the maximum number of edges allowed in the
 chart during generation, look for tsdb::\*tsdb-maximal-number-of-edges\*
-in $LOGONROOT/generate (currently defaults to 100,000).
+in the generate script (currently defaults to 100,000)).
