@@ -60,4 +60,4 @@ references in the original parse treebank.
 The procedure described above can also be performed using the
 $LOGONROOT/generate script, which also makes some additional options
 available. We document the command-line options below, as well as some
-of the related and relevant Lisp varibles.
+of related and relevant Lisp varibles.
