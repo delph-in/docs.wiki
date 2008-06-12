@@ -34,8 +34,8 @@ Run a single experiment using 5-fold cross-validation:
                   test
                   :nfold 5)
 
-Run batch grid of 10-fold [MaxEnt](/MaxEnt) experiments on "jhpstg.g",
-iterating through several configurations of parameters:
+Run batch grid of 10-fold maxent experiments on "jhpstg.g", iterating
+through several configurations of parameters:
 
     (batch-experiment :type :mem
                       :variance '(nil 1000 100 10 1 1.0e-1 1.0e-2)
@@ -51,7 +51,7 @@ iterating through several configurations of parameters:
                       :compact t
                       :train-percentage nil)
 
-Estimate and export a [MaxEnt](/MaxEnt) model:
+Estimate and export a maxent model:
 
     (let ((*feature-grandparenting* 3)
           (*feature-ngram-size* 3)
