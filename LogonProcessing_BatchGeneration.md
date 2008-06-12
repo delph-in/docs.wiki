@@ -56,3 +56,8 @@ references in the original parse treebank.
 -   Then perform the labeling step: *Trees \| Update*
 
 # Using the command-line script
+
+The procedure described above can also be performed using the
+$LOGONROOT/generate script, which also makes some additional options
+available. We document the command-line options below, as well as some
+of the related and relevant Lisp varibles.
