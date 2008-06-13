@@ -2,7 +2,7 @@ This is the timetable for the \[wiki:[KyotoTop](KyotoTop) DELPHIN-2008
 Summit\].
 
 Each general session should have an organizer and a scribe (enclosed in
-brackets\~).
+brackets).
 
 ### Jul-31
 
