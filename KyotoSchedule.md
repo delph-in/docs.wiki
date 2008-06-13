@@ -1,4 +1,4 @@
-This is the timetable for the \[wiki:[KyotoTop](KyotoTop) DELPHIN-2008
+This is the timetable for the \[wiki:[KyotoTop](KyotoTop) DELPH-IN 2008
 Summit\].
 
 Each general session should have an organizer and a scribe (enclosed in
