@@ -53,8 +53,6 @@ We would like to hear your preferences and suggestions on the following:
     institutions, and (b) longer detailed presentations on specialised
     DELPH-IN research issues; (c) demos of systems, tools, lingware and
     resources
-4.  your preference on tutorials; should we have a couple in this year's
-    summit, as well?
 
 Please email me (<bond@ieee.org>) or add them directly to the wiki here:
 
@@ -73,13 +71,7 @@ Please email me (<bond@ieee.org>) or add them directly to the wiki here:
 
 ## Schedule
 
-### Thursday (Jul 31)
-
-### Friday (Aug 1)
-
-### Saturday (Aug 2)
-
-### Sunday (Aug 3)
+[KyotoSchedule](KyotoSchedule)
 
 # Previous Meetings
 
