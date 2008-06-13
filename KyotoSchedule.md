@@ -1,20 +1,21 @@
 This is the timetable for the \[wiki:[KyotoTop](KyotoTop) DELPHIN-2008
 Summit\].
 
-Each general session has a scribe enclosed in brackets.
+Each general session should have an organizer and a scribe (enclosed in
+brackets\~).
 
 ### Jul-31
 
--   site updates (15 min)
+-   Short Site Updates (15 min)
     -   NICT [FrancisBond](FrancisBond)
 
     -   UW [EmilyBender](EmilyBender)
--   agenda setting
+-   Agenda Setting
 
 **Lunch**
 
--   tool updates (30 min)
--   grammar updates (30 min)
+-   Tool Issues (30 min)
+-   Grammar Issues (30 min)
     -   argument composition [EmilyBender](EmilyBender)
 
 ### Aug-01
