@@ -25,10 +25,21 @@ Set the feature parameters. The defaults correspond to:
 
 [BR](/BR)
 
-Create a feature cache for the profile jhpstg.g (we typically use the .g
-to denote a generation treebank):
+Create a feature cache for the (virtual) profile jhpstg.g (we typically
+use the .g to denote a generation treebank):
 
     (operate-on-profiles (list "jhpstg.g") :task :fc))
+
+Intended as a one-time operation, the feature caching extracts all the
+features from the treebank and stores them in a (BDB) data base within
+the respective profile directories (named fc.bdb). When running
+experiments later, this means that we simply look up the features in the
+DB, saving us the cost of extraction. A symbol-table named fc.mlm
+(created within the jhpstg.g profile for the example above) records the
+mapping from symbolic feature representation to numerical indexes (as
+used for model estimation and DB storage). The symbol-table is only
+referenced when exporting or applying a model to new data (see example
+below).
 
 [BR](/BR)
 
