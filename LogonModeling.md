@@ -26,7 +26,7 @@ Set the feature parameters. The defaults correspond to:
 [BR](/BR)
 
 Create a feature cache for the (virtual) profile jhpstg.g (we typically
-use the .g to denote a generation treebank):
+use the .g suffix for generation treebanks):
 
     (operate-on-profiles (list "jhpstg.g") :task :fc))
 
@@ -36,7 +36,7 @@ the respective profile directories (named fc.bdb). When running
 experiments later, this means that we simply look up the features in the
 DB, saving us the cost of extraction. A symbol-table named fc.mlm
 (created within the jhpstg.g profile for the example above) records the
-mapping from symbolic feature representation to numerical indexes (as
+mapping from symbolic feature representations to numerical indexes (as
 used for model estimation and DB storage). The symbol-table is only
 referenced when exporting or applying a model to new data (see example
 below).
@@ -98,6 +98,9 @@ when creating target profiles.
           (*feature-frequency-threshold* (make-counts :relevant 1)))
       (train "jhpstg.g" "jhpstg.g.mem" :fcp nil :type :mem))
 
+This writes the estimated model to jhpstg.g.mem (for more information on
+the format, see ch. 6 of
+\[<http://www.velldal.net/erik/pubs/Velldal08.pdf> Velldal '08\]).
 [BR](/BR)
 
 Applying the model trained above to the generation treebank rondane.g:
