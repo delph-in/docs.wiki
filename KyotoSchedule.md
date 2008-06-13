@@ -7,15 +7,20 @@ brackets).
 ### Jul-31
 
 -   Short Site Updates (15 min)
-    -   NICT [FrancisBond](FrancisBond)
+    -   *NICT* [FrancisBond](FrancisBond)
 
-    -   UW [EmilyBender](EmilyBender)
+    -   *UW* [EmilyBender](EmilyBender)
 -   Agenda Setting
 
 **Lunch**
 
--   Tool Issues (30 min)
--   Grammar Issues (30 min)
+More detailed updates.
+
+-   Applications
+    -   *Acquiring MT Rules for [JaEn](/JaEn)*
+        [ErichNichols](/ErichNichols)
+-   Tools (30 min)
+-   Grammars (30 min)
     -   argument composition [EmilyBender](EmilyBender)
 
 ### Aug-01
