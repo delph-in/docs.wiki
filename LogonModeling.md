@@ -101,8 +101,9 @@ when creating target profiles.
 
 This writes the estimated model to jhpstg.g.mem (for more information on
 the format, see ch. 6 of
-\[<http://www.velldal.net/erik/pubs/Velldal08.pdf> Velldal '08\]).
-[BR](/BR)
+\[<http://www.velldal.net/erik/pubs/Velldal08.pdf> Velldal '08\]). The
+keyword argument :fcp nil means that we do not want to create a feature
+cache, but rather use the one we already have. [BR](/BR)
 
 Applying the model trained above to the generation treebank rondane.g:
 
