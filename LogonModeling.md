@@ -28,7 +28,8 @@ Set the feature parameters. The defaults correspond to:
 Create a feature cache for the (virtual) profile jhpstg.g (we typically
 use the .g suffix for generation treebanks):
 
-    (operate-on-profiles (list "jhpstg.g") :task :fc))
+    (setq gold "jhpstg.g")
+    (operate-on-profiles (list gold) :task :fc))
 
 Intended as a one-time operation, the feature caching extracts all the
 features from the treebank and stores them in a (BDB) data base within
