@@ -54,7 +54,8 @@ Nagashi Sōmen\]
 
 ### Aug-03
 
--   Small groups actually working!
+-   Breakout into small groups to work on issues raised during the
+    summit.
 
 **Lunch**
 
