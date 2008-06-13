@@ -39,22 +39,21 @@ Please see the HPSG-2008
 \[<http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/hotel-e.html>
 accommodation page\].
 
+Note that you need to book your hotel before the end of June to get the
+discount.
+
 # Program
 
-## Feedback Requested
+The tentative program is up at: [KyotoSchedule](KyotoSchedule).
 
-We would like to hear your preferences and suggestions on the following:
+We would still like to hear your preferences and suggestions, especially
+on the following:
 
-1.  topics that you'd like to see discussed at the summit;
-2.  topics that you'd like to present at the summit;
-3.  the type of your presentation to be more specific, we are currently
-    thinking of including in the program (a) shorter status reports on
-    the research carried out in our various DELPH-IN participating
-    institutions, and (b) longer detailed presentations on specialised
-    DELPH-IN research issues; (c) demos of systems, tools, lingware and
-    resources
+1.  topics that you'd like to see discussed at the summit
+2.  topics that you'd like to present at the summit
 
-Please email me (<bond@ieee.org>) or add them directly to the wiki here:
+Please add them directly to the wiki here, on the schedule or email me
+(<bond@ieee.org>).
 
 *Suggestions*:
 
@@ -69,10 +68,6 @@ Please email me (<bond@ieee.org>) or add them directly to the wiki here:
     -   try to parse some text beforehand and look at issues
         cross-lingusitically
 
-## Schedule
-
-[KyotoSchedule](KyotoSchedule)
-
 # Previous Meetings
 
 -   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
@@ -86,12 +81,13 @@ Please email me (<bond@ieee.org>) or add them directly to the wiki here:
 If you have any questions or comments, please email
 [FrancisBond](FrancisBond) (<bond@ieee.org>):
 
-    Francis Bond                            Tel: 0774-98-6847 (Japan +81)
-    NICT Computational Linguistics Group    Fax: 0774-98-6961 (Japan +81)
-    3-5 Hikaridai, Seika-cho, Soraku-gun, Kyoto, 619-0289 Japan  
+    Francis Bond <bond@ieee.org>            Tel: 0774-95-1391 (Japan +81)
+    NICT Language Infrastructure Group      Fax: 0774-95-1308 (Japan +81)   
+    3-2-2 Hikaridai, Seika-cho, Soraku-gun, Kyoto, 619-0288 Japan  
 
 ## Local Organizers
 
 -   Sanae Fujita (NTT)
 -   Kyoko Kanzaki (NICT)
 -   Takayuki Kuribayashi (NICT)
+-   Eric Nichols (NAIST)
