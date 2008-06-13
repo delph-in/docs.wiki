@@ -1,0 +1,66 @@
+This is the timetable for the \[wiki:[KyotoTop](KyotoTop) DELPHIN-2008
+Summit\].
+
+Each general session has a scribe enclosed in brackets.
+
+### Jul-31
+
+-   site updates (15 min)
+    -   NICT [FrancisBond](FrancisBond)
+
+    -   UW [EmilyBender](EmilyBender)
+-   agenda setting
+
+**Lunch**
+
+-   tool updates (30 min)
+-   grammar updates (30 min)
+    -   argument composition [EmilyBender](EmilyBender)
+
+### Aug-01
+
+-   Robustness ([FrancisBond](FrancisBond))
+
+    -   supertagger, unknown words, ...
+
+-   Lexical acquisition and immature grammars
+
+-   Scoring model building tutorial
+    -   parsing
+    -   generation
+    -   MT
+
+**Lunch** -
+\[[http://en.wikipedia.org/wiki/Sōmen](http://en.wikipedia.org/wiki/Sōmen)
+Nagashi Sōmen\]
+
+-   Shared Parsing task ([EricNichols](/EricNichols))
+
+-   Parser Evaluation/Comparison
+    -   especially comparing resources in different formats
+
+-   Special Student Get Together ([RebeccaDridan](RebeccaDridan))
+
+### Aug-02
+
+-   (R)MRS comparison tools and issues
+
+**Lunch**
+
+**Excursion**: Nara Park and the great Buddha
+
+**Banquet**
+
+### Aug-03
+
+-   Small groups actually working!
+
+**Lunch**
+
+-   Plenary session: Where do we go from here
+    -   Applications which showcase deep grammars
+    -   Means for increasing intra-DELPH-IN collaboration
+    -   Assessment of current visibility of DELPH-IN in the field and
+        means for increasing it
+
+**19:00** Jazz concert in the park!
