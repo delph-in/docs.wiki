@@ -21,7 +21,10 @@ More detailed updates.
         [ErichNichols](/ErichNichols)
 -   Tools (30 min)
 -   Grammars (30 min)
-    -   argument composition [EmilyBender](EmilyBender)
+    -   argument composition ([EmilyBender](EmilyBender))
+
+    -   A preliminary report: Tense and Aspect in the Matrix (Laurie
+        Poulson)
 
 ### Aug-01
 
