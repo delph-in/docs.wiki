@@ -95,8 +95,10 @@ How is working on Paraphrase/rule extraction?
 
 -   Mischa, Wang, Eric, Stephan (dictionary) all MT
 -   It would be nice to share tools
--   \* Laurie: big dictionary building project at Washington
--   \* FCB: we could use wordnet
+    -   Laurie: big dictionary building project at University of
+        Washington
+        -   <http://www.cs.washington.edu/research/panlingual/>
+    -   FCB: we could use wordnet
 
 What are some phenomena we can handle now? (can we map them to situation
 types: LH?)
