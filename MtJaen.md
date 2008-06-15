@@ -21,4 +21,5 @@ The first version of Jaen is described in:
         Machine Translation: Workshop at MT Summit X*, pp 15--22,
         Phuket.
 
-Some results can be found here: \[wiki:[MtJaenTanaka](MtJaenTanaka)\].
+Some results can be found here: \[wiki:[MtJaenTanaka](MtJaenTanaka)
+MTJaenTanaka\].
