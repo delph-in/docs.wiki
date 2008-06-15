@@ -21,10 +21,13 @@ More detailed updates.
         [ErichNichols](/ErichNichols)
 -   Tools (30 min)
 -   Grammars (30 min)
-    -   argument composition ([EmilyBender](EmilyBender))
+    -   *Argument composition* ([EmilyBender](EmilyBender))
 
-    -   A preliminary report: Tense and Aspect in the Matrix (Laurie
+    -   *A preliminary report: Tense and Aspect in the Matrix* (Laurie
         Poulson)
+
+    -   *Next steps in simplifying DELPH-IN MRS representations*
+        [DanFlickinger](DanFlickinger)
 
 ### Aug-01
 
