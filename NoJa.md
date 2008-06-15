@@ -213,3 +213,41 @@ Gain the admiration and respect of many by:
 -   setting up the tsdb cpus as a list append... + Japanese grammar
     overgenerates passive (passive is PASS +, non-passive is boolean) -
     fix in vpm
+
+# Differences in attributes
+
+Jacy (copying the ERG) has tense on prepositions, while Norsource
+doesn't. This caused some problems. We solved them as follows:
+
+Add some types (to mrs.tdl) these mark events for which the entire
+attribute will be deleted:
+
+    ditch-tense := tense.
+    ditch-mood := mood.
+
+Use these in out.vpm to delete the attribute **iff** marked with
+ditch-tense, otherwise to pass the values across.
+
+    TENSE : TENSE
+     ditch-tense => !
+      * >> *
+
+    MOOD : MOOD
+      ditch-mood => !
+      * >> *
+
+In the input munging norse.tdl, find all prepositions with a regular
+expression and then mark them to have tense and mood deleted.
+
+    prep_mark_jf := monotonic_mtr &
+    [ CONTEXT.RELS < [ PRED "~_p_", LBL #h0, ARG0 #e & e ] >,
+      FILTER.RELS < [ PRED "prep_swap_mark", LBL #h0, ARG0 #e ] >,
+      OUTPUT.RELS < [ PRED "prep_swap_mark", LBL #h0, ARG0 #e ] >,
+      FLAGS.EQUAL < #e > ].
+
+    specialize_prep_nf & monotonic_mtr &
+    [ INPUT.RELS < [ LBL #h, ARG0 #e],
+                   [ PRED "prep_swap_mark", LBL #h, ARG0 #e ] >,
+      OUTPUT.RELS < +copy+ &  [ ARG0 #e &
+                                        [TENSE ditch-tense,  
+                                         MOOD ditch-mood] ] > ].
