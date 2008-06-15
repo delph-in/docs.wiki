@@ -217,7 +217,8 @@ Gain the admiration and respect of many by:
 # Differences in attributes
 
 Jacy (copying the ERG) has tense on prepositions, while Norsource
-doesn't. This caused some problems. We solved them as follows:
+doesn't. This caused some problems. We solved them, using the
+\[wiki:[LogonVpm](LogonVpm) variable property mapping\], as follows:
 
 Add some types (to mrs.tdl) these mark events for which the entire
 attribute will be deleted:
