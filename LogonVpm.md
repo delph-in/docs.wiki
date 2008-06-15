@@ -137,4 +137,9 @@ your settings file:
 To provide multi-VPM support in PET, this interface will likely change
 in the future.
 
+# Cross References
+
+There is a discussion of how to delete and attribute for only some
+predicates at [NoJa](NoJa).
+
 # ToDo
