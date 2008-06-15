@@ -22,4 +22,4 @@ The first version of Jaen is described in:
         Phuket.
 
 Some results can be found here: \[wiki:[MtJaenTanaka](MtJaenTanaka)
-MTJaenTanaka\].
+Tanaka Corpus\].
