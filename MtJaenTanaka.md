@@ -23,15 +23,16 @@
 | +IF/THEN                            | 06/09 | 2764 / 4500 (61.42%)     | 720 / 2764 (26.05%)     | 494 / 720 (68.61%)     | 494 / 4500 (10.98%) | 12.00     | 21.34     |
 | +GEN, +GEDICT, +STRICT\_N, SPURIOUS | 06/16 | 2463 / 3712 (**66.35%**) | 648 / 2463 (**26.31%**) | 410 / 648 (63.27%)     | 410 / 3712 (11.05%) | 11.95     | 21.55     |
 
-# System Changes
+# System Changes Legend
 
-**PRO**: fixed pronoun handling **HAND**: added handcrafted lexical
-items **SYNC**: synchronized rel names in grammar and handcrafted rules
-**IF/THEN**: fixed handling of 〜えば／〜たら／〜なら -&gt; if/then
-**GEN*: added generic entries to Japanese grammar for unknown words in
-Tanaka corpus*** GEDICT**: Added translation rules from Edict for
-generic entries** STRICT\_N**: added checks to make sure ARG0 is of type
-x for noun rules** STRICT\_V**: added checks to make sure ARG0 is of
-type e for verb rules** SPURIOUS**: reduced spurious ambiguity by
-removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese
-grammar** CONJ**: fixed conjunction\_mtr definition**
+\|\| **PRO** \|\| fixed pronoun handling \|\| **HAND** \|\| added
+handcrafted lexical items \|\| **SYNC** \|\| synchronized rel names in
+grammar and handcrafted rules \|\| **IF/THEN** \|\| fixed handling of
+〜えば／〜たら／〜なら -&gt; if/then \|\| **GEN *\|\| added generic
+entries to Japanese grammar for unknown words in Tanaka corpus \|\|***
+GEDICT **\|\| added translation rules from Edict for generic entries
+\|\|** STRICT\_N **\|\| added checks to make sure ARG0 is of type x for
+noun rules \|\|** STRICT\_V **\|\| added checks to make sure ARG0 is of
+type e for verb rules \|\|** SPURIOUS **\|\| reduced spurious ambiguity
+by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese
+grammar \|\|** CONJ **\|\| fixed conjunction\_mtr definition**
