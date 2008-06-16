@@ -123,7 +123,7 @@ interfere with access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen)
+-   [StephanOepen](StephanOepen) (July 30 -- Aug 3)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
