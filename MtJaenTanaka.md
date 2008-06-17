@@ -28,17 +28,18 @@
 
 # System Changes Legend
 
-|             |                                                                                                       |
-|-------------|-------------------------------------------------------------------------------------------------------|
-| **PRO**     | fixed pronoun handling                                                                                |
-| **HAND**    | added handcrafted lexical items                                                                       |
-| **SYNC**    | synchronized rel names in grammar and handcrafted rules                                               |
-| **IF/THEN** | fixed handling of 〜えば／〜たら／〜なら -&gt; if/then                                                |
-| **GEN **    | added generic entries to Japanese grammar for unknown words in Tanaka corpus                          |
-| GEDICT      | added translation rules from Edict for generic entries                                                |
-| STRICT\_N   | added checks to make sure ARG0 is of type x for noun rules                                            |
-| STRICT\_V   | added checks to make sure ARG0 is of type e for verb rules                                            |
-| SPURIOUS    | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar |
-| CONJ        | fixed conjunction\_mtr definition                                                                     |
-| PET         | switched to PET for parsing Japanese                                                                  |
-| PMODEL      | parsing model trained on Tanaka corpus                                                                |
+|             |                                                                                                          |
+|-------------|----------------------------------------------------------------------------------------------------------|
+| **PRO**     | fixed pronoun handling                                                                                   |
+| **HAND**    | added handcrafted lexical items                                                                          |
+| **SYNC**    | synchronized rel names in grammar and handcrafted rules                                                  |
+| **IF/THEN** | fixed handling of 〜えば／〜たら／〜なら -&gt; if/then                                                   |
+| **GEN **    | added generic entries to Japanese grammar for unknown words in Tanaka corpus                             |
+| GEDICT      | added translation rules from Edict for generic entries                                                   |
+| VN          | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing |
+| STRICT\_N   | added checks to make sure ARG0 is of type x for noun rules                                               |
+| STRICT\_V   | added checks to make sure ARG0 is of type e for verb rules                                               |
+| SPURIOUS    | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar    |
+| CONJ        | fixed conjunction\_mtr definition                                                                        |
+| PET         | switched to PET for parsing Japanese                                                                     |
+| PMODEL      | parsing model trained on Tanaka corpus                                                                   |
