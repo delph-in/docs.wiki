@@ -6,14 +6,15 @@ understandable or useful to anyone outside the project.
 
 Results (no MERT):
 
-|                                     |     |             |             |             |              |            |          |
-|-------------------------------------|-----|-------------|-------------|-------------|--------------|------------|----------|
-| Model                               |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments |
-| 1 (Mecab; No Punctuation)           | JE  | 19.76       | 19.36       | 20.44       | 19.85        | JST data   |          |
-| 2 (Mecab; Punctuation)              | JE  | 21.11       | 21.39       | 21.84       | 21.45        |            |          |
-| 3 (Mecab Tokenization & Chasen POS) | JE  | 19.14       | 19.56       | 20.14       | 19.58        |            |          |
-| 4 (Juman Tok & No Punctuation)      | JE  | 18.98       | 17.55       | 17.66       | 18.71        |            |          |
-| 5 (Model 4 but with Lemmas too)     | JE  | 20.72       | 21.44       | 21.72       | 21.29        |            |          |
+|                                       |                                                                                                                 |     |             |             |             |              |            |          |
+|---------------------------------------|-----------------------------------------------------------------------------------------------------------------|-----|-------------|-------------|-------------|--------------|------------|----------|
+| Model                                 | Factors                                                                                                         |     | Test 1 BLEU | Test 2 BLEU | Test 3 BLEU | Average BLEU | Time taken | Comments |
+| Mecab; No Punctuation)                | surface--&gt;surface                                                                                            | JE  | 19.76       | 19.36       | 20.44       | 19.85        | JST data   |          |
+| Mecab; Punctuation)                   | surface--&gt;surface                                                                                            | JE  | 21.11       | 21.39       | 21.84       | 21.45        |            |          |
+| Mecab Tokenization & Chasen POS)      | surface--&gt;surface pos--&gt;pos                                                                               | JE  | 19.14       | 19.56       | 20.14       | 19.58        |            |          |
+| Juman No Punctuation)                 | surface--&gt;surface pos--&gt;pos                                                                               | JE  | 18.98       | 17.55       | 17.66       | 18.71        |            |          |
+| Juman & Punctuation, Lemmas too)      | surface--&gt;surface pos--&gt;pos lemma,pos--&gt;lemma lemma,pos--&gt;surface                                   | JE  | 20.72       | 21.44       | 21.72       | 21.29        |            |          |
+| Mecab Punctuation, POS, Lemmas, Morph | t2:surface--&gt;surface, t0:lemma--&gt;lemma, g1:lemma--&gt;pos, t1: morph--&gt;pos, g2: pos,lemma--&gt;surface | JE  | 19.68       | 19.87       | 19.59       | 19.71        |            |          |
 
 Next:
 
