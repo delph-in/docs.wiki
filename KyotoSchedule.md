@@ -29,6 +29,9 @@ More detailed updates.
     -   *Next steps in simplifying DELPH-IN MRS representations*
         [DanFlickinger](DanFlickinger)
 
+    -   *Case, person, number, and gender in the Matrix* (Scott
+        Drellishak)
+
 ### Aug-01
 
 -   Robustness ([FrancisBond](FrancisBond))
