@@ -190,3 +190,5 @@ interfere with access control.
 -   [YiZhang](YiZhang) (July 31--Aug 3)
 
 -   [BartCramer](BartCramer)
+
+-   [YoSato](/YoSato)
