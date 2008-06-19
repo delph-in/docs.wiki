@@ -75,7 +75,12 @@ Nagashi Sōmen\]
 
 -   Plenary session: Where do we go from here
     -   Applications which showcase deep grammars
-    -   Means for increasing intra-DELPH-IN collaboration
+    -   Means for increasing intra-DELPH-IN collaboration and
+        communication
+        -   Paper exchange ([EmilyBender](EmilyBender),
+            [RebeccaDridan](RebeccaDridan))
+
+        -   Use of mailing lists, wiki
     -   Assessment of current visibility of DELPH-IN in the field and
         means for increasing it
 
