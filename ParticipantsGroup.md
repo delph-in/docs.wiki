@@ -175,7 +175,7 @@ interfere with access control.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
--   [RuiWang](/RuiWang)
+-   [RuiWang](/RuiWang) (July 31--Aug 3)
 
 -   [JaehyungYang](/JaehyungYang)
 
@@ -192,5 +192,3 @@ interfere with access control.
 -   [BartCramer](BartCramer)
 
 -   [YoSato](/YoSato)
-
--   [RuiWang](/RuiWang) (July 31--Aug 3)
