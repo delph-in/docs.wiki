@@ -25,7 +25,7 @@ interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
--   [NuriaBel](/NuriaBel)
+-   [NuriaBel](/NuriaBel) (Jul 28 - Aug 4)
 
 -   [EmilyBender](EmilyBender) (July 27-August 4)
 
@@ -101,7 +101,7 @@ interfere with access control.
 
 -   [RobMalouf](/RobMalouf)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (Jul 28 - Aug 4)
 
 -   [YujiMatsumoto](/YujiMatsumoto)
 
