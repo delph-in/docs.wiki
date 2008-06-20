@@ -31,16 +31,15 @@ Next:
 
 Eric's systems:
 
-|                        |                                                                           |         |      |      |           |                                            |          |
-|------------------------|---------------------------------------------------------------------------|---------|------|------|-----------|--------------------------------------------|----------|
-| Model                  | Factors                                                                   | Corpus  | Pair | MERT | BLEU      | Comments                                   | Time     |
-| punctuation; lowercase | none                                                                      | IWSLT06 | JE   | yes  | --        | tokenization: Mecab; Moses baseline script |          |
-| punctuation; lowercase | none                                                                      | Tanaka  | JE   | yes  | 14.39     | tokenization: Mecab; Moses baseline script |          |
-| punctuation; lowercase | surface-&gt;surface+pos                                                   | Tanaka  | JE   | no   | 11.39     | EN factors: tree tagger                    | &lt; 24h |
-| punctuation; lowercase | surface-&gt;surface+pos                                                   | Tanaka  | JE   | yes  | **19.06** | EN factors: tree tagger                    |          |
-| punctuation; lowercase | t: lemma-&gt;lemma; morph-&gt;pos g: lemma-&gt;pos; lemma+pos-&gt;surface | Tanaka  | JE   | yes  | 18.67     | JA factors: Mecab; EN factors: tree tagger |          |
-| punctuation; lowercase | none                                                                      | Tanaka  | EJ   | yes  | **26.87** | tokenization: Moses baseline script; Mecab |          |
-| punctuation; lowercase | surface-&gt;surface+pos                                                   | Tanaka  | EJ   | yes  | 26.10     | JA factors: Mecab                          |          |
+|                        |                                                                           |         |      |          |           |                                            |         |
+|------------------------|---------------------------------------------------------------------------|---------|------|----------|-----------|--------------------------------------------|---------|
+| Model                  | Factors                                                                   | Corpus  | Pair | pre-MERT | BLEU      | Comments                                   | Time    |
+| punctuation; lowercase | none                                                                      | IWSLT06 | JE   | yes      | --        | tokenization: Mecab; Moses baseline script |         |
+| punctuation; lowercase | none                                                                      | Tanaka  | JE   | yes      | 14.39     | tokenization: Mecab; Moses baseline script |         |
+| punctuation; lowercase | surface-&gt;surface+pos                                                   | Tanaka  | JE   | 11.39    | **19.06** | EN factors: tree tagger                    | &lt; 24 |
+| punctuation; lowercase | t: lemma-&gt;lemma; morph-&gt;pos g: lemma-&gt;pos; lemma+pos-&gt;surface | Tanaka  | JE   | yes      | 18.67     | JA factors: Mecab; EN factors: tree tagger |         |
+| punctuation; lowercase | none                                                                      | Tanaka  | EJ   | yes      | **26.87** | tokenization: Moses baseline script; Mecab |         |
+| punctuation; lowercase | surface-&gt;surface+pos                                                   | Tanaka  | EJ   | yes      | 26.10     | JA factors: Mecab                          |         |
 
 ## Models Under Construction
 
