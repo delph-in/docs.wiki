@@ -39,6 +39,8 @@ More detailed updates.
     -   supertagger, unknown words, ...
 
 -   Lexical acquisition and immature grammars
+    -   *Multilingual lexeme translation: Using mature lexicons to
+        bootstrap immature ones* ([MichaelGoodman](MichaelGoodman))
 
 -   Scoring model building tutorial
     -   parsing
