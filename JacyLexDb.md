@@ -116,3 +116,34 @@ load the lexicon from CVS.
 
 -   currently we can't delete entries, so we mark anything we want to
     delete with the string *delete* in the comment field.
+
+# Priveleges
+
+How to allow multiple people to access the same DB:
+
+    jacy=#  GRANT ALL  ON  lex_key to bond;
+    GRANT
+    jacy=#  GRANT ALL  ON  semi_extra to bond;
+    GRANT
+    jacy=#  GRANT ALL  ON  semi_frame to bond;
+    GRANT
+    jacy=#  GRANT ALL  ON  semi_mod to bond;
+    GRANT
+    jacy=#  GRANT ALL  ON  semi_obj to bond;
+    GRANT
+    jacy=#  GRANT ALL  ON  semi_var to bond;
+    GRANT
+    jacy=# \dp
+                             Access privileges for database "jacy"
+     Schema |    Name    | Type  |                    Access privileges                     
+    --------+------------+-------+----------------------------------------------------------
+     public | dfn        | table | {bond=arwdxt/bond,kuribayashi=arwdxt/bond}
+     public | lex        | table | {bond=arwdxt/bond,kuribayashi=arwdxt/bond}
+     public | lex_key    | table | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+     public | semi_extra | table | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+     public | semi_frame | table | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+     public | semi_mod   | table | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+     public | semi_obj   | view  | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+     public | semi_pred  | table | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+     public | semi_var   | table | {kuribayashi=arwdxt/kuribayashi,bond=arwdxt/kuribayashi}
+    (9 rows)
