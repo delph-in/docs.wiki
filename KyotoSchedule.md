@@ -70,6 +70,8 @@ Nagashi Sōmen\]
 
 -   Breakout into small groups to work on issues raised during the
     summit.
+-   Briskly run meeting of the standing committee
+    -   fix policy on participants/guests
 
 **Lunch**
 
