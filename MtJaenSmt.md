@@ -40,6 +40,7 @@ Eric's systems:
 | punctuation; lowercase | t: surface-&gt;surface; g: surface-&gt;pos                                      | Tanaka  | JE   | 11.39    | 17.89     | --      | EN factors: tree tagger                                                       | 11 hrs      |
 | punctuation; lowercase | t: lemma-&gt;lemma; g: lemma-&gt;pos; t: morph-&gt;pos g: lemma+pos-&gt;surface | Tanaka  | JE   |          | 18.67     | --      | JA factors: Mecab, morph == pos; EN factors: tree tagger                      |             |
 | punctuation; lowercase | t: lemma-&gt;lemma; g: lemma-&gt;pos; t: morph-&gt;pos g: lemma+pos-&gt;surface | Tanaka  | JE   |          | 9.66      | --      | JA factors: Mecab, morph == morph form, type; EN factors: tree tagger, morpha |             |
+| punctuation; lowercase | t: lemma-&gt;lemma; g: lemma-&gt;pos; t: morph-&gt;pos g: lemma+pos-&gt;surface | Tanaka  | JE   |          | 6.91      | --      | JA factors: Mecab, morph == morph form, type; EN factors: tree tagger, morpha |             |
 | punctuation; lowercase | none                                                                            | Tanaka  | EJ   |          | **26.87** | --      | tokenization: Moses baseline script; Mecab                                    |             |
 | punctuation; lowercase | surface-&gt;surface+pos                                                         | Tanaka  | EJ   |          | 26.10     | --      | JA factors: Mecab                                                             |             |
 
