@@ -18,33 +18,33 @@
 
 # Tanaka Corpus Test Data
 
-|                                                       |       |                            |                         |                        |                         |           |        |
-|-------------------------------------------------------|-------|----------------------------|-------------------------|------------------------|-------------------------|-----------|--------|
-| Changes                                               | Date  | Parse Coverage             | Transfer Coverage       | Generation Coverage    | End-to-End Coverage     | BLEU      | Oracle |
-| +PRO                                                  | 06/05 | 2764 / 4500 (61.42%)       | 572 / 2764 (20.69%)     | 398 / 572 (69.58%)     | 398 / 4500 (8.84%)      | 12.02     | 21.03  |
-| +HAND, +SYNC                                          | 06/07 | 2764 / 4500 (61.42%)       | 698 / 2764 (25.25%)     | 488 / 698 (**69.91%**) | 488 / 4500 (10.84%)     | 12.00     | 21.00  |
-| +IF/THEN                                              | 06/09 | 2764 / 4500 (61.42%)       | 720 / 2764 (26.05%)     | 494 / 720 (68.61%)     | 494 / 4500 (10.98%)     | 12.00     | 21.34  |
-| +GEN, +GEDICT, +VN, +STRICT\_N, +STRICT\_V, +SPURIOUS | 06/16 | 3005 / 4500 (66.78%)       | 804 / 3005 (**26.76%**) | 514 / 804 (63.93%)     | 514 / 4500 (11.42%)     | 12.03     | 21.35  |
-| -SPURIOUS                                             | 06/17 | 2939 / 4500 (65.31%)       | 757 / 2939 (25.76%)     | 507 / 757 (66.97%)     | 507 / 4500 (11.27%)     | **12.04** | 21.36  |
-| +PET, +PMODEL                                         | 06/18 | 3486 / 4499 (77.48%)       | 885 / 3486 (25.39%)     | 584 / 885 (65.99%)     | 584 / 4499 (**12.98%**) | 12.01     | 22.01  |
-| +VN3                                                  | 06/21 | 3487 / 4500 (*77.49%**)*** | 859 / 3487 (24.63%)     | 578 / 859 (67.29%)     | 578 / 4500 (12.84%)     | 12.01     | 22.67  |
+|                                                       |       |                          |                         |                        |                         |           |           |
+|-------------------------------------------------------|-------|--------------------------|-------------------------|------------------------|-------------------------|-----------|-----------|
+| Changes                                               | Date  | Parse Coverage           | Transfer Coverage       | Generation Coverage    | End-to-End Coverage     | BLEU      | Oracle    |
+| +PRO                                                  | 06/05 | 2764 / 4500 (61.42%)     | 572 / 2764 (20.69%)     | 398 / 572 (69.58%)     | 398 / 4500 (8.84%)      | 12.02     | 21.03     |
+| +HAND, +SYNC                                          | 06/07 | 2764 / 4500 (61.42%)     | 698 / 2764 (25.25%)     | 488 / 698 (**69.91%**) | 488 / 4500 (10.84%)     | 12.00     | 21.00     |
+| +IF/THEN                                              | 06/09 | 2764 / 4500 (61.42%)     | 720 / 2764 (26.05%)     | 494 / 720 (68.61%)     | 494 / 4500 (10.98%)     | 12.00     | 21.34     |
+| +GEN, +GEDICT, +VN, +STRICT\_N, +STRICT\_V, +SPURIOUS | 06/16 | 3005 / 4500 (66.78%)     | 804 / 3005 (**26.76%**) | 514 / 804 (63.93%)     | 514 / 4500 (11.42%)     | 12.03     | 21.35     |
+| -SPURIOUS                                             | 06/17 | 2939 / 4500 (65.31%)     | 757 / 2939 (25.76%)     | 507 / 757 (66.97%)     | 507 / 4500 (11.27%)     | **12.04** | 21.36     |
+| +PET, +PMODEL                                         | 06/18 | 3486 / 4499 (77.48%)     | 885 / 3486 (25.39%)     | 584 / 885 (65.99%)     | 584 / 4499 (**12.98%**) | 12.01     | 22.01     |
+| +VN3                                                  | 06/21 | 3487 / 4500 (**77.49%**) | 859 / 3487 (24.63%)     | 578 / 859 (67.29%)     | 578 / 4500 (12.84%)     | 12.01     | **22.67** |
 
 # System Changes Legend
 
-|           |                                                                                                          |
-|-----------|----------------------------------------------------------------------------------------------------------|
-| PRO       | fixed pronoun handling                                                                                   |
-| HAND      | added handcrafted lexical items                                                                          |
-| SYNC      | synchronized rel names in grammar and handcrafted rules                                                  |
-| IF/THEN   | fixed handling of \~eba／\~tara／\~nara -&gt; if/then                                                    |
-| GEN       | added generic entries to Japanese grammar for unknown words in Tanaka corpus                             |
-| GEDICT    | added translation rules from Edict for generic entries                                                   |
-| VN        | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing |
-| STRICT\_N | added checks to make sure ARG0 is of type x for noun rules                                               |
-| STRICT\_V | added checks to make sure ARG0 is of type e for verb rules                                               |
-| SPURIOUS  | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar    |
-| CONJ      | fixed conjunction\_mtr definition                                                                        |
-| PET       | switched to PET for parsing Japanese                                                                     |
-| PMODEL    | parsing model trained on Tanaka corpus                                                                   |
-| VN2       | added a FLAG.SUBSUMES check for args to VN handling                                                      |
-| VN3       | apply VN handling rules after dictionary rules                                                           |
+|               |                                                                                                          |
+|---------------|----------------------------------------------------------------------------------------------------------|
+| **PRO**       | fixed pronoun handling                                                                                   |
+| **HAND**      | added handcrafted lexical items                                                                          |
+| **SYNC**      | synchronized rel names in grammar and handcrafted rules                                                  |
+| **IF/THEN**   | fixed handling of \~eba／\~tara／\~nara -&gt; if/then                                                    |
+| **GEN**       | added generic entries to Japanese grammar for unknown words in Tanaka corpus                             |
+| **GEDICT**    | added translation rules from Edict for generic entries                                                   |
+| **VN**        | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing |
+| **STRICT\_N** | added checks to make sure ARG0 is of type x for noun rules                                               |
+| **STRICT\_V** | added checks to make sure ARG0 is of type e for verb rules                                               |
+| **SPURIOUS**  | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar    |
+| **CONJ**      | fixed conjunction\_mtr definition                                                                        |
+| **PET**       | switched to PET for parsing Japanese                                                                     |
+| **PMODEL**    | parsing model trained on Tanaka corpus                                                                   |
+| **VN2**       | added a FLAG.SUBSUMES check for args to VN handling                                                      |
+| **VN3**       | apply VN handling rules after dictionary rules                                                           |
