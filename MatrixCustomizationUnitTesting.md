@@ -4,9 +4,9 @@ Notes on unit testing system for parallel customization system developed
 ## Directory structure:
 
     unit-tests/             
-            run-unit-tests.py (sh?)
-            add-unit-test.py (sh?)
-            update-gold-standard.py (sh?)
+            run-unit-tests.sh
+            add-unit-test.sh
+            update-gold-standard.sh
             unit-test-Index
             choices/
             txt-suites/
