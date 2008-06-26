@@ -91,7 +91,7 @@ interfere with access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni)
+-   [ValiaKordoni](ValiaKordoni) (July 28-August 3)
 
 -   [AlexLascarides](AlexLascarides)
 
