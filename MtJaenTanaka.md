@@ -49,3 +49,4 @@
 | **PMODEL**    | parsing model trained on Tanaka corpus                                                                   |
 | **VN2**       | added a FLAG.SUBSUMES check for args to VN handling                                                      |
 | **VN3**       | apply VN handling rules after dictionary rules                                                           |
+| **WA**        | fixes to wa and topicalization in grammar                                                                |
