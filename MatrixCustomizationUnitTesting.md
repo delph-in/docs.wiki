@@ -17,6 +17,7 @@ Notes on unit testing system for parallel customization system developed
                     current/        [local, not under cvs]  
             grammars/       [local, not under cvs]
             logs/           [local, not under cvs]
+            scratch/        [local, not under cvs]
 
 ## Notes
 
