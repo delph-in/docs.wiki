@@ -53,9 +53,6 @@ Nagashi Sōmen\]
 
 -   Shared Parsing task ([EricNichols](/EricNichols))
 
--   Parser Evaluation/Comparison
-    -   especially comparing resources in different formats
-
 -   Special Student Get Together ([RebeccaDridan](RebeccaDridan))
 
 ### Aug-02
@@ -70,6 +67,11 @@ Nagashi Sōmen\]
 
 ### Aug-03
 
+-   Parser Evaluation/Comparison
+    -   especially comparing resources in different formats
+
+    -   *Task-oriented Evaluation of Syntactic Parsers and Their
+        Representations* Miyao
 -   Breakout into small groups to work on issues raised during the
     summit.
 -   Briskly run meeting of the standing committee
