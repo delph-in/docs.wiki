@@ -63,3 +63,14 @@ typological range of the system:
 5.  Finally, new code must be added to customize.py to create the
     grammar rules and lexical entries associated with the new
     phenomenon, based on the new choices.
+
+**Check-in procedure**
+
+1.  cvs update
+2.  resolve conflicts
+3.  run unit tests
+4.  fix any regressions (repeat as necessary)
+5.  cvs diff each file to find diffs and note in text file for cvs
+    comment
+6.  cvs update
+7.  cvs commit
