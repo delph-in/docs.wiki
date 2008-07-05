@@ -1,3 +1,5 @@
+[TableOfContents](/TableOfContents)
+
 # Setting up Jacy
 
 Here are some incomplete and sometime out-of-date instructions on how to
@@ -42,6 +44,19 @@ You can parse a sentence by typing (do-parse-tty "犬 が 吠える") in the
 emacs window.
 
 If you have any questions, please write an email to: bond＠ieee.org.
+
+## Using JACY with PET
+
+You need to segment the Japanese, for example by preprocessing with
+\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\]:
+
+    > chasen -F"%m " | cheap ~/japanese/japanese.grm
+
+reading \`pet/japanese.set'...
+
+loading \`japanese.grm' (Japanese (jan-03))
+
+16674 types in 1.7 s
 
 # Using JACY with \[incr tsdb()\]
 
@@ -97,19 +112,6 @@ from a text file). ;;;
 (setf tsdb::\*tsdb-preprocessing-hook\*
 "lkb::chasen-preprocess-for-pet")
 
-## Using JACY with PET
-
-You need to segment the Japanese, for example by preprocessing with
-\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\]:
-
-    > chasen -F"%m " | cheap ~/japanese/japanese.grm
-
-reading \`pet/japanese.set'...
-
-loading \`japanese.grm' (Japanese (jan-03))
-
-16674 types in 1.7 s
-
 ## Using JACY with itsdb and PET
 
 Install itsdb and PET.
@@ -149,3 +151,22 @@ LKB(2): (tsdb::tsdb :cpu :nihongo :file t)
 The preprocessor calls a function defined in usr-fns.lisp that runs
 chasen on the input, the combination of "-yy" "-default-les" takes the
 output and produces default lexical types for unknown words.
+
+# Graphical User Interface
+
+## LUI
+
+The main graphical user interface with the LKB is now the
+\[wiki:[LkbLui](LkbLui) Linguistic User Interface (LUI)\].
+Unfortunately, the default setup does not display Japanese under Unix.
+There are two ways to fix things:
+
+\* Install Pavel's Pangolui as an \[wiki:[LkbLui](LkbLui) Alternative
+Lui Implementation\] (recommended)
+
+\* Set up \[wiki:[LuiRc](LuiRc) .luirc\] to specify Japanese fonts
+
+## CLIM
+
+CLIM is used for some displays (the parse compare/treebanking window and
+the type hierarchy). It should work out of the box for Japanese.
