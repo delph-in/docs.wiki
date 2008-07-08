@@ -65,7 +65,7 @@ interfere with access control.
 
 -   [JeffGood](JeffGood)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (July 27--Aug 5)
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
