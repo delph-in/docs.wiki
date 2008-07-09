@@ -1,1 +1,1 @@
-I am working in the [CheckPoint](/CheckPoint) project at DFKI Berlin.
+Visit my homepage at <http://www.dfki.de/~padolphs/>
