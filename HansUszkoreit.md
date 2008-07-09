@@ -7,9 +7,9 @@ I am a computational linguist in Germany. I teach at Saarland University
 and head the Language Technology Lab at DFKI in Saarbruecken. I am PI of
 several research projects utilizing or developing HPSG deep processing
 resources and tools in the DELPH-IN domain. I coordinate a European
-project on hybrid machine translation called [EuroMatrix](/EuroMatrix).
-I am also involved as a co-founder and/or board member in our spin-off
-companies [XtraMind](/XtraMind), Acrolinx and Yocoy.
+project on hybrid machine translation called Euromatrix. I am also
+involved as a co-founder and/or board member in our spin-off companies
+Xtramind, Acrolinx and Yocoy.
 
 ------------------------------------------------------------------------
 
