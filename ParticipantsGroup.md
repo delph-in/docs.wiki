@@ -165,7 +165,7 @@ interfere with access control.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit)(July 27--Aug 4)
+-   [HansUszkoreit](HansUszkoreit) (July 27--Aug 4)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
