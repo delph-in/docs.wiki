@@ -19,38 +19,40 @@ Some features of PET include:
     parse ranking according to a statistical parse selection model -
     compilation of the (Common-Lisp) MRS LKB code base, enabling output
     of (R)MRSs - output of fragmentary analysis hypotheses in case of
-    parse failures - lattice input (yy-mode) - a variety of XML-based
-    input formats that generalize the lattice-oriented YY input mode
+    parse failures
+
+    \- lattice input (via the YY, PIC and SMAF input formats, cf.
+    [PetInput](PetInput)) - a variety of XML-based input formats that
+    generalize the lattice-oriented YY input mode
 
 When installed, PET comprises the executable files cheap (bottom-up
 chart parser), flop (the grammar compiler) and fspp (tokenizer).
 
 # Obtaining PET
 
-The different branches of PET source code that existed until lately have
-now been merged into one *main* branch. Instead of the old perforce
-repository, there is now a trec development directory at
-\[<http://pet.opendfki.de>\]. There you can find the most recent tarball
-distribution as well as the current state of the development tree.
-Instructions on how to access the subversion repository directly using a
-subversion client can also be found there.
+PET is hosted at <http://pet.opendfki.de/>, using the
+\[<http://trac.edgewall.org/> Trac\] system. It features a Subversion
+repository for versioned source code management, an issue tracker for
+filing bug reports and feature requests and a Wiki, where you can find
+further instructions on accessing the Subversion repository and using
+Trac. There you can find the most recent source tarball distribution as
+well as the development tree.
 
-Please use the \[<http://pet.opendfki.de> trac\] page to report bugs and
-feature request via the integrated ticketing system. There is also an
-ongoing discussion on a PET API that shall replace the cheap binary one
-day, cf. [FeforPetApi](FeforPetApi).
+There are no official binary distributions of PET, and users should
+expect to compile their own executable files from source (see the next
+section). \[<http://www.ubuntu.com> Ubuntu\] users, however, can also
+obtain a compiled version of PET from the
+\[<http://cl.naist.jp/~eric-n/ubuntu-nlp/> Ubuntu NLP Repository\].
 
 # Compiling and Installing PET
 
-As of February 2005, there are no binary distributions of PET, and users
-should expect to compile their own executable files from source code
-branches). Current PET development is always exclusively carried out on
-Linux (x86.32) environments, hence most (reasonably) recent Linux
-distributions should work well. PET ports for Solaris (sparc, using gcc)
-and Windows (x86.32, using either CygWin or Borland C++) used to be
-supported, and in principle any platform for which a suitable C++
-compiler is available (and for which external libraries used by PET
-exist) should allow successful compilation. Your mileage may vary.
+Current PET development is exclusively carried out on Linux (x86.32)
+environments, hence most (reasonably) recent Linux distributions should
+work well. PET ports for Solaris (sparc, using gcc) and Windows (x86.32,
+using either CygWin or Borland C++) used to be supported, and in
+principle any platform for which a suitable C++ compiler is available
+(and for which external libraries used by PET exist) should allow
+successful compilation. Your mileage may vary.
 
 In order to compile PET with complete functionality, a number of
 external packages ([PetDependencies](PetDependencies)) need to be
@@ -60,64 +62,26 @@ available from the [PetDependencies](PetDependencies) page. Compiling
 without some of these packages should also be possible (giving up, for
 example, UniCode support, \[incr tsdb()\] integration, or the embedded
 MRS code), although these configurations have not been tested for quite
-some time. See the configuration parameters --with-icu, --with-ecl,
---with-tsdb, etc.
+some time. See ./configure --help for a list of all configuration
+options.
 
-The current *main* source branch uses GNU autoconf and hence requires
-less manual configuration than earlier versions. If you use a freshly
-checked out version from the svn repository, you should call
+PET uses the GNU build system, making it easy to configure and install
+the package. Note that if you've checked out a PET branch from the
+Subversion repository, you have to run autoreconf -i once, in order to
+generate the necessary build files (this is neither needed for the
+source tarball distribution nor after svn update). Finally, you
+minimally have to execute the following commands:
 
-    aclocal && automake -a && autoconf
+    ./configure
+    make
+    make install  # (as root)
 
-in the directory containing configure.ac.
-
-If you have the boost, xerces-c, icu and ecl packages installed in
-system default locations, you should call the the configure script as
-follows:
-
-     ./configure --with-tsdb=~/lkb --with-xml --enable-qccomp
-
-The last two options are disabled by default, this is why they are
-listed here. Configure should tell you whether all the necessary
-libraries can be found, and then you can compile flop and cheap with
-make. There is no need for a seperate make mrs.
-
-For the *oe* branch, in order to compile the cheap parser executable,
-editing the Makefile in the cheap/ sub-directory will be needed. Near
-the top of the file are three variables that need to be adjusted to
-reflect the installation directories for
-[PetDependencies](PetDependencies) packages, e.g.
-
-      #
-      # site-specific directory settings
-      #
-      ICUROOT = /usr/local
-      ECLROOT = /usr/local
-      LKBROOT = /home/oe/src/delphin/lkb
-
-Once these settings corresponds to the local directory structure, the
-following should re-build the compiled library of MRS (Common-Lisp) code
-from the LKB (within the LKB directory tree, e.g. in
-lkb/lib/linux.x86.32 on Linux x86.32) and generate a link rmrs.h (in the
-current directory, i.e. \`cheap/' of the PET tree), pointing to the
-auto-generated header file for the library:
-
-      make mrs
-
-Watch compilation messages (from ECL and gcc) carefully and confirm that
-the library and header file were correctly built before moving on to
-compiling cheap itself:
-
-      make depend
-      make
-
-The latter step should result in a dynamically-linked binary cheap that
-implements the PET run-time parser.
+The README file and the ./configure --help command give detailed
+instructions on how to configure and compile PET.
 
 As of December 2006, a patch is necessary in order to use the PET svn
 repository version with the latest version of LKB. See the following
 thread in the developers mailing list:
-
 \[<http://lists.delph-in.net/archive/developers/2006/000691.html>\]
 
 # Compiling a grammar
@@ -147,6 +111,8 @@ supplied in TDL syntax as part of each grammar. Finally, when using PET
 as a processing client to the \[incr tsdb()\]
 \[<http://www.delph-in.net/itsdb/> profiler\], some of the options and
 parameters are controlled from within the \[incr tsdb()\] environment.
+
+For an ongoing discussion on a PET API, cf. [FeforPetApi](FeforPetApi).
 
 # Tips and Tricks
 
