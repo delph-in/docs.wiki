@@ -53,7 +53,9 @@ Nagashi Sōmen\]
 
 -   Shared Parsing task ([EricNichols](/EricNichols))
 
--   Special Student Get Together ([RebeccaDridan](RebeccaDridan))
+-   Student Session ([RebeccaDridan](RebeccaDridan))
+
+    -   Brief presentations of student research within DELPH-IN.
 
 ### Aug-02
 
