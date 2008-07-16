@@ -65,7 +65,8 @@ Nagashi Sōmen\]
 
 **Excursion**: Nara Park and the great Buddha
 
-**Banquet**
+**Banquet** at \[<http://www3.to/ryozan> Ryozanpaku\] featuring Japanese
+harp!
 
 ### Aug-03
 
