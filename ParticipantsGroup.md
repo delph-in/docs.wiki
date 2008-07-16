@@ -5,9 +5,7 @@ DELPH-IN Wiki, hence annotations to individual participants need to go
 on a separate line (and not be prefixed with an asterisk), so as to not
 interfere with access control.
 
--   [PeterAdolphs](PeterAdolphs)
-
-(?)
+-   [PeterAdolphs](PeterAdolphs) (?)
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
@@ -61,9 +59,7 @@ interfere with access control.
 
 -   [AntskeFokkens](AntskeFokkens) (July 29 -- Aug 5)
 
--   [SanaeFujita](/SanaeFujita)
-
-()
+-   [SanaeFujita](/SanaeFujita) ()
 
 -   [AnetteFrank](/AnetteFrank)
 
@@ -103,9 +99,7 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
--   [AndrewMacKinlay](/AndrewMacKinlay)
-
-()
+-   [AndrewMacKinlay](/AndrewMacKinlay) ()
 
 -   [RobMalouf](/RobMalouf)
 
@@ -123,9 +117,7 @@ interfere with access control.
 
 -   [JuliaNeu](/JuliaNeu)
 
--   [EricNichols](/EricNichols)
-
-()
+-   [EricNichols](/EricNichols) ()
 
 -   [JeremyNicholson](/JeremyNicholson)
 
@@ -163,9 +155,7 @@ interfere with access control.
 
 -   [AndersSoegaard](/AndersSoegaard)
 
--   [SanghounSong](SanghounSong)
-
-()
+-   [SanghounSong](SanghounSong) ()
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
@@ -205,6 +195,4 @@ interfere with access control.
 
 -   [BartCramer](BartCramer)
 
--   [YoSato](/YoSato)
-
-()
+-   [YoSato](/YoSato) ()
