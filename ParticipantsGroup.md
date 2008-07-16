@@ -99,7 +99,7 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
--   [AndrewMacKinlay](/AndrewMacKinlay) ()
+-   [AndrewMacKinlay](/AndrewMacKinlay) (July 31-August 3)
 
 -   [RobMalouf](/RobMalouf)
 
