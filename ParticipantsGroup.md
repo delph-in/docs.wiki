@@ -5,7 +5,7 @@ DELPH-IN Wiki, hence annotations to individual participants need to go
 on a separate line (and not be prefixed with an asterisk), so as to not
 interfere with access control.
 
--   [PeterAdolphs](PeterAdolphs) (?)
+-   [PeterAdolphs](PeterAdolphs) (Jul 30 - Aug 4)
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
