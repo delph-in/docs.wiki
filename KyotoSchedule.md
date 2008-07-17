@@ -17,8 +17,8 @@ brackets).
 More detailed updates.
 
 -   Applications
-    -   *Acquiring MT Rules for [JaEn](/JaEn)*
-        [ErichNichols](/ErichNichols)
+    -   *Acquiring Rules for Japanese→English Machine Translation*
+        [EricNichols](/EricNichols)
 -   Tools (30 min)
 -   Grammars (30 min)
     -   *Next steps in simplifying DELPH-IN MRS representations*
