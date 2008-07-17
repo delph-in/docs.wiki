@@ -90,6 +90,9 @@ harp!
             [RebeccaDridan](RebeccaDridan))
 
         -   Use of mailing lists, wiki
+
+        -   Wiki space for sharing auxiliary scripts
+            ([RebeccaDridan](RebeccaDridan),[EmilyBender](EmilyBender))
     -   Assessment of current visibility of DELPH-IN in the field and
         means for increasing it
 
