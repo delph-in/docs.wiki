@@ -1,2 +1,2 @@
-Ph.D. Candidate Computational Linguistics (Natural Language Processing)
-Dept. of Linguistics, Korea Univ. Seoul, Korea.
+\* Ph.D. Candidate \* Computational Linguistics (Natural Language
+Processing) \* Dept. of Linguistics, Korea Univ. \* Seoul, Korea.
