@@ -155,7 +155,7 @@ interfere with access control.
 
 -   [AndersSoegaard](/AndersSoegaard)
 
--   [SanghounSong](SanghounSong) ()
+-   [SanghounSong](SanghounSong) (July 27--Aug 3)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
