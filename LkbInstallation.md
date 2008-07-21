@@ -401,3 +401,18 @@ On a redhat based system you need to install something like
 For example, vinelinux 4.1 requires
 
 -   openMotif-2.2.3-0vl6.i386.rpm
+
+## libXm.so.4
+
+For recent versions of the lkb you may get this error message
+
+    Warning: Loading sys:climxm.so failed with error:
+            libXm.so.4: cannot open shared object file: No such file or directory.
+
+If your distribution doesn't have the latest Open Motif, it should be
+enough to link version three to version 4:
+
+    sudo ln -s /usr/lib/libXm.so.3 /usr/X11R6/lib/libXm.so.4
+    sudo ln -s /usr/lib/libXm.so.3 /usr/lib/libXm.so.4
+
+Thanks to Cecilia Seidel for the bug report and work around.
