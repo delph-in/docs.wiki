@@ -11,7 +11,7 @@ brackets).
 
     -   *UW* [EmilyBender](EmilyBender)
 
-    -   *Saarbruecken (UdS & DFKI)* N.N.
+    -   *Saarbruecken (UdS & DFKI)*
 -   Agenda Setting
 
 **Lunch**
