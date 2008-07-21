@@ -10,6 +10,8 @@ brackets).
     -   *NICT* [FrancisBond](FrancisBond)
 
     -   *UW* [EmilyBender](EmilyBender)
+
+    -   *Saarbruecken (UdS & DFKI)* N.N.
 -   Agenda Setting
 
 **Lunch**
