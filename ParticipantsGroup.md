@@ -47,7 +47,7 @@ interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ScottDrellishak](ScottDrellishak)
+-   [ScottDrellishak](ScottDrellishak) (Jul 28 - Aug 3)
 
 -   [RebeccaDridan](RebeccaDridan) (July 30--Aug 3)
 
