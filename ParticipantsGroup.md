@@ -45,6 +45,8 @@ interfere with access control.
 
 -   [PeterCorbett](/PeterCorbett)
 
+-   [BartCramer](BartCramer) (July 26--Aug 5)
+
 -   [BertholdCrysmann](BertholdCrysmann)
 
 -   [ScottDrellishak](ScottDrellishak) (Jul 28 - Aug 3)
@@ -139,6 +141,8 @@ interfere with access control.
 
 -   [KenjiSagae](/KenjiSagae)
 
+-   [YoSato](/YoSato) ()
+
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MelanieSiegel](/MelanieSiegel)
@@ -190,7 +194,3 @@ interfere with access control.
 -   [MargalitZabludowski](/MargalitZabludowski)
 
 -   [YiZhang](YiZhang) (July 31--Aug 3)
-
--   [BartCramer](BartCramer) (July 26--Aug 5)
-
--   [YoSato](/YoSato) ()
