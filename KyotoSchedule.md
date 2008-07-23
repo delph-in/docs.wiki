@@ -7,11 +7,11 @@ brackets).
 ### Jul-31
 
 -   Short Site Updates (15 min)
-    -   *NICT* [FrancisBond](FrancisBond)
+    -   *NICT* ([FrancisBond](FrancisBond))
 
-    -   *UW* [EmilyBender](EmilyBender)
+    -   *UW* ([EmilyBender](EmilyBender))
 
-    -   *Saarbruecken (UdS & DFKI)*
+    -   *Saarbruecken (UdS & DFKI)* ([HansUszkoreit](HansUszkoreit))
 -   Agenda Setting
 
 **Lunch**
@@ -20,13 +20,13 @@ More detailed updates.
 
 -   Applications
     -   *Acquiring Rules for Japanese→English Machine Translation*
-        [EricNichols](/EricNichols)
+        ([EricNichols](/EricNichols))
 -   Tools (30 min)
     -   *Robust, Efficient Incremental (Near) Deterministic Parsing with
-        HPSG* [YiZhang](YiZhang)
+        HPSG* ([YiZhang](YiZhang))
 -   Grammars (30 min)
     -   *Next steps in simplifying DELPH-IN MRS representations*
-        [DanFlickinger](DanFlickinger)
+        ([DanFlickinger](DanFlickinger))
 
     -   *Case, person, number, and gender in the Matrix* (Scott
         Drellishak)
@@ -43,12 +43,15 @@ More detailed updates.
 
     -   supertagger, unknown words, ...
 
+    -   *Mining Multiword Expressions for Enhancing Performance of
+        Parsing with the ERG* ([ValiaKordoni](ValiaKordoni))
+
 -   Lexical acquisition and immature grammars
     -   *Multilingual lexeme translation: Using mature lexicons to
         bootstrap immature ones* ([MichaelGoodman](MichaelGoodman))
 
     -   *Deep Lexical Acquisition for German Grammar*
-        [ValiaKordoni](ValiaKordoni) & [YiZhang](YiZhang)
+        ([ValiaKordoni](ValiaKordoni) & [YiZhang](YiZhang))
 
 -   Scoring model building tutorial
     -   parsing
