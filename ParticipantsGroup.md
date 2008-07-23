@@ -193,6 +193,6 @@ interfere with access control.
 
 -   [YiZhang](YiZhang) (July 31--Aug 3)
 
--   [BartCramer](BartCramer)
+-   [BartCramer](BartCramer) (July 26--Aug 5)
 
 -   [YoSato](/YoSato) ()
