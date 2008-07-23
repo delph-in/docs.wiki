@@ -72,6 +72,13 @@ Nagashi Sōmen\]
 
 -   (R)MRS comparison tools and issues
 
+-   (Some) Applications of MRS: ([RuiWang](/RuiWang) &
+    [YiZhang](YiZhang))
+
+    -   *Recognizing/Generating Textual Entailment*
+
+    -   *Semantic Role Labeling*
+
 **Lunch**
 
 **Excursion**: Nara Park and the great Buddha
