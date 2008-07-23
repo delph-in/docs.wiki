@@ -22,6 +22,8 @@ More detailed updates.
     -   *Acquiring Rules for Japanese→English Machine Translation*
         [EricNichols](/EricNichols)
 -   Tools (30 min)
+    -   *Robust, Efficient Incremental (Near) Deterministic Parsing with
+        HPSG* [YiZhang](YiZhang)
 -   Grammars (30 min)
     -   *Next steps in simplifying DELPH-IN MRS representations*
         [DanFlickinger](DanFlickinger)
@@ -44,6 +46,9 @@ More detailed updates.
 -   Lexical acquisition and immature grammars
     -   *Multilingual lexeme translation: Using mature lexicons to
         bootstrap immature ones* ([MichaelGoodman](MichaelGoodman))
+
+    -   *Deep Lexical Acquisition for German Grammar*
+        [ValiaKordoni](ValiaKordoni) & [YiZhang](YiZhang)
 
 -   Scoring model building tutorial
     -   parsing
