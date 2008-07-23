@@ -32,7 +32,8 @@ More detailed updates.
     -   *A preliminary report: Tense and Aspect in the Matrix* (Laurie
         Poulson)
 
-    -   *Argument composition* ([EmilyBender](EmilyBender))
+    -   *Radical non-configurationality and semantic composition*
+        ([EmilyBender](EmilyBender))
 
 ### Aug-01
 
