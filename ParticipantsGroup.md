@@ -45,8 +45,6 @@ interfere with access control.
 
 -   [PeterCorbett](/PeterCorbett)
 
--   [BartCramer](BartCramer)
-
 -   [BertholdCrysmann](BertholdCrysmann)
 
 -   [ScottDrellishak](ScottDrellishak)
