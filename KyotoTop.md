@@ -57,11 +57,27 @@ The tentative program is up at: [KyotoSchedule](KyotoSchedule).
 
 Here is a summary:
 
-\|\| Date \|\| Day \|\| Time \|\| Schedule \|\|
-
-|       |     |      |                                |
-|-------|-----|------|--------------------------------|
-| 07-31 | Thu | 9:30 | Site Updates &　Agenda Setting |
+|        |       |        |                                            |
+|--------|-------|--------|--------------------------------------------|
+| *Date* | *Day* | *Time* | *Schedule*                                 |
+|        |       |        |                                            |
+| 07-31  | Thu   | 09:30  | Site Updates &　Agenda Setting             |
+|        |       | 12:00  | Lunch                                      |
+|        |       | 13:00  | Detailed Updates                           |
+|        |       |        |                                            |
+| 08-01  | Fri   | 09:30  | Robustness, Lex Acquisition, Ranking       |
+|        |       | 12:00  | Lunch (Noodles)                            |
+|        |       | 13:00  | Shared Task/Harmonization, Student Session |
+|        |       |        |                                            |
+| 08-02  | Sat   | 09:30  | (R)MRS Comparison and Applications Site    |
+|        |       | 12:00  | Lunch                                      |
+|        |       | 13:00  | Excursion (Nara)                           |
+|        |       | 18:00  | Banquet                                    |
+|        |       |        |                                            |
+| 08-03  | Sun   | 09:30  | Evaluation, Small Groups, Standing meeting |
+|        |       | 12:00  | Lunch                                      |
+|        |       | 13:00  | Plenary session                            |
+|        |       | 19:00  | Jazz Concert                               |
 
 # Previous Meetings
 
