@@ -4,6 +4,11 @@ The fourth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
 between July 31 and Aug 3rd, 2008 in Kyoto, Japan, directly following
 \[<http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/> HPSG-2008\].
 
+New:
+[http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html
+How to get
+there](http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html%20How%20to%20get%20there)
+
 [TableOfContents](/TableOfContents)
 
 ## Aims of the Meeting
@@ -32,6 +37,10 @@ Culture City. This is near the
 \[<http://www.kecl.ntt.co.jp/rps/index.html> NTT Communication Science
 \] and \[<http://www2.nict.go.jp/x/x151/index_en.html> NICT\] research
 labs\].
+
+[http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html
+How to get
+there](http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html%20How%20to%20get%20there)
 
 ## Accommodation
 
