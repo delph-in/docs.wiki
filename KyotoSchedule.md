@@ -24,6 +24,9 @@ More detailed updates.
 -   Tools (30 min)
     -   *Robust, Efficient Incremental (Near) Deterministic Parsing with
         HPSG* ([YiZhang](YiZhang))
+
+    -   *Input Preprocessing with Chart Mapping*
+        ([PeterAdolphs](PeterAdolphs))
 -   Grammars (30 min)
     -   *Next steps in simplifying DELPH-IN MRS representations*
         ([DanFlickinger](DanFlickinger))
