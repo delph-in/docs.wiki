@@ -55,27 +55,13 @@ discount.
 
 The tentative program is up at: [KyotoSchedule](KyotoSchedule).
 
-We would still like to hear your preferences and suggestions, especially
-on the following:
+Here is a summary:
 
-1.  topics that you'd like to see discussed at the summit
-2.  topics that you'd like to present at the summit
+\|\| Date \|\| Day \|\| Time \|\| Schedule \|\|
 
-Please add them directly to the wiki here, on the schedule or email me
-(<bond@ieee.org>).
-
-*Suggestions*:
-
--   outreach activities with the HPSG participants (FCB)
--   student session
-    -   try to get (constructive) feedback for PhD work, rather than
-        just give a status update.
-    -   see how new work can be fed back to the mainstream
-    -   mentoring ? it may be good to have comments/support from a
-        DELPH-IN member not from your school
--   parallel corpus comparison?
-    -   try to parse some text beforehand and look at issues
-        cross-lingusitically
+|       |     |      |                                |
+|-------|-----|------|--------------------------------|
+| 07-31 | Thu | 9:30 | Site Updates &　Agenda Setting |
 
 # Previous Meetings
 
