@@ -16,8 +16,7 @@
 | -STRICT\_N, -STRICT\_V, -VN, +VN2 | 06/18 | 3543 / 4500 (78.73%)         | 857 / 3543 (24.19%)     | 598 / 857 (69.78%)     | 598 / 4500 (13.29%)         | 12.69     | 22.66     | 12.98     |
 | +VN3                              | 06/19 | 3543 / 4500 (78.73%)         | 861 / 3543 (24.30%)     | 610 / 861 (70.85%)     | 610 / 4500 (13.56%)         | 13.00     | 22.97     | 13.27     |
 | +WA                               | 06/26 | **3551** / 4500 (**78.91%**) | 866 / 3551 (24.39%)     | **625** / 866 (72.17%) | **625** / 4500 (**13.89%**) | 13.65     | 22.94     | **13.77** |
-| +IN\_DOMAIN                       | 07/18 | **3551** / 4500 (**78.91%**) | 844 / 3551 (23.77%)     | 604 / 844 (71.56%)     | 604 / 4500 (13.42%)         | 13.34     | 22.92     | 13.38     |
-| +IN\_DOMAIN2                      | 07/22 | **3551** / 4500 (**78.91%**) | 861 / 3551 (24.25%)     | 617 / 861 (71.66%)     | 617 / 4500 (13.71%)         | 13.65     | 23.28     | 13.68     |
+| +IN\_DOMAIN                       | 07/22 | **3551** / 4500 (**78.91%**) | 861 / 3551 (24.25%)     | 617 / 861 (71.66%)     | 617 / 4500 (13.71%)         | 13.65     | 23.28     | 13.68     |
 
 # Tanaka Corpus Test Data
 
@@ -35,23 +34,22 @@
 
 # System Changes Legend
 
-|                 |                                                                                                          |
-|-----------------|----------------------------------------------------------------------------------------------------------|
-| **PRO**         | fixed pronoun handling                                                                                   |
-| **HAND**        | added handcrafted lexical items                                                                          |
-| **SYNC**        | synchronized rel names in grammar and handcrafted rules                                                  |
-| **IF/THEN**     | fixed handling of \~eba／\~tara／\~nara -&gt; if/then                                                    |
-| **GEN**         | added generic entries to Japanese grammar for unknown words in Tanaka corpus                             |
-| **GEDICT**      | added translation rules from Edict for generic entries                                                   |
-| **VN**          | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing |
-| **STRICT\_N**   | added checks to make sure ARG0 is of type x for noun rules                                               |
-| **STRICT\_V**   | added checks to make sure ARG0 is of type e for verb rules                                               |
-| **SPURIOUS**    | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar    |
-| **CONJ**        | fixed conjunction\_mtr definition                                                                        |
-| **PET**         | switched to PET for parsing Japanese                                                                     |
-| **PMODEL**      | parsing model trained on Tanaka corpus                                                                   |
-| **VN2**         | added a FLAG.SUBSUMES check for args to VN handling                                                      |
-| **VN3**         | apply VN handling rules after dictionary rules                                                           |
-| **WA**          | fixes to wa and topicalization in grammar                                                                |
-| **IN\_DOMAIN**  | include up to 3 translations where src and tgt are both in the training data                             |
-| **IN\_DOMAIN2** | fix to **IN\_DOMAIN** to allow creation of single-translation rules                                      |
+|                |                                                                                                          |
+|----------------|----------------------------------------------------------------------------------------------------------|
+| **PRO**        | fixed pronoun handling                                                                                   |
+| **HAND**       | added handcrafted lexical items                                                                          |
+| **SYNC**       | synchronized rel names in grammar and handcrafted rules                                                  |
+| **IF/THEN**    | fixed handling of \~eba／\~tara／\~nara -&gt; if/then                                                    |
+| **GEN**        | added generic entries to Japanese grammar for unknown words in Tanaka corpus                             |
+| **GEDICT**     | added translation rules from Edict for generic entries                                                   |
+| **VN**         | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing |
+| **STRICT\_N**  | added checks to make sure ARG0 is of type x for noun rules                                               |
+| **STRICT\_V**  | added checks to make sure ARG0 is of type e for verb rules                                               |
+| **SPURIOUS**   | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar    |
+| **CONJ**       | fixed conjunction\_mtr definition                                                                        |
+| **PET**        | switched to PET for parsing Japanese                                                                     |
+| **PMODEL**     | parsing model trained on Tanaka corpus                                                                   |
+| **VN2**        | added a FLAG.SUBSUMES check for args to VN handling                                                      |
+| **VN3**        | apply VN handling rules after dictionary rules                                                           |
+| **WA**         | fixes to wa and topicalization in grammar                                                                |
+| **IN\_DOMAIN** | include up to 3 translations where src and tgt are both in the training data                             |
