@@ -49,6 +49,9 @@ More detailed updates.
     -   *Mining Multiword Expressions for Enhancing Performance of
         Parsing with the ERG* ([ValiaKordoni](ValiaKordoni))
 
+    -   *Increasing Robustness and Efficiency of the PET Parser*
+        ([RebeccaDridan](RebeccaDridan))
+
 -   Lexical acquisition and immature grammars
     -   *Multilingual lexeme translation: Using mature lexicons to
         bootstrap immature ones* ([MichaelGoodman](MichaelGoodman))
