@@ -57,7 +57,7 @@ interfere with access control.
 
 -   [DanFlickinger](DanFlickinger) (July 27--Aug 10)
 
--   [AntskeFokkens](AntskeFokkens) (July 29 -- Aug 5)
+-   [AntskeFokkens](AntskeFokkens) (July 29 -- Aug 5) (vegetarian)
 
 -   [SanaeFujita](/SanaeFujita) ()
 
