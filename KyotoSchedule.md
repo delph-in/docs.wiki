@@ -6,12 +6,21 @@ brackets).
 
 ### Jul-31
 
--   Short Site Updates (15 min)
-    -   *NICT* ([FrancisBond](FrancisBond))
-
+-   Short Site Updates (5-15 min: presenter bracketed)
     -   *UW* ([EmilyBender](EmilyBender))
 
     -   *Saarbruecken (UdS & DFKI)* ([HansUszkoreit](HansUszkoreit))
+
+    -   *NICT* ([FrancisBond](FrancisBond))
+
+    -   *NTT* ([SanaeFujita](/SanaeFujita))
+
+    -   *Paris* ([LaurensFrederic](/LaurensFrederic))
+
+    -   *Oslo* ([StephenOepen](/StephenOepen))
+
+...
+
 -   Agenda Setting
 
 **Lunch**
