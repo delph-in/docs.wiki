@@ -10,10 +10,9 @@ from the MRS to the surface string, if unknown word handling has been
 applied. Such information should be included in the MRS somehow, and
 this can be achieved in the user-fns.lsp
 
--   Stephen points out that partial lexical gaps (is verb, but only
-
-encoded as noun) is not captured by these mechanisms, but this will be
-solved when the chart mapping is merged into main.
+Stephen points out that partial lexical gaps (is verb, but only encoded
+as noun) is not captured by these mechanisms, but this will be solved
+when the chart mapping is merged into main.
 
 ## External POS tagger
 
@@ -49,13 +48,12 @@ integrated.
 
 # Pet settings
 
--   The amount of items that are parsed of a corpus, depends heavily on
-
-the high number of parameters passed onto the parser. Some of those
-settings involves restricting the search space (like reducing the
-maximum number of edges). The constraint that Dan uses now is the mem
-option in cheap (although you should half it, for some strange reason!).
-This seems to be the most reasonable setting.
+The amount of items that are parsed of a corpus, depends heavily on the
+high number of parameters passed onto the parser. Some of those settings
+involves restricting the search space (like reducing the maximum number
+of edges). The constraint that Dan uses now is the mem option in cheap
+(although you should half it, for some strange reason!). This seems to
+be the most reasonable setting.
 
 See also [PetParameters](PetParameters).
 
