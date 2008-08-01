@@ -31,12 +31,12 @@ needs a treebanked profile as input. In e.g. pred-lex.tdl, it should be
 listed which lexical types should be able to be predicted. At least 2000
 sentences are needed.
 
-## super tagger
+## Supertagger
 
-\* Supertagger, made by Tim and Phil. Still has to be finished and
-integrated.
+A supertagger, similar in nature to the CCG's, and based on CRF's, is
+currently under construction.
 
-## chart mapping/ Reg-ex token handling
+## Chart mapping/ Reg-ex token handling
 
 \- Is not merged to the main branch, yet, according to Yi.
 
@@ -63,4 +63,6 @@ See also [PetParameters](PetParameters).
 
 # Robuster Partial Parsing
 
-\- Is not merged to the main branch, yet, according to Yi.
+Yi created a two-phase parsing algorithm that, in case the deep grammar
+does not succeed, a CFG backbone is used to still get a reasonable
+parse. This still has to be integrated in the main branch.
