@@ -116,6 +116,9 @@ For an ongoing discussion on a PET API, cf. [FeforPetApi](FeforPetApi).
 
 # Tips and Tricks
 
+Some notes on \[wiki:[PetRobustness](PetRobustness) robust parsing\]
+with PET: unknown word handling, memory limits and so on.
+
 The PET build process attempts to set appropriate mmap setting for your
 architecture. However, this automation is not always successful. If on
 running flop or cheap you get an error message like
