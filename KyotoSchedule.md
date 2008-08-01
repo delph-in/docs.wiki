@@ -31,8 +31,9 @@ More detailed updates.
     -   *Acquiring Rules for Japanese→English Machine Translation*
         ([EricNichols](/EricNichols))
 -   Tools (30 min)
-    -   *Robust, Efficient Incremental (Near) Deterministic Parsing with
-        HPSG* ([YiZhang](YiZhang))
+    -   *\[<http://www.coli.uni-saarland.de/~yzhang/files/kyoto-zhang.pdf>
+        Robust, Efficient Incremental (Near) Deterministic Parsing with
+        HPSG\]* ([YiZhang](YiZhang))
 
     -   *Input Preprocessing with Chart Mapping*
         ([PeterAdolphs](PeterAdolphs))
