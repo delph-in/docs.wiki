@@ -5,12 +5,22 @@ Some notes on how to make parsing with Pet more robust.
 # Unknown words
 
 For both methods, it holds that it is unclear which REL it gets. Also,
-is it a word or a lexeme? There is no possibility to generate back again
-from the MRS to the surface string, if unknown word handling has been
-applied. Such information should be included in the MRS somehow, and
-this can be achieved in the user-fns.lsp
+is it a word or a lexeme? There is no possibility in general (if the
+surface string is not stamped into CARG, as for proper names) to
+generate back again from the MRS to the surface string, if unknown word
+handling has been applied. Such information should be included in the
+MRS somehow, and this can be achieved in the user-fns.lsp
 
-Stephen points out that partial lexical gaps (is verb, but only encoded
+As to PET, it will be possible to construct the PRED string of an
+unknown word with chart mapping. However, since inflectional analysis
+could return many possible stems for a given word and since there is no
+way to pick the correct one reliably by only looking at this one form,
+running inflectional analysis before lexical instantiation in order to
+provide a stem in token mapping doesn't seem to be a strategy that is
+general enough. The surface form would have to be used instead to build
+the PRED value, leading to separate relations for each form of a lexeme.
+
+Stephan points out that partial lexical gaps (is verb, but only encoded
 as noun) is not captured by these mechanisms, but this will be solved
 when the chart mapping is merged into main.
 
@@ -38,7 +48,8 @@ currently under construction.
 
 ## Chart mapping/ Reg-ex token handling
 
-\- Is not merged to the main branch, yet, according to Yi.
+Is not merged to the main branch, yet. A first public version will be
+available till the end of the year.
 
 # Grammar Internal Solutions
 
