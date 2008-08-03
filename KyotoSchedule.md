@@ -88,7 +88,8 @@ Nagashi Sōmen\]
 
 -   (R)MRS comparison tools and issues
 
--   (Some) Applications of MRS: ([RuiWang](/RuiWang) &
+-   \[<http://www.coli.uni-saarland.de/~rwang/slides/delphin2008Wang.pdf>
+    (Some) Applications of MRS\]: ([RuiWang](/RuiWang) &
     [YiZhang](YiZhang))
 
     -   *Recognizing/Generating Textual Entailment*
