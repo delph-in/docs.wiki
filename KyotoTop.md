@@ -79,6 +79,11 @@ Here is a summary:
 |        |       | 13:00  | Plenary session                            |
 |        |       | 19:00  | Jazz Concert                               |
 
+# Photos
+
+-   \[<http://picasaweb.google.com/emily.m.bender/DELPHINKeihanna?authkey=G_AVl1T7Hjg>
+    Emily's picasa album\]
+
 # Previous Meetings
 
 -   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
