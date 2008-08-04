@@ -41,8 +41,8 @@ More detailed updates.
     -   *Next steps in simplifying DELPH-IN MRS representations*
         ([DanFlickinger](DanFlickinger))
 
-    -   *Case, person, number, and gender in the Matrix* (Scott
-        Drellishak)
+    -   *\[<http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202008%20-%20Matrix%20Update.pdf>
+        Update: The Grammar Matrix\]* (Scott Drellishak)
 
     -   *A preliminary report: Tense and Aspect in the Matrix* (Laurie
         Poulson)
