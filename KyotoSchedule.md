@@ -119,8 +119,11 @@ harp!
 
 -   Plenary session: Where do we go from here
     -   Applications which showcase deep grammars
-    -   Means for increasing intra-DELPH-IN collaboration and
-        communication
+
+    -   \[wiki:[/InterDelphinNotes](KyotoSchedule_InterDelphinNotes)
+        Means for increasing intra-DELPH-IN collaboration and
+        communication\]
+
         -   Paper exchange ([EmilyBender](EmilyBender),
             [RebeccaDridan](RebeccaDridan))
 
@@ -128,6 +131,7 @@ harp!
 
         -   Wiki space for sharing auxiliary scripts
             ([RebeccaDridan](RebeccaDridan),[EmilyBender](EmilyBender))
+
     -   Assessment of current visibility of DELPH-IN in the field and
         means for increasing it
 
