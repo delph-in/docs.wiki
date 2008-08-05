@@ -7,7 +7,8 @@ brackets).
 ### Jul-31
 
 -   Short Site Updates (5-15 min: presenter bracketed)
-    -   *UW* ([EmilyBender](EmilyBender))
+    -   *\[<http://faculty.washington.edu/ebender/papers/DELPHIN08-UWupdate>
+        UW\]* ([EmilyBender](EmilyBender))
 
     -   *Saarbruecken (UdS & DFKI)* ([HansUszkoreit](HansUszkoreit))
 
@@ -47,7 +48,8 @@ More detailed updates.
     -   *A preliminary report: Tense and Aspect in the Matrix* (Laurie
         Poulson)
 
-    -   *Radical non-configurationality and semantic composition*
+    -   *\[<http://faculty.washington.edu/ebender/papers/Bender-DELPHIN08.pdf>
+        Radical non-configurationality and semantic composition\]*
         ([EmilyBender](EmilyBender))
 
 ### Aug-01
