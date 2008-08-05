@@ -44,16 +44,17 @@ that active DELPH-IN users will contribute to these pages over time.
 
     -   \[wiki:[RmrsTop](RmrsTop) RMRS\]: (Robust) Minimal Recursion
         Semantics --- Theory and Implementation
--   Shared Corpora, Treebanks
-    -   \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-        Suite\]: Core Test Suite (\~100 sentences)
 
-    -   \[wiki:[MatrixMrsCatb](MatrixMrsCatb) Cathedral and the
-        Bazaar\]: Parallel Corpus based on an Open Source Essay (\~800
-        sentences)
+    -   Shared Corpora, Treebanks
+        -   \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
+            Suite\]: Core Test Suite (\~100 sentences)
 
-    -   \[wiki:[FeforParCorp](FeforParCorp) Corpora\]: Discussion space
-        for other parallel corpus/corpora
+        -   \[wiki:[MatrixMrsCatb](MatrixMrsCatb) Cathedral and the
+            Bazaar\]: Parallel Corpus based on an Open Source Essay
+            (\~800 sentences)
+
+        -   \[wiki:[FeforParCorp](FeforParCorp) Corpora\]: Discussion
+            space for other parallel corpus/corpora
 
 # Ongoing Discussions
 
