@@ -7,7 +7,7 @@ brackets).
 ### Jul-31
 
 -   Short Site Updates (5-15 min: presenter bracketed)
-    -   *\[<http://faculty.washington.edu/ebender/papers/DELPHIN08-UWupdate>
+    -   *\[<http://faculty.washington.edu/ebender/papers/DELPHIN08-UWupdate.pdf>
         UW\]* ([EmilyBender](EmilyBender))
 
     -   *Saarbruecken (UdS & DFKI)* ([HansUszkoreit](HansUszkoreit))
