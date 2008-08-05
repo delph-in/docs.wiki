@@ -1,4 +1,4 @@
-# Cathedral and the Bazaar
+# Cathedral and the Bazaar (catb)
 
 -   \- URL: <http://catb.org/~esr/writings/cathedral-bazaar/>
 
@@ -12,6 +12,8 @@ It is freely available, but I (FCB) checked with the author anyway as a
 matter of courtesy and he was enthusiastic about us using it. There will
 be some clean up work involved in getting the translations aligned
 (there are several versions of the essay).
+
+[TableOfContents](/TableOfContents)
 
 # Translations
 
@@ -42,17 +44,64 @@ Thai version:
 At NiCT we also have a 201 sentence aligned subset of
 en,ko,zh,de,pt,it,fr which we use for MT testing.
 
+# Formatting Guidelines
+
 Treebanking this text leads to several interesting issues with text
-cleansing: italics, embedded quotations, list numbers and so forth, that
-it would be goodto discuss more generally:
+cleansing: italics, embedded quotations, list numbers and so forth. In
+this section we will discuss what we have done in non-straightforward
+cases.
 
-1.  Treating your users as co-developers is your least-hassle route to
-    rapid code improvement and effective debugging.
+## Markup
 
-2.  When I expressed this opinion in his presence once, he smiled and
+We have removed all markup (hyperlinks, italics, paragraph boundaries,
+...). These can be added in when we have more of a handle on how to deal
+with them.
+
+Examples:
+
+-   *Perhaps this is not only the future of
+    **&lt;emphasis&gt;open-source&lt;/emphasis&gt;** software.*
+
+    -   → *Perhaps this is not only the future of **open-source**
+        software.*
+
+-   *Other examples are legion, as a visit to
+    **&lt;ulink url="http://freshmeat.net/"&gt;Freshmeat&lt;/ulink&gt;**
+    on any given day will quickly prove.*
+
+    -   → *Other examples are legion, as a visit to **Freshmeat** on any
+        given day will quickly prove.*
+
+## Structure
+
+Mark headers as headers (with a preceding + in the text profile, as XP
+in the item file):
+
+-   *+The Cathedral and the Bazaar*
+
+Add list item numbers to the first sentence in the list item.
+
+-   *6. Treating your users as co-developers is your least-hassle route
+    to rapid code improvement and effective debugging.*
+
+## Quotations
+
+-   When I expressed this opinion in his presence once, he smiled and
     quietly repeated something he has often said: "I'm basically a very
     lazy person who likes to get credit for things other people actually
     do."
 
-3.  And loosely-coupled collaborations enabled by the Internet, *a la*
-    Linux, were frequent.
+## Typos
+
+We should correct obvious typos in the profile, and also send them
+upstream to the maintainer of the essay/translation.
+
+-   *the costs of duplicated work tend to scale **sub-qadratically**
+    with team size*
+
+    -   → *the costs of duplicated work tend to scale
+        **sub-quadratically** with team size*
+
+Anything that is not clearly in error should be left as is.
+
+## Sentence Numbering
