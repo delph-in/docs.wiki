@@ -1,6 +1,24 @@
 Notes on the session on intra-DELPH-IN communication and collaboration
 (Kyoto, August 3, 2008. Scribe: [ScottDrellishak](ScottDrellishak))
 
+## Executive summary (added afterwards by EmilyBender)
+
+-   All are encouraged to make more active use of the mailing lists,
+    including \`developers' for bug reports/questions, as well as
+    actively using the wiki. ([BartCramer](BartCramer) volunteered to do
+    general wiki-maintenance/moderation.)
+
+-   All are encouraged to send pre-submission papers to DELPH-IN members
+    at other sites for comments. (And if someone asks you to read a
+    paper, please reply with "yes" or "no" quickly, either answer being
+    socially acceptable).
+
+-   [RebeccaDridan](RebeccaDridan) will make a tools section of the wiki
+    for sharing scripts that aren't ready for distribution through the
+    repository but possibly useful to other DELPH-IN members.
+
+## Detailed notes
+
 [EmilyBender](EmilyBender):
 
 -   Everyone should put up their slides
@@ -38,7 +56,7 @@ Notes on the session on intra-DELPH-IN communication and collaboration
 -   All communication should be done through the wiki using
     messageboards.
 
-[StephanOepen](StephanOepen) and [RebeccaDriden](/RebeccaDriden):
+[StephanOepen](StephanOepen) and [RebeccaDridan](RebeccaDridan):
 
 -   There are archives for the mailing lists:
     \[<http://lists.delph-in.net/> <http://lists.dephi-in.net/>\] --
@@ -73,7 +91,7 @@ Notes on the session on intra-DELPH-IN communication and collaboration
 
 [EmilyBender](EmilyBender):
 
--   Maybe there should be a "delph-in grammars" list?
+-   Yes, it could be recast as a "delph-in grammars" list?
 
 [FrancisBond](FrancisBond):
 
@@ -85,7 +103,7 @@ Notes on the session on intra-DELPH-IN communication and collaboration
 -   Alternate suggestions: Rebecca (and somebody else whose name the
     scribe garbled, sorry!) wanted a way for people to benefit from
     other peoples' expertise without formal mentoring. They suggest
-    having a strucure for sharing papers for review.
+    having a structure for sharing papers for review.
 
 [RebeccaDriden](/RebeccaDriden):
 
@@ -101,7 +119,7 @@ Notes on the session on intra-DELPH-IN communication and collaboration
 -   DELPH-IN wants to increase its visibility at conferences (like at
     ACL this year). Paper reviews will improve paper quality.
 -   People can always refuse -- it's best to reply "yes" or "no"
-    immedately.
+    immediately.
 
 [RebeccaDriden](/RebeccaDriden):
 
