@@ -36,7 +36,8 @@ More detailed updates.
         Robust, Efficient Incremental (Near) Deterministic Parsing with
         HPSG\]* ([YiZhang](YiZhang))
 
-    -   *Input Preprocessing with Chart Mapping*
+    -   *\[<http://www.dfki.de/~padolphs/DELPH-IN/Chart-Mapping.pdf>
+        Input Preprocessing with Chart Mapping\]*
         ([PeterAdolphs](PeterAdolphs))
 -   Grammars (30 min)
     -   *Next steps in simplifying DELPH-IN MRS representations*
