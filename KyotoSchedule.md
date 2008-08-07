@@ -18,7 +18,7 @@ brackets).
 
     -   *Paris* ([LaurensFrederic](/LaurensFrederic))
 
-    -   *Oslo* ([StephenOepen](/StephenOepen))
+    -   *Oslo* ([StephanOepen](StephanOepen))
 
 ...
 
@@ -112,7 +112,7 @@ harp!
     -   especially comparing resources in different formats
 
     -   *Task-oriented Evaluation of Syntactic Parsers and Their
-        Representations* Miyao
+        Representations* [YusukeMiyao](/YusukeMiyao)
 -   Breakout into small groups to work on issues raised during the
     summit.
 -   Briskly run meeting of the standing committee
