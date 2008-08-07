@@ -1,13 +1,15 @@
 # Overview
 
-The fourth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
+The fourth \[<http://www.delph-in.net> DELPH-IN\] Summit was held
 between July 31 and Aug 3rd, 2008 in Kyoto, Japan, directly following
 \[<http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/> HPSG-2008\].
 
 New:
-[http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html
-How to get
-there](http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html%20How%20to%20get%20there)
+
+-   \[<http://www.kyoto-np.co.jp/article.php?mid=P2008080200056&genre=K1&area=K20>
+    We were in the news! (Kyoto Newspaper)\]
+
+-   DELPH-IN 2009 to be held in Barcelona
 
 [TableOfContents](/TableOfContents)
 
@@ -84,13 +86,21 @@ Here is a summary:
 -   \[<http://picasaweb.google.com/emily.m.bender/DELPHINKeihanna?authkey=G_AVl1T7Hjg>
     Emily's picasa album\]
 
-# Previous Meetings
+# Previous and Future Meetings
+
+-   2011 ? Seattle (co-located with HPSG)
+
+-   2010 ???
+
+-   2009 Barcelona
+
+-   2008 Kyoto (co-located with HPSG)
 
 -   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
 
 -   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
 
--   2006 \[wiki:[LisbonTop](LisbonTop) Lisbon\]
+-   2005 \[wiki:[LisbonTop](LisbonTop) Lisbon\] (co-located with HPSG)
 
 # Contact
 
@@ -107,3 +117,4 @@ If you have any questions or comments, please email
 -   Kyoko Kanzaki (NICT)
 -   Takayuki Kuribayashi (NICT)
 -   Eric Nichols (NAIST)
+-   Kyonghee Paik (Waseda)
