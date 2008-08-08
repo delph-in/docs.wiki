@@ -64,6 +64,10 @@ that active DELPH-IN users will contribute to these pages over time.
 -   \[wiki:[PhonologyTop](PhonologyTop) Phonology\]: adding phonological
     information to LKB grammars
 
+-   \[wiki:[HarmonyTop](HarmonyTop) Harmonization\]: Discussion of
+    harmonization within DELPH-IN, ranging from MRS universals to file
+    system naming conventions.
+
 # Further Information
 
 Additional information about the Deep Linguistic Processing with HPSG
