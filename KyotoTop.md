@@ -86,6 +86,9 @@ Here is a summary:
 -   \[<http://picasaweb.google.com/emily.m.bender/DELPHINKeihanna?authkey=G_AVl1T7Hjg>
     Emily's picasa album\]
 
+-   \[<http://picasaweb.google.com/bec.dridan/NagashiSMen> Rebecca's
+    Nagashi Sōmen photos\]
+
 # Previous and Future Meetings
 
 -   2011 ? Seattle (co-located with HPSG)
