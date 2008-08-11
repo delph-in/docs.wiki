@@ -28,6 +28,10 @@ Summit\].
     -   *\[<http://www.dfki.de/~padolphs/DELPH-IN/Chart-Mapping.pdf>
         Input Preprocessing with Chart Mapping\]*
         ([PeterAdolphs](PeterAdolphs))
+
+    -   *\[<http://www.coli.uni-saarland.de/~rdrid/robust-pet.pdf>
+        Increasing Robustness and Efficiency of the PET Parser\]*
+        ([RebeccaDridan](RebeccaDridan))
 -   Grammars
     -   *\[<http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202008%20-%20Matrix%20Update.pdf>
         Update: The Grammar Matrix\]* (Scott Drellishak)
@@ -74,9 +78,6 @@ Nagashi Sﾅ肯en\]
     -   Brief presentations of student research within DELPH-IN.
 
 -   Robustness ([FrancisBond](FrancisBond))
-
-    -   *Increasing Robustness and Efficiency of the PET Parser*
-        ([RebeccaDridan](RebeccaDridan))
 
     -   supertagger, unknown words, ...
 
