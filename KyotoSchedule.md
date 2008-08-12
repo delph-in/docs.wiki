@@ -139,7 +139,7 @@ harp!
     -   Assessment of current visibility of DELPH-IN in the field and
         means for increasing it
 
-    -   \[[KyotoFutureSummitSuggestions](KyotoFutureSummitSuggestions)
+    -   \[wiki:[KyotoFutureSummitSuggestions](KyotoFutureSummitSuggestions)
         Taking stock of this year's summit, suggestions for the future\]
 -   Breakout sessions
 
