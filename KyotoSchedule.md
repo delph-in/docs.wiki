@@ -123,22 +123,24 @@ harp!
 
     -   *Task-oriented Evaluation of Syntactic Parsers and Their
         Representations* ([YusukeMiyao](/YusukeMiyao))
--   Breakout into small groups to work on issues raised during the
-    -   summit (Morning and Afternoon)
-
-    <!-- -->
-
+-   Breakout planning:
     -   Es-Ja MT
     -   Preprocssing
     -   Generatation
     -   Matrix Modules
--   Briskly run meeting of the standing committee
 
 **Lunch**
 
+-   Briskly run meeting of the standing committee
+-   Breakout sessions
 -   Plenary session: Where do we go from here
     -   Applications which showcase deep grammars
+
     -   Assessment of current visibility of DELPH-IN in the field and
         means for increasing it
+
+    -   \[[KyotoFutureSummitSuggestions](KyotoFutureSummitSuggestions)
+        Taking stock of this year's summit, suggestions for the future\]
+-   Breakout sessions
 
 **19:00** Jazz concert in the park!
