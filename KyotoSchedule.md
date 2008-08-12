@@ -36,7 +36,8 @@ Summit\].
     -   *\[<http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202008%20-%20Matrix%20Update.pdf>
         Update: The Grammar Matrix\]* (Scott Drellishak)
 
-    -   *A preliminary report: Tense and Aspect in the Matrix* (Laurie
+    -   *\[<http://students.washington.edu/lpoulson/Kyotopresentation.pdf>
+        A preliminary report: Tense and Aspect in the Matrix\]* (Laurie
         Poulson)
 
 ### Aug-01
