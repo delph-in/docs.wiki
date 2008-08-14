@@ -63,3 +63,9 @@ Three fixes:
     restart scim: scim -d.
 
 -   switch to using **uim**
+
+# Podium font too big
+
+Add a scaling factor to your .swishrc
+
+    tk scaling -displayof . 1.0
