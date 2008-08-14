@@ -69,6 +69,38 @@ skeleton.
 It is possible to have multiple correct outputs (e.g., multiple
 reference translations).
 
+### Text File Format
+
+This file format allows you to record more information about the text in
+an easy to manipulate format:
+
+    [1200b] +伽藍 と バザール
+    [1200b] +The Cathedral and the Bazaar
+
+    [1300b] リナックス は 、 既存 の 概念 を 打ち 砕く もの で ある 。
+    [1300b] Linux is subversive.
+
+The file format is:
+
+-   one sentence per line
+-   each line optionally identified by \[filenumber-sentencenumber\]
+-   headings, list items and other "non-sentences" are marked with a
+    -   vertical bar:
+
+<!-- -->
+
+            [1-2 |] Preikestolen
+
+-   XPs are marked with **+**
+
+-   non-grammatical input is marked with **\***
+
+-   a sentence and its translations are grouped together, with each
+    group separated by an empty line
+
+This can be converted to an item file (and possibly output file) by
+[itsdb](/itsdb), as described below.
+
 ## Well Formedness (i-wf)
 
 |       |                           |
@@ -143,3 +175,7 @@ You can use itsdb to make the item file:
 This makes a directory (**out-dir/newtest**) with an **item** file (with
 default results for the fields, and numbering starting from 0 or 1) and
 a **relations** file.
+
+If there are translations, then it also makes an output file.
+
+-   It gets confused if there are more than 9 translations ...
