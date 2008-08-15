@@ -10,3 +10,4 @@ generally agreed on the following suggestions for future years:
     time for those agreeing to give tutorials to prepare ahead of the
     Summit
 -   No parallel grammarian/developers sessions
+-   Internet access in the meeting room(s)
