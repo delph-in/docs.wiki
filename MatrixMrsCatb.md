@@ -96,6 +96,10 @@ mispellings, bad translations) should be corrected. If and when we want
 to look at robustness issues, we will choose a new text (possibly the
 next essay in this series).
 
+For the profile, we will use the \[wiki:[ItsdbReference](ItsdbReference)
+itsdb text file format\], which can be automatically converted into
+[itsdb](/itsdb) bitext profiles.
+
 ## Markup
 
 We have removed all markup (hyperlinks, italics, paragraph boundaries,
@@ -124,7 +128,7 @@ in the item file):
 
 -   *+The Cathedral and the Bazaar*
 
-Add list item numbers to the first sentence in the list item.
+Keep list item numbers in the first sentence in the list item.
 
 -   *6. Treating your users as co-developers is your least-hassle route
     to rapid code improvement and effective debugging.*
@@ -150,3 +154,59 @@ upstream to the maintainer of the essay/translation.
 Anything that is not clearly in error should be left as is.
 
 ## Sentence Numbering
+
+-   The original English text has been numbered in intervals of 100.
+    There are 769 sentences.
+
+<!-- -->
+
+    [100] +The Cathedral and the Bazaar
+    ...
+    [76900] Finally, Linus Torvalds's comments were helpful and his early endorsement very encouraging.
+
+-   Translated text should be aligned with the English.
+    -   If the mapping is one to one then: use the same number, and
+        **a** to show the translation, and **b** the (English) source:
+
+<!-- -->
+
+    [100a]  伽藍とバザール
+    [100b]  +The Cathedral and the Bazaar
+
+-   If the mapping is many to one then: align the first sentence with
+    the English, and increment extra translations by 10.
+
+<!-- -->
+
+    [2900a] そしてその頃まったくの偶然から、自分の理論を試してみる完璧な機会がやってきた。
+    [2900b] Chance handed me a perfect way to test my theory, in the form of an open-source project that I could consciously try to run in the bazaar style.
+
+    [2910a] 意識的にバザール方式で運営できるようなフリーソフトプロジェクトという形で。
+
+-   If the mapping is one to many then: combine the English as separate
+    translations.
+
+<!-- -->
+
+    [4800a] そこでネットで探してみると、3つか4つ見つかった。
+    [4800b] So I went out on the Internet and found one.
+    [4900c] Actually, I found three or four.
+
+-   I hope we have no many to many translations. If we do, then add all
+    the English to the first sentence, and then have several sentences
+    with no translations
+
+<!-- -->
+
+    [1000a]
+    [1000b]
+    [1000c]
+
+    [1010a]
+
+    [1020a]
+
+    [1030a]
+
+Having many misaligned sentences makes cross language comparison just
+that much harder, ...
