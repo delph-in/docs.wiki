@@ -2,42 +2,44 @@
 
 -   \- URL: <http://catb.org/~esr/writings/cathedral-bazaar/>
 
-\[\#candb This\] is an early essay on Open Source. It is a little
-difficult (a lot of parentheticals and run-on sentences), but quite fun
-to read. It is about 800 sentences, which is small, but there are more
-essays if we want more data. There are several good translations (not
-all linked to the main page: e.g. a Spanish translation at
-&lt;<http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-00.html%3E>.
-It is freely available, but I (FCB) checked with the author anyway as a
-matter of courtesy and he was enthusiastic about us using it. There will
-be some clean up work involved in getting the translations aligned
-(there are several versions of the essay).
+\[\#candb This\] is an early essay on Open Source. It is about 800
+sentences, which is small, but there are more essays if we want more
+data. There are several good translations (not all linked to the main
+page). \[<http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar>
+Wikipedia\] also has a number of links to different translations: C (see
+on the left) (AF). It is freely available, but I (FCB) checked with the
+author anyway as a matter of courtesy and he was enthusiastic about us
+using it. There will be some clean up work involved in getting the
+translations aligned (there are several versions of the essay).
+
+It was proposed (by [FrancisBond](FrancisBond)) and accepted (by
+everyone) at the Kyoto Summit (2008) that we use this as a multilingual
+shared test suite to enable us to compare parses across different
+grammars. This page describes the steps we are taking to prepare the
+translations of the essays as a corpus. As the data becomes available,
+we will also link it to this pages.
 
 [TableOfContents](/TableOfContents)
 
-# Translations
+# The Cathedral and the Bazaar in different languages
 
-Wikipedia has a number of links to different translations:
-<http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar> (see on the
-left) (AF)
-
-|                          |            |                                                                                           |         |         |      |
-|--------------------------|:----------:|-------------------------------------------------------------------------------------------|---------|---------|------|
-| Language                 |  Grammar   | Web                                                                                       | Version | Profile | Item |
-| Catalan (ca)             |            | \[<http://www.danielclemente.com/apuntes/asai/recensio/catb.html> ca\]                    | ?       |         |      |
-| Chinese (zh) traditional |            | \[<http://www.linux.org.tw/CLDP/OLD/doc/Cathedral-Bazaar.html> zh\] (big5)                | 1.42    |         |      |
-| Chinese (zh) simplified  |            | \[<http://www.angeloliu.org/read-37.html> zh\]                                            | ?       |         |      |
-| English (en)             |    ERG     | \[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/> en\]             | 1.57    |         |      |
-| French (fr)              | Grenouille | \[<http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html> fr\] | 1.4     |         |      |
-| German (de)              |     GG     | \[<http://gnuwin.epfl.ch/articles/de/Kathedrale/> de\]                                    | 1.45    |         |      |
-| Greek, Modern (el)       |    MGRG    | \[<http://howto.hellug.gr/howto/pub/html/cathedral-bazaar.html> el\]                      | ?       |         |      |
-| Japanese (ja)            |    Jacy    | \[<http://cruel.org/freeware/cathedral.html> ja\]                                         | 1.40    |         |      |
-| Korean (ko)              |    KRG     | \[<http://wiki.kldp.org/wiki.php/DocbookSgml/Cathedral-Bazaar-TRANS> ko\]                 | 1.32    |         |      |
-| Norwegian (no)           | Norsource  | NTNU                                                                                      |         |         |      |
-| Portuguese (pt)          |   LXgram   | \[<http://www.geocities.com/CollegePark/Union/3590/pt-cathedral-bazaar.html> pt\]         | 1.42    |         |      |
-| Spanish (es)             |    SRG     | \[<http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-13.html> es\]               | 1.28    |         |      |
-| Swedish (sv)             |            | \[<http://home.swipnet.se/swi/KatB-se.html> sv\]                                          | 1.51    |         |      |
-| Thai (th)                |            | \[<http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html> th\]                     | ?       |         |      |
+|                          |             |                                                                                           |             |             |          |
+|--------------------------|:-----------:|-------------------------------------------------------------------------------------------|-------------|-------------|----------|
+| **Language**             | **Grammar** | **Web**                                                                                   | **Version** | **Profile** | **Item** |
+| Catalan (ca)             |             | \[<http://www.danielclemente.com/apuntes/asai/recensio/catb.html> ca\]                    | ?           |             |          |
+| Chinese (zh) traditional |             | \[<http://www.linux.org.tw/CLDP/OLD/doc/Cathedral-Bazaar.html> zh\] (big5)                | 1.42        |             |          |
+| Chinese (zh) simplified  |             | \[<http://www.angeloliu.org/read-37.html> zh\]                                            | ?           |             |          |
+| English (en)             |     ERG     | \[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/> en\]             | 1.57        |             |          |
+| French (fr)              | Grenouille  | \[<http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html> fr\] | 1.4         |             |          |
+| German (de)              |     GG      | \[<http://gnuwin.epfl.ch/articles/de/Kathedrale/> de\]                                    | 1.45        |             |          |
+| Greek, Modern (el)       |    MGRG     | \[<http://howto.hellug.gr/howto/pub/html/cathedral-bazaar.html> el\]                      | ?           |             |          |
+| Japanese (ja)            |    Jacy     | \[<http://cruel.org/freeware/cathedral.html> ja\]                                         | 1.40        |             |          |
+| Korean (ko)              |     KRG     | \[<http://wiki.kldp.org/wiki.php/DocbookSgml/Cathedral-Bazaar-TRANS> ko\]                 | 1.32        |             |          |
+| Norwegian (no)           |  Norsource  | NTNU                                                                                      |             |             |          |
+| Portuguese (pt)          |   LXgram    | \[<http://www.geocities.com/CollegePark/Union/3590/pt-cathedral-bazaar.html> pt\]         | 1.42        |             |          |
+| Spanish (es)             |     SRG     | \[<http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-13.html> es\]               | 1.28        |             |          |
+| Swedish (sv)             |             | \[<http://home.swipnet.se/swi/KatB-se.html> sv\]                                          | 1.51        |             |          |
+| Thai (th)                |             | \[<http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html> th\]                     | ?           |             |          |
 
 At NiCT we also have a 201 sentence aligned subset of
 en,ko,zh,de,pt,it,fr which we use for MT testing.
@@ -81,6 +83,15 @@ Treebanking this text leads to several interesting issues with text
 cleansing: italics, embedded quotations, list numbers and so forth. In
 this section we will discuss what we have done in non-straightforward
 cases.
+
+Note that we are not treating this as a corpus for testing the
+robustness of our systems to raw text, but rather as a set of sentences
+for comparing the semantic representations across languages. Therefore,
+we will try to make the input text as easy to parse as possible. In our
+corpus all markup is removed and obvious infelicities (typos,
+mispellings, bad translations) should be corrected. If and when we want
+to look at robustness issues, we will choose a new text (possibly the
+next essay in this series).
 
 ## Markup
 
