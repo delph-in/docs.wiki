@@ -69,7 +69,7 @@ This is the timeline agreed on at the Kyoto Summit.
 
     -   NiCT will also link as n(n-1) parallel corpora
 
-    2 Treebank profile(2009-03)
+    2 Treebank profile (2009-03)
     -   translate
 
     -   treebank
@@ -135,10 +135,15 @@ Keep list item numbers in the first sentence in the list item.
 
 ## Quotations
 
--   When I expressed this opinion in his presence once, he smiled and
-    quietly repeated something he has often said: "I'm basically a very
-    lazy person who likes to get credit for things other people actually
-    do."
+-   If a quotation spans multiple sentences, split at the first period:
+
+<!-- -->
+
+    [18200] ``Somebody finds the problem,'' he says, ``and somebody else understands it.
+    [18300] And I'll go on record as saying that finding it is the bigger challenge.''
+
+-   Note that this means we expect to have sentences with unbalanced
+    punctuation.
 
 ## Typos
 
