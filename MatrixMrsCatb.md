@@ -2,7 +2,7 @@
 
 -   \- URL: <http://catb.org/~esr/writings/cathedral-bazaar/>
 
-\[\#candb This\] is an early essay on Open Source. It is about 800
+This is an early essay on Open Source by Eric Raymonf. It is about 800
 sentences, which is small, but there are more essays if we want more
 data. There are several good translations (not all linked to the main
 page). \[<http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar>
