@@ -42,7 +42,10 @@ we will also link it to this pages.
 | Thai (th)                |             | \[<http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html> th\]                     | ?           |             |          |
 
 At NiCT we also have a 201 sentence aligned subset of
-en,ko,zh,de,pt,it,fr which we use for MT testing.
+en,ko,zh,de,pt,it,fr which we use for MT testing. Sugita Sho used it to
+compare various MT systems
+\[<http://www.is.oit.ac.jp/~koda/server/~sugita/> 「機械翻訳の精度分析」
+"An Analysis of Machine Translation Precision"\].
 
 # Timeline
 
