@@ -80,6 +80,9 @@ reference translations).
 
 ### Text File Format
 
+***This describes an obsolete version of the format --- revision coming
+as soon as possible***
+
 This file format allows you to record more information about the text in
 an easy to manipulate format:
 
