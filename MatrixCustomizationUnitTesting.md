@@ -3,7 +3,6 @@
     unit-tests/             
             add-unit-test.py
             call-customize
-            one-unit-test.sh
             run-unit-tests.sh
             unit-test-Index
             unittestindex.py
