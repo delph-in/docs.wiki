@@ -53,3 +53,13 @@ so at least for external access you may have to talk to the IT crowd.
 The condition string should be customized to select the examples you
 want for the sample data file. The format string matches what is
 required by the javascript system.
+
+# Other observations
+
+A few other quirks we noted setting this up at UW:
+
+-   The grammar directory has to be group writable (not just group
+    readable) for the grammar to load succesfully.
+-   There of course has to be a \~/tmp directory. (We're running the web
+    demos as a separate user, so this needed to be created a new).
+-   pvmd3 has to be running
