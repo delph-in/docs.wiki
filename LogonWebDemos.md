@@ -28,6 +28,7 @@ so at least for external access you may have to talk to the IT crowd.
     -   lingo/lkb/src/tsdb/html/language.html: html boilerplate with
         information about the grammar
     -   lingo/lkb/src/tsdb/js/language.js: sample sentences
+    -   language.lisp, if your cpu definition makes reference to one
 -   make sure that logon/dot.tsdbrc has appropriate cpu definitions
 -   edit lingo/lkb/src/tsdb/lisp/www.lisp to add new language to
     www-initialize
