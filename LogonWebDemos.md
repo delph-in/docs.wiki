@@ -59,8 +59,10 @@ required by the javascript system.
 
 A few other quirks we noted setting this up at UW:
 
--   The grammar directory has to be group writable (not just group
-    readable) for the grammar to load succesfully.
+-   The user starting the demo has to have write (not just read)
+    permission on the grammar. (At UW, we have a separate user for this
+    web process, which means we end up making the grammar group
+    writable.)
 -   There of course has to be a \~/tmp directory. (We're running the web
     demos as a separate user, so this needed to be created a new).
 -   pvmd3 has to be running
