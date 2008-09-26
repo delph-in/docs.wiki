@@ -3,7 +3,7 @@
 [TableOfContents](/TableOfContents)
 
 Parsing in [itsdb](/itsdb) (see [ItsdbTop](ItsdbTop)) can be distributed
-over several mcahines. This is done over the parallel virtual machine
+over several machines. This is done over the parallel virtual machine
 (PVM) interface.
 
 Client processors are called *cpu*s. Each cpu is usually described in
@@ -84,19 +84,15 @@ class name (used in the cpu definition) that identifies which client(s)
 to start;
 
 \* \[ :file string \] write client output to file string (defaults to
-
--   /tmp/pvm.debug.user' --- where user' is the active account name;
-    \`t' as the :file argument means client output goes to standard out)
+/tmp/pvm.debug.user' --- where user' is the active account name; \`t' as
+the :file argument means client output goes to standard out).
 
 \* \[:reset boolean\] defaults to \`t' and shuts down all existing cpus
-before
+before initialization; set to nil to add new clients while keeping the
+exisiting ones
 
--   initialization; set to nil to add new clients while keeping the
-    exisiting ones
-
-\* \[:count n\] defaults to \`1' and determines the number of
-
--   instances of the cpu to be started;
+\* \[:count n\] defaults to \`1' and determines the number of instances
+of the cpu to be started;
 
 \* \[:active\] or no keyword argument lists currently active clients;
 
