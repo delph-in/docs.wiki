@@ -19,6 +19,16 @@
 | +IN\_DOMAIN                       | 07/22 | 3551 / 4500 (78.91%)         | 861 / 3551 (24.25%)         | 617 / 861 (71.66%)     | 617 / 4500 (13.71%)         | 13.65     | 23.28     | 13.68     |
 | +DISCOURSE                        | 09/25 | **3567** / 4500 (**79.27%**) | **967** / 3567 (**27.11%**) | **647** / 967 (66.91%) | **647** / 4500 (**14.38%**) | 12.67     | 22.32     | 13.47     |
 
+## Subgoal (2008-10)
+
+-   900 sentences (20%): **253** to get from
+
+    -   New lexicon (Edict+EDR, tanaka corpus P(E\|J))
+    -   Empathy verbs
+    -   Time expressions
+    -   analyse by length
+        -   reorder training set
+
 # Tanaka Corpus Test Data
 
 |                                                       |       |                          |                         |                        |                             |           |           |           |
