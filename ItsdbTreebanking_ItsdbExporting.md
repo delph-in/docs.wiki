@@ -34,6 +34,8 @@ Possible output formats are listed below:
     -   print all relations with
         (setf mrs::\*eds-include-vacuous-relations-p\* t)
 
+-   **triples** ---dependency triples: PRED ARG1 PRED
+
 -   **all**---All the representations.
 
 You can set what information gets output in '.tsdbrc'
