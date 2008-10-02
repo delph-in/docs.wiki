@@ -1,0 +1,14 @@
+# Overview
+
+This page contains links to various scripts, libraries and packages that
+people have written to make it easier to work with various DELPH-IN
+systems and grammars. If you have a tool that you use regularly with the
+DELPH-IN systems and think might be worth sharing, list it here.
+
+-   \[<http://dridan.com/research/software.html#FSPP> Delphin::FSPP\]
+
+    -   A Perl module that emulates the LISP finite state tokenisation
+        mechanism used in LKB and PET. Useful if you need a richer
+        annotation format than string, but still want the tokenisation
+        that the grammars expect. Includes example scripts showing how
+        to merge this tokenisation with that from a POS tagger.
