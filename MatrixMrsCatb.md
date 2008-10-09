@@ -1,4 +1,4 @@
-# Cathedral and the Bazaar (catb)
+# Cathedral and the Bazaar (cb)
 
 -   \- URL: <http://catb.org/~esr/writings/cathedral-bazaar/>
 
@@ -49,34 +49,35 @@ compare various MT systems
 
 # Timeline
 
-This is the timeline agreed on at the Kyoto Summit.
+This is the timeline agreed on at the Kyoto Summit, moved back a month
+to fit with the current reality.
 
--   0 Prepare and release partially filled skeletons (2008-08: FCB) 1
-    Make profile (2008-09)
+-   0 Prepare and release partially filled skeletons (2008-09: FCB) 1
+    Make profiles for all languages (by the end of 2008-10)
     -   align and correct translations
 
     -   translate remaining text (if the original translation is
         incomplete)
 
-    -   feedback translations to the translators
+    -   feedback translations to the official translators
 
     -   segment if necessary
 
     -   link the profile in the table above
 
     -   add the profile to your grammar (e.g.,
-        jacy/tsdb/skeletons/catb.ja)
+        jacy/tsdb/skeletons/cb-ja)
 
     -   NiCT will also link as n(n-1) parallel corpora
 
-    2 Treebank profile (2009-03)
+    2 Treebank profile (by the end of 2009-03)
     -   translate
 
     -   treebank
 
     -   share the treebank to allow for comparisons
 
-    -   include it with your grammar (e.g., grammar/gold/catb.ja)
+    -   include it with your grammar (e.g., grammar/gold/cb-ja)
 
     3 Compare treebanks at the next DELPH-IN summit (2009-??)
 
@@ -99,6 +100,12 @@ next essay in this series).
 For the profile, we will use the \[wiki:[ItsdbReference](ItsdbReference)
 itsdb text file format\], which can be automatically converted into
 [itsdb](/itsdb) bitext profiles.
+
+## Profile Name
+
+We will call the input file **cb-xx.txt**, where xx is the iso 639
+language code. The resulting profile should contain **cb-xx/item**. If
+we distribute just the item file then please call it **cb-xx.item**.
 
 ## Markup
 
@@ -160,58 +167,51 @@ Anything that is not clearly in error should be left as is.
 
 ## Sentence Numbering
 
--   The original English text has been numbered in intervals of 100.
-    There are 769 sentences.
+-   The original English text has been numbered in intervals of 10,
+    starting from 1010. There are 769 sentences.
 
 <!-- -->
 
-    [100] +The Cathedral and the Bazaar
+    [1010] +The Cathedral and the Bazaar
     ...
-    [76900] Finally, Linus Torvalds's comments were helpful and his early endorsement very encouraging.
+    [8690] Finally, Linus Torvalds's comments were helpful and his early endorsement very encouraging.
 
--   Translated text should be aligned with the English.
-    -   If the mapping is one to one then: use the same number, and
-        **a** to show the translation, and **b** the (English) source:
-
-<!-- -->
-
-    [100a]  伽藍とバザール
-    [100b]  +The Cathedral and the Bazaar
-
--   If the mapping is many to one then: align the first sentence with
-    the English, and increment extra translations by 10.
+-   Translated text should be aligned with the English, but does not
+    have to have the same number.
+-   If the sentence is a one-to-one mapping, then please mark the
+    English (source) sentence as a comment
 
 <!-- -->
 
-    [2900a] そしてその頃まったくの偶然から、自分の理論を試してみる完璧な機会がやってきた。
-    [2900b] Chance handed me a perfect way to test my theory, in the form of an open-source project that I could consciously try to run in the bazaar style.
+    ;; [1010] +The Cathedral and the Bazaar
+    [10] +伽藍 と バザール ;;en:1010
 
-    [2910a] 意識的にバザール方式で運営できるようなフリーソフトプロジェクトという形で。
+The commented out English sentence is just there to aid the translator
+and to help non-native speakers who are interested in your language
+follow it.
 
--   If the mapping is one to many then: combine the English as separate
-    translations.
+The **en:1010** is there so that we can produce texts aligned between
+different languages. We should be able to align each language with
+English (e.g. in this case ja:10 with en:1010), and then use English as
+a pivot to align other languages. Note that this will appear in the item
+file as a comment.
 
-<!-- -->
-
-    [4800a] そこでネットで探してみると、3つか4つ見つかった。
-    [4800b] So I went out on the Internet and found one.
-    [4900c] Actually, I found three or four.
-
--   I hope we have no many to many translations. If we do, then add all
-    the English to the first sentence, and then have several sentences
-    with no translations
+-   If the mapping is not one to one, then please don't add the number
+    in the comment.
 
 <!-- -->
 
-    [1000a]
-    [1000b]
-    [1000c]
+    ;;; [1290] Chance handed me a perfect way to test my theory, in the form of an open-source project that I could consciously try to run in the bazaar style.
+    [290] そしてその頃まったくの偶然から、自分の理論を試してみる完璧な機会がやってきた。
+    [300] 意識的にバザール方式で運営できるようなフリーソフトプロジェクトという形で。
 
-    [1010a]
+-   or even:
 
-    [1020a]
+<!-- -->
 
-    [1030a]
+    ;;;[1480] So I went out on the Internet and found one.
+    ;;;[1490] Actually, I found three or four.
+    [500] そこでネットで探してみると、3つか4つ見つかった。
 
 Having many misaligned sentences makes cross language comparison just
 that much harder, ...
