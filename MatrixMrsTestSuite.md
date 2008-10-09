@@ -4,7 +4,8 @@ designed to show some of the MRS phenomena.
 The original set of 107 sentences are in
 \[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\].
 
-Currently there are test suites for the following languages:
+Currently there are test suites for the following languages (included in
+the [itsdb](/itsdb) software package):
 
 -   \[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\]
 
@@ -427,4 +428,4 @@ the following distinctions .
     -   That is X\[1-5\] should all have roughly the same MRS as the
         English
 -   Similar constructions that aren't translations end with X\[6-9\].
-    -   This may have a different MRS, but a similar phenomemum.
+    -   This may have a different MRS, but a similar phenomenon.
