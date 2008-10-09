@@ -13,34 +13,18 @@ should be reasonably confident of the information given being correct.
 
 This page includes some low level information about [itsdb](/itsdb)
 ([ItsdbTop](ItsdbTop)). You may also be interested in
-[ItsdbCustomization](ItsdbCustomization).
+[ItsdbCustomization](ItsdbCustomization). \[\|\| i-difficulty\|\|
+Difficulty \|\| 1 \|\|
 
-## tsdb database format
-
-The database consists of multiple tables. Each table is a text file,
-consisting of multiple rows. Each row consists of with fields separated
-by an **@**, the whole row is terminated by a newline. The mappings of
-columns to identifiers is given in the relations file.
-
-### item file format
-
-Here is the structure, along with some examples of values.
-
-|       |              |                       |               |
-|-------|--------------|-----------------------|---------------|
-| Field | Name         | Explanation           | Example Value |
-| 1:    | i-id         | ID                    | integer       |
-| 2:    | i-origin     | Origin                | none          |
-| 3:    | i-register   | Register              | formal        |
-| 4:    | i-format     | Format                | none          |
-| 5:    | i-difficulty | Difficulty            | 1             |
-| 6:    | i-category   | Category              | S,XP          |
-| 7:    | i-input      | String                | *parse me*    |
-| 8:    | i-wf         | Well Formedness       | 0,1,2         |
-| 9:    | i-length     | String length (words) | integer       |
-| 10:   | i-comment    | Comment               |               |
-| 11:   | i-author     | Author                | uname         |
-| 12:   | i-date       | Date created          | 5-8-2003      |
+|     |            |                       |            |
+|-----|------------|-----------------------|------------|
+| 6:  | i-category | Category              | S,XP       |
+| 7:  | i-input    | String                | *parse me* |
+| 8:  | i-wf       | Well Formedness       | 0,1,2      |
+| 9:  | i-length   | String length (words) | integer    |
+| 10: | i-comment  | Comment               |            |
+| 11: | i-author   | Author                | uname      |
+| 12: | i-date     | Date created          | 5-8-2003   |
 
 An actual entry:
 
@@ -78,24 +62,23 @@ skeleton.
 It is possible to have multiple correct outputs (e.g., multiple
 reference translations).
 
-### Text File Format
+### Text Input Formats
 
-***This describes an obsolete version of the format --- revision coming
-as soon as possible***
+***This describes obsolete versions of the format --- revision coming as
+soon as possible***
+
+#### Plain Text Input Format
 
 This file format allows you to record more information about the text in
 an easy to manipulate format:
 
-    [1200b] +伽藍 と バザール
-    [1200b] +The Cathedral and the Bazaar
-
-    [1300b] リナックス は 、 既存 の 概念 を 打ち 砕く もの で ある 。
-    [1300b] Linux is subversive.
+    [1010] +The Cathedral and the Bazaar
+    [1030] Linux is subversive.
 
 The file format is:
 
 -   one sentence per line
--   each line optionally identified by \[filenumber-sentencenumber\]
+-   each line optionally identified by \[sentencenumber\]
 -   headings, list items and other "non-sentences" are marked with a
     -   vertical bar:
 
@@ -107,11 +90,25 @@ The file format is:
 
 -   non-grammatical input is marked with **\***
 
+This can be used to make a profile, which contains an item file, by
+[itsdb](/itsdb), as described below.
+
+#### Bi-text Import Format
+
 -   a sentence and its translations are grouped together, with each
     group separated by an empty line
 
-This can be converted to an item file (and possibly output file) by
-[itsdb](/itsdb), as described below.
+<!-- -->
+
+    The Cathedral and the Bazaar
+    伽藍 と バザール
+    伽藍 と 勧工場
+
+    Linux is subversive.
+    リナックス は 、 既存 の 概念 を 打ち 砕く もの で ある 。
+
+This can be used to create a profile (containing an item and output
+file) as described below.
 
 ## Well Formedness (i-wf)
 
@@ -164,13 +161,9 @@ overgeneration, respectively:
 
       ((:path . "newtest") (:content . "example test suite"))
 
-### How to make an item file
+### How to make a Profile from a text input file
 
-Make a quick perl script.
-
-You can use itsdb to make the item file:
-
--   Create a text file with the sentences (one per line), e.g.
+-   Create a plain text file with the sentences (one per line), e.g.
     **newtest**
 
     -   Make sure the encoding is what you want it to be (utf-8 is
@@ -180,14 +173,19 @@ You can use itsdb to make the item file:
 
 <!-- -->
 
-       file > import > test items
+       file > import > Test items
        in-path/newtest
        out-dir/newtest
 
-This makes a directory (**out-dir/newtest**) with an **item** file (with
+This makes a profile (**out-dir/newtest**) with an **item** file (with
 default results for the fields, and numbering starting from 0 or 1) and
 a **relations** file.
 
-If there are translations, then it also makes an output file.
+       file > import > Bi-text Items
+       in-path/newtest
+       out-dir/newtest
+
+If there are translations, then it also makes an output file. This is
+useful for automatically scoring machine translation.
 
 -   It gets confused if there are more than 9 translations ...
