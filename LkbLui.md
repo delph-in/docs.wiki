@@ -122,6 +122,15 @@ the LUI shell variable, e.g.
 binary name. Hence, alternate LUI binaries need to be copied into the
 correct, platform-specific LKB binary directory.
 
+**Note2** Without a license for Allegro Common Lisp, one cannot compile
+the Logon sources, and the current version of the binary ignores the LUI
+environment variable. One can still load alternative LUIs, such as
+pangolui, through the following command at the Lisp prompt (substituting
+"pangolui" with your implementation of choice), assuming the binary is
+in the correct place:
+
+      (lkb:lui-initialize :lui "pangolui")
+
 ### LUI Remote Mode
 
 LUI can also run in remote mode, communicating with an LKB session on a
