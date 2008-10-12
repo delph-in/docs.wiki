@@ -19,7 +19,7 @@
 | +IN\_DOMAIN                       | 07/22 | 3551 / 4500 (78.91%)         | 861 / 3551 (24.25%)          | 617 / 861 (71.66%)      | 617 / 4500 (13.71%)         | 13.65     | 23.28     | 13.68     |
 | +DISCOURSE                        | 09/25 | **3567** / 4500 (**79.27%**) | 967 / 3567 (27.11%)          | 647 / 967 (66.91%)      | 647 / 4500 (14.38%)         | 12.67     | 22.32     | 13.47     |
 | +DISCOURSE, CORRECT\_GRAMMAR      | 09/28 | 3566 / 4500 (79.24%)         | 972 / 3566 (27.26%)          | 651 / 972 (**66.98%**)  | 651 / 4500 (14.47%)         | 12.67     | 21.97     | 13.51     |
-| +PN, ????                         | 10/12 | 3564 / 4499 (79.22%)         | **1288** / 3564 (**36.14%**) | **822** / 1288 (63.82%) | **822** / 4499 (**18.27%**) | 12.36     | 21.66     | **14.75** |
+| +UNKNOWN                          | 10/12 | 3564 / 4499 (79.22%)         | **1288** / 3564 (**36.14%**) | **822** / 1288 (63.82%) | **822** / 4499 (**18.27%**) | 12.36     | 21.66     | **14.75** |
 
 ## Subgoal (2008-10)
 
@@ -47,23 +47,24 @@
 
 # System Changes Legend
 
-|                |                                                                                                          |
-|----------------|----------------------------------------------------------------------------------------------------------|
-| **PRO**        | fixed pronoun handling                                                                                   |
-| **HAND**       | added handcrafted lexical items                                                                          |
-| **SYNC**       | synchronized rel names in grammar and handcrafted rules                                                  |
-| **IF/THEN**    | fixed handling of \~eba／\~tara／\~nara -&gt; if/then                                                    |
-| **GEN**        | added generic entries to Japanese grammar for unknown words in Tanaka corpus                             |
-| **GEDICT**     | added translation rules from Edict for generic entries                                                   |
-| **VN**         | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing |
-| **STRICT\_N**  | added checks to make sure ARG0 is of type x for noun rules                                               |
-| **STRICT\_V**  | added checks to make sure ARG0 is of type e for verb rules                                               |
-| **SPURIOUS**   | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar    |
-| **CONJ**       | fixed conjunction\_mtr definition                                                                        |
-| **PET**        | switched to PET for parsing Japanese                                                                     |
-| **PMODEL**     | parsing model trained on Tanaka corpus                                                                   |
-| **VN2**        | added a FLAG.SUBSUMES check for args to VN handling                                                      |
-| **VN3**        | apply VN handling rules after dictionary rules                                                           |
-| **WA**         | fixes to wa and topicalization in grammar                                                                |
-| **IN\_DOMAIN** | include up to 3 translations where src and tgt are both in the training data                             |
-| **DISCOURSE**  | changes to the grammar adding \_d\_ discourse rels for wa, mo, etc.                                      |
+|                |                                                                                                               |
+|----------------|---------------------------------------------------------------------------------------------------------------|
+| **PRO**        | fixed pronoun handling                                                                                        |
+| **HAND**       | added handcrafted lexical items                                                                               |
+| **SYNC**       | synchronized rel names in grammar and handcrafted rules                                                       |
+| **IF/THEN**    | fixed handling of \~eba／\~tara／\~nara -&gt; if/then                                                         |
+| **GEN**        | added generic entries to Japanese grammar for unknown words in Tanaka corpus                                  |
+| **GEDICT**     | added translation rules from Edict for generic entries                                                        |
+| **VN**         | convert verbal nouns to nouns by stripping nominalization\_rel and converting ARG0 to x in preprocessing      |
+| **STRICT\_N**  | added checks to make sure ARG0 is of type x for noun rules                                                    |
+| **STRICT\_V**  | added checks to make sure ARG0 is of type e for verb rules                                                    |
+| **SPURIOUS**   | reduced spurious ambiguity by removing \_ga\_5\_rel,\_iru\_6\_rel,\_iru\_7\_rel from Japanese grammar         |
+| **CONJ**       | fixed conjunction\_mtr definition                                                                             |
+| **PET**        | switched to PET for parsing Japanese                                                                          |
+| **PMODEL**     | parsing model trained on Tanaka corpus                                                                        |
+| **VN2**        | added a FLAG.SUBSUMES check for args to VN handling                                                           |
+| **VN3**        | apply VN handling rules after dictionary rules                                                                |
+| **WA**         | fixes to wa and topicalization in grammar                                                                     |
+| **IN\_DOMAIN** | include up to 3 translations where src and tgt are both in the training data                                  |
+| **DISCOURSE**  | changes to the grammar adding \_d\_ discourse rels for wa, mo, etc.                                           |
+| **UNKNOWN**    | fixes to unknown word handling: reinstating common noun -&gt; proper noun coersion, stripping off \_rel, etc. |
