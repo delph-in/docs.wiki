@@ -123,11 +123,12 @@ binary name. Hence, alternate LUI binaries need to be copied into the
 correct, platform-specific LKB binary directory.
 
 **Note2** Without a license for Allegro Common Lisp, one cannot compile
-the Logon sources, and the current version of the binary ignores the LUI
-environment variable. One can still load alternative LUIs, such as
-pangolui, through the following command at the Lisp prompt (substituting
-"pangolui" with your implementation of choice), assuming the binary is
-in the correct place:
+the LOGON sources, and the current version of the LOGON binary does not
+yet include the support for activating alternate LUI implementations by
+means of the LUI environment variable. One can still load alternative
+LUIs, such as pangolui, through the following command at the Lisp prompt
+(substituting "pangolui" with your implementation of choice), assuming
+the binary is in the correct place:
 
       (lkb:lui-initialize :lui "pangolui")
 
