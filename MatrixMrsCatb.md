@@ -184,13 +184,13 @@ Anything that is not clearly in error should be left as is.
 <!-- -->
 
     ;; [1010] +The Cathedral and the Bazaar
-    [10] +伽藍 と バザール ;;en:1010
+    [10] +伽藍 と バザール ;; en/1010
 
 The commented out English sentence is just there to aid the translator
 and to help non-native speakers who are interested in your language
 follow it.
 
-The **en:1010** is there so that we can produce texts aligned between
+The **en/1010** is there so that we can produce texts aligned between
 different languages. We should be able to align each language with
 English (e.g. in this case ja:10 with en:1010), and then use English as
 a pivot to align other languages. Note that this will appear in the item
@@ -201,7 +201,7 @@ file as a comment.
 
 <!-- -->
 
-    ;;; [1290] Chance handed me a perfect way to test my theory, in the form of an open-source project that I could consciously try to run in the bazaar style.
+    ;; [1290] Chance handed me a perfect way to test my theory, in the form of an open-source project that I could consciously try to run in the bazaar style.
     [290] そしてその頃まったくの偶然から、自分の理論を試してみる完璧な機会がやってきた。
     [300] 意識的にバザール方式で運営できるようなフリーソフトプロジェクトという形で。
 
@@ -209,8 +209,8 @@ file as a comment.
 
 <!-- -->
 
-    ;;;[1480] So I went out on the Internet and found one.
-    ;;;[1490] Actually, I found three or four.
+    ;;[1480] So I went out on the Internet and found one.
+    ;;[1490] Actually, I found three or four.
     [500] そこでネットで探してみると、3つか4つ見つかった。
 
 Having many misaligned sentences makes cross language comparison just
