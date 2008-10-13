@@ -74,7 +74,7 @@ the utterance**.
 
 This can be fed into PET as follows:
 
- cat corpus.yy \| cheap -yy -packing -verbose=4 -default-les english.grm 
+    cat corpus.yy | cheap -yy -packing -verbose=4 -default-les english.grm 
 
 where -yy or -tok=yy turns on the partial chart input mode, we virtually
 always use packing nowadays, we want some verbosity of output, and we
