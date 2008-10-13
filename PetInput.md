@@ -72,28 +72,28 @@ the utterance**.
       (54, 12, 13, 1, "States" "States", 0, "null", "NN2" 1.00)
       (55, 13, 14, 1, "." ".", 0, "null", "." 1.00)
 
-all of this i can feed into PET as follows
+This can be fed into PET as follows:
 
-      cheap -yy -packing -verbose=4 -default-les english.grm
+ cat corpus.yy \| cheap -yy -packing -verbose=4 -default-les english.grm 
 
 where -yy or -tok=yy turns on the partial chart input mode, we virtually
 always use packing nowadays, we want some verbosity of output, and we
 enable the use of default lexical entries for unknown tokens.
 
-each token in the above example has the following format:
+Each token in the above example has the following format:
 
 -   (*id*, *start*, *end*, *path*<sup>+</sup>, *form* *surface*, *ipos*,
     *irule*<sup>+</sup>, {*pos* *p*}<sup>+</sup>)
 
-i.e. each token has a unique identifier and start and end vertex. we
+i.e. each token has a unique identifier and start and end vertex. We
 will ignore the *path* component for our purposes (membership in one or
-more paths through a word lattice). form is what we use for lexical
+more paths through a word lattice). Form is what we use for lexical
 look-up (surface provides the original surface form in case there was
-some normalization already, e.g. "EmailErsatz" "oe@yy.com"). we will
+some normalization already, e.g. "EmailErsatz" "oe@yy.com"). We will
 ignore *ipos* and *irule*, in turn, since we leave morphological
-analysis to PET. the rest is a sequence of tag plus probability pairs.
-we used to include the probabilities in parse ranking; these days they
-are plain ignored. it is legitimate to have multiple tokens for a
+analysis to PET. The rest is a sequence of tag plus probability pairs.
+We used to include the probabilities in parse ranking; these days they
+are plain ignored. It is legitimate to have multiple tokens for a
 position, or tokens spanning multiple positions.
 
 ## Guessing Unknown Word Lexical Types from the input POS
