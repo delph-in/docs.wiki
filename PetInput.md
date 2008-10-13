@@ -203,8 +203,8 @@ necessary when piping data into PET using the above command\]
 
 The input is broken up into tokens &lt;w&gt;...&lt;/w&gt;, which must
 have unique **id**s. Each token gives its start (cstart) and end (cend)
-character position. It can also include a pos element, with the tag and
-confidence (priority).
+(inclusive) character position. It can also include a pos element, with
+the tag and confidence (priority).
 
 It also allows more detailed specifications (named entities, modified
 feature structures, ...).
