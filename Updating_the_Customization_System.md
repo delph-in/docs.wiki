@@ -8,7 +8,7 @@ customization system, several different parts of the system must all be
 updated at the same time in order to keep everything working.
 
 The system is a CGI application written in Python that is stored in the
-Matrix CVS repository (in matrix/customize). It's most important files
+Matrix svn repository (in matrix/customize). It's most important files
 are:
 
 -   The \[<http://wiki.delph-in.net/moin/matrixdef_File_Syntax>
@@ -66,11 +66,18 @@ typological range of the system:
 
 **Check-in procedure**
 
-1.  cvs update
+1.  svn update
+
 2.  resolve conflicts
-3.  run unit tests
+
+3.  run [MatrixCustomizationUnitTesting\]\[unit
+    tests](/MatrixCustomizationUnitTesting%5D%5Bunit%20tests)
+
 4.  fix any regressions (repeat as necessary)
-5.  cvs diff each file to find diffs and note in text file for cvs
+
+5.  svn diff each file to find diffs and note in text file for svn
     comment
-6.  cvs update
-7.  cvs commit
+
+6.  svn update
+
+7.  svn commit
