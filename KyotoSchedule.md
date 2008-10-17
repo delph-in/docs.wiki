@@ -58,8 +58,9 @@ More detailed updates.
     -   *Acquiring Rules for Japanese竊脱nglish Machine Translation*
         ([EricNichols](/EricNichols))
 
-    -   *Acquiring Rules for Machine Translation*
-        ([MischaJellinghaus](/MischaJellinghaus))
+    -   *\[<http://www.coli.uni-saarland.de/~micha/delphinsummit/delphin2008.pdf>
+        Acquiring Rules for Machine Translation\]*
+        ([MichaJellinghaus](/MichaJellinghaus))
 -   Lexical Acquistion and immature grammars
     -   *Multilingual lexeme translation: Using mature lexicons to
         bootstrap immature ones* ([MichaelGoodman](MichaelGoodman))
