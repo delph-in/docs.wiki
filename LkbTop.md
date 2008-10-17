@@ -59,6 +59,9 @@ the following topics:
 -   [LkbConventions](LkbConventions): Conventions followed by many
     grammar writers.
 
+-   [LkbGeneration](LkbGeneration): Information and notes on generating
+    with the LKB
+
 Other pages can be found by entering Lkb in the wiki search box. Please
 check this site regularly to see the LKB wiki grow. Or, if you are a
 knowledgeable LKB user, consider some volunteer work in creating
