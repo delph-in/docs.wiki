@@ -13,10 +13,10 @@
                     Index.lisp
             home/           [tsdb home]
                     gold/
-                    current/        [local, not under cvs]  
-            grammars/       [local, not under cvs]
-            logs/           [local, not under cvs]
-            scratch/        [local, not under cvs]
+                    current/        [local, not under svn]  
+            grammars/       [local, not under svn]
+            logs/           [local, not under svn]
+            scratch/        [local, not under svn]
             skeletons/
 
 ## Notes
