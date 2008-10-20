@@ -4,11 +4,28 @@
 
 # cheap Command-Line Options
 
-\`-nsolutions\[=n\]\`  
--   find best n only, 1 if n is not given
+\`-tok=(string\|yy\|yy\_counts\|xml\|xml\_counts)\`  
+-   select input method (default string)
+
+\`-yy\`  
+-   YY input mode (highly experimental)
+
+\`-packing\[=n\]\`  
+-   set packing to n (bit coded; default: 7). The bits mean: selective
+    unpacking, retro-active packing, pro-active packing and equi-active
+    packing.
 
 \`-verbose\[=n\]\`  
 -   set verbosity level to n
+
+\`-nsolutions\[=n\]\`  
+-   find best n only, 1 if n is not given
+
+\`-results=n\`  
+-   print at most n (full) results. Difference with -nsolutions?
+
+\`-timeout=n\`  
+-   times out after n seconds
 
 \`-limit=n\`  
 -   maximum number of passive edges
@@ -19,8 +36,11 @@
 \`-no-shrink-mem\`  
 -   don't shrink process size after huge items
 
-\`-packing\[=n\]\`  
--   set packing to n (bit coded; default: 7)
+\`-default-les\`  
+-   enable use of default lexical entries
+
+\`-compute-qc\[=file\]\`  
+-   compute quickcheck paths (output to file, default /tmp/qc.tdl)
 
 \`-qc-unif=n\`  
 -   use only top n quickcheck paths (unification)
@@ -28,11 +48,8 @@
 \`-qc-subs=n\`  
 -   use only top n quickcheck paths (subsumption)
 
-\`-yy\`  
--   YY input mode (highly experimental)
-
-\`-default-les\`  
--   enable use of default lexical entries
+\`-tsdb\[=n\]\`  
+-   enable \[incr tsdb()\] slave mode (protocol version = n)
 
 \`-mrs\[=mode\]\`  
 -   compute MRS semantics (in specified mode).
@@ -56,9 +73,6 @@
 \`-no-hyper\`  
 -   disable hyper-active parsing
 
-\`-tsdb\[=n\]\`  
--   enable \[incr tsdb()\] slave mode (protocol version = n)
-
 \`-no-derivation\`  
 -   disable output of derivations
 
@@ -81,9 +95,6 @@
 \`-interactive-online-morph\`  
 -   morphology only
 
-\`-compute-qc\[=file\]\`  
--   compute quickcheck paths (output to file, default /tmp/qc.tdl)
-
 \`-failure-print\`  
 -   print failure paths
 
@@ -98,12 +109,6 @@
 
 \`-partial\`  
 -   print partial results in case of parse failure
-
-\`-results=n\`  
--   print at most n (full) results
-
-\`-tok=(string\|yy\|yy\_counts\|xml\|xml\_counts)\`  
--   select input method (default string)
 
 ## More Detailed Information
 
