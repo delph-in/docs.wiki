@@ -13,7 +13,9 @@
 \`-packing\[=n\]\`  
 -   set packing to n (bit coded; default: 7). The bits mean: selective
     unpacking, retro-active packing, pro-active packing and equi-active
-    packing.
+    packing. Note that for selective unpacking to take effect,
+    -nsolutions&gt;0 is required. Read
+    [PetSelectiveUnpacking](PetSelectiveUnpacking) for more details.
 
 \`-verbose\[=n\]\`  
 -   set verbosity level to n
@@ -109,16 +111,3 @@
 
 \`-partial\`  
 -   print partial results in case of parse failure
-
-## More Detailed Information
-
-### Packing and Unpacking
-
-There are three kinds of packing: retro-active, pro-active and
-equi-active. Turn all three on with -packing=7 (0111).
-
-There are two kinds of unpacking (only for the SVN version as of
-2006-10-20): exhaustive, selective. Exhaustive unpacking is the default.
-Turn on selective unpacking with -packing=15. Note: -nsolutions must be
-set to &gt;0 when using selective unpacking. Read
-[PetSelectiveUnpacking](PetSelectiveUnpacking) for more details.
