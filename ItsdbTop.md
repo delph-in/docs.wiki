@@ -33,8 +33,6 @@ invoke [itsdb](/itsdb) if you've installed the system this way:
 
 -   \- [ItsdbDistributedProcessing](ItsdbDistributedProcessing)
 
-\* [ItsdbTerminology](/ItsdbTerminology)
-
 \* [ItsdbTreebanking](ItsdbTreebanking)
 
 \* \[wiki:[ItsdbBatch](ItsdbBatch) Batch Processing\]
