@@ -14,8 +14,9 @@
 -   set packing to n (bit coded; default: 7). The bits mean: selective
     unpacking, retro-active packing, pro-active packing and equi-active
     packing. Note that for selective unpacking to take effect,
-    -nsolutions&gt;0 is required. Read
-    [PetSelectiveUnpacking](PetSelectiveUnpacking) for more details.
+    -nsolutions&gt;0 is required, as well as a Maximum Entropy Model.
+    Read [PetSelectiveUnpacking](PetSelectiveUnpacking) for more
+    details.
 
 \`-verbose\[=n\]\`  
 -   set verbosity level to n
