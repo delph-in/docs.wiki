@@ -59,7 +59,7 @@
 
     Modes are **mrs**: MRS as text (default); **mrx**: MRS as xml;
 
-    **rmrs**: MRS as text; **xml**: RMRS as xml
+    **rmrs**: RMRS as text; **xml**: RMRS as xml
 
 \`-no-filter\`  
 -   disable rule filter
