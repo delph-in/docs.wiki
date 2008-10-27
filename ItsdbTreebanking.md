@@ -7,6 +7,14 @@ some details, or not necessarily reflect use patterns anticipated by the
 corrections as you see fit. However, before revising this page, one
 should be reasonably confident of the information given being correct.
 
+Information here describes the syntax-based discriminants. This mode can
+be chosen as follows:
+
+    (lkb::*tree-discriminants-mode* :CLASSIC)
+
+The current default (2008-10-27) appears to be the MRS-based mode
+(:MODERN).
+
 -   [/ItsdbAnnotation](ItsdbTreebanking_ItsdbAnnotation)
 
     -   Selecting and rejecting parses
