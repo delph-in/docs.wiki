@@ -36,16 +36,17 @@ information.
 -   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
     mailing list \]
 
--   Matrix-based multilingual grammar engineering at the University of
-    Washington. \[<http://courses.washington.edu/ling471> 2004 course,
-    Matrix v0.7\] \[<http://courses.washington.edu/ling567/2005> 2005
-    course, Matrix v0.8\] \[<http://courses.washington.edu/ling567> 2006
-    course, Matrix v0.9ish\]
+-   \[<http://lemur.ling.washington.edu/trac/matrix> trac site\]: Submit
+    bug reports here!
+
+-   \[<http://courses.washington.edu/ling567> Matrix-based multilingual
+    grammar engineering course\] at the University of Washington, taught
+    annually since 2004.
 
 -   The Matrix is a key component of the
     \[<http://depts.washington.edu/uwcl/Montage> Montage\] toolkit
-    (which is in early development stages), a suite of tools to assist
-    in the documentation of grammars of underdescribed languages.
+    (currently still just a bunch of good ideas), a suite of tools to
+    assist in the documentation of grammars of underdescribed languages.
 
 -   The
     \[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/GrammarEngineeringFAQ>
@@ -56,10 +57,13 @@ information.
 <!-- -->
 
 -   We have some examples in the short and sweet
-    \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRs Test Suite\]s,
+    \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test Suite\]s,
     which now exist for multiple languages.
 
 # Current events
+
+-   10/27/08: New trac site announced. Submit bug reports
+    \[<http://lemur.ling.washington.edu/trac/matrix> here\]!
 
 -   We are currently expanding the phenomenon libraries to include case,
     agreement, tense and aspect, as well as extensions to the existing
