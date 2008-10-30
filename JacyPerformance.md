@@ -9,6 +9,16 @@ Make sure the two quick-check files are kept up to date.
 
 -   LKB: ${JACY}/lkb/checkpaths.lsp PET: ${JACY}/pet/qc.tdl
 
+Quick check is a method where paths where unifications likely to fail
+are checked first, for efficiency. Which unifications are likely to fail
+are found by preprocessing a text and seeing which points of failure are
+common. It is described in, e,g,:
+
+Ulrich Callmeier. *Preprocessing and Encoding Techniques in PET*. In
+Stephan Oepen, Dan Flickinger, Jun-ichi Tsujii and Hans Uszkoreit
+editors, Collaborative Language Engineering. A Case Study in Efficient
+Grammar-based Processing, CSLI Publications, Stanford, 2002.
+
 ## PET
 
 Make sure:
