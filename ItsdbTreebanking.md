@@ -10,10 +10,12 @@ should be reasonably confident of the information given being correct.
 Information here describes the syntax-based discriminants. This mode can
 be chosen as follows:
 
-    (lkb::*tree-discriminants-mode* :CLASSIC)
+    (setf lkb::*tree-discriminants-mode* :classic)
 
-The current default (2008-10-27) appears to be the MRS-based mode
-(:MODERN).
+The default discriminant mode is :classic, but in the LOGON distribution
+it defaults to :modern. This is to enable discriminant-based MRS
+comparison, which is also applicable to parsers other than the LKB or
+PET (e.g. when using MRS-enabled XLE grammars).
 
 -   [/ItsdbAnnotation](ItsdbTreebanking_ItsdbAnnotation)
 
