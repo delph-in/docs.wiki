@@ -95,4 +95,6 @@ Sample File Names: sentences.lc.p.pose.en sentences.p.tokm.posm.ja
 
 -   Parse and generate both sides and train off the expanded corpus.
 
+-   Reverse the Japanese (suggested by Jason Katz-Brown)
+
 ## Data Sources
