@@ -8,3 +8,4 @@ specifications needed for application development.
 ## External interfaces
 
 \[wiki:[ErgLeTypes](ErgLeTypes) Lexical types\]
+\[wiki:[ErgRules](ErgRules) Syntactic and lexical rules\]
