@@ -67,7 +67,7 @@ the ERG:
 
 |                       |                                           |                              |                               |
 |-----------------------|-------------------------------------------|------------------------------|-------------------------------|
-| Rule type             | Annotations                               | Example                      | Old rule name                 |
+| Rule name             | Annotations                               | Example                      | Old rule name                 |
 | n\_pl\_olr            | Plural noun with \|-s\| suffix            | cats                         | plur\_noun\_orule             |
 | n\_sg\_ilr            | Singular noun                             | cat                          | sing\_noun\_irule             |
 | n\_ms\_ilr            | Mass noun                                 | rice                         | mass\_noun\_irule             |
