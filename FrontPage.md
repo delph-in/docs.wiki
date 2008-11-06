@@ -42,6 +42,8 @@ that active DELPH-IN users will contribute to these pages over time.
 
         -   Hinoki: HPSG treebank and sensebank based on Jacy and Lexeed
 
+    -   \[wiki:[GgTop](GgTop) GG\]: German Grammar
+
     -   \[wiki:[RmrsTop](RmrsTop) RMRS\]: (Robust) Minimal Recursion
         Semantics --- Theory and Implementation
 
