@@ -101,3 +101,4 @@
 | **BOOT**              | updated bootstrapped rules from Tanaka Corpus and SLT06 data                                                                                                                                                           |
 | **RELATIONAL\_N2**    | fixed relational noun rules and added rules for embedding relational noun args                                                                                                                                         |
 | **TAME**              | added rules for ため and its many variations                                                                                                                                                                           |
+| **NAKEREBA**          | added rules for nakerea/nai+to naranai/ikenai                                                                                                                                                                          |
