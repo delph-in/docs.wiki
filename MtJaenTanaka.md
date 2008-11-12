@@ -33,16 +33,6 @@
 | +T5000, +BOOT                                         | 11/08 | 3541 / 4409 (80.31%)         | 1667 / 3541 (47.08%)         | 903 / 1667 (54.17%)     | 903 / 4409 (20.48%)         | 14.32     | 23.00     | 16.86     |
 | +RELATIONAL\_N2, +TAME, +NAKEREBA, +MOSES, +CVS\_HEAD | 11/11 | 3599 / 4500 (79.98%)         | **1711** / 3599 (**47.54%**) | **937** / 1711 (54.76%) | **937** / 4500 (**20.82%**) | 14.67     | 20.67     | **17.21** |
 
-## Subgoal (2008-10)
-
--   900 sentences (20%): **253** to get from
-
-    -   New lexicon (Edict+EDR, tanaka corpus P(E\|J))
-    -   Empathy verbs
-    -   Time expressions
-    -   analyse by length
-        -   reorder training set
-
 # Tanaka Corpus Test Data
 
 |                                                                             |       |                              |                              |                         |                             |           |        |           |
@@ -106,3 +96,13 @@
 | **NAKEREBA**          | added rules for nakerea/nai+to naranai/ikenai                                                                                                                                                                          |
 | **MOSES**             | added rules acquired from Moses' phrase table                                                                                                                                                                          |
 | **CVS\_HEAD**         | updated the logon branch with cvs update -r HEAD                                                                                                                                                                       |
+
+## Subgoal (2008-10)
+
+-   900 sentences (20%): **253** to get from
+
+    -   New lexicon (Edict+EDR, tanaka corpus P(E\|J))
+    -   Empathy verbs
+    -   Time expressions
+    -   analyse by length
+        -   reorder training set
