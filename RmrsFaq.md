@@ -29,3 +29,27 @@ about \[wiki:[RmrsTop](RmrsTop) (R)MRS\].
         to quantifiers b) label1 outscopes label2 - label1 must dominate
         label2 in all scope-resolved solutions. Not currently supported
         by the LKB scoping code in either case.
+
+    Q what kid of variables are there? A:
+
+<!-- -->
+
+    u := top & [ SKOLEM string, SCRATCH scratch, MARK scratch, DITCH bool ].
+    i := u.
+    p := u.
+    h := p.
+
+    e := i & 
+    [ TENSE tense, MOOD mood, 
+      PERF luk, PROG luk, SF sforce ].
+
+    x := i & p & 
+    [ PERS person, NUM number,
+      GEND gender, 
+      IND bool, DIV bool, GRIND luk,
+      PRONTYPE prontype ].
+
+    ;;;
+    ;;; to check for `arity' in MTRs, maybe we need an `anti-'variable type
+    ;;;
+    a := u.
