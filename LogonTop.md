@@ -18,7 +18,7 @@ for example
 [ChaSen](/ChaSen)\] (for Japanese pre-processing),
 \[<http://garraf.epsevg.upc.es/freeling/> [FreeLing](/FreeLing)\]
 (Spanish pre-processing), \[<http://tadm.sourceforge.net/> TADM\] (for
-[MaxEnt](/MaxEnt) experimentation),
+MaxEnt experimentation),
 \[<http://www.coli.uni-saarland.de/~thorsten/tnt/> TnT\] (for English
 PoS tagging), and
 \[<http://www.coli.uni-saarland.de/projects/chorus/utool/> UTool\] (for
@@ -34,8 +34,8 @@ Oslo-Bergen Tagger\] (OBT) and the
 \[<http://www.hf.uib.no/i/LiLi/SLF/Dyvik/norgram/> [NorGram](/NorGram)\]
 LFG implementation. Both resources are released under open-source
 licenses as part of the LOGON tree. However, to actually run the
-Norwegian–English instantiation of the system (dubbed [NoEn](/NoEn)),
-the proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/> XLE\] LFG
+Norwegian–English instantiation of the system (dubbed NoEn), the
+proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/> XLE\] LFG
 system is required, which cannot be part of the freely available LOGON
 distribution. Please see the [LogonExtras](LogonExtras) page for
 instructions on how to install proprietary add-ons to the LOGON tree,
@@ -88,6 +88,15 @@ Further information on the LOGON software and consortium can be found at
 the \[<http://www.emmtee.net/> project web site\]; the following
 publication provides an overview of most of the core pieces:
 
+-   Stephan Oepen, Erik Velldal, Jan Tore Lønning, Paul Meurer, Victoria
+    Rosén, and Dan Flickinger.
+
+    \[<http://share.emmtee.net/pub/bscw.cgi/d64459/tmi07.pdf> Towards
+    hybrid quality-oriented machine translation. On linguistics and
+    probabilities in MT\]. In *Proceedings of the 10th International
+    Conference on Theoretical and Methodological Issues in Machine
+    Translation*. Skövde, Sweden, 2007
+
 -   Stephan Oepen, Helge Dyvik, Jan Tore Lønning, Erik Velldal, Dorothee
     Beermann, John Carroll, Dan Flickinger, Lars Hellan, Janne Bondi
     Johannessen, Paul Meurer, Torbjørn Nordgård, and Victoria Rosén.
@@ -95,8 +104,8 @@ publication provides an overview of most of the core pieces:
     \[<http://share.emmtee.net/pub/bscw.cgi/d23044/tmi04.pdf> Som å
     kapp-ete med trollet? Towards MRS-based Norwegian-English Machine
     Translation\]. In *Proceedings of the 10th International Conference
-    on Theoretical and Methodological Issues in Machine Translation*, pp
-    11-20, Baltimore, MD, October 2004.
+    on Theoretical and Methodological Issues in Machine Translation*,
+    pp. 11–20. Baltimore, MD.
 
 The first paper discussing the use of Minimal Recursion Semantics in
 machine translation is:
@@ -107,7 +116,7 @@ machine translation is:
     \[<http://www.cl.cam.ac.uk/~aac10/papers/tmi95.ps.gz> Translation
     using Minimal Recursion Semantics\] (ACQUILEX II WP NO. 61) In
     *Proceedings of The Sixth International Conference on Theoretical
-    and Methodological Issues in Machine Translation (TMI95)* pp 15--32
+    and Methodological Issues in Machine Translation (TMI95)* pp. 15–32.
     Leuven, Belgium.
 
 An example of the extension of the LOGON machinery to a new language
@@ -118,7 +127,8 @@ pair can be seen in
 
     \[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-summit-osmt.pdf>
     Open source machine translation with DELPH-IN\]. In *Open-Source
-    Machine Translation: Workshop at MT Summit X*, pp 15--22, Phuket.
+    Machine Translation: Workshop at MT Summit X*, pp 15–22. Phuket,
+    Thailand.
 
 For additional information, there is an archived
 \[<http://lists.emmtee.net/mailman/listinfo/logon> mailing list\] for
