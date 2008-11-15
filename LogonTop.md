@@ -39,7 +39,9 @@ proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/> XLE\] LFG
 system is required, which cannot be part of the freely available LOGON
 distribution. Please see the [LogonExtras](LogonExtras) page for
 instructions on how to install proprietary add-ons to the LOGON tree,
-e.g. for sites holding a valid XLE license.
+e.g. for sites holding a valid XLE license. Furthermore, there is an
+\[<http://noen.emmtee.net> on-line interface\] to the Norwegian–English
+demonstrator.
 
 In subsequent collaborations between the original LOGON developers and
 DELPH-IN researchers in Germany, Japan, and the USA, additional language
