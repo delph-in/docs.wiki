@@ -1,18 +1,64 @@
 # Overview
 
-These pages, over time, will provide documentation on the
-\[<http://www.emmtee.net> LOGON\] machine translation infrastructure.
-The system is comprised of several independent components, each with its
-own set of parameters and quirks. Access to LOGON technology at present
-(i.e. as of June 2006) is provided to consortium members and cooperating
-partners through CVS, and most of the available documentation is
-specific to this mode of delivery. At the same time,
-\[<http://www.emmtee.net/ftp> regular source snapshots\] are available
-for public download already, although functionality may be limited (for
-the time being), and we will need to update and extend the
-documentation. Should you be interested in actively using LOGON
-technology at this point, we kindly encourage making contact with the
-project management (see below).
+The LOGON infrastructure (and source tree) is a collection of software,
+grammars, and other linguistic resources to facilitate experimentation
+with transfer-based machine translation (MT). To a large degree, the
+LOGON tree packages resources that exist independently, specifically the
+core of the open-source \[<http://www.delph-in.net> DELPH-IN\] tool
+chain and several of the DELPH-IN grammars. These include, among others,
+the \[<http://www.delph-in.net/lkb> LKB\],
+\[<http://www.delph-in.net/pet> PET\], and [itsdb](/itsdb) software
+systems, and the \[<http://www.delph-in.net/erg> LinGO ERG\],
+\[<http://www.delph-in.net/gg> GG\], \[<http://www.delph-in.net/jacy>
+JaCY\], and \[<http://www.delph-in.net/srg> SRG\] broad-coverage
+grammars for English, German, Japanese, and Spanish, respectively.
+Additionally, the tree includes pre-compiled versions of other packages,
+for example
+\[<http://chasen.aist-nara.ac.jp/chasen/distribution.html.en>
+[ChaSen](/ChaSen)\] (for Japanese pre-processing),
+\[<http://garraf.epsevg.upc.es/freeling/> [FreeLing](/FreeLing)\]
+(Spanish pre-processing), \[<http://tadm.sourceforge.net/> TADM\] (for
+[MaxEnt](/MaxEnt) experimentation),
+\[<http://www.coli.uni-saarland.de/~thorsten/tnt/> TnT\] (for English
+PoS tagging), and
+\[<http://www.coli.uni-saarland.de/projects/chorus/utool/> UTool\] (for
+MRS manipulation).
+
+The LOGON tree was originally developed by the Norwegian
+\[<http://www.emmtee.net> LOGON\] and
+\[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn)\] research
+projects, working on translation from Norwegian to English. For
+Norwegian analysis, these projects employed (an extended version of) the
+\[<http://maximos.aksis.uib.no/Aksis-wiki/Oslo-Bergen_Tagger>
+Oslo-Bergen Tagger\] (OBT) and the
+\[<http://www.hf.uib.no/i/LiLi/SLF/Dyvik/norgram/> [NorGram](/NorGram)\]
+LFG implementation. Both resources are released under open-source
+licenses as part of the LOGON tree. However, to actually run the
+Norwegian–English instantiation of the system (dubbed [NoEn](/NoEn)),
+the proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/> XLE\] LFG
+system is required, which cannot be part of the freely available LOGON
+distribution. Please see the [LogonExtras](LogonExtras) page for
+instructions on how to install proprietary add-ons to the LOGON tree,
+e.g. for sites holding a valid XLE license.
+
+In subsequent collaborations between the original LOGON developers and
+DELPH-IN researchers in Germany, Japan, and the USA, additional language
+paris were added. As of late 2008, these include German–English and
+Japanese–English (and, albeit lesser developed the inverse directions of
+translation), as well as a plethora of 'baby' MT systems built from a
+collection of smaller grammars derived from the LinGO
+\[<http://www.delph-in.net/matrix> Grammar Matrix\]. In a sense, the
+LOGON tree functions similar to Linux distributions: it combines a
+complex set of individual components, aiming to provide ease of
+installation and a certain degree of uniformity, inter-operability, and
+quality assurances. The system is available exclusively for Linux (on
+32-bit or 64-bit x86 architectures). As of November 2008, all system
+development and distribution is through the
+\[<http://subversion.tigris.org/> [SubVersion](/SubVersion)\] (SVN)
+revision management system. Please see the
+[LogonInstallation](LogonInstallation) page for details. Regrettably,
+only a very limited amount of documentation is available, a property
+that the LOGON tree shares with a number of the core DELPH-IN resources.
 
 # Table of Contents
 
@@ -30,10 +76,11 @@ for new pages, all prefixed with *Logon*.
 -   [LogonProcessing](LogonProcessing): Documentation of Various Batch
     Processing Facilities
 
--   [LogonModeling](LogonModeling): Information on training and applying
-    statistical models in LOGON
+-   [LogonModeling](LogonModeling): Information on Training and Applying
+    Various Statistical Models
 
--   [LogonWishlist](LogonWishlist): Feature requests by LOGON users
+-   [LogonWishlist](LogonWishlist): Feature Requests Contributed by
+    LOGON Co-Developers and Users
 
 # Background Materials
 
@@ -51,7 +98,7 @@ publication provides an overview of most of the core pieces:
     on Theoretical and Methodological Issues in Machine Translation*, pp
     11-20, Baltimore, MD, October 2004.
 
-The first paper discussing the use of minimal recursion semantics in
+The first paper discussing the use of Minimal Recursion Semantics in
 machine translation is:
 
 -   Ann Copestake, Dan Flickinger, Rob Malouf, Susanne Riehemann and
@@ -63,7 +110,7 @@ machine translation is:
     and Methodological Issues in Machine Translation (TMI95)* pp 15--32
     Leuven, Belgium.
 
-An example of the extension of the Logon machinery to a new language
+An example of the extension of the LOGON machinery to a new language
 pair can be seen in
 
 -   Francis Bond, Stephan Oepen, Melanie Siegel, Ann Copestake, and Dan
@@ -73,6 +120,8 @@ pair can be seen in
     Open source machine translation with DELPH-IN\]. In *Open-Source
     Machine Translation: Workshop at MT Summit X*, pp 15--22, Phuket.
 
-For additional information, please email Jan Tore Lønning (jtl *at*
-hf.uio.no), the director of the consortium, and Stephan Oepen (oe *at*
-csli.stanford.edu), its technical manager.
+For additional information, there is an archived
+\[<http://lists.emmtee.net/mailman/listinfo/logon> mailing list\] for
+the LOGON tree. For additional questions, please feel free to contact
+Stephan Oepen (oe *at* ifi.uio.no), the technical manager for the
+original LOGON consortium.
