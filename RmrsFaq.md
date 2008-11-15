@@ -34,7 +34,7 @@ about \[wiki:[RmrsTop](RmrsTop) (R)MRS\].
 
 <!-- -->
 
-    u := top & [ SKOLEM string, SCRATCH scratch, MARK scratch, DITCH bool ].
+    u := top.
     i := u.
     p := u.
     h := p.
@@ -46,10 +46,10 @@ about \[wiki:[RmrsTop](RmrsTop) (R)MRS\].
     x := i & p & 
     [ PERS person, NUM number,
       GEND gender, 
-      IND bool, DIV bool, GRIND luk,
+      IND bool, DIV bool,
       PRONTYPE prontype ].
 
     ;;;
-    ;;; to check for `arity' in MTRs, maybe we need an `anti-'variable type
+    ;;; to check for `arity' in MTRs, sometimes we need an `anti-'variable type
     ;;;
     a := u.
