@@ -145,7 +145,35 @@ double-click on one of the red numbers in the column labelled MRS; the
 LKB MRS browser should pop up, and the *Previous* and *Next* buttons
 navigate through results in case of multiple MRSs.
 
-# (4) Interactive MT Development
+# (4) Batch Processing
+
+The LOGON tree includes a number of scripts to automate batch parsing,
+batch generation, and batch translation (and a few more common tasks).
+Typically, all such scripts configure the LOGON environment for batch
+processing (i.e. load and initialize all the components required) and
+then use [itsdb](/itsdb) facilities to execute the actual processing.
+Thus, results will be recorded as a new [itsdb](/itsdb) profiles (often
+combined with one or more log files). To test system functionality,
+execute the following (from the shell):
+
+      cd $LOGONROOT
+      ./batch --binary --jaen mrs
+
+This command should load the Japanese—English system instantiation and
+translate the (Japanese) MRS test suite. Once the batch process is
+complete, use *Options \| Update \| Database List* in [itsdb](/itsdb) to
+re-read the profile inventory. There should be a new entry, with a name
+like ja2en/mrs/08-11-16 (assuming the current date were November 16,
+2008).
+
+Or try batch parsing using the ERG, for example
+
+      ./parse --binary --erg+tnt --count 2 --text $LOGONROOT/uio/data/romsdal.en.txt
+
+The [LogonProcessing](LogonProcessing) page provides more documentation
+on the various scripts.
+
+# (5) Interactive MT Development
 
 LOGON uses PVM and distributed computing quite heavily, which makes
 interactive debugging more interesting than it would be in a single,
