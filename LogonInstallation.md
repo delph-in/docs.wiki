@@ -47,11 +47,160 @@ Please see the individual directories (or headers of individual files)
 for license details and contact the LOGON developers if you feel that
 there is incorrect or missing information on licensing conditions.
 
-Finally, documents aspects of software configuration management (SCM)
-for the LOGON consortium and .
+Development of the LOGON tree is distributed over a group of
+co-developers. For each component, give or take, there is one individual
+who acts as the primary maintainer of that module. Component maintainers
+decide on which versions (in what exact configuration) to include in the
+LOGON tree, and they share the responsibility for testing component
+functionality and inter-operability with other modules. The LOGON
+co-developers use SVN to coordinate their efforts, and hence the LOGON
+SVN repository has a dual function: (a) as the delivery vehicle for
+LOGON users and (b) as the revision control system for on-going
+development. At regular intervals (hopefully), the LOGON developers will
+*tag* snapshots of system configurations that have been tested to a
+certain degree; these tags, loosely speaking, provide releases of the
+LOGON tree recommended for typical users. Continuous development, on the
+other hand, proceeds on the SVN *trunk*. Thus, to obtain 'bleeding-edge'
+test snapshots of the LOGON software, it may also be feasible to use SVN
+to obtain the current development trunk, say if a specific new feature
+is required that is not yet availabled in a tagged release. As of
+November 2008, the current release version is called [HandOn](/HandOn)
+(because it comprises the state of development at the completion of the
+Norwegian \[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn)
+project\]. In the following, we will assume that users want to install
+the [HandOn](/HandOn) release.
 
--   [/CvsBasics](LogonInstallation_CvsBasics) --- A Brief Primer on the
-    Concurrent Versioning System (CVS)
+Finally, the LOGON tree comprises tens of thousands of files, totaling
+several gigabytes of disk space. There is an open-source *core* that is
+required for all installations. To augment core functionality with
+either proprietary third-party software (e.g. Allegro Common Lisp or the
+XLE LFG system) or 'bulky' add-on modules, the repository is configured
+to provide overlays to the core tree on demand. These extensions, and
+how to use SVN to install them, are discussed on the
+[LogonExtras](LogonExtras) pages.
 
--   [/InstallationBasics](LogonInstallation_InstallationBasics) ---
-    Download and Configuration Instructions
+# (1) Obtaining the Core Files — First-Time Configuration
+
+To obtain an initial copy of the LOGON core, decide on where you want
+the tree to reside (and make sure you have at least four gigabytes of
+available disk space), and execute the following command from the Un\*x
+shell:
+
+      svn checkout http://svn.emmtee.net/tags/handon logon
+
+Depending on the quality of your Internet connection (and proximity to
+the University of Oslo), this initial download may take between ten
+minutes and a few hours. As SVN copies files from the repository into
+your local directory tree, it generously prints re-assuring messages.
+
+Once the download is complete, you will need to make two additions to
+your account configuration. This is a one-time step that will make sure
+that the global shell variable $LOGONROOT is set, and that emacs(1) (our
+editor of choise) is configured for use with LOGON. In case you chose a
+different directory than \~/logon/ for $LOGONROOT, please adjust the
+following accordingly. Edit the file \~/.bashrc (your shell start-up
+configuration file) and add the following towards the end:
+
+      #
+      # include LOGON-specific settings
+      #
+      LOGONROOT=~/logon
+      if [ -f ${LOGONROOT}/dot.bashrc ]; then
+        . ${LOGONROOT}/dot.bashrc
+      fi
+
+Save the file; then edit \~/.emacs (the standard editor configuration
+file) and add:
+
+      ;;;
+      ;;; LOGON-specific settings
+      ;;;
+      (if (getenv "LOGONROOT")
+        (let ((logon (substitute-in-file-name "$LOGONROOT")))
+          (if (file-exists-p (format "%s/dot.emacs" logon))
+             (load (format "%s/dot.emacs" logon) nil t t))))
+
+Save this file too, then log out and back in (so that changes to the
+start-up files can take effect).
+
+# (3) Running the LOGON Core
+
+For ease of interaction, running various LOGON components will be
+through emacs(1), the standard editor. Start emacs and type:
+
+      M-x logon RET
+
+If the command sounds cryptic, get some help on emacs(1).
+
+Two new windows should pop up, one labelled *LKB Top*, the other
+labelled *\[incr tsdb()\] Podium* --- great news!
+
+Ideally, you will see a number of entries in the body of the \[incr
+tsdb()\] podium window; select (by clicking once):
+
+      gold/erg/mrs
+
+and try *Browse \| Results* from the menu. In the new window that opens,
+double-click on one of the red numbers in the column labelled MRS; the
+LKB MRS browser should pop up, and the *Previous* and *Next* buttons
+navigate through results in case of multiple MRSs.
+
+# (4) Interactive MT Development
+
+LOGON uses PVM and distributed computing quite heavily, which makes
+interactive debugging more interesting than it would be in a single,
+monolithic process. Typically, while working on one language pair, a
+comfortable development environment will comprise two instances of the
+LOGON core (see above) running interactively, one for transfer, one for
+generation. The third component, analysis, in this scenario is best run
+as a client to the transfer system.
+
+For Norwegian–English, for example, launch the first interactive LOGON
+session (from within emacs(1)). Then, load the NoEn transfer grammar,
+either by using the LKB menu entry *Load \| Complete Grammar*, or the
+LOGON short-hand command (rsa :noen). Still in the same session, create
+an [itsdb](/itsdb) parsing client for Norwegian, using the command
+
+      (tsdb:tsdb :cpu :norgram :task :parse :file t)
+
+Once the client has been successfully registered, confirm parsing
+functionality:
+
+      (mt:parse-interactively "Bodø er tett befolket.")
+
+This command should yield a new window, showing the MRS(s) corresponding
+to parsing results. Use the buttons labeled *Previous* and *Next* to
+cycle through multiple results; click *Transfer* to invoke the current
+transfer grammar on the active MRS.
+
+In order to generate from transfer results, launch another interactive
+LOGON session, load the generation grammar (for example using the
+short-hand(rsa :erg t) in our current example scenario), make sure the
+generator is initialized, and running in server mode. The second,
+optional t argument to rsa() will create the generator indices already,
+but to turn on server mode, issue
+
+      (lkb::start-generator-server)
+
+At this point, clicking the *Generate* button on the transfer result
+window (which looks much like the analysis result window), should send
+the active MRS to the generator server, which should display messages of
+the form:
+
+      [12:54:19] translate(): read 1 MRS as generator input.
+      [12:54:19] translate(): processing MRS # 0 (3 EPs).
+      [12:54:19] translate(): 18 generation results.
+
+Note that, for this way of running the generator in server mode, the
+values of \*translate-grid\* (in the LKB package) need to be compatible.
+The [NoEn](/NoEn) transfer grammar, for example, includes the global
+parameter
+
+      (setf *translate-grid* '(nil . (en)))
+
+which means that it cannot run as a generator server (obviously, being a
+transfer process), and will look for a generator server for English.
+Correspondingly, the ERG generation grammar includes the setting,
+declaring itself as a suitable generation grammar for English:
+
+      (setf *translate-grid* '(en))
