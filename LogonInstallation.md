@@ -64,11 +64,11 @@ other hand, proceeds on the SVN *trunk*. Thus, to obtain 'bleeding-edge'
 test snapshots of the LOGON software, it may also be feasible to use SVN
 to obtain the current development trunk, say if a specific new feature
 is required that is not yet availabled in a tagged release. As of
-November 2008, the current release version is called [HandOn](/HandOn)
-(because it comprises the state of development at the completion of the
-Norwegian \[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn)
-project\]. In the following, we will assume that users want to install
-the [HandOn](/HandOn) release.
+November 2008, the current release version is called HandOn (because it
+comprises the state of development at the completion of the Norwegian
+\[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn) project\].
+In the following, we will assume that users want to install the HandOn
+release.
 
 Finally, the LOGON tree comprises tens of thousands of files, totaling
 several gigabytes of disk space. There is an open-source *core* that is
@@ -193,8 +193,7 @@ the form:
 
 Note that, for this way of running the generator in server mode, the
 values of \*translate-grid\* (in the LKB package) need to be compatible.
-The [NoEn](/NoEn) transfer grammar, for example, includes the global
-parameter
+The NoEn transfer grammar, for example, includes the global parameter
 
       (setf *translate-grid* '(nil . (en)))
 
