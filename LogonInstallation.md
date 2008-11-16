@@ -171,7 +171,7 @@ Or try batch parsing using the ERG, for example
       ./parse --binary --erg+tnt --count 2 --text $LOGONROOT/uio/data/romsdal.en.txt
 
 The [LogonProcessing](LogonProcessing) page provides more documentation
-on the various scripts.
+on the various scripts and available system configurations.
 
 # (5) Interactive MT Development
 
