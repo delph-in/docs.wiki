@@ -83,4 +83,91 @@ To add this data to your LOGON tree, do
       cd $LOGONROOT/uio/evolution
       svn switch http://svn.emmtee.net/extras/handon/uio/evolution
 
+To analyze the evolution of the LOGON Norwegian–English instantiation,
+point [incr tsdb()](/incr%20tsdb%28%29) to uio/evolution/ as its
+datatabase directory and experiment with the commands in its *Evolution*
+menu.
+
 # Allegro Common Lisp (Restricted)
+
+The LOGON tree includes so-called run-time binaries, precompiled
+executable versions of the main LOGON software (which comprises the LKB,
+\[incr tsdb()\]\], and LOGON extensions). These run-time binaries are
+sufficient for grammar development (including transfer and realization),
+experimentation with the MT functionality, treebanking, web-accessible
+on-line demonstrations, and (we believe) MaxEnt experimentation.
+However, to make modifications to the Lisp (source) code of individual
+components or compile in additional software, a complete Common Lisp
+system is required. The LOGON tree is built using
+\[<http://www.franz.com/products/allegrocl/> Allegro Common Lisp\]
+(ACL), and this is the only Lisp compiler that supports the complete
+LOGON functionality (this is mainly due to some parts of the LOGON
+system making use of Lisp functionality that is not part of the ANSI
+Common-Lisp standard, i.e. not portable across Lisp implementations).
+
+The directories franz/linux.x86.32/ and franz/linux.x86.64/ provide
+stubs for the site-specific installation of Allegro Common Lisp. The
+*core* versions of these directories only contain the configuration
+files used by LOGON developers to tune Allegro CL to their needs. For
+ease of installation, complete ACL packages for 32- and 64-bit Linux are
+available through SVN to authenticated users whose sites already hold a
+valid ACL 8.1 license. Use the following command to download the Lisp
+compiler:
+
+      cd $LOGONROOT/franz
+      svn switch http://logon.emmtee.net/extras/trunk/franz
+
+However, even though we provide the base Lisp files (including all
+software updates provided by the original vendor) and customized Lisp
+binaries, you will still need to obtain the license files owned by your
+site. These files are called devel.lic and are provided by Franz Inc.
+customer support to the contact person at your site. Depending on your
+platform (32- vs. 64-bit, or both), copy your own devel.lic into the
+appropriate directory. For example, assuming a 32-bit installation:
+
+      cp devel.lic $LOGONROOT/franz/linux.x86.32
+
+To confirm that your license file is valid and compatible with the LOGON
+version of ACL (which is version 8.1, as of November 2008), consider
+running the following test (which should complete without error
+messages):
+
+      cd $LOGONROOT/franz/linux.x86.32
+      ./alisp -I base -e "(excl:exit)"
+
+# XLE LFG System (Restricted)
+
+For the full Norwegian–English system (but not other language pairs), a
+copy of the proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/>
+XLE\] software is required. If your site holds a valid license, the
+following command will agument the *core* LOGON tree with the XLE
+software:
+
+      cd $LOGONROOT/parc/xle
+      svn switch http://svn.emmtee.net/extras/handon/parc/xle .
+
+# Norwegian–English Dictionary (Restricted)
+
+The LOGON project licensed *Norsk–Engelsk Stor Ordbok* from
+*Kunnskapsforlaget* for use in the project. For the remaining duration
+of the LOGON project proper, members of the original consortium can
+install a copy of the XML files for the dictionary as follows:
+
+      cd $LOGONROOT/kf
+      svn switch http://svn.emmtee.net/extras/handon/kf .
+
+This dictionary was used for the Norwegian–English demonstrator to
+auto-generate transfer rules for open-class words with predictable
+properties, mostly nouns and adjectives. The licensing agreement with
+*Kunnskapsforlaget* (probably) does not allow public distribution of
+these derived transfer rules, hence they are not part of the *core*
+LOGON tree. To re-generate these transfer rules, once you have
+successfully installed the dictionary, execute
+
+      cd $LOGONROOT/uio/noen
+      ./trag --kf
+
+This process should take a little while (ten to sixty minutes, maybe,
+depending on the type of machine you have available). It should result
+in new files kf.a.mtr, kf.n.mtr, and kf.nn.mtr, containing on the order
+of 15,000 transfer rules.
