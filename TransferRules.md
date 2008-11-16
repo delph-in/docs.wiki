@@ -151,3 +151,43 @@ Check that its in the scope of a quantifier.
 ## Limit the effort in transfer
 
     (setf mt::*transfer-edge-limit* 1000)
+
+# Loading the rules
+
+Rules are loaded using mt:read-transfer-rules. For example, from
+[JaEn](/JaEn):
+
+    (mt:read-transfer-rules 
+     (list
+      (lkb-pathname (parent-directory) "snug.mtr")
+      (lkb-pathname (grandparent-directory) "erg.mtr")
+      (lkb-pathname (parent-directory) "erg.mtr")
+      (lkb-pathname (grandparent-directory) "finale.mtr"))
+     "TL accomodation phase"
+     :out :out :post :erg :filter nil :after "postprocess")
+
+-   :filter
+
+    -   If at the start of transfer, for rule sets that were loaded with
+        \`:filter t', all input predicates are compared (as strings)
+        against the \`dictionary' of known INPUT predicates in that rule
+        set. that test, currently, does not take into account regular
+        expressions (though it probably should).
+
+    :before
+
+    -   This calls a function as a pre-process before the transfer takes
+        place.
+
+    :after
+
+    -   This calls a function as a post-process after the transfer takes
+        place.
+
+    :out
+
+    -   **no documentation here, move along**
+
+    :post
+
+    -   **no documentation here, move along**
