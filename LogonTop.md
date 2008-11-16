@@ -50,10 +50,10 @@ Japanese–English (and, albeit lesser developed, the inverse directions
 of translation), as well as a plethora of 'baby' MT systems built from a
 collection of smaller grammars based on the LinGO
 \[<http://www.delph-in.net/matrix> Grammar Matrix\]. In a sense, the
-LOGON tree functions similar to Linux distributions: it combines a
+LOGON tree functions similar to a Linux distribution: it combines a
 complex set of individual components, aiming to provide ease of
 installation and a certain degree of uniformity, inter-operability, and
-quality assurances. The system is available exclusively for Linux (on
+quality assurance. The system is available exclusively for Linux (on
 32-bit or 64-bit x86 architectures). As of November 2008, all system
 development and distribution is through the
 \[<http://subversion.tigris.org/> [SubVersion](/SubVersion)\] (SVN)
