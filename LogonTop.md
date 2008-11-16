@@ -45,10 +45,10 @@ demonstrator.
 
 In subsequent collaborations between the original LOGON developers and
 DELPH-IN researchers in Germany, Japan, and the USA, additional language
-paris were added. As of late 2008, these include German–English and
-Japanese–English (and, albeit lesser developed the inverse directions of
-translation), as well as a plethora of 'baby' MT systems built from a
-collection of smaller grammars derived from the LinGO
+pairs were added. As of late 2008, these include German–English and
+Japanese–English (and, albeit lesser developed, the inverse directions
+of translation), as well as a plethora of 'baby' MT systems built from a
+collection of smaller grammars based on the LinGO
 \[<http://www.delph-in.net/matrix> Grammar Matrix\]. In a sense, the
 LOGON tree functions similar to Linux distributions: it combines a
 complex set of individual components, aiming to provide ease of
