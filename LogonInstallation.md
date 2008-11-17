@@ -38,7 +38,7 @@ University, and dfki to the \[<http://www.dfki.de/> German Research
 Center in Artificial Intelligence\]. By and large, the second level of
 sub-directories corresponds to individual resources, e.g. lingo/erg/ to
 the \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\] or
-uio/wescience/ to the [WeScience](WeScience) corpus provided by the
+uio/wescience/ to the WeScience corpus provided by the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\]. Please note that, while everything available publicly through
 the LOGON tree is \[<http://www.opensource.org/> open source\],
