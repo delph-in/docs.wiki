@@ -61,7 +61,7 @@ treebanks or corresponding version of the ERG. To download the complete
 data, execute the following:
 
       cd $LOGONROOT/lingo/redwoods
-      svn switch http://svn.emmtee.net/extras/handon/lingo/redwoods .
+      svn switch http://svn.emmtee.net/extras/handon/lingo/redwoods
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
@@ -144,7 +144,7 @@ following command will agument the *core* LOGON tree with the XLE
 software:
 
       cd $LOGONROOT/parc/xle
-      svn switch http://svn.emmtee.net/extras/handon/parc/xle .
+      svn switch http://svn.emmtee.net/extras/handon/parc/xle
 
 # Norwegian–English Dictionary (Restricted)
 
