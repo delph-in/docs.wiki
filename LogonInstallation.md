@@ -168,7 +168,7 @@ like ja2en/mrs/08-11-16 (assuming the current date were November 16,
 
 Or try batch parsing using the ERG, for example
 
-      ./parse --binary --erg+tnt --count 2 --text $LOGONROOT/uio/data/romsdal.en.txt
+      ./parse --binary --erg+tnt --best 1 --text $LOGONROOT/uio/data/romsdal.en.txt
 
 The [LogonProcessing](LogonProcessing) page provides more documentation
 on the various scripts and available system configurations.
