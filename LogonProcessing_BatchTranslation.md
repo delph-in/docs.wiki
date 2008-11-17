@@ -19,7 +19,7 @@ In the standard LOGON set-up, the \[incr tsdb()\] cpu definition that
 instantiates the top-level translation client is termed :logon. Thus,
 the command
 
-      (tsdb :cpu :logon)
+      (tsdb:tsdb :cpu :logon :file t)
 
 will create the four interconnected processes needed for batch
 translation, i.e. one parsing, transfer, and generation client each,
