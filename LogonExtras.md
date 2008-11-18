@@ -27,7 +27,7 @@ core developers team have been imported into the SVN repository. Please
 contact Stephan Oepen (oe *at* ifi.uio.no) for all questions relating to
 SVN user accounts and access rights.
 
-Due to what appears to be a quirk\] in how SVN handles
+Due to what appears to be a quirk in how SVN handles
 \[<http://subversion.tigris.org/issues/show_bug.cgi?id=2712>
 mixed-access repositories\] (i.e. repositories where some content is
 available to anonymous users, while other parts require user
