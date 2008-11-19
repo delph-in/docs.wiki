@@ -84,9 +84,8 @@ To add this data to your LOGON tree, do
       svn switch http://svn.emmtee.net/extras/handon/uio/evolution
 
 To analyze the evolution of the LOGON Norwegian–English instantiation,
-point [incr tsdb()](/incr%20tsdb%28%29) to uio/evolution/ as its
-datatabase directory and experiment with the commands in its *Evolution*
-menu.
+point [itsdb](/itsdb) to uio/evolution/ as its datatabase directory and
+experiment with the commands in its *Evolution* menu.
 
 # Allegro Common Lisp (Restricted)
 
