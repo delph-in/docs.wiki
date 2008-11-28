@@ -101,4 +101,4 @@ Sample File Names: sentences.lc.p.pose.en sentences.p.tokm.posm.ja
 
 ## Other Experiments
 
-\[wiki:NETaggingForImprovingSMT\]
+\[wiki: NETaggingForImprovingSMT\]
