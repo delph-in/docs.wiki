@@ -21,16 +21,15 @@ comparatively complete and stable.
 # Realization Ranking
 
 In the context of Norwegian–English MT, Erik Velldal gives a condensed
-overview of his PhD research on ranking generation results, i.e. the
-sets of paraphrases produced by the third stage in the LOGON pipeline,
-viz. target language realization from transfer outputs. LOGON
+overview of his \[<http://www.velldal.net/erik/pubs/Velldal08.pdf> PhD
+research\] on ranking generation results, i.e. the sets of paraphrases
+produced by the final stage in the LOGON pipeline: target language
+realization from transfer outputs. LOGON
 \[<http://www.emmtee.net/reports/10.pdf> Technical Report \# 2007-10\]
 is largely complete, although, being a perfectionist, Erik might
-eventually apply some further polishing (after his
-\[<http://sailingkajsa.net/> recovery\] from the PhD ordeal). For
-further background, please see the complete
-\[<http://www.velldal.net/erik/pubs/Velldal08.pdf> PhD thesis\], which
-was defended in 2008.
+eventually apply some further polishing (once he returns from his
+\[<http://sailingkajsa.net/> celebratory voyage\] after his June 2008
+PhD defense).
 
 # MRS-Based Transfer
 
