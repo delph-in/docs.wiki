@@ -16,8 +16,8 @@ of retries is exhausted. Likewise, all standard \[incr tsdb()\] options
 for distributed and parallel processing apply to bach fan-out.
 
 In the standard LOGON set-up, the \[incr tsdb()\] cpu definition that
-instantiates the top-level translation client is termed :logon. Thus,
-the command
+instantiates the top-level Norwegian–English translation client is
+termed :logon. Thus, a command like
 
       (tsdb:tsdb :cpu :logon :file t)
 
