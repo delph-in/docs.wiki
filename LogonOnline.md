@@ -10,12 +10,14 @@ should be reasonably confident of the information given being correct.
 
 # Running a web demo
 
-The script \`www', found in the root directory of the LOGON
-distribution, creates web accessible demos of parsing, generation, or
-translation systems. The script as distributed contains appropriate
-customization for all grammars distributed with logon:
+The script www, found in the root directory of the LOGON distribution
+(the value of the environment variable $LOGONROOT), creates
+web-accessible demos of parsing, generation, or translation systems. The
+script as distributed contains appropriate customization for all
+grammars distributed with the standard LOGON tree, for example:
 
-    LOGONROOT=`pwd` ./www --binary --erg --port 8888
+      CD $LOGONROOT
+      ./www --binary --erg --port 8888
 
 The above should result in an on-line web demo at port 8888 of your web
 server. Note, however, that many firewalls block access to user ports,
@@ -23,37 +25,46 @@ so at least for external access you may have to talk to the IT crowd.
 
 # Adding a grammar
 
--   add a command line option and startup code to the \`www' script;
--   create three additional files for each grammar:
-    -   lingo/lkb/src/tsdb/html/language.html: html boilerplate with
-        information about the grammar
-    -   lingo/lkb/src/tsdb/js/language.js: sample sentences
-    -   language.lisp, if your cpu definition makes reference to one
--   make sure that logon/dot.tsdbrc has appropriate cpu definitions
--   edit lingo/lkb/src/tsdb/lisp/www.lisp to add new language to
-    www-initialize
+-   add a command line option and startup code to the www script;
 
-# Exporting data from an \[incr tsdb()\] profile for a .js file
+-   create three additional files for each grammar:
+    -   lingo/lkb/src/tsdb/html/language.html: HTML boilerplate with
+        information about the grammar
+
+    -   lingo/lkb/src/tsdb/js/language.js: sample sentences
+
+    -   language.lisp, if your cpu definition makes reference to one
+
+-   make sure there are appropriate cpu definitions, i.e. either adding
+    to
+
+    dot.tsdbrc in $LOGONROOT or (preferably) using a command like push()
+    in the per-user .tsdbrc to augment the list of pre-defined cpus.
+
+# Exporting data from an \[incr tsdb()\] profile for a JavaScript file
 
 1.  Select the [itsdb](/itsdb) profile you want to work from in the
     [itsdb](/itsdb) podium.
 
-2.  In the common lisp buffer (in the tsdb package), do something like
+2.  In the Common Lisp buffer (in the tsdb package), do something like
     the following:
 
 <!-- -->
 
-    (loop for item in (analyze *tsdb-data* :condition "readings > 0 && 
-                         readings < 10 && i-length < 10")
-                  do (let ((i-id (get-field :i-id item))
-                           (i-input (get-field :i-input item))
-                           (readings (get-field :readings item)))
-                       (format t "  { id: ~a, item: \"~a\", readings: ~a},~%" 
-                               i-id i-input readings)))
+      (loop
+          for item in (analyze *tsdb-data*
+                       :condition "readings > 0 && readings < 10 && i-length < 10")
+          do (let ((i-id (get-field :i-id item))
+                   (i-input (get-field :i-input item))
+                   (readings (get-field :readings item)))
+               (format
+                t
+                "  { id: ~a, item: \"~a\", readings: ~a},~%" 
+                i-id i-input readings)))
 
 The condition string should be customized to select the examples you
 want for the sample data file. The format string matches what is
-required by the javascript system.
+required by the JavaScript system.
 
 # Other observations
 
@@ -63,6 +74,9 @@ A few other quirks we noted setting this up at UW:
     permission on the grammar. (At UW, we have a separate user for this
     web process, which means we end up making the grammar group
     writable.)
--   There of course has to be a \~/tmp directory. (We're running the web
-    demos as a separate user, so this needed to be created a new).
--   pvmd3 has to be running
+
+-   There of course has to be a \~/tmp/ directory; the standard LOGON
+    configuration (see the [LogonInstallation](LogonInstallation) page)
+    should have seen to this.
+
+-   The PVM daemon pvmd3 has to be running.
