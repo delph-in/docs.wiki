@@ -26,5 +26,3 @@
     Techniques - high-effiency parser
 
 -   **Redwoods**:
-
--   **The Fine System**: see \[incr tsdb()\]
