@@ -40,20 +40,23 @@ newer SVN server revisions become available. In the following examples,
 we will use the world-readable SVN address for add-on resources that are
 publicly available, and the authenticated URL otherwise. Note however
 that, for those with valid SVN user accounts, it is always possible to
-uniformly use logon.emmtee.net as the base SVN URL.
+uniformly use logon.emmtee.net as the base SVN URL. Thus, if you hold a
+personal SVN account, it is recommended to always use authenticated SVN
+URLs, even while installing the freely available *core* tree or
+non-proprietary add-ons.
 
 Finally, the repository structure for add-on components reflects the
 distinction between *tagged* releases and the on-going *trunk* of
 development. Again, in adapting the example SVN commands suggested
 below, one may have to adapt directory names systematically (i.e. in
 ways that should be obvious), to reflect the choice of LOGON version
-currently installed. As of November 2008, we will assume that users
-install the HandOn release.
+currently installed. As of late 2008, we will assume that users install
+the HandOn release.
 
 # LOGON Redwoods Treebanks (Public)
 
 The core directory lingo/redwoods/ contains the environment for
-semi-automated parse selection, realization ranking, and MR re-ranking
+semi-automated parse selection, realization ranking, and MRS re-ranking
 experiments, using treebanked versions of the LOGON tourism corpora. In
 the *core* installation, this directory only contains the scripts and
 various configuration files for such experimentation, but not the
@@ -73,10 +76,9 @@ information.
 
 For several of the LOGON development data sets and the final test set
 (which only became available after completion of system development),
-historic [incr tsdb()](/incr%20tsdb%28%29) profiles (and fan-out log
-files) are available. These profiles document (in great detail)
-development progress made in the course of the original
-\[<http://www.emmtee.net/> LOGON\] and
+historic [itsdb](/itsdb) profiles (and fan-out log files) are available.
+These profiles document (in great detail) development progress made in
+the course of the original \[<http://www.emmtee.net/> LOGON\] and
 \[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn)\] projects.
 To add this data to your LOGON tree, do
 
@@ -91,7 +93,7 @@ experiment with the commands in its *Evolution* menu.
 
 The LOGON tree includes so-called run-time binaries, precompiled
 executable versions of the main LOGON software (which comprises the LKB,
-\[incr tsdb()\]\], and LOGON extensions). These run-time binaries are
+[itsdb](/itsdb), and LOGON extensions). These run-time binaries are
 sufficient for grammar development (including transfer and realization),
 experimentation with the MT functionality, treebanking, web-accessible
 on-line demonstrations, and (we believe) MaxEnt experimentation.
@@ -102,7 +104,7 @@ system is required. The LOGON tree is built using
 (ACL), and this is the only Lisp compiler that supports the complete
 LOGON functionality (this is mainly due to some parts of the LOGON
 system making use of Lisp functionality that is not part of the ANSI
-Common-Lisp standard, i.e. not portable across Lisp implementations).
+Common-Lisp standard, i.e. is not portable across Lisp implementations).
 
 The directories franz/linux.x86.32/ and franz/linux.x86.64/ provide
 stubs for the site-specific installation of Allegro Common Lisp. The
@@ -166,7 +168,7 @@ successfully installed the dictionary, execute
       cd $LOGONROOT/uio/noen
       ./trag --kf
 
-This process should take a little while (ten to sixty minutes, maybe,
-depending on the type of machine you have available). It should result
-in new files kf.a.mtr, kf.n.mtr, and kf.nn.mtr, containing on the order
-of 15,000 transfer rules.
+This process should take a little while (thirty minutes to two hours,
+maybe, depending on the type of machine that you have available). It
+should result in new files kf.a.mtr, kf.n.mtr, and kf.nn.mtr, containing
+on the order of 15,000 transfer rules.
