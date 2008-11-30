@@ -6,10 +6,10 @@ range of metrics of grammar and system behavior in the \[incr tsdb()\]
 database.
 
 In the standard LOGON set-up, the [itsdb](/itsdb) cpu definition that
-instantiates the parsing client (using NorGram) is termed :norgram.
-Thus, the Lisp command
+instantiates the Norwegian parsing client (using NorGram) is termed
+:norgram. Thus, the Lisp command
 
-      (tsdb:tsdb :cpu :norgram :file t)
+      (tsdb:tsdb :cpu :norgram :task :parse :file t)
 
 will create a new process that runs the analysis grammar (i.e. the XLE
 running inside the LOGON Common-Lisp wrapper and spawning a tokenizer
