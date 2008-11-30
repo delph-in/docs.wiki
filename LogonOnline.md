@@ -91,5 +91,5 @@ A few other quirks we noted setting this up at UW:
     should have seen to this.
 
 -   The PVM daemon pvmd3 has to be running (I would expect the
-    [itsdb](/itsdb) machinery to take of starting PVM, if necessary.
-    *oe*, 08/11/30)
+    [itsdb](/itsdb) machinery to take care of starting PVM, if
+    necessary. *oe*, 08/11/30)
