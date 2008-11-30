@@ -8,7 +8,7 @@ supported and may still change. This page was initiated by
 corrections as you see fit. However, before revising this page, one
 should be reasonably confident of the information given being correct.
 
-# Running a web demo
+# Running a Web Demo
 
 The script www, found in the root directory of the LOGON distribution
 (the value of the environment variable $LOGONROOT), creates
@@ -16,40 +16,51 @@ web-accessible demos of parsing, generation, or translation systems. The
 script as distributed contains appropriate customization for all
 grammars distributed with the standard LOGON tree, for example:
 
-      CD $LOGONROOT
+      cd $LOGONROOT
       ./www --binary --erg --port 8888
 
 The above should result in an on-line web demo at port 8888 of your web
 server. Note, however, that many firewalls block access to user ports,
 so at least for external access you may have to talk to the IT crowd.
 
-# Adding a grammar
+# Adding a Grammar
 
--   add a command line option and startup code to the www script;
+Assuming you want to create an on-line web demo for a grammar for which
+there is no pre-defined support in the LOGON tree, the following steps
+should allow you to customize the www script (and related files)
+appropriately. Say your grammar was called *language*:
 
--   create three additional files for each grammar:
+-   add a command line option and startup code to the www script; Note
+    that you can set the value of \*www-title\* to a descriptive string,
+    for example
+
+          (setf tsdb::*www-title* "UW Language LOGON On-Line Demonstrator")
+
+-   create two additional files for each grammar:
     -   lingo/lkb/src/tsdb/html/language.html: HTML boilerplate with
-        information about the grammar
+        information about the grammar;
 
-    -   lingo/lkb/src/tsdb/js/language.js: sample sentences
-
-    -   language.lisp, if your cpu definition makes reference to one
+    -   lingo/lkb/src/tsdb/js/language.js: collection of sample
+        sentences (in JavaScript).
 
 -   make sure there are appropriate cpu definitions, i.e. either adding
     to
 
     dot.tsdbrc in $LOGONROOT or (preferably) using a command like push()
-    in the per-user .tsdbrc to augment the list of pre-defined cpus.
+    in the per-user .tsdbrc to augment the list of pre-defined cpus. If
+    your cpu definition requires a load file language.lisp, create that
+    too.
 
-# Exporting data from an \[incr tsdb()\] profile for a JavaScript file
+# Exporting Example Inputs from \[incr tsdb()\]
 
-1.  Select the [itsdb](/itsdb) profile you want to work from in the
-    [itsdb](/itsdb) podium.
+The file language.js can be created from an existing [itsdb](/itsdb)
+profile, using the profile database to select those examples that you
+want to be accessible (from the *Sample* button) in the on-line web
+demo.
 
-2.  In the Common Lisp buffer (in the tsdb package), do something like
-    the following:
-
-<!-- -->
+First, select the [itsdb](/itsdb) profile you want to work from in the
+[itsdb](/itsdb) podium. Then, in the Common Lisp buffer (in the tsdb
+package), do something like the following:
 
       (loop
           for item in (analyze *tsdb-data*
@@ -64,9 +75,9 @@ so at least for external access you may have to talk to the IT crowd.
 
 The condition string should be customized to select the examples you
 want for the sample data file. The format string matches what is
-required by the JavaScript system.
+required by the JavaScript syntax of language.js.
 
-# Other observations
+# Other Observations
 
 A few other quirks we noted setting this up at UW:
 
@@ -79,4 +90,6 @@ A few other quirks we noted setting this up at UW:
     configuration (see the [LogonInstallation](LogonInstallation) page)
     should have seen to this.
 
--   The PVM daemon pvmd3 has to be running.
+-   The PVM daemon pvmd3 has to be running (I would expect the
+    [itsdb](/itsdb) machinery to take of starting PVM, if necessary.
+    *oe*, 08/11/30)
