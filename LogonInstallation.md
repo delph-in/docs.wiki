@@ -1,18 +1,18 @@
 # Overview
 
-This page provides installation instructions for the LOGON demonstrator,
-combined with background information on the use of
+This page provides installation instructions for the LOGON
+inrastructure, combined with background information on the use of
 \[<http://subversion.tigris.org> [SubVersion](/SubVersion)\] (SVN) for
 both delivery and collaborative development of the LOGON source tree. As
-of late 2008, the LOGON tree is only supported on Linux (32- or 64-bit
-x86), where any reasonably up-to-date distribution should work. Most of
-the original LOGON development was performed on
+of late 2008, the LOGON tree is exclusively supported on Linux (32- or
+64-bit x86), where any reasonably up-to-date distribution should work.
+Most of the original LOGON development was performed on
 \[<http://www.redhat.com/rhel/> Redhat Enterprise Linux\] and
 \[<http://fedoraproject.org/> Fedora\] distributions, but several of the
 LOGON component maintainers successfully use \[<http://www.ubuntu.com/>
 Ubuntu\] Linux. Although both 32- and 64-bit Linux installations should
 work fine, with a 64-bit distribution it will be necessary to also
-install the 32-bit compatibility mode (which for many distributions is
+install 32-bit Linux compatibility mode (which for many distributions is
 part of the standard configuration), as the LOGON tree includes some
 binaries that (so far) are only available in 32-bit versions.
 
@@ -31,8 +31,8 @@ performing a few first-time steps to adapt your user account for use of
 the LOGON software.
 
 The top-level directory structure of $LOGONROOT is organized by
-*provider*, i.e. (typically) the site where a resource was originally
-developed and made available. In this scheme, for example, lingo refers
+*providers*, i.e. (typically) the site where a resource was originally
+developed or made available. In this scheme, for example, lingo refers
 to the \[<http://lingo.stanford.edu> LinGO Laboratory\] at Stanford
 University, and dfki to the \[<http://www.dfki.de/> German Research
 Center in Artificial Intelligence\]. By and large, the second level of
@@ -41,8 +41,9 @@ the \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\] or
 uio/wescience/ to the WeScience corpus provided by the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\]. Please note that, while everything available publicly through
-the LOGON tree is \[<http://www.opensource.org/> open source\],
-individual components vary as to which specific licenses they use.
+the LOGON tree is licensed for free distribution, individual components
+vary as to which specific licenses they use (most use one of a handful
+of standard \[<http://www.opensource.org/> open source\] licenses).
 Please see the individual directories (or headers of individual files)
 for license details and contact the LOGON developers if you feel that
 there is incorrect or missing information on licensing conditions.
@@ -67,8 +68,7 @@ is required that is not yet availabled in a tagged release. As of
 November 2008, the current release version is called HandOn (because it
 comprises the state of development at the completion of the Norwegian
 \[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn) project\].
-In the following, we will assume that users want to install the HandOn
-release.
+In the following, we will assume that users install the HandOn release.
 
 Finally, the LOGON tree comprises tens of thousands of files, totaling
 several gigabytes of disk space. There is an open-source *core* that is
@@ -77,7 +77,11 @@ either proprietary third-party software (e.g. Allegro Common Lisp or the
 XLE LFG system) or 'bulky' add-on modules, the repository is configured
 to provide overlays to the core tree on demand. These extensions, and
 how to use SVN to install them, are discussed on the
-[LogonExtras](LogonExtras) pages.
+[LogonExtras](LogonExtras) page. If you expect to install proprietary
+add-ons (i.e. have a personal SVN user account), please read the
+[LogonExtras](LogonExtras) page before you proceed; it is advisable to
+start with the authenticated SVN access method from the beginning, i.e.
+already while installing the freely accessible *core* tree.
 
 # (1) Obtaining the Core Files — First-Time Configuration
 
@@ -96,10 +100,12 @@ your local directory tree, it generously prints re-assuring messages.
 Once the download is complete, you will need to make two additions to
 your account configuration. This is a one-time step that will make sure
 that the global shell variable $LOGONROOT is set, and that emacs(1) (our
-editor of choise) is configured for use with LOGON. In case you chose a
+editor of choice) is configured for use with LOGON. In case you chose a
 different directory than \~/logon/ for $LOGONROOT, please adjust the
-following accordingly. Edit the file \~/.bashrc (your shell start-up
-configuration file) and add the following towards the end:
+following examples accordingly.
+
+First, edit the file \~/.bashrc (your shell start-up configuration file)
+and add the following towards the end:
 
       #
       # include LOGON-specific settings
@@ -113,7 +119,7 @@ Save the file; then edit \~/.emacs (the standard editor configuration
 file) and add:
 
       ;;;
-      ;;; LOGON-specific settings
+      ;;; include LOGON-specific settings
       ;;;
       (if (getenv "LOGONROOT")
         (let ((logon (substitute-in-file-name "$LOGONROOT")))
@@ -125,15 +131,16 @@ start-up files can take effect).
 
 # (3) Running the LOGON Core
 
-For ease of interaction, running various LOGON components will be
-through emacs(1), the standard editor. Start emacs and type:
+For ease of interaction, interactive use of the various LOGON components
+is best accomplished through emacs(1), the standard editor. Start emacs
+and type:
 
       M-x logon RET
 
 If the command sounds cryptic, get some help on emacs(1).
 
 Two new windows should pop up, one labelled *LKB Top*, the other
-labelled *\[incr tsdb()\] Podium* --- great news!
+labelled *\[incr tsdb()\] Podium* — great news!
 
 Ideally, you will see a number of entries in the body of the \[incr
 tsdb()\] podium window; select (by clicking once):
@@ -152,7 +159,7 @@ batch generation, and batch translation (and a few more common tasks).
 Typically, all such scripts configure the LOGON environment for batch
 processing (i.e. load and initialize all the components required) and
 then use [itsdb](/itsdb) facilities to execute the actual processing.
-Thus, results will be recorded as a new [itsdb](/itsdb) profiles (often
+Thus, results will be recorded as a new [itsdb](/itsdb) profile (often
 combined with one or more log files). To test system functionality,
 execute the following (from the shell):
 
@@ -168,7 +175,7 @@ like ja2en/mrs/08-11-16 (assuming the current date were November 16,
 
 Or try batch parsing using the ERG, for example
 
-      ./parse --binary --erg+tnt --best 1 --text $LOGONROOT/uio/data/romsdal.en.txt
+      ./parse --binary --erg+tnt --best 1 --text ./uio/data/romsdal.en.txt
 
 The [LogonProcessing](LogonProcessing) page provides more documentation
 on the various scripts and available system configurations.
@@ -186,8 +193,12 @@ as a client to the transfer system.
 For Norwegian–English, for example, launch the first interactive LOGON
 session (from within emacs(1)). Then, load the NoEn transfer grammar,
 either by using the LKB menu entry *Load \| Complete Grammar*, or the
-LOGON short-hand command (rsa :noen). Still in the same session, create
-an [itsdb](/itsdb) parsing client for Norwegian, using the command
+following LOGON short-hand command:
+
+      (rsa :noen)
+
+Still in the same session, create an [itsdb](/itsdb) parsing client for
+Norwegian, using the command
 
       (tsdb:tsdb :cpu :norgram :task :parse :file t)
 
@@ -202,13 +213,17 @@ cycle through multiple results; click *Transfer* to invoke the current
 transfer grammar on the active MRS.
 
 In order to generate from transfer results, launch another interactive
-LOGON session, load the generation grammar (for example using the
-short-hand(rsa :erg t) in our current example scenario), make sure the
-generator is initialized, and running in server mode. The second,
-optional t argument to rsa() will create the generator indices already,
-but to turn on server mode, issue
+LOGON session and load the generation grammar, assuming our current
+scenario, for example by going through the *Load \| Complete Grammar*
+LKB menu again, or using the short-hand
 
-      (lkb::start-generator-server)
+      (rsa :erg t)
+
+Then make sure the generator is initialized, and running in server mode.
+The LOGON rsa() command — with its second, optional t argument — will
+automatically create the generator indices and turn on server mode. If
+you prefer working through the LKB menues, execute *Generate \| Index*,
+followed by *Generate \| Start server*.
 
 At this point, clicking the *Generate* button on the transfer result
 window (which looks much like the analysis result window), should send
