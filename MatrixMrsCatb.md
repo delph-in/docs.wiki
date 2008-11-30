@@ -65,8 +65,7 @@ to fit with the current reality.
 
     -   link the profile in the table above
 
-    -   add the profile to your grammar (e.g.,
-        jacy/tsdb/skeletons/cb-ja)
+    -   add the profile to your grammar (e.g., jacy/tsdb/skeletons/cb)
 
     -   NiCT will also link as n(n-1) parallel corpora
 
@@ -77,7 +76,7 @@ to fit with the current reality.
 
     -   share the treebank to allow for comparisons
 
-    -   include it with your grammar (e.g., grammar/gold/cb-ja)
+    -   include it with your grammar (e.g., jacy/gold/cb)
 
     3 Compare treebanks at the next DELPH-IN summit (2009-??)
 
