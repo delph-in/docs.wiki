@@ -69,7 +69,8 @@ the choice of analysis grammar used. To parse a file in textual input
 format using the German Grammar, for example, the following command
 could be used:
 
-      $LOGONROOT/parse --binary --gg --text $LOGONROOT/dfki/gg/data/mrs.deen.txt
+      cd $LOGONROOT
+      ./parse --binary --gg --text ./dfki/gg/data/mrs.deen.txt
 
 # Command-Line Synopsis
 
@@ -82,7 +83,7 @@ e.g. when more than one run per day needs to be recorded. Finally, the
 plain-text test item file (see below), rather than a pre-existing
 [itsdb](/itsdb) skeleton. Thus, a command like:
 
-      $LOGONROOT/parse --text --suffix ".42" /tmp/avis.txt
+      ./parse --text --suffix ".42" /tmp/avis.txt
 
 will import test items from the file avis.txt in the /tmp/ directory
 into a new \[incr tsdb()\] profile (called norgram/avis/05-11-16/xle.42)
