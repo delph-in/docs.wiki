@@ -1,29 +1,45 @@
+# Overview
+
 This page describes the transfer rule formalism used for, among other
-things, \[wiki:[MachineTranslationTop](MachineTranslationTop) MT\],
-\[wiki:[RmrsParaphrasing](RmrsParaphrasing) paraphrasing\] and
-\[wiki:[JacyGeneration](JacyGeneration) generation\].
+things, \[wiki:[LogonTop](LogonTop) machine translation\],
+\[wiki:[RmrsParaphrasing](RmrsParaphrasing) paraphrasing\], and
+(pre-processing in) \[wiki:[JacyGeneration](JacyGeneration)
+generation\]. This page presents user-supplied information, hence may be
+inaccurate in some details, or not necessarily reflect use patterns
+anticipated by the original LOGON developers. The functionality
+documented here may still change. This page was initiated by
+[FrancisBond](FrancisBond); please feel free to make additions or
+corrections as you see fit. However, before revising this page, one
+should be reasonably confident of the information given being correct.
+
+# Table of Contents
 
 [TableOfContents](/TableOfContents)
 
 # Basic Structure
 
-A transfer rule is a quadruple &lt;F, C, I, O&gt;, where each element is
-a partial MRS, with:
+A transfer rule is a quadruple &lt;*F*, *C*, *I*, *O*&gt;, where each
+element is a partial MRS, with:
 
--   \- F: an input filter; when F matches against the input MRS, the
+-   \- *F*: an input filter; when F matches against the input MRS, the
     rule is
-    -   blocked; F is evaluated **after** C and I have matched;
 
-    \- C: the input context; needs to match for a rule to apply and
+    -   blocked; *F* is evaluated after *C* and *I* have matched;
+
+    \- *C*: the input context; needs to match for a rule to apply and
     binds
+
     -   variables, but is preserved in the output;
 
-    \- I: the input description; matches against the input MRS;
+    \- *I*: the input description; matches against the input MRS;
     everything that
-    -   was matched in the input will be replaced by the OUTPUT part;
 
-    \- O: the output description; everything in the OUTPUT part is
+    -   was matched in the input will be replaced by the output part
+        *O*;
+
+    \- *O*: the output description; everything in the output part is
     inserted
+
     -   into the MRS, respecting variable bindings that have been
         established in matching earlier components.
 
@@ -43,7 +59,7 @@ subtypes (OPTIONAL, EQUAL, SUBSUME, BLOCK).
     FLAGS.BLOCK will prune that path from the
     -   transfer process.
 
-An example transfer rule (from [JaEn](/JaEn)):
+# An example transfer rule (from JaEn)
 
 This takes an input ep with a predicate of "\_inu\_n\_rel" (犬) and
 transfers it to one with a predicate of "\_dog\_n\_1\_rel" (*dog*),
@@ -63,13 +79,14 @@ which is a subtype of:
 
 You can use regular expressions in predicate names, by starting them
 with a tilde **\~**. They cannot be used with variables. Regular
-expressions are commonly used in the CONTEXT element, both for transfer
-and generation.
+expressions are commonly used in the *C* element, both for transfer and
+generation.
 
 Here is an example of a pair of rules to switch the arguments of
 prepositions. The first rule identifies prepositions using a regular
-expression \~\_p\_ and marks them with a special predicate. The second
-rule removes the special predicate, and reverses the arguments.
+expression \~\_p\_ and marks them with a special, transfer-internal
+predicate. The second rule removes the special predicate, and reverses
+the arguments.
 
     prep_mark_jf := monotonic_mtr &
     [ CONTEXT.RELS < [ PRED "~_p_", LBL #h0, ARG0 #e1 & e ] >,
@@ -94,23 +111,23 @@ A filter makes sure no special predicates remain:
 Optional rules cause the transfer to fork. This produces one branch
 where the rule applied, and one where it didn't.
 
-They are conventionally written as rule-name-omtr and are defined as
+They are conventionally written as *name*\_omtr and are defined as
 follows:
 
     optional_mtr := mrs_transfer_rule &
     [ FLAGS.OPTIONAL + ].
 
 The last rule in a set of transfer rules should be terminated. That is,
-the last rule for a word's translation should be an mtr, not an omtr. If
+the last rule for a word's translation should be a non-optional MTR. If
 this isn't done, then many spurious transfer outputs will be produced.
 
 e.g.
 
-    hoeru_v_1-bark_v_1-omtr := arg1_v_omtr &
+    hoeru_v_1-bark_v_1_omtr := arg1_v_omtr &
     [ INPUT.RELS < [ PRED "_hoeru_v_1_rel" ] >,
      OUTPUT.RELS < [ PRED "_bark_v_1_rel" ] > ].
 
-    hoeru_v_1-roar_v_1-mtr := arg1_v_mtr &
+    hoeru_v_1-roar_v_1_mtr := arg1_v_mtr &
     [ INPUT.RELS < [ PRED "_hoeru_v_1_rel" ] >,
      OUTPUT.RELS < [ PRED "_roar_v_1_rel" ] > ].
 
@@ -118,7 +135,7 @@ e.g.
 
 In MT, if you choose predicate names and definitions wisely, you can
 transfer some things without the need for rules. To do this, you list
-the predicates in **\*transfer-interlingua-predicates\***.
+the predicates in \*transfer-interlingua-predicates\*.
 
 -   In lkb/mt.lisp:
 
@@ -144,9 +161,9 @@ them or delete them using the \[wiki:[LogonVpm](LogonVpm) VPM\].
 
 Check that its in the scope of a quantifier.
 
-    CONTEXT.HCONS < qeq & [ LARG #h0 ] >,
+    [ CONTEXT.HCONS < qeq & [ LARG #h0 ] >,
       INPUT.RELS < [ PRED #pred, LBL #h0, ARG0 #x1 & x & [ NUM pl ] ],
-                   [ PRED mass_noun_mark, LBL #h0, ARG0 #x1 ] >,
+                   [ PRED mass_noun_mark, LBL #h0, ARG0 #x1 ] > ]
 
 ## Limit the effort in transfer
 
