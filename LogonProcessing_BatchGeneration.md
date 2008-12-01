@@ -26,7 +26,7 @@ references in the original parse treebank.
     Expand menu*, and then *Generate \| Index*
 
 -   Select appropriate skeletons (e.g. English ones): (from the
-    [itsdb](/itsdb)\] podium) *Options \| Skeleton Root*
+    [itsdb](/itsdb) podium) *Options \| Skeleton Root*
 
 -   Select the skeleton you want to process and create the target
     profile: *File \| Create*
