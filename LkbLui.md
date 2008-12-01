@@ -1,5 +1,3 @@
-[TableOfContents](/TableOfContents)
-
 # Overview
 
 The *Linguistic User Interface* (LUI) is an on-going project to build a
