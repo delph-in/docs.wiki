@@ -86,6 +86,9 @@ create adequate wiki names for new pages, typically prefixed with
 -   [LogonOnline](LogonOnline): Instructions on Creating On-Line,
     Web-Accessible Demonstrators
 
+-   [LogonTransfer](LogonTransfer): Some Notes on Using the MRS Rewrite
+    System (Semantic Transfer)
+
 -   [LogonWishlist](LogonWishlist): Feature Requests Contributed by
     LOGON Co-Developers and Users
 
