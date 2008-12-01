@@ -20,11 +20,11 @@ for the time being.
 -   SEM-I interactions (use of hierarchy, look up information, et al.)
 
 -   [JaEn](/JaEn), [EnJa](/EnJa), [NoJa](NoJa), [JaNo](/JaNo) and
-    [JaJa](/JaJa) prototypes (oe&fcb)
+    [JaJa](/JaJa) prototypes (oe & fcb)
 
 -   sharing types across transfer grammars (oe, testing fcb)
 
--   draft documention [TransferRules](TransferRules) (fcb, should really
+-   draft documention [LogonTransfer](LogonTransfer) (fcb, should really
     be oe)
 
 ## Not strictly MT
