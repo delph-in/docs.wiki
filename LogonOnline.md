@@ -2,11 +2,28 @@
 
 This page presents user-supplied information, hence may be inaccurate in
 some details, or not necessarily reflect use patterns anticipated by the
-LOGON developers. The functionality documented here is not officially
-supported and may still change. This page was initiated by
-[EmilyBender](EmilyBender); please feel free to make additions or
-corrections as you see fit. However, before revising this page, one
-should be reasonably confident of the information given being correct.
+original LOGON developers. The functionality documented here may still
+change. This page was initiated by [EmilyBender](EmilyBender); please
+feel free to make additions or corrections as you see fit. However,
+before revising this page, one should be reasonably confident of the
+information given being correct.
+
+# Sample On-Line Demos
+
+For several of the LOGON language pairs there are MT demonstrators;
+furthermore, there exist on-line demonstrators for several of the
+DELPH-IN grammars, viz.
+
+-   \[<http://noen.emmtee.net/> Norwegian–English translation\]
+    (combining NorGram and the ERG)
+
+-   \[<http://deen.emmtee.net/> German–English translation\] (combining
+    GG and the ERG)
+
+-   \[<http://erg.emmtee.net/> English parsing and Generation\] (using
+    the ERG)
+
+-   \[<http://gg.emmtee.net/> German parsing and Generation\] (using GG)
 
 # Running a Web Demo
 
