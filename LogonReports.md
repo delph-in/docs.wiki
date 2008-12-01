@@ -1,7 +1,7 @@
 # Overview
 
 The LOGON system is scarcely blessed with technical documentation.
-However, for some of the invidicual components and specific aspects of
+However, for some of the individual components and specific aspects of
 the system, a collection of \[<http://www.emmtee.net/reports/> technical
 reports\] provides some background reading. As of late 2008, however,
 many of these documents are in a relatively early stage of production,
