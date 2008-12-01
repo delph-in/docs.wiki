@@ -89,7 +89,7 @@ create adequate wiki names for new pages, typically prefixed with
 -   [LogonTransfer](LogonTransfer): Some Notes on Using the MRS Rewrite
     System (Semantic Transfer)
 
--   [LogonIdiosyncracis](/LogonIdiosyncracis): Details of Non-Standard
+-   [LogonIdiosyncrasies](LogonIdiosyncrasies): Details of Non-Standard
     Defaults and LOGON Functionality
 
 -   [LogonWishlist](LogonWishlist): Feature Requests Contributed by
