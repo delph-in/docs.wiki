@@ -9,9 +9,9 @@ Velldal (2008)\].
 # Discriminative Modeling
 
 In the following, we assume that 'generation treebanks' for the LOGON
-JHPSTG and Rondane corpora are available. For the [HandOn](/HandOn)
-release (of November 2008) of the LOGON system, these treebanks can be
-installed into the lingo/redwoods/ directory from SVN; see the
+JHPSTG and Rondane corpora are available. For the HandOn release (of
+November 2008) of the LOGON system, these treebanks can be installed
+into the lingo/redwoods/ directory from SVN; see the
 [LogonExtras](LogonExtras) page for instructions on how to install
 add-on LOGON components. However, in principle, these instructions
 should be applicable to other Redwoods-style treebanks.
