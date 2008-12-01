@@ -70,7 +70,7 @@ The procedure described above can also be performed by using the
 $LOGONROOT/generate script.
 
       cd $LOGONROOT
-      ./generate mrs
+      ./generate --binary mrs
 
 The first, *skeleton* argument to generate should name the skeleton you
 want to use for the new target profile that will be created. We document
