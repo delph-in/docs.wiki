@@ -5,7 +5,8 @@ Japanese. It is based on the HPSG formalism with MRS semantics. LKB is
 the primary grammar development environment, but the grammar processing
 can be efficiently done with PET.
 
-\[<http://uakari.ling.washington.edu:8103/logon> **Online Demo**\]
+There is an **\[<http://uakari.ling.washington.edu:8103/logon> Online
+Demo\]** hosted at the University of Washington.
 
 The first application of the Japanese HPSG was the Verbmobil system, a
 spoken language machine translation project, where the Japanese HPSG was
