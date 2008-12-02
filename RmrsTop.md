@@ -24,4 +24,6 @@ link RMRS to other annotations, including RMRS from different sources.
 -   [RmrsDistributional](RmrsDistributional): A discussion of
     distributional techniques
 
+-   [RmrsSemi](RmrsSemi): the SEMantic-Interface
+
 And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
