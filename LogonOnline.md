@@ -25,6 +25,9 @@ DELPH-IN grammars, viz.
 
 -   \[<http://gg.emmtee.net/> German parsing and Generation\] (using GG)
 
+-   \[<http://jacy.emmtee.net/> Japanese parsing and Generation\] (using
+    JaCY)
+
 # Running a Web Demo
 
 The script www, found in the root directory of the LOGON distribution
