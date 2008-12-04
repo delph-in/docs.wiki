@@ -19,7 +19,7 @@ should be applicable to other Redwoods-style treebanks.
 The examples below assume that the [itsdb](/itsdb) database root is
 pointing to the collection of LOGON treebanks, i.e. the directory
 lingo/redwoods/tsdb/home/, which is one of the SVN add-on components
-(the the [LogonExtras](LogonExtras) page). We further assume that the
+(see the [LogonExtras](LogonExtras) page). We further assume that the
 complete LOGON system and correct grammar (the ERG from
 lingo/redwoods/erg/, in our case) are already loaded.
 
@@ -141,14 +141,14 @@ the default generation treebank jhpstg.g) can be automated as follows:
 The parameter file grid.g.lisp provides the default setup for an
 exhaustive grid search for the best-performing combinations of features
 and meta-parameters. Once optimal parameters values are identified, the
-file train.g.lisp automates the training and serialization of a
-[MaxEnt](/MaxEnt) model file, in this case called (by default)
-jhpstg.g.mem. All of the Lisp files are intended for use with the load
-script, analogous to the call example given above. Even on adequate
-hardware (we recommend a 64-bit Linux environment with at least eight
-gigabytes of available RAM), each of these steps can take substantial
-time, i.e. between several hours and many days (for the grid search,
-depending on how many parameter variations are explored).
+file train.g.lisp automates the training and serialization of a MaxEnt
+model file, in this case called (by default) jhpstg.g.mem. All of the
+Lisp files are intended for use with the load script, analogous to the
+call example given above. Even on adequate hardware (we recommend a
+64-bit Linux environment with at least eight gigabytes of available
+RAM), each of these steps can take substantial time, i.e. between
+several hours and many days (for the grid search, depending on how many
+parameter variations are explored).
 
 Note that there are 'families' of Lisp parameter files in
 lingo/redwoods/, one for parse ranking (fc.lisp, grid.lisp, train.lisp),
