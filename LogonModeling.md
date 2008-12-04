@@ -16,8 +16,12 @@ into the lingo/redwoods/ directory from SVN; see the
 add-on LOGON components. However, in principle, these instructions
 should be applicable to other Redwoods-style treebanks.
 
-We further assume that the complete LOGON system and correct grammar
-(the ERG from lingo/redwoods/erg/, in our case) are already loaded.
+The examples below assume that the [itsdb](/itsdb) database root is
+pointing to the collection of LOGON treebanks, i.e. the directory
+lingo/redwoods/tsdb/home/, which is one of the SVN add-on components
+(the the [LogonExtras](LogonExtras) page). We further assume that the
+complete LOGON system and correct grammar (the ERG from
+lingo/redwoods/erg/, in our case) are already loaded.
 
 Set the feature parameters. The system defaults correspond to:
 
