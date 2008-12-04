@@ -126,3 +126,44 @@ Applying the model trained above to the generation treebank rondane.g:
       (operate-on-profiles
         (list "rondane.g") :model (read-model "jhpstg.m.mem")
         :target "rondane.t" :task :rank)
+
+# Automating Experiments
+
+Once the LOGON ERG add-on treebanks are installed (see the
+[LogonExtras](LogonExtras) page), there are several Lisp parameter files
+and a shell script (called lingo/redwoods/load) to run the steps above
+from the command line. For example, the creation of a feature cache (on
+the default generation treebank jhpstg.g) can be automated as follows:
+
+      cd $LOGONROOT/lingo/redwoods
+      ./load --binary fc.g.lisp
+
+The parameter file grid.g.lisp provides the default setup for an
+exhaustive grid search for the best-performing combinations of features
+and meta-parameters. Once optimal parameters values are identified, the
+file train.g.lisp automates the training and serialization of a
+[MaxEnt](/MaxEnt) model file, in this case called (by default)
+jhpstg.g.mem. All of the Lisp files are intended for use with the load
+script, analogous to the call example given above. Even on adequate
+hardware (we recommend a 64-bit Linux environment with at least eight
+gigabytes of available RAM), each of these steps can take substantial
+time, i.e. between several hours and many days (for the grid search,
+depending on how many parameter variations are explored).
+
+Note that there are 'families' of Lisp parameter files in
+lingo/redwoods/, one for parse ranking (fc.lisp, grid.lisp, train.lisp),
+one for realization ranking (used in our examples above), and another
+one for end-to-end MT re-ranking (fc.r.lisp, grid.r.lisp, and
+train.r.lisp). For each task, there is an additional file defining the
+default environment, called parsing.lisp, generation.lisp, and
+ranking.lisp). Furthermore, the [itsdb](/itsdb) configuration for
+automated MaxEnt experimentation is determined by the file dot.tsdbrc in
+lingo/redwoods/.
+
+These files are distributed primarily to serve as *examples* for similar
+experimentation. To vary the nature of each experiment (e.g. using
+different treebanks, another grammar or MT configuration, or additional
+feature types), it may be necessary to adapt dot.tsdbrc and the Lisp
+configuration files appropriately (or even the load script). Where
+possible, we recommend copying the existing files to create a new
+'family' of parameter settings and tasks.
