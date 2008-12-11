@@ -25,11 +25,13 @@ development trunk, do the following:
       cd $LOGONROOT
       svn switch http://logon.emmtee.net/trunk
 
-The *switch* sub-command (I believe) will not recurse into directories
-that are switched already, for example those that contain optional,
-add-on components. Thus, to completely switch over a tree from one
-universe to another, it may be necessary to apply additional *switch*
-commands on directories that correpond to add-on components; see the
-[LogonExtras](LogonExtras) page for details. In determining which parts
-of a local copy correspond to which revisions in the repository, the SVN
-sub-commands *status* and *info* can be very convenient.
+Note that the *switch* sub-command may recurse into directories that are
+switched already, for example those that contain optional, add-on
+components. Unless there are local modifications, *switch* will override
+the effects an earlier *switch* command. Thus, to completely switch over
+a tree from one universe to another, it may be necessary to apply
+additional *switch* commands on directories that correpond to add-on
+components; see the [LogonExtras](LogonExtras) page for details. In
+determining which parts of a local copy correspond to which revisions in
+the repository, the SVN sub-commands *status* and *info* can be very
+convenient.
