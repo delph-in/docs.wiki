@@ -89,6 +89,23 @@ To analyze the evolution of the LOGON Norwegian–English instantiation,
 point [itsdb](/itsdb) to uio/evolution/ as its datatabase directory and
 experiment with the commands in its *Evolution* menu.
 
+# \[incr tsdb()\] Skeletons for WSJ Portion of Penn Treebank
+
+The [itsdb](/itsdb) system supports importing treebanks in PTB 'merged'
+format into skeletons. For the WSJ portion of the PTB, there exist two
+sets of skeletons: the first set is organized by PTB sections and called
+wsj00 to wsj24. The second set provides the same data, but broken up
+into smaller profiles, each of a maximum of 500 items; these skeletons
+are called wsj00a, wsj00b, and so forth. To install the WSJ skeleton
+add-on, use the following command:
+
+      cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
+      svn switch \
+        http://logon.emmtee.net/extras/handon/lingo/lkb/src/tsdb/skeletons/english/ptb
+
+Only SVN users whose home sites hold a PTB license can be granted read
+access to this add-on component.
+
 # Allegro Common Lisp (Restricted)
 
 The LOGON tree includes so-called run-time binaries, precompiled
