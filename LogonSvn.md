@@ -28,8 +28,8 @@ development trunk, do the following:
 Note that the *switch* sub-command may recurse into directories that are
 switched already, for example those that contain optional, add-on
 components. Unless there are local modifications, *switch* will override
-the effects an earlier *switch* command. Thus, to completely switch over
-a tree from one universe to another, it may be necessary to apply
+the effects of earlier *switch* commands. Thus, to completely switch
+over a tree from one universe to another, it may be necessary to apply
 additional *switch* commands on directories that correpond to add-on
 components; see the [LogonExtras](LogonExtras) page for details. In
 determining which parts of a local copy correspond to which revisions in
