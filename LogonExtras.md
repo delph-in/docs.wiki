@@ -162,7 +162,7 @@ following command will agument the *core* LOGON tree with the XLE
 software:
 
       cd $LOGONROOT/parc/xle
-      svn switch http://svn.emmtee.net/extras/handon/parc/xle
+      svn switch http://logon.emmtee.net/extras/handon/parc/xle
 
 # Norwegian–English Dictionary (Restricted)
 
@@ -172,7 +172,7 @@ of the LOGON project proper, members of the original consortium can
 install a copy of the XML files for the dictionary as follows:
 
       cd $LOGONROOT/kf
-      svn switch http://svn.emmtee.net/extras/handon/kf .
+      svn switch http://logon.emmtee.net/extras/handon/kf .
 
 This dictionary was used for the Norwegian–English demonstrator to
 auto-generate transfer rules for open-class words with predictable
