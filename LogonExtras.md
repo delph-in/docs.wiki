@@ -101,7 +101,7 @@ add-on, use the following command:
 
       cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
       svn switch \
-        http://logon.emmtee.net/extras/handon/lingo/lkb/src/tsdb/skeletons/english/ptb
+        http://logon.emmtee.net/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
 
 Only SVN users whose home sites hold a PTB license can be granted read
 access to this add-on component.
