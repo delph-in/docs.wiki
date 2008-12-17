@@ -34,6 +34,9 @@ Boost packages are also available for most of the other distributions.
 If the package has been installed, it is usually not necessary to
 specify a path for Boost during ./configure
 
+Similarly the Boost Regex libraries are required. The Debian/Ubuntu
+package is libboost-regex-dev
+
 # UniCode Support
 
 To process anything that exceeds 7-bit ASCII (which is no longer
