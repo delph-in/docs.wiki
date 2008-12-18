@@ -202,3 +202,12 @@ Debian-based distributions, the following installs the libraries:
 Then configure PET with:
 
       ./configure --with-xml=/usr/lib
+
+# XML-RPC
+
+XML-RPC seems to require the \[<http://xmlrpc-c.sourceforge.net/>
+XML-RPC-C library\].
+
+For debian-based distros, run:
+
+      sudo apt-get install libxmlrpc-c3-dev
