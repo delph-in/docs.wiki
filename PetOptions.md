@@ -55,7 +55,9 @@
 -   enable \[incr tsdb()\] slave mode (protocol version = n)
 
 \`-mrs\[=mode\]\`  
--   compute MRS semantics (in specified mode).
+-   compute MRS semantics (in specified mode). The combination
+    -tsdbbummp dir -mrs (without arguments) outputs the MRS in the
+    [itsdb](/itsdb) profile.
 
     Modes are **mrs**: MRS as text (default); **mrx**: MRS as xml;
 
