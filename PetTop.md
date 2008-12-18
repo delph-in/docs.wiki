@@ -67,10 +67,11 @@ options.
 
 PET uses the GNU build system, making it easy to configure and install
 the package. Note that if you've checked out a PET branch from the
-Subversion repository, you have to run autoreconf -i once, in order to
-generate the necessary build files (this is neither needed for the
-source tarball distribution nor after svn update). Finally, you
-minimally have to execute the following commands:
+Subversion repository, you have to run autoreconf -i once (requiring the
+autoconf and automake packages in Debian variants), in order to generate
+the necessary build files (this is neither needed for the source tarball
+distribution nor after svn update). Finally, you minimally have to
+execute the following commands:
 
     ./configure
     make
