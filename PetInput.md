@@ -156,7 +156,7 @@ to provide a means to encode, say, named entities resulting from base
 tokens. It also allows to specify modifications to feature structures
 (coming from lexicon entries.
 
-It is called with -tok=xml\_counts and can be used in combination with
+It is called with -tok=pic\_counts and can be used in combination with
 -default-les to trigger unknown words with POS tags, like in YY mode.
 
 ## Examples
@@ -164,7 +164,7 @@ It is called with -tok=xml\_counts and can be used in combination with
 A typical way of calling it, with xml input and the best ranked xml rmrs
 output) would be:
 
-    cat input.xml | cheap -tok=xml_counts -default-les -packing -mrs=xml -results=1 grammar.grm
+    cat input.xml | cheap -tok=pic_counts -default-les -packing -mrs=xml -results=1 grammar.grm
 
 A simple example input is given below:
 
