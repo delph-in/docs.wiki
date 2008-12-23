@@ -179,7 +179,7 @@ A simple example input is given below:
       </w>
       <w id="W2" cstart="7" cend="9">
         <surface>FAQ</surface>
-        <pos tag="NP1 prio = "1.0" />
+        <pos tag="NP1" prio = "1.0" />
       </w>
        <w id="W2" cstart="7" cend="9" constant="yes">
         <surface>FAQ</surface>
