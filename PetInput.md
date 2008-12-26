@@ -234,8 +234,8 @@ modules in **cheap**.
         <surface>Novak</surface>
       </w>
       <ne id="NE0" prio="1.0">
-        <ref id="W0">
-        <ref id="W1">
+        <ref dtr="W0">
+        <ref dtr="W1">
         <pos tag="PN" prio="1.0">
         <typeinfo id="TNE0" baseform="no">
           <stem>$generic_name</stem>
