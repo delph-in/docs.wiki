@@ -33,6 +33,11 @@ version and the LKB documentation.
 
 # Quick Installation on Windows
 
+\[NOTE: As of January 2009, it is not currently possible to download
+recent versions of the Windows LKB, due to unresolved licensing issues.
+We hope to resolve these issues soon. Apologies for the temporary
+inconvenience.\]
+
 These instructions are designed for Windows users who want to get a
 working LKB with minimal fuss. If you have [CygWin](/CygWin) installed,
 you may prefer to use the automated installation instructions below.
