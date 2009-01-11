@@ -32,9 +32,10 @@ Due to what appears to be a quirk in how SVN handles
 mixed-access repositories\] (i.e. repositories where some content is
 available to anonymous users, while other parts require user
 authentication), LOGON co-developers with SVN user accounts should
-connect through a different URL, viz. http://logon.emmtee.net/.
+connect through a different URL, viz. http://logon.emmtee.net/, for
+example:
 
-    svn checkout http://logon.emmtee.net/tags/handon logon
+      svn checkout http://logon.emmtee.net/tags/handon logon
 
 In fact, both URLs (svn.emmtee.net and logon.emmtee.net) connect to the
 same physical SVN repository, they only differ in how they handle
