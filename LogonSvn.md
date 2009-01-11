@@ -23,7 +23,7 @@ LOGON tree to the latest and greatest (and at times untested)
 development trunk, do the following:
 
       cd $LOGONROOT
-      svn switch http://logon.emmtee.net/trunk
+      svn switch http://svn.emmtee.net/trunk
 
 Note that the *switch* sub-command may recurse into directories that are
 switched already, for example those that contain optional, add-on
