@@ -95,7 +95,7 @@ Here is a summary:
 
 -   2010 ???
 
--   2009 Barcelona
+-   2009 \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
 
 -   2008 Kyoto (co-located with HPSG)
 
