@@ -27,16 +27,16 @@ platforms:
 -   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode; and
 -   Macintosh OS X (powerpc; 10.3 or newer).
 
+**NOTE** *As of January 2009, it is not currently possible to download
+binary versions of the LKB for M$ Windows, due to unresolved licensing
+issues. We hope to resolve these issues soon and apologize for the
+temporary inconvenience.*
+
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
 version and the LKB documentation.
 
 # Quick Installation on Windows
-
-\[NOTE: As of January 2009, it is not currently possible to download
-recent versions of the Windows LKB, due to unresolved licensing issues.
-We hope to resolve these issues soon. Apologies for the temporary
-inconvenience.\]
 
 These instructions are designed for Windows users who want to get a
 working LKB with minimal fuss. If you have [CygWin](/CygWin) installed,
