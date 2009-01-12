@@ -55,7 +55,10 @@ development. Again, in adapting the example SVN commands suggested
 below, one may have to adapt directory names systematically (i.e. in
 ways that should be obvious), to reflect the choice of LOGON version
 currently installed. As of late 2008, we will assume that users install
-the HandOn release.
+the HandOn release. The [LogonSvn](LogonSvn) page provides instructions
+for using the SVN *switch* command to convert an existing local copy to
+another release, for example updating from the frozen HandOn release to
+the cutting-edge *trunk* version.
 
 # LOGON Redwoods Treebanks (Public)
 
