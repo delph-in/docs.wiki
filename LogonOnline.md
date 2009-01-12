@@ -14,19 +14,22 @@ For several of the LOGON language pairs there are MT demonstrators;
 furthermore, there exist on-line demonstrators for several of the
 DELPH-IN grammars, viz.
 
--   \[<http://noen.emmtee.net/> Norwegian–English translation\]
+-   \[<http://noen.emmtee.net/> Norwegian–English Translation\]
     (combining NorGram and the ERG)
 
--   \[<http://deen.emmtee.net/> German–English translation\] (combining
+-   \[<http://deen.emmtee.net/> German–English Translation\] (combining
     GG and the ERG)
 
--   \[<http://erg.emmtee.net/> English parsing and Generation\] (using
+-   \[<http://erg.emmtee.net/> English Parsing and Generation\] (using
     the ERG)
 
--   \[<http://gg.emmtee.net/> German parsing and Generation\] (using GG)
+-   \[<http://gg.delph-in.net/> German Parsing and Generation\] (using
+    GG)
 
--   \[<http://jacy.emmtee.net/> Japanese parsing and Generation\] (using
-    JaCY)
+-   \[<http://jacy.delph-in.net/> Japanese Parsing and Generation\]
+    (using JaCY)
+
+-   \[<http://srg.delph-in.net/> Spanish Parsing\] (using the SRG)
 
 # Running a Web Demo
 
