@@ -1,6 +1,15 @@
 The fifth \[<http://www.delph-in.net> DELPH-IN\] internal working
 meeting will be held between July 20 - 24, 2009 in Barcelona, Spain.
 
+## Aims of the Meeting
+
+The purposes of this meeting are to:
+
+-   update each other on recent developments and current activities;
+-   discuss more what we actually expect from DELPH-IN (and each other);
+-   create the opportunity for contentful exchange on computational
+    grammar research in the DELPH-IN spirit.
+
 ## Feedback needed
 
 As in previous years, we will be making the schedule interactively,
