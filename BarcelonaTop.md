@@ -1,7 +1,7 @@
 The fifth \[<http://www.delph-in.net> DELPH-IN\] internal working
 meeting will be held between July 20 - 24, 2009 in Barcelona, Spain.
 
-### Feedback needed
+## Feedback needed
 
 As in previous years, we will be making the schedule interactively,
 while trying to keep plenty of time for discussions. Therefore we would
@@ -22,3 +22,25 @@ summit, as well?
 
 Please send proposals, queries and other mail relating to the Summit to
 <montserrat.marimon@gmail.com>
+
+## Previous and Future Meetings
+
+-   2011 ? Seattle (co-located with HPSG)
+
+-   2010 ???
+
+-   2009 Barcelona
+
+-   2008 \[wiki:[KyotoTop](KyotoTop) Kyoto\]
+
+-   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
+
+-   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
+
+-   2005 \[wiki:[LisbonTop](LisbonTop) Lisbon\]
+
+## Contact
+
+If you have any questions or comments, please email
+[MontserratMarimon](/MontserratMarimon)
+(<montserrat.marimon@gmail.com>):
