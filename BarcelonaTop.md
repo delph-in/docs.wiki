@@ -55,7 +55,8 @@ If you have any questions or comments, please email
 (<montserrat.marimon@gmail.com>):
 
     Montserrat Marimon <montserrat.marimon@gmail.com>
-    Universitat de Barcelona        
+    Universitat de Barcelona
+    Gran Via de les Corts Catalanes 585, 08007-Barcelona
     Tel: +34 93 403 46 95
     Fax: +34 93 318 98 22
 
