@@ -3,10 +3,10 @@ meeting will be held between July 20 - 24, 2009 in Barcelona, Spain.
 
 ### Feedback needed
 
-As in previous years, we will bemaking the schedule interactively, while
-trying to keep plenty of time for discussions. Therefore we would like
-to ask you to send us and the standing committee, your preferences and
-suggestions on the following:
+As in previous years, we will be making the schedule interactively,
+while trying to keep plenty of time for discussions. Therefore we would
+like to ask you to send us and the standing committee, your preferences
+and suggestions on the following:
 
 1\. topics that you'd like to see discussed at the summit;
 
