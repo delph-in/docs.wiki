@@ -1,11 +1,11 @@
-The following is the list of people invited for the fourth annual
-DELPH-IN meeting, July 31 - August 3, 2008 in Kyoto. At the same time,
+The following is the list of people invited for the fifth annual
+DELPH-IN meeting, July 20 - 24, 2009 in Barcelona. At the same time,
 this page provides the access control list for private pages in the
 DELPH-IN Wiki, hence annotations to individual participants need to go
 on a separate line (and not be prefixed with an asterisk), so as to not
 interfere with access control.
 
--   [PeterAdolphs](PeterAdolphs) (Jul 30 - Aug 4)
+-   [PeterAdolphs](PeterAdolphs)
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
@@ -25,7 +25,7 @@ interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
--   [NuriaBel](/NuriaBel) (Jul 28 - Aug 4)
+-   [NuriaBel](/NuriaBel)
 
 -   [EmilyBender](EmilyBender) (July 27-August 4)
 
