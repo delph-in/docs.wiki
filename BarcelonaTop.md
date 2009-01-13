@@ -44,3 +44,13 @@ Please send proposals, queries and other mail relating to the Summit to
 If you have any questions or comments, please email
 [MontserratMarimon](/MontserratMarimon)
 (<montserrat.marimon@gmail.com>):
+
+    Montserrat Marimon <montserrat.marimon@gmail.com>
+    Universitat de Barcelona        
+    Tel: + 34 93 403 46 95
+    Fax: 
+
+## Local Organizers
+
+-   Montserrat Marimon (Universitat de Barcelona)
+-   Núria Bel (Universitat Pompeu Fabra)
