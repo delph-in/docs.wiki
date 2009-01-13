@@ -27,11 +27,11 @@ interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (July 27-August 4)
+-   [EmilyBender](EmilyBender)
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond) (July 31--Aug 4: I am local)
+-   [FrancisBond](FrancisBond)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -45,27 +45,27 @@ interfere with access control.
 
 -   [PeterCorbett](/PeterCorbett)
 
--   [BartCramer](BartCramer) (July 26--Aug 5)
+-   [BartCramer](BartCramer)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ScottDrellishak](ScottDrellishak) (Jul 28 - Aug 3)
+-   [ScottDrellishak](ScottDrellishak)
 
--   [RebeccaDridan](RebeccaDridan) (July 30--Aug 3)
+-   [RebeccaDridan](RebeccaDridan)
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [DanFlickinger](DanFlickinger) (July 27--Aug 10)
+-   [DanFlickinger](DanFlickinger)
 
--   [AntskeFokkens](AntskeFokkens) (July 29 -- Aug 5) (vegetarian)
+-   [AntskeFokkens](AntskeFokkens)
 
--   [SanaeFujita](/SanaeFujita) ()
+-   [SanaeFujita](/SanaeFujita)
 
 -   [AnetteFrank](/AnetteFrank)
 
 -   [JeffGood](JeffGood)
 
--   [MichaelGoodman](MichaelGoodman) (July 27--Aug 5)
+-   [MichaelGoodman](MichaelGoodman)
 
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
@@ -79,7 +79,7 @@ interfere with access control.
 
 -   [AurelieHerbelot](/AurelieHerbelot)
 
--   [MichaJellinghaus](/MichaJellinghaus) (July 30--Aug 4)
+-   [MichaJellinghaus](/MichaJellinghaus)
 
 -   [BerndKiefer](BerndKiefer)
 
@@ -91,7 +91,7 @@ interfere with access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni) (July 28-August 3)
+-   [ValiaKordoni](ValiaKordoni)
 
 -   [AlexLascarides](AlexLascarides)
 
@@ -99,11 +99,11 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
--   [AndrewMacKinlay](/AndrewMacKinlay) (July 31-August 3)
+-   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [RobMalouf](/RobMalouf)
 
--   [MontserratMarimon](/MontserratMarimon) (Jul 28 - Aug 4)
+-   [MontserratMarimon](/MontserratMarimon)
 
 -   [YujiMatsumoto](/YujiMatsumoto)
 
@@ -117,7 +117,7 @@ interfere with access control.
 
 -   [JuliaNeu](/JuliaNeu)
 
--   [EricNichols](/EricNichols) ()
+-   [EricNichols](/EricNichols)
 
 -   [JeremyNicholson](/JeremyNicholson)
 
@@ -125,7 +125,7 @@ interfere with access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen) (July 30 -- Aug 3)
+-   [StephanOepen](StephanOepen)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -141,7 +141,7 @@ interfere with access control.
 
 -   [KenjiSagae](/KenjiSagae)
 
--   [YoSato](/YoSato) ()
+-   [YoSato](/YoSato)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
@@ -157,7 +157,7 @@ interfere with access control.
 
 -   [AndersSoegaard](/AndersSoegaard)
 
--   [SanghounSong](SanghounSong) (July 27--Aug 3)
+-   [SanghounSong](SanghounSong)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
@@ -167,11 +167,11 @@ interfere with access control.
 
 -   [StefanThater](/StefanThater)
 
--   [JesseTseng](JesseTseng) (July 28--Aug 3)
+-   [JesseTseng](JesseTseng)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit) (July 27--Aug 4)
+-   [HansUszkoreit](HansUszkoreit)
 
 -   [EnricVallduvi](/EnricVallduvi)
 
@@ -181,7 +181,7 @@ interfere with access control.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
--   [RuiWang](/RuiWang) (July 31--Aug 3)
+-   [RuiWang](/RuiWang)
 
 -   [JaehyungYang](/JaehyungYang)
 
@@ -193,4 +193,4 @@ interfere with access control.
 
 -   [MargalitZabludowski](/MargalitZabludowski)
 
--   [YiZhang](YiZhang) (July 31--Aug 3)
+-   [YiZhang](YiZhang)
