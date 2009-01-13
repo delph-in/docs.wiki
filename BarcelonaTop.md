@@ -17,8 +17,8 @@ research carried out in our various DELPH-IN participating institutions,
 (b) longer detailed presentations on specialised DELPH-IN research
 issues, (c) demos of systems, tools, lingware and resources.
 
-4\. your preference on tutorials; should we have a couple in this year's
-summit, as well?
+4\. your preference on tutorials; should we have any in this year's
+summit?
 
 Please send proposals, queries and other mail relating to the Summit to
 <montserrat.marimon@gmail.com>
@@ -47,8 +47,8 @@ If you have any questions or comments, please email
 
     Montserrat Marimon <montserrat.marimon@gmail.com>
     Universitat de Barcelona        
-    Tel: + 34 93 403 46 95
-    Fax: 
+    Tel: +34 93 403 46 95
+    Fax: +34 93 318 98 22
 
 ## Local Organizers
 
