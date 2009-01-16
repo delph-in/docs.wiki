@@ -164,7 +164,7 @@ It is called with -tok=pic\_counts and can be used in combination with
 A typical way of calling it, with xml input and the best ranked xml rmrs
 output) would be:
 
-    cat input.xml | cheap -tok=pic_counts -default-les -packing -mrs=xml -results=1 grammar.grm
+    cat input.xml | cheap -tok=pic_counts -default-les -packing -mrs=rmrx -results=1 grammar.grm
 
 A simple example input is given below:
 
