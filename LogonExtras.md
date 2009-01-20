@@ -79,6 +79,28 @@ allow 'mixing and matching' across repositories). Please see the
 \[<http://svnbook.red-bean.com/> SVN documentation\] for further
 information.
 
+# Test Version of the ERG (Public)
+
+With most language pairs depending on the ERG for parsing or generation,
+updating to newer versions of the ERG is not (always) a straightforward
+step. For a transitory testing period, at least, it is possible to
+install the latest revision of the ERG in a separate directory,
+lingo/terg/. As the LOGON tree and the official DELPH-IN SVN repository
+share the same infrastructure, in fact really reside in a single
+repository that is accessible through several URLs, it is possible to
+dowload a recent ERG version as follows:
+
+      cd $LOGONROOT/lingo/terg
+      svn switch http://svn.emmtee.net/erg/trunk .
+
+Some of the LOGON scripts (mostly for parsing, as of January 2009)
+include support for this *test* version of the ERG. For example, any of
+the following should work (and use the grammar in lingo/terg/):
+
+      cd $LOGONROOT
+      ./parse --terg --best 1 --count 2 cb
+      ./parse --wiki --best 1 --count 2 ws01
+
 # LOGON Norwegian–English Evolution Profiles (Public)
 
 For several of the LOGON development data sets and the final test set
@@ -96,7 +118,7 @@ To analyze the evolution of the LOGON Norwegian–English instantiation,
 point [itsdb](/itsdb) to uio/evolution/ as its datatabase directory and
 experiment with the commands in its *Evolution* menu.
 
-# \[incr tsdb()\] Skeletons for WSJ Portion of Penn Treebank
+# \[incr tsdb()\] Skeletons for WSJ Portion of Penn Treebank (Restricted)
 
 The [itsdb](/itsdb) system supports importing treebanks in PTB 'merged'
 format into skeletons. For the WSJ portion of the PTB, there exist two
