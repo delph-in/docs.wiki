@@ -58,6 +58,15 @@ with which to populate the database.
 
 <!-- -->
 
+    user@localhost:~/lkb/lexdb$ psql erg
+    Welcome to psql 8.3.5, the PostgreSQL interactive terminal.
+
+    Type:  \copyright for distribution terms
+           \h for help with SQL commands
+           \? for help with psql commands
+           \g or terminate with semicolon to execute query
+           \q to quit
+
     erg=> select * from dfn;
      slot  |     field     |              path              |    type
     -------+---------------+--------------------------------+------------
@@ -72,8 +81,9 @@ with which to populate the database.
      unifs | ocompkey      | (synsem lkeys --ocompkey)      | sym
      unifs | orthography   | (stem)                         | str-lst
      unifs | pronunciation | (synsem phon onset)            | sym
+     unifs | dialect       | (dialect)                      | sym
      unifs | type          | nil                            | sym
-    (12 rows)
+    (13 rows)
 
 ## HOW TO create skelatal (empty) LexDB
 
