@@ -26,11 +26,11 @@ sentence-like unit has a unique 8-digit identifier, with the first three
 digits (ignoring one leading digit, which is always 1) referencing the
 underlying article. The corpus is broken into 16 sections, each of a
 maximum of 1000 segments, where no article is split across sections.
-Section 14 through 16 are reserved for evaluation purposes.
+Sections 14 through 16 are reserved for evaluation purposes.
 
 Development of the WeScience Treebank builds on the LinGO
 \[<http://www.delph-in.net/erg> English Resource Grammar\] (ERG) and
-\[<http://www.delph-in.net/redwoods> Redwood\] discriminant-based
+\[<http://www.delph-in.net/redwoods> Redwoods\] discriminant-based
 treebanking approach. The \[<http://svn.delph-in.net/erg/trunk>
 forthcoming release\] of the ERG will include a sub-set of the WeScience
 Corpus in treebanked form; this release is planned for general
