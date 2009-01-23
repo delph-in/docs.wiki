@@ -19,7 +19,7 @@ of a declarative specification of the mapping relations.
 # Variable Types
 
 The types of variables themselves often require adjustment in creating
-an MRS from a feature structure (FS), or vice versa. In the ERG, for
+an MRS from a feature structure (AVM), or vice versa. In the ERG, for
 example, the grammar-internal type names are *event* and *ref-ind*,
 while the canonical MRS variable types are *e* and *x*. Traditionally,
 such correspondences in the LKB were established by means of the
