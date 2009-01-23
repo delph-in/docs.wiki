@@ -179,7 +179,7 @@ VPM that applies to the extraction of MRSs from feature structures
 obtained from parsing results; add a statement like the following to
 your settings file:
 
-    vpm := "semi".
+      vpm := "semi".
 
 To provide multi-VPM support in PET, this interface will likely change
 in the future.
