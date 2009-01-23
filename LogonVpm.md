@@ -59,7 +59,7 @@ variable type mapping is at present only applied in forward direction
 remaining issues that require LKB backwards compatibility in this
 respect).
 
-# A Simple Example
+# Properties: A Simple Example
 
 Consider a grammar which records information about person and number in
 a single sortal hierarchy, with values like 1sg, 2per, et al. The
@@ -100,6 +100,8 @@ to PERS and NUM decomposition, thus, could also be done in two separate
 rule sets. At the end of the day, however, only properties resulting
 from successful matches will be included in the output MRS, i.e.
 everything not explicitly carried over will be suppressed.
+
+# The General Syntax
 
 VPMs can be applied in two directions: *forward* application, mapping
 from the left-hand side of rules into the right-hand side, and
@@ -157,6 +159,8 @@ that have no TENSE property already. In other words, the \[e\] match
 operator subsumes the use of ! but additionally conditions on a specific
 variable type, so as to avoid inserting TENSE values into referential
 indices, say.
+
+# Activating the VPM Machinery in the LKB and PET
 
 A grammar can include any number of VPMs; the function mt:read-vpm() can
 be used in the LKB \`script' file to load a VPM and associate an
