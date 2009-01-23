@@ -16,6 +16,49 @@ interface. The *Variable Property Mapping* facility is a bi-directional
 tool that relates grammar-internal and -external encoding on the basis
 of a declarative specification of the mapping relations.
 
+# Variable Types
+
+The types of variables themselves often require adjustment in creating
+an MRS from a feature structure (FS), or vice versa. In the ERG, for
+example, the grammar-internal type names are *event* and *ref-ind*,
+while the canonical MRS variable types are *e* and *x*. Traditionally,
+such correspondences in the LKB were established by means of the
+built-in function determine-variable-type(), which in turn builds on a
+family of globals (named, not co-incidentally, similar to the
+ERG-internal choices, e.g. \*event-type\* and \*ref-ind-type\* for the
+above example). This original mapping of variable types in the LKB was
+uni-directional, i.e. it is applied when constructing an MRS from a
+feature structure, but not in the inverse direction (that means, in
+principle, that information cast as variable types is not utilized in
+generation until the very end, i.e. the post-generation semantic
+compatibility check).
+
+As of early 2009, variable type correspondences can be encoded as part
+of the VPM too. The ERG, for example, now includes in its semi.vpm:
+
+      event          <> e
+      ref-ind        <> x
+      individual     <> i
+      handle         <> h
+      non_event      <> p
+      *              >> u
+      semarg         << u
+
+This section has to precede all variable property mappings (see below)
+in the file. To make VPM-based variable type mapping replace
+determine-variable-type(), it is necessary to further set a new MRS
+global (typically in mrsglobals.lsp):
+
+      (setf *variable-type-mapping* :semi)
+
+With the variable type correspondences as part of the VPM, the grammar
+no longer needs to provide MRS globals \*event-type\* et al. Note,
+however, that (just like in the original LKB machinery) VPM-based
+variable type mapping is at present only applied in forward direction
+(see comments in vpm.lsp', generate.lsp, and transfer.lsp\` for the
+remaining issues that require LKB backwards compatibility in this
+respect).
+
 # A Simple Example
 
 Consider a grammar which records information about person and number in
@@ -62,7 +105,7 @@ VPMs can be applied in two directions: *forward* application, mapping
 from the left-hand side of rules into the right-hand side, and
 *backward* application, producing the inverse mapping. While the
 prototypical mapping rule is bi-directional, there may be special cases.
-the VPM machinery provides the following operators:
+The VPM machinery provides the following operators:
 
 -   &lt;&gt; defines an equivalence mapping, i.e. operates in either
     direction
