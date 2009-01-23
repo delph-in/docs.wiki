@@ -55,3 +55,16 @@ WeScience Corpus, in the format described above (in the txt/
 sub-directory). For those without a functional SVN client (M$ Windoze
 users, maybe), this data is also available as a compressed Un\*x tar(1)
 \[<http://www.delph-in.net/wescience/corpus.0.2.tgz> archive\].
+
+The WeScience Corpus is available as so-called [itsdb](/itsdb) skeletons
+too, i.e. the result of importing the text files (the pre-processed
+ones, obviously) into the [itsdb](/itsdb) database. These skeletons have
+been part of the [itsdb](/itsdb) distribution through the LOGON tree
+(see the [LogonTop](LogonTop) page) since late 2008. The WeScience
+skeletons are called ws01 through ws16, and these same names are used in
+organizing the WeScience Treebank.
+
+Regarding availability of the first release of the WeScience Treebank,
+please watch this space (or the \[<http://www.delph-in.net> DELPH-IN\]
+\[<http://lists.delph-in.net> mailing lists\]) for an imminent
+announcement.
