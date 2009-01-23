@@ -209,6 +209,39 @@ necessary to understand in detail the duality of MRS naming conventions,
 and the following paragraph provides a brief summary of the current
 state of play.
 
+For transfer rules (and thus trigger rules in generation), we require
+the internal hierarchy of property values. Therefore, the :semi VPM is
+not applied during the creation of transfer rules, *except* for its
+variable type correspondences (see above), if any. Unlike variable
+properties, the application of transfer rules to an MRS assumes
+canonical (external) variable types, e.g. *h*, *e*, *x*, et al. This is
+primarily a matter of convenience: grammars tend to have large sets of
+intermediate variable types, and in testing an input MRS which only
+provides information in the much simpler, external hierarchy, the extra
+grammar-internal type distinctions would at best be a nuisance.
+Accordingly, grammars need to provide, as part of their type hierarchy,
+the canonical MRS variable types too, i.e.
+
+      u := *top*.
+      i := u.
+      p := u.
+      h := p.
+      e := i.
+      x := i & p.
+
+The situation is parallel for generation. To instantiate and Skolemize
+lexical entries, the input MRS is mapped through the VPM in reverse
+direction, *except* for variable types. In the current setup (and the
+LKB generator ever since its inception), variable types are not
+considered during lexical instantiation. Thus, in principle, semantic
+distinctions cast in the input semantics by virtue of variable types are
+not considered by the generator until very late in the process, viz. the
+post-generation semantic compatibility test. For all we know, however,
+existing grammars hardly, if at all, make use of variable types in this
+manner; for example, a grammar would have to provide distinct lexical
+entries, both with the same predicate but incompatible variable types on
+their ARG0, say.
+
 # Cross References
 
 There is a discussion of how to delete and attribute for only some
