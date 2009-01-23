@@ -47,7 +47,7 @@ of the VPM too. The ERG, for example, now includes in its semi.vpm:
 This section has to precede all variable property mappings (see below)
 in the file. To make VPM-based variable type mapping replace
 determine-variable-type(), it is necessary to further set a new MRS
-global (typically in mrsglobals.lsp):
+global (typically in the file mrsglobals.lsp):
 
       (setf *variable-type-mapping* :semi)
 
@@ -55,7 +55,7 @@ With the variable type correspondences as part of the VPM, the grammar
 no longer needs to provide MRS globals \*event-type\* et al. Note,
 however, that (just like in the original LKB machinery) VPM-based
 variable type mapping is at present only applied in forward direction
-(see comments in vpm.lsp', generate.lsp, and transfer.lsp\` for the
+(see comments in vpm.lsp, generate.lsp, and transfer.lsp for the
 remaining issues that require LKB backwards compatibility in this
 respect).
 
