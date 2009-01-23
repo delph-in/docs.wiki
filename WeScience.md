@@ -36,7 +36,7 @@ forthcoming release\] of the ERG will include a sub-set of the WeScience
 Corpus in treebanked form; this release is planned for general
 availability by the end of January 2009.
 
-# Retrieving the Corpus and Treebank
+# Obtaining the Corpus and Treebank
 
 As of early 2009, the WeScience Corpus has been released in three
 versions. Revisions 0.1 and 0.2 were purely internal releases and are
@@ -68,3 +68,5 @@ Regarding availability of the first release of the WeScience Treebank,
 please watch this space (or the \[<http://www.delph-in.net> DELPH-IN\]
 \[<http://lists.delph-in.net> mailing lists\]) for an imminent
 announcement.
+
+# Acknowledgements
