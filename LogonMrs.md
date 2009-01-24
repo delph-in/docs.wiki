@@ -33,6 +33,6 @@ the LOGON documentation upon project completion.
 
 # Computational Support
 
--   [LogonVpm](LogonVpm) --- Variable Property Mapping: this is used to
+-   [RmrsVpm](RmrsVpm) --- Variable Property Mapping: this is used to
     convert the language internal mapping of properties to the SEM-I and
     back again.
