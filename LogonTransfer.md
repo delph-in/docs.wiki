@@ -155,7 +155,7 @@ this:
 
 The most likely cause is types in the MRS being read that aren't in the
 feature structure of the grammar used to generate. You need to transfer
-them or delete them using the \[wiki:[LogonVpm](LogonVpm) VPM\].
+them or delete them using the \[wiki:[RmrsVpm](RmrsVpm) VPM\].
 
 ## To ensure something is a noun
 
