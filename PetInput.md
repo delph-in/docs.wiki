@@ -27,10 +27,8 @@ trying to handle contracted auxiliaries in (what in the 1990s seemed
 like) the proper manner.
 
 Punctuation characters, as specified in the settings file are ignored by
-PET (removed from the input chart) for pure, textual input.
-
-Here is an example of the punctuation characters found in
-pet/japanese.set:
+PET (removed from the input chart) for pure, textual input. Here is an
+example of the punctuation characters found in pet/japanese.set:
 
       punctuation-characters := "\"!&'()*+,-−./;<=>?@[\]^_`{|}~。？…．，　○●◎＊".
 
@@ -76,10 +74,10 @@ An input in this form can be processed by PET as follows:
       cheap -yy -packing -verbose=4 -mrs \
         -chart-mapping -default-les=all english.grm < pet/sample.pet
 
-where -yy (a shorthand for -tok=yy) turns on YY partial chart input mode
-and we request ambiguity packing (which is always a good idea), some
-verbosity of tracing, and the output of MRSs. The additional options
-enable chart mapping (see
+where -yy (a shorthand for -tok=yy) turns on YY partial chart input
+mode, and we request ambiguity packing (which is always a good idea),
+some verbosity of tracing, and the output of MRSs. The additional
+options enable chart mapping (see
 \[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
 Adolphs, et al. (2008)\]) and turn the unknown word machinery into 2008
 mode (see the section *Unknown Word Handling* below). Note that these
