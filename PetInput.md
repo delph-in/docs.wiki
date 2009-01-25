@@ -1,5 +1,3 @@
-[TableOfContents](/TableOfContents)
-
 # Overview
 
 This page discusses available input formats to the PET parser cheap,
@@ -7,7 +5,9 @@ where the order of presentation is largely reflects historical order of
 PET development, but also corresponds to increasing complexity (and,
 thus, control of system behavior).
 
-## Punctuation
+[TableOfContents](/TableOfContents)
+
+# Textual, Line-Oriented Input
 
 Punctuation characters, as specified in the settings file are ignored by
 PET (removed from the input chart) for pure, textual input.
@@ -18,14 +18,13 @@ pet/japanese.set:
       punctuation-characters := "\"!&'()*+,-−./;<=>?@[\]^_`{|}~。？…．，　○●◎＊".
 
 Note that punctuation-characters are defined separately for the LKB
-(typically in lkb/globals.lsp).
+(typically in lkb/globals.lsp) and that, in recent years, grammars are
+moving towards inclusion of punctuation marks in the syntactic analysis.
 
 Punctuation characters are not removed from the other input modes (YY
 mode, PET Input Char, or MAF). Rather, in these modes they should be
 removed (or treated otherwise, as appropriate) by the preprocessor that
-creates the YY/PIC/MAF token lattice.
-
-# Line-Oriented Input
+created the token lattice (in whatever syntax) provided to PET.
 
 # YY Input Mode
 
@@ -38,13 +37,12 @@ POS tags on input tokens to enable (better) unknown word handling, and
 generally feeding a word graph (as, for example, obtained from a speech
 recognizer) into the parser.
 
-There are at least three existing descriptions of YY input mode that we
-should merge into one for this page. Here is mine (oe, 06/10/04).
-
-In this example, the words are shown on separate lines for clarity. In
-the actual input given to PET, all YY tokens must appear as a single
-line (terminated by newline), as each line of input is processed as a
-separate utterance.
+Following is a discussion of the YY
+\[<http://svn.delph-in.net/erg/trunk/pet/sample.yy> input example\]
+provided with the ERG (as of early 2009). In this example, the words are
+shown on separate lines for clarity. In the actual input given to PET,
+all YY tokens must appear as a single line (terminated by newline), as
+each line of input is processed as a separate utterance.
 
       (42, 0, 1, <0:11>, 1, "Tokenization", 0, "null", "NNP" 0.7677 "NN" 0.2323)
       (43, 1, 2, <12:12>, 1, ",", 0, "null", "," 1.0000)
@@ -56,32 +54,75 @@ separate utterance.
       (49, 7, 8, <45:57>, 1, "oe@ifi.uio.no", 0, "null", "NN" 0.7342 "JJ" 0.2096)
       (50, 8, 9, <58:58>, 1, ".", 0, "null", "." 1.0000)
 
-This can be fed into PET as follows:
+An input in this form can be processed by PET as follows:
 
-    cat corpus.yy | cheap -yy -packing -verbose=4 -default-les english.grm 
+      cat sample.yy | cheap -yy -packing -verbose=4 -mrs -chart-mapping -default-les=all english.grm 
 
-where -yy or -tok=yy turns on the partial chart input mode, we virtually
-always use packing nowadays, we want some verbosity of output, and we
-enable the use of default lexical entries for unknown tokens.
+where -yy (a shorthand for -tok=yy) turns on YY partial chart input mode
+and we request ambiguity packing (which is always a good idea), some
+verbosity of tracing, and the output of MRSs. The additional options
+enable chart mapping (see
+\[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
+Adolphs, et al. (2008)\]) and turn the unknown word machinery into 2008
+mode (see the section *Unknown Word Handling* below). Note that these
+options, as of early 2009, are only supported in the so-called *chart
+mapping* \[<https://pet.opendfki.de/repos/pet/branches/cm> branch\] of
+the PET code base (corresponding pre-compiled binaries are available in
+the LOGON tree; see the [LogonTop](LogonTop) page).
 
 Each token in the above example has the following format:
 
 -   (*id*, *start*, *end*, \[*link*,\] *path*<sup>+</sup>, *form*
-    \[*surface*\], *ipos*, *irule*<sup>+</sup>\[, {*pos*
+    \[*surface*\], *ipos*, *lrule*<sup>+</sup>\[, {*pos*
     *p*}<sup>+</sup>\])
 
-i.e. each token has a unique identifier and start and end vertex. We
-will ignore the *path* component for our purposes (membership in one or
-more paths through a word lattice). Form is what we use for lexical
-look-up (surface provides the original surface form in case there was
-some normalization already, e.g. "EmailErsatz" "oe@yy.com"). We will
-ignore *ipos* and *irule*, in turn, since we leave morphological
-analysis to PET. The rest is a sequence of tag plus probability pairs.
-We used to include the probabilities in parse ranking; these days they
-are plain ignored. It is legitimate to have multiple tokens for a
-position, or tokens spanning multiple positions.
+i.e. each token has a unique *id*entifier and *start* and *end* vertex.
+Optionally, tokens can be annotated with a surface *link*, an indication
+of underlying string positions in the original document; currently (as
+of January 2009), *link* information is only supported as character
+positions, in the format &lt;*from*:*to*&gt; (but in principle, *link*
+could have other forms, with *from* and *to* being arbitrary strings,
+e.g. stand-off pointers in whatever underlying markup). We will ignore
+the *path* component (membership in one or more paths through a word
+lattice) for our purposes.
 
-## Guessing Unknown Word Lexical Types from the input POS
+The actual token string is provided by the *form* field, and this is
+what PET uses for morphological analysis and lexical look-up. In case
+the *form* does not correspond to the original string in the document,
+e.g. because there was some textual normalization prior to creation of
+YY tokens already, the optional *surface* field can be used to record
+the original string. Until early 2009, the ERG had inherited a mechanism
+called *ersatzing* where a set of regular expressions were applied prior
+to parsing, associating for example a *form* value of EmailErsatz with a
+*surface* value of oe@yy.com. In the newer, chart mapping universe, the
+ERG no longer makes use of this facility and instead makes it a policy
+to never 'mess' with the actual token string (but use other token
+properties instead).
+
+YY mode can be used in two variants regarding morphological analysis.
+Our example above leaves morphological analysis to PET, i.e. using the
+lexical rules and orthographemic annotation provided by the grammar.
+This built-in morphology mode is activated by an *lrules* value of
+"null", and the *ipos* field is ignored (but still has to be given,
+conventionally as 0). Another option is to provide information about
+morphological segmentation as part of the input tokens, in which case
+*ipos* specifies the position to which orthographemic rules apply, and
+one or more *lrule* values (as strings) name lexical rules provided by
+the grammar.
+
+Finally, each token can be annotated with an optional sequence of tag
+plus probability pairs. The ERG, for example, includes a set of
+underspecified *generic* lexical entries which can be activated on the
+basis of PoS information, obtained for example from running a PoS tagger
+prior to parsing. We used to include the probabilities in (heuristic)
+parse ranking, but since sometime in 2002 (when MaxEnt parse selection
+became available in PET) they are just ignored.
+
+YY input mode supports a genuine token lattice, i.e. It is legitimate to
+have multiple tokens for an input position, or tokens spanning multiple
+positions.
+
+# Unknown Word Handling
 
 if you look at pet/english.set in the ERG distribution, you will find
 some settings that determine the treatment of unknown words:
@@ -121,13 +162,6 @@ this case, $genericname does not allow combination with a specifier,
 hence the above still fails to parse. changing its tag to NN or NN1 we
 get nine readings, the first of which looks plausible.
 
-As of December 2006, the following lines need to be added to the
-gen-lex.tdl file in the erg grammar and then compile the grammar again
-(the generic\_mass\_count\_noun rule is missing):
-
-      generic_mass_count_noun := n_-_mc-unk_le &
-        [ STEM < *top* > ].
-
 # Pet Input Chart (XML Input)
 
 XML input mode is very similar to YY input mode. It allows you to
@@ -142,14 +176,15 @@ tokens. It also allows to specify modifications to feature structures
 (coming from lexicon entries.
 
 It is called with -tok=pic\_counts and can be used in combination with
--default-les to trigger unknown words with POS tags, like in YY mode.
+-default-les to trigger unknown words with POS tags, much like in YY
+mode.
 
 ## Examples
 
 A typical way of calling it, with xml input and the best ranked xml rmrs
 output) would be:
 
-    cat input.xml | cheap -tok=pic_counts -default-les -packing -mrs=rmrx -results=1 grammar.grm
+      cat input.xml | cheap -tok=pic_counts -default-les -packing -mrs=rmrx -results=1 grammar.grm
 
 A simple example input is given below:
 
