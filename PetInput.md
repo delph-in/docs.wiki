@@ -177,8 +177,6 @@ This mapping can be provided by the posmapping declaration in one of the
 settings files, for example (from older versions of the ERG):
 
       posmapping := 
-        UpperAndLowerCase $genericname
-        UpperAndLowerCaseInitial $genericname
         JJ $generic_adj
         JJR $generic_adj_compar
         JJS $generic_adj_superl
