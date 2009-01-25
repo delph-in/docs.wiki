@@ -8,6 +8,13 @@ XML-based input formats have been developed. Please see the
 [PetInputChart](PetInputChart) and [SmafTop](SmafTop) pages for
 alternative, lattice-based XML input modes.
 
+This page was predominantly authored by [StephanOepen](StephanOepen),
+who is its current maintainer. Please do not make substantial changes
+unless you (a) are quite certain of the technical correctness of your
+revisions and (b) believe strongly that your changes are compatible with
+the general design aqnd recommended use patterns for PET input
+processing and this page.
+
 # Textual, Line-Oriented Input
 
 By default, cheap expects plain text input, one sentence (or, more
@@ -133,7 +140,7 @@ YY input mode supports a genuine token lattice, i.e. it is legitimate to
 have multiple tokens for an input position, or tokens spanning multiple
 positions.
 
-# Unknown Word Handling
+# Unknown Word Handling: Basics
 
 As of early 2009, there are two modes of detecting and handling unknown
 words, i.e. input tokens for which no *native* lexical entry is
@@ -142,7 +149,11 @@ so-called *generic* lexical entries. In a nutshell, these entries are
 instantiated for *gaps* in the lexical chart, i.e. input positions for
 which no native entries were found. The variation in different modes of
 unknown word handling relates to (a) how lexical gaps are detected and
-(b) the selection of which generic entries to instantiate.
+(b) the selection of which generic entries to instantiate. For historic
+reasons, we document the older unknown word handling mode first,
+pointing out its limitations along the way. The newer, cleaner, and more
+flexible approach to unknown word handling is summarized in section
+*Unknown Word Handling and Chart Mapping* below.
 
 Unknown word handling is activated by the command-line option
 -default-les. For this option to take effect, the grammar has to provide
@@ -168,13 +179,13 @@ token(s). With inputs exhibiting a non-trivial proportion of unknown
 words, this approach can lead to massive lexical and syntactic ambiguity
 and, in the worst case, may be computationally intractable.
 
-Between around 2002 and 2008, the ERG has had the ability of using an
-external PoS tagger to selectively activate generic entries; this mode
-of operation assumes that input tokens are decorated with one or more
-PoS tags (as in our example above), and that the grammar provides a
-mapping from PoS tags to the identifiers of generic lexical entries.
-This mapping can be provided by the posmapping declaration in one of the
-settings files, for example (from older versions of the ERG):
+Since around 2002 the ERG has had the ability of using an external PoS
+tagger to selectively activate generic entries; this mode of operation
+assumes that input tokens are decorated with one or more PoS tags (as in
+our example above), and that the grammar provides a mapping from PoS
+tags to the identifiers of generic lexical entries. This mapping can be
+provided by the posmapping declaration in one of the settings files, for
+example (from older versions of the ERG):
 
       posmapping := 
         JJ $generic_adj
@@ -254,6 +265,42 @@ revisions:
         basic_pronoun_word NNP
       .
       |#
+
+# Unknown Word Handling and Chart Mapping
+
+The approach to unknown word handling sketched above has several
+undesirable properties (that we discovered through the years).
+
+First, the method of detecting lexical gaps right after lexical look-up
+and activating generic entries only in chart positions with *apparent*
+gaps is failure-prone under two conditions: first, lexical look-up is
+performed on the basis of stems that were *hypothesized* after the first
+phase of orthographemic processing (i.e. morphological analysis). In
+this phase, an input token UPS will be analyzed as the candidate stem
+up, combined with either the nominal plural, or the verbal present
+tense, third person singular inflectional rules. If we assumed that the
+grammar contained only the prepositional lexical entry for up, then both
+morphological analyses should actually be considered lexical gaps—in
+lexical parsing, the inflectional rules will ultimately fail to apply to
+the preposition. If we were to assume, on the other hand, that the
+grammar contained a verbal stem up, then there is no lexical gap in a
+technical sense. However, there may still be *incomplete* lexical
+coverage, where instead of the present tense verb form, we would rather
+require a (generic) proper name to parse successfully. The original
+approach to unknown words in PET has no satisfactory way of addressing
+either problem.
+
+For these reasons, the order and nature of lexical processing have been
+re-worked in the so-called *chart mapping* parsing mode for cheap.
+\[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
+Adolphs, et al. (2008)\] discuss this approach more generally, but in a
+nutshell this mode defers gap detection and the decision on which
+generics to use until *after* lexical processing is complete, i.e. the
+application of lexical rules has reached a fix-point. This universe is
+activated by the command-line option -default-les=all and should
+typically be combined with -chart-mapping. In this mode, the processing
+of *native* lexical entries is unchanged, but generics are treated
+differently: for each input token, *all* generics are always activated.
 
 # History and Alternate Lattice-Based Input Modes
 
