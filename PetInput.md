@@ -252,7 +252,6 @@ revisions:
       ;;; all generic lexical entries activated (modulo the filter described above),
       ;;; even for input tokens that were found in the native lexicon.
       ;;;
-      #|
       pos-completion.
       type-to-pos :=
         basic_noun_word NN
@@ -262,7 +261,6 @@ revisions:
         basic_pronoun_word NNS
         basic_pronoun_word NNP
       .
-      |#
 
 # Unknown Word Handling and Chart Mapping
 
@@ -310,12 +308,12 @@ the example given from the ERG, use YY 2.0, a conservative,
 backwards-compatible extension made in January 2009. Compared to YY 1.0,
 only the optional *link* field was added, i.e. the ability to provide
 information about external surface positions. It appears, however, that
-the PET-internal treatment of YY input tokens was changed in a (in
-principle) non-backwards-compatible way sometime around the years 2003
-or 2004, where the *start* and *end* files (in YY 1.0) format were
-re-interpreted as *external* surface links, viz. character
-positions—much like the new *from* and *to* values in the YY 2.0
-extension. No real damage was observed from this change (because
+the PET-internal treatment of YY input tokens was changed in a
+(theoretically, at least) non-backwards-compatible manner sometime
+around the years 2003 or 2004, when the *start* and *end* fields (in YY
+1.0) format were re-interpreted as *external* surface links, viz.
+character positions—much like the new *from* and *to* values in the YY
+2.0 extension. No real damage was observed from this change (because
 interpreting chart vertices as character positions, and later
 re-computing chart vertices from the resulting lattice topology should
 usually arrive at an identical lattice), but as of early 2009, it is
