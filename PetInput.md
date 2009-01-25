@@ -1,11 +1,23 @@
 # Overview
 
-This page discusses available input formats to the PET parser cheap,
-where the order of presentation is largely reflects historical order of
-PET development, but also corresponds to increasing complexity (and,
-thus, control of system behavior).
+This page discusses some of the available input formats to the PET
+parser cheap, viz. 'pure' textual input and the so-called YY mode for
+lattice-based input. These two modes of giving input to the parser are
+the most traditional ones, but in more recent developments, additional
+XML-based input formats have been developed. Please see the
+[PetInputChart](PetInputChart) and [SmafTop](SmafTop) pages for
+alternative, lattice-based XML input modes.
 
 # Textual, Line-Oriented Input
+
+By default, cheap expects plain text input, one sentence (or, more
+generally, utterance) per line. The parser applies a very simple-minded
+tokenizer, breaking the input string into tokens at all occurences of
+whitespace. There are a few quirks and configuration options for this
+input mode, e.g. the ability to convert LaTeX-style accented characters
+into UniCode characters, or the historic, so-called LinGO tokenizer,
+trying to handle contracted auxiliaries in (what in the 1990s seemed
+like) the proper manner.
 
 Punctuation characters, as specified in the settings file are ignored by
 PET (removed from the input chart) for pure, textual input.
@@ -20,7 +32,7 @@ Note that punctuation-characters are defined separately for the LKB
 moving towards inclusion of punctuation marks in the syntactic analysis.
 
 Punctuation characters are not removed from the other input modes (YY
-mode, PET Input Char, or MAF). Rather, in these modes they should be
+mode, PET Input Chart, or MAF). Rather, in these modes they should be
 removed (or treated otherwise, as appropriate) by the preprocessor that
 created the token lattice (in whatever syntax) provided to PET.
 
@@ -54,7 +66,8 @@ each line of input is processed as a separate utterance.
 
 An input in this form can be processed by PET as follows:
 
-      cat sample.yy | cheap -yy -packing -verbose=4 -mrs -chart-mapping -default-les=all english.grm 
+      cheap -yy -packing -verbose=4 -mrs \
+        -chart-mapping -default-les=all english.grm < pet/sample.pet
 
 where -yy (a shorthand for -tok=yy) turns on YY partial chart input mode
 and we request ambiguity packing (which is always a good idea), some
@@ -116,49 +129,133 @@ prior to parsing. We used to include the probabilities in (heuristic)
 parse ranking, but since sometime in 2002 (when MaxEnt parse selection
 became available in PET) they are just ignored.
 
-YY input mode supports a genuine token lattice, i.e. It is legitimate to
+YY input mode supports a genuine token lattice, i.e. it is legitimate to
 have multiple tokens for an input position, or tokens spanning multiple
 positions.
 
 # Unknown Word Handling
 
-if you look at pet/english.set in the ERG distribution, you will find
-some settings that determine the treatment of unknown words:
+As of early 2009, there are two modes of detecting and handling unknown
+words, i.e. input tokens for which no *native* lexical entry is
+available. Common to both modes is their use of underspecified,
+so-called *generic* lexical entries. In a nutshell, these entries are
+instantiated for *gaps* in the lexical chart, i.e. input positions for
+which no native entries were found. The variation in different modes of
+unknown word handling relates to (a) how lexical gaps are detected and
+(b) the selection of which generic entries to instantiate.
 
-    posmapping :=
-      UpperAndLowerCase $genericname
-      UpperAndLowerCaseInitial $genericname
-      JJ $generic_adj
-      JJR $generic_adj_compar
-      JJS $generic_adj_superl
-      NN $generic_mass_count_noun
-      NNS $generic_pl_noun
-      NNPS $generic_pl_noun
-      NNP $genericname
-      FW $generic_mass_noun
-      RB $generic_adverb
-      VB $generic_trans_verb_bse
-      VBD $generic_trans_verb_past
-      VBG $generic_trans_verb_prp
-      VBN $generic_trans_verb_psp
-      VBP $generic_trans_verb_presn3sg
-      VBZ $generic_trans_verb_pres3sg
-    .
+Unknown word handling is activated by the command-line option
+-default-les. For this option to take effect, the grammar has to provide
+one or more lexical entries marked as generic, by means of their TDL
+status value. For example, the ERG includes the following declartions
+(in pet/common.set):
 
-which determines what happens for unknown words, i.e. tokens whose form
-is not found in the native lexicon. the top part of the mapping (which
-is commented out in the current release version) is for PTB tags, the
-lower part for CLAWS tags.
+      generic-lexentry-status-values := generic-lex-entry.
 
-i suspect both the mapping and constraints on generic entries will need
-some fine-tuning. consider our initial example: FAQ is not in the ERG
-lexicon. RASP (wrongly, i think) tags it as a proper noun, thus we use
-the $genericname lexical entry. when dan did these generic entries, we
-did not have a tagger (i.e. always threw in all of them), hence he made
-these entries fairly constrained with respect to their combinatorics: in
-this case, $genericname does not allow combination with a specifier,
-hence the above still fails to parse. changing its tag to NN or NN1 we
-get nine readings, the first of which looks plausible.
+Actual generic entries are defined in the ERG file
+\[<http://svn.delph-in.net/erg/trunk/gle.tdl>\], which is loaded (in the
+top-level grammar file english.tdl) as follows:
+
+      :begin :instance :status generic-lex-entry.
+      :include "gle".
+      :end :instance.
+
+Turning on -default-les without additional settings, for each lexical
+gap *all* generic entries will be activated; in other words, there is no
+control over which entries are used at each gap position, and it is left
+to the larger syntactic context to determine the category of the unknown
+token(s). With inputs exhibiting a non-trivial proportion of unknown
+words, this approach can lead to massive lexical and syntactic ambiguity
+and, in the worst case, may be computationally intractable.
+
+Between around 2002 and 2008, the ERG has had the ability of using an
+external PoS tagger to selectively activate generic entries; this mode
+of operation assumes that input tokens are decorated with one or more
+PoS tags (as in our example above), and that the grammar provides a
+mapping from PoS tags to the identifiers of generic lexical entries.
+This mapping can be provided by the posmapping declaration in one of the
+settings files, for example (from older versions of the ERG):
+
+      posmapping := 
+        UpperAndLowerCase $genericname
+        UpperAndLowerCaseInitial $genericname
+        JJ $generic_adj
+        JJR $generic_adj_compar
+        JJS $generic_adj_superl
+        CD $generic_number
+        NN $generic_mass_count_noun
+        NNS $generic_pl_noun
+        NNPS $generic_pl_noun
+        NNP $genericname
+        FW $generic_mass_noun
+        RB $generic_adverb
+        VB $generic_trans_verb_bse
+        VBD $generic_trans_verb_past
+        VBG $generic_trans_verb_prp
+        VBN $generic_trans_verb_psp
+        VBP $generic_trans_verb_presn3sg
+        VBZ $generic_trans_verb_pres3sg
+      .
+
+To further constrain the postulation of generic lexical entries, cheap
+provides two optional filtering mechanisms (both somewhat ad-hoc). The
+first of these can be used to impose suffix constraints on the actual
+token string giving rise to a generic lexical entry. For example (again
+from older ERG revisions):
+
+      generic-le-suffixes := 
+        $generic_trans_verb_pres3sg "S" 
+        $generic_trans_verb_past "ED" 
+        $generic_trans_verb_psp "ED" 
+        $generic_trans_verb_prp "ING" 
+        $generic_pl_noun "S"
+      .
+
+But this approach interoperates poorly with the ERG treatment of
+punctuation (as pseudo-affixes), which was introduced sometime around
+2005.
+
+Another configuration mechanism can be used to let PoS tags *augment*
+native lexical entries, i.e. attempting to address incomplete lexical
+coverage, say a use of the word *bus* as a verb, but assuming the native
+lexicon only provides a nominal reading. However, seeing that recent
+developments have made this configuration obsolete too (where it was
+never really used in production anyway), it shall suffice to 'document'
+it by means of the comments from the file pet/common.set in earlier ERG
+revisions:
+
+      ;;;
+      ;;; the setting `pos-completion' enables an additional mechanism to do with
+      ;;; processing of generic lexical entrie: whenever we receive POS information
+      ;;; as part of the input, we check to see whether the built-in lexical entries
+      ;;; suffice to satisfy the POS annotations: each lexical entry retrieved for an
+      ;;; input token 
+      ;;;
+      ;;;   <string, pos_1, pos_2, pos_3> 
+      ;;;
+      ;;; is mapped to an application-specific POS tag, using the `type-to-pos' map,
+      ;;; and checking the type of each lexical entry for subsumption against the
+      ;;; left-hand side of each `type-to-pos' rule.  some or all POS annotations
+      ;;; from the input may be `satisfied' under this mapping by built-in lexical
+      ;;; entries, e.g. for the example above, there may be lexical entries whose
+      ;;; type maps to `pos_1' and `pos_3'; unless all POS annotations are satisfied
+      ;;; after all built-in lexical entries have been processed, the remaining POS
+      ;;; categories are processed by the regular `posmapping' look-up.  note that,
+      ;;; as a side effect, an empty `type-to-pos' map will always result in having
+      ;;; all generic lexical entries activated (modulo the filter described above),
+      ;;; even for input tokens that were found in the native lexicon.
+      ;;;
+      #|
+      pos-completion.
+      type-to-pos :=
+        basic_noun_word NN
+        basic_noun_word NNS
+        basic_noun_word NNP
+        basic_pronoun_word NN
+        basic_pronoun_word NNS
+        basic_pronoun_word NNP
+      .
+      |#
 
 # History and Alternate Lattice-Based Input Modes
 
@@ -168,8 +265,19 @@ version that is no longer supported. Since 2001, YY 1.0 has been in
 active use and is still fully supported. The format described above, and
 the example given from the ERG, use YY 2.0, a conservative,
 backwards-compatible extension made in January 2009. Compared to YY 1.0,
-only the optional *link* field is new, i.e. the ability to provide
-information about external surface positions.
+only the optional *link* field was added, i.e. the ability to provide
+information about external surface positions. It appears, however, that
+the PET-internal treatment of YY input tokens was changed in a (in
+principle) non-backwards-compatible way sometime around the years 2003
+or 2004, where the *start* and *end* files (in YY 1.0) format were
+re-interpreted as *external* surface links, viz. character
+positions—much like the new *from* and *to* values in the YY 2.0
+extension. No real damage was observed from this change (because
+interpreting chart vertices as character positions, and later
+re-computing chart vertices from the resulting lattice topology should
+usually arrive at an identical lattice), but as of early 2009, it is
+recommend to adapt external providers of YY input to PET to the richer
+YY 2.0 format.
 
 Alternate, lattice-based input modes are available using XML markup to
 encode the parser input. See the [PetInputChart](PetInputChart) and
