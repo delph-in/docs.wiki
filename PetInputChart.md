@@ -5,8 +5,6 @@ Chart* (PIC) input mode for the cheap parser. PIC is an XML-based
 generalization of the older YY input mode (see the [PetInput](PetInput)
 page for background).
 
-# Pet Input Chart (XML Input)
-
 XML input mode is very similar to YY input mode. It allows you to
 specify only simple tokens that get analysed internally by \\cheap or to
 put all kinds of preprocessing information \\cheap can handle into the
@@ -22,7 +20,7 @@ It is called with -tok=pic\_counts and can be used in combination with
 -default-les to trigger unknown words with POS tags, much like in YY
 mode.
 
-## Examples
+# Examples
 
 A typical way of calling it, with xml input and the best ranked xml rmrs
 output) would be:
@@ -161,7 +159,7 @@ reading of XML from standard input. The end of the data is marked by an
 empty line (two consecutive newline characters), therefore, the data
 itself, including an eventually given DTD, may not contain empty lines.
 
-## PIC (pet-input-chart) DTD
+# PIC (pet-input-chart) DTD
 
 This is the pic.dtd from the \[wiki:[HeartofgoldTop](HeartofgoldTop)
 Heart of Gold\].
@@ -217,7 +215,7 @@ Heart of Gold\].
       <!ELEMENT ref  EMPTY >
       <!ATTLIST ref      dtr IDREF   #REQUIRED >
 
-## Encoding issues
+# Encoding issues
 
 By default the XML parser used with cheap (libxerces) can handle
 iso-8859-1 and utf-8. To get other encodings, such as euc-jp, you need
