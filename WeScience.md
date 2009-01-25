@@ -4,7 +4,7 @@ The WeScience initiative is an on-going effort to provide resources that
 may facilitate eScience-like research in our own field, i.e.
 Computational Linguistics. Some of the motivating ideas and goals are
 sketched by \[<http://www.delph-in.net/wescience/tlt09.pdf> Ytrestøl,
-Oepen, & Flickinger (2009)\]. WeScience, in its early stages of 2008 and
+Flickinger, & Oepen (2009)\]. WeScience, in its early stages of 2008 and
 2009, is a semi-formal collaboration between the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\], the \[<http://lingo.stanford.edu/> Center for the Study of
