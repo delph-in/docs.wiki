@@ -9,32 +9,21 @@ thus, control of system behavior).
 
 ## Punctuation
 
-punctuation-characters, found in grammar.set are ignored by PET (removed
-from the input chart) for line-oriented input.
+Punctuation characters, as specified in the settings file are ignored by
+PET (removed from the input chart) for pure, textual input.
 
-An example of the punctuation-characters found in pet/japanese.set.
+Here is an example of the punctuation characters found in
+pet/japanese.set:
 
-    punctuation-characters := "\"!&'()*+,-−./;<=>?@[\]^_`{|}~。？…．，　○●◎＊".
+      punctuation-characters := "\"!&'()*+,-−./;<=>?@[\]^_`{|}~。？…．，　○●◎＊".
 
-Note that punctuation-characters are defined separately for the LKB (in
-lkb/globals.lsp):
+Note that punctuation-characters are defined separately for the LKB
+(typically in lkb/globals.lsp).
 
-    (defparameter *punctuation-characters*
-      (append
-       '(#\space #\! #\" #\& #\' #\(
-         #\) #\* #\+ #\, #\- #\. #\/ #\;
-         #\< #\= #\> #\? #\@ #\[ #\\ #\] #\^
-         #\_ #\` #\{ #\| #\} #\~)
-       #+:ics
-       '(#\ideographic_full_stop #\fullwidth_question_mark 
-         #\horizontal_ellipsis #\fullwidth_full_stop
-         #\fullwidth_exclamation_mark #\black_circle
-         #\fullwidth_comma #\ideographic_space
-         #\katakana_middle_dot #\white_circle)))
-
-They are not removed from the other input modes (yy-mode,
-pet-input-chart or MAF). They should be removed by the preprocessor that
-creates the YY/PIC/MAF if they are not needed.
+Punctuation characters are not removed from the other input modes (YY
+mode, PET Input Char, or MAF). Rather, in these modes they should be
+removed (or treated otherwise, as appropriate) by the preprocessor that
+creates the YY/PIC/MAF token lattice.
 
 # Line-Oriented Input
 
@@ -53,24 +42,19 @@ There are at least three existing descriptions of YY input mode that we
 should merge into one for this page. Here is mine (oe, 06/10/04).
 
 In this example, the words are shown on separate lines for clarity. In
-the actual input, each line is a separate utterance, so **the words must
-all be on the same line with a trailing carriage return at the end of
-the utterance**.
+the actual input given to PET, all YY tokens must appear as a single
+line (terminated by newline), as each line of input is processed as a
+separate utterance.
 
-      (42, 0, 1, 1, "This" "This", 0, "null", "DD1" 1.00)
-      (43, 1, 2, 1, "FAQ" "FAQ", 0, "null", "NP1" 1.00)
-      (44, 2, 3, 1, "will" "will", 0, "null", "VM" 1.00)
-      (45, 3, 4, 1, "concentrate" "concentrate", 0, "null", "VV0" 1.00)
-      (46, 4, 5, 1, "on" "on", 0, "null", "II" 1.00)
-      (47, 5, 6, 1, "the" "the", 0, "null", "AT" 1.00)
-      (48, 6, 7, 1, "wireless" "wireless", 0, "null", "JJ" 1.00)
-      (49, 7, 8, 1, "systems" "systems", 0, "null", "NN2" 1.00)
-      (50, 8, 9, 1, "used" "used", 0, "null", "VVN" 1.00)
-      (51, 9, 10, 1, "in" "in", 0, "null", "II" 1.00)
-      (52, 10, 11, 1, "the" "the", 0, "null", "AT" 1.00)
-      (53, 11, 12, 1, "United" "United", 0, "null", "JJ" 1.00)
-      (54, 12, 13, 1, "States" "States", 0, "null", "NN2" 1.00)
-      (55, 13, 14, 1, "." ".", 0, "null", "." 1.00)
+      (42, 0, 1, <0:11>, 1, "Tokenization", 0, "null", "NNP" 0.7677 "NN" 0.2323)
+      (43, 1, 2, <12:12>, 1, ",", 0, "null", "," 1.0000)
+      (44, 2, 3, <14:14>, 1, "a", 0, "null", "DT" 1.0000)
+      (45, 3, 4, <16:26>, 1, "non-trivial", 0, "null", "JJ" 1.0000)
+      (46, 4, 5, <28:35>, 1, "exercise", 0, "null", "NN" 0.9887 "VB" 0.0113)
+      (47, 5, 6, <36:36>, 1, ",", 0, "null", "," 1.0000)
+      (48, 6, 7, <38:43>, 1, "bazed", 0, "null", "VBD" 0.5975 "VBN" 0.4025)
+      (49, 7, 8, <45:57>, 1, "oe@ifi.uio.no", 0, "null", "NN" 0.7342 "JJ" 0.2096)
+      (50, 8, 9, <58:58>, 1, ".", 0, "null", "." 1.0000)
 
 This can be fed into PET as follows:
 
