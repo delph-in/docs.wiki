@@ -66,8 +66,9 @@ enable the use of default lexical entries for unknown tokens.
 
 Each token in the above example has the following format:
 
--   (*id*, *start*, *end*, *path*<sup>+</sup>, *form* *surface*, *ipos*,
-    *irule*<sup>+</sup>, {*pos* *p*}<sup>+</sup>)
+-   (*id*, *start*, *end*, \[*link*,\] *path*<sup>+</sup>, *form*
+    \[*surface*\], *ipos*, *irule*<sup>+</sup>\[, {*pos*
+    *p*}<sup>+</sup>\])
 
 i.e. each token has a unique identifier and start and end vertex. We
 will ignore the *path* component for our purposes (membership in one or
