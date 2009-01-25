@@ -3,7 +3,10 @@
 This page provides an in-depth discussion of the so-called *PET Input
 Chart* (PIC) input mode for the cheap parser. PIC is an XML-based
 generalization of the older YY input mode (see the [PetInput](PetInput)
-page for background).
+page for background). However, PIC too has its limitations and issues,
+including its (apparent) incompatibility with the [itsdb](/itsdb)
+profiler, see below. Where YY input mode is sufficient, it may still be
+the most versatile and widely supported option.
 
 XML input mode is very similar to YY input mode. It allows you to
 specify only simple tokens that get analysed internally by \\cheap or to
