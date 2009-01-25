@@ -17,8 +17,8 @@ tokens. It also allows to specify modifications to feature structures
 (coming from lexicon entries.
 
 It is called with -tok=pic\_counts and can be used in combination with
--default-les to trigger unknown words with POS tags, much like in YY
-mode.
+-default-les (see the [PetInput](PetInput) page for details) to trigger
+unknown words with POS tags, much like in YY mode.
 
 # Examples
 
@@ -59,8 +59,12 @@ A simple example input is given below:
       </w>
      </pet-input-chart>
 
-\[note: the two empty lines at the end of the input file appear
-necessary when piping data into PET using the above command\]
+*Note:* the two empty lines at the end of the input file appear
+necessary when piping data into PET using the above command. This is
+possibly the reason why folks have not succeeded in recording PIC inputs
+in [itsdb](/itsdb) profiles and sending them to PET via the
+[itsdb](/itsdb) API: trailing newlines are truncated in this mode of
+operation. Someone should look into this more ...
 
 The input is broken up into tokens &lt;w&gt;...&lt;/w&gt;, which must
 have unique **id**s. Each token gives its start (cstart) and end (cend)
@@ -71,7 +75,7 @@ It also allows more detailed specifications (named entities, modified
 feature structures, ...).
 
 You can only enter a single pet-input-chart in a stream, and it must
-start with the xml declaration and finish with at least two empty lines.
+start with the XML declaration and finish with at least two empty lines.
 Alternatively, you can give the name of a file consisting of a single
 pet-input-chart, or a list of such filenames, one on each line.
 
