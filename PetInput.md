@@ -298,6 +298,8 @@ typically be combined with -chart-mapping. In this mode, the processing
 of *native* lexical entries is unchanged, but generics are treated
 differently: for each input token, *all* generics are always activated.
 
+# \[incr tsdb()\] Support
+
 # History and Alternate Lattice-Based Input Modes
 
 YY input mode was first developed in 2000 and has undergone three
