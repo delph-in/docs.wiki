@@ -28,7 +28,8 @@ like) the proper manner.
 
 Punctuation characters, as specified in the settings file are ignored by
 PET (removed from the input chart) for pure, textual input. Here is an
-example of the punctuation characters found in pet/japanese.set:
+example of the punctuation characters found in the JaCY file
+pet/japanese.set:
 
       punctuation-characters := "\"!&'()*+,-−./;<=>?@[\]^_`{|}~。？…．，　○●◎＊".
 
@@ -74,12 +75,12 @@ An input in this form can be processed by PET as follows:
       cheap -yy -packing -verbose=4 -mrs \
         -chart-mapping -default-les=all english.grm < pet/sample.pet
 
-where -yy (a shorthand for -tok=yy) turns on YY partial chart input
-mode, and we request ambiguity packing (which is always a good idea),
-some verbosity of tracing, and the output of MRSs. The additional
-options enable chart mapping (see
+Here -yy (a shorthand for -tok=yy) turns on YY partial chart input mode,
+and we request ambiguity packing (which is always a good idea), some
+verbosity of tracing, and the output of MRSs. The additional options
+enable chart mapping (see
 \[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
-Adolphs, et al. (2008)\]) and turn the unknown word machinery into 2008
+Adolphs, et al. (2008)\]) and turn the unknown word machinery into 2009
 mode (see the section *Unknown Word Handling* below). Note that these
 options, as of early 2009, are only supported in the so-called *chart
 mapping* \[<https://pet.opendfki.de/repos/pet/branches/cm> branch\] of
@@ -92,15 +93,15 @@ Each token in the above example has the following format:
     \[*surface*\], *ipos*, *lrule*<sup>+</sup>\[, {*pos*
     *p*}<sup>+</sup>\])
 
-i.e. each token has a unique *id*entifier and *start* and *end* vertex.
-Optionally, tokens can be annotated with a surface *link*, an indication
-of underlying string positions in the original document; currently (as
-of January 2009), *link* information is only supported as character
-positions, in the format &lt;*from*:*to*&gt; (but in principle, *link*
-could have other forms, with *from* and *to* being arbitrary strings,
-e.g. stand-off pointers in whatever underlying markup). We will ignore
-the *path* component (membership in one or more paths through a word
-lattice) for our purposes.
+In other words, each token has a unique *id*entifier and a *start* and
+*end* vertex. Optionally, tokens can be annotated with a surface *link*,
+an indication of underlying string positions in the original document;
+currently (as of January 2009), *link* information is only supported as
+character positions, in the format &lt;*from*:*to*&gt; (but in
+principle, *link* could have other forms, with *from* and *to* being
+arbitrary strings, e.g. stand-off pointers in whatever underlying
+markup). We will ignore the *path* component (membership in one or more
+paths through a word lattice) for our purposes.
 
 The actual token string is provided by the *form* field, and this is
 what PET uses for morphological analysis and lexical look-up. In case
