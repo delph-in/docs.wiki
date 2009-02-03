@@ -15,7 +15,8 @@ patterns for the REPP machinery, and the intentions of this page.
 
 Following are a few sample REPP rules, taken from the
 \[<http://svn.delph-in.net/erg/trunk/tokenizer.rpp> REPP tokenizer\] of
-the ERG.
+the ERG. Note that, for display purposes, we show space characters in
+REPP rules as the ▁ symbol (a lower one eighth bar).
 
       ;;
       ;; preprocessor rules versioning; auto-maintained upon SVN check-in.
@@ -26,7 +27,7 @@ the ERG.
       ;; tokenization pattern: after normalization, the string will be broken up at
       ;; each occurrence of this pattern; the pattern match itself is deleted.
       ;;
-      :[ \t]+
+      :[▁\t]+
 
       ;;
       ;; pad the full string with trailing and leading whitespace; makes matches for
@@ -34,7 +35,7 @@ the ERG.
       ;; and replace tabulators with a space.
       ;;
       !^(.+)$                                                       ▁\1▁
-      !  +                                                          ▁
+      !▁+                                                           ▁
       !\t                                                           ▁
 
 # REPP Syntax
