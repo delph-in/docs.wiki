@@ -33,9 +33,9 @@ the ERG.
       ;; word boundaries a little easier down the road; also, squash multiple spaces
       ;; and replace tabulators with a space.
       ;;
-      !^(.+)$                                                                \1 
-      !  +                                                           
-      !\t                                                            
+      !^(.+)$                                                       ▁\1▁
+      !  +                                                          ▁
+      !\t                                                           ▁
 
 # REPP Syntax
 
