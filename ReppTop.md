@@ -1,17 +1,41 @@
 # Overview
 
 This page discusses the *Regular Expression Pre-Processor* (REPP), a
-relatively simple finite-state device use to prepare textual input for
+relatively simple finite-state device used to prepare textual input for
 'deep' parsing (using DELPH-IN grammars).
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
-who is its current maintainer. Please do not make substantial changes
-unless you (a) are quite certain of the technical correctness of your
-revisions and (b) believe strongly that your changes are compatible with
-the general design aqnd recommended use patterns for the REPP machinery,
-and the intentions of this page.
+who is the original REPP designer and current maintainer. Please do not
+make substantial changes unless you (a) are quite certain of the
+technical correctness of your revisions and (b) believe strongly that
+your changes are compatible with the general design and recommended use
+patterns for the REPP machinery, and the intentions of this page.
 
 # An Example
+
+Following are a few sample REPP rules, taken from the
+\[<http://svn.delph-in.net/erg/trunk/tokenizer.rpp> REPP tokenizer\] of
+the ERG.
+
+      ;;
+      ;; preprocessor rules versioning; auto-maintained upon SVN check-in.
+      ;; 
+      @$Date: 2009-01-29 09:10:22 +0100 (tor, 29 jan 2009) $
+
+      ;;
+      ;; tokenization pattern: after normalization, the string will be broken up at
+      ;; each occurrence of this pattern; the pattern match itself is deleted.
+      ;;
+      :[ \t]+
+
+      ;;
+      ;; pad the full string with trailing and leading whitespace; makes matches for
+      ;; word boundaries a little easier down the road; also, squash multiple spaces
+      ;; and replace tabulators with a space.
+      ;;
+      !^(.+)$                                                                \1 
+      !  +                                                           
+      !\t                                                            
 
 # REPP Syntax
 
@@ -33,3 +57,12 @@ a limitation in the Embedded Common Lisp (ECL) system used in this
 integration, FSPP 2.0 support in PET has no support for international
 characters (aka UniCode). Since sometime in 2007, this line of
 development has been unsupported.
+
+In a sense, REPP can be viewed as FSPP 3.0, but we prefer coining a new
+name to emphasize the conceptual and technological revisions. REPP, in a
+sense, re-energizes some aspects of the FSPP design (which were not
+implemented at the time) and incorporates characterization from FSPP
+2.0. At the same time, REPP drops some earlier FSPP facilities, making a
+number of simplifying assumptions that reflect the intervening years of
+experience with the integration of 'deep' and 'shallow' processing
+approaches.
