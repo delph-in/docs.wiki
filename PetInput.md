@@ -296,9 +296,92 @@ application of lexical rules has reached a fix-point. This universe is
 activated by the command-line option -default-les=all and should
 typically be combined with -chart-mapping. In this mode, the processing
 of *native* lexical entries is unchanged, but generics are treated
-differently: for each input token, *all* generics are always activated.
+differently: for *each* input token, *all* generics are always
+activated. To *activate* a (generic) lexical entry, in this mode, means
+to unify the complete feature structure(s) of the underlying token(s)
+into a designated path (called the TOKENS path) of the lexical entry.
+This way, input tokens can be decorated with various properties, for
+example PoS information and a token *class* (ranging over, say,
+alphanumeric vs. numeric vs. various sub-types of named entities)
+property. The generic lexical entry designated for unknown singular
+nouns can thus be constrained to only be compatible with tokens that
+carry appropriate PoS tags, and an entry designated for email address
+can constrain its token class to the appropriate sub-type.
+
+Besides its shortcomings in lexical gap detection discussed above,
+another unsatisfactory aspect of the older approach to unknown word
+handling lies in the ad hoc nature of filtering mechanisms like
+posmapping et al. There are many assumptions built into the software in
+these mechanisms, and their semi-procedural status is problematic in
+terms of the formalism definition (i.e. might be hard to re-produce in
+another processing engine). Furthermore, these mechanisms do not allow
+grammarians to flexibly (and on a case-by-case basis, if desirable)
+decide on which generics to activate under which conditions, and on how
+to combine native and generic entries. There are obvious coverage vs.
+efficiency trade-offs in this space, and the new, chart mapping universe
+aims to give the grammarian great power (and great responsibility) in
+creating and maintaining distinct configurations.
+
+Finally, the old code has been augmented over time with additional
+procedural mechanisms, all aiming to 'transport' token-level surface
+properties into the grammar-internal feature structure universe.
+Examples of such mechanisms are so-called characterization (recording of
+string-level start and end positions for each token) and the
+determination of CARG and PRED values in the MRS component of
+grammar-internal feature structures, in both cases reflecting the token
+surface form of named entities or predicates introduced by other generic
+entries. All such procedural mechanisms—destructively manipulating
+feature structures 'behind the scenes'—become unnecessary in the new
+approach to unknown words. Because lexical entries (generics and
+natives) are given access to the full feature structure of their
+underlying input token(s), whatever information needs to be picked up
+from the tokens into the grammar-internal signs can be accessed by
+simple re-entrancies within the lexical entry. The ERG (as of early
+2009), for example, percolates characterization information (from input
+tokens) on all lexical entries, making sure to pass up the left- and
+right-most start and end positions when building phrases, and further
+inserting this information into all semantic predicates, at the time
+these are first introduced, i.e. both in lexical entries and
+constructions. In a similar spirit, the generic entry activated for an
+unknown singular common noun picks up a PRED value from its input token,
+and the email NE generic entry determines its CARG from the surface form
+of the underlying token. This is all very clean and pretty.
+
+As regards the interaction of native and generic entries in the new
+universe, the default-les=all mode will initially activate both kinds of
+entries. Once lexical parsing (the application of lexical rules) has
+completed, there is a phase of *lexical filtering*, operationalized as a
+set of chart mapping rules that can inspect pairs (or, in principle,
+sets) of edges in the chart and delete those that are deemed unwanted. A
+baseline lexical filtering strategy that approximates the older approach
+(modulo more accurate gap detection) could be to delete all generic
+entries from chart cells where there is at least one native entry
+(remaining after lexical parsing). More advanced strategies might aim to
+reduce native entries on the basis of incompatible PoS values (for
+potentially improved efficiency), or try to augment native entries with
+generics to complement what we called partial lexical coverage above
+(for improved coverage; essentially realizing the old pos-completion
+mode in the new universe).
 
 # \[incr tsdb()\] Support
+
+With PET and [itsdb](/itsdb) versions dated February 1, 2009, or newer,
+the new approach to unknown word handling (finally) has full support in
+[itsdb](/itsdb), including the Redwoods treebanking tools. As all
+information about the flow of information between the token-level and
+grammar-internal sign universes is now encoded as part of the grammar
+proper (i.e. its feature structures for lexical entries and rules),
+complete information about the derivation is recorded in [itsdb](/itsdb)
+profiles. Specifically, the extended derivation format includes the
+feature structures of input tokens as the leafs of the derivation tree,
+such that re-building that derivation (deterministically re-applying all
+unifications) will yield the exact same result as was produced during
+parsing. Hence, characterization information, as well as dynamic PREDs
+and CARGs for unknown words, will be present on structures built during
+treebanking (or exported from [itsdb](/itsdb)) in just the same way they
+were present during parsing. This should be true independent of the
+input mode used with PET, though as of early 2009 most testing was done
+using the YY token format.
 
 # History and Alternate Lattice-Based Input Modes
 
