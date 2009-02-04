@@ -48,17 +48,18 @@ available in the LKB since around 2003: the *Finite-State Pre-Processor*
 (FSPP). Since its inception, FSPP has been availabe in two versions.
 FSPP 1.0 was originally designed and (partially) implemented (as part of
 the LKB) by [StephanOepen](StephanOepen) in early 2003, based on earlier
-experience at the YY Corporation. In 2005, [BenWaldron](BenWaldron)
-created a parallel FSPP implementation in the LKB, which we will refer
-to as FSPP 2.0; this version added new functionality (notably
-characterization and (S)MAF support; see the [SafFspp](SafFspp) page),
-albeit at the cost of backwards compatibility with FSPP 1.0. Ben took
-over FSPP maintenance in 2006 and enabled compiling FSPP into PET,
-adding (partial) (S)MAF support to PET at the same time; however, due to
-a limitation in the Embedded Common Lisp (ECL) system used in this
-integration, FSPP 2.0 support in PET has no support for international
-characters (aka UniCode). Since sometime in 2007, this line of
-development has been unsupported.
+experience at the YY Corporation. In 2005, [BenWaldron](BenWaldron) (who
+was part of the YY team too) created a parallel FSPP implementation in
+the LKB, which we will refer to as FSPP 2.0; this version added new
+functionality (notably characterization and (S)MAF support; see the
+[SafFspp](SafFspp) page), albeit at the expense of backwards
+compatibility with FSPP 1.0. Ben took over FSPP maintenance in 2006 and
+enabled compiling FSPP into PET, adding (partial) (S)MAF support to PET
+at the same time However, due to a limitation in the Embedded Common
+Lisp (ECL) system used in this integration, FSPP 2.0 support in PET
+provides no support for international characters (aka UniCode), which
+nowadays limits its utility (in PET) severely. Since sometime in 2007,
+this line of development has been unsupported.
 
 In a sense, REPP can be viewed as FSPP 3.0, but we prefer coining a new
 name to emphasize the conceptual and technological revisions. REPP, in a
@@ -68,3 +69,9 @@ implemented at the time) and incorporates characterization from FSPP
 number of simplifying assumptions that reflect the intervening years of
 experience with the integration of 'deep' and 'shallow' processing
 approaches.
+
+Even though the transition from FSPP to REPP will require a moderate
+amount of adaptation to existing pre-processor rules sets, we encourage
+everyone to make the transition sooner rather or later. Future
+development is expected to focus on REPP, including a native
+implementation (with UniCode support) in PET.
