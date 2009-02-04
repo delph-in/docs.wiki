@@ -41,7 +41,7 @@ characters as → (a rightwards arrow).
 
 # REPP Syntax
 
-# History
+# History and Outlook
 
 REPP has evolved from a similar but undocumented device that was
 available in the LKB since around 2003: the *Finite-State Pre-Processor*
