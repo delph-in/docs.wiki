@@ -48,7 +48,7 @@ issues, (c) demos of systems, tools, lingware and resources.
 summit?
 
 Please send proposals, queries and other mail relating to the Summit to
-<montserrat.marimon@gmail.com>
+<montserrat.marimon@ub.edu>
 
 ## Previous and Future Meetings
 
