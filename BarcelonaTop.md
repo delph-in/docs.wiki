@@ -69,10 +69,9 @@ Please send proposals, queries and other mail relating to the Summit to
 ## Contact
 
 If you have any questions or comments, please email
-[MontserratMarimon](/MontserratMarimon)
-(<montserrat.marimon@gmail.com>):
+[MontserratMarimon](/MontserratMarimon) (<montserrat.marimon@ub.edu>):
 
-    Montserrat Marimon <montserrat.marimon@gmail.com>
+    Montserrat Marimon <montserrat.marimon@ub.edu>
     Universitat de Barcelona
     Gran Via de les Corts Catalanes 585, 08007-Barcelona
     Tel: +34 93 403 46 95
