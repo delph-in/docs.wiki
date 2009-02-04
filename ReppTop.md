@@ -39,7 +39,23 @@ characters as → (a rightwards arrow).
       !▁+→   →      →       →       →       →       →       →       ▁
       !\t→   →      →       →       →       →       →       →       ▁
 
+The example makes use of three REPP *operators* (these are @, :, and !,
+i.e. the character in column zero of actual rules) and the convention
+used for comments (lines starting with a semikolon ; in column zero).
+Furthermore, empty lines are ignored when reading in REPP files.
+
 # REPP Syntax
+
+In the following, we will refer to a collection of pre-processing rules
+as a REPP instance, or just a REPP. In the example above, there are
+three rules, one for each line starting with the exclamation point ! in
+column zero. The colon operator : does not specify a string re-writing
+rule, but rather the pattern used to break up the string (after
+re-writing) into a sequence of tokens; there cannot be multiple usages
+of : within one REPP. Finally, the at sign operator @ records REPP
+meta-information, exclusively used for versioning. Like :, there can be
+at most one @ declaration, but whether it is provided or nor has no
+bearing on actual processing.
 
 # History and Outlook
 
