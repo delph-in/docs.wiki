@@ -251,8 +251,8 @@ including its XML and wiki external groups:
        "Wikipedia [[wikimedia markup|mark-up]] is ''relatively'' straightforward."
        :repp :tokenizer :calls '(:xml :wiki) :verbose t :format :string)
 
-The non-nil' value to the (optional) :verbose argument will cause a
-trace as follows:
+The non-nil value to the (optional) :verbose argument will cause a trace
+as follows:
 
       (42) [0:1] |Wikipedia|
       (43) [1:2] |mark-up|
