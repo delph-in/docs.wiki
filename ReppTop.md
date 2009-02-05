@@ -65,23 +65,23 @@ provided or not has no bearing on actual processing.
 REPP files use a simple, line-oriented format with relatively rigid
 syntax. Non-empty lines must start with a valid REPP operator in column
 zero. The operator is immediately followed by one or more operands, i.e.
-the first operand starts from column 1. The exclamation point operator !
-is the central element of string-level rewriting. Each ! rule provides
-two operands, a *search* pattern and a *replacement* pattern. Both
-patterns are *regular expressions* (REs; see below for the exact RE
-syntax used in REPP), and the ! operator is the REPP equivalent of the s
-command in text processing tools like sed(1) and perl(1). The first
+the first operand starts from column 1. The exclamation point operator
+'!' is the central element of string-level rewriting. Each '!' rule
+provides two operands, a *search* pattern and a *replacement* pattern.
+Both patterns are *regular expressions* (REs; see below for the exact RE
+syntax used in REPP), and the '!' operator is the REPP equivalent of the
+'s' command in text processing tools like sed(1) and perl(1). The first
 operand seeks to match a sub-string of input; when matching succeeds,
 the corresponding sub-string is deleted from the input, and the
 *replacement* operand of the rule is inserted in its place. In other
-words, REPP ! rules are string rewrite rules, and we can think of the
+words, REPP '!' rules are string rewrite rules, and we can think of the
 *search* operand as the left-hand (or input) side of each rule, and of
 the *replacement* operand as the right-hand (or output) side. Operands
 in REPP rules are separated by one or more tabulator characters, i.e.
 the REPP reader applies the regular expression /\\t+/ (where,
 conventionally, we use slashes to delimit regular expressions in running
 text) to the string following the operator (everything starting from
-column 1) to extract multiple operands. For the first ! rule in our
+column 1) to extract multiple operands. For the first '!' rule in our
 example above, thus, the left-hand side RE is /^(.+)$/, and the
 right-hand side /▁\\1▁/.
 
@@ -99,13 +99,13 @@ applications. The original input string is re-written in a piecemeal
 fashion, and once REPP processing has completed (i.e. the last of the
 substitution rules has been invoked), the final string is broken up into
 tokens according to the pattern specified as the argument of the colon
-operator :.
+operator ':'.
 
 # File Inclusion and External Group Calls
 
 There are two mechanisms that facilitate modularization of REPP rule
-sets. The left angle bracket operator &lt; requests textual inclusion of
-a file; for example:
+sets. The left angle bracket operator '&lt;' requests textual inclusion
+of a file; for example:
 
       <muri.rpp
 
@@ -113,7 +113,7 @@ When reading the line above, the contents of the file muri.rpp will be
 inserted into the current REPP (at the current position).
 
 A more flexible means of modularization is provided by the right angle
-bracket operator &gt;, which we will refer to as an *external group
+bracket operator '&gt;', which we will refer to as an *external group
 call*. The current ERG pre-processor, near its top, contains the
 following lines:
 
@@ -129,13 +129,13 @@ following lines:
       >ascii
       >wiki
 
-When reading a &gt; rule, it is expected that a separate REPP exists, by
-the name given as the sole operarand to the &gt; operator (see below for
-the conventions used in assigning names to REPPs). While processing a
-REPP *Q* that contains an external group call to REPP *R*, the REPP
+When reading a '&gt;' rule, it is expected that a separate REPP exists,
+by the name given as the sole operand to the '&gt;' operator (see below
+for the conventions used in assigning names to REPPs). While processing
+a REPP *Q* that contains an external group call to REPP *R*, the REPP
 processor will apply all rules from *R* at the point in sequential
 processing where the '&gt;' call occurs in *Q*. To this effect, the left
-and right angle bracket operators &lt; and &gt; have very similar
+and right angle bracket operators '&lt;' and '&gt;' have very similar
 effects. However, the REPP processor provides a configuration mechanism
 to selectively enable or disable external groups. Thus, with external
 group calls, a single REPP definition can be used with multiple distinct
@@ -159,8 +159,8 @@ this token-level separation is ultimately undesirable), it is important
 to only split off punctuation marks that occur in the right or left
 *periphery* of a token. Colons, for example, can occur as part of web
 addresses, and clearly it is undesirable to break up a string like
-http://lingo.stanford.edu/ into two tokens (or even six, if slashes were
-to be tokenized off too). Hence, the condition for splitting off
+'http://lingo.stanford.edu/' into two tokens (or even six, if slashes
+were to be tokenized off too). Hence, the condition for splitting off
 punctuation marks is adjacency to a token boundary, i.e. preceding or
 following whitespace. However, quote marks and parenthesis (for example)
 often lead to 'clusters' of punctuation marks, and for a string like
@@ -176,21 +176,21 @@ ultimately become separate tokens each. Such examples require
       #
       >1
 
-This example introduces an additional operator: the hash mark \#. The
-rules enclosed between the pairs of hash marks \#1 ... \# define a
-numbered *internal* group. Thus, the group-opening \# has to be followed
-by a group identifier, which is required to take the form of an integer.
-Hash marks not followed by an identifier present group-closing
+This example introduces an additional operator: the hash mark '\#'. The
+rules enclosed between the pairs of hash marks '\#1' ... '\#' define a
+numbered *internal* group. Thus, the group-opening '\#' has to be
+followed by a group identifier, which is required to take the form of an
+integer. Hash marks not followed by an identifier present group-closing
 operators, and they apply to the most recently opened group. Thus, it is
 possible for internal groups to nest inside each other. The right angle
-bracket operator &gt;, when followed by a numeric group identifier,
+bracket operator '&gt;', when followed by a numeric group identifier,
 corresponds to a group call, much like the invocation of external
 groups. However, in processing internal groups, the call will be
 *iterated* until processing reaches a fix-point, i.e. until none of the
 rules in the group could be applied. In this way, the above example will
 split off one punctuation mark at a time for each call to the numbered
-group. Assuming our earlier (42%), example, the first time the group is
-invoked, both its first and third rules will apply, corresponding to
+group. Assuming our earlier '(42%),' example, the first time the group
+is invoked, both its first and third rules will apply, corresponding to
 suffix and prefix punctuation, respectively. Because at least one of the
 rules in the group fired, the group will be called again. With the
 trailing comma tokenized off now, the suffix punctuation rule will fire
