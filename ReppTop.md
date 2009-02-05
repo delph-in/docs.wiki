@@ -129,9 +129,77 @@ following lines:
       >ascii
       >wiki
 
-When reading a &gt; rule, it is expected that a separate REPP exists
+When reading a &gt; rule, it is expected that a separate REPP exists, by
+the name given as the sole operarand to the &gt; operator (see below for
+the conventions used in assigning names to REPPs). While processing a
+REPP *R<sub>1</sub>* that contains an external group call to REPP
+*R<sub>2</sub>*, the REPP processor will apply all rules from
+*R<sub>2</sub>* at the point in sequential processing where the &gt;
+call occurs in *R<sub>1</sub>*. To this effect, the left and right angle
+bracket operators &lt; and &gt; have very similar effects. However, the
+REPP processor provides a configuration mechanism to selectively enable
+or disable external groups. Thus, with external group calls, a single
+REPP definition can be used with multiple distinct configurations,
+pipelining or leaving out a specific sub-set of external group calls. In
+the ERG setup, for example, the external XML and wiki groups might be
+combined, but it will hardly be desirable to activate both the XML and
+LaTeX groups at the same time.
 
 # Named and Numbered Groups
+
+Up to this point, all REPP processing was strictly sequential, and
+typically no rule was invoked more than once (unless it was part of an
+external group that is literally called multiple times). In some cases,
+however, it can be necessary to iterate one or more rules, for example
+when the rule is conditioned on a specific string-level property, and
+the result of successfully applying the rule may give rise to additional
+instances of that specific property. The ERG tokenizer (as of early
+2009) includes an example of this requirement. In splitting off
+punctuation marks (following the so-called PTB conventions, even though
+this token-level separation is ultimately undesirable), it is important
+to only split off punctuation marks that occur in the right or left
+*periphery* of a token. Colons, for example, can occur as part of web
+addresses, and clearly it is undesirable to break up a string like
+http://lingo.stanford.edu/ into two tokens (or even six, if slashes were
+to be tokenized off too). Hence, the condition for splitting off
+punctuation marks is adjacency to a token boundary, i.e. preceding or
+following whitespace. However, quote marks and parenthesis (for example)
+often lead to 'clusters' of punctuation marks, and for a string like
+(42%), there are three trailing punctuation marks that should ultimately
+become separate tokens each. Such examples require *iterative* rule
+application(s), and REPP provides the facility of *internal group calls*
+for this purpose. Consider the ERG example:
+
+      #1
+      !([^▁])([][(){}?!,;:@#$€¢£¥%&“”"‘’'])▁([^▁]|$)→       →       \1▁\2▁\3
+      !([^▁])\.▁([])}”"’']*)$→      →       →       →       →       \1▁.▁\2
+      !(^|[^▁])▁([][(){}?!,;:@#$€¢£¥%&“”"‘’'])([^▁])→       →       \1▁\2▁\3
+      #
+      >1
+
+This example introduces an additional operator: the hash mark \#. The
+rules enclosed between the pairs of hash marks \#1 ... \# define a
+numbered *internal* group. Thus, the group-opening \# has to be followed
+by a group identifier, which is required to take the form of an integer.
+Hash marks not followed by an identifier present group-closing
+operators, and they apply to the most recently opened group. Thus, it is
+possible for internal groups to nest inside each other. The right angle
+bracket operator &gt;, when followed by a numeric group identifier,
+corresponds to a group call, much like the invocation of external
+groups. However, in processing internal groups, the call will be
+*iterated* until processing reaches a fix-point, i.e. until none of the
+rules in the group could be applied. In this way, the above example will
+split off one punctuation mark at a time for each call to the numbered
+group. Assuming our earlier (42%), example, the first time the group is
+invoked, both its first and third rules will apply, corresponding to
+suffix and prefix punctuation, respectively. Because at least one of the
+rules in the group fired, the group will be called again. With the
+trailing comma tokenized off now, the suffix punctuation rule will fire
+another time, this time splitting off the closing parenthesis. Another
+call to the same group will tokenize off the percent sign next, until a
+final group call will no longer match successfully any of the rules. At
+that point, processing of the internal group call is complete, and the
+REPP machinery moves on to the next rule.
 
 # REPP Support in the LKB and \[incr tsdb()\]
 
