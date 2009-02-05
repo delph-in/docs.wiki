@@ -202,6 +202,92 @@ REPP machinery moves on to the next rule.
 
 # REPP Support in the LKB and \[incr tsdb()\]
 
+An implementation of the REPP machinery is available as part of the LKB
+as of early 2009; for using REPP, please make sure that your build is
+dated at least February 1, 2009, or newer. An LKB grammar can load any
+number of REPP instances by means of the read-repp() directive. The
+January 2009 release of the ERG, for example, includes the following in
+its script file:
+
+      ;;;
+      ;;; as of September 2008, REPP supports `ensembles' of rule sets, where select
+      ;;; modules (XML or LaTeX markup normalization, for example) can be activated
+      ;;; in the REPP environment or top-level repp() call.  by default, turn on the
+      ;;; XML and ASCII modules.
+      ;;;
+      (read-repp (lkb-pathname (parent-directory) "xml.rpp"))
+      (read-repp (lkb-pathname (parent-directory) "latex.rpp"))
+      (read-repp (lkb-pathname (parent-directory) "ascii.rpp"))
+      (read-repp (lkb-pathname (parent-directory) "wiki.rpp"))
+      (read-repp (lkb-pathname (parent-directory) "erg.rpp"))
+      (read-repp (lkb-pathname (parent-directory) "tokenizer.rpp"))
+      (setf *repp-calls* '(:xml :ascii))
+      (setf *repp-interactive* '(:tokenizer :xml :ascii :erg))
+      (setf *repp-characterize-p* t)
+
+Besides loading no less than six distinct REPP instances (of which most
+are intended for use in external group calls), the parameter
+\*repp-calls\* controls the default set of active external groups. By
+default, each REPP is named after the basename of its file, i.e. the
+first of the above corresonds to the XML mark-up module that we saw in
+our earlier example already. If, for whatever reason, it were desirable
+to give a different name to a REPP instance, it is possible to provide
+an :id keyword argument in the read-repp() call.
+
+The programmatic interface to REPP is through the repp() and
+repp-for-pet() functions. These can be used in debugging REPP rules, or
+in preparing input to another parser, specifically PET (see the
+[PetInput](PetInput) page for background). Both functions take optional
+keyword arguments :repp and :calls, which determine the top-level
+('master') REPP to be used, and set of active external groups,
+respectively. The value of :calls defaults to the current value of
+\*repp-calls\*, and the default master REPP (value of the :repp
+parameter) is the *last* REPP instance that was loaded (hence, in the
+ERG example above, it would be the REPP called *tokenizer*). Following
+is an example of debugging the ERG tokenizer (the default REPP),
+including its XML and wiki external groups:
+
+      (repp 
+       "Wikipedia [[wikimedia markup|mark-up]] is ''relatively'' straightforward."
+       :repp :tokenizer :calls '(:xml :wiki) :verbose t :format :string)
+
+The non-nil' value to the (optional) :verbose argument will cause a
+trace as follows:
+
+      (42) [0:1] |Wikipedia|
+      (43) [1:2] |mark-up|
+      (44) [2:3] |is|
+      (45) [3:4] |¦i|
+      (46) [4:5] |relatively|
+      (47) [5:6] |i¦|
+      (48) [6:7] |straightforward|
+      (49) [7:8] |.|
+
+Furthermore, the :format argument selects one of several available
+output formats, in the example above a plain string (where the final
+sequence of tokens is concatenated, with whitespace inserted at token
+boundaries):
+
+      "Wikipedia mark-up is ¦i relatively i¦ straightforward ."
+
+Other available output formats include :pet (the default, returning the
+so-called YY format; see the [PetInput](PetInput) page); :sppp (an
+LKB-internal format, see the [LkbSppp](LkbSppp) page); and :raw (a list
+of token structures, providing all available information). The last of
+these is the most generic output option; it could be used to wrap an XML
+serialization around the REPP core (e.g. if one were to emulate the
+(S)MAF output option of the older FSPP implementation; see below and the
+[SafTop](SafTop) page).
+
+When using the LKB parser with a grammar that provides one or more REPP
+instances, the parameter \*repp-interactive\* determines the specific
+REPP configuration that is applied prior to parsing. In the ERG case,
+the above example activates the top-level tokenizer and several of the
+external groups, including a final 'patch-up' rule set, essentially a
+stand-in for the token mapping facilities that mediate between the
+tokenization assumptions made in pre-processing and those used
+grammar-internally.
+
 # REPP Regular Expression Syntax
 
 # History and Outlook
