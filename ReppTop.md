@@ -145,7 +145,7 @@ the ERG setup, for example, the external XML and wiki groups might be
 combined, but it will hardly be desirable to activate both the XML and
 LaTeX groups at the same time.
 
-# Named and Numbered Groups
+# Iterative, Internal Groups
 
 Up to this point, all REPP processing was strictly sequential, and
 typically no rule was invoked more than once (unless it was part of an
