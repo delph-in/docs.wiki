@@ -16,8 +16,8 @@ patterns for the REPP machinery, and the intentions of this page.
 Following are a few sample REPP rules, taken from the
 \[<http://svn.delph-in.net/erg/trunk/tokenizer.rpp> REPP tokenizer\] of
 the ERG. Note that, for display purposes, we show space characters in
-REPP rules as the ▁ symbol (a lower one eighth bar), and tabulator
-characters as → (a rightwards arrow).
+REPP rules as the '▁' symbol (a lower one eighth bar), and tabulator
+characters as '→' (a rightwards arrow).
 
       ;;
       ;; preprocessor rules versioning; auto-maintained upon SVN check-in.
@@ -40,27 +40,27 @@ characters as → (a rightwards arrow).
       !\t→   →      →       →       →       →       →       →       ▁
 
 The example makes use of three REPP *operators* (these are the at sign
-@, the colon :, and the exclamation point !, i.e. the character in
+'@', the colon ':', and the exclamation point '!', i.e. the character in
 column zero of actual rules) and the convention used for comments (lines
-starting with a semicolon ; in column zero). Furthermore, empty lines
+starting with a semicolon ';' in column zero). Furthermore, empty lines
 are ignored by the REPP reader. Besides these three operators (not
 counting the comment marker), the following are valid REPP operators and
-are discussed in more detail below: the hash mark \# (for group
-formation), the left angle bracket &lt; (for file inclusion), and the
-right angle bracket &gt; (for group calls).
+are discussed in more detail below: the hash mark '\#' (for group
+formation), the left angle bracket '&lt;' (for file inclusion), and the
+right angle bracket '&gt;' (for group calls).
 
 # REPP Syntax
 
 In the following, we will refer to a collection of pre-processing rules
 as a REPP instance, or sometimes simply as a REPP. In the example above,
 there are three rules, one for each line starting with the exclamation
-point operator ! in column zero. The colon operator : does not specify a
-string re-writing rule, but rather the pattern used to break up the
-string (after re-writing) into a sequence of tokens; there cannot be
-multiple usages of : within one REPP. Finally, the at sign operator @
-records REPP meta-information, exclusively used for versioning. Like :,
-there can be at most one @ declaration, but whether it is provided or
-not has no bearing on actual processing.
+point operator '!' in column zero. The colon operator ':' does not
+specify a string re-writing rule, but rather the pattern used to break
+up the string (after re-writing) into a sequence of tokens; there cannot
+be multiple usages of ':' within one REPP. Finally, the at sign operator
+'@' records REPP meta-information, exclusively used for versioning. Like
+':', there can be at most one '@' declaration, but whether it is
+provided or not has no bearing on actual processing.
 
 REPP files use a simple, line-oriented format with relatively rigid
 syntax. Non-empty lines must start with a valid REPP operator in column
@@ -132,18 +132,17 @@ following lines:
 When reading a &gt; rule, it is expected that a separate REPP exists, by
 the name given as the sole operarand to the &gt; operator (see below for
 the conventions used in assigning names to REPPs). While processing a
-REPP *R<sub>1</sub>* that contains an external group call to REPP
-*R<sub>2</sub>*, the REPP processor will apply all rules from
-*R<sub>2</sub>* at the point in sequential processing where the &gt;
-call occurs in *R<sub>1</sub>*. To this effect, the left and right angle
-bracket operators &lt; and &gt; have very similar effects. However, the
-REPP processor provides a configuration mechanism to selectively enable
-or disable external groups. Thus, with external group calls, a single
-REPP definition can be used with multiple distinct configurations,
-pipelining or leaving out a specific sub-set of external group calls. In
-the ERG setup, for example, the external XML and wiki groups might be
-combined, but it will hardly be desirable to activate both the XML and
-LaTeX groups at the same time.
+REPP *Q* that contains an external group call to REPP *R*, the REPP
+processor will apply all rules from *R* at the point in sequential
+processing where the '&gt;' call occurs in *Q*. To this effect, the left
+and right angle bracket operators &lt; and &gt; have very similar
+effects. However, the REPP processor provides a configuration mechanism
+to selectively enable or disable external groups. Thus, with external
+group calls, a single REPP definition can be used with multiple distinct
+configurations, pipelining or leaving out a specific sub-set of external
+group calls. In the ERG setup, for example, the external XML and wiki
+groups might be combined, but it will hardly be desirable to activate
+both the XML and LaTeX groups at the same time.
 
 # Iterative, Internal Groups
 
@@ -165,10 +164,10 @@ to be tokenized off too). Hence, the condition for splitting off
 punctuation marks is adjacency to a token boundary, i.e. preceding or
 following whitespace. However, quote marks and parenthesis (for example)
 often lead to 'clusters' of punctuation marks, and for a string like
-(42%), there are three trailing punctuation marks that should ultimately
-become separate tokens each. Such examples require *iterative* rule
-application(s), and REPP provides the facility of *internal group calls*
-for this purpose. Consider the ERG example:
+'(42%),' there are three trailing punctuation marks that should
+ultimately become separate tokens each. Such examples require
+*iterative* rule application(s), and REPP provides the facility of
+*internal group calls* for this purpose. Consider the ERG example:
 
       #1
       !([^▁])([][(){}?!,;:@#$€¢£¥%&“”"‘’'])▁([^▁]|$)→       →       \1▁\2▁\3
