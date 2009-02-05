@@ -231,7 +231,16 @@ implemented at the time) and incorporates characterization from FSPP
 2.0. At the same time, REPP drops some earlier FSPP facilities, making a
 number of simplifying assumptions that reflect the intervening years of
 experience with the integration of 'deep' and 'shallow' processing
-approaches.
+approaches. Most importantly, REPP can be conceptualized as pure
+string-level rewriting, in that its output is a flat sequence of tokens
+(which could be concatenated into a whitespace-separated string format).
+There is *no* provision for token-level ambiguity in the REPP design,
+not because we doubt the utility of such ambiguity (on the contrary),
+but because in late 2008 a new, and more adequate mechanism becomes
+available (albeit initially only in the PET parser), the so-called
+*chart mapping* approach of
+\[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
+Adolphs et al. (2008)\].
 
 Even though the transition from FSPP to REPP will require a moderate
 amount of adaptation to existing pre-processor rules sets, we encourage
