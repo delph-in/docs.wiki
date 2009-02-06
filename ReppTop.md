@@ -277,7 +277,7 @@ of token structures, providing all available information). The last of
 these is the most generic output option; it could be used to wrap an XML
 serialization around the REPP core (e.g. if one were to emulate the
 (S)MAF output option of the older FSPP implementation; see below and the
-[SafTop](SafTop) page).
+[SmafTop](SmafTop) page).
 
 When using the LKB parser with a grammar that provides one or more REPP
 instances, the parameter \*repp-interactive\* determines the specific
@@ -288,7 +288,79 @@ stand-in for the token mapping facilities that mediate between the
 tokenization assumptions made in pre-processing and those used
 grammar-internally.
 
+Finally, the function repp-for-pet() is a wrapper to PET, suitable as a
+:preprocessor hook in [itsdb](/itsdb) cpu definitions. The LOGON tree
+(see the [LogonTop](LogonTop) page), for example, includes the
+followingg two \[<http://svn.emmtee.net/trunk/dot.tsdbrc> cpu
+definitions\] for the ERG (shown in a simplified form here):
+
+      (make-cpu 
+       :spawn cheap
+       :options (list "-t" "-tsdb" "-yy" "-packing"
+                      "-chart-mapping" "-default-les=all"
+                      (format nil "~a/lingo/terg/english.grm" root))
+       :preprocessor '("lkb::repp-for-pet"
+                       :repp :tokenizer :calls (:xml :ascii :latex))
+       :reader "tsdb::yy-read-input"
+       :class :terg :task '(:parse) ...)
+      (make-cpu 
+       :spawn cheap
+       :options (list "-t" "-tsdb" "-yy" "-packing"
+                      "-chart-mapping" "-default-les=all"
+                      (format nil "~a/lingo/terg/english.grm" root))
+       :preprocessor '("lkb::repp-for-pet"
+                       :repp :tokenizer :calls (:xml :ascii :latex))
+       :tagger (list
+                :tnt
+                (format
+                 nil
+                 "~a/bin/tnt -z100 ~a/coli/tnt/models/wsj -"
+                 root root)
+                :n 2)
+       :reader "tsdb::yy-read-input"
+       :class :terg+tnt :task '(:parse) ...)
+
+Here, the :preprocessor component includes a set of keyword arguments to
+repp-for-pett(), analoguous to our discussion or the basic repp()
+interface below. All [itsdb](/itsdb) pre-processor hooks take two
+obligatory arguments, (a) the string to be processed, and (b) the
+definition of a process for PoS tagging. The latter can be provided by
+the :tagger component in cpu definitions, or can be specified as nil for
+no PoS tagging. Thus, the internal pre-processing effects of the first
+cpu definition can be simulated by a Lisp function call like the
+following:
+
+      (repp-for-pet
+       "Tokenization, a non-trivial exercise, foozed oe@yy.com." nil
+       :repp :tokenizer :calls '(:xml :ascii :latex) :stream "sample.yy")
+
+The additional :stream argument will re-direct the result of
+pre-processing into a file (overwriting an existing file by that name,
+if need be), in this case the file sample.yy. See [PetInput](PetInput)
+for further discussion on how REPP outputs can be processed
+interactively in PET, for example for in-depth debugging.
+
 # REPP Regular Expression Syntax
+
+The LKB implementation of REPP is built using the
+\[<http://weitz.de/cl-ppcre/> Portable Perl-Compatible Regular
+Expressions\] library for Common Lisp (PPCRE). PPCRE supports most of
+the regex syntax of Perl 5.8 (as described in man perlre), including
+extended features like non-greedy repetitions, positive and negative
+look-ahead and look-behind assertions, 'standalone' sub-expressions, and
+conditional sub-patterns. However, PPCRE does *not* support Posix
+character classes like, say, /\[\[:alnum:\]\]+/, and the version of
+PPCRE included with the LKB as of early 2009 neither has built-in
+support for testing so-called UniCode properties (using a syntax like
+/\\p{Script:Latin}+/). We expect to update the PPCRE bundle in the near
+future, but note that already now there is otherwise complete UniCode
+support.
+
+A native REPP implementation in PET is being prepared as of early 2009,
+which will build on the
+\[<http://www.boost.org/doc/libs/release/libs/regex/> Boost Regular
+Expression\] library, which in turn is Perl-compatible (including Posic
+character classes *and* testing UniCode properties).
 
 # History and Outlook
 
