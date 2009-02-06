@@ -5,20 +5,20 @@ enable eScience research and development in our own field, i.e.
 Computational Linguistics (or Natural Language Processing). Some of the
 motivating ideas and goals are sketched by
 \[<http://www.delph-in.net/wescience/tlt09.pdf> Ytrestøl, Flickinger, &
-Oepen (2009)\]. WeScience aims to improve the accessibility scholarly
-literature and digital libraries, with a special emphasis on community
-or open access resources. Current development is focused on semantic
-parsing of encyclopedic articles (from the on-line community resource
-\[<http://en.wikipedia.org> Wikipedia\]), with the long-term goal of
-relating natural language semantics and taxonomic knowledge, for example
-in relation extraction or ontology learning applications. As a
+Oepen (2009)\]. WeScience aims to (help) improve the accessibility of
+scholarly literature and digital libraries, with a special emphasis on
+community or open access resources. Current development is focused on
+semantic parsing of encyclopedic articles (from the on-line community
+resource \[<http://en.wikipedia.org> Wikipedia\]), with the long-term
+goal of relating natural language semantics and taxonomic knowledge, for
+example in relation extraction or ontology learning applications. As a
 complementary element, we plan to include a selection of scientific
 articles (from the \[<http://aclweb.org/anthology-new/> ACL
 Anthology\]), with candidate applications ranging over, among others,
 function and attitude analysis for citations, attribution tracking,
-indexing by content properties (for example specific sub-fields,
-hypotheses, methods used), association to encyclopedia entries, and
-ultimately semantic search.
+indexing by complex content properties (for example specific sub-fields,
+hypotheses, methods used), association to encyclopedia entries (or
+ontology nodes), or so-called 'semantic search'.
 
 WeScience, in its early stages of 2008 and 2009, is a semi-formal
 collaboration between the
