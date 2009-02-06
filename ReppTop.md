@@ -288,11 +288,11 @@ stand-in for the token mapping facilities that mediate between the
 tokenization assumptions made in pre-processing and those used
 grammar-internally.
 
-Finally, the function repp-for-pet() is a wrapper to PET, suitable as a
-:preprocessor hook in [itsdb](/itsdb) cpu definitions. The LOGON tree
-(see the [LogonTop](LogonTop) page), for example, includes the
-followingg two \[<http://svn.emmtee.net/trunk/dot.tsdbrc> cpu
-definitions\] for the ERG (shown in a simplified form here):
+Finally, the function repp-for-pet() is a wrapper around repp(),
+suitable as a :preprocessor hook in [itsdb](/itsdb) cpu definitions. The
+LOGON tree (see the [LogonTop](LogonTop) page), for example, includes
+the followingg two \[<http://svn.emmtee.net/trunk/dot.tsdbrc> cpu
+definitions\] for the ERG (reproduced here in a simplified form):
 
       (make-cpu 
        :spawn cheap
@@ -320,14 +320,15 @@ definitions\] for the ERG (shown in a simplified form here):
        :reader "tsdb::yy-read-input"
        :class :terg+tnt :task '(:parse) ...)
 
-Here, the :preprocessor component includes a set of keyword arguments to
-repp-for-pett(), analoguous to our discussion or the basic repp()
-interface below. All [itsdb](/itsdb) pre-processor hooks take two
-obligatory arguments, (a) the string to be processed, and (b) the
-definition of a process for PoS tagging. The latter can be provided by
-the :tagger component in cpu definitions, or can be specified as nil for
-no PoS tagging. Thus, the internal pre-processing effects of the first
-cpu definition can be simulated by a Lisp function call like the
+In both definitions, the :preprocessor component includes a set of
+keyword arguments to repp-for-pett(), analoguous to our discussion of
+the basic repp() interface above. All [itsdb](/itsdb) pre-processor
+hooks take two obligatory arguments, (a) the string to be processed, and
+(b) the definition of a procedure (which can be an external process) for
+PoS tagging. The latter can be optionally provided by the :tagger
+component in cpu definitions, or can be (implicitly) specified as nil
+for no PoS tagging. Thus, the internal pre-processing effects of the
+first cpu definition can be simulated by a Lisp function call like the
 following:
 
       (repp-for-pet
