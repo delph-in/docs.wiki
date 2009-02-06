@@ -1,11 +1,27 @@
 # Background
 
 The WeScience initiative is an on-going effort to provide resources that
-may facilitate eScience-like research in our own field, i.e.
-Computational Linguistics. Some of the motivating ideas and goals are
-sketched by \[<http://www.delph-in.net/wescience/tlt09.pdf> Ytrestøl,
-Flickinger, & Oepen (2009)\]. WeScience, in its early stages of 2008 and
-2009, is a semi-formal collaboration between the
+enable eScience research and development in our own field, i.e.
+Computational Linguistics (or Natural Language Processing). Some of the
+motivating ideas and goals are sketched by
+\[<http://www.delph-in.net/wescience/tlt09.pdf> Ytrestøl, Flickinger, &
+Oepen (2009)\]. WeScience aims to improve the accessibility scholarly
+literature and digital libraries, with a special emphasis on community
+or open access resources. Current development is focused on semantic
+parsing of encyclopedic articles (from the on-line community resource
+\[<http://en.wikipedia.org> Wikipedia\]), with the long-term goal of
+relating natural language semantics and taxonomic knowledge, for example
+in relation extraction or ontology learning applications. As a
+complementary element, we plan to include a selection of scientific
+articles (from the \[<http://aclweb.org/anthology-new/> ACL
+Anthology\]), with candidate applications ranging over, among others,
+function and attitude analysis for citations, attribution tracking,
+indexing by content properties (for example specific sub-fields,
+hypotheses, methods used), association to encyclopedia entries, and
+ultimately semantic search.
+
+WeScience, in its early stages of 2008 and 2009, is a semi-formal
+collaboration between the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\], the \[<http://lingo.stanford.edu/> Center for the Study of
 Language and Information\], and \[<http://www.coli.uni-saarland.de>
@@ -22,11 +38,11 @@ and segmented into sentence-like units. WeScience defines a simple,
 line-oriented textual exchange format for the corpus, aiming to strike a
 good balance between computer and human readability (there are formal
 considerations too that make the use of XML infeasible). Each
-sentence-like unit has a unique 8-digit identifier, with the first three
-digits (ignoring one leading digit, which is always 1) referencing the
-underlying article. The corpus is broken into 16 sections, each of a
-maximum of 1000 segments, where no article is split across sections.
-Sections 14 through 16 are reserved for evaluation purposes.
+sentence-like unit has a unique 8-digit identifier, with the first four
+digits referencing the underlying article. The corpus is broken into 16
+sections, each of a maximum of 1000 segments, where no article is split
+across sections. Sections 14 through 16 are reserved for evaluation
+purposes.
 
 Development of the WeScience Treebank builds on the LinGO
 \[<http://www.delph-in.net/erg> English Resource Grammar\] (ERG) and
@@ -68,5 +84,7 @@ Regarding availability of the first release of the WeScience Treebank,
 please watch this space (or the \[<http://www.delph-in.net> DELPH-IN\]
 \[<http://lists.delph-in.net> mailing lists\]) for an imminent
 announcement.
+
+# Outlook: Next Steps
 
 # Acknowledgements
