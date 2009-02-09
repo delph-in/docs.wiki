@@ -26,6 +26,7 @@ link RMRS to other annotations, including RMRS from different sources.
 
 -   \[wiki:[RmrsSemi](RmrsSemi) SEMI-I\]: the SEMantic-Interface
 
--   [RmrsDmrs](RmrsDmrs): dependencies interconvertable with MRS
+-   \[wiki:[RmrsDmrs](RmrsDmrs) DMRS\]: dependencies interconvertable
+    with MRS
 
 And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
