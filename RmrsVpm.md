@@ -1,4 +1,4 @@
-# Variable Property Mapping
+# Background
 
 In the MRSs derived by grammars like the ERG, a fair amount of
 information is encoded as *variable* (or *index*) *properties*, i.e.
@@ -12,9 +12,16 @@ the extent of actually being relevant for a token language). At the same
 time, a grammar may have internal constraints on the organization of
 morpho-syntactic information, and often there may be distinctions made
 in a grammar that need not be projected into the external, semantic
-interface. The *Variable Property Mapping* facility is a bi-directional
-tool that relates grammar-internal and -external encoding on the basis
-of a declarative specification of the mapping relations.
+interface. The *Variable Property Mapping* (VPM) facility is a
+bi-directional tool that relates grammar-internal and -external encoding
+on the basis of a declarative specification of the mapping relations.
+
+This page was predominantly authored by [StephanOepen](StephanOepen),
+who is the original VPM designer and current maintainer. Please do not
+make substantial changes unless you (a) reasonably sure of the technical
+correctness of your revisions and (b) believe strongly that your changes
+are compatible with the general design and recommended use patterns for
+the VPM machinery, and with the intentions of this page.
 
 # Variable Types
 
