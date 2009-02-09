@@ -17,16 +17,16 @@ link RMRS to other annotations, including RMRS from different sources.
 -   [RmrsPos](RmrsPos): RMRS defines a list of coarse POS distinctions.
 
 -   [RmrsParaphrasing](RmrsParaphrasing): A discussion of how to
-    paraphrase using (R)MRS
+    paraphrase using (R)MRS.
 
--   [RmrsModel](RmrsModel): A discussion of the Model Theory of (R)MRS
+-   [RmrsModel](RmrsModel): A discussion of the Model Theory of (R)MRS.
 
 -   [RmrsDistributional](RmrsDistributional): A discussion of
-    distributional techniques
+    distributional techniques.
 
--   \[wiki:[RmrsSemi](RmrsSemi) SEMI-I\]: the SEMantic-Interface
+-   \[wiki:[RmrsSemi](RmrsSemi) SEMI-I\]: The SEMantic-Interface.
 
--   \[wiki:[RmrsDmrs](RmrsDmrs) DMRS\]: dependencies interconvertable
-    with MRS
+-   \[wiki:[RmrsDmrs](RmrsDmrs) DMRS\]: Dependencies which may be
+    interconverted with MRS.
 
 And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
