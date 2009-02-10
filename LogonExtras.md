@@ -91,7 +91,7 @@ repository that is accessible through several URLs, it is possible to
 dowload a recent ERG version as follows:
 
       cd $LOGONROOT/lingo/terg
-      svn switch http://svn.emmtee.net/erg/trunk .
+      svn switch http://svn.emmtee.net/erg/tags/0902 .
 
 Some of the LOGON scripts (mostly for parsing, as of January 2009)
 include support for this *test* version of the ERG. For example, any of
