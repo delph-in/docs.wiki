@@ -47,7 +47,7 @@ purposes.
 Development of the WeScience Treebank builds on the LinGO
 \[<http://www.delph-in.net/erg> English Resource Grammar\] (ERG) and
 \[<http://www.delph-in.net/redwoods> Redwoods\] discriminant-based
-treebanking approach. The \[<http://svn.delph-in.net/erg/trunk>
+treebanking approach. The \[<http://svn.delph-in.net/erg/tags/0902>
 forthcoming release\] of the ERG will include a sub-set of the WeScience
 Corpus in treebanked form; this release is planned for general
 availability by the end of January 2009.
