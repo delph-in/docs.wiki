@@ -62,8 +62,8 @@ the following topics:
 -   [LkbGeneration](LkbGeneration): Information and notes on generating
     with the LKB
 
--   [LkbLtdb](LkbLtdb): A web interface to the lexicon (and treebanks).
-    Thia is an add-on to the main LKB.
+-   \[wiki:[LkbLtdb](LkbLtdb) Lexical Type Database\]: A web interface
+    to the lexicon (and treebanks). Thia is an add-on to the main LKB.
 
 Other pages can be found by entering Lkb in the wiki search box. Please
 check this site regularly to see the LKB wiki grow. Or, if you are a
