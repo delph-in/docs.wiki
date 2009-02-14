@@ -149,3 +149,12 @@ This is set in lkb/globals.lsp.
     ; prefer results with MRS subsumed by the input
     ; but if none exist then output all complete generated results
     (setf *bypass-equality-check* :filter)
+
+## Checking the Generator Index
+
+You can manually see if a predicate is on the generator's index with the
+following command:
+
+    (gethash "_inu_n_rel" mrs::*relation-index*)
+
+Where \_inu\_n\_rel is the relation name.
