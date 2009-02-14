@@ -408,9 +408,16 @@ turn, makes its MRS CARG value parasitic on the input token feature
 structure (where token mapping has done The Right Thing™ about the
 interactions with sentence-final punctuation).
 
-# \[incr tsdb()\] Support
+# LKB and \[incr tsdb()\] Back-End Support
 
-With PET and [itsdb](/itsdb) versions dated February 1, 2009, or newer,
+The LKB includes a simple, finite-state tool to prepare textual input
+for parsing with PET, the *Regular Expression Pre-Processor* (REPP);
+please see [ReppTop](ReppTop) for details. The ERG includes a set of
+string-level REPP rules to normalize inputs and determine (initial)
+tokenization; as one of its outputs formats, REPP supports the YY 2.0
+conventions.
+
+With PET and [itsdb](/itsdb) versions dated February 15, 2009, or newer,
 the new approach to unknown word handling (finally) has full support in
 [itsdb](/itsdb), including the Redwoods treebanking tools. As all
 information about the flow of information between the token-level and
