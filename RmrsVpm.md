@@ -18,10 +18,11 @@ on the basis of a declarative specification of the mapping relations.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who is the original VPM designer and current maintainer. Please do not
-make substantial changes unless you (a) reasonably sure of the technical
-correctness of your revisions and (b) believe strongly that your changes
-are compatible with the general design and recommended use patterns for
-the VPM machinery, and with the intentions of this page.
+make substantial changes unless you (a) are reasonably sure of the
+technical correctness of your revisions and (b) believe strongly that
+your changes are compatible with the general design and recommended use
+patterns for the VPM machinery, and of course with the goals of this
+page.
 
 # Variable Types
 
