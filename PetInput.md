@@ -12,8 +12,8 @@ This page was predominantly authored by [StephanOepen](StephanOepen),
 who is its current maintainer. Please do not make substantial changes
 unless you (a) are quite certain of the technical correctness of your
 revisions and (b) believe strongly that your changes are compatible with
-the general design aqnd recommended use patterns for PET input
-processing and this page.
+the general design and recommended use patterns for PET input
+processing, and of course with the goals of this page.
 
 # Textual, Line-Oriented Input
 
