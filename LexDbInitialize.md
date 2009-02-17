@@ -136,3 +136,18 @@ with the following
 <!-- -->
 
 -   Load the grammar using modified script file.
+
+## Debug
+
+If you are getting the following error, comment out
+(index-for-generator) in grammar/lkb/script.
+
+{{{(LexDB) (postgres) ERROR: relation "semi\_pred" does not exist Error:
+Attempt to throw to the non-existent tag :SQL-ERROR
+
+-   \[condition type: CONTROL-ERROR\]}}}
+
+Or, create the semi tables with the following two commands:
+
+{{{(lkb::new-lex-key-table lkb::\*lexicon\*) (lkb::new-semi
+lkb::\*lexicon\*)}}}
