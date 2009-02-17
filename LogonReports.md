@@ -1,15 +1,15 @@
 # Overview
 
-The LOGON system is scarcely blessed with technical documentation.
-However, for some of the individual components and specific aspects of
-the system, a collection of \[<http://www.emmtee.net/reports/> technical
-reports\] provides some background reading. As of late 2008, however,
-many of these documents are in a relatively early stage of production,
-i.e. they may be incomplete or at times a little rough in form. The
-LOGON developers make this draft reports available in the hope that they
-can help interpret more of the technical details of the LOGON MT
-infrastructure. Critical feedback on these reports will be warmly
-welcomed by the authors.
+The LOGON system (see the [LogonTop](LogonTop) page for background) is
+scarcely blessed with technical documentation. However, for some of the
+individual components and specific aspects of the system, a collection
+of \[<http://www.emmtee.net/reports/> technical reports\] provides some
+background reading. As of late 2008, however, many of these documents
+are in a relatively early stage of production, i.e. they may be
+incomplete or at times a little rough in form. The LOGON developers make
+this draft reports available in the hope that they can help interpret
+more of the technical details of the LOGON MT infrastructure. Critical
+feedback on these reports will be warmly welcomed by the authors.
 
 # English Resource Grammar
 
@@ -25,10 +25,11 @@ overview of his \[<http://www.velldal.net/erik/pubs/Velldal08.pdf> PhD
 research\] on ranking generation results, i.e. target language
 realization from transfer outputs. LOGON
 \[<http://www.emmtee.net/reports/10.pdf> Technical Report \# 2007-10\]
-is largely complete, although (being a perfectionist) Erik might
-eventually apply some further polishing (once he returns from his
-\[<http://sailingkajsa.net/> celebratory voyage\] after a June 2008 PhD
-defense).
+was not quite completed before Erik embarced on a
+\[<http://sailingkajsa.net/> celebratory voyage\] after his June 2008
+PhD defense). When in doubt, the full
+\[<http://www.velldal.net/erik/pubs/Velldal08.pdf> PhD thesis\] may be a
+more reliable reference.
 
 # MRS-Based Transfer
 
