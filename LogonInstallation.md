@@ -1,7 +1,8 @@
 # Overview
 
 This page provides installation instructions for the LOGON
-inrastructure, combined with background information on the use of
+infrastructure (see the [LogonTop](LogonTop) page for general
+information), combined with background information on the use of
 \[<http://subversion.tigris.org> [SubVersion](/SubVersion)\] (SVN) for
 both delivery and collaborative development of the LOGON source tree. As
 of late 2008, the LOGON tree is exclusively supported on Linux (32- or
