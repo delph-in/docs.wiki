@@ -1,16 +1,19 @@
 # Overview
 
 The LOGON tree makes a distinction between *core* components (a meager
-three gigabytes) and *extra* resources. Of these, the latter are not
-required for basic functionality but rather extend the LOGON tree with
-either proprietary third-party components (which can only be released to
-sites with appropriate licenses, typically members of the original LOGON
-consortium and external co-developers) or 'bulky' add-on resources, for
-example the LinGO Redwoods treebanks. This page provides information on
-which extra components exist in the LOGON SVN repository, and on how to
-activate these. Please note that, as of November 2008, the *extra*
-mechanism is new and remains to be tested. The information on this page
-is thus expected to change more frequently than some of the more basic
+three gigabytes) and *extra* resources; see the
+[LogonInstallation](LogonInstallation) page for general installation
+instructions, and the [LogonTop](LogonTop) page for further background.
+Of these, the latter are not required for basic functionality but rather
+extend the LOGON tree with either proprietary third-party components
+(which can only be released to sites with appropriate licenses,
+typically members of the original LOGON consortium and external
+co-developers) or 'bulky' add-on resources, for example the LinGO
+Redwoods treebanks. This page provides information on which extra
+components exist in the LOGON SVN repository, and on how to activate
+these. Please note that, as of November 2008, the *extra* mechanism is
+new and remains to be tested. The information on this page is thus
+expected to change more frequently than some of the more basic
 documentation.
 
 # A Note on SVN Access Methods
