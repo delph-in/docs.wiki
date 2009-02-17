@@ -60,7 +60,7 @@ for using the SVN *switch* command to convert an existing local copy to
 another release, for example updating from the frozen HandOn release to
 the cutting-edge *trunk* version.
 
-# LOGON Redwoods Treebanks (Public)
+# (1) LOGON Redwoods Treebanks (Public)
 
 The core directory lingo/redwoods/ contains the environment for
 semi-automated parse selection, realization ranking, and MRS re-ranking
@@ -79,7 +79,7 @@ allow 'mixing and matching' across repositories). Please see the
 \[<http://svnbook.red-bean.com/> SVN documentation\] for further
 information.
 
-# Test Version of the ERG (Public)
+# (2) Test Version of the ERG (Public)
 
 With most language pairs depending on the ERG for parsing or generation,
 updating to newer versions of the ERG is not (always) a straightforward
@@ -101,7 +101,7 @@ the following should work (and use the grammar in lingo/terg/):
       ./parse --terg --best 1 --count 2 cb
       ./parse --wiki --best 1 --count 2 ws01
 
-# LOGON Norwegian–English Evolution Profiles (Public)
+# (3) LOGON Norwegian–English Evolution Profiles (Public)
 
 For several of the LOGON development data sets and the final test set
 (which only became available after completion of system development),
@@ -118,24 +118,7 @@ To analyze the evolution of the LOGON Norwegian–English instantiation,
 point [itsdb](/itsdb) to uio/evolution/ as its datatabase directory and
 experiment with the commands in its *Evolution* menu.
 
-# \[incr tsdb()\] Skeletons for WSJ Portion of Penn Treebank (Restricted)
-
-The [itsdb](/itsdb) system supports importing treebanks in PTB 'merged'
-format into skeletons. For the WSJ portion of the PTB, there exist two
-sets of skeletons: the first set is organized by PTB sections and called
-wsj00 to wsj24. The second set provides the same data, but broken up
-into smaller profiles, each of a maximum of 500 items; these skeletons
-are called wsj00a, wsj00b, and so forth. To install the WSJ skeleton
-add-on, use the following command:
-
-      cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
-      svn switch \
-        http://logon.emmtee.net/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
-
-Only SVN users whose home sites hold a PTB license can be granted read
-access to this add-on component.
-
-# Allegro Common Lisp (Restricted)
+# (4) Allegro Common Lisp (Restricted)
 
 The LOGON tree includes so-called run-time binaries, precompiled
 executable versions of the main LOGON software (which comprises the LKB,
@@ -182,7 +165,24 @@ messages):
       cd $LOGONROOT/franz/linux.x86.32
       ./alisp -I base -e "(excl:exit)"
 
-# XLE LFG System (Restricted)
+# (5) \[incr tsdb()\] Skeletons for WSJ Portion of Penn Treebank (Restricted)
+
+The [itsdb](/itsdb) system supports importing treebanks in PTB 'merged'
+format into skeletons. For the WSJ portion of the PTB, there exist two
+sets of skeletons: the first set is organized by PTB sections and called
+wsj00 to wsj24. The second set provides the same data, but broken up
+into smaller profiles, each of a maximum of 500 items; these skeletons
+are called wsj00a, wsj00b, and so forth. To install the WSJ skeleton
+add-on, use the following command:
+
+      cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
+      svn switch \
+        http://logon.emmtee.net/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
+
+Only SVN users whose home sites hold a PTB license can be granted read
+access to this add-on component.
+
+# (6) XLE LFG System (Restricted)
 
 For the full Norwegian–English system (but not other language pairs), a
 copy of the proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/>
@@ -193,7 +193,7 @@ software:
       cd $LOGONROOT/parc/xle
       svn switch http://logon.emmtee.net/extras/handon/parc/xle
 
-# Norwegian–English Dictionary (Restricted)
+# (7) Norwegian–English Dictionary (Restricted)
 
 The LOGON project licensed *Norsk–Engelsk Stor Ordbok* from
 *Kunnskapsforlaget* for use in the project. For the remaining duration
