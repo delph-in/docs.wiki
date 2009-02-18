@@ -20,9 +20,9 @@ The standard implementation of LUI is an application of the
 mainly by [WoodleyPackard](/WoodleyPackard), who is also the main LUI
 developer (with LKB-side support by [StephanOepen](StephanOepen)). An
 alternate LUI binary compiled with Pango (which gives better font
-support for various international character sets) is available as part
-of \[wiki:[LkbTrollet](LkbTrollet) Trollet\], developed by
-[PavelMihaylov](PavelMihaylov); see below.
+support for various international character sets) is available (albeit
+in binary only) as part of \[wiki:[LkbTrollet](LkbTrollet) Trollet\],
+developed by [PavelMihaylov](PavelMihaylov); see below.
 
 # Existing LUI Browsers
 
@@ -116,13 +116,13 @@ the LUI shell variable, e.g.
 
       export LUI=pangolui
 
-**Note** One cannot specify an absolute path using this method, only the
-binary name. Hence, alternate LUI binaries need to be copied into the
-correct, platform-specific LKB binary directory.
-
 One can also specify the binary name when you (re)start the lui:
 
-    (lkb::lui-initialize :lui "pangolui")
+      (lui-initialize :lui "pangolui")
+
+**Note** One cannot specify an absolute path using either method, only
+the binary name. Hence, alternate LUI binaries need to be installed into
+the correct, platform-specific LKB binary directory.
 
 ### LUI Remote Mode
 
