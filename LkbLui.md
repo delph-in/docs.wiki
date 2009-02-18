@@ -120,6 +120,10 @@ the LUI shell variable, e.g.
 binary name. Hence, alternate LUI binaries need to be copied into the
 correct, platform-specific LKB binary directory.
 
+One can also specify the binary name when you (re)start the lui:
+
+    (lkb::lui-initialize :lui "pangolui")
+
 ### LUI Remote Mode
 
 LUI can also run in remote mode, communicating with an LKB session on a
