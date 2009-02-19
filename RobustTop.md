@@ -1,6 +1,6 @@
 # Overview
 
-= PCFG Parsing =
+# PCFG Parsing
 
 the two-stage parser starts with conventional HPSG parsing, until a
 fixed point where no more edges are created (ie. empty task agenda).
@@ -50,14 +50,8 @@ available for the routine passive\_item\_exists():
         find alternative PCFG analyses for phrases analysed by the HPSG.
         i was also worried about whether this will affect the 1-best
         unpacking (e.g. whether this will distorted the order of edges
-        to be created in
-
-the forest),
-
--   but it seems that i was overcautious.
-
-<!-- -->
-
+        to be created in the forest), but it seems that i was
+        overcautious.
 -   -robust=3: elaborated duplication checking. if the PCFG edge to be
     -   built has the same category of an existing HPSG edge, and all
         its daughters matches the HPSG edge's daughters' rules (i assume
@@ -78,7 +72,3 @@ passive edges help to improve robustness of the PCFG, in case a HPSG
 rule triggers a valid but rare branching that has not been observed in
 the treebank. Also, when using -robust=2,3, one might save some memory
 and processing, if passive\_item\_exists() is done efficiently.
-
-------------------------------------------------------------------------
-
-:warning:
