@@ -168,7 +168,7 @@ messages):
       cd $LOGONROOT/franz/linux.x86.32
       ./alisp -I base -e "(excl:exit)"
 
-# (5) \[incr tsdb()\] Skeletons for WSJ Portion of Penn Treebank (Restricted)
+# (5) \[incr tsdb()\] Skeletons for Penn Treebank (Restricted)
 
 The [itsdb](/itsdb) system supports importing treebanks in PTB 'merged'
 format into skeletons. For the WSJ portion of the PTB, there exist two
