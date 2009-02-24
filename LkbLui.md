@@ -96,10 +96,10 @@ the LUI functionality and protocol. For exampke,
 to use the \[<http://wiki.delph-in.net/moin/LkbLui?action=edit> Pango\]
 font rendering engine, for better international character support. Each
 alternate implementation should define its own application name, say
-\[\# pangolui pangolui\] instead of yzlui. Accordingly, the \`pangolui'
-binary should read the user configuration files .pangoluirc and .luirc
-(and a corresponding file name for its log file). The general idea here
-is to put configuration options that are specific to a token LUI
+pangolui instead of yzlui. Accordingly, the 'pangolui' binary should
+read the user configuration files .pangoluirc and .luirc (and a
+corresponding file name for its log file). The general idea here is to
+put configuration options that are specific to a token LUI
 implementation into .yzluirc or .pangoluirc (for example font selection
 commands), and use the general .luirc for configuration options that
 should apply to any LUI implementation.
