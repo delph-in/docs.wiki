@@ -158,3 +158,26 @@ following command:
     (gethash "_inu_n_rel" mrs::*relation-index*)
 
 Where \_inu\_n\_rel is the relation name.
+
+# Trouble Shooting
+
+## Morphology
+
+If you try to generate but nothing happens for a very long time, even
+though you have a very low number of edges set, the problem may be in
+the morphology. You can test the morphology by running
+batch-check-morphology: this checks all inflectional forms for all
+words, so can also be very slow.
+
+A quicker test is to comment out all inflectional rules except those
+used in a single test sentence, reload the grammar and then try
+generating that sentence.
+
+## C-CONT
+
+If a rule introduces a predicate somewhere other than in the C-CONT,
+then it will not be indexed and generation will fail with the warning:
+
+    Warning: invalid predicates:|"predicate-name"|
+
+Make sure all predicates are either in lexical entries or C-CONT.
