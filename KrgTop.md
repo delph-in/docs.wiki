@@ -13,7 +13,7 @@ The Korean Resource Grammar was built by Jong-Bok Kin and Jaehyung Yang.
 -   CLIM does not currently support entering Korean directly under
     linux. Instead, we recommend you enter it though emacs.
 -   To show Korean in the output either
-    -   use pangolui (see Alternative Lui Implementations on the
+    -   use pangolui (see *Alternative Lui Implementations* on the
         [LkbLui](LkbLui) page) ([FrancisBond](FrancisBond) recommends
         this)
 
