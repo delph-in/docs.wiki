@@ -88,7 +88,7 @@ the LKB to activate LUI support but wait for an external (typically
 remote) LUI to connect to the port named by its numeric value (see
 below).
 
-### Alternate LUI Implementations
+### \[\#pangolui Alternate LUI Implementations\]
 
 The LUI design foresees the option of having alternate implementation of
 the LUI functionality and protocol. For exampke,
