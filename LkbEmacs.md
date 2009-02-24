@@ -44,6 +44,12 @@ unable to use this, or if something doesn't work, here are instructions:
 -   If all is well, you should now be able to run the LKB as \`M-x lkb
     RET' in emacs.
 
+-   load \[wiki:[LkbMode](LkbMode) lkb.el\] (dot.emacs may do it for
+    you) or some user friendly menus and shortcuts.
+
+-   load TDL mode for syntax coloring and useful keybindings when
+    dealing with TDL files.
+
 # Working with other scripts in Emacs
 
 ### Proposal to Standardize Configuration Settings
