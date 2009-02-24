@@ -38,9 +38,10 @@ that active DELPH-IN users will contribute to these pages over time.
         -   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
             Comprised of Analyses from the ERG
 
-    -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG
+    -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG (comes with part
+        of Hinoki: HPSG treebank and sensebank based on Jacy and Lexeed)
 
-        -   Hinoki: HPSG treebank and sensebank based on Jacy and Lexeed
+    -   [KrgTop](KrgTop): Korean Resource Grammar
 
     -   \[wiki:[GgTop](GgTop) GG\]: German Grammar
 
