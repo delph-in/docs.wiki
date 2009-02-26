@@ -60,6 +60,11 @@ Three fixes:
 
 -   switch to using **uim**
 
+<!-- -->
+
+    sudo apt-get remove scim scim-bridge
+    sudo apt-get install uim uim-el
+
 # Podium font too big
 
 Add a scaling factor to your .swishrc
