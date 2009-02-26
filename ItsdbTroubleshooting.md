@@ -41,10 +41,6 @@ If you are using SCIM as an input mode (the default for recent Debian
 and Ubuntu), then the keyboard may freeze when you try to type in the
 podium.
 
-them find and change
-
-Code:
-
 Three fixes:
 
 -   Set /FrontEnd/X11/Dynamic = true in \~/.scim/config Note that you
