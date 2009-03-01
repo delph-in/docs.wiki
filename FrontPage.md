@@ -58,6 +58,11 @@ that active DELPH-IN users will contribute to these pages over time.
 
         -   \[wiki:[FeforParCorp](FeforParCorp) Corpora\]: Discussion
             space for other parallel corpus/corpora
+-   Supporting software, addons, peripheral contributions
+    -   \[wiki:[EgadTop](EgadTop) Egad\]: Error mining and grammar
+        analysis through generation results.
+
+    -   (insert your project/perl-script here)
 
 # Ongoing Discussions
 
