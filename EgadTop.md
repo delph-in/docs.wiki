@@ -9,8 +9,10 @@ MRS, if the top ranked generation result matches the input string, etc.
 **Egad** was created by [MichaelGoodman](MichaelGoodman) and
 [FrancisBond](FrancisBond) in order to improve generation results for
 \[wiki:[JacyTop](JacyTop) Jacy\], but it has also been used to analyze
-the ERG. Please contact the authors if **Egad** does not work with your
-grammar.
+the ERG. It relies on both the \[wiki:[ItsdbTop](ItsdbTop) ++itsdb\] and
+\[wiki:[LkbTop](LkbTop) LKB\] packages for parsing and generating
+sentences with a grammar. Please contact the authors if **Egad** does
+not work with your grammar.
 
 [EgadInstallation](EgadInstallation) : Installing **Egad**
 
