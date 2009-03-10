@@ -41,7 +41,7 @@ that active DELPH-IN users will contribute to these pages over time.
     -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG (comes with part
         of Hinoki: HPSG treebank and sensebank based on Jacy and Lexeed)
 
-    -   [KrgTop](KrgTop): Korean Resource Grammar
+    -   \[wiki:[KrgTop](KrgTop) KRG\]: Korean Resource Grammar
 
     -   \[wiki:[GgTop](GgTop) GG\]: German Grammar
 
