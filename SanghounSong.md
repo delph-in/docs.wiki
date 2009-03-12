@@ -1,7 +1,7 @@
 -   Internship, at NiCT Language Infrastructure Group (Japan)
 -   Ph.D. Student, Computational Linguistics(Natural Language
-    Processing).
+    Processing). Dept. of Linguistics, Korea Univ.
 
-Dept. of Linguistics, Korea Univ. Seoul, Korea.
+Seoul, Korea.
 
 -   <http://corpus.mireene.com>
