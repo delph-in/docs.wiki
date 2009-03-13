@@ -32,7 +32,7 @@ with the goals of this page.
 # An Example
 
 Following is an example derivation taken from the [WeScience](WeScience)
-treebank. This is derivation is the rsult of parsing item WS01/10021300:
+treebank. This derivation is the result of parsing item WS01/10021300:
 *Many terms are ambiguous.*
 
       (root_strict
