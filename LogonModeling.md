@@ -167,3 +167,40 @@ feature types), it may be necessary to adapt dot.tsdbrc and the Lisp
 configuration files appropriately (or even the load script). Where
 possible, we recommend copying the existing files to create a new
 'family' of parameter settings and tasks.
+
+# Virtual Profiles
+
+To keep the databases of a manageable size, individual profiles are
+limited to between 500 to 2000 items each. If you need to work with a
+larger data set set you may combine several profiles into a single
+read-only virtual profile. Virtual profiles are only used in parse
+selection experiments and are only supported in parts of the \[incr
+tsdb()\] code base.
+
+The lingo tree contains the jhpstg profile in the
+lingo/redwoods/tsdb/home/jhpstg directory. A virtual profile consists of
+a single text file called virtual that contains the list of the profiles
+it includes, one profile per line, where the profile names are
+double-quoted.
+
+The parameter grid search process writes its output to profile
+directories in lingo/redwoods/tsdb/home. In order to create these
+outputs for a virtual profile, \[incr tsdb()\] requires a skeleton that
+contains the parts of the profile that will be shared among all the
+outputs. The skeleton for jhpstg is in
+lingo/lkb/src/tsdb/skeletons/english/logon/jhpstg. This was created by
+concatenating the item and item-set files from all the profiles jhpstg
+contains and copying in the relations file.
+
+    cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/logon
+     mkdir jhpstg
+     cat jh{0,1,2,3,4,5}/item {ps,tg}/item > jhpstg/item
+     cat jh{0,1,2,3,4,5}/item {ps,tg}/item-set > jhpstg/item-set
+     cp ../Relations jhpstg/relations
+
+This skeleton is made visible to \[incr tsdb()\] by adding the
+appropriate line to
+lingo/lkb/src/tsdb/skeletons/english/logon/Index.lisp.
+
+A new virtual profile can be defined by creating the appropriate virtual
+file along with its corresponding \[incr tsdb()\] skeleton.
