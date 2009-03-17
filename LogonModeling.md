@@ -177,11 +177,12 @@ single read-only virtual profile. Virtual profiles are (currently) only
 used in parse selection experiments and are only supported in parts of
 the \[incr tsdb()\] code base.
 
-For example, the LOGON tree contains the jhpstg profile in the
-lingo/redwoods/tsdb/home/jhpstg/ directory. A virtual profile consists
-of a single text file called virtual that contains the list of the
-profiles it includes, one profile per line, where the profile names are
-double-quoted.
+For example, the LOGON tree contains a virtual profile for the complete
+JHPSTG corpus in the lingo/redwoods/tsdb/home/jhpstg/ directory. A
+virtual profile consists of a single text file called virtual that
+contains the list of the profiles it includes (in this case, the
+individual JHPSTG sections), one profile per line, where the profile
+names are double-quoted.
 
 The parameter grid search process writes its output (fold and scoring
 results from n-fold cross validation) to new profiles, which in the
@@ -189,7 +190,7 @@ default experimentation setup of the LOGON tree are created below
 lingo/redwoods/tsdb/home/. In order to create these outputs for a
 virtual profile, \[incr tsdb()\] requires a skeleton that contains the
 parts of the profile that will be shared among all the outputs. The
-skeleton for jhpstg is in
+skeleton for the full JHPSTG corpus is in
 lingo/lkb/src/tsdb/skeletons/english/logon/jhpstg/. This was created by
 concatenating the item and item-set files from all the profiles jhpstg
 contains and copying in the relations file, essentially the following
