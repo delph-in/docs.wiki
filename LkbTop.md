@@ -33,6 +33,8 @@ the following topics:
 
 -   [LkbInstallation](LkbInstallation): Obtaining, Installing and
     Running the LKB;
+    (\[<https://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB>
+    Live CD: Knoppix LKB\])
 
 -   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor;
 
