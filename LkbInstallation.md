@@ -310,6 +310,13 @@ function lkb-tmp-dir() identifies a more suitable directory, rather than
 change it in every grammar. Or you may want to add the function
 definition to a file that you use to load the LKB.
 
+# Live CD
+
+There is a live CD, which boots you into linux with the LKB from the
+University of Washington:
+\[<https://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB>
+Knoppix LKB\].
+
 # Development and Supported Lisp Environments
 
 The main development environment for the LKB is \[<http://www.franz.com>
