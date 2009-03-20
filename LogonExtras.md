@@ -95,14 +95,24 @@ dowload a recent ERG version as follows:
 
       cd $LOGONROOT/lingo/terg
       svn switch http://svn.emmtee.net/erg/tags/0902 .
+      flop -t english
 
-Some of the LOGON scripts (mostly for parsing, as of January 2009)
-include support for this *test* version of the ERG. For example, any of
-the following should work (and use the grammar in lingo/terg/):
+Note that this version of the ERG requires the so-called chart mapping
+functionality of PET (see the [PetInput](PetInput) page for background),
+which in the LOGON tree is available through pre-compiled 'test'
+binaries of PET, activated by the '-t' option in the final command
+above. Some of the LOGON scripts (mostly for parsing, as of January
+2009) include support for this *test* version of the ERG, but note that
+such support (at present) is only available in the development 'trunk',
+*not* the HandOn release version. Please see the [LogonSvn](LogonSvn)
+page for instructions on switching between a tagged release and the
+current development head revision. With the right versions of everything
+in place, either of the following should work (and use the grammar in
+lingo/terg/):
 
       cd $LOGONROOT
-      ./parse --terg --best 1 --count 2 cb
-      ./parse --wiki --best 1 --count 2 ws01
+      ./parse --binary --terg --best 1 --count 2 cb
+      ./parse --binary --wiki --best 1 --count 2 ws01
 
 # (3) LOGON Norwegian–English Evolution Profiles (Public)
 
