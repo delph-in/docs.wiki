@@ -1,4 +1,4 @@
-Thanks to Chuang Ning.
+Thanks to Ning Chuang.
 
 (note, this is in progress)
 
