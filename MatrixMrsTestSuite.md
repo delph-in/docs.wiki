@@ -23,6 +23,9 @@ the [itsdb](/itsdb) software package):
 
 -   \[wiki:[MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish\]
 
+-   [MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw) Mandarin (Taiwan;
+    Traditional characters)
+
 ## Multilingual Test Suite
 
 |        |                                                     |             |     |
