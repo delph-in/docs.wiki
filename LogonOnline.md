@@ -116,3 +116,13 @@ A few other quirks we noted setting this up at UW:
 -   The PVM daemon pvmd3 has to be running (I would expect the
     [itsdb](/itsdb) machinery to take care of starting PVM, if
     necessary. *oe*, 08/11/30)
+
+### LaTeX Style Files
+
+The LaTeX printout uses \[<http://nlp.stanford.edu/~manning/tex/avm.sty>
+mrs.sty\] to display the MRS and
+\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qobitree/>
+qobitree.tex\] (or
+\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
+qtree.sty\]) for the trees. mrs.sty is also included with recent lkb
+source: lingo/lkb/src/tsdb/TeX/mrs.sty.
