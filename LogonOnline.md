@@ -119,8 +119,9 @@ A few other quirks we noted setting this up at UW:
 
 ### LaTeX Style Files
 
-The LaTeX printout uses \[<http://nlp.stanford.edu/~manning/tex/avm.sty>
-mrs.sty\] to display the MRS and
+The LaTeX printout uses
+\[<http://www2.nict.go.jp/x/x161/en/member/bond/data/mrs.sty> mrs.sty\]
+to display the MRS and
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qobitree/>
 qobitree.tex\] (or
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
