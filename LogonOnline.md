@@ -125,4 +125,5 @@ mrs.sty\] to display the MRS and
 qobitree.tex\] (or
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
 qtree.sty\]) for the trees. mrs.sty is also included with recent lkb
-source: lingo/lkb/src/tsdb/TeX/mrs.sty.
+source: lingo/lkb/src/tsdb/TeX/mrs.sty. Note that mrs.sty assumes
+relsize.sty has been loaded, and qtree.sty requires pict2e.sty.
