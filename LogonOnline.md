@@ -119,12 +119,10 @@ A few other quirks we noted setting this up at UW:
 
 ### LaTeX Style Files
 
-The LaTeX printout uses
-\[<http://www2.nict.go.jp/x/x161/en/member/bond/data/mrs.sty> mrs.sty\]
-to display the MRS and
-\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qobitree/>
-qobitree.tex\] (or
+The LaTeX printout uses a set of custom macros for
+\[<http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty> MRS formatting\]
+(mrs.sty), and further the standard LaTeX package
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
-qtree.sty\]) for the trees. mrs.sty is also included with recent lkb
-source: lingo/lkb/src/tsdb/TeX/mrs.sty. Note that mrs.sty assumes
-relsize.sty has been loaded, and qtree.sty requires pict2e.sty.
+qtree.sty\], for the syntax trees. Note that mrs.sty assumes relsize.sty
+has been loaded, and qtree.sty requires pict2e.sty (which it will load
+automatically).
