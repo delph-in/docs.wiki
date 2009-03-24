@@ -14,8 +14,8 @@ as part of the Heart of Gold.
 # LUI
 
 You can export postscript from the Linguistic User Interface
-(\[wiki:[LkbLui](LkbLui) LUI\]) by pressing p and LaTeX by pressing l.
-The postscript may not work for non-ascii scripts.
+(\[wiki:[LkbLui](LkbLui) LUI\]) by pressing **p** and LaTeX by pressing
+**l**. The postscript may not work for non-ascii scripts.
 
 The LaTeX export from LUI uses
 \[<http://nlp.stanford.edu/~manning/tex/avm.sty> avm.sty\] for AVMs, and
