@@ -117,11 +117,11 @@ A few other quirks we noted setting this up at UW:
     [itsdb](/itsdb) machinery to take care of starting PVM, if
     necessary. *oe*, 08/11/30)
 
-### LaTeX Style Files
+# LaTeX Style Files
 
-The LaTeX printout uses a set of custom macros for
-\[<http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty> MRS formatting\]
-(mrs.sty), and further the standard LaTeX package
+The LaTeX export from these demonstrators assumes a set of
+\[<http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty> custom macrosMRS\]
+for MRS formatting (mrs.sty), and further the standard LaTeX package
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
 qtree.sty\], for the syntax trees. Note that mrs.sty assumes relsize.sty
 has been loaded, and qtree.sty requires pict2e.sty (which it will load
