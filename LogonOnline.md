@@ -120,7 +120,7 @@ A few other quirks we noted setting this up at UW:
 # LaTeX Style Files
 
 The LaTeX export from these demonstrators assumes a set of
-\[<http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty> custom macrosMRS\]
+\[<http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty> custom macros\]
 for MRS formatting (mrs.sty), and further the standard LaTeX package
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
 qtree.sty\], for the syntax trees. Note that mrs.sty assumes relsize.sty
