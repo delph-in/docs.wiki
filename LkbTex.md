@@ -7,6 +7,9 @@ This page describes the use of LaTeX/PostScript with the DELPH-IN tools.
 The \[wiki:[LkbTop](LkbTop) LKB\] allows you to print postscript
 snapshots of many windows. This may not work for non-ascii scripts.
 
+There are also macros for creating LaTeX from the xml output, developed
+as part of the Heart of Gold.
+
 # LUI
 
 You can export postscript from the Linguistic User Interface
