@@ -32,4 +32,4 @@ the effect of selecting the top element from that menu.
 The LaTeX export from LUI uses
 \[<http://nlp.stanford.edu/~manning/tex/avm.sty> avm.sty\] for AVMs, and
 \[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
-qtree.sty\]) for trees.
+qtree.sty\] for trees.
