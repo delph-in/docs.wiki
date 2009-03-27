@@ -15,3 +15,6 @@ DELPH-IN systems and think might be worth sharing, list it here.
         to merge this tokenisation with that from a POS tagger. It is
         documented fairly clearly I think, but I can also answer queries
         by email if something is unclear.
+
+-   \[wiki:[EgadTop](EgadTop) Egad\]: Error mining and grammar analysis
+    through generation results.
