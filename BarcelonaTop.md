@@ -1,5 +1,5 @@
-The fifth \[<http://www.delph-in.net> DELPH-IN\] internal working
-meeting will be held between July 20 - 24, 2009 in Barcelona, Spain.
+The fifth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
+between July 20 - 24, 2009 in Barcelona, Spain.
 
 ## Location
 
