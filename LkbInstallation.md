@@ -428,3 +428,21 @@ enough to link version three to version 4:
     sudo ln -s /usr/lib/libXm.so.3 /usr/lib/libXm.so.4
 
 Thanks to Cecilia Seidel for the bug report and work around.
+
+## uming font problem
+
+There is a problem with CLIM and the Chinese Unicode
+[TrueType](/TrueType) font collection "AR PL UMing". The font does not
+returni one of its x-properties correctly, and that causes CLIM to
+crash.
+
+Removing ttf-arphic-uming is the easiest solution.
+
+    sudo dpkg --purge ttf-arphic-uming
+
+Michael Goodman has filed a bug with the font in Ubuntu:
+<https://bugs.launchpad.net/ubuntu/+source/ttf-arphic-uming/+bug/296161>
+
+We encourage people to file bugs in their own distributions, and/or
+confirm the bug in Ubuntu so that it gets a higher priority.
+Alternatively, if you know about fonts then please fix it...
