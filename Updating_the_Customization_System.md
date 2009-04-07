@@ -70,8 +70,8 @@ typological range of the system:
 
 2.  resolve conflicts
 
-3.  run [MatrixCustomizationUnitTesting\]\[unit
-    tests](/MatrixCustomizationUnitTesting%5D%5Bunit%20tests)
+3.  run the unit tests:
+    \[[MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)\]
 
 4.  fix any regressions (repeat as necessary)
 
