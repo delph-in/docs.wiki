@@ -306,7 +306,7 @@ example PoS information and a token *class* (ranging over, say,
 alphanumeric vs. numeric vs. various sub-types of named entities)
 property. The generic lexical entry designated for unknown singular
 nouns can thus be constrained to only be compatible with tokens that
-carry appropriate PoS tags, and an entry designated for email address
+carry appropriate PoS tags, and an entry designated for email addresses
 can constrain its token class to the appropriate sub-type.
 
 Besides its shortcomings in lexical gap detection discussed above,
@@ -412,10 +412,10 @@ interactions with sentence-final punctuation).
 
 The LKB includes a simple, finite-state tool to prepare textual input
 for parsing with PET, the *Regular Expression Pre-Processor* (REPP);
-please see [ReppTop](ReppTop) for details. The ERG includes a set of
-string-level REPP rules to normalize inputs and determine (initial)
-tokenization; as one of its outputs formats, REPP supports the YY 2.0
-conventions.
+please see the [ReppTop](ReppTop) page for details. The ERG includes a
+set of string-level REPP rules to normalize inputs and determine
+(initial) tokenization; as one of its outputs formats, REPP supports the
+YY 2.0 conventions.
 
 With PET and [itsdb](/itsdb) versions dated February 15, 2009, or newer,
 the new approach to unknown word handling (finally) has full support in
@@ -424,7 +424,8 @@ information about the flow of information between the token-level and
 grammar-internal sign universes is now encoded as part of the grammar
 proper (i.e. its feature structures for lexical entries and rules),
 complete information about the derivation is recorded in [itsdb](/itsdb)
-profiles. Specifically, the extended derivation format includes the
+profiles (please see the [ItsdbDerivation](/ItsdbDerivation) page for
+background). Specifically, the extended derivation format includes the
 feature structures of input tokens as the leafs of the derivation tree,
 such that re-building that derivation (deterministically re-applying all
 unifications) will yield the exact same result as was produced during
