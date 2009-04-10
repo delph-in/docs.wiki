@@ -1,10 +1,14 @@
 # HOW TO set up LexDB for use
 
+Note: this page has been reconfigured so it contains the information
+which is general between single and multi user mode. You should read
+this after looking at [LkbLexDbMultiUser](LkbLexDbMultiUser) or
+[LkbLexDbSingleUser](LkbLexDbSingleUser).
+
 -   Obtain lexicon in LexDB dump format
--   Create initialise PostgreSQL LexDB
 -   Set LKB lexicon to LexDB
 
-## Obtain lexicon in LexDB dump format
+## Obtaining a lexicon in LexDB dump format
 
 **Either**
 
@@ -32,65 +36,7 @@
         lexicon file).
 
     -   (Note: If the grammar contains more than one lexicon each will
-        be dumped separately.)
-
-## HOW TO initialise LexDB
-
-You must create a new database to hold the LexDB. The LexDB-specific
-database structures must then be initialized. For the purpose of these
-instructions assume the LexDB will be called erg with LexDB config files
-\~/erg/lexdb.\*; if you do not yet have a .fld and a .dfn file you must
-create these before proceeding (see
-[LexDbFieldMappings](LexDbFieldMappings)); you also need a .rev file
-with which to populate the database.
-
--   At shell prompt (M$ Windows users will need Cygwin):
-
-<!-- -->
-
-     $ cd lkb/lexdb
-     $ bash install-lexdb.sh erg ~/erg lexdb
-
-(Note: The encoding for the lexical database will be set to UNICODE.)
-
--   You can view the field mappings in the field **dfn** just to make
-    sure:
-
-<!-- -->
-
-    user@localhost:~/lkb/lexdb$ psql erg
-    Welcome to psql 8.3.5, the PostgreSQL interactive terminal.
-
-    Type:  \copyright for distribution terms
-           \h for help with SQL commands
-           \? for help with psql commands
-           \g or terminate with semicolon to execute query
-           \q to quit
-
-    erg=> select * from dfn;
-     slot  |     field     |              path              |    type
-    -------+---------------+--------------------------------+------------
-     id    | name          |                                | sym
-     orth  | orthography   |                                | str-rawlst
-     unifs | alt2key       | (synsem lkeys alt2keyrel pred) | mixed
-     unifs | altkey        | (synsem lkeys altkeyrel pred)  | mixed
-     unifs | altkeytag     | (synsem lkeys altkeyrel carg)  | str
-     unifs | compkey       | (synsem lkeys --compkey)       | sym
-     unifs | keyrel        | (synsem lkeys keyrel pred)     | mixed
-     unifs | keytag        | (synsem lkeys keyrel carg)     | str
-     unifs | ocompkey      | (synsem lkeys --ocompkey)      | sym
-     unifs | orthography   | (stem)                         | str-lst
-     unifs | pronunciation | (synsem phon onset)            | sym
-     unifs | dialect       | (dialect)                      | sym
-     unifs | type          | nil                            | sym
-    (13 rows)
-
-## HOW TO create skelatal (empty) LexDB
-
-As above, but use an empty .rev file. This can be created with a shell
-command such as the following:
-
-    echo '' > lexdb.rev
+        be dumped separately.
 
 ## HOW TO set LKB lexicon to LexDB
 
@@ -100,9 +46,13 @@ parameter \*lexdb-params\* (*LKB menu-&gt;Options-&gt;Set Options*).
 
 Specify the name of the lexical database we will connect to:
 
-   lkb::\*lexdb-params\* : ((:dbname "erg"))
+   lkb::\*lexdb-params\* : ((:dbname "erg") (:type :multi-user)
 
-In addition to :dbname, the following may also be set:
+**or**
+
+   lkb::\*lexdb-params\* : ((:dbname "erg") (:type :single-user)
+
+In addition to :dbname and :type, the following may also be set:
 
 -   :user - username for database server login - default is your shell
     login
@@ -136,6 +86,8 @@ with the following
 <!-- -->
 
 -   Load the grammar using modified script file.
+-   Note: if you ever want to stop using the Lex DB, simply change the
+    value of \*lexdb-params\* to NIL before loading the grammar.
 
 ## Debug
 
