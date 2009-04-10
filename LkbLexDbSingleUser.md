@@ -1,3 +1,17 @@
+# SINGLE USER LexDB
+
+-   First, set up psql. A simple set up is discussed in
+    [LexDbSimplePsql](LexDbSimplePsql) (the details which will work for
+    single-user and multi-user mode are in
+    [LexDbPsqlInitialize](LexDbPsqlInitialize))
+
+-   Then, initialize a database and populate it with the lexicon entries
+    from a lexicon.tdl file and tell the LKB to use this when you load a
+    grammar. Step-by-step instructions follow. These instructions
+    presuppose that you already have suitable mappings from the paths in
+    the typed feature structures to database fields in a .dfn file. The
+    easiest approach is to use an existing .dfn file as a model.
+
 ## SETUP INSTRUCTIONS for SINGLE USER LexDB
 
 \[see lkb/lexdb/README.single-user\]
@@ -5,7 +19,8 @@
     $ export MyLexDB=erg
     $ createdb $MyLexDB
 
-\[NOW edit SQL script file 'su-init.sql' to specify the LexDB fields\]
+\[The database is initialised using the SQL script file 'su-init.sql'
+which may be edited first to specify the LexDB fields you want \]
 
     $ psql $MyLexDB
     => \i su-init.sql
@@ -15,12 +30,13 @@
     => \copy dfn from lexdb.dfn
     => \q
 
-\[NOW load your grammar, as normal, in the LKB\] \[then open a
-connection to the empty LexDB...\]
+\[NOW load your grammar, as normal, in the LKB, then open a connection
+to the currently empty LexDB...\]
 
     LKB(): (initialize-lexdb :type :single-user :dbname "MYLEXDB")
 
-\[and export you lexicon to dump files for the database...\]
+\[and export your lexicon to dump files for the database. The files will
+go into your LKB tmp file. \]
 
     LKB(): (export-lexicon)
 
@@ -30,7 +46,12 @@ lexicon/dump files must be UTF-8\]
     $ psql $MyLexDB
     => \copy lex from /home/bmw20/tmp/LinGO.rev
 
-    LKB->Set Options->*LEXDB-PARAMS* = ((:dbname "MYLEXDB") (:type :single-user))
+\[Now set the parameters in the LKB appropriately\]
+
+    LKB->Set Options->*LEXDB-PARAMS* = ((:dbname "erg") (:type :single-user))
+
+\[Edit the LKB script file to specify that the database should be used,
+if necessary. See [LkbLexDbInitialize](LkbLexDbInitialize). \]
 
 \[NOW reload grammar in LKB, and you should see a messages similar to
 the following:
@@ -42,15 +63,23 @@ the following:
 
 \]
 
-\[now we initialize the table of orthography keys...\]
+\[now we initialize the table of orthography keys, which allows the
+lexdb to be used for parsing ...\]
 
     LKB(): (new-lex-key-table *lexicon*)
 
-\[and the database SEMI...\]
+\[and the database SEMI, for indices for generation (although it will
+still be necessary to index the lexicon before it is possible to
+generate) ...\]
 
     LKB(): (new-semi *lexicon*)
 
 THAT'S IT
+
+If anything goes wrong, and you need to start over, you can clear the
+database by:
+
+    $ dropdb $MyLexDB
 
 Description:
 
