@@ -10,7 +10,11 @@
     grammar. Step-by-step instructions follow. These instructions
     presuppose that you already have suitable mappings from the paths in
     the typed feature structures to database fields in a .dfn file. The
-    easiest approach is to use an existing .dfn file as a model.
+    easiest approach is to use an existing .dfn file as a model. More
+    details are given in [LexDbInitialize](LexDbInitialize).
+
+The instructions as given below are suitable if you want to use the ERG
+with a Lex DB in single user mode.
 
 ## SETUP INSTRUCTIONS for SINGLE USER LexDB
 
@@ -52,7 +56,9 @@ lexicon/dump files must be UTF-8\]
     LKB->Options->Set Options->*LEXDB-PARAMS* = ((:dbname "erg") (:type :single-user))
 
 \[Edit the LKB script file to specify that the database should be used,
-if necessary. See [LexDbInitialize](LexDbInitialize). \]
+if necessary. The ERG script is already set up to do this, but see
+[LexDbInitialize](LexDbInitialize) if you are working with a grammar
+which has not previously been used with the Lex DB. \]
 
 \[NOW reload grammar in LKB, and you should see a messages similar to
 the following:
