@@ -44,13 +44,14 @@ The LexDB functions as an alternative to the textual lexicon.tdl file.
 The lexical database functionality is configured via the LKB user
 parameter \*lexdb-params\* (*LKB menu-&gt;Options-&gt;Set Options*).
 
-Specify the name of the lexical database we will connect to:
+Specify the name of the lexical database we will connect to and whether
+we want to use single or multi user mode.
 
-   lkb::\*lexdb-params\* : ((:dbname "erg") (:type :multi-user)
+  ((:dbname "erg") (:type :multi-user)) 
 
 **or**
 
-   lkb::\*lexdb-params\* : ((:dbname "erg") (:type :single-user)
+  ((:dbname "erg") (:type :single-user)) 
 
 In addition to :dbname and :type, the following may also be set:
 
