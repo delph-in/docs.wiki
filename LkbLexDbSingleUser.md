@@ -38,7 +38,7 @@ which may be edited first to specify the Lex DB fields you want \]
 \[NOW load your grammar, as normal, in the LKB, then open a connection
 to the currently empty LexDB...\]
 
-    LKB(): (initialize-lexdb :type :single-user :dbname "MYLEXDB")
+    LKB(): (initialize-lexdb :type :single-user :dbname "erg")
 
 \[and export your lexicon to dump files for the database. The files will
 go into your LKB tmp directory. \]
@@ -61,14 +61,12 @@ if necessary. The ERG script is already set up to do this, but see
 which has not previously been used with the Lex DB. \]
 
 \[NOW reload grammar in LKB, and you should see a messages similar to
-the following:
+the following: \]
 
     ...
     (LexDB) connected to LexDB erg2@localhost:5432 as database user bmw20
     (LexDB) total 'lex' entries available: 23055
     ...
-
-\]
 
 \[now we initialize the table of orthography keys, which allows the Lex
 DB to be used for parsing ...\]
