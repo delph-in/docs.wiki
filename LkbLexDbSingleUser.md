@@ -52,7 +52,7 @@ lexicon/dump files must be UTF-8\]
     LKB->Options->Set Options->*LEXDB-PARAMS* = ((:dbname "erg") (:type :single-user))
 
 \[Edit the LKB script file to specify that the database should be used,
-if necessary. See [LkbLexDbInitialize](LkbLexDbInitialize). \]
+if necessary. See [LexDbInitialize](LexDbInitialize). \]
 
 \[NOW reload grammar in LKB, and you should see a messages similar to
 the following:
