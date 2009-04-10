@@ -5,7 +5,7 @@
     single-user and multi-user mode are in
     [LexDbPsqlInitialize](LexDbPsqlInitialize))
 
--   Then, initialize a database and populate it with the lexicon entries
+-   Then, initialize a database, populate it with the lexicon entries
     from a lexicon.tdl file and tell the LKB to use this when you load a
     grammar. Step-by-step instructions follow. These instructions
     presuppose that you already have suitable mappings from the paths in
@@ -14,13 +14,14 @@
 
 ## SETUP INSTRUCTIONS for SINGLE USER LexDB
 
-\[see lkb/lexdb/README.single-user\]
+\[a version of these instructions may be found in
+lkb/lexdb/README.single-user\]
 
     $ export MyLexDB=erg
     $ createdb $MyLexDB
 
-\[The database is initialised using the SQL script file 'su-init.sql'
-which may be edited first to specify the LexDB fields you want \]
+\[The database is initialized using the SQL script file 'su-init.sql'
+which may be edited first to specify the Lex DB fields you want \]
 
     $ psql $MyLexDB
     => \i su-init.sql
@@ -36,7 +37,7 @@ to the currently empty LexDB...\]
     LKB(): (initialize-lexdb :type :single-user :dbname "MYLEXDB")
 
 \[and export your lexicon to dump files for the database. The files will
-go into your LKB tmp file. \]
+go into your LKB tmp directory. \]
 
     LKB(): (export-lexicon)
 
@@ -46,9 +47,9 @@ lexicon/dump files must be UTF-8\]
     $ psql $MyLexDB
     => \copy lex from /home/bmw20/tmp/LinGO.rev
 
-\[Now set the parameters in the LKB appropriately\]
+\[Now set the parameters in the LKB appropriately, via the menu\]
 
-    LKB->Set Options->*LEXDB-PARAMS* = ((:dbname "erg") (:type :single-user))
+    LKB->Options->Set Options->*LEXDB-PARAMS* = ((:dbname "erg") (:type :single-user))
 
 \[Edit the LKB script file to specify that the database should be used,
 if necessary. See [LkbLexDbInitialize](LkbLexDbInitialize). \]
@@ -63,8 +64,8 @@ the following:
 
 \]
 
-\[now we initialize the table of orthography keys, which allows the
-lexdb to be used for parsing ...\]
+\[now we initialize the table of orthography keys, which allows the Lex
+DB to be used for parsing ...\]
 
     LKB(): (new-lex-key-table *lexicon*)
 
