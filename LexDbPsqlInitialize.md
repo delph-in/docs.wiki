@@ -1,5 +1,11 @@
 # HOW TO initialize PostgreSQL server
 
+-   These instructions are appropriate for the multi-user mode of the
+    [LexDb](/LexDb). They should also work for single user mode, but
+    single user mode allows for a set up where the user is the database
+    owner. Multi-user mode requires that the database users postgres and
+    lexdb are set up as described below.
+
 -   \[<http://www.postgresql.org/download/> PostgreSQL server\] version
     8.0 or above must be running either on the local machine or remotely
     over a TCP/IP port. You should set the database locale to C; eg. use
