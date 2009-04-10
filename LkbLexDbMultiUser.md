@@ -5,7 +5,10 @@
 
 -   The next steps are to initialize a database, populate it with
     lexicon entries and finally to tell the LKB to use this when you
-    load a grammar.
+    load a grammar. The database initialization described here is for
+    multi user mode. The subsequent steps are similar for single user
+    and multi user mode and are described in
+    [LexDbInitialize](LexDbInitialize).
 
 ## HOW TO initialise LexDB
 
@@ -58,9 +61,13 @@ with which to populate the database.
      unifs | type          | nil                            | sym
     (13 rows)
 
-## HOW TO create skelatal (empty) LexDB
+## HOW TO create skeletal (empty) LexDB
 
 As above, but use an empty .rev file. This can be created with a shell
 command such as the following:
 
     echo '' > lexdb.rev
+
+## HOW TO get the LKB to use the Lex DB
+
+See [LexDbInitialize](LexDbInitialize)
