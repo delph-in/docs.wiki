@@ -25,7 +25,8 @@ lkb/lexdb/README.single-user\]
     $ createdb $MyLexDB
 
 \[The database is initialized using the SQL script file 'su-init.sql'
-which may be edited first to specify the Lex DB fields you want \]
+which may be edited first to specify the Lex DB fields you want. See
+[LexDbFieldMappings](LexDbFieldMappings) for further information. \]
 
     $ psql $MyLexDB
     => \i su-init.sql
