@@ -38,10 +38,15 @@ version and the LKB documentation.
 
 # Quick Installation on Windows
 
-These instructions are designed for Windows users who want to get a
-working LKB with minimal fuss. If you have [CygWin](/CygWin) installed,
-you may prefer to use the automated installation instructions below.
-Note that to extract the LKB files you will need a a tool such as
+**Currently (2009-04-14) there is no working Windows version available
+for download as the lisp license has expired**. If you try to download
+it you will get a message saying "forbidden permission to access
+/ftp/latest/lkb\_windows.zip". We hope that this will be resolved soon.
+
+These instructions are designed for Windows users who want to latest get
+a working LKB with minimal fuss. If you have [CygWin](/CygWin)
+installed, you may prefer to use the automated installation instructions
+below. Note that to extract the LKB files you will need a a tool such as
 \[<http://www.7-zip.org/> 7-zip\], \[<http://www.powerarchiver.com>
 [PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
 [WinZip](/WinZip)\]
