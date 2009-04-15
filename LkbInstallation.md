@@ -14,6 +14,9 @@ precompiled binary may choose to install the source code too, of course,
 for example when trying to decide how to customize LKB behavior, or
 simply as a somewhat low-level form of reference documentation.
 
+Should you have any problems with installation, please email the lkb
+mailing list: **lkb-bugs@csli.stanford.edu**.
+
 [TableOfContents](/TableOfContents)
 
 # Supported Hard- and Software Platforms
@@ -28,9 +31,9 @@ platforms:
 -   Macintosh OS X (powerpc; 10.3 or newer).
 
 **NOTE** *As of January 2009, it is not currently possible to download
-binary versions of the LKB for M$ Windows, due to unresolved licensing
-issues. We hope to resolve these issues soon and apologize for the
-temporary inconvenience.*
+binary versions of the LKB for [MicroSoft](/MicroSoft) Windows, due to
+unresolved licensing issues. We hope to resolve these issues soon and
+apologize for the temporary inconvenience.*
 
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
