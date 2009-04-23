@@ -24,6 +24,8 @@ support for various international character sets) is available (albeit
 in binary only) as part of \[wiki:[LkbTrollet](LkbTrollet) Trollet\],
 developed by [PavelMihaylov](PavelMihaylov); see below.
 
+[TableOfContents](/TableOfContents)
+
 # Existing LUI Browsers
 
 LUI currently provides browsers for four types of linguistic structures,
@@ -176,3 +178,11 @@ Please add wishlist requests to [LuiWishlist](LuiWishlist).
 -   [LuiRc](LuiRc)
 
 # Ongoing Development
+
+# Comparison with CLIM
+
+-   Interactive unification is easier with LUI (drg and drop)
+-   LUI currently lacks the following functionality
+    -   Show Hierarchy
+    -   Show Generation Chart
+    -   Parse Input Window
