@@ -30,21 +30,17 @@ platforms:
 -   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode; and
 -   Macintosh OS X (powerpc; 10.3 or newer).
 
-**NOTE** *As of January 2009, it is not currently possible to download
-binary versions of the LKB for [MicroSoft](/MicroSoft) Windows, due to
-unresolved licensing issues. We hope to resolve these issues soon and
-apologize for the temporary inconvenience.*
+**NOTE** *As of January 2009, the latest working binary of the LKB for
+[MicroSoft](/MicroSoft) Windows is the version at
+http://lingo.stanford.edu/ftp/builds/2004-09-17/. There are no newer
+binary versions due to unresolved licensing issues. We hope to resolve
+these issues soon and apologize for the temporary inconvenience.*
 
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
 version and the LKB documentation.
 
 # Quick Installation on Windows
-
-**Currently (2009-04-14) there is no working Windows version available
-for download as the lisp license has expired**. If you try to download
-it you will get a message saying "forbidden permission to access
-/ftp/latest/lkb\_windows.zip". We hope that this will be resolved soon.
 
 These instructions are designed for Windows users who want to latest get
 a working LKB with minimal fuss. If you have [CygWin](/CygWin)
@@ -54,8 +50,9 @@ below. Note that to extract the LKB files you will need a a tool such as
 [PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
 [WinZip](/WinZip)\]
 
-1.  Download the current version of
-    the\[<http://lingo.stanford.edu/ftp/latest/lkb_windows.zip> LKB\].
+1.  Download the current Windows version of the
+    \[<http://lingo.stanford.edu/ftp/builds/2004-09-17/lkb_windows.zip>
+    LKB\] (2004-09-17).
 
 2.  Unzip it into a suitable folder. This will create a folder called
     windows containing a variety of files including lkb.exe.
