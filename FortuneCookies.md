@@ -45,3 +45,6 @@
     [http://www.blog.sethroberts.net/2008/12/21/are-you-having-trouble-getting-grants/
     Seth
     Roberts](http://www.blog.sethroberts.net/2008/12/21/are-you-having-trouble-getting-grants/%20Seth%20Roberts)
+
+-   "Documentation is like sex: when it is good, it is very, very good;
+    and when it is bad, it is better than nothing." --- Dick Brandon
