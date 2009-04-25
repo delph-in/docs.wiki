@@ -69,6 +69,144 @@ interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
-------------------------------------------------------------------------
+    -   (July 20 - 24 (if travel funds are available))
 
-:warning:
+-   [DavidGossGrubbs](/DavidGossGrubbs)
+
+-   [TakaoGunji](/TakaoGunji)
+
+-   [ChikaraHashimoto](ChikaraHashimoto)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [GordanaIlicHolen](/GordanaIlicHolen)
+
+-   [MichaJellinghaus](/MichaJellinghaus)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [TinaKluewer](/TinaKluewer)
+
+-   [AliKnott](/AliKnott)
+
+-   [AlexanderKoller](AlexanderKoller)
+
+-   [ValiaKordoni](ValiaKordoni)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [DomgjunLee](/DomgjunLee)
+
+-   [JanToreLonning](/JanToreLonning)
+
+-   [AndrewMacKinlay](/AndrewMacKinlay)
+
+-   [RobMalouf](/RobMalouf)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [YujiMatsumoto](/YujiMatsumoto)
+
+-   [BillMcNeill](BillMcNeill)
+
+-   [NuritMelnik](NuritMelnik)
+
+-   [PavelMihaylov](PavelMihaylov)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [StevenMoran](/StevenMoran)
+
+-   [JuliaNeu](/JuliaNeu)
+
+-   [EricNichols](/EricNichols)
+
+-   [JeremyNicholson](/JeremyNicholson)
+
+-   [LarsNygaard](/LarsNygaard)
+
+-   KellyO'Hara
+
+-   [StephanOepen](StephanOepen)
+
+-   [PatriziaPaggio](/PatriziaPaggio)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [AlexandrosPoulis](/AlexandrosPoulis)
+
+-   [LauriePoulson](LauriePoulson)
+
+-   [CjRupp](/CjRupp)
+
+-   [IvanSag](/IvanSag)
+
+-   [KenjiSagae](/KenjiSagae)
+
+-   [SafiyyahSaleem](/SafiyyahSaleem)
+
+-   [YoSato](/YoSato)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [DavidSchlangen](/DavidSchlangen)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KathrinSpreyer](/KathrinSpreyer)
+
+-   [SaraStymne](SaraStymne)
+
+-   [AndersSoegaard](/AndersSoegaard)
+
+-   [SanghounSong](SanghounSong)
+
+-   [MatsuzakiTakuya](/MatsuzakiTakuya)
+
+-   [TakaakiTanaka](/TakaakiTanaka)
+
+-   [ShigenoriTaya](/ShigenoriTaya)
+
+-   [StefanThater](/StefanThater)
+
+-   [JesseTseng](JesseTseng)
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+    -   (July 20 - 22)
+
+-   [EnricVallduvi](/EnricVallduvi)
+
+-   [ErikVelldal](ErikVelldal)
+
+-   [AlineVillavicencio](/AlineVillavicencio)
+
+-   [BenjaminWaldron](BenjaminWaldron)
+
+-   [RuiWang](/RuiWang)
+
+-   [JaehyungYang](/JaehyungYang)
+
+-   [KazuhiroYoshida](/KazuhiroYoshida)
+
+-   [FeiyuXu](FeiyuXu)
+
+    -   (July 20 - 22)
+
+-   [PingXue](/PingXue)
+
+-   [GisleYtrestol](/GisleYtrestol)
+
+-   [MargalitZabludowski](/MargalitZabludowski)
+
+-   [YiZhang](YiZhang)
