@@ -69,6 +69,8 @@ interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
+    -   (July 20 - 24 (if travel funds are available))
+
 -   [DavidGossGrubbs](/DavidGossGrubbs)
 
 -   [TakaoGunji](/TakaoGunji)
