@@ -51,8 +51,7 @@ In this case you need to install the right version of libXm. Please see
     it often afflicts French speakers). Workaround: don't use the
     NUMLOCK key when using the LKB. It's possible this problem occurs
     under other circumstances too - if you get this effect reproducibly
-    without the NUMLOCK key, please send details to
-    <lkb-bugs@csli.stanford.edu>
+    without the NUMLOCK key, please send details to lingo@delph-in.net.
 
 5.  If emacs is shut down without quitting the LKB first, the LKB
     process hangs around. Known problem. Either remember to Quit the LKB
@@ -144,7 +143,7 @@ So always start from a new LKB session when working with a new grammar
 (though grammar variants which are in a family, such as the main ITFSG
 grammars, can usually be loaded one after the other). In
 othercircumstances, if you get errors on an unmodified grammar, please
-email lkb-bugs@csli.stanford.edu
+email lingo@delph-in.net.
 
 ### A grammar from a previous version of the LKB no longer works
 
