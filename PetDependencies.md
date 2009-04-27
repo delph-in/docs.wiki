@@ -82,20 +82,20 @@ functional \[incr tsdb()\] installation should suffice to also compile
 PET with \[incr tsdb()\] support.
 
 \[incr tsdb()\] is available as open-source from the
-\[<http://lingo.stanford.edu/ftp/> LinGO download site\], and most
-people use \[incr tsdb()\] in connection with the
+\[<http://lingo.delph-in.net/> LinGO download site\], and most people
+use \[incr tsdb()\] in connection with the
 \[<http://www.delph-in.net/lkb/> LKB\] grammar development environment.
 Users with access to the LinGO CVS repository can get both packages by
 checking out the lkb module and making sure that they have a current
 head revision (or, minimally, a source tree more recent than 02/22/05).
 Both the LKB and \[incr tsdb()\] are available as a set of archives
-files from the \[<http://lingo.stanford.edu/ftp/>
-<http://lingo.stanford.edu/ftp/>\] download site; grab the appropriate
+files from the \[<http://lingo.delph-in.net/>
+<http://lingo.delph-in.net/>\] download site; grab the appropriate
 archives for your platform and unpack all of them into a common
 directory; this directory will then correspond to the LKBROOT variable
 for PET Makefiles. The LinGO download site is organized according to
-build dates, where \[<http://lingo.stanford.edu/ftp/latest/>
-<http://lingo.stanford.edu/ftp/latest/>\] corresponds to the most recent
+build dates, where \[<http://lingo.delph-in.net/latest/>
+<http://lingo.delph-in.net/latest/>\] corresponds to the most recent
 available version. Make sure to get the build of 02/21/05 or a later
 one.
 
@@ -105,7 +105,7 @@ and \[incr tsdb()\] for Linux (x86, 32- and 64-bit) and Solaris (sparc,
 shell is bash or another Bourne-compatible shell):
 
       export DELPHINHOME=${HOME}/delphin
-      wget http://lingo.stanford.edu/ftp/etc/install
+      wget http://lingo.delph-in.net/etc/install
       bash install
 
 Assuming a directory choice as above, the value of the LKBROOT variable
