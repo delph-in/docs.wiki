@@ -31,23 +31,24 @@ communication regarding LKB matters.
 
 # Communication with (LKB) Developers
 
-To report problems with the LKB software or inquire about specific
-aspects of its use (including donations to the development team), please
-use the email address lkb-bugs@csli.stanford.edu. Use this address
-rather than mailing to an individual. We will try to respond to all
-messages eventually, but cannot guarantee to do so!
+To report problems with the LKB software (or other LinGO resources) or
+inquire about specific aspects of its use (including donations to the
+development team), please use the email address lingo@delph-in.net. Use
+this address rather than mailing to an individual. We will try to
+respond to all messages eventually, but cannot guarantee to do so!
 
 # Communication with Other (LKB) Users
 
 The \[<http://lists.delph-in.net/mailman/listinfo/lkb> LKB mailing
 list\] is for messages directly related to the LKB grammar development
 environment, including questions that other users might be able to
-respond to, bug reports of general interest (please always copy to
-lkb-bugs), announcements of fixes, new releases etc. All LKB users are
-encouraged to \[<http://lists.delph-in.net/mailman/listinfo/lkb>
-subscribe\]. Note that you cannot mail to the list without being a
-subscriber (of course you can unsubscribe at any time). Messages may be
-held for moderation. Anything you post to the list will be
+respond to, bug reports of general interest (please always copy to the
+lingo email address), announcements of fixes, new releases etc. All LKB
+users are encouraged to
+\[<http://lists.delph-in.net/mailman/listinfo/lkb> subscribe\]. Note
+that you cannot mail to the list without being a subscriber (of course
+you can unsubscribe at any time). Messages may be held for moderation.
+Anything you post to the list will be
 \[<http://lists.delph-in.net/archive/lkb/> archived\].
 
 # Bug reporting
@@ -60,10 +61,10 @@ bug has been fixed. (You do not absolutely have to do this before
 reporting a bug, but we do not provide patches for earlier versions, and
 we will only try and debug problems that we can reproduce in the current
 version.) If none of this answers your question, please send a
-description of the problem to lkb-bugs@csli.stanford.edu with as much
-detail as possible and in particular giving a verbatim report of any
-error messages. Make sure you mention whether you are running source or
-one of the images and state the operating system. You may be asked to
-provide sample grammars that illustrate the problem. Do not send bug
-reports to any individual developer: at best they will be forwarded to
-lkb-bugs and at worst ignored.
+description of the problem to lingo@delph-in.net with as much detail as
+possible and in particular giving a verbatim report of any error
+messages. Make sure you mention whether you are running source or one of
+the images and state the operating system. You may be asked to provide
+sample grammars that illustrate the problem. Do not send bug reports to
+any individual developer: at best they will be forwarded to the lingo
+address, and at worst ignored.
