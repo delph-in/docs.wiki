@@ -14,8 +14,8 @@ precompiled binary may choose to install the source code too, of course,
 for example when trying to decide how to customize LKB behavior, or
 simply as a somewhat low-level form of reference documentation.
 
-Should you have any problems with installation, please email the LKB
-mailing list: **lkb-bugs@csli.stanford.edu**.
+Should you have any problems with installation, please email the support
+address for the LKB (and other LinGO resources): lingo@delph-in.net.
 
 [TableOfContents](/TableOfContents)
 
