@@ -103,7 +103,7 @@ the example below assumes a sub-directory \`delphin' in the user home
 directory):
 
       export DELPHINHOME=${HOME}/delphin
-      wget http://lingo.stanford.edu/ftp/etc/install
+      wget http://lingo.delph-in.net/etc/install
       bash install --redwoods
 
 # Expanding and Exporting
