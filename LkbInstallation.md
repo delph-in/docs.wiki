@@ -14,7 +14,7 @@ precompiled binary may choose to install the source code too, of course,
 for example when trying to decide how to customize LKB behavior, or
 simply as a somewhat low-level form of reference documentation.
 
-Should you have any problems with installation, please email the lkb
+Should you have any problems with installation, please email the LKB
 mailing list: **lkb-bugs@csli.stanford.edu**.
 
 [TableOfContents](/TableOfContents)
@@ -32,9 +32,9 @@ platforms:
 
 **NOTE** *As of January 2009, the latest working binary of the LKB for
 [MicroSoft](/MicroSoft) Windows is the version at
-http://lingo.stanford.edu/ftp/builds/2004-09-17/. There are no newer
-binary versions due to unresolved licensing issues. We hope to resolve
-these issues soon and apologize for the temporary inconvenience.*
+http://lingo.delph-in.net/builds/2004-09-17/. There are no newer binary
+versions due to unresolved licensing issues. We hope to resolve these
+issues soon and apologize for the temporary inconvenience.*
 
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
@@ -51,13 +51,13 @@ below. Note that to extract the LKB files you will need a a tool such as
 [WinZip](/WinZip)\]
 
 1.  Download the current Windows version of the
-    \[<http://lingo.stanford.edu/ftp/builds/2004-09-17/lkb_windows.zip>
+    \[<http://lingo.delph-in.net/builds/2004-09-17/lkb_windows.zip>
     LKB\] (2004-09-17).
 
 2.  Unzip it into a suitable folder. This will create a folder called
     windows containing a variety of files including lkb.exe.
 
-3.  Download the \[<http://lingo.stanford.edu/ftp/stable/lkb_data.tgz>
+3.  Download the \[<http://lingo.delph-in.net/stable/lkb_data.tgz>
     grammar files\]
 
 4.  Extract this to give a folder src containing a folder data with a
@@ -90,7 +90,7 @@ please see the instructions for manual installation below.
 Assuming you want all DELPH-IN tools and resources in a sub-directory
 delphin/ to your own home directory, try the following:
 
-      wget http://lingo.stanford.edu/ftp/etc/install
+      wget http://lingo.delph-in.net/etc/install
       bash install --home ~/delphin
 
 The installer should successively retrieve archive files from the LKB
@@ -108,8 +108,6 @@ download site and generate reassuring messages like:
       install: `itsdb_source.tgz' ... done.
       install: `eli.tgz' ... done.
       install: `erg.tgz' ... done.
-      install: `matrix.tgz' ... done.
-      install: `spanish.tgz' ... done.
 
 Towards the end of the procedure, the installer will instruct you to add
 a few lines to your shell initialization file (called .bashrc or .cshrc,
@@ -183,15 +181,15 @@ for recent versions of some operating systems (notably Linux). As of
 June 2005, the current LKB *stable* release was frozen in November 2002
 and will likely not work on recent Linux distributions; this version of
 the LKB is available for download from
-\[<http://lingo.stanford.edu/ftp/stable/>\]. Also available from the
+\[<http://lingo.delph-in.net/stable/>\]. Also available from the
 download site are regular code snapshots of the current head revision in
 the LKB source code repository (versioned according to build dates); the
 most recent snapshot of these can be retrieved from
-\[<http://lingo.stanford.edu/ftp/latest/>\]. While the LKB team is
-preparing an updated *stable* release, right now, we recommend that all
-new users consider using the *latest* version. The automated installer
-by default picks the *latest* snapshot, thus can be run repeatedly to
-obtain updates.
+\[<http://lingo.delph-in.net/latest/>\]. While the LKB team is preparing
+an updated *stable* release, right now, we recommend that all new users
+consider using the *latest* version. The automated installer by default
+picks the *latest* snapshot, thus can be run repeatedly to obtain
+updates.
 
 Note that there will not always be a Windows or Macintosh version of the
 latest release and that you may have to work backwards to find it.
