@@ -30,8 +30,8 @@ magically be in the correct place and it will all work! If you are
 unable to use this, or if something doesn't work, here are instructions:
 
 -   Get the additional files:
-    \[<http://lingo.stanford.edu/ftp/etc/dot.emacs> dot.emacs\] and
-    \[<http://lingo.stanford.edu/ftp/etc/eli.tgz> eli.tgz\]
+    \[<http://lingo.delph-in.net/etc/dot.emacs> dot.emacs\] and
+    \[<http://lingo.delph-in.net/etc/eli.tgz> eli.tgz\]
 
 -   Unpack eli.tgz into your DELPHINHOME directory.
 
