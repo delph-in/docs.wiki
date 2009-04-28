@@ -28,27 +28,14 @@ adding the times when you plan to arrive and depart. Note that this is a
 closed summit, you need to be on the
 [ParticipantsGroup](ParticipantsGroup) page to edit it.
 
-## Feedback needed
+## Schedule
 
-As in previous years, we will be making the schedule interactively,
-while trying to keep plenty of time for discussions. Therefore we would
-like to ask you to send us and the standing committee, your preferences
-and suggestions on the following:
-
-1\. topics that you'd like to see discussed at the summit;
-
-2\. topics that you'd like to present at the summit;
-
-3\. the type of your presentation: (a) shorter status reports on the
-research carried out in our various DELPH-IN participating institutions,
-(b) longer detailed presentations on specialised DELPH-IN research
-issues, (c) demos of systems, tools, lingware and resources.
-
-4\. your preference on tutorials; should we have any in this year's
-summit?
-
-Please send proposals, queries, and other mail relating to the Summit to
-summit@delph-in.net\`.
+The schedule for the meeting is currently under preparation, with
+incremental updates posted on the [BarcelonaSchedule](BarcelonaSchedule)
+page, as more information becomes available. Note that the meeting is
+split into two components, two-and-a-half days of plenary, followed by a
+half-day excursion, followed by two more days of more informal meetings
+and opportunity for small-group activities.
 
 ## Previous and Future Meetings
 
