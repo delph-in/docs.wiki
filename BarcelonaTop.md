@@ -47,8 +47,8 @@ issues, (c) demos of systems, tools, lingware and resources.
 4\. your preference on tutorials; should we have any in this year's
 summit?
 
-Please send proposals, queries and other mail relating to the Summit to
-<montserrat.marimon@ub.edu>
+Please send proposals, queries, and other mail relating to the Summit to
+summit@delph-in.net\`.
 
 ## Previous and Future Meetings
 
@@ -56,7 +56,7 @@ Please send proposals, queries and other mail relating to the Summit to
 
 -   2010 ???
 
--   2009 Barcelona
+-   2009 \[wiki:BarcelonaTop Barcelona\]
 
 -   2008 \[wiki:[KyotoTop](KyotoTop) Kyoto\]
 
@@ -68,8 +68,9 @@ Please send proposals, queries and other mail relating to the Summit to
 
 ## Contact
 
-If you have any questions or comments, please email
-[MontserratMarimon](/MontserratMarimon) (<montserrat.marimon@ub.edu>):
+If you have any questions or comments regarding local organization,
+please email [MontserratMarimon](/MontserratMarimon)
+(<montserrat.marimon@ub.edu>):
 
     Montserrat Marimon <montserrat.marimon@ub.edu>
     Universitat de Barcelona
