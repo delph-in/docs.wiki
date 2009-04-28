@@ -246,7 +246,7 @@ indentation) and locate source file from the LKB. Details of how to set
 this up are in [LkbEmacs](LkbEmacs) but their absence won't cause
 serious problems.
 
-= Compilation =
+# Compilation
 
 When trying to compile with Allegro Common Lisp, the following error
 appears: Error: "COMMON-LISP" is not the name of a package.
