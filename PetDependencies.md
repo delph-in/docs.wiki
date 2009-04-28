@@ -205,8 +205,9 @@ Then configure PET with:
 
 # XML-RPC
 
-XML-RPC seems to require the \[<http://xmlrpc-c.sourceforge.net/>
-XML-RPC-C library\].
+The chart-mapping branch of PET includes a preliminary XML-RPC mode.
+This requires the \[<http://xmlrpc-c.sourceforge.net/> XML-RPC-C
+library\].
 
 For debian-based distros, run:
 
