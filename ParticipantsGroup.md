@@ -7,6 +7,8 @@ interfere with access control.
 
 -   [PeterAdolphs](PeterAdolphs)
 
+    -   (expected present)
+
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [DarrenAppling](DarrenAppling)
@@ -29,6 +31,8 @@ interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
+    -   (tied up at GMT-7; hoping to video-conference)
+
 -   [RichardBergmair](RichardBergmair)
 
 -   [FrancisBond](FrancisBond)
@@ -43,6 +47,8 @@ interfere with access control.
 
 -   [AnnCopestake](AnnCopestake)
 
+    -   (tied up at GMT-4; hoping to video-conference)
+
 -   [FranciscoCosta](FranciscoCosta)
 
 -   [PeterCorbett](/PeterCorbett)
@@ -51,13 +57,19 @@ interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
+    -   (expected present)
+
 -   [ScottDrellishak](ScottDrellishak)
 
 -   [RebeccaDridan](RebeccaDridan)
 
 -   [LivEllingsen](/LivEllingsen)
 
+    -   (declined)
+
 -   [DanFlickinger](DanFlickinger)
+
+    -   (expected present)
 
 -   [AntskeFokkens](AntskeFokkens)
 
@@ -85,6 +97,8 @@ interfere with access control.
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
+    -   (declined)
+
 -   [MichaJellinghaus](/MichaJellinghaus)
 
 -   [BerndKiefer](BerndKiefer)
@@ -104,6 +118,8 @@ interfere with access control.
 -   [DomgjunLee](/DomgjunLee)
 
 -   [JanToreLonning](/JanToreLonning)
+
+    -   (declined)
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
@@ -134,6 +150,8 @@ interfere with access control.
 -   KellyO'Hara
 
 -   [StephanOepen](StephanOepen)
+
+    -   (trying for July 20 - 22)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -206,6 +224,8 @@ interfere with access control.
 -   [PingXue](/PingXue)
 
 -   [GisleYtrestol](/GisleYtrestol)
+
+    -   (July 20 - 24)
 
 -   [MargalitZabludowski](/MargalitZabludowski)
 
