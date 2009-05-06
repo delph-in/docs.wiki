@@ -30,3 +30,8 @@ discussion.
     (g)old one, items which parse in both but have increased in
     ambiguity, items which parse in both but have decreased in
     ambiguity.
+-   Ability to measure differences in spurious ambiguity, i.e., compare
+    two profiles and determine for which items the number of distinct
+    MRSs has stayed the same while the number of distinct derivations
+    has changed. Or, even better, to detect items which are assigned the
+    same set of distinct MRSs, using more or fewer distinct derivations.
