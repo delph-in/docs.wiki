@@ -40,8 +40,8 @@ summit@delph-in.net.
 
 # Short Presentations
 
-15 minutes (10+5)
+20 minutes (15+5)
 
 # Full Presentations
 
-30 minutes (20+10 or 25+5)
+40 minutes (30+10)
