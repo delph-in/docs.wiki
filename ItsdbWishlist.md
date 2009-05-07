@@ -35,3 +35,6 @@ discussion.
     MRSs has stayed the same while the number of distinct derivations
     has changed. Or, even better, to detect items which are assigned the
     same set of distinct MRSs, using more or fewer distinct derivations.
+-   Ability to trace MRSs from the Compare \| Detail display (with
+    Intersection = MRS) to the derivations that they are associated
+    with.
