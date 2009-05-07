@@ -38,6 +38,9 @@ Some ways of customizing [itsdb](/itsdb) ([ItsdbTop](ItsdbTop))
 
 {{{(setf \*tsdb-trees-hook\* "lkb::parse-tree-structure") }}}
 
+\* To save MRSes when using the parse/generate scripts supply
+(setf tsdb::\*tsdb-write-mrs-p\* t)
+
 -   To save MRSes when you export (recommended for thinning exports)
 
 {{{(setf tsdb::\*redwoods-semantix-hook\* "mrs::get-mrs-string") }}}
