@@ -22,13 +22,13 @@ summit?
 Please send proposals, queries, and other mail relating to the Summit to
 summit@delph-in.net.
 
-|         |                        |
-|---------|------------------------|
-| July 20 | Plenary                |
-| July 21 | Plenary                |
-| July 22 | Plenary + excursion    |
-| July 23 | Small group activities |
-| July 24 | Small group activities |
+|         |                                |
+|---------|--------------------------------|
+| July 20 | Plenary                        |
+| July 21 | Plenary                        |
+| July 22 | Plenary (afternoon: excursion) |
+| July 23 | Sub-group activities           |
+| July 24 | Sub-group activities           |
 
 # Tutorials
 
@@ -36,7 +36,7 @@ summit@delph-in.net.
 
 # Discussions
 
-30-60 minutes. Each with a moderator and a scribe.
+30-60 minutes. Each with a moderator and a scribe assigned beforehand.
 
 # Short Presentations
 
