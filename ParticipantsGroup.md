@@ -129,8 +129,6 @@ interfere with access control.
 
 -   [DavidMartinez](/DavidMartinez)
 
--   [YujiMatsumoto](/YujiMatsumoto)
-
 -   [TakuyaMatuzaki](/TakuyaMatuzaki)
 
 -   [BillMcNeill](BillMcNeill)
