@@ -17,15 +17,11 @@ interfere with access control.
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
--   [ToniBadia](/ToniBadia)
-
 -   [SergioBalari](/SergioBalari)
 
 -   [TimBaldwin](TimBaldwin)
 
     -   (hoping to make it for some part in some form)
-
--   [PatrickBlackburn](/PatrickBlackburn)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
@@ -87,10 +83,6 @@ interfere with access control.
 
     -   (July 20 - 24 (if travel funds are available))
 
--   [DavidGossGrubbs](/DavidGossGrubbs)
-
--   [TakaoGunji](/TakaoGunji)
-
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
 -   [PetterHaugereid](PetterHaugereid)
@@ -127,23 +119,15 @@ interfere with access control.
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [RobMalouf](/RobMalouf)
-
 -   [MontserratMarimon](/MontserratMarimon)
 
 -   [YujiMatsumoto](/YujiMatsumoto)
 
 -   [BillMcNeill](BillMcNeill)
 
--   [NuritMelnik](NuritMelnik)
-
 -   [PavelMihaylov](PavelMihaylov)
 
 -   [YusukeMiyao](/YusukeMiyao)
-
--   [StevenMoran](/StevenMoran)
-
--   [JuliaNeu](/JuliaNeu)
 
 -   [EricNichols](/EricNichols)
 
@@ -161,15 +145,11 @@ interfere with access control.
 
 -   [WoodleyPackard](/WoodleyPackard)
 
--   [AlexandrosPoulis](/AlexandrosPoulis)
-
 -   [LauriePoulson](LauriePoulson)
 
 -   [CjRupp](/CjRupp)
 
 -   [IvanSag](/IvanSag)
-
--   [KenjiSagae](/KenjiSagae)
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
@@ -183,8 +163,6 @@ interfere with access control.
 
 -   [JoaoSilva](JoaoSilva)
 
--   [KathrinSpreyer](/KathrinSpreyer)
-
 -   [SaraStymne](SaraStymne)
 
 -   [AndersSoegaard](/AndersSoegaard)
@@ -196,8 +174,6 @@ interfere with access control.
 -   [TakaakiTanaka](/TakaakiTanaka)
 
 -   [ShigenoriTaya](/ShigenoriTaya)
-
--   [StefanThater](/StefanThater)
 
 -   [JesseTseng](JesseTseng)
 
@@ -225,12 +201,8 @@ interfere with access control.
 
     -   (July 20 - 22)
 
--   [PingXue](/PingXue)
-
 -   [GisleYtrestol](/GisleYtrestol)
 
     -   (July 20 - 24)
-
--   [MargalitZabludowski](/MargalitZabludowski)
 
 -   [YiZhang](YiZhang)
