@@ -63,6 +63,8 @@ interfere with access control.
 
 -   [RebeccaDridan](RebeccaDridan)
 
+-   [AndreasEisele](/AndreasEisele)
+
 -   [LivEllingsen](/LivEllingsen)
 
     -   (declined)
@@ -89,6 +91,8 @@ interfere with access control.
 
 -   [LarsHellan](/LarsHellan)
 
+-   [FabiolaHenri](/FabiolaHenri)
+
 -   [AurelieHerbelot](/AurelieHerbelot)
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
@@ -111,6 +115,8 @@ interfere with access control.
 
 -   [AlexLascarides](AlexLascarides)
 
+-   [FredericLaurens](/FredericLaurens)
+
 -   [DomgjunLee](/DomgjunLee)
 
 -   [JanToreLonning](/JanToreLonning)
@@ -121,9 +127,15 @@ interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
+-   [DavidMartinez](/DavidMartinez)
+
 -   [YujiMatsumoto](/YujiMatsumoto)
 
+-   [TakuyaMatuzaki](/TakuyaMatuzaki)
+
 -   [BillMcNeill](BillMcNeill)
+
+-   [ManuelMedina](/ManuelMedina)
 
 -   [PavelMihaylov](PavelMihaylov)
 
