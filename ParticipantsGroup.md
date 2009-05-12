@@ -163,8 +163,6 @@ interfere with access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [YoSato](/YoSato)
-
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MelanieSiegel](/MelanieSiegel)
@@ -196,6 +194,8 @@ interfere with access control.
 -   [EnricVallduvi](/EnricVallduvi)
 
 -   [ErikVelldal](ErikVelldal)
+
+    -   (declined)
 
 -   [AlineVillavicencio](/AlineVillavicencio)
 
