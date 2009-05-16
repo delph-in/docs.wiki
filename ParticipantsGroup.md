@@ -13,11 +13,7 @@ interfere with access control.
 
 -   [DarrenAppling](DarrenAppling)
 
--   [DougArnold](/DougArnold)
-
 -   [TaniaAvgustinova](TaniaAvgustinova)
-
--   [SergioBalari](/SergioBalari)
 
 -   [TimBaldwin](TimBaldwin)
 
@@ -143,8 +139,6 @@ interfere with access control.
 
 -   [JeremyNicholson](/JeremyNicholson)
 
--   [LarsNygaard](/LarsNygaard)
-
 -   KellyO'Hara
 
 -   [StephanOepen](StephanOepen)
@@ -169,23 +163,17 @@ interfere with access control.
 
 -   [MelanieSiegel](/MelanieSiegel)
 
--   [DavidSchlangen](/DavidSchlangen)
-
 -   [JoaoSilva](JoaoSilva)
 
 -   [GlennSlayden](GlennSlayden)
 
 -   [SaraStymne](SaraStymne)
 
--   [AndersSoegaard](/AndersSoegaard)
-
 -   [SanghounSong](SanghounSong)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
-
--   [ShigenoriTaya](/ShigenoriTaya)
 
 -   [JesseTseng](JesseTseng)
 
@@ -194,8 +182,6 @@ interfere with access control.
 -   [HansUszkoreit](HansUszkoreit)
 
     -   (July 20 - 22)
-
--   [EnricVallduvi](/EnricVallduvi)
 
 -   [ErikVelldal](ErikVelldal)
 
