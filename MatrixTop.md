@@ -85,7 +85,7 @@ grammars:
 
 -   The [NorSource](/NorSource) Grammar (Hellan and Haugereid, 2003)
 
--   \[<http://nlxgroup.di.fc.ul.pt/lxgram/> LXGram\]: Portugese Grammar
+-   \[<http://nlxgroup.di.fc.ul.pt/lxgram/> LXGram\]: Portuguese Grammar
     (Branco and Costa, 2008)
 
 # Current events
