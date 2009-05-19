@@ -4,8 +4,8 @@ between July 20 - 24, 2009 in Barcelona, Spain.
 ## Location
 
 The meeting will take place in "Sala de Professors" and room 3.5 (both
-equipped with wireless internet access). Universitat de Barcelona
-(\[<http://www.ub.edu>\]) Gran Via de les Corts Catalanes 585, 08007
+equipped with wireless internet access), at the Universitat de Barcelona
+(\[<http://www.ub.edu>\]) - Gran Via de les Corts Catalanes 585, 08007
 Barcelona (\[<http://www.ub.edu/mapes/pu1.htm>\])
 
 ## Aims of the Meeting
