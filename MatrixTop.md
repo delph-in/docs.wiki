@@ -71,6 +71,10 @@ information.
 -   \[<http://www.coli.uni-saarland.de/~yzhang/ge/> Yi Zhang's
     course\], U. Saarlandes
 
+-   \[<http://www.coli.uni-saarland.de/~tania/slavigram/> Tania
+    Avgustinova's course\], U. Saarlandes (see also
+    <http://www.coli.uni-saarland.de/kvv/detailpage.php?id=1351>)
+
 # Grammars
 
 The Grammar Matrix has been used as the basis for the following
