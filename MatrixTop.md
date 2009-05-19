@@ -60,6 +60,17 @@ information.
     \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test Suite\]s,
     which now exist for multiple languages.
 
+# Courses
+
+-   [http://courses.washington.edu/ling567\]\[Emily Bender's
+    course](http://courses.washington.edu/ling567%5D%5BEmily%20Bender's%20course)
+    University of Washington
+
+-   [http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html\]\[Petter
+    Haugereid's
+    course](http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html%5D%5BPetter%20Haugereid's%20course)
+    NTNU and U. Saarlandes
+
 # Current events
 
 -   10/27/08: New trac site announced. Submit bug reports
