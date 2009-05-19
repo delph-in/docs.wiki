@@ -37,6 +37,13 @@ split into two components, two-and-a-half days of plenary, followed by a
 half-day excursion, followed by two more days of more informal meetings
 and opportunity for small-group activities.
 
+## Accommodation
+
+We recommend the Investigadors Residence, c/ Hospital, 64
+(\[<http://www.resa.es/eng/residencias/investigadors/>\])
+
+Other hotels close to the University:
+
 ## Previous and Future Meetings
 
 -   2011 ? Seattle (co-located with HPSG)
