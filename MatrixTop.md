@@ -68,13 +68,16 @@ information.
 -   \[<http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html>
     Petter Haugereid's course\], NTNU and U. Saarlandes
 
+-   \[<http://www.coli.uni-saarland.de/~yzhang/ge/> Yi Zhang's
+    course\], U. Saarlandes
+
 # Grammars
 
 The Grammar Matrix has been used as the basis for the following
 grammars:
 
 -   \[<http://wiki.delph-in.net/moin/KrgTop> KRG\]: The Korean Resource
-    Grammar
+    Grammar (Kim and Yang, 2003)
 
 -   The Modern Greek Grammar (Kordoni and Neu 2005)
 
