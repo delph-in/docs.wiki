@@ -76,14 +76,14 @@ information.
 The Grammar Matrix has been used as the basis for the following
 grammars:
 
+-   The [NorSource](/NorSource) Grammar (Hellan and Haugereid, 2003)
+
 -   \[<http://wiki.delph-in.net/moin/KrgTop> KRG\]: The Korean Resource
     Grammar (Kim and Yang, 2003)
 
 -   The Modern Greek Grammar (Kordoni and Neu 2005)
 
 -   The Spanish Resource Grammar (Marimon, Bel and Seghezzi 2007)
-
--   The [NorSource](/NorSource) Grammar (Hellan and Haugereid, 2003)
 
 -   \[<http://nlxgroup.di.fc.ul.pt/lxgram/> LXGram\]: Portuguese Grammar
     (Branco and Costa, 2008)
