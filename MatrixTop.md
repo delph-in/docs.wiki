@@ -62,14 +62,11 @@ information.
 
 # Courses
 
--   [http://courses.washington.edu/ling567\]\[Emily Bender's
-    course](http://courses.washington.edu/ling567%5D%5BEmily%20Bender's%20course)
+-   \[<http://courses.washington.edu/ling567> Emily Bender's course\],
     University of Washington
 
--   [http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html\]\[Petter
-    Haugereid's
-    course](http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html%5D%5BPetter%20Haugereid's%20course)
-    NTNU and U. Saarlandes
+-   \[<http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html>
+    Petter Haugereid's course\], NTNU and U. Saarlandes
 
 # Current events
 
