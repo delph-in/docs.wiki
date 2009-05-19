@@ -73,7 +73,8 @@ information.
 The Grammar Matrix has been used as the basis for the following
 grammars:
 
--   \[[KrgTop](KrgTop) KRG\]: The Korean Resource Grammar
+-   \[<http://wiki.delph-in.net/moin/KrgTop> KRG\]: The Korean Resource
+    Grammar
 
 -   The Modern Greek Grammar (Kordoni and Neu 2005)
 
