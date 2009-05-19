@@ -68,6 +68,22 @@ information.
 -   \[<http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html>
     Petter Haugereid's course\], NTNU and U. Saarlandes
 
+# Grammars
+
+The Grammar Matrix has been used as the basis for the following
+grammars:
+
+-   \[[KrgTop](KrgTop) KRG\]: The Korean Resource Grammar
+
+-   The Modern Greek Grammar (Kordoni and Neu 2005)
+
+-   The Spanish Resource Grammar (Marimon, Bel and Seghezzi 2007)
+
+-   The [NorSource](/NorSource) Grammar (Hellan and Haugereid, 2003)
+
+-   \[<http://nlxgroup.di.fc.ul.pt/lxgram/> LXGram\]: Portugese Grammar
+    (Branco and Costa, 2008)
+
 # Current events
 
 -   10/27/08: New trac site announced. Submit bug reports
