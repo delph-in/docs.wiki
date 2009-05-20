@@ -4,12 +4,19 @@ revisit the relevant areas of the code.
 
 -   In the following full type hierarchy:
 
-a := \*top\*. b := \*top\*. d := a & b. c := b. e := a & c. f := a & c.
+<!-- -->
+
+    a := *top*.
+    b := *top*.
+    d := a & b.
+    c := b.
+    e := a & c.
+    f := a & c.
 
 the LKB establishes a type hierarchy with redundant edges from a - f and
 a - e:
 
 \[<http://www.computational-semantics.com/webshare/inv-3-hierarchy-lkb.png>\]
 
-I expected a graph with 10 edges, rather than 12, since ‘a’ already
+One expects a graph with 10 edges, rather than 12, since ‘a’ already
 subsumes both ‘f’ and ‘e’ via ‘glbtype1’ and ‘glbtype2’.
