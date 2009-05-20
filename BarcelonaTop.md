@@ -35,58 +35,6 @@ and opportunity for small-group activities.
 
 ## Accommodation
 
-There are plenty of hotels close to the Universitat de Barcelona. The
-following ones offer special rates if you make your reservation before
-July-7th.
+------------------------------------------------------------------------
 
-|                                       |                           |             |             |
-|---------------------------------------|---------------------------|-------------|-------------|
-|                                       |                           | single room | double room |
-| Hotel Catalonia Ramblas 4\*           | c./ Pelayo, 28            | 107.-€      | 123,05.-€   |
-| Hotel Catalonia Duques de Bergara 4\* | c./ Bergara, 11           | 99.-€       | 115.-€      |
-| Hotel Catalonia Port 3\*              | c./ Ample, 1              | 90.-€       | 107.-€      |
-| Hotel Catalonia Avinyo 3\*            | c./ Avinyo, 16            | 90.-€       | 107.-€      |
-| Hotel Catalonia Albinoni 3\*          | c./ Portal de l’Angel, 17 | 90.-€       | 107.-€      |
-| Hotel Catalonia Aragón 3\*            | c./ Aragón 569            | 65,97.-€    | 85.-€       |
-
-Above rates are per room and night, including breakfast, wifi and 7 %
-VAT.
-
-Please contact the hotel directly to make your reservations,
-confirmations and/or cancellations.
-
-We also recommend the Investigadors Residence, c/ Hospital, 64
-(\[<http://www.resa.es/eng/residencias/investigadors/>\])
-
-## Previous and Future Meetings
-
--   2011 ? Seattle (co-located with HPSG)
-
--   2010 ???
-
--   2009 \[wiki:BarcelonaTop Barcelona\]
-
--   2008 \[wiki:[KyotoTop](KyotoTop) Kyoto\]
-
--   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
-
--   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
-
--   2005 \[wiki:[LisbonTop](LisbonTop) Lisbon\]
-
-## Contact
-
-If you have any questions or comments regarding local organization,
-please email [MontserratMarimon](/MontserratMarimon)
-(<montserrat.marimon@ub.edu>):
-
-    Montserrat Marimon <montserrat.marimon@ub.edu>
-    Universitat de Barcelona
-    Gran Via de les Corts Catalanes 585, 08007-Barcelona
-    Tel: +34 93 403 46 95
-    Fax: +34 93 318 98 22
-
-## Local Organizers
-
--   Montserrat Marimon (Universitat de Barcelona)
--   Núria Bel (Universitat Pompeu Fabra)
+:warning:
