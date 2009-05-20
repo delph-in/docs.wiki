@@ -35,7 +35,10 @@ and opportunity for small-group activities.
 
 ## Accommodation
 
-We recommend the Investigadors Residence, c/ Hospital, 64
+There are plenty of hotels close to the Universitat de Barcelona. The
+following ones offer special rates
+
+We also recommend the Investigadors Residence, c/ Hospital, 64
 (\[<http://www.resa.es/eng/residencias/investigadors/>\])
 
 Other hotels close to the University:
