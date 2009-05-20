@@ -55,6 +55,8 @@ VAT.
 To make your reservations, please fill in this form and send it directly
 to the hotel by email or fax. Also contact the hotel directly to make
 your confirmations and/or cancellations.
+
+We also recommend the "Investigadors" Residence, c./ Hospital 64
 (\[<http://www.resa.es/eng/residencias/investigadors/>\])
 
 ## Previous and Future Meetings
