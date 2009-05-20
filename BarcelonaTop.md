@@ -39,9 +39,11 @@ There are plenty of hotels close to the Universitat de Barcelona. The
 following ones offer special rates for single and double rooms if you
 make your reservation before July-7th.
 
--   Hotel Catalonia Ramblas 4\* - c./ Pelayo, 28 : 107.-€ / 123,05.-€
--   Hotel Catalonia Duques de Bergara 4\* - c./ Bergara, 11 : 99.-€ /
-    115.-€
+|                                                         |        |           |
+|---------------------------------------------------------|--------|-----------|
+| Hotel Catalonia Ramblas 4\* - c./ Pelayo, 28            | 107.-€ | 123,05.-€ |
+| Hotel Catalonia Duques de Bergara 4\* - c./ Bergara, 11 | 99.-€  | 115.-€    |
+
 -   Hotel Catalonia Port 3\* - c./ Ample, 1 : 90.-€ / 107.-€
 -   Hotel Catalonia Avinyo 3\* - c./ Avinyo, 16 : 90.-€ (single room) /
     107.-€ (double room)
