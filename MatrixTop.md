@@ -78,7 +78,8 @@ information.
 -   Georgetown University 2009: Ling 564, Computational Grammar
     Formalisms, taught by Tony Davis
 
--   OSU 2006: LINGUIST L614, taught by Michael Daniels
+-   OSU 2006: LINGUIST L614, Alternative Syntactic Theories, taught by
+    Michael Daniels
 
 # Grammars
 
