@@ -47,8 +47,10 @@ make your reservation before July-7th.
     107.-€ (double room)
 -   Hotel Catalonia Albinoni 3\* - c./ Portal de l’Angel, 17 : 90.-€
     (single room) / 107.-€ (double room)
--   Hotel Catalonia Aragón 3\* - c./ Aragón 569 : 65,97.-€ (single room)
-    / 85.-€ (double room)
+
+|                                             |                        |                     |
+|---------------------------------------------|------------------------|---------------------|
+| Hotel Catalonia Aragón 3\* - c./ Aragón 569 | 65,97.-€ (single room) | 85.-€ (double room) |
 
 Above rates are per room and night, including breakfast, wifi and 7 %
 VAT.
