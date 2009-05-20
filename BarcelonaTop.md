@@ -52,8 +52,6 @@ July-7th.
 Above rates are per room and night, including breakfast, wifi and 7 %
 VAT.
 
-attachment:hotel.pdf
-
 To make your reservations, please fill in this form and send it directly
 to the hotel by email or fax. Also contact the hotel directly to make
 your confirmations and/or cancellations.
