@@ -2,7 +2,7 @@ This page is a repository for documenting known issues with the LKB such
 that they can be investigated and corrected, should developers visit or
 revisit the relevant areas of the code.
 
-\* In the following full type hierarchy:
+-   In the following full type hierarchy:
 
 a := \*top\*. b := \*top\*. d := a & b. c := b. e := a & c. f := a & c.
 
