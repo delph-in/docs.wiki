@@ -56,29 +56,8 @@ To make your reservations, please fill in this form and send it directly
 to the hotel by email or fax. Also contact the hotel directly to make
 your confirmations and/or cancellations.
 
-We also recommend the "Investigadors" Residence, c/ Hospital, 64
-(\[<http://www.resa.es/eng/residencias/investigadors/>\])
-
-## Previous and Future Meetings
-
--   2011 ? Seattle (co-located with HPSG)
-
--   2010 ???
-
--   2009 \[wiki:BarcelonaTop Barcelona\]
-
--   2008 \[wiki:[KyotoTop](KyotoTop) Kyoto\]
-
--   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
-
--   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
-
--   2005 \[wiki:[LisbonTop](LisbonTop) Lisbon\]
-
-## Contact
-
-If you have any questions or comments regarding local organization,
-please email [MontserratMarimon](/MontserratMarimon)
+We also recommend the "Investigadors" Residence, c/ Hospital, 64 please
+email [MontserratMarimon](/MontserratMarimon)
 (<montserrat.marimon@ub.edu>):
 
     Montserrat Marimon <montserrat.marimon@ub.edu>
