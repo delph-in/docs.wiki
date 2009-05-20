@@ -38,6 +38,25 @@ and opportunity for small-group activities.
 There are plenty of hotels close to the Universitat de Barcelona. The
 following ones offer special rates
 
+-   Single Room Double Room
+
+<!-- -->
+
+-   Hotel Catalonia Ramblas 4\* - Pelayo, 28 (08001 BCN) 107.- €
+    123,05.- € Hotel Catalonia Duques de Bergara 4\* - Bergara, 11
+    (08002 BCN) 99.- € 115.- € Hotel Catalonia Port 3\* - Ample, 1
+    (08002 BCN) 90.- € 107.- € Hotel Catalonia Avinyo 3\* - Avinyo, 16
+    (08002 BCN) 90.- € 107.- € Hotel Catalonia Albinoni 3\* - Portal de
+    l’Angel, 17 (08002 BCN) 90.- € 107.- € Hotel Catalonia Aragón 3\* -
+    Aragón 569 (08026 BCN) 65,97.- € 85.- €
+
+Above rates are per room and night, including breakfast, wifi and 7 %
+VAT. Note that you need to book your hotel before July-5th to get the
+above rates.
+
+Please contact the hotel directly to make your reservations,
+confirmations and/or cancellations.
+
 We also recommend the Investigadors Residence, c/ Hospital, 64
 (\[<http://www.resa.es/eng/residencias/investigadors/>\])
 
