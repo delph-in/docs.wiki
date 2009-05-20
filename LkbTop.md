@@ -58,6 +58,8 @@ the following topics:
 -   [LkbWishlist](LkbWishlist): suggestions/request for extensions to
     the LKB.
 
+-   [LkbBugs](LkbBugs): known issues with incorrect behavior in the LKB.
+
 -   [LkbConventions](LkbConventions): Conventions followed by many
     grammar writers.
 
