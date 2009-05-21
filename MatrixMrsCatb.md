@@ -191,7 +191,7 @@ follow it.
 
 The **en/1010** is there so that we can produce texts aligned between
 different languages. We should be able to align each language with
-English (e.g. in this case ja:10 with en:1010), and then use English as
+English (e.g. in this case ja/10 with en/1010), and then use English as
 a pivot to align other languages. Note that this will appear in the item
 file as a comment.
 
