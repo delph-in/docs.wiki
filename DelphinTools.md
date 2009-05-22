@@ -8,14 +8,17 @@ Institute of Science and Technology
 
 ## Installation
 
+Reference Link: <http://cl.naist.jp/~eric-n/hg/delphintools>
+
 \* Via mercurial
 $ hg pull 'http://cl.naist.jp/\~eric-n/hg/delphintools' /path/to/delphintools
+
 \* Via tarball
 
-$ wget 'http://cl.naist.jp/\~eric-n/hg/delphintools/archive/tip.tar.gz' -O /path/to/delphintools.tgz
-$ cd /path/to/ && tar -zxvf delphintools.tgz
+    $ wget 'http://cl.naist.jp/~eric-n/hg/delphintools/archive/tip.tar.gz' -O /path/to/delphintools.tgz
+    $ cd /path/to/ && tar -zxvf delphintools.tgz
 
-## Shell Environment Setup
+### Shell Environment Setup
 
 Add the following to your .bashrc
 
