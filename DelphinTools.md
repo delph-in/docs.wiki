@@ -1,4 +1,4 @@
-# Delphin Tools
+# Objective
 
 scripts for automating parsing, translation, and generation within the
 Delphin HPSG framework
