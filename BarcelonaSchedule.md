@@ -37,6 +37,10 @@ summit@delph-in.net.
 # Discussions
 
 30-60 minutes. Each with a moderator and a scribe assigned beforehand.
+Proposed ideas include:
+
+-   Evaluation
+-   Modes of cooperation
 
 # Short Presentations
 
@@ -45,3 +49,5 @@ summit@delph-in.net.
 # Full Presentations
 
 40 minutes (30+10)
+
+-   Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)
