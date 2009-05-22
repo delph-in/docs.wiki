@@ -33,6 +33,8 @@ summit@delph-in.net.
 # Tutorials
 
 -   Chart Mapping in PET (Peter Adolphs)
+-   Disambiguation in PET and LOGON (requested)
+-   Handling of unknown words (requested)
 
 # Discussions
 
@@ -41,13 +43,19 @@ Proposed ideas include:
 
 -   Evaluation
 -   Modes of cooperation
+-   Parallel corpus (reprise)
 
 # Short Presentations
 
 20 minutes (15+5)
+
+-   Cheetah (Bart Cramer)
+-   Lisbon status update (Antonio Branco)
 
 # Full Presentations
 
 40 minutes (30+10)
 
 -   Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)
+
+-   [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)
