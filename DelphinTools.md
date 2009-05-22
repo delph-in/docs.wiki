@@ -36,15 +36,16 @@ creates a collection of profiles from a bitext-formatted input file.
 Prior to any processing, logon\_do should be invoked with the --bitext
 (or -b option) to create a directory to store future profiles in:
 
-    $ logon_do --bitext /path/to/bitext.txt /path/to/profile_top
-    $ ls /path/to/profile_top/*
-    /path/to/profile_top/bitext:
-    object  original
+$ logon\_do --bitext /path/to/bitext.txt /path/to/profile\_top
 
 The above command will create the directory /path/to/profile\_top and a
 subdirectory bitext/ that contains the original bitext file (called
 original) and a bitext file with the source and target language swapped
 (object) that is used for parsing and paraphrasing the target language.
+
+    $ ls /path/to/profile_top/*
+    /path/to/profile_top/bitext:
+    object  original
 
 ## USING logon\_do
 
