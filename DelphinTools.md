@@ -1,7 +1,7 @@
 # Objective
 
-scripts for automating parsing, translation, and generation within the
-Delphin HPSG framework
+These files are scripts for automating parsing, translation, and
+generation within the Delphin HPSG framework.
 
 Original Author: Eric Nichols &lt;<eric-n@is.naist.jp>&gt; Nara
 Institute of Science and Technology
@@ -62,7 +62,6 @@ $ cd /path/to/profile\_top && logon\_do --grammar jaen --task smrs
 Once parsing is complete, the profile smrs will contain the parse
 results:
 
-$ ls /path/to/profile/smrs
-
-    analysis  decision  fold  item-phenomenon  output     parse       preference  result  run    set   update
-    daughter  edge      item  item-set         parameter  phenomenon  relations   rule    score  tree
+{{{$ ls /path/to/profile/smrs analysis decision fold item-phenomenon
+output parse preference result run set update daughter edge item
+item-set parameter phenomenon relations rule score tree }}}
