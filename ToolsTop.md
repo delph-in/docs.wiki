@@ -18,3 +18,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
 -   \[wiki:[EgadTop](EgadTop) Egad\]: Error mining and grammar analysis
     through generation results.
+
+-   \[wiki:[DelphinToolsTop](/DelphinToolsTop) "Delphin Tools"\] : Tools
+    for automatically efficiently running LOGON to create appropriate
+    MRSs: source language, transfer, target language, variational.
