@@ -30,3 +30,43 @@ Add the following to your .bashrc
 delphintools/bin/logon\_do provides a simple interface for parsing,
 tranlating, and generating using the LOGON binary. It automatically
 creates a collection of profiles from a bitext-formatted input file.
+
+## Creating a Profile Top
+
+Prior to any processing, logon\_do should be invoked with the --bitext
+(or -b option) to create a directory to store future profiles in:
+
+    $ logon_do --bitext /path/to/bitext.txt /path/to/profile_top
+    $ ls /path/to/profile_top/*
+    /path/to/profile_top/bitext:
+    object  original
+
+The above command will create the directory /path/to/profile\_top and a
+subdirectory bitext/ that contains the original bitext file (called
+original) and a bitext file with the source and target language swapped
+(object) that is used for parsing and paraphrasing the target language.
+
+## USING logon\_do
+
+usage: logon\_do -g\|--grammar &lt;jaen\|enen&gt; -t\|--task
+&lt;smrs\|tmrs\|pmrs\|gmrs\|vmrs\|omrs\|imrs&gt;
+\[/path/to/profile\_top\]
+
+Calling logon\_do in the following manner will create the profile
+/path/to/profile\_top/smrs and parse the source sentences in
+bitext/original with the Japanese grammar Jacy.
+
+$ logon\_do --grammar jaen --task smrs /path/to/profile\_top
+
+If /path/to/profile is omitted, logon\_do will default to the current
+directory. So the following command is equivalent:
+
+$ cd /path/to/profile\_top && logon\_do --grammar jaen --task smrs
+
+Once parsing is complete, the profile smrs will contain the parse
+results:
+
+$ ls /path/to/profile/smrs
+
+    analysis  decision  fold  item-phenomenon  output     parse       preference  result  run    set   update
+    daughter  edge      item  item-set         parameter  phenomenon  relations   rule    score  tree
