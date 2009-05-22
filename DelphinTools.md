@@ -29,7 +29,7 @@ Add the following to your .bashrc
             . $DTHOME/setup.sh
     fi
 
-## Automation With logon\_do
+## Automation with logon\_do
 
 delphintools/bin/logon\_do provides a simple interface for parsing,
 tranlating, and generating using the LOGON binary. It automatically
