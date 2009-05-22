@@ -50,22 +50,23 @@ original) and a bitext file with the source and target language swapped
 ## Using logon\_do
 
 usage:
-logon\_do -g\|--grammar &lt;jaen\|enen&gt; -t\|--task &lt;smrs\|tmrs\|pmrs\|gmrs\|vmrs\|omrs\|imrs&gt; \[/path/to/profile\_top\]
+
+    logon_do -g|--grammar <jaen|enen> -t|--task <smrs|tmrs|pmrs|gmrs|vmrs|omrs|imrs> [/path/to/profile_top]
 
 Calling logon\_do in the following manner will create the profile
 /path/to/profile\_top/smrs and parse the source sentences in
 bitext/original with the Japanese grammar Jacy.
 
-$ logon\_do --grammar jaen --task smrs /path/to/profile\_top
+    $ logon_do --grammar jaen --task smrs /path/to/profile_top
 
 If /path/to/profile is omitted, logon\_do will default to the current
 directory. So the following command is equivalent:
 
-$ cd /path/to/profile\_top && logon\_do --grammar jaen --task smrs
+    $ cd /path/to/profile_top && logon_do --grammar jaen --task smrs
 
 Once parsing is complete, the profile smrs will contain the parse
 results:
 
-{{{$ ls /path/to/profile/smrs analysis decision fold item-phenomenon
-output parse preference result run set update daughter edge item
-item-set parameter phenomenon relations rule score tree }}}
+    $ ls /path/to/profile/smrs
+    analysis  decision  fold  item-phenomenon  output     parse       preference  result  run    set   update
+    daughter  edge      item  item-set         parameter  phenomenon  relations   rule    score  tree
