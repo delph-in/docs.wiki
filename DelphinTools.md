@@ -69,3 +69,28 @@ results:
     $ ls /path/to/profile/smrs
     analysis  decision  fold  item-phenomenon  output     parse       preference  result  run    set   update
     daughter  edge      item  item-set         parameter  phenomenon  relations   rule    score  tree
+
+## SUPPORTED GRAMMARS
+
+Currently, the following grammars are supported.
+
+jaen: Japanese-&gt;English translation enen: English-&gt;English
+paraphrasing (tmrs, gmrs, omrs, and imrs are not currently supported)
+
+Users can add support for their own systems by copying and modifying the
+settings files for an existing grammar to call appropriate TSDB CPUs for
+each task:
+
+$ cp -r lisp/jaen lisp/koen $ emacs lisp/koen/\*.lisp
+
+## SUPPORTED TASKS
+
+Currently, the following tasks are supported.
+
+    smrs: MRS from parsing source language
+    tmrs: MRS from applying transfer grammar to smrs
+    pmrs: "partial transfer" results -- MRS containing mix of translated and untranslated rels from applying transfer grammar to smrs
+    gmrs: MRS from applying generation grammar to tmrs
+    vmrs: variants (i.e. paraphrases) of source language parses in smrs
+    omrs: MRS from parsing "object" (i.e. target) language
+    imrs: "iikae" (i.e. paraphrases) of target language parses in omrs
