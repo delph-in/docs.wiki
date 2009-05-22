@@ -9,28 +9,23 @@ Institute of Science and Technology
 ## Installation
 
 \* Via mercurial
-
-$ hg pull '<http://cl.naist.jp/~eric-n/hg/delphintools>'
-/path/to/delphintools
-
+$ hg pull 'http://cl.naist.jp/\~eric-n/hg/delphintools' /path/to/delphintools
 \* Via tarball
 
-$ wget '<http://cl.naist.jp/~eric-n/hg/delphintools/archive/tip.tar.gz>'
--O /path/to/delphintools.tgz $ cd /path/to/ && tar -zxvf
-delphintools.tgz
+$ wget 'http://cl.naist.jp/\~eric-n/hg/delphintools/archive/tip.tar.gz' -O /path/to/delphintools.tgz
+$ cd /path/to/ && tar -zxvf delphintools.tgz
 
-## SHELL ENVIRONMENT SETUP
+## Shell Environment Setup
 
 Add the following to your .bashrc
 
-\# Batch processing with Delphin DTHOME=/path/to/delphintools if \[ -f
-$DTHOME/setup.sh \]; then
+    # Batch processing with Delphin
+    DTHOME=/path/to/delphintools
+    if [ -f $DTHOME/setup.sh ]; then
+            . $DTHOME/setup.sh
+    fi
 
--   $DTHOME/setup.sh
-
-fi
-
-## AUTOMATION WITH LOGON\_DO
+## Automation With logon\_do
 
 delphintools/bin/logon\_do provides a simple interface for parsing,
 tranlating, and generating using the LOGON binary. It automatically
