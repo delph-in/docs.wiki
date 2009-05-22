@@ -40,7 +40,7 @@ creates a collection of profiles from a bitext-formatted input file.
 Prior to any processing, logon\_do should be invoked with the --bitext
 (or -b option) to create a directory to store future profiles in:
 
-$ logon\_do --bitext /path/to/bitext.txt /path/to/profile\_top
+    $ logon_do --bitext /path/to/bitext.txt /path/to/profile_top
 
 The above command will create the directory /path/to/profile\_top and a
 subdirectory bitext/ that contains the original bitext file (called
@@ -50,8 +50,7 @@ original) and a bitext file with the source and target language swapped
 ## Using logon\_do
 
 usage:
-
-    logon_do -g|--grammar <jaen|enen> -t|--task <smrs|tmrs|pmrs|gmrs|vmrs|omrs|imrs> [/path/to/profile_top]
+logon\_do -g\|--grammar &lt;jaen\|enen&gt; -t\|--task &lt;smrs\|tmrs\|pmrs\|gmrs\|vmrs\|omrs\|imrs&gt; \[/path/to/profile\_top\]
 
 Calling logon\_do in the following manner will create the profile
 /path/to/profile\_top/smrs and parse the source sentences in
