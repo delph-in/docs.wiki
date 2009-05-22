@@ -81,7 +81,8 @@ Users can add support for their own systems by copying and modifying the
 settings files for an existing grammar to call appropriate TSDB CPUs for
 each task:
 
-$ cp -r lisp/jaen lisp/koen $ emacs lisp/koen/\*.lisp
+    $ cp -r lisp/jaen lisp/koen
+    $ emacs lisp/koen/*.lisp
 
 ## SUPPORTED TASKS
 
