@@ -49,7 +49,6 @@ Proposed ideas include:
 
 20 minutes (15+5)
 
--   Cheetah (Bart Cramer)
 -   Lisbon status update (Antonio Branco)
 
 # Full Presentations
@@ -59,3 +58,7 @@ Proposed ideas include:
 -   Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)
 
 -   [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)
+
+# Student Session
+
+-   Cheetah (Bart Cramer)
