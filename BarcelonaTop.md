@@ -52,6 +52,12 @@ July-7th.
 Above rates are per room and night, including breakfast, wifi and 7 %
 VAT.
 
+To make your reservation at one of these hotels please send an email to
+<congresos.incentivos2@hoteles-catalonia.es> with subject "delph-in
+2009" and saying "I will be participating in DELPH-IN 2009 and would
+like to make a reservation for a hotel room." They should then email you
+back and ask your reservation request.
+
 We also recommend the "Investigadors" Residence, c./ Hospital 64
 (\[<http://www.resa.es/eng/residencias/investigadors/>\])
 
