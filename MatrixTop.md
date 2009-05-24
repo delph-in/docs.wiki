@@ -81,6 +81,12 @@ information.
 -   OSU 2006: LINGUIST L614, Alternative Syntactic Theories, taught by
     Michael Daniels
 
+-   \[<http://lingo.stanford.edu/courses/07/lsa/> Bender, Flickinger &
+    Oepen's course\], LSA Institute 2007
+
+-   \[<http://hpsg.stanford.edu/05inst/> Sag, Wasow & Bender's course\],
+    LSA Institute 2005
+
 # Grammars
 
 The Grammar Matrix has been used as the basis for the following
