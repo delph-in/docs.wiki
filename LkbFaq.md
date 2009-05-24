@@ -221,7 +221,7 @@ current version and make the appropriate changes to use the current
 
 ### The greatest lower bound introduction code leaves redundant links in place
 
-Known LKB problem - believed fixed in 2003.
+Known LKB problem - see [LkbBugs](LkbBugs).
 
 ### Temporary lexicons
 
