@@ -33,6 +33,12 @@ message like:
 In this case you need to install the right version of libXm. Please see
 [LkbInstallation](LkbInstallation) for more information.
 
+1.2 Also on 64-bit systems, if you get an error to the effect that
+libXm.so.4 couldn't be found, you can fix it by creating a symbolic link
+in $(DELPHINHOME)/lkb/lib/linux.x86.64 as follows:
+
+    ◦ln -s libXm.so.3 libXm.so.4
+
 1.  The LKB interaction window appears but none of the menus work. This
     happens when you have lesstif installed. You will have to
     remove/relocate the lesstif libraries and install Open Motif.
