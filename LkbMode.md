@@ -7,6 +7,8 @@ keybindings to save precious key strokes.
 
 ## Key Bindings
 
+The "⁁" shows where the cursor is placed at the end of the command.
+
 -   **C-c p**: parse using the main grammar (lkb::do-parse-tty "⁁")
 
 <!-- -->
@@ -36,3 +38,14 @@ keybindings to save precious key strokes.
     **C-c L**: show a word (expanded)
 
     -   (lkb::show-word-aux-tty "⁁" t)
+
+You can also use commands from Inferior Common Lisp, such as the
+extremely useful:
+
+-   **C-c C-p**:find the previous command
+
+    -   fi:pop-input
+
+    **C-c C-n**: find the next command in the ring
+
+    -   fi:push-input
