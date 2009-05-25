@@ -35,6 +35,15 @@ This probably means that cheap has died! Try calling cheap as:
 cheap -tsdb language.grm to see if it is working properly in tsdb mode.
 This was a common problem in 2004.
 
+### parse-interactively(): error \`maximum number of active sessions exhausted'
+
+If after loading your grammar, the parser, the transfer grammar, and the
+generator, you encounter such in error then it might be that your \~/tmp
+directory contains some old rubbish .pvm files that need to be removed
+manually.
+
+-   Remove any .pvm files and restart your logon process and try again.
+
 # Keyboard Freeze
 
 If you are using SCIM as an input mode (the default for recent Debian
