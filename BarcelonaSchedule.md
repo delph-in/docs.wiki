@@ -66,3 +66,8 @@ Proposed ideas include:
 # Student Session
 
 -   Cheetah (Bart Cramer)
+
+# Demos
+
+-   [JaEn](/JaEn) parallel corpus (Francis Bond); fits with parallel
+    corpora discussion
