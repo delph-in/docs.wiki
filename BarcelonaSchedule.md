@@ -35,6 +35,7 @@ summit@delph-in.net.
 -   Chart Mapping in PET (Peter Adolphs)
 -   Disambiguation in PET and LOGON (requested)
 -   Handling of unknown words (requested)
+-   Setting up an MT system (Francis Bond)
 
 # Discussions
 
@@ -44,12 +45,15 @@ Proposed ideas include:
 -   Evaluation
 -   Modes of cooperation
 -   Parallel corpus (reprise)
+-   Issues in paraphrasing: internal v. external MRS, paraphrasing
+    models, rule acquisition (Bond)
 
 # Short Presentations
 
 20 minutes (15+5)
 
 -   Lisbon status update (Antonio Branco)
+-   NICT site report (Francis Bond, may need longer slot)
 
 # Full Presentations
 
