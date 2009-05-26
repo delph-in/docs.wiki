@@ -37,6 +37,7 @@ summit@delph-in.net.
 -   Handling of unknown words (requested)
 -   Setting up an MT system (Francis Bond)
 -   Semantic inference (Richard Bergmair, pending travel funds)
+-   Robustness techniques (Yi Zhang)
 
 # Discussions
 
