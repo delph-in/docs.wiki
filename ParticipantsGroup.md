@@ -81,7 +81,7 @@ interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
-    -   (July 20 - 24 (if travel funds are available))
+    -   (July 20 - 24)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
