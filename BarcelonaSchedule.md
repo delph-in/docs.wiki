@@ -50,6 +50,7 @@ Proposed ideas include:
 -   Parallel corpus (reprise)
 -   Issues in paraphrasing: internal v. external MRS, paraphrasing
     models, rule acquisition (Bond)
+-   MRS design, focus on tense/aspect
 
 # Short Presentations
 
@@ -57,6 +58,7 @@ Proposed ideas include:
 
 -   Lisbon status update (Antonio Branco)
 -   NICT site report (Francis Bond, may need longer slot)
+-   Matrix dev group/UW site report (Laurie Poulson)
 
 # Full Presentations
 
@@ -71,6 +73,7 @@ Proposed ideas include:
 # Student Session
 
 -   Cheetah (Bart Cramer)
+-   Egad (Michael Goodman)
 
 # Demos
 
