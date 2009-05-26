@@ -87,6 +87,8 @@ information.
 -   \[<http://hpsg.stanford.edu/05inst/> Sag, Wasow & Bender's course\],
     LSA Institute 2005
 
+-   Gautam Sengupta's courses, University of Hyderabad
+
 # Grammars
 
 The Grammar Matrix has been used as the basis for the following
