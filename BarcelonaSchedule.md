@@ -73,7 +73,11 @@ Proposed ideas include:
 # Student Session
 
 -   Cheetah (Bart Cramer)
+
 -   Egad (Michael Goodman)
+
+-   Feature comparison of Japanese and English parse ranking (Bill
+    [McNeill](/McNeill))
 
 # Demos
 
