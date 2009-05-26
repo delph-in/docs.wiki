@@ -1,7 +1,7 @@
 # Feedback Cleaning of JaEn MTRs on the Tanaka Corpus
 
 Feedback cleaning of [JaEn](/JaEn) MTRs in the spirit of Imamura et. al
-(<http://www.ldc.upenn.edu/acl/P/P03/P03-1057.pdf> \[ACL 2003\]).
+(\[<http://www.ldc.upenn.edu/acl/P/P03/P03-1057.pdf> ACL 2003\]).
 Calculate the average of the delta between the best translation for each
 sentence covered by a rule and the translations not including that rule.
 We will throw out rules that have a delta worse than a certain
