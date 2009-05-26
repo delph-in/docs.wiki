@@ -63,6 +63,8 @@ Proposed ideas include:
 
 -   [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)
 
+-   SlaviGraM and the Russian Resource Grammar (Tania Avgustinova)
+
 # Student Session
 
 -   Cheetah (Bart Cramer)
