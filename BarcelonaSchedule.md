@@ -36,6 +36,7 @@ summit@delph-in.net.
 -   Disambiguation in PET and LOGON (requested)
 -   Handling of unknown words (requested)
 -   Setting up an MT system (Francis Bond)
+-   Semantic inference (Richard Bergmair, pending travel funds)
 
 # Discussions
 
