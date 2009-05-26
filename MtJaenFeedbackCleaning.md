@@ -164,3 +164,6 @@
 | THING\_N\_REL-THING\_REL-MTR                              | 0.303852     | 42                 |
 | WHICH\_Q                                                  | 0.303852     | 42                 |
 | YUUGATA\_N\_REL-EVENING\_N\_REL                           | 0.303852     | 42                 |
+
+Feedback cleaning of [JaEn](/JaEn) MTRs in the spirit of Imamura et. al
+(ACL 2003).
