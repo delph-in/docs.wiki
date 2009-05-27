@@ -43,16 +43,19 @@ summit@delph-in.net.
 # Discussions
 
 30-60 minutes. Each with a moderator and a scribe assigned beforehand.
-Proposed ideas include:
+Proposed ideas (proposers) include:
 
--   Evaluation
--   Modes of cooperation
--   Parallel corpus (reprise)
+-   Evaluation (Marimon)
+-   Modes of cooperation (Marimon)
+-   Parallel corpus (reprise) (Branco)
 -   Issues in paraphrasing: internal v. external MRS, paraphrasing
     models, rule acquisition (Bond)
--   MRS design, focus on tense/aspect
--   Chart-mapping in the LKB
--   MRS post-processing
+-   MRS design, focus on tense/aspect (Poulson)
+-   Chart-mapping in the LKB (Crysmann)
+-   MRS post-processing (Crysmann)
+-   Advanced pre-processing: (coreference resolution, shallow divide and
+    conquer approaches, punctuation, text repair, chart mapping, unknown
+    word handling) (Schaefer)
 
 # Short Presentations
 
@@ -94,3 +97,5 @@ Proposed ideas include:
 
 -   [JaEn](/JaEn) parallel corpus (Francis Bond); fits with parallel
     corpora discussion
+
+-   HyLaP (Ulrich Schaefer)
