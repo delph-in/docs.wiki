@@ -51,17 +51,24 @@ Proposed ideas include:
 -   Issues in paraphrasing: internal v. external MRS, paraphrasing
     models, rule acquisition (Bond)
 -   MRS design, focus on tense/aspect
+-   Chart-mapping in the LKB
+-   MRS post-processing
 
 # Short Presentations
 
 20 minutes (15+5)
 
 -   Lisbon status update (Antonio Branco)
--   NICT site report (Francis Bond, may need longer slot)
--   Matrix dev group/UW site report (Laurie Poulson)
--   Developing a Russian HPSG based on the Russian National
 
-Corpus (Tania Avgustinova, Yi Zhang)
+-   NICT site report (Francis Bond, may need longer slot)
+
+-   Matrix dev group/UW site report (Laurie Poulson)
+
+-   Developing a Russian HPSG based on the Russian National Corpus
+    (Tania Avgustinova, Yi Zhang)
+
+-   Status report: GG and friends ([DeEn](/DeEn), [EnDe](/EnDe))
+    (Berthold Crysmann)
 
 # Full Presentations
 
@@ -70,6 +77,9 @@ Corpus (Tania Avgustinova, Yi Zhang)
 -   Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)
 
 -   [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)
+
+-   HaG: Autosegmental phonology, category underspecification, type
+    raising (Berthold Crysmann), with demo
 
 # Student Session
 
