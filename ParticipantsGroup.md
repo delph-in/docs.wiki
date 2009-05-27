@@ -15,6 +15,8 @@ interfere with access control.
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
+    -   (expected present)
+
 -   [TimBaldwin](TimBaldwin)
 
     -   (hoping to make it for some part in some form)
@@ -29,11 +31,15 @@ interfere with access control.
 
 -   [RichardBergmair](RichardBergmair)
 
+    -   (expected present, funding permitted)
+
 -   [FrancisBond](FrancisBond)
 
     -   (July 20 - 24)
 
 -   [AntonioBranco](AntonioBranco)
+
+    -   (expected present)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
@@ -208,3 +214,5 @@ interfere with access control.
     -   (July 20 - 24)
 
 -   [YiZhang](YiZhang)
+
+h
