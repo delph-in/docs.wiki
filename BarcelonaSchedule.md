@@ -59,6 +59,9 @@ Proposed ideas include:
 -   Lisbon status update (Antonio Branco)
 -   NICT site report (Francis Bond, may need longer slot)
 -   Matrix dev group/UW site report (Laurie Poulson)
+-   Developing a Russian HPSG based on the Russian National
+
+Corpus (Tania Avgustinova, Yi Zhang)
 
 # Full Presentations
 
@@ -67,8 +70,6 @@ Proposed ideas include:
 -   Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)
 
 -   [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)
-
--   SlaviGraM and the Russian Resource Grammar (Tania Avgustinova)
 
 # Student Session
 
