@@ -99,12 +99,14 @@ grammars:
 -   \[<http://wiki.delph-in.net/moin/KrgTop> KRG\]: The Korean Resource
     Grammar (Kim and Yang, 2003)
 
--   The Modern Greek Grammar (Kordoni and Neu 2005)
+-   The Modern Greek Grammar (Kordoni and Neu, 2005)
 
--   The Spanish Resource Grammar (Marimon, Bel and Seghezzi 2007)
+-   The Spanish Resource Grammar (Marimon, Bel and Seghezzi, 2007)
 
 -   \[<http://nlxgroup.di.fc.ul.pt/lxgram/> LXGram\]: Portuguese Grammar
     (Branco and Costa, 2008)
+
+-   HaG (Hausa Grammar; Crysmann, 2009)
 
 # Current events
 
