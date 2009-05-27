@@ -165,7 +165,7 @@ interfere with access control.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
-    -   (expected present)
+    -   (July 20 - 24)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
@@ -214,5 +214,3 @@ interfere with access control.
     -   (July 20 - 24)
 
 -   [YiZhang](YiZhang)
-
-h
