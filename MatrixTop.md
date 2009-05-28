@@ -106,8 +106,8 @@ grammars:
 -   \[<http://nlxgroup.di.fc.ul.pt/lxgram/> LXGram\]: Portuguese Grammar
     (Branco and Costa, 2008)
 
--   \[<http://hag.emmtee.net/logon> HaG\] (Hausa Grammar;
-    Crysmann, 2009)
+-   \[<http://chefpferd.ikp.uni-bonn.de:8105/logon> HaG\] (Hausa
+    Grammar; Crysmann, 2009)
 
 # Current events
 
