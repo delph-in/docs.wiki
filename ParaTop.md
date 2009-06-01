@@ -13,6 +13,23 @@ or corrections as you see fit.
 -   **More variation**: create a monolingual Machine Translation system
     (see [MachineTranslationTop](MachineTranslationTop))
 
+In this case, the monolingual machine translation should use the
+*external* MRS exposed by the Semantic Interface
+(\[wiki:[RmrsSemi](RmrsSemi) SEM-I\]), not the internal MRS, for the
+following reasons:
+
+1.  the SEM-I is the interface to outside resources, such as
+    [WordNet](/WordNet), which may also be used in generation
+
+2.  the internal MRS is subject to restructuring as the quest for ever
+    better linguistic analysis proceeds
+
+3.  the mtr.tdl used in MT refers to the external MRS
+
+The SEM-I should, therefore, expose enough information for the
+paraphrase engine, including some hierarchies among types, this must be
+done manually at present.
+
 # Applications
 
 ## Expanding Training Data for Statistical MT
