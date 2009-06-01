@@ -84,6 +84,8 @@ Proposed ideas (proposers) include:
 -   HaG: Autosegmental phonology, category underspecification, type
     raising (Berthold Crysmann), with demo
 
+-   Norsource verb types/verb constructions code (Lars Hellan)
+
 # Student Session
 
 -   Cheetah (Bart Cramer)
