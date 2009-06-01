@@ -73,6 +73,8 @@ Proposed ideas (proposers) include:
 -   Status report: GG and friends ([DeEn](/DeEn), [EnDe](/EnDe))
     (Berthold Crysmann)
 
+-   [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)
+
 # Full Presentations
 
 40 minutes (30+10)
@@ -85,6 +87,8 @@ Proposed ideas (proposers) include:
     raising (Berthold Crysmann), with demo
 
 -   Norsource verb types/verb constructions code (Lars Hellan)
+
+-   Deterministic incremental HPSG parsing (Gisle Ytrestøl)
 
 # Student Session
 
