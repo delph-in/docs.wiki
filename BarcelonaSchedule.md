@@ -101,6 +101,8 @@ Proposed ideas (proposers) include:
 
 -   Deterministic incremental HPSG parsing (Gisle Ytrestøl)
 
+-   Laurie Poulson
+
 # Demos
 
 -   [JaEn](/JaEn) parallel corpus (Francis Bond); fits with parallel
