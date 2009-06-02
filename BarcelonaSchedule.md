@@ -103,7 +103,7 @@ Proposed ideas (proposers) include:
 
 -   Laurie Poulson
 
--   Micha Jellinghaus
+-   Transfer Rule Acquisition for MT (Micha Jellinghaus)
 
 # Demos
 
