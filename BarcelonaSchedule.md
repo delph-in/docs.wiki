@@ -88,7 +88,7 @@ Proposed ideas (proposers) include:
 
 -   Norsource verb types/verb constructions code (Lars Hellan)
 
--   Deterministic incremental HPSG parsing (Gisle Ytrestøl)
+-   Updates from the ERG and Redwoods treebanks
 
 # Student Session
 
@@ -98,6 +98,8 @@ Proposed ideas (proposers) include:
 
 -   Feature comparison of Japanese and English parse ranking (Bill
     [McNeill](/McNeill))
+
+-   Deterministic incremental HPSG parsing (Gisle Ytrestøl)
 
 # Demos
 
