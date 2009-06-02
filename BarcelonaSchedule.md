@@ -103,6 +103,8 @@ Proposed ideas (proposers) include:
 
 -   Laurie Poulson
 
+-   Micha Jellinghaus
+
 # Demos
 
 -   [JaEn](/JaEn) parallel corpus (Francis Bond); fits with parallel
