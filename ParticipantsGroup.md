@@ -25,6 +25,8 @@ interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
+    -   (resident)
+
 -   [EmilyBender](EmilyBender)
 
     -   (tied up at GMT-7; hoping to video-conference)
@@ -135,6 +137,8 @@ interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
+    -   (resident)
+
 -   [DavidMartinez](/DavidMartinez)
 
 -   [BillMcNeill](BillMcNeill)
@@ -153,7 +157,7 @@ interfere with access control.
 
 -   [StephanOepen](StephanOepen)
 
-    -   (trying for July 20 - 22)
+    -   (July 20 - 22)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
@@ -161,7 +165,7 @@ interfere with access control.
 
 -   [LauriePoulson](LauriePoulson)
 
-    -   (July 20-24)
+    -   (July 20 - 24)
 
 -   [CjRupp](/CjRupp)
 
@@ -222,3 +226,5 @@ interfere with access control.
     -   (July 20 - 24)
 
 -   [YiZhang](YiZhang)
+
+    -   (expected present)
