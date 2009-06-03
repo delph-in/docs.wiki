@@ -71,6 +71,7 @@
 
 |                   |                                                                                                                                                                                                                        |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **JACY\_EXP**     | Francis' experimental uncommitted Jacy fixes                                                                                                                                                                           |
 | **FEEDBACK **     | feedback cleaning round \#1 (feedback clean won ;\_;)                                                                                                                                                                  |
 | JACY\_SVN         | re-checked out Jacy SVN                                                                                                                                                                                                |
 | PN\_FIX           | make pn-omtr inherit from pn-mtr instead of proper\_noun-mtr                                                                                                                                                           |
