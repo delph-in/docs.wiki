@@ -13,7 +13,7 @@ the [itsdb](/itsdb) software package):
 
 -   \[wiki:[MatrixMrsTestSuiteNo](MatrixMrsTestSuiteNo) Norwegian\]
 
--   [MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek
+-   \[wiki:[MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek\]
 
 -   \[wiki:[MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French\]
 
@@ -25,6 +25,10 @@ the [itsdb](/itsdb) software package):
 
 -   [MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw) Mandarin (Taiwan;
     Traditional characters)
+
+-   \[wiki:[MatrixMrsTestSuiteRu](MatrixMrsTestSuiteRu) Russian\]
+
+-   \[wiki:[MatrixMrsTestSuiteBg](MatrixMrsTestSuiteBg) Bulgarian\]
 
 ## Multilingual Test Suite
 
