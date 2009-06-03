@@ -23,12 +23,12 @@ the [itsdb](/itsdb) software package):
 
 -   \[wiki:[MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish\]
 
--   [MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw) Mandarin (Taiwan;
-    Traditional characters)
+-   \[wiki:[MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw) Mandarin\]
+    (Taiwan; Traditional characters)
 
--   [MatrixMrsTestSuiteRu](MatrixMrsTestSuiteRu) Russian
+-   \[[MatrixMrsTestSuiteRu](MatrixMrsTestSuiteRu) Russian\]
 
--   [MatrixMrsTestSuiteBg](MatrixMrsTestSuiteBg) Bulgarian
+-   \[[MatrixMrsTestSuiteBg](MatrixMrsTestSuiteBg) Bulgarian\]
 
 ## Multilingual Test Suite
 
