@@ -26,9 +26,9 @@ the [itsdb](/itsdb) software package):
 -   \[wiki:[MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw) Mandarin\]
     (Taiwan; Traditional characters)
 
--   \[[MatrixMrsTestSuiteRu](MatrixMrsTestSuiteRu) Russian\]
+-   \[wiki:[MatrixMrsTestSuiteRu](MatrixMrsTestSuiteRu) Russian\]
 
--   \[[MatrixMrsTestSuiteBg](MatrixMrsTestSuiteBg) Bulgarian\]
+-   \[wiki:[MatrixMrsTestSuiteBg](MatrixMrsTestSuiteBg) Bulgarian\]
 
 ## Multilingual Test Suite
 
