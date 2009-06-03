@@ -77,7 +77,7 @@ interfere with access control.
 
 -   [DanFlickinger](DanFlickinger)
 
-    -   (expected present)
+    -   (July 20 - 24)
 
 -   [AntskeFokkens](AntskeFokkens)
 
