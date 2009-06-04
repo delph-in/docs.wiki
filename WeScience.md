@@ -13,8 +13,8 @@ resource \[<http://en.wikipedia.org> Wikipedia\]), with the long-term
 goal of relating natural language semantics and taxonomic knowledge, for
 example in relation extraction or ontology learning applications. As a
 complementary element, we plan to include a selection of scientific
-articles (from the \[<http://aclweb.org/anthology-new/> ACL
-Anthology\]), with candidate applications ranging over, among others,
+articles (from the \[<http://aclweb.org/anthology-new/> ACL Anthology\],
+for example), with candidate applications ranging over, among others,
 function and attitude analysis for citations, attribution tracking,
 indexing by complex content properties (for example specific sub-fields,
 hypotheses, methods used), association to encyclopedia entries (or
