@@ -101,8 +101,6 @@ Proposed ideas (proposers) include:
 
 -   Deterministic incremental HPSG parsing (Gisle Ytrestøl)
 
--   Laurie Poulson
-
 -   Transfer Rule Acquisition for MT (Micha Jellinghaus)
 
 # Demos
