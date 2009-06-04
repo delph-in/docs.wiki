@@ -25,7 +25,10 @@ collaboration between the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\], the \[<http://lingo.stanford.edu/> Center for the Study of
 Language and Information\], and \[<http://www.coli.uni-saarland.de>
-Saarland University\], with partial funding from the University of Oslo.
+Saarland University\], with partial funding from the University of Oslo,
+the \[<http://www.ub.uit.no/wiki/openaccess/index.php/NORA> Norwegian
+Open Research Archives\], and the \[<http://www.notur.no> Norwegian
+Metacenter for Computational Science\].
 
 # Current State of Development
 
@@ -48,9 +51,9 @@ Development of the WeScience Treebank builds on the LinGO
 \[<http://www.delph-in.net/erg> English Resource Grammar\] (ERG) and
 \[<http://www.delph-in.net/redwoods> Redwoods\] discriminant-based
 treebanking approach. The \[<http://svn.delph-in.net/erg/tags/0902>
-forthcoming release\] of the ERG will include a sub-set of the WeScience
-Corpus in treebanked form; this release is planned for general
-availability by the end of January 2009.
+February 2009\] release of the ERG includes a sub-set of the WeScience
+Corpus in treebanked form. An enlarged release of the treebank will be
+part of the forthcoming July 2009 release of the grammar.
 
 # Obtaining the Corpus and Treebank
 
