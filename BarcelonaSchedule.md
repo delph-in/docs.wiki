@@ -90,6 +90,8 @@ Proposed ideas (proposers) include:
 
 -   Updates from the ERG and Redwoods treebanks
 
+-   WSJ Treebanking (Valia Kordoni and Yi Zhang)
+
 # Student Session
 
 -   Cheetah (Bart Cramer)
