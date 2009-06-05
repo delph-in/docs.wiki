@@ -379,34 +379,36 @@ properties except for the top-level event)
         INDEX: e2 [ e SF: PROP TENSE: PAST MOOD: INDICATIVE PROG: - PERF: - ]
         RELS: < [ appos_rel<0:36> LBL: h3 ARG0: e4 ARG1: x6 ARG2: x5 ]
                 [ udef_q_rel<0:12> LBL: h7 ARG0: x6 RSTR: h9 BODY: h8 ]
-                [ "_tokenization_nn_rel"<0:12> LBL: h10 ARG0: x6 ]
+                [ "_tokenization/NN_u_unknown_rel"<0:12> LBL: h10 ARG0: x6 ]
                 [ _a_q_rel<14:14> LBL: h11 ARG0: x5 RSTR: h12 BODY: h13 ]
                 [ neg_rel<16:26> LBL: h14 ARG0: e16 ARG1: h15 ]
                 [ "_trivial_a_1_rel"<16:26> LBL: h17 ARG0: ARG1: x5 ]
                 [ "_exercise_n_1_rel"<28:36> LBL: h14 ARG0: x5 ]
-                [ "_bazed_vbd_rel"<38:43> LBL: h3 ARG0: e2 ARG1: x6 ARG2: x19 ]
+                [ "_bazed/VBD_u_unknown_rel"<38:43> LBL: h3 ARG0: e2 ARG1: x6 ARG2: x19 ]
                 [ proper_q_rel<45:58> LBL: h20 ARG0: x19 RSTR: h22 BODY: h21 ]
                 [ named_unk_rel<45:58> LBL: h23 ARG0: x19 CARG: "oe@ifi.uio.no" ] >
         HCONS: < h9 qeq h10 h12 qeq h14 h15 qeq h17 h22 qeq h23 > ]
 
 This result exemplifies several of the mechanisms discussed earlier. The
 input token *Tokenization* is an unknown word to the grammar and was
-analyzed using a PoS-activated generic lexical entry; the grammar, in
-this case, opts to compose the PRED value by concatenating the surface
-form and PoS tag (which preserves all the information available to the
-parser, and obviously some amount of semantic post-processing is called
-for). The same is true of the *\_bazed\_vbd\_rel* predication, which was
-built using a PoS-activated generic lexical entry for simple
-transitives. Finally, the token *<oe@yy.com>* is recognized as a named
-entity, where a set of *token mapping* rules prior to lexical
-instantiation looks for string-level indicators of various kinds of NEs,
-in this case the regular expression characteristic of an email address.
-In this case, the token feature structure is annotated with a specific
-token class value, which subsequently allow activation of the correct
-generic lexical entry (and blocks any other generics). This entry, in
-turn, makes its MRS CARG value parasitic on the input token feature
-structure (where token mapping has done The Right Thing™ about the
-interactions with sentence-final punctuation).
+analyzed using a PoS-activated generic lexical entry. As the input
+tokens to the parser provide no lemmatization information (yet), the
+grammar, in this case, opts to compose the PRED value by concatenating
+the surface form and PoS tag (which preserves all the information
+available to the parser, and obviously some amount of semantic
+post-processing is called for). The same is true of the
+*\_bazed/VBD\_u\_unknown\_rel* predication, which was built using a
+PoS-activated generic lexical entry for simple transitives. Finally, the
+token *<oe@yy.com>* is recognized as a named entity, where a set of
+*token mapping* rules prior to lexical instantiation looks for
+string-level indicators of various kinds of NEs, in this case the
+regular expression characteristic of an email address. In this case, the
+token feature structure is annotated with a specific token class value,
+which subsequently allow activation of the correct generic lexical entry
+(and blocks any other generics). This entry, in turn, makes its MRS CARG
+value parasitic on the input token feature structure (where token
+mapping has done The Right Thing™ about the interactions with
+sentence-final punctuation).
 
 # LKB and \[incr tsdb()\] Back-End Support
 
