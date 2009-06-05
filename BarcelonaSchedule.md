@@ -75,6 +75,9 @@ Proposed ideas (proposers) include:
 
 -   [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)
 
+-   DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang & Stephan
+    Oepen)
+
 # Full Presentations
 
 40 minutes (30+10)
