@@ -45,17 +45,17 @@ summit@delph-in.net.
 30-60 minutes. Each with a moderator and a scribe assigned beforehand.
 Proposed ideas (proposers) include:
 
--   Evaluation (Marimon)
--   Modes of cooperation (Marimon)
--   Parallel corpus (reprise) (Branco)
+-   Evaluation (Montserrat Marimon)
+-   Modes of cooperation (Montserrat Marimon)
+-   Parallel corpus (reprise) (Antonio Branco)
 -   Issues in paraphrasing: internal v. external MRS, paraphrasing
     models, rule acquisition (Bond)
--   MRS design, focus on tense/aspect (Poulson)
--   Chart-mapping in the LKB (Crysmann)
--   MRS post-processing (Crysmann)
+-   MRS design, focus on tense/aspect (Laurie Poulson)
+-   Chart-mapping in the LKB (Berthold Crysmann)
+-   MRS post-processing (Berthold Crysmann)
 -   Advanced pre-processing: (coreference resolution, shallow divide and
     conquer approaches, punctuation, text repair, chart mapping, unknown
-    word handling) (Schaefer)
+    word handling) (Ulrich Schaefer)
 
 # Short Presentations
 
@@ -75,8 +75,12 @@ Proposed ideas (proposers) include:
 
 -   [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)
 
--   DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang & Stephan
+-   DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan
     Oepen)
+
+-   Implementing Supertagging in PET (Rebecca Dridan)
+
+-   Parse evaluations using dependecy triples (Rebecca Dridan)
 
 # Full Presentations
 
@@ -91,7 +95,7 @@ Proposed ideas (proposers) include:
 
 -   Norsource verb types/verb constructions code (Lars Hellan)
 
--   Updates from the ERG and Redwoods treebanks
+-   Updates from the ERG and Redwoods treebanks (Dan Flickinger)
 
 -   WSJ Treebanking (Valia Kordoni and Yi Zhang)
 
