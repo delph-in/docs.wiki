@@ -195,7 +195,7 @@ interfere with access control.
 
 -   [JesseTseng](JesseTseng)
 
-    -   (expected present)
+    -   (July 21 - 24)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
