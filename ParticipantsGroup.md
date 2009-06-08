@@ -159,7 +159,7 @@ interfere with access control.
 
 -   [StephanOepen](StephanOepen)
 
-    -   (July 20 - 22)
+    -   (July 20, noon, to July 22)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
