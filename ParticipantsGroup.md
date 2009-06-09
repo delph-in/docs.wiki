@@ -41,7 +41,7 @@ interfere with access control.
 
 -   [AntonioBranco](AntonioBranco)
 
-    -   (expected present)
+    -   (expected present July 20 - 22)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
