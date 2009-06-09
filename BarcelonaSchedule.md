@@ -70,6 +70,8 @@ Proposed ideas (proposers) include:
 
 -   Parse evaluations using dependecy triples (Rebecca Dridan)
 
+-   HyLaP (Ulrich Schaefer)
+
 # Full Presentations
 
 40 minutes (30+10)
