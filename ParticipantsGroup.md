@@ -227,7 +227,7 @@ interfere with access control.
 
 -   [GisleYtrestol](/GisleYtrestol)
 
-    -   (July 20 - 24)
+    -   (July 20, noon, to July 24)
 
 -   [YiZhang](YiZhang)
 
