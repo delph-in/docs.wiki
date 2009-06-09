@@ -177,7 +177,7 @@ interfere with access control.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
-    -   (July 20 - 24)
+    -   (July 20 - 24; arriving on July 19 night)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
