@@ -41,9 +41,9 @@ Proposed ideas (proposers) include:
 -   MRS design, focus on tense/aspect (Laurie Poulson)
 -   Chart-mapping in the LKB (Berthold Crysmann)
 -   MRS post-processing (Berthold Crysmann)
--   Advanced pre-processing: (coreference resolution, shallow divide and
-    conquer approaches, punctuation, text repair, chart mapping, unknown
-    word handling) (Ulrich Schaefer)
+-   Advanced pre-processing: coreference resolution, shallow
+    divide-and-conquer approaches, punctuation, text repair, chart
+    mapping, unknown word handling (Ulrich Schaefer)
 
 # Short Presentations
 
@@ -70,8 +70,6 @@ Proposed ideas (proposers) include:
 
 -   Parse evaluations using dependecy triples (Rebecca Dridan)
 
--   HyLaP (Ulrich Schaefer)
-
 # Full Presentations
 
 40 minutes (30+10)
@@ -88,6 +86,8 @@ Proposed ideas (proposers) include:
 -   Updates from the ERG and Redwoods treebanks (Dan Flickinger)
 
 -   WSJ Treebanking (Valia Kordoni and Yi Zhang)
+
+-   HyLaP, including demo (Ulrich Schaefer)
 
 # Student Session
 
