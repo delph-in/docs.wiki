@@ -70,6 +70,8 @@ Proposed ideas (proposers) include:
 
 -   Parse evaluations using dependecy triples (Rebecca Dridan)
 
+-   Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)
+
 # Full Presentations
 
 40 minutes (30+10)
@@ -88,6 +90,9 @@ Proposed ideas (proposers) include:
 -   WSJ Treebanking (Valia Kordoni and Yi Zhang)
 
 -   HyLaP, including demo (Ulrich Schaefer)
+
+-   CRF-based supertagging, a new DELPH-IN open-source package (Tim
+    Baldwin)
 
 # Student Session
 
