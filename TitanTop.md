@@ -23,7 +23,8 @@ There is an archived
 this project: titan@delph-in.net. All project members should be
 subscribed already, but please feel free to contact
 [StephanOepen](StephanOepen) in case you feel you should be added to the
-list.
+list. Ideally, all email relevant to the project should be sent to the
+mailing list.
 
 # Resource Allocations
 
