@@ -27,3 +27,46 @@ cpu allocations, user accounts need to be registered with the project;
 please contact [StephanOepen](StephanOepen) for details.
 
 # Basic Software Installation
+
+The project will use the so-called LOGON tree for its experimentation,
+essentially an integrated, ready-to-run distribution of core DELPH-IN
+components. Please see the [LogonTop](LogonTop) and
+[LogonInstallation](LogonInstallation) pages for basic instructions on
+obtaining a complete installation, but please read the following
+paragraphs first.
+
+Because the project will depend on a few add-on components in the LOGON
+tree, notably the full
+\[<http://franz.com/support/documentation/8.1/doc/contents.htm> Allegro
+Common Lisp\] environment, all project members will require a personal
+DELPH-IN SVN user account, and always use the authenticated
+http://logon.emmtee.net SVN access method (rather than the
+world-readable, unauthenticated http://svn.emmtee.net); please see the
+[LogonExtras](LogonExtras) page for details.
+
+To get started, run the following command (on a suitably modern Un\*x
+system)
+
+      htpasswd -n $USER
+
+please choose a low-security (web-quality) password and email the output
+of the command to [StephanOepen](StephanOepen). This information will
+determine your DELPH-IN SVN user account.
+
+Once your account is active, try the following:
+
+      svn co http://logon.emmtee.net/trunk logon
+      cd logon/franz
+      svn switch http://logon.emmtee.net/extras/trunk/franz
+      cp ~oe/src/logon/franz/linux.x86.32/devel.lic linux.x86.32
+      cp ~oe/src/logon/franz/linux.x86.64/devel.lic linux.x86.64
+
+Next follow the instructions on the
+[LogonInstallation](LogonInstallation) page, completing at least the
+remaining parts of step (1) (i.e. the first-time account setup).
+
+In some cases, the LOGON tree only includes pre-compiled binaries for
+software that the project is likely to modify, specifically
+\[<http://www.delph-in.net/pet> PET\] and \[<http://tadm.sf.net> TADM\].
+Source code for PET and TADM is hosted in separate SVN repositories, and
+we will likely create private branches for use in this project.
