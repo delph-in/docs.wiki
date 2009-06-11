@@ -16,6 +16,15 @@ hand, and to document emerging recipes for using DELPH-IN tools on the
 UiO \[<http://hpc.uio.no/index.php/Titan> TITAN\] facilities, on the
 other hand.
 
+# Communication
+
+There is an archived
+\[<http://lists.delph-in.net/mailman/listinfo/titan> mailing list\] for
+this project: titan@delph-in.net. All project members should be
+subscribed already, but please feel free to contact
+[StephanOepen](StephanOepen) in case you feel you should be added to the
+list.
+
 # Resource Allocations
 
 The project was granted a resource alloation of 10,000 cpu hours on
