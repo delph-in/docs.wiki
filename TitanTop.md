@@ -2,12 +2,12 @@
 
 The \[<http://www.ifi.uio.no/research/groups/lns/lt.html> Language
 Technology research group\] (LT) at the University of Oslo (UiO) is
-about to start a joint project with the UiO \[<http://hpc.uio.no>
-Research Computing Services group\] (VD), aiming to scale up
-\[<http://www.delph-in.net> DELPH-IN\] technology for efficient use on
-high-performance computing (HPC) resources. Please see the
-\[<http://www.delph-in.net/titan/notur.mar-09.pdf> grant application\]
-for additional background.
+about to start a joint preparatory project with the UiO
+\[<http://hpc.uio.no> Research Computing Services group\] (VD), aiming
+to scale up \[<http://www.delph-in.net> DELPH-IN\] technology for
+efficient use on high-performance computing (HPC) resources. Please see
+the \[<http://www.delph-in.net/titan/notur.mar-09.pdf> grant
+application\] for additional background.
 
 This page, at least initially (June 2009) only serves project-internal
 purposes. It is intended to provide the necessary background information
