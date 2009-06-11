@@ -6,8 +6,8 @@ about to start a joint preparatory project with the UiO
 \[<http://hpc.uio.no> Research Computing Services group\] (VD), aiming
 to scale up \[<http://www.delph-in.net> DELPH-IN\] technology for
 efficient use on high-performance computing (HPC) resources. Please see
-the \[<http://www.delph-in.net/titan/notur.mar-09.pdf> grant
-application\] for additional background.
+the full \[<http://www.delph-in.net/titan/notur.mar-09.pdf> grant
+application\], if you require more detailed background information.
 
 This page, at least initially (June 2009) only serves project-internal
 purposes. It is intended to provide the necessary background information
@@ -39,21 +39,22 @@ Because the project will depend on a few add-on components in the LOGON
 tree, notably the full
 \[<http://franz.com/support/documentation/8.1/doc/contents.htm> Allegro
 Common Lisp\] environment, all project members will require a personal
-DELPH-IN SVN user account, and always use the authenticated
-http://logon.emmtee.net SVN access method (rather than the
-world-readable, unauthenticated http://svn.emmtee.net); please see the
+DELPH-IN SVN user account, and always use the authenticated SVN access
+method (through http://logon.emmtee.net/ rather than through the
+world-readable, unauthenticated http://svn.emmtee.net/); please see the
 [LogonExtras](LogonExtras) page for details.
 
 To get started, run the following command (on a suitably modern Un\*x
-system)
+system):
 
       htpasswd -n $USER
 
-please choose a low-security (web-quality) password and email the output
-of the command to [StephanOepen](StephanOepen). This information will
-determine your DELPH-IN SVN user account.
+Please choose a low-security (i.e. web-quality) password and email the
+output of the command to [StephanOepen](StephanOepen). This information
+will determine your DELPH-IN SVN user account.
 
-Once your account is active, try the following:
+Once your SVN account is active, as a quick-start guide, try the
+following:
 
       svn co http://logon.emmtee.net/trunk logon
       cd logon/franz
@@ -63,7 +64,9 @@ Once your account is active, try the following:
 
 Next follow the instructions on the
 [LogonInstallation](LogonInstallation) page, completing at least the
-remaining parts of step (1) (i.e. the first-time account setup).
+remaining parts of step (1) (i.e. the first-time account setup, adding a
+few LOGON-specific settings to your personal shell configuration file
+.bashrc).
 
 In some cases, the LOGON tree only includes pre-compiled binaries for
 software that the project is likely to modify, specifically
