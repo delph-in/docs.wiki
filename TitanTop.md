@@ -76,7 +76,11 @@ Next follow the instructions on the
 [LogonInstallation](LogonInstallation) page, completing at least the
 remaining parts of step (1) (i.e. the first-time account setup, adding a
 few LOGON-specific settings to your personal shell configuration file
-.bashrc).
+.bashrc). Once these steps are complete (including logging out and back
+in, for the changes to take effect), confirm basic functionality by
+running a lightweight and short job:
+
+      $LOGONROOT/parse --binary --erg+tnt mrs
 
 In some cases, the LOGON tree only includes pre-compiled binaries for
 software that the project is likely to modify, specifically
