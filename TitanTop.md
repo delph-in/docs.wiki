@@ -9,12 +9,16 @@ efficient use on high-performance computing (HPC) resources. Please see
 the full \[<http://www.delph-in.net/titan/notur.mar-09.pdf> grant
 application\], if you require more detailed background information.
 
-This page, at least initially (June 2009) only serves project-internal
-purposes. It is intended to provide the necessary background information
-on DELPH-IN software and typical use patterns for VD staff, on the one
-hand, and to document emerging recipes for using DELPH-IN tools on the
-UiO \[<http://hpc.uio.no/index.php/Titan> TITAN\] facilities, on the
-other hand.
+This page, at least initially (June 2009), mostly serves
+project-internal purposes. It is intended to provide the necessary
+background information on DELPH-IN software and typical use patterns for
+VD staff, on the one hand, and to document emerging recipes for using
+DELPH-IN tools on the UiO \[<http://hpc.uio.no/index.php/Titan> TITAN\]
+facilities, on the other hand.
+
+The page was created and is maintained by [StephanOepen](StephanOepen).
+Please be conservative in making (non-trivial) changes, i.e. please make
+sure you are reasonably sure of the information you post here.
 
 # Communication
 
