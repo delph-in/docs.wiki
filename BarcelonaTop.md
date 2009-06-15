@@ -61,6 +61,14 @@ back and ask your reservation request.
 We also recommend the "Investigadors" Residence, c./ Hospital 64
 (\[<http://www.resa.es/eng/residencias/investigadors/>\])
 
+## Info on transportation
+
+For transport from /to Barcelona Airport visit
+\[<http://www.barcelona-airport.com/eng/transport_eng.htm>\].
+
+For all info you might need about public transportation in Barcelona,
+please, visit \[<http://www.tmb.cat/en_US/home.jsp>\]
+
 ## Previous and Future Meetings
 
 -   2011 ? Seattle (co-located with HPSG)
