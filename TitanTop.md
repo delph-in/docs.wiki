@@ -7,7 +7,14 @@ about to start a joint preparatory project with the UiO
 to scale up \[<http://www.delph-in.net> DELPH-IN\] technology for
 efficient use on high-performance computing (HPC) resources. Please see
 the full \[<http://www.delph-in.net/titan/notur.mar-09.pdf> grant
-application\], if you require more detailed background information.
+application\], if you require more detailed background information. A
+more high-level overview of DELPH-IN-related language technology
+research at UiO is available as
+\[<http://www.emmtee.net/oe/talks/notur.5-jun-08.pdf> slides copies\]
+from a presentation held at the 2008 \[<http://www.notur.no/notur2008/>
+annual NOTUR meeting\]. In 2008 and 2009, the project is funded by the
+Norwegian Metacenter for Computational Science (\[<http://www.notur.no/>
+NOTUR\]).
 
 This page, at least initially (June 2009), mostly serves
 project-internal purposes. It is intended to provide the necessary
