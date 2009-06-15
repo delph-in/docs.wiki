@@ -91,3 +91,9 @@ software that the project is likely to modify, specifically
 \[<http://www.delph-in.net/pet> PET\] and \[<http://tadm.sf.net> TADM\].
 Source code for PET and TADM is hosted in separate SVN repositories, and
 we will likely create private branches for use in this project.
+
+# (1) Packaging, Scripting, and Training
+
+# (2) MPI Support in TADM
+
+# (3) Profiling and Optimizing PET
