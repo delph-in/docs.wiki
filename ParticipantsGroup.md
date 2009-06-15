@@ -67,7 +67,7 @@ interfere with access control.
 
 -   [RebeccaDridan](RebeccaDridan)
 
-    -   (expected present)
+    -   (July 20-24)
 
 -   [AndreasEisele](/AndreasEisele)
 
