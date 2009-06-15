@@ -63,11 +63,11 @@ We also recommend the "Investigadors" Residence, c./ Hospital 64
 
 ## Info on transportation
 
-For transport from /to Barcelona Airport visit
+For transport in Barcelona Airport visit
 \[<http://www.barcelona-airport.com/eng/transport_eng.htm>\].
 
-For all info you might need about public transportation in Barcelona,
-please, visit \[<http://www.tmb.cat/en_US/home.jsp>\]
+For all info you might need about public transportation in Barcelona
+visit \[<http://www.tmb.cat/en_US/home.jsp>\].
 
 ## Previous and Future Meetings
 
