@@ -48,4 +48,4 @@ series of experiments of increasing complexity will serve to determine
 the scalability of the TADM core (numeric optimization, processing huge
 sparse matrices). The extended TADM software will be integrated with the
 LOGON tree and contributed to the TADM project repository at
-[SourceForge](/SourceForge).
+SourceForge.
