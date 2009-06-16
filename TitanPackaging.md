@@ -105,15 +105,15 @@ best during the grid search.
 
 ## How can I set common SLURM defaults?
 
--   For use with the older SGE environment, I had a user configuration
+-   *For use with the older SGE environment, I had a user configuration
     file with SGE defaults (project, maximum wall-clock time, mail
     notification, and so on). Is there a corresponding facility in
     SLURM? If not, is there a way to include \#SBATCH statements near
-    the top of each job file?
+    the top of each job file?*
 
 ## Can I pass command-line arguments into SLURM job scripts?
 
--   The sbatch documentation suggests that it should be possible to pass
-    command-line options to the job script, i.e. not have to maintain
-    separate job scripts for every single (distinct) way of invoking the
-    LOGON 'parse' script, say.
+-   *The sbatch documentation suggests that it should be possible to
+    pass command-line options to the job script, i.e. not have to
+    maintain separate job scripts for every single (distinct) way of
+    invoking the LOGON 'parse' script, say.*
