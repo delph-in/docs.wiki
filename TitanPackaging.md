@@ -77,7 +77,12 @@ then create a PVM initialization file (.pvm\_hosts), and then ask
 adapted for SLURM, made robust (to a certain degree), and supported in
 standard scripts.
 
-# (Max\`\`Ent) Model Training and Testing
+As of 16-jun, the following seems to work (requesting one node and eight
+cores, hardwired in the job script):
+
+      sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
+
+# (MaxEnt) Model Training and Testing
 
 The task of learning the parameters of a statistical model, say to rank
 alternate parses by probability, is substantially more cpu- and
