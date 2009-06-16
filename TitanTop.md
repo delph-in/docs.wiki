@@ -99,8 +99,10 @@ software that the project is likely to modify, specifically
 Source code for PET and TADM is hosted in separate SVN repositories, and
 we will likely create private branches for use in this project.
 
-# (1) Packaging, Scripting, and Training
+# Project Tasks
 
-# (2) MPI Support in TADM
-
-# (3) Profiling and Optimizing PET
+The project has the following objectives, each with its own wiki page
+for specific information: (1) Packaging, Scripting, and Training
+([TitanPackaging](TitanPackaging)); (2) MPI Support in TADM
+([TitanTadm](TitanTadm)); and (3) Profiling and Optimizing PET
+([TitanPet](TitanPet)).
