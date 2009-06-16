@@ -77,7 +77,7 @@ then create a PVM initialization file (.pvm\_hosts), and then ask
 adapted for SLURM, made robust (to a certain degree), and supported in
 standard scripts.
 
-= (MaxEnt) Model Training and Testing =
+# (Max\`\`Ent) Model Training and Testing
 
 The task of learning the parameters of a statistical model, say to rank
 alternate parses by probability, is substantially more cpu- and
