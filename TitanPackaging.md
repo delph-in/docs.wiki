@@ -125,3 +125,5 @@ as $1, $@, and so on). As of 16-jun, the following seems to work
 (requesting one node and eight cores, hardwired in the job script):
 
       sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
+
+## How do I monitor cpu usage for my user and project account(s)?
