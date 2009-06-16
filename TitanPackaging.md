@@ -77,11 +77,6 @@ then create a PVM initialization file (.pvm\_hosts), and then ask
 adapted for SLURM, made robust (to a certain degree), and supported in
 standard scripts.
 
-As of 16-jun, the following seems to work (requesting one node and eight
-cores, hardwired in the job script):
-
-      sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
-
 # (MaxEnt) Model Training and Testing
 
 The task of learning the parameters of a statistical model, say to rank
@@ -122,3 +117,11 @@ best during the grid search.
     pass command-line options to the job script, i.e. not have to
     maintain separate job scripts for every single (distinct) way of
     invoking the LOGON 'parse' script, say.*
+
+Yes, sbatch stops consuming command-line options as soon as it sees the
+first option that it does not recognize as its own; that option and all
+following are available as parameters to the job script (e.g. accessible
+as $1, $@, and so on). As of 16-jun, the following seems to work
+(requesting one node and eight cores, hardwired in the job script):
+
+      sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
