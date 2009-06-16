@@ -19,9 +19,9 @@ TADM is implemented in C++, built on top of the
 was originally developed by \[<http://www-rohan.sdsu.edu/~malouf/> Rob
 Malouf\] (then at the University of Groningen, The Netherlands). A group
 of active TADM users, collaborating with Rob, hosted the project at
-[SourceForge](/SourceForge) around 2004 and consolidated existing
-patches (including some from UiO). Otherwise, there has been no active
-TADM development in recent years, and available documentation is sparse.
+SourceForge around 2004 and consolidated existing patches (including
+some from UiO). Otherwise, there has been no active TADM development in
+recent years, and available documentation is sparse.
 
 TADM is applied to training data (typically in the form of millions or
 billions of integer-coded 'features') prepared using the [itsdb](/itsdb)
@@ -49,3 +49,13 @@ the scalability of the TADM core (numeric optimization, processing huge
 sparse matrices). The extended TADM software will be integrated with the
 LOGON tree and contributed to the TADM project repository at
 SourceForge.
+
+# Basic TADM Functionality
+
+The LOGON tree includes pre-compiled TADM binaries, plus a
+(comparatively small) sample input file. To invoke the parameter
+estimation procedure, assuming a functional LOGON installation, the
+following should work:
+
+      cd $LOGONROOT/uio/titan
+      tadm -monitor -events_in small.events.gz -params_out /dev/null
