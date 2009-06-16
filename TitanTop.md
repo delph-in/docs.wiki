@@ -103,10 +103,10 @@ we will likely create private branches for use in this project.
 
 At present, the DELPH-IN tools are not immediately applicable to
 large-scale HPC environments. This is in part owed to missing
-\`packaging' and interfaces (for effective batch operation), and in part
+'packaging' and interfaces (for effective batch operation), and in part
 owed to a lack of support for distributed and parallel processing. The
 main objectives of the project are to (a) adapt the core DELPH-IN tools
-for effective use on the UiO \\titan\\ cluster and (b) to train the UiO
+for effective use on the UiO TITAN cluster and (b) to train the UiO
 members of DELPH-IN in the daily routines of HPC usage. The project is
 organized as four sub-tasks, each with its own wiki page for specific
 information: (1) Packaging, Scripting, and Training
