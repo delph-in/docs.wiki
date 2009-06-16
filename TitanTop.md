@@ -101,8 +101,16 @@ we will likely create private branches for use in this project.
 
 # Project Tasks
 
-The project has the following objectives, each with its own wiki page
-for specific information: (1) Packaging, Scripting, and Training
+At present, the DELPH-IN tools are not immediately applicable to
+large-scale HPC environments. This is in part owed to missing
+\`packaging' and interfaces (for effective batch operation), and in part
+owed to a lack of support for distributed and parallel processing. The
+main objectives of the project are to (a) adapt the core DELPH-IN tools
+for effective use on the UiO \\titan\\ cluster and (b) to train the UiO
+members of DELPH-IN in the daily routines of HPC usage. The project is
+organized as four sub-tasks, each with its own wiki page for specific
+information: (1) Packaging, Scripting, and Training
 ([TitanPackaging](TitanPackaging)); (2) MPI Support in TADM
-([TitanTadm](TitanTadm)); and (3) Profiling and Optimizing PET
-([TitanPet](TitanPet)).
+([TitanTadm](TitanTadm)); (3) Profiling and Optimizing PET
+([TitanPet](TitanPet)); and (4) MPI Support in [itsdb](/itsdb)
+([TitanItsdb](TitanItsdb)).
