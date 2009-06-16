@@ -27,13 +27,21 @@ open-source components to the DELPH-IN repository.
 
 There is a preliminary collection of TITAN-specific files, including a
 few (imperfect) SLURM job scripts in the sub-directory uio/titan/ inside
-the LOGON tree.
+the LOGON tree. Note that, while we are experimenting, these files may
+change frequently. Please remember to always make update in $LOGONROOT
+often.
 
 # Parsing
 
 Parsing a corpus (i.e. a sequence of sentences) is an 'embarassingly
 parallel' problem, in the sense that processing each sentence is
-completely independent of other sentences.
+completely independent of other sentences. In parsing, memory usage is
+comparatively tame: each parser client (process), typically, is limited
+to a maximum process size of 1G, and the controller (process) tends to
+run in less than 2G. However, parsing is quite memory-intense, in the
+sense of actively writing (frequently) to and reading from large blocks
+of memory. For multi-core nodes, it may be worthwhile to watch out for
+possible saturation of the memory sub-system.
 
 The [itsdb](/itsdb) controller (written predominantly in Lisp) supports
 parallelization (and distribution) across nodes at the sentence level,
@@ -61,12 +69,29 @@ current user). That means that putting seven PET clients on a single
 eight-core node is easy, as would be putting 31 such clients on a
 32-core node. To take advantage of multiple nodes, however, PVM
 initialization will need to be informed of the set of nodes (and number
-of cores per node available). [StephanOepen](StephanOepen) used to have
-half-baked scripted support to retrieve that information from the older
-SGE environment, then create a PVM initialization file (.pvm\_hosts),
-and then ask [itsdb](/itsdb) to use all available PVM nodes. These steps
-should be adapted for SLURM, made robust (to a certain degree), and
-supported in standard scripts.
+of cores per node available), i.e. inspect $SLURM\_JOB\_NODELIST and
+friends. [StephanOepen](StephanOepen) used to have half-baked script
+support to retrieve that information from the older SGE environment,
+then create a PVM initialization file (.pvm\_hosts), and then ask
+[itsdb](/itsdb) to use all available PVM nodes. These steps should be
+adapted for SLURM, made robust (to a certain degree), and supported in
+standard scripts.
+
+= (MaxEnt) Model Training and Testing =
+
+The task of learning the parameters of a statistical model, say to rank
+alternate parses by probability, is substantially more cpu- and
+memory-intensive than parsing. The task is typically broken down into
+three sub-tasks: (a) preparing a so-called feature cache, extracting all
+relevant information from the original training data (a so-called
+treebank) and storing it as a Berkeley DB (depending on the size of the
+training date, feature caches can vary between 10G and 100G in size);
+(b) perfoming a so-called grid search for best-performing feature
+choices and estimation (hyper-)parameters (typically using
+cross-validation, i.e. repeatedly training on ninety percent of the
+total data and testing on the remaining ten); and (c) training and
+serializing an actual model, reflecting the parameters found to work
+best during the grid search.
 
 # Questions and Answers
 
@@ -87,3 +112,8 @@ supported in standard scripts.
     the top of each job file?
 
 ## Can I pass command-line arguments into SLURM job scripts?
+
+-   The sbatch documentation suggests that it should be possible to pass
+    command-line options to the job script, i.e. not have to maintain
+    separate job scripts for every single (distinct) way of invoking the
+    LOGON 'parse' script, say.
