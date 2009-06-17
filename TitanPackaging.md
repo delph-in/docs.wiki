@@ -41,7 +41,7 @@ to a maximum process size of 1G, and the controller (process) tends to
 run in less than 2G. However, parsing is quite memory-intense, in the
 sense of actively writing (frequently) to and reading from large blocks
 of memory. For multi-core nodes, it may be worthwhile to watch out for
-possible saturation of the memory sub-system.
+possible saturation of the memory sub-system (see below).
 
 The [itsdb](/itsdb) controller (written predominantly in Lisp) supports
 parallelization (and distribution) across nodes at the sentence level,
@@ -76,6 +76,37 @@ then create a PVM initialization file (.pvm\_hosts), and then ask
 [itsdb](/itsdb) to use all available PVM nodes. These steps should be
 adapted for SLURM, made robust (to a certain degree), and supported in
 standard scripts.
+
+Running on c-4-21 (on June 17, 14:30), here is a typical picture; tcheap
+is the name of the PET parsing binary:
+
+      top - 14:23:29 up 34 days,  1:24,  1 user,  load average: 6.57, 4.80, 2.26
+      Tasks: 183 total,   9 running, 174 sleeping,   0 stopped,   0 zombie
+      Cpu(s): 83.3%us,  0.8%sy,  0.0%ni, 15.8%id,  0.0%wa,  0.0%hi,  0.1%si,  0.0%st
+      Mem:  16444168k total,  6499380k used,  9944788k free,   204284k buffers
+      Swap: 25165812k total,    20644k used, 25145168k free,   195444k cached
+
+        PID USER      PR  NI  VIRT  RES  SHR S %CPU %MEM    TIME+  COMMAND
+       5423 oe        25   0  623m 603m 6120 R  100  3.8   4:55.92 tcheap
+       5424 oe        25   0  593m 573m 6052 R  100  3.6   5:12.39 tcheap
+       5419 oe        19   0  824m 801m 6052 R   93  5.0   5:25.01 tcheap
+       5420 oe        16   0  532m 512m 6052 R   84  3.2   5:20.30 tcheap
+       5422 oe        19   0  611m 592m 6052 R   80  3.7   5:01.27 tcheap
+       5421 oe        21   0  433m 413m 6052 R   73  2.6   4:52.51 tcheap
+       5425 oe        18   0  477m 457m 6052 R   68  2.8   5:05.77 tcheap
+       5195 oe        15   0 1263m 1.0g  10m S   52  6.6   3:22.78 alisp
+       6204 oe        15   0 12720 1144  820 R    0  0.0   0:00.16 top
+       5038 oe        19   0 67040 1472 1168 S    0  0.0   0:00.11 slurm_script
+       5188 oe        20   0 62808 1296 1056 S    0  0.0   0:00.00 parse
+       5196 oe        18   0 58896  544  460 S    0  0.0   0:00.03 tee
+       5418 oe        15   0  6148  752  448 S    0  0.0   0:00.00 pvmd3
+       5484 oe        18   0 64820 2476  884 S    0  0.0   0:00.05 tsdb
+       6158 oe        15   0 69276 1684 1212 S    0  0.0   0:00.04 bash
+
+I believe the picture is different on the 'fat' nodes, in that all seven
+parsers would manage to consume close to 100% cpu. I believe
+[itsdb](/itsdb) is unable to keep more than 15 to 20 parsers fully
+loaded, but the effect observed above *may* indicate memory congestion.
 
 # (MaxEnt) Model Training and Testing
 
