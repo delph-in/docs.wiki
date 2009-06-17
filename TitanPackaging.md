@@ -95,7 +95,7 @@ best during the grid search.
 
 # Questions and Answers
 
-## Where do I get feedback on why my jobs fail?
+## (1) Where do I get feedback on why my jobs fail?
 
 -   *My initial attempts at producing a 'parse' job script had
     erroneously specified --mem-per-cpu=2M; the jobs were started and
@@ -103,7 +103,7 @@ best during the grid search.
     did not see any indication of why my jobs were killed (nor did I
     find a log file providing that information).*
 
-## How can I set common SLURM defaults?
+## (2) How can I set common, per-user SLURM defaults?
 
 -   *For use with the older SGE environment, I had a user configuration
     file with SGE defaults (project, maximum wall-clock time, mail
@@ -111,7 +111,7 @@ best during the grid search.
     SLURM? If not, is there a way to include \#SBATCH statements near
     the top of each job file?*
 
-## Can I pass command-line arguments into SLURM job scripts?
+## (3) Can I pass command-line arguments into SLURM job scripts?
 
 -   *The sbatch documentation suggests that it should be possible to
     pass command-line options to the job script, i.e. not have to
@@ -126,12 +126,13 @@ as $1, $@, and so on). As of 16-jun, the following seems to work
 
       sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
 
-## How do I monitor cpu usage for my user and project account(s)?
+## (4) How do I monitor cpu usage for my user and project account(s)?
 
-## How to find out why my job is being held by the scheduler?
+## (5) How to find out why my job is being held by the scheduler?
 
--   *Yesterday, I submitted a job with the following specifications:
+-   *On June 16, I submitted a job with the following specifications:
     --nodes=1, --ntasks-per-node=8, --mem-per-cpu=2G, and
     --time=48:00:00 (which I think should not matter). Ganglia reports
     an average load for TITAN of 225% (can this be true), but at the
-    same time shows dozens of compute nodes with a load of zero.*
+    same time shows dozens of compute nodes with a load of zero. The job
+    is still held, with job id \#279248.*
