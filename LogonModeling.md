@@ -8,13 +8,15 @@ Velldal (2008)\].
 
 # Discriminative Modeling
 
-In the following, we assume that 'generation treebanks' for the LOGON
+In the following, we assume that **generation treebanks** for the LOGON
 JHPSTG and Rondane corpora are available. For the HandOn release (of
 November 2008) of the LOGON system, these treebanks can be installed
 into the lingo/redwoods/ directory from SVN; see the
 [LogonExtras](LogonExtras) page for instructions on how to install
 add-on LOGON components. However, in principle, these instructions
-should be applicable to other Redwoods-style treebanks.
+should be applicable to other Redwoods-style treebanks. Information on
+how to make a generation treebank is given at
+<http://wiki.delph-in.net/moin/LogonProcessing/BatchGeneration>.
 
 The examples below assume that the [itsdb](/itsdb) database root is
 pointing to the collection of LOGON treebanks, i.e. the directory
