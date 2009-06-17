@@ -146,4 +146,6 @@ them into into the 'hugemen' queue (thanks to Ole Widar Saastad).
 
 I have now changed the 'parse' job script to request --mem-per-cpu=1792M
 (June 17, 13:30), but at least after a few minutes of waiting, the job
-remains in held state.
+remains in held state. In principle, those idle nodes I am seeing may
+not be available to my account; hence I am trying --partition=lowpri
+too.
