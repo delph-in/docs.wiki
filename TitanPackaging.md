@@ -122,8 +122,7 @@ Yes, sbatch stops consuming command-line options as soon as it sees the
 first option that it does not recognize as its own; that option and all
 following are available as parameters to the job script (e.g. accessible
 as $1, $@, and so on). As of 16-jun, the following seems to work
-(requesting one node and eight cores, hardwired in the job script;
-however, the job is being held, see question \#5 below):
+(requesting one node and eight cores, hardwired in the job script):
 
       sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
 
@@ -137,3 +136,14 @@ however, the job is being held, see question \#5 below):
     an average load for TITAN of 225% (can this be true), but at the
     same time shows dozens of compute nodes with a load of zero. The job
     is still held, with job id \#279248.*
+
+The answer is actually provided in the
+\[<http://hpc.uio.no/index.php/Titan_User_Guide#Large_Memory_Jobs> TITAN
+User Guide\]: the vast majority of nodes have 16G in physical RAM, but
+for various reasons somewhat less than that is available for user jobs.
+For jobs requesting more than about 15G of RAM, it is recommend to put
+them into into the 'hugemen' queue (thanks to Ole Widar Saastad).
+
+I have now changed the 'parse' job script to request --mem-per-cpu=1792M
+(June 17, 13:30), but at least after a few minutes of waiting, the job
+remains in held state.
