@@ -122,7 +122,8 @@ Yes, sbatch stops consuming command-line options as soon as it sees the
 first option that it does not recognize as its own; that option and all
 following are available as parameters to the job script (e.g. accessible
 as $1, $@, and so on). As of 16-jun, the following seems to work
-(requesting one node and eight cores, hardwired in the job script):
+(requesting one node and eight cores, hardwired in the job script;
+however, the job is being held, see question \#5 below):
 
       sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
 
