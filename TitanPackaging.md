@@ -179,3 +179,7 @@ I have now changed the 'parse' job script to request --mem-per-cpu=1792M
 (June 17, 13:30), and after about ten minutes the job was scheduled
 allright. At the same time, I am trying --partition=lowpri too, but in
 the past i have somehow never succeeded in getting things to run there.
+Are 'lowpri' jobs billed against my cpu quote too, I wonder? If so,
+there is a risk of fruitlessly burning cpu hours: we lack a functional
+checkpointing regime, hence any job that does not get to complete (on
+the node where it started) will be wasted effort.
