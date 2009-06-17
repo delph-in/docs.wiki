@@ -15,8 +15,8 @@ into the lingo/redwoods/ directory from SVN; see the
 [LogonExtras](LogonExtras) page for instructions on how to install
 add-on LOGON components. However, in principle, these instructions
 should be applicable to other Redwoods-style treebanks. Information on
-how to make a generation treebank is given at
-<http://wiki.delph-in.net/moin/LogonProcessing/BatchGeneration>.
+how to create a generation treebank is given on the
+[LogonProcessing/BatchGeneration](LogonProcessing_BatchGeneration) page.
 
 The examples below assume that the [itsdb](/itsdb) database root is
 pointing to the collection of LOGON treebanks, i.e. the directory
