@@ -127,3 +127,11 @@ as $1, $@, and so on). As of 16-jun, the following seems to work
       sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
 
 ## How do I monitor cpu usage for my user and project account(s)?
+
+## How to find out why my job is being held by the scheduler?
+
+-   *Yesterday, I submitted a job with the following specifications:
+    --nodes=1, --ntasks-per-node=8, --mem-per-cpu=2G, and
+    --time=48:00:00 (which I think should not matter). Ganglia reports
+    an average load for TITAN of 225% (can this be true), but at the
+    same time shows dozens of compute nodes with a load of zero.*
