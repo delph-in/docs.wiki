@@ -134,6 +134,21 @@ best during the grid search.
     did not see any indication of why my jobs were killed (nor did I
     find a log file providing that information).*
 
+Unfortunately, SLURM does not provide feedback in situations like this,
+because it is not the queue system that kills the job: --mem-per-cpu
+(and similar options) cause the queue system to set ulimit(3)s for the
+process(es), so in the end it is the OS that kills the job (or makes
+malloc(3)s fail, and so on) \[thanks to Bjørn-Helge Mevik\].
+
+I still wonder about two things: SGE, i believe, does provide this kind
+of feedback; how is that accomplished? Furthermore, several of the
+typical DELPH-IN jobs are quite memory-hungy, and seeing that part of
+the software is implemented in Lisp there can be substantial variation
+in process size (e.g. whenenver a gc() concludes with a need to grow the
+Lisp heap) it might be worthwhile to look for a generic way of
+retrieving struct rusage information (for the child process, once it
+died) from the job script.
+
 ## (2) How can I set common, per-user SLURM defaults?
 
 -   *For use with the older SGE environment, I had a user configuration
@@ -141,6 +156,13 @@ best during the grid search.
     notification, and so on). Is there a corresponding facility in
     SLURM? If not, is there a way to include \#SBATCH statements near
     the top of each job file?*
+
+It would seem this functionality is not supported in SLURM \[thanks to
+Bjørn-Helge Mevik\].
+
+However, for some of the common options it may still be possible to set
+environment variables to default values, e.g. SBATCH\_ACCOUNT and
+SBATCH\_TIMELIMIT.
 
 ## (3) Can I pass command-line arguments into SLURM job scripts?
 
@@ -173,7 +195,8 @@ The answer is actually provided in the
 User Guide\]: the vast majority of nodes have 16G in physical RAM, but
 for various reasons somewhat less than that is available for user jobs.
 For jobs requesting more than about 15G of RAM, it is recommend to put
-them into into the 'hugemen' queue (thanks to Ole Widar Saastad).
+them into into the 'hugemen' queue \[thanks to Ole Widar Saastad and
+Bjørn-Helge Mevik\].
 
 I have now changed the 'parse' job script to request --mem-per-cpu=1792M
 (June 17, 13:30), and after about ten minutes the job was scheduled
