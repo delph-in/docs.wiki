@@ -28,18 +28,16 @@ Make sure:
 
 See ${JACY}/utils/make-qc.bash
 
-    flop japanese.tdl 
     mv pet/qc.tdl pet/qc.tdl.old
     flop japanese
-    cut -d@ -f7 tsdb/skeletons/kinou1/item | cheap -limit=100000 -packing -compute-qc=pet/qc.tdl japanese;
+    cat testfile | cheap -limit=100000 -packing -compute-qc=pet/qc.tdl japanese;
     flop japanese
 
--   Using a text file (you need to segment it)
+-   The testfile must be segmented
 
 <!-- -->
 
-    grep -v '#' testsuites/mt-test-set-1.txt | chasen -F "%m " |\ 
-    cheap -limit=100000 -packing -compute-qc=pet/qc.tdl japanese 
+    grep -v '#' testsuites/mt-test-set-1.txt | chasen -F "%m " > testfile
 
 After you have made the quick check file, you need to rebuild the
 grammar
@@ -48,16 +46,28 @@ Note: This is slow, as quick-check is, off course, turned off. In
 general, you should use the mode you would normally use (e.g. with
 packing if you use packing).
 
+The file is read in when you flop, so add the following to flop.set
+
+    ;; list of files to load after everything else
+
+    postload-files := "pet/qc".
+
+    ;; `pseudo' types outside the type hierarchy. these are ignored for
+    ;; appropriateness, expansion etc.
+    pseudo-types := 
+      $qc_unif_trad $qc_unif_set $qc_subs_trad $qc_subs_set
+      $qc_unif_trad_pack $qc_unif_set_pack $qc_subs_trad_pack $qc_subs_set_pack.
+
 ## LKB
 
-(see Copestake (2002), indexed under checkpaths)
+See Copestake (2002: pp 196--197).
 
     mv lkb/checkpaths.lsp pet/checkpaths.lsp.old
 
 from within the \*common-lisp\* buffer:
 
     (lkb::with-check-path-list-collection 
-       "~/delphin/grammars/japanese/lkb/checkpaths" 
+       "~/delphin/grammars/japanese/lkb/checkpaths.lsp" 
        (parse-sentences 
           "~/delphin/grammars/japanese/testsuites/hinoki-test-a.100" 
           "~/delphin/grammars/japanese/testsuites/hinoki-test-a.100.results"))
