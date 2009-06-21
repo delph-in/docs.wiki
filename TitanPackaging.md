@@ -108,6 +108,19 @@ parsers would manage to consume close to 100% cpu. I believe
 [itsdb](/itsdb) is unable to keep more than 15 to 20 parsers fully
 loaded, but the effect observed above *may* indicate memory congestion.
 
+Another recurrent problem is that of synchronization across jobs:
+following an update from SVN, the first job to run may need to
+re-compile one or more of the [itsdb](/itsdb) Lisp files (in fact,
+following a make clean, all Lisp source files will be re-compiled). If
+another job starts before re-compilation is complete, it will
+potentially also decide to re-compile the same files, and then both
+processes will write to the same object file. Presumably one could
+extend the defsystem() load and compile methods, so as to first try to
+get a lock on the object file, and only decide whether or not to
+re-compile once the lock is available. A somewhat cruder (and
+potentially simpler) solution would be to wrap a lock around the entire
+load-up sequence for [itsdb](/itsdb).
+
 # (MaxEnt) Model Training and Testing
 
 The task of learning the parameters of a statistical model, say to rank
