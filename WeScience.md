@@ -86,7 +86,9 @@ organizing the WeScience Treebank.
 Regarding availability of the first release of the WeScience Treebank,
 please watch this space (or the \[<http://www.delph-in.net> DELPH-IN\]
 \[<http://lists.delph-in.net> mailing lists\]) for an imminent
-announcement.
+announcement. Our current expectation is to release treebanks for (at
+least) the first twelve WeScience sections with the forthcoming July
+2009 release of the ERG.
 
 # Outlook: Next Steps
 
