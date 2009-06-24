@@ -20,13 +20,13 @@ summit@delph-in.net.
 
 # Tutorials
 
--   Chart Mapping in PET (Peter Adolphs)
+-   Chart Mapping in PET, including unknown word handling (Peter
+    Adolphs)
 -   Disambiguation in PET and LOGON (requested)
--   Handling of unknown words (requested)
 -   Setting up an MT system (Francis Bond)
 -   PyPES: Python Platform for Experimentation with Semantics (Richard
     Bergmair, pending travel funds)
--   Robustness techniques (Yi Zhang)
+-   Robustness techniques, including unknown word handling (Yi Zhang)
 
 # Discussions
 
