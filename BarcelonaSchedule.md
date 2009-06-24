@@ -111,6 +111,8 @@ Proposed ideas (proposers) include:
 
 -   Word order phenomena in Grammar Engineering (Antske Fokkens)
 
+-   Title TBA (Scott Drellishak)
+
 # Demos
 
 -   [JaEn](/JaEn) parallel corpus (Francis Bond); fits with parallel
