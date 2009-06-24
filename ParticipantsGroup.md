@@ -83,6 +83,8 @@ interfere with access control.
 
 -   [AntskeFokkens](AntskeFokkens)
 
+    -   (expected present July 21 - 24)
+
 -   [SanaeFujita](/SanaeFujita)
 
 -   [AnetteFrank](/AnetteFrank)
