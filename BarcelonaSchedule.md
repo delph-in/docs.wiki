@@ -72,6 +72,8 @@ Proposed ideas (proposers) include:
 
 -   Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)
 
+-   Oslo status update (Stephan Oepen)
+
 # Full Presentations
 
 40 minutes (30+10)
