@@ -44,6 +44,8 @@ Proposed ideas (proposers) include:
 -   Advanced pre-processing: coreference resolution, shallow
     divide-and-conquer approaches, punctuation, text repair, chart
     mapping, unknown word handling (Ulrich Schaefer)
+-   Packaging and delivery of DELPH-IN tools (Francis Bond, Emily
+    Bender)
 
 # Short Presentations
 
