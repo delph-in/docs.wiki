@@ -107,6 +107,8 @@ Proposed ideas (proposers) include:
 
 -   Transfer Rule Acquisition for MT (Micha Jellinghaus)
 
+-   Word order phenomena in Grammar Engineering (Antske Fokkens)
+
 # Demos
 
 -   [JaEn](/JaEn) parallel corpus (Francis Bond); fits with parallel
