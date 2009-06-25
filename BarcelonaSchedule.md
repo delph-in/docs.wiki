@@ -22,7 +22,7 @@ summit@delph-in.net.
 
 -   Chart Mapping in PET, including unknown word handling (Peter
     Adolphs)
--   Disambiguation in PET and LOGON (requested)
+-   Disambiguation in PET and LOGON (requested; no volunteers)
 -   Setting up an MT system (Francis Bond)
 -   PyPES: Python Platform for Experimentation with Semantics (Richard
     Bergmair, pending travel funds)
