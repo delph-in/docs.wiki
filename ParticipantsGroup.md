@@ -53,6 +53,8 @@ interfere with access control.
 
 -   [FranciscoCosta](FranciscoCosta)
 
+    -   (have to decline: at ESSLLI)
+
 -   [PeterCorbett](/PeterCorbett)
 
 -   [BartCramer](BartCramer)
@@ -188,6 +190,8 @@ interfere with access control.
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [JoaoSilva](JoaoSilva)
+
+    -   (have to decline: at ESSLLI)
 
 -   [GlennSlayden](GlennSlayden)
 
