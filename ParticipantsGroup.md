@@ -115,7 +115,7 @@ interfere with access control.
 
 -   [MichaJellinghaus](/MichaJellinghaus)
 
-    -   (expected present)
+    -   (July 20 - 24)
 
 -   [BerndKiefer](BerndKiefer)
 
