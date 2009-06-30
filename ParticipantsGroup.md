@@ -129,7 +129,7 @@ interfere with access control.
 
 -   [ValiaKordoni](ValiaKordoni)
 
-    -   (July 20 - 22)
+    -   (July 20, noon - 22, noon)
 
 -   [AlexLascarides](AlexLascarides)
 
