@@ -19,3 +19,5 @@ Some things we have started documenting:
 -   \["Updating the Customization System"\]
 
 -   [MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
+
+-   [MatrixValidationDebugging](MatrixValidationDebugging)
