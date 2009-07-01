@@ -137,6 +137,8 @@ Proposed ideas (proposers) include:
 
 -   Oslo status update (Stephan Oepen)
 
+-   Title TBA (Scott Drellishak)
+
 # Full Presentations
 
 40 minutes (30+10)
@@ -173,8 +175,6 @@ Proposed ideas (proposers) include:
 -   Transfer Rule Acquisition for MT (Micha Jellinghaus)
 
 -   Word order phenomena in Grammar Engineering (Antske Fokkens)
-
--   Title TBA (Scott Drellishak)
 
 # Demos
 
