@@ -43,30 +43,26 @@ summit@delph-in.net.
 |       18:30       |  –  | 18:45 |                           [JaEn](/JaEn) parallel corpus demo (Francis Bond)                            |               |
 |       18:45       |  –  | 19:30 |                      Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                       |               |
 
-|                    |     |       |                                                                     |               |
-|:------------------:|:---:|:-----:|:-------------------------------------------------------------------:|---------------|
-| *Tuesday, July 21* |     |       |                                                                     | Session chair |
-|       10:00        |  –  | 10:40 | Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon) |               |
-|       10:40        |  –  | 11:20 |      [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)      |               |
-
-\|\| 11:20 \|\| – \|\| 12:00 \|\| Title TBA (Scott Drellishak) \|\| \|\|
-
-|       |     |       |                                                                                                            |     |
-|-------|-----|-------|:----------------------------------------------------------------------------------------------------------:|:---:|
-| 12:00 | –   | 12:30 |                                                  *Coffee*                                                  |     |
-| 12:30 | –   | 13:00 |                                           Cheetah (Bart Cramer)                                            |     |
-| 13:00 | –   | 13:30 |            Feature comparison of Japanese and English parse ranking (Bill [McNeill](/McNeill))             |     |
-| 13:30 | –   | 14:30 |                                                  *Lunch*                                                   |     |
-| 14:30 | –   | 14:50 |                      [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                      |     |
-| 14:50 | –   | 15:30 |                                WSJ Treebanking (Valia Kordoni and Yi Zhang)                                |     |
-| 15:30 | –   | 16:00 |                       Discussion: MRS design, focus on tense/aspect (Laurie Poulson)                       |     |
-| 16:00 | –   | 16:30 |                            Discussion: MRS post-processing (Berthold Crysmann)                             |     |
-| 16:30 | –   | 17:00 |                                                  *Coffee*                                                  |     |
-| 17:00 | –   | 17:30 | Discussion: Issues in paraphrasing: internal v. external MRS, paraphrasing models, rule acquisition (Bond) |     |
-| 17:30 | –   | 18:00 |                                           Egad (Michael Goodman)                                           |     |
-| 18:00 | –   | 18:30 |                            Transfer Rule Acquisition for MT (Micha Jellinghaus)                            |     |
-| 18:30 | –   | 18:50 |                         Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                          |     |
-| 18:50 | –   | 19:30 |                        Updates from the ERG and Redwoods treebanks (Dan Flickinger)                        |     |
+|                    |     |       |                                                                                                            |               |
+|:------------------:|:---:|:-----:|:----------------------------------------------------------------------------------------------------------:|---------------|
+| *Tuesday, July 21* |     |       |                                                                                                            | Session chair |
+|       10:00        |  –  | 10:40 |                    Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)                     |               |
+|       10:40        |  –  | 11:20 |                         [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)                          |               |
+|       11:20        |  –  | 12:00 |                                        Title TBA (Scott Drellishak)                                        |               |
+|       12:00        |  –  | 12:30 |                                                  *Coffee*                                                  |               |
+|       12:30        |  –  | 13:00 |                                           Cheetah (Bart Cramer)                                            |               |
+|       13:00        |  –  | 13:30 |            Feature comparison of Japanese and English parse ranking (Bill [McNeill](/McNeill))             |               |
+|       13:30        |  –  | 14:30 |                                                  *Lunch*                                                   |               |
+|       14:30        |  –  | 14:50 |                      [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                      |               |
+|       14:50        |  –  | 15:30 |                                WSJ Treebanking (Valia Kordoni and Yi Zhang)                                |               |
+|       15:30        |  –  | 16:00 |                       Discussion: MRS design, focus on tense/aspect (Laurie Poulson)                       |               |
+|       16:00        |  –  | 16:30 |                            Discussion: MRS post-processing (Berthold Crysmann)                             |               |
+|       16:30        |  –  | 17:00 |                                                  *Coffee*                                                  |               |
+|       17:00        |  –  | 17:30 | Discussion: Issues in paraphrasing: internal v. external MRS, paraphrasing models, rule acquisition (Bond) |               |
+|       17:30        |  –  | 18:00 |                                           Egad (Michael Goodman)                                           |               |
+|       18:00        |  –  | 18:30 |                            Transfer Rule Acquisition for MT (Micha Jellinghaus)                            |               |
+|       18:30        |  –  | 18:50 |                         Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                          |               |
+|       18:50        |  –  | 19:30 |                        Updates from the ERG and Redwoods treebanks (Dan Flickinger)                        |               |
 
 |                      |     |       |                                                                                                              |               |
 |:--------------------:|:---:|:-----:|:------------------------------------------------------------------------------------------------------------:|---------------|
