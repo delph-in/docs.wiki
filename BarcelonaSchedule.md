@@ -64,13 +64,20 @@ summit@delph-in.net.
 |       18:30        |  –  | 18:50 |                         Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                          |               |
 |       18:50        |  –  | 19:30 |                        Updates from the ERG and Redwoods treebanks (Dan Flickinger)                        |               |
 
-|                      |     |       |           |               |
-|:--------------------:|:---:|:-----:|:---------:|---------------|
-| *Wednesday, July 22* |     |       |           | Session chair |
-|        10:00         |  –  |       |           |               |
-|        12:00         |  –  | 12:30 |  Coffee   |               |
-|        14:00         |  –  | 15:00 |   Lunch   |               |
-|        15:00         |  –  | 18:00 | Excursion |               |
+|                      |     |       |                                                                                                              |               |
+|:--------------------:|:---:|:-----:|:------------------------------------------------------------------------------------------------------------:|---------------|
+| *Wednesday, July 22* |     |       |                                                                                                              | Session chair |
+|         9:30         |  –  | 10:10 |                                   HyLaP, including demo (Ulrich Schaefer)                                    |               |
+|        10:10         |  –  | 10:40 |                            Discussion: Advanced pre-processing (Ulrich Schaefer)                             |               |
+|        10:40         |  –  | 11:20 | Tutorial: PyPES: Python Platform for Experimentation with Semantics (Richard Bergmair, pending travel funds) |               |
+|        11:20         |  –  | 11:30 |                                               Tutorial teasers                                               |               |
+|        11:30         |  –  | 12:00 |                                                   *Coffee*                                                   |               |
+|        12:00         |  –  | 12:40 |                          Norsource verb types/verb constructions code (Lars Hellan)                          |               |
+|        12:40         |  –  | 13:20 |                   CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                   |               |
+|        13:20         |  –  | 13:40 |                          Parse evaluations using dependecy triples (Rebecca Dridan)                          |               |
+|        13:40         |  –  | 14:00 |                            Discussion: Modes of cooperation (Montserrat Marimon)                             |               |
+|        14:00         |  –  | 15:00 |                                                   *Lunch*                                                    |               |
+|        15:00         |  –  | 18:00 |                                                 *Excursion*                                                  |               |
 
 |                     |     |       |        |
 |:-------------------:|:---:|:-----:|:------:|
