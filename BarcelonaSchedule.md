@@ -5,7 +5,9 @@ incrementally, with [EmilyBender](EmilyBender) and
 [StephanOepen](StephanOepen) trying to coordinate. We are currently
 preparing the programme and schedule; please make sure to register your
 arrival and departure times on the
-[ParticipantsGroup](ParticipantsGroup) page.
+[ParticipantsGroup](ParticipantsGroup) page. The schedule as current
+displayed is a draft. Once it has stabilized we will make an
+announcement on the participants list.
 
 Please send proposals, queries, and other mail relating to the Summit to
 summit@delph-in.net.
