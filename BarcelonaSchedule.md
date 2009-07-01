@@ -38,7 +38,7 @@ summit@delph-in.net.
 |       15:20       |  –  | 15:50 |                       Matrix dev group/UW site report (Laurie Poulson)                       |               |
 |       15:50       |  –  | 17:00 |      Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)       |               |
 
-\|\| 17:00 \|\| – \|\| 17:30 \|\| *Coffee* \|\|\|\|
+\|\| 17:00 \|\| – \|\| 17:30 \|\|\|\| *Coffee* \|\|
 
 |     |     |       |     |     |
 |-----|-----|-------|-----|-----|
