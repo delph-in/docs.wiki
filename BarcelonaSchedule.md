@@ -40,7 +40,8 @@ summit@delph-in.net.
 |       17:00       | \-  | 17:30 |                                           *Coffee*                                           |               |
 |       17:30       | \-  | 18:00 |                   Deterministic incremental HPSG parsing (Gisle Ytrestøl)                    |               |
 |       18:00       | \-  | 18:30 |                 Word order phenomena in Grammar Engineering (Antske Fokkens)                 |               |
-|       18:30       |  –  | 19:30 |                                         Discussion:                                          |               |
+|       18:30       | \-  | 18:45 |                      [JaEn](/JaEn) parallel corpus demo (Francis Bond)                       |               |
+|       18:45       |  –  | 19:30 |                 Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                  |               |
 
 |                    |     |       |        |               |
 |:------------------:|:---:|:-----:|:------:|---------------|
