@@ -30,7 +30,7 @@ summit@delph-in.net.
 |       11:00       |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang) |               |
 |       11:20       |  –  | 12:00 |                               NICT site report (Francis Bond)                                |               |
 |       12:00       |  –  | 12:30 |                                           *Coffee*                                           |               |
-|       12:30       |  –  | 13:10 |               [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)               |               |
+|       12:30       |  –  | 13:10 |                                 Title TBA (Scott Drellishak)                                 |               |
 |       13:10       |  –  | 13:30 |                      Implementing Supertagging in PET (Rebecca Dridan)                       |               |
 |       13:30       |  –  | 14:30 |                                           *Lunch*                                            |               |
 |       14:30       |  –  | 14:50 |                              Oslo status update (Stephan Oepen)                              |               |
