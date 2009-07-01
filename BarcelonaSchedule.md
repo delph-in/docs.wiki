@@ -20,23 +20,27 @@ summit@delph-in.net.
 
 # Schedule
 
-|                   |     |       |        |               |
-|:-----------------:|:---:|:-----:|:------:|---------------|
-| *Monday, July 20* |     |       |        | Session chair |
-|       10:30       |  –  | 10:50 |        |               |
-|       10:50       |  –  | 11:10 |        |               |
-|       11:10       |  –  | 11:30 |        |               |
-|       11:30       |  –  | 12:00 |        |               |
-|       12:00       |  –  | 12:30 | Coffee |               |
-|       12:30       |  –  | 13:10 |        |               |
-|       13:10       |  –  | 13:30 |        |               |
-|       13:30       |  –  | 14:30 | Lunch  |               |
-|                   |  –  |       |        |               |
-|                   |  –  |       |        |               |
-|                   |  –  |       |        |               |
-|                   |  –  |       |        |               |
-|       17:00       |  –  | 17:30 | Coffee |               |
-|                   |  –  | 19:30 |        |               |
+|                   |     |       |                                                                                              |               |
+|:-----------------:|:---:|:-----:|:--------------------------------------------------------------------------------------------:|---------------|
+| *Monday, July 20* |     |       |                                                                                              | Session chair |
+|       10:20       |  –  | 10:40 |                            Lisbon status update (Antonio Branco)                             |               |
+|       10:40       |  –  | 11:00 |       Status report: GG and friends ([DeEn](/DeEn), [EnDe](/EnDe)) (Berthold Crysmann)       |               |
+|       11:00       |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang) |               |
+|       11:20       |  –  | 12:00 |                               NICT site report (Francis Bond)                                |               |
+|       12:00       |  –  | 12:30 |                                            Coffee                                            |               |
+|       12:30       |  –  | 13:10 |               [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)               |               |
+|       13:10       |  –  | 13:30 |                      Implementing Supertagging in PET (Rebecca Dridan)                       |               |
+|       13:30       |  –  | 14:30 |                                            Lunch                                             |               |
+|       14:30       |  –  | 14:50 |                              Oslo status update (Stephan Oepen)                              |               |
+|       14:50       |  –  | 15:20 |          DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)           |               |
+|       15:20       |  –  | 15:50 |                       Matrix dev group/UW site report (Laurie Poulson)                       |               |
+|       15:50       |  –  | 17:00 |      Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)       |               |
+
+\|\| 17:00 \|\| – \|\| 17:30 \|\| Coffee \|\| \|\|
+
+|     |     |       |     |     |
+|-----|-----|-------|-----|-----|
+|     | –   | 19:30 |     |     |
 
 |                    |     |       |        |               |
 |:------------------:|:---:|:-----:|:------:|---------------|
