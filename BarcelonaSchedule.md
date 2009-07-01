@@ -37,12 +37,10 @@ summit@delph-in.net.
 |       14:50       |  –  | 15:20 |          DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)           |               |
 |       15:20       |  –  | 15:50 |                       Matrix dev group/UW site report (Laurie Poulson)                       |               |
 |       15:50       |  –  | 17:00 |      Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)       |               |
-
-\|\| 17:00 \|\| – \|\| 17:30 \|\|\|\| *Coffee* \|\|
-
-|     |     |       |     |     |
-|-----|-----|-------|-----|-----|
-|     | –   | 19:30 |     |     |
+|       17:00       | \-  | 17:30 |                                           *Coffee*                                           |               |
+|       17:30       | \-  | 18:00 |                   Deterministic incremental HPSG parsing (Gisle Ytrestøl)                    |               |
+|       18:00       | \-  | 18:30 |                 Word order phenomena in Grammar Engineering (Antske Fokkens)                 |               |
+|       18:30       |  –  | 19:30 |                                         Discussion:                                          |               |
 
 |                    |     |       |        |               |
 |:------------------:|:---:|:-----:|:------:|---------------|
