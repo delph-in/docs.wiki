@@ -29,16 +29,16 @@ summit@delph-in.net.
 |       10:40       |  –  | 11:00 |       Status report: GG and friends ([DeEn](/DeEn), [EnDe](/EnDe)) (Berthold Crysmann)       |               |
 |       11:00       |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang) |               |
 |       11:20       |  –  | 12:00 |                               NICT site report (Francis Bond)                                |               |
-|       12:00       |  –  | 12:30 |                                            Coffee                                            |               |
+|       12:00       |  –  | 12:30 |                                           *Coffee*                                           |               |
 |       12:30       |  –  | 13:10 |               [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)               |               |
 |       13:10       |  –  | 13:30 |                      Implementing Supertagging in PET (Rebecca Dridan)                       |               |
-|       13:30       |  –  | 14:30 |                                            Lunch                                             |               |
+|       13:30       |  –  | 14:30 |                                           *Lunch*                                            |               |
 |       14:30       |  –  | 14:50 |                              Oslo status update (Stephan Oepen)                              |               |
 |       14:50       |  –  | 15:20 |          DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)           |               |
 |       15:20       |  –  | 15:50 |                       Matrix dev group/UW site report (Laurie Poulson)                       |               |
 |       15:50       |  –  | 17:00 |      Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)       |               |
 
-\|\| 17:00 \|\| – \|\| 17:30 \|\| Coffee \|\| \|\|
+\|\| 17:00 \|\| – \|\| 17:30 \|\| *Coffee* \|\|\|\|
 
 |     |     |       |     |     |
 |-----|-----|-------|-----|-----|
