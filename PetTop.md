@@ -85,6 +85,14 @@ repository version with the latest version of LKB. See the following
 thread in the developers mailing list:
 \[<http://lists.delph-in.net/archive/developers/2006/000691.html>\]
 
+# PET for developers
+
+For instructions how to set up PET as a project in Eclipse, see
+[PetEclipse](PetEclipse). The Eclipse IDE for C/C++ Developers (a.k.a.
+\[<http://www.eclipse.org/cdt/> Eclipse CDT\]) offers a feature-rich
+development platform for C++, which facilitates editing, navigating, and
+debugging C++ source code.
+
 # Compiling a grammar
 
 One needs to preprocess the grammar files (for example english.tdl for
