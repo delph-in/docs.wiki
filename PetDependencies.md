@@ -59,9 +59,9 @@ tool like ICU (and likewise ECL; see below), it is generally desirable
 to install it in a location that will be easily accessible to others,
 but where write permission for system directories is not an option, any
 path should be suitable as the value of -prefix in the above example.
-Note that the choice of -prefix during ICU installation needs to be
-reflected as the value of the ICUROOT variable in Makefile settings when
-building PET (at least for the *oe* branch).
+Note that the choice of --prefix during ICU installation should be
+passed as a command-line argument to PET's configure (e.g.,
+\`./configure --with-icu=/lingo/local').
 
 For Debian-based distributions, the following puts the libraries where
 cheap can find them:
@@ -155,9 +155,11 @@ straightforwardly. The following worked for me (on stock FC1 and RH9):
       make
       make install
 
-See the remarks on installation into system directories above. As with
-the other external libraries, the value of --prefix when building ECL
-must later be used as the ECLROOT variable in PET Makefile settings.
+As with the other external libraries, the value of --prefix when
+building ECL must later be passed as a command-line argument to pet's
+configure, e.g.:
+
+      ./configure --with-ecl=/lingo/local
 
 After compiling ECL you must create the file rmrs.h which is needed to
 build PET. One way to do this is to chdir to your LKB root directory and
