@@ -103,7 +103,7 @@ interfere with access control.
 
 -   [LarsHellan](/LarsHellan)
 
-    -   (expected present)
+    -   (unfortunately not coming)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
