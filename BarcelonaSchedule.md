@@ -72,7 +72,7 @@ summit@delph-in.net.
 |        10:40         |  –  | 11:20 | Tutorial: PyPES: Python Platform for Experimentation with Semantics (Richard Bergmair, pending travel funds) |               |
 |        11:20         |  –  | 11:30 |                                               Tutorial teasers                                               |               |
 |        11:30         |  –  | 12:00 |                                                   *Coffee*                                                   |               |
-|        12:00         |  –  | 12:40 |                          Norsource verb types/verb constructions code (Lars Hellan)                          |               |
+|        12:00         |  –  | 12:40 |                                 Discussion: Evaluation (Montserrat Marimon)                                  |               |
 |        12:40         |  –  | 13:20 |                   CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                   |               |
 |        13:20         |  –  | 13:40 |                          Parse evaluations using dependecy triples (Rebecca Dridan)                          |               |
 |        13:40         |  –  | 14:00 |                            Discussion: Modes of cooperation (Montserrat Marimon)                             |               |
@@ -171,8 +171,6 @@ Proposed ideas (proposers) include:
 
 -   HaG: Autosegmental phonology, category underspecification, type
     raising (Berthold Crysmann), with demo
-
--   Norsource verb types/verb constructions code (Lars Hellan)
 
 -   Updates from the ERG and Redwoods treebanks (Dan Flickinger)
 
