@@ -8,6 +8,10 @@ little out of date.
 
 The Korean Resource Grammar was built by Jong-Bok Kin and Jaehyung Yang.
 
+A revised matrix-compliant version is being rebuilt by
+[SanghounSong](SanghounSong) and [FrancisBond](FrancisBond). You can
+find it at: <http://sites.google.com/site/krgproject/Home/>
+
 ### Encoding Issues
 
 -   CLIM does not currently support entering Korean directly under
