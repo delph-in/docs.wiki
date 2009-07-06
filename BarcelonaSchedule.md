@@ -48,7 +48,7 @@ summit@delph-in.net.
 | *Tuesday, July 21* |     |       |                                                                                                            | Session chair |
 |       10:00        |  –  | 10:40 |                    Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)                     |               |
 |       10:40        |  –  | 11:20 |                         [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)                          |               |
-|       11:20        |  –  | 12:00 |                                        Title TBA (Scott Drellishak)                                        |               |
+|       11:20        |  –  | 12:00 |                  CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                  |               |
 |       12:00        |  –  | 12:30 |                                                  *Coffee*                                                  |               |
 |       12:30        |  –  | 13:00 |                                           Cheetah (Bart Cramer)                                            |               |
 |       13:00        |  –  | 13:30 |            Feature comparison of Japanese and English parse ranking (Bill [McNeill](/McNeill))             |               |
@@ -73,7 +73,7 @@ summit@delph-in.net.
 |        11:20         |  –  | 11:30 |                                               Tutorial teasers                                               |               |
 |        11:30         |  –  | 12:00 |                                                   *Coffee*                                                   |               |
 |        12:00         |  –  | 12:40 |                                 Discussion: Evaluation (Montserrat Marimon)                                  |               |
-|        12:40         |  –  | 13:20 |                   CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                   |               |
+|        12:40         |  –  | 13:20 |                                         Title TBA (Scott Drellishak)                                         |               |
 |        13:20         |  –  | 13:40 |                          Parse evaluations using dependecy triples (Rebecca Dridan)                          |               |
 |        13:40         |  –  | 14:00 |                            Discussion: Modes of cooperation (Montserrat Marimon)                             |               |
 |        14:00         |  –  | 15:00 |                                                   *Lunch*                                                    |               |
