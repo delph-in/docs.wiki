@@ -19,7 +19,7 @@ interfere with access control.
 
 -   [TimBaldwin](TimBaldwin)
 
-    -   (hoping to make it for some part in some form)
+    -   (July 20-22, heading off before lunch)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
