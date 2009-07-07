@@ -7,7 +7,7 @@ interfere with access control.
 
 -   [PeterAdolphs](PeterAdolphs)
 
-    -   (expected present)
+    -   (July 20-24)
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
