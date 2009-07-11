@@ -65,6 +65,10 @@ Example of how to run a single experiment using 5-fold cross-validation:
       (tsdb :create test :skeleton "jhpstg")
       (rank-profile gold test :nfold 5)
 
+The number of cross-validation folds is specified with the :nfold
+parameter. An optional :niterations parameter may be used to specify how
+many of these folds are actually run to save execution time.
+
 Running a batch of 10-fold MaxEnt experiments on jhpstg.g, iterating
 over different configurations of features and estimation parameters (the
 top-level function batch-experiment() performs an exhaustive 'grid
