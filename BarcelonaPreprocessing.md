@@ -11,15 +11,17 @@ such as the content of scientific papers, Wikipedia, and newspaper
 articles. There are various ways to improve parsing coverage by
 pre-processing, e.g.
 
-\* shallow divide-and-conquer approaches (separating subclauses,
-splitting long sentences, recognizing titles, addresses, tables,
-figures) \* punctuation/sentence boundary detection \* text repair \*
-unknown word handling \* integration with PoS tagging and named entity
-recognition,
-
--   use of (interchangeable) external ontologies
-
-\* chart mapping \* coreference resolution \* ...
+-   shallow divide-and-conquer approaches (separating subclauses,
+    splitting long sentences, recognizing titles, addresses, tables,
+    figures)
+-   punctuation/sentence boundary detection
+-   text repair
+-   unknown word handling
+-   integration with PoS tagging and named entity recognition, use of
+    (interchangeable) external ontologies
+-   chart mapping
+-   coreference resolution
+-   ...
 
 Some of these methods have been implemented as part of LKB, PET, Heart
 of Gold, or project-specifically and can be characterized as absolute
