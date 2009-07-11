@@ -1,4 +1,6 @@
-# Discussion: Advanced Pre-Processing (Moderator: Ulrich Schäfer; Scribe: tba)
+# Discussion: Advanced Pre-Processing
+
+# Moderator: Ulrich Schäfer; Scribe: tba
 
 # Objective
 
