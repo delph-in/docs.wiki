@@ -1,6 +1,6 @@
 # Discussion: Advanced Pre-Processing
 
-# Moderator: Ulrich Schäfer; Scribe: tba
+# Moderator: Ulrich Schäfer; Scribe: Peter Adolphs
 
 # Objective
 
