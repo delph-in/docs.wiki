@@ -33,8 +33,9 @@ summit@delph-in.net.
 | 14:30 |  –  | 14:50 | Oslo status update (Stephan Oepen)                                                                     |       |
 | 14:50 |  –  | 15:10 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              |       |
 | 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       |       |
-| 15:30 |  –  | 16:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |       |
-| 16:00 | \-  | 17:00 |                                                                                                        |       |
+| 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                             |       |
+| 15:50 |  –  | 16:30 | Discussion: Evaluation (Montserrat Marimon)                                                            |       |
+| 16:30 |  –  | 17:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |       |
 | 17:00 |  –  | 17:30 | *Coffee*                                                                                               |       |
 | 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |       |
 | 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |       |
@@ -66,19 +67,16 @@ summit@delph-in.net.
 
 # Wednesday, July 22 (Plenary & Excursion)
 
-|       |     |       |                                                                                                                 |       |
-|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------------------------|-------|
-| Time  |     |       | Title                                                                                                           | Chair |
-| 9:30  |  –  | 10:10 | HyLaP, including demo (Ulrich Schaefer)                                                                         |       |
-| 10:10 |  –  | 10:50 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)                                 |       |
-| 10:50 |  –  | 11:40 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing (Ulrich Schaefer)\] |       |
-| 11:40 |  –  | 12:10 | *Coffee*                                                                                                        |       |
-| 12:10 |  –  | 12:30 | Parse evaluation using dependency triples (Rebecca Dridan)                                                      |       |
-| 12:30 |  –  | 13:00 | Discussion: Evaluation (Montserrat Marimon)                                                                     |       |
-| 13:00 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                                    |       |
-| 13:30 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |       |
-| 14:00 |  –  | 15:00 | *Lunch*                                                                                                         |       |
-| 15:00 |  –  | 18:00 | *Excursion*                                                                                                     |       |
+|       |     |       |                                                                                 |       |
+|:-----:|:---:|:-----:|---------------------------------------------------------------------------------|-------|
+| Time  |     |       | Title                                                                           | Chair |
+| 10:00 |  –  | 10:30 | HyLaP, including demo (Ulrich Schaefer)                                         |       |
+| 10:30 |  –  | 11:30 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs) |       |
+| 11:30 |  –  | 12:00 | *Coffee*                                                                        |       |
+| 12:00 |  –  | 12:40 | Title TBA (Scott Drellishak)                                                    |       |
+| 12:40 |  –  | 13:10 | Discussion: Modes of cooperation (Montserrat Marimon)                           |       |
+| 13:10 |  –  | 14:00 | *Lunch*                                                                         |       |
+| 14:00 |  –  | 18:00 | *Excursion*                                                                     |       |
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
