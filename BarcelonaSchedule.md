@@ -67,16 +67,17 @@ summit@delph-in.net.
 
 # Wednesday, July 22 (Plenary & Excursion)
 
-|       |     |       |                                                                                 |       |
-|:-----:|:---:|:-----:|---------------------------------------------------------------------------------|-------|
-| Time  |     |       | Title                                                                           | Chair |
-| 10:00 |  –  | 10:30 | HyLaP, including demo (Ulrich Schaefer)                                         |       |
-| 10:30 |  –  | 11:30 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs) |       |
-| 11:30 |  –  | 12:00 | *Coffee*                                                                        |       |
-| 12:00 |  –  | 12:40 | Title TBA (Scott Drellishak)                                                    |       |
-| 12:40 |  –  | 13:10 | Discussion: Modes of cooperation (Montserrat Marimon)                           |       |
-| 13:10 |  –  | 14:00 | *Lunch*                                                                         |       |
-| 14:00 |  –  | 18:00 | *Excursion*                                                                     |       |
+|       |     |       |                                                                                                                 |       |
+|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------------------------|-------|
+| Time  |     |       | Title                                                                                                           | Chair |
+| 10:00 |  –  | 10:40 | HyLaP, including demo (Ulrich Schaefer)                                                                         |       |
+| 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)                                 |       |
+| 11:40 |  –  | 12:10 | *Coffee*                                                                                                        |       |
+| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing (Ulrich Schaefer)\] |       |
+| 12:50 |  –  | 13:20 | Title TBA (Scott Drellishak)                                                                                    |       |
+| 13:20 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |       |
+| 14:00 |  –  | 15:00 | *Lunch*                                                                                                         |       |
+| 15:00 |  –  | 18:00 | *Excursion*                                                                                                     |       |
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
