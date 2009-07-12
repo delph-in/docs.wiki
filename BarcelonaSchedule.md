@@ -74,8 +74,8 @@ summit@delph-in.net.
 | 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)                                 |       |
 | 11:40 |  –  | 12:10 | *Coffee*                                                                                                        |       |
 | 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing (Ulrich Schaefer)\] |       |
-| 12:50 |  –  | 13:20 | Title TBA (Scott Drellishak)                                                                                    |       |
-| 13:20 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |       |
+| 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                                    |       |
+| 13:30 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |       |
 | 14:00 |  –  | 15:00 | *Lunch*                                                                                                         |       |
 | 15:00 |  –  | 18:00 | *Excursion*                                                                                                     |       |
 
