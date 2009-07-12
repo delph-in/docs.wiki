@@ -11,8 +11,10 @@ By and large, there are three types of slots: 20 minutes (15+5), 30
 minutes (20+10), and 40 minutes (35+15). When preparing your
 presentation, please be protective of the time allocated for questions
 and follow-up discussion. The schedule as currently displayed is a
-draft. Once it has stabilized we will make an announcement on the
-participants list.
+draft. Specifically, the assignments of session chairs and discussion
+moderators and scribes are preliminary proposals and still need to be
+confirmed with the people involved. Once it has stabilized we will make
+an announcement on the participants list.
 
 Please send proposals, queries, and other mail relating to the Summit to
 summit@delph-in.net.
