@@ -36,7 +36,7 @@ summit@delph-in.net.
 | 15:50 |  –  | 17:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |       |
 | 17:00 |  –  | 17:30 | *Coffee*                                                                                               |       |
 | 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |       |
-| 18:00 |  –  | 18:30 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                           |       |
+| 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |       |
 | 18:30 |  –  | 18:45 | JaEn parallel corpus demo (Francis Bond)                                                               |       |
 | 18:45 |  –  | 19:30 | Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                                            |       |
 
@@ -52,13 +52,13 @@ summit@delph-in.net.
 | 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                   |       |
 | 12:40 |  –  | 13:20 | CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                                            |       |
 | 13:20 |  –  | 14:20 | *Lunch*                                                                                                             |       |
-| 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill [McNeill](/McNeill))                                 |       |
+| 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill McNeill)                                             |       |
 | 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                        |       |
 | 15:30 |  –  | 16:00 | Discussion: MRS design, focus on tense/aspect (Laurie Poulson)                                                      |       |
 | 16:00 |  –  | 16:30 | Discussion: MRS post-processing (Berthold Crysmann)                                                                 |       |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                            |       |
 | 17:00 |  –  | 17:30 | Discussion: Issues in paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition (Francis Bond) |       |
-| 17:30 |  –  | 18:00 | Egad (Michael Goodman)                                                                                              |       |
+| 17:30 |  –  | 18:00 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                        |       |
 | 18:00 |  –  | 18:20 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                           |       |
 | 18:20 |  –  | 18:50 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                    |       |
 | 18:50 |  –  | 19:30 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                        |       |
