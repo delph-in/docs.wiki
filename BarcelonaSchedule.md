@@ -31,9 +31,10 @@ summit@delph-in.net.
 | 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                   |       |
 | 13:30 |  –  | 14:30 | *Lunch*                                                                                                |       |
 | 14:30 |  –  | 14:50 | Oslo status update (Stephan Oepen)                                                                     |       |
-| 14:50 |  –  | 15:20 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              |       |
-| 15:20 |  –  | 15:50 | Matrix dev group/UW site report (Laurie Poulson)                                                       |       |
-| 15:50 |  –  | 17:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |       |
+| 14:50 |  –  | 15:10 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              |       |
+| 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       |       |
+| 15:30 |  –  | 16:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |       |
+| 16:00 | \-  | 17:00 |                                                                                                        |       |
 | 17:00 |  –  | 17:30 | *Coffee*                                                                                               |       |
 | 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |       |
 | 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |       |
