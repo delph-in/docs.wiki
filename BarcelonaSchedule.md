@@ -50,7 +50,7 @@ summit@delph-in.net.
 |:-----:|:---:|:-----:|---------------------------------------------------------------------------------------------------------------------|-------|
 | Time  |     |       | Title                                                                                                               | Chair |
 | 10:00 |  –  | 10:40 | Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)                                                 |       |
-| 10:40 |  –  | 11:20 | [PropBank](/PropBank) from HPSG Treebank (Antonio Branco)                                                           |       |
+| 10:40 |  –  | 11:20 | PropBank from HPSG Treebank (Antonio Branco)                                                                        |       |
 | 11:20 |  –  | 11:50 | Cheetah (Bart Cramer)                                                                                               |       |
 | 11:50 |  –  | 12:20 | *Coffee*                                                                                                            |       |
 | 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                   |       |
