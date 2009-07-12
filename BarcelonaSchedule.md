@@ -39,8 +39,8 @@ summit@delph-in.net.
 | 17:00 |  –  | 17:30 | *Coffee*                                                                                               |       |
 | 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |       |
 | 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |       |
-| 18:30 |  –  | 18:45 | JaEn parallel corpus demo (Francis Bond)                                                               |       |
-| 18:45 |  –  | 19:30 | Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                                            |       |
+| 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               |       |
+| 18:50 |  –  | 19:30 | Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                                            |       |
 
 # Tuesday, July 21 (Plenary)
 
@@ -62,8 +62,8 @@ summit@delph-in.net.
 | 17:00 |  –  | 17:30 | Discussion: Issues in paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition (Francis Bond) |       |
 | 17:30 |  –  | 18:00 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                        |       |
 | 18:00 |  –  | 18:20 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                           |       |
-| 18:20 |  –  | 18:50 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                    |       |
-| 18:50 |  –  | 19:30 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                        |       |
+| 18:20 |  –  | 18:40 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                    |       |
+| 18:40 |  –  | 19:20 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                        |       |
 
 # Wednesday, July 22 (Plenary & Excursion)
 
