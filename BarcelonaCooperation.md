@@ -1,6 +1,6 @@
 # Discussion: Modes of Cooperation
 
-# Moderator: Montserrat Marimon; Scribe:
+# Moderator: Montserrat Marimon; Scribe: Bart Cramer
 
 # Objective
 
