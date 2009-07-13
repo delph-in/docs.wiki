@@ -56,10 +56,10 @@ summit@delph-in.net.
 | 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                                                  | Stephan Oepen  |
 | 12:40 |  –  | 13:20 | CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                                                                           | "              |
 | 13:20 |  –  | 14:20 | *Lunch*                                                                                                                                            |                |
-| 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill McNeill)                                                                            |                |
-| 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                                                       |                |
-| 15:30 |  –  | 16:00 | \[wiki:[BarcelonaSemantics](BarcelonaSemantics) Discussion: MRS design, focus on tense/aspect\]                                                    |                |
-| 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        |                |
+| 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill McNeill)                                                                            | Tim Baldwin    |
+| 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                                                       | "              |
+| 15:30 |  –  | 16:00 | \[wiki:[BarcelonaSemantics](BarcelonaSemantics) Discussion: MRS design, focus on tense/aspect\]                                                    | "              |
+| 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        | "              |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                           |                |
 | 17:00 |  –  | 17:30 | \[wiki:[BarcelonaParaphrasing](BarcelonaParaphrasing) Discussion: Paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition\] |                |
 | 17:30 |  –  | 18:00 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                                                       |                |
