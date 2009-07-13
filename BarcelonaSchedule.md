@@ -21,28 +21,28 @@ summit@delph-in.net.
 
 # Monday, July 20 (Plenary)
 
-|       |     |       |                                                                                                        |       |
-|:-----:|:---:|:-----:|--------------------------------------------------------------------------------------------------------|-------|
-| Time  |     |       | Title                                                                                                  | Chair |
-| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                  |       |
-| 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                         |       |
-| 11:00 |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang)           |       |
-| 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                        |       |
-| 11:50 |  –  | 12:20 | *Coffee*                                                                                               |       |
-| 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann) |       |
-| 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                   |       |
-| 13:30 |  –  | 14:30 | *Lunch*                                                                                                |       |
-| 14:30 |  –  | 14:50 | Oslo status update (Stephan Oepen)                                                                     |       |
-| 14:50 |  –  | 15:10 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              |       |
-| 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       |       |
-| 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                             |       |
-| 15:50 |  –  | 16:30 | Discussion: Evaluation (Montserrat Marimon)                                                            |       |
-| 16:30 |  –  | 17:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |       |
-| 17:00 |  –  | 17:30 | *Coffee*                                                                                               |       |
-| 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |       |
-| 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |       |
-| 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               |       |
-| 18:50 |  –  | 19:30 | Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                                            |       |
+|       |     |       |                                                                                                        |              |
+|:-----:|:---:|:-----:|--------------------------------------------------------------------------------------------------------|--------------|
+| Time  |     |       | Title                                                                                                  | Chair        |
+| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                  |              |
+| 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                         |              |
+| 11:00 |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang)           |              |
+| 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                        |              |
+| 11:50 |  –  | 12:20 | *Coffee*                                                                                               |              |
+| 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann) | Francis Bond |
+| 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                   | "            |
+| 13:30 |  –  | 14:30 | *Lunch*                                                                                                |              |
+| 14:30 |  –  | 14:50 | Oslo status update (Stephan Oepen)                                                                     |              |
+| 14:50 |  –  | 15:10 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              |              |
+| 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       |              |
+| 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                             |              |
+| 15:50 |  –  | 16:30 | Discussion: Evaluation (Montserrat Marimon)                                                            |              |
+| 16:30 |  –  | 17:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |              |
+| 17:00 |  –  | 17:30 | *Coffee*                                                                                               |              |
+| 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |              |
+| 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |              |
+| 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               |              |
+| 18:50 |  –  | 19:30 | Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                                            |              |
 
 # Tuesday, July 21 (Plenary)
 
