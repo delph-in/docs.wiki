@@ -116,8 +116,11 @@ respectively. Many other aspects of PET run-time behavior can be
 controlled using command-line options (see the [PetOptions](PetOptions)
 page), given to the flop or cheap binaries upon invocation, and
 grammar-specific settings (see the [PetParameters](PetParameters) page),
-supplied in TDL syntax as part of each grammar. Finally, when using PET
-as a processing client to the \[incr tsdb()\]
+supplied in TDL syntax as part of each grammar. Since
+\[<https://pet.opendfki.de/browser/pet/main?rev=498> revision 498 in the
+main branch\] PET employs a logging framework for configurable log
+output, which is described in [PetLogging](PetLogging). Finally, when
+using PET as a processing client to the \[incr tsdb()\]
 \[<http://www.delph-in.net/itsdb/> profiler\], some of the options and
 parameters are controlled from within the \[incr tsdb()\] environment.
 
