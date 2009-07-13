@@ -83,26 +83,26 @@ summit@delph-in.net.
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
-|       |     |       |                                                                                                             |       |
-|:-----:|:---:|:-----:|-------------------------------------------------------------------------------------------------------------|-------|
-| Time  |     |       | Title                                                                                                       | Chair |
-| 10:30 |  –  | 11:30 | Tutorial: PyPES—Python Platform for Experimentation with Semantics (Richard Bergmair, pending travel funds) |       |
-| 11:30 |  –  | 12:00 |                                                                                                             |       |
-| 12:00 |  –  | 12:30 | *Coffee*                                                                                                    |       |
-| 12:30 |  –  | 13:30 | Tutorial: Robustness Techniques, including unknown word handling (Yi Zhang)                                 |       |
-| 13:30 |  –  | 14:30 | *Lunch*                                                                                                     |       |
-| 14:30 |  –  | 17:00 |                                                                                                             |       |
-| 17:00 |  –  | 17:30 | *Coffee*                                                                                                    |       |
-| 17:30 |  –  | 19:30 |                                                                                                             |       |
+|       |     |       |                                                                                                             |
+|:-----:|:---:|:-----:|-------------------------------------------------------------------------------------------------------------|
+| Time  |     |       | Title                                                                                                       |
+| 10:30 |  –  | 11:30 | Tutorial: PyPES—Python Platform for Experimentation with Semantics (Richard Bergmair, pending travel funds) |
+| 11:30 |  –  | 12:00 |                                                                                                             |
+| 12:00 |  –  | 12:30 | *Coffee*                                                                                                    |
+| 12:30 |  –  | 13:30 | Tutorial: Robustness Techniques, including unknown word handling (Yi Zhang)                                 |
+| 13:30 |  –  | 14:30 | *Lunch*                                                                                                     |
+| 14:30 |  –  | 17:00 |                                                                                                             |
+| 17:00 |  –  | 17:30 | *Coffee*                                                                                                    |
+| 17:30 |  –  | 19:30 |                                                                                                             |
 
 # Friday, July 24 (Sub-Group Activities)
 
-|       |     |       |                                                  |       |
-|:-----:|:---:|:-----:|--------------------------------------------------|-------|
-| Time  |     |       | Title                                            | Chair |
-| 10:00 |  –  | 11:00 | Tutorial: Setting up an MT system (Francis Bond) |       |
-| 11:00 |  –  | 12:00 |                                                  |       |
-| 12:00 |  –  | 12:30 | *Coffee*                                         |       |
-| 12:30 |  –  | 13:30 |                                                  |       |
-| 13:30 |  –  | 14:30 | *Lunch*                                          |       |
-| 14:30 |  –  | 16:30 |                                                  |       |
+|       |     |       |                                                  |
+|:-----:|:---:|:-----:|--------------------------------------------------|
+| Time  |     |       | Title                                            |
+| 10:00 |  –  | 11:00 | Tutorial: Setting up an MT system (Francis Bond) |
+| 11:00 |  –  | 12:00 |                                                  |
+| 12:00 |  –  | 12:30 | *Coffee*                                         |
+| 12:30 |  –  | 13:30 |                                                  |
+| 13:30 |  –  | 14:30 | *Lunch*                                          |
+| 14:30 |  –  | 16:30 |                                                  |
