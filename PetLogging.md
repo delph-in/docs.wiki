@@ -87,9 +87,11 @@ highest priority first):
 
 -   DEBUG
 
-The **printers** specify the format of each log message, e.g. whether a
-log message ends with a newline or whether it is prefixed with a date
-string. The choice of available formats is framework-specific.
+The **printers** specify the output destination and **layout** of each
+log message, e.g. whether a log message ends with a newline or whether
+it is prefixed with a date string. The extended logging framework
+supplies several **appenders** which are responsible for the actual
+output of the logging message.
 
 # Configuration
 
@@ -114,6 +116,9 @@ possible printers are:
 -   simplest
 
 -   empty
+
+They all print to the standard error stream, using different layouts for
+the message.
 
 An example simplelog.properties may look like the following:
 
