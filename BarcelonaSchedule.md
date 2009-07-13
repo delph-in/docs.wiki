@@ -53,8 +53,8 @@ summit@delph-in.net.
 | 10:40 |  –  | 11:20 | PropBank from HPSG Treebank (Antonio Branco)                                                                        | "              |
 | 11:20 |  –  | 11:50 | Cheetah (Bart Cramer)                                                                                               | "              |
 | 11:50 |  –  | 12:20 | *Coffee*                                                                                                            |                |
-| 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                   |                |
-| 12:40 |  –  | 13:20 | CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                                            |                |
+| 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                   | Stephan Oepen  |
+| 12:40 |  –  | 13:20 | CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                                            | "              |
 | 13:20 |  –  | 14:20 | *Lunch*                                                                                                             |                |
 | 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill McNeill)                                             |                |
 | 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                        |                |
@@ -69,17 +69,17 @@ summit@delph-in.net.
 
 # Wednesday, July 22 (Plenary & Excursion)
 
-|       |     |       |                                                                                                                 |       |
-|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------------------------|-------|
-| Time  |     |       | Title                                                                                                           | Chair |
-| 10:00 |  –  | 10:40 | HyLaP, including demo (Ulrich Schaefer)                                                                         |       |
-| 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)                                 |       |
-| 11:40 |  –  | 12:10 | *Coffee*                                                                                                        |       |
-| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing (Ulrich Schaefer)\] |       |
-| 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                                    |       |
-| 13:30 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |       |
-| 14:00 |  –  | 15:00 | *Lunch*                                                                                                         |       |
-| 15:00 |  –  | 18:00 | *Excursion*                                                                                                     |       |
+|       |     |       |                                                                                                                 |          |
+|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------------------------|----------|
+| Time  |     |       | Title                                                                                                           | Chair    |
+| 10:00 |  –  | 10:40 | HyLaP, including demo (Ulrich Schaefer)                                                                         | Yi Zhang |
+| 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)                                 | "        |
+| 11:40 |  –  | 12:10 | *Coffee*                                                                                                        |          |
+| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing (Ulrich Schaefer)\] |          |
+| 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                                    |          |
+| 13:30 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |          |
+| 14:00 |  –  | 15:00 | *Lunch*                                                                                                         |          |
+| 15:00 |  –  | 18:00 | *Excursion*                                                                                                     |          |
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
