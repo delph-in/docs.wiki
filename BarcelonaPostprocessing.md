@@ -1,6 +1,6 @@
 # Discussion: MRS Post-Processing
 
-# Moderator: Berthold Crysmann; Scribe:
+# Moderator: Berthold Crysmann; Scribe: Stephan Oepen
 
 # Objective
 
