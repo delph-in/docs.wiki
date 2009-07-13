@@ -36,36 +36,36 @@ summit@delph-in.net.
 | 14:50 |  –  | 15:10 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              |              |
 | 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       |              |
 | 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                             |              |
-| 15:50 |  –  | 16:30 | Discussion: Evaluation (Montserrat Marimon)                                                            |              |
-| 16:30 |  –  | 17:00 | Discussion: Packaging and delivery of DELPH-IN tools (Francis Bond, Emily Bender)                      |              |
+| 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                             |              |
+| 16:30 |  –  | 17:00 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\] |              |
 | 17:00 |  –  | 17:30 | *Coffee*                                                                                               |              |
 | 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |              |
 | 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |              |
 | 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               |              |
-| 18:50 |  –  | 19:30 | Discussion: Parallel Corpora (Francis Bond, Antonio Branco)                                            |              |
+| 18:50 |  –  | 19:30 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                             |              |
 
 # Tuesday, July 21 (Plenary)
 
-|       |     |       |                                                                                                                     |                |
-|:-----:|:---:|:-----:|---------------------------------------------------------------------------------------------------------------------|----------------|
-| Time  |     |       | Title                                                                                                               | Chair          |
-| 10:00 |  –  | 10:40 | Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)                                                 | Hans Uszkoreit |
-| 10:40 |  –  | 11:20 | PropBank from HPSG Treebank (Antonio Branco)                                                                        | "              |
-| 11:20 |  –  | 11:50 | Cheetah (Bart Cramer)                                                                                               | "              |
-| 11:50 |  –  | 12:20 | *Coffee*                                                                                                            |                |
-| 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                   | Stephan Oepen  |
-| 12:40 |  –  | 13:20 | CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                                            | "              |
-| 13:20 |  –  | 14:20 | *Lunch*                                                                                                             |                |
-| 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill McNeill)                                             |                |
-| 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                        |                |
-| 15:30 |  –  | 16:00 | Discussion: MRS design, focus on tense/aspect (Laurie Poulson)                                                      |                |
-| 16:00 |  –  | 16:30 | Discussion: MRS post-processing (Berthold Crysmann)                                                                 |                |
-| 16:30 |  –  | 17:00 | *Coffee*                                                                                                            |                |
-| 17:00 |  –  | 17:30 | Discussion: Issues in paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition (Francis Bond) |                |
-| 17:30 |  –  | 18:00 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                        |                |
-| 18:00 |  –  | 18:20 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                           |                |
-| 18:20 |  –  | 18:40 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                    |                |
-| 18:40 |  –  | 19:20 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                        |                |
+|       |     |       |                                                                                                                                                    |                |
+|:-----:|:---:|:-----:|----------------------------------------------------------------------------------------------------------------------------------------------------|----------------|
+| Time  |     |       | Title                                                                                                                                              | Chair          |
+| 10:00 |  –  | 10:40 | Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)                                                                                | Hans Uszkoreit |
+| 10:40 |  –  | 11:20 | PropBank from HPSG Treebank (Antonio Branco)                                                                                                       | "              |
+| 11:20 |  –  | 11:50 | Cheetah (Bart Cramer)                                                                                                                              | "              |
+| 11:50 |  –  | 12:20 | *Coffee*                                                                                                                                           |                |
+| 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                                                  | Stephan Oepen  |
+| 12:40 |  –  | 13:20 | CRF-based supertagging, a new DELPH-IN open-source package (Tim Baldwin)                                                                           | "              |
+| 13:20 |  –  | 14:20 | *Lunch*                                                                                                                                            |                |
+| 14:20 |  –  | 14:50 | Feature comparison of Japanese and English parse ranking (Bill McNeill)                                                                            |                |
+| 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                                                       |                |
+| 15:30 |  –  | 16:00 | \[wiki:[BarcelonaSemantics](BarcelonaSemantics) Discussion: MRS design, focus on tense/aspect\]                                                    |                |
+| 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        |                |
+| 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                           |                |
+| 17:00 |  –  | 17:30 | \[wiki:[BarcelonaParaphrasing](BarcelonaParaphrasing) Discussion: Paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition\] |                |
+| 17:30 |  –  | 18:00 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                                                       |                |
+| 18:00 |  –  | 18:20 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                                                          |                |
+| 18:20 |  –  | 18:40 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                                                   |                |
+| 18:40 |  –  | 19:20 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                                                       |                |
 
 # Wednesday, July 22 (Plenary & Excursion)
 
@@ -77,7 +77,7 @@ summit@delph-in.net.
 | 11:40 |  –  | 12:10 | *Coffee*                                                                                                        |          |
 | 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing (Ulrich Schaefer)\] |          |
 | 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                                    |          |
-| 13:30 |  –  | 14:00 | Discussion: Modes of cooperation (Montserrat Marimon)                                                           |          |
+| 13:30 |  –  | 14:00 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]                          |          |
 | 14:00 |  –  | 15:00 | *Lunch*                                                                                                         |          |
 | 15:00 |  –  | 18:00 | *Excursion*                                                                                                     |          |
 
