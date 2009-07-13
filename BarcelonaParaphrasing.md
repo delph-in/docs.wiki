@@ -1,6 +1,6 @@
 # Discussion: Paraphrasing
 
-# Moderator: Francis Bond; Scribe:
+# Moderator: Francis Bond; Scribe: Michael Goodman
 
 # Objective
 
