@@ -8,7 +8,7 @@ arrival and departure times on the
 [ParticipantsGroup](ParticipantsGroup) page.
 
 By and large, there are three types of slots: 20 minutes (15+5), 30
-minutes (20+10), and 40 minutes (35+15). When preparing your
+minutes (20+10), and 40 minutes (25+15). When preparing your
 presentation, please be protective of the time allocated for questions
 and follow-up discussion. The schedule as currently displayed is a
 draft. Specifically, the assignments of session chairs and discussion
@@ -76,7 +76,7 @@ summit@delph-in.net.
 | 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)               | "           |
 | 11:40 |  –  | 12:10 | *Coffee*                                                                                      |             |
 | 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\] | Jesse Tseng |
-| 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                  | "           |
+| 12:50 |  –  | 13:30 | Sahaptin: A Grammar-Customization Case Study (Scott Drellishak)                               | "           |
 | 13:30 |  –  | 14:00 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]        | "           |
 | 14:00 |  –  | 15:00 | *Lunch*                                                                                       |             |
 | 15:00 |  –  | 18:00 | *Excursion*                                                                                   |             |
