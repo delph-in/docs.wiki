@@ -69,17 +69,17 @@ summit@delph-in.net.
 
 # Wednesday, July 22 (Plenary & Excursion)
 
-|       |     |       |                                                                                               |          |
-|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------|----------|
-| Time  |     |       | Title                                                                                         | Chair    |
-| 10:00 |  –  | 10:40 | HyLaP, including demo (Ulrich Schaefer)                                                       | Yi Zhang |
-| 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)               | "        |
-| 11:40 |  –  | 12:10 | *Coffee*                                                                                      |          |
-| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\] |          |
-| 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                  |          |
-| 13:30 |  –  | 14:00 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]        |          |
-| 14:00 |  –  | 15:00 | *Lunch*                                                                                       |          |
-| 15:00 |  –  | 18:00 | *Excursion*                                                                                   |          |
+|       |     |       |                                                                                               |             |
+|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------|-------------|
+| Time  |     |       | Title                                                                                         | Chair       |
+| 10:00 |  –  | 10:40 | HyLaP, including demo (Ulrich Schaefer)                                                       | Yi Zhang    |
+| 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)               | "           |
+| 11:40 |  –  | 12:10 | *Coffee*                                                                                      |             |
+| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\] | Jesse Tseng |
+| 12:50 |  –  | 13:30 | Title TBA (Scott Drellishak)                                                                  | "           |
+| 13:30 |  –  | 14:00 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]        | "           |
+| 14:00 |  –  | 15:00 | *Lunch*                                                                                       |             |
+| 15:00 |  –  | 18:00 | *Excursion*                                                                                   |             |
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
