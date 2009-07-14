@@ -1,7 +1,26 @@
 # Discussion: Packaging and Delivery
 
-# Moderator: Francis Bond, Emily Bender; Scribe: Richard Bergmair
+July 20 (Mon) 16:30--17:00
+
+# Moderator: Emily Bender, Francis Bond; Scribe: Richard Bergmair
 
 # Objective
+
+-   share knowledge of the various "distributions"
+    -   DELPH-IN
+    -   LOGON
+    -   UW bootable disc
+    -   Ubuntu NLP
+    -   HoG
+-   discuss the state of DELPH-IN tools on other OSes (Mac, MS)
+-   where should we package glue scripts? In the grammar or in the
+    distribution?
+-   can we define sensible defaults for these
+    -   client scripts
+    -   skeletons
+    -   tsdb cpu definitions
+-   where should we put "universal" files?
+    -   predicates.tdl, mrs.tdl mtr.tdl
+-   How to add new tools to the distributions?
 
 # Notes
