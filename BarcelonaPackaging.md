@@ -24,4 +24,44 @@ July 20 (Mon) 16:30--17:00
     -   predicates.tdl, mrs.tdl mtr.tdl
 -   How to add new tools to the distributions?
 
+Some additional background:
+
+      Date: Tue, 21 Apr 2009 14:50:25 +0900
+      From: Francis Bond <fcbond@gmail.com>
+      To: participants@delph-in.net
+      Subject: [delph-in] DELPHIN Agenda
+
+      G'day,
+
+      On the developers list Emily suggested:
+
+      > I've had conversations with some of you about breaking free of
+      > Franz: My question is whether we could pool the funds we would be
+      > putting into these licenses for the next couple of years and use them
+      > to hire someone to do the UI coding necessary to undo our reliance
+      > on CLIM.  Perhaps it's time to renew that discussion?
+
+      I propose this to be added for the agenda at the upcoming Summit at
+      Barcelona.   I volunteer to chair the session, and would like to
+      request any developers who will be attending, especially people
+      working on the LISP code base, to attend.
+
+      Date: Tue, 21 Apr 2009 16:38:09 +0100
+      From: Ann Copestake <Ann.Copestake@cl.cam.ac.uk>
+      To: bond@ieee.org
+      Cc: Ann.Copestake@cl.cam.ac.uk, participants@delph-in.net
+      Subject: Re: [delph-in] DELPHIN Agenda
+
+      I'm afraid I won't be able to make it to the Barcelona meeting.
+      I had assumed I'd be able to escape from JHU for a couple of days
+      but it turns out that's not possible.  I'll try and participate
+      in this session via some sort of videolink, however.
+
+      I'm afraid we're not buying ACL licences here, other than the
+      single user Windows licence, so there isn't any significant money
+      for the pool.  I'm expecting to distribute SBCL versions of the
+      *MRS code at some point (separate from the LKB).  Most currently
+      looks OK under SBCL - it's a matter of tidying it up and keeping
+      it working.
+
 # Notes
