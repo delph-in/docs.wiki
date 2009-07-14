@@ -7,11 +7,12 @@ July 20 (Mon) 16:30--17:00
 # Objective
 
 -   share knowledge of the various "distributions"
-    -   DELPH-IN
+    -   LinGO
     -   LOGON
     -   UW bootable disc
     -   Ubuntu NLP
     -   HoG
+-   dependency on CLIM (and Allegro CL)
 -   discuss the state of DELPH-IN tools on other OSes (Mac, MS)
 -   where should we package glue scripts? In the grammar or in the
     distribution?
