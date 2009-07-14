@@ -24,10 +24,10 @@ summit@delph-in.net.
 |       |     |       |                                                                                                        |                |
 |:-----:|:---:|:-----:|--------------------------------------------------------------------------------------------------------|----------------|
 | Time  |     |       | Title                                                                                                  | Chair          |
-| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                  |                |
-| 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                         |                |
-| 11:00 |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang)           |                |
-| 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                        |                |
+| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                  | Dan Flickinger |
+| 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                         | "              |
+| 11:00 |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang)           | "              |
+| 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                        | "              |
 | 11:50 |  –  | 12:20 | *Coffee*                                                                                               |                |
 | 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann) | Francis Bond   |
 | 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                   | "              |
@@ -39,10 +39,10 @@ summit@delph-in.net.
 | 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                             | "              |
 | 16:30 |  –  | 17:00 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\] | "              |
 | 17:00 |  –  | 17:30 | *Coffee*                                                                                               |                |
-| 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                |                |
-| 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 |                |
-| 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               |                |
-| 18:50 |  –  | 19:30 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                             |                |
+| 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                | Valia Kordoni  |
+| 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 | "              |
+| 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               | "              |
+| 18:50 |  –  | 19:30 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                             | "              |
 
 # Tuesday, July 21 (Plenary)
 
