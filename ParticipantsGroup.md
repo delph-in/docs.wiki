@@ -13,6 +13,8 @@ interfere with access control.
 
 -   [DarrenAppling](DarrenAppling)
 
+    -   (declined; insufficient funds)
+
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
     -   (expected present)
