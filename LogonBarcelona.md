@@ -1,0 +1,28 @@
+# Background
+
+In July 2009, at the time of the annual DELPH-IN Summit (see the
+[BarcelonaTop](BarcelonaTop) page for background), a new tagged release
+of the LOGON infrastructure (see the [LogonTop](LogonTop) page for
+details) becomes available. This page documents (some of) the updates
+and extensions provided in this snapshot.
+
+# New Modules
+
+Cheetah (coli/cheetah/) is a new grammar of German, essentially adapting
+the approach of Miyao et al. (in the Tokyo EnJu system) to the DELPH-IN
+formalism and TiGer Treebank. Bart Cramer is the principal developer of
+Cheetah.
+
+HAG (crysmann/hag/) is a (nascent version of a) grammar of Hausa.
+Berthold Crysmann is the principal developer of HAG.
+
+KRG is now included with the LOGON tree (see the Section *SVN Specifics*
+below for details, as we are starting to experiment with SVN *externals*
+definition, rather than including a separate copy of KRG in the LOGON
+SVN repository).
+
+# Updates
+
+# Add-On Components
+
+# SVN Specifics
