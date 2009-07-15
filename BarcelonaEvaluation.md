@@ -8,8 +8,8 @@ Share ideas among grammarians about evaluation:
 
 1- Diagnosis evaluation (regressing testing while developing):
 
-\* Test cases which include all variations of a particular phenomenon
-and related ungrammatical constructions: linguistically interesting –
+Test cases which include all variations of a particular phenomenon and
+related ungrammatical constructions: linguistically interesting –
 controlled hand-built test suites. \* Test data that present
 combinations of different phenomena, showing the real world language
 complexity (not linguistically interesting) – real text.
