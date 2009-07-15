@@ -37,12 +37,11 @@ summit@delph-in.net.
 | 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       | "              |
 | 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                             | "              |
 | 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                             | "              |
-| 16:30 |  –  | 17:00 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\] | "              |
-| 17:00 |  –  | 17:30 | *Coffee*                                                                                               |                |
-| 17:30 |  –  | 18:00 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                | Valia Kordoni  |
-| 18:00 |  –  | 18:30 | Egad (Michael Goodman)                                                                                 | "              |
-| 18:30 |  –  | 18:50 | JaEn parallel corpus demo (Francis Bond)                                                               | "              |
-| 18:50 |  –  | 19:30 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                             | "              |
+| 16:30 |  –  | 17:10 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\] | "              |
+| 17:10 |  –  | 17:40 | *Coffee*                                                                                               |                |
+| 17:40 |  –  | 18:10 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                | Valia Kordoni  |
+| 18:10 |  –  | 18:40 | Egad (Michael Goodman)                                                                                 | "              |
+| 18:40 |  –  | 19:20 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                             | "              |
 
 # Tuesday, July 21 (Plenary)
 
