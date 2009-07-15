@@ -17,17 +17,15 @@ real world language complexity (not linguistically interesting) – real
 text.
 
 2\. Direct evaluation (grammar performance in terms of recall and
-precision (robustness)).
+precision, robustness,... ).
 
-Using a Treebank... Built by chosen sentences or by real text, showing
-interaction of phenomena: What kind of corpus? Newspaper articles
-(syntactic errors, misspellings, foreign words...), domain specific
-(missing lexical entries), mixture
+Using a Treebank... built by chosen sentences or by real text showing
+interaction of phenomena?
 
-Evaluation through a participation in international competitions: CoNLL,
-[SemEval](/SemEval) (different tasks): Allows to compare our systems
-with other systems, but format conversion may not be trivial, different
-criteria, errors (not systematic).
+Evaluation through a participation in international competitions -
+CoNLL, [SemEval](/SemEval) (different tasks): Allows to compare our
+systems with other systems, but format conversion may not be trivial,
+different criteria, errors (not systematic).
 
 3- Indirect evaluation (grammar usability/adequacy for a specific
 application).
