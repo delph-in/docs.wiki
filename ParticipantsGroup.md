@@ -35,7 +35,7 @@ interfere with access control.
 
 -   [RichardBergmair](RichardBergmair)
 
-    -   (expected present, funding permitted)
+    -   (expected present)
 
 -   [FrancisBond](FrancisBond)
 
