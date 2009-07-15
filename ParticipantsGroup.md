@@ -35,7 +35,7 @@ interfere with access control.
 
 -   [RichardBergmair](RichardBergmair)
 
-    -   (expected present)
+    -   (Jul 20 - 24)
 
 -   [FrancisBond](FrancisBond)
 
