@@ -25,6 +25,9 @@ SVN repository).
 
 # Add-On Components
 
+The \[wiki:[LkbLtdb](LkbLtdb) Lexical Type Database (ltdb)\] is now
+distributed with the LKB.
+
 # SVN Specifics
 
 # Tested (Looking Good)
