@@ -131,7 +131,7 @@ interfere with access control.
 
 -   [ValiaKordoni](ValiaKordoni)
 
-    -   (July 20, noon - 22, noon)
+    -   (July 20, noon: 2:30pm - 22, noon: 1:30pm)
 
 -   [AlexLascarides](AlexLascarides)
 
