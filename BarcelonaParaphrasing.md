@@ -4,4 +4,36 @@
 
 # Objective
 
+-   Share information on what is being done
+    -   parse and generate
+        -   problems with unknown words --- can't generate from MRS
+        -   can use Erik's generation model (in batch mode)
+    -   monolingual translation
+        -   [EnEn](/EnEn)
+
+            -   mainly underspecification *of* =&gt; poss\_rel =&gt;
+                compound\_or\_prep
+
+                -   *minutes of meeting/meeting's minutes/meeting
+                    minutes/minutes of meeting's*
+
+            -   need to build a scoring model for the underspecified MRS
+
+            -   need a full MT model for transfer rules
+
+        -   What about lexical? *meeting/transactions* --- massively
+            larger TFS or external rules
+-   Discuss ways to make paraphrasing more robust
+    -   generation often freezes (host lisp running out of memory?)
+    -   generation debugging tools
+-   Applications
+    -   SMT training data
+    -   query expansion
+
 # Notes
+
+Some existing discussions:
+
+-   \[wiki:[RmrsParaphrasing](RmrsParaphrasing) Early discussions\]
+
+-   \[wiki:[ParaTop](ParaTop) Paraphrasing Top page\]
