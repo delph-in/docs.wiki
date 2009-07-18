@@ -20,30 +20,50 @@ The software was written by [ChikaraHashimoto](ChikaraHashimoto) and
 
 The minimal Lexical Type Database offers the following:
 
--   a web interace to lexical types in a DELPH-IN grammmar, including
+-   a web interace to lexical types in a DELPH-IN grammar, including
     examples from the lexicon.
 -   in-line documentation from the tdl file:
     -   human readable name
-    -   descirption
+    -   description
     -   example sentences
     -   todo
 -   links to treebanks
-    -   words and lexcial types in context
+    -   words and lexical types in context
 
 Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
 stage.
 
+### Sample Documentation
+
+    ; <type val="n_-_c_le">
+    ; <description>Intransitive count noun (icn)    
+    ; <ex>The dog barked.
+    ; <nex>
+    ; <todo>
+    ; </type>
+    n_-_c_le := n_intr_lex_entry.
+
+    ; <type val="case-p-lex-np-kara">
+    ; <name-ja>承名詞受身主格助詞
+    ; <description>名詞の直後について、受身文の主格（実際にその行為を行うもの）を表す助詞「から」。
+    ; <ex>子供 が 親 から たしなめ られる
+    ; <nex>友人 から 自転車 を 買う
+    ; <todo>(07-03-30)間接受身でも使えるようにすべき。(lkb::do-parse-tty "親戚 から 怒ら れる")
+    ; (07-03-30)「〜」はこのtypeでよいのか？（格として取ることがないため）
+    ; (07-03-30)postp-lexの後につくtypeも必要。(lkb::do-parse-tty "子供 が 親 とか から たしなめ られる")
+    ; </type>
+    case-p-lex-np-kara := case-p-lex-np &
+                            [SYNSEM.LOCAL.CAT.HEAD.CASE kara-case].
+
 ## Installation
 
-Currently the Lexical Type Database is distirbuted with
-\[wiki:[JacyTop](JacyTop) Jacy\], in jacy/utils/ltdb. Downlad Jacy and
-take it from there.
+Currently the Lexical Type Database is distributed with the
+\[wiki:[LkbTop](LkbTop) LKB\], in lkb/src/ltdb.
 
 ### Dependencies
 
 -   LKB (to dump the lexicon and type files)
-    -   Allegro common lisp (to compile the patch)
 -   Perl
     -   DBD::SQLite
     -   XML::DOM
@@ -51,7 +71,7 @@ take it from there.
 -   Apache (for the web server)
 -   nsgmls for validation (package sp)
 
-In ubuntu you can satisfy the dependencies by installin
+In ubuntu you can satisfy the dependencies by installing
 \[wiki:[LogonInstallation](LogonInstallation) LOGON\] and the following
 packages:
 
