@@ -68,11 +68,9 @@ Some additional background:
 
 -   No CLIM =&gt; no text entry box, no type hierarchy viewer
 
--   no itsdb &lt;old patch available from Ben&gt;
+-   no [itsdb](/itsdb) &lt;old, partial patch available from Ben&gt;
 
--   no logon
-
--   www used to work, currently untested
+-   no LOGON (=&gt; no web demonstrators, among other things)
 
 -   not yet a consensus to support it for all subsytems
 
