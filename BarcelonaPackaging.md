@@ -64,4 +64,16 @@ Some additional background:
       looks OK under SBCL - it's a matter of tidying it up and keeping
       it working.
 
+### SBCL Known Issues
+
+-   No CLIM =&gt; no text entry box, no type hierarchy viewer
+
+-   no itsdb &lt;old patch available from Ben&gt;
+
+-   no logon
+
+-   www used to work, currently untested
+
+-   not yet a consensus to support it for all subsytems
+
 # Notes
