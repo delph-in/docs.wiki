@@ -81,6 +81,8 @@ Some additional background:
 
 # Notes
 
+## Windows support
+
 Windows problem is an issue because Bulgarian friends of Valia's were
 trying to "join" the group, and were trying to use Windows. Francis has
 had numerous requests from Korea etc. as well.
@@ -103,3 +105,23 @@ occur for Linux.
 Emily: UW does as well.
 
 Fracis: NICT no longer does.
+
+## Can we break free of Allegro?
+
+Dan: Ann has focused on MRS code, core functionality for porting to
+SBCL.
+
+Yi: Bernd Kiefer is working (in his own time) on a Java visualization
+utility to interface with PET. (potential replacement of the current
+CLIM functionality).
+
+Dan: There is free "slave labor" for this as Bernd is teaching a Java
+class and has students working on it.
+
+Francis: long range goal, as SBCL is still not a viable replacement for
+what we are doing with CLIM. no consensus to support SBCL for all
+subsystems.
+
+Berthold: still font issues with LUI.
+
+Francis: code for pango-LUI now available
