@@ -4,6 +4,11 @@ July 20 (Mon) 16:30--17:00
 
 # Moderator: Emily Bender, Francis Bond; Scribe: Richard Bergmair
 
+Recent great improvements in ease of deployment of DELPH-IN tools. SVN,
+LOGON distribution, ubuntu-nlp. Some issues remain --- loss of working
+windows version of LKB, a lot of reliance on Oslo, components are not
+tested in a variety of environments.
+
 # Objective
 
 -   share knowledge of the various "distributions"
