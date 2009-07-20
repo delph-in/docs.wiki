@@ -80,3 +80,26 @@ Some additional background:
 -   not yet a consensus to support it for all subsytems
 
 # Notes
+
+Windows problem is an issue because Bulgarian friends of Valia's were
+trying to "join" the group, and were trying to use Windows. Francis has
+had numerous requests from Korea etc. as well.
+
+Dan reports that Ann values her Windows user group as well, and that she
+thinks that [VirtualBox](/VirtualBox) is a possible solution to that,
+and has tested it.
+
+Stephan: We are no longer supporting Windows. Hoping that Cambridge
+(possibly together with UW) will provide instructions for less
+technically-minded users to use the [VirtualBox](/VirtualBox) solution.
+
+Emily: UW sys-admin could support the live CD, which is also used for
+teaching at UW.
+
+Stephan: At Oslo we're commited to continue supporting the Linux license
+for Allegro, so a similar problem to the Windows-problem should not
+occur for Linux.
+
+Emily: UW does as well.
+
+Fracis: NICT no longer does.
