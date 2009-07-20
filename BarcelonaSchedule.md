@@ -1,20 +1,18 @@
 # Overview
 
-As in previous years, we will be preparing the schedule jointly and
-incrementally, with [EmilyBender](EmilyBender) and
-[StephanOepen](StephanOepen) trying to coordinate. We are currently
-preparing the programme and schedule; please make sure to register your
-arrival and departure times on the
-[ParticipantsGroup](ParticipantsGroup) page.
+This page provides scheduling details for the 2009 DELPH-IN Summit, held
+in Barcelona. For general information about the meeting, please see the
+[BarcelonaTop](BarcelonaTop) page. As in previous years, we have
+prepared the schedule jointly and incrementally, with
+[EmilyBender](EmilyBender) and [StephanOepen](StephanOepen) trying to
+coordinate. With only hours remaining until the start of the meeting, we
+have arrived at a stable draft schedule, only expecting to make minor
+revisions along the way, as the group sees fit.
 
 By and large, there are three types of slots: 20 minutes (15+5), 30
 minutes (20+10), and 40 minutes (25+15). When preparing your
 presentation, please be protective of the time allocated for questions
-and follow-up discussion. The schedule as currently displayed is a
-draft. Specifically, the assignments of session chairs and discussion
-moderators and scribes are preliminary proposals and still need to be
-confirmed with the people involved. Once it has stabilized we will make
-an announcement on the participants list.
+and follow-up discussion.
 
 Please send proposals, queries, and other mail relating to the Summit to
 summit@delph-in.net.
