@@ -38,7 +38,7 @@ summit@delph-in.net.
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                               |                |
 | 17:00 |  –  | 17:40 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\] | Valia Kordoni  |
 | 17:40 |  –  | 18:10 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                | "              |
-| 18:10 |  –  | 18:40 | Egad (Michael Goodman)                                                                                 | "              |
+| 18:10 |  –  | 18:40 | Egad: A parent's guide to raising good grammars (Michael Goodman)                                      | "              |
 | 18:40 |  –  | 19:20 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                             | "              |
 
 # Tuesday, July 21 (Plenary)
