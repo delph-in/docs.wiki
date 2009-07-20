@@ -125,3 +125,7 @@ subsystems.
 Berthold: still font issues with LUI.
 
 Francis: code for pango-LUI now available
+
+Francis: Perhaps the only reason why DELPH-IN hasn't taken Japan in a
+storm is that you can't enter Japanese into a parse window. At least we
+can cut and paste now. :wink:
