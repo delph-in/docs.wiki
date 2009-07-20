@@ -1,2 +1,2 @@
 -   more options in updating: same span, same semantics (BC)
--   undo
+-   treebanking undo (FCB, DBF)
