@@ -69,7 +69,7 @@ summit@delph-in.net.
 |       |     |       |                                                                                               |             |
 |:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------|-------------|
 | Time  |     |       | Title                                                                                         | Chair       |
-| 10:00 |  –  | 10:40 | HyLaP, including demo (Ulrich Schaefer)                                                       | Yi Zhang    |
+| 10:00 |  –  | 10:40 | HyLaP - Semantic Search in Scientific Documents, including demo (Ulrich Schaefer)             | Yi Zhang    |
 | 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)               | "           |
 | 11:40 |  –  | 12:10 | *Coffee*                                                                                      |             |
 | 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\] | Jesse Tseng |
