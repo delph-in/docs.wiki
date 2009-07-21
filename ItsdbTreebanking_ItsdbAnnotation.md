@@ -42,7 +42,15 @@ The dependencies are color coded:
 -   Orange: Fragmented dependency constructed.
 -   Red: Cyclic.
 
-## Normalizing
+## Recommended Settings
+
+-   Number of results stored: 500 ---
+    (setf tsdb::\*tsdb-maximal-number-of-results\* 500)
+
+    -   when you have a model, the good parse is almost always in the
+        top 500, and annotation is much quicker.
+
+### Normalizing
 
 When you annotate an item, the old unannotated entry for that item in
 the database is not deleted, but rather the database is augmented with
