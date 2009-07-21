@@ -19,27 +19,27 @@ summit@delph-in.net.
 
 # Monday, July 20 (Plenary)
 
-|       |     |       |                                                                                                                        |                |
-|:-----:|:---:|:-----:|------------------------------------------------------------------------------------------------------------------------|----------------|
-| Time  |     |       | Title                                                                                                                  | Chair          |
-| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                                  | Dan Flickinger |
-| 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                                         | "              |
-| 11:00 |  –  | 11:20 | Developing a Russian HPSG based on the Russian National Corpus (Tania Avgustinova, Yi Zhang)                           | "              |
-| 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                                        | "              |
-| 11:50 |  –  | 12:20 | *Coffee*                                                                                                               |                |
-| 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann)                 | Francis Bond   |
-| 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                                   | "              |
-| 13:30 |  –  | 14:30 | *Lunch*                                                                                                                |                |
-| 14:30 |  –  | 14:50 | \[<http://www.delph-in.net/2009/oslo.pdf> Oslo status update\] (Stephan Oepen)                                         | Antonio Branco |
-| 14:50 |  –  | 15:10 | \[<http://www.delph-in.net/2009/conll.pdf> DELPH-IN grammars at the 2009 CoNLL Shared Task\] (Yi Zhang, Stephan Oepen) | "              |
-| 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                                       | "              |
-| 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                                             | "              |
-| 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                                             | "              |
-| 16:30 |  –  | 17:00 | *Coffee*                                                                                                               |                |
-| 17:00 |  –  | 17:40 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\]                 | Valia Kordoni  |
-| 17:40 |  –  | 18:10 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                                | "              |
-| 18:10 |  –  | 18:40 | Egad: A parent's guide to raising good grammars (Michael Goodman)                                                      | "              |
-| 18:40 |  –  | 19:20 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                                             | "              |
+|       |     |       |                                                                                                                                             |                |
+|:-----:|:---:|:-----:|---------------------------------------------------------------------------------------------------------------------------------------------|----------------|
+| Time  |     |       | Title                                                                                                                                       | Chair          |
+| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                                                       | Dan Flickinger |
+| 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                                                              | "              |
+| 11:00 |  –  | 11:20 | \[<http://www.delph-in.net/2009/russian.pdf> Developing a Russian HPSG based on the Russian National Corpus \](Tania Avgustinova, Yi Zhang) | "              |
+| 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                                                             | "              |
+| 11:50 |  –  | 12:20 | *Coffee*                                                                                                                                    |                |
+| 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann)                                      | Francis Bond   |
+| 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                                                        | "              |
+| 13:30 |  –  | 14:30 | *Lunch*                                                                                                                                     |                |
+| 14:30 |  –  | 14:50 | \[<http://www.delph-in.net/2009/oslo.pdf> Oslo status update\] (Stephan Oepen)                                                              | Antonio Branco |
+| 14:50 |  –  | 15:10 | \[<http://www.delph-in.net/2009/conll.pdf> DELPH-IN grammars at the 2009 CoNLL Shared Task\] (Yi Zhang, Stephan Oepen)                      | "              |
+| 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                                                            | "              |
+| 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                                                                  | "              |
+| 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                                                                  | "              |
+| 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                    |                |
+| 17:00 |  –  | 17:40 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\]                                      | Valia Kordoni  |
+| 17:40 |  –  | 18:10 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                                                     | "              |
+| 18:10 |  –  | 18:40 | Egad: A parent's guide to raising good grammars (Michael Goodman)                                                                           | "              |
+| 18:40 |  –  | 19:20 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                                                                  | "              |
 
 # Tuesday, July 21 (Plenary)
 
@@ -58,7 +58,7 @@ summit@delph-in.net.
 | 15:30 |  –  | 16:00 | \[wiki:[BarcelonaSemantics](BarcelonaSemantics) Discussion: MRS design, focus on tense/aspect\]                                                    | "                  |
 | 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        | "                  |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                           |                    |
-| 17:00 |  –  | 17:30 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                                                       | "                  |
+| 17:00 |  –  | 17:30 | \[<http://www.delph-in.net/2009/antske.pdf> Word order phenomena in Grammar Engineering\] (Antske Fokkens)                                         | "                  |
 | 17:30 |  –  | 17:50 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                                                   | "                  |
 | 17:50 |  –  | 18:30 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                                                       | "                  |
 | 18:30 |  –  | 18:50 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                                                          | "                  |
