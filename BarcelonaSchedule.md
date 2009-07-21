@@ -84,7 +84,7 @@ summit@delph-in.net.
 |       |     |       |                                                                                       |
 |:-----:|:---:|:-----:|---------------------------------------------------------------------------------------|
 | Time  |     |       | Title                                                                                 |
-| 10:30 |  –  | 11:00 | Tutorial Teasers & Agenda Setting                                                     |
+| 10:30 |  –  | 11:00 | Tutorial Teasers & Agenda Setting (Dan Flickinger)                                    |
 | 11:00 |  –  | 12:00 | Tutorial: PyPES—Python Platform for Experimentation with Semantics (Richard Bergmair) |
 | 12:00 |  –  | 12:30 | *Coffee*                                                                              |
 | 12:30 |  –  | 13:30 | Tutorial: Robustness Techniques, including unknown word handling (Yi Zhang)           |
