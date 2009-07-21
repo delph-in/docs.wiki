@@ -58,11 +58,11 @@ summit@delph-in.net.
 | 15:30 |  –  | 16:00 | \[wiki:[BarcelonaSemantics](BarcelonaSemantics) Discussion: MRS design, focus on tense/aspect\]                                                    | "                  |
 | 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        | "                  |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                           |                    |
-| 17:00 |  –  | 17:30 | \[wiki:[BarcelonaParaphrasing](BarcelonaParaphrasing) Discussion: Paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition\] | Montserrat Marimon |
-| 17:30 |  –  | 18:00 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                                                       | "                  |
-| 18:00 |  –  | 18:20 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                                                          | "                  |
-| 18:20 |  –  | 18:40 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                                                   | "                  |
-| 18:40 |  –  | 19:20 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                                                       | "                  |
+| 17:00 |  –  | 17:30 | Word order phenomena in Grammar Engineering (Antske Fokkens)                                                                                       | "                  |
+| 17:30 |  –  | 17:50 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                                                   | "                  |
+| 17:50 |  –  | 18:30 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                                                       | "                  |
+| 18:30 |  –  | 18:50 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                                                          | "                  |
+| 18:50 |  –  | 19:20 | \[wiki:[BarcelonaParaphrasing](BarcelonaParaphrasing) Discussion: Paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition\] | Montserrat Marimon |
 
 # Wednesday, July 22 (Plenary & Excursion)
 
