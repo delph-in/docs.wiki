@@ -22,13 +22,16 @@
             -   need a full MT model for transfer rules
 
         -   What about lexical? *meeting/transactions* --- massively
-            larger TFS or external rules
+            larger TFS or external rules?
+
+        -   can everything be done by underspecification?
 -   Discuss ways to make paraphrasing more robust
     -   generation often freezes (host lisp running out of memory?)
     -   generation debugging tools
 -   Applications
     -   SMT training data
     -   query expansion
+    -   anything else?
 
 # Notes
 
