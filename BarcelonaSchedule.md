@@ -30,7 +30,7 @@ summit@delph-in.net.
 | 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann) | Francis Bond   |
 | 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                   | "              |
 | 13:30 |  –  | 14:30 | *Lunch*                                                                                                |                |
-| 14:30 |  –  | 14:50 | Oslo status update (Stephan Oepen)                                                                     | Antonio Branco |
+| 14:30 |  –  | 14:50 | \[<http://www.delph-in.net/2009/oslo.pdf> Oslo status update\] (Stephan Oepen)                         | Antonio Branco |
 | 14:50 |  –  | 15:10 | DELPH-IN grammars at the 2009 CoNLL Shared Task (Yi Zhang, Stephan Oepen)                              | "              |
 | 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                       | "              |
 | 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                             | "              |
