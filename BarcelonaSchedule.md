@@ -33,7 +33,7 @@ summit@delph-in.net.
 | 14:30 |  –  | 14:50 | \[<http://www.delph-in.net/2009/oslo.pdf> Oslo status update\] (Stephan Oepen)                                                              | Antonio Branco |
 | 14:50 |  –  | 15:10 | \[<http://www.delph-in.net/2009/conll.pdf> DELPH-IN grammars at the 2009 CoNLL Shared Task\] (Yi Zhang, Stephan Oepen)                      | "              |
 | 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                                                            | "              |
-| 15:30 |  –  | 15:50 | Parse evaluation using dependency triples (Rebecca Dridan)                                                                                  | "              |
+| 15:30 |  –  | 15:50 | \[<http://www.delph-in.net/2009/triples.pdf> Parse evaluation using dependency triples\] (Rebecca Dridan)                                   | "              |
 | 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                                                                  | "              |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                    |                |
 | 17:00 |  –  | 17:40 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\]                                      | Valia Kordoni  |
@@ -50,7 +50,7 @@ summit@delph-in.net.
 | 10:40 |  –  | 11:20 | \[<http://www.delph-in.net/2009/cintil.pdf> [PropBank](/PropBank) from HPSG Treebank\] (Antonio Branco)                                            | "                  |
 | 11:20 |  –  | 11:50 | \[<http://www.delph-in.net/2009/bart.pdf> Cheetah\] (Bart Cramer)                                                                                  | "                  |
 | 11:50 |  –  | 12:20 | *Coffee*                                                                                                                                           |                    |
-| 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                                                  | Stephan Oepen      |
+| 12:20 |  –  | 12:40 | \[<http://www.delph-in.net/2009/rebecca.pdf> Implementing Supertagging in PET\] (Rebecca Dridan)                                                   | Stephan Oepen      |
 | 12:40 |  –  | 13:20 | \[<http://www.delph-in.net/2009/crf.pdf> CRF-based supertagging, a new DELPH-IN open-source package\] (Tim Baldwin)                                | "                  |
 | 13:20 |  –  | 14:20 | *Lunch*                                                                                                                                            |                    |
 | 14:20 |  –  | 14:50 | \[<http://www.delph-in.net/2009/bill.pdf> Feature comparison of Japanese and English parse ranking\] (Bill McNeill)                                | Tim Baldwin        |
