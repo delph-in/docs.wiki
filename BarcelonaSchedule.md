@@ -37,7 +37,7 @@ summit@delph-in.net.
 | 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                                                                  | "              |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                    |                |
 | 17:00 |  –  | 17:40 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\]                                      | Valia Kordoni  |
-| 17:40 |  –  | 18:10 | Deterministic incremental HPSG parsing (Gisle Ytrestøl)                                                                                     | "              |
+| 17:40 |  –  | 18:10 | \[<http://www.delph-in.net/2009/gisle.pdf> Deterministic incremental HPSG parsing\] (Gisle Ytrestøl)                                        | "              |
 | 18:10 |  –  | 18:40 | Egad: A parent's guide to raising good grammars (Michael Goodman)                                                                           | "              |
 | 18:40 |  –  | 19:20 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                                                                  | "              |
 
@@ -59,7 +59,7 @@ summit@delph-in.net.
 | 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        | "                  |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                           |                    |
 | 17:00 |  –  | 17:30 | \[<http://www.delph-in.net/2009/antske.pdf> Word order phenomena in Grammar Engineering\] (Antske Fokkens)                                         | "                  |
-| 17:30 |  –  | 17:50 | [WeScience](WeScience) treebank (Gisle Ytrestøl, Dan Flickinger)                                                                                   | "                  |
+| 17:30 |  –  | 17:50 | \[<http://www.delph-in.net/2009/wescience.pdf> [WeScience](WeScience) treebank\] (Gisle Ytrestøl, Dan Flickinger)                                  | "                  |
 | 17:50 |  –  | 18:30 | Updates from the ERG and Redwoods treebanks (Dan Flickinger)                                                                                       | "                  |
 | 18:30 |  –  | 18:50 | Deep parsing in the 2009 BioNLP shared task (Tim Baldwin)                                                                                          | "                  |
 | 18:50 |  –  | 19:20 | \[wiki:[BarcelonaParaphrasing](BarcelonaParaphrasing) Discussion: Paraphrasing: internal vs. external MRS, paraphrasing models, rule acquisition\] | Montserrat Marimon |
