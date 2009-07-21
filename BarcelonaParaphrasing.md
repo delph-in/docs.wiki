@@ -33,11 +33,9 @@
     -   debugging
     -   anything else?
 -   How do we acquire paraphrase rules?
-
-\* Discuss ways to make paraphrasing more robust
-
--   generation often freezes (host lisp running out of memory?)
--   generation debugging tools
+-   Discuss ways to make paraphrasing more robust
+    -   generation often freezes (host lisp running out of memory?)
+    -   generation debugging tools
 
 # Notes
 
