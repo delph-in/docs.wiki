@@ -22,7 +22,7 @@ summit@delph-in.net.
 |       |     |       |                                                                                                                                             |                |
 |:-----:|:---:|:-----:|---------------------------------------------------------------------------------------------------------------------------------------------|----------------|
 | Time  |     |       | Title                                                                                                                                       | Chair          |
-| 10:20 |  –  | 10:40 | Lisbon status update (Antonio Branco)                                                                                                       | Dan Flickinger |
+| 10:20 |  –  | 10:40 | \[<http://www.delph-in.net/2009/lisbon.pdf> Lisbon status update\] (Antonio Branco)                                                         | Dan Flickinger |
 | 10:40 |  –  | 11:00 | Status report: GG and friends (DeEn, EnDe) (Berthold Crysmann)                                                                              | "              |
 | 11:00 |  –  | 11:20 | \[<http://www.delph-in.net/2009/russian.pdf> Developing a Russian HPSG based on the Russian National Corpus \](Tania Avgustinova, Yi Zhang) | "              |
 | 11:20 |  –  | 11:50 | NICT site report (Francis Bond)                                                                                                             | "              |
@@ -38,7 +38,7 @@ summit@delph-in.net.
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                    |                |
 | 17:00 |  –  | 17:40 | \[wiki:[BarcelonaPackaging](BarcelonaPackaging) Discussion: Packaging and delivery of DELPH-IN tools\]                                      | Valia Kordoni  |
 | 17:40 |  –  | 18:10 | \[<http://www.delph-in.net/2009/gisle.pdf> Deterministic incremental HPSG parsing\] (Gisle Ytrestøl)                                        | "              |
-| 18:10 |  –  | 18:40 | Egad: A parent's guide to raising good grammars (Michael Goodman)                                                                           | "              |
+| 18:10 |  –  | 18:40 | \[<http://www.delph-in.net/2009/michael.pdf> Egad: A parent's guide to raising good grammars\] (Michael Goodman)                            | "              |
 | 18:40 |  –  | 19:20 | \[wiki:[BarcelonaCorpora](BarcelonaCorpora) Discussion: Parallel Corpora\]                                                                  | "              |
 
 # Tuesday, July 21 (Plenary)
@@ -47,7 +47,7 @@ summit@delph-in.net.
 |:-----:|:---:|:-----:|----------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
 | Time  |     |       | Title                                                                                                                                              | Chair              |
 | 10:00 |  –  | 10:40 | Spanish Resource Grammar and Tibidabo treebank (Montserrat Marimon)                                                                                | Hans Uszkoreit     |
-| 10:40 |  –  | 11:20 | PropBank from HPSG Treebank (Antonio Branco)                                                                                                       | "                  |
+| 10:40 |  –  | 11:20 | \[<http://www.delph-in.net/2009/cintil.pdf> PropBank from HPSG Treebank\] (Antonio Branco)                                                         | "                  |
 | 11:20 |  –  | 11:50 | Cheetah (Bart Cramer)                                                                                                                              | "                  |
 | 11:50 |  –  | 12:20 | *Coffee*                                                                                                                                           |                    |
 | 12:20 |  –  | 12:40 | Implementing Supertagging in PET (Rebecca Dridan)                                                                                                  | Stephan Oepen      |
