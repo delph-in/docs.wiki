@@ -73,8 +73,9 @@ summit@delph-in.net.
 | 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)               | "           |
 | 11:40 |  –  | 12:10 | *Coffee*                                                                                      |             |
 | 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\] | Jesse Tseng |
-| 12:50 |  –  | 13:30 | Sahaptin: A Grammar-Customization Case Study (Scott Drellishak)                               | "           |
-| 13:30 |  –  | 14:00 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]        | "           |
+| 12:50 |  –  | 13:20 | Sahaptin: A Grammar-Customization Case Study (Scott Drellishak)                               | "           |
+| 13:20 |  –  | 13:50 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]        | "           |
+| 13:50 |  –  | 14:00 | Business Meeting (DELPH-IN 2010 and beyond)                                                   | "           |
 | 14:00 |  –  | 15:00 | *Lunch*                                                                                       |             |
 | 15:00 |  –  | 18:00 | *Excursion*                                                                                   |             |
 
