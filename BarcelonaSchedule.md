@@ -28,7 +28,7 @@ summit@delph-in.net.
 | 11:20 |  –  | 11:50 | \[<http://www.delph-in.net/2009/nict.pdf> NICT site report\] (Francis Bond)                                                                 | "              |
 | 11:50 |  –  | 12:20 | *Coffee*                                                                                                                                    |                |
 | 12:20 |  –  | 13:00 | HaG: Autosegmental phonology, category underspecification, type raising, with demo (Berthold Crysmann)                                      | Francis Bond   |
-| 13:00 |  –  | 13:30 | Transfer Rule Acquisition for MT (Micha Jellinghaus)                                                                                        | "              |
+| 13:00 |  –  | 13:30 | \[<http://www.delph-in.net/2009/micha.pdf> Transfer Rule Acquisition for MT\] (Micha Jellinghaus)                                           | "              |
 | 13:30 |  –  | 14:30 | *Lunch*                                                                                                                                     |                |
 | 14:30 |  –  | 14:50 | \[<http://www.delph-in.net/2009/oslo.pdf> Oslo status update\] (Stephan Oepen)                                                              | Antonio Branco |
 | 14:50 |  –  | 15:10 | \[<http://www.delph-in.net/2009/conll.pdf> DELPH-IN grammars at the 2009 CoNLL Shared Task\] (Yi Zhang, Stephan Oepen)                      | "              |
