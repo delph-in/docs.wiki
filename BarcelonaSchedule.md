@@ -54,7 +54,7 @@ summit@delph-in.net.
 | 12:40 |  –  | 13:20 | \[<http://www.delph-in.net/2009/crf.pdf> CRF-based supertagging, a new DELPH-IN open-source package\] (Tim Baldwin)                                | "                  |
 | 13:20 |  –  | 14:20 | *Lunch*                                                                                                                                            |                    |
 | 14:20 |  –  | 14:50 | \[<http://www.delph-in.net/2009/bill.pdf> Feature comparison of Japanese and English parse ranking\] (Bill McNeill)                                | Tim Baldwin        |
-| 14:50 |  –  | 15:30 | WSJ Treebanking (Valia Kordoni and Yi Zhang)                                                                                                       | "                  |
+| 14:50 |  –  | 15:30 | \[<http://www.delph-in.net/2009/wsj.pdf> WSJ Treebanking\] (Valia Kordoni and Yi Zhang)                                                            | "                  |
 | 15:30 |  –  | 16:00 | \[wiki:[BarcelonaSemantics](BarcelonaSemantics) Discussion: MRS design, focus on tense/aspect\]                                                    | "                  |
 | 16:00 |  –  | 16:30 | \[wiki:[BarcelonaPostprocessing](BarcelonaPostprocessing) Discussion: MRS post-processing\]                                                        | "                  |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                           |                    |
