@@ -51,7 +51,7 @@ The corpus is extracted from a
 \[<http://www.delph-in.net/wescience/enwiki-20080727-pages-articles.xml.bz2>
 Wikipedia snapshot\] of July 2008, and more details of the corpus
 construction (selection and pre-processing) are available as a
-\[<http://www.delph-in.net/wescience/Ytrestol:08.pdf> technical report\]
+\[<http://www.delph-in.net/wescience/Ytrestol:09.pdf> technical report\]
 (Ytrestøl, 2009).
 
 Development of the WeScience Treebank builds on the LinGO
