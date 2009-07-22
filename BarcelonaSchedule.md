@@ -32,7 +32,7 @@ summit@delph-in.net.
 | 13:30 |  –  | 14:30 | *Lunch*                                                                                                                                             |                |
 | 14:30 |  –  | 14:50 | \[<http://www.delph-in.net/2009/oslo.pdf> Oslo status update\] (Stephan Oepen)                                                                      | Antonio Branco |
 | 14:50 |  –  | 15:10 | \[<http://www.delph-in.net/2009/conll.pdf> DELPH-IN grammars at the 2009 CoNLL Shared Task\] (Yi Zhang, Stephan Oepen)                              | "              |
-| 15:10 |  –  | 15:30 | Matrix dev group/UW site report (Laurie Poulson)                                                                                                    | "              |
+| 15:10 |  –  | 15:30 | \[<http://www.delph-in.net/2009/uw.pdf> Matrix dev group/UW site report\] (Laurie Poulson)                                                          | "              |
 | 15:30 |  –  | 15:50 | \[<http://www.delph-in.net/2009/triples.pdf> Parse evaluation using dependency triples\] (Rebecca Dridan)                                           | "              |
 | 15:50 |  –  | 16:30 | \[wiki:[BarcelonaEvaluation](BarcelonaEvaluation) Discussion: Evaluation\]                                                                          | "              |
 | 16:30 |  –  | 17:00 | *Coffee*                                                                                                                                            |                |
@@ -66,18 +66,18 @@ summit@delph-in.net.
 
 # Wednesday, July 22 (Plenary & Excursion)
 
-|       |     |       |                                                                                               |             |
-|:-----:|:---:|:-----:|-----------------------------------------------------------------------------------------------|-------------|
-| Time  |     |       | Title                                                                                         | Chair       |
-| 10:00 |  –  | 10:40 | HyLaP - Semantic Search in Scientific Documents, including demo (Ulrich Schaefer)             | Yi Zhang    |
-| 10:40 |  –  | 11:40 | Tutorial: Chart Mapping in PET, including unknown word handling (Peter Adolphs)               | "           |
-| 11:40 |  –  | 12:10 | *Coffee*                                                                                      |             |
-| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\] | Jesse Tseng |
-| 12:50 |  –  | 13:20 | Sahaptin: A Grammar-Customization Case Study (Scott Drellishak)                               | "           |
-| 13:20 |  –  | 13:50 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]        | "           |
-| 13:50 |  –  | 14:00 | Business Meeting (DELPH-IN 2010 and beyond)                                                   | "           |
-| 14:00 |  –  | 15:00 | *Lunch*                                                                                       |             |
-| 15:00 |  –  | 18:00 | *Excursion*                                                                                   |             |
+|       |     |       |                                                                                                                                |             |
+|:-----:|:---:|:-----:|--------------------------------------------------------------------------------------------------------------------------------|-------------|
+| Time  |     |       | Title                                                                                                                          | Chair       |
+| 10:00 |  –  | 10:40 | \[<http://www.delph-in.net/2009/hylap.pdf> HyLaP - Semantic Search in Scientific Documents, including demo\] (Ulrich Schaefer) | Yi Zhang    |
+| 10:40 |  –  | 11:40 | \[<http://www.delph-in.net/2009/cm.pdf> Tutorial: Chart Mapping in PET, including unknown word handling\] (Peter Adolphs)      | "           |
+| 11:40 |  –  | 12:10 | *Coffee*                                                                                                                       |             |
+| 12:10 |  –  | 12:50 | \[wiki:[BarcelonaPreprocessing](BarcelonaPreprocessing) Discussion: Advanced pre-processing\]                                  | Jesse Tseng |
+| 12:50 |  –  | 13:20 | \[<http://www.delph-in.net/2009/scott.pdf> Sahaptin: A Grammar-Customization Case Study (Scott Drellishak)\]                   | "           |
+| 13:20 |  –  | 13:50 | \[wiki:[BarcelonaCooperation](BarcelonaCooperation) Discussion: Modes of cooperation\]                                         | "           |
+| 13:50 |  –  | 14:00 | Business Meeting (DELPH-IN 2010 and beyond)                                                                                    | "           |
+| 14:00 |  –  | 15:00 | *Lunch*                                                                                                                        |             |
+| 15:00 |  –  | 18:00 | *Excursion*                                                                                                                    |             |
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
