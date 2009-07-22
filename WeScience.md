@@ -45,7 +45,9 @@ sentence-like unit has a unique 8-digit identifier, with the first four
 digits referencing the underlying article. The corpus is broken into 16
 sections, each of a maximum of 1000 segments, where no article is split
 across sections. Sections 14 through 16 are reserved for evaluation
-purposes. The corpus is extracted from a
+purposes.
+
+The corpus is extracted from a
 \[<http://www.delph-in.net/wescience/enwiki-20080727-pages-articles.xml.bz2>
 Wikipedia snapshot\] of July 2008, and more details of the corpus
 construction (selection and pre-processing) are available as a
