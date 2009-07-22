@@ -1,3 +1,9 @@
+-   **JUL-09** The \[wiki:[BarcelonaTop](BarcelonaTop) Fifth Annual
+    DELPH-IN Meeting\] was held in Barcelona, Spain.
+
+-   **AUG-08** The \[wiki:[KyotoTop](KyotoTop) Fourth Annual DELPH-IN
+    Meeting\] was held in Kyoto, Japan.
+
 -   **AUG-07** The \[wiki:[BerlinTop](BerlinTop) Third Annual DELPH-IN
     Meeting\] was held in Berlin, Germany.
 
