@@ -1,25 +1,24 @@
-Describe the pages in this category...
+# Unification API
 
-To add a page to this category, add a link to this page on the last line
-of the page. You can add multiple categories to a page.
+Currently, feature unification is handled by the
+\[<http://pet.opendfki.de> PET\] application or the LKB. Running these
+requires that the user pull in the entire HPSG framework. It would be
+nice to instead have a feature unification API. This would enable easier
+experimentation by providing a fast and reliable unification framework
+that works independently of HPSG.
 
-**List of pages in this category:**
+This has not been implemented, but there are parts of the cheap parser
+in PET that likely get us part of the way there.
 
-[FullSearch()](/FullSearch%28%29)
+# Cheap Libraries
 
-------------------------------------------------------------------------
-
-Unification API
-
-The PET source is available on <http://pet.opendfki.de>.
-
-The Cheap source can build libraries:
+The cheap source tree can be used to build the following libraries:
 
 -   libcheap.a: core feature unification, type hierarchy
 -   libmrs.a: MRS handling
 
-Inside libcheap.a the unification algorithm is in tomabechi.h: see in
-particular the "dag\_node" and "dag\_arc" structures.
+Inside libcheap.a the unification algorithm is in dag-tomabechi.h: see
+in particular the "dag\_node" and "dag\_arc" structures.
 
 "dag\_node" includes an index into a type hierarchy structure. This
 structure is built by flop and loaded at grammar-load time.
