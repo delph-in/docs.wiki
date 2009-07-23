@@ -81,18 +81,18 @@ summit@delph-in.net.
 
 # Thursday, July 23 (Plenary & Sub-Group Activities)
 
-|       |     |       |                                                                                       |
-|:-----:|:---:|:-----:|---------------------------------------------------------------------------------------|
-| Time  |     |       | Title                                                                                 |
-| 10:30 |  –  | 11:00 | Tutorial Teasers & Agenda Setting (Dan Flickinger)                                    |
-| 11:00 |  –  | 12:00 | Tutorial: PyPES—Python Platform for Experimentation with Semantics (Richard Bergmair) |
-| 12:00 |  –  | 12:30 | *Coffee*                                                                              |
-| 12:30 |  –  | 13:30 | Tutorial: Robustness Techniques, including unknown word handling (Yi Zhang)           |
-| 13:30 |  –  | 14:30 | *Lunch*                                                                               |
-| 14:30 |  –  | 17:00 | Sub-Group Activities                                                                  |
-| 17:00 |  –  | 17:30 | *Coffee*                                                                              |
-| 17:30 |  –  | 19:30 | Sub-Group Activities                                                                  |
-| 21:00 |     |       | Dinner "Salamero 78", Pg. Joan de Borbó n. 78                                         |
+|       |     |       |                                                                                                                                              |
+|:-----:|:---:|:-----:|----------------------------------------------------------------------------------------------------------------------------------------------|
+| Time  |     |       | Title                                                                                                                                        |
+| 10:30 |  –  | 11:00 | Tutorial Teasers & Agenda Setting (Dan Flickinger)                                                                                           |
+| 11:00 |  –  | 12:00 | \[<http://www.semantilog.org/pypesdoc/tutorial.html> Tutorial: PyPES—Python Platform for Experimentation with Semantics (Richard Bergmair)\] |
+| 12:00 |  –  | 12:30 | *Coffee*                                                                                                                                     |
+| 12:30 |  –  | 13:30 | Tutorial: Robustness Techniques, including unknown word handling (Yi Zhang)                                                                  |
+| 13:30 |  –  | 14:30 | *Lunch*                                                                                                                                      |
+| 14:30 |  –  | 17:00 | Sub-Group Activities                                                                                                                         |
+| 17:00 |  –  | 17:30 | *Coffee*                                                                                                                                     |
+| 17:30 |  –  | 19:30 | Sub-Group Activities                                                                                                                         |
+| 21:00 |     |       | Dinner "Salamero 78", Pg. Joan de Borbó n. 78                                                                                                |
 
 # Friday, July 24 (Sub-Group Activities)
 
