@@ -10,6 +10,10 @@ Professors" (5th Floor) and room 3.5 (3rd floor), both equipped with
 wireless internet access, of the "Edifici Carner" (Entrance from Aribau,
 2).
 
+Dinner at [Cafe
+Saramero](http://maps.google.com/maps?f=d&source=s_d&saddr=41.386372,2.163877&daddr=Passeig+de+Joan+de+Borb%C3%B3&geocode=%3BFf9UdwIdGWYhAA&hl=en&mra=dme&mrcr=0&mrsp=0&sz=15&sll=41.381252,2.165895&sspn=0.015521,0.027595&ie=UTF8&z=15)
+around 9:00\~9:30pm .
+
 ## Aims of the Meeting
 
 The purposes of this meeting are to:
