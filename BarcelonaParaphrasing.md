@@ -44,3 +44,74 @@ Some existing discussions:
 -   \[wiki:[RmrsParaphrasing](RmrsParaphrasing) Early discussions\]
 
 -   \[wiki:[ParaTop](ParaTop) Paraphrasing Top page\]
+
+===Overview===
+
+Objective: see what others are doing
+
+Work has been done with parse + generate paraphrasing
+
+-   Works for syntactic, sometimes lexical, alternations
+
+Also have done work with a monolingual MT system (by Darren Appling)
+
+-   Would like to do everything with underspecification
+    -   Perhaps Tim's approach could work
+
+How to acquire paraphrase rules?
+
+-   Look for alternations in parallel corpora?
+
+Making paraphrasing more robust.
+
+------------------------------------------------------------------------
+
+===Discussion===
+
+Lexical substitution:
+
+-   Tim: Wordnet has not worked well in the past
+    -   syntactic constraints surrounding words are important
+        -   cannot just swap words
+
+Tim: Are you doing paraphrasing for SMT on both sides?
+
+-   Francis: Not yet, but Jacy may be capable now.
+
+Bill: What's difference between parse+generate and monolingual
+translation?
+
+-   Francis: Parse+generate only paraphrases where there are no semantic
+    differences.
+    -   Certain orderings are prohibited because of topicalization stati
+    -   Lexical substitution is limited to semantic hierarchies
+
+Richard: Is there closure in the process, or can it be re-run?
+
+-   Francis: Some recursive rules could do this, but not really
+    beneficial.
+
+Contractions are useful (eg. gonna -&gt; going to)
+
+Dan: Allow informal output?
+
+-   Francis: only formal output.
+    -   some corrections have been used (eg. "go to the the bar" -&gt;
+        "go to the bar")
+
+Francis: The user/evaluator doesn't need to be bilingual, and you only
+need one grammar to produce paraphrases.
+
+Francis: An issue: don't have the perfect unknown word handling
+mechanism.
+
+-   eg. "I went to Barcelona and ate bacalao" (eg. don't have "bacalao")
+    -   Cannot generate from this.
+
+Francis: Round trip efforts give a new perspective on your grammar.
+
+Stefan: Can now get what is wanted (eg unknown words, normalization of
+preds, etc)
+
+-   But have to add stuff to MRS construction code.
+-   Would rather do lemmatization on the input.
