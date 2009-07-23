@@ -38,7 +38,7 @@ corpus? Dan: In that respect, yes. Otherwise no. Francis adds that It's
 also good for showing off what your grammar can do and that it's also
 one of the very few truly multilingual corpora there are.
 
-## Other parallel corpora
+## Other Parallel Corpora
 
 Francisco expresses his concern that The Cathedral and the Bazaar is too
 difficult for emerging grammars like the Portugues one and that It would
