@@ -10,9 +10,13 @@ Professors" (5th Floor) and room 3.5 (3rd floor), both equipped with
 wireless internet access, of the "Edifici Carner" (Entrance from Aribau,
 2).
 
-Dinner at [Cafe
-Saramero](http://maps.google.com/maps?f=d&source=s_d&saddr=41.386372,2.163877&daddr=Passeig+de+Joan+de+Borb%C3%B3&geocode=%3BFf9UdwIdGWYhAA&hl=en&mra=dme&mrcr=0&mrsp=0&sz=15&sll=41.381252,2.165895&sspn=0.015521,0.027595&ie=UTF8&z=15)
-around 9:00\~9:30pm .
+## Dinner
+
+Thursday evening around 9:00\~9:30pm at "Saramero" (Pg. Joan de Borbó,
+78 – Metro "Barceloneta")
+
+[see
+map](http://maps.google.com/maps?f=d&source=s_d&saddr=Pla%C3%A7a+de+la+Universitat&daddr=Passeig+de+Joan+de+Borb%C3%B3,+78,+08003,+Barcelona,+Barcelona,+Catalonia,+Spain&geocode=FUKAdwIdjAchAA%3BFRVWdwIdSGYhAA&hl=en&mra=cc&dirflg=w&sll=41.38072,2.176095&sspn=0.018065,0.033474&ie=UTF8&t=h&z=15)
 
 ## Aims of the Meeting
 
