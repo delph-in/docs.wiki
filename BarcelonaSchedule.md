@@ -92,7 +92,7 @@ summit@delph-in.net.
 | 14:30 |  –  | 17:00 | Sub-Group Activities                                                                  |
 | 17:00 |  –  | 17:30 | *Coffee*                                                                              |
 | 17:30 |  –  | 19:30 | Sub-Group Activities                                                                  |
-|  21   |     |       | Dinner "Salamero 78", Pg. Joan de Borbó n. 78                                         |
+| 21:00 |     |       | Dinner "Salamero 78", Pg. Joan de Borbó n. 78                                         |
 
 # Friday, July 24 (Sub-Group Activities)
 
