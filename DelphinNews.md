@@ -1,6 +1,15 @@
 -   **JUL-09** The \[wiki:[BarcelonaTop](BarcelonaTop) Fifth Annual
     DELPH-IN Meeting\] was held in Barcelona, Spain.
 
+-   **JUN-09** DELPH-IN member \[wiki:[ScottDrellishak](ScottDrellishak)
+    Scott Drellishak\] (student of DELPH-IN member
+    \[wiki:[EmilyBender](EmilyBender) Emily Bender\]) defended his
+    dissertation
+    \[<http://students.washington.edu/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf>
+    *Widespread but Not Universal: Improving the Typological Coverage of
+    the Grammar Matrix*\] and received his Ph.D. in Linguistics from the
+    University of Washington.
+
 -   **AUG-08** The \[wiki:[KyotoTop](KyotoTop) Fourth Annual DELPH-IN
     Meeting\] was held in Kyoto, Japan.
 
