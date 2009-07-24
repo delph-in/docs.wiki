@@ -34,7 +34,7 @@ Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
 stage.
 
-### Sample Documentation
+### Sample In Line Documentation
 
     ; <type val="n_-_c_le">
     ; <description>Intransitive count noun (icn)    
@@ -59,7 +59,22 @@ stage.
 ## Installation
 
 Currently the Lexical Type Database is distributed with the
-\[wiki:[LkbTop](LkbTop) LKB\], in lkb/src/ltdb.
+\[wiki:[LkbTop](LkbTop) LKB\], in lkb/src/ltdb. There is a README file
+that describes how to build the database. In summary:
+
+    ./make-ltdb.bash --grm GRAMMAR
+
+E.g.
+
+    ./make-ltdb.bash --grm jacy
+
+If you have any gold treebanks
+
+    ./make-trees.bash --grm GRAMMAR
+
+(slow if you have a lot of trees, needs a fair bit of memory)
+
+Everything is installed to \~/public\_html/GRAMMAR\_VERSION
 
 ### Dependencies
 
@@ -105,7 +120,7 @@ packages:
 -   finish the documentation
     -   add screenshots
 
-    -   document the tag format for the documentation
-
     -   link to some running Lexical Type Databases (like
         \[<http://wiki.delph-in.net/moin/JacyLexTypes> this\])
+-   index all rules not just lexical rules, and allow them to be looked
+    up.
