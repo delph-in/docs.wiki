@@ -92,6 +92,16 @@ packages:
 
     sudo apt-get install libdbd-sqlite3-perl sp libxml-dom-perl apache2
 
+To enable CGI in user directories, add the following lines to the
+appropriate Apache configuration file. That could be
+/etc/apache2/httpd.conf, or more correctly, the appropriate file in
+/etc/apache2/site-enabled/.
+
+    <Directory /home/*/public_html/cgi-bin/>
+       Options ExecCGI
+       SetHandler cgi-script
+    </Directory>
+
 ## References
 
 -   Chikara Hashimoto, Francis Bond, and Dan Flickinger (2007)
