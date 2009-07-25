@@ -126,9 +126,9 @@ some of the efforts conducted at our site in my presentation on HyLaP.
         \[<http://www.sfs.uni-tuebingen.de/~versley/BART/> BART
         toolkit\].
 
-    -   Bart: someone (Charniak??) told him that the BART toolkit didn't
-        return good results at all. He also pointed out it's not his
-        fault.
+    -   Bart: Charniak told him that the BART toolkit didn't return good
+        results for pronoun resolution. Bart also pointed out it's not
+        his fault.
 
     -   Rebecca: Charniak is currently working on a coref resolution.
 
