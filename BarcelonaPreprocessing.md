@@ -130,7 +130,8 @@ some of the efforts conducted at our site in my presentation on HyLaP.
         results for pronoun resolution. Bart also pointed out it's not
         his fault.
 
-    -   Rebecca: Charniak is currently working on a coref resolution.
+    -   Rebecca: Charniak is currently working on his own solution to
+        coref resolution.
 
     -   Dan: Ann was planning to do some implementation on coreference
         resolution on top of MRS.
