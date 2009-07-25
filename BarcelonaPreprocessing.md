@@ -66,8 +66,9 @@ some of the efforts conducted at our site in my presentation on HyLaP.
         -   tried tokenizer from \[<http://www.nltk.org/> NLTK\] but
             results were not good enough
 
-        -   now using tokenizer from CIS München, which is also open to
-            adaptation to other languages
+        -   now using \[<http://www.cis.uni-muenchen.de/%7Ewastl/misc/>
+            tokenizer\] by Sebastian Nagel from CIS München, which is
+            also open to adaptation to other languages
 
     -   Ulrich: using JTok from \[<http://heartofgold.dfki.de/> HoG\].
         Can be adapted.
