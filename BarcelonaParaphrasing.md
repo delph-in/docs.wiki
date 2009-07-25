@@ -110,7 +110,7 @@ mechanism.
 
 Francis: Round trip efforts give a new perspective on your grammar.
 
-Stefan: Can now get what is wanted (eg unknown words, normalization of
+Stephan: Can now get what is wanted (eg unknown words, normalization of
 preds, etc)
 
 -   But have to add stuff to MRS construction code.
