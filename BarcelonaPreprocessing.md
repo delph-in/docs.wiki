@@ -37,13 +37,14 @@ downloadable tools. Participants are encouraged to briefly report on
 their needs and solutions (maybe even with a slide). The slot partly
 overlaps with the chart mapping tutorial by Peter Adolphs and the
 robustness techniques tutorial by Yi Zhang. Moreover, I will present
-some of the efforts conducted at our site in my presentation on HyLaP.
+some of the efforts conducted at our site in my presentation on
+\[<http://hylap.dfki.de> HyLaP\].
 
 # Notes
 
 -   processing PDF
     -   Ulrich: Using \[<http://incubator.apache.org/pdfbox/> Apache
-        PDFBox\] in \[<http://hylap.dfki.de/> [HyLap](/HyLap)\] and
+        PDFBox\] in \[<http://hylap.dfki.de/> HyLaP\] and
         \[<http://take.dfki.de/> TAKE\]. It is possible to retrieve
         layout information with PDFBox.
 
@@ -70,8 +71,8 @@ some of the efforts conducted at our site in my presentation on HyLaP.
             tokenizer\] by Sebastian Nagel from CIS München, which is
             also open to adaptation to other languages
 
-    -   Ulrich: using JTok from \[<http://heartofgold.dfki.de/> HoG\].
-        Can be adapted.
+    -   Ulrich: using JTok by Jörg Steffen (DFKI); it is part of
+        \[<http://heartofgold.dfki.de/> Heart of Gold\]. Can be adapted.
 -   divide-and-conquer approaches:
     -   Dan: Gert Jan van Noord in Alpino uses divide-and-conquer
         strategy, with home-grown machinery, with good success. He is
@@ -103,13 +104,15 @@ some of the efforts conducted at our site in my presentation on HyLaP.
         between different sources. Definitely, they should be part of
         the grammar.
 
-    -   Ulrich: using [ParseKit](/ParseKit) so far for finding
-        references in the text. Problem: the output of
-        [ParseKit](/ParseKit) is a regenerated reference that seldomly
-        matches the input.
+    -   Ulrich: using \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\]
+        so far for finding references in the text. Problem: the output
+        of \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\] is a
+        regenerated reference that often doesn't match the original
+        citation string.
 
-    -   Richard (answering Dan): in [SciBorg](/SciBorg), references and
-        citations were ignored.
+    -   Richard (answering Dan): in
+        \[<http://www.cl.cam.ac.uk/research/nl/sciborg/www/>
+        [SciBorg](/SciBorg)\], references and citations were ignored.
 -   coreference resolution
     -   Problem: loosing a lot of sentence where pronouns are used to
         refer back to some entity mentioned before. Relevant to all
@@ -119,8 +122,9 @@ some of the efforts conducted at our site in my presentation on HyLaP.
         resolution
 
     -   Dan: Ann has been experimenting with semantics-based anaphoric
-        binding in [SciBorg](/SciBorg). Supposed to be ready in a couple
-        of months.
+        binding in \[<http://www.cl.cam.ac.uk/research/nl/sciborg/www/>
+        [SciBorg](/SciBorg)\]. Supposed to be ready in a couple of
+        months.
 
     -   Stephan: doctoral fellow in Oslo will look into coreference
         resolution soon. Considered building on the
