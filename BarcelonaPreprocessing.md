@@ -106,9 +106,9 @@ some of the efforts conducted at our site in my presentation on
 
     -   Ulrich: using \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\]
         so far for finding references in the text. Problem: the output
-        of \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\] is a
-        regenerated reference that often doesn't match the original
-        citation string.
+        of \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\] seems to
+        contain only a generated reference string that often doesn't
+        match the original reference string.
 
     -   Richard (answering Dan): in
         \[<http://www.cl.cam.ac.uk/research/nl/sciborg/www/>
