@@ -126,8 +126,8 @@ some of the efforts conducted at our site in my presentation on
         [SciBorg](/SciBorg)\]. Supposed to be ready in a couple of
         months.
 
-    -   Stephan: doctoral fellow in Oslo will look into coreference
-        resolution soon. Considered building on the
+    -   Stephan: doctoral fellow in Oslo (Gordana Ilić) will look into
+        coreference resolution soon. Considered building on the
         \[<http://www.sfs.uni-tuebingen.de/~versley/BART/> BART
         toolkit\].
 
