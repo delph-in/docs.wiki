@@ -31,6 +31,8 @@ DELPH-IN grammars, viz.
 
 -   \[<http://srg.delph-in.net/> Spanish Parsing\] (using the SRG)
 
+-   \[<http://hag.delph-in.net/> Hausa Parsing\] (using HAG)
+
 # Running a Web Demo
 
 The script www, found in the root directory of the LOGON distribution
