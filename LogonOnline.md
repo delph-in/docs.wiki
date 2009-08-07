@@ -31,7 +31,8 @@ DELPH-IN grammars, viz.
 
 -   \[<http://srg.delph-in.net/> Spanish Parsing\] (using the SRG)
 
--   \[<http://hag.delph-in.net/> Hausa Parsing\] (using HAG)
+-   \[<http://hag.delph-in.net/> Hausa Parsing and Generation\] (using
+    HAG)
 
 # Running a Web Demo
 
