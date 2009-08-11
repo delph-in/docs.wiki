@@ -176,6 +176,12 @@ Unfortunately the package is currently compiled with "--with-cxx"
 configuration, which force the use of c++ compiler. This breaks the ecl
 for me with GCC 4.1.1.
 
+For Ubuntu users, and maybe Debian or other distros too, the 'ecl'
+package in newer versions (e.g. 0.9j in Ubuntu Jaunty) seems to result
+in segmentation faults when outputting RMRSs. The version included in
+the \[<http://cl.naist.jp/~eric-n/ubuntu-nlp/> Ubuntu NLP repository\]
+(0.9h) works fine, so avoid the standard ECL.
+
 # Apache Xerces XML Parser
 
 In addition to the above, the \[<http://xerces.apache.org/xerces-c/>
