@@ -23,7 +23,7 @@ The "⁁" shows where the cursor is placed at the end of the command.
 
     **C-c g**: load a grammar
 
-    -   (lkb::read-script-file-aux "⁁/lkb/script")
+    -   (lkb::read-script-file-aux "\~/⁁/lkb/script")
 
     **C-c G**: reload a grammar
 
