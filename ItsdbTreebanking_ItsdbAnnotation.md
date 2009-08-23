@@ -78,8 +78,11 @@ is much quicker if you run it as a batch.
 This saves only the results for good trees, making a much smaller
 profile.
 
-It is possible to save MRSs for the treebanked sentences by setting
-(setf tsdb::\*redwoods-semantix-hook\* "mrs::mrs-get-string").
+When you thinning normalize it is possible to save MRSs and phrase
+structure trees for the treebanked sentences by setting the following:
+
+    (setf tsdb::*redwoods-semantix-hook* "mrs::mrs-get-string")
+    (setf tsdb::*redwoods-trees-hook* "lkb::parse-tree-structure")
 
 ## Clear Cutting
 
