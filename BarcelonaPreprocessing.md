@@ -74,7 +74,7 @@ some of the efforts conducted at our site in my presentation on
     -   Ulrich: using JTok by Jörg Steffen (DFKI); it is part of
         \[<http://heartofgold.dfki.de/> Heart of Gold\]. Can be adapted.
 -   divide-and-conquer approaches:
-    -   Dan: Gert Jan van Noord in Alpino uses divide-and-conquer
+    -   Dan: Gertjan van Noord in Alpino uses divide-and-conquer
         strategy, with home-grown machinery, with good success. He is
         supposed to use external tools he adapted to his needs.
 
@@ -126,10 +126,10 @@ some of the efforts conducted at our site in my presentation on
         [SciBorg](/SciBorg)\]. Supposed to be ready in a couple of
         months.
 
-    -   Stephan: doctoral fellow in Oslo (Gordana Ilić) will look into
-        coreference resolution soon. Considered building on the
-        \[<http://www.sfs.uni-tuebingen.de/~versley/BART/> BART
-        toolkit\].
+    -   Stephan: doctoral fellow in Oslo (Gordana Ilić Holen) will look
+        into coreference resolution soon. She considers building on the
+        \[<http://www.sfs.uni-tuebingen.de/~versley/BART/> BART\]
+        toolkit.
 
     -   Bart: Charniak told him that the BART toolkit didn't return good
         results for pronoun resolution. Bart also pointed out it's not
