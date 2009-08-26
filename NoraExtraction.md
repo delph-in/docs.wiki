@@ -10,11 +10,12 @@ community.
 
 Other open-source tools that we should assess include
 \[<http://pdftohtml.sourceforge.net/> PDFtoHTML\]
-\[<http://poppler.freedesktop.org/> Poppler\],
+\[<http://poppler.freedesktop.org/> Poppler\], and
 \[<http://www.unixuser.org/~euske/python/pdfminer/index.html>
 PDFMiner\]. For a smaller sample of NORA documents, it may also make
 sense to contrastively look at non-open tools like
 \[<http://a-pdf.com/text/index.htm> A-PDF Text Extractor\] and Adobe
-Acrobat. There are some related
+Acrobat. Some of these packages were briefly discussed at the 2009
+DELPH-IN Summit; please see the
 \[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
-notes\] from the 2009 DELPH-IN Summit.
+notes\] for details.
