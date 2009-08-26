@@ -37,4 +37,15 @@ the \[<http://lucene.apache.org/java/docs/> Lucene\] search engine
 ([NoraLucene](NoraLucene)). Please view the individual pages for details
 and the current state of play.
 
+The main deliverables from the project comprise (i) a flexible
+pre-processing pipeline, implementing tasks (a) through (e) above; (ii)
+documented knowledge on the strong and weak points of various existing
+tools (for text extraction and segmentation, for example) and parameter
+settings, correlated to common PDF production methods; and (iii) a
+revised on-line search interface for NORA, based on Lucene and
+supporting full text search. The IFI Language Technology group has the
+primary responsibility for tasks (a) through (e) (and, correspondingly,
+deliverables (i) and (ii)), whereas USIT focuses on task (f) (and
+deliverable (iii)).
+
 # People Involved
