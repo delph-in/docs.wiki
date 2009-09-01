@@ -19,3 +19,9 @@ Acrobat. Some of these packages were briefly discussed at the 2009
 DELPH-IN Summit; please see the
 \[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
 notes\] for details.
+
+# Preliminary Notes
+
+A report on observations in the extraction of PDF documents can be
+downloaded here:
+\[<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>\]
