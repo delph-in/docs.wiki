@@ -82,7 +82,10 @@ for details.
 Starting in September 2009, VD staff should install TADM and inspect the
 source code; according to the TADM SourceForge pages, there is at least
 partial MPI support. A short-term goal should be parallelizing parameter
-estimation using the small sample file.
+estimation using the small sample file. It may also be relevant to look
+into performance effects of using gcc(1) vs. the Intel compiler suite,
+or various implementations of auxiliary libraries, notably BLAS and
+LAPACK.
 
 Once we have an MPI-enabled version of TADM, we should jointly look at
 integration with the [itsdb](/itsdb) experimentation environment, i.e.
