@@ -65,7 +65,7 @@ minutes wall clock time. Even though I do not understand TADM internals
 very well (let alone PETsc or TAO), it is assumed that parameter
 estimation lends itself well to parallelization.
 
-# Practical Steps
+# Practical Tasks
 
 For adaptation at UiO, we have created a TADM branch in the local SVN
 repository. Once you are set up for DELPH-IN SVN access (see the
