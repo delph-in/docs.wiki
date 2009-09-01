@@ -60,16 +60,32 @@ following should work:
       cd $LOGONROOT/uio/titan
       tadm -monitor -events_in small.events.gz -params_out /dev/null
 
-This is a comparatively small sample file and, at present, takes on the
-order of ten minutes wall clock time. In a nutshell, TADM estimates
-model parameters for a Maximum Entropy (aka log-linear) statistical
-model; the model is expressed in terms of large numbers of features
-(about 1.3 million in our sample), and model estimation means assigning
-a numerical weight to each feature. TADM goes through a series of
-iterations, re-estimating model parameters each time, aiming to maximize
-the probability of the training data (i.e. minimizing KL divergence
-between current model predictions and the training distribution).
-Estimation terminates when 'convergence' is observed, where there are
-various measures to avoid over-fitting the training distribution.
+Running this small sample file, at present, takes on the order of ten
+minutes wall clock time. Even though I do not understand TADM internals
+very well (let alone PETsc or TAO), it is assumed that parameter
+estimation lends itself well to parallelization.
 
-Even though I do not understand TADM internals very well,
+# Practical Steps
+
+For adaptation at UiO, we have created a TADM branch in the local SVN
+repository. Once you are set up for DELPH-IN SVN access (see the
+[TitanTop](TitanTop) page and email by Stephan of June 16, 2009), obtain
+a TADM source tree as follows
+
+      svn co http://logon.emmtee.net/tadm/trunk tadm
+
+To compile, you will need (at least) copies of PETsc and TAO (in the
+right versions) installed. Please see the general TADM
+\[<http://tadm.sourceforge.net/install.txt> installation instructions\]
+for details.
+
+Starting in September 2009, VD staff should install TADM and inspect the
+source code; according to the TADM SourceForge pages, there is at least
+partial MPI support. A short-term goal should be parallelizing parameter
+estimation using the small sample file.
+
+Once we have an MPI-enabled version of TADM, we should jointly look at
+integration with the [itsdb](/itsdb) experimentation environment, i.e.
+find out how to best make use of parallel parameter estimation where
+each TADM job is part of a larger sequence of experiments, controlled
+from [itsdb](/itsdb).
