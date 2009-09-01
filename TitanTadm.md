@@ -59,3 +59,17 @@ following should work:
 
       cd $LOGONROOT/uio/titan
       tadm -monitor -events_in small.events.gz -params_out /dev/null
+
+This is a comparatively small sample file and, at present, takes on the
+order of ten minutes wall clock time. In a nutshell, TADM estimates
+model parameters for a Maximum Entropy (aka log-linear) statistical
+model; the model is expressed in terms of large numbers of features
+(about 1.3 million in our sample), and model estimation means assigning
+a numerical weight to each feature. TADM goes through a series of
+iterations, re-estimating model parameters each time, aiming to maximize
+the probability of the training data (i.e. minimizing KL divergence
+between current model predictions and the training distribution).
+Estimation terminates when 'convergence' is observed, where there are
+various measures to avoid over-fitting the training distribution.
+
+Even though I do not understand TADM internals very well,
