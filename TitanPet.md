@@ -28,6 +28,22 @@ non-systematic observations made so far, for example, it appears that
 saturation of the memory sub-system can be a limiting factor to
 utilizing all cores of a standard TITAN node jointly.
 
+# Running PET
+
+The LOGON tree includes a pre-processed input file to PET:
+uio/titan/cb.yy. This is a short essay comprising rather difficult
+language, an
+\[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/>
+open source advocacy essay\]. To parse this input, by-bassing
+[itsdb](/itsdb) and everything else, run the following:
+
+      cheap -t -yy -packing -cm -default-les=all -nsolutions=500 \
+        -memlimit=1024 -timeout=60 $LOGONROOT/lingo/erg/english.grm \
+        < $LOGONROOT/uio/titan/cb.yy
+
+it may also be worthwhile simultaenously putting eight of these jobs on
+a standard TITAN node, to see whether there are scalability issues.
+
 # Practical Tasks
 
 VD staff should obtain a PET installation from source. For use at UiO,
