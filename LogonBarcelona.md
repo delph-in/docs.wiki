@@ -21,12 +21,13 @@ below for details, as we are starting to experiment with SVN *externals*
 definition, rather than including a separate copy of KRG in the LOGON
 SVN repository).
 
+The \[wiki:[LkbLtdb](LkbLtdb) Lexical Type Database (LTDB)\] is now
+distributed with the LKB sources, which in turn is part of the LOGON
+tree.
+
 # Updates
 
 # Add-On Components
-
-The \[wiki:[LkbLtdb](LkbLtdb) Lexical Type Database (ltdb)\] is now
-distributed with the LKB.
 
 # SVN Specifics
 
