@@ -50,7 +50,7 @@ sparse matrices). The extended TADM software will be integrated with the
 LOGON tree and contributed to the TADM project repository at
 SourceForge.
 
-# Basic TADM Functionality
+# Runnimg TADM
 
 The LOGON tree includes pre-compiled TADM binaries, plus a
 (comparatively small) sample input file. To invoke the parameter
