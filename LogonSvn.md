@@ -16,9 +16,9 @@ particular, it should be save to switch over a working copy even if
 there are local modifications in the working copy. SVN is expected to do
 The Right Thing™ in this situation.
 
-Assume that you initially checked out a copy of the so-called HandOn
-release (i.e. the revision of the system available as
-http://svn.emmtee.net/tags/handon/). To move your working copy of the
+Assume that you initially checked out a copy of the so-called
+*Barcelona* release (i.e. the revision of the system available as
+http://svn.emmtee.net/tags/barcelona/). To move your working copy of the
 LOGON tree to the latest and greatest (and at times untested)
 development trunk, do the following:
 
