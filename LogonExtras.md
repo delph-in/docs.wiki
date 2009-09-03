@@ -44,13 +44,14 @@ In fact, both URLs (svn.emmtee.net and logon.emmtee.net) connect to the
 same physical SVN repository, they only differ in how they handle
 authentication. We hope to be able to consolidate access methods as
 newer SVN server revisions become available. In the following examples,
-we will use the world-readable SVN address for add-on resources that are
-publicly available, and the authenticated URL otherwise. Note however
-that, for those with valid SVN user accounts, it is always possible to
-uniformly use logon.emmtee.net as the base SVN URL. Thus, if you hold a
-personal SVN account, it is recommended to always use authenticated SVN
-URLs, even while installing the freely available *core* tree or
-non-proprietary add-ons.
+we use the environment variable $LOGONSVN instead of a specific SVN base
+URL; once installed (see the [LogonInstallation](LogonInstallation)
+page), the LOGON tree automatically sets$LOGONSVN to the appropriate SVN
+access method. Note however that, for those with valid SVN user
+accounts, it is always possible to uniformly use logon.emmtee.net as the
+base SVN URL. Thus, if you hold a personal SVN account, it is
+recommended to always use authenticated SVN URLs, even while installing
+the freely available *core* tree or non-proprietary add-ons.
 
 Finally, the repository structure for add-on components reflects the
 distinction between *tagged* releases and the on-going *trunk* of
@@ -61,7 +62,7 @@ currently installed. As of mid-2009, we will assume that users install
 the Barcelona release. The [LogonSvn](LogonSvn) page provides
 instructions for using the SVN *switch* command to convert an existing
 local copy to another release, for example updating from the frozen
-HandOn release to the cutting-edge *trunk* version.
+*Barcelona* release to the cutting-edge *trunk* version.
 
 # (1) English Redwoods Treebanks (Public)
 
