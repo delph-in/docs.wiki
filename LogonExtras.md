@@ -84,6 +84,16 @@ allow 'mixing and matching' across repositories). Please see the
 \[<http://svnbook.red-bean.com/> SVN documentation\] for further
 information.
 
+# (2) Japanese Hinoki Treebanks (Public)
+
+Similar to the English Redwoods treebanks, there is a treebank of some
+15,000 sentences of Japanese, parsed with the JACY grammar and manually
+disambiguated. To install the Hinoki treebank, replacing the stub
+directory that is part of the core distribution, run the following:
+
+      cd $LOGONROOT/ntu/hinoki
+      svn switch $LOGONSVN/extras/barcelona/ntu/hinoki
+
 # (3) Test Version of the ERG (Public)
 
 With most language pairs depending on the ERG for parsing or generation,
