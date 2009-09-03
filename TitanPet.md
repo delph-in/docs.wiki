@@ -30,19 +30,28 @@ utilizing all cores of a standard TITAN node jointly.
 
 # Running PET
 
-The LOGON tree includes a pre-processed input file to PET:
-uio/titan/cb.yy. This is a short essay comprising rather difficult
-language, an
+The LOGON tree includes pre-compiled PET binaries and a pre-processed
+input file to PET: uio/titan/cb.yy. This is a short essay comprising
+rather difficult language, an
 \[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/>
-open source advocacy essay\]. To parse this input, by-bassing
+open source advocacy essay\]. To parse this input, by-passing
 [itsdb](/itsdb) and everything else, run the following:
 
       cheap -t -yy -packing -cm -default-les=all -nsolutions=500 \
         -memlimit=1024 -timeout=60 $LOGONROOT/lingo/erg/english.grm \
         < $LOGONROOT/uio/titan/cb.yy
 
-it may also be worthwhile simultaenously putting eight of these jobs on
-a standard TITAN node, to see whether there are scalability issues.
+Note that there are multiple PET binaries packaged with the LOGON tree,
+corresponding to the SVN *trunk* vs. the *cm* (chart mapping) branch.
+$LOGONROOT/bin/cheap is a wrapper script that sets up the process
+environment and invokes the appropriate binary. The command-line option
+-t in the example above selects the *cm* version of PET; when running
+the actual binary directly (e.g. using a binary compiled locally; see
+below), this extra option must be omitted.
+
+Besides profiling a single parsing process, it may also be worthwhile
+simultaenously putting eight of these jobs on a standard TITAN node, to
+see whether there are scalability issues.
 
 # Practical Tasks
 
