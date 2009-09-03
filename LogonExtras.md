@@ -38,7 +38,7 @@ authentication), LOGON co-developers with SVN user accounts should
 connect through a different URL, viz. http://logon.emmtee.net/, for
 example:
 
-      svn checkout http://logon.emmtee.net/tags/handon logon
+      svn checkout http://logon.emmtee.net/tags/barcelona logon
 
 In fact, both URLs (svn.emmtee.net and logon.emmtee.net) connect to the
 same physical SVN repository, they only differ in how they handle
@@ -57,24 +57,25 @@ distinction between *tagged* releases and the on-going *trunk* of
 development. Again, in adapting the example SVN commands suggested
 below, one may have to adapt directory names systematically (i.e. in
 ways that should be obvious), to reflect the choice of LOGON version
-currently installed. As of late 2008, we will assume that users install
-the HandOn release. The [LogonSvn](LogonSvn) page provides instructions
-for using the SVN *switch* command to convert an existing local copy to
-another release, for example updating from the frozen HandOn release to
-the cutting-edge *trunk* version.
+currently installed. As of mid-2009, we will assume that users install
+the Barcelona release. The [LogonSvn](LogonSvn) page provides
+instructions for using the SVN *switch* command to convert an existing
+local copy to another release, for example updating from the frozen
+HandOn release to the cutting-edge *trunk* version.
 
-# (1) LOGON Redwoods Treebanks (Public)
+# (1) English Redwoods Treebanks (Public)
 
 The core directory lingo/redwoods/ contains the environment for
-semi-automated parse selection, realization ranking, and MRS re-ranking
-experiments, using treebanked versions of the LOGON tourism corpora. In
-the *core* installation, this directory only contains the scripts and
-various configuration files for such experimentation, but not the
-treebanks or corresponding version of the ERG. To download the complete
-data, execute the following:
+semi-automated parse selection (and, at least in principle, realization
+ranking and MRS re-ranking) experiments, using treebanked versions of
+the LOGON tourism and the \[<http://www.delph-in.net/wescience>
+[WeScience](WeScience)\] corpora. In the *core* installation, this
+directory only contains the scripts and various configuration files for
+such experimentation, but not the treebanks or corresponding version of
+the ERG. To download the complete data, execute the following:
 
       cd $LOGONROOT/lingo/redwoods
-      svn switch http://svn.emmtee.net/extras/handon/lingo/redwoods
+      svn switch $LOGONSVN/extras/barcelona/lingo/redwoods
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
@@ -82,7 +83,7 @@ allow 'mixing and matching' across repositories). Please see the
 \[<http://svnbook.red-bean.com/> SVN documentation\] for further
 information.
 
-# (2) Test Version of the ERG (Public)
+# (3) Test Version of the ERG (Public)
 
 With most language pairs depending on the ERG for parsing or generation,
 updating to newer versions of the ERG is not (always) a straightforward
@@ -94,7 +95,7 @@ repository that is accessible through several URLs, it is possible to
 dowload a recent ERG version as follows:
 
       cd $LOGONROOT/lingo/terg
-      svn switch http://svn.emmtee.net/erg/tags/0902 .
+      svn switch $LOGONSVN/erg/trunk .
       flop -t english
 
 Note that this version of the ERG requires the so-called chart mapping
@@ -103,33 +104,15 @@ which in the LOGON tree is available through pre-compiled 'test'
 binaries of PET, activated by the '-t' option in the final command
 above. Some of the LOGON scripts (mostly for parsing, as of January
 2009) include support for this *test* version of the ERG, but note that
-such support (at present) is only available in the development 'trunk',
-*not* the HandOn release version. Please see the [LogonSvn](LogonSvn)
-page for instructions on switching between a tagged release and the
-current development head revision. With the right versions of everything
-in place, either of the following should work (and use the grammar in
-lingo/terg/):
+such support is only available in recent copies of the development
+'trunk' or the *Barcelona* release (or newer). Please see the
+[LogonSvn](LogonSvn) page for instructions on switching between a tagged
+release and the current development head revision. With the right
+versions of everything in place, the following should work (and use the
+grammar in lingo/terg/):
 
       cd $LOGONROOT
-      ./parse --binary --terg --best 1 --count 2 cb
-      ./parse --binary --wiki --best 1 --count 2 ws01
-
-# (3) LOGON Norwegian–English Evolution Profiles (Public)
-
-For several of the LOGON development data sets and the final test set
-(which only became available after completion of system development),
-historic [itsdb](/itsdb) profiles (and fan-out log files) are available.
-These profiles document (in great detail) development progress made in
-the course of the original \[<http://www.emmtee.net/> LOGON\] and
-\[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn)\] projects.
-To add this data to your LOGON tree, do
-
-      cd $LOGONROOT/uio/evolution
-      svn switch http://svn.emmtee.net/extras/handon/uio/evolution
-
-To analyze the evolution of the LOGON Norwegian–English instantiation,
-point [itsdb](/itsdb) to uio/evolution/ as its datatabase directory and
-experiment with the commands in its *Evolution* menu.
+      ./parse --binary --terg+tnt --best 1 --count 2 cb
 
 # (4) Allegro Common Lisp (Restricted)
 
@@ -158,7 +141,7 @@ valid ACL 8.1 license. Use the following command to download the Lisp
 compiler:
 
       cd $LOGONROOT/franz
-      svn switch http://logon.emmtee.net/extras/trunk/franz
+      svn switch $LOGONSVN/extras/barcelona/franz
 
 However, even though we provide the base Lisp files (including all
 software updates provided by the original vendor) and customized Lisp
@@ -189,45 +172,7 @@ are called wsj00a, wsj00b, and so forth. To install the WSJ skeleton
 add-on, use the following command:
 
       cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
-      svn switch \
-        http://logon.emmtee.net/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
+      svn switch $LOGONSVN/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
 
 Only SVN users whose home sites hold a PTB license can be granted read
 access to this add-on component.
-
-# (6) XLE LFG System (Restricted)
-
-For the full Norwegian–English system (but not other language pairs), a
-copy of the proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/>
-XLE\] software is required. If your site holds a valid license, the
-following command will agument the *core* LOGON tree with the XLE
-software:
-
-      cd $LOGONROOT/parc/xle
-      svn switch http://logon.emmtee.net/extras/handon/parc/xle
-
-# (7) Norwegian–English Dictionary (Restricted)
-
-The LOGON project licensed *Norsk–Engelsk Stor Ordbok* from
-*Kunnskapsforlaget* for use in the project. For the remaining duration
-of the LOGON project proper, members of the original consortium can
-install a copy of the XML files for the dictionary as follows:
-
-      cd $LOGONROOT/kf
-      svn switch http://logon.emmtee.net/extras/handon/kf .
-
-This dictionary was used for the Norwegian–English demonstrator to
-auto-generate transfer rules for open-class words with predictable
-properties, mostly nouns and adjectives. The licensing agreement with
-*Kunnskapsforlaget* (probably) does not allow public distribution of
-these derived transfer rules, hence they are not part of the *core*
-LOGON tree. To re-generate these transfer rules, once you have
-successfully installed the dictionary, execute
-
-      cd $LOGONROOT/uio/noen
-      ./trag --kf
-
-This process should take a little while (thirty minutes to two hours,
-maybe, depending on the type of machine that you have available). It
-should result in new files kf.a.mtr, kf.n.mtr, and kf.nn.mtr, containing
-on the order of 15,000 transfer rules.
