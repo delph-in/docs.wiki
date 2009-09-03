@@ -55,4 +55,5 @@ available via SVN:
 Some instructions on compilation are available in the README file that
 comes with the source tree, as well as on the DELPH-IN
 [PetDependencies](PetDependencies) page. To get started, it should be
-sufficient to use Boost and ICU but ignore [itsdb](/itsdb) and ECL.
+sufficient to use Boost and ICU but ignore the various XML input modes
+(and XML-RPC support), [itsdb](/itsdb), and ECL.
