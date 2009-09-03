@@ -11,7 +11,11 @@ typically members of the original LOGON consortium and external
 co-developers) or 'bulky' add-on resources, for example the LinGO
 Redwoods treebanks. This page provides information on which extra
 components exist in the LOGON SVN repository, and on how to activate
-these. Please note that, as of November 2008, the *extra* mechanism is
+these. In some cases, add-on components are only available for select
+releases; for the earlier HandOn release of the LOGON tree, please see
+the [LogonHandon](LogonHandon) page.
+
+Please note that, starting in November 2008, the *extra* mechanism is
 new and remains to be tested. The information on this page is thus
 expected to change more frequently than some of the more basic
 documentation.
@@ -59,7 +63,7 @@ development. Again, in adapting the example SVN commands suggested
 below, one may have to adapt directory names systematically (i.e. in
 ways that should be obvious), to reflect the choice of LOGON version
 currently installed. As of mid-2009, we will assume that users install
-the Barcelona release. The [LogonSvn](LogonSvn) page provides
+the *Barcelona* release. The [LogonSvn](LogonSvn) page provides
 instructions for using the SVN *switch* command to convert an existing
 local copy to another release, for example updating from the frozen
 *Barcelona* release to the cutting-edge *trunk* version.
