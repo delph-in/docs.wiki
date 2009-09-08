@@ -6,7 +6,7 @@ Grammar\].
 hope to provide a link for soon. The grammar on the official page is a
 little out of date.
 
-The Korean Resource Grammar was built by Jong-Bok Kin and Jaehyung Yang.
+The Korean Resource Grammar was built by Jong-Bok Kim and Jaehyung Yang.
 
 A revised matrix-compliant version is being rebuilt by
 [SanghounSong](SanghounSong) and [FrancisBond](FrancisBond). You can
