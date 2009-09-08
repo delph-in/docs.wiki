@@ -12,4 +12,6 @@ needed jars are at /logon/johanbev/jars.
 We have built a "Hello-World" app, extracting text from one pdf file and
 indexing it with lucene. This app resideds at
 /logon/johanbev/wescience0/Luctest. This hello world is used to help
-check the environment at ps for our project.
+check the environment at ps for our project. We have provided a helpful
+run.sh which will invoke java with the right parameters to start the
+app.
