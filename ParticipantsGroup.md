@@ -7,43 +7,25 @@ interfere with access control.
 
 -   [PeterAdolphs](PeterAdolphs)
 
-    -   (July 20-24)
-
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [DarrenAppling](DarrenAppling)
 
-    -   (declined; insufficient funds)
-
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
-    -   (expected present)
-
 -   [TimBaldwin](TimBaldwin)
-
-    -   (July 20-22, heading off before lunch)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
 -   [NuriaBel](/NuriaBel)
 
-    -   (resident)
-
 -   [EmilyBender](EmilyBender)
-
-    -   (tied up at GMT-7; hoping to video-conference)
 
 -   [RichardBergmair](RichardBergmair)
 
-    -   (Jul 20 - 24)
-
 -   [FrancisBond](FrancisBond)
 
-    -   (July 20 - 24)
-
 -   [AntonioBranco](AntonioBranco)
-
-    -   (July 19 - 22)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
@@ -51,43 +33,25 @@ interfere with access control.
 
 -   [AnnCopestake](AnnCopestake)
 
-    -   (tied up at GMT-4; hoping to video-conference)
-
 -   [FranciscoCosta](FranciscoCosta)
-
-    -   (have to decline: at ESSLLI)
 
 -   [PeterCorbett](/PeterCorbett)
 
 -   [BartCramer](BartCramer)
 
-    -   (expected present)
-
 -   [BertholdCrysmann](BertholdCrysmann)
-
-    -   (expected present)
 
 -   [ScottDrellishak](ScottDrellishak)
 
-    -   (July 21-24)
-
 -   [RebeccaDridan](RebeccaDridan)
-
-    -   (July 20-24)
 
 -   [AndreasEisele](/AndreasEisele)
 
 -   [LivEllingsen](/LivEllingsen)
 
-    -   (declined)
-
 -   [DanFlickinger](DanFlickinger)
 
-    -   (July 20 - 24)
-
 -   [AntskeFokkens](AntskeFokkens)
-
-    -   (July 20 (late afternoon) - 24)
 
 -   [SanaeFujita](/SanaeFujita)
 
@@ -97,15 +61,11 @@ interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
-    -   (July 20 - 24)
-
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
-
-    -   (Not coming)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
@@ -113,11 +73,7 @@ interfere with access control.
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
-    -   (declined)
-
 -   [MichaJellinghaus](/MichaJellinghaus)
-
-    -   (July 20 - 24)
 
 -   [BerndKiefer](BerndKiefer)
 
@@ -131,8 +87,6 @@ interfere with access control.
 
 -   [ValiaKordoni](ValiaKordoni)
 
-    -   (July 20, noon: 2:30pm - 22, noon: 1:30pm)
-
 -   [AlexLascarides](AlexLascarides)
 
 -   [FredericLaurens](/FredericLaurens)
@@ -141,19 +95,13 @@ interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
-    -   (declined)
-
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [MontserratMarimon](/MontserratMarimon)
 
-    -   (resident)
-
 -   [DavidMartinez](/DavidMartinez)
 
 -   [BillMcNeill](BillMcNeill)
-
-    -   (July 20 - 24)
 
 -   [ManuelMedina](/ManuelMedina)
 
@@ -169,15 +117,11 @@ interfere with access control.
 
 -   [StephanOepen](StephanOepen)
 
-    -   (July 20, noon, to July 22)
-
 -   [PatriziaPaggio](/PatriziaPaggio)
 
 -   [WoodleyPackard](/WoodleyPackard)
 
 -   [LauriePoulson](LauriePoulson)
-
-    -   (July 20 - 24)
 
 -   [CjRupp](/CjRupp)
 
@@ -187,19 +131,13 @@ interfere with access control.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
-    -   (July 20 - 24; arriving on July 19 night)
-
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [JoaoSilva](JoaoSilva)
 
-    -   (have to decline: at ESSLLI)
-
 -   [GlennSlayden](GlennSlayden)
-
-    -   (regrets)
 
 -   [SaraStymne](SaraStymne)
 
@@ -211,17 +149,11 @@ interfere with access control.
 
 -   [JesseTseng](JesseTseng)
 
-    -   (July 21 - 24)
-
 -   [JunichiTsujii](/JunichiTsujii)
 
 -   [HansUszkoreit](HansUszkoreit)
 
-    -   (July 20 - 22)
-
 -   [ErikVelldal](ErikVelldal)
-
-    -   (declined)
 
 -   [AlineVillavicencio](/AlineVillavicencio)
 
@@ -229,20 +161,12 @@ interfere with access control.
 
 -   [RuiWang](/RuiWang)
 
-    -   (declined)
-
 -   [JaehyungYang](/JaehyungYang)
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
 -   [FeiyuXu](FeiyuXu)
 
-    -   (July 20 - 22)
-
 -   [GisleYtrestol](/GisleYtrestol)
 
-    -   (July 20, noon, to July 24)
-
 -   [YiZhang](YiZhang)
-
-    -   (July 20 - July 24 noon)
