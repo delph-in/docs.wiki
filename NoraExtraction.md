@@ -35,3 +35,6 @@ of said workspace. Git is an advanced(used for linux-kernel and others)
 but also very lightweight source control man. I am currently setting it
 up om my workspace for (at least) personal use, but others are welcome
 to give it a go.
+
+Say git-clone \~johanbev/wescience0 at the ifi-linux to get the current
+branch.
