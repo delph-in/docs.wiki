@@ -36,5 +36,7 @@ but also very lightweight source control man. I am currently setting it
 up om my workspace for (at least) personal use, but others are welcome
 to give it a go.
 
-Say git-clone \~johanbev/wescience0 at the ifi-linux to get the current
-branch.
+Say git clone \~johanbev/wescience0 at the ifi-linux to get the current
+branch. See
+\[<http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html>\]
+for a short and good tutorial on git.
