@@ -25,3 +25,13 @@ notes\] for details.
 A report on observations in the extraction of PDF documents can be
 downloaded here:
 \[<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>\]
+
+# Development
+
+We have not yet made a decision regarding exactly how the architecture
+of the various parts will be. I am currently setting up a Eclipse
+Workspace on this for ease of editing. I suggest using git to keep track
+of said workspace. Git is an advanced(used for linux-kernel and others)
+but also very lightweight source control man. I am currently setting it
+up om my workspace for (at least) personal use, but others are welcome
+to give it a go.
