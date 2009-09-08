@@ -18,6 +18,8 @@ app.
 
 ## Integration w/ rest of Nora
 
+Suggestion:
+
 This has not been discussed in great detail, but johanbev suggest to
 decouple the text-extraction/correction/pdf-stuff part of this and the
 indexing proper. This will make nice interfaces for everyone to program
