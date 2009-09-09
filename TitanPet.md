@@ -31,7 +31,7 @@ utilizing all cores of a standard TITAN node jointly.
 # Running PET
 
 The LOGON tree includes pre-compiled PET binaries and a pre-processed
-input file to PET: uio/titan/cb.yy. This is a short essay comprising
+input file to PET: uio/titan/cb.yy. This is a short text, comprising
 rather difficult language, an
 \[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/>
 open source advocacy essay\]. To parse this input, by-passing
@@ -56,7 +56,7 @@ see whether there are scalability issues.
 # Practical Tasks
 
 VD staff should obtain a PET installation from source. For use at UiO,
-we depend on the so-called chart mapping branch of PET, which is
+we depend on the so-called *chart mapping* branch of PET, which is
 available via SVN:
 
       svn co https://pet.opendfki.de/repos/pet/branches/cm pet
