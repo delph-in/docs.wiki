@@ -1,4 +1,4 @@
-atrixTDB is the regression test facility for the Grammar Matrix and the
+MatrixTDB is the regression test facility for the Grammar Matrix and the
 Matrix customization system. It allows us to create gold standard tsdb++
 profiles on demand for language types defined in choices files.
 
