@@ -26,6 +26,15 @@ A report on observations in the extraction of PDF documents can be
 downloaded here:
 \[<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>\]
 
+# Metadata Survey
+
+The "Producer" fields from circa 3000 documents:
+\[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
+
+This, however, does not appear to be as helpful as may initially be
+presumed: there's a great variety of different versions, and significant
+differences just among, e.g., the four documents produced with MiKTeX.
+
 # Development
 
 We have not yet made a decision regarding exactly how the architecture
