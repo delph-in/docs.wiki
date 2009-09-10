@@ -31,9 +31,10 @@ downloaded here:
 The "Producer" fields from circa 3000 documents:
 \[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
 
-This, however, does not appear to be as helpful as may initially be
-presumed: there's a great variety of different versions, and significant
-differences just among, e.g., the four documents produced with MiKTeX.
+What primarily becomes clear from a rough survey of the metadata is that
+it is not necessarily all that helpful. There's a great variety of
+different versions, and significant differences just among, e.g., the
+four documents produced with MiKTeX.
 
 # Development
 
