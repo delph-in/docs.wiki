@@ -26,3 +26,23 @@ need a simple tool to inspect PDF meta information and extract relevant
 parameters. It is possible that some of the text extraction tools for
 PDF (see the [NoraExtraction](NoraExtraction) page) can be put to use in
 this task too.
+
+# Preliminary Notes
+
+A report on observations in the extraction of PDF documents can be
+downloaded here:
+\[<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>\]
+
+# Metadata Survey
+
+"Producer/Creator" fields from circa 3056 documents:
+\[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
+
+grep -i word metadata-sort1.txt \| wc -l    yields 1784 entries where
+Word was involved in some way. The occurrences of "tex" work out to 259.
+
+A rough survey of this metadata was not obviously helpful. There's a
+great variety of different versions, and significant differences just
+among, e.g., the four documents produced with MiKTeX -- the great
+versatility of TeX may actually work against us, and the large
+percentage of documents from Word may actually make things easier.
