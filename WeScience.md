@@ -25,7 +25,7 @@ collaboration between the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\], the \[<http://lingo.stanford.edu/> Center for the Study of
 Language and Information\], the \[<http://www.dfki.de/lt> German
-Research Center in AI\], and \[<http://www.coli.uni-saarland.de>
+Research Center for AI\], and \[<http://www.coli.uni-saarland.de>
 Saarland University\], with partial funding from the University of Oslo,
 the \[<http://www.ub.uit.no/wiki/openaccess/index.php/NORA> Norwegian
 Open Research Archives\], and the \[<http://www.notur.no> Norwegian
