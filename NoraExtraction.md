@@ -20,22 +20,6 @@ DELPH-IN Summit; please see the
 \[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
 notes\] for details.
 
-# Preliminary Notes
-
-A report on observations in the extraction of PDF documents can be
-downloaded here:
-\[<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>\]
-
-# Metadata Survey
-
-The "Producer/Creator" fields from circa 3000 documents:
-\[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
-
-What primarily becomes clear from a rough survey of this metadata is
-that it is not necessarily all that helpful. There's a great variety of
-different versions, and significant differences just among, e.g., the
-four documents produced with MiKTeX.
-
 # Development
 
 We have not yet made a decision regarding exactly how the architecture
