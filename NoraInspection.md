@@ -46,3 +46,14 @@ great variety of different versions, and significant differences just
 among, e.g., the four documents produced with MiKTeX -- the great
 versatility of TeX may actually work against us, and the large
 percentage of documents from Word may actually make things easier.
+
+# Pathological Documents
+
+Documents that are impaired or unreadable due to unconventional font
+encoding:
+
+-   \#70059 (Bendiksen 2008) - TeX, AFPL Ghostscript 6.50
+-   \#78191 (Ulvestad 2008) - GPL Ghostscript SVN PRE-RELEASE 8.61
+
+In both of these cases, other documents with an identical creator field
+did not have these problems.
