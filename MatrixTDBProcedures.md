@@ -104,6 +104,39 @@ the database. To do so:
     will need to add permutes and run specific filters and the language
     type, which you will need to add permutes run specific filters
 
+### Add Permutes
+
+At this point you will have imported a profile with its harvester
+strings. But a harvester string just yields to potentially millions of
+other possible strings with the same semantics. Specifically, each
+harvester string gives rise to seed strings which are then permuted and
+added to the database as string to be run through specific filters.
+(Earlier versions of MatrixTDB added all permutations which were run
+through universal filters and then specific filters, but more recently
+only those string/semantic tag combos that pass all universal filters
+are being added to the database.) Seed strings are stored in a canonical
+form: words in alphabetic order followed by prefixes in alphabetic order
+followed by suffixes in alphabetic order. Permutations are then every
+possible permutation of the words with every possible permutation of
+prefixes and suffixes on every word in every one of those permutations.
+Seed strings are generated from harvester strings by the stringmods in
+stringmod.py. Here is how to generate all the permutations for an
+imported original source profile:
+
+-   Make sure stringmods is updated to meet your needs (optional)
+-   Create a condor file. A template is in the repository named
+    addPerms.cmd
+    -   change ospID to be the ID of the source profile you want to
+        create permutes for
+    -   change username to be your username to the MatrixTDB database
+    -   change password to be your password to the MatrixTDB database
+-   Submit your command file to condor with the following line:
+    -   $ condor\_submit addPerms.cmd
+-   The process may take many hours depending on how many strings you
+    have and how long they are. Two ways to monitor the progress are to
+    check the count of records in the result table or to check the
+    .warning file from time to time.
+
 ## Definitions
 
 ## Old Stuff
