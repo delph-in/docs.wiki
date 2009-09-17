@@ -219,6 +219,158 @@ through filters. Here's how:
     \[profilename\]gold. The gold version should be processed in
     \[incr\_tsdb()\] and used as the gold standard
 
+### Evaluate A Generated Profile In \[incr\_tsdb()\]
+
+-   Start LKB and load the grammar that corresponds to the language type
+    you generated the profile for
+
+-   Start \[incr\_tsdb()\] and set the dbroot to the directory where you
+    generate the profile
+
+-   Process all the items in the gold profile to create the gold
+    standard
+
+-   Set the gold profile to be the gold standard
+
+-   Set readings and mrs to be the things compared in the intersection
+
+-   Select the non-gold profile you are evaluating.
+
+-   Run Compare-&gt;Detail.
+
+-   If MatrixTDB output is good, the only differences you see should be
+    that items with -1 readings in the gold should have 0 readings in
+    MatrixTDB.
+
+-   You can remove readings from the intersection and if MatrixTDB is
+    right there will be no differences in Compare-&gt;Detail.
+
+### Write A Stringmod
+
+In stringmod.py, the subclasses of the [StringMod](/StringMod) class
+define ways in which a harvester string can be modified to create a seed
+string. All the stringmod instantiations that are applied to harvester
+strings are defined in the string\_mods list near the end of the file.
+To create a new stringmod, you need to instantiate a new
+[StringMod](/StringMod) subclass and put it in that string\_mods list.
+Note that every possible combination of the string\_mods list is run to
+create seeds from harvester strings. For example, there is a mod that
+adds the word p-nom and another that adds the word p-acc. If these were
+the only two modifications, each harvester string would result in four
+seed strings: one with p-nom, one with p-acc, one with both, and one
+with neither.)
+
+To create a new instance of a [StringMod](/StringMod) subclass, you need
+to determine the subclass to instantiate as well as how to set the
+member values. Here is an overview of the subclasses:
+
+[StringModAddWord](/StringModAddWord) - adds a word to the string
+[StringModAddAff](/StringModAddAff) - adds an affix to the string (both
+as a prefix and in another string as an affix)
+[StringModDropWord](/StringModDropWord) - removes a word from a string
+if present [StringModChangeWord](/StringModChangeWord) - changes a word
+in a string to another word. Not currently used.
+
+Once you've chosen the subclass to instantiate, call its constructor in
+the string\_mods list, settings its arguments as appropriate:
+mrs\_id\_list - a list of mrs\_tags to which this stringmod applies.
+Common groupings of these tags are defined in g.py. word1 - for
+[AddWord](/AddWord), [AddAff](/AddAff), or [DropWord](/DropWord), this
+is the word to add, the affix to add, or the word to drop. For
+[ChangeWord](/ChangeWord) it is the word to change. word2 - for
+[ChangeWord](/ChangeWord) only, this is the word to replace word1 with
+
+### Write A Filter
+
+When you write a filter, first consider whether it is a universal filter
+or a specific filter. A universal filter is something that can rule out
+a string regardless of language type. A specific filter is something
+that can rule out a string but is dependent on language type. For
+example, ruling out any sentence where the subject or object follows the
+verb in an sov language type.
+
+To create a new filter, you need to create a new instance of a Filter
+subclass in either u\_filters.filter\_list or s\_filters.filter\_list.
+
+To create a new instance of a Filter subclass, you need to determine the
+subclass to instantiate as well as how to set the member values. Here is
+an overview of the subclasses and how they interact with their re1 and
+re2 regular expression members. These classes are defined in filters.py:
+[FalseFilter](/FalseFilter) - always returns fail
+[MatchFilter](/MatchFilter) - passes strings that contain re1, fails all
+others [NotMatchFilter](/NotMatchFilter) - fails strings that contain
+re1, passes all others [IfFilter](/IfFilter) - fails strings that
+contain re1 but not re2, passes all others [IfNotFilter](/IfNotFilter) -
+fails strings that contain both re1 and re2, passes all others
+[OrFilter](/OrFilter) - passes strings that contain either re1, re2, or
+both, fails all others other existing subclasses have been deprecated
+due to redundancies and should not be used, though more may be created
+later
+
+After setting the Filter subclass and the regular expression members re1
+and re2, if appropriate, set the other members of the Filter:
+
+name - Just make sure it's unique among all filters
+
+mrs\_id\_list - This is a list of the mrs tags that this filter should
+apply to. For example, a filter that ensures that neg appears as a
+prefix or a suffix if inflectional negation is obligatroy would only
+apply to sentences with negative semantics. You can either create your
+own list of strings that are mrs tags or use one of the many lists
+created in g.py.
+
+comment - Describe what the Filter does
+
+fv - Only relevant to specific filters. The 'fv' stands for
+'feature/value' and this is a formatted list of features and values that
+have to be set in a language type for a filter to be relevant to that
+language type. It has many aspects to it:
+
+-   length - The list can either be of length one or three or more. If
+    it is of length one it should be one feature/value pair. If it is of
+    length three or more, its first element must be 'and' or 'or' and
+    the later elements must be feature/value pairs or lists that must be
+    formatted in the same ways that a root fv list must be.
+-   feature/value pairs - With its combination of ands, ors, and
+    feature/value pairs encapsulated in lists, the fv list corresponds
+    to a set of feature/value pairs that must be present for a filter to
+    apply. The feature value pairs are encoded as strings in the form
+    'feature:value'. For example, the fv list \['or',
+    'word-order:svo','word-order:sov','word-order:vso'\] means that the
+    filter applies if the word-order feature in the language type is set
+    to svo, sov, or vso.
+-   features with no value - Sometimes a feature/value pair appears with
+    no value listed. In these cases, this is interpreted as meaning that
+    that feature must not be set to any value. For example, the fv list
+    \['or', 'q-inv:', 'q-inv-verb:main'\] means that the filter applies
+    if either the q-inv-verb feature is set to main or the q-inv feature
+    is absent in the choices file
+-   regex matches - With iterator features now in choices files, writing
+    filters becomes more complicated because the developer cannot rely
+    on a given feature being named in a particular way. For example, we
+    never know what number the slot for negation will be placed in. To
+    address this, filters now also apply if the feature/value pairs is a
+    regular expression match with the choices file/language type. For
+    example the feature/value pair
+    verb-slot\[1-9\]\_morph\[1-9\]\_feat\[1-9\]\_name:negation would
+    apply if any feature whose name matches the range-filled regular
+    expression before the colon has a value of negation
+    -   groups and backreferences - The regex matches go further.
+        Sometimes it's not enough just to match one feature to a regex
+        but we want to be sure that there are corresponding features
+        that work together to ensure a certain phenomenon. To this end
+        the system also recognizes groups and backreferences with a
+        given filter. Groups are indicated by sets of parentheses in
+        regular expressions and backreferences are escaped integers
+        where the integer refers to the groups in the order they appear,
+        beginning at 1. For example, in the fv list \['and',
+        'verb-slot(\[1-9\])\_morph\[1-9\]\_feat\[1-9\]\_name:negation',
+        'verb-slot\\\\1\_order:before'\], the backreference \\\\1
+        matches when the number that actually appears there matches the
+        number that actually appears after verb-slot in the prior
+        feature. This fv list means that the filter applies when there
+        is morphological negation that comes before the verb.
+
 ## Definitions
 
 ## Old Stuff
