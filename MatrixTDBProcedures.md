@@ -2,6 +2,37 @@ MatrixTDB is the regression test facility for the Grammar Matrix and the
 Matrix customization system. It allows us to create gold standard tsdb++
 profiles on demand for language types defined in choices files.
 
+==High Level Overview== There are three main things you might want to do
+with MatrixTDB: put data in or get data out. Add new strings, add a
+language type, extract a profile for a language type. These three
+high-level tasks break down into smaller sub-tasks. The breakdown into
+sub-tasks is displayed here, while the Detailed Processes section of
+this page breaks each of those down into smaller tasks.
+
+===Adding New Strings Breakdown===
+
+-   Create a source profile
+-   Import the source profile
+-   Add permutes
+-   Run specific filters
+
+===Adding A Language Type Breakdown===
+
+-   (Actually this just breaks down to one sub-task: adding a language
+    type
+
+===Extracting a Profile Breakdown===
+
+-   Import the language type
+-   Generate a profile
+
+==Detailed Processes== This section describes step-by-step instructions
+on how to perform various tasks and sub-tasks with MatrixTDB.
+
+==Definitions==
+
+==Old Stuff==
+
 Matrix developers should update MatrixTDB as follows:
 
 -   Determine the harvester strings you'll need to illustrate your
