@@ -42,12 +42,16 @@ restored if what you do doesn't go the way you want. To do this:
 
 -   Run the following command:
     -   $ mysqldump -h capuchin.ling.washington.u -u username -p
-        --result-file=resultfile dbname where the arguments are as
-        folows:
-        -   username - your username for the database resultfile - the
-            name of the file you want to dump the backup to. dbname -
-            the name of the database on capuchin to backup. Currently
-            MatrixTDB2 is the database we are using.
+        --result-file=resultfile dbname
+
+    <!-- -->
+
+    -   The arguments are as folows:
+        -   username - your username for the database
+        -   resultfile - the name of the file you want to dump the
+            backup to.
+        -   dbname - the name of the database on capuchin to backup.
+            Currently MatrixTDB2 is the database we are using.
 
 Note: This won't actually back up the data per se, but it will create a
 (very large) file full of SQL statements that can be used to restore the
@@ -59,8 +63,12 @@ If you want to revert the database to a previous point:
 
 -   Log in to the database
 -   Issue the following command:
-    -   mysql&gt; source filename where filename is the name of the file
-        with the dump you want to revert to.
+    -   mysql&gt; source filename
+
+    <!-- -->
+
+    -   where filename is the name of the file with the dump you want to
+        revert to.
 
 ### Create A Source Profile
 
@@ -85,12 +93,17 @@ the database. To do so:
     line preceded by its mrs tag and a '@' E.g., wo1@n1 iv
 -   Run the following command:
     -   $ python import\_from\_itsdb.py itsdbDir harvMrsFilename
-        choicesFilename where the arguments are as follows: itsdbDir -
-        the absolute directory of your \[incr\_tsdb()\] directory. Be
-        sure to end it in a '/' harvMrsFilename - the name of the file
-        you created above with mrs tags and harvester strings
-        choicesFilename - the choices file of the grammar you used to
-        create the profile
+        choicesFilename
+
+    <!-- -->
+
+    -   The arguments are as follows:
+        -   itsdbDir - the absolute directory of your \[incr\_tsdb()\]
+            directory. Be sure to end it in a '/'
+        -   harvMrsFilename - the name of the file you created above
+            with mrs tags and harvester strings
+        -   choicesFilename - the choices file of the grammar you used
+            to create the profile
 -   The system will prompt for a username and password to the database
 -   The system may ask you if the tags you're adding really are new or
     if you want to replace the existing tags with the new semantics you
