@@ -375,12 +375,19 @@ language type. It has many aspects to it:
 
 item - Almost always used to mean a string representing a sentence.
 Sometimes used specifically to mean the item file in a profile or its
-MatrixTDB table counterpart, item\_tsdb. item/parse/result - A phrase
-used to mean a pairing of a sentence and meaning profile - Refers to a
-\[incr\_tsdb()\] profile result - Has two meanings. The first relates to
-the result file in a \[incr\_tsdb()\] profile and means the string/mrs
-pair that is a sentence and its meaning. The second meaning is the
-answer received (e.g., pass, fail) of running the first definition of a
-result through a filter. source profile - Specifically refers to a
-profile that was created by processing a list of items in order to get
-the mrs semantics into MatrixTDB
+MatrixTDB table counterpart, item\_tsdb.
+
+item/parse/result - A phrase used to mean a pairing of a sentence and
+meaning
+
+profile - Refers to a \[incr\_tsdb()\] profile
+
+result - Has two meanings. The first relates to the result file in a
+\[incr\_tsdb()\] profile and means the string/mrs pair that is a
+sentence and its meaning. The second meaning is the answer received
+(e.g., pass, fail) of running the first definition of a result through a
+filter.
+
+source profile - Specifically refers to a profile that was created by
+processing a list of items in order to get the mrs semantics into
+MatrixTDB
