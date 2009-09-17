@@ -12,7 +12,7 @@ Some things we have started documenting:
 
 -   \["MatrixTDBProcedures"\]
 
--   \["MatrixTDBTables"\]
+-   \["MatrixTDB2Tables"\]
 
 -   \["matrixdef File Syntax"\]
 
