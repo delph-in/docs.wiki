@@ -31,3 +31,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   Tools for automatically efficiently running LOGON to create
         appropriate MRSs: source language, transfer, target language,
         variational.
+
+-   \[wiki:[LkbLtdb](LkbLtdb) Lexical Type Database\]
+
+    -   A web interface for grammars made with the LKB that allows easy
+        access to inline documentation and minimal corpus search.
