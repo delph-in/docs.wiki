@@ -57,17 +57,52 @@ database to its state at the time of the dump.
 
 If you want to revert the database to a previous point:
 
--   log in to the database
--   issue the following command:
+-   Log in to the database
+-   Issue the following command:
     -   mysql&gt; source filename where filename is the name of the file
         with the dump you want to revert to.
 
-=== Add New Harvester Strings ===
+### Create A Source Profile
 
--   Create a source profile
+Source profiles (sometimes also called 'original source profiles') are
+what are used to bring the big, hairy mrs semantics into the database.
+To create one:
 
-\- Import the source profile - Add permutes of the harvester string in
-that source profile - Run specific filters on those permutes
+-   Create a flat file with one harvester string per line
+-   Start LKB and load the grammar you want to use to create the mrs
+    semantics to import
+-   Start \[incr\_tsdb()\] and process all the items in that file
+
+### Import A Source Profile
+
+Source profiles (sometimes also called 'original source profiles') are
+what are used to bring the big, hairy mrs semantics into the database.
+When you have a \[incr\_tsdb()\] profile that was created by processing
+a flat file of items you can use that to import a source profile into
+the database. To do so:
+
+-   Create a file that has each harvester string in your profile on a
+    line preceded by its mrs tag and a '@' E.g., wo1@n1 iv
+-   Run the following command:
+    -   $ python import\_from\_itsdb.py itsdbDir harvMrsFilename
+        choicesFilename where the arguments are as follows: itsdbDir -
+        the absolute directory of your \[incr\_tsdb()\] directory. Be
+        sure to end it in a '/' harvMrsFilename - the name of the file
+        you created above with mrs tags and harvester strings
+        choicesFilename - the choices file of the grammar you used to
+        create the profile
+-   The system will prompt for a username and password to the database
+-   The system may ask you if the tags you're adding really are new or
+    if you want to replace the existing tags with the new semantics you
+    are importing. Answer appropriately. If the system indicates you are
+    changing some semantics, make sure that is what you want to do.
+-   The system will also ask you for a description of the source
+    profile. It can be up to 1000 characters.
+-   The system will import the profile and, if the choices file you used
+    represents a language type not already in the database, will create
+    a language type for that, too. It will return the osp\_id which you
+    will need to add permutes and run specific filters and the language
+    type, which you will need to add permutes run specific filters
 
 ## Definitions
 
