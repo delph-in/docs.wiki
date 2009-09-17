@@ -27,11 +27,47 @@ down into smaller tasks.
 
 -   Import the language type
 -   Generate a profile
+-   Evaluate the profile using \[incr\_tsdb()\]
 
 ## Detailed Processes
 
 This section describes step-by-step instructions on how to perform
 various tasks and sub-tasks with MatrixTDB.
+
+### Database Dump
+
+If you're not sure of the effect of what you are about to do, you may
+want to make a dump of the database so that the data can be quickly
+restored if what you do doesn't go the way you want. To do this:
+
+-   Run the following command:
+    -   $ mysqldump -h capuchin.ling.washington.u -u username -p
+        --result-file=resultfile dbname where the arguments are as
+        folows:
+        -   username - your username for the database resultfile - the
+            name of the file you want to dump the backup to. dbname -
+            the name of the database on capuchin to backup. Currently
+            MatrixTDB2 is the database we are using.
+
+Note: This won't actually back up the data per se, but it will create a
+(very large) file full of SQL statements that can be used to restore the
+database to its state at the time of the dump.
+
+### Restore From Database Dump
+
+If you want to revert the database to a previous point:
+
+-   log in to the database
+-   issue the following command:
+    -   mysql&gt; source filename where filename is the name of the file
+        with the dump you want to revert to.
+
+=== Add New Harvester Strings ===
+
+-   Create a source profile
+
+\- Import the source profile - Add permutes of the harvester string in
+that source profile - Run specific filters on those permutes
 
 ## Definitions
 
