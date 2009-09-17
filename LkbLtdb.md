@@ -59,8 +59,8 @@ stage.
 ## Installation
 
 Currently the Lexical Type Database is distributed with the
-\[wiki:[LkbTop](LkbTop) LKB\], in lkb/src/ltdb. There is a README file
-that describes how to build the database. In summary:
+\[wiki:[LkbTop](LkbTop) LKB\], in lkb/ltdb. There is a README file that
+describes how to build the database. In summary:
 
     ./make-ltdb.bash --grm GRAMMAR
 
