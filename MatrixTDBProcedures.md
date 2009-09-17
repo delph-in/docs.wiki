@@ -150,6 +150,75 @@ imported original source profile:
     check the count of records in the result table or to check the
     .warning file from time to time.
 
+### Run Specific Filters
+
+At this point you will have inserted every permutation that passes all
+universal filters for your source profile into the item\_tsdb, parse,
+and result tables. At this point we need to record how the string/mrs
+combos fare when run through specific filters so that we can generate
+profiles for language types based on the the results of those runs
+through filters. Here's how:
+
+-   Make sure s\_filters.py has the filters in it specific to the
+    phenomena you are concerned with (optional)
+-   Create a condor file. A template is in the repository named
+    runSFltrs.cmd
+    -   change ospID to be the ID of the source profile you want to
+        create permutes for
+    -   change username to be your username to the MatrixTDB database
+    -   change password to be your password to the MatrixTDB database
+-   Submit your command file to condor with the following line:
+    -   $ condor\_submit runSFltrs.cmd
+-   The process may take a few hours depending on how many permutations
+    passed all universal filters in this OSP. Two ways to monitor the
+    progress are to check the count of records in the res\_sfltr table
+    or to check the .warning file from time to time.
+
+### Import A Language Type
+
+-   Create a choices file from the customization system
+-   Run the following command:
+    -   $ python sql\_lg\_type.py filename
+
+    <!-- -->
+
+    -   where filename is the full path and filename of the choices file
+        you downloaded
+-   You will be prompted for the username and password to the database.
+-   If the language type already exists, it will return its ID.
+-   If the language type does not already exist, the system will ask if
+    the language type is randomly created or purpose-built. Answer r or
+    p as appropriate. Unless you're just testing phenomena coverage of
+    MatrixTDB itself, yours is probably purpose-built.
+-   The system will prompt you for a short comment describing your
+    language type. You can enter the name of the language or the
+    phenomena you're testing (e.g., v-final), or whatever you feel is
+    appropriate
+-   The system will then create a language type in the database and give
+    you an lt\_id (language type ID) that you can use to generate a
+    \[incr\_tsdb()\] profile for validation
+
+### Generate A Profile
+
+-   Make sure you have a language type ID that you want to generate the
+    profile for. You can get the ID by querying the lt table or by
+    importing a language type(see: HOW TO IMPORT A LANGUAGE TYPE)
+-   Run the following command:
+    -   $ python generate\_s\_profile.py lt\_id dbroot profilename
+
+    <!-- -->
+
+    -   where the three arguments are:
+        -   lt\_id - the language type ID you are generating the profile
+            for
+        -   dbroot - the absolute path where you want the profile
+            created
+        -   profilename - the name of the profile to create
+-   You will be prompted for the username and password to the database.
+-   The system will generate two profiles in dbroot: \[profilename\] and
+    \[profilename\]gold. The gold version should be processed in
+    \[incr\_tsdb()\] and used as the gold standard
+
 ## Definitions
 
 ## Old Stuff
