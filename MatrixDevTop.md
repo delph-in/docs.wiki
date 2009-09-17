@@ -10,9 +10,10 @@ Some things we have started documenting:
 
 -   \["4-16 Meeting Notes"\]
 
--   \["MatrixTDBProcedures"\]
+-   \["MatrixTDBProcedures"\] (Current as of Sept 2009, for MatrixTDB2)
 
--   \["MatrixTDB2Tables"\]
+-   \["MatrixTDB2Tables"\] (2009 version switched to MatrixTDB2 from
+    MatrixTDB)
 
 -   \["matrixdef File Syntax"\]
 
