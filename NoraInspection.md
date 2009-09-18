@@ -52,8 +52,38 @@ percentage of documents from Word may actually make things easier.
 Documents that are impaired or unreadable due to unconventional font
 encoding:
 
+-   \#67495 (Svendsen 2007) - GPL Ghostscript 8.54 (very curious
+    gibberish, mixing two styles)
 -   \#70059 (Bendiksen 2008) - TeX, AFPL Ghostscript 6.50
 -   \#78191 (Ulvestad 2008) - GPL Ghostscript SVN PRE-RELEASE 8.61
+-   \#78892 (Hanssen 2008) - (Unknown), AFPL Ghostscript 8.51
+-   \#86557 (Brændshøi 2008) - TeX, pdfTeX-1.40.3
 
-In both of these cases, other documents with an identical creator field
-did not have these problems.
+Ghostscript documents which only feature unconverted glyphs on their
+front pages:
+
+-   \#65770 (Thoresen 2007) - "x1x14x2x24x14x9x5x11x26x27x13x14x2x4x2x8"
+
+-   \#74555 (Furuheim & Aasen 2008) - "x27x18x24x19x24x25x17x28x10
+    x22x24x21x19x26x10x24x21"
+
+-   \#79895 (Pedersen 2008) - "D4CPCRCZCTD8 CPD2CPD0DDDECTD6
+    [D3D2](/D3D2) CPD2"
+
+In these cases, other documents with an identical creator field did not
+have these problems.
+
+Spacing issues:
+
+-   \#88173 (Lungo 2008) - Every space is replaced by the string "g561".
+    The producer is Acrobat Distiller 8.1.0.
+-   \#79764 (Berg 2008) - Newline appears after most characters,
+    resulting in an extremely vertical document.
+
+Blank/unconverted documents:
+
+-   \#79631 (Huse 2008) - TeX, GPL Ghostscript SVN PRE-RELEASE 8.61
+-   \#82351 (blomskold?) - LaTeX with hyperref package, pdfTeX-1.40.3
+
+For a comprehensive list, observe the last screenful of
+ls -lS /logon/scratch/johanbev/raw-output/  
