@@ -50,8 +50,6 @@ percentage of documents from Word may actually make things easier.
 
 # Pathological Documents
 
-(ID numbers follow DUO
-
 Documents that are impaired or unreadable due to unconventional font
 encoding:
 
