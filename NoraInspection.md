@@ -109,3 +109,33 @@ Blank/unconverted documents:
 
 For a more comprehensive list, observe the last screenfuls of
 ls -lS /logon/scratch/johanbev/raw-output/  
+
+# Breakdown of naive scrape 17/9
+
+Not looking too bad. Of our \~9000 pdfs, only 205 *failed* to be
+extracted. Here *fail* means our current pipeline had to exit with an
+error for some reason. There is still many files with a lot of
+extraction artifacts.
+
+## Table of errors encountered
+
+|         |                               |
+|---------|-------------------------------|
+| **Num** | **Error**                     |
+| 72      | [BouncyCastle](/BouncyCastle) |
+| 12      | No versioninfo                |
+| 111     | WrappedIO                     |
+| 10      | Misc                          |
+
+The [BouncyCastle](/BouncyCastle) error is caused by a missing jar-file
+which is related to encryption. This jar could probably be integrated
+before next scrape.
+
+WrappedIO looks like problems with non-conforming pdfs. Much more on
+this on next scrape.
+
+There are still some number of misc. errors most with either zipping or
+encodings.
+
+**Results are available at /logon/scratch/johanbev/raw-output with log
+at /logon/scratch/johanbev/errors.log**
