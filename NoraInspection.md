@@ -39,7 +39,8 @@ downloaded here:
 \[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
 
 grep -i word metadata-sort1.txt \| wc -l    yields 1784 entries where
-Word was involved in some way. The occurrences of "tex" work out to 259.
+Word was involved in some way. The occurrences of "tex" work out to 259,
+"ghostscript" to 557.
 
 A rough survey of this metadata was not obviously helpful. There's a
 great variety of different versions, and significant differences just
