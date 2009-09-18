@@ -70,8 +70,11 @@ front pages:
 -   \#79895 (Pedersen 2008) - "D4CPCRCZCTD8 CPD2CPD0DDDECTD6
     [D3D2](/D3D2) CPD2"
 
-In these cases, other documents with an identical creator field did not
-have these problems.
+-   \#61749 (Johansen 2007) - Actual control characters. PScript5.dll
+    Version 5.2.2, GNU Ghostscript 7.06
+
+In all these cases, other documents with an identical Creator field did
+not suffer similar problems.
 
 Spacing issues:
 
@@ -85,5 +88,5 @@ Blank/unconverted documents:
 -   \#79631 (Huse 2008) - TeX, GPL Ghostscript SVN PRE-RELEASE 8.61
 -   \#82351 (blomskold?) - LaTeX with hyperref package, pdfTeX-1.40.3
 
-For a comprehensive list, observe the last screenful of
+For a more comprehensive list, observe the last screenfuls of
 ls -lS /logon/scratch/johanbev/raw-output/  
