@@ -155,7 +155,7 @@ as follows:
 | .docm  | 1   | .tex  | 3   |
 | .rtf   | 8   | .ps   | 1   |
 | .odt   | 2   | .wmv  | 1   |
-| (none) | 8   | .     |     |
+| (none) | 8   |       |     |
 
 A quick comparison of grep -v bouncycastle errors.log with non-pdfs
 indicates that these are largely the very files that cause
@@ -163,3 +163,8 @@ WrappedIOException.
 
 (HTML files sometimes cause versioninfo errors, sometimes
 WrappedIOException.)
+
+The only non-.pdf files that do not come out with a filesize of 0 are
+18821, 16425, 15446, 16511, 1250, 8995, 10685 — these are seven out of
+the eight files that did not originally have a filename extension; the
+eighth, 22431, is reported to be an Office document by file(1).
