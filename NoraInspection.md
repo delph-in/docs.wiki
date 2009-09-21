@@ -143,8 +143,8 @@ at /logon/scratch/johanbev/errors.log**
 ## Non-PDF files in the corpus
 
 The 111 errors above are not surprising considering
- grep -iv '\\.pdf$' links.txt  reveals 103 files which did not
-originally have a .pdf extension. (Full listing in
+ grep -iv '\\.pdf$' links.txt  reveals 103 files did not originally have
+a .pdf extension. (Full listing in
 \[<http://heim.ifi.uio.no/olasba/nora/non-pdfs.txt>\]) These break down
 as follows:
 
