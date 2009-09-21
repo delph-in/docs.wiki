@@ -38,8 +38,8 @@ downloaded here:
 "Producer/Creator" fields from circa 3056 documents:
 \[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
 
-grep -i word metadata-sort1.txt \| wc -l    yields 1784 entries where
-Word was involved in some way. The occurrences of "tex" work out to 259,
+grep -i word metadata-sort1.txt \| wc -l  yields 1784 entries where Word
+was involved in some way. The occurrences of "tex" work out to 259,
 "ghostscript" to 557.
 
 A rough survey of this metadata was not obviously helpful. There's a
@@ -139,3 +139,26 @@ encodings.
 
 **Results are available at /logon/scratch/johanbev/raw-output with log
 at /logon/scratch/johanbev/errors.log**
+
+## Non-PDF files in the corpus
+
+The 111 errors above are not surprising considering
+ grep -iv '\\.pdf$' links.txt  reveals 103 files which did not
+originally have a .pdf extension. (Full listing in
+\[<http://heim.ifi.uio.no/olasba/nora/non-pdfs.txt>\]) These break down
+as follows:
+
+|       |     |        |     |
+|-------|-----|--------|-----|
+| .zip  | 8   | .html  | 5   |
+| .doc  | 75  | .htm   | 1   |
+| .docm | 1   | .tex   | 3   |
+| .rtf  | 8   | .ps    | 1   |
+| .odt  | 2   | (none) | 8   |
+
+A quick comparison of grep -v bouncycastle errors.log with non-pdfs
+indicates that these are largely the very files that cause
+WrappedIOException.
+
+(HTML files sometimes cause versioninfo errors, sometimes
+WrappedIOException.)
