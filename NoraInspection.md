@@ -168,3 +168,26 @@ The only non-.pdf files that do not come out with a filesize of 0 are
 18821, 16425, 15446, 16511, 1250, 8995, 10685 — these are seven out of
 the eight files that did not originally have any extension. The eighth,
 22431, is apparently a Word document.
+
+# Breakdown of new scrape 21/9
+
+*more to follow*
+
+We now have a paralellized scraper which speed thins up quite a bit
+(8x). There are now 135 failed documents. Considering 103 of these
+actually are not PDFs this is not bad at all.
+[BouncyCastle](/BouncyCastle) is now integrated into our stack so we can
+decrypt the 72 encrypted pdfs from our 17/9 scrape. 71 of those did
+decyrpt with the empty key "", ie. only one was properly encrypted. We
+now need to decide if we are entitled to decrypt documents (even with
+the empty key).
+
+There are still 32 pdfs which failed to extract. PDFBox was able to
+extract metadata from 8 of these files. A detailed file of this will be
+made available at \~johanbev/wescience0/metadata-scrape2.txt .
+
+**These 40 files are suspicious and should be further investigated**
+
+These files generated errors, and are not present in Olas not-a-pdf
+list, \~johanbev/wescience0/suspicious. On a quick glance , most of
+these look like nonconforming pdfs.
