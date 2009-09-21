@@ -148,13 +148,14 @@ originally have a .pdf extension. (Full listing in
 \[<http://heim.ifi.uio.no/olasba/nora/non-pdfs.txt>\]) These break down
 as follows:
 
-|       |     |        |     |
-|-------|-----|--------|-----|
-| .zip  | 8   | .html  | 5   |
-| .doc  | 65  | .htm   | 1   |
-| .docm | 1   | .tex   | 3   |
-| .rtf  | 8   | .ps    | 1   |
-| .odt  | 2   | (none) | 8   |
+|        |     |       |     |
+|--------|-----|-------|-----|
+| .zip   | 8   | .html | 5   |
+| .doc   | 65  | .htm  | 1   |
+| .docm  | 1   | .tex  | 3   |
+| .rtf   | 8   | .ps   | 1   |
+| .odt   | 2   | .wmv  | 1   |
+| (none) | 8   | .     |     |
 
 A quick comparison of grep -v bouncycastle errors.log with non-pdfs
 indicates that these are largely the very files that cause
