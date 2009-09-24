@@ -20,20 +20,141 @@ DELPH-IN Summit; please see the
 \[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
 notes\] for details.
 
-# Development
+# Report on the first scrapes
 
-We have not yet made a decision regarding exactly how the architecture
-of the various parts will be. I am currently setting up a Eclipse
-Workspace on this for ease of editing. I suggest using git to keep track
-of said workspace. Git is an advanced(used for linux-kernel and others)
-but also very lightweight source control man. I am currently setting it
-up om my workspace for (at least) personal use, but others are welcome
-to give it a go.
+We have currently made two tools: A [TextGrabber](/TextGrabber) which
+will setup PDFBox for extraction and start it. This method is *naive* in
+the sense that no differentation is made on the pdfs and it does not do
+any parameter setting.
 
-Say git clone \~johanbev/wescience0 at the ifi-linux to get the current
-branch. See
-\[<http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html>\]
-for a short and good tutorial on git. Johanbev can then manually pull
-changes off of other devs repositories. Later on we also plan to allow
-git push (similar to svn check-in) but one of us has to learn
-xfs-acl-lists or make a group of nora ppl.
+We have also made an automated pipeline,
+[DirTreeWalker](/DirTreeWalker), which uses our
+[TextGrabber](/TextGrabber). It will extract all the pdfs in a given
+directory and make textfiles in another. This is paralellized to make
+use of more cores if they are available. This also do data gathering on
+any errors encountered during scraping.
+
+The source code and docs for these projects are available at
+\~johanbev/wescience0/ on login.ifi. The files are readable for
+everyone, but one could also do 'git clone \~johanbev/wescience0/' to
+get just the src. Please contact johanbev or tobiasvl if you have
+trouble setting up the build/run environment on your machine.
+
+## Results of scrapes
+
+We have deployed our stack to ps.titan. Everything is available at
+\~johanbev/wescince0/TextGrabber, including all the different jars (java
+libraries) we need to run pdfbox etc. We have also deployed java 1.6 to
+the same machine. Please observe how envir. variables are set up in
+run.sh which sits in this folder.
+
+Currently a complete scrape takes about 45 minutes on ps.titan.
+Resulting text resides at /logon/scratch/johanbev/raw-output/. We have
+9129 files in /logon/scratch/nora/pdf, however not all of these are
+pdfs, checking reveals that there is at least 120 of these files which
+are not pdfs, but various other formats, see the wiki for more details.
+17 files are also empty. Of the actual pdfs only 15 fail to be extracted
+with our current stack, and of those 15 one is encrypted.
+
+Here is what file has to say about the files in our corpus:
+
+          1 ASCII text
+          9 Bio-Rad .PIC Image File 20517 x 17988, 12589 images in file
+         17 empty
+          5 HTML document text
+          1 ISO-8859 English text
+          2 ISO-8859 text, with CRLF line terminators
+          1 LaTeX 2e document text
+          1 Microsoft ASF
+         67 Microsoft Office Document
+          1 Minix filesystem (big endian),, 65059 zones
+          2 OpenDocument Text
+          2 PDF document, version 1.1
+        400 PDF document, version 1.2
+       1981 PDF document, version 1.3
+       4985 PDF document, version 1.4
+        793 PDF document, version 1.5
+        833 PDF document, version 1.6
+          2 PDF document, version 1.7
+          1 PostScript document text conforming at level 3.0
+          5 Rich Text Format data, version 1,
+          4 Rich Text Format data, version 1, ANSI
+          5 UTF-8 Unicode English text
+          1 UTF-8 Unicode text
+          4 Zip archive data, at least v1.0 to extract
+          5 Zip archive data, at least v2.0 to extract
+
+So our current stack can operate at 99.8% of the proper pdfs in our
+corpus.
+
+However, this number does not reflect the *quality* of the extracted
+text, which could be garbeld in many different ways.
+
+We are currently investigating various tools for automated checking
+extraction quality, ref my mail to the list.
+
+Here is what file has to say about our extracts:
+
+       6066 UTF-8 Unicode English text
+       1632 UTF-8 Unicode text
+        603 data
+        323 ASCII text
+        135 empty
+         86 UTF-8 Unicode C program text
+         82 UTF-8 Unicode Java program text
+         47 UTF-8 Unicode C++ program text
+         37 UTF-8 Unicode English text, with very long lines
+         33 ASCII text, with very long lines
+         19 UTF-8 Unicode text, with very long lines
+         16 ASCII English text
+         14 UTF-8 Unicode mail text
+          4 MED_Song
+          4 character Computer Graphics Metafile
+          3 UTF-8 Unicode news text
+          3 UTF-8 Unicode English text, with CRLF, CR, LF line terminators
+          2 UTF-8 Unicode English text, with CR, LF line terminators
+          2 UTF-8 Unicode C++ program text, with very long lines
+          2 PC bitmap data
+          2 binary Computer Graphics Metafile
+          2 ASCII English text, with very long lines
+          1 UTF-8 Unicode text, with CRLF, CR, LF line terminators
+          1 StuffIt Deluxe Segment (data)
+          1 Squish message area data file (12611 messages)
+          1 Macintosh Application (data)
+          1 'diff' output text
+          1 bzip compressed data, version
+          1 Bio-Rad .PIC Image File 12594 x 8245, 17930 images in file
+          1 ASCII C++ program text, with very long lines
+          1 Apple Old Partition data block size
+
+Most probably files that have been classified as text (minus those with
+long lines) are reasonable.
+
+## List of produced files
+
+These files might have interest to others:
+
+\* /logon/johanbev/wescience0
+
+-   TextGrabber/ The currently deployed version of our grabber.
+-   report1/ Metadata and breakdowns of results
+    -   errors.log Complete log of all 135 files which failed extraction
+        for any reason.
+
+    -   extracted.out Result of running file on all the extracted texts.
+
+    -   extracted.uniq Breakdonw of that result.
+
+    -   non-pdfs.txt Breakdown of files in our corpus which are not
+        pdfs.
+
+    -   pdfs.out Result of running file on all pdfs on the corpus.
+
+    -   pdfs.uniq Breakdown of that result.
+
+    -   suspicious.out Result on running file on *suspicious* files.
+
+\* \~johanbev/wescience0 (at ifi) Root of my current projdir and git
+repo.
+
+-   TextGrabber/ Working set of our grabber.
