@@ -128,7 +128,10 @@ Here is what file has to say about our extracts:
           1 Apple Old Partition data block size
 
 Most probably files that have been classified as text (minus those with
-long lines) are reasonable.
+long lines) are reasonable. Everything else is dobious. Those classified
+as English are probably of usable quality. We should do spot checking on
+these. My guess is that there still could be blocks of gibberish in
+those.
 
 ## List of produced files
 
@@ -158,3 +161,8 @@ These files might have interest to others:
 repo.
 
 -   TextGrabber/ Working set of our grabber.
+
+## Todos with TextGrabber
+
+\* Make proper XML error-reporting and better metadata-grab \* Figure
+out how to reasonably check extract quality.
