@@ -52,9 +52,10 @@ Currently a complete scrape takes about 45 minutes on ps.titan.
 Resulting text resides at /logon/scratch/johanbev/raw-output/. We have
 9129 files in /logon/scratch/nora/pdf, however not all of these are
 pdfs, checking reveals that there is at least 120 of these files which
-are not pdfs, but various other formats, see the wiki for more details.
-17 files are also empty. Of the actual pdfs only 15 fail to be extracted
-with our current stack, and of those 15 one is encrypted.
+are not pdfs, but various other formats; see
+[NoraInspection](NoraInspection) for more details on these files. 17
+files are also empty (0 bytes). A Of the actual pdfs only 15 fail to be
+extracted with our current stack, and of those 15 one is encrypted.
 
 Here is what file has to say about the files in our corpus:
 
@@ -84,7 +85,7 @@ Here is what file has to say about the files in our corpus:
           4 Zip archive data, at least v1.0 to extract
           5 Zip archive data, at least v2.0 to extract
 
-So our current stack can operate at 99.8% of the proper pdfs in our
+So our current stack can operate at 99.8% of the proper PDFs in our
 corpus.
 
 However, this number does not reflect the *quality* of the extracted
@@ -128,7 +129,7 @@ Here is what file has to say about our extracts:
           1 Apple Old Partition data block size
 
 Most probably files that have been classified as text (minus those with
-long lines) are reasonable. Everything else is dobious. Those classified
+long lines) are reasonable. Everything else is dubious. Those classified
 as English are probably of usable quality. We should do spot checking on
 these. My guess is that there still could be blocks of gibberish in
 those.
@@ -137,32 +138,39 @@ those.
 
 These files might have interest to others:
 
-\* /logon/johanbev/wescience0
+-   /logon/johanbev/wescience0/ (on ps)
 
--   TextGrabber/ The currently deployed version of our grabber.
--   report1/ Metadata and breakdowns of results
-    -   errors.log Complete log of all 135 files which failed extraction
-        for any reason.
+    -   TextGrabber/ - The currently deployed version of our grabber.
 
-    -   extracted.out Result of running file on all the extracted texts.
+    -   report1/ - Metadata and breakdowns of results
 
-    -   extracted.uniq Breakdonw of that result.
+        -   errors.log - Complete log of all 135 files which failed
+            extraction for any reason.
 
-    -   non-pdfs.txt Breakdown of files in our corpus which are not
-        pdfs.
+        -   extracted.out - Result of running file on all the extracted
+            texts.
 
-    -   pdfs.out Result of running file on all pdfs on the corpus.
+        -   extracted.uniq - Breakdown of that result.
 
-    -   pdfs.uniq Breakdown of that result.
+        -   non-pdfs.txt - Breakdown of files in our corpus which are
+            not PDFs.
 
-    -   suspicious.out Result on running file on *suspicious* files.
+        -   empty\_pdfs.txt - PDF files in our corpus that are empty (0
+            bytes).
 
-\* \~johanbev/wescience0 (at ifi) Root of my current projdir and git
-repo.
+        -   pdfs.out - Result of running file on all pdfs on the corpus.
 
--   TextGrabber/ Working set of our grabber.
+        -   pdfs.uniq - Breakdown of that result.
+
+        -   suspicious.out - Result on running file on *suspicious*
+            files.
+
+-   \~johanbev/wescience0/ (on login.ifi) - Root of my current projdir
+    and git repo.
+
+    -   TextGrabber/ Working set of our grabber.
 
 ## Todos with TextGrabber
 
-\* Make proper XML error-reporting and better metadata-grab \* Figure
-out how to reasonably check extract quality.
+-   Make proper XML error-reporting and better metadata-grab
+-   Figure out how to reasonably check extract quality
