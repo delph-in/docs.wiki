@@ -2,7 +2,7 @@
 
 Many packages exist for text extraction from PDF, some based on OCR-like
 techniques (primarily for scanned documents), others working as limited
-PDF interpreters, reading out a pure text stream from \`digitally born'
+PDF interpreters, reading out a pure text stream from 'digitally born'
 documents. One of the more widely used packages appears to be Apache
 \[<http://incubator.apache.org/pdfbox/> PDFBox\], which we will evaluate
 as our baseline—parallel to much ongoing work in the international ACL
@@ -36,26 +36,28 @@ any errors encountered during scraping.
 
 The source code and docs for these projects are available at
 \~johanbev/wescience0/ on login.ifi. The files are readable for
-everyone, but one could also do 'git clone \~johanbev/wescience0/' to
-get just the src. Please contact johanbev or tobiasvl if you have
-trouble setting up the build/run environment on your machine.
+everyone, but one could also do git clone \~johanbev/wescience0/ to get
+just the src. Please contact johanbev or tobiasvl if you have trouble
+setting up the build/run environment on your machine.
 
 ## Results of scrapes
 
-We have deployed our stack to ps.titan. Everything is available at
-\~johanbev/wescince0/TextGrabber, including all the different jars (java
-libraries) we need to run pdfbox etc. We have also deployed java 1.6 to
-the same machine. Please observe how envir. variables are set up in
-run.sh which sits in this folder.
+We have deployed our stack on ps.titan. Everything is available at
+\~johanbev/wescience0/TextGrabber, including all the different jars
+(java libraries) we need to run pdfbox etc. We have also deployed java
+1.6 to the same machine. Please observe how environment variables are
+set up in run.sh which sits in this folder.
 
 Currently a complete scrape takes about 45 minutes on ps.titan.
 Resulting text resides at /logon/scratch/johanbev/raw-output/. We have
 9129 files in /logon/scratch/nora/pdf, however not all of these are
-pdfs, checking reveals that there is at least 120 of these files which
-are not pdfs, but various other formats; see
+PDFs; checking reveals that there are at least 120 of these files which
+are not PDFs, but various other formats; see
 [NoraInspection](NoraInspection) for more details on these files. 17
-files are also empty (0 bytes). A Of the actual pdfs only 15 fail to be
-extracted with our current stack, and of those 15 one is encrypted.
+files are also empty (0 bytes).
+
+Of the actual pdfs only 15 fail completely to be extracted with our
+current stack, and of those 15 one is encrypted.
 
 Here is what file has to say about the files in our corpus:
 
@@ -86,13 +88,10 @@ Here is what file has to say about the files in our corpus:
           5 Zip archive data, at least v2.0 to extract
 
 So our current stack can operate at 99.8% of the proper PDFs in our
-corpus.
-
-However, this number does not reflect the *quality* of the extracted
-text, which could be garbeld in many different ways.
-
-We are currently investigating various tools for automated checking
-extraction quality, ref my mail to the list.
+corpus. However, this number does not reflect the *quality* of the
+extracted text, which could be garbled in many different ways. We are
+currently investigating various tools for automated checking extraction
+quality, ref Johan's e-mail to the list.
 
 Here is what file has to say about our extracts:
 
@@ -157,6 +156,9 @@ These files might have interest to others:
 
         -   empty\_pdfs.txt - PDF files in our corpus that are empty (0
             bytes).
+
+        -   files\_with\_errors.txt - Exception stacks on all the
+            remaining 15 files.
 
         -   pdfs.out - Result of running file on all pdfs on the corpus.
 
