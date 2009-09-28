@@ -191,3 +191,21 @@ made available at \~johanbev/wescience0/metadata-scrape2.txt .
 These files generated errors, and are not present in Olas not-a-pdf
 list, \~johanbev/wescience0/suspicious. On a quick glance , most of
 these look like nonconforming pdfs.
+
+# Detecting scanned-in documents
+
+Using a build of pdfBox that has been instructed to signal pagebreaks
+with form feed characters, it's possible to mark documents likely to
+have been scanned in (without copyable text) simply by looking for
+documents that are empty beyond the first page. These are listed in
+\[<http://heim.ifi.uio.no/olasba/nora/scannd-empty.log>\] — 329 files
+are identified, with no false positives.
+
+Additionally, documents can be heuristically identified depending on how
+many short lines (&lt;20 bytes) they contain; listings follow of
+documents with more than
+\[<http://heim.ifi.uio.no/olasba/nora/scannd-0.7.log> 70%\],
+\[<http://heim.ifi.uio.no/olasba/nora/scannd-0.6.log> 60%\] and
+\[<http://heim.ifi.uio.no/olasba/nora/scannd-0.5.log> 50%\] short lines.
+
+Source code in /logon/olasba/bin/detectscannd03.pl .
