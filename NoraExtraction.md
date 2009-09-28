@@ -8,9 +8,11 @@ documents. One of the more widely used packages appears to be Apache
 as our baseline—parallel to much ongoing work in the international ACL
 community.
 
-Other open-source tools that we should assess include
-\[<http://pdftohtml.sourceforge.net/> PDFtoHTML\]
-\[<http://poppler.freedesktop.org/> Poppler\], and
+## Other tools
+
+Until the PDF/UA standard is approved, we should assess and consider
+other open-source tools, such as \[<http://pdftohtml.sourceforge.net/>
+PDFtoHTML\], \[<http://poppler.freedesktop.org/> Poppler\], and
 \[<http://www.unixuser.org/~euske/python/pdfminer/index.html>
 PDFMiner\]. For a smaller sample of NORA documents, it may also make
 sense to contrastively look at non-open tools like
@@ -19,6 +21,34 @@ Acrobat. Some of these packages were briefly discussed at the 2009
 DELPH-IN Summit; please see the
 \[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
 notes\] for details.
+
+Summary of DELP-IN's thoughts plus the ones of
+[TobiasLanghoff](/TobiasLanghoff) (to be expanded):
+
+-   Free software:
+    -   PDFBox (can retrieve layout information) - Java
+
+    -   \[<http://poppler.freedesktop.org/> Poppler\] - C, GPL
+        (Francis's favorite)
+
+    -   \[<http://www.unixuser.org/~euske/python/pdfminer/index.html>
+        PDFMiner\] - Python (Mike's favorite: "Good unicode support.
+        Turned out to be useful to use font family for identifying
+        consequent text blocks and font sizes for identifying further
+        logical text structure (like headings, text body, captions,
+        etc.)")
+
+-   Non-free:
+    -   \[<http://a-pdf.com/text/index.htm> A-PDF Text Extractor\]
+
+    -   Adobe Acrobat
+
+-   \[<http://desktoppub.about.com/od/pdfextractionsofware/PDF_Extraction_Software.htm>
+    List of tools\]
+
+-   \[<http://www.orbeon.com/ops/doc/processors-pdf-extraction> Orbeon\]
+    is an extractor that produces XML; could be nice either as a tool or
+    as a model for own possible structuring of the extracted text.
 
 # Report on the first scrapes
 
