@@ -21,9 +21,10 @@ This page (and other NORA sub-pages), at least as of August 2009,
 primarily serve for project-internal communication. Access to these
 pages is limited to registered wiki users, using the exact user name
 registered on the [NoraGroup](NoraGroup) page. Please contact
-[StephanOepen](StephanOepen), in case you want additional NORA pages to
-be created, experience difficulties with reading or editing these pages,
-or need assistance related to wiki usage more generally.
+[StephanOepen](StephanOepen) or [GisleYtrestol](/GisleYtrestol), in case
+you want additional NORA pages to be created, experience difficulties
+with reading or editing these pages, or need assistance related to wiki
+usage more generally.
 
 # Project Objectives
 
