@@ -9,10 +9,10 @@ Language classification
 A quick experiment with
 \[<http://search.cpan.org/~ambs/Lingua-Identify-0.23/lib/Lingua/Identify.pm>
 Lingua::Identify\] yielded promising results with little effort. Most
-documents were, as expected, classified as either English or Norwegian;
-text files containing gibberish tended to be assigned random languages
-such as Afrikaans or Somali. The most potential for error seem to be in
-the files classified as French and Swedish.
+documents were classified as either English or Norwegian, which was as
+expected; text files containing gibberish tended to be assigned random
+languages such as Afrikaans or Somali. The most potential for error seem
+to be in the files classified as French and Swedish.
 
 The full results are in
 \[<http://heim.ifi.uio.no/olasba/nora/noralang.log>\] (or
