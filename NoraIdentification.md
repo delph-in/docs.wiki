@@ -23,19 +23,15 @@ working copy of the converted text in
 #### Details
 
 The biggest problem with Lingua::Identify was a large percentage of
-misclassifying Norwegian as Turkish, which required disabling 'tr' like
-so:
+Norwegian texts getting misclassified as Turkish; this was rectified by
+eliminating 'tr' as a possible language:
 
-```
-   1 Lingua::Identify::deactivate_language('tr');
-```
+Lingua::Identify::deactivate\_language('tr');
 
 The most accurate methods for separating Norwegian from English seemed
 to be 4-grams (strictly speaking, 4-graphs) and stopwords.
 
-```
-   1 my @guess = langof({method=>{smallwords=>0.8, ngrams4=>1.2}}, $text);
-```
+my @guess = langof({method=&gt;{smallwords=&gt;0.8, ngrams4=&gt;1.2}}, $text);
 
 Sourcecode is in
 \[<http://heim.ifi.uio.no/olasba/nora/identifylang03.pl.txt>\]
