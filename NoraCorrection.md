@@ -16,6 +16,9 @@ indicates that the document is mostly unreadable.
 Classification of documents, sorted by score:
 \[<http://heim.ifi.uio.no/olasba/nora/anonglyphs06.log>\]
 
+(The middle column is the string or letter that most frequently marks
+out the unmapped glyphs.)
+
 Source code:
 \[<http://heim.ifi.uio.no/olasba/nora/findanonglyph06.pl.txt>\]
 
