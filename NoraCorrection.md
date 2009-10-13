@@ -9,7 +9,7 @@ x; it may also be strings like 'affi' (in connection with Arabic glyphs)
 or 'cid' (seen only in documents produced on a Mac).
 
 Most of these unmapped glyphs can be found with the regex
-\\d((\[A-Za-z\]+)\\d+){3}  — this matches runs of three of characters
+ \\d((\[A-Za-z\]+)\\d+){3}  — this matches runs of three of characters
 and digits right next to each other. A high proportion of text like this
 indicates that the document is mostly unreadable.
 
