@@ -5,9 +5,9 @@
 On many stretches of text where pdfBox is unable to map glyphs to
 normative code points, it instead numbers the glyphs and outputs them in
 the form "g81g72g81g3g82g80g3g76g81g86g87" etc. The letter may be g, a,
-x etc. It may also come out as strings like 'glyph', 'affi' (in
-connection with Arabic glyphs) or 'cid' (seen only in documents produced
-on a Mac).
+x etc. It may also come out as strings like 'glyph', 'afii' (in
+connection with Arabic glyphs) or 'cid' (seen only in documents made on
+a Mac).
 
 Most of these unmapped glyphs can be found with the regex
  \\d((\[A-Za-z\]+)\\d+){3}  — this matches runs of three of characters
