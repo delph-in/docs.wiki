@@ -17,9 +17,9 @@ to be in the files classified as French and Swedish.
 The full results are in
 \[<http://heim.ifi.uio.no/olasba/nora/noralang.log>\] (or
 \~olasba/noralang.log on ps). Note that the "confidence score" is
-relative to the other possible languages, as described in
-\[<http://search.cpan.org/~ambs/Lingua-Identify-0.23/lib/Lingua/Identify.pm#confidence>\]
-— a high score doesn't necessarily mean it's not gibberish.
+relative to the other possible languages; a high score doesn't
+necessarily mean it's not gibberish, as described in
+\[<http://search.cpan.org/~ambs/Lingua-Identify-0.23/lib/Lingua/Identify.pm#confidence>\].
 
 This list has been used to categorize my working copy of the converted
 text in /logon/scratch/olasba/nora0908/logon/scratch/nora/pdf/
@@ -44,6 +44,6 @@ Sourcecode is in
 
 ### Misclassifications
 
-10743 (\[<http://www.duo.uio.no/sok/work.html?WORKID=46068> Krog 2006\])
-- Misfiled under English (contains a large percentage of quotes and loan
-words)
+\#10743 (\[<http://www.duo.uio.no/sok/work.html?WORKID=46068> Krog
+2006\]) - Misfiled under English (contains a large percentage of quotes
+and loan words)
