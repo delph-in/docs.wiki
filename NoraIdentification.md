@@ -17,7 +17,7 @@ to be in the files classified as French and Swedish.
 The full results are in
 \[<http://heim.ifi.uio.no/olasba/nora/noralang.log>\] (or
 \~olasba/noralang.log on ps). Note that the "confidence score" is
-relative to the other possible languages, as described at
+relative to the other possible languages, as described in
 \[<http://search.cpan.org/~ambs/Lingua-Identify-0.23/lib/Lingua/Identify.pm#confidence>\]
 — a high score doesn't necessarily mean it's not gibberish.
 
@@ -41,3 +41,9 @@ Sourcecode is in
 \[<http://heim.ifi.uio.no/olasba/nora/identifylang03.pl.txt>\]
 
 -   <sup>—Ola</sup>
+
+### Misclassifications
+
+10743 (\[<http://www.duo.uio.no/sok/work.html?WORKID=46068> Krog 2006\])
+- Misfiled under English (contains a large percentage of quotes and loan
+words)
