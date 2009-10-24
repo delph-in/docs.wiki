@@ -2,7 +2,8 @@
 
 The fourth \[<http://www.delph-in.net> DELPH-IN\] Summit was held
 between July 31 and Aug 3rd, 2008 in Kyoto, Japan, directly following
-\[<http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/> HPSG-2008\].
+\[<http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/>
+HPSG-2008\].
 
 New:
 
