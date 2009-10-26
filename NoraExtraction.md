@@ -22,11 +22,19 @@ DELPH-IN Summit; please see the
 \[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
 notes\] for details.
 
-Summary of DELP-IN's thoughts plus the ones of
+Summary of DELPH-IN's thoughts plus the ones of
 [TobiasLanghoff](/TobiasLanghoff) (to be expanded):
 
 -   Free software:
-    -   PDFBox (can retrieve layout information) - Java
+    -   \[<http://incubator.apache.org/pdfbox/> Apache PDFBox\] - Java
+        (can retrieve layout information)
+
+    -   \[<http://www.etymon.com/epub.html> PJX\] - Java (probably easy
+        to integrate with our code), GPL
+
+    -   \[<http://sourceforge.net/projects/clown/> PDF Clown\] - Java,
+        GPL (doesn't support Unicode properly; plans to support
+        hyphenation in the future)
 
     -   \[<http://poppler.freedesktop.org/> Poppler\] - C, GPL
         (Francis's favorite)
@@ -39,7 +47,11 @@ Summary of DELP-IN's thoughts plus the ones of
         etc.)")
 
 -   Non-free:
+    -   \[<http://java-source.net/open-source/pdf-libraries/jpedal>
+        JPedal\] - Java (GPL but expensive)
+
     -   \[<http://a-pdf.com/text/index.htm> A-PDF Text Extractor\]
+        (freeware)
 
     -   Adobe Acrobat
 
@@ -49,6 +61,21 @@ Summary of DELP-IN's thoughts plus the ones of
 -   \[<http://www.orbeon.com/ops/doc/processors-pdf-extraction> Orbeon\]
     is an extractor that produces XML; could be nice either as a tool or
     as a model for own possible structuring of the extracted text.
+
+In order to easily integrate with our NORA Java API, we should probably
+primarily concentrate on Java libraries. In addition, the primary
+feature we need is probably good Unicode and font support; our corpus is
+big and diverse.
+
+PDF Clown looks fine, but its Unicode support isn't done (it doesn't
+provide an explicit support to glyph-to-character mapping yet). Testing
+it on (some of) our PDF files left something to be desired for that
+reason. They plan to support hyphenation in the future, apparently, but
+don't at the moment. PJX looks interesting, but it doesn't seem to be
+actively maintained (last release 2006). It's not clear how actively
+maintained Apache PDFBox is either (it's still incubating, after all),
+but its font support is much more developed than PJX's (with its
+[FontBox](/FontBox) package), which makes it a fair choice for us.
 
 # Report on the first scrapes
 
