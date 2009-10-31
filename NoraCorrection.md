@@ -1,5 +1,18 @@
 # Overview
 
+## Font encodings
+
+### Identity-H
+
+Documents with a font encoding of 'Identity-H' would seem to warrant
+special attention. This encoding usually indicates a particular kind of
+mix-and-match of characters, resulting in problems such regular hyphens
+being rendered with the Unicode U+00AD 'soft hyphen'.
+
+This affects 54 files in our current corpus. It would seem to be related
+to the "CID" encoding mentioned below; see also
+\[<http://indesignsecrets.com/cid-identity-h-fonts-are-back.php>\]
+
 ## Detecting gibberish
 
 On many stretches of text where pdfBox is unable to map glyphs to
