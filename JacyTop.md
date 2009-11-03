@@ -21,8 +21,9 @@ grammar that can be used as the basis for the development of further
 grammars.
 
 Current development is mainly being done by [FrancisBond](FrancisBond)
-(\[<http://www2.nict.go.jp/x/x161/en/index.html> NiCT\]), with help from
-Takayuki Kuribayashi and Chikara Hashimoto
+(\[<http://www3.ntu.edu.sg/home/fcbond/> NTU\]), with help from Takayuki
+Kuribayashi and Chikara Hashimoto
+(\[<http://www2.nict.go.jp/x/x161/index-e.html> NiCT\]),
 (\[<http://www.eie.yz.yamagata-u.ac.jp/i/english/hashimoto.html>
 Yamagata University\]).
 
