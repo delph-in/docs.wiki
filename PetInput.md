@@ -5,8 +5,8 @@ parser cheap, viz. 'pure' textual input and the so-called YY mode for
 lattice-based input. These two modes of giving input to the parser are
 the most traditional ones, but in more recent developments, additional
 XML-based input formats have been developed. Please see the
-[PetInputChart](PetInputChart) and [SmafTop](SmafTop) pages for
-alternative, lattice-based XML input modes.
+[PetInputFsc](PetInputFsc), [PetInputChart](PetInputChart) and
+[SmafTop](SmafTop) pages for alternative, lattice-based XML input modes.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who is its current maintainer. Please do not make substantial changes
@@ -461,6 +461,6 @@ recommend to adapt external providers of YY input to PET to the richer
 YY 2.0 format.
 
 Alternate, lattice-based input modes are available using XML markup to
-encode the parser input. See the [PetInputChart](PetInputChart) and
-[SmafTop](SmafTop) pages for the so-called PIC and SMAF mode,
-respectively.
+encode the parser input. See the [PetInputFsc](PetInputFsc),
+[PetInputChart](PetInputChart) and [SmafTop](SmafTop) pages for the
+so-called FSC, PIC and SMAF mode, respectively.
