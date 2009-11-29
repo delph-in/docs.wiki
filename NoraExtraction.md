@@ -233,3 +233,31 @@ These files might have interest to others:
 
 -   Make proper XML error-reporting and better metadata-grab
 -   Figure out how to reasonably check extract quality
+
+# TextGrabber Pipeline Stages
+
+-   Depager
+
+(WRITE DESCRIPTION)
+
+-   Deligature
+
+(WRITE DESCRIPTION)
+
+-   Detect language
+
+This language detection stage adds XML tags where each page in the PDF
+document is assigned a languge tag, and the confidence score for this
+laguage tag. This score is currently derived for the Google Language
+API, but this may be changed later.
+
+The confidence score, together with the language can e.g. be used to
+decide if the page contains real text, or just gibbrish. If the Language
+Detection comes up with a language which is unlikly to occur, and with a
+very low confidence score, we can choose to not feed this page to
+Lucene.
+
+Example:
+
+&lt;page number="320" lang="en" conf="0.787"&gt; Online edition (c) 2009
+Cambridge UP 296 14 Vector space classification ... &lt;/page&gt;
