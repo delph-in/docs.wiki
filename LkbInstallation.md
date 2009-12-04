@@ -404,7 +404,7 @@ see:
     ELF class: ELFCLASS32.
 
 -   install the lib32 compatibility libraries
-    (sudo apt-get install lib32stdc++6 lib32gcc1)
+    (sudo apt-get install lib32stdc++6 lib32gcc1 ia32-libs)
 
     -   This allows swish++ and so on to work.
 
