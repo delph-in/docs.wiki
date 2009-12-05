@@ -20,3 +20,10 @@ generating sentences with a grammar. Please contact the authors if
 **Egad**
 
 [EgadErrorMining](/EgadErrorMining) : Finding errors with **Egad**
+
+### Publications
+
+Michael Goodman and Francis Bond (2009)
+\[<http://www.aclweb.org/anthology/P/P09/P09-2028.pdf> Using Generation
+for Grammar Analysis and Error Detection\], In *Proceedings of the
+ACL-IJCNLP 2009 Conference Short Papers*, Singapore, pp 109-112.
