@@ -12,7 +12,7 @@ Reference Link: <http://cl.naist.jp/~eric-n/hg/delphintools>
 
 \* Via mercurial
 
-    $ hg pull 'http://cl.naist.jp/~eric-n/hg/delphintools' /path/to/delphintools
+    $ hg clone 'http://cl.naist.jp/~eric-n/hg/delphintools' /path/to/delphintools
 
 \* Via tarball
 
