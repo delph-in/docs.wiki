@@ -209,3 +209,16 @@ documents with more than
 \[<http://heim.ifi.uio.no/olasba/nora/scannd-0.5.log> 50%\] short lines.
 
 Source code in /logon/olasba/bin/detectscannd03.pl .
+
+# Ligature errors
+
+Some documents have font encoding errors that result in ligatures
+(combined ff, fi, etc) not being parsed. 19 example files can be found
+in /logon/tobiasvl/ligature\_pdfs.txt - these files all have "ffi"
+ligatures missing (the lines themselves can be found in
+/logon/tobiasvl/ligature.txt), and have been found by grepping for
+"ecient", the word "efficient" without the ligature gone.
+
+Most of these files have explicit glyph problems (with the error message
+"Bad bounding box in Type 3 glyph"). The cause for this is unknown, and
+the DFKI code has the same problem.
