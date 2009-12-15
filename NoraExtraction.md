@@ -75,7 +75,9 @@ don't at the moment. PJX looks interesting, but it doesn't seem to be
 actively maintained (last release 2006). It's not clear how actively
 maintained Apache PDFBox is either (it's still incubating, after all),
 but its font support is much more developed than PJX's (with its
-[FontBox](/FontBox) package), which makes it a fair choice for us.
+[FontBox](/FontBox) package), which makes it a fair choice for us. We
+should however plan to use PDFBox 0.7 soon, which is what's used in the
+DFKI package.
 
 # Report on the first scrapes
 
