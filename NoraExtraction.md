@@ -229,6 +229,8 @@ These files might have interest to others:
 
     -   TextGrabber/ Working set of our grabber.
 
+-   /logon/tobiasvl/ligature.txt - Example lines of missing ligatures
+
 ## Todos with TextGrabber
 
 -   Make proper XML error-reporting and better metadata-grab
@@ -239,6 +241,13 @@ These files might have interest to others:
 -   Depager
 
 (WRITE DESCRIPTION)
+
+-   Deboxer
+
+This stage adds meta-tags for all boxes in the document, with position
+and font size information. It then strips away the tags, but adds to the
+XML structure those boxes where the font size changes, in an attempt to
+recognize titles, footnotes, and other non-body text.
 
 -   Deligature
 
