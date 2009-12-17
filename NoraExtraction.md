@@ -255,6 +255,10 @@ recognize titles, footnotes, and other non-body text.
 
 (WRITE DESCRIPTION)
 
+-   Dehyphenation
+
+(WRITE DESCRIPTION)
+
 -   Detect language
 
 This language detection stage adds XML tags where each page in the PDF
