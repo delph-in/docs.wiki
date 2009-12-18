@@ -242,7 +242,9 @@ These files might have interest to others:
 
 -   Depager
 
-(WRITE DESCRIPTION)
+Depager removes page-numbers around the page-break-metatag <span
+title="Cannot load macro p">&lt;&lt;p&gt;&gt;</span>, which had not yet
+been taken up by Debox, ie same font-size.
 
 -   Deboxer
 
