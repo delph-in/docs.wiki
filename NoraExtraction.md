@@ -272,10 +272,10 @@ Lucene.
 Example:
 
 &lt;page number="320" lang="en" conf="0.787"&gt; Online edition (c) 2009
-Cambridge UP 296 14 Vector space classification ...
+Cambridge UP 296 14 Vector space classification ... &lt;/page&gt;
 
 -   Repair Windows 1252
 
 This stage remaps the Windows-1252 utf-8 codepoints (just square-glyphs)
 to the proper UTF-8 codepoints. They were probably originally included
-by mistaking Windows-1252 for ISO-8859-1(5). &lt;/page&gt;
+by mistaking Windows-1252 for ISO-8859-1(5).
