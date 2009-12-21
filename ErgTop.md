@@ -9,7 +9,7 @@ specifications needed for application development.
 
 \[wiki:[ErgLeTypes](ErgLeTypes) Lexical type naming conventions\]
 
-\[<http://lingo.stanford.edu/~danf/cgi-bin/ERG_0907/list.cgi> Lexical
+\[<http://lingo.stanford.edu/danf/cgi-bin/ERG_0907/list.cgi> Lexical
 types linked to treebank examples\]
 
 \[wiki:[ErgRules](ErgRules) Syntactic and lexical rules\]
