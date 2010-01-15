@@ -73,7 +73,7 @@ each line of input is processed as a separate utterance.
 An input in this form can be processed by PET as follows:
 
       cheap -yy -packing -verbose=4 -mrs \
-        -chart-mapping -default-les=all english.grm < pet/sample.yy
+        -cm -default-les=all english.grm < pet/sample.yy
 
 Here -yy (a shorthand for -tok=yy) turns on YY partial chart input mode,
 and we request ambiguity packing (which is always a good idea), some
@@ -295,14 +295,14 @@ nutshell this mode defers gap detection and the decision on which
 generics to use until *after* lexical processing is complete, i.e. the
 application of lexical rules has reached a fix-point. This universe is
 activated by the command-line option -default-les=all and should
-typically be combined with -chart-mapping. In this mode, the processing
-of *native* lexical entries is unchanged, but generics are treated
-differently: for *each* input token, *all* generics are always
-activated. To *activate* a (generic) lexical entry, in this mode, means
-to unify the complete feature structure(s) of the underlying token(s)
-into a designated path (called the TOKENS path) of the lexical entry.
-This way, input tokens can be decorated with various properties, for
-example PoS information and a token *class* (ranging over, say,
+typically be combined with -cm (turning on chart mapping). In this mode,
+the processing of *native* lexical entries is unchanged, but generics
+are treated differently: for *each* input token, *all* generics are
+always activated. To *activate* a (generic) lexical entry, in this mode,
+means to unify the complete feature structure(s) of the underlying
+token(s) into a designated path (called the TOKENS path) of the lexical
+entry. This way, input tokens can be decorated with various properties,
+for example PoS information and a token *class* (ranging over, say,
 alphanumeric vs. numeric vs. various sub-types of named entities)
 property. The generic lexical entry designated for unknown singular
 nouns can thus be constrained to only be compatible with tokens that
