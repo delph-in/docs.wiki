@@ -297,7 +297,7 @@ definitions\] for the ERG (reproduced here in a simplified form):
       (make-cpu 
        :spawn cheap
        :options (list "-t" "-tsdb" "-yy" "-packing"
-                      "-chart-mapping" "-default-les=all"
+                      "-cm" "-default-les=all"
                       (format nil "~a/lingo/terg/english.grm" root))
        :preprocessor '("lkb::repp-for-pet"
                        :repp :tokenizer :calls (:xml :ascii :latex))
