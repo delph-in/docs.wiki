@@ -73,7 +73,7 @@ each line of input is processed as a separate utterance.
 An input in this form can be processed by PET as follows:
 
       cheap -yy -packing -verbose=4 -mrs \
-        -chart-mapping -default-les=all english.grm < pet/sample.pet
+        -chart-mapping -default-les=all english.grm < pet/sample.yy
 
 Here -yy (a shorthand for -tok=yy) turns on YY partial chart input mode,
 and we request ambiguity packing (which is always a good idea), some
