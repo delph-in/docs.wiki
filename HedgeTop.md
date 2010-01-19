@@ -67,7 +67,7 @@ collaborators would be welcome, please contact Stephan for details.
 -   Halil Kilicoglu and Sabine Bergler (2009).
 
     \[<http://www.aclweb.org/anthology/W/W09/W09-1418.pdf> Syntactic
-    Dependency Based Heuristics for Biological Event Xxtraction.\]
+    Dependency Based Heuristics for Biological Event Extraction.\]
 
 -   Ben Medlock and Ted Briscoe (2007).
 
