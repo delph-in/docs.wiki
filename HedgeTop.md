@@ -28,10 +28,10 @@ As sub-set of DELPH-IN members plan to participate in this shared task,
 possibly through one joint submission or maybe als as several
 submissions, by individual groups or sub-sets of people. At present,
 these include Lilja Øvrelid, Stephan Oepen, and Erik Velldal (at Oslo),
-Tim Baldwin, Andrew [MacKinlay](/MacKinlay), and David Martinez (at
-Melbourne), Yi Zhang (at Saarbrücken), and Dan Flickinger (at Stanford).
-While we are just getting going (in mid-January 2010), more
-collaborators would be welcome, please contact Stephan for details.
+Tim Baldwin, Andrew MacKinlay, and David Martinez (at Melbourne), Yi
+Zhang (at Saarbrücken), and Dan Flickinger (at Stanford). While we are
+just getting going (in mid-January 2010), more collaborators would be
+welcome, please contact Stephan for details.
 
 # Relevant Resources
 
@@ -49,9 +49,9 @@ collaborators would be welcome, please contact Stephan for details.
     [BioScope](/BioScope) Corpus: Biomedical Texts Annotated for
     Uncertainty, Negation and their Scopes.\]
 
--   Andrew [MacKinlay](/MacKinlay), David Martinez and Timothy Baldwin
-    (2009). A Parser-based Approach to Detecting Modification of
-    Biomedical Events.
+-   Andrew MacKinlay, David Martinez and Timothy Baldwin (2009). A
+    Parser-based Approach to Detecting Modification of Biomedical
+    Events.
 
 -   Roser Morante and Walter Daelemans (2009)
 
