@@ -69,6 +69,12 @@ welcome, please contact Stephan for details.
     \[<http://www.aclweb.org/anthology/W/W09/W09-1418.pdf> Syntactic
     Dependency Based Heuristics for Biological Event Extraction.\]
 
+-   Halil Kilicoglu and Sabine Bergler (2008).
+
+    \[<http://www.biomedcentral.com/content/pdf/1471-2105-9-S11-S10.pdf>
+    Recognizing Speculative Language in Biomedical Research Articles: A
+    Linguistically Motivated Perspective.\]
+
 -   Ben Medlock and Ted Briscoe (2007).
 
     \[<http://acl.ldc.upenn.edu/P/P07/P07-1125.pdf> Weakly Supervised
