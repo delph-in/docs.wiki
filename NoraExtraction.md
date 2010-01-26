@@ -55,6 +55,10 @@ Summary of DELPH-IN's thoughts plus the ones of
 
     -   Adobe Acrobat
 
+    -   \[<http://www.glyphandcog.com/XpdfText.html>\] Xpdf text is a
+        C++ library that extracts plain text from PDF files. (source
+        licence)
+
 -   \[<http://desktoppub.about.com/od/pdfextractionsofware/PDF_Extraction_Software.htm>
     List of tools\]
 
@@ -62,13 +66,10 @@ Summary of DELPH-IN's thoughts plus the ones of
     is an extractor that produces XML; could be nice either as a tool or
     as a model for own possible structuring of the extracted text.
 
--   \[<http://www.glyphandcog.com/XpdfText.html>\] Xpdf text is a C++
-    library that extracts plain text from PDF files.
-
-In order to easily integrate with our NORA Java API, we should probably
-primarily concentrate on Java libraries. In addition, the primary
-feature we need is probably good Unicode and font support; our corpus is
-big and diverse.
+-- In order to easily integrate with our NORA Java API, we should
+probably primarily concentrate on Java libraries. In addition, the
+primary feature we need is probably good Unicode and font support; our
+corpus is big and diverse.
 
 PDF Clown looks fine, but its Unicode support isn't done (it doesn't
 provide an explicit support to glyph-to-character mapping yet). Testing
