@@ -42,6 +42,9 @@ welcome, please contact Stephan for details.
 
 # Reading List
 
+-   \[<http://www.inf.u-szeged.hu/rgai/project/nlp/bioscope/Annotation%20guidelines2.1.pdf>
+    [BioScope](/BioScope) Annotation Guidelines\] (v.2.1)
+
 -   Veronika Vincze, György Szarvas, Richárd Farkas, György Mora, and
     János Csirik
 
