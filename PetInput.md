@@ -60,15 +60,15 @@ shown on separate lines for clarity. In the actual input given to PET,
 all YY tokens must appear as a single line (terminated by newline), as
 each line of input is processed as a separate utterance.
 
-      (42, 0, 1, <0:11>, 1, "Tokenization", 0, "null", "NNP" 0.7677 "NN" 0.2323)
-      (43, 1, 2, <12:12>, 1, ",", 0, "null", "," 1.0000)
-      (44, 2, 3, <14:14>, 1, "a", 0, "null", "DT" 1.0000)
-      (45, 3, 4, <16:26>, 1, "non-trivial", 0, "null", "JJ" 1.0000)
-      (46, 4, 5, <28:35>, 1, "exercise", 0, "null", "NN" 0.9887 "VB" 0.0113)
-      (47, 5, 6, <36:36>, 1, ",", 0, "null", "," 1.0000)
-      (48, 6, 7, <38:43>, 1, "bazed", 0, "null", "VBD" 0.5975 "VBN" 0.4025)
-      (49, 7, 8, <45:57>, 1, "oe@ifi.uio.no", 0, "null", "NN" 0.7342 "JJ" 0.2096)
-      (50, 8, 9, <58:58>, 1, ".", 0, "null", "." 1.0000)
+      (42, 0, 1, <0:12>, 1, "Tokenization", 0, "null", "NNP" 0.7677 "NN" 0.2323)
+      (43, 1, 2, <12:13>, 1, ",", 0, "null", "," 1.0000)
+      (44, 2, 3, <14:15>, 1, "a", 0, "null", "DT" 1.0000)
+      (45, 3, 4, <16:27>, 1, "non-trivial", 0, "null", "JJ" 1.0000)
+      (46, 4, 5, <28:36>, 1, "exercise", 0, "null", "NN" 0.9887 "VB" 0.0113)
+      (47, 5, 6, <36:37>, 1, ",", 0, "null", "," 1.0000)
+      (48, 6, 7, <38:44>, 1, "bazed", 0, "null", "VBD" 0.5975 "VBN" 0.4025)
+      (49, 7, 8, <45:58>, 1, "oe@ifi.uio.no", 0, "null", "NN" 0.7342 "JJ" 0.2096)
+      (50, 8, 9, <58:59>, 1, ".", 0, "null", "." 1.0000)
 
 An input in this form can be processed by PET as follows:
 
@@ -377,16 +377,16 @@ properties except for the top-level event)
 
       [ LTOP: h1
         INDEX: e2 [ e SF: PROP TENSE: PAST MOOD: INDICATIVE PROG: - PERF: - ]
-        RELS: < [ appos_rel<0:36> LBL: h3 ARG0: e4 ARG1: x6 ARG2: x5 ]
-                [ udef_q_rel<0:12> LBL: h7 ARG0: x6 RSTR: h9 BODY: h8 ]
-                [ "_tokenization/NN_u_unknown_rel"<0:12> LBL: h10 ARG0: x6 ]
-                [ _a_q_rel<14:14> LBL: h11 ARG0: x5 RSTR: h12 BODY: h13 ]
-                [ neg_rel<16:26> LBL: h14 ARG0: e16 ARG1: h15 ]
-                [ "_trivial_a_1_rel"<16:26> LBL: h17 ARG0: ARG1: x5 ]
-                [ "_exercise_n_1_rel"<28:36> LBL: h14 ARG0: x5 ]
-                [ "_bazed/VBD_u_unknown_rel"<38:43> LBL: h3 ARG0: e2 ARG1: x6 ARG2: x19 ]
-                [ proper_q_rel<45:58> LBL: h20 ARG0: x19 RSTR: h22 BODY: h21 ]
-                [ named_unk_rel<45:58> LBL: h23 ARG0: x19 CARG: "oe@ifi.uio.no" ] >
+        RELS: < [ appos_rel<0:37> LBL: h3 ARG0: e4 ARG1: x6 ARG2: x5 ]
+                [ udef_q_rel<0:13> LBL: h7 ARG0: x6 RSTR: h9 BODY: h8 ]
+                [ "_tokenization/NN_u_unknown_rel"<0:13> LBL: h10 ARG0: x6 ]
+                [ _a_q_rel<14:15> LBL: h11 ARG0: x5 RSTR: h12 BODY: h13 ]
+                [ neg_rel<16:27> LBL: h14 ARG0: e16 ARG1: h15 ]
+                [ "_trivial_a_1_rel"<16:27> LBL: h17 ARG0: ARG1: x5 ]
+                [ "_exercise_n_1_rel"<28:37> LBL: h14 ARG0: x5 ]
+                [ "_bazed/VBD_u_unknown_rel"<38:44> LBL: h3 ARG0: e2 ARG1: x6 ARG2: x19 ]
+                [ proper_q_rel<45:59> LBL: h20 ARG0: x19 RSTR: h22 BODY: h21 ]
+                [ named_unk_rel<45:59> LBL: h23 ARG0: x19 CARG: "oe@ifi.uio.no" ] >
         HCONS: < h9 qeq h10 h12 qeq h14 h15 qeq h17 h22 qeq h23 > ]
 
 This result exemplifies several of the mechanisms discussed earlier. The
