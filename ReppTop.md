@@ -402,7 +402,7 @@ available (albeit initially only in the PET parser), the so-called
 Adolphs et al. (2008)\].
 
 Even though the transition from FSPP to REPP will require a moderate
-amount of adaptation to existing pre-processor rules sets, we encourage
+amount of adaptation to existing pre-processor rule sets, we encourage
 everyone to make the transition sooner rather or later. Future
 development is expected to focus on REPP, including a native
 implementation (with UniCode support) in PET.
@@ -413,5 +413,4 @@ principle, the combination of REPP and chart mapping should make it
 possible to obtain similar (or better) behavior regarding token-level
 processing, but at least in early 2009, chart mapping is only available
 in PET. Hence, in some cases it may be necessary to jointly define
-bridging solutions, possibly even expose some of the FSPP legacy support
-in the current REPP implementation.
+bridging solutions.
