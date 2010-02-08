@@ -1,5 +1,5 @@
--   **JUL-10** The [ParisTop](ParisTop) Sixth Annual DELPH-IN Meeting
-    will be held in Paris, France. ([ParisTop](ParisTop))
+-   **JUL-10** The \[wiki:[ParisTop](ParisTop) Sixth Annual DELPH-IN
+    Meeting\] will be held in Paris, France.
 
 -   **JUL-09** The \[wiki:[BarcelonaTop](BarcelonaTop) Fifth Annual
     DELPH-IN Meeting\] was held in Barcelona, Spain.
