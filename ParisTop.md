@@ -12,8 +12,12 @@ get the special rate):
 
 \[<http://www.hotelmanet.com/> <http://www.hotelmanet.com/>\]
 
-the special rate is 65 euros for a single room 72 euros for a double
-room with one double bed 83 euros for a double room with two single beds
+the special rate is
+
+-   65 euros for a single room
+-   72 euros for a double room with one double bed
+-   83 euros for a double room with two single beds
+
 all rooms have free wifi
 
 The breakfast is a buffet and costs 7,50 euros extra
