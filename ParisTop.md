@@ -1,0 +1,27 @@
+The fifth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
+between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
+2010.
+
+## Accommodations
+
+Because this is main tourist season in Paris, it is important to make
+arrangements early (i.e. start now)! Anne Abeille has made special
+arrangements reserving 10 rooms in Hotel Manet for Delph-in
+participants. (Mention Anne's name and Institution Universite Paris 7 to
+get the special rate):
+
+\[<http://www.hotelmanet.com/> <http://www.hotelmanet.com/>\]
+
+the special rate is 65 euros for a single room 72 euros for a double
+room with one double bed 83 euros for a double room with two single beds
+all rooms have free wifi
+
+The breakfast is a buffet and costs 7,50 euros extra
+
+The rooms are reserved until February 15th only, but can be canceled
+until 24 hours prior to arrival without charge, so it is safe to book
+even if you are not sure whether you can attend.
+
+Here is a
+\[<http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=115273019064455425635.00047e2108945d9b1602c&ll=48.836362,2.321377&spn=0.077059,0.154324&z=13&iwloc=00047e263930105471d63>
+map\] with information about recommended hotels in the same area:
