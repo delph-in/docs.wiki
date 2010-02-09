@@ -53,3 +53,11 @@ map\] with information about recommended hotels in the same area:
 For more information and links on recommended hotels see
 \[<http://hpsg2010.linguist.univ-paris-diderot.fr/information> the hpsg
 2010 homepage\].
+
+## Schedule
+
+|          |                        |
+|----------|------------------------|
+| 2-3 July | In-group plenary       |
+| 4-5 July | Sub-group meetings     |
+| 6 July   | Outward-facing plenary |
