@@ -18,7 +18,7 @@ Chicago center
 
 Address: 6, rue Thomas Mann Paris 13
 
-Both locations are also indicated on this
+Both locations are indicated on this
 \[<http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=115273019064455425635.00047e2108945d9b1602c&ll=48.836362,2.321377&spn=0.077059,0.154324&z=13&iwloc=00047e263930105471d63>
 map\]
 
