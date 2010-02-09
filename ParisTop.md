@@ -2,12 +2,32 @@ The fifth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
 between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
 2010.
 
+## Venue
+
+The Delph-in summit will be held at two locations:
+
+**Friday, Saturday and Sunday:**
+
+Linguistics department Université Paris 7
+
+Address: 30, rue du chateau des rentiers, Paris 13
+
+**Monday, Tuesday:**
+
+Chicago center
+
+Address: 6, rue Thomas Mann Paris 13
+
+Both locations are also indicated on this
+\[<http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=115273019064455425635.00047e2108945d9b1602c&ll=48.836362,2.321377&spn=0.077059,0.154324&z=13&iwloc=00047e263930105471d63>
+map\]
+
 ## Accommodations
 
 Because this is main tourist season in Paris, it is important to make
-arrangements early (i.e. start now)! Anne Abeille has made special
+arrangements early (i.e. start now)! Anne Abeillé has made special
 arrangements reserving 10 rooms in Hotel Manet for Delph-in
-participants. (Mention Anne's name and Institution Universite Paris 7 to
+participants. (Mention Anne's name and Institution Université Paris 7 to
 get the special rate):
 
 \[<http://www.hotelmanet.com/> <http://www.hotelmanet.com/>\]
