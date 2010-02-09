@@ -49,3 +49,7 @@ even if you are not sure whether you can attend.
 Here is a
 \[<http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=115273019064455425635.00047e2108945d9b1602c&ll=48.836362,2.321377&spn=0.077059,0.154324&z=13&iwloc=00047e263930105471d63>
 map\] with information about recommended hotels in the same area:
+
+For more information and links on recommended hotels see
+\[<http://hpsg2010.linguist.univ-paris-diderot.fr/information> the hpsg
+2010 homepage\].
