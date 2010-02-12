@@ -4,7 +4,7 @@ between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
 
 ## Venue
 
-The Delph-in summit will be held at two locations:
+The Summit will be held at two locations:
 
 **Friday, Saturday and Sunday:**
 
@@ -26,7 +26,7 @@ map\]
 
 Because this is main tourist season in Paris, it is important to make
 arrangements early (i.e. start now)! Anne Abeillé has made special
-arrangements reserving 10 rooms in Hotel Manet for Delph-in
+arrangements reserving 10 rooms in Hotel Manet for DELPH-IN
 participants. (Mention Anne's name and Institution Université Paris 7 to
 get the special rate):
 
@@ -50,9 +50,9 @@ Here is a
 \[<http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=115273019064455425635.00047e2108945d9b1602c&ll=48.836362,2.321377&spn=0.077059,0.154324&z=13&iwloc=00047e263930105471d63>
 map\] with information about recommended hotels in the same area:
 
-For more information and links on recommended hotels see
-\[<http://hpsg2010.linguist.univ-paris-diderot.fr/information> the hpsg
-2010 homepage\].
+For more information and links on recommended hotels see the
+\[<http://hpsg2010.linguist.univ-paris-diderot.fr/information> HPSG
+2010\] pages.
 
 ## Schedule
 
