@@ -296,13 +296,13 @@ the ERG:
 | pp-pp\_crd-im\_c      | Conjnd PP, mid, no comma                  | B's \[here, in P & at work\]  | pp\_coord\_mid\_ig            |
 | r-r\_crd-t\_c         | Conjoined adjectve phrases, top           | \[old and young\] cats        | adv\_coord\_top               |
 | r-r\_crd-m\_c         | Conjoined adjectve phrases, mid           | big, \[old, and sad\] cats    | adv\_coord\_mid               |
-| r-r\_crd-i-m\_c       | Conjoined APs, no comma, mid              | big, \[old and sad\] cats     | adv\_coord\_mid\_ig           |
+| r-r\_crd-im\_c        | Conjoined APs, no comma, mid              | big, \[old and sad\] cats     | adv\_coord\_mid\_ig           |
 | np-np\_crd-t\_c       | Conjoined noun phrases, top               | \[The cat and the dog\] ran.  | np\_coord\_top                |
 | np-np\_crd-i-t\_c     | Conjoined accus-case pro and NP           | \[Me and Kim\] left.          | np\_coord\_top\_ig1           |
 | np-np\_crd-i2-t\_c    | Conjoined NP and accus-case pro           | \[Kim and me\] left.          | np\_coord\_top\_ig2           |
 | np-np\_crd-i3-t\_c    | Conjoined NP and nom-case pro             | B saw \[Kim and I\].          | np\_coord\_top\_ig3           |
 | np-np\_crd-m\_c       | Conjoined noun phrases, mid               | Kim, \[Pat, and Tom\] ran.    | np\_coord\_mid                |
-| np-np\_crd-i-m\_c     | Conjoined NPs, no comma, mid              | Kim, \[Pat and Tom\] ran.     | np\_coord\_mid\_ig            |
+| np-np\_crd-im\_c      | Conjoined NPs, no comma, mid              | Kim, \[Pat and Tom\] ran.     | np\_coord\_mid\_ig            |
 | np-np\_crd-nc-t\_c    | Conjoined NPs, no comma, top              | Buy \[tapes, films.\]         | np\_coord\_top\_noconj        |
 | np-np\_crd-nc-m\_c    | Conjoined NPs, no comma, mid              | Buy books, \[tapes, films.\]  | np\_coord\_mid\_noconj        |
 | n-n\_crd-nc-m\_c      | Conjoined nouns, no comma, mid            | Buy a book, \[tape, film.\]   | n\_coord\_mid\_noconj         |
@@ -310,7 +310,7 @@ the ERG:
 | n-n\_crd-2-t\_c       | Conjnd Ns, sym agr, nondiv, top           | The \[cat and dog\] ran.      | n\_coord\_top\_2              |
 | n-n\_crd-3-t\_c       | Conjnd Ns, single referent, top           | My \[friend and guide\] ran.  | n\_coord\_top\_3              |
 | n-n\_crd-m\_c         | Conjoined N-bars, mid                     | No cat, \[dog, or rat\] ran.  | n\_coord\_mid                 |
-| n-n\_crd-i-m\_c       | Conjoined N-bars, no comma, mid           | No cat, \[dog or rat\] ran.   | n\_coord\_mid\_ig             |
+| n-n\_crd-im\_c        | Conjoined N-bars, no comma, mid           | No cat, \[dog or rat\] ran.   | n\_coord\_mid\_ig             |
 | n-n\_crd-asym-t\_c    | Conjnd Ns, asym agr, sg+pl, top           | The \[cat and dogs\] ran.     | n\_coord\_asym\_top           |
 | n-n\_crd-asym2-t\_c   | Conjnd Ns, asym agr, pl+sg, top           | The \[cats and dog\] ran.     | n\_coord\_asym\_top2          |
 | n-j\_crd-t\_c         | Conjoined noun +adjective                 | \[marble and wooden\] stairs  | noun\_adj\_coord\_top         |
