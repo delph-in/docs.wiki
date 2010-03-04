@@ -11,15 +11,17 @@ conform to the more consistent naming conventions described below.
 Please note that this change means all pre-existing treebanks built with
 the ERG will have to be converted before they can be used for treebank
 updates with this new version of the ERG. Thanks to Andrew
-[MacKinlay](/MacKinlay) for this Python script replace-strings.py to
-effect the conversion automatically, using this mapping file rulenames
-as follows:
+[MacKinlay](/MacKinlay) for the Python script
+replace-strings.py' to effect the conversion automatically, using the mapping file rulenames',
+both found in the subdirectory \`util' in the ERG directory.
 
-To convert a single file: python replace-strings.py -s rulenames
-&lt;filename&gt;
+To convert a single file:
 
-To convert all files in the current directory, recursively: find . -type
-f -print \| xargs python replace-strings.py -s rulenames
+    python <path-to-erg>/util/replace-strings.py -s <path-to-erg>/util/rulenames <filename>
+
+To convert all files in the current directory, recursively:
+
+    find . -type f -print | xargs python <path-to-erg>/util/replace-strings.py -s <path-to-erg>/util/rulenames
 
 ## Names of rules
 
