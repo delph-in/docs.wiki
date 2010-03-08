@@ -24,9 +24,7 @@ interfere with access control.
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond)
-
-(July 2-10)
+-   [FrancisBond](FrancisBond) (July 2-10)
 
 -   [AntonioBranco](AntonioBranco)
 
