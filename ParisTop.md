@@ -1,4 +1,4 @@
-The fifth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
+The sixth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
 between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
 2010.
 
@@ -61,3 +61,20 @@ For more information and links on recommended hotels see the
 | 2-3 July | In-group plenary       |
 | 4-5 July | Sub-group meetings     |
 | 6 July   | Outward-facing plenary |
+
+## Previous and Future Meetings
+
+-   2011 7th Seattle (co-located with HPSG)
+
+-   2010 6th Paris (co-located with HPSG)
+
+-   2009 5th \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
+
+-   2008 4th \[wiki:[KyotoTop](KyotoTop) Kyoto\] (co-located with HPSG)
+
+-   2007 3rd \[wiki:[BerlinTop](BerlinTop) Berlin\]
+
+-   2006 2nd \[wiki:[FeforTop](FeforTop) Fefor\]
+
+-   2005 1st \[wiki:[LisbonTop](LisbonTop) Lisbon\] (co-located with
+    HPSG)
