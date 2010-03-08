@@ -64,17 +64,18 @@ For more information and links on recommended hotels see the
 
 ## Previous and Future Meetings
 
--   2011 7th Seattle (co-located with HPSG)
+-   2011 7th Summit: Seattle (co-located with HPSG)
 
--   2010 6th Paris (co-located with HPSG)
+-   2010 6th Summit: Paris (co-located with HPSG)
 
--   2009 5th \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
+-   2009 5th Summit: \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
 
--   2008 4th \[wiki:[KyotoTop](KyotoTop) Kyoto\] (co-located with HPSG)
+-   2008 4th Summit: \[wiki:[KyotoTop](KyotoTop) Kyoto\] (co-located
+    with HPSG)
 
--   2007 3rd \[wiki:[BerlinTop](BerlinTop) Berlin\]
+-   2007 3rd Summit: \[wiki:[BerlinTop](BerlinTop) Berlin\]
 
--   2006 2nd \[wiki:[FeforTop](FeforTop) Fefor\]
+-   2006 2nd Summit: \[wiki:[FeforTop](FeforTop) Fefor\]
 
--   2005 1st \[wiki:[LisbonTop](LisbonTop) Lisbon\] (co-located with
-    HPSG)
+-   2005 1st Summit: \[wiki:[LisbonTop](LisbonTop) Lisbon\] (co-located
+    with HPSG)
