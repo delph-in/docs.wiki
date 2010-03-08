@@ -140,7 +140,7 @@ interfere with access control.
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
--   [MelanieSiegel](/MelanieSiegel)
+-   [MelanieSiegel](/MelanieSiegel) (July 2-6)
 
 -   [JoaoSilva](JoaoSilva)
 
