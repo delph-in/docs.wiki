@@ -248,7 +248,7 @@ the ERG:
 | hdn\_np-num\_c        | NP from number                            | \[700 billion\] is too much.  | num\_noun                     |
 | hdn\_num-seq\_c       | NP from sequence of numbers               | The number is \[48 205 53.\]  | num\_seq                      |
 | hdn\_color\_c         | noun from color adjective                 | \[Red\] suits you.            | color\_noun                   |
-| num-n\_mnp\_cn        | Measure NP from number+noun               | A \[two liter\] jar broke.    | measure\_np                   |
+| num-n\_mnp\_c         | Measure NP from number+noun               | A \[two liter\] jar broke.    | measure\_np                   |
 | n-num\_mnp\_c         | Measure NP from meas-symbol+num           | We dislike \[$6\] fuel.       | meas\_np\_symb                |
 | n\_mnp\_c             | Measure NP from bare noun                 | This road is \[miles\] long.  | bare\_meas\_np                |
 | mnp\_deg\_c           | Degree phrase from measure NP             | Trees are \[5 meters\] tall.  | meas\_np\_deg                 |
