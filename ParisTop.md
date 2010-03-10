@@ -1,6 +1,7 @@
 The sixth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
 between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
-2010.
+2010. Please register the dates you intend to attend on the
+[ParticipantsGroup](ParticipantsGroup) page.
 
 ## Venue
 
