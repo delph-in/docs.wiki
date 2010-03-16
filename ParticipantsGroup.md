@@ -52,7 +52,7 @@ access control.
 
 -   [DanFlickinger](DanFlickinger)
 
--   [AntskeFokkens](AntskeFokkens) ( July 2/3 - 5/6)
+-   [AntskeFokkens](AntskeFokkens) (July 2/3 - 5/6)
 
 -   [SanaeFujita](/SanaeFujita)
 
