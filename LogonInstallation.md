@@ -65,11 +65,9 @@ LOGON tree recommended for typical users. Continuous development, on the
 other hand, proceeds on the SVN *trunk*. Thus, to obtain 'bleeding-edge'
 test snapshots of the LOGON software, it may also be feasible to use SVN
 to obtain the current development trunk, say if a specific new feature
-is required that is not yet availabled in a tagged release. As of
-November 2008, the current release version is called HandOn (because it
-comprises the state of development at the completion of the Norwegian
-\[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn) project\].
-In the following, we will assume that users install the HandOn release.
+is required that is not yet availabled in a tagged release. As of July
+2009, the current release version is called Barcelona. In the following,
+we will assume that users install this release.
 
 Finally, the LOGON tree comprises tens of thousands of files, totaling
 several gigabytes of disk space. There is an open-source *core* that is
@@ -91,7 +89,7 @@ the tree to reside (and make sure you have at least four gigabytes of
 available disk space), and execute the following command from the Un\*x
 shell:
 
-      svn checkout http://svn.emmtee.net/tags/handon logon
+      svn checkout http://svn.emmtee.net/tags/barcelona logon
 
 Depending on the quality of your Internet connection (and proximity to
 the University of Oslo), this initial download may take between ten
