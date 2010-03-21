@@ -1,3 +1,8 @@
+The so-called HandOn release comprises the state of development as of
+early 2008, i.e. at the completion of the
+\[<http://emmtee.net/index.php?page=7&lang=en> [HandOn](/HandOn)\]
+project on scaling up the LOGON Norwegian–English MT demonstrator.
+
 # (1) LOGON Redwoods Treebanks (Public)
 
 The core directory lingo/redwoods/ contains the environment for
