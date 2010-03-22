@@ -4,20 +4,12 @@
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [HelgeDyvik](/HelgeDyvik)
-
 -   [DanFlickinger](DanFlickinger)
 
--   [PetterHaugereid](PetterHaugereid)
-
--   [JanToreLonning](/JanToreLonning)
-
--   [PaulMeurer](/PaulMeurer)
+-   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [StephanOepen](StephanOepen)
 
 -   [WoodleyPackard](/WoodleyPackard)
-
--   [VictoriaRosen](/VictoriaRosen)
 
 -   [ErikVelldal](ErikVelldal)
