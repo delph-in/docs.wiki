@@ -272,6 +272,26 @@ one typically called alisp (or alisp.exe' on Windows) for ANSI standard,
 one called \`mlisp' which is case sensitive. Use the alisp binary
 instead of mlisp.
 
+# TDL documentation
+
+The BNF description of TDL in the book implies that a string, constraint
+(Feature-term), list, or difference-list can appear to the right of :=
+at the top level of a type definition without an explicitly specified
+type, but this does not appear to be supported in the LKB. For strings
+and constraints, :+ can instead be used without an explicit type, if the
+type has been previously defined. For lists and difference-lists, an
+explicit type must be specified.
+
+noun-type := &lt; &gt;. ; not permitted noun-type := cat & &lt; &gt;. ;
+ok
+
+# Repeated parents in type hierarchy
+
+In the lkb, the following TDL creates a type with the same parent
+repeated three times. This repetition may be benign.
+
+noun-type := \*null\* & \*null\* & &lt; &gt;.
+
 # Problems compiling on a Macintosh
 
 The LKB source files have the standard \*nix end of line. If you want to
