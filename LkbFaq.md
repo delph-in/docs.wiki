@@ -282,15 +282,15 @@ and constraints, :+ can instead be used without an explicit type, if the
 type has been previously defined. For lists and difference-lists, an
 explicit type must be specified.
 
-noun-type := &lt; &gt;. ; not permitted noun-type := cat & &lt; &gt;. ;
-ok
+    noun-type := < >.       ; not permitted
+    noun-type := cat & < >.    ; ok
 
 # Repeated parents in type hierarchy
 
 In the lkb, the following TDL creates a type with the same parent
 repeated three times. This repetition may be benign.
 
-noun-type := \*null\* & \*null\* & &lt; &gt;.
+    noun-type := *null* & *null* & < >.
 
 # Problems compiling on a Macintosh
 
