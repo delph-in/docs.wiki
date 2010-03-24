@@ -134,6 +134,13 @@ may cause problems (because of incompatible globals or user-fns files.
 Before sending bug reports, check that the problem is reproducible when
 you load the grammar into a fresh LKB session.
 
+For example, a confirmed problem is that \*empty-list-type\*, which
+defines the type for empty lists and which must be consistent with types
+defined in your grammar files, is not refreshed when loading a different
+globals.lsp file that may redefine it. The LKB's default value is
+'\*null\*'. Some globals.lsp files (and corresponding grammars) use this
+definition and others may use 'null'.
+
 ### Temporary lexicon files / Unknown structure error
 
 Various error messages may occur if a new version of the LKB is used but
