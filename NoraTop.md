@@ -52,13 +52,10 @@ deliverable (iii)).
 
 # TextGrabber
 
-The software application
-\[<http://folk.uio.no/gisley/wescience0/textgrabber.tar.bz2>
-[TextGrabber](/TextGrabber)\] is now finished, and the technical report
-can be downloaded
+The software application \[[TextGrabber](/TextGrabber)\] is now
+finished, and the technical report can be downloaded
 \[<http://folk.uio.no/gisley/wescience0/techreport.pdf> here\].
-\[<http://folk.uio.no/gisley/wescience0/textgrabber.tar.bz2>
-[TextGrabber](/TextGrabber)\] is the software that has been developed to
-meet the demands of this project.
+\[[TextGrabber](/TextGrabber)\] is the software that has been developed
+to meet the demands of this project.
 
 # People Involved
