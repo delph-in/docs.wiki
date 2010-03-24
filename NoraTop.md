@@ -50,4 +50,11 @@ primary responsibility for tasks (a) through (e) (and, correspondingly,
 deliverables (i) and (ii)), whereas USIT focuses on task (f) (and
 deliverable (iii)).
 
+# TextGrabber
+
+The software application [TextGrabber](/TextGrabber) is now finished,
+and the technical report can be downloaded here.
+[TextGrabber](/TextGrabber) is the software that has been developed to
+meet the demands of this project.
+
 # People Involved
