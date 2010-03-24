@@ -18,10 +18,11 @@ these on 64-bit systems. To install these, run:
 
         sudo apt-get-install ia32-libs
 
-However even after doing this, LOGON components such as [itsdb](/itsdb)
-may complain about missing libraries. Installing the following packages
-solved the problem at least on one jaunty system (please add more if you
-find problems from running other components):
+However even after doing this, LOGON components such as
+\[wiki:[ItsdbTop](ItsdbTop) incr tsdb()\] may complain about missing
+libraries. Installing the following packages solved the problem at least
+on one jaunty system (please add more if you find problems from running
+other components):
 
     sudo apt-get install libxpm4
     sudo apt-get install libxt6
