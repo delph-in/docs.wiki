@@ -53,7 +53,8 @@ deliverable (iii)).
 # TextGrabber
 
 The software application [TextGrabber](/TextGrabber) is now finished,
-and the technical report can be downloaded here.
+and the technical report can be downloaded
+\[<http://folk.uio.no/gisley/wescience0/techreport.pdf> here\].
 [TextGrabber](/TextGrabber) is the software that has been developed to
 meet the demands of this project.
 
