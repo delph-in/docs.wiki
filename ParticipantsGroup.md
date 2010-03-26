@@ -136,7 +136,7 @@ access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [UlrichSchaefer](UlrichSchaefer)
+-   [UlrichSchaefer](UlrichSchaefer) (July 2-6)
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
