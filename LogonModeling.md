@@ -110,7 +110,20 @@ cross validation experiments look excessively long (or even cause issues
 with OS-imposed limits on the total length of pathnames), try *t* as the
 :compact value.
 
-Example of how to estimate and export a maxent model:
+After running the grid search, you need to evaluate the different
+combinations of parameters to determine the optimal combination for
+parsing accuracy. Running:
+
+      (summarize-experiments :stream t)
+
+will summarize various metrics for each grid search experiment that has
+been run. This reports accuracy, variance, number of iterations as well
+as the filename of the experiment (which allows you to determine the
+parameters), with one item per line. Redirecting this to a file, you can
+sort -n and manually determine the optimal parameter combination.
+
+Having determined the appropriate parameters, you can use them to
+estimate and export a maxent model, such as the following:
 
       (let ((*feature-grandparenting* 3)
             (*feature-ngram-size* 3)
