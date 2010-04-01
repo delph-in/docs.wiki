@@ -16,7 +16,7 @@ procedure to be applied for fixing the problem.
 As recommended in [LogonInstallation](LogonInstallation), you'll want
 these on 64-bit systems. To install these, run:
 
-        sudo apt-get-install ia32-libs
+        sudo apt-get install ia32-libs
 
 However even after doing this, LOGON components such as
 \[wiki:[ItsdbTop](ItsdbTop) incr tsdb()\] may complain about missing
