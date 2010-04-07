@@ -13,18 +13,18 @@ should be reasonably confident of the information given being correct.
 
 This page includes some low level information about [itsdb](/itsdb)
 ([ItsdbTop](ItsdbTop)). You may also be interested in
-[ItsdbCustomization](ItsdbCustomization). \[\|\| i-difficulty\|\|
-Difficulty \|\| 1 \|\|
+[ItsdbCustomization](ItsdbCustomization).
 
-|     |            |                       |            |
-|-----|------------|-----------------------|------------|
-| 6:  | i-category | Category              | S,XP       |
-| 7:  | i-input    | String                | *parse me* |
-| 8:  | i-wf       | Well Formedness       | 0,1,2      |
-| 9:  | i-length   | String length (words) | integer    |
-| 10: | i-comment  | Comment               |            |
-| 11: | i-author   | Author                | uname      |
-| 12: | i-date     | Date created          | 5-8-2003   |
+|     |              |                       |            |
+|-----|--------------|-----------------------|------------|
+|     | i-difficulty | Difficulty            | 1          |
+| 6:  | i-category   | Category              | S,XP       |
+| 7:  | i-input      | String                | *parse me* |
+| 8:  | i-wf         | Well Formedness       | 0,1,2      |
+| 9:  | i-length     | String length (words) | integer    |
+| 10: | i-comment    | Comment               |            |
+| 11: | i-author     | Author                | uname      |
+| 12: | i-date       | Date created          | 5-8-2003   |
 
 An actual entry:
 
