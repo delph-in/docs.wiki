@@ -191,7 +191,15 @@ following are available as parameters to the job script (e.g. accessible
 as $1, $@, and so on). As of 16-jun, the following seems to work
 (requesting one node and eight cores, hardwired in the job script):
 
-      sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
+      /usr/bin/sbatch $LOGONROOT/uio/titan/parse --erg+tnt --best 500 cb
+
+However, the default sbatch in the standard PATH on TITAN is a local
+wrapper script that cannot currently (as of April 2010) handle
+additional command-line arguments. In general, it is advisable to use
+the standard sbatch wrapper, which will provide a number of sanity
+checks and sensible default settings; but if one absolutely depends on
+giving additional arguments on the command line, then using
+/usr/bin/sbatch is an okay work-around (at your own risk :-).
 
 ## (4) How do I monitor cpu usage for my user and project account(s)?
 
