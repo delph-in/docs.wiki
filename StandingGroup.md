@@ -1,1 +1,3 @@
-\* [EmilyBender](EmilyBender) \* [StephanOepen](StephanOepen)
+-   [EmilyBender](EmilyBender)
+
+-   [StephanOepen](StephanOepen)
