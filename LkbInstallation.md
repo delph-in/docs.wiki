@@ -432,6 +432,13 @@ enough to link version three to version 4:
 
 Thanks to Cecilia Seidel for the bug report and work around.
 
+You can also do something like this with recent LKBs (and it doesn't
+require sudo privileges):
+
+    export LD_LIBRARY_PATH=/path/to/delphin/lkb/lib/linux.x86.64/:$LD_LIBRARY_PATH
+
+Thanks to Xuchen Yao for the solution (2010-04-18).
+
 ## uming font problem
 
 There is a problem with CLIM and the Chinese Unicode
