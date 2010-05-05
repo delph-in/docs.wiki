@@ -10,7 +10,7 @@ access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
--   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) (July 3/4-10)
+-   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) (July 3-10)
 
 -   [DarrenAppling](DarrenAppling)
 
