@@ -36,7 +36,7 @@ access control.
 
 -   [JohnCarroll](JohnCarroll)
 
--   [AnnCopestake](AnnCopestake)
+-   [AnnCopestake](AnnCopestake) (July 2-6)
 
 -   [FranciscoCosta](FranciscoCosta)
 
