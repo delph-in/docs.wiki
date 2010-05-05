@@ -106,7 +106,7 @@ access control.
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (July 2-6)
 
 -   [DavidMartinez](/DavidMartinez)
 
