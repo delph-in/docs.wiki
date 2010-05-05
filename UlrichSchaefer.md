@@ -10,6 +10,6 @@ processing with typed feature structures \[<http://sprout.dfki.de>
 
 email: \[<Ulrich.Schaefer@dfki.de>\]
 
-phone: +49 681 302 5154
+phone: +49 681 85775 5154
 
 homepage: \[<http://www.dfki.de/~uschaefer> Uli's DFKI Homepage\]
