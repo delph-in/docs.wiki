@@ -56,7 +56,7 @@ access control.
 
 -   [DanFlickinger](DanFlickinger)
 
--   [AntskeFokkens](AntskeFokkens) (July 2/3 - 5/6, July 7)
+-   [AntskeFokkens](AntskeFokkens) (July 2 - 5/6, July 7)
 
 -   [SanaeFujita](/SanaeFujita)
 
