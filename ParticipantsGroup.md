@@ -148,7 +148,7 @@ access control.
 
 -   [JoaoSilva](JoaoSilva)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (July 2-6)
 
 -   [SaraStymne](SaraStymne)
 
