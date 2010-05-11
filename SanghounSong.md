@@ -1,6 +1,3 @@
--   Internship, at NiCT Language Infrastructure Group (Kyoto, Japan)
-
--   Ph.D. Student, Computational Linguistics(Natural Language
-    Processing). Dept. of Linguistics, Korea Univ. (Seoul, Korea)
+-   Ph.D. Student, Dept. of Linguistics, Univ. of Washington
 
 -   <http://corpus.mireene.com>
