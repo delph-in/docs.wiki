@@ -3,6 +3,10 @@ between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
 2010. Please register the dates you intend to attend on the
 [ParticipantsGroup](ParticipantsGroup) page.
 
+There is no registration fee for the summit. The HPSG organizers do hope
+delph-in participants will consider to stay for the HPSG conference and
+register for the conference.
+
 ## Venue
 
 The Summit will be held at two locations:
