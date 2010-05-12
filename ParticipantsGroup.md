@@ -84,7 +84,7 @@ access control.
 
 -   [BerndKiefer](BerndKiefer) (July 2-5)
 
--   [JongBokKim](JongBokKim)
+-   [JongBokKim](JongBokKim) (July 2-10)
 
 -   [TinaKluewer](/TinaKluewer)
 
