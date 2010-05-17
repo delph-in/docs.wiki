@@ -158,7 +158,7 @@ access control.
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
--   [JesseTseng](JesseTseng)
+-   [JesseTseng](JesseTseng) (July 3-10)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
