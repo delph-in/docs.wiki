@@ -20,7 +20,7 @@ indexing by complex content properties (for example specific sub-fields,
 hypotheses, methods used), association to encyclopedia entries (or
 ontology nodes), or so-called 'semantic search'.
 
-WeScience, in its early stages of 2008 and 2009, is a semi-formal
+WeScience, in its early stages of 2008, 2009, and 2010, is a semi-formal
 collaboration between the
 \[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
 Oslo\], the \[<http://lingo.stanford.edu/> Center for the Study of
@@ -33,7 +33,7 @@ Metacenter for Computational Science\].
 
 # Current State of Development
 
-WeScience, at least as of early 2009, comprises two components, the
+WeScience, at least as of early 2010, comprises two components, the
 *WeScience Corpus* (discussed in more detail by Ytrestøl, et al. (2009))
 and the *WeScience Treebank*. The corpus comprises a selection of
 \[<http://en.wikipedia.org> Wikipedia\] articles in the domain of
@@ -58,10 +58,9 @@ construction (selection and pre-processing) are available as a
 Development of the WeScience Treebank builds on the LinGO
 \[<http://www.delph-in.net/erg> English Resource Grammar\] (ERG) and
 \[<http://www.delph-in.net/redwoods> Redwoods\] discriminant-based
-treebanking approach. The \[<http://svn.delph-in.net/erg/tags/0902>
-February 2009\] release of the ERG includes a sub-set of the WeScience
-Corpus in treebanked form. An enlarged release of the treebank will be
-part of the forthcoming July 2009 release of the grammar.
+treebanking approach. The \[<http://svn.delph-in.net/erg/trunk> April
+2010\] release of the ERG includes a sub-set of the WeScience Corpus in
+treebanked form (see below).
 
 # Obtaining the Corpus and Treebank
 
@@ -75,7 +74,7 @@ revision management system. A command like:
       svn co http://svn.emmtee.net/trunk/uio/wescience wescience
 
 will retrieve the latest development version (i.e. revision 0.3, as of
-early 2009) and create a new subdirectory wescience/. This directory
+early 2019) and create a new subdirectory wescience/. This directory
 will contain both the raw, un-processed \[<http://en.wikipedia.org>
 Wikipedia\] articles (in the raw/ sub-directory) and the actual
 WeScience Corpus, in the format described above (in the txt/
