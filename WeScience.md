@@ -93,10 +93,27 @@ organizing the WeScience Treebank.
 
 Regarding availability of the first release of the WeScience Treebank,
 please watch this space (or the \[<http://www.delph-in.net> DELPH-IN\]
-\[<http://lists.delph-in.net> mailing lists\]) for an imminent
-announcement. Our current expectation is to release treebanks for (at
-least) the first twelve WeScience sections with the forthcoming July
-2009 release of the ERG.
+\[<http://lists.delph-in.net> mailing lists\]). At present, treebanks
+for the first thirteen WeScience sections are provided in
+[itsdb](/itsdb) format as part of the ERG release, which can be obtained
+from SVN through the following command:
+
+      svn co http://svn.delph-in.net/erg/trunk erg
+
+To experiments with these treebanks, for the time being, parts of the
+larger DELPH-IN toolchain are required, and we recommend working with
+the *trunk* (aka head revision) of the integrated
+\[wiki:[LogonTop](LogonTop) LOGON distribution\]. Assuming a functional,
+up-to-date LOGON installation, one can export the [itsdb](/itsdb)
+treebanks into various textual formats, for example using a command like
+the following:
+
+      cd $LOGONROOT
+      ./redwoods --binary --erg --target /tmp/wescience \
+        --export derivation,tree,mrs ws01
+
+As part of the imminent first public [WikiWoods](WikiWoods) release, we
+will also provide a textual version of WeScience for direct download.
 
 # Outlook: Next Steps
 
