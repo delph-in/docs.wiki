@@ -69,7 +69,7 @@ For more information and links on recommended hotels see the
 
 ## Previous and Future Meetings
 
--   2011 7th Summit: Seattle (co-located with HPSG)
+-   2011 7th Summit: Seattle
 
 -   2010 6th Summit: Paris (co-located with HPSG)
 
