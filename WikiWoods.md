@@ -17,11 +17,12 @@ manually treebanked [WeScience](WeScience) sub-corpus). As of mid-2010,
 the corpus comprises around 1.2 million content articles, for a total of
 around 55 million 'sentences' (or other types of root-level utterances).
 The corpus is available in two forms: (a) as a collection of
-\[<http://www.delph-in.net/wikiwoods/1004/raw.tgz> raw articles\], prior
-to preprocessing; and (b) as a set of preprocessed and
-sentence-segmented \[<http://www.delph-in.net/wikiwoods/1004/txt.tgz>
-text files\]. Both sets of files are organized by segments, each
-comprised of 100 articles.
+\[<http://www.delph-in.net/wikiwoods/1004/raw.tgz> raw articles\] (3.5
+gigabytes compressed), prior to preprocessing; and (b) as a set of
+preprocessed and sentence-segmented
+\[<http://www.delph-in.net/wikiwoods/1004/txt.tgz> text files\] (2.2
+gigabytes compressed). Both sets of files are organized by segments,
+each comprised of 100 articles.
 
 # First Release (1004)
 
