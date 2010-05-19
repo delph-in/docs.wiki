@@ -12,10 +12,11 @@ this site on or before June 1, 2010.
 
 The WikiWoods corpus is extracted from a
 \[<http://www.delph-in.net/wescience/enwiki-20080727-pages-articles.xml.bz2>
-Wikipedia snapshot\]. As of mid-2010, the corpus comprises around 1.2
-million content articles, for a total of around 55 million 'sentences'
-(or other types of root-level utterances). The corpus is available in
-two forms: (a) as a collection of
+Wikipedia snapshot\] of July 2008 (the version originally used for the
+manually treebanked [WeScience](WeScience) sub-corpus). As of mid-2010,
+the corpus comprises around 1.2 million content articles, for a total of
+around 55 million 'sentences' (or other types of root-level utterances).
+The corpus is available in two forms: (a) as a collection of
 \[<http://www.delph-in.net/wikiwoods/1004/raw.tgz> raw articles\], prior
 to preprocessing; and (b) as a set of preprocessed and
 sentence-segmented \[<http://www.delph-in.net/wikiwoods/1004/txt.tgz>
