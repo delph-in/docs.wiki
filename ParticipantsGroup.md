@@ -126,7 +126,7 @@ access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen) (July 2 to July 6, most likely)
+-   [StephanOepen](StephanOepen) (July 2 to July 6)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
