@@ -39,7 +39,11 @@ preliminary set of [itsdb](/itsdb) profiles is available for
 \[<http://www.delph-in.net/wikiwoods/1004> download\]. Each archive
 contains [itsdb](/itsdb) data files for 1000 WikiWoods segments, and the
 files are designed to 'plug into' the directory structure of the
-so-called \[wiki:[LogonTop](LogonTop) LOGON\] distribution.
+so-called \[wiki:[LogonTop](LogonTop) LOGON\] distribution. Please see
+the instructions on exporting into textual form available for the
+[WeScience](WeScience) sub-corpus, in case you are in a hurry to take
+into use this data outside of [itsdb](/itsdb); over the next few days,
+we will populate the download site with export files.
 
 # Acknowledgements
 
