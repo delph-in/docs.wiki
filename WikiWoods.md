@@ -42,3 +42,13 @@ files are designed to 'plug into' the directory structure of the
 so-called \[wiki:[LogonTop](LogonTop) LOGON\] distribution.
 
 # Acknowledgements
+
+This work is in part funded by the University of Oslo, through its
+research partnership with the Center for the Study of Language and
+Information at Stanford University. Experimentation and engineering on
+the scale of Wikipedia is made possible through access to the
+\[<http://hpc.uio.no> TITAN\] high-performance computing facilities at
+the University of Oslo, and we are grateful to the
+\[<http://www.usit.uio.no/suf/vd> Scientific Computation staff at UiO\],
+as well as to the \[<http://www.notur.no> Norwegian Metacenter for
+Computational Science\].
