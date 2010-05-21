@@ -150,9 +150,7 @@ access control.
 
 -   [JoaoSilva](JoaoSilva)
 
--   [GlennSlayden](GlennSlayden)
-
-(July 2-6)
+-   [GlennSlayden](GlennSlayden) (July 2-6)
 
 -   [SaraStymne](SaraStymne)
 
