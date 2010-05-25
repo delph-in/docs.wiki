@@ -96,7 +96,7 @@ access control.
 
 -   [ValiaKordoni](ValiaKordoni)
 
--   [AlexLascarides](AlexLascarides)
+-   [AlexLascarides](AlexLascarides) (not coming)
 
 -   [FredericLaurens](/FredericLaurens)
 
