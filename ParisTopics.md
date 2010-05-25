@@ -3,11 +3,11 @@ constructing the Summit schedule
 
 ## Presentations
 
-|                            |                                           |                 |                              |
-|----------------------------|-------------------------------------------|-----------------|------------------------------|
-| Name                       | Title                                     | Outward-facing? | Long v. short                |
-| [BartCramer](BartCramer)   | CFG Filtering                             | no              | long?                        |
-| [EmilyBender](EmilyBender) | Representing Information Structure in MRS | no              | long (to include discussion) |
+|                            |                                                     |                 |                              |
+|----------------------------|-----------------------------------------------------|-----------------|------------------------------|
+| Name                       | Title                                               | Outward-facing? | Long v. short                |
+| [BartCramer](BartCramer)   | Improving PET's efficiency using a generative model | no              | long?                        |
+| [EmilyBender](EmilyBender) | Representing Information Structure in MRS           | no              | long (to include discussion) |
 
 ## Demos
 
