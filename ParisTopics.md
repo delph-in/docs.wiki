@@ -1,7 +1,7 @@
 Temporary page for collecting presentations and other topics while
 constructing the Summit schedule
 
-Presentations
+## Presentations
 
 |                          |               |                 |               |
 |--------------------------|---------------|-----------------|---------------|
@@ -11,7 +11,7 @@ Presentations
 \|\| [EmilyBender](EmilyBender) \|\| Representing Information Structure
 in MRS \|\| no \|\| long (to include discussion \|\|
 
-Demos
+## Demos
 
 |                            |                              |               |                     |
 |----------------------------|------------------------------|---------------|---------------------|
@@ -19,7 +19,7 @@ Demos
 | [BartCramer](BartCramer)   | CFG Filtering                | Presenter     | plenary?            |
 | [EmilyBender](EmilyBender) | Grammar Matrix customization | Presenter     | subgroup            |
 
-Discussions
+## Discussions
 
 |                            |                   |                            |        |
 |----------------------------|-------------------|----------------------------|--------|
