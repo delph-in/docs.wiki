@@ -23,3 +23,14 @@ constructing the Summit schedule
 |----------------------------|-------------------|----------------------------|--------|
 | Proposer                   | Topic             | Moderator                  | Scribe |
 | [EmilyBender](EmilyBender) | Grammar Catalogue | [EmilyBender](EmilyBender) |        |
+
+## Special Interest Groups (SIGs)
+
+To prepare for the two days of sub-group activities, we invite advance
+registration of topics to be explored. For each such topic (aka SIG),
+there should be one contact person, and interested Summit participants
+are welcome to add their names or other comments to the SIG.
+
+\* Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
+
+-   ([StephanOepen](StephanOepen))
