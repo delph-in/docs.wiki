@@ -11,6 +11,6 @@ be posted here over the next couple of weeks.
 
 The space available to us at the DELPH-IN meeting is limited. For
 practical reasons, we ask HPSG attendees who would like to participate
-on July 6 to pre-register, by emailing summit**'@delph**'-in.net.
+on July 6 to pre-register, by emailing summit@delph-in.net.
 
 # Schedule
