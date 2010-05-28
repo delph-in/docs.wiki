@@ -61,11 +61,11 @@ For more information and links on recommended hotels see the
 
 ## Schedule
 
-|          |                                                            |
-|----------|------------------------------------------------------------|
-| 2-3 July | \[wiki:[ParisSchedule](ParisSchedule) In-group plenary\]   |
-| 4-5 July | \[wiki:[ParisSchedule](ParisSchedule) Sub-group meetings\] |
-| 6 July   | \[wiki:[ParisOpen](ParisOpen) Outward-facing plenary\]     |
+|          |                                                        |
+|----------|--------------------------------------------------------|
+| 2-3 July | In-group plenary                                       |
+| 4-5 July | Sub-group meetings                                     |
+| 6 July   | \[wiki:[ParisOpen](ParisOpen) Outward-facing plenary\] |
 
 ## Previous and Future Meetings
 
