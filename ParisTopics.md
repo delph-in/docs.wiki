@@ -35,4 +35,6 @@ are welcome to add their names or other comments to the SIG.
 
 \* Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
 
--   ([StephanOepen](StephanOepen))
+-   [StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer) (who
+    would put the focus a bit differently and call it Robust Real World
+    Document Parsing (RRWDP))
