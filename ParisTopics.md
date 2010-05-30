@@ -6,6 +6,7 @@ constructing the Summit schedule
 |                                  |                                                     |                 |                              |
 |----------------------------------|-----------------------------------------------------|-----------------|------------------------------|
 | Name                             | Title                                               | Outward-facing? | Long v. short                |
+| [HansUskoreit](/HansUskoreit)?   | Opening Remarks                                     | yes             | long?                        |
 | [BartCramer](BartCramer)         | Improving PET's efficiency using a generative model | no              | long?                        |
 | [EmilyBender](EmilyBender)       | Representing Information Structure in MRS           | no              | long (to include discussion) |
 | [StephanOepen](StephanOepen)     | Site Update: Oslo                                   | no              | short                        |
