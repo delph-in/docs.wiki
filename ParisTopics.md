@@ -11,6 +11,7 @@ constructing the Summit schedule
 | [EmilyBender](EmilyBender)       | Representing Information Structure in MRS           | no              | long (to include discussion) |
 | [StephanOepen](StephanOepen)     | Site Update: Oslo                                   | no              | short                        |
 | [UlrichSchaefer](UlrichSchaefer) | Project Update: TAKE Scientist's Workbench          | no              | short                        |
+| [GlennSlayden](GlennSlayden)     | A new TDL parser and unification engine for the CLI | no              | long                         |
 
 ## Demos
 
