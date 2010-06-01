@@ -83,12 +83,12 @@ only applicable for functions that output XML files.
 ## Pack
 
 The packing function converts any input to a packed representation and
-outputs this is XML
+outputs this as unpacked XML
 
 ## Unpack
 
 The unpacking functions converts any input to an unpacked representation
-and outputs this as XML
+and outputs this as packed XML
 
 ## Compare
 
