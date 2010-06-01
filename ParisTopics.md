@@ -14,7 +14,7 @@ constructing the Summit schedule
 | [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI       | no              | long                         |
 | [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET | willing         | short                        |
 | [AnnCopestake](AnnCopestake)                | DMRS                                                      | yes             | long (incl demo)             |
-| [AnnCopetake](/AnnCopetake)                 | Site Update: Cambridge                                    | no              | short                        |
+| [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                    | no              | short                        |
 
 ## Demos
 
