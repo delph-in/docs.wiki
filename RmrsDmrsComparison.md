@@ -63,6 +63,8 @@ line arguments.
 
 *-alt Output alternative XML format*
 
+DESCRIPTIONS:
+
 -o and its argument 'out' specify the file where results will be output.
 
 -gzip forces all output files to be gxzipped.
