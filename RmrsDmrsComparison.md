@@ -20,7 +20,7 @@ The tool has 5 different functions triggered by command line tags. A
 brief reminder of these usages can be found by running the tool with no
 arguments.
 
-USAGE 1: -compare \[options\] DMRS1in DMRS2in
+*USAGE 1: -compare \[options\] DMRS1in DMRS2in*
 
 USAGE 2: -pack \[options\] DMRSin out
 
