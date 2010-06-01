@@ -51,9 +51,17 @@ downloads section of the code hosting.
 The tool accepts several options that can be passed with the command
 line arguments.
 
-*OPTIONS:* *-o out Output File* *-gzip Output files using GZip* *-s Do
-not use sortinfo in node comparison* *-sh Output to shell ON* *-alt
-Output alternative XML format*
+*OPTIONS:*
+
+*-o out Output File*
+
+*-gzip Output files using GZip*
+
+*-s Do not use sortinfo in node comparison*
+
+*-sh Output to shell ON*
+
+*-alt Output alternative XML format*
 
 -o and its argument 'out' specify the file where results will be output.
 -gzip forces all output files to be gxzipped. -s ignores the 'sortinfo'
@@ -67,11 +75,24 @@ output XML files.
 
 ## Pack
 
-The packing function
+The packing function converts any input to a packed representation and
+outputs this is XML
 
 ## Unpack
 
+The unpacking functions converts any input to an unpacked representation
+and outputs this as XML
+
 ## Compare
+
+The comparison function reads two sets of DMRS representtations created
+using the same test set, but possibly different grammars, and compares
+the DMRS semantic structure. A parse is sa
+
+The output format of this function is as follows : \[sentence no.\]
+\[match status\] – \[number of parses in A\] & \[number of parses in A\]
+parses – \[number of parses that match\] - \[a list of matches with the
+format ‘(ID number from A : ID numbers in B that match)’\]
 
 ## Similarity
 
