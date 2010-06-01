@@ -64,12 +64,16 @@ line arguments.
 *-alt Output alternative XML format*
 
 -o and its argument 'out' specify the file where results will be output.
--gzip forces all output files to be gxzipped. -s ignores the 'sortinfo'
-fields in the DMRS node structures during comparison. This field cannot
-be set when packing or unpacking. -sh prints results to the shell as
-well as to any specified file. -alt changes the DMRS output format to
-the alternative format. This is only applicable for functions that
-output XML files.
+
+-gzip forces all output files to be gxzipped.
+
+-s ignores the 'sortinfo' fields in the DMRS node structures during
+comparison. This field cannot be set when packing or unpacking.
+
+-sh prints results to the shell as well as to any specified file.
+
+-alt changes the DMRS output format to the alternative format. This is
+only applicable for functions that output XML files.
 
 # Functions
 
