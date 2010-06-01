@@ -10,9 +10,10 @@ google code repository.
 
 <http://code.google.com/p/cstitproject/>
 
-Complete implementation details and framework explanations can be also
-be found under the repository download section in thesis.pdf. A brief
-explanation of functionality will be given here for convenience.
+**Complete implementation details and framework explanations can be also
+be found under the repository download section in thesis.pdf.**
+
+A brief explanation of functionality will be given here for convenience.
 
 # Usage
 
