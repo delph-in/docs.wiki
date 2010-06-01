@@ -1,9 +1,18 @@
 # Overview
 
-The RmrsDmrsComparison tool uses a packed version of the DMRS framework
-to perform operations and analysis of parses. The tool provides
-functionality to covert between packed and unpacked representations as
-well as several analysis tools.
+The ‘RmrsDmrsComparison’ tool operates on DMRS syntactic representation
+of sentences in XML format and stores them in memory using efficient
+data structures. These files contain many sentences each with many
+associated parses. The tool has five different usages triggered by
+different command line arguments.
+
+The packing and unpacking tags output the internal representation to an
+XML file in packed and unpacked DMRS representations respectively. The
+structural comparison option takes two sets of DMRS sentences and
+identifies which sentences are the same, different or partially match.
+Structural similarity identification compares two parses for common
+nodes and links and finally the duplicate mode and link identification
+tool finds duplicate nodes and links within a parse.
 
 Source code and a ready to run .jar file can be downloaded from the
 google code repository.
