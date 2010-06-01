@@ -20,15 +20,15 @@ The tool has 5 different functions triggered by command line tags. A
 brief reminder of these usages can be found by running the tool with no
 arguments.
 
-*USAGE 1: -compare \[options\] DMRS1in DMRS2in'*
+*USAGE 1: -compare \[options\] DMRS1in DMRS2in*
 
-USAGE 2: -pack \[options\] DMRSin out
+*USAGE 2: -pack \[options\] DMRSin out*
 
-USAGE 3: -unpack \[options\] DMRSin out
+*USAGE 3: -unpack \[options\] DMRSin out*
 
-USAGE 4: -parseSim \[options\] DMRS1in DMRS2in pairFile
+*USAGE 4: -parseSim \[options\] DMRS1in DMRS2in pairFile*
 
-USAGE 5: -duplicate \[options\] DMRS1in
+*USAGE 5: -duplicate \[options\] DMRS1in*
 
 Each of these usages are defined below.
 
@@ -51,9 +51,9 @@ downloads section of the code hosting.
 The tool accepts several options that can be passed with the command
 line arguments.
 
-OPTIONS: -o out Output File -gzip Output files using GZip -s Do not use
-sortinfo in node comparison -sh Output to shell ON -alt Output
-alternative XML format
+*OPTIONS:* *-o out Output File* *-gzip Output files using GZip* *-s Do
+not use sortinfo in node comparison* *-sh Output to shell ON* *-alt
+Output alternative XML format*
 
 -o and its argument 'out' specify the file where results will be output.
 -gzip forces all output files to be gxzipped. -s ignores the 'sortinfo'
