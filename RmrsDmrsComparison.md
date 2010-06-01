@@ -85,15 +85,56 @@ and outputs this as XML
 
 ## Compare
 
-The comparison function reads two sets of DMRS representtations created
-using the same test set, but possibly different grammars, and compares
-the DMRS semantic structure. A parse is sa
+The comparison function reads two sets of DMRS representations (created
+using the same test set but possibly different grammars) and compares
+the DMRS semantic structure.
 
-The output format of this function is as follows : \[sentence no.\]
-\[match status\] – \[number of parses in A\] & \[number of parses in A\]
-parses – \[number of parses that match\] - \[a list of matches with the
-format ‘(ID number from A : ID numbers in B that match)’\]
+Two sentences are considered equal if all parses in the sentence are
+equal to at least one parse in the opposing sentence. This is similar to
+a surjective relation except allows for spurious ambiguity (a single
+sentence contains two or more equal parses). Also, if two sentences are
+not equal they may be considered 'partially equal' (some but not all
+parses map) or 'not equal' (no parse in either sentence matches a parse
+in the other). Two parses are considered equal if there is a bijective
+equality mapping between their respective sets of nodes and links. In
+other words if two parses contain the same number of links and nodes,
+and every node and link in the one parse matches a node or link in the
+second parse then they are considered to be equal. The inclusion of
+‘sortinfo’ is optional.
+
+The output format of this function is as follows :
+
+\[sentence no.\] \[match status\] – \[number of parses in A\] & \[number
+of parses in A\] parses – \[number of parses that match\] - \[a list of
+matches with the format ‘(ID number from A : ID numbers in B that
+match)’\]
 
 ## Similarity
 
+The similarity algorithm identifies node and link commonalities and
+outputs them to a file. Nodes and links are considered equal if they are
+equal in all their fields except for ID numbers. The inclusion of
+'sortinfo' is optional.
+
+The output format of this function is a dmrs-pair list. This is very
+similar to the standard unpacked DMRS format except nodes contain two ID
+numbers, one for each of the nodes that match, and links contain two
+sets of node ID links, representing the nodes connected by the
+respective matching links. The output XML specification can be found on
+the source code hosting downloads page.
+
+<http://cstitproject.googlecode.com/files/xml%20descriptions.zip>
+
+In the case where multiple nodes or links in one set match one or
+multiple nodes or links in the other, then every combination of nodes
+and links are output.
+
 ## Duplicates
+
+The duplication tool analyses a single set of DMRS outputs for duplicate
+nodes and links. When a duplicate expression is found the sentence ID
+and parse ID it belongs to are output. The inclusion of 'sortinfo' is
+optional.
+
+The output is a simple ID pair list. If multiple duplication occurs in a
+file the ID numbers will be output several times.
