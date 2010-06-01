@@ -6,12 +6,12 @@ data structures. These files contain many sentences each with many
 associated parses. The tool has five different usages triggered by
 different command line arguments.
 
-The packing and unpacking tags output the internal representation to an
+The packing and unpacking tool output the internal representation to an
 XML file in packed and unpacked DMRS representations respectively. The
-structural comparison option takes two sets of DMRS sentences and
+structural comparison function takes two sets of DMRS sentences and
 identifies which sentences are the same, different or partially match.
 Structural similarity identification compares two parses for common
-nodes and links and finally the duplicate mode and link identification
+nodes and links and finally the duplicate node and link identification
 tool finds duplicate nodes and links within a parse.
 
 Source code and a ready to run .jar file can be downloaded from the
