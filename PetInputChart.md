@@ -17,7 +17,7 @@ multi-component entries.
 It extends the YY mode in that it allows to have structured input tokens
 to provide a means to encode, say, named entities resulting from base
 tokens. It also allows to specify modifications to feature structures
-(coming from lexicon entries.
+(coming from lexicon entries).
 
 It is called with -tok=pic\_counts and can be used in combination with
 -default-les (see the [PetInput](PetInput) page for details) to trigger
