@@ -27,10 +27,11 @@ constructing the Summit schedule
 
 ## Discussions
 
-|                            |                   |                            |        |
-|----------------------------|-------------------|----------------------------|--------|
-| Proposer                   | Topic             | Moderator                  | Scribe |
-| [EmilyBender](EmilyBender) | Grammar Catalogue | [EmilyBender](EmilyBender) |        |
+|                               |                   |                            |        |
+|-------------------------------|-------------------|----------------------------|--------|
+| Proposer                      | Topic             | Moderator                  | Scribe |
+| [EmilyBender](EmilyBender)    | Grammar Catalogue | [EmilyBender](EmilyBender) |        |
+| [RebeccaDrian](/RebeccaDrian) | Reproducibility   |                            |        |
 
 ## Special Interest Groups (SIGs)
 
