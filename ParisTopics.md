@@ -15,23 +15,28 @@ constructing the Summit schedule
 | [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET | willing         | short                        |
 | [AnnCopestake](AnnCopestake)                | DMRS                                                      | yes             | long (incl demo)             |
 | [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                    | no              | short                        |
+| [AntónioBranco](/Ant%C3%B3nioBranco)        | LXGram Status Update 2010                                 | no              | short                        |
+| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                  |                 |                              |
+| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing          |                 |                              |
 
 ## Demos
 
-|                                             |                              |               |                     |
-|---------------------------------------------|------------------------------|---------------|---------------------|
-| Name                                        | Topic                        | Proposed Role | Plenary v. subgroup |
-| [BartCramer](BartCramer)                    | CFG Filtering                | Presenter     | plenary?            |
-| [EmilyBender](EmilyBender)                  | Grammar Matrix customization | Presenter     | subgroup            |
-| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | PET Chart Mapping            | Participant   |                     |
+|                                             |                                     |               |                     |
+|---------------------------------------------|-------------------------------------|---------------|---------------------|
+| Name                                        | Topic                               | Proposed Role | Plenary v. subgroup |
+| [BartCramer](BartCramer)                    | CFG Filtering                       | Presenter     | plenary?            |
+| [EmilyBender](EmilyBender)                  | Grammar Matrix customization        | Presenter     | subgroup            |
+| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | PET Chart Mapping                   | Participant   |                     |
+| [AntónioBranco](/Ant%C3%B3nioBranco)        | Treebank-induced Portuguese parsers | Presenter     |                     |
 
 ## Discussions
 
-|                               |                   |                            |        |
-|-------------------------------|-------------------|----------------------------|--------|
-| Proposer                      | Topic             | Moderator                  | Scribe |
-| [EmilyBender](EmilyBender)    | Grammar Catalogue | [EmilyBender](EmilyBender) |        |
-| [RebeccaDrian](/RebeccaDrian) | Reproducibility   |                            |        |
+|                                      |                   |                            |        |
+|--------------------------------------|-------------------|----------------------------|--------|
+| Proposer                             | Topic             | Moderator                  | Scribe |
+| [EmilyBender](EmilyBender)           | Grammar Catalogue | [EmilyBender](EmilyBender) |        |
+| [RebeccaDrian](/RebeccaDrian)        | Reproducibility   |                            |        |
+| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling      |                            |        |
 
 ## Special Interest Groups (SIGs)
 
