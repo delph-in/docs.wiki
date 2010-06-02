@@ -28,7 +28,7 @@ access control.
 
 -   [FrancisBond](FrancisBond) (July 2-10)
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) (July2-4)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
@@ -38,7 +38,7 @@ access control.
 
 -   [AnnCopestake](AnnCopestake) (July 2-6)
 
--   [FranciscoCosta](FranciscoCosta)
+-   [FranciscoCosta](FranciscoCosta) (July2-4)
 
 -   [PeterCorbett](/PeterCorbett)
 
@@ -148,7 +148,7 @@ access control.
 
 -   [MelanieSiegel](/MelanieSiegel) (July 2-6)
 
--   [JoaoSilva](JoaoSilva)
+-   [JoaoSilva](JoaoSilva) (July2-4)
 
 -   [GlennSlayden](GlennSlayden) (July 2-6)
 
