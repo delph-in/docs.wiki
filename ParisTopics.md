@@ -16,8 +16,8 @@ constructing the Summit schedule
 | [AnnCopestake](AnnCopestake)                | DMRS                                                      | yes             | long (incl demo)             |
 | [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                    | no              | short                        |
 | [AntónioBranco](/Ant%C3%B3nioBranco)        | LXGram Status Update 2010                                 | no              | short                        |
-| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                  |                 |                              |
-| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing          |                 |                              |
+| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                  | no              | short                        |
+| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing          | no              | short                        |
 
 ## Demos
 
