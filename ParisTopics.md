@@ -31,12 +31,13 @@ constructing the Summit schedule
 
 ## Discussions
 
-|                                      |                   |                            |        |
-|--------------------------------------|-------------------|----------------------------|--------|
-| Proposer                             | Topic             | Moderator                  | Scribe |
-| [EmilyBender](EmilyBender)           | Grammar Catalogue | [EmilyBender](EmilyBender) |        |
-| [RebeccaDrian](/RebeccaDrian)        | Reproducibility   |                            |        |
-| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling      |                            |        |
+|                                      |                        |                            |        |
+|--------------------------------------|------------------------|----------------------------|--------|
+| Proposer                             | Topic                  | Moderator                  | Scribe |
+| [EmilyBender](EmilyBender)           | Grammar Catalogue      | [EmilyBender](EmilyBender) |        |
+| [RebeccaDrian](/RebeccaDrian)        | Reproducibility        |                            |        |
+| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling           |                            |        |
+| [EmilyBender](EmilyBender)           | Defeasible Constraints |                            |        |
 
 ## Special Interest Groups (SIGs)
 
