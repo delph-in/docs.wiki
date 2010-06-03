@@ -9,6 +9,7 @@ constructing the Summit schedule
 | [HansUszkoreit](HansUszkoreit)?             | Opening Remarks                                           | yes             | long?                        |
 | [BartCramer](BartCramer)                    | Improving PET's efficiency using a generative model       | no              | long?                        |
 | [EmilyBender](EmilyBender)                  | Representing Information Structure in MRS                 | no              | long (to include discussion) |
+| [SanghounSong](SanghounSong)                | (More on Information Structure)                           | no              | short                        |
 | [StephanOepen](StephanOepen)                | Site Update: Oslo                                         | no              | short                        |
 | [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                | no              | short                        |
 | [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI       | no              | medium                       |
