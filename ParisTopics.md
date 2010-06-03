@@ -11,7 +11,7 @@ constructing the Summit schedule
 | [EmilyBender](EmilyBender)                  | Representing Information Structure in MRS                 | no              | long (to include discussion) |
 | [StephanOepen](StephanOepen)                | Site Update: Oslo                                         | no              | short                        |
 | [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                | no              | short                        |
-| [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI       | no              | long                         |
+| [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI       | no              | medium                       |
 | [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET | willing         | short                        |
 | [AnnCopestake](AnnCopestake)                | DMRS                                                      | yes             | long (incl demo)             |
 | [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                    | no              | short                        |
