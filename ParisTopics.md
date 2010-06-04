@@ -21,6 +21,8 @@ constructing the Summit schedule
 | [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing                                        | no              | short                        |
 | [AurelieHerbelot](/AurelieHerbelot)         | Underspecified Quantification                                                           | no              | medium                       |
 | [MichaelGoodman](MichaelGoodman)            | INFLECTED++: Rethinking the Customization of Morphotactic Systems in the Grammar Matrix | yes             | long                         |
+| [BertholdCrysmann](BertholdCrysmann)        | Hausa Grammar (HaG)                                                                     | yes             | long                         |
+| [GisleYtrestøl](/GisleYtrest%C3%B8l)        | Incremental transition-based HPSG Parsing                                               | no              | medium/long                  |
 
 ## Demos
 
@@ -36,14 +38,15 @@ constructing the Summit schedule
 
 ## Discussions
 
-|                                      |                                           |                            |        |
-|--------------------------------------|-------------------------------------------|----------------------------|--------|
-| Proposer                             | Topic                                     | Moderator                  | Scribe |
-| [EmilyBender](EmilyBender)           | Grammar Catalogue                         | [EmilyBender](EmilyBender) |        |
-| [RebeccaDrian](/RebeccaDrian)        | Reproducibility                           |                            |        |
-| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling                              |                            |        |
-| [EmilyBender](EmilyBender)           | Defeasible Constraints                    |                            |        |
-| [MichaelGoodman](MichaelGoodman)     | Code Repository/Bug Tracker Consolidation |                            |        |
+|                                      |                                                                          |                            |        |
+|--------------------------------------|--------------------------------------------------------------------------|----------------------------|--------|
+| Proposer                             | Topic                                                                    | Moderator                  | Scribe |
+| [EmilyBender](EmilyBender)           | Grammar Catalogue                                                        | [EmilyBender](EmilyBender) |        |
+| [RebeccaDrian](/RebeccaDrian)        | Reproducibility                                                          |                            |        |
+| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling                                                             |                            |        |
+| [EmilyBender](EmilyBender)           | Defeasible Constraints                                                   |                            |        |
+| [MichaelGoodman](MichaelGoodman)     | Code Repository/Bug Tracker Consolidation                                |                            |        |
+| [GisleYtrestøl](/GisleYtrest%C3%B8l) | Machine learning approaches to NLP/HPSG, especially parsing/supertagging |                            |        |
 
 ## Special Interest Groups (SIGs)
 
