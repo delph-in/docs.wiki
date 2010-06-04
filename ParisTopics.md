@@ -23,6 +23,8 @@ constructing the Summit schedule
 | [MichaelGoodman](MichaelGoodman)            | INFLECTED++: Rethinking the Customization of Morphotactic Systems in the Grammar Matrix | yes             | long                         |
 | [BertholdCrysmann](BertholdCrysmann)        | Hausa Grammar (HaG)                                                                     | yes             | long                         |
 | [GisleYtrestøl](/GisleYtrest%C3%B8l)        | Incremental transition-based HPSG Parsing                                               | no              | medium/long                  |
+| [AntskeFokkens](AntskeFokkens)              | A comparative study of auxiliary implementations for the matrix customization system    | no              | medium/long                  |
+| multiple                                    | Subgroup activities announcements                                                       | no              | long                         |
 
 ## Demos
 
@@ -38,15 +40,16 @@ constructing the Summit schedule
 
 ## Discussions
 
-|                                      |                                                                          |                            |        |
-|--------------------------------------|--------------------------------------------------------------------------|----------------------------|--------|
-| Proposer                             | Topic                                                                    | Moderator                  | Scribe |
-| [EmilyBender](EmilyBender)           | Grammar Catalogue                                                        | [EmilyBender](EmilyBender) |        |
-| [RebeccaDrian](/RebeccaDrian)        | Reproducibility                                                          |                            |        |
-| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling                                                             |                            |        |
-| [EmilyBender](EmilyBender)           | Defeasible Constraints                                                   |                            |        |
-| [MichaelGoodman](MichaelGoodman)     | Code Repository/Bug Tracker Consolidation                                |                            |        |
-| [GisleYtrestøl](/GisleYtrest%C3%B8l) | Machine learning approaches to NLP/HPSG, especially parsing/supertagging |                            |        |
+|                                      |                                                                                          |                            |        |
+|--------------------------------------|------------------------------------------------------------------------------------------|----------------------------|--------|
+| Proposer                             | Topic                                                                                    | Moderator                  | Scribe |
+| [EmilyBender](EmilyBender)           | Grammar Catalogue                                                                        | [EmilyBender](EmilyBender) |        |
+| [RebeccaDrian](/RebeccaDrian)        | Reproducibility                                                                          |                            |        |
+| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling                                                                             |                            |        |
+| [EmilyBender](EmilyBender)           | Defeasible Constraints                                                                   |                            |        |
+| [MichaelGoodman](MichaelGoodman)     | Code Repository/Bug Tracker Consolidation                                                |                            |        |
+| [GisleYtrestøl](/GisleYtrest%C3%B8l) | Machine learning approaches to NLP/HPSG, especially parsing/supertagging                 |                            |        |
+| [AntskeFokkens](AntskeFokkens)       | Matrix reloaded: How to improve interaction between matrix dev & other grammar engineers |                            |        |
 
 ## Special Interest Groups (SIGs)
 
