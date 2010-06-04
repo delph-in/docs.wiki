@@ -3,42 +3,47 @@ constructing the Summit schedule
 
 ## Presentations
 
-|                                             |                                                           |                 |                              |
-|---------------------------------------------|-----------------------------------------------------------|-----------------|------------------------------|
-| Name                                        | Title                                                     | Outward-facing? | Long v. short                |
-| [HansUszkoreit](HansUszkoreit)?             | Opening Remarks                                           | yes             | long?                        |
-| [BartCramer](BartCramer)                    | Improving PET's efficiency using a generative model       | no              | long?                        |
-| [EmilyBender](EmilyBender)                  | Representing Information Structure in MRS                 | no              | long (to include discussion) |
-| [SanghounSong](SanghounSong)                | (More on Information Structure)                           | no              | short                        |
-| [StephanOepen](StephanOepen)                | Site Update: Oslo                                         | no              | short                        |
-| [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                | no              | short                        |
-| [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI       | no              | medium                       |
-| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET | willing         | short                        |
-| [AnnCopestake](AnnCopestake)                | DMRS                                                      | yes             | long (incl demo)             |
-| [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                    | no              | short                        |
-| [AntónioBranco](/Ant%C3%B3nioBranco)        | LXGram Status Update 2010                                 | no              | short                        |
-| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                  | no              | short                        |
-| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing          | no              | short                        |
+|                                             |                                                                                         |                 |                              |
+|---------------------------------------------|-----------------------------------------------------------------------------------------|-----------------|------------------------------|
+| Name                                        | Title                                                                                   | Outward-facing? | Long v. short                |
+| [HansUszkoreit](HansUszkoreit)?             | Opening Remarks                                                                         | yes             | long?                        |
+| [BartCramer](BartCramer)                    | Improving PET's efficiency using a generative model                                     | no              | long?                        |
+| [EmilyBender](EmilyBender)                  | Representing Information Structure in MRS                                               | no              | long (to include discussion) |
+| [SanghounSong](SanghounSong)                | (More on Information Structure)                                                         | no              | short                        |
+| [StephanOepen](StephanOepen)                | Site Update: Oslo                                                                       | no              | short                        |
+| [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                                              | no              | short                        |
+| [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI                                     | no              | medium                       |
+| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET                               | yes             | short                        |
+| [AnnCopestake](AnnCopestake)                | DMRS                                                                                    | yes             | long (incl demo)             |
+| [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                                                  | no              | short                        |
+| [AntónioBranco](/Ant%C3%B3nioBranco)        | LXGram Status Update 2010                                                               | no              | short                        |
+| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                                                | no              | short                        |
+| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing                                        | no              | short                        |
+| [AurelieHerbelot](/AurelieHerbelot)         | Underspecified Quantification                                                           | no              | medium                       |
+| [MichaelGoodman](MichaelGoodman)            | INFLECTED++: Rethinking the Customization of Morphotactic Systems in the Grammar Matrix | yes             | long                         |
 
 ## Demos
 
-|                                             |                                     |               |                     |
-|---------------------------------------------|-------------------------------------|---------------|---------------------|
-| Name                                        | Topic                               | Proposed Role | Plenary v. subgroup |
-| [BartCramer](BartCramer)                    | CFG Filtering                       | Presenter     | plenary?            |
-| [EmilyBender](EmilyBender)                  | Grammar Matrix customization        | Presenter     | subgroup            |
-| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | PET Chart Mapping                   | Participant   |                     |
-| [AntónioBranco](/Ant%C3%B3nioBranco)        | Treebank-induced Portuguese parsers | Presenter     |                     |
+|                                             |                                                                                                           |               |                     |
+|---------------------------------------------|-----------------------------------------------------------------------------------------------------------|---------------|---------------------|
+| Name                                        | Topic                                                                                                     | Proposed Role | Plenary v. subgroup |
+| [BartCramer](BartCramer)                    | CFG Filtering                                                                                             | Presenter     | plenary?            |
+| [EmilyBender](EmilyBender)                  | Grammar Matrix customization                                                                              | Presenter     | subgroup            |
+| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | PET Chart Mapping                                                                                         | Participant   |                     |
+| [AntónioBranco](/Ant%C3%B3nioBranco)        | Treebank-induced Portuguese parsers                                                                       | Presenter     |                     |
+| [MichaelGoodman](MichaelGoodman)            | Setting up Egad for Error Mining Grammars                                                                 | Presenter     |                     |
+| [MichaelGoodman](MichaelGoodman)            | Parsing/Generating for practical uses (e.g. non-academic, such as for websites, low-memory devices, etc.) |               |                     |
 
 ## Discussions
 
-|                                      |                        |                            |        |
-|--------------------------------------|------------------------|----------------------------|--------|
-| Proposer                             | Topic                  | Moderator                  | Scribe |
-| [EmilyBender](EmilyBender)           | Grammar Catalogue      | [EmilyBender](EmilyBender) |        |
-| [RebeccaDrian](/RebeccaDrian)        | Reproducibility        |                            |        |
-| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling           |                            |        |
-| [EmilyBender](EmilyBender)           | Defeasible Constraints |                            |        |
+|                                      |                                           |                            |        |
+|--------------------------------------|-------------------------------------------|----------------------------|--------|
+| Proposer                             | Topic                                     | Moderator                  | Scribe |
+| [EmilyBender](EmilyBender)           | Grammar Catalogue                         | [EmilyBender](EmilyBender) |        |
+| [RebeccaDrian](/RebeccaDrian)        | Reproducibility                           |                            |        |
+| [AntónioBranco](/Ant%C3%B3nioBranco) | OOV Handling                              |                            |        |
+| [EmilyBender](EmilyBender)           | Defeasible Constraints                    |                            |        |
+| [MichaelGoodman](MichaelGoodman)     | Code Repository/Bug Tracker Consolidation |                            |        |
 
 ## Special Interest Groups (SIGs)
 
