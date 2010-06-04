@@ -42,9 +42,9 @@ access control.
 
 -   [PeterCorbett](/PeterCorbett)
 
--   [BartCramer](BartCramer) (2-6)
+-   [BartCramer](BartCramer) (July 2-6)
 
--   [BertholdCrysmann](BertholdCrysmann) (5-10)
+-   [BertholdCrysmann](BertholdCrysmann) (July 5-10)
 
 -   [ScottDrellishak](ScottDrellishak)
 
