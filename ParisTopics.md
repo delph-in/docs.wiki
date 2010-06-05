@@ -9,7 +9,7 @@ constructing the Summit schedule
 | [HansUszkoreit](HansUszkoreit)?             | Opening Remarks                                                                         | yes             | long?                        |
 | [BartCramer](BartCramer)                    | Improving PET's efficiency using a generative model                                     | no              | long?                        |
 | [EmilyBender](EmilyBender)                  | Representing Information Structure in MRS                                               | no              | long (to include discussion) |
-| [SanghounSong](SanghounSong)                | (More on Information Structure)                                                         | no              | short                        |
+| [SanghounSong](SanghounSong)                | Implementing Information Structure in HPSG/MRS                                          | no              | short                        |
 | [StephanOepen](StephanOepen)                | Site Update: Oslo                                                                       | no              | short                        |
 | [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                                              | no              | short                        |
 | [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI                                     | no              | medium                       |
@@ -25,6 +25,7 @@ constructing the Summit schedule
 | [GisleYtrestøl](/GisleYtrest%C3%B8l)        | Incremental transition-based HPSG Parsing                                               | no              | medium/long                  |
 | [AntskeFokkens](AntskeFokkens)              | A comparative study of auxiliary implementations for the matrix customization system    | no              | medium/long                  |
 | multiple                                    | Subgroup activities announcements                                                       | no              | long                         |
+| [JongBokKim](JongBokKim)                    | Korean Resource Grammar: Status Quo and Future Directions                               | no              | short                        |
 
 ## Demos
 
