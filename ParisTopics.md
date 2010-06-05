@@ -3,35 +3,30 @@ constructing the Summit schedule
 
 ## Presentations
 
-|                                 |                                                     |                 |                              |
-|---------------------------------|-----------------------------------------------------|-----------------|------------------------------|
-| Name                            | Title                                               | Outward-facing? | Long v. short                |
-| [HansUszkoreit](HansUszkoreit)? | Opening Remarks                                     | yes             | long?                        |
-| [BartCramer](BartCramer)        | Improving PET's efficiency using a generative model | no              | long?                        |
-| [EmilyBender](EmilyBender)      | Representing Information Structure in MRS           | no              | long (to include discussion) |
-
-\|\| [FrancisBond](FrancisBond) \|\| Site introduction NTU \|\| no \|\|
-short \|\|
-
-|                                             |                                                                                         |     |                  |
-|---------------------------------------------|-----------------------------------------------------------------------------------------|-----|------------------|
-| [SanghounSong](SanghounSong)                | Implementing Information Structure in HPSG/MRS                                          | no  | short            |
-| [StephanOepen](StephanOepen)                | Site Update: Oslo                                                                       | no  | short            |
-| [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                                              | no  | short            |
-| [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI                                     | no  | medium           |
-| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET                               | yes | short            |
-| [AnnCopestake](AnnCopestake)                | DMRS                                                                                    | yes | long (incl demo) |
-| [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                                                  | no  | short            |
-| [AntónioBranco](/Ant%C3%B3nioBranco)        | LXGram Status Update 2010                                                               | no  | short            |
-| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                                                | no  | short            |
-| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing                                        | no  | short            |
-| [AurelieHerbelot](/AurelieHerbelot)         | Underspecified Quantification                                                           | no  | medium           |
-| [MichaelGoodman](MichaelGoodman)            | INFLECTED++: Rethinking the Customization of Morphotactic Systems in the Grammar Matrix | yes | long             |
-| [BertholdCrysmann](BertholdCrysmann)        | Hausa Grammar (HaG)                                                                     | yes | long             |
-| [GisleYtrestøl](/GisleYtrest%C3%B8l)        | Incremental transition-based HPSG Parsing                                               | no  | medium/long      |
-| [AntskeFokkens](AntskeFokkens)              | A comparative study of auxiliary implementations for the matrix customization system    | no  | medium/long      |
-| multiple                                    | Subgroup activities announcements                                                       | no  | long             |
-| [JongBokKim](JongBokKim)                    | Korean Resource Grammar: Status Quo and Future Directions                               | no  | short            |
+|                                             |                                                                                         |                 |                              |
+|---------------------------------------------|-----------------------------------------------------------------------------------------|-----------------|------------------------------|
+| Name                                        | Title                                                                                   | Outward-facing? | Long v. short                |
+| [HansUszkoreit](HansUszkoreit)?             | Opening Remarks                                                                         | yes             | long?                        |
+| [BartCramer](BartCramer)                    | Improving PET's efficiency using a generative model                                     | no              | long?                        |
+| [EmilyBender](EmilyBender)                  | Representing Information Structure in MRS                                               | no              | long (to include discussion) |
+| [FrancisBond](FrancisBond)                  | Site introduction NTU                                                                   | no              | short                        |
+| [SanghounSong](SanghounSong)                | Implementing Information Structure in HPSG/MRS                                          | no              | short                        |
+| [StephanOepen](StephanOepen)                | Site Update: Oslo                                                                       | no              | short                        |
+| [UlrichSchaefer](UlrichSchaefer)            | Project Update: TAKE Scientist's Workbench                                              | no              | short                        |
+| [GlennSlayden](GlennSlayden)                | A new TDL parser and unification engine for the CLI                                     | no              | medium                       |
+| [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) | First Steps in Multimodal Grammar Development in LKB& PET                               | yes             | short                        |
+| [AnnCopestake](AnnCopestake)                | DMRS                                                                                    | yes             | long (incl demo)             |
+| [AnnCopestake](AnnCopestake)                | Site Update: Cambridge                                                                  | no              | short                        |
+| [AntónioBranco](/Ant%C3%B3nioBranco)        | LXGram Status Update 2010                                                               | no              | short                        |
+| [JoãoSilva](/Jo%C3%A3oSilva)                | Assigning Lexical Types to Unknown Words                                                | no              | short                        |
+| [FranciscoCosta](FranciscoCosta)            | From Shallow to Deep Tense and Aspect Processing                                        | no              | short                        |
+| [AurelieHerbelot](/AurelieHerbelot)         | Underspecified Quantification                                                           | no              | medium                       |
+| [MichaelGoodman](MichaelGoodman)            | INFLECTED++: Rethinking the Customization of Morphotactic Systems in the Grammar Matrix | yes             | long                         |
+| [BertholdCrysmann](BertholdCrysmann)        | Hausa Grammar (HaG)                                                                     | yes             | long                         |
+| [GisleYtrestøl](/GisleYtrest%C3%B8l)        | Incremental transition-based HPSG Parsing                                               | no              | medium/long                  |
+| [AntskeFokkens](AntskeFokkens)              | A comparative study of auxiliary implementations for the matrix customization system    | no              | medium/long                  |
+| multiple                                    | Subgroup activities announcements                                                       | no              | long                         |
+| [JongBokKim](JongBokKim)                    | Korean Resource Grammar: Status Quo and Future Directions                               | no              | short                        |
 
 ## Demos
 
