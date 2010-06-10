@@ -73,3 +73,12 @@ are welcome to add their names or other comments to the SIG.
 \* Chart mapping and prosodic structures; temporal constraints
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
+
+\* Multilingual Grammar engineering with treebanks and core grammars.
+
+-   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang)
+
+\* Matrix topics: Providing multiple analyses for the same phenomenon,
+top-down v. bottom-up library development, documentation
+
+-   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender)
