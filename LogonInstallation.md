@@ -151,6 +151,10 @@ double-click on one of the red numbers in the column labelled MRS; the
 LKB MRS browser should pop up, and the *Previous* and *Next* buttons
 navigate through results in case of multiple MRSs.
 
+If you have trouble running the *logon* binary, checkout the
+\[wiki:[LkbInstallation](LkbInstallation) LKB Installation page\],
+especially the final section on troubleshooting.
+
 # (4) Batch Processing
 
 The LOGON tree includes a number of scripts to automate batch parsing,
