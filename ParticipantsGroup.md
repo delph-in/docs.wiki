@@ -134,7 +134,7 @@ access control.
 
 -   [WoodleyPackard](/WoodleyPackard)
 
--   [LauriePoulson](LauriePoulson)
+-   [LauriePoulson](LauriePoulson) (July 2 to July 7)
 
 -   [CjRupp](/CjRupp)
 
