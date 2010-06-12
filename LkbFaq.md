@@ -126,6 +126,16 @@ grammars, such as the ERG, now (May 2006) require at least 0.5 GByte
 the default Allegro images if you are compiling your own LKB with 32-bit
 Allegro Common Lisp. Please see $DELPHINHOME/lkb/etc/bclim.lisp.
 
+This can also happen if your Linux distribution is using
+\[\[<http://en.wikipedia.org/wiki/Prelink> prelinking\]. Prelinking is a
+performance optimization that avoids having to relocate shared libraries
+as they're loaded; however, it can cause the shared libraries to load
+lower in RAM, where they interfere with the LISP heap. You can remove
+the prelink data and force the libraries to be relocated as they're
+loaded by running the command "prelink -u -a" as root, then rebooting.
+Note that there may be a cron job that periodically updates prelink
+data; unless you disable this job, the problem will return later.
+
 ### Loading a second grammar in a session
 
 Although the LKB is generally robust to loading revised versions of the
