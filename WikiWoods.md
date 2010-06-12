@@ -9,11 +9,8 @@ general methodology is provided by
 [itsdb](/itsdb) form only, for the time being) are available for
 download (see below); please consult the related [WeScience](WeScience)
 page for (emerging) instructions on how to utilize this data. The first
-public release will be finalized for download from this site on or
-before June 1, 2010. At present, final [itsdb](/itsdb) treebanks are
-available for download (see below), but we have yet to complete the
-exports to textual form (which, in an uninteresting technical sense,
-turns out to be a harder problem than the parsing proper :-).
+public release is now available for download from this site, in two
+different formats (see below).
 
 # Corpus Organization
 
@@ -40,25 +37,19 @@ As of May 2010, parsing the WikiWoods corpus is complete, and
 \[<http://www.delph-in.net/wikiwoods/1004> download\] (typically, one
 would extract the HPSG derivation from the 'result' relation, i.e. field
 \#11 of the underlying tsdb(1) data files). Each archive contains
-[itsdb](/itsdb) data files for 1000 WikiWoods segments, and the files
-are designed to 'plug into' the directory structure of the so-called
-\[wiki:[LogonTop](LogonTop) LOGON\] distribution.
+[itsdb](/itsdb) data files for about 1300 WikiWoods segments, and the
+files are designed to 'plug into' the directory structure of the
+so-called \[wiki:[LogonTop](LogonTop) LOGON\] distribution.
 
 To simplify access to the derivation trees, and to readily make
 available other views on the HPSG analyses—as described by
 \[<http://www.delph-in.net/wikiwoods/lrec10.pdf> Flickinger et al.
-(2010)\]—we are currently working to also provide a set of plain text
-files, exported from [itsdb](/itsdb). This process is delayed by a few
-more days, as it turns out that our traditional approach of creating one
-(compressed) file per sentence does not scale well: 55 million files are
-hard on the file system, and near-lethal on the back-up system. Thus, we
-need to adapt the software to export a single, internally structured
-file per profile and then have to re-run the export (as of May 27,
-2010). However, a non-trivial subset of export jobs causes kernel panics
-on some of the cluster nodes, a mystery that is currently being
-investigated. Over the next few days, we will populate the
-\[<http://www.delph-in.net/wikiwoods/1004> download site\] with export
-files.
+(2010)\]—we also provide a set of plain text files, exported from
+[itsdb](/itsdb). As of early June, export files are available for
+\[<http://www.delph-in.net/wikiwoods/1004> download\] as ten archives,
+each containing compressed export files for about 1300 segments. Due to
+technical issues in a few corner cases, some 57 segments are currently
+still missing from these exports.
 
 # Acknowledgements
 
