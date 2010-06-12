@@ -127,7 +127,7 @@ the default Allegro images if you are compiling your own LKB with 32-bit
 Allegro Common Lisp. Please see $DELPHINHOME/lkb/etc/bclim.lisp.
 
 This can also happen if your Linux distribution is using
-\[\[<http://en.wikipedia.org/wiki/Prelink> prelinking\]. Prelinking is a
+\[<http://en.wikipedia.org/wiki/Prelink> prelinking\]. Prelinking is a
 performance optimization that avoids having to relocate shared libraries
 as they're loaded; however, it can cause the shared libraries to load
 lower in RAM, where they interfere with the LISP heap. You can remove
