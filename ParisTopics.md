@@ -56,6 +56,7 @@ constructing the Summit schedule
 | [MichaelGoodman](MichaelGoodman)     | Code Repository/Bug Tracker Consolidation                                                |                            |        |
 | [GisleYtrestøl](/GisleYtrest%C3%B8l) | Machine learning approaches to NLP/HPSG, especially parsing/supertagging                 |                            |        |
 | [AntskeFokkens](AntskeFokkens)       | Matrix reloaded: How to improve interaction between matrix dev & other grammar engineers |                            |        |
+| all                                  | Business meeting                                                                         |                            |        |
 
 ## Special Interest Groups (SIGs)
 
@@ -82,3 +83,5 @@ are welcome to add their names or other comments to the SIG.
 top-down v. bottom-up library development, documentation
 
 -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender)
+
+\* Standing committee meeting
