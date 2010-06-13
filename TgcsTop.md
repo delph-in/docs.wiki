@@ -13,3 +13,5 @@ able to do the following:
 -   Load feature structures into an internal representation that is
     hoped to support efficient DAG unification;
 -   Display feature structures in a embryonic style inspired by LUI.
+
+\[<http://www.computational-semantics.com/webshare/20100613-demo.png>\]
