@@ -48,7 +48,7 @@ available other views on the HPSG analyses—as described by
 [itsdb](/itsdb). As of early June, export files are available for
 \[<http://www.delph-in.net/wikiwoods/1004> download\] as ten archives,
 each containing compressed export files for about 1300 segments. Due to
-technical issues in a few corner cases, some 57 segments are currently
+technical issues in a few corner cases, some 30 segments are currently
 still missing from these exports.
 
 # Acknowledgements
