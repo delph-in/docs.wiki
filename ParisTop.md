@@ -3,10 +3,11 @@ between July 2 - 6, 2010 in Paris, France, immediately preceding HPSG
 2010. Please register the dates you intend to attend on the
 [ParticipantsGroup](ParticipantsGroup) page.
 
-The HPSG organizers do not charge registration fee for the summit. They
-do hope delph-in participants will consider to stay for the HPSG
-conference and register for the conference. There will be a small
-coffee-break fee of approximately 10 Euro.
+The HPSG organizers do not charge us for the local infrastructure, but
+DELPH-IN participants who want to stay on for the HPSG conference (or
+part of it) should register. For some days of the DELPH-IN Summit, we
+have pre-ordered coffee breaks; to pay for these, there will be a fee of
+approximately ten Euros.
 
 ## Venue
 
