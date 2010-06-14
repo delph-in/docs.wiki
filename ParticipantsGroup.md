@@ -14,7 +14,7 @@ access control.
 
 -   [DarrenAppling](DarrenAppling)
 
--   [TaniaAvgustinova](TaniaAvgustinova)
+-   [TaniaAvgustinova](TaniaAvgustinova) (July 2-5, not sure yet)
 
 -   [TimBaldwin](TimBaldwin)
 
