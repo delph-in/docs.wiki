@@ -39,3 +39,56 @@ limits, the focus in high-performance computing now concerns multi-core
 processors. Accordingly, another goal of this project is to examine
 opportunities for concurrent programming in the processing of analytical
 grammars.
+
+## References
+
+Ulrich Callmeier. 2001. Efficient Parsing with Large-Scale Unification
+Grammars. MA Thesis, Universität des Saarlandes - Fachrichtung
+Informatik.
+
+Ulrich Callmeier. 2000. PET: a platform for experimentation with
+efficient HPSG processing techniques. *Natural Language Engineering*
+6(1): 99-107.
+
+Bernd Kiefer, Hans-Ulrich Krieger, John Carroll, and Rob Malouf. 1999. A
+Bag of Useful Techniques for Efficient and robust Parsing. In
+*Proceedings of the 37th annual meeting of the Association for
+Computational Linguistics*. 473-480
+
+Robert Malouf, John Carroll, and Ann Copestake. 2000. Robert Malouf,
+John Carroll, and Ann Copestake. 2000. Effcient feature structure
+operations witout compilation. *Natural Language Engineering*,
+1(1):1-18.
+
+Fernando C. N. Pereira. 1985. A structure-sharing representation for
+unification-based grammar formalisms. In *Proceedings of the 23rd Annual
+Meeting of the Association for Computational Linguistics*. Chicago, IL,
+8-12 July 1985, pages 137-144.
+
+Hideto Tomabechi. 1991. Quasi-destructive graph unification. In
+*Proceedings of the 29th Annual Meeting of the Association for
+Computational Linguistics*, Berkeley, CA.
+
+Hideto Tomabechi. 1992. Quasi-destructive graph unifications with
+structure-sharing. In Proceedings of the 15th International Conference
+on Computational Linguistics (COLING-92), Nantes, France.
+
+Hideto Tomabechi. 1995. Design of efficient unification for natural
+language. *Journal of Natural Language Processing*, 2(2):23-58.
+
+Marcel P. van Lohuizen. 1999. Parallel processing of natural language
+parsers. In PARCO '99.
+
+Marcel P. van Lohuizen. 2000. Exploiting parallelism in
+unification-based parsing. In *Proceedings of the Sixth International
+Workshop on Parsing Technologies (IWPT 2000), Trento, Italy*.
+
+Marcel P. van Lohuizen. 2000. Memory-efficient and Thread-safe
+Quasi-Destructive Graph Unification
+
+Marcel P. van Lohuizen. 2001. In *Proceedings of the 39th Meeting of the
+Association for Computational Linguistics*, Toulouse, France.
+
+David A. Wroblewski. 1987. Nondestructive graph unification. In
+*Proceedings of the 6th National Conference on Artificial Intelligence
+(AAAI-87)*, 582-589. Morgan Kaufmann.
