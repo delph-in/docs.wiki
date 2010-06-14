@@ -22,17 +22,16 @@ How to set up an MT system.
     (lkb::index-for-generator)
     (lkb::start-generator-server)
 
--   vpm mappings for everything both
+-   vpm mappings for everything in both directions
 
 <!-- -->
 
 -   2 See example systems in logon/uio
-    -   set up the translation grid
-
-    3 ... 4 profit
+    -   set up the translation grid in lkb/script
 
 ## Useful Pages
 
--   [NoJa](NoJa) --- an early adopter
+-   [NoJa](NoJa) --- an early adopter --- gives outlines of what to
+    change and where
 
 -   [LogonTransfer](LogonTransfer) --- Transfer Rules
