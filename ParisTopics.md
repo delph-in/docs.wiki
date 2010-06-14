@@ -84,4 +84,10 @@ top-down v. bottom-up library development, documentation
 
 -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender)
 
+\* PET road map.
+
+-   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
+    [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
+    [YiZhang](YiZhang)
+
 \* Standing committee meeting
