@@ -7,7 +7,7 @@
 | **Morning session 1**   |                                                                                      |                                               |
 | 9-9:30                  | Opening remarks                                                                      | Hans Uszkoreit                                |
 | 9:30-9:50               | Site Update: Oslo                                                                    | Stephan Oepen                                 |
-| 9:50-10:10              | Site Update: Cambridge                                                               | Ann Copestake                                 |
+| 9:50-10:10              | Site update: Saarbrücken                                                             | Yi Zhang                                      |
 | 10:10-10:30             | Site Update: UW                                                                      | Emily M. Bender                               |
 | *Coffee break*          |                                                                                      |                                               |
 | **Morning session 2**   |                                                                                      |                                               |
@@ -19,7 +19,7 @@
 | 12:45-13:00             | Bulgarian Matrix Grammar                                                             | Dan Flickinger and Petya Osenova              |
 | *Lunch*                 |                                                                                      |                                               |
 | **Afternoon session 1** |                                                                                      |                                               |
-| 14:30-14:50             | Site update: Saarbrücken                                                             | Yi Zhang                                      |
+| 14:30-14:50             | Site Update: Cambridge                                                               | Ann Copestake                                 |
 | 14:50-15:10             | Discussion: Grammar Catalogue                                                        | Moderator: Emily Bender; Scribe: Mike Goodman |
 | 15:10-15:40             | A new TDL parser and unification engine for the CLI ([TgcsTop](TgcsTop))             | Glenn Slayden                                 |
 | 15:40-16:00             | Project Update: TAKE Scientist's Workbench                                           | Ulrich Schaefer                               |
