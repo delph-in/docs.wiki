@@ -1,4 +1,85 @@
 # DELPH-IN 2010 Summit Schedule
 
-Detailed schedule for the first four days of the Paris Summit will be
-posted here.
+## July 2
+
+|                         |                                                                                      |                                               |
+|-------------------------|--------------------------------------------------------------------------------------|-----------------------------------------------|
+| **Morning session 1**   |                                                                                      |                                               |
+| 9-9:30                  | Opening remarks                                                                      | Hans Uszkoreit                                |
+| 9:30-9:50               | Site Update: Oslo                                                                    | Stephan Oepen                                 |
+| 9:50-10:10              | Site Update: Cambridge                                                               | Ann Copestake                                 |
+| 10:10-10:30             | Site Update: UW                                                                      | Emily M. Bender                               |
+| *Coffee break*          |                                                                                      |                                               |
+| **Morning session 2**   |                                                                                      |                                               |
+| 11:10-11:30             | LXGram Status Update 2010                                                            | Antonio Branco                                |
+| 11:30-11:50             | Site Update: UPF                                                                     | Montserrat Marimon                            |
+| 11:50-12:10             | Korean Resource Grammar: Status Quo and Future Directions                            | Jong Bok Kim                                  |
+| 12:10-12:30             | Site Introduction: NTU                                                               | Francis Bond                                  |
+| 12:30-12:45             | Mandarin Matrix Grammar                                                              | Dan Flickinger                                |
+| 12:45-13:00             | Bulgarian Matrix Grammar                                                             | Dan Flickinger and Petya Osenova              |
+| *Lunch*                 |                                                                                      |                                               |
+| **Afternoon session 1** |                                                                                      |                                               |
+| 14:30-14:50             | Site update: Saarbrücken                                                             | Yi Zhang                                      |
+| 14:50-15:10             | Discussion: Grammar Catalogue                                                        | Moderator: Emily Bender; Scribe: Mike Goodman |
+| 15:10-15:40             | A new TDL parser and unification engine for the CLI                                  | Glenn Slayden                                 |
+| 15:40-16:00             | Project Update: TAKE Scientist's Workbench                                           | Ulrich Schaefer                               |
+| *Coffee break*          |                                                                                      |                                               |
+| **Afternoon session 2** |                                                                                      |                                               |
+| 16:45-17:25             | A comparative study of auxiliary implementations for the Matrix customization system | Antske Fokkens                                |
+| 17:25-17:45             | Underspecified quantification                                                        | Aurelie Herbelot                              |
+| 17:45-18:15             | Subgroup activities announcements                                                    |                                               |
+
+## July 3
+
+|                         |                                                                                         |                                                    |
+|-------------------------|-----------------------------------------------------------------------------------------|----------------------------------------------------|
+| **Morning session 1**   |                                                                                         |                                                    |
+| 9-9:40                  | Improving PET's efficiency using a generative model                                     | Bart Cramer                                        |
+| 9:40-10:10              | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
+| 10:10-10:30             | TBA                                                                                     | TBA                                                |
+| 10:30-11:15             | *Coffee break*                                                                          |                                                    |
+| **Morning session 2**   |                                                                                         |                                                    |
+| 11:15-11:55             | Incremental transition-based HPSG parsing                                               | Gisle Ytrestol                                     |
+| 11:55-12:20             | Assigning Lexical Types to Unknown Words                                                | Joao Silva                                         |
+| 12:20-12:45             | From Shallow to Deep Tense and Aspect Processing                                        | Francisco Costa                                    |
+| 12:45-13:00             | Brief discussion: Defeasible constraints                                                | Moderator: Emily Bender; Scribe: Antske Fokkens    |
+| 13:00-14:30             | *Lunch*                                                                                 |                                                    |
+| **Afternoon session 1** |                                                                                         |                                                    |
+| 14:30-14:50             | Demo: CFG filtering                                                                     | Bart Cramer                                        |
+| 14:50-15:25             | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
+| 15:25-16:00             | Discussion: OOV Handling                                                                | Moderator: Antonio Branco; Scribe: Joao Silva      |
+| 16:00-16:45             | *Coffee break*                                                                          |                                                    |
+| **Afternoon session 2** |                                                                                         |                                                    |
+| 16:45-17:25             | Discussion: Improving interaction between Matrix developers and other grammar engineers | Moderator: Antske Fokkens; Scribe: Emily M. Bender |
+| 17:25-18:00             | Business meeting                                                                        |                                                    |
+| *Summit dinner*         |                                                                                         |                                                    |
+
+## July 4 (Subgroup activities)
+
+|                            |                     |
+|----------------------------|---------------------|
+| 9-10:30                    | Morning session 1   |
+| Standing committee meeting |                     |
+| ...                        |                     |
+| 10:30-11:15                | *Coffee break*      |
+| 11:15-13:00                | Morning session 2   |
+| 13:00-14:30                | *Lunch*             |
+| 14:30-16:00                | Afternoon session 1 |
+| 16:00-16:45                | *Coffee break*      |
+| 16:45-18:15                | Afternoon session 2 |
+
+## July 5 (Subgroup activities)
+
+|             |                     |
+|-------------|---------------------|
+| 9-10:30     | Morning session 1   |
+| 10:30-11:15 | *Coffee break*      |
+| 11:15-13:00 | Morning session 2   |
+| 13:00-14:30 | *Lunch*             |
+| 14:30-16:00 | Afternoon session 1 |
+| 16:00-16:45 | *Coffee break*      |
+| 16:45-18:15 | Afternoon session 2 |
+
+## July 6
+
+See [ParisOpen](ParisOpen)
