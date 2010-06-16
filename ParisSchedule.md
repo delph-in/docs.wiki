@@ -36,7 +36,7 @@
 | **Morning session 1**   |                                                                                         |                                                    |
 | 9-9:40                  | Improving PET's efficiency using a generative model                                     | Bart Cramer                                        |
 | 9:40-10:10              | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
-| 10:10-10:30             | TBA                                                                                     | TBA                                                |
+| 10:10-10:30             | Grammar update: La grenouille                                                           | Jesse Tseng                                        |
 | 10:30-11:15             | *Coffee break*                                                                          |                                                    |
 | **Morning session 2**   |                                                                                         |                                                    |
 | 11:15-11:55             | Incremental transition-based HPSG parsing                                               | Gisle Ytrestol                                     |
