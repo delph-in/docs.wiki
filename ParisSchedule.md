@@ -25,9 +25,9 @@
 | 15:40-16:00             | Project Update: TAKE Scientist's Workbench                                           | Ulrich Schaefer                               |
 | *Coffee break*          |                                                                                      |                                               |
 | **Afternoon session 2** |                                                                                      |                                               |
-| 16:45-17:25             | A comparative study of auxiliary implementations for the Matrix customization system | Antske Fokkens                                |
-| 17:25-17:45             | Underspecified quantification                                                        | Aurelie Herbelot                              |
-| 17:45-18:15             | Subgroup activities announcements                                                    |                                               |
+| 16:45-17:20             | A comparative study of auxiliary implementations for the Matrix customization system | Antske Fokkens                                |
+| 17:20-17:50             | Relation Extraction with Hybrid NLP                                                  | Feiyu Xu and Peter Adolphs                    |
+| 17:50-18:15             | Subgroup activities announcements                                                    |                                               |
 
 ## July 3
 
