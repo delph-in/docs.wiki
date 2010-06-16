@@ -29,6 +29,11 @@ Both locations are indicated on this
 \[<http://maps.google.com/maps/ms?ie=UTF8&hl=en&msa=0&msid=115273019064455425635.00047e2108945d9b1602c&ll=48.836362,2.321377&spn=0.077059,0.154324&z=13&iwloc=00047e263930105471d63>
 map\]
 
+**Restaurants near the sites**
+
+Thanks to Fabiola for creating this map with restaurants near the sites:
+\[<http://www.google.com/maps/ms?hl=fr&ie=UTF8&oe=UTF8&msa=0&msid=105483458122380392323.0004883445508b943aeba>\]
+
 ## Accommodations
 
 Because this is main tourist season in Paris, it is important to make
