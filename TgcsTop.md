@@ -70,24 +70,28 @@ Hideto Tomabechi. 1991. Quasi-destructive graph unification. In
 Computational Linguistics*, Berkeley, CA.
 
 Hideto Tomabechi. 1992. Quasi-destructive graph unifications with
-structure-sharing. In Proceedings of the 15th International Conference
-on Computational Linguistics (COLING-92), Nantes, France.
+structure-sharing. In *Proceedings of the 15th International Conference
+on Computational Linguistics (COLING-92), Nantes, France*.
 
 Hideto Tomabechi. 1995. Design of efficient unification for natural
 language. *Journal of Natural Language Processing*, 2(2):23-58.
 
 Marcel P. van Lohuizen. 1999. Parallel processing of natural language
-parsers. In PARCO '99.
+parsers. In *PARCO '99*.
 
 Marcel P. van Lohuizen. 2000. Exploiting parallelism in
 unification-based parsing. In *Proceedings of the Sixth International
 Workshop on Parsing Technologies (IWPT 2000), Trento, Italy*.
 
 Marcel P. van Lohuizen. 2000. Memory-efficient and Thread-safe
-Quasi-Destructive Graph Unification
+Quasi-Destructive Graph Unification. In *Proceedings of the 38th Meeting
+of the Association for Computational Linguistics, Hong Kong, China,
+2000*.
 
-Marcel P. van Lohuizen. 2001. In *Proceedings of the 39th Meeting of the
-Association for Computational Linguistics*, Toulouse, France.
+Marcel P. van Lohuizen. 2001. A generic approach to parallel chart
+parsing with an application to LinGO. In *Proceedings of the 39th
+Meeting of the Association for Computational Linguistics*, Toulouse,
+France.
 
 David A. Wroblewski. 1987. Nondestructive graph unification. In
 *Proceedings of the 6th National Conference on Artificial Intelligence
