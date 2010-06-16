@@ -11,7 +11,7 @@
 | 10:10-10:30             | Site Update: UW                                                                      | Emily M. Bender                               |
 | *Coffee break*          |                                                                                      |                                               |
 | **Morning session 2**   |                                                                                      |                                               |
-| 11:10-11:30             | LXGram Status Update 2010                                                            | Antonio Branco                                |
+| 11:10-11:30             | Language Update: Portuguese                                                          | Antonio Branco                                |
 | 11:30-11:50             | Site Update: UPF                                                                     | Montserrat Marimon                            |
 | 11:50-12:10             | Korean Resource Grammar: Status Quo and Future Directions                            | Jong Bok Kim                                  |
 | 12:10-12:30             | Site Introduction: NTU                                                               | Francis Bond                                  |
