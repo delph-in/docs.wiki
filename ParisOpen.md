@@ -25,7 +25,7 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 |                         |                                                                                         |                            |
 |-------------------------|-----------------------------------------------------------------------------------------|----------------------------|
 | **Morning session 1**   |                                                                                         |                            |
-| 9:00-9:30               | Relation Extraction with Hybrid NLP                                                     | Feiyu Xu and Peter Adolphs |
+| 9:00-9:30               | Underspecified quantification                                                           | Aurelie Herbelot           |
 | 9:30-10:00              | Grammar checking application of ERG and PET at EPGY                                     | Dan Flickinger             |
 | 10:00-10:30             | First steps in multimodal grammar development in LKB & PET                              | Katya Alahverdzhieva       |
 | *Coffee break*          |                                                                                         |                            |
