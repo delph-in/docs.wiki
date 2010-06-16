@@ -40,5 +40,6 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 | 15:50-16:10             | Implementing information structure in HPSG/MRS                                          | Sanghoun Song              |
 | *Coffee break*          |                                                                                         |                            |
 | **Afternoon session 2** |                                                                                         |                            |
-| 16:55-17:30             | Discussion: TBA                                                                         | Moderator: TBA; Scribe TBA |
-| 17:30-18:00             | Closing remarks                                                                         | Stephan Oepen              |
+| 16:55-17:15             | Chart Mining                                                                            | Yi Zhang                   |
+| 17:15-17:40             | Discussion: TBA                                                                         | Moderator: TBA; Scribe TBA |
+| 17:40-18:00             | Closing remarks                                                                         | Stephan Oepen              |
