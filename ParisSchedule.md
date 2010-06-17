@@ -45,7 +45,7 @@
 | 13:00-14:30             | *Lunch*                                                                                 |                                                    |
 | **Afternoon session 1** |                                                                                         |                                                    |
 | 14:30-14:50             | Demo: CFG filtering                                                                     | Bart Cramer                                        |
-| 14:50-15:10             | TBA                                                                                     | TBA                                                |
+| 14:50-15:10             | Project update: WSJ treebanking                                                         | Yi Zhang                                           |
 | 15:10-15:45             | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
 | 15:45-16:00             | Brief Discussion: Defeasible Constraints                                                | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
 | 16:00-16:45             | *Coffee break*                                                                          |                                                    |
