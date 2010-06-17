@@ -40,14 +40,14 @@
 | 10:30-11:15             | *Coffee break*                                                                          |                                                    |
 | **Morning session 2**   |                                                                                         |                                                    |
 | 11:15-11:55             | Incremental transition-based HPSG parsing                                               | Gisle Ytrestol                                     |
-| 11:55-12:20             | Assigning Lexical Types to Unknown Words                                                | Joao Silva                                         |
-| 12:20-12:45             | From Shallow to Deep Tense and Aspect Processing                                        | Francisco Costa                                    |
-| 12:45-13:00             | Brief discussion: Defeasible constraints                                                | Moderator: Emily Bender; Scribe: Antske Fokkens    |
+| 11:55-12:20             | From Shallow to Deep Tense and Aspect Processing                                        | Francisco Costa                                    |
+| 12:20-13:00             | Assigning Lexical Types to Unknown Words                                                | Joao Silva                                         |
 | 13:00-14:30             | *Lunch*                                                                                 |                                                    |
 | **Afternoon session 1** |                                                                                         |                                                    |
 | 14:30-14:50             | Demo: CFG filtering                                                                     | Bart Cramer                                        |
-| 14:50-15:25             | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
-| 15:25-16:00             | Discussion: OOV Handling                                                                | Moderator: Antonio Branco; Scribe: Joao Silva      |
+| 14:50-15:10             | TBA                                                                                     | TBA                                                |
+| 15:10-15:45             | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
+| 15:45-16:00             | Brief Discussion: Defeasible Constraints                                                | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
 | 16:00-16:45             | *Coffee break*                                                                          |                                                    |
 | **Afternoon session 2** |                                                                                         |                                                    |
 | 16:45-17:25             | Discussion: Improving interaction between Matrix developers and other grammar engineers | Moderator: Antske Fokkens; Scribe: Emily M. Bender |
