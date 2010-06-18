@@ -94,7 +94,7 @@ access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni)
+-   [ValiaKordoni](ValiaKordoni) (July 3-4)
 
 -   [AlexLascarides](AlexLascarides) (not coming)
 
