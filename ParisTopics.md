@@ -91,3 +91,6 @@ top-down v. bottom-up library development, documentation
     [YiZhang](YiZhang)
 
 \* Standing committee meeting
+
+\* Implementing information structure in large DELPH-IN grammars
+[SanghounSong](SanghounSong), [EmilyBender](EmilyBender)
