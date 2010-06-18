@@ -34,8 +34,7 @@
 |                         |                                                                                         |                                                    |
 |-------------------------|-----------------------------------------------------------------------------------------|----------------------------------------------------|
 | **Morning session 1**   |                                                                                         |                                                    |
-| 9-9:50                  | Improving PET's efficiency using a generative model                                     | Bart Cramer                                        |
-|                         | Plus Demo: CFG filtering                                                                |                                                    |
+| 9-9:50                  | Improving PET's efficiency using a generative model, Plus Demo: CFG filtering           | Bart Cramer                                        |
 | 9:50-10:30              | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
 | 10:30-11:15             | *Coffee break*                                                                          |                                                    |
 | **Morning session 2**   |                                                                                         |                                                    |
