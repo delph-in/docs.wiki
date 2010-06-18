@@ -31,27 +31,27 @@
 
 ## July 3
 
-|                                                         |                                                                                         |                                                    |
-|---------------------------------------------------------|-----------------------------------------------------------------------------------------|----------------------------------------------------|
-| **Morning session 1**                                   |                                                                                         |                                                    |
-| 9-9:50                                                  | Improving PET's efficiency using a generative model (plus demo)                         | Bart Cramer                                        |
-| 9:50-10:30                                              | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
-| *Coffee break*                                          |                                                                                         |                                                    |
-| **Morning session 2**                                   |                                                                                         |                                                    |
-| 11:15-11:55                                             | Incremental transition-based HPSG parsing                                               | Gisle Ytrestol                                     |
-| 11:55-12:20                                             | From Shallow to Deep Tense and Aspect Processing                                        | Francisco Costa                                    |
-| 12:20-13:00                                             | Assigning Lexical Types to Unknown Words                                                | Joao Silva                                         |
-| *Lunch*                                                 |                                                                                         |                                                    |
-| **Afternoon session 1**                                 |                                                                                         |                                                    |
-| 14:30-14:50                                             | Grammar update: La grenouille                                                           | Jesse Tseng                                        |
-| 14:50-15:10                                             | Project update: WSJ treebanking                                                         | Yi Zhang and Valia Kordoni                         |
-| 15:10-15:45                                             | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
-| 15:45-16:00                                             | Brief Discussion: Defeasible Constraints                                                | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
-| *Coffee break*                                          |                                                                                         |                                                    |
-| **Afternoon session 2**                                 |                                                                                         |                                                    |
-| 16:45-17:25                                             | Discussion: Improving interaction between Matrix developers and other grammar engineers | Moderator: Antske Fokkens; Scribe: Emily M. Bender |
-| 17:25-18:00                                             | Business meeting                                                                        |                                                    |
-| 20:00- \[<http://www.lesronchons.fr/> *Summit dinner*\] |                                                                                         |                                                    |
+|                                                       |                                                                                         |                                                    |
+|-------------------------------------------------------|-----------------------------------------------------------------------------------------|----------------------------------------------------|
+| **Morning session 1**                                 |                                                                                         |                                                    |
+| 9-9:50                                                | Improving PET's efficiency using a generative model (plus demo)                         | Bart Cramer                                        |
+| 9:50-10:30                                            | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
+| *Coffee break*                                        |                                                                                         |                                                    |
+| **Morning session 2**                                 |                                                                                         |                                                    |
+| 11:15-11:55                                           | Incremental transition-based HPSG parsing                                               | Gisle Ytrestol                                     |
+| 11:55-12:20                                           | From Shallow to Deep Tense and Aspect Processing                                        | Francisco Costa                                    |
+| 12:20-13:00                                           | Assigning Lexical Types to Unknown Words                                                | Joao Silva                                         |
+| *Lunch*                                               |                                                                                         |                                                    |
+| **Afternoon session 1**                               |                                                                                         |                                                    |
+| 14:30-14:50                                           | Grammar update: La grenouille                                                           | Jesse Tseng                                        |
+| 14:50-15:10                                           | Project update: WSJ treebanking                                                         | Yi Zhang and Valia Kordoni                         |
+| 15:10-15:45                                           | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
+| 15:45-16:00                                           | Brief Discussion: Defeasible Constraints                                                | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
+| *Coffee break*                                        |                                                                                         |                                                    |
+| **Afternoon session 2**                               |                                                                                         |                                                    |
+| 16:45-17:25                                           | Discussion: Improving interaction between Matrix developers and other grammar engineers | Moderator: Antske Fokkens; Scribe: Emily M. Bender |
+| 17:25-18:00                                           | Business meeting                                                                        |                                                    |
+| 20:00- \[<http://www.lesronchons.fr/> Summit dinner\] |                                                                                         |                                                    |
 
 ## July 4 (Subgroup activities)
 
