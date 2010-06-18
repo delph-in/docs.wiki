@@ -38,3 +38,15 @@ top-down v. bottom-up library development, documentation
 
 \* Implementing information structure in large DELPH-IN grammars
 [SanghounSong](SanghounSong), [EmilyBender](EmilyBender)
+
+\* Using the Grammar Matrix customization system, BYOL (bring your own
+language), [EmilyBender](EmilyBender)
+
+\* Demo of Treebank-induced Portguese parsers,
+[AntónioBranco](/Ant%C3%B3nioBranco)
+
+\* Setting up Egad for Error Mining Grammars,
+[MichaelGoodman](MichaelGoodman)
+
+\* Parsing/Generating for practical uses (e.g. non-academic, such as for
+websites, low-memory devices, etc.), [MichaelGoodman](MichaelGoodman)
