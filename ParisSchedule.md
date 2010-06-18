@@ -53,7 +53,7 @@
 | 17:25-18:00             | Business meeting                                                                        |                                                    |
 | *Summit dinner*         |                                                                                         |                                                    |
 
-## July 4 (Subgroup activities)
+## July 4 \[wiki:ParisTopics Subgroup activities\]
 
 |                            |                     |
 |----------------------------|---------------------|
@@ -67,7 +67,7 @@
 | 16:00-16:45                | *Coffee break*      |
 | 16:45-18:15                | Afternoon session 2 |
 
-## July 5 (Subgroup activities)
+## July 5 \[wiki:ParisTopics (Subgroup activities)\]
 
 |             |                     |
 |-------------|---------------------|
