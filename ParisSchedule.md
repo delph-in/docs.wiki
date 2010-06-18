@@ -34,9 +34,9 @@
 |                         |                                                                                         |                                                    |
 |-------------------------|-----------------------------------------------------------------------------------------|----------------------------------------------------|
 | **Morning session 1**   |                                                                                         |                                                    |
-| 9-9:40                  | Improving PET's efficiency using a generative model                                     | Bart Cramer                                        |
-| 9:40-10:10              | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
-| 10:10-10:30             | Grammar update: La grenouille                                                           | Jesse Tseng                                        |
+| 9-9:50                  | Improving PET's efficiency using a generative model                                     | Bart Cramer                                        |
+|                         | Plus Demo: CFG filtering                                                                |                                                    |
+| 9:50-10:30              | Discussion: Reproducibility                                                             | Moderator: Stephan Oepen; Scribe: Francis Bond     |
 | 10:30-11:15             | *Coffee break*                                                                          |                                                    |
 | **Morning session 2**   |                                                                                         |                                                    |
 | 11:15-11:55             | Incremental transition-based HPSG parsing                                               | Gisle Ytrestol                                     |
@@ -44,7 +44,7 @@
 | 12:20-13:00             | Assigning Lexical Types to Unknown Words                                                | Joao Silva                                         |
 | 13:00-14:30             | *Lunch*                                                                                 |                                                    |
 | **Afternoon session 1** |                                                                                         |                                                    |
-| 14:30-14:50             | Demo: CFG filtering                                                                     | Bart Cramer                                        |
+| 14:30-14:50             | Grammar update: La grenouille                                                           | Jesse Tseng                                        |
 | 14:50-15:10             | Project update: WSJ treebanking                                                         | Yi Zhang and Valia Kordoni                         |
 | 15:10-15:45             | Discussion: Code repository/bug tracker consolidation                                   | Moderator: Mike Goodman; Scribe: Bart Cramer       |
 | 15:45-16:00             | Brief Discussion: Defeasible Constraints                                                | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
