@@ -11,15 +11,13 @@ are welcome to add their names or other comments to the SIG.
 
 \* Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
 
--   [StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer) (who
-    would put the focus a bit differently and call it Robust Real World
-    Document Parsing (RRWDP))
+-   [StephanOepen](StephanOepen), ([UlrichSchaefer](UlrichSchaefer))
 
 \* Chart mapping applied: prosodic structures and temporal constraints,
 reducing parser search space, integration of external resources
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-    [PeterAdolphs](PeterAdolphs)
+    [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer)
 
 \* Multilingual Grammar engineering with treebanks and core grammars.
 
@@ -34,7 +32,7 @@ top-down v. bottom-up library development, documentation
 
 -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
     [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
-    [YiZhang](YiZhang)
+    [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer)
 
 \* Standing committee meeting
 
