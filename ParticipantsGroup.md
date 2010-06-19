@@ -164,7 +164,7 @@ access control.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit)
+-   [HansUszkoreit](HansUszkoreit) (July 2-4)
 
 -   [ErikVelldal](ErikVelldal)
 
@@ -178,7 +178,7 @@ access control.
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
--   [FeiyuXu](FeiyuXu)
+-   [FeiyuXu](FeiyuXu) (July 2-4)
 
 -   [GisleYtrestol](/GisleYtrestol) (July 2-6)
 
