@@ -37,7 +37,8 @@ top-down v. bottom-up library development, documentation
 \* Standing committee meeting
 
 \* Implementing information structure in large DELPH-IN grammars
-[SanghounSong](SanghounSong), [EmilyBender](EmilyBender)
+[SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
+[KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
 \* Using the Grammar Matrix customization system, BYOL (bring your own
 language), [EmilyBender](EmilyBender)
