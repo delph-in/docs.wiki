@@ -9,45 +9,42 @@ registration of topics to be explored. For each such topic (aka SIG),
 there should be one contact person, and interested Summit participants
 are welcome to add their names or other comments to the SIG.
 
-\* Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
+-   Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
+    -   [StephanOepen](StephanOepen), ([UlrichSchaefer](UlrichSchaefer))
 
--   [StephanOepen](StephanOepen), ([UlrichSchaefer](UlrichSchaefer))
+-   Chart mapping applied: prosodic structures and temporal constraints,
+    reducing parser search space, integration of external resources
+    -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
+        [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer)
 
-\* Chart mapping applied: prosodic structures and temporal constraints,
-reducing parser search space, integration of external resources
+-   Multilingual Grammar engineering with treebanks and core grammars.
+    -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang)
 
--   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-    [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer)
+-   Matrix topics: Providing multiple analyses for the same phenomenon,
+    top-down v. bottom-up library development, documentation
+    -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender)
 
-\* Multilingual Grammar engineering with treebanks and core grammars.
+-   PET road map.
+    -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
+        [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
+        [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer)
 
--   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang)
+-   Standing committee meeting
 
-\* Matrix topics: Providing multiple analyses for the same phenomenon,
-top-down v. bottom-up library development, documentation
+-   Implementing information structure in large DELPH-IN grammars
+    [SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
+    [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
+    [PeterAdolphs](PeterAdolphs)
 
--   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender)
+-   Using the Grammar Matrix customization system, BYOL (bring your own
+    language), [EmilyBender](EmilyBender)
 
-\* PET road map.
+-   Demo of Treebank-induced Portguese parsers,
+    [AntónioBranco](/Ant%C3%B3nioBranco)
 
--   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
-    [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
-    [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer)
+-   Setting up Egad for Error Mining Grammars,
+    [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs)
 
-\* Standing committee meeting
-
-\* Implementing information structure in large DELPH-IN grammars
-[SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
-[KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
-
-\* Using the Grammar Matrix customization system, BYOL (bring your own
-language), [EmilyBender](EmilyBender)
-
-\* Demo of Treebank-induced Portguese parsers,
-[AntónioBranco](/Ant%C3%B3nioBranco)
-
-\* Setting up Egad for Error Mining Grammars,
-[MichaelGoodman](MichaelGoodman)
-
-\* Parsing/Generating for practical uses (e.g. non-academic, such as for
-websites, low-memory devices, etc.), [MichaelGoodman](MichaelGoodman)
+-   Parsing/Generating for practical uses (e.g. non-academic, such as
+    for websites, low-memory devices, etc.),
+    [MichaelGoodman](MichaelGoodman)
