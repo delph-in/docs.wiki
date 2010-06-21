@@ -10,7 +10,7 @@ there should be one contact person, and interested Summit participants
 are welcome to add their names or other comments to the SIG.
 
 -   Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
-    -   [StephanOepen](StephanOepen), ([UlrichSchaefer](UlrichSchaefer))
+    -   [StephanOepen](StephanOepen)
 
 -   Chart mapping applied: prosodic structures and temporal constraints,
     reducing parser search space, integration of external resources
