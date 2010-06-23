@@ -10,7 +10,7 @@ there should be one contact person, and interested Summit participants
 are welcome to add their names or other comments to the SIG.
 
 -   Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
-    -   [StephanOepen](StephanOepen)
+    -   [StephanOepen](StephanOepen), [FrancisBond](FrancisBond)
 
 -   Chart mapping applied: prosodic structures and temporal constraints,
     reducing parser search space, integration of external resources
@@ -18,23 +18,26 @@ are welcome to add their names or other comments to the SIG.
         [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
-    -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang)
+    -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
+        [FrancisBond](FrancisBond)
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
-    -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender)
+    -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
+        [FrancisBond](FrancisBond)
 
 -   PET road map.
     -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
         [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
-        [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer)
+        [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer),
+        [FrancisBond](FrancisBond)
 
 -   Standing committee meeting
 
 -   Implementing information structure in large DELPH-IN grammars
     [SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-    [PeterAdolphs](PeterAdolphs)
+    [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender)
@@ -43,10 +46,11 @@ are welcome to add their names or other comments to the SIG.
     [AntónioBranco](/Ant%C3%B3nioBranco)
 
 -   Setting up Egad for Error Mining Grammars,
-    [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs)
+    [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
+    [FrancisBond](FrancisBond)
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
-    [MichaelGoodman](MichaelGoodman)
+    [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond)
