@@ -8,7 +8,7 @@ able to do the following:
     indication of syntax errors;
 -   Build the type system and efficiently calculate the greatest lower
     bound closure;
--   Unify types to compute minimal inference for the authored type
+-   Unify types to compute maximal inference for the authored type
     hierarchy;
 -   Load feature structures into an internal representation that is
     hoped to support efficient DAG unification;
