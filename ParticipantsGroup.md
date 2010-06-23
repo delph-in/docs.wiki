@@ -146,7 +146,7 @@ access control.
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
--   [MelanieSiegel](/MelanieSiegel) (July 2-6)
+-   [MelanieSiegel](/MelanieSiegel) (July 2-6), D
 
 -   [JoaoSilva](JoaoSilva) (July2-4)
 
