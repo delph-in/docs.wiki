@@ -26,7 +26,7 @@ access control.
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond) (July 2-10)
+-   [FrancisBond](FrancisBond) (July 2-10), D+2 (+1 adult, +1 kid)
 
 -   [AntonioBranco](AntonioBranco) (July2-4)
 
