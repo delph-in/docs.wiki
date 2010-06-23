@@ -142,7 +142,7 @@ access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [UlrichSchaefer](UlrichSchaefer) (July 2-6)
+-   [UlrichSchaefer](UlrichSchaefer) (July 2-6), D
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
