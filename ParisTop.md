@@ -9,10 +9,11 @@ part of it) should register. For some days of the DELPH-IN Summit, we
 have pre-ordered coffee breaks; to pay for these, there will be a fee of
 approximately ten Euros.
 
-There will be a dinner on Saturday the 3rd at Millesimes 62
-\[<http://millesimes62.com>\]. The dinner costs 35 Euros (including
-drinks). Please indicate on the participants page whether you are
-attending, bringing additional guests, and would like vegetarian food.
+There will be a dinner on Saturday the 3rd at
+\[<http://millesimes62.com> Millesimes 62\]. The dinner costs 35 Euros
+(including drinks). Please indicate on the participants page whether you
+are attending, bringing additional guests, and would like vegetarian
+food.
 
 ## Venue
 
