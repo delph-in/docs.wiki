@@ -22,7 +22,7 @@ access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (July 2-10)
+-   [EmilyBender](EmilyBender) (July 2-10), D+3 (2 kids)
 
 -   [RichardBergmair](RichardBergmair)
 
