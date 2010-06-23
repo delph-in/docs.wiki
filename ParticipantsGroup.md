@@ -160,7 +160,7 @@ access control.
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
--   [JesseTseng](JesseTseng) (July 3-10)
+-   [JesseTseng](JesseTseng) (July 3-10), D
 
 -   [JunichiTsujii](/JunichiTsujii)
 
