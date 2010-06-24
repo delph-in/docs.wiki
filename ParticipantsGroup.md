@@ -66,7 +66,7 @@ access control.
 
 -   [JeffGood](JeffGood)
 
--   [MichaelGoodman](MichaelGoodman) (July 2-10)
+-   [MichaelGoodman](MichaelGoodman) (July 2-10), D
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
