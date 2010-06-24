@@ -128,7 +128,8 @@ access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen) (July 2 to July 6) D
+-   [StephanOepen](StephanOepen) (July 2 to July 6) D (allergic to
+    seafood)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
