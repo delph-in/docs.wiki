@@ -128,7 +128,7 @@ access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen) (July 2 to July 6) D (allergic to
+-   [StephanOepen](StephanOepen) (July 2 to July 6) D ("allergic" to
     seafood)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
@@ -183,6 +183,6 @@ access control.
 
 -   [FeiyuXu](FeiyuXu) (July 2-4)
 
--   [GisleYtrestol](/GisleYtrestol) (July 2-6)
+-   [GisleYtrestol](/GisleYtrestol) (July 2-6) D, +1
 
 -   [YiZhang](YiZhang) (July 2-6), D
