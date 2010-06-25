@@ -6,7 +6,7 @@ hence annotations to individual participants need to go on a separate
 line (and not be prefixed with an asterisk), so as to not interfere with
 access control.
 
--   [PeterAdolphs](PeterAdolphs) (July 2-6)
+-   [PeterAdolphs](PeterAdolphs) (July 2-6), DV
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
