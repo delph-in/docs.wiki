@@ -153,7 +153,7 @@ access control.
 
 -   [JoaoSilva](JoaoSilva) (July2-4)
 
--   [GlennSlayden](GlennSlayden) (July 2-6)
+-   [GlennSlayden](GlennSlayden) (July 2-6) D+1
 
 -   [SaraStymne](SaraStymne)
 
