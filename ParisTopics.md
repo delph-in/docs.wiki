@@ -19,12 +19,12 @@ are welcome to add their names or other comments to the SIG.
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
-        [FrancisBond](FrancisBond)
+        [FrancisBond](FrancisBond), [TaniaAvgustinova](TaniaAvgustinova)
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
     -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
-        [FrancisBond](FrancisBond)
+        [FrancisBond](FrancisBond), [TaniaAvgustinova](TaniaAvgustinova)
 
 -   PET road map.
     -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
@@ -37,10 +37,12 @@ are welcome to add their names or other comments to the SIG.
 -   Implementing information structure in large DELPH-IN grammars
     [SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-    [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond)
+    [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond),
+    [TaniaAvgustinova](TaniaAvgustinova)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
-    language), [EmilyBender](EmilyBender)
+    language), [EmilyBender](EmilyBender),
+    [TaniaAvgustinova](TaniaAvgustinova)
 
 -   Demo of Treebank-induced Portguese parsers,
     [AntónioBranco](/Ant%C3%B3nioBranco)
