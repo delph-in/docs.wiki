@@ -2,9 +2,9 @@
 
 <http://www.coli.uni-saarland.de/~tania/>
 
-<http://www.dfki.de/~tania/>
+<tania@coli.uni-sb.de>
 
-<http://www.uni-trier.de/index.php?id=26699>
++49 681 302 5310
 
 ------------------------------------------------------------------------
 
