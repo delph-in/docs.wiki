@@ -2,7 +2,7 @@
 
 In 2010, the \[wiki:[ParisTop](ParisTop) DELPH-IN Summit\] is co-located
 with the HPSG Conference. To take advantage of this, DELPH-IN designates
-the last day of its meeting (i.e. Monday, July 6) to outreach to
+the last day of its meeting (i.e. Tuesday, July 6) to outreach to
 interested participants of the larger HPSG community. We are currently
 preparing the schedule for the DELPH-IN meeting, including the 'open
 house' day; more information will be posted here over the next couple of
