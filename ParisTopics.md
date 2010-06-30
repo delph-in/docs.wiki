@@ -53,6 +53,7 @@ are welcome to add their names or other comments to the SIG.
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
-    [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond)
+    [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
+    [PeterAdolphs](PeterAdolphs)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond)
