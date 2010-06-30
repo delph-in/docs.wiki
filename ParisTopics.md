@@ -15,7 +15,8 @@ are welcome to add their names or other comments to the SIG.
 -   Chart mapping applied: prosodic structures and temporal constraints,
     reducing parser search space, integration of external resources
     -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-        [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer)
+        [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer),
+        [BartCramer](BartCramer)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
