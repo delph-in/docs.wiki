@@ -19,7 +19,8 @@ are welcome to add their names or other comments to the SIG.
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
-        [FrancisBond](FrancisBond), [TaniaAvgustinova](TaniaAvgustinova)
+        [FrancisBond](FrancisBond),
+        [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer)
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
