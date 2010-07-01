@@ -145,7 +145,7 @@ access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [UlrichSchaefer](UlrichSchaefer) (July 2 10:30 to July 6), D
+-   [UlrichSchaefer](UlrichSchaefer) (July 2 11:00 to July 6), D
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
