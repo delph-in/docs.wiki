@@ -51,12 +51,12 @@ are welcome to add their names or other comments to the SIG.
 
 -   Setting up Egad for Error Mining Grammars,
     [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
-    [FrancisBond](FrancisBond)
+    [FrancisBond](FrancisBond), [YiZhang](YiZhang)
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
     [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
-    [PeterAdolphs](PeterAdolphs)
+    [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond),
     [AntskeFokkens](AntskeFokkens)
