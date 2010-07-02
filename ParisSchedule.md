@@ -20,7 +20,7 @@
 | 12:40-13:00             | \[<http://www.delph-in.net/2010/krg.pdf> Korean Resource Grammar: Status Quo and Future Directions\]                               | Sanghoun Song and Jong Bok Kim                |
 | *Lunch*                 |                                                                                                                                    |                                               |
 | **Afternoon session 1** |                                                                                                                                    |                                               |
-| 14:30-14:50             | Site Update: Cambridge                                                                                                             | Ann Copestake                                 |
+| 14:30-14:50             | \[<http://www.delph-in.net/cambridge.pdf> Site Update: Cambridge\]                                                                 | Ann Copestake                                 |
 | 14:50-15:10             | Discussion: Grammar Catalogue                                                                                                      | Moderator: Emily Bender; Scribe: Mike Goodman |
 | 15:10-15:40             | \[<http://www.delph-in.net/2010/glenn.pdf> A new TDL parser and unification engine for the CLI\] ([TgcsTop](TgcsTop))              | Glenn Slayden                                 |
 | 15:40-16:00             | \[<http://www.delph-in.net/2010/take.pdf> Project Update: TAKE Scientist's Workbench\]                                             | Ulrich Schaefer                               |
