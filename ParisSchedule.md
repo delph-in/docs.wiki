@@ -2,32 +2,32 @@
 
 ## July 2
 
-|                         |                                                                                      |                                               |
-|-------------------------|--------------------------------------------------------------------------------------|-----------------------------------------------|
-| **Morning session 1**   |                                                                                      |                                               |
-| 9-9:30                  | Opening remarks                                                                      | Hans Uszkoreit                                |
-| 9:30-9:50               | Site Update: Oslo                                                                    | Stephan Oepen                                 |
-| 9:50-10:10              | Site update: Saarbrücken                                                             | Yi Zhang                                      |
-| 10:10-10:30             | Site Update: UW                                                                      | Emily M. Bender                               |
-| *Coffee break*          |                                                                                      |                                               |
-| **Morning session 2**   |                                                                                      |                                               |
-| 11:10-11:30             | Language Update: Portuguese                                                          | Antonio Branco                                |
-| 11:30-11:50             | Site Update: UB and UPF                                                              | Montserrat Marimon                            |
-| 11:50-12:10             | Site Introduction: NTU                                                               | Francis Bond                                  |
-| 12:10-12:25             | Mandarin Matrix Grammar                                                              | Dan Flickinger                                |
-| 12:25-12:40             | Bulgarian Matrix Grammar                                                             | Dan Flickinger and Petya Osenova              |
-| 12:40-13:00             | Korean Resource Grammar: Status Quo and Future Directions                            | Sanghoun Song and Jong Bok Kim                |
-| *Lunch*                 |                                                                                      |                                               |
-| **Afternoon session 1** |                                                                                      |                                               |
-| 14:30-14:50             | Site Update: Cambridge                                                               | Ann Copestake                                 |
-| 14:50-15:10             | Discussion: Grammar Catalogue                                                        | Moderator: Emily Bender; Scribe: Mike Goodman |
-| 15:10-15:40             | A new TDL parser and unification engine for the CLI ([TgcsTop](TgcsTop))             | Glenn Slayden                                 |
-| 15:40-16:00             | Project Update: TAKE Scientist's Workbench                                           | Ulrich Schaefer                               |
-| *Coffee break*          |                                                                                      |                                               |
-| **Afternoon session 2** |                                                                                      |                                               |
-| 16:45-17:20             | A comparative study of auxiliary implementations for the Matrix customization system | Antske Fokkens                                |
-| 17:20-17:50             | Relation Extraction with Hybrid NLP                                                  | Feiyu Xu and Peter Adolphs                    |
-| 17:50-18:15             | Subgroup activities announcements                                                    |                                               |
+|                         |                                                                                       |                                               |
+|-------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------|
+| **Morning session 1**   |                                                                                       |                                               |
+| 9-9:30                  | Opening remarks                                                                       | Hans Uszkoreit                                |
+| 9:30-9:50               | Site Update: Oslo                                                                     | Stephan Oepen                                 |
+| 9:50-10:10              | Site update: Saarbrücken                                                              | Yi Zhang                                      |
+| 10:10-10:30             | \[<http://faculty.washington.edu/ebender/papers/UW-site-update.pdf> Site Update: UW\] | Emily M. Bender                               |
+| *Coffee break*          |                                                                                       |                                               |
+| **Morning session 2**   |                                                                                       |                                               |
+| 11:10-11:30             | Language Update: Portuguese                                                           | Antonio Branco                                |
+| 11:30-11:50             | Site Update: UB and UPF                                                               | Montserrat Marimon                            |
+| 11:50-12:10             | Site Introduction: NTU                                                                | Francis Bond                                  |
+| 12:10-12:25             | Mandarin Matrix Grammar                                                               | Dan Flickinger                                |
+| 12:25-12:40             | Bulgarian Matrix Grammar                                                              | Dan Flickinger and Petya Osenova              |
+| 12:40-13:00             | Korean Resource Grammar: Status Quo and Future Directions                             | Sanghoun Song and Jong Bok Kim                |
+| *Lunch*                 |                                                                                       |                                               |
+| **Afternoon session 1** |                                                                                       |                                               |
+| 14:30-14:50             | Site Update: Cambridge                                                                | Ann Copestake                                 |
+| 14:50-15:10             | Discussion: Grammar Catalogue                                                         | Moderator: Emily Bender; Scribe: Mike Goodman |
+| 15:10-15:40             | A new TDL parser and unification engine for the CLI ([TgcsTop](TgcsTop))              | Glenn Slayden                                 |
+| 15:40-16:00             | Project Update: TAKE Scientist's Workbench                                            | Ulrich Schaefer                               |
+| *Coffee break*          |                                                                                       |                                               |
+| **Afternoon session 2** |                                                                                       |                                               |
+| 16:45-17:20             | A comparative study of auxiliary implementations for the Matrix customization system  | Antske Fokkens                                |
+| 17:20-17:50             | Relation Extraction with Hybrid NLP                                                   | Feiyu Xu and Peter Adolphs                    |
+| 17:50-18:15             | Subgroup activities announcements                                                     |                                               |
 
 ## July 3
 
