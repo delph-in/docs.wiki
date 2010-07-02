@@ -14,10 +14,10 @@
 | 11:10-11:30             | Language Update: Portuguese                                                           | Antonio Branco                                |
 | 11:30-11:50             | Site Update: UB and UPF                                                               | Montserrat Marimon                            |
 | 11:50-12:10             | Site Introduction: NTU                                                                | Francis Bond                                  |
-| 12:10-12:25             | Mandarin Matrix Grammar                                                               | Dan Flickinger                                |
-| 12:25-12:40             | Bulgarian Matrix Grammar                                                              | Dan Flickinger and Petya Osenova              |
-| 12:40-12:50             | Capturing Georgian Verbal Morphology with the Grammar Customization System            | Irina Borisova                                |
-| 12:50-13:10             | Korean Resource Grammar: Status Quo and Future Directions                             | Sanghoun Song and Jong Bok Kim                |
+| 12:10-12:15             | Mandarin Matrix Grammar                                                               | Dan Flickinger                                |
+| 12:15-12:30             | Bulgarian Matrix Grammar                                                              | Dan Flickinger and Petya Osenova              |
+| 12:30-12:40             | Capturing Georgian Verbal Morphology with the Grammar Customization System            | Irina Borisova                                |
+| 12:40-13:00             | Korean Resource Grammar: Status Quo and Future Directions                             | Sanghoun Song and Jong Bok Kim                |
 | *Lunch*                 |                                                                                       |                                               |
 | **Afternoon session 1** |                                                                                       |                                               |
 | 14:30-14:50             | Site Update: Cambridge                                                                | Ann Copestake                                 |
