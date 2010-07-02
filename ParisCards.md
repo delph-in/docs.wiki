@@ -1,3 +1,9 @@
-[EmilyBender](EmilyBender) 71620314 21031983-1 Hotel des Grandes Ecoles
-+33 (0)6-28-80-20-91 (I'm pretty sure you only dial the zero that's in
-parentheses if you aren't using the country code.)
+\* [EmilyBender](EmilyBender) 71620314 21031983-1 Hotel des Grandes
+Ecoles
+
+-   +33 (0)6-28-80-20-91 (I'm pretty sure you only dial the zero that's
+    in parentheses if you aren't using the country code.)
+
+\* Stephan Oepen 14558571 21002595-2
+
+-   Hotel Home Business Grande Bibliotheque cell phone: (+47) 4546 6632
