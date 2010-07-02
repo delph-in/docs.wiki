@@ -59,3 +59,6 @@ are welcome to add their names or other comments to the SIG.
     [PeterAdolphs](PeterAdolphs)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond)
+
+-   LOGON 2010 release planning. Stephan Oepen,
+    [FrancisBond](FrancisBond)
