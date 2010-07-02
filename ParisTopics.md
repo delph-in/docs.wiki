@@ -68,6 +68,7 @@ are welcome to add their names or other comments to the SIG.
     [FrancisBond](FrancisBond)
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
-    [EmilyBender](EmilyBender)
+    [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova)
 
--   Grammar metadata table filling in [EmilyBender](EmilyBender)
+-   Grammar metadata table filling in [EmilyBender](EmilyBender);
+    [TaniaAvgustinova](TaniaAvgustinova)
