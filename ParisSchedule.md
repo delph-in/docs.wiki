@@ -6,7 +6,7 @@
 |-------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------|
 | **Morning session 1**   |                                                                                       |                                               |
 | 9-9:30                  | Opening remarks                                                                       | Hans Uszkoreit                                |
-| 9:30-9:50               | Site Update: Oslo                                                                     | Stephan Oepen                                 |
+| 9:30-9:50               | \[<http://www.delph-in.net/2010/uio.pdf> Site Update: Oslo\]                          | Stephan Oepen                                 |
 | 9:50-10:10              | \[<http://www.coli.uni-saarland.de/~yzhang/files/sb.pdf> Site update: Saarbrücken\]   | Yi Zhang                                      |
 | 10:10-10:30             | \[<http://faculty.washington.edu/ebender/papers/UW-site-update.pdf> Site Update: UW\] | Emily M. Bender                               |
 | *Coffee break*          |                                                                                       |                                               |
