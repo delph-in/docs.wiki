@@ -7,3 +7,7 @@ Ecoles
 \* Stephan Oepen 14558571 21002595-2
 
 -   Hotel Home Business Grande Bibliotheque cell phone: (+47) 4546 6632
+
+\* [HansUszkoreit](HansUszkoreit)
+
+-   Hotel Quartier Latin close to Jussieu cell phone: (+49) 171 687-5622
