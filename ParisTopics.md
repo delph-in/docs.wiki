@@ -16,7 +16,7 @@ are welcome to add their names or other comments to the SIG.
     reducing parser search space, integration of external resources
     -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
         [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer),
-        [BartCramer](BartCramer)
+        [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
@@ -40,11 +40,11 @@ are welcome to add their names or other comments to the SIG.
     [SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
     [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond),
-    [TaniaAvgustinova](TaniaAvgustinova)
+    [TaniaAvgustinova](TaniaAvgustinova), [AntskeFokkens](AntskeFokkens)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
-    [TaniaAvgustinova](TaniaAvgustinova)
+    [TaniaAvgustinova](TaniaAvgustinova), [AntskeFokkens](AntskeFokkens)
 
 -   Demo of Treebank-induced Portguese parsers,
     [AntónioBranco](/Ant%C3%B3nioBranco)
@@ -58,7 +58,8 @@ are welcome to add their names or other comments to the SIG.
     [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
     [PeterAdolphs](PeterAdolphs)
 
--   Open source licenses and compliance, [FrancisBond](FrancisBond)
+-   Open source licenses and compliance, [FrancisBond](FrancisBond),
+    [AntskeFokkens](AntskeFokkens)
 
 -   Feature-centric TFS representation and manipulation
     [GlennSlayden](GlennSlayden)
