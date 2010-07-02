@@ -65,3 +65,5 @@ are welcome to add their names or other comments to the SIG.
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender)
+
+-   Grammar metadata table filling in [EmilyBender](EmilyBender)
