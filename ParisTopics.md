@@ -49,26 +49,6 @@ are welcome to add their names or other comments to the SIG.
 -   Demo of Treebank-induced Portguese parsers,
     [AntónioBranco](/Ant%C3%B3nioBranco)
 
--   Setting up Egad for Error Mining Grammars,
-    [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
-    [FrancisBond](FrancisBond), [YiZhang](YiZhang)
+------------------------------------------------------------------------
 
--   Parsing/Generating for practical uses (e.g. non-academic, such as
-    for websites, low-memory devices, etc.),
-    [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
-    [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang)
-
--   Open source licenses and compliance, [FrancisBond](FrancisBond),
-    [AntskeFokkens](AntskeFokkens)
-
--   Feature-centric TFS representation and manipulation
-    [GlennSlayden](GlennSlayden)
-
--   LOGON 2010 release planning. Stephan Oepen,
-    [FrancisBond](FrancisBond)
-
--   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
-    [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova)
-
--   Grammar metadata table filling in [EmilyBender](EmilyBender);
-    [TaniaAvgustinova](TaniaAvgustinova)
+:warning:
