@@ -11,7 +11,7 @@
 | 10:10-10:30             | \[<http://www.delph-in.net/2010/uw.pdf> Site Update: UW\]                            | Emily M. Bender                               |
 | *Coffee break*          |                                                                                      |                                               |
 | **Morning session 2**   |                                                                                      |                                               |
-| 11:10-11:30             | Language Update: Portuguese                                                          | Antonio Branco                                |
+| 11:10-11:30             | \[<http://www.delph-in.net/2010/lx.pdf> Language Update: Portuguese\]                | Antonio Branco                                |
 | 11:30-11:50             | Site Update: UB and UPF                                                              | Montserrat Marimon                            |
 | 11:50-12:10             | \[<http://www.delph-in.net/2010/ntu.pdf> Site Introduction: NTU\]                    | Francis Bond                                  |
 | 12:10-12:15             | \[<http://www.delph-in.net/2010/mandarin.pdf> Mandarin Matrix Grammar\]              | Dan Flickinger                                |
