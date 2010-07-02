@@ -27,7 +27,7 @@
 | *Coffee break*          |                                                                                                                                    |                                               |
 | **Afternoon session 2** |                                                                                                                                    |                                               |
 | 16:45-17:20             | \[<http://www.delph-in.net/2010/antske.pdf> A comparative study of auxiliary implementations for the Matrix customization system\] | Antske Fokkens                                |
-| 17:20-17:50             | Relation Extraction with Hybrid NLP                                                                                                | Feiyu Xu and Peter Adolphs                    |
+| 17:20-17:50             | \[<http://www.delph-in.net/2010/dare.pdf> Relation Extraction with Hybrid NLP\]                                                    | Feiyu Xu and Peter Adolphs                    |
 | 17:50-18:15             | \[wiki:[ParisTopics](ParisTopics) Subgroup activities announcements\]                                                              |                                               |
 
 ## July 3
