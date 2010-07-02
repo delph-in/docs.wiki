@@ -60,6 +60,9 @@ are welcome to add their names or other comments to the SIG.
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond)
 
+-   Feature-centric TFS representation and manipulation
+    [GlennSlayden](GlennSlayden)
+
 -   LOGON 2010 release planning. Stephan Oepen,
     [FrancisBond](FrancisBond)
 
