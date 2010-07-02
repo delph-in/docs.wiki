@@ -13,7 +13,7 @@
 | **Morning session 2**   |                                                                                      |                                               |
 | 11:10-11:30             | Language Update: Portuguese                                                          | Antonio Branco                                |
 | 11:30-11:50             | Site Update: UB and UPF                                                              | Montserrat Marimon                            |
-| 11:50-12:10             | Site Introduction: NTU                                                               | Francis Bond                                  |
+| 11:50-12:10             | \[<http://www.delph-in.net/2010/ntu.pdf> Site Introduction: NTU\]                    | Francis Bond                                  |
 | 12:10-12:15             | \[<http://www.delph-in.net/2010/mandarin.pdf> Mandarin Matrix Grammar\]              | Dan Flickinger                                |
 | 12:15-12:30             | \[<http://www.delph-in.net/2010/burger.pdf> Bulgarian Matrix Grammar\]               | Dan Flickinger and Petya Osenova              |
 | 12:30-12:40             | Capturing Georgian Verbal Morphology with the Grammar Customization System           | Irina Borisova                                |
