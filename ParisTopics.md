@@ -59,8 +59,7 @@ are welcome to add their names or other comments to the SIG.
     [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang),
     [AntskeFokkens](AntskeFokkens)
 
--   Open source licenses and compliance, [FrancisBond](FrancisBond),
-    [AntskeFokkens](AntskeFokkens)
+-   Open source licenses and compliance, [FrancisBond](FrancisBond)
 
 -   Feature-centric TFS representation and manipulation
     [GlennSlayden](GlennSlayden)
