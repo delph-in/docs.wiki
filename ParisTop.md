@@ -21,6 +21,9 @@ The Summit will be held at two locations:
 
 **Friday, Saturday and Sunday:**
 
+[ParisCards](ParisCards) --- information on who has them and phone
+numbers
+
 Linguistics department Université Paris 7
 
 Address: 30, rue du chateau des rentiers, Paris 13
