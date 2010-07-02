@@ -62,3 +62,6 @@ are welcome to add their names or other comments to the SIG.
 
 -   LOGON 2010 release planning. Stephan Oepen,
     [FrancisBond](FrancisBond)
+
+-   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
+    [EmilyBender](EmilyBender)
