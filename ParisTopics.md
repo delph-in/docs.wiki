@@ -99,7 +99,8 @@ are welcome to add their names or other comments to the SIG.
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
     [PeterAdolphs](PeterAdolphs), Laurie Poulson,
     [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri),
-    [AurelieHerbelot](/AurelieHerbelot)
+    [AurelieHerbelot](/AurelieHerbelot),
+    [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
