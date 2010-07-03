@@ -101,7 +101,7 @@ are welcome to add their names or other comments to the SIG.
     [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri),
     [AurelieHerbelot](/AurelieHerbelot),
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-    [DanFlickinger](DanFlickinger)
+    [DanFlickinger](DanFlickinger), [SanghounSong](SanghounSong)
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
