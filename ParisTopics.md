@@ -68,9 +68,6 @@ are welcome to add their names or other comments to the SIG.
     [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri)
 
--   Demo of Treebank-induced Portguese parsers,
-    [AntónioBranco](/Ant%C3%B3nioBranco)
-
 -   Setting up Egad for Error Mining Grammars,
     [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
     [FrancisBond](FrancisBond), [YiZhang](YiZhang),
