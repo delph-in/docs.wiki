@@ -77,7 +77,8 @@ are welcome to add their names or other comments to the SIG.
     [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
     [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang),
     [AntskeFokkens](AntskeFokkens), [StephanOepen](StephanOepen)
-    (optionally), Laurie Poulson
+    (optionally), Laurie Poulson, [BerndKiefer](BerndKiefer)
+    (optionally)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond),
     [StephanOepen](StephanOepen)
