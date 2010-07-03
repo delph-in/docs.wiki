@@ -62,7 +62,7 @@ Proposed participants for each SIG are listed on
 Participants are encouraged to leave notes about outcomes of SIGs on the
 wiki, linked to these schedule entries with Paris as the prefix.
 
-Room 1 = larger room = ? Room 2 = smaller room = ?
+Room 1 = larger room = 134 (same as plenary) Room 2 = smaller room = 131
 
 |                                                                                                                                              |                     |
 |----------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
