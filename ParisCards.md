@@ -19,3 +19,8 @@ Ecoles
 \* [YiZhang](YiZhang) 14558572 21002595-2
 
 -   Hotel Kyriad Paris Sud cell phone (+49) 176 241-57678
+
+\* [MichaelGoodman](MichaelGoodman)
+
+-   \[<http://www.oops-paris.com/> Oops Hostel\] no phone (though in an
+    emergency you could call the Hostel if I'm there. I'm in room 106)
