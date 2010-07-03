@@ -17,13 +17,14 @@ are welcome to add their names or other comments to the SIG.
     -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
         [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer),
         [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens),
-        [StephanOepen](StephanOepen) (optionally)
+        [StephanOepen](StephanOepen),
+        [FredericLaurens](/FredericLaurens) (optionally)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
         [FrancisBond](FrancisBond),
         [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer),
-        Laurie Poulson
+        Laurie Poulson, [FredericLaurens](/FredericLaurens)
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
@@ -44,7 +45,8 @@ are welcome to add their names or other comments to the SIG.
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
     [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond),
     [TaniaAvgustinova](TaniaAvgustinova),
-    [AntskeFokkens](AntskeFokkens), Laurie Poulson
+    [AntskeFokkens](AntskeFokkens), Laurie Poulson,
+    [FredericLaurens](/FredericLaurens)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
@@ -76,7 +78,8 @@ are welcome to add their names or other comments to the SIG.
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
-    [PeterAdolphs](PeterAdolphs), Laurie Poulson
+    [PeterAdolphs](PeterAdolphs), Laurie Poulson,
+    [FredericLaurens](/FredericLaurens)
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
