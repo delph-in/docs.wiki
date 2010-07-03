@@ -17,16 +17,18 @@ are welcome to add their names or other comments to the SIG.
     -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
         [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer),
         [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens),
-        [StephanOepen](StephanOepen),
-        [FredericLaurens](/FredericLaurens) (optionally),
+        [StephanOepen](StephanOepen) (optionally),
+        [FredericLaurens](/FredericLaurens),
         [RebeccaDridan](RebeccaDridan) (if possible),
-        [AnnCopestake](AnnCopestake), [GlennSlayden](GlennSlayden)
+        [AnnCopestake](AnnCopestake), [GlennSlayden](GlennSlayden),
+        [FabiolaHenri](/FabiolaHenri)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
         [FrancisBond](FrancisBond),
         [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer),
-        Laurie Poulson, [FredericLaurens](/FredericLaurens)
+        Laurie Poulson, [FredericLaurens](/FredericLaurens),
+        [FabiolaHenri](/FabiolaHenri)
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
@@ -53,11 +55,12 @@ are welcome to add their names or other comments to the SIG.
     [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), Laurie Poulson,
     [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake),
-    [GlennSlayden](GlennSlayden)
+    [GlennSlayden](GlennSlayden), [FabiolaHenri](/FabiolaHenri)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
-    [TaniaAvgustinova](TaniaAvgustinova), [AntskeFokkens](AntskeFokkens)
+    [TaniaAvgustinova](TaniaAvgustinova),
+    [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri)
 
 -   Demo of Treebank-induced Portguese parsers,
     [AntónioBranco](/Ant%C3%B3nioBranco)
@@ -86,7 +89,7 @@ are welcome to add their names or other comments to the SIG.
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
     [PeterAdolphs](PeterAdolphs), Laurie Poulson,
-    [FredericLaurens](/FredericLaurens)
+    [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri)
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
