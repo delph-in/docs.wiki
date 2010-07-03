@@ -2,7 +2,7 @@ LKB defeasible constraints:
 
     same-local-by-default-lex-rule := lex-rule &
       [ SYNSEM.LOCAL [ CAT /l #cat,
-                       AGR /l #cont,
+                       AGR /l #agr,
                        CTXT /l #ctxt ],
         C-CONT.HOOK /l #hook,
         DTR.SYNSEM.LOCAL [ CAT /l #cat,
