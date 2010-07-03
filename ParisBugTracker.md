@@ -11,4 +11,25 @@ but also grammars and other resources.
 Bart: Maybe it's most useful for larger projects.
 
 Bernd: Many bugs are not reported in the PET bug tracker. Most feedback
-is done on a personal basis.
+is done on a personal basis. If the tracker would be used more
+consistently, more bugs might be resolved.
+
+Peter: The account is a problem.
+
+Emily: Centralisation would help.
+
+Stephan: in general, we have been taling about interacting. Would a
+better platform help our communication? I feel that we have improved on
+this dramatically in the last years. A central system would indeed be
+good. There are existing infrastructures, however.
+
+Bart; It only helps if no parallel infrastructures exist.
+
+Bernd/Emily: Notifications in sucha system would be important.
+
+Mike: re-assigning bugs shuld be possible.
+
+Bart: It's not only bugs, but also documentation, code hosting etc. We
+should centralise everything.
+
+(Stephan lists all sites, and ways to keep track of them).
