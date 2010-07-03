@@ -22,12 +22,14 @@ are welcome to add their names or other comments to the SIG.
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
         [FrancisBond](FrancisBond),
-        [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer)
+        [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer),
+        Laurie Poulson
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
     -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
-        [FrancisBond](FrancisBond), [TaniaAvgustinova](TaniaAvgustinova)
+        [FrancisBond](FrancisBond),
+        [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
 
 -   PET road map.
     -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
@@ -41,7 +43,8 @@ are welcome to add their names or other comments to the SIG.
     [SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
     [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond),
-    [TaniaAvgustinova](TaniaAvgustinova), [AntskeFokkens](AntskeFokkens)
+    [TaniaAvgustinova](TaniaAvgustinova),
+    [AntskeFokkens](AntskeFokkens), Laurie Poulson
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
@@ -60,7 +63,7 @@ are welcome to add their names or other comments to the SIG.
     [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
     [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang),
     [AntskeFokkens](AntskeFokkens), [StephanOepen](StephanOepen)
-    (optionally)
+    (optionally), Laurie Poulson
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond),
     [StephanOepen](StephanOepen)
@@ -73,7 +76,7 @@ are welcome to add their names or other comments to the SIG.
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
-    [PeterAdolphs](PeterAdolphs)
+    [PeterAdolphs](PeterAdolphs), Laurie Poulson
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
-    [TaniaAvgustinova](TaniaAvgustinova)
+    [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
