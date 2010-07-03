@@ -57,7 +57,8 @@ are welcome to add their names or other comments to the SIG.
     [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), Laurie Poulson,
     [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake),
-    [GlennSlayden](GlennSlayden), [FabiolaHenri](/FabiolaHenri)
+    [GlennSlayden](GlennSlayden), [FabiolaHenri](/FabiolaHenri),
+    MOntserratMarimon
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
@@ -70,7 +71,8 @@ are welcome to add their names or other comments to the SIG.
 -   Setting up Egad for Error Mining Grammars,
     [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
     [FrancisBond](FrancisBond), [YiZhang](YiZhang),
-    [StephanOepen](StephanOepen) (optionally), Melanie Siegel
+    [StephanOepen](StephanOepen) (optionally), Melanie Siegel,
+    [MontserratMarimon](/MontserratMarimon)
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
@@ -87,7 +89,8 @@ are welcome to add their names or other comments to the SIG.
     [GlennSlayden](GlennSlayden)
 
 -   LOGON 2010 release planning. [StephanOepen](StephanOepen),
-    [FrancisBond](FrancisBond), Melanie Siegel
+    [FrancisBond](FrancisBond), Melanie Siegel,
+    [MontserratMarimon](/MontserratMarimon)
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
