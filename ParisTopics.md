@@ -59,7 +59,7 @@ are welcome to add their names or other comments to the SIG.
 -   Setting up Egad for Error Mining Grammars,
     [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
     [FrancisBond](FrancisBond), [YiZhang](YiZhang),
-    [StephanOepen](StephanOepen) (optionally)
+    [StephanOepen](StephanOepen) (optionally), Melanie Siegel
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
@@ -75,7 +75,7 @@ are welcome to add their names or other comments to the SIG.
     [GlennSlayden](GlennSlayden)
 
 -   LOGON 2010 release planning. [StephanOepen](StephanOepen),
-    [FrancisBond](FrancisBond)
+    [FrancisBond](FrancisBond), Melanie Siegel
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
