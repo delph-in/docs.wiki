@@ -21,7 +21,8 @@ are welcome to add their names or other comments to the SIG.
         [FredericLaurens](/FredericLaurens),
         [RebeccaDridan](RebeccaDridan) (if possible),
         [AnnCopestake](AnnCopestake), [GlennSlayden](GlennSlayden),
-        [FabiolaHenri](/FabiolaHenri)
+        [FabiolaHenri](/FabiolaHenri),
+        [MontserratMarimon](/MontserratMarimon)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
