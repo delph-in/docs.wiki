@@ -36,7 +36,8 @@ are welcome to add their names or other comments to the SIG.
     -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
         [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
         [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer),
-        [FrancisBond](FrancisBond), [AntskeFokkens](AntskeFokkens)
+        [FrancisBond](FrancisBond), [AntskeFokkens](AntskeFokkens),
+        [FredericLaurens](/FredericLaurens)
 
 -   Standing committee meeting
 
