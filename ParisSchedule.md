@@ -56,35 +56,57 @@
 
 ## July 4 (Subgroup activities)
 
-SIGs to be scheduled into this time are listed on
-[ParisTopics](ParisTopics).
+Proposed participants for each SIG are listed on
+[ParisTopics](ParisTopics). Of course others are welcome!
 
-|                            |                     |
-|----------------------------|---------------------|
-| 9-10:30                    | Morning session 1   |
-| Standing committee meeting |                     |
-| ...                        |                     |
-| 10:30-11:15                | *Coffee break*      |
-| 11:15-13:00                | Morning session 2   |
-| 13:00-14:30                | *Lunch*             |
-| 14:30-16:00                | Afternoon session 1 |
-| 16:00-16:45                | *Coffee break*      |
-| 16:45-18:15                | Afternoon session 2 |
+Participants are encouraged to leave notes about outcomes of SIGs on the
+wiki, linked to these schedule entries with Paris as the prefix.
+
+Room 1 = larger room = ? Room 2 = smaller room = ?
+
+|                                                                                                                                              |                     |
+|----------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| 9:30-10:30                                                                                                                                   | Morning session 1   |
+| Standing committee meeting                                                                                                                   |                     |
+| 10:30-10:45                                                                                                                                  | *Coffee break*      |
+| 10:45-12:30                                                                                                                                  | Morning session 2   |
+| Room 1: Chart mapping applied: prosodic structures and temporal constraints, reducing parser search space, integration of external resources |                     |
+| Room 2: Multilingual Grammar engineering with treebanks and core grammars                                                                    |                     |
+| 12:30-14:30                                                                                                                                  | *Lunch*             |
+| 14:30-16:00                                                                                                                                  | Afternoon session 1 |
+| Room 1: PET road map                                                                                                                         |                     |
+| Room 2: Using the Grammar Matrix customization system, BYOL (bring your own language)                                                        |                     |
+| 16:00-16:45                                                                                                                                  | *Coffee break*      |
+| 16:45-18:15                                                                                                                                  | Afternoon session 2 |
+| Room 1: Matrix topics: Providing multiple analyses for the same phenomenon, top-down v. bottom-up library development, documentation         |                     |
+| Room 2: Content extraction (and parsing) from PDF, HTML, LaTeX, etc.                                                                         |                     |
 
 ## July 5 (Subgroup activities)
 
-SIGs to be scheduled into this time are listed on
-[ParisTopics](ParisTopics).
+Proposed participants for each SIG are listed on
+[ParisTopics](ParisTopics). Of course others are welcome!
 
-|             |                     |
-|-------------|---------------------|
-| 9-10:30     | Morning session 1   |
-| 10:30-11:15 | *Coffee break*      |
-| 11:15-13:00 | Morning session 2   |
-| 13:00-14:30 | *Lunch*             |
-| 14:30-16:00 | Afternoon session 1 |
-| 16:00-16:45 | *Coffee break*      |
-| 16:45-18:15 | Afternoon session 2 |
+Participants are encouraged to leave notes about outcomes of SIGs on the
+wiki, linked to these schedule entries with Paris as the prefix.
+
+Room 1 = larger room = ? Room 2 = smaller room = ?
+
+|                                                                                                                   |                     |
+|-------------------------------------------------------------------------------------------------------------------|---------------------|
+| 9-10:30                                                                                                           | Morning session 1   |
+| Room 1: Implementing information structure in large DELPH-IN grammars                                             |                     |
+| Room 2: Parsing/Generating for practical uses (e.g. non-academic, such as for websites, low-memory devices, etc.) |                     |
+| 10:30-11:15                                                                                                       | *Coffee break*      |
+| 11:15-13:00                                                                                                       | Morning session 2   |
+| Room 1: MRS and discourse phenomena                                                                               |                     |
+| Room 2: Setting up Egad for Error Mining Grammars                                                                 |                     |
+| 13:00-14:30                                                                                                       | *Lunch*             |
+| 14:30-16:00                                                                                                       | Afternoon session 1 |
+| Room 1: LOGON 2010 release planning                                                                               |                     |
+| Room 2: Grammar metadata table filling in                                                                         |                     |
+| 16:00-16:45                                                                                                       | *Coffee break*      |
+| 16:45-18:15                                                                                                       | Afternoon session 2 |
+| Room 1: Open source licenses and compliance                                                                       |                     |
 
 ## July 6
 
