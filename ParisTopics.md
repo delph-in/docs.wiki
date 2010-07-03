@@ -58,7 +58,7 @@ are welcome to add their names or other comments to the SIG.
     [AntskeFokkens](AntskeFokkens), Laurie Poulson,
     [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake),
     [GlennSlayden](GlennSlayden), [FabiolaHenri](/FabiolaHenri),
-    MOntserratMarimon
+    [MontserratMarimon](/MontserratMarimon)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
