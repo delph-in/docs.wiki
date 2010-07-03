@@ -18,7 +18,8 @@ are welcome to add their names or other comments to the SIG.
         [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer),
         [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens),
         [StephanOepen](StephanOepen),
-        [FredericLaurens](/FredericLaurens) (optionally)
+        [FredericLaurens](/FredericLaurens) (optionally),
+        [RebeccaDridan](RebeccaDridan) (if possible)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
@@ -37,7 +38,8 @@ are welcome to add their names or other comments to the SIG.
         [BerndKiefer](BerndKiefer), [StephanOepen](StephanOepen),
         [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer),
         [FrancisBond](FrancisBond), [AntskeFokkens](AntskeFokkens),
-        [FredericLaurens](/FredericLaurens)
+        [FredericLaurens](/FredericLaurens),
+        [RebeccaDridan](RebeccaDridan) (if possible)
 
 -   Standing committee meeting
 
