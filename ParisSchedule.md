@@ -47,7 +47,7 @@
 | 14:30-14:50                                          | Grammar update: La grenouille                                                                               | Jesse Tseng                                        |
 | 14:50-15:10                                          | Project update: WSJ treebanking                                                                             | Yi Zhang and Valia Kordoni                         |
 | 15:10-15:45                                          | Discussion: Code repository/bug tracker consolidation                                                       | Moderator: Mike Goodman; Scribe: Bart Cramer       |
-| 15:45-16:00                                          | [ParisDefeasibleConstraints](ParisDefeasibleConstraints) Brief Discussion: Defeasible Constraints           | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
+| 15:45-16:00                                          | \[wiki:[ParisDefeasibleConstraints](ParisDefeasibleConstraints) Brief Discussion: Defeasible Constraints\]  | Moderator: Emily M. Bender; Scribe: Antske Fokkens |
 | *Coffee break*                                       |                                                                                                             |                                                    |
 | **Afternoon session 2**                              |                                                                                                             |                                                    |
 | 16:45-17:25                                          | Discussion: Improving interaction between Matrix developers and other grammar engineers                     | Moderator: Antske Fokkens; Scribe: Emily M. Bender |
