@@ -42,3 +42,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   A project to develop a system for processing DELPH-IN style TDL
         grammars within the .NET and Mono runtime environments.
+
+-   \[<http://coli.uni-saarland.de/~bcramer/train_gm.tar.gz>
+    train\_gm.tar.gz\] (Bart Cramer)
+
+    -   Python script to train a generative model from a tsdb treebank.
