@@ -36,7 +36,7 @@
 |------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|----------------------------------------------------|
 | **Morning session 1**                                |                                                                                                             |                                                    |
 | 9-9:50                                               | \[<http://www.delph-in.net/2010/bart.pdf> Improving PET's efficiency using a generative model\] (plus demo) | Bart Cramer                                        |
-| 9:50-10:30                                           | Discussion: Reproducibility                                                                                 | Moderator: Stephan Oepen; Scribe: Francis Bond     |
+| 9:50-10:30                                           | Discussion: \[wiki:[ParisReproducibility](ParisReproducibility) Reproducibility\]                           | Moderator: Stephan Oepen; Scribe: Francis Bond     |
 | *Coffee break*                                       |                                                                                                             |                                                    |
 | **Morning session 2**                                |                                                                                                             |                                                    |
 | 11:15-11:55                                          | \[<http://www.delph-in.net/2010/gisle.pdf> Incremental transition-based HPSG parsing\]                      | Gisle Ytrestol                                     |
