@@ -7,7 +7,7 @@ The HPSG organizers do not charge us for the local infrastructure, but
 DELPH-IN participants who want to stay on for the HPSG conference (or
 part of it) should register. For some days of the DELPH-IN Summit, we
 have pre-ordered coffee breaks; to pay for these, there will be a fee of
-approximately ten Euros.
+approximately 25 Euros.
 
 There will be a dinner on Saturday the 3rd at
 \[<http://millesimes62.com> Millesimes 62\]. The dinner costs 35 Euros
