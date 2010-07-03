@@ -30,7 +30,7 @@ are welcome to add their names or other comments to the SIG.
         [FrancisBond](FrancisBond),
         [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer),
         Laurie Poulson, [FredericLaurens](/FredericLaurens),
-        [FabiolaHenri](/FabiolaHenri)
+        [FabiolaHenri](/FabiolaHenri), [SanghounSong](SanghounSong)
 
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
@@ -66,13 +66,15 @@ are welcome to add their names or other comments to the SIG.
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
     [TaniaAvgustinova](TaniaAvgustinova),
-    [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri)
+    [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri),
+    [SanghounSong](SanghounSong)
 
 -   Setting up Egad for Error Mining Grammars,
     [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
     [FrancisBond](FrancisBond), [YiZhang](YiZhang),
     [StephanOepen](StephanOepen) (optionally), Melanie Siegel,
-    [MontserratMarimon](/MontserratMarimon)
+    [MontserratMarimon](/MontserratMarimon),
+    [SanghounSong](SanghounSong)
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
