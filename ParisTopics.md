@@ -19,7 +19,8 @@ are welcome to add their names or other comments to the SIG.
         [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens),
         [StephanOepen](StephanOepen),
         [FredericLaurens](/FredericLaurens) (optionally),
-        [RebeccaDridan](RebeccaDridan) (if possible)
+        [RebeccaDridan](RebeccaDridan) (if possible),
+        [AnnCopestake](AnnCopestake)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
@@ -49,7 +50,7 @@ are welcome to add their names or other comments to the SIG.
     [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond),
     [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), Laurie Poulson,
-    [FredericLaurens](/FredericLaurens)
+    [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
