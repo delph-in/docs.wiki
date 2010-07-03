@@ -39,4 +39,4 @@ Emily: is positive about a central place.
 Francis: OpenIDs!
 
 Stephan: You can also only centralise the account information, but not
-the bug trackers.
+the bug trackers. Stephan will do this.
