@@ -11,3 +11,7 @@ Ecoles
 \* [HansUszkoreit](HansUszkoreit)
 
 -   Hotel Quartier Latin close to Jussieu cell phone: (+49) 171 687-5622
+
+\* [AntskeFokkens](AntskeFokkens) 71620315 21031983-1
+
+-   Hotel Manet cell phone (+49) 176 650-24067
