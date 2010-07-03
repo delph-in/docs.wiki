@@ -82,7 +82,7 @@ are welcome to add their names or other comments to the SIG.
     [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang),
     [AntskeFokkens](AntskeFokkens), [StephanOepen](StephanOepen)
     (optionally), Laurie Poulson, [BerndKiefer](BerndKiefer)
-    (optionally)
+    (optionally), [GisleYtrestol](/GisleYtrestol)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond),
     [StephanOepen](StephanOepen)
