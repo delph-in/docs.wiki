@@ -32,7 +32,8 @@ Mike: re-assigning bugs shuld be possible.
 Bart: It's not only bugs, but also documentation, code hosting etc. We
 should centralise everything.
 
-(Stephan lists all sites, and ways to keep track of them).
+(\[wiki:[DelphinInfrastructure](/DelphinInfrastructure) Stephan lists
+all sites, and ways to keep track of them\]).
 
 Emily: is positive about a central place.
 
