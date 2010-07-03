@@ -110,15 +110,15 @@ July 5, Afternoon 1
     [MontserratMarimon](/MontserratMarimon),
     [TaniaAvgustinova](TaniaAvgustinova), [DanFlickinger](DanFlickinger)
 
-July 5, Afternoon 2
-
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
+
+July 5, Afternoon 2
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond),
     [StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger)
 
-Not enough takers
+Could be July 5, Afternoon 2 if there's interest:
 
 -   Feature-centric TFS representation and manipulation
     [GlennSlayden](GlennSlayden)
