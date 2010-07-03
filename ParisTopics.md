@@ -92,7 +92,8 @@ are welcome to add their names or other comments to the SIG.
 
 -   LOGON 2010 release planning. [StephanOepen](StephanOepen),
     [FrancisBond](FrancisBond), Melanie Siegel,
-    [MontserratMarimon](/MontserratMarimon)
+    [MontserratMarimon](/MontserratMarimon),
+    [TaniaAvgustinova](TaniaAvgustinova)
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
