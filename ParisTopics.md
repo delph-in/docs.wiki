@@ -20,7 +20,7 @@ are welcome to add their names or other comments to the SIG.
         [StephanOepen](StephanOepen),
         [FredericLaurens](/FredericLaurens) (optionally),
         [RebeccaDridan](RebeccaDridan) (if possible),
-        [AnnCopestake](AnnCopestake)
+        [AnnCopestake](AnnCopestake), [GlennSlayden](GlennSlayden)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
@@ -32,7 +32,8 @@ are welcome to add their names or other comments to the SIG.
     top-down v. bottom-up library development, documentation
     -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
         [FrancisBond](FrancisBond),
-        [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
+        [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson,
+        [GlennSlayden](GlennSlayden)
 
 -   PET road map.
     -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
@@ -40,7 +41,8 @@ are welcome to add their names or other comments to the SIG.
         [YiZhang](YiZhang), [UlrichSchaefer](UlrichSchaefer),
         [FrancisBond](FrancisBond), [AntskeFokkens](AntskeFokkens),
         [FredericLaurens](/FredericLaurens),
-        [RebeccaDridan](RebeccaDridan) (if possible)
+        [RebeccaDridan](RebeccaDridan) (if possible),
+        [GlennSlayden](GlennSlayden)
 
 -   Standing committee meeting
 
@@ -50,7 +52,8 @@ are welcome to add their names or other comments to the SIG.
     [PeterAdolphs](PeterAdolphs), [FrancisBond](FrancisBond),
     [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), Laurie Poulson,
-    [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake)
+    [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake),
+    [GlennSlayden](GlennSlayden)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
