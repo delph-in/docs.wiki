@@ -47,7 +47,8 @@ are welcome to add their names or other comments to the SIG.
         [FredericLaurens](/FredericLaurens),
         [RebeccaDridan](RebeccaDridan) (if possible),
         [GlennSlayden](GlennSlayden),
-        [MontserratMarimon](/MontserratMarimon)
+        [MontserratMarimon](/MontserratMarimon),
+        [DanFlickinger](DanFlickinger)
 
 -   Standing committee meeting
 
@@ -60,7 +61,7 @@ are welcome to add their names or other comments to the SIG.
     [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake),
     [GlennSlayden](GlennSlayden), [FabiolaHenri](/FabiolaHenri),
     [MontserratMarimon](/MontserratMarimon),
-    [AurelieHerbelot](/AurelieHerbelot)
+    [AurelieHerbelot](/AurelieHerbelot), [DanFlickinger](DanFlickinger)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
@@ -85,7 +86,7 @@ are welcome to add their names or other comments to the SIG.
     (optionally), [GisleYtrestol](/GisleYtrestol)
 
 -   Open source licenses and compliance, [FrancisBond](FrancisBond),
-    [StephanOepen](StephanOepen)
+    [StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger)
 
 -   Feature-centric TFS representation and manipulation
     [GlennSlayden](GlennSlayden)
@@ -93,14 +94,15 @@ are welcome to add their names or other comments to the SIG.
 -   LOGON 2010 release planning. [StephanOepen](StephanOepen),
     [FrancisBond](FrancisBond), Melanie Siegel,
     [MontserratMarimon](/MontserratMarimon),
-    [TaniaAvgustinova](TaniaAvgustinova)
+    [TaniaAvgustinova](TaniaAvgustinova), [DanFlickinger](DanFlickinger)
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
     [PeterAdolphs](PeterAdolphs), Laurie Poulson,
     [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri),
     [AurelieHerbelot](/AurelieHerbelot),
-    [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
+    [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
+    [DanFlickinger](DanFlickinger)
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
