@@ -79,8 +79,8 @@ sure: test it on smaller grammar
 
 E: Bulgarian
 
-Ann: no language (unless really rich inflection), you'll have thousands
-of rules, except for Mohawk...
+Ann: in no language (unless really rich inflection), you'll have
+thousands of rules, except for Mohawk...
 
 E: I do worry about those, but not all rules will take advantage of
 this: assume most rules are well-behaved, but just have this available
