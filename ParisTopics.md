@@ -58,7 +58,8 @@ are welcome to add their names or other comments to the SIG.
     [AntskeFokkens](AntskeFokkens), Laurie Poulson,
     [FredericLaurens](/FredericLaurens), [AnnCopestake](AnnCopestake),
     [GlennSlayden](GlennSlayden), [FabiolaHenri](/FabiolaHenri),
-    [MontserratMarimon](/MontserratMarimon)
+    [MontserratMarimon](/MontserratMarimon),
+    [AurelieHerbelot](/AurelieHerbelot)
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
     language), [EmilyBender](EmilyBender),
@@ -95,7 +96,8 @@ are welcome to add their names or other comments to the SIG.
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
     [PeterAdolphs](PeterAdolphs), Laurie Poulson,
-    [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri)
+    [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri),
+    [AurelieHerbelot](/AurelieHerbelot)
 
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
