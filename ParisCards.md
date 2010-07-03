@@ -15,3 +15,7 @@ Ecoles
 \* [AntskeFokkens](AntskeFokkens) 71620315 21031983-1
 
 -   Hotel Manet cell phone (+49) 176 650-24067
+
+\* [YiZhang](YiZhang) 14558572 21002595-2
+
+-   Hotel Kyriad Paris Sud cell phone (+49) 176 241-57678
