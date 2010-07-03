@@ -9,8 +9,11 @@ registration of topics to be explored. For each such topic (aka SIG),
 there should be one contact person, and interested Summit participants
 are welcome to add their names or other comments to the SIG.
 
--   Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
-    -   [StephanOepen](StephanOepen), [FrancisBond](FrancisBond)
+July 4, Morning 1
+
+-   Standing committee meeting
+
+July 4, Morning 2
 
 -   Chart mapping applied: prosodic structures and temporal constraints,
     reducing parser search space, integration of external resources
@@ -23,8 +26,8 @@ are welcome to add their names or other comments to the SIG.
         [AnnCopestake](AnnCopestake), [GlennSlayden](GlennSlayden),
         [FabiolaHenri](/FabiolaHenri),
         [MontserratMarimon](/MontserratMarimon),
-        [BerndKiefer](BerndKiefer)
-
+        [BerndKiefer](BerndKiefer), [EmilyBender](EmilyBender)
+        (optionally)
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
         [FrancisBond](FrancisBond),
@@ -32,12 +35,13 @@ are welcome to add their names or other comments to the SIG.
         Laurie Poulson, [FredericLaurens](/FredericLaurens),
         [FabiolaHenri](/FabiolaHenri), [SanghounSong](SanghounSong)
 
--   Matrix topics: Providing multiple analyses for the same phenomenon,
-    top-down v. bottom-up library development, documentation
-    -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
-        [FrancisBond](FrancisBond),
-        [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson,
-        [GlennSlayden](GlennSlayden)
+July 4, Afternoon 1
+
+-   Using the Grammar Matrix customization system, BYOL (bring your own
+    language), [EmilyBender](EmilyBender),
+    [TaniaAvgustinova](TaniaAvgustinova),
+    [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri),
+    [SanghounSong](SanghounSong)
 
 -   PET road map.
     -   [PeterAdolphs](PeterAdolphs), [BartCramer](BartCramer),
@@ -50,7 +54,18 @@ are welcome to add their names or other comments to the SIG.
         [MontserratMarimon](/MontserratMarimon),
         [DanFlickinger](DanFlickinger)
 
--   Standing committee meeting
+July 4, Afternoon 2
+
+-   Matrix topics: Providing multiple analyses for the same phenomenon,
+    top-down v. bottom-up library development, documentation
+    -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
+        [FrancisBond](FrancisBond),
+        [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson,
+        [GlennSlayden](GlennSlayden)
+-   Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
+    -   [StephanOepen](StephanOepen), [FrancisBond](FrancisBond)
+
+July 5, Morning 1
 
 -   Implementing information structure in large DELPH-IN grammars
     [SanghounSong](SanghounSong), [EmilyBender](EmilyBender),
@@ -63,19 +78,6 @@ are welcome to add their names or other comments to the SIG.
     [MontserratMarimon](/MontserratMarimon),
     [AurelieHerbelot](/AurelieHerbelot), [DanFlickinger](DanFlickinger)
 
--   Using the Grammar Matrix customization system, BYOL (bring your own
-    language), [EmilyBender](EmilyBender),
-    [TaniaAvgustinova](TaniaAvgustinova),
-    [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri),
-    [SanghounSong](SanghounSong)
-
--   Setting up Egad for Error Mining Grammars,
-    [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
-    [FrancisBond](FrancisBond), [YiZhang](YiZhang),
-    [StephanOepen](StephanOepen) (optionally), Melanie Siegel,
-    [MontserratMarimon](/MontserratMarimon),
-    [SanghounSong](SanghounSong)
-
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
     [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
@@ -84,16 +86,14 @@ are welcome to add their names or other comments to the SIG.
     (optionally), Laurie Poulson, [BerndKiefer](BerndKiefer)
     (optionally), [GisleYtrestol](/GisleYtrestol)
 
--   Open source licenses and compliance, [FrancisBond](FrancisBond),
-    [StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger)
+July 5, Morning 2
 
--   Feature-centric TFS representation and manipulation
-    [GlennSlayden](GlennSlayden)
-
--   LOGON 2010 release planning. [StephanOepen](StephanOepen),
-    [FrancisBond](FrancisBond), Melanie Siegel,
+-   Setting up Egad for Error Mining Grammars,
+    [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
+    [FrancisBond](FrancisBond), [YiZhang](YiZhang),
+    [StephanOepen](StephanOepen) (optionally), Melanie Siegel,
     [MontserratMarimon](/MontserratMarimon),
-    [TaniaAvgustinova](TaniaAvgustinova), [DanFlickinger](DanFlickinger)
+    [SanghounSong](SanghounSong)
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
     [EmilyBender](EmilyBender); [TaniaAvgustinova](TaniaAvgustinova),
@@ -103,5 +103,22 @@ are welcome to add their names or other comments to the SIG.
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
     [DanFlickinger](DanFlickinger), [SanghounSong](SanghounSong)
 
+July 5, Afternoon 1
+
+-   LOGON 2010 release planning. [StephanOepen](StephanOepen),
+    [FrancisBond](FrancisBond), Melanie Siegel,
+    [MontserratMarimon](/MontserratMarimon),
+    [TaniaAvgustinova](TaniaAvgustinova), [DanFlickinger](DanFlickinger)
+
+July 5, Afternoon 2
+
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
+
+-   Open source licenses and compliance, [FrancisBond](FrancisBond),
+    [StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger)
+
+Not enough takers
+
+-   Feature-centric TFS representation and manipulation
+    [GlennSlayden](GlennSlayden)
