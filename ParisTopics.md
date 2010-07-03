@@ -16,7 +16,8 @@ are welcome to add their names or other comments to the SIG.
     reducing parser search space, integration of external resources
     -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
         [PeterAdolphs](PeterAdolphs), [UlrichSchaefer](UlrichSchaefer),
-        [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens)
+        [BartCramer](BartCramer), [AntskeFokkens](AntskeFokkens),
+        [StephanOepen](StephanOepen) (optionally)
 
 -   Multilingual Grammar engineering with treebanks and core grammars.
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
@@ -51,20 +52,23 @@ are welcome to add their names or other comments to the SIG.
 
 -   Setting up Egad for Error Mining Grammars,
     [MichaelGoodman](MichaelGoodman), [PeterAdolphs](PeterAdolphs),
-    [FrancisBond](FrancisBond), [YiZhang](YiZhang)
+    [FrancisBond](FrancisBond), [YiZhang](YiZhang),
+    [StephanOepen](StephanOepen) (optionally)
 
 -   Parsing/Generating for practical uses (e.g. non-academic, such as
     for websites, low-memory devices, etc.),
     [MichaelGoodman](MichaelGoodman), [FrancisBond](FrancisBond),
     [PeterAdolphs](PeterAdolphs), [YiZhang](YiZhang),
-    [AntskeFokkens](AntskeFokkens)
+    [AntskeFokkens](AntskeFokkens), [StephanOepen](StephanOepen)
+    (optionally)
 
--   Open source licenses and compliance, [FrancisBond](FrancisBond)
+-   Open source licenses and compliance, [FrancisBond](FrancisBond),
+    [StephanOepen](StephanOepen)
 
 -   Feature-centric TFS representation and manipulation
     [GlennSlayden](GlennSlayden)
 
--   LOGON 2010 release planning. Stephan Oepen,
+-   LOGON 2010 release planning. [StephanOepen](StephanOepen),
     [FrancisBond](FrancisBond)
 
 -   MRS and discourse phenomena [AnnCopestake](AnnCopestake),
