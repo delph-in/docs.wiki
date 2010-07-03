@@ -46,7 +46,8 @@ are welcome to add their names or other comments to the SIG.
         [FrancisBond](FrancisBond), [AntskeFokkens](AntskeFokkens),
         [FredericLaurens](/FredericLaurens),
         [RebeccaDridan](RebeccaDridan) (if possible),
-        [GlennSlayden](GlennSlayden)
+        [GlennSlayden](GlennSlayden),
+        [MontserratMarimon](/MontserratMarimon)
 
 -   Standing committee meeting
 
