@@ -73,3 +73,14 @@ listed below:
     in a predicate) by the length of the set, fewest first. Because
     there are only 3 mappings for predicates with 2 arguments, 6
     mappings when 3 arguments, 24 for 4, etc.
+
+### Variable Properties and SEM-I
+
+One may choose to not compare variable properties as they can differ
+between MRS that have gone through SEM-I mappings and those that
+haven't. This may occur when comparing MRS from parsed and generated
+sentences. This would mean that sentences varying in some way not
+encoded in predicates and arguments would be considered isomorphic.
+Examples (depending on the grammar) may be "Kim runs the process."
+(present, active) and "Kim ran the process" (past, active) and "The
+process was run by Kim." (past, passive)
