@@ -41,8 +41,8 @@ July 4, Morning 2
 July 4, Afternoon 1
 
 -   Using the Grammar Matrix customization system, BYOL (bring your own
-    language), [EmilyBender](EmilyBender),
-    [TaniaAvgustinova](TaniaAvgustinova),
+    language) ([ParisMatrixCustomization](ParisMatrixCustomization)),
+    [EmilyBender](EmilyBender), [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri),
     [SanghounSong](SanghounSong), [GlennSlayden](GlennSlayden)
 
