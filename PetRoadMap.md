@@ -45,4 +45,4 @@ topics freely that you feel are missing.
 
 -   generation
     -   MRS equivalence test
-    -   MRE rewriting (for trigger rules)
+    -   MRS rewriting (for trigger rules), also used in idiom checking
