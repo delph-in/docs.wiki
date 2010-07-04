@@ -64,22 +64,22 @@ wiki, linked to these schedule entries with Paris as the prefix.
 
 Room 1 = larger room = 134 (same as plenary) Room 2 = smaller room = 131
 
-|                                                                                                                                              |                     |
-|----------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
-| 9:30-10:30                                                                                                                                   | Morning session 1   |
-| Standing committee meeting                                                                                                                   |                     |
-| 10:30-10:45                                                                                                                                  | *Coffee break*      |
-| 10:45-12:30                                                                                                                                  | Morning session 2   |
-| Room 1: Chart mapping applied: prosodic structures and temporal constraints, reducing parser search space, integration of external resources |                     |
-| Room 2: Multilingual Grammar engineering with treebanks and core grammars                                                                    |                     |
-| 12:30-14:30                                                                                                                                  | *Lunch*             |
-| 14:30-16:00                                                                                                                                  | Afternoon session 1 |
-| Room 1: [PetRoadMap](PetRoadMap)                                                                                                             |                     |
-| Room 2: Using the Grammar Matrix customization system, BYOL (bring your own language)                                                        |                     |
-| 16:00-16:45                                                                                                                                  | *Coffee break*      |
-| 16:45-18:15                                                                                                                                  | Afternoon session 2 |
-| Room 1: Matrix topics: Providing multiple analyses for the same phenomenon, top-down v. bottom-up library development, documentation         |                     |
-| Room 2: Content extraction (and parsing) from PDF, HTML, LaTeX, etc.                                                                         |                     |
+|                                                                                                                                                                                                     |                     |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| 9:30-10:30                                                                                                                                                                                          | Morning session 1   |
+| Standing committee meeting                                                                                                                                                                          |                     |
+| 10:30-10:45                                                                                                                                                                                         | *Coffee break*      |
+| 10:45-12:30                                                                                                                                                                                         | Morning session 2   |
+| Room 1: Chart mapping applied: prosodic structures and temporal constraints, reducing parser search space, integration of external resources ([ChartMappingAppliedNotes](ChartMappingAppliedNotes)) |                     |
+| Room 2: Multilingual Grammar engineering with treebanks and core grammars                                                                                                                           |                     |
+| 12:30-14:30                                                                                                                                                                                         | *Lunch*             |
+| 14:30-16:00                                                                                                                                                                                         | Afternoon session 1 |
+| Room 1: [PetRoadMap](PetRoadMap)                                                                                                                                                                    |                     |
+| Room 2: Using the Grammar Matrix customization system, BYOL (bring your own language)                                                                                                               |                     |
+| 16:00-16:45                                                                                                                                                                                         | *Coffee break*      |
+| 16:45-18:15                                                                                                                                                                                         | Afternoon session 2 |
+| Room 1: Matrix topics: Providing multiple analyses for the same phenomenon, top-down v. bottom-up library development, documentation                                                                |                     |
+| Room 2: Content extraction (and parsing) from PDF, HTML, LaTeX, etc.                                                                                                                                |                     |
 
 ## July 5 (Subgroup activities)
 
