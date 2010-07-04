@@ -59,7 +59,6 @@ July 4, Afternoon 2
 -   Matrix topics: Providing multiple analyses for the same phenomenon,
     top-down v. bottom-up library development, documentation
     -   [AntskeFokkens](AntskeFokkens), [EmilyBender](EmilyBender),
-        [FrancisBond](FrancisBond),
         [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson,
         [GlennSlayden](GlennSlayden)
 -   Content extraction (and parsing) from PDF, HTML, LaTeX, etc.
