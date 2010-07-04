@@ -24,6 +24,15 @@
     -   Advise using simple analyses first and then add advanced
         phenomena later to see how it works. Should motivate iterative
         development cycle.
+    -   Give simple general analyses on top.
+    -   More specific ones that maybe should be generalized more, maybe
+        don't combine well with all choices in other libraries, lower
+        down with documentation of:
+        -   Which choices they work well with
+        -   Which languages they are inspired by
+        -   Request for input if someone finds a combination of
+            complicated choice with an as-yet unenabled option in
+            another library
 -   Interactions and simple options:
     -   E.g., adverbs allow only simple word order choices (e.g.,
         anywhere or just right before or right after verbs)
