@@ -116,9 +116,7 @@ July 5, Afternoon 1
 -   Grammar metadata table filling in [EmilyBender](EmilyBender);
     [TaniaAvgustinova](TaniaAvgustinova), Laurie Poulson
 
-July 5, Afternoon 2
-
-Could be July 5, Afternoon 2 if there's interest:
+For DELPH-IN 2011:
 
 -   Feature-centric TFS representation and manipulation
     [GlennSlayden](GlennSlayden)
