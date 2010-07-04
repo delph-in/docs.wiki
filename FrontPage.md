@@ -12,6 +12,8 @@ that active DELPH-IN users will contribute to these pages over time.
 
 # Components and Resources
 
+\[wiki:[GrammarCatalogue](GrammarCatalogue) Catalogue of Grammars\]
+
 -   Tools and Architectures
     -   \[wiki:[LkbTop](LkbTop) LKB\]: Lexical Knowledge Builder ---
         Grammar Engineering Environment
