@@ -111,8 +111,7 @@ July 5, Morning 2
 July 5, Afternoon 1
 
 -   LOGON 2010 release planning. [StephanOepen](StephanOepen),
-    [FrancisBond](FrancisBond), Melanie Siegel,
-    [MontserratMarimon](/MontserratMarimon),
+    [FrancisBond](FrancisBond), [MontserratMarimon](/MontserratMarimon),
     [TaniaAvgustinova](TaniaAvgustinova),
     [DanFlickinger](DanFlickinger), [BartCramer](BartCramer)
 
