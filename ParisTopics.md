@@ -44,7 +44,7 @@ July 4, Afternoon 1
     language), [EmilyBender](EmilyBender),
     [TaniaAvgustinova](TaniaAvgustinova),
     [AntskeFokkens](AntskeFokkens), [FabiolaHenri](/FabiolaHenri),
-    [SanghounSong](SanghounSong)
+    [SanghounSong](SanghounSong), [GlennSlayden](GlennSlayden)
 
 -   PET road map. [PetRoadMap](PetRoadMap)
 
@@ -54,7 +54,6 @@ July 4, Afternoon 1
         [FrancisBond](FrancisBond), [AntskeFokkens](AntskeFokkens),
         [FredericLaurens](/FredericLaurens),
         [RebeccaDridan](RebeccaDridan) (if possible),
-        [GlennSlayden](GlennSlayden),
         [MontserratMarimon](/MontserratMarimon),
         [DanFlickinger](DanFlickinger)
 
