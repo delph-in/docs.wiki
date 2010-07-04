@@ -15,7 +15,7 @@ topics freely that you feel are missing.
         -   remove input modes that rely on ECL, complete MRS treatment
             as far as necessary
 
-    -   remove as many of the load on "item" as possible
+    -   remove as much of the load on "item" as possible
 
     -   encourage developers to remove obsolete code and merge similar
         functionality where possible
