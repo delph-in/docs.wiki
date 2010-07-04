@@ -21,7 +21,7 @@ standards.
 
 -   [WambayaDataSets](WambayaDataSets)
 
--   [CheetagDataSets](/CheetagDataSets)
+-   [CheetahDataSets](CheetahDataSets)
 
 ## Evaluation Metrics
 
