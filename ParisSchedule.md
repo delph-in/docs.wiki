@@ -106,7 +106,7 @@ Room 1 = larger room = ? Room 2 = smaller room = ?
 | Room 2: Grammar metadata table filling in                                                                         |                     |
 | 16:00-16:45                                                                                                       | *Coffee break*      |
 | 16:45-18:15                                                                                                       | Afternoon session 2 |
-| Room 1: Open source licenses and compliance                                                                       |                     |
+| Currently unstructured                                                                                            |                     |
 
 ## July 6
 
