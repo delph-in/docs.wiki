@@ -11,23 +11,29 @@ Add metadata about your grammars here.
 
 [Anchor(ERG)](/Anchor%28ERG%29)
 
-      web: http://www.delph-in.net/erg
-      demo: http://erg.delph-in.net/logon
-      maintainer: Dan Flickinger
-      doc: http://wiki.delph-in.net/moin/ErgTop
+-   |            |                                        |
+    |------------|----------------------------------------|
+    | web        | <http://www.delph-in.net/erg>          |
+    | demo       | <http://erg.delph-in.net/logon>        |
+    | maintainer | [DanFlickinger](DanFlickinger)         |
+    | doc        | <http://wiki.delph-in.net/moin/ErgTop> |
 
 ## Jacy
 
 [Anchor(Jacy)](/Anchor%28Jacy%29)
 
-      web: http://wiki.delph-in.net/moin/JacyTop
-      vcs: svn co https://jacy.opendfki.de/repos/trunk jacy
-      demo: http://uakari.ling.washington.edu:8103/logon
-      maintainer: Francis Bond
-      doc: http://wiki.delph-in.net/moin/JacyDoc
+-   |            |                                                    |
+    |------------|----------------------------------------------------|
+    | web        | <http://wiki.delph-in.net/moin/JacyTop>            |
+    | vcs        | svn co <https://jacy.opendfki.de/repos/trunk> jacy |
+    | demo       | <http://uakari.ling.washington.edu:8103/logon>     |
+    | maintainer | [FrancisBond](FrancisBond)                         |
+    | doc        | <http://wiki.delph-in.net/moin/JacyDoc>            |
 
 ## Min Nan Grammar
 
 [Anchor(Nan)](/Anchor%28Nan%29)
 
-      maintainer: Michael Wayne Goodman
+-   |            |                                  |
+    |------------|----------------------------------|
+    | maintainer | [MichaelGoodman](MichaelGoodman) |
