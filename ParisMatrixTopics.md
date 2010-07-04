@@ -38,3 +38,8 @@
         anywhere or just right before or right after verbs)
     -   with a disclaimer saying what to expect out of the grammar
         (i.e., recall but not precision in this case).
+-   In adding libraries, focus on recall over precision:
+    -   Model of coordination, which is underspecified but relatively
+        easy to add to.
+    -   Prioritize things like ditransitives (other verb complementation
+        patterns), modification over things like negative concord.
