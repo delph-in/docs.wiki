@@ -16,7 +16,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
         documented fairly clearly I think, but I can also answer queries
         by email if something is unclear.
 
--   \[wiki:[EgadTop](EgadTop) Egad\]
+-   \[wiki:[EgadTop](EgadTop) Egad\] ([MichaelGoodman](MichaelGoodman))
 
     -   Error mining and grammar analysis through generation results.
 
@@ -25,6 +25,12 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   A \[<http://www.ruby-lang.org> Ruby\] package for working with
         DELPH-IN data and tools
+
+-   \[<http://www.semantilog.org/pypes.html> PyPES\]
+    ([RichardBergmair](RichardBergmair))
+
+    -   Python library for scoping, first-order rewriting, and logical
+        inference
 
 -   \[[DelphinTools](DelphinTools)\]
 
@@ -44,6 +50,6 @@ DELPH-IN systems and think might be worth sharing, list it here.
         grammars within the .NET and Mono runtime environments.
 
 -   \[<http://coli.uni-saarland.de/~bcramer/train_gm.tar.gz>
-    train\_gm.tar.gz\] (Bart Cramer)
+    train\_gm.tar.gz\] ([BartCramer](BartCramer))
 
     -   Python script to train a generative model from a tsdb treebank.
