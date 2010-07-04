@@ -10,6 +10,11 @@
             involves taking old choices file, creating fresh old grammar
             and diffing to both hand-edited grammar and new customized
             grammar, then deciding how to merge)
+        3.  Encourage people to customize/download grammars not intended
+            for extension but just to see how various analyses are
+            working. (E.g., an example grammar with periphery-sensitive
+            phenomena even if that doesn't work together with actual
+            word order choices.)
 -   DOCUMENTATION
     -   In-tdl comments
     -   Links to descriptions of analyses
