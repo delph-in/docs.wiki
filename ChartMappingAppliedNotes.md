@@ -22,7 +22,9 @@ with robustness rules that include bracket information
     integration (naming conventions etc.)
 -   Uli tests with ACLA corpus
 
-Jurafsky ACL 2010
+Ann: look at Jurafsky ACL 2010:
+\[<http://stanford.edu/~jurafsky/markup.pdf> Profiting from Mark-Up:
+Hyper-Text Annotations for Guided Parsing\]
 
 ## Integration of external resources
 
