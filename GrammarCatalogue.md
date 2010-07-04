@@ -27,7 +27,7 @@ Add metadata about your grammars here.
 |                |                                                    |
 |----------------|----------------------------------------------------|
 | maintainer     | [FrancisBond](FrancisBond)                         |
-| latest release |                                                    |
+| latest release | ??                                                 |
 | website        | <http://wiki.delph-in.net/moin/JacyTop>            |
 | vcs            | svn co <https://jacy.opendfki.de/repos/trunk> jacy |
 | demo           | <http://uakari.ling.washington.edu:8103/logon>     |
@@ -40,7 +40,7 @@ Add metadata about your grammars here.
 |                |                                  |
 |----------------|----------------------------------|
 | maintainer     | [MichaelGoodman](MichaelGoodman) |
-| latest release |                                  |
+| latest release | ??                               |
 | website        | none yet                         |
 | vcs            | none yet                         |
 | demo           | none yet                         |
