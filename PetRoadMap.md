@@ -27,6 +27,8 @@ topics freely that you feel are missing.
 
 -   code repo & ticket system : use it! Should we have a different one?
 
+    -   put the road map into the PET trac
+
 -   implement Lohuizen unifier to enable multi thread operations
 
 -   release plans / procedures (LOGON?)
