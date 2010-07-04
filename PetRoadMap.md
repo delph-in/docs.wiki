@@ -8,8 +8,9 @@ topics freely that you feel are missing.
     -   \[<http://pet.opendfki.de/wiki/ProgrammingStyleGuide> fix the
         code style recommendations\]
 
-    -   start a poll which functionality, esp. in input part, can be
-        removed
+    -   start a poll which functionality, esp. in input part, is used
+
+    -   have a sub-group working out a list of deprecated things
 
     -   get rid of ECL as much as possible
         -   remove input modes that rely on ECL, complete MRS treatment
