@@ -102,7 +102,7 @@ Room 1 = larger room = ? Room 2 = smaller room = ?
 | Room 2: Setting up Egad for Error Mining Grammars                                                                 |                     |
 | 13:00-14:30                                                                                                       | *Lunch*             |
 | 14:30-16:00                                                                                                       | Afternoon session 1 |
-| Room 1: LOGON 2010 release planning                                                                               |                     |
+| Room 1: \[wiki:[LogonBarcelona](LogonBarcelona) LOGON 2010 release planning\]                                     |                     |
 | Room 2: Grammar metadata table filling in                                                                         |                     |
 | 16:00-16:45                                                                                                       | *Coffee break*      |
 | 16:45-18:15                                                                                                       | Afternoon session 2 |
