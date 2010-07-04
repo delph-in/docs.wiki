@@ -32,7 +32,8 @@ Morphology:
 
 -   Montse wants to move from SPPP to FSC (motivation: also integrate
     chunker information)
--   Peter, Stephan: should be possible with the current system
+-   Peter, Stephan: should be possible with the current system, once LKB
+    provides support for FSC.
 
 Goal: get rid of legacy input modes (PIC, SMAF), see
 [PetRoadMap](PetRoadMap)
