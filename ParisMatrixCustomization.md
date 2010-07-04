@@ -1,6 +1,9 @@
 20100704 delph-in summit - matrix customization system overview - group
 notes
 
+This break-out used Mauritian Creole as a demonstration of filling out
+the Matrix questionnaire
+
 more explanation about determiner choices please it would be nice to
 have diagnostic questions for every question in the questionnaire,
 something like "are there quantifiers as determiners... and is there
