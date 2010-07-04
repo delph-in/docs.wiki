@@ -19,6 +19,7 @@ Add metadata about your grammars here.
 | vcs            | ??                                     |
 | demo           | <http://erg.delph-in.net/logon>        |
 | documentation  | <http://wiki.delph-in.net/moin/ErgTop> |
+| citation       |                                        |
 
 ## Jacy
 
@@ -32,6 +33,7 @@ Add metadata about your grammars here.
 | vcs            | svn co <https://jacy.opendfki.de/repos/trunk> jacy |
 | demo           | <http://uakari.ling.washington.edu:8103/logon>     |
 | documentation  | <http://wiki.delph-in.net/moin/JacyDoc>            |
+| citation       |                                                    |
 
 ## Min Nan Grammar
 
@@ -45,3 +47,4 @@ Add metadata about your grammars here.
 | vcs            | none yet                         |
 | demo           | none yet                         |
 | documentation  | none yet                         |
+| citation       |                                  |
