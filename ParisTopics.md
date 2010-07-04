@@ -115,9 +115,6 @@ July 5, Afternoon 1
 
 July 5, Afternoon 2
 
--   Open source licenses and compliance, [FrancisBond](FrancisBond),
-    [StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger)
-
 Could be July 5, Afternoon 2 if there's interest:
 
 -   Feature-centric TFS representation and manipulation
