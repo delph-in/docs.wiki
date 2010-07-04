@@ -19,7 +19,8 @@
     -   Advise using simple analyses first and then add advanced
         phenomena later to see how it works. Should motivate iterative
         development cycle.
--   Interactions and simple options: E.g., adverbs allow only simple
-    word order choices (e.g., anywhere or just right before or right
-    after verbs) with a disclaimer saying what to expect out of the
-    grammar (i.e., recall but not precision in this case).
+-   Interactions and simple options:
+    -   E.g., adverbs allow only simple word order choices (e.g.,
+        anywhere or just right before or right after verbs)
+    -   with a disclaimer saying what to expect out of the grammar
+        (i.e., recall but not precision in this case).
