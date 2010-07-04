@@ -61,8 +61,8 @@ should be feasible within the LKB (but this depends on the details).
 
 PET: not in flop, but a preprocessing step
 
-Bernd: in pet, I had to implement it from scratch, so I mirrored what it
-did in LKB.
+Bernd: in PET, I'd have to implement it from scratch, so I'd probably
+end up mirroring what is done in the LKB.
 
 Dan: fully instantiated for every object: this would not work for bigger
 grammar, it would be bigger
@@ -105,4 +105,4 @@ there's room for improvement)
 
 S: conclusion: Emily and Ann continue their discussion and look at the
 formalization of this, and someone understanding defaults looks at the
-implementation of this...? And then we can look....
+implementation of this, time permitting ...? And then we can look....
