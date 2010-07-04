@@ -40,3 +40,9 @@ topics freely that you feel are missing.
 -   implement Lohuizen unifier to enable multi thread operations
 
 -   release plans / procedures (LOGON?)
+
+## Wishlist
+
+-   generation
+    -   MRS equivalence test
+    -   MRE rewriting (for trigger rules)
