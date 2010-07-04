@@ -14,9 +14,9 @@ Add metadata about your grammars here.
 |                |                                        |
 |----------------|----------------------------------------|
 | maintainer     | [DanFlickinger](DanFlickinger)         |
-| latest release |                                        |
+| latest release | ??                                     |
 | website        | <http://www.delph-in.net/erg>          |
-| vcs            |                                        |
+| vcs            | ??                                     |
 | demo           | <http://erg.delph-in.net/logon>        |
 | documentation  | <http://wiki.delph-in.net/moin/ErgTop> |
 
