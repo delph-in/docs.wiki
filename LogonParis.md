@@ -19,10 +19,18 @@ on component developers to assist in testing various functionalities.
 Following is an incomplete list of revisions included in the *Paris*
 snapshot of the LOGON tree:
 
-\* harmonization of LKB and \[incr tsdb()\] code with the DELPH-IN SVN
-trunks; \* updates to REPP characterization, including critical bug fix
-for Hag; \* bug fix in SPPP (interface to FreeLing) addressing multiple
-punctuation marks; \* increased granularity in \[incr tsdb()\]
-treebanking timestamps; \* ERG version 1004 (corresponding to initial
-[WikiWoods](WikiWoods) release); \* up-to-date versions of SRG and
-FreeLing;
+-   harmonization of LKB and \[incr tsdb()\] code with the DELPH-IN SVN
+    trunks;
+
+-   updates to REPP characterization, including critical bug fix for
+    Hag;
+
+-   bug fix in SPPP (interface to FreeLing) addressing multiple
+    punctuation marks;
+
+-   increased granularity in \[incr tsdb()\] treebanking timestamps;
+
+-   ERG version 1004 (corresponding to initial [WikiWoods](WikiWoods)
+    release);
+
+-   up-to-date versions of SRG and FreeLing;
