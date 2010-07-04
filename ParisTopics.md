@@ -28,7 +28,10 @@ July 4, Morning 2
         [MontserratMarimon](/MontserratMarimon),
         [BerndKiefer](BerndKiefer), [EmilyBender](EmilyBender)
         (optionally)
--   Multilingual Grammar engineering with treebanks and core grammars.
+
+-   \[wiki:[ParisMultilingualGrammarEngineering](ParisMultilingualGrammarEngineering)
+    Multilingual Grammar engineering with treebanks and core grammars.\]
+
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
         [FrancisBond](FrancisBond),
         [TaniaAvgustinova](TaniaAvgustinova), [BartCramer](BartCramer),
