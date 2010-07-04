@@ -1,0 +1,93 @@
+Elementary Dependency Match
+(\[<http://dridan.com/research/code/EDM.r559.tar.gz> EDM\]) is a
+granular evaluation metric based on the ltriples format that can be
+exported from a \[incr tsdb()\] profile. The Elementary Dependencies
+describe almost all the semantics contained in an MRS (excepting scopal
+information), and can be divided into three types:
+
+-   NAMES: predicate name to char span ARGS: ARG-type relations between
+    char spans PROPS: features of predicates, such as TENSE and GENDER
+
+An EDM evaluation is measured over all three types of ED, but other
+combinations are possible. EDM\_NA evaluates predicate names and
+arguments, and is closest to other metrics such as GR, CCG dependencies
+etc. The default ouput for the evaluation script shows precision, recall
+and f-score over each relation separately, as well as typical
+aggregations.
+
+To use this evaluation, you first need to set the data up as described
+below.
+
+### Set up
+
+1\. Export gold:
+
+-   $LOGONROOT/lingo/lkb/src/tsdb/home/export --binary --format ltriples
+    &lt;gold profile&gt;
+
+2\. Export test:
+
+-   $LOGONROOT/lingo/lkb/src/tsdb/home/export --binary --format ltriples
+    --active=all &lt;test profile&gt;
+
+This should produce directories containing one gzipped file per item
+parsed. The ltriples should look like:
+
+-   \_treat\_v\_1&lt;10:17&gt; ARG2 \_user\_n\_of&lt;23:27&gt;
+
+The links (eg. &lt;10:17&gt;) are necessary to the evaluation, and if
+your output doesn't have them, ask [StephanOepen](StephanOepen) why.
+
+### Evaluate
+
+Usage: cat &lt;goldfilelist&gt;\|./edm\_eval.pl \[-i\] \[-v\] \[-p
+&lt;num&gt;\] \[-s\] &lt;export directory&gt;
+
+-   -i: ignore gold where parse failed -v: verbose output
+
+    -p &lt;num&gt;: parse number -s: raw figures for statistical
+    significance calculations
+
+To evaluate a profile:
+
+-   ls -1 jhk.gold/\*\|edm\_eval.pl jhk.test
+
+To evaluate a profile, only over files that received a parse:
+
+-   ls -1 jhk.gold/\*\|edm\_eval.pl -i jhk.test
+
+To evaluate a single item:
+
+-   echo jhk.gold/3025231.gz \|edm\_eval.pl jhk.test
+
+To evaluate a specific analysis of a single item:
+
+-   echo jhk.gold/3025231.gz \|edm\_eval.pl -p 100 jhk.test
+
+To examine the errors in a single item:
+
+-   echo jhk.gold/3025231.gz \|edm\_eval.pl -v jhk.test
+
+To produce the files needed for statistical significance testing:
+
+-   for file in jhk.gold/\*;
+
+    -   do echo $file\|edm\_eval.pl -s jhk.test;
+
+    done &gt; jhk.test.stats
+
+### Significance Testing
+
+An implementation of the computationally-intensive randomisation test
+described in:
+
+-   Alexander Yeh. 2000. More accurate tests for the statistical
+    significance of result differences. In Proceedings of the 18th
+    International Conference on Computational Linguistics (COLING 2000),
+    pages 947–953, Saarbruecken, Germany.
+
+Usage:
+
+-   statsig\_shuffle.pl &lt;first stats file&gt; &lt;second stats
+    file&gt; \[iterations\] statsig\_shuffle.pl jhk.gold.stats
+    jhk.test.stats 10000
