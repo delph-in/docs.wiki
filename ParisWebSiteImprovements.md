@@ -6,3 +6,5 @@
     -   All grammars
     -   All software
     -   Bug tracker sites
+-   Internal DELPH-IN acknolwedgments (showing which shared non-free
+    resources have been contributed by whom, to encourage more of this).
