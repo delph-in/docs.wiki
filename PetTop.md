@@ -91,7 +91,8 @@ For instructions how to set up PET as a project in Eclipse, see
 [PetEclipse](PetEclipse). The Eclipse IDE for C/C++ Developers (a.k.a.
 \[<http://www.eclipse.org/cdt/> Eclipse CDT\]) offers a feature-rich
 development platform for C++, which facilitates editing, navigating, and
-debugging C++ source code.
+debugging C++ source code. There is a \[wiki:[PetRoadmap](/PetRoadmap)
+Roadmap\].
 
 # Compiling a grammar
 
