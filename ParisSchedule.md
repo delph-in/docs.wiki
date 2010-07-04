@@ -74,7 +74,7 @@ Room 1 = larger room = 134 (same as plenary) Room 2 = smaller room = 131
 | Room 2: Multilingual Grammar engineering with treebanks and core grammars                                                                    |                     |
 | 12:30-14:30                                                                                                                                  | *Lunch*             |
 | 14:30-16:00                                                                                                                                  | Afternoon session 1 |
-| Room 1: PET road map                                                                                                                         |                     |
+| Room 1: [PetRoadMap](PetRoadMap)                                                                                                             |                     |
 | Room 2: Using the Grammar Matrix customization system, BYOL (bring your own language)                                                        |                     |
 | 16:00-16:45                                                                                                                                  | *Coffee break*      |
 | 16:45-18:15                                                                                                                                  | Afternoon session 2 |
