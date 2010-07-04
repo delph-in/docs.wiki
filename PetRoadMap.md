@@ -5,20 +5,28 @@ topics freely that you feel are missing.
 
 -   after that: *refactoring the code*
 
-    -   fix the code style recommendations
+    -   \[<http://pet.opendfki.de/wiki/ProgrammingStyleGuide> fix the
+        code style recommendations\]
+
     -   start a poll which functionality, esp. in input part, can be
         removed
+
     -   get rid of ECL as much as possible
         -   remove input modes that rely on ECL, complete MRS treatment
             as far as necessary
+
     -   remove as many of the load on "item" as possible
+
     -   encourage developers to remove obsolete code and merge similar
         functionality where possible
+
     -   refactoring into new code style, once it is fixed
+
     -   documentation of (especially new) modules,
         -   add scripts to illustrate use
         -   necessary resources (data to train / models, training
             scripts, etc)
+
     -   copyright notice updates
 
 -   GUI: which one, desired functionality?
