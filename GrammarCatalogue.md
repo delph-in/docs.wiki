@@ -11,29 +11,37 @@ Add metadata about your grammars here.
 
 [Anchor(ERG)](/Anchor%28ERG%29)
 
--   |            |                                        |
-    |------------|----------------------------------------|
-    | web        | <http://www.delph-in.net/erg>          |
-    | demo       | <http://erg.delph-in.net/logon>        |
-    | maintainer | [DanFlickinger](DanFlickinger)         |
-    | doc        | <http://wiki.delph-in.net/moin/ErgTop> |
+|                |                                        |
+|----------------|----------------------------------------|
+| maintainer     | [DanFlickinger](DanFlickinger)         |
+| latest release |                                        |
+| website        | <http://www.delph-in.net/erg>          |
+| vcs            |                                        |
+| demo           | <http://erg.delph-in.net/logon>        |
+| documentation  | <http://wiki.delph-in.net/moin/ErgTop> |
 
 ## Jacy
 
 [Anchor(Jacy)](/Anchor%28Jacy%29)
 
--   |            |                                                    |
-    |------------|----------------------------------------------------|
-    | web        | <http://wiki.delph-in.net/moin/JacyTop>            |
-    | vcs        | svn co <https://jacy.opendfki.de/repos/trunk> jacy |
-    | demo       | <http://uakari.ling.washington.edu:8103/logon>     |
-    | maintainer | [FrancisBond](FrancisBond)                         |
-    | doc        | <http://wiki.delph-in.net/moin/JacyDoc>            |
+|                |                                                    |
+|----------------|----------------------------------------------------|
+| maintainer     | [FrancisBond](FrancisBond)                         |
+| latest release |                                                    |
+| website        | <http://wiki.delph-in.net/moin/JacyTop>            |
+| vcs            | svn co <https://jacy.opendfki.de/repos/trunk> jacy |
+| demo           | <http://uakari.ling.washington.edu:8103/logon>     |
+| documentation  | <http://wiki.delph-in.net/moin/JacyDoc>            |
 
 ## Min Nan Grammar
 
 [Anchor(Nan)](/Anchor%28Nan%29)
 
--   |            |                                  |
-    |------------|----------------------------------|
-    | maintainer | [MichaelGoodman](MichaelGoodman) |
+|                |                                  |
+|----------------|----------------------------------|
+| maintainer     | [MichaelGoodman](MichaelGoodman) |
+| latest release |                                  |
+| website        | none yet                         |
+| vcs            | none yet                         |
+| demo           | none yet                         |
+| documentation  | none yet                         |
