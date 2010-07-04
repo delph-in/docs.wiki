@@ -1,5 +1,8 @@
 Add metadata about your grammars here.
 
-|      |          |      |     |           |             |               |
-|------|----------|------|-----|-----------|-------------|---------------|
-| Name | Language | HTTP | SVN | Reference | Attribution | Documentation |
+|                 |                                  |                                                                                                 |                                                |                                 |                            |                                         |                                        |
+|-----------------|----------------------------------|-------------------------------------------------------------------------------------------------|------------------------------------------------|---------------------------------|----------------------------|-----------------------------------------|----------------------------------------|
+| Name            | Language                         | HTTP                                                                                            | VCS                                            | Demo                            | Cite                       | Maintainer                              | Documentation                          |
+| ERG             | English                          | <http://www.delph-in.net/erg>                                                                   |                                                | <http://erg.delph-in.net/logon> |                            | [DanFlickinger](DanFlickinger)          | <http://wiki.delph-in.net/moin/ErgTop> |
+| Jacy            | Japanese                         | <http://wiki.delph-in.net/moin/JacyTop%7C%7Csvn> co <https://jacy.opendfki.de/repos/trunk> jacy | <http://uakari.ling.washington.edu:8103/logon> |                                 | [FrancisBond](FrancisBond) | <http://wiki.delph-in.net/moin/JacyDoc> |                                        |
+| Min Nan Grammar | Min Nan (specifically Taiwanese) |                                                                                                 |                                                |                                 |                            | [MichaelGoodman](MichaelGoodman)        |                                        |
