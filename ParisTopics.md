@@ -106,7 +106,8 @@ July 5, Morning 2
     [FredericLaurens](/FredericLaurens), [FabiolaHenri](/FabiolaHenri),
     [AurelieHerbelot](/AurelieHerbelot),
     [KatyaAlahverdzhieva](/KatyaAlahverdzhieva),
-    [DanFlickinger](DanFlickinger), [SanghounSong](SanghounSong)
+    [DanFlickinger](DanFlickinger), [SanghounSong](SanghounSong),
+    [UlrichSchaefer](UlrichSchaefer)
 
 July 5, Afternoon 1
 
