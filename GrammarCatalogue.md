@@ -1,26 +1,30 @@
 Add metadata about your grammars here.
 
-|                           |                                  |                                      |
-|---------------------------|----------------------------------|--------------------------------------|
-| Name                      | Language                         | Maintainer                           |
-| \[\#ERG ERG\]             | English                          | [DanFlickinger](DanFlickinger)       |
-| \[\#Jacy Jacy\]           | Japanese                         | [FrancisBond](FrancisBond)           |
-| GG                        | German                           |                                      |
-| La Grenouille             | French                           | [JesseTseng](JesseTseng)             |
-| SRG                       | Spanish                          | [MontseMarimon](/MontseMarimon)      |
-| LXGram                    | Portuguese                       | [AntonioBranco](AntonioBranco)       |
-| \[\#KRG KRG\]             | Korean                           | [JongBokKim](JongBokKim)             |
-| [NorSource](/NorSource)   | Norwegian                        |                                      |
-| HaG                       | Hausa                            | [BertholdCrysmann](BertholdCrysmann) |
-|                           | Mandarin                         |                                      |
-|                           | Bulgarian                        | [PetyaOsenova](PetyaOsenova)         |
-| wmb                       | Wambaya                          | [EmilyBender](EmilyBender)           |
-|                           | Thai                             | [GlennSlayden](GlennSlayden)         |
-|                           | Modern Greek                     |                                      |
-| \[\#Nan Min Nan Grammar\] | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)     |
-|                           | Turkish                          | [AntskeFokkens](AntskeFokkens)       |
-| Cheetah                   | German                           | [BartCramer](BartCramer)             |
-|                           | Georgian                         | [IrinaBorisova](/IrinaBorisova)      |
+|                                  |                                  |                                      |
+|----------------------------------|----------------------------------|--------------------------------------|
+| Name                             | Language                         | Maintainer                           |
+| Resource Grammars                |                                  |                                      |
+| \[\#ERG ERG\]                    | English                          | [DanFlickinger](DanFlickinger)       |
+| \[\#Jacy Jacy\]                  | Japanese                         | [FrancisBond](FrancisBond)           |
+| GG                               | German                           |                                      |
+| SRG                              | Spanish                          | [MontseMarimon](/MontseMarimon)      |
+| LXGram                           | Portuguese                       | [AntonioBranco](AntonioBranco)       |
+| \[\#KRG KRG\]                    | Korean                           | [JongBokKim](JongBokKim)             |
+| [NorSource](/NorSource)          | Norwegian                        |                                      |
+| Treebank trained grammars        |                                  |                                      |
+| Cheetah                          | German                           | [BartCramer](BartCramer)             |
+| Medium-sized linguistic grammars |                                  |                                      |
+| La Grenouille                    | French                           | [JesseTseng](JesseTseng)             |
+|                                  | Modern Greek                     |                                      |
+|                                  | Mandarin                         |                                      |
+|                                  | Bulgarian                        | [PetyaOsenova](PetyaOsenova)         |
+| wmb                              | Wambaya                          | [EmilyBender](EmilyBender)           |
+|                                  | Thai                             | [GlennSlayden](GlennSlayden)         |
+| Small, experimental grammars     |                                  |                                      |
+| HaG                              | Hausa                            | [BertholdCrysmann](BertholdCrysmann) |
+| \[\#Nan Min Nan Grammar\]        | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)     |
+|                                  | Turkish                          | [AntskeFokkens](AntskeFokkens)       |
+|                                  | Georgian                         | [IrinaBorisova](/IrinaBorisova)      |
 
 ## ERG
 
