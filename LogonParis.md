@@ -11,7 +11,7 @@ extensions provided in this snapshot.
 The proposed schedule is to freeze development on August 16, and
 complete general availability by August 31. Module developers who want
 to contribute updates of their components in the LOGON tree, please
-contact Stephan Oepen. In the past two weeks of August, we will depend
+contact Stephan Oepen. In the last two weeks of August, we will depend
 on component developers to assist in testing various functionalities.
 
 # Changes in this Release
