@@ -32,7 +32,7 @@ Add metadata about your grammars here.
 | contributors       | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender) |
 | latest release     | 5 April 2010                                                                        |
 | website            | <http://www.delph-in.net/erg>                                                       |
-| vcs                | <http://svn.emmtee.net/logon/trunk/lingo/erg>                                       |
+| vcs                | svn co <http://svn.emmtee.net/logon/trunk/lingo/erg>                                |
 | demo               | <http://erg.delph-in.net/logon>                                                     |
 | documentation      | <http://wiki.delph-in.net/moin/ErgTop>                                              |
 | canonical citation |                                                                                     |
@@ -56,6 +56,23 @@ Add metadata about your grammars here.
 | license            | MIT                                                                                                                                                  |
 | grammar type       | resource grammar                                                                                                                                     |
 
+## KRG
+
+[Anchor(KRG)](/Anchor%28KRG%29)
+
+|                    |                                                                                                                   |
+|--------------------|-------------------------------------------------------------------------------------------------------------------|
+| maintainer         | [JongBokKim](JongBokKim)                                                                                          |
+| contributors       | [JongBokKim](JongBokKim), [JaehyungYang](/JaehyungYang), [FrancisBond](FrancisBond), [SanghounSong](SanghounSong) |
+| latest release     | 3 July 2010                                                                                                       |
+| website            | <http://krg.khu.ac.kr>                                                                                            |
+| vcs                | svn co <http://svn.emmtee.net/logon/trunk/khu/>                                                                   |
+| demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                 |
+| documentation      | <http://krg.khu.ac.kr>                                                                                            |
+| canonical citation | Kim and Yang 2003, Song et al 2010                                                                                |
+| license            | MIT                                                                                                               |
+| grammar type       | resource grammar                                                                                                  |
+
 ## Min Nan Grammar
 
 [Anchor(Nan)](/Anchor%28Nan%29)
@@ -71,20 +88,3 @@ Add metadata about your grammars here.
 | canonical citation |                                  |
 | license            |                                  |
 | grammar type       | small experimental               |
-
-## KRG
-
-[Anchor(KRG)](/Anchor%28KRG%29)
-
-|                    |                                                                                                                   |
-|--------------------|-------------------------------------------------------------------------------------------------------------------|
-| maintainer         | [JongBokKim](JongBokKim)                                                                                          |
-| contributors       | [JongBokKim](JongBokKim), [JaehyungYang](/JaehyungYang), [FrancisBond](FrancisBond), [SanghounSong](SanghounSong) |
-| latest release     | 3 July 2010                                                                                                       |
-| website            | <http://krg.khu.ac.kr>                                                                                            |
-| vcs                | <http://svn.emmtee.net/logon/trunk/khu/>                                                                          |
-| demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                 |
-| documentation      | <http://krg.khu.ac.kr>                                                                                            |
-| canonical citation | Kim and Yang 2003, Song et al 2010                                                                                |
-| license            | MIT                                                                                                               |
-| grammar type       | resource grammar                                                                                                  |
