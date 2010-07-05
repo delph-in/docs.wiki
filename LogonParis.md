@@ -45,6 +45,8 @@ snapshot of the LOGON tree:
 -   update GG, including new models (now as SVN external) (berthold &
     peter)
 
+-   up-to-date version of HaG (berthold);
+
 -   minor updates to JACY (fcb)
 
 -   (temporary) new cheap binary ncheap with chart pruning;
