@@ -23,8 +23,8 @@ being rebuilt by [SanghounSong](SanghounSong) and
     lkb/test.
 -   lkb/script: If you take this, the input string should be fully
     tokenized.
--   lkb/script: If you take this, you can input just common Korean
-    sentences. This script will operate the pre-processor for parsing
-    and generation.
+-   lkb/script.common: If you take this, you can input just common
+    Korean sentences. This script will operate the pre-processor for
+    parsing and generation.
 -   lkb/test: If you want to test each grammar module with a small size
     of lexicon, please take this.
