@@ -26,15 +26,29 @@ snapshot of the LOGON tree:
     Hag;
 
 -   bug fix in SPPP (interface to FreeLing) addressing multiple
-    punctuation marks;
+    punctuation marks (oe);
 
 -   increased granularity in \[incr tsdb()\] treebanking timestamps;
 
 -   ERG version 1004 (corresponding to initial [WikiWoods](WikiWoods)
     release);
 
--   up-to-date versions of SRG and FreeLing;
+-   up-to-date versions of SRG and FreeLing (montse, oe, lluis);
 
--   audit and revise licenses
+-   migrate general [FreeLing](/FreeLing) files into upc/ sub-tree
+    (montse);
 
--   add new Japanese rewriting code ([JaJa](/JaJa))
+-   audit and revise licenses (fcb & oe)
+
+-   add new Japanese transfer grammar ([JaJa](/JaJa)) (fcb)
+
+-   update GG, including new models (now as SVN external) (berthold &
+    peter)
+
+-   minor updates to JACY (fcb)
+
+-   (temporary) new cheap binary ncheap with chart pruning;
+
+-   inclusion of external PCFG training scripts (bart);
+
+-   experimental support for forthcoming ERG version (1007)
