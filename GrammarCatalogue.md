@@ -43,21 +43,18 @@ Add metadata about your grammars here.
 
 [Anchor(Jacy)](/Anchor%28Jacy%29)
 
-|            |                            |
-|------------|----------------------------|
-| maintainer | [FrancisBond](FrancisBond) |
-
-|                    |                                                                                                                                 |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| contributors       | [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender), [ChikaraHashimoto](ChikaraHashimoto), [StephanOepen](StephanOepen) |
-| latest release     | ??                                                                                                                              |
-| website            | <http://wiki.delph-in.net/moin/JacyTop>                                                                                         |
-| vcs                | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                              |
-| demo               | <http://uakari.ling.washington.edu:8103/logon>                                                                                  |
-| documentation      | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                         |
-| canonical citation |                                                                                                                                 |
-| license            |                                                                                                                                 |
-| grammar type       | resource grammar                                                                                                                |
+|                    |                                                                                                                                                      |
+|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer         | [FrancisBond](FrancisBond)                                                                                                                           |
+| contributors       | [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender), [ChikaraHashimoto](ChikaraHashimoto), [StephanOepen](StephanOepen)                      |
+| latest release     | 4 September 2009                                                                                                                                     |
+| website            | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                              |
+| vcs                | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                                                   |
+| demo               | <http://uakari.ling.washington.edu:8103/logon>                                                                                                       |
+| documentation      | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                              |
+| canonical citation | \[<http://www.dfki.de/~siegel/Siegel-Bender.pdf> Siegel and Bender 2002\] (\[<http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt> .bib\]) |
+| license            | MIT                                                                                                                                                  |
+| grammar type       | resource grammar                                                                                                                                     |
 
 ## Min Nan Grammar
 
