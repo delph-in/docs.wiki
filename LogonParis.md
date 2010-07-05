@@ -34,3 +34,7 @@ snapshot of the LOGON tree:
     release);
 
 -   up-to-date versions of SRG and FreeLing;
+
+-   audit and revise licenses
+
+-   add new Japanese rewriting code ([JaJa](/JaJa))
