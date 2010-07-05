@@ -1,11 +1,24 @@
 Add metadata about your grammars here.
 
-|                           |                                  |                                  |
-|---------------------------|----------------------------------|----------------------------------|
-| Name                      | Language                         | Maintainer                       |
-| \[\#ERG ERG\]             | English                          | [DanFlickinger](DanFlickinger)   |
-| \[\#Jacy Jacy\]           | Japanese                         | [FrancisBond](FrancisBond)       |
-| \[\#Nan Min Nan Grammar\] | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman) |
+|                           |                                  |                                      |
+|---------------------------|----------------------------------|--------------------------------------|
+| Name                      | Language                         | Maintainer                           |
+| \[\#ERG ERG\]             | English                          | [DanFlickinger](DanFlickinger)       |
+| \[\#Jacy Jacy\]           | Japanese                         | [FrancisBond](FrancisBond)           |
+| GG                        | German                           |                                      |
+| La Grenouille             | French                           | [JesseTseng](JesseTseng)             |
+| SRG                       | Spanish                          | [MontseMarimon](/MontseMarimon)      |
+| LXGram                    | Portuguese                       | [AntonioBranco](AntonioBranco)       |
+| KRG                       | Korean                           | [JongBokKim](JongBokKim)             |
+| [NorSource](/NorSource)   | Norwegian                        |                                      |
+| HaG                       | Hausa                            | [BertholdCrysmann](BertholdCrysmann) |
+|                           | Mandarin                         |                                      |
+|                           | Bulgarian                        | [PetyaOsenova](PetyaOsenova)         |
+| wmb                       | Wambaya                          | [EmilyBender](EmilyBender)           |
+|                           | Thai                             | [GlennSlayden](GlennSlayden)         |
+|                           | Modern Greek                     |                                      |
+| \[\#Nan Min Nan Grammar\] | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)     |
+|                           | Turkish                          | [AntskeFokkens](AntskeFokkens)       |
 
 ## ERG
 
