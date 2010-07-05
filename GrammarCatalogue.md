@@ -85,52 +85,6 @@ Add metadata about your grammars here.
 
 [Cheetah](/Cheetah)
 
-|                              |                                                 |
-|------------------------------|-------------------------------------------------|
-| maintainer                   | [BartCramer](BartCramer)                        |
-| contributors                 | \-                                              |
-| latest release               | In the Paris release of LOGON                   |
-| website                      | [CheetahTop](CheetahTop)                        |
-| vcs                          | \-                                              |
-| demo                         | \-                                              |
-| documentation                | [CheetahTop](CheetahTop)                        |
-| canonical citation           |                                                 |
-| license                      | MIT license                                     |
-| grammar type                 | (should match subheading in grammar table)      |
-| required external components | For the Savannah tsdb treebank: Tiger treebank. |
-| associated resources         | The Savannah treebank (25k sentences)           |
+------------------------------------------------------------------------
 
-## Min Nan Grammar
-
-[Anchor(Nan)](/Anchor%28Nan%29)
-
-|                    |                                  |
-|--------------------|----------------------------------|
-| maintainer         | [MichaelGoodman](MichaelGoodman) |
-| latest release     | ??                               |
-| website            | none yet                         |
-| vcs                | none yet                         |
-| demo               | none yet                         |
-| documentation      | none yet                         |
-| canonical citation |                                  |
-| license            |                                  |
-| grammar type       | small experimental               |
-
-## Grammar Metadata Template
-
-[YourAnchor](/YourAnchor)
-
-|                              |                                            |
-|------------------------------|--------------------------------------------|
-| maintainer                   |                                            |
-| contributors                 | (If other than only current maintainer)    |
-| latest release               |                                            |
-| website                      |                                            |
-| vcs                          |                                            |
-| demo                         |                                            |
-| documentation                |                                            |
-| canonical citation           |                                            |
-| license                      |                                            |
-| grammar type                 | (should match subheading in grammar table) |
-| required external components | (if applicable)                            |
-| associated resources         | (if applicable)                            |
+:warning:
