@@ -83,6 +83,8 @@ Add metadata about your grammars here.
 
 ## Cheetah
 
+[Cheetah](/Cheetah)
+
 |                              |                                                 |
 |------------------------------|-------------------------------------------------|
 | maintainer                   | [BartCramer](BartCramer)                        |
@@ -115,6 +117,8 @@ Add metadata about your grammars here.
 | grammar type       | small experimental               |
 
 ## Grammar Metadata Template
+
+[YourAnchor](/YourAnchor)
 
 |                              |                                            |
 |------------------------------|--------------------------------------------|
