@@ -96,7 +96,7 @@ Add metadata about your grammars here.
 | vcs                | svn co <http://svn.emmtee.net/logon/trunk/khu/>                                                                   |
 | demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                 |
 | documentation      | <http://krg.khu.ac.kr>                                                                                            |
-| canonical citation | Kim and Yang 2003, Song et al 2010                                                                                |
+| canonical citation | \[<http://web.khu.ac.kr/~jongbok/research/final-papers/paclic17.pdf> Kim and Yang 2003\], Song et al. 2010        |
 | license            | MIT                                                                                                               |
 | grammar type       | resource grammar                                                                                                  |
 
