@@ -1,9 +1,10 @@
 This is a page for up-to-date notes on running the
 \[<http://krg.khu.ac.kr> Korean Resource Grammar\].
 
-The Korean Resource Grammar has been built by Jong-Bok Kim and Jaehyung
-Yang. A revised matrix-compliant version is being rebuilt by
-[SanghounSong](SanghounSong) and [FrancisBond](FrancisBond).
+The Korean Resource Grammar has been built by [JongBokKim](JongBokKim)
+and [JaehyungYang](/JaehyungYang). A revised matrix-compliant version is
+being rebuilt by [SanghounSong](SanghounSong) and
+[FrancisBond](FrancisBond).
 
 ### Encoding Issues
 
