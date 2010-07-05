@@ -19,6 +19,8 @@ Add metadata about your grammars here.
 |                           | Modern Greek                     |                                      |
 | \[\#Nan Min Nan Grammar\] | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)     |
 |                           | Turkish                          | [AntskeFokkens](AntskeFokkens)       |
+| Cheetah                   | German                           | [BartCramer](BartCramer)             |
+|                           | Georgian                         | [IrinaBorisova](/IrinaBorisova)      |
 
 ## ERG
 
