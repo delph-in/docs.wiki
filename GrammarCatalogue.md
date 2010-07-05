@@ -30,35 +30,39 @@ Add metadata about your grammars here.
 
 [Anchor(ERG)](/Anchor%28ERG%29)
 
-|                    |                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------|
-| maintainer         | [DanFlickinger](DanFlickinger)                                                      |
-| contributors       | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender) |
-| latest release     | 5 April 2010                                                                        |
-| website            | <http://www.delph-in.net/erg>                                                       |
-| vcs                | svn co <http://svn.emmtee.net/logon/trunk/lingo/erg>                                |
-| demo               | <http://erg.delph-in.net/logon>                                                     |
-| documentation      | <http://wiki.delph-in.net/moin/ErgTop>                                              |
-| canonical citation |                                                                                     |
-| license            | ??                                                                                  |
-| grammar type       | resource grammar                                                                    |
+|                             |                                                                                     |
+|-----------------------------|-------------------------------------------------------------------------------------|
+| maintainer                  | [DanFlickinger](DanFlickinger)                                                      |
+| contributors                | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender) |
+| latest release              | 5 April 2010                                                                        |
+| website                     | <http://www.delph-in.net/erg>                                                       |
+| vcs                         | svn co <http://svn.emmtee.net/logon/trunk/lingo/erg>                                |
+| demo                        | <http://erg.delph-in.net/logon>                                                     |
+| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                              |
+| canonical citation          |                                                                                     |
+| license                     | ??                                                                                  |
+| grammar type                | resource grammar                                                                    |
+| required external resources | TNT POS tagger (for unknown word handling)                                          |
+| associated resources        | parse ranking model, realization ranking model, unknown word handling               |
 
 ## Jacy
 
 [Anchor(Jacy)](/Anchor%28Jacy%29)
 
-|                    |                                                                                                                                                      |
-|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| maintainer         | [FrancisBond](FrancisBond)                                                                                                                           |
-| contributors       | [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender), [ChikaraHashimoto](ChikaraHashimoto), [StephanOepen](StephanOepen)                      |
-| latest release     | 4 September 2009                                                                                                                                     |
-| website            | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                              |
-| vcs                | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                                                   |
-| demo               | <http://uakari.ling.washington.edu:8103/logon>                                                                                                       |
-| documentation      | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                              |
-| canonical citation | \[<http://www.dfki.de/~siegel/Siegel-Bender.pdf> Siegel and Bender 2002\] (\[<http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt> .bib\]) |
-| license            | MIT                                                                                                                                                  |
-| grammar type       | resource grammar                                                                                                                                     |
+|                              |                                                                                                                                                      |
+|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                   | [FrancisBond](FrancisBond)                                                                                                                           |
+| contributors                 | [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender), [ChikaraHashimoto](ChikaraHashimoto), [StephanOepen](StephanOepen)                      |
+| latest release               | 4 September 2009                                                                                                                                     |
+| website                      | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                              |
+| vcs                          | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                                                   |
+| demo                         | <http://uakari.ling.washington.edu:8103/logon>                                                                                                       |
+| documentation                | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                              |
+| canonical citation           | \[<http://www.dfki.de/~siegel/Siegel-Bender.pdf> Siegel and Bender 2002\] (\[<http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt> .bib\]) |
+| license                      | MIT                                                                                                                                                  |
+| grammar type                 | resource grammar                                                                                                                                     |
+| required external components | [ChaSen](/ChaSen) morphological analyzer                                                                                                             |
+| associated resources         | parse ranking model, unknown word handling                                                                                                           |
 
 ## KRG
 
@@ -92,3 +96,20 @@ Add metadata about your grammars here.
 | canonical citation |                                  |
 | license            |                                  |
 | grammar type       | small experimental               |
+
+## Grammar Metadata Template
+
+|                              |                                            |
+|------------------------------|--------------------------------------------|
+| maintainer                   |                                            |
+| contributors                 | (If other than only current maintainer)    |
+| latest release               |                                            |
+| website                      |                                            |
+| vcs                          |                                            |
+| demo                         |                                            |
+| documentation                |                                            |
+| canonical citation           |                                            |
+| license                      |                                            |
+| grammar type                 | (should match subheading in grammar table) |
+| required external components | (if applicable)                            |
+| associated resources         | (if applicable)                            |
