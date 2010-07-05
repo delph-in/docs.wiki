@@ -53,3 +53,5 @@ DELPH-IN systems and think might be worth sharing, list it here.
     train\_gm.tar.gz\] ([BartCramer](BartCramer))
 
     -   Python script to train a generative model from a tsdb treebank.
+        Upon request, I can send a script for [MaxEnt](/MaxEnt) training
+        as well.
