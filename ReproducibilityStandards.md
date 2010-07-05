@@ -27,7 +27,8 @@ standards.
 
 ### Coverage
 
--   raw coverage: percentage of items that received at least one parse
+-   observed coverage: percentage of items that received at least one
+    parse
 -   verified coverage: percentage of items for which a gold standard
     analysis was found during treebanking
 
