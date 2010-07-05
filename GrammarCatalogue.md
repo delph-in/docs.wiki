@@ -85,20 +85,20 @@ Add metadata about your grammars here.
 
 [Anchor(Cheetah)](/Anchor%28Cheetah%29)
 
-|                              |                                                   |
-|------------------------------|---------------------------------------------------|
-| maintainer                   | [BartCramer](BartCramer)                          |
-| contributors                 | [YiZhang](YiZhang)                                |
-| latest release               | (v0.39) In the Paris release of LOGON             |
-| website                      | [CheetahTop](CheetahTop)                          |
-| vcs                          | svn co <http://svn.emmtee.net/trunk/coli/cheetah> |
-| demo                         | \-                                                |
-| documentation                | [CheetahTop](CheetahTop)                          |
-| canonical citation           | Cramer & Zhang, 2009 (GEAF)                       |
-| license                      | MIT license                                       |
-| grammar type                 | (should match subheading in grammar table)        |
-| required external components | For the Savannah tsdb treebank: Tiger treebank.   |
-| associated resources         | The Savannah treebank (25k sentences)             |
+|                              |                                                                         |
+|------------------------------|-------------------------------------------------------------------------|
+| maintainer                   | [BartCramer](BartCramer)                                                |
+| contributors                 | [YiZhang](YiZhang)                                                      |
+| latest release               | (v0.39) In the Paris release of LOGON                                   |
+| website                      | [CheetahTop](CheetahTop)                                                |
+| vcs                          | svn co <http://svn.emmtee.net/trunk/coli/cheetah>                       |
+| demo                         | \-                                                                      |
+| documentation                | [CheetahTop](CheetahTop)                                                |
+| canonical citation           | Cramer & Zhang, 2009 (GEAF)                                             |
+| license                      | MIT license                                                             |
+| grammar type                 | Treebank-derived grammar                                                |
+| required external components | For grammar improvement: Tiger treebank.                                |
+| associated resources         | The Savannah treebank (25k sentences); PCFG model; Disambiguation model |
 
 ## Min Nan Grammar
 
