@@ -10,6 +10,7 @@ Add metadata about your grammars here.
 | SRG                              | Spanish                          | [MontseMarimon](/MontseMarimon)      |
 | LXGram                           | Portuguese                       | [AntonioBranco](AntonioBranco)       |
 | \[\#KRG KRG\]                    | Korean                           | [JongBokKim](JongBokKim)             |
+| \[\#MGRG MGRG\]                  | Modern Greek                     | Valia Kordoni                        |
 | [NorSource](/NorSource)          | Norwegian                        |                                      |
 | Treebank trained grammars        |                                  |                                      |
 | Cheetah                          | German                           | [BartCramer](BartCramer)             |
