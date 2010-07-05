@@ -9,7 +9,7 @@ Add metadata about your grammars here.
 | La Grenouille             | French                           | [JesseTseng](JesseTseng)             |
 | SRG                       | Spanish                          | [MontseMarimon](/MontseMarimon)      |
 | LXGram                    | Portuguese                       | [AntonioBranco](AntonioBranco)       |
-| KRG                       | Korean                           | [JongBokKim](JongBokKim)             |
+| \[\#KRG KRG\]             | Korean                           | [JongBokKim](JongBokKim)             |
 | [NorSource](/NorSource)   | Norwegian                        |                                      |
 | HaG                       | Hausa                            | [BertholdCrysmann](BertholdCrysmann) |
 |                           | Mandarin                         |                                      |
@@ -26,40 +26,68 @@ Add metadata about your grammars here.
 
 [Anchor(ERG)](/Anchor%28ERG%29)
 
-|                |                                        |
-|----------------|----------------------------------------|
-| maintainer     | [DanFlickinger](DanFlickinger)         |
-| latest release | ??                                     |
-| website        | <http://www.delph-in.net/erg>          |
-| vcs            | ??                                     |
-| demo           | <http://erg.delph-in.net/logon>        |
-| documentation  | <http://wiki.delph-in.net/moin/ErgTop> |
-| citation       |                                        |
+|                    |                                                                                     |
+|--------------------|-------------------------------------------------------------------------------------|
+| maintainer         | [DanFlickinger](DanFlickinger)                                                      |
+| contributors       | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender) |
+| latest release     | 5 April 2010                                                                        |
+| website            | <http://www.delph-in.net/erg>                                                       |
+| vcs                | <http://svn.emmtee.net/logon/trunk/lingo/erg>                                       |
+| demo               | <http://erg.delph-in.net/logon>                                                     |
+| documentation      | <http://wiki.delph-in.net/moin/ErgTop>                                              |
+| canonical citation |                                                                                     |
+| license            | ??                                                                                  |
+| grammar type       | resource grammar                                                                    |
 
 ## Jacy
 
 [Anchor(Jacy)](/Anchor%28Jacy%29)
 
-|                |                                                    |
-|----------------|----------------------------------------------------|
-| maintainer     | [FrancisBond](FrancisBond)                         |
-| latest release | ??                                                 |
-| website        | <http://wiki.delph-in.net/moin/JacyTop>            |
-| vcs            | svn co <https://jacy.opendfki.de/repos/trunk> jacy |
-| demo           | <http://uakari.ling.washington.edu:8103/logon>     |
-| documentation  | <http://wiki.delph-in.net/moin/JacyDoc>            |
-| citation       |                                                    |
+|            |                            |
+|------------|----------------------------|
+| maintainer | [FrancisBond](FrancisBond) |
+
+|                    |                                                                                                                                 |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| contributors       | [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender), [ChikaraHashimoto](ChikaraHashimoto), [StephanOepen](StephanOepen) |
+| latest release     | ??                                                                                                                              |
+| website            | <http://wiki.delph-in.net/moin/JacyTop>                                                                                         |
+| vcs                | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                              |
+| demo               | <http://uakari.ling.washington.edu:8103/logon>                                                                                  |
+| documentation      | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                         |
+| canonical citation |                                                                                                                                 |
+| license            |                                                                                                                                 |
+| grammar type       | resource grammar                                                                                                                |
 
 ## Min Nan Grammar
 
 [Anchor(Nan)](/Anchor%28Nan%29)
 
-|                |                                  |
-|----------------|----------------------------------|
-| maintainer     | [MichaelGoodman](MichaelGoodman) |
-| latest release | ??                               |
-| website        | none yet                         |
-| vcs            | none yet                         |
-| demo           | none yet                         |
-| documentation  | none yet                         |
-| citation       |                                  |
+|                    |                                  |
+|--------------------|----------------------------------|
+| maintainer         | [MichaelGoodman](MichaelGoodman) |
+| latest release     | ??                               |
+| website            | none yet                         |
+| vcs                | none yet                         |
+| demo               | none yet                         |
+| documentation      | none yet                         |
+| canonical citation |                                  |
+| license            |                                  |
+| grammar type       | small experimental               |
+
+## KRG
+
+[Anchor(KRG)](/Anchor%28KRG%29)
+
+|                    |                                                                                                                   |
+|--------------------|-------------------------------------------------------------------------------------------------------------------|
+| maintainer         | [JongBokKim](JongBokKim)                                                                                          |
+| contributors       | [JongBokKim](JongBokKim), [JaehyungYang](/JaehyungYang), [FrancisBond](FrancisBond), [SanghounSong](SanghounSong) |
+| latest release     | 3 July 2010                                                                                                       |
+| website            | <http://krg.khu.ac.kr>                                                                                            |
+| vcs                | <http://svn.emmtee.net/logon/trunk/khu/>                                                                          |
+| demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                 |
+| documentation      | <http://krg.khu.ac.kr>                                                                                            |
+| canonical citation | Kim and Yang 2003, Song et al 2010                                                                                |
+| license            | MIT                                                                                                               |
+| grammar type       | resource grammar                                                                                                  |
