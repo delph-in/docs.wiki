@@ -6,7 +6,7 @@ Add metadata about your grammars here.
 | Resource Grammars                |                                  |                                      |
 | \[\#ERG ERG\]                    | English                          | [DanFlickinger](DanFlickinger)       |
 | \[\#Jacy Jacy\]                  | Japanese                         | [FrancisBond](FrancisBond)           |
-| GG                               | German                           |                                      |
+| \[\#GG GG\]                      | German                           |                                      |
 | SRG                              | Spanish                          | [MontseMarimon](/MontseMarimon)      |
 | LXGram                           | Portuguese                       | [AntonioBranco](AntonioBranco)       |
 | \[\#KRG KRG\]                    | Korean                           | [JongBokKim](JongBokKim)             |
@@ -63,6 +63,25 @@ Add metadata about your grammars here.
 | grammar type                 | resource grammar                                                                                                                                     |
 | required external components | [ChaSen](/ChaSen) morphological analyzer                                                                                                             |
 | associated resources         | parse ranking model, unknown word handling, Hinoki treebank                                                                                          |
+
+## GG
+
+[Anchor(GG)](/Anchor%28GG%29)
+
+|                              |                                         |
+|------------------------------|-----------------------------------------|
+| maintainer                   |                                         |
+| contributors                 | (If other than only current maintainer) |
+| latest release               |                                         |
+| website                      | \[<http://gg.opendfki.de/>\]            |
+| vcs                          |                                         |
+| demo                         |                                         |
+| documentation                |                                         |
+| canonical citation           |                                         |
+| license                      |                                         |
+| grammar type                 | Resource grammar                        |
+| required external components | None                                    |
+| associated resources         | (if applicable)                         |
 
 ## KRG
 
