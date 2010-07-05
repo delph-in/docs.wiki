@@ -12,8 +12,6 @@ that active DELPH-IN users will contribute to these pages over time.
 
 # Components and Resources
 
-\[wiki:[GrammarCatalogue](GrammarCatalogue) Catalogue of Grammars\]
-
 -   Tools and Architectures
     -   \[wiki:[LkbTop](LkbTop) LKB\]: Lexical Knowledge Builder ---
         Grammar Engineering Environment
@@ -34,24 +32,14 @@ that active DELPH-IN users will contribute to these pages over time.
     -   \[wiki:[ToolsTop](ToolsTop) Other tools\]: Supporting software,
         addons, peripheral contributions
 -   Grammars, Frameworks and Treebanks
+    -   \[wiki:[GrammarCatalogue](GrammarCatalogue) Catalogue of
+        Grammars\]
+
     -   \[wiki:[MatrixTop](MatrixTop) Matrix\]: Starter-Kit for rapid
         prototyping of LKB-compatible precision grammars
 
-    -   \[wiki:[ErgTop](ErgTop) ERG\]: English Resource Grammar
-        documentation
-
-        -   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
-            Comprised of Analyses from the ERG
-
-    -   \[wiki:[JacyTop](JacyTop) Jacy\]: Japanese HPSG (comes with part
-        of Hinoki: HPSG treebank and sensebank based on Jacy and Lexeed)
-
-    -   \[wiki:[KrgTop](KrgTop) KRG\]: Korean Resource Grammar
-
-    -   \[wiki:[GgTop](GgTop) GG\]: German Grammar
-
-    -   \[wiki:[CheetahTop](CheetahTop) Cheetah\]: A grammar for German,
-        partially derived from the Tiger treebank
+    -   \[wiki:[RedwoodsTop](RedwoodsTop) Redwoods\]: HPSG Treebank
+        Comprised of Analyses from the ERG
 
     -   \[wiki:[RmrsTop](RmrsTop) RMRS\]: (Robust) Minimal Recursion
         Semantics --- Theory and Implementation
