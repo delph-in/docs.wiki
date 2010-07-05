@@ -30,20 +30,20 @@ Add metadata about your grammars here.
 
 [Anchor(ERG)](/Anchor%28ERG%29)
 
-|                             |                                                                                     |
-|-----------------------------|-------------------------------------------------------------------------------------|
-| maintainer                  | [DanFlickinger](DanFlickinger)                                                      |
-| contributors                | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender) |
-| latest release              | 5 April 2010                                                                        |
-| website                     | <http://www.delph-in.net/erg>                                                       |
-| vcs                         | svn co <http://svn.emmtee.net/logon/trunk/lingo/erg>                                |
-| demo                        | <http://erg.delph-in.net/logon>                                                     |
-| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                              |
-| canonical citation          |                                                                                     |
-| license                     | ??                                                                                  |
-| grammar type                | resource grammar                                                                    |
-| required external resources | TNT POS tagger (for unknown word handling)                                          |
-| associated resources        | parse ranking model, realization ranking model, unknown word handling               |
+|                             |                                                                                          |
+|-----------------------------|------------------------------------------------------------------------------------------|
+| maintainer                  | [DanFlickinger](DanFlickinger)                                                           |
+| contributors                | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender)      |
+| latest release              | 5 April 2010                                                                             |
+| website                     | <http://www.delph-in.net/erg>                                                            |
+| vcs                         | svn co <http://svn.emmtee.net/logon/trunk/lingo/erg>                                     |
+| demo                        | <http://erg.delph-in.net/logon>                                                          |
+| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                   |
+| canonical citation          |                                                                                          |
+| license                     | ??                                                                                       |
+| grammar type                | resource grammar                                                                         |
+| required external resources | TNT POS tagger (for unknown word handling)                                               |
+| associated resources        | parse ranking model, realization ranking model, unknown word handling, Redwoods treebank |
 
 ## Jacy
 
@@ -62,7 +62,7 @@ Add metadata about your grammars here.
 | license                      | MIT                                                                                                                                                  |
 | grammar type                 | resource grammar                                                                                                                                     |
 | required external components | [ChaSen](/ChaSen) morphological analyzer                                                                                                             |
-| associated resources         | parse ranking model, unknown word handling                                                                                                           |
+| associated resources         | parse ranking model, unknown word handling, Hinoki treebank                                                                                          |
 
 ## KRG
 
