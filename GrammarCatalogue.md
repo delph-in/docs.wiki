@@ -13,7 +13,7 @@ Add metadata about your grammars here.
 | \[\#MGRG MGRG\]                  | Modern Greek                     | Valia Kordoni                        |
 | [NorSource](/NorSource)          | Norwegian                        |                                      |
 | Treebank trained grammars        |                                  |                                      |
-| Cheetah                          | German                           | [BartCramer](BartCramer)             |
+| \[\#Cheetah Cheetah\]            | German                           | [BartCramer](BartCramer)             |
 | Medium-sized linguistic grammars |                                  |                                      |
 | La Grenouille                    | French                           | [JesseTseng](JesseTseng)             |
 |                                  | Mandarin                         |                                      |
@@ -80,6 +80,23 @@ Add metadata about your grammars here.
 | canonical citation | Kim and Yang 2003, Song et al 2010                                                                                |
 | license            | MIT                                                                                                               |
 | grammar type       | resource grammar                                                                                                  |
+
+## Cheetah
+
+|                              |                                                 |
+|------------------------------|-------------------------------------------------|
+| maintainer                   | [BartCramer](BartCramer)                        |
+| contributors                 | \-                                              |
+| latest release               | In the Paris release of LOGON                   |
+| website                      | [CheetahTop](CheetahTop)                        |
+| vcs                          | \-                                              |
+| demo                         | \-                                              |
+| documentation                | [CheetahTop](CheetahTop)                        |
+| canonical citation           |                                                 |
+| license                      | MIT license                                     |
+| grammar type                 | (should match subheading in grammar table)      |
+| required external components | For the Savannah tsdb treebank: Tiger treebank. |
+| associated resources         | The Savannah treebank (25k sentences)           |
 
 ## Min Nan Grammar
 
