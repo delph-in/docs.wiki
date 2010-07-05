@@ -16,7 +16,6 @@ Add metadata about your grammars here.
 | Cheetah                          | German                           | [BartCramer](BartCramer)             |
 | Medium-sized linguistic grammars |                                  |                                      |
 | La Grenouille                    | French                           | [JesseTseng](JesseTseng)             |
-|                                  | Modern Greek                     |                                      |
 |                                  | Mandarin                         |                                      |
 |                                  | Bulgarian                        | [PetyaOsenova](PetyaOsenova)         |
 | wmb                              | Wambaya                          | [EmilyBender](EmilyBender)           |
