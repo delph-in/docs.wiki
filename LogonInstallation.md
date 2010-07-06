@@ -128,6 +128,9 @@ file) and add:
 Save this file too, then log out and back in (so that changes to the
 start-up files can take effect).
 
+Distribution specific installation hints for:
+\[wiki:[LogonUbuntu](LogonUbuntu) Ubuntu\].
+
 # (3) Running the LOGON Core
 
 For ease of interaction, interactive use of the various LOGON components
