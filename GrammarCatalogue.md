@@ -133,7 +133,7 @@ Add metadata about your grammars here.
 | documentation      | none yet                         |
 | canonical citation |                                  |
 | license            |                                  |
-| grammar type       | small experimental               |
+| grammar type       | experimental                     |
 
 ## Grammar Metadata Template
 
@@ -153,3 +153,14 @@ Add metadata about your grammars here.
 | grammar type                 | (should match subheading in grammar table) |
 | required external components | (if applicable)                            |
 | associated resources         | (if applicable)                            |
+
+### Grammar type definitions:
+
+-   Resource grammar: Broad coverage, used in one or more applications
+-   Treebank trained grammar: Cheetah-style grammar built out of
+    combination of hand-crafted rules and treebank-derived grammatical
+    and statistical information
+-   Medium-sized linguistic grammar: Grammar with a growing number of
+    analyses, not yet (big enough to be) used in applications.
+-   Experimental grammar: Small grammar fragment used for
+    developing/testing one or a small set of linguistic analyses
