@@ -36,13 +36,13 @@ Add metadata about your grammars here.
 | contributors                | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender)      |
 | latest release              | 5 April 2010                                                                             |
 | website                     | <http://www.delph-in.net/erg>                                                            |
-| vcs                         | svn co <http://svn.emmtee.net/logon/trunk/lingo/erg>                                     |
-| demo                        | <http://erg.delph-in.net/logon>                                                          |
+| vcs                         | svn co <http://svn.delph-in.net/erg/trunk>                                               |
+| demo                        | <http://erg.delph-in.net>                                                                |
 | documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                   |
 | canonical citation          |                                                                                          |
 | license                     | ??                                                                                       |
 | grammar type                | resource grammar                                                                         |
-| required external resources | TNT POS tagger (for unknown word handling)                                               |
+| required external resources | TnT POS tagger (for unknown word handling)                                               |
 | associated resources        | parse ranking model, realization ranking model, unknown word handling, Redwoods treebank |
 
 ## Jacy
@@ -56,7 +56,7 @@ Add metadata about your grammars here.
 | latest release               | 4 September 2009                                                                                                                                     |
 | website                      | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                              |
 | vcs                          | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                                                   |
-| demo                         | <http://uakari.ling.washington.edu:8103/logon>                                                                                                       |
+| demo                         | <http://jacy.delph-in.net>                                                                                                                           |
 | documentation                | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                              |
 | canonical citation           | \[<http://www.dfki.de/~siegel/Siegel-Bender.pdf> Siegel and Bender 2002\] (\[<http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt> .bib\]) |
 | license                      | MIT                                                                                                                                                  |
@@ -93,8 +93,8 @@ Add metadata about your grammars here.
 | contributors       | [JongBokKim](JongBokKim), [JaehyungYang](/JaehyungYang), [FrancisBond](FrancisBond), [SanghounSong](SanghounSong) |
 | latest release     | 3 July 2010                                                                                                       |
 | website            | <http://krg.khu.ac.kr>                                                                                            |
-| vcs                | svn co <http://svn.emmtee.net/logon/trunk/khu/>                                                                   |
-| demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                 |
+| vcs                | svn co <http://svn.delph-in.net/krg/trunk>                                                                        |
+| demo               | <http://krg.delph-in.net>                                                                                         |
 | documentation      | <http://krg.khu.ac.kr>                                                                                            |
 | canonical citation | \[<http://web.khu.ac.kr/~jongbok/research/final-papers/paclic17.pdf> Kim and Yang 2003\], Song et al. 2010        |
 | license            | MIT                                                                                                               |
