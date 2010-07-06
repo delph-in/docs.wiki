@@ -20,7 +20,7 @@ Add metadata about your grammars here.
 |                                  | Bulgarian                        | [PetyaOsenova](PetyaOsenova)         |
 | wmb                              | Wambaya                          | [EmilyBender](EmilyBender)           |
 |                                  | Thai                             | [GlennSlayden](GlennSlayden)         |
-| Small, experimental grammars     |                                  |                                      |
+| Experimental grammars            |                                  |                                      |
 | HaG                              | Hausa                            | [BertholdCrysmann](BertholdCrysmann) |
 | \[\#Nan Min Nan Grammar\]        | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)     |
 |                                  | Turkish                          | [AntskeFokkens](AntskeFokkens)       |
