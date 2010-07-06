@@ -30,3 +30,6 @@ link RMRS to other annotations, including RMRS from different sources.
     interconverted with MRS.
 
 And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
+
+For computing equivalence (i.e. isomorphism) of two MRSs (note, not
+accounting for RMRS), please see [MrsIsomorphism](MrsIsomorphism).
