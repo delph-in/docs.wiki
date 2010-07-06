@@ -21,4 +21,10 @@ The first version of Jaen is described in:
         Machine Translation: Workshop at MT Summit X*, pp 15--22,
         Phuket.
 
-Some results can be found here:
+Some results can be found here: [MtJaenTanaka](MtJaenTanaka),
+[MtJaenFeedbackCleaning](MtJaenFeedbackCleaning).
+
+There are some note on how to set up an MT system with the DELPH-In
+tools in the
+\[wiki:[MachineTranslationTutorial](MachineTranslationTutorial) MT
+tutorial\].
