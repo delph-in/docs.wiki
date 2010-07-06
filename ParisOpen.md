@@ -26,7 +26,7 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 |-------------------------|---------------------------------------------------------------------------------------------------------|----------------------------|
 | **Morning session 1**   |                                                                                                         |                            |
 | 9:00-9:30               | Underspecified quantification                                                                           | Aurelie Herbelot           |
-| 9:30-10:00              | Grammar checking application of ERG and PET at EPGY                                                     | Dan Flickinger             |
+| 9:30-10:00              | \[<http://www.delph-in.net/2010/epgy.pdf> Grammar checking application of ERG and PET at EPGY\]         | Dan Flickinger             |
 | 10:00-10:30             | \[<http://www.delph-in.net/2010/katya.pdf> First steps in multimodal grammar development in LKB & PET\] | Katya Alahverdzhieva       |
 | *Coffee break*          |                                                                                                         |                            |
 | **Morning session 2**   |                                                                                                         |                            |
@@ -37,7 +37,7 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 | **Afternoon session 1** |                                                                                                         |                            |
 | 14:30-15:10             | INFLECTED++: Rethinking the customization of morphotactic systems in the Grammar Matrix                 | Michael Goodman            |
 | 15:10-15:50             | \[<http://www.delph-in.net/2010/is.pdf> Representing information structure in MRS (talk & discussion)\] | Emily M. Bender            |
-| 15:50-16:10             | Implementing information structure in HPSG/MRS                                                          | Sanghoun Song              |
+| 15:50-16:10             | \[<http://www.delph-in.net/2010/sanghoun.pdf> Implementing information structure in HPSG/MRS\]          | Sanghoun Song              |
 | *Coffee break*          |                                                                                                         |                            |
 | **Afternoon session 2** |                                                                                                         |                            |
 | 16:55-17:15             | Chart Mining                                                                                            | Yi Zhang                   |
