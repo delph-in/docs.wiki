@@ -34,10 +34,11 @@ Japanese font encodings and inclusion of \[<http://chasen.naist.jp>
 [ChaSen](/ChaSen)\]. Ulrich Callmeier (acrolinx GmbH) contributed the
 requirements for letting the grammar run on his fast and efficient PET
 system. Akira Ohtani, [ChikaraHashimoto](ChikaraHashimoto),
-[FrancisBond](FrancisBond), Sanae Fujita, Shigeko Nariyama and Takaaki
-Tanaka (NTT Communication Science Laboratories - Machine Translation
-Research Group) contributed grammar extensions, especially for verbal
-compounds and relative sentence constructions, and many lexicon entries.
+[FrancisBond](FrancisBond), [SanaeFujita](/SanaeFujita), Shigeko
+Nariyama and Takaaki Tanaka (\[wiki:[DelphinNtt](DelphinNtt) NTT\]
+Communication Science Laboratories - Machine Translation Research Group)
+contributed grammar extensions, especially for verbal compounds and
+relative sentence constructions, and many lexicon entries.
 [UlrichSchaefer](UlrichSchaefer) integrated \[<http://chasen.naist.jp>
 [ChaSen](/ChaSen)\], Japanese Named Entity Recognition via
 \[<http://sprout.dfki.de> SProUT\] and
@@ -53,6 +54,9 @@ Chasen's EUC-JP byte offsets to Unicode character counts.
 
 -   Instructions for installation are at
     [JacyInstallation](JacyInstallation).
+
+-   There has been some work on Corpus Annotation with the
+    \[wiki:[JacyHinoki](JacyHinoki) Hinoki\] treebank.
 
 # Download and Licensing
 
@@ -104,7 +108,7 @@ version available.
 Siegel, Melanie and Emily M. Bender (2002): Efficient Deep Processing of
 Japanese. In Proceedings of the 3rd Workshop on Asian Language Resources
 and International Standardization. Coling 2002 Post-Conference Workshop.
-Taipei, Taiwan.
+Taipei, Taiwan. (**Canonical Citation**)
 
 Oepen, Stephan, Emily M. Bender, Uli Callmeier, Dan Flickinger and
 Melanie Siegel (2002): Parallel Distributed Grammar Engineering for
