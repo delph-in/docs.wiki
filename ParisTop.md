@@ -46,7 +46,7 @@ restaurant-map\]
 
 ## Photos
 
-[ParisPhotos](ParisPhotos)
+\[wiki:[ParisPhotos](ParisPhotos) Photos from the Summit\]
 
 ## Accommodations
 
