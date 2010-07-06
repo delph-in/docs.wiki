@@ -1,9 +1,12 @@
 Elementary Dependency Match
 (\[<http://dridan.com/research/software.html#EDM> EDM\]) is a granular
-evaluation metric based on the ltriples format that can be exported from
-a \[incr tsdb()\] profile. The Elementary Dependencies describe almost
-all the semantics contained in an MRS (excepting scopal information),
-and can be divided into three types:
+evaluation metric based on the so-called 'ltriples' format that can be
+exported from a \[incr tsdb()\] profile. These triples are derived from
+the variable-free reduction of MRSs known as *Elementary Dependencies*,
+described by \[<http://www.emmtee.net/bib/Oep:Lon:06.pdf> Oepen &
+Lønning, 2006\]. Elementary Dependencies describe almost all the
+semantics contained in an MRS (excepting scopal information), and can be
+divided into three types:
 
 -   NAMES: predicate name to char span ARGS: ARG-type relations between
     char spans PROPS: features of predicates, such as TENSE and GENDER
