@@ -129,6 +129,8 @@ Sample SMAF configuration settings:
 
 # SAMPLE SMAF XML
 
+See also: [SmafSample](SmafSample)
+
     <?xml version='1.0' encoding='UTF-8'?>
     <!DOCTYPE smaf SYSTEM 'smaf.dtd'>
     <smaf document='/some/path/x.txt'>
