@@ -40,5 +40,5 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 | 15:50-16:10             | \[<http://www.delph-in.net/2010/sanghoun.pdf> Implementing information structure in HPSG/MRS\]                             | Sanghoun Song        |
 | *Coffee break*          |                                                                                                                            |                      |
 | **Afternoon session 2** |                                                                                                                            |                      |
-| 16:55-17:15             | Chart Mining                                                                                                               | Yi Zhang             |
+| 16:55-17:15             | \[<http://www.delph-in.net/2010/yi.pdf> Chart Mining\]                                                                     | Yi Zhang             |
 | 17:15-17:20             | Closing remarks                                                                                                            | Stephan Oepen        |
