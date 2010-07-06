@@ -1,5 +1,7 @@
 # DELPH-IN 2010 Summit Schedule
 
+[TableOfContents](/TableOfContents)
+
 ## July 2
 
 |                         |                                                                                                                                    |                                               |
