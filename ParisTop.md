@@ -44,6 +44,10 @@ Thanks to Fabiola for creating this map with restaurants near the sites:
 \[<http://www.google.com/maps/ms?hl=fr&ie=UTF8&oe=UTF8&msa=0&msid=105483458122380392323.0004883445508b943aeba>
 restaurant-map\]
 
+## Photos
+
+[ParisPhotos](ParisPhotos)
+
 ## Accommodations
 
 Because this is main tourist season in Paris, it is important to make
