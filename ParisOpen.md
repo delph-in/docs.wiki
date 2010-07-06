@@ -27,10 +27,10 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 | **Morning session 1**   |                                                                                                         |                            |
 | 9:00-9:30               | Underspecified quantification                                                                           | Aurelie Herbelot           |
 | 9:30-10:00              | Grammar checking application of ERG and PET at EPGY                                                     | Dan Flickinger             |
-| 10:00-10:30             | First steps in multimodal grammar development in LKB & PET                                              | Katya Alahverdzhieva       |
+| 10:00-10:30             | \[<http://www.delph-in.net/2010/katya.pdf> First steps in multimodal grammar development in LKB & PET\] | Katya Alahverdzhieva       |
 | *Coffee break*          |                                                                                                         |                            |
 | **Morning session 2**   |                                                                                                         |                            |
-| 11:15-12:00             | DMRS                                                                                                    | Ann Copestake              |
+| 11:15-12:00             | \[<http://www.delph-in.net/2010/dmrs.pdf> DMRS\]                                                        | Ann Copestake              |
 | 12:00-12:30             | Hausa Grammar (HaG)                                                                                     | Berthold Crysmann          |
 | 12:30-13:00             | American National Corpus Treebanking                                                                    | Dan Flickinger             |
 | *Lunch*                 |                                                                                                         |                            |
