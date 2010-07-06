@@ -58,6 +58,10 @@ Chasen's EUC-JP byte offsets to Unicode character counts.
 -   There has been some work on Corpus Annotation with the
     \[wiki:[JacyHinoki](JacyHinoki) Hinoki\] treebank.
 
+-   Jacy is used in the highly experimental open source
+    \[wiki:[MtJaen](MtJaen) Japanese-to-English Machine Translation
+    System: [JaEn](/JaEn)\]
+
 # Download and Licensing
 
 The grammar sources are available at \[<http://jacy.opendfki.de>
