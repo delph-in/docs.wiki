@@ -2,14 +2,17 @@
 
 ## Language families
 
--   \[wiki:[RomanceTop](RomanceTop)\]: Issues involving the
-    analysis/implementation of Romance languages
+Discussions about the analysis/implementation of related languages.
+
+-   \[wiki:[RomanceTop](RomanceTop) Romance\]
+
+-   \[wiki:[SlavicTop](SlavicTop) Slavic\]
 
 ## Terminology
 
--   \[wiki:[HarmonyTop](HarmonyTop)\]: Naming conventions
+-   \[wiki:[HarmonyTop](HarmonyTop) Harmonization\]: Naming conventions
 
 ## Experimental
 
--   \[wiki:[PhonologyTop](PhonologyTop)\]: Proposals for phonological
-    representation
+-   \[wiki:[PhonologyTop](PhonologyTop) Phonology\]: Proposals for
+    phonological representation
