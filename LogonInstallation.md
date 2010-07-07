@@ -11,11 +11,13 @@ Most of the original LOGON development was performed on
 \[<http://www.redhat.com/rhel/> Redhat Enterprise Linux\] and
 \[<http://fedoraproject.org/> Fedora\] distributions, but several of the
 LOGON component maintainers successfully use \[<http://www.ubuntu.com/>
-Ubuntu\] Linux. Although both 32- and 64-bit Linux installations should
-work fine, with a 64-bit distribution it will be necessary to also
-install 32-bit Linux compatibility mode (which for many distributions is
-part of the standard configuration), as the LOGON tree includes some
-binaries that (so far) are only available in 32-bit versions.
+Ubuntu\] Linux. Please see the [LogonRedhat](LogonRedhat) and
+[LogonUbuntu](LogonUbuntu) pages for distribution-specific information.
+Although both 32- and 64-bit Linux installations should work fine, with
+a 64-bit distribution it will be necessary to also install 32-bit Linux
+compatibility mode (which for many distributions is part of the standard
+configuration), as the LOGON tree includes some binaries that (so far)
+are only available in 32-bit versions.
 
 # (0) Background: Organization of the LOGON Source Tree
 
@@ -127,9 +129,6 @@ file) and add:
 
 Save this file too, then log out and back in (so that changes to the
 start-up files can take effect).
-
-Distribution specific installation hints for:
-\[wiki:[LogonUbuntu](LogonUbuntu) Ubuntu\].
 
 # (3) Running the LOGON Core
 
