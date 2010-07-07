@@ -10,6 +10,13 @@ Designated Terminal Elements (DTE)
 
 Example "He mixes mud" \[with gesture\]
 
+Update: there is now a stylesheet that converts Anvil XML to PET's FSC
+format, speech tokens with associated gestures are identified by means
+of timestamp overlap and enriched with gesture information (part of
+Heart of Gold's XSLT stylesheet collection:
+\[<http://heartofgold.opendfki.de/browser/trunk/xsl/fsc/anvil_gesture2fsc.xsl>
+anvil\_gesture2fsc.xsl\])
+
 ## Reducing parser search space
 
 Brackets mapping
