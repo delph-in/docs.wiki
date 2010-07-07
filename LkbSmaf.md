@@ -1,1 +1,1 @@
-redirect to [SmafTop](SmafTop)
+Superseded by [SmafLkb](SmafLkb)
