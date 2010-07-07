@@ -22,18 +22,61 @@ The core grammar is heavily inspired by the following papers:
     Efficient and Portable Implementation. Research on Language &
     Computation, 3(1):61–82.
 
+Currently, the following phenomena are supported:
+
+-   Mittelfeld scrambling, verbal clusters
+-   Extraposition of complements, adjuncts, relative phrases and
+    comparatives
+-   Certain forms of ellipsis
+-   Passives
+
+The core grammar contains a core lexicon, roughly containing all words
+from closed word classes. It contains 550 lemmas.
+
+More information on the internals of the core grammar can be obtained if
+you contact me directly. Some documentation can also be found in my PhD
+thesis (in preparation).
+
 ### Deep lexical acquisition
+
+To obtain coverage, a deep lexical acquisition step has been carried out
+on sentence 1-45000 of the Tiger treebank, mapping lemmas to detailed
+lexical types. For verbs, around 200 distinct types are found for verbs.
+Some rough stats on this step are:
+
+|                    |            |                     |                        |
+|--------------------|------------|---------------------|------------------------|
+| **Part-of-speech** | **Lemmas** | **Lexical entries** | **Inflection triples** |
+| Verbs              | 4543       | 9235                | 18745                  |
+| Nouns              | 33835      | 34821               | 51303                  |
+| Names              | 12445      | 12783               | na                     |
+| Adjectives         | 7318       | 8018                | 50480                  |
+| Adverbs            | 2654       | 4577                | na                     |
 
 ### The Savannah treebank
 
-You can obtain the Savannah treebank if you or your institute has a
-license for the original Tiger treebank.
+The grammar does not output proper MRSs (although it uses the same
+format), but Tiger-like dependencies. By re-parsing the raw text from
+the Tiger treebank, and annotating the best reading, an [itsdb](/itsdb)
+treebank has been created. Of the first 45k sentences in Tiger, 25k
+receive a dependency f-score higher than 0.9.
+
+Due to licensing issues, you can obtain the Savannah treebank only if
+you or your institute has a license for the original Tiger treebank.
+However, getting it is trivial for non-commercial use (just click the OK
+button): \[<http://www.ims.uni-stuttgart.de/projekte/TIGER/> License
+agreement\].
+
+### Results
+
+Coverage of unseen Tiger text is about 60\\%, of which around 35% is
+exact match (top-500) or 17% (top-1).
 
 ### Technical details
 
 A typical run of the grammar would look as follows:
 
- cat input.yy \| cheap -cm -yy -mrs=simple -packing=15 -nsolutions=1 -sm=sav-45k.mem -cp=300 german.grm 
+ cat input.yy \| cheap -cm -yy -default-les=all -mrs=simple -packing=15 -nsolutions=1 -sm=sav-45k.mem -cp=300 german.grm 
 
 The YY file will restrict with respect to the part of speech indicated
 in the YY file, which is mandatory. Refer to types\_lexical.tdl to see
