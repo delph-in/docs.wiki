@@ -52,6 +52,10 @@ that active DELPH-IN users will contribute to these pages over time.
             Bazaar\]: Parallel Corpus based on an Open Source Essay
             (\~800 sentences)
 
+    -   \[wiki:[GrammarDiscussionsTop](GrammarDiscussionsTop) Grammar
+        discussions\] for grammar developers: Analyses, terminology,
+        harmonization, …
+
 # Further Information
 
 Additional information about the Deep Linguistic Processing with HPSG
