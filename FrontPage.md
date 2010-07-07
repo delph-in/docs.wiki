@@ -53,8 +53,8 @@ that active DELPH-IN users will contribute to these pages over time.
             (\~800 sentences)
 
     -   \[wiki:[GrammarDiscussionsTop](GrammarDiscussionsTop) Grammar
-        discussions\] for grammar developers: Analyses, terminology,
-        harmonization, …
+        discussions\]: Discussions for grammar developers (analyses,
+        terminology, harmonization, …)
 
 # Further Information
 
