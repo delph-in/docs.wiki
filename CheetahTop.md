@@ -64,8 +64,9 @@ receive a dependency f-score higher than 0.9.
 Due to licensing issues, you can obtain the Savannah treebank only if
 you or your institute has a license for the original Tiger treebank.
 However, getting it is trivial for non-commercial use (just click the OK
-button): \[<http://www.ims.uni-stuttgart.de/projekte/TIGER/> License
-agreement\].
+button):
+\[<http://www.ims.uni-stuttgart.de/projekte/TIGER/TIGERCorpus/license/htmllicense.shtml>
+License agreement\].
 
 ### Results
 
