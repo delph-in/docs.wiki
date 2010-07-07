@@ -1,19 +1,39 @@
 Cheetah is a grammar for German, meant to be used with either the LKB or
 PET. It is comprised of a hand-written core grammar and a lexicon
 derived from the \[<http://www.ims.uni-stuttgart.de/projekte/TIGER/>
-Tiger treebank\].
+Tiger treebank\], and a 25k sentence [itsdb](/itsdb) treebank, converted
+from the same Tiger treebank.
 
 ### The core grammar
+
+The core grammar is heavily inspired by the following papers:
+
+-   Hinrichs, E. and Nakazawa, T. 1994. Linearizing AUXs in German
+    verbal complexes. In: German in Head-Driven Phrase Structure
+    Grammar.
+
+-   Müller, S. 2002. Complex predicates: Verbal complexes, resultative
+    constructions, and particle verbs in German.
+
+-   Crysmann, B. 2003. On the efficient implementation of German verb
+    placement in HPSG. In Proceedings of RANLP 2003, pages 112–116.
+
+-   Crysmann, B. 2005. Relative Clause Extraposition in German: An
+    Efficient and Portable Implementation. Research on Language &
+    Computation, 3(1):61–82.
 
 ### Deep lexical acquisition
 
 ### The Savannah treebank
 
+You can obtain the Savannah treebank if you or your institute has a
+license for the original Tiger treebank.
+
 ### Technical details
 
 A typical run of the grammar would look as follows:
 
- cat input.yy \| cheap -cm -yy -mrs=simple -packing=15 -nsolutions=1 -sm=sav-45k.mem german.grm 
+ cat input.yy \| cheap -cm -yy -mrs=simple -packing=15 -nsolutions=1 -sm=sav-45k.mem -cp=300 german.grm 
 
 The YY file will restrict with respect to the part of speech indicated
 in the YY file, which is mandatory. Refer to types\_lexical.tdl to see
