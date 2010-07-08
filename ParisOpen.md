@@ -31,7 +31,7 @@ on July 6 to pre-register, by emailing summit@delph-in.net.
 | *Coffee break*          |                                                                                                                                     |                      |
 | **Morning session 2**   |                                                                                                                                     |                      |
 | 11:15-12:00             | \[<http://www.delph-in.net/2010/dmrs.pdf> DMRS\]                                                                                    | Ann Copestake        |
-| 12:00-12:30             | Hausa Grammar (HaG)                                                                                                                 | Berthold Crysmann    |
+| 12:00-12:30             | \[<http://www.delph-in.net/2010/hag.pdf> Hausa Grammar (HaG)\]                                                                      | Berthold Crysmann    |
 | 12:30-13:00             | American National Corpus Treebanking                                                                                                | Dan Flickinger       |
 | *Lunch*                 |                                                                                                                                     |                      |
 | **Afternoon session 1** |                                                                                                                                     |                      |
