@@ -8,7 +8,7 @@ Add metadata about your grammars here.
 | \[\#Jacy Jacy\]                  | Japanese                         | [FrancisBond](FrancisBond)           |
 | \[\#GG GG\]                      | German                           |                                      |
 | SRG                              | Spanish                          | [MontseMarimon](/MontseMarimon)      |
-| LXGram                           | Portuguese                       | [AntonioBranco](AntonioBranco)       |
+| \[\#LXGram LXGram\]              | Portuguese                       | [AntonioBranco](AntonioBranco)       |
 | \[\#KRG KRG\]                    | Korean                           | [JongBokKim](JongBokKim)             |
 | \[\#MGRG MGRG\]                  | Modern Greek                     | [ValiaKordoni](ValiaKordoni)         |
 | [NorSource](/NorSource)          | Norwegian                        |                                      |
@@ -63,6 +63,25 @@ Add metadata about your grammars here.
 | grammar type                 | resource grammar                                                                                                                                     |
 | required external components | [ChaSen](/ChaSen) morphological analyzer                                                                                                             |
 | associated resources         | parse ranking model, unknown word handling, Hinoki treebank                                                                                          |
+
+## LXGram
+
+[Anchor(LXGram)](/Anchor%28LXGram%29)
+
+|                             |                                                                                                                                                                                                             |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | [AntonioBranco](AntonioBranco)                                                                                                                                                                              |
+| contributors                | [AntonioBranco](AntonioBranco), [FranciscoCosta](FranciscoCosta), [JoãoSilva](/Jo%C3%A3oSilva), [SérgioCastro](/S%C3%A9rgioCastro)                                                                          |
+| latest release              | 29 July 2008                                                                                                                                                                                                |
+| website                     | <http://lxcenter.di.fc.ul.pt/tools/en/LXGramEN.html>                                                                                                                                                        |
+| vcs                         |                                                                                                                                                                                                             |
+| demo                        |                                                                                                                                                                                                             |
+| documentation               | <http://lxcenter.di.fc.ul.pt/tools/en/conteudo/LXGramA41ImplementationReport.pdf>                                                                                                                           |
+| canonical citation          | <http://lxcenter.di.fc.ul.pt/tools/en/conteudo/BrancoCosta2010-LXGram.pdf>                                                                                                                                  |
+| license                     | ELDA                                                                                                                                                                                                        |
+| grammar type                | resource grammar                                                                                                                                                                                            |
+| required external resources | LX-Tokenizer, LX-Suite, LX-Lemmatizer, LX-Inflector, LX-NER                                                                                                                                                 |
+| associated resources        | parse ranking model, CINTIL [DeepGramBank](/DeepGramBank), CINTIL [TreeBank](/TreeBank), CINTIL [DependencyBank](/DependencyBank), CINTIL [PropBank](/PropBank), CINTIL [LogicalFormBank](/LogicalFormBank) |
 
 ## GG
 
