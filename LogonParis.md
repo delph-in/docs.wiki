@@ -54,3 +54,5 @@ snapshot of the LOGON tree:
 -   inclusion of external PCFG training scripts (bart);
 
 -   experimental support for forthcoming ERG version (1007)
+
+-   new Pango-enabled LUI by default (documentation needs updates)
