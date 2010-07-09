@@ -30,20 +30,20 @@ Add metadata about your grammars here.
 
 [Anchor(ERG)](/Anchor%28ERG%29)
 
-|                             |                                                                                          |
-|-----------------------------|------------------------------------------------------------------------------------------|
-| maintainer                  | [DanFlickinger](DanFlickinger)                                                           |
-| contributors                | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender)      |
-| latest release              | 5 April 2010                                                                             |
-| website                     | <http://www.delph-in.net/erg>                                                            |
-| vcs                         | svn co <http://svn.delph-in.net/erg/trunk>                                               |
-| demo                        | <http://erg.delph-in.net>                                                                |
-| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                   |
-| canonical citation          |                                                                                          |
-| license                     | ??                                                                                       |
-| grammar type                | resource grammar                                                                         |
-| required external resources | TnT POS tagger (for unknown word handling)                                               |
-| associated resources        | parse ranking model, realization ranking model, unknown word handling, Redwoods treebank |
+|                             |                                                                                                                   |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | [DanFlickinger](DanFlickinger)                                                                                    |
+| contributors                | [DanFlickinger](DanFlickinger), [RobMalouf](/RobMalouf), [EmilyBender](EmilyBender), [StephanOepen](StephanOepen) |
+| latest release              | 5 April 2010                                                                                                      |
+| website                     | <http://www.delph-in.net/erg>                                                                                     |
+| vcs                         | svn co <http://svn.delph-in.net/erg/trunk>                                                                        |
+| demo                        | <http://erg.delph-in.net>                                                                                         |
+| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
+| canonical citation          |                                                                                                                   |
+| license                     | <http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                                                 |
+| grammar type                | resource grammar                                                                                                  |
+| required external resources | TnT POS tagger (for unknown word handling)                                                                        |
+| associated resources        | parse ranking model, realization ranking model, unknown word handling, Redwoods treebank                          |
 
 ## Jacy
 
