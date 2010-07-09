@@ -40,7 +40,7 @@ Add metadata about your grammars here.
 | demo                        | <http://erg.delph-in.net>                                                                                         |
 | documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
 | canonical citation          |                                                                                                                   |
-| license                     | <http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                                                 |
+| license                     | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                                               |
 | grammar type                | resource grammar                                                                                                  |
 | required external resources | TnT POS tagger (for unknown word handling)                                                                        |
 | associated resources        | parse ranking model, realization ranking model, unknown word handling, Redwoods treebank                          |
