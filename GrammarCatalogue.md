@@ -39,7 +39,7 @@ Add metadata about your grammars here.
 | vcs                         | svn co <http://svn.delph-in.net/erg/trunk>                                                                        |
 | demo                        | <http://erg.delph-in.net>                                                                                         |
 | documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
-| canonical citation          |                                                                                                                   |
+| canonical citation          | Flickinger 2000 (\[<http://lingo.stanford.edu/danf/ergbib.txt> .bib\])                                            |
 | license                     | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                                               |
 | grammar type                | resource grammar                                                                                                  |
 | required external resources | TnT POS tagger (for unknown word handling)                                                                        |
