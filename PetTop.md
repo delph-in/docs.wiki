@@ -23,7 +23,8 @@ Some features of PET include:
 
     \- lattice input (via the YY, PIC and SMAF input formats, cf.
     [PetInput](PetInput)) - a variety of XML-based input formats that
-    generalize the lattice-oriented YY input mode
+    generalize the lattice-oriented YY input mode - pruning of the
+    search space using a PCFG model
 
 When installed, PET comprises the executable files cheap (bottom-up
 chart parser), flop (the grammar compiler) and fspp (tokenizer).
