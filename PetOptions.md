@@ -8,7 +8,7 @@
 -   select input method (default string)
 
 \`-yy\`  
--   YY input mode (highly experimental)
+-   YY input mode
 
 \`-packing\[=n\]\`  
 -   set packing to n (bit coded; default: 7). The bits mean: selective
@@ -17,6 +17,14 @@
     -nsolutions&gt;0 is required, as well as a Maximum Entropy Model,
     usually set in pet/common.pet. Read
     [PetSelectiveUnpacking](PetSelectiveUnpacking) for more details.
+
+\`-sm=filename\`  
+-   specifies the filename of the [MaxEnt](/MaxEnt) model, overriding
+    the (possible) setting in pet/common.pet.
+
+\`-cp-\[strategy\]limit\`  
+-   enable chart pruning. Strategy can be 0 (all), 1 (successful) and 2
+    (passive, default).
 
 \`-verbose\[=n\]\`  
 -   set verbosity level to n
