@@ -197,4 +197,6 @@ lattice-oriented YY input mode.
 In 2006 [YiZhang](YiZhang) (Saarland University) added the ability to do
 \[wiki:[PetSelectiveUnpacking](PetSelectiveUnpacking) selective
 unpacking\], greatly decreasing the memory consumption for n-best
-parsing.
+parsing. [BartCramer](BartCramer) added the possibility to constrain the
+search space by using a PCFG-guided pruning of tasks, on the chart cell
+level.
