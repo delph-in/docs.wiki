@@ -70,14 +70,14 @@ License agreement\].
 
 ### Results
 
-Coverage of unseen Tiger text is about 60\\%, of which around 35% is
-exact match (top-500) or 17% (top-1).
+Coverage of unseen Tiger text is about 60%, of which around 35% is exact
+match (top-500) or 17% (top-1).
 
 ### Technical details
 
 A typical run of the grammar would look as follows:
 
- cat input.yy \| cheap -cm -yy -default-les=all -mrs=simple -packing=15 -nsolutions=1 -sm=sav-45k.mem -cp=300 german.grm 
+ cat input.yy \| cheap -cm -yy -default-les=traditional -mrs=simple -packing=15 -nsolutions=1 -sm=sav-45k.mem -cp=300 german.grm 
 
 The YY file will restrict with respect to the part of speech indicated
 in the YY file, which is mandatory. Refer to types\_lexical.tdl to see
