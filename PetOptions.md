@@ -22,7 +22,7 @@
 -   specifies the filename of the [MaxEnt](/MaxEnt) model, overriding
     the (possible) setting in pet/common.pet.
 
-\`-cp=limit\[strategy\]\`  
+\`-cp=\[strategy\]limit\`  
 -   enable chart pruning. Strategy can be a(ll), s(uccessful), or
     p(assive), the default.
 
