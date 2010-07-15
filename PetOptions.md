@@ -4,7 +4,7 @@
 
 # cheap Command-Line Options
 
-\`-tok=(string\|yy\|yy\_counts\|xml\|xml\_counts)\`  
+\`-tok=(string\|yy\|xml\|xml\_counts)\`  
 -   select input method (default string)
 
 \`-yy\`  
@@ -22,9 +22,9 @@
 -   specifies the filename of the [MaxEnt](/MaxEnt) model, overriding
     the (possible) setting in pet/common.pet.
 
-\`-cp-\[strategy\]limit\`  
--   enable chart pruning. Strategy can be 0 (all), 1 (successful) and 2
-    (passive, default).
+\`-cp=limit\[strategy\]\`  
+-   enable chart pruning. Strategy can be a(ll), s(uccessful), or
+    p(assive), the default.
 
 \`-verbose\[=n\]\`  
 -   set verbosity level to n
