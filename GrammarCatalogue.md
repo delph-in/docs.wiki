@@ -1,30 +1,30 @@
 Add metadata about your grammars here.
 
-|                                    |                                  |                                      |
-|------------------------------------|----------------------------------|--------------------------------------|
-| Name                               | Language                         | Maintainer                           |
-| *Resource Grammars*                |                                  |                                      |
-| \[\#ERG ERG\]                      | English                          | [DanFlickinger](DanFlickinger)       |
-| \[\#Jacy Jacy\]                    | Japanese                         | [FrancisBond](FrancisBond)           |
-| \[\#GG GG\]                        | German                           |                                      |
-| \[\#SRG SRG \]                     | Spanish                          | [MontseMarimon](/MontseMarimon)      |
-| \[\#LXGram LXGram\]                | Portuguese                       | [AntonioBranco](AntonioBranco)       |
-| \[\#KRG KRG\]                      | Korean                           | [JongBokKim](JongBokKim)             |
-| \[\#MGRG MGRG\]                    | Modern Greek                     | [ValiaKordoni](ValiaKordoni)         |
-| [NorSource](/NorSource)            | Norwegian                        |                                      |
-| *Treebank-trained grammars*        |                                  |                                      |
-| \[\#Cheetah Cheetah\]              | German                           | [BartCramer](BartCramer)             |
-| *Medium-sized linguistic grammars* |                                  |                                      |
-| La Grenouille                      | French                           | [JesseTseng](JesseTseng)             |
-|                                    | Mandarin                         |                                      |
-|                                    | Bulgarian                        | [PetyaOsenova](PetyaOsenova)         |
-| wmb                                | Wambaya                          | [EmilyBender](EmilyBender)           |
-| HaG                                | Hausa                            | [BertholdCrysmann](BertholdCrysmann) |
-| *Experimental grammars*            |                                  |                                      |
-| \[\#Nan Min Nan Grammar\]          | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)     |
-|                                    | Turkish                          | [AntskeFokkens](AntskeFokkens)       |
-|                                    | Georgian                         | [IrinaBorisova](/IrinaBorisova)      |
-|                                    | Thai                             | [GlennSlayden](GlennSlayden)         |
+|                                    |                                  |                                         |
+|------------------------------------|----------------------------------|-----------------------------------------|
+| Name                               | Language                         | Maintainer                              |
+| *Resource Grammars*                |                                  |                                         |
+| \[\#ERG ERG\]                      | English                          | [DanFlickinger](DanFlickinger)          |
+| \[\#Jacy Jacy\]                    | Japanese                         | [FrancisBond](FrancisBond)              |
+| \[\#GG GG\]                        | German                           |                                         |
+| \[\#SRG SRG \]                     | Spanish                          | [MontserratMarimon](/MontserratMarimon) |
+| \[\#LXGram LXGram\]                | Portuguese                       | [AntonioBranco](AntonioBranco)          |
+| \[\#KRG KRG\]                      | Korean                           | [JongBokKim](JongBokKim)                |
+| \[\#MGRG MGRG\]                    | Modern Greek                     | [ValiaKordoni](ValiaKordoni)            |
+| [NorSource](/NorSource)            | Norwegian                        |                                         |
+| *Treebank-trained grammars*        |                                  |                                         |
+| \[\#Cheetah Cheetah\]              | German                           | [BartCramer](BartCramer)                |
+| *Medium-sized linguistic grammars* |                                  |                                         |
+| La Grenouille                      | French                           | [JesseTseng](JesseTseng)                |
+|                                    | Mandarin                         |                                         |
+|                                    | Bulgarian                        | [PetyaOsenova](PetyaOsenova)            |
+| wmb                                | Wambaya                          | [EmilyBender](EmilyBender)              |
+| HaG                                | Hausa                            | [BertholdCrysmann](BertholdCrysmann)    |
+| *Experimental grammars*            |                                  |                                         |
+| \[\#Nan Min Nan Grammar\]          | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)        |
+|                                    | Turkish                          | [AntskeFokkens](AntskeFokkens)          |
+|                                    | Georgian                         | [IrinaBorisova](/IrinaBorisova)         |
+|                                    | Thai                             | [GlennSlayden](GlennSlayden)            |
 
 ## ERG
 
@@ -158,20 +158,20 @@ Add metadata about your grammars here.
 
 [Anchor(SRG)](/Anchor%28SRG%29)
 
-|                              |                                         |
-|------------------------------|-----------------------------------------|
-| maintainer                   | [MontserratMarimon](/MontserratMarimon) |
-| contributors                 | [NúriaBel](/N%C3%BAriaBel)              |
-| latest release               |                                         |
-| website                      |                                         |
-| vcs                          |                                         |
-| demo                         | <http://srg.delph-in.net>               |
-| documentation                |                                         |
-| canonical citation           |                                         |
-| license                      | LGPL-LR                                 |
-| grammar type                 | resource grammar                        |
-| required external components | [FreeLing](/FreeLing)                   |
-| associated resources         | parse ranking model, Tibidabo treebank  |
+|                              |                                              |
+|------------------------------|----------------------------------------------|
+| maintainer                   | [MontserratMarimon](/MontserratMarimon)      |
+| contributors                 | [NúriaBel](/N%C3%BAriaBel)                   |
+| latest release               |                                              |
+| website                      |                                              |
+| vcs                          | svn co <http://svn.emmtee.net/trunk/upf/srg> |
+| demo                         | <http://srg.delph-in.net>                    |
+| documentation                |                                              |
+| canonical citation           | Marimon, 2010                                |
+| license                      | LGPL-LR                                      |
+| grammar type                 | resource grammar                             |
+| required external components | [FreeLing](/FreeLing)                        |
+| associated resources         | parse ranking model, Tibidabo treebank       |
 
 ## Grammar Metadata Template
 
