@@ -158,20 +158,20 @@ Add metadata about your grammars here.
 
 [Anchor(SRG)](/Anchor%28SRG%29)
 
-|                              |                                            |
-|------------------------------|--------------------------------------------|
-| maintainer                   | Montserrat Marimon                         |
-| contributors                 | (If other than only current maintainer)    |
-| latest release               |                                            |
-| website                      |                                            |
-| vcs                          |                                            |
-| demo                         | <http://srg.delph-in.net>                  |
-| documentation                |                                            |
-| canonical citation           |                                            |
-| license                      |                                            |
-| grammar type                 | (should match subheading in grammar table) |
-| required external components | [FreeLing](/FreeLing)                      |
-| associated resources         | parse ranking model, Tibidabo treebank     |
+|                              |                                         |
+|------------------------------|-----------------------------------------|
+| maintainer                   | [MontserratMarimon](/MontserratMarimon) |
+| contributors                 | [NüriaBel](/N%C3%BCriaBel)              |
+| latest release               |                                         |
+| website                      |                                         |
+| vcs                          |                                         |
+| demo                         | <http://srg.delph-in.net>               |
+| documentation                |                                         |
+| canonical citation           |                                         |
+| license                      | LGPL-LR                                 |
+| grammar type                 | resource grammar                        |
+| required external components | [FreeLing](/FreeLing)                   |
+| associated resources         | parse ranking model, Tibidabo treebank  |
 
 ## Grammar Metadata Template
 
