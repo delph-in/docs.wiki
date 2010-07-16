@@ -7,7 +7,7 @@ Add metadata about your grammars here.
 | \[\#ERG ERG\]                      | English                          | [DanFlickinger](DanFlickinger)       |
 | \[\#Jacy Jacy\]                    | Japanese                         | [FrancisBond](FrancisBond)           |
 | \[\#GG GG\]                        | German                           |                                      |
-| \[\# SRG SRG \]                    | Spanish                          | [MontseMarimon](/MontseMarimon)      |
+| \[\#SRG SRG \]                     | Spanish                          | [MontseMarimon](/MontseMarimon)      |
 | \[\#LXGram LXGram\]                | Portuguese                       | [AntonioBranco](AntonioBranco)       |
 | \[\#KRG KRG\]                      | Korean                           | [JongBokKim](JongBokKim)             |
 | \[\#MGRG MGRG\]                    | Modern Greek                     | [ValiaKordoni](ValiaKordoni)         |
