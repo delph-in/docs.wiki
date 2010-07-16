@@ -7,7 +7,7 @@ Add metadata about your grammars here.
 | \[\#ERG ERG\]                      | English                          | [DanFlickinger](DanFlickinger)       |
 | \[\#Jacy Jacy\]                    | Japanese                         | [FrancisBond](FrancisBond)           |
 | \[\#GG GG\]                        | German                           |                                      |
-| SRG                                | Spanish                          | [MontseMarimon](/MontseMarimon)      |
+| \[\# SRG SRG \]                    | Spanish                          | [MontseMarimon](/MontseMarimon)      |
 | \[\#LXGram LXGram\]                | Portuguese                       | [AntonioBranco](AntonioBranco)       |
 | \[\#KRG KRG\]                      | Korean                           | [JongBokKim](JongBokKim)             |
 | \[\#MGRG MGRG\]                    | Modern Greek                     | [ValiaKordoni](ValiaKordoni)         |
@@ -153,6 +153,25 @@ Add metadata about your grammars here.
 | canonical citation |                                  |
 | license            |                                  |
 | grammar type       | experimental                     |
+
+## Spanish Resource Grammar
+
+[Anchor(SRG)](/Anchor%28SRG%29)
+
+|                              |                                            |
+|------------------------------|--------------------------------------------|
+| maintainer                   | Montserrat Marimon                         |
+| contributors                 | (If other than only current maintainer)    |
+| latest release               |                                            |
+| website                      |                                            |
+| vcs                          |                                            |
+| demo                         | <http://srg.delph-in.net>                  |
+| documentation                |                                            |
+| canonical citation           |                                            |
+| license                      |                                            |
+| grammar type                 | (should match subheading in grammar table) |
+| required external components | [FreeLing](/FreeLing)                      |
+| associated resources         | parse ranking model, Tibidabo treebank     |
 
 ## Grammar Metadata Template
 
