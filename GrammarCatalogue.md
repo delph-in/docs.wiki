@@ -161,7 +161,7 @@ Add metadata about your grammars here.
 |                              |                                         |
 |------------------------------|-----------------------------------------|
 | maintainer                   | [MontserratMarimon](/MontserratMarimon) |
-| contributors                 | [NüriaBel](/N%C3%BCriaBel)              |
+| contributors                 | [NúriaBel](/N%C3%BAriaBel)              |
 | latest release               |                                         |
 | website                      |                                         |
 | vcs                          |                                         |
