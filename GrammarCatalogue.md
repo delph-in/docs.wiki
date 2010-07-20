@@ -87,20 +87,20 @@ Add metadata about your grammars here.
 
 [Anchor(GG)](/Anchor%28GG%29)
 
-|                              |                                         |
-|------------------------------|-----------------------------------------|
-| maintainer                   |                                         |
-| contributors                 | (If other than only current maintainer) |
-| latest release               |                                         |
-| website                      | \[<http://gg.opendfki.de/>\]            |
-| vcs                          |                                         |
-| demo                         |                                         |
-| documentation                |                                         |
-| canonical citation           |                                         |
-| license                      |                                         |
-| grammar type                 | Resource grammar                        |
-| required external components | None                                    |
-| associated resources         | (if applicable)                         |
+|                              |                                                                 |
+|------------------------------|-----------------------------------------------------------------|
+| maintainer                   | [BertholdCrysmann](BertholdCrysmann)                            |
+| contributors                 | (If other than only current maintainer)                         |
+| latest release               |                                                                 |
+| website                      | \[<http://gg.opendfki.de/>\]                                    |
+| vcs                          |                                                                 |
+| demo                         |                                                                 |
+| documentation                |                                                                 |
+| canonical citation           |                                                                 |
+| license                      | LGPLLS (Lesser General Public License For Linguistic Resources) |
+| grammar type                 | Resource grammar                                                |
+| required external components | None                                                            |
+| associated resources         | (if applicable)                                                 |
 
 ## KRG
 
