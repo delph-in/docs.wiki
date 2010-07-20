@@ -1,6 +1,6 @@
 Information and discussion about the "slavic.tdl" project.
 
-# SlaviGraM: parallel grammar engineering to develop Slavic grammatical resources for DELPH-IN
+# SlaviGraM: parallel grammar engineering to develop Slavic resource grammars for DELPH-IN
 
 Our long-term goal is to build grammatical resources for Slavic
 languages and to make them freely available for the purposes of
