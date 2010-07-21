@@ -189,7 +189,7 @@ Add metadata about your grammars here.
 | documentation                | [SlavicTop](SlavicTop)               |
 | canonical citation           |                                      |
 | license                      |                                      |
-| grammar type                 | resource grammar                     |
+| grammar type                 | Medium-sized linguistic grammars     |
 | required external components | Mystem morphological analyzer        |
 | associated resources         | [SynTagRus](/SynTagRus) treebank     |
 
