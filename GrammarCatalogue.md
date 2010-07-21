@@ -174,7 +174,7 @@ Add metadata about your grammars here.
 | required external components | [FreeLing](/FreeLing)                        |
 | associated resources         | parse ranking model, Tibidabo treebank       |
 
-## Grammar Metadata Template
+## Russian Resource Grammar
 
 [Anchor(RRG)](/Anchor%28RRG%29)
 
@@ -190,8 +190,8 @@ Add metadata about your grammars here.
 | canonical citation           |                                      |
 | license                      |                                      |
 | grammar type                 | resource grammar                     |
-| required external components | (if applicable)                      |
-| associated resources         | (if applicable)                      |
+| required external components | Mystem morphological analyzer        |
+| associated resources         | [SynTagRus](/SynTagRus) treebank     |
 
 ## Grammar Metadata Template
 
