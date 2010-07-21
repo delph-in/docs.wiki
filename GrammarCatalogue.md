@@ -176,6 +176,25 @@ Add metadata about your grammars here.
 
 ## Grammar Metadata Template
 
+[Anchor(RRG)](/Anchor%28RRG%29)
+
+|                              |                                      |
+|------------------------------|--------------------------------------|
+| maintainer                   | [TaniaAvgustinova](TaniaAvgustinova) |
+| contributors                 | [YiZhang](YiZhang)                   |
+| latest release               |                                      |
+| website                      |                                      |
+| vcs                          |                                      |
+| demo                         |                                      |
+| documentation                | [SlavicTop](SlavicTop)               |
+| canonical citation           |                                      |
+| license                      |                                      |
+| grammar type                 | resource grammar                     |
+| required external components | (if applicable)                      |
+| associated resources         | (if applicable)                      |
+
+## Grammar Metadata Template
+
 [Anchor(YourAnchor)](/Anchor%28YourAnchor%29)
 
 |                              |                                            |
