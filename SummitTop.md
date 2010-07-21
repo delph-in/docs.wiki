@@ -6,7 +6,7 @@ agreement on standards and best practice.
 
 ## Previous and Future Meetings
 
--   2011 7th Summit: Seattle **future**
+-   2011 7th Summit: Seattle (**future**)
 
 -   2010 6th Summit: \[wiki:[ParisTop](ParisTop) Paris\] (co-located
     with HPSG)
