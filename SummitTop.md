@@ -14,7 +14,9 @@ agreement on standards and best practice.
 -   2009 5th Summit: \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
 
 -   2008 4th Summit: \[wiki:[KyotoTop](KyotoTop) Kyoto\] (co-located
-    with HPSG)
+    with
+    \[<http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/>
+    HPSG 2008\])
 
 -   2007 3rd Summit: \[wiki:[BerlinTop](BerlinTop) Berlin\]
 
@@ -25,3 +27,32 @@ agreement on standards and best practice.
 
 We occasionally also have smaller more focused meetings between these
 larger meetings.
+
+## Planning Guidelines
+
+### Physical Requirements
+
+-   One room that seats everyone, preferably set up for talks and
+    discussion
+-   One or more other rooms for smaller meetings and breakout sessions
+-   Good internet connectivity (there is a lot of live wikiing)
+-   Access to nice coffee preferred
+
+### Timing
+
+DELPH-IN summits are normally held in summer, and are often co-located
+with another conference (typically HPSG).
+
+### Costs
+
+We try to keep the meetings cheap (around 100 USD for the week) to
+encourage student participation.
+
+### Participation Policy
+
+DELPH-IN Summit attendees can be:
+
+-   members of the participants list
+-   plus up to five nominated by local organizer
+-   ideally we should be able to have a group discussion, 30 people is
+    thus an upper bound
