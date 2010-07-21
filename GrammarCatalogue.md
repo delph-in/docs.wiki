@@ -20,7 +20,7 @@ Add metadata about your grammars here.
 |                                    | Bulgarian                        | [PetyaOsenova](PetyaOsenova)            |
 | wmb                                | Wambaya                          | [EmilyBender](EmilyBender)              |
 | HaG                                | Hausa                            | [BertholdCrysmann](BertholdCrysmann)    |
-| RRG                                | Russian                          | [TaniaAvgustinova](TaniaAvgustinova)    |
+| \[\#RRG RRG\]                      | Russian                          | [TaniaAvgustinova](TaniaAvgustinova)    |
 | *Experimental grammars*            |                                  |                                         |
 | \[\#Nan Min Nan Grammar\]          | Min Nan (specifically Taiwanese) | [MichaelGoodman](MichaelGoodman)        |
 |                                    | Turkish                          | [AntskeFokkens](AntskeFokkens)          |
@@ -187,11 +187,11 @@ Add metadata about your grammars here.
 | vcs                          |                                      |
 | demo                         |                                      |
 | documentation                | [SlavicTop](SlavicTop)               |
-| canonical citation           |                                      |
+| canonical citation           | Avgustinova & Zhang, 2009            |
 | license                      |                                      |
-| grammar type                 | Medium-sized linguistic grammars     |
-| required external components | Mystem morphological analyzer        |
-| associated resources         | [SynTagRus](/SynTagRus) treebank     |
+| grammar type                 | medium-sized linguistic grammar      |
+| required external components | MYSTEM                               |
+| associated resources         | [SynTagRus](/SynTagRus)              |
 
 ## Grammar Metadata Template
 
