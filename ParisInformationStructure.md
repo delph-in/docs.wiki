@@ -93,6 +93,9 @@ relative clauses involve binding link between variables rather than
 shared variables, but Dan reminded me that that leads to the same
 slippery slope that led us to ditch the message relations.
 
-Key examples: It's the cat that tried to be chased by the dog. It's the
-cat that chased the mouse that it's the dog that chased ... not quite
-like that. Some example with two clefts, one inside a rel cl??
+Key examples:
+
+-   It's the cat that tried to be chased by the dog.
+-   It's the cat that chased the mouse that it's the dog that chased ...
+    \[not quite like that.\]
+-   \[Some example with two clefts, one inside a rel cl??\]
