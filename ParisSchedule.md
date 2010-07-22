@@ -93,22 +93,22 @@ wiki, linked to these schedule entries with Paris as the prefix.
 
 Room 1 = larger room = ? Room 2 = smaller room = ?
 
-|                                                                                                                   |                     |
-|-------------------------------------------------------------------------------------------------------------------|---------------------|
-| 9-10:30                                                                                                           | Morning session 1   |
-| Room 1: Implementing information structure in large DELPH-IN grammars                                             |                     |
-| Room 2: Parsing/Generating for practical uses (e.g. non-academic, such as for websites, low-memory devices, etc.) |                     |
-| 10:30-11:15                                                                                                       | *Coffee break*      |
-| 11:15-13:00                                                                                                       | Morning session 2   |
-| Room 1: MRS and discourse phenomena                                                                               |                     |
-| Room 2: Setting up Egad for Error Mining Grammars                                                                 |                     |
-| 13:00-14:30                                                                                                       | *Lunch*             |
-| 14:30-16:00                                                                                                       | Afternoon session 1 |
-| Room 1: \[wiki:[LogonParis](LogonParis) LOGON 2010 release planning\]                                             |                     |
-| Room 2: Grammar metadata table filling in                                                                         |                     |
-| 16:00-16:45                                                                                                       | *Coffee break*      |
-| 16:45-18:15                                                                                                       | Afternoon session 2 |
-| Currently unstructured                                                                                            |                     |
+|                                                                                                                              |                     |
+|------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| 9-10:30                                                                                                                      | Morning session 1   |
+| Room 1: [ParisInformationStructure](ParisInformationStructure) Implementing information structure in large DELPH-IN grammars |                     |
+| Room 2: Parsing/Generating for practical uses (e.g. non-academic, such as for websites, low-memory devices, etc.)            |                     |
+| 10:30-11:15                                                                                                                  | *Coffee break*      |
+| 11:15-13:00                                                                                                                  | Morning session 2   |
+| Room 1: MRS and discourse phenomena                                                                                          |                     |
+| Room 2: Setting up Egad for Error Mining Grammars                                                                            |                     |
+| 13:00-14:30                                                                                                                  | *Lunch*             |
+| 14:30-16:00                                                                                                                  | Afternoon session 1 |
+| Room 1: \[wiki:[LogonParis](LogonParis) LOGON 2010 release planning\]                                                        |                     |
+| Room 2: Grammar metadata table filling in                                                                                    |                     |
+| 16:00-16:45                                                                                                                  | *Coffee break*      |
+| 16:45-18:15                                                                                                                  | Afternoon session 2 |
+| Currently unstructured                                                                                                       |                     |
 
 ## July 6
 
