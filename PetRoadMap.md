@@ -42,6 +42,10 @@ topics freely that you feel are missing.
 
 -   release plans / procedures (LOGON?)
 
+-   include C++ REPP implementation ([RebeccaDridan](RebeccaDridan) has
+    working code --- not 100% LISP compatible yet --- differences not
+    necessarily bugs)
+
 ## Wishlist
 
 -   generation
