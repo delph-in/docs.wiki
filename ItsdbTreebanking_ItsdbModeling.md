@@ -1,3 +1,14 @@
+# Page Status
+
+This page presents user-supplied information, hence may be inaccurate in
+some details, or not necessarily reflect use patterns anticipated by the
+[itsdb](/itsdb) developers. This page was initiated by
+[FrancisBond](FrancisBond); please feel free to make additions or
+corrections as you see fit. However, before revising this page, one
+should be reasonably confident of the information given being correct.
+
+# Overview
+
 [TableOfContents(2)](/TableOfContents%282%29)
 
 ## Training a Scoring Model
@@ -6,8 +17,6 @@ If you have treebanked a profile, and have Rob Malouf's
 \[<http://tadm.sourceforge.net/> TADM: Toolkit for Advanced
 Discriminative Modeling\], in particular the program tadm installed,
 then you can train a scoring model which PET ([PetTop](PetTop)) can use.
-This used to be called estimate from
-\[<http://bulba.sdsu.edu/malouf/software/maxent.tar.gz> Maxent\].
 However, current [itsdb](/itsdb) training and evaluation code assumes a
 small number of patches to TADM that have yet to be incorporated into
 the \[<http://tadm.sourceforge.net/> [SourceForge](/SourceForge)
