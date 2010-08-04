@@ -7,6 +7,8 @@ some details, or not necessarily reflect use patterns anticipated by the
 corrections as you see fit. However, before revising this page, one
 should be reasonably confident of the information given being correct.
 
+# Overview
+
 Information here describes the syntax-based discriminants. This mode can
 be chosen as follows:
 
