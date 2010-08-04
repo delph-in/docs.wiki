@@ -72,7 +72,9 @@ If you have any gold treebanks
 
     ./make-trees.bash --grm GRAMMAR
 
-(slow if you have a lot of trees, needs a fair bit of memory)
+(slow if you have a lot of trees, needs a fair bit of memory) Note: if
+the current grammar version is very different to that used to make the
+treebanks, many trees will not be exported.
 
 Everything is installed to \~/public\_html/GRAMMAR\_VERSION
 
@@ -134,3 +136,4 @@ appropriate Apache configuration file. That could be
         \[<http://wiki.delph-in.net/moin/JacyLexTypes> this\])
 -   index all rules not just lexical rules, and allow them to be looked
     up.
+-   warn if grammar version and treebank version differ
