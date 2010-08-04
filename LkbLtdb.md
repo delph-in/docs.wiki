@@ -72,9 +72,10 @@ If you have any gold treebanks
 
     ./make-trees.bash --grm GRAMMAR
 
-(slow if you have a lot of trees, needs a fair bit of memory) Note: if
-the current grammar version is very different to that used to make the
-treebanks, many trees will not be exported.
+(slow if you have a lot of trees, needs a fair bit of memory)
+
+**Note:** if the current grammar version is very different to that used
+to make the treebanks, many trees will not be exported.
 
 Everything is installed to \~/public\_html/GRAMMAR\_VERSION
 
