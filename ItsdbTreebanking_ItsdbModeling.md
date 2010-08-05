@@ -106,3 +106,14 @@ consider items where the results are resolved to a single parse:
 
     (tsdb::baseline "profile-name" :condition "t-active = 1")
     (0.20147601 1.0 64.88867 1015)
+
+= Training a scoring model using a batch script=
+
+Use the redwood script
+\[<http://svn.emmtee.net/trunk/lingo/redwoods/train.lisp> train.lisp\].
+
+    ./load train.lisp
+
+This should work if you have the treebanks and skeletons in the right
+places. It first caches the values (fc.dbd) and then trains the models.
+You must have **tadm** to do the actual training.
