@@ -107,7 +107,7 @@ consider items where the results are resolved to a single parse:
     (tsdb::baseline "profile-name" :condition "t-active = 1")
     (0.20147601 1.0 64.88867 1015)
 
-= Training a scoring model using a batch script=
+# Training a scoring model using a batch script
 
 Use the redwood script
 \[<http://svn.emmtee.net/trunk/lingo/redwoods/train.lisp> train.lisp\].
