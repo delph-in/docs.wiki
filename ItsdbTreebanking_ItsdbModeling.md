@@ -11,7 +11,7 @@ should be reasonably confident of the information given being correct.
 
 [TableOfContents(2)](/TableOfContents%282%29)
 
-## Training a Scoring Model
+# Training a Scoring Model
 
 If you have treebanked a profile, and have Rob Malouf's
 \[<http://tadm.sourceforge.net/> TADM: Toolkit for Advanced
