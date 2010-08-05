@@ -140,8 +140,8 @@ harp!
     -   Assessment of current visibility of DELPH-IN in the field and
         means for increasing it
 
-    -   \[wiki:[KyotoFutureSummitSuggestions](KyotoFutureSummitSuggestions)
-        Taking stock of this year's summit, suggestions for the future\]
+    -   Taking stock of this year's summit, suggestions for the future
+        (8/2010: notes incorporated in [SummitTop](SummitTop))
 -   Breakout sessions
 
 **19:00** Jazz concert in the park!
