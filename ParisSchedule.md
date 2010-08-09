@@ -23,7 +23,7 @@
 | *Lunch*                 |                                                                                                                                    |                                               |
 | **Afternoon session 1** |                                                                                                                                    |                                               |
 | 14:30-14:50             | \[<http://www.delph-in.net/2010/cambridge.pdf> Site Update: Cambridge\]                                                            | Ann Copestake                                 |
-| 14:50-15:10             | Discussion: Grammar Catalogue                                                                                                      | Moderator: Emily Bender; Scribe: Mike Goodman |
+| 14:50-15:10             | Discussion: \[wiki:[ParisGrammarCatalogue](ParisGrammarCatalogue) Grammar Catalogue\]                                              | Moderator: Emily Bender; Scribe: Mike Goodman |
 | 15:10-15:40             | \[<http://www.delph-in.net/2010/glenn.pdf> A new TDL parser and unification engine for the CLI\] ([TgcsTop](TgcsTop))              | Glenn Slayden                                 |
 | 15:40-16:00             | \[<http://www.delph-in.net/2010/take.pdf> Project Update: TAKE Scientist's Workbench\]                                             | Ulrich Schaefer                               |
 | *Coffee break*          |                                                                                                                                    |                                               |
