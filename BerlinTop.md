@@ -226,3 +226,6 @@ Proposed discussion topics:
 -   [BerlinTopics](BerlinTopics)
 
 -   [BerlinPhotos](BerlinPhotos) (photos taken during the summit)
+
+-   [EvaluationParCorp](EvaluationParCorp) (continuation of discussion
+    about parallel corpora)
