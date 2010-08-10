@@ -7,12 +7,12 @@ CDT is available as a prepackaged bundle on
 \[<http://www.eclipse.org/downloads/>\] or it can be installed into an
 existing Eclipse installation via the Software Updates dialog.
 
-In the following, I assume that Eclipse-CDT 6.0 is installed, that its
-workbench is located in \~/workbench and that PET should be set up as a
-project with two configurations, "debug" (allows for debugging in the
-Eclipse debugger) and "release" (optimized for speed). Before you go on,
-please make sure that the [PetDependencies](PetDependencies) are
-satisfied.
+In the following, I assume that Eclipse-CDT 6.0 and Subclipse is
+installed, that its workbench is located in \~/workbench and that PET
+should be set up as a project with two configurations, "debug" (allows
+for debugging in the Eclipse debugger) and "release" (optimized for
+speed). Before you go on, please make sure that the
+[PetDependencies](PetDependencies) are satisfied.
 
 ## Checking out the project
 
@@ -125,6 +125,42 @@ satisfied.
     -   Click Run
     -   Any run configuration is also a debug configuration, and vice
         versa.
+
+## Trac integration
+
+There is an integration of Trac's issue tracker into Eclipse using the
+Mylyn plugin. This allows you to view issues from Track's issue tracker
+and add new ones directly from Eclipse.
+
+-   Installing Mylyn:
+    -   Window / Preferences / Install/Update / Available Software Sites
+
+    -   activate <http://download.eclipse.org/tools/mylyn/update/e3.4>
+
+    -   Window / Help / Install Software
+
+    -   install Mylyn, especially the Mylyn Trac Connector
+-   Registering the PET task repository:
+    -   Open the Task Repositories view
+
+    -   Add Task Repository
+
+    -   Server: <https://pet.opendfki.de/>
+
+    -   Label: PET Trac
+
+    -   uncheck Anonymous and provide username and password
+
+    -   Validate Settings
+
+    -   Finish
+-   Associate PET Trac with your PET project:
+    -   open PET project properties, Task Repositories
+    -   check PET Trac
+-   Add a query (this will bring the tasks into your task list)
+    -   open Task List view
+    -   in context menu, execute New / Query
+    -   choose a query name, e.g. "All PET issues" and Finish
 
 ## Common Problems
 
