@@ -48,8 +48,10 @@ currently under construction.
 
 ## Chart mapping/ Reg-ex token handling
 
-Is not merged to the main branch, yet. A first public version will be
-available till the end of the year.
+\["Chart Mapping"\] is a mechanism for rule-based manipulation of token
+feature structures, usually with the aim to adapt the preprocessed input
+to the expectations of the grammar. Chart mapping is part of the main
+branch since August 2010.
 
 # Grammar Internal Solutions
 
