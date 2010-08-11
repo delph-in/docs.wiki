@@ -2,6 +2,20 @@ Some notes on how to make parsing with Pet more robust.
 
 [TableOfContents](/TableOfContents)
 
+# Preprocessing
+
+## Token Mapping
+
+Different assumptions made by preprocessing tools and unhandled
+characteristics of the text to be processed can influence parse success
+or failure. In order to adapt the output of the preprocessing tools to
+the assumptions made by the grammar, you can use \["Chart Mapping"\], a
+mechanism for the non-monotonic, rule-based manipulation of chart items
+that are described by feature structures. One of the applications of
+Chart Mapping is Token Mapping, which gives users a means for
+manipulating tokens using the known formal devices of the grammar like
+unification and coindexation.
+
 # Unknown words
 
 For both methods, it holds that it is unclear which REL it gets. Also,
@@ -24,11 +38,32 @@ Stephan points out that partial lexical gaps (is verb, but only encoded
 as noun) is not captured by these mechanisms, but this will be solved
 when the chart mapping is merged into main.
 
-## External POS tagger
+## Generics triggered from POS mapping
 
     cheap -default-les
 
-Needs a mapping in the grammar. See also [PetInput](PetInput).
+Instantiates generic lexical entries for lexical gaps in the chart using
+a mapping from pos tags to generic les that has to be specified in the
+grammar. The pos tags have to be delivered by an external pos tagger and
+can be passed to PET by most of the input formats. See
+[PetInput](PetInput) for more information.
+
+## Generics triggered from token fs
+
+    cheap  -default-les=all -cm
+
+This is the new way of generic lexical instantiation that has been
+introduced together with token feature structures and \["Chart
+Mapping"\]. In this new setup, the parser tries to instantiate all
+generic lexical entries for each word. Upon lexical instantiation, the
+token feature is unified into a designated path of the lexical entry.
+Only if this unification succeeds, the lexical item is instantiated. In
+order to control the instantiation of generic lexical entries, the token
+feature structures are appropriatly constrained in the generic lexical
+entry, for instance by requiring that a generic verbal entry is only
+applicable for token feature structures where the highest ranked
+part-of-speech tag is a verb. Please see the page on \["Chart Mapping"\]
+for more information.
 
 ## Lexical type prediction
 
@@ -45,13 +80,6 @@ sentences are needed.
 
 A supertagger, similar in nature to the CCG's, and based on CRF's, is
 currently under construction.
-
-## Chart mapping/ Reg-ex token handling
-
-\["Chart Mapping"\] is a mechanism for rule-based manipulation of token
-feature structures, usually with the aim to adapt the preprocessed input
-to the expectations of the grammar. Chart mapping is part of the main
-branch since August 2010.
 
 # Grammar Internal Solutions
 
