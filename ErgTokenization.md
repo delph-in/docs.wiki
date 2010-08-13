@@ -42,8 +42,76 @@ punctuation and markup conventions used in texts from various sources.
 As of mid-2010, these REPP modules have stabilized to a certain degree
 but remain to be documented (beyond the generous use of comments in the
 REPP source files). In the following, we document the normalized
-*result* of string-level pre-processing, i.e. the expected result of the
-application of a set of REPP modules.
+*result* of string-level pre-processing, i.e. the expected input to the
+ERG (and result of the application of a set of REPP modules).
+
+## General Principles
+
+For compatibility with existing tools, specifically taggers trained on
+the Penn Treebank (PTB), we assume a PTB-like tokenization in
+pre-processing. The ERG internally (still) analyzes most punctuation
+marks as pseudo-affixes (rather than as separate tokens, as in the PTB).
+To accomodate any discrepancies, the grammar includes token mapping
+rules to adjust (i.e. correct) externally supplied tokenization (see the
+[ChartMapping](ChartMapping) page for general background); specifically,
+punctuation marks will be re-combined with preceding or following
+tokens, reflecting standard orthographic convention.
+
+The REPP pre-processing modules included with the ERG are inspired by
+the PTB tokenizer.sed script and by and large yield quite similar
+results (with a number of extensions going beyond 7-bit ASCII strings,
+as discussed below). To actually tokenize (following PTB principles), we
+need to do more than just break at whitespace. Some punctuation marks
+give rise to token boundaries, but not all. Also, inputs (in the 21st
+century) may contain some amount of mark-up, where XML character
+references for example have become relatively common. Full UniCode
+support in the toolchain now makes it possible to represent a much
+larger range of characters, e.g. various types of quotes and dashes. In
+general, we aim to map mark-up to corresponding [UniCode](/UniCode)
+characters, where appropriate, and typically analyze those in parsing.
+
+However, the original tokenizer.sed actually does not always yield the
+exact tokenization found in the PTB. For example, the script
+unconditionally separates a set of punctuation or other non-alphanumeric
+characters (e.g. & and ! that may be part of a single token (say in
+acronyms like AT&T or URLs). We aim to do better than the original
+script, here, conditioning token boundaries on (transitively) adjacent
+whitespace. See the examples discussed below for details.
+
+## A Running Example
+
+To exemplify the above basic principles, consider the following sample
+input:
+
+      The shipment, 'chairs', arrived.
+
+This will be tokenized into a total of nine tokens, i.e. each of the
+punctuation marks will form a token in its own right. In REPP, each
+token will be annotated with so-called 'characterization', i.e. a range
+of character indices into the original string (allowing one to recover
+the distinction between immediate adjacency between two consecutive
+tokens vs. intervening whitespace). Thus, in the so-called YY input
+format to PET (see the [PetInput](PetInput) page for background), our
+example would be represented as follows:
+
+      (42, 0, 1, <0:3>, 1, "The", 0, "null")
+      (43, 1, 2, <4:12>, 1, "shipment", 0, "null")
+      (44, 2, 3, <12:13>, 1, ",", 0, "null")
+      (45, 3, 4, <14:15>, 1, "‘", 0, "null")
+      (46, 4, 5, <15:21>, 1, "chairs", 0, "null")
+      (47, 5, 6, <21:22>, 1, "’", 0, "null")
+      (48, 6, 7, <22:23>, 1, ",", 0, "null")
+      (49, 7, 8, <24:31>, 1, "arrived", 0, "null")
+      (50, 8, 9, <31:32>, 1, ".", 0, "null")
+
+## Quotation Marks
+
+In naturally occuring texts, there is a wide variety of conventions for
+representing quotation marks. Much like in the PTB, the ERG expects its
+inputs (after pre-processing) to distinguish between opening (aka left)
+and closing (aka right) quotes. Note how REPP in the above example turns
+the straight single quotes (so-called 'typewriter quotes') into
+directional UniCode characters, i.e. ‘ and ’.
 
 # Token Mapping
 
