@@ -10,7 +10,10 @@ understand and respect these assumptions. In early 2009, the ERG
 approach to tokenization has undergone a major revision, and this page
 aims to spell out some of the basic assumptions, specific decisions
 made, and technology used in preparing input text for parsing with the
-ERG.
+ERG. As a (to some users maybe unfortunate consequence), as of mid-2010
+it is not possible to run the ERG with just PET, i.e. the traditional
+plain string input mode (using a built-in 'vanilla' tokenizer) will not
+yield satisfactory results for non-trivial inputs.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who jointly with [DanFlickinger](DanFlickinger) developed the current
