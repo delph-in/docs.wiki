@@ -163,12 +163,20 @@ Markus Kuhn, one of the UniCode pioneers.
 
 The apostrophe, as used for contractions and possessives in English, is
 typographically (almost) never distinguished from a single closing
-quote. In practice, both forms of the single quote discussed above are
-found as apostrophes in electronic texts, i.e. the 'typewriter'
-apostrophe (typically in variants (a) and (b) above), as well as the
-UniCode apostrophe (U+2019), mostly in variant (c). Seeing what we
-argued so far, the grammar should probably only support the normalized
-UniCode apostrophe, e.g. don’t, o’clock, or Browne’s, rather than don't,
+quote. Because the possessive will be spelled as a sole apostrophe when
+following a word ending in -s (as for example in Abrams’ chair), and
+also for reasons of syntax (the possessive attaches to complete NPs; its
+homograph, the contracted present-tense, third-person, singular form of
+the auxiliary, acts as the head of VP), possessives always need to be
+tokens of their own in pre-processed inputs to the ERG, e.g.
+Browne ’s chair, Abrams ’ chair, or Browne ’s efficient.
+
+In practice, both forms of the single quote discussed above are found as
+apostrophes in electronic texts, i.e. the 'typewriter' apostrophe
+(typically in variants (a) and (b) above), as well as the UniCode
+apostrophe (U+2019), mostly in variant (c). Seeing what we argued so
+far, the grammar should probably only support the normalized UniCode
+apostrophe, e.g. don’t, o’clock, or Browne’s, rather than don't,
 o'clock, and Browne's. As of July 2010, this is unfortunately not yet
 the case. For common contractions and the possessives, both variants are
 currently supported; however, for rare words containing apostrophes one
