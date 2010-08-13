@@ -21,7 +21,7 @@ of the technical correctness of your revisions and (b) believe strongly
 that your changes are compatible with the general design and recommended
 use patterns for the ERG, and of course with the goals of this page.
 
-# String-Level Pre-Processing and Initial Tokenization
+# Pre-Processing and Initial Tokenization
 
 This section documents tokenization and a handful of other surface-level
 decisions. Technically speaking, when parsing with the ERG and PET
@@ -111,7 +111,46 @@ representing quotation marks. Much like in the PTB, the ERG expects its
 inputs (after pre-processing) to distinguish between opening (aka left)
 and closing (aka right) quotes. Note how REPP in the above example turns
 the straight single quotes (so-called 'typewriter quotes') into
-directional UniCode characters, i.e. ‘ and ’.
+directional UniCode characters, i.e. ‘ and ’. This is a prerequisite to
+parsing success for this example with the ERG, i.e. in a setup
+by-passing the REPP layer (and allowing straight quotes in the raw
+inputs), quote disambiguation (based on transitive adjacency to
+whitespace) needs to be supplied by the tokenizer.
+
+Note that, unlike the PTB, the ERG uses directional UniCode quotes
+instead of the ancient LaTeX-like ASCII convention adapted for the
+original PTB, i.e. interpreting a backquote (aka grave accent) as a left
+quotation mark, and then reserving the straight quote for right
+quotation marks. The same would be true for double quotes, i.e. instead
+of the double-character representations used in the PTB (\`\` and ''),
+the ERG expects genuine opening and closing quotation marks, viz. “ and
+” (see \[<http://en.wikipedia.org/wiki/Quotation_mark> Wikipedia\] for a
+general discussion of quotation marks in English).
+
+In practice, today we observe three mutually incompatible conventions in
+electronic texts: (a) the PTB- or LaTeX-like abuse of grave accents
+(e.g. \`quote'); (b) use of plain ASCII, not attempting to differentiate
+left and right quotes (e.g. 'quote'); and (c) modern, high-quality
+typesetting, using genuine directional quotation marks (e.g. ‘quote’.
+Variants (a) and (b) are both frequently found in electronic texts that
+were 'typed' rather than 'typeset', i.e. originally written without the
+goal of professional typography. Variant (c), on the other hand, is more
+common in texts derived from carefully typeset sources, for example
+scholarly manuscripts (for example when extracting a text stream from an
+XML or PDF file). While (a) and (c) distinguish opening from closing
+quotes, (b) does not; yet, the distinction is reliably recoverable at
+the string level, i.e. in pre-processing (and not necessarily later on).
+
+These are some of the reasons for the ERG to assume 'normalized' inputs,
+where different configurations of REPP modules are provided to properly
+handle the above conventions. Furthermore, the PTB decision to use a
+double-character sequence to represent a single glyph (viz. opening and
+closing quotes) is problematic in several ways: it complicates regular
+expression writing; it potentially skews character offset computations;
+and most importantly it makes inaccessible a legitimate character
+sequence, viz. two consecutive single quotes (or apostrophes); in some
+bio-medical journals, for example, it is quite common to distinguish
+identifiers A', A'', A''', and so on.
 
 # Token Mapping
 
