@@ -111,10 +111,10 @@ representing quotation marks. Much like in the PTB, the ERG expects its
 inputs (after pre-processing) to distinguish between opening (aka left)
 and closing (aka right) quotes. Note how REPP in the above example turns
 the straight single quotes (so-called 'typewriter quotes') into
-directional UniCode characters, i.e. ‘ and ’. This is a prerequisite to
-parsing success for this example with the ERG, i.e. in a setup
-by-passing the REPP layer (and allowing straight quotes in the raw
-inputs), quote disambiguation (based on transitive adjacency to
+directional UniCode characters, i.e. ‘ (U+2018) and ’ (U+2019). This is
+a prerequisite to parsing success for this example with the ERG, i.e. in
+a setup by-passing the REPP layer (and allowing straight quotes in the
+raw inputs), quote disambiguation (based on transitive adjacency to
 whitespace) needs to be supplied by the tokenizer.
 
 Note that, unlike the PTB, the ERG uses directional UniCode quotes
@@ -123,9 +123,10 @@ original PTB, i.e. interpreting a backquote (aka grave accent) as a left
 quotation mark, and then reserving the straight quote for right
 quotation marks. The same would be true for double quotes, i.e. instead
 of the double-character representations used in the PTB (\`\` and ''),
-the ERG expects genuine opening and closing quotation marks, viz. “ and
-” (see \[<http://en.wikipedia.org/wiki/Quotation_mark> Wikipedia\] for a
-general discussion of quotation marks in English).
+the ERG expects genuine opening and closing quotation marks, viz. “
+(U+201c) and ” (U+201d); see
+\[<http://en.wikipedia.org/wiki/Quotation_mark> Wikipedia\] for a more
+general discussion of quotation marks in English.
 
 In practice, today we observe three mutually incompatible conventions in
 electronic texts: (a) the PTB- or LaTeX-like abuse of grave accents
@@ -150,8 +151,44 @@ expression writing; it potentially skews character offset computations;
 and most importantly it makes inaccessible a legitimate character
 sequence, viz. two consecutive single quotes (or apostrophes); in some
 bio-medical journals, for example, it is quite common to distinguish
-identifiers A', A'', A''', and so on.
+identifiers A', A'', A''', and so on. For further subtle points of
+quotation marks, please see the
+\[<http://www.cl.cam.ac.uk/~mgk25/ucs/quotes.html> discussion\] by
+Markus Kuhn, one of the UniCode pioneers.
+
+## Apostrophes
+
+The apostrophe, as used for contractions and possessives in English, is
+typographically (almost) never distinguished from a single closing
+quote. In practice, both forms of the single quote discussed above are
+found as apostrophes in electronic texts, i.e. the 'typewriter'
+apostrophe (typically in variants (a) and (b) above), as well as the
+UniCode apostrophe (U+2019), mostly in variant (c). Seeing what we
+argued so far, the grammar should probably only support the normalized
+UniCode apostrophe, e.g. don’t, o’clock, or Browne’s, rather than don't,
+o'clock, and Browne's. As of July 2010, this is unfortunately not yet
+the case. For common contractions and the possessives, both variants are
+currently supported; however, for rare words containing apostrophes one
+or the other variant may be missing from the lexicon, e.g. a UniCode
+version of the multi-word name Ayer 's Rock (note the tokenization into
+three units, which follows from the seemingly possessive-like
+structure).
+
+## Other Diversions from the PTB
+
+For reasons similar to those given in the case of double quotation marks
+above, REPP also normalizes a few more multi-character ASCII
+representations of UniCode glyphs, viz. em dashes (---; U+2014), en
+dashes (--; U+2013), and ellipsis (...; U+2026).
 
 # Token Mapping
+
+## General Principles
+
+## Light-Weight Named Entitities
+
+## Token Merging
+
+## Token Splitting
 
 # Unknown Word Handling
