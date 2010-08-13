@@ -107,6 +107,10 @@ example would be represented as follows:
       (49, 7, 8, <24:31>, 1, "arrived", 0, "null")
       (50, 8, 9, <31:32>, 1, ".", 0, "null")
 
+Purely for PTB compatibility, albeit at the expense of linguistic
+adequacy, contracted negations are also separated into multiple tokens,
+e.g. ca n’t, do n’t, etc.
+
 ## Quotation Marks
 
 In naturally occuring texts, there is a wide variety of conventions for
@@ -164,8 +168,8 @@ Markus Kuhn, one of the UniCode pioneers.
 The apostrophe, as used for contractions and possessives in English, is
 typographically (almost) never distinguished from a single closing
 quote. Because the possessive will be spelled as a sole apostrophe when
-following a word ending in -s (as for example in Abrams’ chair), and
-also for reasons of syntax (the possessive attaches to complete NPs; its
+following a word ending in -s (as for example in Abrams’), and also for
+reasons of syntax (the possessive attaches to complete NPs; its
 homograph, the contracted present-tense, third-person, singular form of
 the auxiliary, acts as the head of VP), possessives always need to be
 tokens of their own in pre-processed inputs to the ERG, e.g.
@@ -176,8 +180,8 @@ apostrophes in electronic texts, i.e. the 'typewriter' apostrophe
 (typically in variants (a) and (b) above), as well as the UniCode
 apostrophe (U+2019), mostly in variant (c). Seeing what we argued so
 far, the grammar should probably only support the normalized UniCode
-apostrophe, e.g. don’t, o’clock, or Browne’s, rather than don't,
-o'clock, and Browne's. As of July 2010, this is unfortunately not yet
+apostrophe, e.g. do n’t, o’clock, or Browne ’s, rather than do n't,
+o'clock, and Browne 's. As of July 2010, this is unfortunately not yet
 the case. For common contractions and the possessives, both variants are
 currently supported; however, for rare words containing apostrophes one
 or the other variant may be missing from the lexicon, e.g. a UniCode
