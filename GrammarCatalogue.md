@@ -17,7 +17,7 @@ Add metadata about your grammars here.
 | *Medium-sized linguistic grammars* |                                  |                                         |
 | La Grenouille                      | French                           | [JesseTseng](JesseTseng)                |
 |                                    | Mandarin                         |                                         |
-|                                    | Bulgarian                        | [PetyaOsenova](PetyaOsenova)            |
+| \[\#BURGER BURGER\]                | Bulgarian                        | [PetyaOsenova](PetyaOsenova)            |
 | wmb                                | Wambaya                          | [EmilyBender](EmilyBender)              |
 | HaG                                | Hausa                            | [BertholdCrysmann](BertholdCrysmann)    |
 | \[\#RRG RRG\]                      | Russian                          | [TaniaAvgustinova](TaniaAvgustinova)    |
