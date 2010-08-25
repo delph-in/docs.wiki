@@ -207,7 +207,7 @@ Add metadata about your grammars here.
 | website                      | <http://www.bultreebank.org/BURGER/index.html>            |
 | vcs                          | svn co <https://burger.opendfki.de/repos/trunk> burger    |
 | demo                         |                                                           |
-| documentation                | www.bultreebank.org/BURGER/BURGER3.pdf                    |
+| documentation                | <http://www.bultreebank.org/BURGER/BURGER3.pdf>           |
 | canonical citation           |                                                           |
 | license                      |                                                           |
 | grammar type                 | medium-sized grammar                                      |
