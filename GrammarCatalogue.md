@@ -195,6 +195,25 @@ Add metadata about your grammars here.
 | required external components | MYSTEM                               |
 | associated resources         | [SynTagRus](/SynTagRus)              |
 
+## BURGER
+
+[Anchor(BURGER)](/Anchor%28BURGER%29)
+
+|                              |                                                           |
+|------------------------------|-----------------------------------------------------------|
+| maintainer                   | [PetyaOsenova](PetyaOsenova)                              |
+| contributors                 | [DanFlickinger](DanFlickinger), [KirilSimov](/KirilSimov) |
+| latest release               | July 2010                                                 |
+| website                      | <http://www.bultreebank.org>                              |
+| vcs                          | svn co <https://burger.opendfki.de/repos/trunk> burger    |
+| demo                         |                                                           |
+| documentation                | www.bultreebank.org                                       |
+| canonical citation           |                                                           |
+| license                      |                                                           |
+| grammar type                 | medium-sized grammar                                      |
+| required external components |                                                           |
+| associated resources         |                                                           |
+
 ## Grammar Metadata Template
 
 [Anchor(YourAnchor)](/Anchor%28YourAnchor%29)
