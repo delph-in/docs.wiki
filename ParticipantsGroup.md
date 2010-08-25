@@ -133,6 +133,8 @@ access control.
 -   [StephanOepen](StephanOepen) (July 2 to July 6) D (allergic to
     seafood)
 
+-   [PetyaOsenova](PetyaOsenova)
+
 -   [LiljaOvrelid](/LiljaOvrelid)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
@@ -154,6 +156,8 @@ access control.
 -   [MelanieSiegel](/MelanieSiegel) (July 2-6), D
 
 -   [JoaoSilva](JoaoSilva) (July2-4)
+
+-   [KirilSimov](/KirilSimov)
 
 -   [GlennSlayden](GlennSlayden) (July 2-6) D+1
 
