@@ -204,10 +204,10 @@ Add metadata about your grammars here.
 | maintainer                   | [PetyaOsenova](PetyaOsenova)                              |
 | contributors                 | [DanFlickinger](DanFlickinger), [KirilSimov](/KirilSimov) |
 | latest release               | July 2010                                                 |
-| website                      | <http://www.bultreebank.org>                              |
+| website                      | <http://www.bultreebank.org/BURGER/index.html>            |
 | vcs                          | svn co <https://burger.opendfki.de/repos/trunk> burger    |
 | demo                         |                                                           |
-| documentation                | www.bultreebank.org                                       |
+| documentation                | www.bultreebank.org/BURGER/BURGER3.pdf                    |
 | canonical citation           |                                                           |
 | license                      |                                                           |
 | grammar type                 | medium-sized grammar                                      |
