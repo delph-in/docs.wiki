@@ -62,3 +62,9 @@ the University of Oslo, and we are grateful to the
 \[<http://www.usit.uio.no/suf/vd> Scientific Computation staff at UiO\],
 as well as to the \[<http://www.notur.no> Norwegian Metacenter for
 Computational Science\].
+
+# Related Projects
+
+Following is an attempt at listing related initiatives. In case you know
+of additional pointers that should be included, please email
+[StephanOepen](StephanOepen).
