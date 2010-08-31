@@ -205,7 +205,7 @@ Add metadata about your grammars here.
 | contributors                 | [DanFlickinger](DanFlickinger), [KirilSimov](/KirilSimov) |
 | latest release               | July 2010                                                 |
 | website                      | <http://www.bultreebank.org/BURGER/index.html>            |
-| vcs                          | svn co <https://burger.opendfki.de/repos/trunk> burger    |
+| vcs                          | svn co <http://svn.delph-in.net/bruger/trunk> burger      |
 | demo                         |                                                           |
 | documentation                | <http://www.bultreebank.org/BURGER/BURGER3.pdf>           |
 | canonical citation           |                                                           |
