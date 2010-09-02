@@ -161,20 +161,20 @@ Add metadata about your grammars here.
 
 [Anchor(SRG)](/Anchor%28SRG%29)
 
-|                              |                                              |
-|------------------------------|----------------------------------------------|
-| maintainer                   | [MontserratMarimon](/MontserratMarimon)      |
-| contributors                 | [NúriaBel](/N%C3%BAriaBel)                   |
-| latest release               |                                              |
-| website                      |                                              |
-| vcs                          | svn co <http://svn.emmtee.net/trunk/upf/srg> |
-| demo                         | <http://srg.delph-in.net>                    |
-| documentation                |                                              |
-| canonical citation           | Marimon, 2010                                |
-| license                      | LGPL-LR                                      |
-| grammar type                 | resource grammar                             |
-| required external components | [FreeLing](/FreeLing)                        |
-| associated resources         | parse ranking model, Tibidabo treebank       |
+|                              |                                                                                                             |
+|------------------------------|-------------------------------------------------------------------------------------------------------------|
+| maintainer                   | [MontserratMarimon](/MontserratMarimon)                                                                     |
+| contributors                 | [NúriaBel](/N%C3%BAriaBel)                                                                                  |
+| latest release               |                                                                                                             |
+| website                      |                                                                                                             |
+| vcs                          | svn co <http://svn.emmtee.net/trunk/upf/srg>                                                                |
+| demo                         | <http://srg.delph-in.net>                                                                                   |
+| documentation                |                                                                                                             |
+| canonical citation           | Marimon, 2010 "The Spanih Resource Grammar", In European Language Resources Association, ISBN 2-9517408-4-0 |
+| license                      | LGPL-LR                                                                                                     |
+| grammar type                 | resource grammar                                                                                            |
+| required external components | [FreeLing](/FreeLing)                                                                                       |
+| associated resources         | parse ranking model, Tibidabo treebank                                                                      |
 
 ## Russian Resource Grammar
 
