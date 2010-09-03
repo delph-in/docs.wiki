@@ -140,7 +140,14 @@ the VM6 section:
 A full export can be fairly memory-intense for highly ambiguous items,
 i.e. it is advisable to run the above in a suitable machine (with, say,
 two gbytes of RAM or above). Consult the export script for further
-configuration options.
+configuration options, and
+[ItsdbTreebanking/ItsdbExporting](ItsdbTreebanking_ItsdbExporting) for
+various possible formats.
+
+For example, to export triples from only the first parse of a
+non-treebanked profile:
+
+    ./export --binary  --condition "result-id=0" --format triples PROFILE
 
 # Bibliography
 
