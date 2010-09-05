@@ -14,7 +14,32 @@ able to do the following:
     hoped to support efficient DAG unification;
 -   Display feature structures in a embryonic style inspired by LUI.
 
-\[<http://www.computational-semantics.com/webshare/20100613-demo.png>\]
+One research goal is to investigate the efficiency--under the intensive
+demands that are characteristic of unification grammars--of a
+"feature-centric TFS representation".
+
+While research attention since Pereira (1985) has focused on reducing
+the "number" of DAG copy operations, this work seeks to reduce the cost
+of the copy operation itself. Capitalizing on the observations that, in
+DELPH-IN grammars:
+
+-   the type hierarchy is fixed, and
+-   a feature can only be introduced at one place in the type hierarchy,
+
+this approach stores every edge in a hash list associated with its
+originating feature, so a particular TFS instance actually has no
+centralized node manifestation. There is exactly one list for each such
+feature, and this list freely mixes edges from any type for which it is
+appropriate. Since these lists only expand their capacity periodically,
+and typically do not contract when edges are abandoned for later reuse,
+it is hoped that operating system memory penalties will be greatly
+reduced.
+
+Initial work with this model--belabored by extreme care in the
+considered application of C\# value types--has shown great promise for
+adequate performance of linguistic applications.
+
+\[<http://www.computational-semantics.com/webshare/20100905-demo.png>\]
 
 ## Abstract
 
