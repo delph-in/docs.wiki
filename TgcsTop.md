@@ -16,10 +16,10 @@ able to do the following:
 
 One research goal is to investigate the efficiency--under the intensive
 demands that are characteristic of unification grammars--of a
-"feature-centric TFS representation".
+***feature-centric TFS representation***.
 
 While research attention since Pereira (1985) has focused on reducing
-the "number" of DAG copy operations, this work seeks to reduce the cost
+the *number* of DAG copy operations, this work seeks to reduce the cost
 of the copy operation itself. Capitalizing on the observations that, in
 DELPH-IN grammars:
 
