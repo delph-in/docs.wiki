@@ -2,16 +2,17 @@
 
 A project to develop a system for processing DELPH-IN style TDL grammars
 within the .NET and Mono runtime environments. So far, the system is
-able to do the following:
+able to:
 
--   Robustly tokenize TDL and read in grammars, providing precise
-    indication of syntax errors;
+-   Robustly read, validate, and tokenize TDL grammars, providing
+    precise indication of syntax errors;
 -   Build the type system and efficiently calculate the greatest lower
     bound closure;
 -   Unify types to compute maximal inference for the authored type
     hierarchy;
 -   Load feature structures into an internal representation that is
     hoped to support efficient DAG unification;
+-   Unify authored coreference tags
 -   Display feature structures in a embryonic style inspired by LUI.
 
 One research goal is to investigate the efficiency--under the intensive
@@ -19,19 +20,19 @@ demands that are characteristic of unification grammars--of a
 ***feature-centric TFS representation***. While research attention since
 Pereira (1985) has focused on reducing the *number* of DAG copy
 operations, this work seeks to reduce the cost of the copy operation
-itself. Capitalizing on the observations that, in DELPH-IN grammars:
+*itself*. Capitalizing on the observations that, in DELPH-IN grammars:
 
 -   the type hierarchy is fixed, and
 -   a feature can only be introduced at one place in the type hierarchy,
 
 this approach stores every edge in a hash list associated with its
-originating feature, so a particular TFS instance actually has no
-centralized node manifestation. There is exactly one list for each such
+introducing feature, so a particular TFS instance actually has no
+centralized node manifestation. There is exactly one list for each
 feature, and this list freely mixes edges from any type for which the
 feature is appropriate. Since these lists only expand their capacity
 periodically, and typically do not contract when edges are abandoned for
-later reuse, it is hoped that operating system memory penalties will be
-greatly reduced.
+later reuse, it is hoped that operating system allocationpenalties will
+be greatly reduced.
 
 Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
