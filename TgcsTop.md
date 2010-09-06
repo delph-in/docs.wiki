@@ -31,7 +31,7 @@ centralized node manifestation. There is exactly one list for each
 feature, and this list freely mixes edges from any type for which the
 feature is appropriate. Since these lists only expand their capacity
 periodically, and typically do not contract when edges are abandoned for
-later reuse, it is hoped that operating system allocationpenalties will
+later reuse, it is hoped that operating system allocation penalties will
 be greatly reduced.
 
 Initial work with this model--belabored by extreme care in the
