@@ -28,7 +28,7 @@ operations, this work seeks to reduce the cost of the copy operation
 this approach stores every edge in a hash list associated with its
 introducing feature, so a particular TFS instance actually has no
 centralized node manifestation. There is exactly one list for each
-feature, and this list freely mixes edges from any type for which the
+feature, and this list freely mixes edges from any TFS for which the
 feature is appropriate. Since these lists only expand their capacity
 periodically, and typically do not contract when edges are abandoned for
 later reuse, it is hoped that operating system allocation penalties will
