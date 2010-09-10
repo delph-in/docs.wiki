@@ -18,7 +18,7 @@ The procedure requires three tools:
 -   [DelphinTools](DelphinTools).
 
 The installation of the CMU Toolkit may conflict with Logon, so you may
-need to comment out the Logon settings in the .bashrc temporarily file
+need to comment out the Logon settings in the .bashrc file temporarily
 while the installation is going on.
 
 # Exporting MRS triples from Logon
