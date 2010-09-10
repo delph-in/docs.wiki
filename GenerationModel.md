@@ -23,18 +23,23 @@ while the installation is going on.
 
 # Exporting trigrams from Logon
 
-    TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
-    export PATH=$LOGONROOT/lingo/lkb/src/tsdb/home:$PATH
+    $ TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
+    $ export PATH=$LOGONROOT/lingo/lkb/src/tsdb/home:$PATH
 
 ## Creating the profiles
 
 This step is needed if you do not have a profile. It shows how you can
 get a profile from the object sentences of a bilingual corpus file. (See
-also [DelphinTools](DelphinTools).)
+also [DelphinTools](DelphinTools).) The first command below creates a
+new version of the bilingual corpus, where the object language comes
+first. The second command parses the sentences in the object language
+and stores the MRSs in 'bitxt.'
 
-    logon_do --bitext PATH/TO/BILINGUAL/CORPUS/FILE $TSDBHOME/bitxt
-    logon_do --count 2 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
+    $ logon_do --bitext PATH/TO/BILINGUAL/CORPUS/FILE $TSDBHOME/bitxt
+    $ logon_do --count 2 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
 
 ## Exporting triples from the profiles
 
-    $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
+This command extracts triples from the profile created above.
+
+    $ $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
