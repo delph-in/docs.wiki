@@ -54,7 +54,7 @@ model, and his comments are given below. (I
 
 ## Removing formatting
 
-First we remove all formating inserted by the export code (to get only
+First we remove all formatting inserted by the export code (to get only
 the tuples) and cat everything to a single file. Note that, in the pipe
 below, the script from the SMT\_[QuickRun](/QuickRun) package only
 inserts the "context cues" used by the CMU SLM toolkit, ie. the sentence
