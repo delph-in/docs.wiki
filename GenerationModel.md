@@ -1,10 +1,9 @@
 # Status
 
-This page is under development. Its objective is to show how a trigram
-model for generation ranking can be built. The first part is overlapping
-with [DelphinTools](DelphinTools) and [RedwoodsTop](RedwoodsTop), and
-the second part describes a procedure made by
-[ErikVelldal](ErikVelldal).
+This page is under development. It shows how a trigram model for
+generation ranking can be built. The first part is overlapping with
+[DelphinTools](DelphinTools) and [RedwoodsTop](RedwoodsTop), and the
+second part describes a procedure made by [ErikVelldal](ErikVelldal).
 
 # Preliminaries
 
