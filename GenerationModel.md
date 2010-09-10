@@ -1,11 +1,10 @@
-# Status
+# Objective
 
-This page is under development. It shows how a trigram model for
-generation ranking can be built. The first part shows how profiles with
-MRSs can be built and how MRS triples can be exported. It overlaps with
-[DelphinTools](DelphinTools) and [RedwoodsTop](RedwoodsTop). The second
-part shows a procedure for creating an MRS trigram model, made by
-[ErikVelldal](ErikVelldal).
+This page shows how a trigram model for generation ranking can be built.
+The first part shows how profiles with MRSs can be built and how MRS
+triples can be exported. It overlaps with [DelphinTools](DelphinTools)
+and [RedwoodsTop](RedwoodsTop). The second part shows a procedure for
+creating an MRS trigram model, made by [ErikVelldal](ErikVelldal).
 
 # Preliminaries
 
@@ -22,7 +21,7 @@ The installation of the CMU Toolkit may conflict with Logon, so you may
 need to comment out the Logon settings in the .bashrc file temporarily
 while the installation is going on.
 
-# Exporting MRS triples from Logon
+# 1. Exporting MRS triples from Logon
 
 First, set a variable and a path:
 
@@ -48,7 +47,7 @@ created above. (See [RedwoodsTop](RedwoodsTop).)
 
     $ $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
 
-# Creating the generation model
+# 2. Creating the generation model
 
 This is [ErikVelldal](ErikVelldal)'s procedure for creating a generation
 model, and his comments are given below. (I
