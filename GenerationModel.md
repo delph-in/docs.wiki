@@ -35,10 +35,10 @@ get a profile from the object sentences of a bilingual corpus file. (See
 also [DelphinTools](DelphinTools).) The first command below creates a
 new version of the bilingual corpus, where the object language comes
 first. The second command parses the sentences in the object language
-and stores the MRSs in 'bitxt.'
+and stores the MRSs (of the five top ranked parses) in 'bitxt.'
 
     $ logon_do --bitext PATH/TO/BILINGUAL/CORPUS/FILE $TSDBHOME/bitxt
-    $ logon_do --count 2 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
+    $ logon_do --count 5 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
 
 ## Exporting triples from the profiles
 
