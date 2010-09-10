@@ -59,7 +59,7 @@ below, the script from the SMT\_[QuickRun](/QuickRun) package only
 inserts the "context cues" used by the CMU SLM toolkit, ie. the sentence
 boundaries &lt;s&gt; and &lt;/s&gt;.
 
-    $ export PATH=~/logon/petterha/tools/SMT_QuickRun1.2/bin:$PATH
+    $ export PATH=/PATH/TO/SMT_QUICKRUN/bin:$PATH
     $ find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
 
 ## Context cues
@@ -67,7 +67,7 @@ boundaries &lt;s&gt; and &lt;/s&gt;.
 Produce a file holding the context cues, to be referenced by the CMU
 toolkit.
 
-    export PATH=~/logon/petterha/tools/CMU-Cam_Toolkit_v2/bin:$PATH
+    export PATH=/PATH/TO/CMU_TOOLKIT/bin:$PATH
     echo "<s>" > ccs; echo "</s>" >> ccs
 
 ## Extract the vocabulary
