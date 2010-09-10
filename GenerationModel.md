@@ -42,7 +42,8 @@ and stores the MRSs in 'bitxt.'
 
 ## Exporting triples from the profiles
 
-This command extracts triples from the profile created above.
+This command extracts triples from the profile created above. (See
+[RedwoodsTop](RedwoodsTop).)
 
     $ $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
 
