@@ -48,8 +48,8 @@ This command extracts triples from the profile created above.
 
 # Creating the generation model
 
-This is [ErikVelldals](/ErikVelldals) procedure for creating a
-generation model, and his comments are given below. (I
+This is [ErikVelldal](ErikVelldal)'s procedure for creating a generation
+model, and his comments are given below. (I
 ([PetterHaugereid](PetterHaugereid)) have added a couple of paths.)
 
 ## Removing formatting
