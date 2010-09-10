@@ -3,8 +3,9 @@
 This page shows how a trigram model for generation ranking can be built.
 The first part shows how profiles with MRSs can be built and how MRS
 triples can be exported. It overlaps with [DelphinTools](DelphinTools)
-and [RedwoodsTop](RedwoodsTop). The second part shows a procedure for
-creating an MRS trigram model, made by [ErikVelldal](ErikVelldal).
+and [RedwoodsTop](RedwoodsTop). The second part shows
+[ErikVelldal](ErikVelldal)'s procedure for creating an MRS trigram
+model.
 
 # Preliminaries
 
