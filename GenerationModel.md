@@ -51,20 +51,29 @@ generation model, and his comments are given below. (I
 ([PetterHaugereid](PetterHaugereid)) have slightly modified the
 commands.)
 
-## 
+## Removing formatting
+
+First we remove all formating inserted by the export code (to get only
+the tuples) and cat everything to a single file. Note that, in the pipe
+below, the script from the SMT\_[QuickRun](/QuickRun) package only
+inserts the "context cues" used by the CMU SLM toolkit, ie. the sentence
+boundaries &lt;s&gt; and &lt;/s&gt;.
 
     $ export PATH=~/logon/petterha/tools/SMT_QuickRun1.2/bin:$PATH
     $ find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
 
-## 
+## Context cues
+
+Produce a file holding the context cues, to be referenced by the CMU
+toolkit.
 
     export PATH=~/logon/petterha/tools/CMU-Cam_Toolkit_v2/bin:$PATH
     echo "<s>" > ccs; echo "</s>" >> ccs
 
-## 
+## Extract the vocabulary
 
     zcat /tmp/mrstuples.gz | text2wfreq > mrs.wfreq; cat mrs.wfreq | wfreq2vocab -top 65535 > mrs.vocab
 
-## 
+## Train the model
 
     zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
