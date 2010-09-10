@@ -23,6 +23,8 @@ while the installation is going on.
 
 # Exporting MRS triples from Logon
 
+First, set a variable and a path:
+
     $ TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
     $ export PATH=$LOGONROOT/lingo/lkb/src/tsdb/home:$PATH
 
