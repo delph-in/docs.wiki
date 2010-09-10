@@ -21,7 +21,7 @@ The installation of the CMU Toolkit may conflict with Logon, so you may
 need to comment out the Logon settings in the .bashrc temporarily file
 while the installation is going on.
 
-# Exporting trigrams from Logon
+# Exporting MRS triples from Logon
 
     $ TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
     $ export PATH=$LOGONROOT/lingo/lkb/src/tsdb/home:$PATH
