@@ -59,7 +59,9 @@ First we remove all formatting inserted by the export code (to get only
 the tuples) and cat everything to a single file. Note that, in the pipe
 below, the script from the SMT\_[QuickRun](/QuickRun) package only
 inserts the "context cues" used by the CMU SLM toolkit, ie. the sentence
-boundaries &lt;s&gt; and &lt;/s&gt;.
+boundaries &lt;s&gt; and &lt;/s&gt;. (Note also that the path to the
+extracted triples '$LOGONROOT/tmp/bitxt.omrs/' may differ if you did not
+follow the procedure above.)
 
     $ export PATH=/PATH/TO/SMT_QUICKRUN/bin:$PATH
     $ find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
