@@ -66,13 +66,13 @@ boundaries &lt;s&gt; and &lt;/s&gt;.
 Produce a file holding the context cues, to be referenced by the CMU
 toolkit.
 
-    export PATH=/PATH/TO/CMU_TOOLKIT/bin:$PATH
-    echo "<s>" > ccs; echo "</s>" >> ccs
+    $ export PATH=/PATH/TO/CMU_TOOLKIT/bin:$PATH
+    $ echo "<s>" > ccs; echo "</s>" >> ccs
 
 ## Extract the vocabulary
 
-    zcat /tmp/mrstuples.gz | text2wfreq > mrs.wfreq; cat mrs.wfreq | wfreq2vocab -top 65535 > mrs.vocab
+    $ zcat /tmp/mrstuples.gz | text2wfreq > mrs.wfreq; cat mrs.wfreq | wfreq2vocab -top 65535 > mrs.vocab
 
 ## Train the model
 
-    zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
+    $ zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
