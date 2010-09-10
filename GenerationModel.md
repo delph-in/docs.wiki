@@ -42,8 +42,8 @@ and stores the MRSs (of the five top ranked parses) in 'bitxt.'
 
 ## Exporting triples from the profiles
 
-This command extracts triples from the profile created above. (See
-[RedwoodsTop](RedwoodsTop).)
+This command extracts triples from the top ranked MRSs of the profile
+created above. (See [RedwoodsTop](RedwoodsTop).)
 
     $ $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
 
@@ -53,7 +53,7 @@ This is [ErikVelldal](ErikVelldal)'s procedure for creating a generation
 model, and his comments are given below. (I
 ([PetterHaugereid](PetterHaugereid)) have added a couple of paths.)
 
-## Removing formatting
+## Remove formatting
 
 First we remove all formatting inserted by the export code (to get only
 the tuples) and cat everything to a single file. Note that, in the pipe
@@ -64,7 +64,7 @@ boundaries &lt;s&gt; and &lt;/s&gt;.
     $ export PATH=/PATH/TO/SMT_QUICKRUN/bin:$PATH
     $ find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
 
-## Context cues
+## Produce context cues
 
 Produce a file holding the context cues, to be referenced by the CMU
 toolkit.
