@@ -1,10 +1,10 @@
 # Status
 
 This page is under development. Its objective is to show how a trigram
-model for generation ranking can be built. The first part is partly
-overlapping with [DelphinTools](DelphinTools) and
-[RedwoodsTop](RedwoodsTop), and the second part describes a procedure
-made by [ErikVelldal](ErikVelldal).
+model for generation ranking can be built. The first part is overlapping
+with [DelphinTools](DelphinTools) and [RedwoodsTop](RedwoodsTop), and
+the second part describes a procedure made by
+[ErikVelldal](ErikVelldal).
 
 # Preliminaries
 
@@ -43,3 +43,28 @@ and stores the MRSs in 'bitxt.'
 This command extracts triples from the profile created above.
 
     $ $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
+
+# Creating the generation model
+
+This is [ErikVelldals](/ErikVelldals) procedure for creating a
+generation model, and his comments are given below. (I
+([PetterHaugereid](PetterHaugereid)) have slightly modified the
+commands.)
+
+## 
+
+    $ export PATH=~/logon/petterha/tools/SMT_QuickRun1.2/bin:$PATH
+    $ find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
+
+## 
+
+    export PATH=~/logon/petterha/tools/CMU-Cam_Toolkit_v2/bin:$PATH
+    echo "<s>" > ccs; echo "</s>" >> ccs
+
+## 
+
+    zcat /tmp/mrstuples.gz | text2wfreq > mrs.wfreq; cat mrs.wfreq | wfreq2vocab -top 65535 > mrs.vocab
+
+## 
+
+    zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
