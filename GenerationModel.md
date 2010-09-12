@@ -26,8 +26,8 @@ while the installation is going on.
 
 First, set a variable and a path:
 
-    $ TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
-    $ export PATH=$LOGONROOT/lingo/lkb/src/tsdb/home:$PATH
+    TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
+    export PATH=$LOGONROOT/lingo/lkb/src/tsdb/home:$PATH
 
 ## Creating the profiles
 
@@ -38,15 +38,15 @@ new version of the bilingual corpus, where the object language comes
 first. The second command parses the sentences in the object language
 and stores the MRSs (of the five top ranked parses) in 'bitxt.'
 
-    $ logon_do --bitext PATH/TO/BILINGUAL/CORPUS/FILE $TSDBHOME/bitxt
-    $ logon_do --count 5 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
+    logon_do --bitext PATH/TO/BILINGUAL/CORPUS/FILE $TSDBHOME/bitxt
+    logon_do --count 5 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
 
 ## Exporting triples from the profiles
 
 This command extracts triples from the top ranked MRSs of the profile
 created above. (See [RedwoodsTop](RedwoodsTop).)
 
-    $ $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
+    $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
 
 # 2. Creating the generation model
 
@@ -64,23 +64,23 @@ boundaries &lt;s&gt; and &lt;/s&gt;. (Note also that the path to the
 extracted triples '$LOGONROOT/tmp/bitxt.omrs/' may differ if you did not
 follow the procedure above.)
 
-    $ export PATH=/PATH/TO/SMT_QUICKRUN/bin:$PATH
-    $ find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
+    export PATH=/PATH/TO/SMT_QUICKRUN/bin:$PATH
+    find $LOGONROOT/tmp/bitxt.omrs/ -name *.gz | xargs zcat | awk '!/(^[\;\{\}\[]|^[[:space:]]*$)/' | add_sent_marks.prl | gzip > /tmp/mrstuples.gz
 
 ## Produce context cues
 
 Produce a file holding the context cues, to be referenced by the CMU
 toolkit.
 
-    $ export PATH=/PATH/TO/CMU_TOOLKIT/bin:$PATH
-    $ echo "<s>" > ccs; echo "</s>" >> ccs
+    export PATH=/PATH/TO/CMU_TOOLKIT/bin:$PATH
+    echo "<s>" > ccs; echo "</s>" >> ccs
 
 ## Extract the vocabulary
 
-    $ zcat /tmp/mrstuples.gz | text2wfreq > mrs.wfreq; cat mrs.wfreq | wfreq2vocab -top 65535 > mrs.vocab
+    zcat /tmp/mrstuples.gz | text2wfreq > mrs.wfreq; cat mrs.wfreq | wfreq2vocab -top 65535 > mrs.vocab
 
 ## Train the model
 
-    $ zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
+    zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
 
 The MRS trigram model is written into the file 'mrs.binlm.'
