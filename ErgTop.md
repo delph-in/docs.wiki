@@ -13,3 +13,5 @@ specifications needed for application development.
 types linked to treebank examples\]
 
 \[wiki:[ErgRules](ErgRules) Syntactic and lexical rules\]
+
+\[wiki:[ErgTokenization](ErgTokenization) Tokenization desiderata\]
