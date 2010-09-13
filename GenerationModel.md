@@ -1,6 +1,6 @@
 # Objective
 
-This page shows how a trigram model for generation ranking can be built.
+This page shows how a trigram model for transfer ranking can be built.
 The first part shows how profiles with MRSs can be built and how MRS
 triples can be exported. It overlaps with [DelphinTools](DelphinTools)
 and [RedwoodsTop](RedwoodsTop). The second part shows
@@ -48,9 +48,9 @@ created above. (See [RedwoodsTop](RedwoodsTop).)
 
     $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
 
-# 2. Creating the generation model
+# 2. Creating the transfer model
 
-This is [ErikVelldal](ErikVelldal)'s procedure for creating a generation
+This is [ErikVelldal](ErikVelldal)'s procedure for creating a transfer
 model, and his comments are given below. (I
 ([PetterHaugereid](PetterHaugereid)) have added a couple of paths.)
 
