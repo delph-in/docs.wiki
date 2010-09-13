@@ -7,6 +7,8 @@ and [RedwoodsTop](RedwoodsTop). The second part shows
 [ErikVelldal](ErikVelldal)'s procedure for creating an MRS trigram
 model.
 
+[TableOfContents](/TableOfContents)
+
 # Preliminaries
 
 The procedure requires three tools:
@@ -22,7 +24,7 @@ The installation of the CMU Toolkit may conflict with Logon, so you may
 need to comment out the Logon settings in the .bashrc file temporarily
 while the installation is going on.
 
-# 1. Exporting MRS triples from Logon
+# Exporting MRS triples from Logon
 
 First, set a variable and a path:
 
@@ -33,10 +35,11 @@ First, set a variable and a path:
 
 This step is needed if you do not have a profile. It shows how you can
 get a profile from the object sentences of a bilingual corpus file. (See
-also [DelphinTools](DelphinTools).) The first command below creates a
-new version of the bilingual corpus, where the object language comes
-first. The second command parses the sentences in the object language
-and stores the MRSs (of the five top ranked parses) in 'bitxt.'
+also [DelphinTools](DelphinTools).) Note that there are various other
+ways to do this. The first command below creates a new version of the
+bilingual corpus, where the object language comes first. The second
+command parses the sentences in the object language and stores the MRSs
+(of the five top ranked parses) in 'bitxt.'
 
     logon_do --bitext PATH/TO/BILINGUAL/CORPUS/FILE $TSDBHOME/bitxt
     logon_do --count 5 --limit 5 --grammar jaen --task omrs $TSDBHOME/bitxt
@@ -48,7 +51,7 @@ created above. (See [RedwoodsTop](RedwoodsTop).)
 
     $TSDBHOME/export --binary  --condition "result-id=0" --format triples bitxt/omrs
 
-# 2. Creating the transfer model
+# Creating the transfer model
 
 This is [ErikVelldal](ErikVelldal)'s procedure for creating a transfer
 model, and his comments are given below. (I
@@ -84,3 +87,14 @@ toolkit.
     zcat /tmp/mrstuples.gz | text2idngram -temp /tmp/ -n 3 -vocab mrs.vocab > mrs.idngram; idngram2lm -idngram mrs.idngram -n 3 -vocab mrs.vocab -binary mrs.binlm -calc_mem -context ccs -witten_bell
 
 The MRS trigram model is written into the file 'mrs.binlm.'
+
+# Loading the transfer model
+
+The transfer model is loaded in an MT system's lkb/mt.lsp.
+
+For example, if the transfer model is in the same directory:
+
+    (setf *transfer-tm*
+     (namestring (make-pathname
+                  :directory (this-directory)
+                  :name "mrs.binlm")))
