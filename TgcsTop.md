@@ -38,7 +38,15 @@ Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
-\[<http://www.computational-semantics.com/webshare/20100905-demo.png>\]
+2010-09-12 update:
+
+-   Rewrote placeholder "Windows Forms" client application with
+    longer-term WPF client
+-   This was the easiest way to get scroll bars for viewing large TFSs
+-   Redesigned the way coreferences are persisted, plus much additional
+    internal reworking
+
+\[<http://www.computational-semantics.com/webshare/20100912-demo.png>\]
 
 ## Abstract
 
