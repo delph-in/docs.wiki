@@ -135,6 +135,8 @@ appropriate Apache configuration file. That could be
 
     -   link to some running Lexical Type Databases (like
         \[<http://wiki.delph-in.net/moin/JacyLexTypes> this\])
+
+    -   include the [FieldMappings](FieldMappings) page?
 -   index all rules not just lexical rules, and allow them to be looked
     up.
 -   warn if grammar version and treebank version differ
