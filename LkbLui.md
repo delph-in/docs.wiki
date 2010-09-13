@@ -186,3 +186,23 @@ Please add wishlist requests to [LuiWishlist](LuiWishlist).
     -   Show Hierarchy
     -   Show Generation Chart
     -   Parse Input Window
+
+# Trouble Shooting
+
+On Ubuntu 10.04, LUI currently will not run (2010-09) on a default
+install. The solution is to install nscd (the Network services Cache
+Daemon) and enable the hosts cache:
+
+    sudo apt-get install nscd
+
+open /etc/nscd.conf with your $EDITOR, find the following line:
+
+    # enable-cache hosts no
+
+Change "no" to "yes", save and exit the editor, then restart
+
+    sudo service nscd restart
+
+LUI should then run fine. Thanks to [StephanOepen](StephanOepen) for
+finding the fix at
+http://bugs.launchpad.net/ubuntu/+source/eglibc/+bug/574726
