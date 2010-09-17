@@ -36,7 +36,7 @@ access control.
 
 -   [JohnCarroll](JohnCarroll)
 
--   Sérgio Castro (July 2-4), D
+-   [SérgioCastro](/S%C3%A9rgioCastro) (July 2-4), D
 
 -   [AnnCopestake](AnnCopestake) (July 2-6)
 
@@ -45,6 +45,8 @@ access control.
 -   [PeterCorbett](/PeterCorbett)
 
 -   [BartCramer](BartCramer) (July 2-6)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
 
 -   [BertholdCrysmann](BertholdCrysmann) (July 5-10)
 
