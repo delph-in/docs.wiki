@@ -8,11 +8,10 @@ able to:
     precise indication of syntax errors;
 -   Build the type system and efficiently calculate the greatest lower
     bound closure;
--   Unify types to compute maximal inference for the authored type
-    hierarchy;
 -   Load feature structures into an internal representation that is
     hoped to support efficient DAG unification;
--   Unify authored coreference tags
+-   Unify types and constraints, properly handling coreferences; fully
+    expand the authored types/constraints;
 -   Display feature structures in a embryonic style inspired by LUI.
 
 One research goal is to investigate the efficiency--under the intensive
@@ -38,15 +37,7 @@ Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
-2010-09-12 update:
-
--   Rewrote placeholder "Windows Forms" client application with
-    longer-term WPF client
--   This was the easiest way to get scroll bars for viewing large TFSs
--   Redesigned the way coreferences are persisted, plus much additional
-    internal reworking
-
-\[<http://www.computational-semantics.com/webshare/20100912-demo.png>\]
+\[<http://www.computational-semantics.com/webshare/20100918.png>\]
 
 ## Abstract
 
