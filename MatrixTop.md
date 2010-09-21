@@ -54,6 +54,10 @@ information.
     \[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/WebHome>
     UW Treehouse wiki\] may be useful to those working with the Matrix.
 
+-   [VersionControlForGrammarDevelopment](VersionControlForGrammarDevelopment)
+    is a wiki page detailing how to use version control systems (e.g.
+    SVN, Mercurial) with a grammar.
+
 <!-- -->
 
 -   We have some examples in the short and sweet
