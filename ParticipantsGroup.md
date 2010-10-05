@@ -6,15 +6,15 @@ hence annotations to individual participants need to go on a separate
 line (and not be prefixed with an asterisk), so as to not interfere with
 access control.
 
--   [PeterAdolphs](PeterAdolphs) (July 2-6), DV
+-   [PeterAdolphs](PeterAdolphs)
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
--   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva) (July 3-10), D
+-   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
 -   [DarrenAppling](DarrenAppling)
 
--   [TaniaAvgustinova](TaniaAvgustinova) (July 2-5)
+-   [TaniaAvgustinova](TaniaAvgustinova)
 
 -   [TimBaldwin](TimBaldwin)
 
@@ -22,13 +22,13 @@ access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (July 2-10), D+3 (2 kids)
+-   [EmilyBender](EmilyBender)
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond) (July 2-10), D+2 (+1 adult, +1 kid)
+-   [FrancisBond](FrancisBond)
 
--   [AntonioBranco](AntonioBranco) (July2-4), D
+-   [AntonioBranco](AntonioBranco)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
@@ -36,19 +36,19 @@ access control.
 
 -   [JohnCarroll](JohnCarroll)
 
--   [SérgioCastro](/S%C3%A9rgioCastro) (July 2-4), D
+-   [SérgioCastro](/S%C3%A9rgioCastro)
 
--   [AnnCopestake](AnnCopestake) (July 2-6)
+-   [AnnCopestake](AnnCopestake)
 
--   [FranciscoCosta](FranciscoCosta) (July2-4)
+-   [FranciscoCosta](FranciscoCosta)
 
 -   [PeterCorbett](/PeterCorbett)
 
--   [BartCramer](BartCramer) (July 2-6)
+-   [BartCramer](BartCramer)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
--   [BertholdCrysmann](BertholdCrysmann) (July 5-10)
+-   [BertholdCrysmann](BertholdCrysmann)
 
 -   [ScottDrellishak](ScottDrellishak)
 
@@ -60,9 +60,9 @@ access control.
 
 -   [VaughanEveleigh](/VaughanEveleigh)
 
--   [DanFlickinger](DanFlickinger) (July 2-10)
+-   [DanFlickinger](DanFlickinger)
 
--   [AntskeFokkens](AntskeFokkens) (July 2-7), DV
+-   [AntskeFokkens](AntskeFokkens)
 
 -   [SanaeFujita](/SanaeFujita)
 
@@ -70,7 +70,7 @@ access control.
 
 -   [JeffGood](JeffGood)
 
--   [MichaelGoodman](MichaelGoodman) (July 2-10), D
+-   [MichaelGoodman](MichaelGoodman)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
@@ -82,17 +82,17 @@ access control.
 
 -   [FabiolaHenri](/FabiolaHenri)
 
--   [AurelieHerbelot](/AurelieHerbelot) (July 2-6), DV+1
+-   [AurelieHerbelot](/AurelieHerbelot)
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
 -   [MichaJellinghaus](/MichaJellinghaus)
 
--   [MartinKay](/MartinKay) (July 2-5)
+-   [MartinKay](/MartinKay)
 
--   [BerndKiefer](BerndKiefer) (July 2-5)
+-   [BerndKiefer](BerndKiefer)
 
--   [JongBokKim](JongBokKim) (July 2-10)
+-   [JongBokKim](JongBokKim)
 
 -   [TinaKluewer](/TinaKluewer)
 
@@ -100,9 +100,9 @@ access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni) (July 3-4), D
+-   [ValiaKordoni](ValiaKordoni)
 
--   [AlexLascarides](AlexLascarides) (not coming)
+-   [AlexLascarides](AlexLascarides)
 
 -   [FredericLaurens](/FredericLaurens)
 
@@ -114,7 +114,7 @@ access control.
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [MontserratMarimon](/MontserratMarimon) (July 2-6), D
+-   [MontserratMarimon](/MontserratMarimon)
 
 -   [DavidMartinez](/DavidMartinez)
 
@@ -132,8 +132,7 @@ access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen) (July 2 to July 6) D (allergic to
-    seafood)
+-   [StephanOepen](StephanOepen)
 
 -   [PetyaOsenova](PetyaOsenova)
 
@@ -143,7 +142,7 @@ access control.
 
 -   [WoodleyPackard](/WoodleyPackard)
 
--   [LauriePoulson](LauriePoulson) (July 2 to July 7)
+-   [LauriePoulson](LauriePoulson)
 
 -   [CjRupp](/CjRupp)
 
@@ -151,31 +150,31 @@ access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [UlrichSchaefer](UlrichSchaefer) (July 2 11:00 to July 6), D
+-   [UlrichSchaefer](UlrichSchaefer)
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
--   [MelanieSiegel](/MelanieSiegel) (July 2-6), D
+-   [MelanieSiegel](/MelanieSiegel)
 
--   [JoaoSilva](JoaoSilva) (July2-4)
+-   [JoaoSilva](JoaoSilva)
 
 -   [KirilSimov](/KirilSimov)
 
--   [GlennSlayden](GlennSlayden) (July 2-6) D+1
+-   [GlennSlayden](GlennSlayden)
 
 -   [SaraStymne](SaraStymne)
 
--   [SanghounSong](SanghounSong) (July 2-10)
+-   [SanghounSong](SanghounSong)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
--   [JesseTseng](JesseTseng) (July 3-10), D
+-   [JesseTseng](JesseTseng)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit) (July 2-4)
+-   [HansUszkoreit](HansUszkoreit)
 
 -   [ErikVelldal](ErikVelldal)
 
@@ -189,8 +188,8 @@ access control.
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
 
--   [FeiyuXu](FeiyuXu) (July 2-4)
+-   [FeiyuXu](FeiyuXu)
 
--   [GisleYtrestol](/GisleYtrestol) (July 2-6) D, +1
+-   [GisleYtrestol](/GisleYtrestol)
 
--   [YiZhang](YiZhang) (July 2-6), D
+-   [YiZhang](YiZhang)
