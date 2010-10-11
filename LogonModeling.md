@@ -228,3 +228,46 @@ lingo/lkb/src/tsdb/skeletons/english/logon/Index.lisp.
 A new virtual profile can be defined by creating the appropriate virtual
 file; in case it is to be used for the parameter grid search step, one
 also needs to create the corresponding \[incr tsdb()\] skeleton.
+
+# Generation model from non-treebanked underspecified MRSs
+
+This section shows a procedure for creating a generation model without a
+treebank for the items used for the model, and where the MRSs that are
+generated from are underspecified.
+
+## Creating a gold profile
+
+The following command parses the English Tanaka Corpus sentences in
+rtc006 and stores the 5 top ranked MRSs.
+
+    cd $LOGONROOT
+    . /parse --binary --erg+tnt/mrs --best 5 rtc006
+
+The profile is stored in
+\`$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-11/pet/',
+given that the version of the ERG is 1004, and that the date is October
+11, 2010. The next step is to make a gold profile from the parsed
+profile:
+
+    TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
+    export PATH=$TSDBHOME:$PATH
+    mkdir $TSDBHOME/gold/erg/rtc006/
+    cp $TSDBHOME/erg/1004/rtc006/10-10-11/pet/* $TSDBHOME/gold/erg/rtc006/.
+    python underspecify.py $TSDBHOME/gold/erg/rtc006/result
+
+The attachment:underspecify.py; script finds the top ranked MRSs in the
+\`result' file and under-specifies them with regard to person, number,
+gender, definiteness, and some location relations.
+
+## Creating a generation profile
+
+A generation profile is created with the following command:
+
+    ./generate --binary --update rtc006
+
+The generation profile is written into
+$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-11/lkb/'. The files preference'
+and \`tree' are given information about generated items that match the
+original item by executing the attachment:gentreebank.py; script:
+
+    python gentreebank.py $TSDBHOME/erg/1004/rtc006/10-10-11/lkb/result
