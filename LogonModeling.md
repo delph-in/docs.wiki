@@ -241,7 +241,7 @@ The following command parses the English Tanaka Corpus sentences in
 rtc006 and stores the 5 top ranked MRSs.
 
     cd $LOGONROOT
-    . /parse --binary --erg+tnt/mrs --best 5 rtc006
+    ./parse --binary --erg+tnt/mrs --best 5 rtc006
 
 The profile is stored in
 \`$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-11/pet/',
