@@ -244,20 +244,22 @@ rtc006 and stores the 5 top ranked MRSs.
     ./parse --binary --erg+tnt/mrs --best 5 rtc006
 
 The profile is stored in
-\`$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-11/pet/',
-given that the version of the ERG is 1004, and that the date is October
-11, 2010. The next step is to make a gold profile from the parsed
-profile:
+$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-10/pet/, given
+that the version of the ERG is 1004, and that the date is October 10,
+2010. The next step is to make a gold profile from the parsed profile:
 
     TSDBHOME=$LOGONROOT/lingo/lkb/src/tsdb/home
     export PATH=$TSDBHOME:$PATH
     mkdir $TSDBHOME/gold/erg/rtc006/
-    cp $TSDBHOME/erg/1004/rtc006/10-10-11/pet/* $TSDBHOME/gold/erg/rtc006/.
+    cp $TSDBHOME/erg/1004/rtc006/10-10-10/pet/* $TSDBHOME/gold/erg/rtc006/.
     python underspecify.py $TSDBHOME/gold/erg/rtc006/result
 
 The attachment:underspecify.py; script finds the top ranked MRSs in the
-\`result' file and under-specifies them with regard to person, number,
-gender, definiteness, and some location relations.
+result file and under-specifies them with regard to person, number,
+gender, definiteness, and some location relations. This is useful if the
+generation model is meant for generation with the [MtJaen](MtJaen)
+translation system since the output of the Jaen transfer grammar is
+often under-specified with regard to these features.
 
 ## Creating a generation profile
 
@@ -266,8 +268,49 @@ A generation profile is created with the following command:
     ./generate --binary --update rtc006
 
 The generation profile is written into
-$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-11/lkb/'. The files preference'
-and \`tree' are given information about generated items that match the
-original item by executing the attachment:gentreebank.py; script:
+$LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-10/lkb/. The
+files preference and tree are given information about generated items
+that match the original item by executing the attachment:gentreebank.py;
+script:
 
-    python gentreebank.py $TSDBHOME/erg/1004/rtc006/10-10-11/lkb/result
+    python gentreebank.py $TSDBHOME/erg/1004/rtc006/10-10-10/lkb/result
+
+## Training the generation model
+
+A generation model based on the rtc006 generation profile produced above
+can be trained as follows:
+
+1\. Modify the fc.g.lisp file in the $LOGONHOME/lingo/redwoods directory
+so that it operates on your generation profile.
+
+    (operate-on-profiles '("erg/1004/rtc006/10-10-10/lkb/"))
+
+2\. Modify the dot.tsdbrc file in the same directory so that the line
+
+      (tsdb :home (format nil "~a/lingo/redwoods/tsdb/home" root))
+
+becomes
+
+      (tsdb :home (format nil "~a/lingo/lkb/src/tsdb/home" root))
+
+3\. Modify the load file in the same directory. The line
+
+      echo "(lkb:read-script-file-aux \"${REDWOODS}/erg/lkb/script\")";
+
+should be
+
+      echo "(lkb:read-script-file-aux \"${LOGONROOT}/lingo/erg/lkb/script\")";
+
+4\. Do feature caching:
+
+    cd $LOGONROOT/lingo/redwoods
+    ./load --binary fc.g.lisp
+
+5\. Modify the train.g.lisp script in the redwoods directory so that it
+uses your generation profile for the training:
+
+    (train "erg/1004/rtc006/10-10-10/lkb" "erg/1004/mrs/10-10-10/lkb/rtc006.g.mem" :fcp nil)
+
+6\. Train the model:
+
+    ./load --binary train.g.lisp
