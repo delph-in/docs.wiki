@@ -47,7 +47,7 @@ map\]
 
 ## Previous and Future Meetings
 
--   2011 7th Summit: Seattle
+-   2011 7th Summit: \[wiki:[SuquamishTop](SuquamishTop) Seattle\]
 
 -   2010 6th Summit: Paris (co-located with HPSG)
 
