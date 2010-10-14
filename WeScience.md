@@ -74,7 +74,7 @@ revision management system. A command like:
       svn co http://svn.emmtee.net/trunk/uio/wescience wescience
 
 will retrieve the latest development version (i.e. revision 0.3, as of
-early 2019) and create a new subdirectory wescience/. This directory
+early 2009) and create a new subdirectory wescience/. This directory
 will contain both the raw, un-processed \[<http://en.wikipedia.org>
 Wikipedia\] articles (in the raw/ sub-directory) and the actual
 WeScience Corpus, in the format described above (in the txt/
