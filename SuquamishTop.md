@@ -2,7 +2,9 @@ The 2011 DELPH-IN Summit will take place June 25-29 at the
 \[<http://www.clearwatercasino.com/accommodations/amenities.html>
 Clearwater Resort\] (and Casino) in Suquamish, WA, near Seattle. This is
 immediately following \[<http://www.acl2011.org/> ACL 2011\], in
-Portland, OR.
+Portland, OR. This Summit will be also mostly before, but slightly
+conflicting with \[<http://www.icml-2011.org/> ICML 2011\] in Bellevue,
+WA.
 
 ## Venue
 
