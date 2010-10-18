@@ -36,15 +36,15 @@ something objectively measurable)
 
 francis: canonical.bib for automating citation extraction
 
-stefan: this database (and scripts) should be in a repository so we have
-versions
+stephan: this database (and scripts) should be in a repository so we
+have versions
 
 emily volunteers francis for making script to extract features
 
 laurie: MRS test suite is too small to cover phenomena featured in some
 languages
 
-stefan: a phenomena wiki?
+stephan: a phenomena wiki?
 
 laurie: is there any benefits for grammar developers to do this?
 
@@ -58,7 +58,7 @@ phenomena listed
 
 ??: but with english how to illustrate? a paragraph of explanation?
 
-stefan: running out of time, but main point is we need a repository of
+stephan: running out of time, but main point is we need a repository of
 phenomena, or find one that exists
 
 francis: how many phenomena might exist?
