@@ -1,7 +1,5 @@
 ===Grammar Catalogue===
 
-(for now just pasting notes. later I will format them)
-
 currently we have summary pages: eg. [ErgTop](ErgTop)
 
 hands raised for ppl wanting more Top pages (or similar), similar number
