@@ -12,7 +12,7 @@ able to:
     hoped to support efficient DAG unification;
 -   Unify types and constraints, properly handling coreferences; fully
     expand the authored types/constraints;
--   Display feature structures in a embryonic style inspired by LUI.
+-   Display feature structures in a style inspired by LUI.
 
 One research goal is to investigate the efficiency--under the intensive
 demands that are characteristic of unification grammars--of a
@@ -37,7 +37,7 @@ Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
-\[<http://www.computational-semantics.com/webshare/20100918.png>\]
+\[<http://www.computational-semantics.com/webshare/20101019.png>\]
 
 ## Abstract
 
