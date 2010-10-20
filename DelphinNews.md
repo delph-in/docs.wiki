@@ -1,5 +1,8 @@
+-   **JUN-11** The \[wiki:[SuquamishTop](SuquamishTop) Seventh Annual
+    DELPH-IN Meeting\] will be held in Suquamish, WA, near Seattle.
+
 -   **JUL-10** The \[wiki:[ParisTop](ParisTop) Sixth Annual DELPH-IN
-    Meeting\] will be held in Paris, France.
+    Meeting\] was held in Paris, France.
 
 -   **JUL-09** The \[wiki:[BarcelonaTop](BarcelonaTop) Fifth Annual
     DELPH-IN Meeting\] was held in Barcelona, Spain.
