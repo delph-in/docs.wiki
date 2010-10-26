@@ -55,8 +55,8 @@ of XML-RPC data types, *integer* in the following corresponds to
 -   **grammar.instantiate-rule** ( integer *chart*, string *entity* ) →
     integer
 
-    Instantiates the grammar rule name *entity* and stores a new edge in
-    *chart*.
+    Instantiates the grammar rule named *entity* and stores a new edge
+    in *chart*.
 
 -   **chart.combine** ( integer *chart*, integer *mother*, integer
     *child*, integer *index* ) → integer
