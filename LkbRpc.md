@@ -36,15 +36,14 @@ Following is a semi-formal summary of the available interface. In terms
 of XML-RPC data types, *integer* in the following corresponds to
 &lt;I4&gt; and *string* to &lt;STRING&gt;.
 
--   **chart.create** → integer
+Many of the interface functions either create or operate on so-called
+*chart edges*, essentially a representation of a tree fragment, where
+the daughters (if any), in turn, are represented as edges.
 
-    Many of the interface functions either create or operate on
-    so-called *chart edges*, essentially a representation of a tree
-    fragment, where the daughters (if any), in turn, are represented as
-    edges. This function creates a new *chart* object, which can
-    subsequently serve as the (per-client) storage for chart edges.
-    Return values greater than zero indicate success (and constitute
-    valid chart handles for subsequent calls).
+-   **chart.create** → integer This function creates a new chart object,
+    which can subsequently serve as the (per-client) storage for chart
+    edges. Return values greater than zero indicate success (and
+    constitute valid chart handles for subsequent calls).
 
 -   **grammar.instantiate-lexical-entry** ( integer *chart*, string
     *surface*, string *entity* ) → integer
