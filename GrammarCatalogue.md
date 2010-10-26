@@ -195,6 +195,21 @@ Add metadata about your grammars here.
 | required external components | MYSTEM                               |
 | associated resources         | [SynTagRus](/SynTagRus)              |
 
+## Mandarin Grammar
+
+|                    |                                                           |
+|--------------------|-----------------------------------------------------------|
+| maintainer         |                                                           |
+| contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger) |
+| latest release     | ??                                                        |
+| website            | none yet                                                  |
+| vcs                | svn://lemur.ling.washington.edu/shared/mandarin           |
+| demo               | none yet                                                  |
+| documentation      | none yet                                                  |
+| canonical citation |                                                           |
+| license            |                                                           |
+| grammar type       | experimental                                              |
+
 ## BURGER
 
 [Anchor(BURGER)](/Anchor%28BURGER%29)
