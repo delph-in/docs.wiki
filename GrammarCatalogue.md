@@ -201,7 +201,7 @@ Add metadata about your grammars here.
 |--------------------|-----------------------------------------------------------|
 | maintainer         |                                                           |
 | contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger) |
-| latest release     | ??                                                        |
+| latest release     | Oct 2009                                                  |
 | website            | none yet                                                  |
 | vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin    |
 | demo               | none yet                                                  |
