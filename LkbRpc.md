@@ -27,8 +27,8 @@ invoked; this process can take several minutes to complete.
 The LKB XML-RPC server will bind to the custom port specified when
 initializing the server (4013 in the above examples) and does not use a
 server-specific prefix in request URLs. Hence, assuming the above
-example, XML-RPC requests should be directed to http://localhost:4013
-(or the actual machine name, rather than localhost).
+example, XML-RPC requests should be directed to http://localhost:4013/
+(or maybe the actual machine name, rather than using localhost).
 
 # Interface Functions
 
