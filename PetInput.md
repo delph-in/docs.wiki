@@ -426,7 +426,7 @@ information about the flow of information between the token-level and
 grammar-internal sign universes is now encoded as part of the grammar
 proper (i.e. its feature structures for lexical entries and rules),
 complete information about the derivation is recorded in [itsdb](/itsdb)
-profiles (please see the [ItsdbDerivation](/ItsdbDerivation) page for
+profiles (please see the [ItsdbDerivations](ItsdbDerivations) page for
 background). Specifically, the extended derivation format includes the
 feature structures of input tokens as the leafs of the derivation tree,
 such that re-building that derivation (deterministically re-applying all
