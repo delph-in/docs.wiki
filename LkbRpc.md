@@ -73,3 +73,7 @@ of XML-RPC data types, *integer* in the following corresponds to
     recorded there. Upon successful completion (indicated by a zero
     return value), *chart* is no longer a valid handle, nor are any edge
     handles contained in chart.
+
+As I confirmed the above actually work with a practical example, I
+realize one extra function will be needed to compare an edge in the
+chart to a root node (aka start symbol) of the grammar.
