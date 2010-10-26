@@ -6,11 +6,35 @@ so-called LOGON tree (see the [LogonTop](LogonTop) page for background)
 and limited to quite a small number of functions, viz. those needed to
 enable an on-going PhD project on incremental parsing.
 
+# Server Initialization
+
+Before going into server mode, the LKB and [itsdb](/itsdb) code needs to
+be loaded, as well as the grammar to be used (e.g. the ERG). Assuming a
+functional and complete LOGON system, the following will start the
+XML-RPC server on port 4013:
+
+      (lkb::rpc-initialize :port 4013)
+
+A convenient short-hand to do all of the above from the command line is
+available in the LOGON tree, e.g.
+
+      $LOGONROOT/lingo/lkb/server --erg --rpc 4013
+
+Note that this script will also initialize a generation server, which
+requires compiling a set of indices for the grammar the first time it is
+invoked; this process can take several minutes to complete.
+
+The LKB XML-RPC server will bind to the custom port specified when
+initializing the server (4013 in the above examples) and does not use a
+server-specific prefix in request URLs. Hence, assuming the above
+example, XML-RPC requests should be directed to http://localhost:4013
+(or the actual machine name, rather than localhost).
+
 # Interface Functions
 
-Following is a semi-formal summary of the available XML-RPC interface.
-In terms of data types, *integer* corresponds to &lt;I4&gt; and *string*
-to &lt;STRING&gt;.
+Following is a semi-formal summary of the available interface. In terms
+of XML-RPC data types, *integer* in the following corresponds to
+&lt;I4&gt; and *string* to &lt;STRING&gt;.
 
 -   **chart.create** → integer
 
