@@ -203,7 +203,7 @@ Add metadata about your grammars here.
 | contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger) |
 | latest release     | ??                                                        |
 | website            | none yet                                                  |
-| vcs                | svn://lemur.ling.washington.edu/shared/mandarin           |
+| vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin    |
 | demo               | none yet                                                  |
 | documentation      | none yet                                                  |
 | canonical citation |                                                           |
