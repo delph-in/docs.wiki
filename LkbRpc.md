@@ -76,4 +76,5 @@ of XML-RPC data types, *integer* in the following corresponds to
 
 As I confirmed the above actually work with a practical example, I
 realize one extra function will be needed to compare an edge in the
-chart to a root node (aka start symbol) of the grammar.
+chart to a root node (aka start symbol) of the grammar. Watch this space
+of updates!
