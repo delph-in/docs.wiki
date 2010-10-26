@@ -207,7 +207,7 @@ Add metadata about your grammars here.
 | demo               | none yet                                                  |
 | documentation      | none yet                                                  |
 | canonical citation |                                                           |
-| license            |                                                           |
+| license            | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]       |
 | grammar type       | experimental                                              |
 
 ## BURGER
