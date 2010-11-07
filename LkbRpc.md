@@ -19,7 +19,7 @@ XML-RPC server on port 4013:
 A convenient short-hand to do all of the above from the command line is
 available in the LOGON tree, e.g.
 
-      $LOGONROOT/lingo/lkb/server --erg --rpc 4013
+      $LOGONROOT/lingo/lkb/server --tty --erg --rpc 4013
 
 Note that this script will also initialize a generation server, which
 requires compiling a set of indices for the grammar the first time it is
@@ -69,15 +69,22 @@ the daughters (if any), in turn, are represented as edges.
     Combines chart edges *mother* and *child*, by unifying the feature
     structure of *child* into the argument position of *mother*
     indicated by *index* (where argument positions are zero-based); when
-    successful, stores a new edge in *chart*. A return value of zero
+    successful, stores a new edge in *chart*. A zero return value
     indicates unification failure.
 
--   **chart.release** ( integer *chart* ) → integer
+-   **chart.root** ( integer *chart*, integer *edge*, string *entity* )
+    → integer
 
-    Release the storage associated to *chart*, including all edges
-    recorded there. Upon successful completion (indicated by a zero
-    return value), *chart* is no longer a valid handle, nor are any edge
-    handles contained in chart.
+    Tests the feature structure of *edge* against the start symbol
+    *entity',, returning 1 when successful, 0 otherwise.*
+
+-   **chart.release** ( integer chart *) → integer*
+
+    Release the storage associated to
+
+    chart*, including all edges recorded there. Upon successful
+    completion (indicated by a zero return value),* chart *is no longer
+    a valid handle, nor are any edge handles contained in chart.*
 
 As I confirmed the above actually works with a practical example, I
 realize one extra function will be needed to compare an edge in the
