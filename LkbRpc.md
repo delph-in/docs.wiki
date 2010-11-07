@@ -76,15 +76,16 @@ the daughters (if any), in turn, are represented as edges.
     → integer
 
     Tests the feature structure of *edge* against the start symbol
-    *entity',, returning 1 when successful, 0 otherwise.*
+    *entity*, i.e. attempts to unify the two structures; a zero return
+    value indicates failure, negative return values an invalid call, and
+    a non-zero positive value success.
 
--   **chart.release** ( integer chart *) → integer*
+-   **chart.release** ( integer *chart* ) → integer
 
-    Release the storage associated to
-
-    chart*, including all edges recorded there. Upon successful
-    completion (indicated by a zero return value),* chart *is no longer
-    a valid handle, nor are any edge handles contained in chart.*
+    Release the storage associated to *chart*, including all edges
+    recorded there. Upon successful completion (indicated by a zero
+    return value), *chart* is no longer a valid handle, nor are any edge
+    handles contained in chart.
 
 As I confirmed the above actually works with a practical example, I
 realize one extra function will be needed to compare an edge in the
