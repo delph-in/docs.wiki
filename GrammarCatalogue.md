@@ -109,18 +109,18 @@ Add metadata about your grammars here.
 
 [Anchor(KRG)](/Anchor%28KRG%29)
 
-|                    |                                                                                                                   |
-|--------------------|-------------------------------------------------------------------------------------------------------------------|
-| maintainer         | [JongBokKim](JongBokKim)                                                                                          |
-| contributors       | [JongBokKim](JongBokKim), [JaehyungYang](/JaehyungYang), [FrancisBond](FrancisBond), [SanghounSong](SanghounSong) |
-| latest release     | 3 July 2010                                                                                                       |
-| website            | <http://krg.khu.ac.kr>                                                                                            |
-| vcs                | svn co <http://svn.delph-in.net/krg/trunk>                                                                        |
-| demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                 |
-| documentation      | <http://krg.khu.ac.kr>                                                                                            |
-| canonical citation | \[<http://web.khu.ac.kr/~jongbok/research/final-papers/paclic17.pdf> Kim and Yang 2003\], Song et al. 2010        |
-| license            | MIT                                                                                                               |
-| grammar type       | resource grammar                                                                                                  |
+|                    |                                                                                                                                                                     |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer         | [JongBokKim](JongBokKim)                                                                                                                                            |
+| contributors       | [JongBokKim](JongBokKim), [JaehyungYang](/JaehyungYang), [FrancisBond](FrancisBond), [SanghounSong](SanghounSong)                                                   |
+| latest release     | 3 July 2010                                                                                                                                                         |
+| website            | <http://krg.khu.ac.kr>                                                                                                                                              |
+| vcs                | svn co <http://svn.delph-in.net/krg/trunk>                                                                                                                          |
+| demo               | <http://krg.khu.ac.kr:8106/logon>                                                                                                                                   |
+| documentation      | <http://krg.khu.ac.kr>                                                                                                                                              |
+| canonical citation | \[<http://web.khu.ac.kr/~jongbok/research/final-papers/paclic17.pdf> Kim and Yang 2003\], \[<http://www.aclweb.org/anthology/W/W10/W10-3219.pdf> Song et al. 2010\] |
+| license            | MIT                                                                                                                                                                 |
+| grammar type       | resource grammar                                                                                                                                                    |
 
 ## Cheetah
 
