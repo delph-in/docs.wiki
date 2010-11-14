@@ -1,18 +1,65 @@
 # TGCS: TDL Grammars in C-Sharp
 
 A project to develop a system for processing DELPH-IN style TDL grammars
-within the .NET and Mono runtime environments. So far, the system is
-able to:
+within the .NET and Mono runtime environments.
+
+## Abstract
+
+### A new TDL parser and unification engine for the CLI
+
+The Common Language Infrastructure (CLI, ECMA-335) is a modern standard
+for architecting extensible, platform-independent software. Well-known
+implementations include Mono and Microsoft's .NET Framework. These
+relatively new environments enjoy the robust support of actively
+developed software, and incorporate decades of research and best
+practice experience in systems architecture and developer productivity.
+
+In this status report, I present my work on a new unification engine for
+DELPH-IN style TDL grammars, written in C\#. At this early stage, the
+system is able to load the ERG and compute its greatest-lower-bound
+(GLB) closure. In this step, a novel method improves on the Ait-Kaci
+technique and reveals a suboptimal closure result produced by the LKB.
+Informed by Pereira (1985), Wroblewski (1987), Tomabechi (1991), and
+recent work by van Lohuizen, I also present an approach to the internal
+representation of DAGs which is expected to minimize GC activity during
+parsing. Finally, single-core performance having reached physical
+limits, the focus in high-performance computing now concerns multi-core
+processors. Accordingly, another goal of this project is to examine
+opportunities for concurrent programming in the processing of analytical
+grammars.
+
+## Project Status
+
+Work has been divided into a few components, which currently demonstrate
+the following features:
+
+### Type System
 
 -   Robustly read, validate, and tokenize TDL grammars, providing
     precise indication of syntax errors;
 -   Build the type system and efficiently calculate the greatest lower
     bound closure;
 -   Load feature structures into an internal representation that is
-    hoped to support efficient DAG unification;
--   Unify types and constraints, properly handling coreferences; fully
-    expand the authored types/constraints;
--   Display feature structures in a style inspired by LUI.
+    hoped to support efficient TFS unification (see below)
+
+### Unification Engine
+
+-   Unify types with their constraints, properly handling coreferences
+-   Fully expand the authored types/constraints
+
+### Concurrency Chart Parser
+
+-   Capitalizing on new OS support for lightweight tasks scheduled with
+    sophisticated hill-climbing, work-stealing, and load-balancing, a
+    new, non-blocking chart parser works by constructing a graph of
+    fully asynchronous fine-grained match/unify tasks.
+
+### User Interface
+
+-   Display feature structures in a style inspired by LUI
+-   A modern WPF application (not available on Mono)
+
+## TFS Representation
 
 One research goal is to investigate the efficiency--under the intensive
 demands that are characteristic of unification grammars--of a
@@ -38,30 +85,6 @@ considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
 \[<http://www.computational-semantics.com/webshare/20101019.png>\]
-
-## Abstract
-
-### A new TDL parser and unification engine for the CLI
-
-The Common Language Infrastructure (CLI, ECMA-335) is a modern standard
-for architecting extensible, platform-independent software. Well-known
-implementations include Mono and Microsoft's .NET Framework. These
-relatively new environments enjoy the robust support of actively
-developed software, and incorporate decades of research and best
-practice experience in systems architecture and developer productivity.
-In this status report, I present my work on a new unification engine for
-DELPH-IN style TDL grammars, written in C\#. At this early stage, the
-system is able to load the ERG and compute its greatest-lower-bound
-(GLB) closure. In this step, a novel method improves on the Ait-Kaci
-technique and reveals a suboptimal closure result produced by the LKB.
-Informed by Pereira (1985), Wroblewski (1987), Tomabechi (1991), and
-recent work by van Lohuizen, I also present an approach to the internal
-representation of DAGs which is expected to minimize GC activity during
-parsing. Finally, single-core performance having reached physical
-limits, the focus in high-performance computing now concerns multi-core
-processors. Accordingly, another goal of this project is to examine
-opportunities for concurrent programming in the processing of analytical
-grammars.
 
 ## References
 
