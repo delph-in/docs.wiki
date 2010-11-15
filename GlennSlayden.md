@@ -15,6 +15,9 @@
 
     -   Typed Feature Structure parsing and generation systems.
 
+-   LinkedIn: \[<http://www.linkedin.com/profile/view?id=30142299>
+    Profile\]
+
 ------------------------------------------------------------------------
 
 [CategoryHomepage](CategoryHomepage)
