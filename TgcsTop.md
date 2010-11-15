@@ -22,11 +22,15 @@ technique and reveals a suboptimal closure result produced by the LKB.
 Informed by Pereira (1985), Wroblewski (1987), Tomabechi (1991), and
 recent work by van Lohuizen, I also present an approach to the internal
 representation of DAGs which is expected to minimize GC activity during
-parsing. Finally, single-core performance having reached physical
-limits, the focus in high-performance computing now concerns multi-core
-processors. Accordingly, another goal of this project is to examine
-opportunities for concurrent programming in the processing of analytical
-grammars.
+parsing.
+
+Finally, single-core performance having reached physical limits, the
+focus in high-performance computing now concerns multi-core processors.
+Accordingly, another goal of this project is to examine opportunities
+for concurrent programming in the processing of analytical grammars.
+This effort has led to the development of a low-lock, concurrent chart
+parser which exploits new deep operating system support for scalable,
+fine-grained concurrency.
 
 ## Project Status
 
