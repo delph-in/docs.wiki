@@ -50,13 +50,17 @@ the following features:
 
 -   Unify types with their constraints, properly handling coreferences
 -   Fully expand the authored types/constraints
+-   Low-lock concurrency at the single-unification level
 
 ### Concurrency Chart Parser
 
 -   Capitalizing on new OS support for lightweight tasks scheduled with
     sophisticated hill-climbing, work-stealing, and load-balancing, a
-    new, non-blocking chart parser works by constructing a graph of
-    fully asynchronous fine-grained match/unify tasks.
+    new, non-blocking unification chart parser works by constructing a
+    graph of fully asynchronous fine-grained match/unify tasks.
+-   This parser implements the following grammar-opt-in techniques
+    developed in the DELPH-IN community and elsewhere: KEY-daughter
+    first, quick-check, and daughter pruning.
 
 ### User Interface
 
