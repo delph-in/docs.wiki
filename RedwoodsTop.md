@@ -19,7 +19,7 @@ provided to extract many different types of linguistic information at
 varying granularity.
 
 Other relevant aspects of the Redwoods treebank include the integration
-of alternate, though dis-preferred analyses for each utterance and the
+of alternate, though dispreferred analyses for each utterance and the
 dynamic nature of the annotations: as the underlying grammar evolves and
 improves its analyses, there is a provision for a (nearly) fully
 automated update of the treebank against a version of the original
@@ -29,34 +29,24 @@ grammar regression cycle with each new release of the ERG.
 
 # Current Development Status
 
-As of January 2005, we have released the
-\[<http://redwoods.stanford.edu/ftp/5th/> Fifth Growth\], a
-substantially enlarged new revision of the Redwoods treebank. Besides
-increased coverage on the existing [VerbMobil](/VerbMobil) data sets
-(now including analyses of non-sentential utterances), the Fifth Growth
-includes four new data sets drawn from a corpus of ecommerce customer
-email (donated to CSLI by a former industrial affiliate).
+As of November 2010, we have released the
+\[<http://redwoods.stanford.edu/ftp/7th/> Seventh Growth\], a
+substantially enlarged new revision of the Redwoods treebank, consisting
+of data sets from several distinct domains, including not only the
+Verbmobil and ecommerce corpora from earlier releases, but now also data
+from the LOGON Norwegian-English MT corpus, the [WeScience](WeScience)
+100-article portion of the English Wikipedia and a portion of the
+semantically tagged subset of the Brown corpus ([SemCor](SemCor)).
 
-The following table summarizes Redwoods Fifth Growth in terms of the
+The following table summarizes Redwoods Seventh Growth in terms of the
 total number of utterances, average string length, and average ambiguity
 rates for three sub-divisions, viz. rejected items (*t-active = 0*),
-fully disambiguated items (*t-active = 1*), and items for which
-annotators considered more than one analysis active (*t-active &gt; 1*).
-The latter class will typically correspond to multiple analyses that are
-either semantically equivalent (as in the two readings of, say, *do you
-have time on monday* that correspond to PP attachment to either the main
-verb or the auxiliary) or \`pragmatically equivalent' (as in the third
-reading of the above example, attaching the PP within the NP complement
-of the stative predicate *have*), which is taken to indicate differences
-in logical form that are not expected to affect typical NLP
-applications. While in earlier Redwoods revisions the partly
-disambiguated class was typically considered a last resort measure for
-annotators, we expect to make more (and more systematic) use of it in
-future revisions. This move is expected to result in a reduction of
-ad-hoc disambiguation rules (e.g. a dis-preference for attachment to
-auxiliaries or a general low attachment preference), since error
-analysis of previous Redwoods revisions suggests that annotators find it
-difficult to apply such rules consistently.
+fully disambiguated items (*t-active = 1*), and a small number of items
+for which annotators considered more than one analysis active (*t-active
+&gt; 1*), typically where the ambiguity resides in tokenization
+alternatives.
+
+FIXME (update table)
 
 -   |           |                 |          |          |                 |         |         |                    |         |         |
     |-----------|:---------------:|:--------:|:--------:|:---------------:|:-------:|:-------:|:------------------:|:-------:|:-------:|
@@ -74,33 +64,32 @@ difficult to apply such rules consistently.
     | **Total** |     **572**     | **12.8** | **3697** |    **16782**    | **7.3** | **213** |      **299**       | **9.0** | **138** |
 
 Earlier relevant Redwoods revisions include the
-\[<http://redwoods.stanford.edu/ftp/2nd/> Second Growth\] and
-\[<http://redwoods.stanford.edu/ftp/3rd/> Third Growth\].
+\[<http://redwoods.stanford.edu/ftp/2nd/> Second Growth\],
+\[<http://redwoods.stanford.edu/ftp/3rd/> Third Growth\], and
+\[<http://redwoods.stanford.edu/ftp/5th/> Fifth Growth\].
 
 # Data Format
 
-Unlike in previous Redwoods revisions, the Fifth Growth is distributed
-in \[incr tsdb()\] profile form exclusively (see below for instructions
-on how to expand the data into a textual export format), and we have
-limited the number of dis-preferred analyses per item to a maximum of
-the 1,000 *best* analyses according to a simple [MaxEnt](/MaxEnt) model
-(derivational features only, no grandparenting) trained on an interim
-version of the treebank. In principle, Redwoods users could use the LKB
-or PET parsers to obtain the complete set of analyses and then use the
-\[incr tsdb()\] update facility to automatically produce a version of
-the treebank against the unrestricted profile. However, we expect that
-the reduced distribution provides a sufficiently large portion of the
-dis-preferred analyses for high-quality stochastic modelling and that
-the substantial reduction in overall size will actually benefit
-experimentation.
+Like the previous Redwoods Fifth Growth revision, the Seventh Growth is
+distributed in \[incr tsdb()\] profile form exclusively (see below for
+instructions on how to expand the data into a textual export format),
+but we have limited the number of dispreferred analyses per item to a
+maximum of the 500 *best* analyses according to our [MaxEnt](/MaxEnt)
+model trained on an interim version of this treebank. In principle,
+Redwoods users could use the LKB or PET parsers to obtain the complete
+set of analyses and then use the \[incr tsdb()\] update facility to
+automatically produce a version of the treebank against the unrestricted
+profile. However, we expect that the reduced distribution provides a
+sufficiently large portion of the dispreferred analyses for high-quality
+stochastic modelling and that the substantial reduction in overall size
+will actually benefit experimentation.
 
 See the [LkbInstallation](LkbInstallation) instructions for details, but
 the following should just be sufficient to obtain a full installation of
-the LKB, ERG, \[incr tsdb()\], and Redwoods Fifth Growth data for Linux
-(x86) and Solaris (sparc) environments (the choice of DELPHINHOME, the
-root directory for the DELPH-IN source tree, can be varied, of course;
-the example below assumes a sub-directory \`delphin' in the user home
-directory):
+the LKB, ERG, \[incr tsdb()\], and Redwoods Seventh Growth data for the
+Linux (x86) environment (the choice of DELPHINHOME, the root directory
+for the DELPH-IN source tree, can be varied, of course; the example
+below assumes a sub-directory \`delphin' in the user home directory):
 
       export DELPHINHOME=${HOME}/delphin
       wget http://lingo.delph-in.net/etc/install
@@ -109,10 +98,10 @@ directory):
 # Expanding and Exporting
 
 Assuming a functional installation of the LKB, ERG, and \[incr tsdb()\],
-the process of exporting all or parts of the Redwoods Fifth Growth data
-into a collection of plain text files can be fully automated by virtue
-of a shell script provided in the \[incr tsdb()\] data directory. By
-default, the script will include the following representations in the
+the process of exporting all or parts of the Redwoods Seventh Growth
+data into a collection of plain text files can be fully automated by
+virtue of a shell script provided in the \[incr tsdb()\] data directory.
+By default, the script will include the following representations in the
 export
 
 -   derivation tree: primary, labeled in terms of grammar-internal
@@ -126,12 +115,14 @@ export
 -   dependencies: derived, elementary dependency relations (reduced form
     of MRS).
 
+FIXME below
+
 Setting the parameter \*redwoods-export-values\* in the script (see
 below) to a sub-set of the above may result in significant savings in
 export time and disk space requirements. The default set of (close to
 all) export representations requires several cpu days and around 20
 gbytes of disk space (as a set of gzip(1)-compressed files) for the full
-Redwoods Fifth Growth. Following is an example session to export just
+Redwoods Seventh Growth. Following is an example session to export just
 the VM6 section:
 
       cd $DELPHINHOME/lkb/src/tsdb/home
