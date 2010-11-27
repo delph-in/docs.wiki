@@ -13,19 +13,11 @@ implementations include Mono and Microsoft's .NET Framework. These
 relatively new environments enjoy the robust support of actively
 developed software, and incorporate decades of research and best
 practice experience in systems architecture and developer productivity.
+An aim of this project is to explore the suitability of this platform
+for a new suite of tools for processing DELPH-IN style TDL grammars.
 
-In this status report, I present my work on a new unification engine for
-DELPH-IN style TDL grammars, written in C\#. At this early stage, the
-system is able to load the ERG and compute its greatest-lower-bound
-(GLB) closure. In this step, a novel method improves on the Ait-Kaci
-technique and reveals a suboptimal closure result produced by the LKB.
-Informed by Pereira (1985), Wroblewski (1987), Tomabechi (1991), and
-recent work by van Lohuizen, I also present an approach to the internal
-representation of DAGs which is expected to minimize GC activity during
-parsing.
-
-Finally, single-core performance having reached physical limits, the
-focus in high-performance computing now concerns multi-core processors.
+Single-core performance having reached physical limits, the focus in
+high-performance computing now concerns multi-core processors.
 Accordingly, another goal of this project is to examine opportunities
 for concurrent programming in the processing of analytical grammars.
 This effort has led to the development of a low-lock, concurrent chart
@@ -33,6 +25,12 @@ parser which exploits new deep operating system support for scalable,
 fine-grained concurrency.
 
 ## Project Status
+
+As of November 2010, the system loads the Thai matrix grammar and
+produces all correct parses for the 205 sentences in the testsuite. A
+next step is to implement *irules* and *lrules* support--which is not
+required by the Thai grammar--in anticpation of being able to run the
+ERG.
 
 Work has been divided into a few components, which currently demonstrate
 the following features:
@@ -42,7 +40,8 @@ the following features:
 -   Robustly read, validate, and tokenize TDL grammars, providing
     precise indication of syntax errors;
 -   Build the type system and efficiently calculate the greatest lower
-    bound closure;
+    bound closure via a method that improves modestly on the Ait-Kaci
+    technique;
 -   Load feature structures into an internal representation that is
     hoped to support efficient TFS unification (see below)
 
@@ -71,10 +70,13 @@ the following features:
 
 One research goal is to investigate the efficiency--under the intensive
 demands that are characteristic of unification grammars--of a
-***feature-centric TFS representation***. While research attention since
-Pereira (1985) has focused on reducing the *number* of DAG copy
-operations, this work seeks to reduce the cost of the copy operation
-*itself*. Capitalizing on the observations that, in DELPH-IN grammars:
+***feature-centric TFS representation***. Informed by Pereira (1985),
+Wroblewski (1987), Tomabechi (1991), and recent work by van Lohuizen,
+this project tests an internal representation of DAGs which may minimize
+GC activity during parsing. While research attention since Pereira
+(1985) has focused on reducing the *number* of DAG copy operations, this
+work seeks to reduce the cost of the copy operation *itself*.
+Capitalizing on the observations that, in DELPH-IN grammars:
 
 -   the type hierarchy is fixed, and
 -   a feature can only be introduced at one place in the type hierarchy,
