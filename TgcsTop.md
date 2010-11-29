@@ -57,9 +57,12 @@ the following features:
     sophisticated hill-climbing, work-stealing, and load-balancing, a
     new, non-blocking unification chart parser works by constructing a
     graph of fully asynchronous fine-grained match/unify tasks.
--   This parser implements the following grammar-opt-in techniques
-    developed in the DELPH-IN community and elsewhere: KEY-daughter
-    first, quick-check, and daughter pruning.
+-   "Hyper-active" deferral (Oepen and Carroll, 2000) of active edge
+    realization
+-   Rule pre-filter (Kiefer et al. 1999)
+-   Additionally, the following grammar-opt-in techniques developed in
+    the DELPH-IN community and elsewhere: KEY-daughter first,
+    Quick-check (Malouf et al. 2000), and daughter ARGS pruning.
 
 ### User Interface
 
