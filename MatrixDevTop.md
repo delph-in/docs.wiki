@@ -1,3 +1,21 @@
+# Start page for Matrix Developers links
+
+A collection of documentation regarding the Matrix project, aimed at
+Matrix developers.
+
+-   \["MatrixTDBProcedures"\] (Current as of Sept 2009, for MatrixTDB2)
+
+-   \["MatrixTDB2Tables"\] (2009 version switched to MatrixTDB2 from
+    MatrixTDB)
+
+-   \["matrixdef File Syntax"\]
+
+-   \["Updating the Customization System"\]
+
+-   [MatrixRegressionTesting](MatrixRegressionTesting)
+
+-   [MatrixValidationDebugging](MatrixValidationDebugging)
+
 # Matrix Repository
 
     svn co svn://lemur.ling.washington.edu/shared/matrix matrix
@@ -29,25 +47,12 @@ This command may be run in a terminal (note: it will be set only for the
 current session) or put into \~/.bashrc (be sure to run .bashrc or start
 a new session so it will be set).
 
-Alternatively, you can use the -C option of matrix.py (use "matrix.py
---help" for more information). For example:
+Alternatively, you can use the --customizationroot (short form: -C)
+option of matrix.py (use "matrix.py --help" for more information). For
+example:
+
+    python matrix.py --customizationroot=gmcs/ regression-test
+
+or
 
     python matrix.py -C gmcs/ regression-test
-
-# Start page for Matrix Developers links
-
-A collection of documentation regarding the Matrix project, aimed at
-Matrix developers.
-
--   \["MatrixTDBProcedures"\] (Current as of Sept 2009, for MatrixTDB2)
-
--   \["MatrixTDB2Tables"\] (2009 version switched to MatrixTDB2 from
-    MatrixTDB)
-
--   \["matrixdef File Syntax"\]
-
--   \["Updating the Customization System"\]
-
--   [MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
-
--   [MatrixValidationDebugging](MatrixValidationDebugging)
