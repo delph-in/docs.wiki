@@ -30,6 +30,8 @@ Matrix developers.
 -   [MatrixValidationDebugging](MatrixValidationDebugging) (Deprecated.
     See the section on \[\#matrixpy matrix.py\])
 
+-   [PythonIdioms](PythonIdioms)
+
 # Matrix Repository
 
 [Anchor(repository)](/Anchor%28repository%29)
