@@ -7,6 +7,6 @@ adaptation, funded by the Norwegian Research Council.
 
 -   [WeSearch/DataCollection](WeSearch_DataCollection)
 
--   [WeSearch/DomainAdapation](/WeSearch/DomainAdapation)
+-   [WeSearch/DomainAdaptation](WeSearch_DomainAdaptation)
 
 -   [WeSearch/LexicalFiltering](WeSearch_LexicalFiltering)
