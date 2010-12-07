@@ -10,7 +10,13 @@
     Parsing Technology: Dependency Parsing, Domain Adaptation, and Deep
     Parsing\]. Springer, pp. 253-272.
 
-    \[<http://www.springerlink.com/content/978-90-481-9351-6>
+-   Plank, B. and van Noord, G. (2008).
+
+    \[<http://www.let.rug.nl/~bplank/papers/PE2008.pdf> Exploring an
+    Auxiliary Distribution based approach to Domain Adaptation of a
+    Syntactic Disambiguation Model\]. In Proceedings of the COLING 2008
+    Workshop on Cross-Framework and Cross-Domain Parser Evaluation (PE),
+    pages 9--16, Manchester, UK.
 
 -   Rimell, L. and Clark, S. (2009).
 
