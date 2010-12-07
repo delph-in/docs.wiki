@@ -37,6 +37,8 @@ name as the argument:
 
     python matrix.py regression-test infl-q-aux-verb
 
+**Note: the following has not been tested as of 2010.12.06**
+
 You may also run a single test from a Lisp buffer:
 
 -   From the lisp buffer (of a running LKB), first the steps that only
@@ -95,6 +97,8 @@ day are in the same file.
 
 [Anchor(update)](/Anchor%28update%29)
 
+**Note: the following has not been tested as of 2010.12.06**
+
 Sometimes, changes to the customization system yield grammars that
 perform *better* that the gold standard. These changes will produce a
 "DIFFS!" result, but it is not necessarily a bad thing. After opening
@@ -112,6 +116,8 @@ committed.
 ## Adding Regression Tests
 
 [Anchor(add)](/Anchor%28add%29)
+
+**Note: the following has not been tested as of 2010.12.06**
 
 -   Develop choices files and corresponding txt-suites for regression
     tests, and store them in gmcs/regression\_tests/scratch/
