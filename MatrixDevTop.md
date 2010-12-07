@@ -27,7 +27,8 @@ Matrix developers.
 
 -   [MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
 
--   [MatrixValidationDebugging](MatrixValidationDebugging)
+-   [MatrixValidationDebugging](MatrixValidationDebugging) (Deprecated.
+    See the section on \[\#matrixpy matrix.py\])
 
 # Matrix Repository
 
@@ -73,6 +74,56 @@ example:
 or
 
     python matrix.py -C gmcs/ regression-test
+
+## Matrix.py
+
+[Anchor(matrixpy)](/Anchor%28matrixpy%29)
+
+matrix.py is a top-level script used mainly by developers to do a wide
+range of tasks, such as customization, validation, unit-testing,
+regression-testing, and installing. The command python matrix.py --help
+prints the following (as of 2010.12.06):
+
+    Usage: matrix.py [OPTION] COMMAND [ARGS...]
+
+    OPTIONS:
+        --cr (-C) PATH                 : Set CUSTOMIZATIONROOT to PATH.
+        --help (-h)                    : Print this help message.
+
+    COMMANDS:
+        customize (c) PATH [DEST]      : Customize the choices file at PATH,
+                                         with the output going to DEST (if
+                                         specified) or PATH. PATH is either a
+                                         directory or a choices file.
+        customize-and-flop (cf) PATH [DEST]
+                                       : Customize the choices file at PATH,
+                                         then flop the resulting grammar.
+        validate (v) PATH              : Validate the choices file at PATH.
+        regression-test (r) [TEST]     : Run regression TEST (runs all tests if
+                                         TEST is not specified).
+        regression-test-add (ra) CHOICES TXTSUITE
+                                       : Add CHOICES and TXTSUITE as a new
+                                         regression test.
+        regression-test-update (ru) TEST
+                                       : Update the gold standard of TEST to use
+                                         the results of the current system.
+        unit-test (u)                  : Run all unit tests.
+        install (i) PATH               : Install a custom instance of the Grammar
+                                         Matrix Customization System at the PATH
+                                         specified on the default server.
+        vivify                         : Install a new version of the Grammar
+                                         Matrix Customization System to the live
+                                         site after verifying the code has been
+                                         tested and committed to SVN.
+
+    EXAMPLES:
+        matrix.py customize ../choices/Finnish
+        matrix.py cf ../choices/Finnish
+        matrix.py v ../choices/Finnish
+        matrix.py -C gmcs/ r
+        matrix.py ra Cree_choices Cree_test_suite
+        matrix.py install my_matrix
+        matrix.py vivify
 
 # Directory Structure
 
