@@ -1,4 +1,15 @@
-# Start page for Matrix Developers links
+# Matrix Development
+
+This wiki is a reference for Grammar Matrix developers. Users of the
+Grammar Matrix should start from [MatrixTop](MatrixTop).
+
+Below we have information about the \[\#repository SVN repository\],
+\[\#configuration configuration\], the \[\#directory directory
+structure\], and \[\#links other links\].
+
+# Matrix Developers links
+
+[Anchor(links)](/Anchor%28links%29)
 
 A collection of documentation regarding the Matrix project, aimed at
 Matrix developers.
@@ -14,9 +25,13 @@ Matrix developers.
 
 -   [MatrixRegressionTesting](MatrixRegressionTesting)
 
+-   [MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
+
 -   [MatrixValidationDebugging](MatrixValidationDebugging)
 
 # Matrix Repository
+
+[Anchor(repository)](/Anchor%28repository%29)
 
     svn co svn://lemur.ling.washington.edu/shared/matrix matrix
 
@@ -26,6 +41,8 @@ this repository. Speak to David Brodbeck (linghelp@) or Emily Bender
 u.washington.edu as the domain)
 
 # Configuration
+
+[Anchor(configuration)](/Anchor%28configuration%29)
 
 ## CUSTOMIZATIONROOT
 
@@ -56,3 +73,64 @@ example:
 or
 
     python matrix.py -C gmcs/ regression-test
+
+# Directory Structure
+
+[Anchor(directory)](/Anchor%28directory%29)
+
+If you get the repository using the command \[\#repository above\], you
+will see three subdirectories: branches, tags, and trunk. Each of these
+contain a copy of the Matrix code (a "branch"), but "trunk" is the
+official version, "tags" contains frozen snapshots (e.g. the version
+used for a dissertation, etc.), and "branches" contains development
+versions. The directory structure detailed below explains the
+directories and files for a single branch (e.g. in trunk):
+
+    doc/         [publications and documents related to the system]
+    gmcs/        [most of the code resides here]
+        80proof/          [grammars used in the 80proof paper]
+        harvest/          []
+        lib/              [Python libraries for internal code]
+            hierarchy.py            [module for type hierarchies]
+            tdlhierarchy.py         [module for tdl hierarchies]
+        linglib/          [Libraries for linguistic phenomena]
+            tests/                  [unit tests for linglib]
+            argument_optionality.py
+            case.py
+            direct_inverse.py
+            lexbase.py              [classes shared by lexicon.py and morphotactics.py]
+            lexicon.py
+            morphotactics.py
+            negation.py
+        profile/          []
+        profiles/         []
+        regression-tests/ [code and resources for regression testing]
+        sample-choices/   [sample choices files displayed on the live site]
+        sql_profiles/     []
+        string_lists/     []
+        templates/        []
+        tests/            [unit tests for the general system]
+        web/              [intended place for web questionnaire related files]
+        choices.py        [classes for working with choices files]
+        customize.py      [primary code for customizing grammars]
+        def_check.py      [module to check matrixdef]
+        deffile.py        [module to interpret matrixdef for web presentation]
+        generate.py       [module to aid in test-by-generation]
+        __init__.py       [gmcs packaging module]
+        kickoff.sh        []
+        matrix.cgi        [CGI script to handle web requests]
+        matrix.css        [style file for the questionnaire]
+        matrixdef         [website content definition]
+        matrix.js         [website-related functions]
+        profiles.py       []
+        randgram.py       [out-of-date script to create a semi-random grammar]
+        tdl.py            [module for dealing with TDL files]
+        tdltest.py        [code to test tdl.py. Should probably be folded into unit tests]
+        utils.py          [module with various helper functions]
+        validate.py       [module to validate a choices file]
+    gmmt/        [resources for the "massively multilingual translation" task]
+    lisp/        [various lisp scripts for Developers]
+    matrix-core/ [the Matrix grammar files]
+    modules/     [snippets of TDL and notes about analyses]
+    install      [bash script for installing the code (e.g. to the live site)]
+    matrix.py    [Python script for running customize, tests, install, etc.]
