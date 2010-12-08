@@ -80,8 +80,9 @@ some guidelines for writing tests:
         gmcs/linglib/tense\_aspect.py, you would want
         "test\_instantiate\_hierarchies" in
         gmcs/linglib/tests/testTense\_Aspect.py
-    -   This task is easier done if you methods are functions-- that is,
-        they take input, return a value, and don't have side-effects.
+    -   This task is more easily done if your methods are functions--
+        that is, they take input, return a value, and don't have
+        side-effects.
 
 # Maintaining Unit Tests
 
