@@ -2,7 +2,7 @@
 
 # Potential Data Sources
 
-## Open Access
+## Open Access Research Literature
 
 -   The \[<http://acl-arc.comp.nus.edu.sg/> ACL Anthology Reference
     Corpus\], a snapshot of the ACL Anthology content up to
