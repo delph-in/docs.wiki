@@ -40,6 +40,12 @@
 
 ## Product Reviews
 
+-   \[<http://www.cs.cornell.edu/people/pabo/movie-review-data/>
+    Polarity 2.0\], a collection of 2,000 movie reviews originally
+    posted on Usenet. Reviews are classified according to sentiment, and
+    tokenised by sentence. Capitalisation information has been removed.
+    About 1,400,000 tokens in 64,000 sentences.
+
 ## Blogs
 
 ## Mailing Lists
