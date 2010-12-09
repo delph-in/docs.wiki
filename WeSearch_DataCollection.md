@@ -67,9 +67,8 @@
 
 -   The \[<http://www.cs.jhu.edu/~mdredze/datasets/sentiment/>
     Multi-Domain Sentiment Dataset\] also contains Amazon product
-    reviews in the domains of books, dvds, electronics and kitchen
-    appliances (2000 reviews for each domain). The processed reviews are
-    distributed as feature vectors. The unprocessed data is available in
+    reviews in several domains. The processed reviews are distributed as
+    feature vectors. The unprocessed data is available in
     \~jread/data/mdsd.
 
 -   \[<http://www.epinions.com/> Epinions\] collects consumer reviews in
