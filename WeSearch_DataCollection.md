@@ -62,7 +62,14 @@
     similar data gathering and extraction tools. This site or any
     portion of this site may not be reproduced, duplicated, copied,
     sold, resold, visited, or otherwise exploited for any commercial
-    purpose without express written consent of Amazon."</span>*
+    purpose without express written consent of Amazon."</span>* TODO:
+    check out data
+
+-   The \[<http://www.cs.jhu.edu/~mdredze/datasets/sentiment/>
+    Multi-Domain Sentiment Dataset\] also contains Amazon product
+    reviews in the domains of books, dvds, electronics and kitchen
+    appliances (2000 reviews for each domain). The processed reviews are
+    distributed as feature vectors. TODO check out unprocessed data.
 
 ## Blogs
 
