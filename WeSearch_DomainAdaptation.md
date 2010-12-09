@@ -10,13 +10,13 @@
     Parsing Technology: Dependency Parsing, Domain Adaptation, and Deep
     Parsing\]. Springer, pp. 253-272.
 
--   [McClosky](/McClosky), D., Charniak, E., and Johnson, M. (2010).
+-   McClosky, D., Charniak, E., and Johnson, M. (2010).
     \[<http://cs.brown.edu/~dmcc/papers/dmcc-naacl-2010.pdf> Automatic
     Domain Adapatation for Parsing\]. North American Chapter of the
     Association for Computational Linguistics - Human Language
     Technologies 2010 Conference, Los Angeles, CA.
 
--   [McClosky](/McClosky), D. Charniak, E. (2008).
+-   McClosky, D. Charniak, E. (2008).
     \[<http://cs.brown.edu/~dmcc/papers/dmcc-acl-2008.pdf> Self-Training
     for Biomedical Parsing\]. Proceedings of the Association for
     Computational Linguistics, Columbus, OH.
