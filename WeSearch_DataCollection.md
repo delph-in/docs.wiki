@@ -48,22 +48,22 @@
 
 -   Bing Lui's
     \[<http://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html> Amazon
-    Product Review Data\] contains 1.6gb compressed customer product
-    reviews from Amazon. Licensing information is not mentioned, but
-    Amazon's website says *<span class="small">"Amazon grants you a
-    limited license to access and make personal use of this site and not
-    to download (other than page caching) or modify it, or any portion
-    of it, except with express written consent of Amazon. This license
-    does not include any resale or commercial use of this site or its
-    contents; any collection and use of any product listings,
-    descriptions, or prices; any derivative use of this site or its
-    contents; any downloading or copying of account information for the
-    benefit of another merchant; or any use of data mining, robots, or
-    similar data gathering and extraction tools. This site or any
-    portion of this site may not be reproduced, duplicated, copied,
-    sold, resold, visited, or otherwise exploited for any commercial
-    purpose without express written consent of Amazon."</span>* TODO:
-    check out data
+    Product Review Data\] contains about 5.8 million customer product
+    reviews from Amazon, (about 980 million words). Licensing
+    information is not mentioned, but Amazon's website says *<span
+    class="small">"Amazon grants you a limited license to access and
+    make personal use of this site and not to download (other than page
+    caching) or modify it, or any portion of it, except with express
+    written consent of Amazon. This license does not include any resale
+    or commercial use of this site or its contents; any collection and
+    use of any product listings, descriptions, or prices; any derivative
+    use of this site or its contents; any downloading or copying of
+    account information for the benefit of another merchant; or any use
+    of data mining, robots, or similar data gathering and extraction
+    tools. This site or any portion of this site may not be reproduced,
+    duplicated, copied, sold, resold, visited, or otherwise exploited
+    for any commercial purpose without express written consent of
+    Amazon."</span>*
 
 -   The \[<http://www.cs.jhu.edu/~mdredze/datasets/sentiment/>
     Multi-Domain Sentiment Dataset\] also contains Amazon product
