@@ -23,7 +23,7 @@
 
 -   McClosky, D. Charniak, E. and Johnson M. (2008).
     \[<http://cs.brown.edu/~dmcc/papers/dmcc-coling-2008.pdf> When is
-    Self-Training Effective for Parsing?\]. Proceedings of the
+    Self-Training Effective for Parsing?\] Proceedings of the
     International Conference on Computational Linguistics (COLING 2008),
     Manchester, UK.
 
