@@ -6,7 +6,14 @@ Portland, OR. This Summit will be also mostly before, but slightly
 conflicting with \[<http://www.icml-2011.org/> ICML 2011\] in Bellevue,
 WA.
 
-## Venue
+## Accommodations
+
+To reserve a room at the Clearwater Resort, call +1 866-609-8700 (24
+hours/day). Specify that you are with the DELPH-IN group for our group
+rates (water-view rooms for $119/night + tax, non-view rooms for
+$99/night + tax, both include breakfast). These rates are the same for
+single or double occupancy, add $15/night for a third adult and $25 for
+a fourth.
 
 ## Transportation
 
