@@ -34,3 +34,9 @@
     \[<http://dx.doi.org/10.1016/j.jbi.2008.12.004> Porting a
     Lexicalized-Grammar Parser to the Biomedical Domain\]. *Journal of
     Biomedical Informatics*, 42(5), pp. 852-865.
+
+-   Roi Reichart and Ari Rappoport (2007).
+
+    \[<http://www.cs.huji.ac.il/~roiri/papers/self-training_cammera_ready.pdf>
+    Self-Training for Enhancement and Domain Adaptation of Statistical
+    Parsers Trained on Small Datasets\] Proceedings of ACL 2007
