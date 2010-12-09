@@ -16,10 +16,16 @@
     Association for Computational Linguistics - Human Language
     Technologies 2010 Conference, Los Angeles, CA.
 
--   McClosky, D. Charniak, E. (2008).
+-   McClosky, D. and Charniak, E. (2008).
     \[<http://cs.brown.edu/~dmcc/papers/dmcc-acl-2008.pdf> Self-Training
     for Biomedical Parsing\]. Proceedings of the Association for
     Computational Linguistics, Columbus, OH.
+
+-   McClosky, D. Charniak, E. and Johnson M. (2008).
+    \[<http://cs.brown.edu/~dmcc/papers/dmcc-coling-2008.pdf> When is
+    Self-Training Effective for Parsing?\]. Proceedings of the
+    International Conference on Computational Linguistics (COLING 2008),
+    Manchester, UK.
 
 -   Plank, B. and van Noord, G. (2008).
 
