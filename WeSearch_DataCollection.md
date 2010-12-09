@@ -63,7 +63,7 @@
     tools. This site or any portion of this site may not be reproduced,
     duplicated, copied, sold, resold, visited, or otherwise exploited
     for any commercial purpose without express written consent of
-    Amazon."</span>*. The data available in \~jread/data/lui
+    Amazon."</span>*. The data is available in \~jread/data/lui
 
 -   The \[<http://www.cs.jhu.edu/~mdredze/datasets/sentiment/>
     Multi-Domain Sentiment Dataset\] also contains Amazon product
