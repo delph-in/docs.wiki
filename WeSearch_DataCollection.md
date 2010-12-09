@@ -71,6 +71,17 @@
     appliances (2000 reviews for each domain). The processed reviews are
     distributed as feature vectors. TODO check out unprocessed data.
 
+-   \[<http://www.epinions.com/> Epinions\] collects consumer reviews in
+    the domains of: cars, books, movies, music, computers, electronics,
+    gifts, home/garden, kids/family, office supply, sports and travel.
+    Their usage policy states that <span class="small">*"Using any
+    automated means to access the site or collect any information from
+    the site"*</span> is inappropriate, but perhaps it's worth sending
+    an email, as
+    \[<http://www.trustlet.org/wiki/Extended_Epinions_dataset> Paolo
+    Massa\] obtained a dump directly from Epinions (but unfortunately
+    did not retain the textual data).
+
 ## Blogs
 
 ## Mailing Lists
