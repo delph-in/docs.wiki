@@ -103,8 +103,8 @@
 -   Collecting our own data: topic-focused crawl. Topic keywords used as
     search terms; top N hits seed a crawl; a
     \[<http://folk.uio.no/jread/publications/read-paclic10.pdf> weakly
-    supervised relevance measure\] filters potential articles and links.
-    Heuristics and \[<http://code.google.com/p/sitescraper/>
+    supervised relevance estimate\] filters potential articles and
+    links. Heuristics and \[<http://code.google.com/p/sitescraper/>
     [SiteScraper](/SiteScraper)\] for content extraction.
 
 ## Mailing Lists
@@ -120,5 +120,15 @@
     photography, server faults, stack apps, programming, system
     administration, ubuntu, web applications and web administration.
     Shared under Creative Commons Attribution Share Alike 2.5 Generic.
+
+-   \[www.linuxquestions.org [LinuxQuestions](/LinuxQuestions)\], no
+    license declaration.
+
+-   \[www.ubuntuforums.org [UbuntuForums](/UbuntuForums)\], license
+    owned by Canonical, but no restrictions specified.
+
+-   \[<http://www.nabble.com/> Nabble\] is a free forum hosting service
+    with no license declaration. Many different topics and several
+    languages.
 
 # Related Work
