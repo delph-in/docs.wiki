@@ -121,11 +121,11 @@
     administration, ubuntu, web applications and web administration.
     Shared under Creative Commons Attribution Share Alike 2.5 Generic.
 
--   \[www.linuxquestions.org [LinuxQuestions](/LinuxQuestions)\], no
-    license declaration.
+-   \[<http://www.linuxquestions.org>
+    [LinuxQuestions](/LinuxQuestions)\], no license declaration.
 
--   \[www.ubuntuforums.org [UbuntuForums](/UbuntuForums)\], license
-    owned by Canonical, but no restrictions specified.
+-   \[<http://www.ubuntuforums.org> [UbuntuForums](/UbuntuForums)\],
+    license owned by Canonical, but no restrictions specified.
 
 -   \[<http://www.nabble.com/> Nabble\] is a free forum hosting service
     with no license declaration. Many different topics and several
