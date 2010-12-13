@@ -84,6 +84,29 @@
 
 ## Blogs
 
+-   The \[<http://www.icwsm.org/data/> Spinn3r Blog Dataset\] contains
+    44 million blog posts, with metadata including original site and
+    topic tags. The \[<http://icwsm.org/2009/data/icwsm-spinn3r.pdf>
+    usage agreement\] prohibits redistribution of the content. A sample
+    is available at \~jread/data/spinn3r-sample.xml.
+
+-   Glasgow distributes the
+    \[<http://ir.dcs.gla.ac.uk/test_collections/> Blogs06\] collection
+    of 3.2 million blog articles. Costs £400 and subject to a user
+    agreement prohibiting redistribution.
+
+-   The \[<http://u.cs.biu.ac.il/~koppel/BlogCorpus.htm> Blog Authorship
+    Corpus\], 140 million words in posts collected from blogger.com.
+    Annotated with blogger gender and age. No license information
+    provided. Available at \~jread/data/koppel.
+
+-   Collecting our own data: topic-focused crawl. Topic keywords used as
+    search terms; top N hits seed a crawl; a
+    \[<http://folk.uio.no/jread/publications/read-paclic10.pdf> weakly
+    supervised relevance measure\] filters potential articles and links.
+    Heuristics and \[<http://code.google.com/p/sitescraper/>
+    [SiteScraper](/SiteScraper)\] for content extraction.
+
 ## Mailing Lists
 
 ## User Forums
