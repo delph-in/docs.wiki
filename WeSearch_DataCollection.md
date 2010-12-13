@@ -109,6 +109,16 @@
 
 ## Mailing Lists
 
+-   DELPH-IN
+-   MOSES
+
 ## User Forums
+
+-   The \[<http://blog.stackoverflow.com/category/cc-wiki-dump/> Stack
+    Overflow Data Dump\] is from a question/answer website with content
+    relating to cooking, game development, gaming, mathematics,
+    photography, server faults, stack apps, programming, system
+    administration, ubuntu, web applications and web administration.
+    Shared under Creative Commons Attribution Share Alike 2.5 Generic.
 
 # Related Work
