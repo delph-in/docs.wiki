@@ -124,10 +124,20 @@
 -   <http://embraceubuntu.com/> <http://linuxhelp.blogspot.com/>
     <http://planet.ubuntu.com/>
 
+-   <http://nlpers.blogspot.com/>
+
 ## Mailing Lists
 
 -   DELPH-IN
+
 -   MOSES
+
+-   The
+    \[<http://www.psych.ualberta.ca/~westburylab/downloads/usenetcorpus.download.html>
+    Usenet Corpus\], consisting of 28 million documents (each between
+    500 and 500,000 words in length, from around 48,000 different
+    newsgroups. Licensed under a Creative Commons
+    Attribution-Noncommercial-Share Alike 2.5 Canada License.
 
 ## User Forums
 
