@@ -7,7 +7,8 @@
 -   The \[<http://acl-arc.comp.nus.edu.sg/> ACL Anthology Reference
     Corpus\], a snapshot of the ACL Anthology content up to
     February 2007. 10,921 articles in PDF, and text dumps from
-    \[<http://pdfbox.apache.org/> pdfbox\].
+    \[<http://pdfbox.apache.org/> pdfbox\]. The data is available in
+    \~jread/data/acl-arc.
 
 -   The \[<http://books.nips.cc/> Proceedings of Advances in Neural
     Information Processing Systems\], 24 volumes of PDFs
