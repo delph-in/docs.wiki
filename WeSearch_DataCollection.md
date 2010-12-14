@@ -100,11 +100,12 @@
     Annotated with blogger gender and age. No license information
     provided. Available at \~jread/data/koppel.
 
--   Collecting our own data: topic-focused crawl. Topic keywords used as
-    search terms; top N hits seed a crawl; a
+-   Collecting our own data: either pick technology blogs or conduct a
+    topic-focused crawl (Topic keywords used as search terms; top N hits
+    seed a crawl; a
     \[<http://folk.uio.no/jread/publications/read-paclic10.pdf> weakly
     supervised relevance estimate\] filters potential articles and
-    links. Heuristics and \[<http://code.google.com/p/sitescraper/>
+    links). Heuristics and \[<http://code.google.com/p/sitescraper/>
     [SiteScraper](/SiteScraper)\] for content extraction.
 
 ## Mailing Lists
