@@ -140,6 +140,11 @@
     Proceedings of the NAACL HLT 2010 Workshop on Computational
     Linguistics in a World of Social Media.
 
+-   Nichols, E., Murakami, K., Inui, K., and Matsumoto, Y. (2009)
+    \[<http://cl.naist.jp/~eric-n/papers/bscorpus-pacling2009-paper.pdf>
+    Constructing a Scientific Blog Corpus for Information Credibility
+    Analysis\]. Proceedings of PACLING 2009.
+
 -   Weimer, M., Gurevych, I and Mühlhäuser, M. (2007).
     \[<http://www.aclweb.org/anthology-new/P/P07/P07-2032.pdf>
     Automatically Assessing the Post Quality in Online Discussions on
