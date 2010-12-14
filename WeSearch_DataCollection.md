@@ -24,8 +24,8 @@
 -   \[<http://www.thinkwiki.org/wiki/ThinkWiki>
     [ThinkWiki](/ThinkWiki)\], a collection of reference materials and
     HOWTOs for Think Pad users, with a particular focus on linux. All
-    information found on this wiki is published under the GNU FDL (GNU
-    Free Documentation License).
+    information found on this wiki is published under the GNU Free
+    Documentation License.
 
 -   \[<http://wiki.laptop.org/go/The_OLPC_Wiki> The One Laptop Per Child
     Wiki\] describes work and ideas related to the One Laptop Per Child
@@ -82,6 +82,12 @@
     Massa\] obtained a dump directly from Epinions (but unfortunately
     did not retain the textual data).
 
+-   <http://www.category5.tv/product_reviews/> (creative commons).
+
+-   <http://www.geek.com/> *<span class="small">"© 2010 Geeknet, Inc.
+    "</span>*... but copyright details make no mention of
+    redistribution.
+
 ## Blogs
 
 -   The \[<http://www.icwsm.org/data/> Spinn3r Blog Dataset\] contains
@@ -107,6 +113,15 @@
     supervised relevance estimate\] filters potential articles and
     links). Heuristics and \[<http://code.google.com/p/sitescraper/>
     [SiteScraper](/SiteScraper)\] for content extraction.
+
+-   \[<http://slashdot.org/> [SlashDot](/SlashDot)\] *<span
+    class="small">"All trademarks and copyrights on this page are owned
+    by their respective owners. Comments are owned by the Poster. The
+    Rest © 1997-2010 Geeknet, Inc."</span>*... but copyright details
+    make no mention of redistribution.
+
+-   <http://embraceubuntu.com/> <http://linuxhelp.blogspot.com/>
+    <http://planet.ubuntu.com/>
 
 ## Mailing Lists
 
