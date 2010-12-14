@@ -140,7 +140,7 @@
     Proceedings of the NAACL HLT 2010 Workshop on Computational
     Linguistics in a World of Social Media.
 
--   Weimer, M., Gurevych, I and Muhlhauser, M. (2007).
+-   Weimer, M., Gurevych, I and Mühlhäuser, M. (2007).
     \[<http://www.aclweb.org/anthology-new/P/P07/P07-2032.pdf>
     Automatically Assessing the Post Quality in Online Discussions on
     Software\]. Proceedings of the ACL 2007 Demo and Poster Sessions.
