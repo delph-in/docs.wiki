@@ -107,24 +107,27 @@
     Annotated with blogger gender and age. No license information
     provided. Available at \~jread/data/koppel.
 
--   Collecting our own data: either pick technology blogs or conduct a
-    topic-focused crawl (Topic keywords used as search terms; top N hits
-    seed a crawl; a
-    \[<http://folk.uio.no/jread/publications/read-paclic10.pdf> weakly
-    supervised relevance estimate\] filters potential articles and
-    links). Heuristics and \[<http://code.google.com/p/sitescraper/>
-    [SiteScraper](/SiteScraper)\] for content extraction.
-
 -   \[<http://slashdot.org/> [SlashDot](/SlashDot)\] *<span
     class="small">"All trademarks and copyrights on this page are owned
     by their respective owners. Comments are owned by the Poster. The
     Rest © 1997-2010 Geeknet, Inc."</span>*... but copyright details
     make no mention of redistribution.
 
--   <http://embraceubuntu.com/> <http://linuxhelp.blogspot.com/>
+-   Linux: <http://embraceubuntu.com/> <http://linuxhelp.blogspot.com/>
     <http://planet.ubuntu.com/>
 
--   <http://nlpers.blogspot.com/>
+-   NLP/IR: <http://nlpers.blogspot.com/> <http://lingpipe-blog.com/>
+    <http://apperceptual.wordpress.com/>
+    <http://arnoldit.com/wordpress/> <http://blog.codalism.com/>
+    <http://researchonsearch.blogspot.com/>
+    <http://anand.typepad.com/datawocky/> <http://battellemedia.com/>
+    <http://www.searchenginecaffe.com/>
+
+-   ML: <http://anyall.org/blog/> <http://blog.smola.org/>
+    <http://datamining.typepad.com> <http://www.dataists.com/>
+    <http://mark.reid.name/iem/> <http://mlstat.wordpress.com/>
+    <http://hunch.net/> <http://www.machinedlearnings.com/>
+    <http://thenoisychannel.com/>
 
 ## Mailing Lists
 
