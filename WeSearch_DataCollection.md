@@ -94,6 +94,12 @@ Blogs, Product Reviews and User Forums.
     "</span>*... but copyright details make no mention of
     redistribution.
 
+-   <http://www.reviewlinux.com/>. Creative Commons licensed reviews of
+    linux distributions.
+
+-   <http://news.softpedia.com/cat/Reviews/Linux-software/>
+    'enthusiast'-generated content. Need to request copyright exemption.
+
 ## Blogs
 
 -   The \[<http://www.icwsm.org/data/> Spinn3r Blog Dataset\] contains
