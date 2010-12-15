@@ -1,5 +1,10 @@
 # Background
 
+We are seeking to collect user-generated text to support the evaluation
+of parser adaptation across domain/genre. The proposal specifies five
+types of sources: Open Access Research Literature, Wikipedia, Technology
+Blogs, Product Reviews and User Forums.
+
 # Potential Data Sources
 
 ## Open Access Research Literature
