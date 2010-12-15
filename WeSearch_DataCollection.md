@@ -95,7 +95,7 @@
     44 million blog posts, with metadata including original site and
     topic tags. The \[<http://icwsm.org/2009/data/icwsm-spinn3r.pdf>
     usage agreement\] prohibits redistribution of the content. A sample
-    is available at \~jread/data/spinn3r-sample.xml.
+    is available at \~jread/data/sp inn3r-sample.xml.
 
 -   Glasgow distributes the
     \[<http://ir.dcs.gla.ac.uk/test_collections/> Blogs06\] collection
@@ -114,7 +114,12 @@
     make no mention of redistribution.
 
 -   Linux: <http://embraceubuntu.com/> <http://linuxhelp.blogspot.com/>
-    <http://planet.ubuntu.com/>
+    <http://planet.ubuntu.com/> <http://www.ubuntuhq.com/>
+    <http://polishlinux.org/> <http://linuxhelp.blogspot.com/>
+    <http://www.ubuntu-unleashed.com/> <http://www.linuxscrew.com/>
+    <http://www.fsckin.com/> <http://www.ubuntugeek.com/>
+    <http://bashcurescancer.com/> <http://tweako.com/section/Linux>
+    <http://www.markshuttleworth.com/> <http://ubuntu.philipcasey.com/>
 
 -   NLP/IR: <http://nlpers.blogspot.com/> <http://lingpipe-blog.com/>
     <http://apperceptual.wordpress.com/>
