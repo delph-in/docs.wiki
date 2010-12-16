@@ -66,7 +66,7 @@ of action is the following:
     verify the changes look as expected
 
 4.  Write appropriate methods in validate.py (or a library's validate()
-    method. See the section on \[\#libraries libraries\])
+    method)
 
 When changes are made to libraries:
 
