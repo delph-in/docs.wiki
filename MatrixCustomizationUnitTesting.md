@@ -40,7 +40,7 @@ where the test modules should be placed.
 
 If a module does not have an associated test module (e.g.
 gmcs/linglib/tense\_aspect.py), you should first add one (e.g.
-gmcs/linglib/tests/testTense\_Aspect.py). Next you add a line in
+gmcs/linglib/tests/testTense\_Aspect.py). Next you add a few lines in
 matrix.py to call the tests:
 
 ```
@@ -49,10 +49,11 @@ matrix.py to call the tests:
    3   loader = unittest.defaultTestLoader
    4   runner = unittest.TextTestRunner(verbosity=1)
    5   # other tests...
-   6   print_line()
-   7   print 'Tense and Aspect tests:'
-   8   import gmcs.linglib.tests.testTense_Aspect
-   9   runner.run(loader.loadTestsFromModule(gmcs.linglib.tests.testTense_Aspect))
+   6   # Add the following lines (modified for your test)
+   7   print_line()
+   8   print 'Tense and Aspect tests:'
+   9   import gmcs.linglib.tests.testTense_Aspect
+  10   runner.run(loader.loadTestsFromModule(gmcs.linglib.tests.testTense_Aspect))
 ```
 
 Inside the file (e.g. gmcs/linglib/tests/testTense\_Aspect.py) you
