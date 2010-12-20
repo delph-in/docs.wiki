@@ -1,28 +1,27 @@
 # Background
 
-Given a lattice of lexical hypotheses,
-<sub>a</sub>L<sub>b</sub><sup>i</sup>, and a tagger
-t<sup>j</sup>(<sub>a</sub>L<sub>b</sub><sup>i</sup>), develop a filter
-function, filter(<sub>a</sub>L<sub>b</sub><sup>i</sup>,
-t<sup>j</sup>(<sub>aL</sub>b<sup>i</sup>)), -&gt; (0,1) that discards
-unlikely lexical hypotheses.
+Working with a lattice of lexical hypotheses and an (über)tagger, we
+seek to develop a filtering function that discards unlikely hypotheses.
+The formalisation of the lexical filtering process may be found
+\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/formalisation.pdf>
+here\].
 
 # TNT output for filtering of LE types
 
-One such filter function is to map PTB tags output from the TNT tagger
-onto LE Types:
+One such filter function maps PTB tags output from the TNT tagger onto
+LE Types. Mappings may be derived intuitively from inspection of a
+\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/tnt.le.confusion.pdf>
+confusion matrix\] detailing the choices of TNT with respect to LE
+types.
 
--   t<sup>j</sup>(<sub>a</sub>L<sub>b</sub><sup>i</sup>) :
-    map<sub>t</sub>(t<sup>j</sup>(<sub>a</sub>L<sub>b</sub>)) =
-    map<sub>l</sub>(<sub>a</sub>L<sub>b</sub><sup>i</sup>) =&gt; 1
+An alternative approach is to programmatically find mappings based on
+the preferred outcomes of lexical filtering, (i.e. gains in parser
+efficiency versus losses in parser accuracy and coverage). These
+outcomes may be approximated by examining the relations between TNT
+precision, TNT recall and the lexical ambiguity of LE types.
 
-    -   map<sub>t</sub>() ∩ map<sub>l</sub>() ≠ ∬
-
-Mappings may be derived intuitively from inspection of the
-[TntLeConfusionMatrix](/TntLeConfusionMatrix).
-
-An alternative approach is to programatically find mappings based on the
-desired outcomes of lexical filtering.
+TODO: Parser efficiency is best approximated by parse forests instead of
+the selected best parse.
 
 # Related Work
 
