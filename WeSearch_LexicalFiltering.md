@@ -19,7 +19,7 @@ onto LE Types:
     -   map<sub>t</sub>() ∩ map<sub>l</sub>() ≠ ∬
 
 Mappings may be derived intuitively from inspection of the
-TNTLEConfusionMatrix.
+[TntLeConfusionMatrix](/TntLeConfusionMatrix).
 
 An alternative approach is to programatically find mappings based on the
 desired outcomes of lexical filtering.
