@@ -97,8 +97,6 @@ day are in the same file.
 
 [Anchor(update)](/Anchor%28update%29)
 
-**Note: the following has not been tested as of 2010.12.06**
-
 Sometimes, changes to the customization system yield grammars that
 perform *better* that the gold standard. These changes will produce a
 "DIFFS!" result, but it is not necessarily a bad thing. After opening
