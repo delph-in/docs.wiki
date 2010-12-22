@@ -2,8 +2,8 @@ First of all, the list of all completed items:
 
 -   converge main & cm into one new main branch
 
--   \[<http://pet.opendfki.de/wiki/ProgrammingStyleGuide> code style
-    recommendations fixed\]
+-   \[<http://pet.opendfki.de/wiki/Programming%20Style%20Guide> code
+    style recommendations fixed\]
 
 -   poll for functionality, esp. in input part, has been done
 
