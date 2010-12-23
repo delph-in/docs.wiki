@@ -20,8 +20,22 @@ efficiency versus losses in parser accuracy and coverage). These
 outcomes may be approximated by examining the relations between TNT
 precision, TNT recall and the lexical ambiguity of LE types.
 
-TODO: Parser efficiency is best approximated by parse forests instead of
-the selected best parse.
+## Frequency of LE types, cross-validated across subsets of the WeScience corpus
+
+|          |               |               |
+|----------|---------------|---------------|
+| **type** | **frequency** | **std. dev.** |
+| n        | 3830          | 450           |
+| v        | 1712          | 237           |
+| p        | 1401          | 132           |
+| d        | 1119          | 124           |
+| aj       | 1073          | 126           |
+| av       | 411           | 58            |
+| c        | 381           | 43            |
+| cm       | 129           | 24            |
+| pp       | 61            | 11            |
+| pt       | 15            | 9             |
+| x        | 1             | 1             |
 
 # Related Work
 
