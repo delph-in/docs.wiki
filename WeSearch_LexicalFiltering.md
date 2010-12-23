@@ -20,7 +20,8 @@ efficiency versus losses in parser accuracy and coverage). These
 outcomes may be approximated by examining the relations between TNT
 precision, TNT recall and the lexical ambiguity of LE types.
 
-## Frequency of LE types, cross-validated across subsets of the WeScience corpus
+Frequency of LE types, cross-validated across subsets of the
+[WeScience](WeScience) corpus:
 
 |          |               |               |
 |----------|---------------|---------------|
@@ -36,6 +37,9 @@ precision, TNT recall and the lexical ambiguity of LE types.
 | pp       | 61            | 11            |
 | pt       | 15            | 9             |
 | x        | 1             | 1             |
+
+\[ROC plots of the TNT performance on the most frequent LE types
+<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>\]
 
 # Related Work
 
