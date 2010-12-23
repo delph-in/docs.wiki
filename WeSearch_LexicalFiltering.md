@@ -42,6 +42,8 @@ ROC plots of the TNT performance on the most frequent LE types
 
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>\]
 
+# Related Work
+
 -   Rebecca Driden (2009),
     \[<http://www.dridan.com/research/papers/dridan-phdthesis.pdf> Using
     Lexical Statistics to Improve HPSG Parsing\], PhD Thesis, Saarland
