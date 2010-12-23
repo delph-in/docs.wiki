@@ -39,6 +39,7 @@ Frequency of LE types, cross-validated across subsets of the
 | x        | 1             | 1             |
 
 ROC plots of the TNT performance on the most frequent LE types
+
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>\]
 
 -   Rebecca Driden (2009),
