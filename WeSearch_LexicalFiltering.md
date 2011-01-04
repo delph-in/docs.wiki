@@ -48,7 +48,7 @@ threshold (t):
 
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filter-rate.png>\]
 
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/precision_vs_filter.png>\]
+\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filtering.png>\]
 
 # Related Work
 
