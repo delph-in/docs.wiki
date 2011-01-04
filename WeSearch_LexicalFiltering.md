@@ -48,24 +48,6 @@ type (l) and probability threshold (t):
 
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filter-rate.png>\]
 
-N
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/n.png>\]
-
-V
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/v.png>\]
-
-P
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/p.png>\]
-
-D
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/d.png>\]
-
-AJ
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/aj.png>\]
-
-AV
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/av.png>\]
-
 # Related Work
 
 -   Rebecca Driden (2009),
