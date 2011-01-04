@@ -42,11 +42,13 @@ ROC plots of the TNT performance on the most frequent LE types
 
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>\]
 
-Plots of the true-positive, false-negative and filter rates for each
-handled LE type, where the filter rate is calculated according to le
-type (l) and probability threshold (t):
+A plot of the precision vs. filter rate for each handled LE type, where
+the filter rate is calculated according to le type (l) and probability
+threshold (t):
 
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filter-rate.png>\]
+
+\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/precision_vs_filter.png>\]
 
 # Related Work
 
