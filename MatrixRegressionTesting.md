@@ -148,9 +148,11 @@ committed.
     as expected. If the results are suitable, this profile will become
     the initial gold standard for this new regression test. You can
     examine the results from the [itsdb](/itsdb) podium as follows
-    (assuming your database root is set properly):
+    (assuming your database root is set properly, i.e., to
+    \~/matrix/gmcs/regression\_tests/home/):
 
     -   Options \| Update \| Database list
+    -   select the new profile
     -   Browse \| Results
 
 -   Use the "regression-test-add" command of matrix.py to add the new
