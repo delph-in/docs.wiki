@@ -37,8 +37,6 @@ name as the argument:
 
     python matrix.py regression-test infl-q-aux-verb
 
-**Note: the following has not been tested as of 2010.12.06**
-
 You may also run a single test from a Lisp buffer:
 
 -   From the lisp buffer (of a running LKB), first the steps that only
@@ -48,8 +46,8 @@ You may also run a single test from a Lisp buffer:
 <!-- -->
 
     :pa lkb
-    (setf *customization-root* "~/lingo/grammars/matrix/customize/")
-    (load "~/lingo/grammars/matrix/lisp/matrix-regression-tests.lsp")
+    (setf *customization-root* "~/matrix/gmcs/")
+    (load "~/matrix/lisp/matrix-regression-tests.lsp")
 
 -   Then to run a particular regression test:
 
