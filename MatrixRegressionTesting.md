@@ -127,8 +127,8 @@ committed.
 <!-- -->
 
     :pa lkb
-    (setf *customization-root* "~/lingo/grammars/matrix/customize/")
-    (load "~/lingo/grammars/matrix/lisp/matrix-regression-tests.lsp")
+    (setf *customization-root* "~/matrix/gmcs/")
+    (load "~/matrix/lisp/matrix-regression-tests.lsp")
 
 -   Invoke create-matrix-regression-test() from within Lisp.
     create-matrix-regression-test() takes the names of two files
