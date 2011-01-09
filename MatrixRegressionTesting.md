@@ -9,14 +9,10 @@ uses \[incr tsdb()\] and the LKB to parse the test suite with the
 grammar and verify the results are the same as those in the
 gold-standard profile.
 
-See below for information on how to [\#run
-run](/MatrixRegressionTesting#run_run), [\#add
-add](/MatrixRegressionTesting#add_add), [\#update
-update](/MatrixRegressionTesting#update_update), or [\#maintain
-maintain](/MatrixRegressionTesting#maintain_maintain) regression tests,
-as well as a description of the [\#directory directory
-structure](/MatrixRegressionTesting#directory_directory_structure) of
-the regression test framework.
+See below for information on how to \[\#run run\], \[\#update update\],
+\[\#add add\], or \[\#maintain maintain\] regression tests, as well as a
+description of the \[\#directory directory structure\] of the regression
+test framework.
 
 ## Running Regression Tests
 
@@ -159,12 +155,13 @@ committed.
     regression test to the system (putting all of the files in the right
     places). Be prepared to offer a descriptive comment for the test. Do
     not use any quotation marks in your comment string. Here
-    "choices-file" and "txt-suite-file" should be relative paths to
-    those files, probably scratch/.
+    "choices-file" and "txt-suite" should be relative paths (or just
+    filenames) to those files, starting from
+    gmcs/regression\_tests/scratch/.
 
 <!-- -->
 
-    python matrix.py regression-test-add gmcs/regression_tests/scratch/choices-file gmcs/regression_tests/scratch/txt-suite-file
+    python matrix.py regression-test-add choices-file txt-suite
 
 -   When you're ready to add the files for the regression test to svn:
 
