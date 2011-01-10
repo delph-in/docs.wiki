@@ -68,3 +68,10 @@ Effective threshold ranges for LE Types:
     \[<http://www.dridan.com/research/papers/dridan-phdthesis.pdf> Using
     Lexical Statistics to Improve HPSG Parsing\], PhD Thesis, Saarland
     University
+
+-   Ninomiya, T., Matsuzaki, T., Miyao, Y., Tsuruoka, Y and Tsujii, J.
+    (2010). HPSG Parsing with a Supertagger. In Bunt, H., Merlo, P., and
+    Nivre, J. (Eds.):
+    \[<http://www.springerlink.com/content/978-90-481-9351-6> Trends in
+    Parsing Technology: Dependency Parsing, Domain Adaptation, and Deep
+    Parsing\]. Springer, pp. 243-256.
