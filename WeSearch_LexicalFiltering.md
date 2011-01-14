@@ -20,23 +20,21 @@ efficiency versus losses in parser accuracy and coverage). These
 outcomes may be approximated by examining the relations between TNT
 precision, TNT recall and the lexical ambiguity of LE types.
 
-Frequency of LE types, cross-validated across subsets of the
-[WeScience](WeScience) corpus:
+Frequency of LE types in JH0 parse forest:
 
-|          |               |               |
-|----------|---------------|---------------|
-| **type** | **frequency** | **std. dev.** |
-| n        | 3830          | 450           |
-| v        | 1712          | 237           |
-| p        | 1401          | 132           |
-| d        | 1119          | 124           |
-| aj       | 1073          | 126           |
-| av       | 411           | 58            |
-| c        | 381           | 43            |
-| cm       | 129           | 24            |
-| pp       | 61            | 11            |
-| pt       | 15            | 9             |
-| x        | 1             | 1             |
+|          |               |
+|----------|---------------|
+| **type** | **frequency** |
+| n        | 1,134,661     |
+| p        | 498,443       |
+| v        | 454,513       |
+| d        | 335,667       |
+| aj       | 332,243       |
+| c        | 182,759       |
+| av       | 145,290       |
+| cm       | 33,618        |
+| pp       | 34,496        |
+| pt       | 3,864         |
 
 ROC plots of the TNT performance on the most frequent LE types
 
