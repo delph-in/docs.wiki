@@ -43,8 +43,6 @@ ROC plots of the TNT performance on the most frequent LE types
 A plot of the precision vs. lexical items filtered for each handled LE
 type:
 
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filter-rate.png>\]
-
 \[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filtering.png>\]
 
 Effective threshold ranges for LE Types:
