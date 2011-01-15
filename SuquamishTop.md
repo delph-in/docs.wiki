@@ -17,14 +17,13 @@ a fourth.
 
 ## Local attractions
 
--   Seattle PI &lt;a
-    href="<http://www.seattlepi.com/connelly/433452_JOELWEEKEND.html?source=rss%22%3Ereaction%3C/a%3E>
-    to New York Times &lt;a
-    href="<http://travel.nytimes.com/2011/01/09/travel/09where-to-go.html?scp=1&sq=top%2041&st=cse%22%3Ewrite-up%3C/a%3E>
-    of local destinations.
+-   Seattle PI
+    \[<http://www.seattlepi.com/connelly/433452_JOELWEEKEND.html?source=rss>
+    reaction\] to New York Times
+    \[<http://travel.nytimes.com/2011/01/09/travel/09where-to-go.html?scp=1&sq=top%2041&st=cse>"
+    write-up\] of local destinations.
 
--   &lt;a href="<http://theochocolate.com/%22%3ETheo>
-    Chocolates&lt;/a&gt;
+-   \[<http://theochocolate.com/> Theo Chocolates\]
 
 ## Transportation
 
