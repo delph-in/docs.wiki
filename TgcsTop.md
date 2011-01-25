@@ -115,8 +115,8 @@ Bag of Useful Techniques for Efficient and robust Parsing. In
 Computational Linguistics*. 473-480
 
 Robert Malouf, John Carroll, and Ann Copestake. 2000. Robert Malouf,
-John Carroll, and Ann Copestake. 2000. Effcient feature structure
-operations witout compilation. *Natural Language Engineering*,
+John Carroll, and Ann Copestake. 2000. Efficient feature structure
+operations without compilation. *Natural Language Engineering*,
 1(1):1-18.
 
 Fernando C. N. Pereira. 1985. A structure-sharing representation for
