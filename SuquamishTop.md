@@ -23,7 +23,20 @@ a fourth.
     \[<http://travel.nytimes.com/2011/01/09/travel/09where-to-go.html?scp=1&sq=top%2041&st=cse>"
     write-up\] of local destinations.
 
+-   \[<http://www.bbc.com/travel/feature/20110120-seattles-fremont-neighbourhood>
+    BBC article\] on Fremont, mostly accurate.
+
 -   \[<http://theochocolate.com/> Theo Chocolates\]
+
+-   \[<http://www.frommers.com/destinations/seattle/0032020035.html>
+    Frommers walking tour\] of Fremont
+
+-   \[<http://www.pikeplacemarket.org/> Pike Place Market\] (including
+    \[<http://www.historylink.org/index.cfm?DisplayPage=output.cfm&File_Id=2075>
+    the original Starbucks)\]
+
+-   \[<http://www.seattleartmuseum.org/visit/osp/> Olympic Sculpture
+    Park\]
 
 ## Transportation
 
