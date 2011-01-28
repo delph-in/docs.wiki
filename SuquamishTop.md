@@ -33,7 +33,7 @@ a fourth.
 
 -   \[<http://www.pikeplacemarket.org/> Pike Place Market\] (including
     \[<http://www.historylink.org/index.cfm?DisplayPage=output.cfm&File_Id=2075>
-    the original Starbucks)\]
+    the original Starbucks\])
 
 -   \[<http://www.seattleartmuseum.org/visit/osp/> Olympic Sculpture
     Park\]
