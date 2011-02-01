@@ -1,4 +1,4 @@
-# TGCS: TDL Grammars in C-Sharp
+# TGCS: TDL Grammar Composition System
 
 A project to develop a system for processing DELPH-IN style TDL grammars
 within the .NET and Mono runtime environments.
@@ -63,16 +63,31 @@ the following features:
 -   Additionally, the following grammar-opt-in techniques developed in
     the DELPH-IN community and elsewhere: KEY-daughter first,
     Quick-check (Malouf et al. 2000), and daughter ARGS pruning.
+-   Literature review for ambiguity packing is in progress
 
-### User Interface
+### Application Notes
 
--   Display feature structures in a style inspired by LUI
--   A modern WPF application (not available on Mono)
+-   Centralize grammar engineering tasks in a single software
+    environment
+-   To facilitate MT engineering, the engine supports working with
+    multiple loaded grammars (see image below)
+-   Platform independent command processing will enable a Mono-based
+    interactive client
+-   Built-in support for the standard \[incr tsdb()\] testsuite database
+    format
+-   As with most CLR software, the same executable binary should run on
+    any combination of 32 or 64-bit Mono or .NET
+
+### WPF Client Application
+
+-   Display and interact with feature structures in a style inspired by
+    LUI
+-   Note: WPF support will not be available on Mono
 
 ## TFS Representation
 
 One research goal is to investigate the efficiency--under the intensive
-demands that are characteristic of unification grammars--of a
+demands that are characteristic of unification grammars--of a diffuse
 ***feature-centric TFS representation***. Informed by Pereira (1985),
 Wroblewski (1987), Tomabechi (1991), and recent work by van Lohuizen,
 this project tests an internal representation of DAGs which may minimize
@@ -97,7 +112,7 @@ Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
-\[<http://www.computational-semantics.com/webshare/20101019.png>\]
+\[<http://www.computational-semantics.com/webshare/20110131.png>\]
 
 ## References
 
@@ -155,3 +170,9 @@ France.
 David A. Wroblewski. 1987. Nondestructive graph unification. In
 *Proceedings of the 6th National Conference on Artificial Intelligence
 (AAAI-87)*, 582-589. Morgan Kaufmann.
+
+## Past Images
+
+\[<http://www.computational-semantics.com/webshare/20101019.png>\]
+
+\[<http://www.computational-semantics.com/webshare/20100918.png>\]
