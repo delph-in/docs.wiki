@@ -63,6 +63,9 @@ the following features:
 -   Additionally, the following grammar-opt-in techniques developed in
     the DELPH-IN community and elsewhere: KEY-daughter first,
     Quick-check (Malouf et al. 2000), and daughter ARGS pruning.
+-   Direct daughter unify with skeleton completion: parts of the rule
+    mother TFS which are outside of her rule daughter's coreference
+    extent are only built upon successful daughter unification.
 -   Literature review for ambiguity packing is in progress
 
 ### Application Notes
