@@ -1,4 +1,4 @@
-# TGCS: TDL Grammar Composition System
+# agree : another grammar engineering environment
 
 A project to develop a system for processing DELPH-IN style TDL grammars
 within the .NET and Mono runtime environments.
