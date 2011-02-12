@@ -31,7 +31,7 @@ grammar regression cycle with each new release of the ERG.
 
 FIXME
 
-As of November 2010, we are in the process of releasing the
+As of February 2011, we are in the process of releasing the
 \[<http://redwoods.stanford.edu/ftp/7th/> Seventh Growth\], a
 substantially enlarged new revision of the Redwoods treebank, consisting
 of data sets from several distinct domains, including not only the
@@ -40,7 +40,7 @@ from the LOGON Norwegian-English MT corpus, the [WeScience](WeScience)
 100-article portion of the English Wikipedia and a portion of the
 semantically tagged subset of the Brown corpus (SemCor).
 
-The following table summarizes Redwoods Seventh Growth in terms of the
+The following table summarizes Fifth Seventh Growth in terms of the
 total number of utterances, average string length, and average ambiguity
 rates for three sub-divisions, viz. rejected items (*t-active = 0*),
 fully disambiguated items (*t-active = 1*), and a small number of items
@@ -85,6 +85,8 @@ profile. However, we expect that the reduced distribution provides a
 sufficiently large portion of the dispreferred analyses for high-quality
 stochastic modelling and that the substantial reduction in overall size
 will actually benefit experimentation.
+
+(fix: update instructions for LOGON 'redwoods' script)
 
 See the [LkbInstallation](LkbInstallation) instructions for details, but
 the following should just be sufficient to obtain a full installation of
