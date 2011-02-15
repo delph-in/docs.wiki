@@ -73,7 +73,7 @@ the following features:
 -   Centralize grammar engineering tasks in a single software
     environment
 -   To facilitate MT engineering, the engine supports working with
-    multiple loaded grammars (see image below)
+    multiple loaded grammars (see images below)
 -   Platform independent command processing will enable a Mono-based
     interactive client
 -   Built-in support for the standard \[incr tsdb()\] testsuite database
@@ -115,7 +115,7 @@ Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
-\[<http://www.computational-semantics.com/webshare/20110131.png>\]
+\[<http://www.computational-semantics.com/webshare/20110214.png>\]
 
 ## References
 
@@ -175,6 +175,8 @@ David A. Wroblewski. 1987. Nondestructive graph unification. In
 (AAAI-87)*, 582-589. Morgan Kaufmann.
 
 ## Past Images
+
+\[<http://www.computational-semantics.com/webshare/20110131.png>\]
 
 \[<http://www.computational-semantics.com/webshare/20101019.png>\]
 
