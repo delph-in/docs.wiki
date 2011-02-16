@@ -109,8 +109,6 @@ committed.
 
 [Anchor(add)](/Anchor%28add%29)
 
-**Note: the following has not been tested as of 2010.12.06**
-
 -   Develop choices files and corresponding txt-suites for regression
     tests, and store them in gmcs/regression\_tests/scratch/
     -   Make sure that there's no iso-code line in the choices file.
