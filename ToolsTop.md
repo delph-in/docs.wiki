@@ -43,11 +43,11 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A web interface for grammars made with the LKB that allows easy
         access to inline documentation and minimal corpus search.
 
--   \[wiki:[TgcsTop](TgcsTop) TGCS TDL Grammars in C-Sharp\]
-    ([GlennSlayden](GlennSlayden))
+-   \[wiki:[AgreeTop](AgreeTop) "Agree" grammar engineering
+    environment\] ([GlennSlayden](GlennSlayden))
 
-    -   A project to develop a system for processing DELPH-IN style TDL
-        grammars within the .NET and Mono runtime environments.
+    -   A project to develop a new grammar engineering environment for
+        working with DELPH-IN style TDL grammars.
 
 -   \[<http://coli.uni-saarland.de/~bcramer/train_gm.tar.gz>
     train\_gm.tar.gz\] ([BartCramer](BartCramer))
