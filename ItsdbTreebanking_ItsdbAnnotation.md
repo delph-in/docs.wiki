@@ -42,13 +42,56 @@ The dependencies are color coded:
 -   Orange: Fragmented dependency constructed.
 -   Red: Cyclic.
 
-## Recommended Settings
+### Recommended Settings
 
 -   Number of results stored: 500 ---
     (setf tsdb::\*tsdb-maximal-number-of-results\* 500)
 
     -   when you have a model, the good parse is almost always in the
         top 500, and annotation is much quicker.
+
+### Updating from an old grammar
+
+When updating from gold to new, the first step is to identify the gold
+profile as gold by middle-clicking on it in the [itsdb](/itsdb) window
+(turning that line to gold color), and to identify the new profile as
+the one to be updated, by left-clicking on it (turning that line's color
+to blue). Then in that window, click on Trees--Update, which will launch
+the automatic updating stage, which should take a while, but probably
+less than an hour for this profile. Alternatively you can use the
+'redwoods' export script to achieve this.
+
+Once this is done, you can click on Trees--Summarize--Annotations to get
+a table which will show how many of your items were fully disambiguated
+based on the gold discriminants (t-active=1), and how many need manual
+disambiguation (unannotated), along with other information. Now you need
+to deal with the remaining unannotated items manually. To do this, click
+on Update--Switches--Automatic Update to turn this switch off. Then to
+restrict yourself to only the unannotated items, click on Options--TSQL
+Condition--Unannotated. Now click on Update, and after a short pause,
+the treebanking window will appear, presenting you with the first of the
+items that need manual attention. In many cases, the previous
+discriminants will have served to partially disambiguate, leaving you
+with a few remaining new choices to make, but in some cases it will look
+like you have to start over (either because this item wasn't even parsed
+previously, or because the discriminants are no longer useful). Before
+you groan in these cases, try hitting the magic Reset button (next to
+the Clear button), which will often get you a partially or fully
+disambiguated result after all. This resolves the tree on the basis of
+only manually selected discriminants from the gold profile, rather than
+deduced discriminants as well (which is the norm), meaning that it is
+less likely to fail (with fewer discriminants) but also results in less
+disambiguation.
+
+Once you've found your way to the right tree by selecting appropriate
+discriminants, hit Save as usual, which stores your decisions, and moves
+you to the next unannotated item.
+
+It is easy to confuse oneself with that Options--TSQL Condition setting,
+so once you're done with a stage of updating, it's good to remember to
+reset that constraint to No Condition before (say) asking for the
+Trees--Summarize--Annotations chart again, or you won't get information
+on all of the items in the profile.
 
 ### Normalizing
 
