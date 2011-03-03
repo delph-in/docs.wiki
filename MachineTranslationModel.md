@@ -1,6 +1,7 @@
 ## Parameters Related to Machine Translation Scoring
 
-This page is a repository for informatioin
+This page is a repository for information on translation ranking in the
+Logon model.
 
     (setf *mt-analysis-weight* 0.2)  ; jacy
     (setf *mt-transfer-weight* 0.2)  ; mrs.blm
