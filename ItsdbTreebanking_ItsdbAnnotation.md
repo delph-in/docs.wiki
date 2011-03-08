@@ -66,7 +66,7 @@ a table which will show how many of your items were fully disambiguated
 based on the gold discriminants (t-active=1), and how many need manual
 disambiguation (unannotated), along with other information. Now you need
 to deal with the remaining unannotated items manually. To do this, click
-on Update--Switches--Automatic Update to turn this switch off. Then to
+on Trees--Switches--Automatic Update to turn this switch off. Then to
 restrict yourself to only the unannotated items, click on Options--TSQL
 Condition--Unannotated. Now click on Update, and after a short pause,
 the treebanking window will appear, presenting you with the first of the
