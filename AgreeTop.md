@@ -3,6 +3,9 @@
 A project to develop a system for processing DELPH-IN style TDL grammars
 within the .NET and Mono runtime environments.
 
+*\[<http://www.compling.uw.edu/> UW CLMA\] thesis work of
+[GlennSlayden](GlennSlayden), supervised by [EmilyBender](EmilyBender)*
+
 ## Abstract
 
 ### A new TDL parser and unification engine for the CLI
@@ -26,14 +29,26 @@ fine-grained concurrency.
 
 ## Project Status
 
-As of November 2010, the system loads the Thai matrix grammar and
-produces all correct parses for the 205 sentences in the testsuite. A
-next step is to implement *irules* and *lrules* support--which is not
-required by the Thai grammar--in anticpation of being able to run the
-ERG.
+As of March 2011, the system is able to run the
+\[<http://www.delph-in.net/erg/> English Resource Grammar\] (Flickinger
+et al. 2000) and exactly duplicate all PET derivations for the
+Redwoods/Hike corpus. The system's regression test suite also includes
+smaller grammars such as the Thai matrix grammar. Having completed this
+correctness milestone, work has begun on increasing system performance
+from the current baseline of 4275 unif./sec. to a level comparable with
+the LKB (8626 unif./sec.) or perhaps even PET (53,283 unif./sec.)
 
-Work has been divided into a few components, which currently demonstrate
-the following features:
+Ready to parse 6.03 seconds after loading the ERG and lexicon from TDL
+source, grammar loading is one area where the system generally
+outperforms the existing systems, which points to possible future
+application of this system in enabling a more on-line grammar editing
+workflow.
+
+The system has now also been built (with MonoDevelop) and tested on
+Mono.
+
+Work has been divided into a few components, which demonstrate the
+following features:
 
 ### Type System
 
@@ -51,6 +66,22 @@ the following features:
 -   Fully expand the authored types/constraints
 -   Low-lock concurrency at the single-unification level
 
+### Morpholexical Analyzer
+
+-   Externally-configurable tokenization supports flexible input:
+    arbitrarily overlapping tokens in a single hypothesis, or distinct
+    input hypotheses
+
+-   Stand-off input token format with no whitespace assumptions
+
+-   Chart token mapping empowers the parser and grammar to resolve
+    tokenization alternatives by publishing token character offsets in
+    runtime feature structures
+
+-   Inflection at any position of multi-word lexical entries
+
+-   LKB tokenization options: RegEx lexrule, irregs.tab
+
 ### Concurrency Chart Parser
 
 -   Capitalizing on new OS support for lightweight tasks scheduled with
@@ -62,7 +93,8 @@ the following features:
 -   Rule pre-filter (Kiefer et al. 1999)
 -   Additionally, the following grammar-opt-in techniques developed in
     the DELPH-IN community and elsewhere: KEY-daughter first,
-    Quick-check (Malouf et al. 2000), and daughter ARGS pruning.
+    Quick-check (Malouf et al. 2000), chart dependencies filter,
+    spanning-only rules, and daughter ARGS pruning.
 -   Direct daughter unify with skeleton completion: parts of the rule
     mother TFS which are outside of her rule daughter's coreference
     extent are only built upon successful daughter unification.
@@ -74,8 +106,8 @@ the following features:
     environment
 -   To facilitate MT engineering, the engine supports working with
     multiple loaded grammars (see images below)
--   Platform independent command processing will enable a Mono-based
-    interactive client
+-   Platform independent command processing enables console-based
+    interactive use (i.e. on Mono)
 -   Built-in support for the standard \[incr tsdb()\] testsuite database
     format
 -   As with most CLR software, the same executable binary should run on
@@ -85,6 +117,8 @@ the following features:
 
 -   Display and interact with feature structures in a style inspired by
     LUI
+-   Syntax tree display
+-   Parse chart display
 -   Note: WPF support will not be available on Mono
 
 ## TFS Representation
