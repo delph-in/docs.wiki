@@ -7,7 +7,7 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2011 — 7th Summit: Seattle (**future**)
+-   2011 — 7th Summit: \[wiki:[SuquamishTop](SuquamishTop) Seattle\]
 
 -   2010 — 6th Summit: \[wiki:[ParisTop](ParisTop) Paris\] (co-located
     with \[<http://hpsg2010.linguist.univ-paris-diderot.fr/> HPSG\])
