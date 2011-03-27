@@ -87,7 +87,14 @@ the daughters (if any), in turn, are represented as edges.
     return value), *chart* is no longer a valid handle, nor are any edge
     handles contained in chart.
 
-As I confirmed the above actually works with a practical example, I
-realize one extra function will be needed to compare an edge in the
-chart to a root node (aka start symbol) of the grammar. Watch this space
-for updates!
+In addition to the above methods, which are appropriate to (re-)build
+HPSG derivations, the following is a convenience method that can be used
+for custom setups:
+
+-   **grammar.instantiate-type** ( integer *chart*, string *entity* ) →
+    integer
+
+    Instantiates the type named *entity* and stores a new edge in
+    *chart*. An edge handle (greater than zero) is returned on success;
+    the function will fail in case *entity* does not name a valid type,
+    in which case a negative value is returned.
