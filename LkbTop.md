@@ -7,11 +7,11 @@ feature structures (jointly with other DELPH-IN software using the same
 formalism).
 
 The primary documentation on the LKB is provided by the book
-\[<http://cslipublications.stanford.edu/lkb.html> Implementing Typed
-Feature Structure Grammars\]. Excerpts from the book provide an
-\[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf> tour of the
-LKB\] (although see [LkbInstallation](LkbInstallation) for revised
-installation instructions) and the
+\[<http://cslipublications.stanford.edu/site/1575862603.shtml>
+Implementing Typed Feature Structure Grammars\]. Excerpts from the book
+provide an \[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf>
+tour of the LKB\] (although see [LkbInstallation](LkbInstallation) for
+revised installation instructions) and the
 \[<http://cslipublications.stanford.edu/pdf/1575862603usersmanual.pdf>
 user manual\].
 
