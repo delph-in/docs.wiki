@@ -21,7 +21,7 @@ morphotactic system is working properly:
 |------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
 | **Test**                     | **Details**                                                                                                                                    | **Implemented** |
 | morph-opt-oblig-single-input | 2 PCs, each with one input. One is optional, and the other is obligatory                                                                       | Yes             |
-| morph-impl-expl-disjunction  | 5 PCs, A-&gt;B, B-&gt;C, A-&gt;D, D-&gt;E, A requires (A or B ) and D and E, so both an explicit and implicit disjunction in flags are created | Yes             |
+| morph-impl-expl-disjunction  | 5 PCs, A-&gt;B, B-&gt;C, A-&gt;D, D-&gt;E, A requires (B or C ) and D and E, so both an explicit and implicit disjunction in flags are created | Yes             |
 | morph-req-fbd                | Tests forward- and backward-require and forbid co-occurrence restrictions                                                                      | Yes             |
 | morph-lrt-inputs             | PCs with more complex lexical rule hierarchies are used to test inputs and co-occurrence restrictions                                          | Yes             |
 
