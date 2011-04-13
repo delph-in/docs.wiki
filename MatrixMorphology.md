@@ -17,16 +17,16 @@ lexical rule types, and draw their values from the luk hierarchy.
 The following patterns are, or should be, implemented to ensure the
 morphotactic system is working properly:
 
-|                                |                                                                                      |                 |
-|--------------------------------|--------------------------------------------------------------------------------------|-----------------|
-| **Test**                       | **Details**                                                                          | **Implemented** |
-| morph-optional-pc              | One PC, takes one LT as input, optional                                              | No              |
-| morph-oblig-pc                 | One PC, takes one LT as input, obligatory                                            | No              |
-| morph-optional-pc-lt1-requires | One PC, takes two LTs as input, one LT requires PC                                   | No              |
-| morph-2nd-pc-req-lrt1          | Two sequential PCs, two LTs, oblig PC1 takes both as input, opt PC2 requires LT1     | No              |
-| morph-2nd-pc-fbd-lrt1          | Two sequential PCs, two LTs, oblig PC1 takes both as input, opt PC2 forbids LT1      | No              |
-| morph-implicit-disj            | Two non-sequential PCs, one LT requires both separately, disjunctive flag created    | No              |
-| morph-explicit-disj            | Two non-sequential PCs, one LT disjunctively requires both, disjunctive flag created | No              |
+|                              |                                                                                                                                                |                 |
+|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
+| **Test**                     | **Details**                                                                                                                                    | **Implemented** |
+| morph-opt-oblig-single-input | 2 PCs, each with one input. One is optional, and the other is obligatory                                                                       | Yes             |
+| morph-impl-expl-disjunction  | 5 PCs, A-&gt;B, B-&gt;C, A-&gt;D, D-&gt;E, A requires (A or B ) and D and E, so both an explicit and implicit disjunction in flags are created | Yes             |
+| morph-req-fbd                | Tests forward- and backward-require and forbid co-occurrence restrictions                                                                      | Yes             |
+
+\|\| morph-lrt-inputs \|\| PCs with more complex lexical rule
+hierarchies are used to test inputs and co-occurrence restrictions \|\|
+Yes \|\|;
 
 Note that some tests may be collapsed.
 
