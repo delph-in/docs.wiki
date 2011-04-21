@@ -162,6 +162,9 @@ committed.
     python matrix.py regression-test-add choices-file txt-suite
 
 -   When you're ready to add the files for the regression test to svn:
+    If you get an error message saying the gold directory is not found,
+    please check whether you have set your CUSTOMIZATIONROOT in .bashrc
+    to your current gmcs directory
 
 <!-- -->
 
