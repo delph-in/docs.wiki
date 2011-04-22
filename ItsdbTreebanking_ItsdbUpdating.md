@@ -17,8 +17,9 @@ the annotator with any new decisions that need to be made).
 
 ## Fully Automatic Update
 
-1.  Select the gold standard profile (middle button) \[&lt;font
-    color="gold"&gt;something.n&lt;/font&gt;\]
+1.  Select the gold standard profile (middle button; if you don't have a
+    middle button, click on Compare--Source Database to choose the gold
+    profile) \[&lt;font color="gold"&gt;something.n&lt;/font&gt;\]
 
 2.  Select the target profile (Left button) \[&lt;font
     color="lightblue"&gt;something/grammar&lt;/font&gt;\]
