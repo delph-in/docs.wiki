@@ -54,12 +54,13 @@ The dependencies are color coded:
 
 When updating from gold to new, the first step is to identify the gold
 profile as gold by middle-clicking on it in the [itsdb](/itsdb) window
-(turning that line to gold color), and to identify the new profile as
-the one to be updated, by left-clicking on it (turning that line's color
-to blue). Then in that window, click on Trees--Update, which will launch
-the automatic updating stage, which should take a while, but probably
-less than an hour for this profile. Alternatively you can use the
-'redwoods' export script to achieve this.
+(turning that line to gold color; if you don't have a middle button,
+click on Compare--Source Database to choose the gold profile), and to
+identify the new profile as the one to be updated, by left-clicking on
+it (turning that line's color to blue). Then in that window, click on
+Trees--Update, which will launch the automatic updating stage, which
+should take a while, but probably less than an hour for this profile.
+Alternatively you can use the 'redwoods' export script to achieve this.
 
 Once this is done, you can click on Trees--Summarize--Annotations to get
 a table which will show how many of your items were fully disambiguated
