@@ -19,10 +19,12 @@ You can generate from a profile with stored MRSes (by, e.g. thinning
 normalize with
 (setf tsdb::\*redwoods-semantix-hook\* "mrs::get-mrs-string").
 
-First select the profile with MRSes as the Gold Profile (middle click).
-Then create a new profile with the same skeleton, and select it (left
-click). Set Process---Switches---generate. Make sure you have a grammar
-loaded that can generate. Then do Process--All Items.
+First select the profile with MRSes as the Gold Profile (middle click;
+if you don't have a middle button, click on Compare--Source Database to
+choose the gold profile). Then create a new profile with the same
+skeleton, and select it (left click). Set Process---Switches---generate.
+Make sure you have a grammar loaded that can generate. Then do
+Process--All Items.
 
 You can check whether the generated output includes the input parse as
 follows. Select the profile with MRSes as the Gold Profile (middle
