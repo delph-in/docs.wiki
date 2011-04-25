@@ -5,6 +5,8 @@ maintainability).
 
 ## Lexical types
 
+In gmcs.linglib.lexbase:
+
     # all types of lexical items (on lexicon page)
     ALL_LEX_TYPES = ['noun', 'verb', 'det', 'aux', 'adj']
 
