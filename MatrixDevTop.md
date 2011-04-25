@@ -18,6 +18,9 @@ Matrix developers.
 
 -   \["matrixdef File Syntax"\]
 
+-   [MatrixDevConventions](MatrixDevConventions) (Listing of global
+    variables and other conventions)
+
 -   [MatrixRegressionTesting](MatrixRegressionTesting)
 
 -   [MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
