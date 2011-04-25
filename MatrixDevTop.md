@@ -14,25 +14,25 @@ structure\], and \[\#links other links\].
 A collection of documentation regarding the Matrix project, aimed at
 Matrix developers.
 
--   \["MatrixTDBProcedures"\] (Current as of Sept 2009, for MatrixTDB2)
-
--   \["MatrixTDB2Tables"\] (2009 version switched to MatrixTDB2 from
-    MatrixTDB)
+-   \["Updating the Customization System"\]
 
 -   \["matrixdef File Syntax"\]
-
--   \["Updating the Customization System"\]
 
 -   [MatrixRegressionTesting](MatrixRegressionTesting)
 
 -   [MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
 
--   [MatrixValidationDebugging](MatrixValidationDebugging) (Deprecated.
-    See the section on \[\#matrixpy matrix.py\])
-
 -   [MatrixMorphology](MatrixMorphology)
 
 -   [PythonIdioms](PythonIdioms)
+
+-   \["MatrixTDBProcedures"\] (Current as of Sept 2009, for MatrixTDB2)
+
+-   \["MatrixTDB2Tables"\] (2009 version switched to MatrixTDB2 from
+    MatrixTDB)
+
+-   [MatrixValidationDebugging](MatrixValidationDebugging) (Deprecated.
+    See the section on \[\#matrixpy matrix.py\])
 
 # Matrix Repository
 
