@@ -57,30 +57,28 @@ u.washington.edu as the domain)
 [Anchor(customizationroot)](/Anchor%28customizationroot%29)
 
 Several matrix.py commands (such as "install", "vivify", and
-"regression-test") require CUSTOMIZATIONROOT be set as an environment
-variable, with the value being the "gmcs" directory of the Matrix branch
-being used. The purpose is so the scripts can reliably find the files
-necessary for processing. For example:
-
-    export CUSTOMIZATIONROOT=~/matrix/trunk/gmcs
-
-or
-
-    export CUSTOMIZATIONROOT=~/matrix/branches/mybranch/gmcs
-
-This command may be run in a terminal (note: it will be set only for the
-current session) or put into \~/.bashrc (be sure to run .bashrc or start
-a new session so it will be set).
-
-Alternatively, you can use the --customizationroot (short form: -C)
-option of matrix.py (use "matrix.py --help" for more information). For
-example:
+"regression-test") require the environment variable CUSTOMIZATIONROOT to
+be set, with the value being the "gmcs" directory of the Matrix branch
+being used. In most cases this can, and should, be set as an option to
+matrix.py (--customizationroot (short form: -C)). For example:
 
     python matrix.py --customizationroot=gmcs/ regression-test
 
 or
 
     python matrix.py -C gmcs/ regression-test
+
+If necessary, the variable may be set with an export command, which
+would be valid for the current session. This export command may be
+placed in \~/.bashrc so the variable is set each time a session is
+started. Assuming the directory matrix/ exists is the home directory,
+the export commands would look like this for trunk:
+
+    export CUSTOMIZATIONROOT=~/matrix/trunk/gmcs
+
+or like this for a branch:
+
+    export CUSTOMIZATIONROOT=~/matrix/branches/mybranch/gmcs
 
 ## Matrix.py
 
@@ -89,48 +87,63 @@ or
 matrix.py is a top-level script used mainly by developers to do a wide
 range of tasks, such as customization, validation, unit-testing,
 regression-testing, and installing. The command python matrix.py --help
-prints the following (as of 2010.12.06):
+prints the following (as of 2011.04.26):
 
     Usage: matrix.py [OPTION] COMMAND [ARGS...]
 
     OPTIONS:
-        --cr (-C) PATH                 : Set CUSTOMIZATIONROOT to PATH.
-        --help (-h)                    : Print this help message.
-
+        --customizationroot (-C) PATH
+                    Set CUSTOMIZATIONROOT to PATH.
+        --cheap-hack
+                    Add a blank morphological rule to irules.tdl (if it is
+                    empty) to workaround a bug in Cheap.
+        --warning (-w)
+                    Print warnings when running validate.
+        --help (-h) [COMMAND]
+                    Print a usage message about COMMAND (if specified) or
+                    else all commands and examples.
+        
     COMMANDS:
-        customize (c) PATH [DEST]      : Customize the choices file at PATH,
-                                         with the output going to DEST (if
-                                         specified) or PATH. PATH is either a
-                                         directory or a choices file.
+        customize (c) PATH [DEST]
+                    Customize the grammar at PATH, with the output written to
+                    DEST or the directory at PATH. PATH points to a choices
+                    file or a directory that contains a choices file.
         customize-and-flop (cf) PATH [DEST]
-                                       : Customize the choices file at PATH,
-                                         then flop the resulting grammar.
-        validate (v) PATH              : Validate the choices file at PATH.
-        regression-test (r) [TEST]     : Run regression TEST (runs all tests if
-                                         TEST is not specified).
+                    Customize and flop the grammar at PATH, with the output
+                    written to DEST or the directory at PATH. PATH points to a
+                    choices file or a directory that contains a choices file.
+        validate (v) PATH
+                    Validate the choices file at PATH.
+        regression-test (r) [TEST]
+                    Run regression test TEST (if specified) or else all tests.
         regression-test-add (ra) CHOICES TXTSUITE
-                                       : Add CHOICES and TXTSUITE as a new
-                                         regression test.
+                    Add CHOICES (a choices file) and TXTSUITE (a text file
+                    containing test sentences) as a new regression test. Both
+                    CHOICES and TXTSUITE are filenames, not paths, and the
+                    respective files should exist in the scratch directory
+                    (gmcs/regression_tests/scratch/).
         regression-test-update (ru) TEST
-                                       : Update the gold standard of TEST to use
-                                         the results of the current system.
-        unit-test (u)                  : Run all unit tests.
-        install (i) PATH               : Install a custom instance of the Grammar
-                                         Matrix Customization System at the PATH
-                                         specified on the default server.
-        vivify                         : Install a new version of the Grammar
-                                         Matrix Customization System to the live
-                                         site after verifying the code has been
-                                         tested and committed to SVN.
+                    Update the gold standard of TEST to use the results of the
+                    current system.
+        unit-test (u)
+                    Run all unit tests.
+        install (i) PATH
+                    Install a custom instance of the Grammar Matrix
+                    Customization System and Questionnaire at the PATH
+                    specified on the default server (Homer).
+        vivify (v)
+                    Install a new version of the Grammar Matrix Customization
+                    System and Questionnaire to the live site after verifying
+                    the code has been tested and committed to SVN.
 
     EXAMPLES:
-        matrix.py customize ../choices/Finnish
-        matrix.py cf ../choices/Finnish
-        matrix.py v ../choices/Finnish
-        matrix.py -C gmcs/ r
-        matrix.py ra Cree_choices Cree_test_suite
-        matrix.py install my_matrix
-        matrix.py vivify
+      matrix.py customize ../choices/Finnish
+      matrix.py cf ../choices/Finnish
+      matrix.py v ../choices/Finnish
+      matrix.py --customizationroot=gmcs/ r
+      matrix.py -C gmcs/ ra Cree_choices Cree_test_suite
+      matrix.py -C gmcs/ install my_matrix
+      matrix.py -C gmcs/ vivify
 
 # Directory Structure
 
@@ -152,13 +165,22 @@ directories and files for a single branch (e.g. in trunk):
             tdlhierarchy.py         [module for tdl hierarchies]
         linglib/          [Libraries for linguistic phenomena]
             tests/                  [unit tests for linglib]
+            agreement_features.py
             argument_optionality.py
+            auxiliaries.py
             case.py
+            coordination.py
             direct_inverse.py
+            features.py
             lexbase.py              [classes shared by lexicon.py and morphotactics.py]
+            lexical_items.py        [should probably be merged with lexicon.py]
             lexicon.py
             morphotactics.py
             negation.py
+            parameters.py
+            verbal_features.py
+            word_order.py
+            yes_no_questions.py
         regression-tests/ [code and resources for regression testing]
         sample-choices/   [sample choices files displayed on the live site]
         sql_profiles/     [code and resources for MatrixTDB]
