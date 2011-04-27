@@ -134,7 +134,8 @@ asterisk), so as to not interfere with access control.
 
 -   KellyO'Hara
 
--   [StephanOepen](StephanOepen)
+-   [StephanOepen](StephanOepen) (June 25-29; allergic to all kinds of
+    seafood)
 
 -   [PetyaOsenova](PetyaOsenova)
 
