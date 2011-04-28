@@ -155,20 +155,12 @@ committed.
     not use any quotation marks in your comment string. Here
     "choices-file" and "txt-suite" should be relative paths (or just
     filenames) to those files, starting from
-    gmcs/regression\_tests/scratch/.
+    gmcs/regression\_tests/scratch/. If successful, the files will be
+    added (but not committed) to SVN.
 
 <!-- -->
 
     python matrix.py regression-test-add choices-file txt-suite
-
--   When you're ready to add the files for the regression test to svn:
-    If you get an error message saying the gold directory is not found,
-    please check whether you have set your CUSTOMIZATIONROOT in .bashrc
-    to your current gmcs directory
-
-<!-- -->
-
-    gmcs/regression_tests/svnadd-regression-test.sh lg-name
 
 -   When you're finished adding all your regression tests:
 
