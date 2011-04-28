@@ -74,8 +74,6 @@ asterisk), so as to not interfere with access control.
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
--   [ScottHalgrim](/ScottHalgrim)
-
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
@@ -120,8 +118,6 @@ asterisk), so as to not interfere with access control.
 
 -   [DavidMartinez](/DavidMartinez)
 
--   [BillMcNeill](BillMcNeill)
-
 -   [ManuelMedina](/ManuelMedina)
 
 -   [PavelMihaylov](PavelMihaylov)
@@ -131,8 +127,6 @@ asterisk), so as to not interfere with access control.
 -   [EricNichols](/EricNichols)
 
 -   [JeremyNicholson](/JeremyNicholson)
-
--   KellyO'Hara
 
 -   [StephanOepen](StephanOepen) (June 25-29; allergic to all kinds of
     seafood)
