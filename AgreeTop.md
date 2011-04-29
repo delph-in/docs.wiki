@@ -29,14 +29,22 @@ fine-grained concurrency.
 
 ## Project Status
 
-As of March 2011, the system is able to run the
+As of April 2011, the system is able to run the
 \[<http://www.delph-in.net/erg/> English Resource Grammar\] (Flickinger
 et al. 2000) and exactly duplicate all PET derivations for the
 Redwoods/Hike corpus. The system's regression test suite also includes
 smaller grammars such as the Thai matrix grammar. Having completed this
-correctness milestone, work has begun on increasing system performance
-from the current baseline of 4275 unif./sec. to a level comparable with
-the LKB (8626 unif./sec.) or perhaps even PET (53,283 unif./sec.)
+correctness milestone, some performance work has been undertaken, and
+this has enabled the system to complete the Hike task with a throughput
+of 11,670 unifications per second, compared to the LKB at 6,705
+unif./sec. and PET at 53,283 unif./sec.
+
+Recent results pointed out limitations in the original 'feature-centric'
+idea (described below) and the system now uses a hybrid form of hashed
+edge storage in which a single TFS is no longer diffusely represented
+across centralized (global) edge pools. In particular, synchronization
+penalties for pools requiring concurrent access cancelled the
+anticipated benefits.
 
 Ready to parse 6.03 seconds after loading the ERG and lexicon from TDL
 source, grammar loading is one area where the system generally
@@ -81,6 +89,8 @@ following features:
 -   Inflection at any position of multi-word lexical entries
 
 -   LKB tokenization options: RegEx lexrule, irregs.tab
+
+-   Concurrent analysis (per input token)
 
 ### Concurrency Chart Parser
 
