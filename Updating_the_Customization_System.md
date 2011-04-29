@@ -58,9 +58,11 @@ of action is the following:
         a drop-down box) must be added to deffile.py.
 
 2.  If any old choices have become obsolete, the version number in
-    choices.py must be incremented. Furthermore, a new up-revving method
-    that converts choices files of version *n-1* to the current version
-    *n* must be added. See the comments in choices.py for details.
+    choices.py (specifically, in the current\_version method on the
+    ChoicesFile class) must be incremented. Furthermore, a new
+    up-revving method that converts choices files of version *n-1* to
+    the current version *n* must be added. See the comments in
+    choices.py for details.
 
 3.  Install the system to a test location (NOT the live site), then
     verify the changes look as expected
