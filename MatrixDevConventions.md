@@ -18,7 +18,7 @@ In gmcs.linglib.lexbase:
 In gmcs.choices, in the definition of the class
 [ChoicesFile](/ChoicesFile):
 
-    ######################################################################
+      ######################################################################
       # Conversion methods: each of these functions assumes the choices
       # file has already been loaded, then converts an older version into
       # a newer one, updating both old key names and old value names.
@@ -31,3 +31,6 @@ In gmcs.choices, in the definition of the class
       # That way the calls always contain an old name and a new name.
       def current_version(self):
         return 23
+
+That return value should be updated whenever a new uprev function (and
+thus a new choices file version) is defined.
