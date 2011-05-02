@@ -64,8 +64,6 @@ asterisk), so as to not interfere with access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [AnetteFrank](/AnetteFrank)
-
 -   [JeffGood](JeffGood)
 
 -   [MichaelGoodman](MichaelGoodman)
