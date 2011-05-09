@@ -20,9 +20,7 @@ asterisk), so as to not interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
-
-(June 25-29)
+-   [EmilyBender](EmilyBender) (June 25-29)
 
 -   [RichardBergmair](RichardBergmair)
 
