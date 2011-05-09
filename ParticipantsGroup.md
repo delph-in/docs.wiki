@@ -22,6 +22,8 @@ asterisk), so as to not interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
+(June 25-29)
+
 -   [RichardBergmair](RichardBergmair)
 
 -   [FrancisBond](FrancisBond)
