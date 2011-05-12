@@ -45,7 +45,7 @@ double occupancy, add $15/night for a third adult and $25 for a fourth.
 
 -   **25-26** Plenary
 
--   **27-19** Subgroup Activities
+-   **27-29** Subgroup Activities
 
 ## Previous and Future Meetings
 
