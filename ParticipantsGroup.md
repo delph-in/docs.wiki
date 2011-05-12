@@ -139,7 +139,7 @@ asterisk), so as to not interfere with access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [UlrichSchaefer](UlrichSchaefer)
+-   [UlrichSchaefer](UlrichSchaefer) (regrets)
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
