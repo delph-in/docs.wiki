@@ -43,6 +43,10 @@ double occupancy, add $15/night for a third adult and $25 for a fourth.
 
 ## Schedule
 
+-   **25-26** Plenary
+
+-   **27-19** Subgroup Activities
+
 ## Previous and Future Meetings
 
 -   2011 7th Summit: Suquamish/Seattle (quasi-co-located with ACL)
