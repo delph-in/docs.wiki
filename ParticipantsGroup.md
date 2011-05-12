@@ -52,8 +52,6 @@ asterisk), so as to not interfere with access control.
 
 -   [RebeccaDridan](RebeccaDridan)
 
--   [AndreasEisele](/AndreasEisele)
-
 -   [LivEllingsen](/LivEllingsen)
 
 -   [VaughanEveleigh](/VaughanEveleigh)
@@ -81,8 +79,6 @@ asterisk), so as to not interfere with access control.
 -   [AurelieHerbelot](/AurelieHerbelot)
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
-
--   [MichaJellinghaus](/MichaJellinghaus)
 
 -   [MartinKay](/MartinKay)
 
@@ -115,8 +111,6 @@ asterisk), so as to not interfere with access control.
 -   [MontserratMarimon](/MontserratMarimon)
 
 -   [DavidMartinez](/DavidMartinez)
-
--   [ManuelMedina](/ManuelMedina)
 
 -   [PavelMihaylov](PavelMihaylov)
 
