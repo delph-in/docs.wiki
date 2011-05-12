@@ -24,7 +24,7 @@ asterisk), so as to not interfere with access control.
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (June 25-29)
 
 -   [AntonioBranco](AntonioBranco)
 
