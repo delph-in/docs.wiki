@@ -64,7 +64,7 @@ asterisk), so as to not interfere with access control.
 
 -   [JeffGood](JeffGood)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (June 25-29)
 
 -   [VaryaGracheva](VaryaGracheva)
 
