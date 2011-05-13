@@ -149,7 +149,7 @@ asterisk), so as to not interfere with access control.
 
 -   [KirilSimov](/KirilSimov)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (June 25-29)
 
 -   [SaraStymne](SaraStymne)
 
