@@ -58,7 +58,7 @@ asterisk), so as to not interfere with access control.
 
 -   [DanFlickinger](DanFlickinger)
 
--   [AntskeFokkens](AntskeFokkens)
+-   [AntskeFokkens](AntskeFokkens) (June 25-29)
 
 -   [SanaeFujita](/SanaeFujita)
 
