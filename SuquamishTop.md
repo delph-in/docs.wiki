@@ -71,7 +71,7 @@ indoor swimming pool and an outdoor hot tub.
 
 -   **25-27** Plenary
 
--   **27-29** Subgroup Activities
+-   **28-29** Subgroup Activities
 
 ## Previous and Future Meetings
 
