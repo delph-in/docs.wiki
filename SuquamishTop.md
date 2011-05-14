@@ -69,7 +69,7 @@ indoor swimming pool and an outdoor hot tub.
 
 ## Schedule
 
--   **25-26** Plenary
+-   **25-27** Plenary
 
 -   **27-29** Subgroup Activities
 
