@@ -12,13 +12,14 @@ To reserve a room at the Clearwater Resort, call +1 866-609-8700 (24
 hours/day). Note: That number might not work from outside the US. They
 can also be reached by email at: reservations -at- clearwatercasino.com.
 Specify that you are with the DELPH-IN group for our group rates
-(water-view rooms for $119/night + tax, non-view rooms for $99/night +
-tax, both include breakfast). These rates are the same for single or
-double occupancy, add $15/night for a third adult and $25 for a fourth.
+(water-view rooms for US$119/night + tax, non-view rooms for US$99/night
++ tax, both include breakfast). These rates are the same for single or
+double occupancy, add US$15/night for a third adult and US$25 for a
+fourth.
 
 ## Registration
 
-The registration fee will be approximately $200-$250 per person,
+The registration fee will be approximately US$200-250 per person,
 depending on how many attendees we have. (Costs are partially offset by
 a generous donation from the Utilika Foundation.) The registration fee
 will cover meeting room rental, coffee breaks and lunch for all five
