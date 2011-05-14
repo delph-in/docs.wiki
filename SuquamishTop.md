@@ -16,6 +16,31 @@ Specify that you are with the DELPH-IN group for our group rates
 tax, both include breakfast). These rates are the same for single or
 double occupancy, add $15/night for a third adult and $25 for a fourth.
 
+## Registration
+
+The registration fee will be approximately $200-$250 per person,
+depending on how many attendees we have. (Costs are partially offset by
+a generous donation from the Utilika Foundation.) The registration fee
+will cover meeting room rental, coffee breaks and lunch for all five
+days, plus the excursion/banquet on June 27th.
+
+## Activities/Climate (what to bring)
+
+The Seattle area has been having an unusually cold spring, thanks to a
+strong La Niña effect. It is not known yet but not unlikely that this
+trend towards below-normal temperatures will continue through June. Our
+normal average high temperature in June is 71 F (21 C) and our normal
+average low is 53 F (11 C). It is not uncommon to have some light rain
+in June. Please pack accordingly!
+
+The planned excursion will include a boat ride (about 1:15 each way) as
+well as some time for hiking on trails in a state park. Please bring an
+extra (warm) layer for the boat ride and appropriate shoes.
+
+The Clearwater Resort has a rocky beach --- pretty for walking, but not
+meant for swimming (the water is cold year round). There is also an
+indoor swimming pool and an outdoor hot tub.
+
 ## Local attractions
 
 -   Seattle PI
