@@ -86,7 +86,7 @@ asterisk), so as to not interfere with access control.
 
 -   [JongBokKim](JongBokKim)
 
--   [PrescottKlassen](/PrescottKlassen)
+-   [PrescottKlassen](/PrescottKlassen) (June 25-29)
 
 -   [TinaKluewer](/TinaKluewer)
 
