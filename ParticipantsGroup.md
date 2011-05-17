@@ -14,9 +14,7 @@ asterisk), so as to not interfere with access control.
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
--   [TimBaldwin](TimBaldwin)
-
-(June 25-27)
+-   [TimBaldwin](TimBaldwin) (June 25-27)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
