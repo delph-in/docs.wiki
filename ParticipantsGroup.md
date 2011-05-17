@@ -129,7 +129,8 @@ asterisk), so as to not interfere with access control.
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (expects to attend June 25-27 at
+    least)
 
 -   [LauriePoulson](LauriePoulson)
 
