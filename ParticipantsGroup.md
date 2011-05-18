@@ -106,6 +106,8 @@ asterisk), so as to not interfere with access control.
 
 -   [JanToreLonning](/JanToreLonning)
 
+(regrettably not, this year)
+
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [MontserratMarimon](/MontserratMarimon) (expects to attend June
