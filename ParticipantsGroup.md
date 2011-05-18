@@ -38,7 +38,7 @@ asterisk), so as to not interfere with access control.
 
 -   [AnnCopestake](AnnCopestake)
 
--   [FranciscoCosta](FranciscoCosta)
+-   [FranciscoCosta](FranciscoCosta) (not going)
 
 -   [PeterCorbett](/PeterCorbett)
 
