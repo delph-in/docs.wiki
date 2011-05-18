@@ -174,6 +174,8 @@ asterisk), so as to not interfere with access control.
 
 -   [RuiWang](/RuiWang)
 
+-   [DavidWax](/DavidWax)
+
 -   [JaehyungYang](/JaehyungYang)
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
