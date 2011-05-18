@@ -58,6 +58,8 @@ asterisk), so as to not interfere with access control.
 
 -   [DanFlickinger](DanFlickinger)
 
+-   [LeaFrermann](/LeaFrermann)
+
 -   [AntskeFokkens](AntskeFokkens) (June 25-29)
 
 -   [SanaeFujita](/SanaeFujita)
@@ -150,6 +152,8 @@ asterisk), so as to not interfere with access control.
 -   [JoaoSilva](JoaoSilva)
 
 -   [KirilSimov](/KirilSimov) (regrets)
+
+-   Iliana Simova
 
 -   [GlennSlayden](GlennSlayden) (June 25-29)
 
