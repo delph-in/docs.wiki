@@ -159,7 +159,7 @@ asterisk), so as to not interfere with access control.
 
 -   [SaraStymne](SaraStymne)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) (June 25-29)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
