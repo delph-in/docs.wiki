@@ -32,7 +32,7 @@ asterisk), so as to not interfere with access control.
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (sorry, can't make it)
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
