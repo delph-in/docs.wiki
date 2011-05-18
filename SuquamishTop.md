@@ -67,6 +67,32 @@ indoor swimming pool and an outdoor hot tub.
 
 ## Transportation
 
+The Clearwater Resort is reached by taking the ferry from Downtown
+Seattle to Bainbridge Island. A shuttle from the resort meets most
+ferries (during the casino's open hours). The ferry terminal is on the
+water front in downtown Seattle. To get to Seattle from Portland, we
+recommend Amtrak (yes, a train!). There is a 6:15 departure from
+Portland (PDX) on 6/24, which arrives in Seattle (SEA) at 9:45pm, for
+$50 one way, as well as earlier departures that same day. The train
+station (King St station) in Seattle is about half a mile from the ferry
+terminal (though it is not recommended to go on foot after dark). From
+Sea-Tac airport, you can take Link Light Rail to downtown to catch the
+ferry. Get off at the Pioneer Square station, which is again about half
+a mile from the ferry terminal.
+
+-   \[<http://www.wsdot.com/ferries/schedule/ScheduleDetailByRoute.aspx?route=sea-bi>
+    Seattle/Bainbridge ferry schedule\]
+
+-   \[<http://tickets.amtrak.com/itd/amtrak> Amtrak\] search PDX to SEA
+
+-   \[<http://maps.google.com/maps?f=d&source=s_d&saddr=516+3rd+Avenue,+Seattle,+WA+98104-2392+(AmTrak-King+Street+Station)&daddr=Seattle+Ferry+Terminal,+Seattle,+King,+Washington&hl=en&geocode=FW1N1gIddWS1-CFmWdge4xcu1w%3BFdFb1gId8ES1-CnZIwDrr2qQVDFO23-W8-lepg&mra=prev&sll=47.600685,-122.334195&sspn=0.008913,0.021672&ie=UTF8&z=16>
+    Directions\] from King St station (Amtrak in Seattle) to ferry
+    terminal\]
+
+-   \[<http://maps.google.com/maps?f=d&source=s_d&saddr=Sea-Tac+Airport,+Seattle,+WA&daddr=Seattle+Ferry+Terminal,+Seattle,+King,+Washington&hl=en&geocode=FVbu0wIdHdK1-CG3N9zHxNnTmQ%3BFdFb1gId8ES1-CnZIwDrr2qQVDFO23-W8-lepg&mra=ls&dirflg=r&ttype=dep&date=05%2F18%2F11&time=3:00pm&noexp=0&noal=0&sort=def&sll=47.62694,-122.339725&sspn=0.570135,1.387024&ie=UTF8&z=11&start=0>
+    Directions\] from Sea-Tac airport to ferry terminal, via Link Light
+    Rail.
+
 ## Schedule
 
 -   **25-27** Plenary
