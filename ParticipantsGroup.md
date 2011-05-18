@@ -104,9 +104,7 @@ asterisk), so as to not interfere with access control.
 
 -   [ElisabethLien](/ElisabethLien)
 
--   [JanToreLonning](/JanToreLonning)
-
-(regrettably not, this year)
+-   [JanToreLonning](/JanToreLonning)(regrettably not, this year)
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
