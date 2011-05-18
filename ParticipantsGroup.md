@@ -26,7 +26,7 @@ asterisk), so as to not interfere with access control.
 
 -   [FrancisBond](FrancisBond) (June 25-29)
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) (regrets)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
@@ -124,7 +124,7 @@ asterisk), so as to not interfere with access control.
 -   [StephanOepen](StephanOepen) (June 25-29; allergic to all kinds of
     seafood)
 
--   [PetyaOsenova](PetyaOsenova)
+-   [PetyaOsenova](PetyaOsenova) (regrets)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
@@ -149,7 +149,7 @@ asterisk), so as to not interfere with access control.
 
 -   [JoaoSilva](JoaoSilva)
 
--   [KirilSimov](/KirilSimov)
+-   [KirilSimov](/KirilSimov) (regrets)
 
 -   [GlennSlayden](GlennSlayden) (June 25-29)
 
