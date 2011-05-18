@@ -52,7 +52,7 @@ asterisk), so as to not interfere with access control.
 
 -   [RebeccaDridan](RebeccaDridan) (June 25-29)
 
--   [LivEllingsen](/LivEllingsen)
+-   [LivEllingsen](/LivEllingsen) (keeping the kid company at home)
 
 -   [VaughanEveleigh](/VaughanEveleigh)
 
@@ -153,7 +153,7 @@ asterisk), so as to not interfere with access control.
 
 -   [KirilSimov](/KirilSimov) (regrets)
 
--   Iliana Simova
+-   [IlianaSimova](/IlianaSimova)
 
 -   [GlennSlayden](GlennSlayden) (June 25-29)
 
