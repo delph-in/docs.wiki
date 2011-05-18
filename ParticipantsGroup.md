@@ -167,7 +167,7 @@ asterisk), so as to not interfere with access control.
 
 -   [HansUszkoreit](HansUszkoreit)
 
--   [ErikVelldal](ErikVelldal)
+-   [ErikVelldal](ErikVelldal) (not able to attend)
 
 -   [AlineVillavicencio](/AlineVillavicencio)
 
