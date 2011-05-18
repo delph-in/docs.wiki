@@ -108,7 +108,8 @@ asterisk), so as to not interfere with access control.
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (expects to attend June
+    25-28)
 
 -   [DavidMartinez](/DavidMartinez)
 
