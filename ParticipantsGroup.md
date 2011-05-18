@@ -50,7 +50,7 @@ asterisk), so as to not interfere with access control.
 
 -   [ScottDrellishak](ScottDrellishak)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) (June 25-29)
 
 -   [LivEllingsen](/LivEllingsen)
 
