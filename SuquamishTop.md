@@ -23,7 +23,7 @@ The registration fee will be approximately US$200-250 per person,
 depending on how many attendees we have. (Costs are partially offset by
 a generous donation from the Utilika Foundation.) The registration fee
 will cover meeting room rental, coffee breaks and lunch for all five
-days, plus the excursion/banquet on June 27th.
+days, plus the excursion/banquet on June 26th.
 
 ## Activities/Climate (what to bring)
 
@@ -70,6 +70,8 @@ indoor swimming pool and an outdoor hot tub.
 ## Schedule
 
 -   **25-27** Plenary
+
+    -   **26** afternoon/evening: excursion
 
 -   **28-29** Subgroup Activities
 
