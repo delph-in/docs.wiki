@@ -74,7 +74,7 @@ asterisk), so as to not interfere with access control.
 
 -   [PetterHaugereid](PetterHaugereid)
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (regrets not coming)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
