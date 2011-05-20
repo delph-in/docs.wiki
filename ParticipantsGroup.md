@@ -26,7 +26,8 @@ asterisk), so as to not interfere with access control.
 
 -   [FrancisBond](FrancisBond) (June 25-29)
 
--   [AntonioBranco](AntonioBranco) (regrets)
+-   [AntonioBranco](AntonioBranco) (unfortunately not able to attend
+    this year: I have to be in METAFORUM, in Budapest)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
