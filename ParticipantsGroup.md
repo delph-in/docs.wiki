@@ -56,7 +56,7 @@ asterisk), so as to not interfere with access control.
 
 -   [VaughanEveleigh](/VaughanEveleigh)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (June 25-29)
 
 -   [LeaFrermann](/LeaFrermann)
 
