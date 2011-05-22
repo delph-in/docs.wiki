@@ -1,7 +1,7 @@
 # DELPH-IN 2011 Summit Schedule
 
 This page will have the Schedule for the
-\[wiki:[SuquamishTop](SuquamishTop)\|Squamish\] meeting.
+\[wiki:[SuquamishTop](SuquamishTop) Squamish\] meeting.
 
 Currently it has a list of potential talks and topics.
 
@@ -20,10 +20,10 @@ Japanese, and English)* Jong-Bok and Sanghoun
 
 ### Demos
 
-\* *\[wiki:[KrgTop](KrgTop)\|KRG\] (Korean Resource Grammar) and an MT
+\* *\[wiki:[KrgTop](KrgTop) KRG\] (Korean Resource Grammar) and an MT
 system / Korean MT project*, Jong-Bok and Sanghoun
 
-\* *\[wiki:[MtJaen](MtJaen)\|[JaEn](/JaEn)\] --- large scale rule
+\* *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
 acquisition* [PetterHaugereid](PetterHaugereid)
 
 ## Topics
