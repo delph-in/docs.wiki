@@ -9,4 +9,16 @@ Currently it has a list of potential talks and topics.
 
 ## Talks
 
+### Site Updates
+
+\* *Trondheim* Dorothee Beermann
+
+\* *Developing an MT system through Deep Language Processing (Korean,
+Japanese, and English)* Jong-Bok and Sanghoun
+
+### Demos
+
+\* KRG (Korean Resource Grammar) and an MT system / Korean MT project,
+Jong-Bok and Sanghoun
+
 ## Topics
