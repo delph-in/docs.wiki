@@ -1,7 +1,7 @@
 # DELPH-IN 2011 Summit Schedule
 
-This page will have the Schedule for the [Squamash](/SquamashTop)
-meeting.
+This page will have the Schedule for the
+\[wiki:[SuquamishTop](SuquamishTop)\|Squamish\] meeting.
 
 Currently it has a list of potential talks and topics.
 
@@ -16,9 +16,14 @@ Currently it has a list of potential talks and topics.
 \* *Developing an MT system through Deep Language Processing (Korean,
 Japanese, and English)* Jong-Bok and Sanghoun
 
+\* *NTU: Multilingual Processing* [FrancisBond](FrancisBond)
+
 ### Demos
 
-\* KRG (Korean Resource Grammar) and an MT system / Korean MT project,
-Jong-Bok and Sanghoun
+\* *\[wiki:[KrgTop](KrgTop)\|KRG\] (Korean Resource Grammar) and an MT
+system / Korean MT project*, Jong-Bok and Sanghoun
+
+\* *\[wiki:[MtJaen](MtJaen)\|[JaEn](/JaEn)\] --- large scale rule
+acquisition* [PetterHaugereid](PetterHaugereid)
 
 ## Topics
