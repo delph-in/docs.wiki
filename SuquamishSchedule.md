@@ -27,3 +27,6 @@ system / Korean MT project*, Jong-Bok and Sanghoun
 acquisition* [PetterHaugereid](PetterHaugereid)
 
 ## Topics
+
+-   *Long-term planning, for both software maintenance and the long-term
+    health of the DELPH-IN consortium* [RebeccaDridan](RebeccaDridan)
