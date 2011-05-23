@@ -73,7 +73,7 @@ asterisk), so as to not interfere with access control.
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
--   [PetterHaugereid](PetterHaugereid)
+-   [PetterHaugereid](PetterHaugereid) (June 25-29)
 
 -   [LarsHellan](/LarsHellan) (regrets not coming)
 
