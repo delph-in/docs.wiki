@@ -59,7 +59,7 @@ asterisk), so as to not interfere with access control.
 
 -   [DanFlickinger](DanFlickinger) (June 25-29)
 
--   [LeaFrermann](/LeaFrermann)
+-   [LeaFrermann](/LeaFrermann) (June 25-29)
 
 -   [AntskeFokkens](AntskeFokkens) (June 25-29)
 
@@ -97,7 +97,8 @@ asterisk), so as to not interfere with access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni)
+-   [ValiaKordoni](ValiaKordoni) (probably June 25-26; I will afterwards
+    be at METAFORUM in Budapest)
 
 -   [AlexLascarides](AlexLascarides)
 
@@ -154,7 +155,7 @@ asterisk), so as to not interfere with access control.
 
 -   [KirilSimov](/KirilSimov) (regrets)
 
--   [IlianaSimova](/IlianaSimova)
+-   [IlianaSimova](/IlianaSimova) (June 25-29)
 
 -   [GlennSlayden](GlennSlayden) (June 25-29)
 
