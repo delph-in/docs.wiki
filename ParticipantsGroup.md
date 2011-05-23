@@ -166,9 +166,7 @@ asterisk), so as to not interfere with access control.
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
--   [JesseTseng](JesseTseng)
-
-(sadly unable)
+-   [JesseTseng](JesseTseng) (sadly unable)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
