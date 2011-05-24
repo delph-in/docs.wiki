@@ -181,7 +181,7 @@ asterisk), so as to not interfere with access control.
 
 -   [RuiWang](/RuiWang)
 
--   [DavidWax](/DavidWax)
+-   [DavidWax](/DavidWax) (June 25-29)
 
 -   [JaehyungYang](/JaehyungYang)
 
