@@ -26,6 +26,11 @@ system / Korean MT project*, Jong-Bok and Sanghoun
 \* *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
 acquisition* [PetterHaugereid](PetterHaugereid)
 
+### Talks
+
+\* "Minimal Recursion Semantics and Query-Focused Text Summarization"
+Prescott Klassen (University of Washington CLMA Student)
+
 ## Topics
 
 -   *Long-term planning, for both software maintenance and the long-term
