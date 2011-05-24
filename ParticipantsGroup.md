@@ -18,7 +18,7 @@ asterisk), so as to not interfere with access control.
 
 -   [DorotheeBeermann](/DorotheeBeermann) (June 26-27)
 
--   [NuriaBel](/NuriaBel)
+-   [NuriaBel](/NuriaBel) (regrets)
 
 -   [EmilyBender](EmilyBender) (June 25-29)
 
