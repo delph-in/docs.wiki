@@ -42,14 +42,14 @@ Checking for isomorphism mainly involves checking that the variables
 appear in the same arguments of the predicates and QEQs. One also should
 check that the variable properties are the same.
 
-One way to accomplished this task is through a recursive procedure:
-Given two lists of unmapped variables (one from each MRS), assume a
-mapping between two variables and then repeat on the remaining
-variables. Variables that can be mapped are those that appear on the
-same position in the same kind of predicate (e.g. ARG0 on a
-\_def\_q\_rel), and have the same properties. If no remaining variables
-can be mapped and the lists are not empty, backtrack and try other
-mappings until one is found. If one is found, the MRSs are isomorphic.
+One way to accomplish this task is through a recursive procedure: Given
+two lists of unmapped variables (one from each MRS), assume a mapping
+between two variables and then repeat on the remaining variables.
+Variables that can be mapped are those that appear on the same position
+in the same kind of predicate (e.g. ARG0 on a \_def\_q\_rel), and have
+the same properties. If no remaining variables can be mapped and the
+lists are not empty, backtrack and try other mappings until one is
+found. If one is found, the MRSs are isomorphic.
 
 ### Optimizations
 
@@ -63,7 +63,7 @@ listed below:
 -   Check the number of relations, HCONS, etc.
 -   Only map variables between the same type of relation (e.g. don't try
     to map \_def\_q\_rel with dog\_n\_rel) and same type of argument
-    (e.g. ARG1s of dog\_n\_rel)
+    (e.g. ARG0s of dog\_n\_rel)
 -   \* Further, only map variables that appear in the same positions of
     the same relations across the whole MRS (i.e. don't just look at one
     relation, but all of them. In the first MRS example above, u4 has
