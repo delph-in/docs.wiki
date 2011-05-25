@@ -35,7 +35,8 @@ asterisk), so as to not interfere with access control.
 
 -   [JohnCarroll](JohnCarroll) (sorry, can't make it)
 
--   [SérgioCastro](/S%C3%A9rgioCastro) (expect to attend June 25-27)
+-   [SérgioCastro](/S%C3%A9rgioCastro) (regrets not being able to
+    attend)
 
 -   [AnnCopestake](AnnCopestake)
 
@@ -151,7 +152,7 @@ asterisk), so as to not interfere with access control.
 
 -   [MelanieSiegel](/MelanieSiegel)
 
--   [JoaoSilva](JoaoSilva) (expects to attend June 25-27)
+-   [JoaoSilva](JoaoSilva) (June 25-27)
 
 -   [KirilSimov](/KirilSimov) (regrets)
 
