@@ -12,7 +12,7 @@ asterisk), so as to not interfere with access control.
 
 -   [DarrenAppling](DarrenAppling)
 
--   [TaniaAvgustinova](TaniaAvgustinova)
+-   [TaniaAvgustinova](TaniaAvgustinova) (Joining via Skype)
 
 -   [TimBaldwin](TimBaldwin) (June 25-27)
 
