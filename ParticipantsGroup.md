@@ -69,7 +69,7 @@ asterisk), so as to not interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman) (June 25-29)
 
--   [VaryaGracheva](VaryaGracheva) (June 25-29 tentatively)
+-   [VaryaGracheva](VaryaGracheva) (June 25-28 tentatively)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
