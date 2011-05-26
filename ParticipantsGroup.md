@@ -44,7 +44,7 @@ asterisk), so as to not interfere with access control.
 
 -   [PeterCorbett](/PeterCorbett)
 
--   [SusanColowick](/SusanColowick)
+-   [SusanColowick](/SusanColowick) (June 26)
 
 -   [BartCramer](BartCramer)
 
@@ -140,7 +140,7 @@ asterisk), so as to not interfere with access control.
 -   [WoodleyPackard](/WoodleyPackard) (expects to attend June 25-27 at
     least)
 
--   [JonathanPool](JonathanPool)
+-   [JonathanPool](JonathanPool) (June 26, maybe more)
 
 -   [LauriePoulson](LauriePoulson)
 
