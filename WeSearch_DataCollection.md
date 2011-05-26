@@ -5,7 +5,66 @@ of parser adaptation across domain/genre. The proposal specifies five
 types of sources: Open Access Research Literature, Wikipedia, Technology
 Blogs, Product Reviews and User Forums.
 
-# Potential Data Sources
+# Collected Data
+
+All data and scripts are in
+/ltg/jread/workspace/wesearch/data-collection. The content has been
+extracted by finding the most specific element that contains all the
+relevant text (for example, blog posts typically contain some element
+with an attribute indicating that is the content element). All mark-up
+related to rendering has been retained for now. Sentences were obtained
+from \[<http://www.cis.uni-muenchen.de/~wastl/misc/> tokenizer\], the
+same program used when creating [WikiWoods](WikiWoods).
+
+|            |           |           |               |           |
+|------------|-----------|-----------|---------------|-----------|
+| **Domain** | **Genre** | **Texts** | **Sentences** | **Words** |
+| nlp        | blogs     | 1,638     | 47,400        | 709,744   |
+| linux      | blogs     | 2,847     | 97,821        | 1,033,425 |
+| linux      | forums    | 10,411    | 96,433        | 977,476   |
+| linux      | reviews   | 249       | 14,778        | 287,638   |
+| linux      | wiki      | 317       | 40,993        | 801,068   |
+
+NLP blogs were obtained in mid-April from the following sites:
+
+-   \[<http://blog.cyberling.org>\]
+
+-   \[<http://gameswithwords.fieldofscience.com>\]
+
+-   \[<http://lingpipe-blog.com>\]
+
+-   \[<http://nlpers.blogspot.com>\]
+
+-   \[<http://thelousylinguist.blogspot.com>\]
+
+Linux blogs were also downloaded in mid-April, from:
+
+-   \[<http://embraceubuntu.com>\]
+
+-   \[<http://www.linuxscrew.com>\]
+
+-   \[<http://www.markshuttleworth.com>\]
+
+-   \[<http://www.ubuntugeek.com>\]
+
+-   \[<http://ubuntu.philipcasey.com>\]
+
+-   \[<http://www.ubuntu-unleashed.com>\]
+
+Linux forums were extracted from the Unix & Linux subset of the April
+2011 \[<http://blog.stackoverflow.com/category/cc-wiki-dump/> Stack
+Exchange Creative Commons Dump\]. In this set a text corresponds to a
+post (be it a question or an answer). If necessary threads can be
+reconstructed by using the primary/new id xref file.
+
+Linux reviews are from \[<http://www.softpedia.com/reviews/linux/>\].
+They possible require some manual cleaning - each review typically ends
+with a sentence like 'Check out these screenshots'
+
+The Linux wiki set was created following the method used for
+[WikiWoods](WikiWoods).
+
+# Other Potential Sources
 
 ## Open Access Research Literature
 
