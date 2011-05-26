@@ -38,13 +38,13 @@ asterisk), so as to not interfere with access control.
 -   [SérgioCastro](/S%C3%A9rgioCastro) (regrets not being able to
     attend)
 
--   [AnnCopestake](AnnCopestake)
-
--   [FranciscoCosta](FranciscoCosta) (not going)
-
 -   [SusanColowick](/SusanColowick) (June 26)
 
+-   [AnnCopestake](AnnCopestake)
+
 -   [PeterCorbett](/PeterCorbett)
+
+-   [FranciscoCosta](FranciscoCosta) (not going)
 
 -   [BartCramer](BartCramer)
 
