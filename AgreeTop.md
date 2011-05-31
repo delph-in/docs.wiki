@@ -108,7 +108,8 @@ following features:
 -   Direct daughter unify with skeleton completion: parts of the rule
     mother TFS which are outside of her rule daughter's coreference
     extent are only built upon successful daughter unification.
--   Literature review for ambiguity packing is in progress
+-   Ambiguity packing with exhaustive unpacking (Oepen and
+    Carroll, 2000)
 
 ### Application Notes
 
