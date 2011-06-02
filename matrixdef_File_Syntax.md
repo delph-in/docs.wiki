@@ -60,3 +60,12 @@ consistent. The definition above produces the following HTML:
     name="neg-infl-type" value="main"&gt;main verbs only [BR](/BR)
     &lt;input type="radio" name="neg-infl-type" value="aux-main"&gt;any
     finite verb (main or auxiliary)&lt;br&gt;[BR](/BR)
+
+Select (which creates drop-downs) may also have additional syntax. A
+'select' line may be followed by one or more lines specifying the values
+in the drop-down. These values can be defined overtly as radio button
+values are defined above. Alternatively, or in addition, select lines
+may be followed by a 'fill' statement that can take zero or more
+arguments, e.g., fillregex p=number\[0-9\]+\_name n=1, where the
+arguments in this example are p=pattern and n=1. Possible arguments are
+defined in deffile.py.
