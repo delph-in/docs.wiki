@@ -30,19 +30,14 @@ are interested to learn from participants about the following:
 ## Questions
 
 -   When have syntactic and semantic features not panned out in
-
-experiments you’ve done? What were the applications you were targeting?
-What genres of text? What kind of features?
-
--   What applications or tasks have you thought about but held back
-
-from because of insufficiently precise/deep linguistic feature
-extraction?
-
--   What other kinds of applications or tasks would you like to work
-
-on, if only there were richer data sources over which to train feature
-extractors?
+    experiments you’ve done? What were the applications you were
+    targeting? What genres of text? What kind of features?
+-   What applications or tasks have you thought about but held back from
+    because of insufficiently precise/deep linguistic feature
+    extraction?
+-   What other kinds of applications or tasks would you like to work on,
+    if only there were richer data sources over which to train feature
+    extractors?
 
 ## Agenda
 
