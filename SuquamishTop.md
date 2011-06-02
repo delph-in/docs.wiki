@@ -8,9 +8,14 @@ WA.
 
 ## Accommodations
 
-To reserve a room at the Clearwater Resort, call +1 866-609-8700 (24
-hours/day). Note: That number might not work from outside the US. They
-can also be reached by email at: reservations -at- clearwatercasino.com.
+To reserve a room at the Clearwater Resort, try one of the following:
+
+-   call +1 866-609-8700 (24 hours/day). Note: This number works only
+    from within the US.
+-   call +1 360-598-8700 (PDT business hours are best). This number is
+    not toll free and should work from anywhere.
+-   email reservations -at- clearwatercasino.com
+
 Specify that you are with the DELPH-IN group for our group rates
 (water-view rooms for US$119/night + tax, non-view rooms for US$99/night
 + tax, both include breakfast). These rates are the same for single or
