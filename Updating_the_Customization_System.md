@@ -118,8 +118,38 @@ Don't forget to \[\#committing commit\] the changes.
 
 6.  svn update
 
-7.  svn commit Vivify to the live site with the following command:
+7.  svn commit
+
+8.  Close any associated Trac tickets Vivify to the live site with the
+    following command:
 
 <!-- -->
 
     python matrix.py vivify
+
+# Regarding Trac and SVN
+
+We use \[<https://lemur.ling.washington.edu/trac/matrix/> a Trac
+instance\] for our bug/ticket tracking. Trac has some convenient
+functions, and it's good practice to make use of them. For instance, 'r'
+followed by a number generates a link to Trac's source code browser for
+that revision, and '\#' followed by a number generates a link to a Trac
+ticket. A good way to use these is:
+
+-   In your SVN commit message, point to the Trac ticket it addresses,
+    such as:
+
+<!-- -->
+
+    matrix.py: Added the ability to remove and rename regression tests.
+               Fixes Trac #78
+
+-   When you close or modify a Trac ticket, point to the code revision
+    of changes related to that ticket, such as:
+
+<!-- -->
+
+    Completed in r18481
+
+-   This way, users viewing tickets or code in Trac can easily see the
+    related changes to the project for each revision or bug.
