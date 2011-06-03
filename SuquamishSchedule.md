@@ -44,6 +44,18 @@ discussions. The business meeting will be on the afternoon of the 27th.
     Extraction* Feiyu Xu, Hong Li, Yi Zhang and Hans Uszkoreit (DFKI: Yi
     Zhang)
 
+-   *n-Way unification* Glenn Slayden
+
+-   *Birds of a feather report*
+
+-   *Multilingual Parallel Corpus Annotation: using the Little Prince*
+    Sanghoun Song and Varya Gracheva (UW)
+
+-   *Using Information Structure to Improve MT* Sanghoun Song (UW)
+
+-   *Reliability metrics and validation tools for datasets with deep
+    linguistic information* Sérgio Castro (NLX)
+
 -   *[PanLex](/PanLex): A Panlingual Lexicon*Jonathan Pool and Susan
     Colowick (Utilika Foundation) 26th afternoon
 
