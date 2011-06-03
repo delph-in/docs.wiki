@@ -48,7 +48,8 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   *n-Way unification* Glenn Slayden
 
--   *Birds of a feather report*
+-   *\[wiki:[BirdsofaFeather2011](BirdsofaFeather2011) Birds of a
+    feather report\]*
 
 -   *Multilingual Parallel Corpus Annotation: using the Little Prince*
     Sanghoun Song and Varya Gracheva (UW)
