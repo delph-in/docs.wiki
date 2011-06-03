@@ -117,8 +117,15 @@ prints the following (as of 2011.04.26):
                     choices file or a directory that contains a choices file.
         validate (v) PATH
                     Validate the choices file at PATH.
-        regression-test (r) [TEST]
-                    Run regression test TEST (if specified) or else all tests.
+        regression-test [-TASK] [TESTS]
+                    Run regression test TASK (or all tasks if unsprecified)
+                    over TEST (or all tests if unspecified). TASKS can be any
+                    of the following and can be combined (e.g. -vc):
+                      [none]       : run all tests
+                      -v : validate and report errors
+                      -c : customize and report errors
+                      -p : customize and parse, report differences with gold
+                    TESTS can be a single test name or a list of names.
         regression-test-add (ra) CHOICES TXTSUITE
                     Add CHOICES (a choices file) and TXTSUITE (a text file
                     containing test sentences) as a new regression test. Both
@@ -128,6 +135,13 @@ prints the following (as of 2011.04.26):
         regression-test-update (ru) TEST
                     Update the gold standard of TEST to use the results of the
                     current system.
+        regression-test-remove (rr) TEST
+                    Remove TEST from the regression test suite. This command
+                    removes all files checked into subversion.
+        regression-test-rename (rn) OLDTEST NEWTEST
+                    Rename OLDTEST to NEWTEST. This is performed with a call
+                    to 'svn mv' on the files in the repository. Remember to
+                    commit your changes.
         unit-test (u)
                     Run all unit tests.
         install (i) PATH
@@ -144,6 +158,8 @@ prints the following (as of 2011.04.26):
       matrix.py cf ../choices/Finnish
       matrix.py v ../choices/Finnish
       matrix.py --customizationroot=gmcs/ r
+      matrix.py -C gmcs/ r -v
+      matrix.py -C gmcs/ r -cp vso-aux-before-vp Fore
       matrix.py -C gmcs/ ra Cree_choices Cree_test_suite
       matrix.py -C gmcs/ install my_matrix
       matrix.py -C gmcs/ vivify
