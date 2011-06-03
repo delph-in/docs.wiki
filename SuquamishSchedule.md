@@ -46,7 +46,41 @@ discussions. The business meeting will be on the afternoon of the 27th.
     Extraction* Feiyu Xu, Hong Li, Yi Zhang and Hans Uszkoreit (DFKI: Yi
     Zhang)
 
--   *n-Way unification* Glenn Slayden
+-   *n-Way unification* [GlennSlayden](GlennSlayden)
+
+    *Abstract*
+
+    -   The unification of directed acyclic graphs (DAG) representing
+        linguistic Typed Feature Structures (TFS) is the most costly
+        computational operation in the processing of unification
+        grammars. Parsing a simple sentence with a competent natural
+        language grammar can involve hundreds of thousands of
+        unification operations, each operating on graphs of several
+        hundred nodes or more. This intense computational sink has
+        motivated considerable research into algorithms for efficient
+        DAG unification. Tomabechi (1991, 1992) describes an algorithm
+        which exhibits no over-copying; accordingly, is used by most
+        modern unification parsers. In this work, I present a new
+        unification algorithm, n-way unification, that improves on this
+        method by further reducing the space required for scratch fields
+        and the time consumed traversing coreference forwarding chains.
+        By postponing descent into any substructures for which
+        reentrancies are not yet resolved, the algorithm computes a
+        unilateral, monotonic traversal through any number of TFS
+        arguments, reducing the complexity of accounting for coreference
+        chains. This descent ensures that verifying type compatibility
+        or writing new structure at each variable-arity set of nodes is
+        definitive, allowing the related scratch fields to be discarded
+        posthaste. Additionally, because the algorithm requires no
+        temporary storage in the argument TFSes, it is inherently
+        thread-safe. To find the descent, n-way unification takes as
+        input, for each argument TFS, a tally of reentrancies for each
+        coreference equivalence class. These reference sets are
+        invariant for the life of each TFS, and they permit the
+        algorithm to descend into coreferenced substructures only when
+        no further nodes can join their introducing equivalence class. I
+        show that the set of tallies is a trivial byproduct of producing
+        the new structures, allowing the approach to be sustained.
 
 -   *\[wiki:[BirdsofaFeather2011](BirdsofaFeather2011) Birds of a
     feather report\]*
@@ -68,38 +102,39 @@ discussions. The business meeting will be on the afternoon of the 27th.
 -   *[PanLex](/PanLex): A Panlingual Lexicon*Jonathan Pool and Susan
     Colowick (Utilika Foundation) 26th afternoon
 
-Abstract:
+    *Abstract*
 
-[PanLex](/PanLex), now under development at Utilika Foundation, is a
-panlingual lexical translation graph. It currently documents
-translations among about 17 million lemmas in about 6 thousand language
-varieties. [PanLex](/PanLex) originated in 2005 with research on lexical
-translation inference at the Turing Center of the University of
-Washington. It is implemented as a PostgreSQL database offering limited
-web and API access for content contribution, editing, and retrieval.
-Interns from six universities are currently extending its features.
+    -   [PanLex](/PanLex), now under development at Utilika Foundation,
+        is a panlingual lexical translation graph. It currently
+        documents translations among about 17 million lemmas in about 6
+        thousand language varieties. [PanLex](/PanLex) originated in
+        2005 with research on lexical translation inference at the
+        Turing Center of the University of Washington. It is implemented
+        as a PostgreSQL database offering limited web and API access for
+        content contribution, editing, and retrieval. Interns from six
+        universities are currently extending its features.
 
-The design of [PanLex](/PanLex) permits lexical data of variable depth,
-to accommodate shallow data and thus promote panlingual coverage.
-[PanLex](/PanLex) links translations from diverse sources, permitting
-algorithmic translation inference (demo). Annotations of word class,
-domain, explanatory definition, and other metadata support lexical
-disambiguation. The provenance of each fact in the database is
-documented.
+        The design of [PanLex](/PanLex) permits lexical data of variable
+        depth, to accommodate shallow data and thus promote panlingual
+        coverage. [PanLex](/PanLex) links translations from diverse
+        sources, permitting algorithmic translation inference (demo).
+        Annotations of word class, domain, explanatory definition, and
+        other metadata support lexical disambiguation. The provenance of
+        each fact in the database is documented.
 
-Potential applications of [PanLex](/PanLex) translation include
-summarization, search, tagging, messaging, telemedicine, and games.
-Utilika Foundation welcomes help with the integration of
-[PanLex](/PanLex) into multilingual grammar engineering, and with the
-exploitation of grammar engineering for the enrichment of
-[PanLex](/PanLex). ˉ
+        Potential applications of [PanLex](/PanLex) translation include
+        summarization, search, tagging, messaging, telemedicine, and
+        games. Utilika Foundation welcomes help with the integration of
+        [PanLex](/PanLex) into multilingual grammar engineering, and
+        with the exploitation of grammar engineering for the enrichment
+        of [PanLex](/PanLex).
 
 ## Topics
 
 -   *Long-term planning, for both software maintenance and the long-term
     health of the DELPH-IN consortium* [RebeccaDridan](RebeccaDridan)
 
-Discussions:
+## Discussions
 
 -   Formal specifications of file formats (e.g., what is a well-formed
     representation of an MRS) (UW)
