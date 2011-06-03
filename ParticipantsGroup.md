@@ -142,7 +142,7 @@ asterisk), so as to not interfere with access control.
 
 -   [JonathanPool](JonathanPool) (June 26)
 
--   [LauriePoulson](LauriePoulson)
+-   [LauriePoulson](LauriePoulson) (June 25-29)
 
 -   [CjRupp](/CjRupp)
 
