@@ -21,9 +21,11 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   *Washington* [EmilyBender](EmilyBender)
 
--   *Oslo* Stephen Oepen
+-   *Oslo* [StephanOepen](StephanOepen)
 
 -   *Stanford* [DanFlickinger](DanFlickinger)
+
+-   *DFKI/Coli* [YiZhang](YiZhang)
 
 ### Talks and Demos
 
@@ -55,6 +57,12 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   *Reliability metrics and validation tools for datasets with deep
     linguistic information* Sérgio Castro (NLX)
+
+-   *Status Report on the Mandarin Chinese Grammar (MCG)*
+    [YiZhang](YiZhang)
+
+-   *Large-scale corpus-driven PCFG approximation of ERG: 50 million
+    trees, is it enough?* [YiZhang](YiZhang)
 
 -   *[PanLex](/PanLex): A Panlingual Lexicon*Jonathan Pool and Susan
     Colowick (Utilika Foundation) 26th afternoon
@@ -93,10 +101,13 @@ exploitation of grammar engineering for the enrichment of
 Discussions:
 
 -   Formal specifications of file formats (e.g., what is a well-formed
-    representation of an MRS)
--   Grammar catalogue++: What can we do with scripts?
+    representation of an MRS) (UW)
+-   Grammar catalogue++: What can we do with scripts? (UW)
 -   Grammar indexing/documentation: How can we annotate grammars to map
-    constraints to phenomena?
+    constraints to phenomena? (UW)
+-   Shared C++ MRS library/tools Yi (shared Python/PERL tools ---
+    Francis)
+-   MRS/WordNet integration
 
 ### Small group activities
 
