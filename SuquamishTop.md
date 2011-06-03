@@ -100,6 +100,8 @@ a mile from the ferry terminal.
 
 ## Schedule
 
+-   \[wiki:[SuquamishSchedule](SuquamishSchedule) Schedule Page\]
+
 -   **25-27** Plenary
 
     -   **26** afternoon/evening: excursion
