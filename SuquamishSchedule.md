@@ -79,3 +79,8 @@ exploitation of grammar engineering for the enrichment of
 
 -   *Long-term planning, for both software maintenance and the long-term
     health of the DELPH-IN consortium* [RebeccaDridan](RebeccaDridan)
+
+## Organization
+
+-   Francis Bond (NTU) Program Chair
+-   Stephan Oepen (Oslo) Program Chair
