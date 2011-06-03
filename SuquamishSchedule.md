@@ -99,35 +99,35 @@ discussions. The business meeting will be on the afternoon of the 27th.
 -   *Large-scale corpus-driven PCFG approximation of ERG: 50 million
     trees, is it enough?* [YiZhang](YiZhang)
 
--   *[PanLex](/PanLex): A Panlingual Lexicon*Jonathan Pool and Susan
-    Colowick (Utilika Foundation) 26th afternoon
+-   *PanLex: A Panlingual Lexicon* Jonathan Pool and Susan Colowick
+    (Utilika Foundation) 26th afternoon
 
     *Abstract*
 
-    -   [PanLex](/PanLex), now under development at Utilika Foundation,
-        is a panlingual lexical translation graph. It currently
-        documents translations among about 17 million lemmas in about 6
-        thousand language varieties. [PanLex](/PanLex) originated in
-        2005 with research on lexical translation inference at the
-        Turing Center of the University of Washington. It is implemented
-        as a PostgreSQL database offering limited web and API access for
-        content contribution, editing, and retrieval. Interns from six
+    -   PanLex, now under development at Utilika Foundation, is a
+        panlingual lexical translation graph. It currently documents
+        translations among about 17 million lemmas in about 6 thousand
+        language varieties. PanLex originated in 2005 with research on
+        lexical translation inference at the Turing Center of the
+        University of Washington. It is implemented as a PostgreSQL
+        database offering limited web and API access for content
+        contribution, editing, and retrieval. Interns from six
         universities are currently extending its features.
 
-        The design of [PanLex](/PanLex) permits lexical data of variable
-        depth, to accommodate shallow data and thus promote panlingual
-        coverage. [PanLex](/PanLex) links translations from diverse
-        sources, permitting algorithmic translation inference (demo).
-        Annotations of word class, domain, explanatory definition, and
-        other metadata support lexical disambiguation. The provenance of
-        each fact in the database is documented.
+        The design of PanLex permits lexical data of variable depth, to
+        accommodate shallow data and thus promote panlingual coverage.
+        PanLex links translations from diverse sources, permitting
+        algorithmic translation inference (demo). Annotations of word
+        class, domain, explanatory definition, and other metadata
+        support lexical disambiguation. The provenance of each fact in
+        the database is documented.
 
-        Potential applications of [PanLex](/PanLex) translation include
+        Potential applications of PanLex translation include
         summarization, search, tagging, messaging, telemedicine, and
         games. Utilika Foundation welcomes help with the integration of
-        [PanLex](/PanLex) into multilingual grammar engineering, and
-        with the exploitation of grammar engineering for the enrichment
-        of [PanLex](/PanLex).
+        PanLex into multilingual grammar engineering, and with the
+        exploitation of grammar engineering for the enrichment of
+        PanLex.
 
 ## Topics
 
@@ -138,12 +138,16 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   Formal specifications of file formats (e.g., what is a well-formed
     representation of an MRS) (UW)
+
 -   Grammar catalogue++: What can we do with scripts? (UW)
+
 -   Grammar indexing/documentation: How can we annotate grammars to map
     constraints to phenomena? (UW)
+
 -   Shared C++ MRS library/tools Yi (shared Python/PERL tools ---
     Francis)
--   MRS/WordNet integration
+
+-   MRS/![WordNet](/WordNet) integration
 
 ### Small group activities
 
