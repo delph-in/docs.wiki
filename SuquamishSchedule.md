@@ -12,41 +12,40 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 ### Site Updates
 
-\* *Trondheim* Dorothee Beermann
+-   *Trondheim* Dorothee Beermann
 
-\* *Developing an MT system through Deep Language Processing (Korean,
-Japanese, and English)* Jong-Bok and Sanghoun
+-   *Developing an MT system through Deep Language Processing (Korean,
+    Japanese, and English)* Jong-Bok and Sanghoun
 
-\* *NTU: Multilingual Processing* [FrancisBond](FrancisBond)
+-   *NTU: Multilingual Processing* [FrancisBond](FrancisBond)
+
+-   *Washington* [EmilyBender](EmilyBender)
+
+-   *Oslo* Stephen Oepen
+
+-   *Stanford* [DanFlickinger](DanFlickinger)
 
 ### Talks and Demos
 
-\* *\[wiki:[KrgTop](KrgTop) KRG\] (Korean Resource Grammar) and an MT
-system / Korean MT project*, Jong-Bok and Sanghoun
+-   *\[wiki:[KrgTop](KrgTop) KRG\] (Korean Resource Grammar) and an MT
+    system / Korean MT project*, Jong-Bok and Sanghoun
 
-\* *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
-acquisition* [PetterHaugereid](PetterHaugereid)
+-   *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
+    acquisition* [PetterHaugereid](PetterHaugereid)
 
-\* "Minimal Recursion Semantics and Query-Focused Text Summarization"
-Prescott Klassen (University of Washington CLMA Student)
+-   *Minimal Recursion Semantics and Query-Focused Text Summarization*
+    Prescott Klassen (University of Washington CLMA Student)
 
-1\) Deep DARE: Dependency Graphs as a Generic Interface between Parsers
-and Relation Extraction Rule Learning
+-   *Deep DARE: Dependency Graphs as a Generic Interface between Parsers
+    and Relation Extraction Rule Learning* Peter Adolphs, Feiyu Xu, Hans
+    Uszkoreit and Hong Li (DFKI: Yi Zhang)
 
--   Authors: Peter Adolphs, Feiyu Xu, Hans Uszkoreit and Hong Li
-    Presenter: Yi Zhang
+-   *Minimally Supervised Domain-Adaptive Parse-Reranking for Relation
+    Extraction* Feiyu Xu, Hong Li, Yi Zhang and Hans Uszkoreit (DFKI: Yi
+    Zhang)
 
-2\) Minimally Supervised Domain-Adaptive Parse-Reranking for Relation
-Extraction Authors: Feiyu Xu, Hong Li, Yi Zhang and Hans Uszkoreit
-Presenter: Yi Zhang
-
-At Emily's suggestion, we are proposing a talk. If you decide to
-schedule it and have any flexibility, our best time would be Sunday p.m.
-(before the excursion), second-best time would be Sunday a.m., and third
-best time would be Saturday.
-
-[PanLex](/PanLex): A Panlingual Lexicon Jonathan Pool and Susan Colowick
-Utilika Foundation
+-   *[PanLex](/PanLex): A Panlingual Lexicon*Jonathan Pool and Susan
+    Colowick (Utilika Foundation) 26th afternoon
 
 Abstract:
 
@@ -78,6 +77,28 @@ exploitation of grammar engineering for the enrichment of
 
 -   *Long-term planning, for both software maintenance and the long-term
     health of the DELPH-IN consortium* [RebeccaDridan](RebeccaDridan)
+
+Discussions:
+
+-   Formal specifications of file formats (e.g., what is a well-formed
+    representation of an MRS)
+-   Grammar catalogue++: What can we do with scripts?
+-   Grammar indexing/documentation: How can we annotate grammars to map
+    constraints to phenomena?
+
+### Small group activities
+
+-   Slavic Matrix
+
+-   Seeking to AGREE: Glenn & clients loading grammars into his system
+
+-   Summarization/Q&A SIG
+
+-   Korean MT project
+
+-   Adding phenomena listings to grammar catalogue
+
+-   Removing English residue from the Grammar Matrix core grammar
 
 ## Organization
 
