@@ -1,9 +1,10 @@
 # DELPH-IN 2011 Summit Schedule
 
-This page will have the Schedule for the
-\[wiki:[SuquamishTop](SuquamishTop) Squamish\] meeting.
+This page has the Schedule for the \[wiki:[SuquamishTop](SuquamishTop)
+Squamish\] meeting.
 
-Currently it has a list of potential talks and topics.
+25-27 will be for Plenary sessions with 28-29 for small group
+discussions. The business meeting will be on the afternoon of the 27th.
 
 [TableOfContents](/TableOfContents)
 
@@ -18,15 +19,13 @@ Japanese, and English)* Jong-Bok and Sanghoun
 
 \* *NTU: Multilingual Processing* [FrancisBond](FrancisBond)
 
-### Demos
+### Talks and Demos
 
 \* *\[wiki:[KrgTop](KrgTop) KRG\] (Korean Resource Grammar) and an MT
 system / Korean MT project*, Jong-Bok and Sanghoun
 
 \* *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
 acquisition* [PetterHaugereid](PetterHaugereid)
-
-### Talks
 
 \* "Minimal Recursion Semantics and Query-Focused Text Summarization"
 Prescott Klassen (University of Washington CLMA Student)
