@@ -1,7 +1,7 @@
 # DELPH-IN 2011 Summit Schedule
 
 This page has the Schedule for the \[wiki:[SuquamishTop](SuquamishTop)
-Squamish\] meeting.
+Suquamish\] meeting.
 
 25-27 will be for Plenary sessions with 28-29 for small group
 discussions. The business meeting will be on the afternoon of the 27th.
