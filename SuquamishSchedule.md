@@ -29,9 +29,6 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 ### Talks and Demos
 
--   *\[wiki:[KrgTop](KrgTop) KRG\] (Korean Resource Grammar) and an MT
-    system / Korean MT project*, Jong-Bok and Sanghoun
-
 -   *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
     acquisition* [PetterHaugereid](PetterHaugereid)
 
@@ -45,6 +42,9 @@ discussions. The business meeting will be on the afternoon of the 27th.
 -   *Minimally Supervised Domain-Adaptive Parse-Reranking for Relation
     Extraction* Feiyu Xu, Hong Li, Yi Zhang and Hans Uszkoreit (DFKI: Yi
     Zhang)
+
+-   *Update on grammar-checking in sentence composition using the ERG*
+    Dan
 
 -   *n-Way unification* [GlennSlayden](GlennSlayden)
 
@@ -157,11 +157,13 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   Summarization/Q&A SIG
 
--   Korean MT project
+-   Korean MT project Sanghoun and Jong-Bok
 
 -   Adding phenomena listings to grammar catalogue
 
 -   Removing English residue from the Grammar Matrix core grammar
+
+-   "Treebanking with DELPH-IN grammars" Dan (60-90 m)
 
 ## Organization
 
