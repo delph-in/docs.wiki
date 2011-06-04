@@ -27,6 +27,8 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   *DFKI/Coli* [YiZhang](YiZhang)
 
+-   *Melbourne* [TimBaldwin](TimBaldwin)
+
 ### Talks and Demos
 
 -   *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
@@ -45,6 +47,14 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   *Update on grammar-checking in sentence composition using the ERG*
     Dan
+
+-   \- short presentation on gDelta: visualsing grammar changes
+
+-   \- short presentation on treebank search
+
+-   unsupervised parse selection Rebecca
+
+-   domain adaptation/tree blazing (Andy, channelled by Tim or Rebecca)
 
 -   *n-Way unification* [GlennSlayden](GlennSlayden)
 
