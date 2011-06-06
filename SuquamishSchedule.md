@@ -56,6 +56,9 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   domain adaptation/tree blazing (Andy, channelled by Tim or Rebecca)
 
+-   Metagrammar engineering in a multi-lingual context"
+    [AntskeFokkens](AntskeFokkens) (long)
+
 -   *n-Way unification* [GlennSlayden](GlennSlayden)
 
     *Abstract*
