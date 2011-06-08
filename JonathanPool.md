@@ -4,8 +4,9 @@ Jonathan Pool
 
 \[<http://utilika.org/info/pool.html> Web\]
 
-I was the initial developer of the Grammar Matrix Esperanto grammar in
-2006.
+I was the initial developer of the
+\[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/LanguagesList>
+Grammar Matrix Esperanto grammar\] in 2005-2006.
 
 Currently I preside over \[<http://utilika.org> Utilika Foundation\] and
 direct its \[<http://panlex.org> [PanLex](/PanLex)\] project.
