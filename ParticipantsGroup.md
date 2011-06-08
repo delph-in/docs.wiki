@@ -137,8 +137,7 @@ asterisk), so as to not interfere with access control.
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
--   [WoodleyPackard](/WoodleyPackard) (expects to attend June 25-27 at
-    least)
+-   [WoodleyPackard](/WoodleyPackard) (planning to attend June 25-29)
 
 -   [JonathanPool](JonathanPool) (June 26)
 
