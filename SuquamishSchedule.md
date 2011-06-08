@@ -14,9 +14,6 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   *Trondheim* Dorothee Beermann
 
--   *Developing an MT system through Deep Language Processing (Korean,
-    Japanese, and English)* Jong-Bok and Sanghoun
-
 -   *NTU: Multilingual Processing* [FrancisBond](FrancisBond)
 
 -   *Washington* [EmilyBender](EmilyBender)
@@ -28,6 +25,10 @@ discussions. The business meeting will be on the afternoon of the 27th.
 -   *DFKI/Coli* [YiZhang](YiZhang)
 
 -   *Melbourne* [TimBaldwin](TimBaldwin)
+
+-   *KHU* "Developing an MT system through Deep Language Processing"
+    Jong-Bok Kim, Jaehyung Yang, Francis Bond, Emily Bender, Peter
+    Sells, Sanghoun Song
 
 ### Talks and Demos
 
@@ -170,7 +171,8 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 -   Summarization/Q&A SIG
 
--   Korean MT project Sanghoun and Jong-Bok
+-   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
+    Jong-Bok Kim and Sanghoun Song
 
 -   Adding phenomena listings to grammar catalogue
 
