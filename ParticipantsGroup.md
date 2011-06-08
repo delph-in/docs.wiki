@@ -194,7 +194,7 @@ asterisk), so as to not interfere with access control.
 
 -   [FeiyuXu](FeiyuXu)
 
--   [GisleYtrestol](/GisleYtrestol)
+-   [GisleYtrestol](/GisleYtrestol)(no-show)
 
 -   [JustinYang](/JustinYang) (June 25-29)
 
