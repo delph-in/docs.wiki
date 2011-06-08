@@ -1,0 +1,11 @@
+Jonathan Pool
+
+<pool@utilika.org>
+
+\[<http://utilika.org/info/pool.html> Web\]
+
+I was the initial developer of the Grammar Matrix Esperanto grammar in
+2006.
+
+Currently I preside over \[<http://utilika.org> Utilika Foundation\] and
+direct its \[<http://panlex.org> [PanLex](/PanLex)\] project.
