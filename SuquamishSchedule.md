@@ -24,7 +24,7 @@ Break and meal times and transportation:
 | 11:00-12:00                  | Morning session 2                                        |
 | 12:00-1:00                   | Lunch                                                    |
 | 1:00-3:00                    | Afternoon session (coffee available in the meeting room) |
-| 3:30                         | Shuttle departs for excursion                            |
+| 3:00                         | Shuttle departs for excursion                            |
 | 4:00-9:00                    | Excursion to Tillicum Village                            |
 | *Monday 6/27-Wednesday 6/29* |                                                          |
 | 9:00-10:30                   | Morning session 1                                        |
