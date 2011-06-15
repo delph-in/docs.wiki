@@ -62,4 +62,5 @@ grammatical construction or phenomena; (iv) multi-purpose: it is
 intended to make available as much linguistic information as can be made
 explicit by automatic means, given the current state of the art in
 language technology, with the goal of offering itself to support the
-largest possible range of language technology applications.
+largest possible range of language technology applications. The grammar
+can be obtained from \[<http://www.coli.uni-saarland.de/~tania/rrg/>\].
