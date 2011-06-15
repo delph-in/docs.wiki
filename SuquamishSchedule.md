@@ -89,6 +89,9 @@ Break and meal times and transportation:
 -   Metagrammar engineering in a multi-lingual context"
     [AntskeFokkens](AntskeFokkens) (long)
 
+-   *Matrix Odin Mash-up: Potential for automated grammar generation
+    from linguistically rich data* David Wax
+
 -   *n-Way unification* [GlennSlayden](GlennSlayden)
 
     *Abstract*
