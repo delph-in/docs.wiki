@@ -33,7 +33,7 @@ Break and meal times and transportation:
 | 12:30-1:30                   | Lunch                                                    |
 | 1:30-3:00                    | Afternoon session 1                                      |
 | 3:00-3:30                    | Coffee break                                             |
-| 3:30-5:00                    | Afternoon session 2                                      |
+| 3:30-5:30                    | Afternoon session 2                                      |
 
 [TableOfContents](/TableOfContents)
 
