@@ -180,20 +180,20 @@ Add metadata about your grammars here.
 
 [Anchor(RRG)](/Anchor%28RRG%29)
 
-|                              |                                      |
-|------------------------------|--------------------------------------|
-| maintainer                   | [TaniaAvgustinova](TaniaAvgustinova) |
-| contributors                 | [YiZhang](YiZhang)                   |
-| latest release               |                                      |
-| website                      |                                      |
-| vcs                          |                                      |
-| demo                         |                                      |
-| documentation                | [SlavicTop](SlavicTop)               |
-| canonical citation           | Avgustinova & Zhang, 2009            |
-| license                      |                                      |
-| grammar type                 | medium-sized linguistic grammar      |
-| required external components | MYSTEM                               |
-| associated resources         | [SynTagRus](/SynTagRus)              |
+|                              |                                               |
+|------------------------------|-----------------------------------------------|
+| maintainer                   | [TaniaAvgustinova](TaniaAvgustinova)          |
+| contributors                 | [YiZhang](YiZhang)                            |
+| latest release               | 20110615                                      |
+| website                      | <http://www.coli.uni-saarland.de/~tania/rrg/> |
+| vcs                          |                                               |
+| demo                         |                                               |
+| documentation                | [SlavicTop](SlavicTop)                        |
+| canonical citation           | Avgustinova & Zhang, 2009                     |
+| license                      | LGPL-LR                                       |
+| grammar type                 | medium-sized linguistic grammar               |
+| required external components | MYSTEM                                        |
+| associated resources         | [SynTagRus](/SynTagRus)                       |
 
 ## Mandarin Grammar
 
