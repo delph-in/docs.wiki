@@ -8,32 +8,32 @@ discussions. The business meeting will be on the afternoon of the 27th.
 
 Break and meal times and transportation:
 
-|                              |                                                          |
-|------------------------------|----------------------------------------------------------|
-| *Saturday 6/25*              | (Meet off site at the Community House)                   |
-| 9:30                         | Shuttles depart from Clearwater                          |
-| 10:00-12:30                  | Morning session (coffee available in the meeting room)   |
-| 12:30-1:30                   | Lunch                                                    |
-| 1:30-3:30                    | Afternoon session 1                                      |
-| 3:30-4:00                    | Coffee break                                             |
-| 4:00-6:00                    | Afternoon session 2                                      |
-| 6:00                         | Shuttles depart for Clearwater                           |
-| *Sunday 6/26*                |                                                          |
-| 9:00-10:30                   | Morning session 1                                        |
-| 10:30-11:00                  | Coffee break                                             |
-| 11:00-12:00                  | Morning session 2                                        |
-| 12:00-1:00                   | Lunch                                                    |
-| 1:00-3:00                    | Afternoon session (coffee available in the meeting room) |
-| 3:00                         | Shuttle departs for excursion                            |
-| 4:00-9:00                    | Excursion to Tillicum Village                            |
-| *Monday 6/27-Wednesday 6/29* |                                                          |
-| 9:00-10:30                   | Morning session 1                                        |
-| 10:30-11:00                  | Coffee break                                             |
-| 11:00-12:30                  | Morning session 2                                        |
-| 12:30-1:30                   | Lunch                                                    |
-| 1:30-3:00                    | Afternoon session 1                                      |
-| 3:00-3:30                    | Coffee break                                             |
-| 3:30-5:30                    | Afternoon session 2                                      |
+|                              |                                                                           |
+|------------------------------|---------------------------------------------------------------------------|
+| *Saturday 6/25*              | (Meet off site at the [SuquamishCommunityHouse](SuquamishCommunityHouse)) |
+| 9:30                         | Shuttles depart from Clearwater                                           |
+| 10:00-12:30                  | Morning session (coffee available in the meeting room)                    |
+| 12:30-1:30                   | Lunch                                                                     |
+| 1:30-3:30                    | Afternoon session 1                                                       |
+| 3:30-4:00                    | Coffee break                                                              |
+| 4:00-6:00                    | Afternoon session 2                                                       |
+| 6:00                         | Shuttles depart for Clearwater                                            |
+| *Sunday 6/26*                |                                                                           |
+| 9:00-10:30                   | Morning session 1                                                         |
+| 10:30-11:00                  | Coffee break                                                              |
+| 11:00-12:00                  | Morning session 2                                                         |
+| 12:00-1:00                   | Lunch                                                                     |
+| 1:00-3:00                    | Afternoon session (coffee available in the meeting room)                  |
+| 3:00                         | Shuttle departs for excursion                                             |
+| 4:00-9:00                    | Excursion to Tillicum Village                                             |
+| *Monday 6/27-Wednesday 6/29* |                                                                           |
+| 9:00-10:30                   | Morning session 1                                                         |
+| 10:30-11:00                  | Coffee break                                                              |
+| 11:00-12:30                  | Morning session 2                                                         |
+| 12:30-1:30                   | Lunch                                                                     |
+| 1:30-3:00                    | Afternoon session 1                                                       |
+| 3:00-3:30                    | Coffee break                                                              |
+| 3:30-5:30                    | Afternoon session 2                                                       |
 
 [TableOfContents](/TableOfContents)
 
