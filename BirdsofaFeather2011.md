@@ -96,5 +96,5 @@ as a starting point for the discussion.
     -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s8.txt>
         Wikipedia articles can not contain original research.\]
 
--   \[\[<http://faculty.washington.edu/ebender/BoaF-annotations/all.txt>
+-   \[<http://faculty.washington.edu/ebender/BoaF-annotations/all.txt>
     All annotations + guide in one file.\]
