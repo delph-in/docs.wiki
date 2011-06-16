@@ -54,3 +54,32 @@ are interested to learn from participants about the following:
 | 4:30-5:30   | Report-back and wrap-up                                                   |
 
 ## Sample Annotations
+
+We are providing sample annotations for the following eight sentences,
+as a starting point for the discussion.
+
+-   Guide to the annotations
+
+-   Simple *tough*-adjective sentences:
+
+    -   Original copies are very hard to find.
+
+    -   She is easy to get along with. (*Gap is inside PP complement.*)
+
+-   *tough*-adjective sentences, non-gapped variant.
+
+    -   It is very hard to find original copies.
+    -   It is easy to get along with her.
+
+-   Longer sentence with coordination and *tough*-adjective:
+
+    -   Contact lenses come in small, light packages that are easy to
+        ship through the mail and they require frequent replacement by
+        the user.
+
+    -   Contact lenses come in small, light packages that are easy to
+        ship through the mail. (*Shortened variant.*)
+
+-   Examples highlight scope of negation with respect to auxiliaries:
+    -   Wikipedia articles must not contain original research.
+    -   Wikipedia articles can not contain original research.
