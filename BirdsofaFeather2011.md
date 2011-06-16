@@ -58,28 +58,43 @@ are interested to learn from participants about the following:
 We are providing sample annotations for the following eight sentences,
 as a starting point for the discussion.
 
--   Guide to the annotations
+-   \[<http://faculty.washington.edu/ebender/BoaF-annotations/guide.txt>
+    Guide to the annotations\]
 
 -   Simple *tough*-adjective sentences:
 
-    -   Original copies are very hard to find.
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s1.txt>
+        Original copies are very hard to find.\]
 
-    -   She is easy to get along with. (*Gap is inside PP complement.*)
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s2.txt>
+        She is easy to get along with.\] (*Gap is inside PP
+        complement.*)
 
 -   *tough*-adjective sentences, non-gapped variant.
 
-    -   It is very hard to find original copies.
-    -   It is easy to get along with her.
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s3.txt>
+        It is very hard to find original copies.\]
+
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s4.txt>
+        It is easy to get along with her.\]
 
 -   Longer sentence with coordination and *tough*-adjective:
 
-    -   Contact lenses come in small, light packages that are easy to
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s5.txt>
+        Contact lenses come in small, light packages that are easy to
         ship through the mail and they require frequent replacement by
-        the user.
+        the user.\]
 
-    -   Contact lenses come in small, light packages that are easy to
-        ship through the mail. (*Shortened variant.*)
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s6.txt>
+        Contact lenses come in small, light packages that are easy to
+        ship through the mail.\] (*Shortened variant.*)
 
 -   Examples highlight scope of negation with respect to auxiliaries:
-    -   Wikipedia articles must not contain original research.
-    -   Wikipedia articles can not contain original research.
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s7.txt>
+        Wikipedia articles must not contain original research.\]
+
+    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s8.txt>
+        Wikipedia articles can not contain original research.\]
+
+-   \[\[<http://faculty.washington.edu/ebender/BoaF-annotations/all.txt>
+    All annotations + guide in one file.\]
