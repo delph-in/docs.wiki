@@ -16,7 +16,7 @@ Add metadata about your grammars here.
 | \[\#Cheetah Cheetah\]              | German                                                    | [BartCramer](BartCramer)                |
 | *Medium-sized linguistic grammars* |                                                           |                                         |
 | La Grenouille                      | French                                                    | [JesseTseng](JesseTseng)                |
-|                                    | Mandarin                                                  |                                         |
+| MCG                                | Mandarin Chinese                                          | [YiZhang](YiZhang)                      |
 | \[\#BURGER BURGER\]                | Bulgarian                                                 | [PetyaOsenova](PetyaOsenova)            |
 | wmb                                | Wambaya                                                   | [EmilyBender](EmilyBender)              |
 | HaG                                | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
@@ -228,6 +228,25 @@ Add metadata about your grammars here.
 | grammar type                 | medium-sized grammar                                      |
 | required external components |                                                           |
 | associated resources         |                                                           |
+
+## MCG
+
+[Anchor(MCG)](/Anchor%28MCG%29)
+
+|                              |                                                   |
+|------------------------------|---------------------------------------------------|
+| maintainer                   | [YiZhang](YiZhang)                                |
+| contributors                 | [RuiWang](/RuiWang), [YuChen](/YuChen)            |
+| latest release               | 20110616                                          |
+| website                      | <http://www.coli.uni-saarland.de/~yzhang/mcg.php> |
+| vcs                          |                                                   |
+| demo                         |                                                   |
+| documentation                |                                                   |
+| canonical citation           |                                                   |
+| license                      | LGPL-LR                                           |
+| grammar type                 | medium-sized linguistic grammar                   |
+| required external components |                                                   |
+| associated resources         |                                                   |
 
 ## Grammar Metadata Template
 
