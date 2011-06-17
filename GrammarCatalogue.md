@@ -16,7 +16,7 @@ Add metadata about your grammars here.
 | \[\#Cheetah Cheetah\]              | German                                                    | [BartCramer](BartCramer)                |
 | *Medium-sized linguistic grammars* |                                                           |                                         |
 | La Grenouille                      | French                                                    | [JesseTseng](JesseTseng)                |
-| MCG                                | Mandarin Chinese                                          | [YiZhang](YiZhang)                      |
+| \[\#MCG MCG\]                      | Mandarin Chinese                                          | [YiZhang](YiZhang)                      |
 | \[\#BURGER BURGER\]                | Bulgarian                                                 | [PetyaOsenova](PetyaOsenova)            |
 | wmb                                | Wambaya                                                   | [EmilyBender](EmilyBender)              |
 | HaG                                | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
