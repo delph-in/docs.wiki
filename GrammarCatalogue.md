@@ -239,14 +239,14 @@ Add metadata about your grammars here.
 | contributors                 | [RuiWang](/RuiWang), [YuChen](/YuChen)            |
 | latest release               | 20110616                                          |
 | website                      | <http://www.coli.uni-saarland.de/~yzhang/mcg.php> |
-| vcs                          |                                                   |
-| demo                         |                                                   |
-| documentation                |                                                   |
-| canonical citation           |                                                   |
+| vcs                          | (not yet open)                                    |
+| demo                         | (not yet)                                         |
+| documentation                | (not yet)                                         |
+| canonical citation           | (to appear)                                       |
 | license                      | LGPL-LR                                           |
 | grammar type                 | medium-sized linguistic grammar                   |
-| required external components |                                                   |
-| associated resources         |                                                   |
+| required external components | none                                              |
+| associated resources         | none                                              |
 
 ## Grammar Metadata Template
 
