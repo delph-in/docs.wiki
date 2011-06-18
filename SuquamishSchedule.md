@@ -59,6 +59,8 @@ Break and meal times and transportation:
     Jong-Bok Kim, Jaehyung Yang, Francis Bond, Emily Bender, Peter
     Sells, Sanghoun Song
 
+-   *NLX* João Silva
+
 ### Talks and Demos
 
 -   *\[wiki:[MtJaen](MtJaen) [JaEn](/JaEn)\] --- large scale rule
@@ -144,6 +146,11 @@ Break and meal times and transportation:
 
 -   *Large-scale corpus-driven PCFG approximation of ERG: 50 million
     trees, is it enough?* [YiZhang](YiZhang)
+
+-   *Assigning lexical types with tree kernels* João Silva
+
+-   *Developing reliability metrics and validation tools for datasets
+    with deep linguistic information* Sérgio (channeled by João Silva)
 
 -   *PanLex: A Panlingual Lexicon* Jonathan Pool and Susan Colowick
     (Utilika Foundation) 26th afternoon
