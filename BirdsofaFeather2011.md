@@ -56,6 +56,7 @@ are interested to learn from participants about the following:
 |             | Julia Hockenmeier                                                         |
 |             | Francis Bond                                                              |
 |             | Fei Xia                                                                   |
+|             | Mark Steedman                                                             |
 | 12:30-1:30  | *Lunch* (on your own)                                                     |
 | 1:30-2:00   | Presentation of proposed annotation project                               |
 | 2:00-3:30   | Small group brain-storming                                                |
