@@ -59,10 +59,10 @@ are interested to learn from participants about the following:
 |             | Fei Xia                                                                   |
 | 12:30-1:30  | *Lunch* (on your own)                                                     |
 | 1:30-2:00   | Presentation of proposed annotation project                               |
-| 2:00-3:00   | Small group brain-storming                                                |
-| 3:00-3:30   | *Coffee break*                                                            |
-| 3:30-4:30   | Small group brain-storming                                                |
-| 4:30-5:30   | Report-back and wrap-up                                                   |
+| 2:00-3:30   | Small group brain-storming                                                |
+| 3:30-4:00   | *Coffee break*                                                            |
+| 4:00-5:00   | Small group brain-storming                                                |
+| 5:00-5:30   | Report-back and wrap-up                                                   |
 
 ## Sample Annotations
 
