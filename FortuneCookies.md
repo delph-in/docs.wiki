@@ -50,3 +50,6 @@
     and when it is bad, it is better than nothing." --- Dick Brandon
 
 -   The perfect is the enemy of the good.
+
+-   If what you really want is breadth, you haven't experienced depth.
+    --- FCB
