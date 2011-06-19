@@ -49,11 +49,11 @@ are interested to learn from participants about the following:
 | 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above) |
 |             | Tracy King                                                                |
 |             | James Curran                                                              |
-|             | Sameer Pradhan                                                            |
+|             | Andy Hickl                                                                |
 |             | Eva Hajičová                                                              |
 |             | Mark Steedman                                                             |
 |             | Chris Callison-Burch                                                      |
-|             | Andy Hickl                                                                |
+|             | Sameer Pradhan                                                            |
 |             | Julia Hockenmeier                                                         |
 |             | Francis Bond                                                              |
 |             | Fei Xia                                                                   |
