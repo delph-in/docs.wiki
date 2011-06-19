@@ -45,7 +45,18 @@ are interested to learn from participants about the following:
 
 |             |                                                                           |
 |-------------|---------------------------------------------------------------------------|
-| 10:30-12:30 | Participant presentations (5-10 min each, addressing the questions above) |
+| 10:30-12:30 | Welcome & Intro (Emily and Dan)                                           |
+| 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above) |
+|             | Tracy King                                                                |
+|             | James Curran                                                              |
+|             | Sameer Pradhan                                                            |
+|             | Eva Hajičová                                                              |
+|             | Mark Steedman                                                             |
+|             | Chris Callison-Burch                                                      |
+|             | Andy Hickl                                                                |
+|             | Julia Hockenmeier                                                         |
+|             | Francis Bond                                                              |
+|             | Fei Xia                                                                   |
 | 12:30-1:30  | *Lunch* (on your own)                                                     |
 | 1:30-2:00   | Presentation of proposed annotation project                               |
 | 2:00-3:00   | Small group brain-storming                                                |
