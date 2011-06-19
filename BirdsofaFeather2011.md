@@ -45,7 +45,7 @@ are interested to learn from participants about the following:
 
 |             |                                                                           |
 |-------------|---------------------------------------------------------------------------|
-| 10:30-12:30 | Welcome & Intro (Emily and Dan)                                           |
+| 10:30-10:45 | Welcome & Intro (Emily and Dan)                                           |
 | 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above) |
 |             | Tracy King                                                                |
 |             | James Curran                                                              |
