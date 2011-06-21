@@ -29,7 +29,9 @@ participants for their valuable input.
 
 -   Cross-framework evaluations
 
--   Treebank search (Godhke and Bird 2010)
+-   Linguistic exploration/Treebank search (Godhke and Bird 2010)
+
+-   Ontology extraction
 
 Community uptake will be motivated by the sheer size of the dataset, but
 will depend on its accessibility. Provide scripts to create views on the
