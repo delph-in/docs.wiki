@@ -1,7 +1,7 @@
 # Birds of a Feather 2011 Summary
 
 This page contains a summary of the discussion of the
-\[[BirdsofaFeather2011](BirdsofaFeather2011) Birds of a Feather
+\[wiki:[BirdsofaFeather2011](BirdsofaFeather2011) Birds of a Feather
 meeting\] held at the 2011 ACL on June 19, 2011. We are grateful to the
 participants for their valuable input.
 
