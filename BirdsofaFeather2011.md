@@ -109,3 +109,8 @@ as a starting point for the discussion.
 
 -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/all.txt>
     All annotations + guide in one file.\]
+
+## Discussion summary
+
+Please visit the
+[BirdsofaFeather2011Summary](BirdsofaFeather2011Summary) page.
