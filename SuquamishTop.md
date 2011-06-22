@@ -36,7 +36,7 @@ excursion tickets are $90 each.
 ## Activities/Climate (what to bring)
 
 \[<http://www.weather.com/weather/tenday/USWA0440> 10 day weather
-forecase for Suquamish, WA\]
+forecast for Suquamish, WA\]
 
 The Seattle area has been having an unusually cold spring, thanks to a
 strong La Niña effect. It is not known yet but not unlikely that this
