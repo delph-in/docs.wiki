@@ -24,11 +24,14 @@ fourth. The deadline for room reservations is **FRIDAY June 3rd**.
 
 ## Registration
 
-The registration fee will be approximately US$200-250 per person,
-depending on how many attendees we have. (Costs are partially offset by
-a generous donation from the Utilika Foundation.) The registration fee
-will cover meeting room rental, coffee breaks and lunch for all five
-days, plus the excursion/banquet on June 26th.
+The registration fee will be a US$200 per person. (Costs are partially
+offset by a generous donation from the Utilika Foundation.) The
+registration fee covers meeting room rental, coffee breaks and lunch for
+all five days, plus the excursion/banquet on June 26th. You can register
+and pay by credit card with this
+\[<http://www.regonline.com/Register/Checkin.aspx?EventID=986288>
+registration link\] or register on-site and pay in cash. Additional
+excursion tickets are $90 each.
 
 ## Activities/Climate (what to bring)
 
