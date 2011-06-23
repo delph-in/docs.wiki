@@ -19,21 +19,21 @@ Break and meal times and transportation:
 | 4:00-6:00                    | Applications: Afternoon session 2                                         |
 | 6:00                         | Shuttles depart for Clearwater                                            |
 | *Sunday 6/26*                |                                                                           |
-| 9:00-10:30                   | Grammar Engineering Morning session 1                                     |
+| 9:00-10:30                   | Grammar Engineering; Discussion Morning session 1                         |
 | 10:30-11:00                  | Coffee break                                                              |
-| 11:00-12:00                  | Morning session 2                                                         |
+| 11:00-12:00                  | Mandarin Morning session 2                                                |
 | 12:00-1:00                   | Lunch                                                                     |
-| 1:00-3:00                    | Afternoon session (coffee available in the meeting room)                  |
+| 1:00-3:00                    | Resources Afternoon session (coffee available in the meeting room)        |
 | 3:00                         | Shuttle departs for excursion                                             |
 | 4:00-9:00                    | Excursion to Tillicum Village                                             |
 | *Monday 6/27-Wednesday 6/29* |                                                                           |
-| 9:00-10:30                   | Morning session 1                                                         |
+| 9:00-10:30                   | Processing Morning session 1                                              |
 | 10:30-11:00                  | Coffee break                                                              |
-| 11:00-12:30                  | Morning session 2                                                         |
+| 11:00-12:30                  | Tools; Discussion Morning session 2                                       |
 | 12:30-1:30                   | Lunch                                                                     |
-| 1:30-3:00                    | Afternoon session 1                                                       |
+| 1:30-3:00                    | Processing; 2 Discussions Afternoon session 1                             |
 | 3:00-3:30                    | Coffee break                                                              |
-| 3:30-5:30                    | Afternoon session 2                                                       |
+| 3:30-5:30                    | Demos; Business Meeting Afternoon session 2                               |
 
 [TableOfContents](/TableOfContents)
 
