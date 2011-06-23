@@ -14,12 +14,12 @@ Break and meal times and transportation:
 | 9:30                         | Shuttles depart from Clearwater                                           |
 | 10:00-12:30                  | 9 site updates (coffee available in the meeting room)                     |
 | 12:30-1:30                   | Lunch                                                                     |
-| 1:30-3:30                    | Afternoon session 1                                                       |
+| 1:30-3:30                    | MT (UW, NTU); Discussion Afternoon session 1                              |
 | 3:30-4:00                    | Coffee break                                                              |
-| 4:00-6:00                    | Afternoon session 2                                                       |
+| 4:00-6:00                    | Applications: Afternoon session 2                                         |
 | 6:00                         | Shuttles depart for Clearwater                                            |
 | *Sunday 6/26*                |                                                                           |
-| 9:00-10:30                   | Morning session 1                                                         |
+| 9:00-10:30                   | Grammar Engineering Morning session 1                                     |
 | 10:30-11:00                  | Coffee break                                                              |
 | 11:00-12:00                  | Morning session 2                                                         |
 | 12:00-1:00                   | Lunch                                                                     |
