@@ -12,7 +12,7 @@ Break and meal times and transportation:
 |------------------------------|---------------------------------------------------------------------------|
 | *Saturday 6/25*              | (Meet off site at the [SuquamishCommunityHouse](SuquamishCommunityHouse)) |
 | 9:30                         | Shuttles depart from Clearwater                                           |
-| 10:00-12:30                  | Morning session (coffee available in the meeting room)                    |
+| 10:00-12:30                  | 9 site updates (coffee available in the meeting room)                     |
 | 12:30-1:30                   | Lunch                                                                     |
 | 1:30-3:30                    | Afternoon session 1                                                       |
 | 3:30-4:00                    | Coffee break                                                              |
