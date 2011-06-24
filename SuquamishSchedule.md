@@ -53,7 +53,7 @@ Break and meal times and transportation:
 | 13:25-13:50   | Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information ([JoaoSilva](JoaoSilva))                                            |
 | 13:50-14:15   | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                         |
 | 14:15-15:00   | PanLex: A Panlingual Lexicon ([JonathanPool](JonathanPool) and [SusanColowick](/SusanColowick))                                                            |
-| 15:00         | Shuttle Departs for Excursion                                                                                                                              |
+| 15:10         | Shuttle Departs for Excursion                                                                                                                              |
 | 16:00-21:00   | Excursion to Tillicum Village                                                                                                                              |
 
 |                              |                                               |
@@ -66,32 +66,6 @@ Break and meal times and transportation:
 | 1:30-3:00                    | Processing; 2 Discussions Afternoon session 1 |
 | 3:00-3:30                    | Coffee break                                  |
 | 3:30-5:30                    | Demos; Business Meeting Afternoon session 2   |
-
-[TableOfContents](/TableOfContents)
-
-## Talks
-
-### Site Updates
-
--   *Trondheim* Dorothee Beermann
-
--   *NTU: Multilingual Processing* [FrancisBond](FrancisBond)
-
--   *Washington* [EmilyBender](EmilyBender)
-
--   *Oslo* [StephanOepen](StephanOepen)
-
--   *Stanford* [DanFlickinger](DanFlickinger)
-
--   *DFKI/Coli* [YiZhang](YiZhang)
-
--   *Melbourne* [TimBaldwin](TimBaldwin)
-
--   *KHU* "Developing an MT system through Deep Language Processing"
-    Jong-Bok Kim, Jaehyung Yang, Francis Bond, Emily Bender, Peter
-    Sells, Sanghoun Song
-
--   *NLX* João Silva
 
 ### Talks and Demos
 
