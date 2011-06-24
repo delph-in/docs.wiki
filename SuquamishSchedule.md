@@ -10,7 +10,7 @@ Break and meal times and transportation:
 
 |                 |                                                                                                                                |
 |-----------------|--------------------------------------------------------------------------------------------------------------------------------|
-| *Saturday 6/25* | (Meet off site at the [SuquamishCommunityHouse](SuquamishCommunityHouse))                                                      |
+| *Saturday 6/25* | (Meet off-site at the [SuquamishCommunityHouse](SuquamishCommunityHouse))                                                      |
 | 9:30            | Shuttles depart from Clearwater                                                                                                |
 | 10:00-12:30     | *Session 1* (Site Updates; Coffee Available in the Meeting Room)                                                               |
 | 10:00-10:15     | Melbourne Status Update ([TimBaldwin](TimBaldwin))                                                                             |
