@@ -36,30 +36,25 @@ Break and meal times and transportation:
 | 17:30-18:00     | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                      |
 | 18:00           | Shuttles Depart for Clearwater                                                                                                 |
 
-|               |                                   |
-|---------------|-----------------------------------|
-| *Sunday 6/26* |                                   |
-| 9:00-10:30    | *Session 4* (Grammar Engineering) |
-
-\|\| 9:00-9:40 \|\| Metagrammar Engineering in a Multi-Lingual Context
-([AntskeFokkens](AntskeFokkens))
-
-|             |                                                                                                                                                            |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 9:40-10:00  | Matrix Odin Mash-up: Potential for Automated Grammar Generation from Linguistically Rich Data ([DavidWax](/DavidWax))                                      |
-| 10:00-10:30 | Discussion: Grammar Indexing/Documentation: How can we Annotate Grammars To Map Constraints To Phenomena (Moderator: [EmilyBender](EmilyBender): Scribe: ) |
-| 10:30-11:00 | Coffee break                                                                                                                                               |
-| 11:00-12:00 | *Session 5* (Mandarin)                                                                                                                                     |
-| 11:00-11:30 | Status Report on the Mandarin Chinese Grammar (MCG) ([YiZhang](YiZhang))                                                                                   |
-| 11:30-12:00 | Mango (Justin)                                                                                                                                             |
-| 12:00-13:00 | Lunch                                                                                                                                                      |
-| 13:00-15:00 | *Session 6* (Resources; Coffee Available in the Meeting Room)                                                                                              |
-| 13:00-13:25 | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                             |
-| 13:25-13:50 | Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information ([JoaoSilva](JoaoSilva))                                            |
-| 13:50-14:15 | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                         |
-| 14:15-15:00 | PanLex: A Panlingual Lexicon ([JonathanPool](JonathanPool) and [SusanColowick](/SusanColowick))                                                            |
-| 15:00       | Shuttle Departs for Excursion                                                                                                                              |
-| 16:00-21:00 | Excursion to Tillicum Village                                                                                                                              |
+|               |                                                                                                                                                            |
+|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| *Sunday 6/26* |                                                                                                                                                            |
+| 9:00-10:30    | *Session 4* (Grammar Engineering)                                                                                                                          |
+| 9:00-9:40     | Metagrammar Engineering in a Multi-Lingual Context ([AntskeFokkens](AntskeFokkens))                                                                        |
+| 9:40-10:00    | Matrix Odin Mash-up: Potential for Automated Grammar Generation from Linguistically Rich Data ([DavidWax](/DavidWax))                                      |
+| 10:00-10:30   | Discussion: Grammar Indexing/Documentation: How can we Annotate Grammars To Map Constraints To Phenomena (Moderator: [EmilyBender](EmilyBender): Scribe: ) |
+| 10:30-11:00   | Coffee break                                                                                                                                               |
+| 11:00-12:00   | *Session 5* (Mandarin)                                                                                                                                     |
+| 11:00-11:30   | Status Report on the Mandarin Chinese Grammar (MCG) ([YiZhang](YiZhang))                                                                                   |
+| 11:30-12:00   | Mango (Justin)                                                                                                                                             |
+| 12:00-13:00   | Lunch                                                                                                                                                      |
+| 13:00-15:00   | *Session 6* (Resources; Coffee Available in the Meeting Room)                                                                                              |
+| 13:00-13:25   | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                             |
+| 13:25-13:50   | Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information ([JoaoSilva](JoaoSilva))                                            |
+| 13:50-14:15   | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                         |
+| 14:15-15:00   | PanLex: A Panlingual Lexicon ([JonathanPool](JonathanPool) and [SusanColowick](/SusanColowick))                                                            |
+| 15:00         | Shuttle Departs for Excursion                                                                                                                              |
+| 16:00-21:00   | Excursion to Tillicum Village                                                                                                                              |
 
 |                              |                                               |
 |------------------------------|-----------------------------------------------|
