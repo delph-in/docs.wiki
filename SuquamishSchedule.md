@@ -251,6 +251,8 @@ Break and meal times and transportation:
 
 -   "Treebanking with DELPH-IN grammars" Dan (60-90 m)
 
+-   Documentation party: Integration of external morphological parsers
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
