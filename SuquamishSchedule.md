@@ -253,6 +253,8 @@ Break and meal times and transportation:
 
 -   Documentation party: Integration of external morphological parsers
 
+-   Lattice-based (super)tagging
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
