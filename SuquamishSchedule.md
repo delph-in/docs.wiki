@@ -56,16 +56,38 @@ Break and meal times and transportation:
 | 15:10         | Shuttle Departs for Excursion                                                                                                                              |
 | 16:00-21:00   | Excursion to Tillicum Village                                                                                                                              |
 
-|                              |                                               |
-|------------------------------|-----------------------------------------------|
-| *Monday 6/27-Wednesday 6/29* |                                               |
-| 9:00-10:30                   | Processing Morning session 1                  |
-| 10:30-11:00                  | Coffee break                                  |
-| 11:00-12:30                  | Tools; Discussion Morning session 2           |
-| 12:30-1:30                   | Lunch                                         |
-| 1:30-3:00                    | Processing; 2 Discussions Afternoon session 1 |
-| 3:00-3:30                    | Coffee break                                  |
-| 3:30-5:30                    | Demos; Business Meeting Afternoon session 2   |
+|               |                                                                                                                                     |
+|---------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| *Monday 6/27* |                                                                                                                                     |
+| 9:00-10:30    | *Session 7* (Parsing)                                                                                                               |
+| 9:00 -9:30    | Unsupervised Parse Selection ([RebeccaDridan](RebeccaDridan))                                                                       |
+| 9:30-10:00    | Domain Adaptation and Tree Blazing ([TimBaldwin](TimBaldwin))                                                                       |
+| 10:00-10:30   | Large-Scale Corpus-Driven PCFG Approximation of the ERG: 50 Million Trees, is it Enough? ([YiZhang](YiZhang))                       |
+| 10:30-11:00   | Coffee break                                                                                                                        |
+| 11:00-12:30   | *Session 8* (Tools)                                                                                                                 |
+| 11:00-11:30   | N-Way Unification ([GlennSlayden](GlennSlayden))                                                                                    |
+| 11:30-12:30   | Discussion: The Long-Term Health of the DELPH-IN Ecosystem (Moderator: [EmilyBender](EmilyBender); Scribe: )                        |
+| 12:30-13:30   | Lunch                                                                                                                               |
+| 13:30-15:00   | *Session 8* (Tools)                                                                                                                 |
+| 13:30-14:00   | Assigning Lexical Types with Tree Kernels ([JoaoSilva](JoaoSilva))                                                                  |
+| 14:00-14:20   | Shared C++ MRS Library and Tools ([YiZhang](YiZhang))                                                                               |
+| 14:20-14:40   | Shared Python/Perl Tools ([FrancisBond](FrancisBond))                                                                               |
+| 14:40-15:00   | Formal Specifications of DELPH-IN Representations, e.g. What is a Well-Formed Representation of an MRS ([EmilyBender](EmilyBender)) |
+| 15:00-15:30   | Coffee Break                                                                                                                        |
+| 15:30-17:30   | *Session 9* (Wrap-Up)                                                                                                               |
+| 15:30-16:00   | Planning for Small-Group Acitivities                                                                                                |
+| 16:00-17:00   | Business Meeting                                                                                                                    |
+
+|                                   |                                               |
+|-----------------------------------|-----------------------------------------------|
+| *Tuesday 6/28 and Wednesday 6/29* |                                               |
+| 9:00-10:30                        | Processing Morning session 1                  |
+| 10:30-11:00                       | Coffee break                                  |
+| 11:00-12:30                       | Tools; Discussion Morning session 2           |
+| 12:30-1:30                        | Lunch                                         |
+| 1:30-3:00                         | Processing; 2 Discussions Afternoon session 1 |
+| 3:00-3:30                         | Coffee break                                  |
+| 3:30-5:30                         | Demos; Business Meeting Afternoon session 2   |
 
 ### Talks and Demos
 
