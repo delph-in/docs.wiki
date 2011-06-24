@@ -109,6 +109,8 @@ plenary, followed by another two days with opportunities for small-group
 
 -   Lattice-based (super)tagging
 
+-   OntoNotes and DELPH-IN
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
