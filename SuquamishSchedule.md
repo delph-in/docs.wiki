@@ -88,28 +88,56 @@ plenary, followed by another two days with opportunities for small-group
 
 ### Small group activities
 
--   Grammar catalogue++: What can we do with scripts? (UW)
+Please add your name to the intended sublist if you are interested in
+participating in the activity:
 
--   Slavic Matrix
+-   Grammar catalogue++: What can we do with scripts? (Mike)
+    -   Francis, Emily
+
+-   Slavic Matrix (Varya and Emily)
+    -   Stephan, Yi
 
 -   Seeking to AGREE: Glenn & clients loading grammars into his system
 
+    -   Stephan
+
 -   Summarization/Q&A SIG
+
+    -   
 
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
     Jong-Bok Kim and Sanghoun Song
 
--   Adding phenomena listings to grammar catalogue
+    -   Francis Bond, Petter Haugereid, Emily
+
+-   Adding phenomena listings to grammar catalogue (Emily)
+    -   
 
 -   Removing English residue from the Grammar Matrix core grammar
+    (Antske)
+    -   Emily
 
--   "Treebanking with DELPH-IN grammars" Dan (60-90 m)
+-   **Tutorial** "Treebanking with DELPH-IN grammars" Dan (60-90 m)
+
+    -   
 
 -   Documentation party: Integration of external morphological parsers
+    (Emily)
+    -   
 
--   Lattice-based (super)tagging
+-   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
+    [StephanOepen](StephanOepen))
 
--   OntoNotes and DELPH-IN
+    -   Francis
+
+-   OntoNotes and DELPH-IN ([StephanOepen](StephanOepen))
+
+    -   Francis, (Emily)
+
+-   Robust parsing **100% cover considered beneficial**
+    ([DanFlickinger](DanFlickinger))
+
+    -   Yi, Emily
 
 ## Organization
 
