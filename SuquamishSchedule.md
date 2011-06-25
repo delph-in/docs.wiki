@@ -117,11 +117,11 @@ participating in the activity:
     (Antske)
     -   Emily
 
--   **Tutorial** "Treebanking with DELPH-IN grammars" Dan (60-90 m)
+-   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
     -   
 
--   Documentation party: Integration of external morphological parsers
+-   Documentation party: Integration of external morphological analysers
     (Emily)
     -   
 
@@ -134,10 +134,10 @@ participating in the activity:
 
     -   Francis, (Emily)
 
--   Robust parsing **100% cover considered beneficial**
+-   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
-    -   Yi, Emily
+    -   Yi, Emily, Stephan
 
 ## Organization
 
