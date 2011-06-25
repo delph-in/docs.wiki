@@ -99,6 +99,8 @@ plenary, followed by another two days with opportunities for small-group
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
     Jong-Bok Kim and Sanghoun Song
 
+    -   Francis Bond, Petter Haugereid
+
 -   Adding phenomena listings to grammar catalogue
 
 -   Removing English residue from the Grammar Matrix core grammar
@@ -107,9 +109,13 @@ plenary, followed by another two days with opportunities for small-group
 
 -   Documentation party: Integration of external morphological parsers
 
--   Lattice-based (super)tagging
+-   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
+    [StephanOepen](StephanOepen))
 
--   OntoNotes and DELPH-IN
+-   OntoNotes and DELPH-IN ([StephanOepen](StephanOepen))
+
+-   Robust parsing **100% cover considered beneficial**
+    ([DanFlickinger](DanFlickinger))
 
 ## Organization
 
