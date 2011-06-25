@@ -10,14 +10,14 @@ plenary, followed by another two days with opportunities for small-group
 | **Saturday 6/25** | (Meet Off-Site at the [SuquamishCommunityHouse](SuquamishCommunityHouse))                                                      |
 | **9:30**          | Shuttles Depart from Clearwater                                                                                                |
 | **10:00-12:30**   | *Session 1* (Site Updates; Coffee Available in the Meeting Room)                                                               |
-| 10:00-10:15       | Melbourne Status Update ([TimBaldwin](TimBaldwin))                                                                             |
-| 10:15-10:30       | Lisbon Status Update ([JoaoSilva](JoaoSilva))                                                                                  |
-| 10:30-10:45       | Oslo Status Update ([StephanOepen](StephanOepen))                                                                              |
-| 10:45-11:00       | Saarbruecken Status Update ([YiZhang](YiZhang))                                                                                |
-| 11:00-11:15       | Seoul Status Update ([JongBokKim](JongBokKim))                                                                                 |
-| 11:15-11:30       | Singapore Status Update ([FrancisBond](FrancisBond))                                                                           |
+| 10:00-10:15       | \[<http://www.delph-in.net/2011/melbourne.pdf> Melbourne Status Update\] ([TimBaldwin](TimBaldwin))                            |
+| 10:15-10:30       | \[<http://www.delph-in.net/2011/lisbon.pdf> Lisbon Status Update\] ([JoaoSilva](JoaoSilva))                                    |
+| 10:30-10:45       | \[<http://www.delph-in.net/2011/oslo.pdf> Oslo Status Update\] ([StephanOepen](StephanOepen))                                  |
+| 10:45-11:00       | \[<http://www.delph-in.net/2011/saarland.pdf> Saarbruecken Status Update\] ([YiZhang](YiZhang))                                |
+| 11:00-11:15       | \[<http://www.delph-in.net/2011/krg.pdf> Seoul Status Update\] ([JongBokKim](JongBokKim))                                      |
+| 11:15-11:30       | \[<http://www.delph-in.net/2011/singapore.pdf> Singapore Status Update\] ([FrancisBond](FrancisBond))                          |
 | 11:30-11:45       | Stanford Status Update ([DanFlickinger](DanFlickinger))                                                                        |
-| 11:45-12:00       | Washington Status Update ([EmilyBender](EmilyBender))                                                                          |
+| 11:45-12:00       | \[<http://www.delph-in.net/2011/washington.pdf> Washington Status Update\] ([EmilyBender](EmilyBender))                        |
 | 12:00-12:15       |                                                                                                                                |
 | 12:30-13:30       | Lunch                                                                                                                          |
 | **13:30-15:30**   | *Session 2* (Machine Translation)                                                                                              |
@@ -88,56 +88,28 @@ plenary, followed by another two days with opportunities for small-group
 
 ### Small group activities
 
-Add your name to the intended sublist if you are interested in
-participating in the activity
+-   Grammar catalogue++: What can we do with scripts? (UW)
 
--   Grammar catalogue++: What can we do with scripts? (Mike)
-    -   Francis, Emily
-
--   Slavic Matrix (Varya and Emily)
-    -   Stephan, Yi
+-   Slavic Matrix
 
 -   Seeking to AGREE: Glenn & clients loading grammars into his system
 
-    -   Stephan
-
 -   Summarization/Q&A SIG
-
-    -   
 
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
     Jong-Bok Kim and Sanghoun Song
 
-    -   Francis Bond, Petter Haugereid, Emily
-
--   Adding phenomena listings to grammar catalogue (Emily)
-    -   
+-   Adding phenomena listings to grammar catalogue
 
 -   Removing English residue from the Grammar Matrix core grammar
-    (Antske)
-    -   Emily
 
--   **Tutorial** "Treebanking with DELPH-IN grammars" Dan (60-90 m)
-
-    -   
+-   "Treebanking with DELPH-IN grammars" Dan (60-90 m)
 
 -   Documentation party: Integration of external morphological parsers
-    (Emily)
-    -   
 
--   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
-    [StephanOepen](StephanOepen))
+-   Lattice-based (super)tagging
 
-    -   Francis
-
--   OntoNotes and DELPH-IN ([StephanOepen](StephanOepen))
-
-    -   Francis, (Emily)
-
--   Robust parsing **100% cover considered beneficial**
-    ([DanFlickinger](DanFlickinger))
-
-    -   Yi, Emily
+-   OntoNotes and DELPH-IN
 
 ## Organization
 
