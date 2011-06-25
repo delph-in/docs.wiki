@@ -30,7 +30,7 @@ plenary, followed by another two days with opportunities for small-group
 | 16:30-16:50       | Deep DARE: Dependency Graphs as a Generic Interface between Parsers and Relation Extraction Rule Learning ([YiZhang](YiZhang)) |
 | 16:50-17:10       | Minimally Supervised Domain-Adaptive Parse-Reranking for Relation Extraction ([YiZhang](YiZhang))                              |
 | 17:10-17:30       | Minimal Recursion Semantics and Query-Focused Text Summarization ([PrescottKlassen](/PrescottKlassen))                         |
-| 17:30-18:00       | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                      |
+| 17:30-18:00       | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                 |
 | **18:00**         | Shuttles Depart for Clearwater                                                                                                 |
 
 |                 |                                                                                                                                                            |
@@ -46,7 +46,7 @@ plenary, followed by another two days with opportunities for small-group
 | 11:30-12:00     | Mango (Justin)                                                                                                                                             |
 | 12:00-13:00     | Lunch                                                                                                                                                      |
 | **13:00-15:00** | *Session 6* (Resources; Coffee Available in the Meeting Room)                                                                                              |
-| 13:00-13:25     | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                             |
+| 13:00-13:25     | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                                                  |
 | 13:25-13:50     | Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information ([JoaoSilva](JoaoSilva))                                            |
 | 13:50-14:15     | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                         |
 | 14:15-15:00     | PanLex: A Panlingual Lexicon ([JonathanPool](JonathanPool) and [SusanColowick](/SusanColowick))                                                            |
