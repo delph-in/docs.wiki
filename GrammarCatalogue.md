@@ -21,8 +21,8 @@ Add metadata about your grammars here.
 | wmb                                | Wambaya                                                   | [EmilyBender](EmilyBender)              |
 | HaG                                | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
 | \[\#RRG RRG\]                      | Russian                                                   | [TaniaAvgustinova](TaniaAvgustinova)    |
-| GMG                                | German                                                    | [AntskeFokkens](AntskeFokkens)          |
-| DMG                                | Dutch                                                     | [AntskeFokkens](AntskeFokkens)          |
+| \[\#GMC GMG\]                      | German                                                    | [AntskeFokkens](AntskeFokkens)          |
+| \[\#DMG DMG\]                      | Dutch                                                     | [AntskeFokkens](AntskeFokkens)          |
 | *Experimental grammars*            |                                                           |                                         |
 | \[\#Nan Min Nan Grammar\]          | Min Nan (specifically Taiwanese)                          | [MichaelGoodman](MichaelGoodman)        |
 |                                    | Turkish                                                   | [AntskeFokkens](AntskeFokkens)          |
@@ -249,6 +249,44 @@ Add metadata about your grammars here.
 | grammar type                 | medium-sized linguistic grammar                   |
 | required external components | none                                              |
 | associated resources         | none                                              |
+
+## GMG
+
+[Anchor(GMG)](/Anchor%28GMG%29)
+
+|                              |                                                                              |
+|------------------------------|------------------------------------------------------------------------------|
+| maintainer                   | [AntskeFokkens](AntskeFokkens)                                               |
+| contributors                 |                                                                              |
+| latest release               | 20110616                                                                     |
+| website                      | <http://www.coli.uni-saarland.de/~afokkens/page.php?id=germanic_metagrammar> |
+| vcs                          | (not yet)                                                                    |
+| demo                         | (not yet)                                                                    |
+| documentation                |                                                                              |
+| canonical citation           | Fokkens (2011)                                                               |
+| license                      |                                                                              |
+| grammar type                 | medium-sized linguistic grammar                                              |
+| required external components | morphology (standard not decided)                                            |
+| associated resources         | \[\#DMG DMG\]                                                                |
+
+## DMG
+
+[Anchor(DMG)](/Anchor%28DMG%29)
+
+|                              |                                                                              |
+|------------------------------|------------------------------------------------------------------------------|
+| maintainer                   | [AntskeFokkens](AntskeFokkens)                                               |
+| contributors                 |                                                                              |
+| latest release               | 20110616                                                                     |
+| website                      | <http://www.coli.uni-saarland.de/~afokkens/page.php?id=germanic_metagrammar> |
+| vcs                          | (not yet)                                                                    |
+| demo                         | (not yet)                                                                    |
+| documentation                |                                                                              |
+| canonical citation           | Fokkens (2011)                                                               |
+| license                      |                                                                              |
+| grammar type                 | medium-sized linguistic grammar                                              |
+| required external components | morphology                                                                   |
+| associated resources         | (\#GMG GMG\]                                                                 |
 
 ## Grammar Metadata Template
 
