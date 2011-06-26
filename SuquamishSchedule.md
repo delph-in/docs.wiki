@@ -103,6 +103,8 @@ participating in the activity:
     -   Rebecca
 
 -   KRG (Korean Resource Grammar) and an MT system/Korean MT project
+    **over dinner on Tuesday**
+
     -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske)
 
 -   Adding phenomena listings to grammar catalogue (Emily)
