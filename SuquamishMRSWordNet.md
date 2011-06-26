@@ -2,9 +2,9 @@
 
 ## Francis's intro
 
-LFG people sneer when we say we're doing deep linguistic processing,
-because MRS after all isn't very deep --- structural, but not lexical
-semantics.
+Some colleagues at times sneer when we say we're doing deep linguistic
+processing, because MRS after all isn't very deep --- structural, but
+not lexical semantics.
 
 Want to look at deeper linguistic processing with HPSG --- in particular
 [WordNet](/WordNet).
