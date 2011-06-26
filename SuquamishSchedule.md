@@ -90,7 +90,7 @@ Please add your name to the intended sublist if you are interested in
 participating in the activity:
 
 -   Grammar catalogue++: What can we do with scripts? (Mike)
-    -   Francis, Emily, Antske, Sanghoun
+    -   Francis, Emily, Antske, Sanghoun, Joshua
 
 -   Slavic Matrix (Varya and Emily)
     -   Stephan, Yi, Antske, Sanghoun
@@ -100,7 +100,7 @@ participating in the activity:
     -   Stephan
 
 -   Summarization/QA SIG
-    -   Rebecca
+    -   Rebecca, Prescott
 
 -   KRG (Korean Resource Grammar) and an MT system/Korean MT project
     **over dinner on Monday**
@@ -112,11 +112,11 @@ participating in the activity:
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
-    -   Emily, Sanghoun
+    -   Emily, Sanghoun, Joshua
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
-    -   Antske, Montse, Rebecca, Sanghoun, Varya, Lea
+    -   Antske, Montse, Rebecca, Sanghoun, Varya, Lea, Joshua
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
@@ -130,7 +130,7 @@ participating in the activity:
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
-    -   (Emily), (Rebecca), (Sanghoun), Lea
+    -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
