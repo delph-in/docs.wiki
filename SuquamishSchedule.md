@@ -135,12 +135,13 @@ participating in the activity:
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
-    -   Yi, Emily, Stephan, Montse, Rebecca, (Sanghoun)
+    -   Yi, Emily, Stephan, Montse, Rebecca, (Sanghoun), (Antske)
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
 
 -   Phenomena catalog kick-off (Emily)
+    -   Antske
 
 ## Organization
 
