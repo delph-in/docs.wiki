@@ -21,7 +21,7 @@ plenary, followed by another two days with opportunities for small-group
 | 12:30-13:30       | Lunch                                                                                                                                                                                                       |
 | **13:30-15:30**   | *Session 2* (Machine Translation)                                                                                                                                                                           |
 | 13:30-13:55       | Using Information Structure to Improve MT ([SanghounSong](SanghounSong))                                                                                                                                    |
-| 13:55-14:20       | \[<http://www.delph-in.net/2011/jaen.pdf> JaEn: Large-Scale Rule Acquisition\] ([PetterHaugereid](PetterHaugereid))                                                                                         |
+| 13:55-14:20       | \[<http://www.delph-in.net/2011/jaen.pdf> [JaEn](/JaEn): Large-Scale Rule Acquisition\] ([PetterHaugereid](PetterHaugereid))                                                                                |
 | 14:20-15:00       | \[wiki:SuquamishMRSWordNet Discussion: MRS-[WordNet](/WordNet) Integration\] (\[<http://www.delph-in.net/2011/wn.pdf> Slides\]) (Moderator: [FrancisBond](FrancisBond); Scribe: [EmilyBender](EmilyBender)) |
 | 15:30-16:00       | Coffee Break                                                                                                                                                                                                |
 | **16:00-18:00**   | *Session 3* (Applications)                                                                                                                                                                                  |
@@ -41,7 +41,7 @@ plenary, followed by another two days with opportunities for small-group
 | 10:30-11:00     | Coffee Break                                                                                                                                                                                                                                           |
 | **11:00-12:00** | *Session 5* (Mandarin) -- Kitsap Room                                                                                                                                                                                                                  |
 | 11:00-11:30     | Status Report on the Mandarin Chinese Grammar (MCG) ([YiZhang](YiZhang))                                                                                                                                                                               |
-| 11:30-12:00     | Mango (Justin)                                                                                                                                                                                                                                         |
+| 11:30-12:00     | \[<http://www.delph-in.net/2011/mango.pdf> Mandarin Grammar On-Line: ManGO\] ([JustinChunleiYang](JustinChunleiYang))                                                                                                                                  |
 | 12:00-13:00     | Lunch -- Lobby                                                                                                                                                                                                                                         |
 | **13:00-15:00** | *Session 6* (Resources; Coffee Available in the Meeting Room) -- Kitsap Room                                                                                                                                                                           |
 | 13:00-13:25     | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                                                                                                                                              |
@@ -102,8 +102,7 @@ participating in the activity:
 -   Summarization/QA SIG
     -   Rebecca
 
--   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
-
+-   KRG (Korean Resource Grammar) and an MT system/Korean MT project
     -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske)
 
 -   Adding phenomena listings to grammar catalogue (Emily)
