@@ -282,7 +282,7 @@ Add metadata about your grammars here.
 | vcs                          | (not yet)                                                                                             |
 | demo                         | (not yet)                                                                                             |
 | documentation                |                                                                                                       |
-| canonical citation           | Fokkens (2011)                                                                                        |
+| canonical citation           | Fokkens (2011) \[<http://www.coli.uni-saarland.de/~afokkens/bibentries/fokkens-11.bib> bib\]          |
 | license                      |                                                                                                       |
 | grammar type                 | medium-sized linguistic grammar                                                                       |
 | required external components | morphology                                                                                            |
