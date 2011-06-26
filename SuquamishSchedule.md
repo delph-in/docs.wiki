@@ -5,33 +5,33 @@ Suquamish\] meeting. The first three days of the meeting will be
 plenary, followed by another two days with opportunities for small-group
 (parallel) activities.
 
-|                   |                                                                                                                                                                            |
-|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Saturday 6/25** | (Meet Off-Site at the [SuquamishCommunityHouse](SuquamishCommunityHouse))                                                                                                  |
-| **9:30**          | Shuttles Depart from Clearwater                                                                                                                                            |
-| **10:00-12:30**   | *Session 1* (Site Updates; Coffee Available in the Meeting Room)                                                                                                           |
-| 10:00-10:15       | \[<http://www.delph-in.net/2011/melbourne.pdf> Melbourne Status Update\] ([TimBaldwin](TimBaldwin))                                                                        |
-| 10:15-10:30       | \[<http://www.delph-in.net/2011/lisbon.pdf> Lisbon Status Update\] ([JoaoSilva](JoaoSilva))                                                                                |
-| 10:30-10:45       | \[<http://www.delph-in.net/2011/oslo.pdf> Oslo Status Update\] ([StephanOepen](StephanOepen))                                                                              |
-| 10:45-11:00       | \[<http://www.delph-in.net/2011/saarland.pdf> Saarbruecken Status Update\] ([YiZhang](YiZhang))                                                                            |
-| 11:00-11:15       | \[<http://www.delph-in.net/2011/krg.pdf> Seoul Status Update\] ([JongBokKim](JongBokKim))                                                                                  |
-| 11:15-11:30       | \[<http://www.delph-in.net/2011/singapore.pdf> Singapore Status Update\] ([FrancisBond](FrancisBond))                                                                      |
-| 11:30-11:45       | Stanford Status Update ([DanFlickinger](DanFlickinger))                                                                                                                    |
-| 11:45-12:00       | \[<http://www.delph-in.net/2011/washington.pdf> Washington Status Update\] ([EmilyBender](EmilyBender))                                                                    |
-| 12:00-12:15       |                                                                                                                                                                            |
-| 12:30-13:30       | Lunch                                                                                                                                                                      |
-| **13:30-15:30**   | *Session 2* (Machine Translation)                                                                                                                                          |
-| 13:30-13:55       | Using Information Structure to Improve MT ([SanghounSong](SanghounSong))                                                                                                   |
-| 13:55-14:20       | JaEn: Large-Scale Rule Acquisition ([PetterHaugereid](PetterHaugereid))                                                                                                    |
-| 14:20-15:00       | \[wiki:SuquamishMRSWordNet Discussion: MRS-[WordNet](/WordNet) Integration\] (Moderator: [FrancisBond](FrancisBond); Scribe: [EmilyBender](EmilyBender))                   |
-| 15:30-16:00       | Coffee Break                                                                                                                                                               |
-| **16:00-18:00**   | *Session 3* (Applications)                                                                                                                                                 |
-| 16:00-16:30       | Grammar-Checking in Sentence Composition using the ERG ([DanFlickinger](DanFlickinger))                                                                                    |
-| 16:30-16:50       | \[<http://www.delph-in.net/2011/dare.pdf> Deep DARE: Dependency Graphs as a Generic Interface between Parsers and Relation Extraction Rule Learning\] ([YiZhang](YiZhang)) |
-| 16:50-17:10       | \[<http://www.delph-in.net/2011/reranking.pdf> Minimally Supervised Domain-Adaptive Parse-Reranking for Relation Extraction\] ([YiZhang](YiZhang))                         |
-| 17:10-17:30       | Minimal Recursion Semantics and Query-Focused Text Summarization ([PrescottKlassen](/PrescottKlassen))                                                                     |
-| 17:30-18:00       | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                                             |
-| **18:00**         | Shuttles Depart for Clearwater                                                                                                                                             |
+|                   |                                                                                                                                                                                                             |
+|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Saturday 6/25** | (Meet Off-Site at the [SuquamishCommunityHouse](SuquamishCommunityHouse))                                                                                                                                   |
+| **9:30**          | Shuttles Depart from Clearwater                                                                                                                                                                             |
+| **10:00-12:30**   | *Session 1* (Site Updates; Coffee Available in the Meeting Room)                                                                                                                                            |
+| 10:00-10:15       | \[<http://www.delph-in.net/2011/melbourne.pdf> Melbourne Status Update\] ([TimBaldwin](TimBaldwin))                                                                                                         |
+| 10:15-10:30       | \[<http://www.delph-in.net/2011/lisbon.pdf> Lisbon Status Update\] ([JoaoSilva](JoaoSilva))                                                                                                                 |
+| 10:30-10:45       | \[<http://www.delph-in.net/2011/oslo.pdf> Oslo Status Update\] ([StephanOepen](StephanOepen))                                                                                                               |
+| 10:45-11:00       | \[<http://www.delph-in.net/2011/saarland.pdf> Saarbruecken Status Update\] ([YiZhang](YiZhang))                                                                                                             |
+| 11:00-11:15       | \[<http://www.delph-in.net/2011/krg.pdf> Seoul Status Update\] ([JongBokKim](JongBokKim))                                                                                                                   |
+| 11:15-11:30       | \[<http://www.delph-in.net/2011/singapore.pdf> Singapore Status Update\] ([FrancisBond](FrancisBond))                                                                                                       |
+| 11:30-11:45       | Stanford Status Update ([DanFlickinger](DanFlickinger))                                                                                                                                                     |
+| 11:45-12:00       | \[<http://www.delph-in.net/2011/washington.pdf> Washington Status Update\] ([EmilyBender](EmilyBender))                                                                                                     |
+| 12:00-12:15       |                                                                                                                                                                                                             |
+| 12:30-13:30       | Lunch                                                                                                                                                                                                       |
+| **13:30-15:30**   | *Session 2* (Machine Translation)                                                                                                                                                                           |
+| 13:30-13:55       | Using Information Structure to Improve MT ([SanghounSong](SanghounSong))                                                                                                                                    |
+| 13:55-14:20       | JaEn: Large-Scale Rule Acquisition ([PetterHaugereid](PetterHaugereid))                                                                                                                                     |
+| 14:20-15:00       | \[wiki:SuquamishMRSWordNet Discussion: MRS-[WordNet](/WordNet) Integration\] (\[<http://www.delph-in.net/2011/wn.pdf> Slides\]) (Moderator: [FrancisBond](FrancisBond); Scribe: [EmilyBender](EmilyBender)) |
+| 15:30-16:00       | Coffee Break                                                                                                                                                                                                |
+| **16:00-18:00**   | *Session 3* (Applications)                                                                                                                                                                                  |
+| 16:00-16:30       | Grammar-Checking in Sentence Composition using the ERG ([DanFlickinger](DanFlickinger))                                                                                                                     |
+| 16:30-16:50       | \[<http://www.delph-in.net/2011/dare.pdf> Deep DARE: Dependency Graphs as a Generic Interface between Parsers and Relation Extraction Rule Learning\] ([YiZhang](YiZhang))                                  |
+| 16:50-17:10       | \[<http://www.delph-in.net/2011/reranking.pdf> Minimally Supervised Domain-Adaptive Parse-Reranking for Relation Extraction\] ([YiZhang](YiZhang))                                                          |
+| 17:10-17:30       | Minimal Recursion Semantics and Query-Focused Text Summarization ([PrescottKlassen](/PrescottKlassen))                                                                                                      |
+| 17:30-18:00       | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                                                                              |
+| **18:00**         | Shuttles Depart for Clearwater                                                                                                                                                                              |
 
 |                 |                                                                                                                                                               |
 |-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
