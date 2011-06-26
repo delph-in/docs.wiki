@@ -120,17 +120,17 @@ participating in the activity:
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
-    -   Antske, Rebecca
+    -   Antske, Rebecca, Michael
 
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis
+    -   Francis, (Michael)
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
-    -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua
+    -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
