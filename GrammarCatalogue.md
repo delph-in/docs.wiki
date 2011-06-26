@@ -286,7 +286,7 @@ Add metadata about your grammars here.
 | license                      |                                                                              |
 | grammar type                 | medium-sized linguistic grammar                                              |
 | required external components | morphology                                                                   |
-| associated resources         | (\#GMG GMG\]                                                                 |
+| associated resources         | \[\#GMG GMG\]                                                                |
 
 ## Grammar Metadata Template
 
