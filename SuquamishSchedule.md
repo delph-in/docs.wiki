@@ -23,7 +23,7 @@ plenary, followed by another two days with opportunities for small-group
 | **13:30-15:30**   | *Session 2* (Machine Translation)                                                                                                                                          |
 | 13:30-13:55       | Using Information Structure to Improve MT ([SanghounSong](SanghounSong))                                                                                                   |
 | 13:55-14:20       | JaEn: Large-Scale Rule Acquisition ([PetterHaugereid](PetterHaugereid))                                                                                                    |
-| 14:20-15:00       | \[wiki:SuquamishMRSWordNet Discussion: MRS-WordNet Integration\] (Moderator: [FrancisBond](FrancisBond); Scribe: [EmilyBender](EmilyBender))                               |
+| 14:20-15:00       | \[wiki:SuquamishMRSWordNet Discussion: MRS-[WordNet](/WordNet) Integration\] (Moderator: [FrancisBond](FrancisBond); Scribe: [EmilyBender](EmilyBender))                   |
 | 15:30-16:00       | Coffee Break                                                                                                                                                               |
 | **16:00-18:00**   | *Session 3* (Applications)                                                                                                                                                 |
 | 16:00-16:30       | Grammar-Checking in Sentence Composition using the ERG ([DanFlickinger](DanFlickinger))                                                                                    |
