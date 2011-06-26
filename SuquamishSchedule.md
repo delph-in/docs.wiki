@@ -138,6 +138,8 @@ participating in the activity:
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
 
+-   Phenomena catalog kick-off (Emily)
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
