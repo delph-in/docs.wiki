@@ -119,7 +119,7 @@ participating in the activity:
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
-    -   Antske
+    -   Antske, Montse
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
