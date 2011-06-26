@@ -28,7 +28,7 @@ plenary, followed by another two days with opportunities for small-group
 | 16:00-16:30       | Grammar-Checking in Sentence Composition using the ERG ([DanFlickinger](DanFlickinger))                                                                                                                     |
 | 16:30-16:50       | \[<http://www.delph-in.net/2011/dare.pdf> Deep DARE: Dependency Graphs as a Generic Interface between Parsers and Relation Extraction Rule Learning\] ([YiZhang](YiZhang))                                  |
 | 16:50-17:10       | \[<http://www.delph-in.net/2011/reranking.pdf> Minimally Supervised Domain-Adaptive Parse-Reranking for Relation Extraction\] ([YiZhang](YiZhang))                                                          |
-| 17:10-17:30       | Minimal Recursion Semantics and Query-Focused Text Summarization ([PrescottKlassen](/PrescottKlassen))                                                                                                      |
+| 17:10-17:30       | \[<http://www.delph-in.net/2011/prescott.pdf> Minimal Recursion Semantics and Query-Focused Text Summarization\] ([PrescottKlassen](/PrescottKlassen))                                                      |
 | 17:30-18:00       | \[wiki:[BirdsofaFeather2011](BirdsofaFeather2011) Report from ACL2011 Birds-of-a-Feather Meeting\] ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                          |
 
 |                 |                                                                                                                                                                                                                                                        |
