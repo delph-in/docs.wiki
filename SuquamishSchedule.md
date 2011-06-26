@@ -138,7 +138,7 @@ participating in the activity:
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
-    -   Yi, Emily, Stephan
+    -   Yi, Emily, Stephan, Montse
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
