@@ -7,12 +7,10 @@ because MRS after all isn't very deep --- structural, but not lexical
 semantics.
 
 Want to look at deeper linguistic processing with HPSG --- in particular
-Word*Net.*
+[WordNet](/WordNet).
 
 Multiple possible resources for lexical semantics: Goi Taikei,
-Wikipedia, ... but Word
-
-Net is probably easiest.
+Wikipedia, ... but [WordNet](/WordNet) is probably easiest.
 
 If we knew what words meant lexically (dog is an animal, translation is
 a process, Suquamish is a place) then we could generalize some of the
@@ -91,8 +89,8 @@ Emily: Does that go in the MRS?
 
 Francis: Yes, but exactly how, we don't have that yet.
 
-Valia: Have you done experiments to show that integration of Word*Net is
-worth the slow-down in the parser, etc?*
+Valia: Have you done experiments to show that integration of
+[WordNet](/WordNet) is worth the slow-down in the parser, etc?
 
 Francis: Have done experiments with Goi Taikei. Implementation was
 entirely off-line, so we couldn't measure efficiency. Egirre has shown
@@ -106,15 +104,14 @@ improvements we can hope for.)
 Francis: WN is far from perfect, just like our grammars. Part of my
 expectation is that we would have to improve WN.
 
-Valia: What about supporting WN with Verb
+Valia: What about supporting WN with [VerbNet](/VerbNet) and others, for
+fallback strategies? (And set things up so each resource can be toggled
+on or off to try different experimental settings.)
 
-Net and others, for fallback strategies? (And set things up so each
-resource can be toggled on or off to try different experimental
-settings.)
-
-Francis: Yes, Verb*Net Frame*Net from the start would be useful. Hope
-would be that we would enhance not just our grammars but also Word*Net,
-to the level of what's in Frame*Net.
+Francis: Yes, [VerbNet](/VerbNet) [FrameNet](/FrameNet) from the start
+would be useful. Hope would be that we would enhance not just our
+grammars but also [WordNet](/WordNet), to the level of what's in
+[FrameNet](/FrameNet).
 
 Prescott: Would you be able to express constraints that would have an
 impact across sentences (through coref chains)? (Ex with dog linked to
@@ -233,7 +230,7 @@ Rebecca: Could ...
 
 Francis: To be continued in Onto*Notes discussion.*
 
-Laurie: \[Channelling Hans\] For these grammars to be useful in
+Laurie: \[Channeling Hans\] For these grammars to be useful in
 applications, one of the great things is that we have the semantics, but
 when we restrict the semantics to only contain things that are
 syntactically relevant, then less valuable. Could be useful for temporal
