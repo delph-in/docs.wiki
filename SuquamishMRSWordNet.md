@@ -1,4 +1,4 @@
-# Word''Net integration notes
+# WordNet integration notes
 
 ## Francis's intro
 
