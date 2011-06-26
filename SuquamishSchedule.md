@@ -123,7 +123,7 @@ participating in the activity:
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
-    -   
+    -   Antske
 
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
