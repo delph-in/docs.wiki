@@ -104,7 +104,7 @@ participating in the activity:
 
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
 
-    -   Francis Bond, Petter Haugereid, Emily, Sanghoun (Antske)
+    -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske)
 
 -   Adding phenomena listings to grammar catalogue (Emily)
     -   Antske, Sanghoun
@@ -115,7 +115,7 @@ participating in the activity:
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
-    -   Antske, Montse, Rebecca, Sanghoun
+    -   Antske, Montse, Rebecca, Sanghoun, Varya
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
