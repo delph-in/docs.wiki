@@ -130,9 +130,10 @@ participating in the activity:
 
     -   Francis
 
--   OntoNotes and DELPH-IN ([StephanOepen](StephanOepen))
+-   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
+    and DELPH-IN (Francis, Stephan)
 
-    -   Francis, (Emily)
+    -   (Emily)
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
