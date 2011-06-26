@@ -34,16 +34,16 @@ plenary, followed by another two days with opportunities for small-group
 |                 |                                                                                                                                                                                          |
 |-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Sunday 6/26** |                                                                                                                                                                                          |
-| **9:00-10:30**  | *Session 4* (Grammar Engineering)                                                                                                                                                        |
+| **9:00-10:30**  | *Session 4* (Grammar Engineering) -- Kitsap Room                                                                                                                                         |
 | 9:00-9:40       | Metagrammar Engineering in a Multi-Lingual Context ([AntskeFokkens](AntskeFokkens))                                                                                                      |
 | 9:40-10:00      | Matrix Odin Mash-up: Potential for Automated Grammar Generation from Linguistically Rich Data ([DavidWax](/DavidWax))                                                                    |
 | 10:00-10:30     | Discussion: Grammar Indexing/Documentation: How can we Annotate Grammars To Map Constraints To Phenomena (Moderator: [EmilyBender](EmilyBender): Scribe: [RebeccaDridan](RebeccaDridan)) |
 | 10:30-11:00     | Coffee Break                                                                                                                                                                             |
-| **11:00-12:00** | *Session 5* (Mandarin)                                                                                                                                                                   |
+| **11:00-12:00** | *Session 5* (Mandarin) -- Kitsap Room                                                                                                                                                    |
 | 11:00-11:30     | Status Report on the Mandarin Chinese Grammar (MCG) ([YiZhang](YiZhang))                                                                                                                 |
 | 11:30-12:00     | Mango (Justin)                                                                                                                                                                           |
-| 12:00-13:00     | Lunch                                                                                                                                                                                    |
-| **13:00-15:00** | *Session 6* (Resources; Coffee Available in the Meeting Room)                                                                                                                            |
+| 12:00-13:00     | Lunch -- Lobby                                                                                                                                                                           |
+| **13:00-15:00** | *Session 6* (Resources; Coffee Available in the Meeting Room) -- Kitsap Room                                                                                                             |
 | 13:00-13:25     | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                                                                                |
 | 13:25-13:50     | \[<http://www.delph-in.net/2011/sergio.pdf> Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information\] ([JoaoSilva](JoaoSilva))                            |
 | 13:50-14:15     | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                                                       |
@@ -54,22 +54,22 @@ plenary, followed by another two days with opportunities for small-group
 |                 |                                                                                                                                                            |
 |-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Monday 6/27** |                                                                                                                                                            |
-| **9:00-10:30**  | *Session 7* (Parsing)                                                                                                                                      |
+| **9:00-10:30**  | *Session 7* (Parsing) -- Kitsap Room                                                                                                                       |
 | 9:00 -9:30      | Unsupervised Parse Selection ([RebeccaDridan](RebeccaDridan))                                                                                              |
 | 9:30-10:00      | Domain Adaptation and Tree Blazing ([TimBaldwin](TimBaldwin))                                                                                              |
 | 10:00-10:30     | Large-Scale Corpus-Driven PCFG Approximation of the ERG: 50 Million Trees, is it Enough? ([YiZhang](YiZhang))                                              |
 | 10:30-11:00     | Coffee Break                                                                                                                                               |
-| **11:00-12:30** | *Session 8* (Tools)                                                                                                                                        |
+| **11:00-12:30** | *Session 8* (Tools) -- Kitsap Room                                                                                                                         |
 | 11:00-11:30     | N-Way Unification ([GlennSlayden](GlennSlayden))                                                                                                           |
 | 11:30-12:30     | Discussion: The Long-Term Health of the DELPH-IN Ecosystem (Moderator: [EmilyBender](EmilyBender); Scribe: )                                               |
-| 12:30-13:30     | Lunch                                                                                                                                                      |
-| **13:30-15:00** | *Session 8* (Tools)                                                                                                                                        |
+| 12:30-13:30     | Lunch -- Lobby                                                                                                                                             |
+| **13:30-15:00** | *Session 8* (Tools) -- Kitsap Room                                                                                                                         |
 | 13:30-14:00     | \[<http://www.delph-in.net/2011/joao.pdf> Assigning Lexical Types with Tree Kernels\] ([JoaoSilva](JoaoSilva))                                             |
 | 14:00-14:20     | Disucssion: Shared C++ MRS Library and Tools (Moderator: [YiZhang](YiZhang); Scribe: )                                                                     |
 | 14:20-14:40     | Discussion: Shared Python/Perl Tools (Moderator: [FrancisBond](FrancisBond); Scribe: )                                                                     |
 | 14:40-15:00     | Discussion: Formal Specifications of DELPH-IN Representations, e.g. What is a Well-Formed Representation of an MRS (Moderator: [EmilyBender](EmilyBender)) |
 | 15:00-15:30     | Coffee Break                                                                                                                                               |
-| **15:30-17:30** | *Session 9* (Wrap-Up)                                                                                                                                      |
+| **15:30-17:30** | *Session 9* (Wrap-Up) -- Kitsap Room                                                                                                                       |
 | 15:30-16:00     | Planning for Small-Group Acitivities                                                                                                                       |
 | 16:00-17:00     | Business Meeting                                                                                                                                           |
 
