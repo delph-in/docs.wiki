@@ -140,6 +140,9 @@ participating in the activity:
 
     -   Yi, Emily, Stephan
 
+-   Tokenization and Punctuation in English (Stephan, Dan)
+    -   Rebecca
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
