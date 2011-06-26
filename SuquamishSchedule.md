@@ -108,7 +108,7 @@ participating in the activity:
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
     Jong-Bok Kim and Sanghoun Song
 
-    -   Francis Bond, Petter Haugereid, Emily, Antske
+    -   Francis Bond, Petter Haugereid, Emily, (Antske)
 
 -   Adding phenomena listings to grammar catalogue (Emily)
     -   Antske
