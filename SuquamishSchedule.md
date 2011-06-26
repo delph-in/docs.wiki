@@ -7,8 +7,7 @@ plenary, followed by another two days with opportunities for small-group
 
 |                   |                                                                                                                                                                                                             |
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Saturday 6/25** | (Meet Off-Site at the [SuquamishCommunityHouse](SuquamishCommunityHouse))                                                                                                                                   |
-| **9:30**          | Shuttles Depart from Clearwater                                                                                                                                                                             |
+| **Saturday 6/25** |                                                                                                                                                                                                             |
 | **10:00-12:30**   | *Session 1* (Site Updates; Coffee Available in the Meeting Room)                                                                                                                                            |
 | 10:00-10:15       | \[<http://www.delph-in.net/2011/melbourne.pdf> Melbourne Status Update\] ([TimBaldwin](TimBaldwin))                                                                                                         |
 | 10:15-10:30       | \[<http://www.delph-in.net/2011/lisbon.pdf> Lisbon Status Update\] ([JoaoSilva](JoaoSilva))                                                                                                                 |
@@ -31,27 +30,26 @@ plenary, followed by another two days with opportunities for small-group
 | 16:50-17:10       | \[<http://www.delph-in.net/2011/reranking.pdf> Minimally Supervised Domain-Adaptive Parse-Reranking for Relation Extraction\] ([YiZhang](YiZhang))                                                          |
 | 17:10-17:30       | Minimal Recursion Semantics and Query-Focused Text Summarization ([PrescottKlassen](/PrescottKlassen))                                                                                                      |
 | 17:30-18:00       | Report from ACL2011 Birds-of-a-Feather Meeting ([EmilyBender](EmilyBender) and [DanFlickinger](DanFlickinger))                                                                                              |
-| **18:00**         | Shuttles Depart for Clearwater                                                                                                                                                                              |
 
-|                 |                                                                                                                                                               |
-|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Sunday 6/26** |                                                                                                                                                               |
-| **9:00-10:30**  | *Session 4* (Grammar Engineering)                                                                                                                             |
-| 9:00-9:40       | Metagrammar Engineering in a Multi-Lingual Context ([AntskeFokkens](AntskeFokkens))                                                                           |
-| 9:40-10:00      | Matrix Odin Mash-up: Potential for Automated Grammar Generation from Linguistically Rich Data ([DavidWax](/DavidWax))                                         |
-| 10:00-10:30     | Discussion: Grammar Indexing/Documentation: How can we Annotate Grammars To Map Constraints To Phenomena (Moderator: [EmilyBender](EmilyBender): Scribe: )    |
-| 10:30-11:00     | Coffee Break                                                                                                                                                  |
-| **11:00-12:00** | *Session 5* (Mandarin)                                                                                                                                        |
-| 11:00-11:30     | Status Report on the Mandarin Chinese Grammar (MCG) ([YiZhang](YiZhang))                                                                                      |
-| 11:30-12:00     | Mango (Justin)                                                                                                                                                |
-| 12:00-13:00     | Lunch                                                                                                                                                         |
-| **13:00-15:00** | *Session 6* (Resources; Coffee Available in the Meeting Room)                                                                                                 |
-| 13:00-13:25     | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                                                     |
-| 13:25-13:50     | \[<http://www.delph-in.net/2011/sergio.pdf> Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information\] ([JoaoSilva](JoaoSilva)) |
-| 13:50-14:15     | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                            |
-| 14:15-15:00     | PanLex: A Panlingual Lexicon ([JonathanPool](JonathanPool) and [SusanColowick](/SusanColowick))                                                               |
-| **15:10**       | Shuttle Departs for Excursion                                                                                                                                 |
-| 16:00-21:00     | Excursion to Tillicum Village                                                                                                                                 |
+|                 |                                                                                                                                                                                          |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sunday 6/26** |                                                                                                                                                                                          |
+| **9:00-10:30**  | *Session 4* (Grammar Engineering)                                                                                                                                                        |
+| 9:00-9:40       | Metagrammar Engineering in a Multi-Lingual Context ([AntskeFokkens](AntskeFokkens))                                                                                                      |
+| 9:40-10:00      | Matrix Odin Mash-up: Potential for Automated Grammar Generation from Linguistically Rich Data ([DavidWax](/DavidWax))                                                                    |
+| 10:00-10:30     | Discussion: Grammar Indexing/Documentation: How can we Annotate Grammars To Map Constraints To Phenomena (Moderator: [EmilyBender](EmilyBender): Scribe: [RebeccaDridan](RebeccaDridan)) |
+| 10:30-11:00     | Coffee Break                                                                                                                                                                             |
+| **11:00-12:00** | *Session 5* (Mandarin)                                                                                                                                                                   |
+| 11:00-11:30     | Status Report on the Mandarin Chinese Grammar (MCG) ([YiZhang](YiZhang))                                                                                                                 |
+| 11:30-12:00     | Mango (Justin)                                                                                                                                                                           |
+| 12:00-13:00     | Lunch                                                                                                                                                                                    |
+| **13:00-15:00** | *Session 6* (Resources; Coffee Available in the Meeting Room)                                                                                                                            |
+| 13:00-13:25     | Updates from NTNU ([DorotheeBeermann](/DorotheeBeermann))                                                                                                                                |
+| 13:25-13:50     | \[<http://www.delph-in.net/2011/sergio.pdf> Reliability Metrics and Validation Tools for Datasets with Deep Linguistic Information\] ([JoaoSilva](JoaoSilva))                            |
+| 13:50-14:15     | Multilingual Parallel Corpus Annotation: Using the Little Prince ([SanghounSong](SanghounSong) and [VaryaGracheva](VaryaGracheva))                                                       |
+| 14:15-15:00     | PanLex: A Panlingual Lexicon ([JonathanPool](JonathanPool) and [SusanColowick](/SusanColowick))                                                                                          |
+| **15:10**       | Shuttle Departs for Excursion                                                                                                                                                            |
+| 16:00-21:00     | Excursion to Tillicum Village                                                                                                                                                            |
 
 |                 |                                                                                                                                                            |
 |-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
