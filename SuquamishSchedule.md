@@ -92,10 +92,10 @@ Please add your name to the intended sublist if you are interested in
 participating in the activity:
 
 -   Grammar catalogue++: What can we do with scripts? (Mike)
-    -   Francis, Emily
+    -   Francis, Emily, Antske
 
 -   Slavic Matrix (Varya and Emily)
-    -   Stephan, Yi
+    -   Stephan, Yi, Antske
 
 -   Seeking to AGREE: Glenn & clients loading grammars into his system
 
@@ -108,10 +108,10 @@ participating in the activity:
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
     Jong-Bok Kim and Sanghoun Song
 
-    -   Francis Bond, Petter Haugereid, Emily
+    -   Francis Bond, Petter Haugereid, Emily, Antske
 
 -   Adding phenomena listings to grammar catalogue (Emily)
-    -   
+    -   Antske
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
@@ -119,7 +119,7 @@ participating in the activity:
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
-    -   
+    -   Antske
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
