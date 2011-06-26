@@ -1,14 +1,18 @@
--   = [WordNet](/WordNet) integration notes = == Francis's intro ==
+# Word''Net integration notes
+
+## Francis's intro
 
 LFG people sneer when we say we're doing deep linguistic processing,
 because MRS after all isn't very deep --- structural, but not lexical
 semantics.
 
 Want to look at deeper linguistic processing with HPSG --- in particular
-[WordNet](/WordNet).
+Word*Net.*
 
 Multiple possible resources for lexical semantics: Goi Taikei,
-Wikipedia, ... but [WordNet](/WordNet) is probably easiest.
+Wikipedia, ... but Word
+
+Net is probably easiest.
 
 If we knew what words meant lexically (dog is an animal, translation is
 a process, Suquamish is a place) then we could generalize some of the
@@ -64,7 +68,7 @@ and WN-sense tagged corpora.
 When: Francis is optimistic that he will have laid the groundwork to get
 into this within the next year or so.
 
--   == Discussion ==
+## Discussion
 
 Laurie: It seems like dealing with nouns that WN is easier than dealing
 with verbs. Do you see any issues or problems when you work with verbs
@@ -87,8 +91,8 @@ Emily: Does that go in the MRS?
 
 Francis: Yes, but exactly how, we don't have that yet.
 
-Valia: Have you done experiments to show that integration of
-[WordNet](/WordNet) is worth the slow-down in the parser, etc?
+Valia: Have you done experiments to show that integration of Word*Net is
+worth the slow-down in the parser, etc?*
 
 Francis: Have done experiments with Goi Taikei. Implementation was
 entirely off-line, so we couldn't measure efficiency. Egirre has shown
@@ -102,14 +106,15 @@ improvements we can hope for.)
 Francis: WN is far from perfect, just like our grammars. Part of my
 expectation is that we would have to improve WN.
 
-Valia: What about supporting WN with [VerbNet](/VerbNet) and others, for
-fallback strategies? (And set things up so each resource can be toggled
-on or off to try different experimental settings.)
+Valia: What about supporting WN with Verb
 
-Francis: Yes, [VerbNet](/VerbNet) [FrameNet](/FrameNet) from the start
-would be useful. Hope would be that we would enhance not just our
-grammars but also [WordNet](/WordNet), to the level of what's in
-[FrameNet](/FrameNet).
+Net and others, for fallback strategies? (And set things up so each
+resource can be toggled on or off to try different experimental
+settings.)
+
+Francis: Yes, Verb*Net Frame*Net from the start would be useful. Hope
+would be that we would enhance not just our grammars but also Word*Net,
+to the level of what's in Frame*Net.
 
 Prescott: Would you be able to express constraints that would have an
 impact across sentences (through coref chains)? (Ex with dog linked to
