@@ -101,8 +101,7 @@ participating in the activity:
 
     -   Stephan
 
--   Summarization/Q&A SIG
-
+-   Summarization/QA SIG
     -   
 
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
