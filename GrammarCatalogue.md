@@ -21,6 +21,8 @@ Add metadata about your grammars here.
 | wmb                                | Wambaya                                                   | [EmilyBender](EmilyBender)              |
 | HaG                                | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
 | \[\#RRG RRG\]                      | Russian                                                   | [TaniaAvgustinova](TaniaAvgustinova)    |
+| GMG                                | German                                                    | [AntskeFokkens](AntskeFokkens)          |
+| DMG                                | Dutch                                                     | [AntskeFokkens](AntskeFokkens)          |
 | *Experimental grammars*            |                                                           |                                         |
 | \[\#Nan Min Nan Grammar\]          | Min Nan (specifically Taiwanese)                          | [MichaelGoodman](MichaelGoodman)        |
 |                                    | Turkish                                                   | [AntskeFokkens](AntskeFokkens)          |
