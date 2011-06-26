@@ -100,7 +100,7 @@ participating in the activity:
     -   Stephan
 
 -   Summarization/QA SIG
-    -   
+    -   Rebecca
 
 -   *KRG (Korean Resource Grammar) and an MT system/Korean MT project*
     Jong-Bok Kim and Sanghoun Song
@@ -116,11 +116,11 @@ participating in the activity:
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
-    -   Antske, Montse
+    -   Antske, Montse, Rebecca
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
-    -   Antske
+    -   Antske, Rebecca
 
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
@@ -130,12 +130,12 @@ participating in the activity:
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
-    -   (Emily)
+    -   (Emily), (Rebecca)
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
-    -   Yi, Emily, Stephan, Montse
+    -   Yi, Emily, Stephan, Montse, Rebecca
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
