@@ -42,3 +42,62 @@ But how?
 -   Retrofitting might be harder than building in in new grammars
 
 ## Discussion
+
+Emily: phenomena are 'ideal' units, but implementation is scattered
+through the grammar. (see notes above)
+
+Antske: Sabina Lehmann's thesis might be relevant to this problem.
+Defining the phenomena in the first place is hard.
+
+Stephan: When TSNLP test suites were being constructed, big name
+linguists tried to define phenomena. There's been very little take up of
+their definitions and they haven't really stood the test of time.
+
+Emily: Even a practical definition would help. Not trying to create
+linguistic theory.
+
+Dan: each grammar engineer write the first 100 phenomena they think of,
+Huddleston & Pullum book has thousands, no one implements, some not even
+named. features in a lex type serve multiple different purposes - how to
+document?
+
+Emily: wants to index grammar by phenomena (annotated at constraint
+level, but view otherwise)
+
+Mike: use type addendum to build types line by line, allows line by line
+documentation.
+
+Antske: inheritence in grammar matrix could inform interactions. Antske:
+Use sentences with phenomena to index/find phenomena
+
+Emily: Let's make a start with Dan's plan.
+
+Stephan: Documentation needs to be more specific: which phenomena added
+the need for which level of specification. Mike's technical answer is
+probably the way to go.
+
+Glenn: that's why i make tools (to see this stuff). code-refactoring?
+use VCS to merge.
+
+Tim: labelling lex types with GOLD. use AVM to describe GOLD. use
+sentences (items) as index? keep grammar separate to this annotation, to
+make updating easier.
+
+Emily: too stand-off. need to see the types and constraints.
+
+Antske: use customisation system/meta grammar produce documentation
+
+(Emily: with version control)
+
+Dan: An example: expletive pronouns: need the pronouns, predicates,
+nouns, structures etc that select for p
+
+Emily: just detecting the x? index comes up with those
+
+Dan: just document in the one (discriminitive) place then, not on all
+places touched in the grammar
+
+Stephan: OK, so grammar engineers get phenomena, then we use type
+addendum: features are grouped by the phenomena they are needed by, not
+only by type, editor with layers ala photoshop to deal with this, oe and
+mike to make this tool?
