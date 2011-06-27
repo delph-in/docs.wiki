@@ -128,6 +128,35 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-------------------------------------------------------------------------
+    -   Francis, Yi, (Michael), (Lea)
 
-:warning:
+-   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
+    and DELPH-IN (Francis, Stephan)
+
+    -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael, Justin,
+        Iliana, (Varya)
+
+-   Robust parsing '100% coverage considered beneficial'
+    ([DanFlickinger](DanFlickinger))
+
+    -   Yi, Emily, Stephan, Montse (leaving tomorrow in the afternoon),
+        Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis, Varya (if
+        on Tuesday)
+
+-   Tokenization and Punctuation in English (Stephan, Dan)
+    -   Rebecca, Yi
+
+-   Phenomena catalog kick-off (Emily)
+    -   Antske, Justin
+
+-   Han Unification (collaboration on the Chinese Grammars)
+    -   Yi, Justin, Dan, Francis
+
+-   Cross-lingual Disambiguation (Francis) Tue Morning preferred
+    -   Lea
+
+## Organization
+
+-   Francis Bond (NTU) Program Chair
+-   Stephan Oepen (Oslo) Program Chair
+-   Emily M. Bender (UW) Local Organizer
