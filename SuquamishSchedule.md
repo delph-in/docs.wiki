@@ -128,7 +128,7 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, (Michael)
+    -   Francis, (Michael), (Lea)
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
