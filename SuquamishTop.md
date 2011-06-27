@@ -6,6 +6,12 @@ Portland, OR. This Summit will be also mostly before, but slightly
 conflicting with \[<http://www.icml-2011.org/> ICML 2011\] in Bellevue,
 WA.
 
+## Photos
+
+-   \[<http://erbonzo.smugmug.com/Travel/DELPH-IN-2011/17767368_9pDZBj>
+    Emily's photos\] (To keep this out of the search engine indices,
+    I've put in the name of the location as a password.\]
+
 ## Accommodations
 
 To reserve a room at the Clearwater Resort, try one of the following:
