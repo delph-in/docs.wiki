@@ -93,7 +93,7 @@ participating in the activity:
 -   Grammar catalogue++: What can we do with scripts? (Mike)
     -   Francis, Emily, Antske, Sanghoun, Joshua
 
--   Slavic Matrix (Varya and Emily)
+-   Slavic Matrix (Varya and Emily)-please schedule on Tuesday
     -   Stephan, Yi, Antske, Sanghoun
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
