@@ -18,6 +18,12 @@ Fine System*.
 There is a \[<http://lists.delph-in.net/archive/itsdb/> mailing list\]
 and a \[wiki:[ItsdbWishlist](ItsdbWishlist) wish list\].
 
+The current best citation for this is:
+
+Oepen Stephan, Flickinger Daniel (1998) Towards systematic grammar
+profiling. Test suite technology ten years after. *Journal of Computer
+Speech and Language* 12 (4) (Special Issue on Evaluation):411 – 436
+
 ## Installation
 
 The automated installation procedure explained on the
