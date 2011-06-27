@@ -113,7 +113,7 @@ participating in the activity:
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
-    -   Emily, Sanghoun, Joshua
+    -   Emily, Sanghoun, Joshua, (Francis)
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
@@ -139,7 +139,7 @@ participating in the activity:
     ([DanFlickinger](DanFlickinger))
 
     -   Yi, Emily, Stephan, Montse, Rebecca, (Sanghoun), (Antske), Lea,
-        Justin
+        Justin, Francis
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
