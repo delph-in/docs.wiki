@@ -55,12 +55,12 @@ plenary, followed by another two days with opportunities for small-group
 |-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Monday 6/27** |                                                                                                                                                                  |
 | **9:00-10:30**  | *Session 7* (Parsing) -- Kitsap Room                                                                                                                             |
-| 9:00 -9:30      | Unsupervised Parse Selection ([RebeccaDridan](RebeccaDridan))                                                                                                    |
+| 9:00 -9:30      | \[<http://www.delph-in.net/2011/bec.pdf> Unsupervised Parse Selection\] ([RebeccaDridan](RebeccaDridan))                                                         |
 | 9:30-10:00      | Domain Adaptation and Tree Blazing ([TimBaldwin](TimBaldwin))                                                                                                    |
 | 10:00-10:30     | Large-Scale Corpus-Driven PCFG Approximation of the ERG: 50 Million Trees, is it Enough? ([YiZhang](YiZhang))                                                    |
 | 10:30-11:00     | Coffee Break                                                                                                                                                     |
 | **11:00-12:30** | *Session 8* (Tools) -- Kitsap Room                                                                                                                               |
-| 11:00-11:30     | N-Way Unification ([GlennSlayden](GlennSlayden))                                                                                                                 |
+| 11:00-11:30     | \[<http://www.delph-in.net/2011/glenn.pdf> N-Way Unification\] ([GlennSlayden](GlennSlayden))                                                                    |
 | 11:30-12:30     | Discussion: The Long-Term Health of the DELPH-IN Ecosystem (Moderator: [EmilyBender](EmilyBender); Scribe: )                                                     |
 | 12:30-13:30     | Lunch -- Lobby                                                                                                                                                   |
 | **13:30-15:00** | *Session 8* (Tools) -- Kitsap Room                                                                                                                               |
