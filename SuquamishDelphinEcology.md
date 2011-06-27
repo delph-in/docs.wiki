@@ -59,6 +59,7 @@ Both successful hand-offs and general DELPH-IN accomplishments
 -   Cater to our every whim
     -   Citations: Use wiki to create publications list
         (user-generated); list canonical citations in accessible place
+-   Remind ourselves of these issues annually at the DELPH-IN Summit.
 -   Visibility/Branding
     -   point to www.delph-in.net
     -   cite 2002 CLE book
