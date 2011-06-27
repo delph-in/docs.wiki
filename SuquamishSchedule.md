@@ -72,7 +72,7 @@ plenary, followed by another two days with opportunities for small-group
 | **15:30-17:30** | *Session 9* (Wrap-Up) -- Kitsap Room                                                                                                                             |
 | 15:30-16:00     | Discussion: Formal Specifications of DELPH-IN Representations, e.g. What is a Well-Formed Representation of an MRS (Moderator: [MichaelGoodman](MichaelGoodman)) |
 | 16:00-16:30     | Planning for Small-Group Acitivities                                                                                                                             |
-| 16:30-17:00     | Business Meeting                                                                                                                                                 |
+| 16:30-17:00     | Business Meeting (Secretary: )                                                                                                                                   |
 
 |                                     |                     |
 |-------------------------------------|---------------------|
