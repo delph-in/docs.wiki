@@ -149,7 +149,7 @@ participating in the activity:
 -   Phenomena catalog kick-off (Emily)
     -   Antske, Justin
 
--   Han Unification
+-   Han Unification (collaboration on the Chinese Grammars)
     -   Yi, Justin, Dan, Francis
 
 -   Cross-lingual Disambiguation (Francis) Tue Morning preferred
