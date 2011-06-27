@@ -65,13 +65,18 @@ plenary, followed by another two days with opportunities for small-group
 | 12:30-13:30     | Lunch -- Lobby                                                                                                                                                   |
 | **13:30-15:00** | *Session 8* (Tools) -- Kitsap Room                                                                                                                               |
 | 13:30-14:00     | \[<http://www.delph-in.net/2011/joao.pdf> Assigning Lexical Types with Tree Kernels\] ([JoaoSilva](JoaoSilva))                                                   |
-| 14:00-14:20     | Discussion: Shared C++ MRS Library and Tools (Moderator: [YiZhang](YiZhang); Scribe: )                                                                           |
-| 14:20-14:40     | Discussion: Shared Python/Perl Tools (Moderator: [FrancisBond](FrancisBond); Scribe: )                                                                           |
-| 14:40-15:00     | Discussion: Formal Specifications of DELPH-IN Representations, e.g. What is a Well-Formed Representation of an MRS (Moderator: [MichaelGoodman](MichaelGoodman)) |
+| 14:00-14:20     | Updates on the SRG and Tibidabo Treebank ([MontserratMarimon](/MontserratMarimon))                                                                               |
+| 14:20-14:40     | Discussion: Shared C++ MRS Library and Tools (Moderator: [YiZhang](YiZhang); Scribe: )                                                                           |
+| 14:40-15:00     | Discussion: Shared Python/Perl Tools (Moderator: [FrancisBond](FrancisBond); Scribe: )                                                                           |
 | 15:00-15:30     | Coffee Break                                                                                                                                                     |
 | **15:30-17:30** | *Session 9* (Wrap-Up) -- Kitsap Room                                                                                                                             |
-| 15:30-16:00     | Planning for Small-Group Acitivities                                                                                                                             |
-| 16:00-17:00     | Business Meeting                                                                                                                                                 |
+| 15:30-16:00     | Discussion: Formal Specifications of DELPH-IN Representations, e.g. What is a Well-Formed Representation of an MRS (Moderator: [MichaelGoodman](MichaelGoodman)) |
+
+\|\| 16:00-16:30 \|\| Planning for Small-Group Acitivities \|\|
+
+|             |                  |
+|-------------|------------------|
+| 16:30-17:00 | Business Meeting |
 
 |                                     |                     |
 |-------------------------------------|---------------------|
