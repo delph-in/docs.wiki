@@ -118,8 +118,8 @@ participating in the activity:
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
-    -   Antske, Montse, Rebecca, Sanghoun, Varya, Lea, Joshua, Justin,
-        Iliana
+    -   Antske, Montse(leaving tomorrow in the afternoon), Rebecca,
+        Sanghoun, Varya, Lea, Joshua, Justin, Iliana
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
@@ -139,8 +139,8 @@ participating in the activity:
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
-    -   Yi, Emily, Stephan, Montse, Rebecca, (Sanghoun), (Antske), Lea,
-        Justin, Francis
+    -   Yi, Emily, Stephan, Montse (leaving tomorrow in the afternoon),
+        Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
