@@ -10,7 +10,7 @@ WA.
 
 -   \[<http://erbonzo.smugmug.com/Travel/DELPH-IN-2011/17767368_9pDZBj>
     Emily's photos\] (To keep this out of the search engine indices,
-    I've put in the name of the location as a password.\]
+    I've put in the name of the location as a password.)
 
 ## Accommodations
 
