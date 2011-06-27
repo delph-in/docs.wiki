@@ -96,7 +96,7 @@ participating in the activity:
 -   Slavic Matrix (Varya and Emily)
     -   Stephan, Yi, Antske, Sanghoun
 
--   Seeking to AGREE: Glenn & clients loading grammars into his system
+-   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
     -   Stephan
 
