@@ -148,6 +148,9 @@ participating in the activity:
 -   Han Unification
     -   Yi, Justin, Dan, Francis
 
+-   Cross-lingual Disambiguation (Francis) Tue Morning preferred
+    -   Lea
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
