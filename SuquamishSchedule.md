@@ -119,7 +119,7 @@ participating in the activity:
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
     -   Antske, Montse(leaving tomorrow in the afternoon), Rebecca,
-        Sanghoun, Varya, Lea, Joshua, Justin, Iliana
+        Sanghoun, Varya (if on Tuesday), Lea, Joshua, Justin, Iliana
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
