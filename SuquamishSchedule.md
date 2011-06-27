@@ -145,6 +145,9 @@ participating in the activity:
 -   Phenomena catalog kick-off (Emily)
     -   Antske, Justin
 
+-   Han Unification
+    -   Yi, Justin, Dan, Francis
+
 ## Organization
 
 -   Francis Bond (NTU) Program Chair
