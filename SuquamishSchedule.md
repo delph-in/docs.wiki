@@ -106,7 +106,8 @@ participating in the activity:
 -   KRG (Korean Resource Grammar) and an MT system/Korean MT project
     **over dinner on Monday**
 
-    -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske)
+    -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske),
+        (Varya)
 
 -   Adding phenomena listings to grammar catalogue (Emily)
     -   Antske, Sanghoun
