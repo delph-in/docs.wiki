@@ -128,7 +128,7 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, (Michael), (Lea)
+    -   Francis, (Michael), (Lea), Yi
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
@@ -144,7 +144,7 @@ participating in the activity:
         on Tuesday)
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
-    -   Rebecca
+    -   Rebecca, Yi
 
 -   Phenomena catalog kick-off (Emily)
     -   Antske, Justin
