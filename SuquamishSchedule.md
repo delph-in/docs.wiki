@@ -140,7 +140,8 @@ participating in the activity:
     ([DanFlickinger](DanFlickinger))
 
     -   Yi, Emily, Stephan, Montse (leaving tomorrow in the afternoon),
-        Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis
+        Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis, Varya (if
+        on Tuesday)
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca
