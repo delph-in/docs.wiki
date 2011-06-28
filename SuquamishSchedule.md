@@ -98,7 +98,7 @@ participating in the activity:
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
-    -   Stephan, David, (Emily), Dan, Woodley, Lea
+    -   Stephan, David, (Emily), Dan, Woodley, Lea, Yi
 
 -   Summarization/QA SIG
     -   Rebecca, Prescott, (Woodley), Laurie
@@ -121,7 +121,7 @@ participating in the activity:
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
-    -   Antske, Rebecca, Michael, (Varya), Montse, Laurie
+    -   Antske, Rebecca, Michael, (Varya), Montse, Laurie, (Yi)
 
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
