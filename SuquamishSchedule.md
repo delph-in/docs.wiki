@@ -118,7 +118,7 @@ participating in the activity:
 
     -   Antske, Montse(leaving tomorrow in the afternoon), Rebecca,
         Sanghoun, Varya (if on Tuesday), Lea, Joshua, Justin, Iliana,
-        (Emily), Petter, ((Woodley))
+        (Emily), Petter, ((Woodley)), Glenn
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
