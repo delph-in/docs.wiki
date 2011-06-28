@@ -87,7 +87,7 @@ plenary, followed by another two days with opportunities for small-group
 
 ### Small group activities
 
-==== Schedule =====
+Schedule
 
     Tuesday (28)
 
@@ -119,7 +119,7 @@ plenary, followed by another two days with opportunities for small-group
     A       Han Unification
     B       Documentation Party
 
-==== Groups =====
+Groups
 
 Please add your name to the intended sublist if you are interested in
 participating in the activity:
