@@ -94,11 +94,11 @@ participating in the activity:
     -   Francis, Emily, Antske, Sanghoun, Joshua, Petter
 
 -   Slavic Matrix (Varya and Emily)-please schedule on Tuesday
-    -   Stephan, Yi, Antske, Sanghoun, Laurie
+    -   Stephan, Yi, Antske, Sanghoun, Laurie, Dan
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
-    -   Stephan, David, (Emily)
+    -   Stephan, David, (Emily), Dan
 
 -   Summarization/QA SIG
     -   Rebecca, Prescott
@@ -110,7 +110,7 @@ participating in the activity:
         (Varya), Iliana
 
 -   Adding phenomena listings to grammar catalogue (Emily)
-    -   Antske, Sanghoun, David
+    -   Antske, Sanghoun, David, Dan
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
@@ -129,13 +129,13 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, Yi, (David), (Michael), (Lea)
+    -   Francis, Yi, (David), (Michael), (Lea), Dan
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
     -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael, Justin,
-        Iliana, (Varya), (Petter)
+        Iliana, (Varya), (Petter), Dan
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
@@ -148,7 +148,7 @@ participating in the activity:
     -   Rebecca, Yi, (Emily)
 
 -   Phenomena catalog kick-off (Emily)
-    -   Antske, Justin, David
+    -   Antske, Justin, David, Dan
 
 -   Han Unification (collaboration on the Chinese Grammars)
     -   Yi, Justin, Dan, Francis, Petter
