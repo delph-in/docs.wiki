@@ -98,7 +98,7 @@ participating in the activity:
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
-    -   Stephan, David, (Emily), Dan, Woodley
+    -   Stephan, David, (Emily), Dan, Woodley, Lea
 
 -   Summarization/QA SIG
     -   Rebecca, Prescott, (Woodley)
