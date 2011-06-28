@@ -87,6 +87,40 @@ plenary, followed by another two days with opportunities for small-group
 
 ### Small group activities
 
+==== Schedule =====
+
+    Tuesday (28)
+
+    AB      Treebanking
+
+    A       Cross-lingual Disambiguation
+    B       Slavic
+
+    Lunch:  Summarization/QA
+
+    AB      Robust Parsing
+            
+    A       Lattice-based (super)tagging
+    B       Removing English residue from the Grammar Matrix core grammar
+
+
+    Wednesday (29)
+    A        AGREE parser evaluation
+    B        Grammar catalogue++: What can we do with scripts?
+
+    A        Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
+    B
+
+    Lunch
+
+    A       Phenomena catalog kick-off
+    B       MT implementation
+
+    A       Han Unification
+    B       Documentation Party
+
+==== Groups =====
+
 Please add your name to the intended sublist if you are interested in
 participating in the activity:
 
