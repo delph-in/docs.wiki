@@ -91,7 +91,7 @@ Please add your name to the intended sublist if you are interested in
 participating in the activity:
 
 -   Grammar catalogue++: What can we do with scripts? (Mike)
-    -   Francis, Emily, Antske, Sanghoun, Joshua
+    -   Francis, Emily, Antske, Sanghoun, Joshua, Petter
 
 -   Slavic Matrix (Varya and Emily)-please schedule on Tuesday
     -   Stephan, Yi, Antske, Sanghoun
@@ -114,13 +114,13 @@ participating in the activity:
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
-    -   Emily, Sanghoun, Joshua, David, (Francis)
+    -   Emily, Sanghoun, Joshua, David, (Francis), (Petter)
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
     -   Antske, Montse(leaving tomorrow in the afternoon), Rebecca,
         Sanghoun, Varya (if on Tuesday), Lea, Joshua, Justin, Iliana,
-        (Emily)
+        (Emily), Petter
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
@@ -135,14 +135,14 @@ participating in the activity:
     and DELPH-IN (Francis, Stephan)
 
     -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael, Justin,
-        Iliana, (Varya)
+        Iliana, (Varya), (Petter)
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
     -   Yi, Emily, Stephan, Montse (leaving tomorrow in the afternoon),
         Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis, Varya (if
-        on Tuesday), David
+        on Tuesday), David, (Petter)
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca, Yi, (Emily)
@@ -151,10 +151,10 @@ participating in the activity:
     -   Antske, Justin, David
 
 -   Han Unification (collaboration on the Chinese Grammars)
-    -   Yi, Justin, Dan, Francis
+    -   Yi, Justin, Dan, Francis, Petter
 
 -   Cross-lingual Disambiguation (Francis) Tue Morning preferred
-    -   Lea
+    -   Lea, Petter
 
 ## Organization
 
