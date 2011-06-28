@@ -98,7 +98,7 @@ participating in the activity:
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
-    -   Stephan
+    -   Stephan, (Emily)
 
 -   Summarization/QA SIG
     -   Rebecca, Prescott
@@ -119,7 +119,8 @@ participating in the activity:
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
     -   Antske, Montse(leaving tomorrow in the afternoon), Rebecca,
-        Sanghoun, Varya (if on Tuesday), Lea, Joshua, Justin, Iliana
+        Sanghoun, Varya (if on Tuesday), Lea, Joshua, Justin, Iliana,
+        (Emily)
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
@@ -144,7 +145,7 @@ participating in the activity:
         on Tuesday)
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
-    -   Rebecca, Yi
+    -   Rebecca, Yi, (Emily)
 
 -   Phenomena catalog kick-off (Emily)
     -   Antske, Justin
