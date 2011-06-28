@@ -145,7 +145,7 @@ participating in the activity:
     -   Rebecca, Yi, (Emily)
 
 -   Phenomena catalog kick-off (Emily)
-    -   Antske, Sanghoun, David, Dan, Justin, Laurie
+    -   Antske, Sanghoun, David, Dan, Justin, Laurie, Joshua
 
 -   Han Unification (collaboration on the Chinese Grammars)
     -   Yi, Justin, Dan, Francis, Petter, Antske, Michael, Sanghoun
