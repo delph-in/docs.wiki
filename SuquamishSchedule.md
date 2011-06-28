@@ -94,7 +94,7 @@ participating in the activity:
     -   Francis, Emily, Antske, Sanghoun, Joshua, Petter
 
 -   Slavic Matrix (Varya and Emily)-please schedule on Tuesday
-    -   Stephan, Yi, Antske, Sanghoun
+    -   Stephan, Yi, Antske, Sanghoun, Laurie
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
