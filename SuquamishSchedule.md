@@ -87,6 +87,8 @@ plenary, followed by another two days with opportunities for small-group
 
 ### Small group activities
 
+A = Kitsap B = Chico
+
 Schedule
 
     Tuesday (28)
