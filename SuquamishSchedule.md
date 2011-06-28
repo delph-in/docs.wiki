@@ -127,13 +127,14 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, Yi, (David), (Michael), (Lea), (Woodley)
+    -   Francis, Yi, (David), (Michael), (Lea), (Woodley), (Prescott)
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
     -   (Emily), (Rebecca), Sanghoun, Lea, Joshua, Michael, Justin,
-        Iliana, (Varya), (Petter), Dan, Woodley, Laurie, Glenn
+        Iliana, (Varya), (Petter), Dan, Woodley, Laurie, Glenn,
+        (Prescott)
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
