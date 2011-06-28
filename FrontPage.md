@@ -56,8 +56,8 @@ that active DELPH-IN users will contribute to these pages over time.
         discussions\]: Discussions for grammar developers (analyses,
         terminology, harmonization, …)
 
-    -   \[wiki:DelphinRFCs DELPH-IN RFCs\] (Requests For Comments;
-        formal specifications)
+    -   \[wiki:[DelphinRfcs](DelphinRfcs) DELPH-IN RFCs\] (Requests For
+        Comments; formal specifications)
 
 # Further Information
 
