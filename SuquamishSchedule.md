@@ -101,7 +101,7 @@ participating in the activity:
     -   Stephan, David, (Emily), Dan, Woodley, Lea
 
 -   Summarization/QA SIG
-    -   Rebecca, Prescott, (Woodley)
+    -   Rebecca, Prescott, (Woodley), Laurie
 
 -   KRG (Korean Resource Grammar) and an MT system/Korean MT project
     **over dinner on Monday**
@@ -111,7 +111,7 @@ participating in the activity:
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
-    -   Emily, Sanghoun, Joshua, David, (Francis), (Petter), Dan
+    -   Emily, Sanghoun, Joshua, David, (Francis), (Petter), Dan, Laurie
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
@@ -121,7 +121,7 @@ participating in the activity:
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
-    -   Antske, Rebecca, Michael, (Varya), Montse
+    -   Antske, Rebecca, Michael, (Varya), Montse, Laurie
 
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
@@ -132,7 +132,7 @@ participating in the activity:
     and DELPH-IN (Francis, Stephan)
 
     -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael, Justin,
-        Iliana, (Varya), (Petter), Dan, Woodley
+        Iliana, (Varya), (Petter), Dan, Woodley, Laurie
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
@@ -145,7 +145,7 @@ participating in the activity:
     -   Rebecca, Yi, (Emily)
 
 -   Phenomena catalog kick-off (Emily)
-    -   Antske, Sanghoun, David, Dan, Justin
+    -   Antske, Sanghoun, David, Dan, Justin, Laurie
 
 -   Han Unification (collaboration on the Chinese Grammars)
     -   Yi, Justin, Dan, Francis, Petter, Antske, Michael
