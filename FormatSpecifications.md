@@ -6,6 +6,7 @@ files and structures used by multiple systems.
 
 -   Provide a BNF representation of the syntax for each structure
 -   Provide an interpretation of fields, values, etc.
+-   Small Test set for implementers to test against
 -   "Official" implementations follow the specifications rather than the
     other way around
 -   Documentation for future delphinistas
