@@ -131,7 +131,7 @@ participating in the activity:
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
-    -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael, Justin,
+    -   (Emily), (Rebecca), Sanghoun, Lea, Joshua, Michael, Justin,
         Iliana, (Varya), (Petter), Dan, Woodley, Laurie
 
 -   Robust parsing '100% coverage considered beneficial'
@@ -148,7 +148,7 @@ participating in the activity:
     -   Antske, Sanghoun, David, Dan, Justin, Laurie
 
 -   Han Unification (collaboration on the Chinese Grammars)
-    -   Yi, Justin, Dan, Francis, Petter, Antske, Michael
+    -   Yi, Justin, Dan, Francis, Petter, Antske, Michael, Sanghoun
 
 -   Cross-lingual Disambiguation (Francis) Tue Morning preferred
     -   Lea, Petter
