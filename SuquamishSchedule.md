@@ -133,7 +133,7 @@ participating in the activity:
     and DELPH-IN (Francis, Stephan)
 
     -   (Emily), (Rebecca), Sanghoun, Lea, Joshua, Michael, Justin,
-        Iliana, (Varya), (Petter), Dan, Woodley, Laurie
+        Iliana, (Varya), (Petter), Dan, Woodley, Laurie, Glenn
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
