@@ -7,7 +7,7 @@ specification of the elementary predications the grammar can realize.
 
 For more information see:
 
-\[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-summit-semi.pdf>
+\[<http://web.mysites.ntu.edu.sg/fcbond/open/pubs/2005-summit-semi.pdf>
 SEM-I rational MT: Enriching deep grammars with a semantic interface for
 scalable machine translation\]
 
