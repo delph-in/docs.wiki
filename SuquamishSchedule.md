@@ -151,7 +151,7 @@ participating in the activity:
     -   Antske, Justin, David, Dan
 
 -   Han Unification (collaboration on the Chinese Grammars)
-    -   Yi, Justin, Dan, Francis, Petter
+    -   Yi, Justin, Dan, Francis, Petter, Antske
 
 -   Cross-lingual Disambiguation (Francis) Tue Morning preferred
     -   Lea, Petter
