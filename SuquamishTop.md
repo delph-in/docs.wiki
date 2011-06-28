@@ -12,6 +12,9 @@ WA.
     Emily's photos\] (To keep this out of the search engine indices,
     I've put in the name of the location as a password.)
 
+-   \[<https://picasaweb.google.com/106261683885290415644/Suquamish?authkey=Gv1sRgCP_gy5_A3OzgJQ>
+    Sanghoun's photos\]
+
 ## Accommodations
 
 To reserve a room at the Clearwater Resort, try one of the following:
