@@ -19,6 +19,15 @@ it defaults to :modern. This is to enable discriminant-based MRS
 comparison, which is also applicable to parsers other than the LKB or
 PET (e.g. when using MRS-enabled XLE grammars).
 
+# .tsdbrc
+
+Create a ".tsdbrc" file to set options for treebanking. Dan highly
+suggests setting the number of analyses and results to 500; 100 is too
+few and 1000 is no fun. You will need 2Gb+ of memory for this task, so
+if you don't have this much, find another machine.
+
+    (example coming soon)
+
 -   [/ItsdbAnnotation](ItsdbTreebanking_ItsdbAnnotation)
 
     -   Selecting and rejecting parses
