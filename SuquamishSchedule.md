@@ -98,10 +98,10 @@ participating in the activity:
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
-    -   Stephan, David, (Emily), Dan
+    -   Stephan, David, (Emily), Dan, Woodley
 
 -   Summarization/QA SIG
-    -   Rebecca, Prescott
+    -   Rebecca, Prescott, (Woodley)
 
 -   KRG (Korean Resource Grammar) and an MT system/Korean MT project
     **over dinner on Monday**
@@ -120,7 +120,7 @@ participating in the activity:
 
     -   Antske, Montse(leaving tomorrow in the afternoon), Rebecca,
         Sanghoun, Varya (if on Tuesday), Lea, Joshua, Justin, Iliana,
-        (Emily), Petter
+        (Emily), Petter, ((Woodley))
 
 -   Documentation party: Integration of external morphological analysers
     (Emily)
@@ -129,20 +129,20 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, Yi, (David), (Michael), (Lea), Dan
+    -   Francis, Yi, (David), (Michael), (Lea), Dan, (Woodley)
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
 
     -   (Emily), (Rebecca), (Sanghoun), Lea, Joshua, Michael, Justin,
-        Iliana, (Varya), (Petter), Dan
+        Iliana, (Varya), (Petter), Dan, Woodley
 
 -   Robust parsing '100% coverage considered beneficial'
     ([DanFlickinger](DanFlickinger))
 
     -   Yi, Emily, Stephan, Montse (leaving tomorrow in the afternoon),
         Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis, Varya (if
-        on Tuesday), David, (Petter)
+        on Tuesday), David, (Petter), (Woodley)
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca, Yi, (Emily)
