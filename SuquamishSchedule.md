@@ -111,7 +111,7 @@ participating in the activity:
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
-    -   Emily, Sanghoun, Joshua, David, (Francis), (Petter)
+    -   Emily, Sanghoun, Joshua, David, (Francis), (Petter), Dan
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
@@ -126,7 +126,7 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, Yi, (David), (Michael), (Lea), Dan, (Woodley)
+    -   Francis, Yi, (David), (Michael), (Lea), (Woodley)
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
