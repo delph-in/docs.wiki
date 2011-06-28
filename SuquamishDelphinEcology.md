@@ -93,8 +93,11 @@ Tim: Picking up others' work can be a funding challlenge
 Stephan: ...Or it can be the opposite, if you are showing international
 collaboration
 
-Anstke: Grammars don't play well with svn merge so it can make
-collaborating difficult
+Antske: It may help if people work part-time on the grammar: it would be
+easier to find people to work on the grammar funded, and publish and may
+also facilitate collaboration between grammar-engineers (not having them
+work on the grammar at the same time, this is of course possible with
+SVN, but this is sub-optimal)
 
 Yi: This maintenance work should be undertaken, even at the expense of
 personal research goals
