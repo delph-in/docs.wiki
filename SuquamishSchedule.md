@@ -74,54 +74,25 @@ plenary, followed by another two days with opportunities for small-group
 | 16:00-16:30     | Planning for Small-Group Acitivities                                                                                                                                                                                                                               |
 | 16:30-17:00     | \[wiki:[SuquamishBusinessMeeting](SuquamishBusinessMeeting) Business Meeting\] (Secretary: [FrancisBond](FrancisBond))                                                                                                                                             |
 
-|                                     |                     |
-|-------------------------------------|---------------------|
-| **Tuesday 6/28 and Wednesday 6/29** |                     |
-| **9:00-10:30**                      | Morning Session 1   |
-| 10:30-11:00                         | Coffee Break        |
-| **11:00-12:30**                     | Morning Session 2   |
-| 12:30-1:30                          | Lunch               |
-| **1:30-3:00**                       | Afternoon Session 1 |
-| 3:00-3:30                           | Coffee break        |
-| **3:30-5:30**                       | Afternoon Session 2 |
-
 ### Small group activities
 
-A = Kitsap B = Chico
+|                  |                              |                            |
+|------------------|------------------------------|----------------------------|
+| **Tuesday 6/28** | Kitsap Hall                  | Chico Hall                 |
+| **9:00-10:30**   | Treebanking                  |                            |
+| **11:00-12:30**  | Cross-Lingual Disambiguation | Slavic Matrix              |
+| 12:30-13:30      | Lunch                        | Summarization and QA       |
+| **13:30-15:00**  | Robust Parsing               |                            |
+| **15:30-17:30**  | Matrix Spring Cleaning       | Lattice-Based Supertagging |
 
-Schedule
-
-    Tuesday (28)
-
-    AB      Treebanking
-
-    A       Cross-lingual Disambiguation
-    B       Slavic
-
-    Lunch:  Summarization/QA
-
-    AB      Robust Parsing
-            
-    A       Lattice-based (super)tagging
-    B       Removing English residue from the Grammar Matrix core grammar
-
-
-    Wednesday (29)
-    A        AGREE parser evaluation
-    B        Grammar catalogue++: What can we do with scripts?
-
-    A        Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
-    B
-
-    Lunch
-
-    A       Phenomena catalog kick-off
-    B       MT implementation
-
-    A       Han Unification
-    B       Documentation Party
-
-Groups
+|                    |                                                         |                            |
+|--------------------|---------------------------------------------------------|----------------------------|
+| **Wednesday 6/29** | Kitsap Hall                                             | Chico Hall                 |
+| **9:00-10:30**     | AGREE Parser Evaluation                                 | \[incr Grammar Catalogue\] |
+| **11:00-12:30**    | (Dis)Ambiugation, Lexical Semantics, WordNet, OntoNotes |                            |
+| 12:30-13:30        | Lunch                                                   | Han Unification            |
+| **13:30-15:00**    | Phenomena Catalogue Kick-Off                            | CJK Machine Translation    |
+| **15:30-17:30**    |                                                         | Documentation Party        |
 
 Please add your name to the intended sublist if you are interested in
 participating in the activity:
