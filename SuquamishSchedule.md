@@ -98,7 +98,7 @@ participating in the activity:
 
 -   AGREE parser evaluation ([GlennSlayden](GlennSlayden))
 
-    -   Stephan, (Emily)
+    -   Stephan, David, (Emily)
 
 -   Summarization/QA SIG
     -   Rebecca, Prescott
@@ -110,11 +110,11 @@ participating in the activity:
         (Varya)
 
 -   Adding phenomena listings to grammar catalogue (Emily)
-    -   Antske, Sanghoun
+    -   Antske, Sanghoun, David
 
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
-    -   Emily, Sanghoun, Joshua, (Francis)
+    -   Emily, Sanghoun, Joshua, David, (Francis)
 
 -   **Tutorial** Treebanking with DELPH-IN grammars Dan (60-90 m)
 
@@ -129,7 +129,7 @@ participating in the activity:
 -   Lattice-based (super)tagging ([RebeccaDridan](RebeccaDridan) and
     [StephanOepen](StephanOepen))
 
-    -   Francis, Yi, (Michael), (Lea)
+    -   Francis, Yi, (David), (Michael), (Lea)
 
 -   Ambiguation, Disambiguation, Lexical Semantics, WordNet, OntoNotes
     and DELPH-IN (Francis, Stephan)
@@ -142,13 +142,13 @@ participating in the activity:
 
     -   Yi, Emily, Stephan, Montse (leaving tomorrow in the afternoon),
         Rebecca, (Sanghoun), (Antske), Lea, Justin, Francis, Varya (if
-        on Tuesday)
+        on Tuesday), David
 
 -   Tokenization and Punctuation in English (Stephan, Dan)
     -   Rebecca, Yi, (Emily)
 
 -   Phenomena catalog kick-off (Emily)
-    -   Antske, Justin
+    -   Antske, Justin, David
 
 -   Han Unification (collaboration on the Chinese Grammars)
     -   Yi, Justin, Dan, Francis
