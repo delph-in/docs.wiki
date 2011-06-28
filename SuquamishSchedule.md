@@ -109,9 +109,6 @@ participating in the activity:
     -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske),
         (Varya), Iliana
 
--   Adding phenomena listings to grammar catalogue (Emily)
-    -   Antske, Sanghoun, David, Dan
-
 -   Removing English residue from the Grammar Matrix core grammar
     (Antske)
     -   Emily, Sanghoun, Joshua, David, (Francis), (Petter)
@@ -148,7 +145,7 @@ participating in the activity:
     -   Rebecca, Yi, (Emily)
 
 -   Phenomena catalog kick-off (Emily)
-    -   Antske, Justin, David, Dan
+    -   Antske, Sanghoun, David, Dan, Justin
 
 -   Han Unification (collaboration on the Chinese Grammars)
     -   Yi, Justin, Dan, Francis, Petter, Antske
