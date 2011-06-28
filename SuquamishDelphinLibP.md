@@ -19,7 +19,7 @@ Things I think I heard:
 ## "Minutes"
 
 Is it possible to make changes to the MRS structure, given enough
-reason? Lori says Ann says yes.
+reason? Laurie says Ann says yes.
 
 Emily: shouldn't stop us from documenting what exists now.
 
