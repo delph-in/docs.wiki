@@ -8,6 +8,6 @@ Agenda items:
 -   Steering committee composition and history
 -   Are there candidate institutions to be known about
 -   Review of planned cross-site visits
--   !ParticipantsGroup/\`paricipants' list update process
+-   !ParticipantsGroup/\`participants' list update process
 -   Erasmus Mundus
 -   Additional items suggested by the membership
