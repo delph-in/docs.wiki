@@ -107,7 +107,7 @@ participating in the activity:
     **over dinner on Monday**
 
     -   Francis Bond, Petter Haugereid, Emily, Sanghoun, (Antske),
-        (Varya)
+        (Varya), Iliana
 
 -   Adding phenomena listings to grammar catalogue (Emily)
     -   Antske, Sanghoun, David
