@@ -99,7 +99,7 @@ running text, we have yet to determine that this approach actually gives
 us pseudo-derivations that contain a large proportion of valid
 structures. And we have yet to build a mechanism that extracts semantics
 from those structures. I'm not sure I would recommend playing in this
-space.
+space to other grammarians at this point.
 
 Yi: I would also not recommend experimenting with a medium sized grammar
 at this point. Want to work on extracting/evaluating semantic
@@ -255,9 +255,10 @@ up connecting to something else.
 Stephan: But. I wonder whether we are collectively getting too
 self-deprecating about what we actually do and are good at. Being
 criticized for declining to say something about some subset of inputs.
-Coref resolution systems typically run multiple parsers. Nothing would
-stop you from trying to parse but also at the same time running a
-"professional" tool.
+Coref resolution systems can easily run multiple parsers (among the many
+processing steps that they typically invoke). Nothing would stop you
+from trying to parse but also at the same time running a "professional"
+tool.
 
 Woodley: Did he say we were being too self-deprecating?
 
@@ -284,8 +285,8 @@ sequential nature as coref.
 Woodley: If a component is looking for our output and we drop in and
 out...
 
-Stephan: Assuming all components of coref system will look at the output
-of several parsers. That is the dominant current system design.
+Stephan: Assuming the components of coref system look at the output of
+several parsers.
 
 Francis: Because we don't have a 100% coverage parser.
 
@@ -318,14 +319,15 @@ would make a difference.
 Yi: I don't think we need to advertise the coverage. XLE doesn't. XLE
 has fallback strategy.
 
-Dan: Typically the way we configure out systems without these additional
+Dan: Typically the way we configure our systems without these additional
 components, we simply return no answer.
 
 Francis: If I was getting some MRS for every input, even if 30% were
 marked as not useful, would be better for grant applications.
 
-Stephan/Francis: Experience with robust outputs from XLE leads to
-hesitation to oversell coverage.
+Stephan/Francis: Experience with robust outputs from XLE suggests a
+distinction is needed between 'full' coverage vs. robust 'coverage'
+(robust analyses found substantially less useful in LOGON effort).
 
 Emily: Good enough to say deep parses on 80% and robust parses on the
 other 20%?
@@ -413,17 +415,17 @@ eventually could lead to using multiple systems as inputs. Not sure if
 the pull of that will be enough to get people to arrive at the
 standardized outputs.
 
-Stephan: Concretely, RMRS was in fashion 10 years ago. Ann has moved on.
-I see little reason to expect that people outside DELPH-IN will adopt
-RMRS as the common interface language. That makes it easier for us to
-continue doing MRS or possibly a dependency simplification of MRS
-because those are better tuned to what we actually do in the grammars.
-RMRS was an attempt to reach out, putting everything in atomic pieces to
-allow for radical underspecification that we don't usually need in the
-deep grammars. The buzz now is in dependency-like representations; the
-beauty of DMRS is that it accomplishes something dependency-like without
-throwing away information that we believe we care about (scopal
-relations).
+Stephan: Concretely, RMRS was in fashion 10 years ago; Ann may have
+moved on. I see little reason to expect that people outside DELPH-IN
+will adopt RMRS as the common interface language. That makes it easier
+for us to continue doing MRS or possibly a dependency simplification of
+MRS because those are better tuned to what we actually do in the
+grammars. RMRS was an attempt to reach out, putting everything in atomic
+pieces to allow for radical underspecification that we don't usually
+need in the deep grammars. The buzz now is in dependency-like
+representations; the beauty of DMRS is that it accomplishes something
+dependency-like without throwing away information that we believe we
+care about (scopal relations).
 
 Prescott: DMRS is used in DARE and TAKE?
 
@@ -450,7 +452,7 @@ precompiled binaries or in trunk. MRS library in current LKB code base,
 always been supported as a stand-alone component. There are build
 instructions for creating a standalone binary with SBCL -- an MRS
 manipulator. Given MRSs in a format it can read, will do equivalence
-tests, RMRS and DMRS (?) conversion, a couple of other things.
+tests, RMRS and DMRS conversion, a couple of other things.
 
 Emily: What about Enju --- not close enough to be used in committee with
 say ERG?
