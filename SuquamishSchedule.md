@@ -85,14 +85,14 @@ plenary, followed by another two days with opportunities for small-group
 | **13:30-15:00**  | \[wiki:[SuquamishRobustParsing](SuquamishRobustParsing) Robust Parsing\] |                            |
 | **15:30-17:30**  | Matrix Spring Cleaning                                                   | Lattice-Based Supertagging |
 
-|                    |                                                         |                            |
-|--------------------|---------------------------------------------------------|----------------------------|
-| **Wednesday 6/29** | Kitsap Hall                                             | Chico Hall                 |
-| **9:00-10:30**     | AGREE Parser Evaluation                                 | \[incr Grammar Catalogue\] |
-| **11:00-12:30**    | (Dis)Ambiugation, Lexical Semantics, WordNet, OntoNotes |                            |
-| 12:30-13:30        | Lunch                                                   | Han Unification            |
-| **13:30-15:00**    | Phenomena Catalogue Kick-Off                            | CJK Machine Translation    |
-| **15:30-17:30**    |                                                         | Documentation Party        |
+|                    |                                                                      |                            |
+|--------------------|----------------------------------------------------------------------|----------------------------|
+| **Wednesday 6/29** | Kitsap Hall                                                          | Chico Hall                 |
+| **9:00-10:30**     | \[<http://www.delph-in.net/2011/agree.pdf> AGREE Parser Evaluation\] | \[incr Grammar Catalogue\] |
+| **11:00-12:30**    | (Dis)Ambiugation, Lexical Semantics, WordNet, OntoNotes              |                            |
+| 12:30-13:30        | Lunch                                                                | Han Unification            |
+| **13:30-15:00**    | Phenomena Catalogue Kick-Off                                         | CJK Machine Translation    |
+| **15:30-17:30**    |                                                                      | Documentation Party        |
 
 Please add your name to the intended sublist if you are interested in
 participating in the activity:
