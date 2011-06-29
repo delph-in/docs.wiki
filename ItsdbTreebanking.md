@@ -26,7 +26,10 @@ suggests setting the number of analyses and results to 500; 100 is too
 few and 1000 is no fun. You will need 2Gb+ of memory for this task, so
 if you don't have this much, find another machine.
 
-    (example coming soon)
+    (setf tsdb::*tsdb-maximal-number-of-results* 500)
+    (setf tsdb::*tsdb-maximal-number-of-analyses* 500)
+
+# Links
 
 -   [/ItsdbAnnotation](ItsdbTreebanking_ItsdbAnnotation)
 
