@@ -76,14 +76,14 @@ plenary, followed by another two days with opportunities for small-group
 
 ### Small group activities
 
-|                  |                              |                            |
-|------------------|------------------------------|----------------------------|
-| **Tuesday 6/28** | Kitsap Hall                  | Chico Hall                 |
-| **9:00-10:30**   | Treebanking                  |                            |
-| **11:00-12:30**  | Cross-Lingual Disambiguation | Slavic Matrix              |
-| 12:30-13:30      | Lunch                        | Summarization and QA       |
-| **13:30-15:00**  | Robust Parsing               |                            |
-| **15:30-17:30**  | Matrix Spring Cleaning       | Lattice-Based Supertagging |
+|                  |                                                                          |                            |
+|------------------|--------------------------------------------------------------------------|----------------------------|
+| **Tuesday 6/28** | Kitsap Hall                                                              | Chico Hall                 |
+| **9:00-10:30**   | Treebanking                                                              |                            |
+| **11:00-12:30**  | Cross-Lingual Disambiguation                                             | Slavic Matrix              |
+| 12:30-13:30      | Lunch                                                                    | Summarization and QA       |
+| **13:30-15:00**  | \[wiki:[SuquamishRobustParsing](SuquamishRobustParsing) Robust Parsing\] |                            |
+| **15:30-17:30**  | Matrix Spring Cleaning                                                   | Lattice-Based Supertagging |
 
 |                    |                                                         |                            |
 |--------------------|---------------------------------------------------------|----------------------------|
