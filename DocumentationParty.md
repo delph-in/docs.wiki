@@ -14,8 +14,6 @@ and soon in PET.
 -&gt; Send question to Rebecca: Will SPPP be part of extended support
 for PET?
 
-[LkbSppp](LkbSppp)
-
 Current REPP processing does damage for English to the input text
 because TNT requires punctuation removed. That's lossy --- throwing
 spaces around a hyphen etc. Doesn't arise in terms of generation.
@@ -23,8 +21,10 @@ spaces around a hyphen etc. Doesn't arise in terms of generation.
 ERG generation -- some lisp code at the end provides some patching up
 like sentence-initial capitalization.
 
-Ask Montse about generation What about Jacy? Chasen on the way out?
-BURGER very large fully inflected form dictionary
+Ask Montse about generation and also the question on
+[ChartMappingAppliedNotes](ChartMappingAppliedNotes) from Paris meeting.
+What about Jacy? Chasen on the way out? BURGER very large fully
+inflected form dictionary
 
 Chart mapping is fully supported in PET and planned for the LKB. But
 mostly for robustness over real phenomena real corpora. Other use is
@@ -39,11 +39,17 @@ No chart mapping in the LKB yet, so that takes us back to SPPP as the
 recommended connection in the parsing direction. Nothing in the
 generation direction yet.
 
+No one in DELPH-IN currently going through a morphological
+analyzer/generator on the way out, but this is of interest to the Matrix
+group so we can continue to claim that morphophonology does not have to
+be handled within the Matrix-based grammar.
+
 Posssible MA/MS project:
 
--   -- Hook up existing reversible morphophonological analyzer to
-    existing grammar in the generation direction -- Do this in a way
-    that it can be added to the customization system as an option.
+-   Hook up existing reversible morphophonological analyzer to existing
+    grammar in the generation direction
+-   Do this in a way that it can be added to the customization system as
+    an option.
 
 Montse/Luis [FreeLing](/FreeLing) might be good beta testers
 
