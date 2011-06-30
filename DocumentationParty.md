@@ -26,8 +26,9 @@ like sentence-initial capitalization.
 Ask Montse about generation and also the question on
 [ChartMappingAppliedNotes](ChartMappingAppliedNotes) from Paris meeting.
 
-Montse's reply: SRG not currently used for generation. Regarding the
-question on [ChartMappingAppliedNotes](ChartMappingAppliedNotes):
+Montse's reply: SRG not currently used for generation but
+[FreeLing](/FreeLing) **is** bidirectional. Regarding the question on
+[ChartMappingAppliedNotes](ChartMappingAppliedNotes):
 
 "Actually I had several reasons:
 
