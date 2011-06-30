@@ -7,6 +7,8 @@ Existing documentation:
 -   \[<http://svn.emmtee.net/trunk/upf/srg/freeling/README>
     [FreeLing](/FreeLing) SPPP README\]
 
+-   \[<http://portal.acm.org/citation.cfm?id=1564038> CLARIN paper\]
+
 What's SPPP? In the same space as chart mapping, may become redundant.
 Predates chart mapping. Might also overlap with REPP, supported in LKB
 and soon in PET.
