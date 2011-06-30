@@ -25,6 +25,25 @@ like sentence-initial capitalization.
 
 Ask Montse about generation and also the question on
 [ChartMappingAppliedNotes](ChartMappingAppliedNotes) from Paris meeting.
+
+Montse's reply: SRG not currently used for generation. Regarding hte
+question on [ChartMappingAppliedNotes](ChartMappingAppliedNotes):
+
+"Actually I had several reasons:
+
+-   to follow the same approach as the other systems, I think I was the
+    only one using SPPP.
+-   to keep FL and SRG as two independent tools, though, we've already
+    managed to do that with SPPP.
+-   to integrate chunks into the SRG, that is, just as we translate PoS
+    chunks into Feature Structures, I want to translate (some) chunk
+    mark-ups into feature structures. Though this may be also done with
+    SPPP, not sure.
+
+Yes, I still want to integrate chunks. As for the way to do it... I'd
+rather follow the most efficient strategy, so I'd be happy to change the
+strategy if it is worth."
+
 What about Jacy? Chasen on the way out? BURGER very large fully
 inflected form dictionary
 
