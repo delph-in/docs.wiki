@@ -91,7 +91,7 @@ plenary, followed by another two days with opportunities for small-group
 | **9:00-10:30**     | \[<http://www.delph-in.net/2011/agree.pdf> AGREE Parser Evaluation\]                                | \[incr Grammar Catalogue\]               |
 | **11:00-12:30**    | \[wiki:[SuquamishLexSem](SuquamishLexSem) (Dis)Ambiguation, Lexical Semantics, WordNet, OntoNotes\] |                                          |
 | 12:30-13:30        | Lunch                                                                                               | (1.) Han Unification; (2.) agree roadmap |
-| **13:30-15:00**    | \[[PhenomenaCatalogue](/PhenomenaCatalogue) Phenomena Catalogue Kick-Off\]                          | CJK Machine Translation                  |
+| **13:30-15:00**    | \[[SuquamishPhenomenaCatalogue](SuquamishPhenomenaCatalogue) Phenomena Catalogue Kick-Off\]         | CJK Machine Translation                  |
 | **15:30-17:30**    |                                                                                                     | Documentation Party                      |
 
 Please add your name to the intended sublist if you are interested in
