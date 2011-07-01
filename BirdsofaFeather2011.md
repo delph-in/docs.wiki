@@ -43,26 +43,26 @@ are interested to learn from participants about the following:
 
 \[Tentative schedule\]
 
-|             |                                                                           |
-|-------------|---------------------------------------------------------------------------|
-| 10:30-10:35 | Go grab some coffee                                                       |
-| 10:35-10:45 | Welcome & Intro (Emily and Dan)                                           |
-| 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above) |
-|             | Tracy King                                                                |
-|             | James Curran                                                              |
-|             | Eva Hajičová                                                              |
-|             | Chris Callison-Burch                                                      |
-|             | Sameer Pradhan                                                            |
-|             | Julia Hockenmeier                                                         |
-|             | Francis Bond                                                              |
-|             | Fei Xia                                                                   |
-|             | Mark Steedman                                                             |
-| 12:30-1:30  | *Lunch* (on your own)                                                     |
-| 1:30-2:00   | Presentation of proposed annotation project                               |
-| 2:00-3:30   | Small group brain-storming                                                |
-| 3:30-4:00   | *Coffee break*                                                            |
-| 4:00-5:00   | Small group brain-storming                                                |
-| 5:00-5:30   | Report-back and wrap-up                                                   |
+|             |                                                                                            |
+|-------------|--------------------------------------------------------------------------------------------|
+| 10:30-10:35 | Go grab some coffee                                                                        |
+| 10:35-10:45 | Welcome & Intro (Emily and Dan)                                                            |
+| 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above)                  |
+|             | Tracy King                                                                                 |
+|             | James Curran                                                                               |
+|             | \[<http://faculty.washington.edu/ebender/BoaF/ACL-Portland-Anotace-DEF.pdf> Eva Hajičová\] |
+|             | Chris Callison-Burch                                                                       |
+|             | Sameer Pradhan                                                                             |
+|             | Julia Hockenmeier                                                                          |
+|             | Francis Bond                                                                               |
+|             | \[<http://faculty.washington.edu/ebender/BoaF/fxia.pdf> Fei Xia\]                          |
+|             | Mark Steedman                                                                              |
+| 12:30-1:30  | *Lunch* (on your own)                                                                      |
+| 1:30-2:00   | Presentation of proposed annotation project                                                |
+| 2:00-3:30   | Small group brain-storming                                                                 |
+| 3:30-4:00   | *Coffee break*                                                                             |
+| 4:00-5:00   | Small group brain-storming                                                                 |
+| 5:00-5:30   | Report-back and wrap-up                                                                    |
 
 ## Sample Annotations
 
