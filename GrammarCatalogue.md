@@ -1,33 +1,33 @@
 Add metadata about your grammars here.
 
-|                                    |                                                           |                                         |
-|------------------------------------|-----------------------------------------------------------|-----------------------------------------|
-| Name                               | Language                                                  | Maintainer                              |
-| *Resource Grammars*                |                                                           |                                         |
-| \[\#ERG ERG\]                      | English                                                   | [DanFlickinger](DanFlickinger)          |
-| \[\#Jacy Jacy\]                    | Japanese                                                  | [FrancisBond](FrancisBond)              |
-| \[\#GG GG\]                        | German                                                    |                                         |
-| \[\#SRG SRG \]                     | Spanish                                                   | [MontserratMarimon](/MontserratMarimon) |
-| \[\#LXGram LXGram\]                | Portuguese                                                | [AntonioBranco](AntonioBranco)          |
-| \[\#KRG KRG\]                      | Korean                                                    | [JongBokKim](JongBokKim)                |
-| \[\#MGRG MGRG\]                    | Modern Greek                                              | [ValiaKordoni](ValiaKordoni)            |
-| [NorSource](/NorSource)            | Norwegian                                                 |                                         |
-| *Treebank-trained grammars*        |                                                           |                                         |
-| \[\#Cheetah Cheetah\]              | German                                                    | [BartCramer](BartCramer)                |
-| *Medium-sized linguistic grammars* |                                                           |                                         |
-| La Grenouille                      | French                                                    | [JesseTseng](JesseTseng)                |
-| \[\#MCG MCG\]                      | Mandarin Chinese                                          | [YiZhang](YiZhang)                      |
-| \[\#BURGER BURGER\]                | Bulgarian                                                 | [PetyaOsenova](PetyaOsenova)            |
-| wmb                                | Wambaya                                                   | [EmilyBender](EmilyBender)              |
-| HaG                                | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
-| \[\#RRG RRG\]                      | Russian                                                   | [TaniaAvgustinova](TaniaAvgustinova)    |
-| \[\#GMC GMG\]                      | German                                                    | [AntskeFokkens](AntskeFokkens)          |
-| \[\#DMG DMG\]                      | Dutch                                                     | [AntskeFokkens](AntskeFokkens)          |
-| *Experimental grammars*            |                                                           |                                         |
-| \[\#Nan Min Nan Grammar\]          | Min Nan (specifically Taiwanese)                          | [MichaelGoodman](MichaelGoodman)        |
-|                                    | Turkish                                                   | [AntskeFokkens](AntskeFokkens)          |
-|                                    | Georgian                                                  | [IrinaBorisova](/IrinaBorisova)         |
-|                                    | \[<http://www.thai-language.com/testsuite-results> Thai\] | [GlennSlayden](GlennSlayden)            |
+|                                        |                                                           |                                         |
+|----------------------------------------|-----------------------------------------------------------|-----------------------------------------|
+| Name                                   | Language                                                  | Maintainer                              |
+| *Resource Grammars*                    |                                                           |                                         |
+| \[\#ERG ERG\]                          | English                                                   | [DanFlickinger](DanFlickinger)          |
+| \[\#jacy Jacy Japanese Grammar(jacy)\] | Japanese                                                  | [FrancisBond](FrancisBond)              |
+| \[\#GG GG\]                            | German                                                    |                                         |
+| \[\#SRG SRG \]                         | Spanish                                                   | [MontserratMarimon](/MontserratMarimon) |
+| \[\#LXGram LXGram\]                    | Portuguese                                                | [AntonioBranco](AntonioBranco)          |
+| \[\#KRG KRG\]                          | Korean                                                    | [JongBokKim](JongBokKim)                |
+| \[\#MGRG MGRG\]                        | Modern Greek                                              | [ValiaKordoni](ValiaKordoni)            |
+| [NorSource](/NorSource)                | Norwegian                                                 |                                         |
+| *Treebank-trained grammars*            |                                                           |                                         |
+| \[\#Cheetah Cheetah\]                  | German                                                    | [BartCramer](BartCramer)                |
+| *Medium-sized linguistic grammars*     |                                                           |                                         |
+| La Grenouille                          | French                                                    | [JesseTseng](JesseTseng)                |
+| \[\#MCG MCG\]                          | Mandarin Chinese                                          | [YiZhang](YiZhang)                      |
+| \[\#BURGER BURGER\]                    | Bulgarian                                                 | [PetyaOsenova](PetyaOsenova)            |
+| wmb                                    | Wambaya                                                   | [EmilyBender](EmilyBender)              |
+| HaG                                    | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
+| \[\#RRG RRG\]                          | Russian                                                   | [TaniaAvgustinova](TaniaAvgustinova)    |
+| \[\#GMC GMG\]                          | German                                                    | [AntskeFokkens](AntskeFokkens)          |
+| \[\#DMG DMG\]                          | Dutch                                                     | [AntskeFokkens](AntskeFokkens)          |
+| *Experimental grammars*                |                                                           |                                         |
+| \[\#Nan Min Nan Grammar\]              | Min Nan (specifically Taiwanese)                          | [MichaelGoodman](MichaelGoodman)        |
+|                                        | Turkish                                                   | [AntskeFokkens](AntskeFokkens)          |
+|                                        | Georgian                                                  | [IrinaBorisova](/IrinaBorisova)         |
+|                                        | \[<http://www.thai-language.com/testsuite-results> Thai\] | [GlennSlayden](GlennSlayden)            |
 
 ## ERG
 
@@ -48,24 +48,32 @@ Add metadata about your grammars here.
 | required external resources | TnT POS tagger (for unknown word handling)                                                                        |
 | associated resources        | parse ranking model, realization ranking model, unknown word handling, Redwoods treebank                          |
 
-## Jacy
+## Jacy Japanese Grammar (jacy)
 
-[Anchor(Jacy)](/Anchor%28Jacy%29)
+[Anchor(jacy)](/Anchor%28jacy%29) *Published Sat Jul 2 22:15:57 UTC
+2011*
 
-|                              |                                                                                                                                                      |
-|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| maintainer                   | [FrancisBond](FrancisBond)                                                                                                                           |
-| contributors                 | [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender), [ChikaraHashimoto](ChikaraHashimoto), [StephanOepen](StephanOepen)                      |
-| latest release               | 4 September 2009                                                                                                                                     |
-| website                      | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                              |
-| vcs                          | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                                                   |
-| demo                         | <http://jacy.delph-in.net>                                                                                                                           |
-| documentation                | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                              |
-| canonical citation           | \[<http://www.dfki.de/~siegel/Siegel-Bender.pdf> Siegel and Bender 2002\] (\[<http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt> .bib\]) |
-| license                      | MIT                                                                                                                                                  |
-| grammar type                 | resource grammar                                                                                                                                     |
-| required external components | [ChaSen](/ChaSen) morphological analyzer                                                                                                             |
-| associated resources         | parse ranking model, unknown word handling, Hinoki treebank                                                                                          |
+|                                |                                                                                                                                                             |
+|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                     | [FrancisBond](FrancisBond)                                                                                                                                  |
+| contributors                   | [MelanieSiegel](/MelanieSiegel); [EmilyBender](EmilyBender); [ChikaraHashimoto](ChikaraHashimoto); [StephanOepen](StephanOepen)                             |
+| contact                        |                                                                                                                                                             |
+| website                        | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                                     |
+| demo                           | <http://jacy.delph-in.net/>                                                                                                                                 |
+| documentation                  | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                                     |
+| version control                | <http://svn.emmtee.net/tags/barcelona/dfki/jacy>                                                                                                            |
+| latest revision (last changed) | 9348 (6997)                                                                                                                                                 |
+| latest release                 | 4 September 2009                                                                                                                                            |
+| canonical citation             | Siegel and Bender 2002 (\[<http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt> .bib\]) (\[<http://www.dfki.de/~siegel/Siegel-Bender.pdf> .pdf\]) |
+| license                        | MIT                                                                                                                                                         |
+| grammar type                   | Resource grammar                                                                                                                                            |
+| required external resources    | [ChaSen](/ChaSen) morphological analyzer                                                                                                                    |
+| associated resources           | parse ranking model; unknown word handling; Hinoki treebank                                                                                                 |
+| lexical items                  | 56277                                                                                                                                                       |
+| lexical rules                  | 69                                                                                                                                                          |
+| grammar rules                  | 51                                                                                                                                                          |
+| features                       | 183                                                                                                                                                         |
+| types (with glb)               | 2519                                                                                                                                                        |
 
 ## LXGram
 
