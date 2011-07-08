@@ -9,7 +9,7 @@ Existing documentation:
 
 -   \[<http://portal.acm.org/citation.cfm?id=1564038> CLARIN paper\]
 
--   Chart\_Mapping
+-   \[<http://wiki.delph-in.net/moin/Chart_Mapping> Chart\_Mapping\]
 
 What's SPPP? In the same space as chart mapping, may become redundant.
 Predates chart mapping. Might also overlap with REPP, supported in LKB
