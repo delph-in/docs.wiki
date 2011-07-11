@@ -250,20 +250,20 @@ Add metadata about your grammars here.
 
 [Anchor(MCG)](/Anchor%28MCG%29)
 
-|                              |                                                   |
-|------------------------------|---------------------------------------------------|
-| maintainer                   | [YiZhang](YiZhang)                                |
-| contributors                 | [RuiWang](/RuiWang), [YuChen](/YuChen)            |
-| latest release               | 20110616                                          |
-| website                      | <http://www.coli.uni-saarland.de/~yzhang/mcg.php> |
-| vcs                          | (not yet open)                                    |
-| demo                         | (not yet)                                         |
-| documentation                | (not yet)                                         |
-| canonical citation           | (to appear)                                       |
-| license                      | LGPL-LR                                           |
-| grammar type                 | medium-sized linguistic grammar                   |
-| required external components | none                                              |
-| associated resources         | none                                              |
+|                              |                                                  |
+|------------------------------|--------------------------------------------------|
+| maintainer                   | [YiZhang](YiZhang)                               |
+| contributors                 | [RuiWang](/RuiWang), [YuChen](/YuChen)           |
+| latest release               | 20110616                                         |
+| website                      | <http://mcg.opendfki.de/>                        |
+| vcs                          | svn co <https://mcg.opendfki.de/repos/trunk> mcg |
+| demo                         | (not yet)                                        |
+| documentation                | (not yet)                                        |
+| canonical citation           | (to appear)                                      |
+| license                      | LGPL-LR                                          |
+| grammar type                 | medium-sized linguistic grammar                  |
+| required external components | none                                             |
+| associated resources         | none                                             |
 
 ## GMG
 
