@@ -5,7 +5,33 @@ the parse tree.
 
 ## Getting and running the tool
 
-...
+You may download the tool
+\[<http://nlx-server.di.fc.ul.pt/~jsilva/lkb2standard_release.tar.gz>
+here\].
+
+The following libraries are required:
+
+common  
+Helper functions for handling the tsdb exported files. This is included
+in the download.
+
+tregex  
+For searching/manipulating trees. You may find it
+\[<http://nlp.stanford.edu/software/tregex.shtml> here\].
+
+jargs  
+Command line handling. You may find it \[<http://jargs.sourceforge.net>
+here\].
+
+To run the tool, use the following command line:
+
+    java \
+     -cp /path/to/src:/path/to/libraries/* \
+     pt.ul.fc.di.nlx.lkb2standard.Simplifier \
+     -c <CONFIGFILE> -v <VERSION>
+
+Output to stdout, unless the OUTPUT field in the configuration file is
+defined.
 
 ## Additional comments
 
