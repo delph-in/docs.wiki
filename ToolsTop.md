@@ -55,3 +55,11 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   Python script to train a generative model from a tsdb treebank.
         Upon request, I can send a script for [MaxEnt](/MaxEnt) training
         as well.
+
+-   \[wiki:[VistaExtractionTop](VistaExtractionTop) Vista extraction\]
+    ([JoaoSilva](JoaoSilva))
+
+    -   Tool for extracting vistas from the files exported by the
+        grammar. Vistas are grammatical representations that collect
+        only a part of the linguistic information encoded in the
+        fully-fledged hpsg grammatical representation.
