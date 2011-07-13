@@ -82,6 +82,16 @@ references to:
 
 ## Extra further additional comments
 
+If you need to reference this work, please use the following citation:
+
+-   Branco, António, Francisco Costa, João Silva, Sara Silveira, Sérgio
+    Castro, Mariana Avelãs, Clara Pinto and João Graça, 2010,
+    \[<http://www.di.fc.ul.pt/~ahb/Brancoetal2010.pdf> Developing a Deep
+    Linguistic Databank Supporting a Collection of Treebanks: the CINTIL
+    [DeepGramBank](/DeepGramBank)\], In Proceedings of LREC 2010 - The
+    7th International Conference on Language Resources and Evaluation.
+    La Valleta, Malta, May 19-21, 2010.
+
 To check the design options of such constituency view, you may find
 useful the following handbook:
 
