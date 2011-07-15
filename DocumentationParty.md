@@ -18,8 +18,19 @@ and soon in PET.
 -&gt; Send question to Rebecca: Will SPPP be part of extended support
 for PET?
 
+\[oe, 15-jul-11\] SPPP is unrelated to chart mapping. It is rather yet
+another way of feeding partially annotated token lattices into the
+parser; by and large, SPPP is an XML rendering of the good old YY
+format. SPPP currently is only supported in the LKB; currently there are
+no plans for supporting it in PET. Rather, FSC should probably be
+augmented (to support annotation of token edges with mandatory
+applications of orhtographemic rules; see my email to 'developers' of
+today) and also be implemented in the LKB (to replace SMAF; this should
+not be too hard, but Ann or oe would seem the two most viable candidates
+to actually do the implementation).
+
 Current REPP processing does damage for English to the input text
-because TNT requires punctuation removed. That's lossy --- throwing
+because TNT requires punctuation stripped. That's lossy --- throwing
 spaces around a hyphen etc. Doesn't arise in terms of generation.
 
 ERG generation -- some lisp code at the end provides some patching up
