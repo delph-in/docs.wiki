@@ -208,3 +208,7 @@ Rules are loaded using mt:read-transfer-rules. For example, from
     :post
 
     -   **no documentation here, move along**
+
+# Setting up an MT system
+
+See [MtSetup](MtSetup) for instructions on how to set up an MT system.
