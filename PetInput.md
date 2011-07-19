@@ -37,6 +37,12 @@ Note that punctuation-characters are defined separately for the LKB
 (typically in lkb/globals.lsp) and that, in recent years, grammars are
 moving towards inclusion of punctuation marks in the syntactic analysis.
 
+Furthermore, there is a special handling for contracted negations like
+don't, which are split into two tokens don and 't. To inhibit that, the
+following can be put into the settings file:
+
+      trivial-tokenizer := true.
+
 Punctuation characters are not removed from the other input modes (YY
 mode, PET Input Chart, or MAF). Rather, in these modes they should be
 removed (or treated otherwise, as appropriate) by the preprocessor that
