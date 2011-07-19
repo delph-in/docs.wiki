@@ -11,7 +11,7 @@ Please add and correct as necessary.
 -   We discussed possible hosts for DELPH-IN 2012, 2013
     -   Candidates:
         -   Korea NO for 2012 (ACL is already too busy)
-        -   Europe: Edinburgh, Sophia (Dan to contact), Daghstuhl
+        -   Europe: Edinburgh, Sofia (Dan to contact), Daghstuhl
             -   Some people (e.g. Melbourne) can only get funded if it
                 is collocated with another event
 
