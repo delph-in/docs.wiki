@@ -36,13 +36,13 @@ Please add and correct as necessary.
 -   Remind scribes to post notes, participants to read over and edit
     -   Please add your own notes and check the scribe's output
 
--   Standingcommittee composition and history
+-   Standing Committee composition and history
     -   Standing committee made up of founding members, no current plans
         to change, could perhaps enlarge it/change it. We are open to
         input.
 
     -   The \[wiki:[StandingCommitteeGroup](StandingCommitteeGroup)
-        Standing Committee Group\] is listed online
+        standing committee members\] are listed online
 
 -   Are there any new candidate institutions?
     -   Maybe ISI
