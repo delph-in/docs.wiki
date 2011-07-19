@@ -95,12 +95,12 @@ If you need to reference this work, please use the following citation:
 To check the design options of such constituency view, you may find
 useful the following handbook:
 
--   Branco, António, João Silva, Francisco Costa and Sérgio Castro,
-    2011,
-    \[<http://semanticshare.di.fc.ul.pt/publications/BrancoSilvaCostaCastro2011.pdf>
-    CINTIL [TreeBank](/TreeBank) Handbook: Design options for the
-    representation of syntactic constituency\], University of Lisbon,
-    Faculty of Sciences, Department of Informatics.
+-   Branco, António, Sérgio Castro, João Silva and Francisco Costa,
+    2011, \[<http://hdl.handle.net/10455/6746> CINTIL
+    [TreeBank](/TreeBank) Handbook: Design options for the
+    representation of syntactic constituency\]. Department of
+    Informatics, University of Lisbon, Technical Reports series, nb.
+    di-fcul-tp-11-02.
 
 To see examples of constituency representation extracted with this tool
 and how a treebank extracted with its help looks like, you may want to
