@@ -18,7 +18,7 @@ Add metadata about your grammars here.
 | La Grenouille                            | French                                                    | [JesseTseng](JesseTseng)                |
 | \[\#MCG MCG\]                            | Mandarin Chinese                                          | [YiZhang](YiZhang)                      |
 | \[\#BURGER BURGER\]                      | Bulgarian                                                 | [PetyaOsenova](PetyaOsenova)            |
-| wmb                                      | Wambaya                                                   | [EmilyBender](EmilyBender)              |
+| \[\#wmb wmb (wmb)\]                      | Wambaya                                                   | Emily M. Bender                         |
 | HaG                                      | Hausa                                                     | [BertholdCrysmann](BertholdCrysmann)    |
 | \[\#RRG RRG\]                            | Russian                                                   | [TaniaAvgustinova](TaniaAvgustinova)    |
 | \[\#GMC GMG\]                            | German                                                    | [AntskeFokkens](AntskeFokkens)          |
@@ -245,6 +245,33 @@ Add metadata about your grammars here.
 | grammar type                 | medium-sized grammar                                      |
 | required external components |                                                           |
 | associated resources         |                                                           |
+
+## wmb (wmb)
+
+[Anchor(wmb)](/Anchor%28wmb%29) *Published 2011-07-18*
+
+|                             |                                                                                                                                             |
+|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | Emily M. Bender                                                                                                                             |
+| contributors                |                                                                                                                                             |
+| contact                     | ebender -at- uw -dot- edu                                                                                                                   |
+| website                     | <http://wiki.delph-in.net/moin/WambayaTop>                                                                                                  |
+| demo                        |                                                                                                                                             |
+| documentation               |                                                                                                                                             |
+| issue tracker               |                                                                                                                                             |
+| version control             | svn://lemur.ling.washington.edu/instructors/ebender/wambaya                                                                                 |
+| latest revision             | 18936                                                                                                                                       |
+| latest release              | 2011-07-18                                                                                                                                  |
+| canonical citation          | Bender 2008 (\[<http://aclweb.org/anthology-new/P/P08/P08-1111.bib> .bib\]) (\[<http://aclweb.org/anthology-new/P/P08/P08-1111.pdf> .pdf\]) |
+| license                     | MIT                                                                                                                                         |
+| grammar type                | \[\#[GrammarTypes](/GrammarTypes) Medium-sized lingiustic grammar\]                                                                         |
+| required external resources |                                                                                                                                             |
+| associated resources        |                                                                                                                                             |
+| lexical items               | 1528                                                                                                                                        |
+| lexical rules               | 161                                                                                                                                         |
+| grammar rules               | 88                                                                                                                                          |
+| features                    | 136                                                                                                                                         |
+| types (with glb)            | 3434                                                                                                                                        |
 
 ## MCG
 
