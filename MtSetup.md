@@ -1,8 +1,6 @@
 # Instructions on how to set up an MT system
 
-This page is under construction.
-
-# Table of Contents
+This page is under construction. Please expand and correct if you can.
 
 [TableOfContents](/TableOfContents)
 
@@ -13,36 +11,39 @@ transfer component in the parsing grammar, using the rephrasing
 mechanism to generate sentences with another grammar. This method is
 used in [EmilyBender](EmilyBender)'s Grammar Matrix course
 (\[<http://courses.washington.edu/ling567/lab9.html> Lab 9\]), and
-requires only installation of the LKB system. The other method is to use
-the LOGON machinery ([LogonTop](LogonTop)) to parse with one grammar,
-transfer with the transfer grammar (which is separate from the parsing
-grammar), and generate with a third grammar. This method is used by
-larger MT projects, like the \[<http://www.emmtee.net/> LOGON\] project
-and the [MtJaen](MtJaen) project. Instructions on how to set up
-translations systems with both methods are provided below.
+requires only installation of the LKB system, and is thus relatively
+lightweight. The other method is to use create a seperate transfer
+grammar uswing the \[wiki:[LogonTop](LogonTop) LOGON machinery\] to
+parse with one grammar, transfer with the transfer grammar (which is
+separate from the parsing grammar), and generate with a third grammar.
+This method is used by larger MT projects, like the
+\[<http://www.emmtee.net/> LOGON\] project and the
+\[wiki:[MtJaen](MtJaen) Jaen Japanese-English MT project\]. Instructions
+on how to set up translation systems with both methods are provided
+below.
 
-# 1. The "rephrasing" method
+# The Rephrasing method
 
 The LKB system comes with a possibility to rephrase a parsed sentence.
 This is done by applying transfer rules to the MRS of the parsed
 sentence and generating from the transferred MRS.
 
-Both the parsing grammar and the generation grammar loads a file called
-semi.vpm, which contains mappings from the feature structure to the MRS
-(see [RmrsVpm](RmrsVpm)). In the script file:
-
-    (mt:read-vpm (lkb-pathname (parent-directory) "semi.vpm") :semi)
-
-In addition, the parsing grammar loads two files, a type file for
-transfer rules (e.g. mtr.tdl), which is loaded together with the other
-type files, and a file with instances of transfer rules, e.g. acm.mtr.
-In the script file:
+\[wiki:[LogonTransfer](LogonTransfer) Transfer rules\] require two
+files: a type file for transfer rules (e.g. mtr.tdl), which is loaded
+together with the other type files, and a file with instances of
+transfer rules, e.g. acm.mtr. In the script file:
 
     (mt:read-transfer-rules 
      (list
       (lkb-pathname (parent-directory) "acm.mtr"))
      "A place to put your transfer rules"
      :filter nil)
+
+In addition, both the parsing grammar and the generation grammar loads a
+file called semi.vpm, which contains mappings from the feature structure
+to the MRS (see [RmrsVpm](RmrsVpm)). In the script file:
+
+    (mt:read-vpm (lkb-pathname (parent-directory) "semi.vpm") :semi)
 
 The parsing grammar and the generation grammar require the
 \*translate-grid\* variables in the globals.lisp file to be set. If the
@@ -61,7 +62,7 @@ the grammar. The second argument is the language that the parsed
 sentence is "rephrased" in. If you want to rephrase a sentence in the
 same language, the two arguments need be the same.
 
-# 2. The LOGON method
+# The Transfer Grammar method
 
 This section shows a procedure for setting up a full MT system that can
 do
