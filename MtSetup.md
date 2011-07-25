@@ -12,15 +12,14 @@ mechanism to generate sentences with another grammar. This method is
 used in [EmilyBender](EmilyBender)'s Grammar Matrix course
 (\[<http://courses.washington.edu/ling567/lab9.html> Lab 9\]), and
 requires only installation of the LKB system, and is thus relatively
-lightweight. The other method is to use create a seperate transfer
-grammar using the \[wiki:[LogonTop](LogonTop) LOGON machinery\] to parse
-with one grammar, transfer with the transfer grammar (which is separate
-from the parsing grammar), and generate with a third grammar. This
-method is used by larger MT projects, like the
-\[<http://www.emmtee.net/> LOGON\] project and the
-\[wiki:[MtJaen](MtJaen) Jaen Japanese-English MT project\]. Instructions
-on how to set up translation systems with both methods are provided
-below.
+lightweight. The other method is to create a seperate transfer grammar
+using the \[wiki:[LogonTop](LogonTop) LOGON machinery\] to parse with
+one grammar, transfer with the transfer grammar (which is separate from
+the parsing grammar), and generate with a third grammar. This method is
+used by larger MT projects, like the \[<http://www.emmtee.net/> LOGON\]
+project and the \[wiki:[MtJaen](MtJaen) Jaen Japanese-English MT
+project\]. Instructions on how to set up translation systems with both
+methods are provided below.
 
 # The Rephrasing method
 
