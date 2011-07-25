@@ -27,6 +27,8 @@ The LKB system comes with a possibility to rephrase a parsed sentence.
 This is done by applying transfer rules to the MRS of the parsed
 sentence and generating from the transferred MRS.
 
+## Requested files and settings
+
 \[wiki:[LogonTransfer](LogonTransfer) Transfer rules\] require two
 files: a type file for transfer rules (e.g. mtr.tdl), which is loaded
 together with the other type files, and a file with instances of
@@ -60,6 +62,13 @@ The first argument of the \*translate-grid\* function is the language of
 the grammar. The second argument is the language that the parsed
 sentence is "rephrased" in. If you want to rephrase a sentence in the
 same language, the two arguments need be the same.
+
+## Using the system
+
+Open two Emacs windows and start the LKB in both. Load the parsing
+grammar and the generation grammar. Click on "Generate -&gt; Start
+Server" in the LKB window of the generation grammar. Parse a sentence
+with the parsing grammar and press "Rephrase".
 
 # The Transfer Grammar method
 
