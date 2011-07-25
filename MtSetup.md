@@ -122,7 +122,7 @@ Also make CPUs for the transfer grammar ...
                     options
                     (list "-I" base "-qq" "-locale" "en_US.UTF-8"
                           "-L" (logon-file "lingo" "in2out.lisp" :string)))
-          :class :en2no :name "in2out" :task '(:translate)
+          :class :in2out :name "in2out" :task '(:translate)
           :template "%s/%t/%d" :wait (* wait 4) :quantum 7200)
 
 ## Create lisp files for your grammars and the MT system
