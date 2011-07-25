@@ -47,3 +47,7 @@ currently the most up-to-date version. This interpretation would break
 if a repository checkout has gone stale (not updated to the most recent
 change), but it might be preferable to having to manually update the
 version string for every commit.
+
+## Comments
+
+(add your comments here, and/or edit the proposal above)
