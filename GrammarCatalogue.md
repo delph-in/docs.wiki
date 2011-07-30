@@ -23,6 +23,7 @@ Add metadata about your grammars here.
 | \[\#RRG RRG\]                            | Russian                                                   | [TaniaAvgustinova](TaniaAvgustinova)    |
 | \[\#GMC GMG\]                            | German                                                    | [AntskeFokkens](AntskeFokkens)          |
 | \[\#DMG DMG\]                            | Dutch                                                     | [AntskeFokkens](AntskeFokkens)          |
+| \[\#MGO ManGO\]                          | Mandarin Chinese                                          | [JustinChunleiYang](JustinChunleiYang)  |
 | *Experimental grammars*                  |                                                           |                                         |
 | \[\#Nan Min Nan Grammar\]                | Min Nan (specifically Taiwanese)                          | [MichaelGoodman](MichaelGoodman)        |
 |                                          | Turkish                                                   | [AntskeFokkens](AntskeFokkens)          |
