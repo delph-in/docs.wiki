@@ -82,19 +82,15 @@ example, the following command could be used:
 The LOGON parse script has a number of command line options that
 facilitate a limited amount of customization.
 
-\* --count *n* will parallelize processing and start-up *n* full
+-   --count *n* will parallelize processing and start-up *n* full
+    instantiations of the parser client;
 
--   instantiations of the parser client;
-
-\* --suffix *string* will append *string* to the name for the newly
-
--   created profile, e.g. when more than one run per day needs to be
+-   --suffix *string* will append *string* to the name for the newly
+    created profile, e.g. when more than one run per day needs to be
     recorded.
 
-\* --text (which requires no argument) toggles the input source to a
-
--   plain-text test item file (see below), rather than a pre-existing
-
+-   --text (which requires no argument) toggles the input source to a
+    plain-text test item file (see below), rather than a pre-existing
     [itsdb](/itsdb) skeleton.
 
 Thus, a command like:
