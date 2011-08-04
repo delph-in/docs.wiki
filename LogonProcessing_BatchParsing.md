@@ -87,7 +87,7 @@ facilitate a limited amount of customization.
 
 -   --suffix *string* will append *string* to the name for the newly
     created profile, e.g. when more than one run per day needs to be
-    recorded.
+    recorded;
 
 -   --text (which requires no argument) toggles the input source to a
     plain-text test item file (see below), rather than a pre-existing
@@ -95,7 +95,7 @@ facilitate a limited amount of customization.
 
 Thus, a command like:
 
-      ./parse --text --suffix ".42" /tmp/avis.txt
+      ./parse --norgram --text --suffix ".42" /tmp/avis.txt
 
 will import test items from the file avis.txt in the /tmp/ directory
 into a new \[incr tsdb()\] profile (called norgram/avis/05-11-16/xle.42)
