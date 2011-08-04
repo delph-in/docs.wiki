@@ -82,16 +82,50 @@ example, the following command could be used:
 The LOGON parse script has a number of command line options that
 facilitate a limited amount of customization.
 
--   --count *n* will parallelize processing and start-up *n* full
+-   --binary (which requires no argument) builds on the precompiled
+    LOGON run-time binaries, instead of loading [itsdb](/itsdb) from
+    source (the default);
+
+-   --reset (no argument) performs a complete restart of the PVM daemon
+    (on the local host) use this option with care, as it will terminate
+    other [itsdb](/itsdb) jobs on the same host;
+
+-   --count *n* parallelizes processing and start-up *n* full
     instantiations of the parser client;
 
--   --suffix *string* will append *string* to the name for the newly
-    created profile, e.g. when more than one run per day needs to be
-    recorded;
+-   --suffix *string* appends *string* to the name for the newly created
+    profile, e.g. when more than one run per day needs to be recorded;
 
--   --text (which requires no argument) toggles the input source to a
-    plain-text test item file (see below), rather than a pre-existing
-    [itsdb](/itsdb) skeleton.
+-   --target *string* sets the name of the newly created profile to
+    *string*, rather than letting [itsdb](/itsdb) assign a name based on
+    the specific configuration used and current date;
+
+-   --best *n* enables n-best parsing (e.g. selective unpacking, in
+    clients that support it), with a maximum of *n* results;
+
+-   --gold *string* sets the name of the 'gold' profile (relevant to
+    post-parsing operations like --update or --compare, see below) to
+    *string*; the reserved *string* magic computes a 'gold' profile name
+    dynamically from the name of the 'target' profile (see below);
+
+-   --update (no argument) invokes an automated Redwoods treebank update
+    after parsing, using the 'gold' profile as its source;
+
+-   --thin (no argument) applies a Redwoods thinning step (after the
+    automated treebank update), writing into a secondary profile with
+    the suffix .1 appended to the 'target' profile name;
+
+-   --compare *string* performs an in-depth comparison (equivalent to
+    the interactive [itsdb](/itsdb) command 'Compare \| Detail') against
+    the 'gold' profile (see below);
+
+-   --compress (no argument) compresses the profile (all non-empty
+    database files) after parsing (and treebank updating, where
+    applicable);
+
+-   --text (no argument) toggles the input source to a plain-text test
+    item file (see below), rather than a pre-existing [itsdb](/itsdb)
+    skeleton.
 
 Thus, a command like:
 
