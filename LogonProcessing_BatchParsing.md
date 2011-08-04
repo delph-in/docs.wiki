@@ -37,21 +37,24 @@ highlighted), make sure that *Process \| Switches* is set to *Parsing*
 and then execute one of the processing commands, e.g. *Process \| All
 Items*.
 
+# Invoking Everything from the Command Line
+
 A streamlined way of running [itsdb](/itsdb) batch parsing is by means
 of the LOGON parse script. The script resides in the top-level LOGON
 directory $LOGONROOT and is invoked from a command shell, e.g.
 
-      $LOGONROOT/parse mrs
+      $LOGONROOT/parse --norgram mrs
 
-The fan-out parse script requires a functional LOGON installation and
-will first load up the [itsdb](/itsdb) environment and then configure
-one or more parsing clients. As a result of running the parse script, a
-new [itsdb](/itsdb) profile will be stored in the [itsdb](/itsdb)
-profile repository, and a log file will be generated in the user home
-directory. For the example command above, the profile will be called
-norgram/mrs/05-11-16/xle (assuming the current date was November 16,
-2005) and the NorGram parsing client was active), with its corresponding
-log file mrs.2005-11-16.log.
+The fan-out parse script requires a functional LOGON installation
+(please see the [LogonInstallation](LogonInstallation) page, for
+background information) and will first load up the [itsdb](/itsdb)
+environment and then configure one or more parsing clients. As a result
+of running the parse script, a new [itsdb](/itsdb) profile will be
+stored in the [itsdb](/itsdb) profile repository, and a log file will be
+generated in the user home directory. For the example command above, the
+profile will be called norgram/mrs/05-11-16/xle (assuming the current
+date was November 16, 2005), with its corresponding log file
+mrs.parse.05-11-16.log.
 
 Note that parsing Norwegian (using the NorGram LFG grammar) is only
 possible with proprietary add-ons installed (see the
@@ -61,27 +64,40 @@ to request the LOGON system to use its pre-compiled run-time binaries
 (by virtue of the --binary command line option), and to request another
 analysis client, for example --erg, --gg, --jacy, or --srg (or variants
 of these, see below). By default, the LOGON tree sets the
-[itsdb](/itsdb) skeleton directory to Norwegian. The *Options \|
-Skeleton Root* menu command in the [itsdb](/itsdb) podium can be used to
-change the set of available skeletons interactively. The batch parse
-script, on the other hand, will select the appropriate language based on
-the choice of analysis grammar used. To parse a file in textual input
-format using the German Grammar, for example, the following command
-could be used:
+[itsdb](/itsdb) skeleton directory to English (as of sometime in 2010;
+earlier, the default used to be Norwegian). The *Options \| Skeleton
+Root* menu command in the [itsdb](/itsdb) podium can be used to change
+the set of available skeletons interactively. The batch parse script, on
+the other hand, will select the appropriate language based on the choice
+of analysis grammar used.
+
+To parse a file in textual input format using the German Grammar, for
+example, the following command could be used:
 
       cd $LOGONROOT
       ./parse --binary --gg --text ./dfki/gg/data/mrs.deen.txt
 
 # Command-Line Synopsis
 
-The LOGON parse script has a few command line options that facilitate a
-limited amount of customization: --count *n* will parallelize processing
-and start-up *n* full instantiations of the parser client; --suffix
-*string* will append *string* to the name for the newly created profile,
-e.g. when more than one run per day needs to be recorded. Finally, the
---text option (which requires no argument) toggles the input source to a
-plain-text test item file (see below), rather than a pre-existing
-[itsdb](/itsdb) skeleton. Thus, a command like:
+The LOGON parse script has a number of command line options that
+facilitate a limited amount of customization.
+
+\* --count *n* will parallelize processing and start-up *n* full
+
+-   instantiations of the parser client;
+
+\* --suffix *string* will append *string* to the name for the newly
+
+-   created profile, e.g. when more than one run per day needs to be
+    recorded.
+
+\* --text (which requires no argument) toggles the input source to a
+
+-   plain-text test item file (see below), rather than a pre-existing
+
+    [itsdb](/itsdb) skeleton.
+
+Thus, a command like:
 
       ./parse --text --suffix ".42" /tmp/avis.txt
 
