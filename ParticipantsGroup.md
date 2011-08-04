@@ -38,8 +38,6 @@ asterisk), so as to not interfere with access control.
 -   [SérgioCastro](/S%C3%A9rgioCastro) (regrets not being able to
     attend)
 
--   [SusanColowick](/SusanColowick) (June 26)
-
 -   [AnnCopestake](AnnCopestake)
 
 -   [PeterCorbett](/PeterCorbett)
@@ -138,8 +136,6 @@ asterisk), so as to not interfere with access control.
 -   [PatriziaPaggio](/PatriziaPaggio)
 
 -   [WoodleyPackard](/WoodleyPackard) (planning to attend June 25-29)
-
--   [JonathanPool](JonathanPool) (June 26)
 
 -   [LauriePoulson](LauriePoulson) (June 25-29)
 
