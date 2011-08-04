@@ -104,9 +104,8 @@ facilitate a limited amount of customization.
     clients that support it), with a maximum of *n* results;
 
 -   --gold *string* sets the name of the 'gold' profile (relevant to
-    post-parsing operations like --update or --compare, see below) to
-    *string*; the reserved *string* magic computes a 'gold' profile name
-    dynamically from the name of the 'target' profile (see below);
+    post-parsing operations like --update or --compare, see below for
+    details) to *string*;
 
 -   --update (no argument) invokes an automated Redwoods treebank update
     after parsing, using the 'gold' profile as its source;
@@ -178,3 +177,49 @@ linebreaks, i.e. either create the file in a Unix environment itself or
 make sure the linebreaks are ^L (linefeed) and not ^M (carriage return).
 
 # Batch Parsing Log File Format
+
+During batch parsing, a condensed summary of processing results for each
+input item is written to the standard output (and also to the log file,
+which is named after the specific configuration used and current date.
+The [itsdb](/itsdb)
+\[<http://www.delph-in.net/itsdb/publications/index.html#manual>
+Reference Manual\] provides a discussion of the syntax (although some
+additional fields may have been added since the late 1990s).
+
+# Semi-Automated Regression Testing
+
+The LOGON parse script can be used to partially automate regression
+testing, for example when making changes to a processing client like
+PET. Assuming a functional (and up-to-date, as of at least August 2011)
+LOGON installation, a command like the following can be used to
+establish a point of comparison (adjust the --count value to the number
+of cpus you have available)
+
+      $LOGONROOT/parse --binary --erg --count 4 mrs
+
+In general, the next step would be to invoke a different configuration
+on the same data, and compare the results in depth. For use with PET,
+the LOGON environment includes precompiled binaries (which are used in
+the predefined cpus), and the above command will by default use the
+current stable binary. For comparison to a binary external to the LOGON
+tree (e.g. the result of locally compiling a modified PET source tree),
+the parse script (or, strictly speaking, the LOGON wrapper for PET:
+$LOGONROOT/bin/cheap) can be made to use a different binary. This is
+accomplished by setting the environment variable LOGONCHEAP to a
+suitable value, for example
+
+      LOGONCHEAP=~/src/pet/repp/debug/cheap/cheap \
+        $LOGONROOT/parse --binary --reset --erg --count 4 \
+          --suffix ".n" --gold magic --compare pedges,readings \
+          mrs
+
+In the above command, the reserved value *magic* to the --gold option
+will determine the value of the 'gold' profile dynamically, viz. as the
+name of the (new) 'target' profile, stripped of the --suffix value.
+Alternatively, one could provide the full name of an existing 'gold'
+profile, of course, for example gold/erg/mrs.
+
+The in-depth comparison of parsing results (using the *pedges* and
+*readings* fields, in the above example) will print out one line per
+item, where either of the fields show different values across the two
+profiles.
