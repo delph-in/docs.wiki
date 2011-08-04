@@ -80,7 +80,10 @@ example, the following command could be used:
 # Command-Line Synopsis
 
 The LOGON parse script has a number of command line options that
-facilitate a limited amount of customization.
+facilitate a limited amount of customization. Note that the script is
+not very robust in its option parsing, i.e. it is vital to spell
+everything exactly right (the script may just hang, when giving
+incorrect option names).
 
 -   --binary (which requires no argument) builds on the precompiled
     LOGON run-time binaries, instead of loading [itsdb](/itsdb) from
