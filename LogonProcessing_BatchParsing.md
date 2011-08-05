@@ -198,7 +198,7 @@ LOGON installation, a command like the following can be used to
 establish a point of comparison (adjust the --count value to the number
 of cpus you have available)
 
-      $LOGONROOT/parse --binary --erg --count 4 mrs
+      $LOGONROOT/parse --binary --reset --erg --count 4 mrs
 
 In general, the next step would be to invoke a different configuration
 on the same data, and compare the results in depth. For use with PET,
@@ -221,6 +221,17 @@ determine the value of the 'gold' profile dynamically, viz. as the name
 of the (new) 'target' profile, stripped of the --suffix value.
 Alternatively, one could provide the full name of an existing 'gold'
 profile, of course, for example gold/erg/mrs.
+
+Note that the PVM daemon (that is created for each run of the parse
+script, unless there is an existing daemon running in the background)
+preserves its calling envionment, in this case the $LOGONCHEAP\`
+variable. Thus, to avoid confusion down the road, it is vital to either
+force shutdown the PVM daemon after completion of the above command
+(using, for example, the make reset target in $LOGONROOT), or simply to
+run the two above commands in reverse order, i.e. /first/ execute parse
+with $LOGONCHEAP set, and /afterwards/ produce the baseline parsing
+results (again using --reset, which will shutdown the PVM daemon from
+the previous run).
 
 The in-depth comparison of parsing results (using the *pedges* and
 *readings* fields, in the above example) will print out one line per
