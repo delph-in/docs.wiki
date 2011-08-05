@@ -208,7 +208,7 @@ current stable binary. For comparison to a binary external to the LOGON
 tree (e.g. the result of locally compiling a modified PET source tree),
 the parse script (or, strictly speaking, the LOGON wrapper for PET:
 $LOGONROOT/bin/cheap) can be made to use a different binary. This is
-accomplished by setting the environment variable LOGONCHEAP to a
+accomplished by setting the environment variable $LOGONCHEAP to a
 suitable value, for example
 
       LOGONCHEAP=~/src/pet/repp/debug/cheap/cheap \
@@ -216,9 +216,9 @@ suitable value, for example
           --suffix ".n" --gold magic --compare pedges,readings \
           mrs
 
-In the above command, the reserved value *magic* to the --gold option
-will determine the value of the 'gold' profile dynamically, viz. as the
-name of the (new) 'target' profile, stripped of the --suffix value.
+In the above command, the reserved value magic to the --gold option will
+determine the value of the 'gold' profile dynamically, viz. as the name
+of the (new) 'target' profile, stripped of the --suffix value.
 Alternatively, one could provide the full name of an existing 'gold'
 profile, of course, for example gold/erg/mrs.
 
