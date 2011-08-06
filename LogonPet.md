@@ -81,8 +81,19 @@ In addition to the three configurations above, the LOGON *flop* and
 *cheap* wrapper scripts provide some limited support for running a
 user-provided (locally compiled) binary. These are activated by the -d
 (for DFKI) and -l (local) options; please see the
-\[<http://svn.emmtee.net/trunk/logon/bin/cheap> source code\] for
-further information (or contact [StephanOepen](StephanOepen) directly).
+\[<http://svn.emmtee.net/trunk/bin/cheap> source code\] for further
+information (or contact [StephanOepen](StephanOepen) directly).
+Furthermore, the selection of a specific *cheap* configuration can be
+short-circuited by virtue of the $LOGONCHEAP environment variable (in
+which case, no extra command-line option must be supplied), e.g.
+
+      LOGONCHEAP=~/src/pet/repp/debug/cheap/cheap \
+        cheap -repp -tagger -cm -default-les=all -timeout=60 english.grm
+
+This facility will be most useful (if at all), when running *cheap*
+through LOGON batch processing scripts; please see the
+[LogonProcessing/BatchParsing](LogonProcessing_BatchParsing) page, for
+further discussion.
 
 # Implementation Notes
 
