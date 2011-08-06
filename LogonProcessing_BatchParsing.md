@@ -220,7 +220,15 @@ In the above command, the reserved value magic to the --gold option will
 determine the value of the 'gold' profile dynamically, viz. as the name
 of the (new) 'target' profile, stripped of the --suffix value.
 Alternatively, one could provide the full name of an existing 'gold'
-profile, of course, for example gold/erg/mrs.
+profile, of course, for example gold/erg/mrs. A clean 'bill of health'
+for the comparison will record no differences, e.g.
+
+      compare-in-detail():
+        `erg/1010/mrs/11-08-04/pet' vs
+        `erg/1010/mrs/11-08-06/pet.n' on
+        `pedges', `readings':
+
+      compare-in-detail(): 0 differences.
 
 Note that the PVM daemon (that is created for each run of the parse
 script, unless there is an existing daemon running in the background)
