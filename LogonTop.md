@@ -7,8 +7,8 @@ LOGON tree packages resources that exist independently, specifically the
 core of the open-source \[<http://www.delph-in.net> DELPH-IN\] toolchain
 and several of the DELPH-IN grammars. These include, among others, the
 \[<http://www.delph-in.net/lkb> LKB\], \[<http://www.delph-in.net/pet>
-PET\], and [itsdb](/itsdb) software systems, and the
-\[<http://www.delph-in.net/erg> LinGO ERG\],
+PET\] (see the [LogonPet](LogonPet) page), and [itsdb](/itsdb) software
+systems, and the \[<http://www.delph-in.net/erg> LinGO ERG\],
 \[<http://www.delph-in.net/gg> GG\], \[<http://www.delph-in.net/jacy>
 JaCY\], and \[<http://www.delph-in.net/srg> SRG\] broad-coverage
 grammars for English, German, Japanese, and Spanish, respectively.
@@ -38,7 +38,7 @@ LFG implementation. Both resources are released under open-source
 licenses as part of the LOGON tree. However, to actually run the
 Norwegian–English instantiation of the system (dubbed NoEn), the
 proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/> XLE\] LFG
-system and a commercially licensed bilinguial dictionary (dubbed KF) are
+system and a commercially licensed bilingual dictionary (dubbed KF) are
 required, which cannot be part of the freely available LOGON
 distribution. Please see the [LogonExtras](LogonExtras) page for
 instructions on how to install proprietary add-ons to the LOGON tree,
