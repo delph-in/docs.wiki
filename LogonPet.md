@@ -61,15 +61,20 @@ available and will typically target a small sub-community of 'power'
 users and PET or LOGON co-developers. It is typically compiled off an
 active branch (e.g. the REPP branch in mid-2011) and should not be used
 for regular development, at least not without close communication with
-the PET developers on the branch in question. Testing *flop* and *cheap*
-binaries are activated through the -t command-line option.
+the PET developers on the branch in question. Unlike the *stable*
+binaries, *testing* binaries will typically not include ECL. Testing
+*flop* and *cheap* binaries are activated through the -t command-line
+option.
 
 Finally, the *default* binaries should be suitable for regular users;
 they are compiled off the PET development trunk (called *main*), with
 quality control by the LOGON developers (and users). Typically, these
 binaries will reflect the head revision of the trunk, although for
 practical (lack of time) or contentful reasons (a critical known issue,
-yet to be resolved) may lag behind trunk development some. Default
+yet to be resolved) may lag behind trunk development some. In mid-2011,
+these binaries still include ECL, but seeing that ECL-based
+functionality is deprecated (and available in native alternatives, for
+all relevant cases) this will likely change later in 2011. Default
 binaries are activated when the *flop* and *cheap* wrappers are called
 without an extra initial argument, e.g. (mirroring an earlier example):
 
