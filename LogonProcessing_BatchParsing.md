@@ -224,9 +224,8 @@ profile, of course, for example gold/erg/mrs. A clean 'bill of health'
 for the comparison will record no differences, e.g.
 
       compare-in-detail():
-        `erg/1010/mrs/11-08-04/pet' vs
-        `erg/1010/mrs/11-08-06/pet.n' on
-        `pedges', `readings':
+        `erg/1010/mrs/11-08-04/pet' vs `erg/1010/mrs/11-08-06/pet.n'
+        on {`pedges' `readings'} with [`readings' `total']:
 
       compare-in-detail(): 0 differences.
 
