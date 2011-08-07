@@ -291,7 +291,7 @@ grammar-internally.
 Finally, the function repp-for-pet() is a wrapper around repp(),
 suitable as a :preprocessor hook in [itsdb](/itsdb) cpu definitions. The
 LOGON tree (see the [LogonTop](LogonTop) page), for example, includes
-the followingg two \[<http://svn.emmtee.net/trunk/dot.tsdbrc> cpu
+the following two \[<http://svn.emmtee.net/trunk/dot.tsdbrc> cpu
 definitions\] for the ERG (reproduced here in a simplified form):
 
       (make-cpu 
@@ -360,7 +360,7 @@ support.
 A native REPP implementation in PET is being prepared as of early 2009,
 which will build on the
 \[<http://www.boost.org/doc/libs/release/libs/regex/> Boost Regular
-Expression\] library, which in turn is Perl-compatible (including Posic
+Expression\] library, which in turn is Perl-compatible (including Posix
 character classes *and* testing UniCode properties).
 
 # History and Outlook
