@@ -78,7 +78,7 @@ all relevant cases) this will likely change later in 2011. Default
 binaries are activated when the *flop* and *cheap* wrappers are called
 without an extra initial argument, e.g. (mirroring an earlier example):
 
-      cheap -t -repp -tagger -cm -default-les=all -timeout=60 english.grm
+      cheap -repp -tagger -cm -default-les=all -timeout=60 english.grm
 
 # PET Developer Support
 
