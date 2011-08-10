@@ -34,7 +34,7 @@ version of the PET grammar compiler, *flop*:
 Conversely, to run the bleeding-edge 'testing' (see below) version of
 the PET parser (*cheap*), one could issue a command like the following:
 
-      cheap -t -repp -tagger -cm -default-les=all -timeout=60 english.grm
+      cheap -t -repp -tagger -cm -default-les=all english.grm
 
 In either case, all command-line arguments *but* the first are passed
 verbatim to the actual binary.
