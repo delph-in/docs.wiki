@@ -29,3 +29,16 @@ contains these settings (which can each be overridden as required):
     ;; in indivudal REPP configurations).
     ;;
     repp-calls := xml ascii quotes.
+
+An initial integration of the TnT tagger has also been added, which can
+be triggered using the -tagger option and is also configured using
+settings files. This implementation may yet be revised as we look at
+adding multiple taggers, but as of 10th August, 2011, the settings in
+the trunk version of the ERG (tERG) make the default tagger setup
+replicate the Lisp wrapper, with slight modifications to allow a single
+instantiation of TnT to be used. Hence to replicate the terg+tnt CPU,
+use the command:
+
+    cheap -repp -tagger -cm -default-les=all -timeout=60 -packing -memlimit=1024 terg/english.grm
+
+For those using the LOGON tree, see also [LogonPet](LogonPet).
