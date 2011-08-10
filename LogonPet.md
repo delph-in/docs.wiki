@@ -76,9 +76,11 @@ these binaries still include ECL, but seeing that ECL-based
 functionality is deprecated (and available in native alternatives, for
 all relevant cases) this will likely change later in 2011. Default
 binaries are activated when the *flop* and *cheap* wrappers are called
-without an extra initial argument, e.g. (mirroring an earlier example):
+without an extra initial argument, e.g. (mirroring an earlier example,
+but omitting options only available in the testing binary, as of early
+August 2011):
 
-      cheap -repp -tagger -cm -default-les=all -timeout=60 english.grm
+      cheap -cm -default-les=all english.grm
 
 # PET Developer Support
 
