@@ -33,6 +33,9 @@ information.
     Customization page\], to customize and download a current copy of
     the Matrix
 
+-   \[<http://www.delph-in.net/matrix/#where>\], for instructions on
+    obtaining the customization system source code
+
 -   \[<http://lists.delph-in.net/mailman/listinfo/matrix/> Matrix
     mailing list \]
 
@@ -113,10 +116,21 @@ grammars:
 -   \[<http://chefpferd.ikp.uni-bonn.de:8105/logon> HaG\] (Hausa
     Grammar; Crysmann, 2009)
 
+-   \[<http://www.bultreebank.org/BURGER/index.html> BURGER\] Bulgarian
+
+-   \[wiki:Wambaya top\] wmb (Wambaya; Bender, 2008)
+
+-   \[<http://mcg.opendfki.de/> MCG\] Mandarin
+
 # Current events
 
+-   8/11/11: Customization system source code
+    \[<http://www.delph-in.net/matrix/#where> available\]
+
 -   10/27/08: New trac site announced. Submit bug reports
-    \[<http://lemur.ling.washington.edu/trac/matrix> here\]!
+    \[<http://lemur.ling.washington.edu/trac/matrix> here\]! Update:
+    trac was getting spammed. Please submit bug reports (with choices
+    files, if appropriate) to matrix-dev -at- uw.edu.
 
 -   We are currently expanding the phenomenon libraries to include case,
     agreement, tense and aspect, as well as extensions to the existing
