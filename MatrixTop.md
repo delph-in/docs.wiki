@@ -118,7 +118,7 @@ grammars:
 
 -   \[<http://www.bultreebank.org/BURGER/index.html> BURGER\] Bulgarian
 
--   \[wiki:Wambaya top\] wmb (Wambaya; Bender, 2008)
+-   [WambayaTop](WambayaTop): wmb (Wambaya; Bender, 2008)
 
 -   \[<http://mcg.opendfki.de/> MCG\] Mandarin
 
