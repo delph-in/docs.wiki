@@ -219,7 +219,7 @@ Add metadata about your grammars here.
 
 |                    |                                                                                                   |
 |--------------------|---------------------------------------------------------------------------------------------------|
-| maintainer         | Justin Chunlei Yang                                                                               |
+| maintainer         | [JustinChunleiYang](JustinChunleiYang)                                                            |
 | contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang) |
 | latest release     | July 2011                                                                                         |
 | website            | none yet                                                                                          |
