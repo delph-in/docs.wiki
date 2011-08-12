@@ -222,7 +222,7 @@ Add metadata about your grammars here.
 | maintainer         | [JustinChunleiYang](JustinChunleiYang)                                                            |
 | contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang) |
 | latest release     | July 2011                                                                                         |
-| website            | none yet                                                                                          |
+| website            | <http://wiki.delph-in.net/moin/MandarinGrammarOnline>                                             |
 | vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                                            |
 | demo               | none yet                                                                                          |
 | documentation      | none yet                                                                                          |
