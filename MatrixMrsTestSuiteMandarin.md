@@ -1,8 +1,112 @@
-Matrix Mrs Test Suite Mandarin [BR](/BR)[BR](/BR)
+Matrix MRS Test Suite Mandarin [BR](/BR)[BR](/BR)
 
-|         |                |                    |             |
-|---------|----------------|--------------------|-------------|
-| **No.** | **Mandarin**   | **English**        | **Comment** |
-| 11      | 下 了 雨。     | It rained.         |             |
-| 21      | 张三 叫 了。   | Abrams barked.     |             |
-| 31      | 窗户 打开 了。 | The window opened. |             |
+|         |                                            |                                                     |             |
+|---------|--------------------------------------------|-----------------------------------------------------|-------------|
+| **No.** | **Mandarin**                               | **English**                                         | **Comment** |
+| 11      | 下 了 雨。                                 | It rained.                                          |             |
+| 21      | 张三 叫 了。                               | Abrams barked.                                      |             |
+| 31      | 窗户 打开 了。                             | The window opened.                                  |             |
+| 41      | 张三 追赶 了 李四。                        | Abrams chased Browne.                               |             |
+| 51      | 张三 给 了 李四 香烟。                     | Abrams handed Browne the cigarette.                 |             |
+| 61      | 张三 把 香烟 递 给 了 李四。               | Abrams handed the cigarette to Browne.              |             |
+| 71      | 张三 用 一 根 香烟 跟 李四 打赌 下 过 雨。 | Abrams bet Browne a cigarette that it rained.       |             |
+| 81      | 张三 知道 下 过 雨。                       | Abrams knew that it rained.                         |             |
+| 91      | 张三 打算 叫。                             | Abrams intended to bark.                            |             |
+| 101     | 张三 打算 让 李四 叫。                     | Abrams intended Browne to bark.                     |             |
+| 111     | 每 一 只 猫 都 叫 了。                     | Every cat barked.                                   |             |
+| 121     | 每 一 只 猫 都 追赶 了 某 条 狗。          | Every cat chased some dog.                          |             |
+| 131     | 我 的 猫 叫 了。                           | My cat barked.                                      |             |
+| 141     | 她 叫 了。                                 | It barked.                                          |             |
+| 151     | 她 追赶 了 他。                            | The cat chased it.                                  |             |
+| 161     | 猫 追赶 了 它 自己。                       | The cat chased itself.                              |             |
+| 171     | 猫 追赶 了 一 只。                         | The cat chased one.                                 |             |
+| 181     | 我 的 叫 了。                              | Mine barked.                                        |             |
+| 191     | 那 个 打开 了。                            | That opened.                                        |             |
+| 201     | 猫 叫。                                    | Cats bark.                                          |             |
+| 211     | 烟草 到 了。                               | Tobacco arrived.                                    |             |
+| 221     | 有 些 叫。                                 | Some bark.                                          |             |
+| 231     | 有 些 猫 叫。                              | Some of the cats bark.                              |             |
+| 241     | 一 只 猫 也 没 叫。                        | No cat barked.                                      |             |
+| 251     | 狗 叫 了 吗 ？                             | Did the dog bark?                                   |             |
+| 261     | 哪 一 只 狗 叫 了 ？                       | Which dog barked?                                   |             |
+| 271     | 谁 的 狗 叫 了 ？                          | Whose dog barked?                                   |             |
+| 281     | 追赶 张三 ！                               | Chase Browne!                                       |             |
+| 291     | 张三 想 知道 是 哪 只 狗 叫 了。           | Abrams wondered which dog barked.                   |             |
+| 301     | 张三 想 知道 李四 叫 没 叫。               | Abrams wondered whether Browne barked.              |             |
+| 311     | 那 只 张三 追赶 的 狗 叫 了。              | The dog that Browne chased barked.                  |             |
+| 321     | 要 追赶 的 那 只 狗 在 叫。                | The dog to chase is barking.                        |             |
+| 331     | 那 只 狗 被 张三 追赶。                    | The dog was chased by Browne.                       |             |
+| 341     | 那 只 被 张三 追赶 的 狗 叫 了。           | The dog chased by Browne barked.                    |             |
+| 351     | 狗 在 叫。                                 | The dog is barking.                                 |             |
+| 361     | 狗 叫 过。                                 | The dog has barked.                                 |             |
+| 371     | 狗 一直 在 叫。                            | The dog has been barking.                           |             |
+| 381     | 狗 以前 一直 叫。                          | The dog had been barking.                           |             |
+| 391     | 狗 要 叫。                                 | The dog will bark.                                  |             |
+| 401     | 狗 要 叫。                                 | The dog is about to bark. The dog is going to bark. |             |
+| 411     | 狗 可能 会 叫。                            | The dog could bark.                                 |             |
+| 421     | 狗 以前 不 会 叫。                         | The dog couldn't bark.                              |             |
+| 431     | 老 狗 叫 了。                              | The old dog barked.                                 |             |
+| 441     | 狗 轻轻 地 叫 了。                         | The dog barked softly.                              |             |
+| 451     | 狗 很 可能 叫 了。                         | The dog probably barked.                            |             |
+| 461     | 狗 在 花园 里 叫 了。                      | The dog barked in the garden.                       |             |
+| 471     | 现在 狗 叫 了。                            | The dog barks now.                                  |             |
+| 481     | 花园 里 的 狗 叫 了。                      | The garden dog barked.                              |             |
+| 491     | 烟草 花园 里 的 狗 叫 了。                 | The tobacco garden dog barked.                      |             |
+| 501     | 猫 老 了。                                 | The cat is old.                                     |             |
+| 511     | 猫 在 花园 里。                            | The cat is in the garden.                           |             |
+| 521     | 正在 叫 的 狗 追赶 了 张三。               | The barking dog chased Browne.                      |             |
+| 531     | 被 追赶 的 狗 叫。                         | Chased dogs bark.                                   |             |
+| 541     | 追赶 猫 很 无聊。                          | Chasing the cat is old.                             |             |
+| 551     | 猫 追赶 张三 是 很 显然 的。               | That the cat chases Browne is old.                  |             |
+| 561     | 狗 追赶 所有 会 叫 的。                    | Dogs chase whatever barks.                          |             |
+| 571     | 以前 狗 每 天 都 叫。                      | The dog barked every day.                           |             |
+| 581     | 以前 狗 什么 时候 叫 ?                     | When did the dog bark?                              |             |
+| 591     | 其中 的 三 只 狗 会 叫。                   | Three of the dogs bark.                             |             |
+| 601     | 三 只 会 叫。                              | Three bark.                                         |             |
+| 611     | 张三 的 狗 会 叫。                         | Browne's dog barks.                                 |             |
+| 621     | 张三 的 会 叫。                            | Browne's barks.                                     |             |
+| 631     | 23 只 狗 会 叫。                           | Twenty three dogs bark.                             |             |
+| 641     | 220 只 狗 会 叫。                          | Two hundred twenty dogs bark.                       |             |
+| 651     | 张三 坐 汽车 到 了。                       | Abrams arrived by car.                              |             |
+| 661     | 张三 反复 地 叫。                          | Abrams kept barking.                                |             |
+| 671     | 张三 把 猫 挤 进去。                       | Browne squeezed the cat in.                         |             |
+| 681     | 张三 把 猫 挤 进去。                       | Browne squeezed in the cat.                         |             |
+| 691     | 张三 的 照片 到 了。                       | The picture of Abrams arrived.                      |             |
+| 701     | 张三 把 桌子 擦 干净 了。                  | Abrams wiped the table clean.                       |             |
+| 711     | 张三 把 李四 放 在 了 花园 里。            | Abrams put Browne in the garden.                    |             |
+| 721     | 如果 张三 到 了 ， 狗 会 叫。              | The dog will bark if Browne arrives.                |             |
+| 731     | 张三 和 李四 到 了。                       | Abrams and Browne arrived.                          |             |
+| 741     | 张三、李四 和 狗 到 了。                   | Abrams, Browne and the dog arrived.                 |             |
+| 751     | 狗 到 了 而且 叫 了。                      | The dog arrived and barked.                         |             |
+| 761     | 狗 到 了 而且 张三 叫 了。                 | The dog arrived and Browne barked.                  |             |
+| 771     | 狗 叫 了 , 是 不 是 ?                      | The dog barked, didn't it?                          |             |
+| 781     | 很 明显 狗 叫 了。                         | It is obvious that the dog barked.                  |             |
+| 791     | 张三 向 李四 保证 他 会 叫。               | Abrams promised Browne to bark.                     |             |
+| 801     | 好像 张三 要 叫。                          | Abrams seems to bark.                               |             |
+| 811     | 张三 认为 李四 在 叫。                     | Abrams believes Browne to be barking.               |             |
+| 821     | 张三 叫 打扰 了 李四。                     | It bothered Abrams that Browne barked.              |             |
+| 831     | 张三 花 了 十 分钟 到。                    | It took Abrams ten minutes to arrive.               |             |
+| 841     | 张三 让 李四 叫。                          | Abrams left it to Browne to bark.                   |             |
+| 851     | 张三 觉得 李四 老。                        | Abrams strikes Browne as old.                       |             |
+| 861     | 张三 觉得 李四 老。                        | Browne considers Abrams old.                        |             |
+| 871     | 张三 喜欢 李四 会 叫 的 想法。             | Abrams liked the idea that Browne could bark.       |             |
+| 881     | 张三 从 10 点 叫 到 3 点。                 | Abrams barked from ten to three.                    |             |
+| 891     | 以前 张三 很 老。                          | Abrams was very old.                                |             |
+| 901     | 差不多 每 一 只 狗 都 叫 了。              | Nearly every dog barked.                            |             |
+| 911     | 张三 很 轻 地 叫。                         | Abrams barked very softly.                          |             |
+| 921     | 张三 追赶 猫 打扰 了 李四。                | Browne's chasing of cats bothered Abrams.           |             |
+| 931     | 张三 追赶 猫 打扰 了 李四。                | It bothered Browne that Abrams chased cats.         |             |
+| 941     | 六月 三号 到 了。                          | June third arrived.                                 |             |
+| 951     | 张三 三 点 二十 分 到 了。                 | Abrams arrived at three twenty.                     |             |
+| 961     | 张三 星期二 早上 到 了。                   | Browne arrived on Tuesday morning.                  |             |
+| 971     | 那 些 猫 找到 了 叫 的 方法。              | The cats found a way to bark.                       |             |
+| 981     | 那 只 比较 快乐 的 狗 追赶 了 张三。       | The happier dog chased Browne.                      |             |
+| 991     | 以前 花园 里 有 猫。                       | There were cats in the garden.                      |             |
+| 1001    | 那 只 狗 追赶 了 张三。                    | That dog chased Browne.                             |             |
+| 1001    | 有 人 追赶 了 张三。                       | Somebody chased Abrams.                             |             |
+| 1021    | 张三 有 多 高兴 ?                          | How happy was Abrams?                               |             |
+| 1031    | 号码 五 困扰 张三。                        | The number five bothers Browne.                     |             |
+| 1041    | 张三 能。                                  | Abrams could.                                       |             |
+| 1051    | 张三 试 了。                               | Browne tried to.                                    |             |
+| 1061    | 别 叫 !                                    | Don't bark!                                         |             |
+| 1071    | 狗 到 的 时候 在 叫。                      | The dog arrived barking.                            |             |
