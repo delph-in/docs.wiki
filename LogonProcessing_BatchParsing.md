@@ -229,6 +229,13 @@ for the comparison will record no differences, e.g.
 
       compare-in-detail(): 0 differences.
 
+In contrast, when there are differences in at least one of the files to
+be compared, the item identifier and string for all mismatches are
+printed out, one per line, followed by pairs of values for the active
+fields. For example, when comparing just the number of readings and
+using the number of passives edges and total parse times for decoration
+(the default), one might obtain a result like the following:
+
 Note that the PVM daemon (that is created for each run of the parse
 script, unless there is an existing daemon running in the background)
 preserves its calling envionment, in this case the $LOGONCHEAP\`
