@@ -236,6 +236,25 @@ fields. For example, when comparing just the number of readings and
 using the number of passives edges and total parse times for decoration
 (the default), one might obtain a result like the following:
 
+      compare-in-detail():
+        `erg/trunk/cb/11-08-07/pet.tmr' vs. `erg/trunk/cb/11-08-12/pet.native'
+        on {`readings'} with [`pedges' `total']:
+
+        [2000] |No longer was I just contemplating ...| {384} {480} [3145 0.59] [3358 0.67]
+        [5000] |The rc (control) file syntax includes optional `noise' keywords ...| {500} {152} [1916 0.40] [1384 0.40]
+        [6170] |We may view Linus's method as a way ...| {57} {500} [49790 60.01] [50179 53.02]
+        [6330] |On Management and the Maginot Line| {18} {40} [191 0.06] [294 0.07]
+        [6760] |This answer usually travels ...| {40} {0} [53096 60.00] [50265 60.00]
+        [7680] |De Marco and Lister cited research ...| {7} {0} [38624 59.99] [38222 59.99]
+
+      compare-in-detail(): 6 differences.
+
+Here, the timing figures (final in each of the square bracket pairs)
+suggest that items \#6170, \#6760, and \#7680 run into the (default)
+60-second timeout; thus, their reported numbers of readings cannot be
+compared meaningfully. The remaining differences, on the other hand,
+probably would warrant closer inspection.
+
 Note that the PVM daemon (that is created for each run of the parse
 script, unless there is an existing daemon running in the background)
 preserves its calling envionment, in this case the $LOGONCHEAP\`
