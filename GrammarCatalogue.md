@@ -213,21 +213,22 @@ Add metadata about your grammars here.
 | required external components | MYSTEM                                        |
 | associated resources         | [SynTagRus](/SynTagRus)                       |
 
-== Mandarin Grammar Online== [Anchor(MGO)](/Anchor%28MGO%29)
+## Mandarin Grammar Online
 
-\|\| maintainer \|\| Justin Chunlei Yang
+[Anchor(MGO)](/Anchor%28MGO%29)
 
-|                    |                                                                                |
-|--------------------|--------------------------------------------------------------------------------|
-| contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), Justin Chunlei Yang |
-| latest release     | July 2011                                                                      |
-| website            | none yet                                                                       |
-| vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                         |
-| demo               | none yet                                                                       |
-| documentation      | none yet                                                                       |
-| canonical citation |                                                                                |
-| license            | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                            |
-| grammar type       | medium-sized linguistic grammar                                                |
+|                    |                                                                                                   |
+|--------------------|---------------------------------------------------------------------------------------------------|
+| maintainer         | Justin Chunlei Yang                                                                               |
+| contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang) |
+| latest release     | July 2011                                                                                         |
+| website            | none yet                                                                                          |
+| vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                                            |
+| demo               | none yet                                                                                          |
+| documentation      | none yet                                                                                          |
+| canonical citation |                                                                                                   |
+| license            | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                               |
+| grammar type       | medium-sized linguistic grammar                                                                   |
 
 ## BURGER
 
