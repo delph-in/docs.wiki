@@ -122,6 +122,9 @@ grammars:
 
 -   \[<http://mcg.opendfki.de/> MCG\] Mandarin
 
+-   \[<http://wiki.delph-in.net/moin/MandarinGrammarOnline> ManGO\]
+    Mandarin
+
 # Current events
 
 -   8/11/11: Customization system source code
