@@ -223,7 +223,7 @@ Add metadata about your grammars here.
 | contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang) |
 | latest release     | July 2011                                                                                         |
 | website            | none yet                                                                                          |
-| vcs                | svn co <http://lemur.ling.washington.edu/shared/mandarin>                                         |
+| vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                                            |
 | demo               | none yet                                                                                          |
 | documentation      | none yet                                                                                          |
 | canonical citation |                                                                                                   |
