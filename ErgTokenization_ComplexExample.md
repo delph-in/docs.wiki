@@ -26,7 +26,7 @@ instantiating a multi-word lexical entry.
 
 # Initial Tokenization
 
-To get started, consider the (silly) example
+To get started, consider a (silly) example:
 
       'Sun-filled', well-kept Mountain View.
 
@@ -44,3 +44,17 @@ following:
       (47, 5, 6, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
       (48, 6, 7, <33:37>, 1, "View", 0, "null", "NNP" 0.9591 "NN" 0.0409)
       (49, 7, 8, <37:38>, 1, ".", 0, "null", "." 1.0000)
+
+# Internal Tokenization
+
+The parser-internal token mapping phase seeks to rewrite the intial
+tokens into a form that meets the ERG-internal assumptions about
+tokenization. Specifically, token mapping will re-attach (most)
+punctuation marks, on the one hand, and introduce additional token
+boundaries, for example breaking at intra-word dashes (and slashes). For
+our running example, token mapping will take us back to what one would
+have obtained by just breaking at whitespace and after dashes: a
+sequence of seven tokens: ‘Sun-, filled’,, well-, kept, Mountain, and
+View..
+
+# Lexical Tokenization
