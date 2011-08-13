@@ -42,7 +42,7 @@ following:
       (45, 3, 4, <12:13>, 1, ",", 0, "null", "," 1.0000)
       (46, 4, 5, <14:23>, 1, "well-kept", 0, "null", "VBD" 0.4979 "JJ" 0.3014)
       (47, 5, 6, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
-      (48, 6, 7, <33:37>, 1, "View", 0, "null", "NNP" 0.9591 "NN" 0.0409)
+      (48, 6, 7, <33:37>, 1, "View", 0, "null", "NNP" 0.9591)
       (49, 7, 8, <37:38>, 1, ".", 0, "null", "." 1.0000)
 
 # Internal Tokenization
@@ -54,14 +54,23 @@ punctuation marks, on the one hand, and introduce additional token
 boundaries, for example breaking at intra-word dashes (and slashes). For
 our running example, token mapping will take us back to what one would
 have obtained by just breaking at whitespace and after dashes: with a
-sequence of seven tokens (as the smallest units of a lattice, also
-containing further token hypotheses), viz.
+sequence of seven token spans at its core, viz.
 
-      ‘Sun-
-      filled’,
-      well-
-      kept
-      Mountain
-      View.
+      (133, 0, 2, <0:11>, 1, "‘Sun-", 0, "null", "NN" 1.0000)
+      (135, 0, 2, <0:11>, 1, "‘sun-", 0, "null")
+      (123, 2, 5, <1:13>, 1, "filled’,", 0, "null")
+      (128, 2, 5, <1:13>, 1, "filled’,", 0, "null", "JJ" 0.7540)
+      (130, 2, 5, <1:13>, 1, "filled’,", 0, "null", "NNP" 0.2211)
+      (117, 5, 6, <14:23>, 1, "well-", 0, "null")
+      (132, 5, 6, <14:23>, 1, "well-", 0, "null", "NN" 1.0000)
+      (125, 6, 7, <14:23>, 1, "kept", 0, "null")
+      (126, 6, 7, <14:23>, 1, "kept", 0, "null", "VBD" 0.4979)
+      (129, 6, 7, <14:23>, 1, "kept", 0, "null", "JJ" 0.3014)
+      (87, 7, 8, <24:32>, 1, "Mountain", 0, "null")
+      (131, 7, 8, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
+      (134, 7, 8, <24:32>, 1, "mountain", 0, "null")
+      (91, 8, 10, <33:38>, 1, "View.", 0, "null")
+      (127, 8, 10, <33:38>, 1, "View.", 0, "null", "NNP" 0.9591)
+      (136, 8, 10, <33:38>, 1, "view.", 0, "null")
 
 # Lexical Tokenization
