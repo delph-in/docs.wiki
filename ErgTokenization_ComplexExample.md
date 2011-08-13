@@ -53,8 +53,15 @@ tokenization. Specifically, token mapping will re-attach (most)
 punctuation marks, on the one hand, and introduce additional token
 boundaries, for example breaking at intra-word dashes (and slashes). For
 our running example, token mapping will take us back to what one would
-have obtained by just breaking at whitespace and after dashes: a
-sequence of seven tokens: ‘Sun-, filled’,, well-, kept, Mountain, and
-View..
+have obtained by just breaking at whitespace and after dashes: with a
+sequence of seven tokens (as the smallest units of a lattice, also
+containing further token hypotheses), viz.
+
+      ‘Sun-
+      filled’,
+      well-
+      kept
+      Mountain
+      View.
 
 # Lexical Tokenization
