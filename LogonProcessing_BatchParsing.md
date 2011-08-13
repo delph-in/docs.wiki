@@ -257,14 +257,13 @@ probably would warrant closer inspection.
 
 Note that the PVM daemon (that is created for each run of the parse
 script, unless there is an existing daemon running in the background)
-preserves its calling envionment, in this case the $LOGONCHEAP\`
-variable. Thus, to avoid confusion down the road, it is vital to either
-force shutdown the PVM daemon after completion of the above command
-(using, for example, the make reset target in $LOGONROOT), or simply to
-run the two above commands in reverse order, i.e. /first/ execute parse
-with $LOGONCHEAP set, and /afterwards/ produce the baseline parsing
-results (again using --reset, which will shutdown the PVM daemon from
-the previous run).
+preserves its calling envionment, in this case the $LOGONCHEAP variable.
+Thus, to avoid confusion down the road, it is vital to either force
+shutdown the PVM daemon after completion of the above command (using,
+for example, the make reset target in $LOGONROOT), or simply to remember
+to include the --reset option in the first invocation of the parse
+script following the use of the $LOGONCHEAP variable (which will then
+shutdown the PVM daemon from the previous run).
 
 The in-depth comparison of parsing results (using the *pedges* and
 *readings* fields, in the above example) will print out one line per
