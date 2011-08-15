@@ -74,3 +74,49 @@ sequence of seven token spans at its core, viz.
       (136, 8, 10, <33:38>, 1, "view.", 0, "null")
 
 # Lexical Tokenization
+
+Finally, at level (c), what we call lexical tokenization really is the
+segmentation between successfully instantiated lexical items. In the
+following, we show a subset of the lexical items in the parser chart
+after the completion of lexical instantiation (i.e. lookup by the
+surface strings associated to internal tokens, including instantiation
+of multi-word lexical entries), lexical parsing (application of lexical
+rules, until a fixpoint is reached), and lexical filtering (the process
+of pruning duplicate or otherwise undesirable entries from the chart).
+
+      (849 w_sqleft_plr 0 0 1
+       (694 w_hyphen_plr 0 0 1
+        (129 sun_n1 0 0 1
+         ("‘sun-" 
+          114 
+          "[ +FROM \"0\" +TO \"11\" 
+             +ID [ LIST [ FIRST \"1\" REST [ FIRST \"2\" REST #1 ] ]
+                   LAST #1 ] ... ]"))))
+      (1016 w_comma-nf_plr 0 1 2
+       (845 w_sqright_plr 0 1 2
+        (521 v_pas_odlr 0 1 2
+         (173 fill_v1 0 1 2
+          ("filled’," 
+           102
+           "[ +FROM \"1\" +TO \"13\" 
+              +ID [ LIST [ FIRST \"2\" REST [ FIRST \"3\" REST [ FIRST \"4\" REST #1 ] ] ]
+                    LAST #1 ] ... ]")))))
+      (457 well_kept_a1 0 2 4
+       ("well- kept"
+        96
+        "[ +FROM \"14\" +TO \"23\" 
+           +ID [ LIST [ REST #1 FIRST \"5\" ] LAST #1 ] ... ]"
+        104
+        "[ +FROM \"14\" +TO \"23\"
+           +ID [ LIST [ FIRST \"5\" REST #1 ] LAST #1 ] ... ]"))
+      (699 w_period_plr 0 4 6
+       (529 n_sg_ilr 0 4 6
+        (458 mtn_view_n1 0 4 6
+         ("mountain view." 
+          113
+          "[ +FROM \"24\" +TO \"32\" 
+             +ID [ LIST [ REST #1 FIRST \"6\" ] LAST #1 ] ... ]"
+          115
+          "[ +FROM \"33\" +TO \"38\"
+             +ID [ LIST [ FIRST \"7\" REST [ FIRST \"8\" REST #1 ] ]
+                   LAST #1 ] ... ]"))))
