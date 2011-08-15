@@ -36,14 +36,14 @@ dashes (or slashes). Thus, at level (a) there will be eight tokens,
 which (in YY format, and assuming PoS tags from TnT) might be the
 following:
 
-      (42, 0, 1, <0:1>, 1, "‘", 0, "null", "``" 1.0000)
-      (43, 1, 2, <1:11>, 1, "Sun-filled", 0, "null", "JJ" 0.7540 "NNP" 0.2211)
-      (44, 2, 3, <11:12>, 1, "’", 0, "null", "''" 0.7433 "POS" 0.2567)
-      (45, 3, 4, <12:13>, 1, ",", 0, "null", "," 1.0000)
-      (46, 4, 5, <14:23>, 1, "well-kept", 0, "null", "VBD" 0.4979 "JJ" 0.3014)
-      (47, 5, 6, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
-      (48, 6, 7, <33:37>, 1, "View", 0, "null", "NNP" 0.9591)
-      (49, 7, 8, <37:38>, 1, ".", 0, "null", "." 1.0000)
+      (1, 0, 1, <0:1>, 1, "‘", 0, "null", "``" 1.0000)
+      (2, 1, 2, <1:11>, 1, "Sun-filled", 0, "null", "JJ" 0.7540 "NNP" 0.2211)
+      (3, 2, 3, <11:12>, 1, "’", 0, "null", "''" 0.7433 "POS" 0.2567)
+      (4, 3, 4, <12:13>, 1, ",", 0, "null", "," 1.0000)
+      (5, 4, 5, <14:23>, 1, "well-kept", 0, "null", "VBD" 0.4979 "JJ" 0.3014)
+      (6, 5, 6, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
+      (7, 6, 7, <33:37>, 1, "View", 0, "null", "NNP" 0.9591 "NN" 0.0409)
+      (8, 7, 8, <37:38>, 1, ".", 0, "null", "." 1.0000)
 
 # Internal Tokenization
 
