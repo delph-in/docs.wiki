@@ -131,5 +131,6 @@ each derivation are token feature structures and correspond to internal
 tokens: the multi-word entry for *Mountain View*, for example, is
 instantiated over tokens \#113 and \#115 (see above). Within each token
 feature structure, there is (among other things) a list of identifiers
-referring back to the initial tokens, i.e. for *Mountain View* these are
-tokens \#6 and \#8 from the initial tokenization.
+referring back to the initial tokens, i.e. for *Mountain View.*
+(including the final period) these are tokens \#6, \#7, and \#8 from the
+initial tokenization.
