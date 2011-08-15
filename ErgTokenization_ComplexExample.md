@@ -129,7 +129,7 @@ of pruning duplicate or otherwise undesirable entries from the chart):
 
 Note that the above is comprised of a sequence of four lexical items,
 each shown as an (abbreviated) [itsdb](/itsdb) derivation (see the
-[ItsdbDerivation](/ItsdbDerivation) page for background). The leaves of
+[ItsdbDerivations](ItsdbDerivations) page for background). The leaves of
 each derivation are token feature structures and correspond to internal
 tokens: the multi-word entry for *Mountain View*, for example, is
 instantiated over tokens \#113 and \#115 (see above). Within each token
