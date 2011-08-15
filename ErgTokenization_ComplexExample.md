@@ -34,11 +34,11 @@ To get started, consider a (silly) example:
       'Sun-filled', well-kept Mountain View.
 
 The ERG REPP rules (as of mid-2011) will tokenize according to PTB
-conventions, splitting off (most) punctuation marks, but not breaking at
-dashes (or slashes). Thus, at level (a) there will be eight tokens,
-which (in YY format, and assuming PoS tags from TnT; see the
-[PetInput](PetInput) page for details on the YY token format) might be
-the following:
+conventions, splitting off and normalizing (most) punctuation marks, but
+not breaking at dashes (or slashes). Thus, at level (a) there will be
+eight tokens, which (in YY format, and assuming PoS tags from TnT; see
+the [PetInput](PetInput) page for details on the YY token format) might
+be the following:
 
       (1, 0, 1, <0:1>, 1, "‘", 0, "null", "``" 1.0000)
       (2, 1, 2, <1:11>, 1, "Sun-filled", 0, "null", "JJ" 0.7540 "NNP" 0.2211)
