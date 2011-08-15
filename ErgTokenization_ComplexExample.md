@@ -33,8 +33,9 @@ To get started, consider a (silly) example:
 The ERG REPP rules (as of mid-2011) will tokenize according to PTB
 conventions, splitting off (most) punctuation marks, but not breaking at
 dashes (or slashes). Thus, at level (a) there will be eight tokens,
-which (in YY format, and assuming PoS tags from TnT) might be the
-following:
+which (in YY format, and assuming PoS tags from TnT; see the
+[PetInput](PetInput) page for details on the YY token format) might be
+the following:
 
       (1, 0, 1, <0:1>, 1, "‘", 0, "null", "``" 1.0000)
       (2, 1, 2, <1:11>, 1, "Sun-filled", 0, "null", "JJ" 0.7540 "NNP" 0.2211)
@@ -54,24 +55,26 @@ punctuation marks, on the one hand, and introduce additional token
 boundaries, for example breaking at intra-word dashes (and slashes). For
 our running example, token mapping will take us back to what one would
 have obtained by just breaking at whitespace and after dashes: with a
-sequence of seven token spans at its core, viz.
+sequence of seven distinct token spans at its core (note that the chart
+start and end vertices at this point do *not* correspond to the original
+ones), viz.
 
-      (133, 0, 2, <0:11>, 1, "‘Sun-", 0, "null", "NN" 1.0000)
-      (135, 0, 2, <0:11>, 1, "‘sun-", 0, "null")
-      (123, 2, 5, <1:13>, 1, "filled’,", 0, "null")
-      (128, 2, 5, <1:13>, 1, "filled’,", 0, "null", "JJ" 0.7540)
-      (130, 2, 5, <1:13>, 1, "filled’,", 0, "null", "NNP" 0.2211)
-      (117, 5, 6, <14:23>, 1, "well-", 0, "null")
-      (132, 5, 6, <14:23>, 1, "well-", 0, "null", "NN" 1.0000)
-      (125, 6, 7, <14:23>, 1, "kept", 0, "null")
-      (126, 6, 7, <14:23>, 1, "kept", 0, "null", "VBD" 0.4979)
-      (129, 6, 7, <14:23>, 1, "kept", 0, "null", "JJ" 0.3014)
-      (87, 7, 8, <24:32>, 1, "Mountain", 0, "null")
-      (131, 7, 8, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
-      (134, 7, 8, <24:32>, 1, "mountain", 0, "null")
-      (91, 8, 10, <33:38>, 1, "View.", 0, "null")
-      (127, 8, 10, <33:38>, 1, "View.", 0, "null", "NNP" 0.9591)
-      (136, 8, 10, <33:38>, 1, "view.", 0, "null")
+      (112, 0, 2, <0:11>, 1, "‘Sun-", 0, "null", "NN" 1.0000)
+      (114, 0, 2, <0:11>, 1, "‘sun-", 0, "null")
+      (102, 2, 5, <1:13>, 1, "filled’,", 0, "null")
+      (107, 2, 5, <1:13>, 1, "filled’,", 0, "null", "JJ" 0.7540)
+      (109, 2, 5, <1:13>, 1, "filled’,", 0, "null", "NNP" 0.2211)
+      (96, 5, 6, <14:23>, 1, "well-", 0, "null")
+      (111, 5, 6, <14:23>, 1, "well-", 0, "null", "NN" 1.0000)
+      (104, 6, 7, <14:23>, 1, "kept", 0, "null")
+      (105, 6, 7, <14:23>, 1, "kept", 0, "null", "VBD" 0.4979)
+      (108, 6, 7, <14:23>, 1, "kept", 0, "null", "JJ" 0.3014)
+      (66, 7, 8, <24:32>, 1, "Mountain", 0, "null")
+      (110, 7, 8, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
+      (113, 7, 8, <24:32>, 1, "mountain", 0, "null")
+      (70, 8, 10, <33:38>, 1, "View.", 0, "null")
+      (106, 8, 10, <33:38>, 1, "View.", 0, "null", "NNP" 0.9591)
+      (115, 8, 10, <33:38>, 1, "view.", 0, "null")
 
 # Lexical Tokenization
 
@@ -82,7 +85,7 @@ after the completion of lexical instantiation (i.e. lookup by the
 surface strings associated to internal tokens, including instantiation
 of multi-word lexical entries), lexical parsing (application of lexical
 rules, until a fixpoint is reached), and lexical filtering (the process
-of pruning duplicate or otherwise undesirable entries from the chart).
+of pruning duplicate or otherwise undesirable entries from the chart):
 
       (849 w_sqleft_plr 0 0 1
        (694 w_hyphen_plr 0 0 1
@@ -120,3 +123,13 @@ of pruning duplicate or otherwise undesirable entries from the chart).
           "[ +FROM \"33\" +TO \"38\"
              +ID [ LIST [ FIRST \"7\" REST [ FIRST \"8\" REST #1 ] ]
                    LAST #1 ] ... ]"))))
+
+Note that the above is comprised of a sequence of four lexical items,
+each shown as an (abbreviated) [itsdb](/itsdb) derivation (see the
+[ItsdbDerivation](/ItsdbDerivation) page for background). The leaves of
+each derivation are token feature structures and correspond to internal
+tokens: the multi-word entry for *Mountain View*, for example, is
+instantiated over tokens \#113 and \#115 (see above). Within each token
+feature structure, there is (among other things) a list of identifiers
+referring back to the initial tokens, i.e. for *Mountain View* these are
+tokens \#6 and \#8 from the initial tokenization.
