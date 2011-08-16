@@ -79,6 +79,13 @@ ones), viz.
       (106, 8, 10, <33:38>, 1, "View.", 0, "null", "NNP" 0.9591)
       (115, 8, 10, <33:38>, 1, "view.", 0, "null")
 
+Note that, at this point in the processing pipeline, each token has an
+associated token feature structure (assuming a grammar that makes use of
+the token mapping layer) too, which are not shown in the above. Among
+others things, these token feature structures provide references to
+initial token identifiers, i.e. make explicit the correspondence
+relations between the two layers.
+
 # Lexical Tokenization
 
 Finally, at level (c), what we call lexical tokenization really is the
