@@ -111,6 +111,38 @@ following features:
 -   Ambiguity packing with exhaustive unpacking (Oepen and
     Carroll, 2000)
 
+### Maxent Parse Selection (as of August 2011)
+
+-   Read (e.g.) redwoods.mem model
+
+-   Score n-best derivations without unpacking
+
+-   *future work:* selective unpacking
+
+### Concurrent Tactical Realization (as of August 2011)
+
+-   MRS extraction and lexical entry lookup by EP
+
+-   Early rejection of LEs by failure against permuted input
+    skolemization alignments
+
+-   Rule avoidance by C-CONT evaluation
+
+-   MTR trigger rule regex evaluation for vacuous lexical entry
+    insertion
+
+-   'gen-ignore-rules', 'duplicate-lex-ids', etc. config settings
+    support
+
+-   KEY-driven daughter instantiation
+
+-   Uses the same lock-free chart and concurrent agenda control as the
+    parser
+
+-   Derivation read-out with reverse morphology reconstitution
+
+-   *future work:* index accessibility filtering
+
 ### Application Notes
 
 -   Centralize grammar engineering tasks in a single software
