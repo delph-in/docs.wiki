@@ -30,4 +30,49 @@ that it has a slightly different formal status than the others
 
 ##### Simple MRS
 
+-   **mrs** ::= "\[" "LTOP:" **var** "INDEX:" **var**
+    \[ " \[ " **vtype**
+    **proplist** " \] " \] "RELS:" "&lt;" **eplist** "&gt;" "HCONS:" "&lt;" **hconss** "&gt;" "\]"
+
+    **var** ::= /\[A-Za-z\]\[^\\d\\s\]\*\\d+/
+
+    **vtype** ::= /\[A-Za-z\]\[^\\d\\s\]\*/
+
+    **proplist** ::= (**prop** **val**)\*
+
+    **prop** ::= /\[^\\s\]+:/
+
+    **val** ::= /\[^\\s\]+/
+
+    **eplist** ::= **ep**\*
+
+    **ep** ::= "\[" **pred** **roles** "\]"
+
+    **pred** ::= (**realpred**\|**grammarpred**)\[**span**\]
+
+    **realpred** ::= /^"\_\[\\w/\\\\"'\]+\_rel"/
+
+    **grammarpred** ::= /\\w+\_rel/
+
+    **span** ::= /&lt;(-)?\\d+:(-)?\\d+&gt;/
+
+    **roles** ::= **role**\*
+
+    **role** ::= "LBL:" **var** \| "CARG:" **string** \| **rolename**
+    **var** \["\[" **vtype** **proplist** "\]"\]
+
+    **rolename** ::= /\[^\\s\]+:/
+
+    **string** ::= "string" \| **starredstring** \| **quotedstring**
+
+    **starredstring** ::= /\\\*\\w\*\\\*/
+
+    **quotedstring** ::= /"((\\\\")\|\[^"\]\*)\*"/
+
+    **hconss** ::= **hcons**\*
+
+    **hcons** ::= **var** **relation** **var**
+
+    **relation** ::= "qeq" \| "lheq" \| "outscopes"
+
 ##### Indexed MRS
