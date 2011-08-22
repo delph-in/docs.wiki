@@ -50,7 +50,7 @@ that it has a slightly different formal status than the others
 
     **pred** ::= (**realpred**\|**grammarpred**)\[**span**\]
 
-    **realpred** ::= /^"\_\[\\w/\\\\"'\]+\_rel"/
+    **realpred** ::= /^"\_((\\\\")\|\[^"\]\*)\*\_rel"/
 
     **grammarpred** ::= /\\w+\_rel/
 
