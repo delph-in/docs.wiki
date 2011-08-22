@@ -30,48 +30,52 @@ that it has a slightly different formal status than the others
 
 ##### Simple MRS
 
--   **mrs** ::= "\[" "LTOP:" **var** "INDEX:" **var** \[ "\[" **vtype**
-    **proplist** "\]" \] "RELS:" "&lt;" **eplist** "&gt;" "HCONS:" "&lt;" **hconss** "&gt;" "\]"
+-   *&lt;mrs&gt;* ::= "\[" "LTOP:" *&lt;var&gt;* "INDEX:" *&lt;var&gt;*
+    \[ "\[" *&lt;vtype&gt;*
+    *&lt;proplist&gt;* "\]" \] "RELS:" "&lt;" *&lt;eplist&gt;* "&gt;" "HCONS:" "&lt;" *&lt;hconss&gt;* "&gt;" "\]"
 
-    **var** ::= /\[A-Za-z\]\[^\\d\\s\]\*\\d+/
+    *&lt;var&gt;* ::= /\[A-Za-z\]\[^\\d\\s\]\*\\d+/
 
-    **vtype** ::= /\[A-Za-z\]\[^\\d\\s\]\*/
+    *&lt;vtype&gt;* ::= /\[A-Za-z\]\[^\\d\\s\]\*/
 
-    **proplist** ::= (**prop** **val**)\*
+    *&lt;proplist&gt;* ::= (*&lt;prop&gt;* *&lt;val&gt;*)\*
 
-    **prop** ::= /\[^\\s\]+:/
+    *&lt;prop&gt;* ::= /\[^\\s\]+:/
 
-    **val** ::= /\[^\\s\]+/
+    *&lt;val&gt;* ::= /\[^\\s\]+/
 
-    **eplist** ::= **ep**\*
+    *&lt;eplist&gt;* ::= *&lt;ep&gt;*\*
 
-    **ep** ::= "\[" **pred** **roles** "\]"
+    *&lt;ep&gt;* ::= "\[" *&lt;pred&gt;* *&lt;roles&gt;* "\]"
 
-    **pred** ::= (**realpred**\|**grammarpred**)\[**span**\]
+    *&lt;pred&gt;*
+    ::= (*&lt;realpred&gt;*\|*&lt;grammarpred&gt;*)\[*&lt;span&gt;*\]
 
-    **realpred** ::= /^"\_((\\\\")\|\[^"\]\*)\*\_rel"/
+    *&lt;realpred&gt;* ::= /^"\_((\\\\")\|\[^"\]\*)\*\_rel"/
 
-    **grammarpred** ::= /\\w+\_rel/
+    *&lt;grammarpred&gt;* ::= /\\w+\_rel/
 
-    **span** ::= /&lt;(-)?\\d+:(-)?\\d+&gt;/
+    *&lt;span&gt;* ::= /&lt;(-)?\\d+:(-)?\\d+&gt;/
 
-    **roles** ::= **role**\*
+    *&lt;roles&gt;* ::= *&lt;role&gt;*\*
 
-    **role** ::= "LBL:" **var** \| "CARG:" **string** \| **rolename**
-    **var** \["\[" **vtype** **proplist** "\]"\]
+    *&lt;role&gt;*
+    ::= "LBL:" *&lt;var&gt;* \| "CARG:" *&lt;string&gt;* \| *&lt;rolename&gt;*
+    *&lt;var&gt;* \["\[" *&lt;vtype&gt;* *&lt;proplist&gt;* "\]"\]
 
-    **rolename** ::= /\[^\\s\]+:/
+    *&lt;rolename&gt;* ::= /\[^\\s\]+:/
 
-    **string** ::= "string" \| **starredstring** \| **quotedstring**
+    *&lt;string&gt;*
+    ::= "string" \| *&lt;starredstring&gt;* \| *&lt;quotedstring&gt;*
 
-    **starredstring** ::= /\\\*\\w\*\\\*/
+    *&lt;starredstring&gt;* ::= /\\\*\\w\*\\\*/
 
-    **quotedstring** ::= /"((\\\\")\|\[^"\]\*)\*"/
+    *&lt;quotedstring&gt;* ::= /"((\\\\")\|\[^"\]\*)\*"/
 
-    **hconss** ::= **hcons**\*
+    *&lt;hconss&gt;* ::= *&lt;hcons&gt;*\*
 
-    **hcons** ::= **var** **relation** **var**
+    *&lt;hcons&gt;* ::= *&lt;var&gt;* *&lt;relation&gt;* *&lt;var&gt;*
 
-    **relation** ::= "qeq" \| "lheq" \| "outscopes"
+    *&lt;relation&gt;* ::= "qeq" \| "lheq" \| "outscopes"
 
 ##### Indexed MRS
