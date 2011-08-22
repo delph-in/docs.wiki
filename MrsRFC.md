@@ -59,14 +59,14 @@ that it has a slightly different formal status than the others
 
     *&lt;roles&gt;* ::= *&lt;role&gt;*\*
 
-    *&lt;role&gt;*
-    ::= "LBL:" *&lt;var&gt;* \| "CARG:" *&lt;string&gt;* \| *&lt;rolename&gt;*
-    *&lt;var&gt;* \["\[" *&lt;vtype&gt;* *&lt;proplist&gt;* "\]"\]
+    *&lt;role&gt;* ::= "LBL:" *&lt;var&gt;* \| "CARG:" *&lt;string&gt;*
+    \| *&lt;rolename&gt;* *&lt;var&gt;* \["\[" *&lt;vtype&gt;*
+    *&lt;proplist&gt;* "\]"\]
 
     *&lt;rolename&gt;* ::= /\[^\\s\]+:/
 
-    *&lt;string&gt;*
-    ::= "string" \| *&lt;starredstring&gt;* \| *&lt;quotedstring&gt;*
+    *&lt;string&gt;* ::= "string" \| *&lt;starredstring&gt;* \|
+    *&lt;quotedstring&gt;*
 
     *&lt;starredstring&gt;* ::= /\\\*\\w\*\\\*/
 
