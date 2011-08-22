@@ -30,9 +30,8 @@ that it has a slightly different formal status than the others
 
 ##### Simple MRS
 
--   **mrs** ::= "\[" "LTOP:" **var** "INDEX:" **var**
-    \[ " \[ " **vtype**
-    **proplist** " \] " \] "RELS:" "&lt;" **eplist** "&gt;" "HCONS:" "&lt;" **hconss** "&gt;" "\]"
+-   **mrs** ::= "\[" "LTOP:" **var** "INDEX:" **var** \[ "\[" **vtype**
+    **proplist** "\]" \] "RELS:" "&lt;" **eplist** "&gt;" "HCONS:" "&lt;" **hconss** "&gt;" "\]"
 
     **var** ::= /\[A-Za-z\]\[^\\d\\s\]\*\\d+/
 
