@@ -2,10 +2,11 @@
 
 The LOGON infrastructure (and source tree) is a collection of software,
 grammars, and other linguistic resources to facilitate experimentation
-with transfer-based machine translation (MT). To a large degree, the
-LOGON tree packages resources that exist independently, specifically the
-core of the open-source \[<http://www.delph-in.net> DELPH-IN\] toolchain
-and several of the DELPH-IN grammars. These include, among others, the
+with transfer-based machine translation (MT), or other experimentation
+with 'deep' parsing or generation. To a large degree, the LOGON tree
+packages resources that exist independently, specifically the core of
+the open-source \[<http://www.delph-in.net> DELPH-IN\] toolchain and
+several of the DELPH-IN grammars. These include, among others, the
 \[<http://www.delph-in.net/lkb> LKB\], \[<http://www.delph-in.net/pet>
 PET\] (see the [LogonPet](LogonPet) page), and [itsdb](/itsdb) software
 systems, and the \[<http://www.delph-in.net/erg> LinGO ERG\],
