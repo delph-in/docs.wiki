@@ -1,7 +1,7 @@
 This page is a brief introduction to the *profiles* used by
-\[wiki:[ItsdbTop](ItsdbTop) itsdb\]. For more information, see the
-\[<http://svn.emmtee.net/tags/barcelona/lingo/lkb/src/tsdb/doc/manual.ps>
-itsdb User & Reference Manual\].
+[itsdb](/itsdb) (see [ItsdbTop](ItsdbTop)). For more information, see
+the \[<http://www.delph-in.net/itsdb/publications/manual.pdf> User &
+Reference Manual\].
 
 [TableOfContents](/TableOfContents)
 
@@ -19,10 +19,13 @@ the relations file. The most up-to-date relations file should be here:
 Within each file, the rows are lines, and the columns are separated by
 the **@** mark.
 
-Profiles can be manipulated with \[wiki:[ItsdbTop](ItsdbTop) itsdb\] and
-some other \[wiki:[ToolsTop](ToolsTop) tools\].
+Profiles can be manipulated within [itsdb](/itsdb) proper (the default)
+and some other \[wiki:[ToolsTop](ToolsTop) tools\].
 
-Some of the files are described below.
+Some of the files are described below. Note, however, that the
+[itsdb](/itsdb) database schema is subject to occassional revision; the
+\[<http://svn.emmtee.net/trunk/lingo/lkb/src/tsdb/skeletons/english/Relations>
+canonical current version\] is available through SVN.
 
 ## item
 
