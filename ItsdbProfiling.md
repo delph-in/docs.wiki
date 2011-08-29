@@ -2,8 +2,8 @@
 
 ### Parsing
 
-You can generate from a profile by selecting it, loading a grammar and
-then doing Process--All Items.
+You can generate from a \[wiki:[ItsdbProfile](ItsdbProfile) profile\] by
+selecting it, loading a grammar and then doing Process--All Items.
 
 The default is to parse with the grammar loaded in the lkb/tsdb
 combination, but you can also parse with client grammars (see
