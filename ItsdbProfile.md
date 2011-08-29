@@ -1,6 +1,6 @@
 This page is a brief introduction to the *profiles* used by
-[itsdb](/itsdb) (see [ItsdbTop](ItsdbTop)). For more information, see
-the \[<http://www.delph-in.net/itsdb/publications/manual.pdf> User &
+[itsdb](/itsdb). For more information, see the
+\[<http://www.delph-in.net/itsdb/publications/manual.pdf> User &
 Reference Manual\].
 
 [TableOfContents](/TableOfContents)
