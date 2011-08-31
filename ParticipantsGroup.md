@@ -183,6 +183,8 @@ asterisk), so as to not interfere with access control.
 
 -   [DavidWax](/DavidWax) (June 25-29)
 
+-   [DominikusWetzel](DominikusWetzel)
+
 -   [JaehyungYang](/JaehyungYang)
 
 -   [KazuhiroYoshida](/KazuhiroYoshida)
