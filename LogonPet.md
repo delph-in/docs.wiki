@@ -61,7 +61,7 @@ LOGON tree, are activated through the -s option to the wrapper scripts.
 Bleeding-edge *testing* versions, on the other hand, may not always be
 available and will typically target a small sub-community of 'power'
 users and PET or LOGON co-developers. It is typically compiled off an
-active branch (e.g. the 'next generation', or NG, branch in mid-2011)
+active branch (e.g. the *next generation*, or NG, branch in mid-2011)
 and should typically not be used for regular development, at least not
 without close communication with the PET developer(s) on the branch in
 question. Unlike the *stable* binaries, *testing* binaries will
