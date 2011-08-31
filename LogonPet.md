@@ -46,12 +46,14 @@ LOGON tree proper, plus some support for locally compiled binaries,
 external to the LOGON tree.
 
 The *stable* PET binaries support users who require PET functionality as
-of around the first half of 2010 (e.g. prior to the addition of chart
-mapping and native REPP support). These binaries are compiled off the
-so-called *legacy* branch and will continue (at least for the
-foreseeable future) to provide functionality that in around 2010 was
-judged deprecated by the PET developers and is thus not actively
-supported (and likely to disappear in newer versions; please see the PET
+of around the first half of 2010 (e.g. prior to the addition of native
+REPP support). These binaries are compiled off the so-called *legacy*
+branch (which in mid-2011 corresponds to the 1.0 release version of PET,
+though may over time have critical fixes back-ported to it) and will
+continue (at least for the foreseeable future) to provide functionality
+that in around 2010 was judged deprecated by the PET developers and is
+thus not actively supported (and likely to disappear in newer versions;
+please see the PET
 \[<http://lists.delph-in.net/archive/developers/2010/001476.html>
 mailing list\] for details). Stable *flop* and *cheap* binaries, in the
 LOGON tree, are activated through the -s option to the wrapper scripts.
@@ -59,12 +61,12 @@ LOGON tree, are activated through the -s option to the wrapper scripts.
 Bleeding-edge *testing* versions, on the other hand, may not always be
 available and will typically target a small sub-community of 'power'
 users and PET or LOGON co-developers. It is typically compiled off an
-active branch (e.g. the REPP branch in mid-2011) and should not be used
-for regular development, at least not without close communication with
-the PET developers on the branch in question. Unlike the *stable*
-binaries, *testing* binaries will typically not include ECL. Testing
-*flop* and *cheap* binaries are activated through the -t command-line
-option.
+active branch (e.g. the 'next generation', or NG, branch in mid-2011)
+and should typically not be used for regular development, at least not
+without close communication with the PET developer(s) on the branch in
+question. Unlike the *stable* binaries, *testing* binaries will
+typically not include ECL. Testing *flop* and *cheap* binaries are
+activated through the -t command-line option.
 
 Finally, the *default* binaries should be suitable for regular users;
 they are compiled off the PET development trunk (called *main*), with
