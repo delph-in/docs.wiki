@@ -9,12 +9,20 @@ First of all, the list of all completed items:
 
 -   no need for a ticketing system other than trac
 
+-   have a sub-group working out a list of deprecated things
+
+-   (decided to not be an issue) copyright notice updates
+
+-   include C++ REPP implementation (work in progress by
+    [RebeccaDridan](RebeccaDridan))
+
+-   Put most of TODO and this page into tickets
+
 This is a list of possible topics to discuss in this session. Please add
 topics freely that you feel are missing.
 
 -   after that: *refactoring the code*
 
-    -   have a sub-group working out a list of deprecated things
     -   get rid of ECL as much as possible
         -   remove input modes that rely on ECL, complete MRS treatment
             as far as necessary
@@ -26,28 +34,5 @@ topics freely that you feel are missing.
         -   add scripts to illustrate use
         -   necessary resources (data to train / models, training
             scripts, etc)
-    -   copyright notice updates ?
-
--   GUI: which one, desired functionality?
-
--   XML-RPC / API enhancments
-
--   put the road map and TODO into the PET trac
-
--   implement Lohuizen unifier to enable multi thread operations
 
 -   release plans / procedures (LOGON?)
-
--   include C++ REPP implementation ([RebeccaDridan](RebeccaDridan) has
-    working code
-
-    -   --- not 100% LISP compatible yet --- differences not necessarily
-        bugs)
-
-## Wishlist
-
--   generation
-    -   MRS equivalence test
-    -   MRS rewriting (for trigger rules), also used in idiom checking
--   unique output separation for standard-io server mode (requested many
-    times in the past)
