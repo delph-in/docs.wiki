@@ -44,8 +44,6 @@ asterisk), so as to not interfere with access control.
 
 -   [FranciscoCosta](FranciscoCosta) (not going)
 
--   [BartCramer](BartCramer)
-
 -   [JoshuaCrowgey](JoshuaCrowgey) (June 25-29)
 
 -   [BertholdCrysmann](BertholdCrysmann)
