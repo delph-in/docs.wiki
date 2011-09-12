@@ -196,9 +196,13 @@ generation. The third component, analysis, in this scenario is best run
 as a client to the transfer system.
 
 For Norwegian–English, for example, launch the first interactive LOGON
-session (from within emacs(1)). Then, load the NoEn transfer grammar,
-either by using the LKB menu entry *Load \| Complete Grammar*, or the
-following LOGON short-hand command:
+session (from within emacs(1)). Note that the Norwegian analysis grammar
+is not part of the LOGON core, however, hence the following steps will
+only be applicable to members of the original LOGON project (as time
+passes, the Norwegian–English MT configuration may even disappear from
+the LOGON tree, seeing it is no longer maintained since around 2007).
+Then, load the NoEn transfer grammar, either by using the LKB menu entry
+*Load \| Complete Grammar*, or the following LOGON short-hand command:
 
       (rsa :noen)
 
