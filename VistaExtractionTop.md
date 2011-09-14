@@ -61,6 +61,15 @@ The **SSTREEB** and **SUITEGZ** fields are Java regular expressions that
 can be used to run the tool over just a subset of test suites and .gz
 files.
 
+When processing a .gz file from a subdirectory in **ADJUDICATION**, the
+tool must find the corresponding subdirectory in **CINTIL**. The mapping
+of subdirectory names is done in the Java code (file Traverser.java,
+method sstreebDir2cintilDir). This code consists of a set of string
+replacement rules that does something like transforming
+"SSTreeB-bCINT-123-V03-EXPORT" into "cintil/subCintil/cintilSS-123-V03".
+At a given point, these rules should be given in the configuration file,
+but currently it requires changing the source code.
+
 ## Further additional comments
 
 Though I'd love it if this tool was found to be immediately useful to
