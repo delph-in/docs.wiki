@@ -58,8 +58,10 @@ LEXICON
 The file containing the lexicon of the grammar (.tdl format).
 
 The **SSTREEB** and **SUITEGZ** fields are Java regular expressions that
-can be used to run the tool over just a subset of test suites and .gz
-files.
+can be used to run the tool over just those test suites and .gz files
+matching the given pattern.
+
+------------------------------------------------------------------------
 
 When processing a .gz file from a subdirectory in **ADJUDICATION**, the
 tool must find the corresponding subdirectory in **CINTIL**. The mapping
@@ -69,6 +71,19 @@ replacement rules that does something like transforming
 "SSTreeB-bCINT-123-V03-EXPORT" into "cintil/subCintil/cintilSS-123-V03".
 At a given point, these rules should be given in the configuration file,
 but currently it requires changing the source code.
+
+The tool looks for an items.txt file in **CINTIL**. This file is not
+produced by the grammar (it's specific to our group). The file contains
+a set of @-separated fields, with one sentence per line (similar to the
+item file). A single line sample is shown below:
+
+    3@CorpusSSNumTB@newspaper@none@1@S@Burnet graduou-se em medicina na Universidade de Melbourne em 1924.@1@22@Burnet/PNM[B-PER] graduou/GRADUAR/V#ppi-3s[O] -se/CL#gn3[O] em/PREP[O] medicina/MEDICINA/CN#fs[O] em_/PREP[O] a/DA#fs[O] Universidade/PNM[B-ORG] de/PREP[I-ORG] Melbourne/PNM[I-ORG] .*//PNT[O]@NLX@2011-07-23
+
+The first field is the sentence identifier, which is the same number
+that gives the name to the .gz file exported by tsdb. Most of the other
+fields are ignored by the tool, except for the 7th and the 10th. These
+are the sentence in plain format and the annotated sentence (in a format
+used in our group).
 
 ## Further additional comments
 
