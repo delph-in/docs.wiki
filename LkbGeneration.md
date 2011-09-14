@@ -181,3 +181,20 @@ then it will not be indexed and generation will fail with the warning:
     Warning: invalid predicates:|"predicate-name"|
 
 Make sure all predicates are either in lexical entries or C-CONT.
+
+## Loading and Activating a Generation Model
+
+\#+(and :tsdb :logon)
+
+-   (tsdb::read-model (lkb-pathname (parent-directory) "jhpstg.g.mem"))
+    \#+(and :tsdb :logon) (setf \*unpacking-scoring-hook\*
+    \#'tsdb::mem-score-configuration)
+
+the reason this is only supported in the LOGON tree is its dependency on
+the CMU LM toolkit and the actual language model, which were deemed too
+space-consuming to be included in the general LKB SVN.
+
+so, assuming you are actually in the LOGON tree, you should be able to
+use realization ranking. it will be turned on by default when running in
+\[incr tsdb()\], i.e. batch generating. for interactive use, i think you
+would have to pass the optional :nanalyses argument. e.g.
