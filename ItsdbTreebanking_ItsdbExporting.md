@@ -16,7 +16,7 @@ If you set the switch to thinning normalize, the system only outputs
 results for selected (active) trees (*Trees \| Export \| Thinning
 Export* or (setf tsdb::\*redwoods-thinning-export-p\* t)).
 
-Possible output formats are listed below:
+Possible output formats are listed below (partially):
 
 -   **derivation**---derivation tree: primary, labeled in terms of
     grammar-internal identifiers;
@@ -46,6 +46,8 @@ Possible output formats are listed below:
         (setf mrs::\*eds-include-vacuous-relations-p\* t)
 
 -   **triples** ---dependency triples: PRED ARG1 PRED
+
+-   **dmrx**---Dependency MRS: formatted with XML;
 
 -   **all**---All the representations.
 
