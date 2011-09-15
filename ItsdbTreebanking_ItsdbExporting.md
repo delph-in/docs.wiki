@@ -33,6 +33,8 @@ Possible output formats are listed below:
 
 -   **prolog**---MRS: prolog style;
 
+-   **mrx**---MRS: formatted with XML;
+
 -   **rmrs**---Robust MRS: meaning representation as RMRS;
 
 -   **xml**---Robust MRS: formatted with XML;
