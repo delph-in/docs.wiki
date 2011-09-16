@@ -22,3 +22,11 @@ Note: You can also put several profiles into one directory
 need to create a new Index.lisp inside &lt;dirname2&gt;. Put the :path
 and :content information of your profiles in there and surround the
 entire content with ( and ).
+
+### Java and Logon
+
+The script in $LOGONROOT/dot.bashrc that will - among other things -
+modify your $PATH, will make your java point to the one provided with
+Logon. Consider the following line:
+
+PATH=${LOGONROOT}/bin:$PATH;
