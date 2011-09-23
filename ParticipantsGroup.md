@@ -136,8 +136,6 @@ asterisk), so as to not interfere with access control.
 
 -   [IvanSag](/IvanSag)
 
--   [SafiyyahSaleem](/SafiyyahSaleem)
-
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
