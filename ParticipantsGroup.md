@@ -12,69 +12,67 @@ asterisk), so as to not interfere with access control.
 
 -   [DarrenAppling](DarrenAppling)
 
--   [TaniaAvgustinova](TaniaAvgustinova) (Joining via Skype)
+-   [TaniaAvgustinova](TaniaAvgustinova)
 
--   [TimBaldwin](TimBaldwin) (June 25-27)
+-   [TimBaldwin](TimBaldwin)
 
--   [DorotheeBeermann](/DorotheeBeermann) (June 26-27)
+-   [DorotheeBeermann](/DorotheeBeermann)
 
--   [NuriaBel](/NuriaBel) (regrets)
+-   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (June 25-29)
+-   [EmilyBender](EmilyBender)
 
 -   [RichardBergmair](RichardBergmair)
 
--   [FrancisBond](FrancisBond) (June 25-29)
+-   [FrancisBond](FrancisBond)
 
--   [AntonioBranco](AntonioBranco) (unfortunately not able to attend
-    this year: I have to be in METAFORUM, in Budapest)
+-   [AntonioBranco](AntonioBranco)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll) (sorry, can't make it)
+-   [JohnCarroll](JohnCarroll)
 
--   [SérgioCastro](/S%C3%A9rgioCastro) (regrets not being able to
-    attend)
+-   [SérgioCastro](/S%C3%A9rgioCastro)
 
 -   [AnnCopestake](AnnCopestake)
 
 -   [PeterCorbett](/PeterCorbett)
 
--   [FranciscoCosta](FranciscoCosta) (not going)
+-   [FranciscoCosta](FranciscoCosta)
 
--   [JoshuaCrowgey](JoshuaCrowgey) (June 25-29)
+-   [JoshuaCrowgey](JoshuaCrowgey)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
 -   [ScottDrellishak](ScottDrellishak)
 
--   [RebeccaDridan](RebeccaDridan) (June 25-29)
+-   [RebeccaDridan](RebeccaDridan)
 
--   [LivEllingsen](/LivEllingsen) (keeping the kid company at home)
+-   [LivEllingsen](/LivEllingsen)
 
 -   [VaughanEveleigh](/VaughanEveleigh)
 
--   [DanFlickinger](DanFlickinger) (June 25-29)
+-   [DanFlickinger](DanFlickinger)
 
--   [LeaFrermann](/LeaFrermann) (June 25-29)
+-   [LeaFrermann](/LeaFrermann)
 
--   [AntskeFokkens](AntskeFokkens) (June 25-29)
+-   [AntskeFokkens](AntskeFokkens)
 
 -   [SanaeFujita](/SanaeFujita)
 
 -   [JeffGood](JeffGood)
 
--   [MichaelGoodman](MichaelGoodman) (June 25-29)
+-   [MichaelGoodman](MichaelGoodman)
 
--   [VaryaGracheva](VaryaGracheva) (June 25-28 tentatively)
+-   [VaryaGracheva](VaryaGracheva)
 
 -   [ChikaraHashimoto](ChikaraHashimoto)
 
--   [PetterHaugereid](PetterHaugereid) (June 25-29)
+-   [PetterHaugereid](PetterHaugereid)
 
--   [LarsHellan](/LarsHellan) (regrets not coming)
+-   [LarsHellan](/LarsHellan)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
@@ -86,9 +84,9 @@ asterisk), so as to not interfere with access control.
 
 -   [BerndKiefer](BerndKiefer)
 
--   [JongBokKim](JongBokKim) (Probably, June 25-29)
+-   [JongBokKim](JongBokKim)
 
--   [PrescottKlassen](/PrescottKlassen) (June 25-29)
+-   [PrescottKlassen](/PrescottKlassen)
 
 -   [TinaKluewer](/TinaKluewer)
 
@@ -96,8 +94,7 @@ asterisk), so as to not interfere with access control.
 
 -   [AlexanderKoller](AlexanderKoller)
 
--   [ValiaKordoni](ValiaKordoni) (probably June 25-26; I will afterwards
-    be at METAFORUM in Budapest)
+-   [ValiaKordoni](ValiaKordoni)
 
 -   [AlexLascarides](AlexLascarides)
 
@@ -107,12 +104,11 @@ asterisk), so as to not interfere with access control.
 
 -   [ElisabethLien](/ElisabethLien)
 
--   [JanToreLonning](/JanToreLonning) (regrettably not, this year)
+-   [JanToreLonning](/JanToreLonning)
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [MontserratMarimon](/MontserratMarimon) (expects to attend June
-    25-28)
+-   [MontserratMarimon](/MontserratMarimon)
 
 -   [DavidMartinez](/DavidMartinez)
 
@@ -124,18 +120,17 @@ asterisk), so as to not interfere with access control.
 
 -   [JeremyNicholson](/JeremyNicholson)
 
--   [StephanOepen](StephanOepen) (June 25-29; allergic to all kinds of
-    seafood)
+-   [StephanOepen](StephanOepen)
 
--   [PetyaOsenova](PetyaOsenova) (regrets)
+-   [PetyaOsenova](PetyaOsenova)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
 -   [PatriziaPaggio](/PatriziaPaggio)
 
--   [WoodleyPackard](/WoodleyPackard) (planning to attend June 25-29)
+-   [WoodleyPackard](/WoodleyPackard)
 
--   [LauriePoulson](LauriePoulson) (June 25-29)
+-   [LauriePoulson](LauriePoulson)
 
 -   [CjRupp](/CjRupp)
 
@@ -143,35 +138,35 @@ asterisk), so as to not interfere with access control.
 
 -   [SafiyyahSaleem](/SafiyyahSaleem)
 
--   [UlrichSchaefer](UlrichSchaefer) (regrets)
+-   [UlrichSchaefer](UlrichSchaefer)
 
 -   [AdvaithSiddharthan](/AdvaithSiddharthan)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
--   [JoaoSilva](JoaoSilva) (June 25-27)
+-   [JoaoSilva](JoaoSilva)
 
--   [KirilSimov](/KirilSimov) (regrets)
+-   [KirilSimov](/KirilSimov)
 
--   [IlianaSimova](/IlianaSimova) (June 25-29)
+-   [IlianaSimova](/IlianaSimova)
 
--   [GlennSlayden](GlennSlayden) (June 25-29)
+-   [GlennSlayden](GlennSlayden)
 
 -   [SaraStymne](SaraStymne)
 
--   [SanghounSong](SanghounSong) (June 25-29)
+-   [SanghounSong](SanghounSong)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
 -   [TakaakiTanaka](/TakaakiTanaka)
 
--   [JesseTseng](JesseTseng) (sadly unable)
+-   [JesseTseng](JesseTseng)
 
 -   [JunichiTsujii](/JunichiTsujii)
 
 -   [HansUszkoreit](HansUszkoreit)
 
--   [ErikVelldal](ErikVelldal) (not able to attend)
+-   [ErikVelldal](ErikVelldal)
 
 -   [AlineVillavicencio](/AlineVillavicencio)
 
@@ -179,7 +174,7 @@ asterisk), so as to not interfere with access control.
 
 -   [RuiWang](/RuiWang)
 
--   [DavidWax](/DavidWax) (June 25-29)
+-   [DavidWax](/DavidWax)
 
 -   [DominikusWetzel](DominikusWetzel)
 
@@ -189,8 +184,8 @@ asterisk), so as to not interfere with access control.
 
 -   [FeiyuXu](FeiyuXu)
 
--   [GisleYtrestol](/GisleYtrestol) (no-show)
+-   [GisleYtrestol](/GisleYtrestol)
 
--   [JustinChunleiYang](JustinChunleiYang) (June 25-29)
+-   [JustinChunleiYang](JustinChunleiYang)
 
--   [YiZhang](YiZhang) (June 25-29)
+-   [YiZhang](YiZhang)
