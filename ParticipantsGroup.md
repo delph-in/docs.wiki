@@ -46,8 +46,6 @@ asterisk), so as to not interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ScottDrellishak](ScottDrellishak)
-
 -   [RebeccaDridan](RebeccaDridan)
 
 -   [LivEllingsen](/LivEllingsen)
