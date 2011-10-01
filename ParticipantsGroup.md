@@ -56,8 +56,6 @@ asterisk), so as to not interfere with access control.
 
 -   [VaryaGracheva](VaryaGracheva)
 
--   [ChikaraHashimoto](ChikaraHashimoto)
-
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
