@@ -33,11 +33,38 @@ use the remote install to confirm any errors produced by the tests.
 All the web tests are located in a single module
 gmcs/web\_tests/testWeb.py. There are two ways to add a new web test:
 
+1\. Using the \[<http://seleniumhq.org/projects/ide/> Selenium IDE
+Plugin\]: The Selenium Plugin allows for the fast creation of a Web Test
+although it will often require some editing by hand. For information to
+creating a test in the IDE please check out the
+\[<http://seleniumhq.org/projects/ide/plugins.html> documentation\].
+After a test is created you can choose to export the test as "Python 2
+(Web Driver)". The test can then be added to testWeb.py by a
+"web-test-add" (short form "wa") call:
+
+    python matrix.py web-test-add [Exported File]
+
+If the test doesn't run correctly after being exported then it will
+probably require a little editing.
+
+2\. Create a new test Class by hand: Tests can be created directly in
+the gmcs/web\_test/testWeb.py module. Just create a new class using any
+of the existing tests as a template. Some tips for creating using
+\[<http://pypi.python.org/pypi/selenium> Selenium
+[WebDriver](/WebDriver)\]:
+
+\*driver.get(web\_address) is used to load a web page, it works best
+when using the complete address. \*
+
 # Maintaining Web Tests
 
 [Anchor(maintain)](/Anchor%28maintain%29)
 
-Occasionally something on the web page may change
+Occasionally something on the web page may change where the page is
+working correctly, but the test is still failing. If possible see if the
+test can be edited by hand to correctly find and interact with the page
+correctly. Especially if the issue involves not correctly finding one of
+the elements. See Adding Web Tests above.
 
 # Removing Web Tests
 
