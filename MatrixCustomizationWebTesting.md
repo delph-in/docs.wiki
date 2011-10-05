@@ -47,14 +47,28 @@ After a test is created you can choose to export the test as "Python 2
 If the test doesn't run correctly after being exported then it will
 probably require a little editing.
 
-2\. Create a new test Class by hand: Tests can be created directly in
+2\. Create or edit a web test Class: Tests can be created directly in
 the gmcs/web\_test/testWeb.py module. Just create a new class using any
-of the existing tests as a template. Some tips for creating using
-\[<http://pypi.python.org/pypi/selenium> Selenium
-[WebDriver](/WebDriver)\]:
+of the existing tests as a template.
 
-\*driver.get(web\_address) is used to load a web page, it works best
-when using the complete address. \*
+Some tips for creating using \[<http://pypi.python.org/pypi/selenium>
+Selenium [WebDriver](/WebDriver)\]: \*driver.get(web\_address) is used
+to load a web page, it works best when using the complete address.
+\*driver.find\_element\_by\_css\_selector is often the fastest and
+easiest way to find an element on a given page. For more info on
+\[<http://www.w3.org/TR/CSS2/selector.html> CSS Selector\]. If other
+methods are having trouble locating an element consider changing it to
+find\_element\_by\_css\_selector. \*The two main methods for interacting
+with elements is .click() and .send\_keys(String). \*When sending a file
+name to an Input File element, it requires an absolute path. To change
+the relative path from matrix root, consider
+.send\_keys(os.path.abspath("./gmcs/web\_tests/web\_choices/\[choices.txt\]"))
+\*.click() can be used to bring an element into focus. \*.click() on a
+option element will select it. \*One known
+\[<http://code.google.com/p/selenium/issues/detail?id=2301> bug\] with
+CSS Selector is that commas can cause issues. Try matching attributes
+with '^=', '$=', or '\*=' to match the start, end, or substring of the
+attribute accordingly.
 
 # Maintaining Web Tests
 
