@@ -3,8 +3,7 @@ indicate the structure of a document. For the next generation of
 structured text, see
 [ReStructuredText](http://moinmoin.wikiwikiweb.de/ReStructuredText "MoinMoin")
 and
-\[<http://dev.zope.org/Members/jim/StructuredTextWiki/StructuredTextNG>
-here\].
+[here](http://dev.zope.org/Members/jim/StructuredTextWiki/StructuredTextNG).
 
 A structured string consists of a sequence of paragraphs separated by
 one or more blank lines. Each paragraph has a level which is defined as
