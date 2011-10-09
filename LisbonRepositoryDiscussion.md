@@ -9,7 +9,7 @@ Scribe: [UlrichSchaefer](UlrichSchaefer)
 
 Stephan introduces motivation for the discussion.
 
--   \[<http://www.delph-in.net> DELPH-IN\] is a community effort
+-   [DELPH-IN](http://www.delph-in.net) is a community effort
 
 -   central is the common repository
 
@@ -17,36 +17,35 @@ Stephan introduces motivation for the discussion.
     experiences
 
 -   external goal: increase visibility, marketing; this is closely
-    related to Discussion IV:
-    \[wiki:[LisbonVisibilityDiscussion](LisbonVisibilityDiscussion)
-    Visibility\] in the afternoon
+    related to Discussion IV: [Visibility](LisbonVisibilityDiscussion)
+    in the afternoon
 
     -   attract new contributors and funding
     -   give the consortium a visible platform with a name
 
-Start with what's on the current webpage on
-\[<http://www.delph-in.net/index.php?page=3> Systems & Grammars\]
+Start with what's on the current webpage on [Systems &
+Grammars](http://www.delph-in.net/index.php?page=3)
 
 -   Core components
-    -   \[<http://www.delph-in.net/lkb/> LKB\]: development environment
+    -   [LKB](http://www.delph-in.net/lkb/): development environment
 
-    -   \[<http://www.delph-in.net/pet/> PET\]: fast parser
+    -   [PET](http://www.delph-in.net/pet/): fast parser
 
-    -   \[<http://www.delph-in.net/itsdb/> \[incr tsdb()\]\]: evaluation
+    -   [\[incr tsdb()](http://www.delph-in.net/itsdb/)\]: evaluation
         and benchmarking tool for both
 
 -   Lingware
-    -   \[<http://www.delph-in.net/matrix> Matrix\] : starter kit for
-        new grammars / bottom-up crosslingual
+    -   [Matrix](http://www.delph-in.net/matrix) : starter kit for new
+        grammars / bottom-up crosslingual
 
-    -   \[<http://www.delph-in.net/erg> ERG\] : English Resource Grammar
+    -   [ERG](http://www.delph-in.net/erg) : English Resource Grammar
 
-    -   \[<http://www.delph-in.net/jacy> Jacy\] : Japanese Grammar
+    -   [Jacy](http://www.delph-in.net/jacy) : Japanese Grammar
 
-    -   \[<http://www.delph-in.net/mgrg> Modern Greek\]
+    -   [Modern Greek](http://www.delph-in.net/mgrg)
 
-    -   \[<http://www.ling.hf.ntnu.no/forskning/norsource>
-        [NorSource](/NorSource)\] : Norwegian Grammar
+    -   [NorSource](http://www.ling.hf.ntnu.no/forskning/norsource) :
+        Norwegian Grammar
 
     -   German grammar to be available as open source in 2006 (already
         available for DELPH-IN members now)
@@ -54,10 +53,10 @@ Start with what's on the current webpage on
     -   plus more candidates: Korean, French, Spanish, Catalan, ... ?
 
 -   Architecture, language technology
-    -   \[<http://www.delph-in.net/heartofgold> Heart of Gold\] :
-        framework for hybrid processing applications
+    -   [Heart of Gold](http://www.delph-in.net/heartofgold) : framework
+        for hybrid processing applications
 
--   Treebanks: \[<http://redwoods.stanford.edu> Redwoods\], Eiche, Tiger
+-   Treebanks: [Redwoods](http://redwoods.stanford.edu), Eiche, Tiger
     700, ...
 
 Questions
@@ -87,17 +86,16 @@ Questions
             -   machine translation (transfer) support
 
             -   documentation is distributed, partly hard to find, e.g.
-                \[<http://www.project-deepthought.net>
-                [DeepThought](/DeepThought)\] deliverables
+                [DeepThought](http://www.project-deepthought.net)
+                deliverables
 
-                -   see also follow-up Discussion II:
-                    \[wiki:[LisbonDocumentationDiscussion](LisbonDocumentationDiscussion)
-                    Strategies for documentation of grammars and tools\]
+                -   see also follow-up Discussion II: [Strategies for
+                    documentation of grammars and
+                    tools](LisbonDocumentationDiscussion)
 
-            -   quality assurance; see also Discussion V:
-                \[wiki:[LisbonTestingDiscussion](LisbonTestingDiscussion)
-                Developing a distributed means of testing LKB updates\]
-                on Friday
+            -   quality assurance; see also Discussion V: [Developing a
+                distributed means of testing LKB
+                updates](LisbonTestingDiscussion) on Friday
 
             -   ways of obtaining DELPH-IN components
                 -   release vs. full CVS access (development tracking)
@@ -127,6 +125,5 @@ Questions
         -   funding agencies/companies (e.g. visibility of already
             funded projects to potential funders)
 
-    -   licensing: see Discussion VI:
-        \[wiki:[LisbonLicensingDiscussion](LisbonLicensingDiscussion)
-        Developing a standard DELPH-IN open source license\] on Friday
+    -   licensing: see Discussion VI: [Developing a standard DELPH-IN
+        open source license](LisbonLicensingDiscussion) on Friday
