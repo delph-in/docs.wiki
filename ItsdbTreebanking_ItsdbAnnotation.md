@@ -1,14 +1,14 @@
 # Annotation
 
-This page describes how to treebank with [itsdb](/itsdb)
-([ItsdbTop](ItsdbTop)), as well as how to normalize the annotated
-profile.
+This page describes how to treebank with [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) ([ItsdbTop](ItsdbTop)), as well
+as how to normalize the annotated profile.
 
-[itsdb](/itsdb) supports Redwoods-style treebanking, from the *Trees*
-menu. It has been used to produce the Redwoods
-([RedwoodsTop](RedwoodsTop)) and Hinoki treebanks. You can annotate a
-corpus; update an annotated corpus to a new grammar; and train
-statistical models on the treebanked corpora.
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) supports Redwoods-style
+treebanking, from the *Trees* menu. It has been used to produce the
+Redwoods ([RedwoodsTop](RedwoodsTop)) and Hinoki treebanks. You can
+annotate a corpus; update an annotated corpus to a new grammar; and
+train statistical models on the treebanked corpora.
 
 Normally only active and deduced discriminants are written out. You can
 write out all discriminants by setting
@@ -53,14 +53,15 @@ The dependencies are color coded:
 ### Updating from an old grammar
 
 When updating from gold to new, the first step is to identify the gold
-profile as gold by middle-clicking on it in the [itsdb](/itsdb) window
-(turning that line to gold color; if you don't have a middle button,
-click on Compare--Source Database to choose the gold profile), and to
-identify the new profile as the one to be updated, by left-clicking on
-it (turning that line's color to blue). Then in that window, click on
-Trees--Update, which will launch the automatic updating stage, which
-should take a while, but probably less than an hour for this profile.
-Alternatively you can use the 'redwoods' export script to achieve this.
+profile as gold by middle-clicking on it in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) window (turning that line to
+gold color; if you don't have a middle button, click on Compare--Source
+Database to choose the gold profile), and to identify the new profile as
+the one to be updated, by left-clicking on it (turning that line's color
+to blue). Then in that window, click on Trees--Update, which will launch
+the automatic updating stage, which should take a while, but probably
+less than an hour for this profile. Alternatively you can use the
+'redwoods' export script to achieve this.
 
 Once this is done, you can click on Trees--Summarize--Annotations to get
 a table which will show how many of your items were fully disambiguated
