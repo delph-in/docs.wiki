@@ -5,8 +5,7 @@
 Moderator: [HansUszoreit](/HansUszoreit) Scribe:
 [ValiaKordoni](ValiaKordoni)
 
-\[<http://www.coli.uni-saarland.de/~kordoni/DELPH-IN-BERLIN.ppt>
-slides\]
+[slides](http://www.coli.uni-saarland.de/~kordoni/DELPH-IN-BERLIN.ppt)
 
 Shared tasks and resources:
 
