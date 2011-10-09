@@ -113,11 +113,11 @@ space-delimited sequence of values, bracketed by \[ and \], for example
 
 This is a minimal set of changes that allows lui to display Japanese
 characters. It assumes that x has the sazanami fonts available
-\[<http://sourceforge.jp/projects/efont/files/>\]. If you don't then
-either (i) install them or (ii) find another font and use that instead.
-You can check what fonts you have with xlsfonts. To find those that can
-display Japanese you can do xlsfonts \*jis\*, although lui actually uses
-the **iso10646-1** encoding.
+<http://sourceforge.jp/projects/efont/files/>. If you don't then either
+(i) install them or (ii) find another font and use that instead. You can
+check what fonts you have with xlsfonts. To find those that can display
+Japanese you can do xlsfonts \*jis\*, although lui actually uses the
+**iso10646-1** encoding.
 
 Note that the multi-byte display still isn't super beautiful, blame it
 on X.
