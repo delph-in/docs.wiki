@@ -84,11 +84,10 @@ Leaders are asked to circulate info about hardware/software requirements
 in advance (this may just take the form of an appropriate link below).
 Participants may wish to sign up with leaders in advance of Fefor.
 
--   HoG: [UlrichSchaefer](UlrichSchaefer) (cf.
-    \[<http://heartofgold.dfki.de/doc/heartofgolddoc.pdf> Heart of Gold
-    documentation\])
+-   HoG: [UlrichSchaefer](UlrichSchaefer) (cf. [Heart of Gold
+    documentation](http://heartofgold.dfki.de/doc/heartofgolddoc.pdf))
 
--   \[incr tsdb()\]: [StephanOepen](StephanOepen) (see
-    \[wiki:[ItsdbTop](ItsdbTop) On-Line Documentation\])
+-   \[incr tsdb()\]: [StephanOepen](StephanOepen) (see [On-Line
+    Documentation](ItsdbTop))
 
 -   LexDB: [BenWaldron](BenWaldron)
