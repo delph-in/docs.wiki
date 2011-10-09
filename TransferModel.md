@@ -7,16 +7,30 @@ and [RedwoodsTop](RedwoodsTop). The second part shows
 [ErikVelldal](ErikVelldal)'s procedure for creating an MRS trigram
 model.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Objective](#Objective)
+2.  [Preliminaries](#Preliminaries)
+3.  [Exporting MRS triples from
+    Logon](#Exporting_MRS_triples_from_Logon)
+    1.  [Creating the profiles](#Creating_the_profiles)
+    2.  [Exporting triples from the
+        profiles](#Exporting_triples_from_the_profiles)
+4.  [Creating the transfer model](#Creating_the_transfer_model)
+    1.  [Remove formatting](#Remove_formatting)
+    2.  [Produce context cues](#Produce_context_cues)
+    3.  [Extract the vocabulary](#Extract_the_vocabulary)
+    4.  [Train the model](#Train_the_model)
+5.  [Loading the transfer model](#Loading_the_transfer_model)
 
 # Preliminaries
 
 The procedure requires three tools:
 
--   The CMU Toolkit (\[<http://mi.eng.cam.ac.uk/~prc14/toolkit.html>\]),
+-   The CMU Toolkit (<http://mi.eng.cam.ac.uk/~prc14/toolkit.html>),
 
 -   SMT [QuickRun](/QuickRun)
-    (\[<http://ufal.ms.mff.cuni.cz/~curin/SMT_QuickRun/>\]), and
+    (<http://ufal.ms.mff.cuni.cz/~curin/SMT_QuickRun/>), and
 
 -   [DelphinTools](DelphinTools).
 
