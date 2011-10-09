@@ -5,8 +5,8 @@
 -   **\[incr tsdb()\]**: Compentence and Performance Profiler - test and
     evaluation environment
 
--   **DELPH-IN**: \[<http://www.delph-in.net> Deep Linguistic Processing
-    with HPSG Initiative\]
+-   **DELPH-IN**: [Deep Linguistic Processing with HPSG
+    Initiative](http://www.delph-in.net)
 
 -   **ERG**: English Resource Grammar - broad-coverage grammar of
     English
