@@ -38,41 +38,41 @@ their needs and solutions (maybe even with a slide). The slot partly
 overlaps with the chart mapping tutorial by Peter Adolphs and the
 robustness techniques tutorial by Yi Zhang. Moreover, I will present
 some of the efforts conducted at our site in my presentation on
-\[<http://hylap.dfki.de> HyLaP\].
+[HyLaP](http://hylap.dfki.de).
 
 # Notes
 
 -   processing PDF
-    -   Ulrich: Using \[<http://incubator.apache.org/pdfbox/> Apache
-        PDFBox\] in \[<http://hylap.dfki.de/> HyLaP\] and
-        \[<http://take.dfki.de/> TAKE\]. It is possible to retrieve
-        layout information with PDFBox.
+    -   Ulrich: Using [Apache
+        PDFBox](http://incubator.apache.org/pdfbox/) in
+        [HyLaP](http://hylap.dfki.de/) and [TAKE](http://take.dfki.de/).
+        It is possible to retrieve layout information with PDFBox.
 
-    -   Francis: There is a pipeline developed within the
-        \[<http://www.kyoto-project.eu/> KYOTO Project\] for converting
-        PDF into
-        \[<http://xmlgroup.iit.cnr.it/kyoto/index.php?option=com_content&view=article&id=141&Itemid=130>
-        KAF (KYOTO Annotation Format)\], based on
-        \[<http://poppler.freedesktop.org/> Poppler\], which returned in
-        general the best results. Sharing welcome.
+    -   Francis: There is a pipeline developed within the [KYOTO
+        Project](http://www.kyoto-project.eu/) for converting PDF into
+        [KAF (KYOTO Annotation
+        Format)](http://xmlgroup.iit.cnr.it/kyoto/index.php?option=com_content&view=article&id=141&Itemid=130),
+        based on [Poppler](http://poppler.freedesktop.org/), which
+        returned in general the best results. Sharing welcome.
 
     -   Mike: Good experience with
-        \[<http://www.unixuser.org/~euske/python/pdfminer/index.html>
-        PDFMiner\]. Good unicode support. Turned out to be useful to use
-        font family for identifying consequent text blocks and font
-        sizes for identifying further logical text structure (like
-        headings, text body, captions, etc.).
+        [PDFMiner](http://www.unixuser.org/~euske/python/pdfminer/index.html).
+        Good unicode support. Turned out to be useful to use font family
+        for identifying consequent text blocks and font sizes for
+        identifying further logical text structure (like headings, text
+        body, captions, etc.).
 -   sentence splitting
     -   Gisle:
-        -   tried tokenizer from \[<http://www.nltk.org/> NLTK\] but
+        -   tried tokenizer from [NLTK](http://www.nltk.org/) but
             results were not good enough
 
-        -   now using \[<http://www.cis.uni-muenchen.de/%7Ewastl/misc/>
-            tokenizer\] by Sebastian Nagel from CIS München, which is
-            also open to adaptation to other languages
+        -   now using
+            [tokenizer](http://www.cis.uni-muenchen.de/%7Ewastl/misc/)
+            by Sebastian Nagel from CIS München, which is also open to
+            adaptation to other languages
 
-    -   Ulrich: using JTok by Jörg Steffen (DFKI); it is part of
-        \[<http://heartofgold.dfki.de/> Heart of Gold\]. Can be adapted.
+    -   Ulrich: using JTok by Jörg Steffen (DFKI); it is part of [Heart
+        of Gold](http://heartofgold.dfki.de/). Can be adapted.
 -   divide-and-conquer approaches:
     -   Dan: Gertjan van Noord in Alpino uses divide-and-conquer
         strategy, with home-grown machinery, with good success. He is
@@ -104,15 +104,15 @@ some of the efforts conducted at our site in my presentation on
         between different sources. Definitely, they should be part of
         the grammar.
 
-    -   Ulrich: using \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\]
-        so far for finding references in the text. Problem: the output
-        of \[<http://aye.comp.nus.edu.sg/parsCit/> parsCit\] seems to
-        contain only a generated reference string that often doesn't
-        match the original reference string.
+    -   Ulrich: using [parsCit](http://aye.comp.nus.edu.sg/parsCit/) so
+        far for finding references in the text. Problem: the output of
+        [parsCit](http://aye.comp.nus.edu.sg/parsCit/) seems to contain
+        only a generated reference string that often doesn't match the
+        original reference string.
 
     -   Richard (answering Dan): in
-        \[<http://www.cl.cam.ac.uk/research/nl/sciborg/www/>
-        [SciBorg](/SciBorg)\], references and citations were ignored.
+        [SciBorg](http://www.cl.cam.ac.uk/research/nl/sciborg/www/),
+        references and citations were ignored.
 -   coreference resolution
     -   Problem: loosing a lot of sentence where pronouns are used to
         refer back to some entity mentioned before. Relevant to all
@@ -122,14 +122,13 @@ some of the efforts conducted at our site in my presentation on
         resolution
 
     -   Dan: Ann has been experimenting with semantics-based anaphoric
-        binding in \[<http://www.cl.cam.ac.uk/research/nl/sciborg/www/>
-        [SciBorg](/SciBorg)\]. Supposed to be ready in a couple of
-        months.
+        binding in
+        [SciBorg](http://www.cl.cam.ac.uk/research/nl/sciborg/www/).
+        Supposed to be ready in a couple of months.
 
     -   Stephan: doctoral fellow in Oslo (Gordana Ilić Holen) will look
         into coreference resolution soon. She considers building on the
-        \[<http://www.sfs.uni-tuebingen.de/~versley/BART/> BART\]
-        toolkit.
+        [BART](http://www.sfs.uni-tuebingen.de/~versley/BART/) toolkit.
 
     -   Bart: Charniak told him that the BART toolkit didn't return good
         results for pronoun resolution. Bart also pointed out it's not
@@ -143,12 +142,11 @@ some of the efforts conducted at our site in my presentation on
 -   word-sense disambiguation
     -   Francis: disambuation of [WordNet](/WordNet) senses:
 
-        -   \[<http://www.d.umn.edu/~tpederse/similarity.html>
-            [WordNet](/WordNet)::Similarity\] by
-            \[<http://www.d.umn.edu/~tpederse/> Ted Pedersen\]
+        -   [WordNet::Similarity](http://www.d.umn.edu/~tpederse/similarity.html)
+            by [Ted Pedersen](http://www.d.umn.edu/~tpederse/)
 
-        -   \[<http://ixa2.si.ehu.es/ukb/> UKB: Graph Based Word Sense
-            Disambiguation and Similarity\], written in C, GPL
+        -   [UKB: Graph Based Word Sense Disambiguation and
+            Similarity](http://ixa2.si.ehu.es/ukb/), written in C, GPL
 
         -   Francis himself plans to do something in the KYOTO project
             on disambiguation of [WordNet](/WordNet) senses, based on
