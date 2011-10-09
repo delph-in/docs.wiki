@@ -122,7 +122,7 @@ help pages:
 
 -   [HelpOnMacros](/HelpOnMacros)
 
--   \["HelpOnMacros/Include"\]
+-   [HelpOnMacros/Include](/HelpOnMacros/Include)
 
 -   [HelpOnMacros/MailTo](/HelpOnMacros/MailTo)
 
@@ -142,12 +142,11 @@ help pages:
 
 -   [HelpOnSlideShows](/HelpOnSlideShows)
 
--   \["HelpOnSlideShows/000 Introduction"\]
+-   [HelpOnSlideShows/000\_Introduction](/HelpOnSlideShows/000_Introduction)
 
--   \["HelpOnSlideShows/100 Creating the slides"\]
+-   [HelpOnSlideShows/100\_Creating\_the\_slides](/HelpOnSlideShows/100_Creating_the_slides)
 
--   \["HelpOnSlideShows/900 Last but not least: Running your
-    presentation."\]
+-   [HelpOnSlideShows/900\_Last\_but\_not\_least:\_Running\_your\_presentation.](/HelpOnSlideShows/900_Last_but_not_least%3A_Running_your_presentation.)
 
 -   [HelpOnSmileys](/HelpOnSmileys)
 
@@ -171,37 +170,37 @@ Wiki Course:
 
 -   [WikiCourse/BasicIntroduction](/WikiCourse/BasicIntroduction)
 
--   \["WikiCourse/BasicIntroduction/000 What is a Wiki?"\]
+-   [WikiCourse/BasicIntroduction/000\_What\_is\_a\_Wiki?](/WikiCourse/BasicIntroduction/000_What_is_a_Wiki%3F)
 
--   \["WikiCourse/BasicIntroduction/050 First Steps"\]
+-   [WikiCourse/BasicIntroduction/050\_First\_Steps](/WikiCourse/BasicIntroduction/050_First_Steps)
 
--   \["WikiCourse/BasicIntroduction/060 How do I navigate?"\]
+-   [WikiCourse/BasicIntroduction/060\_How\_do\_I\_navigate?](/WikiCourse/BasicIntroduction/060_How_do_I_navigate%3F)
 
--   \["WikiCourse/BasicIntroduction/090 The Editor"\]
+-   [WikiCourse/BasicIntroduction/090\_The\_Editor](/WikiCourse/BasicIntroduction/090_The_Editor)
 
--   \["WikiCourse/BasicIntroduction/091 Tips on the Editor"\]
+-   [WikiCourse/BasicIntroduction/091\_Tips\_on\_the\_Editor](/WikiCourse/BasicIntroduction/091_Tips_on_the_Editor)
 
--   \["WikiCourse/BasicIntroduction/100 Text markup"\]
+-   [WikiCourse/BasicIntroduction/100\_Text\_markup](/WikiCourse/BasicIntroduction/100_Text_markup)
 
--   \["WikiCourse/BasicIntroduction/110 Headlines and Paragraphs"\]
+-   [WikiCourse/BasicIntroduction/110\_Headlines\_and\_Paragraphs](/WikiCourse/BasicIntroduction/110_Headlines_and_Paragraphs)
 
--   \["WikiCourse/BasicIntroduction/130 Lists"\]
+-   [WikiCourse/BasicIntroduction/130\_Lists](/WikiCourse/BasicIntroduction/130_Lists)
 
--   \["WikiCourse/BasicIntroduction/150 Tables"\]
+-   [WikiCourse/BasicIntroduction/150\_Tables](/WikiCourse/BasicIntroduction/150_Tables)
 
--   \["WikiCourse/BasicIntroduction/180 Macros"\]
+-   [WikiCourse/BasicIntroduction/180\_Macros](/WikiCourse/BasicIntroduction/180_Macros)
 
--   \["WikiCourse/BasicIntroduction/191 Creating new Pages"\]
+-   [WikiCourse/BasicIntroduction/191\_Creating\_new\_Pages](/WikiCourse/BasicIntroduction/191_Creating_new_Pages)
 
--   \["WikiCourse/BasicIntroduction/195 Actions"\]
+-   [WikiCourse/BasicIntroduction/195\_Actions](/WikiCourse/BasicIntroduction/195_Actions)
 
--   \["WikiCourse/BasicIntroduction/200 Wikiquette"\]
+-   [WikiCourse/BasicIntroduction/200\_Wikiquette](/WikiCourse/BasicIntroduction/200_Wikiquette)
 
--   \["WikiCourse/BasicIntroduction/210 Organisation and Structure"\]
+-   [WikiCourse/BasicIntroduction/210\_Organisation\_and\_Structure](/WikiCourse/BasicIntroduction/210_Organisation_and_Structure)
 
--   \["WikiCourse/BasicIntroduction/900 Exercises"\]
+-   [WikiCourse/BasicIntroduction/900\_Exercises](/WikiCourse/BasicIntroduction/900_Exercises)
 
--   \["[WikiCourse/BasicIntroductionHandOut](/WikiCourse/BasicIntroductionHandOut)"\]
+-   [WikiCourse/BasicIntroductionHandOut](/WikiCourse/BasicIntroductionHandOut)
 
 categories:
 
