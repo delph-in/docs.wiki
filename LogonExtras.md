@@ -34,13 +34,12 @@ core developers team have been imported into the SVN repository. Please
 contact Stephan Oepen (oe *at* ifi.uio.no) for all questions relating to
 SVN user accounts and access rights.
 
-Due to what appears to be a quirk in how SVN handles
-\[<http://subversion.tigris.org/issues/show_bug.cgi?id=2712>
-mixed-access repositories\] (i.e. repositories where some content is
-available to anonymous users, while other parts require user
-authentication), LOGON co-developers with SVN user accounts should
-connect through a different URL, viz. http://logon.emmtee.net/, for
-example:
+Due to what appears to be a quirk in how SVN handles [mixed-access
+repositories](http://subversion.tigris.org/issues/show_bug.cgi?id=2712)
+(i.e. repositories where some content is available to anonymous users,
+while other parts require user authentication), LOGON co-developers with
+SVN user accounts should connect through a different URL, viz.
+http://logon.emmtee.net/, for example:
 
       svn checkout http://logon.emmtee.net/tags/barcelona logon
 
@@ -73,20 +72,19 @@ local copy to another release, for example updating from the frozen
 The core directory lingo/redwoods/ contains the environment for
 semi-automated parse selection (and, at least in principle, realization
 ranking and MRS re-ranking) experiments, using treebanked versions of
-the LOGON tourism and the \[<http://www.delph-in.net/wescience>
-[WeScience](WeScience)\] corpora. In the *core* installation, this
-directory only contains the scripts and various configuration files for
-such experimentation, but not the treebanks or corresponding version of
-the ERG. To download the complete data, execute the following:
+the LOGON tourism and the [WeScience](http://www.delph-in.net/wescience)
+corpora. In the *core* installation, this directory only contains the
+scripts and various configuration files for such experimentation, but
+not the treebanks or corresponding version of the ERG. To download the
+complete data, execute the following:
 
       cd $LOGONROOT/lingo/redwoods
       svn switch $LOGONSVN/extras/barcelona/lingo/redwoods
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
-allow 'mixing and matching' across repositories). Please see the
-\[<http://svnbook.red-bean.com/> SVN documentation\] for further
-information.
+allow 'mixing and matching' across repositories). Please see the [SVN
+documentation](http://svnbook.red-bean.com/) for further information.
 
 # (2) Japanese Hinoki Treebanks (Public)
 
@@ -133,18 +131,19 @@ grammar in lingo/terg/):
 
 The LOGON tree includes so-called run-time binaries, precompiled
 executable versions of the main LOGON software (which comprises the LKB,
-[itsdb](/itsdb), and LOGON extensions). These run-time binaries are
-sufficient for grammar development (including transfer and realization),
-experimentation with the MT functionality, treebanking, web-accessible
-on-line demonstrations, and (we believe) MaxEnt experimentation.
-However, to make modifications to the Lisp (source) code of individual
-components or compile in additional software, a complete Common Lisp
-system is required. The LOGON tree is built using
-\[<http://www.franz.com/products/allegrocl/> Allegro Common Lisp\]
-(ACL), and this is the only Lisp compiler that supports the complete
-LOGON functionality (this is mainly due to some parts of the LOGON
-system making use of Lisp functionality that is not part of the ANSI
-Common-Lisp standard, i.e. is not portable across Lisp implementations).
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb), and LOGON extensions).
+These run-time binaries are sufficient for grammar development
+(including transfer and realization), experimentation with the MT
+functionality, treebanking, web-accessible on-line demonstrations, and
+(we believe) MaxEnt experimentation. However, to make modifications to
+the Lisp (source) code of individual components or compile in additional
+software, a complete Common Lisp system is required. The LOGON tree is
+built using [Allegro Common
+Lisp](http://www.franz.com/products/allegrocl/) (ACL), and this is the
+only Lisp compiler that supports the complete LOGON functionality (this
+is mainly due to some parts of the LOGON system making use of Lisp
+functionality that is not part of the ANSI Common-Lisp standard, i.e. is
+not portable across Lisp implementations).
 
 The directories franz/linux.x86.32/ and franz/linux.x86.64/ provide
 stubs for the site-specific installation of Allegro Common Lisp. The
@@ -178,13 +177,13 @@ messages):
 
 # (5) \[incr tsdb()\] Skeletons for Penn Treebank (Restricted)
 
-The [itsdb](/itsdb) system supports importing treebanks in PTB 'merged'
-format into skeletons. For the WSJ portion of the PTB, there exist two
-sets of skeletons: the first set is organized by PTB sections and called
-wsj00 to wsj24. The second set provides the same data, but broken up
-into smaller profiles, each of a maximum of 500 items; these skeletons
-are called wsj00a, wsj00b, and so forth. To install the WSJ skeleton
-add-on, use the following command:
+The [\[incr tsdb()\]](http://www.delph-in.net/itsdb) system supports
+importing treebanks in PTB 'merged' format into skeletons. For the WSJ
+portion of the PTB, there exist two sets of skeletons: the first set is
+organized by PTB sections and called wsj00 to wsj24. The second set
+provides the same data, but broken up into smaller profiles, each of a
+maximum of 500 items; these skeletons are called wsj00a, wsj00b, and so
+forth. To install the WSJ skeleton add-on, use the following command:
 
       cd $LOGONROOT/lingo/lkb/src/tsdb/skeletons/english/ptb
       svn switch $LOGONSVN/extras/trunk/lingo/lkb/src/tsdb/skeletons/english/ptb
