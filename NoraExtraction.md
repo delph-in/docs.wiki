@@ -4,67 +4,67 @@ Many packages exist for text extraction from PDF, some based on OCR-like
 techniques (primarily for scanned documents), others working as limited
 PDF interpreters, reading out a pure text stream from 'digitally born'
 documents. One of the more widely used packages appears to be Apache
-\[<http://incubator.apache.org/pdfbox/> PDFBox\], which we will evaluate
-as our baseline—parallel to much ongoing work in the international ACL
+[PDFBox](http://incubator.apache.org/pdfbox/), which we will evaluate as
+our baseline—parallel to much ongoing work in the international ACL
 community.
 
 ## Other tools
 
 Until the PDF/UA standard is approved, we should assess and consider
-other open-source tools, such as \[<http://pdftohtml.sourceforge.net/>
-PDFtoHTML\], \[<http://poppler.freedesktop.org/> Poppler\], and
-\[<http://www.unixuser.org/~euske/python/pdfminer/index.html>
-PDFMiner\]. For a smaller sample of NORA documents, it may also make
-sense to contrastively look at non-open tools like
-\[<http://a-pdf.com/text/index.htm> A-PDF Text Extractor\] and Adobe
-Acrobat. Some of these packages were briefly discussed at the 2009
-DELPH-IN Summit; please see the
-\[<http://wiki.delph-in.net/moin/BarcelonaPreprocessing> discussion
-notes\] for details.
+other open-source tools, such as
+[PDFtoHTML](http://pdftohtml.sourceforge.net/),
+[Poppler](http://poppler.freedesktop.org/), and
+[PDFMiner](http://www.unixuser.org/~euske/python/pdfminer/index.html).
+For a smaller sample of NORA documents, it may also make sense to
+contrastively look at non-open tools like [A-PDF Text
+Extractor](http://a-pdf.com/text/index.htm) and Adobe Acrobat. Some of
+these packages were briefly discussed at the 2009 DELPH-IN Summit;
+please see the [discussion
+notes](http://wiki.delph-in.net/moin/BarcelonaPreprocessing) for
+details.
 
 Summary of DELPH-IN's thoughts plus the ones of
 [TobiasLanghoff](/TobiasLanghoff) (to be expanded):
 
 -   Free software:
-    -   \[<http://incubator.apache.org/pdfbox/> Apache PDFBox\] - Java
-        (can retrieve layout information)
+    -   [Apache PDFBox](http://incubator.apache.org/pdfbox/) - Java (can
+        retrieve layout information)
 
-    -   \[<http://www.etymon.com/epub.html> PJX\] - Java (probably easy
-        to integrate with our code), GPL
+    -   [PJX](http://www.etymon.com/epub.html) - Java (probably easy to
+        integrate with our code), GPL
 
-    -   \[<http://sourceforge.net/projects/clown/> PDF Clown\] - Java,
-        GPL (doesn't support Unicode properly; plans to support
-        hyphenation in the future)
+    -   [PDF Clown](http://sourceforge.net/projects/clown/) - Java, GPL
+        (doesn't support Unicode properly; plans to support hyphenation
+        in the future)
 
-    -   \[<http://poppler.freedesktop.org/> Poppler\] - C, GPL
-        (Francis's favorite)
+    -   [Poppler](http://poppler.freedesktop.org/) - C, GPL (Francis's
+        favorite)
 
-    -   \[<http://www.unixuser.org/~euske/python/pdfminer/index.html>
-        PDFMiner\] - Python (Mike's favorite: "Good unicode support.
-        Turned out to be useful to use font family for identifying
-        consequent text blocks and font sizes for identifying further
-        logical text structure (like headings, text body, captions,
-        etc.)")
+    -   [PDFMiner](http://www.unixuser.org/~euske/python/pdfminer/index.html) -
+        Python (Mike's favorite: "Good unicode support. Turned out to be
+        useful to use font family for identifying consequent text blocks
+        and font sizes for identifying further logical text structure
+        (like headings, text body, captions, etc.)")
 
 -   Non-free:
-    -   \[<http://java-source.net/open-source/pdf-libraries/jpedal>
-        JPedal\] - Java (GPL but expensive)
+    -   [JPedal](http://java-source.net/open-source/pdf-libraries/jpedal) -
+        Java (GPL but expensive)
 
-    -   \[<http://a-pdf.com/text/index.htm> A-PDF Text Extractor\]
+    -   [A-PDF Text Extractor](http://a-pdf.com/text/index.htm)
         (freeware)
 
     -   Adobe Acrobat
 
-    -   \[<http://www.glyphandcog.com/XpdfText.html>\] Xpdf text is a
-        C++ library that extracts plain text from PDF files. (source
+    -   <http://www.glyphandcog.com/XpdfText.html> Xpdf text is a C++
+        library that extracts plain text from PDF files. (source
         licence)
 
--   \[<http://desktoppub.about.com/od/pdfextractionsofware/PDF_Extraction_Software.htm>
-    List of tools\]
+-   [List of
+    tools](http://desktoppub.about.com/od/pdfextractionsofware/PDF_Extraction_Software.htm)
 
--   \[<http://www.orbeon.com/ops/doc/processors-pdf-extraction> Orbeon\]
-    is an extractor that produces XML; could be nice either as a tool or
-    as a model for own possible structuring of the extracted text.
+-   [Orbeon](http://www.orbeon.com/ops/doc/processors-pdf-extraction) is
+    an extractor that produces XML; could be nice either as a tool or as
+    a model for own possible structuring of the extracted text.
 
 -- In order to easily integrate with our NORA Java API, we should
 probably primarily concentrate on Java libraries. In addition, the
