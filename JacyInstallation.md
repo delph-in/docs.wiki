@@ -1,16 +1,24 @@
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Setting up Jacy](#Setting_up_Jacy)
+    1.  [Using JACY with PET](#Using_JACY_with_PET)
+2.  [Using JACY with \[incr
+    tsdb()\]](#Using_JACY_with_.5Bincr_tsdb.28.29.5D)
+    1.  [Using JACY with itsdb and PET](#Using_JACY_with_itsdb_and_PET)
+3.  [Graphical User Interface](#Graphical_User_Interface)
+    1.  [LUI](#LUI)
+    2.  [CLIM](#CLIM)
 
 # Setting up Jacy
 
 Here are some incomplete and sometime out-of-date instructions on how to
-install and run \[wiki:[JacyTop](JacyTop) Jacy\]. First you must install
-the \[wiki:[LkbTop](LkbTop) LKB\] or \[wiki:[PetTop](PetTop) PET\]. Note
-that currently the automated installation
-([LkbInstallation](LkbInstallation)) with the option --jacy gives an old
-version of the grammar.
+install and run [Jacy](JacyTop). First you must install the
+[LKB](LkbTop) or [PET](PetTop). Note that currently the automated
+installation ([LkbInstallation](LkbInstallation)) with the option --jacy
+gives an old version of the grammar.
 
-If you want to use \[<http://chasen.naist.jp> [ChaSen](/ChaSen)\] for
-segementation and unknown word handling, then you must also install it.
+If you want to use [ChaSen](http://chasen.naist.jp) for segementation
+and unknown word handling, then you must also install it.
 
 Although the lkb will run standalone, there are problems with Japanese
 input. The recommended way to run it is from inside emacs, using the eli
@@ -48,7 +56,7 @@ If you have any questions, please write an email to: bond＠ieee.org.
 ## Using JACY with PET
 
 You need to segment the Japanese, for example by preprocessing with
-\[<http://chasen.naist.jp> [ChaSen](/ChaSen)\]:
+[ChaSen](http://chasen.naist.jp):
 
     > chasen -F"%m " | cheap ~/japanese/japanese.grm
 
@@ -156,15 +164,14 @@ output and produces default lexical types for unknown words.
 
 ## LUI
 
-The main graphical user interface with the LKB is now the
-\[wiki:[LkbLui](LkbLui) Linguistic User Interface (LUI)\].
-Unfortunately, the default setup does not display Japanese under Unix.
-There are two ways to fix things:
+The main graphical user interface with the LKB is now the [Linguistic
+User Interface (LUI)](LkbLui). Unfortunately, the default setup does not
+display Japanese under Unix. There are two ways to fix things:
 
-\* Install Pavel's Pangolui as an \[wiki:[LkbLui](LkbLui) Alternative
-Lui Implementation\] (recommended)
+\* Install Pavel's Pangolui as an [Alternative Lui
+Implementation](LkbLui) (recommended)
 
-\* Set up \[wiki:[LuiRc](LuiRc) .luirc\] to specify Japanese fonts
+\* Set up [.luirc](LuiRc) to specify Japanese fonts
 
 ## CLIM
 
