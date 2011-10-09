@@ -1,13 +1,13 @@
 # Overview
 
-The \[<http://www.delph-in.net> DELPH-IN\] Standing Committee proposes
-to hold its second internal working meeting, aiming to bring together
+The [DELPH-IN](http://www.delph-in.net) Standing Committee proposes to
+hold its second internal working meeting, aiming to bring together
 developers and active users of DELPH-IN resources to date. The meeting
-will be held prior to the \[<http://eamt.emmtee.net/> 11th Annual
-conference of the European Association for Machine Translation\] (EAMT)
-at \[<http://www.fefor.no/> Fefor Høifjellshotell\] in Norway.
-Participants will meet for five days, between Tuesday, June 12, and
-Saturday, June 17, 2006.
+will be held prior to the [11th Annual conference of the European
+Association for Machine Translation](http://eamt.emmtee.net/) (EAMT) at
+[Fefor Høifjellshotell](http://www.fefor.no/) in Norway. Participants
+will meet for five days, between Tuesday, June 12, and Saturday, June
+17, 2006.
 
 Based on earlier meeting participation and introspection about DELPH-IN
 distribution, the Standing Committee invites researchers from some
@@ -52,9 +52,9 @@ put together the programme for each of the sections:
 
 # Organizational
 
-The \[<http://www.fefor.no/> Fefor\] conference hotel is located in the
+The [Fefor](http://www.fefor.no/) conference hotel is located in the
 Norwegian Mountains about three hours north of Oslo. For travel to and
-from Oslo airport, please see the \[<http://eamt.emmtee.net> EAMT\]
+from Oslo airport, please see the [EAMT](http://eamt.emmtee.net)
 conference pages.
 
 We have obtained a preliminary group booking at Fefor at a discounted
@@ -87,10 +87,10 @@ departures.
     | 15-jun   | 11:05         | 13:59       |
 
 It should be possible to catch a train back to Oslo (or Gardemoen
-airport for those not staying for the \[<http://eamt.emmtee.net> EAMT
-conference\]) right after completion of the meeting on Saturday;
-however, train connections on the following day may afford greater
-flexibility.
+airport for those not staying for the [EAMT
+conference](http://eamt.emmtee.net)) right after completion of the
+meeting on Saturday; however, train connections on the following day may
+afford greater flexibility.
 
 -   |          |             |               |            |
     |----------|-------------|---------------|------------|
@@ -101,28 +101,27 @@ flexibility.
     | 18-jun   | 19:45       | 22:14         | 22:42      |
 
 For those having to stay overnight in Oslo prior to their departing
-flight, the
-\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzr>
-Radisson Gardemoen\] hotel at the airport may be the most convenient.
-Using a little more time to explore Oslo, the
-\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzh>
-Radisson Plaza\] or \[<http://www.thonhotels.no/astoria> Astoria\]
-hotels are both very close to the downtain train station. The
-\[<http://www.flytoget.no> airport express train\] takes approximately
-twenty minutes back to Gardemoen.
+flight, the [Radisson
+Gardemoen](http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzr)
+hotel at the airport may be the most convenient. Using a little more
+time to explore Oslo, the [Radisson
+Plaza](http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzh)
+or [Astoria](http://www.thonhotels.no/astoria) hotels are both very
+close to the downtain train station. The [airport express
+train](http://www.flytoget.no) takes approximately twenty minutes back
+to Gardemoen.
 
 Should people want to explore some more of Norway, the
-\[<http://eamt.emmtee.net/index.php?page=5#fun> EAMT\] pages have some
+[EAMT](http://eamt.emmtee.net/index.php?page=5#fun) pages have some
 suggestions and pointers. Fefor is also quite close to the
-\[<http://www.rondane.info/> Rondane\] and
-\[<http://en.wikipedia.org/wiki/Dovrefjell> Dovre\] mountain ranges for
+[Rondane](http://www.rondane.info/) and
+[Dovre](http://en.wikipedia.org/wiki/Dovrefjell) mountain ranges for
 those who enjoy hiking.
 
 When you're packing, don't forget to bring your \[???, hiking shoes,
 insect repellant\] because the hotel has/is close to \[???\]. A local
 weather forcast can be found
-\[<http://tux.aftenposten.no/weathersearch/weathersearch.do?name=feforvatnet&sok=limnor>
-here\].
+[here](http://tux.aftenposten.no/weathersearch/weathersearch.do?name=feforvatnet&sok=limnor).
 
 # Results
 
@@ -132,9 +131,8 @@ See links from [FeforGrammarians](FeforGrammarians),
 [FeforProcessors](FeforProcessors), [FeforRmrs](FeforRmrs),
 [FeforPlenum](FeforPlenum).
 
-The conference was widely enjoyed. A few
-\[wiki:[FeforSuggestions](FeforSuggestions) suggestions for future
-organizers\].
+The conference was widely enjoyed. A few [suggestions for future
+organizers](FeforSuggestions).
 
 # Photos
 
