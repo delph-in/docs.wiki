@@ -27,6 +27,6 @@ Suggested convention
 -   name should be a short form of the grammar name
 
 -   version should be the
-    \[<http://www.cl.cam.ac.uk/~mgk25/iso-time.html> iso-8601\] date
+    [iso-8601](http://www.cl.cam.ac.uk/~mgk25/iso-time.html) date
 
 -   directories based on this grammar should be called name\_date
