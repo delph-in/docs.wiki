@@ -7,9 +7,8 @@ Depending on the level of detail required:
 
 -   character strings "a", "b", "c", …
 
--   typed objects (e.g.
-    \[wiki:[PhonologyTop/FrenchPhonemes](PhonologyTop_FrenchPhonemes)
-    French phoneme hierarchy\])
+-   typed objects (e.g. [French phoneme
+    hierarchy](PhonologyTop_FrenchPhonemes))
 
 -   articulatory feature bundles
 
