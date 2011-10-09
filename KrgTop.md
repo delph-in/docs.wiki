@@ -1,5 +1,5 @@
-This is a page for up-to-date notes on running the
-\[<http://krg.khu.ac.kr> Korean Resource Grammar\].
+This is a page for up-to-date notes on running the [Korean Resource
+Grammar](http://krg.khu.ac.kr).
 
 The Korean Resource Grammar has been built by [JongBokKim](JongBokKim)
 and [JaehyungYang](/JaehyungYang). A revised matrix-compliant version is
