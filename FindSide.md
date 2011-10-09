@@ -19,11 +19,13 @@ Nyttige udgangspunkter for udforskning af wiki:
 
 Her er en titelsøgning. Prøv f.eks. *administration*:
 
--   [TitleSearch](/TitleSearch)
+-   
 
 Her er en fritekst-søgning.
 
--   [FullSearch](/FullSearch)
+-     
+    Display context of search results  
+    Case-sensitive searching
 
 Du kan også bruge "regulære udtryk" (regex), f.eks.
 
@@ -32,4 +34,4 @@ ma\[yj\]on(ai\|æ)se
 Eller gå direkte til en side, eller oprette en ny side ved at indtaste
 dens navn her:
 
--   [GoTo](/GoTo)
+-   
