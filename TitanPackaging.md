@@ -43,39 +43,40 @@ sense of actively writing (frequently) to and reading from large blocks
 of memory. For multi-core nodes, it may be worthwhile to watch out for
 possible saturation of the memory sub-system (see below).
 
-The [itsdb](/itsdb) controller (written predominantly in Lisp) supports
-parallelization (and distribution) across nodes at the sentence level,
-using PVM. The parser itself is part of the
-\[<http://www.delph-in.net/pet> PET\] package, implemented in C++ (with
-critical routines in pure C). A typical interactive parser invocation
-could be the following:
+The [\[incr tsdb()\]](http://www.delph-in.net/itsdb) controller (written
+predominantly in Lisp) supports parallelization (and distribution)
+across nodes at the sentence level, using PVM. The parser itself is part
+of the [PET](http://www.delph-in.net/pet) package, implemented in C++
+(with critical routines in pure C). A typical interactive parser
+invocation could be the following:
 
       $LOGONROOT/parse --erg+tnt --count 7 --best 500 cb
 
 The parse command is a shell script that will (a) launch the controller;
 (b) load the grammar identified as erg+tnt (the English Resource
-Grammar, \[<http://www.delph-in.net/erg> ERG\], used in conjunction with
+Grammar, [ERG](http://www.delph-in.net/erg), used in conjunction with
 the TnT tagger); (c) use PVM routines to create 7 PET client processes
 for parsing; (d) configure the parsing environment to return up to 500
 most probable parses; and (e) work through the corpus identified as cb
-(\[<http://www.catb.org/esr/writings/cathedral-bazaar/cathedral-bazaar/>
-The Cathedral and the Bazaar\]). The parse script and a few more
-existing LOGON scripts are discussed in more detail on the
-[LogonProcessing](LogonProcessing) pages.
+([The Cathedral and the
+Bazaar](http://www.catb.org/esr/writings/cathedral-bazaar/cathedral-bazaar/)).
+The parse script and a few more existing LOGON scripts are discussed in
+more detail on the [LogonProcessing](LogonProcessing) pages.
 
-By default, [itsdb](/itsdb) will launch a PVM daemon on the current node
-if necessary (i.e. if there is no existing daemon on that node for the
-current user). That means that putting seven PET clients on a single
-eight-core node is easy, as would be putting 31 such clients on a
-32-core node. To take advantage of multiple nodes, however, PVM
-initialization will need to be informed of the set of nodes (and number
-of cores per node available), i.e. inspect $SLURM\_JOB\_NODELIST and
-friends. [StephanOepen](StephanOepen) used to have half-baked script
-support to retrieve that information from the older SGE environment,
-then create a PVM initialization file (.pvm\_hosts), and then ask
-[itsdb](/itsdb) to use all available PVM nodes. These steps should be
-adapted for SLURM, made robust (to a certain degree), and supported in
-standard scripts.
+By default, [\[incr tsdb()\]](http://www.delph-in.net/itsdb) will launch
+a PVM daemon on the current node if necessary (i.e. if there is no
+existing daemon on that node for the current user). That means that
+putting seven PET clients on a single eight-core node is easy, as would
+be putting 31 such clients on a 32-core node. To take advantage of
+multiple nodes, however, PVM initialization will need to be informed of
+the set of nodes (and number of cores per node available), i.e. inspect
+$SLURM\_JOB\_NODELIST and friends. [StephanOepen](StephanOepen) used to
+have half-baked script support to retrieve that information from the
+older SGE environment, then create a PVM initialization file
+(.pvm\_hosts), and then ask [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) to use all available PVM nodes.
+These steps should be adapted for SLURM, made robust (to a certain
+degree), and supported in standard scripts.
 
 Running on c-4-21 (on June 17, 14:30), here is a typical picture; tcheap
 is the name of the PET parsing binary:
@@ -104,14 +105,16 @@ is the name of the PET parsing binary:
        6158 oe        15   0 69276 1684 1212 S    0  0.0   0:00.04 bash
 
 I believe the picture is different on the 'fat' nodes, in that all seven
-parsers would manage to consume close to 100% cpu. I believe
-[itsdb](/itsdb) is unable to keep more than 15 to 20 parsers fully
-loaded, but the effect observed above *may* indicate memory congestion.
+parsers would manage to consume close to 100% cpu. I believe [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) is unable to keep more than 15
+to 20 parsers fully loaded, but the effect observed above *may* indicate
+memory congestion.
 
 Another recurrent problem is that of synchronization across jobs:
 following an update from SVN, the first job to run may need to
-re-compile one or more of the [itsdb](/itsdb) Lisp files (in fact, after
-a make clean, all Lisp source files will be re-compiled). If another job
+re-compile one or more of the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) Lisp files (in fact, after a
+make clean, all Lisp source files will be re-compiled). If another job
 starts before re-compilation is complete, it will potentially also
 decide to re-compile the same files, and then both processes will write
 to the same object file. Presumably we could extend the defsystem() load
@@ -119,8 +122,10 @@ and compile methods, so as to first try to get a lock on the object
 file, and only decide whether or not to re-compile once the lock is
 available. A somewhat cruder (and potentially simpler) solution would be
 to wrap a locking mechanism around the entire load-up sequence for
-[itsdb](/itsdb), i.e. block any processes from loading and initializing
-[itsdb](/itsdb) while another job is already in the 'critical' block.
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb), i.e. block any
+processes from loading and initializing [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) while another job is already in
+the 'critical' block.
 
 # (MaxEnt) Model Training and Testing
 
@@ -212,13 +217,13 @@ giving additional arguments on the command line, then using
     same time shows dozens of compute nodes with a load of zero. The job
     is still held, with job id \#279248.*
 
-The answer is actually provided in the
-\[<http://hpc.uio.no/index.php/Titan_User_Guide#Large_Memory_Jobs> TITAN
-User Guide\]: the vast majority of nodes have 16G in physical RAM, but
-for various reasons somewhat less than that is available for user jobs.
-For jobs requesting more than about 15G of RAM, it is recommend to put
-them into into the 'hugemen' queue \[thanks to Ole Widar Saastad and
-Bjørn-Helge Mevik\].
+The answer is actually provided in the [TITAN User
+Guide](http://hpc.uio.no/index.php/Titan_User_Guide#Large_Memory_Jobs):
+the vast majority of nodes have 16G in physical RAM, but for various
+reasons somewhat less than that is available for user jobs. For jobs
+requesting more than about 15G of RAM, it is recommend to put them into
+into the 'hugemen' queue \[thanks to Ole Widar Saastad and Bjørn-Helge
+Mevik\].
 
 I have now changed the 'parse' job script to request --mem-per-cpu=1792M
 (June 17, 13:30), and after about ten minutes the job was scheduled
