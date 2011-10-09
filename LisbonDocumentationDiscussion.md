@@ -1,9 +1,9 @@
 ## Discussion II: Strategies for documentation of grammars and tools
 
 [FrancisBond](FrancisBond) presented a brief introduction and introduced
-some recent work at Kyoto Unviersity with Jacy
-\[<http://www.kecl.ntt.co.jp/icl/mtg/members/bond/pubs/2005-delphin-documentation.pdf>
-DELPH-IN Documentation: Grammars and Treebanks\].
+some recent work at Kyoto Unviersity with Jacy [DELPH-IN Documentation:
+Grammars and
+Treebanks](http://www.kecl.ntt.co.jp/icl/mtg/members/bond/pubs/2005-delphin-documentation.pdf).
 
 ### Introduction
 
@@ -28,9 +28,9 @@ DELPH-IN Documentation: Grammars and Treebanks\].
 -   Key ideas:
     -   Store various information as relational databases
 
-    -   Browse it through the web:
-        \[<http://pc1.ku-ntt-unet.ocn.ne.jp/tomcat/lextypeDB/> Jacy
-        Lexical Types\] (be our guest)
+    -   Browse it through the web: [Jacy Lexical
+        Types](http://pc1.ku-ntt-unet.ocn.ne.jp/tomcat/lextypeDB/) (be
+        our guest)
 
 ### Discussion
 
@@ -73,10 +73,10 @@ DELPH-IN Documentation: Grammars and Treebanks\].
 
 -   As we are now expanding the wiki, we need to decide on a licence for
     it fast. [FrancisBond](FrancisBond), egged on by
-    [AnnCopestake](AnnCopestake), suggested the
-    \[<http://creativecommons.org/licenses/by/2.5/> Creative Commons
-    Deed (Attribution 2.5)\]. This would allow people to use the wikied
-    documentation in other works as long as it is attributed.
+    [AnnCopestake](AnnCopestake), suggested the [Creative Commons Deed
+    (Attribution 2.5)](http://creativecommons.org/licenses/by/2.5/).
+    This would allow people to use the wikied documentation in other
+    works as long as it is attributed.
 
 #### How to motivate people to document
 
@@ -89,14 +89,13 @@ DELPH-IN Documentation: Grammars and Treebanks\].
     -   Jeff Good pointed out that the LSA supports the consideration of
         electronic databases and digital resources as publications for
         consideration in tenure and promotion
-        \[<http://lsadc.org/mar05bulletin/meeting.html>\]. To make
-        grammars count as such, we may have to develop some kind of peer
-        review, similar to the processes defined by the
-        \[<http://www.language-archives.org/> Open Language Archives
-        Community\].
-        \[<http://language-archives.org/events/olac05/olac-lsa05-johnson.pdf>
-        This presentation\], from an LSA tutorial on archiving in 2005
-        discusses how archiving can be understood as publication.
+        <http://lsadc.org/mar05bulletin/meeting.html>. To make grammars
+        count as such, we may have to develop some kind of peer review,
+        similar to the processes defined by the [Open Language Archives
+        Community](http://www.language-archives.org/). [This
+        presentation](http://language-archives.org/events/olac05/olac-lsa05-johnson.pdf),
+        from an LSA tutorial on archiving in 2005 discusses how
+        archiving can be understood as publication.
 -   A further reason for documentation is to keep track of your own
     information: putting documenation on-line also makes it easy for the
     authors to access.
