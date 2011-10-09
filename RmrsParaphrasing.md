@@ -1,6 +1,6 @@
 This page discusses some of the known issues with paraphrasing, with
 especial reference to (R)MRS. It also tells you how to paraphrase using
-MRS in the \[wiki:[LkbTop](LkbTop) LKB\].
+MRS in the [LKB](LkbTop).
 
 ## Paraphrasing in the LKB
 
@@ -22,10 +22,10 @@ and this will apply the paraphrase rules to the selected parse, and then
 generate from the paraphrase. If you don't get generated output, try
 first doing **Start Server** from the **Generate** menu.
 
-Paraphrasing rules are done with the same
-\[wiki:[TransferRules](TransferRules) transfer rules\] used in MT and
-generation. An example is given below. This will paraphrase "*We gave a
-demo of the system*" -&gt; "*We demoed the system*".
+Paraphrasing rules are done with the same [transfer
+rules](TransferRules) used in MT and generation. An example is given
+below. This will paraphrase "*We gave a demo of the system*" -&gt; "*We
+demoed the system*".
 
     give+demo_mtr := light_verb_mtr &
     [ INPUT.RELS <! [ PRED "_give_v_1_rel" ],
