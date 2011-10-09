@@ -118,15 +118,16 @@ I would recommend the following criteria in looking for candidate texts:
     application in this spirit.
 
 At the Fefor and Berlin meetings, various text sources had been
-proposed. There is at least one open-source advocacy text,
-\[<http://www.catb.org/~esr/writings/cathedral-bazaar/> The Cathedral
-and the Bazar\], freely available in many languages, even though it is
-not quite clear how to envision an application around this kind of text.
-Open-source software documentation is another candidate source of
-parallel text, and being able to process it would have obvious applied
-value. However, often (computer) manuals are not produced as direct
-translations, hence there may be limits to parallelism; plus linguistic
-variation may be somewhat restricted.
+proposed. There is at least one open-source advocacy text, [The
+Cathedral and the
+Bazar](http://www.catb.org/~esr/writings/cathedral-bazaar/), freely
+available in many languages, even though it is not quite clear how to
+envision an application around this kind of text. Open-source software
+documentation is another candidate source of parallel text, and being
+able to process it would have obvious applied value. However, often
+(computer) manuals are not produced as direct translations, hence there
+may be limits to parallelism; plus linguistic variation may be somewhat
+restricted.
 
 Works of art, specifically ones where the copyright has expired could be
 candidate sources, e.g. *Pride and Prejudice* or *A doll's House*,
