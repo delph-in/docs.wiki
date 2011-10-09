@@ -1,10 +1,8 @@
 Dette er en oversigt over alle danske SystemSider (inklusive
 HjælpeSider) for denne wiki:
 
-Standardsider distribueret med systemet[FootNote(Standardsiderne bør
-fjernes herfra hvis oversigten bruges til ACL og siderne efter
-installation skal kunne tilgås som normale
-sider)](/FootNote%28Standardsiderne%20b%C3%B8r%20fjernes%20herfra%20hvis%20oversigten%20bruges%20til%20ACL%20og%20siderne%20efter%20installation%20skal%20kunne%20tilg%C3%A5s%20som%20normale%20sider%29):
+Standardsider distribueret med
+systemet<sup><a href="#fnref-ef9c374926a96f3eec15e3aede6d8da1dc7a5371" id="fndef-ef9c374926a96f3eec15e3aede6d8da1dc7a5371-0">1</a></sup>:
 
 -   [ForSide](ForSide)
 
@@ -120,7 +118,7 @@ hjælpesider:
 
 -   [HelpOnMacros](/HelpOnMacros)
 
--   \["HelpOnMacros/Include"\]
+-   [HelpOnMacros/Include](/HelpOnMacros/Include)
 
 -   [HelpOnMacros/MailTo](/HelpOnMacros/MailTo)
 
@@ -140,12 +138,11 @@ hjælpesider:
 
 -   [HelpOnSlideShows](/HelpOnSlideShows)
 
--   \["HelpOnSlideShows/000 Introduction"\]
+-   [HelpOnSlideShows/000\_Introduction](/HelpOnSlideShows/000_Introduction)
 
--   \["HelpOnSlideShows/100 Creating the slides"\]
+-   [HelpOnSlideShows/100\_Creating\_the\_slides](/HelpOnSlideShows/100_Creating_the_slides)
 
--   \["HelpOnSlideShows/900 Last but not least: Running your
-    presentation."\]
+-   [HelpOnSlideShows/900\_Last\_but\_not\_least:\_Running\_your\_presentation.](/HelpOnSlideShows/900_Last_but_not_least%3A_Running_your_presentation.)
 
 -   [HelpOnSmileys](/HelpOnSmileys)
 
@@ -168,3 +165,9 @@ kategorisider:
 -   [KategoriKategori](KategoriKategori)
 
 -   [KategoriHjemmeside](KategoriHjemmeside)
+
+1.  <span
+    id="fnref-ef9c374926a96f3eec15e3aede6d8da1dc7a5371"></span>Standardsiderne
+    bør fjernes herfra hvis oversigten bruges til ACL og siderne efter
+    installation skal kunne tilgås som normale sider
+    ([1](#fndef-ef9c374926a96f3eec15e3aede6d8da1dc7a5371-0))
