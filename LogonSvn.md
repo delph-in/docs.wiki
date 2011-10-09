@@ -9,9 +9,9 @@ general suggestions for LOGON-related SVN use.
 
 It is possible to *switch* a working copy from one revision in the SVN
 repository to another revision (of the same data, conceptually), without
-having to do a complete, fresh check-out. Please consult the
-\[<http://svnbook.red-bean.com/> SVN documentation\] for details, but
-the *switch* command works very similar to the *update* command. In
+having to do a complete, fresh check-out. Please consult the [SVN
+documentation](http://svnbook.red-bean.com/) for details, but the
+*switch* command works very similar to the *update* command. In
 particular, it should be save to switch over a working copy even if
 there are local modifications in the working copy. SVN is expected to do
 The Right Thing™ in this situation.
