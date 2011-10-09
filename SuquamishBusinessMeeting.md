@@ -16,13 +16,13 @@ Please add and correct as necessary.
                 is collocated with another event
 
 -   DELPH-IN visibility/branding
-    -   \[<http://www.delph-in.net/2011/www.pdf> New web site design\]
-        for DELPH-IN based on a wiki. Move at some time after the
-        summer. Host at Oslo or UW.
+    -   [New web site design](http://www.delph-in.net/2011/www.pdf) for
+        DELPH-IN based on a wiki. Move at some time after the summer.
+        Host at Oslo or UW.
 
     -   Try to use a standard phrase in the acknowledgments: *This work
         was made possible in part by DELPH-IN resources.* Cite DELPH-IN
-        with the web site \[<http://www.delph-in.net>\]
+        with the web site <http://www.delph-in.net>
 
     -   Maybe write a new position paper describing DELPH-IN aimed at
         LREC. Standing committee to think about this
@@ -41,8 +41,8 @@ Please add and correct as necessary.
         to change, could perhaps enlarge it/change it. We are open to
         input.
 
-    -   The \[wiki:[StandingCommitteeGroup](StandingCommitteeGroup)
-        standing committee members\] are listed online
+    -   The [standing committee members](StandingCommitteeGroup) are
+        listed online
 
 -   Are there any new candidate institutions?
     -   Maybe ISI
@@ -58,8 +58,8 @@ Please add and correct as necessary.
         -   Melbourne, NTU also joining in
 
 -   Additional items suggested by the membership
-    -   Please submit papers to
-        \[<http://portal.cohass.ntu.edu.sg/PACLIC25/> PACLIC 2011\]
+    -   Please submit papers to [PACLIC
+        2011](http://portal.cohass.ntu.edu.sg/PACLIC25/)
 
 -   Shall we set up a shared bibliography?
     -   General consensus was that this is hard to do, instead we should
