@@ -1,17 +1,17 @@
 # ERG
 
 The ERG (English Resource Grammar) has its home page
-\[<http://www.delph-in.net/erg> here\]; this page provides the entry
-point for documentation on the grammar, including some external
-specifications needed for application development.
+[here](http://www.delph-in.net/erg); this page provides the entry point
+for documentation on the grammar, including some external specifications
+needed for application development.
 
 ## External Interfaces
 
--   \[wiki:[ErgLeTypes](ErgLeTypes) Lexical Types\]
+-   [Lexical Types](ErgLeTypes)
 
--   \[<http://lingo.stanford.edu/~danf/cgi-bin/ERG_0907/list.cgi>
-    Lexical Type Database\]
+-   [Lexical Type
+    Database](http://lingo.stanford.edu/~danf/cgi-bin/ERG_0907/list.cgi)
 
--   \[wiki:[ErgRules](ErgRules) Syntactic and Lexical Rules\]
+-   [Syntactic and Lexical Rules](ErgRules)
 
--   \[wiki:[ErgTokenization](ErgTokenization) Tokenization Assumptions\]
+-   [Tokenization Assumptions](ErgTokenization)
