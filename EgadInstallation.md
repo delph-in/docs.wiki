@@ -1,8 +1,7 @@
 ## Obtaining Egad
 
 You can get the original Egad Perl scripts here.
-\[<http://goodmami.org/files/projects/egad.tgz>
-goodmami.org/files/projects/egad.tgz\]
+[goodmami.org/files/projects/egad.tgz](http://goodmami.org/files/projects/egad.tgz)
 
 ## Preparing Egad for Use
 
@@ -17,4 +16,4 @@ Delphin::XYZ..." to "use egad::XYZ...".
 
 Egad is undergoing a rewrite into Python, and the resulting module will
 be easier to setup and use. We suggest you wait for that version. See
-\[<https://launchpad.net/egad>\] for developments.
+<https://launchpad.net/egad> for developments.
