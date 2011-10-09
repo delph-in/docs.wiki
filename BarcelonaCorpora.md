@@ -13,12 +13,11 @@
 
 ## The Cathedral and the Bazaar
 
-Francis reports on \[wiki:[MatrixMrsCatb](MatrixMrsCatb) The Cathedral
-and the Bazaar\]. This corpus is available in a lot of languages, though
-some translations are missing a few paragraphs because they were
-translated from ealier versions. The texts should be converted to tsdb
-profiles. There are important formatting guidelines for this on the
-mentioned wiki page.
+Francis reports on [The Cathedral and the Bazaar](MatrixMrsCatb). This
+corpus is available in a lot of languages, though some translations are
+missing a few paragraphs because they were translated from ealier
+versions. The texts should be converted to tsdb profiles. There are
+important formatting guidelines for this on the mentioned wiki page.
 
 Currently, the English profile is already distributed with the ERG. The
 Japanese one is not yet available but will be soon. Francis encourages
