@@ -42,24 +42,26 @@ defines the name of the radio button group and the subsequent lines
 define the radio buttons and the values associated with them. A sample
 radio button definition appears below:
 
--   Radio neg-infl-type "Negative inflection type" "On: " ""[BR](/BR)
+-   Radio neg-infl-type "Negative inflection type" "On: " ""  
 
--   aux "Auxiliaries only" "" "auxiliaries only "[BR](/BR)
+-   aux "Auxiliaries only" "" "auxiliaries only "  
 
--   main "Main verbs only" "" "main verbs only "[BR](/BR)
+-   main "Main verbs only" "" "main verbs only "  
 
 -   aux-main "Main or auxiliary verbs" "" "any finite verb (main or
-    auxiliary)&lt;br&gt;"[BR](/BR)
+    auxiliary)&lt;br&gt;"  
 
 Notice that the radio button lines have a keyword of ".". This is a
 placeholder that keeps the number of parts in all definitions
 consistent. The definition above produces the following HTML:
 
--   On: [BR](/BR) &lt;input type="radio" name="neg-infl-type"
-    value="aux"&gt;auxiliaries only [BR](/BR) &lt;input type="radio"
-    name="neg-infl-type" value="main"&gt;main verbs only [BR](/BR)
+-   On:  
+    &lt;input type="radio" name="neg-infl-type"
+    value="aux"&gt;auxiliaries only  
+    &lt;input type="radio" name="neg-infl-type" value="main"&gt;main
+    verbs only  
     &lt;input type="radio" name="neg-infl-type" value="aux-main"&gt;any
-    finite verb (main or auxiliary)&lt;br&gt;[BR](/BR)
+    finite verb (main or auxiliary)&lt;br&gt;  
 
 Select (which creates drop-downs) may also have additional syntax. A
 'select' line may be followed by one or more lines specifying the values
