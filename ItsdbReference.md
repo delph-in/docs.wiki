@@ -2,24 +2,39 @@
 
 This page presents user-supplied information, hence may be inaccurate in
 some details, or not necessarily reflect use patterns anticipated by the
-[itsdb](/itsdb) developers. This page was initiated by
-[FrancisBond](FrancisBond); please feel free to make additions or
-corrections as you see fit. However, before revising this page, one
-should be reasonably confident of the information given being correct.
-Further, observe that [itsdb](/itsdb) database internals can change over
-time. For a given database (i.e. profile), the database schema is
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct. Further, observe that [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) database internals can change
+over time. For a given database (i.e. profile), the database schema is
 defined by the file relations, which is part of the profile directory.
-To cope with differences in database versions over time, [itsdb](/itsdb)
-will always support *reading* from older formats, while *writing* is
-typically limmited to current versions.
+To cope with differences in database versions over time, [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) will always support *reading*
+from older formats, while *writing* is typically limmited to current
+versions.
 
 # Reference
 
-[TableOfContents](/TableOfContents)
+Contents
 
-This page includes some low level information about [itsdb](/itsdb)
-([ItsdbTop](ItsdbTop)). You may also be interested in
-[ItsdbCustomization](ItsdbCustomization).
+1.  [Page Status](#Page_Status)
+2.  [Reference](#Reference)
+    1.  1.  [Output File Format](#Output_File_Format)
+        2.  [Text Input Formats](#Text_Input_Formats)
+            1.  [Plain Text Input Format](#Plain_Text_Input_Format)
+            2.  [Bi-text Import Format](#Bi-text_Import_Format)
+
+    2.  [Well Formedness (i-wf)](#Well_Formedness_.28i-wf.29)
+
+    3.  [How to make a new Skeleton](#How_to_make_a_new_Skeleton)
+        1.  [How to make a Profile from a text input
+            file](#How_to_make_a_Profile_from_a_text_input_file)
+
+This page includes some low level information about [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) ([ItsdbTop](ItsdbTop)). You may
+also be interested in [ItsdbCustomization](ItsdbCustomization).
 
 |     |              |                       |            |
 |-----|--------------|-----------------------|------------|
@@ -36,9 +51,9 @@ An actual entry:
 
     1@csli@formal@none@1@S@Abrams works .@1@2@@@jul-98
 
-Note that [\[itsdb](/%5Bitsdb)\] does not always check that the i-ids
-are unique, but they should always be kept unique. Also, it is a good
-idea to keep the items sorted.
+Note that \[[\[incr tsdb()\]](http://www.delph-in.net/itsdb)\] does not
+always check that the i-ids are unique, but they should always be kept
+unique. Also, it is a good idea to keep the items sorted.
 
 In the Hinoki project, the i-comment is used to give the source of the
 utterance (definition sentence, example, other corpus), the ID in the
@@ -97,7 +112,7 @@ The file format is:
 -   non-grammatical input is marked with **\***
 
 This can be used to make a profile, which contains an item file, by
-[itsdb](/itsdb), as described below.
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb), as described below.
 
 #### Bi-text Import Format
 
@@ -133,8 +148,7 @@ file) as described below.
 
 -   **Ignored** is used to mark items in a profile that should currently
     be ignored. For example, a Japanese newspaper corpus may contain
-    *[http://en.wikipedia.org/wiki/Senryu
-    senryuu](http://en.wikipedia.org/wiki/Senryu%20senryuu)*, which is
+    *[senryuu](/%5Bhttp%3A//en.wikipedia.org/wiki/Senryu)\]*, which is
     currently beyond the scope of the grammar, and can be excluded when
     treebanking or analyzing performance.
 
