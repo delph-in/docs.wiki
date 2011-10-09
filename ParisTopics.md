@@ -29,8 +29,8 @@ July 4, Morning 2
         [BerndKiefer](BerndKiefer), [EmilyBender](EmilyBender)
         (optionally)
 
--   \[wiki:[ParisMultilingualGrammarEngineering](ParisMultilingualGrammarEngineering)
-    Multilingual Grammar engineering with treebanks and core grammars.\]
+-   [Multilingual Grammar engineering with treebanks and core
+    grammars.](ParisMultilingualGrammarEngineering)
 
     -   [AntskeFokkens](AntskeFokkens), [YiZhang](YiZhang),
         [FrancisBond](FrancisBond),
