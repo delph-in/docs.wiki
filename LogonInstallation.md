@@ -3,21 +3,22 @@
 This page provides installation instructions for the LOGON
 infrastructure (see the [LogonTop](LogonTop) page for general
 information), combined with background information on the use of
-\[<http://subversion.tigris.org> [SubVersion](/SubVersion)\] (SVN) for
-both delivery and collaborative development of the LOGON source tree. As
-of late 2008, the LOGON tree is exclusively supported on Linux (32- or
-64-bit x86), where any reasonably up-to-date distribution should work.
-Most of the original LOGON development was performed on
-\[<http://www.redhat.com/rhel/> Redhat Enterprise Linux\] and
-\[<http://fedoraproject.org/> Fedora\] distributions, but several of the
-LOGON component maintainers successfully use \[<http://www.ubuntu.com/>
-Ubuntu\] Linux. Please see the [LogonRedhat](LogonRedhat) and
-[LogonUbuntu](LogonUbuntu) pages for distribution-specific information.
-Although both 32- and 64-bit Linux installations should work fine, with
-a 64-bit distribution it will be necessary to also install 32-bit Linux
-compatibility mode (which for many distributions is part of the standard
-configuration), as the LOGON tree includes some binaries that (so far)
-are only available in 32-bit versions.
+[SubVersion](http://subversion.tigris.org) (SVN) for both delivery and
+collaborative development of the LOGON source tree. As of late 2008, the
+LOGON tree is exclusively supported on Linux (32- or 64-bit x86), where
+any reasonably up-to-date distribution should work. Most of the original
+LOGON development was performed on [Redhat Enterprise
+Linux](http://www.redhat.com/rhel/) and
+[Fedora](http://fedoraproject.org/) distributions, but several of the
+LOGON component maintainers successfully use
+[Ubuntu](http://www.ubuntu.com/) Linux. Please see the
+[LogonRedhat](LogonRedhat) and [LogonUbuntu](LogonUbuntu) pages for
+distribution-specific information. Although both 32- and 64-bit Linux
+installations should work fine, with a 64-bit distribution it will be
+necessary to also install 32-bit Linux compatibility mode (which for
+many distributions is part of the standard configuration), as the LOGON
+tree includes some binaries that (so far) are only available in 32-bit
+versions.
 
 # (0) Background: Organization of the LOGON Source Tree
 
@@ -36,20 +37,20 @@ the LOGON software.
 The top-level directory structure of $LOGONROOT is organized by
 *providers*, i.e. (typically) the site where a resource was originally
 developed or made available. In this scheme, for example, lingo refers
-to the \[<http://lingo.stanford.edu> LinGO Laboratory\] at Stanford
-University, and dfki to the \[<http://www.dfki.de/> German Research
-Center in Artificial Intelligence\]. By and large, the second level of
+to the [LinGO Laboratory](http://lingo.stanford.edu) at Stanford
+University, and dfki to the [German Research Center in Artificial
+Intelligence](http://www.dfki.de/). By and large, the second level of
 sub-directories corresponds to individual resources, e.g. lingo/erg/ to
-the \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\] or
-uio/wescience/ to the WeScience corpus provided by the
-\[<http://www.ifi.uio.no/research/groups/lns/lt.html> University of
-Oslo\]. Please note that, while everything available publicly through
-the LOGON tree is licensed for free distribution, individual components
-vary as to which specific licenses they use (most use one of a handful
-of standard \[<http://www.opensource.org/> open source\] licenses).
-Please see the individual directories (or headers of individual files)
-for license details and contact the LOGON developers if you feel that
-there is incorrect or missing information on licensing conditions.
+the [LinGO English Resource Grammar](http://www.delph-in.net/erg) or
+uio/wescience/ to the WeScience corpus provided by the [University of
+Oslo](http://www.ifi.uio.no/research/groups/lns/lt.html). Please note
+that, while everything available publicly through the LOGON tree is
+licensed for free distribution, individual components vary as to which
+specific licenses they use (most use one of a handful of standard [open
+source](http://www.opensource.org/) licenses). Please see the individual
+directories (or headers of individual files) for license details and
+contact the LOGON developers if you feel that there is incorrect or
+missing information on licensing conditions.
 
 Development of the LOGON tree is distributed over a group of
 co-developers. For each component, give or take, there is one individual
@@ -153,9 +154,9 @@ double-click on one of the red numbers in the column labelled MRS; the
 LKB MRS browser should pop up, and the *Previous* and *Next* buttons
 navigate through results in case of multiple MRSs.
 
-If you have trouble running the *logon* binary, checkout the
-\[wiki:[LkbInstallation](LkbInstallation) LKB Installation page\],
-especially the final section on troubleshooting.
+If you have trouble running the *logon* binary, checkout the [LKB
+Installation page](LkbInstallation), especially the final section on
+troubleshooting.
 
 # (4) Batch Processing
 
@@ -163,20 +164,21 @@ The LOGON tree includes a number of scripts to automate batch parsing,
 batch generation, and batch translation (and a few more common tasks).
 Typically, all such scripts configure the LOGON environment for batch
 processing (i.e. load and initialize all the components required) and
-then use [itsdb](/itsdb) facilities to execute the actual processing.
-Thus, results will be recorded as a new [itsdb](/itsdb) profile (often
-combined with one or more log files). To test system functionality,
-execute the following (from the shell):
+then use [\[incr tsdb()\]](http://www.delph-in.net/itsdb) facilities to
+execute the actual processing. Thus, results will be recorded as a new
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile (often combined
+with one or more log files). To test system functionality, execute the
+following (from the shell):
 
       cd $LOGONROOT
       ./batch --binary --jaen mrs
 
 This command should load the Japanese—English system instantiation and
 translate the (Japanese) MRS test suite. Once the batch process is
-complete, use *Options \| Update \| Database List* in [itsdb](/itsdb) to
-re-read the profile inventory. There should be a new entry, with a name
-like ja2en/mrs/08-11-16 (assuming the current date were November 16,
-2008).
+complete, use *Options \| Update \| Database List* in [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) to re-read the profile
+inventory. There should be a new entry, with a name like
+ja2en/mrs/08-11-16 (assuming the current date were November 16, 2008).
 
 Or try batch parsing using the ERG, for example
 
@@ -206,8 +208,9 @@ Then, load the NoEn transfer grammar, either by using the LKB menu entry
 
       (rsa :noen)
 
-Still in the same session, create an [itsdb](/itsdb) parsing client for
-Norwegian, using the command
+Still in the same session, create an [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) parsing client for Norwegian,
+using the command
 
       (tsdb:tsdb :cpu :norgram :task :parse :file t)
 
