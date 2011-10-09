@@ -1,6 +1,22 @@
 # Parallel Corpora for DELPH-IN
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Parallel Corpora for DELPH-IN](#Parallel_Corpora_for_DELPH-IN)
+    1.  [Collections/Samples of available parallel
+        corpora](#Collections.2FSamples_of_available_parallel_corpora)
+        1.  [Europarl Corpus](#Europarl_Corpus)
+        2.  [OPUS: Technical Documentation (plus Europarl and European
+            Constitution)](#OPUS:_Technical_Documentation_.28plus_Europarl_and_European_Constitution.29)
+        3.  [The Sofie Treebank](#The_Sofie_Treebank)
+        4.  [The JRC-Acquis Multilingual Parallel
+            Corpus](#The_JRC-Acquis_Multilingual_Parallel_Corpus)
+        5.  [Cathedral and the Bazaar](#Cathedral_and_the_Bazaar)
+        6.  [Universal Declaration of Human
+            Rights](#Universal_Declaration_of_Human_Rights)
+        7.  [Scroogled](#Scroogled)
+    2.  [Some criteria for choosing a
+        corpus](#Some_criteria_for_choosing_a_corpus)
 
 ## Collections/Samples of available parallel corpora
 
@@ -8,14 +24,14 @@
 
 -   \- URL: <http://people.csail.mit.edu/koehn/publications/europarl/>
 
-    \- \[<http://www.dfki.de/~frank/Europarl_sample> Samples of Europarl
-    Corpus\] - Languages: da, de, en, el, es, fi, fr, it, nl, pt, sv -
-    Size per language: 600-700k sents - Format: currently distributed
-    over approx. 400 files - Alignment: implicit by basename of file and
-    relative position in raw sentence-separated ascii files - Todo:
-    complete cross-lingual alignment (currently only pair-wise implicit
-    alignment). Possibly we can get something along these lines from
-    Andreas Eisele.
+    \- [Samples of Europarl
+    Corpus](http://www.dfki.de/~frank/Europarl_sample) - Languages: da,
+    de, en, el, es, fi, fr, it, nl, pt, sv - Size per language: 600-700k
+    sents - Format: currently distributed over approx. 400 files -
+    Alignment: implicit by basename of file and relative position in raw
+    sentence-separated ascii files - Todo: complete cross-lingual
+    alignment (currently only pair-wise implicit alignment). Possibly we
+    can get something along these lines from Andreas Eisele.
 
 ### OPUS: Technical Documentation (plus Europarl and European Constitution)
 
