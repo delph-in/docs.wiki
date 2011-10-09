@@ -32,8 +32,8 @@ Mike: re-assigning bugs shuld be possible.
 Bart: It's not only bugs, but also documentation, code hosting etc. We
 should centralise everything.
 
-(\[wiki:[InfrastructureTop](InfrastructureTop) Stephan lists all sites,
-and ways to keep track of them\]).
+([Stephan lists all sites, and ways to keep track of
+them](InfrastructureTop)).
 
 Emily: is positive about a central place.
 
