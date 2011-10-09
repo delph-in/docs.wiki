@@ -1,1 +1,1 @@
-\[<http://www.coli.uni-saarland.de/~bcramer> Homepage\]
+[Homepage](http://www.coli.uni-saarland.de/~bcramer)
