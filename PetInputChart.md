@@ -4,9 +4,10 @@ This page provides an in-depth discussion of the so-called *PET Input
 Chart* (PIC) input mode for the cheap parser. PIC is an XML-based
 generalization of the older YY input mode (see the [PetInput](PetInput)
 page for background). However, PIC too has its limitations and issues,
-including its (apparent) incompatibility with the [itsdb](/itsdb)
-profiler, see below. Where YY input mode is sufficient, it may still be
-the most versatile and widely supported option.
+including its (apparent) incompatibility with the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) profiler, see below. Where YY
+input mode is sufficient, it may still be the most versatile and widely
+supported option.
 
 XML input mode is very similar to YY input mode. It allows you to
 specify only simple tokens that get analysed internally by \\cheap or to
@@ -65,9 +66,10 @@ A simple example input is given below:
 *Note:* the two empty lines at the end of the input file appear
 necessary when piping data into PET using the above command. This is
 possibly the reason why folks have not succeeded in recording PIC inputs
-in [itsdb](/itsdb) profiles and sending them to PET via the
-[itsdb](/itsdb) API: trailing newlines are truncated in this mode of
-operation. Someone should look into this more ...
+in [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles and sending
+them to PET via the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+API: trailing newlines are truncated in this mode of operation. Someone
+should look into this more ...
 
 The input is broken up into tokens &lt;w&gt;...&lt;/w&gt;, which must
 have unique **id**s. Each token gives its start (cstart) and end (cend)
@@ -168,8 +170,7 @@ itself, including an eventually given DTD, may not contain empty lines.
 
 # PIC (pet-input-chart) DTD
 
-This is the pic.dtd from the \[wiki:[HeartofgoldTop](HeartofgoldTop)
-Heart of Gold\].
+This is the pic.dtd from the [Heart of Gold](HeartofgoldTop).
 
     <!ELEMENT pet-input-chart ( w | ne )* >
       <!-- base input token -->
