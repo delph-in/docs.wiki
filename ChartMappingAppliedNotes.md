@@ -14,8 +14,7 @@ Update: there is now a stylesheet that converts Anvil XML to PET's FSC
 format, speech tokens with associated gestures are identified by means
 of timestamp overlap and enriched with gesture information (part of
 Heart of Gold's XSLT stylesheet collection:
-\[<http://heartofgold.opendfki.de/browser/trunk/xsl/fsc/anvil_gesture2fsc.xsl>
-anvil\_gesture2fsc.xsl\])
+[anvil\_gesture2fsc.xsl](http://heartofgold.opendfki.de/browser/trunk/xsl/fsc/anvil_gesture2fsc.xsl))
 
 ## Reducing parser search space
 
@@ -29,9 +28,9 @@ with robustness rules that include bracket information
     integration (naming conventions etc.)
 -   Uli tests with ACLA corpus
 
-Ann: look at Jurafsky ACL 2010:
-\[<http://stanford.edu/~jurafsky/markup.pdf> Profiting from Mark-Up:
-Hyper-Text Annotations for Guided Parsing\]
+Ann: look at Jurafsky ACL 2010: [Profiting from Mark-Up: Hyper-Text
+Annotations for Guided
+Parsing](http://stanford.edu/~jurafsky/markup.pdf)
 
 ## Integration of external resources
 
