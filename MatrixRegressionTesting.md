@@ -9,19 +9,19 @@ uses \[incr tsdb()\] and the LKB to parse the test suite with the
 grammar and verify the results are the same as those in the
 gold-standard profile.
 
-See below for information on how to \[\#run run\], \[\#update update\],
-\[\#add add\], or \[\#maintain maintain\] regression tests, as well as a
-description of the \[\#directory directory structure\] of the regression
-test framework.
+See below for information on how to [run](/MatrixRegressionTesting#run),
+[update](/MatrixRegressionTesting#update),
+[add](/MatrixRegressionTesting#add), or
+[maintain](/MatrixRegressionTesting#maintain) regression tests, as well
+as a description of the [directory
+structure](/MatrixRegressionTesting#directory) of the regression test
+framework.
 
 ## Running Regression Tests
 
-[Anchor(run)](/Anchor%28run%29)
-
 Before you can run the regression tests, you must make sure the
 environment variable
-\[wiki:[MatrixDevTop](/MatrixDevTop#customizationroot)
-CUSTOMIZATIONROOT\] is set.
+[CUSTOMIZATIONROOT](/MatrixDevTop#customizationroot) is set.
 
 To run all tests, run the "regression-test" (short form: "r") command of
 matrix.py with no arguments:
@@ -53,20 +53,21 @@ You may also run a single test from a Lisp buffer:
 
 -   This leaves you with the grammar loaded in the lkb so you can
     explore the results. Some further instructions on what to do next
-    with [itsdb](/itsdb) print out in the lisp buffer.
+    with [\[incr tsdb()\]](http://www.delph-in.net/itsdb) print out in
+    the lisp buffer.
 
 For each test, a result will be printed to STDOUT. A correct grammar
 will result in a "Success!" message, while a faulty one will result in a
 "DIFFS!" message. If you ran a single test, the items causing error
 messages will be printed to STDOUT, otherwise they will be repressed.
-The results will also be written to a \[\#logs log file\].
+The results will also be written to a [log
+file](/MatrixRegressionTesting#logs).
 
-After running the tests, check the \[\#logs logs\] for differences, and
-either fix the regressions or \[\#update update\] any progressions.
+After running the tests, check the [logs](/MatrixRegressionTesting#logs)
+for differences, and either fix the regressions or
+[update](/MatrixRegressionTesting#update) any progressions.
 
 ## Checking Logs
-
-[Anchor(logs)](/Anchor%28logs%29)
 
 The results of a run of the regression tests are saved in several log
 files. These files are:
@@ -89,8 +90,6 @@ day are in the same file.
 
 ## Updating Regression Tests
 
-[Anchor(update)](/Anchor%28update%29)
-
 Sometimes, changes to the customization system yield grammars that
 perform *better* that the gold standard. These changes will produce a
 "DIFFS!" result, but it is not necessarily a bad thing. After opening
@@ -106,8 +105,6 @@ Be sure to run svn commit such that any new gold standards are
 committed.
 
 ## Adding Regression Tests
-
-[Anchor(add)](/Anchor%28add%29)
 
 -   Develop choices files and corresponding txt-suites for regression
     tests, and store them in gmcs/regression\_tests/scratch/
@@ -138,11 +135,13 @@ committed.
 
     (clean-up-regression-test "lg-name")
 
--   Examine the results in [itsdb](/itsdb) to see if the grammar behaved
-    as expected. If the results are suitable, this profile will become
-    the initial gold standard for this new regression test. You can
-    examine the results from the [itsdb](/itsdb) podium as follows
-    (assuming your database root is set properly, i.e., to
+-   Examine the results in [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) to see if the grammar
+    behaved as expected. If the results are suitable, this profile will
+    become the initial gold standard for this new regression test. You
+    can examine the results from the [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) podium as follows (assuming
+    your database root is set properly, i.e., to
     \~/matrix/gmcs/regression\_tests/home/):
 
     -   Options \| Update \| Database list
@@ -170,8 +169,6 @@ committed.
 
 ## Maintaining regression tests
 
-[Anchor(maintain)](/Anchor%28maintain%29)
-
 DO avoid editing regression-test-index directly or changing the contents
 of choices/ txt-suites/ skeletons/ or home/gold by hand. This code is
 probably fairly brittle wrt to files not being where they are expected.
@@ -180,8 +177,6 @@ Otherwise, no need to do anything here: We want choices files in old
 versions so that we are routinely testing the up-rev code.
 
 ## Directory structure:
-
-[Anchor(directory)](/Anchor%28directory%29)
 
     regression_tests/               
             add_regression_test.py
