@@ -31,14 +31,12 @@ of to monitor them for updates.
 
 ## Grammar Matrix Extensions
 
--   \[wiki:[OpenissuesTop/GrammarMatrixTenseAspect](OpenissuesTop_GrammarMatrixTenseAspect)
-    Tense and aspect\]
+-   [Tense and aspect](OpenissuesTop_GrammarMatrixTenseAspect)
 
--   \[wiki:[OpenissuesTop/GrammarMatrixClitic](OpenissuesTop_GrammarMatrixClitic)
-    Clitics\]
+-   [Clitics](OpenissuesTop_GrammarMatrixClitic)
 
--   \[wiki:[OpenissuesTop/GrammarMatrixSerialVerbConstructions](OpenissuesTop_GrammarMatrixSerialVerbConstructions)
-    Serial Verb Constructions\]
+-   [Serial Verb
+    Constructions](OpenissuesTop_GrammarMatrixSerialVerbConstructions)
 
 # Open Issues in Need of Mentors
 
