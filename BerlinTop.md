@@ -1,30 +1,31 @@
 # Overview
 
-The third \[<http://www.delph-in.net> DELPH-IN\] internal working
-meeting will be held between August 20 - 24, 2007 in Berlin, Germany.
-Details of the meeting are to be found below. Suggestions about the
-program are welcome.
+The third [DELPH-IN](http://www.delph-in.net) internal working meeting
+will be held between August 20 - 24, 2007 in Berlin, Germany. Details of
+the meeting are to be found below. Suggestions about the program are
+welcome.
 
 ### Location
 
 The meeting will take place in rooms 1.404 and 1.405 at the
 
-Institute of German Language and Linguistics
-(\[<http://www.linguistik.hu-berlin.de/> Institut für deutsche Sprache
-und Linguistik\])
+Institute of German Language and Linguistics ([Institut für deutsche
+Sprache und Linguistik](http://www.linguistik.hu-berlin.de/))
 
-Humboldt University in Berlin (\[<http://www.hu-berlin.de/>
-Humboldt-Universität zu Berlin\])
+Humboldt University in Berlin ([Humboldt-Universität zu
+Berlin](http://www.hu-berlin.de/))
 
-\[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140> Dorotheenstraße
-24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2)
+[Dorotheenstraße 24, 10117
+Berlin](http://gis.hu-berlin.de/rc13/layout-new.php?q=1140) (Main
+Entrance from: Hegelplatz 2)
 
 The meeting rooms are equipped with wireless internet access.
 
-We do thank \[<http://amor.rz.hu-berlin.de/~h2816i3x/lehrstuhl.html>
-Prof. Manfred Krifka\] very kindly for making these rooms in his
-institute available to us and for all his help and support with various
-aspects of the Summit organisation.
+We do thank [Prof. Manfred
+Krifka](http://amor.rz.hu-berlin.de/~h2816i3x/lehrstuhl.html) very
+kindly for making these rooms in his institute available to us and for
+all his help and support with various aspects of the Summit
+organisation.
 
 ### Organisational (including info on transportation) and Accommodation
 
@@ -34,22 +35,20 @@ at the venue.
 
 From the Art'Otel (see below; the Metro station, which is directly
 outside the hotel, is the 'Märkisches Museum' station) to the venue at
-the \[<http://gis.hu-berlin.de/rc13/layout-new.php?q=1140>
-Dorotheenstraße 24, 10117 Berlin\] (Main Entrance from: Hegelplatz 2;
-see above; the closest station is the 'Friedrichstrasse' station) it is
-a 10 to 15-min ride, or a 20-min walk
-(\[<http://maps.google.com/maps?f=d&hl=en&geocode=&saddr=wallstr.+70,+10179+berlin&daddr=Dorotheenstra%C3%9Fe+24,+10117+Berlin&sll=52.516378,13.402419&sspn=0.012405,0.043259&ie=UTF8&ll=52.515594,13.401432&spn=0.012405,0.029182&z=15&om=1>
-map\]).
+the [Dorotheenstraße 24, 10117
+Berlin](http://gis.hu-berlin.de/rc13/layout-new.php?q=1140) (Main
+Entrance from: Hegelplatz 2; see above; the closest station is the
+'Friedrichstrasse' station) it is a 10 to 15-min ride, or a 20-min walk
+([map](http://maps.google.com/maps?f=d&hl=en&geocode=&saddr=wallstr.+70,+10179+berlin&daddr=Dorotheenstra%C3%9Fe+24,+10117+Berlin&sll=52.516378,13.402419&sspn=0.012405,0.043259&ie=UTF8&ll=52.515594,13.401432&spn=0.012405,0.029182&z=15&om=1)).
 
 For service timetables/"journey planners" and all info you might need
 about public transportation in Berlin, please, visit the EXCELLENT
-webpage of the \[<http://www.bvg.de/index.php/en/Bvg/Start> Berlin
-Transportation Organisation\].
+webpage of the [Berlin Transportation
+Organisation](http://www.bvg.de/index.php/en/Bvg/Start).
 
 Detailed information about single tickets, day passes, as well as 7-day
-passes, can be found at
-\[<http://www.bvg.de/index.php/en/Bvg/Index/folder/709/name/Fares+Overview>
-Tickets and Fares Overview\].
+passes, can be found at [Tickets and Fares
+Overview](http://www.bvg.de/index.php/en/Bvg/Index/folder/709/name/Fares+Overview).
 
 Please, do not hesitate to contact me (<kordoni@coli.uni-sb.de>; and
 (+49 0)172 7689722 (mobile phone number)) for all questions, problems,
@@ -138,86 +137,86 @@ latest developments and decisions.
 
 ### Monday, August 20
 
-|             |                                                                                                                                                            |                                    |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| 14:00-14:30 | Introduction                                                                                                                                               | [HansUszkoreit](HansUszkoreit)     |
-| 14:30-16:00 | \[wiki:[BerlinSlides](BerlinSlides) "Teaser" short presentations\] on what's going to follow during the week                                               | N.N.                               |
-| 16:00-16:30 | Coffee break                                                                                                                                               |                                    |
-| 16:30-17:00 | \[<http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202007%20-%20Libraries.pdf> New Libraries for the Matrix (case and person/number/gender)\] | [ScottDrellishak](ScottDrellishak) |
-| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites                                                | [LarsHellan](/LarsHellan)          |
-| 17:30-18:30 | Time for break-out sessions                                                                                                                                |                                    |
+|             |                                                                                                                                                         |                                    |
+|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| 14:00-14:30 | Introduction                                                                                                                                            | [HansUszkoreit](HansUszkoreit)     |
+| 14:30-16:00 | ["Teaser" short presentations](BerlinSlides) on what's going to follow during the week                                                                  | N.N.                               |
+| 16:00-16:30 | Coffee break                                                                                                                                            |                                    |
+| 16:30-17:00 | [New Libraries for the Matrix (case and person/number/gender)](http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202007%20-%20Libraries.pdf) | [ScottDrellishak](ScottDrellishak) |
+| 17:00:17:30 | Norsource: Recent Developments on Semantic Resources, Compound Analysis, and the Norsource deep Test Suites                                             | [LarsHellan](/LarsHellan)          |
+| 17:30-18:30 | Time for break-out sessions                                                                                                                             |                                    |
 
 ### Tuesday, August 21
 
-|             |                                                                                                                                                           |                                           |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
-| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                                                                                     | [BertholdCrysmann](BertholdCrysmann)      |
-| 10:00-10:30 | Spanish Grammar: status report                                                                                                                            | [MontserratMarimon](/MontserratMarimon)   |
-| 10:30-11:00 | Coffee break                                                                                                                                              |                                           |
-| 11:00-11:30 | \[<http://www.loria.fr/~tseng/Pubs/tseng-delphin2007.pdf> La Grenouille: status report and the implementation of verb conjugation in the French grammar\] | [JesseTseng](JesseTseng)                  |
-| 11:30-11:45 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                                                                                | [ValiaKordoni](ValiaKordoni)              |
-| 11:45-12:00 | New Developments in the ERG                                                                                                                               | [DanFlickinger](DanFlickinger)            |
-|             |                                                                                                                                                           |                                           |
-| 12:00-14:00 | Lunch break                                                                                                                                               |                                           |
-|             |                                                                                                                                                           |                                           |
-| 14:00-14:30 | \[<http://www.dfki.de/~uschaefer/delph-in/hogintroupdate.pdf> New Developments in the Heart of Gold (HoG)\]                                               | [UlrichSchaefer](UlrichSchaefer)          |
-| 14:30-15:00 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text                                                             | [CjRupp](/CjRupp)                         |
-| 15:00-15:30 | Swedish grammars and MT: status report                                                                                                                    | [SaraStymne](SaraStymne)                  |
-| 15:30-16:30 | Break-out session + Coffee break at 16:00                                                                                                                 |                                           |
-| 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                                                                                   | [MichaelJellinghaus](/MichaelJellinghaus) |
-| 17:00-17:30 | \[<http://nlx.di.fc.ul.pt/2007DelphinBerlinLxgram.ppt> LXGram: status report\]                                                                            | [FranciscoCosta](FranciscoCosta)          |
-| 17:30-18:30 | Parallel Demos of                                                                                                                                         |                                           |
-|             | a\. Norsource: Norwegian-Japanese MT System + Norsource compound analyser and deep test suite format                                                      | [LarsHellan](/LarsHellan)                 |
-|             | b\. University of Washington 10x10 MT System                                                                                                              | [ScottDrellishak](ScottDrellishak)        |
-|             | c\. Heart of Gold (HoG)                                                                                                                                   | [UlrichSchaefer](UlrichSchaefer)          |
-|             | d\. LXGram                                                                                                                                                | [AntonioBranco](AntonioBranco)            |
-| 17:30-18:30 | Time for break-out sessions                                                                                                                               |                                           |
+|             |                                                                                                                                                        |                                           |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
+| 9:30-10:00  | German Grammar (GG): the past, the present and the foreseeable future                                                                                  | [BertholdCrysmann](BertholdCrysmann)      |
+| 10:00-10:30 | Spanish Grammar: status report                                                                                                                         | [MontserratMarimon](/MontserratMarimon)   |
+| 10:30-11:00 | Coffee break                                                                                                                                           |                                           |
+| 11:00-11:30 | [La Grenouille: status report and the implementation of verb conjugation in the French grammar](http://www.loria.fr/~tseng/Pubs/tseng-delphin2007.pdf) | [JesseTseng](JesseTseng)                  |
+| 11:30-11:45 | Modern Greek Resource Grammar (MGRG): recent developments and future plans                                                                             | [ValiaKordoni](ValiaKordoni)              |
+| 11:45-12:00 | New Developments in the ERG                                                                                                                            | [DanFlickinger](DanFlickinger)            |
+|             |                                                                                                                                                        |                                           |
+| 12:00-14:00 | Lunch break                                                                                                                                            |                                           |
+|             |                                                                                                                                                        |                                           |
+| 14:00-14:30 | [New Developments in the Heart of Gold (HoG)](http://www.dfki.de/~uschaefer/delph-in/hogintroupdate.pdf)                                               | [UlrichSchaefer](UlrichSchaefer)          |
+| 14:30-15:00 | Integrating General-Purpose and Domain-Specific Components in the Analysis of Scientific Text                                                          | [CjRupp](/CjRupp)                         |
+| 15:00-15:30 | Swedish grammars and MT: status report                                                                                                                 | [SaraStymne](SaraStymne)                  |
+| 15:30-16:30 | Break-out session + Coffee break at 16:00                                                                                                              |                                           |
+| 16:30-17:00 | Automatic Acquisition of Transfer Rules                                                                                                                | [MichaelJellinghaus](/MichaelJellinghaus) |
+| 17:00-17:30 | [LXGram: status report](http://nlx.di.fc.ul.pt/2007DelphinBerlinLxgram.ppt)                                                                            | [FranciscoCosta](FranciscoCosta)          |
+| 17:30-18:30 | Parallel Demos of                                                                                                                                      |                                           |
+|             | a\. Norsource: Norwegian-Japanese MT System + Norsource compound analyser and deep test suite format                                                   | [LarsHellan](/LarsHellan)                 |
+|             | b\. University of Washington 10x10 MT System                                                                                                           | [ScottDrellishak](ScottDrellishak)        |
+|             | c\. Heart of Gold (HoG)                                                                                                                                | [UlrichSchaefer](UlrichSchaefer)          |
+|             | d\. LXGram                                                                                                                                             | [AntonioBranco](AntonioBranco)            |
+| 17:30-18:30 | Time for break-out sessions                                                                                                                            |                                           |
 
 ### Wednesday, August 22
 
-|                 |                                                                                                                                                                       |                                     |
-|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
-| 9:00-9:30       | \[<http://www.coli.uni-saarland.de/~yzhang/files/delphin2007-zhang.pdf> Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse Selection\] | [YiZhang](YiZhang)                  |
-| 9:30-10:00      | \[<http://www-tsujii.is.s.u-tokyo.ac.jp/~matuzaki/delph-in-2007.ppt> Efficient parsing with supertagging and CFG-filtering\]                                          | [MatsuzakiTakuya](/MatsuzakiTakuya) |
-| 10:00-10:30     | Deep Parsing with Shallow Dependency Constraints                                                                                                                      | [SagaeKenji](/SagaeKenji)           |
-| 10:30-11:00     | Coffee break                                                                                                                                                          |                                     |
-| 11:00-11:30     | \[<http://www.coli.uni-saarland.de/~rdrid/delphinsummit/petInput.pdf> Enhancing deep parsing with input annotation from shallow tools\]                               | [RebeccaDridan](RebeccaDridan)      |
-| 11:30-12:00     | Theory neutral evaluation of deep parsing results                                                                                                                     | [YusukeMiyao](/YusukeMiyao)         |
-| 12:00-13:00     | Session to decide on the discussion topics and schedule for Thursday and Friday                                                                                       |                                     |
-|                 |                                                                                                                                                                       |                                     |
-| 13:00-14:30     | Lunch                                                                                                                                                                 |                                     |
-|                 |                                                                                                                                                                       |                                     |
-| 14:30-19:00     | Excursion \[<http://www.potsdam-tourism.com/pages/highlights_sanssouci.html> The 'Sanssouci' Castle in Potsdam\] (cf. [BerlinPhotos](BerlinPhotos))                   |                                     |
-|                 |                                                                                                                                                                       |                                     |
-| 19:30- open end | DELPH-IN Dinner: to take place in the Christosaal and the Fechhelmsaal of the Art'Otel Berlin Mitte                                                                   |                                     |
+|                 |                                                                                                                                                                    |                                     |
+|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
+| 9:00-9:30       | [Topics on Robust Deep Processing: automated acquisition of MWEs and Partial Parse Selection](http://www.coli.uni-saarland.de/~yzhang/files/delphin2007-zhang.pdf) | [YiZhang](YiZhang)                  |
+| 9:30-10:00      | [Efficient parsing with supertagging and CFG-filtering](http://www-tsujii.is.s.u-tokyo.ac.jp/~matuzaki/delph-in-2007.ppt)                                          | [MatsuzakiTakuya](/MatsuzakiTakuya) |
+| 10:00-10:30     | Deep Parsing with Shallow Dependency Constraints                                                                                                                   | [SagaeKenji](/SagaeKenji)           |
+| 10:30-11:00     | Coffee break                                                                                                                                                       |                                     |
+| 11:00-11:30     | [Enhancing deep parsing with input annotation from shallow tools](http://www.coli.uni-saarland.de/~rdrid/delphinsummit/petInput.pdf)                               | [RebeccaDridan](RebeccaDridan)      |
+| 11:30-12:00     | Theory neutral evaluation of deep parsing results                                                                                                                  | [YusukeMiyao](/YusukeMiyao)         |
+| 12:00-13:00     | Session to decide on the discussion topics and schedule for Thursday and Friday                                                                                    |                                     |
+|                 |                                                                                                                                                                    |                                     |
+| 13:00-14:30     | Lunch                                                                                                                                                              |                                     |
+|                 |                                                                                                                                                                    |                                     |
+| 14:30-19:00     | Excursion [The 'Sanssouci' Castle in Potsdam](http://www.potsdam-tourism.com/pages/highlights_sanssouci.html) (cf. [BerlinPhotos](BerlinPhotos))                   |                                     |
+|                 |                                                                                                                                                                    |                                     |
+| 19:30- open end | DELPH-IN Dinner: to take place in the Christosaal and the Fechhelmsaal of the Art'Otel Berlin Mitte                                                                |                                     |
 
 ### Thursday, August 23
 
 Proposed discussion topics:
 
-|             |                                                                                                                                                                                           |                                                                                                                    |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| 9:30-11:00  | \[wiki:[BerlinFrontiers](BerlinFrontiers) Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination\] | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni)                                    |
-| 11:00-11:30 | Coffee break                                                                                                                                                                              |                                                                                                                    |
-| 11:30-12:30 | \[wiki:[BerlinDissemination](BerlinDissemination) Availability of DELPH-IN Tools for Online Demos / Dissemination / Modes of cooperation among the DELPH-IN Partners\]                    | Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit), Scribe: [UlrichSchaefer](UlrichSchaefer) |
-|             |                                                                                                                                                                                           |                                                                                                                    |
-| 12:30-14:00 | Lunch break                                                                                                                                                                               |                                                                                                                    |
-|             |                                                                                                                                                                                           |                                                                                                                    |
-| 14:00-16:00 | \["Across Framework Evaluation Metrics"\]                                                                                                                                                 | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)                                     |
-| 16:00-16:30 | Coffee break                                                                                                                                                                              |                                                                                                                    |
+|             |                                                                                                                                                                  |                                                                                                                    |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| 9:30-11:00  | [Pushing the Frontiers: Expanding our research to new languages and applications and setting new research goals - Strategies for Dissemination](BerlinFrontiers) | Moderator: [HansUszkoreit](HansUszkoreit), Scribe: [ValiaKordoni](ValiaKordoni)                                    |
+| 11:00-11:30 | Coffee break                                                                                                                                                     |                                                                                                                    |
+| 11:30-12:30 | [Availability of DELPH-IN Tools for Online Demos / Dissemination / Modes of cooperation among the DELPH-IN Partners](BerlinDissemination)                        | Moderators: [LarsHellan](/LarsHellan) and [HansUszkoreit](HansUszkoreit), Scribe: [UlrichSchaefer](UlrichSchaefer) |
+|             |                                                                                                                                                                  |                                                                                                                    |
+| 12:30-14:00 | Lunch break                                                                                                                                                      |                                                                                                                    |
+|             |                                                                                                                                                                  |                                                                                                                    |
+| 14:00-16:00 | [Across\_Framework\_Evaluation\_Metrics](Across_Framework_Evaluation_Metrics)                                                                                    | Moderator: [YusukeMiyao](/YusukeMiyao), Scribe: [RebeccaDridan](RebeccaDridan)                                     |
+| 16:00-16:30 | Coffee break                                                                                                                                                     |                                                                                                                    |
 
 ### Friday, August 24
 
 Proposed discussion topics:
 
-|             |                                                                          |                                                                                         |
-|-------------|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| 9:30-10:00  | \[wiki:[BerlinProcessing](BerlinProcessing) HPSG Processing Strategies\] | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
-| 10:00-11:00 | MRS and the removal of messages                                          | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
-| 11:00-11:30 | Coffee break                                                             |                                                                                         |
-| 11:30-12:00 | \[wiki:BerlinMT Machine Translation in DELPH-IN\]                        | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
-| 12:00-12:30 | \[wiki:[BerlinBusinessMeeting](BerlinBusinessMeeting) Business Meeting\] |                                                                                         |
-| 12:30-13:00 | Closing Remarks                                                          |                                                                                         |
+|             |                                                |                                                                                         |
+|-------------|------------------------------------------------|-----------------------------------------------------------------------------------------|
+| 9:30-10:00  | [HPSG Processing Strategies](BerlinProcessing) | Moderator: [StephanOepen](StephanOepen), Scribe: [YiZhang](YiZhang)                     |
+| 10:00-11:00 | MRS and the removal of messages                | Moderator: [DanFlickinger](DanFlickinger), Scribe: [BertholdCrysmann](BertholdCrysmann) |
+| 11:00-11:30 | Coffee break                                   |                                                                                         |
+| 11:30-12:00 | [Machine Translation in DELPH-IN](BerlinMT)    | Moderator: [SaraStymne](SaraStymne), Scribe: [ValiaKordoni](ValiaKordoni)               |
+| 12:00-12:30 | [Business Meeting](BerlinBusinessMeeting)      |                                                                                         |
+| 12:30-13:00 | Closing Remarks                                |                                                                                         |
 
 # Related Pages
 
