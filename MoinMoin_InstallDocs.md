@@ -13,15 +13,18 @@ wiki and can browse the rest of the online docs there.
 This page describes the installation procedure applying to
 [MoinMoin](http://moinmaster.wikiwikiweb.de/MoinMoin "MoinMaster")
 version 1.1 and up. In the next section, there is a list of real-world
-\[\#installscenarios Installation Scenarios\] that help you to
-understand how to apply the instructions in different environments.
+[Installation Scenarios](/MoinMoin/InstallDocs#installscenarios) that
+help you to understand how to apply the instructions in different
+environments.
 
-\[\#basic-install Basic Installation\] explains the "setup.py" step of
-the installation in more detail. This applies equally to all scenarios,
-and you should read it before trying a live installation.
+[Basic Installation](/MoinMoin/InstallDocs#basic-install) explains the
+"setup.py" step of the installation in more detail. This applies equally
+to all scenarios, and you should read it before trying a live
+installation.
 
-\[\#trouble-shooting Trouble-shooting\] helps with fixing any general
-problems you might encounter, which apply to any installation platform.
+[Trouble-shooting](/MoinMoin/InstallDocs#trouble-shooting) helps with
+fixing any general problems you might encounter, which apply to any
+installation platform.
 
 After a successful installation, you might want to read more about
 configuration and other options that you, as the wiki administrator, can
@@ -44,8 +47,6 @@ CVS repository.
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Please **make sure** that you do **not** accidently put your wiki's **data/** directory under a directory directly accessible by your web server (like below document root). Or at least forbid your web server serving anything below data/ to a user - this is neither needed nor wanted! Your web server needs to serve moin.cgi and the stuff below htdocs **only**. |
 
-[Anchor(installscenarios)](/Anchor%28installscenarios%29)
-
 ### Sample Installation Scenarios
 
 The following links lead you to concrete examples of installation
@@ -57,99 +58,57 @@ installation scenario that best fits your intended use of
 
 UNIX:
 
--   \[\#unix-install UNIX Installation\]
+-   [UNIX Installation](/MoinMoin/InstallDocs#unix-install)
 
 Windows:
 
--   \[\#win32apache-install Windows Installation using Apache\]
--   \[\#win32iis-install Windows Installation using IIS\]
+-   [Windows Installation using
+    Apache](/MoinMoin/InstallDocs#win32apache-install)
+
+-   [Windows Installation using
+    IIS](/MoinMoin/InstallDocs#win32iis-install)
 
 Mac OS X:
 
--   \[\#macosx-install Mac OS X Installation\]
+-   [Mac OS X Installation](/MoinMoin/InstallDocs#macosx-install)
 
 Long-Running-Process Setup:
 
--   \[\#fastcgi-install FastCGI Setup using Apache\]
--   \[\#modpy-install mod\_python Setup using Apache\]
--   \[\#twisted-install Setup using twisted\]
+-   [FastCGI Setup using Apache](/MoinMoin/InstallDocs#fastcgi-install)
 
-[Anchor(basic-install)](/Anchor%28basic-install%29)
-[Include(HelpOnInstalling/BasicInstallation)](/Include%28HelpOnInstalling/BasicInstallation%29)
+-   [mod\_python Setup using
+    Apache](/MoinMoin/InstallDocs#modpy-install)
 
-------------------------------------------------------------------------
-
-[Anchor(trouble-shooting)](/Anchor%28trouble-shooting%29)
+-   [Setup using twisted](/MoinMoin/InstallDocs#twisted-install)
 
 ------------------------------------------------------------------------
 
-[Include(HelpOnInstalling/TroubleShooting, "Trouble-shooting",
-1)](/Include%28HelpOnInstalling/TroubleShooting%2C%20%22Trouble-shooting%22%2C%201%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Anchor(unix-install)](/Anchor%28unix-install%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Include(HelpOnInstalling/ApacheOnUnix, "UNIX Installation",
-1)](/Include%28HelpOnInstalling/ApacheOnUnix%2C%20%22UNIX%20Installation%22%2C%201%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Anchor(win32apache-install)](/Anchor%28win32apache-install%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Include(HelpOnInstalling/ApacheOnWin32, "Windows Installation using
-Apache",
-1)](/Include%28HelpOnInstalling/ApacheOnWin32%2C%20%22Windows%20Installation%20using%20Apache%22%2C%201%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Anchor(win32iis-install)](/Anchor%28win32iis-install%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Include(HelpOnInstalling/InternetInformationServer, "Windows
-Installation using IIS",
-1)](/Include%28HelpOnInstalling/InternetInformationServer%2C%20%22Windows%20Installation%20using%20IIS%22%2C%201%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Anchor(macosx-install)](/Anchor%28macosx-install%29)
-
 ------------------------------------------------------------------------
-
-[Include(HelpOnInstalling/ApacheOnMacOsx, "Mac OS X Installation using
-Apache",
-1)](/Include%28HelpOnInstalling/ApacheOnMacOsx%2C%20%22Mac%20OS%20X%20Installation%20using%20Apache%22%2C%201%29)
-
-------------------------------------------------------------------------
-
-[Anchor(fastcgi-install)](/Anchor%28fastcgi-install%29)
-
-------------------------------------------------------------------------
-
-[Include(HelpOnInstalling/ApacheWithFastCgi, "FastCGI Setup using
-Apache",
-1)](/Include%28HelpOnInstalling/ApacheWithFastCgi%2C%20%22FastCGI%20Setup%20using%20Apache%22%2C%201%29)
-
-------------------------------------------------------------------------
-
-[Anchor(modpy-install)](/Anchor%28modpy-install%29)
-
-------------------------------------------------------------------------
-
-[Include(HelpOnInstalling/ApacheWithModPython, "mod\_python Setup using
-Apache",
-1)](/Include%28HelpOnInstalling/ApacheWithModPython%2C%20%22mod_python%20Setup%20using%20Apache%22%2C%201%29)
-
-------------------------------------------------------------------------
-
-[Anchor(twisted-install)](/Anchor%28twisted-install%29)
-
-------------------------------------------------------------------------
-
-[Include(HelpOnInstalling/TwistedWeb, "Setup using Twisted",
-1)](/Include%28HelpOnInstalling/TwistedWeb%2C%20%22Setup%20using%20Twisted%22%2C%201%29)
