@@ -21,26 +21,26 @@ volunteer.
 
 ## 13-Jun
 
-|               |                                                                      |
-|---------------|----------------------------------------------------------------------|
-| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.           |
-| 10:30 - 11:00 | Initial working group meetings over coffee                           |
-| 11:00 - 12:30 | Session on testing for developers                                    |
-| 12:30 - 14:00 | Lunch                                                                |
-| 14:00 - 16:00 | Interfaces, preprocessors and standoff annotation                    |
-| 16:00 - 16:30 | Coffee                                                               |
-| 16:30 - 18:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\] |
+|               |                                                            |
+|---------------|------------------------------------------------------------|
+| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc. |
+| 10:30 - 11:00 | Initial working group meetings over coffee                 |
+| 11:00 - 12:30 | Session on testing for developers                          |
+| 12:30 - 14:00 | Lunch                                                      |
+| 14:00 - 16:00 | Interfaces, preprocessors and standoff annotation          |
+| 16:00 - 16:30 | Coffee                                                     |
+| 16:30 - 18:30 | [Small group activities](FeforSmallGroups)                 |
 
 ## 14-Jun
 
 |               |                                                                                                                                                             |
 |---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 09:30 - 10:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                        |
+| 09:30 - 10:30 | [Small group activities](FeforSmallGroups)                                                                                                                  |
 | 10:30 - 11:00 | Coffee                                                                                                                                                      |
 | 11:00 - 12:30 | Presentation/Demonstration: [LkbTrollet](LkbTrollet): tool for multilingual grammar engineering - a wrapper around the LKB ([PavelMihaylov](PavelMihaylov)) |
 |               | Other tools, small groups                                                                                                                                   |
 | 12:30 - 14:00 | Lunch                                                                                                                                                       |
-| 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]                                                                                          |
+| 14:00         | Begin joint discussion on [MRS/RMRS](FeforRmrs)                                                                                                             |
 
 ## Testing (technology and practice for developers)
 
