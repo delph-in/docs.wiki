@@ -5,7 +5,8 @@ Batch parsing for LOGON is the process of sending a collection of inputs
 range of metrics of grammar and system behavior in the \[incr tsdb()\]
 database.
 
-In the standard LOGON set-up, the [itsdb](/itsdb) cpu definition that
+In the standard LOGON set-up, the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) cpu definition that
 instantiates the Norwegian parsing client (using NorGram) is termed
 :norgram. Thus, the Lisp command
 
@@ -15,13 +16,14 @@ will create a new process that runs the analysis grammar (i.e. the XLE
 running inside the LOGON Common-Lisp wrapper and spawning a tokenizer
 and morphological analysis server autonomously).
 
-Once loaded, the client will register itself with the [itsdb](/itsdb)
-server, e.g.
+Once loaded, the client will register itself with the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) server, e.g.
 
       wait-for-clients(): `ld.uio.no' registered as tid <40044> [1:40].
 
-In order to interactively run batch parsing from the [itsdb](/itsdb)
-podium, first create a target profile, i.e. a new [itsdb](/itsdb)
+In order to interactively run batch parsing from the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium, first create a target
+profile, i.e. a new [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 database to record the results of batch processing. Typically, this can
 be achieved by means of the *File \| Create* menu, which provides a
 choice of pre-defined data sets (termed *test suite skeletons*, as they
@@ -30,7 +32,8 @@ extra functionality that allows batch processing from a plain textual
 input file. Executing the *File \| Create* menu command will prompt for
 a new database name (suggesting a name based on the skeleton, processing
 engine and grammar and current date) and then add a new profile entry to
-the list of profiles showing in the [itsdb](/itsdb) podium.
+the list of profiles showing in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium.
 
 Assuming the target profile is selected in the podium window (i.e.
 highlighted), make sure that *Process \| Switches* is set to *Parsing*
@@ -39,22 +42,24 @@ Items*.
 
 # Invoking Everything from the Command Line
 
-A streamlined way of running [itsdb](/itsdb) batch parsing is by means
-of the LOGON parse script. The script resides in the top-level LOGON
+A streamlined way of running [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) batch parsing is by means of
+the LOGON parse script. The script resides in the top-level LOGON
 directory $LOGONROOT and is invoked from a command shell, e.g.
 
       $LOGONROOT/parse --norgram mrs
 
 The fan-out parse script requires a functional LOGON installation
 (please see the [LogonInstallation](LogonInstallation) page, for
-background information) and will first load up the [itsdb](/itsdb)
-environment and then configure one or more parsing clients. As a result
-of running the parse script, a new [itsdb](/itsdb) profile will be
-stored in the [itsdb](/itsdb) profile repository, and a log file will be
-generated in the user home directory. For the example command above, the
-profile will be called norgram/mrs/05-11-16/xle (assuming the current
-date was November 16, 2005), with its corresponding log file
-mrs.parse.05-11-16.log.
+background information) and will first load up the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) environment and then configure
+one or more parsing clients. As a result of running the parse script, a
+new [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile will be
+stored in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile
+repository, and a log file will be generated in the user home directory.
+For the example command above, the profile will be called
+norgram/mrs/05-11-16/xle (assuming the current date was November 16,
+2005), with its corresponding log file mrs.parse.05-11-16.log.
 
 Note that parsing Norwegian (using the NorGram LFG grammar) is only
 possible with proprietary add-ons installed (see the
@@ -63,10 +68,11 @@ tree (without the XLE and a full Allegro Common Lisp), it is necessary
 to request the LOGON system to use its pre-compiled run-time binaries
 (by virtue of the --binary command line option), and to request another
 analysis client, for example --erg, --gg, --jacy, or --srg (or variants
-of these, see below). By default, the LOGON tree sets the
-[itsdb](/itsdb) skeleton directory to English (as of sometime in 2010;
-earlier, the default used to be Norwegian). The *Options \| Skeleton
-Root* menu command in the [itsdb](/itsdb) podium can be used to change
+of these, see below). By default, the LOGON tree sets the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) skeleton directory to English
+(as of sometime in 2010; earlier, the default used to be Norwegian). The
+*Options \| Skeleton Root* menu command in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium can be used to change
 the set of available skeletons interactively. The batch parse script, on
 the other hand, will select the appropriate language based on the choice
 of analysis grammar used.
@@ -86,12 +92,13 @@ everything exactly right (the script may just hang, when giving
 incorrect option names).
 
 -   --binary (which requires no argument) builds on the precompiled
-    LOGON run-time binaries, instead of loading [itsdb](/itsdb) from
-    source (the default);
+    LOGON run-time binaries, instead of loading [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) from source (the default);
 
 -   --reset (no argument) performs a complete restart of the PVM daemon
     (on the local host) use this option with care, as it will terminate
-    other [itsdb](/itsdb) jobs on the same host;
+    other [\[incr tsdb()\]](http://www.delph-in.net/itsdb) jobs on the
+    same host;
 
 -   --count *n* parallelizes processing and start-up *n* full
     instantiations of the parser client;
@@ -100,8 +107,9 @@ incorrect option names).
     profile, e.g. when more than one run per day needs to be recorded;
 
 -   --target *string* sets the name of the newly created profile to
-    *string*, rather than letting [itsdb](/itsdb) assign a name based on
-    the specific configuration used and current date;
+    *string*, rather than letting [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) assign a name based on the
+    specific configuration used and current date;
 
 -   --best *n* enables n-best parsing (e.g. selective unpacking, in
     clients that support it), with a maximum of *n* results;
@@ -118,16 +126,16 @@ incorrect option names).
     the suffix .1 appended to the 'target' profile name;
 
 -   --compare *string* performs an in-depth comparison (equivalent to
-    the interactive [itsdb](/itsdb) command 'Compare \| Detail') against
-    the 'gold' profile (see below);
+    the interactive [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+    command 'Compare \| Detail') against the 'gold' profile (see below);
 
 -   --compress (no argument) compresses the profile (all non-empty
     database files) after parsing (and treebank updating, where
     applicable);
 
 -   --text (no argument) toggles the input source to a plain-text test
-    item file (see below), rather than a pre-existing [itsdb](/itsdb)
-    skeleton.
+    item file (see below), rather than a pre-existing [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) skeleton.
 
 Thus, a command like:
 
@@ -137,9 +145,9 @@ will import test items from the file avis.txt in the /tmp/ directory
 into a new \[incr tsdb()\] profile (called norgram/avis/05-11-16/xle.42)
 prior to batch processing. While batch parsing from textual input files
 adds flexibility, it is often desirable to freeze frequently used data
-sets as [itsdb](/itsdb) skeletons, so as to make sure that a stable
-version of a data set is readily available from the *File \| Create*
-menu.
+sets as [\[incr tsdb()\]](http://www.delph-in.net/itsdb) skeletons, so
+as to make sure that a stable version of a data set is readily available
+from the *File \| Create* menu.
 
 # Available Pre-Defined Parsing Clients
 
@@ -184,10 +192,11 @@ make sure the linebreaks are ^L (linefeed) and not ^M (carriage return).
 During batch parsing, a condensed summary of processing results for each
 input item is written to the standard output (and also to the log file,
 which is named after the specific configuration used and current date.
-Chapter 4 in the (draf) [itsdb](/itsdb)
-\[<http://www.delph-in.net/itsdb/publications/index.html#itsdb>
-Reference Manual\] provides a discussion of the syntax (although some
-additional fields may have been added since the late 1990s).
+Chapter 4 in the (draf) [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+[Reference
+Manual](http://www.delph-in.net/itsdb/publications/index.html#itsdb)
+provides a discussion of the syntax (although some additional fields may
+have been added since the late 1990s).
 
 # Semi-Automated Regression Testing
 
