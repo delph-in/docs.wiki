@@ -119,7 +119,7 @@ pagine di aiuto:
 
 -   [AiutoSuMacro](/AiutoSuMacro)
 
--   \["AiutoSuMacro/Include"\]
+-   [AiutoSuMacro/Include](/AiutoSuMacro/Include)
 
 -   [AiutoSuMacro/MailTo](/AiutoSuMacro/MailTo)
 
@@ -139,12 +139,15 @@ pagine di aiuto:
 
 -   [AiutoSuSlideShow](/AiutoSuSlideShow)
 
--   \["AiutoSuSlideShow/000 Introduzione"\]
+-   [AiutoSuSlideShow/000
+    Introduzione](/AiutoSuSlideShow/000%20Introduzione)
 
--   \["AiutoSuSlideShow/100 Creare le slide"\]
+-   [AiutoSuSlideShow/100 Creare le
+    slide](/AiutoSuSlideShow/100%20Creare%20le%20slide)
 
--   \["AiutoSuSlideShow/900 Ultimo ma non meno importante: Mettere in
-    onda la presentazione."\]
+-   [AiutoSuSlideShow/900 Ultimo ma non meno importante: Mettere in onda
+    la
+    presentazione.](/AiutoSuSlideShow/900%20Ultimo%20ma%20non%20meno%20importante%3A%20Mettere%20in%20onda%20la%20presentazione.)
 
 -   [AiutoSuFaccine](/AiutoSuFaccine)
 
