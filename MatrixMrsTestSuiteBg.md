@@ -1,5 +1,4 @@
-This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-Suite\] for Bulgarian.
+This is the [MRS Test Suite](MatrixMrsTestSuite) for Bulgarian.
 
 ## Bulgarian MRS Test Suite
 
