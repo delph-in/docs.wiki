@@ -50,4 +50,5 @@ discussion.
 
 -   Option under TSQL Condition for \`error != ""' to make it easier to
     browse well-formed items that gave rise to errors. (This is because
-    lexical rule bugs usually manifest as errors, to [itsdb](/itsdb).)
+    lexical rule bugs usually manifest as errors, to [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb).)
