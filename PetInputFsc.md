@@ -151,10 +151,11 @@ This is the fsc.dtd:
 
 ## \[incr tsdb()\]
 
-FSC combines well with [itsdb](/itsdb), as long as the convention "one
-line = one item" is respected. For displaying the correct text during
-parsing and treebanking with [itsdb](/itsdb), the following function
-should be defined:
+FSC combines well with [\[incr tsdb()\]](http://www.delph-in.net/itsdb),
+as long as the convention "one line = one item" is respected. For
+displaying the correct text during parsing and treebanking with [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb), the following function should
+be defined:
 
     (defun fsc-read-input (string)
       (let* ((string (string-trim '(#\space #\newline) string))
