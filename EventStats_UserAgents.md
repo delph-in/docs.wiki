@@ -1,1 +1,5 @@
-[StatsChart(useragents)](/StatsChart%28useragents%29)
+|                         |       |
+|-------------------------|-------|
+| **User agent**          | **%** |
+| Mozilla/5.0             | 99.48 |
+| Safari/16611.1.21.161.6 | 0.52  |
