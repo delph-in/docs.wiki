@@ -1,9 +1,15 @@
-This page is a brief introduction to the *profiles* used by
-[itsdb](/itsdb). For more information, see the
-\[<http://www.delph-in.net/itsdb/publications/manual.pdf> User &
-Reference Manual\].
+This page is a brief introduction to the *profiles* used by [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb). For more information, see the
+[User & Reference
+Manual](http://www.delph-in.net/itsdb/publications/manual.pdf).
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+    1.  [item](#item)
+    2.  [run](#run)
+    3.  [parse](#parse)
+    4.  [result](#result)
 
 # Overview
 
@@ -15,17 +21,19 @@ pre-processor).
 A profile typically is made up of a directory consisting of a database
 stored as several text files. The format of the files is controlled by
 the relations file. The most up-to-date relations file should be here:
-\[<http://svn.emmtee.net/trunk/lingo/lkb/src/tsdb/skeletons/english/Relations>\].
+<http://svn.emmtee.net/trunk/lingo/lkb/src/tsdb/skeletons/english/Relations>.
 Within each file, the rows are lines, and the columns are separated by
 the **@** mark.
 
-Profiles can be manipulated within [itsdb](/itsdb) proper (the default)
-and some other \[wiki:[ToolsTop](ToolsTop) tools\].
+Profiles can be manipulated within [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) proper (the default) and some
+other [tools](ToolsTop).
 
-Some of the files are described below. Note, however, that the
-[itsdb](/itsdb) database schema is subject to occassional revision; the
-\[<http://svn.emmtee.net/trunk/lingo/lkb/src/tsdb/skeletons/english/Relations>
-canonical current version\] is available through SVN.
+Some of the files are described below. Note, however, that the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) database schema is subject to
+occassional revision; the [canonical current
+version](http://svn.emmtee.net/trunk/lingo/lkb/src/tsdb/skeletons/english/Relations)
+is available through SVN.
 
 ## item
 
