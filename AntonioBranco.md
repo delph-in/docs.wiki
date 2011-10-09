@@ -1,10 +1,9 @@
 ## António Branco
 
-Homepage : \[<http://www.di.fc.ul.pt/~ahb>\]
+Homepage : <http://www.di.fc.ul.pt/~ahb>
 
-Email address : [MailTo(Antonio DOT Branco AT PASDEPOURRIELS di DOT fc
-DOT ul DOT
-pt)](/MailTo%28Antonio%20DOT%20Branco%20AT%20PASDEPOURRIELS%20di%20DOT%20fc%20DOT%20ul%20DOT%20pt%29)
+Email address :
+&lt;Antonio DOT Branco AT PASDEPOURRIELS di DOT fc DOT ul DOT pt&gt;
 
 Phone: +351 21 750 06 06
 
