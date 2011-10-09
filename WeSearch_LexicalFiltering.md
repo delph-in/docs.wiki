@@ -3,16 +3,15 @@
 Working with a lattice of lexical hypotheses and an (über)tagger, we
 seek to develop a filtering function that discards unlikely hypotheses.
 The formalisation of the lexical filtering process may be found
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/formalisation.pdf>
-here\].
+[here](http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/formalisation.pdf).
 
 # TNT output for filtering of LE types
 
 One such filter function maps PTB tags output from the TNT tagger onto
 LE Types. Mappings may be derived intuitively from inspection of a
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/tnt.le.confusion.pdf>
-confusion matrix\] detailing the choices of TNT with respect to LE
-types.
+[confusion
+matrix](http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/tnt.le.confusion.pdf)
+detailing the choices of TNT with respect to LE types.
 
 An alternative approach is to programmatically find mappings based on
 the preferred outcomes of lexical filtering, (i.e. gains in parser
@@ -38,12 +37,12 @@ Frequency of LE types in JH0 parse forest:
 
 ROC plots of the TNT performance on the most frequent LE types
 
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>\]
+<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>
 
 A plot of the precision vs. lexical items filtered for each handled LE
 type:
 
-\[<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filtering.png>\]
+<http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/filtering.png>
 
 Effective threshold ranges for LE Types:
 
@@ -59,14 +58,13 @@ Effective threshold ranges for LE Types:
 
 # Related Work
 
--   Driden, R. (2009),
-    \[<http://www.dridan.com/research/papers/dridan-phdthesis.pdf> Using
-    Lexical Statistics to Improve HPSG Parsing\], PhD Thesis, Saarland
-    University
+-   Driden, R. (2009), [Using Lexical Statistics to Improve HPSG
+    Parsing](http://www.dridan.com/research/papers/dridan-phdthesis.pdf),
+    PhD Thesis, Saarland University
 
 -   Ninomiya, T., Matsuzaki, T., Miyao, Y., Tsuruoka, Y and Tsujii, J.
     (2010). HPSG Parsing with a Supertagger. In Bunt, H., Merlo, P., and
-    Nivre, J. (Eds.):
-    \[<http://www.springerlink.com/content/978-90-481-9351-6> Trends in
-    Parsing Technology: Dependency Parsing, Domain Adaptation, and Deep
-    Parsing\]. Springer, pp. 243-256.
+    Nivre, J. (Eds.): [Trends in Parsing Technology: Dependency Parsing,
+    Domain Adaptation, and Deep
+    Parsing](http://www.springerlink.com/content/978-90-481-9351-6).
+    Springer, pp. 243-256.
