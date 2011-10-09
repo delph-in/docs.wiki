@@ -4,7 +4,12 @@ arises from discussions between Melanie Siegel, Ann Copestake, Stephan
 Oepen, Dan Flickinger and Francis Bond. This page does not necessarily
 accurately reflect anyone's opinions.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Pragmatic Information in the
+    MRS](#Pragmatic_Information_in_the_MRS)
+    1.  [Unresolved issues](#Unresolved_issues)
+2.  [Current JACY implementation](#Current_JACY_implementation)
 
 # Pragmatic Information in the MRS
 
