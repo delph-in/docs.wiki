@@ -2,19 +2,20 @@
 
 The LOGON infrastructure combines about a dozen or so independently
 developed resources into an integrated MT environment. In most cases,
-the individual components (e.g. the LKB, PET, or [itsdb](/itsdb))
-function much like they would in isolated installation. However, for
-better integration of the LOGON tree, in a few cases the default
-configurations may differ from such isolated installations, and there is
-some functionality that is only activated in the LOGON universe. This
-page enumerates such divergences and LOGON-exclusive functionality, and
-aims to enable users to revert to more familiar defaults if desired.
+the individual components (e.g. the LKB, PET, or [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb)) function much like they would
+in isolated installation. However, for better integration of the LOGON
+tree, in a few cases the default configurations may differ from such
+isolated installations, and there is some functionality that is only
+activated in the LOGON universe. This page enumerates such divergences
+and LOGON-exclusive functionality, and aims to enable users to revert to
+more familiar defaults if desired.
 
 # International Character Support
 
-Since around 2006, several DELPH-IN developers have worked with
-\[<http://www.franz.com> Franz Inc.\], the developer of the Common Lisp
-system behind many of the LOGON pieces, to improve display and input of
+Since around 2006, several DELPH-IN developers have worked with [Franz
+Inc.](http://www.franz.com), the developer of the Common Lisp system
+behind many of the LOGON pieces, to improve display and input of
 international characters in the Common Lisp Interface Manage (CLIM).
 CLIM is the widget library used to build the (original) LKB graphical
 user interface. Since early 2007, the LOGON tree has been the testbed
@@ -33,7 +34,7 @@ $LC\_ALL, and value of the -locale command line argument to ACL), and to
 make sure emacs(1) and Lisp agree on the appropriate coding system. The
 LOGON tree attempts to get all of these parameters right
 'out-of-the-box', mostly by pushing for
-\[<http://www.cl.cam.ac.uk/~mgk25/unicode.html> UTF-8\] as the default
+[UTF-8](http://www.cl.cam.ac.uk/~mgk25/unicode.html) as the default
 encoding across languages. While the non-LOGON LKB binaries (see the
 [LkbInstallation](LkbInstallation) page) are not yet built using the
 latest set of CLIM patches as of late 2008, it is expected that they too
@@ -58,13 +59,14 @@ commands can be used in the multi-MRS window.
 The Redwoods tree comparison and treebanking tools support two distinct
 modes of discriminant extraction, one syntactic in nature (operating on
 HPSG derivations), the other semantic (operating on variable-free MRS
-triples). Unlike the stand-alone LKB and [itsdb](/itsdb) installations,
-the LOGON tree opts for semantic discriminant mode by default, primarily
-so as to also support comparison and treebanking of analysis results
-from non-HPSG systems. The two discriminant modes are (somewhat
-opaquely) named :classic and :modern, for syntactic and semantic
-discrimination, respectively. The LOGON default is :modern, and can be
-changed as follows
+triples). Unlike the stand-alone LKB and [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) installations, the LOGON tree
+opts for semantic discriminant mode by default, primarily so as to also
+support comparison and treebanking of analysis results from non-HPSG
+systems. The two discriminant modes are (somewhat opaquely) named
+:classic and :modern, for syntactic and semantic discrimination,
+respectively. The LOGON default is :modern, and can be changed as
+follows
 
       (setf lkb::*tree-discriminants-mode* :classic)
 
@@ -73,11 +75,13 @@ put in the per-user .lkbrc LKB start-up file in the user home directory.
 
 # \[incr tsdb()\] Skeleton Directory
 
-The LOGON tree sets the default [itsdb](/itsdb) skeleton directory to
+The LOGON tree sets the default [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) skeleton directory to
 Norwegian, reflecting the primary source language of the original LOGON
 consortium. To globally change the default skeleton directory, a command
 like the following can be executed interactive, or placed in the
-per-user .tsdbrc [itsdb](/itsdb) start-up file:
+per-user .tsdbrc [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+start-up file:
 
       (tsdb :skeletons "~/logon/lingo/lkb/src/tsdb/skeletons/english")
 
