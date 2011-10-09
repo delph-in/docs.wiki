@@ -2,7 +2,7 @@
 
 The LOGON Benchmarking Suite is a collection of scripts to execute and
 time various tasks that are representative of the LOGON MT system (and
-the larger collection of \[<http://www.delph-in.net/> DELPH-IN\] NLP
+the larger collection of [DELPH-IN](http://www.delph-in.net/) NLP
 tools). The suite is intended as a cross-platform performance meter.
 
 # Benchmarking Tasks
@@ -10,33 +10,33 @@ tools). The suite is intended as a cross-platform performance meter.
 The benchmark suite comprises the following tasks:
 
 -   **tadm** Maximum Entropy Estimation using the
-    \[<http://tadm.sourceforge.net> TADM\] learner. Given a training
-    sample of 98109 events in 1317 contexts (using 323665 features),
-    estimate parameters of a discriminative model. Without a prior and
+    [TADM](http://tadm.sourceforge.net) learner. Given a training sample
+    of 98109 events in 1317 contexts (using 323665 features), estimate
+    parameters of a discriminative model. Without a prior and
     convergence thresholds of 1e-12 (relative) and 1e-24 (absolute), we
     expect to run 493 and 446 iterations, respectively, in 32- and
     64-bit mode. This task is heavy on floating point arithmetic,
     manipulating large, sparse matrices. TADM is implemented in C++ and
-    centrally builds on the \[<http://www-unix.mcs.anl.gov/petsc/>
-    PETSc\] and \[<http://www-unix.mcs.anl.gov/tao/> TAO\] numerical
-    optimization libraries.
+    centrally builds on the [PETSc](http://www-unix.mcs.anl.gov/petsc/)
+    and [TAO](http://www-unix.mcs.anl.gov/tao/) numerical optimization
+    libraries.
 
 -   **cheap** Unification-Based Parsing using the
-    \[<http://www.delph-in.net/pet> PET\] parser and
-    \[<http://www.delph-in.net/erg> LinGO English Resource Grammar\]
-    (ERG). Using 1154 inputs from the first section of the
-    \[<http://www.emmtee.net> LOGON\] Jotunheimen corpus, the parser is
-    run in exhaustive mode with pro- and retro-active packing (imposing
-    a maximum chart size of 100,000 edges). Results are enumerated from
-    the parse forest and scored, though not recorded. The specific
-    *cheap* binary used for this benchmark (i.e. the one in the LOGON
-    tree) is compiled off the PET *main* branch with mmap() disabled.
-    This task has virtually no floating point activity but is almost
-    exclusively occupied with unifying and copying relatively large
-    feature structures: blocks of memory are allocated, initialized,
-    traversed, compared to other feature structures (where values are
-    exclusively ints), and eventually either copied or released. PET is
-    implemented in C++ with the feature structure core in pure C.
+    [PET](http://www.delph-in.net/pet) parser and [LinGO English
+    Resource Grammar](http://www.delph-in.net/erg) (ERG). Using 1154
+    inputs from the first section of the [LOGON](http://www.emmtee.net)
+    Jotunheimen corpus, the parser is run in exhaustive mode with pro-
+    and retro-active packing (imposing a maximum chart size of 100,000
+    edges). Results are enumerated from the parse forest and scored,
+    though not recorded. The specific *cheap* binary used for this
+    benchmark (i.e. the one in the LOGON tree) is compiled off the PET
+    *main* branch with mmap() disabled. This task has virtually no
+    floating point activity but is almost exclusively occupied with
+    unifying and copying relatively large feature structures: blocks of
+    memory are allocated, initialized, traversed, compared to other
+    feature structures (where values are exclusively ints), and
+    eventually either copied or released. PET is implemented in C++ with
+    the feature structure core in pure C.
 
 -   **ape**
 
@@ -48,7 +48,7 @@ The benchmark suite comprises the following tasks:
     selective unpacking (and storage) of the top-50 results. Although
     computing the inverse relation, this task is similar in nature to
     the *cheap* and *ape* tasks but using the
-    \[<http://www.delph-in.net/lkb/> LKB\] generator implemented in
+    [LKB](http://www.delph-in.net/lkb/) generator implemented in
     Common-Lisp (and executing in Allegro CL 8.0).
 
     Oddly, the *generate* task appears to benefit from having to
