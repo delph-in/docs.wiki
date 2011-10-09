@@ -46,11 +46,11 @@ Tutorial: <http://www.delph-in.net/2009/cm.pdf>
 # Publications
 
 Adolphs, Peter; Oepen, Stephan; Callmeier, Ulrich; Crysmann, Berthold;
-Flickinger, Dan & Kiefer, Bernd. 2008.
-\[<http://www.lrec-conf.org/proceedings/lrec2008/pdf/349_paper.pdf> Some
-Fine Points of Hybrid Natural Language Parsing\]. In: Proceedings of the
-Sixth International Language Resources and Evaluation (LREC-2008).
-Marrakech, Morocco. ﻿
+Flickinger, Dan & Kiefer, Bernd. 2008. [Some Fine Points of Hybrid
+Natural Language
+Parsing](http://www.lrec-conf.org/proceedings/lrec2008/pdf/349_paper.pdf).
+In: Proceedings of the Sixth International Language Resources and
+Evaluation (LREC-2008). Marrakech, Morocco. ﻿
 
     ﻿@inproceedings{adolphs_fine_2008,
       address = {Marrakech, Morocco},
