@@ -5,7 +5,7 @@ of the existing LUI browsers. It attempts to provide a high-performance
 viewer that facilitates efficient navigation, even for large AVMs.
 Following is an example of the LUI rendering of a feature structure:
 
--   <http://www.delph-in.net/lui/avm.png>
+-   <img src="http://www.delph-in.net/lui/avm.png" title="http://www.delph-in.net/lui/avm.png" class="external_image" alt="http://www.delph-in.net/lui/avm.png" />
 
 Feature structure representations of lists are displayed in a more
 conventional form, using angle brackets. For this convenience to work,
