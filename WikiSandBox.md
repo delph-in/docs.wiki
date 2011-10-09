@@ -20,13 +20,13 @@ backtick typewriter (configurable)
 [HelpOnEditing](/HelpOnEditing)
 [InterWiki](http://moinmoin.wikiwikiweb.de/InterWiki "MoinMoin")
 
-<http://purl.net/wiki/moin/> \[<http://www.python.org/> Python\]
+<http://purl.net/wiki/moin/> [Python](http://www.python.org/)
 
 <someone@the.inter.net>
 
 ### Image Link
 
-<http://c2.com/sig/wiki.gif>
+<img src="http://c2.com/sig/wiki.gif" title="http://c2.com/sig/wiki.gif" class="external_image" alt="http://c2.com/sig/wiki.gif" />
 
 ## Lists
 
@@ -45,6 +45,6 @@ Definition
 
 ### Drawing
 
-drawing:mytest
+<img src="/moin_static1910/modernized/img/attach.png" title="[ATTACH]" width="32" height="32" alt="[ATTACH]" />
 
 Here is a **new** test
