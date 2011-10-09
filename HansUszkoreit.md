@@ -1,7 +1,6 @@
 ## Hans Uszkoreit
 
-Email: [MailTo(uszkoreit AT SPAMFREE dfki DOT
-de)](/MailTo%28uszkoreit%20AT%20SPAMFREE%20dfki%20DOT%20de%29)
+Email: &lt;uszkoreit AT SPAMFREE dfki DOT de&gt;
 
 I am a computational linguist in Germany. I teach at Saarland University
 and head the Language Technology Lab at DFKI in Saarbruecken. I am PI of
