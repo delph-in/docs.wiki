@@ -1,6 +1,5 @@
-I am a Research Associate at \[<http://www.cl.cam.ac.uk> Cambridge
-University Computer Laboratory\]
-\[<http://www.cl.cam.ac.uk/Research/NL/> Natural Language And
-Information Processing Group\].
+I am a Research Associate at [Cambridge University Computer
+Laboratory](http://www.cl.cam.ac.uk) [Natural Language And Information
+Processing Group](http://www.cl.cam.ac.uk/Research/NL/).
 
-You can find my home page \[<http://www.cl.cam.ac.uk/~bmw20> here.\]
+You can find my home page [here.](http://www.cl.cam.ac.uk/~bmw20)
