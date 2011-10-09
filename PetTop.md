@@ -1,15 +1,24 @@
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+2.  [Obtaining PET](#Obtaining_PET)
+3.  [Compiling and Installing PET](#Compiling_and_Installing_PET)
+4.  [PET for developers](#PET_for_developers)
+5.  [Compiling a grammar](#Compiling_a_grammar)
+6.  [Running PET](#Running_PET)
+7.  [Tips and Tricks](#Tips_and_Tricks)
+8.  [History](#History)
 
 # Overview
 
 The PET system for efficient processing of unification-based grammars is
 an industrial strength implementation of the typed feature structure
-formalism used in \[<http://www.delph-in.net> DELPH-IN\] grammars. PET
+formalism used in [DELPH-IN](http://www.delph-in.net) grammars. PET
 reads the exact same source files (modulo some configuration options) as
-the \[<http://www.delph-in.net/lkb/> LKB\] grammar development
-environment and produces identical results. In a nutshell, PET can be
-viewed as a high-efficiency batch processing and application delivery
-engine, while the LKB mainly targets interactive grammar development.
+the [LKB](http://www.delph-in.net/lkb/) grammar development environment
+and produces identical results. In a nutshell, PET can be viewed as a
+high-efficiency batch processing and application delivery engine, while
+the LKB mainly targets interactive grammar development.
 
 Some features of PET include:
 
@@ -32,7 +41,7 @@ chart parser), flop (the grammar compiler) and fspp (tokenizer).
 # Obtaining PET
 
 PET is hosted at <http://pet.opendfki.de/>, using the
-\[<http://trac.edgewall.org/> Trac\] system. It features a Subversion
+[Trac](http://trac.edgewall.org/) system. It features a Subversion
 repository for versioned source code management, an issue tracker for
 filing bug reports and feature requests and a Wiki, where you can find
 further instructions on accessing the Subversion repository and using
@@ -41,9 +50,9 @@ well as the development tree.
 
 There are no official binary distributions of PET, and users should
 expect to compile their own executable files from source (see the next
-section). \[<http://www.ubuntu.com> Ubuntu\] users, however, can also
-obtain a compiled version of PET from the
-\[<http://cl.naist.jp/~eric-n/ubuntu-nlp/> Ubuntu NLP Repository\].
+section). [Ubuntu](http://www.ubuntu.com) users, however, can also
+obtain a compiled version of PET from the [Ubuntu NLP
+Repository](http://cl.naist.jp/~eric-n/ubuntu-nlp/).
 
 # Compiling and Installing PET
 
@@ -84,16 +93,15 @@ instructions on how to configure and compile PET.
 As of December 2006, a patch is necessary in order to use the PET svn
 repository version with the latest version of LKB. See the following
 thread in the developers mailing list:
-\[<http://lists.delph-in.net/archive/developers/2006/000691.html>\]
+<http://lists.delph-in.net/archive/developers/2006/000691.html>
 
 # PET for developers
 
 For instructions how to set up PET as a project in Eclipse, see
 [PetEclipse](PetEclipse). The Eclipse IDE for C/C++ Developers (a.k.a.
-\[<http://www.eclipse.org/cdt/> Eclipse CDT\]) offers a feature-rich
+[Eclipse CDT](http://www.eclipse.org/cdt/)) offers a feature-rich
 development platform for C++, which facilitates editing, navigating, and
-debugging C++ source code. There is a \[wiki:[PetRoadMap](PetRoadMap)
-Roadmap\].
+debugging C++ source code. There is a [Roadmap](PetRoadMap).
 
 # Compiling a grammar
 
@@ -118,20 +126,20 @@ respectively. Many other aspects of PET run-time behavior can be
 controlled using command-line options (see the [PetOptions](PetOptions)
 page), given to the flop or cheap binaries upon invocation, and
 grammar-specific settings (see the [PetParameters](PetParameters) page),
-supplied in TDL syntax as part of each grammar. Since
-\[<https://pet.opendfki.de/browser/pet/main?rev=498> revision 498 in the
-main branch\] PET employs a logging framework for configurable log
-output, which is described in [PetLogging](PetLogging). Finally, when
-using PET as a processing client to the \[incr tsdb()\]
-\[<http://www.delph-in.net/itsdb/> profiler\], some of the options and
+supplied in TDL syntax as part of each grammar. Since [revision 498 in
+the main branch](https://pet.opendfki.de/browser/pet/main?rev=498) PET
+employs a logging framework for configurable log output, which is
+described in [PetLogging](PetLogging). Finally, when using PET as a
+processing client to the \[incr tsdb()\]
+[profiler](http://www.delph-in.net/itsdb/), some of the options and
 parameters are controlled from within the \[incr tsdb()\] environment.
 
 For an ongoing discussion on a PET API, cf. [FeforPetApi](FeforPetApi).
 
 # Tips and Tricks
 
-Some notes on \[wiki:[PetRobustness](PetRobustness) robust parsing\]
-with PET: unknown word handling, memory limits and so on.
+Some notes on [robust parsing](PetRobustness) with PET: unknown word
+handling, memory limits and so on.
 
 The PET build process attempts to set appropriate mmap setting for your
 architecture. However, this automation is not always successful. If on
@@ -166,23 +174,23 @@ a Dell Precision 4100.
 
 PET was originally developed by [UlrichCallmeier](/UlrichCallmeier) at
 DFKI GmbH and Saarland University, and some of its design is documented
-in his \[<http://www.coli.uni-sb.de/~uc/thesis/thesis.pdf> 2001 MSc
-thesis\]. The software subsequently served to build a commercial email
-auto response product (by YY Technologies, Mountain View, CA), ported to
-Windows NT, generally \`hardened' (eliminating memory leakage,
-increasing robustness to exceptional situations, et al.), and extended
-in functionality and interfaces (including UniCode support, unknown word
-support, server and API library modes, lattice input, and initial MRS
-support); most of this work was done by Ulrich with help from
-[StephanOepen](StephanOepen) and [BerndKiefer](BerndKiefer) (of DFKI).
-As part of the EU-funded \[<http://www.project-deepthought.net/> Deep
-Thought\] project, Ulrich and Stephan later added support for
-subsumption-based ambiguity factoring (giving a significant improvement
-in parsing efficiency for long inputs), facilities to rank alternate
-parses according to a statistical (Maximum Entropy) parse selection
-model (which, typically, one would obtain using the
-\[<http://www.delph-in.net/redwoods> Redwoods\] tools and a
-hand-constructed treebank), and the ability to compile in the
+in his [2001 MSc
+thesis](http://www.coli.uni-sb.de/~uc/thesis/thesis.pdf). The software
+subsequently served to build a commercial email auto response product
+(by YY Technologies, Mountain View, CA), ported to Windows NT, generally
+\`hardened' (eliminating memory leakage, increasing robustness to
+exceptional situations, et al.), and extended in functionality and
+interfaces (including UniCode support, unknown word support, server and
+API library modes, lattice input, and initial MRS support); most of this
+work was done by Ulrich with help from [StephanOepen](StephanOepen) and
+[BerndKiefer](BerndKiefer) (of DFKI). As part of the EU-funded [Deep
+Thought](http://www.project-deepthought.net/) project, Ulrich and
+Stephan later added support for subsumption-based ambiguity factoring
+(giving a significant improvement in parsing efficiency for long
+inputs), facilities to rank alternate parses according to a statistical
+(Maximum Entropy) parse selection model (which, typically, one would
+obtain using the [Redwoods](http://www.delph-in.net/redwoods) tools and
+a hand-constructed treebank), and the ability to compile in the
 (Common-Lisp) MRS code base also used in the LKB, thus enabling output
 of (R)MRSs in various standard formats.
 
@@ -196,8 +204,7 @@ failures, and an XML-based input format that generalizes the
 lattice-oriented YY input mode.
 
 In 2006 [YiZhang](YiZhang) (Saarland University) added the ability to do
-\[wiki:[PetSelectiveUnpacking](PetSelectiveUnpacking) selective
-unpacking\], greatly decreasing the memory consumption for n-best
-parsing. [BartCramer](BartCramer) added the possibility to constrain the
-search space by using a PCFG-guided pruning of tasks, on the chart cell
-level.
+[selective unpacking](PetSelectiveUnpacking), greatly decreasing the
+memory consumption for n-best parsing. [BartCramer](BartCramer) added
+the possibility to constrain the search space by using a PCFG-guided
+pruning of tasks, on the chart cell level.
