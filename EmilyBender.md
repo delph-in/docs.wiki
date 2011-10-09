@@ -1,2 +1,2 @@
-Please visit my \[<http://faculty.washington.edu/ebender> home page\] at
+Please visit my [home page](http://faculty.washington.edu/ebender) at
 the University of Washington.
