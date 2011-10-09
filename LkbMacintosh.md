@@ -10,17 +10,17 @@ compile from source. (But I have not tried this myself, perhaps someone
 can confirm it.)
 
 If you have an Intel Mac with lots of memory, you have another
-alternative. First, install Windows on the Mac using
-\[<http://www.parallels.com/en/products/desktop/> Parallels Desktop\].
-This will let you run a virtual Windows machine in a window on your
-running MacOS system. Then you can install the Windows binary of LKB
-into Parallels. This seems to work flawlessly and quite efficiently. One
-caveat is that the virtual Windows machine will want to allocate its own
-chunk of memory when it is started, in order to emulate physical memory
-for Windows. You can control how much memory you want it to take; 512 MB
-has worked well for me. But of course this means that Parallels will use
-a bit over 512 MB on your computer, i.e. you'd better have 1 GB or more
-of physical memory if you want to do this.
+alternative. First, install Windows on the Mac using [Parallels
+Desktop](http://www.parallels.com/en/products/desktop/). This will let
+you run a virtual Windows machine in a window on your running MacOS
+system. Then you can install the Windows binary of LKB into Parallels.
+This seems to work flawlessly and quite efficiently. One caveat is that
+the virtual Windows machine will want to allocate its own chunk of
+memory when it is started, in order to emulate physical memory for
+Windows. You can control how much memory you want it to take; 512 MB has
+worked well for me. But of course this means that Parallels will use a
+bit over 512 MB on your computer, i.e. you'd better have 1 GB or more of
+physical memory if you want to do this.
 
 # Differences from the LKB Documentation
 
