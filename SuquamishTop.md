@@ -1,19 +1,19 @@
-The 2011 DELPH-IN Summit will take place June 25-29 at the
-\[<http://www.clearwatercasino.com/accommodations/amenities.html>
-Clearwater Resort\] (and Casino) in Suquamish, WA, near Seattle. This is
-immediately following \[<http://www.acl2011.org/> ACL 2011\], in
-Portland, OR. This Summit will be also mostly before, but slightly
-conflicting with \[<http://www.icml-2011.org/> ICML 2011\] in Bellevue,
-WA.
+The 2011 DELPH-IN Summit will take place June 25-29 at the [Clearwater
+Resort](http://www.clearwatercasino.com/accommodations/amenities.html)
+(and Casino) in Suquamish, WA, near Seattle. This is immediately
+following [ACL 2011](http://www.acl2011.org/), in Portland, OR. This
+Summit will be also mostly before, but slightly conflicting with [ICML
+2011](http://www.icml-2011.org/) in Bellevue, WA.
 
 ## Photos
 
--   \[<http://erbonzo.smugmug.com/Travel/DELPH-IN-2011/17767368_9pDZBj>
-    Emily's photos\] (To keep this out of the search engine indices,
-    I've put in the name of the location as a password.)
+-   [Emily's
+    photos](http://erbonzo.smugmug.com/Travel/DELPH-IN-2011/17767368_9pDZBj)
+    (To keep this out of the search engine indices, I've put in the name
+    of the location as a password.)
 
--   \[<https://picasaweb.google.com/106261683885290415644/Suquamish?authkey=Gv1sRgCP_gy5_A3OzgJQ>
-    Sanghoun's photos\]
+-   [Sanghoun's
+    photos](https://picasaweb.google.com/106261683885290415644/Suquamish?authkey=Gv1sRgCP_gy5_A3OzgJQ)
 
 ## Accommodations
 
@@ -39,15 +39,15 @@ The registration fee will be a US$200 per person. (Costs are partially
 offset by a generous donation from the Utilika Foundation.) The
 registration fee covers meeting room rental, coffee breaks and lunch for
 all five days, plus the excursion/banquet on June 26th. You can register
-and pay by credit card with this
-\[<http://www.regonline.com/Register/Checkin.aspx?EventID=986288>
-registration link\] or register on-site and pay in cash. Additional
-excursion tickets are $90 each.
+and pay by credit card with this [registration
+link](http://www.regonline.com/Register/Checkin.aspx?EventID=986288) or
+register on-site and pay in cash. Additional excursion tickets are $90
+each.
 
 ## Activities/Climate (what to bring)
 
-\[<http://www.weather.com/weather/tenday/USWA0440> 10 day weather
-forecast for Suquamish, WA\]
+[10 day weather forecast for Suquamish,
+WA](http://www.weather.com/weather/tenday/USWA0440)
 
 The Seattle area has been having an unusually cold spring, thanks to a
 strong La Niña effect. It is not known yet but not unlikely that this
@@ -67,25 +67,26 @@ indoor swimming pool and an outdoor hot tub.
 ## Local attractions
 
 -   Seattle PI
-    \[<http://www.seattlepi.com/connelly/433452_JOELWEEKEND.html?source=rss>
-    reaction\] to New York Times
-    \[<http://travel.nytimes.com/2011/01/09/travel/09where-to-go.html?scp=1&sq=top%2041&st=cse>"
-    write-up\] of local destinations.
+    [reaction](http://www.seattlepi.com/connelly/433452_JOELWEEKEND.html?source=rss)
+    to New York Times
+    [write-up](http://travel.nytimes.com/2011/01/09/travel/09where-to-go.html?scp=1&sq=top%2041&st=cse%22)
+    of local destinations.
 
--   \[<http://www.bbc.com/travel/feature/20110120-seattles-fremont-neighbourhood>
-    BBC article\] on Fremont, mostly accurate.
+-   [BBC
+    article](http://www.bbc.com/travel/feature/20110120-seattles-fremont-neighbourhood)
+    on Fremont, mostly accurate.
 
--   \[<http://theochocolate.com/> Theo Chocolates\]
+-   [Theo Chocolates](http://theochocolate.com/)
 
--   \[<http://www.frommers.com/destinations/seattle/0032020035.html>
-    Frommers walking tour\] of Fremont
+-   [Frommers walking
+    tour](http://www.frommers.com/destinations/seattle/0032020035.html)
+    of Fremont
 
--   \[<http://www.pikeplacemarket.org/> Pike Place Market\] (including
-    \[<http://www.historylink.org/index.cfm?DisplayPage=output.cfm&File_Id=2075>
-    the original Starbucks\])
+-   [Pike Place Market](http://www.pikeplacemarket.org/) (including [the
+    original
+    Starbucks](http://www.historylink.org/index.cfm?DisplayPage=output.cfm&File_Id=2075))
 
--   \[<http://www.seattleartmuseum.org/visit/osp/> Olympic Sculpture
-    Park\]
+-   [Olympic Sculpture Park](http://www.seattleartmuseum.org/visit/osp/)
 
 ## Transportation
 
@@ -102,22 +103,20 @@ Sea-Tac airport, you can take Link Light Rail to downtown to catch the
 ferry. Get off at the Pioneer Square station, which is again about half
 a mile from the ferry terminal.
 
--   \[<http://www.wsdot.com/ferries/schedule/ScheduleDetailByRoute.aspx?route=sea-bi>
-    Seattle/Bainbridge ferry schedule\]
+-   [Seattle/Bainbridge ferry
+    schedule](http://www.wsdot.com/ferries/schedule/ScheduleDetailByRoute.aspx?route=sea-bi)
 
--   \[<http://tickets.amtrak.com/itd/amtrak> Amtrak\] search PDX to SEA
+-   [Amtrak](http://tickets.amtrak.com/itd/amtrak) search PDX to SEA
 
--   \[<http://maps.google.com/maps?f=d&source=s_d&saddr=516+3rd+Avenue,+Seattle,+WA+98104-2392+(AmTrak-King+Street+Station)&daddr=Seattle+Ferry+Terminal,+Seattle,+King,+Washington&hl=en&geocode=FW1N1gIddWS1-CFmWdge4xcu1w%3BFdFb1gId8ES1-CnZIwDrr2qQVDFO23-W8-lepg&mra=prev&sll=47.600685,-122.334195&sspn=0.008913,0.021672&ie=UTF8&z=16>
-    Directions\] from King St station (Amtrak in Seattle) to ferry
-    terminal\]
+-   [Directions](http://maps.google.com/maps?f=d&source=s_d&saddr=516+3rd+Avenue,+Seattle,+WA+98104-2392+(AmTrak-King+Street+Station)&daddr=Seattle+Ferry+Terminal,+Seattle,+King,+Washington&hl=en&geocode=FW1N1gIddWS1-CFmWdge4xcu1w%3BFdFb1gId8ES1-CnZIwDrr2qQVDFO23-W8-lepg&mra=prev&sll=47.600685,-122.334195&sspn=0.008913,0.021672&ie=UTF8&z=16)
+    from King St station (Amtrak in Seattle) to ferry terminal\]
 
--   \[<http://maps.google.com/maps?f=d&source=s_d&saddr=Sea-Tac+Airport,+Seattle,+WA&daddr=Seattle+Ferry+Terminal,+Seattle,+King,+Washington&hl=en&geocode=FVbu0wIdHdK1-CG3N9zHxNnTmQ%3BFdFb1gId8ES1-CnZIwDrr2qQVDFO23-W8-lepg&mra=ls&dirflg=r&ttype=dep&date=05%2F18%2F11&time=3:00pm&noexp=0&noal=0&sort=def&sll=47.62694,-122.339725&sspn=0.570135,1.387024&ie=UTF8&z=11&start=0>
-    Directions\] from Sea-Tac airport to ferry terminal, via Link Light
-    Rail.
+-   [Directions](http://maps.google.com/maps?f=d&source=s_d&saddr=Sea-Tac+Airport,+Seattle,+WA&daddr=Seattle+Ferry+Terminal,+Seattle,+King,+Washington&hl=en&geocode=FVbu0wIdHdK1-CG3N9zHxNnTmQ%3BFdFb1gId8ES1-CnZIwDrr2qQVDFO23-W8-lepg&mra=ls&dirflg=r&ttype=dep&date=05%2F18%2F11&time=3:00pm&noexp=0&noal=0&sort=def&sll=47.62694,-122.339725&sspn=0.570135,1.387024&ie=UTF8&z=11&start=0)
+    from Sea-Tac airport to ferry terminal, via Link Light Rail.
 
 ## Schedule
 
--   \[wiki:[SuquamishSchedule](SuquamishSchedule) Schedule Page\]
+-   [Schedule Page](SuquamishSchedule)
 
 -   **25-27** Plenary
 
@@ -129,17 +128,14 @@ a mile from the ferry terminal.
 
 -   2011 7th Summit: Suquamish/Seattle (quasi-co-located with ACL)
 
--   2010 6th Summit: \[wiki:[ParisTop](ParisTop) Paris\] (co-located
-    with HPSG)
+-   2010 6th Summit: [Paris](ParisTop) (co-located with HPSG)
 
--   2009 5th Summit: \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
+-   2009 5th Summit: [Barcelona](BarcelonaTop)
 
--   2008 4th Summit: \[wiki:[KyotoTop](KyotoTop) Kyoto\] (co-located
-    with HPSG)
+-   2008 4th Summit: [Kyoto](KyotoTop) (co-located with HPSG)
 
--   2007 3rd Summit: \[wiki:[BerlinTop](BerlinTop) Berlin\]
+-   2007 3rd Summit: [Berlin](BerlinTop)
 
--   2006 2nd Summit: \[wiki:[FeforTop](FeforTop) Fefor\]
+-   2006 2nd Summit: [Fefor](FeforTop)
 
--   2005 1st Summit: \[wiki:[LisbonTop](LisbonTop) Lisbon\] (co-located
-    with HPSG)
+-   2005 1st Summit: [Lisbon](LisbonTop) (co-located with HPSG)
