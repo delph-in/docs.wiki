@@ -2,8 +2,8 @@
 
 The so-called LOGON distribution (please see the [LogonTop](LogonTop)
 page, for general background) includes pre-compiled binaries of the
-\[<http://www.delph-in.net/pet> PET\] parsing system. To support a
-variety of user needs, there are binaries for a range of different
+[PET](http://www.delph-in.net/pet) parsing system. To support a variety
+of user needs, there are binaries for a range of different
 configurations, 'hidden' behind wrapper scripts that provide a
 command-line option, to select a specific binary. Furthermore, the
 scripts prepare the run-time environment for the pre-compiled binaries,
@@ -53,10 +53,10 @@ though may over time have critical fixes back-ported to it) and will
 continue (at least for the foreseeable future) to provide functionality
 that in around 2010 was judged deprecated by the PET developers and is
 thus not actively supported (and likely to disappear in newer versions;
-please see the PET
-\[<http://lists.delph-in.net/archive/developers/2010/001476.html>
-mailing list\] for details). Stable *flop* and *cheap* binaries, in the
-LOGON tree, are activated through the -s option to the wrapper scripts.
+please see the PET [mailing
+list](http://lists.delph-in.net/archive/developers/2010/001476.html) for
+details). Stable *flop* and *cheap* binaries, in the LOGON tree, are
+activated through the -s option to the wrapper scripts.
 
 Bleeding-edge *testing* versions, on the other hand, may not always be
 available and will typically target a small sub-community of 'power'
@@ -87,12 +87,12 @@ without an extra initial argument, e.g. (mirroring an earlier example):
 In addition to the three configurations above, the LOGON *flop* and
 *cheap* wrapper scripts provide some limited support for running a
 user-provided (locally compiled) binary. These are activated by the -d
-(for DFKI) and -l (local) options; please see the
-\[<http://svn.emmtee.net/trunk/bin/cheap> source code\] for further
-information (or contact [StephanOepen](StephanOepen) directly).
-Furthermore, the selection of a specific *cheap* configuration can be
-short-circuited by virtue of the $LOGONCHEAP environment variable (in
-which case, no extra command-line option must be supplied), e.g.
+(for DFKI) and -l (local) options; please see the [source
+code](http://svn.emmtee.net/trunk/bin/cheap) for further information (or
+contact [StephanOepen](StephanOepen) directly). Furthermore, the
+selection of a specific *cheap* configuration can be short-circuited by
+virtue of the $LOGONCHEAP environment variable (in which case, no extra
+command-line option must be supplied), e.g.
 
       LOGONCHEAP=~/src/pet/repp/debug/cheap/cheap \
         cheap -repp -tagger -cm -default-les=all -timeout=60 english.grm
