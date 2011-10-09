@@ -1,8 +1,9 @@
 # Reading List
 
 -   Yao-zhong Zhang, Takuya Matsuzaki, & Jun’ichi Tsujii (2010).
-    \[<http://www.aclweb.org/anthology/C/C10/C10-1144.pdf> Forest-guided
-    Supertagger Training\]. COLING 2010
+    [Forest-guided Supertagger
+    Training](http://www.aclweb.org/anthology/C/C10/C10-1144.pdf).
+    COLING 2010
 
 RD: Superficially relevant, but not really comparable. As far as I
 understand, they use a CFG approximation of the parse forest as a filter
@@ -68,13 +69,13 @@ since its not trying to estimate the joint probability anymore?
 
 ### More complicated
 
--   \[<http://www.sls.csail.mit.edu/sls/publications/2003/glass.csl2003.pdf>
-    A probabilistic framework for segment-based speech recognition\]
+-   [A probabilistic framework for segment-based speech
+    recognition](http://www.sls.csail.mit.edu/sls/publications/2003/glass.csl2003.pdf)
     Glass(2003): uses varying length segments, rather than constant
     acoustic frames
 
--   \[<http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.80.8512&rep=rep1&type=pdf>
-    Graphical model architectures for speech recognition\] Bilmes &
-    Bartels (2005): I've been meaning to look at hierarchical models
-    since I talked about them with Mark Johnson 2 years ago, maybe I
-    should actually read this :slightly\_smiling\_face:
+-   [Graphical model architectures for speech
+    recognition](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.80.8512&rep=rep1&type=pdf)
+    Bilmes & Bartels (2005): I've been meaning to look at hierarchical
+    models since I talked about them with Mark Johnson 2 years ago,
+    maybe I should actually read this :slightly\_smiling\_face:
