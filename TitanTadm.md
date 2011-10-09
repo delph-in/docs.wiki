@@ -6,31 +6,31 @@ please see the [TitanTop](TitanTop) page for background.
 In order to eliminate the current biggest bottleneck in the DELPH-IN
 toolchain, turn-around times in machine learning experiments need to be
 reduced substantially. The Toolkit for Advanced Discriminative Modeling
-(\[<http://tadm.sf.net> TADM\]) is the main machine learning component
-used in DELPH-IN research to date. TADM estimates the parameters of
-so-called discriminative, log-linear (or exponential) statistical
-models, where the result of this process can subsequently serve to
-probabilistically rank competing hypotheses, say directing the parser
-towards the most probable analysis.
+([TADM](http://tadm.sf.net)) is the main machine learning component used
+in DELPH-IN research to date. TADM estimates the parameters of so-called
+discriminative, log-linear (or exponential) statistical models, where
+the result of this process can subsequently serve to probabilistically
+rank competing hypotheses, say directing the parser towards the most
+probable analysis.
 
 TADM is implemented in C++, built on top of the
-\[<http://www.mcs.anl.gov/petsc/petsc-2/> PETSc\] and
-\[<http://www.mcs.anl.gov/research/projects/tao/> TAO\] libraries, and
-was originally developed by \[<http://www-rohan.sdsu.edu/~malouf/> Rob
-Malouf\] (then at the University of Groningen, The Netherlands). A group
-of active TADM users, collaborating with Rob, hosted the project at
+[PETSc](http://www.mcs.anl.gov/petsc/petsc-2/) and
+[TAO](http://www.mcs.anl.gov/research/projects/tao/) libraries, and was
+originally developed by [Rob Malouf](http://www-rohan.sdsu.edu/~malouf/)
+(then at the University of Groningen, The Netherlands). A group of
+active TADM users, collaborating with Rob, hosted the project at
 SourceForge around 2004 and consolidated existing patches (including
 some from UiO). Otherwise, there has been no active TADM development in
 recent years, and available documentation is sparse.
 
 TADM is applied to training data (typically in the form of millions or
-billions of integer-coded 'features') prepared using the [itsdb](/itsdb)
-software (see the [TitanItsdb](TitanItsdb) page), and a single
-estimation run can take several cpu hours. In searching for
-best-performing model parameters, dozens or hundreds of distinct
-configurations need to be tested, typically each by means of ten-fold
-cross validation. Hence, in current development, TADM throughput is the
-primary bottleneck.
+billions of integer-coded 'features') prepared using the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) software (see the
+[TitanItsdb](TitanItsdb) page), and a single estimation run can take
+several cpu hours. In searching for best-performing model parameters,
+dozens or hundreds of distinct configurations need to be tested,
+typically each by means of ten-fold cross validation. Hence, in current
+development, TADM throughput is the primary bottleneck.
 
 Reportedly, a parallel version of TADM was available locally at
 Groningen in the late 1990s (customized for MPICH and Myrinet), and the
@@ -75,9 +75,8 @@ a TADM source tree as follows
       svn co http://logon.emmtee.net/tadm/trunk tadm
 
 To compile, you will need (at least) copies of PETsc and TAO (in the
-right versions) installed. Please see the general TADM
-\[<http://tadm.sourceforge.net/install.txt> installation instructions\]
-for details.
+right versions) installed. Please see the general TADM [installation
+instructions](http://tadm.sourceforge.net/install.txt) for details.
 
 Starting in September 2009, VD staff should install TADM and inspect the
 source code; according to the TADM SourceForge pages, there is at least
@@ -88,7 +87,8 @@ or various implementations of auxiliary libraries, notably BLAS and
 LAPACK.
 
 Once we have an MPI-enabled version of TADM, we should jointly look at
-integration with the [itsdb](/itsdb) experimentation environment, i.e.
-find out how to best make use of parallel parameter estimation where
-each TADM job is part of a larger sequence of experiments, controlled
-from [itsdb](/itsdb).
+integration with the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+experimentation environment, i.e. find out how to best make use of
+parallel parameter estimation where each TADM job is part of a larger
+sequence of experiments, controlled from [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb).
