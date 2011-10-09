@@ -1,6 +1,6 @@
 There are some emacs lisp extensions to make life easier when you are
-running the \[wiki:[LkbTop](LkbTop) LKB\] from within
-\[wiki:[LkbEmacs](LkbEmacs) emacs\] in the file lkb.el.
+running the [LKB](LkbTop) from within [emacs](LkbEmacs) in the file
+lkb.el.
 
 It sets up a menu, which is fairly self explanatory, and some
 keybindings to save precious key strokes.
