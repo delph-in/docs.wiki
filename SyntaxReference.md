@@ -7,7 +7,34 @@ This page tries to use each supported markup element at least once.
     '''Index'''
     [[TableOfContents(2)]]
 
-**Index** [TableOfContents(2)](/TableOfContents%282%29)
+**Index**
+
+Contents
+
+1.  [Headers](#Headers)
+    1.  [Header 2](#Header_2)
+2.  [Font styles](#Font_styles)
+    1.  [Syntax Hilighting](#Syntax_Hilighting)
+3.  [Smileys](#Smileys)
+4.  [Hyperlinks](#Hyperlinks)
+    1.  [Internal](#Internal)
+    2.  [External](#External)
+    3.  [Escaping WikiNames](#Escaping_WikiNames)
+5.  [Blockquote](#Blockquote)
+6.  [Bullet list](#Bullet_list)
+7.  [Numbered list](#Numbered_list)
+8.  [Decriptions + Definitions](#Decriptions_.2B-_Definitions)
+9.  [Code display](#Code_display)
+10. [Tables](#Tables)
+    1.  [General table layout and HTML like
+        options](#General_table_layout_and_HTML_like_options)
+    2.  [Cell width](#Cell_width)
+    3.  [Spanning rows and columns](#Spanning_rows_and_columns)
+    4.  [Alignment](#Alignment)
+    5.  [Colors](#Colors)
+    6.  [CSV Tables](#CSV_Tables)
+11. [Rules](#Rules)
+12. [Macros](#Macros)
 
 # Headers
 
@@ -37,7 +64,17 @@ Normal text, *emphasized*, **strong**, <span class="u">underline</span>,
 
 # Smileys
 
-[ShowSmileys](/ShowSmileys)
+|            |                      |     |            |                           |     |            |                      |     |            |                 |
+|------------|----------------------|-----|------------|---------------------------|-----|------------|----------------------|-----|------------|-----------------|
+| **Markup** | **Display**          |     | **Markup** | **Display**               |     | **Markup** | **Display**          |     | **Markup** | **Display**     |
+| X-(        | :rage:               |     | :D         | :grin:                    |     | &lt;:(     | :mask:               |     | :o         | :anguished:     |
+| :(         | :confused:           |     | :)         | :slightly\_smiling\_face: |     | B\)        | :sunglasses:         |     | :))        | :rofl:          |
+| ;)         | :wink:               |     | /!\\       | :warning:                 |     | &lt;!&gt;  | :warning:            |     | (!)        | :bulb:          |
+| :-?        | :stuck\_out\_tongue: |     | :\\        | :confounded:              |     | &gt;:&gt;  | :imp:                |     | \|)        | :monocle\_face: |
+| :-(        | :frowning\_face:     |     | :-)        | :smiley:                  |     | B-)        | :nerd\_face:         |     | :-))       | :rofl:          |
+| ;-)        | :wink:               |     | \|-)       | :pensive:                 |     | (./)       | :white\_check\_mark: |     | {OK}       | :ok:            |
+| {X}        | :x:                  |     | {i}        | :information\_source:     |     | {1}        | :one:                |     | {2}        | :two:           |
+| {3}        | :three:              |     | {\*}       | :star:                    |     | {o}        | :star:               |     |            |                 |
 
 # Hyperlinks
 
@@ -66,7 +103,7 @@ Normal text, *emphasized*, **strong**, <span class="u">underline</span>,
 
     [#anchorname Anchor Link]
 
-\[\#anchorname Anchor Link\]
+[Anchor Link](/SyntaxReference#anchorname)
 
 ## External
 
@@ -86,31 +123,30 @@ Normal text, *emphasized*, **strong**, <span class="u">underline</span>,
 
 -   <http://moin.sourceforge.net/>
 
--   \[<http://moin.sourceforge.net/>\]
+-   <http://moin.sourceforge.net/>
 
--   \[<http://moin.sourceforge.net/> [MoinMoin](MoinMoin) Sourceforge
-    Homepage\]
+-   [MoinMoin Sourceforge Homepage](http://moin.sourceforge.net/)
 
 -   \[^<http://moin.sourceforge.net/> [MoinMoin](MoinMoin) Sourceforge
     Homepage - in new window\]
 
--   \[<http://moin.sourceforge.net/moinmoin.gif>\]
-
 -   <http://moin.sourceforge.net/moinmoin.gif>
 
--   \[<http://moin.sourceforge.net/moinmoin.gif> moinmoin.gif\]
+-   <img src="http://moin.sourceforge.net/moinmoin.gif" title="http://moin.sourceforge.net/moinmoin.gif" class="external_image" alt="http://moin.sourceforge.net/moinmoin.gif" />
+
+-   [moinmoin.gif](http://moin.sourceforge.net/moinmoin.gif)
 
 -   [InterWiki](http://www.usemod.com/cgi-bin/mb.pl?InterWiki "MeatBall")
 
--   wiki:[MeatBall/InterWiki](/MeatBall/InterWiki)
+-   [InterWiki](http://www.usemod.com/cgi-bin/mb.pl?InterWiki "MeatBall")
 
--   \[wiki:[MeatBall/InterWiki](/MeatBall/InterWiki)\]
+-   [InterWiki](http://www.usemod.com/cgi-bin/mb.pl?InterWiki "MeatBall")
 
--   \[wiki:[MeatBall/InterWiki](/MeatBall/InterWiki)
-    [InterWiki](InterWiki) page on [MeatBall](/MeatBall)\]
+-   [InterWiki page on
+    MeatBall](http://www.usemod.com/cgi-bin/mb.pl?InterWiki "MeatBall")
 
--   \[<file://servername/full/path/to/file/filename%20with%20spaces.txt>
-    Click here to read filename with spaces.txt\]
+-   [Click here to read filename with
+    spaces.txt](file://servername/full/path/to/file/filename%20with%20spaces.txt)
 
 -   <jh@web.de>
 
@@ -286,5 +322,4 @@ Definition
     '''[[PageCount]]''' pages
     [[RandomPage]]
 
-[Anchor(anchorname)](/Anchor%28anchorname%29)
-**[PageCount](/PageCount)** pages [RandomPage](RandomPage)
+**1267** pages [JacyInstallation](JacyInstallation)
