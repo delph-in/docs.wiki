@@ -7,13 +7,13 @@ feature structures (jointly with other DELPH-IN software using the same
 formalism).
 
 The primary documentation on the LKB is provided by the book
-\[<http://cslipublications.stanford.edu/site/1575862603.shtml>
-Implementing Typed Feature Structure Grammars\]. Excerpts from the book
-provide an \[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf>
-tour of the LKB\] (although see [LkbInstallation](LkbInstallation) for
-revised installation instructions) and the
-\[<http://cslipublications.stanford.edu/pdf/1575862603usersmanual.pdf>
-user manual\].
+[Implementing Typed Feature Structure
+Grammars](http://cslipublications.stanford.edu/site/1575862603.shtml).
+Excerpts from the book provide an [tour of the
+LKB](http://cslipublications.stanford.edu/pdf/1575862603h.pdf) (although
+see [LkbInstallation](LkbInstallation) for revised installation
+instructions) and the [user
+manual](http://cslipublications.stanford.edu/pdf/1575862603usersmanual.pdf).
 
 These pages are intended to provide documentation for aspects of the LKB
 not covered by the book, including recent developments. The use of a
@@ -32,9 +32,8 @@ the following topics:
 -   [LkbCopyright](LkbCopyright): Copyright and Licensing;
 
 -   [LkbInstallation](LkbInstallation): Obtaining, Installing and
-    Running the LKB;
-    (\[<http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB>
-    Live CD: Knoppix LKB\])
+    Running the LKB; ([Live CD: Knoppix
+    LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB))
 
 -   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor;
 
@@ -66,8 +65,8 @@ the following topics:
 -   [LkbGeneration](LkbGeneration): Information and notes on generating
     with the LKB
 
--   \[wiki:[LkbLtdb](LkbLtdb) Lexical Type Database\]: A web interface
-    to the lexicon (and treebanks). Thia is an add-on to the main LKB.
+-   [Lexical Type Database](LkbLtdb): A web interface to the lexicon
+    (and treebanks). Thia is an add-on to the main LKB.
 
 Other pages can be found by entering Lkb in the wiki search box. Please
 check this site regularly to see the LKB wiki grow. Or, if you are a
@@ -80,40 +79,39 @@ Small sample grammars are downloadable as described in
 [LkbInstallation](LkbInstallation). Larger scale resources which may be
 freely downloadable include:
 
--   The \[<http://www.delph-in.net/matrix/> Matrix\]: a starter kit for
+-   The [Matrix](http://www.delph-in.net/matrix/): a starter kit for
     developing HPSG grammars.
 
--   The \[<http://www.delph-in.net/erg/> English Resource Grammar\]
-    (ERG). Note that it requires at least 500 MBytes of RAM to run with
-    the LKB. The latest version of the ERG may require the latest
-    version of the LKB and not run on earlier versions.
+-   The [English Resource Grammar](http://www.delph-in.net/erg/) (ERG).
+    Note that it requires at least 500 MBytes of RAM to run with the
+    LKB. The latest version of the ERG may require the latest version of
+    the LKB and not run on earlier versions.
 
--   The \[<http://www.delph-in.net/jacy/> JACY\] grammar: a
-    broad-coverage HPSG implementation for Japanese.
+-   The [JACY](http://www.delph-in.net/jacy/) grammar: a broad-coverage
+    HPSG implementation for Japanese.
 
--   The \[<http://www.delph-in.net/mgrg/> Modern Greek Resource
-    Grammar\]: a medium-size grammar at this point (August 2005).
+-   The [Modern Greek Resource Grammar](http://www.delph-in.net/mgrg/):
+    a medium-size grammar at this point (August 2005).
 
 # Projects
 
 Projects which have made extensive use of the LKB include:
 
--   \[<http://www.emmtee.net/> LOGON\]
+-   [LOGON](http://www.emmtee.net/)
 
--   \[<http://www.sciborg.org.uk> [SciBorg](/SciBorg)\]
+-   [SciBorg](http://www.sciborg.org.uk)
 
--   \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> Korean Resource
-    Grammar\]
+-   [Korean Resource
+    Grammar](http://web.khu.ac.kr/~jongbok/projects/krg.html)
 
--   \[<http://www.informatics.susx.ac.uk/research/nlp/cogent/> COGENT\]
+-   [COGENT](http://www.informatics.susx.ac.uk/research/nlp/cogent/)
 
--   \[<http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6>
-    Robust Semantic Interpretation (ROSIE)\]
+-   [Robust Semantic Interpretation
+    (ROSIE)](http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6)
 
--   \[<http://www.project-deepthought.net/>
-    [DeepThought](/DeepThought)\]
+-   [DeepThought](http://www.project-deepthought.net/)
 
--   \[<http://verbmobil.dfki.de/> VerbMobil\]
+-   [!VerbMobil](http://verbmobil.dfki.de/)
 
 -   ACQUILEX I and II
 
