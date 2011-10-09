@@ -1,4 +1,6 @@
-[Navigation(slides)](/Navigation%28slides%29)
+|                       |
+|-----------------------|
+| No parent page found! |
 
 # Title
 
