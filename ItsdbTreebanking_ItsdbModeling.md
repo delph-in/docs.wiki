@@ -2,33 +2,44 @@
 
 This page presents user-supplied information, hence may be inaccurate in
 some details, or not necessarily reflect use patterns anticipated by the
-[itsdb](/itsdb) developers. This page was initiated by
-[FrancisBond](FrancisBond); please feel free to make additions or
-corrections as you see fit. However, before revising this page, one
-should be reasonably confident of the information given being correct.
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct.
 
 # Overview
 
-[TableOfContents(2)](/TableOfContents%282%29)
+Contents
+
+1.  [Page Status](#Page_Status)
+2.  [Overview](#Overview)
+3.  [Training a Scoring Model](#Training_a_Scoring_Model)
+    1.  [Scoring](#Scoring)
+    2.  [Using a Scoring Model in PET and the
+        LKB](#Using_a_Scoring_Model_in_PET_and_the_LKB)
+    3.  [Calculating a Baseline](#Calculating_a_Baseline)
+4.  [Training a scoring model using a batch
+    script](#Training_a_scoring_model_using_a_batch_script)
 
 # Training a Scoring Model
 
-If you have treebanked a profile, and have Rob Malouf's
-\[<http://tadm.sourceforge.net/> TADM: Toolkit for Advanced
-Discriminative Modeling\], in particular the program tadm installed,
-then you can train a scoring model which PET ([PetTop](PetTop)) can use.
-However, current [itsdb](/itsdb) training and evaluation code assumes a
-small number of patches to TADM that have yet to be incorporated into
-the \[<http://tadm.sourceforge.net/> [SourceForge](/SourceForge)
-repository\]; feel free to contact [StephanOepen](StephanOepen) for
-details. A pre-compiled binary is available as part of the
-\[wiki:[LogonTop](LogonTop) LOGON tree\], and quite generally all
-[itsdb](/itsdb) machine learning and experimentation (MLE) functionality
-is best supported in the LOGON environment. Look in the sub-directory
-lingo/redwoods/ for examples of how to create virtual profiles and run
-extensive batch runs, e.g. populating a feature cache, training models,
-and executing a grid search for optimal feature selection and estimation
-parameters.
+If you have treebanked a profile, and have Rob Malouf's [TADM: Toolkit
+for Advanced Discriminative Modeling](http://tadm.sourceforge.net/), in
+particular the program tadm installed, then you can train a scoring
+model which PET ([PetTop](PetTop)) can use. However, current [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) training and evaluation code
+assumes a small number of patches to TADM that have yet to be
+incorporated into the [SourceForge
+repository](http://tadm.sourceforge.net/); feel free to contact
+[StephanOepen](StephanOepen) for details. A pre-compiled binary is
+available as part of the [LOGON tree](LogonTop), and quite generally all
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) machine learning and
+experimentation (MLE) functionality is best supported in the LOGON
+environment. Look in the sub-directory lingo/redwoods/ for examples of
+how to create virtual profiles and run extensive batch runs, e.g.
+populating a feature cache, training models, and executing a grid search
+for optimal feature selection and estimation parameters.
 
 Select the treebanked profile (left-click), or profiles (click in the
 radio buttons) and then select *Trees \| Train* from the menus. It will
@@ -110,7 +121,7 @@ consider items where the results are resolved to a single parse:
 # Training a scoring model using a batch script
 
 Use the redwood script
-\[<http://svn.emmtee.net/trunk/lingo/redwoods/train.lisp> train.lisp\].
+[train.lisp](http://svn.emmtee.net/trunk/lingo/redwoods/train.lisp).
 
     ./load train.lisp
 
