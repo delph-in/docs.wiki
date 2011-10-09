@@ -1,9 +1,27 @@
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview of LKB's idiom detection
+    mechanism](#Overview_of_LKB.27s_idiom_detection_mechanism)
+2.  [Example](#Example)
+3.  [Implementation](#Implementation)
+    1.  [idioms.mtr and mtr.tdl](#idioms.mtr_and_mtr.tdl)
+    2.  [The Lexicon](#The_Lexicon)
+    3.  [Configuration of Relevant
+        Rules](#Configuration_of_Relevant_Rules)
+        1.  [matrix.tdl](#matrix.tdl)
+        2.  [fundamentals.tdl](#fundamentals.tdl)
+        3.  [rule-types.tdl](#rule-types.tdl)
+    4.  [roots.tdl, script, user-fns.lsp, and
+        globals.lsp](#roots.tdl.2C_script.2C_user-fns.lsp.2C_and_globals.lsp)
+        1.  [roots.tdl](#roots.tdl)
+        2.  [script](#script)
+        3.  [user-fns.lsp](#user-fns.lsp)
+        4.  [globals.lsp](#globals.lsp)
 
 This page describes how to implement idioms in a DELPH-IN Grammar,
-taking \[wiki:[JacyTop](JacyTop) Jacy\] as an example. The basic idea is
-that \[wiki:[LkbTop](LkbTop) LKB\] checks if all the constituents (or
-PREDs) of an idiom appear in an (MRS output of) sentence.
+taking [Jacy](JacyTop) as an example. The basic idea is that
+[LKB](LkbTop) checks if all the constituents (or PREDs) of an idiom
+appear in an (MRS output of) sentence.
 
 # Overview of LKB's idiom detection mechanism
 
