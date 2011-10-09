@@ -1,7 +1,7 @@
 # Overview
 
-The \[<http://www.emmtee.net> LOGON\] consortium holds its final meeting
-from June 6 through June 8, 2007, in \[<http://www.geilo.no/> Geilo\],
+The [LOGON](http://www.emmtee.net) consortium holds its final meeting
+from June 6 through June 8, 2007, in [Geilo](http://www.geilo.no/),
 Norway. Focussing on its Norwegian-English MT demonstrator, the
 consortium will highlight scientific accomplishments, present and
 discuss black- and glass-box evaluation results on held-out data,
@@ -25,65 +25,65 @@ perspectives for further hybridization of MT approaches and our views on
 the utility (if any) of \`deep' NLP paradigms in general. Guests will be
 invited to contribute presentations on their own work and visions.
 
--   |                    |         |                                                                                   |               |
-    |:------------------:|:-------:|:---------------------------------------------------------------------------------:|:-------------:|
-    | *Wedneday, June 6* |         |                                                                                   |               |
-    |     **Start**      | **End** |                                     **Topic**                                     | **Presenter** |
-    |       12:30        |  13:30  |                                       Lunch                                       |               |
-    |       13:30        |  15:30  |                               Chapter Harmonization                               |     *all*     |
-    |       15:30        |  16:00  |                                      Coffee                                       |               |
-    |       16:00        |  18:00  | \[<http://share.emmtee.net/pub/bscw.cgi/d64412/book.pdf> Chapter Harmonization \] |     *all*     |
-    |       19:30        |         |                                      Dinner                                       |               |
+-   |                    |         |                                                                               |               |
+    |:------------------:|:-------:|:-----------------------------------------------------------------------------:|:-------------:|
+    | *Wedneday, June 6* |         |                                                                               |               |
+    |     **Start**      | **End** |                                   **Topic**                                   | **Presenter** |
+    |       12:30        |  13:30  |                                     Lunch                                     |               |
+    |       13:30        |  15:30  |                             Chapter Harmonization                             |     *all*     |
+    |       15:30        |  16:00  |                                    Coffee                                     |               |
+    |       16:00        |  18:00  | [Chapter Harmonization](http://share.emmtee.net/pub/bscw.cgi/d64412/book.pdf) |     *all*     |
+    |       19:30        |         |                                    Dinner                                     |               |
 
-    |                    |         |                                                                                                                            |                                                                              |
-    |:------------------:|:-------:|:--------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|
-    | *Thursday, June 7* |         |                                                                                                                            |                                                                              |
-    |     **Start**      | **End** |                                                         **Topic**                                                          |                                **Presenter**                                 |
-    |       09:30        |  10:00  |                    \[<http://share.emmtee.net/pub/bscw.cgi/d64416/welcome.pdf> Welcome & Introduction\]                    |                               Jan Tore Lønning                               |
-    |       10:00        |  11:00  |               \[<http://share.emmtee.net/pub/bscw.cgi/d64124/overview.pdf> The LOGON Demonstrator: Summary\]               |                                Stephan Oepen                                 |
-    |       11:00        |  11:30  |                                                           Coffee                                                           |                                                                              |
-    |       11:30        |  12:30  |                \[<http://share.emmtee.net/pub/bscw.cgi/d64412/blackbox.pdf> Black-Box Evaluation Results\]                 |           Torbjørn Nordgård, Janne Bondi Johannessen, Lars Nygaard           |
-    |       12:30        |  13:00  |                                                         Discussion                                                         |                                                                              |
-    |       13:00        |  14:00  |                                                           Lunch                                                            |                                                                              |
-    |       14:00        |  14:45  | \[<http://share.emmtee.net/pub/bscw.cgi/d64238/parsing.pdf> [NorGram](/NorGram) In-Depth: Semantic Parsing for Norwegian\] |                   Helge Dyvik, Paul Meurer, Victoria Rosén                   |
-    |       14:45        |  15:30  |            \[<http://share.emmtee.net/pub/bscw.cgi/d64176/erg.pdf> ERG: Adapting a Resource Grammar for LOGON\]            |                                Dan Flickinger                                |
-    |       15:30        |  16:00  |                                                           Coffee                                                           |                                                                              |
-    |       16:00        |  16:30  |            \[<http://share.emmtee.net/pub/bscw.cgi/d64128/reranking.pdf> Discriminative End-to-End Re-Ranking\]            |                Erik Velldal, Stephan Oepen, Jan Tore Lønning                 |
-    |       16:30        |  17:00  |                                         Glass-Box Evaluation: Where we Went Astray                                         | Dan Flickinger, Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen |
-    |       19:30        |         |                                              Banquet (*takk for prosjektet*)                                               |                                                                              |
+    |                    |         |                                                                                                             |                                                                              |
+    |:------------------:|:-------:|:-----------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|
+    | *Thursday, June 7* |         |                                                                                                             |                                                                              |
+    |     **Start**      | **End** |                                                  **Topic**                                                  |                                **Presenter**                                 |
+    |       09:30        |  10:00  |              [Welcome & Introduction](http://share.emmtee.net/pub/bscw.cgi/d64416/welcome.pdf)              |                               Jan Tore Lønning                               |
+    |       10:00        |  11:00  |         [The LOGON Demonstrator: Summary](http://share.emmtee.net/pub/bscw.cgi/d64124/overview.pdf)         |                                Stephan Oepen                                 |
+    |       11:00        |  11:30  |                                                   Coffee                                                    |                                                                              |
+    |       11:30        |  12:30  |          [Black-Box Evaluation Results](http://share.emmtee.net/pub/bscw.cgi/d64412/blackbox.pdf)           |           Torbjørn Nordgård, Janne Bondi Johannessen, Lars Nygaard           |
+    |       12:30        |  13:00  |                                                 Discussion                                                  |                                                                              |
+    |       13:00        |  14:00  |                                                    Lunch                                                    |                                                                              |
+    |       14:00        |  14:45  | [NorGram In-Depth: Semantic Parsing for Norwegian](http://share.emmtee.net/pub/bscw.cgi/d64238/parsing.pdf) |                   Helge Dyvik, Paul Meurer, Victoria Rosén                   |
+    |       14:45        |  15:30  |      [ERG: Adapting a Resource Grammar for LOGON](http://share.emmtee.net/pub/bscw.cgi/d64176/erg.pdf)      |                                Dan Flickinger                                |
+    |       15:30        |  16:00  |                                                   Coffee                                                    |                                                                              |
+    |       16:00        |  16:30  |      [Discriminative End-to-End Re-Ranking](http://share.emmtee.net/pub/bscw.cgi/d64128/reranking.pdf)      |                Erik Velldal, Stephan Oepen, Jan Tore Lønning                 |
+    |       16:30        |  17:00  |                                 Glass-Box Evaluation: Where we Went Astray                                  | Dan Flickinger, Helge Dyvik, Victoria Rosén, Jan Tore Lønning, Stephan Oepen |
+    |       19:30        |         |                                       Banquet (*takk for prosjektet*)                                       |                                                                              |
 
-    |                  |         |                                                                                                                                           |                   |
-    |:----------------:|:-------:|:-----------------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
-    | *Friday, June 8* |         |                                                                                                                                           |                   |
-    |    **Start**     | **End** |                                                                 **Topic**                                                                 |   **Presenter**   |
-    |      09:00       |  09:30  |                                                             Data and Domains                                                              |   John Carroll    |
-    |      09:30       |  10:00  | \[<http://share.emmtee.net/bscw/bscw.cgi/d64132/treebanks.pdf> Treebanks, Translation, Information and Grammaticality\] (internal access) | Koenraad de Smedt |
-    |      10:00       |  10:30  |                                             Discussion: Portability across Domains and Genres                                             |       *all*       |
-    |      10:30       |  11:00  |                                                                  Coffee                                                                   |                   |
-    |      11:00       |  11:30  |                \[<http://share.emmtee.net/pub/bscw.cgi/d64137/jaen.pdf> Some Issues in Adapting the LOGON Infrastructure\]                |   Francis Bond    |
-    |      11:30       |  12:00  |          \[<http://share.emmtee.net/pub/bscw.cgi/d64213/euromatrix.pdf> [EuroMatrix](/EuroMatrix): Architectures for Hybrid MT\]          |  Andreas Eisele   |
-    |      12:00       |  12:30  |                                                    Discussion: Lessons Learned Lately                                                     |       *all*       |
-    |      12:30       |  14:00  |                                                                   Lunch                                                                   |                   |
-    |      14:00       |  14:45  |                                        Some Remarks on Translation, Machine Translation, and LOGON                                        |    Martin Kay     |
-    |      14:45       |  15:30  |                                            Discussion: Advances and Regression in MT Research                                             |       *all*       |
-    |      15:30       |  16:00  |                                                                  Coffee                                                                   |                   |
-    |      16:00       |  17:00  |                                                       Discussion: Where to Go Next?                                                       |       *all*       |
+    |                  |         |                                                                                                                                        |                   |
+    |:----------------:|:-------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+    | *Friday, June 8* |         |                                                                                                                                        |                   |
+    |    **Start**     | **End** |                                                               **Topic**                                                                |   **Presenter**   |
+    |      09:00       |  09:30  |                                                            Data and Domains                                                            |   John Carroll    |
+    |      09:30       |  10:00  | [Treebanks, Translation, Information and Grammaticality](http://share.emmtee.net/bscw/bscw.cgi/d64132/treebanks.pdf) (internal access) | Koenraad de Smedt |
+    |      10:00       |  10:30  |                                           Discussion: Portability across Domains and Genres                                            |       *all*       |
+    |      10:30       |  11:00  |                                                                 Coffee                                                                 |                   |
+    |      11:00       |  11:30  |                [Some Issues in Adapting the LOGON Infrastructure](http://share.emmtee.net/pub/bscw.cgi/d64137/jaen.pdf)                |   Francis Bond    |
+    |      11:30       |  12:00  |                 [EuroMatrix: Architectures for Hybrid MT](http://share.emmtee.net/pub/bscw.cgi/d64213/euromatrix.pdf)                  |  Andreas Eisele   |
+    |      12:00       |  12:30  |                                                   Discussion: Lessons Learned Lately                                                   |       *all*       |
+    |      12:30       |  14:00  |                                                                 Lunch                                                                  |                   |
+    |      14:00       |  14:45  |                                      Some Remarks on Translation, Machine Translation, and LOGON                                       |    Martin Kay     |
+    |      14:45       |  15:30  |                                           Discussion: Advances and Regression in MT Research                                           |       *all*       |
+    |      15:30       |  16:00  |                                                                 Coffee                                                                 |                   |
+    |      16:00       |  17:00  |                                                     Discussion: Where to Go Next?                                                      |       *all*       |
 
 # Organizational
 
-The meeting will be held at \[<http://www.drholms.no/> Dr. Holms Hotel\]
-in \[<http://www.geilo.no/> Geilo\], Norway. Geilo is a mountain village
-in Southern Norway and traditional winter resort. It is best reached in
-a little over three hours by \[<http://www.nsb.no> train\] from either
-Oslo or Bergen. In Geilo, the hotel is within easy walking distance from
-the train station (around 250 meters, according to Jan Tore). The hotel
-is prepared to pick up participants from the station; please make prior
+The meeting will be held at [Dr. Holms Hotel](http://www.drholms.no/) in
+[Geilo](http://www.geilo.no/), Norway. Geilo is a mountain village in
+Southern Norway and traditional winter resort. It is best reached in a
+little over three hours by [train](http://www.nsb.no) from either Oslo
+or Bergen. In Geilo, the hotel is within easy walking distance from the
+train station (around 250 meters, according to Jan Tore). The hotel is
+prepared to pick up participants from the station; please make prior
 arrangements with the hotel directly, in case you require transfer
 assistance in Geilo. For travel to and from Oslo airport, please see the
-\[<http://eamt.emmtee.net> EAMT 2006\] conference pages. The
-\[<http://www.flytoget.no> airport express train\] takes approximately
-twenty minutes between Gardermoen (the airport) and Oslo S (the main
-train station).
+[EAMT 2006](http://eamt.emmtee.net) conference pages. The [airport
+express train](http://www.flytoget.no) takes approximately twenty
+minutes between Gardermoen (the airport) and Oslo S (the main train
+station).
 
 -   |          |            |              |           |
     |----------|------------|--------------|-----------|
@@ -128,18 +128,18 @@ following day may afford greater flexibility for those traveling abroad.
     | 9-jun    | 14:40     | 17:52      |
 
 For those having to stay overnight in Oslo prior to their departing
-flight, the
-\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzr>
-Radisson Gardemoen\] hotel at the airport may be the most convenient.
-Using a little more time to explore Oslo, the
-\[<http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzh>
-Radisson Plaza\] or \[<http://www.thonhotels.no/astoria> Astoria\]
-hotels are both very close to the downtain train station.
+flight, the [Radisson
+Gardemoen](http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzr)
+hotel at the airport may be the most convenient. Using a little more
+time to explore Oslo, the [Radisson
+Plaza](http://www.radissonsas.com/servlet/ContentServer?pagename=RadissonSAS/integration/hotelInfo&hotelCode=oslzh)
+or [Astoria](http://www.thonhotels.no/astoria) hotels are both very
+close to the downtain train station.
 
 Should people want to explore some more of Norway, the
-\[<http://eamt.emmtee.net/index.php?page=5#fun> EAMT\] pages have some
+[EAMT](http://eamt.emmtee.net/index.php?page=5#fun) pages have some
 suggestions and pointers. Geilo is a good starting location for the
-famed \[<http://www.norwaynutshell.com/> Norway in a Nutshell\] tour.
+famed [Norway in a Nutshell](http://www.norwaynutshell.com/) tour.
 
 # Participants
 
