@@ -1,22 +1,20 @@
-The fifth \[<http://www.delph-in.net> DELPH-IN\] Summit will be held
+The fifth [DELPH-IN](http://www.delph-in.net) Summit will be held
 between July 20 - 24, 2009 in Barcelona, Spain.
 
 ## Location
 
 The meeting will take place at the Universitat de Barcelona
-(\[<http://www.ub.edu>\]), Gran Via de les Corts Catalanes 585, 08007
-Barcelona (\[<http://www.ub.edu/mapes/pu1.htm>\]), at "Sala de
-Professors" (5th Floor) and room 3.5 (3rd floor), both equipped with
-wireless internet access, of the "Edifici Carner" (Entrance from Aribau,
-2).
+(<http://www.ub.edu>), Gran Via de les Corts Catalanes 585, 08007
+Barcelona (<http://www.ub.edu/mapes/pu1.htm>), at "Sala de Professors"
+(5th Floor) and room 3.5 (3rd floor), both equipped with wireless
+internet access, of the "Edifici Carner" (Entrance from Aribau, 2).
 
 ## Dinner
 
 Thursday evening around 9:00\~9:30pm at "Saramero" (Pg. Joan de Borbó,
 78 – Metro "Barceloneta")
 
-[see
-map](http://maps.google.com/maps?f=d&source=s_d&saddr=Pla%C3%A7a+de+la+Universitat&daddr=Passeig+de+Joan+de+Borb%C3%B3,+78,+08003,+Barcelona,+Barcelona,+Catalonia,+Spain&geocode=FUKAdwIdjAchAA%3BFRVWdwIdSGYhAA&hl=en&mra=cc&dirflg=w&sll=41.38072,2.176095&sspn=0.018065,0.033474&ie=UTF8&t=h&z=15)
+[\[http://maps.google.com/maps?f=d&source=s\_d&saddr=Pla%C3%A7a+de+la+Universitat&daddr=Passeig+de+Joan+de+Borb%C3%B3,+78,+08003,+Barcelona,+Barcelona,+Catalonia,+Spain&geocode=FUKAdwIdjAchAA%3BFRVWdwIdSGYhAA&hl=en&mra=cc&dirflg=w&sll=41.38072,2.176095&sspn=0.018065,0.033474&ie=UTF8&t=h&z=15](/%5Bhttp%3A//maps.google.com/maps%3Ff%3Dd%26source%3Ds_d%26saddr%3DPla%25C3%25A7a+de+la+Universitat%26daddr%3DPasseig+de+Joan+de+Borb%25C3%25B3%2C+78%2C+08003%2C+Barcelona%2C+Barcelona%2C+Catalonia%2C+Spain%26geocode%3DFUKAdwIdjAchAA%253BFRVWdwIdSGYhAA%26hl%3Den%26mra%3Dcc%26dirflg%3Dw%26sll%3D41.38072%2C2.176095%26sspn%3D0.018065%2C0.033474%26ie%3DUTF8%26t%3Dh%26z%3D15)\]
 
 ## Aims of the Meeting
 
@@ -70,15 +68,15 @@ like to make a reservation for a hotel room." They should then email you
 back and ask your reservation request.
 
 We also recommend the "Investigadors" Residence, c./ Hospital 64
-(\[<http://www.resa.es/eng/residencias/investigadors/>\])
+(<http://www.resa.es/eng/residencias/investigadors/>)
 
 ## Info on transportation
 
 For transport in Barcelona Airport visit
-\[<http://www.barcelona-airport.com/eng/transport_eng.htm>\].
+<http://www.barcelona-airport.com/eng/transport_eng.htm>.
 
 For all info you might need about public transportation in Barcelona
-visit \[<http://www.tmb.cat/en_US/home.jsp>\].
+visit <http://www.tmb.cat/en_US/home.jsp>.
 
 ## Previous and Future Meetings
 
@@ -86,15 +84,15 @@ visit \[<http://www.tmb.cat/en_US/home.jsp>\].
 
 -   2010 ???
 
--   2009 \[wiki:BarcelonaTop Barcelona\]
+-   2009 [Barcelona](BarcelonaTop)
 
--   2008 \[wiki:[KyotoTop](KyotoTop) Kyoto\]
+-   2008 [Kyoto](KyotoTop)
 
--   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
+-   2007 [Berlin](BerlinTop)
 
--   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
+-   2006 [Fefor](FeforTop)
 
--   2005 \[wiki:[LisbonTop](LisbonTop) Lisbon\]
+-   2005 [Lisbon](LisbonTop)
 
 ## Contact
 
