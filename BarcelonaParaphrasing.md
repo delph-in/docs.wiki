@@ -41,9 +41,9 @@
 
 Some existing discussions:
 
--   \[wiki:[RmrsParaphrasing](RmrsParaphrasing) Early discussions\]
+-   [Early discussions](RmrsParaphrasing)
 
--   \[wiki:[ParaTop](ParaTop) Paraphrasing Top page\]
+-   [Paraphrasing Top page](ParaTop)
 
 ===Overview===
 
