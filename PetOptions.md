@@ -65,7 +65,7 @@
 \`-mrs\[=mode\]\`  
 -   compute MRS semantics (in specified mode). The combination
     -tsdbdump dir -mrs (without arguments) outputs the MRS in the
-    [itsdb](/itsdb) profile.
+    [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile.
 
     Modes are **mrs**: MRS as text (default); **mrx**: MRS as xml;
 
