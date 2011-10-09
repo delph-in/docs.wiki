@@ -3,20 +3,20 @@
 This wiki is a reference for Grammar Matrix developers. Users of the
 Grammar Matrix should start from [MatrixTop](MatrixTop).
 
-Below we have information about the \[\#repository SVN repository\],
-\[\#configuration configuration\], the \[\#directory directory
-structure\], and \[\#links other links\].
+Below we have information about the [SVN
+repository](/MatrixDevTop#repository),
+[configuration](/MatrixDevTop#configuration), the [directory
+structure](/MatrixDevTop#directory), and [other
+links](/MatrixDevTop#links).
 
 # Matrix Developers links
-
-[Anchor(links)](/Anchor%28links%29)
 
 A collection of documentation regarding the Matrix project, aimed at
 Matrix developers.
 
--   \["Updating the Customization System"\]
+-   [Updating\_the\_Customization\_System](Updating_the_Customization_System)
 
--   \["matrixdef File Syntax"\]
+-   [matrixdef\_File\_Syntax](matrixdef_File_Syntax)
 
 -   [MatrixDevConventions](MatrixDevConventions) (Listing of global
     variables and other conventions)
@@ -31,20 +31,19 @@ Matrix developers.
 
 -   [PythonIdioms](PythonIdioms)
 
--   \["MatrixTDBProcedures"\] (Current as of Sept 2009, for MatrixTDB2)
+-   [MatrixTDBProcedures](MatrixTDBProcedures) (Current as of Sept 2009,
+    for MatrixTDB2)
 
--   \["MatrixTDB2Tables"\] (2009 version switched to MatrixTDB2 from
-    MatrixTDB)
+-   [MatrixTDB2Tables](MatrixTDB2Tables) (2009 version switched to
+    MatrixTDB2 from MatrixTDB)
 
 -   [MatrixValidationDebugging](MatrixValidationDebugging) (Deprecated.
-    See the section on \[\#matrixpy matrix.py\])
+    See the section on [matrix.py](/MatrixDevTop#matrixpy))
 
 -   [MatrixDevBlueprints](MatrixDevBlueprints) (Ideas and proposals for
     Matrix development)
 
 # Matrix Repository
-
-[Anchor(repository)](/Anchor%28repository%29)
 
     svn co svn://lemur.ling.washington.edu/shared/matrix matrix
 
@@ -55,11 +54,7 @@ u.washington.edu as the domain)
 
 # Configuration
 
-[Anchor(configuration)](/Anchor%28configuration%29)
-
 ## CUSTOMIZATIONROOT
-
-[Anchor(customizationroot)](/Anchor%28customizationroot%29)
 
 Several matrix.py commands (such as "install", "vivify", and
 "regression-test") require the environment variable CUSTOMIZATIONROOT to
@@ -86,8 +81,6 @@ or like this for a branch:
     export CUSTOMIZATIONROOT=~/matrix/branches/mybranch/gmcs
 
 ## Matrix.py
-
-[Anchor(matrixpy)](/Anchor%28matrixpy%29)
 
 matrix.py is a top-level script used mainly by developers to do a wide
 range of tasks, such as customization, validation, unit-testing,
@@ -168,15 +161,14 @@ prints the following (as of 2011.04.26):
 
 # Directory Structure
 
-[Anchor(directory)](/Anchor%28directory%29)
-
-If you get the repository using the command \[\#repository above\], you
-will see three subdirectories: branches, tags, and trunk. Each of these
-contain a copy of the Matrix code (a "branch"), but "trunk" is the
-official version, "tags" contains frozen snapshots (e.g. the version
-used for a dissertation, etc.), and "branches" contains development
-versions. The directory structure detailed below explains the
-directories and files for a single branch (e.g. in trunk):
+If you get the repository using the command
+[above](/MatrixDevTop#repository), you will see three subdirectories:
+branches, tags, and trunk. Each of these contain a copy of the Matrix
+code (a "branch"), but "trunk" is the official version, "tags" contains
+frozen snapshots (e.g. the version used for a dissertation, etc.), and
+"branches" contains development versions. The directory structure
+detailed below explains the directories and files for a single branch
+(e.g. in trunk):
 
     doc/         [publications and documents related to the system]
     gmcs/        [most of the code resides here]
