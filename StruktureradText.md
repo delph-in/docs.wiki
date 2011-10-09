@@ -3,8 +3,7 @@ beskriva dokumentets strukture. För att läsa om nästa generations
 strukturerad text, se
 [ReStructuredText](http://moinmoin.wikiwikiweb.de/ReStructuredText "MoinMoin")
 och
-\[<http://dev.zope.org/Members/jim/StructuredTextWiki/StructuredTextNG>
-here\].
+[here](http://dev.zope.org/Members/jim/StructuredTextWiki/StructuredTextNG).
 
 En strukturerad sträng består av en sekvens av paragrafer åtsklijda av
 en eller flera blankrader. Varje stycke har en nivå som är definierad av
