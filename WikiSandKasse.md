@@ -17,13 +17,13 @@ accent grave skrivemaskine (hvis det er aktiveret i opsætningen)
 [HjælpTilRedigering](/Hj%C3%A6lpTilRedigering)
 [InterWiki](http://moinmoin.wikiwikiweb.de/InterWiki "MoinMoin")
 
-<http://purl.net/wiki/moin/> \[<http://www.python.org/> Python\]
+<http://purl.net/wiki/moin/> [Python](http://www.python.org/)
 
 <nogen@det.store.internet>
 
 ### Henvisning til billeder
 
-<http://c2.com/sig/wiki.gif>
+<img src="http://c2.com/sig/wiki.gif" title="http://c2.com/sig/wiki.gif" class="external_image" alt="http://c2.com/sig/wiki.gif" />
 
 ## Lister
 
@@ -42,4 +42,4 @@ Definition
 
 ### Tegning
 
-drawing:min\_test
+<img src="/moin_static1910/modernized/img/attach.png" title="[ATTACH]" width="32" height="32" alt="[ATTACH]" />
