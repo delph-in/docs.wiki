@@ -14,9 +14,8 @@ or corrections as you see fit.
     (see [MachineTranslationTop](MachineTranslationTop))
 
 In this case, the monolingual machine translation should use the
-*external* MRS exposed by the Semantic Interface
-(\[wiki:[RmrsSemi](RmrsSemi) SEM-I\]), not the internal MRS, for the
-following reasons:
+*external* MRS exposed by the Semantic Interface ([SEM-I](RmrsSemi)),
+not the internal MRS, for the following reasons:
 
 1.  the SEM-I is the interface to outside resources, such as
     [WordNet](/WordNet), which may also be used in generation
@@ -36,6 +35,7 @@ done manually at present.
 
 Bond, Francis, Eric Nichols, Darren Scott Appling, Michael Paul (2008)
 
--   \[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2008-iwslt-smt-para.pdf>
-    Improving Statistical Machine Translation by Paraphrasing the
-    Training Data\], In IWSLT-2008.
+-   [Improving Statistical Machine Translation by Paraphrasing the
+    Training
+    Data](http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2008-iwslt-smt-para.pdf),
+    In IWSLT-2008.
