@@ -1,19 +1,20 @@
 ### Introduction
 
 The discussion started with some
-\[<http://www.kecl.ntt.co.jp/icl/mtg/members/bond/pubs/2005-delphin-testing.pdf>
-slides\] based on ideas from [AnnCopestake](AnnCopestake).
+[slides](http://www.kecl.ntt.co.jp/icl/mtg/members/bond/pubs/2005-delphin-testing.pdf)
+based on ideas from [AnnCopestake](AnnCopestake).
 
 ### DELPH-IN Testing Volunteers
 
 The following people agreed to be the offical testers for their
 grammars. They are responsible for checking that the grammar performs as
 expected with the various software components that it uses, such as the
-LKB, the lexical DB, PET and [itsdb](/itsdb). The testers should join
-the \[<http://lists.delph-in.net/mailman/listinfo/developers> developers
-mailing list\] and will be asked from time to time to check a new
-release against a standard release, using whatever test set is
-appropriate for their grammar.
+LKB, the lexical DB, PET and [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb). The testers should join the
+[developers mailing
+list](http://lists.delph-in.net/mailman/listinfo/developers) and will be
+asked from time to time to check a new release against a standard
+release, using whatever test set is appropriate for their grammar.
 
 |                               |                                       |
 |:------------------------------|:--------------------------------------|
