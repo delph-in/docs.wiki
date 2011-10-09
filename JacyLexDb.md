@@ -1,8 +1,16 @@
-Jacy uses the light weight version of the lexical database
-(\[wiki:[LkbLexDbSingleUser](LkbLexDbSingleUser) Single User\] mode).
-(2006-09-06: incomplete initial documentation --- details may change)
+Jacy uses the light weight version of the lexical database ([Single
+User](LkbLexDbSingleUser) mode). (2006-09-06: incomplete initial
+documentation --- details may change)
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Database Fields](#Database_Fields)
+    1.  [TDL Fields](#TDL_Fields)
+    2.  [All Fields](#All_Fields)
+2.  [Lexicon Interaction with CVS](#Lexicon_Interaction_with_CVS)
+3.  [Set Up](#Set_Up)
+4.  [ToDo](#ToDo)
+5.  [Priveleges](#Priveleges)
 
 # Database Fields
 
@@ -78,9 +86,8 @@ Defined in japanese/lex/su-init.sql
 
 # Set Up
 
-Set up the database as described in the
-\[wiki:[LkbLexDbSingleUser](LkbLexDbSingleUser) Single User\] page, then
-load the lexicon from CVS.
+Set up the database as described in the [Single
+User](LkbLexDbSingleUser) page, then load the lexicon from CVS.
 
 -   Connect to the database (normally called jacy)
 
