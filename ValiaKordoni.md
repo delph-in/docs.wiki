@@ -1,9 +1,8 @@
 ## Valia Kordoni
 
-Homepage : \[<http://www.coli.uni-saarland.de/~kordoni>\]
+Homepage : <http://www.coli.uni-saarland.de/~kordoni>
 
-Email address : [MailTo(kordoni AT PASDEPOURRIELS coli DOT uni-sb DOT
-de)](/MailTo%28kordoni%20AT%20PASDEPOURRIELS%20coli%20DOT%20uni-sb%20DOT%20de%29)
+Email address : &lt;kordoni AT PASDEPOURRIELS coli DOT uni-sb DOT de&gt;
 
 Phone: +49 681 302 4682
 
