@@ -1,18 +1,28 @@
 # Overview
 
-The fourth \[<http://www.delph-in.net> DELPH-IN\] Summit was held
-between July 31 and Aug 3rd, 2008 in Kyoto, Japan, directly following
-\[<http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/>
-HPSG-2008\].
+The fourth [DELPH-IN](http://www.delph-in.net) Summit was held between
+July 31 and Aug 3rd, 2008 in Kyoto, Japan, directly following
+[HPSG-2008](http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/).
 
 New:
 
--   \[<http://www.kyoto-np.co.jp/article.php?mid=P2008080200056&genre=K1&area=K20>
-    We were in the news! (Kyoto Newspaper)\]
+-   [We were in the news! (Kyoto
+    Newspaper)](http://www.kyoto-np.co.jp/article.php?mid=P2008080200056&genre=K1&area=K20)
 
 -   DELPH-IN 2009 to be held in Barcelona
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+    1.  [Aims of the Meeting](#Aims_of_the_Meeting)
+    2.  [Registration](#Registration)
+    3.  [Location](#Location)
+    4.  [Accommodation](#Accommodation)
+2.  [Program](#Program)
+3.  [Photos](#Photos)
+4.  [Previous and Future Meetings](#Previous_and_Future_Meetings)
+5.  [Contact](#Contact)
+    1.  [Local Organizers](#Local_Organizers)
 
 ## Aims of the Meeting
 
@@ -32,24 +42,20 @@ closed summit, you need to be on the
 
 ## Location
 
-The meeting will take place in
-\[<http://www.keihanna-park.jp/kouen_taniai.html#kouen_bizitasenta>
-Keihanna Commerative Park Visitor's center\], in the Kansai Science and
-Culture City. This is near the
-\[<http://www.atr.jp/html/access/access.html> ATR\],
-\[<http://www.kecl.ntt.co.jp/rps/index.html> NTT Communication Science
-\] and \[<http://www2.nict.go.jp/x/x151/index_en.html> NICT\] research
-labs\].
+The meeting will take place in [Keihanna Commerative Park Visitor's
+center](http://www.keihanna-park.jp/kouen_taniai.html#kouen_bizitasenta),
+in the Kansai Science and Culture City. This is near the
+[ATR](http://www.atr.jp/html/access/access.html), [NTT Communication
+Science](http://www.kecl.ntt.co.jp/rps/index.html) and
+[NICT](http://www2.nict.go.jp/x/x151/index_en.html) research labs\].
 
-[http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html
-How to get
-there](http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html%20How%20to%20get%20there)
+[How to get
+there](/%5Bhttp%3A//www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/access-delphin.html)\]
 
 ## Accommodation
 
-Please see the HPSG-2008
-\[<http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/hotel-e.html>
-accommodation page\].
+Please see the HPSG-2008 [accommodation
+page](http://www2.nict.go.jp/x/x161/en/member/bond/hpsg-2008/hotel-e.html).
 
 Note that you need to book your hotel before the end of June to get the
 discount.
@@ -84,11 +90,11 @@ Here is a summary:
 
 # Photos
 
--   \[<http://picasaweb.google.com/emily.m.bender/DELPHINKeihanna?authkey=G_AVl1T7Hjg>
-    Emily's picasa album\]
+-   [Emily's picasa
+    album](http://picasaweb.google.com/emily.m.bender/DELPHINKeihanna?authkey=G_AVl1T7Hjg)
 
--   \[<http://picasaweb.google.com/bec.dridan/NagashiSMen> Rebecca's
-    Nagashi Sōmen photos\]
+-   [Rebecca's Nagashi Sōmen
+    photos](http://picasaweb.google.com/bec.dridan/NagashiSMen)
 
 # Previous and Future Meetings
 
@@ -96,15 +102,15 @@ Here is a summary:
 
 -   2010 ???
 
--   2009 \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
+-   2009 [Barcelona](BarcelonaTop)
 
 -   2008 Kyoto (co-located with HPSG)
 
--   2007 \[wiki:[BerlinTop](BerlinTop) Berlin\]
+-   2007 [Berlin](BerlinTop)
 
--   2006 \[wiki:[FeforTop](FeforTop) Fefor\]
+-   2006 [Fefor](FeforTop)
 
--   2005 \[wiki:[LisbonTop](LisbonTop) Lisbon\] (co-located with HPSG)
+-   2005 [Lisbon](LisbonTop) (co-located with HPSG)
 
 # Contact
 
