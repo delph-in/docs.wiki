@@ -92,7 +92,7 @@ the tree to reside (and make sure you have at least four gigabytes of
 available disk space), and execute the following command from the Un\*x
 shell:
 
-      svn checkout http://svn.emmtee.net/tags/barcelona logon
+      svn checkout http://svn.emmtee.net/trunk logon
 
 Depending on the quality of your Internet connection (and proximity to
 the University of Oslo), this initial download may take between ten
