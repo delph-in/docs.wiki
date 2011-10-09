@@ -1,32 +1,30 @@
 Norsource is an HPSG-based grammar of Norwegian developed at NTNU.
 
--   \[wiki:[NorsourceDownload](NorsourceDownload) Download Information\]
-    (LGPL-LR)
+-   [Download Information](NorsourceDownload) (LGPL-LR)
 
--   \[wiki:[NorsourceSummary](NorsourceSummary) Grammar Summary\]
+-   [Grammar Summary](NorsourceSummary)
 
--   \[<http://www.ling.hf.ntnu.no/forskning/norsource/index.html>
-    External Homepage\]
+-   [External
+    Homepage](http://www.ling.hf.ntnu.no/forskning/norsource/index.html)
 
--   Used in the Norwegian/Japanese MT system \[wiki:[NoJa](NoJa) Noja\]
+-   Used in the Norwegian/Japanese MT system [Noja](NoJa)
 
 ## Some Papers
 
--   Lars Hellan (2005)
-    \[<http://csli-publications.stanford.edu/HPSG/6/hellan.pdf>
-    Implementing Norwegian Reflexives in an HPSG Grammar\]
+-   Lars Hellan (2005) [Implementing Norwegian Reflexives in an HPSG
+    Grammar](http://csli-publications.stanford.edu/HPSG/6/hellan.pdf)
 
     -   *The Proceedings of the 12th International Conference on
-        Head-Driven Phrase Structure Grammar
-        (\[<http://csli-publications.stanford.edu/HPSG/6/> HPSG
-        2005\])*, Workshop pp 519–539
+        Head-Driven Phrase Structure Grammar ([HPSG
+        2005](http://csli-publications.stanford.edu/HPSG/6/))*, Workshop
+        pp 519–539
 
--   Dorothee Beermann and Lars Hellan (2004)
-    \[<http://csli-publications.stanford.edu/HPSG/5/beermann-hellan.pdf>
-    Semantic Decomposition in a Computational HPSG Grammar: A Treatment
-    of Aspect and Context-Dependent Directionals\]
+-   Dorothee Beermann and Lars Hellan (2004) [Semantic Decomposition in
+    a Computational HPSG Grammar: A Treatment of Aspect and
+    Context-Dependent
+    Directionals](http://csli-publications.stanford.edu/HPSG/5/beermann-hellan.pdf)
 
     -   *The Proceedings of the 11th International Conference on
-        Head-Driven Phrase Structure Grammar
-        (\[<http://csli-publications.stanford.edu/HPSG/5/> HPSG
-        2004\])*, Workshop pp 357-377
+        Head-Driven Phrase Structure Grammar ([HPSG
+        2004](http://csli-publications.stanford.edu/HPSG/5/))*, Workshop
+        pp 357-377
