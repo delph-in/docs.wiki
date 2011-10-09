@@ -31,7 +31,7 @@ Thu, 23 Aug 1135-1300
 
     -   US/BC: ERG+GG online demo only displays tree + MRS
 
-    -   AC: \[<http://www.w3c.org/TR/xslt> XSLT\] is not for linguists,
+    -   AC: [XSLT](http://www.w3c.org/TR/xslt) is not for linguists,
         computer scientist necessary in addition
 
     -   SD/RB: useful generic tree transformation language
@@ -51,14 +51,14 @@ Thu, 23 Aug 1135-1300
     -   US: applet in Heart of Gold, TFS DTD in documentation
 
     -   Oe: what tools do exist?
-        -   \[wiki:[LkbTop](LkbTop) LKB\] (X11)
+        -   [LKB](LkbTop) (X11)
 
-        -   \[<http://www-tsujii.is.s.u-tokyo.ac.jp/moriv/> MoriV\]
+        -   [MoriV](http://www-tsujii.is.s.u-tokyo.ac.jp/moriv/)
 
-        -   \[<http://erg.emmtee.net/> ERG online demo\]
+        -   [ERG online demo](http://erg.emmtee.net/)
 
-        -   \[<http://www.dfki.de/~uschaefer/delph-in/sproutputapplet>
-            SProUTput applet\]
+        -   [SProUTput
+            applet](http://www.dfki.de/~uschaefer/delph-in/sproutputapplet)
 
         -   ... ?
 
@@ -114,7 +114,7 @@ Thu, 23 Aug 1135-1300
     -   visibility at international conferences (thank DELPH-IN in
         papers)
 
--   Discussion on \[<http://www.delph-in.net> DELPH-IN web page\]
+-   Discussion on [DELPH-IN web page](http://www.delph-in.net)
 
     -   mention DELPH-IN on homepage of members
     -   automatically gather DELPH-IN-related bibliography data from
