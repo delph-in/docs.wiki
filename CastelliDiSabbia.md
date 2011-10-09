@@ -22,7 +22,7 @@ altra notazione per spaziatura fissa (configurabile)
 [AiutoSuModificaPagina](/AiutoSuModificaPagina)
 [InterWiki](http://moinmoin.wikiwikiweb.de/InterWiki "MoinMoin")
 
-<http://purl.net/wiki/moin/> \[<http://www.python.org/> Python\]
+<http://purl.net/wiki/moin/> [Python](http://www.python.org/)
 
 <qualcuno@la.fuori.chissa.dove>
 
