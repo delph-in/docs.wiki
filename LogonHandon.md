@@ -1,7 +1,7 @@
 The so-called HandOn release comprises the state of development as of
 early 2008, i.e. at the completion of the
-\[<http://emmtee.net/index.php?page=7&lang=en> [HandOn](/HandOn)\]
-project on scaling up the LOGON Norwegian–English MT demonstrator.
+[HandOn](http://emmtee.net/index.php?page=7&lang=en) project on scaling
+up the LOGON Norwegian–English MT demonstrator.
 
 # (1) LOGON Redwoods Treebanks (Public)
 
@@ -18,34 +18,34 @@ data, execute the following:
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
-allow 'mixing and matching' across repositories). Please see the
-\[<http://svnbook.red-bean.com/> SVN documentation\] for further
-information.
+allow 'mixing and matching' across repositories). Please see the [SVN
+documentation](http://svnbook.red-bean.com/) for further information.
 
 # (3) LOGON Norwegian–English Evolution Profiles (Public)
 
 For several of the LOGON development data sets and the final test set
 (which only became available after completion of system development),
-historic [itsdb](/itsdb) profiles (and fan-out log files) are available.
-These profiles document (in great detail) development progress made in
-the course of the original \[<http://www.emmtee.net/> LOGON\] and
-\[<http://www.emmtee.net/index.php?page=7> [HandOn](/HandOn)\] projects.
-To add this data to your LOGON tree, do
+historic [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles (and
+fan-out log files) are available. These profiles document (in great
+detail) development progress made in the course of the original
+[LOGON](http://www.emmtee.net/) and
+[HandOn](http://www.emmtee.net/index.php?page=7) projects. To add this
+data to your LOGON tree, do
 
       cd $LOGONROOT/uio/evolution
       svn switch http://svn.emmtee.net/extras/handon/uio/evolution
 
 To analyze the evolution of the LOGON Norwegian–English instantiation,
-point [itsdb](/itsdb) to uio/evolution/ as its datatabase directory and
-experiment with the commands in its *Evolution* menu.
+point [\[incr tsdb()\]](http://www.delph-in.net/itsdb) to uio/evolution/
+as its datatabase directory and experiment with the commands in its
+*Evolution* menu.
 
 # (6) XLE LFG System (Restricted)
 
 For the full Norwegian–English system (but not other language pairs), a
-copy of the proprietary \[<http://www2.parc.com/isl/groups/nltt/xle/>
-XLE\] software is required. If your site holds a valid license, the
-following command will agument the *core* LOGON tree with the XLE
-software:
+copy of the proprietary [XLE](http://www2.parc.com/isl/groups/nltt/xle/)
+software is required. If your site holds a valid license, the following
+command will agument the *core* LOGON tree with the XLE software:
 
       cd $LOGONROOT/parc/xle
       svn switch http://logon.emmtee.net/extras/handon/parc/xle
