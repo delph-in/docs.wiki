@@ -24,7 +24,7 @@ instructions.
     treated in Jact.
 
 -   [JacyLexDb](JacyLexDb): Documentation on the structure of the
-    lexicon used with the \[wiki:[LkbLexDb](/LkbLexDb) LexDB\].
+    lexicon used with the [LexDB](/LkbLexDb).
 
 -   [JacyPerformance](JacyPerformance): Documentation on how to improve
     the grammar's performance.
