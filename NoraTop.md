@@ -1,21 +1,21 @@
 # Background
 
 The so-called WeScience<sub>0</sub> project is a preparatory joint
-initiative with the
-\[<http://www.ub.uit.no/wiki/openaccess/index.php/NORA> Norwegian Open
-Research Archives\] (NORA) and the UiO
-\[<http://www.usit.uio.no/suf/ds/> Center for Information Technology\]
-(USIT); the project is partially funded by NORA in 2009 and forms part
-of the larger \[<http://www.delph-in.net/wescience>
-[WeScience](WeScience)\] initiative coordinated by the UiO
-\[<http://www.ifi.uio.no/research/groups/lns/lt.html> Language
-Technology Group\]. Some general motivation for the project and a
-preliminary project plan are available through the original
-\[<http://www.emmtee.net/nora/nora.20-apr-09.pdf> project proposal\].
-Related initiatives include the \[<http://acl-arc.comp.nus.edu.sg/> ACL
-Anthology Reference Corpus\], the \[<http://hylap.dfki.de/> HyLaP\]
-project at DFKI Saarbrücken, and the UK \[<http://www.intute.ac.uk/irs>
-Intute Repository Search\].
+initiative with the [Norwegian Open Research
+Archives](http://www.ub.uit.no/wiki/openaccess/index.php/NORA) (NORA)
+and the UiO [Center for Information
+Technology](http://www.usit.uio.no/suf/ds/) (USIT); the project is
+partially funded by NORA in 2009 and forms part of the larger
+[WeScience](http://www.delph-in.net/wescience) initiative coordinated by
+the UiO [Language Technology
+Group](http://www.ifi.uio.no/research/groups/lns/lt.html). Some general
+motivation for the project and a preliminary project plan are available
+through the original [project
+proposal](http://www.emmtee.net/nora/nora.20-apr-09.pdf). Related
+initiatives include the [ACL Anthology Reference
+Corpus](http://acl-arc.comp.nus.edu.sg/), the
+[HyLaP](http://hylap.dfki.de/) project at DFKI Saarbrücken, and the UK
+[Intute Repository Search](http://www.intute.ac.uk/irs).
 
 This page (and other NORA sub-pages), at least as of August 2009,
 primarily serve for project-internal communication. Access to these
@@ -35,7 +35,7 @@ tasks. These include (a) PDF Inspection
 ([NoraIdentification](NoraIdentification)), (d) text correction
 ([NoraCorrection](NoraCorrection)), (e) sentence boundara detection
 ([NoraSegmentation](NoraSegmentation)), and (f) interfacing to the
-\[<http://lucene.apache.org/java/docs/> Lucene\] search engine
+[Lucene](http://lucene.apache.org/java/docs/) search engine
 ([NoraLucene](NoraLucene)). Please view the individual pages for details
 and the current state of play.
 
@@ -54,7 +54,7 @@ deliverable (iii)).
 
 The software application \[[TextGrabber](/TextGrabber)\] is now
 finished, and the technical report can be downloaded
-\[<http://folk.uio.no/gisley/wescience0/techreport.pdf> here\].
+[here](http://folk.uio.no/gisley/wescience0/techreport.pdf).
 \[[TextGrabber](/TextGrabber)\] is the software that has been developed
 to meet the demands of this project.
 
