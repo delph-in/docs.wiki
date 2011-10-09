@@ -1,6 +1,6 @@
 Den allra första wiki-platsen med namn
-\[wiki:[FrontPage](http://c2.com/cgi/wiki?FrontPage "Wiki")\] skapades
-1994 som ett automatiserat bihang till
+[FrontPage](http://c2.com/cgi/wiki?FrontPage "Wiki") skapades 1994 som
+ett automatiserat bihang till
 [PortlandPatternRepository](http://c2.com/cgi/wiki?PortlandPatternRepository "Wiki").
 Den webbplatsen blev mycker snart väldigt populär i
 mönsterigenkänningsgrupper. Detta till stora delar beroende på nyheten
@@ -20,7 +20,8 @@ början på 80-talet.
 
 Se också följande länkar:
 
--   <http://www.c2.com/cgi/wiki> or wiki:Wiki/FrontPage
+-   <http://www.c2.com/cgi/wiki> or
+    [FrontPage](http://c2.com/cgi/wiki?FrontPage "Wiki")
 
 -   få några svar från
     [WikiWikiWebFaq](http://c2.com/cgi/wiki?WikiWikiWebFaq "Wiki")
@@ -28,5 +29,5 @@ Se också följande länkar:
 -   läs mer om wikis histora på
     [WikiHistory](http://c2.com/cgi/wiki?WikiHistory "Wiki")
 
--   \[<http://news.mpr.org/programs/futuretense/daily_rafiles/20011220.ram>
-    Radiointervju med Ward Cunningham\]
+-   [Radiointervju med Ward
+    Cunningham](http://news.mpr.org/programs/futuretense/daily_rafiles/20011220.ram)
