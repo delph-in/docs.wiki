@@ -7,10 +7,16 @@ gehören. Um eine Liste aller Kategorien zu bekommen, kann man einfach
 oben auf den KategorieKategorie-Titel klicken.
 
 Hier ist eine Liste aller Kategorien dieses Wikis:
-[PageList(^Kategorie.\*)](/PageList%28%5EKategorie.%2A%29)
+
+1.  [**KategorieHomepage**](KategorieHomepage)
+2.  [**KategorieKategorie**](KategorieKategorie)
 
 Hier ist eine Liste aller Seiten, die die KategorieKategorie-Markierung
-tragen: [FullSearch()](/FullSearch%28%29)
+tragen:
+
+  
+Display context of search results  
+Case-sensitive searching
 
 Alle Kategorien beginnen mit dem Wort "Kategorie". Für weitere
 Informationen, siehe
