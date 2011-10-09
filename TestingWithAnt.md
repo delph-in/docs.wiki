@@ -3,9 +3,8 @@
 ([UlrichSchaefer](UlrichSchaefer))
 
 A short description of SProUTomat can be found
-\[<http://www.dfki.de/~uschaefer/sproutomat/> here\]. Here is the
-\[<http://www.dfki.de/dfkibib/publications/docs/sproutomat.pdf> LREC-06
-paper\].
+[here](http://www.dfki.de/~uschaefer/sproutomat/). Here is the [LREC-06
+paper](http://www.dfki.de/dfkibib/publications/docs/sproutomat.pdf).
 
 I start with a short description of ant I copied from
 <http://ant.apache.org> :
