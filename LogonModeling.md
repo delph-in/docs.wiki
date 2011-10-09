@@ -3,8 +3,8 @@
 This page contains various code examples showing how to estimate and
 apply statistical models within LOGON. For more detailed information on
 feature types, estimation parameters, or the experimentation environment
-in general, see \[<http://www.velldal.net/erik/pubs/Velldal08.pdf>
-Velldal (2008)\].
+in general, see [Velldal
+(2008)](http://www.velldal.net/erik/pubs/Velldal08.pdf).
 
 # Discriminative Modeling
 
@@ -18,8 +18,9 @@ should be applicable to other Redwoods-style treebanks. Information on
 how to create a generation treebank is given on the
 [LogonProcessing/BatchGeneration](LogonProcessing_BatchGeneration) page.
 
-The examples below assume that the [itsdb](/itsdb) database root is
-pointing to the collection of LOGON treebanks, i.e. the directory
+The examples below assume that the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) database root is pointing to
+the collection of LOGON treebanks, i.e. the directory
 lingo/redwoods/tsdb/home/, which is one of the SVN add-on components
 (see the [LogonExtras](LogonExtras) page). We further assume that the
 complete LOGON system and correct grammar (the ERG from
@@ -133,10 +134,10 @@ estimate and export a maxent model, such as the following:
         (train "jhpstg.g" "jhpstg.g.mem" :fcp nil :type :mem))
 
 This writes the estimated model to jhpstg.g.mem (for more information on
-the format, see Chapter 6 of
-\[<http://www.velldal.net/erik/pubs/Velldal08.pdf> Velldal (2008)\]).
-The keyword argument :fcp nil means that we do not want to create a
-feature cache, but rather use the one we already have.
+the format, see Chapter 6 of [Velldal
+(2008)](http://www.velldal.net/erik/pubs/Velldal08.pdf)). The keyword
+argument :fcp nil means that we do not want to create a feature cache,
+but rather use the one we already have.
 
 Applying the model trained above to the generation treebank rondane.g:
 
@@ -175,8 +176,9 @@ one for realization ranking (used in our examples above), and another
 one for end-to-end MT re-ranking (fc.r.lisp, grid.r.lisp, and
 train.r.lisp). For each task, there is an additional file defining the
 default environment, called parsing.lisp, generation.lisp, and
-ranking.lisp). Furthermore, the [itsdb](/itsdb) configuration for
-automated MaxEnt experimentation is determined by the file dot.tsdbrc in
+ranking.lisp). Furthermore, the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) configuration for automated
+MaxEnt experimentation is determined by the file dot.tsdbrc in
 lingo/redwoods/.
 
 These files are distributed primarily to serve as *examples* for similar
@@ -254,12 +256,14 @@ that the version of the ERG is 1004, and that the date is October 10,
     cp $TSDBHOME/erg/1004/rtc006/10-10-10/pet/* $TSDBHOME/gold/erg/rtc006/.
     python underspecify.py $TSDBHOME/gold/erg/rtc006/result
 
-The attachment:underspecify.py; script finds the top ranked MRSs in the
-result file and under-specifies them with regard to person, number,
-gender, definiteness, and some location relations. This is useful if the
-generation model is meant for generation with the [MtJaen](MtJaen)
-translation system since the output of the Jaen transfer grammar is
-often under-specified with regard to these features.
+The
+[underspecify.py;](/LogonModeling?action=AttachFile&do=upload_form&ticket=006099bd3f.4c8ac87827ce19dd7e2871833ee82a035f21590f&target=underspecify.py%3B "Upload new attachment "underspecify.py;"")
+script finds the top ranked MRSs in the result file and under-specifies
+them with regard to person, number, gender, definiteness, and some
+location relations. This is useful if the generation model is meant for
+generation with the [MtJaen](MtJaen) translation system since the output
+of the Jaen transfer grammar is often under-specified with regard to
+these features.
 
 ## Creating a generation profile
 
@@ -270,7 +274,8 @@ A generation profile is created with the following command:
 The generation profile is written into
 $LOGONROOT/lingo/lkb/src/tsdb/home/erg/1004/rtc006/10-10-10/lkb/. The
 files preference and tree are given information about generated items
-that match the original item by executing the attachment:gentreebank.py;
+that match the original item by executing the
+[gentreebank.py;](/LogonModeling?action=AttachFile&do=upload_form&ticket=006099bd3f.4c8ac87827ce19dd7e2871833ee82a035f21590f&target=gentreebank.py%3B "Upload new attachment "gentreebank.py;"")
 script:
 
     python gentreebank.py $TSDBHOME/erg/1004/rtc006/10-10-10/lkb/result
