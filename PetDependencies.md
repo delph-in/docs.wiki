@@ -40,14 +40,14 @@ package is libboost-regex-dev
 # UniCode Support
 
 To process anything that exceeds 7-bit ASCII (which is no longer
-sufficient, even, for the \[<http://www.delph-in.net/erg/> English
-Resource Grammar\]), PET makes use of the
-\[<http://icu.sourceforge.net/download/> International Components for
-[UniCode](/UniCode)\] (ICU) library which is available in open-source
-from IBM. As of February 2005, ICU version 3.2 is known to work, but
-earlier revisions (starting from, say, 2.6 upwards) should also be
-suitable. The build process for ICU is simple; the following worked for
-me (in its source/ sub-directory):
+sufficient, even, for the [English Resource
+Grammar](http://www.delph-in.net/erg/)), PET makes use of the
+[International Components for
+UniCode](http://icu.sourceforge.net/download/) (ICU) library which is
+available in open-source from IBM. As of February 2005, ICU version 3.2
+is known to work, but earlier revisions (starting from, say, 2.6
+upwards) should also be suitable. The build process for ICU is simple;
+the following worked for me (in its source/ sub-directory):
 
       ./configure --prefix=/lingo/local
       make
@@ -70,34 +70,32 @@ cheap can find them:
 
 # \[incr tsdb()\] Integration
 
-The \[incr tsdb()\] \[<http://www.delph-in.net/itsdb/> Competence and
-Performance Profiler\] provides a wrapper around PET (and other
-processing engines) for automated batch processing and regression
-testing. In order to use the PET parser cheap with \[incr tsdb()\], it
-needs to be linked against the \[incr tsdb()\] client library libitsdb.a
-(or libitsdb.so), which in turn require availability of PVM support. All
-header files and libraries needed to compile \[incr tsdb()\] support
-into PET are provided with \[incr tsdb()\] distributions, i.e. a
-functional \[incr tsdb()\] installation should suffice to also compile
-PET with \[incr tsdb()\] support.
+The \[incr tsdb()\] [Competence and Performance
+Profiler](http://www.delph-in.net/itsdb/) provides a wrapper around PET
+(and other processing engines) for automated batch processing and
+regression testing. In order to use the PET parser cheap with \[incr
+tsdb()\], it needs to be linked against the \[incr tsdb()\] client
+library libitsdb.a (or libitsdb.so), which in turn require availability
+of PVM support. All header files and libraries needed to compile \[incr
+tsdb()\] support into PET are provided with \[incr tsdb()\]
+distributions, i.e. a functional \[incr tsdb()\] installation should
+suffice to also compile PET with \[incr tsdb()\] support.
 
-\[incr tsdb()\] is available as open-source from the
-\[<http://lingo.delph-in.net/> LinGO download site\], and most people
-use \[incr tsdb()\] in connection with the
-\[<http://www.delph-in.net/lkb/> LKB\] grammar development environment.
-Users with access to the LinGO CVS repository can get both packages by
-checking out the lkb module and making sure that they have a current
-head revision (or, minimally, a source tree more recent than 02/22/05).
-Both the LKB and \[incr tsdb()\] are available as a set of archives
-files from the \[<http://lingo.delph-in.net/>
-<http://lingo.delph-in.net/>\] download site; grab the appropriate
+\[incr tsdb()\] is available as open-source from the [LinGO download
+site](http://lingo.delph-in.net/), and most people use \[incr tsdb()\]
+in connection with the [LKB](http://www.delph-in.net/lkb/) grammar
+development environment. Users with access to the LinGO CVS repository
+can get both packages by checking out the lkb module and making sure
+that they have a current head revision (or, minimally, a source tree
+more recent than 02/22/05). Both the LKB and \[incr tsdb()\] are
+available as a set of archives files from the
+<http://lingo.delph-in.net/> download site; grab the appropriate
 archives for your platform and unpack all of them into a common
 directory; this directory will then correspond to the LKBROOT variable
 for PET Makefiles. The LinGO download site is organized according to
-build dates, where \[<http://lingo.delph-in.net/latest/>
-<http://lingo.delph-in.net/latest/>\] corresponds to the most recent
-available version. Make sure to get the build of 02/21/05 or a later
-one.
+build dates, where <http://lingo.delph-in.net/latest/> corresponds to
+the most recent available version. Make sure to get the build of
+02/21/05 or a later one.
 
 There is experimental support for an automated installation of the LKB
 and \[incr tsdb()\] for Linux (x86, 32- and 64-bit) and Solaris (sparc,
@@ -125,28 +123,28 @@ relevant libraries to compile cheap.
 # Embedded Common-Lisp and MRS Output
 
 For PET to output MRSs in various formats, the current solution is to
-compile in the MRS code used in the \[<http://www.delph-in.net/lkb/>
-LKB\] too. The MRS Common-Lisp code is first compiled into a function
-library (libmrs.a, see instructions on the [PetTop](PetTop) page) which
-is subsequently linked into the main PET parser executable cheap. To
-allow cheap to invoke Lisp code at run-time, the
-\[<http://ecls.sourceforge.net> Embedded Common Lisp\] (ECL) package
-serves to first compile the MRS sources into standard C code, then use
-gcc to translate it into architecture-specific binary code, and finally
-combine the set of resulting object files into a standard C-callable
-library (using the Unix ar utility). These steps are performed off-line
-and require a working ecl binary. At run-time, cheap will use code from
-the ECL library (typically libecl.so) to invoke the compiled MRS code;
-thus, in the default dynamic compilation regime, the ECL run-time
-library will need to be accesible to cheap.
+compile in the MRS code used in the [LKB](http://www.delph-in.net/lkb/)
+too. The MRS Common-Lisp code is first compiled into a function library
+(libmrs.a, see instructions on the [PetTop](PetTop) page) which is
+subsequently linked into the main PET parser executable cheap. To allow
+cheap to invoke Lisp code at run-time, the [Embedded Common
+Lisp](http://ecls.sourceforge.net) (ECL) package serves to first compile
+the MRS sources into standard C code, then use gcc to translate it into
+architecture-specific binary code, and finally combine the set of
+resulting object files into a standard C-callable library (using the
+Unix ar utility). These steps are performed off-line and require a
+working ecl binary. At run-time, cheap will use code from the ECL
+library (typically libecl.so) to invoke the compiled MRS code; thus, in
+the default dynamic compilation regime, the ECL run-time library will
+need to be accesible to cheap.
 
-To install ECL, download a recent version from the project
-\[<http://sourceforge.net/projects/ecls/> download page\]; as of
-February 2005, the latest available version is 0.9e which appears to
-work well. Earlier versions (starting from 0.9b) seemed to sufficient
-too, although there still is non-trivial variation in how the library is
-built and what needs to be done to sucessfully link it into cheap. Thus,
-we strongly recommend the use of ECL 0.9e. With the one exception of the
+To install ECL, download a recent version from the project [download
+page](http://sourceforge.net/projects/ecls/); as of February 2005, the
+latest available version is 0.9e which appears to work well. Earlier
+versions (starting from 0.9b) seemed to sufficient too, although there
+still is non-trivial variation in how the library is built and what
+needs to be done to sucessfully link it into cheap. Thus, we strongly
+recommend the use of ECL 0.9e. With the one exception of the
 **mandatory** --with-cmuformat option (with the version of 0.9h, this
 has become the default configuration), ECL configures and builds
 straightforwardly. The following worked for me (on stock FC1 and RH9):
@@ -171,7 +169,7 @@ then run the following:
     ln -s mrs.h include/rmrs.h
 
 A note for Fedora users. There is a RPM package for fedora linux
-available at \[<http://fedoraproject.org/wiki/Extras> Fedora Extra\].
+available at [Fedora Extra](http://fedoraproject.org/wiki/Extras).
 Unfortunately the package is currently compiled with "--with-cxx"
 configuration, which force the use of c++ compiler. This breaks the ecl
 for me with GCC 4.1.1.
@@ -179,22 +177,22 @@ for me with GCC 4.1.1.
 For Ubuntu users, and maybe Debian or other distros too, the 'ecl'
 package in newer versions (e.g. 0.9j in Ubuntu Jaunty) seems to result
 in segmentation faults when outputting RMRSs. The version included in
-the \[<http://cl.naist.jp/~eric-n/ubuntu-nlp/> Ubuntu NLP repository\]
+the [Ubuntu NLP repository](http://cl.naist.jp/~eric-n/ubuntu-nlp/)
 (0.9h) works fine, so avoid the standard ECL.
 
 # Apache Xerces XML Parser
 
-In addition to the above, the \[<http://xerces.apache.org/xerces-c/>
-Apache Xerces\] XML Parser may be required to compile the cheap parser,
-in case PiC or SMAF support (i.e. XML-formatted input to the parser) is
-to be compiled in.
+In addition to the above, the [Apache
+Xerces](http://xerces.apache.org/xerces-c/) XML Parser may be required
+to compile the cheap parser, in case PiC or SMAF support (i.e.
+XML-formatted input to the parser) is to be compiled in.
 
 Building and installing Xerces from source is reasonably
 straightforward, much like for ICU and ECL (if in doubt, see the
-detailed instructions on the \[<http://xerces.apache.org/xerces-c/>
-Apache Xerces\] site). The following example should work on reasonably
-modern Linux installations, assuming the current working directory is
-the top of the Xerces source tree:
+detailed instructions on the [Apache
+Xerces](http://xerces.apache.org/xerces-c/) site). The following example
+should work on reasonably modern Linux installations, assuming the
+current working directory is the top of the Xerces source tree:
 
       export XERCESCROOT=`pwd`
       cd src/xercesc
@@ -214,8 +212,7 @@ Then configure PET with:
 # XML-RPC
 
 The chart-mapping branch of PET includes a preliminary XML-RPC mode.
-This requires the \[<http://xmlrpc-c.sourceforge.net/> XML-RPC-C
-library\].
+This requires the [XML-RPC-C library](http://xmlrpc-c.sourceforge.net/).
 
 For debian-based distros, run:
 
