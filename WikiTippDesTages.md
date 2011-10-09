@@ -1,6 +1,6 @@
-|                                                                     |
-|---------------------------------------------------------------------|
-| [RandomQuote(WikiTippDesTages)](/RandomQuote%28WikiTippDesTages%29) |
+|                                                                                                                                                                                 |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Keine neuen, sehr kleinen Seiten für Unterthemen anlegen, wenn das Thema auch erschöpfend in wenigen Zeilen auf einer schon vorhandenen, passenden Seite behandelt werden kann. |
 
 -   Auf [BenutzerEinstellungen](BenutzerEinstellungen) die Sprache auf
     "Deutsch" stellen, dann sind auch Emails in Deutsch.
@@ -89,21 +89,22 @@
 
 -   [WikiWiki](/WikiWiki) = hawaiianisch für "schnell".
 
--   Mit der Lupe ([Icon(find)](/Icon%28find%29) oben rechts) kann man
-    Titel oder Volltext durchsuchen und auch reguläre Ausdrücke
+-   Mit der Lupe (![](/moin_static1910/modernized/img/find) oben rechts)
+    kann man Titel oder Volltext durchsuchen und auch reguläre Ausdrücke
     verwenden.
 
--   Mit dem Brief ([Icon(subscribe)](/Icon%28subscribe%29) oben rechts)
-    kann man Seiten abonnieren, so dass man bei Änderungen per Email
-    benachrichtigt wird.
+-   Mit dem Brief (![](/moin_static1910/modernized/img/subscribe) oben
+    rechts) kann man Seiten abonnieren, so dass man bei Änderungen per
+    Email benachrichtigt wird.
 
--   Die blaurote Brille ([Icon(diff)](/Icon%28diff%29) oben rechts)
-    zeigt Änderungen hervorgehoben an, so dass man nicht alles
+-   Die blaurote Brille (![](/moin_static1910/modernized/img/diff) oben
+    rechts) zeigt Änderungen hervorgehoben an, so dass man nicht alles
     durchlesen muss.
 
--   Mit dem Info-Icon ([Icon(info)](/Icon%28info%29) oben rechts)
-    bekommt man die Lebensgeschichte der aktuellen Seite, also Zugriff
-    auf alte Revisionen.
+-   Mit dem Info-Icon
+    (<img src="/moin_static1910/modernized/img/moin-info.png" title="[INFO]" width="16" height="16" alt="[INFO]" />
+    oben rechts) bekommt man die Lebensgeschichte der aktuellen Seite,
+    also Zugriff auf alte Revisionen.
 
 -   [TitelIndex](TitelIndex) ist ein normaler Index aller Seiten,
     [WortIndex](WortIndex) führt jedes Teilwort eines Seitennamen auf.
@@ -114,6 +115,6 @@
     Homepage.
 
 -   Eine Seite kann durch die "View"-Funktion des Wiki
-    ([Icon(view)](/Icon%28view%29) oben rechts) schneller und
-    effizienter neu geladen werden als durch die Reload-Funktion des
+    (![](/moin_static1910/modernized/img/view) oben rechts) schneller
+    und effizienter neu geladen werden als durch die Reload-Funktion des
     Browsers.
