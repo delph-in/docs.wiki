@@ -1,18 +1,18 @@
 # Grammar Summary for YourGrammar
 
-|                             |                                                                          |
-|:----------------------------|:-------------------------------------------------------------------------|
-| **Grammar**                 | **Phdgram**                                                              |
-| Language/Dialect            | Norwegian/Bokmål                                                         |
-| Authors                     | Petter Haugereid                                                         |
-| Start date                  | 2003                                                                     |
-| Person-years to date        | 3                                                                        |
-| Source available (link)     | \[<http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar.html>\] |
-| Documentation: publications |                                                                          |
-| Documentation online (link) |                                                                          |
-| Online demo (link)          |                                                                          |
-| License                     | LGPL                                                                     |
-| Version                     |                                                                          |
+|                             |                                                                      |
+|:----------------------------|:---------------------------------------------------------------------|
+| **Grammar**                 | **Phdgram**                                                          |
+| Language/Dialect            | Norwegian/Bokmål                                                     |
+| Authors                     | Petter Haugereid                                                     |
+| Start date                  | 2003                                                                 |
+| Person-years to date        | 3                                                                    |
+| Source available (link)     | <http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar.html> |
+| Documentation: publications |                                                                      |
+| Documentation online (link) |                                                                      |
+| Online demo (link)          |                                                                      |
+| License                     | LGPL                                                                 |
+| Version                     |                                                                      |
 
 |                                  |      |
 |----------------------------------|-----:|
@@ -43,6 +43,6 @@
 | Paraphrasing rules         | No                                                                                                |
 | SEM-I                      | No                                                                                                |
 | Application(s)             |                                                                                                   |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\]                                                                     |
+| Processing engines         | [LKB](LkbTop)                                                                                     |
 | Operating systems          | Linux/Windows/MacOS/Solaris                                                                       |
 | Notes                      |                                                                                                   |
