@@ -4,12 +4,12 @@ Existing documentation:
 
 -   [LkbSppp](LkbSppp)
 
--   \[<http://svn.emmtee.net/trunk/upf/srg/freeling/README>
-    [FreeLing](/FreeLing) SPPP README\]
+-   [FreeLing SPPP
+    README](http://svn.emmtee.net/trunk/upf/srg/freeling/README)
 
--   \[<http://portal.acm.org/citation.cfm?id=1564038> CLARIN paper\]
+-   [CLARIN paper](http://portal.acm.org/citation.cfm?id=1564038)
 
--   \[<http://wiki.delph-in.net/moin/Chart_Mapping> Chart\_Mapping\]
+-   [Chart\_Mapping](http://wiki.delph-in.net/moin/Chart_Mapping)
 
 What's SPPP? In the same space as chart mapping, may become redundant.
 Predates chart mapping. Might also overlap with REPP, supported in LKB
