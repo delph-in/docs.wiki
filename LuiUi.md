@@ -30,6 +30,6 @@ the effect of selecting the top element from that menu.
 # LaTeX Style Files
 
 The LaTeX export from LUI uses
-\[<http://nlp.stanford.edu/~manning/tex/avm.sty> avm.sty\] for AVMs, and
-\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
-qtree.sty\] for trees.
+[avm.sty](http://nlp.stanford.edu/~manning/tex/avm.sty) for AVMs, and
+[qtree.sty](http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/)
+for trees.
