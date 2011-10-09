@@ -45,17 +45,17 @@ customization system.
 
 ## Existing literature
 
-\[<http://students.washington.edu/davidgg> Goss-Grubbs, David\]. 2005.
-\[<http://students.washington.edu/davidgg/mrs_tense_aspect.pdf> An
-Approach to Tense and Aspect in MRS\]. Master's Thesis. University of
-Washington.
+[Goss-Grubbs, David](http://students.washington.edu/davidgg). 2005. [An
+Approach to Tense and Aspect in
+MRS](http://students.washington.edu/davidgg/mrs_tense_aspect.pdf).
+Master's Thesis. University of Washington.
 
 Copestake, Ann, Dan Flickinger, Carl Pollard, and Ivan A. Sag. 2005.
 Minimal Recursion Semantics: An Introduction. *Research on Language and
 Computation.*
 
-Bender, Emily M. and Dan Flickinger. 2005.
-\[<http://faculty.washington.edu/ebender/papers/modules05.pdf> Rapid
-Prototyping of Scalable Grammars: Towards Modularity in Extensions to a
-Language-Independent Core\]. Proceedings of IJCNLP-05 (Posters/Demos),
-Jeju Island, Korea.
+Bender, Emily M. and Dan Flickinger. 2005. [Rapid Prototyping of
+Scalable Grammars: Towards Modularity in Extensions to a
+Language-Independent
+Core](http://faculty.washington.edu/ebender/papers/modules05.pdf).
+Proceedings of IJCNLP-05 (Posters/Demos), Jeju Island, Korea.
