@@ -1,13 +1,12 @@
 ## Francis Bond
 
-I am an associate professor at the
-\[<http://www.ntu.edu.sg/HSS/Linguistics/Pages/default.aspx> Division of
-Linguistics and Multilingual Studies\], \[<http://www.ntu.edu.sg/>
-Nanyang Technological University\]. My
-\[<http://www3.ntu.edu.sg/home/fcbond/> main homepage\] is there.
+I am an associate professor at the [Division of Linguistics and
+Multilingual
+Studies](http://www.ntu.edu.sg/HSS/Linguistics/Pages/default.aspx),
+[Nanyang Technological University](http://www.ntu.edu.sg/). My [main
+homepage](http://www3.ntu.edu.sg/home/fcbond/) is there.
 
-Email: [MailTo(bond AT SPAMFREE ieee DOT
-org)](/MailTo%28bond%20AT%20SPAMFREE%20ieee%20DOT%20org%29)
+Email: &lt;bond AT SPAMFREE ieee DOT org&gt;
 
 ...
 
