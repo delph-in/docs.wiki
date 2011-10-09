@@ -5,18 +5,20 @@ system performance regressions, see
 [MatrixRegressionTesting](MatrixRegressionTesting). Unit testing helps
 to verify that code is correct and working as intended, and narrows down
 the space where bugs can hide. You may want to check out the Wikipedia
-entry on \[<http://en.wikipedia.org/wiki/Unit_testing> Unit Testing\],
-and the Python documentation for the
-\[<http://docs.python.org/library/unittest.html> unittest module\].
+entry on [Unit Testing](http://en.wikipedia.org/wiki/Unit_testing), and
+the Python documentation for the [unittest
+module](http://docs.python.org/library/unittest.html).
 
-Below are instructions for \[\#run running\], \[\#add adding\], and
-\[\#maintain maintaining\] unit tests, and \[\#understand
-understanding\] the output, as well as description on the \[\#directory
-directory structure\] of unit test modules.
+Below are instructions for
+[running](/MatrixCustomizationUnitTesting#run),
+[adding](/MatrixCustomizationUnitTesting#add), and
+[maintaining](/MatrixCustomizationUnitTesting#maintain) unit tests, and
+[understanding](/MatrixCustomizationUnitTesting#understand) the output,
+as well as description on the [directory
+structure](/MatrixCustomizationUnitTesting#directory) of unit test
+modules.
 
 # Running Unit Tests
-
-[Anchor(run)](/Anchor%28run%29)
 
 Unit tests are run by the "unit-test" (short form: "u") command of
 matrix.py:
@@ -28,15 +30,14 @@ results.
 
 # Adding Unit Tests
 
-[Anchor(add)](/Anchor%28add%29)
-
 Unit tests are generally grouped in a module for each module to be
 tested. For instance, we have the file gmcs/choices.py, so we would have
 a test module gmcs/tests/testChoices.py. It is not necessary to prefix
 the file with "test", but it is convention, and helps in automatic test
 discovery (a feature in later Python versions, which we may use in the
-future). Please read the \[\#directory directory structure\] to see
-where the test modules should be placed.
+future). Please read the [directory
+structure](/MatrixCustomizationUnitTesting#directory) to see where the
+test modules should be placed.
 
 If a module does not have an associated test module (e.g.
 gmcs/linglib/tense\_aspect.py), you should first add one (e.g.
@@ -57,10 +58,10 @@ matrix.py to call the tests:
 ```
 
 Inside the file (e.g. gmcs/linglib/tests/testTense\_Aspect.py) you
-should add your unit tests. Please refer to the
-\[<http://docs.python.org/library/unittest.html> Python documentation\]
-for how to do that, or look at other test modules. In general, here's
-some guidelines for writing tests:
+should add your unit tests. Please refer to the [Python
+documentation](http://docs.python.org/library/unittest.html) for how to
+do that, or look at other test modules. In general, here's some
+guidelines for writing tests:
 
 -   Break your assumptions
     -   If your code assumes particular input, write a test that doesn't
@@ -87,8 +88,6 @@ some guidelines for writing tests:
 
 # Maintaining Unit Tests
 
-[Anchor(maintain)](/Anchor%28maintain%29)
-
 While your tests should change less often than your code, occasionally
 you drastically change the way things are done and the tests no longer
 pass, even if the code is correct. You can modify your tests to suit the
@@ -102,8 +101,6 @@ done as often.
 
 # Understanding Unit Test Output
 
-[Anchor(understand)](/Anchor%28understand%29)
-
 When you run your tests, depending on the verbosity level set, you will
 see informative messages displayed in STDOUT. A dot (.) means the test
 passed, an "F" means the test failed, and an "E" means there was an
@@ -116,8 +113,6 @@ the error is. If not, you at least have a reference point from which you
 can continue investigating.
 
 # Directory Structure
-
-[Anchor(directory)](/Anchor%28directory%29)
 
 We currently have two places for unit tests: gmcs/tests and
 gmcs/linglib/tests. gmcs/tests is for unit tests over the general system
