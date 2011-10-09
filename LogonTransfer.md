@@ -1,20 +1,33 @@
 # Overview
 
 This page describes the transfer rule formalism used for, among other
-things, \[wiki:[LogonTop](LogonTop) machine translation\],
-\[wiki:[RmrsParaphrasing](RmrsParaphrasing) paraphrasing\], and
-(pre-processing in) \[wiki:[JacyGeneration](JacyGeneration)
-generation\]. This page presents user-supplied information, hence may be
-inaccurate in some details, or not necessarily reflect use patterns
-anticipated by the original LOGON developers. The functionality
-documented here may still change. This page was initiated by
-[FrancisBond](FrancisBond); please feel free to make additions or
+things, [machine translation](LogonTop),
+[paraphrasing](RmrsParaphrasing), and (pre-processing in)
+[generation](JacyGeneration). This page presents user-supplied
+information, hence may be inaccurate in some details, or not necessarily
+reflect use patterns anticipated by the original LOGON developers. The
+functionality documented here may still change. This page was initiated
+by [FrancisBond](FrancisBond); please feel free to make additions or
 corrections as you see fit. However, before revising this page, one
 should be reasonably confident of the information given being correct.
 
 # Table of Contents
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+2.  [Table of Contents](#Table_of_Contents)
+3.  [Basic Structure](#Basic_Structure)
+4.  [An example transfer rule (from
+    JaEn)](#An_example_transfer_rule_.28from_JaEn.29)
+    1.  [Regular Expressions](#Regular_Expressions)
+    2.  [Optional Rules](#Optional_Rules)
+5.  [Interlingua](#Interlingua)
+6.  [Trouble Shooting](#Trouble_Shooting)
+    1.  [To ensure something is a noun](#To_ensure_something_is_a_noun)
+    2.  [Limit the effort in transfer](#Limit_the_effort_in_transfer)
+7.  [Loading the rules](#Loading_the_rules)
+8.  [Setting up an MT system](#Setting_up_an_MT_system)
 
 # Basic Structure
 
@@ -155,7 +168,7 @@ this:
 
 The most likely cause is types in the MRS being read that aren't in the
 feature structure of the grammar used to generate. You need to transfer
-them or delete them using the \[wiki:[RmrsVpm](RmrsVpm) VPM\].
+them or delete them using the [VPM](RmrsVpm).
 
 ## To ensure something is a noun
 
