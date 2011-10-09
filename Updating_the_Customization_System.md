@@ -1,13 +1,11 @@
 # Updating the Customization System
 
-There are several \[\#steps steps\] to updating the customization
-system, although you won't necessarily do all of them for every change.
-We also have some instructions for \[\#committing committing or
-vivifying\] changes.
+There are several [steps](/Updating_the_Customization_System#steps) to
+updating the customization system, although you won't necessarily do all
+of them for every change. We also have some instructions for [committing
+or vivifying](/Updating_the_Customization_System#committing) changes.
 
 # Steps to Update the System
-
-[Anchor(steps)](/Anchor%28steps%29)
 
 The Matrix questionnaire is a web application that presents a
 user-linguist with a linguistic-typological questions, and in response
@@ -20,9 +18,9 @@ The questionnaire is a CGI application written in Python that is stored
 in the Matrix svn repository (in matrix/gmcs/). Its most important files
 are:
 
--   The \[<http://wiki.delph-in.net/moin/matrixdef_File_Syntax>
-    matrixdef\] file, which defines both the questionnaire and the list
-    of **choices** -- that is, the name space of attributes and their
+-   The [matrixdef](http://wiki.delph-in.net/moin/matrixdef_File_Syntax)
+    file, which defines both the questionnaire and the list of
+    **choices** -- that is, the name space of attributes and their
     ranges of values that are used to store the user's answers to the
     questionnaire.
 
@@ -80,29 +78,24 @@ When changes are made to libraries:
 2.  Write the processing code in customize.py (and/or in a
     library-specific module)
 
-3.  Write
-    \[wiki:[MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
-    unit tests\] for the code
+3.  Write [unit tests](MatrixCustomizationUnitTesting) for the code
 
-4.  Write \[wiki:[MatrixRegressionTesting](MatrixRegressionTesting)
-    regression tests\] to test the output
+4.  Write [regression tests](MatrixRegressionTesting) to test the output
 
 When changing the underlying infrastructure:
 
 1.  Write the changes to matrix.cgi, customize.py, choices.py, or
     whatever module is needing change
 
-2.  Definitely write
-    \[wiki:[MatrixCustomizationUnitTesting](MatrixCustomizationUnitTesting)
-    unit tests\] for these kinds of changes
+2.  Definitely write [unit tests](MatrixCustomizationUnitTesting) for
+    these kinds of changes
 
 3.  Update the documentation as necessary (e.g. these wiki pages)
 
-Don't forget to \[\#committing commit\] the changes.
+Don't forget to [commit](/Updating_the_Customization_System#committing)
+the changes.
 
 # Committing and Vivifying Changes
-
-[Anchor(committing)](/Anchor%28committing%29)
 
 1.  svn update
 
@@ -129,12 +122,12 @@ Don't forget to \[\#committing commit\] the changes.
 
 # Regarding Trac and SVN
 
-We use \[<https://lemur.ling.washington.edu/trac/matrix/> a Trac
-instance\] for our bug/ticket tracking. Trac has some convenient
-functions, and it's good practice to make use of them. For instance, 'r'
-followed by a number generates a link to Trac's source code browser for
-that revision, and '\#' followed by a number generates a link to a Trac
-ticket. A good way to use these is:
+We use [a Trac instance](https://lemur.ling.washington.edu/trac/matrix/)
+for our bug/ticket tracking. Trac has some convenient functions, and
+it's good practice to make use of them. For instance, 'r' followed by a
+number generates a link to Trac's source code browser for that revision,
+and '\#' followed by a number generates a link to a Trac ticket. A good
+way to use these is:
 
 -   In your SVN commit message, point to the Trac ticket it addresses,
     such as:
