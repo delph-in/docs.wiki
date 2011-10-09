@@ -7,10 +7,10 @@
 | Authors                     | Dan Flickinger, Rob Malouf, Emily Bender |
 | Start date                  | 1994                                     |
 | Person-years to date        | 17                                       |
-| Source available (link)     | \[<http://www.delph-in.net/erg>\]        |
-| Documentation: publications | \[<http://www.delph-in.net/erg>\]        |
+| Source available (link)     | <http://www.delph-in.net/erg>            |
+| Documentation: publications | <http://www.delph-in.net/erg>            |
 | Documentation online (link) | No                                       |
-| Online demo (link)          | \[<http://www.delph-in.net/erg>\]        |
+| Online demo (link)          | <http://www.delph-in.net/erg>            |
 | License                     | MIT                                      |
 | Version                     | 24-May-06                                |
 
@@ -26,30 +26,30 @@
 | Lines of TDL (excl lexicon)      | 28610 |
 | Lines of comments                |  5757 |
 
-|                            |                                                                                                                               |
-|----------------------------|:------------------------------------------------------------------------------------------------------------------------------|
-| External morphology        | No                                                                                                                            |
-| Preprocessor               | Yes: finite state in LKB                                                                                                      |
-| Lexical database           | Yes                                                                                                                           |
-| Unknown word mechanism     | Yes: TNT POS-based in PET                                                                                                     |
-| Idioms                     | Yes                                                                                                                           |
-|                            |                                                                                                                               |
-| Test suites                | DELPHINROOT/lingo/lkb/src/tsdb/skeletons                                                                                      |
-| \- name:domain (items)     | csli:phenom (1348) mrs:semantics (107)                                                                                        |
-|                            | hike:tourism (330) rondane:tourism (1424)                                                                                     |
-|                            | logon:tourism (9411) vm:meetings (12393)                                                                                      |
-|                            | ec:ecommerce (5867) trec9:q-a (693)                                                                                           |
-| Treebanks                  | \[<http://www.delph-in.net/redwoods>\] and                                                                                    |
-|                            | DELPHINROOT/lingo/erg/gold/                                                                                                   |
-| Parse-ranking model        | Yes, from LOGON treebanks                                                                                                     |
-| Generation (trigger rules) | Yes                                                                                                                           |
-| Realization-ranking model  | Yes, from LOGON treebanks                                                                                                     |
-| Paraphrasing rules         | Yes                                                                                                                           |
-| SEM-I                      | Yes                                                                                                                           |
-| Application(s)             | MT, email response                                                                                                            |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\], \[wiki:[PetTop](PetTop) PET\], ACE, (\[<http://www-tsujii.is.s.u-tokyo.ac.jp/lilfes> LILFES\]) |
-| Operating systems          | Linux, Windows, MacOS                                                                                                         |
-| Notes                      |                                                                                                                               |
+|                            |                                                                                            |
+|----------------------------|:-------------------------------------------------------------------------------------------|
+| External morphology        | No                                                                                         |
+| Preprocessor               | Yes: finite state in LKB                                                                   |
+| Lexical database           | Yes                                                                                        |
+| Unknown word mechanism     | Yes: TNT POS-based in PET                                                                  |
+| Idioms                     | Yes                                                                                        |
+|                            |                                                                                            |
+| Test suites                | DELPHINROOT/lingo/lkb/src/tsdb/skeletons                                                   |
+| \- name:domain (items)     | csli:phenom (1348) mrs:semantics (107)                                                     |
+|                            | hike:tourism (330) rondane:tourism (1424)                                                  |
+|                            | logon:tourism (9411) vm:meetings (12393)                                                   |
+|                            | ec:ecommerce (5867) trec9:q-a (693)                                                        |
+| Treebanks                  | <http://www.delph-in.net/redwoods> and                                                     |
+|                            | DELPHINROOT/lingo/erg/gold/                                                                |
+| Parse-ranking model        | Yes, from LOGON treebanks                                                                  |
+| Generation (trigger rules) | Yes                                                                                        |
+| Realization-ranking model  | Yes, from LOGON treebanks                                                                  |
+| Paraphrasing rules         | Yes                                                                                        |
+| SEM-I                      | Yes                                                                                        |
+| Application(s)             | MT, email response                                                                         |
+| Processing engines         | [LKB](LkbTop), [PET](PetTop), ACE, ([LILFES](http://www-tsujii.is.s.u-tokyo.ac.jp/lilfes)) |
+| Operating systems          | Linux, Windows, MacOS                                                                      |
+| Notes                      |                                                                                            |
 
 # Calculate Numbers
 
