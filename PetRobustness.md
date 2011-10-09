@@ -1,6 +1,19 @@
 Some notes on how to make parsing with Pet more robust.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Preprocessing](#Preprocessing)
+    1.  [Token Mapping](#Token_Mapping)
+2.  [Unknown words](#Unknown_words)
+    1.  [Generics triggered from POS
+        mapping](#Generics_triggered_from_POS_mapping)
+    2.  [Generics triggered from token
+        fs](#Generics_triggered_from_token_fs)
+    3.  [Lexical type prediction](#Lexical_type_prediction)
+    4.  [Supertagger](#Supertagger)
+3.  [Grammar Internal Solutions](#Grammar_Internal_Solutions)
+4.  [Pet settings](#Pet_settings)
+5.  [Robuster Partial Parsing](#Robuster_Partial_Parsing)
 
 # Preprocessing
 
@@ -9,12 +22,12 @@ Some notes on how to make parsing with Pet more robust.
 Different assumptions made by preprocessing tools and unhandled
 characteristics of the text to be processed can influence parse success
 or failure. In order to adapt the output of the preprocessing tools to
-the assumptions made by the grammar, you can use \["Chart Mapping"\], a
-mechanism for the non-monotonic, rule-based manipulation of chart items
-that are described by feature structures. One of the applications of
-Chart Mapping is Token Mapping, which gives users a means for
-manipulating tokens using the known formal devices of the grammar like
-unification and coindexation.
+the assumptions made by the grammar, you can use
+[Chart\_Mapping](Chart_Mapping), a mechanism for the non-monotonic,
+rule-based manipulation of chart items that are described by feature
+structures. One of the applications of Chart Mapping is Token Mapping,
+which gives users a means for manipulating tokens using the known formal
+devices of the grammar like unification and coindexation.
 
 # Unknown words
 
@@ -53,17 +66,17 @@ can be passed to PET by most of the input formats. See
     cheap  -default-les=all -cm
 
 This is the new way of generic lexical instantiation that has been
-introduced together with token feature structures and \["Chart
-Mapping"\]. In this new setup, the parser tries to instantiate all
-generic lexical entries for each word. Upon lexical instantiation, the
-token feature is unified into a designated path of the lexical entry.
-Only if this unification succeeds, the lexical item is instantiated. In
-order to control the instantiation of generic lexical entries, the token
-feature structures are appropriatly constrained in the generic lexical
-entry, for instance by requiring that a generic verbal entry is only
-applicable for token feature structures where the highest ranked
-part-of-speech tag is a verb. Please see the page on \["Chart Mapping"\]
-for more information.
+introduced together with token feature structures and
+[Chart\_Mapping](Chart_Mapping). In this new setup, the parser tries to
+instantiate all generic lexical entries for each word. Upon lexical
+instantiation, the token feature is unified into a designated path of
+the lexical entry. Only if this unification succeeds, the lexical item
+is instantiated. In order to control the instantiation of generic
+lexical entries, the token feature structures are appropriatly
+constrained in the generic lexical entry, for instance by requiring that
+a generic verbal entry is only applicable for token feature structures
+where the highest ranked part-of-speech tag is a verb. Please see the
+page on [Chart\_Mapping](Chart_Mapping) for more information.
 
 ## Lexical type prediction
 
