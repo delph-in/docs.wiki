@@ -9,10 +9,11 @@ on incremental parsing.
 
 # Server Initialization
 
-Before going into server mode, the LKB and [itsdb](/itsdb) code needs to
-be loaded, as well as the grammar to be used (e.g. the ERG). Assuming a
-functional and complete LOGON system, the following will start the
-XML-RPC server on port 4013:
+Before going into server mode, the LKB and [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) code needs to be loaded, as
+well as the grammar to be used (e.g. the ERG). Assuming a functional and
+complete LOGON system, the following will start the XML-RPC server on
+port 4013:
 
       (lkb::rpc-initialize :port 4013)
 
