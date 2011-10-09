@@ -1,19 +1,19 @@
 # Overview
 
 Aiming for a balance of linguistic precision and broad coverage, the
-\[<http://www.delph-in.net/erg> English Resource Grammar\] (ERG)
-includes detailed analyses of punctuation and a wide variety of
-'text-level' phenomena (e.g. various formats for temporal and numeric
-expressions). The grammar makes specific assumptions about tokenization,
-and for the successful application of the grammar it is important to
-understand and respect these assumptions. In early 2009, the ERG
-approach to tokenization has undergone a major revision, and this page
-aims to spell out some of the basic assumptions, specific decisions
-made, and technology used in preparing input text for parsing with the
-ERG. As a (to some users maybe unfortunate consequence), as of mid-2010
-it is not possible to run the ERG with just PET, i.e. the traditional
-plain string input mode (using a built-in 'vanilla' tokenizer) will not
-yield satisfactory results for non-trivial inputs.
+[English Resource Grammar](http://www.delph-in.net/erg) (ERG) includes
+detailed analyses of punctuation and a wide variety of 'text-level'
+phenomena (e.g. various formats for temporal and numeric expressions).
+The grammar makes specific assumptions about tokenization, and for the
+successful application of the grammar it is important to understand and
+respect these assumptions. In early 2009, the ERG approach to
+tokenization has undergone a major revision, and this page aims to spell
+out some of the basic assumptions, specific decisions made, and
+technology used in preparing input text for parsing with the ERG. As a
+(to some users maybe unfortunate consequence), as of mid-2010 it is not
+possible to run the ERG with just PET, i.e. the traditional plain string
+input mode (using a built-in 'vanilla' tokenizer) will not yield
+satisfactory results for non-trivial inputs.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who jointly with [DanFlickinger](DanFlickinger) developed the current
@@ -132,7 +132,7 @@ quotation marks. The same would be true for double quotes, i.e. instead
 of the double-character representations used in the PTB (\`\` and ''),
 the ERG expects genuine opening and closing quotation marks, viz. “
 (U+201c) and ” (U+201d); see
-\[<http://en.wikipedia.org/wiki/Quotation_mark> Wikipedia\] for a more
+[Wikipedia](http://en.wikipedia.org/wiki/Quotation_mark) for a more
 general discussion of quotation marks in English.
 
 In practice, today we observe three mutually incompatible conventions in
@@ -160,8 +160,8 @@ sequence, viz. two consecutive single quotes (or apostrophes); in some
 bio-medical journals, for example, it is quite common to distinguish
 identifiers A', A'', A''', and so on. For further subtle points of
 quotation marks, please see the
-\[<http://www.cl.cam.ac.uk/~mgk25/ucs/quotes.html> discussion\] by
-Markus Kuhn, one of the UniCode pioneers.
+[discussion](http://www.cl.cam.ac.uk/~mgk25/ucs/quotes.html) by Markus
+Kuhn, one of the UniCode pioneers.
 
 ## Apostrophes
 
