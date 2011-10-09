@@ -31,9 +31,9 @@ helpful.
 
 An unlearn mechanism with human interaction was also suggested. One
 could also have the the consultant tree bank good and bad sentences.
-With lexical acquisition tree banking would be faster.
-\[<http://www.cs.cmu.edu/~alavie/> The Avenue Project \] was mentioned
-as a source using active collaboration.
+With lexical acquisition tree banking would be faster. [The Avenue
+Project](http://www.cs.cmu.edu/~alavie/) was mentioned as a source using
+active collaboration.
 
 The greek grammarians reported using a technology in the past. It was
 not spectacular for developing grammars in an initial state, but they
