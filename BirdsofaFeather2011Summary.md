@@ -1,7 +1,6 @@
-This page contains a summary of the discussion of the
-\[wiki:[BirdsofaFeather2011](BirdsofaFeather2011) Birds of a Feather
-meeting\] held at the 2011 ACL on June 19, 2011. We are grateful to the
-participants for their valuable input.
+This page contains a summary of the discussion of the [Birds of a
+Feather meeting](BirdsofaFeather2011) held at the 2011 ACL on June 19,
+2011. We are grateful to the participants for their valuable input.
 
 ## Main points
 
