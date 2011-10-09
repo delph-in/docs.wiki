@@ -1,11 +1,10 @@
-This is the timetable for the \[wiki:[KyotoTop](KyotoTop) DELPH-IN 2008
-Summit\].
+This is the timetable for the [DELPH-IN 2008 Summit](KyotoTop).
 
 ### Jul-31
 
 -   Short Site Updates (5-15 min: presenter bracketed)
-    -   *\[<http://faculty.washington.edu/ebender/papers/DELPHIN08-UWupdate.pdf>
-        UW\]* ([EmilyBender](EmilyBender))
+    -   *[UW](http://faculty.washington.edu/ebender/papers/DELPHIN08-UWupdate.pdf)*
+        ([EmilyBender](EmilyBender))
 
     -   *Saarbruecken (UdS & DFKI)* ([HansUszkoreit](HansUszkoreit))
 
@@ -21,24 +20,26 @@ Summit\].
 **Lunch**
 
 -   Tools
-    -   *\[<http://www.coli.uni-saarland.de/~yzhang/files/kyoto-zhang.pdf>
-        Robust, Efficient Incremental (Near) Deterministic Parsing with
-        HPSG\]* ([YiZhang](YiZhang))
+    -   *[Robust, Efficient Incremental (Near) Deterministic Parsing
+        with
+        HPSG](http://www.coli.uni-saarland.de/~yzhang/files/kyoto-zhang.pdf)*
+        ([YiZhang](YiZhang))
 
-    -   *\[<http://www.dfki.de/~padolphs/DELPH-IN/Chart-Mapping.pdf>
-        Input Preprocessing with Chart Mapping\]*
+    -   *[Input Preprocessing with Chart
+        Mapping](http://www.dfki.de/~padolphs/DELPH-IN/Chart-Mapping.pdf)*
         ([PeterAdolphs](PeterAdolphs))
 
-    -   *\[<http://www.coli.uni-saarland.de/~rdrid/robust-pet.pdf>
-        Increasing Robustness and Efficiency of the PET Parser\]*
+    -   *[Increasing Robustness and Efficiency of the PET
+        Parser](http://www.coli.uni-saarland.de/~rdrid/robust-pet.pdf)*
         ([RebeccaDridan](RebeccaDridan))
 -   Grammars
-    -   *\[<http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202008%20-%20Matrix%20Update.pdf>
-        Update: The Grammar Matrix\]* (Scott Drellishak)
+    -   *[Update: The Grammar
+        Matrix](http://students.washington.edu/sfd/Drellishak%20-%20DELPH-IN%202008%20-%20Matrix%20Update.pdf)*
+        (Scott Drellishak)
 
-    -   *\[<http://students.washington.edu/lpoulson/Kyotopresentation.pdf>
-        A preliminary report: Tense and Aspect in the Matrix\]* (Laurie
-        Poulson)
+    -   *[A preliminary report: Tense and Aspect in the
+        Matrix](http://students.washington.edu/lpoulson/Kyotopresentation.pdf)*
+        (Laurie Poulson)
 
 ### Aug-01
 
@@ -48,8 +49,8 @@ More detailed updates.
     -   *Next steps in simplifying DELPH-IN MRS representations*
         ([DanFlickinger](DanFlickinger))
 
-    -   *\[<http://faculty.washington.edu/ebender/papers/Bender-DELPHIN08.pdf>
-        Radical non-configurationality and semantic composition\]*
+    -   *[Radical non-configurationality and semantic
+        composition](http://faculty.washington.edu/ebender/papers/Bender-DELPHIN08.pdf)*
         ([EmilyBender](EmilyBender))
 
     -   *The Spanish Resource Grammar*
@@ -58,8 +59,8 @@ More detailed updates.
     -   *Acquiring Rules for Japanese竊脱nglish Machine Translation*
         ([EricNichols](/EricNichols))
 
-    -   *\[<http://www.coli.uni-saarland.de/~micha/delphinsummit/delphin2008.pdf>
-        Acquiring Rules for Machine Translation\]*
+    -   *[Acquiring Rules for Machine
+        Translation](http://www.coli.uni-saarland.de/~micha/delphinsummit/delphin2008.pdf)*
         ([MichaJellinghaus](/MichaJellinghaus))
 -   Lexical Acquistion and immature grammars
     -   *Multilingual lexeme translation: Using mature lexicons to
@@ -71,9 +72,7 @@ More detailed updates.
     -   *Mining Multiword Expressions for Enhancing Performance of
         Parsing with the ERG* ([ValiaKordoni](ValiaKordoni))
 
-**Lunch** -
-\[[http://en.wikipedia.org/wiki/Sﾅ肯en](http://en.wikipedia.org/wiki/Sﾅ肯en)
-Nagashi Sﾅ肯en\]
+**Lunch** - [Nagashi Sﾅ肯en](http://en.wikipedia.org/wiki/Sﾅ肯en)
 
 -   Student Session ([RebeccaDridan](RebeccaDridan))
 
@@ -91,16 +90,16 @@ Nagashi Sﾅ肯en\]
 
 -   (R)MRS comparison tools and issues ([RebeccaDridan](RebeccaDridan))
 
--   \[<http://www.coli.uni-saarland.de/~rwang/slides/delphin2008Wang.pdf>
-    (Some) Applications of MRS\]: ([RuiWang](/RuiWang) &
-    [YiZhang](YiZhang))
+-   [(Some) Applications of
+    MRS](http://www.coli.uni-saarland.de/~rwang/slides/delphin2008Wang.pdf):
+    ([RuiWang](/RuiWang) & [YiZhang](YiZhang))
 
     -   *Recognizing/Generating Textual Entailment*
 
     -   *Semantic Role Labeling*
 
--   \[wiki:[/InterDelphinNotes](KyotoSchedule_InterDelphinNotes) Means
-    for increasing intra-DELPH-IN collaboration and communication\]
+-   [Means for increasing intra-DELPH-IN collaboration and
+    communication](KyotoSchedule_InterDelphinNotes)
 
     -   Paper exchange ([EmilyBender](EmilyBender),
         [RebeccaDridan](RebeccaDridan))
@@ -114,7 +113,7 @@ Nagashi Sﾅ肯en\]
 
 **Excursion**: Nara Park and the great Buddha
 
-**Banquet** at \[<http://www3.to/ryozan> Ryozanpaku\] featuring Japanese
+**Banquet** at [Ryozanpaku](http://www3.to/ryozan) featuring Japanese
 harp!
 
 ### Aug-03
