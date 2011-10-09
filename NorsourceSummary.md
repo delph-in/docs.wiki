@@ -1,24 +1,24 @@
 # Grammar Summary for NorSource
 
-|             |                                                                                             |
-|:------------|:--------------------------------------------------------------------------------------------|
-| **Grammar** | **\[<http://www.ling.hf.ntnu.no/forskning/norsource/index.html> [NorSource](/NorSource)\]** |
+|             |                                                                            |
+|:------------|:---------------------------------------------------------------------------|
+| **Grammar** | **[NorSource](http://www.ling.hf.ntnu.no/forskning/norsource/index.html)** |
 
 # Grammar Summary for NorSource
 
-|                             |                                                                        |
-|:----------------------------|:-----------------------------------------------------------------------|
-| **Grammar**                 | **Norwegian HPSG Resource Grammar**                                    |
-| Language/Dialect            | Norwegian                                                              |
-| Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron                            |
-| Start date                  | 2002                                                                   |
-| Person-years to date        | 3                                                                      |
-| Source available            | [NorsourceDownload](NorsourceDownload)                                 |
-| Documentation: publications | \[<http://www.ling.hf.ntnu.no/forskning/norsource/publications.html>\] |
-| Documentation online (link) |                                                                        |
-| Online demo (link)          |                                                                        |
-| License                     | LGPLLR                                                                 |
-| Version                     | CVS                                                                    |
+|                             |                                                                    |
+|:----------------------------|:-------------------------------------------------------------------|
+| **Grammar**                 | **Norwegian HPSG Resource Grammar**                                |
+| Language/Dialect            | Norwegian                                                          |
+| Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron                        |
+| Start date                  | 2002                                                               |
+| Person-years to date        | 3                                                                  |
+| Source available            | [NorsourceDownload](NorsourceDownload)                             |
+| Documentation: publications | <http://www.ling.hf.ntnu.no/forskning/norsource/publications.html> |
+| Documentation online (link) |                                                                    |
+| Online demo (link)          |                                                                    |
+| License                     | LGPLLR                                                             |
+| Version                     | CVS                                                                |
 
 |                                  |       |
 |----------------------------------|------:|
@@ -42,13 +42,13 @@
 |                            |                                           |
 | Test suites                |                                           |
 | \- name:domain (items)     | mrs:semantics (107)                       |
-| Treebanks                  | \[<http://www.location>\]                 |
+| Treebanks                  | <http://www.location>                     |
 | Parse-ranking model        | No                                        |
 | Generation (trigger rules) | Yes                                       |
 | Realization-ranking model  | No                                        |
 | Paraphrasing rules         | No                                        |
 | SEM-I                      | No                                        |
 | Application(s)             | Text                                      |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\]             |
+| Processing engines         | [LKB](LkbTop)                             |
 | Operating systems          | any for which processing engine available |
 | Notes                      |                                           |
