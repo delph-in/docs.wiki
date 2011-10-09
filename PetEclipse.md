@@ -1,10 +1,10 @@
 # Setting Up PET in Eclipse CDT
 
-\[<http://www.eclipse.org/cdt/> Eclipse CDT\] (Eclipse IDE for C/C++
+[Eclipse CDT](http://www.eclipse.org/cdt/) (Eclipse IDE for C/C++
 Developers) offers a feature-rich development platform for C++, which
 facilitates editing, navigating, and debugging C++ source code. Eclipse
 CDT is available as a prepackaged bundle on
-\[<http://www.eclipse.org/downloads/>\] or it can be installed into an
+<http://www.eclipse.org/downloads/> or it can be installed into an
 existing Eclipse installation via the Software Updates dialog.
 
 In the following, I assume that Eclipse-CDT 6.0 and Subclipse is
