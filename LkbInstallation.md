@@ -7,8 +7,8 @@ have access to one of the hard- and software configurations for which
 ready-to-run binaries are provided or need to compile the sources
 because they have code of their own that requires interation with the
 LKB, we recommend you start out with a binary installation. It will be
-easier to set up and run. The complete LKB software is
-\[<http://www.opensource.org/> Open Source\], see the
+easier to set up and run. The complete LKB software is [Open
+Source](http://www.opensource.org/), see the
 [LkbCopyright](LkbCopyright) page for details. Users running a
 precompiled binary may choose to install the source code too, of course,
 for example when trying to decide how to customize LKB behavior, or
@@ -17,7 +17,27 @@ simply as a somewhat low-level form of reference documentation.
 Should you have any problems with installation, please email the support
 address for the LKB (and other LinGO resources): lingo@delph-in.net.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+2.  [Supported Hard- and Software
+    Platforms](#Supported_Hard-_and_Software_Platforms)
+3.  [Quick Installation on Windows](#Quick_Installation_on_Windows)
+4.  [Automated Installation](#Automated_Installation)
+5.  [Which Version to Use: Stable vs.
+    Latest](#Which_Version_to_Use:_Stable_vs._Latest)
+6.  [Manual Installation](#Manual_Installation)
+7.  [First-Time Use](#First-Time_Use)
+    1.  [Directory for LKB Temporary
+        Files](#Directory_for_LKB_Temporary_Files)
+8.  [Live CD](#Live_CD)
+9.  [Development and Supported Lisp
+    Environments](#Development_and_Supported_Lisp_Environments)
+10. [Further Pointers](#Further_Pointers)
+11. [Trouble Shooting](#Trouble_Shooting)
+    1.  [amd64 Version](#amd64_Version)
+    2.  [libXm.so.4](#libXm.so.4)
+    3.  [uming font problem](#uming_font_problem)
 
 # Supported Hard- and Software Platforms
 
@@ -46,19 +66,19 @@ These instructions are designed for Windows users who want to latest get
 a working LKB with minimal fuss. If you have [CygWin](/CygWin)
 installed, you may prefer to use the automated installation instructions
 below. Note that to extract the LKB files you will need a a tool such as
-\[<http://www.7-zip.org/> 7-zip\], \[<http://www.powerarchiver.com>
-[PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
-[WinZip](/WinZip)\]
+[7-zip](http://www.7-zip.org/),
+[PowerArchiver](http://www.powerarchiver.com) or
+[WinZip](http://www.winzip.com)
 
 1.  Download the current Windows version of the
-    \[<http://lingo.delph-in.net/builds/2004-09-17/lkb_windows.zip>
-    LKB\] (2004-09-17).
+    [LKB](http://lingo.delph-in.net/builds/2004-09-17/lkb_windows.zip)
+    (2004-09-17).
 
 2.  Unzip it into a suitable folder. This will create a folder called
     windows containing a variety of files including lkb.exe.
 
-3.  Download the \[<http://lingo.delph-in.net/stable/lkb_data.tgz>
-    grammar files\]
+3.  Download the [grammar
+    files](http://lingo.delph-in.net/stable/lkb_data.tgz)
 
 4.  Extract this to give a folder src containing a folder data with a
     variety of grammar files including itfs for the LKB book grammars.
@@ -66,8 +86,8 @@ below. Note that to extract the LKB files you will need a a tool such as
 5.  Create a new folder in C: called tmp.
 
 6.  Double-click on lkb.exe and try loading a grammar as described in
-    this\[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf>
-    excerpt\] from the LKB book.
+    this[excerpt](http://cslipublications.stanford.edu/pdf/1575862603h.pdf)
+    from the LKB book.
 
 If you have problems, see the more detailed instructions below. To write
 your own grammars or modify the existing ones, we recommend emacs: see
@@ -80,12 +100,12 @@ perform a semi-automated installation. In a nutshell, users designate a
 top-level directory for DELPH-IN resources (which we will refer to as
 DELPHINHOME), download the installer, and then have everything
 downloaded and installed for them. This procedure will also work in
-Windows environments when the free \[<http://www.cygwin.com>
-[CygWin](/CygWin)\] environment is installed, but note that the *wget*
-utility must be requested explicity when installing CygWin. For
-Macintosh users, and Windows users without CygWin (or ones who cannot
-work out how to re-run the CygWin installer in order to add *wget*),
-please see the instructions for manual installation below.
+Windows environments when the free [CygWin](http://www.cygwin.com)
+environment is installed, but note that the *wget* utility must be
+requested explicity when installing CygWin. For Macintosh users, and
+Windows users without CygWin (or ones who cannot work out how to re-run
+the CygWin installer in order to add *wget*), please see the
+instructions for manual installation below.
 
 Assuming you want all DELPH-IN tools and resources in a sub-directory
 delphin/ to your own home directory, try the following:
@@ -181,12 +201,12 @@ for recent versions of some operating systems (notably Linux). As of
 June 2005, the current LKB *stable* release was frozen in November 2002
 and will likely not work on recent Linux distributions; this version of
 the LKB is available for download from
-\[<http://lingo.delph-in.net/stable/>\]. Also available from the
-download site are regular code snapshots of the current head revision in
-the LKB source code repository (versioned according to build dates); the
-most recent snapshot of these can be retrieved from
-\[<http://lingo.delph-in.net/latest/>\]. While the LKB team is preparing
-an updated *stable* release, right now, we recommend that all new users
+<http://lingo.delph-in.net/stable/>. Also available from the download
+site are regular code snapshots of the current head revision in the LKB
+source code repository (versioned according to build dates); the most
+recent snapshot of these can be retrieved from
+<http://lingo.delph-in.net/latest/>. While the LKB team is preparing an
+updated *stable* release, right now, we recommend that all new users
 consider using the *latest* version. The automated installer by default
 picks the *latest* snapshot, thus can be run repeatedly to obtain
 updates.
@@ -230,12 +250,12 @@ Next, download the archive lkb\_data.tgz plus either (i) a binary
 archive for your hardware (e.g. lkb\_windows.zip or
 lkb\_linux.x86.32.tgz) or (ii) the LKB source code as lkb\_source.tgz.
 Getting all three is fine too, of course. Unpack all archives into the
-DELPHINHOME, e.g. using a tool like \[<http://www.powerarchiver.com>
-[PowerArchiver](/PowerArchiver)\] or \[<http://www.winzip.com>
-[WinZip](/WinZip)\] on Windows,
-\[<http://www.stuffit.com/mac/downloads.html> Stuffit Expander\] on
-Macintosh, or the Unix *gzip* and *tar* shell commands (which are also
-included in the free CygWin package for Windows), e.g.
+DELPHINHOME, e.g. using a tool like
+[PowerArchiver](http://www.powerarchiver.com) or
+[WinZip](http://www.winzip.com) on Windows, [Stuffit
+Expander](http://www.stuffit.com/mac/downloads.html) on Macintosh, or
+the Unix *gzip* and *tar* shell commands (which are also included in the
+free CygWin package for Windows), e.g.
 
       gunzip -c lkb_data.tgz | tar xvf -
 
@@ -280,8 +300,8 @@ proceed to make sure the system is really functional.
     the top node.
 
 A more detailed account of a first-time tour is available as an
-\[<http://cslipublications.stanford.edu/pdf/1575862603h.pdf> excerpt\]
-from Copestake (2002).
+[excerpt](http://cslipublications.stanford.edu/pdf/1575862603h.pdf) from
+Copestake (2002).
 
 ## Directory for LKB Temporary Files
 
@@ -316,39 +336,36 @@ definition to a file that you use to load the LKB.
 # Live CD
 
 There is a live CD, which boots you into linux with the LKB from the
-University of Washington:
-\[<https://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB>
-Knoppix LKB\].
+University of Washington: [Knoppix
+LKB](https://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
 
 # Development and Supported Lisp Environments
 
-The main development environment for the LKB is \[<http://www.franz.com>
-Franz\] Allegro CL and CLIM. The source code is known to work in Allegro
-CL on MacOS X and will likely compile with ease on other platforms for
-which Allegro CL and CLIM are available. Most current development
-targets Allegro CL versions 8.0 and 7.0 primarily, but older versions
-back to, at least, Allegro CL and CLIM 5.0 should still work. The
-current LKB user interface is built atop CLIM (the Common-Lisp Interface
-Manager), such that graphical interactions and visualization will only
-be available with Allegro CLIM; there is partial support for
-\[<http://www.lispworks.com> [LispWorks](/LispWorks)\] CLIM. The
-Macintosh binary is built using \[<http://www.digitool.com> Macintosh
-Common Lisp\], with native OS X graphics; note that this only runs on
-PowerPC-based platforms, not the newer x86. The core of the LKB is ANSI
-Common-Lisp and is known to compile in a variety of free Lisp
-implementations, including
+The main development environment for the LKB is
+[Franz](http://www.franz.com) Allegro CL and CLIM. The source code is
+known to work in Allegro CL on MacOS X and will likely compile with ease
+on other platforms for which Allegro CL and CLIM are available. Most
+current development targets Allegro CL versions 8.0 and 7.0 primarily,
+but older versions back to, at least, Allegro CL and CLIM 5.0 should
+still work. The current LKB user interface is built atop CLIM (the
+Common-Lisp Interface Manager), such that graphical interactions and
+visualization will only be available with Allegro CLIM; there is partial
+support for [LispWorks](http://www.lispworks.com) CLIM. The Macintosh
+binary is built using [Macintosh Common Lisp](http://www.digitool.com),
+with native OS X graphics; note that this only runs on PowerPC-based
+platforms, not the newer x86. The core of the LKB is ANSI Common-Lisp
+and is known to compile in a variety of free Lisp implementations,
+including
 
--   \[<http://sbcl.sourceforge.net/> Steel Bank Common Lisp\] on Linux
-    (x86 and PPC), possibly others;
+-   [Steel Bank Common Lisp](http://sbcl.sourceforge.net/) on Linux (x86
+    and PPC), possibly others;
 
--   \[<http://openmcl.clozure.com/> OpenMCL\] on MacOS X and Linux
-    (PPC);
+-   [OpenMCL](http://openmcl.clozure.com/) on MacOS X and Linux (PPC);
 
--   \[<http://www.cons.org/cmucl/> CMUCL\] on Linux (x86) and Solaris
+-   [CMUCL](http://www.cons.org/cmucl/) on Linux (x86) and Solaris
     (sparc), possibly others;
 
--   \[<http://clisp.cons.org/> CLISP\] on Linux (x86) and probably
-    others.
+-   [CLISP](http://clisp.cons.org/) on Linux (x86) and probably others.
 
 The above list is ordered according to recent experience of LKB
 developers. These free, open-source Lisp implementations typically vary
