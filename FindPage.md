@@ -18,11 +18,13 @@ Good starting points to explore a wiki are:
 
 Here's a title search. Try something like *manager*:
 
--   [TitleSearch](/TitleSearch)
+-   
 
 Here's a full-text search.
 
--   [FullSearch](/FullSearch)
+-     
+    Display context of search results  
+    Case-sensitive searching
 
 You can also use regular expressions, such as
 
@@ -30,4 +32,4 @@ You can also use regular expressions, such as
 
 Or go direct to a page, or create a new page by entering its name here:
 
--   [GoTo](/GoTo)
+-   
