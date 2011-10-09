@@ -11,8 +11,7 @@ RMRS predicates are decorated with the start and end points of the input
 text they correspond to ([RmrsSpan](RmrsSpan)). This makes it easier to
 link RMRS to other annotations, including RMRS from different sources.
 
--   \[wiki:[RmrsDesign](RmrsDesign) Design\]: Some discussion of topics
-    related to (R)MRS.
+-   [Design](RmrsDesign): Some discussion of topics related to (R)MRS.
 
 -   [RmrsPos](RmrsPos): RMRS defines a list of coarse POS distinctions.
 
@@ -24,12 +23,11 @@ link RMRS to other annotations, including RMRS from different sources.
 -   [RmrsDistributional](RmrsDistributional): A discussion of
     distributional techniques.
 
--   \[wiki:[RmrsSemi](RmrsSemi) SEMI-I\]: The SEMantic-Interface.
+-   [SEMI-I](RmrsSemi): The SEMantic-Interface.
 
--   \[wiki:[RmrsDmrs](RmrsDmrs) DMRS\]: Dependencies which may be
-    interconverted with MRS.
+-   [DMRS](RmrsDmrs): Dependencies which may be interconverted with MRS.
 
-And some \[wiki:[RmrsFaq](RmrsFaq) Frequently Asked Questions\].
+And some [Frequently Asked Questions](RmrsFaq).
 
 For computing equivalence (i.e. isomorphism) of two MRSs (note, not
 accounting for RMRS), please see [MrsIsomorphism](MrsIsomorphism).
