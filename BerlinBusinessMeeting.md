@@ -8,8 +8,8 @@ BerlinBusinessMeeting
     resources
 
 -- The suggestion from Hans Uszkoreit is to have the next DELPH-IN
-Summit in July 2008 in conjunction to \[<http://www.cil18.org> 18th
-CIL\] (Seoul 2008)
+Summit in July 2008 in conjunction to [18th CIL](http://www.cil18.org)
+(Seoul 2008)
 
 -- The suggestion from Francis Bond is to have the next DELPH-IN Summit
 in conjunction with HPSG 2008 in Kyoto
