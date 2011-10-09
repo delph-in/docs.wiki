@@ -16,8 +16,8 @@ sub-process to *emacs* (so as to compile the LKB source code).
 
 # About emacs
 
-See \[<http://www.gnu.org/software/emacs/emacs.html> Gnu emacs\] or
-\[<http://www.xemacs.org/> Xemacs\] (or
+See [Gnu emacs](http://www.gnu.org/software/emacs/emacs.html) or
+[Xemacs](http://www.xemacs.org/) (or
 <http://www.cs.iupui.edu/~n241/faqs/faq0.html> for Windows users) which
 give information and download instructions. Note that these notes
 concern Gnu emacs.
@@ -30,8 +30,8 @@ magically be in the correct place and it will all work! If you are
 unable to use this, or if something doesn't work, here are instructions:
 
 -   Get the additional files:
-    \[<http://lingo.delph-in.net/etc/dot.emacs> dot.emacs\] and
-    \[<http://lingo.delph-in.net/etc/eli.tgz> eli.tgz\]
+    [dot.emacs](http://lingo.delph-in.net/etc/dot.emacs) and
+    [eli.tgz](http://lingo.delph-in.net/etc/eli.tgz)
 
 -   Unpack eli.tgz into your DELPHINHOME directory.
 
@@ -44,8 +44,8 @@ unable to use this, or if something doesn't work, here are instructions:
 -   If all is well, you should now be able to run the LKB as \`M-x lkb
     RET' in emacs.
 
--   load \[wiki:[LkbMode](LkbMode) lkb.el\] (dot.emacs may do it for
-    you) or some user friendly menus and shortcuts.
+-   load [lkb.el](LkbMode) (dot.emacs may do it for you) or some user
+    friendly menus and shortcuts.
 
 -   load TDL mode for syntax coloring and useful keybindings when
     dealing with TDL files.
