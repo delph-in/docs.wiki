@@ -14,25 +14,23 @@ For several of the LOGON language pairs there are MT demonstrators;
 furthermore, there exist on-line demonstrators for several of the
 DELPH-IN grammars, viz.
 
--   \[<http://noen.emmtee.net/> Norwegian–English Translation\]
-    (combining NorGram and the ERG)
+-   [Norwegian–English Translation](http://noen.emmtee.net/) (combining
+    NorGram and the ERG)
 
--   \[<http://deen.emmtee.net/> German–English Translation\] (combining
-    GG and the ERG)
+-   [German–English Translation](http://deen.emmtee.net/) (combining GG
+    and the ERG)
 
--   \[<http://erg.emmtee.net/> English Parsing and Generation\] (using
-    the ERG)
+-   [English Parsing and Generation](http://erg.emmtee.net/) (using the
+    ERG)
 
--   \[<http://gg.delph-in.net/> German Parsing and Generation\] (using
-    GG)
+-   [German Parsing and Generation](http://gg.delph-in.net/) (using GG)
 
--   \[<http://jacy.delph-in.net/> Japanese Parsing and Generation\]
-    (using JaCY)
+-   [Japanese Parsing and Generation](http://jacy.delph-in.net/) (using
+    JaCY)
 
--   \[<http://srg.delph-in.net/> Spanish Parsing\] (using the SRG)
+-   [Spanish Parsing](http://srg.delph-in.net/) (using the SRG)
 
--   \[<http://hag.delph-in.net/> Hausa Parsing and Generation\] (using
-    HAG)
+-   [Hausa Parsing and Generation](http://hag.delph-in.net/) (using HAG)
 
 # Running a Web Demo
 
@@ -79,14 +77,15 @@ appropriately. Say your grammar was called *language*:
 
 # Exporting Example Inputs from \[incr tsdb()\]
 
-The file language.js can be created from an existing [itsdb](/itsdb)
-profile, using the profile database to select those examples that you
-want to be accessible (from the *Sample* button) in the on-line web
-demo.
+The file language.js can be created from an existing [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) profile, using the profile
+database to select those examples that you want to be accessible (from
+the *Sample* button) in the on-line web demo.
 
-First, select the [itsdb](/itsdb) profile you want to work from in the
-[itsdb](/itsdb) podium. Then, in the Common Lisp buffer (in the tsdb
-package), do something like the following:
+First, select the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+profile you want to work from in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium. Then, in the Common
+Lisp buffer (in the tsdb package), do something like the following:
 
       (loop
           for item in (analyze *tsdb-data*
@@ -116,16 +115,16 @@ A few other quirks we noted setting this up at UW:
     configuration (see the [LogonInstallation](LogonInstallation) page)
     should have seen to this.
 
--   The PVM daemon pvmd3 has to be running (I would expect the
-    [itsdb](/itsdb) machinery to take care of starting PVM, if
-    necessary. *oe*, 08/11/30)
+-   The PVM daemon pvmd3 has to be running (I would expect the [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) machinery to take care of
+    starting PVM, if necessary. *oe*, 08/11/30)
 
 # LaTeX Style Files
 
-The LaTeX export from these demonstrators assumes a set of
-\[<http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty> custom macros\]
-for MRS formatting (mrs.sty), and further the standard LaTeX package
-\[<http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/>
-qtree.sty\], for the syntax trees. Note that mrs.sty assumes relsize.sty
-has been loaded, and qtree.sty requires pict2e.sty (which it will load
+The LaTeX export from these demonstrators assumes a set of [custom
+macros](http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty) for MRS
+formatting (mrs.sty), and further the standard LaTeX package
+[qtree.sty](http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/),
+for the syntax trees. Note that mrs.sty assumes relsize.sty has been
+loaded, and qtree.sty requires pict2e.sty (which it will load
 automatically).
