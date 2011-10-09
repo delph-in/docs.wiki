@@ -3,7 +3,7 @@
 This page documents a sub-task of the HPC adaptation project at UiO;
 please see the [TitanTop](TitanTop) page for background.
 
-\[<http://www.delph-in.net/pet> PET\] (Platform for Efficient HPSG
+[PET](http://www.delph-in.net/pet) (Platform for Efficient HPSG
 Processing Techniques) is the egine used commonly for batch parsing with
 DELPH-IN grammars: given a sequence of natural language utterances
 (typically sentences), it performs an n-best search for syntactic and
@@ -32,10 +32,11 @@ utilizing all cores of a standard TITAN node jointly.
 
 The LOGON tree includes pre-compiled PET binaries and a pre-processed
 input file to PET: uio/titan/cb.yy. This is a short text, comprising
-rather difficult language, an
-\[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/>
-open source advocacy essay\]. To parse this input, by-passing
-[itsdb](/itsdb) and everything else, run the following:
+rather difficult language, an [open source advocacy
+essay](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/).
+To parse this input, by-passing [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) and everything else, run the
+following:
 
       cheap -t -yy -packing -cm -default-les=all -nsolutions=500 \
         -memlimit=1024 -timeout=60 $LOGONROOT/lingo/erg/english.grm \
@@ -65,4 +66,5 @@ Some instructions on compilation are available in the README file that
 comes with the source tree, as well as on the DELPH-IN
 [PetDependencies](PetDependencies) page. To get started, it should be
 sufficient to use Boost and ICU but ignore the various XML input modes
-(and XML-RPC support), [itsdb](/itsdb), and ECL.
+(and XML-RPC support), [\[incr tsdb()\]](http://www.delph-in.net/itsdb),
+and ECL.
