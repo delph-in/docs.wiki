@@ -73,4 +73,4 @@ The timetable has been left deliberately underspecified.
         -   JHU style workshop where we build an application over a
             period of weeks?
 
-<http://www.dfki.de/~uschaefer/delph-in/csli_whiteboard.jpg>
+<img src="http://www.dfki.de/~uschaefer/delph-in/csli_whiteboard.jpg" title="http://www.dfki.de/~uschaefer/delph-in/csli_whiteboard.jpg" class="external_image" alt="http://www.dfki.de/~uschaefer/delph-in/csli_whiteboard.jpg" />
