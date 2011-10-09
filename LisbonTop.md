@@ -1,11 +1,12 @@
 # Overview
 
-The \[<http://www.delph-in.net> DELPH-IN\] Standing Committee proposed
-to hold a first internal working meeting, aiming to bring together
+The [DELPH-IN](http://www.delph-in.net) Standing Committee proposed to
+hold a first internal working meeting, aiming to bring together
 developers and active users of DELPH-IN resources to date. The meeting
-will be held prior to the \[<http://hpsg2005.di.fc.ul.pt/> International
-HPSG Conference\] in Lisboa (Portugal); participants will meet for three
-full days, between Thursday, August 18, and Saturday, August 20, 2005.
+will be held prior to the [International HPSG
+Conference](http://hpsg2005.di.fc.ul.pt/) in Lisboa (Portugal);
+participants will meet for three full days, between Thursday, August 18,
+and Saturday, August 20, 2005.
 
 Based on introspection about DELPH-IN distribution, the Standing
 Committee invited researchers from some twenty R&D sites to participate
@@ -40,12 +41,11 @@ as you see fit!
 The DELPH-IN meeting is borrowing infrastructure from the HPSG
 Conference organizers; specifically, Antonio Branco helped a great deal
 in preparing the meeting. DELPH-IN participants will meet at the same
-site as the main HPSG Conference:
-\[<http://hpsg2005.di.fc.ul.pt/venue.htm> detailed instructions\] are
-available from the HPSG web pages. Participants will need to make their
-own hotel arrangements, but again the HPSG conference site provides some
-\[<http://hpsg2005.di.fc.ul.pt/registration.htm#accommodation>
-recommendations\].
+site as the main HPSG Conference: [detailed
+instructions](http://hpsg2005.di.fc.ul.pt/venue.htm) are available from
+the HPSG web pages. Participants will need to make their own hotel
+arrangements, but again the HPSG conference site provides some
+[recommendations](http://hpsg2005.di.fc.ul.pt/registration.htm#accommodation).
 
 DELPH-IN participants will be served a warm lunch on all three days of
 the meeting. Drinks and snacks will be available for individual purchase
