@@ -2,22 +2,24 @@
 
 This page presents user-supplied information, hence may be inaccurate in
 some details, or not necessarily reflect use patterns anticipated by the
-[itsdb](/itsdb) developers. This page was initiated by
-[FrancisBond](FrancisBond); please feel free to make additions or
-corrections as you see fit. However, before revising this page, one
-should be reasonably confident of the information given being correct.
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct.
 
 # Overview
 
-The [itsdb](/itsdb) environment is a tool for grammar and system
-profiling and treebanking. Some people find its name hard to pronounce,
-especially novice users. It is meant to be pronounced as though it were
-written *tee ess dee bee plus plus*. To some, it is also known as *The
-Fine System*, although this nicknaming is discouraged by the
-[itsdb](/itsdb) developers.
+The [\[incr tsdb()\]](http://www.delph-in.net/itsdb) environment is a
+tool for grammar and system profiling and treebanking. Some people find
+its name hard to pronounce, especially novice users. It is meant to be
+pronounced as though it were written *tee ess dee bee plus plus*. To
+some, it is also known as *The Fine System*, although this nicknaming is
+discouraged by the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+developers.
 
-There is a \[<http://lists.delph-in.net/archive/itsdb/> mailing list\]
-and a \[wiki:[ItsdbWishlist](ItsdbWishlist) wish list\].
+There is a [mailing list](http://lists.delph-in.net/archive/itsdb/) and
+a [wish list](ItsdbWishlist).
 
 The current best citation for this is:
 
@@ -27,15 +29,16 @@ Speech and Language* 12 (4) (Special Issue on Evaluation):411 – 436
 
 Useful documentation for people looking to manipulate the 'raw' profiles
 (i.e. tsdb(1) databases) without the GUI (but not using cut and grep)
-can be found in the
-\[<http://www.delph-in.net/tsnlp/ftp/manual/volume2.ps.gz> TSNLP User
-Manual (Volume 2)\].
+can be found in the [TSNLP User Manual (Volume
+2)](http://www.delph-in.net/tsnlp/ftp/manual/volume2.ps.gz).
 
 ## Installation
 
 The automated installation procedure explained on the
-[LkbInstallation](LkbInstallation) page includes [itsdb](/itsdb). To
-invoke [itsdb](/itsdb) if you've installed the system this way:
+[LkbInstallation](LkbInstallation) page includes [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb). To invoke [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) if you've installed the system
+this way:
 
        M-x lkb RET
        M-x itsdb RET
@@ -48,7 +51,7 @@ invoke [itsdb](/itsdb) if you've installed the system this way:
 
 \* [ItsdbTreebanking](ItsdbTreebanking)
 
-\* \[wiki:[ItsdbBatch](ItsdbBatch) Batch Processing\]
+\* [Batch Processing](ItsdbBatch)
 
 \* [ItsdbCustomization](ItsdbCustomization)
 
@@ -71,4 +74,5 @@ results per item.
 
 ## Misc
 
-There is a macro for writing [itsdb](/itsdb) in the wiki: \[\[itsdb\]\].
+There is a macro for writing [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) in the wiki: \[\[itsdb\]\].
