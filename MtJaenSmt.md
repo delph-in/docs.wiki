@@ -27,7 +27,7 @@ Next:
 | 4 (Juman)    | EJ  |             |             |             |              |            |          |
 | 3 (reversed) | EJ  |             |             |             |              |            |          |
 
--   \[<http://feast.atr.jp/nonverbal/> JST data\] 100,000 sentence pairs
+-   [JST data](http://feast.atr.jp/nonverbal/) 100,000 sentence pairs
 
 Eric's systems:
 
@@ -73,7 +73,7 @@ here\|n\|place-B, depending on your tagger)
 -   Sort of inspired by work at ATR *Introducing Translation Dictionary
     Into Phrase-based SMT*.
 
--   Which NE? Try \[<http://nlp.cs.nyu.edu/ene> Sekine's\]
+-   Which NE? Try [Sekine's](http://nlp.cs.nyu.edu/ene)
 
 Model 7: (best of 1-5 + NE variant) do NE on both languages and filter
 out NEs that don't align in preprocessing. e.g: compare the results
@@ -101,4 +101,4 @@ Sample File Names: sentences.lc.p.pose.en sentences.p.tokm.posm.ja
 
 ## Other Experiments
 
-\["NE Tagging For Improving SMT"\]
+[NE\_Tagging\_For\_Improving\_SMT](NE_Tagging_For_Improving_SMT)
