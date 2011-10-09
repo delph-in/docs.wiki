@@ -20,11 +20,13 @@ Gute Einstiegsstellen für die Erkundung eines Wikis sind:
 
 Hier ist die Titel-Suche. Probieren Sie etwas wie *manager*:
 
--   [TitleSearch](/TitleSearch)
+-   
 
 Hier ist die Volltext-Suche:
 
--   [FullSearch](/FullSearch)
+-     
+    Display context of search results  
+    Case-sensitive searching
 
 Sie können auch reguläre Ausdrücke verwenden, wie z.B.
 
@@ -33,4 +35,4 @@ Sie können auch reguläre Ausdrücke verwenden, wie z.B.
 oder direkt auf eine Seite springen oder eine neue Seite erzeugen, indem
 Sie Ihren Seitennamen hier eingeben:
 
--   [GoTo](/GoTo)
+-   
