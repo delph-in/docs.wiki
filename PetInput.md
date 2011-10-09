@@ -59,12 +59,12 @@ POS tags on input tokens to enable (better) unknown word handling, and
 generally feeding a word graph (as, for example, obtained from a speech
 recognizer) into the parser.
 
-Following is a discussion of the YY
-\[<http://svn.delph-in.net/erg/tags/0902/pet/sample.yy> input example\]
-provided with the ERG (as of early 2009). In this example, the words are
-shown on separate lines for clarity. In the actual input given to PET,
-all YY tokens must appear as a single line (terminated by newline), as
-each line of input is processed as a separate utterance.
+Following is a discussion of the YY [input
+example](http://svn.delph-in.net/erg/tags/0902/pet/sample.yy) provided
+with the ERG (as of early 2009). In this example, the words are shown on
+separate lines for clarity. In the actual input given to PET, all YY
+tokens must appear as a single line (terminated by newline), as each
+line of input is processed as a separate utterance.
 
       (42, 0, 1, <0:12>, 1, "Tokenization", 0, "null", "NNP" 0.7677 "NN" 0.2323)
       (43, 1, 2, <12:13>, 1, ",", 0, "null", "," 1.0000)
@@ -84,14 +84,14 @@ An input in this form can be processed by PET as follows:
 Here -yy (a shorthand for -tok=yy) turns on YY partial chart input mode,
 and we request ambiguity packing (which is always a good idea), some
 verbosity of tracing, and the output of MRSs. The additional options
-enable chart mapping (see
-\[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
-Adolphs, et al. (2008)\]) and turn the unknown word machinery into 2009
-mode (see the section *Unknown Word Handling* below). Note that these
-options, as of early 2009, are only supported in the so-called *chart
-mapping* \[<https://pet.opendfki.de/repos/pet/branches/cm> branch\] of
-the PET code base (corresponding pre-compiled binaries are available in
-the LOGON tree; see the [LogonTop](LogonTop) page).
+enable chart mapping (see [Adolphs, et al.
+(2008)](http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html))
+and turn the unknown word machinery into 2009 mode (see the section
+*Unknown Word Handling* below). Note that these options, as of early
+2009, are only supported in the so-called *chart mapping*
+[branch](https://pet.opendfki.de/repos/pet/branches/cm) of the PET code
+base (corresponding pre-compiled binaries are available in the LOGON
+tree; see the [LogonTop](LogonTop) page).
 
 Each token in the above example has the following format:
 
@@ -169,7 +169,7 @@ status value. For example, the ERG includes the following declartions
       generic-lexentry-status-values := generic-lex-entry.
 
 Actual generic entries are defined in the ERG file
-\[<http://svn.delph-in.net/erg/trunk/gle.tdl>\], which is loaded (in the
+<http://svn.delph-in.net/erg/trunk/gle.tdl>, which is loaded (in the
 top-level grammar file english.tdl) as follows:
 
       :begin :instance :status generic-lex-entry.
@@ -295,25 +295,26 @@ either problem.
 
 For these reasons, the order and nature of lexical processing have been
 re-worked in the so-called *chart mapping* parsing mode for cheap.
-\[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
-Adolphs, et al. (2008)\] discuss this approach more generally, but in a
-nutshell this mode defers gap detection and the decision on which
-generics to use until *after* lexical processing is complete, i.e. the
-application of lexical rules has reached a fix-point. This universe is
-activated by the command-line option -default-les=all and should
-typically be combined with -cm (turning on chart mapping). In this mode,
-the processing of *native* lexical entries is unchanged, but generics
-are treated differently: for *each* input token, *all* generics are
-always activated. To *activate* a (generic) lexical entry, in this mode,
-means to unify the complete feature structure(s) of the underlying
-token(s) into a designated path (called the TOKENS path) of the lexical
-entry. This way, input tokens can be decorated with various properties,
-for example PoS information and a token *class* (ranging over, say,
-alphanumeric vs. numeric vs. various sub-types of named entities)
-property. The generic lexical entry designated for unknown singular
-nouns can thus be constrained to only be compatible with tokens that
-carry appropriate PoS tags, and an entry designated for email addresses
-can constrain its token class to the appropriate sub-type.
+[Adolphs, et al.
+(2008)](http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html)
+discuss this approach more generally, but in a nutshell this mode defers
+gap detection and the decision on which generics to use until *after*
+lexical processing is complete, i.e. the application of lexical rules
+has reached a fix-point. This universe is activated by the command-line
+option -default-les=all and should typically be combined with -cm
+(turning on chart mapping). In this mode, the processing of *native*
+lexical entries is unchanged, but generics are treated differently: for
+*each* input token, *all* generics are always activated. To *activate* a
+(generic) lexical entry, in this mode, means to unify the complete
+feature structure(s) of the underlying token(s) into a designated path
+(called the TOKENS path) of the lexical entry. This way, input tokens
+can be decorated with various properties, for example PoS information
+and a token *class* (ranging over, say, alphanumeric vs. numeric vs.
+various sub-types of named entities) property. The generic lexical entry
+designated for unknown singular nouns can thus be constrained to only be
+compatible with tokens that carry appropriate PoS tags, and an entry
+designated for email addresses can constrain its token class to the
+appropriate sub-type.
 
 Besides its shortcomings in lexical gap detection discussed above,
 another unsatisfactory aspect of the older approach to unknown word
@@ -425,24 +426,27 @@ set of string-level REPP rules to normalize inputs and determine
 (initial) tokenization; as one of its outputs formats, REPP supports the
 YY 2.0 conventions.
 
-With PET and [itsdb](/itsdb) versions dated February 15, 2009, or newer,
-the new approach to unknown word handling (finally) has full support in
-[itsdb](/itsdb), including the Redwoods treebanking tools. As all
-information about the flow of information between the token-level and
-grammar-internal sign universes is now encoded as part of the grammar
-proper (i.e. its feature structures for lexical entries and rules),
-complete information about the derivation is recorded in [itsdb](/itsdb)
-profiles (please see the [ItsdbDerivations](ItsdbDerivations) page for
+With PET and [\[incr tsdb()\]](http://www.delph-in.net/itsdb) versions
+dated February 15, 2009, or newer, the new approach to unknown word
+handling (finally) has full support in [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb), including the Redwoods
+treebanking tools. As all information about the flow of information
+between the token-level and grammar-internal sign universes is now
+encoded as part of the grammar proper (i.e. its feature structures for
+lexical entries and rules), complete information about the derivation is
+recorded in [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles
+(please see the [ItsdbDerivations](ItsdbDerivations) page for
 background). Specifically, the extended derivation format includes the
 feature structures of input tokens as the leafs of the derivation tree,
 such that re-building that derivation (deterministically re-applying all
 unifications) will yield the exact same result as was produced during
 parsing. Hence, characterization information, as well as dynamic PREDs
 and CARGs for unknown words, will be present on structures built during
-treebanking (or exported from [itsdb](/itsdb)) in just the same way they
-were present during parsing. This should be true independent of the
-input mode used with PET, though as of early 2009 most testing was done
-using the YY token format.
+treebanking (or exported from [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb)) in just the same way they were
+present during parsing. This should be true independent of the input
+mode used with PET, though as of early 2009 most testing was done using
+the YY token format.
 
 # History and Alternate Lattice-Based Input Modes
 
