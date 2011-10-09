@@ -43,72 +43,73 @@ are interested to learn from participants about the following:
 
 \[Tentative schedule\]
 
-|             |                                                                                            |
-|-------------|--------------------------------------------------------------------------------------------|
-| 10:30-10:35 | Go grab some coffee                                                                        |
-| 10:35-10:45 | Welcome & Intro (Emily and Dan)                                                            |
-| 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above)                  |
-|             | Tracy King                                                                                 |
-|             | James Curran                                                                               |
-|             | \[<http://faculty.washington.edu/ebender/BoaF/ACL-Portland-Anotace-DEF.pdf> Eva Hajičová\] |
-|             | Chris Callison-Burch                                                                       |
-|             | Sameer Pradhan                                                                             |
-|             | Julia Hockenmeier                                                                          |
-|             | Francis Bond                                                                               |
-|             | \[<http://faculty.washington.edu/ebender/BoaF/fxia.pdf> Fei Xia\]                          |
-|             | Mark Steedman                                                                              |
-| 12:30-1:30  | *Lunch* (on your own)                                                                      |
-| 1:30-2:00   | Presentation of proposed annotation project                                                |
-| 2:00-3:30   | Small group brain-storming                                                                 |
-| 3:30-4:00   | *Coffee break*                                                                             |
-| 4:00-5:00   | Small group brain-storming                                                                 |
-| 5:00-5:30   | Report-back and wrap-up                                                                    |
+|             |                                                                                         |
+|-------------|-----------------------------------------------------------------------------------------|
+| 10:30-10:35 | Go grab some coffee                                                                     |
+| 10:35-10:45 | Welcome & Intro (Emily and Dan)                                                         |
+| 10:45-12:30 | Participant presentations (5-10 min each, addressing the questions above)               |
+|             | Tracy King                                                                              |
+|             | James Curran                                                                            |
+|             | [Eva Hajičová](http://faculty.washington.edu/ebender/BoaF/ACL-Portland-Anotace-DEF.pdf) |
+|             | Chris Callison-Burch                                                                    |
+|             | Sameer Pradhan                                                                          |
+|             | Julia Hockenmeier                                                                       |
+|             | Francis Bond                                                                            |
+|             | [Fei Xia](http://faculty.washington.edu/ebender/BoaF/fxia.pdf)                          |
+|             | Mark Steedman                                                                           |
+| 12:30-1:30  | *Lunch* (on your own)                                                                   |
+| 1:30-2:00   | Presentation of proposed annotation project                                             |
+| 2:00-3:30   | Small group brain-storming                                                              |
+| 3:30-4:00   | *Coffee break*                                                                          |
+| 4:00-5:00   | Small group brain-storming                                                              |
+| 5:00-5:30   | Report-back and wrap-up                                                                 |
 
 ## Sample Annotations
 
 We are providing sample annotations for the following eight sentences,
 as a starting point for the discussion.
 
--   \[<http://faculty.washington.edu/ebender/BoaF-annotations/guide.txt>
-    Guide to the annotations\]
+-   [Guide to the
+    annotations](http://faculty.washington.edu/ebender/BoaF-annotations/guide.txt)
 
 -   Simple *tough*-adjective sentences:
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s1.txt>
-        Original copies are very hard to find.\]
+    -   [Original copies are very hard to
+        find.](http://faculty.washington.edu/ebender/BoaF-annotations/s1.txt)
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s2.txt>
-        She is easy to get along with.\] (*Gap is inside PP
-        complement.*)
+    -   [She is easy to get along
+        with.](http://faculty.washington.edu/ebender/BoaF-annotations/s2.txt)
+        (*Gap is inside PP complement.*)
 
 -   *tough*-adjective sentences, non-gapped variant.
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s3.txt>
-        It is very hard to find original copies.\]
+    -   [It is very hard to find original
+        copies.](http://faculty.washington.edu/ebender/BoaF-annotations/s3.txt)
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s4.txt>
-        It is easy to get along with her.\]
+    -   [It is easy to get along with
+        her.](http://faculty.washington.edu/ebender/BoaF-annotations/s4.txt)
 
 -   Longer sentence with coordination and *tough*-adjective:
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s5.txt>
-        Contact lenses come in small, light packages that are easy to
+    -   [Contact lenses come in small, light packages that are easy to
         ship through the mail and they require frequent replacement by
-        the user.\]
+        the
+        user.](http://faculty.washington.edu/ebender/BoaF-annotations/s5.txt)
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s6.txt>
-        Contact lenses come in small, light packages that are easy to
-        ship through the mail.\] (*Shortened variant.*)
+    -   [Contact lenses come in small, light packages that are easy to
+        ship through the
+        mail.](http://faculty.washington.edu/ebender/BoaF-annotations/s6.txt)
+        (*Shortened variant.*)
 
 -   Examples highlight scope of negation with respect to auxiliaries:
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s7.txt>
-        Wikipedia articles must not contain original research.\]
+    -   [Wikipedia articles must not contain original
+        research.](http://faculty.washington.edu/ebender/BoaF-annotations/s7.txt)
 
-    -   \[<http://faculty.washington.edu/ebender/BoaF-annotations/s8.txt>
-        Wikipedia articles can not contain original research.\]
+    -   [Wikipedia articles can not contain original
+        research.](http://faculty.washington.edu/ebender/BoaF-annotations/s8.txt)
 
--   \[<http://faculty.washington.edu/ebender/BoaF-annotations/all.txt>
-    All annotations + guide in one file.\]
+-   [All annotations + guide in one
+    file.](http://faculty.washington.edu/ebender/BoaF-annotations/all.txt)
 
 ## Discussion summary
 
