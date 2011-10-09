@@ -1,8 +1,9 @@
 Cheetah is a grammar for German, meant to be used with either the LKB or
 PET. It is comprised of a hand-written core grammar and a lexicon
-derived from the \[<http://www.ims.uni-stuttgart.de/projekte/TIGER/>
-Tiger treebank\], and a 25k sentence [itsdb](/itsdb) treebank, converted
-from the same Tiger treebank.
+derived from the [Tiger
+treebank](http://www.ims.uni-stuttgart.de/projekte/TIGER/), and a 25k
+sentence [\[incr tsdb()\]](http://www.delph-in.net/itsdb) treebank,
+converted from the same Tiger treebank.
 
 ### The core grammar
 
@@ -57,16 +58,16 @@ Some rough stats on this step are:
 
 The grammar does not output proper MRSs (although it uses the same
 format), but Tiger-like dependencies. By re-parsing the raw text from
-the Tiger treebank, and annotating the best reading, an [itsdb](/itsdb)
-treebank has been created. Of the first 45k sentences in Tiger, 25k
-receive a dependency f-score higher than 0.9.
+the Tiger treebank, and annotating the best reading, an [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) treebank has been created. Of
+the first 45k sentences in Tiger, 25k receive a dependency f-score
+higher than 0.9.
 
 Due to licensing issues, you can obtain the Savannah treebank only if
 you or your institute has a license for the original Tiger treebank.
 However, getting it is trivial for non-commercial use (just click the OK
-button):
-\[<http://www.ims.uni-stuttgart.de/projekte/TIGER/TIGERCorpus/license/htmllicense.shtml>
-License agreement\].
+button): [License
+agreement](http://www.ims.uni-stuttgart.de/projekte/TIGER/TIGERCorpus/license/htmllicense.shtml).
 
 ### Results
 
