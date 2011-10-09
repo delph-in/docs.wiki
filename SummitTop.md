@@ -1,31 +1,28 @@
-Since 2005, \[<http://wwww.delph-in.net> DELPH-IN\] has held an annual
+Since 2005, [DELPH-IN](http://wwww.delph-in.net) has held an annual
 Summit. This is a loosely structured
-\[<http://en.wikipedia.org/wiki/Unconference> unconference\] where
-people update each other about the work they are doing, seek feedback on
+[unconference](http://en.wikipedia.org/wiki/Unconference) where people
+update each other about the work they are doing, seek feedback on
 current work, and occasionally hammer out agreement on standards and
 best practice.
 
 ## Previous and Future Meetings
 
--   2011 — 7th Summit: \[wiki:[SuquamishTop](SuquamishTop) Seattle\]
+-   2011 — 7th Summit: [Seattle](SuquamishTop)
 
--   2010 — 6th Summit: \[wiki:[ParisTop](ParisTop) Paris\] (co-located
-    with \[<http://hpsg2010.linguist.univ-paris-diderot.fr/> HPSG\])
+-   2010 — 6th Summit: [Paris](ParisTop) (co-located with
+    [HPSG](http://hpsg2010.linguist.univ-paris-diderot.fr/))
 
--   2009 — 5th Summit: \[wiki:[BarcelonaTop](BarcelonaTop) Barcelona\]
+-   2009 — 5th Summit: [Barcelona](BarcelonaTop)
 
--   2008 — 4th Summit: \[wiki:[KyotoTop](KyotoTop) Kyoto\] (co-located
-    with
-    \[<http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/>
-    HPSG\])
+-   2008 — 4th Summit: [Kyoto](KyotoTop) (co-located with
+    [HPSG](http://www.essex.ac.uk/linguistics/external/HPSG/Conferences/hpsg-2008/))
 
--   2007 — 3rd Summit: \[wiki:[BerlinTop](BerlinTop) Berlin\]
+-   2007 — 3rd Summit: [Berlin](BerlinTop)
 
--   2006 — 2nd Summit: \[wiki:[FeforTop](FeforTop) Fefor\]
+-   2006 — 2nd Summit: [Fefor](FeforTop)
 
--   2005 — 1st Summit: \[wiki:[LisbonTop](LisbonTop) Lisbon\]
-    (co-located with
-    \[<http://csli-publications.stanford.edu/HPSG/6/toc.shtml> HPSG\])
+-   2005 — 1st Summit: [Lisbon](LisbonTop) (co-located with
+    [HPSG](http://csli-publications.stanford.edu/HPSG/6/toc.shtml))
 
 We occasionally also have smaller more focused meetings between these
 larger meetings.
