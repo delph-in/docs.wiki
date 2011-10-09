@@ -129,8 +129,9 @@ directory.
 # Public Source Code Repository
 
 If you want to take a look at the current source code for the LKB and
-[itsdb](/itsdb), you can access it through the SubVersion (SVN) revision
-control system, for example (in a typical Un\*x environment, or on
-Windows with suitable add-on software installed):
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb), you can access it
+through the SubVersion (SVN) revision control system, for example (in a
+typical Un\*x environment, or on Windows with suitable add-on software
+installed):
 
       svn checkout http://svn.delph-in.net/lkb/trunk lkb
