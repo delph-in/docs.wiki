@@ -1,6 +1,6 @@
 The Natural Language and Information Processing
-(\[<http://www.cl.cam.ac.uk/Research/NL/index.html> NLIP\]) group within
-\[<http://www.cl.cam.ac.uk> Cambridge University Computer Laboratory\]
+([NLIP](http://www.cl.cam.ac.uk/Research/NL/index.html)) group within
+[Cambridge University Computer Laboratory](http://www.cl.cam.ac.uk)
 conducts research over a wide spectrum of NLP topics. More about the
 group as a whole can be found on the web pages.
 
@@ -9,6 +9,6 @@ Our Delphin related activities involve the development of the LKB system
 compositional semantics for the Matrix grammars and for shallower
 analysers ([RmrsTop](RmrsTop)). Currently, we are most actively working
 on tokenisation and morphology (funded by Boeing) and on the development
-of RMRS and the SEM-I. A new project (\[<http://www.sciborg.org.uk>
-Sciborg\]) which is extending work on integration of deep and shallow
-processing started in October 2005.
+of RMRS and the SEM-I. A new project
+([Sciborg](http://www.sciborg.org.uk)) which is extending work on
+integration of deep and shallow processing started in October 2005.
