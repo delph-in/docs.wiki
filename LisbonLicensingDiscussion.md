@@ -2,7 +2,7 @@
 
 Moderator: [WoodleyPackard](/WoodleyPackard)
 
-Scribe: \[wiki:[JeffGood](JeffGood) Jeff Good\]
+Scribe: [Jeff Good](JeffGood)
 
 ### Background
 
@@ -15,15 +15,13 @@ Many of the projects affiliated with DELPH-IN have already adopted
 licenses of one sort or another. Some have no license. This is
 summarized here:
 
--   \[wiki:[PetTop](PetTop) PET\],
-    \[wiki:[HeartofgoldTop](HeartofgoldTop) Heart of Gold\], and
-    \[wiki:[ItsdbTop](ItsdbTop) \[incr tsdb()\]\] are all licensed under
-    the \[<http://www.gnu.org/copyleft/lesser.html> GNU Lesser General
-    Public License (LGPL)\]
+-   [PET](PetTop), [Heart of Gold](HeartofgoldTop), and [\[incr
+    tsdb()](ItsdbTop)\] are all licensed under the [GNU Lesser General
+    Public License (LGPL)](http://www.gnu.org/copyleft/lesser.html)
 
--   The \[wiki:[LkbTop](LkbTop) LKB\], ERG, and the
-    \[wiki:[MatrixTop](MatrixTop) Matrix\] are all licensed under the
-    \[<http://www.opensource.org/licenses/mit-license.php> MIT license\]
+-   The [LKB](LkbTop), ERG, and the [Matrix](MatrixTop) are all licensed
+    under the [MIT
+    license](http://www.opensource.org/licenses/mit-license.php)
 
 -   Hinoki and the German Grammar are closed
 
@@ -31,8 +29,9 @@ summarized here:
     Grammar are not currently under any specific license
 
 -   The group was unsure of the licenses used in tsdb(1) (the RDBMS
-    behind \[itsdb\]) and \[<http://yz-windows.sourceforge.net/> YZ
-    Windows\] (which is used in \[wiki:[LkbLui](LkbLui) LUI\])
+    behind \[itsdb\]) and [YZ
+    Windows](http://yz-windows.sourceforge.net/) (which is used in
+    [LUI](LkbLui))
 
 ### Aspects of licensing to consider
 
@@ -62,29 +61,28 @@ disclaimer that no one participating was a lawyer and, therefore, none
 of the comments or advice given here should be understood to be
 completely accurate. Only a lawyer can give completely competent advice
 in the area of licensing. More information on open source licensing can
-be found in the \[<http://www.opensource.org/> Open Source Initiative\]
-web site.
+be found in the [Open Source Initiative](http://www.opensource.org/) web
+site.
 
 A summary of different software licenses, including documentation
-licenses, can be found on the
-\[<http://www.gnu.org/philosophy/license-list.html> GNU Project's
-software licensing page\].
+licenses, can be found on the [GNU Project's software licensing
+page](http://www.gnu.org/philosophy/license-list.html).
 
 For projects where open source licenses are a possibility, it was
-discussed that the \[<http://www.gnu.org/copyleft/gpl.html> GNU General
-Public License (GPL)\] was probably not ideal for many DELPH-IN projects
-since it requires any software using a library licensed under the GPL to
-also be open source. This might be considered too restrictive by
-corporate sponsors of DELPH-IN research. The LGPL and MIT licenses
-adopted by some of the DELPH-IN projects are free software licenses
-which do not have this added requirement. (NTT is an example of a
-corporation which was satisfied with the LGPL but not the GPL.) It was
+discussed that the [GNU General Public License
+(GPL)](http://www.gnu.org/copyleft/gpl.html) was probably not ideal for
+many DELPH-IN projects since it requires any software using a library
+licensed under the GPL to also be open source. This might be considered
+too restrictive by corporate sponsors of DELPH-IN research. The LGPL and
+MIT licenses adopted by some of the DELPH-IN projects are free software
+licenses which do not have this added requirement. (NTT is an example of
+a corporation which was satisfied with the LGPL but not the GPL.) It was
 also suggested that the
-\[<http://www.opensource.org/licenses/bsd-license.php> BSD\] license
-might be appropriate for DELPH-IN resources. This license allows the
-source code of a project based on open source software to be closed if
-major changes are made to it. In practice there appears to be little
-relevant difference between the MIT and BSD licenses
+[BSD](http://www.opensource.org/licenses/bsd-license.php) license might
+be appropriate for DELPH-IN resources. This license allows the source
+code of a project based on open source software to be closed if major
+changes are made to it. In practice there appears to be little relevant
+difference between the MIT and BSD licenses
 
 Since choosing an appropriate license may be difficult for many DELPH-IN
 members, it was suggested that members from projects who have chosen a
@@ -118,7 +116,7 @@ policies regarding licenses:
 
 One of the more pressing concerns with regard to licenses and DELPH-IN
 is associating the DELPH-IN wiki with an appropriate license. One of the
-\[<http://creativecommons.org/> Creative Commons\] licenses might be
+[Creative Commons](http://creativecommons.org/) licenses might be
 appropriate.
 
 [AnnCopestake](AnnCopestake) was unanimously approved as the DELPH-IN
