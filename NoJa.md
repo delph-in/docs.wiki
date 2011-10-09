@@ -1,12 +1,25 @@
 # Norwegian Japanese Machine Translation "NoJa"
 
-These are some notes to set up a system using the
-\[wiki:[LogonTop](LogonTop) LOGON\] architecture for a new langauge
-pair. This is not officially supported by anyone at the moment.
+These are some notes to set up a system using the [LOGON](LogonTop)
+architecture for a new langauge pair. This is not officially supported
+by anyone at the moment.
 
 **Disclaimer:** These pages are meant to be helpful, but that doesn't
 mean the authors will always be able to helpfully answer questions.
-[TableOfContents](/TableOfContents)
+
+Contents
+
+1.  [Norwegian Japanese Machine Translation
+    "NoJa"](#Norwegian_Japanese_Machine_Translation__.22NoJa.22)
+2.  [Running No/Ja](#Running_No.2FJa)
+3.  [Trouble shooting suggestions](#Trouble_shooting_suggestions)
+4.  [Set Up](#Set_Up)
+    1.  [.bashrc](#A.bashrc)
+    2.  [.emacs](#A.emacs)
+    3.  [logon/dot.tsdbrc](#logon.2Fdot.tsdbrc)
+    4.  [logon/ntnu/norse-parse.lisp](#logon.2Fntnu.2Fnorse-parse.lisp)
+    5.  [To Do](#To_Do)
+5.  [Differences in attributes](#Differences_in_attributes)
 
 # Running No/Ja
 
@@ -32,9 +45,8 @@ hurt.
 
     -   the translation should magically popup in a little window
 
-You can also run it as a
-\[wiki:[LogonProcessing/BatchTranslation](LogonProcessing_BatchTranslation)
-batch\] with a bit more undocumented setup.
+You can also run it as a [batch](LogonProcessing_BatchTranslation) with
+a bit more undocumented setup.
 
 # Trouble shooting suggestions
 
@@ -217,8 +229,8 @@ Gain the admiration and respect of many by:
 # Differences in attributes
 
 Jacy (copying the ERG) has tense on prepositions, while Norsource
-doesn't. This caused some problems. We solved them, using the
-\[wiki:[RmrsVpm](RmrsVpm) variable property mapping\], as follows:
+doesn't. This caused some problems. We solved them, using the [variable
+property mapping](RmrsVpm), as follows:
 
 Add some types (to mrs.tdl) these mark events for which the entire
 attribute will be deleted:
