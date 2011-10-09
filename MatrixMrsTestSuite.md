@@ -2,33 +2,32 @@ The MatrixMrsTestSuite is a short but representative set of sentences
 designed to show some of the MRS phenomena.
 
 The original set of 107 sentences are in
-\[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\].
+[English](MatrixMrsTestSuiteEn).
 
 Currently there are test suites for the following languages (included in
-the [itsdb](/itsdb) software package):
+the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
--   \[wiki:[MatrixMrsTestSuiteEn](MatrixMrsTestSuiteEn) English\]
+-   [English](MatrixMrsTestSuiteEn)
 
--   \[wiki:[MatrixMrsTestSuiteJa](MatrixMrsTestSuiteJa) Japanese\]
+-   [Japanese](MatrixMrsTestSuiteJa)
 
--   \[wiki:[MatrixMrsTestSuiteNo](MatrixMrsTestSuiteNo) Norwegian\]
+-   [Norwegian](MatrixMrsTestSuiteNo)
 
--   \[wiki:[MatrixMrsTestSuiteGr](MatrixMrsTestSuiteGr) Greek\]
+-   [Greek](MatrixMrsTestSuiteGr)
 
--   \[wiki:[MatrixMrsTestSuiteFr](MatrixMrsTestSuiteFr) French\]
+-   [French](MatrixMrsTestSuiteFr)
 
 -   [MatrixMrsTestSuiteEs](/MatrixMrsTestSuiteEs) Spanish
 
--   \[wiki:[MatrixMrsTestSuiteDe](MatrixMrsTestSuiteDe) German\]
+-   [German](MatrixMrsTestSuiteDe)
 
--   \[wiki:[MatrixMrsTestSuiteSv](MatrixMrsTestSuiteSv) Swedish\]
+-   [Swedish](MatrixMrsTestSuiteSv)
 
--   \[wiki:[MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw) Mandarin\]
-    (Taiwan; Traditional characters)
+-   [Mandarin](MatrixMrsTestSuiteZhTw) (Taiwan; Traditional characters)
 
--   \[wiki:[MatrixMrsTestSuiteRu](MatrixMrsTestSuiteRu) Russian\]
+-   [Russian](MatrixMrsTestSuiteRu)
 
--   \[wiki:[MatrixMrsTestSuiteBg](MatrixMrsTestSuiteBg) Bulgarian\]
+-   [Bulgarian](MatrixMrsTestSuiteBg)
 
 ## Multilingual Test Suite
 
