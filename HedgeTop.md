@@ -1,16 +1,16 @@
 # Background
 
 As in previous years, the Conference on Natural Language Learning
-(\[<http://www.cnts.ua.ac.be/conll/> CoNLL\]) defines a
-\[<http://www.inf.u-szeged.hu/rgai/conll2010st/> shared task\],
-essentially an invitation to research groups to compete in solving a
-well-defined problem. The 2010 shared task is on finding so-called
-hedges (linguistic expressions indicating various degrees on
-uncertainty) and determining their scopes. This tasks is similar in some
-respects to Task 3 in the 2009 BioNLP
-\[<http://www-tsujii.is.s.u-tokyo.ac.jp/GENIA/SharedTask/> shared
-task\], and it seems likely that structural syntactic or semantic
-information will be useful in solving this problem.
+([CoNLL](http://www.cnts.ua.ac.be/conll/)) defines a [shared
+task](http://www.inf.u-szeged.hu/rgai/conll2010st/), essentially an
+invitation to research groups to compete in solving a well-defined
+problem. The 2010 shared task is on finding so-called hedges (linguistic
+expressions indicating various degrees on uncertainty) and determining
+their scopes. This tasks is similar in some respects to Task 3 in the
+2009 BioNLP [shared
+task](http://www-tsujii.is.s.u-tokyo.ac.jp/GENIA/SharedTask/), and it
+seems likely that structural syntactic or semantic information will be
+useful in solving this problem.
 
 The CoNLL shared task is sub-divided into two parts: Task 1, on
 classifying complete utterances as to whether or not they contain
@@ -21,8 +21,8 @@ hedge cues. For the use of DELPH-IN technology (and other parsers), Task
 mentions some use of Wikipedia text, it appears that most of the
 training data (maybe all of it, for Task 2) is drawn from the
 bio-medical domain, specifically the
-\[<http://www.inf.u-szeged.hu/rgai/bioscope> [BioScope](/BioScope)\]
-corpus, a resource annotated for hedge cues and scopes.
+[BioScope](http://www.inf.u-szeged.hu/rgai/bioscope) corpus, a resource
+annotated for hedge cues and scopes.
 
 As sub-set of DELPH-IN members plan to participate in this shared task,
 possibly through one joint submission or maybe als as several
@@ -35,22 +35,22 @@ welcome, please contact Stephan for details.
 
 # Relevant Resources
 
--   \[<http://www.inf.u-szeged.hu/rgai/bioscope> [BioScope](/BioScope)\]
-    corpus
+-   [BioScope](http://www.inf.u-szeged.hu/rgai/bioscope) corpus
 
--   \[<http://www-tsujii.is.s.u-tokyo.ac.jp/GENIA> GENIA\] project
+-   [GENIA](http://www-tsujii.is.s.u-tokyo.ac.jp/GENIA) project
 
 # Reading List
 
--   \[<http://www.inf.u-szeged.hu/rgai/project/nlp/bioscope/Annotation%20guidelines2.1.pdf>
-    [BioScope](/BioScope) Annotation Guidelines\] (v.2.1)
+-   [BioScope Annotation
+    Guidelines](http://www.inf.u-szeged.hu/rgai/project/nlp/bioscope/Annotation%20guidelines2.1.pdf)
+    (v.2.1)
 
 -   Veronika Vincze, György Szarvas, Richárd Farkas, György Mora, and
     János Csirik
 
-    (2008). \[<http://www.biomedcentral.com/1471-2105/9/S11/S9> The
-    [BioScope](/BioScope) Corpus: Biomedical Texts Annotated for
-    Uncertainty, Negation and their Scopes.\]
+    (2008). [The BioScope Corpus: Biomedical Texts Annotated for
+    Uncertainty, Negation and their
+    Scopes.](http://www.biomedcentral.com/1471-2105/9/S11/S9)
 
 -   Andrew MacKinlay, David Martinez and Timothy Baldwin (2009). A
     Parser-based Approach to Detecting Modification of Biomedical
@@ -58,27 +58,27 @@ welcome, please contact Stephan for details.
 
 -   Roser Morante and Walter Daelemans (2009)
 
-    \[<http://www.aclweb.org/anthology/W/W09/W09-1304.pdf> Learning the
-    Scope of Hedge Cues in Biomedical Texts.\]
+    [Learning the Scope of Hedge Cues in Biomedical
+    Texts.](http://www.aclweb.org/anthology/W/W09/W09-1304.pdf)
 
 -   Viola Ganter and Michael Strube (2009).
 
-    \[<http://www.aclweb.org/anthology/P/P09/P09-2044.pdf> Finding
-    Hedges by Chasing Weasels: Hedge Detection Using Wikipedia Tags and
-    Shallow Linguistic Features.\]
+    [Finding Hedges by Chasing Weasels: Hedge Detection Using Wikipedia
+    Tags and Shallow Linguistic
+    Features.](http://www.aclweb.org/anthology/P/P09/P09-2044.pdf)
 
 -   Halil Kilicoglu and Sabine Bergler (2009).
 
-    \[<http://www.aclweb.org/anthology/W/W09/W09-1418.pdf> Syntactic
-    Dependency Based Heuristics for Biological Event Extraction.\]
+    [Syntactic Dependency Based Heuristics for Biological Event
+    Extraction.](http://www.aclweb.org/anthology/W/W09/W09-1418.pdf)
 
 -   Halil Kilicoglu and Sabine Bergler (2008).
 
-    \[<http://www.biomedcentral.com/content/pdf/1471-2105-9-S11-S10.pdf>
-    Recognizing Speculative Language in Biomedical Research Articles: A
-    Linguistically Motivated Perspective.\]
+    [Recognizing Speculative Language in Biomedical Research Articles: A
+    Linguistically Motivated
+    Perspective.](http://www.biomedcentral.com/content/pdf/1471-2105-9-S11-S10.pdf)
 
 -   Ben Medlock and Ted Briscoe (2007).
 
-    \[<http://acl.ldc.upenn.edu/P/P07/P07-1125.pdf> Weakly Supervised
-    Learning for Hedge Classification in Scientific Literature.\]
+    [Weakly Supervised Learning for Hedge Classification in Scientific
+    Literature.](http://acl.ldc.upenn.edu/P/P07/P07-1125.pdf)
