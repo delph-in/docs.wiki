@@ -7,8 +7,6 @@ non-Pythonistas.
 
 ## List Comprehensions
 
-[Anchor(listcomprehensions)](/Anchor%28listcomprehensions%29)
-
 List comprehensions are a convenient form for creating (or filtering,
 mapping, etc) lists. They take the form:
 
@@ -44,8 +42,6 @@ Here are some examples:
 ```
 
 ## Inline Conditionals
-
-[Anchor(inlineconditional)](/Anchor%28inlineconditional%29)
 
 Inline conditionals are similar to the C syntax of
 x = condition ? value\_if\_true : value\_if\_false, but is slightly more
