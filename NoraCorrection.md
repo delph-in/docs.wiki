@@ -11,7 +11,7 @@ hyphens being rendered with the Unicode U+00AD 'soft hyphen'.
 
 This affects 54 files in our current corpus. It would seem to be related
 to the "CID" encoding mentioned below; see also
-\[<http://indesignsecrets.com/cid-identity-h-fonts-are-back.php>\]
+<http://indesignsecrets.com/cid-identity-h-fonts-are-back.php>
 
 ## Detecting gibberish
 
@@ -30,12 +30,11 @@ concerned with chemical reactions; some false positives like this are to
 be expected).
 
 Classification of documents, sorted by score:
-\[<http://heim.ifi.uio.no/olasba/nora/anonglyphs06.log>\]
+<http://heim.ifi.uio.no/olasba/nora/anonglyphs06.log>
 
 (The middle column is the string or letter that most frequently marks
 out the unmapped glyphs.)
 
-Source code:
-\[<http://heim.ifi.uio.no/olasba/nora/findanonglyph06.pl.txt>\]
+Source code: <http://heim.ifi.uio.no/olasba/nora/findanonglyph06.pl.txt>
 
 -   <sup>—Ola, 13 Oct</sup>
