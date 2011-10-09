@@ -1,4 +1,8 @@
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Updating](#Updating)
+    1.  [Fully Automatic Update](#Fully_Automatic_Update)
+    2.  [Interactive Update](#Interactive_Update)
 
 # Updating
 
