@@ -73,7 +73,8 @@ Some additional background:
 
 -   No CLIM =&gt; no text entry box, no type hierarchy viewer
 
--   no [itsdb](/itsdb) &lt;old, partial patch available from Ben&gt;
+-   no [\[incr tsdb()\]](http://www.delph-in.net/itsdb) &lt;old, partial
+    patch available from Ben&gt;
 
 -   no LOGON (=&gt; no web demonstrators, among other things)
 
