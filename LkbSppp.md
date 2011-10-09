@@ -24,16 +24,15 @@ also be intrested in SMAF (see [SmafTop](SmafTop)).
 
 Below is an example of the SPPP representation that might be returned
 from the preprocessor for the input *kim sleeps.* (and assuming the
-inflectional rules as found in the \[<http://www.delph-in.net/erg/>
-ERG\]). The top-level XML document is a segment object that contains a
-sequence of token entities. Each token encodes the string that is its
-surface form and the character start and end ranges (from and to,
-respectively) corresponding to it; character ranges are zero-based,
-counting characters (not bytes) in the original input string.
-Preprocessing results are keyed off individual tokens in the form of one
-or more analysis entities embedded in tokens. Where appropriate, an
-analysis can embed one or more rule entities corresponding to
-orthographemic rules.
+inflectional rules as found in the [ERG](http://www.delph-in.net/erg/)).
+The top-level XML document is a segment object that contains a sequence
+of token entities. Each token encodes the string that is its surface
+form and the character start and end ranges (from and to, respectively)
+corresponding to it; character ranges are zero-based, counting
+characters (not bytes) in the original input string. Preprocessing
+results are keyed off individual tokens in the form of one or more
+analysis entities embedded in tokens. Where appropriate, an analysis can
+embed one or more rule entities corresponding to orthographemic rules.
 
       <?xml version="1.0" encoding="utf-8"?>
       <segment>
