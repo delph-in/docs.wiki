@@ -17,8 +17,7 @@ emphasis in the grammarian sessions will be the following:
 -   harmonizing our implementations where possible (via Matrix, naming
     conventions, file organization, etc.)
     -   To aid in this we are building a publically available set of
-        \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-        Suite\]s
+        [MRS Test Suite](MatrixMrsTestSuite)s
 
 -   expanding our inventory of exchangeable test suites and profiles
 
@@ -32,33 +31,33 @@ be added when we can work out load. Please email
 
 ## 13-Jun
 
-|               |                                                                                                                                                              |
-|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.                                                                                                   |
-| 10:30 - 11:00 | Initial working group meetings over coffee                                                                                                                   |
-| 11:00 - 12:30 | Grammar status reports and identification of immediate challenges ([FeforImmediateChallenges](FeforImmediateChallenges))                                     |
-| 12:30 - 14:00 | Lunch                                                                                                                                                        |
-| 14:00 - 16:00 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                         |
-|               | Also grammar tours: French: [JesseTseng](JesseTseng), Modern Greek: [ValiaKordoni](ValiaKordoni),                                                            |
-|               | Norwegian - determiner system: [DorotheeBeermann](/DorotheeBeermann)                                                                                         |
-|               | others...                                                                                                                                                    |
-| 16:00 - 16:30 | Coffee                                                                                                                                                       |
-| 16:30 - 18:30 | \[<http://faculty.washington.edu/ebender/Fefor_Matrix_Modules_Eval.ppt> Methodology for Evaluating Matrix Typology Modules\]: [LauriePoulson](LauriePoulson) |
-|               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                                                                                               |
-|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                         |
+|               |                                                                                                                                                           |
+|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 09:30 - 10:30 | Joint meeting to discuss organization, working groups etc.                                                                                                |
+| 10:30 - 11:00 | Initial working group meetings over coffee                                                                                                                |
+| 11:00 - 12:30 | Grammar status reports and identification of immediate challenges ([FeforImmediateChallenges](FeforImmediateChallenges))                                  |
+| 12:30 - 14:00 | Lunch                                                                                                                                                     |
+| 14:00 - 16:00 | [Small group activities](FeforSmallGroups)                                                                                                                |
+|               | Also grammar tours: French: [JesseTseng](JesseTseng), Modern Greek: [ValiaKordoni](ValiaKordoni),                                                         |
+|               | Norwegian - determiner system: [DorotheeBeermann](/DorotheeBeermann)                                                                                      |
+|               | others...                                                                                                                                                 |
+| 16:00 - 16:30 | Coffee                                                                                                                                                    |
+| 16:30 - 18:30 | [Methodology for Evaluating Matrix Typology Modules](http://faculty.washington.edu/ebender/Fefor_Matrix_Modules_Eval.ppt): [LauriePoulson](LauriePoulson) |
+|               | Long-distance dependencies: [PetterHaugereid](PetterHaugereid)                                                                                            |
+|               | [Small group activities](FeforSmallGroups)                                                                                                                |
 
 ## 14-Jun
 
-|               |                                                                                                                                                                        |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 09:30 - 10:30 | \[<http://www.dfki.de/~uschaefer/delph-in/heartofgold-tutorial-fefor.pdf> Heart of Gold (HoG) tutorial\]: [UlrichSchaefer](UlrichSchaefer)                             |
-|               | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                                   |
-|               | On-Line Grammar Demos (Peer Gynt)                                                                                                                                      |
-| 10:30 - 11:00 | Coffee                                                                                                                                                                 |
-| 11:00 - 12:30 | \[wiki:[FeforSmallGroups](FeforSmallGroups) Small group activities\]                                                                                                   |
-|               | \[<http://pine.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/delphin060614.pdf> Idioms in a Constraint-based Grammar of Japanese\]: [ChikaraHashimoto](ChikaraHashimoto) |
-| 12:30 - 14:00 | Lunch                                                                                                                                                                  |
-| 14:00         | Begin joint discussion on \[wiki:[FeforRmrs](FeforRmrs) MRS/RMRS\]                                                                                                     |
+|               |                                                                                                                                                                     |
+|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 09:30 - 10:30 | [Heart of Gold (HoG) tutorial](http://www.dfki.de/~uschaefer/delph-in/heartofgold-tutorial-fefor.pdf): [UlrichSchaefer](UlrichSchaefer)                             |
+|               | [Small group activities](FeforSmallGroups)                                                                                                                          |
+|               | On-Line Grammar Demos (Peer Gynt)                                                                                                                                   |
+| 10:30 - 11:00 | Coffee                                                                                                                                                              |
+| 11:00 - 12:30 | [Small group activities](FeforSmallGroups)                                                                                                                          |
+|               | [Idioms in a Constraint-based Grammar of Japanese](http://pine.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/delphin060614.pdf): [ChikaraHashimoto](ChikaraHashimoto) |
+| 12:30 - 14:00 | Lunch                                                                                                                                                               |
+| 14:00         | Begin joint discussion on [MRS/RMRS](FeforRmrs)                                                                                                                     |
 
 # Grammars (2006)
 
@@ -66,18 +65,18 @@ This is a list of DELPH-IN grammars, including links to the grammar
 summaries (if they exist), the home pages and (eventually) the MRS test
 suites.
 
-|               |                         |                                                         |                                                               |                |
-|---------------|-------------------------|---------------------------------------------------------|---------------------------------------------------------------|----------------|
-| Name          | Lang                    | Summary                                                 | Home Page                                                     | License        |
-| ERG           | English (En)            | \[wiki:[ErgSummary](ErgSummary) Summary\]               | \[<http://www.delph-in.net/erg/> home\]                       | MIT            |
-| Jacy          | Japanese (Ja)           | \[wiki:[JacySummary](JacySummary) Summary\]             | \[wiki:[JacyTop](JacyTop) Jacy\]                              | Non-commercial |
-| GG            | German (De)             |                                                         |                                                               | lgpl           |
-| Norsource     | Norwegian (No)          | \[wiki:[NorsourceSummary](NorsourceSummary) Summary\]   |                                                               | LGPL-LR        |
-| PhD Gram      | Norwegian (No)          | \[wiki:[PhdgramSummary](PhdgramSummary) Summary\]       |                                                               |                |
-| La Grenouille | French (Fr)             | \[wiki:[GrenouilleSummary](GrenouilleSummary) Summary\] | \[<http://www.loria.fr/~tseng/grenouille/index.html> home\]   |                |
-| MGRG          | Greek (Gr)              | \[wiki:[MgrgSummary](MgrgSummary) Summary\]             |                                                               |                |
-| MSG           | Spanish (Es)            |                                                         | \[<http://www.upf.edu/pdi/iula/nuria.bel/MSG/MSG.html> home\] |                |
-| KRG           | Korean (Ko)             |                                                         | \[<http://web.khu.ac.kr/~jongbok/projects/krg.html> KRG\]     | MIT            |
-| BiTSE         | Swedish/English (Sw/En) | \[wiki:[BitseSummary](BitseSummary) Summary\]           | \[<http://www.ida.liu.se/~sarst/bitse> BiTSE\]                | LGPL-LR        |
+|               |                         |                              |                                                            |                |
+|---------------|-------------------------|------------------------------|------------------------------------------------------------|----------------|
+| Name          | Lang                    | Summary                      | Home Page                                                  | License        |
+| ERG           | English (En)            | [Summary](ErgSummary)        | [home](http://www.delph-in.net/erg/)                       | MIT            |
+| Jacy          | Japanese (Ja)           | [Summary](JacySummary)       | [Jacy](JacyTop)                                            | Non-commercial |
+| GG            | German (De)             |                              |                                                            | lgpl           |
+| Norsource     | Norwegian (No)          | [Summary](NorsourceSummary)  |                                                            | LGPL-LR        |
+| PhD Gram      | Norwegian (No)          | [Summary](PhdgramSummary)    |                                                            |                |
+| La Grenouille | French (Fr)             | [Summary](GrenouilleSummary) | [home](http://www.loria.fr/~tseng/grenouille/index.html)   |                |
+| MGRG          | Greek (Gr)              | [Summary](MgrgSummary)       |                                                            |                |
+| MSG           | Spanish (Es)            |                              | [home](http://www.upf.edu/pdi/iula/nuria.bel/MSG/MSG.html) |                |
+| KRG           | Korean (Ko)             |                              | [KRG](http://web.khu.ac.kr/~jongbok/projects/krg.html)     | MIT            |
+| BiTSE         | Swedish/English (Sw/En) | [Summary](BitseSummary)      | [BiTSE](http://www.ida.liu.se/~sarst/bitse)                | LGPL-LR        |
 
 ------------------------------------------------------------------------
