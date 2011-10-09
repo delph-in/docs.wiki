@@ -34,7 +34,7 @@ halfwidth (marked -a for ascii) versions. We could add more as needed.
 
 # References
 
--   Bender, Emily M. 2002.
-    *\[<http:http://faculty.washington.edu/ebender/papers/jnn.pdf>
-    Number Names in Japanese: A Head-Medial Construction in a Head-Final
-    Language\]*. manuscript (comments welcome)
+-   Bender, Emily M. 2002. *[Number Names in Japanese: A Head-Medial
+    Construction in a Head-Final
+    Language](http:http://faculty.washington.edu/ebender/papers/jnn.pdf)*.
+    manuscript (comments welcome)
