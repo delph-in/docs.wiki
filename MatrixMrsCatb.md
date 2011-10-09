@@ -5,11 +5,12 @@
 This is an early essay on Open Source by Eric Raymond. It is about 800
 sentences, which is small, but there are more essays if we want more
 data. There are several good translations (not all linked to the main
-page). \[<http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar>
-Wikipedia\] also has a number of links to different translations: C (see
-on the left) (AF). It is freely available, but I (FCB) checked with the
-author anyway as a matter of courtesy and he was enthusiastic about us
-using it. There will be some clean up work involved in getting the
+page).
+[Wikipedia](http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar)
+also has a number of links to different translations: C (see on the
+left) (AF). It is freely available, but I (FCB) checked with the author
+anyway as a matter of courtesy and he was enthusiastic about us using
+it. There will be some clean up work involved in getting the
 translations aligned (there are several versions of the essay).
 
 It was proposed (by [FrancisBond](FrancisBond)) and accepted (by
@@ -19,33 +20,45 @@ grammars. This page describes the steps we are taking to prepare the
 translations of the essays as a corpus. As the data becomes available,
 we will also link it to this pages.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Cathedral and the Bazaar (cb)](#Cathedral_and_the_Bazaar_.28cb.29)
+2.  [The Cathedral and the Bazaar in different
+    languages](#The_Cathedral_and_the_Bazaar_in_different_languages)
+3.  [Timeline](#Timeline)
+4.  [Formatting Guidelines](#Formatting_Guidelines)
+    1.  [Profile Name](#Profile_Name)
+    2.  [Markup](#Markup)
+    3.  [Structure](#Structure)
+    4.  [Quotations](#Quotations)
+    5.  [Typos](#Typos)
+    6.  [Sentence Numbering](#Sentence_Numbering)
 
 # The Cathedral and the Bazaar in different languages
 
-|                          |             |                                                                                           |             |                                                                         |                                                                                                   |
-|--------------------------|:-----------:|-------------------------------------------------------------------------------------------|-------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| **Language**             | **Grammar** | **Web**                                                                                   | **Version** | **Profile**                                                             | **Item**                                                                                          |
-| Catalan (ca)             |             | \[<http://www.danielclemente.com/apuntes/asai/recensio/catb.html> ca\]                    | ?           |                                                                         |                                                                                                   |
-| Chinese (zh) traditional |             | \[<http://www.linux.org.tw/CLDP/OLD/doc/Cathedral-Bazaar.html> zh\] (big5)                | 1.42        |                                                                         |                                                                                                   |
-| Chinese (zh) simplified  |             | \[<http://www.angeloliu.org/read-37.html> zh\]                                            | ?           |                                                                         |                                                                                                   |
-| English (en)             |     ERG     | \[<http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/> en\]             | 1.57        | \[<http://svn.emmtee.net/tags/handon/nict/cb/english.txt> catb.en.txt\] | \[<http://svn.emmtee.net/tags/handon/lingo/lkb/src/tsdb/skeletons/english/cb/item> catb.en.item\] |
-| French (fr)              | Grenouille  | \[<http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html> fr\] | 1.4         |                                                                         |                                                                                                   |
-| German (de)              |     GG      | \[<http://gnuwin.epfl.ch/articles/de/Kathedrale/> de\]                                    | 1.45        |                                                                         |                                                                                                   |
-| Greek, Modern (el)       |    MGRG     | \[<http://howto.hellug.gr/howto/pub/html/cathedral-bazaar.html> el\]                      | ?           |                                                                         |                                                                                                   |
-| Japanese (ja)            |    Jacy     | \[<http://cruel.org/freeware/cathedral.html> ja\]                                         | 1.40        |                                                                         |                                                                                                   |
-| Korean (ko)              |     KRG     | \[<http://wiki.kldp.org/wiki.php/DocbookSgml/Cathedral-Bazaar-TRANS> ko\]                 | 1.32        |                                                                         |                                                                                                   |
-| Norwegian (no)           |  Norsource  | NTNU                                                                                      |             |                                                                         |                                                                                                   |
-| Portuguese (pt)          |   LXgram    | \[<http://www.geocities.com/CollegePark/Union/3590/pt-cathedral-bazaar.html> pt\]         | 1.42        |                                                                         |                                                                                                   |
-| Spanish (es)             |     SRG     | \[<http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-13.html> es\]               | 1.28        |                                                                         |                                                                                                   |
-| Swedish (sv)             |             | \[<http://home.swipnet.se/swi/KatB-se.html> sv\]                                          | 1.51        |                                                                         |                                                                                                   |
-| Thai (th)                |             | \[<http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html> th\]                     | ?           |                                                                         |                                                                                                   |
+|                          |             |                                                                                        |             |                                                                      |                                                                                                |
+|--------------------------|:-----------:|----------------------------------------------------------------------------------------|-------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
+| **Language**             | **Grammar** | **Web**                                                                                | **Version** | **Profile**                                                          | **Item**                                                                                       |
+| Catalan (ca)             |             | [ca](http://www.danielclemente.com/apuntes/asai/recensio/catb.html)                    | ?           |                                                                      |                                                                                                |
+| Chinese (zh) traditional |             | [zh](http://www.linux.org.tw/CLDP/OLD/doc/Cathedral-Bazaar.html) (big5)                | 1.42        |                                                                      |                                                                                                |
+| Chinese (zh) simplified  |             | [zh](http://www.angeloliu.org/read-37.html)                                            | ?           |                                                                      |                                                                                                |
+| English (en)             |     ERG     | [en](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/)             | 1.57        | [catb.en.txt](http://svn.emmtee.net/tags/handon/nict/cb/english.txt) | [catb.en.item](http://svn.emmtee.net/tags/handon/lingo/lkb/src/tsdb/skeletons/english/cb/item) |
+| French (fr)              | Grenouille  | [fr](http://www.linux-france.org/article/these/cathedrale-bazar/cathedrale-bazar.html) | 1.4         |                                                                      |                                                                                                |
+| German (de)              |     GG      | [de](http://gnuwin.epfl.ch/articles/de/Kathedrale/)                                    | 1.45        |                                                                      |                                                                                                |
+| Greek, Modern (el)       |    MGRG     | [el](http://howto.hellug.gr/howto/pub/html/cathedral-bazaar.html)                      | ?           |                                                                      |                                                                                                |
+| Japanese (ja)            |    Jacy     | [ja](http://cruel.org/freeware/cathedral.html)                                         | 1.40        |                                                                      |                                                                                                |
+| Korean (ko)              |     KRG     | [ko](http://wiki.kldp.org/wiki.php/DocbookSgml/Cathedral-Bazaar-TRANS)                 | 1.32        |                                                                      |                                                                                                |
+| Norwegian (no)           |  Norsource  | NTNU                                                                                   |             |                                                                      |                                                                                                |
+| Portuguese (pt)          |   LXgram    | [pt](http://www.geocities.com/CollegePark/Union/3590/pt-cathedral-bazaar.html)         | 1.42        |                                                                      |                                                                                                |
+| Spanish (es)             |     SRG     | [es](http://es.tldp.org/Otros/catedral-bazar/cathedral-es-paper-13.html)               | 1.28        |                                                                      |                                                                                                |
+| Swedish (sv)             |             | [sv](http://home.swipnet.se/swi/KatB-se.html)                                          | 1.51        |                                                                      |                                                                                                |
+| Thai (th)                |             | [th](http://linux.thai.net/~thep/catb/cathedral-bazaar/index.html)                     | ?           |                                                                      |                                                                                                |
 
 At NiCT we also have a 201 sentence aligned subset of
 en,ko,zh,de,pt,it,fr which we use for MT testing. Sugita Sho used it to
-compare various MT systems
-\[<http://www.is.oit.ac.jp/~koda/server/~sugita/> 「機械翻訳の精度分析」
-"An Analysis of Machine Translation Precision"\].
+compare various MT systems [「機械翻訳の精度分析」 "An Analysis of
+Machine Translation
+Precision"](http://www.is.oit.ac.jp/~koda/server/~sugita/).
 
 # Timeline
 
@@ -96,9 +109,9 @@ mispellings, bad translations) should be corrected. If and when we want
 to look at robustness issues, we will choose a new text (possibly the
 next essay in this series).
 
-For the profile, we will use the \[wiki:[ItsdbReference](ItsdbReference)
-itsdb text file format\], which can be automatically converted into
-[itsdb](/itsdb) bitext profiles.
+For the profile, we will use the [itsdb text file
+format](ItsdbReference), which can be automatically converted into
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) bitext profiles.
 
 ## Profile Name
 
