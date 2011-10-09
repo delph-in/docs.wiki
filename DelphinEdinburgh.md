@@ -1,12 +1,12 @@
 Most delphin-related work in Informatics at Edinburgh occurs within the
 context of the
-\[<http://www.edinburghstanfordlink.org/projects_funded.html> ROSIE\]
+[ROSIE](http://www.edinburghstanfordlink.org/projects_funded.html)
 project, standing for "RObust Semantic Interpretation". Ths project is
-funded by the \[<http://www.edinburghstanfordlink.org> Edinburgh
-Stanford Link\]. The overall aim is to provide robust,
-discourse-situated semantic interpretations through a combination of
-precise grammars and probabilistic techniques. Particular objectives
-include:
+funded by the [Edinburgh Stanford
+Link](http://www.edinburghstanfordlink.org). The overall aim is to
+provide robust, discourse-situated semantic interpretations through a
+combination of precise grammars and probabilistic techniques. Particular
+objectives include:
 
 -   Combining precise hand-crafted and probabilistic NLP models to
     obtain robust and deep discourse interpretations
