@@ -1,21 +1,21 @@
 # Overview
 
-Since \[<https://pet.opendfki.de/browser/pet/main?rev=498> revision 498
-in the main branch\] PET employs a logging framework for configurable
-log output. Instead of controlling the logging output in the various
-conceptual modules of PET (like packing/unpacking, generics, lexical
-processing, parsing, etc.) with a single option (namely, the old
--verbose option), the new logging framework allows you to set the
-verbosity level for each module separately. In addition, it allows you
-to specify a printer for this module and level, which will print the log
-message in a specific format. The logging configuration will be read
-from a configuration file.
+Since [revision 498 in the main
+branch](https://pet.opendfki.de/browser/pet/main?rev=498) PET employs a
+logging framework for configurable log output. Instead of controlling
+the logging output in the various conceptual modules of PET (like
+packing/unpacking, generics, lexical processing, parsing, etc.) with a
+single option (namely, the old -verbose option), the new logging
+framework allows you to set the verbosity level for each module
+separately. In addition, it allows you to specify a printer for this
+module and level, which will print the log message in a specific format.
+The logging configuration will be read from a configuration file.
 
 # Dependencies
 
 Two incarnations of the logging framework are available in PET. The
 "simple logging" framework and the "extended logging" framework via
-\[<http://log4cpp.sourceforge.net/> Log4cpp\]. The configure script uses
+[Log4cpp](http://log4cpp.sourceforge.net/). The configure script uses
 the extended logging framework if available. Otherwise the simple
 logging framework will be used, which has no further dependencies.
 
@@ -98,10 +98,10 @@ output of the logging message.
 ## Simple Logging Framework
 
 The simple logging framework will look up the configuration file
-simplelog.properties in the directory of the loaded grammar. An
-\[<https://pet.opendfki.de/browser/pet/main/simplelog.properties>
-example file\] is provided with the PET source code. Copy this file to
-your grammar directory and adapt it accordingly.
+simplelog.properties in the directory of the loaded grammar. An [example
+file](https://pet.opendfki.de/browser/pet/main/simplelog.properties) is
+provided with the PET source code. Copy this file to your grammar
+directory and adapt it accordingly.
 
 Each line in simplelog.properties specifies the log category, the log
 level and a printer, using the following syntax:
@@ -135,7 +135,7 @@ of the root logger.
 ## Extended Logging Framework
 
 The extended logging framework will look up the configuration file
-logging.properties in the directory of the loaded grammar. An
-\[<https://pet.opendfki.de/browser/pet/main/logging.properties> example
-file\] is provided with the PET source code. Copy this file to your
-grammar directory and adapt it accordingly.
+logging.properties in the directory of the loaded grammar. An [example
+file](https://pet.opendfki.de/browser/pet/main/logging.properties) is
+provided with the PET source code. Copy this file to your grammar
+directory and adapt it accordingly.
