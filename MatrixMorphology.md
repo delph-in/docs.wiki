@@ -33,11 +33,10 @@ Note that some tests may be collapsed.
 
 O'Hara added TRACK variables for co-occurrence restrictions and planning
 of lexeme-to-lexeme and lexeme-to-word (sometimes word-to-lexeme) rules
-to handle obligatory rules.
-\[<http://www.delph-in.net/matrix/kohara-thesis.pdf> O'Hara 2008\]
+to handle obligatory rules. [O'Hara
+2008](http://www.delph-in.net/matrix/kohara-thesis.pdf)
 
 Goodman merged TRACK into INFLECTED so co-occurrence constraints
 directly affect lexical integrity (ability to use lexemes with syntactic
-(phrasal) rules.
-\[<http://makino.linguist.univ-paris-diderot.fr/files/hpsg2010/file/abstracts/MFG/goodman-bender-mfg.pdf>
-Goodman and Bender 2010\]
+(phrasal) rules. [Goodman and Bender
+2010](http://makino.linguist.univ-paris-diderot.fr/files/hpsg2010/file/abstracts/MFG/goodman-bender-mfg.pdf)
