@@ -1,9 +1,8 @@
 Minutes from the Across Framework Evaluation Metrics discussion on
 23/08/07.
 
-Intro:
-\[<http://www.coli.uni-saarland.de/~rdrid/delphinsummit/DELPH-INevaluation.ppt>
-Yusuke Miyao's slides\]
+Intro: [Yusuke Miyao's
+slides](http://www.coli.uni-saarland.de/~rdrid/delphinsummit/DELPH-INevaluation.ppt)
 
 ### Parse Evaluation
 
@@ -44,8 +43,8 @@ there were concerns that we would be then contaminating it against
 future use.
 
 Recent thesis describes mappings between RMRS and PropBank, VerbNet and
-FrameNet: \[<http://www.informatik.uni-freiburg.de/~roa/thesis.pdf>
-Sergio Roa's Masters Thesis\]
+FrameNet: [Sergio Roa's Masters
+Thesis](http://www.informatik.uni-freiburg.de/~roa/thesis.pdf)
 
 Suggestion: Use section 0, which is always used for development. We
 should still be able to get comparisons with other systems, without
@@ -97,8 +96,8 @@ very fiddly, since the role designations are fairly arbitrary. Maybe
 worth looking at annotation formats from these resources?
 
 Recent thesis on mapping from RMRS to PropBank, VerbNet and FrameNet:
-\[<http://www.informatik.uni-freiburg.de/~roa/thesis.pdf> Sergio Roa's
-Master's thesis\]
+[Sergio Roa's Master's
+thesis](http://www.informatik.uni-freiburg.de/~roa/thesis.pdf)
 
 An off-topic (for this session) suggestion that parsing the FrameNet
 example sentences would be worth considering.
