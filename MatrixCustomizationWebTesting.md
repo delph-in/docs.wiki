@@ -2,18 +2,21 @@
 
 Web testing uses Selenium to proceed though the Grammar Matrix
 customization questionnaire to test the javascript and cgi scripts. It
-requires \[<http://www.mozilla.org/en-US/firefox/fx/>
-[FireFox](/FireFox)\] and \[<http://pypi.python.org/pypi/selenium>
-Selenium\] on the local system running the tests.
+requires [FireFox](http://www.mozilla.org/en-US/firefox/fx/) and
+[Selenium](http://pypi.python.org/pypi/selenium) on the local system
+running the tests.
 
-Below are instructions for \[\#run running\], \[\#add adding\],
-\[\#maintain maintaining\], and \[\#remove removing\] web tests,
-information for understanding the\[\#output output\], and a description
-of the \[\#directory directory structure\] of web test modules.
+Below are instructions for
+[running](/MatrixCustomizationWebTesting#run),
+[adding](/MatrixCustomizationWebTesting#add),
+[maintaining](/MatrixCustomizationWebTesting#maintain), and
+[removing](/MatrixCustomizationWebTesting#remove) web tests, information
+for understanding the[output](/MatrixCustomizationWebTesting#output),
+and a description of the [directory
+structure](/MatrixCustomizationWebTesting#directory) of web test
+modules.
 
 # Running Web Tests
-
-[Anchor(run)](/Anchor%28run%29)
 
 Web tests are run by the "web-test" (short form: "w") command of
 matrix.py:
@@ -21,26 +24,25 @@ matrix.py:
     python matrix.py web-test
 
 The script will prompt for a patas username and password. This allows
-the script to remotely install your local code to the
-\[<http://uakari.ling.washington.edu/matrix/test/matrix.cgi> test
-page\]. The tests will then be run and print the results. You can also
-use the remote install to confirm any errors produced by the tests.
+the script to remotely install your local code to the [test
+page](http://uakari.ling.washington.edu/matrix/test/matrix.cgi). The
+tests will then be run and print the results. You can also use the
+remote install to confirm any errors produced by the tests.
 
 # Adding Web Tests
-
-[Anchor(add)](/Anchor%28add%29)
 
 All the web tests are located in a single module
 gmcs/web\_tests/testWeb.py. There are two ways to add a new web test:
 
-1\. Using the \[<http://seleniumhq.org/projects/ide/> Selenium IDE
-Plugin\]: The Selenium Plugin allows for the fast creation of a Web Test
-although it will often require some editing by hand. For information to
-creating a test in the IDE please check out the
-\[<http://seleniumhq.org/projects/ide/plugins.html> documentation\].
-After a test is created you can choose to export the test as "Python 2
-(Web Driver)". The test can then be added to testWeb.py by a
-"web-test-add" (short form "wa") call:
+1\. Using the [Selenium IDE
+Plugin](http://seleniumhq.org/projects/ide/): The Selenium Plugin allows
+for the fast creation of a Web Test although it will often require some
+editing by hand. For information to creating a test in the IDE please
+check out the
+[documentation](http://seleniumhq.org/projects/ide/plugins.html). After
+a test is created you can choose to export the test as "Python 2 (Web
+Driver)". The test can then be added to testWeb.py by a "web-test-add"
+(short form "wa") call:
 
     python matrix.py web-test-add [Exported File]
 
@@ -51,15 +53,15 @@ probably require a little editing.
 the gmcs/web\_test/testWeb.py module. Just create a new class using any
 of the existing tests as a template.
 
-Some tips for creating using \[<http://pypi.python.org/pypi/selenium>
-Selenium [WebDriver](/WebDriver)\]:
+Some tips for creating using [Selenium
+WebDriver](http://pypi.python.org/pypi/selenium):
 
 -   driver.get(web\_address) is used to load a web page, it works best
     when using the complete address.
 
 -   driver.find\_element\_by\_css\_selector is often the fastest and
     easiest way to find an element on a given page. For more info on
-    \[<http://www.w3.org/TR/CSS2/selector.html> CSS Selector\]. If other
+    [CSS Selector](http://www.w3.org/TR/CSS2/selector.html). If other
     methods are having trouble locating an element consider changing it
     to find\_element\_by\_css\_selector.
 
@@ -76,14 +78,12 @@ Selenium [WebDriver](/WebDriver)\]:
 -   .click() on a option element will select it.
 
 -   One known
-    \[<http://code.google.com/p/selenium/issues/detail?id=2301> bug\]
-    with CSS Selector is that commas can cause issues. Try matching
+    [bug](http://code.google.com/p/selenium/issues/detail?id=2301) with
+    CSS Selector is that commas can cause issues. Try matching
     attributes with '^=', '$=', or '\*=' to match the start, end, or
     substring of the attribute accordingly.
 
 # Maintaining Web Tests
-
-[Anchor(maintain)](/Anchor%28maintain%29)
 
 Occasionally something on the web page may change where the page is
 working correctly, but the test is still failing. If possible see if the
@@ -100,21 +100,18 @@ removed by hand or by calling "web-test-remove" (short form "wr"):
 
 # Understanding Web Test Output
 
-[Anchor(understand)](/Anchor%28understand%29)
-
-The web tests use the \[<http://docs.python.org/library/unittest.html>
-unittest\] module, so the output is similar to Unit Testing. A dot (.)
-means the test passed, an "F" means the test failed, and an "E" means
-there was an error during the test. For F and E, the statements that
-caused the problem will be displayed, but for "E", the test aborts at
-that point (no further tests in that method will run).
+The web tests use the
+[unittest](http://docs.python.org/library/unittest.html) module, so the
+output is similar to Unit Testing. A dot (.) means the test passed, an
+"F" means the test failed, and an "E" means there was an error during
+the test. For F and E, the statements that caused the problem will be
+displayed, but for "E", the test aborts at that point (no further tests
+in that method will run).
 
 The tests should provide a reference point for checking investigating
 bugs, and a method for recreating the error.
 
 # Directory Structure
-
-[Anchor(directory)](/Anchor%28directory%29)
 
 Currently all the web tests are located in the module
 gmcs/web\_tests/testWeb.py, and any choices files used by the test
