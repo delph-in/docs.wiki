@@ -1,5 +1,5 @@
 The Lexical Type Database is a web interface for grammars made with the
-\[wiki:[LkbTop](LkbTop) LKB\].
+[LKB](LkbTop).
 
 This page is a very rough initial introduction.
 
@@ -59,8 +59,8 @@ stage.
 ## Installation
 
 Currently the Lexical Type Database is distributed with the
-\[wiki:[LkbTop](LkbTop) LKB\], in lkb/src/ltdb. There is a README file
-that describes how to build the database. In summary:
+[LKB](LkbTop), in lkb/src/ltdb. There is a README file that describes
+how to build the database. In summary:
 
     ./make-ltdb.bash --grm GRAMMAR
 
@@ -90,8 +90,7 @@ Everything is installed to \~/public\_html/GRAMMAR\_VERSION
 -   nsgmls for validation (package sp)
 
 In ubuntu you can satisfy the dependencies by installing
-\[wiki:[LogonInstallation](LogonInstallation) LOGON\] and the following
-packages:
+[LOGON](LogonInstallation) and the following packages:
 
     sudo apt-get install libdbd-sqlite3-perl sp libxml-dom-perl apache2
 
@@ -108,25 +107,26 @@ appropriate Apache configuration file. That could be
 ## References
 
 -   Chikara Hashimoto, Francis Bond, and Dan Flickinger (2007)
-    -   *\[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2007-IWIC-lextypedb.pdf>
-        The lextype DB: A web-based framework for collaborative
-        multilingual grammar and treebank development\]*. In The First
-        International Workshop on Intercultural Collaboration
-        (IWIC-2007), pages 44–58, Kyoto.
+    -   *[The lextype DB: A web-based framework for collaborative
+        multilingual grammar and treebank
+        development](http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2007-IWIC-lextypedb.pdf)*.
+        In The First International Workshop on Intercultural
+        Collaboration (IWIC-2007), pages 44–58, Kyoto.
 
     Chikara Hashimoto, Francis Bond, and Melanie Siegel (2007)
-    -   *\[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2007-LRE-lextypedb.pdf>
-        Semi-automatic documentation of an implemented linguistic
-        grammar augmented with a treebank\]*. Language Resources and
-        Evaluation. (Special issue on Asian language technology)
+    -   *[Semi-automatic documentation of an implemented linguistic
+        grammar augmented with a
+        treebank](http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2007-LRE-lextypedb.pdf)*.
+        Language Resources and Evaluation. (Special issue on Asian
+        language technology)
 
     Chikara Hashimoto, Francis Bond, Takaaki Tanaka, and Melanie
     Siegel (2005)
-    -   *\[<http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-linc-lextypedb.pdf>
-        Integration of a lexical type database with a linguistically
-        interpreted corpus\]*. In 6th International Workshop on
-        Linguistically Interpreted Corpora (LINC-2005), 31--40, Cheju,
-        Korea.
+    -   *[Integration of a lexical type database with a linguistically
+        interpreted
+        corpus](http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-linc-lextypedb.pdf)*.
+        In 6th International Workshop on Linguistically Interpreted
+        Corpora (LINC-2005), 31--40, Cheju, Korea.
 
 ## To Do
 
@@ -134,7 +134,7 @@ appropriate Apache configuration file. That could be
     -   add screenshots
 
     -   link to some running Lexical Type Databases (like
-        \[<http://wiki.delph-in.net/moin/JacyLexTypes> this\])
+        [this](http://wiki.delph-in.net/moin/JacyLexTypes))
 
     -   include the [FieldMappings](FieldMappings) page?
 -   index all rules not just lexical rules, and allow them to be looked
