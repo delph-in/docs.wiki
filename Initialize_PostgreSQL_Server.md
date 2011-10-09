@@ -1,7 +1,7 @@
 # HOW TO initialize PostgreSQL server
 
--   \[<http://www.postgresql.org/download/> PostgreSQL server\] version
-    7.4 or above must be running either on the local machine or remotely
+-   [PostgreSQL server](http://www.postgresql.org/download/) version 7.4
+    or above must be running either on the local machine or remotely
     over a TCP/IP port. You should use the --locale=C option when
     initializing the server with initdb.
 
@@ -45,10 +45,9 @@
 
 ### PostgreSQL server running on local machine
 
--   Ensure the
-    \[<http://www.postgresql.org/docs/7.4/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
-    access privilege configuration file\] \[Linux\] $PGDATA/pg\_hba.conf
-    contains the following lines:
+-   Ensure the [access privilege configuration
+    file](http://www.postgresql.org/docs/7.4/interactive/client-authentication.html#AUTH-PG-HBA-CONF)
+    \[Linux\] $PGDATA/pg\_hba.conf contains the following lines:
 
 {{{\# TYPE DATABASE USER IP-ADDRESS IP-MASK METHOD
 
@@ -65,9 +64,9 @@ local all all trust host all all 127.0.0.1 255.255.255.255 trust}}}
      tcpip\_socket = true
 
 -   By default the server will run on port 5432. To use another port set
-    the PSQL
-    \[<http://www.postgresql.org/docs/7.4/interactive/libpq-envars.html>
-    environment variable\] PGPORT.
+    the PSQL [environment
+    variable](http://www.postgresql.org/docs/7.4/interactive/libpq-envars.html)
+    PGPORT.
 
 ### PostgreSQL server on remote machine
 
