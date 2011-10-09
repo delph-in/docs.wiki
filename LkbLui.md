@@ -15,16 +15,31 @@ facilities, including drag-and-drop interactive unification, display of,
 and navigation through multiple feature structure incompatibilities, and
 creation of screen dumps in (for now) PostScript or LaTeX formats.
 
-The standard implementation of LUI is an application of the
-\[<http://yz-windows.sourceforge.net/> YZ Windows\] API, developed
-mainly by [WoodleyPackard](/WoodleyPackard), who is also the main LUI
-developer (with LKB-side support by [StephanOepen](StephanOepen)). An
-alternate LUI binary compiled with Pango (which gives better font
-support for various international character sets) is available (albeit
-in binary only) as part of \[wiki:[LkbTrollet](LkbTrollet) Trollet\],
-developed by [PavelMihaylov](PavelMihaylov); see below.
+The standard implementation of LUI is an application of the [YZ
+Windows](http://yz-windows.sourceforge.net/) API, developed mainly by
+[WoodleyPackard](/WoodleyPackard), who is also the main LUI developer
+(with LKB-side support by [StephanOepen](StephanOepen)). An alternate
+LUI binary compiled with Pango (which gives better font support for
+various international character sets) is available (albeit in binary
+only) as part of [Trollet](LkbTrollet), developed by
+[PavelMihaylov](PavelMihaylov); see below.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+2.  [Existing LUI Browsers](#Existing_LUI_Browsers)
+3.  [Obtaining and Running LUI](#Obtaining_and_Running_LUI)
+    1.  1.  [Activating (or Deactivating) LUI
+            Support](#Activating_.28or_Deactivating.29_LUI_Support)
+        2.  [Turning on LUI by Default](#Turning_on_LUI_by_Default)
+        3.  [Alternate LUI
+            Implementations](#Alternate_LUI_Implementations)
+        4.  [LUI Remote Mode](#LUI_Remote_Mode)
+4.  [Testing and Bug Reporting](#Testing_and_Bug_Reporting)
+5.  [LUI Documentation at a Glance](#LUI_Documentation_at_a_Glance)
+6.  [Ongoing Development](#Ongoing_Development)
+7.  [Comparison with CLIM](#Comparison_with_CLIM)
+8.  [Trouble Shooting](#Trouble_Shooting)
 
 # Existing LUI Browsers
 
@@ -95,7 +110,7 @@ below).
 The LUI design foresees the option of having alternate implementation of
 the LUI functionality and protocol. For exampke,
 [PavelMihaylov](PavelMihaylov) has adapted the original LUI source code
-to use the \[<http://wiki.delph-in.net/moin/LkbLui?action=edit> Pango\]
+to use the [Pango](http://wiki.delph-in.net/moin/LkbLui?action=edit)
 font rendering engine, for better international character support. Each
 alternate implementation should define its own application name, say
 pangolui instead of yzlui. Accordingly, the 'pangolui' binary should
@@ -107,12 +122,12 @@ commands), and use the general .luirc for configuration options that
 should apply to any LUI implementation.
 
 Although as of February 2008 no source code is availabe, Pavel
-distributes \[<http://lingua.bash.info/trollet/> alternate LUI
-binaries\] for Linx (x86, 32- and 64-bit). Currently, these binaries do
-*not* yet define their own application name, thus (somewhat sloppily)
-read .yzluirc (rather than .pangoluirc) and .luirc. The recommended way
-of installing these binaries is as pangolui in the platform-specific
-binary directory of the LKB tree, for example lkb/bin/linux.x86.32/ on a
+distributes [alternate LUI binaries](http://lingua.bash.info/trollet/)
+for Linx (x86, 32- and 64-bit). Currently, these binaries do *not* yet
+define their own application name, thus (somewhat sloppily) read
+.yzluirc (rather than .pangoluirc) and .luirc. The recommended way of
+installing these binaries is as pangolui in the platform-specific binary
+directory of the LKB tree, for example lkb/bin/linux.x86.32/ on a
 32-bit, Linux (x86) installation. To activate an alternate binary, use
 the LUI shell variable, e.g.
 
