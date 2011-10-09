@@ -1,4 +1,19 @@
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [LexDB Emacs Interface
+    (lexdb-mode)](#LexDB_Emacs_Interface_.28lexdb-mode.29)
+    1.  [HOW TO edit entries in the
+        LexDB](#HOW_TO_edit_entries_in_the_LexDB)
+    2.  [Searching the Lexicon](#Searching_the_Lexicon)
+        1.  [Moving around within a search
+            result](#Moving_around_within_a_search_result)
+    3.  [Changing the Lexicon](#Changing_the_Lexicon)
+        1.  [Redisplaying a Changed
+            Entry](#Redisplaying_a_Changed_Entry)
+    4.  [Saving/Restoring the Lexicon](#Saving.2FRestoring_the_Lexicon)
+    5.  [Starting the Lexicon Editing
+        Mode](#Starting_the_Lexicon_Editing_Mode)
+2.  [Installation](#Installation)
 
 # LexDB Emacs Interface (lexdb-mode)
 
@@ -15,8 +30,8 @@ file:
     (add-to-list 'load-path "/path/to/delphin/lkb/lexdb")
     (load "pg-interface")
 
-1\. In \[<http://www.gnu.org/software/emacs/emacs.html> GNU Emacs\]:
-*M-x lexdb* to enter LexDB major mode. Then see the PG menu.
+1\. In [GNU Emacs](http://www.gnu.org/software/emacs/emacs.html): *M-x
+lexdb* to enter LexDB major mode. Then see the PG menu.
 
 Available commands in LexDB major mode are:
 
