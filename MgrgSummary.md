@@ -1,17 +1,17 @@
 # Grammar Summary for YourGrammar
 
-|                             |                                                               |
-|:----------------------------|:--------------------------------------------------------------|
-| **Grammar**                 | **Modern Greek Resource Grammar**                             |
-| Language/Dialect            | Modern Greek                                                  |
-| Authors                     | Valia Kordoni, Julia Neu, Alexandros Poulis                   |
-| Start date                  | 2003                                                          |
-| Person-years to date        | &lt;2                                                         |
-| Source available (link)     | \[<http://www.delph-in.net/mgrg/>\]                           |
-| Documentation: publications | \[<http://www.coli.uni-saarland.de/~kordoni/date-publ.html>\] |
-| Documentation online (link) | \[<http://www.delph-in.net/mgrg/>\]                           |
-| Online demo (link)          | No                                                            |
-| Version                     | 12-June-2006                                                  |
+|                             |                                                           |
+|:----------------------------|:----------------------------------------------------------|
+| **Grammar**                 | **Modern Greek Resource Grammar**                         |
+| Language/Dialect            | Modern Greek                                              |
+| Authors                     | Valia Kordoni, Julia Neu, Alexandros Poulis               |
+| Start date                  | 2003                                                      |
+| Person-years to date        | &lt;2                                                     |
+| Source available (link)     | <http://www.delph-in.net/mgrg/>                           |
+| Documentation: publications | <http://www.coli.uni-saarland.de/~kordoni/date-publ.html> |
+| Documentation online (link) | <http://www.delph-in.net/mgrg/>                           |
+| Online demo (link)          | No                                                        |
+| Version                     | 12-June-2006                                              |
 
 |                                           |       |
 |-------------------------------------------|------:|
@@ -25,20 +25,20 @@
 | Lines of TDL (excl lexicon)               | 13773 |
 | Lines of comments                         |  2725 |
 
-|                            |                               |
-|----------------------------|:------------------------------|
-| External morphology        | no                            |
-| Preprocessor               | no                            |
-| Lexical database           | no                            |
-| Unknown word mechanism     | Yes                           |
-| Idioms                     | no                            |
-|                            |                               |
-| Test suites                | DELPHINHOME/mgrg              |
-| Treebanks                  | NO                            |
-| Parse-ranking model        | no                            |
-| Generation (trigger rules) | no                            |
-| Realization-ranking model  | no                            |
-| Paraphrasing rules         | no                            |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\] |
-| Operating systems          | Linux/Windows                 |
-| Notes                      |                               |
+|                            |                  |
+|----------------------------|:-----------------|
+| External morphology        | no               |
+| Preprocessor               | no               |
+| Lexical database           | no               |
+| Unknown word mechanism     | Yes              |
+| Idioms                     | no               |
+|                            |                  |
+| Test suites                | DELPHINHOME/mgrg |
+| Treebanks                  | NO               |
+| Parse-ranking model        | no               |
+| Generation (trigger rules) | no               |
+| Realization-ranking model  | no               |
+| Paraphrasing rules         | no               |
+| Processing engines         | [LKB](LkbTop)    |
+| Operating systems          | Linux/Windows    |
+| Notes                      |                  |
