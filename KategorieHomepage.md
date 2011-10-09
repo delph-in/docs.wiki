@@ -11,7 +11,10 @@ hier:
     Wollte nur mal "Hallo" sagen! -- JürgenHermann
 
 Hier ist eine Liste aller Seiten, die zu dieser Kategorie gehören:
-[FullSearch()](/FullSearch%28%29)
+
+  
+Display context of search results  
+Case-sensitive searching
 
 ------------------------------------------------------------------------
 
