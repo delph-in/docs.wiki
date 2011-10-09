@@ -1,7 +1,7 @@
 # Overview
 
 The LinGO Redwoods treebank is a collection of hand-annotated corpora
-analysed with the \[<http://www.delph-in.net/erg> LinGO ERG\]. For each
+analysed with the [LinGO ERG](http://www.delph-in.net/erg). For each
 utterance from a corpus, the treebank records (in principle) all
 analyses hypothesized by the grammar, together with an annotator
 decision as to which reading is preferred in context.
@@ -9,14 +9,13 @@ decision as to which reading is preferred in context.
 The key innovative aspect of the Redwoods approach to treebanking is the
 anchoring of all linguistic data captured in the treebank to the HPSG
 framework and a generally-available broad-coverage grammar of English,
-viz. the \[<http://www.delph-in.net/erg/> LinGO English Resource
-Grammar\]. Unlike existing treebanks, there is no need to define a (new)
-form of grammatical representation specific to the treebank (and,
-consequently, less dissemination effort in establishing this
-representation). Instead, the treebank records complete
-syntacto-semantic analyses as defined by the LinGO ERG; tools are
-provided to extract many different types of linguistic information at
-varying granularity.
+viz. the [LinGO English Resource Grammar](http://www.delph-in.net/erg/).
+Unlike existing treebanks, there is no need to define a (new) form of
+grammatical representation specific to the treebank (and, consequently,
+less dissemination effort in establishing this representation). Instead,
+the treebank records complete syntacto-semantic analyses as defined by
+the LinGO ERG; tools are provided to extract many different types of
+linguistic information at varying granularity.
 
 Other relevant aspects of the Redwoods treebank include the integration
 of alternate, though dispreferred analyses for each utterance and the
@@ -31,14 +30,14 @@ grammar regression cycle with each new release of the ERG.
 
 FIXME
 
-As of February 2011, we are in the process of releasing the
-\[<http://redwoods.stanford.edu/ftp/7th/> Seventh Growth\], a
-substantially enlarged new revision of the Redwoods treebank, consisting
-of data sets from several distinct domains, including not only the
-Verbmobil and ecommerce corpora from earlier releases, but now also data
-from the LOGON Norwegian-English MT corpus, the [WeScience](WeScience)
-100-article portion of the English Wikipedia and a portion of the
-semantically tagged subset of the Brown corpus (SemCor).
+As of February 2011, we are in the process of releasing the [Seventh
+Growth](http://redwoods.stanford.edu/ftp/7th/), a substantially enlarged
+new revision of the Redwoods treebank, consisting of data sets from
+several distinct domains, including not only the Verbmobil and ecommerce
+corpora from earlier releases, but now also data from the LOGON
+Norwegian-English MT corpus, the [WeScience](WeScience) 100-article
+portion of the English Wikipedia and a portion of the semantically
+tagged subset of the Brown corpus (SemCor).
 
 The following table summarizes Fifth Seventh Growth in terms of the
 total number of utterances, average string length, and average ambiguity
@@ -65,10 +64,10 @@ FIXME (update table)
     | **HIKE**  |        1        |   22.0   |   888    |       317       |  12.9   |   216   |         0          |   0.0   |    0    |
     | **Total** |     **572**     | **12.8** | **3697** |    **16782**    | **7.3** | **213** |      **299**       | **9.0** | **138** |
 
-Earlier relevant Redwoods revisions include the
-\[<http://redwoods.stanford.edu/ftp/2nd/> Second Growth\],
-\[<http://redwoods.stanford.edu/ftp/3rd/> Third Growth\], and
-\[<http://redwoods.stanford.edu/ftp/5th/> Fifth Growth\].
+Earlier relevant Redwoods revisions include the [Second
+Growth](http://redwoods.stanford.edu/ftp/2nd/), [Third
+Growth](http://redwoods.stanford.edu/ftp/3rd/), and [Fifth
+Growth](http://redwoods.stanford.edu/ftp/5th/).
 
 # Data Format
 
@@ -150,67 +149,65 @@ Following is an incomplete selection of publications on the creation and
 use of the Redwoods treebank.
 
 -   Oepen, Stephan, Kristina Toutanova, Stuart Shieber, Christopher
-    Manning, Dan Flickinger, and Thorsten Brants (2002).
-    \[<http://lingo.stanford.edu/pubs/oe/coling2002.ps> The LinGO
-    Redwoods Treebank: Motivation and Preliminary Applications\]. In
+    Manning, Dan Flickinger, and Thorsten Brants (2002). [The LinGO
+    Redwoods Treebank: Motivation and Preliminary
+    Applications](http://lingo.stanford.edu/pubs/oe/coling2002.ps). In
     *Proceedings of the 19th International Conference on Computational
     Linguistics (COLING 2002)*, Taipei, Taiwan (pages 1253-1257).
 
 -   Oepen, Stephan, Dan Flickinger, Kristina Toutanova, and
-    Christoper D. Manning (2002).
-    \[<http://lingo.stanford.edu/pubs/oe/tlt02.pdf> LinGO Redwoods. A
-    Rich and Dynamic Treebank for HPSG\]. In *Proceedings of The First
-    Workshop on Treebanks and Linguistic Theories (TLT 2002)*, Sozopol,
-    Bulgaria.
+    Christoper D. Manning (2002). [LinGO Redwoods. A Rich and Dynamic
+    Treebank for HPSG](http://lingo.stanford.edu/pubs/oe/tlt02.pdf). In
+    *Proceedings of The First Workshop on Treebanks and Linguistic
+    Theories (TLT 2002)*, Sozopol, Bulgaria.
 
 -   Toutanova, Kristina, Christoper D. Manning, and Stephan Oepen
-    (2002).
-    \[<http://www.stanford.edu/~krist/papers/Sozopol-Toutanova-2002.pdf>
-    Parse Ranking for a Rich HPSG Grammar\]. In *Proceedings of The
-    First Workshop on Treebanks and Linguistic Theories (TLT 2002)*,
-    Sozopol, Bulgaria.
+    (2002). [Parse Ranking for a Rich HPSG
+    Grammar](http://www.stanford.edu/~krist/papers/Sozopol-Toutanova-2002.pdf).
+    In *Proceedings of The First Workshop on Treebanks and Linguistic
+    Theories (TLT 2002)*, Sozopol, Bulgaria.
 
--   Toutanova, Kristina and Christopher D. Manning (2002).
-    \[<http://nlp.stanford.edu/~manning/papers/conll02-35.pdf> Feature
-    Selection for a Rich HPSG Grammar Using Decision Trees\]. In
+-   Toutanova, Kristina and Christopher D. Manning (2002). [Feature
+    Selection for a Rich HPSG Grammar Using Decision
+    Trees](http://nlp.stanford.edu/~manning/papers/conll02-35.pdf). In
     *Proceedings of the Sixth Conference on Natural Language Learning
     (CoNLL 2002)*, Taipei, Taiwan.
 
 -   Velldal, Erik, Stephan Oepen, and Dan Flickinger (2004).
-    \[<http://www.emmtee.net/bib/Vel:Oep:Fli:04.pdf> Paraphrasing
-    Treebanks for Stochastic Realization Ranking\]. In *Proceedings of
-    The Third Workshop on Treebanks and Linguistic Theories (TLT 2004)*,
-    Tuebingen, Germany.
+    [Paraphrasing Treebanks for Stochastic Realization
+    Ranking](http://www.emmtee.net/bib/Vel:Oep:Fli:04.pdf). In
+    *Proceedings of The Third Workshop on Treebanks and Linguistic
+    Theories (TLT 2004)*, Tuebingen, Germany.
 
 An overview presentation on many of the methodological aspects of the
-Redwoods initiative is available from
-\[<http://www.masda.vxu.se/~rics/TLT2003/doc/oepen.ps> an invited
-presentation\] at the 2003 Treebanks and Linguistic Theories workshop.
+Redwoods initiative is available from [an invited
+presentation](http://www.masda.vxu.se/~rics/TLT2003/doc/oepen.ps) at the
+2003 Treebanks and Linguistic Theories workshop.
 
 # Acknowledgements
 
 The Redwoods treebank has been under active development at the CSLI
-\[<http://lingo.stanford.edu/> LinGO Laboratory\] since sometime early
-in 2001. The annotation environment was built from the combination of
-the \[<http://www.delph-in.net/lkb> LKB\] tree comparison window
-(originally developed by Rob Malouf) and the
-\[<http://www.delph-in.net/itsdb/> \[incr tsdb()\]\] profiling tools;
-Stephan Oepen did the bulk of the Redwoods software development. Dan
-Flickinger, as the main developer of the \[<http://www.delph-in.net/erg>
-ERG\], has been an invaluable source of inspiration on the treebank
-design and has also been the main treebanker since Redwoods Second
-Growth. Chris Manning and Kristina Toutanova, and Stuart Shieber, as
-early adopters and consultants on the overall design of the resource and
-representations, have greatly influenced the evolution of the treebank
-and pioneered its use for stochastic parse selection. Ezra Callahan was
-the first annotator, constructing what has been released as the First
-Growth during a ten-week summer internship. John Beavers did the
-annotations of the new ecommerce sections. Francis Bond and his
-colleagues at the \[<http://www.kecl.ntt.co.jp/icl/mtg/> NTT Research
-Laboratory\] have been vigorous supporters, adapted the Redwoods
-approach for Japanese (dubbing their treebank
-\[<http://www.kecl.ntt.co.jp/icl/mtg/bib/exp-nlu.php> Hinoki\]), and
-thus helped a lot in scaling up the technology. Marty Mayberry, Jason
+[LinGO Laboratory](http://lingo.stanford.edu/) since sometime early in
+2001. The annotation environment was built from the combination of the
+[LKB](http://www.delph-in.net/lkb) tree comparison window (originally
+developed by Rob Malouf) and the [\[incr
+tsdb()](http://www.delph-in.net/itsdb/)\] profiling tools; Stephan Oepen
+did the bulk of the Redwoods software development. Dan Flickinger, as
+the main developer of the [ERG](http://www.delph-in.net/erg), has been
+an invaluable source of inspiration on the treebank design and has also
+been the main treebanker since Redwoods Second Growth. Chris Manning and
+Kristina Toutanova, and Stuart Shieber, as early adopters and
+consultants on the overall design of the resource and representations,
+have greatly influenced the evolution of the treebank and pioneered its
+use for stochastic parse selection. Ezra Callahan was the first
+annotator, constructing what has been released as the First Growth
+during a ten-week summer internship. John Beavers did the annotations of
+the new ecommerce sections. Francis Bond and his colleagues at the [NTT
+Research Laboratory](http://www.kecl.ntt.co.jp/icl/mtg/) have been
+vigorous supporters, adapted the Redwoods approach for Japanese (dubbing
+their treebank
+[Hinoki](http://www.kecl.ntt.co.jp/icl/mtg/bib/exp-nlu.php)), and thus
+helped a lot in scaling up the technology. Marty Mayberry, Jason
 Baldridge, Alex Lascarides, and Miles Osborne, as active users of the
 ERG and Redwoods data, have provided crucial feedback on the
 representations and software and positively contributed to recent
@@ -222,13 +219,14 @@ critique in various stages of the project.
 The development of the Redwoods treebank was financed opportunistically
 from numerous sources, including multiple donations to CSLI from YY
 Technologies (Mountain View, CA), a CSLI Seeding Grant, the Stanford
-\[<http://symsys.stanford.edu/> Symbolic Systems Program\] (through
+[Symbolic Systems Program](http://symsys.stanford.edu/) (through
 multiple sponsored summer internships), the Commission of the European
-Community (through the \[<http://www.project-deepthought.net/>
-Deep-Thought\] project), Scottish Enterprise (through the
-\[<http://www.edinburghstanfordlink.org/projects/intro.html> ROSIE
-project\]), \[<http://www.ntt.co.jp/> Nippon Telegraph and Telephone
-Corporation (NTT)\] (through a sponsored research contract to the LinGO
-Laboratory), and the \[<http://www.emmtee.net/> Norwegian LOGON
-Initiative\] (through financial support to Dan Flickinger and Stephan
-Oepen).
+Community (through the
+[Deep-Thought](http://www.project-deepthought.net/) project), Scottish
+Enterprise (through the [ROSIE
+project](http://www.edinburghstanfordlink.org/projects/intro.html)),
+[Nippon Telegraph and Telephone Corporation
+(NTT)](http://www.ntt.co.jp/) (through a sponsored research contract to
+the LinGO Laboratory), and the [Norwegian LOGON
+Initiative](http://www.emmtee.net/) (through financial support to Dan
+Flickinger and Stephan Oepen).
