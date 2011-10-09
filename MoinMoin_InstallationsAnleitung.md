@@ -14,18 +14,20 @@ können Sie den Rest der Onlinehilfe direkt dort lesen.
 Diese Seite beschreibt, wie Sie vorgehen müssen, um
 [MoinMoin](http://moinmoin.wikiwikiweb.de/MoinMoin "MoinMoin") ab
 Version 0.11 zu installieren. Im nächsten Abschnitt finden Sie eine
-Liste von konkreten \[\#installscenarios Installationsszenarien\], die
-Ihnen dabei helfen, diese Anleitung auf verschiedenen Plattformen
+Liste von konkreten
+[Installationsszenarien](/MoinMoin/InstallationsAnleitung#installscenarios),
+die Ihnen dabei helfen, diese Anleitung auf verschiedenen Plattformen
 umzusetzen.
 
-\[\#basic-install Basisinstallation\] erklärt detailliert den ersten
-Schritt jeder Installation, den Aufruf von "setup.py". Dieser Schritt
-ist immer durchzuführen, deshalb empfiehlt es sich, die dort enthaltenen
-Information in jedem Fall durchzulesen, bevor Sie den
-Installationsvorgang beginnen.
+[Basisinstallation](/MoinMoin/InstallationsAnleitung#basic-install)
+erklärt detailliert den ersten Schritt jeder Installation, den Aufruf
+von "setup.py". Dieser Schritt ist immer durchzuführen, deshalb
+empfiehlt es sich, die dort enthaltenen Information in jedem Fall
+durchzulesen, bevor Sie den Installationsvorgang beginnen.
 
-\[\#trouble-shooting Fehlerbehebung\] hilft bei der Beseitigung von
-allgemeinen Fehlern, die auf jeder Plattform auftreten können.
+[Fehlerbehebung](/MoinMoin/InstallationsAnleitung#trouble-shooting)
+hilft bei der Beseitigung von allgemeinen Fehlern, die auf jeder
+Plattform auftreten können.
 
 Nachdem Sie die Software erfolgreich aufgespielt haben, sollte der
 nächste Schritt darin bestehen, mehr über die Konfigurationsoptionen und
@@ -48,64 +50,41 @@ der aktuellen Entwicklungsversion betreiben können, die sich im
 [SourceForge](http://moinmoin.wikiwikiweb.de/SourceForge "MoinMoin")
 CVS-Repository befindet.
 
-[Anchor(installscenarios)](/Anchor%28installscenarios%29)
-
 ### Beispiele für Installationsszenarien
 
 Die folgenden Verweise führen zu konkreten Beispielen für
 Installationsprozeduren auf verschiedenen Plattformen (Betriebssystem
 und Webserver), mit den notwendigen Kommandos und einer Beschreibung,
 was diese bewirken. Es wird dringend empfohlen, *zunächst* die
-allgemeinen Informationen auf \[\#basic-install Basisinstallation\]
+allgemeinen Informationen auf
+[Basisinstallation](/MoinMoin/InstallationsAnleitung#basic-install)
 durchzulesen, bevor Sie die zu Ihrer Umgebung passende Kombination von
 Betriebssysteme und Webserver auswählen.
 
 UNIX:
 
--   \[\#unix-install UNIX Installation\]
+-   [UNIX Installation](/MoinMoin/InstallationsAnleitung#unix-install)
 
 Windows:
 
--   \[\#win32apache-install Windows Installation mit Apache\]
--   \[\#win32iis-install Windows Installation mit Microsoft/IIS\]
+-   [Windows Installation mit
+    Apache](/MoinMoin/InstallationsAnleitung#win32apache-install)
 
-[Anchor(basic-install)](/Anchor%28basic-install%29)
-[Include(HilfeZurInstallation/BasisInstallation)](/Include%28HilfeZurInstallation/BasisInstallation%29)
-
-------------------------------------------------------------------------
-
-[Anchor(trouble-shooting)](/Anchor%28trouble-shooting%29)
+-   [Windows Installation mit
+    Microsoft/IIS](/MoinMoin/InstallationsAnleitung#win32iis-install)
 
 ------------------------------------------------------------------------
 
-[Include(HilfeZurInstallation/FehlerBehebung, "Fehlerbehebung",
-1)](/Include%28HilfeZurInstallation/FehlerBehebung%2C%20%22Fehlerbehebung%22%2C%201%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Anchor(unix-install)](/Anchor%28unix-install%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Include(HilfeZurInstallation/ApacheAufUnix, "UNIX Installation",
-1)](/Include%28HilfeZurInstallation/ApacheAufUnix%2C%20%22UNIX%20Installation%22%2C%201%29)
+------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-[Anchor(win32apache-install)](/Anchor%28win32apache-install%29)
-
 ------------------------------------------------------------------------
-
-[Include(HilfeZurInstallation/ApacheAufWin32, "Windows Installation mit
-Apache",
-1)](/Include%28HilfeZurInstallation/ApacheAufWin32%2C%20%22Windows%20Installation%20mit%20Apache%22%2C%201%29)
-
-------------------------------------------------------------------------
-
-[Anchor(win32iis-install)](/Anchor%28win32iis-install%29)
-
-------------------------------------------------------------------------
-
-[Include(HilfeZurInstallation/InternetInformationServer, "Windows
-Installation mit Microsoft/IIS",
-1)](/Include%28HilfeZurInstallation/InternetInformationServer%2C%20%22Windows%20Installation%20mit%20Microsoft/IIS%22%2C%201%29)
