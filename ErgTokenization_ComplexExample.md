@@ -135,7 +135,8 @@ of pruning duplicate or otherwise undesirable entries from the chart):
                    LAST #1 ] ... ]"))))
 
 Note that the above is comprised of a sequence of four lexical items,
-each shown as an (abbreviated) [itsdb](/itsdb) derivation (see the
+each shown as an (abbreviated) [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) derivation (see the
 [ItsdbDerivations](ItsdbDerivations) page for background). The leaves of
 each derivation are token feature structures and correspond to internal
 tokens: the multi-word entry for *Mountain View*, for example, is
