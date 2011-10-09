@@ -6,8 +6,8 @@
     owner. Multi-user mode requires that the database users postgres and
     lexdb are set up as described below.
 
--   \[<http://www.postgresql.org/download/> PostgreSQL server\] version
-    8.0 or above must be running either on the local machine or remotely
+-   [PostgreSQL server](http://www.postgresql.org/download/) version 8.0
+    or above must be running either on the local machine or remotely
     over a TCP/IP port. You should set the database locale to C; eg. use
     the --locale=C option when initializing the server with initdb, or
     select the C locale when prompted by the M$ Windows installer.
@@ -17,9 +17,9 @@
 -   Configure access privileges.
 
 -   By default the server will run on port 5432. To use another port set
-    the PSQL
-    \[<http://www.postgresql.org/docs/7.4/interactive/libpq-envars.html>
-    environment variable\] PGPORT.
+    the PSQL [environment
+    variable](http://www.postgresql.org/docs/7.4/interactive/libpq-envars.html)
+    PGPORT.
 
 -   Restart PostgreSQL server.
 
@@ -64,10 +64,9 @@ CREATE USER}}}
 
 ### PostgreSQL server running on local machine
 
--   Ensure the
-    \[<http://www.postgresql.org/docs/8.1/interactive/client-authentication.html#AUTH-PG-HBA-CONF>
-    access privilege configuration file\] pg\_hba.conf is set
-    appropriately. E.g.
+-   Ensure the [access privilege configuration
+    file](http://www.postgresql.org/docs/8.1/interactive/client-authentication.html#AUTH-PG-HBA-CONF)
+    pg\_hba.conf is set appropriately. E.g.
 
     -   {{{\# TYPE DATABASE USER CIDR-ADDRESS METHOD
 
