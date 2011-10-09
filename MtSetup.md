@@ -2,24 +2,42 @@
 
 This page is under construction. Please expand and correct if you can.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Instructions on how to set up an MT
+    system](#Instructions_on_how_to_set_up_an_MT_system)
+    1.  [Two ways to set up an MT
+        system](#Two_ways_to_set_up_an_MT_system)
+2.  [The Rephrasing method](#The_Rephrasing_method)
+    1.  [Requested files and settings](#Requested_files_and_settings)
+    2.  [Using the system](#Using_the_system)
+3.  [The Transfer Grammar method](#The_Transfer_Grammar_method)
+    1.  [Install LOGON and add your grammar(s) to the
+        repository](#Install_LOGON_and_add_your_grammar.28s.29_to_the_repository)
+    2.  [Creating CPU's](#Creating_CPU.27s)
+    3.  [Create lisp files for your grammars and the MT
+        system](#Create_lisp_files_for_your_grammars_and_the_MT_system)
+    4.  [Setting the \*translate-grid\*
+        values](#Setting_the_.2Atranslate-grid.2A_values)
+    5.  [Setting the VPM](#Setting_the_VPM)
+    6.  [Starting the MT system from
+        Emacs](#Starting_the_MT_system_from_Emacs)
 
 ## Two ways to set up an MT system
 
 There are two ways to set up an MT system. One way is to include the
 transfer component in the parsing grammar, using the rephrasing
 mechanism to generate sentences with another grammar. This method is
-used in [EmilyBender](EmilyBender)'s Grammar Matrix course
-(\[<http://courses.washington.edu/ling567/lab9.html> Lab 9\]), and
-requires only installation of the LKB system, and is thus relatively
-lightweight. The other method is to create a seperate transfer grammar
-using the \[wiki:[LogonTop](LogonTop) LOGON machinery\] to parse with
-one grammar, transfer with the transfer grammar (which is separate from
-the parsing grammar), and generate with a third grammar. This method is
-used by larger MT projects, like the \[<http://www.emmtee.net/> LOGON\]
-project and the \[wiki:[MtJaen](MtJaen) Jaen Japanese-English MT
-project\]. Instructions on how to set up translation systems with both
-methods are provided below.
+used in [EmilyBender](EmilyBender)'s Grammar Matrix course ([Lab
+9](http://courses.washington.edu/ling567/lab9.html)), and requires only
+installation of the LKB system, and is thus relatively lightweight. The
+other method is to create a seperate transfer grammar using the [LOGON
+machinery](LogonTop) to parse with one grammar, transfer with the
+transfer grammar (which is separate from the parsing grammar), and
+generate with a third grammar. This method is used by larger MT
+projects, like the [LOGON](http://www.emmtee.net/) project and the [Jaen
+Japanese-English MT project](MtJaen). Instructions on how to set up
+translation systems with both methods are provided below.
 
 # The Rephrasing method
 
@@ -29,10 +47,10 @@ sentence and generating from the transferred MRS.
 
 ## Requested files and settings
 
-\[wiki:[LogonTransfer](LogonTransfer) Transfer rules\] require two
-files: a type file for transfer rules (e.g. mtr.tdl), which is loaded
-together with the other type files, and a file with instances of
-transfer rules, e.g. acm.mtr. In the script file:
+[Transfer rules](LogonTransfer) require two files: a type file for
+transfer rules (e.g. mtr.tdl), which is loaded together with the other
+type files, and a file with instances of transfer rules, e.g. acm.mtr.
+In the script file:
 
     (mt:read-transfer-rules 
      (list
@@ -73,10 +91,9 @@ with the parsing grammar and press "Rephrase".
 # The Transfer Grammar method
 
 This section shows a procedure for setting up a full MT system that can
-do
-\[wiki:[LogonProcessing/BatchTranslation](LogonProcessing_BatchTranslation)
-Batch Translation\] and integrate [LogonModeling](LogonModeling), and
-where you can do interactive MT development.
+do [Batch Translation](LogonProcessing_BatchTranslation) and integrate
+[LogonModeling](LogonModeling), and where you can do interactive MT
+development.
 
 ## Install LOGON and add your grammar(s) to the repository
 
