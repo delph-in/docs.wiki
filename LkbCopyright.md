@@ -1,8 +1,8 @@
 # LKB Copyright and Licensing Conditions
 
 The full LKB system is distributed under an
-\[<http://www.opensource.org/> open-source\] license. The following
-licence applies to the LKB code. Grammars may have different copyright
+[open-source](http://www.opensource.org/) license. The following licence
+applies to the LKB code. Grammars may have different copyright
 conditions --- please see the individual files.
 
 Copyright (c) 1991--2004 John Carroll, Ann Copestake, Robert Malouf,
