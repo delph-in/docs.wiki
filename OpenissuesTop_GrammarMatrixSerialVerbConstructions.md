@@ -80,20 +80,18 @@ South and South-East Asian languages.
 ## Existing Literature
 
 Melanie Owens's forthcoming
-\[<http://www-linguistics.stanford.edu/semgroup/mowens.html>
-dissertation\] is a typological study of the semantics of SVCs.
+[dissertation](http://www-linguistics.stanford.edu/semgroup/mowens.html)
+is a typological study of the semantics of SVCs.
 
 Chikara Hashimoto's dissertation is an in-depth look at SVCs in
 Japanese, and includes the description of a computational implementation
-in \[wiki:[JacyTop](JacyTop) Jacy\].
+in [Jacy](JacyTop).
 
 -   *A Computational Treatment of V-V Compounds in Japanese.* Chikara
-    Hashimoto. \[<http://sils.shoin.ac.jp/grad> Kobe Shoin Graduate
-    School\] Ph.D thesis, 2004
-    (\[<http://www-lab25.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/thesis.pdf>
-    pdf\]
-    \[<http://www-lab25.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/thesis.ps>
-    ps\]).
+    Hashimoto. [Kobe Shoin Graduate
+    School](http://sils.shoin.ac.jp/grad) Ph.D thesis, 2004
+    ([pdf](http://www-lab25.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/thesis.pdf)
+    [ps](http://www-lab25.kuee.kyoto-u.ac.jp/member/hasimoto/mypapers/thesis.ps)).
 
 -   *A Computational Treatment of V-V Compounds in Japanese.* Chikara
     Hashimoto and Francis Bond. In Proceedings of the 12th International
