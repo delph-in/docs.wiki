@@ -1,8 +1,31 @@
 This page was adapted from [JacyGeneration](JacyGeneration) by
 [MichaelGoodman](MichaelGoodman), and therefore many of the examples are
-from the \[wiki:[JacyTop](JacyTop) JACY\] Grammar.
+from the [JACY](JacyTop) Grammar.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Overview](#Overview)
+2.  [Generating Semantically Empty Lexical Entries
+    (trigger.mtr)](#Generating_Semantically_Empty_Lexical_Entries_.28trigger.mtr.29)
+    1.  [How to list semantically empty lexical
+        entries](#How_to_list_semantically_empty_lexical_entries)
+    2.  [ToDo](#ToDo)
+3.  [Blocking Generation
+    (globals.lisp)](#Blocking_Generation_.28globals.lisp.29)
+4.  [Other Notes](#Other_Notes)
+    1.  [Make generation faster
+        (globals.lsp)](#Make_generation_faster_.28globals.lsp.29)
+    2.  [Fixup MRS (mrsglobals.lsp)](#Fixup_MRS_.28mrsglobals.lsp.29)
+    3.  [Reload generation rules without
+        reindexing](#Reload_generation_rules_without_reindexing)
+    4.  [MRS Semantic Equivalence
+        Check](#MRS_Semantic_Equivalence_Check)
+    5.  [Checking the Generator Index](#Checking_the_Generator_Index)
+5.  [Trouble Shooting](#Trouble_Shooting)
+    1.  [Morphology](#Morphology)
+    2.  [C-CONT](#C-CONT)
+    3.  [Loading and Activating a Generation
+        Model](#Loading_and_Activating_a_Generation_Model)
 
 # Overview
 
@@ -83,10 +106,10 @@ trigger them..
 # Blocking Generation (globals.lisp)
 
 You can block generation of non-empty predicate by putting it in the
-list \*duplicate-lex-ids\* in globals.lisp. \[wiki:[JacyTop](JacyTop)
-Jacy\] currently does this to block informal and variant forms for which
-we have no available filter. Note that this is a list of lex-ids, not
-predicate names.
+list \*duplicate-lex-ids\* in globals.lisp. [Jacy](JacyTop) currently
+does this to block informal and variant forms for which we have no
+available filter. Note that this is a list of lex-ids, not predicate
+names.
 
     (setf *duplicate-lex-ids*
       '(;; s-end1-decl-lex - emphatic sentence enders
