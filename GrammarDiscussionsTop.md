@@ -4,15 +4,14 @@
 
 Discussions about the analysis/implementation of related languages.
 
--   \[wiki:[RomanceTop](RomanceTop) Romance\]
+-   [Romance](RomanceTop)
 
--   \[wiki:[SlavicTop](SlavicTop) Slavic\]
+-   [Slavic](SlavicTop)
 
 ## Terminology
 
--   \[wiki:[HarmonyTop](HarmonyTop) Harmonization\]: Naming conventions
+-   [Harmonization](HarmonyTop): Naming conventions
 
 ## Experimental
 
--   \[wiki:[PhonologyTop](PhonologyTop) Phonology\]: Proposals for
-    phonological representation
+-   [Phonology](PhonologyTop): Proposals for phonological representation
