@@ -121,10 +121,10 @@ for aesthetic and technical reasons.
 
 Feature structures (including f-structures), should be typeset using the
 avm.sty package by Chris Manning; the package provides reasonably
-extensive \[<http://nlp.stanford.edu/~manning/tex/avm-doc.pdf> on-line
-documentation\]. By default, all \\avmoptions{} are disabled; thus, in
-case you wanted to use *active* or *centered* mode, say, you should
-place a command like
+extensive [on-line
+documentation](http://nlp.stanford.edu/~manning/tex/avm-doc.pdf). By
+default, all \\avmoptions{} are disabled; thus, in case you wanted to
+use *active* or *centered* mode, say, you should place a command like
 
       \avmoptions{active,centered}
 
@@ -149,32 +149,31 @@ For the construction of trees, there are several options, and your
 choice may vary according to parameters like the complexity of
 individual nodes and your requirements on fine-grained control over node
 placement, labeling of arcs, et al. Our default suggestion for tree
-drawing is the \[<http://www.ling.upenn.edu/advice/latex/qtree/> QTree\]
+drawing is the [QTree](http://www.ling.upenn.edu/advice/latex/qtree/)
 package, which strikes a good balance in ease of use and control
 options; QTree comes with good
-\[<http://www.ling.upenn.edu/advice/latex/qtree/qtreenotes.pdf>
-documentation\], including many examples. Note that QTree is an
-extension of the earlier
-\[<http://tug.ctan.org/cgi-bin/ctanPackageInformation.py?id=qobitree>
-[QobiTree](/QobiTree)\] package, and if you prefer the original
-(somewhat more verbose) syntax of QobiTree, that is available too.
+[documentation](http://www.ling.upenn.edu/advice/latex/qtree/qtreenotes.pdf),
+including many examples. Note that QTree is an extension of the earlier
+[QobiTree](http://tug.ctan.org/cgi-bin/ctanPackageInformation.py?id=qobitree)
+package, and if you prefer the original (somewhat more verbose) syntax
+of QobiTree, that is available too.
 
 A fairly traditional tree drawing package that we do *not* want to
 include is tree-dvips.sty by Emma Pease (of CSLI). Its main limitations
 are the relatively crude node placement and exclusive support for
 PostScript generation only. However, we provide two closely related
 packages, viz.
-\[<http://arts.anu.edu.au/linguistics/people/averyandrews/software/latex>
-[LingTrees](/LingTrees)\] by Avery Andrews and the allmighty
-\[<http://tug.org/PSTricks> PSTricks\] by Timothy van Zandt. Both
-packages include comprehensive documentation (available from the links
-above); in many respects, LingTrees is a front-end to PSTricks, aiming
-to make partially automate the generation of complex tree descriptions
-by virtue of a specialized description language and pre-processor script
-(named trees.py and included in our CVS tree). Furthermore, LingTrees
-provides a legacy layer of compatibility macros for the most common
-commands of tree-dvips.sty, so in some cases you might not even have to
-adapt existing tree code (much).
+[LingTrees](http://arts.anu.edu.au/linguistics/people/averyandrews/software/latex)
+by Avery Andrews and the allmighty [PSTricks](http://tug.org/PSTricks)
+by Timothy van Zandt. Both packages include comprehensive documentation
+(available from the links above); in many respects, LingTrees is a
+front-end to PSTricks, aiming to make partially automate the generation
+of complex tree descriptions by virtue of a specialized description
+language and pre-processor script (named trees.py and included in our
+CVS tree). Furthermore, LingTrees provides a legacy layer of
+compatibility macros for the most common commands of tree-dvips.sty, so
+in some cases you might not even have to adapt existing tree code
+(much).
 
 # MRS Expressions
 
@@ -233,10 +232,10 @@ labels in your chapter.
 
 For numbered linguistic examples and other in-text numbered and
 displayed material, we provide the fairly standard package
-\[<http://www.ctan.org/tex-archive/macros/latex/contrib/gb4e/gb4e-doc.pdf>
-gb4e\]. Among other things, it provides nested examples, flexible
-referencing to examples or sub-examples, and aligned glosses. For a
-simple example, including an in-text reference, consider the following
+[gb4e](http://www.ctan.org/tex-archive/macros/latex/contrib/gb4e/gb4e-doc.pdf).
+Among other things, it provides nested examples, flexible referencing to
+examples or sub-examples, and aligned glosses. For a simple example,
+including an in-text reference, consider the following
 
       Examples \refx{ex:erg:bridge} and \refx{ex:erg:shelter} below are taken from
       the development corpus.
@@ -264,12 +263,12 @@ extensions to the gb4e package.
 # Bibliographic References
 
 For all citations and bibliographic references, we will use the BibTeX
-facilities, specifically, the
-\[<http://www.dante.de/CTAN//biblio/bibtex/contrib/apacite/apacite.pdf>
-APA citation style\]. Please consult the files logon.bib and master.bib
-(in the top-level submission/ directory of the book source tree) for
-existing entries and inspiration in creating new entries. Specifically,
-please obey the following format in creating citation keys:
+facilities, specifically, the [APA citation
+style](http://www.dante.de/CTAN//biblio/bibtex/contrib/apacite/apacite.pdf).
+Please consult the files logon.bib and master.bib (in the top-level
+submission/ directory of the book source tree) for existing entries and
+inspiration in creating new entries. Specifically, please obey the
+following format in creating citation keys:
 
 -   for references with a single author, use the last name suffixed with
     the last two
