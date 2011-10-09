@@ -7,9 +7,9 @@
 | Authors                     | Melanie Siegel, Emily Bender, Francis Bond and Chikara Hashimoto |
 | Start date                  | 1997                                                             |
 | Person-years to date        | 10(?)                                                            |
-| Source available (link)     | \[<http://www.delph-in.net/jacy>\]                               |
-| Documentation: publications | \[<http://www.delph-in.net/jacy>\]                               |
-| Documentation online (link) | \[<http://www.delph-in.net/jacy>\]                               |
+| Source available (link)     | <http://www.delph-in.net/jacy>                                   |
+| Documentation: publications | <http://www.delph-in.net/jacy>                                   |
+| Documentation online (link) | <http://www.delph-in.net/jacy>                                   |
 | Online demo (link)          | ---                                                              |
 | License                     | Other (MIT like)                                                 |
 | Version                     | 2005-12-21 (downloadable)                                        |
@@ -25,24 +25,24 @@
 | Lines of TDL (excl lexicon)      | 14,221 |
 | Lines of comments (excl lexicon) |  4,751 |
 
-|                            |                                                                                              |
-|----------------------------|:---------------------------------------------------------------------------------------------|
-| External morphology        | Yes                                                                                          |
-| Preprocessor               | No                                                                                           |
-| Lexical database           | Yes (sometimes)                                                                              |
-| Unknown word mechanism     | Yes                                                                                          |
-| Idioms                     | Yes (in development branch)                                                                  |
-|                            |                                                                                              |
-| Test suites                | Location                                                                                     |
-| \- name:domain (items)     | mrs:semantics (133) vanilla:phenomena (120) kinou:je-mt-phenomena (3715)                     |
-| Treebanks                  | mrs and vanilla with grammar (to be released)                                                |
-|                            | Hinoki: Dictionary Definitions and Example Sentences, Newspapers (90,000+: not released)     |
-| Parse-ranking model        | Yes                                                                                          |
-| Generation (trigger rules) | Yes                                                                                          |
-| Realization-ranking model  | No                                                                                           |
-| Paraphrasing rules         | Yes (one rule)                                                                               |
-| SEM-I                      | No                                                                                           |
-| Application(s)             | Text, Dictionary definitions                                                                 |
-| Processing engines         | \[wiki:[LkbTop](LkbTop) LKB\], \[wiki:[PetTop](PetTop) PET\], \[wiki:[HogTop](/HogTop) HoG\] |
-| Operating systems          | Linux                                                                                        |
-| Notes                      |                                                                                              |
+|                            |                                                                                          |
+|----------------------------|:-----------------------------------------------------------------------------------------|
+| External morphology        | Yes                                                                                      |
+| Preprocessor               | No                                                                                       |
+| Lexical database           | Yes (sometimes)                                                                          |
+| Unknown word mechanism     | Yes                                                                                      |
+| Idioms                     | Yes (in development branch)                                                              |
+|                            |                                                                                          |
+| Test suites                | Location                                                                                 |
+| \- name:domain (items)     | mrs:semantics (133) vanilla:phenomena (120) kinou:je-mt-phenomena (3715)                 |
+| Treebanks                  | mrs and vanilla with grammar (to be released)                                            |
+|                            | Hinoki: Dictionary Definitions and Example Sentences, Newspapers (90,000+: not released) |
+| Parse-ranking model        | Yes                                                                                      |
+| Generation (trigger rules) | Yes                                                                                      |
+| Realization-ranking model  | No                                                                                       |
+| Paraphrasing rules         | Yes (one rule)                                                                           |
+| SEM-I                      | No                                                                                       |
+| Application(s)             | Text, Dictionary definitions                                                             |
+| Processing engines         | [LKB](LkbTop), [PET](PetTop), [HoG](/HogTop)                                             |
+| Operating systems          | Linux                                                                                    |
+| Notes                      |                                                                                          |
