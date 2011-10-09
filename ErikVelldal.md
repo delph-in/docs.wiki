@@ -3,8 +3,7 @@
 Associate professor at the University of Oslo. Working on the LOGON
 project.
 
-Email: [MailTo(erik AT SPAMFREE velldal DOT
-net)](/MailTo%28erik%20AT%20SPAMFREE%20velldal%20DOT%20net%29)
+Email: &lt;erik AT SPAMFREE velldal DOT net&gt;
 
 Personal homepage: <http://www.velldal.net/erik/>
 
