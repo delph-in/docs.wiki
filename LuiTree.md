@@ -5,13 +5,13 @@ generation request. When a parse is performed, LUI displays a summary
 containing one tree per reading assigned by the grammar. The summary
 view looks like this:
 
--   <http://www.delph-in.net/lui/trees.png>
+-   <img src="http://www.delph-in.net/lui/trees.png" title="http://www.delph-in.net/lui/trees.png" class="external_image" alt="http://www.delph-in.net/lui/trees.png" />
 
 Depending on personal preferences, the summary view of the trees may be
 too small for intensive work. Clicking on a tree's background pulls that
 tree out into its own window, and enlarges it:
 
--   <http://www.delph-in.net/lui/tree.png>
+-   <img src="http://www.delph-in.net/lui/tree.png" title="http://www.delph-in.net/lui/tree.png" class="external_image" alt="http://www.delph-in.net/lui/tree.png" />
 
 Nodes in trees highlight when the user mouses over them, indicating that
 the mouse buttons are active. The nodes in the summary and detail views
