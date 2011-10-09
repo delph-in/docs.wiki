@@ -6,8 +6,7 @@ the parse tree.
 ## Getting and running the tool
 
 You may download the tool
-\[<http://nlx-server.di.fc.ul.pt/~jsilva/lkb2standard_release.tar.gz>
-here\].
+[here](http://nlx-server.di.fc.ul.pt/~jsilva/lkb2standard_release.tar.gz).
 
 The following libraries are required:
 
@@ -17,11 +16,11 @@ in the download.
 
 tregex  
 For searching/manipulating trees. You may find it
-\[<http://nlp.stanford.edu/software/tregex.shtml> here\].
+[here](http://nlp.stanford.edu/software/tregex.shtml).
 
 jargs  
-Command line handling. You may find it \[<http://jargs.sourceforge.net>
-here\].
+Command line handling. You may find it
+[here](http://jargs.sourceforge.net).
 
 To run the tool, use the following command line:
 
@@ -110,24 +109,24 @@ If you need to reference this work, please use the following citation:
 
 -   Branco, António, Francisco Costa, João Silva, Sara Silveira, Sérgio
     Castro, Mariana Avelãs, Clara Pinto and João Graça, 2010,
-    \[<http://www.di.fc.ul.pt/~ahb/Brancoetal2010.pdf> Developing a Deep
-    Linguistic Databank Supporting a Collection of Treebanks: the CINTIL
-    [DeepGramBank](/DeepGramBank)\], In Proceedings of LREC 2010 - The
-    7th International Conference on Language Resources and Evaluation.
-    La Valleta, Malta, May 19-21, 2010.
+    [Developing a Deep Linguistic Databank Supporting a Collection of
+    Treebanks: the CINTIL
+    DeepGramBank](http://www.di.fc.ul.pt/~ahb/Brancoetal2010.pdf), In
+    Proceedings of LREC 2010 - The 7th International Conference on
+    Language Resources and Evaluation. La Valleta, Malta, May
+    19-21, 2010.
 
 To check the design options of such constituency view, you may find
 useful the following handbook:
 
 -   Branco, António, Sérgio Castro, João Silva and Francisco Costa,
-    2011, \[<http://hdl.handle.net/10455/6746> CINTIL
-    [TreeBank](/TreeBank) Handbook: Design options for the
-    representation of syntactic constituency\]. Department of
+    2011, [CINTIL TreeBank Handbook: Design options for the
+    representation of syntactic
+    constituency](http://hdl.handle.net/10455/6746). Department of
     Informatics, University of Lisbon, Technical Reports series, nb.
     di-fcul-tp-11-02.
 
 To see examples of constituency representation extracted with this tool
 and how a treebank extracted with its help looks like, you may want to
 check the online search service over our CINTIL-Treebank, which is found
-\[<http://lxcenter.di.fc.ul.pt/services/en/LXServicesSearcher.html>
-here\].
+[here](http://lxcenter.di.fc.ul.pt/services/en/LXServicesSearcher.html).
