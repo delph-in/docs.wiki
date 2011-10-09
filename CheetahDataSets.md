@@ -23,5 +23,4 @@
 that), but the treebank can be sent if the other side claims to have
 signed the license (which is just an electronic OK button). It can be
 done
-\[<http://www.ims.uni-stuttgart.de/projekte/TIGER/TIGERCorpus/license/>
-here\]
+[here](http://www.ims.uni-stuttgart.de/projekte/TIGER/TIGERCorpus/license/)
