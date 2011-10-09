@@ -3,7 +3,7 @@
 A project to develop a system for processing DELPH-IN style TDL grammars
 within the .NET and Mono runtime environments.
 
-*\[<http://www.compling.uw.edu/> UW CLMA\] thesis work of
+*[UW CLMA](http://www.compling.uw.edu/) thesis work of
 [GlennSlayden](GlennSlayden), supervised by [EmilyBender](EmilyBender)*
 
 ## Abstract
@@ -29,15 +29,15 @@ fine-grained concurrency.
 
 ## Project Status
 
-As of April 2011, the system is able to run the
-\[<http://www.delph-in.net/erg/> English Resource Grammar\] (Flickinger
-et al. 2000) and exactly duplicate all PET derivations for the
-Redwoods/Hike corpus. The system's regression test suite also includes
-smaller grammars such as the Thai matrix grammar. Having completed this
-correctness milestone, some performance work has been undertaken, and
-this has enabled the system to complete the Hike task with a throughput
-of 11,670 unifications per second, compared to the LKB at 6,705
-unif./sec. and PET at 53,283 unif./sec.
+As of April 2011, the system is able to run the [English Resource
+Grammar](http://www.delph-in.net/erg/) (Flickinger et al. 2000) and
+exactly duplicate all PET derivations for the Redwoods/Hike corpus. The
+system's regression test suite also includes smaller grammars such as
+the Thai matrix grammar. Having completed this correctness milestone,
+some performance work has been undertaken, and this has enabled the
+system to complete the Hike task with a throughput of 11,670
+unifications per second, compared to the LKB at 6,705 unif./sec. and PET
+at 53,283 unif./sec.
 
 Recent results pointed out limitations in the original 'feature-centric'
 idea (described below) and the system now uses a hybrid form of hashed
@@ -192,7 +192,7 @@ Initial work with this model--belabored by extreme care in the
 considered application of C\# value types--has shown great promise for
 adequate performance in linguistic applications.
 
-\[<http://www.computational-semantics.com/webshare/20110214.png>\]
+<http://www.computational-semantics.com/webshare/20110214.png>
 
 ## References
 
@@ -253,8 +253,8 @@ David A. Wroblewski. 1987. Nondestructive graph unification. In
 
 ## Past Images
 
-\[<http://www.computational-semantics.com/webshare/20110131.png>\]
+<http://www.computational-semantics.com/webshare/20110131.png>
 
-\[<http://www.computational-semantics.com/webshare/20101019.png>\]
+<http://www.computational-semantics.com/webshare/20101019.png>
 
-\[<http://www.computational-semantics.com/webshare/20100918.png>\]
+<http://www.computational-semantics.com/webshare/20100918.png>
