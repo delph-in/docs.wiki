@@ -10,9 +10,8 @@ The following pages are about the development of MoinMoin:
     discussion about translating MoinMoin
 
 -   [MoinMoinBugs](http://moinmoin.wikiwikiweb.de/MoinMoinBugs "MoinMoin") -
-    bugs in the software (see also
-    \[<http://sourceforge.net/tracker/?group_id=8482&atid=108482> The
-    Sourceforge Bug Tracker\])
+    bugs in the software (see also [The Sourceforge Bug
+    Tracker](http://sourceforge.net/tracker/?group_id=8482&atid=108482))
 
 -   [MoinMoinDiscussion](http://moinmoin.wikiwikiweb.de/MoinMoinDiscussion "MoinMoin") -
     discussion about new features
@@ -68,16 +67,14 @@ Other pages about MoinMoin:
 
 External links:
 
--   \[<http://sourceforge.net/projects/moin/>
-    [SourceForge](/SourceForge) Project Info\]
+-   [SourceForge Project Info](http://sourceforge.net/projects/moin/)
 
--   \[<http://moin.sourceforge.net/> Project Homepage\]
+-   [Project Homepage](http://moin.sourceforge.net/)
 
--   \[<http://freshmeat.net/projects/moin> [FreshMeat](/FreshMeat)
-    Entry\]
+-   [FreshMeat Entry](http://freshmeat.net/projects/moin)
 
--   \[<http://www.oreillynet.com/pub/a/python/2000/11/29/pythonnews.html>
-    [PythonNews](/PythonNews) article on wikis\]
+-   [PythonNews article on
+    wikis](http://www.oreillynet.com/pub/a/python/2000/11/29/pythonnews.html)
 
 Connect to [IRC](http://www.foldoc.org/foldoc/foldoc.cgi?IRC "Foldoc")
 for meeting the author and other MoinMoin users and developers:
@@ -86,9 +83,9 @@ for meeting the author and other MoinMoin users and developers:
     [FreeNode](http://moinmoin.wikiwikiweb.de/FreeNode "MoinMoin")
     server irc.freenode.net
 
--   see also \[<http://freenode.net/> freenode home page\] and esp.
-    \[<http://freenode.net/irc_servers.shtml> freenode IRC servers\] for
+-   see also [freenode home page](http://freenode.net/) and esp.
+    [freenode IRC servers](http://freenode.net/irc_servers.shtml) for
     more information
 
-<http://www.opensource.org/trademarks/opensource/web/opensource-110x95.png>
-[BR](/BR)\[<http://www.opensource.org/docs/definition.php> Open Source\]
+<img src="http://www.opensource.org/trademarks/opensource/web/opensource-110x95.png" title="http://www.opensource.org/trademarks/opensource/web/opensource-110x95.png" class="external_image" alt="http://www.opensource.org/trademarks/opensource/web/opensource-110x95.png" />  
+[Open Source](http://www.opensource.org/docs/definition.php)
