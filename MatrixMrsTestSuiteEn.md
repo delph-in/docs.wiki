@@ -1,6 +1,5 @@
-This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-Suite\] for the \[<http://www.delph-in.net/erg/> English Resource
-Grammar\].
+This is the [MRS Test Suite](MatrixMrsTestSuite) for the [English
+Resource Grammar](http://www.delph-in.net/erg/).
 
 ## English MRS Test Suite
 
@@ -11,113 +10,113 @@ the spaces between words. *
 
 Note: test set annotated with Norwegian translations.
 
-|                                                                     |                                               |                |
-|---------------------------------------------------------------------|-----------------------------------------------|----------------|
-| **No.**                                                             | **Sentence**                                  | **Phenomenon** |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/11.html> 11\]     | It rained.                                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/21.html> 21\]     | Abrams barked.                                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/31.html> 31\]     | The window opened.                            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/41.html> 41\]     | Abrams chased Browne.                         |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/51.html> 51\]     | Abrams handed Browne the cigarette.           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/61.html> 61\]     | Abrams handed the cigarette to Browne.        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/71.html> 71\]     | Abrams bet Browne a cigarette that it rained. |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/81.html> 81\]     | Abrams knew that it rained.                   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/91.html> 91\]     | Abrams intended to bark.                      |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/101.html> 101\]   | Abrams intended Browne to bark.               |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/111.html> 111\]   | Every cat barked.                             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/121.html> 121\]   | Every cat chased some dog.                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/131.html> 131\]   | My cat barked.                                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/141.html> 141\]   | It barked.                                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/151.html> 151\]   | The cat chased it.                            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/161.html> 161\]   | The cat chased itself.                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/171.html> 171\]   | The cat chased one.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/181.html> 181\]   | Mine barked.                                  |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/191.html> 191\]   | That opened.                                  |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/201.html> 201\]   | Cats bark.                                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/211.html> 211\]   | Tobacco arrived.                              |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/221.html> 221\]   | Some bark.                                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/231.html> 231\]   | Some of the cats bark.                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/241.html> 241\]   | No cat barked.                                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/251.html> 251\]   | Did the dog bark?                             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/261.html> 261\]   | Which dog barked?                             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/271.html> 271\]   | Whose dog barked?                             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/281.html> 281\]   | Chase Browne!                                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/291.html> 291\]   | Abrams wondered which dog barked.             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/301.html> 301\]   | Abrams wondered whether Browne barked.        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/311.html> 311\]   | The dog that Browne chased barked.            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/321.html> 321\]   | The dog to chase is barking.                  |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/331.html> 331\]   | The dog was chased by Browne.                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/341.html> 341\]   | The dog chased by Browne barked.              |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/351.html> 351\]   | The dog is barking.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/361.html> 361\]   | The dog has barked.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/371.html> 371\]   | The dog has been barking.                     |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/381.html> 381\]   | The dog had been barking.                     |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/391.html> 391\]   | The dog will bark.                            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/401.html> 401\]   | The dog is going to bark.                     |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/411.html> 411\]   | The dog could bark.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/421.html> 421\]   | The dog couldn't bark.                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/431.html> 431\]   | The old dog barked.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/441.html> 441\]   | The dog barked softly.                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/451.html> 451\]   | The dog probably barked.                      |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/461.html> 461\]   | The dog barked in the garden.                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/471.html> 471\]   | The dog barks now.                            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/481.html> 481\]   | The garden dog barked.                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/491.html> 491\]   | The tobacco garden dog barked.                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/501.html> 501\]   | The cat is old.                               |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/511.html> 511\]   | The cat is in the garden.                     |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/521.html> 521\]   | The barking dog chased Browne.                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/531.html> 531\]   | Chased dogs bark.                             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/541.html> 541\]   | Chasing the cat is old.                       |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/551.html> 551\]   | That the cat chases Browne is old.            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/561.html> 561\]   | Dogs chase whatever barks.                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/571.html> 571\]   | The dog barked every day.                     |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/581.html> 581\]   | When did the dog bark?                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/591.html> 591\]   | Three of the dogs bark.                       |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/601.html> 601\]   | Three bark.                                   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/611.html> 611\]   | Browne's dog barks.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/621.html> 621\]   | Browne's barks.                               |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/631.html> 631\]   | Twenty three dogs bark.                       |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/641.html> 641\]   | Two hundred twenty dogs bark.                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/651.html> 651\]   | Abrams arrived by car.                        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/661.html> 661\]   | Abrams kept barking.                          |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/671.html> 671\]   | Browne squeezed the cat in.                   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/681.html> 681\]   | Browne squeezed in the cat.                   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/691.html> 691\]   | The picture of Abrams arrived.                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/701.html> 701\]   | Abrams wiped the table clean.                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/711.html> 711\]   | Abrams put Browne in the garden.              |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/721.html> 721\]   | The dog will bark if Browne arrives.          |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/731.html> 731\]   | Abrams and Browne arrived.                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/741.html> 741\]   | Abrams, Browne, and the dog arrived.          |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/751.html> 751\]   | The dog arrived and barked.                   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/761.html> 761\]   | The dog arrived and Browne barked.            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/771.html> 771\]   | The dog barked, didn't it?                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/781.html> 781\]   | It is obvious that the dog barked.            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/791.html> 791\]   | Abrams promised Browne to bark.               |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/801.html> 801\]   | Abrams seems to bark.                         |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/811.html> 811\]   | Abrams believes Browne to be barking.         |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/821.html> 821\]   | It bothered Abrams that Browne barked.        |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/831.html> 831\]   | It took Abrams ten minutes to arrive.         |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/841.html> 841\]   | Abrams left it to Browne to bark.             |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/851.html> 851\]   | Abrams strikes Browne as old.                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/861.html> 861\]   | Browne considers Abrams old.                  |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/871.html> 871\]   | Abrams liked the idea that Browne could bark. |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/881.html> 881\]   | Abrams barked from ten to three.              |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/891.html> 891\]   | Abrams was very old.                          |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/901.html> 901\]   | Nearly every dog barked.                      |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/911.html> 911\]   | Abrams barked very softly.                    |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/921.html> 921\]   | Browne's chasing of cats bothered Abrams.     |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/931.html> 931\]   | It bothered Browne that Abrams chased cats.   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/941.html> 941\]   | June third arrived.                           |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/951.html> 951\]   | Abrams arrived at three twenty.               |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/961.html> 961\]   | Browne arrived on Tuesday morning.            |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/971.html> 971\]   | The cats found a way to bark.                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/981.html> 981\]   | The happier dog chased Browne.                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/991.html> 991\]   | There were cats in the garden.                |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1001.html> 1001\] | That dog chased Browne.                       |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1011.html> 1011\] | Somebody chased Abrams.                       |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1021.html> 1021\] | How happy was Abrams?                         |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1031.html> 1031\] | The number five bothers Browne.               |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1041.html> 1041\] | Abrams could.                                 |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1051.html> 1051\] | Browne tried to.                              |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1061.html> 1061\] | Don't bark!                                   |                |
-| \[<http://cypriot.stanford.edu/~bond/mrs-en060524/1071.html> 1071\] | The dog arrived barking.                      |                |
+|                                                                  |                                               |                |
+|------------------------------------------------------------------|-----------------------------------------------|----------------|
+| **No.**                                                          | **Sentence**                                  | **Phenomenon** |
+| [11](http://cypriot.stanford.edu/~bond/mrs-en060524/11.html)     | It rained.                                    |                |
+| [21](http://cypriot.stanford.edu/~bond/mrs-en060524/21.html)     | Abrams barked.                                |                |
+| [31](http://cypriot.stanford.edu/~bond/mrs-en060524/31.html)     | The window opened.                            |                |
+| [41](http://cypriot.stanford.edu/~bond/mrs-en060524/41.html)     | Abrams chased Browne.                         |                |
+| [51](http://cypriot.stanford.edu/~bond/mrs-en060524/51.html)     | Abrams handed Browne the cigarette.           |                |
+| [61](http://cypriot.stanford.edu/~bond/mrs-en060524/61.html)     | Abrams handed the cigarette to Browne.        |                |
+| [71](http://cypriot.stanford.edu/~bond/mrs-en060524/71.html)     | Abrams bet Browne a cigarette that it rained. |                |
+| [81](http://cypriot.stanford.edu/~bond/mrs-en060524/81.html)     | Abrams knew that it rained.                   |                |
+| [91](http://cypriot.stanford.edu/~bond/mrs-en060524/91.html)     | Abrams intended to bark.                      |                |
+| [101](http://cypriot.stanford.edu/~bond/mrs-en060524/101.html)   | Abrams intended Browne to bark.               |                |
+| [111](http://cypriot.stanford.edu/~bond/mrs-en060524/111.html)   | Every cat barked.                             |                |
+| [121](http://cypriot.stanford.edu/~bond/mrs-en060524/121.html)   | Every cat chased some dog.                    |                |
+| [131](http://cypriot.stanford.edu/~bond/mrs-en060524/131.html)   | My cat barked.                                |                |
+| [141](http://cypriot.stanford.edu/~bond/mrs-en060524/141.html)   | It barked.                                    |                |
+| [151](http://cypriot.stanford.edu/~bond/mrs-en060524/151.html)   | The cat chased it.                            |                |
+| [161](http://cypriot.stanford.edu/~bond/mrs-en060524/161.html)   | The cat chased itself.                        |                |
+| [171](http://cypriot.stanford.edu/~bond/mrs-en060524/171.html)   | The cat chased one.                           |                |
+| [181](http://cypriot.stanford.edu/~bond/mrs-en060524/181.html)   | Mine barked.                                  |                |
+| [191](http://cypriot.stanford.edu/~bond/mrs-en060524/191.html)   | That opened.                                  |                |
+| [201](http://cypriot.stanford.edu/~bond/mrs-en060524/201.html)   | Cats bark.                                    |                |
+| [211](http://cypriot.stanford.edu/~bond/mrs-en060524/211.html)   | Tobacco arrived.                              |                |
+| [221](http://cypriot.stanford.edu/~bond/mrs-en060524/221.html)   | Some bark.                                    |                |
+| [231](http://cypriot.stanford.edu/~bond/mrs-en060524/231.html)   | Some of the cats bark.                        |                |
+| [241](http://cypriot.stanford.edu/~bond/mrs-en060524/241.html)   | No cat barked.                                |                |
+| [251](http://cypriot.stanford.edu/~bond/mrs-en060524/251.html)   | Did the dog bark?                             |                |
+| [261](http://cypriot.stanford.edu/~bond/mrs-en060524/261.html)   | Which dog barked?                             |                |
+| [271](http://cypriot.stanford.edu/~bond/mrs-en060524/271.html)   | Whose dog barked?                             |                |
+| [281](http://cypriot.stanford.edu/~bond/mrs-en060524/281.html)   | Chase Browne!                                 |                |
+| [291](http://cypriot.stanford.edu/~bond/mrs-en060524/291.html)   | Abrams wondered which dog barked.             |                |
+| [301](http://cypriot.stanford.edu/~bond/mrs-en060524/301.html)   | Abrams wondered whether Browne barked.        |                |
+| [311](http://cypriot.stanford.edu/~bond/mrs-en060524/311.html)   | The dog that Browne chased barked.            |                |
+| [321](http://cypriot.stanford.edu/~bond/mrs-en060524/321.html)   | The dog to chase is barking.                  |                |
+| [331](http://cypriot.stanford.edu/~bond/mrs-en060524/331.html)   | The dog was chased by Browne.                 |                |
+| [341](http://cypriot.stanford.edu/~bond/mrs-en060524/341.html)   | The dog chased by Browne barked.              |                |
+| [351](http://cypriot.stanford.edu/~bond/mrs-en060524/351.html)   | The dog is barking.                           |                |
+| [361](http://cypriot.stanford.edu/~bond/mrs-en060524/361.html)   | The dog has barked.                           |                |
+| [371](http://cypriot.stanford.edu/~bond/mrs-en060524/371.html)   | The dog has been barking.                     |                |
+| [381](http://cypriot.stanford.edu/~bond/mrs-en060524/381.html)   | The dog had been barking.                     |                |
+| [391](http://cypriot.stanford.edu/~bond/mrs-en060524/391.html)   | The dog will bark.                            |                |
+| [401](http://cypriot.stanford.edu/~bond/mrs-en060524/401.html)   | The dog is going to bark.                     |                |
+| [411](http://cypriot.stanford.edu/~bond/mrs-en060524/411.html)   | The dog could bark.                           |                |
+| [421](http://cypriot.stanford.edu/~bond/mrs-en060524/421.html)   | The dog couldn't bark.                        |                |
+| [431](http://cypriot.stanford.edu/~bond/mrs-en060524/431.html)   | The old dog barked.                           |                |
+| [441](http://cypriot.stanford.edu/~bond/mrs-en060524/441.html)   | The dog barked softly.                        |                |
+| [451](http://cypriot.stanford.edu/~bond/mrs-en060524/451.html)   | The dog probably barked.                      |                |
+| [461](http://cypriot.stanford.edu/~bond/mrs-en060524/461.html)   | The dog barked in the garden.                 |                |
+| [471](http://cypriot.stanford.edu/~bond/mrs-en060524/471.html)   | The dog barks now.                            |                |
+| [481](http://cypriot.stanford.edu/~bond/mrs-en060524/481.html)   | The garden dog barked.                        |                |
+| [491](http://cypriot.stanford.edu/~bond/mrs-en060524/491.html)   | The tobacco garden dog barked.                |                |
+| [501](http://cypriot.stanford.edu/~bond/mrs-en060524/501.html)   | The cat is old.                               |                |
+| [511](http://cypriot.stanford.edu/~bond/mrs-en060524/511.html)   | The cat is in the garden.                     |                |
+| [521](http://cypriot.stanford.edu/~bond/mrs-en060524/521.html)   | The barking dog chased Browne.                |                |
+| [531](http://cypriot.stanford.edu/~bond/mrs-en060524/531.html)   | Chased dogs bark.                             |                |
+| [541](http://cypriot.stanford.edu/~bond/mrs-en060524/541.html)   | Chasing the cat is old.                       |                |
+| [551](http://cypriot.stanford.edu/~bond/mrs-en060524/551.html)   | That the cat chases Browne is old.            |                |
+| [561](http://cypriot.stanford.edu/~bond/mrs-en060524/561.html)   | Dogs chase whatever barks.                    |                |
+| [571](http://cypriot.stanford.edu/~bond/mrs-en060524/571.html)   | The dog barked every day.                     |                |
+| [581](http://cypriot.stanford.edu/~bond/mrs-en060524/581.html)   | When did the dog bark?                        |                |
+| [591](http://cypriot.stanford.edu/~bond/mrs-en060524/591.html)   | Three of the dogs bark.                       |                |
+| [601](http://cypriot.stanford.edu/~bond/mrs-en060524/601.html)   | Three bark.                                   |                |
+| [611](http://cypriot.stanford.edu/~bond/mrs-en060524/611.html)   | Browne's dog barks.                           |                |
+| [621](http://cypriot.stanford.edu/~bond/mrs-en060524/621.html)   | Browne's barks.                               |                |
+| [631](http://cypriot.stanford.edu/~bond/mrs-en060524/631.html)   | Twenty three dogs bark.                       |                |
+| [641](http://cypriot.stanford.edu/~bond/mrs-en060524/641.html)   | Two hundred twenty dogs bark.                 |                |
+| [651](http://cypriot.stanford.edu/~bond/mrs-en060524/651.html)   | Abrams arrived by car.                        |                |
+| [661](http://cypriot.stanford.edu/~bond/mrs-en060524/661.html)   | Abrams kept barking.                          |                |
+| [671](http://cypriot.stanford.edu/~bond/mrs-en060524/671.html)   | Browne squeezed the cat in.                   |                |
+| [681](http://cypriot.stanford.edu/~bond/mrs-en060524/681.html)   | Browne squeezed in the cat.                   |                |
+| [691](http://cypriot.stanford.edu/~bond/mrs-en060524/691.html)   | The picture of Abrams arrived.                |                |
+| [701](http://cypriot.stanford.edu/~bond/mrs-en060524/701.html)   | Abrams wiped the table clean.                 |                |
+| [711](http://cypriot.stanford.edu/~bond/mrs-en060524/711.html)   | Abrams put Browne in the garden.              |                |
+| [721](http://cypriot.stanford.edu/~bond/mrs-en060524/721.html)   | The dog will bark if Browne arrives.          |                |
+| [731](http://cypriot.stanford.edu/~bond/mrs-en060524/731.html)   | Abrams and Browne arrived.                    |                |
+| [741](http://cypriot.stanford.edu/~bond/mrs-en060524/741.html)   | Abrams, Browne, and the dog arrived.          |                |
+| [751](http://cypriot.stanford.edu/~bond/mrs-en060524/751.html)   | The dog arrived and barked.                   |                |
+| [761](http://cypriot.stanford.edu/~bond/mrs-en060524/761.html)   | The dog arrived and Browne barked.            |                |
+| [771](http://cypriot.stanford.edu/~bond/mrs-en060524/771.html)   | The dog barked, didn't it?                    |                |
+| [781](http://cypriot.stanford.edu/~bond/mrs-en060524/781.html)   | It is obvious that the dog barked.            |                |
+| [791](http://cypriot.stanford.edu/~bond/mrs-en060524/791.html)   | Abrams promised Browne to bark.               |                |
+| [801](http://cypriot.stanford.edu/~bond/mrs-en060524/801.html)   | Abrams seems to bark.                         |                |
+| [811](http://cypriot.stanford.edu/~bond/mrs-en060524/811.html)   | Abrams believes Browne to be barking.         |                |
+| [821](http://cypriot.stanford.edu/~bond/mrs-en060524/821.html)   | It bothered Abrams that Browne barked.        |                |
+| [831](http://cypriot.stanford.edu/~bond/mrs-en060524/831.html)   | It took Abrams ten minutes to arrive.         |                |
+| [841](http://cypriot.stanford.edu/~bond/mrs-en060524/841.html)   | Abrams left it to Browne to bark.             |                |
+| [851](http://cypriot.stanford.edu/~bond/mrs-en060524/851.html)   | Abrams strikes Browne as old.                 |                |
+| [861](http://cypriot.stanford.edu/~bond/mrs-en060524/861.html)   | Browne considers Abrams old.                  |                |
+| [871](http://cypriot.stanford.edu/~bond/mrs-en060524/871.html)   | Abrams liked the idea that Browne could bark. |                |
+| [881](http://cypriot.stanford.edu/~bond/mrs-en060524/881.html)   | Abrams barked from ten to three.              |                |
+| [891](http://cypriot.stanford.edu/~bond/mrs-en060524/891.html)   | Abrams was very old.                          |                |
+| [901](http://cypriot.stanford.edu/~bond/mrs-en060524/901.html)   | Nearly every dog barked.                      |                |
+| [911](http://cypriot.stanford.edu/~bond/mrs-en060524/911.html)   | Abrams barked very softly.                    |                |
+| [921](http://cypriot.stanford.edu/~bond/mrs-en060524/921.html)   | Browne's chasing of cats bothered Abrams.     |                |
+| [931](http://cypriot.stanford.edu/~bond/mrs-en060524/931.html)   | It bothered Browne that Abrams chased cats.   |                |
+| [941](http://cypriot.stanford.edu/~bond/mrs-en060524/941.html)   | June third arrived.                           |                |
+| [951](http://cypriot.stanford.edu/~bond/mrs-en060524/951.html)   | Abrams arrived at three twenty.               |                |
+| [961](http://cypriot.stanford.edu/~bond/mrs-en060524/961.html)   | Browne arrived on Tuesday morning.            |                |
+| [971](http://cypriot.stanford.edu/~bond/mrs-en060524/971.html)   | The cats found a way to bark.                 |                |
+| [981](http://cypriot.stanford.edu/~bond/mrs-en060524/981.html)   | The happier dog chased Browne.                |                |
+| [991](http://cypriot.stanford.edu/~bond/mrs-en060524/991.html)   | There were cats in the garden.                |                |
+| [1001](http://cypriot.stanford.edu/~bond/mrs-en060524/1001.html) | That dog chased Browne.                       |                |
+| [1011](http://cypriot.stanford.edu/~bond/mrs-en060524/1011.html) | Somebody chased Abrams.                       |                |
+| [1021](http://cypriot.stanford.edu/~bond/mrs-en060524/1021.html) | How happy was Abrams?                         |                |
+| [1031](http://cypriot.stanford.edu/~bond/mrs-en060524/1031.html) | The number five bothers Browne.               |                |
+| [1041](http://cypriot.stanford.edu/~bond/mrs-en060524/1041.html) | Abrams could.                                 |                |
+| [1051](http://cypriot.stanford.edu/~bond/mrs-en060524/1051.html) | Browne tried to.                              |                |
+| [1061](http://cypriot.stanford.edu/~bond/mrs-en060524/1061.html) | Don't bark!                                   |                |
+| [1071](http://cypriot.stanford.edu/~bond/mrs-en060524/1071.html) | The dog arrived barking.                      |                |
