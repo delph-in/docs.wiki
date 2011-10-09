@@ -4,9 +4,10 @@ This document describes how to perform batch generation within LOGON. In
 extension of this it also describes how to produce a *generation
 treebank* on the basis of an existing parsing treebank. We first give a
 step-by-step descripton of how to do this using only menu choices from
-the [itsdb](/itsdb) podium. Then we show how the same steps can be
-carried out from the command line, using the generate script provided in
-the LOGON source tree (i.e. $LOGONROOT/generate).
+the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium. Then we
+show how the same steps can be carried out from the command line, using
+the generate script provided in the LOGON source tree (i.e.
+$LOGONROOT/generate).
 
 # Using the Menu Options
 
@@ -25,8 +26,9 @@ references in the original parse treebank.
 -   Initialize the generator: (from the LKB top window): *Options \|
     Expand menu*, and then *Generate \| Index*
 
--   Select appropriate skeletons (e.g. English ones): (from the
-    [itsdb](/itsdb) podium) *Options \| Skeleton Root*
+-   Select appropriate skeletons (e.g. English ones): (from the [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) podium) *Options \|
+    Skeleton Root*
 
 -   Select the skeleton you want to process and create the target
     profile: *File \| Create*
@@ -55,8 +57,9 @@ parse treebank:
 
 Then, to perform the labeling step, execute *Trees \| Update*
 
-PS: Some [itsdb](/itsdb) parameters that are relevant for the matching
-(labeling) of references include the following:
+PS: Some [\[incr tsdb()\]](http://www.delph-in.net/itsdb) parameters
+that are relevant for the matching (labeling) of references include the
+following:
 
 -   \*redwoods-update-exact-p\*,
 
@@ -77,29 +80,36 @@ want to use for the new target profile that will be created. We document
 the available command-line options below, as well as some related and
 relevant Lisp variables.
 
--   --source or --binary[BR](/BR) compile the LOGON system from source
-    (the default) or use the pre-compiled run-time binaries.
+-   --source or --binary  
+    compile the LOGON system from source (the default) or use the
+    pre-compiled run-time binaries.
 
--   --suffix string[BR](/BR) append string to the name for the newly
-    created profile (e.g. when more than one run per day needs to be
-    recorded).
+-   --suffix string  
+    append string to the name for the newly created profile (e.g. when
+    more than one run per day needs to be recorded).
 
--   --jacy or --gg[BR](/BR) changes the grammar from the default ERG and
-    sets the appropriate language for skeletons correspondingly.
+-   --jacy or --gg  
+    changes the grammar from the default ERG and sets the appropriate
+    language for skeletons correspondingly.
 
--   --gold *profile*[BR](/BR) specify the gold profile (the default
-    being gold/*grammar*/*skeleton*).
+-   --gold *profile*  
+    specify the gold profile (the default being
+    gold/*grammar*/*skeleton*).
 
--   --update[BR](/BR) do *not* perform the update step (i.e.
-    automatically identifying and labeling references).
+-   --update  
+    do *not* perform the update step (i.e. automatically identifying and
+    labeling references).
 
--   --count *n*[BR](/BR) parallelize processing and start-up *n* full
-    instantiations of the parser client.
+-   --count *n*  
+    parallelize processing and start-up *n* full instantiations of the
+    parser client.
 
--   --limit *n*[BR](/BR) sets \*tsdb-maximal-number-of-results\*.
+-   --limit *n*  
+    sets \*tsdb-maximal-number-of-results\*.
 
--   --best *n*[BR](/BR) sets \*tsdb-maximal-number-of-analyses\*
-    (activating *n*-best selective unpacking).
+-   --best *n*  
+    sets \*tsdb-maximal-number-of-analyses\* (activating *n*-best
+    selective unpacking).
 
 PS: In order to control the maximum number of edges allowed in the chart
 during generation, look for \*tsdb-maximal-number-of-edges\* in the
