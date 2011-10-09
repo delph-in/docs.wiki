@@ -67,11 +67,10 @@ Generalization: *à* and *de* cannot combine with a coordinated NP if
 For Portuguese, we developed an approach that relies on tagging to
 resolve ambiguity, scoring 99.44% accuracy.
 
-All the details are reported this
-\[<http://www.di.fc.ul.pt/tech-reports/03-4.pdf> working paper\].
+All the details are reported this [working
+paper](http://www.di.fc.ul.pt/tech-reports/03-4.pdf).
 
 ## Modern Greek
 
 You can find a detailed description of our approach in the documentation
-of the Modern Greek Resource Grammar at
-\[<http://www.delph-in.net/mgrg/>\]
+of the Modern Greek Resource Grammar at <http://www.delph-in.net/mgrg/>
