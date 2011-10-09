@@ -5,8 +5,9 @@ Japanese. It is based on the HPSG formalism with MRS semantics. LKB is
 the primary grammar development environment, but the grammar processing
 can be efficiently done with PET.
 
-There is an **\[<http://uakari.ling.washington.edu:8103/logon> Online
-Demo\]** hosted at the University of Washington.
+There is an **[Online
+Demo](http://uakari.ling.washington.edu:8103/logon)** hosted at the
+University of Washington.
 
 The first application of the Japanese HPSG was the Verbmobil system, a
 spoken language machine translation project, where the Japanese HPSG was
@@ -21,31 +22,31 @@ grammar that can be used as the basis for the development of further
 grammars.
 
 Current development is mainly being done by [FrancisBond](FrancisBond)
-(\[<http://www3.ntu.edu.sg/home/fcbond/> NTU\]), with help from Takayuki
+([NTU](http://www3.ntu.edu.sg/home/fcbond/)), with help from Takayuki
 Kuribayashi and Chikara Hashimoto
-(\[<http://www2.nict.go.jp/x/x161/index-e.html> NiCT\]).
+([NiCT](http://www2.nict.go.jp/x/x161/index-e.html)).
 
 Melanie Siegel is the original principal JACY developer. Major
 contributions came from [EmilyBender](EmilyBender) (University of
 Washington), especially concerning the MRS construction and numeral
 expressions. [StephanOepen](StephanOepen) (Universitetet i Oslo & CSLI
 Stanford) contributed support on the grammar development environment,
-Japanese font encodings and inclusion of \[<http://chasen.naist.jp>
-[ChaSen](/ChaSen)\]. Ulrich Callmeier (acrolinx GmbH) contributed the
-requirements for letting the grammar run on his fast and efficient PET
-system. Akira Ohtani, [ChikaraHashimoto](ChikaraHashimoto),
-[FrancisBond](FrancisBond), [SanaeFujita](/SanaeFujita), Shigeko
-Nariyama and Takaaki Tanaka (\[wiki:[DelphinNtt](DelphinNtt) NTT\]
-Communication Science Laboratories - Machine Translation Research Group)
-contributed grammar extensions, especially for verbal compounds and
-relative sentence constructions, and many lexicon entries.
-[UlrichSchaefer](UlrichSchaefer) integrated \[<http://chasen.naist.jp>
-[ChaSen](/ChaSen)\], Japanese Named Entity Recognition via
-\[<http://sprout.dfki.de> SProUT\] and
-\[<http://wiki.delph-in.net/moin/PetTop> PET\] with the Jacy grammar
-into the \[<http://heartofgold.dfki.de> Heart of Gold\] middleware for
-robust parsing of Japanese text, adding automatic translations of
-Chasen's EUC-JP byte offsets to Unicode character counts.
+Japanese font encodings and inclusion of
+[ChaSen](http://chasen.naist.jp). Ulrich Callmeier (acrolinx GmbH)
+contributed the requirements for letting the grammar run on his fast and
+efficient PET system. Akira Ohtani,
+[ChikaraHashimoto](ChikaraHashimoto), [FrancisBond](FrancisBond),
+[SanaeFujita](/SanaeFujita), Shigeko Nariyama and Takaaki Tanaka
+([NTT](DelphinNtt) Communication Science Laboratories - Machine
+Translation Research Group) contributed grammar extensions, especially
+for verbal compounds and relative sentence constructions, and many
+lexicon entries. [UlrichSchaefer](UlrichSchaefer) integrated
+[ChaSen](http://chasen.naist.jp), Japanese Named Entity Recognition via
+[SProUT](http://sprout.dfki.de) and
+[PET](http://wiki.delph-in.net/moin/PetTop) with the Jacy grammar into
+the [Heart of Gold](http://heartofgold.dfki.de) middleware for robust
+parsing of Japanese text, adding automatic translations of Chasen's
+EUC-JP byte offsets to Unicode character counts.
 
 -   A presentation explaining grammar fundamentals can be downloaded
     (<http://www.delph-in.net/jacy/jacy.pdf>).
@@ -56,16 +57,15 @@ Chasen's EUC-JP byte offsets to Unicode character counts.
     [JacyInstallation](JacyInstallation).
 
 -   There has been some work on Corpus Annotation with the
-    \[wiki:[JacyHinoki](JacyHinoki) Hinoki\] treebank.
+    [Hinoki](JacyHinoki) treebank.
 
 -   Jacy is used in the highly experimental open source
-    \[wiki:[MtJaen](MtJaen) Japanese-to-English Machine Translation
-    System: [JaEn](/JaEn)\]
+    [Japanese-to-English Machine Translation System: JaEn](MtJaen)
 
 # Download and Licensing
 
-The grammar sources are available at \[<http://jacy.opendfki.de>
-jacy.opendfki.de\].
+The grammar sources are available at
+[jacy.opendfki.de](http://jacy.opendfki.de).
 
 Use
 
@@ -74,8 +74,8 @@ Use
 This checks out the current stable version (trunk) to the local
 directory jacy.
 
-JACY is licensed under the
-\[<http://www.opensource.org/licenses/mit-license.php> MIT license\].
+JACY is licensed under the [MIT
+license](http://www.opensource.org/licenses/mit-license.php).
 
 Copyright (c) 1997-2006 Melanie Siegel, Emily Bender, Stephan Oepen;
 Copyright (c) 2007- Francis Bond, Chikara Hashimoto
