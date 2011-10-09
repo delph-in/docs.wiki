@@ -1,8 +1,7 @@
 ## CVS
 
-To download \[wiki:[NorsourceTop](NorsourceTop)
-[NorSource](/NorSource)\] from the CVS repository perform the following
-steps:
+To download [NorSource](NorsourceTop) from the CVS repository perform
+the following steps:
 
 cvs -q -z9 -d :pserver:anonymous@august.hf.ntnu.no:/var/cvs login
 
@@ -18,5 +17,5 @@ To load the grammar, use the script file norsource/lkb/script
 
 ## License
 
-\[<http://infolingu.univ-mlv.fr/DonneesLinguistiques/Lexiques-Grammaires/lgpllr.html>
-Lesser General Public License For Linguistic Resources\]
+[Lesser General Public License For Linguistic
+Resources](http://infolingu.univ-mlv.fr/DonneesLinguistiques/Lexiques-Grammaires/lgpllr.html)
