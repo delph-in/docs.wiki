@@ -31,12 +31,12 @@ this task too.
 
 A report on observations in the extraction of PDF documents can be
 downloaded here:
-\[<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>\]
+<http://folk.uio.no/gisley/wescience0/ola-duokonvnot1.pdf>
 
 # Metadata Survey
 
 "Producer/Creator" fields from circa 3056 documents:
-\[<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>\]
+<http://heim.ifi.uio.no/olasba/nora/metadata-sort1.txt>
 
 grep -i word metadata-sort1.txt \| wc -l  yields 1784 entries where Word
 was involved in some way. The occurrences of "tex" work out to 259,
@@ -53,36 +53,36 @@ percentage of documents from Word may actually make things easier.
 Documents that are impaired or unreadable due to unconventional font
 encoding:
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=67495> 67495\]
+-   [67495](http://www.duo.uio.no/sok/work.html?WORKID=67495)
     (Svendsen 2007) - GPL Ghostscript 8.54 (very curious gibberish,
     mixing two styles)
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=70059> 70059\]
+-   [70059](http://www.duo.uio.no/sok/work.html?WORKID=70059)
     (Bendiksen 2008) - TeX, AFPL Ghostscript 6.50
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=78191> 78191\]
+-   [78191](http://www.duo.uio.no/sok/work.html?WORKID=78191)
     (Ulvestad 2008) - GPL Ghostscript SVN PRE-RELEASE 8.61
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=78892> 78892\]
+-   [78892](http://www.duo.uio.no/sok/work.html?WORKID=78892)
     (Hanssen 2008) - (Unknown), AFPL Ghostscript 8.51
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=86557> 86557\]
+-   [86557](http://www.duo.uio.no/sok/work.html?WORKID=86557)
     (Brændshøi 2008) - TeX, pdfTeX-1.40.3
 
 Ghostscript documents which only feature unconverted glyphs on their
 front pages:
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=65770> 65770\]
+-   [65770](http://www.duo.uio.no/sok/work.html?WORKID=65770)
     (Thoresen 2007) - "x1x14x2x24x14x9x5x11x26x27x13x14x2x4x2x8"
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=74555> 74555\]
-    (Furuheim & Aasen 2008) - "x27x18x24x19x24x25x17x28x10
+-   [74555](http://www.duo.uio.no/sok/work.html?WORKID=74555) (Furuheim
+    & Aasen 2008) - "x27x18x24x19x24x25x17x28x10
     x22x24x21x19x26x10x24x21"
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=79895> 79895\]
+-   [79895](http://www.duo.uio.no/sok/work.html?WORKID=79895)
     (Pedersen 2008) - "D4CPCRCZCTD8 CPD2CPD0DDDECTD6 [D3D2](/D3D2) CPD2"
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=61749> 61749\]
+-   [61749](http://www.duo.uio.no/sok/work.html?WORKID=61749)
     (Johansen 2007) - Actual control characters. PScript5.dll Version
     5.2.2, GNU Ghostscript 7.06
 
@@ -91,20 +91,20 @@ not suffer similar problems.
 
 Spacing issues:
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=88173> 88173\]
+-   [88173](http://www.duo.uio.no/sok/work.html?WORKID=88173)
     (Lungo 2008) - Every space is replaced by the string "g561". The
     producer is Acrobat Distiller 8.1.0.
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=79764> 79764\]
+-   [79764](http://www.duo.uio.no/sok/work.html?WORKID=79764)
     (Berg 2008) - Newline appears after most characters, resulting in an
     extremely vertical document.
 
 Blank/unconverted documents:
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=79631> 79631\]
+-   [79631](http://www.duo.uio.no/sok/work.html?WORKID=79631)
     (Huse 2008) - TeX, GPL Ghostscript SVN PRE-RELEASE 8.61
 
--   \[<http://www.duo.uio.no/sok/work.html?WORKID=82351> 82351\]
+-   [82351](http://www.duo.uio.no/sok/work.html?WORKID=82351)
     (blomskold?) - LaTeX with hyperref package, pdfTeX-1.40.3
 
 For a more comprehensive list, observe the last screenfuls of
@@ -145,8 +145,8 @@ at /logon/scratch/johanbev/errors.log**
 The 111 errors above are not surprising considering
  grep -iv '\\.pdf$' links.txt  reveals 103 files did not originally have
 a .pdf extension. (Full listing in
-\[<http://heim.ifi.uio.no/olasba/nora/non-pdfs.txt>\]) These break down
-as follows:
+<http://heim.ifi.uio.no/olasba/nora/non-pdfs.txt>) These break down as
+follows:
 
 |        |     |       |     |
 |--------|-----|-------|-----|
@@ -198,15 +198,15 @@ Using a build of pdfBox that has been instructed to signal pagebreaks
 with form feed characters, it's possible to mark documents likely to
 have been scanned in (without copyable text) simply by looking for
 documents that are empty beyond the first page. These are listed in
-\[<http://heim.ifi.uio.no/olasba/nora/scannd-empty.log>\] — 329 files
-are identified, with no false positives.
+<http://heim.ifi.uio.no/olasba/nora/scannd-empty.log> — 329 files are
+identified, with no false positives.
 
 Additionally, documents can be heuristically identified depending on how
 many short lines (&lt;20 bytes) they contain; listings follow of
 documents with more than
-\[<http://heim.ifi.uio.no/olasba/nora/scannd-0.7.log> 70%\],
-\[<http://heim.ifi.uio.no/olasba/nora/scannd-0.6.log> 60%\] and
-\[<http://heim.ifi.uio.no/olasba/nora/scannd-0.5.log> 50%\] short lines.
+[70%](http://heim.ifi.uio.no/olasba/nora/scannd-0.7.log),
+[60%](http://heim.ifi.uio.no/olasba/nora/scannd-0.6.log) and
+[50%](http://heim.ifi.uio.no/olasba/nora/scannd-0.5.log) short lines.
 
 Source code in /logon/olasba/bin/detectscannd03.pl .
 
