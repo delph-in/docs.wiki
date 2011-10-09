@@ -1,16 +1,17 @@
 This page describes some approaches to batch processing and processing
-multiple files with \[wiki:[ItsdbTop](ItsdbTop) itsdb\].
+multiple files with [itsdb](ItsdbTop).
 
 # Virtual Profiles
 
 It is possible to create \`virtual profiles', which can then serve as
-the target profile for \_some\_ [itsdb](/itsdb) operations.
+the target profile for \_some\_ [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) operations.
 
 A virtual profile, like any other profile, is a directory somewhere in
-the [itsdb](/itsdb) profile database \`home' directory. The only file
-one needs to put into a virtual profile directory is one called
-\`virtual'. The virtual file, in turn, contains the profile names of
-sub-profiles,
+the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile database
+\`home' directory. The only file one needs to put into a virtual profile
+directory is one called \`virtual'. The virtual file, in turn, contains
+the profile names of sub-profiles,
 
      "jh0"
      "jh1"
@@ -30,9 +31,9 @@ training and evaluating parse selection models.
 
 # Batch Scripts
 
-You can call [itsdb](/itsdb) from within a batch script. This makes it
-possible to parse, update, normalize, export and so on from the comfort
-of your terminal.
+You can call [\[incr tsdb()\]](http://www.delph-in.net/itsdb) from
+within a batch script. This makes it possible to parse, update,
+normalize, export and so on from the comfort of your terminal.
 
 There is an example batch scripts for exporting in the normal
 installation: $DELPHINHOME/lkb/src/tsdb/home/export.
@@ -41,9 +42,9 @@ It is called as follows, to export a single profile:
 
       ./export redwoods/jun-04/vm6/04-06-11
 
-There are other batch scripts in the
-\[<http://www.emmtee.net/ftp/builds> LOGON builds\]. In the top
-directory are scripts for parsing, generating and transfering. See the
+There are other batch scripts in the [LOGON
+builds](http://www.emmtee.net/ftp/builds). In the top directory are
+scripts for parsing, generating and transfering. See the
 [LogonProcessing](LogonProcessing) for further instructions.
 
 There are more scripts under lingo/redwoods/ for training stochastic
