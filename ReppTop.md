@@ -13,10 +13,10 @@ patterns for the REPP machinery, and the intentions of this page.
 
 # An Example
 
-Following are a few sample REPP rules, taken from the
-\[<http://svn.delph-in.net/erg/tags/0902/tokenizer.rpp> REPP tokenizer\]
-of the ERG. Note that, for display purposes, we show space characters in
-REPP rules as the '▁' symbol (a lower one eighth bar), and tabulator
+Following are a few sample REPP rules, taken from the [REPP
+tokenizer](http://svn.delph-in.net/erg/tags/0902/tokenizer.rpp) of the
+ERG. Note that, for display purposes, we show space characters in REPP
+rules as the '▁' symbol (a lower one eighth bar), and tabulator
 characters as '→' (a rightwards arrow).
 
       ;;
@@ -289,10 +289,11 @@ tokenization assumptions made in pre-processing and those used
 grammar-internally.
 
 Finally, the function repp-for-pet() is a wrapper around repp(),
-suitable as a :preprocessor hook in [itsdb](/itsdb) cpu definitions. The
-LOGON tree (see the [LogonTop](LogonTop) page), for example, includes
-the following two \[<http://svn.emmtee.net/trunk/dot.tsdbrc> cpu
-definitions\] for the ERG (reproduced here in a simplified form):
+suitable as a :preprocessor hook in [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) cpu definitions. The LOGON tree
+(see the [LogonTop](LogonTop) page), for example, includes the following
+two [cpu definitions](http://svn.emmtee.net/trunk/dot.tsdbrc) for the
+ERG (reproduced here in a simplified form):
 
       (make-cpu 
        :spawn cheap
@@ -322,14 +323,14 @@ definitions\] for the ERG (reproduced here in a simplified form):
 
 In both definitions, the :preprocessor component includes a set of
 keyword arguments to repp-for-pett(), analoguous to our discussion of
-the basic repp() interface above. All [itsdb](/itsdb) pre-processor
-hooks take two obligatory arguments, (a) the string to be processed, and
-(b) the definition of a procedure (which can be an external process) for
-PoS tagging. The latter can be optionally provided by the :tagger
-component in cpu definitions, or can be (implicitly) specified as nil
-for no PoS tagging. Thus, the internal pre-processing effects of the
-first cpu definition can be simulated by a Lisp function call like the
-following:
+the basic repp() interface above. All [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) pre-processor hooks take two
+obligatory arguments, (a) the string to be processed, and (b) the
+definition of a procedure (which can be an external process) for PoS
+tagging. The latter can be optionally provided by the :tagger component
+in cpu definitions, or can be (implicitly) specified as nil for no PoS
+tagging. Thus, the internal pre-processing effects of the first cpu
+definition can be simulated by a Lisp function call like the following:
 
       (repp-for-pet
        "Tokenization, a non-trivial exercise, foozed oe@yy.com." nil
@@ -343,25 +344,24 @@ interactively in PET, for example for in-depth debugging.
 
 # REPP Regular Expression Syntax
 
-The LKB implementation of REPP is built using the
-\[<http://weitz.de/cl-ppcre/> Portable Perl-Compatible Regular
-Expressions\] library for Common Lisp (PPCRE). PPCRE supports most of
-the regex syntax of Perl 5.8 (as described in man perlre), including
-extended features like non-greedy repetitions, positive and negative
-look-ahead and look-behind assertions, 'standalone' sub-expressions, and
-conditional sub-patterns. However, PPCRE does *not* support Posix
-character classes like, say, /\[\[:alnum:\]\]+/, and the version of
-PPCRE included with the LKB as of early 2009 neither has built-in
-support for testing so-called UniCode properties (using a syntax like
-/\\p{Script:Latin}+/). We expect to update the PPCRE bundle in the near
-future, but note that already now there is otherwise complete UniCode
-support.
+The LKB implementation of REPP is built using the [Portable
+Perl-Compatible Regular Expressions](http://weitz.de/cl-ppcre/) library
+for Common Lisp (PPCRE). PPCRE supports most of the regex syntax of Perl
+5.8 (as described in man perlre), including extended features like
+non-greedy repetitions, positive and negative look-ahead and look-behind
+assertions, 'standalone' sub-expressions, and conditional sub-patterns.
+However, PPCRE does *not* support Posix character classes like, say,
+/\[\[:alnum:\]\]+/, and the version of PPCRE included with the LKB as of
+early 2009 neither has built-in support for testing so-called UniCode
+properties (using a syntax like /\\p{Script:Latin}+/). We expect to
+update the PPCRE bundle in the near future, but note that already now
+there is otherwise complete UniCode support.
 
 A native REPP implementation in PET is being prepared as of early 2009,
-which will build on the
-\[<http://www.boost.org/doc/libs/release/libs/regex/> Boost Regular
-Expression\] library, which in turn is Perl-compatible (including Posix
-character classes *and* testing UniCode properties).
+which will build on the [Boost Regular
+Expression](http://www.boost.org/doc/libs/release/libs/regex/) library,
+which in turn is Perl-compatible (including Posix character classes
+*and* testing UniCode properties).
 
 # History and Outlook
 
@@ -397,9 +397,8 @@ There is *no* provision for token-level ambiguity in the REPP design,
 not because we doubt the utility of such ambiguity (on the contrary),
 but because in late 2008 a new, and more adequate mechanism becomes
 available (albeit initially only in the PET parser), the so-called
-*chart mapping* approach of
-\[<http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html>
-Adolphs et al. (2008)\].
+*chart mapping* approach of [Adolphs et al.
+(2008)](http://www.lrec-conf.org/proceedings/lrec2008/summaries/349.html).
 
 Even though the transition from FSPP to REPP will require a moderate
 amount of adaptation to existing pre-processor rule sets, we encourage
