@@ -1,7 +1,7 @@
 Trollet is a wrapper around LKB aiming for better multilingual support
 and a cleaner, more logical interface. For a short summary on some
 issues with multilingual grammar development with LKB and how Trollet
-can help, see \[<http://lingua.bash.info/trollet/trollet.pdf>\].
+can help, see <http://lingua.bash.info/trollet/trollet.pdf>.
 
 # Installation
 
@@ -32,11 +32,13 @@ export TROLLET\_LISP=/full/path/here/lkb to your .bash\_profile file.
 Add this to your /etc/apt/sources.list:
 
 deb http://lingua.bash.info/feisty/trollet binary/ *(if you have Ubuntu
-Feisty)* [BR](/BR) deb http://lingua.bash.info/edgy/trollet binary/ *(if
-you have Ubuntu Edgy)* [BR](/BR)
+Feisty)*  
+deb http://lingua.bash.info/edgy/trollet binary/ *(if you have Ubuntu
+Edgy)*  
 deb http://lingua.bash.info/dapper/trollet binary/ *(if you have Ubuntu
-Dapper)* [BR](/BR) deb http://lingua.bash.info/breezy/trollet binary/
-*(if you have Ubuntu Breezy)*
+Dapper)*  
+deb http://lingua.bash.info/breezy/trollet binary/ *(if you have Ubuntu
+Breezy)*
 
 Alternatively you can use the Synaptic package manager: go to
 System/Administration/Synaptic package manager; then choose
@@ -60,11 +62,13 @@ release updates regularly.
 
 ## On other Linux distributions:
 
-Open <http://lingua.bash.info/trollet/> and get the latest version
-(normally in a file called trollet-NNN.tar.bz2, where NNN is the version
-number). You can unpack that file anywhere and you'll get a directory
-called trollet-NNN. Run the trollet file in that directory (e.g. type
-./trollet from within the directory).
+Open
+[\[http://lingua.bash.info/trollet/](/%5Bhttp%3A//lingua.bash.info/trollet/)\]
+and get the latest version (normally in a file called
+trollet-NNN.tar.bz2, where NNN is the version number). You can unpack
+that file anywhere and you'll get a directory called trollet-NNN. Run
+the trollet file in that directory (e.g. type ./trollet from within the
+directory).
 
 Most probably you will need to install the Perl modules Gtk2 and
 IPC::Run (available standardly in most newer Linux distributions). Ask
@@ -75,11 +79,11 @@ the local Linux/Perl guru if you need help.
 (to be integrated with the rest of the LUI stuff once I have more time)
 
 You can get a Linux binary of the updated LUI from
-\[<http://lingua.bash.info/trollet/>\] (the file is called **yzlui**).
-You have to put that file in $DELPHINHOME/lkb/bin/linux.x86.32/ and make
-it executable (e.g. chmod +x $DELPHINHOME/lkb/bin/linux.x86.32/yzlui).
-This will overwrite your old LUI binary so you might want to rename it
-to yzlui.old first.
+<http://lingua.bash.info/trollet/> (the file is called **yzlui**). You
+have to put that file in $DELPHINHOME/lkb/bin/linux.x86.32/ and make it
+executable (e.g. chmod +x $DELPHINHOME/lkb/bin/linux.x86.32/yzlui). This
+will overwrite your old LUI binary so you might want to rename it to
+yzlui.old first.
 
 Ubuntu users: If you choose to install the **lkb** and **lkb-yzlui**
 packages mentioned above you don't need to install the LUI binary
