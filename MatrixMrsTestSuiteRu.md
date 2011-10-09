@@ -1,5 +1,4 @@
-This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-Suite\] for Russian.
+This is the [MRS Test Suite](MatrixMrsTestSuite) for Russian.
 
 ## Russian MRS Test Suite
 
