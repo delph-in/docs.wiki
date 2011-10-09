@@ -1,7 +1,20 @@
 There are several ways to increase the performance of the grammar during
 parsing and generation.
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Quick Check](#Quick_Check)
+    1.  [PET](#PET)
+    2.  [LKB](#LKB)
+        1.  [ToDo](#ToDo)
+2.  [Key Arguments](#Key_Arguments)
+    1.  1.  [ToDo](#ToDo-1)
+3.  [Spanning Only Rules](#Spanning_Only_Rules)
+4.  [Ambiguity Packing](#Ambiguity_Packing)
+5.  [Restrictions on the application of morphological
+    rules](#Restrictions_on_the_application_of_morphological_rules)
+6.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
+7.  [Current Issues](#Current_Issues)
 
 # Quick Check
 
@@ -142,8 +155,9 @@ default is 0.
 
 You get the data by creating two profiles one with -key=1 and one with
 key=2, turning on -rulestats. First enable
-\[Process,switches:write rule relation\] in [itsdb](/itsdb). Use the
-mode you would normally use (e.g. with packing if you use packing).
+\[Process,switches:write rule relation\] in [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb). Use the mode you would
+normally use (e.g. with packing if you use packing).
 
 Then \[Analyze:rule table\] for both profiles and you want to check the
 daughter with the least number of active edges (the passive edges should
