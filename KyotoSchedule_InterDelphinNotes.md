@@ -59,8 +59,8 @@ Notes on the session on intra-DELPH-IN communication and collaboration
 [StephanOepen](StephanOepen) and [RebeccaDridan](RebeccaDridan):
 
 -   There are archives for the mailing lists:
-    \[<http://lists.delph-in.net/> <http://lists.dephi-in.net/>\] --
-    through they're not very convenient to search
+    [http://lists.dephi-in.net/](http://lists.delph-in.net/) -- through
+    they're not very convenient to search
 
 [EmilyBender](EmilyBender):
 
