@@ -14,8 +14,8 @@ Logon model.
 ## References
 
 S. Oepen, E. Velldal, J.T. Lønning, P. Meurer, V Rosén, and D.
-Flickinger \[<http://www.velldal.net/erik/pubs/OepVelLon07.pdf> Towards
-Hybrid Quality-Oriented Machine Translation — On Linguistics and
-Probabilities in MT\] In Proceedings of the 11th Conference on
-Theoretical and Methodological Issues in Machine Translation (TMI-07),
-Skövde, Sweden, 2007
+Flickinger [Towards Hybrid Quality-Oriented Machine Translation — On
+Linguistics and Probabilities in
+MT](http://www.velldal.net/erik/pubs/OepVelLon07.pdf) In Proceedings of
+the 11th Conference on Theoretical and Methodological Issues in Machine
+Translation (TMI-07), Skövde, Sweden, 2007
