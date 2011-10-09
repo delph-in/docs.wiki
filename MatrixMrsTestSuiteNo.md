@@ -1,6 +1,6 @@
-This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-Suite\] for the \[<http://www.ling.hf.ntnu.no/forskning/norsource/>
-[NorSource](/NorSource)\] Grammar of Norwegian.
+This is the [MRS Test Suite](MatrixMrsTestSuite) for the
+[NorSource](http://www.ling.hf.ntnu.no/forskning/norsource/) Grammar of
+Norwegian.
 
 ## Norwegian MRS Test Suite
 
