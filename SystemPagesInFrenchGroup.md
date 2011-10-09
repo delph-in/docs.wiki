@@ -43,7 +43,7 @@ pages système :
 
 -   [WikiNom](WikiNom)
 
--   \["WikiBacÀSable"\]
+-   [WikiBacÀSable](/WikiBac%C3%80Sable)
 
 -   [WikiWikiWeb](WikiWikiWeb)
 
@@ -113,7 +113,7 @@ pages d'aide:
 
 -   [HelpOnMacros](/HelpOnMacros)
 
--   \["HelpOnMacros/Include"\]
+-   [HelpOnMacros/Include](/HelpOnMacros/Include)
 
 -   [HelpOnMacros/MailTo](/HelpOnMacros/MailTo)
 
@@ -133,12 +133,11 @@ pages d'aide:
 
 -   [HelpOnSlideShows](/HelpOnSlideShows)
 
--   \["HelpOnSlideShows/000 Introduction"\]
+-   [HelpOnSlideShows/000\_Introduction](/HelpOnSlideShows/000_Introduction)
 
--   \["HelpOnSlideShows/100 Creating the slides"\]
+-   [HelpOnSlideShows/100\_Creating\_the\_slides](/HelpOnSlideShows/100_Creating_the_slides)
 
--   \["HelpOnSlideShows/900 Last but not least: Running your
-    presentation."\]
+-   [HelpOnSlideShows/900\_Last\_but\_not\_least:\_Running\_your\_presentation.](/HelpOnSlideShows/900_Last_but_not_least%3A_Running_your_presentation.)
 
 -   [HelpOnSmileys](/HelpOnSmileys)
 
