@@ -1,38 +1,45 @@
 # Distributed Processing
 
-[TableOfContents](/TableOfContents)
+Contents
 
-Parsing in [itsdb](/itsdb) (see [ItsdbTop](ItsdbTop)) can be distributed
-over several machines. This is done over the parallel virtual machine
-(PVM) interface.
+1.  [Distributed Processing](#Distributed_Processing)
+    1.  [CPU definitions](#CPU_definitions)
+    2.  [Activating CPUs](#Activating_CPUs)
+
+Parsing in [\[incr tsdb()\]](http://www.delph-in.net/itsdb) (see
+[ItsdbTop](ItsdbTop)) can be distributed over several machines. This is
+done over the parallel virtual machine (PVM) interface.
 
 Client processors are called *cpu*s. Each cpu is usually described in
 terms of a host (node in the **pvm** virtual machine that is used to run
 the client), the command to start the client (i.e. a binary executed on
 the remote machine), optional startup options, and one or more class
-identifier(s) used to refer to individual cpus or cpu groups;
-[itsdb](/itsdb) cpu descriptions can include additional information like
-the **custom** data passed to the client on test run creation and
-completion.
+identifier(s) used to refer to individual cpus or cpu groups; [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) cpu descriptions can include
+additional information like the **custom** data passed to the client on
+test run creation and completion.
 
-A new [itsdb](/itsdb) **client** (or client task) is created each time a
-cpu is activated (or initialized); activating a cpu here means to
-request (from the **pvm** daemon responsible for the node in question)
-that the command associated with the cpu be executed; after process
-creation the client itself is responsible for registration with the
-[itsdb](/itsdb) server (typically through execution of the slave()
-function presented) a client process on some node in the virtual machine
-that the [itsdb](/itsdb) can communicate with by virtue of the
-application program interface.
+A new [\[incr tsdb()\]](http://www.delph-in.net/itsdb) **client** (or
+client task) is created each time a cpu is activated (or initialized);
+activating a cpu here means to request (from the **pvm** daemon
+responsible for the node in question) that the command associated with
+the cpu be executed; after process creation the client itself is
+responsible for registration with the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) server (typically through
+execution of the slave() function presented) a client process on some
+node in the virtual machine that the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) can communicate with by virtue
+of the application program interface.
 
 ## CPU definitions
 
-Usually, users will have a set of [itsdb](/itsdb) cpus to choose from;
-when preparing for a test run, a selection from the set of available
-cpus is made to create clients as needed. The per-user configuration
-file \~/.tsdbrc (see [ItsdbCustomization](ItsdbCustomization)) can be
-used to enumerate a list of cpus (similar to the **pvm** node listing in
-the \~/.pvm\_hosts file).
+Usually, users will have a set of [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) cpus to choose from; when
+preparing for a test run, a selection from the set of available cpus is
+made to create clients as needed. The per-user configuration file
+\~/.tsdbrc (see [ItsdbCustomization](ItsdbCustomization)) can be used to
+enumerate a list of cpus (similar to the **pvm** node listing in the
+\~/.pvm\_hosts file).
 
     (setf *pvm-cpus*
       (list
@@ -55,9 +62,10 @@ the \~/.pvm\_hosts file).
         :options '("-L" "/proj/perform/lkb/startup")
         :create "/proj/perform/lingo/current/lkb/script")))
 
-Sample definition of [itsdb](/itsdb) cpus (taken from a user .tsdbrc
-file): the class name(s) chosen --- at least in some cases --- reflect
-the client type as well as the node used to run the client.
+Sample definition of [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+cpus (taken from a user .tsdbrc file): the class name(s) chosen --- at
+least in some cases --- reflect the client type as well as the node used
+to run the client.
 
 ## Activating CPUs
 
