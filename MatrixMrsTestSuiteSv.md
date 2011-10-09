@@ -1,5 +1,4 @@
-This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-Suite\] for Swedish.
+This is the [MRS Test Suite](MatrixMrsTestSuite) for Swedish.
 
 ## Swedish MRS Test Suite
 
