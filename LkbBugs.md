@@ -16,7 +16,7 @@ revisit the relevant areas of the code.
 the LKB establishes a type hierarchy with redundant edges from a - f and
 a - e:
 
-\[<http://www.computational-semantics.com/webshare/inv-3-hierarchy-lkb.png>\]
+<http://www.computational-semantics.com/webshare/inv-3-hierarchy-lkb.png>
 
 One expects a graph with 10 edges, rather than 12, since ‘a’ already
 subsumes both ‘f’ and ‘e’ via ‘glbtype1’ and ‘glbtype2’.
