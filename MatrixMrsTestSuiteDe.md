@@ -1,5 +1,4 @@
-This is the \[wiki:[MatrixMrsTestSuite](MatrixMrsTestSuite) MRS Test
-Suite\] for German.
+This is the [MRS Test Suite](MatrixMrsTestSuite) for German.
 
 ## German MRS Test Suite
 
