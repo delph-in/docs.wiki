@@ -16,7 +16,7 @@ The *simple* view on an MRS is closely related to browsing a feature
 structure, in fact using the [LuiAvm](LuiAvm) widget for display
 purposes.
 
--   <http://www.delph-in.net/lui/simple.png>
+-   <img src="http://www.delph-in.net/lui/simple.png" title="http://www.delph-in.net/lui/simple.png" class="external_image" alt="http://www.delph-in.net/lui/simple.png" />
 
 MRS variables are represented as node re-entrancies, and the AVM widget
 facilities for highlighting and \`chasing' of re-entrancies can be used
@@ -38,7 +38,7 @@ thus, elementary predications look somewhat more like a traditional,
 logical-form representation, and display requires quite a bit less
 screen real estate.
 
--   <http://www.delph-in.net/lui/indexed.png>
+-   <img src="http://www.delph-in.net/lui/indexed.png" title="http://www.delph-in.net/lui/indexed.png" class="external_image" alt="http://www.delph-in.net/lui/indexed.png" />
 
 Compactness in *indexed* view is further increased by reducing the
 display of variable properties to just the values, i.e. omitting the
@@ -53,4 +53,4 @@ over variables will highlight all occurences of the same variable.
 
 # Elementary Dependency Display
 
--   <http://www.delph-in.net/lui/dependencies.png>
+-   <img src="http://www.delph-in.net/lui/dependencies.png" title="http://www.delph-in.net/lui/dependencies.png" class="external_image" alt="http://www.delph-in.net/lui/dependencies.png" />
