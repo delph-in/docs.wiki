@@ -7,8 +7,7 @@ Date
 February 20--24, 2006
 
 Place  
-\[<http://www.jandalos.com/Jerez_EN/hotel.html> Hotel los Jandalos
-Jerez\]
+[Hotel los Jandalos Jerez](http://www.jandalos.com/Jerez_EN/hotel.html)
 
 Cost  
 There will be a 100 EUR fee to cover workshop expenses.
@@ -20,7 +19,22 @@ Participants
 [StephanOepen](StephanOepen), [UlrichSchaefer](UlrichSchaefer),
 [TakaakiTanaka](/TakaakiTanaka), [BenWaldron](BenWaldron)
 
-[TableOfContents](/TableOfContents)
+Contents
+
+1.  [Delph-in Developers Meeting](#Delph-in_Developers_Meeting)
+    1.  [Proposed Timetable](#Proposed_Timetable)
+    2.  [Topics](#Topics)
+        1.  [MT](#MT)
+        2.  [What's new](#What.27s_new)
+        3.  [API/StandOff/Preprocessors](#API.2FStandOff.2FPreprocessors)
+        4.  [PET bug squashing/LKB
+            harmonization](#PET_bug_squashing.2FLKB_harmonization)
+        5.  [Parse Ranking](#Parse_Ranking)
+        6.  [Large Lexicons](#Large_Lexicons)
+        7.  [Enhancements](#Enhancements)
+        8.  [(Automated) Testing](#A.28Automated.29_Testing)
+        9.  [Still More](#Still_More)
+    3.  [Detailed Ideas](#Detailed_Ideas)
 
 ## Proposed Timetable
 
