@@ -1,10 +1,11 @@
 This is a page for up-to-date notes on running the [Korean Resource
 Grammar](http://krg.khu.ac.kr).
 
-The Korean Resource Grammar has been built by [JongBokKim](JongBokKim)
-and [JaehyungYang](/JaehyungYang). A revised matrix-compliant version is
-being rebuilt by [SanghounSong](SanghounSong) and
-[FrancisBond](FrancisBond).
+The Korean Resource Grammar was originally built by
+[JongBokKim](JongBokKim) and [JaehyungYang](/JaehyungYang). A revised
+matrix-compliant version has been rebuilt by
+[SanghounSong](SanghounSong) and [FrancisBond](FrancisBond) --- the KRG
+now both parses and generates.
 
 ### Encoding Issues
 
