@@ -51,60 +51,75 @@ Note: The example below initializes the repository in /tmp on the same
 machine as development. It is suggested you initialize it on a separate
 machine.
 
-Initializing the repository: {{{user@host:\~$ \# svnadmin create
-REPOS\_PATH user@host:\~$ svnadmin create /tmp/finnish}}}
+Initializing the repository:
+
+    user@host:~$ # svnadmin create REPOS_PATH
+    user@host:~$ svnadmin create /tmp/finnish
 
 Importing the grammar directory (the -m option is for a commit message.
 If you do not use this, you will be prompted for a message in a text
 editor. Also, if the PATH is not specified, it will use the current
 directory.) Importing will not make the current directory an instance of
 the repository, so we can check out an instance somewhere else:
-{{{user@host:\~$ cd \~/grammars/fin user@host:\~$ \# svn import \[PATH\]
-REPOS\_URL -m MSG user@host:\~/grammars/fin$ svn import
-<file:///tmp/finnish> -m "Initial import." Adding licence.txt Adding
-finnish.tdl
 
--   ..
+    user@host:~$ cd ~/grammars/fin
+    user@host:~$ # svn import [PATH] REPOS_URL -m MSG
+    user@host:~/grammars/fin$ svn import file:///tmp/finnish -m "Initial import."
+    Adding  licence.txt
+    Adding  finnish.tdl
+     ...
+    Adding  choices
 
-Adding choices
-
-Committed revision 1. user@host:\~/grammars/fin$ cd \~/grammars
-user@host:\~/grammars/fin$ \# svn co REPOS\_URL user@host:\~/grammars$
-svn co <file:///tmp/finnish> fin2 Checked out revision 0. }}}
+    Committed revision 1.
+    user@host:~/grammars/fin$ cd ~/grammars
+    user@host:~/grammars/fin$ # svn co REPOS_URL
+    user@host:~/grammars$ svn co file:///tmp/finnish fin2
+    Checked out revision 0.
 
 Alternatively, we could have checked out an instance of the repository,
 added all the files in the current directory, then committed (note,
 don't import AND add, just do one or the other.):
-{{{user@host:\~/grammars/fin$ \# svn add FILES
-user@host:\~/grammars/fin$ svn co <file:///tmp/finnish> ./ Checked out
-revision 0. user@host:\~/grammars/fin$ svn add ./\* A licence.txt A
-finnish.tdl
 
--   ..
+    user@host:~/grammars/fin$ # svn add FILES
+    user@host:~/grammars/fin$ svn co file:///tmp/finnish ./
+    Checked out revision 0.
+    user@host:~/grammars/fin$ svn add ./*
+    A       licence.txt
+    A       finnish.tdl
+     ...
+    A       choices
+    user@host:~/grammars/fin$ svn ci -m "Initial commit."
+    Adding  licence.txt
+    Adding  finnish.tdl
+     ...
+    Adding  choices
+    Transmitting file data ..........................
+    Committed revision 1.
 
-A choices user@host:\~/grammars/fin$ svn ci -m "Initial commit." Adding
-licence.txt Adding finnish.tdl
+Checking status and committing changes:
 
--   ..
-
-Adding choices Transmitting file data ..........................
-Committed revision 1.}}}
-
-Checking status and committing changes: {{{user@host:\~/grammars/fin$
-emacs finnish.tdl user@host:\~/grammars/fin$ \# (edit and save file)
-user@host:\~/grammars/fin$ svn status M finnish.tdl
-user@host:\~/grammars/fin$ svn diff finnish.tdl Index: finnish.tdl
-=================================================================== ---
-finnish.tdl (revision 1) +++ finnish.tdl (working copy) @@ -4,8 +4,8 @@
-
--   ;;; Wed Jul 14 13:59:14 UTC 2010 ;;; based on Matrix customization
-    system version of: ;;; unknown time
-
--;;; -;;; +;;; author: +;;; user
-
--   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-    ;;;;;;;;;;;;;;;;;;;;;;;;;
-
-user@host:\~/grammars/fin$ \# svn ci \[FILES\] -m MSG
-user@host:\~/grammars/fin$ svn ci finnish.tdl -m "Added author comment."
-Sending finnish.tdl Transmitting file data . Committed revision 2.}}}
+    user@host:~/grammars/fin$ emacs finnish.tdl
+    user@host:~/grammars/fin$ # (edit and save file)
+    user@host:~/grammars/fin$ svn status
+    M       finnish.tdl
+    user@host:~/grammars/fin$ svn diff finnish.tdl
+    Index: finnish.tdl
+    ===================================================================
+    --- finnish.tdl (revision 1)
+    +++ finnish.tdl (working copy)
+    @@ -4,8 +4,8 @@
+     ;;;     Wed Jul 14 13:59:14 UTC 2010
+     ;;; based on Matrix customization system version of:
+     ;;;     unknown time
+    -;;;
+    -;;; 
+    +;;; author:
+    +;;;     user
+     ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+     
+     ;;;;;;;;;;;;;;;;;;;;;;;;;
+    user@host:~/grammars/fin$ # svn ci [FILES] -m MSG
+    user@host:~/grammars/fin$ svn ci finnish.tdl -m "Added author comment."
+    Sending        finnish.tdl
+    Transmitting file data .
+    Committed revision 2.
