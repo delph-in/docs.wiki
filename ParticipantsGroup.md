@@ -78,8 +78,6 @@ asterisk), so as to not interfere with access control.
 
 -   [AlexLascarides](AlexLascarides)
 
--   [FredericLaurens](/FredericLaurens)
-
 -   [ElisabethLien](/ElisabethLien)
 
 -   [JanToreLonning](/JanToreLonning)
@@ -87,8 +85,6 @@ asterisk), so as to not interfere with access control.
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [MontserratMarimon](/MontserratMarimon)
-
--   [PavelMihaylov](PavelMihaylov)
 
 -   [YusukeMiyao](/YusukeMiyao)
 
@@ -121,8 +117,6 @@ asterisk), so as to not interfere with access control.
 -   [SanghounSong](SanghounSong)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
-
--   [TakaakiTanaka](/TakaakiTanaka)
 
 -   [JesseTseng](JesseTseng)
 
