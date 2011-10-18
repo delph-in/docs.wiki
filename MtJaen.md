@@ -10,17 +10,21 @@ system](MtJaenSmt) based on [Moses](http://www.statmt.org/moses/).
 Jaen is the elder sibling of [Noja](NoJa), the Norwegian-Japanese MT
 system.
 
-The first version of Jaen is described in:
-
--   Francis Bond, Stephan Oepen, Melanie Siegel, Ann Copestake, and Dan
-    Flickinger (2005)
-    -   [Open source machine translation with
-        DELPH-IN](http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-summit-osmt.pdf).
-        In *Open-Source Machine Translation: Workshop at MT Summit X*,
-        pp 15--22, Phuket.
-
 Some results can be found here: [MtJaenTanaka](MtJaenTanaka),
 [MtJaenFeedbackCleaning](MtJaenFeedbackCleaning).
 
 There are some note on how to set up an MT system with the DELPH-In
 tools in the [MT tutorial](MachineTranslationTutorial).
+
+## References
+
+-   Francis Bond, Stephan Oepen, Melanie Siegel, Ann Copestake, and Dan
+    Flickinger (2005) [Open source machine translation with
+    DELPH-IN](http://www2.nict.go.jp/x/x161/en/member/bond/pubs/2005-summit-osmt.pdf).
+    In *Open-Source Machine Translation: Workshop at MT Summit X*, pp
+    15--22, Phuket.
+
+-   Francis Bond, Stephan Oepen, Eric Nichols, Dan Flickinger, Erik
+    Velldal and Petter Haugereid (2011) [Deep Open Source Machine
+    Translation](http://www.springerlink.com/openurl.asp?genre=article&id=doi:10.1007/s10590-011-9099-4).
+    In *Machine Translation* **25**(2) 87-105
