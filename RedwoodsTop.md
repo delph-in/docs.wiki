@@ -45,8 +45,6 @@ which annotators considered more than one analysis active (*t-active
 &gt; 1*), typically where the ambiguity resides in tokenization
 alternatives.
 
-FIXME (update table)
-
 -   |             |                 |       |     |                 |       |     |                    |       |     |
     |-------------|:---------------:|:-----:|:---:|:---------------:|:-----:|:---:|:------------------:|:-----:|:---:|
     |             | **tactive = 0** |       |     | **tactive = 1** |       |     | **tactive &gt; 1** |       |     |
