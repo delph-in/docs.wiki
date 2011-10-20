@@ -43,7 +43,12 @@ for three sub-divisions, viz. rejected items (*t-active = 0*), fully
 disambiguated items (*t-active = 1*), and a small number of items for
 which annotators considered more than one analysis active (*t-active
 &gt; 1*), typically where the ambiguity resides in tokenization
-alternatives.
+alternatives. The profile name abbreviations are as follows: CB =
+Cathedral and Bazaar essay, CSLI = syntactic test suite, EC\* =
+ecommerce corpus, FRACAS = semantic test suite, HIKE and JH\* and PS\*
+and RONDANE and TG\* = LOGON corpus, MRS = semantic test suite, RTC\* =
+Tanaka corpus, SC\* = [SemCor](SemCor) corpus, TREC = TREC 9 corpus,
+WS\* = [WeScience](WeScience) corpus.
 
 -   |             |                 |       |     |                 |       |     |                    |       |     |
     |-------------|:---------------:|:-----:|:---:|:---------------:|:-----:|:---:|:------------------:|:-----:|:---:|
