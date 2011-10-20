@@ -36,7 +36,8 @@ only the Verbmobil and ecommerce corpora from earlier releases, but now
 also data from the LOGON Norwegian-English MT corpus, the
 [WeScience](WeScience) 100-article portion of the English Wikipedia and
 a portion of the semantically tagged subset of the Brown corpus
-(SemCor).
+(SemCor). The version of the grammar used in parsing this data is "ERG
+(1110)".
 
 The following table summarizes the Seventh Growth in terms of the total
 number of utterances, average string length, and average ambiguity rates
