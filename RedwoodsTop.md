@@ -28,14 +28,15 @@ grammar regression cycle with each new release of the ERG.
 
 # Current Development Status
 
-As of October 2011, we are in the process of releasing the [Seventh
-Growth](http://redwoods.stanford.edu/ftp/7th/), a substantially enlarged
-new revision of the Redwoods treebank, consisting of data sets from
-several distinct domains, including not only the Verbmobil and ecommerce
-corpora from earlier releases, but now also data from the LOGON
-Norwegian-English MT corpus, the [WeScience](WeScience) 100-article
-portion of the English Wikipedia and a portion of the semantically
-tagged subset of the Brown corpus (SemCor).
+As of October 2011, we are in the process of releasing the
+45,000-sentence [Seventh Growth](http://redwoods.stanford.edu/ftp/7th/),
+a substantially enlarged new revision of the Redwoods treebank,
+consisting of data sets from several distinct domains, including not
+only the Verbmobil and ecommerce corpora from earlier releases, but now
+also data from the LOGON Norwegian-English MT corpus, the
+[WeScience](WeScience) 100-article portion of the English Wikipedia and
+a portion of the semantically tagged subset of the Brown corpus
+(SemCor).
 
 The following table summarizes the Seventh Growth in terms of the total
 number of utterances, average string length, and average ambiguity rates
