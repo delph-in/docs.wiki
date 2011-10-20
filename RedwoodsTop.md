@@ -96,6 +96,7 @@ alternatives.
     | **WS11**    |       60        | 28.87 | 449 |     **598**     | 14.83 | 266 |         2          | 11.00 | 269 |
     | **WS12**    |       53        | 25.13 | 402 |     **627**     | 16.37 | 295 |         2          | 22.50 | 268 |
     | **WS13**    |       74        | 26.22 | 425 |     **800**     | 14.78 | 255 |         14         | 25.64 | 464 |
+    | **Totals**  |      2794       |       |     |    **44994**    |       |     |        139         |       |     |
 
 Earlier relevant Redwoods revisions include the [Second
 Growth](http://redwoods.stanford.edu/ftp/2nd/), [Third
