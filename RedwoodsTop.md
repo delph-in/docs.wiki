@@ -28,9 +28,7 @@ grammar regression cycle with each new release of the ERG.
 
 # Current Development Status
 
-FIXME
-
-As of February 2011, we are in the process of releasing the [Seventh
+As of October 2011, we are in the process of releasing the [Seventh
 Growth](http://redwoods.stanford.edu/ftp/7th/), a substantially enlarged
 new revision of the Redwoods treebank, consisting of data sets from
 several distinct domains, including not only the Verbmobil and ecommerce
@@ -39,11 +37,11 @@ Norwegian-English MT corpus, the [WeScience](WeScience) 100-article
 portion of the English Wikipedia and a portion of the semantically
 tagged subset of the Brown corpus (SemCor).
 
-The following table summarizes Fifth Seventh Growth in terms of the
-total number of utterances, average string length, and average ambiguity
-rates for three sub-divisions, viz. rejected items (*t-active = 0*),
-fully disambiguated items (*t-active = 1*), and a small number of items
-for which annotators considered more than one analysis active (*t-active
+The following table summarizes the Seventh Growth in terms of the total
+number of utterances, average string length, and average ambiguity rates
+for three sub-divisions, viz. rejected items (*t-active = 0*), fully
+disambiguated items (*t-active = 1*), and a small number of items for
+which annotators considered more than one analysis active (*t-active
 &gt; 1*), typically where the ambiguity resides in tokenization
 alternatives.
 
