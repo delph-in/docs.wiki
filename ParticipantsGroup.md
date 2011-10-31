@@ -100,6 +100,8 @@ asterisk), so as to not interfere with access control.
 
 -   [LauriePoulson](LauriePoulson)
 
+-   [JonathonRead](/JonathonRead)
+
 -   [IvanSag](/IvanSag)
 
 -   [UlrichSchaefer](UlrichSchaefer)
