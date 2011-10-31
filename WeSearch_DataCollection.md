@@ -65,7 +65,7 @@ a sentence like 'Check out these screenshots'
 The Linux wiki set was created following the method used for
 [WikiWoods](WikiWoods).
 
-# Preparation for L1
+# Data Preparation
 
 -   Given an HTML document, extract elements specified by a set of
     XPaths.
