@@ -62,29 +62,34 @@ sequence of seven distinct token spans at its core (note that the chart
 start and end vertices at this point do *not* correspond to the original
 ones), viz.
 
-      (112, 0, 2, <0:11>, 1, "‘Sun-", 0, "null", "NN" 1.0000)
-      (114, 0, 2, <0:11>, 1, "‘sun-", 0, "null")
-      (102, 2, 5, <1:13>, 1, "filled’,", 0, "null")
-      (107, 2, 5, <1:13>, 1, "filled’,", 0, "null", "JJ" 0.7540)
-      (109, 2, 5, <1:13>, 1, "filled’,", 0, "null", "NNP" 0.2211)
-      (96, 5, 6, <14:23>, 1, "well-", 0, "null")
-      (111, 5, 6, <14:23>, 1, "well-", 0, "null", "NN" 1.0000)
-      (104, 6, 7, <14:23>, 1, "kept", 0, "null")
-      (105, 6, 7, <14:23>, 1, "kept", 0, "null", "VBD" 0.4979)
-      (108, 6, 7, <14:23>, 1, "kept", 0, "null", "JJ" 0.3014)
-      (66, 7, 8, <24:32>, 1, "Mountain", 0, "null")
-      (110, 7, 8, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
-      (113, 7, 8, <24:32>, 1, "mountain", 0, "null")
-      (70, 8, 10, <33:38>, 1, "View.", 0, "null")
-      (106, 8, 10, <33:38>, 1, "View.", 0, "null", "NNP" 0.9591)
-      (115, 8, 10, <33:38>, 1, "view.", 0, "null")
+      (112, 0, 1, <0:11>, 1, "‘Sun-", 0, "null", "NN" 1.0000)
+      (114, 0, 1, <0:11>, 1, "‘sun-", 0, "null")
+      (102, 1, 2, <1:13>, 1, "filled’,", 0, "null")
+      (107, 1, 2, <1:13>, 1, "filled’,", 0, "null", "JJ" 0.7540)
+      (109, 1, 2, <1:13>, 1, "filled’,", 0, "null", "NNP" 0.2211)
+      (96, 2, 3, <14:23>, 1, "well-", 0, "null")
+      (111, 2, 3, <14:23>, 1, "well-", 0, "null", "NN" 1.0000)
+      (104, 3, 4, <14:23>, 1, "kept", 0, "null")
+      (105, 3, 4, <14:23>, 1, "kept", 0, "null", "VBD" 0.4979)
+      (108, 3, 4, <14:23>, 1, "kept", 0, "null", "JJ" 0.3014)
+      (66, 4, 5, <24:32>, 1, "Mountain", 0, "null")
+      (110, 4, 5, <24:32>, 1, "Mountain", 0, "null", "NNP" 1.0000)
+      (113, 4, 5, <24:32>, 1, "mountain", 0, "null")
+      (70, 5, 6, <33:38>, 1, "View.", 0, "null")
+      (106, 5, 6, <33:38>, 1, "View.", 0, "null", "NNP" 0.9591)
+      (115, 5, 6, <33:38>, 1, "view.", 0, "null")
 
 Note that, at this point in the processing pipeline, each token has an
 associated token feature structure (assuming a grammar that makes use of
-the token mapping layer) too, which are not shown in the above. Among
-others things, these token feature structures provide references to
-initial token identifiers, i.e. make explicit the correspondence
-relations between the two layers.
+the token mapping layer) too, which are not shown in the above. What may
+seem like duplicates in the above (e.g. tokens \#70 and \#115, which
+only differ in capitalization of the surface form) is typically further
+differentiated in terms of the associated feature structures, for
+example making a type distinction between 'native' vs. 'generic' tokens
+(see the [PetInput](PetInput) page for further discussion). Furthermore,
+these token feature structures provide references to initial token
+identifiers, i.e. make explicit the correspondence relations between the
+two layers.
 
 # Lexical Tokenization
 
