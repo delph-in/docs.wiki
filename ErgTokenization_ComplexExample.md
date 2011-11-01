@@ -6,13 +6,13 @@ seeking to apply a sequence classification model (e.g. a PoS tagger,
 supertagger, or uebertagger) prior to full parsing.
 
 In the following, we distinguish three levels of processing (see the
-[ErgTokenization](ErgTokenization) page for background): (a) *initial*
-tokenization, i.e. the result of string-level pre-processing (see the
-[ReppTop](ReppTop) page for details on pre-processing rules included
-with the ERG); (b) *internal* tokenization, the state of affairs
-immediately prior to lexical lookup, i.e. upon completion of the token
-mapping phase; and (c) *lexical* tokenization, by which we refer to the
-result of lexical instantiation, i.e. the segmentation between
+ErgTokenization/ComplexExample page for further background): (a)
+*initial* tokenization, i.e. the result of string-level pre-processing
+(see the [ReppTop](ReppTop) page for details on pre-processing rules
+included with the ERG); (b) *internal* tokenization, the state of
+affairs immediately prior to lexical lookup, i.e. upon completion of the
+token mapping phase; and (c) *lexical* tokenization, by which we refer
+to the result of lexical instantiation, i.e. the segmentation between
 instantiated lexical entries.
 
 Note that only level (a) has a 'flat' form, i.e. forms a single sequence
