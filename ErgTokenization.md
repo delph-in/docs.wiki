@@ -33,7 +33,9 @@ its input a lattice of tokens, each a structured object (aka typed
 feature structure). Please see the [PetInput](PetInput) page for
 additional background. In this view, string-level pre-processing and
 initial tokenization is the process of mapping a 'flat' string into a
-token lattice.
+token lattice. For further technical background and an example
+demonstrating a broad range of tokenization aspects, please see the page
+Erg Tokenization/Complex Example.
 
 In the standard setup for the ERG, this task is solved by means of
 so-called REPP (Regular Expression Pre-Processor) modules, which are
