@@ -58,15 +58,15 @@ in creating [WikiWoods](WikiWoods)).
 
 # Initial Parsing Results
 
-|               |           |              |            |               |          |          |         |
-|---------------|-----------|--------------|------------|---------------|----------|----------|---------|
-| **Section**   | **Items** | **Coverage** | **Length** | **Ambiguity** | **Time** | *Tokens* | *Types* |
-| NLP, wiki     | 11558     | 86.4%        | 18.0       | 10859         | 8.2      | 238059   | 19396   |
-| NLP, blog     | 46106     | 81.9%        | 15.5       | 8158          | 6.1      | 838592   | 41771   |
-| Linux, wiki   | 40738     | 85.0%        | 18.5       | 12407         | 9.6      | 843082   | 45783   |
-| Linux, blog   | 92280     | 83.7%        | 11.1       | 5151          | 3.9      | 1000683  | 48511   |
-| Linux, review | 14761     | 84.6%        | 18.1       | 10610         | 7.5      | 304672   | 13158   |
-| Linux, forum  | 85743     | 74.8%        | 11.0       | 4885          | 3.1      | 1115412  | 56673   |
+|               |           |              |            |               |          |         |       |
+|---------------|-----------|--------------|------------|---------------|----------|---------|-------|
+| **Section**   | **Items** | **Coverage** | **Length** | **Ambiguity** | **Time** | Tokens  | Types |
+| NLP, wiki     | 11558     | 86.4%        | 18.0       | 10859         | 8.2      | 238059  | 19396 |
+| NLP, blog     | 46106     | 81.9%        | 15.5       | 8158          | 6.1      | 838592  | 41771 |
+| Linux, wiki   | 40738     | 85.0%        | 18.5       | 12407         | 9.6      | 843082  | 45783 |
+| Linux, blog   | 92280     | 83.7%        | 11.1       | 5151          | 3.9      | 1000683 | 48511 |
+| Linux, review | 14761     | 84.6%        | 18.1       | 10610         | 7.5      | 304672  | 13158 |
+| Linux, forum  | 85743     | 74.8%        | 11.0       | 4885          | 3.1      | 1115412 | 56673 |
 
 Corpus statistics for each section. *Coverage* shows what precentage of
 items received an analysis (using the unadapted parser 'out of the
