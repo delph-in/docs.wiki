@@ -1,9 +1,13 @@
 # Background
 
 We are seeking to collect user-generated text to support the evaluation
-of parser adaptation across domain/genre. The proposal specifies five
-types of sources: Open Access Research Literature, Wikipedia, Technology
-Blogs, Product Reviews and User Forums.
+of parser adaptation across domain/genre. We are interested in a variety
+of registers: Open Access Research Literature, Wikipedia, Technology
+Blogs, Product Reviews and User Forums. Secondly we collect text from
+sources that discuess with the Linux operating system or natural
+language processing. The choice of these domains is motivated by our
+assumption that the users of the corpus will be more familiar with the
+language used in connection with these topics.
 
 # Collected Data
 
