@@ -7,24 +7,6 @@ Blogs, Product Reviews and User Forums.
 
 # Collected Data
 
-All data and scripts are in
-/ltg/jread/workspace/wesearch/data-collection. The content has been
-extracted by finding the most specific element that contains all the
-relevant text (for example, blog posts typically contain some element
-with an attribute indicating that is the content element). All mark-up
-related to rendering has been retained for now. Sentences were obtained
-from [tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/), the same
-program used when creating [WikiWoods](WikiWoods).
-
-|            |           |           |               |           |
-|------------|-----------|-----------|---------------|-----------|
-| **Domain** | **Genre** | **Texts** | **Sentences** | **Words** |
-| nlp        | blogs     | 1,638     | 47,400        | 709,744   |
-| linux      | blogs     | 2,847     | 97,821        | 1,033,425 |
-| linux      | forums    | 10,411    | 96,433        | 977,476   |
-| linux      | reviews   | 249       | 14,778        | 287,638   |
-| linux      | wiki      | 317       | 40,993        | 801,068   |
-
 NLP blogs were obtained in mid-April from the following sites:
 
 -   <http://blog.cyberling.org>
@@ -65,6 +47,32 @@ a sentence like 'Check out these screenshots'
 The Linux wiki set was created following the method used for
 [WikiWoods](WikiWoods).
 
+All data and scripts are in
+/ltg/jread/workspace/wesearch/data-collection. The content has been
+extracted by finding the most specific element that contains all the
+relevant text (for example, blog posts typically contain some element
+with an attribute indicating that is the content element). All mark-up
+related to rendering has been retained for now. Sentences were obtained
+from [tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/) (as used
+in creating [WikiWoods](WikiWoods)).
+
+|               |           |              |            |               |          |          |         |
+|---------------|-----------|--------------|------------|---------------|----------|----------|---------|
+| **Section**   | **Items** | **Coverage** | **Length** | **Ambiguity** | **Time** | *Tokens* | *Types* |
+| NLP, wiki     | 11558     | 86.4%        | 18.0       | 10859         | 8.2      | 238059   | 19396   |
+| NLP, blog     | 46106     | 81.9%        | 15.5       | 8158          | 6.1      | 838592   | 41771   |
+| Linux, wiki   | 40738     | 85.0%        | 18.5       | 12407         | 9.6      | 843082   | 45783   |
+| Linux, blog   | 92280     | 83.7%        | 11.1       | 5151          | 3.9      | 1000683  | 48511   |
+| Linux, review | 14761     | 84.6%        | 18.1       | 10610         | 7.5      | 304672   | 13158   |
+| Linux, forum  | 85743     | 74.8%        | 11.0       | 4885          | 3.1      | 1115412  | 56673   |
+
+Corpus statistics for each section. *Coverage* shows what precentage of
+items received an analysis (using the unadapted parser 'out of the
+box'), and *ambiguity* and *time* give an indication of average parsing
+complexity (for the 'vanilla' parser configuration). *Tokens* shows the
+token count of each section and *types* is the number of unique,
+non-punctuation tokens seen per section.
+
 # Data Preparation
 
 -   Given an HTML document, extract elements specified by a set of
@@ -74,6 +82,7 @@ The Linux wiki set was created following the method used for
     LI, PRE, DIV force line breaks.
 
 -   Simplify by:
+    -   removing non-human
     -   removing superfluous whitespace
     -   removing comments
     -   removing some attributes (e.g. HREF)
