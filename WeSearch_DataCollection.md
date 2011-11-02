@@ -88,7 +88,7 @@ non-punctuation tokens seen per section.
     LI, PRE, DIV force line breaks.
 
 -   Simplify by:
-    -   removing non-human
+    -   removing automatically generated text
     -   removing superfluous whitespace
     -   removing comments
     -   removing some attributes (e.g. HREF)
