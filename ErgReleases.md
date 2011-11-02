@@ -6,4 +6,8 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 
 # Release Procedure
 
--   \# re-generate core.smi \# update erg.hds \# update redwoods.xls
+1.  re-generate core.smi
+
+2.  update erg.hds
+
+3.  update redwoods.xls
