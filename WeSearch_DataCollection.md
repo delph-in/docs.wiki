@@ -56,6 +56,8 @@ related to rendering has been retained for now. Sentences were obtained
 from [tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/) (as used
 in creating [WikiWoods](WikiWoods)).
 
+# Initial Parsing Results
+
 |               |           |              |            |               |          |          |         |
 |---------------|-----------|--------------|------------|---------------|----------|----------|---------|
 | **Section**   | **Items** | **Coverage** | **Length** | **Ambiguity** | **Time** | *Tokens* | *Types* |
