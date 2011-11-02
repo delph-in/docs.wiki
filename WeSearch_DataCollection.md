@@ -69,22 +69,28 @@ The Linux wiki set was created following the method used for
 
 -   Given an HTML document, extract elements specified by a set of
     XPaths.
+
 -   Sentence segment using tokenizer adapted to handle HTML tags---P,
     LI, PRE, DIV force line breaks.
+
 -   Simplify by:
     -   removing superfluous whitespace
     -   removing comments
     -   removing some attributes (e.g. HREF)
     -   ersatzing CODE and IMG
+
 -   Filter CODE and IMG if they occur in isolation. Filter OL, UL,
     TABLE.
+
 -   Number items with CSDDDDDDIIIII0
--   Create profiles with only one source and up to 1,000 items. Do not
-    split documents across profiles.
+
+-   Create line-oriented [itsdb](/itsdb) import files with only one
+    source and up to 1,000 items. Do not split documents across
+    profiles.
 
 Output:
 
--   Profiles as lists of IDs and items.
+-   Profile import files as lists of IDs and items.
 -   Pointer file for each profile, with lines corresponding to items,
     with item start index in source document, and lists of pairs (start,
     length) indicating deletions.
