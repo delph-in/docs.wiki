@@ -5,8 +5,11 @@ relatively simple finite-state device used to prepare textual input for
 'deep' parsing (using DELPH-IN grammars).
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
-who is the original REPP designer and current maintainer. Please do not
-make substantial changes unless you (a) are quite certain of the
+who is the original REPP designer and current maintainer of the LKB
+implementation of REPP. REPP support in PET was provided by
+[RebeccaDridan](RebeccaDridan) (with some help by Stephan), and Rebecca
+continues to maintain the PET implementation of REPP. Please do not make
+substantial changes to this page unless you (a) are quite certain of the
 technical correctness of your revisions and (b) believe strongly that
 your changes are compatible with the general design and recommended use
 patterns for the REPP machinery, and the intentions of this page.
