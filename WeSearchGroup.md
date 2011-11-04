@@ -2,6 +2,8 @@
 
 -   [RebeccaDridan](RebeccaDridan)
 
+-   [DanFlickinger](DanFlickinger)
+
 -   [AngelinaIvanova](AngelinaIvanova)
 
 -   [StephanOepen](StephanOepen)
