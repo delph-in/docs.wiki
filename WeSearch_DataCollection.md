@@ -111,6 +111,50 @@ Output:
     length) indicating deletions.
 -   Cross-reference file with document ids CSDDDDDD and source URL.
 
+## Observed Tags
+
+|            |               |                                                                        |
+|------------|---------------|------------------------------------------------------------------------|
+| **Tag**    | **Frequency** | **Definition**                                                         |
+| p          | 51214         | paragraph                                                              |
+| br         | 39709         | single line break                                                      |
+| div        | 17426         | section in a document                                                  |
+| li         | 17267         | list item                                                              |
+| strong     | 8103          | strong text                                                            |
+| img        | 7329          | image                                                                  |
+| blockquote | 3474          | long quotation                                                         |
+| h1         | 3265          | Header 1                                                               |
+| code       | 2821          | computer code text                                                     |
+| td         | 2623          | cell in a table                                                        |
+| em         | 1320          | emphasized text                                                        |
+| h4         | 1313          | Header 4                                                               |
+| var        | 1166          | variable part of a text                                                |
+| h3         | 1051          | Header 3                                                               |
+| h2         | 988           | Header 2                                                               |
+| small      | 976           | small text                                                             |
+| tr         | 945           | row in a table                                                         |
+| param      | 211           | parameter for an object                                                |
+| ol         | 204           | ordered list                                                           |
+| font       | 184           | font, color and size for text (deprecated)                             |
+| table      | 183           | table                                                                  |
+| input      | 157           | input control                                                          |
+| th         | 146           | header cell in a table                                                 |
+| tt         | 115           | teletype text                                                          |
+| kbd        | 80            | keyboard text                                                          |
+| sup        | 76            | superscripted text                                                     |
+| s          | 71            | strikethrough text (deprecated)                                        |
+| tbody      | 68            | groups the body content in a table                                     |
+| sub        | 53            | subscripted text                                                       |
+| col        | 44            | attribute values for one or more columns in a table                    |
+| label      | 38            | label for an input element                                             |
+| dt         | 12            | term in a definition list                                              |
+| dd         | 10            | description of a term in a definition list                             |
+| acronym    | 6             | acronym                                                                |
+| dl         | 6             | definition list                                                        |
+| abbr       | 4             | abbreviation                                                           |
+| noscript   | 4             | an alternate content for users that do not support client-side scripts |
+| h5         | 2             | Header 5                                                               |
+
 # Other Potential Sources
 
 ## Open Access Research Literature
