@@ -95,6 +95,8 @@ prints the following (as of 2011.04.26):
         --cheap-hack
                     Add a blank morphological rule to irules.tdl (if it is
                     empty) to workaround a bug in Cheap.
+        --lkb
+                    Install the LKB binaries to a live site.
         --warning (-w)
                     Print warnings when running validate.
         --help (-h) [COMMAND]
@@ -139,7 +141,17 @@ prints the following (as of 2011.04.26):
                     commit your changes.
         unit-test (u)
                     Run all unit tests.
+        web-test (w)
+                    Run all web tests.
+        web-test-add (wa) PATH [comment]
+                    Add a new Selenium test with an optional comment.
+        web-test-remove (wr) TEST
+                    Remove a Selenium test.
         install (i) PATH
+                    Install a custom instance of the Grammar Matrix
+                    Customization System and Questionnaire at PATH (PATH may
+                    be a URL for remote installs).
+        install-homer (ih) PATH
                     Install a custom instance of the Grammar Matrix
                     Customization System and Questionnaire at the PATH
                     specified on the default server (Homer).
@@ -150,13 +162,22 @@ prints the following (as of 2011.04.26):
 
     EXAMPLES:
       matrix.py customize ../choices/Finnish
+      matrix.py c ../choices/Finnish
+      matrix.py customize-and-flop ../choices/Finnish
       matrix.py cf ../choices/Finnish
+      matrix.py validate ../choices/Finnish
       matrix.py v ../choices/Finnish
-      matrix.py --customizationroot=gmcs/ r
+      matrix.py --customizationroot=gmcs/ regression-test
       matrix.py -C gmcs/ r -v
       matrix.py -C gmcs/ r -cp vso-aux-before-vp Fore
       matrix.py -C gmcs/ ra Cree_choices Cree_test_suite
-      matrix.py -C gmcs/ install my_matrix
+      matrix.py -C gmcs/ ru Cree
+      matrix.py -C gmcs/ rr tiniest
+      matrix.py -C gmcs/ rn sujb-drop subj-drop
+      matrix.py -C gmcs install local/dir
+      matrix.py -C gmcs/ --lkb i uwcl@homer.u.washington.edu:~/public_html/my_matrix
+      matrix.py -C gmcs/ install-homer my_matrix
+      matrix.py -C gmcs/ --lkb ih my_matrix
       matrix.py -C gmcs/ vivify
 
 # Directory Structure
@@ -170,12 +191,11 @@ frozen snapshots (e.g. the version used for a dissertation, etc.), and
 detailed below explains the directories and files for a single branch
 (e.g. in trunk):
 
-    doc/         [publications and documents related to the system]
     gmcs/        [most of the code resides here]
-        80proof/          [grammars used in the 80proof paper]
         lib/              [Python libraries for internal code]
             hierarchy.py            [module for type hierarchies]
             tdlhierarchy.py         [module for tdl hierarchies]
+            itsdb.py                [module for itsdb profile creation]
         linglib/          [Libraries for linguistic phenomena]
             tests/                  [unit tests for linglib]
             agreement_features.py
@@ -191,25 +211,19 @@ detailed below explains the directories and files for a single branch
             morphotactics.py
             negation.py
             parameters.py
+            toolboximport.py
             verbal_features.py
             word_order.py
             yes_no_questions.py
         regression-tests/ [code and resources for regression testing]
-        sample-choices/   [sample choices files displayed on the live site]
         sql_profiles/     [code and resources for MatrixTDB]
-        templates/        [inputs for test-by-generation]
         tests/            [unit tests for the general system]
-        web/              [intended place for web questionnaire related files]
+        __init__.py       [gmcs packaging module]
         choices.py        [classes for working with choices files]
         customize.py      [primary code for customizing grammars]
         def_check.py      [module to check matrixdef]
         deffile.py        [module to interpret matrixdef for web presentation]
         generate.py       [module to aid in test-by-generation]
-        __init__.py       [gmcs packaging module]
-        matrix.cgi        [CGI script to handle web requests]
-        matrix.css        [style file for the questionnaire]
-        matrixdef         [website content definition]
-        matrix.js         [website-related functions]
         profiles.py       [MatrixTDB ... might be from old version]
         randgram.py       [out-of-date script to create a semi-random grammar]
         tdl.py            [module for dealing with TDL files]
@@ -220,5 +234,12 @@ detailed below explains the directories and files for a single branch
     lisp/        [various lisp scripts for Developers]
     matrix-core/ [the Matrix grammar files]
     modules/     [snippets of TDL and notes about analyses]
+    web/         [place for web questionnaire related files]
+        sample-choices/   [sample choices files displayed on the live site]
+        templates/        [inputs for test-by-generation]
+        matrix.css        [style file for the questionnaire]
+        matrixdef         [website content definition]
+        matrix.js         [website-related functions]
     install      [bash script for installing the code (e.g. to the live site)]
     matrix.py    [Python script for running customize, tests, install, etc.]
+    matrix.cgi   [CGI script to handle web requests]
