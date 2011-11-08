@@ -123,3 +123,87 @@ Checking status and committing changes:
     Sending        finnish.tdl
     Transmitting file data .
     Committed revision 2.
+
+## Git and Mercurial
+
+Both Git and Mercurial are distributed version control systems, so the
+process is slightly different.
+
+The Grammar Matrix Customization System will allow you to download a
+grammar already initialized with Git or Mercurial, so the next two
+commands may be unnecessary. If you have a grammar that has no version
+control configured, you can use the following command to initialize an
+empty repository and add files to it:
+
+In Git:
+
+    user@host:~/grammars/fin$ git init
+    user@host:~/grammars/fin$ git add .
+    # no output
+
+In Mercurial:
+
+    user@host:~/grammars/fin$ hg init
+    user@host:~/grammars/fin$ hg add
+    adding LICENSE
+    adding METADATA
+    ...
+    adding tsdb/skeletons/Relations
+
+You can check the status of the repositories with the following
+commands:
+
+In Git:
+
+    user@host:~/grammars/fin$ git status
+    # On branch master
+    #
+    # Initial commit
+    #
+    # Changes to be committed:
+    #   (use "git rm --cached <file>..." to unstage)
+    #
+    #       new file:   README
+    #       new file:   Version.lsp
+    ...
+    #       new file:   test_sentences
+    #
+
+In Mercurial:
+
+    user@host:~/grammars/fin$ hg st
+    A LICENSE
+    A METADATA
+    ...
+    A tsdb/skeletons/Relations
+
+If the changes are acceptable, you can commit them as follows:
+
+In Git (note there may be a message about Git settings regarding the
+username):
+
+    user@host:~/grammars/fin$ git commit -m "Initial commit."
+    [master (root-commit) abdb9b7] Initial commit.
+     Committer: user <user@host>
+
+     27 files changed, 6507 insertions(+), 0 deletions(-)
+     create mode 100644 README
+     create mode 100644 Version.lsp
+     ...
+     create mode 100644 test_sentences
+
+In Mercurial:
+
+    user@host:~/grammars/fin$ hg ci -m "Initial commit."
+    # no output
+
+The difference between SVN and Git or Mercurial is that a commit is for
+the repository initialized in the grammar directory, not a central
+repository elsewhere. One major benefit of this system is that you can
+commit and view changes without an internet connection. If you have an
+official branch for your grammar, you can "push" your local change
+history to the official location. The syntax of the push command depends
+on what kind of location you push to, so you should look up the specific
+command for your situation. Similarly, when you wish to retrieve changes
+from a remote branch, you can "pull" the changes and merge them into
+your local repository.
