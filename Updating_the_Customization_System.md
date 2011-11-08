@@ -146,3 +146,23 @@ way to use these is:
 
 -   This way, users viewing tickets or code in Trac can easily see the
     related changes to the project for each revision or bug.
+
+# Merge Issues
+
+Occasionally you may find upon merging a branch to or from trunk that
+SVN claims files were modified that were not. This may be a problem with
+svn:mergeinfo properties on files, which get modified on merges (note,
+the property is modified, not necessarily the file itself). You can
+check this property with the following command:
+
+    svn propget svn:mergeinfo path/
+
+In the Matrix repository, we merge to/from trunk and branches, not
+to/from subdirectories. If you merge to/from a subdirectory, spurious
+mergeinfo properties may be created, which will lead to these issues.
+These properties can be removed as follows:
+
+    svn propdel svn:mergeinfo path/
+
+Be sure to remove the properties from all branches that copied them, or
+it might get copied back again.
