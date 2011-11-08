@@ -13,13 +13,13 @@ LE Types. Mappings may be derived intuitively from inspection of a
 matrix](http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/tnt.le.confusion.pdf)
 detailing the choices of TNT with respect to LE types.
 
-An alternative approach is to programmatically find mappings based on
-the preferred outcomes of lexical filtering, (i.e. gains in parser
-efficiency versus losses in parser accuracy and coverage). These
-outcomes may be approximated by examining the relations between TNT
-precision, TNT recall and the lexical ambiguity of LE types.
+An alternative approach is to find mappings based on the preferred
+outcomes of lexical filtering, (i.e. gains in parser efficiency versus
+losses in parser accuracy and coverage). These outcomes may be
+approximated by examining the relations between TNT precision, TNT
+recall and the ambiguity of LE types.
 
-Frequency of LE types in JH0 parse forest:
+Frequency of LE types in JH0:
 
 |          |               |
 |----------|---------------|
