@@ -35,7 +35,7 @@ Frequency of LE types in JH0 parse forest:
 | pp       | 34,496        |
 | pt       | 3,864         |
 
-ROC plots of the TNT performance on the most frequent LE types
+Plots of the TNT performance on the most frequent LE types
 
 <http://dl.dropbox.com/u/680530/WeSearch/Lexical%20Filtering/roc.png>
 
