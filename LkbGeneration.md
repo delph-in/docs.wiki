@@ -96,7 +96,15 @@ This produces trigger rules of the form:
       FLAGS.TRIGGER "tomae_numcl" ].
 
 which should go into the trigger.mtr file until you decide how to
-trigger them..
+trigger them.
+
+Note, before redoing this (to see if you need any changes for a new
+version of the grammar) you should:
+
+-   delete all existing automatically generated rules
+-   delete the lexicon and generator cache
+-   load the grammar, index for generation
+-   run the above loop and then add to the trigger file
 
 ## ToDo
 
