@@ -1,56 +1,63 @@
 # agree : another grammar engineering environment
 
-A project to develop a system for processing DELPH-IN style TDL grammars
-within the .NET and Mono runtime environments.
+**A project to develop a system for processing DELPH-IN style TDL
+grammars within the .NET and Mono managed runtime environments.**
 
 *[UW CLMA](http://www.compling.uw.edu/) thesis work of
-[GlennSlayden](GlennSlayden), supervised by [EmilyBender](EmilyBender)*
+[GlennSlayden](GlennSlayden), supervised by
+[EmilyBender](EmilyBender)*  
+*Spencer Rarrick helps with developing the generator and testing with
+[Jacy](JacyTop).*
 
 ## Abstract
 
-### A new TDL parser and unification engine for the CLI
+### A new parser and generator for the DELPH-IN joint reference formalism
 
 The Common Language Infrastructure (CLI, ECMA-335) is a modern standard
 for architecting extensible, platform-independent software. Well-known
 implementations include Mono and Microsoft's .NET Framework. These
-relatively new environments enjoy the robust support of actively
+managed runtime environments enjoy the robust support of actively
 developed software, and incorporate decades of research and best
 practice experience in systems architecture and developer productivity.
 An aim of this project is to explore the suitability of this platform
-for a new suite of tools for processing DELPH-IN style TDL grammars.
+for a new suite of tools for processing DELPH-IN style TDL (Krieger and
+Schäfer 1994) grammars.
 
 Single-core performance having reached physical limits, the focus in
 high-performance computing now concerns multi-core processors.
 Accordingly, another goal of this project is to examine opportunities
-for concurrent programming in the processing of analytical grammars.
-This effort has led to the development of a low-lock, concurrent chart
-parser which exploits new deep operating system support for scalable,
-fine-grained concurrency.
+for concurrent programming in the processing of precision analytical
+grammars. This effort has led to the development of a low-lock,
+concurrent parse/generate chart which exploits new deep operating system
+support for scalable, fine-grained concurrency.
 
-## Project Status
+### TFS Representation
 
-As of April 2011, the system is able to run the [English Resource
-Grammar](http://www.delph-in.net/erg/) (Flickinger et al. 2000) and
-exactly duplicate all PET derivations for the Redwoods/Hike corpus. The
-system's regression test suite also includes smaller grammars such as
-the Thai matrix grammar. Having completed this correctness milestone,
-some performance work has been undertaken, and this has enabled the
-system to complete the Hike task with a throughput of 11,670
-unifications per second, compared to the LKB at 6,705 unif./sec. and PET
-at 53,283 unif./sec.
+Informed by Pereira (1985), Wroblewski (1987), Tomabechi (1991), and
+more recent work by van Lohuizen, a research goal is to investigate the
+efficiency--under the intensive demands that are characteristic of
+unification grammars--of *array TFS storage*, a representation that
+departs from the traditional allocation-per-node hypergraph approach.
+This internal DAG representation may minimize garbage collector activity
+in managed programming environments.
 
-Recent results pointed out limitations in the original 'feature-centric'
-idea (described below) and the system now uses a hybrid form of hashed
-edge storage in which a single TFS is no longer diffusely represented
-across centralized (global) edge pools. In particular, synchronization
-penalties for pools requiring concurrent access cancelled the
-anticipated benefits.
+Capitalizing on the observation that, in DELPH-IN grammars, the
+appropriate features for every type are invariant, this approach stores
+each TFS's nodes contiguously, indexed according to a hash that
+incorporates its hosting feature. Combined with careful application of
+C\# value types, this approach has demonstrated excellent parsing and
+generation performance in the .NET managed runtime environment.
 
-Ready to parse 6.03 seconds after loading the ERG and lexicon from TDL
-source, grammar loading is one area where the system generally
-outperforms the existing systems, which points to possible future
-application of this system in enabling a more on-line grammar editing
-workflow.
+------------------------------------------------------------------------
+
+## Project Status (December 2011)
+
+The system supports both parsing and generation. It has been tested with
+the [English Resource Grammar](http://www.delph-in.net/erg/) (Flickinger
+2002), [Jacy](JacyTop) grammar of Japanese (Siegel and Bender 2002), and
+other [Matrix](MatrixTop) grammars (Bender et al. 2002), notably a
+medium-small grammar of Thai (unpublished). Exact derivations have been
+validated versus PET for Redwoods (Oepen et al. 2000) corpora.
 
 The system has now also been built (with MonoDevelop) and tested on
 Mono.
@@ -63,16 +70,16 @@ following features:
 -   Robustly read, validate, and tokenize TDL grammars, providing
     precise indication of syntax errors;
 -   Build the type system and efficiently calculate the greatest lower
-    bound closure via a method that improves modestly on the Ait-Kaci
-    technique;
--   Load feature structures into an internal representation that is
-    hoped to support efficient TFS unification (see below)
+    bound closure;
+-   Internal representation of typed feature structures according to
+    "Array TFS Storage for Unification Grammars" (Slayden 2012)
 
 ### Unification Engine
 
--   Unify types with their constraints, properly handling coreferences
--   Fully expand the authored types/constraints
 -   Low-lock concurrency at the single-unification level
+-   Fallback unification (Slayden 2012) which simplifies the standard
+    method (Tomabechi 1991, 1992) by eliminating the COMP-ARC list data
+    structure.
 
 ### Morpholexical Analyzer
 
@@ -82,24 +89,22 @@ following features:
 
 -   Stand-off input token format with no whitespace assumptions
 
--   Chart token mapping empowers the parser and grammar to resolve
-    tokenization alternatives by publishing token character offsets in
-    runtime feature structures
-
 -   Inflection at any position of multi-word lexical entries
 
 -   LKB tokenization options: RegEx lexrule, irregs.tab
 
 -   Concurrent analysis (per input token)
 
-### Concurrency Chart Parser
+### Concurrent Parse-Generate Chart
 
+-   Lock-free coordination between active and passive edges via atomic
+    (interlocked) CPU instructions
+-   Single unified chart is shared between parser and generator,
+    abstracting only the difference in edge proximity condition
 -   Capitalizing on new OS support for lightweight tasks scheduled with
     sophisticated hill-climbing, work-stealing, and load-balancing, a
     new, non-blocking unification chart parser works by constructing a
     graph of fully asynchronous fine-grained match/unify tasks.
--   "Hyper-active" deferral (Oepen and Carroll, 2000) of active edge
-    realization
 -   Rule pre-filter (Kiefer et al. 1999)
 -   Additionally, the following grammar-opt-in techniques developed in
     the DELPH-IN community and elsewhere: KEY-daughter first,
@@ -119,29 +124,29 @@ following features:
 
 -   *future work:* selective unpacking
 
-### Concurrent Tactical Realization (as of August 2011)
+### MRS
 
--   MRS extraction and lexical entry lookup by EP
+-   In anticipation of convenient MRS re-writing and SEM-I transfer, a
+    rich MRS suite of interconnected C\# objects has been developed.
+-   This MRS suite is extracted from the higher-performance
+    parse/generation representation.
 
--   Early rejection of LEs by failure against permuted input
-    skolemization alignments
+### Concurrent Tactical Realization (Generation)
 
--   Rule avoidance by C-CONT evaluation
-
+-   LE skolemization permuted across (possibly repeated) EPs in the
+    input MRS and/or lexical entries.
+-   Rule skolemization and rule avoidance by C-CONT evaluation
 -   MTR trigger rule regex evaluation for vacuous lexical entry
     insertion
-
 -   'gen-ignore-rules', 'duplicate-lex-ids', etc. config settings
     support
-
 -   KEY-driven daughter instantiation
-
 -   Uses the same lock-free chart and concurrent agenda control as the
     parser
-
 -   Derivation read-out with reverse morphology reconstitution
-
--   *future work:* index accessibility filtering
+-   index accessibility filtering (Oepen and Carroll 2005)
+-   Chart cells indexed (separately, for active vs. passive) by number
+    of EPs covered.
 
 ### Application Notes
 
@@ -151,8 +156,8 @@ following features:
     multiple loaded grammars (see images below)
 -   Platform independent command processing enables console-based
     interactive use (i.e. on Mono)
--   Built-in support for the standard \[incr tsdb()\] testsuite database
-    format
+-   Built-in support for the standard \[incr tsdb()\] (Oepen and
+    Carroll 2000) testsuite database format
 -   As with most CLR software, the same executable binary should run on
     any combination of 32 or 64-bit Mono or .NET
 
@@ -164,37 +169,16 @@ following features:
 -   Parse chart display
 -   Note: WPF support will not be available on Mono
 
-## TFS Representation
-
-One research goal is to investigate the efficiency--under the intensive
-demands that are characteristic of unification grammars--of a diffuse
-***feature-centric TFS representation***. Informed by Pereira (1985),
-Wroblewski (1987), Tomabechi (1991), and recent work by van Lohuizen,
-this project tests an internal representation of DAGs which may minimize
-GC activity during parsing. While research attention since Pereira
-(1985) has focused on reducing the *number* of DAG copy operations, this
-work seeks to reduce the cost of the copy operation *itself*.
-Capitalizing on the observations that, in DELPH-IN grammars:
-
--   the type hierarchy is fixed, and
--   a feature can only be introduced at one place in the type hierarchy,
-
-this approach stores every edge in a hash list associated with its
-introducing feature, so a particular TFS instance actually has no
-centralized node manifestation. There is exactly one list for each
-feature, and this list freely mixes edges from any TFS for which the
-feature is appropriate. Since these lists only expand their capacity
-periodically, and typically do not contract when edges are abandoned for
-later reuse, it is hoped that operating system allocation penalties will
-be greatly reduced.
-
-Initial work with this model--belabored by extreme care in the
-considered application of C\# value types--has shown great promise for
-adequate performance in linguistic applications.
-
-<http://www.computational-semantics.com/webshare/20110214.png>
+<img src="http://www.computational-semantics.com/webshare/20110214.png" title="http://www.computational-semantics.com/webshare/20110214.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20110214.png" />
 
 ## References
+
+Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The grammar
+matrix: an open-source starter-kit for the rapid development of
+cross-linguistically consistent broad-coverage precision grammars. in
+*Proceedings of the 2002 workshop on Grammar engineering and evaluation
+- Volume 15 (COLING-GEE '02), Vol. 15.* Association for Computational
+Linguistics, Stroudsburg, PA, USA, 1-7.
 
 Ulrich Callmeier. 2001. Efficient Parsing with Large-Scale Unification
 Grammars. MA Thesis, Universität des Saarlandes - Fachrichtung
@@ -203,6 +187,15 @@ Informatik.
 Ulrich Callmeier. 2000. PET: a platform for experimentation with
 efficient HPSG processing techniques. *Natural Language Engineering*
 6(1): 99-107.
+
+Dan Flickinger. 2002. On building a more efficient grammar by exploiting
+types. *Natural Language Engineering, 6,* pp 15-28.
+
+Hans-Ulrich Krieger and Ulrich Schäfer. 1994. TDL: a type description
+language for constraint-based grammars. in Proceedings of the 15th
+conference on Computational linguistics - Volume 2 (COLING '94), Vol. 2.
+Association for Computational Linguistics, Stroudsburg, PA, USA,
+893-899.
 
 Bernd Kiefer, Hans-Ulrich Krieger, John Carroll, and Rob Malouf. 1999. A
 Bag of Useful Techniques for Efficient and robust Parsing. In
@@ -214,10 +207,24 @@ John Carroll, and Ann Copestake. 2000. Efficient feature structure
 operations without compilation. *Natural Language Engineering*,
 1(1):1-18.
 
+Stephan Oepen and John Carroll. 2000. Parser engineering and performance
+profiling. *Natural Language Engingeering 6, 1 (March 2000),* 81-97.
+
+Stephan Oepen, Kristina Toutanova, Stuart Shieber, Christopher Manning,
+Dan Flickinger, and Thorsten Brants. 2002. The LinGO Redwoods Treebank:
+Motivation and preliminary applications. in *Proceedings of the 19th
+International Conference on Computational Linguistics (COLING 2002),*
+pages 1253–7, Taipei, Taiwan.
+
 Fernando C. N. Pereira. 1985. A structure-sharing representation for
 unification-based grammar formalisms. In *Proceedings of the 23rd Annual
 Meeting of the Association for Computational Linguistics*. Chicago, IL,
 8-12 July 1985, pages 137-144.
+
+Melanie Siegel and Emily M. Bender (2002): Efficient Deep Processing of
+Japanese. In *Proceedings of the 3rd Workshop on Asian Language
+Resources and International Standardization. Coling 2002 Post-Conference
+Workshop.* Taipei, Taiwan.
 
 Hideto Tomabechi. 1991. Quasi-destructive graph unification. In
 *Proceedings of the 29th Annual Meeting of the Association for
@@ -253,8 +260,8 @@ David A. Wroblewski. 1987. Nondestructive graph unification. In
 
 ## Past Images
 
-<http://www.computational-semantics.com/webshare/20110131.png>
+<img src="http://www.computational-semantics.com/webshare/20110131.png" title="http://www.computational-semantics.com/webshare/20110131.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20110131.png" />
 
-<http://www.computational-semantics.com/webshare/20101019.png>
+<img src="http://www.computational-semantics.com/webshare/20101019.png" title="http://www.computational-semantics.com/webshare/20101019.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20101019.png" />
 
-<http://www.computational-semantics.com/webshare/20100918.png>
+<img src="http://www.computational-semantics.com/webshare/20100918.png" title="http://www.computational-semantics.com/webshare/20100918.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20100918.png" />
