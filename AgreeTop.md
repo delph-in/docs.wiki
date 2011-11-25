@@ -169,7 +169,7 @@ following features:
 -   Parse chart display
 -   Note: WPF support will not be available on Mono
 
-<img src="http://www.computational-semantics.com/webshare/20110214.png" title="http://www.computational-semantics.com/webshare/20110214.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20110214.png" />
+<img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" />
 
 ## References
 
@@ -260,8 +260,10 @@ David A. Wroblewski. 1987. Nondestructive graph unification. In
 
 ## Past Images
 
-<img src="http://www.computational-semantics.com/webshare/20110131.png" title="http://www.computational-semantics.com/webshare/20110131.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20110131.png" />
+<img src="http://www.agree-grammar.com/webshare/20110214.png" title="http://www.agree-grammar.com/webshare/20110214.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20110214.png" />
 
-<img src="http://www.computational-semantics.com/webshare/20101019.png" title="http://www.computational-semantics.com/webshare/20101019.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20101019.png" />
+<img src="http://www.agree-grammar.com/webshare/20110131.png" title="http://www.agree-grammar.com/webshare/20110131.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20110131.png" />
 
-<img src="http://www.computational-semantics.com/webshare/20100918.png" title="http://www.computational-semantics.com/webshare/20100918.png" class="external_image" alt="http://www.computational-semantics.com/webshare/20100918.png" />
+<img src="http://www.agree-grammar.com/webshare/20101019.png" title="http://www.agree-grammar.com/webshare/20101019.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20101019.png" />
+
+<img src="http://www.agree-grammar.com/webshare/20100918.png" title="http://www.agree-grammar.com/webshare/20100918.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20100918.png" />
