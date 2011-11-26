@@ -116,7 +116,7 @@ following features:
 -   Ambiguity packing with exhaustive unpacking (Oepen and
     Carroll, 2000)
 
-### Maxent Parse Selection (as of August 2011)
+### Maxent Parse Selection
 
 -   Read (e.g.) redwoods.mem model
 
