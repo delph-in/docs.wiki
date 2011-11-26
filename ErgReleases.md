@@ -14,6 +14,10 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 
 # Re-Generate the Core SEM-I
 
+      (with-open-file (stream "~/src/logon/lingo/terg/new.smi"
+                       :direction :output :if-exists :supersede)
+        (mt::print-semi (mt:construct-semi) :format :compact :stream stream))
+
 # Validate and Update the Head Table
 
       (tsdb::read-heads "~/src/logon/lingo/terg/erg.hds" :test t)
