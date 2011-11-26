@@ -4,8 +4,8 @@
 grammars within the .NET and Mono managed runtime environments.**
 
 *[UW CLMA](http://www.compling.uw.edu/) thesis work of
-[GlennSlayden](GlennSlayden), supervised by
-[EmilyBender](EmilyBender)*  
+[GlennSlayden](GlennSlayden), supervised by [EmilyBender](EmilyBender).
+Thesis reader [StephanOepen](StephanOepen).*  
 *Spencer Rarrick helps with MaxEnt parse selection, generation, and
 testing with [Jacy](JacyTop).*
 
