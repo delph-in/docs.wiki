@@ -6,8 +6,8 @@ grammars within the .NET and Mono managed runtime environments.**
 *[UW CLMA](http://www.compling.uw.edu/) thesis work of
 [GlennSlayden](GlennSlayden), supervised by
 [EmilyBender](EmilyBender)*  
-*Spencer Rarrick helps with developing the generator and testing with
-[Jacy](JacyTop).*
+*Spencer Rarrick helps with [MaxEnt](/MaxEnt) parse selection,
+generation, and testing with [Jacy](JacyTop).*
 
 ## Abstract
 
