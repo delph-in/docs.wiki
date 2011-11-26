@@ -23,11 +23,14 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 By default, the Maximum Entropy training scripts (re-)generate a fresh
 feature cache, hence the following two jobs must *not* run in parallel
 
-      sbatch ${LOGONROOT}/uio/titan/redwoods --redwoods --run train.wescience.lisp
+      sbatch ${LOGONROOT}/uio/titan/redwoods \
+        --redwoods --run train.wescience.lisp
 
-      sbatch ${LOGONROOT}/uio/titan/redwoods --redwoods --run train.redwoods.lisp
+      sbatch ${LOGONROOT}/uio/titan/redwoods \
+        --redwoods --run train.redwoods.lisp
 
 For the time being, there is only one PCFG model, trained off the full
 (non-testing) Redwoods collection:
 
-      sbatch ${LOGONROOT}/uio/titan/redwoods --redwoods --run pcfg.lisp
+      sbatch ${LOGONROOT}/uio/titan/redwoods \
+        --redwoods --run pcfg.lisp
