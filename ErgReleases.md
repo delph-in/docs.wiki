@@ -36,3 +36,7 @@ For the time being, there is only one PCFG model, trained off the full
 
       sbatch ${LOGONROOT}/uio/titan/redwoods \
         --redwoods --run pcfg.lisp
+
+# Update Summary Statistics of Redwoods Treebanks
+
+# Populate the Lexical Type Database
