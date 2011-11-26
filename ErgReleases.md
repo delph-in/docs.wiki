@@ -11,3 +11,9 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 2.  update erg.hds
 
 3.  update redwoods.xls
+
+# Re-Generate the Core SEM-I
+
+# Validate and Update the Head Table
+
+      (tsdb::read-heads "~/src/logon/lingo/terg/erg.hds" :test t)
