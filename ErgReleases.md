@@ -14,9 +14,15 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 
 # Re-Generate the Core SEM-I
 
-      (with-open-file (stream "~/src/logon/lingo/terg/new.smi"
+The bulk of the semantic interface (SEM-I) is auto-generated from the
+lexicon (recorded as core.smi):
+
+      (with-open-file (stream "~/src/logon/lingo/terg/core.smi"
                        :direction :output :if-exists :supersede)
         (mt::print-semi (mt:construct-semi) :format :compact :stream stream))
+
+The master file erg.smi is manually maintained and includes the
+auto-generated entries.
 
 # Validate and Update the Head Table
 
