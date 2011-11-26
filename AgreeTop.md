@@ -169,6 +169,7 @@ following features:
 -   Parse chart display
 -   Note: WPF support will not be available on Mono
 
+<img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" />
 <img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" />
 
 ## References
