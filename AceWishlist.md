@@ -31,3 +31,8 @@ parentheses).
 -   Support for flow control (iteration on groups) in chart mapping (???
     ; largely implemented now; requested by
     [BertholdCrysmann](BertholdCrysmann))
+
+-   Runtime options for memory limits (forest and unpacking) (medium)
+
+-   Report errors during grammar loading: no REPP, no semantic index
+    (current behavior: crash) (high)
