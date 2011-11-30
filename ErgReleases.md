@@ -39,4 +39,19 @@ For the time being, there is only one PCFG model, trained off the full
 
 # Update Summary Statistics of Redwoods Treebanks
 
+Since its October 2010 release, the ERG includes a spreadsheet that
+summarizes key statistics of the gold-standard profiles that comprise
+the Redwoods Treebank. The raw data for addition to the file
+redwoods.xls can be generated automagically:
+
+      (loop
+          with *phenomena* = nil
+          with *statistics-aggregate-dimension* = :phenomena
+          with *statistics-all-rejections-p* = t
+          with *tsdb-home* = (logon-directory "lingo/terg/tsdb/gold" :string)
+          initially (purge-profile-cache :all)
+          for db in (find-tsdb-directories)
+          for name = (get-field :database db)
+          do (analyze-trees name :append "/tmp/redwoods.csv" :format :csv))
+
 # Populate the Lexical Type Database
