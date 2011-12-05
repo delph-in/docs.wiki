@@ -172,6 +172,22 @@ following features:
 <img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" />
 <img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" />
 
+The project is also investigating novel visualization technologies for
+grammar engineering and pedagogical use. Shown below is a
+three-dimensional view of an authored constraint definition superimposed
+over its expanded feature structure. Because the structures are aligned,
+there are spaces in the definition to account for constraints supplied
+by other structures. Multi-layer views can show the contributions from
+each definition which make a feature structure well-formed.
+
+The view can be manipulated on any axis to freely explore relationships
+amongst the authored rules. Although the WPF environment makes such
+renderings easy to implement, an ongoing challenge is to find a visual
+presentation with the simplicity and elegance requisite for truly
+facilitating linguistic insight.
+
+<img src="http://www.agree-grammar.com/webshare/20111206.png" title="http://www.agree-grammar.com/webshare/20111206.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111206.png" />
+
 ## References
 
 Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The grammar
