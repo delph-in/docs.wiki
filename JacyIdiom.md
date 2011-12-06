@@ -325,5 +325,11 @@ Just copy and paste the following descriptions.
 
 ### globals.lsp
 
+Finally, the presence of the following is what actually turns on idiom
+processing in the LKB. When \*non-idiom-root\* is configured, *all*
+completed parses (spanning parses which match a root condition) are
+checked for idioms, *except* for those which are compatible with the
+instance specified.
+
     (defparameter *non-idiom-root*
         'root_non_idiom )
