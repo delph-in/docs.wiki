@@ -17,10 +17,9 @@ Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\
 
 -   Variable is the name of the form field, consisting of alphanumeric
     characters, \_, and -. Generally, variable names should consist of
-    English words or abbreviations separated by -; in the future the \_
-    character will be used to separate iterated sections of variable
-    names. Thus, variable names are described the the following regular
-    expression: (\[-a-zA-Z\]+\[0-9\]+\_)\*\[-a-zA-Z\]+
+    English words or abbreviations separated by -. Iterable choices are
+    separated by \_. Thus, variable names are described the the
+    following regular expression: (\[-a-zA-Z\]+\[0-9\]+\_)\*\[-a-zA-Z\]+
 
 -   Friendly-Name is an English-language name for the form field that
     will appear in the main page of the questionnaire
@@ -67,7 +66,39 @@ Select (which creates drop-downs) may also have additional syntax. A
 'select' line may be followed by one or more lines specifying the values
 in the drop-down. These values can be defined overtly as radio button
 values are defined above. Alternatively, or in addition, select lines
-may be followed by a 'fill' statement that can take zero or more
+may be followed by 'fill' statements that can take zero or more
 arguments, e.g., fillregex p=number\[0-9\]+\_name n=1, where the
 arguments in this example are p=pattern and n=1. Possible arguments are
 defined in deffile.py.
+
+**fill commands**
+
+The possible fill commands are as follows:
+
+-   |                                |                                                                                                                                                                                |
+    |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | fillregex p=REGEXPATTERN (n=1) | Searches item on current page matching the regular expression REGEXPATTERN. If n=1 is given, only the variable name will be displayed, rather than "variable (friendly)" names |
+    | fillnames c=CATEGORY           | Fill with feature names from CATEGORY                                                                                                                                          |
+    | fillvalues p=PATTERN (l=1)     | Fill with values from PATTERN. If l=1 is given, PATTERN is just a feature name. Otherwise it is a key specifying an element on the page                                        |
+    | fillverbpat                    | (No arguments) Fill with verb patterns (currently "intransitive" and "transitive")                                                                                             |
+    | fillnumbers                    | (No arguments) Fill with the number features                                                                                                                                   |
+    | fillcache c=CACHENAME          | Fill with items in the cache CACHENAME. The cache is created with a Cache command (see below)                                                                                  |
+
+**Choice Caching**
+
+A questionnaire page does not have direct access to the choices file or
+other questionnaire subpages, so if you need values from other pages you
+can use a Cache command to store them in a Javascript array.
+
+Cache CACHENAME REGEXPATTERN DISPLAYSUBKEY
+
+The Javascript variable will be called CACHENAME, and will include any
+items matching REGEXPATTERN. This regular expression must match the
+beginning of the choice key, but is not required to match the end of the
+key. Thus, if you want to get non-terminal choices (e.g. noun1, but not
+noun1\_name, noun1\_feat1\_name, etc), use a $ at the end of the
+pattern. DISPLAYSUBKEY, if provided, is used to get the choice value
+displayed in the questionnaire. For instance, if you want to cache all
+nouns, but want them to be displayed by their name, use the following:
+
+Cache nouns noun\[0-9\]+$ name
