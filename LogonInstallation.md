@@ -68,9 +68,10 @@ LOGON tree recommended for typical users. Continuous development, on the
 other hand, proceeds on the SVN *trunk*. Thus, to obtain 'bleeding-edge'
 test snapshots of the LOGON software, it may also be feasible to use SVN
 to obtain the current development trunk, say if a specific new feature
-is required that is not yet availabled in a tagged release. As of July
-2009, the current release version is called Barcelona. In the following,
-we will assume that users install this release.
+is required that is not yet availabled in a tagged release. The most
+recent stable release is called Barcelona and dates from mid-2009. In
+the following, we will assume that users install the current development
+trunk.
 
 Finally, the LOGON tree comprises tens of thousands of files, totaling
 several gigabytes of disk space. There is an open-source *core* that is
