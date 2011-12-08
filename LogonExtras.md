@@ -41,7 +41,7 @@ while other parts require user authentication), LOGON co-developers with
 SVN user accounts should connect through a different URL, viz.
 http://logon.emmtee.net/, for example:
 
-      svn checkout http://logon.emmtee.net/tags/barcelona logon
+      svn checkout http://logon.emmtee.net/trunk logon
 
 In fact, both URLs (svn.emmtee.net and logon.emmtee.net) connect to the
 same physical SVN repository, they only differ in how they handle
@@ -61,11 +61,11 @@ distinction between *tagged* releases and the on-going *trunk* of
 development. Again, in adapting the example SVN commands suggested
 below, one may have to adapt directory names systematically (i.e. in
 ways that should be obvious), to reflect the choice of LOGON version
-currently installed. As of mid-2009, we will assume that users install
-the *Barcelona* release. The [LogonSvn](LogonSvn) page provides
-instructions for using the SVN *switch* command to convert an existing
-local copy to another release, for example updating from the frozen
-*Barcelona* release to the cutting-edge *trunk* version.
+currently installed. As of mid-2011, we will assume that users install
+the *trunk* release. The [LogonSvn](LogonSvn) page provides instructions
+for using the SVN *switch* command to convert an existing local copy to
+another release, for example updating from the frozen *Barcelona*
+release to the cutting-edge *trunk* version.
 
 # (1) English Redwoods Treebanks (Public)
 
@@ -79,7 +79,7 @@ not the treebanks or corresponding version of the ERG. To download the
 complete data, execute the following:
 
       cd $LOGONROOT/lingo/redwoods
-      svn switch $LOGONSVN/extras/barcelona/lingo/redwoods
+      svn switch $LOGONSVN/extras/trunk/lingo/redwoods
 
 The SVN *switch* command makes a sub-directory of an SVN-controlled tree
 point to a different module from the same repository (i.e. it does not
@@ -94,7 +94,7 @@ disambiguated. To install the Hinoki treebank, replacing the stub
 directory that is part of the core distribution, run the following:
 
       cd $LOGONROOT/ntu/hinoki
-      svn switch $LOGONSVN/extras/barcelona/ntu/hinoki
+      svn switch $LOGONSVN/extras/trunk/ntu/hinoki
 
 # (3) Test Version of the ERG (Public)
 
@@ -155,7 +155,7 @@ valid ACL 8.1 license. Use the following command to download the Lisp
 compiler:
 
       cd $LOGONROOT/franz
-      svn switch $LOGONSVN/extras/barcelona/franz
+      svn switch $LOGONSVN/extras/trunk/franz
 
 However, even though we provide the base Lisp files (including all
 software updates provided by the original vendor) and customized Lisp
