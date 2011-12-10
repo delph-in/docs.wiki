@@ -11,12 +11,7 @@ parentheses).
 
 -   Full support for the transfer formalism (medium)
 
--   Ability to run ACE as a generation server (???)
-
 -   More complete LUI support, e.g. chart browser, MRS browser (???)
-
--   Fix the missing token structures on generation derivation trees
-    (high)
 
 -   Time profiling for generation (medium)
 
@@ -32,7 +27,10 @@ parentheses).
     ; largely implemented now; requested by
     [BertholdCrysmann](BertholdCrysmann))
 
--   Runtime options for memory limits (forest and unpacking) (medium)
-
 -   Report errors during grammar loading: no REPP, no semantic index
-    (current behavior: crash) (high)
+    (current behavior: crash) (high) (fixed?)
+
+-   More complete YY mode support: multiple POS tags, with probabilities
+    (???)
+
+-   More complete YY mode support: rule chain specification (???)
