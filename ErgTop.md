@@ -10,7 +10,7 @@ needed for application development.
 -   [Lexical Types](ErgLeTypes)
 
 -   [Lexical Type
-    Database](http://lingo.stanford.edu/~danf/cgi-bin/ERG_0907/list.cgi)
+    Database](http://lingo.stanford.edu/~danf/cgi-bin/ERG_1111/list.cgi)
 
 -   [Syntactic and Lexical Rules](ErgRules)
 
