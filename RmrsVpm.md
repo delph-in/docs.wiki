@@ -205,7 +205,7 @@ grammar wants to make available in its interface (in principle, the
 SEM-I could also provide additional layers of hierarchical relations,
 i.e. ones that hold at the MRS level but are not part of the
 grammar-internal hierarchy). The SEM-I could then be imported into its
-own hierarchy, possible in a private namespace per grammar, such that
+own hierarchy, possibly in a private namespace per grammar, such that
 multiple MRS-level hierarchies can be loaded in parallel, e.g.
 corresponding to source and target language in transfer.
 
