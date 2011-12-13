@@ -91,7 +91,7 @@ Uses of paraphrasing
     -   e.g. allow "possible\_rel" which maps to "can\_rel" and
         "be\_able\_to\_rel". Non-English users shouldn't have to care.
 
-How is working on Paraphrase/rule extraction?
+Who is working on Paraphrase/rule extraction?
 
 -   Mischa, Wang, Eric, Stephan (dictionary) all MT
 -   It would be nice to share tools
