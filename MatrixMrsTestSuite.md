@@ -25,6 +25,9 @@ the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
 -   [Mandarin](MatrixMrsTestSuiteZhTw) (Taiwan; Traditional characters)
 
+-   [MatrixMrsTestSuiteMandarin](MatrixMrsTestSuiteMandarin) (Simplified
+    characters)
+
 -   [Russian](MatrixMrsTestSuiteRu)
 
 -   [Bulgarian](MatrixMrsTestSuiteBg)
