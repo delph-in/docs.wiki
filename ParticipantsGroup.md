@@ -98,8 +98,6 @@ asterisk), so as to not interfere with access control.
 
 -   [WoodleyPackard](/WoodleyPackard)
 
--   [LauriePoulson](LauriePoulson)
-
 -   [JonathonRead](/JonathonRead)
 
 -   [IvanSag](/IvanSag)
