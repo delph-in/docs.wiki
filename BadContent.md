@@ -315,6 +315,7 @@
     anchuang.com.cn
     andyedf.de
     angenehmen-aufenthalt.de
+    angrybirdsblog\.com
     animalsex-movies-archive.com
     animalsex-pics-gallery.com
     anime1.org
@@ -722,6 +723,7 @@
     cialis-online-1.qn.com
     cialisusa.bravehost.com
     ciscochina.com
+    citicardscom\.net
     claireburgos.com
     clamber.de
     clanbov.com
@@ -869,6 +871,7 @@
     dentalinsurancehealth.com
     department-storez.com
     desiraesworld.com
+    destindia-internships\.com
     deutschlandweite-immobilienangebote.de
     devonanal.com
     devon-daniels.com
@@ -1438,6 +1441,7 @@
     houseclub.com.cn
     how-quit-smoking.com
     how-to-make-money-investment.info
+    howtomakedubstep\.co\.uk
     hp-ibm.com
     hs168.com
     ht-sensor\.com
@@ -2112,6 +2116,8 @@
     paisleydevelopmentassociation.org
     paite.net
     pajara.to
+    pandoraaustraliastockists\.com
+    pandorajewelryco\.com
     panpanddc.com
     pantandsocks.co.uk
     paperscn.com
@@ -2816,6 +2822,7 @@
     unexpectedmovement.b4net.lt
     uni-card.ru
     universalplastic.com
+    unlockuriphonenow\.com
     unscramble.de
     unterm-rock.us
     uoo.com
@@ -4700,6 +4707,12 @@
     kanayorecommends\.com
     goosejakkedk\.com
     kontaktlinserna\.com
+    prestigeweddinginvitations\.com
+    sum-security\.com
+    pandoraaustraliastockists\.com
+    angrybirdshub\.com
+    onlinepokered\.com
+    downloadfullgamesfree\.net
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
