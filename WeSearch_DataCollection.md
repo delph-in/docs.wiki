@@ -113,6 +113,8 @@ Output:
 
 # Parsing Results on clean data
 
+*(wiki results just copied from above)*
+
 |               |           |              |            |          |        |
 |---------------|-----------|--------------|------------|----------|--------|
 | **Section**   | **Items** | **Coverage** | **Length** | **Time** | Tokens |
