@@ -111,6 +111,18 @@ Output:
     length) indicating deletions.
 -   Cross-reference file with document ids CSDDDDDD and source URL.
 
+# Parsing Results on clean data
+
+|               |           |              |            |          |        |
+|---------------|-----------|--------------|------------|----------|--------|
+| **Section**   | **Items** | **Coverage** | **Length** | **Time** | Tokens |
+| NLP, wiki     | 11558     | 86.4%        | 18.0       | 8.2      | 238059 |
+| NLP, blog     | 38498     | 80.8%        | 17.6       | 8.3      | 676080 |
+| Linux, wiki   | 40738     | 85.0%        | 18.5       | 9.6      | 843082 |
+| Linux, blog   | 64520     | 82.3%        | 13.2       | 5.7      | 854157 |
+| Linux, review | 13430     | 80.4%        | 19.8       | 9.2      | 266063 |
+| Linux, forum  | 54249     | 82.0%        | 14.8       | 5.6      | 802736 |
+
 ## Observed Tags
 
 |            |               |                                                                        |
