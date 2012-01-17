@@ -44,7 +44,6 @@ the following:
       This standard runtime copy of Allegro CL was built by:
          [TC13152] Universitetet i Oslo (IFI)
 
-      ; Loading /ltg/oe/.lkbrc
       ; Loading /ltg/oe/src/logon/dot.tsdbrc
 
       [...]
