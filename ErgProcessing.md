@@ -30,7 +30,7 @@ running the system, from the command line:
       ./parse --binary --erg+tnt --best 1 --text /tmp/test.txt
 
 Here, the assumption is that the file /tmp/test.txt provides a
-newline-separated list of strings (using Un\*x-style newline
+newline-separated list of strings (using Un\*x-style line break
 conventions), where each line will be fed to the parser for syntactic
 analysis.
 
@@ -54,15 +54,15 @@ the following:
       [t40002] total elapsed parse time 0.4s; 3 items; avg time per item 0.1333s
       flush-cache(): flushing `erg/1111/test/12-01-17/pet' cache ... done.
 
-The numbers following each parser input on the last few lines of the
-above record various statistics, for example (a) producing a single
-analysis in all cases (meaning the grammar was able to assign a parse to
-each of these utterances, and reflecting that the --best 1 option in our
-example command asks for only the most probably analysis to be
-extracted); (b) taking between 110 and 190 miliseconds per sentence; or
-(c) requiring between 26 and 45 megabytes of dynamic memory while
-parsing one sentence. More detailed information about the batch parsing
-process is available through the
+The numbers following each parser input on the last few lines above
+record various statistics, for example (a) producing a single analysis
+in all cases (meaning the grammar was able to assign a parse to each of
+these utterances, and reflecting that the --best 1 option in our example
+command asks for only the most probably analysis to be extracted); (b)
+taking between 110 and 190 miliseconds per sentence; or (c) requiring
+between 26 and 45 megabytes of dynamic memory while parsing one
+sentence. More detailed information about the batch parsing process is
+available through the
 [LogonProcessing/BatchParsing](LogonProcessing_BatchParsing) page.
 
 As a side effect of the above run, parsing results and statistics were
