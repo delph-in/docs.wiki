@@ -70,5 +70,14 @@ As a side effect of the above run, parsing results and statistics were
 written into a simple (file-based and textual database), a so-called
 competence and performance profile, which for our running example will
 be located in a newly created sub-directory called
-erg/1111/test/12-01-17/pet within the so-called [itsdb](/itsdb) database
-home lingo/lkb/src/tsdb/home/ inside the LOGON tree.
+erg/1111/test/12-01-17/pet within the so-called [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) database home
+lingo/lkb/src/tsdb/home/ inside the LOGON tree.
+
+While it is possible to operate on the profile directory, it may be more
+convenient (for non-expert users) to export key elements of each parsing
+result into a (slightly) more human-readable form. To do so, a command
+like the following can be be used (where the name of the profile holding
+parsing results needs to reflect the current date, of course):
+
+      ./redwoods --binary --erg --export derivation,tree,mrs,eds erg/1111/test/12-01-17/pet
