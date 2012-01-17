@@ -14,15 +14,17 @@ by far most straightforward way of installing a complete DELPH-IN
 toolchain is through the so-called LOGON distribution (see the page
 [LogonTop](LogonTop) for background). On any reasonably recent Linux
 distribution (running on 32- or 64-bit x86 derivatives), do the
-following:
+following (note that the full installation requires several gigabytes of
+available disk space, and the process of downloading the full tree can
+take between a couple of minutes or hours):
 
       svn co http://svn.emmtee.net/trunk logon
 
 For the full functionality of the LOGON tree, there is a certain amount
 of first-time configuration, documented as Step (1) on the
 [LogonInstallation](LogonInstallation) page. However, to just parse a
-sequence of sentences, it should work to directly move on to running the
-system:
+sequence of sentences, it should work to directly move on to just
+running the system, from the command line:
 
       cd logon
       ./parse --binary --erg+tnt --best 1 --text /tmp/test.txt
@@ -31,3 +33,42 @@ Here, the assumption is that the file /tmp/test.txt provides a
 newline-separated list of strings (using Un\*x-style newline
 conventions), where each line will be fed to the parser for syntactic
 analysis.
+
+If all goes well, the above command should produce output somewhat like
+the following:
+
+      International Allegro CL Enterprise Edition
+      8.2 [64-bit Linux (x86-64)] (Oct 27, 2011 17:11)
+      Copyright (C) 1985-2010, Franz Inc., Oakland, CA, USA.  All Rights Reserved.
+
+      This standard runtime copy of Allegro CL was built by:
+         [TC13152] Universitetet i Oslo (IFI)
+
+      ; Loading /ltg/oe/.lkbrc
+      ; Loading /ltg/oe/src/logon/dot.tsdbrc
+
+      [...]
+
+      [sh 0.0] (1) `The ERG is easy to install and use .' [100000] --- 1 (0.11|0.10:0.11 s) <58:1058> {2612:4471} (26M).
+      [sh 0.0] (2) `Parsing English with the ERG is a real pleasure .' [100000] --- 1 (0.12|0.11:0.12 s) <59:959> {2108:5709} (32M).
+      [sh 0.0] (3) `We are grateful to everyone who contributed to the grammar and software .' [100000] --- 1 (0.18|0.16:0.18 s) <84:1777> {4202:8436} (45M).
+      [t40002] total elapsed parse time 0.4s; 3 items; avg time per item 0.1333s
+      flush-cache(): flushing `erg/1111/test/12-01-17/pet' cache ... done.
+
+The numbers following each parser input on the last few lines of the
+above record various statistics, for example (a) producing a single
+analysis in all cases (meaning the grammar was able to assign a parse to
+each of these utterances, and reflecting that the --best 1 option in our
+example command asks for only the most probably analysis to be
+extracted); (b) taking between 110 and 190 miliseconds per sentence; or
+(c) requiring between 26 and 45 megabytes of dynamic memory while
+parsing one sentence. More detailed information about the batch parsing
+process is available through the
+[LogonProcessing/BatchParsing](LogonProcessing_BatchParsing) page.
+
+As a side effect of the above run, parsing results and statistics were
+written into a simple (file-based and textual database), a so-called
+competence and performance profile, which for our running example will
+be located in a newly created sub-directory called
+erg/1111/test/12-01-17/pet within the so-called [itsdb](/itsdb) database
+home lingo/lkb/src/tsdb/home/ inside the LOGON tree.
