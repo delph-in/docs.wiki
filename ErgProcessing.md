@@ -93,8 +93,9 @@ form of elementary dependencies. These outputs will be available, in a
 newly created file in the --target directory, named after the original
 parsing profile, i.e. in this case /tmp/erg.1111.test.12-01-17.pet.gz
 (note that export files by default are compressed using GNU gzip(1));
-sample output for our running example is available from the
-[ErgProcessing/ExportExample](ErgProcessing_ExportExample) page.
+sample output for our running example is available as a separate
+[attachment to this
+page](_attachments/ErgProcessing/erg.1111.test.12-01-17.pet.txt "attachment to this page").
 
 If you like what you are seeing, it is probably about time to read more
 about the ERG and DELPH-IN technology, for example starting from the
