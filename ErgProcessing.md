@@ -80,5 +80,15 @@ result into a (slightly) more human-readable form. To do so, a command
 like the following can be be used (where the name of the profile holding
 parsing results needs to reflect the current date, of course):
 
-      ./redwoods --binary --erg --default \
+      ./redwoods --binary --erg --default --composite --target /tmp \
         --export derivation,tree,mrs,eds erg/1111/test/12-01-17/pet
+
+This command asks to export four distinct views on each analysis result,
+(a) the so-called derivation tree (i.e. the exact HPSG recipe); (b) a
+simplified syntactic constituent tree (using a set of conventional
+category labels); (c) a logical-form meaning representation in Minimal
+Recursion Semantics; and (d) a reduced variant of the semantics, in the
+form of elementary dependencies. These outputs will be available, in a
+newly created file in the --target directory, named after the original
+parsing profile, i.e. in this case /tmp/erg.1111.test.12-01-17.pet.gz
+(note that export files by default are compressed using GNU gzip(1)).
