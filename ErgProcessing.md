@@ -80,4 +80,5 @@ result into a (slightly) more human-readable form. To do so, a command
 like the following can be be used (where the name of the profile holding
 parsing results needs to reflect the current date, of course):
 
-      ./redwoods --binary --erg --export derivation,tree,mrs,eds erg/1111/test/12-01-17/pet
+      ./redwoods --binary --erg --default \
+        --export derivation,tree,mrs,eds erg/1111/test/12-01-17/pet
