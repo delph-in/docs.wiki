@@ -33,8 +33,11 @@ running the system, from the command line:
 
 Here, the assumption is that the file /tmp/test.txt provides a
 newline-separated list of strings (using Un\*x-style line break
-conventions), where each line will be fed to the parser for syntactic
-analysis.
+conventions), where each line will be fed to the parser individually for
+syntactic analysis (with a standard configuration, handling unknown
+words on the basis of a PoS tagging pre-processing step and lightweight
+RE-based named entity detection; for details, see the
+[PetInput](/PetInput#ChartMapping) page).
 
 If all goes well, the above command should produce output somewhat like
 the following:
