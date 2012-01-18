@@ -17,7 +17,7 @@ distribution (running on 32- or 64-bit x86 derivatives, where 32-bit
 compatibility libraries need to be available on natively 64-bit
 environments), do the following (note that the full installation
 requires several gigabytes of available disk space, and the process of
-downloading the full tree can take between tehn minutes and a couple of
+downloading the full tree can take between ten minutes and a couple of
 or hours):
 
       svn co http://svn.emmtee.net/trunk logon
@@ -57,7 +57,7 @@ the following:
       flush-cache(): flushing `erg/1111/test/12-01-17/pet' cache ... done.
 
 The numbers following each parser input on the last few lines above
-record various statistics, for example (a) producing a single analysis
+record various statistics, for example: (a) producing a single analysis
 in all cases (meaning the grammar was able to assign a parse to each of
 these utterances, and reflecting that the --best 1 option in our example
 command asks for only the most probable analysis to be extracted); (b)
@@ -86,8 +86,8 @@ course):
         --export derivation,tree,mrs,eds --active all \
         erg/1111/test/12-01-17/pet
 
-This command asks to export four distinct views on each analysis result,
-(a) the so-called derivation tree (i.e. the exact HPSG recipe); (b) a
+This command asks to export four distinct views on each analysis: (a)
+the so-called derivation tree (i.e. the exact HPSG recipe); (b) a
 simplified syntactic constituent tree (using a set of conventional
 category labels); (c) a logical-form meaning representation in Minimal
 Recursion Semantics; and (d) a reduced variant of the semantics, in the
@@ -104,4 +104,8 @@ about the ERG and DELPH-IN technology, for example starting from the
 perusing our [mainling list archives](http://lists.delph-in.net), or
 preparing a grant application or donation to work with us on improving
 the grammar and tools. There are numerous ways of adapting the grammar
-and engine to various subject domains, genres, and generally use cases.
+and engine to various subject domains, genres, and more generally to a
+specific use case; furthermore, more syntacto-semantic information is
+available from the full HPSG analyses delivered by the grammar than what
+is exposed through the four interface representations shown in the
+above.
