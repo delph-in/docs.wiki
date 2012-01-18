@@ -18,7 +18,7 @@ compatibility libraries need to be available on natively 64-bit
 environments), do the following (note that the full installation
 requires several gigabytes of available disk space, and the process of
 downloading the full tree can take between ten minutes and a couple of
-or hours):
+hours):
 
       svn co http://svn.emmtee.net/trunk logon
 
@@ -104,7 +104,7 @@ sample output for our running example is available as a separate
 If you like what you are seeing, it is probably about time to read more
 about the ERG and DELPH-IN technology, for example starting from the
 [ErgTop](ErgTop) and [LogonTop](LogonTop) pages on this wiki, maybe
-perusing our [mainling list archives](http://lists.delph-in.net), or
+perusing our [mailing list archives](http://lists.delph-in.net), or
 preparing a grant application or donation to work with us on improving
 the grammar and tools. There are numerous ways of adapting the grammar
 and engine to various subject domains, genres, and more generally to a
