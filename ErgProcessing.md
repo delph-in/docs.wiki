@@ -66,7 +66,7 @@ available through the
 [LogonProcessing/BatchParsing](LogonProcessing_BatchParsing) page.
 
 As a side effect of the above run, parsing results and statistics were
-written into a simple (file-based and textual database), a so-called
+written into a simple (file-based and textual) database, a so-called
 competence and performance profile. For our running example, this
 profile will be located in a newly created sub-directory called
 erg/1111/test/12-01-17/pet, within the so-called [\[incr
