@@ -9,20 +9,22 @@ pedantic and careful in making (non-trivial) revisions.
 
 # Parsing
 
-To parse running text using the ERG, a number of tools are required. The
-by far most straightforward way of installing a complete DELPH-IN
+To parse running text using the ERG, a number of tools are required.
+Probably the most straightforward way of installing a full DELPH-IN
 toolchain is through the so-called LOGON distribution (see the page
 [LogonTop](LogonTop) for background). On any reasonably recent Linux
-distribution (running on 32- or 64-bit x86 derivatives), do the
-following (note that the full installation requires several gigabytes of
-available disk space, and the process of downloading the full tree can
-take between a couple of minutes or hours):
+distribution (running on 32- or 64-bit x86 derivatives, where 32-bit
+compatibility libraries need to be available on natively 64-bit
+environments), do the following (note that the full installation
+requires several gigabytes of available disk space, and the process of
+downloading the full tree can take between tehn minutes and a couple of
+or hours):
 
       svn co http://svn.emmtee.net/trunk logon
 
 For the full functionality of the LOGON tree, there is a certain amount
 of first-time configuration, documented as Step (1) on the
-[LogonInstallation](LogonInstallation) page. However, to just parse a
+[LogonInstallation](LogonInstallation) page. However, to merely parse a
 sequence of sentences, it should work to directly move on to just
 running the system, from the command line:
 
@@ -58,7 +60,7 @@ The numbers following each parser input on the last few lines above
 record various statistics, for example (a) producing a single analysis
 in all cases (meaning the grammar was able to assign a parse to each of
 these utterances, and reflecting that the --best 1 option in our example
-command asks for only the most probably analysis to be extracted); (b)
+command asks for only the most probable analysis to be extracted); (b)
 taking between 110 and 190 miliseconds per sentence; or (c) requiring
 between 26 and 45 megabytes of dynamic memory while parsing one
 sentence. More detailed information about the batch parsing process is
@@ -66,7 +68,7 @@ available through the
 [LogonProcessing/BatchParsing](LogonProcessing_BatchParsing) page.
 
 As a side effect of the above run, parsing results and statistics were
-written into a simple (file-based and textual) database, a so-called
+written into a simple (file-based, textual) database, a so-called
 competence and performance profile. For our running example, this
 profile will be located in a newly created sub-directory called
 erg/1111/test/12-01-17/pet, within the so-called [\[incr
@@ -94,12 +96,12 @@ newly created file in the --target directory, named after the original
 parsing profile, i.e. in this case /tmp/erg.1111.test.12-01-17.pet.gz
 (note that export files by default are compressed using GNU gzip(1));
 sample output for our running example is available as a separate
-[attachment to this
-page](_attachments/ErgProcessing/erg.1111.test.12-01-17.pet.txt "attachment to this page").
+[ErgProcessing/SampleExport](ErgProcessing_SampleExport) page.
 
 If you like what you are seeing, it is probably about time to read more
 about the ERG and DELPH-IN technology, for example starting from the
 [ErgTop](ErgTop) and [LogonTop](LogonTop) pages on this wiki, maybe
 perusing our [mainling list archives](http://lists.delph-in.net), or
-preparing a grant application to work with us on improving the grammar
-and tools.
+preparing a grant application or donation to work with us on improving
+the grammar and tools. There are numerous ways of adapting the grammar
+and engine to various subject domains, genres, and generally use cases.
