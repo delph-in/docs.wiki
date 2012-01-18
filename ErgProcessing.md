@@ -39,8 +39,8 @@ words on the basis of a PoS tagging pre-processing step and lightweight
 RE-based named entity detection; for details, see the
 [PetInput](/PetInput#ChartMapping) page).
 
-If all goes well, the above command should produce output somewhat like
-the following:
+If all goes well (as it should), the above command will produce tracing
+outputs somewhat like the following:
 
       International Allegro CL Enterprise Edition
       8.2 [64-bit Linux (x86-64)] (Oct 27, 2011 17:11)
@@ -106,9 +106,9 @@ about the ERG and DELPH-IN technology, for example starting from the
 [ErgTop](ErgTop) and [LogonTop](LogonTop) pages on this wiki, maybe
 perusing our [mailing list archives](http://lists.delph-in.net), or
 preparing a grant application or donation to work with us on improving
-the grammar and tools. There are numerous ways of adapting the grammar
-and engine to various subject domains, genres, and more generally to a
-specific use case; furthermore, more syntacto-semantic information is
-available from the full HPSG analyses delivered by the grammar than what
-is exposed through the four interface representations shown in the
-above.
+the grammar and tools. There are numerous ways of running the toolchain
+and of adapting the grammar and engine to various subject domains,
+genres, and more generally to a specific use case. Furthermore, (even)
+more detailed syntacto-semantic information is available from the full
+HPSG analyses delivered by the grammar than what is exposed through the
+four interface representations shown in the above.
