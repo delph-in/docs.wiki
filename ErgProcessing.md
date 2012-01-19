@@ -112,3 +112,7 @@ genres, and more generally to a specific use case. Furthermore, (even)
 more detailed syntacto-semantic information is available from the full
 HPSG analyses delivered by the grammar than what is exposed through the
 four interface representations shown in the above.
+
+# Generation
+
+# Alternate Deployment Methods
