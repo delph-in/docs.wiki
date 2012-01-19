@@ -31,9 +31,10 @@ that it has a slightly different formal status than the others
 Predicate names are *not* case-sensitive, but constants (CARGs) are.
 Furthermore, even though much current MRS manipulation software
 maintains a distinction between double-quoted predicate names
-(corresponding to Lisp strings) and non-quoted ones (Lisp symbols, often
-naming types in some hierarchy); this distinction is not meaningful
-either and arguably should be suppressed in MRS in- and output.
+(corresponding to Lisp strings) and non-quoted ones (corresponding to
+Lisp symbols, often naming types in some hierarchy); this distinction is
+not meaningful either and arguably should be suppressed in MRS in- and
+output.
 
 ## Syntaces
 
