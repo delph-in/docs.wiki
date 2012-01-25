@@ -63,3 +63,11 @@ characterization (if any).
 Finally, the root node of the dependency graph is identified by the node
 identifier immediately following the opening curly brace (on the first
 line), i.e. in our running example node e2 is the root of the graph.
+
+# Reflections on Selected Phenomena
+
+# Breaking Up Things Further: EDS Triples
+
+# Software Support in DELPH-IN Tools
+
+# References
