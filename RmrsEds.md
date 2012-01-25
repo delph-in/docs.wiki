@@ -68,6 +68,15 @@ line), i.e. in our running example node e2 is the root of the graph.
 
 # Breaking Up Things Further: EDS Triples
 
+      {
+        proper_q<0:6> BV named<0:6>(Abrams)  
+        _promise_v_1<7:15> ARG1 named<0:6>(Abrams)  
+        _promise_v_1<7:15> ARG2 _dog_n_1<20:23>  
+        _promise_v_1<7:15> ARG3 _bark_v_1<27:32>  
+        _the_q<16:19> BV _dog_n_1<20:23>  
+        _bark_v_1<27:32> ARG1 named<0:6>(Abrams)  
+      }
+
 # Software Support in DELPH-IN Tools
 
 # References
