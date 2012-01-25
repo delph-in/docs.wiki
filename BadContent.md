@@ -661,6 +661,7 @@
     cfeenet.com
     changweia.cn
     chaosmagic.com/weblog/catastrophic
+    chaseonlinebankingcom\.com
     chat\.ru
     chat-l.de
     chatten.bilder-j.de
@@ -1028,6 +1029,7 @@
     etoo.cn
     etowns\.org
     e-tutor.com
+    eutstore\.com
     evanstonpl.org
     event-kalendarium.de
     everyvoice.net
@@ -1486,6 +1488,7 @@
     idebtconsolidation.org
     i-directv.net
     i-dish-network.org
+    ie\.isoso\.info
     i-flexeril.com
     ifreepages.com
     ig3.net
@@ -2432,6 +2435,7 @@
     sexglory.com
     sexiestserver.com
     sexingitup.com
+    sexjobsonline\.com
     sex-livecam-erotik.net
     sex-mates.info
     sexmuch.com
@@ -2885,6 +2889,7 @@
     voip99.com
     voip99.net
     voip-guide.org
+    voyancegratuite\.com
     vttolldd.org
     vtsae.org
     vttthtgg.org
@@ -4715,6 +4720,9 @@
     downloadfullgamesfree\.net
     hotwirelesscoupons\.com
     purecigs\.com
+    trivology\.com
+    biocig\.ro
+    promocoder\.ne
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
