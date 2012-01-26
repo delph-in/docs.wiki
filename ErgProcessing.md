@@ -99,7 +99,10 @@ newly created file in the --target directory, named after the original
 parsing profile, i.e. in this case /tmp/erg.1111.test.12-01-17.pet.gz
 (note that export files by default are compressed using GNU gzip(1));
 sample output for our running example is available as a separate
-[ErgProcessing/SampleExport](ErgProcessing_SampleExport) page.
+[ErgProcessing/SampleExport](ErgProcessing_SampleExport) page; formats
+(a) and (d) are further discussed to some degree on the
+[ItsdbDerivations](ItsdbDerivations) and [RmrsEds](RmrsEds) pages,
+respectively).
 
 If you like what you are seeing, it is probably about time to read more
 about the ERG and DELPH-IN technology, for example starting from the
