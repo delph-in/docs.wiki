@@ -48,11 +48,11 @@ information or generality.
 Consider our example above: the fourth line renders the node identified
 as e2 and labelled with the predicate \_promise\_v\_1 (at
 characterization &lt;7:15&gt;). This node has three outgoing dependency
-arcs, labeled ARG1, ARG2, and
-ARG31, pointing to nodes x5, x10, and e16\`, respectively. Outgoing arcs
-are depicted as a comma-separated list enclosed in a pair of square
-brackets following each node label; nodes without any outgoing arcs will
-have an empty such list (as do for example nodes x5 and x10).
+arcs, labeled ARG1, ARG2, and ARG3, pointing to nodes x5, x10, and e16,
+respectively. Outgoing arcs are depicted as a comma-separated list
+enclosed in a pair of square brackets following each node label; nodes
+without any outgoing arcs will have an empty such list (as do for
+example nodes x5 and x10).
 
 Some predicates may be parameterized, i.e. they take one or more
 constant arguments. In our running example, this is true of the named
