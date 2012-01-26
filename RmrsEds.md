@@ -33,7 +33,7 @@ Semi-formally, the above structure is a dependency graph where nodes are
 labelled (among other things) with semantic predicates (e.g. proper\_q
 or \_dog\_n\_1) and arcs are labelled with semantic argument roles (e.g.
 ARG1, ARG2, or BV). Node labels can optionally be suffixed with
-so-called *characterization* pointers, e.g. &lt;7:15 on the
+so-called *characterization* pointers, e.g. &lt;7:15&gt; on the
 \_promise\_v\_1 predicate; more on these below.
 
 For unique reference (in the textual format depicted above), each node
@@ -100,7 +100,7 @@ individual words of the input, but rather are pieces of semantics that
 are associated with large phrases and the constructions used to build
 them (viz. nominalization and compounding). Arguably, the same holds for
 the two nodes labelled udef\_q (to be read as definite in an
-underspecified manner), i.e. nodes \_1 and \_3) which correspond to the
+underspecified manner), i.e. nodes \_1 and \_3, which correspond to the
 covert quantifiers assumed to bind the nominalization and the left,
 non-head element of the compound, respectively.
 
