@@ -17,8 +17,8 @@ evaluation (Dridan & Oepen, 2011).
 # A First Example
 
 Following is the Elementary Dependency Structure (EDS) associated with
-the (preferred) ERG analysis of the sentence *Abrams promised the dog to
-bark.*
+the (preferred) ERG analysis (in the 1111 release version) for the
+sentence *Abrams promised the dog to bark.*
 
       {e2:
        _1:proper_q<0:6>[BV x5]
@@ -65,6 +65,44 @@ identifier immediately following the opening curly brace (on the first
 line), i.e. in our running example node e2 is the root of the graph.
 
 # Reflections on Selected Phenomena
+
+Note that (unlike many flavours of syntactic dependency graphs now in
+common use) EDS need not be tree-shaped, i.e. dependency nodes can have
+more than one incoming arc. In the above example, node x5 is an argument
+of both node e2 and node e16 (as the ARG1, i.e. 'deep subject' in both
+cases). Furthermore, some of the input tokens from the underlying
+utterance may not be reflected in the semantic dependency graph. In the
+above, this is true of the infinitival marker *to*, for example, which
+is analyzed as semantically vacuous (i.e. not contributing any meaning
+of its own).
+
+Finally, it is also possible for an EDS to contain dependency nodes that
+do not directly correspond to a single input word. While this is not
+true for our first example above, the phenomenon is present in the
+following example, the EDS analysis of the input *Chasing the garden dog
+helped.*
+
+      {e2:
+       _1:udef_q<0:22>[BV x5]
+       x5:nominalization<0:22>[ARG1 e9]
+       e9:_chase_v_1<0:7>[ARG2 x10]
+       _2:_the_q<8:11>[BV x10]
+       e17:compound<12:22>[ARG1 x10, ARG2 x16]
+       _3:udef_q<12:18>[BV x16]
+       x16:_garden_n_1<12:18>[]
+       x10:_dog_n_1<19:22>[]
+       e2:_help_v_1<23:30>[ARG1 x5]
+      }
+
+In the above, nodes x5 (the nominalization of the *chase* event) and e17
+(the compounding of *garden* and *dog*) do not directly correspond to
+individual words of the input, but rather are pieces of semantics that
+are associated with large phrases and the constructions used to build
+them (viz. nominalization and compounding). Arguably, the same holds for
+the two nodes labelled udef\_q (to be read as definite in an
+underspecified manner), i.e. nodes \_1 and \`\_3) which correspond to
+the covert quantifiers assumed to bind the nominalization and the left,
+non-head element of the compound, respectively.
 
 # Breaking Up Things Further: EDS Triples
 
