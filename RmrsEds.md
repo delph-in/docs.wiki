@@ -100,8 +100,8 @@ individual words of the input, but rather are pieces of semantics that
 are associated with large phrases and the constructions used to build
 them (viz. nominalization and compounding). Arguably, the same holds for
 the two nodes labelled udef\_q (to be read as definite in an
-underspecified manner), i.e. nodes \_1 and \`\_3) which correspond to
-the covert quantifiers assumed to bind the nominalization and the left,
+underspecified manner), i.e. nodes \_1 and \_3) which correspond to the
+covert quantifiers assumed to bind the nominalization and the left,
 non-head element of the compound, respectively.
 
 # Breaking Up Things Further: EDS Triples
