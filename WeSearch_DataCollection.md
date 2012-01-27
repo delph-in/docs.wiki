@@ -370,3 +370,7 @@ Output:
 -   two-level stratification: across sources, then across documents
 -   2,000 items per collection as held-out data for future generations
 -   2,000 items per collection as test data, to be treebanked
+
+# Identifier Format
+
+DGSAAAAIIII0
