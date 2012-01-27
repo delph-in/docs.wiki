@@ -373,4 +373,4 @@ Output:
 
 # Identifier Format
 
-DGSAAAAIIII0
+domain-genre-source-article-item-0 DGSAAAAIIII0
