@@ -363,3 +363,10 @@ Output:
     Assessing the Post Quality in Online Discussions on
     Software](http://www.aclweb.org/anthology-new/P/P07/P07-2032.pdf).
     Proceedings of the ACL 2007 Demo and Poster Sessions.
+
+# Next Steps
+
+\* count numbers of sources and documents (within each source) \*
+two-level stratification: across sources, then across documents \* 5,000
+items per collection as held-out data for future generations \* 2,000
+items per collection as test data, to be treebanked
