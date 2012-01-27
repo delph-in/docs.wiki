@@ -366,7 +366,7 @@ Output:
 
 # Next Steps
 
-\* count numbers of sources and documents (within each source) \*
-two-level stratification: across sources, then across documents \* 5,000
-items per collection as held-out data for future generations \* 2,000
-items per collection as test data, to be treebanked
+-   count numbers of sources and documents (within each source)
+-   two-level stratification: across sources, then across documents
+-   2,000 items per collection as held-out data for future generations
+-   2,000 items per collection as test data, to be treebanked
