@@ -143,6 +143,12 @@ Domain-Genre-Source-article-item-0 DGSAAAAIII0
 -   224=nlpers.blogspot.com
 -   225=thelousylinguist.blogspot.com
 
+**Article:** 4 digits --- maximum from any source is 9,945
+
+**Item:** 3 digits --- maximum from any article is 731
+
+**BASIC-line numbering:** an extra zero for segmentation correction.
+
 ## Output
 
 -   Profile import files as lists of IDs and items.
