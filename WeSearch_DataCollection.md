@@ -60,6 +60,23 @@ related to rendering has been retained for now. Sentences were obtained
 from [tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/) (as used
 in creating [WikiWoods](WikiWoods)).
 
+|                |                                            |               |
+|----------------|--------------------------------------------|---------------|
+| **Section**    | **Source**                                 | **Documents** |
+| NLP, blog      | <http://blog.cyberling.org>                | 51            |
+|                | <http://gameswithwords.fieldofscience.com> | 457           |
+|                | <http://lingpipe-blog.com>                 | 343           |
+|                | <http://nlpers.blogspot.com>               | 249           |
+|                | <http://thelousylinguist.blogspot.com>     | 536           |
+| Linux, blog    | <http://embraceubuntu.com>                 | 220           |
+|                | <http://www.linuxscrew.com>                | 312           |
+|                | <http://www.markshuttleworth.com>          | 271           |
+|                | <http://www.ubuntugeek.com>                | 1,631         |
+|                | <http://ubuntu.philipcasey.com>            | 105           |
+|                | <http://www.ubuntu-unleashed.com>          | 312           |
+| Linux, forums  | stack exchange                             | 9,945         |
+| Linux, reviews | softpedia                                  | 249           |
+
 # Initial Parsing Results
 
 |               |           |              |            |               |          |         |       |
@@ -97,13 +114,36 @@ non-punctuation tokens seen per section.
 -   Filter CODE and IMG if they occur in isolation. Filter OL, UL,
     TABLE.
 
--   Number items with CSDDDDDDIIIII0
-
 -   Create line-oriented [itsdb](/itsdb) import files with only one
     source and up to 1,000 items. Do not split documents across
     profiles.
 
-Output:
+## Identifier Format
+
+Domain-Genre-Source-article-item-0 DGSAAAAIII0
+
+**Domain**: 1\#\#=linux, 2\#\#=nlp
+
+**Genre:** \#1\#=academic, \#2\#=blog, \#3\#=forum, \#4\#=reviews,
+\#5\#=wiki
+
+**Source:**
+
+-   121=embraceubuntu.com
+-   122=ubuntu.philipcasey.com
+-   123=www.linuxscrew.com
+-   124=www.markshuttleworth.com
+-   125=www.ubuntugeek.com
+-   126=www.ubuntu-unleashed.com
+-   131=unix.stackexchange.com
+-   141=www.softpedia.com/reviews/linux
+-   221=blog.cyberling.org
+-   222=gameswithwords.fieldofscience.com
+-   223=lingpipe-blog.com
+-   224=nlpers.blogspot.com
+-   225=thelousylinguist.blogspot.com
+
+## Output
 
 -   Profile import files as lists of IDs and items.
 -   Pointer file for each profile, with lines corresponding to items,
@@ -370,7 +410,3 @@ Output:
 -   two-level stratification: across sources, then across documents
 -   2,000 items per collection as held-out data for future generations
 -   2,000 items per collection as test data, to be treebanked
-
-# Identifier Format
-
-domain-genre-source-article-item-0 DGSAAAAIIII0
