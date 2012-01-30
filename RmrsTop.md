@@ -25,6 +25,9 @@ link RMRS to other annotations, including RMRS from different sources.
 
 -   [SEMI-I](RmrsSemi): The SEMantic-Interface.
 
+-   [VPM](RmrsVpm): Variable Property Mapping (between the TFS and MRS
+    universes).
+
 -   [EDS](RmrsEds): Variable-Free Elementary Dependency Structures.
 
 -   [DMRS](RmrsDmrs): Dependencies which may be interconverted with MRS.
