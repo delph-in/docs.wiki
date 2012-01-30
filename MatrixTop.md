@@ -97,6 +97,9 @@ information.
 
 -   Gautam Sengupta's courses, University of Hyderabad
 
+-   [Francis Bond's course](http://www3.ntu.edu.sg/home/fcbond/hg7021/),
+    Nanyang Technological University
+
 # Grammars
 
 The Grammar Matrix has been used as the basis for the following
