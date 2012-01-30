@@ -105,7 +105,7 @@ helped.*
 In the above, nodes x5 (the nominalization of the *chase* event) and e17
 (the compounding of *garden* and *dog*) do not directly correspond to
 individual words of the input, but rather are pieces of semantics that
-are associated with large phrases and the constructions used to build
+are associated with larger phrases and the constructions used to build
 them (viz. nominalization and compounding). Arguably, the same holds for
 the two nodes labelled udef\_q (to be read as definite in an
 underspecified manner), i.e. nodes \_1 and \_3, which correspond to the
@@ -117,7 +117,17 @@ non-head element of the compound, respectively.
 In the MRS universe, information such as number and tense (which are in
 large parts determined morphologically, in English at least) is
 typically represented as so-called *variable properties*, i.e. pairs of
-attributes and corresponding values associated to logical variables.
+attributes and corresponding values associated to logical variables; in
+our examples so far, we have suppressed all such information. For some
+further discussion of MRS variable properties and how they relate to
+features and types internal to a parsing or generation grammar, please
+see the [RmrsVpm](RmrsVpm) page.
+
+Seeing that EDS is a variable-free representation, variable properties
+need to be re-associated with dependency nodes, more specifically the
+node (corresponding to the MRS elementary predication) for which a token
+variable served as the so-called *distinguished variable* (Oepen &
+Lønning, 2006).
 
 # Breaking Up Things Further: EDS Triples
 
