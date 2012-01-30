@@ -18,7 +18,9 @@ semantic parser evaluation ([Dridan & Oepen,
 2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)).
 
 This page was initiated and is maintained by
-[StephanOepen](StephanOepen), also the original developer of EDS.
+[StephanOepen](StephanOepen), who is also the original developer of the
+EDS design and supporting Lisp code (which is part of the LKB, as well
+as of the stand-alone Lisp MRS library).
 
 # A First Example
 
@@ -109,6 +111,13 @@ the two nodes labelled udef\_q (to be read as definite in an
 underspecified manner), i.e. nodes \_1 and \_3, which correspond to the
 covert quantifiers assumed to bind the nominalization and the left,
 non-head element of the compound, respectively.
+
+# Further Properties of Dependency Nodes
+
+In the MRS universe, information such as number and tense (which are in
+large parts determined morphologically, in English at least) is
+typically represented as so-called *variable properties*, i.e. pairs of
+attributes and corresponding values associated to logical variables.
 
 # Breaking Up Things Further: EDS Triples
 
