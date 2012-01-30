@@ -9,10 +9,16 @@ extraction application, say), but EDS since its 2002 inception has found
 a number of DELPH-IN-internal applications, typically where it is
 desirable to 'break down' a full meaning representation into relevant,
 variable-free component pieces: designing so-called discriminants for
-semantics-based treebanking (Oepen & Lønning, 2006), for example;
-features encoding co-occurence of semantic predicates in parse
-disambiguation (Fujita, et al., 2007); or granular semantic parser
-evaluation (Dridan & Oepen, 2011).
+semantics-based treebanking ([Oepen & Lønning,
+2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
+for example; features encoding co-occurence of semantic predicates in
+parse disambiguation ([Fujita, et al.,
+2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); or granular
+semantic parser evaluation ([Dridan & Oepen,
+2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)).
+
+This page was initiated and is maintained by
+[StephanOepen](StephanOepen), also the original developer of EDS.
 
 # A First Example
 
