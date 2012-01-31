@@ -33,28 +33,33 @@ tsdb()\]](http://www.delph-in.net/itsdb) ([ItsdbTop](ItsdbTop))
 
 -   To set what gets exported:
 
-{{{(setf tsdb::\*redwoods-export-values\*
-
--   '(:derivation :tree :avm :mrs :indexed :prolog :xml :rmrs
-    :dependencies :triples))}}}
-
 <!-- -->
+
+    (setf tsdb::*redwoods-export-values*
+        '(:derivation :tree :avm :mrs :indexed :prolog :xml :rmrs  :dependencies :triples))
 
 -   To save MRSes when you parse (or generate) (recommended only if you
     save few results: see \*tsdb-maximal-number-of-results\*)
 
-{{{(setf tsdb::\*tsdb-semantix-hook\* "mrs::get-mrs-string") }}}
+<!-- -->
+
+    (setf tsdb::*tsdb-semantix-hook* "mrs::get-mrs-string")
 
 -   To save phrase structure trees when you parse (or generate)
 
-{{{(setf \*tsdb-trees-hook\* "lkb::parse-tree-structure") }}}
+<!-- -->
 
-\* To save MRSes when using the parse/generate scripts supply {{{(setf
-tsdb::\*tsdb-write-mrs-p\* t) }}}
+    (setf *tsdb-trees-hook* "lkb::parse-tree-structure")
+
+\* To save MRSes when using the parse/generate scripts supply
+
+    (setf tsdb::*tsdb-write-mrs-p* t)
 
 -   To save MRSes when you export (recommended for thinning exports)
 
-{{{(setf tsdb::\*redwoods-semantix-hook\* "mrs::get-mrs-string") }}}
+<!-- -->
+
+    (setf tsdb::*redwoods-semantix-hook* "mrs::get-mrs-string")
 
 -   Maximum number of (passive) edges used when parsing
 
