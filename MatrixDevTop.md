@@ -43,6 +43,8 @@ Matrix developers.
 -   [MatrixDevBlueprints](MatrixDevBlueprints) (Ideas and proposals for
     Matrix development)
 
+-   [MatrixLibraryWishList](MatrixLibraryWishList)
+
 # Matrix Repository
 
     svn co svn://lemur.ling.washington.edu/shared/matrix matrix
