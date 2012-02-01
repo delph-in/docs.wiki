@@ -46,12 +46,12 @@ so-called *characterization* pointers, e.g. &lt;7:15&gt; on the
 
 For unique reference (in the textual format depicted above), each node
 further has a node identifier (e.g. \_1 or x5, prefixed to node labels
-and separated by a colon), which serves to depict node occurences in
-argument positions, i.e. as the target of an incoming dependency arc.
-While node identifiers in EDS may superficially resemble logical
-variables in an underlying MRS, they formally have a very different
-(non-variable) status and could be uniquely renamed without any loss of
-information or generality.
+and separated by a colon), which serves to depict reentrant node
+occurences in argument positions, i.e. as the target of an incoming
+dependency arc. While node identifiers in EDS can superficially resemble
+logical variables in an underlying MRS, they formally have a very
+different (non-variable) status and could be uniquely renamed without
+any loss of information or generality.
 
 Consider our example above: the fourth line renders the node identified
 as e2 and labelled with the predicate \_promise\_v\_1 (at
