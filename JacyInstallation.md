@@ -1,7 +1,8 @@
 Contents
 
 1.  [Setting up Jacy](#Setting_up_Jacy)
-    1.  [Using JACY with PET](#Using_JACY_with_PET)
+    1.  [Calling Jacy from Emacs](#Calling_Jacy_from_Emacs)
+    2.  [Using JACY with PET](#Using_JACY_with_PET)
 2.  [Using JACY with \[incr
     tsdb()\]](#Using_JACY_with_.5Bincr_tsdb.28.29.5D)
     1.  [Using JACY with itsdb and PET](#Using_JACY_with_itsdb_and_PET)
@@ -52,6 +53,32 @@ You can parse a sentence by typing (do-parse-tty "犬 が 吠える") in the
 emacs window.
 
 If you have any questions, please write an email to: bond＠ieee.org.
+
+## Calling Jacy from Emacs
+
+Assuming that you have a recent LOGON install, you can save some typing
+with the following function:
+
+    (defun jacy ()
+      (interactive)
+      ;; set up logon
+      (logon)
+      ;;set tsdb home and skeleton home
+      (insert (format 
+               "(tsdb::tsdb :skeleton \"%s/dfki/jacy/tsdb\")"
+               logon-root))
+      (fi:inferior-lisp-newline)
+      (insert (format 
+               "(tsdb::tsdb :skeleton \"%s/dfki/jacy/tsdb/skeletons\")"
+               logon-root))
+      (fi:inferior-lisp-newline)
+      ;; load the grammar
+      (insert 
+       (format "(lkb::read-script-file-aux  \"%s/dfki/jacy/lkb/script\")" 
+               logon-root))
+      (fi:inferior-lisp-newline)
+      ;; set up input method
+      (set-input-method "japanese"))
 
 ## Using JACY with PET
 
