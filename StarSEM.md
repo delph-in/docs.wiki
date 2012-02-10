@@ -8,6 +8,8 @@ task](http://www.clips.ua.ac.be/sem2012-st-neg/).
 99 instances have no scope; 92 instances have a discontinuous scope that
 is not bridged by the cue.
 
+392 instances have no event.
+
 Collins' coverage of the training data is 99.4%.
 
 ## Some examples
