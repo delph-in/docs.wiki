@@ -9,7 +9,8 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 Once new treebanked and thinned profiles are available, run a set of
 automated wellformedness tests on the MRSs, for example:
 
-      $LOGONROOT/redwoods --terg --filter syntax,lnk,fragmentation mrs
+      $LOGONROOT/redwoods --terg --default \
+        --filter syntax,lnk,fragmentation erg/trunk/mrs/12-02-06/pet.1
 
 # Re-Generate the Core SEM-I
 
