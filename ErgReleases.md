@@ -4,6 +4,13 @@ This page (a work in progress, like so many others on this wiki)
 collects some practical and historic information around official
 snapshots of the ERG, e.g. officially released versions of the grammar.
 
+# (Pre-)Release MRS Quality Control
+
+Once new treebanked and thinned profiles are available, run a set of
+automated wellformedness tests on the MRSs:
+
+      $LOGONROOT/redwoods --terg --filter syntax,lnk,fragmentation mrs
+
 # Re-Generate the Core SEM-I
 
 The bulk of the semantic interface (SEM-I) is auto-generated from the
