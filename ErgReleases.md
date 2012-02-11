@@ -7,7 +7,7 @@ snapshots of the ERG, e.g. officially released versions of the grammar.
 # (Pre-)Release MRS Quality Control
 
 Once new treebanked and thinned profiles are available, run a set of
-automated wellformedness tests on the MRSs:
+automated wellformedness tests on the MRSs, for example:
 
       $LOGONROOT/redwoods --terg --filter syntax,lnk,fragmentation mrs
 
