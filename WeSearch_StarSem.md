@@ -55,7 +55,10 @@ corresponding to:
 5.  lemma
 6.  part-of-speech
 7.  syntax
-8.  \*\*\* (if the sentence does not have negations)
+
+If the sentence does not have negations:
+
+-   8\. )
 
 Otherwise there are three columns per negation:
 
