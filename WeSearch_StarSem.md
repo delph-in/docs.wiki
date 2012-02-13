@@ -161,3 +161,33 @@ HoundOfTheBaskervilles\_ch4, s154: contracted cue
 | 1    | not\_\*\_not         | RB\_\*\_RB     |
 | 1    | except               | IN             |
 | 1    | dis                  | JJ             |
+
+## Top 20 frequent tokens and pos for events (&gt;=4 instances)
+
+The full list is
+[here](http://dl.dropbox.com/u/680530/WeSearch/StarSem/events.csv).
+There are 367 token/pos types.
+
+|          |          |         |
+|----------|----------|---------|
+| **Frq.** | **Word** | **POS** |
+| 51       | could    | MD      |
+| 25       | can      | RB      |
+| 19       | have     | VBP     |
+| 14       | had      | VBD     |
+| 12       | know     | VB      |
+| 10       | know     | VBP     |
+| 7        | able     | JJ      |
+| 7        | seen     | VBN     |
+| 6        | happy    | JJ      |
+| 5        | pleasant | JJ      |
+| 5        | like     | IN      |
+| 5        | sign     | NN      |
+| 5        | say      | VB      |
+| 5        | man      | NN      |
+| 4        | likely   | JJ      |
+| 4        | heard    | VBN     |
+| 4        | saw      | VBD     |
+| 4        | can      | MD      |
+| 4        | possible | JJ      |
+| 4        | known    | JJ      |
