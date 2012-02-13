@@ -1,5 +1,11 @@
 Some notes on the [StarSEM 2012 shared
-task](http://www.clips.ua.ac.be/sem2012-st-neg/).
+task](http://www.clips.ua.ac.be/sem2012-st-neg/). I've used similar
+annotation conventions to our previous work, with &lt;&gt; for cues, {}
+for scope and now \[\] for events. For papers though we should probably
+follow [Morante et al's
+(2011)](http://www.clips.ua.ac.be/annotation-of-negation-cues-and-their-scope-guidelines-v10)
+conventions of **bold** for cues, <span class="u">underline</span> for
+scope and *italic* for events.
 
 # Training data
 
@@ -12,103 +18,78 @@ that is not bridged by the cue.
 6 instances the event lies outside of the scope---these seem to be
 annotation errors:
 
--   ... only <span class="u">an</span> **un***ambitious* <span
-    class="u">one who abandons a London career for the country</span>
-    ...
+-   ... only {an} &lt;un&gt;\[ambitious\] {one who abandons a London
+    career for the country} ...
 
--   ... <span class="u">an</span> **un***justifiable* <span
-    class="u">intrusion</span>, ...
+-   ... {an} &lt;un&gt;\[justifiable\] {intrusion}, ...
 
--   <span class="u">It</span> **never** *recovered* <span class="u">from
-    the blow</span>, ...
+-   {It} &lt;never&gt; \[recovered\] {from the blow}, ...
 
--   "But <span class="u">I</span> *cant **<span class="u">forget
-    them</span>, Miss Stapleton," said I.***
+-   "But {I} \[can\]&lt;'t&gt; {forget them}, Miss Stapleton," said I.
 
--   ***... and means to** *spare **no **<span class="u">pains or
-    expense</span> to restore the grandeur of his family. **
+-   ... and means to \[spare\] &lt;no&gt; {pains or expense} to restore
+    the grandeur of his family.
 
--   Coming down with an un***signed* <span class="u">warrant</span>. **
+-   Coming down with an &lt;un&gt;\[signed\] {warrant}.
 
-Collins' coverage of the training data is 99.4%. **
+Collins' coverage of the training data is 99.4%.
 
-Collins can't lemmatise contractions, e.g. can't = &lt;unknown&gt; **
+Collins can't lemmatise contractions, e.g. can't = &lt;unknown&gt;
 
 ## Some examples
 
-Following [Morante et al's
-(2011)](http://www.clips.ua.ac.be/annotation-of-negation-cues-and-their-scope-guidelines-v10)
-conventions of 'bold for cues, <span class="u">underline</span> for
-scope and *italic* for events. **
+Following
 
-HoundOfTheBaskervilles\_ch1, s1. prefixal cue, weirdness **
+HoundOfTheBaskervilles\_ch1, s1. prefixal cue, weirdness
 
-1.  
+-   Mr. Sherlock Holmes, who was usually very late in the mornings, save
+    upon {those} not &lt;in&gt;{frequent occasions when he was up all
+    night}, was seated at the breakfast table.
 
-Mr. Sherlock Holmes, who was usually very late in the mornings, save
-upon <span class="u">those</span> not 'in**<span class="u">frequent
-occasions when he was up all night</span>, was seated at the breakfast
-table. **
+-   Mr. Sherlock Holmes, who was usually very late in the mornings, save
+    upon {those} &lt;not&gt; {infrequent occasions when he was up all
+    night}, was seated at the breakfast table.
 
-Mr. Sherlock Holmes, who was usually very late in the mornings, save
-upon <span class="u">those</span>
+-   Mr. Sherlock Holmes, {who was} usually {very late in the mornings,}
+    &lt;save&gt; {upon those not infrequent occasions when he was up all
+    night}, was seated at the breakfast table.
 
-not **<span class="u">infrequent occasions when he was up all
-night</span>, was seated at the breakfast table. **
+HoundOfTheBaskervilles\_ch1, s12, prefixal cue
 
-Mr. Sherlock Holmes, <span class="u">who </span>*<span
-class="u">was</span>* usually <span class="u">very </span>*<span
-class="u">late</span>* in the mornings, 'save
+-   Since {we have been so} &lt;un&gt;{\[fortunate\]\] {as to miss him}
+    and have no notion of his errand, this accidental souvenir becomes
+    of importance.
 
-<span class="u">upon those not infrequent occasions when he was up all
-night</span>, was seated at the breakfast table. **
+HoundOfTheBaskervilles\_ch1, s67: discontinuous scope
 
-HoundOfTheBaskervilles\_ch1, s12, prefixal cue **
-
-Since <span class="u">we have been so</span> **un***<span
-class="u">fortunate</span>* as to miss him and have no notion of his
-errand, this accidental souvenir becomes of importance. **
-
-HoundOfTheBaskervilles\_ch1, s67: discontinuous scope **
-
-If <span class="u">he was</span> in the hospital and yet 'not **<span
-class="u">on the staff</span> he could only have been a house-surpeon or
-a house-physician: little more than a senior student. **
+-   If {he was} in the hospital and yet &lt;not&gt; {on the staff} he
+    could only have been a house-surpeon or a house-physician: little
+    more than a senior student.
 
 HoundOfTheBaskervilles\_ch1, s8: weirdness
 
-It is my experience that it is only an amiable man in this world who
-receives testimonials, only <span class="u">an</span>
-
-un***ambitious* <span class="u">one who abandons a London career for the
-country</span>, and only an absent-minded one who leaves his stick and
-not his visiting-card after waiting an hour in your room. **
+-   It is my experience that it is only an amiable man in this world who
+    receives testimonials, only {an} &lt;un&gt;\[ambitious\] {one who
+    abandons a London career for the country}, and only an absent-minded
+    one who leaves his stick and not his visiting-card after waiting an
+    hour in your room.
 
 HoundOfTheBaskervilles\_ch1, s89: discontinuous scope
 
-<span class="u">The dog's jaw</span>, as shown in the space between
-these marks, <span class="u">is</span> too broad in my opinion for a
-terrier and 'not
-
-*<span class="u">broad</span>*<span class="u"> enough for a
-mastiff</span>. **
+-   {The dog's jaw}, as shown in the space between these marks, {is} too
+    broad in my opinion for a terrier and &lt;not&gt; {\[broad\] enough
+    for a mastiff}.
 
 HoundOfTheBaskervilles\_ch3, s235: Multi-word cue, discontinuous scope
-**
 
-Then, again, whom was he waiting for that night, and why was <span
-class="u">he </span>*<span class="u">waiting</span>* for him in the yew
-alley ***rather than** <span class="u">in his own house</span>?"*
+-   Then, again, whom was he waiting for that night, and why was {he
+    \[waiting\] for him} in the yew alley &lt;rather than&gt; {in his
+    own house}?"
 
-*HoundOfTheBaskervilles\_ch4, s154: contracted cue*
+HoundOfTheBaskervilles\_ch4, s154: contracted cue
 
-*But as to my uncle's death: well, it all seems boiling up in my head,
-and <span class="u">I </span>*<span class="u">can</span>t **<span
-class="u">get it clear yet</span>.**
-
-**HoundOfTheBaskervilles\_ch4, S194: weirdness**
-
-Not for the world**, my dear Watson.**
+-   But as to my uncle's death: well, it all seems boiling up in my
+    head, and {I \[can\]}&lt;'t&gt; {get it clear yet}.
 
 ## Instances of cues
 
