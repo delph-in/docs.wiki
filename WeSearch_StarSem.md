@@ -58,7 +58,7 @@ corresponding to:
 
 If the sentence does not have negations:
 
--   8\. )
+-   8\. \*\*\*
 
 Otherwise there are three columns per negation:
 
