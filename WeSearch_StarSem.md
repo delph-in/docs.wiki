@@ -36,6 +36,30 @@ Collins' coverage of the training data is 99.4%.
 
 Collins can't lemmatise contractions, e.g. can't = &lt;unknown&gt;
 
+## Pseudo-CoNNL format
+
+The files are provided in CONLL format, with the first 7 columns
+corresponding to:
+
+1.  Book\_Chapter
+2.  Sentence number within chapter
+3.  token number within sentence
+4.  word
+5.  lemma
+6.  part-of-speech
+7.  syntax
+8.  \*\*\* (if the sentence does not have negations)
+
+Otherwise there are three columns per negation:
+
+-   (8,11,14, ...) word (or part of word) that is part of the cue
+-   (9,12,15, ...) word (or part of word) that is part of the scope
+-   (10,13,16, ...) word (or part of word) that is part of the event
+
+Lemmas, part-of-speech and syntax are automatically generated using the
+Shalmaneser (Erk and Padó, 2006) semantic parser, which in turn uses the
+Collins parser.
+
 ## Some examples
 
 HoundOfTheBaskervilles\_ch1, s1. prefixal cue, weirdness
