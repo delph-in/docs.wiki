@@ -32,7 +32,14 @@ annotation errors:
 
 -   Coming down with an &lt;un&gt;\[signed\] {warrant}.
 
-Collins' coverage of the training data is 99.4%.
+Collins' coverage of the training data is 99.4% (21 of 3,640 sentence).
+In those 21 there are 10 instances of negation, for example:
+
+-   "Know then that in the time of the Great Rebillion (the history of
+    which by the learned Lord Clarendon I most earnestly commend to your
+    attention) this Manor of Baskervill has held by Hugo of that name,
+    nor &lt;can&gt; {\[it\] be gainsaid that he was a most wild,
+    profane, and {\[god\]}&lt;less&gt; man}.
 
 Collins can't lemmatise contractions, e.g. can't = &lt;unknown&gt;
 
