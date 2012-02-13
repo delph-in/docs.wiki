@@ -38,8 +38,6 @@ Collins can't lemmatise contractions, e.g. can't = &lt;unknown&gt;
 
 ## Some examples
 
-Following
-
 HoundOfTheBaskervilles\_ch1, s1. prefixal cue, weirdness
 
 -   Mr. Sherlock Holmes, who was usually very late in the mornings, save
