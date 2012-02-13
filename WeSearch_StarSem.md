@@ -62,7 +62,7 @@ Collins parser.
 
 ## Some examples
 
-HoundOfTheBaskervilles\_ch1, s1. prefixal cue, weirdness
+HoundOfTheBaskervilles\_ch1, s1. prefixed cue, weirdness
 
 -   Mr. Sherlock Holmes, who was usually very late in the mornings, save
     upon {those} not &lt;in&gt;{frequent occasions when he was up all
@@ -76,7 +76,7 @@ HoundOfTheBaskervilles\_ch1, s1. prefixal cue, weirdness
     &lt;save&gt; {upon those not infrequent occasions when he was up all
     night}, was seated at the breakfast table.
 
-HoundOfTheBaskervilles\_ch1, s12, prefixal cue
+HoundOfTheBaskervilles\_ch1, s12, prefixed cue
 
 -   Since {we have been so} &lt;un&gt;{\[fortunate\]\] {as to miss him}
     and have no notion of his errand, this accidental souvenir becomes
