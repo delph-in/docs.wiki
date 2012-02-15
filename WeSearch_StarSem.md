@@ -70,6 +70,35 @@ Lemmas, part-of-speech and syntax are automatically generated using the
 Shalmaneser (Erk and Padó, 2006) semantic parser, which in turn uses the
 Collins parser.
 
+## Tokenisation issues
+
+|              |          |                 |          |
+|:------------:|:--------:|:---------------:|:--------:|
+| **Training** |          | **Development** |          |
+|  **Freq.**   | **Word** |    **Freq.**    | **Word** |
+|      35      |  don't   |       17        |    't    |
+|      11      |  can't   |        3        |  don't   |
+|      7       |   n't    |                 |          |
+|      6       |  isn't   |                 |          |
+|      5       |  didn't  |                 |          |
+|      2       | couldn't |                 |          |
+
+Of the training data bigrams ending in n't there are:
+
+-   4 do n't
+-   1 did n't
+-   1 had n't
+-   1 wo n't
+
+Of the development data bigrams ending in 't there are:
+
+-   7 don 't
+-   4 can 't
+-   3 didn 't
+-   1 couldn 't
+-   1 shan 't
+-   1 wasn 't
+
 ## Some examples
 
 HoundOfTheBaskervilles\_ch1, s1. prefixed cue, weirdness
