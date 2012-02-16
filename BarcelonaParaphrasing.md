@@ -45,7 +45,7 @@ Some existing discussions:
 
 -   [Paraphrasing Top page](ParaTop)
 
-===Overview===
+## Overview
 
 Objective: see what others are doing
 
@@ -66,7 +66,7 @@ Making paraphrasing more robust.
 
 ------------------------------------------------------------------------
 
-===Discussion===
+## Discussion
 
 Lexical substitution:
 
