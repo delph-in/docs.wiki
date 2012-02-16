@@ -7,6 +7,11 @@ cases as a single token and in others as two tokens.
 Other problems include a quotation mark being stuck to the word
 initially. Also a few other punctuation oddities like "hotel.-".
 
+Contents
+
+1.  [SEM-2012-SharedTask-CD-SCO-dev.txt](#SEM-2012-SharedTask-CD-SCO-dev.txt)
+2.  [SEM-2012-SharedTask-CD-SCO-training.txt](#SEM-2012-SharedTask-CD-SCO-training.txt)
+
 ## SEM-2012-SharedTask-CD-SCO-dev.txt
 
 <table data-border="1">
