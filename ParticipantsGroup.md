@@ -134,9 +134,11 @@ asterisk), so as to not interfere with access control.
 
 -   [DominikusWetzel](DominikusWetzel)
 
--   [JaehyungYang](/JaehyungYang)
+-   [JimWhite](JimWhite)
 
 -   [FeiyuXu](FeiyuXu)
+
+-   [JaehyungYang](/JaehyungYang)
 
 -   [GisleYtrestol](/GisleYtrestol)
 
