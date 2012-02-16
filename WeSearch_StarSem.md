@@ -99,6 +99,9 @@ Of the development data bigrams ending in 't there are:
 -   1 shan 't
 -   1 wasn 't
 
+There is a full listing of tokens containing punctuation here:
+[StarSemTokenTabulation](/StarSemTokenTabulation).
+
 ## Some examples
 
 HoundOfTheBaskervilles\_ch1, s1. prefixed cue, weirdness
