@@ -100,7 +100,7 @@ Of the development data bigrams ending in 't there are:
 -   1 wasn 't
 
 There is a full listing of tokens containing punctuation here:
-[StarSemTokenTabulation](/StarSemTokenTabulation).
+[JimWhite/StarSemTokenTabulation](JimWhite_StarSemTokenTabulation).
 
 ## Some examples
 
