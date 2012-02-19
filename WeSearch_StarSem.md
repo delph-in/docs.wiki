@@ -13,8 +13,8 @@ scope and *italic* for events.
 
 99 instances have no scope; 101 instances have a discontinuous scope
 that is not bridged by the cue. Of the remaining 796 instances, 512
-(64.3%) are aligned with some constituent (after slackening scope for
-constituent initial/final punctuation).
+(64.3%) are aligned with some constituent from the Collins parser output
+(after slackening scope for constituent initial/final punctuation).
 
 371 instances have no event; 14 instances have discontinuous events. In
 6 instances the event lies outside of the scope---these seem to be
