@@ -12,9 +12,15 @@ scope and *italic* for events.
 3,640 sentences with 989 instances of negation.
 
 99 instances have no scope; 101 instances have a discontinuous scope
-that is not bridged by the cue. Of the remaining 796 instances, 512
-(64.3%) are aligned with some constituent from the Collins parser output
-(after slackening scope for constituent initial/final punctuation).
+that is not bridged by the cue. Of the remaining 796 instances, 46 are
+aligned with some constituent from the Collins parser output. Applying
+our previous slackening heuristics results in:
+
+-   constituent final punctuation (+410)
+-   constituent initial punctuation (+56)
+-   initial adverbs when not the cue (+5)
+-   scope starts with cue when it is a noun (-23)
+-   scope does not start with an auxiliary (-9)
 
 371 instances have no event; 14 instances have discontinuous events. In
 6 instances the event lies outside of the scope---these seem to be
@@ -37,9 +43,9 @@ annotation errors:
 Collins' coverage of the training data is 99.4% (21 of 3,640 sentence).
 In those 21 there are 10 instances of negation, for example:
 
--   "Know then that in the time of the Great Rebillion (the history of
+-   "Know then that in the time of the Great Rebellion (the history of
     which by the learned Lord Clarendon I most earnestly commend to your
-    attention) this Manor of Baskervill has held by Hugo of that name,
+    attention) this Manor of Baskerville has held by Hugo of that name,
     nor &lt;can&gt; {\[it\] be gainsaid that he was a most wild,
     profane, and {\[god\]}&lt;less&gt; man}.
 
