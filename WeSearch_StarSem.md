@@ -14,13 +14,23 @@ scope and *italic* for events.
 99 instances have no scope; 101 instances have a discontinuous scope
 that is not bridged by the cue. Of the remaining 796 instances, 46 are
 aligned with some constituent from the Collins parser output. Applying
-our previous slackening heuristics results in:
+our bioscope slackening heuristics:
 
 -   constituent final punctuation (+410)
 -   constituent initial punctuation (+56)
 -   initial adverbs when not the cue (+5)
 -   scope starts with cue when it is a noun (-23)
 -   scope does not start with an auxiliary (-9)
+
+Applying only the beneficial heuristics leaves us with an alignment rate
+of 65.0%---it seems like another round of slackening introspection is in
+order. A listing of the unaligned instances can be found
+[here](http://dl.dropbox.com/u/680530/WeSearch/StarSem/unaligned.txt),
+in which instances are delimited by double newlines; the first line is
+an instance identifier comprised of: chapter &lt;TAB&gt; sentence in
+chapter &lt;TAB&gt; negation in sentence. The second line is the tokens
+of the sentence, where cues are indicated with &lt; &gt;, scope with {
+}, and the most specific subsuming constituent of the scope with \_ \_.
 
 371 instances have no event; 14 instances have discontinuous events. In
 6 instances the event lies outside of the scope---these seem to be
