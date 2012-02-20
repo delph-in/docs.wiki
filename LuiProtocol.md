@@ -22,7 +22,7 @@ means commands sent to LUI.
 
 -   chart
 
--   \`avm
+-   avm
 
 -   text
 
