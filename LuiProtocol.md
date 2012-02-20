@@ -18,7 +18,7 @@ means commands sent to LUI.
 
 -   message
 
--   group
+-   group \[ *integer* \] *integer* *string*
 
 -   tree
 
