@@ -8,6 +8,8 @@ connect LUI to other processing engines.
 In the following, we take a LUI-centric perspective, i.e. *incoming*
 means commands sent to LUI.
 
+# Data Types
+
 # Incoming Commands
 
 -   quit
