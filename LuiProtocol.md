@@ -33,3 +33,5 @@ means commands sent to LUI.
 -   close *integer*
 
 # Outgoing Commands
+
+-   compare *integer*+
