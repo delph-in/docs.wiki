@@ -20,7 +20,7 @@ means commands sent to LUI.
 
 -   group \[ *integer* \] *integer* *string*
 
--   tree
+-   tree *integer* *tree* *string*
 
 -   chart
 
