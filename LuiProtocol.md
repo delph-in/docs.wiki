@@ -28,8 +28,8 @@ means commands sent to LUI.
 
 -   text
 
--   update
+-   update *integer*
 
--   close
+-   close *integer*
 
 # Outgoing Commands
