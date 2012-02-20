@@ -5,4 +5,25 @@ Protocol* (LSP), which was first implemented in the LKB. This page is
 intended to document enough of the protocol to make it feasible to
 connect LUI to other processing engines.
 
-# Command Inventory
+In the following, we take a LUI-centric perspective, i.e. *incoming*
+means commands sent to LUI.
+
+# Incoming Commands
+
+-   quit
+
+-   parameter
+
+-   message
+
+-   group
+
+-   tree
+
+-   chart
+
+-   \`avm
+
+-   text
+
+# Outgoing Commands
