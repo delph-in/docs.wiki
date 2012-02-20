@@ -26,4 +26,8 @@ means commands sent to LUI.
 
 -   text
 
+-   update
+
+-   close
+
 # Outgoing Commands
