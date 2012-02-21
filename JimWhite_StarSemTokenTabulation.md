@@ -11,7 +11,7 @@ initially. Also a few other punctuation oddities like "hotel.-" and
 Contents
 
 1.  [wisteria1.txt (2012-02-20)](#wisteria1.txt_.282012-02-20.29)
-2.  [wisteria1.txt (2012-02-20)](#wisteria1.txt_.282012-02-20.29-1)
+2.  [wisteria2.txt (2012-02-20)](#wisteria2.txt_.282012-02-20.29)
 3.  [SEM-2012-SharedTask-CD-SCO-dev.txt](#SEM-2012-SharedTask-CD-SCO-dev.txt)
 4.  [SEM-2012-SharedTask-CD-SCO-training.txt](#SEM-2012-SharedTask-CD-SCO-training.txt)
 
@@ -196,7 +196,7 @@ Contents
 </tbody>
 </table>
 
-## wisteria1.txt (2012-02-20)
+## wisteria2.txt (2012-02-20)
 
 <table data-border="1">
 <colgroup>
