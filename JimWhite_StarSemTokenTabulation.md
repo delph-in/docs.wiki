@@ -10,8 +10,425 @@ initially. Also a few other punctuation oddities like "hotel.-" and
 
 Contents
 
-1.  [SEM-2012-SharedTask-CD-SCO-dev.txt](#SEM-2012-SharedTask-CD-SCO-dev.txt)
-2.  [SEM-2012-SharedTask-CD-SCO-training.txt](#SEM-2012-SharedTask-CD-SCO-training.txt)
+1.  [wisteria1.txt (2012-02-20)](#wisteria1.txt_.282012-02-20.29)
+2.  [wisteria1.txt (2012-02-20)](#wisteria1.txt_.282012-02-20.29-1)
+3.  [SEM-2012-SharedTask-CD-SCO-dev.txt](#SEM-2012-SharedTask-CD-SCO-dev.txt)
+4.  [SEM-2012-SharedTask-CD-SCO-training.txt](#SEM-2012-SharedTask-CD-SCO-training.txt)
+
+## wisteria1.txt (2012-02-20)
+
+<table data-border="1">
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1.</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria1 s0 : 1. The Singular Experience of Mr. John Scott Eccles</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Dr.</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria1 s58 : `` You are like my friend , Dr. Watson , who has a bad habit of telling his stories wrong end foremost .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">J.P.</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria1 s334 : Lord Harringby , The Dingle ; Sir George Ffolliott , Oxshott Towers ; Mr. Hynes Hynes , J.P. , Purdley Place ; Mr. James Baker Williams , Forton Old Hall ; Mr. Henderson , High Gable ; Rev. Joshua Stone , Nether Walsling .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Rev.</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria1 s334 : Lord Harringby , The Dingle ; Sir George Ffolliott , Oxshott Towers ; Mr. Hynes Hynes , J.P. , Purdley Place ; Mr. James Baker Williams , Forton Old Hall ; Mr. Henderson , High Gable ; Rev. Joshua Stone , Nether Walsling .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">_very_</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria1 s254 : `` There were , '' said he , `` one or two _very_ remarkable things .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">'m</td>
+<td style="text-align: right;">2</td>
+<td><p>wisteria1 s61 : `` I 'm sure it must look very bad , Mr. Holmes , and I am not aware that in my whole life such a thing has ever happened before .</p>
+<p>wisteria1 s211 : `` I 'm bound to say that I make nothing of the note except that there was something on hand , and that a woman , as usual was at the bottom of it . ''</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">:</td>
+<td style="text-align: right;">2</td>
+<td><p>wisteria1 s195 : It says :</p>
+<p>wisteria1 s333 : The telegram was a list of names and addresses :</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Mrs.</td>
+<td style="text-align: right;">2</td>
+<td><p>wisteria1 s64 : There was a bustle outside , and Mrs. Hudson opened the door to usher in two robust and official-looking individuals , one of whom was well known to us as Inspector Gregson of Scotland Yard , an energetic , gallant , and , within his limitations , a capable officer .</p>
+<p>wisteria1 s257 : `` You will show these gentlemen out , Mrs. Hudson , and kindly send the boy with this telegram .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">!</td>
+<td style="text-align: right;">3</td>
+<td><p>wisteria1 s84 : `` Good God !</p>
+<p>wisteria1 s85 : This is awful !</p>
+<p>wisteria1 s153 : The foreign host , the foreign footman , the foreign cook , all had vanished in the night !</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">n't</td>
+<td style="text-align: right;">3</td>
+<td><p>wisteria1 s86 : You do n't mean -- you do n't mean that I am suspected ? ''</p>
+<p>wisteria1 s337 : `` I do n't quite understand . ''</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">o'clock</td>
+<td style="text-align: right;">5</td>
+<td><p>wisteria1 s132 : He apologized for having disturbed me so late , saying that it was nearly one o'clock .</p>
+<p>wisteria1 s243 : `` He had been there since one o'clock .</p>
+<p>wisteria1 s300 : The attempt , whatever it may be , is to come off , we will say , before one o'clock .</p>
+<p>wisteria1 s340 : It is equally certain that this house cannot be more than a mile or two from Oxshott , since Garcia was walking in that direction and hoped , according to my reading of the facts , to be back in Wisteria Lodge in time to avail himself of an alibi , which would only be valid up to one o'clock .</p>
+<p>wisteria1 s343 : It was nearly six o'clock before we found ourselves in the pretty Surrey village of Esher , with Inspector Baynes as our companion .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">`</td>
+<td style="text-align: right;">7</td>
+<td><p>wisteria1 s6 : `` How do you define the word ` grotesque ' ? ''</p>
+<p>wisteria1 s312 : ` Our own colours , green and white . '</p>
+<p>wisteria1 s314 : ` Green open , white shut . '</p>
+<p>wisteria1 s316 : ` Main stair , first corridor , seventh right , green baize . '</p>
+<p>wisteria1 s320 : She would not have said ` Godspeed ' had it not been so .</p>
+<p>wisteria1 s321 : ` D ' -- that should be a guide . ''</p>
+<p>wisteria1 s323 : I suggest that ` D ' stands for Dolores , a common female name in Spain . ''</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">'</td>
+<td style="text-align: right;">8</td>
+<td><p>wisteria1 s6 : `` How do you define the word ` grotesque ' ? ''</p>
+<p>wisteria1 s161 : I called at Allan Brothers ' , the chief land agents in the village , and found that it was from this firm that the villa had been rented .</p>
+<p>wisteria1 s312 : ` Our own colours , green and white . '</p>
+<p>wisteria1 s314 : ` Green open , white shut . '</p>
+<p>wisteria1 s316 : ` Main stair , first corridor , seventh right , green baize . '</p>
+<p>wisteria1 s320 : She would not have said ` Godspeed ' had it not been so .</p>
+<p>wisteria1 s321 : ` D ' -- that should be a guide . ''</p>
+<p>wisteria1 s323 : I suggest that ` D ' stands for Dolores , a common female name in Spain . ''</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">;</td>
+<td style="text-align: right;">8</td>
+<td><p>wisteria1 s9 : `` There is surely something more than that , '' said he ; `` some underlying suggestion of the tragic and the terrible .</p>
+<p>wisteria1 s28 : Life is commonplace , the papers are sterile ; audacity and romance seem to have passed forever from the criminal world .</p>
+<p>wisteria1 s298 : `` Exactly , my dear Watson ; he might have proved an alibi .</p>
+<p>wisteria1 s334 : Lord Harringby , The Dingle ; Sir George Ffolliott , Oxshott Towers ; Mr. Hynes Hynes , J.P. , Purdley Place ; Mr. James Baker Williams , Forton Old Hall ; Mr. Henderson , High Gable ; Rev. Joshua Stone , Nether Walsling .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">'s</td>
+<td style="text-align: right;">9</td>
+<td><p>wisteria1 s56 : I went to the house agents , you know , and they said that Mr. Garcia 's rent was paid up all right and that everything was in order at Wisteria Lodge . ''</p>
+<p>wisteria1 s87 : `` A letter of yours was found in the dead man 's pocket , and we know by it that you had planned to pass last night at his house . ''</p>
+<p>wisteria1 s98 : With a dubious glance at the inspector 's notebook , he plunged at once into his extraordinary statement .</p>
+<p>wisteria1 s187 : It 's my way .</p>
+<p>wisteria1 s201 : `` It is a woman 's writing , done with a sharp-pointed pen , but the address is either done with another pen or by someone else .</p>
+<p>wisteria1 s229 : It was the envelope of this letter which gave us the dead man 's name and address .</p>
+<p>wisteria1 s264 : `` Well , taken with the disappearance of the man 's companions , I should say that they were in some way concerned in the murder and had fled from justice . ''</p>
+<p>wisteria1 s299 : We will suppose , for argument 's sake , that the household of Wisteria Lodge are confederates in some design .</p>
+<p>wisteria1 s329 : An answer had arrived to Holmes 's telegram before our Surrey officer had returned .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Mr.</td>
+<td style="text-align: right;">34</td>
+<td><p>wisteria1 s0 : 1. The Singular Experience of Mr. John Scott Eccles</p>
+<p>wisteria1 s36 : `` I have had a most singular and unpleasant experience , Mr. Holmes , '' said he .</p>
+<p>wisteria1 s41 : `` Pray sit down , Mr. Scott Eccles , '' said Holmes in a soothing voice .</p>
+<p>wisteria1 s52 : `` You are right , Mr. Holmes .</p>
+<p>wisteria1 s56 : I went to the house agents , you know , and they said that Mr. Garcia 's rent was paid up all right and that everything was in order at Wisteria Lodge . ''</p>
+<p>wisteria1 s61 : `` I 'm sure it must look very bad , Mr. Holmes , and I am not aware that in my whole life such a thing has ever happened before .</p>
+<p>wisteria1 s66 : `` We are hunting together , Mr. Holmes , and our trail lay in this direction . ''</p>
+<p>wisteria1 s68 : `` Are you Mr. John Scott Eccles , of Popham House , Lee ? ''</p>
+<p>wisteria1 s72 : `` Exactly , Mr. Holmes .</p>
+<p>wisteria1 s76 : `` We wish a statement , Mr. Scott Eccles , as to the events which led up to the death last night of Mr. Aloysius Garcia , of Wisteria Lodge , near Esher . ''</p>
+<p>wisteria1 s93 : `` And it is my duty to warn Mr. Scott Eccles that it may be used against him . ''</p>
+<p>wisteria1 s94 : `` Mr. Eccles was going to tell us about it when you entered the room .</p>
+<p>wisteria1 s170 : But now , Mr. Inspector , I understand , from what you said when you entered the room , that you can carry the story on , and that some tragedy had occurred .</p>
+<p>wisteria1 s173 : `` I am sure of it , Mr. Scott Eccles -- I am sure of it , '' said Inspector Gregson in a very amiable tone .</p>
+<p>wisteria1 s179 : `` What do you say to that , Mr. Baynes ? ''</p>
+<p>wisteria1 s182 : `` It was a dog-grate , Mr. Holmes , and he overpitched it .</p>
+<p>wisteria1 s186 : `` I did , Mr. Holmes .</p>
+<p>wisteria1 s188 : Shall I read it , Mr. Gregson ? ''</p>
+<p>wisteria1 s194 : It is addressed to Mr. Garcia , Wisteria Lodge .</p>
+<p>wisteria1 s204 : `` I must compliment you , Mr. Baynes , upon your attention to detail in your examination of it .</p>
+<p>wisteria1 s212 : Mr. Scott Eccles had fidgeted in his seat during this conversation .</p>
+<p>wisteria1 s214 : `` But I beg to point out that I have not yet heard what has happened to Mr. Garcia , nor what has become of his household . ''</p>
+<p>wisteria1 s224 : `` This is very painful -- very painful and terrible , '' said Mr. Scott Eccles in a querulous voice , `` but it is really uncommonly hard on me .</p>
+<p>wisteria1 s231 : I wired to Mr. Gregson to run you down in London while I examined Wisteria Lodge .</p>
+<p>wisteria1 s232 : Then I came into town , joined Mr. Gregson , and here we are . ''</p>
+<p>wisteria1 s234 : You will come round with us to the station , Mr. Scott Eccles , and let us have your statement in writing . ''</p>
+<p>wisteria1 s236 : But I retain your services , Mr. Holmes .</p>
+<p>wisteria1 s239 : `` I suppose that you have no objection to my collaborating with you , Mr. Baynes ? ''</p>
+<p>wisteria1 s245 : `` But that is perfectly impossible , Mr. Baynes , '' cried our client .</p>
+<p>wisteria1 s252 : By the way , Mr. Baynes , did you find anything remarkable besides this note in your examination of the house ? ''</p>
+<p>wisteria1 s334 : Lord Harringby , The Dingle ; Sir George Ffolliott , Oxshott Towers ; Mr. Hynes Hynes , J.P. , Purdley Place ; Mr. James Baker Williams , Forton Old Hall ; Mr. Henderson , High Gable ; Rev. Joshua Stone , Nether Walsling .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">?</td>
+<td style="text-align: right;">44</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">''</td>
+<td style="text-align: right;">113</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">``</td>
+<td style="text-align: right;">122</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">.</td>
+<td style="text-align: right;">298</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">,</td>
+<td style="text-align: right;">332</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+## wisteria1.txt (2012-02-20)
+
+<table data-border="1">
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">'86</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s336 : Henderson he called himself , but I traced him back , Paris and Rome and Madrid to Barcelona , where his ship came in in '86 .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">'d</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s298 : I 'd have a short life if he had his way -- the black-eyed , scowling , yellow devil . ''</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">'m</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s115 : `` I 'm sure , Watson , a week in the country will be invaluable to you , '' he remarked .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2.</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s0 : 2. The Tiger of San Pedro</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">Co.</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s47 : A good deal of clothing with the stamp of Marx and Co. , High Holborn , had been left behind .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">_all_</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s187 : They were _all_ confederates in the same unknown crime .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">_he_</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s180 : The proof of this lies in the fact that it was _he_ who had arranged for the presence of Scott Eccles , which could only have been done for the purpose of an alibi .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">_not_</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s189 : But the attempt was a dangerous one , and if Garcia did _not_ return by a certain hour it was probable that his own life had been sacrificed .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">_we_</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s348 : But _we_ know .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">o'clock</td>
+<td style="text-align: right;">1</td>
+<td><p>wisteria2 s281 : It was about five o'clock , and the shadows of the March evening were beginning to fall , when an excited rustic rushed into our room .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">'ll</td>
+<td style="text-align: right;">3</td>
+<td><p>wisteria2 s5 : `` I 'll knock at the window . ''</p>
+<p>wisteria2 s26 : I 'll see it in my dreams . ''</p>
+<p>wisteria2 s96 : `` And I 'll work it myself , Mr. Holmes .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">'re</td>
+<td style="text-align: right;">3</td>
+<td><p>wisteria2 s81 : `` You 're right , Mr. Holmes .</p>
+<p>wisteria2 s148 : `` You 're very kind , Mr. Holmes . ''</p>
+<p>wisteria2 s159 : `` You 're welcome always to my news .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">:</td>
+<td style="text-align: right;">3</td>
+<td><p>wisteria2 s122 : I must admit , however , that I was somewhat surprised when , some five days after the crime , I opened my morning paper to find in large letters :</p>
+<p>wisteria2 s129 : `` Apparently , '' said I as I read the following report :</p>
+<p>wisteria2 s435 : Here is a quotation from Eckermann 's Voodooism and the Negroid Religions :</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">'</td>
+<td style="text-align: right;">4</td>
+<td><p>wisteria2 s182 : I say ` criminal ' because only a man with a criminal enterprise desires to establish an alibi .</p>
+<p>wisteria2 s238 : ` Sold his soul to the devil in exchange for money , ' says Warner , ` and expects his creditor to come up and claim his own . '</p>
+<p>wisteria2 s438 : The more usual victims are a white cock , which is plucked in pieces alive , or a black goat , whose throat is cut and body burned . '</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">`</td>
+<td style="text-align: right;">4</td>
+<td><p>wisteria2 s182 : I say ` criminal ' because only a man with a criminal enterprise desires to establish an alibi .</p>
+<p>wisteria2 s238 : ` Sold his soul to the devil in exchange for money , ' says Warner , ` and expects his creditor to come up and claim his own . '</p>
+<p>wisteria2 s436 : `` ` The true voodoo-worshipper attempts nothing of importance without certain sacrifices which are intended to propitiate his unclean gods .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">'ve</td>
+<td style="text-align: right;">7</td>
+<td><p>wisteria2 s142 : `` You 've seen the paper , Mr. Holmes ? '' he asked , holding one out to us .</p>
+<p>wisteria2 s143 : `` Yes , Baynes , I 've seen it .</p>
+<p>wisteria2 s282 : `` They 've gone , Mr. Holmes .</p>
+<p>wisteria2 s284 : The lady broke away , and I 've got her in a cab downstairs . ''</p>
+<p>wisteria2 s301 : `` Why , sir , you 've got me the very evidence I want , '' said the inspector warmly , shaking my friend by the hand .</p>
+<p>wisteria2 s316 : `` I 've had a plain-clothes man waiting at the station all the week .</p>
+<p>wisteria2 s337 : They 've been looking for him all the time for their revenge , but it is only now that they have begun to find him out . ''</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">;</td>
+<td style="text-align: right;">7</td>
+<td><p>wisteria2 s29 : `` I know , sir , I know ; but it shook me , sir , and there 's no use to deny it .</p>
+<p>wisteria2 s155 : `` No , sir ; I believe you mean well by me .</p>
+<p>wisteria2 s164 : `` I did n't say so , Mr. Holmes ; I did n't say so .</p>
+<p>wisteria2 s214 : `` These two men , close and confidential friends , are the centre of the household ; but there is one other person who for our immediate purpose may be even more important .</p>
+<p>wisteria2 s341 : But another will come , and yet another , until some day justice will be done ; that is as certain as the rise of to-morrow 's sun . ''</p>
+<p>wisteria2 s390 : At first they were of a mind to let him enter the house and to kill him as a detected burglar ; but they argued that if they were mixed up in an inquiry their own identity would at once be publicly disclosed and they would be open to further attacks .</p>
+<p>wisteria2 s397 : In a sort of dream I remember being half-led , half-carried to the carriage ; in the same state I was conveyed to the train .</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">!</td>
+<td style="text-align: right;">9</td>
+<td><p>wisteria2 s25 : Lord , sir , what a face it was !</p>
+<p>wisteria2 s62 : `` Very interesting -- very interesting , indeed ! '' said Holmes , peering at this sinister relic .</p>
+<p>wisteria2 s68 : `` Most interesting !</p>
+<p>wisteria2 s105 : Au revoir and good luck ! ''</p>
+<p>wisteria2 s127 : `` By Jove ! '' he cried .</p>
+<p>wisteria2 s229 : `` Curious people , Watson !</p>
+<p>wisteria2 s285 : `` Excellent , Warner ! '' cried Holmes , springing to his feet .</p>
+<p>wisteria2 s303 : `` What !</p>
+<p>wisteria2 s324 : The Tiger of San Pedro !</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">n't</td>
+<td style="text-align: right;">17</td>
+<td><p>wisteria2 s12 : It has been a long evening , and I do n't think my nerve is as good as it was . ''</p>
+<p>wisteria2 s24 : I do n't know what made me look up , but there was a face looking in at me through the lower pane .</p>
+<p>wisteria2 s30 : It was n't black , sir , nor was it white , nor any colour that I know but a kind of queer shade like clay with a splash of milk in it .</p>
+<p>wisteria2 s33 : I tell you , sir , I could n't move a finger , nor get my breath , till it whisked away and was gone .</p>
+<p>wisteria2 s35 : `` If I did n't know you were a good man , Walters , I should put a black mark against you for this .</p>
+<p>wisteria2 s128 : `` You do n't mean that Baynes has got him ? ''</p>
+<p>wisteria2 s144 : Pray do n't think it a liberty if I give you a word of friendly warning . ''</p>
+<p>wisteria2 s147 : I do n't want you to commit yourself too far unless you are sure . ''</p>
+<p>wisteria2 s154 : `` Do n't blame me . ''</p>
+<p>wisteria2 s164 : `` I did n't say so , Mr. Holmes ; I did n't say so .</p>
+<p>wisteria2 s169 : `` I ca n't make the man out .</p>
+<p>wisteria2 s172 : But there 's something in Inspector Baynes which I ca n't quite understand . ''</p>
+<p>wisteria2 s230 : I do n't pretend to understand it all yet , but very curious people anyway .</p>
+<p>wisteria2 s269 : We ca n't let such a situation continue .</p>
+<p>wisteria2 s297 : I sha n't forget the face at the carriage window as I led her away .</p>
+<p>wisteria2 s320 : We ca n't arrest without her evidence , that is clear , so the sooner we get a statement the better . ''</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Mr.</td>
+<td style="text-align: right;">20</td>
+<td><p>wisteria2 s44 : Now , Mr. Holmes , with your permission , I will show you round the house . ''</p>
+<p>wisteria2 s51 : `` But now , Mr. Holmes , I invite your attention to the kitchen . ''</p>
+<p>wisteria2 s70 : But Mr. Baynes had kept his most sinister exhibit to the last .</p>
+<p>wisteria2 s81 : `` You 're right , Mr. Holmes .</p>
+<p>wisteria2 s87 : `` Curious , Mr. Baynes , very curious .</p>
+<p>wisteria2 s96 : `` And I 'll work it myself , Mr. Holmes .</p>
+<p>wisteria2 s131 : It will be remembered that Mr. Garcia , of Wisteria Lodge , was found dead on Oxshott Common , his body showing signs of extreme violence , and that on the same night his servant and his cook fled , which appeared to show their participation in the crime .</p>
+<p>wisteria2 s142 : `` You 've seen the paper , Mr. Holmes ? '' he asked , holding one out to us .</p>
+<p>wisteria2 s145 : `` Of warning , Mr. Holmes ? ''</p>
+<p>wisteria2 s148 : `` You 're very kind , Mr. Holmes . ''</p>
+<p>wisteria2 s150 : It seemed to me that something like a wink quivered for an instant over one of Mr. Baynes 's tiny eyes .</p>
+<p>wisteria2 s151 : `` We agreed to work on our own lines , Mr. Holmes .</p>
+<p>wisteria2 s156 : But we all have our own systems , Mr. Holmes .</p>
+<p>wisteria2 s164 : `` I did n't say so , Mr. Holmes ; I did n't say so .</p>
+<p>wisteria2 s206 : But Mr. Henderson , of High Gable , was by all accounts a curious man to whom curious adventures might befall .</p>
+<p>wisteria2 s212 : His friend and secretary , Mr. Lucas , is undoubtedly a foreigner , chocolate brown , wily , suave , and catlike , with a poisonous gentleness of speech .</p>
+<p>wisteria2 s282 : `` They 've gone , Mr. Holmes .</p>
+<p>wisteria2 s291 : `` I watched at the gate , same as you advised , Mr. Holmes , '' said our emissary , the discharged gardener .</p>
+<p>wisteria2 s305 : `` Why , Mr. Holmes , when you were crawling in the shrubbery at High Gable I was up one of the trees in the plantation and saw you down below .</p>
+<p>wisteria2 s335 : `` If you look it up you will find that the San Pedro colours are green and white , same as in the note , Mr. Holmes .</p></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">'s</td>
+<td style="text-align: right;">32</td>
+<td><p>wisteria2 s4 : `` There 's a constable in possession , '' said Baynes .</p>
+<p>wisteria2 s9 : `` What 's the matter , Walters ? '' asked Baynes sharply .</p>
+<p>wisteria2 s15 : `` Well , sir , it 's this lonely , silent house and the queer thing in the kitchen .</p>
+<p>wisteria2 s29 : `` I know , sir , I know ; but it shook me , sir , and there 's no use to deny it .</p>
+<p>wisteria2 s43 : `` Well , '' said the inspector with a grave and thoughtful face , `` whoever he may have been , and whatever he may have wanted , he 's gone for the present , and we have more immediate things to attend to .</p>
+<p>wisteria2 s53 : The table was piled with half-eaten dishes and dirty plates , the debris of last night 's dinner .</p>
+<p>wisteria2 s80 : Inspector Baynes 's small eyes twinkled with pleasure .</p>
+<p>wisteria2 s97 : It 's only due to my own credit to do so .</p>
+<p>wisteria2 s150 : It seemed to me that something like a wink quivered for an instant over one of Mr. Baynes 's tiny eyes .</p>
+<p>wisteria2 s152 : That 's what I am doing . ''</p>
+<p>wisteria2 s161 : He chewed Downing 's thumb nearly off before they could master him .</p>
+<p>wisteria2 s167 : That 's the agreement . ''</p>
+<p>wisteria2 s172 : But there 's something in Inspector Baynes which I ca n't quite understand . ''</p>
+<p>wisteria2 s179 : We may put aside this idea of Baynes 's that Garcia 's servants were concerned in the matter .</p>
+<p>wisteria2 s186 : `` We can now see a reason for the disappearance of Garcia 's household .</p>
+<p>wisteria2 s188 : If it came off when Garcia returned , any possible suspicion would be warded off by the Englishman 's evidence , and all would be well .</p>
+<p>wisteria2 s219 : It is only within the last weeks that he has returned , after a year 's absence , to High Gable .</p>
+<p>wisteria2 s231 : It 's a double-winged house , and the servants live on one side , the family on the other .</p>
+<p>wisteria2 s232 : There 's no link between the two save for Henderson 's own servant , who serves the family 's meals .</p>
+<p>wisteria2 s249 : I may add that Miss Burnet 's age and character make it certain that my first idea that there might be a love interest in our story is out of the question .</p>
+<p>wisteria2 s266 : The woman 's disappearance counts for nothing , since in that extraordinary household any member of it might be invisible for a week .</p>
+<p>wisteria2 s312 : Holmes laid his hand upon the inspector 's shoulder .</p>
+<p>wisteria2 s341 : But another will come , and yet another , until some day justice will be done ; that is as certain as the rise of to-morrow 's sun . ''</p>
+<p>wisteria2 s355 : This villain 's policy was to murder , on one pretext or another , every man who showed such promise that he might in time come to be a dangerous rival .</p>
+<p>wisteria2 s368 : He little knew that the woman who faced him at every meal was the woman whose husband he had hurried at an hour 's notice into eternity .</p>
+<p>wisteria2 s388 : How they murdered him I do not know , save that it was Murillo 's hand who struck him down , for Lopez had remained to guard me .</p>
+<p>wisteria2 s424 : `` The object of the mulatto cook 's return ? ''</p>
+<p>wisteria2 s428 : But the mulatto 's heart was with it , and he was driven back to it next day , when , on reconnoitering through the window , he found policeman Walters in possession .</p>
+<p>wisteria2 s435 : Here is a quotation from Eckermann 's Voodooism and the Negroid Religions :</p></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">?</td>
+<td style="text-align: right;">41</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">''</td>
+<td style="text-align: right;">110</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">``</td>
+<td style="text-align: right;">125</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">.</td>
+<td style="text-align: right;">390</td>
+<td></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">,</td>
+<td style="text-align: right;">461</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 ## SEM-2012-SharedTask-CD-SCO-dev.txt
 
