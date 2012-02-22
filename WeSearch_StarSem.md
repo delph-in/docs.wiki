@@ -11,21 +11,29 @@ scope and *italic* for events.
 
 3,640 sentences with 989 instances of negation.
 
-99 instances have no scope; 101 instances have a discontinuous scope
-that is not bridged by the cue. Of the remaining 796 instances, 46 are
+99 instances have no scope; 92 instances have a discontinuous scope that
+is not bridged by the cue. Of the remaining 798 instances, 80 are
 aligned with some constituent from the Collins parser output. Applying
 our bioscope slackening heuristics:
 
--   constituent final punctuation (+410)
--   constituent initial punctuation (+56)
--   initial adverbs when not the cue (+5)
--   scope starts with cue when it is a noun (-23)
+-   constituent final punctuation (+437)
+-   constituent initial punctuation (+70)
+-   initial adverbs when not the cue (+8)
+-   scope starts with cue when it is a noun (+2)
 -   scope does not start with an auxiliary (-9)
 
 Applying only the beneficial heuristics leaves us with an alignment rate
-of 65.0%---it seems like another round of slackening introspection is in
-order. A listing of the unaligned instances can be found
-[here](http://dl.dropbox.com/u/680530/WeSearch/StarSem/unaligned.txt),
+of 73.4%---it seems like another round of slackening introspection is in
+order.
+
+Click on the following for lists of negations with: [no
+scope](http://dl.dropbox.com/u/680530/WeSearch/StarSem/null.txt),
+[discontinuous
+scope](http://dl.dropbox.com/u/680530/WeSearch/StarSem/discontinuous.txt),
+[scope that is not aligned with a
+constituent](http://dl.dropbox.com/u/680530/WeSearch/StarSem/unaligned.txt)
+and [scope that is aligned with a
+constituent](http://dl.dropbox.com/u/680530/WeSearch/StarSem/aligned.txt)---
 in which instances are delimited by double newlines; the first line is
 an instance identifier comprised of: chapter &lt;TAB&gt; sentence in
 chapter &lt;TAB&gt; negation in sentence. The second line is the tokens
