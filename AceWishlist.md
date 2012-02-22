@@ -34,3 +34,6 @@ parentheses).
     (???)
 
 -   More complete YY mode support: rule chain specification (???)
+
+-   Support for outputing \[incr tsdb()\] profiles, perhaps for a given
+    relations file (???; requested by [MichaelGoodman](MichaelGoodman))
