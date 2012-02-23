@@ -7,28 +7,30 @@ follow [Morante et al's
 conventions of **bold** for cues, <span class="u">underline</span> for
 scope and *italic* for events.
 
-# Constituent/scope alignment
+# Pseudo-CoNNL format
 
-## Collins parses
+The files are provided in CONLL format, with the first 7 columns
+corresponding to:
 
-3,640 sentences with 989 instances of negation.
+1.  Book\_Chapter
+2.  Sentence number within chapter
+3.  token number within sentence
+4.  word
+5.  lemma
+6.  part-of-speech
+7.  syntax
 
-99 instances have no scope; 92 instances have a discontinuous scope that
-is not bridged by the cue.
+If the sentence does not have negations:
 
-Of the remaining 798 instances, 80 are aligned with some constituent.
-Applying our bioscope slackening heuristics:
+-   8\. \*\*\*
 
--   constituent final punctuation (+437)
--   constituent initial punctuation (+70)
--   initial adverbs when not the cue (+8)
--   scope starts with cue when it is a noun (+2)
--   scope does not start with an auxiliary (-9)
+Otherwise there are three columns per negation:
 
-Applying only the beneficial heuristics leaves us with an alignment rate
-of 73.4%.
+-   (8,11,14, ...) word (or part of word) that is part of the cue
+-   (9,12,15, ...) word (or part of word) that is part of the scope
+-   (10,13,16, ...) word (or part of word) that is part of the event
 
-## C&J parses
+# New data
 
 3,644 sentences with 986 instances of negation.
 
@@ -61,6 +63,89 @@ chapter &lt;TAB&gt; negation in sentence. The second line is the tokens
 of the sentence, where cues are indicated with &lt; &gt;, scope with {
 }, and the most specific subsuming constituent of the scope with \_ \_.
 
+## Instances of cues
+
+|              |                      |                |     |                 |                  |             |
+|--------------|----------------------|----------------|-----|-----------------|------------------|-------------|
+| **TRAINING** |                      |                |     | **DEVELOPMENT** |                  |             |
+| Freq.        | Cue                  | PoS            |     | Freq.           | Cue              | PoS         |
+| 326          | not                  | RB             |     | 39              | not              | RB          |
+| 139          | no                   | DT             |     | 27              | no               | DT          |
+| 72           | un\*                 | JJ             |     | 20              | n't              | RB          |
+| 65           | n't                  | RB             |     | 16              | nothing          | NN          |
+| 59           | never                | RB             |     | 12              | un\*             | JJ          |
+| 59           | no                   | UH             |     | 11              | never            | RB          |
+| 55           | nothing              | NN             |     | 7               | without          | IN          |
+| 27           | no                   | RB             |     | 5               | im\*             | JJ          |
+| 24           | without              | IN             |     | 4               | nor              | CC          |
+| 22           | \*not                | RB             |     | 4               | in\*             | JJ          |
+| 20           | \*less               | JJ             |     | 4               | no               | UH          |
+| 17           | in\*                 | JJ             |     | 3               | un\*             | RB          |
+| 16           | im\*                 | JJ             |     | 3               | \*less           | JJ          |
+| 12           | none                 | NN             |     | 2               | neither\_\*\_nor | DT\_\*\_CC  |
+| 6            | nor                  | CC             |     | 1               | nobody           | NN          |
+| 4            | in\*                 | RB             |     | 1               | in\*             | RB          |
+| 4            | un\*                 | RB             |     | 1               | dis\*            | VBN         |
+| 4            | \*less\*             | RB             |     | 1               | dis\*            | NN          |
+| 4            | ir\*                 | JJ             |     | 1               | save             | IN          |
+| 3            | \*less               | NN             |     | 1               | ir\*             | JJ          |
+| 3            | dis\*                | NN             |     | 1               | \*not            | NN          |
+| 2            | im\*                 | RB             |     | 1               | no\_\*\_nor      | DT\_\*\_CC  |
+| 2            | nowhere              | RB             |     | 1               | \*n\*            | RB          |
+| 2            | neither\_\*\_nor     | DT\_\*\_CC     |     | 1               | more             | JJR         |
+| 2            | \*not                | NN             |     | 1               | im\*             | NN          |
+| 2            | \*not                | VBD            |     | 1               | neither          | DT          |
+| 2            | prevent              | VB             |     | 1               | no\_more         | DT\_RBR     |
+| 2            | \*not                | VBP            |     | 1               | by\_no\_means    | IN\_DT\_NNS |
+| 2            | on\_the\_contrary    | IN\_DT\_NN     |     | 1               | un\*             | VBN         |
+| 2            | by\_no\_means        | IN\_DT\_NNS    |     |                 |                  |             |
+| 1            | rather\_than         | RB\_IN         |     |                 |                  |             |
+| 1            | by\_no\_means        | IN\_DT\_VBZ    |     |                 |                  |             |
+| 1            | nobody               | NN             |     |                 |                  |             |
+| 1            | ir\*                 | RB             |     |                 |                  |             |
+| 1            | fail                 | VBP            |     |                 |                  |             |
+| 1            | no\*                 | NN             |     |                 |                  |             |
+| 1            | un                   | IN             |     |                 |                  |             |
+| 1            | absence              | NN             |     |                 |                  |             |
+| 1            | nothing\_at\_all     | NN\_IN\_DT     |     |                 |                  |             |
+| 1            | neglected            | VBN            |     |                 |                  |             |
+| 1            | dis\*                | VBN            |     |                 |                  |             |
+| 1            | refused              | VBD            |     |                 |                  |             |
+| 1            | no                   | NNP            |     |                 |                  |             |
+| 1            | in\*                 | NNS            |     |                 |                  |             |
+| 1            | un\*                 | IN             |     |                 |                  |             |
+| 1            | ir\*                 | NN             |     |                 |                  |             |
+| 1            | not\_the             | RB\_DT         |     |                 |                  |             |
+| 1            | not\_for\_the\_world | RB\_IN\_DT\_NN |     |                 |                  |             |
+| 1            | save                 | VB             |     |                 |                  |             |
+| 1            | except               | VB             |     |                 |                  |             |
+| 1            | \*less\*             | JJ             |     |                 |                  |             |
+| 1            | unusual              | JJ             |     |                 |                  |             |
+| 1            | \*less\*             | NN             |     |                 |                  |             |
+| 1            | un\*                 | NN             |     |                 |                  |             |
+| 1            | dis\*                | JJ             |     |                 |                  |             |
+| 1            | not\_\*\_not         | RB\_\*\_RB     |     |                 |                  |             |
+| 1            | un\*                 | VBN            |     |                 |                  |             |
+
+# Old Data
+
+3,640 sentences with 989 instances of negation.
+
+99 instances have no scope; 92 instances have a discontinuous scope that
+is not bridged by the cue.
+
+Of the remaining 798 instances, 80 are aligned with some constituent.
+Applying our bioscope slackening heuristics:
+
+-   constituent final punctuation (+437)
+-   constituent initial punctuation (+70)
+-   initial adverbs when not the cue (+8)
+-   scope starts with cue when it is a noun (+2)
+-   scope does not start with an auxiliary (-9)
+
+Applying only the beneficial heuristics leaves us with an alignment rate
+of 73.4%.
+
 ...
 
 371 instances have no event; 14 instances have discontinuous events. In
@@ -91,35 +176,6 @@ In those 21 there are 10 instances of negation, for example:
     attention) this Manor of Baskerville has held by Hugo of that name,
     nor &lt;can&gt; {\[it\] be gainsaid that he was a most wild,
     profane, and {\[god\]}&lt;less&gt; man}.
-
-Collins can't lemmatise contractions, e.g. can't = &lt;unknown&gt;
-
-## Pseudo-CoNNL format
-
-The files are provided in CONLL format, with the first 7 columns
-corresponding to:
-
-1.  Book\_Chapter
-2.  Sentence number within chapter
-3.  token number within sentence
-4.  word
-5.  lemma
-6.  part-of-speech
-7.  syntax
-
-If the sentence does not have negations:
-
--   8\. \*\*\*
-
-Otherwise there are three columns per negation:
-
--   (8,11,14, ...) word (or part of word) that is part of the cue
--   (9,12,15, ...) word (or part of word) that is part of the scope
--   (10,13,16, ...) word (or part of word) that is part of the event
-
-Lemmas, part-of-speech and syntax are automatically generated using the
-Shalmaneser (Erk and Padó, 2006) semantic parser, which in turn uses the
-Collins parser.
 
 ## Tokenisation issues
 
@@ -206,7 +262,7 @@ HoundOfTheBaskervilles\_ch4, s154: contracted cue
 -   But as to my uncle's death: well, it all seems boiling up in my
     head, and {I \[can\]}&lt;'t&gt; {get it clear yet}.
 
-## Instances of cues
+# Instances of cues
 
 |      |                      |                |
 |------|----------------------|----------------|
