@@ -7,14 +7,17 @@ follow [Morante et al's
 conventions of **bold** for cues, <span class="u">underline</span> for
 scope and *italic* for events.
 
-# Training data
+# Constituent/scope alignment
+
+## Collins parses
 
 3,640 sentences with 989 instances of negation.
 
 99 instances have no scope; 92 instances have a discontinuous scope that
-is not bridged by the cue. Of the remaining 798 instances, 80 are
-aligned with some constituent from the Collins parser output. Applying
-our bioscope slackening heuristics:
+is not bridged by the cue.
+
+Of the remaining 798 instances, 80 are aligned with some constituent.
+Applying our bioscope slackening heuristics:
 
 -   constituent final punctuation (+437)
 -   constituent initial punctuation (+70)
@@ -23,10 +26,28 @@ our bioscope slackening heuristics:
 -   scope does not start with an auxiliary (-9)
 
 Applying only the beneficial heuristics leaves us with an alignment rate
-of 73.4%---it seems like another round of slackening introspection is in
-order.
+of 73.4%.
 
-Click on the following for lists of negations with: [no
+## C&J parses
+
+3,644 sentences with 986 instances of negation.
+
+98 instances have no scope; 93 instances have a discontinuous scope that
+is not bridged by the cue.
+
+Of the remaining 795 instances, 439 are aligned with some constituent:
+Applying out bioscope slackening heuristics:
+
+-   constituent final punctuation (+93)
+-   constituent initial punctuation (+37)
+-   initial adverbs when not the cue (+9)
+-   scope starts with cue when it is a noun (-1)
+-   scope does not start with an auxiliary (-6)
+
+Applying only the beneficial heuristics leaves us with an alignment rate
+of 72.7%.
+
+The following are listings of instances with: [no
 scope](http://dl.dropbox.com/u/680530/WeSearch/StarSem/null.txt),
 [discontinuous
 scope](http://dl.dropbox.com/u/680530/WeSearch/StarSem/discontinuous.txt),
@@ -39,6 +60,8 @@ an instance identifier comprised of: chapter &lt;TAB&gt; sentence in
 chapter &lt;TAB&gt; negation in sentence. The second line is the tokens
 of the sentence, where cues are indicated with &lt; &gt;, scope with {
 }, and the most specific subsuming constituent of the scope with \_ \_.
+
+...
 
 371 instances have no event; 14 instances have discontinuous events. In
 6 instances the event lies outside of the scope---these seem to be
@@ -57,6 +80,8 @@ annotation errors:
     the grandeur of his family.
 
 -   Coming down with an &lt;un&gt;\[signed\] {warrant}.
+
+...
 
 Collins' coverage of the training data is 99.4% (21 of 3,640 sentence).
 In those 21 there are 10 instances of negation, for example:
