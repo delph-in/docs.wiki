@@ -37,8 +37,8 @@ Otherwise there are three columns per negation:
 98 instances have no scope; 93 instances have a discontinuous scope that
 is not bridged by the cue.
 
-Of the remaining 795 instances, 439 are aligned with some constituent:
-Applying out bioscope slackening heuristics:
+Of the remaining 795 instances, 439 are aligned with some constituent in
+the C&J parses. Applying out bioscope slackening heuristics:
 
 -   constituent final punctuation (+93)
 -   constituent initial punctuation (+37)
