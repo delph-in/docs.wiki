@@ -262,6 +262,11 @@ HoundOfTheBaskervilles\_ch4, s154: contracted cue
 -   But as to my uncle's death: well, it all seems boiling up in my
     head, and {I \[can\]}&lt;'t&gt; {get it clear yet}.
 
+HoundOfTheBaskervilles\_ch4, s233: Abbreviation of "number" tagged as
+negation
+
+-   {No.} 2704 is our man .
+
 # Instances of cues
 
 |      |                      |                |
