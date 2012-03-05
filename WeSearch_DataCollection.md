@@ -70,10 +70,10 @@ in creating [WikiWoods](WikiWoods)).
 |                | <http://thelousylinguist.blogspot.com>     | 536           | 7,234           | 13.5           |
 | Linux, blog    | <http://embraceubuntu.com>                 | 220           | 2,970           | 13.5           |
 |                | <http://www.linuxscrew.com>                | 312           | 3,883           | 12.5           |
-|                | <http://www.markshuttleworth.com>          | 271           | 6,728           | 24.8           |
+|                | <http://www.markshuttleworth.com>          | 159           | 6,728           | 24.8           |
 |                | <http://www.ubuntugeek.com>                | 1,631         | 43,265          | 26.5           |
 |                | <http://ubuntu.philipcasey.com>            | 105           | 1,475           | 14.0           |
-|                | <http://www.ubuntu-unleashed.com>          | 312           | 6201            | 19.9           |
+|                | <http://www.ubuntu-unleashed.com>          | 278           | 6201            | 19.9           |
 | Linux, forums  | stack exchange                             | 9,945         | 54249           | 5.5            |
 | Linux, reviews | softpedia                                  | 249           | 13,430          | 53.9           |
 
