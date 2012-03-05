@@ -171,6 +171,14 @@ where:
 | Linux, review | 13430 | 80.4%    | 19.8   | 9.2  | 266063 |
 | Linux, forum  | 54249 | 82.0%    | 14.8   | 5.6  | 802736 |
 
+And again on clean blog data:
+
+|             |       |          |                 |      |        |
+|-------------|-------|----------|-----------------|------|--------|
+| Section     | Items | Coverage | Length (parsed) | Time | Tokens |
+| NLP, blog   | 39726 | 82.9%    | 17.2 (14.8)     | 7.0  | 681896 |
+| Linux, blog | 62216 | 82.2%    | 13.0 (11.1)     | 4.6  | 808600 |
+
 ## Observed Tags
 
 |            |           |                                                                        |
