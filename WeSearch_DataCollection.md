@@ -63,17 +63,17 @@ in creating [WikiWoods](WikiWoods)).
 |                |                                            |               |                 |                |
 |----------------|--------------------------------------------|---------------|-----------------|----------------|
 | **Section**    | **Source**                                 | **Documents** | **Total Items** | **Avg. Items** |
-| NLP, blog      | <http://blog.cyberling.org>                | 51            | 609             | 11.9           |
-|                | <http://gameswithwords.fieldofscience.com> | 457           | 10,571          | 23.1           |
-|                | <http://lingpipe-blog.com>                 | 343           | 12,716          | 37.1           |
-|                | <http://nlpers.blogspot.com>               | 249           | 7,368           | 29.6           |
-|                | <http://thelousylinguist.blogspot.com>     | 536           | 7,234           | 13.5           |
-| Linux, blog    | <http://embraceubuntu.com>                 | 220           | 2,970           | 13.5           |
-|                | <http://www.linuxscrew.com>                | 312           | 3,883           | 12.5           |
-|                | <http://www.markshuttleworth.com>          | 159           | 6,728           | 24.8           |
-|                | <http://www.ubuntugeek.com>                | 1,631         | 43,265          | 26.5           |
-|                | <http://ubuntu.philipcasey.com>            | 105           | 1,475           | 14.0           |
-|                | <http://www.ubuntu-unleashed.com>          | 278           | 6201            | 19.9           |
+| NLP, blog      | <http://blog.cyberling.org>                | 51            | 659             | 12.9           |
+|                | <http://gameswithwords.fieldofscience.com> | 457           | 11,014          | 24.1           |
+|                | <http://lingpipe-blog.com>                 | 343           | 12,693          | 37.0           |
+|                | <http://nlpers.blogspot.com>               | 249           | 7,612           | 30.6           |
+|                | <http://thelousylinguist.blogspot.com>     | 536           | 7,748           | 14.5           |
+| Linux, blog    | <http://embraceubuntu.com>                 | 220           | 2,957           | 13.4           |
+|                | <http://www.linuxscrew.com>                | 312           | 4,049           | 13.0           |
+|                | <http://www.markshuttleworth.com>          | 159           | 4,503           | 28.3           |
+|                | <http://www.ubuntugeek.com>                | 1,631         | 42,770          | 26.2           |
+|                | <http://ubuntu.philipcasey.com>            | 105           | 1,577           | 15.0           |
+|                | <http://www.ubuntu-unleashed.com>          | 278           | 6,362           | 22.9           |
 | Linux, forums  | stack exchange                             | 9,945         | 54249           | 5.5            |
 | Linux, reviews | softpedia                                  | 249           | 13,430          | 53.9           |
 
@@ -124,46 +124,28 @@ non-punctuation tokens seen per section.
 
 ## Identifier Format
 
-Domain-Genre-Source-article-item-0 DGSAAAAIII0
+Initial WDC identifiers take the form of:
 
-**Domain**: 1\#\#=linux, 2\#\#=nlp
+-   DGSPPPPPIIII
 
-**Genre:** \#1\#=academic, \#2\#=blog, \#3\#=forum, \#4\#=reviews,
-\#5\#=wiki
+where:
 
-**Source:**
-
--   121=embraceubuntu.com
-
--   122=ubuntu.philipcasey.com
-
--   123=www.linuxscrew.com
-
--   124=www.markshuttleworth.com
-
--   125=www.ubuntugeek.com
-
--   126=www.ubuntu-unleashed.com
-
--   131=unix.stackexchange.com
-
--   141=www.softpedia.com/reviews/linux
-
--   221=blog.cyberling.org
-
--   222=gameswithwords.fieldofscience.com
-
--   223=lingpipe-blog.com
-
--   224=nlpers.blogspot.com
-
--   225=thelousylinguist.blogspot.com
-
-**Article:** 4 digits --- maximum from any source is 9,945
-
-**Item:** 3 digits --- maximum from any article is 731
-
-**BASIC-line numbering:** an extra zero for segmentation correction.
+-   D : 'domain' (1=linux, 2=nlp)
+-   G : 'genre' (1=academic, 2=blogs, 3=forum, 4=reviews, 5=wiki)
+-   S : source (unique to domain and genre):
+    -   121=embraceubuntu.com
+    -   122=ubuntu.philipcasey.com
+    -   123=www.linuxscrew.com
+    -   124=www.markshuttleworth.com
+    -   125=www.ubuntugeek.com
+    -   126=www.ubuntu-unleashed.com
+    -   221=blog.cyberling.org
+    -   222=gameswithwords.fieldofscience.com
+    -   223=lingpipe-blog.com
+    -   224=nlpers.blogspot.com
+    -   225=thelousylinguist.blogspot.com
+-   P : post (unique to domain, genre and source)
+-   I : item, (unique to domain, genre, source and post)
 
 ## Output
 
