@@ -7,6 +7,15 @@ follow [Morante et al's
 conventions of **bold** for cues, <span class="u">underline</span> for
 scope and *italic* for events.
 
+# Baselines
+
+## Scope Resolution (gold cues)
+
+-   Entire sentence, except initial/final punctuation: P=64.20 R=17.59
+    F1=27.61
+-   From cue to left and right punctuation or sentence boundary:
+    P=97.95, R=32.36, F1=48.65
+
 # Pseudo-CoNNL format
 
 The files are provided in CONLL format, with the first 7 columns
