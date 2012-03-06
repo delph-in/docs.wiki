@@ -72,6 +72,14 @@ chapter &lt;TAB&gt; negation in sentence. The second line is the tokens
 of the sentence, where cues are indicated with &lt; &gt;, scope with {
 }, and the most specific subsuming constituent of the scope with \_ \_.
 
+Additional slackening heuristics for CD:
+
+-   if a non-NP node on path from cue to subsumer has a sibling CC,
+    scope starts before CC
+-   move in from initial CC, UH, ADVP or INTJ
+
+Current alignment rate is 81.6% of continuous scopes.
+
 ## Instances of cues
 
 |              |                      |                |     |                 |                  |             |
