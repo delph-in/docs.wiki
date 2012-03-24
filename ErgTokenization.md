@@ -63,17 +63,19 @@ punctuation marks will be re-combined with preceding or following
 tokens, reflecting standard orthographic convention.
 
 The REPP pre-processing modules included with the ERG are inspired by
-the PTB tokenizer.sed script and by and large yield quite similar
-results (with a number of extensions going beyond 7-bit ASCII strings,
-as discussed below). To actually tokenize (following PTB principles), we
-need to do more than just break at whitespace. Some punctuation marks
-give rise to token boundaries, but not all. Also, inputs (in the 21st
-century) may contain some amount of mark-up, where XML character
-references for example have become relatively common. Full UniCode
-support in the toolchain now makes it possible to represent a much
-larger range of characters, e.g. various types of quotes and dashes. In
-general, we aim to map mark-up to corresponding [UniCode](/UniCode)
-characters, where appropriate, and typically analyze those in parsing.
+the PTB
+[tokenizer.sed](http://www.cis.upenn.edu/~treebank/tokenizer.sed) script
+and by and large yield quite similar results (with a number of
+extensions going beyond 7-bit ASCII strings, as discussed below). To
+actually tokenize (following PTB principles), we need to do more than
+just break at whitespace. Some punctuation marks give rise to token
+boundaries, but not all. Also, inputs (in the 21st century) may contain
+some amount of mark-up, where XML character references for example have
+become relatively common. Full UniCode support in the toolchain now
+makes it possible to represent a much larger range of characters, e.g.
+various types of quotes and dashes. In general, we aim to map mark-up to
+corresponding [UniCode](/UniCode) characters, where appropriate, and
+typically analyze those in parsing.
 
 However, the original tokenizer.sed actually does not always yield the
 exact tokenization found in the PTB. For example, the script
