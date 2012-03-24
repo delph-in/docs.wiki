@@ -1625,6 +1625,7 @@
     jokeria.de
     jp114\.cn
     js-chenguang.com
+    jualvccmurah\.com
     judahskateboards.com
     juliamiles.co.uk
     jungfrauen-sex.com
@@ -4731,6 +4732,8 @@
     bluegravityhosting\.com
     mywikibiz\.com
     sell-junkcars\.com
+    jaycomm\.com\.au
+    jualvccmurah\.com
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
