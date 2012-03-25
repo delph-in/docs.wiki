@@ -17,7 +17,7 @@ informal exchange among developers and consumers, in addition to the
 Matrix mailing list.
 
 There is an excellent
-[guide](/%5Bhttp%3A//faculty.washington.edu/ebender/papers/userguide.pdf)\]
+[guide](http://faculty.washington.edu/ebender/papers/userguide.pdf)
 available (Flickinger, Dan, Emily M. Bender and Stephan Oepen. 2003.
 *MRS in the LinGO Grammar Matrix: A Practical User's Guide*. ms). Some
 of it is out of date, but it is still the best single source of
