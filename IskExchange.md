@@ -28,6 +28,9 @@ it seems most attractive to attend courses in Germany during the
 
 -   [Universität Hamburg](http://nats-www.informatik.uni-hamburg.de/)
 
+    -   Prof. Dr.-Ing. Wolfgang Menzel:
+        <menzel@informatik.uni-hamburg.de>
+
 -   [Universität Heidelberg](http://www.cl.uni-heidelberg.de/)
 
 -   [Universität Potsdam](http://www.ling.uni-potsdam.de/)
