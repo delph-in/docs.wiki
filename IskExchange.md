@@ -1,4 +1,4 @@
-= Background =
+# Background
 
 In the spring of 2012, the Informatics: Language and Communication study
 programme seeks to increase its international dimension, both in terms
@@ -16,6 +16,12 @@ mid-February and mid-April to mid-July, respectively. For UiO students,
 it seems most attractive to attend courses in Germany during the
 *Sommersemester*.
 
--   [Universitat des Saarlandes](http://www.coli.uni-saarland.de/): we
+-   [Universität des Saarlandes](http://www.coli.uni-saarland.de/): we
     have an ERASMUS agreement in place and have sent at least one
     student in the past.
+
+-   [Universität Heidelberg](http://www.cl.uni-heidelberg.de/)
+
+-   [Universität Potsdam](http://www.ling.uni-potsdam.de/)
+
+-   [Universität Tübingen](http://www.sfs.uni-tuebingen.de/)
