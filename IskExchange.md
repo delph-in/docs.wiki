@@ -24,6 +24,8 @@ it seems most attractive to attend courses in Germany during the
     have an ERASMUS agreement in place and have sent at least one
     student in the past.
 
+    -   [email](http://www.coli.uni-saarland.de/page.php?id=coordinates)
+
 -   [Universität Hamburg](http://nats-www.informatik.uni-hamburg.de/)
 
 -   [Universität Heidelberg](http://www.cl.uni-heidelberg.de/)
