@@ -8,6 +8,10 @@ students to exchange visits abroad.
 
 # Candidate Exchange Partners
 
+## Australia
+
+## France
+
 ## Germany
 
 The German university system predominantly has two terms, called
@@ -20,8 +24,27 @@ it seems most attractive to attend courses in Germany during the
     have an ERASMUS agreement in place and have sent at least one
     student in the past.
 
+-   [Universität Hamburg](http://nats-www.informatik.uni-hamburg.de/)
+
 -   [Universität Heidelberg](http://www.cl.uni-heidelberg.de/)
 
 -   [Universität Potsdam](http://www.ling.uni-potsdam.de/)
 
+-   [Universität Stuttgart](http://www.ims.uni-stuttgart.de/)
+
 -   [Universität Tübingen](http://www.sfs.uni-tuebingen.de/)
+
+## Italy
+
+## The Netherlands
+
+-   [Universiteit van Amsterdam](http://www.illc.uva.nl/)
+
+-   [Rijksuniversiteit
+    Groningen](http://www.rug.nl/let/onderwijs/bachelor/informatiekunde)
+
+## Spain
+
+## United Kingdom
+
+## USA
