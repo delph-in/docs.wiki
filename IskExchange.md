@@ -28,28 +28,6 @@ it seems most attractive to attend courses in Germany during the
 
 -   [Universität Hamburg](http://nats-www.informatik.uni-hamburg.de/)
 
-    -   Prof. Dr.-Ing. Wolfgang Menzel:
-        <menzel@informatik.uni-hamburg.de>
+------------------------------------------------------------------------
 
--   [Universität Heidelberg](http://www.cl.uni-heidelberg.de/)
-
--   [Universität Potsdam](http://www.ling.uni-potsdam.de/)
-
--   [Universität Stuttgart](http://www.ims.uni-stuttgart.de/)
-
--   [Universität Tübingen](http://www.sfs.uni-tuebingen.de/)
-
-## Italy
-
-## The Netherlands
-
--   [Universiteit van Amsterdam](http://www.illc.uva.nl/)
-
--   [Rijksuniversiteit
-    Groningen](http://www.rug.nl/let/onderwijs/bachelor/informatiekunde)
-
-## Spain
-
-## United Kingdom
-
-## USA
+:warning:
