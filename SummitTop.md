@@ -7,6 +7,8 @@ best practice.
 
 ## Previous and Future Meetings
 
+-   2012 — 8th Summit: [Sofia](SofiaTop)
+
 -   2011 — 7th Summit: [Seattle](SuquamishTop)
 
 -   2010 — 6th Summit: [Paris](ParisTop) (co-located with
