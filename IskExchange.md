@@ -10,6 +10,16 @@ students to exchange visits abroad.
 
 ## Australia
 
+## Czech Republic
+
+-   [Charles University, Prague](http://ufal.mff.cuni.cz/)
+    [mailto:hajic@ufal.mff.cuni.cz](mailto:hajic@ufal.mff.cuni.cz)
+
+## Denmark
+
+-   [København University](http://itandcognition.ku.dk/)
+    [mailto:anders@cst.dk](mailto:anders@cst.dk)
+
 ## France
 
 ## Germany
@@ -53,7 +63,7 @@ it seems most attractive to attend courses in Germany during the
 ## Sweden
 
 -   [Uppsala University](http://www.lingfil.uu.se/st)
-    [joakim.nivre@lingfil.uu.se](mailto:joakim.nivre%40lingfil.uu.se)
+    <joakim.nivre@lingfil.uu.se>
 
 -   [Gøteborg
     University](http://www.flov.gu.se/english/education/masters-second-cycle/mlt)
