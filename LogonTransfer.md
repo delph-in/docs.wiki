@@ -11,6 +11,11 @@ by [FrancisBond](FrancisBond); please feel free to make additions or
 corrections as you see fit. However, before revising this page, one
 should be reasonably confident of the information given being correct.
 
+A little more information is available as an unfinished draft technical
+report: Oepen (2008) *[The Transfer Formalism: General-Purpose MRS
+Rewriting](http://www.emmtee.net/reports/11.pdf)*, LOGON Technical
+Report \# 2007-11.
+
 # Table of Contents
 
 Contents
