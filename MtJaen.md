@@ -16,6 +16,9 @@ Some results can be found here: [MtJaenTanaka](MtJaenTanaka),
 There are some note on how to set up an MT system with the DELPH-In
 tools in the [MT tutorial](MachineTranslationTutorial).
 
+A list of things that needs to be fixed in Jaen can be found here: [Todo
+list for Jaen](JaenTodo)
+
 ## References
 
 -   Francis Bond, Stephan Oepen, Melanie Siegel, Ann Copestake, and Dan
