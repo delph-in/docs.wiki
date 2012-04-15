@@ -9,3 +9,6 @@ arrangements.
 
 More information about the venue and programme will be collected here
 incrementally, starting in early April.
+
+The venue will be at the Sofia University "St. Kliment Ohridski" [The
+Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
