@@ -70,3 +70,15 @@ get off at the 5th stop).
 **Rai hotel and Rai90 hotel – 3 stars**
 <http://www.rai90.com/rai/info_en.htm>
 <http://www.rai90.com/rai90/info_en.htm>
+
+# Information about Sofia
+
+[Travel](http://wikitravel.org/en/Sofia)
+
+[Tourist
+Sites](http://en.wikipedia.org/wiki/Tourist_attractions_in_Sofia)
+
+[Hotel
+guide](http://www.sofia-hotel-guide.com/en/sofia-tourist-information.php)
+
+[Events](http://www.programata.bg/?l=2)
