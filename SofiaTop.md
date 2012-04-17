@@ -18,7 +18,7 @@ Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
 Since the Sofia University is in the very center of the city, the
 following hotels are suggested:
 
-## In the center or near the center
+## In the center or near the center by walk
 
 **Best Western City Hotel – Sofia – 4 stars** Location: 15 min walk to
 the Sofia University <http://www.sofiacityhotel.com/>
