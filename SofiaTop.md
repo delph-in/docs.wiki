@@ -58,7 +58,8 @@ public transport <http://www.hilton.bg/>
 
 For all of the hotels below, you have to go to *Tsarigradsko shosse
 Blv.* and take a bus or trolley to the University. It takes 5-10 min or
-so. Direct buses: 280, 306; trolleys: 4, 11.
+so. Buses: 280, 306 (you get off at the 2nd stop); Trolleys: 4, 11 (you
+get off at the 5th stop).
 
 **Rotasar - 3 stars** <http://rotasar.com/>
 
