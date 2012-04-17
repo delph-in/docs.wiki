@@ -37,7 +37,7 @@ University or public transport
 University or 1 stop by subway
 <http://www.hotelsvetasofia.com/svetasofia/en/>
 
-Arena di Serdica - 5 stars Location: 15-20 min walk to the Sofia
+**Arena di Serdica - 5 stars** Location: 15-20 min walk to the Sofia
 University
 <http://www.yomexbg.com/index_hotels_sofia_arenadiserdica_bg.htm>
 
