@@ -12,3 +12,60 @@ incrementally, starting in early April.
 
 The venue will be at the Sofia University "St. Kliment Ohridski" [The
 Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
+
+# Accommodation
+
+Since the Sofia University is in the very center of the city, the
+following hotels are suggested:
+
+## In the center or near the center
+
+**Best Western City Hotel – Sofia – 4 stars** Location: 15 min walk to
+the Sofia University <http://www.sofiacityhotel.com/>
+
+**Hotel Downtown – 4 stars** Location: 15-20 min walk to the Sofia
+University or public transport <http://hotel-downtown.net/>
+
+**Crystal Palace - 4 stars** Location: next to the Sofia University
+<http://crystalpalace-sofia.com/index_common.php?page=index1>
+
+**Central Park – 4 stars** Location: 15-20 min walk to the Sofia
+University or public transport
+<http://www.centralparkhotel.bg/bulgarian/welcome.htm>
+
+**Sveta Sofia – 4 stars** Location: 20-30 min walk to the Sofia
+University or 1 stop by subway
+<http://www.hotelsvetasofia.com/svetasofia/en/>
+
+Arena di Serdica - 5 stars Location: 15-20 min walk to the Sofia
+University
+<http://www.yomexbg.com/index_hotels_sofia_arenadiserdica_bg.htm>
+
+**Radisson – 5 stars** Location: opposite the Sofia University and the
+Parliament <http://sofia.radissonsas.com>
+
+**Grand Hotel Sofia – 5 stars** Location: 5-10 min walk to the Sofia
+University and in the very center of the city
+<http://www.grandhotelsofia.bg/index.php>
+
+**Hilton – 5 stars** Location: 20-30 min walk to the Sofia University or
+public transport <http://www.hilton.bg/>
+
+**Sheraton – 5 stars** Location: 10-15 min walk to the Sofia University
+<http://www.yomexbg.com/index_hotels_sofia_sheraton_bg.htm>
+
+## Near the center by convenient public transport
+
+For all of the hotels below, you have to go to *Tsarigradsko shosse
+Blv.* and take a bus or trolley to the University. It takes 5-10 min or
+so. Direct buses: 280, 306; trolleys: 4, 11.
+
+**Rotasar - 3 stars** <http://rotasar.com/>
+
+**Europa – 4 stars** <http://www.hotel-europe-bg.com/?lang=en>
+
+**Ganesha hotel – 3 stars** <http://www.hotelganesha-bg.com/ENAbout.htm>
+
+**Rai hotel and Rai90 hotel – 3 stars**
+<http://www.rai90.com/rai/info_en.htm>
+<http://www.rai90.com/rai90/info_en.htm>
