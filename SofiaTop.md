@@ -27,7 +27,7 @@ the Sofia University <http://www.sofiacityhotel.com/>
 University or public transport <http://hotel-downtown.net/>
 
 **Crystal Palace - 4 stars** Location: next to the Sofia University
-<http://crystalpalace-sofia.com/index_common.php?page=index1>
+<http://www.crystalpalace-sofia.com/en/index.html>
 
 **Central Park – 4 stars** Location: 15-20 min walk to the Sofia
 University or public transport
