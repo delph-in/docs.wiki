@@ -82,3 +82,5 @@ Sites](http://en.wikipedia.org/wiki/Tourist_attractions_in_Sofia)
 guide](http://www.sofia-hotel-guide.com/en/sofia-tourist-information.php)
 
 [Events](http://www.programata.bg/?l=2)
+
+[Free Sofia Walking Tour](http://www.freesofiatour.com/)
