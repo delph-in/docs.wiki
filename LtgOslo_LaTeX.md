@@ -22,8 +22,26 @@ font size are subject to adjustments, naturally):
       \usepackage{apacite}
 
 Limit lines to at most 79 characters (use auto-fill mode in editors that
-support such levels of sophistication). Time permitting, one could
-discuss other conventions.
+support such levels of sophistication, setting *fill-column* to 79 in
+emacs, for example).
+
+When working on a shared set of LaTeX sources, avoid unnecessary, purely
+cosmetic edits. For example, to follow the above recommendation it may
+be tempting to *re-fill* entire paragraphs, i.e. after inserting a word
+somewhere make the editor reaarange line breaks (which have no
+significance to LaTeX in running text). Such re-filling will typically
+lead to a seeminly large revision in SVN, as it effectively changes
+around a large number of lines in the source file (for no logical
+change). One technique (advocated by at least some LTG folks) to
+mitigate this issue can be starting each *sentence* on a line of its own
+in the LaTeX sources, e.g.
+
+      Wikipedia is met with great interest by researchers in (computational)
+      linguistics. 
+      It provides a massive and relatively high-quality collection of text
+      and (predominantly unstructured) encyclopedic knowledge.
+
+# Historic Notes (To be Updated)
 
 Following are a few more general LaTeX recommendations (with more to
 come, surely):
