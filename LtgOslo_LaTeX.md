@@ -21,6 +21,10 @@ font size are subject to adjustments, naturally):
       \usepackage[utf8]{inputenc}
       \usepackage{apacite}
 
+Limit lines to at most 79 characters (use auto-fill mode in editors that
+support such levels of sophistication). Time permitting, one could
+discuss other conventions.
+
 Following are a few more general LaTeX recommendations (with more to
 come, surely):
 
