@@ -24,18 +24,14 @@ Specifically, please obey the following format in creating citation
 keys:
 
 -   for references with a single author, use the last name suffixed with
-    the last
-
-    two digits of the year of publication, e.g. Alshawi:92. In case
-    there are multiple entries by the same name in any given year, add
-    additional letter suffices, e.g. Erbach:91a.
+    the last two digits of the year of publication, e.g. Alshawi:92. In
+    case there are multiple entries by the same name in any given year,
+    add additional letter suffices, e.g. Erbach:91a.
 
 -   for multi-authored references, compose the first three letter of the
-    first three
-
-    authors, plus the two-digit year, e.g. Ber:Hel:04 for Beermann and
-    Hellan (2004) and Bon:Oep:Sie:05 for Bond, Oepen, Siegel, Copestake,
-    and Flickinger (2005).
+    first three authors, plus the two-digit year, e.g. Ber:Hel:04 for
+    Beermann and Hellan (2004) and Bon:Oep:Sie:05 for Bond, Oepen,
+    Siegel, Copestake, and Flickinger (2005).
 
 We plan to continually grow our collection of BibTeX entries and share
 it within the group (and possibly external collaborators), therefore
@@ -85,6 +81,6 @@ Consider the following example to see the three distinct forms:
 Once typeset and processed by BibTeX, this will yield:
 
 -   *Lønning, et al. (2004) sketch the LOGON MT system, which has some
-    superficial similarity to the earlier VerbMobil effort
+    superficial similarity to the earlier [VerbMobil](/VerbMobil) effort
     (Wahlster, 2000) and employs semantic transfer in the framework of
     Minimal Recursion Semantics (MRS; Copestake, et al., 2005).*
