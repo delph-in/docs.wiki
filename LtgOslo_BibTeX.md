@@ -82,7 +82,30 @@ abbreviate first names to just initials. In principle, this choice
 should be made by a specific BibTeX style, but for there to be a choice,
 the *raw* data needs to make available the necessary information. Hence,
 our recommendation is to write out given names in shared BibTeX entries,
-e.g.
+for example:
+
+      author = {Kristina Toutanova and Christoper D. Manning
+                and Dan Flickinger and Stephan Oepen}
+
+In a few corner cases, it may be appropriate to resort to variant ways
+of structuring a list of authors, for example:
+
+      author = {Victoria Rosén and De~Smedt, Koenraad and Paul Meurer},
+
+In terms of capitalization of (book) titles, again there will be
+different demands for different channels, and control should largely be
+delegated to the BibTeX style. To support the wides possible range of
+use cases, use so-called *[title
+case](http://en.wikipedia.org/wiki/Letter_case)* (rather than standard
+capitalization rules for running text, so-called *sentence case*), e.g.
+
+      title = {Paraphrasing Treebanks for Stochastic Realization Ranking}
+
+When using BibTeX styles that automatically downcase, it is important to
+protect capital letters or acronyms that must never be spelled in lower
+case. For example:
+
+      title = {Stochastic {HPSG} Parse Selection using the {R}edwoods Corpus}
 
 # Recommended BibTeX Styles
 
