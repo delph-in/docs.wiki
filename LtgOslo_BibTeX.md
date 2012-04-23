@@ -14,7 +14,25 @@ BibTeX styles and make sure to operate within their parameters.
 
 # Towards a Shared References Collection
 
+All LTG staff should be able to access an emerging collection of shared
+LaTeX and BibTeX files in SVN:
+
       svn co http://svn.emmtee.net/ltg/tex
+
+Inside the bib/ sub-directory, there is a hierarchy of folders to hold a
+(future) file-based database of BibTeX entries. The main reason to keep
+each entry in a file of its own is version control in SVN, where there
+will be a natural notion of (original) authorship and revision history
+for each individual entry. With the exception of files in the etc/
+folder, each entry should be in a file of its own, named according to
+its unique citation key (see below) and, for ease of retrieval, stored
+in the sub-directory of the first letter of the citation key.
+
+We envision various ways of taking into use this database, ranging from
+merely copying individual entries into a personal BibTeX file,
+concatenating all entries into a single file (for inclusion in a
+specific writing project), or using entries directly from the SVN
+database. Over time, we will have more to say an possible use cases.
 
 # Naming Conventions for Citation Keys
 
@@ -36,9 +54,9 @@ keys:
 We plan to continually grow our collection of BibTeX entries and share
 it within the group (and possibly external collaborators), therefore
 consistency of entries is important. Also, note that there is a set of
-pre-defined strings, e.g. for the names of conferences and institutions;
-where applicable, please make good use of these or add additional ones,
-e.g.
+pre-defined strings in the etc/ sub-directory, e.g. for the names of
+conferences and institutions. Where applicable, please make good use of
+these or add additional ones, for example:
 
       @string{MONS:04 = {Rapport fra det 10. møte om norsk språk}}
 
@@ -50,6 +68,21 @@ e.g.
         pages = {},
         year = 2004
       }
+
+# Conventions for Individual BibTeX files
+
+In crafting individual BibTeX entries, there are a number of choices
+regarding the values to individual fields to be made. Inevitably,
+different publishing channels will have different requirements.
+Following are some reflections and recommendations, to maximize
+portability and reuse across channels.
+
+In terms of names, some channels encourage full given names while others
+abbreviate first names to just initials. In principle, this choice
+should be made by a specific BibTeX style, but for there to be a choice,
+the *raw* data needs to make available the necessary information. Hence,
+our recommendation is to write out given names in shared BibTeX entries,
+e.g.
 
 # Recommended BibTeX Styles
 
