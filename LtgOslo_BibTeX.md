@@ -69,7 +69,7 @@ these or add additional ones, for example:
         year = 2004
       }
 
-# Conventions for Individual BibTeX files
+# Conventions for Individual BibTeX Fields
 
 In crafting individual BibTeX entries, there are a number of choices
 regarding the values to individual fields to be made. Inevitably,
@@ -118,6 +118,10 @@ straightforward to substitute APAcite and deliver a very convincing
 mimicry of the ACL citation style, while avoiding its shortcomings.
 
 # Other Relevant Best Practices
+
+As always, use Unix-style newlines and UTF-8 character encoding. Wrap
+all lines at column 80 (i.e. using a *column-width* value of 79 in a
+modern editor like emacs).
 
 As regards in-text bibliographic references, the APA citation package
 provides three basic macros: \\cite{}, \\citeA{}, and \\citeNP{}. The
