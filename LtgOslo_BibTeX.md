@@ -55,6 +55,16 @@ e.g.
         year = 2004
       }
 
+# Recommended BibTeX Styles
+
+Several LTG members use the [APA citation
+style](http://www.dante.de/CTAN//biblio/bibtex/contrib/apacite/apacite.pdf),
+which is very comprehensive, highly customizable, and relatively well
+documented. Where the ACL conferences, for example, in principle
+prescribe the use of their own BibTeX style, it is usually
+straightforward to substitute APAcite and deliver a very convincing
+mimicry of the ACL citation style, while avoiding its shortcomings.
+
 # Other Relevant Best Practices
 
 As regards in-text bibliographic references, the APA citation package
