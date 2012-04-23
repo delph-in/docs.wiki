@@ -24,10 +24,10 @@ Specifically, please obey the following format in creating citation
 keys:
 
 -   for references with a single author, use the last name suffixed with
-    the last two
+    the last
 
-    digits of the year of publication, e.g. Alshawi:92. In case there
-    are multiple entries by the same name in any given year, add
+    two digits of the year of publication, e.g. Alshawi:92. In case
+    there are multiple entries by the same name in any given year, add
     additional letter suffices, e.g. Erbach:91a.
 
 -   for multi-authored references, compose the first three letter of the
