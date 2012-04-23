@@ -617,6 +617,7 @@
     careersmax\.com
     car-financing-low-rates.biz
     car-fuck.net
+    carinsurancecomparisonhelp\.com
     carisoprodol.q03.net
     carisoprodolonline.bigsitecity.com
     carlack.cn
@@ -2093,6 +2094,7 @@
     order-levitra-1.qn.com
     order-valium-online.deep-ice.com
     orlandodominguez.com
+    oro-compro\.com
     orospu.us
     otito.com
     ottawavalleyag.org
