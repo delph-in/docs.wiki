@@ -221,6 +221,7 @@ the table is structured around the commands \\toprule, \\midrule and
 need additional spacing use \\addlinespace.)
 
       \begin{table}[t!]
+        \begin{center}
         \begin{tabular}{@{}lcc@{}}
           \toprule
           &\multicolumn{2}{c}{\bf{Judgement}}\\
@@ -235,4 +236,5 @@ need additional spacing use \\addlinespace.)
         \end{tabular}
         \caption{This is a simple table.}
         \label{tab:mytable}
+      \end{center}
       \end{table}
