@@ -1,4 +1,4 @@
-# Backgound
+# Background
 
 The 8th DELPH-IN summit will be held from Monday, July 2, to Friday,
 July 6, 2012, in Sofia, Bulgaria. It will follow the by now traditional
