@@ -206,3 +206,33 @@ some additional commands, e.g.
 
 Note that the commands \\refx{} and \\sub{} are LOGON-specific
 extensions to the gb4e package.
+
+# Tables
+
+The default support for creating tables in LaTeX is not optimal and much
+better results can be produced using the
+[booktabs](http://www.ctan.org/tex-archive/macros/latex/contrib/booktabs/)
+package of Simon Fear. The
+[documentation](http://mirrors.ctan.org/macros/latex/contrib/booktabs/booktabs.pdf)
+that comes with it also serves as an excellent style guide for tables.
+The following is an example of a simple table using booktabs. (Note how
+the table is structured around the commands \\toprule, \\midrule and
+\\bottomrule, which will insert appropriate vertical spacing. Should you
+need additional spacing use \\addlinespace.)
+
+      \begin{table}[t!]
+        \begin{tabular}{@{}lcc@{}}
+          \toprule
+          &\multicolumn{2}{c}{\bf{Judgement}}\\
+          \cmidrule{2-3}
+          \bf{Element}     &\bf{Yay}&\bf{Nay}\\
+          \midrule
+          Vertical rules   &        & X \\
+          Double rules     &        & X \\
+          Horizontal rules &  X     &   \\
+          Single rules     &  X     &   \\
+          \bottomrule
+        \end{tabular}
+        \caption{This is a simple table.}
+        \label{tab:mytable}
+      \end{table}
