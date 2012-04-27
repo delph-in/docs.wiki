@@ -4738,6 +4738,8 @@
     jualvccmurah\.com
     fashionreplicabags\.asia
     purifiedlife\.com
+    carinsurancecomparisonshelp\.com
+    faresoldisuinternet\.com
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
