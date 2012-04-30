@@ -2050,6 +2050,7 @@
     olsenstyle.com
     omega-fatty-acid.com
     omeida.com
+    omniagroup\.it
     one-cialis.com
     one-debt-consolidation.com
     onepiecex.net
