@@ -10,3 +10,6 @@ during the Hankø meeting:
     -   Ex: Predicative copula does not contribute an EP (The fierce dog
         barks \~ The dog that is fierce barks)
     -   Ex: Dative alternation, passive (modulo discourse rel)
+-   Minimize ambiguity
+    -   Corollary: Differentiate lexical predicates only if that
+        distinction corresponds to morphosyntactic differences
