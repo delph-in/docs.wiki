@@ -13,3 +13,5 @@ during the Hankø meeting:
 -   Minimize ambiguity
     -   Corollary: Differentiate lexical predicates only if that
         distinction corresponds to morphosyntactic differences
+-   Decomposition is desirable, but not a goal in itself. If the
+    predicates required for decomposition exist, then it is good.
