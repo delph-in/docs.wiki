@@ -1,7 +1,8 @@
 Rough notes from discussion on 30-04-2012
 
-Kim tried and failed to leave Kim can and in fact must solve this
-problem
+-   *Kim tried and failed to leave*
+
+-   *Kim can and in fact must solve this problem*
 
 To create a logical form that is a tree you have to copy the argument.
 Proposal: keep the structure as the one that is already generated (with
@@ -15,7 +16,7 @@ A related problem when the argument is non-scopal, given the algebra's
 requirement that such verbs identify their label with that of their
 complements:
 
-Kim hired and fired every consultant.
+-   *Kim hired and fired every consultant.*
 
 hire and fire both identify their labels with the label of the argument.
 
@@ -29,9 +30,9 @@ values in coordination, then they'll try to identify their labels with
 the same label, even if it's not the label of anything else (because the
 LTOP of the NP is underspecified).
 
-Why does the algebra say that? What are the non-pronoun cases.
+Why does the algebra say that? What are the non-pronoun cases?
 
-Kim slipped into the room. \_slip\_v\_2 (arrive sneakily)
+*Kim slipped into the room.* \_slip\_v\_2 (arrive sneakily)
 
 -   -&gt; PP complement
 
@@ -42,15 +43,15 @@ the label of the coord\_rel.
 
 The issue has to do with extraction in the RNR analysis.
 
-Taking as an example (assuming that "down the hill" is the complement of
-slid and stumbled):
+Taking as an example (assuming that *down the hill* is the complement of
+*slid and stumbled*):
 
-Kim slid or stumbled down the hill
+*Kim slid or stumbled down the hill*
 
-At the point of extraction of "down the hill" there is no conj rel for
-"down the hill"'s label to be identified with.
+At the point of extraction of *down the hill* there is no conj rel for
+the label of *down the hill* to be identified with.
 
-Proposed target representation: "down the hill"'s label is equated with
+Proposed target representation: label of *down the hill* is equated with
 the label of the conj rel anyway.
 
 Why link it to anything? If it's not linked to anything, to many
@@ -75,22 +76,25 @@ metonymy)
 
 Interim summary
 
-Kim can and must leave =&gt; MRSs as descriptions/meta-variable
+-   *Kim can and must leave* =&gt; MRSs as descriptions/meta-variable
 
--   Kim hired and fired every consultant
-    -   Kim slid or stumbled down the hall =&gt; different RNR rules
+    -   *Kim hired and fired every consultant*
 
-        -   -- Unlinked labels -&gt; too many scopes -- "GRAB ME"
-            probably still not a good solution (or not??) -- target
-            representation: h1:down, h1: conj, that is the complement's
-            label
+        -   *Kim slid or stumbled down the hall* =&gt; different RNR
+            rules
 
-            -   should be shared with the conjunctions and not the
-                conjuncts themselvesl; conjuncts shouldn't share labels
-                with each other
+            -   Unlinked labels -&gt; too many scopes
 
-Down the stairs we think Kim fell. (assuming this is grammatical for the
-sake of the example)
+            -   "GRAB ME" probably still not a good solution (or not??)
+
+            -   target representation: h1:down, h1: conj, that is the
+                complement's label
+                -   should be shared with the conjunctions and not the
+                    conjuncts themselvesl; conjuncts shouldn't share
+                    labels with each other
+
+*Down the stairs we think Kim fell.* (assuming this is grammatical for
+the sake of the example)
 
 In solving this problem, need to delay identifying the labels until we
 know coordination has/hasn't happened (in case of extraction). (Don't do
@@ -100,9 +104,29 @@ pass up the label of the verb along with the slash value.)
 
 Further examples to worry about:
 
-Every consultant, Kim hired and fired. =&gt; coordination rule switches
-out the label being carried along. The consultant Kim hired and fired
-was unhappy.
+-   *Every consultant, Kim hired and fired.* =&gt; coordination rule
+    switches out the label being carried along.
+
+-   *The consultant Kim hired and fired was unhappy.*
 
 In fact: the place to bifurcate is probably the coordination rule,
 treating the ATB case separately from the other cases.
+
+Side note from over waffles:
+
+Context: in searching for the PP complement examples, we talked briefly
+about *put*-type verbs, but these are treated as taking the PP argument
+as a scopal argument so were not directly relevant to that point of the
+discussion. (Though *The book was placed or hidden on the shelf* would
+have the same problem as *Kim can and must leave.*)
+
+Why treat put as a resultative? It's definitely three place so there are
+only two choices for what the value of ARG3 is: e from the locative or h
+from the locative. In other resultatives, there is evidence that it has
+to be h, because scopal operators can intervene:
+
+-   *Kim made the room not warm.*
+
+*not* doesn't work for *put*, but that's arguably because not doesn't
+attach easily to PPs (but cf: *not in a million years*, *not on my
+watch*, *not in my house* ...).
