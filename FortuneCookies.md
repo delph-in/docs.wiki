@@ -51,3 +51,7 @@
 
 -   If what you really want is breadth, you haven't experienced depth.
     --- FCB
+
+-   Slow and steady wins the race.
+
+-   I'd rather be treebanking.
