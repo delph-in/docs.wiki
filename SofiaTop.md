@@ -13,6 +13,10 @@ incrementally, starting in early April.
 The venue will be at the Sofia University "St. Kliment Ohridski" [The
 Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
 
+The event is kindly supported by Ontotext AD
+[Ontotext](http://www.ontotext.com/) -- a leading Bulgarian company in
+Semantic Techologies.
+
 # Accommodation
 
 Since the Sofia University is in the very center of the city, the
