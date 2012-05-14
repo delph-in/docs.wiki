@@ -36,3 +36,6 @@ payment for student laboratory assistants, LTG permanent staff in early
 duties. These guidelines are intended to both avoid under-reporting and
 over-engagement, but may of course be subject to review invididual
 adjustments (in a dialogue with the group management).
+
+Teaching a course is assumed to take up to six hours per lecture hour,
+e.g. for a class that has two lecture hours per
