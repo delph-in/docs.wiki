@@ -52,7 +52,7 @@ asterisk), so as to not interfere with access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (July 2--6)
 
 -   [VaryaGracheva](VaryaGracheva)
 
