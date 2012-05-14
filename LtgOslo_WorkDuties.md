@@ -28,3 +28,11 @@ responsible for their own bookkeeping and reporting of hours (e.g.
 annually to the Faculty).
 
 # Guidelines for Hourly Accounting
+
+Taking as our point of departure (a) a set of recommendations by the
+department (apparently dating back to around 1999) and (b) the terms of
+payment for student laboratory assistants, LTG permanent staff in early
+2012 landed on the following guidelines for hourly accounting of work
+duties. These guidelines are intended to both avoid under-reporting and
+over-engagement, but may of course be subject to review invididual
+adjustments (in a dialogue with the group management).
