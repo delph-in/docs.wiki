@@ -52,7 +52,9 @@ asterisk), so as to not interfere with access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman) (July 2--6)
+-   [MichaelGoodman](MichaelGoodman)
+
+(July 2--6)
 
 -   [VaryaGracheva](VaryaGracheva)
 
@@ -118,7 +120,7 @@ asterisk), so as to not interfere with access control.
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong)(July 2--6)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
