@@ -20,6 +20,8 @@ asterisk), so as to not interfere with access control.
 
 -   [EmilyBender](EmilyBender)
 
+(July 2-6, leaving midday on the 6th)
+
 -   [FrancisBond](FrancisBond)
 
 -   [AntonioBranco](AntonioBranco)
