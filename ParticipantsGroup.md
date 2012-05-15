@@ -24,6 +24,8 @@ asterisk), so as to not interfere with access control.
 
 -   [FrancisBond](FrancisBond)
 
+(July 2-6, arriving on the 1st, leaving leisurely on the 7th)
+
 -   [AntonioBranco](AntonioBranco)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
