@@ -60,7 +60,7 @@ asterisk), so as to not interfere with access control.
 
 -   [MichaelGoodman](MichaelGoodman)
 
-(July 2--6)
+(July 2--6; arriving June 28th, leaving early July 8th)
 
 -   [VaryaGracheva](VaryaGracheva)
 
