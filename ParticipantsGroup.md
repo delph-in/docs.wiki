@@ -120,7 +120,9 @@ asterisk), so as to not interfere with access control.
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong)(July 2--6)
+-   [SanghounSong](SanghounSong)
+
+(July 2--6)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
