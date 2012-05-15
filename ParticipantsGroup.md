@@ -36,6 +36,8 @@ asterisk), so as to not interfere with access control.
 
 -   [AnnCopestake](AnnCopestake)
 
+(July 2-6)
+
 -   [FranciscoCosta](FranciscoCosta)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
