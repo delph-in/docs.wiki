@@ -18,13 +18,10 @@ asterisk), so as to not interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) (July 2-6, leaving midday on the 6th)
 
-(July 2-6, leaving midday on the 6th)
-
--   [FrancisBond](FrancisBond)
-
-(July 2-6, arriving on the 1st, leaving leisurely on the 7th)
+-   [FrancisBond](FrancisBond) (July 2-6, arriving on the 1st, leaving
+    leisurely on the 7th)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -36,9 +33,7 @@ asterisk), so as to not interfere with access control.
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
--   [AnnCopestake](AnnCopestake)
-
-(July 2-6)
+-   [AnnCopestake](AnnCopestake) (July 2-6)
 
 -   [FranciscoCosta](FranciscoCosta)
 
@@ -58,9 +53,8 @@ asterisk), so as to not interfere with access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman)
-
-(July 2--6; arriving June 28th, leaving early July 8th)
+-   [MichaelGoodman](MichaelGoodman) (July 2--6; arriving June 28th,
+    leaving early July 8th)
 
 -   [VaryaGracheva](VaryaGracheva)
 
@@ -100,7 +94,8 @@ asterisk), so as to not interfere with access control.
 
 -   [EricNichols](/EricNichols)
 
--   [StephanOepen](StephanOepen)
+-   [StephanOepen](StephanOepen) (probably evening of 1-jul to afternoon
+    of 6-jun)
 
 -   [PetyaOsenova](PetyaOsenova)
 
@@ -126,9 +121,7 @@ asterisk), so as to not interfere with access control.
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong)
-
-(July 2--6)
+-   [SanghounSong](SanghounSong) (July 2--6)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
