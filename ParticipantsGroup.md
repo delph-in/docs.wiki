@@ -95,7 +95,7 @@ asterisk), so as to not interfere with access control.
 -   [EricNichols](/EricNichols)
 
 -   [StephanOepen](StephanOepen) (probably evening of 1-jul to afternoon
-    of 6-jun)
+    of 6-jul)
 
 -   [PetyaOsenova](PetyaOsenova)
 
