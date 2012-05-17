@@ -4741,6 +4741,8 @@
     purifiedlife\.com
     carinsurancecomparisonshelp\.com
     faresoldisuinternet\.com
+    itshumour\.blogspot\.com
+    thefunnyquotessayings\.com
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
