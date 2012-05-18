@@ -2787,6 +2787,7 @@
     tradeba.com
     tradeinvests\.cn
     tradeinvests\.org
+    traffic4bidz\.com
     training-one.co.uk
     tran4u.com
     tranny-pic-free.com
