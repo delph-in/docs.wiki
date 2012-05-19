@@ -18,11 +18,13 @@ asterisk), so as to not interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (July 2-6, arriving on the 1st, leaving
-    midday on the 6th)
+-   [EmilyBender](EmilyBender)
 
--   [FrancisBond](FrancisBond) (July 2-6, arriving on the 1st, leaving
-    leisurely on the 7th)
+(July 2-6, arriving on the 1st, leaving midday on the 6th)
+
+-   [FrancisBond](FrancisBond)
+
+(July 2-6, arriving on the 1st, leaving leisurely on the 7th)
 
 -   [AntonioBranco](AntonioBranco)
 
