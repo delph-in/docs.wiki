@@ -4,6 +4,9 @@ private pages in the DELPH-IN Wiki, hence annotations to individual
 participants need to go on a separate line (and not be prefixed with an
 asterisk), so as to not interfere with access control.
 
+To sign up for the 2012 DELPH-IN Summit in Sofia, Bulgaria, please see
+the [SofiaParticipants](SofiaParticipants) page.
+
 -   [PeterAdolphs](PeterAdolphs)
 
 -   [LarsAhrenberg](/LarsAhrenberg)
@@ -18,11 +21,9 @@ asterisk), so as to not interfere with access control.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (July 2-6, arriving on the 1st, leaving
-    midday on the 6th)
+-   [EmilyBender](EmilyBender)
 
--   [FrancisBond](FrancisBond) (July 2-6, arriving on the 1st, leaving
-    leisurely on the 7th)
+-   [FrancisBond](FrancisBond)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -34,7 +35,7 @@ asterisk), so as to not interfere with access control.
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
--   [AnnCopestake](AnnCopestake) (July 2-6)
+-   [AnnCopestake](AnnCopestake)
 
 -   [FranciscoCosta](FranciscoCosta)
 
@@ -54,8 +55,7 @@ asterisk), so as to not interfere with access control.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman) (July 2--6; arriving June 28th,
-    leaving early July 8th)
+-   [MichaelGoodman](MichaelGoodman)
 
 -   [VaryaGracheva](VaryaGracheva)
 
@@ -95,8 +95,7 @@ asterisk), so as to not interfere with access control.
 
 -   [EricNichols](/EricNichols)
 
--   [StephanOepen](StephanOepen) (probably evening of 1-jul to afternoon
-    of 6-jul)
+-   [StephanOepen](StephanOepen)
 
 -   [PetyaOsenova](PetyaOsenova)
 
@@ -122,7 +121,7 @@ asterisk), so as to not interfere with access control.
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong) (July 2--6)
+-   [SanghounSong](SanghounSong)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
