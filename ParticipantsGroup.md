@@ -156,4 +156,4 @@ asterisk), so as to not interfere with access control.
 
 -   [YiZhang](YiZhang)
 
--   [TestUser](/TestUser) (regrets)
+-   [TestUser](/TestUser)
