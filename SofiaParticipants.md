@@ -1,0 +1,158 @@
+\#format wiki
+
+The following is the list of people invited for the 2012 DELPH-IN
+Summit, in Sofia, Bulgaria.
+
+-   [PeterAdolphs](PeterAdolphs)
+
+-   [LarsAhrenberg](/LarsAhrenberg)
+
+-   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
+
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
+-   [TimBaldwin](TimBaldwin)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+-   [NuriaBel](/NuriaBel)
+
+-   [EmilyBender](EmilyBender) (July 2-6, arriving on the 1st, leaving
+    midday on the 6th)
+
+-   [FrancisBond](FrancisBond) (July 2-6, arriving on the 1st, leaving
+    leisurely on the 7th)
+
+-   [AntonioBranco](AntonioBranco)
+
+-   [DavidBrodbeck](/DavidBrodbeck)
+
+-   [UlrichCallmeier](/UlrichCallmeier)
+
+-   [JohnCarroll](JohnCarroll)
+
+-   [SérgioCastro](/S%C3%A9rgioCastro)
+
+-   [AnnCopestake](AnnCopestake) (July 2-6)
+
+-   [FranciscoCosta](FranciscoCosta)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
+
+-   [BertholdCrysmann](BertholdCrysmann)
+
+-   [RebeccaDridan](RebeccaDridan)
+
+-   [LivEllingsen](/LivEllingsen)
+
+-   [DanFlickinger](DanFlickinger)
+
+-   [LeaFrermann](/LeaFrermann)
+
+-   [AntskeFokkens](AntskeFokkens)
+
+-   [SanaeFujita](/SanaeFujita)
+
+-   [MichaelGoodman](MichaelGoodman) (July 2--6; arriving June 28th,
+    leaving early July 8th)
+
+-   [VaryaGracheva](VaryaGracheva)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [FabiolaHenri](/FabiolaHenri)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [GordanaIlicHolen](/GordanaIlicHolen)
+
+-   [MartinKay](/MartinKay)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [ValiaKordoni](ValiaKordoni)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [NedLetcher](NedLetcher)
+
+-   [ElisabethLien](/ElisabethLien)
+
+-   [JanToreLonning](/JanToreLonning)
+
+-   [AndrewMacKinlay](/AndrewMacKinlay)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [EricNichols](/EricNichols)
+
+-   [StephanOepen](StephanOepen) (probably evening of 1-jul to afternoon
+    of 6-jul)
+
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [LiljaOvrelid](/LiljaOvrelid)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [JonathonRead](/JonathonRead)
+
+-   [IvanSag](/IvanSag)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KirilSimov](/KirilSimov)
+
+-   [IlianaSimova](/IlianaSimova)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [SanghounSong](SanghounSong) (July 2--6)
+
+-   [MatsuzakiTakuya](/MatsuzakiTakuya)
+
+-   [LilingTan](LilingTan)
+
+-   [JesseTseng](JesseTseng)
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+-   [ErikVelldal](ErikVelldal)
+
+-   [BenjaminWaldron](BenjaminWaldron)
+
+-   [RuiWang](/RuiWang)
+
+-   [DavidWax](/DavidWax)
+
+-   [DominikusWetzel](DominikusWetzel)
+
+-   [JimWhite](JimWhite)
+
+-   [FeiyuXu](FeiyuXu)
+
+-   [JaehyungYang](/JaehyungYang)
+
+-   [GisleYtrestol](/GisleYtrestol)
+
+-   [JustinChunleiYang](JustinChunleiYang)
+
+-   [YiZhang](YiZhang)
+
+-   [TestUser](/TestUser)
