@@ -24,9 +24,6 @@ libraries. Installing the following packages solved the problem at least
 on one jaunty system (please add more if you find problems from running
 other components):
 
-    sudo apt-get install libxpm4
-    sudo apt-get install libxt6
-    sudo apt-get install libxmu6
-    sudo apt-get install libxft2
-    sudo apt-get install libjpeg62
-    sudo apt-get install libpng12-0
+    sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
+
+On Precise Pangolin (12.04) I only needed **libjpeg62**.
