@@ -16,7 +16,7 @@ procedure to be applied for fixing the problem.
 As recommended in [LogonInstallation](LogonInstallation), you'll want
 these on 64-bit systems. To install these, run:
 
-        sudo apt-get install ia32-libs
+      sudo apt-get install ia32-libs
 
 However even after doing this, LOGON components such as [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) may complain about missing
@@ -24,6 +24,6 @@ libraries. Installing the following packages solved the problem at least
 on one jaunty system (please add more if you find problems from running
 other components):
 
-    sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
+      sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
 
 On Precise Pangolin (12.04) I only needed **libjpeg62**.
