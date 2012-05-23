@@ -106,7 +106,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [ZinaPozen](ZinaPozen)
 
--   [JonathonRead](/JonathonRead)
+-   [JonathonRead](/JonathonRead) (expect 1-jul to 6-jul)
 
 -   [IvanSag](/IvanSag)
 
