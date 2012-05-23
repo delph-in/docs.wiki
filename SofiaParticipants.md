@@ -45,7 +45,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (July 2-6, arriving on the 1st,
+    leaving on the 7th)
 
 -   [LeaFrermann](/LeaFrermann)
 
