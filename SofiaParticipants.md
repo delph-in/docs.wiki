@@ -49,7 +49,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [LeaFrermann](/LeaFrermann)
 
--   [AntskeFokkens](AntskeFokkens)
+-   [AntskeFokkens](AntskeFokkens) (July 2-6 (expected travel plan:
+    arriving 1st, leaving 7th))
 
 -   [SanaeFujita](/SanaeFujita)
 
