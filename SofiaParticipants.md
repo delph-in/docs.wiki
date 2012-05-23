@@ -1,5 +1,3 @@
-\#format wiki
-
 The following is the list of people invited for the 2012 DELPH-IN
 Summit, in Sofia, Bulgaria.
 
@@ -123,7 +121,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong) (July 2--6)
+-   [SanghounSong](SanghounSong) (July 2--6; arriving July 1st, leaving
+    early July 8th)
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
