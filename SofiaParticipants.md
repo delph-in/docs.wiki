@@ -7,7 +7,8 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
--   [TaniaAvgustinova](TaniaAvgustinova)
+-   [TaniaAvgustinova](TaniaAvgustinova) (probably July 3-5, still not
+    clear)
 
 -   [TimBaldwin](TimBaldwin)
 
