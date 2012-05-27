@@ -110,7 +110,7 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [IvanSag](/IvanSag)
 
--   [UlrichSchaefer](UlrichSchaefer)
+-   [UlrichSchaefer](UlrichSchaefer) (not coming :frowning\_face:
 
 -   [MelanieSiegel](/MelanieSiegel)
 
