@@ -1,6 +1,11 @@
-The WeSearch project is a four-year investigation into parser
-adaptation, funded by the Norwegian Research Council.
+The WeSearch project is a four-year investigation into the application
+of 'deep' semantic parsing technologies to user-generated content, with
+a special focus on semi-automated parser adaptation to genre and domain
+variation. The project is funded by the Norwegian Research Council
+through its [VerdIKT](http::www.forskningsradet.no/verdikt) programme.
 
-The WeSearch Data Collection will be available from here in the very
-near future; please email <jread@ifi.uio.no> if you'd like to be
-informed when it's made available.
+One of the early results released publicly by the project is the
+*WeSearch Data Collection* (WDC), to be made available for download in
+late May 2011. Please watch this page for updates for email
+jread@ifi.uio.no if you wouldlike to be notified when WDC is made
+available.
