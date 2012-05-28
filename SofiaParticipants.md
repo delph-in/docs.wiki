@@ -89,7 +89,8 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (probably evening of 1-jul
+    to afternoon of 6-jul)
 
 -   [YusukeMiyao](/YusukeMiyao)
 
