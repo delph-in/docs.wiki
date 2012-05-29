@@ -6,6 +6,6 @@ through its [VerdIKT](http::www.forskningsradet.no/verdikt) programme.
 
 One of the early results released publicly by the project is the
 *WeSearch Data Collection* (WDC), to be made available for download in
-late May 2011. Please watch this page for updates for email
-jread@ifi.uio.no if you wouldlike to be notified when WDC is made
+late May 2011. Please watch this page for updates or email
+jread@ifi.uio.no if you would like to be notified when WDC is made
 available.
