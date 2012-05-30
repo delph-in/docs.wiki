@@ -89,6 +89,8 @@ the [SofiaParticipants](SofiaParticipants) page.
 
 -   [JanToreLonning](/JanToreLonning)
 
+-   [JanToreLønning](/JanToreL%C3%B8nning)
+
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [MontserratMarimon](/MontserratMarimon)
@@ -151,10 +153,10 @@ the [SofiaParticipants](SofiaParticipants) page.
 
 -   [JaehyungYang](/JaehyungYang)
 
--   [GisleYtrestol](/GisleYtrestol)
-
 -   [JustinChunleiYang](JustinChunleiYang)
 
 -   [YiZhang](YiZhang)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [TestUser](/TestUser)
