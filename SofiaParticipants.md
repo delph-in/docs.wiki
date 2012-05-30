@@ -155,8 +155,6 @@ Summit, in Sofia, Bulgaria.
 
 -   [JaehyungYang](/JaehyungYang)
 
--   [GisleYtrestol](/GisleYtrestol)
-
 -   [JustinChunleiYang](JustinChunleiYang)
 
 -   [YiZhang](YiZhang) (probably 1-jul \~ 6-jul)
