@@ -69,6 +69,8 @@ the [SofiaParticipants](SofiaParticipants) page.
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
+-   [AngelinaIvanova](AngelinaIvanova)
+
 -   [MartinKay](/MartinKay)
 
 -   [BerndKiefer](BerndKiefer)
