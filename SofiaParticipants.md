@@ -140,7 +140,8 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
--   [RuiWang](/RuiWang)
+-   [RuiWang](/RuiWang) (July 2-6; arriving on the 1st, leaving midday
+    on the 6th)
 
 -   [DavidWax](/DavidWax)
 
