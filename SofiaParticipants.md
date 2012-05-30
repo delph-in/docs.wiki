@@ -1,5 +1,5 @@
-\#format wiki The following is the list of people invited for the 2012
-DELPH-IN Summit, in Sofia, Bulgaria.
+The following is the list of people invited for the 2012 DELPH-IN
+Summit, in Sofia, Bulgaria.
 
 -   [PeterAdolphs](PeterAdolphs)
 
@@ -40,7 +40,7 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) (planning on it)
 
 -   [LivEllingsen](/LivEllingsen)
 
@@ -68,6 +68,8 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 -   [AurelieHerbelot](/AurelieHerbelot)
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
+
+-   [AngelinaIvanova](AngelinaIvanova) (planning on it)
 
 -   [MartinKay](/MartinKay)
 
