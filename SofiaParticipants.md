@@ -61,7 +61,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [PetterHaugereid](PetterHaugereid)
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (hopefully yes)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
