@@ -11,7 +11,7 @@ Add metadata about your grammars here.
 | [LXGram](/GrammarCatalogue#LXGram)                      | Portuguese                                             | [AntonioBranco](AntonioBranco)          |
 | [KRG](/GrammarCatalogue#KRG)                            | Korean                                                 | [JongBokKim](JongBokKim)                |
 | [MGRG](/GrammarCatalogue#MGRG)                          | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
-| [NorSource](/NorSource)                                 | Norwegian                                              |                                         |
+| [NorSource](/NorSource)                                 | Norwegian                                              | Lars Hellan                             |
 | *Treebank-trained grammars*                             |                                                        |                                         |
 | [Cheetah](/GrammarCatalogue#Cheetah)                    | German                                                 | [BartCramer](BartCramer)                |
 | *Medium-sized linguistic grammars*                      |                                                        |                                         |
