@@ -1,0 +1,47 @@
+# Proposed Presentations and Discussions (Plenary)
+
+-   CLIMB: code generation for grammar development (antske) \[long\]
+
+-   UW site update (Emily) \[short\]
+
+-   Negation: library proxy presentation + negation/modifier scope
+    interaction cross-linguistically (Emily) \[short\]
+
+-   Information structure with ICONS (Sanghoun) \[short\]
+
+-   Thesis idea presentation/feedback solicitation: MRS-MRS SMT (Mike)
+    \[short\]
+
+-   Thesis idea presentation/feedback solicitation: EDS in IE
+    application (Zina) \[short\]
+
+-   Impressions and input solicitation from the Hankø MRS meeting
+    (Stephan, Emily) \[short\]
+
+-   Discussion: Linguistic phenomena: phenomena catalogue, how to divide
+    facts up into phenomena in customization-based grammar engineering
+    (CLIMB), phenomena-oriented rather than type-oriented development
+    tools (Emily)
+
+-   Discussion: ICONS: Integrating ICONS into generation (and eventually
+    also transfer) (Emily)
+
+-   Discussion: Standard format specification for MRS (DELPH-IN RFC)
+    (Mike)
+
+-   UiO Site Update (oe) \[short\]
+
+-   Updates on PCFG Parsing, Robust Meaning Composition, and Elementary
+    Dependency Matching (yi, oe, bec) \[long\]
+
+-   The [WeSearch](WeSearch) Data Collection (WDC): Corpus, Treecache,
+    and Treebank (jonathon) \[short\]
+
+-   Extracting and Processing bilexical dependencies from ERG
+    Derivations and MRSs (angelina) \[short\]
+
+# Proposed Sub-Group Activities
+
+-   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
+    jonathon, oe)
+-   Demo of CLIMB methodology (antske)
