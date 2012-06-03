@@ -62,7 +62,7 @@ following should work:
 
 Running this small sample file, at present, takes on the order of ten
 minutes wall clock time. Even though I do not understand TADM internals
-very well (let alone PETsc or TAO), it is assumed that parameter
+very well (let alone PETSc or TAO), it is assumed that parameter
 estimation lends itself well to parallelization.
 
 # Practical Tasks
@@ -74,7 +74,7 @@ a TADM source tree as follows
 
       svn co http://logon.emmtee.net/tadm/trunk tadm
 
-To compile, you will need (at least) copies of PETsc and TAO (in the
+To compile, you will need (at least) copies of PETSc and TAO (in the
 right versions) installed. Please see the general TADM [installation
 instructions](http://tadm.sourceforge.net/install.txt) for details.
 
