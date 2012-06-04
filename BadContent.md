@@ -617,6 +617,7 @@
     careersmax\.com
     car-financing-low-rates.biz
     car-fuck.net
+    carcoverspal\.com
     carinsurancecomparisonhelp\.com
     carisoprodol.q03.net
     carisoprodolonline.bigsitecity.com
@@ -935,6 +936,7 @@
     drugstore.st
     drugstore-online.us
     drunk-girls-(flashing|party).(com|us)
+    drupaliciousbot\.com
     dstmedia.com
     dudoctor\.com
     duducat.com
