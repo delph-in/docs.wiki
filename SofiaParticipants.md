@@ -157,6 +157,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [YiZhang](YiZhang) (probably 1-jul \~ 6-jul)
+-   [YiZhang](YiZhang) (July 2-6; arriving on the 1st, leaving midday on
+    the 6th)
 
 -   [TestUser](/TestUser)
