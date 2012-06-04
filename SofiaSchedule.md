@@ -40,6 +40,20 @@
 -   Extracting and Processing bilexical dependencies from ERG
     Derivations and MRSs (angelina) \[short\]
 
+-   The Norwegian 'grammar sparrer' (tutor) that we have constructed
+    (much on the model of Dan's) (Lars) \[short\]
+
+-   A mini-demo of grammar induction from annotated text+grammar in the
+    background, that we have constructed (Lars) \[short\]
+
+-   Need and feasibility of a common indexing and search format for the
+    central testsuites used across the grammars (saying what the need
+    is, and proposing the system for doing it) (Lars) \[short\]
+
+-   Whether to try to reduce the complexity of the feature structures
+    that the Matrix and all grammars use (after Pollard and Sag) (Lars)
+    \[short\]
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
