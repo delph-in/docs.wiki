@@ -118,7 +118,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [MelanieSiegel](/MelanieSiegel)
 
--   [JoaoSilva](JoaoSilva) (July 2-4)
+-   [JoaoSilva](JoaoSilva)
 
 -   [KirilSimov](/KirilSimov)
 
