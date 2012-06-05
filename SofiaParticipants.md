@@ -65,7 +65,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [FabiolaHenri](/FabiolaHenri)
 
--   [AurelieHerbelot](/AurelieHerbelot)
+-   [AurelieHerbelot](/AurelieHerbelot) (July 2-6, arriving on the 1st,
+    leaving late on the 6th)
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
