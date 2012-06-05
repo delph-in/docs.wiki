@@ -40,7 +40,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [RebeccaDridan](RebeccaDridan) (planning on it)
+-   [RebeccaDridan](RebeccaDridan) (July 2-6, arriving on the 1st,
+    leaving on the 7th)
 
 -   [LivEllingsen](/LivEllingsen)
 
