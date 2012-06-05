@@ -61,8 +61,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [PetterHaugereid](PetterHaugereid)
 
--   [LarsHellan](/LarsHellan) (July 3, arriving afternoon or evening 2 -
-    5)
+-   [LarsHellan](/LarsHellan) (July 3 - 5, arriving afternoon or evening
+    July 2)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
