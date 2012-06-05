@@ -1115,6 +1115,7 @@
     fleet-drive.co.uk
     fleshlight.org
     flewblog.net
+    flexbelthq\.com
     flexeril-web.com
     flirt08.de
     floraday\.com\.cn
@@ -2167,6 +2168,7 @@
     perfect-mortgage-lead-4-u.com
     personalads.us.com
     personal-finance-tips.com
+    personal-writer\.com
     personals-online-personals.com
     petlesbians.com
     petroglyphx.com
