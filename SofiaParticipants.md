@@ -7,8 +7,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
--   [TaniaAvgustinova](TaniaAvgustinova) (probably July 3-5, still not
-    clear)
+-   [TaniaAvgustinova](TaniaAvgustinova) (cannot make it, unfortunately)
 
 -   [TimBaldwin](TimBaldwin)
 
