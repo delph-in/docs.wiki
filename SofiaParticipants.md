@@ -21,7 +21,7 @@ Summit, in Sofia, Bulgaria.
 -   [FrancisBond](FrancisBond) (July 2-6, arriving on the 1st, leaving
     leisurely on the 7th)
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) (July 2-4)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
@@ -33,7 +33,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [AnnCopestake](AnnCopestake) (July 2-6)
 
--   [FranciscoCosta](FranciscoCosta)
+-   [FranciscoCosta](FranciscoCosta) (July 2-4)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
@@ -118,7 +118,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [MelanieSiegel](/MelanieSiegel)
 
--   [JoaoSilva](JoaoSilva)
+-   [JoaoSilva](JoaoSilva) (July 2-4)
 
 -   [KirilSimov](/KirilSimov)
 
