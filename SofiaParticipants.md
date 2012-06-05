@@ -7,7 +7,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
--   [TaniaAvgustinova](TaniaAvgustinova) (cannot make it, unfortunately)
+-   [TaniaAvgustinova](TaniaAvgustinova) (not coming)
 
 -   [TimBaldwin](TimBaldwin)
 
