@@ -126,7 +126,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [IlianaSimova](/IlianaSimova)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (regrets)
 
 -   [SanghounSong](SanghounSong) (July 2--6; arriving July 1st, leaving
     early July 8th)
