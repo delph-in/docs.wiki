@@ -21,7 +21,7 @@ Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
 
 The event is kindly supported by Ontotext AD
 [Ontotext](http://www.ontotext.com/) -- a leading Bulgarian company in
-Semantic Techologies.
+Semantic Technologies.
 
 # Accommodation
 
