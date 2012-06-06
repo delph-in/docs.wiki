@@ -70,6 +70,16 @@
 
 -   Incorporating a valency lexicon into BURGER (Petya, Kiril)
 
+-   Thesis idea presentation: Detecting linguistic function in HPSG
+    grammars (Ned)\[15-20 minutes\]
+
+-   Demo: gDelta: A missing link in the grammar engineers' toolbox (a
+    tool for getting improved feedback on the impact of changes made to
+    grammars) (Ned)
+
+-   Status report on the METANET4U project and the Treebank being built
+    using the SRG (Montse) \[short\]
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
@@ -81,3 +91,6 @@
     [WeScience](WeScience) (Aurelie, Ann)
 
 -   Discussion of grammar localisation issues (Petya, Kiril)
+
+-   SIG on conversion of grammar outputs into other formats (e.g.,
+    Malt-TAB) (Montse)
