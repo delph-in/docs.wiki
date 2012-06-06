@@ -28,7 +28,7 @@ Summit, in Sofia, Bulgaria.
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (sorry, unable to attend)
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
