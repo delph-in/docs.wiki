@@ -162,5 +162,3 @@ Summit, in Sofia, Bulgaria.
 
 -   [YiZhang](YiZhang) (July 2-6; arriving on the 1st, leaving midday on
     the 6th)
-
--   [TestUser](/TestUser)
