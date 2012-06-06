@@ -8,8 +8,10 @@ Petya (Sofia University and IICT-BAS) and Kiril (IICT-BAS), will offer
 local arrangements.
 
 For any questions concerning localities, please write to: Petya
-(<petya@bultreebank.org>) or Kiril (<kivs@bultreebank.org>) Here are
-also our mobiles: Petya (+359 887 52 10 33); Kiril (+359 888 473 413).
+(<petya@bultreebank.org>) or Kiril (<kivs@bultreebank.org>)
+
+Here are also our mobiles: Petya (+359 887 52 10 33); Kiril (+359 888
+473 413).
 
 More information about the venue and programme will be collected here
 incrementally, starting in early April.
