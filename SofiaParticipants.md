@@ -10,7 +10,7 @@ Summit, in Sofia, Bulgaria.
 -   [TaniaAvgustinova](TaniaAvgustinova) (July 3-6, arriving on the 2nd,
     leaving on the 7th)
 
--   [TimBaldwin](TimBaldwin)
+-   [TimBaldwin](TimBaldwin) (sadly not coming)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
