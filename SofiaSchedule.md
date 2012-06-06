@@ -54,8 +54,30 @@
     that the Matrix and all grammars use (after Pollard and Sag) (Lars)
     \[short\]
 
+-   Integrating distributional semantics and MRS (lexicalised
+    compositionality) (Ann, Aurelie) \[long\]
+
+-   Experiments on distributional semantics from Wikiwoods (Aurelie,
+    Ann) \[long\]
+
+-   The Portuguese grammar LX-Gram and its companion treebanks: recent
+    developments (Antonio)
+
+-   Going hybrid with time (Francisco)
+
+-   Grammar knowledge transfer for building RMRSs over dependency parses
+    in Bulgarian (Petya, Kiril)
+
+-   Incorporating a valency lexicon into BURGER (Petya, Kiril)
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
     jonathon, oe)
+
 -   Demo of CLIMB methodology (antske)
+
+-   Discussion of user experiences with Wikiwoods and
+    [WeScience](WeScience) (Aurelie, Ann)
+
+-   Discussion of grammar localisation issues (Petya, Kiril)
