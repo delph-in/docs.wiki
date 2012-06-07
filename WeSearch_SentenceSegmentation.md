@@ -7,9 +7,24 @@ important for Lars Jørgen's thesis):
 -   Identification of non-linguistic segments
 -   Mark-up aware
 -   Mark-up normalisation
+-   Handling unpunctuated text
 -   Stand-off annotation
 
-# Related Work
+# Existing Approaches
+
+## Mikheev
+
+Mikheev, A. 2002. *[Periods, Capitalized Words,
+etc.](http://www.aclweb.org/anthology/J02-3002.pdf)* Computational
+Linguistics 28(3).
+
+## MxTerminator
+
+Reynar, J. and Ratnaparkhi, A. 1997. [A Maximum Entropy Approach to
+Identifying Sentence
+Boundaries](http:/www.aclweb.org/anthology/A97-1004.pdf). In
+*Proceedings of the Fifth ACL Conference on Applied Natural Language
+Processing*.
 
 ## Punkt
 
@@ -21,11 +36,11 @@ Computational Linguistics 32(4).
 [Implemented](http://nltk.googlecode.com/svn/trunk/doc/api/nltk.tokenize.punkt-module.html)
 in the NLTK.
 
-## RASP Sentence Boundary Detection
+## RASP
 
-Briscoe, T., Carroll, J. and Watson, R. 2006. [The second release of the
-RASP system](http://aclweb.org/anthology/P/P06/P06-4020.pdf).
-Proceedings of the COLING/ACL 2006 Interactive Presentation Sessions.
+Briscoe, T., Carroll, J. and Watson, R. 2006. [The Second Release of the
+RASP System](http://aclweb.org/anthology/P/P06/P06-4020.pdf). In
+*Proceedings of the COLING/ACL 2006 Interactive Presentation Sessions*.
 
 Uses deterministic finite-state rules based on the immediate context
 (capitals, other punctuation etc.) to distinguish between periods used
@@ -35,7 +50,20 @@ there is a blank line, or whitespace preceded by valid sentence final
 punctuation and followed by a capital letter. Jonathon has the source
 code... anyone know Flex!?
 
-## Stanford CoreNLP ssplit
+## Satz
+
+Palmer, D. and Hearst, M. 1997. *[Adaptive Multilingual Sentence
+Boundary
+Disambiguation](http://aclweb.org/anthology/J/J97/J97-2002.pdf)*.
+Computational Linguistics 23(2).
+
+## Splitta
+
+Gillick, D. 2009. [Sentence Boundary Detection and the Problem with the
+U.S.](http://aclweb.org/anthology/N/N09/N09-2061.pdf) In *Proceedings of
+NAACL HTL 2009: Short Papers*.
+
+## Stanford CoreNLP
 
 Only the [usage](http://nlp.stanford.edu/software/corenlp.shtml) is
 documented, but seems to rely on sets of (1) acceptable sentence
@@ -43,3 +71,10 @@ boundary tokens; (2) tokens commonly following sentence boundaries; and
 (3) sentence boundary tokens to ignore. A major advantage is that it
 returns sentences with character offsets pointing back to the source
 text.
+
+# Related Work
+
+Baldwin, T. and Joseph, M. P. A. K. 2009. [Restoring Punctuation and
+Casing in English
+Text](http://www.springerlink.com/content/v825m06653421808/fulltext.pdf).
+In Lecture Notes in Computer Science, Volume 5866/2009.
