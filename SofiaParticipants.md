@@ -86,7 +86,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [AlexLascarides](AlexLascarides)
 
--   [NedLetcher](NedLetcher)
+-   [NedLetcher](NedLetcher) (July 2-6, arriving June 29, leaving
+    July 7)
 
 -   [ElisabethLien](/ElisabethLien)
 
