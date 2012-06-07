@@ -115,6 +115,8 @@ the [SofiaParticipants](SofiaParticipants) page.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
+-   [MeganSchneider](/MeganSchneider)
+
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [JoaoSilva](JoaoSilva)
