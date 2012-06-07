@@ -18,6 +18,24 @@ Mikheev, A. 2002. *[Periods, Capitalized Words,
 etc.](http://www.aclweb.org/anthology/J02-3002.pdf)* Computational
 Linguistics 28(3).
 
+Treats three related aspects of text normalisation: sentence boundary
+detection, disambiguation of capitalised words and identification of
+abbreviations. Sentence boundary detection uses four simple rules (where
+the concept of 'following' disregards brackets, quotation marks etc.):
+
+-   If a period follows a nonabbreviation it is a sentence terminal
+-   If a period follows an abbreviation and is the last token in a
+    paragraph it is a sentence terminal
+-   If a period follows an abbreviation and is not followed by a
+    capitalised word it is not a sentence terminal
+-   If a period follows an abbreviation and is followed by a capitalised
+    word which is not a proper name, it is a sentence terminal
+
+This yields very precise results, but does not cover the case for when a
+period follows an abbreviation which is followed by a proper name -
+which is an ambiguous case. In these cases, Mikheev uses the majority
+baseline, assuming non-sentence boundary.
+
 ## MxTerminator
 
 Reynar, J. and Ratnaparkhi, A. 1997. [A Maximum Entropy Approach to
