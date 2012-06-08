@@ -23,6 +23,11 @@ The event is kindly supported by Ontotext AD
 [Ontotext](http://www.ontotext.com/) -- a leading Bulgarian company in
 Semantic Technologies.
 
+# Participation Fee
+
+The participation fee is 90 Euro (or the equivallent in our currency -
+levs: 175 levs).
+
 # Accommodation
 
 Since the Sofia University is in the very center of the city, the
