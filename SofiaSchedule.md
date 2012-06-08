@@ -97,6 +97,6 @@
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
 
--   Discussion of approached to comapring MRS (Francis)
+-   Discussion of approaches to comapring MRS (Francis)
 
 -   Discussion about sharing teaching materials (Francis)
