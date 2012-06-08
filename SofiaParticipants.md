@@ -109,7 +109,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (tentatively expect to be present
+    July 2-6, travel plans uncertain)
 
 -   [ZinaPozen](ZinaPozen) (July 1-9)
 
