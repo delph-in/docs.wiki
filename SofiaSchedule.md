@@ -80,6 +80,8 @@
 -   Status report on the METANET4U project and the Treebank being built
     using the SRG (Montse) \[short\]
 
+-   NTU Site Update (Francis) shortish
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
@@ -94,3 +96,7 @@
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
+
+-   Discussion of approached to comapring MRS (Francis)
+
+-   Discussion about sharing teaching materials (Francis)
