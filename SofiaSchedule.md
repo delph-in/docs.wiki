@@ -110,3 +110,6 @@
 -   Discussion about sharing teaching materials (Francis)
 
 -   SIG: Robust generation from simpler MRS inputs (Dan)
+
+-   Discussion: shallow preprocessing to support deep processing
+    (exploiting existing tools) (Kiril)
