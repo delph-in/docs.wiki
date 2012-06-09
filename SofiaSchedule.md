@@ -23,8 +23,8 @@
     (CLIMB), phenomena-oriented rather than type-oriented development
     tools (Emily)
 
--   Discussion: ICONS: Integrating ICONS into generation (and eventually
-    also transfer) (Emily)
+-   Discussion/SIG: ICONS: Integrating ICONS into generation (and
+    eventually also transfer) (Emily/Dan)
 
 -   Discussion: Standard format specification for MRS (DELPH-IN RFC)
     (Mike)
@@ -82,6 +82,14 @@
 
 -   NTU Site Update (Francis) shortish
 
+-   Discussion topic: Improving MRS cross-grammar harmony (Dan)
+
+-   Using the ERG and DELPH-IN tools for online education (Dan)\[30
+    minutes\]
+
+-   Update on WSJ treebanking with the ERG (Dan, Yi, Valia)\[20
+    minutes\]
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
@@ -100,3 +108,5 @@
 -   Discussion of approaches to comapring MRS (Francis)
 
 -   Discussion about sharing teaching materials (Francis)
+
+-   SIG: Robust generation from simpler MRS inputs (Dan)
