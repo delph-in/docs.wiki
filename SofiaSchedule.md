@@ -90,6 +90,8 @@
 -   Update on WSJ treebanking with the ERG (Dan, Yi, Valia)\[20
     minutes\]
 
+-   Demo: ACE-based treebanking tool (Woodley)
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
@@ -113,3 +115,5 @@
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril)
+
+-   SIG: ACE parsing and generation (Woodley)
