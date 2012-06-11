@@ -12,6 +12,11 @@ important for Lars Jørgen's thesis):
 
 # Existing Approaches
 
+## Gisle's Favorite Tool
+
+[tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/) in flex(1) and
+'simple C'.
+
 ## Mikheev
 
 Mikheev, A. 2002. *[Periods, Capitalized Words,
@@ -98,8 +103,3 @@ Baldwin, T. and Joseph, M. P. A. K. 2009. [Restoring Punctuation and
 Casing in English
 Text](http://www.springerlink.com/content/v825m06653421808/fulltext.pdf).
 In Lecture Notes in Computer Science, Volume 5866/2009.
-
-## Gisle's Favorite Tool
-
-[tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/) in flex(1) and
-'simple C'.
