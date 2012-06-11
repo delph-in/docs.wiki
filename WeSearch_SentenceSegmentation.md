@@ -86,6 +86,16 @@ Gillick, D. 2009. [Sentence Boundary Detection and the Problem with the
 U.S.](http://aclweb.org/anthology/N/N09/N09-2061.pdf) In *Proceedings of
 NAACL HTL 2009: Short Papers*.
 
+A straightforward approach using support vector machines and features of
+the words to the left (L) and right (R) of a period: word L; word R;
+length of L; whether R is capitalised; the frequency of L without a
+period; the frequency of uncapitalised R; the bigram LR; and the
+capitilzation of R given the word L.
+
+Despite the simplicity there are strong results: 0.25% error rate on WSJ
+(compare to a baseline of 26%, Satz = 1.0%, Punkt = 1.65%). This was
+achieved using 42,317 sentences for training.
+
 Source available [online](http://code.google.com/p/splitta/).
 
 ## Stanford CoreNLP
