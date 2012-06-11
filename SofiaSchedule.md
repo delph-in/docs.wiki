@@ -1,5 +1,7 @@
 # Proposed Presentations and Discussions (Plenary)
 
+-   Dynamic Semantic Publishing at the BBC (Ontotext) \[15-30 minutes\]
+
 -   CLIMB: code generation for grammar development (antske) \[long\]
 
 -   UW site update (Emily) \[short\]
@@ -70,6 +72,9 @@
 
 -   Incorporating a valency lexicon into BURGER (Petya, Kiril)
 
+-   Linguistically-Enriched Models for Bulgarian-to-English Machine
+    Translation (Rui) \[short\]
+
 -   Thesis idea presentation: Detecting linguistic function in HPSG
     grammars (Ned)\[15-20 minutes\]
 
@@ -92,6 +97,8 @@
 
 -   Demo: ACE-based treebanking tool (Woodley)
 
+-   Saarbruecken Site update (Yi) (short)
+
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
@@ -107,7 +114,7 @@
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
 
--   Discussion of approaches to comapring MRS (Francis)
+-   Discussion of approaches to comparing MRS (Francis)
 
 -   Discussion about sharing teaching materials (Francis)
 
