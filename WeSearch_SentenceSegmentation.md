@@ -81,6 +81,8 @@ Gillick, D. 2009. [Sentence Boundary Detection and the Problem with the
 U.S.](http://aclweb.org/anthology/N/N09/N09-2061.pdf) In *Proceedings of
 NAACL HTL 2009: Short Papers*.
 
+Source available [online](http://code.google.com/p/splitta/).
+
 ## Stanford CoreNLP
 
 Only the [usage](http://nlp.stanford.edu/software/corenlp.shtml) is
