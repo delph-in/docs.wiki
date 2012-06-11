@@ -32,7 +32,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
--   [AnnCopestake](AnnCopestake) (July 2-6)
+-   [AnnCopestake](AnnCopestake) (July 2-6, arriving late evening of the
+    1st, leaving mid-afternoon on the 6th)
 
 -   [FranciscoCosta](FranciscoCosta) (July 2-4)
 
