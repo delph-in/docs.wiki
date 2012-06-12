@@ -12,14 +12,15 @@ important for Lars Jørgen's thesis):
 
 # Examples of Difficult Cases
 
-Sentence-final abbreviation:
+Sentence-final abbreviation: *The group included Dr. J. M. Freeman and
+T. Boon Pickens Jr.*
 
--   \(1\) The group included Dr. J. M. Freeman and T. Boon Pickens Jr.
+Reported speech: *"This issue crosses party lines and crosses
+philosophical lines!" said Rep. John Rowland (R., Conn.).*
 
-Reported speech:
-
--   \(2\) "This issue crosses party lines and crosses philosophical
-    lines!" said Rep. John Rowland (R., Conn.).
+Proper nouns: *It was due Friday by 5 p.m. Saturday would be too late*
+compare to *She has an appointment at 5 p.m. Saturday to get her car
+fixed.*
 
 # Existing Approaches
 
@@ -116,8 +117,9 @@ Despite the simplicity there are strong results: 0.25% error rate on WSJ
 (compare to a baseline of 26%, Satz = 1.0%, Punkt = 1.65%). This was
 achieved using 42,317 sentences for training. One concern however - it
 seems that only periods are considered ambiguous, hence cases such as in
-(2) above will not be counted in the evaluation. Perhaps this goes
-someway to explaining the seemingly strong performance?
+the reported speech example above will not be counted in the evaluation.
+Perhaps this goes someway to explaining the seemingly strong
+performance?
 
 Source available [online](http://code.google.com/p/splitta/).
 
