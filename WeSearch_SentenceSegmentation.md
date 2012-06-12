@@ -10,6 +10,17 @@ important for Lars Jørgen's thesis):
 -   Handling unpunctuated text
 -   Stand-off annotation
 
+# Examples of Difficult Cases
+
+Sentence-final abbreviation:
+
+-   The group included Dr. J. M. Freeman and T. Boon Pickens Jr.
+
+Reported speech:
+
+-   "This issue crosses party lines and crosses philosophical lines!"
+    said Rep. John Rowland (R., Conn.).
+
 # Existing Approaches
 
 ## Gisle's Favorite Tool
