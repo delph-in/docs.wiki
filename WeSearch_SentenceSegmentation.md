@@ -14,12 +14,12 @@ important for Lars Jørgen's thesis):
 
 Sentence-final abbreviation:
 
--   The group included Dr. J. M. Freeman and T. Boon Pickens Jr.
+-   \(1\) The group included Dr. J. M. Freeman and T. Boon Pickens Jr.
 
 Reported speech:
 
--   "This issue crosses party lines and crosses philosophical lines!"
-    said Rep. John Rowland (R., Conn.).
+-   \(2\) "This issue crosses party lines and crosses philosophical
+    lines!" said Rep. John Rowland (R., Conn.).
 
 # Existing Approaches
 
@@ -110,11 +110,14 @@ A straightforward approach using support vector machines and features of
 the words to the left (L) and right (R) of a period: word L; word R;
 length of L; whether R is capitalised; the frequency of L without a
 period; the frequency of uncapitalised R; the bigram LR; and the
-capitilzation of R given the word L.
+capitalisation of R given the word L.
 
 Despite the simplicity there are strong results: 0.25% error rate on WSJ
 (compare to a baseline of 26%, Satz = 1.0%, Punkt = 1.65%). This was
-achieved using 42,317 sentences for training.
+achieved using 42,317 sentences for training. One concern however - it
+seems that only periods are considered ambiguous, hence cases such as in
+(2) above will not be counted in the evaluation. Perhaps this goes
+someway to explaining the seemingly strong performance?
 
 Source available [online](http://code.google.com/p/splitta/).
 
