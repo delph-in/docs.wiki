@@ -49,6 +49,15 @@ Boundaries](http:/www.aclweb.org/anthology/A97-1004.pdf). In
 *Proceedings of the Fifth ACL Conference on Applied Natural Language
 Processing*.
 
+Compared two maximum entropy systems - one with which benefits from
+domain and genre specific intuitions (features such as honourifics,
+company status designations, and another which is designed to be more
+portable. The features also include membership of words in a list of
+'induced' abbreviations - but no details are given as to how this list
+is compiled.
+
+The tailored features give 0.8% points improvement in accuracy.
+
 ## Punkt
 
 Kiss, T. and Strunk, J. 2006. *[Unsupervised Multilingual Sentence
