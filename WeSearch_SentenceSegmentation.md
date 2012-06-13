@@ -3,7 +3,7 @@
 Some useful features of a sentence segmentation tool (not necessarily
 important for Lars Jørgen's thesis):
 
--   Domain/genre independent
+-   Domain/genre/language independent
 -   Identification of non-linguistic segments
 -   Mark-up aware
 -   Mark-up normalisation
@@ -83,6 +83,25 @@ Kiss, T. and Strunk, J. 2006. *[Unsupervised Multilingual Sentence
 Boundary
 Detection](http://aclweb.org/anthology-new/J/J06/J06-4003.pdf)*.
 Computational Linguistics 32(4).
+
+Centred on the identification of abbreviations. Uses three robust
+properties of abbreviations that are valid accross languages: (1) an
+abbreviation is a strong collocation of the abbreviated word and a
+period, (2) abbreviations tend to be short and (3) abbreviations often
+contain word-internal periods. Combined with some special heuristics for
+initials and ordinal numbers, the system identifies 99.2% of
+abbreviations in newspaper corpora in eleven languages.
+
+All periods not attached to an abbreviation are sentence boundaries.
+
+Then a number of heuristics are applied to disambiguate abbreviations as
+being sentence-final or not, drawing information from: orthography of
+left/right tokens, collocation of left/right tokens and frequency of
+right token as sentence starter.
+
+Tested on sections 03-05 of the WSJ portion of the Penn Treebank - error
+rate of 1.65%. It is readily transferred to other languages and domains,
+however with and error rate of 1.02% on Brown.
 
 [Implemented](http://nltk.googlecode.com/svn/trunk/doc/api/nltk.tokenize.punkt-module.html)
 in the NLTK.
