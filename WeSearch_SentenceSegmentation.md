@@ -68,7 +68,14 @@ portable. The features also include membership of words in a list of
 'induced' abbreviations - but no details are given as to how this list
 is compiled.
 
-The tailored features give 0.8% points improvement in accuracy.
+The tailored features give 0.8% points improvement in accuracy, with an
+accuracy of 98.8% on when trained on sections 00-24 WSJ, and tested on
+the Wall Street Journal portion of the ACL/DCI collection (Church and
+Liberman 1991; formed the basis of LDC2000T43 which 'both overlaps and
+supplments the million-word Penn Treebank (PTB) collection of parsed and
+POS-tagged WSJ texts).
+
+Source available \[<ftp://ftp.cis.upenn.edu/pub/adwait/jmx/%7Conline>\].
 
 ## Punkt
 
@@ -101,6 +108,11 @@ Boundary
 Disambiguation](http://aclweb.org/anthology/J/J97/J97-2002.pdf)*.
 Computational Linguistics 23(2).
 
+Uses estimates of part of speech preceeding/following punctuation marks
+as input to supervised machine learning. Part of speech decisions made
+from a lexicon. Unable to find source/executable. Reports error rate of
+1.0% on the WSJ portion of ACL/DCI.
+
 ## Splitta
 
 Gillick, D. 2009. [Sentence Boundary Detection and the Problem with the
@@ -113,13 +125,13 @@ length of L; whether R is capitalised; the frequency of L without a
 period; the frequency of uncapitalised R; the bigram LR; and the
 capitalisation of R given the word L.
 
-Despite the simplicity there are strong results: 0.25% error rate on WSJ
-(compare to a baseline of 26%, Satz = 1.0%, Punkt = 1.65%). This was
-achieved using 42,317 sentences for training. One concern however - it
-seems that only periods are considered ambiguous, hence cases such as in
-the reported speech example above will not be counted in the evaluation.
-Perhaps this goes someway to explaining the seemingly strong
-performance?
+Despite the simplicity there are strong results: 0.25% error rate on
+WSJ. This was achieved using 42,317 sentences for training. One concern
+however - it seems that only periods are considered ambiguous, hence
+cases such as in the reported speech example above will not be counted
+in the evaluation. Perhaps this goes someway to explaining the seemingly
+strong performance? Though perhaps not - other systems such as Satz also
+seems primarily concerned with periods.
 
 Source available [online](http://code.google.com/p/splitta/).
 
