@@ -89,10 +89,9 @@ Interim summary
             -   "GRAB ME" probably still not a good solution (or not??)
 
             -   target representation: h1:down, h1: conj, that is the
-                complement's label
-                -   should be shared with the conjunctions and not the
-                    conjuncts themselvesl; conjuncts shouldn't share
-                    labels with each other
+                complement's label should be shared with the
+                conjunctions and not the conjuncts themselves; conjuncts
+                shouldn't share labels with each other
 
 *Down the stairs we think Kim fell.* (assuming this is grammatical for
 the sake of the example)
@@ -128,6 +127,6 @@ to be h, because scopal operators can intervene:
 
 -   *Kim made the room not warm.*
 
-*not* doesn't work for *put*, but that's arguably because not doesn't
+*not* doesn't work for *put*, but that's arguably because *not* doesn't
 attach easily to PPs (but cf: *not in a million years*, *not on my
 watch*, *not in my house* ...).
