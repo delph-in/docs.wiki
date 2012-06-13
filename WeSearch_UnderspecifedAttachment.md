@@ -159,7 +159,7 @@ merit the cost.
 
 Could be that there is a certain kinds of cases where non-projectivity
 is allowed in the linking of modifiers. Can we identify these on the
-basis of MRS + surface order alone.
+basis of MRS + surface order alone?
 
 Alternatively, if that isn't feasible, could say that there are two
 kinds of modifier attachment syntactically in English: the ordinary one
