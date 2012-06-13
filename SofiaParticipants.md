@@ -83,7 +83,9 @@ Summit, in Sofia, Bulgaria.
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [ValiaKordoni](ValiaKordoni)
+-   [ValiaKordoni](ValiaKordoni) (July 2-4, arriving on the 2nd in the
+    morning, since Francis said that the summit will be starting on
+    Monday in the afternoon)
 
 -   [AlexLascarides](AlexLascarides)
 
