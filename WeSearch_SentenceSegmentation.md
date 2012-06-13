@@ -75,7 +75,7 @@ Liberman 1991; formed the basis of LDC2000T43 which 'both overlaps and
 supplments the million-word Penn Treebank (PTB) collection of parsed and
 POS-tagged WSJ texts).
 
-Source available \[<ftp://ftp.cis.upenn.edu/pub/adwait/jmx/%7Conline>\].
+Source available [online](ftp://ftp.cis.upenn.edu/pub/adwait/jmx/).
 
 ## Punkt
 
