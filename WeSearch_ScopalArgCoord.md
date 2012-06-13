@@ -57,7 +57,8 @@ the label of the conj rel anyway.
 Why link it to anything? If it's not linked to anything, to many
 possible scopes, including possibly some where it's in the restriction
 of some quantifier. (Basically anywhere where the variables are inside
-the scope of their associated variables.) Some spurious some incorrect.
+the scope of their associated quantifiers.) Some spurious some
+incorrect.
 
 So why not have the RNR-attaching rule do the identification? -&gt;
 would require two such rules, one for clausal/scopal complements, one
