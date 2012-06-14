@@ -24,6 +24,12 @@ fixed.*
 
 # Existing Approaches
 
+## Apache OpenNLP
+
+Some details
+[here](http://opennlp.apache.org/documentation/1.5.2-incubating/manual/opennlp.html#tools.sentdetect).
+[MaxEnt](/MaxEnt) model - the same as [MxTerminator](/MxTerminator)?
+
 ## Gisle's Favorite Tool
 
 [tokenizer](http://www.cis.uni-muenchen.de/~wastl/misc/) in flex(1) and
