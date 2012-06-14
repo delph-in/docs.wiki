@@ -63,12 +63,8 @@
 | 10:45-11:00          |                                                                                                                                                                                                                          |
 | 11:00-11:30          | Coffee break                                                                                                                                                                                                             |
 | **11:30-13:00**      | *Session 2*                                                                                                                                                                                                              |
-| 11:30-11:45          |                                                                                                                                                                                                                          |
-| 11:45-12:00          |                                                                                                                                                                                                                          |
-| 12:00-12:15          |                                                                                                                                                                                                                          |
-| 12:15-12:30          |                                                                                                                                                                                                                          |
-| 12:30-12:45          |                                                                                                                                                                                                                          |
-| 12:45-13:00          |                                                                                                                                                                                                                          |
+| 11:30-12:00          | Demo: ACE-based treebanking tool (Woodley)                                                                                                                                                                               |
+| 12:00-13:00          | Introduction of SIGS - organisation of SIGS                                                                                                                                                                              |
 | 13:00-14:00          | Lunch                                                                                                                                                                                                                    |
 | **14:00-15:30**      | *SIG*                                                                                                                                                                                                                    |
 | 15:30-16:00          | Coffee Break                                                                                                                                                                                                             |
@@ -134,10 +130,6 @@
 -   Need and feasibility of a common indexing and search format for the
     central testsuites used across the grammars (saying what the need
     is, and proposing the system for doing it) (Lars) \[short\]
-
--   Whether to try to reduce the complexity of the feature structures
-    that the Matrix and all grammars use (after Pollard and Sag) (Lars)
-    \[short\]
 
 -   Integrating distributional semantics and MRS (lexicalised
     compositionality) (Ann, Aurelie) \[long\]
@@ -207,3 +199,7 @@
     (exploiting existing tools) (Kiril)
 
 -   SIG: ACE parsing and generation (Woodley)
+
+-   Discussion: Whether to try to reduce the complexity of the feature
+    structures that the Matrix and all grammars use (after Pollard and
+    Sag) (Lars)
