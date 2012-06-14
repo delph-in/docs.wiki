@@ -447,3 +447,23 @@ modifiers in the semantics):
 
 Could search in the current Treebanks --- in Fangorn to answer this
 question. Homework: Try it!
+
+Update 13-jun:
+
+Fangorn URL (possibly temporary): <http://hum.csse.unimelb.edu.au:9090>
+
+Sample searches:
+
+-   //HD-AJ\_INT-UNSL\_C/HD-CMP\_U\_C\[/P\_NP\_I-REG\_LE AND
+    ==&gt;HD-CMP\_U\_C\]
+
+-   //HD-AJ\_INT-UNSL\_C/HD-CMP\_U\_C\[/P\_NP\_I-TMP\_LE AND
+    ==&gt;HD-CMP\_U\_C\]
+
+-   //HD-AJ\_INT-UNSL\_C/HD-CMP\_U\_C\[/P\_NP\_I\_LE AND
+    ==&gt;HD-CMP\_U\_C\]
+
+(As far as I know, there isn't yet a wild card that would let us search
+over P\_NP\_I\*, nor a version of the LOGON data loaded that has
+abbreviations for node labels, though that should be possible in
+principle.)
