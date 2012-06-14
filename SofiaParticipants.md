@@ -85,7 +85,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [ValiaKordoni](ValiaKordoni) (July 2-4, arriving on the 2nd in the
     morning, since Francis said that the summit will be starting on
-    Monday in the afternoon)
+    Monday in the afternoon. Comment from Ann - this is incorrect, we
+    plan to start at 9:30 on Monday July 2)
 
 -   [AlexLascarides](AlexLascarides)
 
