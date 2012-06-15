@@ -228,7 +228,7 @@ reranking. Weren't getting benefit of the parse for WSD.
 
 Rebecca: Could ...
 
-Francis: To be continued in Onto*Notes discussion.*
+Francis: To be continued in [OntoNotes](/OntoNotes) discussion.
 
 Laurie: \[Channeling Hans\] For these grammars to be useful in
 applications, one of the great things is that we have the semantics, but
@@ -305,9 +305,7 @@ Francis: Can help the parse selection model, but you pay more in
 treebanking.
 
 Stephan: Given the current machinery, couldn't in fact make the
-distinctions since all 7
-
-dog*s are the same lexical type.*
+distinctions since all 7 *dog*s are the same lexical type.
 
 Emily: That is a natural way to separate the two tasks.
 
@@ -338,10 +336,9 @@ take info from e.g., WN and decorate the characteristic variable, and it
 would be inert (not changing grammaticality) if nothing else constrained
 that feature on the other position that variable shows up in. Still not
 convinced that it helps to ambiguate at the head of the pipeline is
-anything other than making more work. Creating 64 entries for
-
-driver *just doesn't seem like a road to happiness. The observation that
-it would pack quickly doesn't mean it would pack quickly enough.*
+anything other than making more work. Creating 64 entries for *driver*
+just doesn't seem like a road to happiness. The observation that it
+would pack quickly doesn't mean it would pack quickly enough.
 
 Yi: We pack because there isn't enough interaction between the syntactic
 and semantic part of the feature structures. So packing might help. But
