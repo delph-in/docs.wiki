@@ -12,15 +12,18 @@ important for Lars Jørgen's thesis):
 
 # Examples of Difficult Cases
 
-Sentence-final abbreviation: *The group included Dr. J. M. Freeman and
-T. Boon Pickens Jr.*
+-   Sentence-final abbreviation:
 
-Reported speech: *"This issue crosses party lines and crosses
-philosophical lines!" said Rep. John Rowland (R., Conn.).*
+*The group included Dr. J. M. Freeman and T. Boon Pickens Jr.*
 
-Proper nouns: *It was due Friday by 5 p.m. Saturday would be too late*
-compare to *She has an appointment at 5 p.m. Saturday to get her car
-fixed.*
+-   Reported speech: *"This issue crosses party lines and crosses
+    philosophical lines!" said Rep. John Rowland (R., Conn.).*
+
+\* Mid-sentence abbreivations followed by proper nouns:
+
+-   *It was due Friday by 5 p.m. Saturday would be too late* ... compare
+    to ... *She has an appointment at 5 p.m. Saturday to get her car
+    fixed.*
 
 # Existing Approaches
 
