@@ -35,7 +35,7 @@
 | 9:30-10:00           | Dynamic Semantic Publishing at the BBC (Ontotext)                                                                                                                                                                        |
 | 10.00-10.15          | Negation: library proxy presentation + negation/modifier scope interaction cross-linguistically (Emily) \[short\]                                                                                                        |
 | 10:15-10:30          | Information structure with ICONS (Sanghoun)                                                                                                                                                                              |
-| 10:30-10:45          | Short discussion/Intro to SIG: ICONS: Integrating ICONS into generation (and eventually also transfer) (Emily/Dan)                                                                                                       |
+| 10:30-10:45          | Short discussion/Intro to SIG: ICONS: Integrating ICONS into generation (and eventually also transfer) (Sanghoun/Dan)                                                                                                    |
 | 10:45-11:00          | Discussion                                                                                                                                                                                                               |
 | 11:00-11:30          | Coffee break                                                                                                                                                                                                             |
 | **11:30-13:00**      | *Session 2*                                                                                                                                                                                                              |
@@ -205,3 +205,5 @@
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
     Sag) (Lars)
+
+-   SIG: ICONS (Sanghoun, Emily)
