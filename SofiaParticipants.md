@@ -162,7 +162,8 @@ Summit, in Sofia, Bulgaria.
 
 -   [JaehyungYang](/JaehyungYang)
 
--   [JustinChunleiYang](JustinChunleiYang)
+-   [JustinChunleiYang](JustinChunleiYang) (Unable to make it this year
+    :frowning\_face: )
 
 -   [YiZhang](YiZhang) (July 2-6; arriving on the 1st, leaving midday on
     the 6th)
