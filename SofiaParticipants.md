@@ -128,7 +128,8 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [KirilSimov](/KirilSimov)
 
--   [IlianaSimova](/IlianaSimova)
+-   [IlianaSimova](/IlianaSimova)(July 2-5; arriving July 1st, leaving
+    late July 5th)
 
 -   [GlennSlayden](GlennSlayden) (regrets)
 
