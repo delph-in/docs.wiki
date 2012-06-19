@@ -113,14 +113,15 @@ In the above, nodes x5 (the nominalization of the *chase* event) and e17
 individual words of the input, but rather are pieces of semantics that
 are associated with larger phrases and the constructions used to build
 them (viz. nominalization and compounding). Arguably, the same holds for
-at least one of the nodes labelled udef\_q (to be read as definite in an
+one of the nodes labelled udef\_q (to be read as definite in an
 underspecified manner), i.e. node \_1, which corresponds to the covert
-quantifier assumed to bind the nominalization. Node \_3 in the above
-example (also labelled udef\_q, i.e. a syntactically covert quantifier),
-on the other hand, is similar to node \_1 (labelled proper\_q) in our
-initial example (i.e. corresponds to a single input word, viz. *garden*,
-as indicated by its characterization); in other words, this covert
-quantifier just binds the left, non-head element of the compound.
+quantifier (in the underlying MRS) assumed to bind the nominalization.
+Node \_3 in the above example (also labelled udef\_q, i.e. a
+syntactically covert quantifier), on the other hand, is similar to node
+\_1 (labelled proper\_q) in our initial example (i.e. corresponds to a
+single input word, viz. *garden*, as indicated by its characterization);
+in other words, this covert quantifier just binds the left, non-head
+element of the compound.
 
 # Further Properties of Dependency Nodes
 
