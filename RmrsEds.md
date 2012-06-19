@@ -84,6 +84,12 @@ above, this is true of the infinitival marker *to*, for example, which
 is analyzed as semantically vacuous (i.e. not contributing any meaning
 of its own).
 
+Conversely, it is possible for multiple EDS nodes to correspond to a
+single input token; this is observed in nodes \_1 and x5 in our above
+example, making two statements about the interpretation of *Abrams*, of
+which one is a syntactically covert quantifier (labelled proper\_q) in
+the underlying MRS.
+
 Finally, it is also possible for an EDS to contain dependency nodes that
 do not directly correspond to a single input word. While this is not
 true for our first example above, the phenomenon is present in the
