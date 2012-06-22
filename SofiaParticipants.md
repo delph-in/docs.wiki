@@ -111,8 +111,8 @@ DELPH-IN Summit, in Sofia, Bulgaria.
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
--   [WoodleyPackard](/WoodleyPackard) (tentatively expect to be present
-    July 2-6, travel plans uncertain)
+-   [WoodleyPackard](/WoodleyPackard) (arriving afternoon of 1-jul,
+    leaving morning of 7-jul)
 
 -   [ZinaPozen](ZinaPozen) (July 1-9)
 
