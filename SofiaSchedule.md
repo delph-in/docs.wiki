@@ -52,7 +52,7 @@
 | 15:30-16:00          | Coffee Break                                                                                                                                                                                                                                     |
 | **16:00-18:00**      | *Session 4*                                                                                                                                                                                                                                      |
 | 16:00-16:30          | Integrating distributional semantics and MRS (lexicalised compositionality) (Ann, Aurelie)                                                                                                                                                       |
-| 16:30-16:55          | Experiments on distributional semantics from Wikiwoods (Aurelie, Ann)                                                                                                                                                                            |
+| 16:30-16:55          | Experiments on distributional semantics from [WikiWoods](WikiWoods) (Aurelie, Ann)                                                                                                                                                               |
 | 16:55-17:00          | Intro to SIG on using Wikiwoods (Aurelie)                                                                                                                                                                                                        |
 | 17:00-17:30          | Going hybrid with time (Francisco)                                                                                                                                                                                                               |
 | 17:30-18:00          | Discussion                                                                                                                                                                                                                                       |
@@ -184,7 +184,7 @@
 
 -   Demo of CLIMB methodology (antske)
 
--   Discussion of user experiences with Wikiwoods and
+-   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann)
 
 -   Discussion of grammar localisation issues (Petya, Kiril)
@@ -208,3 +208,8 @@
     Sag) (Lars)
 
 -   SIG: ICONS (Sanghoun, Emily)
+
+-   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec, yi)
+
+-   Small Group: Next Steps in Experimentation with ERG (Super)Tagging
+    (oe, bec)
