@@ -65,7 +65,7 @@
 | 10:45-11:00          | Discussion                                                                                                                                                                                                                                       |
 | 11:00-11:30          | Coffee break                                                                                                                                                                                                                                     |
 | **11:30-13:00**      | *Session 2*                                                                                                                                                                                                                                      |
-| 11:30-12:00          | Demo: ACE-based treebanking tool (Woodley)                                                                                                                                                                                                       |
+| 11:30-12:00          | Demo: Web-based full-forest treebanking tool (Woodley)                                                                                                                                                                                           |
 | 12:00-12:30          | Business Meeting (Where to Go Next?)                                                                                                                                                                                                             |
 | 12:30-13:00          | Introduction of SIGS - organisation of SIGS                                                                                                                                                                                                      |
 | 13:00-14:00          | Lunch                                                                                                                                                                                                                                            |
@@ -173,7 +173,7 @@
 -   Update on WSJ treebanking with the ERG (Dan, Yi, Valia)\[20
     minutes\]
 
--   Demo: ACE-based treebanking tool (Woodley)
+-   Demo: Web-based full-forest treebanking tool (Woodley)
 
 -   Saarbruecken Site update (Yi) (short)
 
