@@ -13,11 +13,11 @@ For any questions concerning localities, please write to: Petya
 Here are also our mobiles: Petya (+359 887 52 10 33); Kiril (+359 888
 473 413).
 
-More information about the venue and programme will be collected here
-incrementally, starting in early April.
-
 The venue will be at the Sofia University "St. Kliment Ohridski" [The
 Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
+
+The Mirror Hall is indicated as Conference Room at the following map:
+[venue-map.png](/venue-map.png)
 
 The event is kindly supported by Ontotext AD
 [Ontotext](http://www.ontotext.com/) -- a leading Bulgarian company in
@@ -26,7 +26,7 @@ Semantic Technologies.
 # Participation Fee
 
 The participation fee is 90 Euro (or the equivallent in our currency -
-levs: 175 levs).
+levs: 175 levs). It can be paid either in leva, or in euros.
 
 # Accommodation
 
