@@ -17,7 +17,7 @@ The venue will be at the Sofia University "St. Kliment Ohridski" [The
 Sofia University](http://www.uni-sofia.bg/index.php/eng/the_university).
 
 The Mirror Hall is indicated as Conference Room at the following map:
-[venue-map.png](/venue-map.png)
+<http://www.bultreebank.org/DELPH-IN-SofiaUni.png>
 
 The event is kindly supported by Ontotext AD
 [Ontotext](http://www.ontotext.com/) -- a leading Bulgarian company in
