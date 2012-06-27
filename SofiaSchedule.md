@@ -68,36 +68,21 @@
 | **11:30-13:00**      | *Session 2*                                                                                                                                                                                                                                      |
 | 11:30-12:00          | Demo: Web-based full-forest treebanking tool (Woodley)                                                                                                                                                                                           |
 | 12:00-12:30          | Business Meeting (Where to Go Next?)                                                                                                                                                                                                             |
-| 12:30-13:00          | Introduction of SIGS - organisation of SIGS                                                                                                                                                                                                      |
+| 12:30-13:00          | Introduction of SIGs - organisation of SIGs                                                                                                                                                                                                      |
 | 13:00-14:00          | Lunch                                                                                                                                                                                                                                            |
-| **14:00-15:30**      | *SIG* - schedule to be decided at the Summit                                                                                                                                                                                                     |
+| **14:00-15:30**      | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                                                                                                                  |
 | 15:30-16:00          | Coffee Break                                                                                                                                                                                                                                     |
-| **16:00-18:00**      | *SIG* schedule to be decided at the Summit                                                                                                                                                                                                       |
+| **16:00-18:00**      | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                                                                                                                  |
 |                      |                                                                                                                                                                                                                                                  |
 | **Thursday July 5**  |                                                                                                                                                                                                                                                  |
-| **9:00-12:00**       | *SIG (Note earlier start)* schedule to be decided at the Summit                                                                                                                                                                                  |
+| **9:00-12:00**       | *SIGs (Note earlier start)*: parallel sessions; schedule to be decided at the Summit                                                                                                                                                             |
 | 12:00                | *Excursion*                                                                                                                                                                                                                                      |
 | **Friday July 6**    |                                                                                                                                                                                                                                                  |
-| **9:30-13:00**       | *SIG* schedule to be decided at the Summit                                                                                                                                                                                                       |
+| **9:30-13:00**       | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                                                                                                                  |
 | 13:00-14:00          | Lunch                                                                                                                                                                                                                                            |
-| 14.00-14:30          | Wrap up session                                                                                                                                                                                                                                  |
-
-# Proposed Presentations and Discussions (Plenary)
-
--   Discussion: Linguistic phenomena: phenomena catalogue, how to divide
-    facts up into phenomena in customization-based grammar engineering
-    (CLIMB), phenomena-oriented rather than type-oriented development
-    tools (Emily)
--   Discussion/SIG: ICONS: Integrating ICONS into generation (and
-    eventually also transfer) (Emily/Dan)
--   Discussion: Standard format specification for MRS (DELPH-IN RFC)
-    (Mike)
--   Thesis idea presentation: Detecting linguistic function in HPSG
-    grammars (Ned)\[15-20 minutes\]
--   Demo: gDelta: A missing link in the grammar engineers' toolbox (a
-    tool for getting improved feedback on the impact of changes made to
-    grammars) (Ned)
--   Demo: Web-based full-forest treebanking tool (Woodley)
+| 14.00-15:30          | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                                                                                                                  |
+| 15:30-16:00          | Coffee Break                                                                                                                                                                                                                                     |
+| 16.00-17:30          | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                                                                                                                  |
 
 # Proposed Sub-Group Activities
 
