@@ -26,7 +26,7 @@ Semantic Technologies.
 # Participation Fee
 
 The participation fee is 90 Euro (or the equivallent in our currency -
-levs: 175 levs). It can be paid either in leva, or in euros.
+levs: 175 levs). It can be paid either in levs, or in euros.
 
 # Accommodation
 
