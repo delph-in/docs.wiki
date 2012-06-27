@@ -41,7 +41,7 @@
 | 11:00-11:30          | Coffee break                                                                                                                                                                                                                                     |
 | **11:30-13:00**      | *Session 2*                                                                                                                                                                                                                                      |
 | 11:30-12:30          | Discussion: Standard format specification for MRS (DELPH-IN RFC) (Mike)                                                                                                                                                                          |
-|                      | Improving MRS cross-grammar harmony (Dan)                                                                                                                                                                                                        |
+|                      | Discussion: Improving MRS cross-grammar harmony (Dan)                                                                                                                                                                                            |
 | 12:30-12:45          | Need and feasibility of a common indexing and search format for the central testsuites used across the grammars (saying what the need is, and proposing the system for doing it) (Lars)                                                          |
 | 12:45-13:00          | Intro to SIG on formats (Montse?)                                                                                                                                                                                                                |
 | 13:00-14:00          | Lunch                                                                                                                                                                                                                                            |
@@ -84,99 +84,20 @@
 
 # Proposed Presentations and Discussions (Plenary)
 
--   Dynamic Semantic Publishing at the BBC (Ontotext) \[15-30 minutes\]
-
--   CLIMB: code generation for grammar development (antske) \[long\]
-
--   UW site update (Emily) \[short\]
-
--   Negation: library proxy presentation + negation/modifier scope
-    interaction cross-linguistically (Emily) \[short\]
-
--   Information structure with ICONS (Sanghoun) \[short\]
-
--   Thesis idea presentation/feedback solicitation: MRS-MRS SMT (Mike)
-    \[short\]
-
--   Thesis idea presentation/feedback solicitation: EDS in IE
-    application (Zina) \[short\]
-
--   Impressions and input solicitation from the Hankø MRS meeting
-    (Stephan, Emily) \[short\]
-
 -   Discussion: Linguistic phenomena: phenomena catalogue, how to divide
     facts up into phenomena in customization-based grammar engineering
     (CLIMB), phenomena-oriented rather than type-oriented development
     tools (Emily)
-
 -   Discussion/SIG: ICONS: Integrating ICONS into generation (and
     eventually also transfer) (Emily/Dan)
-
 -   Discussion: Standard format specification for MRS (DELPH-IN RFC)
     (Mike)
-
--   UiO Site Update (oe) \[short\]
-
--   Updates on PCFG Parsing, Robust Meaning Composition, and Elementary
-    Dependency Matching (yi, oe, bec) \[long\]
-
--   The [WeSearch](WeSearch) Data Collection (WDC): Corpus, Treecache,
-    and Treebank (jonathon) \[short\]
-
--   Extracting and Processing bilexical dependencies from ERG
-    Derivations and MRSs (angelina) \[short\]
-
--   The Norwegian 'grammar sparrer' (tutor) (Lars) \[short\]
-
--   A mini-demo of grammar induction from annotated text+grammar in the
-    background (Lars) \[short\]
-
--   Need and feasibility of a common indexing and search format for the
-    central testsuites used across the grammars (saying what the need
-    is, and proposing the system for doing it) (Lars) \[short\]
-
--   Integrating distributional semantics and MRS (lexicalised
-    compositionality) (Ann, Aurelie) \[long\]
-
--   Experiments on distributional semantics from Wikiwoods (Aurelie,
-    Ann) \[long\]
-
--   The Portuguese grammar LX-Gram and its companion treebanks: recent
-    developments (Antonio)
-
--   Going hybrid with time (Francisco)
-
--   Grammar knowledge transfer for building RMRSs over dependency parses
-    in Bulgarian (Petya, Kiril)
-
--   Incorporating a valency lexicon into BURGER (Petya, Kiril)
-
--   Linguistically-Enriched Models for Bulgarian-to-English Machine
-    Translation (Rui) \[short\]
-
 -   Thesis idea presentation: Detecting linguistic function in HPSG
     grammars (Ned)\[15-20 minutes\]
-
 -   Demo: gDelta: A missing link in the grammar engineers' toolbox (a
     tool for getting improved feedback on the impact of changes made to
     grammars) (Ned)
-
--   Status report on the METANET4U project and the Treebank being built
-    using the SRG (Montse) \[short\]
-
--   NTU Site Update (Francis) shortish
-
--   Discussion topic: Improving MRS cross-grammar harmony (Dan)
-
--   Using the ERG and DELPH-IN tools for online education (Dan)\[30
-    minutes\]
-
--   Update on WSJ treebanking with the ERG (Dan, Yi, Valia)\[20
-    minutes\]
-
 -   Demo: Web-based full-forest treebanking tool (Woodley)
-
--   Saarbruecken Site update (Yi) (short)
 
 # Proposed Sub-Group Activities
 
@@ -210,7 +131,10 @@
 
 -   SIG: ICONS (Sanghoun, Emily)
 
--   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec, yi)
+-   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
+    woodley, yi)
 
--   Small Group: Next Steps in Experimentation with ERG (Super)Tagging
-    (oe, bec)
+-   (Pretty) Small Group: Next Steps in Experimentation with ERG
+    (Super)Tagging (oe, bec)
+
+-   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe)
