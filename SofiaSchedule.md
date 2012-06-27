@@ -1,8 +1,11 @@
 # Emerging Schedule
 
+\|\| **Monday July 2** \|\| The Mirror Hall at Sofia University \|\|
+[The Mirror Hall is indicated as Conference Room at the following map:
+http://www.bultreebank.org/DELPH-IN-SofiaUni.png](/The%20Mirror%20Hall%20is%20indicated%20as%20Conference%20Room%20at%20the%20following%20map%3A%20http%3A//www.bultreebank.org/DELPH-IN-SofiaUni.png)
+
 |                      |                                                                                                                                                                                                                                                  |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Monday July 2**    | The Mirror Hall at Sofia University                                                                                                                                                                                                              |
 | **9:30-11:00**       | *Session 1*                                                                                                                                                                                                                                      |
 | 9:00-9.30            | Registration                                                                                                                                                                                                                                     |
 | 9:30-9:45            | Opening Remarks                                                                                                                                                                                                                                  |
