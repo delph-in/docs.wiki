@@ -28,6 +28,13 @@ Semantic Technologies.
 The participation fee is 90 Euro (or the equivallent in our currency -
 levs: 175 levs). It can be paid either in levs, or in euros.
 
+# Schedule
+
+The scientific programme is emerging from a collaborative process,
+coordinated by [AnnCopestake](AnnCopestake) and
+[StephanOepen](StephanOepen), on the [SofiaSchedule](SofiaSchedule)
+page; please note that last-minute adjustments are still possible.
+
 # Accommodation
 
 Since the Sofia University is in the very center of the city, the
