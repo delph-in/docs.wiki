@@ -77,4 +77,28 @@ The second element of laboratory assistance, assessment of student
 submissions, is a little harder to capture quantitatively. Again, the
 general principle should be parallelism to what student laboratory
 assistants would be paid for their service (in proportion to the hourly
-rates offered for core laboratory hours).
+rates offered for core laboratory hours). Traditionally, obligatory
+assignments are classified into three categories, *small*, *medium*, and
+*large*, where the expectation is that evaluating a *small* submission
+can be done in about half an hour, whereas a *large* submission may take
+around one hour.
+
+In INF2820, for example, we have had six submissions throughout the
+semester in recent years, where technically each pair of submissions
+(i.e. (1a) and (1b), (2a) and (2b), and (3a) and (3b)) constitute one of
+three obligatory assignments that students need to pass to qualify for
+the exam. For this example, all six submissions are estimated to be in
+the *small* category. Thus, if (hypothetically) a total of 162 INF2820
+submissions were evaluated in the course of the semester, the credit for
+assessing these and providing feedback to students could be around 81
+hours.
+
+The classification of assignments (and thus student submissions) into
+the above categories, ultimately, should be performed by the LTG staff
+teaching the course (in consultation with laboratory assistants, of
+course). Furthermore, the specific system used for one course should
+stabilize throughout the years, unless of course there are (non-trivial)
+revisions in the assignments (or unexpected discoveries).
+
+Finally, fellows can assist in the grading of student exams, where they
+should keep track of the actual hours used.
