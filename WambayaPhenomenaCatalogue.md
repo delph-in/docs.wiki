@@ -19,6 +19,10 @@ on the examples correspond to the numbers given in that text:
 
 Any work using these data should cite Nordlinger 1998.
 
+6/28/12: It appears that many of the broken phenomena are broken because
+of a change-in-progress in the grammar to introduce quantifiers for all
+nominal positions.
+
 ## Phenomena
 
 ### Word Order
@@ -427,23 +431,59 @@ Any work using these data should cite Nordlinger 1998.
 
 #### Demonstrative adjectives
 
-#### Possessive pronouns
-
-#### Dative possessive
-
-#### Privative
-
-#### Proprietive
+    (4-25) Wayani ngima ninagiyawulija janyinka gubajiwulija.
+     Wayani ngi-ma ninagiyawulija janyi-nka gubaji-wuli-ja.
+     look.for 1.SG.S-PST that.I.DU.DAT dog.I-DAT small-DU-DAT
+     I've been looking for those two small dogs.
 
 #### Genetive
 
+    (4-149) Yarru ngi bungmanyanaganka maginmanji.
+     Yarru ngi bungmanya-naganka magi-nmanji.
+     go 1.SG.S(PR) old.woman.II-GEN.IV camp.IV-ALL
+     I'm going to the old woman's camp.
+
+#### Possessive pronouns
+
+     - BROKEN -
+
+#### Dative possessive
+
+     - BROKEN -
+
+#### Privative
+
+    (4-190) Yandu ngin murluwajanganka.
+     Yandu ngi-n murlu-wajanga-nka.
+     wait 1.SG.S(PR)-PROG eye-PRIV.II-DAT
+     I'm waiting for the blind woman.
+
+#### Proprietive
+
+    (4-173) Yandu ngin bungmanyanka gijilulungunyanka.
+     Yandu ngi-n bungmanya-nka gijilulu-ngunya-nka.
+     wait 1.SG.S(PR)-PROG old.woman.II-DAT money-PROP.II-DAT
+     I'm waiting for the old woman with money.
+
 #### Inalienable possession
+
+     - BROKEN -
 
 #### Clausal modifiers of NP: ?? what are these
 
 #### Internally headed relative clauses
 
+    (8-44) Ilinga gina galyurringi gin bardbi.
+     Ilinga gin-a galyurringi [gi-n bardbi].
+     hear 3.SG.M.A-PST water.I(ACC) 3.SG.S(PR)-PROG run
+     He heard the water running.
+
 #### Secondary predicates
+
+    (7-132) Gurdanymila giningan yandu.
+     Gurdanymila gini-ng-a-n yandu.
+     sick.one.II(ACC) 3.SG.M.A-1.O-NF-PROG look.after
+     He looks after me, the sick one.
 
 ### Modifiers of verbal projections
 
