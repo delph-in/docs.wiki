@@ -6,10 +6,18 @@ Minimal Recursion Semantics (MRS; see Copestake et al., 2005) is a
 framework for computational semantics characterised by a flat structure
 (hence the "minimal recursion"). It allows for underspecification, so
 true scopal ambiguities can be left ambiguous, or fully specified if
-needed.
+needed. This RFC aims to be a reference document for developers writing
+code to process MRSs. See below for the [formal
+properties](/MrsRfc#FormalProperties) of MRS objects. For ways to
+represent MRS objects textually, see the [serialization
+formats](/MrsRfc#SerializationFormats) section.
 
-Here is an example in the Simple-MRS serialization format of the
-sentence "The road rises from there."
+Unless otherwise noted, most information below is adapted from Copestake
+et al. (2005). The reader is referred to this paper for more information
+on the theory of MRS.
+
+Here is an example in the Simple-MRS serialization of the sentence "The
+road rises from there."
 
     [ LTOP: h1
       INDEX: e2 [ e SF: PROP TENSE: PRES MOOD: INDICATIVE PROG: - PERF: - ]
@@ -24,18 +32,34 @@ sentence "The road rises from there."
 
 ## Formal Properties
 
-Required properties:
+MRS objects are partly composed of Elementary Predications (EPs), which
+are defined as the following 4-tuple:
 
--   TOP
--   INDEX
--   RELS
--   HCONS
+EP : &lt; h, r, a\*, s\* &gt;
 
-Note that there is debate about the status of INDEX. It is not part of
-the formal definition of a complete MRS (see Copestake et al., 2005),
-hence Ann has at times argued it should be suppressed when constructing
-an MRS from its TFS description. On that point of view, INDEX is an
-element of the composition process, but not the 'final' product.
+Where:
+
+-   h is the handle, or label, of the EP
+-   r is the relation
+-   a\* is a list of 0 or more variable arguments of the relation
+-   s\* is a list of 0 or more scopal arguments of the relation
+
+A MRS structure is the following triple:
+
+MRS : &lt; gt, r, c &gt;
+
+Where:
+
+-   gt is the top handle (the label of the highest EP)
+-   r is a bag of EPs
+-   c is a bag of handle constraints
+
+Note that there is another property of MRS structures: INDEX. There is
+some debate about the status of INDEX. It is not part of the formal
+definition of a complete MRS (see Copestake et al., 2005), hence Ann has
+at times argued it should be suppressed when constructing an MRS from
+its TFS description. On that point of view, INDEX is an element of the
+composition process, but not the 'final' product.
 
 Conversely, it has been argued (by Dan and Francis, among others) that
 composition does not stop at the utterance level, i.e. if we were to
@@ -56,7 +80,7 @@ Lisp symbols, often naming types in some hierarchy); this distinction is
 not meaningful either and arguably should be suppressed in MRS in- and
 output.
 
-## Syntaces
+## Serialization Formats
 
 ##### Simple MRS
 
@@ -109,3 +133,26 @@ output.
     *&lt;relation&gt;* ::= "qeq" \| "lheq" \| "outscopes"
 
 ##### Indexed MRS
+
+-   *&lt;mrs&gt;* ::= "&lt;" &lt;ltop&gt; "," &lt;index&gt; ","
+    &lt;rels&gt; "," &lt;hcons&gt; "&gt;"
+
+    *&lt;ltop&gt;* ::= &lt;var&gt;
+
+    *&lt;index&gt;* ::= &lt;var&gt;
+
+    *&lt;rels&gt;* ::= "{" "}" \| "{" \[&lt;rel&gt; ","\]\* &lt;rel&gt;
+    "}"
+
+    *&lt;rel&gt;* ::=
+    &lt;varname&gt;":"&lt;predname&gt;"("\[&lt;arg&gt;","\]\*
+    &lt;arg&gt;")"
+
+    *&lt;arg&gt;* ::= &lt;var&gt; \| &lt;string&gt; \| &lt;constname&gt;
+
+    *&lt;var&gt;* ::= &lt;varname&gt;\[":"&lt;constname&gt;\]\*
+
+    *&lt;hcons&gt;* ::= "{" "}" \| "{" \[&lt;qeq&gt; ","\]\* &lt;qeq&gt;
+    "}"
+
+    *&lt;qeq&gt;* ::= &lt;varname&gt; &lt;relnname&gt; &lt;varname&gt;
