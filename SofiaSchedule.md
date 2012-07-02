@@ -101,11 +101,11 @@
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
 
--   Discussion of approaches to comparing MRS (Francis, Mike)
+-   Discussion of approaches to comparing MRS (Francis, Mike, Rui)
 
 -   Discussion about sharing teaching materials (Francis)
 
--   SIG: Robust generation from simpler MRS inputs (Dan, Mike)
+-   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania)
