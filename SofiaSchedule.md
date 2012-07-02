@@ -92,7 +92,7 @@
 -   Demo of CLIMB methodology (antske)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
-    [WeScience](WeScience) (Aurelie, Ann)
+    [WeScience](WeScience) (Aurelie, Ann, Jonathon)
 
 -   Discussion of grammar localisation issues (Petya, Kiril)
 
@@ -117,7 +117,7 @@
 -   SIG: ICONS (Sanghoun, Emily)
 
 -   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
-    woodley, yi)
+    woodley, yi, jonathon)
 
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
     (Super)Tagging (oe, bec)
