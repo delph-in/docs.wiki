@@ -95,7 +95,7 @@
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Jonathon)
 
--   Discussion of grammar localisation issues (Petya, Kiril)
+-   Discussion of grammar localisation issues (Petya, Kiril, Antske)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
