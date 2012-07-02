@@ -109,11 +109,11 @@
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril)
 
--   SIG: ACE parsing and generation (Woodley, Mike)
+-   SIG: ACE parsing and generation (Woodley, Mike, Antske)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
-    Sag) (Lars)
+    Sag) (Lars, Antske)
 
 -   SIG: ICONS (Sanghoun, Emily)
 
