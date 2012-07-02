@@ -106,3 +106,9 @@ guide](http://www.sofia-hotel-guide.com/en/sofia-tourist-information.php)
 [Events](http://www.programata.bg/?l=2)
 
 [Free Sofia Walking Tour](http://www.freesofiatour.com/)
+
+# Photos
+
+-   [Emily's
+    photos](http://erbonzo.smugmug.com/Travel/DELPH-IN-Sofia/23901441_q3T259)
+    password: mirrorhall
