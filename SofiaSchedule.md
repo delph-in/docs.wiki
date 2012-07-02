@@ -89,7 +89,8 @@
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
     jonathon, oe)
 
--   Demo of CLIMB methodology (antske)
+-   Discussion on CLIMB methodology/phenomena-analysis based
+    organization of grammars (antske)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Jonathon)
