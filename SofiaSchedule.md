@@ -100,16 +100,16 @@
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
 
--   Discussion of approaches to comparing MRS (Francis)
+-   Discussion of approaches to comparing MRS (Francis, Mike)
 
 -   Discussion about sharing teaching materials (Francis)
 
--   SIG: Robust generation from simpler MRS inputs (Dan)
+-   SIG: Robust generation from simpler MRS inputs (Dan, Mike)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril)
 
--   SIG: ACE parsing and generation (Woodley)
+-   SIG: ACE parsing and generation (Woodley, Mike)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
