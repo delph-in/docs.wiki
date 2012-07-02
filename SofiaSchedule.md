@@ -90,12 +90,13 @@
     jonathon, oe)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
-    organization of grammars (antske)
+    organization of grammars (antske, Tania)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Jonathon)
 
--   Discussion of grammar localisation issues (Petya, Kiril, Antske)
+-   Discussion of grammar localisation issues (Petya, Kiril, Antske,
+    Tania)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
@@ -107,15 +108,15 @@
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike)
 
 -   Discussion: shallow preprocessing to support deep processing
-    (exploiting existing tools) (Kiril)
+    (exploiting existing tools) (Kiril, Tania)
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
-    Sag) (Lars, Antske)
+    Sag) (Lars, Antske, Tania)
 
--   SIG: ICONS (Sanghoun, Emily)
+-   SIG: ICONS (Sanghoun, Emily, Tania)
 
 -   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
     woodley, yi, jonathon)
