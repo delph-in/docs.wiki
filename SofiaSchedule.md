@@ -90,7 +90,7 @@
     jonathon, oe, liling, Rui, Zina)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
-    organization of grammars (antske, Tania, Emily)
+    organization of grammars (antske, Tania, Emily, Petya, Kiril)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Jonathon\[soliciting advice
@@ -111,13 +111,13 @@
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi)
 
 -   Discussion: shallow preprocessing to support deep processing
-    (exploiting existing tools) (Kiril, Tania, Zina)
+    (exploiting existing tools) (Kiril, Tania, Zina, Petya)
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
-    Sag) (Lars, Antske, Tania, Emily)
+    Sag) (Lars, Antske, Tania, Emily, Petya)
 
 -   SIG: ICONS (Sanghoun, Emily, Tania)
 
@@ -127,4 +127,5 @@
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
     (Super)Tagging (oe, bec)
 
--   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi)
+-   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
+    Kiril)
