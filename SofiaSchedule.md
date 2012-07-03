@@ -90,7 +90,8 @@
     jonathon, oe, liling, Rui, Zina)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
-    organization of grammars (antske, Tania, Emily, Petya, Kiril)
+    organization of grammars (antske, Tania, Emily, Petya, Kiril,
+    Iliana)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon\[soliciting
@@ -112,7 +113,7 @@
     Kiril, Tania)
 
 -   Discussion: shallow preprocessing to support deep processing
-    (exploiting existing tools) (Kiril, Tania, Zina, Petya)
+    (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana)
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
     Tania)
