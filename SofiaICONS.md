@@ -1,12 +1,14 @@
 Discussion on ICONS:
 
 Dan: MRS with ICONS in it looks like what we wanted when removing
-messages in LOGON and wanted to record topic and focus. In the ERG using
-EPs in RELS (focus\_d\_rel and parg\_d\_rel). Had been thinking they
-should be in CONTEXT somehow. But seems nice that they should be part of
-ICONS information, i.e., part of MRS. Generation? Are you heading in the
-direction of a specification that could be handed off to implementors of
-generator code (Ann, Woodley, Glenn).
+messages in LOGON and wanted to record topic and focus. After the
+elimination of messages (which were kinda convenient for this purpose),
+these ended up in the ERG using EPs in RELS (focus\_d\_rel and
+parg\_d\_rel). Had been thinking they should be in CONTEXT somehow. But
+seems nice that they should be part of ICONS information, i.e., part of
+MRS. Generation? Are you heading in the direction of a specification
+that could be handed off to implementors of generator code (Ann,
+Woodley, Glenn).
 
 Ann: They did send a grammar with some specs.
 
