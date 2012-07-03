@@ -1,5 +1,3 @@
-Cross-grammar MRS harmony
-
 Intro (Dan): Motivation grew out of two experiences, one ancient, one
 more recent. In the LOGON project were working across frameworks and it
 was essential to be clear with Helge Dyvik about what properties of MRSs
