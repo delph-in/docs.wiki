@@ -80,6 +80,14 @@ the same string.
 
 ### TDL type changes
 
+An STAG feature and stag type needs to be added to the grammar. If the
+supertags are to include inflectional rules, there also needs to to be a
+feature to pass around a lexical rule list to be discharged. The
+supertagger-types.tdl file available at:
+<http://svn.delph-in.net/mu/preprocess/STAG/branches/input/stag_utils/supertagger-types.tdl>
+makes the edits to the current ERG (via type addendum where
+appropriate).
+
 ### Token mapping rules
 
 ## Running the parser
