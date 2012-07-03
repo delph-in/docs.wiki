@@ -55,3 +55,5 @@
 -   Slow and steady wins the race.
 
 -   I'd rather be treebanking.
+
+-   From time to time, Dan comes in like the lion Aslan. --- Lars
