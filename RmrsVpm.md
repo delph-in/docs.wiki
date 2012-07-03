@@ -252,7 +252,7 @@ their ARG0, say.
 
 # Cross References
 
-There is a discussion of how to delete and attribute for only some
+There is a discussion of how to delete an attribute for only some
 predicates at [NoJa](NoJa).
 
 # ToDo
