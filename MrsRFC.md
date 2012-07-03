@@ -54,6 +54,8 @@ Where:
 -   r is a bag of EPs
 -   c is a bag of handle constraints
 
+#### INDEX
+
 Note that there is another property of MRS structures: INDEX. There is
 some debate about the status of INDEX. It is not part of the formal
 definition of a complete MRS (see Copestake et al., 2005), hence Ann has
