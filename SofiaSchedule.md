@@ -98,7 +98,7 @@
     advice re. development of [WeSearch](WeSearch) Data Collection\])
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
-    Tania, Emily)
+    Tania, Emily, Francis)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse, Emily, Sanghoun)
@@ -110,13 +110,13 @@
     student's POV), Emily, Tania, Sanghoun)
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril, Tania, Sanghoun, Ann)
+    Kiril, Tania, Sanghoun, Ann, Francis)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana)
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
-    Tania, Sanghoun)
+    Tania, Sanghoun, Francis)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
@@ -131,4 +131,4 @@
     (Super)Tagging (oe, bec, angelina)
 
 -   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
-    Kiril)
+    Kiril, Francis)
