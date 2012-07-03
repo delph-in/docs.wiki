@@ -87,7 +87,7 @@
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
-    jonathon, oe, liling, Rui, Zina)
+    jonathon, oe, liling, Rui, Zina, Ann)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
     organization of grammars (antske, Tania, Emily, Petya, Kiril,
@@ -104,13 +104,13 @@
     Malt-TAB) (Montse, Emily, Sanghoun)
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
-    liling, Yi, Zina, Sanghoun)
+    liling, Yi, Zina, Sanghoun, Ann)
 
 -   Discussion about sharing teaching materials (Francis, liling(from a
     student's POV), Emily, Tania, Sanghoun)
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril, Tania, Sanghoun)
+    Kiril, Tania, Sanghoun, Ann)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana)
