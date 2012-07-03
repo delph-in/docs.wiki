@@ -104,7 +104,8 @@
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
     liling)
 
--   Discussion about sharing teaching materials (Francis)
+-   Discussion about sharing teaching materials (Francis, liling(from a
+    student's POV))
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui)
 
