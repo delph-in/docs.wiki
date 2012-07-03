@@ -15,3 +15,5 @@ during the Hankø meeting:
         distinction corresponds to morphosyntactic differences
 -   Decomposition is desirable, but not a goal in itself. If the
     predicates required for decomposition exist, then it is good.
+
+cf. Copestake et al 2005 and "Slacker Semantics" (Copestake 2009)
