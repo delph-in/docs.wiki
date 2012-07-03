@@ -132,5 +132,3 @@
 
 -   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
     Kiril)
-
--   (possibly very) Small Group: LFG has Bing, so can HPSG (liling)
