@@ -102,17 +102,17 @@
     Malt-TAB) (Montse, Emily)
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
-    liling)
+    liling, Yi)
 
 -   Discussion about sharing teaching materials (Francis, liling(from a
     student's POV), Emily)
 
--   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui)
+-   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania)
 
--   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily)
+-   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
@@ -126,4 +126,4 @@
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
     (Super)Tagging (oe, bec)
 
--   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe)
+-   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi)
