@@ -2222,6 +2222,7 @@
     Ponderosa
     ponytest.com
     pops.pp.ru
+    portedeurope\.org
     post.baidu.com
     posters?-?shop.us
     power-rico.de
@@ -2244,6 +2245,7 @@
     private-network.net
     pro-collegefootballbetting.com
     product-paradise.com
+    profifachuebersetzungen\.de
     projector-me.com
     promindandbody.com
     prom-prepared.com
