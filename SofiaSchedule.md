@@ -127,7 +127,7 @@
     woodley, yi, jonathon, angelina)
 
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
-    (Super)Tagging (oe, bed, angelina)
+    (Super)Tagging (oe, bec, angelina)
 
 -   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
     Kiril)
