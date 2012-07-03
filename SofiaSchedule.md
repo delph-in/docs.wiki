@@ -93,8 +93,8 @@
     organization of grammars (antske, Tania, Emily, Petya, Kiril)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
-    [WeScience](WeScience) (Aurelie, Ann, Jonathon\[soliciting advice
-    re. development of [WeSearch](WeSearch) Data Collection\])
+    [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon\[soliciting
+    advice re. development of [WeSearch](WeSearch) Data Collection\])
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
     Tania, Emily)
@@ -124,10 +124,10 @@
 -   SIG: ICONS (Sanghoun, Emily, Tania)
 
 -   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
-    woodley, yi, jonathon)
+    woodley, yi, jonathon, angelina)
 
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
-    (Super)Tagging (oe, bec)
+    (Super)Tagging (oe, bed, angelina)
 
 -   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
     Kiril)
