@@ -87,7 +87,7 @@
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
-    jonathon, oe, liling)
+    jonathon, oe, liling, Rui)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
     organization of grammars (antske, Tania, Emily)
