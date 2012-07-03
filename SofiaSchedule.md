@@ -104,19 +104,19 @@
     Malt-TAB) (Montse, Emily, Sanghoun)
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
-    liling, Yi, Zina, Sanghoun, Ann)
+    liling, Yi, Zina, Sanghoun, Ann, bec)
 
 -   Discussion about sharing teaching materials (Francis, liling(from a
     student's POV), Emily, Tania, Sanghoun)
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril, Tania, Sanghoun, Ann, Francis, Woodley)
+    Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec)
 
 -   Discussion: shallow preprocessing to support deep processing
-    (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana)
+    (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec)
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
-    Tania, Sanghoun, Francis)
+    Tania, Sanghoun, Francis, bec)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
@@ -131,4 +131,4 @@
     (Super)Tagging (oe, bec, angelina)
 
 -   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
-    Kiril, Francis)
+    Kiril, Francis, bec)
