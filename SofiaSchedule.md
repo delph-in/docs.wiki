@@ -87,7 +87,7 @@
 # Proposed Sub-Group Activities
 
 -   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
-    jonathon, oe)
+    jonathon, oe, liling)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
     organization of grammars (antske, Tania)
@@ -101,7 +101,8 @@
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse)
 
--   Discussion of approaches to comparing MRS (Francis, Mike, Rui)
+-   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
+    liling)
 
 -   Discussion about sharing teaching materials (Francis)
 
