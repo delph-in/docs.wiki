@@ -100,7 +100,7 @@
     Tania, Emily)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
-    Malt-TAB) (Montse, Emily, Tania)
+    Malt-TAB) (Montse, Emily)
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
     liling, Yi, Zina)
