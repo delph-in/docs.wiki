@@ -100,21 +100,22 @@
     Tania, Emily)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
-    Malt-TAB) (Montse, Emily)
+    Malt-TAB) (Montse, Emily, Tania)
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
     liling, Yi, Zina)
 
 -   Discussion about sharing teaching materials (Francis, liling(from a
-    student's POV), Emily)
+    student's POV), Emily, Tania)
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril)
+    Kiril, Tania)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya)
 
--   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi)
+-   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
+    Tania)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
