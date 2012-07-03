@@ -93,7 +93,8 @@
     organization of grammars (antske, Tania, Emily)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
-    [WeScience](WeScience) (Aurelie, Ann, Jonathon)
+    [WeScience](WeScience) (Aurelie, Ann, Jonathon\[soliciting advice
+    re. development of [WeSearch](WeSearch) Data Collection\])
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
     Tania, Emily)
