@@ -88,7 +88,72 @@ supertagger-types.tdl file available at:
 makes the edits to the current ERG (via type addendum where
 appropriate).
 
+In order to have the supertags restrict the parser, the types and/or
+rules that could be filtered need to be altered. The mechanism for
+lexical type and lexical rule filtering are quite different and require
+different editing:
+
+#### lexical types
+
+Filtering happens when the token feature structure is unified with the
+lexical entry. This happens by adding a constraint to the lexical type
+(via type addendum), eg:
+
+    aj_-_i-an-nmd_le :+ [ TOKENS.+LIST < [ +STAG.+STAGS < "aj_-_i-an-nmd_le", ... > ],... > ].
+
+The constraint could be the full lexical type or, for example, a
+substring of such. These addenda can be automatically generated from the
+lexicon. (A script is available at
+<http://svn.delph-in.net/mu/preprocess/STAG/branches/input/stag_utils/lexicon2supertags.pl>.)
+For lexical types that should never be removed from the parse chart, the
+constraint can simply not be added.
+
+#### lexical rules
+
+Filtering happens here by the discharging of a list of rules created
+during token mapping from the supertag. Since the lexical rules
+(currently) are only distinguished to the necessary level at the
+instance level, not in separate types, the type addendum concept cannot
+be used. Hence, the lexical rules need to be directly extended.
+
+A example of a rule that is restricted by requiring that the first
+element of the DTR's LRS equal to the rule name is shown:
+
+    n_pl_olr :=
+    %suffix (!s !ss) (!ss !ssses) (es eses) (ss sses) (!ty !ties) (ch ches) (sh shes) (x xes) (z zes)
+    lex_rule_infl_affixed &
+    [ ND-AFF +,
+      DTR.LRS < "n_pl_olr" . #lrs >,
+      LRS #lrs,
+      SYNSEM mass_or_count_synsem &
+             [ LOCAL plur_noun ],
+      RNAME "LNPL" ].
+
+Unlike for the lexical types, if a specific rule is not to be
+restricted, but other rules are, the unrestricted rule must still be
+extended to pass the DTR's LRS up:
+
+    n_pl_olr :=
+    %suffix (!s !ss) (!ss !ssses) (es eses) (ss sses) (!ty !ties) (ch ches) (sh shes) (x xes) (z zes)
+    lex_rule_infl_affixed &
+    [ ND-AFF +,
+      DTR.LRS #lrs,
+      LRS #lrs,
+      SYNSEM mass_or_count_synsem &
+             [ LOCAL plur_noun ],
+      RNAME "LNPL" ].
+
 ### Token mapping rules
+
+The current method of getting the supertags into the (pre-)parsing
+process is to use the same mechanism as is currently used for POS tags,
+and to process the tag lists in token mapping. This requires extra rules
+in tmr/pos.tdl to separate the tags into POS or supertag depending on a
+prefix which was added as the tags were received from the tagger. If the
+supertag contains lexical rules, they need to be separated from the
+lexical type at this point. A sample pos.tdl that has the extra (and
+altered) rules for the current ERG trunk can be found at
+<http://svn.delph-in.net/mu/preprocess/STAG/branches/input/stag_utils/pos.tdl>
 
 ## Running the parser
 
