@@ -44,7 +44,7 @@ Ann: It was more serious with it being in the RELS list.
 
 Oe: If we're talking about generation and inputs to the generator, then
 we need to be precise about what we mean by compatibility between
-generation outputs and inputs.
+candidate generation outputs and inputs.
 
 Ann: True, but it seems that we have a difference in kind between what's
 here and what's on the relations. Move to \_d\_rel allows us to ignore
@@ -59,7 +59,8 @@ relation in ICONS as part of the specification of MRS, this has to be
 sort of fixed (like qeqs, leqs) because they behave differently in terms
 of the code.
 
-Oe: Does it also make sense to fix the names of the features.
+Oe: Does it also make sense to fix the names of the features, e.g. LEFT
+and RIGHT (since they are just binary relations).
 
 Dan: CLAUSE/TARGET is a throw-back to BARKER etc. Suggest ARG1/ARG2, and
 that the features should be the same across different ICONS types
