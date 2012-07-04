@@ -22,6 +22,12 @@ hours):
 
       svn co http://svn.emmtee.net/trunk logon
 
+In case you do not have access to a suitable Linux installation, are
+critically short of disk space, or lack the network bandwidth to
+download multiple gigabytes—please consider the web-accessible [on-line
+demonstration](http://erg.delph-in.net/), but note that comparatively
+tight limits are imposed on time and memory usage in this interface.
+
 # Parsing
 
 For the full functionality of the LOGON tree, there is a certain amount
