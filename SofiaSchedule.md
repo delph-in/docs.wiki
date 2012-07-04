@@ -70,8 +70,8 @@ Contents
 | 15:30-16:00        | Coffee Break                                                                                                                                                                                                                     |
 | **16:00-18:00**    | *Session 4*                                                                                                                                                                                                                      |
 | 16:00-16:30        | [Distributional semantics meets MRS](http://www.delph-in.net/2012/ann.pdf) (lexicalised compositionality) (Ann, Aurelie)                                                                                                         |
-| 16:30-16:55        | ['Deeper' distributional semantics](http://www.delph-in.net/2012/aurelie.pdf) from [WikiWoods](WikiWoods) (Aurelie, Ann)                                                                                                         |
-| 16:55-17:00        | Intro to SIG on using [WikiWoods](WikiWoods) (Aurelie)                                                                                                                                                                           |
+| 16:30-16:55        | ['Deeper' distributional semantics](http://www.delph-in.net/2012/aurelie.pdf) from the [WikiWoods](WikiWoods) treecache (Aurelie, Ann)                                                                                           |
+| 16:55-17:00        | Intro to SIG on using the [WeScience](WeScience) treebank and [WikiWoods](WikiWoods) treecache (Aurelie)                                                                                                                         |
 | 17:00-17:30        | [Going hybrid with time](http://www.delph-in.net/2012/francisco.pdf) (Francisco)                                                                                                                                                 |
 | 17:30-18:00        | Discussion                                                                                                                                                                                                                       |
 | 19:00              | Official Dinner at restaurant "Izbata"                                                                                                                                                                                           |
@@ -125,10 +125,10 @@ Contents
     organization of grammars \[thursday\] (antske, Tania, Emily, Petya,
     Kiril, Iliana, Sanghoun, Ned)
 
--   Discussion of user experiences with [WikiWoods](WikiWoods) and
-    [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon
-    \[soliciting advice re. development of [WeSearch](WeSearch) Data
-    Collection\], oe)
+-   Discussion of user experiences with the [WeScience](WeScience)
+    treebank and [WikiWoods](WikiWoods) treecache (Aurelie, Ann,
+    Angelina, Jonathon \[soliciting advice re. development of
+    [WeSearch](WeSearch) Data Collection\], oe)
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
     Tania, Emily, Francis, Ned)
