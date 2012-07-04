@@ -92,10 +92,13 @@ Contents
 | 12:00-12:30          | Business Meeting (Where to Go Next?)                                                                                                                     |
 | 12:30-13:00          | Introduction of SIGs - organisation of SIGs                                                                                                              |
 | 13:00-14:00          | Lunch at University Restaurant                                                                                                                           |
-| **14:00-15:30**      | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                          |
-| 15:30-16:00          | Coffee Break                                                                                                                                             |
-| **16:00-18:00**      | *SIGs*: parallel sessions; schedule to be decided at the Summit                                                                                          |
-|                      |                                                                                                                                                          |
+
+|                 |                             |                      |
+|-----------------|-----------------------------|----------------------|
+| **14:00-15:30** | ICONS                       | Grammar Localization |
+| 15:30-16:00     | Coffee Break                |                      |
+| **16:00-18:00** | Parsing & Generation in ACE |                      |
+|                 |                             |                      |
 
 ## Thursday
 
