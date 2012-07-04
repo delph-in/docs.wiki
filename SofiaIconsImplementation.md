@@ -1,4 +1,4 @@
-EB's initial proposal:
+Emily & Sanghoun's initial proposal:
 
 In general, the idea is that for any given pair of indices, if there is
 an ICONS element in the MRS associated with a realization that
