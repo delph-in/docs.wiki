@@ -38,9 +38,9 @@ Bec: Use it as a halfway point to documenting the grammar. Answering the
 question, what are bits of the grammar doing there? For a given type,
 what is it doing, can we throw it away?
 
-Stephan: Issue of terminology. "Grammar fragments/components" distinct
-from "analysis". Also "library" or "module". Are we aiming for a
-one-to-one mapping with grammar parts?
+oe: Issue of terminology. "Grammar fragments/components" distinct from
+"analysis". Also "library" or "module". Are we aiming for a one-to-one
+mapping with grammar parts?
 
 Antske: No. But a mapping.
 
@@ -53,12 +53,13 @@ sub-phenomena; how to organise them?
 
 Emily: Every added constraint has a purpose.
 
-Stephan: But there is also the interaction between phenomena.
+oe: But there is also the interaction between phenomena.
 
 Emily: Jacy and Wambaya are well documented for reason of addition.
 
-Stephan: There is existing work on modularising of grammars, eg TAG and
-HPSG. Could be worth collating and assessing this.
+oe: There is existing work on modularising of grammars, eg Sabine
+Lehmann and Karel Oliva in the late 1990s; also in TAG and HPSG. Could
+be worth collating and assessing this.
 
 Anstke: These do organise by phenomana, but not to the same extent as
 the metagrammar approach. On the topic of several analyses touching the
