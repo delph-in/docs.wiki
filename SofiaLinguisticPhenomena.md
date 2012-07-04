@@ -6,7 +6,7 @@ summit.
 ## Discussion
 
 Emily: Progress on the Wambaya grammar phenomena: [A list of nearly 100
-examples](WambayaPhenomenaCatalogue) with IGT for nearly a third of
+phenomena](WambayaPhenomenaCatalogue) with IGT for nearly a third of
 them. Can people have a look to see what they think about level of
 granularity? Also, synergy between semantic catalogue of MRS endeavour
 
