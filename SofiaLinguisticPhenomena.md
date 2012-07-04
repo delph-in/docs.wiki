@@ -1,7 +1,7 @@
 See also the [slides](http://www.delph-in.net/2012/phenomena.pdf) for
 the discussion which summarise the
-[discussion](SuquamishGrammarIndexing) from the previous summit on this
-topic.
+[discussion](SuquamishGrammarIndexing) on this topic from the previous
+summit.
 
 ## Discussion
 
