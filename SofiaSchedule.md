@@ -102,24 +102,24 @@ Contents
 
 ## Thursday
 
-|                     |                                                |                         |
-|---------------------|------------------------------------------------|-------------------------|
-| **Thursday July 5** | **Hall 1**                                     | **Hall 2**              |
-| **09:00-10:00**     | MRS Comparison                                 |                         |
-| 10:00-10:30         | Coffee Break                                   |                         |
-| **10:30-12:00**     | CLIMB                                          | full-forest treebanking |
-| 12:00               | *Excursion to Rila Monastery* (Lunch in boxes) |                         |
+|                     |                                                |                                   |
+|---------------------|------------------------------------------------|-----------------------------------|
+| **Thursday July 5** | **Hall 1**                                     | **Hall 2**                        |
+| **09:00-10:00**     | MRS Comparison (Francis)                       |                                   |
+| 10:00-10:30         | Coffee Break                                   |                                   |
+| **10:30-12:00**     | CLIMB (Antske) & Reduce Complexity (Lars)      | full-forest treebanking (Woodley) |
+| 12:00               | *Excursion to Rila Monastery* (Lunch in boxes) |                                   |
 
 ## Friday
 
 |                   |                                                                 |                         |
 |-------------------|-----------------------------------------------------------------|-------------------------|
 | **Friday July 6** | Hall 1                                                          | Hall 2                  |
-| **09:30-11:00**   | \*SEM                                                           | preprocessing           |
+| **09:30-11:00**   | \*SEM (Emily)                                                   | Preprocessing (Kiril)   |
 | **11:00-11:30**   | Coffee Break                                                    |                         |
-| **11:30-13:00**   | [WeScience](WeScience)                                          | teaching                |
+| **11:30-13:00**   | [WeScience](WeScience) (Aurelie)                                | Teaching (Francis)      |
 | 13:00-14:00       | Lunch at University Restaurant                                  |                         |
-| 14.00-15:30       | Reduce Complexity (Lars)                                        | Output Formats (Montse) |
+| 14.00-15:30       | More CLIMB (Antske)                                             | Output Formats (Montse) |
 | 15:30-16:00       | Coffee Break                                                    |                         |
 | 16.00-17:30       | *SIGs*: parallel sessions; schedule to be decided at the Summit |                         |
 
