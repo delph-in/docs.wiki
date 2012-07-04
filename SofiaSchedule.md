@@ -150,10 +150,11 @@ Contents
     Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe) \[long\]
 
 -   Discussion: shallow preprocessing to support deep processing
-    (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec)
+    (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec,
+    oe) \[short\]
 
--   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
-    Tania, Sanghoun, Francis, bec, oe)
+-   SIG: ACE parsing and generation (Woodley, Dan, Mike, Antske, Emily,
+    Yi, Tania, Sanghoun, Francis, bec, oe) \[medium\]
 
 -   SIG: ICONS (Sanghoun, Emily, Tania)
 
