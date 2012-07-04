@@ -1,7 +1,9 @@
 In attendance: Petya, Kiril, Anstke, Rui, Ned, Iliana, Angelina (Who am
 I missing?). Scribing: Ned
 
-== Introduction from Petya == (Slides to come)
+== Introduction from Petya ==
+
+(Slides to come)
 
 We would like test sets that we can compare the handling of phenomena
 across grammars.
