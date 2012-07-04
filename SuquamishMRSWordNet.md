@@ -385,3 +385,37 @@ Stephan; Should not be insurmountable, but the benefits weren't
 dramatic.
 
 Francis: But we didn't do all the experiments because it was slow.
+
+Liling: What if we just add a feature somewhere and input the WN sense
+based on their sense distribution. Then when parsing upwards, rerank the
+list for each token according to their joint probability. This a
+suggestion for soft-sense labelling. E.g.
+
+the dog feeds the hippo
+
+p(dog) = \['dog1,0.2','dog2,0.3','dog3,0.5'\] p(the) = \['the1,1.0'\]
+p(feed) = \['feed1,0.3','feed2,0.7'\] p(hippo) = \['hippo1, 1.0'\]
+
+hippo: SENSE = \['hippo1, 1.0'\]
+
+the hippo: SENSE = \[ \['the1,1.0'\], \['hippo1, 1.0'\] \]
+
+feeds the hippo: a) calculate p(feed\|the hippo), let's say p(feed2\|the
+hippo) = 0.8, p(feed1\|the hippo) = 0.2 (for now, we use purely semantic
+joint probability constraints, possibly in the future the syntactic
+behavior can change this reranking calculation) b) rerank the original
+sense distribution and concat SENSE = \[ \['feed2,0.8','feed1,0.2'\],
+\['the1,1.0'\], \['hippo1, 1.0'\] \]
+
+the dog: SENSE = \[ \['the, 1.0\], \['dog3,0.5','dog2,0.3','dog1,0.2'\]
+\]
+
+the dog feeds the hippo: a) calculate p((feed\|the hippo <sup>the dog)
+and p ( the dog \| the hippo</sup> feed ), let's say
+
+(for now, let's assume we take simple prior probabilities and rerank
+based on the head of the mother node, and the NON-DTR\|...\|HEAD of the
+mother node. In the future, there should be some way to normalize
+without this assumption that p("the dog") doesn't change.
+
+(to be continued, shoooed out of the room)
