@@ -118,52 +118,54 @@ Contents
 
 # Proposed Sub-Group Activities
 
--   SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
+-   \[8\] SIG on Approaching 2012 \*SEM Shared Task with ERG/MRS (emily,
     jonathon, oe, liling, Rui, Zina, Ann, Woodley)
 
--   Discussion on CLIMB methodology/phenomena-analysis based
+-   \[8\] Discussion on CLIMB methodology/phenomena-analysis based
     organization of grammars \[thursday,long\] (antske, Tania, Emily,
     Petya, Kiril, Iliana, Sanghoun, Ned)
 
--   Discussion: Whether to try to reduce the complexity of the feature
-    structures that the Matrix and all grammars use (after Pollard and
-    Sag) (Lars, Antske, Tania, Emily, Petya, Sanghoun, dan)
+-   \[7\] Discussion: Whether to try to reduce the complexity of the
+    feature structures that the Matrix and all grammars use (after
+    Pollard and Sag) (Lars, Antske, Tania, Emily, Petya, Sanghoun, dan)
 
--   Discussion of user experiences with the [WeScience](WeScience)
+-   \[5\] Discussion of user experiences with the [WeScience](WeScience)
     treebank and [WikiWoods](WikiWoods) treecache (Aurelie, Ann,
     Angelina, Jonathon \[soliciting advice re. development of
     [WeSearch](WeSearch) Data Collection\], oe) \[short\]
 
--   SIG on conversion of grammar outputs into other formats (e.g.,
+-   \[5\] SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse, Emily, Sanghoun, oe, aurelie)
 
--   Discussion of grammar localisation issues (Petya, Kiril, Antske,
-    Tania, Emily, Francis, Ned) \[short\]
+-   \[7\] Discussion of grammar localisation issues (Petya, Kiril,
+    Antske, Tania, Emily, Francis, Ned) \[short\]
 
--   Discussion of approaches to comparing MRSs (Francis, Mike, Rui,
-    liling, Yi, Zina, Sanghoun, Ann, bec, oe, montse) \[short,medium\]
+-   \[11\] Discussion of approaches to comparing MRSs (Francis, Mike,
+    Rui, liling, Yi, Zina, Sanghoun, Ann, bec, oe, montse)
+    \[short,medium\]
 
--   Discussion about sharing teaching materials (Francis, liling (from a
-    student's POV), Emily, Tania, Sanghoun) \[short\]
+-   \[5\] Discussion about sharing teaching materials (Francis, liling
+    (from a student's POV), Emily, Tania, Sanghoun) \[short\]
 
--   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe) \[long\]
+-   \[12\] SIG: Robust generation from simpler MRS inputs (Dan, Mike,
+    Rui, Yi, Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe)
+    \[long\]
 
--   Discussion: shallow preprocessing to support deep processing
+-   \[8\] Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec,
     oe, montse) \[short\]
 
--   SIG: ACE parsing and generation (Woodley, Dan, Mike, Antske, Emily,
-    Yi, Tania, Sanghoun, Francis, bec, oe) \[medium\]
+-   \[11\] SIG: ACE parsing and generation (Woodley, Dan, Mike, Antske,
+    Emily, Yi, Tania, Sanghoun, Francis, bec, oe) \[medium\]
 
--   SIG: ICONS (Sanghoun, Emily, Tania, ann, woodley, francis)
+-   \[6\] SIG: ICONS (Sanghoun, Emily, Tania, ann, woodley, francis)
     \[medium\]
 
--   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
+-   \[7\] Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
+    Kiril, Francis, bec)
+
+-   \[7\] (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
     woodley, yi, jonathon, angelina, Francis) \[friday early afternoon\]
 
--   (Pretty) Small Group: Next Steps in Experimentation with ERG
+-   \[4\] (Pretty) Small Group: Next Steps in Experimentation with ERG
     (Super)Tagging (bec, oe, dan, angelina) \[friday afternoon\]
-
--   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
-    Kiril, Francis, bec)
