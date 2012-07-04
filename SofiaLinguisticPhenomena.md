@@ -8,9 +8,9 @@ summit.
 Emily: Progress on the Wambaya grammar phenomena: [A list of nearly 100
 phenomena](WambayaPhenomenaCatalogue) with IGT for nearly a third of
 them. Can people have a look to see what they think about level of
-granularity? Also, synergy between semantic catalogue of MRS endeavour
+granularity? Also, synergy between semantic catalogue of MRS endeavour.
 
-Mike: Surprise of criticism of "scattering". Not so much scattering but
+Mike: Surprise at criticism of "scattering". Not so much scattering but
 consolidating constraints of a phenomenon. Isn't this a good thing?
 
 Bec: Isn't there a maintenance problem of separating out constraints?
@@ -27,8 +27,9 @@ Francis: For lots of the constraints added to grammars they are over
 disparate parts of grammar and often to do with reducing ambiguity
 rather than specifically implementing specific phenomena.
 
-E: Which constraints have we not accounted for? What would people do
-with a list of phenomena indexed for relevant parts of the grammar.
+Emily: Once we've said something about the positive constraints, could
+ask which constraints have we not accounted for? What would people do
+with a list of phenomena indexed for relevant parts of the grammar?
 
 Liling: Generate new grammars.
 
@@ -63,7 +64,7 @@ be worth collating and assessing this.
 
 Anstke: These do organise by phenomana, but not to the same extent as
 the metagrammar approach. On the topic of several analyses touching the
-same types. In the German Grammar, when different analyses require the
+same types: In the German Grammar, when different analyses require the
 same constraint, all are explicitly stored (redundantly) for
 documentation purposes.
 
@@ -71,7 +72,7 @@ Ann: What about recording on the wiki natural language descriptions from
 grammar engineers of how phenomena are implemented?
 
 Emily: There is a bit of this from the grammar engineering course. But
-only for small grammars.
+only for relatively simple phenomena.
 
 Woodley: What about using prose from version control logs?
 
@@ -80,7 +81,7 @@ Bec: Reliability of this depends on the grammar.
 Yi: Students keeping a log of this sort of thing. Students get to choose
 between grammar writing and documentation.
 
-Anstke: Documentation is hard.
+Anstke: Documentation (esp of someone else's large grammar) is hard.
 
 Francis: Documentation not as fun as writing and could result in
 burn-out.
@@ -94,7 +95,7 @@ Bec + Anstke: Yes, we want to record this information too.
 Dan: But how do we know which phenomena they belong to?
 
 Emily: Get the grammars to do this for us. Parse to/generate from
-successive MRSs, progrssively relaxing constraints and seeing what
+successive MRSs, interatively relaxing constraints and seeing what
 breaks.
 
 Ann: The combinatorics of this are problematic. Need to do it in the
@@ -166,3 +167,6 @@ constraints approach.
 
 Dan: Strongly think that this is an order of magnitude off being
 feasible.
+
+Emily: In general, the fact that it's hard to define phenomena etc also
+shouldn't keep us from pragmatically starting to do something.
