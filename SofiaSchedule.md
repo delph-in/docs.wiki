@@ -156,13 +156,13 @@ Contents
 -   SIG: ACE parsing and generation (Woodley, Dan, Mike, Antske, Emily,
     Yi, Tania, Sanghoun, Francis, bec, oe) \[medium\]
 
--   SIG: ICONS (Sanghoun, Emily, Tania)
+-   SIG: ICONS (Sanghoun, Emily, Tania, ann, woodley) \[medium\]
 
 -   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
-    woodley, yi, jonathon, angelina, Francis)
+    woodley, yi, jonathon, angelina, Francis) \[friday early afternoon\]
 
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
-    (Super)Tagging (oe, bec, angelina)
+    (Super)Tagging (bec, oe, dan, angelina) \[friday afternoon\]
 
 -   (Very) Small Group: Forest-Based Treebanking (Woodley, dan, oe, Yi,
     Kiril, Francis, bec)
