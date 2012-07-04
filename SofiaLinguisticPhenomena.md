@@ -3,7 +3,7 @@ the discussion which summarise the
 [discussion](SuquamishGrammarIndexing) from the previous summit on this
 topic.
 
-==Discussion==
+## Discussion
 
 Emily: Progress on the Wambaya grammar phenomena: A list of nearly 100
 examples with IGT for nearly a third of them. Can people have a look to
