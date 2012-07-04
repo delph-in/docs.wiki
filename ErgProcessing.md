@@ -7,7 +7,7 @@ maintain it over time. Seeing that it will be important for the
 information provided here to be accurate and up-to-date, please be both
 pedantic and careful in making (non-trivial) revisions.
 
-# Parsing
+# Installation
 
 To parse running text using the ERG, a number of tools are required.
 Probably the most straightforward way of installing a full DELPH-IN
@@ -21,6 +21,8 @@ downloading the full tree can take between ten minutes and a couple of
 hours):
 
       svn co http://svn.emmtee.net/trunk logon
+
+# Parsing
 
 For the full functionality of the LOGON tree, there is a certain amount
 of first-time configuration, documented as Step (1) on the
