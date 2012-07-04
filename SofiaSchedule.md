@@ -91,14 +91,14 @@
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
     organization of grammars (antske, Tania, Emily, Petya, Kiril,
-    Iliana, Sanghoun)
+    Iliana, Sanghoun, Ned)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon\[soliciting
     advice re. development of [WeSearch](WeSearch) Data Collection\])
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
-    Tania, Emily, Francis)
+    Tania, Emily, Francis, Ned)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse, Emily, Sanghoun)
