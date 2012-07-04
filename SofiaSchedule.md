@@ -125,6 +125,10 @@ Contents
     organization of grammars \[thursday\] (antske, Tania, Emily, Petya,
     Kiril, Iliana, Sanghoun, Ned)
 
+-   Discussion: Whether to try to reduce the complexity of the feature
+    structures that the Matrix and all grammars use (after Pollard and
+    Sag) (Lars, Antske, Tania, Emily, Petya, Sanghoun)
+
 -   Discussion of user experiences with the [WeScience](WeScience)
     treebank and [WikiWoods](WikiWoods) treecache (Aurelie, Ann,
     Angelina, Jonathon \[soliciting advice re. development of
@@ -150,10 +154,6 @@ Contents
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
     Tania, Sanghoun, Francis, bec, oe)
-
--   Discussion: Whether to try to reduce the complexity of the feature
-    structures that the Matrix and all grammars use (after Pollard and
-    Sag) (Lars, Antske, Tania, Emily, Petya, Sanghoun)
 
 -   SIG: ICONS (Sanghoun, Emily, Tania)
 
