@@ -151,8 +151,8 @@ implementations.
 Dan: What about removing an obvious (in hindsight) mistake? How to
 document this?
 
-Stephan: Another dimension of documentation is changes made for
-different types of optimisation.
+oe: Another dimension of documentation is changes made for different
+types of optimisation.
 
 Anstke: Can these be separated out from changes implementing phenomena?
 
