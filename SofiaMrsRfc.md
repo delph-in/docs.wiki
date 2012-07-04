@@ -97,24 +97,23 @@ together.
 Woodley: What about single quote preds? Exist in at least recent copies
 of matrix.tdl.
 
-Oe: You are looking at TDL syntax, I believe. Strings in MRSs can be not
-quoted or double quoted. Not sure we ever had single open quote in
-simple MRS.
+Oe: Strings in MRSs can be not quoted or double quoted. Not sure we ever
+had single open quote in simple MRS.
 
 Dan: Example?
 
 Woodley: 'null\_coord\_rel
 
-Oe: That's a question about tdl strictly speaking. Should be the same as
+Oe: That's a question about TDL strictly speaking. Should be the same as
 double quotes.
 
 Ann: Tried to get rid of the single quote syntax because it was
 confusing (suggesting different name spaces where there aren't any). Was
-there in tdl from PAGE as a way of avoiding too much typing. Single
+there in TDL from PAGE as a way of avoiding too much typing. Single
 quote stuff is up-cased, double quotes preserve case. Got rid of it in
 the ERG.
 
-Oe: Recommend to all tdl authors, avoid single quote string
+Oe: Recommend to all TDL authors, avoid single quote string
 representation.
 
 Dan: Why not make it part of the software. Put a warning message when
@@ -153,8 +152,8 @@ Ann: Um, probably.
 
 Mike: I just look at them as a graph and don't check variable names.
 
-Oe: Current MRS subsumption testing that the generator uses doesn't read
-anything into the order the bag or the names of the variables.
+Oe: Current MRS compatibility testing that the generator uses doesn't
+read anything into the order the bag or the names of the variables.
 
 Yi: Same with C++ MRS library.
 
@@ -214,35 +213,35 @@ to talk about as additions to the logical form. I would tend to want to
 the LF with some extra equalities to represent the ICONS.
 
 Oe: If we're going to update and make type distinctions on variables
-more explicit, there's the difficult case of p-type variables ---
-underspecification between h and i (non-event). That could pose
+more explicit, there's the difficult case of *p* type variables ---
+underspecification between *h* and *i* (non-event). That could pose
 challenges.
 
 Ann: What did we agree at Hankø?
 
 Oe: Can be part of the description of an MRS but not an MRS.
 
-Ann: Do we end up with ps in the output? What we're talking about here
+Ann: Do we end up with *p*s in the output? What we're talking about here
 is the output format --- output of conversion format from what the
-grammar thinks of as an MRS, and what the MRS is. Do we see p there?
+grammar thinks of as an MRS, and what the MRS is. Do we see *p* there?
 
-Bec: We do see u, could it be p?
+Bec: We do see *u*, could it be *p*?
 
-Oe: Possible that an infinitival phrase has its ARG1 as p?
+Oe: Possible that an infinitival phrase has its ARG1 as *p*?
 
-Dan: Maybe. We see a lot of these ps in the SEM-I, where we only say
+Dan: Maybe. We see a lot of these *p*s in the SEM-I, where we only say
 what we know.
 
 Bec: So if it's unrealized?
 
 Dan: If it's unrealized, it's not a handle, can't have unfilled holes.
-In the non-act of not filling it, you've resolved it to x. Not sure it
-makes sense to have p in the interchange format.
+In the non-act of not filling it, you've resolved it to *x*. Not sure it
+makes sense to have *p* in the interchange format.
 
 Francis: What about cases where we're checking for subsumption. Would we
 have a non-fully specified MRS? E.g., as the output of a transfer rule?
 
 Ann: yes.
 
-Oe: Formally, in an MRS and handle and a non-handle can never be in the
+Oe: Formally, in an MRS a handle and a non-handle can never be in the
 same position.
