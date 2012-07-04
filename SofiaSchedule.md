@@ -122,8 +122,8 @@ Contents
     jonathon, oe, liling, Rui, Zina, Ann, Woodley)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
-    organization of grammars (antske, Tania, Emily, Petya, Kiril,
-    Iliana, Sanghoun, Ned)
+    organization of grammars \[thursday\] (antske, Tania, Emily, Petya,
+    Kiril, Iliana, Sanghoun, Ned)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
     [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon
