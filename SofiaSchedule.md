@@ -158,7 +158,7 @@ Contents
 -   SIG: ICONS (Sanghoun, Emily, Tania)
 
 -   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
-    woodley, yi, jonathon, angelina)
+    woodley, yi, jonathon, angelina, Francis)
 
 -   (Pretty) Small Group: Next Steps in Experimentation with ERG
     (Super)Tagging (oe, bec, angelina)
