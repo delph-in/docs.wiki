@@ -147,7 +147,7 @@ Contents
     student's POV), Emily, Tania, Sanghoun) \[short\]
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe)
+    Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe) \[long\]
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec)
