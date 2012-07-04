@@ -71,7 +71,7 @@ Contents
 | **16:00-18:00**    | *Session 4*                                                                                                                                                                                                                      |
 | 16:00-16:30        | [Distributional semantics meets MRS](http://www.delph-in.net/2012/ann.pdf) (lexicalised compositionality) (Ann, Aurelie)                                                                                                         |
 | 16:30-16:55        | ['Deeper' distributional semantics](http://www.delph-in.net/2012/aurelie.pdf) from [WikiWoods](WikiWoods) (Aurelie, Ann)                                                                                                         |
-| 16:55-17:00        | Intro to SIG on using Wikiwoods (Aurelie)                                                                                                                                                                                        |
+| 16:55-17:00        | Intro to SIG on using [WikiWoods](WikiWoods) (Aurelie)                                                                                                                                                                           |
 | 17:00-17:30        | [Going hybrid with time](http://www.delph-in.net/2012/francisco.pdf) (Francisco)                                                                                                                                                 |
 | 17:30-18:00        | Discussion                                                                                                                                                                                                                       |
 | 19:00              | Official Dinner at restaurant "Izbata"                                                                                                                                                                                           |
@@ -82,7 +82,7 @@ Contents
 |----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Wednesday July 4** | HALL 1 and HALL 2                                                                                                                                        |
 | **9:30-11:00**       | *Session 1*                                                                                                                                              |
-| 9:30-10:00           | Using the ERG and DELPH-IN tools for online education (Dan)                                                                                              |
+| 9:30-10:00           | [Using the ERG and DELPH-IN tools for online education](http://www.delph-in.net/2012/epgy.pdf) (Dan)                                                     |
 | 10.00-10.15          | A mini-demo of grammar induction from annotated text+grammar in the background (Lars)                                                                    |
 | 10:15-10:45          | Demo: gDelta: A missing link in the grammar engineering toolchain (a tool for getting improved feedback on the impact of changes made to grammars) (Ned) |
 | 10:45-11:00          | Discussion                                                                                                                                               |
