@@ -112,16 +112,16 @@ Contents
 
 ## Friday
 
-|                   |                                                                 |               |
-|-------------------|-----------------------------------------------------------------|---------------|
-| **Friday July 6** | Hall 1                                                          | Hall 2        |
-| **09:30-11:00**   | \*SEM                                                           | preprocessing |
-| **11:00-11:30**   | Coffee Break                                                    |               |
-| **11:30-13:00**   | [WeScience](WeScience)                                          | teaching      |
-| 13:00-14:00       | Lunch at University Restaurant                                  |               |
-| 14.00-15:30       | *SIGs*: parallel sessions; schedule to be decided at the Summit |               |
-| 15:30-16:00       | Coffee Break                                                    |               |
-| 16.00-17:30       | *SIGs*: parallel sessions; schedule to be decided at the Summit |               |
+|                   |                                                                 |                         |
+|-------------------|-----------------------------------------------------------------|-------------------------|
+| **Friday July 6** | Hall 1                                                          | Hall 2                  |
+| **09:30-11:00**   | \*SEM                                                           | preprocessing           |
+| **11:00-11:30**   | Coffee Break                                                    |                         |
+| **11:30-13:00**   | [WeScience](WeScience)                                          | teaching                |
+| 13:00-14:00       | Lunch at University Restaurant                                  |                         |
+| 14.00-15:30       | Reduce Complexity (Lars)                                        | Output Formats (Montse) |
+| 15:30-16:00       | Coffee Break                                                    |                         |
+| 16.00-17:30       | *SIGs*: parallel sessions; schedule to be decided at the Summit |                         |
 
 # Proposed Sub-Group Activities
 
