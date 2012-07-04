@@ -1,7 +1,7 @@
 In attendance: Petya, Kiril, Anstke, Rui, Ned, Iliana, Angelina (Who am
 I missing?). Scribing: Ned
 
-== Introduction from Petya ==
+## Introduction from Petya
 
 (Slides to come)
 
