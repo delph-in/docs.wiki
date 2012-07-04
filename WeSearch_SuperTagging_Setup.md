@@ -6,7 +6,7 @@ Supertagging in this manner requires chartmapping.
 
 I have code that will extract lexical types (and optionally inflectional
 rules) from a derivation tree in a profile, and align these tags with
-the input lexical items (ie post-REPP). This depends on having a
+the external tokens (ie post-REPP). This depends on having a
 grammar/profile with the p-input relation containing the input tokens,
 and the token feature structures in the derivation tree. This code
 requires a grammar file and a profile, and produces output that can be
