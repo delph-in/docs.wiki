@@ -37,6 +37,3 @@ parentheses).
 
 -   Support for outputing \[incr tsdb()\] profiles, perhaps for a given
     relations file (???; requested by [MichaelGoodman](MichaelGoodman))
-
--   Possibly a screenshot kinda tutorial to install, run/start, example
-    with ERG/Simple English (???; requested by liling)
