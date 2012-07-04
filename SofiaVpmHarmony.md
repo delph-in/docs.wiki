@@ -10,17 +10,17 @@ to map between SRG and ERG MRSs. They're pretty close. But inevitably
 places where the two languages headed us in different directions.
 
 Issue of variable properties. In the ERG and at least a few other
-grammars, there's a \[name\].vpm file that makes explicit assumptions
-about paths to certain variables and map to an external format without
-paths -- flat representation. But we haven't come to agreement about
-what the names of those attributes and values can be. Even if we agreed
-on the attribute names, the values will be different across languages.
-My preference would be to sit down with the existing grammar writers and
-maybe one or two semanticists. Then build up a superset of possible
-values and agree on names for everything --- document to point people
-two. E.g., for number, will find 1, 2, 3 and not 1st, 2nd, 3rd. Agree on
-a conventional set of names. Grammar writers will then build a vpm file
-to sustain that mapping.
+grammars, there's a \[name\].vpm (aka *variable property mapping*) file
+that makes explicit assumptions about paths to certain variables and map
+to an external format without paths -- flat representation. But we
+haven't come to agreement about what the names of those attributes and
+values can be. Even if we agreed on the attribute names, the values will
+be different across languages. My preference would be to sit down with
+the existing grammar writers and maybe one or two semanticists. Then
+build up a superset of possible values and agree on names for everything
+--- document to point people two. E.g., for number, will find 1, 2, 3
+and not 1st, 2nd, 3rd. Agree on a conventional set of names. Grammar
+writers will then build a vpm file to sustain that mapping.
 
 Went down that road somewhat for the ERG and Helge's grammar. Woodley
 has recently pointed out inadequacies in the current ERG. Maybe have a
@@ -48,13 +48,14 @@ all or nothing.
 Emily: VPM allows for this bleaching, as well as putting in default
 values on the way in.
 
-Oe: Shows [RmrsVpm](RmrsVpm) page. Even if we can't agree on the upper
-semi, should consider making use of this machinery to only expose what
-we'd like to be visible in the external interface, and maybe also
+Oe: Shows [RmrsVpm](RmrsVpm) page. Even if we can't agree on the 'upper'
+SEM-I (i.e. cross-linguistically valid statements about semantic
+interfaces), should consider making use of this machinery to only expose
+what we'd like to be visible in the external interface, and maybe also
 simplifying names (and paths). Example of PNG.PN &lt;&gt; PERS NUM on
 the page. pernum analysis makes sense English-internally, but it was
-agreed at a Cambridge meeting that this doesn't make sense in the
-external MRS universe.
+agreed at a Cambridge meeting some years back that pulling apart person
+and number is preferable in the external MRS universe.
 
 Ann: You want that hierarchy in the grammar because of the compositional
 properties, but those compositional properties are irrelevant for the
@@ -84,16 +85,16 @@ event time and one between reference time and speech time (Reichenbach).
 Switched to variable properties as a more compact way of representing
 tense constraints, but not necessarily the right thing to do.
 
-Ann: Has anybody ever written down what things like "past" means in this
-vpm? Maybe past is obvious, but... in terms of Reichbenbachian theory or
-other theory or even just descriptively. Worried that it looks like
-we're getting similarity across languages, but crosslinguistically
+Ann: Has anybody ever written down what things like "past" mean in the
+SEM-I? Maybe past is obvious, but... in terms of Reichbenbachian theory
+or other theory or even just descriptively. Worried that it looks like
+we're getting similarity across languages, but cross-linguistically
 present, perfect etc. used differently even between English and German.
 
-Oe: In LOGON we agreed that we were just exposing morphosyntactic
-information and not really semantics. Convenient that it was in the
-variables (and thus more out of the way). Differences came up even in
-noen pair.
+Oe: In LOGON we agreed that (most) variable properties merely expose
+morphosyntactic information and not really semantics. Convenient that it
+was in the variables (and thus more out of the way). Differences came up
+even in Norwegian-English pair.
 
 Ann: Need to document what they mean in a language. If you were going to
 do it in some temporal logic would need to map to a different
