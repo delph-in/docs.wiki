@@ -15,24 +15,24 @@ relative to the configuration file's location.
 
 Paths to other files:
 
-|                           |                                                                         |
-|---------------------------|-------------------------------------------------------------------------|
-| version                   | path to a text file containing the grammar version within double quotes |
-| grammar-top               | path to a TDL file that includes the rest of the grammar                |
-| preprocessor              | path to a .rpp file defining the REPP                                   |
-| preprocessor-modules      | list of *unquoted* paths to REPP modules to enable                      |
-| maxent-model              | path to a .mem file for ranking                                         |
-| variable-property-mapping | path to the VPM definition                                              |
-| parse-node-labels         | path to a TDL file defining parse node labels (unused)                  |
-| generation-ignore-signs   | path to a file listing rule and lexeme names to disable for generation  |
-| generation-ignore-lexemes | path to a file listing more lexeme names to disable for generation      |
-| generation-ignore-rules   | path to a file listing more rule names to disable for generation        |
-| generation-trigger-rules  | path to a TDL file defining trigger rules for generation                |
-| idiom-rules               | path to a TDL file defining idiom-checking rules for parsing            |
-| quickcheck-code           | path to a text file defining the quickcheck skeleton                    |
-| quickcheck-instance       | name of an instance containing a PET-style quickcheck skeleton          |
-| semantic-interface        | path to a .smi file defining the SEMI                                   |
-| irregular-forms           | list of *unquoted* paths to irregular form tables                       |
+|                           |                                                                               |
+|---------------------------|-------------------------------------------------------------------------------|
+| version                   | path to a text file containing the grammar version within double quotes       |
+| grammar-top               | path to a TDL file that includes the rest of the grammar                      |
+| preprocessor              | path to a .rpp file defining the REPP                                         |
+| preprocessor-modules      | list of *unquoted* paths to REPP modules to enable                            |
+| maxent-model              | path to a .mem file for ranking                                               |
+| variable-property-mapping | path to the VPM definition                                                    |
+| parse-node-labels         | path to a TDL file defining parse node labels (unused)                        |
+| generation-ignore-signs   | path to a file listing rule and lexeme names to disable for generation        |
+| generation-ignore-lexemes | path to a file listing more lexeme names to disable for generation            |
+| generation-ignore-rules   | path to a file listing more rule names to disable for generation              |
+| generation-trigger-rules  | path to a TDL file defining trigger rules for generation                      |
+| idiom-rules               | path to a TDL file defining idiom-checking rules for parsing                  |
+| quickcheck-code           | path to a text file defining the quickcheck skeleton                          |
+| quickcheck-instance       | name of an instance containing a PET-style quickcheck skeleton (not a string) |
+| semantic-interface        | path to a .smi file defining the SEMI                                         |
+| irregular-forms           | list of *unquoted* paths to irregular form tables                             |
 
 Types
 
