@@ -94,29 +94,30 @@
     Iliana, Sanghoun, Ned)
 
 -   Discussion of user experiences with [WikiWoods](WikiWoods) and
-    [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon\[soliciting
-    advice re. development of [WeSearch](WeSearch) Data Collection\])
+    [WeScience](WeScience) (Aurelie, Ann, Angelina, Jonathon
+    \[soliciting advice re. development of [WeSearch](WeSearch) Data
+    Collection\], oe)
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
     Tania, Emily, Francis, Ned)
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
-    Malt-TAB) (Montse, Emily, Sanghoun)
+    Malt-TAB) (Montse, Emily, Sanghoun, oe)
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
-    liling, Yi, Zina, Sanghoun, Ann, bec)
+    liling, Yi, Zina, Sanghoun, Ann, bec, oe)
 
--   Discussion about sharing teaching materials (Francis, liling(from a
+-   Discussion about sharing teaching materials (Francis, liling (from a
     student's POV), Emily, Tania, Sanghoun)
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
-    Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec)
+    Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe)
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec)
 
 -   SIG: ACE parsing and generation (Woodley, Mike, Antske, Emily, Yi,
-    Tania, Sanghoun, Francis, bec)
+    Tania, Sanghoun, Francis, bec, oe)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
