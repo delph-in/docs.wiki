@@ -79,7 +79,7 @@ also about 10x bigger when writing it out; that's my main reservation.
 (And less human-readable.) Simple MRS format has an attractive balance
 of parsability and readability. Have to resign ourselves to overlaying
 any concrete syntax with conventions of interpretation. Not sure there's
-a way of saying these strings are not case sensitive.
+a way of saying these strings are not case sensitive in XML?
 
 Ann: No, that's true. CDATA is for when you don't want to enumerate all
 those possible values. Do separate gpred and real pred.
@@ -87,14 +87,19 @@ those possible values. Do separate gpred and real pred.
 Bec: Is that another one we need to agree on?
 
 Oe: In the simple MRS the preds are not decomposed as they are in the
-XML, there is conventions. All written down in various places in the
-wiki, need to gather together.
+XML, there are conventions: predicates starting with an initial
+underscore are 'real' predicates, where there are strict rules for the
+use of additional underscores; other predicates (first character is not
+an underscore) are free-format 'grammar' predicates. The conventions are
+probably written down in various places in the wiki, need to gather
+together.
 
 Woodley: What about single quote preds? Exist in at least recent copies
 of matrix.tdl.
 
-Oe: Strings can be not quoted or double quoted. Not sure we ever had
-single open quote in simple MRS.
+Oe: You are looking at TDL syntax, I believe. Strings in MRSs can be not
+quoted or double quoted. Not sure we ever had single open quote in
+simple MRS.
 
 Dan: Example?
 
