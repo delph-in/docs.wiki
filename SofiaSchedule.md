@@ -96,9 +96,9 @@ Contents
 |                 |                             |                      |
 |-----------------|-----------------------------|----------------------|
 |                 | **Hall 1**                  | **Hall 2**           |
-| **14:00-15:30** | ICONS                       | Grammar Localization |
-| 15:30-16:00     | Coffee Break                |                      |
-| **16:00-18:00** | Parsing & Generation in ACE |                      |
+| **14:15-16:00** | ICONS                       | Grammar Localization |
+| 16:00-16:30     | Coffee Break                |                      |
+| **16:30-18:00** | Parsing & Generation in ACE |                      |
 
 ## Thursday
 
