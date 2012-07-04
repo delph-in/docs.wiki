@@ -122,8 +122,8 @@ Contents
     jonathon, oe, liling, Rui, Zina, Ann, Woodley)
 
 -   Discussion on CLIMB methodology/phenomena-analysis based
-    organization of grammars \[thursday\] (antske, Tania, Emily, Petya,
-    Kiril, Iliana, Sanghoun, Ned)
+    organization of grammars \[thursday,long\] (antske, Tania, Emily,
+    Petya, Kiril, Iliana, Sanghoun, Ned)
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
@@ -132,13 +132,13 @@ Contents
 -   Discussion of user experiences with the [WeScience](WeScience)
     treebank and [WikiWoods](WikiWoods) treecache (Aurelie, Ann,
     Angelina, Jonathon \[soliciting advice re. development of
-    [WeSearch](WeSearch) Data Collection\], oe)
-
--   Discussion of grammar localisation issues (Petya, Kiril, Antske,
-    Tania, Emily, Francis, Ned)
+    [WeSearch](WeSearch) Data Collection\], oe) \[short\]
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
     Malt-TAB) (Montse, Emily, Sanghoun, oe)
+
+-   Discussion of grammar localisation issues (Petya, Kiril, Antske,
+    Tania, Emily, Francis, Ned) \[short\]
 
 -   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
     liling, Yi, Zina, Sanghoun, Ann, bec, oe)
