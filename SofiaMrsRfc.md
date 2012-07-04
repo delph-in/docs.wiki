@@ -16,11 +16,10 @@ Conceptual parts of an MRS, and then proposed serialization formats.
 
 Discussion
 
-Ann: I want to make a historical point that on
-[DeepThought](/DeepThought) we made the decision that the xml format
-would be the standard specification. So there is a specification of what
-an MRS, RMRS, DMRS is in formal xml. In some sense that's what I'm
-working from. Dunno about the rest of you.
+Ann: I want to make a historical point that for DeepThought we made the
+decision that the xml format would be the standard specification. So
+there is a specification of what an MRS, RMRS, DMRS is in formal xml. In
+some sense that's what I'm working from. Dunno about the rest of you.
 
 Mike: Displays DTD lingo/lkb/src/mrs/mrs.dtd. Should we base the others
 off of this?
@@ -50,9 +49,11 @@ of the predicate name in the xml.
 
 oe: I'll take ownership of that. As was suggested yesterday, I may have
 memory issues. We have at times said there are two exchange formats that
-we care about for MRSs: xml, and simple MRS. LOGON/\[incr tsdb()\] is
-big on the simple mrs format. I'm more prepared to put effort there. Ann
-is more prepared to put effort into the xml format.
+we care about for MRSs: XML (aka MRX) and simple MRS. LOGON and \[incr
+tsdb()\] are big on the simple MRS format, because it balances human
+readability, computer parsability, and size. I'm more prepared to put
+effort there. Ann is more prepared to put effort into the XML format, I
+believe. So all is good.
 
 Ann: I don't have any problems supporting the simple format, understand
 why it's there. It works in the LKB. From my perspective, questions
