@@ -5,10 +5,10 @@ summit.
 
 ## Discussion
 
-Emily: Progress on the Wambaya grammar phenomena: A list of nearly 100
-examples with IGT for nearly a third of them. Can people have a look to
-see what they think about level of granularity? Also, synergy between
-semantic catalogue of MRS endeavour
+Emily: Progress on the Wambaya grammar phenomena: [A list of nearly 100
+examples](WambayaPhenomenaCatalogue) with IGT for nearly a third of
+them. Can people have a look to see what they think about level of
+granularity? Also, synergy between semantic catalogue of MRS endeavour
 
 Mike: Surprise of criticism of "scattering". Not so much scattering but
 consolidating constraints of a phenomenon. Isn't this a good thing?
