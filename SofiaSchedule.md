@@ -127,7 +127,7 @@ Contents
 
 -   Discussion: Whether to try to reduce the complexity of the feature
     structures that the Matrix and all grammars use (after Pollard and
-    Sag) (Lars, Antske, Tania, Emily, Petya, Sanghoun)
+    Sag) (Lars, Antske, Tania, Emily, Petya, Sanghoun, dan)
 
 -   Discussion of user experiences with the [WeScience](WeScience)
     treebank and [WikiWoods](WikiWoods) treecache (Aurelie, Ann,
@@ -135,7 +135,7 @@ Contents
     [WeSearch](WeSearch) Data Collection\], oe) \[short\]
 
 -   SIG on conversion of grammar outputs into other formats (e.g.,
-    Malt-TAB) (Montse, Emily, Sanghoun, oe)
+    Malt-TAB) (Montse, Emily, Sanghoun, oe, aurelie)
 
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
     Tania, Emily, Francis, Ned) \[short\]
@@ -156,7 +156,8 @@ Contents
 -   SIG: ACE parsing and generation (Woodley, Dan, Mike, Antske, Emily,
     Yi, Tania, Sanghoun, Francis, bec, oe) \[medium\]
 
--   SIG: ICONS (Sanghoun, Emily, Tania, ann, woodley) \[medium\]
+-   SIG: ICONS (Sanghoun, Emily, Tania, ann, woodley, francis)
+    \[medium\]
 
 -   (Very) Small Group: Fine Points of ERG Tokenization (oe, bec,
     woodley, yi, jonathon, angelina, Francis) \[friday early afternoon\]
