@@ -23,10 +23,11 @@ hours):
       svn co http://svn.emmtee.net/trunk logon
 
 In case you do not have access to a suitable Linux installation, are
-critically short of disk space, or lack the network bandwidth to
+critically short on disk space, or lack the network bandwidth to
 download multiple gigabytes—please consider the web-accessible [on-line
-demonstration](http://erg.delph-in.net/), but note that comparatively
-tight limits are imposed on time and memory usage in this interface.
+demonstration](http://erg.delph-in.net/); note, however, that
+comparatively tight limits are imposed on time and memory usage in this
+interface.
 
 # Parsing
 
