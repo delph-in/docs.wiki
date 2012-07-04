@@ -37,3 +37,7 @@ parentheses).
 
 -   Support for outputing \[incr tsdb()\] profiles, perhaps for a given
     relations file (???; requested by [MichaelGoodman](MichaelGoodman))
+
+-   Timeouts for parsing/generation (???; requested by
+    [DanFlickinger](DanFlickinger), added by
+    [MichaelGoodman](MichaelGoodman))
