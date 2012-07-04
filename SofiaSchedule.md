@@ -93,12 +93,12 @@ Contents
 | 12:30-13:00          | Introduction of SIGs - organisation of SIGs                                                                                                              |
 | 13:00-14:00          | Lunch at University Restaurant                                                                                                                           |
 
-|                 |                             |                      |
-|-----------------|-----------------------------|----------------------|
-|                 | **Hall 1**                  | **Hall 2**           |
-| **14:15-16:00** | ICONS                       | Grammar Localization |
-| 16:00-16:30     | Coffee Break                |                      |
-| **16:30-18:00** | Parsing & Generation in ACE |                      |
+|                 |                                   |                      |
+|-----------------|-----------------------------------|----------------------|
+|                 | **Hall 1**                        | **Hall 2**           |
+| **14:15-16:00** | [ICONS](SofiaIconsImplementation) | Grammar Localization |
+| 16:00-16:30     | Coffee Break                      |                      |
+| **16:30-18:00** | Parsing & Generation in ACE       |                      |
 
 ## Thursday
 
