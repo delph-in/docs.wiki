@@ -140,11 +140,11 @@ Contents
 -   Discussion of grammar localisation issues (Petya, Kiril, Antske,
     Tania, Emily, Francis, Ned) \[short\]
 
--   Discussion of approaches to comparing MRS (Francis, Mike, Rui,
-    liling, Yi, Zina, Sanghoun, Ann, bec, oe)
+-   Discussion of approaches to comparing MRSs (Francis, Mike, Rui,
+    liling, Yi, Zina, Sanghoun, Ann, bec, oe) \[short,medium\]
 
 -   Discussion about sharing teaching materials (Francis, liling (from a
-    student's POV), Emily, Tania, Sanghoun)
+    student's POV), Emily, Tania, Sanghoun) \[short\]
 
 -   SIG: Robust generation from simpler MRS inputs (Dan, Mike, Rui, Yi,
     Kiril, Tania, Sanghoun, Ann, Francis, Woodley, bec, oe)
