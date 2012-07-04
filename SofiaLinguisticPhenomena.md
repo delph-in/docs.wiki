@@ -16,7 +16,9 @@ consolidating constraints of a phenomenon. Isn't this a good thing?
 Bec: Isn't there a maintenance problem of separating out constraints?
 
 Anstke: Using customisation means you can have both. If people don't
-want to write python to do generation, they can (...?) People can go on
+want to write python to do generation, they can simply write tdl in
+phenomena related files. Code from the customisation system can merge
+types and create standard structures of the grammar. People can go on
 doing their grammar engineering as before (but only works well for new
 grammars).
 
