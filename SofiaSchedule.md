@@ -141,7 +141,7 @@ Contents
     Tania, Emily, Francis, Ned) \[short\]
 
 -   Discussion of approaches to comparing MRSs (Francis, Mike, Rui,
-    liling, Yi, Zina, Sanghoun, Ann, bec, oe) \[short,medium\]
+    liling, Yi, Zina, Sanghoun, Ann, bec, oe, montse) \[short,medium\]
 
 -   Discussion about sharing teaching materials (Francis, liling (from a
     student's POV), Emily, Tania, Sanghoun) \[short\]
@@ -151,7 +151,7 @@ Contents
 
 -   Discussion: shallow preprocessing to support deep processing
     (exploiting existing tools) (Kiril, Tania, Zina, Petya, Iliana, bec,
-    oe) \[short\]
+    oe, montse) \[short\]
 
 -   SIG: ACE parsing and generation (Woodley, Dan, Mike, Antske, Emily,
     Yi, Tania, Sanghoun, Francis, bec, oe) \[medium\]
