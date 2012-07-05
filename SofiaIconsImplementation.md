@@ -182,7 +182,7 @@ there may be an efficient way to do this.
 
 Dan fantasizes about the padded cell where grammar engineers don't have
 to worry about efficiency. oe briefly fantasizes about moving all
-variable quality into ICONS. Ann tops that by suggesting she'd like to
+variable equality into ICONS. Ann tops that by suggesting she'd like to
 move semantic composition out of the feature structures.
 
 Objections:
