@@ -105,7 +105,7 @@ Contents
 |                     |                                                |                                   |
 |---------------------|------------------------------------------------|-----------------------------------|
 | **Thursday July 5** | **Mirror Hall**                                | **Hall 2**                        |
-| **09:00-10:00**     | MRS Comparison (Francis)                       |                                   |
+| **09:00-10:00**     | [MRS Comparison](/MRS%20Comparison) (Francis)  |                                   |
 | 10:00-10:30         | Coffee Break                                   |                                   |
 | **10:30-12:00**     | CLIMB (Antske) & Reduce Complexity (Lars)      | full-forest treebanking (Woodley) |
 | 12:00               | *Excursion to Rila Monastery* (Lunch in boxes) |                                   |
