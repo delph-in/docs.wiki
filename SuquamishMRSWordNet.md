@@ -404,18 +404,43 @@ feeds the hippo: a) calculate p(feed\|the hippo), let's say p(feed2\|the
 hippo) = 0.8, p(feed1\|the hippo) = 0.2 (for now, we use purely semantic
 joint probability constraints, possibly in the future the syntactic
 behavior can change this reranking calculation) b) rerank the original
-sense distribution and concat SENSE = \[ \['feed2,0.8','feed1,0.2'\],
-\['the1,1.0'\], \['hippo1, 1.0'\] \]
+sense distribution and concat for feed the hippo: SENSE = \[
+\['feed2,0.8','feed1,0.2'\], \['the1,1.0'\], \['hippo1, 1.0'\] \]
 
 the dog: SENSE = \[ \['the, 1.0\], \['dog3,0.5','dog2,0.3','dog1,0.2'\]
 \]
 
-the dog feeds the hippo: a) calculate p((feed\|the hippo <sup>the dog)
-and p ( the dog \| the hippo</sup> feed ), let's say
+the dog feeds the hippo: a) calculate p(feed\|the hippo U the dog),
+let's say p(feed1 \| the dog) = 0.3 , p(feed2 \| the dog) = 0.7 , so
+p(feed 1 \| the hippo U the dog) = \[0.3 + p(feed1\|the hippo)\] / 2=
+(0.3 + 0.2) / 2 = 0.25 p(feed 2 \| the hippo U the dog) = \[0.7 +
+p(feed2\|the hippo)\] / 2= (0.7 + 0.8) / 2 = 0.75
+
+b\) rerank the senses for "feed the hippo" (coincidentally, the order
+remains unchanged, just probability changes to feed) SENSE = \[
+\['feed2,0.75','feed1,0.25'\], \['the1,1.0'\], \['hippo1, 1.0'\] \]
+
+c\) calculate p(the dog \| feed ), let's say p (the dog1 \| feed) = 0.6
+p (the dog2 \| feed) = 0.3 p (the dog3 \| feed) = 0.1
+
+d\) reweight for p(dog1), p(dog2), p(dog3) p(dog1) = (0.6 + old\_p(dog1)
+/ 2 = (0.6 + 0.2) / 2 = 0.4 p(dog2) = (0.3 + old\_p(dog2) / 2 = (0.6 +
+0.3) / 2 = 0.45 p(dog3) = (0.1 + old\_p(dog3) / 2 = (0.6 + 0.1) / 2 =
+0.35
+
+e\) rerank the sense for "the dog" seeing feed SENSE = \[ \['the, 1.0\],
+\['dog2,0.45','dog1,0.4','dog3,0.35'\] \]
 
 (for now, let's assume we take simple prior probabilities and rerank
-based on the head of the mother node, and the NON-DTR\|...\|HEAD of the
-mother node. In the future, there should be some way to normalize
-without this assumption that p("the dog") doesn't change.
+based on the head of the mother node, and the NON-DTR\|...\|CONT\|SENSE
+of the mother node. In the future, there should be some way to normalize
+without this assumption that p("the hippo") doesn't change.and p ( the
+dog \| the hippo ^ feed )
 
-(to be continued, shoooed out of the room)
+f\) concat the reweight/reranked list for "the dog feeds the hippo"
+SENSE = \[ \['the, 1.0\], \['dog2,0.45','dog1,0.4','dog3,0.35'\],
+\['feed2,0.75','feed1,0.25'\], \['the1,1.0'\], \['hippo1, 1.0'\] \]
+
+The above method is sort of "sense parsing" independent of grammar but
+on surface string. Possibly in the future, the reweighting factor can be
+tweaked based on grammatical constraints. Is that feasible?
