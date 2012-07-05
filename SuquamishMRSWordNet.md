@@ -448,4 +448,6 @@ SENSE = \[ \['the, 1.0\], \['dog2,0.45','dog1,0.4','dog3,0.35'\],
 The above method is sort of "sense parsing" independent of grammar but
 on surface string. Possibly in the future, the reweighting factor can be
 tweaked based on a sense typed hierarchy that corresponds to an ontology
-and interacts with the grammar.
+and interacts with the grammar. WN has been useful in paraphrasing tasks
+and with out discussion on using compared MRS for paraphrases, WN senses
+might really improve the function.
