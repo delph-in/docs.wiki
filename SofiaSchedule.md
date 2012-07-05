@@ -78,20 +78,20 @@ Contents
 
 ## Wednesday
 
-|                      |                                                                                                                                                          |
-|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Wednesday July 4** | HALL 1 and HALL 2                                                                                                                                        |
-| **9:30-11:00**       | *Session 1*                                                                                                                                              |
-| 9:30-10:00           | [Using the ERG and DELPH-IN tools for online education](http://www.delph-in.net/2012/epgy.pdf) (Dan)                                                     |
-| 10.00-10.15          | A mini-demo of grammar induction from annotated text+grammar in the background (Lars)                                                                    |
-| 10:15-10:45          | Demo: gDelta: A missing link in the grammar engineering toolchain (a tool for getting improved feedback on the impact of changes made to grammars) (Ned) |
-| 10:45-11:00          | Discussion                                                                                                                                               |
-| 11:00-11:30          | Coffee break                                                                                                                                             |
-| **11:30-13:00**      | *Session 2*                                                                                                                                              |
-| 11:30-12:00          | Demo: Web-based full-forest treebanking tool (Woodley)                                                                                                   |
-| 12:00-12:30          | Business Meeting (Where to Go Next?)                                                                                                                     |
-| 12:30-13:00          | Introduction of SIGs - organisation of SIGs                                                                                                              |
-| 13:00-14:00          | Lunch at University Restaurant                                                                                                                           |
+|                      |                                                                                                                                                                                                     |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Wednesday July 4** | HALL 1 and HALL 2                                                                                                                                                                                   |
+| **9:30-11:00**       | *Session 1*                                                                                                                                                                                         |
+| 9:30-10:00           | [Using the ERG and DELPH-IN tools for online education](http://www.delph-in.net/2012/epgy.pdf) (Dan)                                                                                                |
+| 10.00-10.15          | A mini-demo of grammar induction from annotated text+grammar in the background (Lars)                                                                                                               |
+| 10:15-10:45          | [Demo: gDelta: A missing link in the grammar engineering toolchain](http://www.delph-in.net/2012/gdelta.pdf) (a tool for getting improved feedback on the impact of changes made to grammars) (Ned) |
+| 10:45-11:00          | Discussion                                                                                                                                                                                          |
+| 11:00-11:30          | Coffee break                                                                                                                                                                                        |
+| **11:30-13:00**      | *Session 2*                                                                                                                                                                                         |
+| 11:30-12:00          | Demo: Web-based full-forest treebanking tool (Woodley)                                                                                                                                              |
+| 12:00-12:30          | Business Meeting (Where to Go Next?)                                                                                                                                                                |
+| 12:30-13:00          | Introduction of SIGs - organisation of SIGs                                                                                                                                                         |
+| 13:00-14:00          | Lunch at University Restaurant                                                                                                                                                                      |
 
 |                 |                                   |                                                     |
 |-----------------|-----------------------------------|-----------------------------------------------------|
