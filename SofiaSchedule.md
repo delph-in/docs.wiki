@@ -104,7 +104,7 @@ Contents
 
 |                     |                                                |                                   |
 |---------------------|------------------------------------------------|-----------------------------------|
-| **Thursday July 5** | **Hall 1**                                     | **Hall 2**                        |
+| **Thursday July 5** | **Mirror Hall**                                | **Hall 2**                        |
 | **09:00-10:00**     | MRS Comparison (Francis)                       |                                   |
 | 10:00-10:30         | Coffee Break                                   |                                   |
 | **10:30-12:00**     | CLIMB (Antske) & Reduce Complexity (Lars)      | full-forest treebanking (Woodley) |
