@@ -391,12 +391,16 @@ based on their sense distribution. Then when parsing upwards, rerank the
 list for each token according to their joint probability. This a
 suggestion for soft-sense labelling. E.g.
 
-the dog feeds the hippo
+We can try adding a SENSE feature.
 
-p(dog) = \['dog1,0.2','dog2,0.3','dog3,0.5'\] p(the) = \['the1,1.0'\]
-p(feed) = \['feed1,0.3','feed2,0.7'\] p(hippo) = \['hippo1, 1.0'\]
+test sentence: "the dog feeds the hippo"
 
-hippo: SENSE = \['hippo1, 1.0'\]
+From WN sense distribution: p(dog) =
+\['dog1,0.2','dog2,0.3','dog3,0.5'\] p(the) = \['the1,1.0'\] p(feed) =
+\['feed1,0.3','feed2,0.7'\] p(hippo) = \['hippo1, 1.0'\]
+
+Now we try to combine "hippo" with "the" hippo: SENSE = \['hippo1,
+1.0'\]
 
 the hippo: SENSE = \[ \['the1,1.0'\], \['hippo1, 1.0'\] \]
 
@@ -443,4 +447,5 @@ SENSE = \[ \['the, 1.0\], \['dog2,0.45','dog1,0.4','dog3,0.35'\],
 
 The above method is sort of "sense parsing" independent of grammar but
 on surface string. Possibly in the future, the reweighting factor can be
-tweaked based on grammatical constraints. Is that feasible?
+tweaked based on a sense typed hierarchy that corresponds to an ontology
+and interacts with the grammar.
