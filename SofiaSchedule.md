@@ -114,7 +114,7 @@ Contents
 
 |                   |                                                                 |                         |
 |-------------------|-----------------------------------------------------------------|-------------------------|
-| **Friday July 6** | Mirror Hall                                                     | Hall 2                  |
+| **Friday July 6** | **Mirror Hall**                                                 | **Hall 2**              |
 | **09:30-11:00**   | \*SEM (Emily)                                                   | Preprocessing (Kiril)   |
 | **11:00-11:30**   | Coffee Break                                                    |                         |
 | **11:30-13:00**   | [WeScience](WeScience) (Aurelie)                                | Teaching (Francis)      |
