@@ -151,6 +151,46 @@ Lønning, 2006).
         _bark_v_1<27:32> ARG1 named<0:6>(Abrams)  
       }
 
+# Graph Connectivity
+
+By default, the EDS code will test for graph connectivity, i.e.
+reachability of nodes from the root. In the default textual EDS
+serialization format, graphs that contain sub-graphs (which can be
+individual nodes) that are not connected to the root will be flagged as
+*fragmented*, and non-connected nodes will be indicated by an annotation
+(using the ‘\|’ symbol) in the first column of each affected line.
+Following is the EDS for the input *Nearly every dog barked.* (from the
+MRS test suite, using the 1111 release of the ERG), for example:
+
+      {e2: (fragmented)
+      |e4:_nearly_x_deg<0:6>[]
+       _1:_every_q<7:12>[BV x7]
+       x7:_dog_n_1<13:16>[]
+       e2:_bark_v_1<17:24>[ARG1 x7]
+      }
+
+In this example, node e4 is not reachable from the root node e2, i.e.
+there is no path through the graph leading to e4. In this case,
+non-connectivity is owed to a known limitation in the analysis of degree
+specifiers on quantifiers in the ERG (or, arguably, in the more general
+MRS framework, as a candidate analysis for this phenomenon would call
+for the composition of predicates). In current ERG analyses, the degree
+specifier *nearly* is only weakly integrated with the underlying MRS,
+viz. by sharings its label with that of the quantifier, i.e. attaching
+itself to the same scopal position as the quantifier. Seeing that labels
+(and hence label equality) are an MRS-internal notion (part of the meta
+language, but *not* logical variables that would have a status in any
+variant of predicate calculus as the object language), it is only
+natural that the ‘missing’ link between the quantifier and its degree
+specifier is exposed in EDS.
+
+While degree specification of quantifiers is a know source of
+non-connectivity in ERG-derived EDSs, there is no principled or
+technical reason to prevent other instances of non-connectivity—which
+typically would correspond to ill-formed MRSs. Thus, EDS connectivity is
+at times used as a wellformedness test in the grammar engineering and
+treebanking cycle.
+
 # Software Support in DELPH-IN Tools
 
 # References
