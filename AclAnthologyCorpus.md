@@ -23,7 +23,7 @@ information, launched at the time of the 2012 Annual Meeting of the ACL.
 For the time being, this page redirects into the
 [DELPH-IN](http://www.delph-in.net) wiki. However, for long-term
 validity, please also refer to the canonical URL for the AAC initiative
-as \[\[http://www.delph-in.net/aac/\|http://www.delph-in.net/aac/\]\].
+as <http://www.delph-in.net/aac/>.
 
 # SVN Access
 
