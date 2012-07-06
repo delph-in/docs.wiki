@@ -49,8 +49,8 @@ purposes.
 
 The corpus is extracted from a [Wikipedia
 snapshot](http://www.delph-in.net/wescience/enwiki-20080727-pages-articles.xml.bz2)
-of July 2008, and more details of the corpus construction (selection and
-pre-processing) are available as a [technical
+of July 2008, and more details of the corpus construction (selection,
+pre-processing, organization, et al.) are available as a [technical
 report](http://www.delph-in.net/wescience/Ytrestol:09.pdf) (Ytrestøl,
 2009).
 
