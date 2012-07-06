@@ -104,10 +104,13 @@ parts of the larger DELPH-IN toolchain are required, and we recommend
 working with the *trunk* (aka head revision) of the integrated [LOGON
 distribution](LogonTop). For a quick-start guide to installing this
 software, please see the [ErgProcessing](ErgProcessing) page
-(specifically the *Output Formats* section). Assuming a functional,
-up-to-date LOGON installation, one can export the [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) treebanks into various textual
-formats, for example using a command like the following:
+(specifically the *Output Formats* section; however, we strongly advise
+perusing the full LOGON documentation, linked from the
+[LogonTop](LogonTop) page, for more technical background).
+
+Assuming a functional, up-to-date LOGON installation, one can export the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) treebanks into various
+textual formats, for example using a command like the following:
 
       cd $LOGONROOT
       ./redwoods --binary --erg --target /tmp/wescience \
