@@ -85,7 +85,7 @@ sub-directory) and the actual WeScience Corpus, in the format described
 above (in the txt/ sub-directory). For those without a functional SVN
 client (M$ Windoze users, maybe), this data is also available as a
 compressed Un\*x tar(1)
-[archive](http://www.delph-in.net/wescience/corpus.0.2.tgz).
+[archive](http://www.delph-in.net/wescience/corpus.0.3.tgz).
 
 Regarding availability of the first release of the WeScience Treebank,
 please watch this space (or the [DELPH-IN](http://www.delph-in.net)
