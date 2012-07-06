@@ -109,7 +109,7 @@ textual formats, for example using a command like the following:
 
       cd $LOGONROOT
       ./redwoods --binary --erg --target /tmp/wescience \
-        --export derivation,tree,mrs ws01
+        --export derivation,tree,mrs,eds ws01
 
 If there were broad interest, we may also provide a textual export
 version of WeScience for direct download in the future (as is available
