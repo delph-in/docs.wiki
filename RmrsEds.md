@@ -13,9 +13,11 @@ semantics-based treebanking ([Oepen & Lønning,
 2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
 for example; features encoding co-occurence of semantic predicates in
 parse disambiguation ([Fujita, et al.,
-2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); or granular
+2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); granular
 semantic parser evaluation ([Dridan & Oepen,
-2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)).
+2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); or further
+reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
+2012](http://faculty.washington.edu/fxia/LAWVI/proceedings/cdrom/pdf/LAWVI02.pdf)).
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
