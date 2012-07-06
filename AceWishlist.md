@@ -10,6 +10,7 @@ parentheses).
 -   Easier access to ACE's quickcheck skeleton generator (low)
 
 -   Full support for the transfer formalism (medium)
+    -   Support for VPM at each end of a transfer grammar
 
 -   More complete LUI support, e.g. chart browser, MRS browser (???)
 
@@ -30,10 +31,9 @@ parentheses).
 -   Report errors during grammar loading: no REPP, no semantic index
     (current behavior: crash) (high) (fixed?)
 
--   More complete YY mode support: multiple POS tags, with probabilities
-    (???)
-
--   More complete YY mode support: rule chain specification (???)
+-   More complete YY mode support:
+    -   multiple POS tags, with probabilities (???)
+    -   rule chain specification (???)
 
 -   Support for outputing \[incr tsdb()\] profiles, perhaps for a given
     relations file (???; requested by [MichaelGoodman](MichaelGoodman))
