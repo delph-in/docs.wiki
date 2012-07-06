@@ -88,6 +88,8 @@ erg/1111/test/12-01-17/pet, within the so-called [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) database home
 lingo/lkb/src/tsdb/home/ inside the LOGON tree.
 
+# Output Formats
+
 While it is possible to operate directly on the profile directory, it
 may be more convenient (for non-expert users) to export key elements of
 each parsing result into a (slightly) more human-readable form. To do
