@@ -20,21 +20,25 @@ indexing by complex content properties (for example specific sub-fields,
 hypotheses, methods used), association to encyclopedia entries (or
 ontology nodes), or so-called 'semantic search'.
 
-WeScience, in its early stages of 2008, 2009, and 2010, is a semi-formal
-collaboration between the [University of
-Oslo](http://www.ifi.uio.no/research/groups/lns/lt.html), the [Center
-for the Study of Language and Information](http://lingo.stanford.edu/),
-the [German Research Center for AI](http://www.dfki.de/lt), and
-[Saarland University](http://www.coli.uni-saarland.de), with partial
-funding from the University of Oslo, the [Norwegian Open Research
+WeScience, in its early stages of 2008, 2009, and 2010, was a
+semi-formal collaboration between the [University of
+Oslo](http://www.mn.uio.no/ifi/english/research/groups/ltg/), the
+[Center for the Study of Language and
+Information](http://lingo.stanford.edu/), the [German Research Center
+for AI](http://www.dfki.de/lt), and [Saarland
+University](http://www.coli.uni-saarland.de), with partial funding from
+the University of Oslo, the [Norwegian Open Research
 Archives](http://www.ub.uit.no/wiki/openaccess/index.php/NORA), and the
 [Norwegian Metacenter for Computational Science](http://www.notur.no).
+Since 2011, WeScience is partially supported by the [WeSearch](WeSearch)
+project.
 
 # Current State of Development
 
-WeScience, at least as of early 2010, comprises two components, the
-*WeScience Corpus* (discussed in more detail by Ytrestøl, et al. (2009))
-and the *WeScience Treebank*. The corpus comprises a selection of
+WeScience comprises two components, the *WeScience Corpus* (discussed in
+more detail by [Ytrestøl, et al.
+(2009)](http://www.delph-in.net/wescience/tlt09.pdf)) and the *WeScience
+Treebank*. The corpus comprises a selection of
 [Wikipedia](http://en.wikipedia.org) articles in the domain of Natural
 Language Processing, pre-processed to strip irrelevant markup and
 segmented into sentence-like units. WeScience defines a simple,
@@ -82,16 +86,6 @@ client (M$ Windoze users, maybe), this data is also available as a
 compressed Un\*x tar(1)
 [archive](http://www.delph-in.net/wescience/corpus.0.2.tgz).
 
-The WeScience Corpus is available as so-called [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) skeletons too, i.e. the result
-of importing the text files (the pre-processed ones, obviously) into the
-[\[incr tsdb()\]](http://www.delph-in.net/itsdb) database. These
-skeletons have been part of the [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) distribution through the LOGON
-tree (see the [LogonTop](LogonTop) page) since late 2008. The WeScience
-skeletons are called ws01 through ws16, and these same names are used in
-organizing the WeScience Treebank.
-
 Regarding availability of the first release of the WeScience Treebank,
 please watch this space (or the [DELPH-IN](http://www.delph-in.net)
 [mailing lists](http://lists.delph-in.net)). At present, treebanks for
@@ -100,8 +94,8 @@ tsdb()\]](http://www.delph-in.net/itsdb) format as part of the ERG
 release.
 
 To experiment with these treebanks, however, for the time being, large
-parts of the larger DELPH-IN toolchain are required, and we recommend
-working with the *trunk* (aka head revision) of the integrated [LOGON
+parts of the DELPH-IN toolchain are required. We recommend working with
+the *trunk* (aka head revision) of the integrated [LOGON
 distribution](LogonTop). For a quick-start guide to installing this
 software, please see the [ErgProcessing](ErgProcessing) page
 (specifically the *Output Formats* section; however, we strongly advise
@@ -116,8 +110,22 @@ textual formats, for example using a command like the following:
       ./redwoods --binary --erg --target /tmp/wescience \
         --export derivation,tree,mrs ws01
 
-As part of the imminent first public [WikiWoods](WikiWoods) release, we
-will also provide a textual version of WeScience for direct download.
+If there were broad interest, we may also provide a textual export
+version of WeScience for direct download in the future (as is available
+for the [WikiWoods](WikiWoods) Treecache, where running the export step
+requires non-trivial computational resources).
+
+# Further Notes for DELPH-IN Users
+
+The WeScience Corpus is available as so-called [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) skeletons too, i.e. the result
+of importing the text files (the pre-processed ones, obviously) into the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) database. These
+skeletons have been part of the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) distribution through the LOGON
+tree (see the [LogonTop](LogonTop) page) since late 2008. The WeScience
+skeletons are called ws01 through ws16, and these same names are used in
+organizing the WeScience Treebank.
 
 # Outlook: Next Steps
 
