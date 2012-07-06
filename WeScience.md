@@ -97,15 +97,15 @@ please watch this space (or the [DELPH-IN](http://www.delph-in.net)
 [mailing lists](http://lists.delph-in.net)). At present, treebanks for
 the first thirteen WeScience sections are provided in [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) format as part of the ERG
-release, which can be obtained from SVN through the following command:
+release.
 
-      svn co http://svn.delph-in.net/erg/trunk erg
-
-To experiments with these treebanks, for the time being, parts of the
-larger DELPH-IN toolchain are required, and we recommend working with
-the *trunk* (aka head revision) of the integrated [LOGON
-distribution](LogonTop). Assuming a functional, up-to-date LOGON
-installation, one can export the [\[incr
+To experiment with these treebanks, however, for the time being, large
+parts of the larger DELPH-IN toolchain are required, and we recommend
+working with the *trunk* (aka head revision) of the integrated [LOGON
+distribution](LogonTop). For a quick-start guide to installing this
+software, please see the [ErgProcessing](ErgProcessing) page
+(specifically the *Output Formats* section). Assuming a functional,
+up-to-date LOGON installation, one can export the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) treebanks into various textual
 formats, for example using a command like the following:
 
