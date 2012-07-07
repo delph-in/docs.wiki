@@ -1,11 +1,11 @@
 ## Part 1: Reducing Feature Structure Complexity (Lars)
 
 Whether to try to reduce the complexity of the feature structures that
-the Matrix and all grammars use (after Pollard and Sag)
+the Matrix and other grammars use (after Pollard and Sag).
 
-This section began as personal notes kept by Ned, so are somewhat biased
-towards where this area intersects with detecting linguistic phenomena.
-Sorry!
+(This section began as personal notes kept by Ned, so are somewhat
+biased towards where this area intersects with detecting linguistic
+phenomena. Sorry!)
 
 ### Discussion
 
