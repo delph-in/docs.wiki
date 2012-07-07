@@ -36,10 +36,10 @@ failure.
 
 ## Part 2: A Discussion on CLIMB (Antske)
 
+Introduction from Antske:
+
 How can we organize it to make grammar engineers more comfortable using
 it? Can we organize TDL in order to make it easier to read?
-
-Introductin from Antske:
 
 Have it so that you can define different parts of the types in different
 locations, such that it's better organised by phenomena. But we want to
