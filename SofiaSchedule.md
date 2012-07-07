@@ -102,13 +102,13 @@ Contents
 
 ## Thursday
 
-|                     |                                                                    |                                   |
-|---------------------|--------------------------------------------------------------------|-----------------------------------|
-| **Thursday July 5** | **Mirror Hall**                                                    | **Hall 2**                        |
-| **09:00-10:00**     | [MRS Comparison](/MRS%20Comparison) (Francis)                      |                                   |
-| 10:00-10:30         | Coffee Break                                                       |                                   |
-| **10:30-12:00**     | CLIMB (Antske) & Reduce Complexity (Lars)                          | full-forest treebanking (Woodley) |
-| 12:00               | *Excursion to Rila Monastery* Meet at Mirror Hall (Lunch in boxes) |                                   |
+|                     |                                                                              |                                   |
+|---------------------|------------------------------------------------------------------------------|-----------------------------------|
+| **Thursday July 5** | **Mirror Hall**                                                              | **Hall 2**                        |
+| **09:00-10:00**     | [MRS Comparison](/MRS%20Comparison) (Francis)                                |                                   |
+| 10:00-10:30         | Coffee Break                                                                 |                                   |
+| **10:30-12:00**     | [CLIMB (Antske) & Reduce Complexity (Lars)](SofiaCLIMBAndReducingComplexity) | full-forest treebanking (Woodley) |
+| 12:00               | *Excursion to Rila Monastery* Meet at Mirror Hall (Lunch in boxes)           |                                   |
 
 ## Friday
 
