@@ -105,12 +105,13 @@ This command asks to export four distinct views on each analysis: (a)
 the so-called derivation tree (i.e. the exact HPSG recipe); (b) a
 simplified syntactic constituent tree (using a set of conventional
 category labels); (c) a logical-form meaning representation in Minimal
-Recursion Semantics; and (d) a reduced variant of the semantics, in the
-form of elementary dependencies. These outputs will be available, in a
-newly created file in the --target directory, named after the original
-parsing profile, i.e. in this case /tmp/erg.1111.test.12-01-17.pet.gz
-(note that export files by default are compressed using GNU gzip(1));
-sample output for our running example is available as a separate
+Recursion Semantics (MRS); and (d) a reduced variant of the MRS, in the
+form of elementary semantic dependencies. These outputs will be
+available, in a newly created file in the --target directory, named
+after the original parsing profile, i.e. in this case
+/tmp/erg.1111.test.12-01-17.pet.gz (note that export files by default
+are compressed using GNU gzip(1)); sample output for our running example
+is available as a separate
 [ErgProcessing/SampleExport](ErgProcessing_SampleExport) page; formats
 (a) and (d) are further discussed to some degree on the
 [ItsdbDerivations](ItsdbDerivations) and [RmrsEds](RmrsEds) pages,
