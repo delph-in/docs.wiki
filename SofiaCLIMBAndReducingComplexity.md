@@ -34,7 +34,7 @@ Yi is interested in looking for detecting redundant features. Also doing
 things like looking for constraints that never lead to unification
 failure.
 
-## Summary
+## Next steps
 
 First step: run tdl processing code through grammars and extract
 re-entrancies and value changes. This should be easy to do. Next:
@@ -114,7 +114,7 @@ Ned: We need a centralised place on the wiki to start talking about
 phenomena based grammar engineering and resources. Volunteered to create
 a [PhenomenaTop](PhenomenaTop).
 
-## Summary
+## Next Steps
 
 Antske will start to redefine CLIMB so that tdl can be used to write the
 metagrammar. The metagrammar should only require regroupments of types
