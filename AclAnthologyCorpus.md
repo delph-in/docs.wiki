@@ -95,6 +95,28 @@ the Contributed Task.
 
 # SVN Access
 
+All supporting files (documents and software) for the AAC initiate are
+distributed through a shared [Subversion](http://subversion.apache.org/)
+(SVN) repository. For read-only access, please use a command like the
+following:
+
       svn co http://svn.delph-in.net/aac/trunk aac
 
+Note that the repository, in mid-2012, contains some 55,000 files, so
+please allow adequate time (between ten minutes and a couple of hours,
+depending on network throughput) for the initial checkout.
+
+Use of SVN is intended to ease the creation of stable release snapshots
+or development branches for individuals or groups of collaborating
+developers. To gain write access to the repository, please contact
+[Stephan Oepen](http://emmtee.net/oe).
+
 # Mailing List
+
+In case you would like to participate in on-going and future AAC-related
+efforts, please contact [Ulrich
+Schäfer](http://www.dfki.de/~uschaefer/).
+
+To receive updates on the ACL Anthology Corpus initiative, please
+subscribe to our (very low-traffic) [mailing
+list](http://lists.delph-in.net/mailman/listinfo/aac).
