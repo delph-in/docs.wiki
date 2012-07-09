@@ -34,6 +34,16 @@ Yi is interested in looking for detecting redundant features. Also doing
 things like looking for constraints that never lead to unification
 failure.
 
+## Summary
+
+First step: run tdl processing code through grammars and extract
+re-entrancies and value changes. This should be easy to do. Next:
+investigate which groupings are found, where feature-paths could be
+shortened. Finally, we would like to find the link between constraints
+used in the grammar and the linguistic ideas behind their location in
+the feature structure. This would however require careful analysis of
+the grammar.
+
 ## Part 2: A Discussion on CLIMB (Antske)
 
 Introduction from Antske:
@@ -103,3 +113,13 @@ Emily: more discussion about this on Matrix list!
 Ned: We need a centralised place on the wiki to start talking about
 phenomena based grammar engineering and resources. Volunteered to create
 a [PhenomenaTop](PhenomenaTop).
+
+## Summary
+
+Antske will start to redefine CLIMB so that tdl can be used to write the
+metagrammar. The metagrammar should only require regroupments of types
+and constraints according to the phenomenon they implement or problem
+they solve (something that should be done for reasons of documentation
+anyway). Second, we need to start documenting phenomena at locations
+where they can be found easily. As a first start, we will use the
+delph-in wiki.
