@@ -6,6 +6,8 @@ Lead: Kiril
 
 Participants: Petya, Mike, Angelina, Montse, Yi
 
+Main discussants: Kiril and Yi
+
 0\. The focus of the discussion is on how to incorporate shallow parses
 into deep parsing architectures.
 
