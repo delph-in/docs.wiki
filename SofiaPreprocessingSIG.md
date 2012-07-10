@@ -1,5 +1,3 @@
-Тук опишете SofiaPreprocessingSIG.
-
 ### Preprocessing and deep grammars
 
 Lead: Kiril
