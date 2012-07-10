@@ -16,10 +16,10 @@ partial grammars as input, BUT - not always complete trees can be
 derived. - only one format CoNLL
 
 2\. What to be done? - input to bechosen (POS tagged, lemmatized,
-chunked or DP parsed...) - degrees of reliability of the various
-preprocessing steps - degrees of control over the various preprocessing
-steps - towards Statistical parsong where confidence measures can be
-used
+chunked or DP parsed...) // - degrees of reliability of the various
+preprocessing steps // - degrees of control over the various
+preprocessing steps // - towards Statistical parsong where confidence
+measures can be used
 
 3\. Connection to partial FS (hence - to simplified FS) - language
 grammar specification - mapping between the grammar and the format, i.e.
