@@ -80,7 +80,8 @@ Emily: Doing a gDelta style clustering over types from attested examples
 of phenomena could be done here.
 
 Emily: We need resources for this. Eg: we can't come up with these
-examples for Wambaya.
+examples for Wambaya like we can all do for English when probing the
+ERG.
 
 Yi: Haven't switched to CLIMB approach becuase we have a short period of
 time for a complete cycle in the development process (around 2 hours).
@@ -89,7 +90,8 @@ Having to switch between thinking about procedural code generation
 approach, and then the declarative approach of TDL adds an overhead. It
 would be nice for the whole thing to be done in the declarative level.
 
-Emily: like having an analysis field in the TDL.
+Emily: like the idea of having a declarative formalism which associates
+particular tdl with a flag saying which analysis it belongs to.
 
 Antske: We need to look at what are clear and consise ways to define
 things like cross-classification etc.
