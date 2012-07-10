@@ -16,7 +16,7 @@ as input, BUT - not always complete trees can be derived.
 
 \- only one format CoNLL
 
-2\. What to be done? - input to bechosen (POS tagged, lemmatized,
+2\. What to be done? - input to be chosen (POS tagged, lemmatized,
 chunked or DP parsed...)
 
 \- degrees of reliability of the various preprocessing steps
