@@ -105,7 +105,7 @@ Contents
 |                     |                                                                              |                                   |
 |---------------------|------------------------------------------------------------------------------|-----------------------------------|
 | **Thursday July 5** | **Mirror Hall**                                                              | **Hall 2**                        |
-| **09:00-10:00**     | [MRS Comparison](/MRS%20Comparison) (Francis)                                |                                   |
+| **09:00-10:00**     | [MRS Comparison](SofiaMrsComparison) (Francis)                               |                                   |
 | 10:00-10:30         | Coffee Break                                                                 |                                   |
 | **10:30-12:00**     | [CLIMB (Antske) & Reduce Complexity (Lars)](SofiaCLIMBAndReducingComplexity) | full-forest treebanking (Woodley) |
 | 12:00               | *Excursion to Rila Monastery* Meet at Mirror Hall (Lunch in boxes)           |                                   |
@@ -117,7 +117,7 @@ Contents
 | **Friday July 6** | **Mirror Hall**                                                             | **Hall 2**                             |
 | **09:30-11:00**   | \*SEM (Emily)                                                               | [Preprocessing](SofiaPreprocessingSIG) |
 | **11:00-11:30**   | Coffee Break                                                                |                                        |
-| **11:30-13:00**   | [WeScience](WeScience) (Aurelie)                                            | Teaching (Francis)                     |
+| **11:30-13:00**   | [WeScience](WeScience) (Aurelie)                                            | [Teaching (Francis)](TeachingTop)      |
 | 13:00-14:00       | Lunch at University Restaurant                                              |                                        |
 | 14.00-15:30       | Robust Generation (Dan)                                                     | More CLIMB (Antske)                    |
 | 15:30-16:00       | Coffee Break                                                                |                                        |
