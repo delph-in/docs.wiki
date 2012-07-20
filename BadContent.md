@@ -4751,6 +4751,10 @@
     itshumour\.blogspot\.com
     thefunnyquotessayings\.com
     coachoutletny\.com
+    community\.remedygames\.com
+    forums\.immigration\.com
+    forums\.toucharcade\.com
+    forum\.bbpixel\.com
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
