@@ -12,6 +12,7 @@ Add metadata about your grammars here.
 | [KRG](/GrammarCatalogue#KRG)                            | Korean                                                 | [JongBokKim](JongBokKim)                |
 | [MGRG](/GrammarCatalogue#MGRG)                          | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
 | [NorSource](NorsourceTop)                               | Norwegian                                              | Lars Hellan                             |
+| [G-CLIMB German](/GrammarCatalogue#GMC)                 | German                                                 | [AntskeFokkens](AntskeFokkens)          |
 | *Treebank-trained grammars*                             |                                                        |                                         |
 | [Cheetah](/GrammarCatalogue#Cheetah)                    | German                                                 | [BartCramer](BartCramer)                |
 | *Medium-sized linguistic grammars*                      |                                                        |                                         |
@@ -21,8 +22,7 @@ Add metadata about your grammars here.
 | [wmb (wmb)](/GrammarCatalogue#wmb)                      | Wambaya                                                | Emily M. Bender                         |
 | HaG                                                     | Hausa                                                  | [BertholdCrysmann](BertholdCrysmann)    |
 | [RRG](/GrammarCatalogue#RRG)                            | Russian                                                | [TaniaAvgustinova](TaniaAvgustinova)    |
-| [GMG](/GrammarCatalogue#GMC)                            | German                                                 | [AntskeFokkens](AntskeFokkens)          |
-| [DMG](/GrammarCatalogue#DMG)                            | Dutch                                                  | [AntskeFokkens](AntskeFokkens)          |
+| [G-CLIMB Dutch](/GrammarCatalogue#DMG)                  | Dutch                                                  | [AntskeFokkens](AntskeFokkens)          |
 | [ManGO](/GrammarCatalogue#MGO)                          | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)  |
 | *Experimental grammars*                                 |                                                        |                                         |
 | [Min Nan Grammar](/GrammarCatalogue#Nan)                | Min Nan (specifically Taiwanese)                       | [MichaelGoodman](MichaelGoodman)        |
