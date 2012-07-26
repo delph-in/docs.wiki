@@ -10,6 +10,10 @@ system](MtJaenSmt) based on [Moses](http://www.statmt.org/moses/).
 Jaen is the elder sibling of [Noja](NoJa), the Norwegian-Japanese MT
 system.
 
+Most of the rules of the Jaen MT system are extracted automatically from
+parallel corpora. The procedure for automatic rule extraction is
+described here: [MT rule extraction](MtRuleExtraction)
+
 Some results can be found here: [MtJaenTanaka](MtJaenTanaka),
 [MtJaenFeedbackCleaning](MtJaenFeedbackCleaning).
 
