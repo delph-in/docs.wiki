@@ -220,6 +220,12 @@ use of the Redwoods treebank.
     *Proceedings of The Third Workshop on Treebanks and Linguistic
     Theories (TLT 2004)*, Tuebingen, Germany.
 
+-   Oepen, Stephan, Dan Flickinger, Kristina Toutanova, and
+    Christoper D. Manning (2004). [LinGO Redwoods: A Rich and Dynamic
+    Treebank for
+    HPSG](http://www.springerlink.com/content/t851781443373812/).
+    *Research on Language and Computation* 2(4):575-596.
+
 An overview presentation on many of the methodological aspects of the
 Redwoods initiative is available from [an invited
 presentation](http://www.masda.vxu.se/~rics/TLT2003/doc/oepen.ps) at the
