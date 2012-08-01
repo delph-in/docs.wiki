@@ -22,76 +22,35 @@ Contents
 1.  [Overview](#Overview)
 2.  [Supported Hard- and Software
     Platforms](#Supported_Hard-_and_Software_Platforms)
-3.  [Quick Installation on Windows](#Quick_Installation_on_Windows)
-4.  [Automated Installation](#Automated_Installation)
-5.  [Which Version to Use: Stable vs.
+3.  [Automated Installation](#Automated_Installation)
+4.  [Which Version to Use: Stable vs.
     Latest](#Which_Version_to_Use:_Stable_vs._Latest)
-6.  [Manual Installation](#Manual_Installation)
-7.  [First-Time Use](#First-Time_Use)
+5.  [Manual Installation](#Manual_Installation)
+6.  [First-Time Use](#First-Time_Use)
     1.  [Directory for LKB Temporary
         Files](#Directory_for_LKB_Temporary_Files)
-8.  [Live CD](#Live_CD)
-9.  [Development and Supported Lisp
+7.  [Live CD](#Live_CD)
+8.  [Development and Supported Lisp
     Environments](#Development_and_Supported_Lisp_Environments)
-10. [Further Pointers](#Further_Pointers)
-11. [Trouble Shooting](#Trouble_Shooting)
+9.  [Further Pointers](#Further_Pointers)
+10. [Trouble Shooting](#Trouble_Shooting)
     1.  [amd64 Version](#amd64_Version)
     2.  [libXm.so.4](#libXm.so.4)
     3.  [uming font problem](#uming_font_problem)
 
 # Supported Hard- and Software Platforms
 
-As of June 2005, ready-to-run binaries are available for the following
-platforms:
+We recommend the use of Linux. However Windows users can run recent
+versions of the LKB via [Live CD: Knoppix
+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB)
 
--   M$ Windows (x86; 98, ME, 2000, XP, Server 2003) in 32-bit mode;
--   Linux (x86, AMD64, and EM64T; glibc version 2.3) in 32- and 64-bit
-    mode; and
--   Solaris (sparc; Solaris 2.8 or newer) in 32-bit mode; and
--   Macintosh OS X (powerpc; 10.3 or newer).
-
-**NOTE** *As of January 2009, the latest working binary of the LKB for
-[MicroSoft](/MicroSoft) Windows is the version at
-http://lingo.delph-in.net/builds/2004-09-17/. There are no newer binary
-versions due to unresolved licensing issues. We hope to resolve these
-issues soon and apologize for the temporary inconvenience.*
+The latest working binary of the LKB for [MicroSoft](/MicroSoft) Windows
+is the version at http://lingo.delph-in.net/builds/2004-09-17/. There
+are no newer binary versions due to unresolved licensing issues.
 
 There is only limited support from the LKB developers for the Macintosh
 version; see [LkbMacintosh](LkbMacintosh) for differences between this
 version and the LKB documentation.
-
-# Quick Installation on Windows
-
-These instructions are designed for Windows users who want to latest get
-a working LKB with minimal fuss. If you have [CygWin](/CygWin)
-installed, you may prefer to use the automated installation instructions
-below. Note that to extract the LKB files you will need a a tool such as
-[7-zip](http://www.7-zip.org/),
-[PowerArchiver](http://www.powerarchiver.com) or
-[WinZip](http://www.winzip.com)
-
-1.  Download the current Windows version of the
-    [LKB](http://lingo.delph-in.net/builds/2004-09-17/lkb_windows.zip)
-    (2004-09-17).
-
-2.  Unzip it into a suitable folder. This will create a folder called
-    windows containing a variety of files including lkb.exe.
-
-3.  Download the [grammar
-    files](http://lingo.delph-in.net/stable/lkb_data.tgz)
-
-4.  Extract this to give a folder src containing a folder data with a
-    variety of grammar files including itfs for the LKB book grammars.
-
-5.  Create a new folder in C: called tmp.
-
-6.  Double-click on lkb.exe and try loading a grammar as described in
-    this[excerpt](http://cslipublications.stanford.edu/pdf/1575862603h.pdf)
-    from the LKB book.
-
-If you have problems, see the more detailed instructions below. To write
-your own grammars or modify the existing ones, we recommend emacs: see
-[LkbEmacs](LkbEmacs).
 
 # Automated Installation
 
