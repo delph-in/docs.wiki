@@ -4756,6 +4756,11 @@
     forums\.immigration\.com
     forums\.toucharcade\.com
     forum\.bbpixel\.com
+    juristischer-uebersetzer\.profis\.info
+    uebersetzung-deutsch-englisch\.4kp\.de
+    uebersetzer-englisch-niederlaendisch\.at\.cr
+    simultandolmetscher\.9gb\.de
+    sprachenfokus\.eo3\.de
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
