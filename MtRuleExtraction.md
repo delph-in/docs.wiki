@@ -138,7 +138,7 @@ will be printed in the 'jaen' directory.
 
 ## Adapting the tool to another language pair
 
-You will need a parsing grammar, a generation grammar, and a sentence
+You will need a parsing grammar, a generating grammar, and a sentence
 aligned parallel corpus.
 
 -   Create a directory for your language pair. E.g. copy the 'jaen'
