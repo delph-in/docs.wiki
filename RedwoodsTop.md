@@ -145,11 +145,9 @@ Assuming a functional installation of the LKB, ERG, and \[incr tsdb()\]
 (see the [LogonInstallation](LogonInstallation) page, for details), the
 process of exporting all or parts of the Redwoods Treebank into a
 collection of plain text files can be fully automated by virtue of a
-shell script.
-
-For (somewhat incomplete, sadly) instructions on exporting various views
-on the Redwoods data, please see the Section *Exporting Various
-Plain-Text Formats* on the [WeScience](WeScience) page.
+shell script. For (somewhat incomplete, sadly) instructions on exporting
+various views on the Redwoods data, please see the Section *Exporting
+Various Plain-Text Formats* on the [WeScience](WeScience) page.
 
 # Bibliography
 
