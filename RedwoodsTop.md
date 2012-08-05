@@ -141,48 +141,15 @@ below assumes a sub-directory \`delphin' in the user home directory):
 
 # Expanding and Exporting
 
-Assuming a functional installation of the LKB, ERG, and \[incr tsdb()\],
-the process of exporting all or parts of the Redwoods Seventh Growth
-data into a collection of plain text files can be fully automated by
-virtue of a shell script provided in the \[incr tsdb()\] data directory.
-By default, the script will include the following representations in the
-export
+Assuming a functional installation of the LKB, ERG, and \[incr tsdb()\]
+(see the [LogonInstallation](LogonInstallation) page, for details), the
+process of exporting all or parts of the Redwoods Treebank into a
+collection of plain text files can be fully automated by virtue of a
+shell script.
 
--   derivation tree: primary, labeled in terms of grammar-internal
-    identifiers;
--   phrase structure tree: derived, labeled using a set of abbreviatory
-    symbols;
--   attibute value matrix: derived, the full HPSG sign, including all
-    daughters;
--   MRS: derived, in two flavours ('raw' and 'indexed'), meaning
-    representation;
--   dependencies: derived, elementary dependency relations (reduced form
-    of MRS).
-
-FIXME below
-
-Setting the parameter \*redwoods-export-values\* in the script (see
-below) to a sub-set of the above may result in significant savings in
-export time and disk space requirements. The default set of (close to
-all) export representations requires several cpu days and around 20
-gbytes of disk space (as a set of gzip(1)-compressed files) for the full
-Redwoods Seventh Growth. Following is an example session to export just
-the VM6 section:
-
-      cd $DELPHINHOME/lkb/src/tsdb/home
-      ./export redwoods/jun-04/vm6/04-06-11
-
-A full export can be fairly memory-intense for highly ambiguous items,
-i.e. it is advisable to run the above in a suitable machine (with, say,
-two gbytes of RAM or above). Consult the export script for further
-configuration options, and
-[ItsdbTreebanking/ItsdbExporting](ItsdbTreebanking_ItsdbExporting) for
-various possible formats.
-
-For example, to export triples from only the first parse of a
-non-treebanked profile:
-
-    ./export --binary  --condition "result-id=0" --format triples PROFILE
+For (somewhat incomplete, sadly) instructions on exporting various views
+on the Redwoods data, please see the Section *Exporting Various
+Plain-Text Formats* on the [WeScience](WeScience) page.
 
 # Bibliography
 
