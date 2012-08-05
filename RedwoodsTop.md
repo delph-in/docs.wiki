@@ -1,6 +1,6 @@
 # Overview
 
-The LinGO Redwoods treebank is a collection of hand-annotated corpora
+The LinGO Redwoods Treebank is a collection of hand-annotated corpora
 analysed with the [LinGO ERG](http://www.delph-in.net/erg). For each
 utterance from a corpus, the treebank records (in principle) all
 analyses hypothesized by the grammar, together with an annotator
@@ -17,7 +17,7 @@ the treebank records complete syntacto-semantic analyses as defined by
 the LinGO ERG; tools are provided to extract many different types of
 linguistic information at varying granularity.
 
-Other relevant aspects of the Redwoods treebank include the integration
+Other relevant aspects of the Redwoods Treebank include the integration
 of alternate, though dispreferred analyses for each utterance and the
 dynamic nature of the annotations: as the underlying grammar evolves and
 improves its analyses, there is a provision for a (nearly) fully
@@ -29,15 +29,15 @@ grammar regression cycle with each new release of the ERG.
 # Current Development Status
 
 As of October 2011, we are in the process of releasing the
-45,000-sentence [Seventh Growth](http://redwoods.stanford.edu/ftp/7th/),
-a substantially enlarged new revision of the Redwoods treebank,
-consisting of data sets from several distinct domains, including not
-only the Verbmobil and ecommerce corpora from earlier releases, but now
-also data from the LOGON Norwegian-English MT corpus, the
-[WeScience](WeScience) 100-article portion of the English Wikipedia and
-a portion of the semantically tagged subset of the Brown corpus
-(SemCor). The version of the grammar used in parsing this data is "ERG
-(1110)".
+45,000-sentence [Seventh
+Growth](http://svn.delph-in.net/erg/tags/1111/tsdb/gold/), a
+substantially enlarged new revision of the Redwoods treebank, consisting
+of data sets from several distinct domains, including not only the
+Verbmobil and ecommerce corpora from earlier releases, but now also data
+from the LOGON Norwegian-English MT corpus, the [WeScience](WeScience)
+100-article portion of the English Wikipedia and a portion of the
+semantically tagged subset of the Brown corpus (SemCor). The version of
+the grammar used in parsing this data is "ERG (1111)".
 
 The following table summarizes the Seventh Growth in terms of the total
 number of utterances, average string length, and average ambiguity rates
