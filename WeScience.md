@@ -94,6 +94,8 @@ the first thirteen WeScience sections are provided in [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) format as part of the ERG
 release.
 
+# Exporting Various Plain-Text Formats
+
 To experiment with these treebanks, however, for the time being, large
 parts of the DELPH-IN toolchain are required. We recommend working with
 the *trunk* (aka head revision) of the integrated [LOGON
