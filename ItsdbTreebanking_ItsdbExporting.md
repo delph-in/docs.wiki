@@ -38,10 +38,10 @@ Possible output formats are listed below (partially):
 
 -   **rmrs**---Robust MRS: meaning representation as RMRS;
 
--   **xml**---Robust MRS: formatted with XML;
+-   **rmrx**---Robust MRS: formatted with XML;
 
--   **dependencies**---dependencies: derived, elementary dependency
-    relations (reduced form of MRS);
+-   **eds**---dependencies: derived, elementary dependency relations
+    (reduced form of MRS);
 
     -   print all relations with
         (setf mrs::\*eds-include-vacuous-relations-p\* t)
