@@ -128,17 +128,6 @@ will actually benefit experimentation.
 
 (fix: update instructions for LOGON 'redwoods' script)
 
-See the [LkbInstallation](LkbInstallation) instructions for details, but
-the following should just be sufficient to obtain a full installation of
-the LKB, ERG, \[incr tsdb()\], and Redwoods Seventh Growth data for the
-Linux (x86) environment (the choice of DELPHINHOME, the root directory
-for the DELPH-IN source tree, can be varied, of course; the example
-below assumes a sub-directory \`delphin' in the user home directory):
-
-      export DELPHINHOME=${HOME}/delphin
-      wget http://lingo.delph-in.net/etc/install
-      bash install --redwoods
-
 # Expanding and Exporting
 
 Assuming a functional installation of the LKB, ERG, and \[incr tsdb()\]
