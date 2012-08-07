@@ -6,14 +6,7 @@ some details, or not necessarily reflect use patterns anticipated by the
 was initiated by [FrancisBond](FrancisBond); please feel free to make
 additions or corrections as you see fit. However, before revising this
 page, one should be reasonably confident of the information given being
-correct. Further, observe that [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) database internals can change
-over time. For a given database (i.e. profile), the database schema is
-defined by the file relations, which is part of the profile directory.
-To cope with differences in database versions over time, [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) will always support *reading*
-from older formats, while *writing* is typically limmited to current
-versions.
+correct.
 
 # Compressing a Test Suite
 
