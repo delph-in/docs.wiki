@@ -1,7 +1,7 @@
-# Page Status
-
 This page describes some approaches to batch processing and processing
-multiple files with [itsdb](ItsdbTop).
+multiple files with [\[incr tsdb()\]](http://www.delph-in.net/itsdb).
+
+# Page Status
 
 This page presents user-supplied information, hence may be inaccurate in
 some details, or not necessarily reflect use patterns anticipated by the
