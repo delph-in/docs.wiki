@@ -1,14 +1,25 @@
+# Page Status
+
+This page presents user-supplied information, hence may be inaccurate in
+some details, or not necessarily reflect use patterns anticipated by the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct.
+
 Contents
 
-1.  [Debugging Distributed Mode](#Debugging_Distributed_Mode)
+1.  [Page Status](#Page_Status)
+2.  [Debugging Distributed Mode](#Debugging_Distributed_Mode)
     1.  [communication error -6](#communication_error_-6)
     2.  [communication error -7](#communication_error_-7)
     3.  [client exit for 'user'](#client_exit_for_.27user.27)
         1.  [parse-interactively(): error \`maximum number of active
             sessions
             exhausted'](#parse-interactively.28.29:_error_.60maximum_number_of_active_sessions_exhausted.27)
-2.  [Keyboard Freeze](#Keyboard_Freeze)
-3.  [Podium font too big](#Podium_font_too_big)
+3.  [Keyboard Freeze](#Keyboard_Freeze)
+4.  [Podium font too big](#Podium_font_too_big)
 
 # Debugging Distributed Mode
 
