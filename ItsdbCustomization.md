@@ -1,3 +1,6 @@
+Some ways of customizing [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) ([ItsdbTop](ItsdbTop))
+
 # Page Status
 
 This page presents user-supplied information, hence may be inaccurate in
@@ -7,9 +10,6 @@ was initiated by [FrancisBond](FrancisBond); please feel free to make
 additions or corrections as you see fit. However, before revising this
 page, one should be reasonably confident of the information given being
 correct.
-
-Some ways of customizing [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) ([ItsdbTop](ItsdbTop))
 
 ## The .tsdbrc file
 
