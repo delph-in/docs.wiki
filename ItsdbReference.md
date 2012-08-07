@@ -14,7 +14,7 @@ profile), the database schema is defined by the file relations, which is
 part of the profile directory. To cope with differences in database
 versions over time, [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
 will always support *reading* from older formats, while *writing* is
-typically limmited to current versions.
+typically limited to current versions.
 
 # Reference
 
