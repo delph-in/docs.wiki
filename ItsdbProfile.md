@@ -3,9 +3,20 @@ tsdb()\]](http://www.delph-in.net/itsdb). For more information, see the
 [User & Reference
 Manual](http://www.delph-in.net/itsdb/publications/manual.pdf).
 
+# Page Status
+
+This page presents user-supplied information, hence may be inaccurate in
+some details, or not necessarily reflect use patterns anticipated by the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct.
+
 Contents
 
-1.  [Overview](#Overview)
+1.  [Page Status](#Page_Status)
+2.  [Overview](#Overview)
     1.  [item](#item)
     2.  [run](#run)
     3.  [parse](#parse)
