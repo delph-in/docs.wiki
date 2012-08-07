@@ -1,6 +1,17 @@
+# Page Status
+
+This page presents user-supplied information, hence may be inaccurate in
+some details, or not necessarily reflect use patterns anticipated by the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct.
+
 Contents
 
-1.  [Updating](#Updating)
+1.  [Page Status](#Page_Status)
+2.  [Updating](#Updating)
     1.  [Fully Automatic Update](#Fully_Automatic_Update)
     2.  [Interactive Update](#Interactive_Update)
 
