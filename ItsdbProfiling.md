@@ -1,10 +1,21 @@
+# Page Status
+
+This page presents user-supplied information, hence may be inaccurate in
+some details, or not necessarily reflect use patterns anticipated by the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) developers. This page
+was initiated by [FrancisBond](FrancisBond); please feel free to make
+additions or corrections as you see fit. However, before revising this
+page, one should be reasonably confident of the information given being
+correct.
+
 Contents
 
-1.  [Parsing](#Parsing)
-2.  [Generation](#Generation)
-3.  [Transfer](#Transfer)
-4.  [Translation](#Translation)
-5.  [Preprocessing](#Preprocessing)
+1.  [Page Status](#Page_Status)
+    1.  1.  [Parsing](#Parsing)
+        2.  [Generation](#Generation)
+        3.  [Transfer](#Transfer)
+        4.  [Translation](#Translation)
+        5.  [Preprocessing](#Preprocessing)
 
 ### Parsing
 
