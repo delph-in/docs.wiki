@@ -5,7 +5,7 @@ It is being written based on my ([FrancisBond](FrancisBond)'s) own
 expereinces with setting up Jacy, and should not in any way be
 considered a knowledgable introduction.
 
-== What do you need ===
+## What do you need
 
 \* types for token manipulation tmt.tdl \* token-mapping-rules tmr/\* \*
 generic-lexical-entries gle.tdl
