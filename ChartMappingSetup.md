@@ -2,8 +2,10 @@ This page describes how to take a grammar without chart mapping, and set
 up the basic infrastructure for chart mapping.
 
 It is being written based on my ([FrancisBond](FrancisBond)'s) own
-expereinces with setting up Jacy, and should not in any way be
-considered a knowledgable introduction.
+experiences with setting up Jacy, and should not in any way be
+considered a reliable introduction, although I will do my best:
+[PeterAdolphs](PeterAdolphs) and [StephanOepen](StephanOepen) hold the
+hidden truth.
 
 ## What do you need
 
