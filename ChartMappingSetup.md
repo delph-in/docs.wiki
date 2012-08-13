@@ -60,3 +60,13 @@ the entire construction.
                         CTO #to ],
                     [ CFROM #from, 
                       CTO #to ] !>].
+
+You also need to add the following to the matrix.tdl:
+
+    ;;; make STEM of type orthog(raphy) to pass up from/to/form
+    sign-min := avm &
+      [ STEM orthog ].
+
+    orthog := cons &
+      [ FROM string,
+        TO string ].
