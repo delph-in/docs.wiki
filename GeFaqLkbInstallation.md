@@ -17,7 +17,7 @@ Some other/older solutions noted below:
 
 ------------------------------------------------------------------------
 
-### Option 1: Install Ubuntu (or another Linux distribution
+### Option 1: Install Ubuntu (or another Linux distribution)
 
 This gives you a full Linux installation, and may be the best choice if
 you want to learn Linux or plan to do a lot of linguistics work on your
@@ -46,7 +46,8 @@ LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/UbuntuLKB).
 
 andLinux is a special Linux version that runs in parallel with Windows.
 For step-by-step instructions on installing it and getting LKB running,
-see this tutorial.
+see [this
+tutorial](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/AndLinuxLKB).
 
 #### Advantages
 
