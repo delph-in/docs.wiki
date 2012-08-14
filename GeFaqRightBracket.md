@@ -1,7 +1,6 @@
 # Grammar Engineering Frequently Asked Questions
 
-== The LKB says I'm missing a right bracket, but I can't figure out
-where. What should I do? ==
+## The LKB says I'm missing a right bracket, but I can't figure out where. What should I do?
 
 This error means that you have a syntax error somewhere near the
 position that the LKB reports, perhaps but not necessarily a missing
@@ -22,6 +21,6 @@ and type in the position number.
 You can scan the area to see if something is obviously missing, but
 usually its more efficient to use the tab indentation of tdl mode to
 find the spot where somethings wrong. See [FAQ: How do I use tab to help
-me figure out where my syntax error is?](GeFaqTabIndentation).
+me figure out where my syntax error is?](GeFaqTabIndentation)
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
