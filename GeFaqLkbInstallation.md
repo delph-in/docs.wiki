@@ -87,4 +87,4 @@ appliance](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
     sluggish speed of a CD drive compared to a hard disk.
 -   Can't install your own software.
 
-[Back to the Grammar Engineering FAQs page](/GrammarEngineeringFaq).
+[Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
