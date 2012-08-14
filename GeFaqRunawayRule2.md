@@ -29,7 +29,7 @@ If (due to lack of memory), the LKB won't display the big generator
 chart in the GUI, you can see it in emacs. Go to the common-lisp buffer
 and type:
 
-(pprint \*gen-chart\*)
+    (pprint *gen-chart*)
 
 Because the generator's search space is larger than the parser's, in
 some cases it's possible that you could run out of chart edges without
@@ -37,7 +37,7 @@ finding all possible realizations, without there actually being any
 illicit recursion involved. You can test this by increasing the number
 of edges. In the emacs buffer common-lisp, do:
 
-(setf \*maximum-number-of-edges\* 8000)
+    (setf *maximum-number-of-edges* 8000)
 
 (This doubles the default setting, and might mean that you end up using
 virtual memory in trying to generate.) Try generating again. If you're
