@@ -15,6 +15,8 @@ with the DELPH-IN software pre-installed which is maintained by UW.
 
 Some other/older solutions noted below:
 
+------------------------------------------------------------------------
+
 ### Option 1: Install Ubuntu (or another Linux distribution
 
 This gives you a full Linux installation, and may be the best choice if
@@ -38,6 +40,8 @@ LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/UbuntuLKB).
     Parallels)
 -   Switching between Linux and Windows requires a reboot.
 
+------------------------------------------------------------------------
+
 ### Option 2: Install andLinux
 
 andLinux is a special Linux version that runs in parallel with Windows.
@@ -55,6 +59,8 @@ see this tutorial.
 -   Requires a lot of RAM, since you're running Windows and Linux
     alongside each other.
 -   Requires Windows.
+
+------------------------------------------------------------------------
 
 ### Option 3: Knoppix+LKB
 
