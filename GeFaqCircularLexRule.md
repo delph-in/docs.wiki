@@ -16,7 +16,7 @@ type of the lexical rule that adds the immediately preceeding affix.
 
 Another possibility (if you're dealing with a highly inflecting
 language) is that you are exceeding the limit on maximal lexical rule
-applications (the value of maximal-lex-rule-applications set in
+applications (the value of **maximal-lex-rule-applications** set in
 lkb/globals.lsp). This value can be changed by editing that file.
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
