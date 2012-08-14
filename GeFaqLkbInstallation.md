@@ -23,7 +23,8 @@ machine. There is far more linguistics software for Linux than for any
 other operating system.
 
 Mayo Kudo and Emily Bender have put together a guide to installing
-Ubuntu and LKB.
+[Ubuntu and
+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/UbuntuLKB).
 
 #### Advantages
 
