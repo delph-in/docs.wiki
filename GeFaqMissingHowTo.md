@@ -29,4 +29,14 @@ for determining which edges (if any) are missing. You can also click on
 an edge and select 'Highlight nodes' from the pop-up menu. This will
 highlight all descendants and ancestors of that edge.
 
+------------------------------------------------------------------------
+
+=== Related topics ===
+
+-   [How do I get the LKB to show me the parse chart?](GeFaqShowChart)
+
+-   [Looking at the parse chart, it seems that I do have an edge that
+    spans the whole chart (accounts for all the words), but the LKB
+    still says no parses found. What might be going on?](GeFaqRootFail)
+
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
