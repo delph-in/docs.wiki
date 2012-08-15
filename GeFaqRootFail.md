@@ -1,8 +1,6 @@
 # Grammar Engineering Frequently Asked Questions
 
-== Looking at the parse chart, it seems that I do have an edge that
-spans the whole chart (accounts for all the words), but the LKB still
-says no parses found. What might be going on? =
+## Looking at the parse chart, it seems that I do have an edge that spans the whole chart (accounts for all the words), but the LKB still says no parses found. What might be going on?
 
 If you have an edge that spans the whole input string, but the LKB still
 says "no parses found", the problem probably lies with the root
