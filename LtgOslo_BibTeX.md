@@ -62,7 +62,7 @@ these or add additional ones, for example:
       @string{A:MONS:04 = {Kristiansand, Norway}}
 
       @inproceedings{Joh:Nyg:04b,
-        author = {Janne Bondi Johannessen and Lars Nygaard},
+        author = {Johannessen, Janne Bondi and Nygaard, Lars},
         title = {Oslo-skogen. {E}n trebank for norsk},
         booktitle = C:MONS:04,
         address = A:MONS:04,
@@ -85,13 +85,17 @@ the *raw* data needs to make available the necessary information. Hence,
 our recommendation is to write out given names in shared BibTeX entries,
 for example:
 
-      author = {Kristina Toutanova and Christoper D. Manning
-                and Dan Flickinger and Stephan Oepen}
+      author = {Toutanova, Kristina and Manning, Christoper D.
+                and Flickinger, Dan and Oepen, Stephan}
 
 In a few corner cases, it may be appropriate to resort to variant ways
 of structuring a list of authors, for example:
 
-      author = {Victoria Rosén and De~Smedt, Koenraad and Paul Meurer},
+      author = {Rosén, Victoria and De~Smedt, Koenraad and Meurer, Paul},
+
+We also recommend specifying names in the format "Family\_Name,
+Given\_Name" so that the family name is explicit, in anticipation of
+bibtex someday handling Asian-style names.
 
 In terms of capitalization of (book) titles, again there will be
 different demands for different channels, and control should largely be
