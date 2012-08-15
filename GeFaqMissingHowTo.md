@@ -31,7 +31,7 @@ highlight all descendants and ancestors of that edge.
 
 ------------------------------------------------------------------------
 
-=== Related topics ===
+### Related topics
 
 -   [How do I get the LKB to show me the parse chart?](GeFaqShowChart)
 
