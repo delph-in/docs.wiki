@@ -14,14 +14,14 @@ The easiest way to do this is with the &lt;! !&gt; notation:
 
 -   &lt;! !&gt; a diff-list with nothing on it.
 
--   &lt;! '''top''' !&gt; a diff-list with one thing on it.
+-   &lt;! top !&gt; a diff-list with one thing on it.
 
--   &lt;! '''top''', '''top''' !&gt; a diff-list with two things on it.
+-   &lt;! top, top !&gt; a diff-list with two things on it.
 
--   &lt;! '''top''', ... !&gt; a diff-list with at least one thing on
-    it: **underconstrained**!
+-   &lt;! top, ... !&gt; a diff-list with at least one thing on it:
+    **underconstrained**!
 
--   \[ LIST.FIRST '''top''' \] a diff-list with top as its first thing:
+-   \[ LIST.FIRST top \] a diff-list with top as its first thing:
     **underconstrained**!
 
 Some of the types defined in matrix.tdl already sufficiently specify the
