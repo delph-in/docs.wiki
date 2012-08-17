@@ -24,6 +24,10 @@ important for Lars Jørgen's thesis):
         compare to ... *She has an appointment at 5 p.m. Saturday to get
         her car fixed.*
 
+# Evaluation Methods
+
+-   Error rate in classifying ambiguous punctuations marks
+
 # Existing Approaches
 
 ## Apache OpenNLP
