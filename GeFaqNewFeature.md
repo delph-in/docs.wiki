@@ -24,7 +24,7 @@ the type **noun** (subtype of **head**):
     noun := head &
        [ CASE case ].
 
-If instead, you tried to do it on noun-lex:
+If instead, you tried to do it on **noun-lex**:
 
     noun-lex := basic-noun-lex & spr-only-lex-item &
        [ SYNSEM.LOCAL.CAT.HEAD noun &
