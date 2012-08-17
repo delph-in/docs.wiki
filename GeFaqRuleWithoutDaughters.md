@@ -9,9 +9,9 @@ appropriate for the rule that you defined, you will get this error. The
 best way to make sure that you inherit the proper features is to make
 your rule a subtype of some type which identifies each of the ARGS
 elements with an appropriate other feature, such as DTR, HEAD-DTR,
-NON-HEAD-DTR. Types which do this include lex-rule, head-initial,
-head-final, and head-only. In fact, to take full advantage of the
-Matrix, you almost certainly want to inherit from much more specific
-subtypes of those types.
+NON-HEAD-DTR. Types which do this include **lex-rule**,
+**head-initial**, **head-final**, and **head-only**. In fact, to take
+full advantage of the Matrix, you almost certainly want to inherit from
+much more specific subtypes of those types.
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
