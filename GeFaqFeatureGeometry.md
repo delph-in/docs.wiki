@@ -89,8 +89,9 @@ itself, or the SYNSEM of its ARGS). Inside SYNSEM, one finds:
     solution. Like OPT, signs don't specify their own DEF-OPT value, but
     rather the DEF-OPT value of their dependents.
 
-LIGHT a feature useful for handling phenomena that distinguish words (or
-word-like small phrases) from phrases (see Abeille and Godard 2003).
+-   LIGHT a feature useful for handling phenomena that distinguish words
+    (or word-like small phrases) from phrases (see Abeille and Godard
+    2003).
 
 -   MODIFIED a feature used in the analysis of modification to control
     spurious ambiguity in the case of left and right modifiers.
