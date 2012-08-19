@@ -4761,6 +4761,8 @@
     uebersetzer-englisch-niederlaendisch\.at\.cr
     simultandolmetscher\.9gb\.de
     sprachenfokus\.eo3\.de
+    open-mic\.tv
+    missoldppi\.co
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
