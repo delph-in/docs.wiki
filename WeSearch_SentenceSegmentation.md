@@ -77,8 +77,7 @@ Compared two maximum entropy systems - one with which benefits from
 domain and genre specific intuitions (features such as honourifics,
 company status designations, and another which is designed to be more
 portable. The features also include membership of words in a list of
-'induced' abbreviations - but no details are given as to how this list
-is compiled.
+abbreviations induced from the labeled training data.
 
 The tailored features give 0.8% points improvement in accuracy, with an
 accuracy of 98.8% on when trained on sections 00-24 WSJ, and tested on
