@@ -18,11 +18,10 @@ dative:
     nom+acc := case.
     nom := nom+acc.
     acc := nom+acc.
-    }}
 
-    Given this hierarchy, "The case is not dative" (equivalently, "The case is nominative or accusative") can be expressed thus:
+Given this hierarchy, "The case is not dative" (equivalently, "The case
+is nominative or accusative") can be expressed thus:
 
-    {{{
     [ CASE nom+acc ].
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
