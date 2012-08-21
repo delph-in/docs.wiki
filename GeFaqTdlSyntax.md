@@ -173,7 +173,7 @@ up.\]
     should I do?](GeFaqNewFeature)
 
 -   [The LKB says I have an error at position number 873. How do I
-    figure out where that is in my file?](/GeFaqTypeGotoChar)
+    figure out where that is in my file?](GeFaqGotoChar)
 
 -   [What's a difference list, and why do we use them?](GeFaqDiffList)
 
