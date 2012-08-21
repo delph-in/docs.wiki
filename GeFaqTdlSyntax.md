@@ -166,7 +166,8 @@ up.\]
 
 ### Related topics
 
--   [GeFaqTabIndentation](GeFaqTabIndentation)
+-   [How do I use tab to help me figure out where my syntax error
+    is?](GeFaqTabIndentation)
 
 -   [I'm trying to add a new feature, and the LKB doesn't like it. What
     should I do?](GeFaqNewFeature)
