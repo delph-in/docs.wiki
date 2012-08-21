@@ -139,7 +139,8 @@ variations:
 
     old-type :+ "I had to add some documentation here".
 
--   The LKB provides abbreviations for lists and difference lists:
+-   The LKB provides abbreviations for lists and [difference
+    lists](GeFaqDiffList):
 
 -   \* An empty list: \[ FEATURE &lt; &gt; \]
 
@@ -165,12 +166,17 @@ up.\]
 
 ### Related topics
 
-[GeFaqTabIndentation](GeFaqTabIndentation) [I'm trying to add a new
-feature, and the LKB doesn't like it. What should I
-do?](GeFaqNewFeature) [The LKB says I have an error at position number
-873. How do I figure out where that is in my file?](/GeFaqTypeGotoChar)
-[What's a difference list, and why do we use them?](GeFaqDiffList) [What
-is a type addendum statement, and when should I use
-one?](GeFaqTypeAddendum)
+-   [GeFaqTabIndentation](GeFaqTabIndentation)
+
+-   [I'm trying to add a new feature, and the LKB doesn't like it. What
+    should I do?](GeFaqNewFeature)
+
+-   [The LKB says I have an error at position number 873. How do I
+    figure out where that is in my file?](/GeFaqTypeGotoChar)
+
+-   [What's a difference list, and why do we use them?](GeFaqDiffList)
+
+-   [What is a type addendum statement, and when should I use
+    one?](GeFaqTypeAddendum)
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
