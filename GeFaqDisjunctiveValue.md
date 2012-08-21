@@ -33,8 +33,9 @@ nom+dat subsume nom and acc and nom and dat, respectively.
 
 ### Related topics
 
-[How do I constrain something to be not of a certain
-value?](GeFaqNegValue) [How do I browse the type
-hierarchy?](GeFaqViewHierarchy)
+-   [How do I constrain something to be not of a certain
+    value?](GeFaqNegValue)
+
+-   [How do I browse the type hierarchy?](GeFaqViewHierarchy)
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
