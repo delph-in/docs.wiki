@@ -4763,6 +4763,7 @@
     sprachenfokus\.eo3\.de
     open-mic\.tv
     missoldppi\.co
+    texturedroots\.com
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
