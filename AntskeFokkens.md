@@ -7,5 +7,5 @@ currently working at DFKI Berlin.
 I am working on Metagrammar engineering as part of the [LinGO Grammar
 Matrix](/%5Bhttp%3A//wiki.delph-in.net/moin/MatrixTop)\].
 
-Please check out my
-[Homepage](/%5Bhttp%3A//www.coli.uni-saarland.de/%7Eafokkens)\]
+Please check out my [home
+page](http://www.coli.uni-saarland.de/~afokkens)
