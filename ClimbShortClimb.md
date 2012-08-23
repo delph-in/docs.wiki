@@ -16,10 +16,27 @@ restricted version and a more robust version)
     provide a good starting point to go back to an old analysis after a
     long time
 
-# Instructions
+# General Instructions
 
--   SHORT-CLIMB can be obtained from X
+-   SHORT-CLIMB can be obtained by contacting
+    [AntskeFokkens](AntskeFokkens) (the code can be downloaded directly
+    soon)
 
 -   Please send questions and bugs reports to
     [AntskeFokkens](AntskeFokkens) by email (for bug reports: include
     your library and the to-be-modified TDL file)
+
+# Creating a SHORT-CLIMB library
+
+Default settings:
+
+-   SHORT-CLIMB (short\_climb.py) lives in a subdirectory of the grammar
+-   CLIMB libraries live in a subdirectory of the grammar called climb
+
+To change these defaults adapt the following lines in short\_climb.py:
+
+    path = '../climb/'
+    gram_path = '../'
+
+where gram\_path should lead to the directory of the grammar and path to
+the directory of CLIMB libraries.
