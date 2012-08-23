@@ -28,7 +28,7 @@ restricted version and a more robust version)
 
 # Creating a SHORT-CLIMB library
 
-==Default settings==
+## Default settings
 
 -   SHORT-CLIMB (short\_climb.py) lives in a subdirectory of the grammar
 -   CLIMB libraries live in a subdirectory of the grammar called climb
@@ -41,7 +41,7 @@ To change these defaults adapt the following lines in short\_climb.py:
 where gram\_path should lead to the directory of the grammar and path to
 the directory of CLIMB libraries.
 
-==CLIMB Library definitions==
+## CLIMB Library definitions
 
 SHORT-CLIMB can insert and remove types, add new properties to types and
 remove properties from types. These operations are evoked from
