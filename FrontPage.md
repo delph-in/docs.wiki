@@ -36,37 +36,6 @@ will contribute to these pages over time.
     -   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
         LKB-compatible precision grammars
 
-    -   [Climb](/CLIMBTop): Tools to support grammar development of
-        LKB-compatible precision grammars
+------------------------------------------------------------------------
 
-    -   [Redwoods](RedwoodsTop): HPSG Treebank Comprised of Analyses
-        from the ERG
-
-    -   [RMRS](RmrsTop): (Robust) Minimal Recursion Semantics --- Theory
-        and Implementation
-
-    -   Shared Corpora, Treebanks
-        -   [MRS Test Suite](MatrixMrsTestSuite): Core Test Suite (\~100
-            sentences)
-
-        -   [Cathedral and the Bazaar](MatrixMrsCatb): Parallel Corpus
-            based on an Open Source Essay (\~800 sentences)
-
-    -   [Grammar discussions](GrammarDiscussionsTop): Discussions for
-        grammar developers (analyses, terminology, harmonization, …)
-
-    -   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
-        specifications)
-
-# Further Information
-
-Additional information about the Deep Linguistic Processing with HPSG
-Initiative (DELPH-IN) is available from the [DELPH-IN home
-page](http://www.delph-in.net/), including pointers to on-line
-information for most of the DELPH-IN resources, a bibliography of select
-background publications, and links to electronic copies in most cases.
-
-There is a collection of [DELPH-IN mailings
-lists](http://lists.delph-in.net/) to which users can subscribe on-line
-and browse archives of previous postings through the [DELPH-IN mailing
-list](http://lists.delph-in.net/) manager.
+:warning:
