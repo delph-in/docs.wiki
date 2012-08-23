@@ -36,3 +36,15 @@ And some [Frequently Asked Questions](RmrsFaq).
 
 For computing equivalence (i.e. isomorphism) of two MRSs (note, not
 accounting for RMRS), please see [MrsIsomorphism](MrsIsomorphism).
+
+Some introductory slides for MRS:
+
+-   Yi's grammar engineering course
+    [slides](http://www.coli.uni-saarland.de/~yzhang/ge-ss08/lecture-05.pdf)
+
+-   Valia and Markus's [slides](http://www.let.rug.nl/egg/mrs.pdf) from
+    an [ESSLLI 2004 course](http://www.let.rug.nl/egg/esslli04.php3) in
+    Nancy
+
+-   Kostadin Cholakov's
+    [slides](http://www.coli.uni-saarland.de/~kordoni/courses/ss07/mrs_presentation.pdf)
