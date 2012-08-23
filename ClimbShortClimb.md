@@ -49,10 +49,97 @@ SHORT-CLIMB can insert and remove types, add new properties to types and
 remove properties from types. These operations are evoked from
 statements in CLIMB libraries. Examples are provided below
 
+### input files
+
+    input=gram_part.tdl
+
+states that gram\_part.tdl should be included in the modification
+process. Statements regarding types that are defined in tdl files that
+are not defined as input will be ignored. I will use the term *input
+files* to refer to files defined as input below.
+
+### removing types
+
     remove=type_name
 
-removes all type definitions with type\_name from grammar
+removes all type definitions with type\_name from the input files.
 
     remove=type_name,addendum
 
-removes all addenda to type with type\_name from grammar
+removes all addenda to type with type\_name from the input files.
+
+### inserting new types
+
+    location=type_name
+    my_new_type := supertype &
+     [ PATH.FEATURE value ].
+
+inserts the definition of my\_new\_type above the type definition of
+type\_name in the grammar. If type\_name is removed by another
+statement, my\_new\_type will replace the old type. If type\_name does
+not occur in any of the input files, the statement will be ignored.
+location=type\_name followed by a tdl definition can also be used to
+insert addenda.
+
+### adding properties to types
+
+    type_name := new_supertype &
+     [ NEW_PROPERTY new_value ].
+
+adds *new\_supertype* as a supertype and \[ NEW\_PROPERTY new\_value \]
+as a new value to the definition of type\_name. If type\_name does not
+occur in the input files, this definition will be ignored. (A location
+must be defined to insert completely new definitions)
+
+    type_name :+ new_supertype &
+     [ NEW_PROPERTY new_value ].
+
+will add these properties to the addenda of type\_name. If type\_name
+does not have an addendum yet, it will be created. If type\_name does
+not occur at all in the input files, this statement will be ignored. (A
+location must be defined to insert completely new definitions)
+
+### removing properties from types
+
+    type_name :- old_supertype &
+     [ OLD_PROPERTY old_value ]. 
+
+removes the supertype *old\_supertype* and constraint \[ OLD\_PROPERTY
+old\_value \] from type *type\_name*. As for the above: this statement
+is ignored if type\_name does not occur in the input files. Careful with
+lists and diff-lists:
+
+-   If the only type or constraint of a list is removed, the entire list
+    is removed
+-   Properties of elements on a list can be removed, but an element
+    cannot be removed completely from the list
+
+<!-- -->
+
+    type_name :- [ MY-DLIST <! [ ], old_type, [ ] !>
+
+removes the constraint old\_type *from the second element on the
+diff-list. Other constraints on this element will be maintained. If no
+other constraints are defined, it will be replaced by \[ \] in the new
+grammar. The first and last element on the diff-list will remain
+untouched*
+
+    type_name :- [ MY-DLIST <! [ ], [ OLD_C old_v ], [ ] !>
+
+removes the feature-value pair \[ OLD\_C old\_v \] from the second
+element on the diff-list. Again, other constraints on this element will
+be maintained and it will be replaced by \[ \], if \[ OLD\_C old\_v \]
+was the only constraint defined on the second element and no specific
+type was given for it.
+
+NB. To change the number of elements on a list, use the complete
+replacement option (see below)
+
+### completely redefining a type
+
+    complete=on
+    type_name := supertype &
+     [ SOME_CONSTRAINT value ].
+
+replaces the type definition of type\_name in the original grammar by
+the new definition below.
