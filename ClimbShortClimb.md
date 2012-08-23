@@ -22,7 +22,7 @@ restricted version and a more robust version)
     [AntskeFokkens](AntskeFokkens) (the code can be downloaded directly
     soon)
 
--   Please send questions and bugs reports to
+-   Please send request, questions and bugs reports to
     [AntskeFokkens](AntskeFokkens) by email (for bug reports: include
     your library and the to-be-modified TDL file)
 
@@ -32,6 +32,8 @@ restricted version and a more robust version)
 
 -   SHORT-CLIMB (short\_climb.py) lives in a subdirectory of the grammar
 -   CLIMB libraries live in a subdirectory of the grammar called climb
+-   CLIMB libraries define which .tdl files must be manipulated: all
+    other parts of the grammar will be copied
 
 To change these defaults adapt the following lines in short\_climb.py:
 
