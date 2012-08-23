@@ -17,9 +17,9 @@ find yourself doing often include:
     "Parse &gt; Input" from the LKB Top menu. The shortcut for getting
     this command is C-c p.
 
--   (lui-initialize): Start the LUI interface.
+-   (lkb::lui-initialize): Start the LUI interface.
 
--   (lui-shutdown): Shut down the LUI interface and return to CLIM.
+-   (lkb::lui-shutdown): Shut down the LUI interface and return to CLIM.
 
 -   (setf \*maximum-number-of-edges\* 10000) increase edge limit to find
     deeper parses
