@@ -118,11 +118,11 @@ lists and diff-lists:
 
     type_name :- [ MY-DLIST <! [ ], old_type, [ ] !>
 
-removes the constraint old\_type *from the second element on the
+removes the constraint *old\_type* from the second element on the
 diff-list. Other constraints on this element will be maintained. If no
 other constraints are defined, it will be replaced by \[ \] in the new
 grammar. The first and last element on the diff-list will remain
-untouched*
+untouched
 
     type_name :- [ MY-DLIST <! [ ], [ OLD_C old_v ], [ ] !>
 
