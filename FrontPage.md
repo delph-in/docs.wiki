@@ -36,7 +36,7 @@ will contribute to these pages over time.
     -   [Matrix](MatrixTop): Starter-Kit for rapid prototyping of
         LKB-compatible precision grammars
 
-    -   [CLIMB](/CLIMBTop): Tools to support grammar development of
+    -   [Climb](/CLIMBTop): Tools to support grammar development of
         LKB-compatible precision grammars
 
     -   [Redwoods](RedwoodsTop): HPSG Treebank Comprised of Analyses
