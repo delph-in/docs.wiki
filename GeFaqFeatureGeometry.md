@@ -49,8 +49,8 @@ In addition, phrases and lex-rules also have the following:
 Headed-phrases further have:
 
 -   HEAD-DTR the sign that is the head-daughter, linked (by
-    basic-head-only, basic-head-final, or head-initial) to the
-    appropriate element of the ARGS list.
+    **basic-head-only**, **basic-head-final**, or **head-initial**) to
+    the appropriate element of the ARGS list.
 
 Binary headed-phrases have an analogous feature
 
