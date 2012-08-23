@@ -7,15 +7,15 @@ you can of course type arbitrary Lisp code there (including any
 functions defined in the LKB system). Some useful things that you might
 find yourself doing often include:
 
--   (read-script-file-aux "/path/to/lkb/script"): This is the same as
-    "Load &gt; Complete grammar..." from the LKB Top menu, except that
-    any errors or warnings are printed out in the emacs buffer instead
-    of the LKB Top menu window, which can be useful. The shortcut for
-    getting this command is C-c g.
+-   (lkb::read-script-file-aux "/path/to/lkb/script"): This is the same
+    as "Load &gt; Complete grammar..." from the LKB Top menu, except
+    that any errors or warnings are printed out in the emacs buffer
+    instead of the LKB Top menu window, which can be useful. The
+    shortcut for getting this command is C-c g.
 
--   (do-parse-tty "example sentence"): This is the same as "Parse &gt;
-    Input" from the LKB Top menu. The shortcut for getting this command
-    is C-c p.
+-   (lkb::do-parse-tty "example sentence"): This is the same as
+    "Parse &gt; Input" from the LKB Top menu. The shortcut for getting
+    this command is C-c p.
 
 -   (lui-initialize): Start the LUI interface.
 
