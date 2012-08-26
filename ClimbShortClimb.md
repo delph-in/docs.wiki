@@ -22,7 +22,7 @@ restricted version and a more robust version)
     [AntskeFokkens](AntskeFokkens) (the code can be downloaded directly
     soon)
 
--   Please send request, questions and bugs reports to
+-   Please send requests, questions and bugs reports to
     [AntskeFokkens](AntskeFokkens) by email (for bug reports: include
     your library and the to-be-modified TDL file)
 
