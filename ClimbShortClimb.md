@@ -142,4 +142,4 @@ replacement option (see below)
      [ SOME_CONSTRAINT value ].
 
 replaces the type definition of type\_name in the original grammar by
-the new definition below.
+the new definition below *complete=on*.
