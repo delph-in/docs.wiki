@@ -23,8 +23,8 @@ restricted version and a more robust version)
     soon)
 
 -   Please send requests, questions and bugs reports to
-    [AntskeFokkens](AntskeFokkens) by email (for bug reports: include
-    your library and the to-be-modified TDL file)
+    [AntskeFokkens](AntskeFokkens) by email (for bug reports: please
+    include your library and the to-be-modified TDL file)
 
 # Creating a SHORT-CLIMB library
 
