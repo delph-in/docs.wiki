@@ -166,9 +166,9 @@ because this would introduce massive spurious ambiguity. At each point,
 the grammar can create trees where the head combines with elements to
 its left and trees where it combines with elements to its right until
 the sentence is parsed. If the input sentence is grammatical, none of
-these trees will lead to a failure. We therefore force the grammar to
-first combine with all elements on its right and then with all elements
-to its left.
+these trees will lead to a failure. We therefore force the verb to first
+combine with all elements on its right and then with all elements to its
+left.
 
 The idea behind the analysis is that as soon as a head-final-rule has
 been applied in a parse, all head-initial-rules are blocked from
@@ -213,10 +213,10 @@ Verbs start out with the value \[MC na\]. Both head-final and
 head-initial rules require this value on their head-daughter. The value
 of MC is passed up to the mother, each time a head-initial rule applies.
 The head-final rule, on the other hand, assigns the value bool (for
-boolean) to MC, so that nor head-final rules, nor head-initial rules can
-apply thereafter. The file roots.tdl specifies that only sentences with
-the value \[MC +\] are acceptable main clauses. The grammar will thus
-only accept sentences where the head-final rule has applied exactly
+boolean) to MC, so that neither head-final rules, nor head-initial rules
+can apply thereafter. The file roots.tdl specifies that only sentences
+with the value \[MC +\] are acceptable main clauses. The grammar will
+thus only accept sentences where the head-final rule has applied exactly
 once, placing the head of the sentence in second position.
 
 ## Auxiliary Word Order - VP-complements
@@ -423,16 +423,16 @@ basic-marker-comp-phrase functions in the exact same manner as
 basic-head- comp-phrase, except that the phrase does not share the value
 of the feature HEAD from its marker-daughter (equivalent to the
 head-daughter in a head-complement- phrase). Matrix.tdl also contains a
-marker-initial-phrase and a marker-nal-phrase, modelled after
-head-initial and head-nal to take care of the word order of the
+marker-initial-phrase and a marker-final-phrase, modeled after
+head-initial and head-final to take care of the word order of the
 marker-daughter and non-marker-daughter. In the case of disharmonic word
 order between auxiliary-complement and verb-object structure, it is used
-because, nor- mally, both verbal and non-verbal complements are combined
+because, normally, both verbal and non-verbal complements are combined
 with their head using the basic-head-complement-rule. When auxiliaries
-have different word order con- straints from main-verbs, the usual
+have different word order constraints from main-verbs, the usual
 solution is to introduce two head-complement- rules with different word
 order, one restricted to head-daughters whose head is \[AUX −\], and one
-restricted to \[AUX +\] head-daughters. However, when the aux- iliary
+restricted to \[AUX +\] head-daughters. However, when the auxiliary
 takes V-complements, it raises the main verb’s complements. It will head
 phrases that must combine with non-verbal complements using a
 head-complement rule requiring \[AUX −\] head-daughters. For this
@@ -440,10 +440,10 @@ reason, we use an auxiliary-rule that does not share all head-features
 with its head-daughter.
 
 The aux-comp-phrase states that its marker-daughter’s head bears the
-feature- value pair \[AUX +\], and that the non-marker-daughter must be
-a verb (\[HEAD verb\]). Since the head-value of the marker-daughter is
-not shared with the phrase, the value of the AUX remains underspecified.
-The phrase does receive the value from the FORM-feature from its
+feature-value pair \[AUX +\], and that the non-marker-daughter must be a
+verb (\[HEAD verb\]). Since the head-value of the marker-daughter is not
+shared with the phrase, the value of the AUX remains underspecified. The
+phrase does receive the value from the FORM-feature from its
 marker-daughter. Auxiliaries can combine with their verbal complement
 using the aux-comp-phrase. Because they have an underspecified
 AUX-value, the newly created phrase may become head of a head-
