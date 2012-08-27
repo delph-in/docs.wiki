@@ -122,8 +122,8 @@ implementing the entire phenomenon from scratch. If, for instance, the
 language in question has determiners that can appear on either side of
 the noun, this can be implemented by choosing “before” as word order.
 This allows you to add determiners and the customization system will
-provide a head-final specifier-head-rule. All additions needed are a
-copy of the existing specifier-head-rule called “head-specifier-rule”
+provide a head-final specifier-head-rule. The only additions needed are
+a copy of the existing specifier-head-rule called “head-specifier-rule”
 that is head-initial instead of head-final in the language’s types file,
 and a rule inheriting from this additional type in rules.tdl.
 
