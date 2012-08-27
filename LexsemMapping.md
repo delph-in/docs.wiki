@@ -123,8 +123,8 @@ only the MWE I think we want:
     x9:_dog_n_1 = guard_dog_n1
     x14:_guard_n_1 = guard_n1
 
-A guard dog is a dog, which has something to do with a guard, so
-everything works in the end.
+A guard dog is a dog, which has something to do with a guard, so we
+imply x9:\_dog\_n\_1 = dog\_n1 through the magic of hypernymy.
 
 One could think of something like:
 
