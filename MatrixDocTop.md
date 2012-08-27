@@ -95,7 +95,10 @@ prevent such scenarios. You can download a file called *choices* that
 contains the definitions you provided through the web-interface. **It is
 recommended to download and save the latest version of your choice file
 regularly**, so that you have a recent working version at hand when
-something goes wrong later in the process.
+something goes wrong later in the process. It may sometimes be easiest
+to directly edit the choices file, rather than going through the
+customization web-interface. This should be done with care, however,
+because there is an additional risk of inserting typos.
 
 Downloading and testing the grammar is also the best way to find out how
 alternative options provided by the questionnaire behave. If the
@@ -133,3 +136,27 @@ helpful to report such cases to <matrix-dev@uw.edu>**, so that we can
 correct or extend the libraries in question.
 
 # References
+
+\* Emily M. Bender and Dan Flickinger. 2005. Rapid prototyping of
+scalable grammars: Towards modularity in extensions to a
+language-independent core. In Proceedings of the 2nd International Joint
+Conference on Natural Language Processing IJCNLP-05 (Posters/Demos),
+Jeju Island, Korea.
+
+-   Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The
+    grammar matrix: An open-source starter-kit for the rapid development
+    of cross-linguistically consistent broad-coverage precision
+    grammars. In John Carroll, Nelleke Oostdijk, and Richard Sutcliffe,
+    editors, Proceedings of the Workshop on Grammar Engineering and
+    Evaluation at the 19th International Conference on Computational
+    Linguistics, pages 8–14, Taipei, Taiwan.
+-   Emily M. Bender, Scott Drellishak, Antske Fokkens, Michael Wayne
+    Goodman, Daniel P. Mills, Laurie Poulson, and Safiyyah Saleem. 2010.
+    Grammar Prototyping and Testing with the LinGO Grammar Matrix
+    Customization System. In Proceedings of ACL 2010 Software
+    Demonstrations.
+-   Emily M. Bender. 2010. Reweaving a grammar for Wambaya: A case study
+    in grammar engineering for linguistic hypothesis testing. Linguistic
+    Issues in Language Technology, 3(3):1–34.
+-   Ann Copestake. 2002. Implementing Typed Feature Structure Grammars.
+    CSLI Publications, Stanford, CA.
