@@ -30,7 +30,7 @@ phenomena.
 
 # Libraries
 
--   [MatrixDoc/WordOrder](/Word%20Order)
+-   [Word Order](MatrixDoc_WordOrder)
 
 # How to use this information
 
