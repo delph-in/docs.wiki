@@ -62,4 +62,74 @@ curiousity about the ongoing work.
 
 Feedback and tips on future plans are very welcome!
 
+= General instructions on how to use the questionnaire =
+
+We attempt to formulate questions in such a way that they are
+understandable for people with a background in linguistics, but it is
+not a trivial task to provide brief and clear questions. Moreover,
+consequences of combining seemingly independent properties are not
+always apparent on the surface. Finally, it may not be clear for a user
+which options should be selected in case the exact behavior of the
+language is not provided. This section provides some general remarks on
+how to use the questionnaire.
+
+## Working with the questionnaire
+
+### Customization work flow
+
+The process of filling out the questionnaire is similar to the process
+of grammar engineering in general. Just as for grammar engineering, **it
+is essential to create, load and test the grammar at regular intervals
+during the process**. A vital part of the testing process, even at the
+customization stage is the development of **test data containing both
+grammatical and ungrammatical examples** which should be maintained and
+updated throughout the process.
+
+When taking full advantage of the implementations provided by the
+customization system, the starting grammar will have a reasonable size
+and several interacting phenomena. Finding and correcting errors through
+the customization system can therefore become a complex and cumbersome
+task. Regularly testing whether the current choices can create a grammar
+that loads, and whether this grammar reveals the expected behavior may
+prevent such scenarios. You can download a file called *choices* that
+contains the definitions you provided through the web-interface. **It is
+recommended to download and save the latest version of your choice file
+regularly**, so that you have a recent working version at hand when
+something goes wrong later in the process.
+
+Downloading and testing the grammar is also the best way to find out how
+alternative options provided by the questionnaire behave. If the
+behavior of the grammar is unexpected or if you suspect the created
+grammar is due to a bug in the system, **please contact the matrix
+developers by sending an e-mail to <matrix-dev@uw.edu> with your
+choices-file attached**. Choices files containing errors or incompatible
+properties should be captured by the customization system’s validation
+component (providing red asterikses), so any set of choices provided
+through the web-interface that fails to create a grammar, or any grammar
+that cannot load in the LKB (Copestake, 2002) points to a bug in the
+customization system.
+
+### When the exact behavior of your language is missing
+
+If the exact behavior found in your language is not provided by the
+system, it is generally worth-while to check whether there are options
+that cover a part of the data or slightly overgenerates. Making minor
+changes to an existing implementation is generally faster than
+implementing the entire phenomenon from scratch. If, for instance, the
+language in question has determiners that can appear on either side of
+the noun, this can be implemented by choosing “before” as word order.
+This allows you to add determiners and the customization system will
+provide a head-final specifier-head-rule. All additions needed are a
+copy of the existing specifier-head-rule called “head-specifier-rule”
+that is head-initial instead of head-final in the language’s types file,
+and a rule inheriting from this additional type in rules.tdl.
+
+It may be the case that the customization system provides the necessary
+options for a particular phenomenon, but made assumptions or
+generalizations that do not correspond to the exact behavior of the
+language. In most cases, such short-comings are due to lack of data when
+the phenomenon was added to the customization system. **It is extremely
+helpful to report such cases to <matrix-dev@uw.edu>**, so that we can
+correct or extend the libraries in question.
+
 # References
