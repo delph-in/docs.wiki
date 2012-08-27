@@ -87,7 +87,11 @@ free order without introducing spurious ambiguity. Complete free word
 order is therefore (at present) only allowed when the language allows
 only one auxiliary to occur per clause. Else, the grammar obliges
 auxiliaries to be immediately adjacent to their complement, i.e. the
-verbal forms are placed in a verbal cluster.
+verbal forms are placed in a verbal cluster. We are not aware languages
+allowing multiple auxiliaries per clause that do not form a verbal
+cluster, but we know that the current possibilities do not cover all
+languages: Bulgarian clauses may contain two verbal clusters, our
+grammars only allow for one.
 
 # Word order analyses
 
@@ -99,7 +103,7 @@ of interest to users new to grammar engineering with the LKB (Copestake,
 ## General remarks
 
 Even though changes and extensions will be made almost exclusively to
-the lan- guage specific files, it is important to have a good
+the language specific files, it is important to have a good
 understanding of the structure of matrix.tdl for two reasons. First,
 most language specific types inherit from one or more types defined in
 matrix.tdl, and it may be necessary to examine their definitions when
@@ -126,15 +130,7 @@ Matrix) also contains some basic information as to what information is
 provided in the language specific files and which properties are
 inherited from matrix.tdl. The analysis for free word order languages
 and verb- second languages involved some choices between alternative
-possibilities and are 2We are not aware languages allowing multiple
-auxiliaries per clause that do not form a verbal cluster, but we know
-that the current possibilities do not cover all languages: Bulgarian
-clauses may contain two verbal clusters, our grammars only allow for
-one.
-
-slightly more complex. Sections 3.3 and 3.4 provide a brief description
-of the implementations of auxiliary structures with VP and V-complements
-respectively.
+possibilities and are slightly more complex.
 
 ## Basic Word Order
 
@@ -169,19 +165,21 @@ assigned, the grammars add the constraint \[SUBJ &lt; &gt;\] to the
 valency lists of head-daughters of head-complement-phrases. This
 constraint prevents verbs from combining with an object before picking
 up their subject. As a consequence, objects may not be placed between
-the verb and its subject. This approach no longer works when
-accommodating auxiliary structures for languages where the auxiliary
-takes a VP-complement (see Section 3.3.2). In that case, the position of
-the subject is guaranteed by the requirement that the head- daughter may
-not have combined with any other elements before picking up their
-subject. This behavior is achieved by the features LIGHT and HC-LIGHT.
-Head- subject phrases must have a daughter that has a (local) value of
-\[LIGHT +\]. The value of LIGHT in a phrase is always identical to the
-HC-LIGHT value of its head- daughter. Verbs in VSO and OSV languages
-have the property \[HC-LIGHT −\] as part of their category information.
-When they become head of a phrase, this phrase will be \[LIGHT −\],
-preventing the newly formed phrase to become head of a phrase requiring
-\[LIGHT +\] head-daughters, such as the head-subject-phrase.
+the verb and its subject.
+
+This approach no longer works when accommodating auxiliary structures
+for languages where the auxiliary takes a VP-complement. In that case,
+the position of the subject is guaranteed by the requirement that the
+head- daughter may not have combined with any other elements before
+picking up their subject. This behavior is achieved by the features
+LIGHT and HC-LIGHT. Head- subject phrases must have a daughter that has
+a (local) value of \[LIGHT +\]. The value of LIGHT in a phrase is always
+identical to the HC-LIGHT value of its head- daughter. Verbs in VSO and
+OSV languages have the property \[HC-LIGHT −\] as part of their category
+information. When they become head of a phrase, this phrase will be
+\[LIGHT −\], preventing the newly formed phrase to become head of a
+phrase requiring \[LIGHT +\] head-daughters, such as the
+head-subject-phrase.
 
 ### Verb-initial and verb-final word order
 
@@ -201,27 +199,33 @@ its left and trees where it combines with elements to its right until
 the sentence is parsed. If the input sentence is grammatical, none of
 these trees will lead to a failure. We therefore force the grammar to
 first combine with all elements on its right and then with all elements
-to its left. The idea behind the analysis is that as soon as a
-head-final-rule has been applied in a parse, all head-initial-rules are
-blocked from applying. The customization system adds a new feature
-\[ATTACH xmod\] to the synsem in the language specific file. The value
-xmod is defined in the grammar matrix with a similar purpose in mind to
-deal with flexible word order of modifiers. For both head-initial and
-head-final phrases, a subtype is introduced, called head-
-initial-head-nexus and head-final-head-nexus, respectively. The
-head-initial-head- nexus phrases introduce the constraint \[ATTACH
+to its left.
+
+The idea behind the analysis is that as soon as a head-final-rule has
+been applied in a parse, all head-initial-rules are blocked from
+applying. The customization system adds a new feature \[ATTACH xmod\] to
+the synsem in the language specific file. The value xmod is defined in
+the grammar matrix with a similar purpose in mind to deal with flexible
+word order of modifiers.
+
+For both head-initial and head-final phrases, a subtype is introduced,
+called head- initial-head-nexus and head-final-head-nexus, respectively.
+The head-initial-head- nexus phrases introduce the constraint \[ATTACH
 notmod-or-lmod\] on their head- daughter’s synsem, and the feature-value
 pair \[ATTACH lmod\] on their own synsem. The value notmod-or-lmod
 unifies with lmod, so head-initial-head-nexus phrases can apply
-sequentially until all arguments right of the head are found. The
-head-final-head-nexus phrase applies no constraints to the
+sequentially until all arguments right of the head are found.
+
+The head-final-head-nexus phrase applies no constraints to the
 ATTACH-feature of its head-daughter, allowing it to apply any time. The
 phrase itself is \[ATTACH rmod\]. The value rmod does not unify with
 notmod-or-lmod preventing head- initial-head-nexus phrases from applying
-after a head-final-head-nexus phrase has applied. All head-final phrases
-inherit from head-final-head-nexus, and all head-initial phrases from
-head-initial-head-nexus. As a result, head-initial phrases can never
-apply after a head-final phrase has applied.
+after a head-final-head-nexus phrase has applied.
+
+All head-final phrases inherit from head-final-head-nexus, and all
+head-initial phrases from head-initial-head-nexus. As a result,
+head-initial phrases can never apply after a head-final phrase has
+applied.
 
 ### Verb-second word order
 
@@ -253,17 +257,20 @@ basic-head-complement- phrase that (among others) also combines verbs
 with their object. Your language.tdl file contains a general type
 representing auxiliaries which specifies that their verbal complement
 must have an empty complement list (\[VAL.COMPS &lt;
-\[LOCAL.CAT.VAL.COMPS &lt; &gt;\] &gt; \]). 3.3.1 SOV, VOS, SVO, OVS
-word order When auxiliary-complement order and verb-object order are
-harmonic (i.e. identical), the grammar does not contain any additions to
-word order rules or constraints to ensure its correct behavior.
-Disharmonic order is implemented as fol- lows. First, the grammar will
-contain two head-complement-phrases: one that has head-final and one
-with head-initial word order. The rule that represents auxiliary-
-complement order is restricted to apply to head-daughters with a head
-feature value \[HEAD verb & \[ AUX + \]\] only. The head-complement-rule
-that is used to combine the main verb with its object will bear the
-constraint \[AUX −\] on its head-daughter.
+\[LOCAL.CAT.VAL.COMPS &lt; &gt;\] &gt; \]).
+
+### SOV, VOS, SVO, OVS word order
+
+When auxiliary-complement order and verb-object order are harmonic (i.e.
+identical), the grammar does not contain any additions to word order
+rules or constraints to ensure its correct behavior. Disharmonic order
+is implemented as fol- lows. First, the grammar will contain two
+head-complement-phrases: one that has head-final and one with
+head-initial word order. The rule that represents auxiliary- complement
+order is restricted to apply to head-daughters with a head feature value
+\[HEAD verb & \[ AUX + \]\] only. The head-complement-rule that is used
+to combine the main verb with its object will bear the constraint \[AUX
+−\] on its head-daughter.
 
 ### VSO and OSV word order
 
@@ -693,37 +700,27 @@ of the object, with free subject word order.
     open-source starter-kit for the rapid development of
     cross-linguistically consistent broad-coverage precision grammars.
     In John Carroll, Nelleke Oostdijk, and Richard Sutcliffe, editors,
-    Proceedings of the Workshop on Grammar Engineering and Evalu- ation
-    at the 19th International Conference on Computational Linguistics,
+    Proceedings of the Workshop on Grammar Engineering and Evaluation at
+    the 19th International Conference on Computational Linguistics,
     pages 8–14, Taipei, Taiwan. Emily M. Bender, Scott Drellishak,
     Antske Fokkens, Michael Wayne Goodman, Daniel P. Mills, Laurie
     Poulson, and Safiyyah Saleem. 2010. Grammar Prototyping and Testing
     with the LinGO Grammar Matrix Customization System. In Proceedings
     of ACL 2010 Software Demonstrations. Emily M. Bender. 2010.
-    Reweaving a grammar for wambaya: A case study in grammar engineering
+    Reweaving a grammar for Wambaya: A case study in grammar engineering
     for linguistic hypothesis testing. Linguistic Issues in Language
     Technology, 3(3):1–34. Ann Copestake. 2002. Implementing Typed
-    Feature Structure Grammars. CSLI Publica- tions, Stanford, CA.
+    Feature Structure Grammars. CSLI Publications, Stanford, CA.
     Matthew S. Dryer. 1997. On the six-way word order typology. Studies
     in Language, 21. Dan Flickinger. 2000. On building a more efficient
     grammar by exploiting types. Natural Language Engineering, 6(1):15
     – 28. Anders Holmberg. 1999. Remarks on Holmberg’s generalization.
-    Studia Linguistica,
-
-53(1):1–39.
-
--   Gareth King. 2003. Modern Welsh: a comprehensive grammar. Routledge,
-    New York,
-
-USA.
-
--   John Nerbonne. 1994. Partial verb phrases and spurious ambiguities.
-    In John Nerbonne,
-
-Klaus Netter, and Carl Pollard, editors, German Grammar in HPSG, Lecture
-Note Series, pages 109–149. CSLI, Stanford, USA.
-
--   Petya Osenova. 2010. Bulgarian Resource Grammar. VDM Verlag Dr.
+    Studia Linguistica, 53(1):1–39. Gareth King. 2003. Modern Welsh: a
+    comprehensive grammar. Routledge, New York, USA. John
+    Nerbonne. 1994. Partial verb phrases and spurious ambiguities. In
+    John Nerbonne, Klaus Netter, and Carl Pollard, editors, German
+    Grammar in HPSG, Lecture Note Series, pages 109–149. CSLI, Stanford,
+    USA. Petya Osenova. 2010. Bulgarian Resource Grammar. VDM Verlag Dr.
     M{\\"u}ller. Michael O’Siadhail. 1989. Modern Irish: grammatical
     structure and dialectal variation. Cambridge University Press,
     Cambridge, United Kingdom.
