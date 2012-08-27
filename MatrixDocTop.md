@@ -153,19 +153,12 @@ restricted for your language. The development towards an ultimate
 multi-lingual resource is constant work in progress, and observations
 based on individual languages are exactly the right source to find
 places where the multi-lingual resource should be improved. If you find
-the need to make changes to matrix.tdl, please send an e-mail to the
-matrix-mailing list explaining the motivation and the proposed changes.
-Observations about cross-linguistically valid types that are not present
-in the Grammar Matrix are also good discussion topics for the matrix
-mailing list. The rest of this section is structured as follows: I will
-first provide a description of basic word order analyses of the more
-restricted word order. This description (which can be skipped when you
-have some experience in implementing LKB grammars with the Grammar
-Matrix) also contains some basic information as to what information is
-provided in the language specific files and which properties are
-inherited from matrix.tdl. The analysis for free word order languages
-and verb- second languages involved some choices between alternative
-possibilities and are slightly more complex.
+the need to make changes to matrix.tdl, **please send an e-mail to the
+matrix-mailing (<matrix@delph-in.net>)** list explaining the motivation
+and the proposed changes. **Such information is essential for us, so we
+may improve the Grammar Matrix for future users.** Observations about
+cross-linguistically valid types that are not present in the Grammar
+Matrix are also **good discussion topics for the matrix mailing list**.
 
 # References
 
