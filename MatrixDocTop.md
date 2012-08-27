@@ -36,7 +36,7 @@ phenomena.
 
 This documentation contains both general information and library
 specific information on the questionnaire and implementations. When you
-are aiming at making full use of the questionnaire, it may safe time to
+are aiming at making full use of the questionnaire, it may save time to
 read relevant documentation on how to use it. The LinGO Grammar
 Customization System is constant work in progress, and feedback from
 users plays an important role in improving the system. Criticism, ideas,
