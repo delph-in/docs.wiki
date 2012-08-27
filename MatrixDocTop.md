@@ -62,7 +62,7 @@ curiousity about the ongoing work.
 
 Feedback and tips on future plans are very welcome!
 
-= General instructions on how to use the questionnaire =
+# General instructions on how to use the questionnaire
 
 We attempt to formulate questions in such a way that they are
 understandable for people with a background in linguistics, but it is
