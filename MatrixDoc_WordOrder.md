@@ -696,32 +696,38 @@ of the object, with free subject word order.
     scalable grammars: Towards modularity in extensions to a
     language-independent core. In Proceedings of the 2nd International
     Joint Conference on Natural Language Processing IJCNLP-05
-    (Posters/Demos), Jeju Island, Korea. Emily M. Bender, Dan
-    Flickinger, and Stephan Oepen. 2002. The grammar matrix: An
-    open-source starter-kit for the rapid development of
-    cross-linguistically consistent broad-coverage precision grammars.
-    In John Carroll, Nelleke Oostdijk, and Richard Sutcliffe, editors,
-    Proceedings of the Workshop on Grammar Engineering and Evaluation at
-    the 19th International Conference on Computational Linguistics,
-    pages 8–14, Taipei, Taiwan. Emily M. Bender, Scott Drellishak,
-    Antske Fokkens, Michael Wayne Goodman, Daniel P. Mills, Laurie
-    Poulson, and Safiyyah Saleem. 2010. Grammar Prototyping and Testing
-    with the LinGO Grammar Matrix Customization System. In Proceedings
-    of ACL 2010 Software Demonstrations. Emily M. Bender. 2010.
-    Reweaving a grammar for Wambaya: A case study in grammar engineering
-    for linguistic hypothesis testing. Linguistic Issues in Language
-    Technology, 3(3):1–34. Ann Copestake. 2002. Implementing Typed
-    Feature Structure Grammars. CSLI Publications, Stanford, CA.
-    Matthew S. Dryer. 1997. On the six-way word order typology. Studies
+    (Posters/Demos), Jeju Island, Korea.
+-   Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The
+    grammar matrix: An open-source starter-kit for the rapid development
+    of cross-linguistically consistent broad-coverage precision
+    grammars. In John Carroll, Nelleke Oostdijk, and Richard Sutcliffe,
+    editors, Proceedings of the Workshop on Grammar Engineering and
+    Evaluation at the 19th International Conference on Computational
+    Linguistics, pages 8–14, Taipei, Taiwan.
+-   Emily M. Bender, Scott Drellishak, Antske Fokkens, Michael Wayne
+    Goodman, Daniel P. Mills, Laurie Poulson, and Safiyyah Saleem. 2010.
+    Grammar Prototyping and Testing with the LinGO Grammar Matrix
+    Customization System. In Proceedings of ACL 2010 Software
+    Demonstrations.
+-   Emily M. Bender. 2010. Reweaving a grammar for Wambaya: A case study
+    in grammar engineering for linguistic hypothesis testing. Linguistic
+    Issues in Language Technology, 3(3):1–34.
+-   Ann Copestake. 2002. Implementing Typed Feature Structure Grammars.
+    CSLI Publications, Stanford, CA.
+-   Matthew S. Dryer. 1997. On the six-way word order typology. Studies
     in Language, 21. Dan Flickinger. 2000. On building a more efficient
     grammar by exploiting types. Natural Language Engineering, 6(1):15
-    – 28. Anders Holmberg. 1999. Remarks on Holmberg’s generalization.
-    Studia Linguistica, 53(1):1–39. Gareth King. 2003. Modern Welsh: a
-    comprehensive grammar. Routledge, New York, USA. John
-    Nerbonne. 1994. Partial verb phrases and spurious ambiguities. In
-    John Nerbonne, Klaus Netter, and Carl Pollard, editors, German
+    – 28.
+-   Anders Holmberg. 1999. Remarks on Holmberg’s generalization. Studia
+    Linguistica, 53(1):1–39.
+-   Gareth King. 2003. Modern Welsh: a comprehensive grammar. Routledge,
+    New York, USA.
+-   John Nerbonne. 1994. Partial verb phrases and spurious ambiguities.
+    In John Nerbonne, Klaus Netter, and Carl Pollard, editors, German
     Grammar in HPSG, Lecture Note Series, pages 109–149. CSLI, Stanford,
-    USA. Petya Osenova. 2010. Bulgarian Resource Grammar. VDM Verlag Dr.
-    M{\\"u}ller. Michael O’Siadhail. 1989. Modern Irish: grammatical
-    structure and dialectal variation. Cambridge University Press,
-    Cambridge, United Kingdom.
+    USA.
+-   Petya Osenova. 2010. Bulgarian Resource Grammar. VDM Verlag Dr.
+    M{\\"u}ller.
+-   Michael O’Siadhail. 1989. Modern Irish: grammatical structure and
+    dialectal variation. Cambridge University Press, Cambridge, United
+    Kingdom.
