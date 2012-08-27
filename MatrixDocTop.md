@@ -38,7 +38,7 @@ This documentation contains both general information and library
 specific information on the questionnaire and implementations. When you
 are aiming at making full use of the questionnaire, it may save time to
 read relevant documentation on how to use it. The LinGO Grammar
-Customization System is constant work in progress, and feedback from
+Customization System is a constant work in progress, and feedback from
 users plays an important role in improving the system. Criticism, ideas,
 request and questions are therefore very welcome. Information on
 implementation is mostly relevant for users new to grammar engineering
@@ -150,7 +150,7 @@ types is therefore a useful first step when implementing new phenomena.
 Examining matrix.tdl may lead to important observations on the Grammar
 Matrix. It may turn out that a given type in matrix.tdl is too
 restricted for your language. The development towards an ultimate
-multi-lingual resource is constant work in progress, and observations
+multi-lingual resource is a constant work in progress, and observations
 based on individual languages are exactly the right source to find
 places where the multi-lingual resource should be improved. If you find
 the need to make changes to matrix.tdl, **please send an e-mail to the
