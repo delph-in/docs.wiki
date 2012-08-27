@@ -101,38 +101,6 @@ through the word order library. The information provided here is mainly
 of interest to users new to grammar engineering with the LKB (Copestake,
 2002), or who are unfamiliar with the Grammar Matrix.
 
-## General remarks
-
-Even though changes and extensions will be made almost exclusively to
-the language specific files, it is important to have a good
-understanding of the structure of matrix.tdl for two reasons. First,
-most language specific types inherit from one or more types defined in
-matrix.tdl, and it may be necessary to examine their definitions when
-making changes to language specific subtypes. Second, a significant
-number of types in matrix.tdl represent phenomena that are currently not
-covered by the customization system. Examining matrix.tdl for relevant
-types is therefore a useful first step when implementing new phenomena.
-
-Examining matrix.tdl may lead to important observations on the Grammar
-Matrix. It may turn out that a given type in matrix.tdl is too
-restricted for your language. The development towards an ultimate
-multi-lingual resource is constant work in progress, and observations
-based on individual languages are exactly the right source to find
-places where the multi-lingual resource should be improved. If you find
-the need to make changes to matrix.tdl, please send an e-mail to the
-matrix-mailing list explaining the motivation and the proposed changes.
-Observations about cross-linguistically valid types that are not present
-in the Grammar Matrix are also good discussion topics for the matrix
-mailing list. The rest of this section is structured as follows: I will
-first provide a description of basic word order analyses of the more
-restricted word order. This description (which can be skipped when you
-have some experience in implementing LKB grammars with the Grammar
-Matrix) also contains some basic information as to what information is
-provided in the language specific files and which properties are
-inherited from matrix.tdl. The analysis for free word order languages
-and verb- second languages involved some choices between alternative
-possibilities and are slightly more complex.
-
 ## Basic Word Order
 
 Word order properties are mainly handled by the phrasal types that
@@ -143,7 +111,7 @@ head-complement-phrase, head-subject-phrase and head- specifier-phrase
 in an individual grammar inherit these properties from matrix.tdl. Each
 headed phrase in the starter grammar additionally inherits from
 head-final or head-initial, matrix.tdl types that define whether the
-head daughter follows or, respectively, preceeds the non-head daughter.
+head daughter follows or, respectively, precedes the non-head daughter.
 
 ### SOV, VOS, SVO and OVS word order
 
