@@ -135,6 +135,38 @@ the phenomenon was added to the customization system. **It is extremely
 helpful to report such cases to <matrix-dev@uw.edu>**, so that we can
 correct or extend the libraries in question.
 
+## Working with matrix.tdl
+
+Even though changes and extensions will be made almost exclusively to
+the language specific files, it is important to have a good
+understanding of the structure of matrix.tdl for two reasons. First,
+most language specific types inherit from one or more types defined in
+matrix.tdl, and it may be necessary to examine their definitions when
+making changes to language specific subtypes. Second, a significant
+number of types in matrix.tdl represent phenomena that are currently not
+covered by the customization system. Examining matrix.tdl for relevant
+types is therefore a useful first step when implementing new phenomena.
+
+Examining matrix.tdl may lead to important observations on the Grammar
+Matrix. It may turn out that a given type in matrix.tdl is too
+restricted for your language. The development towards an ultimate
+multi-lingual resource is constant work in progress, and observations
+based on individual languages are exactly the right source to find
+places where the multi-lingual resource should be improved. If you find
+the need to make changes to matrix.tdl, please send an e-mail to the
+matrix-mailing list explaining the motivation and the proposed changes.
+Observations about cross-linguistically valid types that are not present
+in the Grammar Matrix are also good discussion topics for the matrix
+mailing list. The rest of this section is structured as follows: I will
+first provide a description of basic word order analyses of the more
+restricted word order. This description (which can be skipped when you
+have some experience in implementing LKB grammars with the Grammar
+Matrix) also contains some basic information as to what information is
+provided in the language specific files and which properties are
+inherited from matrix.tdl. The analysis for free word order languages
+and verb- second languages involved some choices between alternative
+possibilities and are slightly more complex.
+
 # References
 
 -   Emily M. Bender and Dan Flickinger. 2005. Rapid prototyping of
