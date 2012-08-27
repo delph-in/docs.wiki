@@ -137,12 +137,11 @@ correct or extend the libraries in question.
 
 # References
 
-\* Emily M. Bender and Dan Flickinger. 2005. Rapid prototyping of
-scalable grammars: Towards modularity in extensions to a
-language-independent core. In Proceedings of the 2nd International Joint
-Conference on Natural Language Processing IJCNLP-05 (Posters/Demos),
-Jeju Island, Korea.
-
+-   Emily M. Bender and Dan Flickinger. 2005. Rapid prototyping of
+    scalable grammars: Towards modularity in extensions to a
+    language-independent core. In Proceedings of the 2nd International
+    Joint Conference on Natural Language Processing IJCNLP-05
+    (Posters/Demos), Jeju Island, Korea.
 -   Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The
     grammar matrix: An open-source starter-kit for the rapid development
     of cross-linguistically consistent broad-coverage precision
