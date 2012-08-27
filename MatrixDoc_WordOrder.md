@@ -2,7 +2,8 @@
 
 ## Versions 16 – 22
 
-## By AntskeFokkens (previously published as a tech-report: Fokkens (2010))
+By [AntskeFokkens](AntskeFokkens) (previously published as a
+tech-report: Fokkens (2010))
 
 # Introduction
 
