@@ -1,6 +1,8 @@
 # Documentation for the Grammar Matrix Customization Word Order Library
 
-== Versions 16 – 22 [AntskeFokkens](AntskeFokkens) ==
+## Versions 16 – 22
+
+## By AntskeFokkens (previously published as a tech-report: Fokkens (2010))
 
 # Introduction
 
