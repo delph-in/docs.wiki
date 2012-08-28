@@ -21,6 +21,8 @@ Contents
     3.  [Calculating a Baseline](#Calculating_a_Baseline)
 4.  [Training a scoring model using a batch
     script](#Training_a_scoring_model_using_a_batch_script)
+5.  [Using TADM directly to train a ranking
+    model](#Using_TADM_directly_to_train_a_ranking_model)
 
 # Training a Scoring Model
 
@@ -128,3 +130,31 @@ Use the redwood script
 This should work if you have the treebanks and skeletons in the right
 places. It first caches the values (fc.dbd) and then trains the models.
 You must have **tadm** to do the actual training.
+
+# Using TADM directly to train a ranking model
+
+To create a ranker you just need to specify the number of options for
+each event and indicate the number of observations for each option
+(often 0 or 1 when looking at a single, uncondensed event). Say you were
+doing parse reranking, and your first sentence has 2 parses and the 1st
+is the correct one, and the second sentence has 5 parses and the 4th one
+is the correct one. Then your event file would like like:
+
+    2
+    1 <features of the first parse>
+    0 <features of the second parse>
+    5
+    0 <features of the first parse>
+    0 <features of the second parse>
+    0 <features of the third parse>
+    1 <features of the fourth parse>
+    0 <features of the fifth parse>
+
+The difference with a classifier is that different events can have
+different numbers of outcomes and the features won't include the class
+label as part of their definition. The reason TADM can be used for
+ranking is precisely because it doesn't pack in the class label into the
+features automatically.
+
+From Jason Baldridge
+<http://sourceforge.net/projects/tadm/forums/forum/473054/topic/1992369>
