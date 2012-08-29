@@ -1,11 +1,25 @@
-**A mapping from each SC corpus item to the annotated
-[SemCore](/SemCore) 3.0 concordance, context, and sentence number:**
+**SC corpus sense annotation alignment**
 
-    sc03    6034750 brown2  br-n09  91      Lord whistled tunelessly as he fought the steering wheel
+SC corpus has now been automatically aligned to the SemCor sense
+annotations. The alignment process found realpred or gpred matches for
+96.3% of SemCor word forms. The remaining word forms were either mapping
+to elements treated by the ERG as semantically empty (e.g., copulas), or
+treated as MWE by the ERG but not by [WordNet](/WordNet) (‘such+as’,
+‘right+then’, ‘not+even’).
 
-    sc03    6036230 brown1  br-p01  57      The hedge reeked of coffee dregs thrown against it
+The alignment program generated modified DMRS files, with an optional
+&lt;sense&gt; element:
 
-    sc03    6035030 brown2  br-g19  102     For Hammer, nothing is forbidden
+&lt;node nodeid='10002' cfrom='0' cto='6'&gt;&lt;realpred lemma='first'
+pos='a' sense='1'/&gt;&lt;sortinfo cvarsort='e' sf='prop'
+tense='untensed' mood='indicative' prog='minus'
+perf='minus'/&gt;&lt;sense wn='2' lexsn='5:00:00:ordinal:00'
+wn\_lemma='first'/&gt;&lt;/node&gt;
 
-**Download the complete file from**
-<https://docs.google.com/open?id=0B2pEcGUO7I6gXzNTWUVLaS1oZkU>
+The sense-annotated DMRS output is available
+[here](https://sites.google.com/site/zpozen/clms-thesis)
+
+There is also an updated dmrs.dtd and
+[SemCoreMapping](/SemCoreMapping).csv: a mapping from each SC corpus
+item to the annotated SemCor 3.0 concordance, context, and sentence
+number.
