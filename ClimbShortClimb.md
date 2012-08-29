@@ -42,7 +42,7 @@ First steps:
 
 SHORT-CLIMB is run by the command:
 
-{{ python short\_climb.py \[OPTIONS\] input }}
+    python short_climb.py [OPTIONS] input
 
 The *input* can be one of the following:
 
@@ -64,9 +64,9 @@ The following options are supported:
 -   -b/--backup: creates a back-up of each modified file in the grammar
     directory (not necessary if -D or --dir option is used)
 
-{{ **NB:** if none of the options above is given, files of the original
-grammar will be modified! A warning with possibility to break of the
-process is provided before this operation takes place }}
+<!-- -->
+
+    '''NB:''' if none of the options above is given, files of the original grammar will be modified! A warning with possibility to break of the process is provided before this operation takes place
 
 ## Default settings
 
