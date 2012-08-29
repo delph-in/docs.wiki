@@ -54,11 +54,11 @@ The *input* can be one of the following:
     the grammar
 
 To define a version in short\_climb.py add key value pair to versions in
-line
+line:
 
     versions = {}
 
-to
+e.g.:
 
     versions = {'versionA' : ['fileA1', 'fileA2'], 'versionB' : ['fileB1'], 'versionC' : ['fileC1','fileC2','fileC3']}
 
