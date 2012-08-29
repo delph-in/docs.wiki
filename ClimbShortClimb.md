@@ -66,7 +66,7 @@ The following options are supported:
 
 <!-- -->
 
-    '''NB:''' if none of the options above is given, files of the original grammar will be modified! A warning with possibility to break of the process is provided before this operation takes place
+    NB: if none of the options above is given, files of the original grammar will be modified! A warning with possibility to break of the process is provided before this operation takes place
 
 ## Default settings
 
