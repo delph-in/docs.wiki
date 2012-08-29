@@ -34,11 +34,12 @@ First steps:
 -   [Download](http://www.coli.uni-saarland.de/~afokkens/materials/short_climb.tar.gz)
     SHORT-CLIMB
 
--   Store short\_climb.py and tdl.py in a subdirectory in your grammar
+-   Store short\_climb.py and tdl.py in a subdirectory of your grammar
+    directory (i.e. where your tdl files are stored)
 
 -   Create file defining changes for the new version of the grammar,
-    store this in a subdirectory called *climb* in your grammar (see
-    default settings)
+    store this in a subdirectory called *climb* in your grammar
+    directory (see default settings)
 
 SHORT-CLIMB is run by the command:
 
