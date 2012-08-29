@@ -18,9 +18,8 @@ restricted version and a more robust version)
 
 # General Instructions
 
--   SHORT-CLIMB can be obtained by contacting
-    [AntskeFokkens](AntskeFokkens) (the code can be downloaded directly
-    soon)
+-   SHORT-CLIMB can be downloaded
+    [here](/www.coli.uni-saarland.de/%7Eafokkens/materials/short-climb.tar.gz)
 
 -   Please send requests, questions and bugs reports to
     [AntskeFokkens](AntskeFokkens) by email (for bug reports: please
