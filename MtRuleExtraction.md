@@ -20,27 +20,18 @@ corpora. The general idea is to
 -   check alignments against templates and write semantic transfer rules
 
 The tool is currently used to extract rules for the [Jaen](MtJaen) MT
-system.
+system. It is located in the directory
+$LOGONROOT/uio/tm/jaen/extr-rules/.
 
 ## Preliminaries
 
-Download the [rule extraction
-tool](https://dl.dropbox.com/u/70650418/extr-rules.tgz)
-
-Extract the downloaded program in a suitable location
-
-    tar -xvzf extr-rules.tgz
-
-In order to use the program, [Logon](LogonInstallation) needs to be
-installed.
-
-You also need to install statistical phrase aligners (MOSES and
-Anymalign). In the procedure described below, we will only use
-Anymailgn, which is very easy to install and execute.
+You need to install statistical phrase aligners (MOSES and Anymalign).
+In the procedure described below, we will only use Anymailgn, which is
+very easy to install and execute.
 
 Install Anymalign in the extr-rules directory:
 
-    cd extr-rules/
+    cd $LOGONROOT/uio/tm/jaen/extr-rules/
     wget http://perso.limsi.fr/Individu/alardill/anymalign/latest/anymalign2.5.zip
     unzip anymalign2.5.zip
 
