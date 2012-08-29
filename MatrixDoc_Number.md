@@ -1,0 +1,36 @@
+# Documentation for the Grammar Matrix Customization Number Library
+
+# Introduction
+
+# Options
+
+-   \[ This documentation is under construction. When it is more
+    complete, this section should describe the effects of the various
+    options provided in this library in terms of the behavior of the
+    grammar. \]
+
+The Number library allows the user to specify the range of values for
+the feature NUMBER that will be available elsewhere in the customization
+system (especially the Lexicon and Morphology pages) and in the
+resulting grammar.
+
+# Analyses
+
+The analyses implemented in the number library are described in
+[Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.3
+
+# Upcoming Work
+
+-   \[ This documentation is under construction. When it is more
+    complete, this section should describe any modifications to or
+    enhancements of this library that are either in progress or planned.
+    \]
+
+# References
+
+Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
+Typological Coverage of the Grammar
+Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+PhD thesis, University of Washington.
