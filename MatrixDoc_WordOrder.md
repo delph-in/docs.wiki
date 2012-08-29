@@ -686,6 +686,8 @@ of the object, with free subject word order.
     in Language, 21. Dan Flickinger. 2000. On building a more efficient
     grammar by exploiting types. Natural Language Engineering, 6(1):15
     – 28.
+-   Antske Fokkens. 2010. Documentation for the Grammar Matrix word
+    order library. Technical report, Saarland University.
 -   Anders Holmberg. 1999. Remarks on Holmberg’s generalization. Studia
     Linguistica, 53(1):1–39.
 -   Gareth King. 2003. Modern Welsh: a comprehensive grammar. Routledge,
