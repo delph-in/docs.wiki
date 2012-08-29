@@ -27,6 +27,8 @@ restricted version and a more robust version)
 
 # Creating a SHORT-CLIMB library
 
+## Running short-climb
+
 ## Default settings
 
 -   SHORT-CLIMB (short\_climb.py) lives in a subdirectory of the grammar
