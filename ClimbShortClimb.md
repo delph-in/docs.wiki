@@ -48,7 +48,19 @@ SHORT-CLIMB is run by the command:
 The *input* can be one of the following:
 
 -   a file defining changes for the grammar
--   coming soon...
+-   a set of files defining changes for the grammar (separated in input
+    by a comma, e.g. file1,file2,file3)
+-   a predefined version calling one or more files defining changes for
+    the grammar
+
+To define a version in short\_climb.py add key value pair to versions in
+line
+
+    versions = {}
+
+to
+
+    versions = {'versionA' : ['fileA1', 'fileA2'], 'versionB' : ['fileB1'], 'versionC' : ['fileC1','fileC2','fileC3']}
 
 The following options are supported:
 
