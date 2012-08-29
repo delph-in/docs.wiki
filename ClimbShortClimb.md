@@ -29,6 +29,45 @@ restricted version and a more robust version)
 
 ## Running short-climb
 
+First steps:
+
+-   [Download](http://www.coli.uni-saarland.de/~afokkens/materials/short_climb.tar.gz)
+    SHORT-CLIMB
+
+-   Store short\_climb.py and tdl.py in a subdirectory in your grammar
+
+-   Create file defining changes for the new version of the grammar,
+    store this in a subdirectory called *climb* in your grammar (see
+    default settings)
+
+SHORT-CLIMB is run by the command:
+
+{{ python short\_climb.py \[OPTIONS\] input }}
+
+The *input* can be one of the following:
+
+-   a file defining changes for the grammar
+-   coming soon...
+
+The following options are supported:
+
+-   -D/--dir=: define output directory for the modified grammar:
+    **highly recommended!**
+
+-   -O/--oldversion=: create a modification file that can recreate the
+    original grammar from the modified grammar
+
+-   -l/--libcreation=: create two libraries and a core. The core
+    contains all information both versions have in common, the libraries
+    contain the additions for each particular version
+
+-   -b/--backup: creates a back-up of each modified file in the grammar
+    directory (not necessary if -D or --dir option is used)
+
+{{ **NB:** if none of the options above is given, files of the original
+grammar will be modified! A warning with possibility to break of the
+process is provided before this operation takes place }}
+
 ## Default settings
 
 -   SHORT-CLIMB (short\_climb.py) lives in a subdirectory of the grammar
