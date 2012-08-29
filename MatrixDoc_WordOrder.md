@@ -9,7 +9,8 @@ tech-report: Fokkens (2010))
 
 This document presents background information on the word order library
 of the Grammar Matrix Customization System (Bender et al., 2002; Bender
-and Flickinger, 2005; Bender et al., 2010).
+and Flickinger, 2005; Bender et al., 2010). General instructions on
+using the questionnaire can be found [here](MatrixDocTop).
 
 # Word Order Options
 
