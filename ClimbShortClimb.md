@@ -19,7 +19,7 @@ restricted version and a more robust version)
 # General Instructions
 
 -   SHORT-CLIMB can be downloaded
-    [here](http://www.coli.uni-saarland.de/~afokkens/materials/short-climb.tar.gz)
+    [here](http://www.coli.uni-saarland.de/~afokkens/materials/short_climb.tar.gz)
 
 -   Please send requests, questions and bugs reports to
     [AntskeFokkens](AntskeFokkens) by email (for bug reports: please
