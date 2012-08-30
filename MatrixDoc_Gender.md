@@ -22,6 +22,12 @@ The analyses implemented in the gender library are described in
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.3.
 
+PERSON is a feature often involved in agreement phenomena. These are
+handled through the lexicon and morphology libraries. The analyses of
+agreement implemented in the Grammar Matrix are described in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.2.
+
 # Upcoming Work
 
 -   \[ This documentation is under construction. When it is more
