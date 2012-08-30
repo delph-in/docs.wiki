@@ -7,7 +7,8 @@
 -   \[ This documentation is under construction. When it is more
     complete, this section should describe the effects of the various
     options provided in this library in terms of the behavior of the
-    grammar. \]
+    grammar. It is also a good place for tips on how to get the most
+    from the library. \]
 
 The Number library allows the user to specify the range of values for
 the feature NUMBER that will be available elsewhere in the customization
