@@ -20,7 +20,7 @@ resulting grammar.
 The analyses implemented in the gender library are described in
 [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 5.3
+Section 5.3.
 
 # Upcoming Work
 
