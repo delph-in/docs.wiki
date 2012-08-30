@@ -22,11 +22,6 @@ which is required if there are auxiliary verbs in the grammar.
 
 # Analyses
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe the analyses
-    that are implemented as part of this library and/or point to
-    publications where those analyses are described. \]</span>
-
 The Tense, Aspect and Mood library is partially described in [Poulson
 2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
 
