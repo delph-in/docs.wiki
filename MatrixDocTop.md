@@ -196,7 +196,7 @@ Matrix are also **good discussion topics for the matrix mailing list**.
 
 # References
 
-Note that a complete list of publication from the Grammar Matrix
+Note that a complete list of publications from the Grammar Matrix
 project, along with links to bibtex files, is available on the [project
 home page](http://www.delph-in.net/matrix).
 
