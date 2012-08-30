@@ -10,7 +10,7 @@
     grammar. It is also a good place for tips on how to get the most
     from the library. \]
 
-The Number library allows the user to specify the range of values for
+The number library allows the user to specify the range of values for
 the feature NUMBER that will be available elsewhere in the customization
 system (especially the Lexicon and Morphology pages) and in the
 resulting grammar.
@@ -20,7 +20,7 @@ resulting grammar.
 The analyses implemented in the number library are described in
 [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 5.3
+Section 5.3.
 
 # Upcoming Work
 
