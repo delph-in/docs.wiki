@@ -1,4 +1,4 @@
-# Documentation for the Grammar Matrix Customization XXXX Library
+# Documentation for the Grammar Matrix Customization Sentential Negation Library
 
 # Introduction
 
