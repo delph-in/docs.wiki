@@ -109,6 +109,14 @@ how to use the questionnaire.
 
 ## Working with the questionnaire
 
+### How to get started
+
+One way to get a sense of the range of possibilities afforded by the
+questionnaire is to click on the sample choices files at the bottom of
+the main page. This will load the choices file into the questionnaire
+(so save a local copy of your choices file first, if you've started one)
+and should give a sense of how different analyses play out.
+
 ### Customization work flow
 
 The process of filling out the questionnaire is similar to the process
