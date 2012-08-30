@@ -196,25 +196,37 @@ Matrix are also **good discussion topics for the matrix mailing list**.
 
 # References
 
--   Emily M. Bender and Dan Flickinger. 2005. Rapid prototyping of
+Note that a complete list of publication from the Grammar Matrix
+project, along with links to bibtex files, is available on the [project
+home page](http://www.delph-in.net/matrix).
+
+-   Emily M. Bender and Dan Flickinger. 2005. [Rapid prototyping of
     scalable grammars: Towards modularity in extensions to a
-    language-independent core. In Proceedings of the 2nd International
-    Joint Conference on Natural Language Processing IJCNLP-05
-    (Posters/Demos), Jeju Island, Korea.
--   Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The
+    language-independent
+    core](http://faculty.washington.edu/ebender/papers/modules05.pdf).
+    In Proceedings of the 2nd International Joint Conference on Natural
+    Language Processing IJCNLP-05 (Posters/Demos), Jeju Island, Korea.
+
+-   Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. [The
     grammar matrix: An open-source starter-kit for the rapid development
     of cross-linguistically consistent broad-coverage precision
-    grammars. In John Carroll, Nelleke Oostdijk, and Richard Sutcliffe,
-    editors, Proceedings of the Workshop on Grammar Engineering and
-    Evaluation at the 19th International Conference on Computational
-    Linguistics, pages 8–14, Taipei, Taiwan.
+    grammars](http://faculty.washington.edu/ebender/papers/gee03.pdf).
+    In John Carroll, Nelleke Oostdijk, and Richard Sutcliffe, editors,
+    Proceedings of the Workshop on Grammar Engineering and Evaluation at
+    the 19th International Conference on Computational Linguistics,
+    pages 8–14, Taipei, Taiwan.
+
 -   Emily M. Bender, Scott Drellishak, Antske Fokkens, Michael Wayne
     Goodman, Daniel P. Mills, Laurie Poulson, and Safiyyah Saleem. 2010.
-    Grammar Prototyping and Testing with the LinGO Grammar Matrix
-    Customization System. In Proceedings of ACL 2010 Software
-    Demonstrations.
--   Emily M. Bender. 2010. Reweaving a grammar for Wambaya: A case study
-    in grammar engineering for linguistic hypothesis testing. Linguistic
-    Issues in Language Technology, 3(3):1–34.
+    [Grammar Prototyping and Testing with the LinGO Grammar Matrix
+    Customization
+    System](http://www.springerlink.com/content/767771152h331808/). In
+    Proceedings of ACL 2010 Software Demonstrations.
+
+-   Emily M. Bender. 2010. [Reweaving a grammar for Wambaya: A case
+    study in grammar engineering for linguistic hypothesis
+    testing](http://elanguage.net/journals/index.php/lilt/article/view/662/523).
+    Linguistic Issues in Language Technology, 3(3):1–34.
+
 -   Ann Copestake. 2002. Implementing Typed Feature Structure Grammars.
     CSLI Publications, Stanford, CA.
