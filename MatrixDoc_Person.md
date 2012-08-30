@@ -10,7 +10,7 @@
     grammar. It is also a good place for tips on how to get the most
     from the library. \]
 
-The Person library allows the user to specify the range of values for
+The person library allows the user to specify the range of values for
 the feature PERSON that will be available elsewhere in the customization
 system (especially the Lexicon and Morphology pages) and in the
 resulting grammar.
