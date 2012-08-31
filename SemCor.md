@@ -10,11 +10,11 @@ treated as MWE by the ERG but not by [WordNet](/WordNet) (‘such+as’,
 The alignment program generated modified DMRS files, with an optional
 &lt;sense&gt; element:
 
-&lt;node nodeid='10002' cfrom='0' cto='6'&gt;&lt;realpred lemma='first'
-pos='a' sense='1'/&gt;&lt;sortinfo cvarsort='e' sf='prop'
-tense='untensed' mood='indicative' prog='minus'
-perf='minus'/&gt;&lt;sense wn='2' lexsn='5:00:00:ordinal:00'
-wn\_lemma='first'/&gt;&lt;/node&gt;
+    <node nodeid='10002' cfrom='0' cto='6'>
+       <realpred lemma='first' pos='a' sense='1'/>
+       <sortinfo cvarsort='e' sf='prop' tense='untensed' mood='indicative' prog='minus' perf='minus'/>
+       <sense wn='2' lexsn='5:00:00:ordinal:00' wn_lemma='first'/>
+    </node>
 
 The sense-annotated DMRS output is available
 [here](https://sites.google.com/site/zpozen/clms-thesis)
