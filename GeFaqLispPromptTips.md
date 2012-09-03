@@ -27,6 +27,9 @@ find yourself doing often include:
 -   (setf \*maximum-number-of-edges\* 100) decrease edge limit to debug
     rule spinning
 
+Some of these commands assume you have lkb.el loaded and are in
+lkb-mode, if so there are even more commands [documented here](LkbMode).
+
 Some additional useful emacs short cuts include:
 
 -   C-c C-p: Scroll backward through the previous commands.
