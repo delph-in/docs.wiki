@@ -24,7 +24,7 @@ separator (¦).
 
 What about self closing tags (for instance images)?
 
-      ⌊img¦¦img⌋
+      ⌊img¦¦img⌋ or even ⌊img⌋?
 
 # List of Element Types
 
@@ -59,3 +59,5 @@ What about self closing tags (for instance images)?
 | Ruby (and friends)   |                                                                         | (?)                                                    |
 | Div/span/font/center |                                                                         | (?)                                                    |
 | Forced line break    |                                                                         | (?)                                                    |
+
+[List of mediawiki markup](http://folk.uio.no/larsjsol/elements.ods)
