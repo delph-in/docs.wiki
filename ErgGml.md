@@ -62,3 +62,13 @@ What about self closing tags (for instance images)?
 | Forced line break    |                                                                         | (?)                                                     |
 
 [List of mediawiki markup](http://folk.uio.no/larsjsol/elements.ods)
+
+For tags observed in collected html, see in
+[WeSearch/DataCollection](WeSearch_DataCollection) (the only elements I
+can see are missing are those related to tables - which won't be
+included as they're outside of the scope of linguistic relevance?
+([XHTML spec](http://www.w3schools.com/tags/default.asp).)
+
+We might also want to consider the [Text Encoding
+Initiative](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html)
+-- though that's an awful lot of types!
