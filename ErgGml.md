@@ -28,36 +28,37 @@ What about self closing tags (for instance images)?
 
 # List of Element Types
 
-|                      |                                                                         |                                                        |
-|----------------------|-------------------------------------------------------------------------|--------------------------------------------------------|
-| **Name**             | **GML markup**                                                          | **Comment**                                            |
-| Heading              | ⌊=¦text¦=⌋                                                              | level as an attribute or maybe use a html-style tag    |
-| Link                 | ⌊&gt;¦text¦&gt;⌋                                                        | do we need different types? optional target attribute? |
-| Template             | ⌊x¦text¦template-name¦par1¦par2¦x⌋                                      |                                                        |
-| Source code          | ⌊code¦text¦code⌋                                                        |                                                        |
-| List                 | ⌊ol¦⌊\#¦item1¦\#⌋⌊\#¦item2¦\#⌋¦ol⌋ and ⌊ul¦⌊\#¦foo¦\#⌋⌊\#¦bar¦\#⌋¦ul⌋ ? | numbered and unnumbered; do we need parameters?        |
-| List item            | ⌊\#¦item¦\#⌋                                                            |                                                        |
-| Bold                 | ⌊\*¦text¦\*⌋                                                            |                                                        |
-| Italics              | ⌊/¦text¦/⌋                                                              |                                                        |
-| Strike through       | ⌊-¦text¦-⌋                                                              |                                                        |
-| Quote                | ⌊quote¦text¦quote⌋                                                      |                                                        |
-| Abbrivation          | ⌊abbr¦text¦abbr⌋                                                        | optional parameter for the extended term?              |
-| Underline            | ⌊\_¦text¦\_⌋                                                            |                                                        |
-| Superscript          | ⌊sup¦text¦sup⌋                                                          |                                                        |
-| Subscript            | ⌊sub¦text¦sub⌋                                                          |                                                        |
-| Small text           | ⌊--¦text¦--⌋ ?                                                          |                                                        |
-| Big text             | ⌊++¦text¦++⌋ ?                                                          |                                                        |
-| Paragraph            | ⌊p¦text¦p⌋                                                              | (?)                                                    |
-| Definiton list       | (?)                                                                     |                                                        |
-| Definiton item       | (?)                                                                     |                                                        |
-| Variable             | Merge with source code ?                                                |                                                        |
-| Math                 | Merge with source code ?                                                |                                                        |
-| Citation             | ⌊cite¦text¦cite⌋                                                        |                                                        |
-| Image                | ⌊img¦???¦img⌋                                                           | what about captions?                                   |
-| Preformatted text    | ⌊pre¦text¦pre⌋                                                          |                                                        |
-| Tele-typed           | ⌊tt¦text¦tt⌋                                                            |                                                        |
-| Ruby (and friends)   |                                                                         | (?)                                                    |
-| Div/span/font/center |                                                                         | (?)                                                    |
-| Forced line break    |                                                                         | (?)                                                    |
+|                      |                                                                         |                                                         |
+|----------------------|-------------------------------------------------------------------------|---------------------------------------------------------|
+| **Name**             | **GML markup**                                                          | **Comment**                                             |
+| Heading              | ⌊=¦text¦=⌋                                                              | level as an attribute or maybe use a html-style tag     |
+| Link                 | ⌊&gt;¦text¦&gt;⌋                                                        | do we need different types? optional target attribute?  |
+| Template             | ⌊x¦text¦{{template-name\|par1\|par2}}¦x⌋                                | ditch the curly braces? normal or broken vertical bars? |
+| Source code          | ⌊code¦text¦code⌋                                                        |                                                         |
+| List                 | ⌊ol¦⌊\#¦item1¦\#⌋⌊\#¦item2¦\#⌋¦ol⌋ and ⌊ul¦⌊\#¦foo¦\#⌋⌊\#¦bar¦\#⌋¦ul⌋ ? | numbered and unnumbered; do we need parameters?         |
+| List item            | ⌊\#¦item¦\#⌋                                                            |                                                         |
+| Bold                 | ⌊\*¦text¦\*⌋                                                            |                                                         |
+| Italics              | ⌊/¦text¦/⌋                                                              |                                                         |
+| Strike through       | ⌊-¦text¦-⌋                                                              |                                                         |
+| Quote                | ⌊quote¦text¦quote⌋                                                      |                                                         |
+| Abbrivation          | ⌊abbr¦text¦abbr⌋                                                        | optional parameter for the extended term?               |
+| Underline            | ⌊\_¦text¦\_⌋                                                            |                                                         |
+| Superscript          | ⌊^¦text¦^⌋                                                              |                                                         |
+| Subscript            | ⌊sub¦text¦sub⌋                                                          |                                                         |
+| Small text           | ⌊small¦text¦small⌋ ?                                                    |                                                         |
+| Big text             | ⌊big¦text¦big⌋ ?                                                        |                                                         |
+| Paragraph            | ⌊p¦text¦p⌋                                                              | (?)                                                     |
+| Definiton list       | ⌊deflist¦text¦defllist⌋                                                 | (?)                                                     |
+| Definiton item       | ⌊def¦text¦def⌋                                                          | (?)                                                     |
+| Definiton term       | ⌊term¦text¦term⌋                                                        | (?) Often used for indentation in mw-markup             |
+| Variable             | Merge with source code ?                                                |                                                         |
+| Math                 | Merge with source code ?                                                |                                                         |
+| Citation             | ⌊cite¦text¦cite⌋                                                        |                                                         |
+| Image                | ⌊img¦???¦img⌋                                                           | what about captions?                                    |
+| Preformatted text    | ⌊pre¦text¦pre⌋                                                          |                                                         |
+| Tele-typed           | ⌊tt¦text¦tt⌋                                                            |                                                         |
+| Ruby (and friends)   |                                                                         | (?)                                                     |
+| Div/span/font/center |                                                                         | (?)                                                     |
+| Forced line break    |                                                                         | (?)                                                     |
 
 [List of mediawiki markup](http://folk.uio.no/larsjsol/elements.ods)
