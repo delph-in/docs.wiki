@@ -24,16 +24,35 @@ separator (¦).
 
 # List of Element Types
 
--   headings, at different levels
--   links: do we need different types?
--   lists: numbered and unnumbered; do we need parameters?
--   templates
--   italics
--   bold
--   subscript
--   superscript
--   code
--   math
--   images
--   abbreviations
--   ..
+|                   |                                                 |             |
+|-------------------|-------------------------------------------------|-------------|
+| **Name**          | **GML markup**                                  | **Comment** |
+| Heading           |                                                 |             |
+| Link              | do we need different types?                     |             |
+| Template          |                                                 |             |
+| Source code       |                                                 |             |
+| List              | numbered and unnumbered; do we need parameters? |             |
+| List item         |                                                 |             |
+| Bold              |                                                 |             |
+| Italics           |                                                 |             |
+| Strike through    |                                                 |             |
+| Quote             |                                                 |             |
+| Abbrivation       | optional parameter for the extended term?       |             |
+| Underline         |                                                 |             |
+| Overline          |                                                 |             |
+| Superscript       |                                                 |             |
+| Subscript         |                                                 |             |
+| Small text        |                                                 |             |
+| Big text          |                                                 |             |
+| Paragraph         | (?)                                             |             |
+| Template          |                                                 |             |
+| Definiton list    | (?)                                             |             |
+| Definiton item    | (?)                                             |             |
+| Variable          | Merge with source code ?                        |             |
+| Math              | Merge with source code ?                        |             |
+| Citation          |                                                 |             |
+| Image             | what about captions?                            |             |
+| Preformatted text |                                                 |             |
+| Tele-typed        |                                                 |             |
+| Ruby              | (?)                                             |             |
+| Div/span          | (?)                                             |             |
