@@ -33,7 +33,7 @@ What about self closing tags (for instance images)?
 | **Name**             | **GML markup**                                                          | **Comment**                                             |
 | Heading              | ⌊=¦text¦=⌋                                                              | level as an attribute or maybe use a html-style tag     |
 | Link                 | ⌊&gt;¦text¦&gt;⌋                                                        | do we need different types? optional target attribute?  |
-| Template             | ⌊x¦text¦{{template-name\|par1\|par2}}¦x⌋                                | ditch the curly braces? normal or broken vertical bars? |
+| Template             | ⌊x¦text¦template-name¦par1¦par2¦x⌋                                      | ditch the curly braces? normal or broken vertical bars? |
 | Source code          | ⌊code¦text¦code⌋                                                        |                                                         |
 | List                 | ⌊ol¦⌊\#¦item1¦\#⌋⌊\#¦item2¦\#⌋¦ol⌋ and ⌊ul¦⌊\#¦foo¦\#⌋⌊\#¦bar¦\#⌋¦ul⌋ ? | numbered and unnumbered; do we need parameters?         |
 | List item            | ⌊\#¦item¦\#⌋                                                            |                                                         |
