@@ -54,7 +54,7 @@ What about self closing tags (for instance images)?
 | Variable             | Merge with source code ?                                            |                                                         |
 | Math                 | Merge with source code ?                                            |                                                         |
 | Citation             | ⌊cite¦text¦cite⌋                                                    |                                                         |
-| Image                | ⌊img¦???¦img⌋                                                       | what about captions?                                    |
+| Image                | ⌊img⌋                                                               | what about captions?                                    |
 | Preformatted text    | ⌊pre¦text¦pre⌋                                                      |                                                         |
 | Tele-typed           | ⌊tt¦text¦tt⌋                                                        |                                                         |
 | Ruby (and friends)   |                                                                     | (?)                                                     |
