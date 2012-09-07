@@ -22,9 +22,10 @@ These conventions mean that there cannot be empty tags, nor can there be
 no content between the opening or closing bracket (⌊ and ⌋) and the
 separator (¦).
 
-What about self closing tags (for instance images)?
+What about self closing tags (for instance images)? The following should
+work okay:
 
-      ⌊img¦¦img⌋ or even ⌊img⌋?
+      ⌊img⌋?
 
 # List of Element Types
 
@@ -40,6 +41,7 @@ What about self closing tags (for instance images)?
 | Bold                 | ⌊\*¦text¦\*⌋                                                        |                                                         |
 | Italics              | ⌊/¦text¦/⌋                                                          |                                                         |
 | Strike through       | ⌊-¦text¦-⌋                                                          |                                                         |
+| Tele-typed           | ⌊t¦text¦t⌋                                                          |                                                         |
 | Quote                | ⌊"¦text¦"⌋                                                          |                                                         |
 | Abbreviation         | ⌊.¦text¦.⌋                                                          | optional parameter for the extended term?               |
 | Underline            | ⌊\_¦text¦\_⌋                                                        |                                                         |
@@ -48,15 +50,12 @@ What about self closing tags (for instance images)?
 | Small text           | ⌊↓¦text¦↓⌋ ?                                                        |                                                         |
 | Big text             | ⌊↑¦text¦↑⌋ ?                                                        |                                                         |
 | Paragraph            | ⌊p¦text¦p⌋                                                          | (?)                                                     |
-| Definiton list       | ⌊deflist¦text¦defllist⌋                                             | (?)                                                     |
-| Definiton item       | ⌊def¦text¦def⌋                                                      | (?)                                                     |
-| Definiton term       | ⌊term¦text¦term⌋                                                    | (?) Often used for indentation in mw-markup             |
+| Definiton list       | ⌊:¦term¦definition¦:⌋                                               | (?)                                                     |
 | Variable             | Merge with source code ?                                            |                                                         |
 | Math                 | Merge with source code ?                                            |                                                         |
 | Citation             | ⌊cite¦text¦cite⌋                                                    |                                                         |
 | Image                | ⌊img⌋                                                               | what about captions?                                    |
 | Preformatted text    | ⌊pre¦text¦pre⌋                                                      |                                                         |
-| Tele-typed           | ⌊tt¦text¦tt⌋                                                        |                                                         |
 | Ruby (and friends)   |                                                                     | (?)                                                     |
 | Div/span/font/center |                                                                     | (?)                                                     |
 | Forced line break    |                                                                     | (?)                                                     |
