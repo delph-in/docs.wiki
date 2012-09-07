@@ -44,7 +44,7 @@ What about self closing tags (for instance images)?
 | Abbrivation          | ⌊abbr¦text¦abbr⌋                                                        | optional parameter for the extended term?               |
 | Underline            | ⌊\_¦text¦\_⌋                                                            |                                                         |
 | Superscript          | ⌊^¦text¦^⌋                                                              |                                                         |
-| Subscript            | ⌊sub¦text¦sub⌋                                                          |                                                         |
+| Subscript            | ⌊,¦text¦,⌋                                                              |                                                         |
 | Small text           | ⌊small¦text¦small⌋ ?                                                    |                                                         |
 | Big text             | ⌊big¦text¦big⌋ ?                                                        |                                                         |
 | Paragraph            | ⌊p¦text¦p⌋                                                              | (?)                                                     |
