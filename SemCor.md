@@ -23,3 +23,7 @@ There is also an updated dmrs.dtd and
 [SemCoreMapping](/SemCoreMapping).csv: a mapping from each SC corpus
 item to the annotated SemCor 3.0 concordance, context, and sentence
 number.
+
+[Semcor
+data](http://lit.csci.unt.edu/~rada/downloads/semcor/semcor3.0.tar.gz)
+from [Rada Mihalcea](http://www.cse.unt.edu/~rada/downloads.html)
