@@ -5,9 +5,9 @@ processing modes, i.e. *parsing*, *generation*, *transfer*, and
 *translation*. In general, processing results are recorded by virtue of
 the following relations:
 
--   *run*
+-   *run*  information for a group of items, processed by one client
 
--   *parse*
+-   *parse*  information
 
 -   *result*
 
