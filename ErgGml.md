@@ -29,36 +29,183 @@ work okay:
 
 # List of Element Types
 
-|                      |                                                                     |                                                         |
-|----------------------|---------------------------------------------------------------------|---------------------------------------------------------|
-| **Name**             | **GML markup**                                                      | **Comment**                                             |
-| Heading              | ⌊=¦text¦=⌋                                                          | level as an attribute or maybe use a html-style tag     |
-| Link                 | ⌊&gt;¦text¦&gt;⌋                                                    | do we need different types? optional target attribute?  |
-| Template             | ⌊x¦text¦template-name¦par1¦par2¦x⌋                                  | ditch the curly braces? normal or broken vertical bars? |
-| Source code          | ⌊code¦text¦code⌋                                                    |                                                         |
-| List                 | ⌊1¦⌊\#¦item1¦\#⌋⌊\#¦item2¦\#⌋¦1⌋ and ⌊•¦⌊\#¦foo¦\#⌋⌊\#¦bar¦\#⌋¦•⌋ ? | numbered and unnumbered; do we need parameters?         |
-| List item            | ⌊\#¦item¦\#⌋                                                        |                                                         |
-| Bold                 | ⌊\*¦text¦\*⌋                                                        |                                                         |
-| Italics              | ⌊/¦text¦/⌋                                                          |                                                         |
-| Strike through       | ⌊-¦text¦-⌋                                                          |                                                         |
-| Tele-typed           | ⌊t¦text¦t⌋                                                          |                                                         |
-| Quote                | ⌊"¦text¦"⌋                                                          |                                                         |
-| Abbreviation         | ⌊.¦text¦.⌋                                                          | optional parameter for the extended term?               |
-| Underline            | ⌊\_¦text¦\_⌋                                                        |                                                         |
-| Superscript          | ⌊^¦text¦^⌋                                                          |                                                         |
-| Subscript            | ⌊,¦text¦,⌋                                                          |                                                         |
-| Small text           | ⌊↓¦text¦↓⌋ ?                                                        |                                                         |
-| Big text             | ⌊↑¦text¦↑⌋ ?                                                        |                                                         |
-| Paragraph            | ⌊p¦text¦p⌋                                                          | (?)                                                     |
-| Definiton list       | ⌊:¦term¦definition¦:⌋                                               | (?)                                                     |
-| Variable             | Merge with source code ?                                            |                                                         |
-| Math                 | Merge with source code ?                                            |                                                         |
-| Citation             | ⌊cite¦text¦cite⌋                                                    |                                                         |
-| Image                | ⌊img⌋                                                               | what about captions?                                    |
-| Preformatted text    | ⌊pre¦text¦pre⌋                                                      |                                                         |
-| Ruby (and friends)   |                                                                     | (?)                                                     |
-| Div/span/font/center |                                                                     | (?)                                                     |
-| Forced line break    |                                                                     | (?)                                                     |
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p><strong>Name</strong></p></td>
+<td><p><strong>GML markup</strong></p></td>
+<td><p><strong>Comment</strong></p></td>
+<td><p><strong>Mediawiki markup</strong></p></td>
+</tr>
+<tr class="even">
+<td><p>Heading</p></td>
+<td><p>⌊=¦text¦=⌋</p></td>
+<td><p>level as an attribute or maybe use a html-style tag</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Link</p></td>
+<td><p>⌊&gt;¦text¦&gt;⌋</p></td>
+<td><p>do we need different types? optional target attribute?</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Template</p></td>
+<td><p>⌊x¦text¦template-name¦par1¦par2¦x⌋</p></td>
+<td><p>ditch the curly braces? normal or broken vertical bars?</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Source code</p></td>
+<td><p>⌊code¦text¦code⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>List</p></td>
+<td><p>⌊1¦⌊#¦item1¦#⌋⌊#¦item2¦#⌋¦1⌋ and ⌊•¦⌊#¦foo¦#⌋⌊#¦bar¦#⌋¦•⌋ ?</p></td>
+<td><p>numbered and unnumbered; do we need parameters?</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>List item</p></td>
+<td><p>⌊#¦item¦#⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Bold</p></td>
+<td><p>⌊*¦text¦*⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Italics</p></td>
+<td><p>⌊/¦text¦/⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Strike through</p></td>
+<td><p>⌊-¦text¦-⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Tele-typed</p></td>
+<td><p>⌊t¦text¦t⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Quote</p></td>
+<td><p>⌊"¦text¦"⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Abbreviation</p></td>
+<td><p>⌊.¦text¦.⌋</p></td>
+<td><p>optional parameter for the extended term?</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Underline</p></td>
+<td><p>⌊_¦text¦_⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Superscript</p></td>
+<td><p>⌊^¦text¦^⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Subscript</p></td>
+<td><p>⌊,¦text¦,⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Small text</p></td>
+<td><p>⌊↓¦text¦↓⌋ ?</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Big text</p></td>
+<td><p>⌊↑¦text¦↑⌋ ?</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Paragraph</p></td>
+<td><p>⌊p¦text¦p⌋</p></td>
+<td><p>(?)</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Definiton list</p></td>
+<td><p>⌊:¦term¦definition¦:⌋(???)</p></td>
+<td><p>The term is not obligatory in mediawiki, the definition-description (:) is often used to indent text.</p></td>
+<td><p>;term<br />
+:definition</p></td>
+</tr>
+<tr class="odd">
+<td><p>Variable</p></td>
+<td style="text-align: center;" colspan="2"><p>Merge with source code ?</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Math</p></td>
+<td style="text-align: center;" colspan="2"><p>Merge with source code ?</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Citation</p></td>
+<td><p>⌊cite¦text¦cite⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Image</p></td>
+<td><p>⌊img⌋</p></td>
+<td><p>what about captions?</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Preformatted text</p></td>
+<td><p>⌊pre¦text¦pre⌋</p></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Ruby (and friends)</p></td>
+<td></td>
+<td><p>(?)</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Div/span/font/center</p></td>
+<td></td>
+<td><p>(?)</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Forced line break</p></td>
+<td></td>
+<td><p>(?)</p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 [List of mediawiki markup](http://folk.uio.no/larsjsol/elements.ods)
 
