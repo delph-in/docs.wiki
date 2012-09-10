@@ -193,12 +193,18 @@ work okay:
 <td></td>
 </tr>
 <tr class="odd">
-<td><p>Div/span/font/center</p></td>
+<td><p>Div</p></td>
+<td></td>
+<td><p>Merge with Paragraph?</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>span/font/center</p></td>
 <td></td>
 <td><p>(?)</p></td>
 <td></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><p>Forced line break</p></td>
 <td></td>
 <td><p>(?)</p></td>
