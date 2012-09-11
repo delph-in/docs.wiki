@@ -166,7 +166,7 @@ work okay:
 </tr>
 <tr class="even">
 <td><p>Math</p></td>
-<td></td>
+<td><p>⌊ƒ¦text¦ƒ⌋</p></td>
 <td><p>Merge with source code ?</p></td>
 <td><p>&lt;math&gt;LaTeX&lt;/math&gt;</p></td>
 </tr>
