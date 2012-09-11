@@ -147,7 +147,7 @@ work okay:
 </tr>
 <tr class="odd">
 <td><p>Paragraph</p></td>
-<td><p>⌊p¦text¦p⌋</p></td>
+<td><p>⌊p¦text¦p⌋ or ⌊⏎¦text¦⏎⌋</p></td>
 <td><p>(?)</p></td>
 <td><p>&lt;p&gt;text&lt;/p&gt; or double newline</p></td>
 </tr>
