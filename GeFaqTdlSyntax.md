@@ -142,27 +142,22 @@ variations:
 -   The LKB provides abbreviations for lists and [difference
     lists](GeFaqDiffList):
 
--   \* An empty list: \[ FEATURE &lt; &gt; \]
+    -   An empty list: \[ FEATURE &lt; &gt; \]
 
--   \* A list with exactly one element: \[ FEATURE &lt; foo &gt; \]
+    -   A list with exactly one element: \[ FEATURE &lt; foo &gt; \]
 
--   \* A list with exactly two elements:
-    \[ FEATURE &lt; foo, bar &gt; \]
+    -   A list with exactly two elements:
+        \[ FEATURE &lt; foo, bar &gt; \]
 
--   \* A list with at least one element:
-    \[ FEATURE &lt; foo, ... &gt; \]
+    -   A list with at least one element:
+        \[ FEATURE &lt; foo, ... &gt; \]
 
--   \* An empty difference list : \[ FEATURE &lt; !  ! &gt; \]
+    -   An empty difference list : \[ FEATURE &lt;!  !&gt; \]
 
--   \* A difference list with exactly one element:
-    \[ FEATURE &lt; ! foo ! &gt; \]
+    -   A difference list with exactly one element:
+        \[ FEATURE &lt;! foo !&gt; \]
 
--   \* etc.
-
-\[NB: It's actually more customary to write the &lt; and the ! for
-difference lists without a space in between. When I try to do that in
-html, however, they get interpreted as html comments, and nothing shows
-up.\]
+    -   etc.
 
 ### Related topics
 
