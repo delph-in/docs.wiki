@@ -7,6 +7,9 @@ to elements treated by the ERG as semantically empty (e.g., copulas), or
 treated as MWE by the ERG but not by [WordNet](/WordNet) (‘such+as’,
 ‘right+then’, ‘not+even’).
 
+However, only 36.3% of the ERG predicates emerged as sense-tagged: 55.6%
+of realpreds and 11.3% of gpreds.
+
 The alignment program generated modified DMRS files, with an optional
 &lt;sense&gt; element:
 
