@@ -1,5 +1,7 @@
 # Grammar Engineering Frequently Asked Questions
 
+## How do I do interactive unification?
+
 This FAQ explains how to do interactive unification. To learn about when
 to use interactive unification, see this FAQ. If you've tried
 interactive unification, and you're not getting the result you expect,
