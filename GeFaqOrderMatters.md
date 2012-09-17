@@ -25,7 +25,7 @@ Order in fact matters in all of the .tdl files, but in different ways:
     the definition from the file loaded last (per lkb/script) will be
     retained.
 
-Related topics
+## Related topics
 
 -   [How do I see what definition the LKB has read in for a
     type?](GeFaqViewType)
