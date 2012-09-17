@@ -1,17 +1,12 @@
 # Grammar Engineering Glossary
 
-## To the reader
-
-These pages have been prepared in the context of Linguistics 567,
-"Knowledge Engineering for Deep NLP", at the University of Washington.
-They may well be of use to other people using the LKB (Copestake 2002),
-and in particular those using the Grammar Matrix. Keep in mind when
-reading these pages that type, feature, and file names used are
-particular to the context in which they were written.
-
-For more on the LKB, see Copestake, Ann. 2002. Implementing Typed
-Feature Structure Grammars. Stanford: CSLI Publications. We are also
-developing a FAQ.
+This is a glossary of terms that tend to arise when using the LKB and
+the Grammar Matrix for grammar engineering, originally developed by
+[EmilyBender](EmilyBender) at the University of Washington and ported to
+the DELPH-IN wiki by [NedLetcher](NedLetcher). Please help contribute or
+improve entries. Please prefix page names for answers with
+'[GeGlossary](/GeGlossary)'. See also the [Grammar Engineering
+FAQ](/GrammarEngineeringFaq).
 
 ## Symbols
 
