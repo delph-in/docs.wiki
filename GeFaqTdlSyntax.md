@@ -43,8 +43,8 @@ Some things to note:
     written in lowercase.
 
 -   Feature structures can be nested within each other. For example, the
-    value of FEATURE2 in the example above is the feature structure \[
-    FEATURE3 value2 \]\`.
+    value of FEATURE2 in the example above is the feature structure
+    \[ FEATURE3 value2 \].
 
 -   If there are multiple feature-value pairs in the same feature
     structure, all but the last are followed by a comma.
