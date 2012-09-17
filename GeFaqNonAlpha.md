@@ -13,7 +13,7 @@ punctuation characters to the list in lkb/globals.lsp.
 
 ## Related topics
 
-\* [What non-alphanumeric characters are allowed to be part of a string
-parsed by the LKB, and how can I change that?](GeFaqNonAlpha)
+-   [What non-alphanumeric characters are allowed to be part of a string
+    parsed by the LKB, and how can I change that?](GeFaqNonAlpha)
 
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
