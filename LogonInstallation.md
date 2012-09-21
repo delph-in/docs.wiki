@@ -110,24 +110,24 @@ following examples accordingly.
 First, edit the file \~/.bashrc (your shell start-up configuration file)
 and add the following towards the end:
 
-      #
-      # include LOGON-specific settings
-      #
-      LOGONROOT=~/logon
-      if [ -f ${LOGONROOT}/dot.bashrc ]; then
-        . ${LOGONROOT}/dot.bashrc
-      fi
+    #
+    # include LOGON-specific settings
+    #
+    LOGONROOT=~/logon
+    if [ -f ${LOGONROOT}/dot.bashrc ]; then
+      . ${LOGONROOT}/dot.bashrc
+    fi
 
 Save the file; then edit \~/.emacs (the standard editor configuration
 file) and add:
 
-      ;;;
-      ;;; include LOGON-specific settings
-      ;;;
-      (if (getenv "LOGONROOT")
-        (let ((logon (substitute-in-file-name "$LOGONROOT")))
-          (if (file-exists-p (format "%s/dot.emacs" logon))
-             (load (format "%s/dot.emacs" logon) nil t t))))
+    ;;;
+    ;;; include LOGON-specific settings
+    ;;;
+    (if (getenv "LOGONROOT")
+      (let ((logon (substitute-in-file-name "$LOGONROOT")))
+        (if (file-exists-p (format "%s/dot.emacs" logon))
+           (load (format "%s/dot.emacs" logon) nil t t))))
 
 Save this file too, then log out and back in (so that changes to the
 start-up files can take effect).
@@ -171,8 +171,8 @@ execute the actual processing. Thus, results will be recorded as a new
 with one or more log files). To test system functionality, execute the
 following (from the shell):
 
-      cd $LOGONROOT
-      ./batch --binary --jaen mrs
+    cd $LOGONROOT
+    ./batch --binary --jaen mrs
 
 This command should load the Japanese—English system instantiation and
 translate the (Japanese) MRS test suite. Once the batch process is
@@ -183,7 +183,7 @@ ja2en/mrs/08-11-16 (assuming the current date were November 16, 2008).
 
 Or try batch parsing using the ERG, for example
 
-      ./parse --binary --erg+tnt --best 1 --text ./uio/data/romsdal.en.txt
+    ./parse --binary --erg+tnt --best 1 --text ./uio/data/romsdal.en.txt
 
 The [LogonProcessing](LogonProcessing) page provides more documentation
 on the various scripts and available system configurations.
