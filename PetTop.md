@@ -36,7 +36,7 @@ Some features of PET include:
     search space using a PCFG model
 
 When installed, PET comprises the executable files cheap (bottom-up
-chart parser), flop (the grammar compiler) and fspp (tokenizer).
+chart parser) and flop (the grammar compiler).
 
 # Obtaining PET
 
