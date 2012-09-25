@@ -22,18 +22,26 @@ the LKB mainly targets interactive grammar development.
 
 Some features of PET include:
 
--   \- unknown word support, instantiating generic lexical entries at
-    run-time - subsumption-based ambiguity factoring (giving a
-    significant improvement in parsing efficiency for long inputs) -
-    parse ranking according to a statistical parse selection model -
-    compilation of the (Common-Lisp) MRS LKB code base, enabling output
-    of (R)MRSs - output of fragmentary analysis hypotheses in case of
-    parse failures
+-   unknown word support, instantiating generic lexical entries at
+    run-time
 
-    \- lattice input (via the YY, PIC and SMAF input formats, cf.
-    [PetInput](PetInput)) - a variety of XML-based input formats that
-    generalize the lattice-oriented YY input mode - pruning of the
-    search space using a PCFG model
+-   subsumption-based ambiguity factoring (giving a significant
+    improvement in parsing efficiency for long inputs)
+
+-   parse ranking according to a statistical parse selection model
+
+-   compilation of the (Common-Lisp) MRS LKB code base, enabling output
+    of (R)MRSs
+
+-   output of fragmentary analysis hypotheses in case of parse failures
+
+-   lattice input (via the YY, PIC and SMAF input formats, cf.
+    [PetInput](PetInput))
+
+-   a variety of XML-based input formats that generalize the
+    lattice-oriented YY input mode
+
+-   pruning of the search space using a PCFG model
 
 When installed, PET comprises the executable files cheap (bottom-up
 chart parser) and flop (the grammar compiler).
