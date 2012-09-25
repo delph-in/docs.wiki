@@ -98,11 +98,6 @@ following commands:
 The README file and the ./configure --help command give detailed
 instructions on how to configure and compile PET.
 
-As of December 2006, a patch is necessary in order to use the PET svn
-repository version with the latest version of LKB. See the following
-thread in the developers mailing list:
-<http://lists.delph-in.net/archive/developers/2006/000691.html>
-
 # PET for developers
 
 For instructions how to set up PET as a project in Eclipse, see
