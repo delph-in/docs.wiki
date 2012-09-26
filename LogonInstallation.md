@@ -6,8 +6,8 @@ information), combined with background information on the use of
 [SubVersion](http://subversion.tigris.org) (SVN) for both delivery and
 collaborative development of the LOGON source tree. As of late 2008, the
 LOGON tree is exclusively supported on Linux (32- or 64-bit x86), where
-any reasonably up-to-date distribution should work. Most of the original
-LOGON development was performed on [Redhat Enterprise
+any reasonably up-to-date distribution should work. Most of the core
+LOGON development is performed on [Redhat Enterprise
 Linux](http://www.redhat.com/rhel/) and
 [Fedora](http://fedoraproject.org/) distributions, but several of the
 LOGON component maintainers successfully use
@@ -18,7 +18,8 @@ installations should work fine, with a 64-bit distribution it will be
 necessary to also install 32-bit Linux compatibility mode (which for
 many distributions is part of the standard configuration), as the LOGON
 tree includes some binaries that (so far) are only available in 32-bit
-versions.
+versions. In general, as of late 2012, a 64-bit Linux installation
+(*with* 32-bit compatibility mode enabled) is the recommended setup.
 
 # (0) Background: Organization of the LOGON Source Tree
 
