@@ -19,16 +19,18 @@ There are some predicate types used in the decomposition of common
 words, that we propose could be shared among all DELPH-IN grammars.
 Currently (2008-08-13) there is some variation among grammars:
 
-|                     |                     |                     |
-|---------------------|---------------------|---------------------|
-| ERG                 | JACY                | SRG                 |
-| manner\_rel         | manner\_rel         | **manner\_n\_rel**  |
-| named\_rel          | named\_rel          | named\_rel          |
-| nominalization\_rel | nominalization\_rel | nominalization\_rel |
-| person\_rel         | **person\_n\_rel**  | person\_rel         |
-| place\_n\_rel       | **place\_rel**      | place\_n\_rel       |
-| reason\_rel         | reason\_rel         | ???                 |
-| thing\_rel          | thing\_rel          | thing\_rel          |
+|                     |                     |                     |                     |     |
+|---------------------|---------------------|---------------------|---------------------|-----|
+| ERG                 | Example             | JACY                | SRG                 |     |
+| manner\_rel         | *how*               | manner\_rel         | **manner\_n\_rel**  |     |
+| named\_rel          | *Dan* \| named\_rel | named\_rel          |                     |     |
+| person\_rel         | *who*, *someone*    | **person\_n\_rel**  | person\_rel         |     |
+| place\_n\_rel       | *where*, *here*     | **place\_rel**      | place\_n\_rel       |     |
+| reason\_rel         | *why*               | reason\_rel         | ???                 |     |
+| thing\_rel          | *this*, *something* | thing\_rel          | thing\_rel          |     |
+| time\_n\_rel        | *when*, *now*       |                     |                     |     |
+| which\_q\_rel       | *what*, *when*, ... |                     |                     |     |
+| nominalization\_rel |                     | nominalization\_rel | nominalization\_rel |     |
 
 -   [DanFlickinger](DanFlickinger) and [FrancisBond](FrancisBond) will
     prpose a set of univerals and
