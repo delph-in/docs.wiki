@@ -23,6 +23,7 @@ Contents
     script](#Training_a_scoring_model_using_a_batch_script)
 5.  [Using TADM directly to train a ranking
     model](#Using_TADM_directly_to_train_a_ranking_model)
+    1.  [Calling tadm](#Calling_tadm)
 
 # Training a Scoring Model
 
@@ -158,3 +159,19 @@ features automatically.
 
 From Jason Baldridge
 <http://sourceforge.net/projects/tadm/forums/forum/473054/topic/1992369>
+
+Note that: &lt;features of the nth parse&gt; should be an integer giving
+how many pairs of parses there are, and then pairs of integers showing
+feature frequency. e.g.,
+
+    3 0 1 1 3 2 1 
+
+## Calling tadm
+
+To train a model:
+
+    tadm -events_in trains_df.eve.gz -params_out para_df-smooth.par -monitor -fatol 1e-32 -frtol 1e-7 -variances variances -malloc_log
+
+To evaluate a model:
+
+    evaluate para_df-smooth.par test_df.eve.gz
