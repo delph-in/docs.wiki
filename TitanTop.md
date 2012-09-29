@@ -1,12 +1,12 @@
 # Background
 
-The [Language Technology research
-group](http://www.ifi.uio.no/research/groups/lns/lt.html) (LT) at the
-University of Oslo (UiO) is about to start a joint preparatory project
-with the UiO [Research Computing Services group](http://hpc.uio.no)
-(VD), aiming to scale up [DELPH-IN](http://www.delph-in.net) technology
-for efficient use on high-performance computing (HPC) resources. Please
-see the full [grant
+The [Language Technology
+Group](http://www.mn.uio.no/ifi/english/research/groups/ltg/) (LTG) at
+the University of Oslo (UiO) is about to start a joint preparatory
+project with the UiO [Research Computing Services
+group](http://hpc.uio.no) (VD), aiming to scale up
+[DELPH-IN](http://www.delph-in.net) technology for efficient use on
+high-performance computing (HPC) resources. Please see the full [grant
 application](http://www.delph-in.net/titan/notur.mar-09.pdf), if you
 require more detailed background information. A more high-level overview
 of DELPH-IN-related language technology research at UiO is available as
