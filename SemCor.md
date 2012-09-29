@@ -46,6 +46,21 @@ wordnets.
 The advantage of the offset-pos is that it gives a handy way to refer to
 the whole synset, not just a sense.
 
+Not particularly beatutiful code to go from offset-pos to synset using
+nltk
+
+    import nltk
+    from nltk.corpus import wordnet as ewn
+
+    def of2ss(offset):
+        '''Look up a synset given offset-pos'''
+        return ewn._synset_from_pos_and_offset(str(offset[-1:]), int(offset[:8]))
+
+    ss = of2ss('02614387-v')
+    print ss, ss.definition, ss.lexname, '(%08d-%s)' % (ss.offset, ss.pos) 
+
+Based on code from Masato Hagiwara.
+
 ### Sense Key Encoding
 
 This is preferred by Princeton WN, described in [WordNet's sense index
@@ -109,3 +124,19 @@ and synset\_offsets, which vary between versions of the database. Using
 the sense index and a sense\_key the corresponding synset (via the
 synset\_offset) and [WordNet](/WordNet) sense number can easily be
 obtained.
+
+Not particularly beatutiful code to go from lemma, sense\_key, sense\_no
+to synset using nltk
+
+    import nltk
+    from nltk.corpus import wordnet as ewn
+
+    def sc2ss(lemma,sensekey,senseno):
+        '''Look up a synset given the infomation from SemCor'''
+        ### Assuming it is the same WN version (e.g. 3.0)
+        p = ['', 'n', 'v', 'a', 'r', 's']  ## pos mapping
+        return ewn.synset('%s.%s.%02d' % \
+                          (lemma, p[int(sensekey[0])], int(senseno)))
+     
+    ss = sc2ss('live', '2:42:06::', '2')
+    print ss, ss.definition, ss.lexname, '(%08d-%s)' % (ss.offset, ss.pos) 
