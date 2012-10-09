@@ -44,3 +44,7 @@ grammar is not working or you are having any difficulties running
 ## Installing gDelta
 
 For now, please see the README.txt file for installation notes.
+
+## Sample Output
+
+Coming soon!
