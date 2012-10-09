@@ -7,6 +7,8 @@
 
 -   Homepage: [nedned.net](http://nedned.net)
 
+-   Contact: ned at nedned dot net
+
 ------------------------------------------------------------------------
 
 [CategoryHomepage](CategoryHomepage)
