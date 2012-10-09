@@ -62,3 +62,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
         grammar. Vistas are grammatical representations that collect
         only a part of the linguistic information encoded in the
         fully-fledged hpsg grammatical representation.
+
+-   [gDelta](GDeltaTop) ([NedLetcher](NedLetcher))
+
+    -   Tool for comparing parser output from two different states of a
+        grammar.
