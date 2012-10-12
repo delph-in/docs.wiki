@@ -47,6 +47,30 @@ For now, please see the README.txt file for installation notes.
 
 ## Sample Output
 
-[Output](http://nedned.net/gdelta_out/erg_1010-1111_ws_summary.html)
-from using **gDelta** to compare the gold [WeScience](WeScience)
-profiles from the 1010 and 1111 ERG releases.
+Using **gDelta** to compare the gold profiles from the 1010 and the 1111
+releases:
+
+-   [WeScience](http://nedned.net/gdelta_out/erg_1010-1111_ws_summary.html)
+
+-   [VerbMobil](http://nedned.net/gdelta_out/erg_1010-1111_vm_summary.html)
+
+Using gDelta to investigate attempted changes to the ERG that resulted
+in breakages (using [WeScience](WeScience) profiles):
+
+-   [Breakage 1](http://nedned.net/gdelta_out/erg_b-b1_ws_summary.html)
+
+-   [Breakage 2](http://nedned.net/gdelta_out/erg_b-b2_ws_summary.html)
+
+-   [Breakage 3](http://nedned.net/gdelta_out/erg_b-b3_ws_summary.html)
+
+Using gDelta to investigate the impact of changes made to Jacy from its
+development history (using profiles from the Tanaka corpus):
+
+-   [Revisions
+    420-421](http://nedned.net/gdelta_out/jacy_420-421_tc_summary.html)
+
+-   [Revisions
+    433-434](http://nedned.net/gdelta_out/jacy_433-434_tc_summary.html)
+
+-   [Revisions
+    446-447](http://nedned.net/gdelta_out/jacy_446-447_tc_summary.html)
