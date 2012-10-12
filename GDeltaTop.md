@@ -47,4 +47,6 @@ For now, please see the README.txt file for installation notes.
 
 ## Sample Output
 
-Coming soon!
+[Output](http://nedned.net/gdelta_out/erg_1010-1111_ws_summary.html)
+from running **gDelta** over gold [WeScience](WeScience) profiles from
+the 1010 and 1111 ERG releases.
