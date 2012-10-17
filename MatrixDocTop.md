@@ -56,6 +56,8 @@ phenomena.
 
 -   [Argument Optionality](MatrixDoc_ArgumentOptionality)
 
+-   [Information Structure](MatrixDoc_InformationStructure)
+
 -   [Lexicon](MatrixDoc_Lexicon)
 
 -   [Morphology](MatrixDoc_Morphology)
