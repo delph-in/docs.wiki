@@ -54,9 +54,9 @@ phenomena.
 
 -   [Matrix Yes/No Questions](MatrixDoc_YesNoQ)
 
--   [Argument Optionality](MatrixDoc_ArgumentOptionality)
-
 -   [Information Structure](MatrixDoc_InformationStructure)
+
+-   [Argument Optionality](MatrixDoc_ArgumentOptionality)
 
 -   [Lexicon](MatrixDoc_Lexicon)
 
