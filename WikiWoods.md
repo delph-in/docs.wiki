@@ -21,10 +21,10 @@ of July 2008 (the version originally used for the manually treebanked
 close to 1.3 million content articles, for a total of around 55 million
 'sentences' (or other types of root-level utterances). The corpus is
 available in two forms: (a) as a collection of [raw
-articles](http://www.delph-in.net/wikiwoods/1004/raw.tgz) (3.5 gigabytes
+articles](http://ltr.uio.no/wikiwoods/1004/raw.tar) (4.4 gigabytes
 compressed), prior to preprocessing; and (b) as a set of preprocessed
 and sentence-segmented [text
-files](http://www.delph-in.net/wikiwoods/1004/txt.tgz) (2.2 gigabytes
+files](http://ltr.uio.no/wikiwoods/1010/txt.tar) (2.2 gigabytes
 compressed). Both sets of files are organized by segments, each
 comprised of 100 articles. Please see [Flickinger et al.
 (2010)](http://www.delph-in.net/wikiwoods/lrec10.pdf) for details.
@@ -45,8 +45,8 @@ available other views on the HPSG analyses—as described by [Flickinger
 et al. (2010)](http://www.delph-in.net/wikiwoods/lrec10.pdf)—we also
 provide a set of plain text files, exported from [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb). As of early June, export files
-are available for [download](http://www.delph-in.net/wikiwoods/1004) as
-ten archives, each containing compressed export files for about 1300
+are available for [download](http://ltr.uio.no/wikiwoods/1004) as ten
+archives, each containing compressed export files for about 1300
 segments. Due to technical issues in a few corner cases, some 30
 segments are currently still missing from these exports.
 
@@ -60,6 +60,9 @@ the scale of Wikipedia is made possible through access to the
 University of Oslo, and we are grateful to the [Scientific Computation
 staff at UiO](http://www.usit.uio.no/suf/vd), as well as to the
 [Norwegian Metacenter for Computational Science](http://www.notur.no).
+Distribution of the WikiWoods data is supported by the national
+[NorStore Storage Infrastructure](http://www.norstore.no) and the UiO
+on-line [Language Technology Resources](http://ltr.uio.no) collection.
 
 # Related Projects
 
