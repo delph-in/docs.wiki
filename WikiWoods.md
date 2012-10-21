@@ -33,7 +33,7 @@ comprised of 100 articles. Please see [Flickinger et al.
 
 As of May 2010, parsing the WikiWoods corpus is complete, and [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) profiles are available for
-[download](http://www.delph-in.net/wikiwoods/1004) (typically, one would
+[download](http://ltr.uio.no/wikiwoods/1004) (typically, one would
 extract the HPSG derivation from the 'result' relation, i.e. field \#11
 of the underlying tsdb(1) data files). Each archive contains [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) data files for about 1300
