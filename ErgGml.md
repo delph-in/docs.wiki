@@ -32,191 +32,39 @@ work okay:
 
 # List of Element Types
 
-<table>
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><p><strong>Name</strong></p></td>
-<td><p><strong>GML markup</strong></p></td>
-<td><p><strong>Comment</strong></p></td>
-<td><p><strong>Mediawiki markup</strong></p></td>
-</tr>
-<tr class="even">
-<td><p>Heading</p></td>
-<td><p>⌊=text=⌋</p></td>
-<td><p>level as an attribute or maybe use a html-style tag</p></td>
-<td><p>= level1 =, == level2 ==, ... or &lt;h1&gt;level1&lt;/h1&gt;, &lt;h2&gt;level2&lt;/h2&gt;, ...</p></td>
-</tr>
-<tr class="odd">
-<td><p>Link</p></td>
-<td><p>⌊&gt;text&gt;⌋</p></td>
-<td><p>do we need different types? optional target attribute?</p></td>
-<td><p>[[target|text]], &lt;a&gt;text&lt;/a&gt;, or a URL</p></td>
-</tr>
-<tr class="even">
-<td><p>Template</p></td>
-<td><p>⌊xtext¦template-name¦par1¦par2x⌋</p></td>
-<td><p>ditch the curly braces? normal or broken vertical bars?</p></td>
-<td><p>{{name|arg1|arg2}}</p></td>
-</tr>
-<tr class="odd">
-<td><p>Source code</p></td>
-<td><p>⌊ctextc⌋</p></td>
-<td></td>
-<td><p>&lt;code&gt;public static void main&lt;/code&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>List</p></td>
-<td><p>⌊1⌊#item1#⌋⌊#item2#⌋1⌋ and ⌊•⌊#foo#⌋⌊#bar#⌋•⌋ ?</p></td>
-<td><p>numbered and unnumbered; do we need parameters?</p></td>
-<td><p>&lt;ul&gt;...&lt;/ul&gt; or &lt;ol&gt;...&lt;/ol&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>List item</p></td>
-<td><p>⌊#¦item¦#⌋</p></td>
-<td></td>
-<td><p>&lt;li&gt;item&lt;/li&gt; or # item or * item</p></td>
-</tr>
-<tr class="even">
-<td><p>Bold</p></td>
-<td><p>⌊*text*⌋</p></td>
-<td></td>
-<td><p>&lt;b&gt;text&lt;/b&gt;, '''text''', &lt;strong&gt;text&lt;/strong&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Strike through</p></td>
-<td><p>⌊-text-⌋</p></td>
-<td></td>
-<td><p>&lt;del&gt;text&lt;/del&gt;, &lt;strike&gt;text&lt;/strike&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>Tele-typed</p></td>
-<td><p>⌊ttextt⌋</p></td>
-<td></td>
-<td><p>&lt;tt&gt;text&lt;/tt&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Quote</p></td>
-<td><p>⌊"text"⌋</p></td>
-<td></td>
-<td><p>&lt;blockqute&gt;text&lt;/blockquote&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>Abbreviation</p></td>
-<td><p>⌊.text¦extended term.⌋</p></td>
-<td></td>
-<td><p>&lt;abbr title="extended term"&gt;text&lt;/abbr&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Italics</p></td>
-<td><p>⌊/text/⌋</p></td>
-<td></td>
-<td><p>&lt;i&gt;text&lt;/i&gt; ''text''</p></td>
-</tr>
-<tr class="even">
-<td><p>Underline</p></td>
-<td><p>⌊_text_⌋</p></td>
-<td></td>
-<td><p>&lt;u&gt;text&lt;/u&gt; or &lt;ins&gt;text&lt;/ins&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Superscript</p></td>
-<td><p>⌊^text^⌋</p></td>
-<td></td>
-<td><p>&lt;sup&gt;text&lt;/sup&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>Subscript</p></td>
-<td><p>⌊,text,⌋</p></td>
-<td></td>
-<td><p>&lt;sub&gt;text&lt;/sub&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Small text</p></td>
-<td><p>⌊↓text↓⌋ ?</p></td>
-<td></td>
-<td><p>&lt;small&gt;text&lt;/small&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>Big text</p></td>
-<td><p>⌊↑text↑⌋ ?</p></td>
-<td></td>
-<td><p>&lt;big&gt;text&lt;/big&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Paragraph</p></td>
-<td><p>⌊ptextp⌋ or ⌊⏎text⏎⌋</p></td>
-<td><p>(?)</p></td>
-<td><p>&lt;p&gt;text&lt;/p&gt; or double newline</p></td>
-</tr>
-<tr class="even">
-<td><p>Definiton list</p></td>
-<td><p>⌊:term¦definition:⌋(???)</p></td>
-<td><p>The term is not obligatory in mediawiki, the definition-description (:) is often used to indent text.</p></td>
-<td><p>;term or &lt;dt&gt;term&lt;/dt&gt;<br />
-:definition or &lt;dd&gt;definition&lt;/dd&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Variable</p></td>
-<td></td>
-<td><p>Merge with source code ?</p></td>
-<td><p>&lt;var&gt;text&lt;/var&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>Math</p></td>
-<td><p>⌊ƒtextƒ⌋</p></td>
-<td><p>Merge with source code ?</p></td>
-<td><p>&lt;math&gt;LaTeX&lt;/math&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Citation</p></td>
-<td><p>⌊'text'⌋</p></td>
-<td></td>
-<td><p>&lt;cite&gt;text&lt;/cite&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>Image</p></td>
-<td><p>⌊i⌋</p></td>
-<td><p>what about captions?</p></td>
-<td><p>[[File:image.jpg]]</p></td>
-</tr>
-<tr class="odd">
-<td><p>Preformatted text</p></td>
-<td><p>⌊ptextp⌋</p></td>
-<td></td>
-<td><p>&lt;pre&gt;text&lt;/pre&gt;, &lt;poem&gt;text&lt;/poem&gt; or a line starting with whitespace</p></td>
-</tr>
-<tr class="even">
-<td><p>Ruby (and friends)</p></td>
-<td></td>
-<td><p>(?)</p></td>
-<td><p>&lt;ruby&gt;Asian letters&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;pronunciation hint&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Div</p></td>
-<td></td>
-<td><p>Merge with Paragraph?</p></td>
-<td><p>&lt;div&gt;text&lt;/div&gt;</p></td>
-</tr>
-<tr class="even">
-<td><p>span/font/center</p></td>
-<td></td>
-<td><p>(?)</p></td>
-<td><p>&lt;span&gt;text&lt;span&gt;, &lt;font&gt;text&lt;/font&gt;, &lt;center&gt;text&lt;/center&gt;</p></td>
-</tr>
-<tr class="odd">
-<td><p>Forced line break</p></td>
-<td></td>
-<td><p>(?)</p></td>
-<td><p>&lt;br /&gt;</p></td>
-</tr>
-</tbody>
-</table>
+|                                        |                                                                     |                                                                                                       |                                                                                                                           |
+|----------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| **Name**                               | **GML markup**                                                      | **Comment**                                                                                           | **Mediawiki markup**                                                                                                      |
+| Document                               | ⌊document¦title¦document⌋                                           | root node                                                                                             |                                                                                                                           |
+| Heading                                | ⌊=¦text¦=⌋                                                          | level attribute                                                                                       | = level1 =, == level2 ==, ... or &lt;h1&gt;level1&lt;/h1&gt;, &lt;h2&gt;level2&lt;/h2&gt;, ...                            |
+| Link                                   | ⌊&gt;¦text¦&gt;⌋                                                    | do we need different types? optional target attribute?                                                | \[\[target\|text\]\], &lt;a&gt;text&lt;/a&gt;, or a URL                                                                   |
+| Template                               | ⌊x¦text¦template-name¦par1¦par2¦x⌋                                  |                                                                                                       | {{name\|arg1\|arg2}}                                                                                                      |
+| Source code                            | ⌊ƒ¦text¦ƒ⌋                                                          |                                                                                                       | &lt;code&gt;public static void main&lt;/code&gt;                                                                          |
+| List                                   | ⌊1¦⌊\#¦item1¦\#⌋⌊\#¦item2¦\#⌋¦1⌋ and ⌊•¦⌊\#¦foo¦\#⌋⌊\#¦bar¦\#⌋¦•⌋ ? | numbered and unnumbered; do we need parameters?                                                       | &lt;ul&gt;...&lt;/ul&gt; or &lt;ol&gt;...&lt;/ol&gt;                                                                      |
+| List item                              | ⌊\#¦item¦\#⌋                                                        |                                                                                                       | &lt;li&gt;item&lt;/li&gt; or \# item or \* item                                                                           |
+| Bold                                   | ⌊\*¦text¦\*⌋                                                        |                                                                                                       | &lt;b&gt;text&lt;/b&gt;, '''text''', &lt;strong&gt;text&lt;/strong&gt;                                                    |
+| Strike through                         | ⌊-¦text¦-⌋                                                          |                                                                                                       | &lt;del&gt;text&lt;/del&gt;, &lt;strike&gt;text&lt;/strike&gt;                                                            |
+| Tele-typed                             | ⌊t¦text¦t⌋                                                          |                                                                                                       | &lt;tt&gt;text&lt;/tt&gt;                                                                                                 |
+| Quote                                  | ⌊"¦text¦"⌋                                                          |                                                                                                       | &lt;blockqute&gt;text&lt;/blockquote&gt;                                                                                  |
+| Abbreviation                           | ⌊.¦text¦extended term¦.⌋                                            |                                                                                                       | &lt;abbr title="extended term"&gt;text&lt;/abbr&gt;                                                                       |
+| Italics                                | ⌊/¦text¦/⌋                                                          |                                                                                                       | &lt;i&gt;text&lt;/i&gt; ''text''                                                                                          |
+| Underline                              | ⌊\_¦text¦\_⌋                                                        |                                                                                                       | &lt;u&gt;text&lt;/u&gt; or &lt;ins&gt;text&lt;/ins&gt;                                                                    |
+| Superscript                            | ⌊^¦text¦^⌋                                                          |                                                                                                       | &lt;sup&gt;text&lt;/sup&gt;                                                                                               |
+| Subscript                              | ⌊,¦text¦,⌋                                                          |                                                                                                       | &lt;sub&gt;text&lt;/sub&gt;                                                                                               |
+| Small text                             | ⌊↓¦text¦↓⌋ ?                                                        |                                                                                                       | &lt;small&gt;text&lt;/small&gt;                                                                                           |
+| Big text                               | ⌊↑¦text¦↑⌋ ?                                                        |                                                                                                       | &lt;big&gt;text&lt;/big&gt;                                                                                               |
+| Paragraph                              | ⌊p¦text¦p⌋                                                          | &lt;p&gt;text&lt;/p&gt; or double newline                                                             |                                                                                                                           |
+| Definiton term                         | ⌊:¦term¦:⌋                                                          | The term is not obligatory in mediawiki, the definition-description (:) is often used to indent text. | ;term or &lt;dt&gt;term&lt;/dt&gt;                                                                                        |
+| Definition Description (indented text) | ⌊⇥¦description¦⇥⌋                                                   |                                                                                                       | :description                                                                                                              |
+| Variable                               | ⌊ƒ¦text¦ƒ⌋                                                          | Merge with source code ?                                                                              | &lt;var&gt;text&lt;/var&gt;                                                                                               |
+| Math                                   | ⌊ƒ¦text¦ƒ⌋                                                          | Merge with source code ?                                                                              | &lt;math&gt;LaTeX&lt;/math&gt;                                                                                            |
+| Citation                               | ⌊'¦text¦'⌋                                                          |                                                                                                       | &lt;cite&gt;text&lt;/cite&gt;                                                                                             |
+| Image                                  | ⌊i⌋                                                                 | what about captions?                                                                                  | \[\[File:image.jpg\]\]                                                                                                    |
+| Preformatted text                      | ⌊ptextp⌋                                                            |                                                                                                       | &lt;pre&gt;text&lt;/pre&gt;, &lt;poem&gt;text&lt;/poem&gt; or a line starting with whitespace                             |
+| Ruby (and friends)                     |                                                                     | (?)                                                                                                   | &lt;ruby&gt;Asian letters&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;pronunciation hint&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt; |
+| Div                                    | ⌊p¦text¦p⌋                                                          | Merge with Paragraph?                                                                                 | &lt;div&gt;text&lt;/div&gt;                                                                                               |
+| span/font/center                       |                                                                     | (?)                                                                                                   | &lt;span&gt;text&lt;span&gt;, &lt;font&gt;text&lt;/font&gt;, &lt;center&gt;text&lt;/center&gt;                            |
+| Forced line break                      |                                                                     | (?)                                                                                                   | &lt;br /&gt;                                                                                                              |
 
 [List of mediawiki markup](http://folk.uio.no/larsjsol/elements.ods)
 
