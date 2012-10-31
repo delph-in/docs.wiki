@@ -5,17 +5,6 @@ people have written to make it easier to work with various DELPH-IN
 systems and grammars. If you have a tool that you use regularly with the
 DELPH-IN systems and think might be worth sharing, list it here.
 
--   [Delphin::FSPP](http://dridan.com/research/software.html#FSPP)
-    ([RebeccaDridan](RebeccaDridan))
-
-    -   A Perl module that emulates the LISP finite state tokenisation
-        mechanism used in LKB and PET. Useful if you need a richer
-        annotation format than string, but still want the tokenisation
-        that the grammars expect. Includes example scripts showing how
-        to merge this tokenisation with that from a POS tagger. It is
-        documented fairly clearly I think, but I can also answer queries
-        by email if something is unclear.
-
 -   [Egad](EgadTop) ([MichaelGoodman](MichaelGoodman))
 
     -   Error mining and grammar analysis through generation results.
@@ -48,13 +37,6 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   A project to develop a new grammar engineering environment for
         working with DELPH-IN style TDL grammars.
-
--   [train\_gm.tar.gz](http://coli.uni-saarland.de/~bcramer/train_gm.tar.gz)
-    ([BartCramer](BartCramer))
-
-    -   Python script to train a generative model from a tsdb treebank.
-        Upon request, I can send a script for [MaxEnt](/MaxEnt) training
-        as well.
 
 -   [Vista extraction](VistaExtractionTop) ([JoaoSilva](JoaoSilva))
 
