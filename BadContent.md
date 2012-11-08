@@ -4764,6 +4764,16 @@
     missoldppi\.co
     texturedroots\.com
     ofen-nrw\.de
+    personalinjuryclaimsadvice\.com
+    coffeemakersreviewed\.net
+    isabelmarantnlsneakers\.com
+    raspberryketonepurenow\.com
+    priorityappliances\.net
+    vitrier-rueil-malmaison\.fr
+    primavakantie\.nl
+    miss-link\.net
+    kontopoulos\.net
+    bhgalleries\.com
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
