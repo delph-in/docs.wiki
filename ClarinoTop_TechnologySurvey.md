@@ -2,6 +2,24 @@
 
 # (1) Middleware and Infrastructures
 
+## WebLicht
+
+[WebLicht](http://weblicht.sfs.uni-tuebingen.de/weblichtwiki/index.php/Main_Page)
+is the [Clarin-D](http://de.clarin.eu/en/) online framework for text
+processing. The application controls the chaining of tools
+("[WebLicht](/WebLicht) services", e.g. tokenizers, taggers, parsers,
+NERs and so on) via configuration and data storage files in the [TCF
+format](http://weblicht.sfs.uni-tuebingen.de/weblichtwiki/index.php/The_TCF_Format).
+
+\* A tutorial for building simple [WebLicht](/WebLicht) services using
+Java and Netbeans is available
+[here](http://weblicht.sfs.uni-tuebingen.de/weblichtwiki/index.php/Creating_a_Webservice).
+
+\* The web-application can certainly serve as a good starting point for
+Clarino, both in terms of architecture -- client/server setup, document
+I/O, etc. -- and GUI
+([overview](http://weblicht.sfs.uni-tuebingen.de/weblichtwiki/index.php/Annotation_Viewer)).
+
 # (2) Relevant Processing Technologies
 
 -   Oslo-Bergen Tagger
