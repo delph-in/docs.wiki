@@ -36,6 +36,12 @@ NLP celebrity Watson.
     part of a larger introduction to the system. The learning curve
     seems pretty steep.
 
+## Action Framework
+
+The object-oriented design pattern used for (large scale) content
+processing at cXense. Perhaps Aleksander could hold a
+seminar/tutorial/workshop?
+
 # (2) Relevant Processing Technologies
 
 -   Oslo-Bergen Tagger
