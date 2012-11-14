@@ -39,8 +39,15 @@ NLP celebrity Watson.
 ## Action Framework
 
 The object-oriented design pattern used for (large scale) content
-processing at cXense. Perhaps Aleksander could hold a
-seminar/tutorial/workshop?
+processing at cXense. Perhaps Aleksander could hold a seminar / tutorial
+/ workshop?
+
+## Bioportal
+
+UiO's [Bioportal](http://www.bioportal.uio.no/) is a web-based interface
+to run large scale phylogenomic analysis-jobs on the Abel cluster. A
+possible approach for Clarino development is using Bioportal as a
+starting point, since it is developed and maintained by USIT.
 
 # (2) Relevant Processing Technologies
 
