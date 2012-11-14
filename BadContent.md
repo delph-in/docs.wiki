@@ -1293,6 +1293,7 @@
     gogt\.info
     gojerk.com
     goldenholiday.com
+    goldsenze\.com
     golfhq\.org
     gomvents.com
     gongi.pl
