@@ -1,6 +1,6 @@
 Information and discussion about the "slavic.tdl" project.
 
-# SlaviGraM: parallel grammar engineering to develop Slavic resource grammars for DELPH-IN
+# PaGES: parallel grammar engineering for Slavic languages in DELPH-IN
 
 Our long-term goal is to build grammatical resources for Slavic
 languages and to make them freely available for the purposes of
@@ -50,17 +50,17 @@ University.
 
 ## RRG Background
 
-The Russian Resource Grammar (RRG) within the SlaviGraM project is being
-developed under the following major design features: (i) precision: it
-delivers accurate, linguistically grounded information on natural
-language sentences; (ii) deep processing: besides information on the
-major syntactic dimensions of grammatical constituency and dependency,
-the grammar delivers (and generates from) fully-fledged logical
-representation of the meaning of natural language sentences; (iii)
-large-scale: it is planned not to leave out any sort of regular
-grammatical construction or phenomena; (iv) multi-purpose: it is
-intended to make available as much linguistic information as can be made
-explicit by automatic means, given the current state of the art in
-language technology, with the goal of offering itself to support the
-largest possible range of language technology applications. The grammar
-can be obtained from <http://www.coli.uni-saarland.de/~tania/rrg/>.
+The Russian Resource Grammar (RRG) is being developed under the
+following major design features: (i) precision: it delivers accurate,
+linguistically grounded information on natural language sentences; (ii)
+deep processing: besides information on the major syntactic dimensions
+of grammatical constituency and dependency, the grammar delivers (and
+generates from) fully-fledged logical representation of the meaning of
+natural language sentences; (iii) large-scale: it is planned not to
+leave out any sort of regular grammatical construction or phenomena;
+(iv) multipurpose: it is intended to make available as much linguistic
+information as can be made explicit by automatic means, given the
+current state of the art in language technology, with the goal of
+offering itself to support the largest possible range of language
+technology applications. The grammar can be obtained from
+<http://www.coli.uni-saarland.de/~tania/rrg/>.
