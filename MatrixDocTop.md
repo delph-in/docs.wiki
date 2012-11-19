@@ -1,3 +1,5 @@
+= LinGO Grammar Matrix Customization System Documentation =
+
 # Introduction
 
 This document presents background information on the Grammar Matrix
