@@ -1,4 +1,4 @@
-= LinGO Grammar Matrix Customization System Documentation =
+# LinGO Grammar Matrix Customization System Documentation
 
 # Introduction
 
