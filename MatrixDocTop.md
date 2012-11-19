@@ -28,6 +28,26 @@ general matrix list is recommended for discussion on the Grammar Matrix
 itself and questions or comments on implementations for specific
 phenomena.
 
+# How to Cite this Work
+
+Papers reporting on grammars based on the Grammar Matrix customization
+system should cite [Bender et al
+2002](http://faculty.washington.edu/ebender/papers/gee03.pdf)
+([.bib](http://faculty.washington.edu/ebender/bibtex/BenFliOep02.bib.txt))
+and [Bender et al
+2010](http://www.springerlink.com/content/767771152h331808/)
+([.bib](http://faculty.washington.edu/ebender/bibtex/BenDreFokPouSal10.bib.txt)).
+Papers concerning particular analyses provided by the customization
+system should cite the publications associated with the relevant
+libraries; links to these can be found on the appropriate MatrixDoc
+pages. Only if the relevant information cannot be found in any of those
+publications, but only in a MatrixDoc page, should the MatrixDoc page be
+cited. We are adding .bib files for each page to indicate what the
+citations should look like. Finally, if there is reason to cite the
+MatrixDoc pages as a whole, then the following citation should be used,
+including an access date:
+[.bib](http://faculty.washington.edu/ebender/bibtex/MatrixDoc.bib.txt)
+
 # Libraries
 
 -   [General Information](MatrixDoc_GeneralInfo)
