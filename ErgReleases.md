@@ -27,6 +27,10 @@ auto-generated entries.
 
 # Validate and Update the Head Table
 
+To identify new rules (or ones deleted from the grammar), the following
+will compare the head table on file (by default ‘erg.hds’) to the
+grammar inventory of constructions:
+
       (in-package :tsdb)
       (read-heads "~/src/logon/lingo/terg/erg.hds" :test t)
 
