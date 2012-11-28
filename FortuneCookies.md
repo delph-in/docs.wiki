@@ -57,3 +57,8 @@
 -   I'd rather be treebanking.
 
 -   From time to time, Dan comes in like the lion Aslan. --- Lars
+
+-   "\_Bacon\_ ice cream? Okay, I'm in." --- FCB
+
+-   "If you're going to fake it, fake it properly." --- FCB as
+    paraphrased by EMB
