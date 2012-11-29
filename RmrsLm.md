@@ -2,12 +2,25 @@
 
 ## Participants
 
-[FrancisBond](FrancisBond) [PrescottKlassen](/PrescottKlassen)
-[ZinaPozen](ZinaPozen) [SanghounSong](SanghounSong)
-[SpencerRarricks](/SpencerRarricks) [MichaelGoodman](MichaelGoodman)
-[EmilyBender](EmilyBender) (scribe) [GlennSlayden](GlennSlayden)
-[WoodleyPackard](/WoodleyPackard) [DanFlickinger](DanFlickinger) (by
-Skype)
+-   [FrancisBond](FrancisBond)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [SanghounSong](SanghounSong)
+
+-   [SpencerRarricks](/SpencerRarricks)
+
+-   [MichaelGoodman](MichaelGoodman)
+
+-   [EmilyBender](EmilyBender) (scribe)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [DanFlickinger](DanFlickinger) (by Skype)
 
 ## Use cases
 
@@ -588,3 +601,5 @@ SR: My experience is that maxent scales pretty well.
 GS: Bing translator's LM is maxent, took overnight to train.
 
 WP: Probably on lots and lots of compute nodes.
+
+... discussion continued informally, but note-taking stopped.
