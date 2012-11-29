@@ -59,8 +59,8 @@ build\_corpus\_files.py (plain files). The following example shows the
 creation a corpus containing all articles in a snapshot using 20
 parallel processes:
 
-    mkdir corpus
-    ./wcb/scripts/build_corpus.py -p 20 corpus 
+    mkdir out-dir
+    ./wcb/scripts/build_corpus.py -p 20 out-dir
 
 Information on command line parameters for these scripts can be found by
 using the --help switch.
