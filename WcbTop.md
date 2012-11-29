@@ -12,8 +12,7 @@ Make sure that the following prerequisites are installed:
 
 -   mwlib - <http://pediapress.com/code/>
 
--   mw.cdb (if mwlib ver. &gt; 0.13.11) -
-    <http://pypi.python.org/pypi/mwlib.cdb/0.1.1>
+-   mw.cdb - <http://pypi.python.org/pypi/mwlib.cdb/0.1.1>
 
 -   tokenizer - <http://www.cis.uni-muenchen.de/~wastl/misc/>
 
