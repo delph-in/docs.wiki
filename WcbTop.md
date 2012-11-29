@@ -56,8 +56,8 @@ will take some time as it will examine all templates in the snapshot.
 WCB can create corpora directly from a snapshot or from files containing
 wiki markup by using the scripts build\_corpus.py (snapshot) or
 build\_corpus\_files.py (plain files). The following example shows the
-invocation for creating a corpus containing all articles in a snapshot
-using 20 parallel processes:
+creation a corpus containing all articles in a snapshot using 20
+parallel processes:
 
     mkdir corpus
     ./wcb/scripts/build_corpus.py -p 20 corpus 
