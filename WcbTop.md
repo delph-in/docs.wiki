@@ -44,7 +44,7 @@ First prepare a database snapshot:
 4.  Change the wikiconf entry in wcb/enwiki-20080727/paths.txt so it
     points to the file wikiconf.txt created in the previous step.
 
-Most of the modules in WCB needs access to a paths.txt-file and
+Most of the modules in WCB need access to a paths.txt-file and
 determines its location by examining the variable PATHSFILE. This
 variable can be set by doing something like
 export PATHSFILE=./wcb/enwiki-20080727/paths.txt.
