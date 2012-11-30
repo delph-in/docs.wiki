@@ -126,7 +126,8 @@ mimicry of the ACL citation style, while avoiding its shortcomings.
 
 As always, use Unix-style newlines and UTF-8 character encoding. Wrap
 all lines at column 80 (i.e. using a *column-width* value of 79 in a
-modern editor like emacs).
+modern editor like emacs). Please finish each file with a closing
+newline.
 
 As regards in-text bibliographic references, the APA citation package
 provides three basic macros: \\cite{}, \\citeA{}, and \\citeNP{}. The
