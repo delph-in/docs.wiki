@@ -603,3 +603,15 @@ GS: Bing translator's LM is maxent, took overnight to train.
 WP: Probably on lots and lots of compute nodes.
 
 ... discussion continued informally, but note-taking stopped.
+
+## Related Work
+
+\[Additions welcome\]
+
+-   Stephan Oepen, Erik Velldal, Jan Tore Lønning, Paul Meurer, Victoria
+    Rosén, and Dan Flickinger. Towards hybrid quality-oriented machine
+    translation. On linguistics and probabilities in MT. In Proceedings
+    of the 10th International Conference on Theoretical and
+    Methodological Issues in Machine Translation, Skövde, Sweden, 2007.
+-   E. Velldal. Empirical Realization Ranking Ph.D. thesis, Department
+    of Informatics, University of Oslo Oslo, Norway, 2008
