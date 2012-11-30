@@ -66,6 +66,10 @@ parallel processes:
 Information on command line parameters for these scripts can be found by
 using the --help switch.
 
-# Adaptations to Other Languages
+# Adaptations to Other Languages / Wikis
+
+## Template Rules
+
+## Re-training the Language Models
 
 # Construction of WeScience 2.0
