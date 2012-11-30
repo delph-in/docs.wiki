@@ -32,8 +32,8 @@ snapshots as well.
 
 First prepare a database snapshot:
 
-1.  Download a snapshot from either [WikiWoods](WikiWoods) or
-    <http://dumps.wikimedia.org/>.
+1.  Download a snapshot from either from the [WikiWoods](WikiWoods) page
+    or from <http://dumps.wikimedia.org/>.
 
 2.  Decompress the the snapshot:
     bunzip enwiki-20080727-pages-articles.xml.bz2
@@ -50,8 +50,9 @@ variable can be set by doing something like
 export PATHSFILE=./wcb/enwiki-20080727/paths.txt.
 
 As a test run ./wcb/scripts/gml.py --senseg 'Context-free language',
-which should print GML to stdout. The first invocation of this command
-will take some time as it will examine all templates in the snapshot.
+which should print some [GML](ErgGml) to stdout. The first invocation of
+this command will take some time as it will examine all templates in the
+snapshot.
 
 WCB can create corpora directly from a snapshot or from files containing
 wiki markup by using the scripts build\_corpus.py (snapshot) or
