@@ -6,4 +6,6 @@ Linguistics, Saarland University, Saarbruecken, Germany.
 I am interested in robust deep linguistic processing, including lexical
 acquisition, partial parsing, grammar acquisition, etc.
 
-[Homepage](/%5Bhttp%3A//www.coli.uni-saarland.de/%7Eyzhang)\]
+-   [Homepage](http://www.coli.uni-saarland.de/~yzhang)
+
+-   Email: yizhang (at) dfki.de
