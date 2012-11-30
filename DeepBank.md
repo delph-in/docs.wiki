@@ -88,7 +88,7 @@ public release of the [DeepBank](DeepBank).
 At the end of November 2012, a part of the [DeepBank](DeepBank) (WSJ
 section 00-15) is open for public preview through a beta release
 announced at TLT in Lisbon. The beta version (v0.9) is now available for
-[download](http://www.coli.uni-saarland.de/projects/deepbank/deepbank-0.9.tar).
+[download](http://www.coli.uni-saarland.de/projects/deepbank/deepbank-0.9.zip).
 This beta-release only includes annotation for WSJ sections 00-15 in the
 original [\[incr tsdb()\]](http://www.delph-in.net/itsdb) format.
 Further sections and other formats will be released in the final release
