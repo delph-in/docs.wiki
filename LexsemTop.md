@@ -29,15 +29,14 @@ Prelimary work is being done using the ERG and wordnet, mainly at NTU
     selection](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)*. In
     ACL 2007 Workshop on Deep Linguistic Processing, pages 25–32,
     Prague. ([.bib](http://aclweb.org/anthology-new/W/W07/W07-1204.bib))
-    \\\\
 
 -   Stephan Oepen, Erik Velldal, Jan Tore Lønning, Paul Meurer, Victoria
     Rosén, and Dan Flickinger. Towards hybrid quality-oriented machine
-    translation. On linguistics and probabilities in MT. In Proceedings
+    translation. On linguistics and probabilities in MT. In *Proceedings
     of the 10th International Conference on Theoretical and
-    Methodological Issues in Machine Translation, Skövde, Sweden, 2007.
+    Methodological Issues in Machine Translation*, Skövde, Sweden, 2007.
 
--   E. Velldal. Empirical Realization Ranking Ph.D. thesis, Department
+-   E. Velldal. *Empirical Realization Ranking* Ph.D. thesis, Department
     of Informatics, University of Oslo Oslo, Norway, 2008
 
 -   Sanae Fujita, Francis Bond, Takaaki Tanaka and Stephan Oepen (2010).
