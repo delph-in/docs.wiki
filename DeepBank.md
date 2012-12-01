@@ -1,7 +1,7 @@
 # DeepBank
 
 This page describes the [DeepBank](DeepBank) project. For more details
-about the beta-release of the [DeepBank](DeepBank) (v0.9), please read
+about the beta-release of [DeepBank](DeepBank) (v0.9), please read
 [here](/Deepbank#beta).
 
 Contents
@@ -11,16 +11,16 @@ Contents
     2.  [Development Methodology](#Development_Methodology)
     3.  [Stages of Development](#Stages_of_Development)
     4.  [Available Formats](#Available_Formats)
-    5.  [Acknowledgement](#Acknowledgement)
+    5.  [Acknowledgements](#Acknowledgements)
     6.  [Publications](#Publications)
 
 ## Background
 
-The **[DeepBank](DeepBank)** project sets the goal at annotating the one
-million words of 1989 Wall Street Journal texts (the same set of
+The **[DeepBank](DeepBank)** project has the goal of annotating the one
+million words of 1989 Wall Street Journal text (the same set of
 sentences annotated in the original Penn Treebank project) with the
-English Resource Grammar, assisted with a robust approximating PCFG for
-its complete coverage. [DeepBank](DeepBank) contains rich linguistic
+English Resource Grammar, augmented with a robust approximating PCFG for
+complete coverage. [DeepBank](DeepBank) contains rich linguistic
 annotation on both syntactic and semantic structures of the sentences
 and is available in a variety of representation formats (see the
 description on formats below).
@@ -36,27 +36,30 @@ supported by the DELPH-IN community with updates and maintenance.
 
 ## Development Methodology
 
-The project is technically built on top of the resources grown out of
-the long-term grammar and software engineering under the collaborative
-umbrella of DELPH-IN. Following the earlier practices in the development
-of Redwoods Treebanks, manual annotations are done through the
+The project is technically built on top of resources developed in the
+long-term grammar and software engineering effort maintained under the
+collaborative umbrella of DELPH-IN. Following earlier practice in the
+development of Redwoods treebanks, manual annotations are done using the
 discrimant-based treebanking environment provided by [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) on top of the candidate deep
-analyses proposed by the English Resource Grammar.
+tsdb()\]](http://www.delph-in.net/itsdb) to identify the correct full
+analysis among the candidate analyses proposed by the English Resource
+Grammar.
 
-For the first public release of the [DeepBank](DeepBank), most of the
-data has gone through at least two rounds of human annotation with
+For the first public release of [DeepBank](DeepBank), most of the data
+has gone through at least two rounds of human annotation with
 independent annotators. Also, the linguistic analyses in
 [DeepBank](DeepBank) were made independently from the previous treebank
-annotations of the same data (i.e. PTB), distinguishing itself from
-other PTB-derived treebanks (e.g. the Enju HPSG treebank, CCGBank, CoNLL
-syntactic dependency bank, to name a few).
+annotations of the same data (i.e. PTB), distinguishing it from
+PTB-derived treebanks including the Enju HPSG treebank, CCGBank, and the
+CoNLL syntactic dependency bank, to name a few.
 
-For the completeness of the annotation, the public release of the
-[DeepBank](DeepBank) also include a set of analyses licensed by an
-approximating PCFG for sentences not correctly analysed by the current
-version of the [ERG](http://www.delph-in.net/erg). Semantic structures
-are also composed robustly for these sentences.
+For completeness of the annotations over the full corpus, the public
+release of [DeepBank](DeepBank) also includes analyses (trees) licensed
+by an approximating PCFG for the sentences of the WSJ corpus not
+correctly analysed by the current version of the
+[ERG](http://www.delph-in.net/erg). Semantic structures are also
+composed robustly for these sentences, which comprise some 15% of the
+50,000-sentence total.
 
 ## Stages of Development
 
@@ -69,25 +72,26 @@ Masters Program in Language and Communication Technologies (LCT),
 part-time student annotators were employed and trained for the first
 round of annotation. [Dan Flickinger](DanFlickinger), the main
 [ERG](http://www.delph-in.net/erg) developer, has provided grammar
-updates throughout the project. He also went through a complete and
-thorough (second) round of annotation which eventually composes the
-first public release of the [DeepBank](DeepBank). Both the ERG and the
-[DeepBank](DeepBank) have significantly evolved over the years during
-the project. But the dynamic nature of the annotation has kept them in
-unison.
+updates throughout the project. He also went through a thorough (second)
+round of annotation updates to arrive at the first public release of
+[DeepBank](DeepBank). Both the ERG and [DeepBank](DeepBank) have
+significantly evolved over the years of the project, but the dynamic
+nature of the annotation method has kept them synchronized through the
+update cycles.
 
 By the summer of 2012, the development of [DeepBank](DeepBank) reached a
 mature stage where a significant amount of the data has gone through two
-rounds of careful annotation. The resource is since then open for
-internal review (alpha release) among several sites, including
+rounds of careful annotation. The resource was made available for
+internal DELPH-IN review (alpha release) by several sites, including the
 University of Oslo, University of Washington, Melbourne University,
 University of Barcelona, Bulgarian Academy of Science, University of
-Lisbon, etc. Many suggestions and feedbacks helped us prepare for the
-public release of the [DeepBank](DeepBank).
+Lisbon, etc. Many suggestions and detailed feedback helped us prepare
+for the first full public release of [DeepBank](DeepBank).
 
-At the end of November 2012, a part of the [DeepBank](DeepBank) (WSJ
-section 00-15) is open for public preview through a beta release
-announced at TLT in Lisbon. The beta version (v0.9) is now available for
+At the end of November 2012, a substantial portion of
+[DeepBank](DeepBank) (WSJ section 00-15) was made open for public
+preview through a beta release announced at TLT in Lisbon. The beta
+version (v0.9) is now available for
 [download](http://www.coli.uni-saarland.de/projects/deepbank/deepbank-0.9.zip).
 This beta-release only includes annotation for WSJ sections 00-15 in the
 original [\[incr tsdb()\]](http://www.delph-in.net/itsdb) format.
@@ -96,17 +100,18 @@ Further sections and other formats will be released in the final release
 
 ## Available Formats
 
-The public release (v1.0) of the [DeepBank](DeepBank) will include
+The public release (v1.0) of [DeepBank](DeepBank) will include
 annotation in multiple formats. The combination of the raw [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) profiles with a corresponding
-version of the ERG can reconstruct all detailed analyses. The HPSG
-[derivations](ItsdbDerivations) and the [MRSes](MrsRfc) are recorded in
-these profiles and can be extracted directly.
+version of the ERG enables automatic reconstruction of all detailed
+analyses. The HPSG [derivations](ItsdbDerivations) and the
+[MRSes](MrsRfc) are recorded in these profiles and can be extracted
+directly.
 
-For the convenience of usage, [DeepBank](DeepBank) is also available in
+For convenience of usage, [DeepBank](DeepBank) is also available in
 other representation formats (though not all details are preserved in
-the converted representation), including the (modified) Penn-style-like
-constituent tree representation with labeled brackets and the
+the converted representations), including the (modified) Penn-style
+constituent tree representation with labeled brackets, and the
 CoNLL-style syntactic and semantic dependency representation with
 *tabbed* format. The conversion software will be available to the public
 and maintained collaboratively between Oslo and Saarbrücken.
@@ -114,11 +119,11 @@ and maintained collaboratively between Oslo and Saarbrücken.
 For further information about the treebank, please feel free to contact
 [Yi Zhang](YiZhang).
 
-## Acknowledgement
+## Acknowledgements
 
 We are grateful to the [Erasmus Mundus European Masters Program in
 Language and Communication Technologies](http://lct-master.org/) (LCT,
-EM Grant Number: 2007-0060) for the financial support of the project.
+EM Grant Number: 2007-0060) for financial support of the project.
 
 We are equally grateful to the following student annotators for their
 diligent and patient work. All remaining errors in the treebank are of
