@@ -89,7 +89,7 @@ Lisbon, etc. Many suggestions and detailed feedback helped us prepare
 for the first full public release of [DeepBank](DeepBank).
 
 At the end of November 2012, a substantial portion of
-[DeepBank](DeepBank) (WSJ section 00-15) was made open for public
+[DeepBank](DeepBank) (WSJ sections 00-15) was made open for public
 preview through a beta release announced at TLT in Lisbon. The beta
 version (v0.9) is now available for
 [download](http://www.coli.uni-saarland.de/projects/deepbank/deepbank-0.9.zip).
