@@ -58,7 +58,8 @@
 
 -   From time to time, Dan comes in like the lion Aslan. --- Lars
 
--   "\_Bacon\_ ice cream? Okay, I'm in." --- FCB
+-   "\_Bacon\_ ice cream? Okay, I'm in." --- FCB enjoying the legendary
+    hospitality of UW
 
 -   "If you're going to fake it, fake it properly." --- FCB as
     paraphrased by EMB
