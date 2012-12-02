@@ -18,7 +18,7 @@ The bulk of the semantic interface (SEM-I) is auto-generated from the
 lexicon (recorded as core.smi):
 
       (in-package :mt)
-      (with-open-file (stream "~/src/logon/lingo/terg/core.smi"
+      (with-open-file (stream "~/src/logon/lingo/terg/etc/core.smi"
                        :direction :output :if-exists :supersede)
         (print-semi (construct-semi) :format :compact :stream stream))
 
@@ -28,11 +28,11 @@ auto-generated entries.
 # Validate and Update the Head Table
 
 To identify new rules (or ones deleted from the grammar), the following
-will compare the head table on file (by default ‘erg.hds’) to the
+will compare the head table on file (by default ‘etc/rules.hds’) to the
 grammar inventory of constructions:
 
       (in-package :tsdb)
-      (read-heads "~/src/logon/lingo/terg/erg.hds" :test t)
+      (read-heads "~/src/logon/lingo/terg/etc/rules.hds" :test t)
 
 # Generate Maximum Entropy and PCFG Models
 
@@ -56,7 +56,7 @@ For the time being, there is only one PCFG model, trained off the full
 Since its October 2010 release, the ERG includes a spreadsheet that
 summarizes key statistics of the gold-standard profiles that comprise
 the Redwoods Treebank. The raw data for addition to the file
-redwoods.xls can be generated automagically:
+etc/redwoods.xls can be generated automagically:
 
       (in-package :tsdb)
       (loop
