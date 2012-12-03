@@ -116,8 +116,9 @@ CoNLL-style syntactic and semantic dependency representation with
 *tabbed* format. The conversion software will be available to the public
 and maintained collaboratively between Oslo and Saarbrücken.
 
-For further information about the treebank, please feel free to contact
-[Yi Zhang](YiZhang).
+For further information or feedback, please feel free to subscribe to
+the [mailing list](http://lists.delph-in.net/mailman/listinfo/deepbank),
+or contact the developers.
 
 ## Acknowledgements
 
