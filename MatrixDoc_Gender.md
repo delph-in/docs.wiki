@@ -28,10 +28,6 @@ hierarchy is different for every language. Using dropdown menu, please:
 2\. Add supertype for each gender you have added. Supertypes describe
 the hierarchy relations between genders in your language.
 
-If your language does not express gender grammatically through agreement
-(for example, ... ?), please leave this page blank and move to the next
-page (?).
-
 For more information on the variety of genders across languages please
 refer to the next section Analyses.
 
