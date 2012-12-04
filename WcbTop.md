@@ -63,7 +63,7 @@ parallel processes:
     mkdir out-dir
     ./wcb/scripts/build_corpus.py -p 20 out-dir
 
-Information on command line parameters for these scripts can be found by
+Details on the command line parameters for these scripts can be found by
 using the --help switch.
 
 # Adaptations to Other Languages / Wikis
@@ -72,7 +72,10 @@ In addition to the preparations described in the above section, a few
 extra steps necessary to run WCB on a snapshot from a non-Engish
 Wikipedia or from a different wiki.
 
-## Template Inclusions
+## Rules For Template Inclusions
+
+Template rules makes it possible to specify how individual templates is
+treated.
 
 ## Downloading "Siteinfo"
 
@@ -90,7 +93,9 @@ from the wiki in question:
 
 -   <http://buffy.wikia.com/api.php?action=query&meta=siteinfo&siprop=general%7Cnamespaces%7Cnamespacealiases%7Cmagicwords%7Cinterwikimap&format=json>
 
-The entry "siteinfo" in paths.txt should point to the location of this
+-   ...
+
+The "siteinfo" entry in paths.txt should point to the location of this
 file.
 
 ## Re-training the Language Models
