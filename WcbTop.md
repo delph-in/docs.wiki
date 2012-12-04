@@ -74,9 +74,6 @@ Wikipedia or from a different wiki.
 
 ## Rules For Template Inclusions
 
-Template rules makes it possible to specify how individual templates is
-treated.
-
 ## Downloading "Siteinfo"
 
 A "siteinfo file" contains information about the configuration (e.g.
