@@ -80,6 +80,10 @@ limited range of available characters in Unicode). No need for middle
 delimiter following or preceding element names, except in conjunction
 with attributes (which stick to the closing tag).
 
+paragraph and sentence boundaries are not marked up using GML elements,
+but rather through single (sentence boundary) and double newlines
+(pargraph), somewhat like in LaTeX (if you will).
+
 bold ∗ document δ paragraph ¶ math × code ◊ (including var) teletype τ
 abbreviation µ cite ⌊&lt;Solberg, 2012&lt;⌋ pre π img ✎ template λ
 linebreak ⌊↵⌋
