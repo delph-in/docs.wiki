@@ -30,7 +30,7 @@ work okay:
 
       ⌊img⌋?
 
-# List of Element Types
+# List of Element Types (in GML 0.9)
 
 |                                        |                                                                     |                                                                                                       |                                                                                                |
 |----------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
@@ -70,6 +70,19 @@ For tags observed in collected html, see in
 can see are missing are those related to tables - which won't be
 included as they're outside of the scope of linguistic relevance?
 ([XHTML spec](http://www.w3schools.com/tags/default.asp).)
+
+# Towards GML 1.0
+
+One-letter element name (preferably staying away form ‘regular’ ASCII
+characters, except where following established conventions, e.g. ⌊/ ...
+/⌋); One committee member is concerned about scalability (seeing the
+limited range of available characters in Unicode). No need for middle
+delimiter following or preceding element names, except in conjunction
+with attributes (which stick to the closing tag).
+
+bold ∗ document δ paragraph ¶ math × code ◊ (including var) teletype τ
+abbreviation µ cite ⌊&lt;Solberg, 2012&lt;⌋ pre π img ✎ template λ
+linebreak ⌊↵⌋
 
 We might also want to consider the [Text Encoding
 Initiative](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html)
