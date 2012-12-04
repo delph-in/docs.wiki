@@ -84,6 +84,8 @@ paragraph and sentence boundaries are not marked up using GML elements,
 but rather through single (sentence boundary) and double newlines
 (pargraph), somewhat like in LaTeX (if you will).
 
+Redefined elements:
+
 -   bold ∗
 
 -   document δ
