@@ -22,7 +22,8 @@ If the command python -c 'from mwlib.cdb import cdbwiki' does not give
 any error message and your shell is able to find tokenizer and ngram you
 should be in good shape.
 
-WCB itself can be downloaded from <https://github.com/larsjsol/wcb>.
+WCB itself can be downloaded from
+<https://github.com/larsjsol/wcb/archive/master.tar.gz>.
 
 # Running on the English Wikipedia
 
