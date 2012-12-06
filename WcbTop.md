@@ -123,4 +123,59 @@ file.
 
 ## Re-training the Language Models
 
+The classifier in WCB uses two character-level n-gram models. As these
+are trained on sections from the English Wikipedia they probably do not
+perform very well on non-English wikis. They may or may not be good
+enough for other English wikis.
+
+### Collecting Training and Test Sets
+
+The classifier included in WCB is trained on article sections collected
+using heuristic rules from the English Wikipedia. These rules probably
+do not translate well to other wikis, but they can serve as a decent
+starting point.
+
+The following commands will create a directory sets and fill it with
+training data for the "clean" and "dirty" language model.
+
+    mkdir sets
+    ./wcb/scripts/sectioncount.py > sections.csv
+    ./wcb/scripts/trainingdata.py sections.csv sets
+
+The script sectioncount.py produces a list with the frequency and
+average length of all section headings, which is then referenced by the
+script that collects the training data (trainingdata.py). The latter is
+the script you would want to modify so it fits the wiki you are working
+on. Redefining the functions is\_clean() and is\_dirty() should be
+enough. It might be necessary to do a few iterations of manually
+inspecting the collected training data (use unexplode.py to make it
+human readable) and adjusting the heuristics.
+
+### Training and Tuning
+
+The data collected by trainingdata.py must be manually partitioned into
+different sets (training, test, etc.). Testing on sets created with the
+same heuristics as the training set does not give a good indication of
+classifier performance. Consider instead creating a gold standard by
+manually classifying a few sections (the script trainingdata\_all.py
+collects sections from randomly selected articles).
+
+The script build\_lms.py creates n-gram models with different orders and
+smoothing algorithms and training sets. It assumes that your traning
+sets use the following naming convention: "clean\_1, dirty\_1, clean\_2,
+dirty\_2, ...".
+
+    mkdir lm
+    ./wcb/scripts/build_lms.py
+
+You can then see how the different configurations perform on a test set
+by using
+tune\_classifiers.py &lt;cleant test set&gt; &lt;dirty test set&gt; &lt;location of n-gram models&gt;.
+It is also possible to use the ngram-count utility from SRILM directly.
+
+The models included in WCB are add-one smoothed 4-gram models.
+
+The entries "clean lm" and "dirty lm" in paths.txt should point to the
+n-gram models you wish to use.
+
 # Construction of WeScience 2.0
