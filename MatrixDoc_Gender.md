@@ -108,18 +108,17 @@ section=gender
 
 This will be reflected in the russian.tdl file:
 
-png :+ \[ PER person,
+    png :+ [ PER person,
+        NUM number, <<BR>>
+        GEND gender,<<BR>>
+        ANIMATION animation ].
 
--   NUM number,  
-    GEND gender,  
-    ANIMATION animation \].
+    ;;; Gender
 
-;;; Gender
-
--   gender := \*top\*.  
-    masc := gender.  
-    fem := gender.  
-    neut := gender.
+     gender := *top*.<<BR>>
+     masc := gender.<<BR>>
+     fem := gender.<<BR>>
+     neut := gender.
 
 # Upcoming Work
 
