@@ -75,6 +75,31 @@ Wikipedia or from a different wiki.
 
 ## Rules For Template Inclusions
 
+Mediawiki templates are pages that are intended to be included in other
+pages. Many of them are used to insert boilerplate text (e.g.
+"\[citation needed\]"), while others can act as clues when performing
+linguistic analysis by, for instance, declaring that a span of text is
+in a foreign language (e.g. {{lang-no\|Universitetet i Oslo}}). Due to
+the way templates interacts with other markup, aggressively removing all
+templates will insert noise into the corpus.
+
+How certain templates should be treated are specified in a comma
+separated file (actually "underscore separated") where each row starts
+with the name of a template (or a regular expression) followed by one of
+the actions keep, remove or expand. Templates not listed in the rules
+file is expanded as normal. The template rules used in the creation of
+[WikiWoods](WikiWoods) 2.0 can be seen here:
+<https://github.com/larsjsol/wcb/blob/master/enwiki-20080727/templaterules.csv>
+.
+
+Since large wikis often have a large number of templates it usually
+makes sense to pick those that are used most and write rules for those.
+The script templatecount.py counts of often each template is included
+either directly or via another template, while the script
+templatesubsr.py tries to find naming conventions.
+
+The "templaterules" entry in paths.txt should point to this file.
+
 ## Downloading "Siteinfo"
 
 A "siteinfo file" contains information about the configuration (e.g.
