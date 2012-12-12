@@ -62,9 +62,9 @@ and masculine genders.
     | Neuter     | gender        |
 
 For more information on how to use the questionnaire to define values
-for gender feature in your language, please refer to the [Gender
-page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
-in Matrix Customization.
+for gender feature in your language, please refer to the
+[gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+page in Matrix Customization.
 
 For more information on the implementation of gender in Grammar Matrix
 please refer to the next section Analyses.
@@ -75,7 +75,8 @@ Your starter grammar uses feature GENDER, the values of which are based
 on the choices you made on the gender customization page. Note that
 GENDER is a feature of the nominal INDEX. Making GENDER a feature of
 semantic INDEX instead of syntactic HEAD allows for correct semantic
-representation of gender in your starter grammar.
+representation of gender in your starter grammar and helps avoiding
+ambiguity during generation.
 
 The choices you make in the questionnaire are recorded in the choices
 file, which is a Unicode text file. Below is an example of a gender
