@@ -68,6 +68,12 @@ please refer to the next section Analyses.
 
 # Analyses
 
+NUMBER is a feature often involved in agreement phenomena. These are
+handled through the lexicon and morphology libraries. The analyses of
+agreement implemented in the Grammar Matrix are described in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.2.
+
 Your starter grammar uses feature NUMBER, the values of which are based
 on the choices you made on the
 [number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
@@ -149,12 +155,6 @@ The analyses implemented in the number library are described in
 [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.3.
-
-NUMBER is a feature often involved in agreement phenomena. These are
-handled through the lexicon and morphology libraries. The analyses of
-agreement implemented in the Grammar Matrix are described in [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 5.2.
 
 # Upcoming Work
 
