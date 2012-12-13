@@ -11,6 +11,7 @@ the empty set).
 ## Authors
 
 [AntskeFokkens](AntskeFokkens): Spring Cleaning algorithm
+
 [YiZhang](YiZhang): Grammar Compression
 
 ## References
