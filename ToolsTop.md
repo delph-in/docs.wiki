@@ -49,3 +49,9 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   Tool for comparing parser output from two different states of a
         grammar.
+
+-   [Grammar Spring Cleaning](SpringCleaningTop)
+    ([AntskeFokkens](AntskeFokkens))
+
+    -   Tool that removes components of the grammar that are currently
+        not used.
