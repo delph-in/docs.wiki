@@ -17,7 +17,7 @@ the empty set).
 
 The standard reference for Spring Cleaning and Grammar Compression is
 Fokkens et al. (2011)
-[.bib](/www.coli.uni-saarland.de/%7Eafokkens/bibentries/fok-zha-ben-11.bib)
+[.bib](http://www.coli.uni-saarland.de/~afokkens/bibentries/fok-zha-ben-11.bib)
 
 ## Where to get it
 
