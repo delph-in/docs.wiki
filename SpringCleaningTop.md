@@ -29,4 +29,11 @@ will be provided soon.
 
 Coming soon.
 
-## Reproducing results (to be published in PhD Thesis of AntskeFokkens)
+## Results on current grammars and replication (to be published in PhD Thesis of AntskeFokkens)
+
+All experiments reported below were carried out on 2012-12-12 and
+2012-12-13, respectively.
+
+### Results
+
+=== Grammars (versions used, original sources)
