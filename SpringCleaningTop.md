@@ -29,7 +29,3 @@ will be provided soon.
 Coming soon.
 
 ## Reproducing results (to be published in PhD Thesis of AntskeFokkens)
-
-------------------------------------------------------------------------
-
-:warning:
