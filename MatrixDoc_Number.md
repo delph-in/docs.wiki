@@ -68,6 +68,104 @@ please refer to the next section Analyses.
 
 # Analyses
 
-------------------------------------------------------------------------
+Your starter grammar uses feature NUMBER, the values of which are based
+on the choices you make on the
+[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+customization page. Note that like GENDER and PERSON, NUMBER is a
+feature of the nominal INDEX. Making NUMBER a feature of semantic INDEX
+instead of syntactic HEAD allows for correct semantic representation of
+number in your grammar and avoiding ambiguity during generation.
 
-:warning:
+By allowing user to input number values for a particular language
+(instead of applying some form of a universal number hierarchy to all
+starter grammars) Matrix customization system solves the problem with
+representing languages with complex hierarchy systems. Some of the main
+challenges solved with customized number approach are number hierarchies
+that do not fall under the universal number hierarchy and facultative
+number systems, in which number optionality is present.
+
+American Sign Language and Slovene are just two examples of languages
+that represent very different number hierarchies that cannot be covered
+by a universal approach. For example, American Sign Language would
+require a hierarchy involving plural and non-plural (with the latter
+subdivided into singular and dual numbers), which would not be covered
+by a universal number hierarchy, usually characterized by singular and
+non-singular division. On the other hand, although in Slovene language
+both dual and plural numbers exist, plural number can be used in the
+sentences involving two entities, where one would expect dual to appear.
+Using a customized approach to target your specific language helps to
+avoid the challenges of very diverse number systems
+cross-linguistically. For more information on the reasoning behind using
+customized number hierarchy for your target language instead of applying
+a single universal number hierarchy to all languages, please refer to
+[Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.3.4.
+
+The choices you make in the questionnaire are recorded in the choices
+file, which is a Unicode text file. Below is an example of a gender
+section in the choices file of a language with singular, plural, and
+dual numbers:
+
+    section=number
+      number1_name=singular
+        number1_supertype1_name=number
+      number2_name=dual
+        number2_supertype1_name=number
+      number3_name=plural
+        number3_supertype1_name=number
+
+This will be reflected in the your\_language\_name.tdl file:
+
+    png :+ [ PER person,
+        NUM number, <<BR>>
+        GEND gender,<<BR>>
+        ANIMATION animation ].
+
+
+    ;;; Number
+
+    number := *top*.<<BR>>
+    singular := number.<<BR>>
+    dual := number.<<BR>>
+    plural := number.<<BR>>
+
+The values you assign to NUMBER feature will be available to use later
+in the customization system, especially the Morphology and Lexicon
+pages. The answers you provide on this page will determine the values
+available on the lexicon page for the NUMBER feature (or the PERNUM
+feature, about which see the
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi) section of
+the questionnaire for more details or
+[person](http://moin.delph-in.net/MatrixDoc/Person) documentation page).
+NUMBER will also appear as one of the features of the lexical rule types
+on Morphology page.
+
+The choices you make on the number customization page, will also affect
+the lexical types (your\_language\_name.tdl file), lexical rules
+(lrules.tdl file), and inflectional rules (irules.tdl file).
+
+The analyses implemented in the number library are described in
+[Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.3.
+
+NUMBER is a feature often involved in agreement phenomena. These are
+handled through the lexicon and morphology libraries. The analyses of
+agreement implemented in the Grammar Matrix are described in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.2.
+
+# Upcoming Work
+
+-   <span class="small">\[ This documentation is under construction.
+    When it is more complete, this section should describe any
+    modifications to or enhancements of this library that are either in
+    progress or planned. \]</span>
+
+# References
+
+Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
+Typological Coverage of the Grammar
+Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+PhD thesis, University of Washington.
