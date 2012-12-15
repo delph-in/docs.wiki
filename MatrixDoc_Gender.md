@@ -33,7 +33,7 @@ Using dropdown menu, you will add genders and their supertypes as
 applicable to your language. In terms of filling out the questionnaire
 for Grammar Matrix, we are dealing with gender only insofar as it is
 expressed grammatically, i.e. through some form of agreement. If your
-gender does not express gender grammatically through agreement (for
+language does not express gender grammatically through agreement (for
 example, Chinese language), please leave this section blank and move on
 to the next page. Below are examples of options chosen for two languages
 with different gender hierarchies:
@@ -72,11 +72,11 @@ please refer to the next section Analyses.
 # Gender Analyses
 
 Your starter grammar uses feature GENDER, the values of which are based
-on the choices you made on the gender customization page. Note that
-GENDER is a feature of the nominal INDEX. Making GENDER a feature of
-semantic INDEX instead of syntactic HEAD allows for correct semantic
-representation of gender in your starter grammar and helps avoiding
-ambiguity during generation.
+on the choices you make on the gender customization page. Note that
+similar to NUMBER and PERSON, GENDER is a feature of the nominal INDEX.
+Making GENDER a feature of semantic INDEX instead of syntactic HEAD
+allows for correct semantic representation of gender in your starter
+grammar and helps avoiding ambiguity during generation.
 
 The choices you make in the questionnaire are recorded in the choices
 file, which is a Unicode text file. Below is an example of a gender
