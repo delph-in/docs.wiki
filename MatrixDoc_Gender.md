@@ -27,16 +27,16 @@ Using dropdown menu, you will add genders and their supertypes as
 applicable to your language. In terms of filling out the questionnaire
 for Grammar Matrix, we are dealing with gender only insofar as it is
 expressed grammatically, i.e. through some form of agreement. If your
-language does not express gender grammatically through agreement (for
-example, Chinese language), please leave this section blank and move on
-to the next page of the questionnaire. If your language expresses gender
-through agreement, please add the genders and their supertypes as
-applicable. Below are examples of options chosen for two languages with
-different gender hierarchies:
+language does not express gender grammatically (for example, Chinese
+language), please leave this section blank and move on to the next page
+of the questionnaire. If your language expresses gender through
+agreement, please add genders and their supertypes as applicable. Below
+are examples of options chosen for two languages with different gender
+hierarchies:
 
-(1). Russian language with a very straightforward 'one-level' gender
-hierarchy. It has 3 genders: feminine, masculine, and neuter genders,
-all of which have "gender" as their supertype.
+(1). Russian language ('one-level' gender hierarchy). Russian has 3
+genders: feminine, masculine, and neuter genders, all of which have
+"gender" as their supertype.
 
 -   |            |               |
     |------------|---------------|
@@ -45,9 +45,9 @@ all of which have "gender" as their supertype.
     | Masculine  | gender        |
     | Neuter     | gender        |
 
-(2). Tamil language with a more complex 'two-level' gender hierarchy. It
-has four genders, with rational gender further subdivided into feminine
-and masculine genders.
+(2). Tamil language ('two-level' gender hierarchy). Tamil has 4 genders,
+with rational gender further subdivided into feminine and masculine
+genders.
 
 -   |            |               |
     |------------|---------------|
@@ -57,8 +57,8 @@ and masculine genders.
     | Masculine  | Rational      |
     | Neuter     | gender        |
 
-For more information on how to use the questionnaire to define values
-for gender feature in your language, please refer to the
+For more information on how to use the questionnaire to define gender
+values for your language, please refer to the
 [gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
 page in Matrix Customization.
 
