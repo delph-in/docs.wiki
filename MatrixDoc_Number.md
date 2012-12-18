@@ -2,30 +2,30 @@
 
 # Introduction
 
-This document presents background information on the number library of
-the Grammar Matrix Customization System (Bender et al., 2002; Bender and
-Flickinger, 2005; Bender et al., 2010). General instructions on using
-the questionnaire can be found
-[here](http://moin.delph-in.net/MatrixDocTop).
+This document explains how to fill out the
+[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+page of the Grammar Matrix Customization questionnaire and presents
+background information on the number library of the Grammar Matrix
+Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
+Bender et al., 2010). General instructions on using the questionnaire
+can be found [here](http://moin.delph-in.net/MatrixDocTop).
 
 # Options
 
-The number library allows the user to specify the range of values for
-the feature NUMBER that will be available elsewhere in the customization
-system (especially the Lexicon and Morphology pages) and in the
-resulting grammar.
-
-On the [number
-page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
-in Matrix Customization you are asked to describe the number hierarchy
-in your language. The complexity of number hierarchy is different for
-all languages. The number of values that you can enter for number names
-and their supertypes in questionnaire is unlimited. Please note that
-this page is for entering number values (and NOT numerals, such as
-*one*, *two*, *three*, etc.). Even though there can be an interaction
-between grammatical number and numerals, numerals are a very different
-phenomenon, which is not yet supported by the Matrix Customization
-system.
+On the
+[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+page in Matrix Customization you are asked to describe the number
+hierarchy in your language. The number library allows you to specify the
+range of values for the feature NUMBER that will be available elsewhere
+in the customization system and in the resulting grammar (see more on
+that in the Analyses section below). The complexity of number hierarchy
+is different for all languages. The number of values that you can enter
+for number names and their supertypes in questionnaire is unlimited.
+Please note that this page is for entering number values (and NOT
+numerals, such as *one*, *two*, *three*, etc.). Even though there can be
+an interaction between grammatical number and numerals, numerals are a
+very different phenomenon, which is not yet supported by the Matrix
+Customization system.
 
 Using dropdown menu, please add numbers and their supertypes as
 applicable to your language. Unlike gender, in terms of filling out the
@@ -49,7 +49,7 @@ plural numbers.
 
 Below is an example of options chosen for Slovene language, which has
 three numbers and a facultative number system (see next section Analyses
-for more details about the latter):
+for more details):
 
 -   |            |               |
     |------------|---------------|
@@ -74,31 +74,29 @@ on the choices you make on the
 customization page. Note that like GENDER and PERSON, NUMBER is a
 feature of the nominal INDEX. Making NUMBER a feature of semantic INDEX
 instead of syntactic HEAD allows for correct semantic representation of
-number in your grammar and avoiding ambiguity during generation.
+number in your grammar and avoiding spurious ambiguity during
+generation.
 
-By allowing user to input number values for a particular language
-(instead of applying some form of a universal number hierarchy to all
-starter grammars) Matrix customization system solves the problem with
-representing languages with complex hierarchy systems. Some of the main
-challenges solved with customized number approach are number hierarchies
-that do not fall under the universal number hierarchy and facultative
-number systems, in which number optionality is present.
+Instead of applying some form of a universal number hierarchy to all
+starter grammars, Matrix customization system requires user to define
+number values in their language, thus solving the problem with
+representing languages with complex number hierarchies, which cannot be
+accounted for by a universal number hierarchy. Examples of such number
+hierarchies that cannot be covered by a universal number hierarchy are
+found in languages with facultative number systems, in which number
+optionality is present.
 
-American Sign Language and Slovene are just two examples of languages
-that represent very different number hierarchies that cannot be covered
-by a universal approach. For example, American Sign Language would
-require a hierarchy involving plural and non-plural (with the latter
-subdivided into singular and dual numbers), which would not be covered
-by a universal number hierarchy, usually characterized by singular and
-non-singular division. On the other hand, although in Slovene language
-both dual and plural numbers exist, plural number can be used in the
-sentences involving two entities, where one would expect dual to appear.
-Using a customized approach to target your specific language helps to
-avoid the challenges of very diverse number systems
-cross-linguistically. For more information on the reasoning behind using
-customized number hierarchy for your target language instead of applying
-a single universal number hierarchy to all languages, please refer to
-[Drellishak
+American Sign Language is an example of a language with a number
+hierarchy that cannot be covered by a universal approach, which is
+usually characterized by singular vs. non-singular division. American
+Sign Language requires a hierarchy with plural and non-plural numbers
+(with the latter subdivided into singular and dual numbers), which
+cannot be covered by a universal number hierarchy, but that can be
+modeled using the customized Grammar Matrix approach. Using a customized
+approach to target a specific language therefore helps to avoid the
+challenges of the diverse number hierarchies existing
+cross-linguistically. For more information on using customized number
+hierarchy for your target language, please refer to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.3.4.
 
