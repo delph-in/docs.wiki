@@ -699,7 +699,7 @@ of the object, with free subject word order.
     Grammar in HPSG, Lecture Note Series, pages 109–149. CSLI, Stanford,
     USA.
 -   Petya Osenova. 2010. Bulgarian Resource Grammar. VDM Verlag Dr.
-    M{\\"u}ller.
+    Müller.
 -   Michael O’Siadhail. 1989. Modern Irish: grammatical structure and
     dialectal variation. Cambridge University Press, Cambridge, United
     Kingdom.
