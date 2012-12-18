@@ -133,16 +133,6 @@ Section 5.3.
     modifications to or enhancements of this library that are either in
     progress or planned. \]</span>
 
-Gender implementation seems rather straightforward and the flexibility
-of Grammar Matrix customization mechanism already allows for an
-unlimited number of genders and their supertypes. One possible direction
-of the upcoming work could be to allow the linguist to revise, if new
-information or a more complete linguistic analysis appears (Bender &
-Flickinger 2005, p. 2). (*VG: or has it been already done? not sure what
-exactly is meant by revision here. we can make changes to the grammar
-already. so which revisions cannot we still make? if "this" has been
-done, we can just take this sentence out and add something else there*)
-
 # References
 
 Bender, E., & Flickinger, D. 2005. [Rapid prototyping of scalable
