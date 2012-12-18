@@ -10,24 +10,18 @@ the questionnaire can be found
 
 # Gender Options
 
-<span class="small">\[ This documentation is under construction. When it
-is more complete, this section should describe the effects of the
-various options provided in this library in terms of the behavior of the
-grammar. It is also a good place for tips on how to get the most from
-the library. \]</span>
-
 The gender library allows the user to specify the range of values for
 the feature GENDER that will be available elsewhere in the customization
 system and in the resulting grammar.
 
-On the [gender
-page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
-in Matrix Customization you are asked to describe the gender hierarchy
-in your language. The number or genders and the complexity of gender
-hierarchy are different for every language. The number of genders and
-their supertypes that you can enter in questionnaire is unlimited. Such
-flexibility of Matrix customization mechanism allows user to cover
-languages with extensive gender hierarchies.
+On the
+[gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+page in Matrix Customization you are asked to describe the gender
+hierarchy in your language. The number or genders and the complexity of
+gender hierarchy vary from language to language. The number of genders
+and their supertypes that you can enter in the questionnaire is
+unlimited. Such flexibility of Matrix customization mechanism allows
+user to cover languages with extensive gender hierarchies.
 
 Using dropdown menu, you will add genders and their supertypes as
 applicable to your language. In terms of filling out the questionnaire
@@ -35,8 +29,10 @@ for Grammar Matrix, we are dealing with gender only insofar as it is
 expressed grammatically, i.e. through some form of agreement. If your
 language does not express gender grammatically through agreement (for
 example, Chinese language), please leave this section blank and move on
-to the next page. Below are examples of options chosen for two languages
-with different gender hierarchies:
+to the next page of the questionnaire. If your language expresses gender
+through agreement, please add the genders and their supertypes as
+applicable. Below are examples of options chosen for two languages with
+different gender hierarchies:
 
 (1). Russian language with a very straightforward 'one-level' gender
 hierarchy. It has 3 genders: feminine, masculine, and neuter genders,
