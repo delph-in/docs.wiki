@@ -33,7 +33,8 @@ Other applications of **gDelta** that have been suggested are:
 
 ## How to get it
 
-You can get the latest version thusly:
+**gDelta** is freely available under the [MIT](http://mit-license.org/)
+License. You can get the latest version thusly:
 
     svn checkout http://svn.nedned.net/gdelta
 
