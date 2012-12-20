@@ -2,26 +2,27 @@
 
 # Introduction
 
-This document presents background information on the gender library of
-the Grammar Matrix Customization System (Bender et al., 2002; Bender and
-Flickinger, 2005; Bender et al., 2010). General instructions on using
-the questionnaire can be found
-[here](http://moin.delph-in.net/MatrixDocTop).
+This document explains how to fill out the
+[gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+page of the Grammar Matrix Customization questionnaire and presents
+background information on the gender library of the Grammar Matrix
+Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
+Bender et al., 2010). General instructions on using the questionnaire
+can be found [here](http://moin.delph-in.net/MatrixDocTop).
 
 # Gender Options
-
-The gender library allows the user to specify the range of values for
-the feature GENDER that will be available elsewhere in the customization
-system and in the resulting grammar.
 
 On the
 [gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
 page in Matrix Customization you are asked to describe the gender
-hierarchy in your language. The number or genders and the complexity of
-gender hierarchy vary from language to language. The number of genders
-and their supertypes that you can enter in the questionnaire is
-unlimited. Such flexibility of Matrix customization mechanism allows
-user to cover languages with extensive gender hierarchies.
+hierarchy in your language. The gender library allows the user to
+specify the range of values for the feature GENDER that will be
+available elsewhere in the customization system and in the resulting
+grammar. The number or genders and the complexity of gender hierarchy
+vary from language to language. The number of genders and their
+supertypes that you can enter in the questionnaire is unlimited. Such
+flexibility of Matrix customization mechanism allows user to cover
+languages with extensive gender hierarchies.
 
 Using dropdown menu, you will add genders and their supertypes as
 applicable to your language. In terms of filling out the questionnaire
@@ -34,8 +35,8 @@ agreement, please add genders and their supertypes as applicable. Below
 are examples of options chosen for two languages with different gender
 hierarchies:
 
-(1). Russian language ('one-level' gender hierarchy). Russian has 3
-genders: feminine, masculine, and neuter genders, all of which have
+(1). Russian language has 3 genders, with 'one-level' gender hierarchy.
+There are feminine, masculine, and neuter genders, all of which have
 "gender" as their supertype.
 
 -   |            |               |
@@ -45,9 +46,9 @@ genders: feminine, masculine, and neuter genders, all of which have
     | Masculine  | gender        |
     | Neuter     | gender        |
 
-(2). Tamil language ('two-level' gender hierarchy). Tamil has 4 genders,
-with rational gender further subdivided into feminine and masculine
-genders.
+(2). Tamil language has 4 genders with 'two-level' gender hierarchy. The
+rational gender in Tamil is further subdivided into feminine and
+masculine genders and is therefore represented as their supertype.
 
 -   |            |               |
     |------------|---------------|
@@ -71,8 +72,8 @@ Your starter grammar uses feature GENDER, the values of which are based
 on the choices you make on the gender customization page. Note that
 similar to NUMBER and PERSON, GENDER is a feature of the nominal INDEX.
 Making GENDER a feature of semantic INDEX instead of syntactic HEAD
-allows for correct semantic representation of gender in your starter
-grammar and helps avoiding ambiguity during generation.
+allows for correct semantic representation of gender in your grammar and
+helps avoiding spurious ambiguity during generation.
 
 The choices you make in the questionnaire are recorded in the choices
 file, which is a Unicode text file. Below is an example of a gender
@@ -107,7 +108,7 @@ pages. Gender will appear as one of the features of the lexical rule
 types on Morphology page and as one of the features of the lexical types
 on Lexicon page.
 
-The choices you make on the gender customization page, will also affect
+The choices you make on the gender customization page will also affect
 the lexical types (your\_language\_name.tdl file), lexical rules
 (lrules.tdl file), and inflectional rules (irules.tdl file).
 
