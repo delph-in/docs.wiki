@@ -1,7 +1,7 @@
 # Overview
 
 The 9th DELPH-IN summit will be held from Monday, July 29, to Friday
-August 2, 2013, in or around Saabrücken. The following week [ACL
+August 2, 2013, in or around Saarbrücken. The following week [ACL
 2013](http://acl2013.org/site/) will be held in Sofia, following our
 lead last year.
 
