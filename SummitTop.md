@@ -7,6 +7,9 @@ best practice.
 
 ## Previous and Future Meetings
 
+-   2012 — 9th Summit: [Saabrücken](/Saabr%C3%BCckenTop) (week before
+    [ACL 2013](http://acl2013.org/site/) in Sofia)
+
 -   2012 — 8th Summit: [Sofia](SofiaTop)
 
 -   2011 — 7th Summit: [Seattle](SuquamishTop)
