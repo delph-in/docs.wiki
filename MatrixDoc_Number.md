@@ -21,11 +21,11 @@ in the customization system and in the resulting grammar (see more on
 that in the Analyses section below). The complexity of number hierarchy
 is different for all languages. The number of values that you can enter
 for number names and their supertypes in questionnaire is unlimited.
-Please note that this page is for entering number values (and NOT
-numerals, such as *one*, *two*, *three*, etc.). Even though there can be
-an interaction between grammatical number and numerals, numerals are a
-very different phenomenon, which is not yet supported by the Matrix
-Customization system.
+Please note that this part of the questionnaire is for entering number
+values, and NOT numerals, such as *one*, *two*, *three*, etc.. Even
+though there can be an interaction between grammatical number and
+numerals, numerals are a very different phenomenon, which is not yet
+supported by the Matrix Customization system.
 
 Using dropdown menu, please add numbers and their supertypes as
 applicable to your language. Unlike gender, in terms of filling out the
@@ -87,16 +87,15 @@ found in languages with facultative number systems, in which number
 optionality is present.
 
 American Sign Language is an example of a language with a number
-hierarchy that cannot be covered by a universal approach, which is
-usually characterized by singular vs. non-singular division. American
+hierarchy that cannot be covered by a universal approach. While American
 Sign Language requires a hierarchy with plural and non-plural numbers
-(with the latter subdivided into singular and dual numbers), which
-cannot be covered by a universal number hierarchy, but that can be
-modeled using the customized Grammar Matrix approach. Using a customized
-approach to target a specific language therefore helps to avoid the
-challenges of the diverse number hierarchies existing
-cross-linguistically. For more information on using customized number
-hierarchy for your target language, please refer to [Drellishak
+(with the latter subdivided into singular and dual numbers), the
+universal number hierarchy is limited to singular vs. non-singular
+division. Therefore, due to existence of languages that cannot be
+covered by a universal number hierarchy, a customized Grammar Matrix
+approach is a better solution for representing number hierarchy across
+languages. For more information on using customized number hierarchy for
+your target language, please refer to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.3.4.
 
@@ -131,7 +130,7 @@ This will be reflected in the your\_language\_name.tdl file:
 The values you assign to NUMBER feature will be available to use later
 in the customization system, especially the Morphology and Lexicon
 pages. The answers you provide on this page will determine the values
-available on the lexicon page for the NUMBER feature (or the PERNUM
+available on the Lexicon page for the NUMBER feature (or the PERNUM
 feature, about which see the
 [Person](http://www.delph-in.net/matrix/customize/matrix.cgi) section of
 the questionnaire for more details or
@@ -143,14 +142,15 @@ The choices you make on the number customization page, will also affect
 the lexical types (your\_language\_name.tdl file), lexical rules
 (lrules.tdl file), and inflectional rules (irules.tdl file).
 
-The analyses implemented in the number library are described in
-[Drellishak
+The analyses implemented in the number library are described in detail
+in [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.3.
 
 NUMBER is a feature often involved in agreement phenomena. These are
 handled through the lexicon and morphology libraries. The analyses of
-agreement implemented in the Grammar Matrix are described in [Drellishak
+agreement implemented in the Grammar Matrix are described in detail in
+[Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.2.
 
