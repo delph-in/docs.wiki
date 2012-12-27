@@ -10,7 +10,7 @@ Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
 Bender et al., 2010). General instructions on using the questionnaire
 can be found [here](http://moin.delph-in.net/MatrixDocTop).
 
-# Reference
+# Citing the Number Library
 
 The standard reference for the Number Library and its implementations is
 [Drellishak
