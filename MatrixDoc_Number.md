@@ -49,17 +49,16 @@ the questionnaire for more details or [person](MatrixDoc_Person)
 documentation page).
 
 Using the dropdown menu, please add numbers and their supertypes as
-applicable to your language. Unlike
-[gender](http://moin.delph-in.net/MatrixDoc/Gender) which focuses first
-and foremost on agreement, it is important to represent a number
-hierarchy for the grammar even if it is not involved in agreement. This
-is necessary to assure a consistent semantic representation of number,
-which needs to be reflected in your grammar. An example of a language
-with lack of number agreement between nouns and other parts of speech is
-Japanese. Despite this lack of agreement, both singular and plural
-numbers should be distinguished in the grammar. Otherwise the grammar
-cannot distinguish the semantics of sentences containing nouns that
-differ in number.
+applicable to your language. Unlike [gender](MatrixDoc_Gender) which
+focuses first and foremost on agreement, it is important to represent a
+number hierarchy for the grammar even if it is not involved in
+agreement. This is necessary to assure a consistent semantic
+representation of number, which needs to be reflected in your grammar.
+An example of a language with lack of number agreement between nouns and
+other parts of speech is Japanese. Despite this lack of agreement, both
+singular and plural numbers should be distinguished in the grammar.
+Otherwise the grammar cannot distinguish the semantics of sentences
+containing nouns that differ in number.
 
 Some of the common possibilities of the number values on this page are:
 **singular** (represents one entity), **dual** (two entities), **trial**
