@@ -9,7 +9,7 @@ background information on the number library of the Grammar Matrix
 Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
 Bender et al., 2010). General instructions on using the questionnaire
 can be found
-[here](http://moin.delph-in.net/MatrixDocTop#General%20instructions%20on%20how%20to%20use%20the%20questionnaire).
+[here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
 
 # Citing the Number Library
 
