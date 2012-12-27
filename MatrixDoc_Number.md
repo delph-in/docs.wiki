@@ -15,16 +15,16 @@ can be found [here](http://moin.delph-in.net/MatrixDocTop).
 On the
 [number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
 page in Matrix Customization you are asked to describe number marking in
-your language. This can be defined as a hierarchy. The number library
-allows you to specify the range of values for the feature NUMBER that
-will be available elsewhere in the customization system and in the
-resulting grammar (see more on that in the
-[Analyses](/MatrixDoc/Number#Analyses) section below). The complexity of
-number hierarchy is different for all languages. The number of values
-that you can enter for number names and their supertypes in
-questionnaire is unlimited. Please note that this part of the
-questionnaire is for entering number values, and NOT numerals, such as
-*one*, *two*, *three*, etc.. Even though there can be an interaction
+your language (e.g. singular, dual, plural). This can be defined as a
+hierarchy. The number library allows you to specify the range of values
+for the feature NUMBER that will be available elsewhere in the
+customization system and in the resulting grammar (see more on that in
+the [Analyses](/MatrixDoc/Number#Analyses) section below). The
+complexity of number hierarchy is different for all languages. The
+number of values that you can enter for number names and their
+supertypes in questionnaire is unlimited. Please note that this part of
+the questionnaire is for entering number values, and NOT numerals, such
+as *one*, *two*, *three*, etc.. Even though there can be an interaction
 between grammatical number and numerals, numerals are a very different
 phenomenon, which is not yet supported by the Matrix Customization
 system.
