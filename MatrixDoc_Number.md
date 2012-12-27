@@ -46,7 +46,11 @@ available on the Lexicon page for the NUM feature (or the PERNUM
 feature, about which see the
 [Person](http://www.delph-in.net/matrix/customize/matrix.cgi) section of
 the questionnaire for more details or [person](MatrixDoc_Person)
-documentation page).
+documentation page). **Note** that feature values defined on the lexicon
+and morphology libraries may affect the model of number.
+Underspecifications in the lexicon or morphosyntax will automatically be
+integrated in the hierarchy of *number*: you do not need to define these
+explicitly on the number page.
 
 Using the dropdown menu, please add numbers and their supertypes as
 applicable to your language. Unlike [gender](MatrixDoc_Gender) which
@@ -133,7 +137,8 @@ language with singular, plural, and dual numbers:
       number3_name=plural
         number3_supertype1_name=number
 
-This will be reflected in the your\_language\_name.tdl file:
+This will be reflected in the your\_language\_name.tdl file (given no
+additional information comes from the lexicon and morphology libraries):
 
     png :+ [ PER person,
         NUM number, <<BR>>
@@ -163,6 +168,23 @@ agreement implemented in the Grammar Matrix are described in detail in
 [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.2.
+
+**Note** that feature values defined on the lexicon and morphology
+libraries may affect the hierarchy for number. Underspecifications in
+the lexicon or morphosyntax will automatically be integrated in the
+hierarchy of *number*: you do not need to define these explicitly on the
+number page. In the example above, for instance, if a lexical item or
+morpheme were to be defined that can be dual or plural (having both
+values assigned to the same entry on the morphology or lexical page),
+the hierarchy will look like this:
+
+    ;;; Number
+
+    number := *top*.<<BR>>
+    singular := number.<<BR>>
+    non-singular := number.
+    dual := non-singular.<<BR>>
+    plural := non-singular.<<BR>>
 
 # Upcoming Work
 
