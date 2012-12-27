@@ -14,7 +14,9 @@ can be found [here](http://moin.delph-in.net/MatrixDocTop).
 
 The standard reference for the Number Library and its implementations is
 [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+The full reference and .bib entry can be found
+[here](/MatrixDoc/Number#References)
 
 # Options
 
@@ -175,3 +177,10 @@ Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
 Typological Coverage of the Grammar
 Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 PhD thesis, University of Washington.
+
+bibtex:
+
+@phdthesis{Drellishak:09, author = {Scott Drellishak}, year = {2009},
+title = {Widespread but Not Universal: Improving the Typological
+Coverage of the {G}rammar {M}atrix}, school = {University of Washington}
+}
