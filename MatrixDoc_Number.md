@@ -17,7 +17,7 @@ The standard reference for the Number Library and its implementations is
 [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 The full reference and .bib entry can be found
-[here](/MatrixDoc/Number#References)
+[here](/MatrixDoc/Number#References).
 
 # Options
 
@@ -45,8 +45,8 @@ pages. The answers you provide on this page will determine the values
 available on the Lexicon page for the NUM feature (or the PERNUM
 feature, about which see the
 [Person](http://www.delph-in.net/matrix/customize/matrix.cgi) section of
-the questionnaire for more details or
-[person](http://moin.delph-in.net/MatrixDoc/Person) documentation page).
+the questionnaire for more details or [person](MatrixDoc_Person)
+documentation page).
 
 Using the dropdown menu, please add numbers and their supertypes as
 applicable to your language. Unlike
