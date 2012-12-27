@@ -180,7 +180,10 @@ PhD thesis, University of Washington.
 
 bibtex:
 
-@phdthesis{Drellishak:09, author = {Scott Drellishak}, year = {2009},
+@phdthesis{Drellishak:09,  
+author = {Scott Drellishak},  
+year = {2009},  
 title = {Widespread but Not Universal: Improving the Typological
-Coverage of the {G}rammar {M}atrix}, school = {University of Washington}
+Coverage of the {G}rammar {M}atrix},  
+school = {University of Washington}  
 }
