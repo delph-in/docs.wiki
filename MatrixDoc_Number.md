@@ -18,15 +18,16 @@ page in Matrix Customization you are asked to describe number marking in
 your language. This can be defined as a hierarchy. The number library
 allows you to specify the range of values for the feature NUMBER that
 will be available elsewhere in the customization system and in the
-resulting grammar (see more on that in the [\#analyses](/Analyses)
-section below). The complexity of number hierarchy is different for all
-languages. The number of values that you can enter for number names and
-their supertypes in questionnaire is unlimited. Please note that this
-part of the questionnaire is for entering number values, and NOT
-numerals, such as *one*, *two*, *three*, etc.. Even though there can be
-an interaction between grammatical number and numerals, numerals are a
-very different phenomenon, which is not yet supported by the Matrix
-Customization system.
+resulting grammar (see more on that in the
+[Analyses](/MatrixDoc/Number#analyses) section below). The complexity of
+number hierarchy is different for all languages. The number of values
+that you can enter for number names and their supertypes in
+questionnaire is unlimited. Please note that this part of the
+questionnaire is for entering number values, and NOT numerals, such as
+*one*, *two*, *three*, etc.. Even though there can be an interaction
+between grammatical number and numerals, numerals are a very different
+phenomenon, which is not yet supported by the Matrix Customization
+system.
 
 Using dropdown menu, please add numbers and their supertypes as
 applicable to your language. Unlike gender, in terms of filling out the
