@@ -68,7 +68,7 @@ page in Matrix Customization.
 For more information on the implementation of number in Grammar Matrix
 please refer to the next section Analyses.
 
-= Analyses =
+# Analyses
 
 Your starter grammar uses feature NUMBER, the values of which are based
 on the choices you make on the
