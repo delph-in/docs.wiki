@@ -61,7 +61,7 @@ countability for classes of nouns.
 
 A noun inherits the feature values of its supertype. For instance:
 
--   noun\_type has feature Name: person Value: 3rd
+-   noun\_type has feature Name: PERSON Value: 3rd
 -   noun\_type2 has supertype noun1
 
 In the resulting grammar, all nouns belonging to the class of
@@ -96,12 +96,12 @@ by the customization system, **but they will not load in lkb and cannot
 be compiled to work with PET or ACE**. An example would be the
 following:
 
-    Noun Type 1
+    NounType 1
     Type name: 2nd-sg
     supertype: 3rd-sg
     Feature: PERSON 2nd
 
-    Noun Type 2
+    NounType 2
     Type name: 3rd-sg
 
     Feature: PERSON 3rd
@@ -111,15 +111,15 @@ noun, but have the property of \[PERSON 2nd\] its own definition.
 Assuming that 3rd and 2nd are conflicting values, the grammar contains
 an ill-defined type. The following hierarchy would be possible:
 
-    Noun Type 1
+    NounType 1
     Type name: 2nd-sg
     supertype: 3rd-sg
     Feature: PERSON 2nd
 
-    Noun Type 2
-    Type name: 2nd, 3rd
+    NounType 2
+    Type name: 3rd-sg
 
-    Feature: PERSON 3rd
+    Feature: PERSON 3rd, 2nd
 
 In this case, Noun Type 2 will have a value for PERSON that is an
 underspecification of 2nd and 3rd. This value can unify with the value
