@@ -44,13 +44,13 @@ in the customization system, especially the Morphology and Lexicon
 pages. The answers you provide on this page will determine the values
 available on the Lexicon page for the NUM feature (or the PERNUM
 feature, about which see the
-[Person](http://www.delph-in.net/matrix/customize/matrix.cgi) section of
-the questionnaire for more details or [person](MatrixDoc_Person)
-documentation page). **Note** that feature values defined on the lexicon
-and morphology libraries may affect the model of number.
-Underspecifications in the lexicon or morphosyntax will automatically be
-integrated in the hierarchy of *number*: you do not need to define these
-explicitly on the number page.
+[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+section of the questionnaire for more details or
+[person](MatrixDoc_Person) documentation page). **Note** that feature
+values defined on the lexicon and morphology libraries may affect the
+hierarchy of number. Underspecifications in the lexicon or morphosyntax
+will automatically be integrated in the hierarchy of *number*: you do
+not need to define these explicitly on the number page.
 
 Using the dropdown menu, please add numbers and their supertypes as
 applicable to your language. Unlike [gender](MatrixDoc_Gender) which
@@ -141,17 +141,17 @@ This will be reflected in the your\_language\_name.tdl file (given no
 additional information comes from the lexicon and morphology libraries):
 
     png :+ [ PER person,
-        NUM number, <<BR>>
-        GEND gender,<<BR>>
+        NUM number,
+        GEND gender,
         ANIMATION animation ].
 
 
     ;;; Number
 
-    number := *top*.<<BR>>
-    singular := number.<<BR>>
-    dual := number.<<BR>>
-    plural := number.<<BR>>
+    number := *top*.
+    singular := number.
+    dual := number.
+    plural := number.
 
 The choices you make on the number customization page, will also affect
 the lexical types (your\_language\_name.tdl file), lexical rules
@@ -180,11 +180,11 @@ the hierarchy will look like this:
 
     ;;; Number
 
-    number := *top*.<<BR>>
-    singular := number.<<BR>>
+    number := *top*.
+    singular := number.
     non-singular := number.
-    dual := non-singular.<<BR>>
-    plural := non-singular.<<BR>>
+    dual := non-singular.
+    plural := non-singular.
 
 # Upcoming Work
 
