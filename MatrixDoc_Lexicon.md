@@ -84,17 +84,20 @@ where *b* is supertype of *a*, the following is forbidden as well:
 In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
 So *a* cannot be a supertype of *c*
 
-**CAREFUL**
+**CAREFUL!!!!!!**
 
-1\. If no type name is given and default name *nounN* is used, it is
-possible to define that nounN is a supertype of another noun **but this
-will be ignored completely as the grammar is created** (there is a bug
-report about this problem and it will hopefully be fixed soon) 2.
-Validation does not check whether constraints on supertypes and subtypes
-are compatible. This means that grammars with such errors can be created
-by the customization system, **but they will not load in lkb and cannot
-be compiled to work with PET or ACE**. An example would be the
-following:
+1.  If no type name is given and default name *nounN* is used, it is
+    possible to define that nounN is a supertype of another noun **but
+    this will be ignored completely as the grammar is created** (there
+    is a bug report about this problem and it will hopefully be fixed
+    soon)
+
+2.  Validation does not check whether constraints on supertypes and
+    subtypes are compatible. This means that grammars with such errors
+    can be created by the customization system, **but they will not load
+    in lkb and cannot be compiled to work with PET or ACE**.
+
+An example of point 2. would be the following:
 
     NounType 1
     Type name: 2nd-sg
