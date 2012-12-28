@@ -3,27 +3,32 @@
 # Introduction
 
 This document provides background information on how to fill out the
-General Information page of the customization system.
+[General Information
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=general)
+of the customization system.
 
 # Options
 
 ## Language
 
 You must provide the name of the language (or grammar if you are working
-on a fake-language) and can (optionally) provide the language's ISO
-code.
+on a fake-language) and can (optionally) provide the language's [ISO
+code](http://www.sil.org/iso639-3/codes.asp).
 
 The file containing language-specific implementations based on the
 questionnaire will be named after the name of the language. The name of
-the directory of your grammar will be its ISO code, if provided and else
-the language's name.
+the directory of your grammar will be its [ISO
+code](http://www.sil.org/iso639-3/codes.asp), if provided and else the
+language's name.
 
 ## String-processing
 
 String processing allows you to define specific settings for
 tokenization, in particular regarding punctuation. The options provided
-here allow you to select which characters may be part of a token in
-addition to letters.
+on the [General Information
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=general)
+allow you to select which characters may be part of a token in addition
+to letters.
 
 The default setting discards all punctuation, except for the following
 three characters: "-", "=" and ":". These characters are typical ways to
@@ -48,7 +53,7 @@ than *punctuation* in the sentence *Be careful with punctuation!*.
 
 In general, the default is recommended. The other options can be used as
 an example on how to define the repp file as soon as the grammar gets
-bigger and its time to deal with punctuation properly.
+bigger and it is time to deal with punctuation properly.
 
 ## Archiving and Version Control
 
