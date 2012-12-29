@@ -49,6 +49,6 @@ Comments:
 
 <!-- -->
 
-    ?Nicht schläft der Mann.
-    Not sleep.pres.3rd.sg the.nom man.nom.
-    The Man doesn't sleep
+    ?Nicht schläft           der     Mann.
+    Not    sleep.pres.3rd.sg the.nom man.nom.
+    ''The Man doesn't sleep.''
