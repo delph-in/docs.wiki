@@ -41,11 +41,11 @@ the main verb is placed in the Vorfeld (optionally accompanied by one or
 more arguments) and at least one auxiliary is left in the Right Bracket.
 An example (meaning *you should be able to sleep here*):
 
-|                     |           |               |                          |               |          |
-|---------------------|-----------|---------------|--------------------------|---------------|----------|
-| Topological fields: | Vorfeld   | Left Bracket  | Mittelfeld               | Right Bracket | Nachfeld |
-| German:             | Schlafen  | solltest      | Du hier auf jeden Fall   | können        |          |
-| Transliteration:    | sleep.inf | should.2nd.sg | you.nom here in any case | can.inf       |          |
+|                         |             |                  |                          |                   |              |
+|-------------------------|-------------|------------------|--------------------------|-------------------|--------------|
+| **Topological fields:** | **Vorfeld** | **Left Bracket** | **Mittelfeld**           | **Right Bracket** | **Nachfeld** |
+| **German:**             | Schlafen    | solltest         | Du hier auf jeden Fall   | können            |              |
+| **Transliteration:**    | sleep.inf   | should.2nd.sg    | you.nom here in any case | can.inf           |              |
 
 Split verbal clusters are beyond doubt grammatical, but marked and
 rarely used. gCLIMB allows you to either include or exclude them. These
