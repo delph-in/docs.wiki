@@ -1,7 +1,11 @@
 # gCLIMB for German
 
+## General
+
 This page provides background information on phenomena and
 implementations included in gCLIMB for German.
+
+In this document, *I* and *me* refers to [AntskeFokkens](AntskeFokkens).
 
 **Disclaimer**
 
@@ -12,12 +16,15 @@ implementations included in gCLIMB for German.
 2.  I am currently finishing my thesis. In the near future, this page
     will therefore mostly contain background information that completes
     work described in my PhD. If you have request on other explanations
-    or documentation, please contact me at my [Saarland University
-    address](mailto:afokkens@coli.uni.saarland.de) or [VU Amsterdam
-    address](mailto:antske.fokkens@vu.nl) and I'll see if I can shift
-    priorities around.
+    or documentation, please contact [me](mailto:antske.fokkens@vu.nl)
+    and I'll see if I can shift priorities around.
 
 3.  This documentation will be restructured soon
+
+## Where to get gCLIMB
+
+For now, e-mail [me](mailto:antske.fokkens@vu.nl). The repository should
+be accessible for guest accounts soon.
 
 ## Phenomena
 
