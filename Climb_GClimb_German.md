@@ -99,10 +99,10 @@ Fokkens, Antske (2011) Metagrammar engineering: Towards systematic ex-
 ploration of implemented grammars. In Proceedings of the 49th Annual
 Meeting of the Association for Computational Linguistics: Human Lan-
 guage Technologies, pages 1066–1076, Portland, Oregon, USA: Association
-for Computational Linguistics.&lt;BR&gt;
+for Computational Linguistics.
 
 Fokkens, Antske (in progress) Enhancing empirical research for
 linguistic precision grammars. PhD thesis. Saarland
-University.&lt;BR&gt; **NB** References to this work in the
-documentation are already written. Please contact me if you are
-interested in this information before the PhD is done.
+University.&lt;BR&gt;**NB** References to this work in the documentation
+are already written. Please contact me if you are interested in this
+information before the PhD is done.
