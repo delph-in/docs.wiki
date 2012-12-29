@@ -58,7 +58,8 @@ At certain stages in the past, the argument-composition analysis in
 gCLIMB required the fronted main verb to fit subcategorization
 requirements of the finite verb in the left bracket. This is incorrect,
 it should fit subcategorization requirements of the auxiliary in the
-Nachfeld that governs it. The repository table provides the information
+Nachfeld that governs it. The auxiliary+construction analysis in this
+version is correct. The repository table below provides the information
 that is currently available about this bug. Where it was introduced
 exactly and when it was fixed is still under investigation.
 
@@ -68,7 +69,7 @@ exactly and when it was fixed is still under investigation.
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **repository version** | **addition/revision**                                                                                                              |
 | Older branch           | Split cluster already optionally included. The aux-rule analysis uses a hack that violates principles of semantic compositionality |
-| 19578                  | Bug on subcategorization requirements identified                                                                                   |
+| 19578                  | Bug on subcategorization requirements for arg-comp analysis identified                                                             |
 | ...                    | ...                                                                                                                                |
 | 23282                  | Bug known to be fixed, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                             |
 
