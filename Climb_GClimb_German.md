@@ -62,6 +62,8 @@ Nachfeld that governs it. The repository table provides the information
 that is currently available about this bug. Where it was introduced
 exactly and when it was fixed is still under investigation.
 
+**Development stages**
+
 |                        |                                                                                                                                    |
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | **repository version** | **addition/revision**                                                                                                              |
@@ -71,11 +73,6 @@ exactly and when it was fixed is still under investigation.
 | 23282                  | Bug known to be fixed, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                             |
 
 ### Adverbial Negation
-
--   |                        |                                                                   |
-    |------------------------|-------------------------------------------------------------------|
-    | **repository version** | **addition/revision**                                             |
-    | 19613                  | Initial implementation of *nicht* with free position of adverbial |
 
 Comments:
 
@@ -88,6 +85,13 @@ Comments:
     ?Nicht schläft           der     Mann.
     Not    sleep.pres.3rd.sg the.nom man.nom.
     ''The Man doesn't sleep.''
+
+**Development stages**
+
+-   |                        |                                                                   |
+    |------------------------|-------------------------------------------------------------------|
+    | **repository version** | **addition/revision**                                             |
+    | 19613                  | Initial implementation of *nicht* with free position of adverbial |
 
 == References ==
 
