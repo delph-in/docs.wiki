@@ -1,11 +1,14 @@
 ## Antske
 
-I am a PhD student at Saarland University supervised by
-[HansUszkoreit](HansUszkoreit) and [EmilyBender](EmilyBender) and
-currently working at DFKI Berlin.
+I am currently working as a reseaercher at the Vrije Universiteit
+Amterdam. My research there focuses on event extraction and is (so far)
+not related to DELPH-IN.
+
+I am finishing my PhD at Saarland University supervised by
+[HansUszkoreit](HansUszkoreit) and [EmilyBender](EmilyBender).
 
 I am working on Metagrammar engineering as part of the [LinGO Grammar
-Matrix](/%5Bhttp%3A//wiki.delph-in.net/moin/MatrixTop)\].
+Matrix](http://wiki.delph-in.net/moin/MatrixTop)\].
 
 Please check out my [home
 page](http://www.coli.uni-saarland.de/~afokkens)
