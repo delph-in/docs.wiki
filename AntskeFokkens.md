@@ -8,7 +8,7 @@ I am finishing my PhD at Saarland University supervised by
 [HansUszkoreit](HansUszkoreit) and [EmilyBender](EmilyBender).
 
 I am working on Metagrammar engineering as part of the [LinGO Grammar
-Matrix](http://wiki.delph-in.net/moin/MatrixTop)\].
+Matrix](http://wiki.delph-in.net/moin/MatrixTop).
 
 Please check out my [home
 page](http://www.coli.uni-saarland.de/~afokkens)
