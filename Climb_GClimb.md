@@ -13,8 +13,7 @@ from the output of the system.
 **note:** This page is currently under construction and will slowly grow
 towards a more comprehensive documentation. If you have specific
 questions or request on implementations or documentation, please contact
-[AntskeFokkens](AntskeFokkens) (<afokkens@coli.uni-sb.de> or
-<antske.fokkens@vu.nl>).
+[Antske Fokkens](mailto:antske.fokkens@vu.nl).
 
 ## Citations
 
