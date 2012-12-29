@@ -27,7 +27,7 @@ Additionally, [Fokkens et al.
 also includes a first description of CLIMB for Slavic languages and
 plans for CLIMB for Mandarin Chinese.
 
-== Languages ==
+## Languages
 
 -   [German](Climb_GClimb_German)
 
