@@ -52,7 +52,7 @@ rarely used. gCLIMB allows you to either include or exclude them. These
 two possibilities have been present in gCLIMB since Fokkens (2011),
 though revisions have been made.
 
-**Old Bug report**&lt;BR&gt;
+**Old Bug report**
 
 At certain stages in the past, the argument-composition analysis in
 gCLIMB required the fronted main verb to fit subcategorization
