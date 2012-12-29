@@ -19,7 +19,7 @@ questions or request on implementations or documentation, please contact
 ## Citations
 
 When referring to this resource, please cite [Fokkens
-(2011)](/aclweb.org/anthology-new/P/P11/P11-1107.pdf)
+(2011)](/www.aclweb.org/anthology-new/P/P11/P11-1107.pdf)
 (<http://www.coli.uni-saarland.de/~afokkens/bibentries/fokkens-11.bib>).
 Additionally, [Fokkens et al.
 (2012)](/www.coli.uni-saarland.de/%7Eafokkens/materials/Fokkens-Avgustinova-Zhang-LREC2012.pdf)
