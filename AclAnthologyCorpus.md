@@ -56,10 +56,12 @@ this round, the 2012 Contributed Task, in our view, is an on-going,
 long-term community endeavor. Results to date, if nothing else, confirm
 the general suitability of (a) using TEI P5 markup as a shared target
 representation and (b) exploiting the complementarity of OCR-based
-techniques (Schäfer & Weitz, 2012), on the one hand, and direct
-interpretation of born-digital PDF files (Berg, et al., 2012), on the
-other hand. Combining these approaches has the potential to solve the
-venerable challenges that stem from inhomogeneous sources in the ACL
+techniques ([Schäfer & Weitz,
+2012](http://www.aclweb.org/anthology/W12-3212.pdf)), on the one hand,
+and direct interpretation of born-digital PDF files ([Berg, et al.,
+2012](http://www.aclweb.org/anthology/W12-3211.pdf)), on the other hand.
+Combining these approaches has the potential to solve the venerable
+challenges that stem from inhomogeneous sources in the ACL
 Anthology—e.g. scanned, older papers and digital newer papers, generated
 from a broad variety of typesetting tools.
 
