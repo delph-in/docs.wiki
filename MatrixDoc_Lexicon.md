@@ -50,12 +50,14 @@ A more detailed description of each of these features follows below
 
 Defines the name of the class of nouns. It should be noted that:
 
-\* The suffix *-noun-lex* will be added to the given name, e.g. *mass*
-becomes *mass-noun-lex* and *mass-noun*, *mass-noun-noun-lex* \* Noun
-types without a type name will be numbered: *noun1-noun-lex*,
-*noun2-noun-lex*, etc. \* Good engineering style: pick transparent
-names, such as *mass* and *count*, *1st-sg-pro*, *1st-pl-incl-pro*
-rather than cryptic names
+-   The suffix *-noun-lex* will be added to the given name, e.g. *mass*
+    becomes *mass-noun-lex* and *mass-noun*, *mass-noun-noun-lex*
+
+-   Noun types without a type name will be numbered: *noun1-noun-lex*,
+    *noun2-noun-lex*, etc.
+
+-   Good engineering style: pick transparent names, such as *mass* and
+    *count*, *1st-sg-pro*, *1st-pl-incl-pro* rather than cryptic names
 
 ### Supertypes
 
