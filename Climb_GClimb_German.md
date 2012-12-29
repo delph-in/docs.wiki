@@ -13,6 +13,6 @@ implementations included in gCLIMB for German.
     will therefore mostly contain background information that completes
     work described in my PhD. If you have request on other explanations
     or documentation, please contact me at [Saarland University
-    address](/afokkens%40coli.uni.saarland.de) or [VU Amsterdam
-    address](/antske.fokkens%40vu.nl) and I'll see if I can shift
+    address](mailto:afokkens@coli.uni.saarland.de) or [VU Amsterdam
+    address](mailto:antske.fokkens@vu.nl) and I'll see if I can shift
     priorities around.
