@@ -93,7 +93,7 @@ Comments:
     | **repository version** | **addition/revision**                                             |
     | 19613                  | Initial implementation of *nicht* with free position of adverbial |
 
-== References ==
+## References
 
 Fokkens, Antske (2011) Metagrammar engineering: Towards systematic ex-
 ploration of implemented grammars. In Proceedings of the 49th Annual
