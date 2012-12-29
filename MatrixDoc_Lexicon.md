@@ -32,9 +32,15 @@ specific documentation on noun and verb classes for details)
 The following information can be provided for each noun type:
 
 -   Type name
+
 -   supertypes
+
 -   Features (name value)
+
+-   **Determiners (obligatory)**
+
 -   Stems (Spelling Predicate)
+
 -   Morphotactic constraints
 
 A more detailed description of each of these features follows below
@@ -129,8 +135,77 @@ underspecification of 2nd and 3rd. This value can unify with the value
 of Noun Type 1.
 
 There is a bug report for this problem, but it is extremely hard to
-solve at validation. So for now and the near future: pay attention with
-inheritance.
+implement so that it works at the time of validation. So for now and the
+near future: pay attention with inheritance.
+
+### Features
+
+The drop-boxes will show features and values based on what was filled
+out at the pages Person, Number, Gender, Case and Other Features. The
+first four libraries (Person, Number, Gender, Case) each define features
+typically appropriate for nouns. Other Features allows you to define
+customized features. These features can be assigned to nouns, verbs or
+both. Features that are defined for both categories or for nouns will
+appear in the drop-box.
+
+Select the feature you want to specify from the left drop-box.
+Appropriate values will appear in the right drop-box. Each value is
+preceded by a check box. You can select as many values as you want for
+each feature (but note that selecting all values leads to the same
+behavior as not specifying a feature value pair at all).
+
+If you select more than one value for a feature, the noun class will
+assign an underspecified value to the feature that may unify with any of
+the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly. See the [analysis
+section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
+impact on the type hierarchy.
+
+### Determiners
+
+This is the only obligatory question for noun classes, validation
+indicates an error when this question is not answered, while other
+questions for a given noun class are.
+
+You must indicate whether determiners are *optional*, *obligatory* or
+*impossible*. Nouns with optional determiners can either form a noun
+phrase by themselves or by being combined with a determiner. If
+determiners are obligatory, they can only form a noun phrase (and hence
+only occur in a parsed sentence) when combined with a determiner. If
+determiners are impossible, the nouns form NPs by themselves and cannot
+be combined with determiners.
+
+If you indicated on the Word Order page that the grammar does not have
+determiners, you must select *impossible* (else validation will indicate
+there is an error).
+
+### Stems
+
+Here you can define the actual stems of nouns belonging to a given
+class. Note that classes that are meant to serve as a supertype for
+other noun classes should (probably) not have stems. You can add as many
+noun stems per class as you want. It is not the fastest way to define a
+decent lexicon, so you probably want to limit it to a hand-full that
+allows you to build decent test suites.
+
+For each noun stem, spelling and a predicate must be provided. After you
+fill out the spelling and hit tab, a predicate name based on the stem
+and MRS standards is suggested. This has the following form:
+
+    Spelling: myStem     Predicate: _myStem_n_rel
+
+You can change the predicate if you like, but it is recommended to stick
+to the conventions of starting with \_ and ending nominal relations by
+\_n\_rel.
+
+Pronouns are a typical examples where Predicates are not based on the
+spelling of the stem (e.g. *\_pronoun\_n\_rel*, *\_pro\_n\_rel* for all
+pronouns, INDEX features indicate the person, number, gender and other
+distinctive properties it may have).
+
+## Morphotactics
+
+Coming soon....
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
@@ -139,6 +214,37 @@ inheritance.
     get the most from the library. \]</span>
 
 # Analyses
+
+## Features Analyses
+
+If you select more than one value for a feature, the noun class will
+assign an underspecified value to the feature that may unify with any of
+the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly.
+
+For instance, the basic customized hierarchy for the option
+'first-second-third' person and 'none' first person distinction will
+look as follows:
+
+    person := avm.
+    1st := person.
+    2nd := person.
+    3rd := person.
+
+If you define the following Feature-value pair:
+
+    Feature: PERSON value [x] 1st []2nd [x]3rd
+
+The hierarchy will look like this:
+
+    person := avm.
+    2nd := person.
+    non-2nd := person.
+    1st := non-2nd.
+    3rd := non-2nd.
+
+The resulting noun class will bear the feature-value pair \[PERSON
+non-2nd\]
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the analyses
