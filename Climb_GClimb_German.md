@@ -91,7 +91,20 @@ it should fit subcategorization requirements of the auxiliary in the
 Nachfeld that governs it. The auxiliary+construction analysis in this
 version is correct. The repository table below provides the information
 that is currently available about this bug. Where it was introduced
-exactly and when it was fixed is still under investigation.
+exactly and when it was fixed completely is still under investigation.
+
+Subversion version 19613 (2 major updated after the place where the bug
+was found) largely recovers the bug. Split clusters work in principle,
+except for cases where the main verb and dative argument are fronted and
+subject and accusative argument remain in the Mittelfeld. The example
+below illustrates such a structure (*The man should be allowed to give
+the wine to me*):
+
+|                         |                 |                  |                                         |                   |              |
+|-------------------------|-----------------|------------------|-----------------------------------------|-------------------|--------------|
+| **Topological fields:** | **Vorfeld**     | **Left Bracket** | **Mittelfeld**                          | **Right Bracket** | **Nachfeld** |
+| **German:**             | Mir geben       | sollte           | der Mann den Wein                       | dürfen            |              |
+| **Transliteration:**    | me.dat give.inf | should.3rd.sg    | the.nom.sg mann.nom.sg the.acc wine.acc | may.inf           |              |
 
 **Development stages**
 
@@ -100,6 +113,7 @@ exactly and when it was fixed is still under investigation.
 | **repository version** | **addition/revision**                                                                                                              |
 | Older branch           | Split cluster already optionally included. The aux-rule analysis uses a hack that violates principles of semantic compositionality |
 | 19578                  | Bug on subcategorization requirements for arg-comp analysis identified                                                             |
+| 19613                  | Bug on subcategorization partially fixed (no partial VP with only dative argument fronted)                                         |
 | ...                    | ...                                                                                                                                |
 | 23282                  | Bug known to be fixed, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                             |
 
