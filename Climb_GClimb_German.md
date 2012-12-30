@@ -117,6 +117,51 @@ the wine to me*):
 | ...                    | ...                                                                                                                                |
 | 23282                  | Bug known to be fixed, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                             |
 
+### Subordinate clauses, VCOMP
+
+Supports both subordinates introduced by complementizers *dass*(*that*)
+and *ob* (*whether*) with finite verb final word order, as well as
+informal (spoken language), where the complementizer is dropped and the
+finite verb is placed in second position.
+
+    Er sagte            dass der        Mann        mir     das        Buch        schenken würde.
+    He say.past.3rd.sg  that the.nom.sg man.nom.sg  me.dat  the.acc.sg book.acc.sg give.inf would.3rd.sg
+    ''He said that the man would give the book to me.''
+
+
+    Er sagte            der        Mann        würde        mir     das        Buch        schenken.
+    He say.past.3rd.sg  the.nom.sg man.nom.sg  would.3rd-sg me.dat  the.acc.sg book.acc.sg give.inf
+    ''He said that the man would give the book to me.''
+
+
+    *Er sagte            der        Mann        mir     das        Buch        schenken würde.
+     He say.past.3rd.sg  the.nom.sg man.nom.sg  me.dat  the.acc.sg book.acc.sg give.inf would.3rd.sg
+
+
+    *Er sagte            dass der        Mann        würde        mir     das        Buch        schenken.
+     He say.past.3rd.sg  that the.nom.sg man.nom.sg  would.3rd.sg me.dat  the.acc.sg book.acc.sg give.inf would.3rd.sg
+
+**Old bug**
+
+When first introduced, the grammar slightly overgenerated. Matrix verbs
+selecting a question complement could be combined with a v2 informal
+complement. Examples like the following were accepted:
+
+    *Er fragt      der        Mann       schenkt     mir    das        Buch.
+     He ask.3rd.sg the.nom.sg man.nom.sg give.3rd.sg me.dat the.dat.sg book.dat.sg
+
+Details on when the bug was introduced and when it was fixed can be
+found below.
+
+**Development stages**
+
+|                        |                                                                                                                                                      |
+|------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **repository version** | **addition/revision**                                                                                                                                |
+| 19617                  | subordinates introduced by 'dass' and 'ob' as well as informal vcomps introduced. Bug: overgenerating informals for verbs that do not allow for this |
+| ...                    | ...                                                                                                                                                  |
+| 23282                  | Bug known to be fixed                                                                                                                                |
+
 ### Adverbial Negation
 
 Comments:
