@@ -34,6 +34,36 @@ revised and what decisions were made concerning the scope of the
 phenomenon (i.e. what to do rare constructions, examples that are
 awkward, but not ungrammatical etc.)
 
+### Word order for verbs (left and right brackets, relative order in right bracket)
+
+In principle covered since Fokkens (2011).
+
+**Old Bug report**
+
+In previous versions there was a problem with interaction between polar
+questions and restricting the verbal cluster. The arg-comp analysis
+incorrectly accepted the following sentences:
+
+|                         |             |                  |                |                                  |              |
+|-------------------------|-------------|------------------|----------------|----------------------------------|--------------|
+| **Topological fields:** | **Vorfeld** | **Left Bracket** | **Mittelfeld** | **Right Bracket**                | **Nachfeld** |
+| **German:**             | \*          | Hat              |                | schlafen der Mann können         |              |
+| **Transliteration:**    |             | have.3rd.sg      |                | sleep.inf the.nom man.nom can.nf |              |
+| **German:**             | \*          | Hat              | mich           | sehen der Mann können            |              |
+| **Transliteration:**    |             | have.3rd.sg      | me.acc         | see.inf the.nom man.nom can.nf   |              |
+
+The problem was corrected at a later stage. More information can be
+found in the repository overview below.
+
+**Development stages**
+
+|                        |                                                                  |
+|------------------------|------------------------------------------------------------------|
+| **repository version** | **addition/revision**                                            |
+| 19613                  | Addition of polar questions, including bug for arg-comp analysis |
+| ...                    | ...                                                              |
+| 23282                  | Bug known to be fixed                                            |
+
 ### Split verbal clusters
 
 Split verbal clusters are a specific form of partial VP fronting, where
