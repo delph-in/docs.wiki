@@ -114,6 +114,7 @@ the wine to me*):
 | Older branch           | Split cluster already optionally included. The aux-rule analysis uses a hack that violates principles of semantic compositionality |
 | 19578                  | Bug on subcategorization requirements for arg-comp analysis identified                                                             |
 | 19613                  | Bug on subcategorization partially fixed (no partial VP with only dative argument fronted)                                         |
+| 19617                  | Bug on subcategorization completely fixed                                                                                          |
 | ...                    | ...                                                                                                                                |
 | 23282                  | Bug known to be fixed, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                             |
 
