@@ -84,6 +84,8 @@ though revisions have been made.
 
 **Old Bug report**
 
+**Bug 1**
+
 At certain stages in the past, the argument-composition analysis in
 gCLIMB required the fronted main verb to fit subcategorization
 requirements of the finite verb in the left bracket. This is incorrect,
@@ -106,6 +108,16 @@ the wine to me*):
 | **German:**             | Mir geben       | sollte           | der Mann den Wein                       | dürfen            |              |
 | **Transliteration:**    | me.dat give.inf | should.3rd.sg    | the.nom.sg mann.nom.sg the.acc wine.acc | may.inf           |              |
 
+**Bug 2**
+
+As informal complements were introduced, the interaction between split
+verbal cluster of the auxiliary + verbal construction analysis and
+informal vcomps was broken. It accepted the following sentence
+(ungrammatical unless *schläft er?* would be direct speech):
+
+    *Schläft      er sagt       der        Mann
+     sleep.3rd.sg he say.3rd.sg the.nom.sg man.nom.sg
+
 **Development stages**
 
 |                        |                                                                                                                                    |
@@ -114,9 +126,9 @@ the wine to me*):
 | Older branch           | Split cluster already optionally included. The aux-rule analysis uses a hack that violates principles of semantic compositionality |
 | 19578                  | Bug on subcategorization requirements for arg-comp analysis identified                                                             |
 | 19613                  | Bug on subcategorization partially fixed (no partial VP with only dative argument fronted)                                         |
-| 19617                  | Bug on subcategorization completely fixed                                                                                          |
+| 19617                  | Informal vcomps are added, bug interacting with aux+vconstr split cluster analysis                                                 |
 | ...                    | ...                                                                                                                                |
-| 23282                  | Bug known to be fixed, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                             |
+| 23282                  | Bugs known to be fixed completely, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                 |
 
 ### Subordinate clauses, VCOMP
 
