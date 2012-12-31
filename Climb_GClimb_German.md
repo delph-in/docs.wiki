@@ -173,8 +173,7 @@ found below.
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **repository version** | **addition/revision**                                                                                                                                |
 | 19617                  | subordinates introduced by 'dass' and 'ob' as well as informal vcomps introduced. Bug: overgenerating informals for verbs that do not allow for this |
-| ...                    | ...                                                                                                                                                  |
-| 23282                  | Bug known to be fixed                                                                                                                                |
+| 19769                  | Bug fixed                                                                                                                                            |
 
 ### Adverbial Negation
 
