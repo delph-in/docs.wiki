@@ -153,7 +153,7 @@ finite verb is placed in second position.
 
 
     *Er sagte            dass der        Mann        würde        mir     das        Buch        schenken.
-     He say.past.3rd.sg  that the.nom.sg man.nom.sg  would.3rd.sg me.dat  the.acc.sg book.acc.sg give.inf would.3rd.sg
+     He say.past.3rd.sg  that the.nom.sg man.nom.sg  would.3rd.sg me.dat  the.acc.sg book.acc.sg give.inf
 
 **Old bug**
 
