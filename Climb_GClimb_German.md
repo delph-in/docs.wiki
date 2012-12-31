@@ -61,8 +61,7 @@ found in the repository overview below.
 |------------------------|------------------------------------------------------------------|
 | **repository version** | **addition/revision**                                            |
 | 19613                  | Addition of polar questions, including bug for arg-comp analysis |
-| ...                    | ...                                                              |
-| 23282                  | Bug known to be fixed                                            |
+| 19617                  | Bug fixed                                                        |
 
 ### Split verbal clusters
 
