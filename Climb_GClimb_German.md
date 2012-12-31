@@ -127,6 +127,7 @@ informal vcomps was broken. It accepted the following sentence
 | 19578                  | Bug on subcategorization requirements for arg-comp analysis identified                                                             |
 | 19613                  | Bug on subcategorization partially fixed (no partial VP with only dative argument fronted)                                         |
 | 19617                  | Informal vcomps are added, bug interacting with aux+vconstr split cluster analysis                                                 |
+| 19732                  | Bug on subcategorization completely fixed                                                                                          |
 | ...                    | ...                                                                                                                                |
 | 23282                  | Bugs known to be fixed completely, more principled analysis for aux-rule and split clusters (Fokkens, in progress)                 |
 
