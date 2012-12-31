@@ -197,6 +197,31 @@ Comments:
     | **repository version** | **addition/revision**                                             |
     | 19613                  | Initial implementation of *nicht* with free position of adverbial |
 
+### Object raising
+
+**old bug**
+
+When object raising was introduced, the interaction of VP-coordination
+and object-raising was broken. Examples like the following were not
+covered.
+
+    Er will        tanzen    und kann       lachen.
+    He want.3rd.sg dance.inf and can.3rd.sg laugh.inf
+    ''He wants to dance and can laugh.''
+
+    Er will        schlafen  und tanzt.
+    He want.3rd.sg sleep.inf and dance.3rd.sg
+    ''He wants to sleep and dances.''
+
+**Development stages**
+
+|                        |                                                                                                    |
+|------------------------|----------------------------------------------------------------------------------------------------|
+| **repository version** | **addition/revision**                                                                              |
+| 19732                  | Implementation of object raising, bug of interaction vp-coord and obj-raising for arg-comp present |
+| ...                    | ...                                                                                                |
+| 23282                  | Bug known to be fixed                                                                              |
+
 ## References
 
 Fokkens, Antske (2011) Metagrammar engineering: Towards systematic ex-
