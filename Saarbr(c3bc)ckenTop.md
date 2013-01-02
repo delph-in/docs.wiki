@@ -8,6 +8,11 @@ lead last year.
 Yi, Rui and Hans wil be local hosts, with Francis and Emily as
 co-chairs.
 
+## Travel info
+
+-   By air/by rail to sb
+-   Hotel
+
 ## Aims of the Meeting
 
 The purposes of this meeting are to:
@@ -28,3 +33,8 @@ not be considered official in any way at all.
     -   something on chart mapping?
     -   something on language modelling?
     -   something on unspoken MRS conventions?
+
+And more light-heartedly:
+
+-   DELPH-IN t-shirt design proposals (suggested slogan: "Slow and
+    steady wins the race")
