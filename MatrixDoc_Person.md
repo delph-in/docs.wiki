@@ -10,86 +10,150 @@ Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
 Bender et al., 2010). General instructions on using the questionnaire
 can be found [here](http://moin.delph-in.net/MatrixDocTop).
 
+# Citing the Person Library
+
+The standard reference for the Person Library and its implementations is
+[Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+The full reference and .bib entry can be found
+[here](/MatrixDoc/Person#References).
+
 # Options
 
-The person library allows the user to specify the range of values for
-the feature PERSON (or PERNUM) that will be available elsewhere in the
-customization system and in the resulting grammar.
-
-In the first section of the
+The
 [person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
-page in Matrix Customization questionnaire please define the person
-values existing in your language. The possible person values existing in
-a language are: ***first*** (referring to the speaker), ***second***
-(the person spoken to), ***third*** (everybody else), and ***fourth***
-person (its definition varies from language to language). You are
-provided with several choices: (1) **None**, (2) **First, second, and
-third**, (3) **First, second, third, and fourth**, (4) **First and
-non-first**, (5) **Second and non-second**, (6) **Third and non-third**.
-Using this menu, please choose the option that best describes the person
-system in your language. Please note that in terms of filling out the
-Grammar Matrix questionnaire, we are dealing with person, like with
-gender, only insofar as it is expressed grammatically, i.e. through some
-form of agreement. If your language does not express person
-grammatically through agreement, please choose the option "None".
+page in Matrix Customization questionnaire is divided into two sections,
+with person values in the first section and the interaction of person
+with number in the second section.
 
-In the next section on this questionnaire page please define the person
-hierarchy in your language, represented by absence/presence of subtypes
-of the first person. Depending on your answers in this section, your
-grammar will use either the feature PERSON or PERNUM (more details in
-section Analyses below). If your language does not distinguish subtypes
-for the first person, please select "**none**" in this section and move
-to the next page of the questionnaire. If your language has different
-forms for the first person, please select options "**inclusive and
-exclusive**" or "**other**." English is an example of such a language,
-which has two distinct forms for the first person of the verb ***to
-be***, i.e. 1sg ***am*** and 1pl ***are*** and therefore requires
-creation of subtypes for first person.
+In the first section you are asked to define person values existing in
+your language. The possible person values are: ***first*** (referring to
+the speaker), ***second*** (the person spoken to), ***third***
+(everybody else), and ***fourth*** person (its definition varies from
+language to language). Grammar Matrix Customization system requires you
+to choose from the following options:
+
+-   None
+-   First, second, and third
+-   First, second, third, and fourth
+-   First and non-first
+-   Second and non-second
+-   Third and non-third
+
+Please choose the option that best describes the person system in your
+language. The person library allows you to specify the range of values
+for the feature PERSON (or PERNUM) that will be available elsewhere in
+the customization system and in the resulting grammar (see more on that
+in the [Analyses](/MatrixDoc/Person#Analyses) section below).
+
+Please note that like [gender](MatrixDoc_Gender), in terms of filling
+out the Grammar Matrix questionnaire, we are dealing with person only
+insofar as it is expressed grammatically, i.e. through some form of
+agreement. If your language does not express person through agreement,
+please choose the option "None".
+
+Next section of the Matrix Customization questionnaire deals with the
+absence/presence of the subtypes of the first person in your language.
+Depending on your answers in this section, your grammar will use either
+the feature PERSON or PERNUM (more details in section
+[Analyses](/MatrixDoc/Person#Analyses) below). You are provided with the
+following options in this section:
+
+-   none
+-   inclusive and exclusive in the
+-   other:
+
+If your language does not distinguish subtypes for the first person,
+please select "none" in this section and move to the next page of the
+questionnaire. If your language has different forms for the first
+person, please select options "inclusive and exclusive" or "other." If
+you choose one of these options, you will also need to enter the
+subtypes of the first person on the bottom of the page. If you choose
+"inclusive and exclusive" option, a dropdown menu will appear to the
+right of this option with the number values you have defined on the
+[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+page of the questionnaire.
+
+English is an example of a language with two distinct forms for the
+first person of the verb ***to be***, i.e. 1sg ***am*** and 1pl
+***are*** and therefore requires creation of subtypes for first person.
+
+For more information on how to use the questionnaire to define values
+for PERSON in your language, please refer to the
+[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+page in Matrix Customization.
 
 For more analysis and implementation of the person hierarchy in your
-language please refer to the Analyses section below.
+language please refer to the [Analyses](/MatrixDoc/Person#Analyses)
+section below.
+
+# Motivation
+
+Grammar Matrix uses a single \[PERNUM\] feature or two separate features
+\[PERSON\] and \[NUMBER\], depending on the presence/absence of the
+subtypes in the first person in a given language. This approach allows
+Grammar Matrix customization system to account both for the languages
+that have a distinct form for each combination of person and number
+(using separate \[PERSON\] and \[NUMBER\] features) and for the
+languages that do not have a distinct form for person/number
+combinations.
+
+For example, English grammar requires the feature PERNUM (with values
+**1sg**, **3sg**, and **non1sg**), in order to avoid double parses for a
+sentence "You walk the dog." If separate PERSON and NUMBER features were
+to be used, this sentence would have been parsed as "You.SG walk the
+dog" and "You.PL walk the dog." If a merged feature PERNUM is applied
+instead, this sentence is correctly analyzed as "You.[Non1Sg](/Non1Sg)
+walk the dog," thus eliminating spurious ambiguity.
+
+For more information on using customized number hierarchy for your
+target language, please refer to [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 5.3.4.
 
 # Analyses
 
 Depending on the choices you make on the
 [person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
-page in Matrix Customization, your starter grammar will either use the
-feature PERSON or PERNUM. If your language has a distinct form for each
-person and number combination and does not have subtypes for first
-person, then your grammar will use the feature PERSON. If your language
-is inclusive/exclusive or minimal/augmented and has subtypes for first
-person for some values of the NUMBER feature, then your grammar will use
-the feature PERNUM instead, in order to account for the merged person
-hierarchy.
+page in Matrix Customization, your starter grammar will either include
+the feature \[PERSON person\] or \[PERNUM pernum\]. If your language has
+a distinct form for each person and number combination and does not have
+subtypes for first person (i.e. if you chose option "none" in the second
+[section](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+of the questionnaire page), then your grammar will use a separate
+feature PERSON. If your language is inclusive/exclusive or
+minimal/augmented and has subtypes for first person (for some values of
+the NUMBER feature), then your grammar will use the feature PERNUM
+instead, in order to account for the merged person and number hierarchy.
+
+Note that like GENDER and NUMBER, PERSON is a feature of the nominal
+INDEX. Making PERSON a feature of semantic INDEX instead of syntactic
+HEAD allows for correct semantic representation of person in your
+grammar and avoiding spurious ambiguity during generation.
 
 If your grammar uses feature PERNUM, you will be able to define its
 values later in the questionnaire on the [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 page.
 
-For example, English grammar requires the feature PERNUM (with subtypes
-**1sg**, **3sg**, and **non1sg**), in order to avoid double parses for a
-sentence "You walk the dog", which would be parsed as "You.SG walk the
-dog" and "You.PL walk the dog," if a separate PERSON and NUMBER features
-were to be used. If a merged feature PERNUM is applied instead, this
-sentence would be analyzed as "You.[Non1Sg](/Non1Sg) walk the dog,"
-therefore eliminating spurious ambiguity.
-
-Note that like GENDER and NUMBER, PERSON is a feature of the nominal
-INDEX. Making PERSON a feature of semantic INDEX instead of syntactic
-HEAD allows for correct semantic representation of person in your
-grammar and avoiding ambiguity during generation.
-
 The values you assign to PERSON feature will be available to use later
-in the customization system, especially the Morphology and Lexicon
+in the customization system, especially the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+and
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 pages. The answers you provide on this page will determine the values
-available on the Lexicon page for the PERSON feature. PERSON will also
-appear as one of the features of the lexical rule types on Morphology
+available on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page for the PERSON feature. PERSON will also appear as one of the
+features of the lexical rule types on
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 page.
 
-The choices you make on the person customization page, will also affect
-the lexical types (your\_language\_name.tdl file), lexical rules
-(lrules.tdl file), and inflectional rules (irules.tdl file).
+The choices you make on the
+[person](http://www.delph-in.net/matrix/customize/matrix.cgi#person)
+customization page, will also affect the lexical types
+(your\_language\_name.tdl file), lexical rules (lrules.tdl file), and
+inflectional rules (irules.tdl file).
 
 The analyses implemented in the person library are described in
 [Drellishak
@@ -115,3 +179,13 @@ Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
 Typological Coverage of the Grammar
 Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 PhD thesis, University of Washington.
+
+bibtex:
+
+@phdthesis{Drellishak:09,  
+author = {Scott Drellishak},  
+year = {2009},  
+title = {Widespread but Not Universal: Improving the Typological
+Coverage of the {G}rammar {M}atrix},  
+school = {University of Washington}  
+}
