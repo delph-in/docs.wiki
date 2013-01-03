@@ -3,33 +3,44 @@
 # Introduction
 
 This document explains how to fill out the
-[gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
 page of the Grammar Matrix Customization questionnaire and presents
 background information on the gender library of the Grammar Matrix
 Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
 Bender et al., 2010). General instructions on using the questionnaire
 can be found [here](http://moin.delph-in.net/MatrixDocTop).
 
-# Gender Options
+# Citing the Gender Library
+
+The standard reference for the Gender Library and its implementations is
+[Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+The full reference and .bib entry can be found
+[here](/MatrixDoc/Gender#References).
+
+# Options
 
 On the
 [gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
 page in Matrix Customization you are asked to describe the gender
-hierarchy in your language. The gender library allows the user to
-specify the range of values for the feature GENDER that will be
-available elsewhere in the customization system and in the resulting
-grammar. The number or genders and the complexity of gender hierarchy
-vary from language to language. The number of genders and their
-supertypes that you can enter in the questionnaire is unlimited. Such
-flexibility of Matrix customization mechanism allows user to cover
-languages with extensive gender hierarchies.
+marking in your language (i.e. feminine, masculine, neuter). This can be
+defined as a hierarchy. The gender library allows you to specify the
+range of values for the feature GENDER that will be available elsewhere
+in the customization system and in the resulting grammar (see more on
+that in the [Analyses](/MatrixDoc/Gender#Analyses) section below). The
+complexity of gender hierarchy depends on the language. The number of
+genders and their supertypes that you can enter in the questionnaire is
+unlimited. Such flexibility of Matrix customization mechanism allows
+users to cover languages with extensive gender hierarchies.
 
-Using dropdown menu, you will add genders and their supertypes as
-applicable to your language. In terms of filling out the questionnaire
+Using dropdown menu, please add genders and their supertypes as
+applicable to your language. Please note that like
+[person](MatrixDoc_Person), in terms of filling out the questionnaire
 for Grammar Matrix, we are dealing with gender only insofar as it is
 expressed grammatically, i.e. through some form of agreement. If your
-language does not express gender grammatically (for example, Chinese
-language), please leave this section blank and move on to the next page
+language does not express gender through agreement (for example, Chinese
+language), please leave this section blank and move on to the [next
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
 of the questionnaire. If your language expresses gender through
 agreement, please add genders and their supertypes as applicable. Below
 are examples of options chosen for two languages with different gender
@@ -37,7 +48,7 @@ hierarchies:
 
 (1). Russian language has 3 genders, with 'one-level' gender hierarchy.
 There are feminine, masculine, and neuter genders, all of which have
-"gender" as their supertype.
+"gender" as their supertype:
 
 -   |            |               |
     |------------|---------------|
@@ -46,9 +57,9 @@ There are feminine, masculine, and neuter genders, all of which have
     | Masculine  | gender        |
     | Neuter     | gender        |
 
-(2). Tamil language has 4 genders with 'two-level' gender hierarchy. The
-rational gender in Tamil is further subdivided into feminine and
-masculine genders and is therefore represented as their supertype.
+(2). Tamil language has 4 genders with 'two-level' gender hierarchy, in
+which the rational gender is further subdivided into feminine and
+masculine genders and is therefore recorded as their supertype:
 
 -   |            |               |
     |------------|---------------|
@@ -60,13 +71,13 @@ masculine genders and is therefore represented as their supertype.
 
 For more information on how to use the questionnaire to define gender
 values for your language, please refer to the
-[gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
 page in Matrix Customization.
 
 For more information on the implementation of gender in Grammar Matrix
-please refer to the next section Analyses.
+please refer to the next section [Analyses](/MatrixDoc/Gender#Analyses).
 
-# Gender Analyses
+# Analyses
 
 Your starter grammar uses feature GENDER, the values of which are based
 on the choices you make on the gender customization page. Note that
@@ -91,26 +102,34 @@ neuter genders:
 This will be reflected in the your\_language\_name.tdl file:
 
     png :+ [ PER person,
-        NUM number, <<BR>>
-        GEND gender,<<BR>>
+        NUM number, 
+        GEND gender,
         ANIMATION animation ].
 
     ;;; Gender
 
-     gender := *top*.<<BR>>
-     masc := gender.<<BR>>
-     fem := gender.<<BR>>
+     gender := *top*.
+     masc := gender.
+     fem := gender.
      neut := gender.
 
 The values you assign to GENDER feature will be available to use later
-in the customization system, especially the Morphology and Lexicon
+in the customization system, especially the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+and
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 pages. Gender will appear as one of the features of the lexical rule
-types on Morphology page and as one of the features of the lexical types
-on Lexicon page.
+types on
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+page and as one of the features of the lexical types on
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page.
 
-The choices you make on the gender customization page will also affect
-the lexical types (your\_language\_name.tdl file), lexical rules
-(lrules.tdl file), and inflectional rules (irules.tdl file).
+The choices you make on the
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+customization page will also affect the lexical types
+(your\_language\_name.tdl file), lexical rules (lrules.tdl file), and
+inflectional rules (irules.tdl file).
 
 GENDER is a feature often involved in agreement phenomena. These are
 handled through the lexicon and morphology libraries. The analyses of
@@ -138,7 +157,28 @@ core](http://faculty.washington.edu/ebender/papers/modules05.pdf). In
 Proceedings of the 2nd International Joint Conference on Natural
 Language Processing IJCNLP-05 (Posters/Demos), Jeju Island, Korea.
 
+bibtex:
+
+@article{Bender & Flickinger:05,  
+author = {Bender, E., & Flickinger, D.},  
+year = {2005},  
+title = {Rapid prototyping of scalable grammars: Towards modularity in
+extensions to a language-independent core},  
+conference = {In Proceedings of the 2nd International Joint Conference
+on Natural Language Processing IJCNLP-05 (Posters/Demos)},  
+location = {Jeju Island, Korea} }
+
 Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
 Typological Coverage of the Grammar
 Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 PhD thesis, University of Washington.
+
+bibtex:
+
+@phdthesis{Drellishak:09,  
+author = {Scott Drellishak},  
+year = {2009},  
+title = {Widespread but Not Universal: Improving the Typological
+Coverage of the {G}rammar {M}atrix},  
+school = {University of Washington}  
+}
