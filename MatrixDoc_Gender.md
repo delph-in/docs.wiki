@@ -143,15 +143,6 @@ customization page will also affect the lexical types
 (your\_language\_name.tdl file), lexical rules (lrules.tdl file), and
 inflectional rules (irules.tdl file).
 
-**Note** that feature values defined on the
-[lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-and
-[morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-pages may affect the hierarchy of gender. Underspecifications in the
-lexicon or morphosyntax will automatically be integrated in the
-hierarchy of *gender*: you do not need to define these explicitly on the
-gender page.
-
 GENDER is a feature often involved in agreement phenomena. These are
 handled through the lexicon and morphology libraries. The analyses of
 agreement implemented in the Grammar Matrix are described in [Drellishak
@@ -162,6 +153,15 @@ For more information regarding the analyses implemented in the gender
 library please refer to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.3.
+
+**Note** that feature values defined on the
+[lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+and
+[morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+pages may affect the hierarchy of gender. Underspecifications in the
+lexicon or morphosyntax will automatically be integrated in the
+hierarchy of *gender*: you do not need to define these explicitly on the
+gender page.
 
 # Upcoming Work
 
