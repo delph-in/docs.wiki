@@ -3,7 +3,7 @@
 # Introduction
 
 This document explains how to fill out the
-[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
 page of the Grammar Matrix Customization questionnaire and presents
 background information on the number library of the Grammar Matrix
 Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
@@ -22,7 +22,7 @@ The full reference and .bib entry can be found
 # Options
 
 On the
-[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
 page in Matrix Customization you are asked to describe number marking in
 your language (e.g. singular, dual, plural). This can be defined as a
 hierarchy. The number library allows you to specify the range of values
@@ -44,16 +44,16 @@ in the customization system, especially the Morphology and Lexicon
 pages. The answers you provide on this page will determine the values
 available on the Lexicon page for the NUM feature (or the PERNUM
 feature, about which see the
-[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 section of the questionnaire for more details or
-[person](MatrixDoc_Person) documentation page). **Note** that feature
+[Person](MatrixDoc_Person) documentation page). **Note** that feature
 values defined on the lexicon and morphology libraries may affect the
 hierarchy of number. Underspecifications in the lexicon or morphosyntax
 will automatically be integrated in the hierarchy of *number*: you do
 not need to define these explicitly on the number page.
 
 Using the dropdown menu, please add numbers and their supertypes as
-applicable to your language. Unlike [gender](MatrixDoc_Gender) which
+applicable to your language. Unlike [gender](MatrixDoc_Gender), which
 focuses first and foremost on agreement, it is important to represent a
 number hierarchy for the grammar even if it is not involved in
 agreement. This is necessary to assure a consistent semantic
@@ -110,10 +110,10 @@ non-singular division (where non-singular may be further subdivided in
 dual and plural numbers, for instance). Because of the existence of
 languages that require different basic subdivisions, a customized
 Grammar Matrix approach is a better solution for representing number
-hierarchies across languages. For more information on using customized
-number hierarchy for your target language, please refer to [Drellishak
+hierarchies across languages. For more information on merging person and
+number for your target language, please refer to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 5.3.4.
+Section 5.3.6.1.
 
 # Analyses
 
