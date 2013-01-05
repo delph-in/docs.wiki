@@ -189,3 +189,18 @@ title = {Widespread but Not Universal: Improving the Typological
 Coverage of the {G}rammar {M}atrix},  
 school = {University of Washington}  
 }
+
+Flickinger, Dan. 2000. On Building a More Eﬃcient Grammar by Exploiting
+Types. Natural Language Engineering, *6*(1), 15–28.
+
+bibtex:
+
+@article{Flickinger:00,  
+author = {Dan Flickinger},  
+year = {2000},  
+title = {On Building a More Eﬃcient Grammar by Exploiting Types. Natural
+Language Engineering},  
+journal = {Natural Language Engineering},  
+volume = {6},  
+pages = {15-28},  
+}
