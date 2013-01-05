@@ -8,7 +8,8 @@ page of the Grammar Matrix Customization questionnaire and presents
 background information on the gender library of the Grammar Matrix
 Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
 Bender et al., 2010). General instructions on using the questionnaire
-can be found [here](http://moin.delph-in.net/MatrixDocTop).
+can be found
+[here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
 
 # Citing the Gender Library
 
@@ -155,9 +156,9 @@ library please refer to [Drellishak
 Section 5.3.
 
 **Note** that feature values defined on the
-[lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 and
-[morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 pages may affect the hierarchy of gender. Underspecifications in the
 lexicon or morphosyntax will automatically be integrated in the
 hierarchy of *gender*: you do not need to define these explicitly on the
