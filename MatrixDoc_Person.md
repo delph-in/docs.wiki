@@ -3,12 +3,13 @@
 # Introduction
 
 This document explains how to fill out the
-[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 page of the Grammar Matrix Customization questionnaire and presents
 background information on the person library of the Grammar Matrix
 Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
 Bender et al., 2010). General instructions on using the questionnaire
-can be found [here](http://moin.delph-in.net/MatrixDocTop).
+can be found
+[here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
 
 # Citing the Person Library
 
@@ -21,10 +22,19 @@ The full reference and .bib entry can be found
 # Options
 
 The
-[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 page in Matrix Customization questionnaire is divided into two sections,
-with person values in the first section and the interaction of person
-with number in the second section.
+allowing you to define person values in the first section and to
+describe the interaction of person with number in the second section.
+
+**Note** that feature values defined on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+and
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+pages may affect the hierarchy of person. Underspecifications in the
+lexicon or morphosyntax will automatically be integrated in the
+hierarchy of *person*: you do not need to define these explicitly on the
+[Person](MatrixDoc_Person) page.
 
 In the first section you are asked to define person values existing in
 your language. The possible person values are: ***first*** (referring to
@@ -42,9 +52,10 @@ to choose from the following options:
 
 Please choose the option that best describes the person system in your
 language. The person library allows you to specify the range of values
-for the feature PERSON (or PERNUM) that will be available elsewhere in
-the customization system and in the resulting grammar (see more on that
-in the [Analyses](/MatrixDoc/Person#Analyses) section below).
+for the feature \[PERSON\] (or \[PERNUM\]) that will be available
+elsewhere in the customization system and in the resulting grammar (see
+more on that in the [Analyses](/MatrixDoc/Person#Analyses) section
+below).
 
 Please note that like [gender](MatrixDoc_Gender), in terms of filling
 out the Grammar Matrix questionnaire, we are dealing with person only
@@ -55,32 +66,34 @@ please choose the option "None".
 Next section of the Matrix Customization questionnaire deals with the
 absence/presence of the subtypes of the first person in your language.
 Depending on your answers in this section, your grammar will use either
-the feature PERSON or PERNUM (more details in section
+the feature \[PERSON\] or \[PERNUM\] (more details in section
 [Analyses](/MatrixDoc/Person#Analyses) below). You are provided with the
 following options in this section:
 
 -   none
--   inclusive and exclusive in the
--   other:
+-   inclusive and exclusive
+-   other
 
 If your language does not distinguish subtypes for the first person,
-please select "none" in this section and move to the next page of the
-questionnaire. If your language has different forms for the first
-person, please select options "inclusive and exclusive" or "other." If
-you choose one of these options, you will also need to enter the
-subtypes of the first person on the bottom of the page. If you choose
-"inclusive and exclusive" option, a dropdown menu will appear to the
-right of this option with the number values you have defined on the
-[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+please select "none" in this section and move to the
+[next](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
+page of the questionnaire. If your language has different forms for the
+first person, please select options "inclusive and exclusive" or
+"other." If you choose one of these options, you will also need to enter
+the subtypes of the first person on the bottom of the page. If you
+choose "inclusive and exclusive" option, a dropdown menu will appear to
+the right of this option with the number values you have defined on the
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
 page of the questionnaire.
 
 English is an example of a language with two distinct forms for the
-first person of the verb ***to be***, i.e. 1sg ***am*** and 1pl
-***are*** and therefore requires creation of subtypes for first person.
+first person of the verb ***to be***, i.e. 1sg ***"am"*** and 1pl
+***"are"*** and therefore requires creation of subtypes for first
+person.
 
-For more information on how to use the questionnaire to define values
-for PERSON in your language, please refer to the
-[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+For more information on how to use the questionnaire to define
+\[PERSON\] values in your language, please refer to the
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 page in Matrix Customization.
 
 For more analysis and implementation of the person hierarchy in your
@@ -89,22 +102,23 @@ section below.
 
 # Motivation
 
-Grammar Matrix uses a single \[PERNUM\] feature or two separate features
-\[PERSON\] and \[NUMBER\], depending on the presence/absence of the
-subtypes in the first person in a given language. This approach allows
-Grammar Matrix customization system to account both for the languages
-that have a distinct form for each combination of person and number
-(using separate \[PERSON\] and \[NUMBER\] features) and for the
-languages that do not have a distinct form for person/number
-combinations.
+Depending on the presence (absence) of the subtypes in the first person
+in your language, Grammar Matrix will use either two separate features
+\[PERSON\] and \[NUMBER\] or a single \[PERNUM\] feature. This approach
+allows Grammar Matrix customization system to account accordingly both
+for the languages with the distinct form for each combination of person
+and number and for the languages with merged person and number values.
 
-For example, English grammar requires the feature PERNUM (with values
-**1sg**, **3sg**, and **non1sg**), in order to avoid double parses for a
-sentence "You walk the dog." If separate PERSON and NUMBER features were
-to be used, this sentence would have been parsed as "You.SG walk the
-dog" and "You.PL walk the dog." If a merged feature PERNUM is applied
-instead, this sentence is correctly analyzed as "You.[Non1Sg](/Non1Sg)
-walk the dog," thus eliminating spurious ambiguity.
+For example, English grammar requires the feature \[PERNUM\] in order to
+avoid double parses for a sentence "You walk the dog." If separate
+\[PERSON\] and \[NUMBER\] features were to be used, this sentence would
+have been parsed as two sentences: "You.SG walk the dog" and "You.PL
+walk the dog". This undesirable ambiguity can be resolved by using a
+merged person and number hierarchy with the \[PERNUM\] feature suggested
+by [Flickinger 2000](/MatrixDoc/Person#References). If a feature
+\[PERNUM\] with values **1sg**, **3sg**, and **non1sg** is applied
+instead, this sentence is correctly parsed as "You.non1sg walk the dog,"
+thus eliminating spurious ambiguity.
 
 For more information on using customized number hierarchy for your
 target language, please refer to [Drellishak
@@ -114,17 +128,18 @@ Section 5.3.4.
 # Analyses
 
 Depending on the choices you make on the
-[person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 page in Matrix Customization, your starter grammar will either include
-the feature \[PERSON person\] or \[PERNUM pernum\]. If your language has
-a distinct form for each person and number combination and does not have
-subtypes for first person (i.e. if you chose option "none" in the second
-[section](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
-of the questionnaire page), then your grammar will use a separate
-feature PERSON. If your language is inclusive/exclusive or
-minimal/augmented and has subtypes for first person (for some values of
-the NUMBER feature), then your grammar will use the feature PERNUM
-instead, in order to account for the merged person and number hierarchy.
+the feature \[ PERSON person \] or \[ PERNUM pernum \]. If your language
+has a distinct form for each person and number combination and does not
+have subtypes for first person (i.e. if you chose option "none" in the
+[second
+section](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
+of the person questionnaire page), then your grammar will use a separate
+feature \[PERSON\]. If your language is inclusive/exclusive or
+minimal/augmented and has subtypes for first person, then your grammar
+will use the feature \[PERNUM\] instead, in order to account for the
+merged person and number hierarchy.
 
 Note that like GENDER and NUMBER, PERSON is a feature of the nominal
 INDEX. Making PERSON a feature of semantic INDEX instead of syntactic
@@ -150,7 +165,7 @@ features of the lexical rule types on
 page.
 
 The choices you make on the
-[person](http://www.delph-in.net/matrix/customize/matrix.cgi#person)
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 customization page, will also affect the lexical types
 (your\_language\_name.tdl file), lexical rules (lrules.tdl file), and
 inflectional rules (irules.tdl file).
@@ -165,6 +180,15 @@ handled through the lexicon and morphology libraries. The analyses of
 agreement implemented in the Grammar Matrix are described in [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 5.2.
+
+**Note** that feature values defined on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+and
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+pages may affect the hierarchy of person. Underspecifications in the
+lexicon or morphosyntax will automatically be integrated in the
+hierarchy of *person*: you do not need to define these explicitly on the
+[Person](MatrixDoc_Person) page.
 
 # Upcoming Work
 
