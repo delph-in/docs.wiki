@@ -103,7 +103,9 @@ options; QTree comes with good
 including many examples. Note that QTree is an extension of the earlier
 [QobiTree](http://tug.ctan.org/cgi-bin/ctanPackageInformation.py?id=qobitree)
 package, and if you prefer the original (somewhat more verbose) syntax
-of QobiTree, that is available too.
+of QobiTree, that is available too. For TikZ users, there is a drop-in
+replacement for qtree, tikz-qtree, that draws trees using TikZ and
+supports some additional TikZ features.
 
 A fairly traditional tree drawing package that we do *not* want to
 include is tree-dvips.sty by Emma Pease (of CSLI). Its main limitations
@@ -238,3 +240,23 @@ need additional spacing use \\addlinespace.)
         \label{tab:mytable}
       \end{center}
       \end{table}
+
+The package ctable is extends booktabs to a simple but flexible command
+\\ctable, and abbreviates the rule commands to \\FL, \\ML, \\LL (first,
+middle, last). The package has useful options for things like notes in
+the table and landscape tables as well. Using ctable, the table above
+becomes:
+
+    \ctable[botcap,
+    caption={This is a simple table},
+    label=tab:mytable,
+    pos=t!]{@{}lcc@{}}{}{
+         \FL
+          &\multicolumn{2}{c}{\bf{Judgement}}\NN
+          \cmidrule{2-3}
+          \bf{Element}     &\bf{Yay}&\bf{Nay}\ML
+          Vertical rules   &        & X \NN
+          Double rules     &        & X \NN
+          Horizontal rules &  X     &   \NN
+          Single rules     &  X     &   \LL
+    }
