@@ -47,7 +47,7 @@ feature, about which see the
 [Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 section of the questionnaire for more details or
 [Person](MatrixDoc_Person) documentation page). **Note** that feature
-values defined on the lexicon and morphology libraries may affect the
+values defined on the lexicon and morphology pages may affect the
 hierarchy of number. Underspecifications in the lexicon or morphosyntax
 will automatically be integrated in the hierarchy of *number*: you do
 not need to define these explicitly on the number page.
