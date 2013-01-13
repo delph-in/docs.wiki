@@ -63,10 +63,10 @@ insofar as it is expressed grammatically, i.e. through some form of
 agreement. If your language does not express person through agreement,
 please choose the option "None".
 
-Next section of the Matrix Customization questionnaire deals with the
-absence/presence of the subtypes of the first person in your language.
-Depending on your answers in this section, your grammar will use either
-the feature \[PERSON\] or \[PERNUM\] (more details in section
+The next section of the Matrix Customization questionnaire deals with
+the absence/presence of the subtypes of the first person in your
+language. Depending on your answers in this section, your grammar will
+use either the feature \[PERSON\] or \[PERNUM\] (more details in section
 [Analyses](/MatrixDoc/Person#Analyses) below). You are provided with the
 following options in this section:
 
@@ -86,10 +86,18 @@ the right of this option with the number values you have defined on the
 [Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
 page of the questionnaire.
 
+When defining inclusive/exclusive or "other" distinctions of first
+person, the grammar will contain an attribute \[PERNUM\], rather than
+two separate features for person and number. All defined person and
+number values are cross-classified under this feature (e.g. \[PERNUM
+3sg\] rather than \[PERS 3, NUM sg\].
+
 English is an example of a language with two distinct forms for the
 first person of the verb ***to be***, i.e. 1sg ***"am"*** and 1pl
 ***"are"*** and therefore requires creation of subtypes for first
-person.
+person. Even though English typically makes this distinction for 3sg
+versus all other forms, it can be advantageous to create this
+distinction for first person (see explanation above).
 
 For more information on how to use the questionnaire to define
 \[PERSON\] values in your language, please refer to the
@@ -189,6 +197,17 @@ pages may affect the hierarchy of person. Underspecifications in the
 lexicon or morphosyntax will automatically be integrated in the
 hierarchy of *person*: you do not need to define these explicitly on the
 [Person](MatrixDoc_Person) page.
+
+# Trivia
+
+English does not distinguish inclusive 1st person from exclusive. The
+following quote from a speech made by the Mayor of Frankfurt am Main (in
+English) in an attempt to get people to trust politicians and bankers
+again shows why this distinction can be useful (Die Zeit, 6. Dezember
+2012, p.25):
+
+*&gt;&gt;There is no us and them, or better: us and you. There is only
+us&lt;&lt;*
 
 # Upcoming Work
 
