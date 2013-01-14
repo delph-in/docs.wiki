@@ -66,9 +66,9 @@ please choose the option "None".
 The next section of the Matrix Customization questionnaire deals with
 the absence/presence of the subtypes of the first person in your
 language. Depending on your answers in this section, your grammar will
-use either the feature \[PERSON\] or \[PERNUM\] (more details in section
-[Analyses](/MatrixDoc/Person#Analyses) below). You are provided with the
-following options in this section:
+use either a feature for PERSON or PERNUM for PERSON and NUMBER (more
+details in section [Analyses](/MatrixDoc/Person#Analyses) below). You
+are provided with the following options in this section:
 
 -   none
 -   inclusive and exclusive
@@ -90,7 +90,7 @@ When defining inclusive/exclusive or "other" distinctions of first
 person, the grammar will contain an attribute \[PERNUM\], rather than
 two separate features for person and number. All defined person and
 number values are cross-classified under this feature (e.g. \[PERNUM
-3sg\] rather than \[PERS 3, NUM sg\]).
+3sg\] rather than \[PERSON 3, NUMBER sg\]).
 
 English is an example of a language with two distinct forms for the
 first person of the verb ***to be***, i.e. 1sg ***"am"*** and 1pl
@@ -138,16 +138,16 @@ Section 5.3.4.
 Depending on the choices you make on the
 [Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 page in Matrix Customization, your starter grammar will either include
-the feature \[ PERSON person \] or \[ PERNUM pernum \]. If your language
+the feature \[ PER person \] or \[ PERNUM pernum \]. If your language
 has a distinct form for each person and number combination and does not
 have subtypes for first person (i.e. if you chose option "none" in the
 [second
 section](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person)
 of the person questionnaire page), then your grammar will use a separate
-feature \[PERSON\]. If your language is inclusive/exclusive or
-minimal/augmented and has subtypes for first person, then your grammar
-will use the feature \[PERNUM\] instead, in order to account for the
-merged person and number hierarchy.
+feature \[PER person\] for PERSON. If your language is
+inclusive/exclusive or minimal/augmented and has subtypes for first
+person, then your grammar will use the feature \[PERNUM\] instead, in
+order to account for the merged person and number hierarchy.
 
 Note that like GENDER and NUMBER, PERSON is a feature of the nominal
 INDEX. Making PERSON a feature of semantic INDEX instead of syntactic
