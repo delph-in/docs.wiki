@@ -90,7 +90,7 @@ When defining inclusive/exclusive or "other" distinctions of first
 person, the grammar will contain an attribute \[PERNUM\], rather than
 two separate features for person and number. All defined person and
 number values are cross-classified under this feature (e.g. \[PERNUM
-3sg\] rather than \[PERS 3, NUM sg\].
+3sg\] rather than \[PERS 3, NUM sg\]).
 
 English is an example of a language with two distinct forms for the
 first person of the verb ***to be***, i.e. 1sg ***"am"*** and 1pl
@@ -117,16 +117,16 @@ allows Grammar Matrix customization system to account accordingly both
 for the languages with the distinct form for each combination of person
 and number and for the languages with merged person and number values.
 
-For example, English grammar requires the feature \[PERNUM\] in order to
-avoid double parses for a sentence "You walk the dog." If separate
-\[PERSON\] and \[NUMBER\] features were to be used, this sentence would
-have been parsed as two sentences: "You.SG walk the dog" and "You.PL
-walk the dog". This undesirable ambiguity can be resolved by using a
-merged person and number hierarchy with the \[PERNUM\] feature suggested
-by [Flickinger 2000](/MatrixDoc/Person#References). If a feature
-\[PERNUM\] with values **1sg**, **3sg**, and **non1sg** is applied
-instead, this sentence is correctly parsed as "You.non1sg walk the dog,"
-thus eliminating spurious ambiguity.
+For example, \[PERNUM\] provides a more suitable manner to capture
+person and number agreement in English as suggested by [Flickinger
+2000](/MatrixDoc/Person#References). In particular, it can model the
+standard distinction between 3rd-sg and non-3rdsg in a straight-forward
+manner. With two distinct features, you would need two forms for each
+standard English finite verb in present tense non-3rd-sg: one for 1st,
+2nd and 3rd person plural and one for 1st and 2nd singular. The combined
+feature allows you to group person-number values according to necessity:
+furthermore distinguishing 1sg for the verb *to be* and 2nd person,
+underspecified number for *you*.
 
 For more information on using customized number hierarchy for your
 target language, please refer to [Drellishak
