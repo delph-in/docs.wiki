@@ -207,7 +207,7 @@ again shows why this distinction can be useful (Die Zeit, 6. Dezember
 2012, p.25):
 
 *&gt;&gt;There is no us and them, or better: us and you. There is only
-us&lt;&lt;*
+us.&lt;&lt;*
 
 # Upcoming Work
 
