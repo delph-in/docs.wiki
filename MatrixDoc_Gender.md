@@ -45,20 +45,20 @@ gender page.
 
 Using dropdown menu, please add genders and their supertypes as
 applicable to your language. Please note that like
-[person](MatrixDoc_Person), in terms of filling out the questionnaire
-for Grammar Matrix, we are dealing with gender only insofar as it is
-expressed grammatically, i.e. through some form of agreement. If your
-language does not express gender through agreement (for example, Chinese
-language), please leave this section blank and move on to the [next
+[person](MatrixDoc_Person), the Grammar Matrix currently only deals with
+gender insofar as it is expressed grammatically, i.e. through some form
+of agreement. If your language does not express gender through agreement
+(for example, English or Mandarin Chinese), please leave this section
+blank and move on to the [next
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
 of the questionnaire. If your language expresses gender through
 agreement, please add genders and their supertypes as applicable. Below
 are examples of options chosen for two languages with different gender
 hierarchies:
 
-(1). Russian language has 3 genders, with 'one-level' gender hierarchy.
-There are feminine, masculine, and neuter genders, all of which have
-"gender" as their supertype:
+(1). Russian has 3 genders, with a 'one-level' gender hierarchy. They
+are *feminine*, *masculine*, and *neuter*, all of which have "gender" as
+their supertype:
 
 -   |            |               |
     |------------|---------------|
@@ -67,9 +67,9 @@ There are feminine, masculine, and neuter genders, all of which have
     | Masculine  | gender        |
     | Neuter     | gender        |
 
-(2). Tamil language has 4 genders with 'two-level' gender hierarchy, in
-which the rational gender is further subdivided into feminine and
-masculine genders and is therefore recorded as their supertype:
+(2). Tamil has 4 genders with a 'two-level' gender hierarchy, in which
+*rational* gender is further subdivided into *feminine* and *masculine*
+genders and is therefore recorded as their supertype:
 
 -   |            |               |
     |------------|---------------|
@@ -90,8 +90,8 @@ please refer to the next section [Analyses](/MatrixDoc/Gender#Analyses).
 # Analyses
 
 If you define a gender hierarchy, your starter grammar will include a
-feature \[GENDER gender\], with values based on the choices you made on
-the
+feature \[GEND gender\] for GENDER, with values based on the choices you
+made on the
 [Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender)
 customization page. Note that similar to NUMBER and PERSON, GENDER is a
 feature of the nominal INDEX. Making GENDER a feature of semantic INDEX
@@ -116,8 +116,7 @@ This will be reflected in the your\_language\_name.tdl file:
 
     png :+ [ PER person,
         NUM number, 
-        GEND gender,
-        ANIMATION animation ].
+        GEND gender].
 
     ;;; Gender
 
@@ -126,8 +125,8 @@ This will be reflected in the your\_language\_name.tdl file:
      fem := gender.
      neut := gender.
 
-The values you assign to GENDER feature will be available to use later
-in the customization system, especially the
+The values you assign to the GENDER feature will be available to use
+later in the customization system, especially the
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 and
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
