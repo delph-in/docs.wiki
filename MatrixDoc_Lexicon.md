@@ -94,18 +94,11 @@ So *a* cannot be a supertype of *c*
 
 **CAREFUL!!!!!!**
 
-1.  If no type name is given and default name *nounN* is used, it is
-    possible to define that nounN is a supertype of another noun **but
-    this will be ignored completely as the grammar is created** (there
-    is a bug report about this problem and it will hopefully be fixed
-    soon)
-
-2.  Validation does not check whether constraints on supertypes and
-    subtypes are compatible. This means that grammars with such errors
-    can be created by the customization system, **but they will not load
-    in lkb and cannot be compiled to work with PET or ACE**.
-
-An example of point 2. would be the following:
+Validation does not check whether constraints on supertypes and subtypes
+are compatible. This means that grammars with such errors can be created
+by the customization system, **but they will not load in lkb and cannot
+be compiled to work with PET or ACE**. An example of point 2. would be
+the following:
 
     NounType 1
     Type name: 2nd-sg
@@ -207,7 +200,25 @@ distinctive properties it may have).
 
 ## Morphotactics
 
-Coming soon....
+This part of the lexicon library allows you to define interactions with
+morphotactics, which morphemes are required and which are forbidden to
+combine with a given lexical type.
+
+When you click either of the buttons, a constraint description appears
+with a drop-down menu. The position classes and morphological rules
+defined for nouns on the Morphology page appear in the drop-down. Select
+a class to define complete the constraint. You can define as many
+constraints as necessary.
+
+A Require constraint makes sure the lexical item is only accepted as a
+word after combining with a morpheme belonging to the selected position
+class or an instance of the selected lexical rule (depending on whether
+a position class or lexical rule was selected).
+
+A Forbid constraint makes sure the lexical item cannot combine with a
+morpheme belonging to the selected position class or an instance of the
+selected lexical rule (depending on whether a position class or lexical
+rule was selected).
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
