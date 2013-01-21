@@ -248,7 +248,39 @@ noted that:
     *intrans*, *nom-acc-trans*, *nom-dat-trans* rather than cryptic
     names
 
-<!-- -->
+### Supertypes
+
+This dropbox allows you to select supertypes of the verb-class. The
+dropbox will contain all other verb types you have defined, the order is
+not relevant. You can select several supertypes. This is useful if you
+want to cross-classify properties such as argument structure, case
+marking on arguments and subject or object agreement (if not handled by
+morphotactics).
+
+A verb inherits the feature values of its supertype. For instance:
+
+-   verb1 has argument-structure intransive
+-   verb\_type2 has supertype verb1
+
+In the resulting grammar, all verbs belonging to the class of
+verb\_type2 will be intransitive.
+
+Next to **Verb Types**, you find a(n experimental) link saying
+*visualize verb hierarchy*. It will display the supertype relations that
+are defined at that moment as a hierarchy.
+
+Cycles of inheritance are not allowed (and they do not make sense
+anyway). So if verb\_type2 is a supertype of verb\_type1, verv\_type1
+may not be a supertype of verb\_type2. Note that the supertype-subtype
+relation is transitive, so if *a := b* indicates a supertype relation
+where *b* is supertype of *a*, the following is forbidden as well:
+
+    a := b.
+    b := c.
+    c := a.
+
+In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
+So *a* cannot be a supertype of *c*
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
