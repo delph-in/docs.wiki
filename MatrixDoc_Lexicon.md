@@ -43,8 +43,7 @@ The following information can be provided for each noun type:
 
 -   Morphotactic constraints
 
-A more detailed description of each of these features follows below
-(**note**: currently under development)
+A more detailed description of each of these properties follows below
 
 ### Type name
 
@@ -97,8 +96,8 @@ So *a* cannot be a supertype of *c*
 Validation does not check whether constraints on supertypes and subtypes
 are compatible. This means that grammars with such errors can be created
 by the customization system, **but they will not load in lkb and cannot
-be compiled to work with PET or ACE**. An example of point 2. would be
-the following:
+be compiled to work with PET or ACE**. An example of this would be the
+following:
 
     NounType 1
     Type name: 2nd-sg
@@ -198,7 +197,7 @@ spelling of the stem (e.g. *\_pronoun\_n\_rel*, *\_pro\_n\_rel* for all
 pronouns, INDEX features indicate the person, number, gender and other
 distinctive properties it may have).
 
-## Morphotactics
+### Morphotactics
 
 This part of the lexicon library allows you to define interactions with
 morphotactics, which morphemes are required and which are forbidden to
@@ -219,6 +218,37 @@ A Forbid constraint makes sure the lexical item cannot combine with a
 morpheme belonging to the selected position class or an instance of the
 selected lexical rule (depending on whether a position class or lexical
 rule was selected).
+
+## Verbs
+
+The following information can be provided for each noun type:
+
+-   Type name
+-   supertypes
+-   Features (name, value, specified on)
+-   Argument structure
+-   Stems (Spelling Predicate)
+-   Morphotactic constraints
+
+A more detailed description of each of these properties follows below
+(**note**: currently under development)
+
+### Type name
+
+Defines the name of the class of verbs (similar to nouns). It should be
+noted that:
+
+-   The suffix *-verb-lex* will be added to the given name, e.g. *trans*
+    becomes *trans-verb-lex* and *trans-verb*, *trans-verb-verb-lex*
+
+-   Verb types without a type name will be numbered: *verb1-verb-lex*,
+    *verb2-verb-lex*, etc.
+
+-   Good engineering style: pick transparent names, such as *trans* and
+    *intrans*, *nom-acc-trans*, *nom-dat-trans* rather than cryptic
+    names
+
+<!-- -->
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
