@@ -3,7 +3,7 @@
 This page describes the transfer rule formalism used for, among other
 things, [machine translation](LogonTop),
 [paraphrasing](RmrsParaphrasing), and (pre-processing in)
-[generation](JacyGeneration). This page presents user-supplied
+[generation](LkbGeneration). This page presents user-supplied
 information, hence may be inaccurate in some details, or not necessarily
 reflect use patterns anticipated by the original LOGON developers. The
 functionality documented here may still change. This page was initiated
