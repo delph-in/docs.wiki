@@ -44,17 +44,19 @@ default setting for [NoEn](/NoEn).
 
 ### How to dump a SEM-I
 
-    (in-package "MT")
-    (setf semi (mt:construct-semi))
-    (with-open-file (stream "~/tmp/core.smi"
-                    :direction :output :if-exists :supersede)
-     (mt::print-semi semi :format :compact :stream stream))
+First load the grammar whose SEM-I you want. Then evaluate the following
+command:
+
+     (with-open-file (stream "~/tmp/core.smi"
+                       :direction :output :if-exists :supersede)
+        (mt:print-semi (mt:construct-semi) :format :compact :stream stream))
 
 Note that this will create the bulk of the SEM-I, but you'll still need
-a manually created file for your grammar analogous to the file 'erg.smi'
-in the ERG, which at its end includes the dumped file 'core.smi'.
+a manually created file for your grammar, analogous to the file
+'erg.smi' in the ERG, which at its end includes the dumped file
+'core.smi'.
 
-You can control what information about variables gets dumps with the
+You can control what information about variables gets edwith the
 abstract.vpm.
 
 Here is an example from the ERG, it deletes unmarked values from the
