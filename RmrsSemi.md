@@ -56,8 +56,10 @@ a manually created file for your grammar, analogous to the file
 'erg.smi' in the ERG, which at its end includes the dumped file
 'core.smi'.
 
-You can control what information about variables gets edwith the
-abstract.vpm.
+You can control what information about variables gets dumpeded with the
+abstract.vpm. This is loaded in the script file:
+
+    (mt:read-vpm (lkb-pathname (parent-directory) "abstract.vpm") :abstract)
 
 Here is an example from the ERG, it deletes unmarked values from the
 output.
