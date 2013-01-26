@@ -34,6 +34,11 @@ not be considered official in any way at all.
     -   something on language modelling?
     -   something on unspoken MRS conventions?
 
+Discussion topics:
+
+-   core.smi for Matrix/general crosslinguistic sharing? What can we
+    normalize here
+
 And more light-heartedly:
 
 -   DELPH-IN t-shirt design proposals (suggested slogan: "Slow and
