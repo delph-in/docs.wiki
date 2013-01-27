@@ -29,7 +29,7 @@ Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-m
 page allows you to specify a range of values for each of these features
 in your language either by choosing pre-existing values or creating your
 own values. This page is divided into two sections: **Semantic
-Features** (semantic features of tense/aspect/mood) and **Syntactic
+Features** (semantic features of Tense/Aspect/Mood) and **Syntactic
 Feature** (verb forms). If you need to define additional features for
 Tense/Aspect/Mood (TAM) in your language (??? such as for the arbitrary
 or quasi-semantic verb classes ???), you can define these features on
@@ -217,7 +217,7 @@ class="u"></span><span class="u"></span><span class="u"></span><span
 class="u"></span><span class="u">\_ </span>
 
 The values you define for TAM will be available to use later in the
-customization system, (especially the Morphology and Lexicon pages?????)
+customization system, especially the (Morphology and?) Lexicon pages.
 
 The answers you provide on this page will determine the values available
 on the Lexicon page for the NUM feature (or the PERNUM feature, about
@@ -258,6 +258,24 @@ Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-m
 customization page. TENSE, ASPECT, SITUATION, and MOOD are features of
 semantic INDEX. FORM, on the other hand, is a feature of syntactic HEAD
 and can be used to constrain auxiliary complement forms.
+
+This will be reflected in the your\_language\_name.tdl file (given no
+additional information comes from the lexicon and morphology libraries):
+
+{{{ EXAMPLE from files goes here... (correct to Tense and Aspect) png :+
+\[ PER person,
+
+-   NUM number, GEND gender, ANIMATION animation \].
+
+;;; Number
+
+number := \*top\*. singular := number. dual := number. plural := number.
+}}}
+
+The choices you make on the Tense, Aspect, and Mood customization page,
+will also affect the lexical types (your\_language\_name.tdl file),
+lexical rules (lrules.tdl file), and inflectional rules (irules.tdl
+file).
 
 # Upcoming Work
 
