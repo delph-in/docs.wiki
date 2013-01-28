@@ -63,7 +63,7 @@ your own TENSE values.
 
 You are provided with the pre-defined TENSE values, which cover the most
 common tense hierarchies across the languages. If these pre-defined
-values provided below are sufficient to describe the Tense system in
+values provided below are sufficient to describe the tense system in
 your language, please choose "Select among common hierarchy elements"
 option and select from the values below as applicable to your language.
 For each option you select, please add a subtype if applicable.
@@ -81,8 +81,8 @@ For each option you select, please add a subtype if applicable.
     they are assumed to be subtypes of nonfuture.)
 
 If the pre-defined tense values provided above are not sufficient to
-describe the Tense hierarchy in your language, you can build your own
-Tense hierarchy. This option is especially useful for the languages with
+describe the tense hierarchy in your language, you can build your own
+tense hierarchy. This option is especially useful for the languages with
 deeper tense hierarchies, such as Amerindian language Kiksht. Kiksht
 tense system is divided into non-past and past, with the past tense
 being subdivided into remote (further subdivided into early-remote and
@@ -102,7 +102,7 @@ enter for Tense types and their subtypes in questionnaire is unlimited.
 2\. **Aspect**
 
 In this section please define ASPECT values existing in your language.
-As with Tense, you can either choose from the aspect values pre-defined
+As with tense, you can either choose from the aspect values pre-defined
 for you by the Matrix Customization system or you can create your own
 aspect hierarchy. This section is divided into two parts: **Viewpoint
 aspect** and **Situation aspect**.
@@ -140,23 +140,27 @@ aspect** and **Situation aspect**.
     properties. The most common subcategories of Situation aspect are:
     **States**, **Activities**, **Achievements** and **Accomplishments**
     (Vendler 1957). Situation aspect can be expressed through the
-    meaning of the verb (lexical quality) or by presence of overt
-    morphological markers, which is implemented in Grammar Matrix.
-    However, if situation aspect is compositionally derived (in the case
-    when situation aspect depends on qualities of verbal arguments or
-    sentential adjuncts, etc.), it is not yet implemented by Matrix
-    Customization system yet. For more information about this please
-    refer to [Upcoming Work](/MatrixDoc/TenseAspectMood#References)
-    section below.  
+    meaning of the verb (its inherent lexical quality) or by presence of
+    overt morphological markers, both of which are implemented in
+    Grammar Matrix. However, if situation aspect is compositionally
+    derived, i.e. dependent on other elements, e.g. on qualities of
+    verbal arguments or sentential adjuncts, it is not not yet
+    implemented in the Matrix Customization system. For more information
+    about compositionally derived situation aspect please refer to
+    [Upcoming Work](/MatrixDoc/TenseAspectMood#Upcoming_Work) section
+    below.  
       
-    Unlike Tense and Viewpoint Aspect, there are no pre-defined values
-    for Situation Aspect in Matrix Customization system. So, if
-    situation aspect exists in your language, please build your own
-    Situation Aspect hierarchy by adding situation aspect values for the
-    feature \[SITUATION situation\], as well as their supertypes using
-    the drop-down menu in this section. If situation aspect does not
-    exist in your language, please skip this section entirely and move
-    to the next section **Mood**.
+
+    Unlike sections with tense and viewpoint aspect, there are no
+    pre-defined values for situation aspect in Matrix Customization
+    system. So, if situation aspect exists in your language, please
+    build your own situation aspect hierarchy by adding situation aspect
+    values for the feature \[SITUATION situation\], as well as their
+    supertypes using the drop-down menu in this section.  
+      
+
+    If situation aspect does not exist in your language, please skip
+    this section entirely and move to the next section **Mood**.
 
 3\. **Mood**
 
@@ -164,10 +168,10 @@ This section is designed to help you define Mood and Modality system in
 general as applicable to your language. Modality roughly describes the
 opinions or attitudes of the speaker, with most common values being
 **Subjunctive** and **Indicative**. If your language has only these two
-subcategories of Mood, please choose the pre-defined MOOD values
+subcategories of mood, please choose the pre-defined MOOD values
 available in Matrix Customization system by checking the "Create a
-hierarchy consisting of just the values subjunctive and indicative as
-subtypes of mood" option.
+hierarchy consisting of just the values **subjunctive** and
+**indicative** as subtypes of mood" option.
 
 Otherwise, you can either skip this section entirely or build your own
 Mood hierarchy by adding mood types and their supertypes as applicable
@@ -178,26 +182,28 @@ binary Subjunctive/Indicative option above.
 ## Syntactic Feature
 
 The only syntactic feature this section deals with is the verb form,
-distinguishing **finite** verb forms from **nonfinite** verb forms. The
-main difference between these two verb forms is that finite verbs can
-head stand-alone clauses, while nonfinite verb forms cannot head
-stand-alone clauses.
+distinguishing **finite verbs** from **nonfinite verbs**. The main
+difference between these two verb forms is that finite verbs can head
+stand-alone clauses, while nonfinite verb forms cannot head stand-alone
+clauses.
 
 If on the [Word
 Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
-page you have indicated that your language contains auxiliaries, your
-starter grammar will have finite and nonfinite values of FORM. Even if
-your language does not use auxiliary verbs, but makes a syntactic
+questionnaire page you have indicated that your language contains
+auxiliaries, your starter grammar will have finite and nonfinite values
+of FORM by default.
+
+If your language does not use auxiliary verbs, but makes a syntactic
 distinction between finite and nonfinite verbs, please check the
 corresponding option: "My language has no auxiliaries but does make a
 syntactically relevant finite/non-finite distinction."
 
 Often languages have subtypes of nonfinite verbs. For example, English
 has Infinitive, Past Participle, and Present participle as subtypes of
-nonfinite verbs. If this is the case in your language, please add the
-subtypes of finite and nonfinite verbs.
+nonfinite verbs. If applicable to your language, please add the subtypes
+of finite and/or nonfinite verbs.
 
-If you need to define additional features for Tense/Aspect/Mood (TAM) in
+If you need to define additional features for Tense, Aspect, and Mood in
 your language, such as for the arbitrary or quasi-semantic verb classes,
 e.g. French verbs in terms of their auxiliary selection (for more
 information about these verb classes please refer to Section 5.4 in
@@ -210,30 +216,32 @@ questionnaire page.
 If your language does not make any syntactic distinction between finite
 and nonfinite verbs, you can skip this section entirely and move to the
 next page [Other
-Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
 
 For more information on how to use the questionnaire to define values
-for TAM in your language, please refer to the [Tense, Aspect, and
+for Tense, Aspect, and Mood in your language, please refer to the
+[Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page in Matrix Customization.
 
-For more information on the implementation of other features in Grammar
-Matrix please refer to the section
+For more information on the implementation of Tense, Aspect, and Mood
+features in Grammar Matrix please refer to the section
 [Analyses](/MatrixDoc/TenseAspectMood#Analyses).
 
 # Motivation
 
 Unlike some well-understood grammatical phenomena that can be covered by
 pre-defined analyses in Matrix libraries, Tense, Aspect, and Mood are
-more complicated phenomena with varying terminology that vary
-tremendously from language to language. A library with pre-defined
-analyses is not sufficient for such a complicated grammatical
-phenomenon. To allow user to have more flexibility for coverage of
-Tense, Aspect and Mood, Matrix Customization system uses a meta-modeling
-approach, enabling the user to define tense/aspect/mood values
-themselves instead of relying on a library with limited pre-defined
-analyses. For more information on the meta-modeling approach and its use
-in Matrix Customization system please refer to Section 4.1 of [Poulson
+more complicated phenomena with varying terminology and
+values/hierarchies that vary tremendously from language to language. A
+library with pre-defined analyses is not sufficient for such a
+complicated grammatical phenomenon. To allow user to have more
+flexibility for coverage of Tense, Aspect and Mood, Matrix Customization
+system uses a meta-modeling approach, enabling the user to define
+tense/aspect/mood values themselves instead of relying on a library with
+limited pre-defined analyses. For more information on the meta-modeling
+approach and its use in Matrix Customization system please refer to
+Section 4.1 of [Poulson
 2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
 
 # Analyses
@@ -247,11 +255,11 @@ grammar will include the features \[TENSE tense\], \[ASPECT aspect\],
 choices you make on the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 customization page. TENSE, ASPECT, SITUATION, and MOOD are features of
-semantic INDEX. FORM, on the other hand, is a feature of syntactic HEAD
+semantic INDEX. On the other hand, FORM is a feature of syntactic HEAD
 and can be used to constrain auxiliary complement forms. Below are
-snippets of code related to TAM in matrix.tdl and in the
-your\_language\_name.tdl files (given no additional information comes
-from the lexicon and morphology libraries).
+snippets of code related to Tense, Aspect, and Mood (TAM) in matrix.tdl
+and in the your\_language\_name.tdl files (given no additional
+information comes from the lexicon and morphology libraries).
 
 In matrix.tdl:
 
@@ -264,17 +272,18 @@ In matrix.tdl:
         ASPECT aspect,
         MOOD mood ]. 
 
-In your\_language\_name.tdl file (if your language has only Perfective
-and Imperfective viewpoint aspects):
+In your\_language\_name.tdl file (if your language contains only
+*perfective* and *imperfective* viewpoint aspects, covered by
+pre-defined option in Matrix Customization system):
 
     perfective := aspect.
     imperfective := aspect.
 
-Languages with more complex aspect systems, such as with the
-imperfective aspect further subdivided into habitual and continuous
-aspects, with continous aspect further subdivided into nonprogressive
-and progressive aspects will contain this code in
-your\_language\_name.tdl file:
+In your\_language\_name.tdl file (if your language has a deeper
+hierarchy system, with the *imperfective* aspect further subdivided into
+*habitual* and *continuous* aspects, with *continuous* aspect further
+subdivided into *nonprogressive* and *progressive* aspects, in which
+case you would have to build your own viewpoint aspect hierarchy):
 
     perfective := aspect.
     imperfective := aspect.
@@ -290,17 +299,17 @@ customization page will also affect the lexical types
 inflectional rules (irules.tdl file).
 
 **Note** that feature values defined on the lexicon and morphology
-libraries may affect the hierarchy of *TAM*. Underspecifications in the
-lexicon or morphosyntax will automatically be integrated in the
-hierarchy of *TAM*: you do not need to define these explicitly on the
-[Tense, Aspect, and
+libraries may affect the hierarchies of Tense, Aspect, and Mood.
+Underspecifications in the lexicon or morphosyntax will automatically be
+integrated in the hierarchies of Tense, Aspect, and Mood': you do not
+need to define these explicitly on the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page.
 
 # Upcoming Work
 
-Overall, the main direction of the future work in the Tense, Aspect, and
-Mood implementation in the Matrix Customization system is to broaden the
+The main direction of the future work in the Tense, Aspect, and Mood
+implementation in the Matrix Customization system is to broaden the
 overall meta-modeling coverage. Although quite flexible, the
 meta-modeling approach currently cannot accomodate all analyses. In
 particular, the process of defining lexical types and type hierarchies
@@ -310,13 +319,13 @@ grammatical phenomena coverage.
 For example, as noted in the situation aspect section of the
 questionnaire, the coverage of situation aspect needs to be expanded. At
 present, the coverage of situation aspect in the Matrix customization
-system is limited to the situation aspect that is expressed by inherent
-lexical qualities or overt morphological marking. More work is required
-in order to implement the compositionally derived situation aspect in
-the Matrix Customization system, which is not covered yet. Another
-possible enhancement of situation aspect section is to provide a user
-with the pre-defined hierarchy of the situation aspect features
-(dynamic, durative and telic). These and other enhancements to the
+system is limited only to the aspect expressed by inherent lexical
+qualities or overt morphological marking. More work is required in order
+to implement the compositionally derived situation aspect in the Matrix
+Customization system, which is not covered yet. Another possible
+enhancement of situation aspect section is to provide a user with the
+pre-defined hierarchy of the situation aspect features (such as
+*dynamic*, *durative*, and *telic*). These and other enhancements to the
 Tense, Aspect, and Mood section will help provide more flexibility and
 more coverage across languages.
 
