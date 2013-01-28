@@ -1,8 +1,5 @@
 # Documentation for the Grammar Matrix Customization Other Features Library
 
--   <span class="small">\[ **This documentation is under construction.**
-    \]</span>
-
 # Introduction
 
 This document explains how to fill out the [Other
@@ -22,10 +19,12 @@ General instructions on using the questionnaire can be found
 
 # Citing the Other Features Library
 
-The standard reference for the Other Features Library and its
-implementations is [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
-The full reference and .bib entry can be found
+The standard reference for the Other Features library and its
+implementations are [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)
+and [Poulson
+2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf). The
+full references and .bib entries can be found
 [here](/MatrixDoc/OtherFeatures#References).
 
 # Options
@@ -36,8 +35,8 @@ page of the Grammar Matrix Customization questionnaire allows you to add
 the features beyond the ones that you have already defined in the rest
 of the questionnaire. For every feature you add, you will define a type
 hierarchy, which consists of a root type (e.g. pernum, gendnum, etc.)
-and a series of other feature values. You can place these features
-either on syntactic HEAD or on semantic INDEX.
+and a series of other value types. You can place these features either
+on syntactic HEAD or on semantic INDEX.
 
 After defining the feature name for the root type, you will be asked to
 describe this feature in more detail based on the following questions:
@@ -61,14 +60,12 @@ describe this feature in more detail based on the following questions:
 After defining whether this feature is syntactic or semantic, as well as
 whether it applies to nominals, verbs, or both categories, you will be
 asked to define the values in the feature hierarchy. You can either use
-an existing type and/or define a new value type. If you use an existing
-value type, you will need to choose from the value types that you have
-previously defined in the questionnaire, such as tense, person, etc.
-that will be available in the drop-down menu. If you need to add a new
-value type that was not previously defined in the questionnaire, you
-will need to add the name of the value and its supertype. Its supertype
-can be the root type that you defined above or any other type that you
-decide to add.
+an existing value type (previously defined in the questionnaire and
+available in the drop-down menu) and/or define new value types. If you
+need to add a new value type that was not previously defined in the
+questionnaire, you will need to add the name of the value and its
+supertype. Its supertype can be the root type that you defined above or
+any other value type that you decide to add.
 
 Below are just a few examples of the additional features that can be
 defined on [Other
@@ -85,85 +82,96 @@ page:
     [\[PERNUM\]](/MatrixDoc/Person#Motivation) feature instead of
     separate \[PERSON\] and \[NUMBER\] features, or if your grammar uses
     a \[GENDNUM\] feature instead of separate \[GENDER\] and \[NUMBER\]
-    features. For more information please refer to Section 5.4 in
-    [Poulson
-    2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).  
+    features. For more information about adding \[PERNUM\] feature to
+    [Other
+    Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+    page please refer to Section 5.4.2 in [Drellishak
+    2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)
+    .  
       
 
     **Additional syntactic/semantic features**
 
-    Another example of features that could be added on this page is
-    syntactic/semantic features not been fully covered by the
-    questionnaire. For example, if you have already defined syntactic
-    features for Number in the
+    Another example of features that could be defined on this page is an
+    addition of syntactic/semantic features to a type that has already
+    been defined in the questionnaire, but needs an additional feature.
+    For example, if you have already defined syntactic features for
+    number in the
     [Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
     section of the questionnaire, but your language also requires a
-    semantic feature for Number (see Kathol's example for more
-    information [here](/MatrixDoc/OtherFeatures#Motivation)), you can
-    add this semantic feature on the [Other
+    semantic feature for number (see Kathol's example for more
+    information in the [Motivation](/MatrixDoc/OtherFeatures#Motivation)
+    section below), you can add this semantic feature on the [Other
     Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
     page.  
       
 
-    **Additional Tense and Aspect features**
+    **Additional tense and aspect features**
 
     Another example of features that can be added to your grammar on the
     [Other
     Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-    page are Tense and Aspect features that were not definable on the
+    page are tense and aspect features that were not definable on the
     [Tense, Aspect, and Mood](/MatrixDoc/TenseAspectMood#Options) page.
     Here you can define these features on syntactic HEAD (or semantic
-    INDEX), with a corresponding hierarchy of values (types). For more
+    INDEX), with a corresponding hierarchy of value types. For more
     information please refer to Section 5.4 in [Poulson
     2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
 
-These were just a few examples of the additional features that can be
+These are just a few examples of the additional features that can be
 added on the [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 page. The number of the features and their values that you can add to
-your grammar on
-[this](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+your grammar on [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 page is unlimited.
 
 # Motivation
 
 The [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page allows user enough flexibility to cover the additional grammar
-phenomena, otherwise not covered in the questionnaire. The examples
-covered in the [above](/MatrixDoc/OtherFeatures#Options) section, i.e.
-the need for the merged features, additional tense and aspect features,
-as well as the syntactic/semantic features are a few examples of why
-this section can be very useful to a linguist user.
+page was developed to allow user enough flexibility to cover the
+additional grammar phenomena, otherwise not covered in the
+questionnaire. The examples covered in the above
+[Options](/MatrixDoc/OtherFeatures#Options) section, i.e. the merged
+features, additional syntactic/semantic features for an already existing
+type, additional features for tense and aspect are just a few examples
+of why this section can be very useful to a linguist user.
 
-In Kathol's example (1) below two kinds of agreement are observed, as
-described in detail in Section 5.2 in [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf):
-
--   Vous êtes belle you are.pl beautiful.sg.fem ‘You are beautiful.’
-    \|fra\| (Kathol 1999:239)
-
-<!-- -->
-
--   Because in this example a personal formal second person pronoun
-    "vous" refers to a single person (semantically), but takes a plural
-    form (syntactically), there are two kinds of agreement in this
-    sentence:
-    -   (1). "Syntactic" agreement (agreement in form) between
-        *vous.Plural* and *êtes.PLURAL* (2). "Semantic" agreement
-        (agreement in meaning) between *vous.SINGULAR* and
-        *belle.SINGULAR*
-
-If, for example, the user defines the Gender/Person/Number features only
-on their corresponding questionnaire pages, these features by default
-will be assigned to semantic INDEX, following Pollard and Sag (1994).
-However, the [Other
+One of the examples of the implementation in the [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page allows the user to add Gender/Person/Number features under
-syntactic HEAD as well, covering the agreement in form between French
-pronoun *vous* and verb *êtes* in the example above. Agreement is
-modeled in Grammar Matrix with the help of constraints on the valence
-lists of verbs and determiners.
+section, i.e. addition of syntactic feature to an already existing
+semantic feature, is described in more detail below. A syntactic feature
+for number is added on the [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+page, to supplement already existing semantic feature for number, in
+order to model the agreement in French grammar. The need for adding
+syntactic feature to an already existing semantic feature for number is
+presented in Kathol's example (1) below, in which two kinds of agreement
+are observed (described in greater detail in Section 5.2 in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)):
+
+-   Vous êtes belle  
+    you are.pl beautiful.sg.fem  
+    ‘You are beautiful.’ \|fra\| (Kathol 1999:239)
+
+Here a personal formal second person pronoun "vous" refers to a single
+person (semantically), but takes a plural form (syntactically).
+Therefore, there are two kinds of agreement in this sentence:
+
+-   (1). "Syntactic" agreement (agreement in form): *vous.Plural* +
+    *êtes.Plural*  
+    (2). "Semantic" agreement (agreement in meaning): *vous.Singular* +
+    *belle.Singular*
+
+If the user defines the number values only on the
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+page in the questionnaire, the number feature by default is assigned to
+semantic INDEX, following Pollard and Sag (1994). However, the [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+page allows the user to add number features under syntactic HEAD as
+well, thus covering more complex phenomena, such as above, i.e. the
+agreement in form between French pronoun *vous* and verb *êtes*.
 
 # Analyses
 
@@ -172,25 +180,28 @@ Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-feat
 customization page page, your starter grammar will either place your new
 feature(s) under syntactic HEAD or semantic INDEX.
 
-If/after you define the additional features on this page, these features
-and their values will now be available for use on
-[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-and
+The values you define on this page will determine the values available
+on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+and
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 pages.
 
-The choices you make on the Other Features customization page, will also
-affect the lexical types (your\_language\_name.tdl file), lexical rules
-(lrules.tdl file), and inflectional rules (irules.tdl file).
+The choices you make on the [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+customization page, will also affect the lexical types
+(your\_language\_name.tdl file), lexical rules (lrules.tdl file), and
+inflectional rules (irules.tdl file).
 
 # Upcoming Work
 
 Overall, the main direction of the future work in the Other Features
 implementation in the Matrix Customization system is to broaden the
-overall coverage across languages, allowing a "broader range of feature
-paths, thereby allowing other types of features to be defined" (from
-[Poulson
-2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf)).
+overall coverage across languages, expanding the range of feature paths
+and allowing the user to define more types of features. For more
+information on further work in Matrix customization system please refer
+to section 5.7 in [Poulson
+2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
 
 # References
 
