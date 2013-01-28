@@ -1,15 +1,12 @@
 # Documentation for the Grammar Matrix Customization Tense, Aspect and Mood Library
 
--   <span class="small">\[ THIS DOCUMENTATION IS UNDER CONSTRUCTION.
-    \]</span>
-
 # Introduction
 
 This document explains how to fill out the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page of the Grammar Matrix Customization questionnaire and presents
-background information on the Tense, Aspect and Mood library of the
-Grammar Matrix Customization System (Bender et al., 2002; Bender and
+background information on the Tense, Aspect and Mood (TAM) library of
+the Grammar Matrix Customization System (Bender et al., 2002; Bender and
 Flickinger, 2005; Bender et al., 2010). General instructions on using
 the questionnaire can be found
 [here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
@@ -28,45 +25,41 @@ The [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page allows you to specify a range of values for each of these features
 in your language either by choosing pre-existing values or creating your
-own values. This page is divided into two sections: (1). **Semantic
-Features** (semantic features of Tense/Aspect/Mood) and (2). **Syntactic
-Feature** (verb forms if there are auxiliary verbs in the grammar).
+own values. This page is divided into two sections: **(1). Semantic
+Features** (semantic features of Tense/Aspect/Mood) and **(2). Syntactic
+Feature** (verb forms if your grammar contains auxiliary verbs).
 
 The Tense, Aspect, and Mood library allows you to specify the range of
 values for the features \[TENSE tense\], \[ASPECT aspect\], \[SITUATION
-situation\] *(NOTE from varya: i don't see this feature included in
-matrix, do we really have it? Laurie mentions \[SITUATION telic\] and
-\[SITUATION nonstative\] in her work, but I cannot find it)*, \[MOOD
-mood\], and \[FORM form\] that will be available elsewhere in the
-customization system and in the resulting grammar (see more on that in
-the [Analyses](/MatrixDoc/TenseAspectMood#Analyses) section below).
-
-The values you define for TENSE/ASPECT/MOOD and FORM will be available
-to use later in the customization system, especially the Morphology and
-Lexicon pages. The answers you provide on this page will determine the
-values available on the Lexicon page for the TAM features (TENSE,
-ASPECT, MOOD). **Note** that feature values defined on the lexicon and
-morphology libraries may affect the hierarchy of *TAM*.
+situation\] , \[MOOD mood\], and \[FORM form\] that will be available
+elsewhere in the customization system and in the resulting grammar (see
+more on that in the [Analyses](/MatrixDoc/TenseAspectMood#Analyses)
+section below). The values you define for TENSE, ASPECT, SITUATION,
+MOOD, and FORM on this page will determine the values available on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+and
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+pages. **Note** that feature values defined on the lexicon and
+morphology libraries may affect the hierarchy of TAM.
 Underspecifications in the lexicon or morphosyntax will automatically be
-integrated in the hierarchy of *TAM*: you do not need to define these
+integrated in the hierarchy of TAM: you do not need to define these
 explicitly on the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page.
 
 ## Semantic Features
 
-This section deals with the **semantic** features of TAM, namely TENSE,
-ASPECT (viewpoint and situation), and MOOD. For both TENSE and ASPECT,
-user can select among common values and/or define additional ones. MOOD
-values are purely user-defined.
+This section deals with the **semantic** features of Tense, Aspect, and
+Mood. For both TENSE and ASPECT features, user can select among common
+values and/or define additional ones. MOOD values are purely
+user-defined.
 
 1\. **Tense**
 
 In this section please define TENSE values and their subtypes (if
-applicable) for your language. You can either choose from the Tense
-values pre-defined for you by The Matrix Customization system ("Select
-among common hierarchy elements" option) or you can create your own
-Tense values ("Build your own TENSE hierarchy" option).
+applicable) for your language. You can either choose from TENSE values
+pre-defined for you by The Matrix Customization system or you can create
+your own Tense values.
 
 If the pre-defined values provided below are sufficient to describe the
 Tense system in your language, please choose "Select among common
@@ -86,21 +79,23 @@ you select, please add a subtype if applicable:
     5). **nonfuture** (note: If present and/or past are also selected
     they are assumed to be subtypes of nonfuture.)
 
-If pre-defined values provided on this page are not sufficient to
-describe the TENSE hierarchy in your language, you can build your own
-TENSE hierarchy by defining tense values and their supertypes as
-applicable to your language. This option is especially useful for the
-languages with deeper tense hierarchies, such as Amerindian language
-Kiksht. Kiksht tense system is divided into non-past and past, with the
-past tense being subdivided into remote (further subdivided into
-early-remote and late-remote tenses), far (further subdivided into
-early-far and late-far tenses), middle, and near tenses (Comrie 1985).
-Clearly, languages like Kiksht with deep tense hierarchies require a
-user to build a more elaborate tense hierarchy than the one already
-provided by Matrix customization system. If your language also requires
-creating new values/supertypes in the tense hierarchy, please choose the
-option "Build your own TENSE hierarchy" on the bottom of TENSE section
-and enter all tenses and their supertypes existing in your language.
+However, if the pre-defined tense values provided on above are not
+sufficient to describe the Tense hierarchy in your language, you can
+build your own Tense hierarchy by defining tense values and their
+supertypes as applicable to your language. In this case please choose
+"Build your own TENSE hierarchy" option. This option is especially
+useful for the languages with deeper tense hierarchies, such as
+Amerindian language Kiksht. Kiksht tense system is divided into non-past
+and past, with the past tense being subdivided into remote (further
+subdivided into early-remote and late-remote tenses), far (further
+subdivided into early-far and late-far tenses), middle, and near tenses
+(Comrie 1985). Clearly, languages like Kiksht with deep tense
+hierarchies require a user to build a more elaborate tense hierarchy
+than the one already provided by Matrix customization system. If your
+language also requires creating new values/supertypes in the tense
+hierarchy, please choose the option "Build your own TENSE hierarchy" on
+the bottom of TENSE section and enter all tenses and their supertypes
+existing in your language.
 
 Regardless of which option you choose (pre-defined tense hierarchy vs.
 building your own tense hierarchy), the number of values that you can
@@ -156,13 +151,10 @@ aspect** and **Situation aspect**.
     for Situation Aspect in Matrix Customization system. So, if
     situation aspect exists in your language, please build your own
     Situation Aspect hierarchy by adding situation aspect values for the
-    feature \[SITUATION situation\] *(NOTE from varya: i don't see this
-    feature included in matrix, do we really have it? Laurie mentions
-    \[SITUATION telic\] and \[SITUATION nonstative\] in her work, but I
-    cannot find it)*, as well as their supertypes using the drop-down
-    menu in this section. If situation aspect does not exist in your
-    language, please skip this section entirely and move to the next
-    section **Mood**.
+    feature \[SITUATION situation\], as well as their supertypes using
+    the drop-down menu in this section. If situation aspect does not
+    exist in your language, please skip this section entirely and move
+    to the next section **Mood**.
 
 3\. **Mood**
 
@@ -249,11 +241,8 @@ The Tense, Aspect and Mood library is partially described in [Poulson
 
 When you define tense, aspect, and mood hierarchies, your starter
 grammar will include the features \[TENSE tense\], \[ASPECT aspect\],
-\[SITUATION situation\]*(NOTE from varya: i don't see this feature
-included in matrix, do we really have it? Laurie mentions \[SITUATION
-telic\] and \[SITUATION nonstative\] in her work, but I cannot find
-it)*, and \[MOOD mood\], with values based on the choices you make on
-the [Tense, Aspect, and
+\[SITUATION situation\], and \[MOOD mood\], with values based on the
+choices you make on the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 customization page. TENSE, ASPECT, SITUATION, and MOOD are features of
 semantic INDEX. FORM, on the other hand, is a feature of syntactic HEAD
