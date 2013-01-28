@@ -34,10 +34,12 @@ Feature** (verb forms if there are auxiliary verbs in the grammar).
 
 The Tense, Aspect, and Mood library allows you to specify the range of
 values for the features \[TENSE tense\], \[ASPECT aspect\], \[SITUATION
-situation\], \[MOOD mood\], and \[FORM form\] that will be available
-elsewhere in the customization system and in the resulting grammar (see
-more on that in the [Analyses](/MatrixDoc/TenseAspectMood#Analyses)
-section below).
+situation\] *(NOTE from varya: i don't see this feature included in
+matrix, do we really have it? Laurie mentions \[SITUATION telic\] and
+\[SITUATION nonstative\] in her work, but I cannot find it)*, \[MOOD
+mood\], and \[FORM form\] that will be available elsewhere in the
+customization system and in the resulting grammar (see more on that in
+the [Analyses](/MatrixDoc/TenseAspectMood#Analyses) section below).
 
 The values you define for TENSE/ASPECT/MOOD and FORM will be available
 to use later in the customization system, especially the Morphology and
@@ -154,10 +156,13 @@ aspect** and **Situation aspect**.
     for Situation Aspect in Matrix Customization system. So, if
     situation aspect exists in your language, please build your own
     Situation Aspect hierarchy by adding situation aspect values for the
-    feature \[SITUATION situation\], as well as their supertypes using
-    the drop-down menu in this section. If situation aspect does not
-    exist in your language, please skip this section entirely and move
-    to the next section **Mood**.
+    feature \[SITUATION situation\] *(NOTE from varya: i don't see this
+    feature included in matrix, do we really have it? Laurie mentions
+    \[SITUATION telic\] and \[SITUATION nonstative\] in her work, but I
+    cannot find it)*, as well as their supertypes using the drop-down
+    menu in this section. If situation aspect does not exist in your
+    language, please skip this section entirely and move to the next
+    section **Mood**.
 
 3\. **Mood**
 
