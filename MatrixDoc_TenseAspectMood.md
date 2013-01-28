@@ -18,7 +18,7 @@ the questionnaire can be found
 
 The standard reference for the Tense, Aspect, and Mood Library and its
 implementations is [Poulson
-2012](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf). The
+2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf). The
 full reference and .bib entry can be found
 [here](/MatrixDoc/TenseAspectMood#References).
 
@@ -53,8 +53,8 @@ page.
 
 ## Semantic Features
 
-This section deals with the semantic features of TAM, namely Tense,
-Aspect (Viewpoint and Situation), and Mood. For both TENSE and ASPECT,
+This section deals with the **semantic** features of TAM, namely TENSE,
+ASPECT (viewpoint and situation), and MOOD. For both TENSE and ASPECT,
 user can select among common values and/or define additional ones. MOOD
 values are purely user-defined.
 
@@ -203,7 +203,7 @@ your language, such as for the arbitrary or quasi-semantic verb classes,
 e.g. French verbs in terms of their auxiliary selection (for more
 information about these verb classes please refer to Section 5.4 in
 [Poulson
-2012](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf)), you
+2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf)), you
 can define these features on the [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 questionnaire page.
@@ -274,10 +274,24 @@ and Imperfective viewpoint aspects):
     perfective := aspect.
     imperfective := aspect.
 
-The choices you make on the Tense, Aspect, and Mood customization page,
-will also affect the lexical types (your\_language\_name.tdl file),
-lexical rules (lrules.tdl file), and inflectional rules (irules.tdl
-file).
+Languages with more complex aspect systems, such as with the
+imperfective aspect further subdivided into habitual and continuous
+aspects, with continous aspect further subdivided into nonprogressive
+and progressive aspects will contain this code in
+your\_language\_name.tdl file:
+
+    perfective := aspect.
+    imperfective := aspect.
+    habitual := imperfective.
+    continuous := imperfective.
+    nonprogresssive := continuous.
+    progressive := continuous.
+
+The choices you make on the [Tense, Aspect, and
+Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
+customization page will also affect the lexical types
+(your\_language\_name.tdl file), lexical rules (lrules.tdl file), and
+inflectional rules (irules.tdl file).
 
 **Note** that feature values defined on the lexicon and morphology
 libraries may affect the hierarchy of *TAM*. Underspecifications in the
@@ -289,65 +303,72 @@ page.
 
 # Upcoming Work
 
-One of the goals of future work in the implementation of Tense, Aspect,
-and Mood in Matrix Customization system is to broaden of the
-meta-modeling coverage. Although it is quite flexible, meta-modeling
-approach currently cannot accomodate all analyses (Poulson, 25).
+Overall, the main direction of the future work in the Tense, Aspect, and
+Mood implementation in the Matrix Customization system is to broaden the
+overall meta-modeling coverage. Although quite flexible, the
+meta-modeling approach currently cannot accomodate all analyses. In
+particular, the process of defining lexical types and type hierarchies
+needs more flexibility, both in terms of expanding the questionnaire and
+grammatical phenomena coverage.
 
-2\. More work is required in order to implement the compositionally
-derived situation aspect in the Matrix Customization system, which is
-not covered yet. At present, the coverage of situation aspect in the
-Matrix customization system is limited to the situation aspect that is
-expressed by inherent lexical qualities or overt morphological marking.
+For example, as noted in the situation aspect section of the
+questionnaire, the coverage of situation aspect needs to be expanded. At
+present, the coverage of situation aspect in the Matrix customization
+system is limited to the situation aspect that is expressed by inherent
+lexical qualities or overt morphological marking. More work is required
+in order to implement the compositionally derived situation aspect in
+the Matrix Customization system, which is not covered yet. Another
+possible enhancement of situation aspect section is to provide a user
+with the pre-defined hierarchy of the situation aspect features
+(dynamic, durative and telic). These and other enhancements to the
+Tense, Aspect, and Mood section will help provide more flexibility and
+more coverage across languages.
 
-More on future goals from Laurie's work: "The most urgent need is for
-improvement to the process for defining lexical types and type
-hierarchies. The current implementation does not provide the user
-sufficient flexibility when dening type hierarchies resulting in a
-significant amount of duplicated effort when creating types.
-Questionnaire enhancement in this area is already underway. In addition,
-the Other Features page needs to be enhanced to allow a broader range of
-feature paths, thereby allowing other types of features to be defined.
-It might also be useful to add some pre-defined aspect feature value
-hierarchies to the questionnaire. It might be worth providing an option
-for a pre-dened perfective/imperfective viewpoint contrast. Likewise,
-it might be useful for some linguists to have the option to choose a
-pre-defined hierarchy of the situation aspect features: dynamic,
-durative and telic. This option may apply to a fairly limited number of
-languages or analyses but the effort to build a cross-classified
-hierarchy of these three values is not insignicant. Finally, some users
-might prefer binary features - while binary features are less useful for
-building analyses based on underspecification, they may have other
-advantages for a particular user."
+For more detailed discussion about future work on expanding the coverage
+of the Matrix Customization system please refer to Section 5.7 in
+[Poulson
+2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
 
 # References
 
 Comrie, B. (1985). Tense. Cambridge \[Cambridgeshire\]; New York:
 Cambridge University Press.
 
-bibtex:
+-   bibtex:
 
-@book{Comrie:1985, author = {Bernard Comrie}, year = {1985}, title =
-{tense}, location = {tense}, publisher = {Cambridge \[Cambridgeshire\];
-New York: Cambridge University Press}, }
+    @book{Comrie:1985,  
+    author = {Bernard Comrie},  
+    year = {1985},  
+    title = {tense},  
+    location = {tense},  
+    publisher = {Cambridge \[Cambridgeshire\]; New York: Cambridge
+    University Press}  
+    }
 
 Poulson, L. (2011). [Meta-modeling of Tense and Aspect in a
 Cross-linguistic Grammar Engineering
 Platform](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf). UW
 Working Papers in Linguistics, *28*.
 
-bibtex:
+-   bibtex:
 
-@article{Poulson:11, author = {Laurie Poulson}, year = {2011}, title =
-{Meta-modeling of Tense and Aspect in a Cross-linguistic Grammar
-Engineering Platform}, volume = {28} }
+    @article{Poulson:11,  
+    author = {Laurie Poulson},  
+    year = {2011},  
+    title = {Meta-modeling of Tense and Aspect in a Cross-linguistic
+    Grammar Engineering Platform},  
+    volume = {28}  
+    }
 
 Vendler, Z. (1957). Verbs and times. The Philosophical Review, *66*(2),
 143-160. (Reprinted in a revised version in Vendler, 1967).
 
-bibtex:
+-   bibtex:
 
-@book{Vendler:1957, author = {Zeno Vendler}, year = {1957}, title =
-{Verbs and times}, journal = {The Philosophical Review}, volume = {66},
-issue = {2}, (????? - or it goes together with volume?????) ???? not
-sure where to put the reprinted info ???? }
+    @book{Vendler:1957,  
+    author = {Zeno Vendler},  
+    year = {1957},  
+    title = {Verbs and times},  
+    journal = {The Philosophical Review},  
+    volume = {66},  
+    issue = :two:
