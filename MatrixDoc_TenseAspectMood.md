@@ -58,14 +58,15 @@ user-defined.
 
 In this section please define TENSE values and their subtypes (if
 applicable) for your language. You can either choose from TENSE values
-pre-defined for you by The Matrix Customization system or you can create
-your own Tense values.
+pre-defined for you by the Matrix Customization system or you can create
+your own TENSE values.
 
-If the pre-defined values provided below are sufficient to describe the
-Tense system in your language, please choose "Select among common
-hierarchy elements" option and select from the common possibilities of
-the tense values below as applicable to your language. For each option
-you select, please add a subtype if applicable:
+You are provided with the pre-defined TENSE values, which cover the most
+common tense hierarchies across the languages. If these pre-defined
+values provided below are sufficient to describe the Tense system in
+your language, please choose "Select among common hierarchy elements"
+option and select from the values below as applicable to your language.
+For each option you select, please add a subtype if applicable.
 
 -   1). **present**
 
@@ -79,60 +80,59 @@ you select, please add a subtype if applicable:
     5). **nonfuture** (note: If present and/or past are also selected
     they are assumed to be subtypes of nonfuture.)
 
-However, if the pre-defined tense values provided on above are not
-sufficient to describe the Tense hierarchy in your language, you can
-build your own Tense hierarchy by defining tense values and their
-supertypes as applicable to your language. In this case please choose
-"Build your own TENSE hierarchy" option. This option is especially
-useful for the languages with deeper tense hierarchies, such as
-Amerindian language Kiksht. Kiksht tense system is divided into non-past
-and past, with the past tense being subdivided into remote (further
-subdivided into early-remote and late-remote tenses), far (further
-subdivided into early-far and late-far tenses), middle, and near tenses
-(Comrie 1985). Clearly, languages like Kiksht with deep tense
-hierarchies require a user to build a more elaborate tense hierarchy
-than the one already provided by Matrix customization system. If your
-language also requires creating new values/supertypes in the tense
+If the pre-defined tense values provided above are not sufficient to
+describe the Tense hierarchy in your language, you can build your own
+Tense hierarchy. This option is especially useful for the languages with
+deeper tense hierarchies, such as Amerindian language Kiksht. Kiksht
+tense system is divided into non-past and past, with the past tense
+being subdivided into remote (further subdivided into early-remote and
+late-remote tenses), far (further subdivided into early-far and late-far
+tenses), middle, and near tenses (Comrie 1985). Clearly, languages like
+Kiksht with deep tense hierarchies require a user to build a more
+elaborate tense hierarchy than the one already provided by Matrix
+customization system. If your language requires a deeper tense
 hierarchy, please choose the option "Build your own TENSE hierarchy" on
-the bottom of TENSE section and enter all tenses and their supertypes
-existing in your language.
+the bottom of TENSE section and enter all tense types and their
+supertypes existing in your language.
 
 Regardless of which option you choose (pre-defined tense hierarchy vs.
 building your own tense hierarchy), the number of values that you can
-enter for Tense names and their subtypes in questionnaire is unlimited.
+enter for Tense types and their subtypes in questionnaire is unlimited.
 
 2\. **Aspect**
 
 In this section please define ASPECT values existing in your language.
 As with Tense, you can either choose from the aspect values pre-defined
-for you by The Matrix Customization system or you can create your own
+for you by the Matrix Customization system or you can create your own
 aspect hierarchy. This section is divided into two parts: **Viewpoint
 aspect** and **Situation aspect**.
 
--   (1). **Viewpoint Aspect**
+-   (1). **Viewpoint aspect**
 
     Viewpoint aspect (or 'grammatical aspect') describes the situation
-    from a particular viewpoint, dividing it into endpoints and stages.
-    It is usually marked by verbal inflection or by presence of
-    auxiliary with (possibly inflected) complement. The most common
-    viewpoint aspect values are Perfective (a view including two
-    endpoints) and Imperfective (a view not including endpoints). If
-    your language only has Perfective and Imperfective values, they are
-    covered by the option with pre-defined aspect values provided by
-    Matrix Customization system. In this case please select the "Create
-    a hierarchy consisting of just the values **perfective** and
-    **imperfective** as subtypes of aspect" option. If your language
-    uses other and/or additional aspect subcategories (for example,
-    post-inchoative, semi-perfective, etc.), you can build you own
-    aspect hierarchy by adding aspect names and their supertypes using
-    provided drop-down menu.
-
+    from a particular viewpoint, dividing it into endpoints and stages
+    (Smith 1991, 1997). It is usually marked by verbal inflection or by
+    presence of auxiliary with complement. The most common viewpoint
+    aspect values are **perfective** (a view including two endpoints)
+    and **imperfective** (a view not including endpoints). If your
+    language only has these two aspect values, they are covered by the
+    pre-defined option provided by Matrix Customization system. In this
+    case please select the "Create a hierarchy consisting of just the
+    values **perfective** and **imperfective** as subtypes of aspect"
+    option.  
+      
+    If your language uses other and/or additional aspect subcategories
+    (for example, *post-inchoative*, *semi-perfective*, etc.), you can
+    build you own aspect hierarchy by adding aspect names and their
+    supertypes using provided drop-down menu under "Add an aspect type"
+    option.  
+      
     If your language does not have a viewpoint aspect, please skip this
     section entirely and move to the next section **Situation
-    Aspect**.  
+    aspect**.  
       
 
-    (2). **Situation Aspect**
+    (2). **Situation aspect**
 
     Situation aspect (also referred to as 'lexical aspect,' 'inner
     aspect,' 'inherent aspect' or sometimes 'Aktionsart,' describes the
@@ -145,8 +145,10 @@ aspect** and **Situation aspect**.
     However, if situation aspect is compositionally derived (in the case
     when situation aspect depends on qualities of verbal arguments or
     sentential adjuncts, etc.), it is not yet implemented by Matrix
-    Customization system yet.
-
+    Customization system yet. For more information about this please
+    refer to [Upcoming Work](/MatrixDoc/TenseAspectMood#References)
+    section below.  
+      
     Unlike Tense and Viewpoint Aspect, there are no pre-defined values
     for Situation Aspect in Matrix Customization system. So, if
     situation aspect exists in your language, please build your own
@@ -352,6 +354,32 @@ Working Papers in Linguistics, *28*.
     title = {Meta-modeling of Tense and Aspect in a Cross-linguistic
     Grammar Engineering Platform},  
     volume = {28}  
+    }
+
+Smith, C. S. (1991). The parameter of aspect. Dordrecht; Boston: Kluwer
+Academic Publishers, 1st ed.
+
+-   bibtex:
+
+    @article{Smith:1991,  
+    author = {C. S. Smith},  
+    year = {1991},  
+    title = {The parameter of aspect},  
+    publisher = {Dordrecht; Boston: Kluwer Academic Publishers},  
+    edition = {first},  
+    }
+
+Smith, C. S. (1997). The parameter of aspect. Dordrecht; Boston: Kluwer,
+2nd ed.
+
+-   bibtex:
+
+    @article{Smith:1997,  
+    author = {C. S. Smith},  
+    year = {1997},  
+    title = {The parameter of aspect},  
+    publisher = {Dordrecht; Boston: Kluwer},  
+    edition = {second},  
     }
 
 Vendler, Z. (1957). Verbs and times. The Philosophical Review, *66*(2),
