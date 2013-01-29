@@ -67,10 +67,21 @@ questionnaire, you will need to add the name of the value and its
 supertype. Its supertype can be the root type that you defined above or
 any other value type that you decide to add.
 
-Below are just a few examples of the additional features that can be
-defined on [Other
+Some of the examples of features that can be added on this page include
+merged features, additional syntactic/semantic features, additional
+tense and aspect features, discussed in more detail in the
+[Motivation](/MatrixDoc/OtherFeatures#Motivation) section below.
+
+# Motivation
+
+The [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page:
+page was developed to allow user enough flexibility to cover the
+additional grammar phenomena, otherwise not covered in the
+questionnaire. The examples covered below are just a few examples of why
+the [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+can be very useful to a linguist user:
 
 -   **Merged features**
 
@@ -95,15 +106,43 @@ page:
     Another example of features that could be defined on this page is an
     addition of syntactic/semantic features to a type that has already
     been defined in the questionnaire, but needs an additional feature.
-    For example, if you have already defined syntactic features for
-    number in the
-    [Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
-    section of the questionnaire, but your language also requires a
-    semantic feature for number (see Kathol's example for more
-    information in the [Motivation](/MatrixDoc/OtherFeatures#Motivation)
-    section below), you can add this semantic feature on the [Other
+    A syntactic feature for number can be added on the [Other
     Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-    page.  
+    page, to supplement already existing semantic feature for number, in
+    order to model the agreement in French grammar. The need for adding
+    syntactic feature to an already existing semantic feature for number
+    is presented in Kathol's example (1) below, in which two kinds of
+    agreement are observed (described in greater detail in Section 5.2
+    in [Drellishak
+    2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)):  
+      
+
+    -   Vous êtes belle  
+        you are.pl beautiful.sg.fem  
+        ‘You are beautiful.’ \|fra\| (Kathol 1999:239)  
+          
+
+    Here a personal formal second person pronoun "vous" refers to a
+    single person (semantically), but takes a plural form
+    (syntactically). Therefore, there are two kinds of agreement in this
+    sentence:  
+      
+
+    -   (1). "Syntactic" agreement (agreement in form): *vous.Plural* +
+        *êtes.Plural*  
+        (2). "Semantic" agreement (agreement in meaning):
+        *vous.Singular* + *belle.Singular*  
+          
+
+    If the user defines the number values only on the
+    [Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+    page in the questionnaire, the number feature by default is assigned
+    to semantic INDEX, following Pollard and Sag (1994). However, the
+    [Other
+    Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+    page allows the user to add number features under syntactic HEAD as
+    well, thus covering more complex phenomena, such as above, i.e. the
+    agreement in form between French pronoun *vous* and verb *êtes*.  
       
 
     **Additional tense and aspect features**
@@ -125,53 +164,6 @@ page. The number of the features and their values that you can add to
 your grammar on [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 page is unlimited.
-
-# Motivation
-
-The [Other
-Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page was developed to allow user enough flexibility to cover the
-additional grammar phenomena, otherwise not covered in the
-questionnaire. The examples covered in the above
-[Options](/MatrixDoc/OtherFeatures#Options) section, i.e. the merged
-features, additional syntactic/semantic features for an already existing
-type, additional features for tense and aspect are just a few examples
-of why this section can be very useful to a linguist user.
-
-One of the examples of the implementation in the [Other
-Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-section, i.e. addition of syntactic feature to an already existing
-semantic feature, is described in more detail below. A syntactic feature
-for number is added on the [Other
-Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page, to supplement already existing semantic feature for number, in
-order to model the agreement in French grammar. The need for adding
-syntactic feature to an already existing semantic feature for number is
-presented in Kathol's example (1) below, in which two kinds of agreement
-are observed (described in greater detail in Section 5.2 in [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)):
-
--   Vous êtes belle  
-    you are.pl beautiful.sg.fem  
-    ‘You are beautiful.’ \|fra\| (Kathol 1999:239)
-
-Here a personal formal second person pronoun "vous" refers to a single
-person (semantically), but takes a plural form (syntactically).
-Therefore, there are two kinds of agreement in this sentence:
-
--   (1). "Syntactic" agreement (agreement in form): *vous.Plural* +
-    *êtes.Plural*  
-    (2). "Semantic" agreement (agreement in meaning): *vous.Singular* +
-    *belle.Singular*
-
-If the user defines the number values only on the
-[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
-page in the questionnaire, the number feature by default is assigned to
-semantic INDEX, following Pollard and Sag (1994). However, the [Other
-Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page allows the user to add number features under syntactic HEAD as
-well, thus covering more complex phenomena, such as above, i.e. the
-agreement in form between French pronoun *vous* and verb *êtes*.
 
 # Analyses
 
