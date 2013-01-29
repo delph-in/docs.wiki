@@ -40,19 +40,18 @@ MOOD, and FORM on this page will determine the values available on the
 and
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 pages. **Note** that feature values defined on the lexicon and
-morphology libraries may affect the hierarchy of TAM.
-Underspecifications in the lexicon or morphosyntax will automatically be
-integrated in the hierarchy of TAM: you do not need to define these
-explicitly on the [Tense, Aspect, and
+morphology libraries may affect the hierarchy of Tense, Aspect, and
+Mood. Underspecifications in the lexicon or morphosyntax will
+automatically be integrated in the hierarchy of Tense, Aspect, and Mood:
+you do not need to define these explicitly on the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page.
 
 ## Semantic Features
 
-This section deals with the **semantic** features of Tense, Aspect, and
-Mood. For both TENSE and ASPECT features, user can select among common
-values and/or define additional ones. MOOD values are purely
-user-defined.
+This section describes **semantic** features of Tense, Aspect, and Mood.
+For both TENSE and ASPECT features, user can select among common values
+and/or define additional ones. MOOD values are purely user-defined.
 
 1\. **Tense**
 
@@ -93,11 +92,9 @@ elaborate tense hierarchy than the one already provided by Matrix
 customization system. If your language requires a deeper tense
 hierarchy, please choose the option "Build your own TENSE hierarchy" on
 the bottom of TENSE section and enter all tense types and their
-supertypes existing in your language.
-
-Regardless of which option you choose (pre-defined tense hierarchy vs.
-building your own tense hierarchy), the number of values that you can
-enter for Tense types and their subtypes in questionnaire is unlimited.
+supertypes existing in your language. If you choose to build your own
+tense hierarchy, the number of values that you can enter for tense types
+and their subtypes is unlimited.
 
 2\. **Aspect**
 
@@ -143,12 +140,9 @@ aspect** and **Situation aspect**.
     meaning of the verb (its inherent lexical quality) or by presence of
     overt morphological markers, both of which are implemented in
     Grammar Matrix. However, if situation aspect is compositionally
-    derived, i.e. dependent on other elements, e.g. on qualities of
-    verbal arguments or sentential adjuncts, it is not not yet
-    implemented in the Matrix Customization system. For more information
-    about compositionally derived situation aspect please refer to
-    [Upcoming Work](/MatrixDoc/TenseAspectMood#Upcoming_Work) section
-    below.  
+    derived, i.e. dependent on other elements (e.g. on qualities of
+    verbal arguments or sentential adjuncts), it is not not yet
+    implemented in the Matrix Customization system.  
       
 
     Unlike sections with tense and viewpoint aspect, there are no
@@ -160,7 +154,12 @@ aspect** and **Situation aspect**.
       
 
     If situation aspect does not exist in your language, please skip
-    this section entirely and move to the next section **Mood**.
+    this section entirely and move to the next section **Mood**.  
+      
+
+    For more information about Grammar Matrix coverage of situation
+    aspect and its current limitations please refer to [Upcoming
+    Work](/MatrixDoc/TenseAspectMood#Upcoming_Work) section below.
 
 3\. **Mood**
 
@@ -246,9 +245,6 @@ Section 4.1 of [Poulson
 
 # Analyses
 
-The Tense, Aspect and Mood library is partially described in [Poulson
-2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
-
 When you define tense, aspect, and mood hierarchies, your starter
 grammar will include the features \[TENSE tense\], \[ASPECT aspect\],
 \[SITUATION situation\], and \[MOOD mood\], with values based on the
@@ -261,7 +257,7 @@ snippets of code related to Tense, Aspect, and Mood (TAM) in matrix.tdl
 and in the your\_language\_name.tdl files (given no additional
 information comes from the lexicon and morphology libraries).
 
-In matrix.tdl:
+Code from matrix.tdl file:
 
     tense := sort.
     aspect := sort.
@@ -272,18 +268,21 @@ In matrix.tdl:
         ASPECT aspect,
         MOOD mood ]. 
 
-In your\_language\_name.tdl file (if your language contains only
-*perfective* and *imperfective* viewpoint aspects, covered by
-pre-defined option in Matrix Customization system):
+Below is an example of what the relevant code would look like in
+your\_language\_name.tdl file, if you were working on a language that
+contains only *perfective* and *imperfective* viewpoint aspects, covered
+by pre-defined option in Matrix Customization system:
 
     perfective := aspect.
     imperfective := aspect.
 
-In your\_language\_name.tdl file (if your language has a deeper
-hierarchy system, with the *imperfective* aspect further subdivided into
-*habitual* and *continuous* aspects, with *continuous* aspect further
-subdivided into *nonprogressive* and *progressive* aspects, in which
-case you would have to build your own viewpoint aspect hierarchy):
+Below is an example of what the relevant code would look like in
+your\_language\_name.tdl file, if you were working on a language that
+has a deeper hierarchy system, with the *imperfective* aspect further
+subdivided into *habitual* and *continuous* aspects, with *continuous*
+aspect further subdivided into *nonprogressive* and *progressive*
+aspects, in which case you would have to build your own viewpoint aspect
+hierarchy:
 
     perfective := aspect.
     imperfective := aspect.
@@ -402,4 +401,5 @@ Vendler, Z. (1957). Verbs and times. The Philosophical Review, *66*(2),
     title = {Verbs and times},  
     journal = {The Philosophical Review},  
     volume = {66},  
-    issue = :two:
+    issue = { 2 }  
+    }
