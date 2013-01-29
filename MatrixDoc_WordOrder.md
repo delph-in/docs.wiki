@@ -13,10 +13,17 @@ of the Grammar Matrix Customization System (Bender et al., 2002; Bender
 and Flickinger, 2005; Bender et al., 2010). General instructions on
 using the questionnaire can be found [here](MatrixDocTop).
 
+# Citing the Word Order Library
+
+The standard reference for the Word Order Library and its
+implementations is Fokkens (2010). The full reference can be found
+[here](/MatrixDoc/WordOrder#References).
+
 # Word Order Options
 
-This section provides basic guidelines to help users fill out the word
-order library of the customization system.
+This section provides basic guidelines to help users fill out the [Word
+Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
+page of the customization system.
 
 ## Pattern of basic main clause word order
 
@@ -49,7 +56,7 @@ grammars with this word order. The choice of complement determines what
 may occur in the first position, before the conjugated verb, VPs or Vs.
 Sentential complements are not possible for this word order. We are
 aware that the current possibilities are too restrictive, future plans
-will be addressed below.
+will be addressed [below](/MatrixDoc/WordOrder#Upcoming_Work).
 
 ## Auxiliary-verb order
 
@@ -90,10 +97,10 @@ free order without introducing spurious ambiguity. Complete free word
 order is therefore (at present) only allowed when the language allows
 only one auxiliary to occur per clause. Else, the grammar obliges
 auxiliaries to be immediately adjacent to their complement, i.e. the
-verbal forms are placed in a verbal cluster. We are not aware languages
-allowing multiple auxiliaries per clause that do not form a verbal
-cluster, but we know that the current possibilities do not cover all
-languages: Bulgarian clauses may contain two verbal clusters, our
+verbal forms are placed in a verbal cluster. We are not aware of
+languages allowing multiple auxiliaries per clause that do not form a
+verbal cluster, but we know that the current possibilities do not cover
+all languages: Bulgarian clauses may contain two verbal clusters, our
 grammars only allow for one.
 
 # Word order analyses
@@ -109,8 +116,8 @@ Word order properties are mainly handled by the phrasal types that
 combine words and phrases into larger constituents. Subcategorizarion
 properties, semantics and the sharing of properties between the phrase
 and its head-daughter are all defined in matrix.tdl types. The
-head-complement-phrase, head-subject-phrase and head- specifier-phrase
-in an individual grammar inherit these properties from matrix.tdl. Each
+head-complement-phrase, head-subject-phrase and head-specifier-phrase in
+an individual grammar inherit these properties from matrix.tdl. Each
 headed phrase in the starter grammar additionally inherits from
 head-final or head-initial, matrix.tdl types that define whether the
 head daughter follows or, respectively, precedes the non-head daughter.
@@ -141,11 +148,11 @@ the verb and its subject.
 This approach no longer works when accommodating auxiliary structures
 for languages where the auxiliary takes a VP-complement. In that case,
 the position of the subject is guaranteed by the requirement that the
-head- daughter may not have combined with any other elements before
+head-daughter may not have combined with any other elements before
 picking up their subject. This behavior is achieved by the features
-LIGHT and HC-LIGHT. Head- subject phrases must have a daughter that has
-a (local) value of \[LIGHT +\]. The value of LIGHT in a phrase is always
-identical to the HC-LIGHT value of its head- daughter. Verbs in VSO and
+LIGHT and HC-LIGHT. Head-subject phrases must have a daughter that has a
+(local) value of \[LIGHT +\]. The value of LIGHT in a phrase is always
+identical to the HC-LIGHT value of its head-daughter. Verbs in VSO and
 OSV languages have the property \[HC-LIGHT −\] as part of their category
 information. When they become head of a phrase, this phrase will be
 \[LIGHT −\], preventing the newly formed phrase to become head of a
@@ -155,7 +162,7 @@ head-subject-phrase.
 ### Verb-initial and verb-final word order
 
 Verb-initial or verb-final word order is achieved by creating
-head-initial or head- final phrases, respectively, for both
+head-initial or head-final phrases, respectively, for both
 head-subject-phrases and head-complement-phrases without any of the
 additional constraints explained above.
 
@@ -180,9 +187,9 @@ the grammar matrix with a similar purpose in mind to deal with flexible
 word order of modifiers.
 
 For both head-initial and head-final phrases, a subtype is introduced,
-called head- initial-head-nexus and head-final-head-nexus, respectively.
-The head-initial-head- nexus phrases introduce the constraint \[ATTACH
-notmod-or-lmod\] on their head- daughter’s synsem, and the feature-value
+called head-initial-head-nexus and head-final-head-nexus, respectively.
+The head-initial-head-nexus phrases introduce the constraint \[ATTACH
+notmod-or-lmod\] on their head-daughter’s synsem, and the feature-value
 pair \[ATTACH lmod\] on their own synsem. The value notmod-or-lmod
 unifies with lmod, so head-initial-head-nexus phrases can apply
 sequentially until all arguments right of the head are found.
@@ -190,7 +197,7 @@ sequentially until all arguments right of the head are found.
 The head-final-head-nexus phrase applies no constraints to the
 ATTACH-feature of its head-daughter, allowing it to apply any time. The
 phrase itself is \[ATTACH rmod\]. The value rmod does not unify with
-notmod-or-lmod preventing head- initial-head-nexus phrases from applying
+notmod-or-lmod preventing head-initial-head-nexus phrases from applying
 after a head-final-head-nexus phrase has applied.
 
 All head-final phrases inherit from head-final-head-nexus, and all
@@ -224,7 +231,7 @@ once, placing the head of the sentence in second position.
 ## Auxiliary Word Order - VP-complements
 
 Auxiliaries are combined with their complement using the
-basic-head-complement- phrase that (among others) also combines verbs
+basic-head-complement-phrase that (among others) also combines verbs
 with their object. Your language.tdl file contains a general type
 representing auxiliaries which specifies that their verbal complement
 must have an empty complement list (\[VAL.COMPS &lt;
@@ -235,9 +242,9 @@ must have an empty complement list (\[VAL.COMPS &lt;
 When auxiliary-complement order and verb-object order are harmonic (i.e.
 identical), the grammar does not contain any additions to word order
 rules or constraints to ensure its correct behavior. Disharmonic order
-is implemented as fol- lows. First, the grammar will contain two
+is implemented as follows. First, the grammar will contain two
 head-complement-phrases: one that has head-final and one with
-head-initial word order. The rule that represents auxiliary- complement
+head-initial word order. The rule that represents auxiliary-complement
 order is restricted to apply to head-daughters with a head feature value
 \[HEAD verb & \[ AUX + \]\] only. The head-complement-rule that is used
 to combine the main verb with its object will bear the constraint \[AUX
@@ -248,19 +255,19 @@ to combine the main verb with its object will bear the constraint \[AUX
 For VSO, it is predicted that auxiliaries following a vp-comp do not
 occur, the same holds for vp-comp-preceding auxiliaries in
 OSV-languages. VSO and OSV word order is implemented using the
-constraint \[VAL.SUBJ &lt; &gt;\] on the head- daughter of the
+constraint \[VAL.SUBJ &lt; &gt;\] on the head-daughter of the
 head-complement-phrase, preventing the rule from applying when the head
 is still looking for a subject. An auxiliary taking VP-complements must
 combine with its complement before picking up its subject, which is not
 compatible with this standard analysis. The current implementation for
 VSO and OSV languages with auxiliaries taking VP-complements removes the
-\[VAL.SUBJ &lt; &gt;\] constraint from the head-complement- phrase, and
+\[VAL.SUBJ &lt; &gt;\] constraint from the head-complement-phrase, and
 restrains the head-subject-phrase instead. All verbs get a \[LIGHT +\]
 and a \[HC-LIGHT −\] feature-value pair. Head-complement-phrases obtain
 their LIGHT value from the HC-LIGHT feature of their head-daughter (a
 standard constraint specified in matrix.tdl). Verb phrases are thus
-\[LIGHT +\] until the head- complement-rule has applied to them, after
-which they are \[LIGHT −\]. The head- subject-phrase can only have a
+\[LIGHT +\] until the head-complement-rule has applied to them, after
+which they are \[LIGHT −\]. The head-subject-phrase can only have a
 head-daughter which is \[LIGHT +\], ensuring that the
 head-subject-phrase only applies to heads that have not combined with a
 complement yet.
@@ -285,14 +292,14 @@ phrase identical to that of the non-head-daughter. This way, it can keep
 track whether a specific complement (being \[VC +\]) has already been
 taken up in the phrase. Main verbs are \[VC +\], auxiliaries are \[VC
 −\]. By stating that the head-daughter of head-complement- and
-head-subject-phrases must be \[VC +\], auxiliaries can only become the
+head-subject- phrases must be \[VC +\], auxiliaries can only become the
 head of such phrases if they have combined with a main verb, or an
 auxiliary that has done so (or with an auxiliary combined with an
 auxiliary combined with main verb, etc.). If the auxiliary complement
-order is not harmonic (i.e. verb-initial with fol- lowing auxiliaries,
-or verb-final with preceding auxiliaries), the head-complement- phrase
+order is not harmonic (i.e. verb-initial with following auxiliaries, or
+verb-final with preceding auxiliaries), the head-complement-phrase
 combining the verb with its object is restricted to be \[AUX −\]. The
-head- complement-phrase that allows auxiliaries to combine (in opposite
+head-complement-phrase that allows auxiliaries to combine (in opposite
 direction as usual) has the additional constraint that the subject list
 is not empty (\[VAL.SUBJ &lt; \[ \] &gt;\]), excluding structures where
 the subject stands between the verbs. This implementation is provided
@@ -303,7 +310,7 @@ that there are languages that show this behavior.
 
 No additional rules are needed to parse auxiliary-complement structures
 in free word order languages, if the auxiliary takes a VP complement.
-The head-complement- phrase representing the disallowed
+The head-complement-phrase representing the disallowed
 auxiliary-complement word order4 bears the constraint \[AUX −\],
 preventing auxiliaries from becoming head of such phrases.
 
@@ -317,7 +324,7 @@ implementations).
 ## Auxiliary Word Order - V-complements
 
 Auxiliaries are combined with their complement using the
-basic-head-complement- phrase that (among others) also combines verbs
+basic-head-complement-phrase that (among others) also combines verbs
 with their object. Your language.tdl file contains a general type
 representing auxiliaries which specifies that their verbal complement
 must be \[LIGHT +\] (\[ VAL.COMPS &lt; \[LOCAL.LIGHT +\] &gt;\]). Main
@@ -338,7 +345,7 @@ grammar.
 
 If the auxiliary-complement order is harmonic to the verb-object order
 (i.e. they are both head-final or both head-initial), the category of
-auxiliaries bears the feature- value pair \[HC-LIGHT −\], just like main
+auxiliaries bears the feature-value pair \[HC-LIGHT −\], just like main
 verbs. Auxiliaries can only combine with complements (whether they are
 main verbs or auxiliaries themselves) that have not combined with an
 argument themselves. This restriction prevents spurious ambiguity from
@@ -350,9 +357,9 @@ matrix.tdl to accommodate structures with disharmonic auxiliary
 word-order and will be explained briefly below.
 
 The basic-marker-comp-phrase functions in the exact same manner as
-basic- head-comp-phrase, except that the phrase does not share the value
+basic-head-comp-phrase, except that the phrase does not share the value
 of the feature HEAD from its marker-daughter (equivalent to the
-head-daughter in a head- complement-phrase). Matrix.tdl also contains a
+head-daughter in a head-complement-phrase). Matrix.tdl also contains a
 marker-initial-phrase and a marker-final-phrase, modeled after
 head-initial and head-final to take care of the word order of the
 marker-daughter and non-marker-daughter. In the case of disharmonic word
@@ -364,21 +371,21 @@ solution is to introduce two head-complement-rules with different word
 order, one restricted to head-daughters whose head is \[AUX −\], and one
 restricted to \[AUX +\] head-daughters. However, when the auxiliary
 takes V-complements, it raises the main verb’s complements. It will head
-phrases that must combine with non-verbal complements using a head-
-complement rule requiring \[AUX −\] head-daughters. For this reason, we
-use an auxiliary-rule that does not share all head-features with its
-head-daughter.
+phrases that must combine with non-verbal complements using a
+head-complement rule requiring \[AUX −\] head-daughters. For this
+reason, we use an auxiliary-rule that does not share all head-features
+with its head-daughter.
 
 The aux-comp-phrase states that its marker-daughter’s head bears the
-feature- value pair \[AUX +\], and that the non-marker-daughter must be
-a verb (\[HEAD verb\]). Since the head-value of the marker-daughter is
-not shared with the phrase, the value of the AUX remains underspecified.
-The phrase does receive the value from the FORM-feature from its
+feature-value pair \[AUX +\], and that the non-marker-daughter must be a
+verb (\[HEAD verb\]). Since the head-value of the marker-daughter is not
+shared with the phrase, the value of the AUX remains underspecified. The
+phrase does receive the value from the FORM-feature from its
 marker-daughter. Auxiliaries can combine with their verbal complement
-using the aux-comp-phrase. Because they have an un- derspecified
-AUX-value, the newly created phrase may become head of a head-
-complement-phrase which is restricted to head-daughters that are \[AUX
-−\].
+using the aux-comp-phrase. Because they have an underspecified
+AUX-value, the newly created phrase may become head of a
+head-complement-phrase which is restricted to head-daughters that are
+\[AUX −\].
 
 The aux-comp-phrase is always combined with the verbal cluster analysis,
 which 10 makes sure that auxiliaries combine with verbal complements
@@ -386,7 +393,7 @@ before becoming a complement themselves. In this case, it is used to
 prevent spurious ambiguity. The feature \[VC luk\] is introduced to
 synsem. Lexical rules simply pass the value of VC up. The analysis adds
 a constraint to the head-complement-phrase which makes the value of the
-VC feature of a phrase identical to that of the non-head- daughter. This
+VC feature of a phrase identical to that of the non-head-daughter. This
 way, it can keep track whether a specific complement (being \[VC +\])
 has already been taken up in the phrase. Main verbs are \[VC +\],
 auxiliaries are \[VC −\]. By stating that the head-daughter of
@@ -404,11 +411,11 @@ as explained in Section 3.2.2. For VSO and OSV word order, the
 customization system provides an analysis that creates verbal clusters.
 This anaysis introduces the feature \[VC luk\] to synsem. Lexical rules
 simply pass the value of VC up. The analysis adds a constraint to the
-head- complement-phrase which makes the value of the VC feature of a
+head-complement-phrase which makes the value of the VC feature of a
 phrase identical to that of the non-head-daughter. This way, it can keep
 track whether a specific complement (being \[VC +\]) has already been
 taken up in the phrase. Main verbs are \[VC +\], auxiliaries are \[VC
-−\]. By stating that the head-daughter of head-complement- phrases and
+−\]. By stating that the head-daughter of head-complement-phrases and
 head-subject-phrases must be \[VC +\], auxiliaries can only become the
 head of such phrases if they have combined with a main verb, or if their
 complement is an auxiliary that has done so (or if their complement is
@@ -422,9 +429,9 @@ contains to account for auxiliary word order. When the auxiliary follows
 its complement in VSO, or precedes it in OSV, the grammar uses a special
 aux-comp-phrase that inherits from marker-comp-phrase. The
 basic-marker-comp-phrase functions in the exact same manner as
-basic-head- comp-phrase, except that the phrase does not share the value
+basic-head-comp-phrase, except that the phrase does not share the value
 of the feature HEAD from its marker-daughter (equivalent to the
-head-daughter in a head-complement- phrase). Matrix.tdl also contains a
+head-daughter in a head-complement-phrase). Matrix.tdl also contains a
 marker-initial-phrase and a marker-final-phrase, modeled after
 head-initial and head-final to take care of the word order of the
 marker-daughter and non-marker-daughter. In the case of disharmonic word
@@ -432,7 +439,7 @@ order between auxiliary-complement and verb-object structure, it is used
 because, normally, both verbal and non-verbal complements are combined
 with their head using the basic-head-complement-rule. When auxiliaries
 have different word order constraints from main-verbs, the usual
-solution is to introduce two head-complement- rules with different word
+solution is to introduce two head-complement-rules with different word
 order, one restricted to head-daughters whose head is \[AUX −\], and one
 restricted to \[AUX +\] head-daughters. However, when the auxiliary
 takes V-complements, it raises the main verb’s complements. It will head
@@ -448,10 +455,10 @@ shared with the phrase, the value of the AUX remains underspecified. The
 phrase does receive the value from the FORM-feature from its
 marker-daughter. Auxiliaries can combine with their verbal complement
 using the aux-comp-phrase. Because they have an underspecified
-AUX-value, the newly created phrase may become head of a head-
-complement-phrase which is restricted to head-daughters that are \[AUX
-−\]. The verbal cluster analysis described above is used to prevent
-spurious ambiguity.
+AUX-value, the newly created phrase may become head of a
+head-complement-phrase which is restricted to head-daughters that are
+\[AUX −\]. The verbal cluster analysis described above is used to
+prevent spurious ambiguity.
 
 ### Verb-initial and verb-final word order
 
@@ -464,14 +471,14 @@ feature of a phrase identical to that of the non-head-daughter. This
 way, it can keep track whether a specific complement (being \[VC +\])
 has already been taken up in the phrase. Main verbs are \[VC +\],
 auxiliaries are \[VC −\]. By stating that the head-daughter of
-head-complement-phrases and head-subject- phrases must be \[VC +\],
+head-complement-phrases and head-subject-phrases must be \[VC +\],
 auxiliaries can only become the head of such phrases if they have
 combined with a main verb, or if their complement is an auxiliary that
 has done so (or if their complement is an auxiliary combined with an
 auxiliary combined with a main verb, etc.). The use of the VC-feature
 both reduces spurious ambiguity and prevents subjects from being placed
 in the verbal group. When the auxiliary-complement order is harmonic
-(i.e. head-initial for verb- initial languages, or head-final for
+(i.e. head-initial for verb-initial languages, or head-final for
 verb-final languages), no other additions regarding word order are made
 to accommodate auxiliaries in the grammar.
 
@@ -493,28 +500,28 @@ solution is to introduce two head-complement-rules with different word
 order, one restricted to head-daughters whose head is \[AUX −\], and one
 restricted to \[AUX +\] head-daughters. However, when the auxiliary
 takes V-complements, it raises the main verb’s complements. It will head
-phrases that must combine with non-verbal complements using a head-
-complement rule requiring \[AUX −\] head-daughters. For this reason, we
-use an auxiliary-rule that does not share all head-features with its
-head-daughter.
+phrases that must combine with non-verbal complements using a
+head-complement rule requiring \[AUX −\] head-daughters. For this
+reason, we use an auxiliary-rule that does not share all head-features
+with its head-daughter.
 
 The aux-comp-phrase states that its marker-daughter’s head bears the
-feature- value pair \[AUX +\], and that the non-marker-daughter must be
-a verb (\[HEAD verb\]). Since the head-value of the marker-daughter is
-not shared with the phrase, the value of the AUX remains underspecified.
-The phrase does receive the value from the FORM-feature from its
+feature-value pair \[AUX +\], and that the non-marker-daughter must be a
+verb (\[HEAD verb\]). Since the head-value of the marker-daughter is not
+shared with the phrase, the value of the AUX remains underspecified. The
+phrase does receive the value from the FORM-feature from its
 marker-daughter. Auxiliaries can combine with their verbal complement
 using the aux-comp-phrase. Because they have an underspecified
-AUX-value, the newly created phrase may become head of a head-
-complement-phrase which is restricted to head-daughters that are \[AUX
-−\].
+AUX-value, the newly created phrase may become head of a
+head-complement-phrase which is restricted to head-daughters that are
+\[AUX −\].
 
 ### Free word order
 
 For free word order languages where auxiliaries take v-complements,
 there are two options: either the auxiliary forms a verbal cluster with
 its complements, or there is maximally one auxiliary present in the
-clause. When at most one auxil- iary can occur in the clause, the
+clause. When at most one auxiliary can occur in the clause, the
 constraint \[AUX −\] is added to the head of the auxiliaries complement,
 making sure that an auxiliary can only combine with main verbs
 (\[VAL.COMPS &lt; \[LOCAL.CAT.HEAD.AUX −\] &gt; \] on a generic type for
@@ -537,36 +544,36 @@ etc.).
 
 Auxiliaries combine with their complement using a special
 aux-comp-phrase, inheriting from the basic-marker-comp-phrase defined in
-matrix.tdl. The basic- marker-comp-phrase functions in the exact same
+matrix.tdl. The basic-marker-comp-phrase functions in the exact same
 manner as basic-head-comp-phrase, except that the phrase does not share
-the value of the feature HEAD from its marker- daughter (equivalent to
+the value of the feature HEAD from its marker-daughter (equivalent to
 the head-daughter in a head-complement-phrase). Matrix.tdl also contains
 a marker-initial-phrase and a marker-final-phrase, modeled after
 head-initial and head-final to take care of the word order of the
 marker-daughter and non-marker-daughter. In the case of disharmonic word
-order between auxiliary- complement and verb-object structure, it is
-used because, normally, both verbal and non-verbal complements are
-combined with their head using the basic-head- complement-rule. When
-auxiliaries have different word order constraints from main-verbs, the
-usual solution is to introduce two head-complement-rules with different
-word order, one restricted to head-daughters whose head is \[AUX −\],
-and one restricted to \[AUX +\] head-daughters. However, when the
-auxiliary takes V- complements, it raises the main verb’s complements.
-It will head phrases that must combine with non-verbal complements using
-a head-complement rule requiring \[AUX −\] head-daughters. For this
+order between auxiliary-complement and verb-object structure, it is used
+because, normally, both verbal and non-verbal complements are combined
+with their head using the basic-head-complement-rule. When auxiliaries
+have different word order constraints from main-verbs, the usual
+solution is to introduce two head-complement-rules with different word
+order, one restricted to head-daughters whose head is \[AUX −\], and one
+restricted to \[AUX +\] head-daughters. However, when the auxiliary
+takes V-complements, it raises the main verb’s complements. It will head
+phrases that must combine with non-verbal complements using a
+head-complement rule requiring \[AUX −\] head-daughters. For this
 reason, we use an auxiliary-rule that does not share all head-features
 with its head-daughter.
 
 The aux-comp-phrase states that its marker-daughter’s head bears the
-feature- value pair \[AUX +\], and that the non-marker-daughter must be
-a verb (\[HEAD verb\]). Since the head-value of the marker-daughter is
-not shared with the phrase, the value of the AUX remains underspecified.
-The phrase does receive the value from the FORM-feature from its
+feature-value pair \[AUX +\], and that the non-marker-daughter must be a
+verb (\[HEAD verb\]). Since the head-value of the marker-daughter is not
+shared with the phrase, the value of the AUX remains underspecified. The
+phrase does receive the value from the FORM-feature from its
 marker-daughter. Auxiliaries can combine with their verbal complement
 using the aux-comp-phrase. Because they have an underspecified
-AUX-value, the newly created phrase may become head of a head-
-complement-phrase which is restricted to head-daughters that are \[AUX
-−\].
+AUX-value, the newly created phrase may become head of a
+head-complement-phrase which is restricted to head-daughters that are
+\[AUX −\].
 
 ### Verb second word order
 
@@ -598,7 +605,7 @@ The current version of the customization system supports verb-second
 languages and auxiliary structures as found in Australian indigenous
 languages. The behavior found in Germanic verb second languages is not
 covered at present. On the one hand, the system forces users to choose
-between V-complements and VP- complements which excludes partial
+between V-complements and VP-complements which excludes partial
 VP-fronting phenomena as found in German, Dutch and Swedish (Nerbonne,
 1994; Holmberg, 1999). On the other hand, the system overgenerates for
 these languages, because verbal complements can be placed in any
@@ -606,10 +613,10 @@ position of the right-hand side of the conjugated verb. Implementations
 of grammars that treat German, Dutch and Danish word order in the main
 clause correctly have been made, but several aspects of the analysis are
 currently under examination to provide the optimal solution. First, the
-verb- second implementation provided by the customization system differs
+verb-second implementation provided by the customization system differs
 from standard assumptions on Germanic verb-second word order in HPSG. I
 plan to make alternative implementations with both the standard
-(filler-gap) analysis and the cur- rent (MC-feature) analysis for
+(filler-gap) analysis and the current (MC-feature) analysis for
 verb-secondness. If both can be integrated in to the system correctly,
 the web-interface will allow the user to make their decision as to which
 analysis the grammar should contain. Second, Bender (2010) has shown
@@ -637,7 +644,7 @@ word order for auxiliaries:
     auxiliary (with options “before”, “after” or “either” for each
     auxiliary)
 3.  The word order may depend on the morphology of the auxiliary
-4.  A combination of conditions 2. and 3.
+4.  A combination of conditions 2 and 3.
 5.  An auxiliary may have clitic-like properties
 
 The first two conditions are scheduled to be included in the
