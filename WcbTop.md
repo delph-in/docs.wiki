@@ -18,6 +18,9 @@ Make sure that the following prerequisites are installed:
 
 -   srilm - <http://www.speech.sri.com/projects/srilm/>
 
+The environment variable PYTHONIOENCODING should be set to utf-8 (for
+instance by running export PYTHONIOENCODING=utf-8)
+
 If the command python -c 'from mwlib.cdb import cdbwiki' does not give
 any error message and your shell is able to find tokenizer and ngram you
 should be in good shape.
