@@ -37,7 +37,9 @@ not be considered official in any way at all.
 Discussion topics:
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
-    normalize here
+    normalize here?
+-   How has the SEM-I been used in the past? How might it be used in the
+    future?
 
 And more light-heartedly:
 
