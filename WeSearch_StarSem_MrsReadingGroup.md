@@ -53,11 +53,10 @@ see when we do the scope resolution.
 \[ Discussion of all the scopes we get because we're so generous with
 quantifiers, leading to the observation that the UTool developers made a
 system to cook down the large set of fully resolved scopes to the
-smaller set of truth-conditionally ones. See ACL papers
-\[<http://www.aclweb.org/anthology/P/P06/P06-1052.pdf%7CKoller> and
-Thater 2006\] and
-\[<http://www.aclweb.org/anthology/P/P08/P08-1026.pdf%7CKoller>, Regneri
-and Thater 2008\]. \]
+smaller set of truth-conditionally ones. See ACL papers [Koller and
+Thater 2006](http://www.aclweb.org/anthology/P/P06/P06-1052.pdf) and
+[Koller, Regneri and Thater
+2008](http://www.aclweb.org/anthology/P/P08/P08-1026.pdf). \]
 
 JTL: There are also syntactic restrictions that are not reflected here.
 E.g., quantifiers of each part of the compound should stay together.
