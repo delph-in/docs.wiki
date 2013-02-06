@@ -22,7 +22,9 @@ Paths to other files:
 | preprocessor              | path to a .rpp file defining the REPP                                          |
 | preprocessor-modules      | list of *unquoted* paths to REPP modules to enable                             |
 | maxent-model              | path to a .mem file for ranking                                                |
-| variable-property-mapping | path to the VPM definition                                                     |
+| variable-property-mapping | path to the VPM definition for parsing/generating                              |
+| input-vpm                 | path to the input VPM definition, when 'transfer' is set to 'enabled'          |
+| output-vpm                | path to the output VPM definition, when 'transfer' is set to 'enabled'         |
 | parse-node-labels         | path to a TDL file defining parse node labels (unused)                         |
 | generation-ignore-signs   | path to a file listing rule and lexeme names to disable for generation         |
 | generation-ignore-lexemes | path to a file listing more lexeme names to disable for generation             |
