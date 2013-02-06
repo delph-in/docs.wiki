@@ -14,7 +14,7 @@ two-part rule which we think might cover a large number of cases.
 Part 2 is not relevant for adverbial negation. It may possibly be more
 simply stated as "Nothing but quantifiers may scope between the negation
 cue and the verb which the associated NP is an argument of." Test case:
-**Kim probably saw no apples.**
+*Kim probably saw no apples.*
 
 ### More detailed notes
 
