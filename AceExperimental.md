@@ -54,6 +54,20 @@ will not work.
     property that enables nonlinear processing through a set of rules
     (e.g. skipping a section if a condition is met, or looping).
 
+-   ICONS -- "individual constraints": this is an additional top-level
+    property on MRS structures, analogous to the existing HCONS list.
+    ACE is agnostic as to the types of the constraints, but structurally
+    they look like &lt; x17 some-constraint x4 &gt;. Possible uses
+    include recording information structure and binding constraints that
+    the syntax makes available but MRS did not previously provide a
+    convenient place to store. You will need to configure
+    enable-icons := yes. in all relevant grammars (i.e. source and
+    target language, and transfer grammar in an MT setup). In
+    generation, ICONS adds an additional layer to the semantic
+    compatibility test: every ICONS in the input MRS must be realized by
+    the output, possibly with a more specific type. Extra ICONS elements
+    on the generator output do not cause the test to fail.
+
 There may not be enough information on this page to successfully try out
 some of these features. Contact [WoodleyPackard](/WoodleyPackard) if you
 want to deploy something and need help.
