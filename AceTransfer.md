@@ -40,9 +40,9 @@ It is legal to write constraints on the OUTPUT section of a rule which
 are not unifiable with parts of the rest of the rule with which they are
 reentrant, e.g.:
 
-{{{my\_rule := some\_type & \[ INPUT.RELS &lt; \[ dog\_rel & \[ ARG0 \#x
-& x & \[ NUM pl \] \] &gt;, OUTPUT.RELS &lt; \[ chien\_rel & \[ ARG0 \#x
-& x & \[ NUM sg \] \] &gt; \].}}}
+    my_rule1 := some_type & [
+    INPUT.RELS < [ PRED "dog_rel", ARG0 #x & x & [ NUM pl ] ] >,
+    OUTPUT.RELS < [ PRED "chien_rel", ARG0 #x & x & [ NUM sg ] ] > ].
 
 (Note that specifications like these that are ununifiable in the TFS
 sense are disallowed in rule types (TDL files) -- they must be written
@@ -80,3 +80,26 @@ more finicky experience for the user, e.g. reentrancies on variable
 properties don't happen to have been coded, and reentrancies on full EPs
 is implemented with a special keyword +copy+ instead of with the
 expected TFS-like syntax.
+
+# The +copy+ Keyword
+
+In MTR files, it is common to find rules that look like this:
+
+    my_rule2 := some_type & [
+    INPUT.RELS < [ PRED "dog_rel", ARG0.NUM pl ] >,
+    OUTPUT.RELS < +copy+ & [ PRED "chien_rel", ARG0.NUM sg ] > ].
+
+This has basically the same semantics as my\_rule1 above, with the
+exception that any additional roles are treated as reentrant as well. In
+ACE, the +copy+ keyword is treated as a syntactic variation, so the
+above is identical to the following (which I believe the LKB would not
+process):
+
+    my_rule3 := some_type & [
+    INPUT.RELS < #p1 & [ PRED "dog_rel", ARG0.NUM pl ] >,
+    OUTPUT.RELS < #p1 & [ PRED "chien_rel", ARG0.NUM sg ] > ].
+
+# Disclaimer
+
+The above examples are not meant to represent any real phenomenon in
+English-French translation.
