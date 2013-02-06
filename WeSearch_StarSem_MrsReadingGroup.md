@@ -1,8 +1,32 @@
-Notes from the LTG MRS Reading Group meeting 5-feb-2013
+## Notes from the LTG MRS Reading Group meeting 5-feb-2013
+
+### Summary
+
+We were somewhat surprised to reach the conclusion that the scoped MRSs
+might be the best starting point if we want to use MRS information to
+approach the \*SEM shared task data. In particular, we developed a
+two-part rule which we think might cover a large number of cases.
+
+    1. Assuming the negation cue has been identified, pick the fully resolved MRS in which that cue has the highest available scope, except:
+
+    2. When the negation cue is NP negation, do not choose any scope in which the negation cue scopes higher than verbs which outscope the finite verb that the negated NP is an argument of.
+
+Part 2 is not relevant for adverbial negation. It may possibly be more
+simply stated as "Nothing but quantifiers may scope between the negation
+cue and the verb which the associated NP is an argument of." Test case:
+**Kim probably saw no apples.**
+
+### More detailed notes
 
 Looking at examples from the \*SEM shared task corpus, starting with:
 
     {Have} <no> {hesitation in lighting one}.
+
+oe: Introduces the task, reminds us that if we do want to pursue an
+MRS-based approach, we should review the U Groningen system in [Basile
+et al 2012](http://www.aclweb.org/anthology/S/S12/S12-1040.pdf), which
+was the only semantics-based participant system in the original shared
+task.
 
 MRS gives N' as in scope of quantifier (h12 qeq h13) --- actually only
 hesitation and in MRS underspecified scope of no relative to have
