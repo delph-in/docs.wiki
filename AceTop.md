@@ -16,5 +16,8 @@ following pages:
 -   [AceWishlist](AceWishlist) hosts a brainstorm list of features or
     bugfixes that someone wants ACE to incorporate.
 
+-   [AceExperimental](AceExperimental) describes some emerging (perhaps
+    unstable) features
+
 -   The [ACE website](http://sweaglesw.org/linguistics/ace/) hosts more
     information and the downloadables.
