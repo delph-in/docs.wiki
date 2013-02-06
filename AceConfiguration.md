@@ -15,24 +15,26 @@ relative to the configuration file's location.
 
 Paths to other files:
 
-|                           |                                                                               |
-|---------------------------|-------------------------------------------------------------------------------|
-| version                   | path to a text file containing the grammar version within double quotes       |
-| grammar-top               | path to a TDL file that includes the rest of the grammar                      |
-| preprocessor              | path to a .rpp file defining the REPP                                         |
-| preprocessor-modules      | list of *unquoted* paths to REPP modules to enable                            |
-| maxent-model              | path to a .mem file for ranking                                               |
-| variable-property-mapping | path to the VPM definition                                                    |
-| parse-node-labels         | path to a TDL file defining parse node labels (unused)                        |
-| generation-ignore-signs   | path to a file listing rule and lexeme names to disable for generation        |
-| generation-ignore-lexemes | path to a file listing more lexeme names to disable for generation            |
-| generation-ignore-rules   | path to a file listing more rule names to disable for generation              |
-| generation-trigger-rules  | path to a TDL file defining trigger rules for generation                      |
-| idiom-rules               | path to a TDL file defining idiom-checking rules for parsing                  |
-| quickcheck-code           | path to a text file defining the quickcheck skeleton                          |
-| quickcheck-instance       | name of an instance containing a PET-style quickcheck skeleton (not a string) |
-| semantic-interface        | path to a .smi file defining the SEMI                                         |
-| irregular-forms           | list of *unquoted* paths to irregular form tables                             |
+|                           |                                                                                |
+|---------------------------|--------------------------------------------------------------------------------|
+| version                   | path to a text file containing the grammar version within double quotes        |
+| grammar-top               | path to a TDL file that includes the rest of the grammar                       |
+| preprocessor              | path to a .rpp file defining the REPP                                          |
+| preprocessor-modules      | list of *unquoted* paths to REPP modules to enable                             |
+| maxent-model              | path to a .mem file for ranking                                                |
+| variable-property-mapping | path to the VPM definition                                                     |
+| parse-node-labels         | path to a TDL file defining parse node labels (unused)                         |
+| generation-ignore-signs   | path to a file listing rule and lexeme names to disable for generation         |
+| generation-ignore-lexemes | path to a file listing more lexeme names to disable for generation             |
+| generation-ignore-rules   | path to a file listing more rule names to disable for generation               |
+| generation-trigger-rules  | path to an MTR file defining trigger rules for generation                      |
+| generation-fixup-rules    | path to an MTR file defining transfer rules to massage MRSes before generation |
+| cleanup-rules             | path to an MTR file defining transfer rules to massage MRSes read off of TFSes |
+| idiom-rules               | path to an MTR file defining idiom-checking rules for parsing                  |
+| quickcheck-code           | path to a text file defining the quickcheck skeleton                           |
+| quickcheck-instance       | name of an instance containing a PET-style quickcheck skeleton (not a string)  |
+| semantic-interface        | path to a .smi file defining the SEMI                                          |
+| irregular-forms           | list of *unquoted* paths to irregular form tables                              |
 
 Types
 
@@ -58,7 +60,13 @@ Paths within AVMs
 | lex-pred-path      | path to PRED of a lexeme's key relation (old, unused)                                                                                                                                                                                                                        |
 | rule-rels-path     | path to list of EPs supplied by a rule                                                                                                                                                                                                                                       |
 | semantics-path     | path to the MRS structure of a sign                                                                                                                                                                                                                                          |
+| hook-path          | path to the structure containing LTOP and INDEX inside an MRS TFS                                                                                                                                                                                                            |
 | label-path         | path to the label string on a parse-node instance                                                                                                                                                                                                                            |
+| mrs-rels-list      | path to the RELS list within an MRS structure; default is "RELS LIST"                                                                                                                                                                                                        |
+| mrs-hcons-list     | path to the HCONS list within an MRS structure; default is "HCONS LIST"                                                                                                                                                                                                      |
+| mrs-icons-list     | path to the ICONS list within an MRS structure (if enabled); default is "ICONS LIST"                                                                                                                                                                                         |
+| icons-left         | feature for the left side of an ICONS element; default is "IC-LEFT"                                                                                                                                                                                                          |
+| icons-right        | feature for the right side of an ICONS element; default is "IC-RIGHT"                                                                                                                                                                                                        |
 | chart-dependencies | a (flat) list of pairs of quoted paths used for removing unwanted lexemes from the chart before parsing. a lexeme with a non-\*top\* value for the first path in a pair will only survive if there is another lexeme with a compatible value at the second path in the pair. |
 
 Token Mapping
@@ -90,24 +98,26 @@ Miscellaneous Switches
 | simplify-lexicon                                  | enabled or disabled. ERG-specific; attempts to represent the lexicon more compactly.                                                                                                                                         |
 | extra-erg-dag-stash                               | enabled or disabled. ERG-specific; keeps extra copies of some common GLB types DAGs on hand.                                                                                                                                 |
 | process-chart-dependencies-before-lexical-parsing | enabled or disabled. when enabled, chart reduction happens before lexical parsing (default is after lexical parsing).                                                                                                        |
+| enable-icons                                      | enabled or disabled. Controls support for ICONS in MRSes.                                                                                                                                                                    |
 
 General Configuration
 
-|                                |                                                                                                                                       |
-|--------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| spanning-only-rules            | list of rules to only allow in the spanning chart cell                                                                                |
-| fragment-only-rules            | list of rules to only allow when fragment parsing is enabled                                                                          |
-| hyper-active-rules             | list of rules for which hyperactive parsing should be used                                                                            |
-| deleted-daughters              | list of features to delete on new passive edges                                                                                       |
-| parsing-packing-restrictor     | list of features to suppress until unpacking while parsing                                                                            |
-| generation-packing-restrictor  | list of features to suppress until unpacking while generating                                                                         |
-| mrs-deleted-roles              | list of features on internal MRS variable AVMs that should not be exported when presenting final MRSes (superceded by VPM?)           |
-| parsing-roots                  | list of root instances enabled for parsing                                                                                            |
-| generation-roots               | list of root instances enabled for generation                                                                                         |
-| non-idiom-root                 | the name of an instance to check against all parsing results to see whether further idiom processing is required                      |
-| generic-les-for-semantic-index | list of the names of the generic lexemes that can be used to provide an unknown relation in generation                                |
-| ortho-max-rules                | maximum length of a chain of orthographemic rules to allow in parsing                                                                 |
-| ortho-warn-on-max-rules        | whether to print a warning when the limit of orthographemic rules is reached                                                          |
-| freezer-megabytes              | defaults to 256; make it bigger if you get a warning about it.                                                                        |
-| irregular-form-rule-suffix     | a string to append to the rule names found in irregular form tables.                                                                  |
-| invent-ltop                    | enabled or disabled. if disabled, the MRS LTOP will be extracted from the grammar. otherwise, it will be invented as a free variable. |
+|                                |                                                                                                                                                                                              |
+|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| transfer                       | enabled or disabled. defaults to disabled. when enabled, ACE processes transfer grammars instead of syntactic grammars. adjustment of several MRS configuration parameters may be necessary. |
+| spanning-only-rules            | list of rules to only allow in the spanning chart cell                                                                                                                                       |
+| fragment-only-rules            | list of rules to only allow when fragment parsing is enabled                                                                                                                                 |
+| hyper-active-rules             | list of rules for which hyperactive parsing should be used                                                                                                                                   |
+| deleted-daughters              | list of features to delete on new passive edges                                                                                                                                              |
+| parsing-packing-restrictor     | list of features to suppress until unpacking while parsing                                                                                                                                   |
+| generation-packing-restrictor  | list of features to suppress until unpacking while generating                                                                                                                                |
+| mrs-deleted-roles              | list of features on internal MRS variable AVMs that should not be exported when presenting final MRSes (superceded by VPM?)                                                                  |
+| parsing-roots                  | list of root instances enabled for parsing                                                                                                                                                   |
+| generation-roots               | list of root instances enabled for generation                                                                                                                                                |
+| non-idiom-root                 | the name of an instance to check against all parsing results to see whether further idiom processing is required                                                                             |
+| generic-les-for-semantic-index | list of the names of the generic lexemes that can be used to provide an unknown relation in generation                                                                                       |
+| ortho-max-rules                | maximum length of a chain of orthographemic rules to allow in parsing                                                                                                                        |
+| ortho-warn-on-max-rules        | whether to print a warning when the limit of orthographemic rules is reached                                                                                                                 |
+| freezer-megabytes              | defaults to 256; make it bigger if you get a warning about it.                                                                                                                               |
+| irregular-form-rule-suffix     | a string to append to the rule names found in irregular form tables.                                                                                                                         |
+| invent-ltop                    | enabled or disabled. if disabled, the MRS LTOP will be extracted from the grammar. otherwise, it will be invented as a new hole connected to the grammar-provided LTOP by a QEQ.             |
