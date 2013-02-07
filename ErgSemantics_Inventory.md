@@ -15,24 +15,59 @@ with identical (or very similar) synopses.
 
 -   Apposition: ‘appos’, ‘appos’ ‘udef\_q’
 
--   Compounds: compound’, ‘compound\_name’, variants with one or two
-    extra ‘udef\_q’ (J-N\_CRD-T\_C cuts across compounding and
-    coordination)
+-   Compounding: compound’, ‘compound\_name’, variants with one or two
+    extra ‘udef\_q’, including titles and N-ed (J-N\_CRD-T\_C cuts
+    across compounding and coordination)
 
--   Coordination: ‘implicit\_conj’
+-   Coordination: ‘implicit\_conj’+ (need to look for relevant internal
+    sub-divisions); one relevant sub-type ‘my friend and colleague' with
+    ‘id’;
 
 -   Foreign Expressions: ‘fw\_seq’
 
--   Is-To Construction ‘eventuality’ (check H&P)
+-   Fragments: ‘unknown’ (optional ‘udef\_q’)
 
--   One Anaphora: ‘generic\_entity’ (check H&P)
+-   Imperatives: ‘pronoun\_q’ ‘pron’ (plus SFORCE)
 
--   Run-On Constructions: ‘implicit\_conj’ (overlaps with coordiation,
-    e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C)
+-   Instrumental Relatives: ‘with\_p\_rel’
+
+-   Is-To Construction: ‘eventuality’ (check H&P)
+
+-   Measure Phrases: ‘measure\_rel’ ‘udef\_q’
+
+-   Nominalization: ‘nominalization’ (optional ‘udef\_q’), including
+    some non-gerunds and WH nominalization (need to look at relation to
+    free relatives)
+
+-   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
+    participial modifiers, maybe some absolutives, and probably others)
+
+-   NP Adverbials (‘today’, ‘three days’ ‘every time he arrives’):
+    ‘loc\_nonsp’
+
+-   Number Expressions: ‘num\_seq’ ‘udef\_q’ (for numeral juxtaposition)
+
+-   One Anaphora: ‘generic\_entity’ (with or without ‘udef\_q’) (check
+    H&P)
+
+-   Parentheticals: ‘parenthetical’ (with or without ‘udef\_q’)
+
+-   Partitives: ‘part\_of’ (with or without ‘udef\_q’) (maybe related to
+    One Anaphora)
+
+-   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
+    e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
+    fragments
+
+-   Unexpressed Quantifiers: ‘number\_q’, ‘proper\_q’, ‘udef\_q’
+    (including ones introduced by coordination constructions) (including
+    cardinal adjectives: NUM\_DET\_C)
 
 -   Vocatives: ‘addressee’
 
-= Quasi-Semantic Phenomena \*
+# Quasi-Semantic Phenomena
 
+-   Passivization: ‘p\_arg\_d’
+-   Relative Clause Extraposition: ‘relative\_mod’
 -   Idiomatic Determinerless PPs: ‘idiom\_q\_i’
 -   Focus Movement: ‘focus\_d’
