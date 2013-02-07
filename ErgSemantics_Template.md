@@ -1,6 +1,11 @@
+# ESD Testsuite Examples
+
 # Linguistic Characterization
 
-# ESD Testsuite Examples
+# Motivating Examples
+
+(Clear examples in cases of constructions difficult to differentiate in
+some cases, e.g. instrumental relatives v. purposives)
 
 # MRS Fingerprints
 
