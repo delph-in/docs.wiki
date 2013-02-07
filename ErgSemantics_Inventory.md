@@ -13,9 +13,22 @@ linguistic examples, we distilled the following list of semantic
 phenomena, of which many correspond to one ‘cluster’ of grammar entities
 with identical (or very similar) synopses.
 
--   Apposition
--   Compounds
+-   Apposition: ‘appos’, ‘appos’ ‘udef\_q’
+
+-   Compounds: compound’, ‘compound\_name’, variants with one or two
+    extra ‘udef\_q’ (J-N\_CRD-T\_C cuts across compounding and
+    coordination)
+
 -   Coordination
+
+-   Is-To Construction ‘eventuality’ (check H&P)
+
 -   Foreign Expressions
+
 -   Run-On Constructions
--   Vocatives
+
+-   Vocatives: ‘addressee’
+
+= Pseudo-Semantic Phenomena \*
+
+-   Focus Movement: ‘focus\_d’
