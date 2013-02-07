@@ -19,16 +19,20 @@ with identical (or very similar) synopses.
     extra ‘udef\_q’ (J-N\_CRD-T\_C cuts across compounding and
     coordination)
 
--   Coordination
+-   Coordination: ‘implicit\_conj’
+
+-   Foreign Expressions: ‘fw\_seq’
 
 -   Is-To Construction ‘eventuality’ (check H&P)
 
--   Foreign Expressions
+-   One Anaphora: ‘generic\_entity’ (check H&P)
 
--   Run-On Constructions
+-   Run-On Constructions: ‘implicit\_conj’ (overlaps with coordiation,
+    e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C)
 
 -   Vocatives: ‘addressee’
 
-= Pseudo-Semantic Phenomena \*
+= Quasi-Semantic Phenomena \*
 
+-   Idiomatic Determinerless PPs: ‘idiom\_q\_i’
 -   Focus Movement: ‘focus\_d’
