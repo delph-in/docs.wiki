@@ -13,4 +13,9 @@ linguistic examples, we distilled the following list of semantic
 phenomena, of which many correspond to one ‘cluster’ of grammar entities
 with identical (or very similar) synopses.
 
--   Appositives
+-   Apposition
+-   Compounds
+-   Coordination
+-   Foreign Expressions
+-   Run-On Constructions
+-   Vocatives
