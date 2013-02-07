@@ -19,9 +19,14 @@ with identical (or very similar) synopses.
     extra ‘udef\_q’, including titles and N-ed (J-N\_CRD-T\_C cuts
     across compounding and coordination)
 
+-   Conditionals: ‘\_if\_x\_then’
+
 -   Coordination: ‘implicit\_conj’+ (need to look for relevant internal
     sub-divisions); one relevant sub-type ‘my friend and colleague' with
-    ‘id’;
+    ‘id’);
+
+-   Ellipsis: ‘ellipsis\_ref’ (‘Can I?’), ‘ellipsis\_expl’ (‘There's
+    sun, isn't there?’)
 
 -   Foreign Expressions: ‘fw\_seq’
 
@@ -59,6 +64,9 @@ with identical (or very similar) synopses.
     e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
     fragments
 
+-   Time Expressions: ‘of\_p’ ‘def\_explicit’ ‘def\_implicit’ (‘June
+    third’, ‘Tuesday afternoon’)
+
 -   Unexpressed Quantifiers: ‘number\_q’, ‘proper\_q’, ‘udef\_q’
     (including ones introduced by coordination constructions) (including
     cardinal adjectives: NUM\_DET\_C)
@@ -67,7 +75,8 @@ with identical (or very similar) synopses.
 
 # Quasi-Semantic Phenomena
 
--   Passivization: ‘p\_arg\_d’
--   Relative Clause Extraposition: ‘relative\_mod’
 -   Idiomatic Determinerless PPs: ‘idiom\_q\_i’
 -   Focus Movement: ‘focus\_d’
+-   Passivization: ‘p\_arg\_d’
+-   Relative Clause Extraposition: ‘relative\_mod’
+-   Tag Questions: ‘ne\_x’ ‘id’
