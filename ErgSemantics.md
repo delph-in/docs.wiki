@@ -16,4 +16,12 @@ work in progress.
 
 # How to Cite this Work
 
+# Links
+
+-   [The emerging inventory](ErgSemantics_Inventory)
+
+-   [Some rough notes](ErgSemantics_Notes)
+
+-   [Documentation template](ErgSemantics_Template)
+
 # References
