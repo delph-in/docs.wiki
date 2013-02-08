@@ -316,7 +316,10 @@ should be assigned to *the verb*. Agreement between verbs and their
 arguments can be modeled by assigning properties to an NP. Be careful to
 only assign properties that are defined for verbs or both categories to
 *the verb* and only properties that are defined for nouns or both to the
-NPs.
+NPs. **Currently validation does not check for such errors.** You will
+therefore be allowed to do define properties this way on the
+questionnaire, but your grammar will not load. A bug report has been
+filed to fix validation.
 
 If your grammar has optional arguments and you defined the related
 properties on [Argument
@@ -325,15 +328,18 @@ page of the questionnaire, you can define which arguments are optional
 and which are not by defining feature value pair \[OPT +\] and \[OPT
 -\], respectively, for the **arguments** in question. In other words, an
 optional object is defined by assigning \[OPT +\] to *the Object NP*.
-The OPT feature cannot be defined for *the verb*.
+The OPT feature cannot be defined for *the verb*. Validation checks for
+this.
 
 Select the feature you want to specify from the left drop-box.
 Appropriate values will appear in the right drop-box. Each value is
 preceded by a check box. You can select as many values as you want for
 each feature (but note that selecting all values leads to the same
-behavior as not specifying a feature value pair at all).
+behavior as not specifying a feature value pair at all). Assign the
+feature value pair to the appropriate element, keeping in mind the
+comments made above.
 
-If you select more than one value for a feature, the noun class will
+If you select more than one value for a feature, the verb class will
 assign an underspecified value to the feature that may unify with any of
 the selected values. The customization system will adapt the type
 hierarchy of the feature value accordingly. See the [analysis
