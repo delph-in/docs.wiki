@@ -15,17 +15,18 @@ types depend on the answers to other parts of the questionnaire.
 
 The Lexicon page provides means to define grammatical properties of
 nouns, transitive and intransitive verbs, auxiliaries, determiners and
-case-marking adpositions. The Lexicon page bears a red question mark
-when unfilled. It is possible to create a grammar with an empty lexicon,
-but generally assumed that it makes sense to define at least a noun and
-two verb types (typically intransitive and transitive) so that the
-grammar will be able to parse something. The question mark disappears as
-soon as at least one noun type and two verb types are given Nouns and
-verbs that partially share grammatical properties can be defined as a
-hierarchy, where a general supertype defines properties shared by more
-than one class of nouns or verbs. The noun or verb classes that exhibit
-these shared properties will inherit them from the supertype (see the
-specific documentation on noun and verb classes for details)
+case-marking adpositions. The page bears a red question mark when
+unfilled. This means that it is possible to create a grammar with an
+empty lexicon, but generally assumed that it makes sense to define at
+least a noun and two verb types (typically intransitive and transitive)
+so that the grammar will be able to parse something. The question mark
+disappears as soon as at least one noun type and two verb types are
+given. Nouns and verbs that partially share grammatical properties can
+be defined as a hierarchy, where a general supertype defines properties
+shared by more than one class of nouns or verbs. The noun or verb
+classes that exhibit these shared properties will inherit them from the
+supertype (see the specific documentation on noun and verb classes for
+details)
 
 ## Nouns
 
