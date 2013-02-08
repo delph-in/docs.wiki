@@ -44,7 +44,7 @@ The following information can be provided for each noun type:
 
 -   Morphotactic constraints
 
-A more detailed description of each of these properties follows below
+A more detailed description of each of these properties follows below.
 
 ### Type name
 
@@ -111,9 +111,10 @@ following:
     Feature: PERSON 3rd
 
 The 2nd-sg noun will inherit the property \[PERSON 3rd\] from the 3rd-sg
-noun, but have the property of \[PERSON 2nd\] its own definition.
-Assuming that 3rd and 2nd are conflicting values, the grammar contains
-an ill-defined type. The following hierarchy would be possible:
+noun, but have the additional property of \[PERSON 2nd\] from its own
+definition. Assuming that 3rd and 2nd are conflicting values, the
+grammar contains an ill-defined type. The following hierarchy would be
+possible:
 
     NounType 1
     Type name: 2nd-sg
@@ -131,7 +132,7 @@ of Noun Type 1.
 
 There is a bug report for this problem, but it is extremely hard to
 implement so that it works at the time of validation. So for now and the
-near future: pay attention with inheritance.
+near future: **pay attention with inheritance!**
 
 ### Features
 
@@ -178,10 +179,10 @@ there is an error).
 
 Here you can define the actual stems of nouns belonging to a given
 class. Note that classes that are meant to serve as a supertype for
-other noun classes should (probably) not have stems. You can add as many
-noun stems per class as you want. It is not the fastest way to define a
-decent lexicon, so you probably want to limit it to a hand-full that
-allows you to build decent test suites.
+other noun classes should (in most cases) not have stems. You can add as
+many noun stems per class as you want. It is not the fastest way to
+define a large scale lexicon, so you probably want to limit it to a
+hand-full that allows you to build decent test suites.
 
 For each noun stem, spelling and a predicate must be provided. After you
 fill out the spelling and hit tab, a predicate name based on the stem
