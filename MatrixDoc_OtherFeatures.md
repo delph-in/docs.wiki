@@ -19,7 +19,7 @@ General instructions on using the questionnaire can be found
 
 # Citing the Other Features Library
 
-The standard reference for the Other Features library and its
+The standard references for the Other Features library and its
 implementations are [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)
 and [Poulson
