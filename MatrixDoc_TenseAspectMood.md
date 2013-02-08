@@ -317,12 +317,12 @@ page.
 # Upcoming Work
 
 The main direction of the future work in the Tense, Aspect, and Mood
-implementation in the Matrix Customization system is to broaden the
+implementation in the Matrix Customization system is to extend the
 overall meta-modeling coverage. Although quite flexible, the
-meta-modeling approach currently cannot accomodate all analyses. In
+meta-modeling approach currently cannot accommodate all analyses. In
 particular, the process of defining lexical types and type hierarchies
 needs more flexibility, both in terms of expanding the questionnaire and
-grammatical phenomena coverage.
+coverage of grammatical phenomena.
 
 For example, as noted in the situation aspect section of the
 questionnaire, the coverage of situation aspect needs to be expanded. At
@@ -331,15 +331,15 @@ system is limited only to the aspect expressed by inherent lexical
 qualities or overt morphological marking. More work is required in order
 to implement the compositionally derived situation aspect in the Matrix
 Customization system, which is not covered yet. Another possible
-enhancement of situation aspect section is to provide a user with the
-pre-defined hierarchy of the situation aspect features (such as
+enhancement of the situation aspect section is to provide a user with
+the pre-defined hierarchy of situation aspect features (such as
 *dynamic*, *durative*, and *telic*). These and other enhancements to the
 Tense, Aspect, and Mood section will help provide more flexibility and
 more coverage across languages.
 
-For more detailed discussion about future work on expanding the coverage
-of the Matrix Customization system please refer to Section 5.7 in
-[Poulson
+For a more detailed discussion about future work on expanding the
+coverage of the Matrix Customization system please refer to Section 5.7
+in [Poulson
 2011](http://depts.washington.edu/uwwpl/vol28/poulson_2011.pdf).
 
 # References
