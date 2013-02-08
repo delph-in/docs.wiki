@@ -135,26 +135,26 @@ aspect** and **Situation aspect**.
 
     (2). **Situation aspect**
 
-    Situation aspect (also referred to as 'lexical aspect,' 'inner
-    aspect,' 'inherent aspect' or sometimes 'Aktionsart,' describes the
-    type of the situation, particularly in terms of its temporal
-    properties. The most common subcategories of Situation aspect are:
-    **States**, **Activities**, **Achievements** and **Accomplishments**
-    (Vendler 1957). Situation aspect can be expressed through the
-    meaning of the verb (its inherent lexical quality) or by presence of
-    overt morphological markers, both of which are implemented in
-    Grammar Matrix. However, if situation aspect is compositionally
-    derived, i.e. dependent on other elements (e.g. on qualities of
-    verbal arguments or sentential adjuncts), it is not not yet
-    implemented in the Matrix Customization system.  
+    Situation aspect (also referred to as 'lexical aspect', 'inner
+    aspect', 'inherent aspect' or sometimes 'Aktionsart') describes the
+    type of situation, particularly in terms of its temporal properties.
+    The most common subcategories of situation aspect are: **States**,
+    **Activities**, **Achievements** and **Accomplishments** (Vendler
+    1957). Situation aspect can be expressed through the meaning of the
+    verb (its inherent lexical quality) or by presence of overt
+    morphological markers, both of which are implemented in Grammar
+    Matrix Customization system. However, the customization system
+    currently does not cover compositionally derived situation aspect,
+    i.e. marked by other elements (e.g. on qualities of verbal arguments
+    or sentential adjuncts).  
       
 
-    Unlike sections with tense and viewpoint aspect, there are no
-    pre-defined values for situation aspect in Matrix Customization
-    system. So, if situation aspect exists in your language, please
-    build your own situation aspect hierarchy by adding situation aspect
-    values for the feature \[SITUATION situation\], as well as their
-    supertypes using the drop-down menu in this section.  
+    Unlike the sections for tense and viewpoint aspect, there are no
+    pre-defined values for situation aspect in the questionnaire. So, if
+    situation aspect exists in your language, please build your own
+    situation aspect hierarchy by adding situation aspect values for the
+    feature \[SITUATION situation\], as well as their supertypes using
+    the drop-down menu in this section.  
       
 
     If situation aspect does not exist in your language, please skip
@@ -167,9 +167,9 @@ aspect** and **Situation aspect**.
 
 3\. **Mood**
 
-This section is designed to help you define Mood and Modality system in
-general as applicable to your language. Modality roughly describes the
-opinions or attitudes of the speaker, with most common values being
+This section is designed to help you define the Mood and Modality system
+in general as applicable to your language. Modality roughly describes
+the opinions or attitudes of the speaker, with most common values being
 **Subjunctive** and **Indicative**. If your language has only these two
 subcategories of mood, please choose the pre-defined MOOD values
 available in Matrix Customization system by checking the "Create a
@@ -178,33 +178,11 @@ hierarchy consisting of just the values **subjunctive** and
 
 Otherwise, you can either skip this section entirely or build your own
 Mood hierarchy by adding mood types and their supertypes as applicable
-to your language. Please note that if you choose the option of building
-your own Mood hierarchy, this will override the pre-defined values
-binary Subjunctive/Indicative option above.
+to your language. **Please note that if you choose the option of
+building your own Mood hierarchy, this will override the pre-defined
+values binary Subjunctive/Indicative option above.**
 
-## Syntactic Feature
-
-The only syntactic feature this section deals with is the verb form,
-distinguishing **finite verbs** from **nonfinite verbs**. The main
-difference between these two verb forms is that finite verbs can head
-stand-alone clauses, while nonfinite verb forms cannot head stand-alone
-clauses.
-
-If on the [Word
-Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
-questionnaire page you have indicated that your language contains
-auxiliaries, your starter grammar will have finite and nonfinite values
-of FORM by default.
-
-If your language does not use auxiliary verbs, but makes a syntactic
-distinction between finite and nonfinite verbs, please check the
-corresponding option: "My language has no auxiliaries but does make a
-syntactically relevant finite/non-finite distinction."
-
-Often languages have subtypes of nonfinite verbs. For example, English
-has Infinitive, Past Participle, and Present participle as subtypes of
-nonfinite verbs. If applicable to your language, please add the subtypes
-of finite and/or nonfinite verbs.
+4.**Additional features**
 
 If you need to define additional features for Tense, Aspect, and Mood in
 your language, such as for the arbitrary or quasi-semantic verb classes,
@@ -216,10 +194,37 @@ can define these features on the [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 questionnaire page.
 
+## Syntactic Feature
+
+The only syntactic feature this section deals with is the verb form,
+distinguishing **finite verbs** from **nonfinite verbs**. The main
+difference between these two verb forms is that finite verbs can head
+stand-alone clauses, while nonfinite verb forms cannot.
+
+If you have indicated on the [Word
+Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
+questionnaire page that your language contains auxiliaries, your starter
+grammar will have finite and nonfinite values of FORM by default.
+
+If your language does not use auxiliary verbs, but makes a syntactic
+distinction between finite and nonfinite verbs, please check the
+corresponding option: "My language has no auxiliaries but does make a
+syntactically relevant finite/non-finite distinction."
+
+Often languages have subtypes of nonfinite verbs. For example, English
+has Infinitive, Past Participle, and Present participle as subtypes of
+nonfinite verbs. If applicable to your language, please add the subtypes
+of finite and/or nonfinite verbs.
+
 If your language does not make any syntactic distinction between finite
 and nonfinite verbs, you can skip this section entirely and move to the
 next page [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+
+If you need to define additional syntactic features, you can define
+these features on the [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+questionnaire page.
 
 For more information on how to use the questionnaire to define values
 for Tense, Aspect, and Mood in your language, please refer to the
@@ -228,7 +233,7 @@ Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-m
 page in Matrix Customization.
 
 For more information on the implementation of Tense, Aspect, and Mood
-features in Grammar Matrix please refer to the section
+features in Grammar Matrix please refer to the Section
 [Analyses](/MatrixDoc/TenseAspectMood#Analyses).
 
 # Motivation
