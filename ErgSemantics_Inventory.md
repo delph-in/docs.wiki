@@ -1,3 +1,17 @@
+# Basic Components of Semantic Analyses
+
+Should introduce all relevant types (e.g. of variables) and argument
+labels.
+
+-   Types of Semantic Variables
+-   Intrinsic Arguments
+-   Non-Scopal Arguments
+-   Scopal Arguments
+-   Quantification
+-   Intersective Modifiers
+-   Scopal Operators
+-   Coordination
+
 # High-Level Phenomena
 
 The following list of candidate semantic phenomena originates from a
@@ -72,6 +86,13 @@ with identical (or very similar) synopses.
     cardinal adjectives: NUM\_DET\_C)
 
 -   Vocatives: ‘addressee’
+
+## Appromximation of Phenomenon Inventory from Lexical Types
+
+-   Comparatives:
+-   Control Relations
+-   Generalized Quantifiers:
+-   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 
 # Quasi-Semantic Phenomena
 
