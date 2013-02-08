@@ -91,6 +91,7 @@ with identical (or very similar) synopses.
 ## Approximation of Phenomenon Inventory from Lexical Types
 
 -   Cardinal Adjectives and Number Names:
+-   (Closed) Clausal Complements:
 -   Color Adjectives and Names:
 -   Comparatives:
 -   Compositional Number Names:
