@@ -136,6 +136,9 @@ near future: **pay attention with inheritance!**
 
 ### Features
 
+The Feature option for verbs has three fields *name*, *value*. You can
+select a feature under *name* and its value(s) under *value*.
+
 The drop-boxes will show features and values based on what was filled
 out at the pages Person, Number, Gender, Case and Other Features. The
 first four libraries (Person, Number, Gender, Case) each define features
@@ -261,11 +264,16 @@ morphotactics).
 
 A verb inherits the feature values of its supertype. For instance:
 
--   verb1 has argument-structure intransive
--   verb\_type2 has supertype verb1
+-   verb\_type1 has the feature value \[CASE nom\] marked on subject
+-   verb\_type2 has argument-structure intransitive
+-   verb\_type3 has argument-structure transitive
+-   verb\_type5 has supertypes verb\_type1 and verb\_type2
+-   verb\_type6 has supertypes verb\_type1 and verb\_type3
 
 In the resulting grammar, all verbs belonging to the class of
-verb\_type2 will be intransitive.
+verb\_type5 will be intransitive verbs with nominative subjects, all
+verbs belonging to the class of verb\_type6 will be transitive verbs
+with nominative subjects.
 
 Next to **Verb Types**, you find a(n experimental) link saying
 *visualize verb hierarchy*. It will display the supertype relations that
@@ -283,6 +291,54 @@ where *b* is supertype of *a*, the following is forbidden as well:
 
 In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
 So *a* cannot be a supertype of *c*
+
+### Features
+
+The Feature option for verbs has three fields *name*, *value* and
+*specified on*. The name of the feature can be selected under *name*,
+its value(s) under *value* and where the feature-value pair applies to
+under *specified on*. Further explanation follows below.
+
+The first two drop-boxes will show features and values based on what was
+filled out at the pages Person, Number, Gender, Case, Tense-Mood-Aspect
+and Other Features. The first four libraries (Person, Number, Gender,
+Case) each define features typically appropriate for nouns.
+Tense-Mood-Aspect provide the means to define typical verbal features
+(including grammatical features such as finiteness). Other Features
+allows you to define customized features, which can be assigned to
+nouns, verbs or both. All features, regardless of whether they are
+defined for nouns, verbs or both categories will appear in the drop-box.
+
+The third drop-box provides five options: *the verb*, *the subject NP*,
+*the object NP*, *the higher-ranked NP* and *the lower-ranked NP*.
+Typical verbal properties such as Tense, Aspect, Mood and verb form
+should be assigned to *the verb*. Agreement between verbs and their
+arguments can be modeled by assigning properties to an NP. Be careful to
+only assign properties that are defined for verbs or both categories to
+*the verb* and only properties that are defined for nouns or both to the
+NPs.
+
+If your grammar has optional arguments and you defined the related
+properties on [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+page of the questionnaire, you can define which arguments are optional
+and which are not by defining feature value pair \[OPT +\] and \[OPT
+-\], respectively, for the **arguments** in question. In other words, an
+optional object is defined by assigning \[OPT +\] to *the Object NP*.
+The OPT feature cannot be defined for *the verb*.
+
+Select the feature you want to specify from the left drop-box.
+Appropriate values will appear in the right drop-box. Each value is
+preceded by a check box. You can select as many values as you want for
+each feature (but note that selecting all values leads to the same
+behavior as not specifying a feature value pair at all).
+
+If you select more than one value for a feature, the noun class will
+assign an underspecified value to the feature that may unify with any of
+the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly. See the [analysis
+section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
+impact on the type hierarchy.
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
