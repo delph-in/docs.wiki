@@ -81,20 +81,24 @@ For each option you select, please add a subtype if applicable.
 
 If the pre-defined tense values provided above are not sufficient to
 describe the tense hierarchy in your language, you can build your own
-tense hierarchy. This option is especially useful for the languages with
-deeper tense hierarchies, such as Amerindian language Kiksht. Kiksht
-tense system is divided into non-past and past, with the past tense
-being subdivided into remote (further subdivided into early-remote and
-late-remote tenses), far (further subdivided into early-far and late-far
-tenses), middle, and near tenses (Comrie 1985). Clearly, languages like
-Kiksht with deep tense hierarchies require a user to build a more
-elaborate tense hierarchy than the one already provided by Matrix
-customization system. If your language requires a deeper tense
-hierarchy, please choose the option "Build your own TENSE hierarchy" on
-the bottom of TENSE section and enter all tense types and their
-supertypes existing in your language. If you choose to build your own
-tense hierarchy, the number of values that you can enter for tense types
-and their subtypes is unlimited.
+tense hierarchy. If your language requires a deeper tense hierarchy,
+please choose the option "Build your own TENSE hierarchy" on the bottom
+of TENSE section and enter all tense types and their supertypes existing
+in your language. If you choose to build your own tense hierarchy, the
+number of values that you can enter for tense types and their subtypes
+is unlimited.
+
+**Motivation for build your own hierarchy**
+
+This option is especially useful for the languages with deeper tense
+hierarchies, such as Amerindian language Kiksht. Kiksht tense system is
+divided into non-past and past, with the past tense being subdivided
+into remote (further subdivided into early-remote and late-remote
+tenses), far (further subdivided into early-far and late-far tenses),
+middle, and near tenses (Comrie 1985). Clearly, languages like Kiksht
+with deep tense hierarchies require a user to build a more elaborate
+tense hierarchy than the one already provided by Matrix customization
+system.
 
 2\. **Aspect**
 
