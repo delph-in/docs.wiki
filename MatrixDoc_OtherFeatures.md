@@ -76,10 +76,10 @@ tense and aspect features, discussed in more detail in the
 
 The [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
-page was developed to allow user enough flexibility to cover the
+page was developed to provide users with enough flexibility to cover the
 additional grammar phenomena, otherwise not covered in the
 questionnaire. The examples covered below are just a few examples of why
-the [Other
+[Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 can be very useful to a linguist user:
 
@@ -109,11 +109,11 @@ can be very useful to a linguist user:
     A syntactic feature for number can be added on the [Other
     Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
     page, to supplement already existing semantic feature for number, in
-    order to model the agreement in French grammar. The need for adding
-    syntactic feature to an already existing semantic feature for number
-    is presented in Kathol's example (1) below, in which two kinds of
-    agreement are observed (described in greater detail in Section 5.2
-    in [Drellishak
+    order to model the agreement in French, for instance. The need for
+    adding syntactic feature to an already existing semantic feature for
+    number is presented in Kathol's example (1) below, in which two
+    kinds of agreement are observed (described in greater detail in
+    Section 5.2 in [Drellishak
     2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf)):  
       
 
@@ -167,7 +167,7 @@ page is unlimited.
 
 # Analyses
 
-Based on the answers you provide on [Other
+Based on the answers you provide on the [Other
 Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 customization page page, your starter grammar will either place your new
 feature(s) under syntactic HEAD or semantic INDEX.
@@ -188,7 +188,7 @@ inflectional rules (irules.tdl file).
 # Upcoming Work
 
 Overall, the main direction of the future work in the Other Features
-implementation in the Matrix Customization system is to broaden the
+implementation in the Matrix Customization system is to extend the
 overall coverage across languages, expanding the range of feature paths
 and allowing the user to define more types of features. For more
 information on further work in Matrix customization system please refer
