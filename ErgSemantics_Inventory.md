@@ -10,6 +10,7 @@ labels.
 -   Quantification
 -   Intersective Modifiers
 -   Scopal Operators
+-   Degree Specification (of Quantifiers)
 -   Coordination
 
 # High-Level Phenomena
@@ -87,12 +88,17 @@ with identical (or very similar) synopses.
 
 -   Vocatives: ‘addressee’
 
-## Appromximation of Phenomenon Inventory from Lexical Types
+## Approximation of Phenomenon Inventory from Lexical Types
 
+-   Cardinal Adjectives and Number Names:
+-   Color Adjectives and Names:
 -   Comparatives:
--   Control Relations
+-   Compositional Number Names:
+-   Control Relations:
 -   Generalized Quantifiers:
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
+-   Proper Names:
+-   WH Words:
 
 # Quasi-Semantic Phenomena
 
