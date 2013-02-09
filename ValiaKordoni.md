@@ -2,9 +2,8 @@
 
 Homepage : <http://www.coli.uni-saarland.de/~kordoni>
 
-Email address : &lt;kordoni AT PASDEPOURRIELS coli DOT uni-sb DOT de&gt;
-
-Phone: +49 681 302 4682
+Email address :
+&lt;kordonie AT PASDEPOURRIELS anglistik DOT hu-berlin DOT de&gt;
 
 ------------------------------------------------------------------------
 
