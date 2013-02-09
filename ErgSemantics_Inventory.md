@@ -96,9 +96,10 @@ with identical (or very similar) synopses.
 -   Comparatives:
 -   Compositional Number Names:
 -   Control Relations:
+-   Existentials: ‘\_be\_v\_there’
 -   Generalized Quantifiers:
 -   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
-    clausal right-hand side arguments)
+    clausal right-hand side arguments), ‘\_colon\_v\_id’
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 -   Proper Names:
 -   WH Words:
@@ -109,5 +110,6 @@ with identical (or very similar) synopses.
 -   It-Clefts: ‘\_be\_v\_itcleft’
 -   Focus Movement: ‘focus\_d’
 -   Passivization: ‘p\_arg\_d’
--   Relative Clause Extraposition: ‘relative\_mod’
+-   Relative Clause Extraposition: ‘relative\_mod’ (arguably should be
+    fully parallel to non-extraposed relative clauses)
 -   Tag Questions: ‘ne\_x’ ‘id’
