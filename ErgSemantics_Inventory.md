@@ -97,6 +97,8 @@ with identical (or very similar) synopses.
 -   Compositional Number Names:
 -   Control Relations:
 -   Generalized Quantifiers:
+-   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
+    clausal right-hand side arguments)
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 -   Proper Names:
 -   WH Words:
@@ -104,6 +106,7 @@ with identical (or very similar) synopses.
 # Quasi-Semantic Phenomena
 
 -   Idiomatic Determinerless PPs: ‘idiom\_q\_i’
+-   It-Clefts: ‘\_be\_v\_itcleft’
 -   Focus Movement: ‘focus\_d’
 -   Passivization: ‘p\_arg\_d’
 -   Relative Clause Extraposition: ‘relative\_mod’
