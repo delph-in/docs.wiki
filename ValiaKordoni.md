@@ -1,6 +1,6 @@
 ## Valia Kordoni
 
-Homepage : <http://www.coli.uni-saarland.de/~kordoni>
+Homepage : \[\[\]\]
 
 Email address :
 &lt;kordonie AT PASDEPOURRIELS anglistik DOT hu-berlin DOT de&gt;
