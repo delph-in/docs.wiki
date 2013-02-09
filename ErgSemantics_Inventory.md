@@ -99,7 +99,8 @@ with identical (or very similar) synopses.
 -   Existentials: ‘\_be\_v\_there’
 -   Generalized Quantifiers:
 -   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
-    clausal right-hand side arguments), ‘\_colon\_v\_id’
+    clausal right-hand side arguments), ‘\_be\_v\_do’, ‘cop\_id’,
+    ‘\_colon\_v\_id’
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 -   Proper Names:
 -   WH Words:
