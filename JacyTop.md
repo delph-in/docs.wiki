@@ -109,6 +109,12 @@ version available.
 
 # References
 
+Siegel, Melanie (2006): [JACY - A Grammar for Annotating Syntax,
+Semantics and Pragmatics of Written and Spoken Japanese for NLP
+Application
+Purposes](http://www.melaniesiegel.de/publications/jacy-documentation.pdf).
+Habilitation thesis.
+
 Siegel, Melanie and Emily M. Bender (2002): Efficient Deep Processing of
 Japanese. In Proceedings of the 3rd Workshop on Asian Language Resources
 and International Standardization. Coling 2002 Post-Conference Workshop.
