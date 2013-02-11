@@ -26,15 +26,15 @@ Current development is mainly being done by [FrancisBond](FrancisBond)
 Kuribayashi and Chikara Hashimoto
 ([NiCT](http://www2.nict.go.jp/x/x161/index-e.html)).
 
-Melanie Siegel is the original principal JACY developer. Major
-contributions came from [EmilyBender](EmilyBender) (University of
-Washington), especially concerning the MRS construction and numeral
-expressions. [StephanOepen](StephanOepen) (Universitetet i Oslo & CSLI
-Stanford) contributed support on the grammar development environment,
-Japanese font encodings and inclusion of
-[ChaSen](http://chasen.naist.jp). Ulrich Callmeier (acrolinx GmbH)
-contributed the requirements for letting the grammar run on his fast and
-efficient PET system. Akira Ohtani,
+[Melanie Siegel](http://www.melaniesiegel.de) (Hochschule Darmstadt) is
+the original principal JACY developer. Major contributions came from
+[EmilyBender](EmilyBender) (University of Washington), especially
+concerning the MRS construction and numeral expressions.
+[StephanOepen](StephanOepen) (Universitetet i Oslo & CSLI Stanford)
+contributed support on the grammar development environment, Japanese
+font encodings and inclusion of [ChaSen](http://chasen.naist.jp). Ulrich
+Callmeier (acrolinx GmbH) contributed the requirements for letting the
+grammar run on his fast and efficient PET system. Akira Ohtani,
 [ChikaraHashimoto](ChikaraHashimoto), [FrancisBond](FrancisBond),
 [SanaeFujita](/SanaeFujita), Shigeko Nariyama and Takaaki Tanaka
 ([NTT](DelphinNtt) Communication Science Laboratories - Machine
