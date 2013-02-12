@@ -1,3 +1,6 @@
+A collection of items that we believe should be described in documenting
+the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
+
 # Basic Components of Semantic Analyses
 
 Should introduce all relevant types (e.g. of variables) and argument
