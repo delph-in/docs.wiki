@@ -110,6 +110,11 @@ with identical (or very similar) synopses.
 
 # Quasi-Semantic Phenomena
 
+These are phenomena which are (currently) reflected in the MRS, but
+which either aren't directly about truth conditions or represent a way
+to create connected MRSs in the absence of syntactic analyses which
+would lead to the expected representations.
+
 -   Idiomatic Determinerless PPs: ‘idiom\_q\_i’
 -   It-Clefts: ‘\_be\_v\_itcleft’
 -   Focus Movement: ‘focus\_d’
