@@ -60,7 +60,7 @@ analyses which should be documented. These, too, are noted on the
 ## Notes on script files
 
 As of 8-feb-2013, the scripts implementing the automated parts of the
-discovery procedure are in the erg-sem-ph repository on
+discovery procedure are in the shared/esd repository on
 lemur.ling.washington.edu, in discovery.lisp, find\_short\_ex.py, and
 collate\_short\_ex.py. (The facilities for indexing treebanks by grammar
 entity are part of a different code base.) It is expected that the
