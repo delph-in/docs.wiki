@@ -30,14 +30,23 @@ full references and .bib entries can be found
 
 The [Argument
 Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
-page allows you to specify whether an argument (subject or object) can
-be dropped in your language. This page is divided into two sections:
-**(1). Subject dropping** and **(2). Object dropping**.
+page allows you to describe argument realization in your language. More
+specifically, it enables you to indicate whether an argument, i.e.
+subject or object, can be dropped in your language. This page is divided
+into two sections: **(1). Subject dropping** and **(2). Object
+dropping**.
 
 1\. **Subject dropping**
 
-In this section please define TENSE values and their subtypes (if
-applicable) for your language.
+In this section you can indicate whether a subject can be dropped in
+your language, in which contexts subject dropping occurs, and whether
+the verb has subject markers.
+
+First, using the options provided in the questionnaire (repeated below),
+please indicate whether the subject can be dropped with any verb or only
+with the certain verbs. For example, in Tamil subjects and objects can
+be dropped with all verbs, except for weather-related verbs, which
+require overt subjects (Asher, 1985).
 
 -   **Subject dropping can occur**  
 
@@ -45,9 +54,22 @@ applicable) for your language.
 
     -   only with certain verbs  
 
-NOTE: When completing the lexicon page, for each verb type which does
-not allow subject dropping, select the feature OPT - and marked on the
-subject.
+Please note that when you are filling out the section Verb Types on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page later, for each verb type that does not allow subject dropping, you
+will need to select the feature OPT with the value "minus" and specified
+on the subject NP. For example, for Tamil language that allows subject
+dropping with any verb except only a very narrow group of verbs, you
+would choose the first option for subject dropping, i.e. "with any
+verb," and later use the menu on the Lexicon page in order to add the
+OPT+ value to all the verbs that allow the subject dropping and OPT-
+value just for the weather verbs.
+
+Below are the options provided to you in the Matrix Questionnaire that
+allow you to model the agreement between the dropped/overt subject and
+the verb. Depending on the language you are modeling, verbs may or may
+not be marked for person, number, or gender when their arguments are
+dropped or overt:
 
 -   **When a subject is dropped, a subject marker on the verb is**  
 
@@ -66,22 +88,35 @@ subject.
 
     -   not permitted  
 
-NOTE: When completing the lexicon page, for each morpheme that is
-optional or required when a subject is dropped and not permitted when an
-overt subject is present, select overt-arg not permitted and marked on
-the subject.
+Please note that when you are filling out the section Verb Types on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page later, you will need to add the following features and their values
+for the verbs, depending on whether the morphemes (subject markers) are
+required, optional, or not permitted in the presence or absence of an
+overt subject. You are provided with the four options, described in more
+detail on the [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+page. You will need to select "overt-arg permitted" for the morphemes
+that are (1). optional when a subject is dropped and required when an
+overt subject is present, (2). required when a subject is dropped and
+optional when an overt subject is present. You will select "overt-arg
+not permitted" for the morphemes that are optional or required when a
+subject is dropped and are not permitted when an overt subject is
+present. And, finally, you will need to select "drp-arg not permitted"
+option for the morphemes that are not permitted when a subject is
+dropped and required when an overt subject is present.
 
-?? For each morpheme that is not permitted when a subject is dropped and
-required or optional when an overt subject is present, select drp-arg
-not permitted and marked on the subject.
-
-?? For each morpheme that is optional when a subject is dropped and
-required when an overt subject is present, select dropped-arg permitted
-and marked on the subject.
-
-?? For each morpheme that is required when a subject is dropped and
-optional when an overt subject is present, select overt-arg permitted
-and marked on the subject.
+Lastly, you will need to specify the contexts in which subject dropping
+occurs. Depending on the language, subjects can be dropped in all
+contexts or just some contexts. Finnish and Hebrew are examples of
+languages that allow subject dropping in certain contexts. In Finnish a
+subject can be dropped only for certain persons. In Hebrew subject
+dropping is limited to expletives, some non-matrix clauses, and generic
+references for third person subjects, and to past and future tense for
+the first and second person subjects. Below are the options provided to
+you on the [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+page:
 
 -   Subject dropping occurs in  
 
@@ -89,25 +124,155 @@ and marked on the subject.
 
     -   some contexts  
 
+If you indicate that in your language subject dropping occurs only in
+some contexts, you will need to add context(s) in which subject dropping
+occurs by selecting features and their values as applicable to your
+language.
+
 -   Contexts  
 
     -   Add a Context  
 
+1\. **Object dropping**
+
+In this section you can indicate whether an object can be dropped in
+your language, whether it can occur with all verbs or just certain
+verbs, and whether the verbs in your language have object markers. Below
+are the options provided to you on the [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+page:
+
+-   Object dropping is  
+
+    -   always allowed  
+
+    -   lexically licensed  
+
+If your language allows object dropping for all verbs, i.e. Tamil or
+Arabic, then select the first option "always allowed." If your language
+allows object dropping only for certain verbs, then select the second
+option "lexically licensed." English is an example of a language that
+usually requires overt objects, allowing object dropping only for
+certain verbs, such as *eat* (Example 1: *He is eating fish*, Example 2:
+*He is eating*).
+
+Please note that when you are filling out the section Verb Types on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page later, for all verbs that do not allow object dropping, you will
+need to select the feature OPT with value minus and specify it as marked
+on the object.
+
+Similar to subjects section above, the options provided to you on the
+[Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+in Matrix Questionnaire allow you to model the agreement between the
+dropped/overt object and the verb. Depending on the language you are
+modeling, verbs may or may not be marked for person, number, or gender
+when their arguments are dropped or overt. Similar to subjects, when you
+are filling out the section Verb Types on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page later, you will need to add the following features and their values
+for the verbs, depending on whether the morphemes (object markers) are
+required, optional, or not permitted in the presence or absence of an
+overt object. You are provided with the four options, described in
+detail on the [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+page.
+
 # Analyses
 
-The analyses implemented in the Argument Optionality library are
-described in [Saleem
-2010](http://www.delph-in.net/matrix/saleem-thesis.pdf) and [Saleem and
-Bender 2010](http://aclweb.org/anthology-new/C/C10/C10-2123.pdf).
+When you define argument optionality in your language, your starter
+grammar will include an actual Matrix feature OPT, as well as two
+features prompting creation of certain lexical and/or phrase rules
+OVERT-ARG and DRP-ARG. All three features will be available for later
+use in the Grammar customization system.
+
+The feature OPT is used to specify which verb types allow dropped
+arguments and which verbs do not. Its values can be either
+underspecified as type bool, or constrained to + or -, based on the
+choices you make on the [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+and
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+pages. Verb types allowing dropped arguments should be specified as
+\[OPT +\], while verb types that do not allow dropped arguments, should
+be specified as \[OPT -\]. Feature OVERT-ARG will appear on
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page if you have indicated that your language has markers that are
+required for dropped arguments and that are optional/not permitted for
+overt arguments. s allowing dropped arguments should be specified as
+\[OPT +\], while verb types that do not allow dropped arguments, should
+be specified as \[OPT -\]. And, vice versa, a feature DRP-ARG will
+appear on
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page if you have indicated that your language has markers that are
+required for overt arguments and that are optional/not permitted for
+dropped arguments.
+
+Below is a snippet of code related to Argument Optionality in choices
+file for a language with lexically-based subject dropping:
+
+    section=arg-opt
+    subj-drop=subj-drop-lex
+    subj-mark-drop=subj-mark-drop-not
+    subj-mark-no-drop=subj-mark-no-drop-not
+    subj-con=subj-con-always
+
+Below is a snippet of code related to Argument Optionality in choices
+file for a language with context dependent subject dropping:
+
+    subj-con=subj-con-some
+    context1 feat1 name=tense
+    context1 feat1 value=past
+    context1 feat1 head=verb
+    context1 feat2 name=person
+    context1 feat2 value=3rd
+    context1 feat2 head=subj
+
+Below are snippets of code related to Argument Optionality in matrix.tdl
+and in the your\_language\_name.tdl files (given no additional
+information comes from the lexicon and morphology libraries).
+
+In order to model argument optionality a unary phrase structure rule was
+used to shorten the valence list(s) of the mother. As a result, for the
+languages allowing object dropping, in addition to a
+**head-comps-phrase** rule, a **head-opt-comps-phrase** rule was added.
+The primary function of this unary rule is to empty the COMPS list
+without a complement being present. A similar analysis was adopted for
+languages allowing subject dropping. Currently the Argument Optionality
+library allows user to cover various combinations of lexical, context,
+and affix co-occurrence restrictions involved in argument realization
+for different languages. For more information about the analyses
+implemented in the Argument Optionality library please refer to Chapter
+4 in [Saleem 2010](http://www.delph-in.net/matrix/saleem-thesis.pdf) and
+[Saleem and Bender
+2010](http://aclweb.org/anthology-new/C/C10/C10-2123.pdf).
 
 # Upcoming Work
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe any
-    modifications to or enhancements of this library that are either in
-    progress or planned. \]</span>
+Some of the possible improvements to Argument Optionality section in
+Grammar Matrix Customization system include coverage of languages, in
+which pronominal subjects are expressed by clitics with variable hosts
+or by subject pronouns that occur in a different syntactic position from
+full noun phrase subjects. Another possible improvement of Argument
+Optionality section of Grammar Matrix Customization is the coverage of
+semantic factors influencing the argument optionality strategies
+employed by different languages. All of these improvements would benefit
+the word order section as well, as they would require applying
+changes/extensions to the word order library.
 
 # References
+
+Asher, R.E. 1985. Tamil. Croom Helm, London.
+
+-   bibtex:
+
+    @book{Asher:1985,  
+    author = {R. E. Asher},  
+    year = {1985},  
+    title = {Tamil},  
+    publisher = {London: Croom Helm}  
+    }
 
 Saleem, Safiyyah. 2010. [Argument Optionality: A New Library for the
 Grammar Matrix Customization
