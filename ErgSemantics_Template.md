@@ -1,4 +1,4 @@
-# ESD Testsuite Examples
+# ESD Test Suite Examples
 
 # Linguistic Characterization
 
