@@ -30,13 +30,15 @@ full reference and .bib entry can be found
 The [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
 page allows you to specify strategy/strategies that your language uses
-to form matrix yes-no questions. You can either choose from three
-pre-defined options below or skip this section entirely, in which case
-your grammar will not include a question-forming strategy.
+to form matrix (not embedded) yes-no questions. You can either choose
+from three pre-defined options below or skip this section entirely, in
+which case your grammar will not include a question-forming strategy.
 
 Grammar Matrix customization system offers three pre-defined options for
 strategies employed to form matrix yes/no questions, described in more
-detail below.
+detail below. Please note that matrix yes/no questions formation using
+intonation is not covered yet.  
+  
 
 **A separate question particle**
 
@@ -86,48 +88,34 @@ page reflected in this line:
     q-part-order=after
 
 thus requiring a later modification of russian.tdl file to reflect the
-real position of the particle in the sentence.
+real position of the particle in the sentence.  
+  
 
 **Verbal inflection**
 
 Verbal inflection is another strategy used by languages to form matrix
 yes/no questions. Please note that if you indicate that your language
 uses verbal inflection, your starter grammar will include a feature
-\[QUESTION plus\], which can be used on the
-
-, your starter grammar will include the features \[TENSE tense\],
-\[ASPECT aspect\], \[SITUATION situation\], and \[MOOD mood\], with
-values based on the choices you make on the [Matrix Yes/No
-Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
-customization page.
-
--   **Verbal inflection**: Checking this box enables a features called
-    question with possible value plus for use in defining morphemes on
-    the lexicon page. Defining morphemes that specify \[QUESTION plus\]
-    will produce lexical rules that add the semantics of questions.  
-      
+\[QUESTION\], which will appear when you fill out the section Verb Types
+later on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page. For each verb that you define on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page you will be able to define the feature QUESTION and its value as
+plus, as well as indicate that it is specified on the verb.  
+  
 
 **Subject-verb inversion**
 
--   **Subject-verb inversion**:  
+Some languages use subject-verb inversion of a subject with verb to form
+matrix yes/no questions. If your language employs the same strategy,
+please select which verbs are inverted from options below:
 
-    -   main verbs only  
+-   main verbs only  
 
-    -   auxiliaries only  
+-   auxiliaries only  
 
-    -   any verb.  
-
-If your language uses a separate question particle to form matrix yes/no
-questions, please specify whether this question particle occupies an
-initial or final position in the sentence. If this question particle
-occupies a different position in the sentence, you can skip this
-section. An example of a question clitic that occupies neither sentence
-initial, nor sentence final position is Russian clitic ***ли*** that
-usually attaches to the first constituent in the sentence. If a question
-clitic in your language behaves similarly to this Russian clitic, you
-can skip this section and move to the next one. Note that you will have
-to manually modify your grammar files accordingly, if you want your
-grammar to cover yes/no questions.
+-   any verb.  
 
 # Analyses
 
@@ -153,9 +141,9 @@ will create lexical rules adding question semantics to your grammar.
 
 If your language uses inversion of the subject and the main verb for
 yes/no question forming, this strategy is implemented through a lexical
-rule that (1). relocates the subject (SUBJ ) to the first position in
-the COMPS list, and (2). assigns a positive value to inverted feature
-INV on verbs.
+rule that (1). relocates the subject (SUBJ) to the first position in the
+COMPS list, and (2). assigns a positive value to inverted feature INV on
+verbs.
 
 If your language uses inversion of the subject and the auxiliary verb
 for yes/no question forming, this strategy is implemented through
@@ -178,10 +166,12 @@ has yet to be reworked and put on a firm typological foundation. While
 there is no current plans to do so, this would make a good MA/MS-sized
 thesis topic.
 
-(from Bender & Flickinger 2005: "Future work on this module includes
-support for ‘intonation questions’, where the same string can be
-associated with either proposition or question semantics, as well as the
-integration of declarative/interrogative punctuation contrasts."
+A possible improvement to Grammar Matrix customization system would be
+added support for ‘intonation questions’, associating the same string
+with either proposition or question semantics (note from VG: I took this
+from Bender & Flickinger 2005, but don't we already do it? at least
+partially?), as well as the integration of declarative/interrogative
+punctuation contrasts."
 
 # References
 
