@@ -7,8 +7,6 @@ asterisk), so as to not interfere with access control.
 To sign up for the 2012 DELPH-IN Summit in Sofia, Bulgaria, please see
 the [SofiaParticipants](SofiaParticipants) page.
 
--   [PeterAdolphs](PeterAdolphs)
-
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
