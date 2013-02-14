@@ -135,4 +135,8 @@ four interface representations shown in the above.
 
 # Validation
 
--   14-feb-14: \#12918 @ login.coli.uni-saarland.de \[oe\]
+The basic functionality of the LOGON tree, as exmplified in the examples
+above is periodically validated (as long as we recommend everyone use
+the *trunk*; more testers would be welcome):
+
+-   14-feb-13: \#12918 @ login.coli.uni-saarland.de \[oe\]
