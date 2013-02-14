@@ -352,8 +352,7 @@ Cambridge University Press.
     @book{Comrie:1985,  
     author = {Bernard Comrie},  
     year = {1985},  
-    title = {tense},  
-    location = {tense},  
+    title = {Tense},  
     publisher = {Cambridge \[Cambridgeshire\]; New York: Cambridge
     University Press}  
     }
