@@ -139,4 +139,4 @@ The basic functionality of the LOGON tree, as exmplified in the examples
 above is periodically validated (as long as we recommend everyone use
 the *trunk*; more testers would be welcome):
 
--   14-feb-13: \#12918 @ login.coli.uni-saarland.de \[oe\]
+-   2012/02/14: \#12918 @ login.coli.uni-saarland.de \[oe\]
