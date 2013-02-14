@@ -346,6 +346,20 @@ hierarchy of the feature value accordingly. See the [analysis
 section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
 impact on the type hierarchy.
 
+### Argument Structure
+
+The argument structure drop-box allows you to indicate whether a verb is
+transitive or intransitive. Depending on the definitions you provided on
+the
+[case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
+page, the drop-box also provides the standard case marking of your
+language's subjects and objects.
+
+If you want to define a verb with non-standard case marking (e.g. a verb
+with dative objects in a nominative-accusative language), you can select
+the option (case unspecified). You can then specify the case marking on
+subject and object using 'features'.
+
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
     of the various options provided in this library in terms of the
