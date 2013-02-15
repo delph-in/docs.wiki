@@ -1,11 +1,5 @@
 # Documentation for the Grammar Matrix Customization Yes/No Questions Library
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe the effects
-    of the various options provided in this library in terms of the
-    behavior of the grammar. It is also a good place for tips on how to
-    get the most from the library. \]</span>
-
 # Introduction
 
 This document explains how to fill out the [Matrix Yes/No
@@ -30,19 +24,20 @@ full reference and .bib entry can be found
 The [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
 page allows you to specify strategy/strategies that your language uses
-to form matrix (not embedded) yes-no questions. You can either choose
-from three pre-defined options below or skip this section entirely, in
-which case your grammar will not include a question-forming strategy.
+to form matrix (i.e. not embedded) yes-no questions. You can either
+choose from three pre-defined options below or skip this section
+entirely, in which case your grammar will not include a question-forming
+strategy.
 
 Grammar Matrix customization system offers three pre-defined options for
 strategies employed to form matrix yes/no questions, described in more
-detail below. Please note that matrix yes/no questions formation using
-intonation is not covered yet.  
+detail below. Please note that forming matrix yes/no questions strategy
+using intonation is not covered yet.  
   
 
 **A separate question particle**
 
-First strategy used by languages to form matrix yes/no questions
+First strategy employed by languages to form matrix yes/no questions
 described on the [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
 page is the use of a separate question particle. Question particles can
@@ -53,10 +48,14 @@ offers two pre-defined options for question particle positions:
 
 -   sentence final  
 
-If a question particle in your language occupies some other position,
-you can still choose one of the pre-defined options below and later
-manually modify your\_language.tdl file. Please also add the spelling of
-the question particle as requested on the [Matrix Yes/No
+If a question particle in your language occupies a position other than
+sentence initial or sentence final, you can still choose one of the
+pre-defined options above and later manually modify your\_language.tdl
+file.
+
+If you indicate that your language uses a separate question particle to
+form questions, you will also need to add the spelling of the question
+particle as requested on the [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
 page.
 
@@ -72,7 +71,7 @@ one of the options above (sentence initial or sentence final) and
 manually edit your\_language.tdl file later.
 
 Below is a snippet of code from choices file related to question
-formation in Russian:
+formation in a language like Russian:
 
     section=matrix-yes-no
     q-part=on
@@ -80,24 +79,24 @@ formation in Russian:
     q-part-orth=li
     q-inv-verb=main
 
-Note that a sentence final position is chosen for the question particle
-on the [Matrix Yes/No
+Note that a sentence final position chosen for the question particle on
+the [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
-page reflected in this line:
+page is reflected in this line:
 
     q-part-order=after
 
-thus requiring a later modification of russian.tdl file to reflect the
-real position of the particle in the sentence.  
+Choosing sentence final position for the clitic requires a later
+modification of your\_language.tdl file to reflect the actual position
+of the particle in the sentence.  
   
 
 **Verbal inflection**
 
 Verbal inflection is another strategy used by languages to form matrix
-yes/no questions. Please note that if you indicate that your language
-uses verbal inflection, your starter grammar will include a feature
-\[QUESTION\], which will appear when you fill out the section Verb Types
-later on the
+yes/no questions. Please note that if you select the verbal inflection
+option, your starter grammar will include a feature \[QUESTION\], which
+will appear when you fill out the **Verb Types** section later on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 page. For each verb that you define on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
@@ -107,9 +106,10 @@ plus, as well as indicate that it is specified on the verb.
 
 **Subject-verb inversion**
 
-Some languages use subject-verb inversion of a subject with verb to form
-matrix yes/no questions. If your language employs the same strategy,
-please select which verbs are inverted from options below:
+Some languages use subject-verb inversion to form matrix yes/no
+questions. If your language employs subject-verb inversion strategy,
+please select which verbs (main, auxiliary, or all verbs) are inverted
+from options provided below:
 
 -   main verbs only  
 
@@ -125,8 +125,6 @@ customization page will also affect the lexical types
 (your\_language\_name.tdl file) and possibly inflectional rules
 (irules.tdl file).
 
-**Verbal inflection**
-
 As mentioned in the questionnaire, if your language uses verbal
 inflection for yes/no matrix question forming and you choose a
 corresponding option on the [Matrix Yes/No
@@ -136,8 +134,6 @@ value \[PLUS\] to be used in defining morphemes on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 page. If/when you define a morpheme with value \[QUESTION plus\], this
 will create lexical rules adding question semantics to your grammar.
-
-**Subject-verb inversion**
 
 If your language uses inversion of the subject and the main verb for
 yes/no question forming, this strategy is implemented through a lexical
@@ -166,12 +162,14 @@ has yet to be reworked and put on a firm typological foundation. While
 there is no current plans to do so, this would make a good MA/MS-sized
 thesis topic.
 
-A possible improvement to Grammar Matrix customization system would be
-added support for ‘intonation questions’, associating the same string
-with either proposition or question semantics (note from VG: I took this
-from Bender & Flickinger 2005, but don't we already do it? at least
-partially?), as well as the integration of declarative/interrogative
-punctuation contrasts."
+One of the possible improvements to **Matrix Yes/No Questions** library
+by Grammar Matrix customization system would be added support for
+questions formed by intonation. This would imply associating the same
+string with either proposition or question semantics *(VG NOTE:
+prop-or-ques? we have it already. was something else meant here?)*.
+Another possible improvement to Matrix Yes/No Questions coverage by
+Grammar Matrix customization system would be to provide support for
+declarative/interrogative punctuation contrasts.
 
 # References
 
@@ -180,22 +178,11 @@ Dissertation.
 
 -   bibtex:
 
-    @phdthesis{King:1995, author = {T. H. King}, year = {1995}, title =
-    {Configuring Topic and Focus in Russian} }
-
-Jeju Island, Korea.
-
--   bibtex:
-
-    @article{Bender & Flickinger:05,  
-    author = {Bender, E., & Flickinger, D.},  
-    year = {2005},  
-    title = {Rapid prototyping of scalable grammars: Towards modularity
-    in extensions to a language-independent core},  
-    conference = {In Proceedings of the 2nd International Joint
-    Conference on Natural Language Processing IJCNLP-05
-    (Posters/Demos)},  
-    location = {Jeju Island, Korea} }
+    @phdthesis{King:1995,  
+    author = {T. H. King},  
+    year = {1995},  
+    title = {Configuring Topic and Focus in Russian}  
+    }
 
 Bender, E., & Flickinger, D. 2005. [Rapid prototyping of scalable
 grammars: Towards modularity in extensions to a language-independent
@@ -213,4 +200,5 @@ Language Processing IJCNLP-05 (Posters/Demos), Jeju Island, Korea.
     conference = {In Proceedings of the 2nd International Joint
     Conference on Natural Language Processing IJCNLP-05
     (Posters/Demos)},  
-    location = {Jeju Island, Korea} }
+    location = {Jeju Island, Korea}  
+    }
