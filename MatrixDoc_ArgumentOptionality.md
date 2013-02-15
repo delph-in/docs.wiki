@@ -160,7 +160,7 @@ can be dropped with any verb or only with certain verbs:
 
     -   lexically licensed  
 
-If your language allows object dropping for all verbs, i.e. Tamil or
+If your language allows object dropping for all verbs, e.g. Tamil or
 Arabic, then select the first option "always allowed." If your language
 allows object dropping only for certain verbs, then select the second
 option "lexically licensed." English is an example of a language that
