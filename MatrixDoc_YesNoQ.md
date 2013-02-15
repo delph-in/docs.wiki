@@ -29,10 +29,11 @@ choose from three pre-defined options below or skip this section
 entirely, in which case your grammar will not include a question-forming
 strategy.
 
-Grammar Matrix customization system offers three pre-defined options for
-strategies employed to form matrix yes/no questions, described in more
-detail below. Please note that forming matrix yes/no questions strategy
-using intonation is not covered yet.  
+Grammar Matrix customization system offers three options for strategies
+employed to form matrix yes/no questions, described in more detail
+below. You can select any number of these options. Please note that
+forming matrix yes/no questions strategy using intonation is not covered
+yet.  
   
 
 **A separate question particle**
@@ -42,7 +43,8 @@ described on the [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
 page is the use of a separate question particle. Question particles can
 occupy different positions in the sentence. Grammar Matrix currently
-offers two pre-defined options for question particle positions:
+offers two pre-defined options for question particle position in the
+sentence:
 
 -   sentence initial  
 
@@ -67,11 +69,11 @@ second or third position in the sentence. Since Grammar Matrix
 customization system does not currently cover question particles that
 are neither sentence initial, nor sentence final, the best solution for
 a question formation strategy for a language like Russian is to choose
-one of the options above (sentence initial or sentence final) and
-manually edit your\_language.tdl file later.
-
-Below is a snippet of code from choices file related to question
-formation in a language like Russian:
+one of the options above (sentence initial or sentence final). Below is
+a snippet of code from choices file related to question formation in a
+language like Russian, with the sentence final position option chosen
+for the question particle, as reflected in the third line:
+**q-part-order=after**):
 
     section=matrix-yes-no
     q-part=on
@@ -79,16 +81,9 @@ formation in a language like Russian:
     q-part-orth=li
     q-inv-verb=main
 
-Note that a sentence final position chosen for the question particle on
-the [Matrix Yes/No
-Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
-page is reflected in this line:
-
-    q-part-order=after
-
-Choosing sentence final position for the clitic requires a later
-modification of your\_language.tdl file to reflect the actual position
-of the particle in the sentence.  
+As noted above, choosing sentence final position for the question
+particle will require a later modification of your\_language.tdl file to
+reflect the actual position of this particle in the sentence.  
   
 
 **Verbal inflection**
@@ -101,7 +96,7 @@ will appear when you fill out the **Verb Types** section later on the
 page. For each verb that you define on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 page you will be able to define the feature QUESTION and its value as
-plus, as well as indicate that it is specified on the verb.  
+"plus", as well as indicate that it is specified on the verb.  
   
 
 **Subject-verb inversion**
@@ -115,7 +110,11 @@ from options provided below:
 
 -   auxiliaries only  
 
--   any verb.  
+-   any verb  
+
+For more information on analyses and implementation of the matrix yes/no
+question forming strategies described above please refer to
+[Analyses](/MatrixDoc/YesNoQ#Analyses) section below.
 
 # Analyses
 
@@ -153,6 +152,11 @@ for questions because of this constraint in matrix.tdl:
 
     interrogative-clause := basic-non-rel-clause & 
       [ SYNSEM.LOCAL.CONT.HOOK.INDEX.SF ques ].
+
+Please refer to [Bender and Flickinger
+2005](http://faculty.washington.edu/ebender/papers/modules05.pdf) for
+additional information on the matrix yes/no questions and other
+libraries in Grammar Matrix Customization system.
 
 # Upcoming Work
 
