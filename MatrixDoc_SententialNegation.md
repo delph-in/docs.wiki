@@ -17,7 +17,7 @@ Matrix Customization System (Bender et al., 2002; Bender and Flickinger,
 questionnaire can be found
 [here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
 
-# Citing the Person Library
+# Citing the Sentential Negation Library
 
 The standard reference for the Sentential Negation Library and its
 implementations is Crowgey 2012. The full reference and .bib entry can
