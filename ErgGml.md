@@ -139,6 +139,14 @@ Redefined elements:
 | Image                                  | ⌊✎⌋                                       |                                                                                                       | \[\[File:image.jpg\]\]                                                                         |
 | Preformatted text                      | ⌊πtextπ⌋                                  |                                                                                                       | &lt;pre&gt;text&lt;/pre&gt;, &lt;poem&gt;text&lt;/poem&gt; or a line starting with whitespace  |
 
+# Revision History
+
+GML has evolved through three revisions so far (as of February 2013): A
+first and incomplete version 0.1 was presented in Ytrestøl et al.
+(2010); a greatly extended version was developed in Solberg (2012), and
+shortly after moderately refined (for increased readability) as the
+current version 1.0 (documented above).
+
 We might also want to consider the [Text Encoding
 Initiative](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html)
 -- though that's an awful lot of types!
