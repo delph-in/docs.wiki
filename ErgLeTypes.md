@@ -51,7 +51,7 @@ of complements is taken to be the unmarked order.
 | ap     | adjective phrase                                               |
 | prd    | predicative phrase, including VP, AP, PP                       |
 | p      | particle, semantically empty                                   |
-| it     | Expletive "it"                                                 |
+| it     | expletive "it"                                                 |
 | nb     | nominal phrase, not yet specifier-saturated                    |
 | adv    | adverb phrase                                                  |
 | vpslnp | verb phrase containing an NP gap                               |
