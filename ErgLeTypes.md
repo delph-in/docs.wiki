@@ -8,8 +8,8 @@ SEM-I (semantic interface) should be relevant for external applications.
 
 ## Names of types
 
-As of the renaming in July 2006, all leaf types have names consisting of
-three or four fields, as follows, each separated by an underscore:
+All leaf types have names consisting of three or four fields, as
+follows, each separated by an underscore:
 
 |                |             |                        |      |
 |----------------|-------------|------------------------|------|
