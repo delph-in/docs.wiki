@@ -77,4 +77,4 @@ subject.
 
 Documentation on each lexical type, along with examples from
 manually-annotated treebanks, can be found
-[here.](http://lingo.stanford.edu/~danf/cgi-bin/ERG_0907/list.cgi)
+[here.](http://lingo.stanford.edu/~danf/cgi-bin/ERG_1212/list.cgi)
