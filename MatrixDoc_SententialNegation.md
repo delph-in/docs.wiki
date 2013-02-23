@@ -40,21 +40,29 @@ Work](/MatrixDoc/SententialNegation#Upcoming_Work) section.
 
 Please note that this part of the questionnaire is for describing
 **sentential negation**, and not **constituent negation**. Examples of
-the two different negation types, referring to which part of the
-sentence is negated, i.e. the entire sentence in **sentential negation**
-or only a constituent in **constituent negation** are below:  
+these two different types of negation, referring to which part of the
+sentence is being negated, i.e. the entire sentence in **sentential
+negation** or only a constituent in **constituent negation** are
+below:  
 
 -   Sentential negation: *John did not read the book*.  
 
 -   Constituent negation: *John asked Mary not to enter the house*.  
 
-You will be able to specify values for negation (plus or minus) and what
-part of speech it is specified on in the verb types and auxiliary verb
-types on the
+After you select a negation strategy as applicable to your language on
+the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+page, you will be able to specify values for negation (plus or minus)
+and what part of speech it is specified on in the verb types and
+auxiliary verb types on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 page and in the lexical rule types on
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-page. Choosing \[NEGATION plus\]
+page. Please refer to the
+[Analyses](/MatrixDoc/SententialNegation#Analyses) section below for
+more information about choices you make on the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+page and how they affect the semantics of lexical items.
 
 The [Sentential
 Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
@@ -200,25 +208,32 @@ language:
 Sentential negation is a complicated phenomenon in terms of the variety
 of negation strategies employed by world languages. The number of
 negation markers, their positions within the sentence, their
-morphosyntactic roles vary tremendously from language to language.
-strategies, number of morphemes used for negation, and their position
-within the sentence vary from language to language. The Negation library
-of the Grammar Matrix Customization system was developed and continues
-to be extended to provide a broader coverage of negation across various
-languages.
+morphosyntactic roles vary tremendously from language to language. The
+Negation library of the Grammar Matrix Customization system was
+developed and continues to be extended to provide a broader coverage of
+negation across various languages.
 
 # Analyses
 
-When you define negation values, your starter grammar will include the
-features \[ \], \[ \], \[ \], and \[ \], with values based on the
-choices you make on the [Sentential
-Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
-customization page.
+To cover various negation strategies employed by languages, eight
+lexical rules were implemented in Grammar Matrix: **basic-infl-neg**,
+**val-and-cont-change-infl-neg-rule**, **form-change-neg-rule**,
+**comps-change-neg-rule**, **neg-sat-trigger-rule**,
+**val-change-neg-rule-1**, **val-change-neg-lex-rule-2**,
+**val-change-neg-sat-trigger-rule**. Additionally, two auxiliaries for
+constructions head-comp-neg and head-mod-neg were created in addition to
+the auxiliaries already existing in Grammar Matrix, as well as several
+free lexical items to implement complement and modifiers. You can find a
+detailed description of each rule, as well as of the lexical items
+created to provide a broader coverage of negation in the section 5.2.1
+in Crowgey 2012.
 
-Below is a snippet of code related to Negation from choices file for a
-language that uses one overt morpheme for negation, which is expressed
-through inflection and with a HEAD feature \[NEGATED luk\] enabled in
-the Asymmetric Negation section:
+The negation strategies you choose on the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+page are stored in the choices file. Below is a snippet of code related
+to Negation from choices file for a language that uses one overt
+morpheme for negation, which is expressed through inflection and with a
+HEAD feature \[NEGATED luk\] enabled in the Asymmetric Negation section:
 
     section=sentential-negation
     neg-exp=1
@@ -228,6 +243,25 @@ the Asymmetric Negation section:
     neg-mod=vp
     neg-order=before
     neg-adv-orth=adverb_modifier
+
+When you define negation values on the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+customization page, your starter grammar unlocks the features \[negation
+plus\] and \[negation minus\] available for your use on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+and on the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+pages.
+
+Feature \[negation plus\] allows you to add negative semantics to the
+lexical rule types as applicable to your language. Feature \[negation
+minus\] allows you to specify lexical items that are incompatible with
+negation, i.e. disallow negation. For example, if you choose a 'simple',
+'negation by inflection' strategy on the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+page, specifying \[negation plus\] on a bound inflector on the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+page adds negative semantics to that lexical rule type.
 
 Please refer to Chapter 4 in Crowgey 2012 for more information on
 Analyses.
