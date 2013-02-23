@@ -309,7 +309,7 @@ inflectional rules (irules.tdl file).
 **Note** that feature values defined on the lexicon and morphology
 libraries may affect the hierarchies of Tense, Aspect, and Mood.
 Underspecifications in the lexicon or morphosyntax will automatically be
-integrated in the hierarchies of Tense, Aspect, and Mood': you do not
+integrated in the hierarchies of Tense, Aspect, and Mood: you do not
 need to define these explicitly on the [Tense, Aspect, and
 Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-mood)
 page.
