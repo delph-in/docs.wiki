@@ -60,13 +60,17 @@ The coverage of sentential negation in Grammar Matrix is based on the
 assumption that the sentential negation usually requires presence of
 overt negation morphemes. The pre-defined options describing the number
 of overt morphemes required for sentential negation that Grammar Matrix
-customization system provides to you are:
+customization system provides to you are:  
 
 -   zero
+
 -   simple
+
 -   bipartite
+
 -   tripartite
--   more?!
+
+-   more?!  
 
 These five negation strategies are described in more detail below:
 
@@ -85,7 +89,8 @@ These five negation strategies are described in more detail below:
     select this option, you will be provided with the menu allowing you
     to describe this negation morpheme in more detail. You will be
     presented with four options indicating the grammatical means through
-    which it can be expressed:
+    which it can be expressed:  
+      
 
     -   Inflection  
 
@@ -94,6 +99,7 @@ These five negation strategies are described in more detail below:
     -   Independent adverb  
 
     -   Selected adverb  
+          
 
     The pre-defined options above allow to model the single negation
     marker in your language through **inflection** of the verb
