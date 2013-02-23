@@ -1,11 +1,5 @@
 # Documentation for the Grammar Matrix Customization Sentential Negation Library
 
--   \[ This documentation is under construction. When it is more
-    complete, this section should describe the effects of the various
-    options provided in this library in terms of the behavior of the
-    grammar. It is also a good place for tips on how to get the most
-    from the library. \]
-
 # Introduction
 
 This document explains how to fill out the [Sentential
@@ -49,41 +43,24 @@ below:
 
 -   Constituent negation: *John asked Mary not to enter the house*.  
 
-After you select a negation strategy as applicable to your language on
-the [Sentential
-Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
-page, you will be able to specify values for negation (plus or minus)
-and what part of speech it is specified on in the verb types and
-auxiliary verb types on the
-[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-page and in the lexical rule types on
-[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-page. Please refer to the
-[Analyses](/MatrixDoc/SententialNegation#Analyses) section below for
-more information about choices you make on the [Sentential
-Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
-page and how they affect the semantics of lexical items.
-
 The [Sentential
 Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
 page in Matrix Customization questionnaire is divided into three
 sections, allowing you to specify the **number of morphemes** required
 for sentential negation in your language in the first section, describe
 the negation morphemes in more detail, and model **asymmetric negation**
-if applicable to your language in the second section. Please note that
-the third section appears only after you have completed the first
-section of the questionnaire, i.e. have chosen the number of morphemes
-required for sentential negation in your language. The options provided
-to you in the third section are defined according to the number of
-morphemes you have selected in the first section.
+if applicable to your language. Please note that the section describing
+negation morphemes in detail is defined by the negation strategy you
+selected in the first section and appears only after you made that
+selection.
 
 **Number of morphemes**
 
 The coverage of sentential negation in Grammar Matrix is based on the
 assumption that the sentential negation usually requires presence of
-overt negation morphemes. The pre-defined options for the number of
-overt morphemes required for sentential negation in your language that
-Grammar Matrix customization system provides to you are:
+overt negation morphemes. The pre-defined options describing the number
+of overt morphemes required for sentential negation that Grammar Matrix
+customization system provides to you are:
 
 -   zero
 -   simple
@@ -93,7 +70,7 @@ Grammar Matrix customization system provides to you are:
 
 These five negation strategies are described in more detail below:
 
-**Negation without an overt marker** (option "zero" above)  
+**Negation without an overt marker** ("zero" negation)  
 
 -   If you are modeling a language that does not use an overt marker for
     negation, e.g. Dravidian language Historical Kannada, which marks
@@ -101,34 +78,34 @@ These five negation strategies are described in more detail below:
     in the affirmative constructions), please select the first option
     "**zero**".
 
-**Simple negation** (option "simple" above)  
+**Simple negation**  
 
 -   If you are modeling a language that uses a single overt marker for
     negation, please select the second option "**simple**." If you
     select this option, you will be provided with the menu allowing you
     to describe this negation morpheme in more detail. You will be
-    presented with four options indicating whether this negation marker
-    is expressed in your language through:
+    presented with four options indicating the grammatical means through
+    which it can be expressed:
 
--   Inflection  
+    -   Inflection  
 
--   Negative auxiliary verb  
+    -   Negative auxiliary verb  
 
--   Independent adverb  
+    -   Independent adverb  
 
--   Selected adverb  
+    -   Selected adverb  
 
     The pre-defined options above allow to model the single negation
     marker in your language through **inflection** of the verb
     (auxiliary, main, or finite verb), a separate **negative auxiliary
     verb**, or an **adverb** (independent adverb or selected adverb). An
     **independent adverb** is an adverb that modifies a V, a VP, or S.
-    If you choose that option, you can also select what the adverb
-    attaches to and on which side it attaches. A **selected adverb** is
-    an adverb that is a complement selected by a verb (auxiliary, main,
-    or finite verb).
+    If you choose this option, you can also select part of the sentence,
+    to which the adverb attaches, as well as on which side of this
+    word/phrase it attaches. A **selected adverb** is an adverb that is
+    a complement selected by a verb (auxiliary, main, or finite verb).
 
-**Bipartite negation** (option "bipartite" above)  
+**Bipartite negation**  
 
 -   If you are modeling a language that uses two overt markers for
     negation, please select the second option "**bipartite**." As
@@ -137,19 +114,18 @@ These five negation strategies are described in more detail below:
     difficulties in this section. If you select **bipartite** negation,
     you will be provided with several options on how to model sentential
     negation using two overt markers in your language, particularly the
-    morphosyntax of these morphemes and their interactions. An example
-    of the use of NEG1 and NEG2 morphemes is for languages in which one
-    morpheme is the main contributor of negation semantics to the
-    sentence (NEG1) and the second morpheme works as a resumptive or
-    specifying marker (NEG2). Next, you can specify for each of these
-    morphemes, NEG1 and NEG2, whether they are bound, or they are free
-    and are the syntactic head, or are free and are the syntactic
-    complement, or, finally, they are free and are the syntactic
-    modifier. Depending on the selections you make in this section,
-    different options will appear and you will be instructed how to
-    proceed in each case.
+    morphosyntax of these morphemes and their interactions. NEG1 is for
+    the morpheme that is the main contributor of negation semantics to
+    the sentence, while the NEG2 is for the second morpheme that works
+    as a resumptive or specifying marker. Next, you can specify for each
+    of these morphemes, NEG1 and NEG2, whether they are bound, or they
+    are free and are the syntactic head, or they are free and are the
+    syntactic complement, or, finally, they are free and are the
+    syntactic modifier. Depending on the selections you make in this
+    section, different options will appear and you will be instructed
+    how to proceed in each case.
 
-**Tripartite negation** (option "tripartite" above)  
+**Tripartite negation**  
 
 -   If you are modeling a language that uses three overt markers for
     negation, please select the third option "**tripartite**." An
@@ -158,7 +134,7 @@ These five negation strategies are described in more detail below:
     [Upcoming Work](/MatrixDoc/SententialNegation#Upcoming_Work)
     section.
 
-**Negation with more than 3 overt markers** (option "more?!" above)  
+**Negation with more than 3 overt markers**  
 
 -   Finally, if you encounter a language that uses more than three overt
     markers for negation, please let us know by e-mailing to matrix-dev
@@ -174,8 +150,7 @@ allowed/disallowed in your language, you can model it in the
 **Asymmetric Negation** section on the [Sentential
 Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
 questionnaire page. You will need to click on the arrow in the option
-provided to you by Matrix Customization system questionnaire (repeated
-below):
+provided to you by Matrix Customization system questionnaire:
 
 -   ► asymmetric\_negation\_options  
 
@@ -189,19 +164,37 @@ language:
     the **Asymmetric Negation** section on the [Sentential
     Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
     questionnaire page:  
+      
 
     -   Enable a HEAD feature (\[NEGATED luk\]) which is appropriate for
         heads of type verb.  
+          
 
     2). You can also model negation through agreement. For more
-    information about modeling asymmetric negation through agreement,
-    i.e. Maung negation that requires presence of irrealis mood marker,
-    you can click on assymetric\_negation\_help arrow provided to you on
-    the [Sentential
+    information and examples on modeling asymmetric negation through
+    agreement, please click on assymetric\_negation\_help arrow provided
+    to you on the [Sentential
     Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
     page of the Grammar Matrix Customization questionnaire:  
+      
 
     -   ► asymmetric\_negation\_help  
+          
+
+After you select a negation strategy as applicable to your language on
+the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+page, you will be able to specify values for negation (plus or minus)
+and what part of speech it is specified on in the verb types and
+auxiliary verb types on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page and in the lexical rule types on
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+page. Please refer to the
+[Analyses](/MatrixDoc/SententialNegation#Analyses) section below for
+more information about choices you make on the [Sentential
+Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
+page and how they affect the semantics of lexical items.
 
 # Motivation
 
@@ -221,12 +214,11 @@ lexical rules were implemented in Grammar Matrix: **basic-infl-neg**,
 **comps-change-neg-rule**, **neg-sat-trigger-rule**,
 **val-change-neg-rule-1**, **val-change-neg-lex-rule-2**,
 **val-change-neg-sat-trigger-rule**. Additionally, two auxiliaries for
-constructions head-comp-neg and head-mod-neg were created in addition to
-the auxiliaries already existing in Grammar Matrix, as well as several
-free lexical items to implement complement and modifiers. You can find a
-detailed description of each rule, as well as of the lexical items
-created to provide a broader coverage of negation in the section 5.2.1
-in Crowgey 2012.
+constructions **head-comp-neg** and **head-mod-neg** were added to the
+auxiliaries already existing in Grammar Matrix, as well as several free
+lexical items to implement complements and modifiers. You can find a
+detailed description of each rule and lexical items created to support
+negation in Grammar Matrix in the section 5.2.1 in Crowgey 2012.
 
 The negation strategies you choose on the [Sentential
 Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
@@ -283,7 +275,7 @@ coverage of negation.
 
 Other improvements to currently existing negation section include
 providing support for multiple negation constructions and EDGE
-inflection i.e. inflection that occurs at the edge of the phrase, which
+inflection, i.e. inflection that occurs at the edge of the phrase, which
 are not yet covered by Matrix Customization system.
 
 For more information about future work on negation section of the
