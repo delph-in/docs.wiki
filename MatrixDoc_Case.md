@@ -37,11 +37,11 @@ not use one of the preset case patterns provided on the basis of the
 selection for core case marking.
 
 Grammar Matrix customization system provides you with several
-pre-defined case system options, discussed in more detail below. Using
-Dixon's terminology (Dixon 1994), adapted by Drellishak for the
-development of Case library, cases are discussed in terms of the roles
-of the arguments as S (intransitive subject), A (transitive agent), and
-O (transitive patient or object).
+pre-defined case system options, discussed in more detail below.
+Following Dixon's terminology (Dixon 1994), cases are discussed in terms
+of the roles of the arguments as: A (agent of a transitive verb), O
+(patient or object of a transitive verb), and S (subject of an
+intransitive verb).
 
 -   **None**  
     Please select this option if your language does not use case system.
@@ -94,12 +94,9 @@ O (transitive patient or object).
 Next four options are the subtypes of the **split ergativity** case
 systems, which are neither nominative-accusative, nor
 ergative-absolutive. These case systems can be dependent on several
-factors: (1). Semantic nature of the main verb (**split-S** and
-**fluid-S** systems), (2). Semantic nature of the core NPs (**Split
-conditioned on features of the noun phrase arguments**), (3). Tense,
-aspect, or mood of the clause (Split conditioned on features of the
-verb), and (4). Grammatical status of the clause (is this the one not
-covered??!!) (Dixon 1994:70)  
+factors: (1). Semantic nature of the main verb, (2). Semantic nature of
+the core NPs, (3). Tense, aspect, or mood of the clause, and (4).
+Grammatical status of the clause (Dixon 1994:70).  
 
 -   **Split-S**  
 
@@ -132,12 +129,11 @@ covered??!!) (Dixon 1994:70)
 
     **Split conditioned on features of the noun phrase arguments**  
 
-    Please select this option if your language uses **Split conditioned
-    on features of the noun phrase arguments** case system, in which use
-    of case marking is determined by the nature of nominal arguments. In
-    such case systems some NPs (e.g. pronouns) have
-    nominative-accusative marking pattern, while other NPs (e.g. common
-    nouns) have ergative-absolutive marking pattern. In the menu
+    Please select this option if your language uses **split-N** case
+    system, in which use of case marking is determined by the nature of
+    nominal arguments. In such case systems some NPs (e.g. pronouns)
+    have nominative-accusative marking pattern, while other NPs (e.g.
+    common nouns) have ergative-absolutive marking pattern. In the menu
     provided to you in Grammar Matrix Customization system, please
     specify the name of the case taken by S and A (e.g., nominative,
     subjective), the name of the case taken by O (e.g. accusative,
@@ -148,42 +144,28 @@ covered??!!) (Dixon 1994:70)
     is Dyirbal.  
       
 
-------------------------------------------------------------------------
+    **Split conditioned on features of the verb**  
 
-"The third and fourth types of split are similar, both types being
-conditioned on clausal features. "
+    Please select this option if your language uses **split-V** case
+    system, in which use of case marking is determined by the nature of
+    nominal arguments. You will be able to define these features later
+    on the
+    [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+    page. In such case systems case markings are determined by the
+    tense, aspect, or mood of the clause. In the menu provided to you in
+    Grammar Matrix Customization system, please specify the name of the
+    case taken by S and A (e.g., nominative, subjective), the name of
+    the case taken by O (e.g. accusative, objective), the name of the
+    case taken by A (e.g. ergative, relative, narrative), and the name
+    of the case taken by S and O (e.g. absolutive, nominative). An
+    example of a language with **split conditioned on features of the
+    verb** case system is Indo-Iranian language Gujarati, with the
+    nominative-accusative case pattern in the imperfective aspect and
+    the ergative-absolutive case pattern in the perfective aspect.  
+      
 
--   **Split conditioned on features of the verb**  
-    (Depending on some feature of the verb (e.g. tense or aspect), the
-    core arguments are sometimes marked in a nominative-accusative
-    pattern and other times in an ergative-absolutive pattern. You will
-    have an opportunity to define these features on the Lexicon page.)
+    **Focus-case**  
 
-    -   S and A take a case named the (e.g. nominative, subjective)  
-        O takes a case named the \_ (e.g. accusative, objective)  
-        A takes a case named the \_ (e.g. ergative, relative,
-        narrative)  
-        S and O take a case named the \_ (e.g. absolutive, nominative)  
-          
-          
-
-3rd type: "The third type is conditioned on the tense, aspect, or mood
-of the clause. In many Iranian languages, for example, clauses in the
-past tense are marked in an ergative-absolutive pattern, while clauses
-in other tenses take nominative-accusative marking (Dixon 1994:100).
-Gujarati \[guj\] (Indo-Iranian) also has the third type of split, with
-the nominative-accusative pattern in the imperfective aspect and the
-ergative-absolutive pattern in the perfective:"
-
-4th type: "The fourth type of split is conditioned on the grammatical
-status of the clause; for example, whether it is a main or subordinate
-clause. An example of a language like this is Päri \[lkr\]
-(Nilo-Saharan), in which “S is generally treated like O but in purposive
-clauses..., S is instead treated like A.”
-
-------------------------------------------------------------------------
-
--   **Focus-case**  
     Please select this option if your language uses **focus-case**
     system, in which an additional case exists (sometimes referred to as
     **focus**), the grammatical role of which is determined by the
@@ -197,13 +179,14 @@ clauses..., S is instead treated like A.”
     accusative, objective).  
       
 
-If the predefined options above are not enough...
-
-Additional Cases
-
-If your language has any additional cases not covered above that occur
-in simple intransitive or transitive clauses (e.g. if you language has
-verbs whose O is marked by the dative), define those cases here:
+Finally, if nine pre-defined options above are not sufficient to
+describe case system in your language, you can add any number of cases
+in the **Additional Cases** section on the bottom of the
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case).
+This option is useful for implementation of quirky case verbs. An
+example would be a language with verbs whose O is marked by dative case.
+For more information about quirky case implementation please see next
+section [Tips](/MatrixDoc/Case#Tips).
 
 Further information about the options on the Case page is provided in in
 [Drellishak
@@ -244,22 +227,6 @@ of the syntactic HEAD. The cases of both arguments (subject and object)
 are specified on the verb lexical types. For case-marking adpositions
 CASE feature is also specified on the HEAD of adpositional phrases.
 
-Grammar Matrix provides several case-marking strategies in the Lexicon
-section: marking of whole NPs via case-marking adpositions, or marking
-morphologically on nouns, determiners, or both. Case-marking adpositions
-are implemented through lexical items taking nominal complements and
-specifying a particular case marking on this complement, as well as on
-the adpositional phrase. In this strategy verbs take adpositional
-phrases as their arguments, instead of noun phrases. Morphological
-marking is implemented through lexical rules. These rules take a lexical
-item as an input, apply spelling change, constrain CASE feature to have
-a particular value.
-
-for the 4 split ergativity case systems, "In order to support split
-case-marking, the Matrix customization system must be able to create
-grammars in which multiple kinds of marking, commonly the ergative and
-accusative patterns, co-exist."
-
 Below is a snippet of code related to case from choices file for a
 language with nominative-accusative case system:
 
@@ -273,6 +240,38 @@ a case system:
 
     section=case
     case-marking=none
+
+The values you assign to CASE feature will be available to use later in
+the customization system, especially the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+and
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+pages. The answers you provide on this page will determine the values
+available on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page for the CASE feature. CASE will also appear as one of the features
+of the lexical rule types on
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+page.
+
+Grammar Matrix provides several case-marking strategies in the Lexicon
+section: marking of whole NPs via case-marking adpositions, or marking
+morphologically on nouns, determiners, or both. Case-marking adpositions
+are implemented through lexical items taking nominal complements and
+specifying a particular case marking on this complement, as well as on
+the adpositional phrase. In this strategy verbs take adpositional
+phrases as their arguments, instead of noun phrases. Morphological
+marking is implemented through lexical rules. These rules take a lexical
+item as an input, apply spelling change, constrain CASE feature to have
+a particular value.
+
+Grammar Matrix conditioned on tense, aspect, mood, or the grammatical
+status of the clause all receive a similar analysis.
+
+for the 4 split ergativity case systems, "In order to support split
+case-marking, the Matrix customization system must be able to create
+grammars in which multiple kinds of marking, commonly the ergative and
+accusative patterns, co-exist."
 
 For the detailed analyses of each of the case-marking systems covered by
 Grammar Matrix Customization system please refer to [Drellishak
@@ -299,6 +298,19 @@ the nominative case marks the subject only of finite verbs. Adding
 support to the customization system for such fine interactions between
 case-marking and verb form (or between case and any other part of the
 grammar)"
+
+------------------------------------------------------------------------
+
+"The third and fourth types of split are similar, both types being
+conditioned on clausal features. "
+
+4th type: "The fourth type of split is conditioned on the grammatical
+status of the clause; for example, whether it is a main or subordinate
+clause. An example of a language like this is Päri \[lkr\]
+(Nilo-Saharan), in which “S is generally treated like O but in purposive
+clauses..., S is instead treated like A.”
+
+------------------------------------------------------------------------
 
 # References
 
