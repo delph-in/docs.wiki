@@ -150,7 +150,8 @@ covered??!!) (Dixon 1994:70)
 
 ------------------------------------------------------------------------
 
-still working on this one:
+"The third and fourth types of split are similar, both types being
+conditioned on clausal features. "
 
 -   **Split conditioned on features of the verb**  
     (Depending on some feature of the verb (e.g. tense or aspect), the
@@ -165,6 +166,20 @@ still working on this one:
         S and O take a case named the \_ (e.g. absolutive, nominative)  
           
           
+
+3rd type: "The third type is conditioned on the tense, aspect, or mood
+of the clause. In many Iranian languages, for example, clauses in the
+past tense are marked in an ergative-absolutive pattern, while clauses
+in other tenses take nominative-accusative marking (Dixon 1994:100).
+Gujarati \[guj\] (Indo-Iranian) also has the third type of split, with
+the nominative-accusative pattern in the imperfective aspect and the
+ergative-absolutive pattern in the perfective:"
+
+4th type: "The fourth type of split is conditioned on the grammatical
+status of the clause; for example, whether it is a main or subordinate
+clause. An example of a language like this is Päri \[lkr\]
+(Nilo-Saharan), in which “S is generally treated like O but in purposive
+clauses..., S is instead treated like A.”
 
 ------------------------------------------------------------------------
 
@@ -181,6 +196,14 @@ still working on this one:
     relative, narrative), and the name of the case taken by O (e.g.
     accusative, objective).  
       
+
+If the predefined options above are not enough...
+
+Additional Cases
+
+If your language has any additional cases not covered above that occur
+in simple intransitive or transitive clauses (e.g. if you language has
+verbs whose O is marked by the dative), define those cases here:
 
 Further information about the options on the Case page is provided in in
 [Drellishak
@@ -206,35 +229,76 @@ the user with nine pre-defined options describing case systems. Because
 some languages will have case systems that do not fall under the nine
 pre-defined options described above, Grammar Matrix Customization system
 also allows user to define case values themselves instead of just
-relying on the pre-defined analyses. For more information on ... please
-refer to ....
+relying on the pre-defined analyses. For more information on the
+analyses of case systems described above please refer to the
+[Analyses](/MatrixDoc/Case#Analyses) section below.
 
 # Analyses
+
+If you define a case system used in your language, your starter grammar
+will include the feature \[ CASE case \], with possible values based on
+the choices you make on the
+[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+customization page. Similar to Pollard and Sag (1994), CASE is a feature
+of the syntactic HEAD. The cases of both arguments (subject and object)
+are specified on the verb lexical types. For case-marking adpositions
+CASE feature is also specified on the HEAD of adpositional phrases.
+
+Grammar Matrix provides several case-marking strategies in the Lexicon
+section: marking of whole NPs via case-marking adpositions, or marking
+morphologically on nouns, determiners, or both. Case-marking adpositions
+are implemented through lexical items taking nominal complements and
+specifying a particular case marking on this complement, as well as on
+the adpositional phrase. In this strategy verbs take adpositional
+phrases as their arguments, instead of noun phrases. Morphological
+marking is implemented through lexical rules. These rules take a lexical
+item as an input, apply spelling change, constrain CASE feature to have
+a particular value.
 
 for the 4 split ergativity case systems, "In order to support split
 case-marking, the Matrix customization system must be able to create
 grammars in which multiple kinds of marking, commonly the ergative and
 accusative patterns, co-exist."
 
-The analyses implemented in the case library are described in
-[Drellishak
+Below is a snippet of code related to case from choices file for a
+language with nominative-accusative case system:
+
+    section=case
+    case-marking=nom-acc
+    nom-acc-nom-case-name=nominative
+    nom-acc-acc-case-name=accusative
+
+This differs from code in choices file for a language that does not use
+a case system:
+
+    section=case
+    case-marking=none
+
+For the detailed analyses of each of the case-marking systems covered by
+Grammar Matrix Customization system please refer to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 3.2.
 
 # Upcoming Work
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe any
-    modifications to or enhancements of this library that are either in
-    progress or planned. \]</span>
+\- covers only up to 2 arguments: "Blake’s definition includes an
+extremely broad range of phenomena, including the marking of
+possessives, vocatives, locatives, adverbial adjuncts, and adpositional
+complements. Implementing all of these phenomena would require an
+enormous expansion of the customization system. In order to narrow the
+range of case phenomena to a dissertation-sized project, it was
+necessary to choose a subset of the full range of case phenomena. The
+Matrix case library presented here, therefore, covers only case-marking
+of up to two mandatory arguments of verbs."
 
-"Of course, when languages are studied in sufficient depth, we find even
-more complexity in the patterns of argument-marking case. For example,
-there are nominative accusative languages, such as English and German,
-in which the nominative case marks the subject only of finite verbs.
-Adding support to the customization system for such fine interactions
-between case-marking and verb form (or between case and any other part
-of the grammar)"
+\- does not cover more complex argument-marking cases: "Of course, when
+languages are studied in sufficient depth, we find even more complexity
+in the patterns of argument-marking case. For example, there are
+nominative accusative languages, such as English and German, in which
+the nominative case marks the subject only of finite verbs. Adding
+support to the customization system for such fine interactions between
+case-marking and verb form (or between case and any other part of the
+grammar)"
 
 # References
 
