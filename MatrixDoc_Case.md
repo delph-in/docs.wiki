@@ -268,36 +268,12 @@ a particular value.
 Grammar Matrix conditioned on tense, aspect, mood, or the grammatical
 status of the clause all receive a similar analysis.
 
+------------------------------------------------------------------------
+
 for the 4 split ergativity case systems, "In order to support split
 case-marking, the Matrix customization system must be able to create
 grammars in which multiple kinds of marking, commonly the ergative and
 accusative patterns, co-exist."
-
-For the detailed analyses of each of the case-marking systems covered by
-Grammar Matrix Customization system please refer to [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 3.2.
-
-# Upcoming Work
-
-\- covers only up to 2 arguments: "Blake’s definition includes an
-extremely broad range of phenomena, including the marking of
-possessives, vocatives, locatives, adverbial adjuncts, and adpositional
-complements. Implementing all of these phenomena would require an
-enormous expansion of the customization system. In order to narrow the
-range of case phenomena to a dissertation-sized project, it was
-necessary to choose a subset of the full range of case phenomena. The
-Matrix case library presented here, therefore, covers only case-marking
-of up to two mandatory arguments of verbs."
-
-\- does not cover more complex argument-marking cases: "Of course, when
-languages are studied in sufficient depth, we find even more complexity
-in the patterns of argument-marking case. For example, there are
-nominative accusative languages, such as English and German, in which
-the nominative case marks the subject only of finite verbs. Adding
-support to the customization system for such fine interactions between
-case-marking and verb form (or between case and any other part of the
-grammar)"
 
 ------------------------------------------------------------------------
 
@@ -311,6 +287,37 @@ clause. An example of a language like this is Päri \[lkr\]
 clauses..., S is instead treated like A.”
 
 ------------------------------------------------------------------------
+
+For the detailed analyses of each of the case-marking systems covered by
+Grammar Matrix Customization system please refer to [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 3.2.
+
+# Upcoming Work
+
+Although Case library of Grammar Matrix Customization system is already
+quite flexible, providing user with 9 pre-defined case systems and
+allowing user to create additional cases, it cannot accomodate all
+analyses and could be extended.
+
+One of the limitations of the Grammar Matrix is its limited coverage of
+the more complex argument-marking cases, e.g. some fine interactions
+between case-marking and verb forms. Adding support for these
+interactions between case and verb forms (or between case and other
+parts of grammar) would provide a broader coverage of these sections of
+the Grammar Customization system, as well as make the interaction
+between them more dynamic.
+
+Another current limitation of Grammar Matrix customization system is
+lack of coverage of the syntactic ergativity. Although syntactic
+ergativity is inter-clausal and lack of its coverage does not yet affect
+grammars created by Grammar Matrix Customization system, it would be
+beneficial to implement it in the future. Providing support for
+syntactic ergativity would also aid in the enhancements to the sections
+on relative clauses, control, and binding, which can interact with
+syntactic ergativity. A possible solution to this is integration of HPSG
+analysis of syntactic ergativity that has already been developed by
+Manning and Sag (1995).
 
 # References
 
@@ -329,4 +336,30 @@ Coverage of the {G}rammar {M}atrix},
 school = {University of Washington}  
 }
 
-Dixon, 1994.
+Dixon, R. M. W. 1994. Ergativity. Cambridge: Cambridge University Press.
+
+bibtex:
+
+@book{Dixon:1994,  
+author = {R. M. W. Dixon},  
+year = {1994},  
+title = {Ergativity},  
+publisher = {Cambridge: Cambridge University Press}  
+}
+
+Manning, C. D., & Sag, I. 1995. Dissociations between Argument Structure
+and Grammatical Relations. In Lexical and Constructional Aspects of
+Linguistic Explanation, pages 63–78, CSLI.
+
+-   bibtex:
+
+    @incollection{manning:1995,  
+    author = {Christopher Manning and Ivan Sag},  
+    year = {1995},  
+    title = {Dissociations between Argument Structure and Grammatical
+    Relations},  
+    booktitle = {Lexical and Constructional Aspects of Linguistic
+    Explanation},  
+    pages = {63-78},  
+    publisher = {CSLI Publications}  
+    }
