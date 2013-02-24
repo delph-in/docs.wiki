@@ -134,6 +134,11 @@ value \[PLUS\] to be used in defining morphemes on the
 page. If/when you define a morpheme with value \[QUESTION plus\], this
 will create lexical rules adding question semantics to your grammar.
 
+Grammar Matrix customization system provides support for questions
+formed by intonation, which implies associating the same string with
+either proposition or question semantics (specified as \[prop-or-ques\]
+in your grammar).
+
 If your language uses inversion of the subject and the main verb for
 yes/no question forming, this strategy is implemented through a lexical
 rule that (1). relocates the subject (SUBJ) to the first position in the
@@ -168,11 +173,6 @@ thesis topic.
 
 One of the possible improvements to **Matrix Yes/No Questions** library
 by Grammar Matrix customization system would be added support for
-questions formed by intonation. This would imply associating the same
-string with either proposition or question semantics *(VG NOTE:
-prop-or-ques? we have it already. was something else meant here?)*.
-Another possible improvement to Matrix Yes/No Questions coverage by
-Grammar Matrix customization system would be to provide support for
 declarative/interrogative punctuation contrasts.
 
 # References
