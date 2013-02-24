@@ -90,57 +90,69 @@ O (transitive patient or object).
     (e.g. absolutive, patientive). An example of a language with
     tripartite case system is Wangkumara.  
       
+
+Next four options are the subtypes of the **split ergativity** case
+systems, which are neither nominative-accusative, nor
+ergative-absolutive. These case systems can be dependent on several
+factors: (1). Semantic nature of the main verb (**split-S** and
+**fluid-S** systems), (2). Semantic nature of the core NPs (**Split
+conditioned on features of the noun phrase arguments**), (3). Tense,
+aspect, or mood of the clause (Split conditioned on features of the
+verb), and (4). Grammatical status of the clause (is this the one not
+covered??!!) (Dixon 1994:70)  
+
+-   **Split-S**  
+
+    Please select this option if your language uses **split-S** case
+    system. In such case systems there are two types of intransitive
+    verbs: verbs with A-like marking on their arguments and verbs with
+    O-like markings on their single arguments. In the menu provided to
+    you in Grammar Matrix Customization system, please specify the name
+    of the case taken by A (e.g. ergative, agentive), and the name of
+    the case taken by O (e.g. absolutive, patientive). An example of a
+    language with split-S case system is Mandan.  
+      
       
 
-Below are two next options, both of which are subtypes of the **split
-ergativity** case systems, which are neither nominative-accusative, nor
-ergative-absolutive.  
+    **Fluid-S**  
 
-**Split-S**  
-
--   (The S argument of some intransitive verbs is marked by the same
-    case as the agent of transitives, while for other verbs the S
-    argument is marked by the same case as the patient.)  
-    A takes a case named the \_ (e.g. ergative, agentive)  
-    O takes a case named the \_ (e.g. absolutive, patientive)  
+    Please select this option if your language uses **fluid-S** case
+    system. In such case systems, in addition to the two types of verbs
+    used in the split-S languages, there are also intransitive verbs
+    with A- or O-like markings on their single arguments, depending on
+    the pragmatics. For example, if the subject controls the action,
+    then A-like marking is used on the argument. If the subject does not
+    control the action, then O-like marking is used on the argument. In
+    the menu provided to you in Grammar Matrix Customization system,
+    please specify the name of the case taken by A (e.g. ergative,
+    agentive), and the name of the case taken by O (e.g. absolutive,
+    patientive). An example of a language with fluid-S case system is
+    North Caucasian language Bats.  
       
-      
-
-<!-- -->
-
--   Please select this option if your language uses **split-S** case
-    system, a subtype of **split ergativity** case system. As mentioned
-    in the questionnaire...
-
-**Fluid-S**  
-
--   (The S argument of some intransitive verbs is marked by the same
-    case as the agent of transitives, while for other verbs the S
-    argument is marked by the same case as the patient, and for still
-    other verbs the S argument can be marked by either case, depending
-    on pragmatic factors (e.g. whether the S is perceived as being in
-    control of the action.)  
-
-    -   A takes a case named the \_ (e.g. ergative, agentive)  
-        O takes a case named the \_ (e.g. absolutive, patientive)  
-          
-          
 
     **Split conditioned on features of the noun phrase arguments**  
-    (Some classes of noun phrases (e.g. pronouns) show a
-    nominative-accusative pattern, while others (e.g. common nouns) show
-    an ergative-absolutive pattern. You will have an opportunity to
-    define these classes on the Lexicon page.)  
 
-    -   S and A take a case named the (e.g. nominative, subjective)  
-        O takes a case named the \_ (e.g. accusative, objective)  
-        A takes a case named the \_ (e.g. ergative, relative,
-        narrative)  
-        S and O take a case named the \_ (e.g. absolutive, nominative)  
-          
-          
+    Please select this option if your language uses **Split conditioned
+    on features of the noun phrase arguments** case system, in which use
+    of case marking is determined by the nature of nominal arguments. In
+    such case systems some NPs (e.g. pronouns) have
+    nominative-accusative marking pattern, while other NPs (e.g. common
+    nouns) have ergative-absolutive marking pattern. In the menu
+    provided to you in Grammar Matrix Customization system, please
+    specify the name of the case taken by S and A (e.g., nominative,
+    subjective), the name of the case taken by O (e.g. accusative,
+    objective), the name of the case taken by A (e.g. ergative,
+    relative, narrative), and the name of the case taken by S and O
+    (e.g. absolutive, nominative). An example of a language with **split
+    conditioned on features of the noun phrase arguments** case system
+    is Dyirbal.  
+      
 
-    **Split conditioned on features of the verb**  
+------------------------------------------------------------------------
+
+still working on this one:
+
+-   **Split conditioned on features of the verb**  
     (Depending on some feature of the verb (e.g. tense or aspect), the
     core arguments are sometimes marked in a nominative-accusative
     pattern and other times in an ergative-absolutive pattern. You will
@@ -154,20 +166,21 @@ ergative-absolutive.
           
           
 
-    **Focus-case**  
-    (A number of Austronesian languages, including several Philippine
-    languages, have a system where A and O are marked by cases. An
-    additional case, sometimes called the focus, is mandatory in every
-    clause and has its grammatical role assigned by the morphology of
-    the verb. You will have an opportunity to define this morphology on
-    the Lexicon page.)  
+------------------------------------------------------------------------
 
-    -   The focus case is named the \_  
-        A takes a case named the \_ (e.g. ergative, relative,
-        narrative)  
-        O takes a case named the \_ (e.g. accusative, objective)  
-          
-          
+-   **Focus-case**  
+    Please select this option if your language uses **focus-case**
+    system, in which an additional case exists (sometimes referred to as
+    **focus**), the grammatical role of which is determined by the
+    morphology of the verb. An example of a language with **focus-case**
+    system is Tagalog. Presence of one argument (single argument for
+    intransitive verbs and with focus-marking is obligatory for every
+    clause in Tagalog. In the menu provided to you in Grammar Matrix
+    Customization system, please specify the name of the focus case in
+    your language, the name of the case taken by A (e.g. ergative,
+    relative, narrative), and the name of the case taken by O (e.g.
+    accusative, objective).  
+      
 
 Further information about the options on the Case page is provided in in
 [Drellishak
@@ -187,14 +200,21 @@ each argument through the *add a feature* iterator.
 While some language do not have case system, other languages that do use
 cases rely on them heavily, often using them in most of the sentences.
 
-Case library or Grammar Matrix Customization system allows to model case
-systems in different languages, concentrating on 9 most common ones. In
-addition to these pre-defined options, Grammar Matrix Customization
-system also allows user to define case values themselves instead of just
+Case library or Grammar Matrix Customization system covers case systems
+that are most commonly used across languages. Grammar Matrix provides
+the user with nine pre-defined options describing case systems. Because
+some languages will have case systems that do not fall under the nine
+pre-defined options described above, Grammar Matrix Customization system
+also allows user to define case values themselves instead of just
 relying on the pre-defined analyses. For more information on ... please
 refer to ....
 
 # Analyses
+
+for the 4 split ergativity case systems, "In order to support split
+case-marking, the Matrix customization system must be able to create
+grammars in which multiple kinds of marking, commonly the ergative and
+accusative patterns, co-exist."
 
 The analyses implemented in the case library are described in
 [Drellishak
