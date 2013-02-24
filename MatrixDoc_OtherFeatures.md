@@ -222,9 +222,9 @@ Cambridge: Cambridge University Press.
     author = {Andreas Kathol},  
     year = {1999},  
     title = {Agreement and the Syntax-morphology Interface in HPSG},  
-    editor = {R. Levine and G. Green}  
-    booktitle = {Readings in HPSG}  
-    pages = {223-274}  
+    editor = {R. Levine and G. Green},  
+    booktitle = {Readings in HPSG},  
+    pages = {223-274},  
     publisher = {Cambridge: Cambridge University Press}  
     }
 
