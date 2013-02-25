@@ -1,8 +1,5 @@
 # Documentation for the Grammar Matrix Customization Case Library
 
--   <span class="small">\[ This documentation is under construction.
-    \]</span>
-
 # Introduction
 
 This document explains how to fill out the
@@ -36,19 +33,19 @@ page, but there is always the option of defining a verb class that does
 not use one of the preset case patterns provided on the basis of the
 selection for core case marking.
 
-Grammar Matrix customization system provides you with several
-pre-defined case system options, discussed in more detail below.
-Following Dixon's terminology (Dixon 1994), cases are discussed in terms
-of the roles of the arguments as: A (agent of a transitive verb), O
-(patient or object of a transitive verb), and S (subject of an
-intransitive verb).
+Grammar Matrix customization system provides you with nine pre-defined
+case system options covering the most commonly used case systems,
+discussed in more detail below. Following Dixon's terminology (Dixon
+1994), cases are discussed in terms of the roles of the arguments as: A
+(agent of a transitive verb), O (patient or object of a transitive
+verb), and S (subject of an intransitive verb).  
+  
 
 -   **None**  
     Please select this option if your language does not use case system.
     Instead of expressing it morphosyntactically, such languages
     determine the roles of verbal arguments by word order, intonation,
-    or pragmatically. An example of a language that does not use a case
-    system is ...  
+    or pragmatically.  
       
       
 
@@ -82,7 +79,7 @@ intransitive verb).
     **Tripartite**  
 
     Please select this option if your language uses **tripartite** case
-    system. In such case systems all three roles, i.e. S, O, A, are all
+    system. In such case systems all three roles, i.e. S, O, A, are
     marked with different cases. In the menu provided to you in Grammar
     Matrix Customization system, please specify the name of the case
     taken by S (e.g. nominative, subjective), the name of the case taken
@@ -96,7 +93,13 @@ systems, which are neither nominative-accusative, nor
 ergative-absolutive. These case systems can be dependent on several
 factors: (1). Semantic nature of the main verb, (2). Semantic nature of
 the core NPs, (3). Tense, aspect, or mood of the clause, and (4).
-Grammatical status of the clause (Dixon 1994:70).  
+Grammatical status of the clause (Dixon 1994:70). Please note that the
+latter two (case conditioned on tense/aspect/mood and case conditioned
+on grammatical status of the clause) receive a similar analysis,
+described in more details in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 3.2.  
+  
 
 -   **Split-S**  
 
@@ -126,6 +129,7 @@ Grammatical status of the clause (Dixon 1994:70).
     patientive). An example of a language with fluid-S case system is
     North Caucasian language Bats.  
       
+      
 
     **Split conditioned on features of the noun phrase arguments**  
 
@@ -135,13 +139,14 @@ Grammatical status of the clause (Dixon 1994:70).
     have nominative-accusative marking pattern, while other NPs (e.g.
     common nouns) have ergative-absolutive marking pattern. In the menu
     provided to you in Grammar Matrix Customization system, please
-    specify the name of the case taken by S and A (e.g., nominative,
+    specify the name of the case taken by S and A (e.g. nominative,
     subjective), the name of the case taken by O (e.g. accusative,
     objective), the name of the case taken by A (e.g. ergative,
     relative, narrative), and the name of the case taken by S and O
     (e.g. absolutive, nominative). An example of a language with **split
     conditioned on features of the noun phrase arguments** case system
     is Dyirbal.  
+      
       
 
     **Split conditioned on features of the verb**  
@@ -154,14 +159,15 @@ Grammatical status of the clause (Dixon 1994:70).
     page. In such case systems case markings are determined by the
     tense, aspect, or mood of the clause. In the menu provided to you in
     Grammar Matrix Customization system, please specify the name of the
-    case taken by S and A (e.g., nominative, subjective), the name of
-    the case taken by O (e.g. accusative, objective), the name of the
-    case taken by A (e.g. ergative, relative, narrative), and the name
-    of the case taken by S and O (e.g. absolutive, nominative). An
-    example of a language with **split conditioned on features of the
-    verb** case system is Indo-Iranian language Gujarati, with the
+    case taken by S and A (e.g. nominative, subjective), the name of the
+    case taken by O (e.g. accusative, objective), the name of the case
+    taken by A (e.g. ergative, relative, narrative), and the name of the
+    case taken by S and O (e.g. absolutive, nominative). An example of a
+    language with **split conditioned on features of the verb** case
+    system is Indo-Iranian language Gujarati, with the
     nominative-accusative case pattern in the imperfective aspect and
     the ergative-absolutive case pattern in the perfective aspect.  
+      
       
 
     **Focus-case**  
@@ -170,62 +176,56 @@ Grammatical status of the clause (Dixon 1994:70).
     system, in which an additional case exists (sometimes referred to as
     **focus**), the grammatical role of which is determined by the
     morphology of the verb. An example of a language with **focus-case**
-    system is Tagalog. Presence of one argument (single argument for
-    intransitive verbs and with focus-marking is obligatory for every
-    clause in Tagalog. In the menu provided to you in Grammar Matrix
-    Customization system, please specify the name of the focus case in
-    your language, the name of the case taken by A (e.g. ergative,
-    relative, narrative), and the name of the case taken by O (e.g.
-    accusative, objective).  
+    system is Tagalog, in which presence of one argument with
+    focus-marking is obligatory for every clause. In the menu provided
+    to you in Grammar Matrix Customization system, please specify the
+    name of the focus case in your language, the name of the case taken
+    by A (e.g. ergative, relative, narrative), and the name of the case
+    taken by O (e.g. accusative, objective).  
       
+      
+
+**Additional Cases**  
 
 Finally, if nine pre-defined options above are not sufficient to
 describe case system in your language, you can add any number of cases
 in the **Additional Cases** section on the bottom of the
-[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case).
-This option is useful for implementation of quirky case verbs. An
-example would be a language with verbs whose O is marked by dative case.
-For more information about quirky case implementation please see next
-section [Tips](/MatrixDoc/Case#Tips).
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
+page. This option is useful for implementation of **quirky case**, i.e.
+case taken by obligatory verbal arguments beyond cases marking
+intransitive subjects, agents, and patients (Levin and Simpson 1981).
+
+To describe **quirky case**, define the appropriate range of case values
+on the Case page, including extra cases if necessary (in *Additional
+Cases* at the bottom of the page). Then on the Lexicon page, select an
+argument structure without any case presets. Constrain the CASE value of
+each argument through the *add a feature* iterator.  
 
 Further information about the options on the Case page is provided in in
 [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 3.3.
 
-## Tips
-
-To describe **quirky case**, define the appropriate range of case values
-on the Case page, including extra cases if necessary (see *additional
-cases* at the bottom of the page). Then on the Lexicon page, select an
-argument structure without any case presets. Constrain the CASE value of
-each argument through the *add a feature* iterator.
-
 # Motivation
 
 While some language do not have case system, other languages that do use
-cases rely on them heavily, often using them in most of the sentences.
-
-Case library or Grammar Matrix Customization system covers case systems
-that are most commonly used across languages. Grammar Matrix provides
-the user with nine pre-defined options describing case systems. Because
-some languages will have case systems that do not fall under the nine
-pre-defined options described above, Grammar Matrix Customization system
-also allows user to define case values themselves instead of just
-relying on the pre-defined analyses. For more information on the
-analyses of case systems described above please refer to the
-[Analyses](/MatrixDoc/Case#Analyses) section below.
+cases rely on them heavily. Case library of Grammar Matrix Customization
+system was developed to cover case systems that are most commonly used
+across languages, providing user with nine pre-defined options in the
+questionnaire. To provide user more flexibility in coverage of less
+commonly used case systems, Grammar Matrix Customization system also
+allows user to define additional case values instead of just relying on
+the pre-defined analyses. For more information on the analyses of case
+systems please refer to the [Analyses](/MatrixDoc/Case#Analyses) section
+below.
 
 # Analyses
 
-If you define a case system used in your language, your starter grammar
+After you define a case system for your language, your starter grammar
 will include the feature \[ CASE case \], with possible values based on
 the choices you make on the
-[number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
-customization page. Similar to Pollard and Sag (1994), CASE is a feature
-of the syntactic HEAD. The cases of both arguments (subject and object)
-are specified on the verb lexical types. For case-marking adpositions
-CASE feature is also specified on the HEAD of adpositional phrases.
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
+customization page.
 
 Below is a snippet of code related to case from choices file for a
 language with nominative-accusative case system:
@@ -235,11 +235,16 @@ language with nominative-accusative case system:
     nom-acc-nom-case-name=nominative
     nom-acc-acc-case-name=accusative
 
-This differs from code in choices file for a language that does not use
-a case system:
+This can be compared to code from the same section of the choices file
+for a language that does not use a case system:
 
     section=case
     case-marking=none
+
+Similar to Pollard and Sag (1994), CASE is a feature of the syntactic
+HEAD. The cases of both arguments (subject and object) are specified on
+the verb lexical types. For case-marking adpositions CASE feature is
+also specified on the HEAD of adpositional phrases.
 
 The values you assign to CASE feature will be available to use later in
 the customization system, especially the
@@ -265,29 +270,6 @@ marking is implemented through lexical rules. These rules take a lexical
 item as an input, apply spelling change, constrain CASE feature to have
 a particular value.
 
-Grammar Matrix conditioned on tense, aspect, mood, or the grammatical
-status of the clause all receive a similar analysis.
-
-------------------------------------------------------------------------
-
-for the 4 split ergativity case systems, "In order to support split
-case-marking, the Matrix customization system must be able to create
-grammars in which multiple kinds of marking, commonly the ergative and
-accusative patterns, co-exist."
-
-------------------------------------------------------------------------
-
-"The third and fourth types of split are similar, both types being
-conditioned on clausal features. "
-
-4th type: "The fourth type of split is conditioned on the grammatical
-status of the clause; for example, whether it is a main or subordinate
-clause. An example of a language like this is Päri \[lkr\]
-(Nilo-Saharan), in which “S is generally treated like O but in purposive
-clauses..., S is instead treated like A.”
-
-------------------------------------------------------------------------
-
 For the detailed analyses of each of the case-marking systems covered by
 Grammar Matrix Customization system please refer to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
@@ -296,60 +278,79 @@ Section 3.2.
 # Upcoming Work
 
 Although Case library of Grammar Matrix Customization system is already
-quite flexible, providing user with 9 pre-defined case systems and
-allowing user to create additional cases, it cannot accomodate all
-analyses and could be extended.
+quite flexible, providing user with nine pre-defined case systems and
+allowing user to create additional cases, it could be extended for a
+broader coverage of case and its interactions with other grammatical
+phenomena.
 
-One of the limitations of the Grammar Matrix is its limited coverage of
+One of the limitations of the Grammar Matrix is its lack of coverage of
 the more complex argument-marking cases, e.g. some fine interactions
 between case-marking and verb forms. Adding support for these
 interactions between case and verb forms (or between case and other
-parts of grammar) would provide a broader coverage of these sections of
-the Grammar Customization system, as well as make the interaction
-between them more dynamic.
+parts of grammar) would provide a broader coverage of the grammatical
+phenomena described in these sections, as well as make the interaction
+between these sections of Grammar Matrix Customization system more
+dynamic.
 
 Another current limitation of Grammar Matrix customization system is
-lack of coverage of the syntactic ergativity. Although syntactic
-ergativity is inter-clausal and lack of its coverage does not yet affect
-grammars created by Grammar Matrix Customization system, it would be
-beneficial to implement it in the future. Providing support for
-syntactic ergativity would also aid in the enhancements to the sections
-on relative clauses, control, and binding, which can interact with
-syntactic ergativity. A possible solution to this is integration of HPSG
-analysis of syntactic ergativity that has already been developed by
-Manning and Sag (1995).
+lack of coverage of the **syntactic ergativity**. Although syntactic
+ergativity is an inter-clausal phenomenon and absence of its coverage
+does not yet affect grammars created by Grammar Matrix Customization
+system, it would be beneficial to implement it in the future. Providing
+support for syntactic ergativity would also aid in the enhancements to
+the sections on relative clauses, control, and binding, which can
+interact with syntactic ergativity. This could be achieved through the
+integration of the HPSG analysis of syntactic ergativity that has
+already been developed by Manning and Sag (1995).
 
 # References
 
-Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
+Drellishak, S. (2009). [Widespread but Not Universal: Improving the
 Typological Coverage of the Grammar
 Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 PhD thesis, University of Washington.
 
-bibtex:
+-   bibtex:
 
-@phdthesis{Drellishak:09,  
-author = {Scott Drellishak},  
-year = {2009},  
-title = {Widespread but Not Universal: Improving the Typological
-Coverage of the {G}rammar {M}atrix},  
-school = {University of Washington}  
-}
+    @phdthesis{Drellishak:09,  
+    author = {Scott Drellishak},  
+    year = {2009},  
+    title = {Widespread but Not Universal: Improving the Typological
+    Coverage of the {G}rammar {M}atrix},  
+    school = {University of Washington}  
+    }
 
-Dixon, R. M. W. 1994. Ergativity. Cambridge: Cambridge University Press.
+Dixon, R. M. W. (1994). Ergativity. Cambridge: Cambridge University
+Press.
 
-bibtex:
+-   bibtex:
 
-@book{Dixon:1994,  
-author = {R. M. W. Dixon},  
-year = {1994},  
-title = {Ergativity},  
-publisher = {Cambridge: Cambridge University Press}  
-}
+    @book{Dixon:1994,  
+    author = {R. M. W. Dixon},  
+    year = {1994},  
+    title = {Ergativity},  
+    publisher = {Cambridge: Cambridge University Press}  
+    }
 
-Manning, C. D., & Sag, I. 1995. Dissociations between Argument Structure
-and Grammatical Relations. In Lexical and Constructional Aspects of
-Linguistic Explanation, pages 63–78, CSLI.
+Levin, L. S., & Simpson, J. (1981). Quirky Case and Lexical
+Representations of Icelandic Verbs. Chicago Linguistic Society 17,
+185–196.
+
+-   bibtex:
+
+    @book{levin:1981,  
+    author = {Lori S. Levin and Jane Simpson},  
+    year = {1981},  
+    title = {Quirky Case and Lexical Representations of Icelandic
+    Verbs},  
+    conference = {In Proceedings of the Chicago Linguistic Society
+    17},  
+    pages = {185–196},  
+    }
+
+Manning, C. D., & Sag, I. (1995). Dissociations between Argument
+Structure and Grammatical Relations. In Lexical and Constructional
+Aspects of Linguistic Explanation, pages 63–78, CSLI.
 
 -   bibtex:
 
