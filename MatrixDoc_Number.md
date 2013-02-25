@@ -195,7 +195,7 @@ the hierarchy will look like this:
 
 # References
 
-Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
+Drellishak, S. (2009). [Widespread but Not Universal: Improving the
 Typological Coverage of the Grammar
 Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 PhD thesis, University of Washington.
