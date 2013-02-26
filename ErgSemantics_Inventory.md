@@ -4,7 +4,8 @@ the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
 # Basic Components of Semantic Analyses
 
 Should introduce all relevant types (e.g. of variables) and argument
-labels.
+labels. \[Things you might find in any logical representation language;
+our version of them.\]
 
 -   Types of Semantic Variables
 -   Intrinsic Arguments
@@ -13,6 +14,9 @@ labels.
 -   Quantification
 -   Intersective Modifiers
 -   Scopal Operators
+
+These two might belong in the descriptions of particular phenomena:
+
 -   Degree Specification (of Quantifiers)
 -   Coordination
 
