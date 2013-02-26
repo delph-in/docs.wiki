@@ -2,12 +2,26 @@
 
 # Introduction
 
+This document explains how to fill out the Lexicon page of the Grammar
+Matrix Customization questionnaire and presents background information
+on the person library of the Grammar Matrix Customization System (Bender
+et al., 2002; Bender and Flickinger, 2005; Bender et al., 2010). General
+instructions on using the questionnaire can be found here.
+
 The [Lexicon
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 interacts with virtually every library in the customization system. On
 the Lexicon page, the user can define various lexical types. The
 features and values available to use in the definition of these lexical
 types depend on the answers to other parts of the questionnaire.
+
+# Citing the Lexicon Library
+
+Most of the work for the Lexicon Library and its implementations has
+been done as part of [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+The full reference and .bib entry can be found
+[here](/MatrixDoc/Lexicon#References).
 
 # Options
 
@@ -844,5 +858,16 @@ Delancey, Scott. Bipartite Verbs in Languages of Western North America.
 [link to the
 article](http://www.academia.edu/226407/Bipartite_verbs_in_languages_of_western_North_America)
 
+Drellishak, S. (2009). Widespread but Not Universal: Improving the
+Typological Coverage of the Grammar Matrix. PhD thesis, University of
+Washington.
+
 Jacobsen, William. 1980. Washo bipartite verb stems. In: Klar et. al.
 (eds.) 1980:85-99.
+
+bibtex:
+
+@phdthesis{Drellishak:09, author = {Scott Drellishak}, year = {2009},
+title = {Widespread but Not Universal: Improving the Typological
+Coverage of the {G}rammar {M}atrix}, school = {University of Washington}
+}
