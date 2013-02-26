@@ -34,7 +34,7 @@ The following information can be provided for each noun type:
 
 -   Type name
 
--   supertypes
+-   Supertypes
 
 -   Features (name value)
 
@@ -230,14 +230,13 @@ rule was selected).
 The following information can be provided for each noun type:
 
 -   Type name
--   supertypes
+-   Supertypes
 -   Features (name, value, specified on)
 -   Argument structure
 -   Stems (Spelling Predicate)
 -   Morphotactic constraints
 
 A more detailed description of each of these properties follows below
-(**note**: currently under development)
 
 ### Type name
 
@@ -347,6 +346,11 @@ hierarchy of the feature value accordingly. See the [analysis
 section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
 impact on the type hierarchy.
 
+**Please not that you cannot define argument-structure here**,
+argument-structure should be defined by the special argument-structure
+drop-down explained below. The option *argument-structure* is intended
+for the morphemes only (to be defined on the morphology page).
+
 ### Argument Structure
 
 The argument structure drop-box allows you to indicate whether a verb is
@@ -381,7 +385,7 @@ and MRS standards is suggested. This has the following form:
     Spelling: myStem     Predicate: _myStem_v_rel
 
 You can change the predicate if you like, but it is recommended to stick
-to the conventions of starting with \_ and ending nominal relations by
+to the conventions of starting with \_ and ending verbal relations by
 \_v\_rel.
 
 ### Bipartite stems
@@ -420,8 +424,8 @@ When you click either of the buttons, a constraint description appears
 with a drop-down menu. The position classes and morphological rules
 defined for verbs on the [morphology
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-appear in the drop-down. Select a class to define complete the
-constraint. You can define as many constraints as necessary.
+appear in the drop-down. Select a class to define the constraint. You
+can define as many constraints as necessary.
 
 A Require constraint makes sure the lexical item is only accepted as a
 word after combining with a morpheme belonging to the selected position
@@ -433,9 +437,293 @@ morpheme belonging to the selected position class or an instance of the
 selected lexical rule (depending on whether a position class or lexical
 rule was selected).
 
+## Auxiliaries
+
+Auxiliaries represent verbs that take other verbs as their complement. A
+basic description is provided on the [lexicon
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon).
+You can add an auxiliary by clicking on the *Add an Auxiliary Type*.
+This opens up a range of relevant fields and questions to define
+auxiliaries.
+
+They are:
+
+-   Type Name
+
+-   *No predicate*or *An independent predicate*
+
+-   Auxiliary Features
+
+-   Subject Type
+
+-   Complement Features
+
+-   Stems
+
+-   Morphotactic Constraints
+
+A more detailed description of each of these properties follows below
+(**note**: currently under development)
+
+### Type Name
+
+Defines the name of the class of auxiliaries (similar to nouns and
+verbs). It should be noted that:
+
+-   The suffix *-aux-lex* will be added to the given name, e.g. *modal*
+    becomes *modal-aux-lex* and *modal-aux*, *modal-aux-aux-lex*
+
+-   Aux types without a type name just receive the suffix (*-aux-lex*),
+    you should therefore **provide a type name!**
+
+-   Good engineering style: pick transparent names, such as *modal* and
+    *participle*, *future*, *past* rather than cryptic names
+
+=== No predicate or An independent predicate
+
+By selecting a radio button, you indicate whether the auxiliaries
+belonging to a class have an independent predicate (e.g. English
+
+can*,* may*) or not (e.g. English* will *contributing future tense
+through a feature).*
+
+### Auxiliary features
+
+The Feature option for auxiliaries has three fields
+
+name*,* value *and* specified on*. The name of the feature can be
+selected under* name*, its value(s) under* value *and where the
+feature-value pair applies to under* specified on*. Further explanation
+follows below.*
+
+The first two drop-boxes will show features and values based on what was
+filled out at the pages Person, Number, Gender, Case, Tense-Mood-Aspect
+and Other Features. The first four libraries (Person, Number, Gender,
+Case) each define features typically appropriate for nouns.
+Tense-Mood-Aspect provide the means to define typical verbal features
+(including grammatical features such as finiteness).
+
+Other Features *allows you to define customized features, which can be
+assigned to nouns, verbs (including auxiliaries) or both. All features,
+regardless of whether they are defined for nouns, verbs or both
+categories will appear in the drop-box.*
+
+The third drop-box provides five options:
+
+the auxiliary*,* the subject NP*,* the object NP*,* the higher-ranked NP
+*and* the lower-ranked NP*. Typical verbal properties such as Tense,
+Aspect, Mood and verb form should be assigned to* the auxiliary*.
+Agreement between verbs and their arguments can be modeled by assigning
+properties to an NP. Be careful to only assign properties that are
+defined for auxiliaries or both categories to* the auxilaries *and only
+properties that are defined for nouns or both to the NPs. **Currently
+validation does not check for such errors.** You will therefore be
+allowed to do define properties this way on the questionnaire, but your
+grammar will not load. A bug report has been filed to fix validation.*
+
+If your grammar has optional arguments and you defined the related
+properties on [Argument
+Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt)
+page of the questionnaire, you can define which arguments are optional
+and which are not by defining feature value pair \[OPT +\] and \[OPT
+-\], respectively, for the **arguments** in question. In other words, an
+optional object is defined by assigning \[OPT +\] to
+
+the Object NP*. The OPT feature cannot be defined for* the verb*.
+Validation checks for this.*
+
+Select the feature you want to specify from the left drop-box.
+Appropriate values will appear in the right drop-box. Each value is
+preceded by a check box. You can select as many values as you want for
+each feature (but note that selecting all values leads to the same
+behavior as not specifying a feature value pair at all). Assign the
+feature value pair to the appropriate element, keeping in mind the
+comments made above.
+
+If you select more than one value for a feature, the auxiliary class
+will assign an underspecified value to the feature that may unify with
+any of the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly. See the [analysis
+section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
+impact on the type hierarchy.
+
+**Please not that you cannot define argument-structure here**, the
+argument-structure for auxiliaries is currently defined on the word
+order page, because its specifications are mostly seen in word order. In
+principle, all that can be defined on argument structure for auxiliaries
+is which arguments of the verbal complement are raised, and which are
+picked up by the verbal complement itself. The option
+
+argument-structure *is intended for the morphemes only (to be defined on
+the morphology page).*
+
+### Subject Type
+
+Here you can define the kind of subject the auxiliary takes. There are
+three options concerning case marking of nouns and the option to select
+an adpositional phrase as a subject. Case options include
+
+no case marking*,* the case the verbal complement assigns to its
+subject*, i.e. similar to a raising analysis and* receiving the
+following case from the auxiliary*, which allows you to define a
+specific case the auxiliary will assign to the subject.*
+
+### Complement Features
+
+Click on the button
+
+Add a complement feature *to define features on the verbal complement.
+As mentioned on the page, a feature for FORM is required. If no feature
+values for form where defined, the options* finite *and* nonfinite *will
+be available for FORM.*
+
+The features in the drop-down menu are all suitable for verbal
+complements.
+
+=== Stems ===
+
+Here you can define the actual stems of auxiliaries belonging to a given
+class. You can add as many stems per auxiliary class as you want.
+
+For each auxiliary stem must be provided. Depending on the option you
+filled out regarding predicates (
+
+No predicate *or* An independent predicate*) you may also need to define
+a predicate (validation will throw an error if you define a predicate
+for a predicateless auxiliary or no predicate for an auxiliary requiring
+one). Since not all auxiliaries have their own predicate, no predicate
+form is suggested for auxiliaries. The recommended form is however
+similar to that of nouns and main verbs:*
+
+    Spelling: myStem     Predicate: _myStem_v_rel
+
+You can provide any predicate you like, but it is recommended to stick
+to the conventions of starting with \_ and ending verbal relations by
+\_v\_rel.
+
+### Morphotactic Constraints
+
+This part of the lexicon library allows you to define interactions with
+morphotactics, which morphemes are required and which are forbidden to
+combine with a given lexical type.
+
+When you click either of the buttons, a constraint description appears
+with a drop-down menu. The position classes and morphological rules
+defined for verbs on the [morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+appear in the drop-down. **Note that position classes for auxiliaries
+are included in position classes for verbs**. Select a class to define
+the constraint. You can define as many constraints as necessary.
+
+A Require constraint makes sure the lexical item is only accepted as a
+word after combining with a morpheme belonging to the selected position
+class or an instance of the selected lexical rule (depending on whether
+a position class or lexical rule was selected).
+
+A Forbid constraint makes sure the lexical item cannot combine with a
+morpheme belonging to the selected position class or an instance of the
+selected lexical rule (depending on whether a position class or lexical
+rule was selected).
+
+## Determiners
+
+The following information can be provided for each determiner:
+
+-   Type name
+-   Stems
+-   Features
+-   Morphotactic constraints
+
+### Type name
+
+Defines the name of the class of auxiliaries (similar to nouns, verbs
+and determiners). It should be noted that:
+
+-   The suffix
+
+-determiner-lex *will be added to the given name, e.g.* def *becomes*
+def-determiner-lex *and* def-det*,* def-det-determiner-lex
+
+Determiner types without a type name will be numbered:
+
+det1-determiner-lex*,* det2-determiner-lex*, etc.*
+
+Good engineering style: pick transparent names, such as
+
+definite *and* def-nom-sg*,* indef-fem-erg *rather than cryptic names*
+
+### Stems
+
+Here you can define the actual stems of determiners belonging to a given
+class. You can add as many determiner stems per class as you want.
+
+For each determiner stem, spelling and a predicate must be provided.
+After you fill out the spelling and hit tab, a predicate name based on
+the stem and MRS standards is suggested. This has the following form:
+
+    Spelling: myStem     Predicate: _myStem_q_rel
+
+You can change the predicate if you like, but it is recommended to stick
+to the conventions of starting with \_ and ending quantifier relations
+by \_q\_rel.
+
+### Features
+
+The Feature option for verbs has three fields
+
+name*,* value*. You can select a feature under* name *and its value(s)
+under* value*.*
+
+The drop-boxes will show features and values based on what was filled
+out at the pages Person, Number, Gender, Case and Other Features. The
+first four libraries (Person, Number, Gender, Case) each define features
+typically appropriate for nouns, which can also be assigned to
+determiners. Other Features allows you to define customized features.
+These features can be assigned to nouns, verbs or both. Features that
+are defined for both categories or for nouns will appear in the
+drop-box.
+
+Select the feature you want to specify from the left drop-box.
+Appropriate values will appear in the right drop-box. Each value is
+preceded by a check box. You can select as many values as you want for
+each feature (but note that selecting all values leads to the same
+behavior as not specifying a feature value pair at all).
+
+If you select more than one value for a feature, the determiner class
+will assign an underspecified value to the feature that may unify with
+any of the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly. See the [analysis
+section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
+impact on the type hierarchy.
+
+### Morphological constraints
+
+This part of the lexicon library allows you to define interactions with
+morphotactics, which morphemes are required and which are forbidden to
+combine with a given lexical type.
+
+When you click either of the buttons, a constraint description appears
+with a drop-down menu. The position classes and morphological rules
+defined for determiners on the [morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+appear in the drop-down. Select a class to define the constraint. You
+can define as many constraints as necessary.
+
+A Require constraint makes sure the lexical item is only accepted as a
+word after combining with a morpheme belonging to the selected position
+class or an instance of the selected lexical rule (depending on whether
+a position class or lexical rule was selected).
+
+A Forbid constraint makes sure the lexical item cannot combine with a
+morpheme belonging to the selected position class or an instance of the
+selected lexical rule (depending on whether a position class or lexical
+rule was selected).
+
+## Case Marking Adpositions
+
 <span class="small">\[ This documentation is under construction. When it
-is more complete, this section should provide feedback on auxiliaries,
-determiners and case-marking adpositions \]</span>
+is more complete, this section should provide feedback on determiners
+and case-marking adpositions \]</span>
 
 # Analyses
 
