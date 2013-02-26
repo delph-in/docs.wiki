@@ -705,9 +705,52 @@ rule was selected).
 
 ## Case Marking Adpositions
 
-<span class="small">\[ This documentation is under construction. When it
-is more complete, this section should provide feedback on determiners
-and case-marking adpositions \]</span>
+This part of the lexicon page allows you to define case marking
+adpositions. Unlike the other lexical items on this page, you cannot
+define an adposition class, but only individual adpositions with
+grammmatical properties.
+
+You can provide the following information for each adposition:
+
+-   Spelling
+-   Optionality or not
+-   Order (before or after the noun)
+-   Features
+
+Note that these adpositions are meant to fill the role of case markers.
+They thus have no predicates of their own. If the adposition is
+optional, check the check box before 'optional' in the sentence
+following *Spelling*.
+
+You can indicate whether the adposition is a preposition or postposition
+by indicating whether it appears before or after the noun phrase.
+
+### Features
+
+The Feature option for verbs has three fields *name*, *value*. You can
+select a feature under *name* and its value(s) under *value*.
+
+The drop-boxes will show features and values based on what was filled
+out at the pages Person, Number, Gender, Case and Other Features. The
+first four libraries (Person, Number, Gender, Case) each define features
+typically appropriate for nouns, which can all be defined on
+adpositions. Other Features allows you to define customized features.
+These features can be assigned to nouns, verbs or both. Features that
+are defined for both categories or for nouns will appear in the
+drop-box.
+
+Select the feature you want to specify from the left drop-box.
+Appropriate values will appear in the right drop-box. Each value is
+preceded by a check box. You can select as many values as you want for
+each feature (but note that selecting all values leads to the same
+behavior as not specifying a feature value pair at all).
+
+If you select more than one value for a feature, the adposition will
+assign an underspecified value to the feature that may unify with any of
+the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly. See the [analysis
+section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
+impact on the type hierarchy.
 
 # Analyses
 
@@ -749,10 +792,8 @@ non-2nd\]
 
 # Upcoming Work
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe any
-    modifications to or enhancements of this library that are either in
-    progress or planned. \]</span>
+The lexicon will soon be extended to cover modification. This will
+include adpositions, adjectives and possibly adverbs.
 
 # References
 
