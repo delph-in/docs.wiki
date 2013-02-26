@@ -132,7 +132,7 @@ of Noun Type 1.
 
 There is a bug report for this problem, but it is extremely hard to
 implement so that it works at the time of validation. So for now and the
-near future: **pay attention with inheritance!**
+near future: **pay attention while defining inheritance!**
 
 ### Features
 
@@ -291,6 +291,49 @@ where *b* is supertype of *a*, the following is forbidden as well:
 
 In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
 So *a* cannot be a supertype of *c*
+
+**CAREFUL!!!!!!**
+
+Validation does not check whether constraints on supertypes and subtypes
+are compatible. This means that grammars with such errors can be created
+by the customization system, **but they will not load in lkb and cannot
+be compiled to work with PET or ACE**. An example of this would be the
+following:
+
+    VerbType 1
+    Type name: past
+    supertype: present-v
+    Feature: TENSE past
+
+    NounType 2
+    Type name: present-v
+
+    Feature: TENSE present
+
+The past verb will inherit the property \[TENSE present\] from the
+future verb, but have the additional property of \[TENSE past\] from its
+own definition. Assuming that past and future are conflicting values,
+the grammar contains an ill-defined type. The following hierarchy would
+be possible:
+
+    VerbType 1
+    Type name: past
+    supertype: past-v
+    Feature: TENSE past
+
+    VerbType 2
+    Type name: present
+
+    Feature: TENSE present, past
+
+In this case, Verb Type 2 will have a value for TENSE that is an
+underspecification of present and past (typically this would be
+non-future defined on verbal features). This value can unify with the
+value of Noun Type 1.
+
+There is a bug report for this problem, but it is extremely hard to
+implement so that it works at the time of validation. So for now and the
+near future: **pay attention while defining inheritance!**
 
 ### Features
 
