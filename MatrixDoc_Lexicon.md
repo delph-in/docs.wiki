@@ -477,8 +477,8 @@ non-2nd\]
 
 # References
 
-[DeLancey](/DeLancey), Scott. Bipartite Verbs in Languages of Western
-North America. [link to article](/link%20to%20article)
+Delancey, Scott. Bipartite Verbs in Languages of Western North America.
+[http://www.academia.edu/226407/Bipartite\_verbs\_in\_languages\_of\_western\_North\_America](/link%20to%20article)
 
 Jacobsen, William. 1980. Washo bipartite verb stems. In: Klar et. al.
 (eds.) 1980:85-99.
