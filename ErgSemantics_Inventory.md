@@ -15,11 +15,6 @@ our version of them.\]
 -   Label Sharing (e.g., Intersective Modifiers, some argument)
 -   Scopal Operators
 
-These two might belong in the descriptions of particular phenomena:
-
--   Degree Specification (of Quantifiers)
--   Coordination
-
 # High-Level Phenomena
 
 The following list of candidate semantic phenomena originates from a
@@ -103,6 +98,8 @@ with identical (or very similar) synopses.
 -   Comparatives:
 -   Compositional Number Names:
 -   Control Relations:
+-   Degree Specification (of Quantifiers): \[moved from high level
+    concepts, because it seems more like a linguistic analysis\]
 -   Existentials: ‘\_be\_v\_there’
 -   Generalized Quantifiers:
 -   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
