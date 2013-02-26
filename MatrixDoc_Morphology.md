@@ -2,6 +2,13 @@
 
 # Introduction
 
+This document explains how to fill out the Lexicon page of the Grammar
+Matrix Customization questionnaire and presents background information
+on the person library of the Grammar Matrix Customization System (Bender
+et al., 2002; Bender and Flickinger, 2005; Bender et al., 2010). General
+instructions on using the questionnaire can be found
+[here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
+
 The Morphology page interacts with virtually every library in the
 customization system. On the Lexicon page, the user can define various
 lexical types. The features and values available to use in the
@@ -9,7 +16,28 @@ definition of these lexical types depend on the answers to other parts
 of the questionnaire. In addition, the morphotactics library provides
 support for defining the ordering of and dependencies between affixes.
 
+# Citing the Morphology Library
+
+The standard citation for the morphology library is Goodman 2012, an
+initial version was made and described in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+The full references can be found
+[here](/MatrixDoc/Morphology#References).
+
 # Options
+
+## General
+
+The morphology page morphotactic properties for nouns, verbs and
+determiners can be defined. The library allows you to define the
+position of the morphemes and grammatical properties associated to it.
+It does not cover morphophonological phenomena.
+
+## Noun Inflection
+
+## Verb Inflection
+
+## Determiner Inflection
 
 -   <span class="small">\[ This documentation is under construction.
     When it is more complete, this section should describe the effects
@@ -32,3 +60,6 @@ support for defining the ordering of and dependencies between affixes.
     progress or planned. \]</span>
 
 # References
+
+Goodman, Michael. 2012. Generation of Machine-Readable Morphological
+Rules from Human-Readable Input.
