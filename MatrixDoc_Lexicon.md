@@ -479,47 +479,42 @@ verbs). It should be noted that:
 -   Good engineering style: pick transparent names, such as *modal* and
     *participle*, *future*, *past* rather than cryptic names
 
-=== No predicate or An independent predicate
+### No predicate or An independent predicate
 
 By selecting a radio button, you indicate whether the auxiliaries
-belonging to a class have an independent predicate (e.g. English
-
-can*,* may*) or not (e.g. English* will *contributing future tense
-through a feature).*
+belonging to a class have an independent predicate (e.g. English *can*,
+*may*) or not (e.g. English *will* contributing future tense through a
+feature).
 
 ### Auxiliary features
 
-The Feature option for auxiliaries has three fields
-
-name*,* value *and* specified on*. The name of the feature can be
-selected under* name*, its value(s) under* value *and where the
-feature-value pair applies to under* specified on*. Further explanation
-follows below.*
+The Feature option for auxiliaries has three fields *name*, *value* and
+*specified on*. The name of the feature can be selected under *name*,
+its value(s) under *value* and where the feature-value pair applies to
+under *specified on*. Further explanation follows below.
 
 The first two drop-boxes will show features and values based on what was
 filled out at the pages Person, Number, Gender, Case, Tense-Mood-Aspect
 and Other Features. The first four libraries (Person, Number, Gender,
 Case) each define features typically appropriate for nouns.
 Tense-Mood-Aspect provide the means to define typical verbal features
-(including grammatical features such as finiteness).
+(including grammatical features such as finiteness). *Other Features*
+allows you to define customized features, which can be assigned to
+nouns, verbs (including auxiliaries) or both. All features, regardless
+of whether they are defined for nouns, verbs or both categories will
+appear in the drop-box.
 
-Other Features *allows you to define customized features, which can be
-assigned to nouns, verbs (including auxiliaries) or both. All features,
-regardless of whether they are defined for nouns, verbs or both
-categories will appear in the drop-box.*
-
-The third drop-box provides five options:
-
-the auxiliary*,* the subject NP*,* the object NP*,* the higher-ranked NP
-*and* the lower-ranked NP*. Typical verbal properties such as Tense,
-Aspect, Mood and verb form should be assigned to* the auxiliary*.
-Agreement between verbs and their arguments can be modeled by assigning
-properties to an NP. Be careful to only assign properties that are
-defined for auxiliaries or both categories to* the auxilaries *and only
-properties that are defined for nouns or both to the NPs. **Currently
-validation does not check for such errors.** You will therefore be
-allowed to do define properties this way on the questionnaire, but your
-grammar will not load. A bug report has been filed to fix validation.*
+The third drop-box provides five options: *the auxiliary*, *the subject
+NP*, *the object NP*, *the higher-ranked NP* and *the lower-ranked NP*.
+Typical verbal properties such as Tense, Aspect, Mood and verb form
+should be assigned to *the auxiliary*. Agreement between verbs and their
+arguments can be modeled by assigning properties to an NP. Be careful to
+only assign properties that are defined for auxiliaries or both
+categories to *the auxilaries* and only properties that are defined for
+nouns or both to the NPs. **Currently validation does not check for such
+errors.** You will therefore be allowed to do define properties this way
+on the questionnaire, but your grammar will not load. A bug report has
+been filed to fix validation.
 
 If your grammar has optional arguments and you defined the related
 properties on [Argument
@@ -527,10 +522,9 @@ Optionality](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=arg-opt
 page of the questionnaire, you can define which arguments are optional
 and which are not by defining feature value pair \[OPT +\] and \[OPT
 -\], respectively, for the **arguments** in question. In other words, an
-optional object is defined by assigning \[OPT +\] to
-
-the Object NP*. The OPT feature cannot be defined for* the verb*.
-Validation checks for this.*
+optional object is defined by assigning \[OPT +\] to *the Object NP*.
+The OPT feature cannot be defined for *the verb*. Validation checks for
+this.
 
 Select the feature you want to specify from the left drop-box.
 Appropriate values will appear in the right drop-box. Each value is
@@ -553,29 +547,25 @@ order page, because its specifications are mostly seen in word order. In
 principle, all that can be defined on argument structure for auxiliaries
 is which arguments of the verbal complement are raised, and which are
 picked up by the verbal complement itself. The option
-
-argument-structure *is intended for the morphemes only (to be defined on
-the morphology page).*
+*argument-structure* is intended for the morphemes only (to be defined
+on the morphology page).
 
 ### Subject Type
 
 Here you can define the kind of subject the auxiliary takes. There are
 three options concerning case marking of nouns and the option to select
-an adpositional phrase as a subject. Case options include
-
-no case marking*,* the case the verbal complement assigns to its
-subject*, i.e. similar to a raising analysis and* receiving the
-following case from the auxiliary*, which allows you to define a
-specific case the auxiliary will assign to the subject.*
+an adpositional phrase as a subject. Case options include *no case
+marking*, *the case the verbal complement assigns to its subject*, i.e.
+similar to a raising analysis and *receiving the following case from the
+auxiliary*, which allows you to define a specific case the auxiliary
+will assign to the subject.
 
 ### Complement Features
 
-Click on the button
-
-Add a complement feature *to define features on the verbal complement.
-As mentioned on the page, a feature for FORM is required. If no feature
-values for form where defined, the options* finite *and* nonfinite *will
-be available for FORM.*
+Click on the button *Add a complement feature* to define features on the
+verbal complement. As mentioned on the page, a feature for FORM is
+required. If no feature values for form where defined, the options
+*finite* and *nonfinite* will be available for FORM.
 
 The features in the drop-down menu are all suitable for verbal
 complements.
@@ -586,14 +576,13 @@ Here you can define the actual stems of auxiliaries belonging to a given
 class. You can add as many stems per auxiliary class as you want.
 
 For each auxiliary stem must be provided. Depending on the option you
-filled out regarding predicates (
-
-No predicate *or* An independent predicate*) you may also need to define
-a predicate (validation will throw an error if you define a predicate
-for a predicateless auxiliary or no predicate for an auxiliary requiring
-one). Since not all auxiliaries have their own predicate, no predicate
-form is suggested for auxiliaries. The recommended form is however
-similar to that of nouns and main verbs:*
+filled out regarding predicates (*No predicate* or *An independent
+predicate*) you may also need to define a predicate (validation will
+throw an error if you define a predicate for a predicateless auxiliary
+or no predicate for an auxiliary requiring one). Since not all
+auxiliaries have their own predicate, no predicate form is suggested for
+auxiliaries. The recommended form is however similar to that of nouns
+and main verbs:
 
     Spelling: myStem     Predicate: _myStem_v_rel
 
@@ -639,18 +628,15 @@ The following information can be provided for each determiner:
 Defines the name of the class of auxiliaries (similar to nouns, verbs
 and determiners). It should be noted that:
 
--   The suffix
+-   The suffix *-determiner-lex* will be added to the given name, e.g.
+    *def* becomes *def-determiner-lex* and *def-det*,
+    *def-det-determiner-lex*
 
--determiner-lex *will be added to the given name, e.g.* def *becomes*
-def-determiner-lex *and* def-det*,* def-det-determiner-lex
+-   Determiner types without a type name will be numbered:
+    *det1-determiner-lex*, *det2-determiner-lex*, etc.
 
-Determiner types without a type name will be numbered:
-
-det1-determiner-lex*,* det2-determiner-lex*, etc.*
-
-Good engineering style: pick transparent names, such as
-
-definite *and* def-nom-sg*,* indef-fem-erg *rather than cryptic names*
+-   Good engineering style: pick transparent names, such as *definite*
+    and *def-nom-sg*, *indef-fem-erg* rather than cryptic names
 
 ### Stems
 
@@ -669,10 +655,8 @@ by \_q\_rel.
 
 ### Features
 
-The Feature option for verbs has three fields
-
-name*,* value*. You can select a feature under* name *and its value(s)
-under* value*.*
+The Feature option for verbs has three fields *name*, *value*. You can
+select a feature under *name* and its value(s) under *value*.
 
 The drop-boxes will show features and values based on what was filled
 out at the pages Person, Number, Gender, Case and Other Features. The
