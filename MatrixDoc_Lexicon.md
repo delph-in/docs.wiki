@@ -210,9 +210,10 @@ combine with a given lexical type.
 
 When you click either of the buttons, a constraint description appears
 with a drop-down menu. The position classes and morphological rules
-defined for nouns on the [morphology page](/morphology%20page) appear in
-the drop-down. Select a class to define complete the constraint. You can
-define as many constraints as necessary.
+defined for nouns on the [morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+appear in the drop-down. Select a class to define complete the
+constraint. You can define as many constraints as necessary.
 
 A Require constraint makes sure the lexical item is only accepted as a
 word after combining with a morpheme belonging to the selected position
@@ -394,9 +395,10 @@ stem." ([DeLancey](/DeLancey), p.1)
 Above 'Stems' you will find the line *If this verb class includes
 bipartite stems, select the position class for the affix portion of the
 stems:* followed by a dropbox. Here, you can select a position class
-defined on the [morphology page](/morphology%20page). Position classes
-define whether an affix is a prefix or suffix and the morphemes (stems
-or other affixes) it is preceded or followed by.
+defined on the [morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology).
+Position classes define whether an affix is a prefix or suffix and the
+morphemes (stems or other affixes) it is preceded or followed by.
 
 If the verbs in the language have positions specific to the affix of the
 bipartite stem, you should go to the Morphology page and define this
@@ -416,9 +418,10 @@ combine with a given lexical type.
 
 When you click either of the buttons, a constraint description appears
 with a drop-down menu. The position classes and morphological rules
-defined for verbs on the [morphology page](/morphology%20page) appear in
-the drop-down. Select a class to define complete the constraint. You can
-define as many constraints as necessary.
+defined for verbs on the [morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+appear in the drop-down. Select a class to define complete the
+constraint. You can define as many constraints as necessary.
 
 A Require constraint makes sure the lexical item is only accepted as a
 word after combining with a morpheme belonging to the selected position
@@ -478,7 +481,8 @@ non-2nd\]
 # References
 
 Delancey, Scott. Bipartite Verbs in Languages of Western North America.
-[http://www.academia.edu/226407/Bipartite\_verbs\_in\_languages\_of\_western\_North\_America](/link%20to%20article)
+[link to the
+article](http://www.academia.edu/226407/Bipartite_verbs_in_languages_of_western_North_America)
 
 Jacobsen, William. 1980. Washo bipartite verb stems. In: Klar et. al.
 (eds.) 1980:85-99.
