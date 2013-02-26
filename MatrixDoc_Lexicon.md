@@ -433,6 +433,10 @@ morpheme belonging to the selected position class or an instance of the
 selected lexical rule (depending on whether a position class or lexical
 rule was selected).
 
+<span class="small">\[ This documentation is under construction. When it
+is more complete, this section should provide feedback on auxiliaries,
+determiners and case-marking adpositions \]</span>
+
 # Analyses
 
 ## Features Analyses
