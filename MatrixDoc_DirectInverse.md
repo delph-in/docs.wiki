@@ -30,15 +30,20 @@ Please note that this page is optional -- leaving it blank will result
 in a grammar without direct-inverse marking.
 
 In some languages, referred to as **direct-inverse** languages, marking
-of verbal arguments depends on grammatical scale (sometimes also
+of verbal arguments depends on grammatical *scale* (sometimes also
 referred to as *hierarchy*) that ranks agent and patient in terms of how
 natural they are in the role of agent. If in a given sentence an agent
 ranks higher than the patient, the clause is considered to be
-**direct**. If patient ranks higher than the agent, the clause is
-considered to be **inverse**. Depending on the ranking, appropriate
-direct-inverse marking occurs through different verb forms, different
-cases on argument NPs, or both. The scales (hierarchies) vary for
-different languages, as well as does the marking used to express it.
+**direct**. If, on the opposite, patient ranks higher than the agent,
+the clause is considered to be **inverse**. Depending on the ranking,
+appropriate direct-inverse marking occurs through different verb forms,
+different cases on argument NPs, or both. The scales (hierarchies) vary
+for different languages, as well as does the marking used to express it.
+For example, in the Algonquian language of North America the
+direct-inverse scale is sensitive to person. Person is ranked as
+follows: 2nd &gt; 1st &gt; 3rd proximate &gt; 3rd obviative (which means
+that 2nd person ranks higher in terms of fulfilling agent role than 1st
+person, which in its turn ranks higher than 3rd proximate person, etc.)
 
 The Grammar Matrix Customization system covers only one type of
 inverses, i.e. pronominal or morphological inverses. The other type of
@@ -55,19 +60,44 @@ features that define the direct-inverse scale on the
 [Direct-inverse](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=direct-inverse)
 page of the Grammar Matrix Customization questionnaire. As instructed on
 the questionnaire, you should enter the scale in order from the highest
-to the lowest.
-
-Once the scale is defined, it can be used on the
+to the lowest. Once the scale is defined, it can be used on the
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 page to create the appropriate lexical rules.
 
-= Motivation =
+An example of features entered on this page for an Algonquian language,
+in which direct-inverse scale is sensitive to person, would be the
+following:
+
+# Motivation
 
 The new library was added to provide support for the verb and verbal
 argument marking that is sensitive to a grammatical scale present in
-direct-inverse languages.
+direct-inverse languages. Additionally, other languages that are not
+direct-inverse per say, can be analyzed as such, e.g. Fore language of
+Papua Guinea.
 
 # Analyses
+
+"it is necessary to constrain the verb’s arguments differently for
+direct and inverse clauses"
+
+Below is the snippet of code from direct-inverse section in the choices
+file for Cree language:
+
+    section=direct-inverse
+    scale1_feat1_name=person
+    scale1_feat1_value=2nd
+    scale2_feat1_name=person
+    scale2_feat1_value=1st
+    scale3_feat1_name=person
+    scale3_feat1_value=3rd
+    scale3_feat2_name=proximity
+    scale3_feat2_value=proximate
+    scale4_feat1_name=person
+    scale4_feat1_value=3rd
+    scale4_feat2_name=proximity
+    scale4_feat2_value=obviative
+    scale-equal=other
 
 The analyses implemented in the direct-inverse library are described in
 [Drellishak
