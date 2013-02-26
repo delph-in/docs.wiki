@@ -202,7 +202,7 @@ spelling of the stem (e.g. *\_pronoun\_n\_rel*, *\_pro\_n\_rel* for all
 pronouns, INDEX features indicate the person, number, gender and other
 distinctive properties it may have).
 
-### Morphotactics
+### Morphotactic constraints
 
 This part of the lexicon library allows you to define interactions with
 morphotactics, which morphemes are required and which are forbidden to
@@ -210,9 +210,9 @@ combine with a given lexical type.
 
 When you click either of the buttons, a constraint description appears
 with a drop-down menu. The position classes and morphological rules
-defined for nouns on the Morphology page appear in the drop-down. Select
-a class to define complete the constraint. You can define as many
-constraints as necessary.
+defined for nouns on the [morphology page](/morphology%20page) appear in
+the drop-down. Select a class to define complete the constraint. You can
+define as many constraints as necessary.
 
 A Require constraint makes sure the lexical item is only accepted as a
 word after combining with a morpheme belonging to the selected position
@@ -385,11 +385,50 @@ to the conventions of starting with \_ and ending nominal relations by
 
 ### Bipartite stems
 
-Some languages have bipartite stems.
+"The term bipartite stem was coined by William Jacobsen (1980) to
+describe a pervasive type of verb formation in Washo, a Hokan language
+of western Nevada in which \[...\] bound morphemes neither of which can
+constitute a verb stem on its own, are combined to form a “bipartite”
+stem." ([DeLancey](/DeLancey), p.1)
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should provide some
-    background information on bipartite stems \]</span>
+Above 'Stems' you will find the line *If this verb class includes
+bipartite stems, select the position class for the affix portion of the
+stems:* followed by a dropbox. Here, you can select a position class
+defined on the [morphology page](/morphology%20page). Position classes
+define whether an affix is a prefix or suffix and the morphemes (stems
+or other affixes) it is preceded or followed by.
+
+If the verbs in the language have positions specific to the affix of the
+bipartite stem, you should go to the Morphology page and define this
+position. You can then select it for the verb class on the lexicon page.
+
+If you click on *Add a bipartite Stem* three boxes appear, one for the
+root, one for the affix and one for the predicate. As for regular stems,
+a predicate is suggested as soon as you enter the root:
+
+    Root spelling: myRoot       Affix spelling: myAffix        Predicate: _myroot_v_rel 
+
+### Morphotactic Constraints
+
+This part of the lexicon library allows you to define interactions with
+morphotactics, which morphemes are required and which are forbidden to
+combine with a given lexical type.
+
+When you click either of the buttons, a constraint description appears
+with a drop-down menu. The position classes and morphological rules
+defined for verbs on the [morphology page](/morphology%20page) appear in
+the drop-down. Select a class to define complete the constraint. You can
+define as many constraints as necessary.
+
+A Require constraint makes sure the lexical item is only accepted as a
+word after combining with a morpheme belonging to the selected position
+class or an instance of the selected lexical rule (depending on whether
+a position class or lexical rule was selected).
+
+A Forbid constraint makes sure the lexical item cannot combine with a
+morpheme belonging to the selected position class or an instance of the
+selected lexical rule (depending on whether a position class or lexical
+rule was selected).
 
 # Analyses
 
@@ -437,3 +476,9 @@ non-2nd\]
     progress or planned. \]</span>
 
 # References
+
+[DeLancey](/DeLancey), Scott. Bipartite Verbs in Languages of Western
+North America. [link to article](/link%20to%20article)
+
+Jacobsen, William. 1980. Washo bipartite verb stems. In: Klar et. al.
+(eds.) 1980:85-99.
