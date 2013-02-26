@@ -12,7 +12,7 @@ our version of them.\]
 -   Non-Scopal Arguments
 -   Scopal Arguments
 -   Quantification
--   Label sharing (e.g., Intersective Modifiers, some argument)
+-   Label Sharing (e.g., Intersective Modifiers, some argument)
 -   Scopal Operators
 
 These two might belong in the descriptions of particular phenomena:
