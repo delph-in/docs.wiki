@@ -12,6 +12,8 @@ our version of them.\]
 -   Non-Scopal Arguments
 -   Scopal Arguments
 -   Quantification
+-   Modification of Quantifiers (‘nearly all’, ‘almost but not quite
+    every’)
 -   Label Sharing (e.g., Intersective Modifiers, some argument)
 -   Scopal Operators
 
