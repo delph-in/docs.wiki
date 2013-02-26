@@ -570,7 +570,7 @@ required. If no feature values for form where defined, the options
 The features in the drop-down menu are all suitable for verbal
 complements.
 
-=== Stems ===
+### Stems
 
 Here you can define the actual stems of auxiliaries belonging to a given
 class. You can add as many stems per auxiliary class as you want.
