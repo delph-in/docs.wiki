@@ -294,25 +294,25 @@ Crowgey, Joshua. 2012. The Syntactic Exponence of Sentential Negation: a
 model for the LinGO Grammar Matrix. Masters thesis, University of
 Washington.
 
-bibtex:
+-   bibtex:
 
-@mastersthesis{Crowgey:12,  
-author = {Joshua Crowgey},  
-year = {2012},  
-title = {The Syntactic Exponence of Sentential Negation: a model for the
-LinGO Grammar Matrix},  
-school = {University of Washington}  
-}
+    @mastersthesis{Crowgey:12,  
+    author = {Joshua Crowgey},  
+    year = {2012},  
+    title = {The Syntactic Exponence of Sentential Negation: a model for
+    the LinGO Grammar Matrix},  
+    school = {University of Washington}  
+    }
 
 Givón, Talmy. 1984. Syntax: a typological-functional introduction \[vol.
 III\]. John Benjamins. Amsterdam, Philidelphia.
 
-bibtex:
+-   bibtex:
 
-@book{Givón:1984,  
-author = {Talmy Givón},  
-year = {1984},  
-volume = {III},  
-title = {Syntax: a typological-functional introduction},  
-publisher = {John Benjamins. Amsterdam, Philidelphia}  
-}
+    @book{Givón:1984,  
+    author = {Talmy Givón},  
+    year = {1984},  
+    volume = {III},  
+    title = {Syntax: a typological-functional introduction},  
+    publisher = {John Benjamins. Amsterdam, Philidelphia}  
+    }
