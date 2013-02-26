@@ -353,18 +353,43 @@ transitive or intransitive. Depending on the definitions you provided on
 the
 [case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
 page, the drop-box also provides the standard case marking of your
-language's subjects and objects.
+language's subjects and objects (e.g. intransitive (nom) transitive
+(nom-acc), intransitive (erg), transitive (erg-abs)). For split case
+marking, no basic marking will be given for the case marking on the
+argument structure.
 
 If you want to define a verb with non-standard case marking (e.g. a verb
-with dative objects in a nominative-accusative language), you can select
-the option (case unspecified). You can then specify the case marking on
+with dative objects in a nominative-accusative language,
+nominative-nominative case marking for copula verbs), you can select the
+option (case unspecified). You can then specify the case marking on
 subject and object using 'features'.
 
+=== Stems ===
+
+Here you can define the actual stems of verbs belonging to a given
+class. Note that classes that are meant to serve as a supertype for
+other verb classes should (in most cases) not have stems. You can add as
+many verb stems per class as you want. It is not the fastest way to
+define a large scale lexicon, so you probably want to limit it to a
+hand-full that allows you to build decent test suites.
+
+For each verb stem, spelling and a predicate must be provided. After you
+fill out the spelling and hit tab, a predicate name based on the stem
+and MRS standards is suggested. This has the following form:
+
+    Spelling: myStem     Predicate: _myStem_v_rel
+
+You can change the predicate if you like, but it is recommended to stick
+to the conventions of starting with \_ and ending nominal relations by
+\_v\_rel.
+
+### Bipartite stems
+
+Some languages have bipartite stems.
+
 -   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe the effects
-    of the various options provided in this library in terms of the
-    behavior of the grammar. It is also a good place for tips on how to
-    get the most from the library. \]</span>
+    When it is more complete, this section should provide some
+    background information on bipartite stems \]</span>
 
 # Analyses
 
