@@ -427,7 +427,7 @@ nominative-nominative case marking for copula verbs), you can select the
 option (case unspecified). You can then specify the case marking on
 subject and object using 'features'.
 
-=== Stems ===
+### Stems
 
 Here you can define the actual stems of verbs belonging to a given
 class. Note that classes that are meant to serve as a supertype for
