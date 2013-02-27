@@ -65,7 +65,7 @@ An example of a language that uses a question particle to form matrix
 yes/no questions is Russian. Russian question particle *li* (sometimes
 also referred to as "clitic") is placed after the first phonological
 word in the matrix yes/no questions (King 1995), so it usually occupies
-second or third position in the sentence. Since Grammar Matrix
+second or third position in the sentence. Since the Grammar Matrix
 customization system does not currently cover question particles that
 are neither sentence initial, nor sentence final, the best solution for
 a question formation strategy for a language like Russian is to choose
@@ -102,7 +102,7 @@ page you will be able to define the feature QUESTION and its value as
 **Subject-verb inversion**
 
 Some languages use subject-verb inversion to form matrix yes/no
-questions. If your language employs subject-verb inversion strategy,
+questions. If your language employs the subject-verb inversion strategy,
 please select which verbs (main, auxiliary, or all verbs) are inverted
 from options provided below:
 
@@ -111,12 +111,6 @@ from options provided below:
 -   auxiliaries only  
 
 -   any verb  
-
-For more information on analyses and implementation of the matrix yes/no
-question forming strategies described above please refer to
-[Analyses](/MatrixDoc/YesNoQ#Analyses) section below.
-
-# Analyses
 
 The choices you make on the [Matrix Yes/No
 Questions](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=matrix-yes-no)
@@ -134,7 +128,13 @@ value \[PLUS\] to be used in defining morphemes on the
 page. If/when you define a morpheme with value \[QUESTION plus\], this
 will create lexical rules adding question semantics to your grammar.
 
-Grammar Matrix customization system provides support for questions
+For more information on analyses and implementations of the matrix
+yes/no question forming strategies described above please refer to
+[Analyses](/MatrixDoc/YesNoQ#Analyses) section below.
+
+# Analyses
+
+The grammar Matrix customization system provides support for questions
 formed by intonation, which implies associating the same string with
 either proposition or question semantics (specified as \[prop-or-ques\]
 in your grammar).
