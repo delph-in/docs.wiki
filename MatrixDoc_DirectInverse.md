@@ -26,8 +26,8 @@ The full reference and .bib entry can be found
 
 The direct-inverse library allows users to define the scale used to
 determine direct-inverse marking in languages with this phenomenon.
-Please note that this page is optional -- leaving it blank will result
-in a grammar without direct-inverse marking.
+Please note that this page is optional. Leaving it blank will result in
+a grammar without direct-inverse marking.
 
 In some languages, referred to as **direct-inverse** languages, marking
 of verbal arguments depends on grammatical *scale* (sometimes also
@@ -39,11 +39,6 @@ the clause is considered to be **inverse**. Depending on the ranking,
 appropriate direct-inverse marking occurs through different verb forms,
 different cases on argument NPs, or both. The scales (hierarchies) vary
 for different languages, as well as does the marking used to express it.
-For example, in the Algonquian language of North America the
-direct-inverse scale is sensitive to person. Person is ranked as
-follows: 2nd &gt; 1st &gt; 3rd proximate &gt; 3rd obviative (which means
-that 2nd person ranks higher in terms of fulfilling agent role than 1st
-person, which in its turn ranks higher than 3rd proximate person, etc.)
 
 The Grammar Matrix Customization system covers only one type of
 inverses, i.e. pronominal or morphological inverses. The other type of
@@ -58,15 +53,61 @@ Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-m
 If your language is a **direct-inverse** language, you can add the
 features that define the direct-inverse scale on the
 [Direct-inverse](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=direct-inverse)
-page of the Grammar Matrix Customization questionnaire. As instructed on
+page of the Grammar Matrix Customization questionnaire. As instructed in
 the questionnaire, you should enter the scale in order from the highest
 to the lowest. Once the scale is defined, it can be used on the
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-page to create the appropriate lexical rules.
+page to create the appropriate lexical rules. Next you will need to
+define behavior of the verb when patient and agent have equal rankings
+on the grammatical scale, i.e. whether the verb takes direct form or
+some other form, e.g. reflexive.
 
-An example of features entered on this page for an Algonquian language,
-in which direct-inverse scale is sensitive to person, would be the
-following:
+For example, in the Cree (Algonquian language of North America) the
+direct-inverse scale is sensitive to person, with the following ranking
+of person:
+
+-   2nd &gt; 1st &gt; 3rd proximate &gt; 3rd obviative,
+
+As shown above, in Cree 2nd person ranks higher in terms of fulfilling
+agent role than the 1st person, which in its turn ranks higher than the
+3rd proximate person, and so on. To model the direct-inverse pattern in
+Cree you would add 4 scale entries for the 4 person rankings, starting
+from the highest ranked 2nd person and finishing with the lowest ranked
+3rd person obviative:
+
+-   |                   |                |
+    |-------------------|----------------|
+    | **Scale entry 1** |                |
+    | **Features**      |                |
+    | **Name**: person  | **Value**: 2nd |
+
+    |                   |                |
+    |-------------------|----------------|
+    | **Scale entry 2** |                |
+    | **Features**      |                |
+    | **Name**: person  | **Value**: 1st |
+
+    |                     |                      |
+    |---------------------|----------------------|
+    | **Scale entry 3**   |                      |
+    | **Features**        |                      |
+    | **Name**: person    | **Value**: 3rd       |
+    | **Name**: proximity | **Value**: proximate |
+
+    |                     |                      |
+    |---------------------|----------------------|
+    | **Scale entry 4**   |                      |
+    | **Features**        |                      |
+    | **Name**: person    | **Value**: 3rd       |
+    | **Name**: proximity | **Value**: obviative |
+
+    **When the agent and patient have the same value, the main verb is**
+    some other form
+
+For more information on the implementation of direct-inverse pattern in
+Cree please refer to **Test Cases** in [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 4.4.
 
 # Motivation
 
@@ -77,6 +118,16 @@ direct-inverse per say, can be analyzed as such, e.g. Fore language of
 Papua Guinea.
 
 # Analyses
+
+Defining grammatical scale on the
+[Direct-inverse](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=direct-inverse)
+page of the Grammar Matrix Customization questionnaire will result in
+creation of appropriate lexical rules for transitive verbs.
+Additionally, more values will be available on the Lexicon page for your
+use, i.e. choosing whether transitive verbs follow the direct-inverse
+pattern or not. The user will also be able to specify whether the verb
+features on the Lexicon page correspond to higher- or lower-ranked
+arguments.
 
 "it is necessary to constrain the verb’s arguments differently for
 direct and inverse clauses"
