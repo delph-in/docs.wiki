@@ -106,10 +106,11 @@ These five negation strategies are described in more detail below:
     (auxiliary, main, or finite verb), a separate **negative auxiliary
     verb**, or an **adverb** (independent adverb or selected adverb). An
     **independent adverb** is an adverb that modifies a V, a VP, or S.
-    If you choose this option, you can also select part of the sentence,
-    to which the adverb attaches, as well as on which side of this
-    word/phrase it attaches. A **selected adverb** is an adverb that is
-    a complement selected by a verb (auxiliary, main, or finite verb).
+    If you choose this option, you can also select the part of the
+    sentence, to which the adverb attaches, as well as on which side of
+    this word/phrase it attaches. A **selected adverb** is an adverb
+    that is a complement selected by a verb (auxiliary, main, or finite
+    verb).
 
 **Bipartite negation**  
 
@@ -178,7 +179,7 @@ language:
 
     2). You can also model negation through agreement. For more
     information and examples on modeling asymmetric negation through
-    agreement, please click on assymetric\_negation\_help arrow provided
+    agreement, please click on asymetric\_negation\_help arrow provided
     to you on the [Sentential
     Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
     page of the Grammar Matrix Customization questionnaire:  
@@ -257,7 +258,7 @@ minus\] allows you to specify lexical items that are incompatible with
 negation, i.e. disallow negation. For example, if you choose a 'simple',
 'negation by inflection' strategy on the [Sentential
 Negation](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=sentential-negation)
-page, specifying \[negation plus\] on a bound inflector on the
+page, specifying \[negation plus\] on bound inflection on the
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 page adds negative semantics to that lexical rule type.
 
@@ -266,7 +267,7 @@ Analyses.
 
 # Upcoming Work
 
-Although Sentential Negation library already covers various negation
+Although the Sentential Negation library already covers various negation
 strategies, it could be extended further in order to provide a more
 throughout coverage of negation across languages.
 
@@ -279,7 +280,7 @@ to the languages with one or two overt negation markers, implementing
 zero and tripartite negation strategies would signify a more complete
 coverage of negation.
 
-Other improvements to currently existing negation section include
+Other improvements to the currently existing negation section include
 providing support for multiple negation constructions and EDGE
 inflection, i.e. inflection that occurs at the edge of the phrase, which
 are not yet covered by Matrix Customization system.
