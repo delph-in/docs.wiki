@@ -173,10 +173,24 @@ grammar is due to a bug in the system, **please contact the matrix
 developers by sending an e-mail to <matrix-dev@uw.edu> with your
 choices-file attached**. Choices files containing errors or incompatible
 properties should be captured by the customization system’s validation
-component (providing red asterikses), so any set of choices provided
+component (providing red asterisks), so any set of choices provided
 through the web-interface that fails to create a grammar, or any grammar
 that cannot load in the LKB (Copestake, 2002) points to a bug in the
 customization system.
+
+### If the "Customize Grammar" button is greyed-out
+
+Not all combinations of choices in the questionnaire lead to coherent
+grammars. The customization system attempts to address this through a
+process called "validation". If you have not answered required questions
+or have given answers that are incompatible from the point of view of
+the system, the "customize grammar" and "test by generation" options
+will be disabled until the issue is resolved. The questionnaire provides
+feedback about what needs to be changed through error and warning
+messages. These are indicated by red asterisks (\*) and question marks
+(?). The content of the message is available as hover-text on these
+items. Red asterisk on the main page will indicate which subpages have
+such messages.
 
 ### When the exact behavior of your language is missing
 
