@@ -42,10 +42,10 @@ verb), and S (subject of an intransitive verb).
   
 
 -   **None**  
-    Please select this option if your language does not use case system.
-    Instead of expressing it morphosyntactically, such languages
-    determine the roles of verbal arguments by word order, intonation,
-    or pragmatically.  
+    Please select this option if your language does not use case system
+    morphosyntactically. Instead of expressing it morphosyntactically,
+    such languages determine the roles of verbal arguments by word
+    order, intonation, or pragmatically.  
       
       
 
@@ -91,9 +91,9 @@ verb), and S (subject of an intransitive verb).
 Next four options are the subtypes of the **split ergativity** case
 systems, which are neither nominative-accusative, nor
 ergative-absolutive. These case systems can be dependent on several
-factors: (1). Semantic nature of the main verb, (2). Semantic nature of
-the core NPs, (3). Tense, aspect, or mood of the clause, and (4).
-Grammatical status of the clause (Dixon 1994:70). Please note that the
+factors: (1). semantic nature of the main verb, (2). semantic nature of
+the core NPs, (3). tense, aspect, or mood of the clause, and (4).
+grammatical status of the clause (Dixon 1994:70). Please note that the
 latter two (case conditioned on tense/aspect/mood and case conditioned
 on grammatical status of the clause) receive a similar analysis,
 described in more details in [Drellishak
@@ -189,17 +189,31 @@ Section 3.2.
 
 Finally, if nine pre-defined options above are not sufficient to
 describe case system in your language, you can add any number of cases
-in the **Additional Cases** section on the bottom of the
+in the *Additional Cases* section on the bottom of the
 [Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
 page. This option is useful for implementation of **quirky case**, i.e.
-case taken by obligatory verbal arguments beyond cases marking
+the case taken by obligatory verbal arguments beyond cases marking
 intransitive subjects, agents, and patients (Levin and Simpson 1981).
 
 To describe **quirky case**, define the appropriate range of case values
 on the Case page, including extra cases if necessary (in *Additional
-Cases* at the bottom of the page). Then on the Lexicon page, select an
-argument structure without any case presets. Constrain the CASE value of
-each argument through the *add a feature* iterator.  
+Cases* at the bottom of the page). Then on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page, select an argument structure without any case presets. Constrain
+the CASE value of each argument through the *add a feature* iterator.  
+
+The values you assign to CASE feature will be available to use later in
+the customization system, especially the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+and
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+pages. The answers you provide on this page will determine the values
+available on the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page for the CASE feature. CASE will also appear as one of the features
+of the lexical rule types on
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+page.
 
 Further information about the options on the Case page is provided in in
 [Drellishak
@@ -245,19 +259,6 @@ Similar to Pollard and Sag (1994), CASE is a feature of the syntactic
 HEAD. The cases of both arguments (subject and object) are specified on
 the verb lexical types. For case-marking adpositions CASE feature is
 also specified on the HEAD of adpositional phrases.
-
-The values you assign to CASE feature will be available to use later in
-the customization system, especially the
-[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-and
-[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-pages. The answers you provide on this page will determine the values
-available on the
-[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-page for the CASE feature. CASE will also appear as one of the features
-of the lexical rule types on
-[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-page.
 
 Grammar Matrix provides several case-marking strategies in the Lexicon
 section: marking of whole NPs via case-marking adpositions, or marking
