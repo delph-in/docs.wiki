@@ -1,8 +1,5 @@
 # Documentation for the Grammar Matrix Customization Direct-Inverse Library
 
--   <span class="small">\[ This documentation is under construction.
-    \]</span>
-
 # Introduction
 
 This document explains how to fill out the
@@ -24,25 +21,25 @@ The full reference and .bib entry can be found
 
 # Options
 
-The direct-inverse library allows users to define the scale used to
-determine direct-inverse marking in languages (if applicable). Please
-note that this page is optional. Leaving it blank will result in a
-grammar without direct-inverse marking.
+The direct-inverse library allows user to define the scale used to
+determine direct-inverse marking (if applicable). Please note that this
+page is optional. Leaving it blank will result in a grammar without
+direct-inverse marking.
 
 In some languages, referred to as **direct-inverse** languages, marking
 of verbal arguments depends on *grammatical scale* (sometimes also
 referred to as *hierarchy*) that ranks agent and patient in terms of how
 natural they are in the role of agent. If in a sentence the agent ranks
 higher than the patient, the clause is considered to be **direct**. And,
-the opposite, if the patient ranks higher than the agent, the clause is
+vice versa, if the patient ranks higher than the agent, the clause is
 considered to be **inverse**. Depending on the ranking, appropriate
 direct-inverse marking occurs through different verb forms, different
 cases on argument NPs, or both. The scales (hierarchies) vary for
-different languages, as well as does the marking used to express it.
+different languages, as well as does the corresponding marking.
 
 The Grammar Matrix Customization system covers only one type of
 inverses, i.e. **pronominal** or **morphological** inverses. The other
-type of inverses, i.e. word order inverses, is not yet covered by
+type of inverses, i.e. **word order** inverses, is not yet covered by
 Grammar Matrix customization system (for more information please refer
 to the [Upcoming Work](/MatrixDoc/DirectInverse#Upcoming_Work) section.
 
@@ -53,20 +50,12 @@ Mood](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-aspect-m
 If your language is a direct-inverse language, you can add the features
 that define the direct-inverse scale on the
 [Direct-inverse](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=direct-inverse)
-page of the Grammar Matrix Customization questionnaire. Please note that
-if your language is not a direct-inverse language, but also uses a
-grammatical scale to determine marking on other parts of speech, such as
-NPs, you can also model it as a direct-inverse language (please see
-[Motivation](/MatrixDoc/DirectInverse#Motivation) section below for an
-example of such language, Fore). As instructed in the questionnaire,
-please make scale entries in order from the highest to the lowest
-ranking. Once the scale is defined, it will be available for use on the
-[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
-page to create the appropriate lexical rules.
-
-Next you will need to define behavior of the verb when patient and agent
-have equal rankings on the grammatical scale, i.e. whether the verb
-takes direct form or some other form, e.g. reflexive.
+page of the Grammar Matrix Customization questionnaire. **NOTE**: Even
+if your language is not described as a direct-inverse language, but also
+uses a grammatical scale to determine marking on other parts of speech,
+such as NPs, you can still benefit from modeling it as a direct-inverse
+language (please see [Motivation](/MatrixDoc/DirectInverse#Motivation)
+section below for an example of such language, Fore).
 
 An example of a direct-inverse language is Cree (Algonquian language of
 North America), in which the direct-inverse scale is sensitive to
@@ -78,11 +67,22 @@ As shown above (and described in greater detail in [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Chapter 4), in Cree 2nd person ranks higher in terms of fulfilling agent
 role than the 1st person, which in its turn ranks higher than the 3rd
-proximate person, and so on. To model the direct-inverse pattern in Cree
-shown above you would add 4 scale entries, starting from the highest
-ranked value (2nd person) and finishing with the lowest ranked value
-(3rd person obviative), as well as indicate that the main verb takes
-*some other form* when agent and patient have equal ranking:  
+proximate person, and so on.
+
+As instructed in the questionnaire, please make scale entries in order
+from the highest to the lowest ranking. Once the scale is defined, it
+will be available for use on the
+[Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+page to create the appropriate lexical rules. To model the
+direct-inverse pattern in Cree shown above you would add 4 scale
+entries, starting from the highest ranked value (2nd person) and
+finishing with the lowest ranked value (3rd person obviative).
+
+Next you will need to define behavior of the verb when patient and agent
+have equal rankings on the grammatical scale, i.e. whether the verb
+takes direct form or some other form, e.g. reflexive. In the example
+with Cree language a user would indicate that the main verb takes *some
+other form* when agent and patient have equal ranking:  
   
 
 -   |                    |                  |
@@ -112,8 +112,8 @@ ranked value (2nd person) and finishing with the lowest ranked value
     | **Name**: *proximity* | **Value**: *obviative* |
 
       
-    **When the agent and patient have the same value, the main verb is**
-    *some other form*  
+    **When the agent and patient have the same value, the main verb
+    is:** *some other form*  
       
 
 For more information on the implementation of direct-inverse pattern in
@@ -128,17 +128,20 @@ verbal argument marking that is sensitive to a grammatical scale present
 in direct-inverse languages.
 
 Additionally, Direct-inverse library can be used for the languages that
-are not usually analyzed as direct-inverse, but that have similar
+are usually not analyzed as direct-inverse, but that have similar
 characteristics and can therefore be modeled using direct-inverse
 analysis of the Grammar Matrix Customization system. For example, in
 Fore language of Papua Guinea, the ranking of agent and patient
 determines the presence/absence of marker not on verbs, but on agent
 NPs. This marker, i.e. extra suffix -*wama* appears on the agent when it
-has a lower ranking than the patient. Although Fore is not analyzed as a
-direct-inverse language (Scott 1978, Drellishak 2009), it can
-nevertheless benefit from direct-inverse analysis, with appropriate
-modifications to which parts of speech are marked based on the status of
-the clause (direct vs. inverse).
+has a lower ranking than the patient. Although Fore is not analyzed in
+literature as a direct-inverse language (Scott 1978, Drellishak 2009),
+it can nevertheless benefit from direct-inverse analysis, with
+appropriate modifications to which parts of speech are marked based on
+the status of the clause (direct vs. inverse). For more information on
+modeling Fore using direct-inverse analysis please refer to [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Sections 4.2.3 and 4.4.2.
 
 # Analyses
 
@@ -173,10 +176,11 @@ file for Cree language:
     scale-equal=other
 
 For the analysis of direct-inverse languages, a direct-inverse scale was
-modeled using a type hierarchy (this scale is described in detail in
-[Drellishak
+modeled using a type hierarchy and arranged into a right-branching tree.
+This scale and its constraints preventing spurious parses are described
+in greater detail in [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 4.2)
+Section 4.2.
 
 Additionally, a list feature \[SC-ARGS\] was introduced to support some
 direct-inverse languages, in which instead of agreement between the verb
@@ -236,4 +240,14 @@ Inversion, pages 3–44, Amsterdam: Benjamins.
     pages = {3-44}  
     }
 
-Scott 1978.
+Scott, G. (1978). The Fore Language of Papua New Guinea. Canberra,
+Australia: Paciﬁc Linguistics.
+
+-   bibtex:
+
+    @book{Scott:1978,  
+    author = {Graham Scott},  
+    year = {1978},  
+    title = {The Fore Language of Papua New Guinea},  
+    publisher = {Canberra, Australia: Paciﬁc Linguistics}  
+    }
