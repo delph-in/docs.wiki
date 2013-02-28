@@ -15,7 +15,7 @@ is probably only partial, and additional links are welcome.
 
     -   [FeforMessageDemise](FeforMessageDemise)
 
-    -   [FeforMatrixMrsTestSuite](/FeforMatrixMrsTestSuite)
+    -   [MatrixMrsTestSuite](MatrixMrsTestSuite)
 
     -   [FeforPng](FeforPng)
 
