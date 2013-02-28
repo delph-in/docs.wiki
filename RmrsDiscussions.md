@@ -2,7 +2,8 @@ This is a page for gathering links to notes on the wiki about MRS,
 representations of phenomena in MRS and related discussions. This list
 is probably only partial, and additional links are welcome.
 
--   From the Fefor Summit ([FeforRmrs](FeforRmrs)), June 2006:
+-   From the [Fefor Summit](FeforTop) ([FeforRmrs](FeforRmrs)), June
+    2006:
 
     -   [FeforScopingConstraints](FeforScopingConstraints)
 
@@ -23,25 +24,28 @@ is probably only partial, and additional links are welcome.
 
     -   [RmrsDistributional](RmrsDistributional)
 
--   From the Barcelona Summit, July 2009:
+-   From the [Barcelona Summit](BarcelonaTop), July 2009:
+
     -   [Tense and Aspect](BarcelonaSemantics)
 
     -   [MRS Postprocessing](BarcelonaPostprocessing)
 
     -   [Paraphrasing](BarcelonaParaphrasing)
 
--   From the Paris Summit, July 2010:
+-   From the [Paris Summit](ParisTop), July 2010:
+
     -   [ParisInformationStructure](ParisInformationStructure)
 
--   From the Suquamish (Seattle-area) Summit, June 2011:
-    -   [!WordNet integration](SuquamishMRSWordNet)
+-   From the [Suquamish (Seattle-area) Summit](SuquamishTop), June 2011:
+
+    -   [WordNet integration](SuquamishMRSWordNet)
 
     -   [Lexical Semantics](SuquamishLexSem)
 
     -   [FormatSpecifications](FormatSpecifications)
 
--   From the WeSearch Hankø meeting
-    ([WeSearch/HankøSchedule](/WeSearch/Hank%C3%B8Schedule)), May 2012:
+-   From the [WeSearch Hankø meeting](/WeSearch/Hank%C3%B8Schedule), May
+    2012:
 
     -   [MRS representation design
         principles](WeSearch_DesignPrinciples)
@@ -66,7 +70,8 @@ is probably only partial, and additional links are welcome.
         discussion](WeSearch_PestExamples),
         [etc.](/WeSearch/Hank%C3%B8TheRest)
 
--   From the Sofia Summit, July 2012:
+-   From the [Sofia Summit](SofiaTop), July 2012:
+
     -   [ICONS and Information Structure](SofiaIcons)
 
     -   [More on ICONS](SofiaIconsImplementation)
