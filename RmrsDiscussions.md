@@ -2,8 +2,46 @@ This is a page for gathering links to notes on the wiki about MRS,
 representations of phenomena in MRS and related discussions. This list
 is probably only partial, and additional links are welcome.
 
+-   From the Fefor Summit ([FeforRmrs](FeforRmrs)), June 2006:
+
+    -   [FeforScopingConstraints](FeforScopingConstraints)
+
+    -   [FeforQuantifiers](FeforQuantifiers)
+
+    -   [FeforDroppedArguments](FeforDroppedArguments)
+
+    -   [FeforDiscourseStatus](FeforDiscourseStatus)
+
+    -   [FeforMessageDemise](FeforMessageDemise)
+
+    -   [FeforMatrixMrsTestSuite](/FeforMatrixMrsTestSuite)
+
+    -   [FeforPng](FeforPng)
+
+-   From the Cambridge meeting, May 2008:
+    -   [Demo/discussion of paraphrasing](RmrsParaphrasing)
+
+    -   [RmrsDistributional](RmrsDistributional)
+
+-   From the Barcelona Summit, July 2009:
+    -   [Tense and Aspect](BarcelonaSemantics)
+
+    -   [MRS Postprocessing](BarcelonaPostprocessing)
+
+    -   [Paraphrasing](BarcelonaParaphrasing)
+
+-   From the Paris Summit, July 2010:
+    -   [ParisInformationStructure](ParisInformationStructure)
+
+-   From the Suquamish (Seattle-area) Summit, June 2011:
+    -   [!WordNet integration](SuquamishMRSWordNet)
+
+    -   [Lexical Semantics](SuquamishLexSem)
+
+    -   [FormatSpecifications](FormatSpecifications)
+
 -   From the WeSearch Hankø meeting
-    ([WeSearch/HankøSchedule](/WeSearch/Hank%C3%B8Schedule), May 2012):
+    ([WeSearch/HankøSchedule](/WeSearch/Hank%C3%B8Schedule)), May 2012:
 
     -   [MRS representation design
         principles](WeSearch_DesignPrinciples)
@@ -27,6 +65,17 @@ is probably only partial, and additional links are welcome.
     -   And other topics: [PEST examples
         discussion](WeSearch_PestExamples),
         [etc.](/WeSearch/Hank%C3%B8TheRest)
+
+-   From the Sofia Summit, July 2012:
+    -   [ICONS and Information Structure](SofiaIcons)
+
+    -   [More on ICONS](SofiaIconsImplementation)
+
+    -   [Format Specifications](SofiaMrsRfc)
+
+    -   [Cross-Grammar Harmony](SofiaVpmHarmony)
+
+    -   [MRS Comparison](SofiaMrsComparison)
 
 -   [Mini-symposium on MRS modeling](RmrsLm) at UW, November 2012
 
