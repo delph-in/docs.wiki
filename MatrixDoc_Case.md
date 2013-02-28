@@ -58,7 +58,7 @@ verb), and S (subject of an intransitive verb).
     in Grammar Matrix Customization system, please specify the name of
     the case taken by S and A (e.g. nominative, subjective), and the
     name of the case taken by O (e.g. accusative, objective). An example
-    of a language with nominative-accusative case system is Spanish.  
+    of a language with nominative-accusative case system is German.  
       
       
 
@@ -260,16 +260,39 @@ HEAD. The cases of both arguments (subject and object) are specified on
 the verb lexical types. For case-marking adpositions CASE feature is
 also specified on the HEAD of adpositional phrases.
 
-Grammar Matrix provides several case-marking strategies in the Lexicon
-section: marking of whole NPs via case-marking adpositions, or marking
-morphologically on nouns, determiners, or both. Case-marking adpositions
-are implemented through lexical items taking nominal complements and
-specifying a particular case marking on this complement, as well as on
-the adpositional phrase. In this strategy verbs take adpositional
-phrases as their arguments, instead of noun phrases. Morphological
-marking is implemented through lexical rules. These rules take a lexical
-item as an input, apply spelling change, constrain CASE feature to have
-a particular value.
+Grammar Matrix provides the following case-marking strategies in the
+Lexicon section: (1). marking of whole NPs via *case-marking
+adpositions*, or (2). marking *morphologically* on nouns, determiners,
+or (3). both (*mixed marking*).
+
+(1). Case-marking adpositions are implemented through lexical items
+taking nominal complements and specifying a particular case marking on
+this complement, as well as on the adpositional phrase. In this strategy
+verbs take adpositional phrases as their arguments, instead of noun
+phrases. \[CASE\] feature is specified on both nominal and adpositional
+heads. Case-marking adpositions are constrained to take nominal
+complements as their arguments and specify an appropriate case value on
+both the complement and the resulting adpositional phrase. Verbs are
+constrained to have adpositional phrases as their arguments, thus
+preventing noun phrases appearing as their complement.
+
+(2). Morphological marking is implemented through lexical rules. These
+rules take a lexical item as an input, apply spelling change, constrain
+CASE feature to have a particular value. For languages with
+morphological case-marking strategy, nominal heads have a \[CASE\]
+feature that is specified by lexical rules for the appropriate case
+inflection or directly on a lexical type. Verbs are constrained to take
+arguments that are noun phrases.
+
+(3). Mixed marking is more complex and is reserved for languages that
+have both morphological and adpositional case-marking, e.g. Tagalog. As
+in the case-marking adpositional analysis, \[CASE\] feature is specified
+both on nominal and adpositional phrases. Verbs can take different
+arguments, i.e. nouns, noun phrases or adpositional phrases, depending
+on the language. For more information on implementing the mixed
+case-marking strategy and its complications please refer to [Drellishak
+2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+Section 3.2.1.1.
 
 For the detailed analyses of each of the case-marking systems covered by
 Grammar Matrix Customization system please refer to [Drellishak
