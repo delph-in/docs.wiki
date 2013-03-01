@@ -34,11 +34,12 @@ not use one of the preset case patterns provided on the basis of the
 selection for core case marking.
 
 Grammar Matrix customization system provides you with nine pre-defined
-case system options covering the most commonly used case systems,
-discussed in more detail below. Following Dixon's terminology (Dixon
-1994), cases are discussed in terms of the roles of the arguments as: A
-(agent of a transitive verb), O (patient or object of a transitive
-verb), and S (subject of an intransitive verb).  
+case system options covering the most commonly used case systems, as
+well as one option allowing you to define additional cases. Following
+Dixon's terminology (Dixon 1994), cases are discussed in terms of the
+roles of the arguments: **A** (agent of a transitive verb), **O**
+(patient or object of a transitive verb), and **S** (subject of an
+intransitive verb).  
   
 
 -   **None**  
@@ -90,13 +91,13 @@ verb), and S (subject of an intransitive verb).
 
 Next four options are the subtypes of the **split ergativity** case
 systems, which are neither nominative-accusative, nor
-ergative-absolutive. These case systems can be dependent on several
-factors: (1). semantic nature of the main verb, (2). semantic nature of
-the core NPs, (3). tense, aspect, or mood of the clause, and (4).
-grammatical status of the clause (Dixon 1994:70). Please note that the
-latter two (case conditioned on tense/aspect/mood and case conditioned
-on grammatical status of the clause) receive a similar analysis,
-described in more details in [Drellishak
+ergative-absolutive. These case systems can be conditioned by the
+following factors: (1). semantic nature of the main verb, (2). semantic
+nature of the core NPs, (3). tense, aspect, or mood of the clause, and
+(4). grammatical status of the clause (Dixon 1994:70). Please note that
+the latter two (case conditioned on tense/aspect/mood and case
+conditioned on grammatical status of the clause) receive a similar
+analysis, described in more detail in [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Section 3.2.  
   
@@ -174,7 +175,7 @@ Section 3.2.
 
     Please select this option if your language uses **focus-case**
     system, in which an additional case exists (sometimes referred to as
-    **focus**), the grammatical role of which is determined by the
+    **focus** case), the grammatical role of which is determined by the
     morphology of the verb. An example of a language with **focus-case**
     system is Tagalog, in which presence of one argument with
     focus-marking is obligatory for every clause. In the menu provided
@@ -185,22 +186,26 @@ Section 3.2.
       
       
 
-**Additional Cases**  
+    **Additional Cases**  
 
-Finally, if nine pre-defined options above are not sufficient to
-describe case system in your language, you can add any number of cases
-in the *Additional Cases* section on the bottom of the
-[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
-page. This option is useful for implementation of **quirky case**, i.e.
-the case taken by obligatory verbal arguments beyond cases marking
-intransitive subjects, agents, and patients (Levin and Simpson 1981).
+    Finally, if nine pre-defined options above are not sufficient to
+    describe case system in your language, you can add any number of
+    cases in the *Additional Cases* section on the bottom of the
+    [Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
+    page. This option is useful for implementation of **quirky case**,
+    i.e. the case taken by obligatory verbal arguments beyond cases
+    marking intransitive subjects, agents, and patients (Levin and
+    Simpson 1981).
 
-To describe **quirky case**, define the appropriate range of case values
-on the Case page, including extra cases if necessary (in *Additional
-Cases* at the bottom of the page). Then on the
-[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-page, select an argument structure without any case presets. Constrain
-the CASE value of each argument through the *add a feature* iterator.  
+    To describe **quirky case**, define the appropriate range of case
+    values on the
+    [Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
+    page, including extra cases if necessary (in *Additional Cases* at
+    the bottom of the page). Then on the
+    [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+    page, select an argument structure without any case presets.
+    Constrain the CASE value of each argument through the *add a
+    feature* iterator.  
 
 The values you assign to CASE feature will be available to use later in
 the customization system, especially the
@@ -226,12 +231,12 @@ While some language do not have case system, other languages that do use
 cases rely on them heavily. Case library of Grammar Matrix Customization
 system was developed to cover case systems that are most commonly used
 across languages, providing user with nine pre-defined options in the
-questionnaire. To provide user more flexibility in coverage of less
-commonly used case systems, Grammar Matrix Customization system also
-allows user to define additional case values instead of just relying on
-the pre-defined analyses. For more information on the analyses of case
-systems please refer to the [Analyses](/MatrixDoc/Case#Analyses) section
-below.
+questionnaire. To provide the user with more flexibility in coverage of
+the less commonly used case systems or of the quirky case, Grammar
+Matrix Customization system also allows user to define additional case
+values instead of just relying on the pre-defined analyses. For more
+information on the analyses of case systems please refer to the
+[Analyses](/MatrixDoc/Case#Analyses) section below.
 
 # Analyses
 
@@ -257,42 +262,43 @@ for a language that does not use a case system:
 
 Similar to Pollard and Sag (1994), CASE is a feature of the syntactic
 HEAD. The cases of both arguments (subject and object) are specified on
-the verb lexical types. For case-marking adpositions CASE feature is
-also specified on the HEAD of adpositional phrases.
+the verb lexical types. Grammar Matrix provides the following
+case-marking strategies in the Lexicon section: (1). marking
+*morphologically* on nouns, determiners, or (2). marking of whole NPs
+via *case-marking adpositions*, or (3). both (*mixed marking*).
 
-Grammar Matrix provides the following case-marking strategies in the
-Lexicon section: (1). marking of whole NPs via *case-marking
-adpositions*, or (2). marking *morphologically* on nouns, determiners,
-or (3). both (*mixed marking*).
+-   (1). *Morphological marking* is implemented through lexical rules.
+    These rules take a lexical item as an input, apply spelling change,
+    constrain CASE feature to have a particular value. For languages
+    with morphological case-marking strategy, nominal heads have a
+    \[CASE\] feature that is specified by lexical rules for the
+    appropriate case inflection or directly on a lexical type. Verbs are
+    constrained to take arguments that are noun phrases.  
+      
 
-(1). Case-marking adpositions are implemented through lexical items
-taking nominal complements and specifying a particular case marking on
-this complement, as well as on the adpositional phrase. In this strategy
-verbs take adpositional phrases as their arguments, instead of noun
-phrases. \[CASE\] feature is specified on both nominal and adpositional
-heads. Case-marking adpositions are constrained to take nominal
-complements as their arguments and specify an appropriate case value on
-both the complement and the resulting adpositional phrase. Verbs are
-constrained to have adpositional phrases as their arguments, thus
-preventing noun phrases appearing as their complement.
+    (2). *Case-marking adpositions* are implemented through lexical
+    items taking nominal complements and specifying a particular case
+    marking on this complement, as well as on the adpositional phrase.
+    In this strategy verbs take adpositional phrases as their arguments,
+    instead of noun phrases. \[CASE\] feature is specified on both
+    nominal and adpositional heads. Case-marking adpositions are
+    constrained to take nominal complements as their arguments and
+    specify an appropriate case value on both the complement and the
+    resulting adpositional phrase. Verbs are constrained to have
+    adpositional phrases as their arguments, thus preventing noun
+    phrases appearing as their complement.  
+      
 
-(2). Morphological marking is implemented through lexical rules. These
-rules take a lexical item as an input, apply spelling change, constrain
-CASE feature to have a particular value. For languages with
-morphological case-marking strategy, nominal heads have a \[CASE\]
-feature that is specified by lexical rules for the appropriate case
-inflection or directly on a lexical type. Verbs are constrained to take
-arguments that are noun phrases.
-
-(3). Mixed marking is more complex and is reserved for languages that
-have both morphological and adpositional case-marking, e.g. Tagalog. As
-in the case-marking adpositional analysis, \[CASE\] feature is specified
-both on nominal and adpositional phrases. Verbs can take different
-arguments, i.e. nouns, noun phrases or adpositional phrases, depending
-on the language. For more information on implementing the mixed
-case-marking strategy and its complications please refer to [Drellishak
-2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Section 3.2.1.1.
+    (3). *Mixed marking* is more complex and is reserved for languages
+    that have both morphological and adpositional case-marking, e.g.
+    Tagalog. As in the case-marking adpositional analysis, \[CASE\]
+    feature is specified both on nominal and adpositional phrases. Verbs
+    can take different arguments, i.e. nouns, noun phrases or
+    adpositional phrases, depending on the language. For more
+    information on implementing the mixed case-marking strategy and its
+    complications please refer to [Drellishak
+    2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
+    Section 3.2.1.1.
 
 For the detailed analyses of each of the case-marking systems covered by
 Grammar Matrix Customization system please refer to [Drellishak
