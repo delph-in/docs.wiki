@@ -172,34 +172,35 @@ gender page.
 
 # References
 
-Bender, E., & Flickinger, D. 2005. [Rapid prototyping of scalable
+Bender, E., & Flickinger, D. (2005). [Rapid prototyping of scalable
 grammars: Towards modularity in extensions to a language-independent
 core](http://faculty.washington.edu/ebender/papers/modules05.pdf). In
 Proceedings of the 2nd International Joint Conference on Natural
 Language Processing IJCNLP-05 (Posters/Demos), Jeju Island, Korea.
 
-bibtex:
+-   bibtex:
 
-@article{Bender & Flickinger:05,  
-author = {Bender, E., & Flickinger, D.},  
-year = {2005},  
-title = {Rapid prototyping of scalable grammars: Towards modularity in
-extensions to a language-independent core},  
-conference = {In Proceedings of the 2nd International Joint Conference
-on Natural Language Processing IJCNLP-05 (Posters/Demos)},  
-location = {Jeju Island, Korea} }
+    @article{Bender & Flickinger:05,  
+    author = {Bender, E., & Flickinger, D.},  
+    year = {2005},  
+    title = {Rapid prototyping of scalable grammars: Towards modularity
+    in extensions to a language-independent core},  
+    conference = {In Proceedings of the 2nd International Joint
+    Conference on Natural Language Processing IJCNLP-05
+    (Posters/Demos)},  
+    location = {Jeju Island, Korea} }
 
-Drellishak, Scott. 2009. [Widespread but Not Universal: Improving the
+Drellishak, S. (2009). [Widespread but Not Universal: Improving the
 Typological Coverage of the Grammar
 Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 PhD thesis, University of Washington.
 
-bibtex:
+-   bibtex:
 
-@phdthesis{Drellishak:09,  
-author = {Scott Drellishak},  
-year = {2009},  
-title = {Widespread but Not Universal: Improving the Typological
-Coverage of the {G}rammar {M}atrix},  
-school = {University of Washington}  
-}
+    @phdthesis{Drellishak:09,  
+    author = {Scott Drellishak},  
+    year = {2009},  
+    title = {Widespread but Not Universal: Improving the Typological
+    Coverage of the {G}rammar {M}atrix},  
+    school = {University of Washington}  
+    }
