@@ -29,30 +29,30 @@ page, each verb type can have an argument structure specified. The
 options available there depend partly on the answers to the questions on
 the
 [Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
-page, but there is always the option of defining a verb class that does
-not use one of the preset case patterns provided on the basis of the
+page, but there is always the option of defining a verb class that uses
+a different case pattern than those provided on the basis of the
 selection for core case marking.
 
-Grammar Matrix customization system provides you with nine pre-defined
-case system options covering the most commonly used case systems, as
-well as one option allowing you to define additional cases. Following
-Dixon's terminology (Dixon 1994), cases are discussed in terms of the
-roles of the arguments: **A** (agent of a transitive verb), **O**
+The Grammar Matrix customization system provides you with nine
+pre-defined case system options covering the most commonly used case
+systems, as well as one option allowing you to define additional cases.
+Following Dixon's terminology (Dixon 1994), cases are discussed in terms
+of the roles of the arguments: **A** (agent of a transitive verb), **O**
 (patient or object of a transitive verb), and **S** (subject of an
 intransitive verb).  
   
 
 -   **None**  
-    Please select this option if your language does not use case system
-    morphosyntactically. Instead of expressing it morphosyntactically,
-    such languages determine the roles of verbal arguments by word
-    order, intonation, or pragmatically.  
+    Please select this option if your language does not use a case
+    system morphosyntactically. Instead of expressing it
+    morphosyntactically, such languages determine the roles of verbal
+    arguments by word order, intonation, or pragmatically.  
       
       
 
     **Nominative-accusative**  
 
-    Please select this option if your language uses
+    Please select this option if your language uses the
     **nominative-accusative** (also referred to as **accusative**) case
     system. In such case systems S and A are marked with the same case,
     while O is marked with a different case. In the menu provided to you
@@ -65,7 +65,7 @@ intransitive verb).
 
     **Ergative-absolutive**  
 
-    Please select this option if your language uses
+    Please select this option if your language uses the
     **ergative-absolutive** (also referred to as **ergative**) case
     system. In such case systems S and O are marked with the same case,
     while A is marked with a different case. In the menu provided to you
@@ -79,8 +79,8 @@ intransitive verb).
 
     **Tripartite**  
 
-    Please select this option if your language uses **tripartite** case
-    system. In such case systems all three roles, i.e. S, O, A, are
+    Please select this option if your language uses a **tripartite**
+    case system. In such case systems all three roles, i.e. S, O, A, are
     marked with different cases. In the menu provided to you in Grammar
     Matrix Customization system, please specify the name of the case
     taken by S (e.g. nominative, subjective), the name of the case taken
@@ -89,7 +89,7 @@ intransitive verb).
     tripartite case system is Wangkumara.  
       
 
-Next four options are the subtypes of the **split ergativity** case
+The next four options are the subtypes of the **split ergativity** case
 systems, which are neither nominative-accusative, nor
 ergative-absolutive. These case systems can be conditioned by the
 following factors: (1). semantic nature of the main verb, (2). semantic
@@ -104,60 +104,59 @@ Section 3.2.
 
 -   **Split-S**  
 
-    Please select this option if your language uses **split-S** case
+    Please select this option if your language uses a **split-S** case
     system. In such case systems there are two types of intransitive
     verbs: verbs with A-like marking on their arguments and verbs with
     O-like markings on their single arguments. In the menu provided to
-    you in Grammar Matrix Customization system, please specify the name
-    of the case taken by A (e.g. ergative, agentive), and the name of
-    the case taken by O (e.g. absolutive, patientive). An example of a
-    language with split-S case system is Mandan.  
+    you in the Grammar Matrix Customization system, please specify the
+    name of the case taken by A (e.g. ergative, agentive), and the name
+    of the case taken by O (e.g. absolutive, patientive). An example of
+    a language with split-S case system is Mandan.  
       
       
 
     **Fluid-S**  
 
-    Please select this option if your language uses **fluid-S** case
+    Please select this option if your language uses a **fluid-S** case
     system. In such case systems, in addition to the two types of verbs
     used in the split-S languages, there are also intransitive verbs
     with A- or O-like markings on their single arguments, depending on
-    the pragmatics. For example, if the subject controls the action,
-    then A-like marking is used on the argument. If the subject does not
+    pragmatics. For example, if the subject controls the action, then
+    A-like marking is used on the argument. If the subject does not
     control the action, then O-like marking is used on the argument. In
-    the menu provided to you in Grammar Matrix Customization system,
+    the menu provided to you in the Grammar Matrix Customization system,
     please specify the name of the case taken by A (e.g. ergative,
     agentive), and the name of the case taken by O (e.g. absolutive,
     patientive). An example of a language with fluid-S case system is
-    North Caucasian language Bats.  
+    the North Caucasian language Bats.  
       
       
 
     **Split conditioned on features of the noun phrase arguments**  
 
-    Please select this option if your language uses **split-N** case
+    Please select this option if your language uses a **split-N** case
     system, in which use of case marking is determined by the nature of
     nominal arguments. In such case systems some NPs (e.g. pronouns)
     have nominative-accusative marking pattern, while other NPs (e.g.
-    common nouns) have ergative-absolutive marking pattern. In the menu
-    provided to you in Grammar Matrix Customization system, please
-    specify the name of the case taken by S and A (e.g. nominative,
-    subjective), the name of the case taken by O (e.g. accusative,
-    objective), the name of the case taken by A (e.g. ergative,
-    relative, narrative), and the name of the case taken by S and O
-    (e.g. absolutive, nominative). An example of a language with **split
-    conditioned on features of the noun phrase arguments** case system
-    is Dyirbal.  
+    common nouns) use the ergative-absolutive marking pattern. In the
+    menu provided to you in the Grammar Matrix Customization system,
+    please specify the name of the case taken by S and A (e.g.
+    nominative, subjective), the name of the case taken by O (e.g.
+    accusative, objective), the name of the case taken by A (e.g.
+    ergative, relative, narrative), and the name of the case taken by S
+    and O (e.g. absolutive, nominative). An example of a language with
+    **split conditioned on features of the noun phrase arguments** case
+    system is Dyirbal.  
       
       
 
     **Split conditioned on features of the verb**  
 
-    Please select this option if your language uses **split-V** case
-    system, in which use of case marking is determined by the nature of
-    nominal arguments. You will be able to define these features later
-    on the
+    Please select this option if your language uses a **split-V** case
+    system, where case marking is determined by the nature of nominal
+    arguments. You will be able to define these features later on the
     [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-    page. In such case systems case markings are determined by the
+    page. In such case systems, case markings are determined by the
     tense, aspect, or mood of the clause. In the menu provided to you in
     Grammar Matrix Customization system, please specify the name of the
     case taken by S and A (e.g. nominative, subjective), the name of the
@@ -173,24 +172,24 @@ Section 3.2.
 
     **Focus-case**  
 
-    Please select this option if your language uses **focus-case**
+    Please select this option if your language uses a **focus-case**
     system, in which an additional case exists (sometimes referred to as
     **focus** case), the grammatical role of which is determined by the
     morphology of the verb. An example of a language with **focus-case**
     system is Tagalog, in which presence of one argument with
     focus-marking is obligatory for every clause. In the menu provided
-    to you in Grammar Matrix Customization system, please specify the
-    name of the focus case in your language, the name of the case taken
-    by A (e.g. ergative, relative, narrative), and the name of the case
-    taken by O (e.g. accusative, objective).  
+    to you in the Grammar Matrix Customization system, please specify
+    the name of the focus case in your language, the name of the case
+    taken by A (e.g. ergative, relative, narrative), and the name of the
+    case taken by O (e.g. accusative, objective).  
       
       
 
     **Additional Cases**  
 
-    Finally, if nine pre-defined options above are not sufficient to
-    describe case system in your language, you can add any number of
-    cases in the *Additional Cases* section on the bottom of the
+    Finally, many languages have more cases than those that cover
+    standard A, S and O marking. You can add any number of cases in the
+    *Additional Cases* section on the bottom of the
     [Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
     page. This option is useful for implementation of **quirky case**,
     i.e. the case taken by obligatory verbal arguments beyond cases
@@ -207,8 +206,8 @@ Section 3.2.
     Constrain the CASE value of each argument through the *add a
     feature* iterator.  
 
-The values you assign to CASE feature will be available to use later in
-the customization system, especially the
+The values you assign to the CASE feature will be available to use later
+in the customization system, especially the
 [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 and
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
@@ -227,16 +226,16 @@ Section 3.3.
 
 # Motivation
 
-While some language do not have case system, other languages that do use
-cases rely on them heavily. Case library of Grammar Matrix Customization
-system was developed to cover case systems that are most commonly used
-across languages, providing user with nine pre-defined options in the
-questionnaire. To provide the user with more flexibility in coverage of
-the less commonly used case systems or of the quirky case, Grammar
-Matrix Customization system also allows user to define additional case
-values instead of just relying on the pre-defined analyses. For more
-information on the analyses of case systems please refer to the
-[Analyses](/MatrixDoc/Case#Analyses) section below.
+While some language do not have a case system, other languages that do
+use cases rely on them heavily. The case library of the Grammar Matrix
+Customization system was developed to cover case systems that are most
+commonly used across languages, providing user with nine pre-defined
+options in the questionnaire. To provide the user with more flexibility
+in coverage of the less commonly used case systems or of the quirky
+case, the Grammar Matrix Customization system also allows user to define
+additional case values instead of just relying on the pre-defined
+analyses. For more information on the analyses of case systems please
+refer to the [Analyses](/MatrixDoc/Case#Analyses) section below.
 
 # Analyses
 
@@ -260,7 +259,34 @@ for a language that does not use a case system:
     section=case
     case-marking=none
 
-Similar to Pollard and Sag (1994), CASE is a feature of the syntactic
+If no further specifications for case is defined on the Lexicon or
+Morphology pages of the Grammar Matrix customization system, the case
+hierarchy will be flat, i.e. all cases will be direct subtypes of the
+feature-value *case*.
+
+    case := avm.
+    nom := case.
+    acc := case.
+    gen := case.
+    dat := case.
+    abl := case.
+
+A more elaborate hierarchy can be formed by indicating common
+underspecifications for lexical items or morphemes. For instance, the
+Latin word *tempus* can either be nominative or accusative, but not
+genitive, dative or ablative. If you define *tempus* in the lexicon with
+*nom* and *acc* as case values, the hierarchy will included an
+underspecified form for case that is either nominative or accusative:
+
+    case := avm.
+    nom-or-acc := case.
+    nom := nom-or-acc.
+    acc := nom-or-acc.
+    gen := case.
+    dat := case.
+    abl := case.
+
+Following Pollard and Sag (1994), CASE is a feature of the syntactic
 HEAD. The cases of both arguments (subject and object) are specified on
 the verb lexical types. Grammar Matrix provides the following
 case-marking strategies in the Lexicon section: (1). marking
@@ -291,7 +317,7 @@ via *case-marking adpositions*, or (3). both (*mixed marking*).
 
     (3). *Mixed marking* is more complex and is reserved for languages
     that have both morphological and adpositional case-marking, e.g.
-    Tagalog. As in the case-marking adpositional analysis, \[CASE\]
+    Tagalog. As in the case-marking adpositional analysis, the \[CASE\]
     feature is specified both on nominal and adpositional phrases. Verbs
     can take different arguments, i.e. nouns, noun phrases or
     adpositional phrases, depending on the language. For more
