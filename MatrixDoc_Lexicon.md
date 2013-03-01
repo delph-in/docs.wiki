@@ -1117,6 +1117,52 @@ supertypes defined on the questionnaire. Verb classes inherit from the
 argument-structure types described above as well as the user-defined
 supertypes.
 
+## Auxiliaries
+
+Depending on the definition of the complement of the verbal complement
+of auxiliaries on the word order page, one of the following basic types
+will be provided:
+
+    sentential complements:
+    aux-lex := basic-one-arg &
+                  [ SYNSEM.LOCAL.CAT.VAL [ SUBJ < >, 
+                                           COMPS < #comps > ],
+                    ARG-ST < #comps & [ LOCAL.CAT [ VAL [ SUBJ < >,
+                                                          COMPS < >,
+                                                           SPR < >,
+                                                           SPEC < > ],
+                                                    HEAD verb ]] > ].
+
+
+    vp complements:
+    aux-lex := trans-first-arg-raising-lex-item  & 
+                         [ SYNSEM.LOCAL.CAT.VAL.COMPS < #comps >,
+                           ARG-ST < [ ],
+                                    #comps &
+                                    [ LOCAL.CAT [ VAL [ SUBJ < [ ] >,
+                                                        COMPS < >,
+                                                        SPR < >,
+                                                        SPEC < > ],
+                                                  HEAD verb ]] > ].
+
+    v complements:
+    aux-lex := basic-two-arg &
+                 [ SYNSEM.LOCAL.CAT.VAL.COMPS < #comps . #vcomps >,
+                   ARG-ST < [ ], 
+                          #comps &
+                          [ LIGHT +,
+                            LOCAL [ CAT [ VAL [ SUBJ < [ ] >,
+                                                COMPS #vcomps ],
+                                          HEAD verb ],
+                                    CONT.HOOK.XARG #xarg ]] > ].
+
+For vp-complements, the subject is raised (which is defined on the
+supertype it takes).
+
+The subject of verbs taking v-complements is underspecified. Its
+definition depends on the case restrictions defined for subjects of the
+auxiliary.
+
 ## Determiners
 
 The following basic type is introduced for determiners:
