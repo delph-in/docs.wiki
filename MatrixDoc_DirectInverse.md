@@ -21,7 +21,7 @@ The full reference and .bib entry can be found
 
 # Options
 
-The direct-inverse library allows user to define the scale used to
+The direct-inverse library allows users to define the scale used to
 determine direct-inverse marking (if applicable). Please note that this
 page is optional. Leaving it blank will result in a grammar without
 direct-inverse marking.
@@ -40,8 +40,9 @@ different languages, as well as does the corresponding marking.
 The Grammar Matrix Customization system covers only one type of
 inverses, i.e. **pronominal** or **morphological** inverses. The other
 type of inverses, i.e. **word order** inverses, is not yet covered by
-Grammar Matrix customization system (for more information please refer
-to the [Upcoming Work](/MatrixDoc/DirectInverse#Upcoming_Work) section.
+the Grammar Matrix customization system (for more information please
+refer to the [Upcoming Work](/MatrixDoc/DirectInverse#Upcoming_Work)
+section.
 
 If your language is **not** a direct-inverse language, please skip this
 section entirely and move on to the next page [Tense, Aspect, and
@@ -65,9 +66,9 @@ person, with the following ranking of person:
 
 As shown above (and described in greater detail in [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
-Chapter 4), in Cree 2nd person ranks higher in terms of fulfilling agent
-role than the 1st person, which in its turn ranks higher than the 3rd
-proximate person, and so on.
+Chapter 4), in Cree 2nd person ranks higher in terms of fulfilling the
+agent role than the 1st person, which in its turn ranks higher than the
+3rd proximate person, and so on.
 
 As instructed in the questionnaire, please make scale entries in order
 from the highest to the lowest ranking. Once the scale is defined, it
@@ -78,11 +79,11 @@ direct-inverse pattern in Cree shown above you would add 4 scale
 entries, starting from the highest ranked value (2nd person) and
 finishing with the lowest ranked value (3rd person obviative).
 
-Next you will need to define behavior of the verb when patient and agent
-have equal rankings on the grammatical scale, i.e. whether the verb
-takes direct form or some other form, e.g. reflexive. In the example
-with Cree language a user would indicate that the main verb takes *some
-other form* when agent and patient have equal ranking:  
+Next you will need to define the behavior of the verb when patient and
+agent have equal rankings on the grammatical scale, i.e. whether the
+verb takes direct form or some other form, e.g. reflexive. For Cree, for
+instance, a user would indicate that the main verb takes *some other
+form* when agent and patient have equal ranking:  
   
 
 -   |                    |                  |
@@ -123,37 +124,38 @@ Section 4.4.
 
 # Motivation
 
-The Direct-inverse library was added to provide support for the verb and
-verbal argument marking that is sensitive to a grammatical scale present
-in direct-inverse languages.
+The Direct-inverse library was added to provide support marking on verbs
+and verbal arguments that is sensitive to a grammatical scale present in
+direct-inverse languages.
 
-Additionally, Direct-inverse library can be used for the languages that
-are usually not analyzed as direct-inverse, but that have similar
+Additionally, the Direct-inverse library can be used for languages that
+are usually not analyzed as direct-inverse, but have similar
 characteristics and can therefore be modeled using direct-inverse
-analysis of the Grammar Matrix Customization system. For example, in
+analysis of the Grammar Matrix Customization system. For example, in the
 Fore language of Papua Guinea, the ranking of agent and patient
 determines the presence/absence of marker not on verbs, but on agent
-NPs. This marker, i.e. extra suffix -*wama* appears on the agent when it
-has a lower ranking than the patient. Although Fore is not analyzed in
-literature as a direct-inverse language (Scott 1978, Drellishak 2009),
-it can nevertheless benefit from direct-inverse analysis, with
-appropriate modifications to which parts of speech are marked based on
-the status of the clause (direct vs. inverse). For more information on
-modeling Fore using direct-inverse analysis please refer to [Drellishak
+NPs. This marker, i.e. an extra suffix -*wama* appears on the agent when
+it has a lower ranking than the patient. Although Fore is not analyzed
+in standard literature as a direct-inverse language (Scott 1978,
+Drellishak 2009), it can nevertheless benefit from a direct-inverse
+analysis, with appropriate modifications to which parts of speech are
+marked based on the status of the clause (direct vs. inverse). For more
+information on modeling Fore using direct-inverse analysis please refer
+to [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf),
 Sections 4.2.3 and 4.4.2.
 
 # Analyses
 
-Defining grammatical scale on the
+Defining a grammatical scale on the
 [Direct-inverse](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=direct-inverse)
 page of the Grammar Matrix Customization questionnaire will result in
-creation of appropriate lexical rules for transitive verbs.
+the creation of appropriate lexical rules for transitive verbs.
 Additionally, more values will be available on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
-page for your use, i.e. user can can choose whether transitive verbs
-follow the direct-inverse pattern or not. The user will also be able to
-specify whether the verb features on the
+page for your use, i.e. user can choose whether transitive verbs follow
+the direct-inverse pattern or not. The user will also be able to specify
+whether the verb features on the
 [Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 page correspond to higher- or lower-ranked arguments.
 
@@ -189,9 +191,9 @@ verb and the higher- or lower-ranked argument. This feature contains the
 list of arguments of the verb in order from highest-ranked to
 lowest-ranked. This means that if the verb is direct, the subject will
 occupy the first position and the object will occupy the second position
-on the list. And, vice versa, for inverse verb, the object will occupy
-the first position and the subject will occupy the second position on
-the list.
+on the list. And, vice versa, for an inverse verb, the object will
+occupy the first position and the subject will occupy the second
+position on the list.
 
 The analyses implemented in the direct-inverse library are described in
 greater detail in [Drellishak
