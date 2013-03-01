@@ -245,10 +245,15 @@ rule was selected).
 The following information can be provided for each noun type:
 
 -   Type name
+
 -   Supertypes
+
 -   Features (name, value, specified on)
--   Argument structure
+
+-   **Argument structure**
+
 -   Stems (Spelling Predicate)
+
 -   Morphotactic constraints
 
 A more detailed description of each of these properties follows below
@@ -279,23 +284,27 @@ morphotactics).
 
 A verb inherits the feature values of its supertype. For instance:
 
--   verb\_type1 has the feature value \[CASE nom\] marked on subject
--   verb\_type2 has argument-structure intransitive
--   verb\_type3 has argument-structure transitive
--   verb\_type5 has supertypes verb\_type1 and verb\_type2
--   verb\_type6 has supertypes verb\_type1 and verb\_type3
+-   verb\_type1 has argument-structure intransitive
+-   verb\_type2 has argument-structure transitive
+-   verb\_type3 has supertype verb\_type2 and feature value \[ CASE nom
+    \] on the subject
+-   verb\_type4 has supertype verb\_type2 and feature value \[ CASE acc
+    \] on the object
+-   verb\_type5 has supertype verb\_type1 and feature value \[ CASE nom
+    \] on the subject
+-   verb\_type6 has supertypes verb\_type3 and verb\_type4
 
 In the resulting grammar, all verbs belonging to the class of
 verb\_type5 will be intransitive verbs with nominative subjects, all
 verbs belonging to the class of verb\_type6 will be transitive verbs
-with nominative subjects.
+with nominative subjects and accusative objects.
 
 Next to **Verb Types**, you find a(n experimental) link saying
 *visualize verb hierarchy*. It will display the supertype relations that
 are defined at that moment as a hierarchy.
 
 Cycles of inheritance are not allowed (and they do not make sense
-anyway). So if verb\_type2 is a supertype of verb\_type1, verv\_type1
+anyway). So if verb\_type2 is a supertype of verb\_type1, verb\_type1
 may not be a supertype of verb\_type2. Note that the supertype-subtype
 relation is transitive, so if *a := b* indicates a supertype relation
 where *b* is supertype of *a*, the following is forbidden as well:
@@ -426,6 +435,8 @@ with dative objects in a nominative-accusative language,
 nominative-nominative case marking for copula verbs), you can select the
 option (case unspecified). You can then specify the case marking on
 subject and object using 'features'.
+
+Argument structure is obligatory for all verb classes.
 
 ### Stems
 
@@ -998,6 +1009,164 @@ identifiers (*my\_stem* left of the assignment sign *:=* in the
 representation above) receive numbers.
 
 ## Verbs
+
+### General: basic type definitions
+
+If the language has auxiliaries, the addenda include:
+
+    ﻿head :+ [ AUX bool ].
+
+The following basic types for verbs are included:
+
+    verb-lex := non-mod-lex-item &
+                     [ SYNSEM.LOCAL.CAT.HEAD verb ].
+
+    main-verb-lex := verb-lex & basic-verb-lex &   
+           [ SYNSEM.LOCAL [ CAT [ VAL [ SPR < >,
+                                        SPEC < >,
+                                        SUBJ < #subj > ],
+                                  HEAD.AUX - ],
+                            CONT.HOOK.XARG #xarg ],
+             ARG-ST < #subj &
+                      [ LOCAL [ CAT.VAL [ SPR < >,
+                                          COMPS < > ],
+                                CONT.HOOK.INDEX #xarg ] ], ... > ].
+    aux-lex := verb-lex &
+                    [ SYNSEM.LOCAL.CAT.HEAD.AUX + ].
+
+Else, if there are no auxiliaries, only the following will be included:
+
+    verb-lex := verb-lex & basic-verb-lex &   
+           [ SYNSEM.LOCAL [ CAT.VAL [ SPR < >,
+                                      SPEC < >,
+                                      SUBJ < #subj > ],
+                            CONT.HOOK.XARG #xarg ],
+             ARG-ST < #subj &
+                      [ LOCAL [ CAT.VAL [ SPR < >,
+                                          COMPS < > ],
+                                CONT.HOOK.INDEX #xarg ] ], ... > ].
+
+*basic-verb-lex* is a definition from matrix.tdl, defining standard
+semantics \[ KEY-REL event-relation \] and \[ HEAD verb \].
+
+The basic types for intransitive and transitive verbs are the following
+(where mainorverbtype stands for *main-verb-lex* when the language has
+auxiliaries and *verb-lex* when it does not:
+
+    intransitive-verb-lex := mainorverbtype  & intransitive-lex-item & 
+           [ SYNSEM.LOCAL.CAT.VAL.COMPS < > ].
+
+
+    transitive-verb-lex := mainorverbtype & transitive-lex-item &
+           [ SYNSEM.LOCAL.CAT.VAL.COMPS < #comps >,
+             ARG-ST < [ ],
+                      #comps &
+                      [ LOCAL.CAT [ VAL [ SPR < >,
+                                          COMPS < > ] ] ] > ].
+
+### Verb Class Specific: Supertypes
+
+The supertypes of a verb class depend on:
+
+-   its argument structure
+-   its user-specified supertypes
+-   the argument structure of its supertypes
+
+The verb class will only have *main-verb-lex* (if the language has
+auxiliaries) or *verb-lex* (if the languages does not have auxiliaries)
+as supertype if no supertypes are defined for the verb
+
+Else if no supertypes are defined, it will inherit from the
+obl-spr-noun-lex or no-spr-noun-lex, depending on which is applicable
+according to its behavior towards determiners.
+
+If specific supertypes are defined on the questionnaire, they will
+appear as supertypes of the noun-class. Additionally, the noun class may
+take obl-spr-noun-lex or no-spr-noun-lex as a supertype. This happens
+when **all** supertypes have underspecified behavior towards
+determiners, and the noun class itself either has obligatory determiners
+or cannot occur with them at all.
+
+### General: case marking
+
+If the language has case marking, subtypes representing the basic case
+patterns of the languages are added to the language. A few examples are
+given below:
+
+    nominative accusative language:
+
+    nom-intransitive-lex := intransitive-lex-item &
+      [ ARG-ST.FIRST.LOCAL.CAT.HEAD noun & [ CASE nom ]].
+
+    nom-acc-transitive-lex := transitive-lex-item &
+      [ ARG-ST < [ LOCAL.CAT.HEAD noun & [ CASE nom ] ], [ LOCAL.CAT.HEAD noun & [ CASE acc ] ] > ].
+
+
+    ergative language:
+
+    abs-intransitive-lex := intransitive-lex-item &
+      [ ARG-ST.FIRST.LOCAL.CAT.HEAD noun & [ CASE abs ]].
+
+    erg-abs-transitive-lex := transitive-lex-item &
+      [ ARG-ST < [ LOCAL.CAT.HEAD noun & [ CASE erg ] ], [ LOCAL.CAT.HEAD noun & [ CASE abs ] ] > ].
+
+### Verb class specific: supertypes
+
+The supertype of a verb depends on its argument structure and the
+supertypes defined on the questionnaire. Verb classes inherit from the
+argument-structure types described above as well as the user-defined
+supertypes.
+
+## Determiners
+
+The following basic type is introduced for determiners:
+
+    determiner-lex := basic-determiner-lex & basic-zero-arg &
+              [ SYNSEM.LOCAL.CAT.VAL [ SPR < >,
+                                       COMPS < >,
+                                       SUBJ < > ]].
+
+The type inherits from basic-zero-arg (the customization system only
+covers determiners that do not take any arguments for now) and
+basic-determiner-lex in matrix.tdl. The definition of
+basic-determiner-lex in matrix.tdl is the following:
+
+    basic-determiner-lex := norm-hook-lex-item &
+      [ SYNSEM [ LOCAL [ CAT [ HEAD det,
+                               VAL.SPEC.FIRST.LOCAL.CONT.HOOK [ INDEX #ind,
+                                                                LTOP #larg ]],
+                         CONT [ HCONS <! qeq &
+                                       [ HARG #harg,
+                                         LARG #larg ] !>,
+                                RELS <! relation !> ] ],
+                 LKEYS.KEYREL quant-relation &
+                       [ ARG0 #ind,
+                         RSTR #harg ] ] ].
+
+The most important property of this type is that it defines the
+quantifier relation of the determiner over the noun. The index of the
+determiner \[ ARG0 \#ind \] and \[ SPEC....INDEX \#ind \] on the noun
+are identical. The HARG (corresponding to the RSTR imposed by the
+semantics of the determiner) has scope over its LARG, which is identical
+to the LTOP of the noun.
+
+## Case Marking Adpositions
+
+The basic type for case marking adpositions is presented below:
+
+    case-marking-adp-lex := basic-one-arg & raise-sem-lex-item &
+              [ SYNSEM.LOCAL.CAT [ HEAD adp & [ CASE #case, MOD < > ],
+                                   VAL [ SPR < >,
+                                         SUBJ < >,
+                                         COMPS < #comps >,
+                                         SPEC < > ]],
+                ARG-ST < #comps & [ LOCAL.CAT [ HEAD noun & [ CASE #case ],
+                                                VAL.SPR < > ]] > ].
+
+The restruction on the SPR of the ARG-ST makes sure the adposition only
+takes NPs (not Ns) as an argument. Note that these adpositions are pure
+case-markers, they do not assign CASE to their NP complement, but they
+share a CASE value with the noun they are combined with.
 
 # Upcoming Work
 
