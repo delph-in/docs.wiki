@@ -812,7 +812,7 @@ impact on the type hierarchy.
 
 # Analyses
 
-## Features Analyses
+## General: Introduced underspecification of feature values
 
 If you select more than one value for a feature, the noun class will
 assign an underspecified value to the feature that may unify with any of
@@ -843,10 +843,161 @@ The hierarchy will look like this:
 The resulting noun class will bear the feature-value pair \[PERSON
 non-2nd\]
 
--   <span class="small">\[ This documentation is under construction.
-    When it is more complete, this section should describe the analyses
-    that are implemented as part of this library and/or point to
-    publications where those analyses are described. \]</span>
+## Nouns
+
+### Generally included: Argument structure
+
+A basic type for noun-phrases is introduced in the grammar. It looks as
+follows:
+
+    noun-lex := basic-noun-lex & basic-one-arg & no-hcons-lex-item &
+       [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det ] >,
+                                  COMPS < >,
+                                  SUBJ < >,
+                                  SPEC < > ] ],
+         ARG-ST < #spr > ].
+
+It inherits from three matrix.tdl types: *basic-noun-lex*,
+*basic-one-arg* and *no-hcons-lex-item*.
+
+-   *basic-noun-lex* inherits from norm-sem-lex-item and introduces the
+    features \[ HEAD noun \], and \[ KEYREL noun-relation \]. All
+    together, this makes sure that the nouns have standard semantics
+    (introducing one relation) and have a referential index (which can
+    bear features for person, number, gender.
+
+-   *basic-one-arg* and *no-hcons-lex-item* reflect that the
+    customization system currently does not support nouns with arguments
+    of their own, or funky semantics for nouns involving scope
+
+The argument structure makes it select for a specifier of category
+*determiner* (\[HEAD det\]). Note that this also applies to languages
+that do not have determiners: in these languages, all nouns will use the
+*bare-np-phrase* rule to cancel the determiner from the argument list.
+The application of the bare-np-rule is regulated through the feature \[
+OPT bool \] on the synsem of the specifier. The bare-np-rule can only
+apply when the determiner on the argument list is \[ OPT + \], the
+head-specifier rule combining determiners with nouns, requires \[ OPT -
+\] (which is added to the rule if the language has determiners, and
+nouns that cannot take one are defined in the questionnaire).
+
+If all nouns in the language have the same requirements towards
+determiners (i.e. they are always obligatory, always impossible or
+always optional) the required constraint is regulated on the basic
+definition of \\textit{noun-lex} as follows (in partial structures of
+the *noun-lex* type presented above):
+
+    always obligatory determiners:
+    noun-lex := ...
+     [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det,
+                                               OPT - ] >,
+      .... ].
+      
+    determiners are never allowed:
+    noun-lex := ...
+     [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det,
+                                               OPT + ] >,
+      .... ].
+
+    determiners are always optional:
+    noun-lex := ...
+     [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det ] >,
+      .... ].
+
+In the first case, the bare-np-phrase cannot apply, but the
+spr-head-phrase can combine the noun with a determiner. The \[ OPT + \]
+feature blocks the spr-head-phrase, forcing the bare-np-phrase to apply
+to create NPs (even if the language has determiners, nouns can only be
+part of bare-np-phrases in this case). If they are always optional, the
+\[ OPT bool \] feature remains underspecified, so that both rules can
+apply.
+
+If restrictions towards determiners vary, subtypes of *noun-lex*
+introducing the right constraints are introduced:
+
+    If obligatory determiners occur:
+    obl-spr-noun-lex := noun-lex &
+      [ SYNSEM.LOCAL.CAT.VAL.SPR < [ OPT - ] > ].
+
+    If nouns for which determiners are impossible occur:
+    no-spr-noun-lex := noun-lex &
+      [ SYNSEM.LOCAL.CAT.VAL.SPR < [ OPT + ] > ].
+
+### Generally included: Case Marking
+
+If the language has case, the feature \[ CASE case \] is added to the
+head-type noun as an addendum:
+
+    noun :+ [ CASE case ]
+
+### Noun Class Specific: Type Name
+
+The name provided to the class will serve as the type identifier in the
+lexicon with the suffix indicated above.
+
+If a type has supertypes identified on the Lexicon page, these will be
+the only supertypes it receives. Else, the following supertypes will be
+provided:
+
+### Noun Class Specific: Supertypes
+
+The supertypes of a noun class depend on:
+
+-   its behavior towards determiners
+-   its user-specified supertypes
+-   the behavior of the supertype towards determiners
+
+The noun class will only have *noun-lex* as supertype if either of the
+following applies:
+
+-   no supertypes were assigned in the questionnaire and all nouns
+    behave the same towards determiners in the language
+-   no supertypes were assigned and the behavior of the type towards
+    determiners was underspecified in the questionnaire
+-   no supertypes were assigned and determiners are optional
+
+Else if no supertypes are defined, it will inherit from the
+obl-spr-noun-lex or no-spr-noun-lex, depending on which is applicable
+according to its behavior towards determiners.
+
+If specific supertypes are defined on the questionnaire, they will
+appear as supertypes of the noun-class. Additionally, the noun class may
+take obl-spr-noun-lex or no-spr-noun-lex as a supertype. This happens
+when **all** supertypes have underspecified behavior towards
+determiners, and the noun class itself either has obligatory determiners
+or cannot occur with them at all.
+
+### Noun Class Specific: Feature values
+
+All features associated with the noun class will be added to the
+language specific type definition.
+
+-   \[ CASE \] restrictions are added to \[ SYNSEM.LOCAL.CAT.HEAD.CASE
+    \]
+-   \[ PER, NUM, GEND \] are added to \[
+    SYNSEM.LOCAL.CONT.HOOK.INDEX.PNG.PER \], \[
+    SYNSEM.LOCAL.CONT.HOOK.INDEX.PNG.NUM \] and \[
+    SYNSEM.LOCAL.CONT.HOOK.INDEX.PNG.GEND \], respectively
+
+See *General: Introduced underspecification of feature values* to see
+how the hierarchy is modified to include underspecified features, if you
+define multiple values to a feature. The created underspecified value is
+assigned to the feature in this case.
+
+### Noun Class Specific: Stems and Predicates
+
+For each stem 'my\_stem' and predicate 'my\_pred' belonging to noun
+class 'my\_nclass' will be added to the lexicon:
+
+    my_stem := my_nclass & 
+    [ STEM < "my_stem" >,
+      SYNSEM.LKEYS.KEYREL.PRED "my_pred" ].
+
+If several words with the same stem occur in the language, the stem
+identifiers (*my\_stem* left of the assignment sign *:=* in the
+representation above) receive numbers.
+
+## Verbs
 
 # Upcoming Work
 
