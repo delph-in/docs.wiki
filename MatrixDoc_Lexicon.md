@@ -2,11 +2,13 @@
 
 # Introduction
 
-This document explains how to fill out the Lexicon page of the Grammar
-Matrix Customization questionnaire and presents background information
-on the person library of the Grammar Matrix Customization System (Bender
-et al., 2002; Bender and Flickinger, 2005; Bender et al., 2010). General
-instructions on using the questionnaire can be found
+This document explains how to fill out the [Lexicon
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+of the Grammar Matrix Customization questionnaire and presents
+background information on the person library of the Grammar Matrix
+Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
+Bender et al., 2010). General instructions on using the questionnaire
+can be found
 [here](/MatrixDocTop#General_instructions_on_how_to_use_the_questionnaire).
 
 The [Lexicon
@@ -28,20 +30,21 @@ The full reference and .bib entry can be found
 
 ## General
 
-The Lexicon page provides means to define grammatical properties of
-nouns, transitive and intransitive verbs, auxiliaries, determiners and
-case-marking adpositions. The page bears a red question mark when
-unfilled. This means that it is possible to create a grammar with an
-empty lexicon, but generally assumed that it makes sense to define at
-least a noun and two verb types (typically intransitive and transitive)
-so that the grammar will be able to parse something. The question mark
-disappears as soon as at least one noun type and two verb types are
-given. Nouns and verbs that partially share grammatical properties can
-be defined as a hierarchy, where a general supertype defines properties
-shared by more than one class of nouns or verbs. The noun or verb
-classes that exhibit these shared properties will inherit them from the
-supertype (see the specific documentation on noun and verb classes for
-details)
+The [Lexicon
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+provides means to define grammatical properties of nouns, transitive and
+intransitive verbs, auxiliaries, determiners and case-marking
+adpositions. The page bears a red question mark when unfilled. This
+means that it is possible to create a grammar with an empty lexicon, but
+generally assumed that it makes sense to define at least a noun and two
+verb types (typically intransitive and transitive) so that the grammar
+will be able to parse something. The question mark disappears as soon as
+at least one noun type and two verb types are given. Nouns and verbs
+that partially share grammatical properties can be defined as a
+hierarchy, where a general supertype defines properties shared by more
+than one class of nouns or verbs. The noun or verb classes that exhibit
+these shared properties will inherit them from the supertype (see the
+specific documentation on noun and verb classes for details).
 
 ## Nouns
 
@@ -105,7 +108,7 @@ where *b* is supertype of *a*, the following is forbidden as well:
     c := a.
 
 In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
-So *a* cannot be a supertype of *c*
+So *a* cannot be a supertype of *c*.
 
 **CAREFUL!!!!!!**
 
@@ -155,12 +158,23 @@ The Feature option for verbs has three fields *name*, *value*. You can
 select a feature under *name* and its value(s) under *value*.
 
 The drop-boxes will show features and values based on what was filled
-out at the pages Person, Number, Gender, Case and Other Features. The
-first four libraries (Person, Number, Gender, Case) each define features
-typically appropriate for nouns. Other Features allows you to define
-customized features. These features can be assigned to nouns, verbs or
-both. Features that are defined for both categories or for nouns will
-appear in the drop-box.
+out at the pages
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case),
+and [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+The first four libraries
+([Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case))
+each define features typically appropriate for nouns. [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+allows you to define customized features. These features can be assigned
+to nouns, verbs or both. Features that are defined for both categories
+or for nouns will appear in the drop-box.
 
 Select the feature you want to specify from the left drop-box.
 Appropriate values will appear in the right drop-box. Each value is
@@ -189,9 +203,10 @@ only occur in a parsed sentence) when combined with a determiner. If
 determiners are impossible, the nouns form NPs by themselves and cannot
 be combined with determiners.
 
-If you indicated on the Word Order page that the grammar does not have
-determiners, you must select *impossible* (else validation will indicate
-there is an error).
+If you indicated on the [Word
+Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
+page that the grammar does not have determiners, you must select
+*impossible* (else validation will indicate there is an error).
 
 ### Stems
 
@@ -212,7 +227,7 @@ You can change the predicate if you like, but it is recommended to stick
 to the conventions of starting with \_ and ending nominal relations by
 \_n\_rel.
 
-Pronouns are a typical examples where Predicates are not based on the
+Pronouns are typical examples where predicates are not based on the
 spelling of the stem (e.g. *\_pronoun\_n\_rel*, *\_pro\_n\_rel* for all
 pronouns, INDEX features indicate the person, number, gender and other
 distinctive properties it may have).
@@ -256,7 +271,7 @@ The following information can be provided for each noun type:
 
 -   Morphotactic constraints
 
-A more detailed description of each of these properties follows below
+A more detailed description of each of these properties follows below.
 
 ### Type name
 
@@ -361,17 +376,30 @@ near future: **pay attention while defining inheritance!**
 
 ### Features
 
-The Feature option for verbs has three fields *name*, *value* and
+The Feature option for verbs has three fields: *name*, *value*, and
 *specified on*. The name of the feature can be selected under *name*,
 its value(s) under *value* and where the feature-value pair applies to
 under *specified on*. Further explanation follows below.
 
 The first two drop-boxes will show features and values based on what was
-filled out at the pages Person, Number, Gender, Case, Tense-Mood-Aspect
-and Other Features. The first four libraries (Person, Number, Gender,
-Case) each define features typically appropriate for nouns.
-Tense-Mood-Aspect provide the means to define typical verbal features
-(including grammatical features such as finiteness). Other Features
+filled out at the pages
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case),
+[Tense-Mood-Aspect](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-mood-aspect),
+and [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+The first four libraries
+([Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case))
+each define features typically appropriate for nouns.
+[Tense-Mood-Aspect](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-mood-aspect)
+library provides the means to define typical verbal features (including
+grammatical features such as finiteness). [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 allows you to define customized features, which can be assigned to
 nouns, verbs or both. All features, regardless of whether they are
 defined for nouns, verbs or both categories will appear in the drop-box.
@@ -423,7 +451,7 @@ for the morphemes only (to be defined on the morphology page).
 The argument structure drop-box allows you to indicate whether a verb is
 transitive or intransitive. Depending on the definitions you provided on
 the
-[case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case)
 page, the drop-box also provides the standard case marking of your
 language's subjects and objects (e.g. intransitive (nom) transitive
 (nom-acc), intransitive (erg), transitive (erg-abs)). For split case
@@ -433,7 +461,7 @@ argument structure.
 If you want to define a verb with non-standard case marking (e.g. a verb
 with dative objects in a nominative-accusative language,
 nominative-nominative case marking for copula verbs), you can select the
-option (case unspecified). You can then specify the case marking on
+option *case unspecified*. You can then specify the case marking on
 subject and object using 'features'.
 
 Argument structure is obligatory for all verb classes.
@@ -468,14 +496,18 @@ stem." ([DeLancey](/DeLancey), p.1)
 Above 'Stems' you will find the line *If this verb class includes
 bipartite stems, select the position class for the affix portion of the
 stems:* followed by a dropbox. Here, you can select a position class
-defined on the [morphology
+defined on the [Morphology
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology).
 Position classes define whether an affix is a prefix or suffix and the
 morphemes (stems or other affixes) it is preceded or followed by.
 
 If the verbs in the language have positions specific to the affix of the
-bipartite stem, you should go to the Morphology page and define this
-position. You can then select it for the verb class on the lexicon page.
+bipartite stem, you should go to the [Morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+and define this position. You can then select it for the verb class on
+the
+[Lexicon](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+page.
 
 If you click on *Add a bipartite Stem* three boxes appear, one for the
 root, one for the affix and one for the predicate. As for regular stems,
@@ -491,7 +523,7 @@ combine with a given lexical type.
 
 When you click either of the buttons, a constraint description appears
 with a drop-down menu. The position classes and morphological rules
-defined for verbs on the [morphology
+defined for verbs on the [Morphology
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 appear in the drop-down. Select a class to define the constraint. You
 can define as many constraints as necessary.
@@ -509,7 +541,7 @@ rule was selected).
 ## Auxiliaries
 
 Auxiliaries represent verbs that take other verbs as their complement. A
-basic description is provided on the [lexicon
+basic description is provided on the [Lexicon
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon).
 You can add an auxiliary by clicking on the *Add an Auxiliary Type*.
 This opens up a range of relevant fields and questions to define
@@ -519,7 +551,7 @@ They are:
 
 -   Type Name
 
--   *No predicate*or *An independent predicate*
+-   *No predicate* or *An independent predicate*
 
 -   Auxiliary Features
 
@@ -563,11 +595,24 @@ its value(s) under *value* and where the feature-value pair applies to
 under *specified on*. Further explanation follows below.
 
 The first two drop-boxes will show features and values based on what was
-filled out at the pages Person, Number, Gender, Case, Tense-Mood-Aspect
-and Other Features. The first four libraries (Person, Number, Gender,
-Case) each define features typically appropriate for nouns.
-Tense-Mood-Aspect provide the means to define typical verbal features
-(including grammatical features such as finiteness). *Other Features*
+filled out at the pages
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case),
+[Tense-Mood-Aspect](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-mood-aspect),
+and [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+The first four libraries
+([Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case))
+each define features typically appropriate for nouns.
+[Tense-Mood-Aspect](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-mood-aspect)
+provides the means to define typical verbal features (including
+grammatical features such as finiteness). [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
 allows you to define customized features, which can be assigned to
 nouns, verbs (including auxiliaries) or both. All features, regardless
 of whether they are defined for nouns, verbs or both categories will
@@ -611,13 +656,15 @@ section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
 impact on the type hierarchy.
 
 **Please not that you cannot define argument-structure here**, the
-argument-structure for auxiliaries is currently defined on the word
-order page, because its specifications are mostly seen in word order. In
+argument-structure for auxiliaries is currently defined on the [Word
+Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
+page, because its specifications are mostly seen in word order. In
 principle, all that can be defined on argument structure for auxiliaries
 is which arguments of the verbal complement are raised, and which are
 picked up by the verbal complement itself. The option
 *argument-structure* is intended for the morphemes only (to be defined
-on the morphology page).
+on the [Morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)).
 
 ### Subject Type
 
@@ -724,17 +771,28 @@ by \_q\_rel.
 
 ### Features
 
-The Feature option for verbs has three fields *name*, *value*. You can
-select a feature under *name* and its value(s) under *value*.
+The Feature option for determiners has two fields *name* and *value*.
+You can select a feature under *name* and its value(s) under *value*.
 
 The drop-boxes will show features and values based on what was filled
-out at the pages Person, Number, Gender, Case and Other Features. The
-first four libraries (Person, Number, Gender, Case) each define features
-typically appropriate for nouns, which can also be assigned to
-determiners. Other Features allows you to define customized features.
-These features can be assigned to nouns, verbs or both. Features that
-are defined for both categories or for nouns will appear in the
-drop-box.
+out at the pages
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case),
+and [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+The first four libraries
+([Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case))
+each define features typically appropriate for nouns, which can also be
+assigned to determiners. [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+allows you to define customized features. These features can be assigned
+to nouns, verbs or both. Features that are defined for both categories
+or for nouns will appear in the drop-box.
 
 Select the feature you want to specify from the left drop-box.
 Appropriate values will appear in the right drop-box. Each value is
@@ -757,7 +815,7 @@ combine with a given lexical type.
 
 When you click either of the buttons, a constraint description appears
 with a drop-down menu. The position classes and morphological rules
-defined for determiners on the [morphology
+defined for determiners on the [Morphology
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
 appear in the drop-down. Select a class to define the constraint. You
 can define as many constraints as necessary.
@@ -774,10 +832,11 @@ rule was selected).
 
 ## Case Marking Adpositions
 
-This part of the lexicon page allows you to define case marking
-adpositions. Unlike the other lexical items on this page, you cannot
-define an adposition class, but only individual adpositions with
-grammmatical properties.
+This part of the [Lexicon
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
+allows you to define case marking adpositions. Unlike the other lexical
+items on this page, you cannot define an adposition class, but only
+individual adpositions with grammmatical properties.
 
 You can provide the following information for each adposition:
 
@@ -796,17 +855,29 @@ by indicating whether it appears before or after the noun phrase.
 
 ### Features
 
-The Feature option for verbs has three fields *name*, *value*. You can
-select a feature under *name* and its value(s) under *value*.
+The Feature option for case-marking adpositions has two fields *name*
+and *value*. You can select a feature under *name* and its value(s)
+under *value*.
 
 The drop-boxes will show features and values based on what was filled
-out at the pages Person, Number, Gender, Case and Other Features. The
-first four libraries (Person, Number, Gender, Case) each define features
-typically appropriate for nouns, which can all be defined on
-adpositions. Other Features allows you to define customized features.
-These features can be assigned to nouns, verbs or both. Features that
-are defined for both categories or for nouns will appear in the
-drop-box.
+out at the pages
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case),
+and [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+The first four libraries
+([Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case))
+each define features typically appropriate for nouns, which can all be
+defined on adpositions. [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+allows you to define customized features. These features can be assigned
+to nouns, verbs or both. Features that are defined for both categories
+or for nouns will appear in the drop-box.
 
 Select the feature you want to specify from the left drop-box.
 Appropriate values will appear in the right drop-box. Each value is
@@ -871,11 +942,11 @@ follows:
 It inherits from three matrix.tdl types: *basic-noun-lex*,
 *basic-one-arg* and *no-hcons-lex-item*.
 
--   *basic-noun-lex* inherits from norm-sem-lex-item and introduces the
-    features \[ HEAD noun \], and \[ KEYREL noun-relation \]. All
+-   *basic-noun-lex* inherits from *norm-sem-lex-item* and introduces
+    the features \[ HEAD noun \], and \[ KEYREL noun-relation \]. All
     together, this makes sure that the nouns have standard semantics
     (introducing one relation) and have a referential index (which can
-    bear features for person, number, gender.
+    bear features for person, number, gender).
 
 -   *basic-one-arg* and *no-hcons-lex-item* reflect that the
     customization system currently does not support nouns with arguments
@@ -895,8 +966,8 @@ nouns that cannot take one are defined in the questionnaire).
 If all nouns in the language have the same requirements towards
 determiners (i.e. they are always obligatory, always impossible or
 always optional) the required constraint is regulated on the basic
-definition of \\textit{noun-lex} as follows (in partial structures of
-the *noun-lex* type presented above):
+definition of *noun-lex* as follows (in partial structures of the
+*noun-lex* type presented above):
 
     always obligatory determiners:
     noun-lex := ...
@@ -915,13 +986,13 @@ the *noun-lex* type presented above):
      [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det ] >,
       .... ].
 
-In the first case, the bare-np-phrase cannot apply, but the
-spr-head-phrase can combine the noun with a determiner. The \[ OPT + \]
-feature blocks the spr-head-phrase, forcing the bare-np-phrase to apply
-to create NPs (even if the language has determiners, nouns can only be
-part of bare-np-phrases in this case). If they are always optional, the
-\[ OPT bool \] feature remains underspecified, so that both rules can
-apply.
+In the first case, the *bare-np-phrase* cannot apply, but the
+*spr-head-phrase* can combine the noun with a determiner. The \[ OPT +
+\] feature blocks the *spr-head-phrase*, forcing the *bare-np-phrase* to
+apply to create NPs (even if the language has determiners, nouns can
+only be part of *bare-np-phrases* in this case). If they are always
+optional, the \[ OPT bool \] feature remains underspecified, so that
+both rules can apply.
 
 If restrictions towards determiners vary, subtypes of *noun-lex*
 introducing the right constraints are introduced:
@@ -946,9 +1017,10 @@ head-type noun as an addendum:
 The name provided to the class will serve as the type identifier in the
 lexicon with the suffix indicated above.
 
-If a type has supertypes identified on the Lexicon page, these will be
-the only supertypes it receives. Else, the following supertypes will be
-provided:
+If a type has supertypes identified on the [Lexicon
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon),
+these will be the only supertypes it receives. Else, the following
+supertypes will be provided:
 
 ### Noun Class Specific: Supertypes
 
@@ -968,13 +1040,13 @@ following applies:
 -   no supertypes were assigned and determiners are optional
 
 Else if no supertypes are defined, it will inherit from the
-obl-spr-noun-lex or no-spr-noun-lex, depending on which is applicable
-according to its behavior towards determiners.
+*obl-spr-noun-lex* or *no-spr-noun-lex*, depending on which is
+applicable according to its behavior towards determiners.
 
 If specific supertypes are defined on the questionnaire, they will
 appear as supertypes of the noun-class. Additionally, the noun class may
-take obl-spr-noun-lex or no-spr-noun-lex as a supertype. This happens
-when **all** supertypes have underspecified behavior towards
+take *obl-spr-noun-lex* or *no-spr-noun-lex* as a supertype. This
+happens when **all** supertypes have underspecified behavior towards
 determiners, and the noun class itself either has obligatory determiners
 or cannot occur with them at all.
 
@@ -1077,13 +1149,13 @@ auxiliaries) or *verb-lex* (if the languages does not have auxiliaries)
 as supertype if no supertypes are defined for the verb
 
 Else if no supertypes are defined, it will inherit from the
-obl-spr-noun-lex or no-spr-noun-lex, depending on which is applicable
-according to its behavior towards determiners.
+*obl-spr-noun-lex* or *no-spr-noun-lex*, depending on which is
+applicable according to its behavior towards determiners.
 
 If specific supertypes are defined on the questionnaire, they will
 appear as supertypes of the noun-class. Additionally, the noun class may
-take obl-spr-noun-lex or no-spr-noun-lex as a supertype. This happens
-when **all** supertypes have underspecified behavior towards
+take *obl-spr-noun-lex* or *no-spr-noun-lex* as a supertype. This
+happens when **all** supertypes have underspecified behavior towards
 determiners, and the noun class itself either has obligatory determiners
 or cannot occur with them at all.
 
@@ -1172,10 +1244,10 @@ The following basic type is introduced for determiners:
                                        COMPS < >,
                                        SUBJ < > ]].
 
-The type inherits from basic-zero-arg (the customization system only
+The type inherits from *basic-zero-arg* (the customization system only
 covers determiners that do not take any arguments for now) and
-basic-determiner-lex in matrix.tdl. The definition of
-basic-determiner-lex in matrix.tdl is the following:
+*basic-determiner-lex* in matrix.tdl. The definition of
+*basic-determiner-lex* in matrix.tdl is the following:
 
     basic-determiner-lex := norm-hook-lex-item &
       [ SYNSEM [ LOCAL [ CAT [ HEAD det,
@@ -1221,23 +1293,55 @@ include adpositions, adjectives and possibly adverbs.
 
 # References
 
-Delancey, Scott. Bipartite Verbs in Languages of Western North America.
-[link to the
-article](http://www.academia.edu/226407/Bipartite_verbs_in_languages_of_western_North_America)
+Delancey, S. (2009). [Bipartite Verbs in Languages of Western North
+America](http://www.academia.edu/226407/Bipartite_verbs_in_languages_of_western_North_America).
+In A. Filchenko and O. Potanina, (eds.), Time and Space in Languages of
+Various Typology. Proceedings of the XXV International Conference
+"Dulson Readings”. Tomsk: Tomsk State Pedagogical University.
 
-Drellishak, S. (2009). Widespread but Not Universal: Improving the
-Typological Coverage of the Grammar Matrix. PhD thesis, University of
-Washington.
+-   bibtex:
 
-Jacobsen, William. 1980. Washo bipartite verb stems. In: Klar et. al.
-(eds.) 1980:85-99.
+    @article{Delancey:2009,  
+    author = {Scott Delancey},  
+    year = {2009},  
+    title = {Bipartite Verbs in Languages of Western North America},  
+    conference = {In proceedings of the XXV International Conference
+    "Dulson Readings”: Time and Space in Languages of Various
+    Typology},  
+    editors = {A. Filchenko and O. Potanina},  
+    publisher = {Tomsk: Tomsk State Pedagogical University}  
+    }
 
-bibtex:
+Drellishak, S. (2009). [Widespread but Not Universal: Improving the
+Typological Coverage of the Grammar
+Matrix](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
+PhD thesis, University of Washington.
 
-@phdthesis{Drellishak:09,  
-author = {Scott Drellishak},  
-year = {2009},  
-title = {Widespread but Not Universal: Improving the Typological
-Coverage of the {G}rammar {M}atrix},  
-school = {University of Washington}  
-}
+-   bibtex:
+
+    @phdthesis{Drellishak:09,  
+    author = {Scott Drellishak},  
+    year = {2009},  
+    title = {Widespread but Not Universal: Improving the Typological
+    Coverage of the {G}rammar {M}atrix},  
+    school = {University of Washington}  
+    }
+
+Jacobsen, W. H. (1980). Washo bipartite verb stems. In K. Klar, M.
+Langdon, & S. Silver (Eds.), *Trends in Linguistics: Studies and
+Monographs 16: American Indian and Indoeuropean Studies: Papers in Honor
+of Madison S. Beeler* (pp. 85-99). The Hague: Mouton.
+
+-   bibtex:
+
+    @incollection{Jacobsen:1980,  
+    author = {William H. Jacobsen},  
+    year = {1980},  
+    title = {Washo bipartite verb stems},  
+    booktitle = {Trends in Linguistics: Studies and Monographs 16:
+    American Indian and Indoeuropean Studies: Papers in Honor of
+    Madison S. Beeler},  
+    editors = {K. Klar, M. Langdon, and S. Silver},  
+    pages = {85-99},  
+    publisher = {The Hague: Mouton}  
+    }
