@@ -48,6 +48,11 @@ if more than one sense is present in the lexicon for a given orthography
 and part of speech, each of these predicate names should have a sense
 component.
 
+Note thatfor the ERG, there was a decision to always have something in
+the sense field, even if there is currently no ambiguity. The main
+motivation is to reduce future re-working of the SEM-I as later
+enrichment might add further sense distinctions.
+
 Every relation and predicate name ends in \_rel, for the convenience of
 the grammar writer, particularly to avoid possible namespace collisions.
 This suffix (and the leading underscore) can of course be suppressed by
