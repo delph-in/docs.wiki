@@ -9,7 +9,7 @@ who is the original REPP designer and current maintainer of the LKB
 implementation of REPP. REPP support in PET was provided by
 [RebeccaDridan](RebeccaDridan) (with some help by Stephan), and Rebecca
 continues to maintain the PET implementation of REPP (see the page
-[PetRepp](/PetRepp) for preliminary documentation). Please do not make
+[ReppPet](ReppPet) for preliminary documentation). Please do not make
 substantial changes to this page unless you (a) are quite certain of the
 technical correctness of your revisions and (b) believe strongly that
 your changes are compatible with the general design and recommended use
