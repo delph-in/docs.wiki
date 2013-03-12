@@ -19,9 +19,9 @@ patterns for the REPP machinery, and the intentions of this page.
 
 Following are a few sample REPP rules, taken from the [REPP
 tokenizer](http://svn.delph-in.net/erg/tags/0902/tokenizer.rpp) of the
-ERG. Note that, for display purposes, we show space characters in REPP
-rules as the '▁' symbol (a lower one eighth bar), and tabulator
-characters as '→' (a rightwards arrow).
+ERG (as of early 2009). Note that, for display purposes, we show space
+characters in REPP rules as the '▁' symbol (a lower one eighth bar), and
+tabulator characters as '→' (a rightwards arrow).
 
       ;;
       ;; preprocessor rules versioning; auto-maintained upon SVN check-in.
