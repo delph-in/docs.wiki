@@ -1,4 +1,4 @@
-= Overview=
+# Overview
 
 As of August 2011, PET now includes native support for the Regular
 Expression Pre-Processor (REPP; see [ReppTop](ReppTop)). Repp processing
