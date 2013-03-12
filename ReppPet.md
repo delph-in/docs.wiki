@@ -1,3 +1,5 @@
+= Overview=
+
 As of August 2011, PET now includes native support for the Regular
 Expression Pre-Processor (REPP; see [ReppTop](ReppTop)). Repp processing
 can be requested using the -repp option to cheap, optionally with the
@@ -41,4 +43,13 @@ use the command:
 
     cheap -repp -tagger -cm -default-les=all -timeout=60 -packing -memlimit=1024 terg/english.grm
 
-For those using the LOGON tree, see also [LogonPet](LogonPet).
+For those using the LOGON tree, see also the [LogonPet](LogonPet) page.
+
+# Stand-Alone Tokenization
+
+Although a relatively heavy-handed solution (and not stricly speaking
+part of the supported external interfaces), the implementation of REPP
+in the PET parser can also be used as a stand-alone tokenizer. Some
+[practical
+suggestions](http://lists.delph-in.net/archives/lkb/2013/000255.html)
+were posted to the LKB mailing list in early 2013.
