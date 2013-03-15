@@ -1293,6 +1293,7 @@
     gogoogle.net
     gogt\.info
     gojerk.com
+    goldbuyerstrust\.com
     goldenholiday.com
     goldsenze\.com
     golfhq\.org
