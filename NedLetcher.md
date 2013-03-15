@@ -1,7 +1,9 @@
 ## Ned Letcher
 
--   Studying: Masters at The University of Melbourne un the [Language
-    Technology Group](http://lt.csse.unimelb.edu.au)
+-   Studying: PhD student at The University of Melbourne in the
+    [Language Technology Group](http://lt.csse.unimelb.edu.au)
+
+-   Thesis topic: Detecting Linguistic Phenomena in Precision Grammars
 
 -   Supervisors: [TimBaldwin](TimBaldwin) and [EmilyBender](EmilyBender)
 
