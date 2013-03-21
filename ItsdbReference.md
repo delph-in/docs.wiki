@@ -22,20 +22,38 @@ Contents
 
 1.  [Page Status](#Page_Status)
 2.  [Reference](#Reference)
-    1.  1.  [Output File Format](#Output_File_Format)
+    1.  [Formatting Conventions](#Formatting_Conventions)
+    2.  [Database Files](#Database_Files)
+        1.  [Output File Format](#Output_File_Format)
         2.  [Text Input Formats](#Text_Input_Formats)
             1.  [Plain Text Input Format](#Plain_Text_Input_Format)
             2.  [Bi-text Import Format](#Bi-text_Import_Format)
-
-    2.  [Well Formedness (i-wf)](#Well_Formedness_.28i-wf.29)
-
-    3.  [How to make a new Skeleton](#How_to_make_a_new_Skeleton)
+    3.  [Well Formedness (i-wf)](#Well_Formedness_.28i-wf.29)
+    4.  [How to make a new Skeleton](#How_to_make_a_new_Skeleton)
         1.  [How to make a Profile from a text input
             file](#How_to_make_a_Profile_from_a_text_input_file)
 
 This page includes some low level information about [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) ([ItsdbTop](ItsdbTop)). You may
 also be interested in [ItsdbCustomization](ItsdbCustomization).
+
+## Formatting Conventions
+
+For all tables in \[[\[incr tsdb()\]](http://www.delph-in.net/itsdb)\],
+the field (i.e. column) separator is '@', and a newline is a record
+(i.e. row) separator. Where these characters must be used within a
+field, they must be escaped:
+
+|                   |      |
+|:-----------------:|:----:|
+| escape characters |      |
+|         @         | \\s  |
+|      newline      | \\n  |
+|        \\         | \\\\ |
+
+## Database Files
+
+Some fields of the **item** file are:
 
 |     |              |                       |            |
 |-----|--------------|-----------------------|------------|
@@ -48,7 +66,7 @@ also be interested in [ItsdbCustomization](ItsdbCustomization).
 | 11: | i-author     | Author                | uname      |
 | 12: | i-date       | Date created          | 5-8-2003   |
 
-An actual entry:
+An actual entry might look like this:
 
     1@csli@formal@none@1@S@Abrams works .@1@2@@@jul-98
 
