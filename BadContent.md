@@ -369,6 +369,7 @@
     atkinsexpert.com
     auctionmoneymakers.com
     auktions-uebersicht.de
+    austinlawteam\.com
     autodetailproducts.com
     autodirektversicherung.com
     autofinanzierung-autokredit.de
@@ -680,6 +681,7 @@
     cheapest-phone.co.uk
     cheap-levitra.qn.com
     cheap-valium.my-age.net
+    cheapvpn\.org
     cheap-web-hosting-companies.com
     cheap-xanax.qn.com
     chem888.com
@@ -1159,6 +1161,7 @@
     freenudegallery.org
     free-paris-nikki-hilton.blogspot.com
     freepicsdaily.com
+    free-registry-cleaners\.biz
     free-satellite-tv-directv-nocable.com
     free-satellite-tv-now.com
     freeteenpicsandmovies.com
@@ -1429,6 +1432,7 @@
     horse-racebetting.com
     horse-sex.ws
     hospitalonline\.cn
+    hosting-server\.net
     hostingplus.com
     hostultra.com
     hotchina.org
@@ -1685,6 +1689,7 @@
     kuangye.net
     kupibuket.ru
     kyfarmhouse.org
+    kyny\.net
     labelcan\.com
     lablog.biz
     lach-ab.de
@@ -1903,6 +1908,7 @@
     movie-online123.com
     movies6.com
     mp3download.bz
+    mp3plane\.com
     mp3x.biz
     mpeg2pci.com
     mqblog.cn/user1/jipiao
@@ -2172,6 +2178,7 @@
     perfect-mortgage-lead-4-u.com
     personalads.us.com
     personal-finance-tips.com
+    personalfitnesstrainer\.co\.za
     personal-writer\.com
     personals-online-personals.com
     petlesbians.com
@@ -2198,7 +2205,7 @@
     piercing-magic.com
     piercingx.com
     pill(-buy|blue|chart|hub|hunt|inc|tip).com
-    pimp(hop|hos|space).com
+    pimp(fans|hop|hos|space)\.com
     pinkzoo.com
     pinnaclepeakrealty.com
     pj-city.com
@@ -2386,6 +2393,7 @@
     rydoncycles.co.uk
     safetytech.cn
     salcia.co.uk
+    salearnerslicense\.co\.za
     sandrabre.de
     sanfernando.to
     sanlucar.to
@@ -2621,6 +2629,7 @@
     striemline.de
     strivectinsd.com
     stst-cn.com
+    studychannels\.com
     stunningsextoys.com
     styrax-benzoin.com
     submit-your-cock\.info
@@ -2644,6 +2653,7 @@
     swan-storage.com
     sweet-?(horny|hotgirls).com
     sweetapussy\.info
+    swiftcashforgold\.com
     swinger-story.blogspot.com
     swing-in-golf.com
     swissking\.net
