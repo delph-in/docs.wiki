@@ -25,8 +25,8 @@ Matrix MRS Test Suite Mandarin
 | 191     | 那 个 打开 了。                            | That opened.                                        |             |
 | 201     | 猫 叫。                                    | Cats bark.                                          |             |
 | 211     | 烟草 到 了。                               | Tobacco arrived.                                    |             |
-| 221     | 有 些 叫。                                 | Some bark.                                          |             |
-| 231     | 有 些 猫 叫。                              | Some of the cats bark.                              |             |
+| 221     | 有些 叫。                                  | Some bark.                                          |             |
+| 231     | 有些 猫 叫。                               | Some of the cats bark.                              |             |
 | 241     | 一 只 猫 也 没 叫。                        | No cat barked.                                      |             |
 | 251     | 狗 叫 了 吗 ？                             | Did the dog bark?                                   |             |
 | 261     | 哪 一 只 狗 叫 了 ？                       | Which dog barked?                                   |             |
@@ -100,7 +100,7 @@ Matrix MRS Test Suite Mandarin
 | 941     | 六月 三号 到 了。                          | June third arrived.                                 |             |
 | 951     | 张三 三 点 二十 分 到 了。                 | Abrams arrived at three twenty.                     |             |
 | 961     | 张三 星期二 早上 到 了。                   | Browne arrived on Tuesday morning.                  |             |
-| 971     | 那 些 猫 找到 了 叫 的 方法。              | The cats found a way to bark.                       |             |
+| 971     | 那些 猫 找到 了 叫 的 方法。               | The cats found a way to bark.                       |             |
 | 981     | 那 只 比较 快乐 的 狗 追赶 了 张三。       | The happier dog chased Browne.                      |             |
 | 991     | 以前 花园 里 有 猫。                       | There were cats in the garden.                      |             |
 | 1001    | 那 只 狗 追赶 了 张三。                    | That dog chased Browne.                             |             |
