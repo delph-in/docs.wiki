@@ -22,7 +22,7 @@ lexicon (recorded as core.smi):
                        :direction :output :if-exists :supersede)
         (print-semi (construct-semi) :format :compact :stream stream))
 
-The master file erg.smi is manually maintained and includes the
+The master file ‘erg.smi’ is manually maintained and includes the
 auto-generated entries.
 
 # Validate and Update the Head Table
@@ -36,8 +36,11 @@ grammar inventory of constructions:
 
 # Generate Maximum Entropy and PCFG Models
 
-By default, the Maximum Entropy training scripts (re-)generate a fresh
-feature cache, hence the following two jobs must *not* run in parallel
+Parse ranking models included with the grammar are trained on the
+standard training *plus* development splits, for example Sections 01 to
+12 for [WeScience](WeScience). By default, the Maximum Entropy training
+scripts (re-)generate a fresh feature cache, hence the following two
+jobs must *not* run in parallel
 
       sbatch ${LOGONROOT}/uio/titan/redwoods \
         --redwoods --run train.wescience.lisp
@@ -45,18 +48,15 @@ feature cache, hence the following two jobs must *not* run in parallel
       sbatch ${LOGONROOT}/uio/titan/redwoods \
         --redwoods --run train.redwoods.lisp
 
-For the time being, there is only one PCFG model, trained off the full
-(non-testing) Redwoods collection:
-
-      sbatch ${LOGONROOT}/uio/titan/redwoods \
-        --redwoods --run pcfg.lisp
+Unlike in the 1111 release, no PCFG model (for chart pruning in PET) is
+included with the 1212 release.
 
 # Update Summary Statistics of Redwoods Treebanks
 
 Since its October 2010 release, the ERG includes a spreadsheet that
 summarizes key statistics of the gold-standard profiles that comprise
 the Redwoods Treebank. The raw data for addition to the file
-etc/redwoods.xls can be generated automagically:
+‘etc/redwoods.xls’ can be generated automagically:
 
       (in-package :tsdb)
       (loop
