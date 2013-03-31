@@ -47,7 +47,8 @@ annotated with ‘equivalences’ in terms of native lexical entries and
 
 These pseudo-XML comments (as originally introduced for the lexical type
 database) are interpreted at grammar load time and can be serialized
-into summary form as follows:
+into summary form (say for comparison to lexical entries defined in
+‘gle.tdl’) as follows:
 
       (loop
           for context in *tdl-all-contexts*
