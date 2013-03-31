@@ -38,9 +38,9 @@ more recent work by van Lohuizen, a research goal is to investigate the
 efficiency--under the intensive demands that are characteristic of
 unification grammars--of [array TFS
 storage](http://www.glennslayden.com/pubs/slayden-2012-array-TFS.pdf), a
-representation that departs from the traditional allocation-per-node
-hypergraph approach. This internal DAG representation may minimize
-garbage collector activity in managed programming environments.
+representation that departs from the traditional allocation-per-node DAG
+approach. This internal DAG representation may minimize garbage
+collector activity in managed programming environments.
 
 Capitalizing on the observation that, in DELPH-IN grammars, the
 appropriate features for every type are invariant, this approach stores
