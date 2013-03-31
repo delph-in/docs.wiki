@@ -186,7 +186,7 @@ variant of predicate calculus as the object language), it is only
 natural that the ‘missing’ link between the quantifier and its degree
 specifier is exposed in EDS.
 
-While degree specification of quantifiers is a know source of
+While degree specification of quantifiers is a known source of
 non-connectivity in ERG-derived EDSs, there is no principled or
 technical reason to prevent other instances of non-connectivity—which
 typically would correspond to ill-formed MRSs. Thus, EDS connectivity is
@@ -194,5 +194,7 @@ at times used as a wellformedness test in the grammar engineering and
 treebanking cycle.
 
 # Software Support in DELPH-IN Tools
+
+# Semantic Wellformedness Testing
 
 # References
