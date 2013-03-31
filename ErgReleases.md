@@ -15,7 +15,7 @@ automated wellformedness tests on the MRSs, for example:
 # Re-Generate the Core SEM-I
 
 The bulk of the semantic interface (SEM-I) is auto-generated from the
-lexicon (recorded as core.smi):
+lexicon (recorded as ‘core.smi’):
 
       (in-package :mt)
       (with-open-file (stream "~/src/logon/lingo/terg/etc/core.smi"
@@ -34,7 +34,33 @@ grammar inventory of constructions:
       (in-package :tsdb)
       (read-heads "~/src/logon/lingo/terg/etc/rules.hds" :test t)
 
-# Generate Maximum Entropy and PCFG Models
+# Validate the Mapping from Generic to Native Lexical Entries
+
+The definitions of lexical types for generic lexical entries should be
+annotated with ‘equivalences’ in terms of native lexical entries and
+(optionally) lexical rules, e.g.
+
+      ;; <type val="v_np*_pr-3s-unk_le">
+      ...
+      ;; <native> v_3s-fin_olr v_np*_le
+      ;; </type>
+
+These pseudo-XML comments (as originally introduced for the lexical type
+database) are interpreted at grammar load time and can be serialized
+into summary form as follows:
+
+      (loop
+          for context in *tdl-all-contexts*
+          for type = (rest (assoc :type context))
+          for native = (rest (assoc :native context))
+          when (and type native)
+          collect (cons type native) into result
+          finally
+            (loop
+                for (type . native) in (sort result #'string< :key #'first)
+                do (format t "~a: ~a~%" type native)))
+
+# Generate Maximum Entropy (and Optionally PCFG) Models
 
 Parse ranking models included with the grammar are trained on the
 standard training *plus* development splits, for example Sections 01 to
