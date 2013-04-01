@@ -34,6 +34,9 @@ not be considered official in any way at all.
     -   something on language modelling?
     -   something on unspoken MRS conventions?
 
+-   Work towards releasing MRS Testsuite treebanks as a parallel
+    treebank resource
+
 Discussion topics:
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
