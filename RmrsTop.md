@@ -48,3 +48,19 @@ Some introductory slides for MRS:
 
 -   Kostadin Cholakov's
     [slides](http://www.coli.uni-saarland.de/~kordoni/courses/ss07/mrs_presentation.pdf)
+
+## References
+
+-   Ann Copestake, Dan Flickinger, Ivan Sag and Carl Pollard. [Minimal
+    Recursion Semantics: An
+    introduction](http://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) Journal
+    of Research on Language and Computation, 3(2-3), pages 281-332, 2005
+
+-   Ann Copestake. [Semantic composition with (Robust) Minimal Recursion
+    Semantics](http://www.aclweb.org/anthology/W/W07/W07-1210.pdf). In:
+    Proceedings of the ACL-07 workshop on Deep Linguistic Processing,
+    pages 73-80. Prague, 2007.
+
+-   Ann Copestake. Robust Minimal Recursion Semantics. [Unpublished
+    draft](http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf),
+    2004/2006.
