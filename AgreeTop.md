@@ -51,7 +51,7 @@ generation performance in the .NET managed runtime environment.
 
 ------------------------------------------------------------------------
 
-## Project Status (December 2011)
+## Project Status
 
 The system supports both parsing and generation. It has been tested with
 the [English Resource Grammar](http://www.delph-in.net/erg/) (Flickinger
@@ -60,11 +60,17 @@ other [Matrix](MatrixTop) grammars (Bender et al. 2002), notably a
 medium-small grammar of Thai (unpublished). Exact derivations have been
 validated versus PET for Redwoods (Oepen et al. 2000) corpora.
 
-The system has now also been built (with MonoDevelop) and tested on
-Mono.
-
-Work has been divided into a few components, which demonstrate the
-following features:
+As the complexity of the *agree* tool suite has increased in support of
+diverse analysis tasks, application maintainability, configuration, and
+management have become key issues. In response, in 2012 the system was
+rearchitected as a set of loosely-coupled functors with which the
+linguist-user composes ad-hoc linguistic processing pipelines via XAML
+markup. Binding together functors yields a customized, reusable
+composite functor which, when applied to an input, produces a complex
+and/or nested sequence of live monads (non-reusable workers). Each monad
+represents a concurrent push-based processing stream implementing some
+part of the fanout or fork/join signature required by the originally
+composed task.
 
 ### Type System
 
@@ -82,7 +88,7 @@ following features:
     method (Tomabechi 1991, 1992) by eliminating the COMP-ARC list data
     structure.
 
-### Morpholexical Analyzer
+### Morpholexical Analysis
 
 -   Externally-configurable tokenization supports flexible input:
     arbitrarily overlapping tokens in a single hypothesis, or distinct
@@ -95,6 +101,14 @@ following features:
 -   LKB tokenization options: RegEx lexrule, irregs.tab
 
 -   Concurrent analysis (per input token)
+
+### DELPH-IN Compliant Preprocessing
+
+-   REPP
+-   Integrated HMM trigram POS tagger
+-   Lattice-based token mapping (Adolphs et al. 2008)
+-   Lattice-based lexical filtering (ibid.)
+-   Chart dependencies filter (Kiefer et al. 1999)
 
 ### Concurrent Parse-Generate Chart
 
@@ -109,8 +123,8 @@ following features:
 -   Rule pre-filter (Kiefer et al. 1999)
 -   Additionally, the following grammar-opt-in techniques developed in
     the DELPH-IN community and elsewhere: KEY-daughter first,
-    Quick-check (Malouf et al. 2000), chart dependencies filter,
-    spanning-only rules, and daughter ARGS pruning.
+    Quick-check (Malouf et al. 2000), spanning-only rules, and daughter
+    ARGS pruning.
 -   Direct daughter unify with skeleton completion: parts of the rule
     mother TFS which are outside of her rule daughter's coreference
     extent are only built upon successful daughter unification.
@@ -131,6 +145,7 @@ following features:
     rich MRS suite of interconnected C\# objects has been developed.
 -   This MRS suite is extracted from the higher-performance
     parse/generation representation.
+-   DELPH-IN compliant VPM and SEM-I processing.
 
 ### Concurrent Tactical Realization (Generation)
 
@@ -190,6 +205,11 @@ facilitating linguistic insight.
 <img src="http://www.agree-grammar.com/webshare/20111206.png" title="http://www.agree-grammar.com/webshare/20111206.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111206.png" />
 
 ## References
+
+Adolphs, Peter; Oepen, Stephan; Callmeier, Ulrich; Crysmann, Berthold;
+Flickinger, Dan & Kiefer, Bernd. 2008. Some Fine Points of Hybrid
+Natural Language Parsing. In: Proceedings of the Sixth International
+Language Resources and Evaluation (LREC-2008). Marrakech, Morocco.
 
 Emily M. Bender, Dan Flickinger, and Stephan Oepen. 2002. The grammar
 matrix: an open-source starter-kit for the rapid development of
