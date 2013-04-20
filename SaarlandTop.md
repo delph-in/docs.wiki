@@ -7,7 +7,7 @@ meeting will take place at the [Angel's Hotel (am
 Fruchtmarkt)](http://www.angels-dashotel.de/fruchtmarkt/) located in the
 heart of the town.
 
-Yi, Rui and Hans wil be local hosts, with Francis and Emily as
+Yi, Rui and Hans wil be local hosts, with Francis and Emily as program
 co-chairs.
 
 ## Travel info
