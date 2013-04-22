@@ -1,4 +1,4 @@
-# Documentation for the Grammar Matrix Customization Number Library
+# Documentation for the Grammar Matrix Customization Information Structure Library
 
 # Introduction
 
