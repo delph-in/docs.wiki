@@ -13,7 +13,7 @@ Summit, in St. Wendel, Saarland, Germany.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) (attending)
+-   [EmilyBender](EmilyBender) (attending, 29-jul to 2-aug)
 
 -   [FrancisBond](FrancisBond)
 
