@@ -4,8 +4,9 @@ private pages in the DELPH-IN Wiki, hence annotations to individual
 participants need to go on a separate line (and not be prefixed with an
 asterisk), so as to not interfere with access control.
 
-To sign up for the 2012 DELPH-IN Summit in Sofia, Bulgaria, please see
-the [SofiaParticipants](SofiaParticipants) page.
+To sign up for the 2013 DELPH-IN Summit in St. Wendel (Saarland),
+Germany, please see the [SaarlandParticipants](SaarlandParticipants)
+page.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
