@@ -153,6 +153,4 @@ Summit, in St. Wendel, Saarland, Germany.
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [TestUser](/TestUser)
-
 -   [MathieuMorey](/MathieuMorey)
