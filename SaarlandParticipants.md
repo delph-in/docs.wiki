@@ -1,0 +1,158 @@
+The following is the list of people invited for the 2013 DELPH-IN
+Summit, in St. Wendel, Saarland, Germany.
+
+-   [LarsAhrenberg](/LarsAhrenberg)
+
+-   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
+
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
+-   [TimBaldwin](TimBaldwin)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+-   [NuriaBel](/NuriaBel)
+
+-   [EmilyBender](EmilyBender) (attending)
+
+-   [FrancisBond](FrancisBond)
+
+-   [AntonioBranco](AntonioBranco)
+
+-   [DavidBrodbeck](/DavidBrodbeck)
+
+-   [UlrichCallmeier](/UlrichCallmeier)
+
+-   [JohnCarroll](JohnCarroll)
+
+-   [SérgioCastro](/S%C3%A9rgioCastro)
+
+-   [AnnCopestake](AnnCopestake)
+
+-   [FranciscoCosta](FranciscoCosta)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
+
+-   [BertholdCrysmann](BertholdCrysmann)
+
+-   [RebeccaDridan](RebeccaDridan)
+
+-   [LivEllingsen](/LivEllingsen)
+
+-   [DanFlickinger](DanFlickinger)
+
+-   [LeaFrermann](/LeaFrermann)
+
+-   [AntskeFokkens](AntskeFokkens)
+
+-   [SanaeFujita](/SanaeFujita)
+
+-   [MichaelGoodman](MichaelGoodman)
+
+-   [VaryaGracheva](VaryaGracheva)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [FabiolaHenri](/FabiolaHenri)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [GordanaIlicHolen](/GordanaIlicHolen)
+
+-   [AngelinaIvanova](AngelinaIvanova)
+
+-   [MartinKay](/MartinKay)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [ValiaKordoni](ValiaKordoni)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [NedLetcher](NedLetcher)
+
+-   [ElisabethLien](/ElisabethLien)
+
+-   [JanToreLonning](/JanToreLonning)
+
+-   [JanToreLønning](/JanToreL%C3%B8nning)
+
+-   [AndrewMacKinlay](/AndrewMacKinlay)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [EricNichols](/EricNichols)
+
+-   [StephanOepen](StephanOepen)
+
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [LiljaOvrelid](/LiljaOvrelid)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [JonathonRead](/JonathonRead)
+
+-   [IvanSag](/IvanSag)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MeganSchneider](/MeganSchneider)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KirilSimov](/KirilSimov)
+
+-   [IlianaSimova](/IlianaSimova)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [SanghounSong](SanghounSong)
+
+-   [MatsuzakiTakuya](/MatsuzakiTakuya)
+
+-   [LilingTan](LilingTan)
+
+-   [JesseTseng](JesseTseng)
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+-   [ErikVelldal](ErikVelldal)
+
+-   [BenjaminWaldron](BenjaminWaldron)
+
+-   [RuiWang](/RuiWang)
+
+-   [DavidWax](/DavidWax)
+
+-   [DominikusWetzel](DominikusWetzel)
+
+-   [JimWhite](JimWhite)
+
+-   [FeiyuXu](FeiyuXu)
+
+-   [JaehyungYang](/JaehyungYang)
+
+-   [JustinChunleiYang](JustinChunleiYang)
+
+-   [YiZhang](YiZhang)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
+
+-   [TestUser](/TestUser)
+
+-   [MathieuMorey](/MathieuMorey)
