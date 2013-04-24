@@ -79,8 +79,6 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [ElisabethLien](/ElisabethLien)
 
--   [JanToreLonning](/JanToreLonning)
-
 -   [JanToreLønning](/JanToreL%C3%B8nning)
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
