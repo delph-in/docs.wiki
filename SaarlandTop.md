@@ -2,13 +2,15 @@
 
 The 9th DELPH-IN summit will be held from Monday, July 29, to Friday
 August 2, 2013 (the week before [ACL 2013](http://acl2013.org/site/) in
-Sofia), in St. Wendel, a small town in northeastern Saarland. The
-meeting will take place at the [Angel's Hotel (am
-Fruchtmarkt)](http://www.angels-dashotel.de/fruchtmarkt/) located in the
-heart of the town.
+Sofia), in St. Wendel, a small town in northeastern Saarland.
 
-Yi, Rui and Hans wil be local hosts, with Francis and Emily as program
-co-chairs.
+The meeting will take place at the [Angel's Hotel (am
+Fruchtmarkt)](http://www.angels-dashotel.de/fruchtmarkt/) located in the
+heart of the town. We have blocked 30 standard-double rooms (for single
+guest use) for 74 EUR (tax included) per room per night, including free
+[WiFi](/WiFi) and buffet breakfast. Please make your booking with the
+hotel (email to <reservierung@angels-dashotel.de> mentioning
+"DELPH-IN/DFKI") before June 19th.
 
 ## Travel info
 
