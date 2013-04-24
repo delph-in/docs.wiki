@@ -14,8 +14,21 @@ before June 19th.
 
 ## Travel info
 
--   By rail/car to St. Wendel
--   Hotel
+-   To St. Wendel
+    -   From Frankfurt International Airport (FRA), the regional express
+        (RE) direct connection to St. Wendel runs every two hours
+        (options of indirect connections more frequent). The journey
+        takes exactly 2 hours. You can find the connection timetable
+        [online](http://www.bahn.de/i/view/USA/en/index.shtml).
+
+    -   From Saarbruecken, the train connections to St. Wendel run
+        multiple times per hour. The journey takes 30\~45 minutes.
+
+    -   Driving from FRA to St. Wendel takes about 1h40m (\~160KM).
+
+-   To the Angel's Hotel am Fruchtmarkt: the hotel is only 500m away
+    from the St. Wendel train station, \~7 minutes by walking
+    ([map](http://goo.gl/maps/alO5T)).
 
 ## Aims of the Meeting
 
