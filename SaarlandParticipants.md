@@ -15,7 +15,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [EmilyBender](EmilyBender) (attending, 29-jul to 2-aug)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (attending, 29-jul to 2-aug: will be in
+    UdS before if you want to come early and play)
 
 -   [AntonioBranco](AntonioBranco)
 
