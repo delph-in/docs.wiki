@@ -96,7 +96,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (attending, 29-jul to 2-aug)
 
 -   [ZinaPozen](ZinaPozen)
 
