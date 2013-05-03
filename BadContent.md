@@ -2345,6 +2345,7 @@
     rentalcarsplus.com
     repondeurs-logos-mobile.com
     republika.pl
+    restauracjajoanna\.pl
     restaurant-l.de
     reviewonlinedating.com
     rfhk\.cn
@@ -2791,6 +2792,7 @@
     top-point.net
     top-result.com.cn
     top-skelaxin.com
+    topseo\.net
     top-soma.com
     top-the-best.de
     toques-logos-jogos.com
