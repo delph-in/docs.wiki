@@ -40,7 +40,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (July 29 to Aug 2)
 
 -   [LeaFrermann](/LeaFrermann)
 
