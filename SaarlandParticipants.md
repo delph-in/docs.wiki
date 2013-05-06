@@ -36,7 +36,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) (July 29 to Aug 2)
 
 -   [LivEllingsen](/LivEllingsen)
 
