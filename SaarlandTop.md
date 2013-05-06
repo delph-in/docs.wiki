@@ -65,3 +65,7 @@ And more light-heartedly:
 
 -   DELPH-IN t-shirt design proposals (suggested slogan: "Slow and
     steady wins the race")
+
+Tutorials
+
+-   Jargon-guide/systems overview for newcomers (at start of first day)
