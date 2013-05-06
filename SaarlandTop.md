@@ -12,6 +12,9 @@ wifi and buffet breakfast. Please make your booking with the hotel
 (email to <reservierung@angels-dashotel.de> mentioning "DELPH-IN/DFKI")
 before June 19th.
 
+Please register for the 2013 DELPH-IN Summit on the
+[SaarlandParticipants](SaarlandParticipants) page.
+
 ## Travel info
 
 -   To St. Wendel
