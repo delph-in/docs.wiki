@@ -934,6 +934,7 @@
     drive-backup.com
     drochka.com
     drozd\.voxelperfect\.net
+    drivedigitalgroup\.com
     drs.infosec.org.cn
     drugsexperts.com
     drugstore.blog-city.com
