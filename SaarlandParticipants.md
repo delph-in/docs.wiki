@@ -148,7 +148,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [YiZhang](YiZhang)
+-   [YiZhang](YiZhang) (attending, July 29 - Aug. 2)
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
