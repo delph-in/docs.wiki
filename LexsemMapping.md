@@ -2,6 +2,17 @@ Some thoughts on mapping MRSs to Wordnet sense (mainly illustrated with
 the ERG and PWN). Examples use a variant of the indexed MRS to save
 space.
 
+Contents
+
+1.  [Single Words](#Single_Words)
+    1.  [Proper Nouns](#Proper_Nouns)
+    2.  [Decomposed nouns](#Decomposed_nouns)
+    3.  [Superlatives](#Superlatives)
+2.  [Multiple Words](#Multiple_Words)
+    1.  [Compositional Compound Nouns](#Compositional_Compound_Nouns)
+    2.  [Non Compositional Compound
+        Nouns](#Non_Compositional_Compound_Nouns)
+
 ## Single Words
 
 In straight forward cases like this, each open class predicate maps to a
@@ -79,6 +90,18 @@ place" = hear\_n1
 
 There are not so many of these, it should be possible to do them with
 exception handling
+
+### Superlatives
+
+Wordnet has some superlatives (linked through domain usage to
+superlative\_n\_1): *best, worst, least, ...*
+
+As far as I can tell, they are not actually linked to the relevant
+adjectives!
+
+I think we should tag these with the relvant adjective (*good, bad,
+less; , ...*) and distinguish if need be by the presence of the
+superlative predicate.
 
 ## Multiple Words
 
