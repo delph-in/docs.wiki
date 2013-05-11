@@ -15,7 +15,13 @@ before June 19th.
 Please register for the 2013 DELPH-IN Summit on the
 [SaarlandParticipants](SaarlandParticipants) page.
 
-## Travel info
+## Registration Fee
+
+The registration fee will be 150 EUR per person. (Costs are partially
+offset by contribution from DFKI.) The registration fee covers meeting
+room rental, coffee breaks and lunch for all five days.
+
+## Travel Info
 
 -   To St. Wendel
     -   From Frankfurt International Airport (FRA), the regional express
