@@ -185,7 +185,7 @@ composed task.
 -   Parse chart display
 -   Note: WPF support will not be available on Mono
 
-<img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" />
+<img src="http://www.agree-grammar.com/11-screenshots/galleria/20130514.png" title="http://www.agree-grammar.com/11-screenshots/galleria/20130514.png" class="external_image" alt="http://www.agree-grammar.com/11-screenshots/galleria/20130514.png" />
 <img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger.png" />
 
 The project is also investigating novel visualization technologies for
@@ -297,6 +297,8 @@ David A. Wroblewski. 1987. Nondestructive graph unification. In
 (AAAI-87)*, 582-589. Morgan Kaufmann.
 
 ## Past Images
+
+<img src="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" title="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20111125-chart-debugger-2up.png" />
 
 <img src="http://www.agree-grammar.com/webshare/20110214.png" title="http://www.agree-grammar.com/webshare/20110214.png" class="external_image" alt="http://www.agree-grammar.com/webshare/20110214.png" />
 
