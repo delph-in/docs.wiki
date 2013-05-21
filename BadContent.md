@@ -778,6 +778,7 @@
     comeback.com
     cometo(japan|malaysia|singapore|thailand).com
     commovie-china.com
+    comparevouchercodes\.com
     competa.to
     completelycars.com
     completelyherbal.com
@@ -1877,6 +1878,7 @@
     minxinghb.com
     missoula.com/blog/occupation
     misterwolf.net
+    mizunofal\.com
     mmorpg-headlines.com
     mms.coay.com
     mmsanimati.com
