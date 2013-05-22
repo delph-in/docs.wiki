@@ -24,7 +24,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (unfortunately I can't make it)
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
