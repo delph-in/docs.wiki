@@ -52,7 +52,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [VaryaGracheva](VaryaGracheva)
 
--   [PetterHaugereid](PetterHaugereid)
+-   [PetterHaugereid](PetterHaugereid) (July 29 to Aug 2)
 
 -   [LarsHellan](/LarsHellan)
 
