@@ -122,7 +122,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
--   [LilingTan](LilingTan)
+-   [LilingTan](LilingTan) (will be there =), 29Jul-2Aug)
 
 -   [JesseTseng](JesseTseng)
 
