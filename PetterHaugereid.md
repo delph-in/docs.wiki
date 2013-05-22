@@ -2,8 +2,8 @@
 
 Email: &lt;petterha AT SPAMFREE gmail DOT com&gt;
 
-Postdoc, Division of Linguistics and Multilingual Studies (LMS), Nanyang
-Technological University (NTU), Singapore
+Postdoc, Department of Linguistic, Literary and Aesthetic Studies,
+University of Bergen, Norway
 
 ------------------------------------------------------------------------
 
