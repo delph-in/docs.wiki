@@ -147,7 +147,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [JaehyungYang](/JaehyungYang)
 
--   [JustinChunleiYang](JustinChunleiYang)
+-   [JustinChunleiYang](JustinChunleiYang) (It's a shame I can't make
+    it)
 
 -   [YiZhang](YiZhang) (attending, July 29 - Aug. 2)
 
