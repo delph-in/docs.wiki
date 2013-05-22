@@ -135,7 +135,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
--   [RuiWang](/RuiWang)
+-   [RuiWang](/RuiWang) (attending, July 29 - Aug. 2)
 
 -   [DavidWax](/DavidWax)
 
