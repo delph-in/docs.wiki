@@ -108,7 +108,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [MeganSchneider](/MeganSchneider)
 
--   [MelanieSiegel](/MelanieSiegel)
+-   [MelanieSiegel](/MelanieSiegel) (attending, July 29 - Aug. 2)
 
 -   [JoaoSilva](JoaoSilva)
 
