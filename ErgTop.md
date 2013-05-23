@@ -15,3 +15,5 @@ needed for application development.
 -   [Syntactic and Lexical Rules](ErgRules)
 
 -   [Tokenization Assumptions](ErgTokenization)
+
+-   [Getting Started with Using the ERG](ErgProcessing)
