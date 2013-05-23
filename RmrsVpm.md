@@ -250,6 +250,10 @@ manner; for example, a grammar would have to provide distinct lexical
 entries, both with the same predicate but incompatible variable types on
 their ARG0, say.
 
+Because of this interaction between the trigger rules (as a type of
+transfer rules) and the VPM, they must be loaded in the correct order in
+the script file: VPM first, then trigger rules.
+
 # Cross References
 
 There is a discussion of how to delete an attribute for only some
