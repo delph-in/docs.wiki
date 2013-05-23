@@ -92,7 +92,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [StephanOepen](StephanOepen) (wouldn't miss it)
 
--   [PetyaOsenova](PetyaOsenova)
+-   [PetyaOsenova](PetyaOsenova) (29 Jul - 2 Aug)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
