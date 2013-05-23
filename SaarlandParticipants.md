@@ -154,4 +154,4 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [MathieuMorey](/MathieuMorey)
+-   [MathieuMorey](/MathieuMorey) (tentatively yes, July 29 to Aug 2)
