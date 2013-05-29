@@ -50,31 +50,6 @@ The purposes of this meeting are to:
 
 ## Some possible ideas for content
 
-These ideas are basically just brainstorming at this stage, and should
-not be considered official in any way at all.
-
--   Maybe try a couple of documentation sprints (like minor [book
-    sprints](http://www.booksprints.net/))
-
-    -   something on chart mapping?
-    -   something on language modelling?
-    -   something on unspoken MRS conventions?
-
--   Work towards releasing MRS Testsuite treebanks as a parallel
-    treebank resource
-
-Discussion topics:
-
--   core.smi for Matrix/general crosslinguistic sharing? What can we
-    normalize here?
--   How has the SEM-I been used in the past? How might it be used in the
-    future?
-
-And more light-heartedly:
-
--   DELPH-IN t-shirt design proposals (suggested slogan: "Slow and
-    steady wins the race")
-
-Tutorials
-
--   Jargon-guide/systems overview for newcomers (at start of first day)
+We will be collecting propose talks/discussion topics/tutorial requests
+over on [SaarlandSchedule](SaarlandSchedule) (where the actual schedule
+will eventually also be available).
