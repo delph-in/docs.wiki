@@ -34,7 +34,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
-    ydd *zeyen* might also be relevant
+    ydd *zeyen* might also be relevant (Emily)
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Mike)
