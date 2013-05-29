@@ -22,9 +22,15 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
     normalize here?
+
 -   How has the SEM-I been used in the past? How might it be used in the
     future?
+
 -   Usability/ease of set-up
+
+-   LTOP on NP (see [discussion on the rmrs
+    list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
+    ydd *zeyen* might also be relevant
 
 ### Other ideas
 
