@@ -18,19 +18,31 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Recap of UW seminar on MRS and other semantic representations
     (Emily)
 
+-   Statistical transfer (Mike)
+
+-   Python tools (pydelphin, stag) (Mike)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
-    normalize here?
+    normalize here? (UW)
 
 -   How has the SEM-I been used in the past? How might it be used in the
-    future?
+    future? (UW)
 
--   Usability/ease of set-up
+-   Usability/ease of set-up (Ann)
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd *zeyen* might also be relevant
+
+-   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
+    (Mike)
+
+-   Revised idea for documenting phenomena (Mike)
+
+-   The future of processing environments and distribution formats for
+    DELPH-IN (Mike) \[maybe merge with usability?\]
 
 ### Other ideas
 
