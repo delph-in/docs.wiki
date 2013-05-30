@@ -32,7 +32,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [FranciscoCosta](FranciscoCosta)
 
--   [JoshuaCrowgey](JoshuaCrowgey)
+-   [JoshuaCrowgey](JoshuaCrowgey) (July 29 to Aug 2)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
