@@ -1,6 +1,6 @@
 ## Glenn Slayden
 
--   Academic affiliation: Master's student in computational linguistics
+-   Academic affiliation: Graduate student in computational linguistics
     at the University of Washington
 
 -   Advisor: [EmilyBender](EmilyBender)
