@@ -22,6 +22,10 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Python tools (pydelphin, stag) (Mike)
 
+-   CLIMB update (Antske)
+
+-   Linked Open Data and DELPH-IN (Antske, tentative)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
