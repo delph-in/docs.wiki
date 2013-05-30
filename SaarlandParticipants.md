@@ -62,7 +62,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
--   [AngelinaIvanova](AngelinaIvanova)
+-   [AngelinaIvanova](AngelinaIvanova) (tentatively yes, 29 Jul - 2 Aug)
 
 -   [MartinKay](/MartinKay)
 
