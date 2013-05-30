@@ -26,6 +26,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Linked Open Data and DELPH-IN (Antske, tentative)
 
+-   MMT with ICONS and ACE (Sanghoun)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
@@ -47,6 +49,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   The future of processing environments and distribution formats for
     DELPH-IN (Mike) \[maybe merge with usability?\]
+
+-   Incorporating ICONS into DELPH-IN processors (Sanghoun)
 
 ### Other ideas
 
