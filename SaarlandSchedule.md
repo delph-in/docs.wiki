@@ -64,9 +64,12 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Work towards releasing MRS Testsuite treebanks as a parallel
     treebank resource
 
-### Tutorials
+### Tutorials/Demos
 
 -   Jargon-guide/systems overview for newcomers (at start of first day)
+-   Full forest treebanking (Woodley)
+-   How to get started with ACE (Woodley) and AGREE \[tentative\]
+    (Glenn)
 
 And more light-heartedly:
 
