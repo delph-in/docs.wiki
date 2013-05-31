@@ -28,6 +28,17 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   MMT with ICONS and ACE (Sanghoun)
 
+-   Site update Saarbruecken/DFKI (Yi or Hans)
+
+-   Sentence Realization with Unlexicalized Tree Linearization Grammars
+    (Rui)
+
+-   A combined presentation and demonstration of the INESS treebanking
+    infrastructure (Petter, from Bergen)
+
+-   The parse tree / constituent tree distinction in a computational
+    grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
@@ -51,6 +62,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
     DELPH-IN (Mike) \[maybe merge with usability?\]
 
 -   Incorporating ICONS into DELPH-IN processors (Sanghoun)
+
+-   TDL formalism, potential extensions and new applications (Yi)
 
 ### Other ideas
 
