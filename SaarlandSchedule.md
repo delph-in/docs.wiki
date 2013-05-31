@@ -39,6 +39,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   The parse tree / constituent tree distinction in a computational
     grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa)
 
+-   Declarative Semantic Transfer (Glenn)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
