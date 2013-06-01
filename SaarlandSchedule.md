@@ -41,6 +41,9 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Declarative Semantic Transfer (Glenn)
 
+-   Mapping MRS representations to Discourse Representation Structures
+    (DRS) (Prescott)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
