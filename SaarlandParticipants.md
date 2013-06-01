@@ -131,7 +131,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit)
+-   [HansUszkoreit](HansUszkoreit) (July 30 - Aug 1)
 
 -   [ErikVelldal](ErikVelldal)
 
