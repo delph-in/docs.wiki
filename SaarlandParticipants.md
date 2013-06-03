@@ -48,7 +48,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman) (tentatively yes, July 30 to Aug 2)
+-   [MichaelGoodman](MichaelGoodman) (July 30 and 1/2 to Aug 2)
 
 -   [VaryaGracheva](VaryaGracheva)
 
