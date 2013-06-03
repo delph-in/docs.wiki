@@ -44,6 +44,10 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Mapping MRS representations to Discourse Representation Structures
     (DRS) (Prescott)
 
+-   Update on EPGY Language Arts course (Dan)
+
+-   Report on CSLI participation in ACL shared task (Dan)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
@@ -70,6 +74,11 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   TDL formalism, potential extensions and new applications (Yi)
 
+### SIGs
+
+-   Phenomenon-specific discussion of improvements to MRSs (Dan)
+-   Improved representation of semantics of tense/aspect in MRSs (Dan)
+
 ### Other ideas
 
 -   Maybe try a couple of documentation sprints (like minor [book
@@ -88,6 +97,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Full forest treebanking (Woodley)
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn)
+-   Use of \[incr tsdb()\] tools for checking semantic well-formedness
+    on parsed profiles (Dan)
 
 And more light-heartedly:
 
