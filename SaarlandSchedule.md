@@ -48,6 +48,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Report on CSLI participation in ACL shared task (Dan)
 
+-   Site Update NTU/NTT (Francis)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
@@ -74,6 +76,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   TDL formalism, potential extensions and new applications (Yi)
 
+-   ERG/Wordnet linking discussion (Francis)
+
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
@@ -87,6 +91,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
     -   something on chart mapping?
     -   something on language modelling?
     -   something on unspoken MRS conventions?
+
+-   Papercuts
 
 -   Work towards releasing MRS Testsuite treebanks as a parallel
     treebank resource
