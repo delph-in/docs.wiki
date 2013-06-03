@@ -50,6 +50,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Site Update NTU/NTT (Francis)
 
+-   Parser evaluation using [DeepBank](DeepBank) (Angelina)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
