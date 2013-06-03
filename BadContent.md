@@ -1228,6 +1228,7 @@
     gayx.us
     gcchq.com
     gdgc.org
+    geburtstag[-a-z0-9]+\.eu
     gedichte-zum-geburtstag\.eu
     gelago.de
     gem2.de
