@@ -60,6 +60,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Temporal processing (Francisco)
 
+-   Tronheim site update (Lars)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
@@ -88,12 +90,11 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   ERG/Wordnet linking discussion (Francis)
 
--   creation and coordination of valency frames (Lars: full day?)
-
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
+-   creation and coordination of valency frames (Lars: full day?)
 
 ### Other ideas
 
