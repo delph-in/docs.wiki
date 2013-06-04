@@ -107,7 +107,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [IvanSag](/IvanSag)
 
--   [UlrichSchaefer](UlrichSchaefer)
+-   [UlrichSchaefer](UlrichSchaefer) (conflict with school holidays,
+    trying to sort that out, probably part-time/commuting)
 
 -   [MeganSchneider](/MeganSchneider)
 
