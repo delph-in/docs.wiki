@@ -54,6 +54,12 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Sprinter Project (Walter)
 
+-   Lisbon site update: New projects (António)
+
+-   Assigning Deep Lexical Types in Portuguese and English (João)
+
+-   Temporal processing (Francisco)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
