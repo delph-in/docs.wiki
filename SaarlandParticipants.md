@@ -67,7 +67,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [MartinKay](/MartinKay)
 
--   [BerndKiefer](BerndKiefer)
+-   [BerndKiefer](BerndKiefer) (attending July 29 to Aug 2, if possible)
 
 -   [JongBokKim](JongBokKim)
 
