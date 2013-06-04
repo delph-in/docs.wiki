@@ -94,7 +94,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
--   creation and coordination of valency frames (Lars: full day?)
+-   creation and coordination of valency frames (Lars)
 
 ### Other ideas
 
