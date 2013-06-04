@@ -52,6 +52,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Parser evaluation using [DeepBank](DeepBank) (Angelina)
 
+-   Sprinter Project (Walter)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
