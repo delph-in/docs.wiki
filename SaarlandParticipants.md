@@ -54,7 +54,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [PetterHaugereid](PetterHaugereid) (July 29 to Aug 2)
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (July 29 to Aug 2)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
