@@ -82,6 +82,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   ERG/Wordnet linking discussion (Francis)
 
+-   creation and coordination of valency frames (Lars: full day?)
+
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
