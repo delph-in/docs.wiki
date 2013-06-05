@@ -139,4 +139,4 @@ silently, i.e. the derivation reader will ignore such superfluous,
 internal nodes with only one field of information. The current theory is
 that both bugs are related to the same chart edge being used both as the
 root of one analysis, and simultaneously as an internal node in another
-derivation.
+derivation. This problem was resolved in early 2012.
