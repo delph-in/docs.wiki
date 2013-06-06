@@ -58,7 +58,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Assigning Deep Lexical Types in Portuguese and English (João)
 
--   Temporal processing (Francisco)
+-   Combining Deep NLP with Temporal Extraction (Francisco)
 
 -   Tronheim site update (Lars)
 
