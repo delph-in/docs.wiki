@@ -2,16 +2,18 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Vietnamese.
 
 ## Vietnamese MRS Test Suite
 
-|     |                           |                           |
-|-----|---------------------------|---------------------------|
-| 11  | Trời (đã) mưa.            | It rained.                |
-| 21  | Ápram (đã) sủa.           | Abrams barked.            |
-| 131 | Con mèo của tôi (đã) sủa. | My cat barked.            |
-| 351 | Con chó (đang) sủa.       | The dog is barking.       |
-| 361 | Con chó (đã) sủa.         | The dog has barked.       |
-| 401 | Con chó sẽ sủa.           | The dog is going to bark. |
-| 431 | Con chó già (đã) sủa.     | The old dog barked.       |
-| 581 | Khi nào con chó (đã) sủa? | When did the dog barked?  |
+|     |                             |                           |
+|-----|-----------------------------|---------------------------|
+| 11  | Trời (đã) mưa.              | It rained.                |
+| 21  | Ápram (đã) sủa.             | Abrams barked.            |
+| 131 | Con mèo của tôi (đã) sủa.   | My cat barked.            |
+| 251 | Con chó có sủa không?       | Did the dog bark?         |
+| 351 | Con chó (đang) sủa.         | The dog is barking.       |
+| 361 | Con chó (đã) sủa.           | The dog has barked.       |
+| 401 | Con chó sẽ sủa.             | The dog is going to bark. |
+| 431 | Con chó già (đã) sủa.       | The old dog barked.       |
+| 471 | Bây giờ con chó (đang) sủa. | The dog is barking now.   |
+| 581 | Khi nào con chó (đã) sủa?   | When did the dog barked?  |
 
 **Note:**
 
