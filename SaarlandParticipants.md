@@ -18,7 +18,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 -   [FrancisBond](FrancisBond) (attending, 29-jul to 2-aug: will be in
     UdS before if you want to come early and play)
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) (July 29, 30)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
@@ -30,7 +30,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [AnnCopestake](AnnCopestake) (July 29 to Aug 2)
 
--   [FranciscoCosta](FranciscoCosta)
+-   [FranciscoCosta](FranciscoCosta) (July 29, 30)
 
 -   [JoshuaCrowgey](JoshuaCrowgey) (July 29 to Aug 2)
 
@@ -114,7 +114,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [MelanieSiegel](/MelanieSiegel) (attending, July 29 - Aug. 2)
 
--   [JoaoSilva](JoaoSilva)
+-   [JoaoSilva](JoaoSilva) (July 29, 30)
 
 -   [KirilSimov](/KirilSimov)
 
