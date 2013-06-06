@@ -1,6 +1,4 @@
-This is the [MRS Test Suite](MatrixMrsTestSuite) for Vietnamese. (The
-sentences will be up one by one when the native speaker confirms that it
-is grammatical and it sounds natural)
+This is the [MRS Test Suite](MatrixMrsTestSuite) for Vietnamese.
 
 ## Vietnamese MRS Test Suite
 
@@ -9,5 +7,5 @@ is grammatical and it sounds natural)
 | 11  | Trời (đã) mưa.  | It rained.     |
 | 21  | Ápram (đã) sủa. | Abrams barked. |
 
-Forseen Problem - Tenses are lexicalized in Vietnamese and they are also
-highly optional in natural speech and in written text.
+(Note: Tenses are lexicalized in Vietnamese and they are also highly
+optional in natural speech and in written text)
