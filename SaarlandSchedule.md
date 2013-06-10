@@ -90,6 +90,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   ERG/Wordnet linking discussion (Francis)
 
+-   Subsumption checks in generation (Emily, Woodley, Ann)
+
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
