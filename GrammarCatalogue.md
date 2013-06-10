@@ -43,19 +43,19 @@ Add metadata about your grammars here.
 | demo                           | <http://erg.delph-in.net/>                                                                                        |
 | documentation                  | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
 | version control                | svn co <http://svn.delph-in.net/erg/trunk>                                                                        |
-| latest revision (last changed) | 10376 (7018)                                                                                                      |
-| latest stable release          | 1111                                                                                                              |
-| stable release available       | svn co <http://svn.delph-in.net/erg/tags/1111> erg1111                                                            |
+| latest revision (last changed) | 13515 (7018)                                                                                                      |
+| latest stable release          | 1212                                                                                                              |
+| stable release available       | svn co <http://svn.delph-in.net/erg/tags/1212> erg1212                                                            |
 | canonical citation             | Flickinger 2000 ([.bib](http://lingo.stanford.edu/danf/ergbib.txt))                                               |
 | license                        | [MIT](http://svn.delph-in.net/erg/trunk/LICENSE)                                                                  |
 | grammar type                   | Resource grammar                                                                                                  |
 | required external resources    | TnT POS tagger (for unknown word handling)                                                                        |
 | associated resources           | parse ranking model; realization ranking model; unknown word handling; Redwoods treebank                          |
-| lexical items                  | 36112                                                                                                             |
-| lexical rules                  | 67                                                                                                                |
-| grammar rules                  | 207                                                                                                               |
-| features                       | 197                                                                                                               |
-| types (with glb)               | 7073                                                                                                              |
+| lexical items                  | 38479                                                                                                             |
+| lexical rules                  | 81                                                                                                                |
+| grammar rules                  | 223                                                                                                               |
+| features                       | 217                                                                                                               |
+| types (with glb)               | 8938                                                                                                              |
 
 ## Jacy Japanese Grammar (Jacy)
 
