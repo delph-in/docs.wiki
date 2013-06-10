@@ -4,6 +4,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Vietnamese.
 
 |     |                             |                                                                   |
 |-----|-----------------------------|-------------------------------------------------------------------|
+| no. | Vietnamese                  | English Gloss                                                     |
 | 11  | Trời (đã) mưa.              | It rained.                                                        |
 | 21  | Ápram (đã) sủa.             | Abrams barked.                                                    |
 | 131 | Con mèo của tôi (đã) sủa.   | My cat barked.                                                    |
