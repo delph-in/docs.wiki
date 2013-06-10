@@ -10,9 +10,11 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Vietnamese.
 | 251 | Con chó có sủa không?       | Did the dog bark?         |
 | 351 | Con chó (đang) sủa.         | The dog is barking.       |
 | 361 | Con chó (đã) sủa.           | The dog has barked.       |
+| 391 | Con chó sẽ sủa.             | The dog will bark.        |
 | 401 | Con chó sẽ sủa.             | The dog is going to bark. |
 | 431 | Con chó già (đã) sủa.       | The old dog barked.       |
 | 471 | Bây giờ con chó (đang) sủa. | The dog is barking now.   |
+| 501 | Xon mèo đã già rồi.         | The cat is old.           |
 | 581 | Khi nào con chó (đã) sủa?   | When did the dog barked?  |
 
 **Note:**
