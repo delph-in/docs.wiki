@@ -62,6 +62,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Tronheim site update (Lars)
 
+-   Annotated corpus for phenomenon detection (Ned)
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
@@ -91,6 +93,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   ERG/Wordnet linking discussion (Francis)
 
 -   Subsumption checks in generation (Emily, Woodley, Ann)
+
+-   Packaging phenomena annotated corpora (Ned)
 
 ### SIGs
 
