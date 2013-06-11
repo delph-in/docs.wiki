@@ -4,7 +4,7 @@ Work in progress: definition of the Grammar Markup Language (GML).
 
 # General Syntax
 
-To not steel 'common' characters, GML utilizes three graphic characters,
+To not steal 'common' characters, GML utilizes three graphic characters,
 the left and right floor symbols and the broken vertical bar. The left
 and right delimiters always need to be paired with a one-character
 ‘element’ name, e.g. ‘/’ for italics; in case To not only allow nesting
