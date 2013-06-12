@@ -8,7 +8,7 @@ and grammar-driven dependency parsing and statistical language modeling.
 My work has been focused on  
 - structural comparison of several dependency schemes, one of which I
 obtained by automatic conversion from derivation tree of ERG grammar;  
-- evaluation of different parsers' performance using different
+- evaluation of performance of different parsers using several
 dependency formats.
 
 ------------------------------------------------------------------------
