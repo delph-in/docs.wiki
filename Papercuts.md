@@ -20,3 +20,4 @@ experience of using our wonderful software slightly more pleasant.
         -   solution: fiddle with the script file
 -   General
     -   The default treebanking interface is not the most common one.
+        -   solution: give it some time.
