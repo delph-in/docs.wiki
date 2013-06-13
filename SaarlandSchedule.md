@@ -122,6 +122,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 ### Tutorials/Demos
 
 -   Jargon-guide/systems overview for newcomers (at start of first day)
+    (Emily, Stephan)
 -   Full forest treebanking (Woodley)
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn)
