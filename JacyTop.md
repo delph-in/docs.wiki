@@ -120,7 +120,8 @@ of
 Japanese](http://acl.ldc.upenn.edu/coling2002/workshops/data/w02/w02-10.pdf).
 In Proceedings of the 3rd Workshop on Asian Language Resources and
 International Standardization. Coling 2002 Post-Conference Workshop.
-Taipei, Taiwan. (**Canonical Citation**)
+Taipei, Taiwan. (**Canonical Citation**;
+[.bib](http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt))
 
 Oepen, Stephan, Emily M. Bender, Uli Callmeier, Dan Flickinger and
 Melanie Siegel (2002): Parallel Distributed Grammar Engineering for
