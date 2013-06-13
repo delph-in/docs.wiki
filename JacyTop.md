@@ -115,9 +115,11 @@ Application
 Purposes](http://www.melaniesiegel.de/publications/jacy-documentation.pdf).
 Habilitation thesis.
 
-Siegel, Melanie and Emily M. Bender (2002): Efficient Deep Processing of
-Japanese. In Proceedings of the 3rd Workshop on Asian Language Resources
-and International Standardization. Coling 2002 Post-Conference Workshop.
+Siegel, Melanie and Emily M. Bender (2002): [Efficient Deep Processing
+of
+Japanese](http://acl.ldc.upenn.edu/coling2002/workshops/data/w02/w02-10.pdf).
+In Proceedings of the 3rd Workshop on Asian Language Resources and
+International Standardization. Coling 2002 Post-Conference Workshop.
 Taipei, Taiwan. (**Canonical Citation**)
 
 Oepen, Stephan, Emily M. Bender, Uli Callmeier, Dan Flickinger and
