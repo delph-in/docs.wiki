@@ -150,6 +150,30 @@ As of mid-2013, the two extra elements in UDX are
     type; here, the *entity* identifier will be suffixed with a type
     name, separated from the *entity* with an at sign (‘@’).
 
+In UDX, and using current identifiers from the 1212 release of the ERG,
+our running example will look like the following:
+
+      (ROOT_STRICT
+       (415 SB-HD_MC_C 5.11757 0 4
+        (412 HDN_BNP_C 1.10304 0 2
+         (411 AJ-HDN_NORM_C 0.356599 0 2
+          (58 many_a1@aj_-_i-many_le -0.399859 0 1
+           ("many" 54
+            "token [ +FORM \"many\" +FROM \"0\" +TO \"4\" ... ] ]"))
+         (410 ^HDN_OPTCMP_C -0.986635 1 2
+           (409 N_PL_OLR -0.793365 1 2
+            (73 term_n1@n_pp_c-of_le -1.23404 1 2
+             ("terms" 45
+              "token [ +FORM "terms" +FROM \"5\" +TO \"10\" ... ] ]"))))))
+        (414 ^HD-CMP_U_C 2.90046 2 4
+         (97 be_c_are@v_prd_are_le 2.53757 2 3
+          ("are" 47
+           "token [ +FORM "are" +FROM \"11\" +TO \"14\" ... ] ]"))
+         (413 W_PERIOD_PLR -0.394208 3 4
+          (106 generic_adj@aj_-_i-unk_le 0 3 4
+           ("ambiguous." 53
+            "token [ +FORM \"ambiguous.\" +FROM \"15\" +TO \"25\" ... ]"))))))
+
 # Known Bugs
 
 As of early 2009, PET is known to sometimes 'forget' to include the root
