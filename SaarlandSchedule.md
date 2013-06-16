@@ -66,6 +66,9 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Beginning a DELPH-IN grammar for Lushootseed (Joshua)
 
+-   Unsupervised bootstrapping of Thai seamntics using Translations
+    (Glenn).
+
 ### Discussion topics
 
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
