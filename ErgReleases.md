@@ -61,6 +61,8 @@ into summary form (say for comparison to lexical entries defined in
                 for (type . native) in (sort result #'string< :key #'first)
                 do (format t "~a: ~a~%" type native)))
 
+# Re-Generate CTYPE Hierarchy and Abstractions
+
 # Generate Maximum Entropy (and Optionally PCFG) Models
 
 Parse ranking models included with the grammar are trained on the
