@@ -138,17 +138,13 @@ of the native DELPH-IN toolchain.
 As of mid-2013, the two extra elements in UDX are
 
 -   indicating head daughters (according to the head percolation table
-    of the
-
-    original grammar) in all branching syntactic constructions; the
-    *entity* identifier of a head daughter is prefixed with a caret
+    of the original grammar) in all branching syntactic constructions;
+    the *entity* identifier of a head daughter is prefixed with a caret
     symbol (‘^’).
 
 -   annotating preterminal nodes (i.e. lexical entries) with their
-    lexical
-
-    type; here, the *entity* identifier will be suffixed with a type
-    name, separated from the *entity* with an at sign (‘@’).
+    lexical type; here, the *entity* identifier will be suffixed with a
+    type name, separated from the *entity* with an at sign (‘@’).
 
 In UDX, and using current identifiers from the 1212 release of the ERG,
 our running example will look like the following:
