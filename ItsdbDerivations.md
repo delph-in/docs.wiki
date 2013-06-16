@@ -124,6 +124,32 @@ syntax requires all five fields to be instantiated on each (non-top and
 non-leaf) node. By convention, numeric fields (especially the *score*)
 can be underspecified by virtue of a value of '-1'.
 
+# Export Format for Derivation
+
+There is an extended variant of UDF, dubbed UDX, that decorates elements
+of derivations with additional information, specifically redundant
+information that can in principle be obtained from looking up *entity*
+identifiers in the underlying grammar. Inlining such redundant
+information can simplify data exchange, for example when exporting
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles into a textual
+interchange format, for downstream processing with greater independence
+of the native DELPH-IN toolchain.
+
+As of mid-2013, the two extra elements in UDX are
+
+-   indicating head daughters (according to the head percolation table
+    of the
+
+    original grammar) in all branching syntactic constructions; the
+    *entity* identifier of a head daughter is prefixed with a caret
+    symbol (‘^’).
+
+-   annotating preterminal nodes (i.e. lexical entries) with their
+    lexical
+
+    type; here, the *entity* identifier will be suffixed with a type
+    name, separated from the *entity* with an at sign (‘@’).
+
 # Known Bugs
 
 As of early 2009, PET is known to sometimes 'forget' to include the root
