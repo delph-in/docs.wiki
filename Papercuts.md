@@ -21,3 +21,16 @@ experience of using our wonderful software slightly more pleasant.
 -   General
     -   The default treebanking interface is not the most common one.
         -   solution: give it some time.
+    -   I find the the open grammar dialogue box thing from the LKB far
+        too painful. (Ned)
+        -   My workarounds for this have been creating .1GRAMMAR etc
+            symlinks in my home directory so they will be at the top of
+            the open file dialogue. More recently it occurred to me that
+            I could just add individual emacs key bindings to load each
+            grammar I use regularly.
+        -   You can use C-g to get a template to do this in emacs
+        -   (rsa) will load some grammars
+        -   a little snippet for loading a grammar (and setting home,
+            skeletons and languages)
+            -   [JacyInstallation\#Calling\_Jacy\_from\_Emacs](/JacyInstallation#Calling_Jacy_from_Emacs)
+        -   Trollet avoids this
