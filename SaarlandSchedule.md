@@ -39,8 +39,6 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   The parse tree / constituent tree distinction in a computational
     grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa)
 
--   Declarative Semantic Transfer (Glenn)
-
 -   Mapping MRS representations to Discourse Representation Structures
     (DRS) (Prescott)
 
@@ -66,7 +64,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Beginning a DELPH-IN grammar for Lushootseed (Joshua)
 
--   Unsupervised bootstrapping of Thai seamntics using Translations
+-   Unsupervised bootstrapping of Thai semantics using translations
     (Glenn).
 
 ### Discussion topics
