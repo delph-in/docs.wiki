@@ -65,7 +65,11 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Beginning a DELPH-IN grammar for Lushootseed (Joshua)
 
 -   Bootstrapping a Thai parse selection model from translation pairs
-    via SVD-mapped semantics (Glenn).
+    via SVD-mapped semantics (Glenn)
+
+-   UiO site update (Stephan)
+
+-   Uebertagging (Stephan, Bec) \[tentative\]
 
 ### Discussion topics
 
