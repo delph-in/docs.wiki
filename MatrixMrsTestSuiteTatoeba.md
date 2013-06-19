@@ -14,7 +14,9 @@ through crowdsourcing.
 | 351 | The dog is barking.    | <http://tatoeba.org/eng/sentences/show/2482132> |
 | 421 | The dog couldn't bark. | <http://tatoeba.org/eng/sentences/show/2489590> |
 
-# Issues that came up when putting MRS test suite sentences into Tatoeba.
+## Issues
+
+Issues that came up when putting MRS test suite sentences into Tatoeba.
 
 1.  **@possible copyright violation**: How are MRS test suites licensed?
 
