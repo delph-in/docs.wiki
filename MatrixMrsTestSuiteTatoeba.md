@@ -34,5 +34,5 @@ of the MRS sentences)
     Sentences from the test suite should validate the grammars'
     correctness, so it's understandable that some sentences are not very
     useful to Tatoeba's user on the surface. Is there a page where it
-    says which phenomenon/phenomena each sentence captures? Are these
-    phenomena language dependent?
+    says which phenomenon/phenomena each sentence captures? How language
+    dependent are the phenomena captures in the sentences?
