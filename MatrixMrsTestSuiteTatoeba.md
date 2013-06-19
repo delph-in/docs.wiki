@@ -12,7 +12,9 @@ through crowdsourcing.
 | 21  | Abram barked.          | <http://tatoeba.org/eng/sentences/show/2481838> |
 | 31  | The window opened.     | <http://tatoeba.org/eng/sentences/show/2481909> |
 | 351 | The dog is barking.    | <http://tatoeba.org/eng/sentences/show/2482132> |
+| 391 | The dog will bark.     | <http://tatoeba.org/eng/sentences/show/2509579> |
 | 421 | The dog couldn't bark. | <http://tatoeba.org/eng/sentences/show/2489590> |
+| 431 | The old dog barked.    | <http://tatoeba.org/eng/sentences/show/2509601> |
 
 ## Issues
 
