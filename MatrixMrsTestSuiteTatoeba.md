@@ -5,16 +5,18 @@ corpus. The primary purposes of this experiment are to (a) verify the
 naturalness of the sentences and (b) bootstrap a crosslingual MRS corpus
 through crowdsourcing.
 
-|     |                        |                                                 |
-|-----|------------------------|-------------------------------------------------|
-| no. | English                | Tatoeba url                                     |
-| 11  | It rained.             | <http://tatoeba.org/eng/sentences/show/2481815> |
-| 21  | Abram barked.          | <http://tatoeba.org/eng/sentences/show/2481838> |
-| 31  | The window opened.     | <http://tatoeba.org/eng/sentences/show/2481909> |
-| 351 | The dog is barking.    | <http://tatoeba.org/eng/sentences/show/2482132> |
-| 391 | The dog will bark.     | <http://tatoeba.org/eng/sentences/show/2509579> |
-| 421 | The dog couldn't bark. | <http://tatoeba.org/eng/sentences/show/2489590> |
-| 431 | The old dog barked.    | <http://tatoeba.org/eng/sentences/show/2509601> |
+|     |                           |                                                 |
+|-----|---------------------------|-------------------------------------------------|
+| no. | English                   | Tatoeba url                                     |
+| 11  | It rained.                | <http://tatoeba.org/eng/sentences/show/2481815> |
+| 21  | Abram barked.             | <http://tatoeba.org/eng/sentences/show/2481838> |
+| 31  | The window opened.        | <http://tatoeba.org/eng/sentences/show/2481909> |
+| 251 | The dog has been barking. | <http://tatoeba.org/eng/sentences/show/2509670> |
+| 351 | The dog is barking.       | <http://tatoeba.org/eng/sentences/show/2482132> |
+| 371 | Did the dog bark?         | <http://tatoeba.org/eng/sentences/show/2509656> |
+| 391 | The dog will bark.        | <http://tatoeba.org/eng/sentences/show/2509579> |
+| 421 | The dog couldn't bark.    | <http://tatoeba.org/eng/sentences/show/2489590> |
+| 431 | The old dog barked.       | <http://tatoeba.org/eng/sentences/show/2509601> |
 
 ## Issues
 
