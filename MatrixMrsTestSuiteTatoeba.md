@@ -16,7 +16,9 @@ through crowdsourcing.
 
 ## Issues
 
-Issues that came up when putting MRS test suite sentences into Tatoeba.
+Issues that came up when putting MRS test suite sentences into Tatoeba
+(the bolded sentences/phrases are comments from Tatoeba's user on some
+of the MRS sentences)
 
 1.  **@possible copyright violation**: How are MRS test suites licensed?
 
