@@ -67,9 +67,9 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Bootstrapping a Thai parse selection model from translation pairs
     via SVD-mapped semantics (Glenn)
 
--   UiO site update (Stephan)
+-   UiO site updates (Stephan)
 
--   Uebertagging (Stephan, Bec) \[tentative\]
+-   Uebertagging (Bec) \[tentative\]
 
 ### Discussion topics
 
