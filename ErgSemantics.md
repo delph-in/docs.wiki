@@ -5,7 +5,7 @@ In an informal, grass-roots development (with partial support from the
 ‘encyclopedia’ of semantic analyses developed in the ERG, i.e. what one
 might call documentation of the downstream interface.
 
-This pages and its descendants, for the time being at least, represent
+This page and its descendants, for the time being at least, represent
 work in progress.
 
 # Fundamentals
