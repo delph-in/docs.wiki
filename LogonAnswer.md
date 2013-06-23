@@ -50,6 +50,13 @@ tsdb()\]](http://www.delph-in.net/itsdb) treebanking tools (i.e.
 tree-based annotation, using syntactic or semantic discriminants) cannot
 be used on these profiles.
 
+The exact interpretation of the ‘--best’ and ‘--limit’ parameters
+remains to be defined for forest-based parsing-generating (unlike in the
+classic setups, a ‘--limit’ of 0 should probably mean recording no
+derivations, rather than an unlimited number of them; arguably, this
+interpretation should also be applied retroactively to n-best
+parsing-generating).
+
 Resource limit specifications through command-line options to the LOGON
 parse or generate scripts (i.e. --time, --memory, and --edges) are not
 communicated to the ACE parser-generator.
