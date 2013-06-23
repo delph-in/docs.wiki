@@ -1,0 +1,44 @@
+# Background
+
+This page provides (emerging) information on support in the LOGON tree
+for the [Answer Constraint
+Engine](http://sweaglesw.org/linguistics/ace/) (ACE). As of mid-2013,
+ACE binaries for parsing-generating and treebanking are included with
+the LOGON tree, albeit (currently) only for 64-bit environments. These
+binaries are maintained by the ACE developer,
+[WoodleyPackard](/WoodleyPackard).
+
+# Parsing
+
+      $LOGONROOT/parse --binary --terg+tnt/ace --protocol 2 --best 1 --limit 0 --count 8 cb
+
+# Full-Forest Treebanking
+
+In the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium, select
+‘*Trees\|Switches\|External Treebanking Tool*’. While this toggle is in
+effect, the ‘*Trees\|Annotate*’ and ‘*Trees\|update*’ commands will
+invoke the external ACE Full-Forest Treebanker. To give an illusion of
+tight integration, the following [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) parameters will have an effect
+on the external treebanking tool: (a) selection of a ‘working set’ of
+items, through a condition on profile entries (e.g. as determined
+through ‘*Options\|TSQL Condition*’ or ‘*Options\|New Condition*’); (b)
+the selection of a ‘gold’ profile (by clicking the middle mouse button
+in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium), as the
+source for update information; and (c) the toggle for batch vs.
+interactive updates (‘*Trees\|Switches\|Automatic Update*’).
+
+Furthermore, the invokation of the ACE treebanker application can be
+customized through ‘*Trees\|Variables\|Treebanking Tool*’ or setting the
+[\[incr tsdb()\]](http://www.delph-in.net/itsdb) variable
+\*redwoods-treebanker-application\* in the per-user ‘.tsdbrc’. The
+default value, for the time being, is \`answer --annotate --terg’.
+
+# Known Issues
+
+Edge identifiers in full ACE derivations (as reported to [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb)) are not unique in the context
+of one input to the parser-generator; this means that ‘classic’ [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) treebanking tools (i.e.
+tree-based annotation, using syntactic or semantic discriminants) cannot
+be used on these profiles.
