@@ -14,7 +14,8 @@ binaries are maintained by the ACE developer,
 
 # Full-Forest Treebanking
 
-In the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium, select
+To invoke full-forest treebanking, in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium, select
 ‘*Trees\|Switches\|External Treebanking Tool*’. While this toggle is in
 effect, the ‘*Trees\|Annotate*’ and ‘*Trees\|Update*’ commands will
 invoke the external ACE Full-Forest Treebanker. To give an illusion of
@@ -33,6 +34,12 @@ customized through ‘*Trees\|Variables\|Treebanking Tool*’ or setting the
 [\[incr tsdb()\]](http://www.delph-in.net/itsdb) variable
 \*redwoods-treebanker-application\* in the per-user ‘.tsdbrc’. The
 default value, for the time being, is \`answer --annotate --terg’.
+
+In principle, it should work to follow the ‘common’ release procedure
+for treebank creation, i.e. first call for an automatic update
+immediately following the parsing, but adding the option
+‘--update/external’ to the ‘parse’ command line. This functionality
+remains to be validated, though.
 
 # Known Issues
 
