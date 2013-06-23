@@ -16,7 +16,7 @@ binaries are maintained by the ACE developer,
 
 In the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium, select
 ‘*Trees\|Switches\|External Treebanking Tool*’. While this toggle is in
-effect, the ‘*Trees\|Annotate*’ and ‘*Trees\|update*’ commands will
+effect, the ‘*Trees\|Annotate*’ and ‘*Trees\|Update*’ commands will
 invoke the external ACE Full-Forest Treebanker. To give an illusion of
 tight integration, the following [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) parameters will have an effect
@@ -42,3 +42,7 @@ of one input to the parser-generator; this means that ‘classic’ [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) treebanking tools (i.e.
 tree-based annotation, using syntactic or semantic discriminants) cannot
 be used on these profiles.
+
+Resource limit specifications through command-line options to the LOGON
+parse or generate scripts (i.e. --time, --memory, and --edges) are not
+communicated to the ACE parser-generator.
