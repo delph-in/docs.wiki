@@ -33,7 +33,7 @@ Furthermore, the invokation of the ACE treebanker application can be
 customized through ‘*Trees\|Variables\|Treebanking Tool*’ or setting the
 [\[incr tsdb()\]](http://www.delph-in.net/itsdb) variable
 \*redwoods-treebanker-application\* in the per-user ‘.tsdbrc’. The
-default value, for the time being, is \`answer --annotate --terg’.
+default value, for the time being, is "answer --annotate --terg".
 
 In principle, it should work to follow the ‘common’ release procedure
 for treebank creation, i.e. first call for an automatic update
