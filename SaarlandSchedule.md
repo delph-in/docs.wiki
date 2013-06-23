@@ -64,8 +64,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Beginning a DELPH-IN grammar for Lushootseed (Joshua)
 
--   Bootstrapping a Thai parse selection model from translation pairs
-    via SVD-mapped semantics (Glenn)
+-   Bootstrapping a Thai parse selection model via ERG translation
+    pairing and SVD-mapped semantics (Glenn)
 
 -   UiO site updates (Stephan)
 
