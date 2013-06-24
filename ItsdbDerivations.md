@@ -95,11 +95,13 @@ information, in the format
 
 -   ( *id* *entity* *score* *start* *end* *daughter*<sup>+</sup> )
 
-The *id* is an integer uniquely identifying the corresponding chart edge
-(or corresponding objects, in non-chart universes); when analyzing an
-ambiguous input, where a sub-structure may be shared across distinct
-analyses, it is expected that such shared nodes will have the same *id*
-across derivations (but only relative to one input, of course).
+The *id* is an integer uniquely identifying the corresponding edge (i.e.
+tree node or other corresponding object, in non-chart universes), When
+analyzing an ambiguous input, where a sub-structure may be shared across
+distinct analyses, it is expected that such shared nodes (and only such
+nodes, i.e. sub-trees occuring in multiple complete analyses) will have
+the same *id* across derivations. This uniqueness assumption is only
+made relative to one input, of course.
 
 The *entity* field is the most important part of the information
 recorded in the derivation, naming the grammar entity that gave rise to
