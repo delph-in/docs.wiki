@@ -10,7 +10,7 @@ heart of the town. We have blocked 30 standard-double rooms (for single
 guest use) for 74 EUR (tax included) per room per night, including free
 wifi and buffet breakfast. Please make your booking with the hotel
 (email to <reservierung@angels-dashotel.de> mentioning "DELPH-IN/DFKI")
-before June 19th.
+before 5th July.
 
 Please register for the 2013 DELPH-IN Summit on the
 [SaarlandParticipants](SaarlandParticipants) page.
