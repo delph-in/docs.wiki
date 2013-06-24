@@ -91,7 +91,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMott](DavidMott)
+-   [DavidMott](DavidMott) (29 Jul - 2 Aug)
 
 -   [EricNichols](/EricNichols)
 
