@@ -3,9 +3,9 @@
 This page provides (emerging) information on support in the LOGON tree
 for the [Answer Constraint
 Engine](http://sweaglesw.org/linguistics/ace/) (ACE). As of mid-2013,
-ACE binaries for parsing-generating and treebanking are included with
-the LOGON tree, albeit (currently) only for 64-bit environments. These
-binaries are maintained by the ACE developer,
+binaries for parsing-generating and treebanking with ACE are included
+with the LOGON tree, albeit (currently) only for 64-bit environments.
+These binaries are maintained by the ACE developer,
 [WoodleyPackard](/WoodleyPackard).
 
 # Parsing
