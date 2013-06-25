@@ -14,6 +14,9 @@ automated wellformedness tests on the MRSs, for example:
 
 # Optimize the Set of Quick-Check Paths
 
+     cheap -limit=100000 -repp -cm -packing \
+       -qc-unif=0 -compute-qc-unif=pet/qc.tdl -packing english.grm < lkb/checkpaths.items 
+
 # Re-Generate the Core SEM-I
 
 The bulk of the semantic interface (SEM-I) is auto-generated from the
