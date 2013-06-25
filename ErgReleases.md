@@ -12,6 +12,8 @@ automated wellformedness tests on the MRSs, for example:
       $LOGONROOT/redwoods --terg --default \
         --filter syntax,lnk,fragmentation erg/trunk/mrs/12-02-06/pet.1
 
+# Optimize the Set of Quick-Check Paths
+
 # Re-Generate the Core SEM-I
 
 The bulk of the semantic interface (SEM-I) is auto-generated from the
