@@ -94,3 +94,10 @@ successful. [\[incr tsdb()\]](http://www.delph-in.net/itsdb) provides
 the flag ‘*Trees\|Switches\|Update Flag Failures*’ (on by default, but
 currently not communicated to the external treebanking tool) to make it
 easy to select the sub-set of remaining items that require annotation.
+
+The &lt;Control-G&gt; or &lt;Control-C&gt; key bindings in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium are not yet enabled
+during external treebanking. Hence, it is vital to exit from the
+external treebanking tool (or otherwise make it terminate, e.g. through
+a shell command like ‘killall fftb’) to regain control in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium.
