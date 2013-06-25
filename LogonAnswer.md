@@ -87,3 +87,10 @@ field in the various relations used to record annotations).
 The treebanking tool currently does not provide what in the ‘classic’
 setup is called an interactive update, i.e. annotation seeded from
 recorded decisions in a ‘gold’ profile.
+
+During automated updates, the treebanking tool will not explicitly flag
+items that remain unannotated, i.e. for which the update was not
+successful. [\[incr tsdb()\]](http://www.delph-in.net/itsdb) provides
+the flag ‘*Trees\|Switches\|Update Flag Failures*’ (on by default, but
+currently not communicated to the external treebanking tool) to make it
+easy to select the sub-set of remaining items that require annotation.
