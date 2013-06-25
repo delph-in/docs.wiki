@@ -29,7 +29,7 @@ in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium), as the
 source for update information; and (c) the toggle for batch vs.
 interactive updates (‘*Trees\|Switches\|Automatic Update*’).
 
-Furthermore, the invokation of the ACE treebanker application can be
+Furthermore, the invokation of the Answer treebanker application can be
 customized through ‘*Trees\|Variables\|Treebanking Tool*’ or setting the
 [\[incr tsdb()\]](http://www.delph-in.net/itsdb) variable
 \*redwoods-treebanker-application\* in the per-user ‘.tsdbrc’. The
@@ -49,6 +49,13 @@ of one input to the parser-generator; this means that ‘classic’ [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) treebanking tools (i.e.
 tree-based annotation, using syntactic or semantic discriminants) cannot
 be used on these profiles.
+
+Derivations deposited in [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) profiles upon successful forest
+disambiguation fail to preserve the token identifiers (from the entries
+of the original forest), which may not matter to many downstream
+applications but would be a missing link in the conversion of ERG
+derivations to PTB-style tokenization.
 
 The exact interpretation of the ‘--best’ and ‘--limit’ parameters
 remains to be defined for forest-based parsing-generating (unlike in the
