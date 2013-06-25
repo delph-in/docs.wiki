@@ -57,6 +57,13 @@ of the original forest), which may not matter to many downstream
 applications but would be a missing link in the conversion of ERG
 derivations to PTB-style tokenization.
 
+The ACE parser-generator does not (yet) report the token lattices
+(before and after token mapping, i.e. the tsdb(1) fields ‘p-input’ and
+‘p-tokens’) to [\[incr tsdb()\]](http://www.delph-in.net/itsdb); both in
+exporting and post-processing results as well as in regression testing
+(or cross-platform comparison), precise token information is often
+desirable.
+
 The exact interpretation of the ‘--best’ and ‘--limit’ parameters
 remains to be defined for forest-based parsing-generating (unlike in the
 classic setups, a ‘--limit’ of 0 should probably mean recording no
