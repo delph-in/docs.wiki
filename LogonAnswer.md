@@ -50,13 +50,6 @@ tsdb()\]](http://www.delph-in.net/itsdb) treebanking tools (i.e.
 tree-based annotation, using syntactic or semantic discriminants) cannot
 be used on these profiles.
 
-Derivations deposited in [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) profiles upon successful forest
-disambiguation fail to preserve the token identifiers (from the entries
-of the original forest), which may not matter to many downstream
-applications but would be a missing link in the conversion of ERG
-derivations to PTB-style tokenization.
-
 The ACE parser-generator does not (yet) report the token lattices
 (before and after token mapping, i.e. the tsdb(1) fields ‘p-input’ and
 ‘p-tokens’) to [\[incr tsdb()\]](http://www.delph-in.net/itsdb); both in
@@ -74,3 +67,23 @@ parsing-generating).
 Resource limit specifications through command-line options to the LOGON
 parse or generate scripts (i.e. --time, --memory, and --edges) are not
 communicated to the ACE parser-generator.
+
+Derivations deposited in [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) profiles upon successful forest
+disambiguation fail to preserve the token identifiers (from the entries
+of the original forest), which may not matter to many downstream
+applications but would be a missing link in the conversion of ERG
+derivations to PTB-style tokenization.
+
+When invoked from [\[incr tsdb()\]](http://www.delph-in.net/itsdb) on a
+sub-set of items in a profile, the external treebanking tool may at
+times revert to operating on the full, unrestricted set of items.
+
+Use of the Answer treebanking tool for updates from an existing ‘gold’
+profile presupposes prior normalization of the ‘gold’ profile, i.e. the
+treebanker will not honor in-profile versioning (through the ‘t-version’
+field in the various relations used to record annotations).
+
+The treebanking tool currently does not provide what in the ‘classic’
+setup is called an interactive update, i.e. annotation seeded from
+recorded decisions in a ‘gold’ profile.
