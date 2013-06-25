@@ -29,7 +29,7 @@ in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium), as the
 source for update information; and (c) the toggle for batch vs.
 interactive updates (‘*Trees\|Switches\|Automatic Update*’).
 
-Furthermore, the invokation of the Answer treebanker application can be
+Furthermore, the invocation of the Answer treebanker application can be
 customized through ‘*Trees\|Variables\|Treebanking Tool*’ or setting the
 [\[incr tsdb()\]](http://www.delph-in.net/itsdb) variable
 \*redwoods-treebanker-application\* in the per-user ‘.tsdbrc’. The
