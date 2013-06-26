@@ -2,13 +2,13 @@
 
 ## What is a type addendum statement, and when should I use one?
 
-Type addendum statements are a recent extension to tdl syntax (as of
-5/2005, LKB only, not yet interpreted by PET). Type addendum statements
-allow you add information to a previously defined type. Prior to the
-development of the Matrix, there wasn't really a need for this kind of
-functionality: if you wanted to add to a type, you could just edit its
-defintion. However, we strongly discourage editing the matrix files
-(particularly matrix.tdl) when building a grammar from the Matrix.
+Type addendum statements are a recent extension to tdl syntax. Type
+addendum statements allow you add information to a previously defined
+type. Prior to the development of the Matrix, there wasn't really a need
+for this kind of functionality: if you wanted to add to a type, you
+could just edit its defintion. However, we strongly discourage editing
+the matrix files (particularly matrix.tdl) when building a grammar from
+the Matrix.
 
 You may find that you would like to add a feature to an existing type
 (notably the values of HEAD), or add a constraint to an existing type.
