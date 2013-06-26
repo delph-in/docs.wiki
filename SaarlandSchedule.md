@@ -12,8 +12,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Site update UW (Emily)
 
--   ERG Semantic Documentation: Progress report & outlook (Emily,
-    Stephan)
+-   ERG Semantic Documentation: Progress report & outlook (Emily, oe)
 
 -   Recap of UW seminar on MRS and other semantic representations
     (Emily)
@@ -67,7 +66,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Bootstrapping a Thai parse selection model via ERG translation
     pairing and SVD-mapped semantics (Glenn)
 
--   UiO site updates (Stephan)
+-   UiO site updates (oe)
 
 -   Uebertagging (Bec) \[tentative\]
 
@@ -109,6 +108,8 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
 -   creation and coordination of valency frames (Lars)
 -   ICONS in ERG and Jacy (Sanghoun)
+-   Performance tuning (e.g. rule instantiation order and determination
+    of quick-check paths) (oe)
 
 ### Other ideas
 
