@@ -14,6 +14,11 @@ These binaries are maintained by the ACE developer,
 
 # Full-Forest Treebanking
 
+The answer wrapper script in the LOGON tree currently does not support
+the full range of standard command-line options to activate grammars
+(that come with the LOGON distribution), but only ‘--erg’ and ‘--terg’,
+for the release and trunk versions of the ERG, respectively.
+
 To invoke full-forest treebanking, in the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) podium, select
 ‘*Trees\|Switches\|External Treebanking Tool*’. While this toggle is in
