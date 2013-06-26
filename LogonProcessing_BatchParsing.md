@@ -7,14 +7,14 @@ database.
 
 In the standard LOGON set-up, the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) cpu definition that
-instantiates the Norwegian parsing client (using NorGram) is termed
-:norgram. Thus, the Lisp command
+instantiates the standard ERG parsing client (including unknown word
+handling) is termed :erg+tnt. Thus, the Lisp command
 
-      (tsdb:tsdb :cpu :norgram :task :parse :file t)
+      (tsdb:tsdb :cpu :erg+tnt :task :parse :file t)
 
-will create a new process that runs the analysis grammar (i.e. the XLE
-running inside the LOGON Common-Lisp wrapper and spawning a tokenizer
-and morphological analysis server autonomously).
+will create a new process that runs the parser (i.e. PET loaded with the
+ERG, and calling out to the TnT PoS tagger to aid unknown word
+handling).
 
 Once loaded, the client will register itself with the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) server, e.g.
@@ -47,35 +47,30 @@ tsdb()\]](http://www.delph-in.net/itsdb) batch parsing is by means of
 the LOGON parse script. The script resides in the top-level LOGON
 directory $LOGONROOT and is invoked from a command shell, e.g.
 
-      $LOGONROOT/parse --norgram mrs
+      $LOGONROOT/parse --erg+tnt mrs
 
-The fan-out parse script requires a functional LOGON installation
-(please see the [LogonInstallation](LogonInstallation) page, for
-background information) and will first load up the [\[incr
+The batch parse script requires a functional LOGON installation (please
+see the [LogonInstallation](LogonInstallation) page, for background
+information) and will first load up the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) environment and then configure
 one or more parsing clients. As a result of running the parse script, a
 new [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile will be
 stored in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profile
 repository, and a log file will be generated in the user home directory.
 For the example command above, the profile will be called
-norgram/mrs/05-11-16/xle (assuming the current date was November 16,
-2005), with its corresponding log file mrs.parse.05-11-16.log.
+erg/mrs/05-11-16/xle (assuming the current date was November 16, 2005),
+with its corresponding log file mrs.parse.05-11-16.log.
 
-Note that parsing Norwegian (using the NorGram LFG grammar) is only
-possible with proprietary add-ons installed (see the
-[LogonExtras](LogonExtras) page for details). Using the *core* LOGON
-tree (without the XLE and a full Allegro Common Lisp), it is necessary
-to request the LOGON system to use its pre-compiled run-time binaries
-(by virtue of the --binary command line option), and to request another
-analysis client, for example --erg, --gg, --jacy, or --srg (or variants
-of these, see below). By default, the LOGON tree sets the [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) skeleton directory to English
-(as of sometime in 2010; earlier, the default used to be Norwegian). The
-*Options \| Skeleton Root* menu command in the [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) podium can be used to change
-the set of available skeletons interactively. The batch parse script, on
-the other hand, will select the appropriate language based on the choice
-of analysis grammar used.
+Using the *core* LOGON tree (without a full Allegro Common Lisp), it is
+necessary to request the LOGON system to use its pre-compiled run-time
+binaries (by virtue of the --binary command line option). By default,
+the LOGON tree sets the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+skeleton directory to English (as of sometime in 2010; earlier, the
+default used to be Norwegian). The ‘*Options\|Skeleton Root*’ menu
+command in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium
+can be used to change the set of available skeletons interactively. The
+batch parse script, on the other hand, will select the appropriate
+language based on the choice of analysis grammar used.
 
 To parse a file in textual input format using the German Grammar, for
 example, the following command could be used:
@@ -272,12 +267,12 @@ probably would warrant closer inspection.
 Note that the PVM daemon (that is created for each run of the parse
 script, unless there is an existing daemon running in the background)
 preserves its calling envionment, in this case the $LOGONCHEAP variable.
-Thus, to avoid confusion down the road, it is vital to either force
-shutdown the PVM daemon after completion of the above command (using,
-for example, the make reset target in $LOGONROOT), or simply to remember
-to include the --reset option in the first invocation of the parse
-script following the use of the $LOGONCHEAP variable (which will then
-shutdown the PVM daemon from the previous run).
+Thus, to avoid confusion down the road, it is vital to either
+force-shutdown the PVM daemon after completion of the above command
+(using, for example, the make reset target in $LOGONROOT), or simply to
+remember to include the --reset option in the first invocation of the
+parse script following the use of the $LOGONCHEAP variable (which will
+then shutdown the PVM daemon from the previous run).
 
 The in-depth comparison of parsing results (using the *pedges* and
 *readings* fields, in the above example) will print out one line per
