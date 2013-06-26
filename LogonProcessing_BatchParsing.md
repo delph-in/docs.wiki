@@ -114,6 +114,11 @@ incorrect option names).
 -   --best *n* enables n-best parsing (e.g. selective unpacking, in
     clients that support it), with a maximum of *n* results;
 
+-   --limit *n* imposes an upper bound on the number of analyses
+    recorded; in n-best mode (i.e. in combination with --best), a value
+    of 0 will suppress result recording; in exhaustive mode, however, a
+    limit of 0 is interpreted as recording of all available analyses.
+
 -   --gold *string* sets the name of the 'gold' profile (relevant to
     post-parsing operations like --update or --compare, see below for
     details) to *string*;
