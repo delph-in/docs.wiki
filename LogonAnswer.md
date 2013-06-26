@@ -98,6 +98,7 @@ easy to select the sub-set of remaining items that require annotation.
 The &lt;Control-G&gt; or &lt;Control-C&gt; key bindings in the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) podium are not yet enabled
 during external treebanking. Hence, it is vital to exit from the
-external treebanking tool by clicking on Exit (or otherwise make it
-terminate, e.g. through a shell command like ‘killall fftb’) to regain
-control in the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) podium.
+external treebanking tool by clicking on *Exit* in its browser window
+(or otherwise making it terminate, e.g. through a shell command like
+‘killall fftb’) to regain control in the [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) podium.
