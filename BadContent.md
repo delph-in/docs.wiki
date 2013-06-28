@@ -878,6 +878,7 @@
     dela88.com
     delay-dva.com
     deli.net.cn
+    dengarten\.com
     dentalinsurancehealth.com
     department-storez.com
     desiraesworld.com
