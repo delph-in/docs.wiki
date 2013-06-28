@@ -5,8 +5,7 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Current Cambridge MPhil work (Ann)
 
--   Distributional semantics for PP attachment ambiguity (Guy Emerson,
-    if attending)
+-   Distributional semantics for PP attachment ambiguity (Guy Emerson)
 
 -   BURGER update (Petya)
 
