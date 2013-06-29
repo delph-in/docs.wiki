@@ -8,13 +8,22 @@ labels. \[Things you might find in any logical representation language;
 our version of them.\]
 
 -   Types of Semantic Variables
+
 -   Intrinsic Arguments
+
+-   Parameterized Relations (e.g. CARG on proper nouns)
+
 -   Non-Scopal Arguments
+
 -   Scopal Arguments
+
 -   Quantification
+
 -   Modification of Quantifiers (‘nearly all’, ‘almost but not quite
     every’)
+
 -   Logical Conjunction (e.g. Intersective Modifiers, some argument?)
+
 -   Scopal Operators
 
 # High-Level Phenomena
