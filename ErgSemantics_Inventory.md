@@ -102,7 +102,7 @@ with identical (or very similar) synopses.
 
 -   Vocatives: ‘addressee’
 
-## Approximation of Phenomenon Inventory from Lexical Types
+# Approximation of Phenomenon Inventory from Lexical Types
 
 -   Cardinal Adjectives and Number Names:
 -   (Closed) Clausal Complements:
@@ -120,6 +120,15 @@ with identical (or very similar) synopses.
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 -   Proper Names:
 -   WH Words:
+
+# Other Semantic Phenomena
+
+Besides phenomena that can be identified by looking for ‘interesting’
+constructions or lexical rules, the following is an emerging list of
+additional high-level semantic phenomena
+
+-   Relative Clauses
+-   Semantically Vacuous Lexemes (i.e. In-Semantics)
 
 # Quasi-Semantic Phenomena
 
