@@ -35,7 +35,7 @@ with identical (or very similar) synopses.
 
 -   Apposition: ‘appos’, ‘appos’ ‘udef\_q’
 
--   Compounding: ‘compound’, ‘compound\_name’, variants with one or two
+-   Compounding: ‘compound’, ‘compound\_name’, variants with zero or one
     extra ‘udef\_q’, including titles and N-ed (J-N\_CRD-T\_C cuts
     across compounding and coordination)
 
