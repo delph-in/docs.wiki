@@ -4,7 +4,7 @@ CNRS, Laboratoire de linguistique formelle (UMR 7110), Paris-Diderot
 
 5 rue Thomas Mann, Case 7031, 75205 Paris Cedex 13
 
-salle 545, bâtiment Olympe de Gouge, rue Albert Einstein, 75013 Paris
+salle 545, bâtiment Olympe de Gouges, rue Albert Einstein, 75013 Paris
 
 Email: &lt;crysmann AT SPAMFREE linguist DOT jussieu DOT fr&gt;
 
