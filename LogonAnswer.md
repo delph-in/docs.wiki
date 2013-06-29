@@ -80,10 +80,6 @@ of the original forest), which may not matter to many downstream
 applications but would be a missing link in the conversion of ERG
 derivations to PTB-style tokenization.
 
-When invoked from [\[incr tsdb()\]](http://www.delph-in.net/itsdb) on a
-sub-set of items in a profile, the external treebanking tool may at
-times revert to operating on the full, unrestricted set of items.
-
 Use of the Answer treebanking tool for updates from an existing ‘gold’
 profile presupposes prior normalization of the ‘gold’ profile, i.e. the
 treebanker will not honor in-profile versioning (through the ‘t-version’
