@@ -34,7 +34,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [JoshuaCrowgey](JoshuaCrowgey) (July 29 to Aug 2)
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   [BertholdCrysmann](BertholdCrysmann) (3 days between July 29 and Aug
+    2, commuting from SB)
 
 -   [RebeccaDridan](RebeccaDridan) (July 29 to Aug 2)
 
