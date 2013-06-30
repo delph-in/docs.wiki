@@ -22,7 +22,7 @@ our version of them.\]
 -   Modification of Quantifiers (‘nearly all’, ‘almost but not quite
     every’)
 
--   Logical Conjunction (e.g. Intersective Modifiers, some argument?)
+-   Logical Conjunction (e.g. Intersective Modifiers, some arguments?)
 
 -   Scopal Operators
 
