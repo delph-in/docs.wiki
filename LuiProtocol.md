@@ -8,7 +8,7 @@ connect LUI to other processing engines.
 In the following, we take a LUI-centric perspective, i.e. *incoming*
 means commands sent to LUI.
 
-# Atomic Data Types
+# Basic Data Types
 
 -   *integer*
 
@@ -24,7 +24,7 @@ means commands sent to LUI.
 
     -   \[ zero or more space-delimited items of homogeneous type \]
 
-# Compound Data Types
+# Structured Data Types
 
 These each look like \#D\[.....\], where the letter D in this case
 indicates a *dag* structure, and the contents between the brackets
