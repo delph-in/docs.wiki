@@ -10,6 +10,8 @@
 -   Research Interests:
     -   Thai natural language processing;
 
+    -   Semantic transfer machine translation;
+
     -   [Typed Feature
         Structure](http://www.glennslayden.com/pubs/slayden-2012-array-TFS.pdf)
         parsing and generation systems.
