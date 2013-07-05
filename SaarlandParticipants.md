@@ -88,7 +88,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (29 Jul - 1 Aug)
 
 -   [YusukeMiyao](/YusukeMiyao)
 
