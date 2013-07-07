@@ -1,6 +1,50 @@
 For now just a collection of proposed talks/discussion
 topics/tutorials/etc, but eventually the home of the actual schedule.
 
+### Skeleton Schedule (tentative)
+
+|                       |                             |
+|:---------------------:|:---------------------------:|
+|  **Monday 29 July**   |                             |
+|        9-9:30         | Opening Tutorial (Emily,oe) |
+|      9:30-10:30       |     *Plenary Session 1*     |
+|       10:30-11        |       *Coffee break*        |
+|       11-12:30        |     *Plenary Session 2*     |
+|      12:30-13:30      |      *Lunch* (on site)      |
+|      13:00-15:00      |     *Plenary Session 3*     |
+|      15:00-15:30      |       *Coffee break*        |
+|      15:30-17:30      |     *Plenary Session 4*     |
+|  **Tuesday 30 July**  |                             |
+|        9-10:30        |     *Plenary Session 5*     |
+|       10:30-11        |       *Coffee break*        |
+|       11-12:30        |     *Plenary Session 6*     |
+|      12:30-13:30      |      *Lunch* (on site)      |
+|      13:00-15:00      |     *Plenary Session 7*     |
+|      15:00-15:30      |       *Coffee break*        |
+|      15:30-17:30      |     *Plenary Session 8*     |
+| **Wednesday 31 July** |                             |
+|        9-10:30        |     *Plenary Session 9*     |
+|       10:30-11        |       *Coffee break*        |
+|       11-13:00        |    *Plenary Session 10*     |
+|      13:00-14:00      |      *Lunch* (on site)      |
+|        14:00-         |   *Excursion and banquet*   |
+| **Thursday 1 August** |                             |
+|        9-10:30        |       *SIG Session 1*       |
+|       10:30-11        |       *Coffee break*        |
+|       11-12:30        |       *SIG Session 2*       |
+|      12:30-13:30      |      *Lunch* (on site)      |
+|      13:00-15:00      |       *SIG Session 3*       |
+|      15:00-15:30      |       *Coffee break*        |
+|      15:30-17:30      |       *SIG Session 4*       |
+|  **Friday 2 August**  |                             |
+|        9-10:30        |       *SIG Session 5*       |
+|       10:30-11        |       *Coffee break*        |
+|       11-12:30        |       *SIG Session 6*       |
+|      12:30-13:30      |      *Lunch* (on site)      |
+|      13:00-15:00      |       *SIG Session 7*       |
+|      15:00-15:30      |       *Coffee break*        |
+|      15:30-17:30      |       *SIG Session 8*       |
+
 ### Talks
 
 -   Current Cambridge MPhil work (Ann)
