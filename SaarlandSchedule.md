@@ -47,13 +47,27 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 ### Talks
 
--   Current Cambridge MPhil work (Ann)
+#### Site Updates
 
--   Distributional semantics for PP attachment ambiguity (Guy Emerson)
+-   Current Cambridge MPhil work (Ann)
+-   Site update UW (Emily)
+-   Site update Saarbruecken/DFKI (Yi or Hans)
+-   Site Update NTU/NTT (Francis)
+-   Trondheim site update (Lars)
+-   UiO site updates (oe)
+-   Lisbon site update: New projects (António)
+
+Sites without explicit updates: Bulgaria, Haifa, CSLI, Tokyo, Loria,
+Kyunghee, Melbourne, Barcelona, UPF, Sussex
+
+Sites with no talk: Kyunghee, UPF, Barcelona, Sussex, Tokyo, Loria
+(maybe gently nudge)
+
+#### Other
 
 -   BURGER update (Petya)
 
--   Site update UW (Emily)
+-   Distributional semantics for PP attachment ambiguity (Guy Emerson)
 
 -   ERG Semantic Documentation: Progress report & outlook (Emily, oe)
 
@@ -69,8 +83,6 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Linked Open Data and DELPH-IN (Antske, tentative)
 
 -   MMT with ICONS and ACE (Sanghoun)
-
--   Site update Saarbruecken/DFKI (Yi or Hans)
 
 -   Sentence Realization with Unlexicalized Tree Linearization Grammars
     (Rui)
@@ -88,19 +100,13 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Report on CSLI participation in ACL shared task (Dan)
 
--   Site Update NTU/NTT (Francis)
-
 -   Parser evaluation using [DeepBank](DeepBank) (Angelina)
 
 -   Sprinter Project (Walter)
 
--   Lisbon site update: New projects (António)
-
 -   Assigning Deep Lexical Types in Portuguese and English (João)
 
 -   Combining Deep NLP with Temporal Extraction (Francisco)
-
--   Tronheim site update (Lars)
 
 -   Annotated corpus for phenomenon detection (Ned)
 
@@ -108,8 +114,6 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 -   Bootstrapping a Thai parse selection model via ERG translation
     pairing and SVD-mapped semantics (Glenn)
-
--   UiO site updates (oe)
 
 -   Uebertagging (Bec) \[tentative\]
 
