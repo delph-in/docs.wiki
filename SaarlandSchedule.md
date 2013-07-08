@@ -56,9 +56,10 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 -   Trondheim site update (Lars)
 -   UiO site updates (oe)
 -   Lisbon site update: New projects (António)
+-   Site update Barcelona (Montse)
 
 Sites without explicit updates: Bulgaria, Haifa, CSLI, Tokyo, Loria,
-Kyunghee, Melbourne, Barcelona, UPF, Sussex
+Kyunghee, Melbourne, UPF, Sussex
 
 Sites with no talk: Kyunghee, UPF, Barcelona, Sussex, Tokyo, Loria
 (maybe gently nudge)
