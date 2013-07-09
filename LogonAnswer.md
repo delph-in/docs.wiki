@@ -85,10 +85,6 @@ profile presupposes prior normalization of the ‘gold’ profile, i.e. the
 treebanker will not honor in-profile versioning (through the ‘t-version’
 field in the various relations used to record annotations).
 
-The treebanking tool currently does not provide what in the ‘classic’
-setup is called an interactive update, i.e. annotation seeded from
-recorded decisions in a ‘gold’ profile.
-
 During automated updates, the treebanking tool will not explicitly flag
 items that remain unannotated, i.e. for which the update was not
 successful. [\[incr tsdb()\]](http://www.delph-in.net/itsdb) provides
