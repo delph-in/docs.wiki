@@ -42,9 +42,11 @@ default value, for the time being, is "answer --annotate --terg".
 
 In principle, it should work to follow the ‘common’ release procedure
 for treebank creation, i.e. first call for an automatic update
-immediately following the parsing, but adding the option
+immediately following the parsing, by adding the option
 ‘--update/external’ to the ‘parse’ command line. This functionality
-remains to be validated, though.
+remains to be validated, though (in fact, items that do not auto-update
+successfully are currently not flagged, i.e. it will not be possible to
+select remaining unannotated items by virtue of a TSQL condition).
 
 # Known Issues
 
