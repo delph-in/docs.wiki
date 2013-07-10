@@ -1,5 +1,5 @@
-For now just a collection of proposed talks/discussion
-topics/tutorials/etc, but eventually the home of the actual schedule.
+This schedule is not yet final; please check back. (Still to fit in:
+Business meeting, plus those noted below.)
 
 ### Schedule (tentative)
 
