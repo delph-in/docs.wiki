@@ -93,6 +93,9 @@ topics/tutorials/etc, but eventually the home of the actual schedule.
 
 ### Talks
 
+I believe all proposed talks are currently incorporated into the
+schedule.
+
 #### Site Updates
 
 -   Current Cambridge MPhil work (Ann)
@@ -166,6 +169,9 @@ Sites with no talk: Kyunghee, UPF, Barcelona, Sussex, Tokyo, Loria
 
 ### Discussion topics
 
+I believe all of these are currently incorporated into the schedule;
+possibly move some to SIGs?
+
 -   core.smi for Matrix/general crosslinguistic sharing? What can we
     normalize here? (UW)
 
@@ -220,6 +226,9 @@ Sites with no talk: Kyunghee, UPF, Barcelona, Sussex, Tokyo, Loria
     treebank resource
 
 ### Tutorials/Demos
+
+Newcomers tutorial is scheduled at the start of the plenary, the others
+aren't worked in yet. Should some be SIGs?
 
 -   Jargon-guide/systems overview for newcomers (at start of first day)
     (Emily, Stephan)
