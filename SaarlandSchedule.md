@@ -50,21 +50,21 @@ Business meeting, plus those noted below.)
 | 13:35-15:00 *Plenary Session 7* |                                                                                                                                     |
 |           13:35-14:00           |                                  ERG Semantic Documentation: Progress report & outlook (Emily, oe)                                  |
 |           14:00-14:20           |                                 Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD)                                  |
-|           14:20-14:40           |             The future of processing environments and distribution formats for DELPH-IN (Moderator: Mike, Scribe: TBD)              |
+|           14:20-14:40           |                                                                                                                                     |
 |           14:40-15:05           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
 |   15:05-15:35 *Coffee break*    |                                                                                                                                     |
 | 15:35-17:25 *Plenary Session 8* |                                                                                                                                     |
 |           15:35-16:00           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
 |           16:00-16:25           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
 |           16:25-16:45           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
-|           16:45-17:05           |                          Discussion: Revised idea for documenting phenomena (Moderator: Mike, Scribe: TBD)                          |
-|           17:05-17:25           |            Discussion: Formalizing (in)formalisms (possibly with updated DTDs for \*MRS) (Moderator: Mike, Scribe: TBD)             |
+|           16:45-17:05           |                                                                                                                                     |
+|           17:05-17:25           |                                                                                                                                     |
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Title TBD (David)                                                          |
 |            9:25-9:50            |                                                         Uebertagging (Bec)                                                          |
 |           9:50-10:15            |                                       Parser evaluation using [DeepBank](DeepBank) (Angelina)                                       |
-|           10:15-10:30           |                                                Python tools (pydelphin, stag) (Mike)                                                |
+|           10:15-10:30           |                       Discussion: DELPH-IN tools aka tell us what you've made (Moderator: Mike, Scribe: TBD)                        |
 |     10:30-11 *Coffee break*     |                                                                                                                                     |
 |  11-13:00 *Plenary Session 10*  |                                                                                                                                     |
 |           11:00-11:25           |                         Mapping MRS representations to Discourse Representation Structures (DRS) (Prescott)                         |
@@ -220,6 +220,8 @@ possibly move some to SIGs?
 -   ICONS in ERG and Jacy (Sanghoun)
 -   Performance tuning (e.g. rule instantiation order and determination
     of quick-check paths) (oe)
+-   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
+    (Moderator: Mike, Scribe: TBD)
 
 ### Other ideas
 
