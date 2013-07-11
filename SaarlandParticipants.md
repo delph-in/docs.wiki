@@ -82,7 +82,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [AlexLascarides](AlexLascarides) (unfortunately I can't make it)
 
--   [NedLetcher](NedLetcher) (tentatively yes, 29 Jul - 2 Aug)
+-   [NedLetcher](NedLetcher) (29 Jul - 2 Aug)
 
 -   [ElisabethLien](/ElisabethLien)
 
