@@ -91,7 +91,7 @@ Business meeting, plus those noted below.)
 |   15:00-15:30 *Coffee break*    |                                                                                                                                     |
 |   15:30-17:30 *SIG Session 8*   |                                                                                                                                     |
 
-=== Still need scheduling ====
+### Still need scheduling
 
 -   Business meeting
 -   Site update Melbourne (Tim)
