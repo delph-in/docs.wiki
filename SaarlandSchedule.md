@@ -222,6 +222,7 @@ possibly move some to SIGs?
     of quick-check paths) (oe)
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
+-   Detecting negation SIG
 
 ### Other ideas
 
@@ -244,11 +245,11 @@ aren't worked in yet. Should some be SIGs?
 
 -   Jargon-guide/systems overview for newcomers (at start of first day)
     (Emily, Stephan)
--   Full forest treebanking (Woodley)
+-   Full forest treebanking (Woodley) \[SIG\]
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
-    (Glenn)
+    (Glenn) \[SIG\]
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
-    on parsed profiles (Dan)
+    on parsed profiles (Dan) \[SIG\]
 
 And more light-heartedly:
 
