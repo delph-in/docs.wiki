@@ -165,4 +165,5 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [MathieuMorey](/MathieuMorey) (tentatively yes, July 29 to Aug 2)
 
--   [WalterKasper](/WalterKasper) (July 31 to Aug 1, commuting from SB)
+-   [WalterKasper](/WalterKasper) (July 29 to July 31, commuting from
+    SB)
