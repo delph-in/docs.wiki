@@ -96,7 +96,7 @@ Business meeting, plus those noted below.)
 -   Business meeting
 -   Site update Melbourne (Tim)
 -   Site update LLF (Berthold)
--   Parsing social media data (talk/discussion) (Tim)
+-   Parsing social media data (discussion) (Tim)
 -   COLING paper (Berthold)
 -   Items under "other ideas"
 -   Some items under "tutorials"
