@@ -32,7 +32,7 @@ Business meeting, plus those noted below.)
 |           16:30-16:55           |                              Sentence Realization with Unlexicalized Tree Linearization Grammars (Rui)                              |
 |           16:55-17:20           |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
 |           17:20-17:45           |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
-|           17:45-18:10           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
+|           17:45-18:05           |                                             Discussion: Parsing social media data (Tim)                                             |
 |              18:10              |                                                        *Rejoice to be free*                                                         |
 |       **Tuesday 30 July**       |                                                                                                                                     |
 |   9-10:30 *Plenary Session 5*   |                                                                                                                                     |
@@ -56,11 +56,10 @@ Business meeting, plus those noted below.)
 | 15:35-17:25 *Plenary Session 8* |                                                                                                                                     |
 |           15:35-16:00           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
 |           16:00-16:25           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
-|           16:25-16:45           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
-|           16:45-17:05           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
-|           17:05-17:25           |                                      Discussion: Parsing social media data (discussion) (Tim)                                       |
-|           17:25-17:40           |                                                     Site update LLF (Berthold)                                                      |
-|           17:40-18:05           |                                                     Site update Melbourne (Tim)                                                     |
+|           16:25-16:50           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
+|           16:50-17:10           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
+|           17:10-17:25           |                                                     Site update LLF (Berthold)                                                      |
+|           17:25-17:40           |                                                     Site update Melbourne (Tim)                                                     |
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Title TBD (David)                                                          |
