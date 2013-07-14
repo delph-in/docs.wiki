@@ -33,7 +33,9 @@ Business meeting, plus those noted below.)
 |           16:55-17:20           |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
 |           17:20-17:45           |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
 |           17:45-18:10           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
-|           18:10-18:30           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
+|           18:10-18:25           |                                                     Site update LLF (Berthold)                                                      |
+|           18:25-18:40           |                                                     Site update Melbourne (Tim)                                                     |
+|              18:40              |                                                        *Rejoice to be free*                                                         |
 |       **Tuesday 30 July**       |                                                                                                                                     |
 |   9-10:30 *Plenary Session 5*   |                                                                                                                                     |
 |             9-9:15              |                                             Site update Saarbruecken/DFKI (Yi or Hans)                                              |
@@ -50,7 +52,7 @@ Business meeting, plus those noted below.)
 | 13:35-15:00 *Plenary Session 7* |                                                                                                                                     |
 |           13:35-14:00           |                                  ERG Semantic Documentation: Progress report & outlook (Emily, oe)                                  |
 |           14:00-14:20           |                                 Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD)                                  |
-|           14:20-14:40           |                                                                                                                                     |
+|           14:20-14:40           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
 |           14:40-15:05           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
 |   15:05-15:35 *Coffee break*    |                                                                                                                                     |
 | 15:35-17:25 *Plenary Session 8* |                                                                                                                                     |
@@ -94,8 +96,6 @@ Business meeting, plus those noted below.)
 ### Still need scheduling
 
 -   Business meeting
--   Site update Melbourne (Tim)
--   Site update LLF (Berthold)
 -   Parsing social media data (discussion) (Tim)
 -   COLING paper (Berthold)
 -   Items under "other ideas"
@@ -116,12 +116,12 @@ schedule.
 -   UiO site updates (oe)
 -   Lisbon site update: New projects (António)
 -   Site update Barcelona (Montse)
+-   Site update LLF (Berthold)
 
 Sites without explicit updates: Bulgaria, Haifa, CSLI, Tokyo, Loria,
 Kyunghee, Melbourne, UPF, Sussex
 
-Sites with no talk: Kyunghee, UPF, Barcelona, Sussex, Tokyo, Loria
-(maybe gently nudge)
+Sites with no talk: Kyunghee, Sussex, Tokyo
 
 #### Other
 
