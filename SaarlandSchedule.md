@@ -33,9 +33,7 @@ Business meeting, plus those noted below.)
 |           16:55-17:20           |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
 |           17:20-17:45           |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
 |           17:45-18:10           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
-|           18:10-18:25           |                                                     Site update LLF (Berthold)                                                      |
-|           18:25-18:40           |                                                     Site update Melbourne (Tim)                                                     |
-|              18:40              |                                                        *Rejoice to be free*                                                         |
+|              18:10              |                                                        *Rejoice to be free*                                                         |
 |       **Tuesday 30 July**       |                                                                                                                                     |
 |   9-10:30 *Plenary Session 5*   |                                                                                                                                     |
 |             9-9:15              |                                             Site update Saarbruecken/DFKI (Yi or Hans)                                              |
@@ -52,15 +50,17 @@ Business meeting, plus those noted below.)
 | 13:35-15:00 *Plenary Session 7* |                                                                                                                                     |
 |           13:35-14:00           |                                  ERG Semantic Documentation: Progress report & outlook (Emily, oe)                                  |
 |           14:00-14:20           |                                 Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD)                                  |
-|           14:20-14:40           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
+|           14:20-14:40           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
 |           14:40-15:05           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
 |   15:05-15:35 *Coffee break*    |                                                                                                                                     |
 | 15:35-17:25 *Plenary Session 8* |                                                                                                                                     |
 |           15:35-16:00           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
 |           16:00-16:25           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
-|           16:25-16:45           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
-|           16:45-17:05           |                                                                                                                                     |
-|           17:05-17:25           |                                                                                                                                     |
+|           16:25-16:45           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
+|           16:45-17:05           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
+|           17:05-17:25           |                                      Discussion: Parsing social media data (discussion) (Tim)                                       |
+|           17:25-17:40           |                                                     Site update LLF (Berthold)                                                      |
+|           17:40-18:05           |                                                     Site update Melbourne (Tim)                                                     |
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Title TBD (David)                                                          |
@@ -96,8 +96,6 @@ Business meeting, plus those noted below.)
 ### Still need scheduling
 
 -   Business meeting
--   Parsing social media data (discussion) (Tim)
--   COLING paper (Berthold)
 -   Items under "other ideas"
 -   Some items under "tutorials"
 
