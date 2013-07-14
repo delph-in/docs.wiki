@@ -22,11 +22,11 @@ Business meeting, plus those noted below.)
 |           12:40-13:00           |                                  Discussion: ERG/WordNet Linking (Moderator: Francis, Scribe: TBD)                                  |
 |  13:00-14:00 *Lunch* (on site)  |                                                                                                                                     |
 | 14:00-16:00 *Plenary Session 3* |                                                                                                                                     |
-|           14:00-14:30           |                 Discussion: SEM-I history, future, cross-linguistic harmonization (Modertator: UW-TBD, Scribe: TBD)                 |
+|           14:00-14:30           |                 Discussion: SEM-I history, future, cross-linguistic harmonization (Moderator: UW-TBD, Scribe: TBD)                  |
 |           14:30-14:55           |                                        Beginning a DELPH-IN grammar for Lushootseed (Joshua)                                        |
 |           14:55-15:20           |                                                      Sprinter Project (Walter)                                                      |
 |           15:20-15:40           |                                              Update on EPGY Language Arts course (Dan)                                              |
-|           15:40-16:00           |                  Discussion: TDL formalism, potential extensions and new applications (Modertaor: Yi, Scribe: TBD)                  |
+|           15:40-16:00           |                  Discussion: TDL formalism, potential extensions and new applications (Moderator: Yi, Scribe: TBD)                  |
 |   16:00-16:30 *Coffee break*    |                                                                                                                                     |
 | 16:30-18:30 *Plenary Session 4* |                                                                                                                                     |
 |           16:30-16:55           |                              Sentence Realization with Unlexicalized Tree Linearization Grammars (Rui)                              |
@@ -64,7 +64,7 @@ Business meeting, plus those noted below.)
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Title TBD (David)                                                          |
-|            9:25-9:50            |                                                         Uebertagging (Bec)                                                          |
+|            9:25-9:50            |                                                          Übertagging (Bec)                                                          |
 |           9:50-10:15            |                                       Parser evaluation using [DeepBank](DeepBank) (Angelina)                                       |
 |           10:15-10:30           |                       Discussion: DELPH-IN tools aka tell us what you've made (Moderator: Mike, Scribe: TBD)                        |
 |     10:30-11 *Coffee break*     |                                                                                                                                     |
