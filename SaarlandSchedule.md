@@ -36,30 +36,30 @@ Business meeting, plus those noted below.)
 |              18:10              |                                                        *Rejoice to be free*                                                         |
 |       **Tuesday 30 July**       |                                                                                                                                     |
 |   9-10:30 *Plenary Session 5*   |                                                                                                                                     |
-|             9-9:15              |                                             Site update Saarbruecken/DFKI (Yi or Hans)                                              |
-|            9:15-9:40            | The parse tree / constituent tree distinction in a computational grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa) |
-|           9:40-10:05            |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
-|           10:05-10:30           |                                                  MMT with ICONS and ACE (Sanghoun)                                                  |
-|     10:30-11 *Coffee break*     |                                                                                                                                     |
-|  11-12:35 *Plenary Session 6*   |                                                                                                                                     |
-|           11:00-11:25           |                                    Assigning Deep Lexical Types in Portuguese and English (João)                                    |
-|           11:25-11:50           |                                       Combining Deep NLP with Temporal Extraction (Francisco)                                       |
-|           11:50-12:15           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
-|           12:15-12:35           |                                             Lisbon site update: New projects (António)                                              |
-|  12:35-13:35*Lunch* (on site)   |                                                                                                                                     |
-| 13:35-15:00 *Plenary Session 7* |                                                                                                                                     |
-|           13:35-14:00           |                                  ERG Semantic Documentation: Progress report & outlook (Emily, oe)                                  |
-|           14:00-14:20           |                                 Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD)                                  |
-|           14:20-14:40           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
-|           14:40-15:05           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
-|   15:05-15:35 *Coffee break*    |                                                                                                                                     |
-| 15:35-17:25 *Plenary Session 8* |                                                                                                                                     |
-|           15:35-16:00           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
-|           16:00-16:25           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
-|           16:25-16:50           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
-|           16:50-17:10           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
-|           17:10-17:25           |                                                     Site update LLF (Berthold)                                                      |
-|           17:25-17:40           |                                                     Site update Melbourne (Tim)                                                     |
+|            9:00-9:25            | The parse tree / constituent tree distinction in a computational grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa) |
+|            9:25-9:50            |                                                  MMT with ICONS and ACE (Sanghoun)                                                  |
+|           9:50-10:05            |                                                     Site update Melbourne (Tim)                                                     |
+|           10:05-10:20           |                                             Site update Saarbruecken/DFKI (Yi or Hans)                                              |
+|           10:20-10:35           |                                                     Site update LLF (Berthold)                                                      |
+|   10:35-11:05 *Coffee break*    |                                                                                                                                     |
+| 11:05-12:40 *Plenary Session 6* |                                                                                                                                     |
+|           11:05-11:30           |                                    Assigning Deep Lexical Types in Portuguese and English (João)                                    |
+|           11:30-11:55           |                                       Combining Deep NLP with Temporal Extraction (Francisco)                                       |
+|           11:55-12:20           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
+|           12:20-12:40           |                                             Lisbon site update: New projects (António)                                              |
+|  12:40-13:40*Lunch* (on site)   |                                                                                                                                     |
+| 13:40-15:05 *Plenary Session 7* |                                                                                                                                     |
+|           13:40-14:05           |                                  ERG Semantic Documentation: Progress report & outlook (Emily, oe)                                  |
+|           14:05-14:25           |                                 Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD)                                  |
+|           14:25-14:45           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
+|           14:45-15:10           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
+|   15:10-15:40 *Coffee break*    |                                                                                                                                     |
+| 15:40-17:40 *Plenary Session 8* |                                                                                                                                     |
+|           15:40-16:05           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
+|           16:05-16:30           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
+|           16:30-16:55           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
+|           16:55-17:15           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
+|           17:15-17:40           |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Title TBD (David)                                                          |
