@@ -7,7 +7,7 @@ Business meeting, plus those noted below.)
 |:-------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------:|
 |       **Monday 29 July**        |                                                                                                                                     |
 |             9-9:30              |                                                     Opening Tutorial (Emily,oe)                                                     |
-| 9:35-10:30 *Plenary Session 1*  |                                                                                                                                     |
+| 9:35-10:50 *Plenary Session 1*  |                                                                                                                                     |
 |            9:35-9:40            |                                                        Opening Remarks (Dan)                                                        |
 |           9:40-10:05            |                                                    Site Update NTU/NTT (Francis)                                                    |
 |           10:05-10:20           |                                                    Site Update Trondheim (Lars)                                                     |
@@ -28,14 +28,13 @@ Business meeting, plus those noted below.)
 |           15:20-15:40           |                                              Update on EPGY Language Arts course (Dan)                                              |
 |           15:40-16:00           |                  Discussion: TDL formalism, potential extensions and new applications (Moderator: Yi, Scribe: TBD)                  |
 |   16:00-16:30 *Coffee break*    |                                                                                                                                     |
-| 16:30-18:30 *Plenary Session 4* |                                                                                                                                     |
+| 16:30-18:05 *Plenary Session 4* |                                                                                                                                     |
 |           16:30-16:55           |                              Sentence Realization with Unlexicalized Tree Linearization Grammars (Rui)                              |
 |           16:55-17:20           |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
 |           17:20-17:45           |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
 |           17:45-18:05           |                                             Discussion: Parsing social media data (Tim)                                             |
-|              18:10              |                                                        *Rejoice to be free*                                                         |
 |       **Tuesday 30 July**       |                                                                                                                                     |
-|   9-10:30 *Plenary Session 5*   |                                                                                                                                     |
+|   9-10:35 *Plenary Session 5*   |                                                                                                                                     |
 |            9:00-9:25            | The parse tree / constituent tree distinction in a computational grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa) |
 |            9:25-9:50            |                                                  MMT with ICONS and ACE (Sanghoun)                                                  |
 |           9:50-10:05            |                                                     Site update Melbourne (Tim)                                                     |
@@ -47,8 +46,8 @@ Business meeting, plus those noted below.)
 |           11:30-11:55           |                                       Combining Deep NLP with Temporal Extraction (Francisco)                                       |
 |           11:55-12:20           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
 |           12:20-12:40           |                                             Lisbon site update: New projects (António)                                              |
-|  12:40-13:40*Lunch* (on site)   |                                                                                                                                     |
-| 13:40-15:05 *Plenary Session 7* |                                                                                                                                     |
+|  12:40-13:40 *Lunch* (on site)  |                                                                                                                                     |
+| 13:40-15:10 *Plenary Session 7* |                                                                                                                                     |
 |           13:40-14:05           |                                  ERG Semantic Documentation: Progress report & outlook (Emily, oe)                                  |
 |           14:05-14:25           |                                 Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD)                                  |
 |           14:25-14:45           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
@@ -95,131 +94,36 @@ Business meeting, plus those noted below.)
 ### Still need scheduling
 
 -   Business meeting
--   Items under "other ideas"
--   Some items under "tutorials"
 
-### Talks
+### SIGs
 
-I believe all proposed talks are currently incorporated into the
-schedule.
+-   Phenomenon-specific discussion of improvements to MRSs (Dan)
 
-#### Site Updates
+-   Improved representation of semantics of tense/aspect in MRSs (Dan)
 
--   Current Cambridge MPhil work (Ann)
--   Site update UW (Emily)
--   Site update Saarbruecken/DFKI (Yi or Hans)
--   Site Update NTU/NTT (Francis)
--   Trondheim site update (Lars)
--   UiO site updates (oe)
--   Lisbon site update: New projects (António)
--   Site update Barcelona (Montse)
--   Site update LLF (Berthold)
+-   creation and coordination of valency frames (Lars)
 
-Sites without explicit updates: Bulgaria, Haifa, CSLI, Tokyo, Loria,
-Kyunghee, Melbourne, UPF, Sussex
+-   ICONS in ERG and Jacy (Sanghoun)
 
-Sites with no talk: Kyunghee, Sussex, Tokyo
+-   Performance tuning (e.g. rule instantiation order and determination
+    of quick-check paths) (oe)
 
-#### Other
+-   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
+    (Moderator: Mike, Scribe: TBD)
 
--   BURGER update (Petya)
-
--   Distributional semantics for PP attachment ambiguity (Guy Emerson)
-
--   ERG Semantic Documentation: Progress report & outlook (Emily, oe)
-
--   Recap of UW seminar on MRS and other semantic representations
-    (Emily)
-
--   Statistical transfer (Mike)
-
--   Python tools (pydelphin, stag) (Mike)
-
--   CLIMB update (Antske)
-
--   Linked Open Data and DELPH-IN (Antske, tentative)
-
--   MMT with ICONS and ACE (Sanghoun)
-
--   Sentence Realization with Unlexicalized Tree Linearization Grammars
-    (Rui)
-
--   A combined presentation and demonstration of the INESS treebanking
-    infrastructure (Petter, from Bergen)
-
--   The parse tree / constituent tree distinction in a computational
-    grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa)
-
--   Mapping MRS representations to Discourse Representation Structures
-    (DRS) (Prescott)
-
--   Update on EPGY Language Arts course (Dan)
-
--   Report on CSLI participation in ACL shared task (Dan)
-
--   Parser evaluation using [DeepBank](DeepBank) (Angelina)
-
--   Sprinter Project (Walter)
-
--   Assigning Deep Lexical Types in Portuguese and English (João)
-
--   Combining Deep NLP with Temporal Extraction (Francisco)
-
--   Annotated corpus for phenomenon detection (Ned)
-
--   Beginning a DELPH-IN grammar for Lushootseed (Joshua)
-
--   Bootstrapping a Thai parse selection model via ERG translation
-    pairing and SVD-mapped semantics (Glenn)
-
--   Uebertagging (Bec) \[tentative\]
-
-### Discussion topics
-
-I believe all of these are currently incorporated into the schedule;
-possibly move some to SIGs?
-
--   core.smi for Matrix/general crosslinguistic sharing? What can we
-    normalize here? (UW)
-
--   How has the SEM-I been used in the past? How might it be used in the
-    future? (UW)
-
--   Usability/ease of set-up (Ann)
+-   Detecting negation SIG
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd *zeyen* might also be relevant (Emily)
 
--   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
-    (Mike)
+### Tutorials-type SIGs
 
--   Revised idea for documenting phenomena (Mike)
-
--   The future of processing environments and distribution formats for
-    DELPH-IN (Mike) \[maybe merge with usability?\]
-
--   Incorporating ICONS into DELPH-IN processors (Sanghoun)
-
--   TDL formalism, potential extensions and new applications (Yi)
-
--   ERG/Wordnet linking discussion (Francis)
-
--   Subsumption checks in generation (Emily, Woodley, Ann)
-
--   Packaging phenomena annotated corpora (Ned)
-
-### SIGs
-
--   Phenomenon-specific discussion of improvements to MRSs (Dan)
--   Improved representation of semantics of tense/aspect in MRSs (Dan)
--   creation and coordination of valency frames (Lars)
--   ICONS in ERG and Jacy (Sanghoun)
--   Performance tuning (e.g. rule instantiation order and determination
-    of quick-check paths) (oe)
--   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
-    (Moderator: Mike, Scribe: TBD)
--   Detecting negation SIG
+-   Full forest treebanking (Woodley) \[SIG\]
+-   How to get started with ACE (Woodley) and AGREE \[tentative\]
+    (Glenn) \[SIG\]
+-   Use of \[incr tsdb()\] tools for checking semantic well-formedness
+    on parsed profiles (Dan) \[SIG\]
 
 ### Other ideas
 
@@ -234,21 +138,3 @@ possibly move some to SIGs?
 
 -   Work towards releasing MRS Testsuite treebanks as a parallel
     treebank resource
-
-### Tutorials/Demos
-
-Newcomers tutorial is scheduled at the start of the plenary, the others
-aren't worked in yet. Should some be SIGs?
-
--   Jargon-guide/systems overview for newcomers (at start of first day)
-    (Emily, Stephan)
--   Full forest treebanking (Woodley) \[SIG\]
--   How to get started with ACE (Woodley) and AGREE \[tentative\]
-    (Glenn) \[SIG\]
--   Use of \[incr tsdb()\] tools for checking semantic well-formedness
-    on parsed profiles (Dan) \[SIG\]
-
-And more light-heartedly:
-
--   DELPH-IN t-shirt design proposals (suggested slogan: "Slow and
-    steady wins the race")
