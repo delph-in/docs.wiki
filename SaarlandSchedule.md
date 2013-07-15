@@ -53,16 +53,16 @@ Business meeting, plus those noted below.)
 |           14:25-14:45           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
 |           14:45-15:10           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
 |   15:10-15:40 *Coffee break*    |                                                                                                                                     |
-| 15:40-17:40 *Plenary Session 8* |                                                                                                                                     |
+| 15:40-17:45 *Plenary Session 8* |                                                                                                                                     |
 |           15:40-16:05           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
 |           16:05-16:30           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
 |           16:30-16:55           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
-|           16:55-17:15           |                                       Discussion: LTOP on NP (Moderator: Emily, Scribe: TBD)                                        |
-|           17:15-17:40           |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
+|           16:55-17:20           |                                                          Übertagging (Bec)                                                          |
+|           17:20-17:45           |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
-|            9:00-9:25            |                                                          Title TBD (David)                                                          |
-|            9:25-9:50            |                                                          Übertagging (Bec)                                                          |
+|            9:00-9:25            |                                                          Business meeting                                                           |
+|            9:25-9:50            |                                                          Title TBD (David)                                                          |
 |           9:50-10:15            |                                       Parser evaluation using [DeepBank](DeepBank) (Angelina)                                       |
 |           10:15-10:30           |                       Discussion: DELPH-IN tools aka tell us what you've made (Moderator: Mike, Scribe: TBD)                        |
 |     10:30-11 *Coffee break*     |                                                                                                                                     |
@@ -90,10 +90,6 @@ Business meeting, plus those noted below.)
 |   13:00-15:00 *SIG Session 7*   |                                                                                                                                     |
 |   15:00-15:30 *Coffee break*    |                                                                                                                                     |
 |   15:30-17:30 *SIG Session 8*   |                                                                                                                                     |
-
-### Still need scheduling
-
--   Business meeting
 
 ### SIGs
 
