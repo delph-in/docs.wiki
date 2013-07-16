@@ -1,8 +1,9 @@
 # Overview
 
-The 9th DELPH-IN summit will be held from Monday, July 29, to Friday
-August 2, 2013 (the week before [ACL 2013](http://acl2013.org/site/) in
-Sofia), in St. Wendel, a small town in northeastern Saarland.
+The 9th DELPH-IN [Summit](SummitTop) will be held from Monday, July 29,
+to Friday August 2, 2013 (the week before [ACL
+2013](http://acl2013.org/site/) in Sofia), in St. Wendel, a small town
+in northeastern Saarland.
 
 The meeting will take place at the [Angel's Hotel (am
 Fruchtmarkt)](http://www.angels-dashotel.de/fruchtmarkt/) located in the
