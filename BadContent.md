@@ -1014,6 +1014,7 @@
     e-news.host.sk
     enine-pv.com
     envoyer-des-fleurs.com
+    envyjailbreak\.com
     e-online-bingo.com
     eonsystems.com
     e-order-propecia.com
