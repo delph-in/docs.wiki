@@ -61,7 +61,7 @@ Draft schedule, still subject to change.
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Business meeting                                                           |
-|            9:25-9:50            |                                                          Title TBD (David)                                                          |
+|            9:25-9:50            |                                    Fact Extraction using Controlled English and the ERG (David)                                     |
 |           9:50-10:15            |                                       Parser evaluation using [DeepBank](DeepBank) (Angelina)                                       |
 |           10:15-10:30           |                       Discussion: DELPH-IN tools aka tell us what you've made (Moderator: Mike, Scribe: TBD)                        |
 |     10:30-11 *Coffee break*     |                                                                                                                                     |
