@@ -1,4 +1,7 @@
-Draft schedule, still subject to change.
+Draft schedule for the [9th Summit (Saarland)](SaarlandTop), still
+subject to change.
+
+Contact Emily and Francis with suggestions for changes.
 
 ### Schedule (tentative)
 
