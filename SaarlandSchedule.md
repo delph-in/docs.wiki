@@ -57,7 +57,8 @@ Draft schedule, still subject to change.
 |           16:05-16:30           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
 |           16:30-16:55           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
 |           16:55-17:20           |                                                          Übertagging (Bec)                                                          |
-|           17:20-17:45           |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
+|           17:20-17:45           |                                                     (D)MRS Comparison (Mathieu)                                                     |
+|           17:45-18:10           |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
 |      **Wednesday 31 July**      |                                                                                                                                     |
 |   9-10:30 *Plenary Session 9*   |                                                                                                                                     |
 |            9:00-9:25            |                                                          Business meeting                                                           |
