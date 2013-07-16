@@ -1,5 +1,4 @@
-This schedule is not yet final; please check back. (Still to fit in:
-Business meeting, plus those noted below.)
+Draft schedule, still subject to change.
 
 ### Schedule (tentative)
 
