@@ -25,13 +25,13 @@ Contact Emily and Francis with suggestions for changes.
 |  13:00-14:00 *Lunch* (on site)  |                                                                                                                                     |
 | 14:00-16:00 *Plenary Session 3* |                                                                                                                                     |
 |           14:00-14:30           |           Discussion: [SEM-I](RmrsSemi) history, future, cross-linguistic harmonization (Moderator: UW-TBD, Scribe: TBD)            |
-|           14:30-14:55           |                                        Beginning a DELPH-IN grammar for Lushootseed (Joshua)                                        |
+|           14:30-14:55           |                              Sentence Realization with Unlexicalized Tree Linearization Grammars (Rui)                              |
 |           14:55-15:20           |                                                      Sprinter Project (Walter)                                                      |
 |           15:20-15:40           |                                              Update on EPGY Language Arts course (Dan)                                              |
 |           15:40-16:00           |                  Discussion: TDL formalism, potential extensions and new applications (Moderator: Yi, Scribe: TBD)                  |
 |   16:00-16:30 *Coffee break*    |                                                                                                                                     |
 | 16:30-18:05 *Plenary Session 4* |                                                                                                                                     |
-|           16:30-16:55           |                              Sentence Realization with Unlexicalized Tree Linearization Grammars (Rui)                              |
+|           16:30-16:55           |                                        Beginning a DELPH-IN grammar for Lushootseed (Joshua)                                        |
 |           16:55-17:20           |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
 |           17:20-17:45           |                           Recap of [UW seminar on MRS and other semantic representations](RmrsLm) (Emily)                           |
 |           17:45-18:05           |                                             Discussion: Parsing social media data (Tim)                                             |
