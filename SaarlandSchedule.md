@@ -67,7 +67,7 @@ Contact Emily and Francis with suggestions for changes.
 |            9:00-9:25            |                                                          Business meeting                                                           |
 |            9:25-9:50            |                                    Fact Extraction using Controlled English and the ERG (David)                                     |
 |           9:50-10:15            |                                       Parser evaluation using [DeepBank](DeepBank) (Angelina)                                       |
-|           10:15-10:30           |               Discussion: [DELPH-IN tools](DelphinTools) aka tell us what you've made (Moderator: Mike, Scribe: TBD)                |
+|           10:15-10:30           |                 Discussion: [DELPH-IN tools](ToolsTop) aka tell us what you've made (Moderator: Mike, Scribe: TBD)                  |
 |     10:30-11 *Coffee break*     |                                                                                                                                     |
 |  11-13:00 *Plenary Session 10*  |                                                                                                                                     |
 |           11:00-11:25           |                         Mapping MRS representations to Discourse Representation Structures (DRS) (Prescott)                         |
