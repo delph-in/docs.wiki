@@ -49,8 +49,7 @@ The purposes of this meeting are to:
 -   create the opportunity for contentful exchange on computational
     grammar research in the DELPH-IN spirit.
 
-## Some possible ideas for content
+## Summit Program
 
-We will be collecting propose talks/discussion topics/tutorial requests
-over on [SaarlandSchedule](SaarlandSchedule) (where the actual schedule
-will eventually also be available).
+The (near-final) schedule is now available on
+[SaarlandSchedule](SaarlandSchedule).
