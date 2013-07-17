@@ -44,10 +44,10 @@ Contact Emily and Francis with suggestions for changes.
 |           10:20-10:35           |                                                     Site update LLF (Berthold)                                                      |
 |   10:35-11:05 *Coffee break*    |                                                                                                                                     |
 | 11:05-12:40 *Plenary Session 6* |                                                                                                                                     |
-|           11:05-11:30           |                                    Assigning Deep Lexical Types in Portuguese and English (João)                                    |
-|           11:30-11:55           |                                       Combining Deep NLP with Temporal Extraction (Francisco)                                       |
-|           11:55-12:20           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
-|           12:20-12:40           |                                             Lisbon site update: New projects (António)                                              |
+|           11:05-11:25           |                                             Lisbon site update: New projects (António)                                              |
+|           11:25-11:50           |                                    Assigning Deep Lexical Types in Portuguese and English (João)                                    |
+|           11:50-12:15           |                                       Combining Deep NLP with Temporal Extraction (Francisco)                                       |
+|           12:15-12:40           |                                           Annotated corpus for phenomenon detection (Ned)                                           |
 |  12:40-13:40 *Lunch* (on site)  |                                                                                                                                     |
 | 13:40-15:30 *Plenary Session 7* |                                                                                                                                     |
 |           13:40-14:05           |                          [ERG Semantic Documentation](ErgSemantics): Progress report & outlook (Emily, oe)                          |
