@@ -33,7 +33,7 @@ Contact Emily and Francis with suggestions for changes.
 | 16:30-18:05 *Plenary Session 4* |                                                                                                                                     |
 |           16:30-16:55           |                                        Beginning a DELPH-IN grammar for Lushootseed (Joshua)                                        |
 |           16:55-17:20           |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
-|           17:20-17:45           |                           Recap of [UW seminar on MRS and other semantic representations](RmrsLm) (Emily)                           |
+|           17:20-17:45           |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
 |           17:45-18:05           |                                             Discussion: Parsing social media data (Tim)                                             |
 |       **Tuesday 30 July**       |                                                                                                                                     |
 |   9-10:35 *Plenary Session 5*   |                                                                                                                                     |
