@@ -59,7 +59,7 @@ Contact Emily and Francis with suggestions for changes.
 | 16:00-18:05 *Plenary Session 8* |                                                                                                                                     |
 |           16:00-16:25           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
 |           16:25-16:50           |                                     Distributional semantics for PP attachment ambiguity (Guy)                                      |
-|           16:50-17:15           |                               Efficient HPSG generation for a non-configurational language (Berthold)                               |
+|           16:50-17:15           |                          Efficient HPSG generation for a non-configurational language (Berthold, Woodley)                           |
 |           17:15-17:40           |                                                          Übertagging (Bec)                                                          |
 |           17:40-18:05           |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
 |      **Wednesday 31 July**      |                                                                                                                                     |
