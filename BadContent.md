@@ -2994,6 +2994,7 @@
     wincmd.ru
     wincrestal.com
     windcomesdown.com
+    windshieldreplacement-coloradosprings\.com
     wine-booking.com
     wine-shop001.com
     wirenorth.com
