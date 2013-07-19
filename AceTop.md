@@ -21,3 +21,8 @@ following pages:
 
 -   The [ACE website](http://sweaglesw.org/linguistics/ace/) hosts more
     information and the downloadables.
+
+Read-only public SVN access to the ACE source code is available to
+interested parties, e.g. the (unstable) development trunk:
+
+      svn co http://sweaglesw.org/svn/ace/trunk ace
