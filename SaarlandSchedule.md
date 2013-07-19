@@ -110,7 +110,7 @@ Contact Emily and Francis with suggestions for changes.
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
 
--   Detecting negation SIG
+-   Scope of negation SIG
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
