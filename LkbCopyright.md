@@ -1,7 +1,8 @@
 # LKB Copyright and Licensing Conditions
 
 The full LKB system is distributed under an
-[open-source](http://www.opensource.org/) license. The following licence
+[open-source](http://www.opensource.org/) license (the [MIT
+license](http://opensource.org/licenses/MIT/)). The following licence
 applies to the LKB code. Grammars may have different copyright
 conditions --- please see the individual files.
 
