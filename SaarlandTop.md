@@ -63,9 +63,10 @@ various activity options, including rental motor/peddle boats,
 windsurfing, fishing (license required), cycling, access to lake beach &
 swimming, or simply a relaxing 6.8km walk around the lake (mostly paved
 roads). Please pack your equipments accordingly (walking shoes,
-swimsuits, sunscreen, etc.). Public transportation from the hotel to
-Bostalsee takes about 35 minutes, transferring just once at the nearby
-town Türkismühle, where our banquet will start at 19:00.
+swimsuits, sunscreen, mosquito repellent, etc.). Public transportation
+from the hotel to Bostalsee takes about 35 minutes, transferring just
+once at the nearby town Türkismühle, where our banquet will start at
+19:00.
 
 ## Summit Program
 
