@@ -1,4 +1,4 @@
-# Bakcground
+# Background
 
 At the 2013 DELPH-IN Summit, the first day was opened by a short
 ‘tutorial’ of key DELPH-IN ingredients—aiming to give a high-level
