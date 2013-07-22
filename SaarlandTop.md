@@ -49,6 +49,24 @@ The purposes of this meeting are to:
 -   create the opportunity for contentful exchange on computational
     grammar research in the DELPH-IN spirit.
 
+## Activities/Climate
+
+[Weather forecast for Sankt Wendel,
+Saarland](http://www.weather.com/weather/tenday/Sankt+Wendel+GMXX0933:1:GM)
+
+Following the Summit tradition, we plan on Wednesday afternoon a trip to
+[Bostalsee](http://www.bostalsee.de/en/), the largest lake in Saarland
+and now a locally popular recreation center, some 20km to the northwest
+of Sankt Wendel. [Recreation Center
+Bostalsee](http://www.bostalsee.de/en/leisure-centre-bostalsee/) offers
+various activity options, including rental motor/peddle boats,
+windsurfing, fishing (license required), cycling, access to lake beach &
+swimming, or simply a relaxing 6.8km walk around the lake (mostly paved
+roads). Please pack your equipments accordingly (walking shoes,
+swimsuits, sunscreen, etc.). Public transportation from the hotel to
+Bostalsee takes about 35 minutes, transferring just once at the nearby
+town Türkismühle, where our banquet will start at 19:00.
+
 ## Summit Program
 
 The (near-final) schedule is now available on
