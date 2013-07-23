@@ -20,7 +20,7 @@ Contact Emily and Francis with suggestions for changes.
 |           11:20-11:35           |                                                        Site Update UiO (oe)                                                         |
 |           11:35-11:55           |                                                   Site Update Barcelona (Montse)                                                    |
 |           11:55-12:15           |                                                        BURGER Update (Petya)                                                        |
-|           12:15-12:40           |                                                        CLIMB Update (Antske)                                                        |
+|           12:15-12:40           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
 |           12:40-13:00           |                         Discussion: [ERG/WordNet Linking](LexsemMapping) (Moderator: Francis, Scribe: TBD)                          |
 |  13:00-14:00 *Lunch* (on site)  |                                                                                                                                     |
 | 14:00-16:00 *Plenary Session 3* |                                                                                                                                     |
@@ -53,8 +53,8 @@ Contact Emily and Francis with suggestions for changes.
 |           13:50-14:15           |                          [ERG Semantic Documentation](ErgSemantics): Progress report & outlook (Emily, oe)                          |
 |           14:15-14:35           |                      Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD) [PaperCuts](PaperCuts)                      |
 |           14:35-14:55           |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
-|           14:55-15:20           |                                               Linked Open Data and DELPH-IN (Antske)                                                |
-|           15:20-15:35           |                                                    Site update Melbourne (Tim))                                                     |
+|           14:55-15:20           |                                                        CLIMB Update (Antske)                                                        |
+|           15:20-15:35           |                                                     Site update Melbourne (Tim)                                                     |
 |   15:35-16:05 *Coffee break*    |                                                                                                                                     |
 | 16:05-18:05 *Plenary Session 8* |                                                                                                                                     |
 |           16:05-16:30           |               Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)               |
