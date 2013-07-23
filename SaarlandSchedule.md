@@ -84,7 +84,7 @@ Contact Emily and Francis with suggestions for changes.
 |  12:30-13:30 *Lunch* (on site)  |                                                                                                                                     |
 |   13:00-15:00 *SIG Session 3*   |                                                                                                                                     |
 |   15:00-15:30 *Coffee break*    |                                                                                                                                     |
-|   15:30-17:30*SIG Session 4*    |                                                                                                                                     |
+|   15:30-17:30 *SIG Session 4*   |                                                                                                                                     |
 |       **Friday 2 August**       |                                                                                                                                     |
 |     9-10:30 *SIG Session 5*     |                                                                                                                                     |
 |     10:30-11 *Coffee break*     |                                                                                                                                     |
