@@ -27,6 +27,7 @@ punctuation. For example, in Jacy's pet/japanese.set file:
 
 ACE uses the REPP tokenizer (see [ReppTop](ReppTop)) to accomplish this.
 The above can be made into a REPP rule as follows (where → is a tab
-character and ▁ is a space):
+character and ▁ is a space; note that special characters may need to be
+escaped):
 
- !\[!"&'()\*+,-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
+ !\[!"&'()\*+,\\-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
