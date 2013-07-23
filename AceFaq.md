@@ -17,3 +17,16 @@ memory that will be needed for runtime processing. For complex grammars,
 this can be a few hundred megabytes. The advantage of this is that ACE
 can start up and be ready to parse or generate in a matter of a few
 milliseconds, if the file is in cache.
+
+-   **Why isn't ACE stripping punctuation like the LKB or PET?**
+
+The LKB and PET have their own idiosyncratic methods for stripping
+punctuation. For example, in Jacy's pet/japanese.set file:
+
+ punctuation-characters := "!\\"!&'()\*+,-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆" 
+
+ACE uses the REPP tokenizer (see [ReppTop](ReppTop)) to accomplish this.
+The above can be made into a REPP rule as follows (where → is a tab
+character and ▁ is a space):
+
+ !\[!"&'()\*+,-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
