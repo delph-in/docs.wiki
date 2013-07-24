@@ -9,8 +9,7 @@ presented:
 
 -   [Formalisms](http://moin.delph-in.net/DelphinTutorial/Formalism)
 
--   [Grammars and The
-    Matrix](http://moin.delph-in.net/DelphinTutorial/Grammars)
+-   [Grammars](http://moin.delph-in.net/DelphinTutorial/Grammars)
 
 -   [Processors](http://moin.delph-in.net/DelphinTutorial/Processing)
 
