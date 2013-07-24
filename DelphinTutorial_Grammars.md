@@ -64,7 +64,7 @@ structure rules).
 
 The structures licensed by DELPH-IN grammars are attribute-value
 matrices, which tend to be very large. The LKB (see
-[LKB](/DelphinTutorial/Processors)) provides support for interactively
+[LKB](DelphinTutorial_Processing)) provides support for interactively
 exploring these structures. In general, the most commonly used display
 formats are CFG-like trees, with node labels abbreviating the feature
 structures at the nodes and the various formats for displaying the MRS
