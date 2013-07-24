@@ -32,12 +32,59 @@ In addition, there are also two further categories of grammar entities:
 
 The constraints on the grammar entities are largely inherited from the
 **type hierarchy**. The type hierarchies in DELPH-IN grammars are
-singly-rooted and conform to the **closed world assumption**. Most of
-the work in developing a DELPH-IN grammar involves creating and
-maintaining the type hierarchy.
+singly-rooted, allow (and make extensive use of ) **multiple
+inheritance** and conform to the **closed world assumption** (no new
+types are created a runtime). Most of the work in developing a DELPH-IN
+grammar involves creating and maintaining the type hierarchy.
+
+Though the type hierarchy is formally one large system, notionally it
+can be seen as involving three main classes of types:
+
+-   **lexical types** inherited by lexical entries
+
+-   **construction types** inherited by phrase structure rules and
+    lexical rules
+
+-   ancillary types used in the definition of both of the above
+
+## Linguistic Characterization
+
+DELPH-IN grammars are couched within the framework of HPSG. This
+framework is characterized by what Sag, Wasow and Bender (2003) call
+**constraint-based lexicalism**. It is a mono-stratal theory, in which
+input strings are assigned structures (or rejected) in a single layer of
+processing (no mapping trees to trees); all constraints are declarative;
+and lexical entries contain rich information (largely inherited from
+lexical types). In contrast to classical HPSG's sparse set of
+grammatical schemata (and consistent with much recent theoretical work),
+DELPH-IN grammars posit a rich collection of **constructions** (phrase
+structure rules).
 
 ## Structures
 
+The structures licensed by DELPH-IN grammars are attribute-value
+matrices, which tend to be very large. The LKB (see
+[LKB](/DelphinTutorial/Processors)) provides support for interactively
+exploring these structures. In general, the most commonly used display
+formats are CFG-like trees, with node labels abbreviating the feature
+structures at the nodes and the various formats for displaying the MRS
+associated with a node (usually the root).
+
 ## Treebanks
+
+Mature DELPH-IN grammars have associated **treebanks**, i.e.,
+collections of text for which one analysis per sentence has been
+selected by hand in the [Redwoods](RedwoodsTop) style.
+
+The result of processing an input string in the analysis direction with
+a DELPH-IN grammar and one of the associated processors, if successful,
+is a **parse forest** giving all or a subset of the analyses licensed by
+the grammar. The **treebanking tools**
+([ItsdbTreebanking](ItsdbTreebanking) and the new full-forest
+treebanker) calculate **discriminants** (syntactic or semantic) each of
+which divide the parse forest in two. Annotators select trees by
+choosing among these discriminants. Treebanks are important for training
+parse selection models as well as for documenting grammar coverage in
+regression testing.
 
 ## Creating new grammars
