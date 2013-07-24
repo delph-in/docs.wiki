@@ -11,6 +11,6 @@ presented:
 
 -   [Grammars](DelphinTutorial_Grammars)
 
--   [Processors](DelphinTutorial_Processing)
+-   [Processing](DelphinTutorial_Processing)
 
 -   [Distributions](DelphinTutorial_Distribution)
