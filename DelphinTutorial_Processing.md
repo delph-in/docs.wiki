@@ -5,3 +5,5 @@
 # PET: Platform for Efficient Experimentation with HPSG Processing Techniques
 
 # Other Engines
+
+= Typical Run-time Pipeline (Analysis Direction) =
