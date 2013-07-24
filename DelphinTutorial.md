@@ -7,10 +7,10 @@ novices. The 2013 tutorial was presented by [EmilyBender](EmilyBender)
 and [StephanOepen](StephanOepen). Following is a summary of the material
 presented:
 
--   [Formalisms](http://moin.delph-in.net/DelphinTutorial/Formalism)
+-   [Formalisms](DelphinTutorial_Formalism)
 
--   [Grammars](http://moin.delph-in.net/DelphinTutorial/Grammars)
+-   [Grammars](DelphinTutorial_Grammars)
 
--   [Processors](http://moin.delph-in.net/DelphinTutorial/Processing)
+-   [Processors](DelphinTutorial_Processing)
 
--   [Distributions](http://moin.delph-in.net/DelphinTutorial/Distribution)
+-   [Distributions](DelphinTutorial_Distribution)
