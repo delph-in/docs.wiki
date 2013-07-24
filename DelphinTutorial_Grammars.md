@@ -1,5 +1,10 @@
 # DELPH-IN Grammars
 
+The [GrammarCatalog](/GrammarCatalog) page gives an overview of the
+existing DELPH-IN grammars.
+
+## Overview
+
 A DELPH-IN grammar consists of a set of **grammar entities** which
 together license a set of strings together with linguistic structures
 for each string representing morphological, syntactic and semantic
@@ -24,3 +29,15 @@ In addition, there are also two further categories of grammar entities:
     output as a parse
 
 -   **node labels** used in the display of abbreviated trees
+
+The constraints on the grammar entities are largely inherited from the
+**type hierarchy**. The type hierarchies in DELPH-IN grammars are
+singly-rooted and conform to the **closed world assumption**. Most of
+the work in developing a DELPH-IN grammar involves creating and
+maintaining the type hierarchy.
+
+## Structures
+
+## Treebanks
+
+## Creating new grammars
