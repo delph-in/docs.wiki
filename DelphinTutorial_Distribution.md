@@ -1,5 +1,7 @@
 # Background
 
+-   DELPH-IN is committed to open source distribution
+
 # LinGO Builds
 
 # (Open) VirtualBox Appliance
