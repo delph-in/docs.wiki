@@ -2,6 +2,50 @@
 
 # MRS: Minimal-Recursion Semantics
 
+MRS (Copestake et al 2005) is a system of semantic representations which
+designed to support flexible underspecification, notably of **quantifier
+scope**. These underspecified representations can be taken as a
+description language for other kinds of semantic representations, e.g.,
+predicate logic with generalized quantifiers.
+
+The semantic information associated with a node in a parse tree is
+called **an MRS**. An MRS consists of a bag (implemented as a list) of
+**elementary predications** (also called **eps**). Each ep has a
+**label** (aka **handle**), a **predicate symbol** (or **PRED** or
+**rel**) and a list of **arguments**. One of those arguments is
+distinguished as the **characteristic variable** (an **index**, which
+can be either an **event** variable or a **referential index**,
+depending on the type of the ep). The value of the other arguments may
+be:
+
+-   the characteristic variable of another ep,
+
+-   the label of another ep,
+
+-   or a handle related via a handle constraint to the label of another
+    ep
+
+-   a **semarg** (index or handle) not linked elsewhere in the structure
+
+The [formatting conventions](RmrsPos) for predicate symbols allow them
+to encode **lemma**, **part of speech**, and additional **coarse sense
+distinctions** as well as distinguishing between **lexical predicates**
+(associated with particular lexical entries) and **grammar predicates**
+(or **gpreds**) introduced by grammatical rules.
+
+\[TODO: Create graphic with a short MRS with the various pieces
+labeled.\]
+
+\[TODO: Explain MRS, RMRS, DMRS, and EDS.\]
+
+While MRS in the first instance is a formalism, the name can also be
+taken to refer to the collection of analyses that have been developed
+using this formalism, the vast majority of which are encoded in DELPH-IN
+grammars, especially the [ERG](ErgTop). Documentation of these analyses
+is under way (see [ErgSemantics](ErgSemantics)), and the analyses are
+often the topic of [discussion](RmrsDiscussions) at DELPH-IN summits and
+smaller meetings.
+
 # DTFS: DELPH-IN Typed Feature Structure Logic
 
 One of the early accomplishments of DELPH-IN partners was agreement on a
