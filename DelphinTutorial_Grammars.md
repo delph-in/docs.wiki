@@ -1,6 +1,6 @@
 # DELPH-IN Grammars
 
-The [GrammarCatalog](/GrammarCatalog) page gives an overview of the
+The [GrammarCatalogue](GrammarCatalogue) page gives an overview of the
 existing DELPH-IN grammars.
 
 ## Overview
