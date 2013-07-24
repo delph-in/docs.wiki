@@ -33,6 +33,10 @@ distinctions** as well as distinguishing between **lexical predicates**
 (associated with particular lexical entries) and **grammar predicates**
 (or **gpreds**) introduced by grammatical rules.
 
+Note that DELPH-IN grammars typically do not make sense distinctions in
+MRS predicate symbols unless the sense distinction correlates with
+morphosyntactic differences between lexical entries.
+
 \[TODO: Create graphic with a short MRS with the various pieces
 labeled.\]
 
