@@ -88,3 +88,18 @@ parse selection models as well as for documenting grammar coverage in
 regression testing.
 
 ## Creating new grammars
+
+The [Grammar Matrix](http://www.delph-in.net/matrix) provides support
+for creating additional DELPH-IN style grammars. The **Matrix** consists
+of a **core grammar** shared by all Matrix-derived grammars and a set of
+**libraries** of analyses of cross-linguistically variable phenomena.
+These libraries are accessed through the [customization
+system](http://www.delph-in.net/matrix) which elicits a high-level
+linguistic description from the user and outputs a working DELPH-IN
+style fragment. The analyses provided by the customization system and
+best practices for accessing them are documented in the pages under
+[MatrixDocTop](MatrixDocTop).
+
+Grammar writers beginning new grammars and interested in systematic
+exploration of the analysis space are encouraged to explore the CLIMB
+methodology (see [ClimbTop](ClimbTop)).
