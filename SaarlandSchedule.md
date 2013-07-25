@@ -40,7 +40,7 @@ Contact Emily and Francis with suggestions for changes.
 |            9:00-9:25            | The parse tree / constituent tree distinction in a computational grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa) |
 |            9:25-9:50            |                                                  MMT with ICONS and ACE (Sanghoun)                                                  |
 |           9:50-10:10            |                                             Lisbon site update: New projects (António)                                              |
-|           10:10-10:25           |                                             Site update Saarbruecken/DFKI (Yi or Hans)                                              |
+|           10:10-10:25           |                                             Site update Saarbruecken/DFKI (Hans or Yi)                                              |
 |           10:25-10:40           |                                                     Site update LLF (Berthold)                                                      |
 |   10:40-11:10 *Coffee break*    |                                                                                                                                     |
 | 11:10-12:50 *Plenary Session 6* |                                                                                                                                     |
