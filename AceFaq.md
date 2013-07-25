@@ -4,11 +4,15 @@
     errors.**
 
 You may inadvertently be using a very old copy of ACE. If you have
-installed the LOGON distribution, there is probably an **ace** binary on
-your PATH which dates to roughly 2005. Try invoking a modern copy of ACE
-by its full path. Modern versions of ACE support the -V command-line
-option to report the version; if your ACE does not recognize the -V
-option, it is too old to be useful.
+installed an older version of the LOGON distribution (dating to before
+mid-June 2013), there used to be an **ace** binary on your PATH which
+dates to roughly 2005. Current versions of the LOGON tree include
+up-to-date ACE binaries (invoked through a wrapper script called
+‘answer’; see the [LogonAnswer](LogonAnswer) page). Or, if you have a
+locally installed binary, you may try invoking a modern copy of ACE by
+its full path. Modern versions of ACE support the -V command-line option
+to report the version; if your ACE does not recognize the -V option, it
+is too old to be useful.
 
 -   **Why are the compiled grammar images so big?**
 
@@ -20,8 +24,11 @@ milliseconds, if the file is in cache.
 
 -   **Why isn't ACE stripping punctuation like the LKB or PET?**
 
-The LKB and PET have their own idiosyncratic methods for stripping
-punctuation. For example, in Jacy's pet/japanese.set file:
+The LKB and PET used to have their own idiosyncratic methods for
+stripping punctuation, pre-dating the inclusion of Regular
+Expression-Based Pre-Processing (REPP) rules as part of each grammar.
+Older grammars may not have been upgraded yet for REPP usage. For
+example, in Jacy's pet/japanese.set file:
 
  punctuation-characters := "!\\"!&'()\*+,-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆" 
 
