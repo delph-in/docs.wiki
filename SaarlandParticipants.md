@@ -5,7 +5,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
 
--   [TaniaAvgustinova](TaniaAvgustinova) (July 29 to Aug 2)
+-   [TaniaAvgustinova](TaniaAvgustinova) (July 29 to Aug 2, commuting
+    from SB)
 
 -   [TimBaldwin](TimBaldwin) (attending, 29-jul to 2-aug)
 
