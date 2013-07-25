@@ -2244,6 +2244,7 @@
     Ponderosa
     ponytest.com
     pops.pp.ru
+    poradnia\.pl
     portedeurope\.org
     post.baidu.com
     posters?-?shop.us
@@ -2774,6 +2775,7 @@
     timead.net
     timeguru.org
     timescooter.com
+    timmathews.com
     tips-1a.de
     tire-cn.com
     tits-center.com
