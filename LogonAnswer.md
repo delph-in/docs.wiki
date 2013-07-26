@@ -50,37 +50,9 @@ select remaining unannotated items by virtue of a TSQL condition).
 
 # Known Issues
 
-Edge identifiers in full ACE derivations (as reported to [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb)) are not unique in the context
-of one input to the parser-generator; this means that ‘classic’ [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) treebanking tools (i.e.
-tree-based annotation, using syntactic or semantic discriminants) cannot
-be used on these profiles.
-
-The ACE parser-generator does not (yet) report the token lattices
-(before and after token mapping, i.e. the tsdb(1) fields ‘p-input’ and
-‘p-tokens’) to [\[incr tsdb()\]](http://www.delph-in.net/itsdb); both in
-exporting and post-processing results as well as in regression testing
-(or cross-platform comparison), precise token information is often
-desirable.
-
-The exact interpretation of the ‘--best’ and ‘--limit’ parameters
-remains to be defined for forest-based parsing-generating (unlike in the
-classic setups, a ‘--limit’ of 0 should probably mean recording no
-derivations, rather than an unlimited number of them; arguably, this
-interpretation should also be applied retroactively to n-best
-parsing-generating).
-
 Resource limit specifications through command-line options to the LOGON
 parse or generate scripts (i.e. --time, --memory, and --edges) are not
 communicated to the ACE parser-generator.
-
-Derivations deposited in [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) profiles upon successful forest
-disambiguation fail to preserve the token identifiers (from the entries
-of the original forest), which may not matter to many downstream
-applications but would be a missing link in the conversion of ERG
-derivations to PTB-style tokenization.
 
 Use of the Answer treebanking tool for updates from an existing ‘gold’
 profile presupposes prior normalization of the ‘gold’ profile, i.e. the
@@ -93,6 +65,10 @@ successful. [\[incr tsdb()\]](http://www.delph-in.net/itsdb) provides
 the flag ‘*Trees\|Switches\|Update Flag Failures*’ (on by default, but
 currently not communicated to the external treebanking tool) to make it
 easy to select the sub-set of remaining items that require annotation.
+(As of July 26 2013, the treebanking tool flags these by setting
+t-active = -1, but for some reason [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) is currently unwilling to apply
+a TSQL condition to the FFTB invocation).
 
 The &lt;Control-G&gt; or &lt;Control-C&gt; key bindings in the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) podium are not yet enabled
