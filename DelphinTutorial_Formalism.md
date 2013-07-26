@@ -48,15 +48,15 @@ labeled.\]
 
 While MRSs are the primary objects of meaning representation in
 DELPH-IN grammars, a number of variants have been defined throughout the
-years. [Elementary Dependency Structures](RmrsEds) (EDS) reduce the bag
-of EPs and argument structure to a variable-free dependency graph.
-Robust Minimal Recursion Semantics (RMRS) further decomposes individual
-EPs (into sets of predications, one per argument in the original EP,
-linked together through a unique **anchor** assumed for each EP), to
-also allow underspecification of argument roles. Dependency MRS (DRMS)
-overlays the EDS graph with additional information about label
-(in)equalities among EPs, to allow interconversion between the original
-MRS and its variable-free form.
+years. [Elementary Dependency Structures](RmrsEds) (**EDS**) reduce the
+bag of EPs and argument structure to a variable-free dependency graph.
+Robust Minimal Recursion Semantics (**RMRS**) further decomposes
+individual EPs (into sets of predications, one per argument in the
+original EP, linked together through a unique **anchor** assumed for
+each EP), to also allow underspecification of argument roles. Dependency
+MRS (**DRMS**) overlays the EDS graph with additional information about
+label (in)equalities among EPs, to allow interconversion between the
+original MRS and its variable-free form.
 
 While MRS in the first instance is a formalism, the name can also be
 taken to refer to the collection of analyses that have been developed
