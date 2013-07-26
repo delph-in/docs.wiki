@@ -9,7 +9,7 @@ description language for other kinds of semantic representations, e.g.,
 predicate logic with generalized quantifiers.
 
 The semantic information associated with an HPSG sign is called **an
-MRS**; albeit typically constructed through unification of typed feature
+MRS**. While typically constructed through unification of typed feature
 structures (in parsing or generation), MRSs formally are not feature
 structures (or objects in the DELPH-IN Typed Feature Structure Logic;
 see below). An MRS consists of a bag (i.e. unordered multi-set) of
