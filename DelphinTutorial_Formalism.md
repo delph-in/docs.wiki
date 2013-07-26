@@ -17,10 +17,10 @@ see below). An MRS consists of a bag (i.e. unordered multi-set) of
 **label** (aka **handle**), a **predicate symbol** (or **PRED** or
 **relation**) and a list of **arguments**. In many EPs (and in some
 grammars increasingly in all EPs), one of those arguments can be
-considered a **distinguished variable** (sometimes called an **index**,
-which can be either an **event** variable or a **referential index**,
-depending on the type of the EP, or **characteristic variable**). The
-value of the other arguments may be:
+considered a **distinguished variable** (or **characteristic
+variable**). Depending on the type of the EP, this can be either an
+**event** variable or a **referential index** (the two primary subtypes
+of **index**). The value of the other arguments may be:
 
 -   the distinguished variable of another EP,
 
