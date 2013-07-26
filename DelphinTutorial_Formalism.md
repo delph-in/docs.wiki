@@ -3,35 +3,41 @@
 # MRS: Minimal-Recursion Semantics
 
 MRS (Copestake et al 2005) is a system of semantic representations which
-designed to support flexible underspecification, notably of **quantifier
-scope**. These underspecified representations can be taken as a
+is designed to support underspecification, notably of **quantifier
+scope**. Such underspecified representations can be taken as a
 description language for other kinds of semantic representations, e.g.,
 predicate logic with generalized quantifiers.
 
-The semantic information associated with a node in a parse tree is
-called **an MRS**. An MRS consists of a bag (implemented as a list) of
-**elementary predications** (also called **eps**). Each ep has a
+The semantic information associated with an HPSG sign is called **an
+MRS**; albeit typically constructed through unification of typed feature
+structures (in parsing or generation), MRSs formally are not feature
+structures (or objects in the DELPH-IN Typed Feature Structure Logic;
+see below). An MRS consists of a bag (i.e. unordered multi-set) of
+**elementary predications** (also called **EPs**). Each EP has a
 **label** (aka **handle**), a **predicate symbol** (or **PRED** or
-**rel**) and a list of **arguments**. One of those arguments is
-distinguished as the **characteristic variable** (an **index**, which
-can be either an **event** variable or a **referential index**,
-depending on the type of the ep). The value of the other arguments may
-be:
+**relation**) and a list of **arguments**. In many EPs (and in some
+grammars increasingly in all EPs), one of those arguments can be
+considered a **distinguished variable** (sometimes called an **index**,
+which can be either an **event** variable or a **referential index**,
+depending on the type of the EP, or **characteristic variable**). The
+value of the other arguments may be:
 
--   the characteristic variable of another ep,
+-   the distinguished variable of another EP,
 
--   the label of another ep,
+-   the label of another EP,
 
--   or a handle related via a handle constraint to the label of another
-    ep
+-   a handle related via a handle constraint to the label of another EP,
+    or
 
 -   a **semarg** (index or handle) not linked elsewhere in the structure
 
 The [formatting conventions](RmrsPos) for predicate symbols allow them
 to encode **lemma**, **part of speech**, and additional **coarse sense
 distinctions** as well as distinguishing between **lexical predicates**
-(associated with particular lexical entries) and **grammar predicates**
-(or **gpreds**) introduced by grammatical rules.
+(typically associated with particular lexical entries, where the
+lemmatized surface form occurs in the predicate symbol) and **grammar
+predicates** (or **gpreds**) introduced by grammatical rules or
+semantically decomposed lexical entries.
 
 Note that DELPH-IN grammars typically do not make sense distinctions in
 MRS predicate symbols unless the sense distinction correlates with
