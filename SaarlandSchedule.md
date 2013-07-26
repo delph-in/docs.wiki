@@ -36,7 +36,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   17:20-17:45                   |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
 |                   17:45-18:10                   |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
 |               **Tuesday 30 July**               |                                                                                                                                     |
-|           9-10:35 *Plenary Session 5*           |                                                                                                                                     |
+|   9-10:35 *Plenary Session 5* (Chair: Antske)   |                                                                                                                                     |
 |                    9:00-9:25                    | The parse tree / constituent tree distinction in a computational grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa) |
 |                    9:25-9:50                    |                                                  MMT with ICONS and ACE (Sanghoun)                                                  |
 |                   9:50-10:10                    |                                             Lisbon site update: New projects (António)                                              |
