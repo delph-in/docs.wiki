@@ -41,8 +41,8 @@ symbol** (or **pred** or **relation**) and a list of **arguments**. In
 many EPs (and in some grammars increasingly in all EPs), one of those
 arguments can be considered a **distinguished variable** (or
 **characteristic variable**). Depending on the type of the EP, this can
-be either an **event** variable or a **referential index** (the two
-primary subtypes of **index**). The value of the other arguments may be:
+be either an **event** variable or a **referential index** . The value
+of the other arguments may be:
 
 -   the distinguished variable of another EP,
 
