@@ -7,10 +7,10 @@ jargon for novices. The 2013 tutorial was presented by
 [EmilyBender](EmilyBender) and [StephanOepen](StephanOepen). Following
 is a summary of the material presented:
 
--   [Formalisms](DelphinTutorial_Formalism)
+-   [Processing](DelphinTutorial_Processing)
 
 -   [Grammars](DelphinTutorial_Grammars)
 
--   [Processing](DelphinTutorial_Processing)
+-   [Formalisms](DelphinTutorial_Formalism)
 
 -   [Distributions](DelphinTutorial_Distribution)
