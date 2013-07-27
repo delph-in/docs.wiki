@@ -9,6 +9,11 @@ Thesis reader [StephanOepen](StephanOepen).*
 *Spencer Rarrick helps with MaxEnt parse selection, generation, and
 testing with [Jacy](JacyTop).*
 
+*agree* is open-source software released under the MIT license.
+
+For SVN access and project information, please visit
+<https://agree.codeplex.com>.
+
 ## Abstract
 
 ### A new parser and generator for the DELPH-IN joint reference formalism
