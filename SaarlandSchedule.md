@@ -118,6 +118,8 @@ Contact Emily and Francis with suggestions for changes.
 
 -   ATM (E, H, A)
 
+-   [DeepBank](DeepBank) packaging (dan, yi, oe)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SIG\]
