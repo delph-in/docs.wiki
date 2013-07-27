@@ -50,7 +50,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   12:25-12:50                    |                                           Annotated corpus for phenomenon detection (Ned)                                           |
 |          12:50-13:50 *Lunch* (on site)           |                                                                                                                                     |
 |         13:40-13:50 *Plenary Session 7*          |                                                                                                                                     |
-|                   13:50-14:15                    |                          [ERG Semantic Documentation](ErgSemantics): Progress report & outlook (Emily, oe)                          |
+|                   13:50-14:15                    |                       [ERG Semantic Documentation](ErgSemantics): Progress report & outlook (Emily, oe, Dan)                        |
 |                   14:15-14:35                    |                      Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD) [PaperCuts](PaperCuts)                      |
 |                   14:35-14:55                    |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
 |                   14:55-15:20                    |                                                        CLIMB Update (Antske)                                                        |
