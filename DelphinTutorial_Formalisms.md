@@ -18,9 +18,9 @@ that are inherited and applied both at compilation and at run-time (e.g.
 when two types unify to a more specific, constraint-introducing
 subtype). HPSG well-formedness principles, immediate dominance schemata,
 and constituent ordering constraints are all spelled out in the type
-hierarchy (and cross-multiplied), yielding a set of phrase structure
-schemata that can be interpreted as rewrite rules over complex (typed
-feature structure) categories by a suitable parser or generator.
+hierarchy (and cross-multiplied), yielding a set of phrase structure and
+lexical rules that can be interpreted as rewrite rules over complex
+(typed feature structure) categories by a suitable parser or generator.
 
 # MRS: Minimal-Recursion Semantics
 
