@@ -1,5 +1,27 @@
 # HPSG: Head-Driven Phrase Structure Grammar
 
+Strictly speaking, not a formalism but primarily a linguistic theory.
+See brief linguistic characterisation on the DelphinTutorial/Grammars
+page.
+
+# DTFS: DELPH-IN Typed Feature Structure Logic
+
+One of the early accomplishments of DELPH-IN partners was agreement on a
+joint reference formalism (i.e. a ‘designer logic’ for typed feature
+structures), blending elements of the formalisms proposed in Carpenter
+(1992), Copestake (1992), and Krieger & Schäfer (1994). The joint
+descriptive formalism can be informally characterized as a closed-world,
+conjunctive-only, multiple inheritance type system that enforces strong
+typing and strict appropriateness, but allows types to be associated
+with arbitrary (complex) constraints that are inherited and applied both
+at compilation and at run-time (e.g. when two types unify to a more
+specific, constraint-introducing subtype). HPSG well-formedness
+principles, immediate dominance schemata, and constituent ordering
+constraints are all spelled out in the type hierarchy (and cross-
+multiplied), yielding a set of phrase structure schemata that can be
+interpreted as rewrite rules over complex (typed feature structure)
+categories by a suitable parser or generator.
+
 # MRS: Minimal-Recursion Semantics
 
 MRS (Copestake et al 2005) is a system of semantic representations which
@@ -65,24 +87,6 @@ grammars, especially the [ERG](ErgTop). Documentation of these analyses
 is under way (see [ErgSemantics](ErgSemantics)), and the analyses are
 often the topic of [discussion](RmrsDiscussions) at DELPH-IN summits and
 smaller meetings.
-
-# DTFS: DELPH-IN Typed Feature Structure Logic
-
-One of the early accomplishments of DELPH-IN partners was agreement on a
-joint reference formalism (i.e. a ‘designer logic’ for typed feature
-structures), blending elements of the formalisms proposed in Carpenter
-(1992), Copestake (1992), and Krieger & Schäfer (1994). The joint
-descriptive formalism can be informally characterized as a closed-world,
-conjunctive-only, multiple inheritance type system that enforces strong
-typing and strict appropriateness, but allows types to be associated
-with arbitrary (complex) constraints that are inherited and applied both
-at compilation and at run-time (e.g. when two types unify to a more
-specific, constraint-introducing subtype). HPSG well-formedness
-principles, immediate dominance schemata, and constituent ordering
-constraints are all spelled out in the type hierarchy (and cross-
-multiplied), yielding a set of phrase structure schemata that can be
-interpreted as rewrite rules over complex (typed feature structure)
-categories by a suitable parser or generator.
 
 # REPP: RegularExpression-Based Pre-Processing
 
