@@ -16,14 +16,14 @@ Contact Emily and Francis with suggestions for changes.
 |                   10:20-10:35                    |                                              Site Update (MPhil work) Cambridge (Ann)                                               |
 |                   10:35-10:50                    |                                                       Site Update UW (Emily)                                                        |
 |            10:50-11:20 *Coffee break*            |                                                                                                                                     |
-|    11:20-13:00 *Plenary Session 2* (Chair: )     |                                                                                                                                     |
+| 11:20-13:00 *Plenary Session 2* (Chair: Petter)  |                                                                                                                                     |
 |                   11:20-11:35                    |                                                        Site Update UiO (oe)                                                         |
 |                   11:35-11:55                    |                                                   Site Update Barcelona (Montse)                                                    |
 |                   11:55-12:15                    |                                                        BURGER Update (Petya)                                                        |
 |                   12:15-12:40                    |                                               Linked Open Data and DELPH-IN (Antske)                                                |
 |                   12:40-13:00                    |                        Discussion: [ERG/WordNet Linking](LexsemMapping) (Moderator: Francis, Scribe: Liling)                        |
 |          13:00-14:00 *Lunch* (on site)           |                                                                                                                                     |
-|    14:00-16:00 *Plenary Session 3* (Chair: )     |                                                                                                                                     |
+|  14:00-16:00 *Plenary Session 3* (Chair: Tania)  |                                                                                                                                     |
 |                   14:00-14:30                    |         Discussion: [SEM-I](RmrsSemi) history, future, cross-linguistic harmonization (Moderator: UW-TBD, Scribe: Woodley)          |
 |                   14:30-14:55                    |                              Sentence Realization with Unlexicalized Tree Linearization Grammars (Rui)                              |
 |                   14:55-15:20                    |                                                      Sprinter Project (Walter)                                                      |
