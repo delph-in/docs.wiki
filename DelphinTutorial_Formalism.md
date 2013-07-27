@@ -34,24 +34,25 @@ The semantic information associated with an HPSG sign is called **an
 MRS**. While typically constructed through unification of typed feature
 structures (in parsing or generation), MRSs formally are not feature
 structures (or objects in the DELPH-IN Typed Feature Structure Logic;
-see below). An MRS consists of a bag (i.e. unordered multi-set) of
-**elementary predications** (also called **EPs**) and a bag of **handle
-constraints**. Each EP has a **label** (aka **handle**), a **predicate
-symbol** (or **pred** or **relation**) and a list of **arguments**. In
-many EPs (and in some grammars increasingly in all EPs), one of those
-arguments can be considered a **distinguished variable** (or
-**characteristic variable**). Depending on the type of the EP, this can
-be either an **event** variable or a **referential index** . The value
-of the other arguments may be:
+see below). An MRS consists of:
 
--   the distinguished variable of another EP,
+-   a distinguished label, called the top handle
 
--   the label of another EP,
+-   a bag (i.e. unordered multi-set) of **elementary predications**
+    (also called **EPs**)
 
--   a handle related via a handle constraint to the label of another EP,
-    or
+-   and a bag of **handle constraints**
 
--   a **semarg** (index or handle) not linked elsewhere in the structure
+Each EP has a **label** (aka **handle**), a **predicate symbol** (or
+**pred** or **relation**) and a list of **arguments**. In many EPs (and
+in some grammars increasingly in all EPs), one of those arguments can be
+considered a **distinguished variable** (or **characteristic
+variable**). Depending on the type of the EP, this can be either an
+**event** variable or a **referential index** . The value of the other
+arguments may be either a handle or a variable. Handle-valued arguments
+are typically either the label of another EP or related via a handle
+constraint to the label of another EP. Variable-valued arguments are
+typically distinguished variables of other EPs within the same MRS.
 
 The [formatting conventions](RmrsPos) for predicate symbols allow them
 to encode **lemma**, **part of speech**, and additional **coarse sense
