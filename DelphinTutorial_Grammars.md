@@ -2,8 +2,8 @@
 
 The [GrammarCatalogue](GrammarCatalogue) page gives an overview of the
 existing DELPH-IN grammars, including the
-\[<http://www.delph-in.net/erg%7CERG>\] and many other grammars ranging
-in size from broad-coverage to experimental.
+[ERG](http://www.delph-in.net/erg) and many other grammars ranging in
+size from broad-coverage to experimental.
 
 ## Overview
 
