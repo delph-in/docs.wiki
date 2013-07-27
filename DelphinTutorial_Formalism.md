@@ -35,14 +35,14 @@ MRS**. While typically constructed through unification of typed feature
 structures (in parsing or generation), MRSs formally are not feature
 structures (or objects in the DELPH-IN Typed Feature Structure Logic;
 see below). An MRS consists of a bag (i.e. unordered multi-set) of
-**elementary predications** (also called **EPs**). Each EP has a
-**label** (aka **handle**), a **predicate symbol** (or **pred** or
-**relation**) and a list of **arguments**. In many EPs (and in some
-grammars increasingly in all EPs), one of those arguments can be
-considered a **distinguished variable** (or **characteristic
-variable**). Depending on the type of the EP, this can be either an
-**event** variable or a **referential index** (the two primary subtypes
-of **index**). The value of the other arguments may be:
+**elementary predications** (also called **EPs**) and a bag of **handle
+constraints**. Each EP has a **label** (aka **handle**), a **predicate
+symbol** (or **pred** or **relation**) and a list of **arguments**. In
+many EPs (and in some grammars increasingly in all EPs), one of those
+arguments can be considered a **distinguished variable** (or
+**characteristic variable**). Depending on the type of the EP, this can
+be either an **event** variable or a **referential index** (the two
+primary subtypes of **index**). The value of the other arguments may be:
 
 -   the distinguished variable of another EP,
 
