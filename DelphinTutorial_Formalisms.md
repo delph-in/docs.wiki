@@ -83,10 +83,10 @@ original MRS and its variable-free form.
 While MRS in the first instance is a formalism, the name can also be
 taken to refer to the collection of analyses that have been developed
 using this formalism, the vast majority of which are encoded in DELPH-IN
-grammars, especially the [ERG](ErgTop). Documentation of these analyses
-is under way (see [ErgSemantics](ErgSemantics)), and the analyses are
-often the topic of [discussion](RmrsDiscussions) at DELPH-IN summits and
-smaller meetings.
+grammars, especially the [ERG](http://www.delph-in.net/erg).
+Documentation of these analyses is under way (see
+[ErgSemantics](ErgSemantics)), and the analyses are often the topic of
+[discussion](RmrsDiscussions) at DELPH-IN summits and smaller meetings.
 
 # REPP: RegularExpression-Based Pre-Processing
 
