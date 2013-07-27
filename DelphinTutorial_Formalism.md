@@ -1,8 +1,8 @@
 # HPSG: Head-Driven Phrase Structure Grammar
 
 Strictly speaking, not a formalism but primarily a linguistic theory.
-See brief linguistic characterisation on the DelphinTutorial/Grammars
-page.
+See brief linguistic characterisation on the
+[DelphinTutorial/Grammars](DelphinTutorial_Grammars) page.
 
 # DTFS: DELPH-IN Typed Feature Structure Logic
 
