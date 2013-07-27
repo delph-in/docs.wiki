@@ -14,7 +14,7 @@ Contact Emily and Francis with suggestions for changes.
 |                    9:40-10:05                    |                                                    Site Update NTU/NTT (Francis)                                                    |
 |                   10:05-10:20                    |                                                    Site Update Trondheim (Lars)                                                     |
 |                   10:20-10:35                    |                                              Site Update (MPhil work) Cambridge (Ann)                                               |
-|                   10:35-10:50                    |                                                       Site Update UW (Emily)                                                        |
+|                   10:35-10:50                    |                                                  Site Update UW (& beyond) (Emily)                                                  |
 |            10:50-11:20 *Coffee break*            |                                                                                                                                     |
 | 11:20-13:00 *Plenary Session 2* (Chair: Petter)  |                                                                                                                                     |
 |                   11:20-11:35                    |                                                        Site Update UiO (oe)                                                         |
