@@ -11,6 +11,6 @@ is a summary of the material presented:
 
 -   [Grammars](DelphinTutorial_Grammars)
 
--   [Formalisms](DelphinTutorial_Formalism)
+-   [Formalisms](DelphinTutorial_Formalisms)
 
--   [Distributions](DelphinTutorial_Distribution)
+-   [Distributions](DelphinTutorial_Distributions)
