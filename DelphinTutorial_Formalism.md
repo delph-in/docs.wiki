@@ -66,8 +66,7 @@ Note that DELPH-IN grammars typically do not make sense distinctions in
 MRS predicate symbols unless the sense distinction correlates with
 morphosyntactic differences between lexical entries.
 
-\[TODO: Create graphic with a short MRS with the various pieces
-labeled.\]
+<img src="http://faculty.washington.edu/ebender/dogbarks.jpg" title="http://faculty.washington.edu/ebender/dogbarks.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/dogbarks.jpg" />
 
 While MRSs are the primary objects of meaning representation in
 DELPH-IN grammars, a number of variants have been defined throughout the
