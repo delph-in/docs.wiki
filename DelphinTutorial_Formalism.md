@@ -36,7 +36,7 @@ structures (in parsing or generation), MRSs formally are not feature
 structures (or objects in the DELPH-IN Typed Feature Structure Logic;
 see below). An MRS consists of a bag (i.e. unordered multi-set) of
 **elementary predications** (also called **EPs**). Each EP has a
-**label** (aka **handle**), a **predicate symbol** (or **PRED** or
+**label** (aka **handle**), a **predicate symbol** (or **pred** or
 **relation**) and a list of **arguments**. In many EPs (and in some
 grammars increasingly in all EPs), one of those arguments can be
 considered a **distinguished variable** (or **characteristic
