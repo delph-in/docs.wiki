@@ -23,5 +23,3 @@ in the ERG and the PET parser):
 # Other Engines
 
 # Parse and Realization Ranking
-
-# Typical Run-time Pipeline (Analysis Direction)
