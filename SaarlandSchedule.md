@@ -49,7 +49,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   12:00-12:25                    |                                       Combining Deep NLP with Temporal Extraction (Francisco)                                       |
 |                   12:25-12:50                    |                                           Annotated corpus for phenomenon detection (Ned)                                           |
 |          12:50-13:50 *Lunch* (on site)           |                                                                                                                                     |
-|         13:40-13:50 *Plenary Session 7*          |                                                                                                                                     |
+|  13:40-13:50 *Plenary Session 7* (Chair: Mike)   |                                                                                                                                     |
 |                   13:50-14:15                    |                       [ERG Semantic Documentation](ErgSemantics): Progress report & outlook (Emily, oe, Dan)                        |
 |                   14:15-14:35                    |                      Discussion: Usability/ease of set-up (Moderator: Ann, Scribe: TBD) [PaperCuts](PaperCuts)                      |
 |                   14:35-14:55                    |                           Discussion: Packaging phenomena annotated corpora (Moderator: Ned, Scribe: TBD)                           |
@@ -72,7 +72,7 @@ Contact Emily and Francis with suggestions for changes.
 |          11-13:00 *Plenary Session 10*           |                                                                                                                                     |
 |                   11:00-11:25                    |                         Mapping MRS representations to Discourse Representation Structures (DRS) (Prescott)                         |
 |                   11:25-11:50                    |                                                     Statistical transfer (Mike)                                                     |
-|                   11:50-12:10                    |                     Discussion: Incorporating ICONS into DELPH-IN processors (Moderator: Sanghoun, Scribe: TBD)                     |
+|                   11:50-12:10                    |                    Discussion: Incorporating ICONS into DELPH-IN processors (Moderator: Sanghoun, Scribe: Mike)                     |
 |                   12:10-12:30                    |                   Discussion: Subsumption checks in generation (Moderator from: Emily, Woodley, Ann, Scribe: TBD)                   |
 |                   12:20-13:00                    |                                  SIG introduction and organization (Francis, Emily) See list below                                  |
 |          13:00-14:00 *Lunch* (on site)           |                                                                                                                                     |
