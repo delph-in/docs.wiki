@@ -63,3 +63,5 @@
 
 -   "If you're going to fake it, fake it properly." --- FCB as
     paraphrased by EMB
+
+-   Expectations shape interpretations --- FCB
