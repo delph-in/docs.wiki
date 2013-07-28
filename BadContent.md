@@ -533,6 +533,7 @@
     book-translation\.com
     boom.ru
     boom\.ru
+    boostfblikes\.com
     boylaser\.com
     breast-augmentation.top-big-tits.com
     briana-banks-dot.com
@@ -570,6 +571,7 @@
     buy-computer.us
     buy-computer-memory.net
     buy-discount-airline-tickets.com
+    buyfbservice\.com
     buy-hydrocodone.qn.com
     buy-hydrocodone-online.sinfree.net
     buy-hydrocodone-online.u4l.com
