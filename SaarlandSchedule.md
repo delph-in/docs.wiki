@@ -120,9 +120,11 @@ Contact Emily and Francis with suggestions for changes.
 
 -   [DeepBank](DeepBank) packaging (dan, yi, oe)
 
+-   ERG 1212 release party (dan, oe)
+
 ### Tutorials-type SIGs
 
--   Full forest treebanking (Woodley) \[SIG\]
+-   Full forest treebanking (Woodley) \[SrIG\]
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
