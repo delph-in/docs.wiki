@@ -124,6 +124,9 @@ Contact Emily and Francis with suggestions for changes.
 
 -   (Update) Processor Catalogue (oe, woodley, glenn)
 
+-   Revisiting reducing complexity (antske, can be short: e.g. a coffee
+    break discussion)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
