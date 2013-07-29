@@ -127,6 +127,9 @@ Contact Emily and Francis with suggestions for changes.
 -   Revisiting reducing complexity (antske, can be short: e.g. a coffee
     break discussion)
 
+-   MWE - specifically PARSEME and PARSEME/DELPH-IN
+    coordination/collaboration (Ann)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
