@@ -12,6 +12,7 @@ Contents
     1.  [Compositional Compound Nouns](#Compositional_Compound_Nouns)
     2.  [Non Compositional Compound
         Nouns](#Non_Compositional_Compound_Nouns)
+    3.  [Idioms](#Idioms)
 
 ## Single Words
 
@@ -116,7 +117,7 @@ it is easy.
      _2:_a_q⟨16:17⟩[BV x9]
      x9:_dog_n_1⟨18:21⟩[]
 
-The character mapping is a bit less direct, but thfinal mapping should
+The character mapping is a bit less direct, but the final mapping should
 be just:
 
     x6:_cat_n_1 = cat_n1
@@ -178,6 +179,17 @@ Here, we don't want the semantics "a dog that is hot", so:
 
 Ideally, the ERG should contain "hot dog" as a single entry, so that
 things map even better.
+
+### Idioms
+
+*X keeps tabs on Y*
+
+We don't really know how to mark the whole idiom (although the ERG
+recognizes it)
+
+*X doesn't know X's arse from X's elbow* "X is an idiot."
+
+How should we show this?
 
 Many more corner cases to come :-): "Sleeping Beauty: is sleep v or n",
 more complex MWEs, ... .
