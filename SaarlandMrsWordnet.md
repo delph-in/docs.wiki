@@ -11,7 +11,7 @@ Motivations:
 -   combine structural and lexical semantics so we can show semantic
     compatibility across languages
 
-Francis:
+**Francis:**
 
 -   There is a [SemCor](SemCor) mapping to DMRS on [SemCor](SemCor)
     page. There's a long tail of things where the representation in MRS
@@ -27,37 +27,64 @@ Francis:
     invisible quantifiers. If we use the ERG as tokenizers, then we are
     not using the words but the predicates.
 
-Ann: Is there anything useful in monolingual WN for closed class word?
+**Ann**: Is there anything useful in monolingual WN for closed class
+word?
 
-Francis: Closed class word are not in WN but things that have synonymy
-and adj like are in WN.
+**Francis**: Closed class word are not in WN but things that have
+synonymy and adj like are in WN.
 
-Ann: Is there anything useful in the linked WN?
+**Ann**: Is there anything useful in the linked WN?
 
-Francis: No, the assumption is that closed class words are not in WN.
+**Francis**: No, the assumption is that closed class words are not in
+WN.
 
-Francis:
+**Francis**:
 
 -   Complex semantics with decomposed things
     -   WN has here\_adv is diff from here\_n, but ERG diff is the
         presence of absence of loc\_nonsp.
 
-Woodley: All of the EP are there but the not all of them are marked with
-the WN tags?
+**Woodley**: All of the EP are there but the not all of them are marked
+with the WN tags?
 
-Emily: Why is that ideal to map one of the "here"?
+**Emily**: Why is that ideal to map one of the "here"?
 
-Francis: We want to "e10:loc\_nonsp = here\_a1" (scribe missed
+**Francis**: We want to "e10:loc\_nonsp = here\_a1" (scribe missed
 explanation)
 
-Ann: the decomposition only happens in such a way that some of the
+**Ann**: the decomposition only happens in such a way that some of the
 things in decompose. You don't need to bother to link to WN but we
 should rather characterize the elements of the decomposed things which
 are all the things with underscores "\_".
 
-Francis: We also don't want to lose info about "hereness", i.e.
+**Francis**: We also don't want to lose info about "hereness", i.e.
 "x11:place\_n = here\_n1"
 
-Slayden: How many predicates without the underscore?
+**Slayden**: How many predicates without the underscore?
 
-Dan: It's &gt;50 &lt; 1000
+**Dan**: It's &gt;50 &lt; 1000
+
+**Francis**: WN has very few superlative, things where they are
+lexically different. ERG splits this into more\_good, more\_bad. WN has
+very little to say about such adjectives.
+
+**Emily**: Is WN producing the same sense for "quick" and "quickly"?
+
+**Francis**: Maybe but they are linked. If there is an example where the
+range of senses between adv and adj then we will be losing information.
+
+**Francis**:
+
+-   For [MultiWord](/MultiWord) Expression (MWE), both ERG and WN has
+    gobble\_up
+
+-   Then we have the Noun-Noun compound, which we need to distinguish
+    between "hot dog" as one lexical item and "guard dog" as a composite
+    Noun-Noun compound
+
+**Ann**: It will be nice to have an inventory where these Noun-Noun
+compound occurs.
+
+**Francis**: It's mostly Noun-Noun compounds.
+
+**Francis**:
