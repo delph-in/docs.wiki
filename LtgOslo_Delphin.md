@@ -51,4 +51,31 @@ record and retrieve annotatons from earlier components in complex
 workflows. In the year to come, it is expected that the core
 DELPH-IN toolchain will be made available through the LAP.
 
-Finally, two
+Finally, two recent MSc projects at LTG have contributed to DELPH-IN
+advancement. [Solberg (2012)](https://www.duo.uio.no/handle/10852/34914)
+develops a generic infrastructure for extracting ‘*relevant linguistic
+content*’ from Wikipedia dumps, preparing a forthcoming new revision 2.0
+of the [WikiWoods](WikiWoods) Corpus, seeking to address some of the
+shortcomings in the (somewhat ad-hoc and overly surface-orientated)
+original procedure used in the construction of [WikiWoods](WikiWoods)
+1.0. A side-effect of this project is an updated definition of the
+[Grammar Markup Language](ErgGml), an attempt at allowing non-intrusive
+in-line mark-up of layout information that may be relevant to parsing.
+
+In another recently completed MSc thesis, [Fares
+(2013)](http://www.delph-in.net/2013/ltg/fares.pdf) applies machine
+learning (binary, CRF-based classification) to the tasks of
+*tokenization* (i.e. deciding on token boundaries, in either the
+PTB-like *initial* tokenization scheme, or the ERG-defined *lexical*
+scheme) and *lexical categorization* (i.e. assigning morpho-syntactic
+categories to lexical tokens). In this work, he advances the state of
+the art in PTB-style tokenization, achieves nearly 95% sentence accuracy
+for lexical tokenization, and about 93% token-level accuracy in
+assigning ERG lexical types. When putting these together, i.e. parsing
+inputs with disambiguated ERG tokenization and annoated with lexical
+types (selectively, i.e. only constraining the parser when lexical
+categorization was above an experimentally set confidence threshold),
+improvements in parsing effiency of factors between two and three were
+obtained, with mildly increased coverage (due to fewer time-outs) and
+moderately better parse selection accuracy (due to the reduced search
+space).
