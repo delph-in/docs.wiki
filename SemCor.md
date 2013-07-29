@@ -5,7 +5,9 @@ annotations. The alignment process found realpred or gpred matches for
 96.3% of SemCor word forms. The remaining word forms were either mapping
 to elements treated by the ERG as semantically empty (e.g., copulas), or
 treated as MWE by the ERG but not by [WordNet](/WordNet) (‘such+as’,
-‘right+then’, ‘not+even’).
+‘right+then’, ‘not+even’)
+
+-   (part of the work on [Lexical Semantics](LexsemTop)).
 
 However, only 36.3% of the ERG predicates emerged as sense-tagged: 55.6%
 of realpreds and 11.3% of gpreds.
