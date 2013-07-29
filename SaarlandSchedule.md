@@ -75,7 +75,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   11:00-11:25                    |                                        Mapping MRS representations to Discourse Representation Structures (DRS) (Prescott)                                         |
 |                   11:25-11:50                    |                                                                    Statistical transfer (Mike)                                                                     |
 |                   11:50-12:10                    |                                    Discussion: Incorporating ICONS into DELPH-IN processors (Moderator: Sanghoun, Scribe: Mike)                                    |
-|                   12:10-12:30                    |                                  Discussion: Subsumption checks in generation (Moderator from: Emily, Woodley, Ann, Scribe: TBD)                                   |
+|                   12:10-12:30                    |                                  Discussion: Subsumption checks in generation (Moderator from: Emily, Woodley, Ann, Scribe: Rui)                                   |
 |                   12:20-13:00                    |                                                 SIG introduction and organization (Francis, Emily) See list below                                                  |
 |          13:00-14:00 *Lunch* (on site)           |                                                                                                                                                                    |
 |          14:00- *Excursion and banquet*          |                                                                                                                                                                    |
@@ -121,40 +121,44 @@ Contact Emily and Francis with suggestions for changes.
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd zeyen *might also be relevant (Emily)*
 
--   ATM (E, H, A)
+-   *ATM (E, H, A)*
 
--   [DeepBank](DeepBank) packaging (dan, yi, oe)
+-   *[DeepBank](DeepBank) packaging (dan, yi, oe)*
 
--   ERG 1212 release party (dan, oe)
+-   *ERG 1212 release party (dan, oe)*
 
--   (Update) Processor Catalogue (oe, woodley, glenn)
+-   *(Update) Processor Catalogue (oe, woodley, glenn)*
 
--   Revisiting reducing complexity (antske, can be short: e.g. a coffee
-    break discussion)
+-   *Revisiting reducing complexity (antske, can be short: e.g. a coffee
+    break discussion)*
 
--   MWE - specifically PARSEME and PARSEME/DELPH-IN
-    coordination/collaboration (Ann)
+-   *MWE - specifically PARSEME and PARSEME/DELPH-IN
+    coordination/collaboration (Ann)*
 
--   WN/ERG mapping
+-   *WN/ERG mapping*
 
 ### Tutorials-type SIGs
 
--   Full forest treebanking (Woodley) \[SrIG\]
--   How to get started with ACE (Woodley) and AGREE \[tentative\]
-    (Glenn) \[SIG\]
--   Use of \[incr tsdb()\] tools for checking semantic well-formedness
-    on parsed profiles (Dan) \[SIG\]
+-   *Full forest treebanking (Woodley) \[SrIG\]*
+
+-   *How to get started with ACE (Woodley) and AGREE \[tentative\]
+    (Glenn) \[SIG\]*
+
+-   *Use of \[incr tsdb()\] tools for checking semantic well-formedness
+    on parsed profiles (Dan) \[SIG\]*
 
 ### Other ideas
 
--   Maybe try a couple of documentation sprints (like minor [book
-    sprints](http://www.booksprints.net/))
+-   *Maybe try a couple of documentation sprints (like minor [book
+    sprints](http://www.booksprints.net/))*
 
-    -   something on chart mapping?
-    -   something on language modelling?
-    -   something on unspoken MRS conventions?
+    -   *something on chart mapping?*
 
--   [PaperCuts](PaperCuts)
+    -   *something on language modelling?*
 
--   Work towards releasing MRS Testsuite treebanks as a parallel
-    treebank resource
+    -   *something on unspoken MRS conventions?*
+
+-   *[PaperCuts](PaperCuts)*
+
+-   *Work towards releasing MRS Testsuite treebanks as a parallel
+    treebank resource*
