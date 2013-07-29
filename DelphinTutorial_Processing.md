@@ -65,8 +65,8 @@ templates), however.
 PET is written in ANSI C and C++, with a number of (relatively common)
 external dependencies. Pre-compiled binaries are available through the
 LOGON tree. PET was originally developed by Ulrich Callmeier; since
-around 2001, Stephan Oepen, Bernd Kiefer, Yi Zhang, and Rebecca Dridan,
-among others, have made substantive code contributions.
+around 2001, Stephan Oepen, Bernd Kiefer, Yi Zhang, Peter Adolphs, and
+Rebecca Dridan, among others, have made substantive code contributions.
 
 # Other Engines
 
