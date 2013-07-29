@@ -2,7 +2,9 @@
 
 This page discusses the *Regular Expression Pre-Processor* (REPP), a
 relatively simple finite-state device used to prepare textual input for
-'deep' parsing (using DELPH-IN grammars).
+'deep' parsing (using DELPH-IN grammars). For a high-level discussion of
+REPP and its application to English tokenization, please see [Dridan &
+Oepen (2012)](http://aclweb.org/anthology/P/P12/P12-2074.pdf).
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who is the original REPP designer and current maintainer of the LKB
