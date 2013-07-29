@@ -17,3 +17,6 @@ is a summary of the material presented:
 
 Please give feedback (e.g. on remaining open questions, inaccuracies, or
 omissions) to Emily and Stephan.
+
+Another source of terms and definitions is the (more than mildly
+out-of-date) [DelphinGlossary](DelphinGlossary).
