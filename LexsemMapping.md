@@ -8,6 +8,7 @@ Contents
     1.  [Proper Nouns](#Proper_Nouns)
     2.  [Decomposed nouns](#Decomposed_nouns)
     3.  [Superlatives](#Superlatives)
+    4.  [Different POS](#Different_POS)
 2.  [Multiple Words](#Multiple_Words)
     1.  [Compositional Compound Nouns](#Compositional_Compound_Nouns)
     2.  [Non Compositional Compound
@@ -106,6 +107,12 @@ adjectives!
 I think we should tag these with the relvant adjective (*good, bad,
 less; , ...*) and distinguish if need be by the presence of the
 superlative predicate.
+
+### Different POS
+
+ERG collapses many adjective/adverb distinctions: they are all 'a'.
+Wordnet often has them as different entries, linked with derivation
+links. I lean towards collapsing them :-).
 
 ## Multiple Words
 
