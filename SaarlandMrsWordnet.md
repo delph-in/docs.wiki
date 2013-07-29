@@ -88,3 +88,15 @@ compound occurs.
 **Francis**: It's mostly Noun-Noun compounds.
 
 **Francis**:
+
+-   For idioms, ERG says it's idiomatic but we don't know how to mark
+    the sense of the elements within the idiom.
+
+-   Then we have coordination, "grass and brown snakes" =&gt;
+    grass\_snakes and brown\_snakes
+
+-   And light verbs? Should we just list them and make entries into WN?
+
+-   We're building a token mapper from ERG+WN, where Dan will make the
+    ERG find compatibility when necessary and Christian (from WN) will
+    do the same with WN.
