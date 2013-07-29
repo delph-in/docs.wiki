@@ -28,6 +28,7 @@
     \.flywebs\.com
     \.free-25\.de
     \.gb.com
+    geburtstagswuensche.*\.
     \.hostrim\.com
     \.qn.com
     \.sbn\.bz
@@ -1949,6 +1950,7 @@
     mxzt.com
     my.nbip.net/homepage/nblulei/
     my-age.net
+    myalbumshop\.com
     myasiahotels.com
     mybestclick.com
     mybooktown.com
@@ -1977,6 +1979,7 @@
     nabm(il|li)or.com
     nabpak.org
     naked-gay.us
+    najlepsze-zyczenia\.eu
     naked-pussy.us
     naked-womens-wrestling-league-dvds.com
     naked-womens-wrestling-league-videos.com
