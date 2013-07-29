@@ -27,8 +27,8 @@
 
 -   **Redwoods**:
 
--   **SEM-I**: MRS \`API', declares things that might appear in an MRS
-    ([RmrsSemi](RmrsSemi))
+-   **SEM-I**: Semantic Interface (aka ‘MRS API’): declares things that
+    might appear in an MRS ([RmrsSemi](RmrsSemi))
 
--   **VPM**: translates grammar internal aspects to SEM-I compatible MRS
-    ([RmrsVpm](RmrsVpm))
+-   **VPM**: Variable Property Mapping: translates grammar-internal
+    aspects to SEM-I compatible MRS ([RmrsVpm](RmrsVpm))
