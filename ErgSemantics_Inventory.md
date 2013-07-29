@@ -3,15 +3,15 @@ the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
 
 # Basic Components of Semantic Analyses
 
-Should introduce all relevant types (e.g. of variables) and argument
-labels. \[Things you might find in any logical representation language;
+Should introduce all relevant pieces (and fundamental relations among
+them). \[Things you might find in any logical representation language;
 our version of them.\]
 
 -   Types of Semantic Variables
 
 -   Intrinsic Arguments
 
--   Parameterized Relations (e.g. CARG on proper nouns)
+-   Parameterized Relations (e.g. CARG on proper nouns or numbers)
 
 -   Non-Scopal Arguments
 
@@ -19,10 +19,7 @@ our version of them.\]
 
 -   Quantification
 
--   Modification of Quantifiers (‘nearly all’, ‘almost but not quite
-    every’)
-
--   Logical Conjunction (e.g. Intersective Modifiers, some arguments?)
+-   Logical Conjunction (e.g. Intersective Modifiers)
 
 -   Scopal Operators
 
@@ -110,8 +107,9 @@ with identical (or very similar) synopses.
 -   Comparatives:
 -   Compositional Number Names:
 -   Control Relations:
--   Degree Specification (of Quantifiers): \[moved from high level
-    concepts, because it seems more like a linguistic analysis\]
+-   Degree Specification (of Quantifiers, e.g. ‘nearly all’, ‘almost but
+    not quite every’): \[moved from high level concepts, because it
+    seems more like a linguistic analysis\]
 -   Existentials: ‘\_be\_v\_there’
 -   Generalized Quantifiers:
 -   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
