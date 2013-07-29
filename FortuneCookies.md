@@ -65,3 +65,5 @@
     paraphrased by EMB
 
 -   Expectations shape interpretations --- FCB
+
+-   An 'event' can be anything from a sneeze to World War II. --- Antske
