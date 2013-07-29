@@ -16,10 +16,40 @@ Two funded projects currently use and extend DELPH-IN technologies,
 [LAP](http://www.mn.uio.no/ifi/english/research/projects/clarino/) (the
 Language Analysis Portal, part of the Norwegian CLARIN(O) initiative).
 
-Besides the work in [WeSearch](WeSearch) by
-[AngelinaIvanova](AngelinaIvanova) (on relating bi-lexical dependency
-representations and DELPH-IN HPSG analyses) and by
-[RebeccaDridan](RebeccaDridan) (on, among things, ubertagging for faster
-and more accurate parsing), which are presented separately at the 2013
-Summit, the project also provides the funding for collaboration with
-CSLI and occassional inter-site visits
+Work in [WeSearch](WeSearch) by [AngelinaIvanova](AngelinaIvanova) (on
+relating bi-lexical dependency representations and DELPH-IN HPSG
+analyses), by [RebeccaDridan](RebeccaDridan) (on, among things,
+ubertagging for faster and more accurate parsing), and by
+[StephanOepen](StephanOepen) and off-site collaborators (on working
+towards documentation of ERG Semantic Analyses) are presented
+individually at the 2013 Summit.
+
+Another [WeSearch](WeSearch) activity has been collaborative work with
+[DanFlickinger](DanFlickinger) on enabling the ERG to analyse inputs
+annotated (optionally) with candidate token boundaries, two distinct
+types of phrase boundaries, or target bi-lexical dependencies. Following
+are some example inputs (using GML mark-up; see below) that exemplify
+this functionality:
+
+      She met the ⌊(⌋cat in the hotel.⌊)⌋
+      She met the ⌊(⌋cat in the hotel⌊)⌋.
+      the cat saw⌊←¦sb-hd⌋ runs.
+      the cat saw⌊←¦sb-hd¦<29:34>⌋ runs.
+
+This functionality is not in the 1212 release of the ERG but currently
+coming together in the ERG *trunk*; in a first instance, it will be
+validated in in-house projects at LTG.
+
+In the LAP context, there now is a [live pilot
+portal](http://lap-test.hpc.uio.no) providing Web access to
+pre-configured tokenization, PoS tagging, and syntactic dependency
+parsing tools for English and Norwegian (running on a Norwegian national
+supercomputer, i.e. potentially making available high-performance
+computing capabilities to non-technical users). The LAP architecture is
+based on the LAF (Linguistic Annotation Framework) data model, but using
+a distributed NoSQL database as the annotation store, where components
+record and retrieve annotatons from earlier components in complex
+workflows. In the year to come, it is expected that the core
+DELPH-IN toolchain will be made available through the LAP.
+
+Finally, two
