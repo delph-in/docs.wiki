@@ -1,6 +1,7 @@
 # Background
 
-Work in progress: definition of the Grammar Markup Language (GML).
+Work in progress: definition of the Grammar Markup Language (GML). The
+current official version is GML 1.0 (see below).
 
 # General Syntax
 
@@ -143,10 +144,7 @@ Redefined elements:
 
 GML has evolved through three revisions so far (as of February 2013): A
 first and incomplete version 0.1 was presented in Ytrestøl et al.
-(2010); a greatly extended version was developed in Solberg (2012), and
-shortly after moderately refined (for increased readability) as the
-current version 1.0 (documented above).
-
-We might also want to consider the [Text Encoding
-Initiative](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/REF-ELEMENTS.html)
--- though that's an awful lot of types!
+(2010); a greatly extended version was developed in [Solberg
+(2012)](https://www.duo.uio.no/handle/10852/34914), and shortly after
+moderately refined (for increased readability) as the current version
+1.0 (documented above).
