@@ -14,3 +14,6 @@ is a summary of the material presented:
 -   [Formalisms](DelphinTutorial_Formalisms)
 
 -   [Distributions](DelphinTutorial_Distributions)
+
+Please give feedback (e.g. on remaining open questions, inaccuracies, or
+omissions) to Emily and Stephan.
