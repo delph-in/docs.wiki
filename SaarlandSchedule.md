@@ -13,14 +13,14 @@ Contact Emily and Francis with suggestions for changes.
 |                    9:35-9:40                     |                                                        Opening Remarks (Dan)                                                        |
 |                    9:40-10:05                    |                                [Site Update NTU/NTT](http://www.delph-in.net/2013/ntu.pdf) (Francis)                                |
 |                   10:05-10:20                    |                                                    Site Update Trondheim (Lars)                                                     |
-|                   10:20-10:35                    |                                              Site Update (MPhil work) Cambridge (Ann)                                               |
+|                   10:20-10:35                    |                       [Site Update (MPhil work) Cambridge](http://www.delph-in.net/2013/cambridge.pdf) (Ann)                        |
 |                   10:35-10:50                    |                              [Site Update UW (& beyond)](http://www.delph-in.net/2013/uw.pdf) (Emily)                               |
 |            10:50-11:20 *Coffee break*            |                                                                                                                                     |
 | 11:20-13:00 *Plenary Session 2* (Chair: Petter)  |                                                                                                                                     |
 |                   11:20-11:35                    |                                                        Site Update UiO (oe)                                                         |
 |                   11:35-11:55                    |                            [Site Update Barcelona](http://www.delph-in.net/2013/barcelona.pdf) (Montse)                             |
 |                   11:55-12:15                    |                                                        BURGER Update (Petya)                                                        |
-|                   12:15-12:40                    |                                               Linked Open Data and DELPH-IN (Antske)                                                |
+|                   12:15-12:40                    |                           [Linked Open Data and DELPH-IN](http://www.delph-in.net/2013/lod.pdf) (Antske)                            |
 |                   12:40-13:00                    |                        Discussion: [ERG/WordNet Linking](LexsemMapping) (Moderator: Francis, Scribe: Liling)                        |
 |          13:00-14:00 *Lunch* (on site)           |                                                                                                                                     |
 |  14:00-16:00 *Plenary Session 3* (Chair: Tania)  |                                                                                                                                     |
