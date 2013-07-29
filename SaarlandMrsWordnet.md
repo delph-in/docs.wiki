@@ -1,0 +1,10 @@
+A page for the discussion of MRS-Wordnet mappings.
+
+Two motivations:
+
+-   want to get semantic back-off in parse ranking
+
+-   want to get better tokenization for wordnet annotation (*three-toed
+    sloth*)
+
+-   combine structural and lexical Semantics
