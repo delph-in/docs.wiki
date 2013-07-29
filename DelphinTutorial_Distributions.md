@@ -53,3 +53,8 @@ the [LogonTop](LogonTop) page and its sub-pages. The contact address for
 this distribution is logon@delph-in.net.
 
 # Other Installation Options
+
+As ACE matures, another viable run-time (if not yet grammar development
+option) for at least some grammars may be through the pre-compiled ACE
+and ERG binaries maintained by [WoodleyPackard](/WoodleyPackard) at
+<http://sweaglesw.org/linguistics/ace/>.
