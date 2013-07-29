@@ -71,6 +71,9 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 -   [AngelinaIvanova](AngelinaIvanova) (attending, probably 29 Jul - 2
     Aug)
 
+-   [WalterKasper](/WalterKasper) (July 29 to July 31, commuting from
+    SB)
+
 -   [MartinKay](/MartinKay)
 
 -   [BerndKiefer](BerndKiefer) (attending July 29 to Aug 2, if possible)
@@ -97,6 +100,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [DavidMott](DavidMott) (29 Jul - 2 Aug)
 
+-   [MathieuMorey](/MathieuMorey) (tentatively yes, July 29 to Aug 2)
+
 -   [EricNichols](/EricNichols)
 
 -   [StephanOepen](StephanOepen) (wouldn't miss it)
@@ -104,6 +109,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 -   [PetyaOsenova](PetyaOsenova) (29 Jul - 2 Aug)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [WoodleyPackard](/WoodleyPackard) (attending, 29-jul to 2-aug)
 
@@ -161,10 +168,3 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
     it)
 
 -   [YiZhang](YiZhang) (attending, July 29 - Aug. 2)
-
--   [LiljaØvrelid](/Lilja%C3%98vrelid)
-
--   [MathieuMorey](/MathieuMorey) (tentatively yes, July 29 to Aug 2)
-
--   [WalterKasper](/WalterKasper) (July 29 to July 31, commuting from
-    SB)
