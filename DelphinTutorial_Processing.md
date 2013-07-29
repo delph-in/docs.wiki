@@ -21,8 +21,8 @@ Woodley Packard provides a useful overview.
 
 # LKB: Linguistic Knowledge Builder
 
-The LKB has served as the main platform for interactive grammar
-development in the past 15 or so years. It supports parsing and
+The LKB (Copestake 2002) has served as the main platform for interactive
+grammar development in the past 15 or so years. It supports parsing and
 generation and makes available a range of visualization and debugging
 tools. However, the LKB lacks some robustness measures (notably chart
 mapping and unknown word handling in parsing) as well as some more
@@ -40,11 +40,11 @@ Carroll, Rob Malouf, and Stephan Oepen.
 
 # PET: Platform for Efficient Experimentation with HPSG Processing Techniques
 
-PET has served as the main batch parsing engine and application delivery
-vehicle for the past 12 or so years. PET provides (almost) no
-visualization facilities and is typically invoked from the command line,
-reading inputs from stdin and reporting results to stdout. Furthermore,
-PET provides interfaces to [\[incr
+PET (Callmeier 2002) has served as the main batch parsing engine and
+application delivery vehicle for the past 12 or so years. PET provides
+(almost) no visualization facilities and is typically invoked from the
+command line, reading inputs from stdin and reporting results to stdout.
+Furthermore, PET provides interfaces to [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) and a socket-based as well as
 an XMLRPC server interface.
 
@@ -70,7 +70,7 @@ Rebecca Dridan, among others, have made substantive code contributions.
 
 # Other Engines
 
-In 2013, another two engines exist that implement the
+In 2013, two additional engines exist that implement the
 DELPH-IN formalism.
 
 The **Answer Constraint Engine** (ACE; see the [AceTop](AceTop) page)
@@ -87,14 +87,15 @@ few external dependencies. Pre-compiled binaries are available from the
 [ACE download page](http://sweaglesw.org/linguistics/ace/) as well as
 through the LOGON Tree.
 
-**Another Grammar Engineering Environment** (agree), implementing the
-DELPH-IN formalism, was recently released under the MIT open-source
-license. agree is built on top of the C\# and .NET platform and aims to
-combine advanced GUI capabilities with good run-time effiency,
-capitalizing heavily on multi-threading. agree supports both parsing and
-generation and most, though not all of the relevant sub-formalisms and
-processing layers. The main agree developer is Glenn Slayden, with
-assistance from Spencer Rarrick.
+**Another Grammar Engineering Environment** (agree; see the
+[AgreeTop](AgreeTop) page), implementing the DELPH-IN formalism, was
+recently released under the MIT open-source license. agree is built on
+top of the C\# and .NET platform and aims to combine advanced GUI
+capabilities with good run-time effiency, capitalizing heavily on
+multi-threading. agree supports both parsing and generation and most,
+though not all of the relevant sub-formalisms and processing layers. The
+main agree developer is Glenn Slayden, with assistance from Spencer
+Rarrick.
 
 # \[incr tsdb()\]: Profiling and Treebanking Environment
 
