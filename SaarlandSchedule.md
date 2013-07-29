@@ -1,5 +1,4 @@
-Draft schedule for the [9th Summit (Saarland)](SaarlandTop), still
-subject to change.
+Schedule for the [9th Summit (Saarland)](SaarlandTop)
 
 Contact Emily and Francis with suggestions for changes.
 
