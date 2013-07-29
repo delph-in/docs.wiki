@@ -15,6 +15,8 @@ Prelimary work is being done using the ERG and wordnet, mainly at NTU
 
 -   [MRS mini-modelling Sympoisum at UW](RmrsLm)
 
+-   [Semcor Wordnet-ERG mapping](SemCor) and link to data download
+
 ## To Maybe Do
 
 -   learn first senses from a large corpus in the style of [McCarthy et
