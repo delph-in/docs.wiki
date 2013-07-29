@@ -9,6 +9,12 @@ whereas batch parsing, say, will capitalize more on premium efficiency,
 as well as on robustness measures and interfaces that enable application
 building.
 
+For some grammars, there are Web-accessible *on-line demonstrators*,
+e.g. at <http://erg.delph-in.net> for the ERG. These demonstrators
+usually utilize a combination of DELPH-IN processing engines, but they
+are limited in how much computational resources they will have available
+and how much interactive debugging and visualization they support.
+
 Following is an overview of processing levels in parsing (as implemented
 in the ERG and the PET parser):
 
