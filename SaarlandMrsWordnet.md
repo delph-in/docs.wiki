@@ -7,4 +7,5 @@ Motivations:
 -   want to get better tokenization for wordnet annotation (*three-toed
     sloth*)
 
--   combine structural and lexical Semantics
+-   combine structural and lexical semantics so we can show semantic
+    compatibility across languages
