@@ -27,6 +27,8 @@
 
 -   **Redwoods**:
 
--   **SEM-I**:
+-   **SEM-I**: MRS \`API', declares things that might appear in an MRS
+    ([RmrsSemi](RmrsSemi))
 
--   **VPM**:
+-   **VPM**: translates grammar internal aspects to SEM-I compatible MRS
+    ([RmrsVpm](RmrsVpm))
