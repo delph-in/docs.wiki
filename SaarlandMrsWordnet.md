@@ -1,4 +1,5 @@
-A page for the discussion of MRS-Wordnet mappings.
+A page for the discussion of MRS-Wordnet mappings (part of the work on
+[Lexical Semantics](LexsemTop)).
 
 Motivations:
 
