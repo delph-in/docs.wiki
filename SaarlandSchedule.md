@@ -130,6 +130,8 @@ Contact Emily and Francis with suggestions for changes.
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
 
+-   WN/ERG mapping
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
