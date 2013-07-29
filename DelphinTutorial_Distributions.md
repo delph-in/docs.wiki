@@ -45,12 +45,14 @@ The LOGON Tree bundles a larger set of tools and grammars than the LinGO
 Builds, distributed via SVN, and pre-configured in a way that eases
 interoperability and independence of configuration differences in the
 host environment (e.g. different versions of the Java Runtime
-Environment). For these reasons, the LOGON Tree is comparatively
-voluminous (requiring several gigabytes of available disk space). This
-distribution was created and is maintained by
-[StephanOepen](StephanOepen), and there is documentation available on
-the [LogonTop](LogonTop) page and its sub-pages. The contact address for
-this distribution is logon@delph-in.net.
+Environment). For at least some grammar, this distribution is the
+closest we have come to a ‘turn-key’ release channel; see the
+[ErgProcessing](ErgProcessing) page for an example. For these reasons,
+the LOGON Tree is comparatively voluminous (requiring several gigabytes
+of available disk space). This distribution was created and is
+maintained by [StephanOepen](StephanOepen), and there is documentation
+available on the [LogonTop](LogonTop) page and its sub-pages. The
+contact address for this distribution is logon@delph-in.net.
 
 # Other Installation Options
 
