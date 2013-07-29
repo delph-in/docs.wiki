@@ -35,6 +35,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   16:55-17:20                    |               A combined presentation and demonstration of the INESS treebanking infrastructure (Petter, from Bergen)               |
 |                   17:20-17:45                    |                                Recap of UW seminar on MRS and other semantic representations (Emily)                                |
 |                   17:45-18:10                    |                                        Report on CSLI participation in ACL shared task (Dan)                                        |
+|                                                  |                                                                                                                                     |
 |               **Tuesday 30 July**                |                                                                                                                                     |
 |   9-10:35 *Plenary Session 5* (Chair: Antske)    |                                                                                                                                     |
 |                    9:00-9:25                     | The parse tree / constituent tree distinction in a computational grammar of Hebrew ([HaGram](/HaGram)) (Petter, from OUI and Haifa) |
@@ -62,6 +63,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   16:55-17:20                    |                          Efficient HPSG generation for a non-configurational language (Berthold, Woodley)                           |
 |                   17:20-17:45                    |                                                     (D)MRS Comparison (Mathieu)                                                     |
 |                   17:45-18:05                    |                                             Discussion: Parsing social media data (Tim)                                             |
+|                                                  |                                                                                                                                     |
 |              **Wednesday 31 July**               |                                                                                                                                     |
 |           9-10:30 *Plenary Session 9*            |                                                                                                                                     |
 |                    9:00-9:25                     |                                                          Business meeting                                                           |
@@ -77,6 +79,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   12:20-13:00                    |                                  SIG introduction and organization (Francis, Emily) See list below                                  |
 |          13:00-14:00 *Lunch* (on site)           |                                                                                                                                     |
 |          14:00- *Excursion and banquet*          |                                                                                                                                     |
+|                                                  |                                                                                                                                     |
 |              **Thursday 1 August**               |                                                                                                                                     |
 |             9-10:30 *SIG Session 1*              |                                                                                                                                     |
 |             10:30-11 *Coffee break*              |                                                                                                                                     |
@@ -84,15 +87,17 @@ Contact Emily and Francis with suggestions for changes.
 |          12:30-13:30 *Lunch* (on site)           |                                                                                                                                     |
 |           13:00-15:00 *SIG Session 3*            |                                                                                                                                     |
 |            15:00-15:30 *Coffee break*            |                                                                                                                                     |
-|           15:30-17:30 *SIG Session 4*            |                                                                                                                                     |
+|            15:30-17:30 *SIG Session*             |                                                                                                                                     |
+|                 BBQ at Melanie's                 |                                                                                                                                     |
+|                                                  |                                                                                                                                     |
 |               **Friday 2 August**                |                                                                                                                                     |
-|             9-10:30 *SIG Session 5*              |                                                                                                                                     |
-|             10:30-11 *Coffee break*              |                                                                                                                                     |
-|             11-12:30 *SIG Session 6*             |                                                                                                                                     |
-|          12:30-13:30 *Lunch* (on site)           |                                                                                                                                     |
-|           13:00-15:00 *SIG Session 7*            |                                                                                                                                     |
-|            15:00-15:30 *Coffee break*            |                                                                                                                                     |
-|           15:30-17:30 *SIG Session 8*            |                                                                                                                                     |
+|              9-10:30 SIG Session 5               |                                                                                                                                     |
+|              10:30-11 Coffee break               |                                                                                                                                     |
+|              11-12:30 SIG Session 6              |                                                                                                                                     |
+|          12:30-13:30 Lunch *(on site)*           |                                                                                                                                     |
+|            13:00-15:00 SIG Session 7             |                                                                                                                                     |
+|             15:00-15:30 Coffee break             |                                                                                                                                     |
+|            15:30-17:30 SIG Session 8             |                                                                                                                                     |
 
 ### SIGs
 
@@ -114,7 +119,7 @@ Contact Emily and Francis with suggestions for changes.
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
-    ydd *zeyen* might also be relevant (Emily)
+    ydd zeyen *might also be relevant (Emily)*
 
 -   ATM (E, H, A)
 
