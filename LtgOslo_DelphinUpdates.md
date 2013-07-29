@@ -8,7 +8,7 @@ overviews of (more or less) relevant developments at individual sites.
 This page is intended to develop into a stream of LTG updates related to
 DELPH-IN.
 
-# 2013 LTG Site Update
+# 2013 Site Update
 
 Two funded projects currently use and extend DELPH-IN technologies,
 [WeSearch](http://www.mn.uio.no/ifi/english/research/projects/wesearch/)
@@ -26,10 +26,9 @@ individually at the 2013 Summit.
 
 Another [WeSearch](WeSearch) activity has been collaborative work with
 [DanFlickinger](DanFlickinger) on enabling the ERG to analyse inputs
-annotated (optionally) with candidate token boundaries, two distinct
-types of phrase boundaries, or target bi-lexical dependencies. Following
-are some example inputs (using GML mark-up; see below) that exemplify
-this functionality:
+annotated (optionally) with (two types of) candidate phrase boundaries,
+or candidate target bi-lexical dependencies. Following are some example
+inputs (using GML mark-up; see below) that exemplify this functionality:
 
       She met the ⌊(⌋cat in the hotel.⌊)⌋
       She met the ⌊(⌋cat in the hotel⌊)⌋.
