@@ -22,6 +22,20 @@ hierarchy (and cross-multiplied), yielding a set of phrase structure and
 lexical rules that can be interpreted as rewrite rules over complex
 (typed feature structure) categories by a suitable parser or generator.
 
+Compared to the range of formal devices assumed at times in the
+(theoretical) HPSG literature, the DELPH-IN TFS Logic is relatively
+**conservative**, excluding, for example, logical disjunction and
+negation, implications with complex antecedents, relational constraints,
+or cyclic feature structures. The DELPH-IN selection of descriptive
+devices was seeking to balance **theoretical** and **engineering**
+considerations alike, i.e. (i) linguistic adequacy, reflecting two
+decades of experience in building large computational grammars, and (ii)
+processing requirements, informed by much earlier work on computational
+efficiency.
+
+DELPH-IN grammars are encoded in the Type Definition Language (**TDL**),
+a textual specification of type inheritance and constraints.
+
 # MRS: Minimal-Recursion Semantics
 
 MRS (Copestake et al 2005) is a system of semantic representations which
@@ -88,6 +102,26 @@ Documentation of these analyses is under way (see
 [ErgSemantics](ErgSemantics)), and the analyses are often the topic of
 [discussion](RmrsDiscussions) at DELPH-IN summits and smaller meetings.
 
-# REPP: RegularExpression-Based Pre-Processing
+# REPP: Regular Expression-Based Pre-Processing
+
+As grammars need to make assumptions about tokenization, the
+DELPH-IN formalisms include a declarative specification language for
+string normalization and tokenization rules, applied prior to parsing to
+map from an input string to a sequence of token objects. The **REPP**
+formalism essentially defines a cascade of regular expression rewrite
+rules, with some additional machinery to support iteration, modularity
+of rule sets and configurability, as well as so-called
+**characterization**, i.e. the ability to keep track, for each output
+token, of character start and end points in the original input string.
+REPP documentation is available from the [ReppTop](ReppTop) page.
 
 # VPM: Variable Property Mapping
+
+Another minor element in the DELPH-IN collection of formalisms is what
+is called Variable Property Mapping (**VPM**), a declarative,
+bidirectional facility to map between naming conventions for MRS
+elements employed grammar-internally (i.e. in the DTFS description of
+MRSs built compositionally during parsing or generation) and actual,
+grammar-independent MRS objectss, as specified in the **Semantic
+Interface** (SEMI). VPM documentation is available from the
+[RmrsVpm](RmrsVpm) page.
