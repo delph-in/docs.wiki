@@ -122,6 +122,8 @@ Contact Emily and Francis with suggestions for changes.
 
 -   ERG 1212 release party (dan, oe)
 
+-   (Update) Processor Catalogue (oe, woodley, glenn)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
