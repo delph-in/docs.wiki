@@ -27,7 +27,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   14:00-14:30                    | Discussion: [SEM-I](RmrsSemi) history, future, cross-linguistic harmonization (Moderator: Emily, Scribe: Woodley; transcript: [SaarlandSemi](SaarlandSemi)) |
 |                   14:30-14:55                    |                      [Sentence Realization with Unlexicalized Tree Linearization Grammars](http://www.delph-in.net/2013/rui.pdf) (Rui)                      |
 |                   14:55-15:20                    |                                                                  Sprinter Project (Walter)                                                                  |
-|                   15:20-15:40                    |                                                          Update on EPGY Language Arts course (Dan)                                                          |
+|                   15:20-15:40                    |                                     Update on Language Arts course: Using DELPH-IN Resources in Online Education (Dan)                                      |
 |                   15:40-16:00                    |                            Discussion: TDL formalism, potential extensions and new applications (Moderator: Yi, Scribe: Rebecca)                            |
 |            16:00-16:30 *Coffee break*            |                                                                                                                                                             |
 | 16:30-18:10 *Plenary Session 4* (Chair: Woodley) |                                                                                                                                                             |
