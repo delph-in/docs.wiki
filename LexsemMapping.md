@@ -1,6 +1,6 @@
 Some thoughts on mapping MRSs to Wordnet sense (mainly illustrated with
 the ERG and PWN). Examples use a variant of the indexed MRS to save
-space.
+space (part of the work on [Lexical Semantics](LexsemTop)).
 
 Contents
 
