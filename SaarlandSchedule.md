@@ -44,7 +44,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   10:10-10:25                    |                                                          Site update Saarbruecken/DFKI (Hans & Yi)                                                          |
 |                   10:25-10:40                    |                                                                 Site update LLF (Berthold)                                                                  |
 |            10:40-11:10 *Coffee break*            |                                                                                                                                                             |
-|         11:10-12:50 *Plenary Session 6*          |                                                                                                                                                             |
+|   11:10-12:50 *Plenary Session 6* (Chair: Ann)   |                                                                                                                                                             |
 |                   11:10-11:35                    |                                                                      Übertagging (Bec)                                                                      |
 |                   11:35-12:00                    |                                                Assigning Deep Lexical Types in Portuguese and English (João)                                                |
 |                   12:00-12:25                    |                                                   Combining Deep NLP with Temporal Extraction (Francisco)                                                   |
@@ -57,7 +57,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   14:55-15:20                    |                                                                    CLIMB Update (Antske)                                                                    |
 |                   15:20-15:35                    |                                                                 Site update Melbourne (Tim)                                                                 |
 |            15:35-16:05 *Coffee break*            |                                                                                                                                                             |
-|         16:05-18:05 *Plenary Session 8*          |                                                                                                                                                             |
+| 16:05-18:05 *Plenary Session 8* (Chair: Stephan) |                                                                                                                                                             |
 |                   16:05-16:30                    |                           Bootstrapping a Thai parse selection model via ERG translation pairing and SVD-mapped semantics (Glenn)                           |
 |                   16:30-16:55                    |                                                 Distributional semantics for PP attachment ambiguity (Guy)                                                  |
 |                   16:55-17:20                    |                                      Efficient HPSG generation for a non-configurational language (Berthold, Woodley)                                       |
@@ -65,13 +65,13 @@ Contact Emily and Francis with suggestions for changes.
 |                   17:45-18:05                    |                                                         Discussion: Parsing social media data (Tim)                                                         |
 |                                                  |                                                                                                                                                             |
 |              **Wednesday 31 July**               |                                                                                                                                                             |
-|           9-10:30 *Plenary Session 9*            |                                                                                                                                                             |
+|    9-10:30 *Plenary Session 9* (Chair: Lars)     |                                                                                                                                                             |
 |                    9:00-9:25                     |                                                                      Business meeting                                                                       |
 |                    9:25-9:50                     |                                                Fact Extraction using Controlled English and the ERG (David)                                                 |
 |                    9:50-10:15                    |                                                   Parser evaluation using [DeepBank](DeepBank) (Angelina)                                                   |
 |                   10:15-10:30                    |                             Discussion: [DELPH-IN tools](ToolsTop) aka tell us what you've made (Moderator: Mike, Scribe: TBD)                              |
 |             10:30-11 *Coffee break*              |                                                                                                                                                             |
-|          11-13:00 *Plenary Session 10*           |                                                                                                                                                             |
+|   11-13:00 *Plenary Session 10* (Chair: Glenn)   |                                                                                                                                                             |
 |                   11:00-11:25                    |                                     Mapping MRS representations to Discourse Representation Structures (DRS) (Prescott)                                     |
 |                   11:25-11:50                    |                                                                 Statistical transfer (Mike)                                                                 |
 |                   11:50-12:10                    |                                Discussion: Incorporating ICONS into DELPH-IN processors (Moderator: Sanghoun, Scribe: Mike)                                 |
