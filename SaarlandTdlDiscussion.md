@@ -1,6 +1,6 @@
 # TDL formalism discussion
 
-Yi's slides
+[Yi's slides](http://www.delph-in.net/2013/tdl.pdf)
 
 ### Open questions:
 
@@ -12,7 +12,7 @@ Glenn: model floating point numbers and integers
 
 Ann: TDL syntax LKB Copestake 91, not Kreiger 95
 
-oe: name our formalism Delphin Type Feature Structure Formalism
+oe: name our formalism DELPH-IN Typed Feature Structure (DTFS) Logic
 
 Emily, Glenn, Ann: BNF in white book or appendix in green book
 
@@ -24,10 +24,11 @@ probabilities
 Yi: in deependence, treat them as a special case in particular places in
 FS
 
-oe: not quite the LKB formalism now, LKB has defaults, PET uses regexp,
-token mapping
+oe: not quite the original LKB formalism now: unique GLB requirement
+eliminated (in specification); only LKB has defaults; PET et al. support
+regular expressions, token mapping; etc.
 
-Ann: formalism hasn't changed, logic may have
+Ann: logic hasn't changed, formalism may have
 
 Yi: compatibility and extensionability
 
