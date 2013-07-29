@@ -13,6 +13,9 @@ Contents
     2.  [Non Compositional Compound
         Nouns](#Non_Compositional_Compound_Nouns)
     3.  [Idioms](#Idioms)
+3.  [Phrases](#Phrases)
+    1.  [Coordination](#Coordination)
+    2.  [Light Verbs](#Light_Verbs)
 
 ## Single Words
 
@@ -187,9 +190,19 @@ things map even better.
 We don't really know how to mark the whole idiom (although the ERG
 recognizes it)
 
-*X doesn't know X's arse from X's elbow* "X is an idiot."
+*X doesn't know X's arse from X's elbow* "X is an idiot." ?Postprocess
 
 How should we show this?
+
+## Phrases
+
+### Coordination
+
+*grass and brown snakes* grass\_snakes and brown\_snakes ?Postprocess
+
+### Light Verbs
+
+*give a start* give\_start? Do we just make entries for all light verbs?
 
 Many more corner cases to come :-): "Sleeping Beauty: is sleep v or n",
 more complex MWEs, ... .
