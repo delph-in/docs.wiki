@@ -1,6 +1,6 @@
 A page for the discussion of MRS-Wordnet mappings.
 
-Two motivations:
+Motivations:
 
 -   want to get semantic back-off in parse ranking
 
