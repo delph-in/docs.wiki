@@ -50,8 +50,8 @@ Oe: last year made an effort to distribute the latest ERG.
 David: still stripping information to try and get what I want from the
 ERG; yesterday fantastic info about [VirtualBox](/VirtualBox)
 
-EW: the external ERG frontpage should point to the nice page about using
-the ERG
+Emily: the external ERG frontpage should point to the nice page about
+using the ERG
 
 Dan and Oe: welcome suggestions to improve
 
