@@ -120,8 +120,6 @@ Contact Emily and Francis with suggestions for changes.
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd zeyen *might also be relevant (Emily)*
 
--   *ATM (E, H, A)*
-
 -   *[DeepBank](DeepBank) packaging (dan, yi, oe)*
 
 -   *ERG 1212 release party (dan, oe)*
