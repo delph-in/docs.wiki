@@ -89,6 +89,16 @@ choosing among these discriminants. Treebanks are important for training
 parse selection models as well as for documenting grammar coverage in
 regression testing.
 
+## Documentation
+
+-   Lexical type documentation (TODO)
+
+-   SEM-I: A grammar that is to be used in generation should have a
+    [SEM-I](RmrsSemi) (semantic interface),
+
+declaring the predicates accepted by the grammar, their arity, and the
+types of values expected in each argument position.
+
 ## Creating new grammars
 
 The [Grammar Matrix](http://www.delph-in.net/matrix) provides support
