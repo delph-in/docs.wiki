@@ -63,7 +63,7 @@ original procedure used in the construction of [WikiWoods](WikiWoods)
 in-line mark-up of layout information that may be relevant to parsing.
 
 In another recently completed MSc thesis, [Fares
-(2013)](http://www.delph-in.net/2013/ltg/fares.pdf) applies machine
+(2013)](http://www.delph-in.net/2013/ltg/Fares:13.pdf) applies machine
 learning (binary, CRF-based classification) to the tasks of
 *tokenization* (i.e. deciding on token boundaries, in either the
 PTB-like *initial* tokenization scheme, or the ERG-defined *lexical*
