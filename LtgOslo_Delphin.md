@@ -78,4 +78,6 @@ categorization was above an experimentally set confidence threshold),
 improvements in parsing effiency of factors between two and three were
 obtained, with mildly increased coverage (due to fewer time-outs) and
 moderately better parse selection accuracy (due to the reduced search
-space).
+space). End-to-end parsing results for these experiments are presented
+in the slides from his [MSc
+presentation](http://www.delph-in.net/2013/ltg/fares.slides.pdf).
