@@ -34,5 +34,9 @@ invent a naming convention.
 recall that this was cast in terms of underspecification, but I don't
 see it just now.
 
-**oe:** Predicate symbol is underspecified… and Alex never attended
-another DELPH-IN meeting.
+**oe:** That was at a [sub-group
+gathering](WeSearch_UnderspecifiedPreds) last year (at Hankø). We said
+that our MRSs (as produced by the ERG, say) can be viewed as
+descriptions of underspecified representations, i.e. these predicate
+symbol are underspecified… (but [AlexLascarides](AlexLascarides) was
+unfortunately present at that meeting).
