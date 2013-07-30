@@ -107,11 +107,11 @@ following:
       _(ARG0 x2)
 
 In other words, the phenomenon is characterized by the appearance of the
-two-place compound relation and a covert definite quantifier, linking
-together another two EPs in the configuration indicated by the shared
-label h0 (of the compound head and the two-place modifier relation) and
-the shared referential indices x1 and x2. We do not include the =q
-handle constraint holding between the udef\_q and the EP introducing x2
+two-place compound relation and a covert quantifier, linking together
+another two EPs in the configuration indicated by the shared label h0
+(of the compound head and the two-place modifier relation) and the
+shared referential indices x1 and x2. We do not include the =q handle
+constraint holding between the udef\_q and the EP introducing x2
 (corresponding to *garden* in our example), because these follow from
 independent wellformedness principles, i.e. general ERG assumptions
 about the representation of quantifiers.
