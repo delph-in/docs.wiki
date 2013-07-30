@@ -18,7 +18,7 @@ revisions of earlier attempts); in other cases, there may be known minor
 deficiencies; and for yet another group of semantic phenomena, current
 analyses may be mere placeholders (‘tying things together’ somehow,
 without a deep commitment to the specifics of the analysis) or plain
-broken, i.e. formally not well-formed or otherwise suspicious. For the
+broken, i.e. formally not well-formed or otherwise ludicrous. For the
 time being, we will apply a four-level distinction:
 
 -   \[0\] broken (formally illformed MRS, if there were any, e.g.
