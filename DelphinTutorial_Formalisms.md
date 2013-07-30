@@ -125,3 +125,5 @@ MRSs built compositionally during parsing or generation) and actual,
 grammar-independent MRS objectss, as specified in the **Semantic
 Interface** (SEMI). VPM documentation is available from the
 [RmrsVpm](RmrsVpm) page.
+
+# LOGON Machine Translation (In)Formalism
