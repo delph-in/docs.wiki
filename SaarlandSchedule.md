@@ -118,44 +118,40 @@ Contact Emily and Francis with suggestions for changes.
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
-    ydd zeyen *might also be relevant (Emily)*
+    ydd *zeyen* might also be relevant (Emily)
 
--   *[DeepBank](DeepBank) packaging (dan, yi, oe)*
+-   [DeepBank](DeepBank) packaging (dan, yi, oe)
 
--   *ERG 1212 release party (dan, oe)*
+-   ERG 1212 release party (dan, oe)
 
--   *(Update) Processor Catalogue (oe, woodley, glenn)*
+-   (Update) Processor Catalogue (oe, woodley, glenn)
 
--   *Revisiting reducing complexity (antske, can be short: e.g. a coffee
-    break discussion)*
+-   Revisiting reducing complexity (antske, can be short: e.g. a coffee
+    break discussion)
 
--   *MWE - specifically PARSEME and PARSEME/DELPH-IN
-    coordination/collaboration (Ann)*
+-   MWE - specifically PARSEME and PARSEME/DELPH-IN
+    coordination/collaboration (Ann)
 
--   *WN/ERG mapping*
+-   WN/ERG mapping
 
 ### Tutorials-type SIGs
 
--   *Full forest treebanking (Woodley) \[SrIG\]*
-
--   *How to get started with ACE (Woodley) and AGREE \[tentative\]
-    (Glenn) \[SIG\]*
-
--   *Use of \[incr tsdb()\] tools for checking semantic well-formedness
-    on parsed profiles (Dan) \[SIG\]*
+-   Full forest treebanking (Woodley) \[SrIG\]
+-   How to get started with ACE (Woodley) and AGREE \[tentative\]
+    (Glenn) \[SIG\]
+-   Use of \[incr tsdb()\] tools for checking semantic well-formedness
+    on parsed profiles (Dan) \[SIG\]
 
 ### Other ideas
 
--   *Maybe try a couple of documentation sprints (like minor [book
-    sprints](http://www.booksprints.net/))*
+-   Maybe try a couple of documentation sprints (like minor [book
+    sprints](http://www.booksprints.net/))
 
-    -   *something on chart mapping?*
+    -   something on chart mapping?
+    -   something on language modeling?
+    -   something on unspoken MRS conventions?
 
-    -   *something on language modelling?*
+-   [PaperCuts](PaperCuts)
 
-    -   *something on unspoken MRS conventions?*
-
--   *[PaperCuts](PaperCuts)*
-
--   *Work towards releasing MRS Testsuite treebanks as a parallel
-    treebank resource*
+-   Work towards releasing MRS Testsuite treebanks as a parallel
+    treebank resource
