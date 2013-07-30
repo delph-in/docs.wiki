@@ -108,9 +108,6 @@ Contact Emily and Francis with suggestions for changes.
 
 -   ICONS in ERG and Jacy (Sanghoun)
 
--   Performance tuning (e.g. rule instantiation order and determination
-    of quick-check paths) (oe)
-
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
 
