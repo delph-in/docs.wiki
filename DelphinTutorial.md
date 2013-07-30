@@ -20,3 +20,5 @@ omissions) to Emily and Stephan.
 
 Another source of terms and definitions is the (more than mildly
 out-of-date) [DelphinGlossary](DelphinGlossary).
+
+### How to cite this resource
