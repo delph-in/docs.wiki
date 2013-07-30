@@ -134,6 +134,8 @@ Contact Emily and Francis with suggestions for changes.
 
 -   WN/ERG mapping
 
+-   LUI generator chart browser (woodley, dan)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
