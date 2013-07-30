@@ -113,8 +113,9 @@ another two EPs in the configuration indicated by the shared label h0
 shared referential indices x1 and x2. We do not include the =q handle
 constraint holding between the udef\_q and the EP introducing x2
 (corresponding to *garden* in our example), because these follow from
-independent wellformedness principles, i.e. general ERG assumptions
-about the representation of quantifiers.
+the analyses of separate phenomena (though ones that are typically
+co-present with this type of compounding), i.e. general ERG assumptions
+about the representations of common nouns and quantifiers.
 
 # How to Cite this Work
 
