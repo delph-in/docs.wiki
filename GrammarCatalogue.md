@@ -24,6 +24,7 @@ Add metadata about your grammars here.
 | [RRG](/GrammarCatalogue#RRG)                            | Russian                                                | [TaniaAvgustinova](TaniaAvgustinova)    |
 | [G-CLIMB Dutch](/GrammarCatalogue#DMG)                  | Dutch                                                  | [AntskeFokkens](AntskeFokkens)          |
 | [ManGO](/GrammarCatalogue#MGO)                          | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)  |
+| [HeGram](/GrammarCatalogue#HeGram)                      | Hebrew                                                 | [PetterHaugereid](PetterHaugereid)      |
 | *Experimental grammars*                                 |                                                        |                                         |
 | [Min Nan Grammar](/GrammarCatalogue#Nan)                | Min Nan (specifically Taiwanese)                       | [MichaelGoodman](MichaelGoodman)        |
 |                                                         | Turkish                                                | [AntskeFokkens](AntskeFokkens)          |
@@ -308,6 +309,23 @@ Add metadata about your grammars here.
 | grammar type                 | medium-sized linguistic grammar                                                                    |
 | required external components | morphology                                                                                         |
 | associated resources         | [GMG](/GrammarCatalogue#GMG)                                                                       |
+
+## HeGram
+
+|                              |                                                                                                     |
+|------------------------------|-----------------------------------------------------------------------------------------------------|
+| maintainer                   | Petter Haugereid                                                                                    |
+| contributors                 | [PetterHaugereid](PetterHaugereid), [NuritMelnik](NuritMelnik), [ShulyWintner](/ShulyWintner)       |
+| July 2013                    |                                                                                                     |
+| website                      | [HeGram](HeGram) (Delph-In) and [HeGram](http://cl.haifa.ac.il/projects/HeGram/index.shtml) (Haifa) |
+| vcs                          |                                                                                                     |
+| demo                         |                                                                                                     |
+| documentation                |                                                                                                     |
+| canonical citation           |                                                                                                     |
+| license                      | MIT                                                                                                 |
+| grammar type                 | Medium-sized linguistic grammar                                                                     |
+| required external components |                                                                                                     |
+| associated resources         | the MILA morphological processor of Hebrew                                                          |
 
 ## Grammar Metadata Template
 
