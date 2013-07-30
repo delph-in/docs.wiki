@@ -5,7 +5,8 @@ a short ‘tutorial’ of key DELPH-IN ingredients—aiming to give a
 high-level picture of the DELPH-IN ecosystem and introduce relevant
 jargon for novices. The 2013 tutorial was presented by
 [EmilyBender](EmilyBender) and [StephanOepen](StephanOepen). Following
-is a summary of the material presented:
+is an über-summary of the material presented (including that which we
+didn't have time for, as well as further addenda after the fact):
 
 -   [Processing](DelphinTutorial_Processing)
 
