@@ -86,3 +86,7 @@ is probably only partial, and additional links are welcome.
 
 -   [Mini-symposium on named entities and MRS](RmrsNes) at UW, February
     2013
+
+-   From the [Saarland Summit](SaarlandTop), July-August 2013
+
+    -   [SEM-I: history, goals, future developments](SaarlandSemi)
