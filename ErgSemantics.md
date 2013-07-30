@@ -82,6 +82,12 @@ analyses which should be documented. These, too, are noted on the
 
 # ERG Semantic Documentation (ESD) Test Suite
 
+One aspect of the documentation produced in this work is a test suite
+illustrating each identified phenomenon with a short, simple sentence,
+attempting to balance restricted vocabulary size with the clarity of the
+intended reading of each example. This test suite can be viewed as an
+extension of the [MRS Test Suite](MatrixMrsTestSuite).
+
 # Semantic Fingerprints
 
 In capturing semantic phenomena (and hopefully also in future work on
