@@ -5,7 +5,7 @@ ERG (for parsing or generation), with an eye towards first-time users.
 The page was initiated by [StephanOepen](StephanOepen), who intends to
 maintain it over time. Seeing that it will be important for the
 information provided here to be accurate and up-to-date, please be both
-pedantic and careful in making (non-trivial) revisions.
+pedantic and conservative in making (non-trivial) revisions.
 
 # Installation
 
