@@ -45,7 +45,8 @@ David: documentation was saying I had to compile it.
 
 Woodley: logon distribution
 
-Oe: last year made an effort to distribute the latest ERG.
+Oe: last year made an effort to provide a [‘turn-key’
+solution](ErgProcessing) for novice ERG users.
 
 David: still stripping information to try and get what I want from the
 ERG; yesterday fantastic info about [VirtualBox](/VirtualBox)
@@ -53,7 +54,7 @@ ERG; yesterday fantastic info about [VirtualBox](/VirtualBox)
 Emily: the external ERG frontpage should point to the nice page about
 using the ERG
 
-Dan and Oe: welcome suggestions to improve
+Dan and Oe (with a short delay): done now
 
 Woodley to David: starting point?
 
