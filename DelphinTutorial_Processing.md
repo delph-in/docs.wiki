@@ -20,6 +20,8 @@ in the ERG and the PET parser):
 
 <img src="http://www.delph-in.net/2013/tutorial/pipeline.png" title="http://www.delph-in.net/2013/tutorial/pipeline.png" class="external_image" alt="http://www.delph-in.net/2013/tutorial/pipeline.png" />
 
+TODO: Add schematic of processing pipeline in the realization direction.
+
 Not all DELPH-IN engines implement all sub-formalisms and processing
 directions. A mildly out-of-date
 [summary](http://sweaglesw.org/linguistics/delphin-engines.html) by
