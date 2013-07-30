@@ -35,3 +35,4 @@ experience of using our wonderful software slightly more pleasant.
             -   [JacyInstallation\#Calling\_Jacy\_from\_Emacs](/JacyInstallation#Calling_Jacy_from_Emacs)
         -   Trollet avoids this
     -   Num Lock On interferes with the LKB/tsdb++ GUI
+    -   Asian fonts in LKB top window with DELPH-IN build
