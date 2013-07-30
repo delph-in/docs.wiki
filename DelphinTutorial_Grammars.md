@@ -93,11 +93,15 @@ regression testing.
 
 -   Lexical type documentation (TODO)
 
+## Auxiliary definitions
+
 -   SEM-I: A grammar that is to be used in generation should have a
     [SEM-I](RmrsSemi) (semantic interface),
 
 declaring the predicates accepted by the grammar, their arity, and the
 types of values expected in each argument position.
+
+-   Token mapping
 
 ## Creating new grammars
 
