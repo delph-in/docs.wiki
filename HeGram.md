@@ -1,4 +1,4 @@
-## HeGram - na HPSG grammar of Hebrew
+## HeGram - an HPSG grammar of Hebrew
 
 HeGram is a HPSG grammar of Hebrew. It is published under the MIT
 license. It both parses and generates. It comes with a small lexicon of
