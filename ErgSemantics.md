@@ -117,6 +117,10 @@ the analyses of separate phenomena (though ones that are typically
 co-present with this type of compounding), i.e. general ERG assumptions
 about the representations of common nouns and quantifiers.
 
+= gpred Index =
+
+TODO: Index phenomena descriptions by gpreds which appear in them.
+
 # How to Cite this Work
 
 # Links
