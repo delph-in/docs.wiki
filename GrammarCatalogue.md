@@ -314,7 +314,7 @@ Add metadata about your grammars here.
 
 |                              |                                                                                                     |
 |------------------------------|-----------------------------------------------------------------------------------------------------|
-| maintainer                   | Petter Haugereid                                                                                    |
+| maintainer                   | [PetterHaugereid](PetterHaugereid)                                                                  |
 | contributors                 | [PetterHaugereid](PetterHaugereid), [NuritMelnik](NuritMelnik), [ShulyWintner](/ShulyWintner)       |
 | July 2013                    |                                                                                                     |
 | website                      | [HeGram](HeGram) (Delph-In) and [HeGram](http://cl.haifa.ac.il/projects/HeGram/index.shtml) (Haifa) |
