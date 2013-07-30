@@ -2,7 +2,7 @@ Schedule for the [9th Summit (Saarland)](SaarlandTop)
 
 Contact Emily and Francis with suggestions for changes.
 
-### Schedule (tentative)
+### Schedule (less and less tentative)
 
 |                                                  |                                                                                                                                                                    |
 |:------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
