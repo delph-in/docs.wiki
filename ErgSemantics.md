@@ -51,8 +51,8 @@ of the following properties:
 We plan to also look for (classes of) lexical entries with CARGs and
 grammar predicates (suggesting lexical decomposition), but this has yet
 to happen. Each extracted grammar entity is associated with a
-**signature**, for now just the set of PRED values in the EPs in its
-RELS list.
+**signature**, for now just the (multi-)set of PRED values in the EPs in
+its RELS list.
 
 We then took the grammar entities and created rough **clusters** based
 on shared signatures, clustering only within broad grammar entity class
