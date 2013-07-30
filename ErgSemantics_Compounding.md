@@ -10,13 +10,13 @@
 # Linguistic Characterization
 
 Compounding comprises a variety of (semantic) head–modifier structures
-that can often be paraphrased using overt prepositions, but where in
-instances of compounding there rather is a syntactic construction
-contributing an underspecified two-place relation. *Medicine delivery*,
-for example, could be paraphrased as *delivery of medicine*, whereas
-*home delivery* might be paraphrased as *delivery at home*. The
-phenomenon is characterized by the underspecified compound relation (and
-its compound\_name counterpart; but see below), whose shape and use are
+that can often be paraphrased using overt prepositions. But in instances
+of compounding there is a syntactic construction contributing an
+underspecified two-place relation. *Medicine delivery*, for example,
+could be paraphrased as *delivery of medicine*, whereas *home delivery*
+might be paraphrased as *delivery at home*. The phenomenon is
+characterized by the underspecified compound relation (and its
+compound\_name counterpart; but see below), whose shape and use are
 parallel to the semantics contributed by regular prepositions. While
 prototypical heads in compounds are nominals (introdcing a referential
 index), there can be exceptions: *tobacco-happy* is analyzed in terms of
