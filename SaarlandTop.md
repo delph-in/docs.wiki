@@ -57,7 +57,10 @@ Saarland](http://www.weather.com/weather/tenday/Sankt+Wendel+GMXX0933:1:GM)
 Following the Summit tradition, we plan on Wednesday afternoon a trip to
 [Bostalsee](http://www.bostalsee.de/en/), the largest lake in Saarland
 and now a locally popular recreation center, some 20km to the northwest
-of Sankt Wendel. [Recreation Center
+of Sankt Wendel. (The Google map satellite image shows an outdated
+picture taken a few years ago when the lake was almost dried up. The
+location has since been significantly reshaped. The Bing map's satellite
+image is more up-to-date and appealing.) [Recreation Center
 Bostalsee](http://www.bostalsee.de/en/leisure-centre-bostalsee/) offers
 various activity options, including rental motor/peddle boats,
 windsurfing, fishing (license required), cycling, access to lake beach &
