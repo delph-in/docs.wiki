@@ -41,9 +41,10 @@ with identical (or very similar) synopses.
 
 -   Apposition: ‘appos’, ‘appos’ ‘udef\_q’
 
--   Compounding: ‘compound’, ‘compound\_name’, variants with zero or one
-    extra ‘udef\_q’, including titles and N-ed (J-N\_CRD-T\_C cuts
-    across compounding and coordination)
+-   [Compounding](ErgSemantics_Compounding): ‘compound’,
+    ‘compound\_name’, variants with zero or one extra ‘udef\_q’,
+    including titles and N-ed (J-N\_CRD-T\_C cuts across compounding and
+    coordination)
 
 -   Conditionals: ‘\_if\_x\_then’
 
@@ -58,7 +59,8 @@ with identical (or very similar) synopses.
 
 -   Fragments: ‘unknown’ (optional ‘udef\_q’)
 
--   Imperatives: ‘pronoun\_q’ ‘pron’ (plus SFORCE)
+-   [Imperatives](ErgSemantics_Imperatives): ‘pronoun\_q’ ‘pron’ (plus
+    SFORCE)
 
 -   Instrumental Relatives: ‘with\_p\_rel’
 
