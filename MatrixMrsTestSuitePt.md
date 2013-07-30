@@ -68,8 +68,8 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 601  | Três ladram.                                            | Three bark.                                   |
 | 611  | O cão do Bobi ladra.                                    | Browne's dog barks.                           |
 | 621  | O do Bobi ladra.                                        | Browne's barks.                               |
-| 631  | Vinte e três cães ladram.                               | Twenty three dogs bark.                       |
-| 641  | Duzentos e vinte cães ladram.                           | Two hundred twenty dogs bark.                 |
+| 631  | Ladram vinte e três cães.                               | Twenty three dogs bark.                       |
+| 641  | Ladram duzentos e vinte cães.                           | Two hundred twenty dogs bark.                 |
 | 651  | O Atlas chegou de carro.                                | Abrams arrived by car.                        |
 | 661  | O Atlas não parou de ladrar.                            | Abrams kept barking.                          |
 | 671  | O Bobi enfiou o gato à força.                           | Browne squeezed the cat in.                   |
