@@ -31,6 +31,8 @@ the [\[incr tsdb()\]](http://www.delph-in.net/itsdb) software package):
 
 -   [Bulgarian](MatrixMrsTestSuiteBg)
 
+-   [Portuguese](MatrixMrsTestSuitePt)
+
 ## Multilingual Test Suite
 
 |        |                                                     |             |     |
