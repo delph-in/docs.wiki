@@ -65,8 +65,9 @@ swimming, or simply a relaxing 6.8km walk around the lake (mostly paved
 roads). Please pack your equipments accordingly (walking shoes,
 swimsuits, sunscreen, mosquito repellent, etc.). Public transportation
 from the hotel to Bostalsee takes about 35 minutes, transferring just
-once at the nearby town Türkismühle, where our banquet will start at
-19:00.
+once at the nearby town Türkismühle, where our banquet will start from
+19:00 at [Schreiner's
+Restaurant](http://schreiners-restaurant.de/index.html).
 
 ## Summit Program
 
