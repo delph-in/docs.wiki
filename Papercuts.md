@@ -34,4 +34,4 @@ experience of using our wonderful software slightly more pleasant.
             skeletons and languages)
             -   [JacyInstallation\#Calling\_Jacy\_from\_Emacs](/JacyInstallation#Calling_Jacy_from_Emacs)
         -   Trollet avoids this
-    -   Num Lock On interferes with the LKB/incr ++ GUI
+    -   Num Lock On interferes with the LKB/tsdb++ GUI
