@@ -1,5 +1,6 @@
 Mini-discussion prompted by quiz at the end of Mathieu's presentation on
-(D)MRS comparison: (-- Self-appointed -- volunteer scribe: Emily)
+(D)MRS comparison: \[<span class="strike">Self-appointed</span>
+volunteer scribe: Emily\]
 
 Mathieu's question
 
