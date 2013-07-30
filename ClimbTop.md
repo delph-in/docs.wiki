@@ -11,9 +11,10 @@ This page is currently under construction
 
 There are several ways to start a CLIMB grammar.
 
-1\. Download the Grammar Matrix and extend it to cover the phenomena you
-would like to add to your grammar 2. Obtain gCLIMB and adapt and extend
-it 3. Obtain SlaviCLIMB and adapt and extend it
+1\. Download the [Grammar Matrix customization
+system](http://www.delph-in.net/matrix/) and extend it to cover the
+phenomena you would like to add to your grammar 2. Obtain gCLIMB and
+adapt and extend it 3. Obtain SlaviCLIMB and adapt and extend it
 
 If your language is similar to German, 2. is the way to go.
 
