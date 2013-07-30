@@ -81,7 +81,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 731  | O Atlas e o Bobi chegaram.                              | Abrams and Browne arrived.                    |
 | 741  | O Atlas, o Bobi e o cão chegaram.                       | Abrams, Browne and the dog arrived.           |
 | 751  | O cão chegou e ladrou.                                  | The dog arrived and barked.                   |
-| 761  | O cão chegou e o Bobi ladrou.                           | The dog arrived and Browne barked.            |
+| 761  | O cão chegou, e o Bobi ladrou.                          | The dog arrived and Browne barked.            |
 | 771  | O cão ladrou, não ladrou?                               | The dog barked, didn't it?                    |
 | 781  | É óbvio que o cão ladrou.                               | It is obvious that the dog barked.            |
 | 791  | O Atlas prometeu ao Bobi ladrar.                        | Abrams promised Browne to bark.               |
