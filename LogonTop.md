@@ -52,11 +52,11 @@ Japanese–English (and, albeit lesser developed, the inverse directions
 of translation), as well as a battery of 'baby' MT systems built from a
 collection of smaller grammars based on the LinGO [Grammar
 Matrix](http://www.delph-in.net/matrix). In a sense, the LOGON tree
-functions similar to a Linux distribution: it combines a complex set of
-individual components, aiming to provide ease of installation and a
+functions similar to a GNU/Linux distribution: it combines a complex set
+of individual components, aiming to provide ease of installation and a
 certain degree of uniformity, inter-operability, and quality assurance.
-The system is available exclusively for Linux (on 32-bit or 64-bit x86
-architectures). As of November 2008, all system development and
+The system is available exclusively for GNU/Linux (on 32-bit or 64-bit
+x86 architectures). As of November 2008, all system development and
 distribution is through the [SubVersion](http://subversion.tigris.org/)
 (SVN) revision management system. Please see the
 [LogonInstallation](LogonInstallation) page for details. Regrettably,
