@@ -105,7 +105,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 971  | Os gatos arranjaram uma forma de ladrar.                | The cats found a way to bark.                 |
 | 981  | O cão mais feliz perseguiu o Bobi.                      | The happier dog chased Browne.                |
 | 991  | Havia gatos no jardim.                                  | There were cats in the garden.                |
-| 1001 | Este cão perseguiu o Bobi.                              | That dog chased Browne.                       |
+| 1001 | Aquele cão perseguiu o Bobi.                            | That dog chased Browne.                       |
 | 1011 | Alguém perseguiu o Atlas.                               | Somebody chased Abrams.                       |
 | 1021 | Quão feliz estava o Atlas?                              | How happy was Abrams?                         |
 | 1031 | O número cinco chateia o Bobi.                          | The number five bothers Browne.               |
