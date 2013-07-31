@@ -67,10 +67,10 @@ others: System, Simple, Stuff
 Ann: If the ICONS constraints about anaphora, etc. then you can't create
 an MRS that will scope in the desired way, so you can think of it as
 going toward discourse representation. Somewhere there is a proposed DTD
-of MRS including ICONS, but the differences are things like the
-identification of structure, or sentence structures... Once you're
-thinking about anaphora across sentences you need a way to identify
-those sentences..
+of MRS including ICONS (Ed: perhaps [SofiaMrsRfc](SofiaMrsRfc) ?), but
+the differences are things like the identification of structure, or
+sentence structures... Once you're thinking about anaphora across
+sentences you need a way to identify those sentences..
 
 Woodley:...
 
@@ -81,7 +81,7 @@ equate those things and get a scope out...
 
 Dan: Can I get a hypernormally connected graph from Utool?
 
-Stephan: Bec, do you remember the role?
+Stephan: Bec, do you remember the rule?
 
 Glenn: he's suggesting we make this more accessible to lay people
 
