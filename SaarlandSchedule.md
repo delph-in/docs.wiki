@@ -141,7 +141,7 @@ Contact Emily and Francis with suggestions for changes.
     -   Antske, woodley, Liling, Mathieu, Tim, sanghoun, Angelina
 
 -   LUI generator chart browser (woodley, dan)
-    -   oe, woodley
+    -   oe, woodley, bernd (maybe)
 
 -   Comparing MRSs - tools and methods (dan)
     -   bec, yi, Rui, Mathieu, sanghoun, Prescott, Francis (low)
@@ -160,7 +160,8 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina
+    -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina,
+        Bernd
     -   (liling: can we record this somehow, or take note of the
         specific steps and then post it somewhere as video/walkthrough
         tutorial?)
