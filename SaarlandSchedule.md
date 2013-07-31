@@ -66,7 +66,7 @@ Contact Emily and Francis with suggestions for changes.
 |              **Wednesday 31 July**               |                                                                                                                                                                    |
 |    9-10:30 *Plenary Session 9* (Chair: Lars)     |                                                                                                                                                                    |
 |                    9:00-9:25                     |                                                            [Business meeting](SaarlandBusinessMeeting)                                                             |
-|                    9:25-9:50                     |                                                    Fact Extraction using Controlled English and the ERG (David)                                                    |
+|                    9:25-9:50                     |                               [Fact Extraction using Controlled English and the ERG](http://www.delph-in.net/2013/david.pdf) (David)                               |
 |                    9:50-10:15                    |                                      [Parser evaluation using DeepBank](http://www.delph-in.net/2013/angelina.pdf) (Angelina)                                      |
 |                   10:15-10:30                    |  Discussion: [DELPH-IN tools](ToolsTop) aka tell us what you've made (Moderator: Mike, Scribe: Petter, Notes [SaarlandToolsDiscussion](SaarlandToolsDiscussion))   |
 |             10:30-11 *Coffee break*              |                                                                                                                                                                    |
@@ -101,7 +101,7 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis
+    -   Antske, Francis, oe
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
     -   Antske
@@ -109,31 +109,36 @@ Contact Emily and Francis with suggestions for changes.
 -   Creation and coordination of valency frames (Lars)
 
 -   ICONS in ERG and Jacy (Sanghoun)
+    -   oe
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
+    -   oe
 
 -   Scope of negation SIG
+    -   oe
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd *zeyen* might also be relevant (Emily)
 
+    -   oe
+
 -   ERG 1212 release party and [DeepBank](DeepBank) packaging (dan, oe,
     yi; *closed*)
-
--   (Update) Processor Catalogue (oe, woodley, glenn)
 
 -   Revisiting reducing complexity (antske, can be short: e.g. a coffee
     break discussion)
 
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
+    -   oe
 
 -   WN/ERG mapping (Francis)
     -   Antske
 
 -   LUI generator chart browser (woodley, dan)
+    -   oe
 
 ### Tutorials-type SIGs
 
