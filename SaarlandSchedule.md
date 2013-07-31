@@ -147,6 +147,8 @@ Contact Emily and Francis with suggestions for changes.
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
 
+-   Vague, high-level, general formalism discussion (yi)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
