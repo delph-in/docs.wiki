@@ -101,13 +101,13 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis, oe, bec?, Joshua
+    -   Antske, Francis, oe, bec?, Joshua, ned
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
     -   Antske, Rui
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua, yi, Rui
+    -   Francis, Joshua, yi, Rui, ned
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -158,10 +158,10 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley, yi, Rui
+    -   Antske, woodley, yi, Rui, ned
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
-    -   bec, Rui
+    -   bec, Rui, ned
 
 ### Other ideas
 
