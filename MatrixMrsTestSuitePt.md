@@ -85,7 +85,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 791  | O Atlas prometeu ao Bobi ladrar.                        | Abrams promised Browne to bark.               |
 | 801  | O Atlas parece ladrar.                                  | Abrams seems to bark.                         |
 | 811  | O Atlas acredita que o Bobi está a ladrar.              | Abrams believes Browne to be barking.         |
-| 821  | O Bobi ter ladrado chateou o Atlas.                     | It bothered Abrams that Browne barked.        |
+| 821  | O Bobi ter ladrado incomodou o Atlas.                   | It bothered Abrams that Browne barked.        |
 | 831  | O Atlas levou dez minutos a chegar.                     | It took Abrams ten minutes to arrive.         |
 | 841  | O Atlas deixou o ladrar para o Bobi.                    | Abrams left it to Browne to bark.             |
 | 851  | O Atlas parece velho ao Bobi.                           | Abrams strikes Browne as old.                 |
@@ -95,8 +95,8 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 891  | O Atlas era muito velho.                                | Abrams was very old.                          |
 | 901  | Quase todos os cães ladraram.                           | Nearly every dog barked.                      |
 | 911  | O Atlas ladrou muito baixinho.                          | Abrams barked very softly.                    |
-| 921  | O Bobi perseguir gatos chateou o Atlas.                 | Browne's chasing of cats bothered Abrams.     |
-| 931  | O Atlas ter perseguido gatos chateou o Bobi.            | It bothered Browne that Abrams chased cats.   |
+| 921  | O Bobi perseguir gatos incomodou o Atlas.               | Browne's chasing of cats bothered Abrams.     |
+| 931  | O Atlas ter perseguido gatos incomodou o Bobi.          | It bothered Browne that Abrams chased cats.   |
 | 941  | O três de junho chegou.                                 | June third arrived.                           |
 | 951  | O Atlas chegou às três e vinte.                         | Abrams arrived at three twenty.               |
 | 961  | O Bobi chegou na terça-feira de manhã.                  | Browne arrived on Tuesday morning.            |
@@ -106,7 +106,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 1001 | Aquele cão perseguiu o Bobi.                            | That dog chased Browne.                       |
 | 1011 | Alguém perseguiu o Atlas.                               | Somebody chased Abrams.                       |
 | 1021 | Quão feliz estava o Atlas?                              | How happy was Abrams?                         |
-| 1031 | O número cinco chateia o Bobi.                          | The number five bothers Browne.               |
+| 1031 | O número cinco incomoda o Bobi.                         | The number five bothers Browne.               |
 | 1041 | O Atlas conseguiu.                                      | Abrams could.                                 |
 | 1051 | O Atlas tentou.                                         | Browne tried to.                              |
 | 1061 | Não ladres!                                             | Don't bark!                                   |
