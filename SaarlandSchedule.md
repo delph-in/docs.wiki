@@ -109,7 +109,7 @@ Contact Emily and Francis with suggestions for changes.
     -   Antske, Rui
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua, yi, Rui, ned
+    -   Francis, Joshua, yi, Rui, ned, Tim
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -135,10 +135,10 @@ Contact Emily and Francis with suggestions for changes.
 
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
-    -   oe, Francis, Lars
+    -   oe, Francis, Lars, Tim
 
 -   WN/ERG mapping (Francis)
-    -   Antske, woodley, Liling, Mathieu
+    -   Antske, woodley, Liling, Mathieu, Tim
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley
@@ -149,7 +149,7 @@ Contact Emily and Francis with suggestions for changes.
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
 
-    -   Rui, Mathieu
+    -   Rui, Mathieu, Tim
 
 -   Vague, high-level, general formalism discussion (yi)
     -   Rui, oe
