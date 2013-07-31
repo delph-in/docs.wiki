@@ -55,3 +55,9 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   Tool that removes components of the grammar that are currently
         not used.
+
+-   [SHORT-CLIMB](ClimbShortClimb) ([AntskeFokkens](AntskeFokkens))
+
+    -   Tool that allows you to define modifications to a grammar and
+        generates a modified version of the grammar based on the changes
+        (and allows you to convert back)
