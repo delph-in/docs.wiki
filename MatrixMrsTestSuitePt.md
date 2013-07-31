@@ -59,7 +59,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 531  | Os cães perseguidos ladram.                             | Chased dogs bark.                             |
 | 541  | Perseguir o gato está batido.                           | Chasing the cat is old.                       |
 | 551  | O gato perseguir o Bobi está batido.                    | That the cat chases Browne is old.            |
-| 561  | Os cães perseguem o que ladrar.                         | Dogs chase whatever barks.                    |
+| 561  | Os cães perseguem tudo o que ladra.                     | Dogs chase whatever barks.                    |
 | 571  | O cão ladrou todos os dias.                             | The dog barked every day.                     |
 | 581  | Quando é que o cão ladrou?                              | When did the dog bark?                        |
 | 591  | Três dos cães ladram.                                   | Three of the dogs bark.                       |
