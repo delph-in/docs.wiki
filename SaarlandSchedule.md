@@ -118,7 +118,7 @@ Contact Emily and Francis with suggestions for changes.
     (Moderator: Mike, Scribe: TBD)
     -   oe, woodley, Francis, bec, Joshua, Mathieu, sanghoun
 
--   Scope of negation SIG
+-   Scope of negation SIG (emily)
     -   oe, woodley, bec, Joshua, Rui
 
 -   LTOP on NP (see [discussion on the rmrs
