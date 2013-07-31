@@ -160,7 +160,7 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley, yi, Rui, ned, sanghoun
+    -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
     -   bec, Rui, ned
