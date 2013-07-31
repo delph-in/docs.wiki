@@ -103,11 +103,11 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun, liling, Tania,
-        Petter, Petya, David (++)
+    -   Francis, oe, bec?, Joshua, ned, sanghoun, liling, Tania, Petter,
+        Petya, David (++)
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
-    -   Antske, Rui?, Tania, Pety, David
+    -   Rui?, Tania, Pety, David
 
 -   Creation and coordination of valency frames (Lars)
     -   Francis, Joshua, yi, Rui, ned, Tim, liling, Tania, Petter, Petya
