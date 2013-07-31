@@ -116,7 +116,7 @@ Contact Emily and Francis with suggestions for changes.
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
-    -   oe, woodley, Francis, bec, Joshua
+    -   oe, woodley, Francis, bec, Joshua, Mathieu
 
 -   Scope of negation SIG
     -   oe, woodley, bec, Joshua, Rui
@@ -138,18 +138,18 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, Francis
 
 -   WN/ERG mapping (Francis)
-    -   Antske, woodley, Liling
+    -   Antske, woodley, Liling, Mathieu
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley
 
 -   Comparing MRSs - tools and methods (dan)
-    -   bec, yi, Rui
+    -   bec, yi, Rui, Mathieu
 
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
 
-    -   Rui
+    -   Rui, Mathieu
 
 -   Vague, high-level, general formalism discussion (yi)
     -   Rui, oe
