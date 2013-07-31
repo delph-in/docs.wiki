@@ -108,6 +108,6 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 1021 | Quão feliz estava o Atlas?                              | How happy was Abrams?                         |
 | 1031 | O número cinco incomoda o Bobi.                         | The number five bothers Browne.               |
 | 1041 | O Atlas conseguiu.                                      | Abrams could.                                 |
-| 1051 | O Atlas tentou.                                         | Browne tried to.                              |
+| 1051 | O Bobi tentou.                                          | Browne tried to.                              |
 | 1061 | Não ladres!                                             | Don't bark!                                   |
 | 1071 | O cão chegou a ladrar.                                  | The dog arrived barking.                      |
