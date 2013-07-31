@@ -74,6 +74,17 @@ Restaurant](http://schreiners-restaurant.de/index.html)
 (Saarbrückerstr.34, 66625 Nohfelden, 200m from the Türkismühle train
 station).
 
+Getting there:
+
+-   From Sankt Wendel train station, take a regional train to
+    Türkismühle (10 min)
+
+-   From Türkismühle train station, take bus line R11 or 630 to station
+    Campingplatz, Bosen Nohfelden (15-20 min)
+
+-   Please use <http://www.saarfahrplan.de/> to find the timetable of
+    connections
+
 ## Summit Program
 
 The (near-final) schedule is now available on
