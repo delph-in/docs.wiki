@@ -109,14 +109,14 @@ Contact Emily and Francis with suggestions for changes.
 -   Creation and coordination of valency frames (Lars)
 
 -   ICONS in ERG and Jacy (Sanghoun)
-    -   oe
+    -   oe, woodley
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
-    -   oe
+    -   oe, woodley
 
 -   Scope of negation SIG
-    -   oe
+    -   oe, woodley
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
@@ -135,17 +135,18 @@ Contact Emily and Francis with suggestions for changes.
     -   oe
 
 -   WN/ERG mapping (Francis)
-    -   Antske
+    -   Antske, woodley
 
 -   LUI generator chart browser (woodley, dan)
-    -   oe
+    -   oe, woodley
 
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
+    -   woodley
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske
+    -   Antske, woodley
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
 
