@@ -135,7 +135,7 @@ Contact Emily and Francis with suggestions for changes.
 
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
-    -   oe, Francis
+    -   oe, Francis, Lars
 
 -   WN/ERG mapping (Francis)
     -   Antske, woodley, Liling, Mathieu
