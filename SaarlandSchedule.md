@@ -71,7 +71,7 @@ Contact Emily and Francis with suggestions for changes.
 |                   10:15-10:30                    |  Discussion: [DELPH-IN tools](ToolsTop) aka tell us what you've made (Moderator: Mike, Scribe: Petter, Notes: [SaarlandToolsDiscussion](SaarlandToolsDiscussion))  |
 |             10:30-11 *Coffee break*              |                                                                                                                                                                    |
 |   11-13:00 *Plenary Session 10* (Chair: Glenn)   |                                                                                                                                                                    |
-|                   11:00-11:25                    |                                        Mapping MRS representations to Discourse Representation Structures (DRS) (Prescott)                                         |
+|                   11:00-11:25                    |                  [Mapping MRS representations to Discourse Representation Structures (DRS)](http://www.delph-in.net/2013/prescott.pdf) (Prescott)                  |
 |                   11:25-11:50                    |                                                                    Statistical transfer (Mike)                                                                     |
 |                   11:50-12:10                    |                                    Discussion: Incorporating ICONS into DELPH-IN processors (Moderator: Sanghoun, Scribe: Mike)                                    |
 |                   12:10-12:30                    |                                  Discussion: Subsumption checks in generation (Moderator from: Emily, Woodley, Ann, Scribe: Rui)                                   |
@@ -150,7 +150,7 @@ Contact Emily and Francis with suggestions for changes.
     -   Rui
 
 -   Vague, high-level, general formalism discussion (yi)
-    -   Rui
+    -   Rui, oe
 
 ### Tutorials-type SIGs
 
