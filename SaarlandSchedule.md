@@ -103,13 +103,13 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun
+    -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun, liling
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
     -   Antske, Rui
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua, yi, Rui, ned, Tim
+    -   Francis, Joshua, yi, Rui, ned, Tim, liling
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -135,7 +135,7 @@ Contact Emily and Francis with suggestions for changes.
 
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
-    -   oe, Francis, Lars, Tim, (yi?)
+    -   oe, Francis, Lars, Tim, (yi?), liling
 
 -   WN/ERG mapping (Francis)
     -   Antske, woodley, Liling, Mathieu, Tim, sanghoun, Angelina
@@ -161,6 +161,9 @@ Contact Emily and Francis with suggestions for changes.
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
     -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina
+    -   (liling: can we record this somehow, or take note of the
+        specific steps and then post it somewhere as video/walkthrough
+        tutorial?)
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
     -   bec, Rui, ned
