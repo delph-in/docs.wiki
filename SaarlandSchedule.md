@@ -101,7 +101,7 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis, oe
+    -   Antske, Francis, oe, bec?
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
     -   Antske
@@ -114,10 +114,10 @@ Contact Emily and Francis with suggestions for changes.
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
-    -   oe, woodley, Francis
+    -   oe, woodley, Francis, bec
 
 -   Scope of negation SIG
-    -   oe, woodley
+    -   oe, woodley, bec
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
@@ -146,12 +146,13 @@ Contact Emily and Francis with suggestions for changes.
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
-    -   woodley, Francis
+    -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
     -   Antske, woodley
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
+    -   bec
 
 ### Other ideas
 
