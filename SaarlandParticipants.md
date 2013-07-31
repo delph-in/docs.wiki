@@ -50,7 +50,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [LeaFrermann](/LeaFrermann)
 
--   [AntskeFokkens](AntskeFokkens) (July 29 to Aug 2)
+-   [AntskeFokkens](AntskeFokkens) (July 29 to Aug 2, leaving on the
+    15:20 train on Friday afternoon)
 
 -   [SanaeFujita](/SanaeFujita)
 
