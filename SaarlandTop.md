@@ -82,8 +82,16 @@ Getting there:
 -   From Türkismühle train station, take bus line R11 or 630 to station
     Campingplatz, Bosen Nohfelden (15-20 min)
 
+-   For the way back from the lake to Türkismühle, the bus is NOT so
+    frequent. The good options are 18:03 - 18:22 and 20:03 - 20:22
+    (other options are 16:03 - 16:22 and 21:03 - 21:22)
+
+-   From Türkismühle back to Sankt Wendel, the trains are fairly
+    frequent (twice each hour) and the last one is 00:26 - 00:37 (or
+    04:09 which is not recommended)
+
 -   Please use <http://www.saarfahrplan.de/> to find the timetable of
-    connections
+    all the connections
 
 ## Summit Program
 
