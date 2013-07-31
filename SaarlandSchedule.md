@@ -101,7 +101,7 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antsk, Francis
+    -   Antske, Francis
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
     -   Antske
