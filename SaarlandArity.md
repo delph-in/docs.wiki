@@ -39,4 +39,4 @@ gathering](WeSearch_UnderspecifiedPreds) last year (at Hankø). We said
 that our MRSs (as produced by the ERG, say) can be viewed as
 descriptions of underspecified representations, i.e. these predicate
 symbol are underspecified… (but [AlexLascarides](AlexLascarides) was
-unfortunately present at that meeting).
+unfortunately not present at that meeting).
