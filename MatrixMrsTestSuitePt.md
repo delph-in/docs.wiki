@@ -12,7 +12,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 61   | O Atlas passou ao Bobi o cigarro.                       | Abrams handed the cigarette to Browne.        |
 | 71   | O Atlas apostou um cigarro com o Bobi em como choveu.   | Abrams bet Browne a cigarette that it rained. |
 | 81   | O Atlas sabia que choveu.                               | Abrams knew that it rained.                   |
-| 91   | O Atlas queria ladrar.                                  | Abrams intended to bark.                      |
+| 91   | O Atlas tinha a intenção de ladrar.                     | Abrams intended to bark.                      |
 | 101  | O Atlas queria que o Bobi ladrasse.                     | Abrams intended Browne to bark.               |
 | 111  | Todos os gatos ladraram.                                | Every cat barked.                             |
 | 121  | Todos os gatos perseguiram um cão.                      | Every cat chased some dog.                    |
