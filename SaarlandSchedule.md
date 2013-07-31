@@ -104,10 +104,10 @@ Contact Emily and Francis with suggestions for changes.
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
     -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun, liling, Tania,
-        Petter, Petya
+        Petter, Petya, David (++)
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
-    -   Antske, Rui?, Tania, Petya
+    -   Antske, Rui?, Tania, Pety, David
 
 -   Creation and coordination of valency frames (Lars)
     -   Francis, Joshua, yi, Rui, ned, Tim, liling, Tania, Petter, Petya
@@ -117,16 +117,16 @@ Contact Emily and Francis with suggestions for changes.
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
-    -   oe, woodley, Francis, bec, Joshua, Mathieu, sanghoun
+    -   oe, woodley, Francis, bec, Joshua, Mathieu, sanghoun, David
 
 -   Scope of negation SIG (emily)
-    -   oe, woodley, bec, Joshua, Rui
+    -   oe, woodley, bec, Joshua, Rui, David?
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd *zeyen* might also be relevant (Emily)
 
-    -   oe, Joshua, sanghoun
+    -   oe, Joshua, sanghoun, David?
 
 -   ERG 1212 release party and [DeepBank](DeepBank) packaging (dan, oe,
     yi; *closed*)
@@ -163,7 +163,7 @@ Contact Emily and Francis with suggestions for changes.
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
     -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina,
-        Bernd, Tania, Petter, Petya
+        Bernd, Tania, Petter, Petya, David
     -   (liling: can we record this somehow, or take note of the
         specific steps and then post it somewhere as video/walkthrough
         tutorial?)
