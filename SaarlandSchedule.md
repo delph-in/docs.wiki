@@ -144,6 +144,9 @@ Contact Emily and Francis with suggestions for changes.
 -   Comparing MRSs - tools and methods (dan)
     -   bec
 
+-   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
+    (yi, oe, angelina)
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
