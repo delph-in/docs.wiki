@@ -61,3 +61,21 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   Tool that allows you to define modifications to a grammar and
         generates a modified version of the grammar based on the changes
         (and allows you to convert back)
+
+-   Converter ([AngelinaIvanova](AngelinaIvanova))
+
+    -   Converts ERG derivatino tree to bilexical syntactic
+        dependencies, and ERG EDs to bilexical semantic dependencies
+        (see ${LOGONROOT}/uio/dtm/converter.py)
+
+-   [PyDelphin](https://github.com/goodmami/pydelphin)
+    ([MichaelGoodman](MichaelGoodman))
+
+    -   Python libraries (and some scripts) for working with DELPH-IN
+        data
+
+-   [Stag](https://github.com/goodmami/stag)
+    ([MichaelGoodman](MichaelGoodman))
+
+    -   Workflow management and provenance tracking for
+        parsing/generation/etc.
