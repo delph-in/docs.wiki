@@ -144,7 +144,7 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, woodley
 
 -   Comparing MRSs - tools and methods (dan)
-    -   bec, yi, Rui, Mathieu, sanghoun, Prescott
+    -   bec, yi, Rui, Mathieu, sanghoun, Prescott, Francis
 
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
@@ -160,7 +160,8 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina
+    -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina,
+        Francis
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
     -   bec, Rui, ned
