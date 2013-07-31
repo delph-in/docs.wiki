@@ -104,13 +104,13 @@ Contact Emily and Francis with suggestions for changes.
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
     -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun, liling, Tania,
-        Petter
+        Petter, Petya
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
-    -   Antske, Rui, Tania
+    -   Antske, Rui, Tania, Petya
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua, yi, Rui, ned, Tim, liling, Tania, Petter
+    -   Francis, Joshua, yi, Rui, ned, Tim, liling, Tania, Petter, Petya
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -136,11 +136,11 @@ Contact Emily and Francis with suggestions for changes.
 
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
-    -   oe, Francis, Lars, Tim, (yi?), liling, Petter
+    -   oe, Francis, Lars, Tim, (yi?), liling, Petter, Montse, Petya
 
 -   WN/ERG mapping (Francis)
     -   Antske, woodley, Liling, Mathieu, Tim, sanghoun, Angelina,
-        Tania, Petter
+        Tania, Petter, Petya
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley, bernd (maybe)
@@ -151,7 +151,7 @@ Contact Emily and Francis with suggestions for changes.
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
 
-    -   Rui, Mathieu, Tim, Prescott
+    -   Rui, Mathieu, Tim, Prescott, Montse
 
 -   Vague, high-level, general formalism discussion (yi)
     -   Rui, oe, Tania
@@ -163,13 +163,13 @@ Contact Emily and Francis with suggestions for changes.
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
     -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina,
-        Bernd, Tania, Petter
+        Bernd, Tania, Petter, Petya
     -   (liling: can we record this somehow, or take note of the
         specific steps and then post it somewhere as video/walkthrough
         tutorial?)
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
-    -   bec, Rui, ned
+    -   bec, Rui, ned, Montse
 
 ### Other ideas
 
