@@ -17,3 +17,20 @@ Demo of STAG
 
 Dan: Hope that the tools are added to [ToolsTop](ToolsTop). Putting in
 the links would be helpful.
+
+## Discussion after Mikes presentation on statistical transfer
+
+Question: Who has an active interest in deep MT?
+
+Yi: general question: We have realized that graph alignment is difficult
+to acheive. How far away is the DMRS strucure from the tree? If it is
+not so far from the tree, tree to tree transfer could be easier to do.
+when tree structures are close, we could get good aligmnent.
+
+Mike: take out cycles in MRSs
+
+Ann: Are there cycles in MRSs?
+
+Glenn: "The dog bith the cat .. ".
+
+Ann: Apart from this example it is not a problem.
