@@ -67,7 +67,7 @@ Contact Emily and Francis with suggestions for changes.
 |    9-10:30 *Plenary Session 9* (Chair: Lars)     |                                                                                                                                                                    |
 |                    9:00-9:25                     |                                                            [Business meeting](SaarlandBusinessMeeting)                                                             |
 |                    9:25-9:50                     |                                                    Fact Extraction using Controlled English and the ERG (David)                                                    |
-|                    9:50-10:15                    |                                                      Parser evaluation using [DeepBank](DeepBank) (Angelina)                                                       |
+|                    9:50-10:15                    |                                      [Parser evaluation using DeepBank](http://www.delph-in.net/2013/angelina.pdf) (Angelina)                                      |
 |                   10:15-10:30                    |                               Discussion: [DELPH-IN tools](ToolsTop) aka tell us what you've made (Moderator: Mike, Scribe: Petter)                                |
 |             10:30-11 *Coffee break*              |                                                                                                                                                                    |
 |   11-13:00 *Plenary Session 10* (Chair: Glenn)   |                                                                                                                                                                    |
@@ -119,9 +119,8 @@ Contact Emily and Francis with suggestions for changes.
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd *zeyen* might also be relevant (Emily)
 
--   [DeepBank](DeepBank) packaging (dan, yi, oe)
-
--   ERG 1212 release party (dan, oe)
+-   ERG 1212 release party and [DeepBank](DeepBank) packaging (dan, oe,
+    yi; *closed*)
 
 -   (Update) Processor Catalogue (oe, woodley, glenn)
 
