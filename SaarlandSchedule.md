@@ -138,7 +138,7 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, Francis, Lars, Tim
 
 -   WN/ERG mapping (Francis)
-    -   Antske, woodley, Liling, Mathieu, Tim, sanghoun
+    -   Antske, woodley, Liling, Mathieu, Tim, sanghoun, Angelina
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley
