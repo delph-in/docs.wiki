@@ -134,7 +134,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [IlianaSimova](/IlianaSimova)
 
--   [GlennSlayden](GlennSlayden) (July 29 to Aug 2)
+-   [GlennSlayden](GlennSlayden) (July 29 to Aug 2 (through session 7))
 
 -   [SanghounSong](SanghounSong) (July 29 to Aug 2)
 
