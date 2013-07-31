@@ -12,7 +12,8 @@ best practice.
 
 -   2012 — 8th Summit: [Sofia](SofiaTop)
 
--   2011 — 7th Summit: [Suquamish (near Seattle)](SuquamishTop)
+-   2011 — 7th Summit: [Suquamish](SuquamishTop) (near Seattle; week
+    after [ACL 2011](http://www.acl2011.org/) in Portland)
 
 -   2010 — 6th Summit: [Paris](ParisTop) (co-located with
     [HPSG](http://hpsg2010.linguist.univ-paris-diderot.fr/))
