@@ -107,13 +107,14 @@ Contact Emily and Francis with suggestions for changes.
     -   Antske
 
 -   Creation and coordination of valency frames (Lars)
+    -   Francis
 
 -   ICONS in ERG and Jacy (Sanghoun)
-    -   oe, woodley
+    -   oe, woodley, Francis
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
-    -   oe, woodley
+    -   oe, woodley, Francis
 
 -   Scope of negation SIG
     -   oe, woodley
@@ -132,10 +133,10 @@ Contact Emily and Francis with suggestions for changes.
 
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
-    -   oe
+    -   oe, Francis
 
 -   WN/ERG mapping (Francis)
-    -   Antske, woodley
+    -   Antske, woodley, Liling
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley
@@ -143,7 +144,7 @@ Contact Emily and Francis with suggestions for changes.
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
-    -   woodley
+    -   woodley, Francis
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
     -   Antske, woodley
