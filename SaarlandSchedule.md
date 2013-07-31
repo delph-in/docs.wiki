@@ -152,7 +152,7 @@ Contact Emily and Francis with suggestions for changes.
     -   Rui, Mathieu, Tim, Prescott
 
 -   Vague, high-level, general formalism discussion (yi)
-    -   Rui, oe
+    -   Rui, oe, Tania
 
 ### Tutorials-type SIGs
 
