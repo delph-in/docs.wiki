@@ -57,8 +57,8 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 511  | O gato está no jardim.                                  | The cat is in the garden.                     |
 | 521  | O cão que está a ladrar perseguiu o Bobi.               | The barking dog chased Browne.                |
 | 531  | Os cães perseguidos ladram.                             | Chased dogs bark.                             |
-| 541  | Perseguir o gato é velho.                               | Chasing the cat is old.                       |
-| 551  | O gato perseguir o Bobi é velho.                        | That the cat chases Browne is old.            |
+| 541  | Perseguir o gato está batido.                           | Chasing the cat is old.                       |
+| 551  | O gato perseguir o Bobi está batido.                    | That the cat chases Browne is old.            |
 | 561  | Os cães perseguem o que ladrar.                         | Dogs chase whatever barks.                    |
 | 571  | O cão ladrou todos os dias.                             | The dog barked every day.                     |
 | 581  | Quando é que o cão ladrou?                              | When did the dog bark?                        |
