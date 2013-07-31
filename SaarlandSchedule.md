@@ -100,9 +100,10 @@ Contact Emily and Francis with suggestions for changes.
 
 ### SIGs
 
--   Phenomenon-specific discussion of improvements to MRSs (Dan)
+-   Phenomenon-specific discussion of improvements to MRSs (Dan, antske)
 
--   Improved representation of semantics of tense/aspect in MRSs (Dan)
+-   Improved representation of semantics of tense/aspect in MRSs (Dan,
+    antske)
 
 -   Creation and coordination of valency frames (Lars)
 
@@ -129,15 +130,15 @@ Contact Emily and Francis with suggestions for changes.
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
 
--   WN/ERG mapping
+-   WN/ERG mapping (antske)
 
 -   LUI generator chart browser (woodley, dan)
 
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
--   How to get started with ACE (Woodley) and AGREE \[tentative\]
-    (Glenn) \[SIG\]
+-   How to get started with ACE (Woodley, antske) and AGREE
+    \[tentative\] (Glenn) \[SIG\]
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
 
