@@ -141,6 +141,8 @@ Contact Emily and Francis with suggestions for changes.
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley
 
+-   Comparing MRSs - tools and methods
+
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
