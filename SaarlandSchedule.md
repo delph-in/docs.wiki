@@ -101,7 +101,70 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
+    -   Antske, Francis, oe, bec?, Joshua
 
-------------------------------------------------------------------------
+-   Improved representation of semantics of tense/aspect in MRSs (Dan)
+    -   Antske
 
-:warning:
+-   Creation and coordination of valency frames (Lars)
+    -   Francis, Joshua
+
+-   ICONS in ERG and Jacy (Sanghoun)
+    -   oe, woodley, Francis
+
+-   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
+    (Moderator: Mike, Scribe: TBD)
+    -   oe, woodley, Francis, bec, Joshua
+
+-   Scope of negation SIG
+    -   oe, woodley, bec, Joshua
+
+-   LTOP on NP (see [discussion on the rmrs
+    list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
+    ydd *zeyen* might also be relevant (Emily)
+
+    -   oe, Joshua
+
+-   ERG 1212 release party and [DeepBank](DeepBank) packaging (dan, oe,
+    yi; *closed*)
+
+-   Revisiting reducing complexity (antske, can be short: e.g. a coffee
+    break discussion)
+
+-   MWE - specifically PARSEME and PARSEME/DELPH-IN
+    coordination/collaboration (Ann)
+    -   oe, Francis
+
+-   WN/ERG mapping (Francis)
+    -   Antske, woodley, Liling
+
+-   LUI generator chart browser (woodley, dan)
+    -   oe, woodley
+
+-   Comparing MRSs - tools and methods
+    -   bec
+
+### Tutorials-type SIGs
+
+-   Full forest treebanking (Woodley) \[SrIG\]
+    -   woodley, Francis, bec
+-   How to get started with ACE (Woodley) and AGREE \[tentative\]
+    (Glenn) \[SIG\]
+    -   Antske, woodley
+-   Use of \[incr tsdb()\] tools for checking semantic well-formedness
+    on parsed profiles (Dan) \[SIG\]
+    -   bec
+
+### Other ideas
+
+-   Maybe try a couple of documentation sprints (like minor [book
+    sprints](http://www.booksprints.net/))
+
+    -   something on chart mapping?
+    -   something on language modeling?
+    -   something on unspoken MRS conventions?
+
+-   [PaperCuts](PaperCuts)
+
+-   Work towards releasing MRS Testsuite treebanks as a parallel
+    treebank resource
