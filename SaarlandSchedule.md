@@ -107,7 +107,7 @@ Contact Emily and Francis with suggestions for changes.
     -   Antske
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua
+    -   Francis, Joshua, yi
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -142,7 +142,7 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, woodley
 
 -   Comparing MRSs - tools and methods (dan)
-    -   bec
+    -   bec, yi
 
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
@@ -155,7 +155,7 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley
+    -   Antske, woodley, yi
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
     -   bec
