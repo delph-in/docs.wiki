@@ -137,8 +137,9 @@ Contact Emily and Francis with suggestions for changes.
 ### Tutorials-type SIGs
 
 -   Full forest treebanking (Woodley) \[SrIG\]
--   How to get started with ACE (Woodley, antske) and AGREE
-    \[tentative\] (Glenn) \[SIG\]
+-   How to get started with ACE (Woodley) and AGREE \[tentative\]
+    (Glenn) \[SIG\]
+    -   Antske
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
 
