@@ -12,7 +12,7 @@ best practice.
 
 -   2012 — 8th Summit: [Sofia](SofiaTop)
 
--   2011 — 7th Summit: [Seattle](SuquamishTop)
+-   2011 — 7th Summit: [Suquamish (near Seattle)](SuquamishTop)
 
 -   2010 — 6th Summit: [Paris](ParisTop) (co-located with
     [HPSG](http://hpsg2010.linguist.univ-paris-diderot.fr/))
