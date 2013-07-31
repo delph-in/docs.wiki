@@ -107,7 +107,7 @@ Contact Emily and Francis with suggestions for changes.
         Petter, Petya
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
-    -   Antske, Rui, Tania, Petya
+    -   Antske, Rui?, Tania, Petya
 
 -   Creation and coordination of valency frames (Lars)
     -   Francis, Joshua, yi, Rui, ned, Tim, liling, Tania, Petter, Petya
