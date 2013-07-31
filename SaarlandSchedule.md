@@ -103,13 +103,13 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun, liling
+    -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun, liling, Tania
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
-    -   Antske, Rui
+    -   Antske, Rui, Tania
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua, yi, Rui, ned, Tim, liling
+    -   Francis, Joshua, yi, Rui, ned, Tim, liling, Tania
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -138,7 +138,7 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, Francis, Lars, Tim, (yi?), liling
 
 -   WN/ERG mapping (Francis)
-    -   Antske, woodley, Liling, Mathieu, Tim, sanghoun, Angelina
+    -   Antske, woodley, Liling, Mathieu, Tim, sanghoun, Angelina, Tania
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley, bernd (maybe)
@@ -161,7 +161,7 @@ Contact Emily and Francis with suggestions for changes.
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
     -   Antske, woodley, yi, Rui, ned, sanghoun, Prescott, Angelina,
-        Bernd
+        Bernd, Tania
     -   (liling: can we record this somehow, or take note of the
         specific steps and then post it somewhere as video/walkthrough
         tutorial?)
