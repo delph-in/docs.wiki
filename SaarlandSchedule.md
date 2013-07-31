@@ -104,10 +104,10 @@ Contact Emily and Francis with suggestions for changes.
     -   Antske, Francis, oe, bec?, Joshua
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
-    -   Antske
+    -   Antske, Rui
 
 -   Creation and coordination of valency frames (Lars)
-    -   Francis, Joshua, yi
+    -   Francis, Joshua, yi, Rui
 
 -   ICONS in ERG and Jacy (Sanghoun)
     -   oe, woodley, Francis
@@ -117,7 +117,7 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, woodley, Francis, bec, Joshua
 
 -   Scope of negation SIG
-    -   oe, woodley, bec, Joshua
+    -   oe, woodley, bec, Joshua, Rui
 
 -   LTOP on NP (see [discussion on the rmrs
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
@@ -142,12 +142,15 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, woodley
 
 -   Comparing MRSs - tools and methods (dan)
-    -   bec, yi
+    -   bec, yi, Rui
 
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
 
+    -   Rui
+
 -   Vague, high-level, general formalism discussion (yi)
+    -   Rui
 
 ### Tutorials-type SIGs
 
@@ -155,10 +158,10 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley, yi
+    -   Antske, woodley, yi, Rui
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
-    -   bec
+    -   bec, Rui
 
 ### Other ideas
 
