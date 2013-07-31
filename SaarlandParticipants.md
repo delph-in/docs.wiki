@@ -81,7 +81,8 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [JongBokKim](JongBokKim)
 
--   [PrescottKlassen](/PrescottKlassen) (attending July 29 to Aug 2)
+-   [PrescottKlassen](/PrescottKlassen) (attending July 29 to 12:00 PM
+    Aug 2)
 
 -   [ValiaKordoni](ValiaKordoni)
 
