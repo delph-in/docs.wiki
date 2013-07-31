@@ -15,7 +15,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Portuguese.
 | 91   | O Atlas tinha a intenção de ladrar.                     | Abrams intended to bark.                      |
 | 101  | O Atlas queria que o Bobi ladrasse.                     | Abrams intended Browne to bark.               |
 | 111  | Todos os gatos ladraram.                                | Every cat barked.                             |
-| 121  | Todos os gatos perseguiram um cão.                      | Every cat chased some dog.                    |
+| 121  | Todos os gatos perseguiram algum cão.                   | Every cat chased some dog.                    |
 | 131  | O meu gato ladrou.                                      | My cat barked.                                |
 | 141  | Ladrou.                                                 | It barked.                                    |
 | 151  | O gato perseguiu-o.                                     | The cat chased it.                            |
