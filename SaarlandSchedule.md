@@ -103,7 +103,7 @@ Contact Emily and Francis with suggestions for changes.
 ### SIGs
 
 -   Phenomenon-specific discussion of improvements to MRSs (Dan)
-    -   Antske, Francis, oe, bec?, Joshua, ned
+    -   Antske, Francis, oe, bec?, Joshua, ned, sanghoun
 
 -   Improved representation of semantics of tense/aspect in MRSs (Dan)
     -   Antske, Rui
@@ -116,7 +116,7 @@ Contact Emily and Francis with suggestions for changes.
 
 -   Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)
     (Moderator: Mike, Scribe: TBD)
-    -   oe, woodley, Francis, bec, Joshua, Mathieu
+    -   oe, woodley, Francis, bec, Joshua, Mathieu, sanghoun
 
 -   Scope of negation SIG
     -   oe, woodley, bec, Joshua, Rui
@@ -125,7 +125,7 @@ Contact Emily and Francis with suggestions for changes.
     list](http://lists.delph-in.net/archives/rmrs/2013/000108.html));
     ydd *zeyen* might also be relevant (Emily)
 
-    -   oe, Joshua
+    -   oe, Joshua, sanghoun
 
 -   ERG 1212 release party and [DeepBank](DeepBank) packaging (dan, oe,
     yi; *closed*)
@@ -138,13 +138,13 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, Francis, Lars, Tim
 
 -   WN/ERG mapping (Francis)
-    -   Antske, woodley, Liling, Mathieu, Tim
+    -   Antske, woodley, Liling, Mathieu, Tim, sanghoun
 
 -   LUI generator chart browser (woodley, dan)
     -   oe, woodley
 
 -   Comparing MRSs - tools and methods (dan)
-    -   bec, yi, Rui, Mathieu
+    -   bec, yi, Rui, Mathieu, sanghoun
 
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
@@ -160,7 +160,7 @@ Contact Emily and Francis with suggestions for changes.
     -   woodley, Francis, bec
 -   How to get started with ACE (Woodley) and AGREE \[tentative\]
     (Glenn) \[SIG\]
-    -   Antske, woodley, yi, Rui, ned
+    -   Antske, woodley, yi, Rui, ned, sanghoun
 -   Use of \[incr tsdb()\] tools for checking semantic well-formedness
     on parsed profiles (Dan) \[SIG\]
     -   bec, Rui, ned
