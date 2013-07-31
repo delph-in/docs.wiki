@@ -131,7 +131,8 @@ Contact Emily and Francis with suggestions for changes.
 -   MWE - specifically PARSEME and PARSEME/DELPH-IN
     coordination/collaboration (Ann)
 
--   WN/ERG mapping (antske)
+-   WN/ERG mapping (Francis)
+    -   Antske
 
 -   LUI generator chart browser (woodley, dan)
 
