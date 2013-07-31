@@ -144,12 +144,12 @@ Contact Emily and Francis with suggestions for changes.
     -   oe, woodley
 
 -   Comparing MRSs - tools and methods (dan)
-    -   bec, yi, Rui, Mathieu, sanghoun
+    -   bec, yi, Rui, Mathieu, sanghoun, Prescott
 
 -   PCFG and dependency conversion+parsing with [DeepBank](DeepBank)(s)
     (yi, oe, angelina)
 
-    -   Rui, Mathieu, Tim
+    -   Rui, Mathieu, Tim, Prescott
 
 -   Vague, high-level, general formalism discussion (yi)
     -   Rui, oe
