@@ -100,10 +100,11 @@ Contact Emily and Francis with suggestions for changes.
 
 ### SIGs
 
--   Phenomenon-specific discussion of improvements to MRSs (Dan, antske)
+-   Phenomenon-specific discussion of improvements to MRSs (Dan)
+    -   Antske
 
--   Improved representation of semantics of tense/aspect in MRSs (Dan,
-    antske)
+-   Improved representation of semantics of tense/aspect in MRSs (Dan)
+    -   Antske
 
 -   Creation and coordination of valency frames (Lars)
 
