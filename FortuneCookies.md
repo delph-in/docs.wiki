@@ -67,3 +67,7 @@
 -   Expectations shape interpretations --- FCB
 
 -   An 'event' can be anything from a sneeze to World War II. --- Antske
+
+-   "Throughout the whole literature time, this is one … this is one
+    that I need a beer." --- Hans, regarding some particularly tangled
+    example in German
