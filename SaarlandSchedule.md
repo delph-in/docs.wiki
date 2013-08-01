@@ -87,7 +87,7 @@ Contact Emily and Francis with suggestions for changes.
 |                                 **Thursday 1 August**                                  |                                                                                             |
 |                                Room 1 (Same as plenary)                                |                                         Other room                                          |
 |                                9-10:30 *SIG Session 1*                                 |                                                                                             |
-|                  Getting started with ACE (Woodley) and agree (Glenn)                  |                                     LTOP on NP (Emily)                                      |
+|                  Getting started with ACE (Woodley) and agree (Glenn)                  |         LTOP on NP (Emily) Notes: [SaarlandLtopDiscussion](SaarlandLtopDiscussion)          |
 |                                10:30-11 *Coffee break*                                 |                                                                                             |
 |                                11-12:30 *SIG Session 2*                                |                                                                                             |
 |                       LUI chart generator browser (Woodley, Dan)                       |      MWE - specifically PARSEME and PARSEME/DELPH-IN coordination/collaboration (Ann)       |
