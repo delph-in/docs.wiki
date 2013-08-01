@@ -217,20 +217,20 @@ Add metadata about your grammars here.
 
 ## BURGER
 
-|                              |                                                           |
-|------------------------------|-----------------------------------------------------------|
-| maintainer                   | [PetyaOsenova](PetyaOsenova)                              |
-| contributors                 | [DanFlickinger](DanFlickinger), [KirilSimov](/KirilSimov) |
-| latest release               | July 2010                                                 |
-| website                      | <http://www.bultreebank.org/BURGER/index.html>            |
-| vcs                          | svn co <http://svn.delph-in.net/burger/trunk> burger      |
-| demo                         |                                                           |
-| documentation                | <http://www.bultreebank.org/BURGER/BURGER3.pdf>           |
-| canonical citation           |                                                           |
-| license                      |                                                           |
-| grammar type                 | medium-sized grammar                                      |
-| required external components |                                                           |
-| associated resources         |                                                           |
+|                              |                                                                                                                                                                                                                                                     |
+|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                   | [PetyaOsenova](PetyaOsenova)                                                                                                                                                                                                                        |
+| contributors                 | [DanFlickinger](DanFlickinger), [KirilSimov](/KirilSimov)                                                                                                                                                                                           |
+| latest release               | July 2010                                                                                                                                                                                                                                           |
+| website                      | <http://www.bultreebank.org/BURGER/index.html>                                                                                                                                                                                                      |
+| vcs                          | svn co <http://svn.delph-in.net/burger/trunk> burger                                                                                                                                                                                                |
+| demo                         |                                                                                                                                                                                                                                                     |
+| documentation                | <http://www.bultreebank.org/BURGER/BURGER3.pdf>                                                                                                                                                                                                     |
+| canonical citation           | Petya Osenova 2011. Localizing a Core HPSG-based Grammar for Bulgarian. In: Hanna Hedeland, Thomas Schmidt, Kai Worner (eds.) Multilingual Resources and Multilingual Applications, Proceedings of GSCL 2011, ISSN 0176-599X, Hamburg, pp. 175-180. |
+| license                      |                                                                                                                                                                                                                                                     |
+| grammar type                 | medium-sized grammar                                                                                                                                                                                                                                |
+| required external components |                                                                                                                                                                                                                                                     |
+| associated resources         |                                                                                                                                                                                                                                                     |
 
 ## wmb (wmb)
 
