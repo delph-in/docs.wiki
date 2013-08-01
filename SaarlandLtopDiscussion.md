@@ -1,12 +1,16 @@
-Discussion on constraining LTOP on NPs in MRSs Leader: Emily
+Discussion on constraining LTOP on NPs in MRSs
+
+Leader: Emily
+
 Participants: Joshua, Stephan, Rebecca, Lars, Dan
 
 Potential examples where we might want LTOP available after composing an
 NP:
 
--   \- English appositives, if we want the appos\_rel's LBL to be
-    identified with the head rel of the left NP. - Turkish N-Det-Adj -
-    Yiddish Intens-Det-Adj-N
+-   English appositives, if we want the appos\_rel's LBL to be
+    identified with the head rel of the left NP.
+-   Turkish N-Det-Adj
+-   Yiddish Intens-Det-Adj-N
 
 Obstacles to making the LTOP available: Semantic algebra prohibits
 binding LTOP of a quantified NP, since the LTOP of an argument should
