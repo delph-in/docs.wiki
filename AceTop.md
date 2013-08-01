@@ -6,6 +6,8 @@ maintained by [WoodleyPackard](/WoodleyPackard), and is distributed as
 free software under the MIT license. This page serves to link to the
 following pages:
 
+-   [AceUse](AceUse) gives some examples of common use cases.
+
 -   [AceFaq](AceFaq) gives answers to frequently asked questions.
 
 -   [AceConfiguration](AceConfiguration) describes the options available
