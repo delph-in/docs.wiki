@@ -102,7 +102,7 @@ Contact Emily and Francis with suggestions for changes.
 -   Train-takers leave the lobby at 17:40 --- train leaves at 18:05 (and
     give Francis 6 Euros)
     -   up to 9 people can go by car (plus drivers)
--   Everyone please prepare 5 or 10 Euros for the party
+-   Everyone please prepare 10 Euros to pay for the party
 
 \|
 
