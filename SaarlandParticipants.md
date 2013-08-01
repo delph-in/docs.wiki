@@ -30,7 +30,7 @@ Summit](SaarlandTop), in St. Wendel, Saarland, Germany.
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
--   [AnnCopestake](AnnCopestake) (July 29 to Aug 2)
+-   [AnnCopestake](AnnCopestake) (July 29 to Aug 2, leaving 13:00)
 
 -   [FranciscoCosta](FranciscoCosta) (July 29 (afternoon), 30 and 31
     (morning))
