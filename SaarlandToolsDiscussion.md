@@ -1,6 +1,7 @@
 ## Preliminary notes of the DELPH-IN tools discussion at the Saarland meeting
 
-Mike, presenting the following tools:
+Mike, [presenting](http://www.delph-in.net/2013/tools.pdf) the following
+tools:
 
 -   STAG
 -   pyDelphin
