@@ -97,3 +97,8 @@ Getting there:
 
 The (near-final) schedule is now available on
 [SaarlandSchedule](SaarlandSchedule).
+
+## Photos
+
+-   [Sanghoun's
+    photos](https://plus.google.com/photos/106261683885290415644/albums/5906898592984001825)
