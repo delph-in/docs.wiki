@@ -111,3 +111,8 @@ to do with linguistic structure, but they're not in what we
 traditionally call compositional semantics. We need a way to process
 them, dealing with various labels they can take, etc.. as a convenience
 rather than a formal interpretation
+
+------------------------------------------------------------------------
+
+As requested, here is a start of a wiki page on [IconsSpecs](IconsSpecs)
+--Emily
