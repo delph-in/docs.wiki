@@ -1,4 +1,5 @@
-Some common use examples for [Ace](AceTop):
+Some common use examples for [Ace](AceTop), illustrated with
+[Jacy](JacyTop):
 
 For the full list of command line options see [AceOptions](AceOptions).
 
