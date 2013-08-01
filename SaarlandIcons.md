@@ -92,7 +92,8 @@ Ann: I don't remember the issue with appos..
 Stephan: If UW is pushing ICONS in wider use in DELPH-IN, it may lead to
 other analyses of info struct, so a formal proposal is needed. I asked
 Emily in the Spring, do ICONS affect truth conditions, do they affect
-scope... personally I don't feel we're ready today to implement them
+scope... personally I would like to see more of the proposed
+formalization and implementation documented on a wiki page.
 
 Woodley: For info struct, they don't affect truth conditions, maybe
 scope
