@@ -104,10 +104,10 @@ Contact Emily and Francis with suggestions for changes.
 |                        Comparing MRSs - tools and methods (Dan)                        |                              ICONS in ERG and Jacy (Sanghoun)                               |
 |                                 10:30-11 Coffee break                                  |                                                                                             |
 |                                 11-12:30 SIG Session 6                                 |                                                                                             |
-|                           Full forest treebanking (Woodley)                            |              Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)              |
+|              Phenomenon-specific discussion of improvements to MRSs (Dan)              |              Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)              |
 |                             12:30-13:30 Lunch *(on site)*                              |                                                                                             |
 |                               13:00-15:00 SIG Session 7                                |                                                                                             |
-|              Phenomenon-specific discussion of improvements to MRSs (Dan)              |                    Vague, high-level, general formalism discussion (Yi)                     |
+|                           Full forest treebanking (Woodley)                            |                    Vague, high-level, general formalism discussion (Yi)                     |
 |                                15:00-15:30 Coffee break                                |                                                                                             |
 |                               15:30-17:30 SIG Session 8                                |                                                                                             |
 |                   Creation and coordination of valency frames (Lars)                   |                                Scope of negation SIG (Emily)                                |
