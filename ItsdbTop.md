@@ -27,9 +27,11 @@ Oepen Stephan, Flickinger Daniel (1998) Towards systematic grammar
 profiling. Test suite technology ten years after. *Journal of Computer
 Speech and Language* 12 (4) (Special Issue on Evaluation):411 – 436
 
-Useful documentation for people looking to manipulate the 'raw' profiles
-(i.e. tsdb(1) databases) without the GUI (but not using cut and grep)
-can be found in the [TSNLP User Manual (Volume
+There is a slightly out of date but still useful
+\[<http://www.delph-in.net/itsdb/publications/manual.pdf>\| User Manual
+(pdf)\]\]. Useful documentation for people looking to manipulate the
+'raw' profiles (i.e. tsdb(1) databases) without the GUI (but not using
+cut and grep) can be found in the [TSNLP User Manual (Volume
 2)](http://www.delph-in.net/tsnlp/ftp/manual/volume2.ps.gz).
 
 ## Installation
