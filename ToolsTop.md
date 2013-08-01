@@ -79,3 +79,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   Workflow management and provenance tracking for
         parsing/generation/etc.
+
+-   [ACE](AceTop) ([WoodleyPackard](/WoodleyPackard))
+
+    -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
+        grammars, supporting both parsing and generation.
