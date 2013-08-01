@@ -7,10 +7,8 @@ DELPH-IN research on Multiword Expressions (MWE).
 
 ## References
 
-Sag, Ivan A., Timothy Baldwin, Francis Bond, Ann Copestake and Dan
-Flickinger (2002)
-
--   [Multiword Expressions: A Pain in the Neck for
+-   Sag, Ivan A., Timothy Baldwin, Francis Bond, Ann Copestake and Dan
+    Flickinger (2002) [Multiword Expressions: A Pain in the Neck for
     NLP](http://web.mysites.ntu.edu.sg/fcbond/open/pubs/2002-cicling-mwe.pdf).
     In *Alexander Gelbuk, editor, Computational Linguistics and
     Intelligent Text Processing: Third International Conference:
