@@ -92,3 +92,5 @@ is probably only partial, and additional links are welcome.
     -   [SEM-I: history, goals, future developments](SaarlandSemi)
 
     -   [SaarlandArity](SaarlandArity)
+
+    -   [LTOP on NP](SaarlandLtopDiscussion)
