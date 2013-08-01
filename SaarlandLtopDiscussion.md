@@ -11,6 +11,7 @@ NP:
     identified with the head rel of the left NP.
 -   Turkish N-Det-Adj
 -   Yiddish Intens-Det-Adj-N
+-   Latin Adj-P-N (e.g. magna cum laude, imo a pectore, medias in res)
 
 Obstacles to making the LTOP available: Semantic algebra prohibits
 binding LTOP of a quantified NP, since the LTOP of an argument should
