@@ -102,3 +102,7 @@ The (near-final) schedule is now available on
 
 -   [Sanghoun's
     photos](https://plus.google.com/photos/106261683885290415644/albums/5906898592984001825)
+
+-   [Emily's
+    photos](http://erbonzo.smugmug.com/Travel/DELPH-IN-2013/30878702_7VXgHz)
+    (still being extended) password: stwendel
