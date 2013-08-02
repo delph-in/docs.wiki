@@ -6,3 +6,5 @@ DELPH-IN specifications.
 2.  [TDL](TdlRfc)
 
 3.  [Version.lsp](GrammarVersionRfc)
+
+4.  [Icons](/IconsRfc)
