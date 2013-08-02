@@ -1,7 +1,9 @@
-Improved representation of semantics of tense/aspect in MRSs Leader: Dan
+## Improved representation of semantics of tense/aspect in MRSs
 
-Present: David, Rui, Glenn, Guy, Berthold, Joshua, Emily, Bernd, Ann,
-Lars Scribe: Emily
+Leader: Dan Present: David, Rui, Glenn, Guy, Berthold, Joshua, Emily,
+Bernd, Ann, Lars Scribe: Emily
+
+------------------------------------------------------------------------
 
 Back in the Verbmobil days, Jacy, \[gig\], and ERG and used a semantic
 representation much like Francisco's representation (Reichenbach-style).
