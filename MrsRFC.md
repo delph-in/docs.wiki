@@ -82,6 +82,11 @@ Lisp symbols, often naming types in some hierarchy); this distinction is
 not meaningful either and arguably should be suppressed in MRS in- and
 output.
 
+**Variable properties on HCONS variables**
+
+The DTD seemingly allows variable properties on any var or label, which
+includes the HCONS. Is this truly possible or encouraged?
+
 ## Serialization Formats
 
 ##### Simple MRS
