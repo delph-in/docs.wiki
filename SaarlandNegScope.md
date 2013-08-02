@@ -1,7 +1,9 @@
-Notes from discussion of the \*SEM shared task on scope of negation.
+## Notes from discussion of the \*SEM shared task on scope of negation.
 
 Moderator: oe Present: oe, Emily, Bec, Guy, Woodley, Glenn, Rui, Joshua,
 Sanghoun Scribe: Emily
+
+------------------------------------------------------------------------
 
 oe: etc etc etc \[Oslo participated with a non-semantic system.\]
 
