@@ -98,29 +98,19 @@ Contact Emily and Francis with suggestions for changes.
 |                                   15:30-17:00 *SIG Session 4*                                    |                                                                                                                                                                                                |
 |       [Improved representation of semantics of tense/aspect in MRSs](SaarlandTense) (Dan)        |                                                                          [WN/ERG mapping](SaarlandWordNet) (Francis)                                                                           |
 |                                         BBQ at Melanie's                                         |                                                                                                                                                                                                |
-
--   Train-takers leave the lobby at 17:40 --- train leaves at 18:05 (and
-    give Francis 6 Euros)
-    -   up to 9 people can go by car (plus drivers)
--   Everyone please prepare 10 Euros to pay for the party
-
-\|
-
-|                                                                                            |                                                                   |
-|:------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------:|
-|                                                                                            |                                                                   |
-|                                    **Friday 2 August**                                     |                                                                   |
-|                                   9-10:30 SIG Session 5                                    |                                                                   |
-|                          Comparing MRSs - tools and methods (Dan)                          |       [ICONS in ERG and Jacy](SaarlandIconsErg) (Sanghoun)        |
-|                                   10:30-11 Coffee break                                    |                                                                   |
-|                                   11-12:30 SIG Session 6                                   |                                                                   |
-| [Phenomenon-specific discussion of improvements to MRSs](SaarlandSententialArgument) (Dan) | Formalizing (in)formalisms (possibly with updated DTDs for \*MRS) |
-|                               12:30-13:30 Lunch *(on site)*                                |                                                                   |
-|                                 13:00-15:00 SIG Session 7                                  |                                                                   |
-|                             Full forest treebanking (Woodley)                              |       Vague, high-level, general formalism discussion (Yi)        |
-|                                  15:00-15:30 Coffee break                                  |                                                                   |
-|                                 15:30-17:00 SIG Session 8                                  |                                                                   |
-|                     Creation and coordination of valency frames (Lars)                     |                   Scope of negation SIG (Emily)                   |
+|                                                                                                  |                                                                                                                                                                                                |
+|                                       **Friday 2 August**                                        |                                                                                                                                                                                                |
+|                                      9-10:30 SIG Session 5                                       |                                                                                                                                                                                                |
+|                             Comparing MRSs - tools and methods (Dan)                             |                                                                      [ICONS in ERG and Jacy](SaarlandIconsErg) (Sanghoun)                                                                      |
+|                                      10:30-11 Coffee break                                       |                                                                                                                                                                                                |
+|                                      11-12:30 SIG Session 6                                      |                                                                                                                                                                                                |
+|    [Phenomenon-specific discussion of improvements to MRSs](SaarlandSententialArgument) (Dan)    |                                                               Formalizing (in)formalisms (possibly with updated DTDs for \*MRS)                                                                |
+|                                  12:30-13:30 Lunch *(on site)*                                   |                                                                                                                                                                                                |
+|                                    13:00-15:00 SIG Session 7                                     |                                                                                                                                                                                                |
+|                                Full forest treebanking (Woodley)                                 |                                                                      Vague, high-level, general formalism discussion (Yi)                                                                      |
+|                                     15:00-15:30 Coffee break                                     |                                                                                                                                                                                                |
+|                                    15:30-17:00 SIG Session 8                                     |                                                                                                                                                                                                |
+|                        Creation and coordination of valency frames (Lars)                        |                                                                                 Scope of negation SIG (Emily)                                                                                  |
 
 ### SIGs
 
