@@ -15,6 +15,9 @@ through crowdsourcing.
 | 51  | Abrams handed Browne the cigarette.           | <http://tatoeba.org/eng/sentences/show/2638130> |
 | 61  | Abrams handed the cigarette to Browne.        | <http://tatoeba.org/eng/sentences/show/2638156> |
 | 71  | Abrams bet Browne a cigarette that it rained. | <http://tatoeba.org/eng/sentences/show/2638181> |
+| 81  | Abrams knew that it rained.                   | <http://tatoeba.org/eng/sentences/show/2638312> |
+| 91  | Abrams intended to bark.                      | <http://tatoeba.org/eng/sentences/show/2638316> |
+| 101 | Abrams intended Browne to bark.               | <http://tatoeba.org/eng/sentences/show/2638320> |
 | 251 | The dog has been barking.                     | <http://tatoeba.org/eng/sentences/show/2509670> |
 | 351 | The dog is barking.                           | <http://tatoeba.org/eng/sentences/show/2482132> |
 | 371 | Did the dog bark?                             | <http://tatoeba.org/eng/sentences/show/2509656> |
