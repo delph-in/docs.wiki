@@ -1,6 +1,6 @@
 Phenomenon-specific discussion of improvements to MRSs
 
-Leader: Dan Participants: Petya, Ruie, Yi, Petter, Lars, Ann, Angelina,
+Leader: Dan Participants: Petya, Rui, Yi, Petter, Lars, Ann, Angelina,
 Woodley, Francis, oe, Bec
 
 Topic 1: Treatment of sentential subjects
