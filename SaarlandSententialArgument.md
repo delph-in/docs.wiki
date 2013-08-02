@@ -1,7 +1,9 @@
-Phenomenon-specific discussion of improvements to MRSs
+== Phenomenon-specific discussion of improvements to MRSs ===
 
 Leader: Dan Participants: Petya, Rui, Yi, Petter, Lars, Ann, Angelina,
 Woodley, Francis, oe, Bec, Emily Scribe: Emily
+
+------------------------------------------------------------------------
 
 Topic 1 (and only): Treatment of sentential subjects
 
