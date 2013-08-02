@@ -78,3 +78,22 @@ generally agreed on the following suggestions for future years:
     Summit
 -   No parallel grammarian/developers sessions
 -   Internet access in the meeting room(s)
+
+### Successful SIG scheduling
+
+Some observations on making the scheduling of the SIGs go more smoothly:
+
+-   No individual should be responsible for more than N/2 SIGs, where N
+    is the
+
+number of SIG sessions they will be attending.
+
+-   If multiple SIGs are to be grouped into a single (serial) session,
+    this needs
+
+to be done before people indicate interest.
+
+-   SIG scheduler should lock the schedule page before beginning the
+    scheduling
+
+process.
