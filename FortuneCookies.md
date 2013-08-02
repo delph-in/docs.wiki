@@ -71,3 +71,5 @@
 -   "Throughout the whole literature time, this is one … this is one
     that I need a beer." --- Hans, regarding some particularly tangled
     example in German
+
+-   "Nothing rides on this except the empirical facts." --- Dan
