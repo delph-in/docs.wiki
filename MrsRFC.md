@@ -163,3 +163,7 @@ includes the HCONS. Is this truly possible or encouraged?
     "}"
 
     *&lt;qeq&gt;* ::= &lt;varname&gt; &lt;relnname&gt; &lt;varname&gt;
+
+------------------------------------------------------------------------
+
+[CategoryInformalism](CategoryInformalism)
