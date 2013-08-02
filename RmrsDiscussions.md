@@ -84,6 +84,9 @@ is probably only partial, and additional links are welcome.
 
 -   [Mini-symposium on MRS modeling](RmrsLm) at UW, November 2012
 
+-   [ERG Semantic Documentation](ErgSemantics), begun under the auspices
+    of [WeSearch](WeSearch) in February 2013
+
 -   [Mini-symposium on named entities and MRS](RmrsNes) at UW, February
     2013
 
