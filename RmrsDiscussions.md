@@ -91,6 +91,15 @@ is probably only partial, and additional links are welcome.
 
     -   [SEM-I: history, goals, future developments](SaarlandSemi)
 
-    -   [SaarlandArity](SaarlandArity)
+    -   [SaarlandArity](SaarlandArity): mini-discussion prompted by
+        Mathieu's talk on (D)MRS comparison
 
     -   [LTOP on NP](SaarlandLtopDiscussion)
+
+    -   [Improved representation of tense (and maybe aspect) using
+        ICONS](SaarlandTense)
+
+    -   [Information structure via ICONS in ERG](SaarlandIconsErg)
+
+    -   [Representation of clausal arguments in
+        MRS](SaarlandSententialArgument)
