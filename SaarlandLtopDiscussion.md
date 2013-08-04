@@ -293,14 +293,25 @@ Emily: So are we dropping pronoun\_q\_rel on demonstrative pronouns?
 
 Dan: Currently demonstrative\_q\_rel, but you've said that's not right.
 
-you should stop laughing you in the corner should stop laughing
+-   *you should stop laughing*
 
-pron\_rel in\_rel
+-   *you in the corner should stop laughing*
 
-Emily: okay with you sharing label of should? Dan: yes Emily: in the
-second case too? Dan: that follows Emily: and in sharing its label with
-should? Dan: not so much Emily: I think the problem is the same
-regardless of whether we have pron\_rel (as soon as we get rid of
-pronoun\_q\_rel)
+**pron\_rel**, **in\_rel**
 
-you in the corner sing in a large hall
+Emily: okay with *you* sharing label of *should*?
+
+Dan: yes
+
+Emily: in the second case too?
+
+Dan: that follows
+
+Emily: and *in* sharing its label with *should*?
+
+Dan: not so much
+
+Emily: I think the problem is the same regardless of whether we have
+**pron\_rel** (as soon as we get rid of **pronoun\_q\_rel**)
+
+-   *you in the corner sing in a large hall*
