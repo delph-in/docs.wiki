@@ -184,7 +184,7 @@ throwing away the quantifier of pronouns. That requires the algebra.
 Emily: Unless you also toss the pron\_rel.
 
 oe: That would be problematic for the variable-free views on the
-semantics, no EP introducing it as a characteristic variable.
+semantics (EDS or DMRS), no EP introducing it as its inherent variable.
 
 Dan: Also problematic for sentences like *You in the corner should buy a
 book*: label of **in**?
