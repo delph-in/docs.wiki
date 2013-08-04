@@ -26,7 +26,7 @@ Dan: Yes --- the verb already says that the ARG1 is a referential index
 --- can't undo that.
 
 oe: When a CP is a subject it becomes a nominalized argument, but as as
-complement it's not.
+complement it's not?
 
 Dan: Correct.
 
@@ -103,13 +103,13 @@ And the main reason I think I want these is to avoid the p-type
 underspecification.
 
 oe: So exploiting the p in the ARG1 position makes you especially
-nervous.
+nervous?
 
 Ann: Because it's all over the place. Because every time we see an MRS
 with a verb in we'd have to do something to that MRS.
 
 oe: I see the difference in frequency, but is there a difference in
-principle? Is the difference in frequency enough to motivating absorbing
+principle? Is the difference in frequency enough to motivate absorbing
 the lack of parallelism.
 
 Ann: I have some recollection that sentential subjects are different
@@ -127,7 +127,7 @@ reification?
 Emily: *That Kim left is possible.*/*Parties are possible.*
 
 Dan: I have two adjectives *possible*, one which can take a sentential
-subject --- there's a class of predicates is that take expletive it or
+subject --- there's a class of predicates that take expletive *it* or
 sentential subjects.
 
 Emily/oe: So what about *bother* and *surprise*?
@@ -136,9 +136,9 @@ Dan: No nominalization there. That's because the base entry for
 *surprise* that take an expletive subject and a sentential complement.
 
 Ann: Is there another *surprise* for *Kim surprised me.* or is it going
-to be the same del?
+to be the same rel?
 
-oe: Or should it be a different del?
+oe: Or should it be a different rel?
 
 Dan: from SEM-I:
 
@@ -182,7 +182,7 @@ Ann: Presupposition difference (because *believe* isn't factive, but
 oe: So could paraphrase with *the proposition that* or *the claim that*
 instead.
 
-Ann: Are there cases where we non-factives for sentential subjects
+Ann: Are there cases where we have non-factives for sentential subjects
 (without passive)?
 
 Dan: *whether* complementizer: *Whether or not Kim left did not emerge
@@ -191,7 +191,7 @@ from the courtroom evidence*
 Ann/Dan: Complementizers might be semantically significant (per
 Davidson) but might be just a syntactic idiosyncrasy.
 
-Dan: We treat that a syntactic fact.
+Dan: We treat that as a syntactic fact.
 
 Ann: What semantics do you give for *Whether Kim arrived on time
 emerged.*?
