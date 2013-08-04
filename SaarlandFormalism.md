@@ -65,9 +65,10 @@ result; so as the unification process.
 
 Rui/Yi: In another sense, it packs specific feature paths.
 
-oe: We were defensive about giving such powerful tools to the linguists,
-mainly due to the computational efficiency reasons, e.g., type
-underspecification instead of disjunction.
+oe: 15 years ago, we used to be defensive about taking away such
+powerful tools from the linguists, mainly due to the computational
+efficiency reasons; advocated type underspecification instead of
+disjunction.
 
 Guy: Can we just have the underspecified types?
 
