@@ -95,8 +95,7 @@ Getting there:
 
 ## Summit Program
 
-The (near-final) schedule is now available on
-[SaarlandSchedule](SaarlandSchedule).
+The schedule is available on [SaarlandSchedule](SaarlandSchedule).
 
 ## Photos
 
@@ -105,4 +104,4 @@ The (near-final) schedule is now available on
 
 -   [Emily's
     photos](http://erbonzo.smugmug.com/Travel/DELPH-IN-2013/30878702_7VXgHz)
-    (still being extended) password: stwendel
+    password: stwendel
