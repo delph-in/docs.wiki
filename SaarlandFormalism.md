@@ -36,12 +36,12 @@ ways: 1) duplicate the entries; 2) through inheritance type hierarchy.
 The problem is that the design needs to be very careful. Through
 data-driven methods, it's extremely difficult to get generalization.
 
-Emily: What's the use cases?
+Emily: What are the use cases?
 
 Yi: Statistical modeling usually has difficulty with re-entries (Abney
 1996).
 
-Emily: This is to remove re-entries?
+Emily: This is to remove re-entrancies?
 
 Yi: No. This is to put the alternatives into the feature structures. In
 terms of description, I think there are some benefits.
@@ -71,7 +71,7 @@ type underspecification instead of disjunction.
 
 Guy: Can we just have the underspecified types?
 
-Oepen: It's not possible to access the substructure when you have
+oe: It's not possible to access the substructure when you have
 co-variance.
 
 Yi: Another reason for not doing it in the inheritance type hierarchy:
@@ -106,13 +106,17 @@ Yi: Yes. Actually, I'm skeptical about putting the concrete values here,
 since it depends on the other features in the feature structure. maybe
 it could be the pointers to some ranking model.
 
-Emily gave one example she might need this.
+Emily gave one example she might need this. \[EMB: This was probably my
+remark about the strength of the social meaning associated with AAVE
+copula absence being associated with the part of speech of the
+complement of the copula --- the data are in my dissertation, but please
+disregard my naïve remarks about stochastic modeling there.\]
 
-Oepen said something and took it back.
+oe said something and took it back.
 
 Some discussions on the "real" OT.
 
-Oepen: We should sometimes think about soft constraint.
+oe: We should sometimes think about soft constraints.
 
 Emily: I don't have problem of describing the soft constraint, but
 quantifying it is not easy.
@@ -121,7 +125,8 @@ Rui/Yi: We thought about partial order vs. full order instead of
 concrete values.
 
 Emily: This reminds me of the mal-rules. There are also cases, where it
-needs to decide which one to fix.
+needs to decide which one to fix. (Distributed disjunction between what
+is wrong and what the error message is.)
 
 Yi: It's also not so clear for the processing, how to interpret them and
 how to combine them.
