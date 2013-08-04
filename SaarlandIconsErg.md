@@ -41,7 +41,8 @@ maybe this isn't the right place for that.
 Emily: How about a post-processing step that removes all uninformative
 info-str ICONS.
 
-oe: That makes things like trigger rules immediately more complicated.
+oe: That has the potential of making everything more complicated,
+possibly breaks (or undermines) reversability.
 
 oe: So far it looks like what you're doing is equivalent to putting
 binary relations in the RELS list that are forced to have GTOP as their
@@ -111,8 +112,8 @@ element: thumbs up. But now in *Kim likes cookies*, what do you say?
 
 Sanghoun: It's underspecified, just info-str.
 
-Emily/oe: Purpose of the \_d\_rels is to allow an underspecified
-representation (? not sure how underspecification worked here --EMB) so
+Emily: Purpose of the \_d\_rels is to allow an underspecified
+representation (? not sure how underspecification works here --EMB) so
 that from one representation, both topicalized and non-topicalized
 variants can be produced, but also exactly one of those can be requested
 via the input MRS.
@@ -134,9 +135,9 @@ oe: Somewhat akin to what we're doing with markup.
 Emily: how did underspecification work with d\_rels?
 
 oe: It doesn't --- don't emulate those. It was back in the message days.
-The messages had features for topic and passive argument --- could leave
-those underspecified, but also say which we want or that we want neither
-(with anti-variable).
+The messages had pseudo ‘roles’ for topic and passive argument --- could
+leave those underspecified, but also say which we want or that we want
+neither (with anti-variable).
 
 Emily/oe: MRS = Meaning Representation System (not just semantics,
 including other information that has a bearing on meaning)
@@ -144,7 +145,7 @@ including other information that has a bearing on meaning)
 oe/David: RELS = the propositional content, ICONS are a <span
 class="strike">hammer</span> a mechanism to adorn that.
 
-oe: We've currently lost the ability to parse and active and get back an
+oe: We've currently lost the ability to parse an active and get back an
 active and passive, and would like to get that back.
 
 Emily: I think we solve the most important part of the problem right now
@@ -216,7 +217,8 @@ Francis: and that feeling I share very strongly.
 
 Emily: Suggestions for what to do?
 
-oe: Injection into ICONS can happen later.
+oe: Injection of non-vanilla statements into ICONS can maybe happen
+later (when they are specialized to something interesting)?
 
 Emily: Can't have every construction/lex rule/lex item that gives us
 some information do the moving to the ICONS list, because then we might
