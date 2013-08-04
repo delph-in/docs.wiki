@@ -14,13 +14,14 @@ you make it question.
 
 oe: Wrote into the grant that after a decade of working on
 coverage/robustness/accuracy in analyzing English it's a good time to
-work on efficiency (e.g., übertagging). In our grant we were applying to
-a funding scheme thinking of social media, used the term user-generated
-content, not brave enough to say fb and twitter. Still have great
-respect for those genres. I wonder what the proportion of interpretation
-is determined by the grammar vs. other aspects the context. We picked
-genres that are slightly better behaved (wikipedia, forums). Surely the
-genres form a continuum.
+work on efficiency again (e.g., übertagging). In our grant we were
+applying to a funding scheme thinking of social media, used the term
+user-generated content, not brave enough to go all the way to facebook
+and twitter. Still have great respect for those genres. I wonder what
+proportion of interpretation is determined by the grammar vs. other
+aspects of the context. We picked genres that are slightly better
+behaved (wikipedia, blogs, reviews, forums). Surely the genres form a
+continuum.
 
 Tim: One thing that can help on the messier end is user priors. If you
 believe there is a one-sense per discourse heuristic, is there a
@@ -42,18 +43,18 @@ parsing, whether you're throwing words into a chart and seeing if we can
 form a parse some how (like generation) … thinking on the spot.
 
 oe: The other thing from our experience so far we see better parsability
-figures than what you reported here (actually 20% higher than these
+figures than what you reported here (actually 10–20% higher than these
 numbers). Robustness to the idiosyncrasies of these genres are not… the
-reason we see better (nb: raw) coverage figures is because we use the
-first 1.5 years of the project looking at the old school aspects of
+reason we see better (nb: raw) coverage figures may be because we used
+the first 1.5 years of the project looking at old-school aspects of
 preparing the data. Getting out the relevant linguistic content,
-tokenizing, preserving and using mark-up for these tasks (95% &gt; 99%
-sentence segmentation accuracy). That might well translate into a 4%
+tokenizing, preserving and using mark-up for these tasks (e.g. 95% &gt;
+99% sentence segmentation accuracy). That might well translate into a 4%
 difference in parsability. It's important to pay more attention to the
 extralinguistic aspects of these signals and to introducing these into
-the grammar analyses (e.g., feeding mark up info like italics into the
+grammatical analysis (e.g., feeding markup info like italics into the
 grammar) --- this is an important part of improving results on any text
-that comes with mark-up/lay out.
+that comes with markup/lay out.
 
 Dan: One of the crucial characteristics of twitter (in my opinion, being
 too old to use it) is that it is very much more a dialogue-like
