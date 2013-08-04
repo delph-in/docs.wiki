@@ -7,8 +7,8 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2014 - 10th Summit: The 10th Summit will be held in Lisbon, dates
-    TBD
+-   2014 — 10th Summit: For the 10th Summit we will return to Lisbon,
+    dates TBD
 
 -   2013 — 9th Summit: [Saarland](SaarlandTop) (week before [ACL
     2013](http://acl2013.org/site/) in Sofia)
