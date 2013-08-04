@@ -44,17 +44,17 @@ form a parse some how (like generation) … thinking on the spot.
 
 oe: The other thing from our experience so far we see better parsability
 figures than what you reported here (actually 10–20% higher than these
-numbers). Robustness to the idiosyncrasies of these genres are not… the
-reason we see better (nb: raw) coverage figures may be because we used
-the first 1.5 years of the project looking at old-school aspects of
-preparing the data. Getting out the relevant linguistic content,
-tokenizing, preserving and using mark-up for these tasks (e.g. 95% &gt;
-99% sentence segmentation accuracy). That might well translate into a 4%
-difference in parsability. It's important to pay more attention to the
-extralinguistic aspects of these signals and to introducing these into
-grammatical analysis (e.g., feeding markup info like italics into the
-grammar) --- this is an important part of improving results on any text
-that comes with markup/lay out.
+numbers; LREC 2010 and 2012). Robustness to the idiosyncrasies of these
+genres are not… the reason we see better (nb: raw) coverage figures may
+be because we used the first 1.5 years of the project looking at
+old-school aspects of preparing the data. Getting out the relevant
+linguistic content, tokenizing, preserving and using mark-up for these
+tasks (e.g. 95% &gt; 99% sentence segmentation accuracy). That might
+well translate into a 4% difference in parsability. It's important to
+pay more attention to the extralinguistic aspects of these signals and
+to introducing these into grammatical analysis (e.g., feeding markup
+info like italics into the grammar) --- this is an important part of
+improving results on any text that comes with markup/lay out.
 
 Dan: One of the crucial characteristics of twitter (in my opinion, being
 too old to use it) is that it is very much more a dialogue-like
