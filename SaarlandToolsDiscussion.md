@@ -19,7 +19,7 @@ Demo of STAG
 Dan: Hope that the tools are added to [ToolsTop](ToolsTop). Putting in
 the links would be helpful.
 
-## Discussion after Mikes presentation on statistical transfer
+## Discussion after Mike's presentation on statistical transfer
 
 Question: Who has an active interest in deep MT?
 
