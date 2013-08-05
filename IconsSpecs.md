@@ -14,14 +14,11 @@ In general, the idea is that for any given pair of indices, if there is
 an ICONS element in the MRS associated with a realization that
 realization is valid iff:
 
--   There is no ICONS element associated with the same pair
-
-of indices in the input; or
-
--   Any ICONS element associated with the same pair of indices
-
-in the input is compatible in its type with the ICONS element in the
-candidate realization.
+-   There is no ICONS element associated with the same pair of indices
+    in the input; or
+-   Any ICONS element associated with the same pair of indices in the
+    input is compatible in its type with the ICONS element in the
+    candidate realization.
 
 (I'm not sure as I type this what to do about cases where there are
 multiple ICONS elements for the same pair of indices. As far as
