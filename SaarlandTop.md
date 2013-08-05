@@ -107,4 +107,4 @@ The schedule is available on [SaarlandSchedule](SaarlandSchedule).
     password: stwendel
 
 -   [Petya's
-    photos](https://plus.google.com/u/0/photos/110057092152807525970/albums/5908390534903322241)
+    photos](http://plus.google.com/u/0/photos/110057092152807525970/albums/5908390534903322241)
