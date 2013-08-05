@@ -32,6 +32,6 @@ Mike: take out cycles in MRSs
 
 Ann: Are there cycles in MRSs?
 
-Glenn: "The dog bith the cat .. ".
+Glenn: "The dog whose toy the cat bit barked." (from the DMRS paper...)
 
 Ann: Apart from this example it is not a problem.
