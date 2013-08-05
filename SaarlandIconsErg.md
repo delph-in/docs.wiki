@@ -1,6 +1,12 @@
-Implementing ICONS in ERG and Jacy SIG
+## Implementing ICONS in ERG and Jacy SIG
 
-Leader: Sanghoun Participants: Francis, David, oe, Emily Scribe: Emily
+Leader: Sanghoun
+
+Participants: Francis, David, oe, Emily
+
+Scribe: Emily
+
+------------------------------------------------------------------------
 
 Sanghoun's starting point:
 
