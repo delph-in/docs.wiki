@@ -106,4 +106,5 @@ The schedule is available on [SaarlandSchedule](SaarlandSchedule).
     photos](http://erbonzo.smugmug.com/Travel/DELPH-IN-2013/30878702_7VXgHz)
     password: stwendel
 
--   [Petya's photos](http://plus.google.com/u/0/photos)
+-   [Petya's
+    photos](https://plus.google.com/u/0/photos/110057092152807525970/albums/5908390534903322241)
