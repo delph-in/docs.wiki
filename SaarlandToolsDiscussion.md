@@ -5,7 +5,7 @@ tools:
 
 -   STAG
 -   pyDelphin
--   CONVERTER
+-   DTM Converter (bi-lexical syntactic and semantic dependencies)
 -   CLIMB
 
 Other tools can be added to the Wikipage.
