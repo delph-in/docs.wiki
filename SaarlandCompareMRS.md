@@ -1,4 +1,4 @@
-Organizer and xcribe: Dan
+Organizer and scribe: Dan
 
 Several DELPH-IN facilities for (D)MRS comparison exist in varying
 levels of current usability:
