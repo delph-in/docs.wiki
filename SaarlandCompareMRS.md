@@ -17,14 +17,14 @@ levels of current usability:
     equivalence. It also includes implementation of the transfer
     formalism, so paraphrase equivalence should also be supported. An
     input/output specification would be needed to make MRS comparison an
-    externally available function of the ACE engine. + Mathieu's
-    "inexact graph matching" implementation may soon be available (M.
-    estimates needing a week or two to complete the packaging), and
-    should enable a graded comparison of MRSs via edit distance. This
-    approach will require some experimentation, and the current
-    implementation will impose an efficiency burden for MRSs of longer
-    sentences, but it holds promise as a means of comparing MRSs that
-    may be similar but not identical.
+    externally available function of the ACE engine.
+-   Mathieu's "inexact graph matching" implementation may soon be
+    available (M. estimates needing a week or two to complete the
+    packaging), and should enable a graded comparison of MRSs via edit
+    distance. This approach will require some experimentation, and the
+    current implementation will impose an efficiency burden for MRSs of
+    longer sentences, but it holds promise as a means of comparing MRSs
+    that may be similar but not identical.
 
 To advance the current state of functionality, Dan agreed to produce a
 proposed input/output specification, and a set of test data in the form
