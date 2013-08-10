@@ -96,8 +96,7 @@ answer --terg
 
 If it does not, you will have to compile the grammar:
 
-$LOGONROOT/lingo/answer/bin/linux.x86.64/ace -G
-$LOGONROOT/lingo/terg/erg.dat -g $LOGONROOT/lingo/terg/ace/config.tdl
+answer --terg --compile
 
 Now the command should work:
 
