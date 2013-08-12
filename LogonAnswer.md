@@ -48,6 +48,8 @@ remains to be validated, though (in fact, items that do not auto-update
 successfully are currently not flagged, i.e. it will not be possible to
 select remaining unannotated items by virtue of a TSQL condition).
 
+# Going Back to Derivation-Based Profiles
+
 # Known Issues
 
 Resource limit specifications through command-line options to the LOGON
