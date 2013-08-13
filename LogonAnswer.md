@@ -44,9 +44,7 @@ In principle, it should work to follow the ‘common’ release procedure
 for treebank creation, i.e. first call for an automatic update
 immediately following the parsing, by adding the option
 ‘--update/external’ to the ‘parse’ command line. This functionality
-remains to be validated, though (in fact, items that do not auto-update
-successfully are currently not flagged, i.e. it will not be possible to
-select remaining unannotated items by virtue of a TSQL condition).
+remains to be validated, though.
 
 # Going Back to Derivation-Based Profiles
 
@@ -61,16 +59,11 @@ profile presupposes prior normalization of the ‘gold’ profile, i.e. the
 treebanker will not honor in-profile versioning (through the ‘t-version’
 field in the various relations used to record annotations).
 
-During automated updates, the treebanking tool will not explicitly flag
-items that remain unannotated, i.e. for which the update was not
-successful. [\[incr tsdb()\]](http://www.delph-in.net/itsdb) provides
-the flag ‘*Trees\|Switches\|Update Flag Failures*’ (on by default, but
-currently not communicated to the external treebanking tool) to make it
-easy to select the sub-set of remaining items that require annotation.
-(As of July 26 2013, the treebanking tool flags these by setting
-t-active = -1, but for some reason [\[incr
-tsdb()\]](http://www.delph-in.net/itsdb) is currently unwilling to apply
-a TSQL condition to the FFTB invocation).
+During automated updates, the treebanking tool will always explicitly
+flag items that remain unannotated, i.e. for which the update was not
+successful. The [\[incr tsdb()\]](http://www.delph-in.net/itsdb) flag
+‘*Trees\|Switches\|Update Flag Failures*’ (on by default) is currently
+not communicated to the external treebanking tool).
 
 The &lt;Control-G&gt; or &lt;Control-C&gt; key bindings in the [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) podium are not yet enabled
