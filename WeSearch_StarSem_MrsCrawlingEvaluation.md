@@ -1,3 +1,6 @@
+Results on SST, as reported by the official shared task evaluation
+script.
+
 |              |              |     |     |       |       |       |                    |      |      |       |       |       |
 |--------------|:------------:|:---:|:---:|:-----:|:-----:|:-----:|:------------------:|:----:|:----:|:-----:|:-----:|:-----:|
 |              | Exact Scopes |     |     |       |       |       | Token in/out-scope |      |      |       |       |       |
