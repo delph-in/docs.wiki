@@ -1,3 +1,1435 @@
+= Both MRS Crawler and C&J Ranker incorrect =
+
+    12001
+       [gold]         Mr. Sherlock Holmes , who was usually very late in the mornings , save upon {those} not <in>{frequent occasions when he was up all night} , was seated at the breakfast table .
+       [c&j ranker]   Mr. Sherlock Holmes , who was usually very late in the mornings , save upon {those not} <in>{frequent occasions} when he was up all night , was seated at the breakfast table .
+       [mrs crawler]  Mr. Sherlock Holmes , who was usually very late in the mornings , save upon those {not} <in>{frequent occasions} when he was up all night , was seated at the breakfast table .
+
+    12001
+       [gold]         Mr. Sherlock Holmes , who was usually very late in the mornings , save upon {those} <not> {infrequent occasions when he was up all night} , was seated at the breakfast table .
+       [c&j ranker]   Mr. Sherlock Holmes , {who was usually very late in the mornings , save upon those} <not> {infrequent occasions when he was up all night} , was seated at the breakfast table .
+       [mrs crawler]  Mr. Sherlock Holmes , who was usually very late in the mornings , save upon those <not> infrequent occasions when he was up all night , was seated at the breakfast table .
+
+    12001
+       [gold]         Mr. Sherlock Holmes , {who was} usually {very late in the mornings ,} <save> {upon those not infrequent occasions when he was up all night} , was seated at the breakfast table .
+       [c&j ranker]   Mr. Sherlock Holmes , {who was usually very late in the mornings ,} <save> {upon those not infrequent occasions when he was up all night} , was seated at the breakfast table .
+       [mrs crawler]  Mr. Sherlock Holmes , who was usually very late in the mornings , <save> upon those not infrequent occasions when he was up all night , was seated at the breakfast table .
+
+    12028
+       [gold]         {Some people} <without> {possessing genius} have a remarkable power of stimulating it .
+       [c&j ranker]   Some people <without> {possessing genius} have a remarkable power of stimulating it .
+       [mrs crawler]  Some people <without> possessing genius have a remarkable power of stimulating it .
+
+    12047
+       [gold]         `` <No> , no , my dear Watson , not all -- by no means all .
+       [c&j ranker]   `` <No> , no , my dear Watson , not all -- by no means all .
+       [mrs crawler]  `` <No> , no , my dear Watson , not all -- by no means all .
+
+    12047
+       [gold]         `` No , <no> , my dear Watson , not all -- by no means all .
+       [c&j ranker]   `` No , <no> , my dear Watson , not all -- by no means all .
+       [mrs crawler]  `` No , <no> , my dear Watson , not all -- by no means all .
+
+    12068
+       [gold]         If {he was} in the hospital and yet <not> {on the staff} he could only have been a house-surgeon or a house-physician -- little more than a senior student .
+       [c&j ranker]   If {he was in the} hospital and {yet} <not> {on the staff} he could only have been a house-surgeon or a house-physician -- little more than a senior student .
+       [mrs crawler]  If {he} was in the hospital and {yet} <not> {on the staff} he could only have been a house-surgeon or a house-physician -- little more than a senior student .
+
+    12072
+       [gold]         `` As to the latter part , {I have} <no> {means of checking you} , '' said I , `` but at least it is not difficult to find out a few particulars about the man 's age and professional career . ''
+       [c&j ranker]   `` {As to the latter part , I have} <no> {means of checking you} , '' said I , `` but at least it is not difficult to find out a few particulars about the man 's age and professional career . ''
+       [mrs crawler]  `` As to the latter part , {I have} <no> {means of checking you , '' said I , `` but at least it is not difficult to find out a few particulars about the man 's age and professional career} . ''
+
+    12085
+       [gold]         As to the adjectives , I said , if I remember right , amiable , <un>{ambitious} , and absent-minded .
+       [c&j ranker]   As to the adjectives , I said , if {I remember right , amiable ,} <un>{ambitious , and absent-minded} .
+       [mrs crawler]  As to the adjectives , I said , if I remember right , amiable , <un>ambitious , and absent-minded .
+
+    12086
+       [gold]         It is my experience that it is only an amiable man in this world who receives testimonials , only {an} <un>{ambitious one who abandons a London career for the country} , and only an absent-minded one who leaves his stick and not his visiting-card after waiting an hour in your room . ''
+       [c&j ranker]   It is my experience that it is only an amiable man in this world who receives testimonials , only {an} <un>{ambitious one} who abandons a London career for the country , and only an absent-minded one who leaves his stick and not his visiting-card after waiting an hour in your room . ''
+       [mrs crawler]  It is my experience that it is only an amiable man in this world who receives testimonials , {only an} <un>{ambitious one who abandons a London career for the country} , and only an absent-minded one who leaves his stick and not his visiting-card after waiting an hour in your room . ''
+
+    12090
+       [gold]         {The dog 's jaw} , as shown in the space between these marks , {is} too broad in my opinion for a terrier and <not> {broad enough for a mastiff} .
+       [c&j ranker]   {The dog 's jaw , as shown in the space between these marks ,} is too broad in my opinion for a terrier and <not> {broad enough for a mastiff} .
+       [mrs crawler]  {The dog 's jaw} , as shown in the space between these marks , is too broad in my opinion for a terrier and <not> {broad enough for a mastiff} .
+
+    12122
+       [gold]         `` Come , come , {we are} <not> {so far wrong} , after all , '' said Holmes .
+       [c&j ranker]   `` Come , come , {we are} <not> {so far wrong , after all} , '' said Holmes .
+       [mrs crawler]  `` Come , come , {we are} <not> {so far wrong , after all} , '' said Holmes .
+
+    12126
+       [gold]         `` A dabbler in science , Mr. Holmes , a picker up of shells on the shores of {the} great <un>{known ocean} .
+       [c&j ranker]   `` A dabbler in science , Mr. Holmes , a picker up of shells on the shores of {the great} <un>{known ocean} .
+       [mrs crawler]  `` A dabbler in science , Mr. Holmes , a picker up of shells on the shores of {the great} <un>{known ocean} .
+
+    12127
+       [gold]         I presume that it is Mr. Sherlock Holmes whom I am addressing and <not> -- ''
+       [c&j ranker]   I presume that it is Mr. Sherlock Holmes whom I am addressing and <not> -- ''
+       [mrs crawler]  I presume that it is Mr. Sherlock Holmes whom I am addressing and <not> -- ''
+
+    12128
+       [gold]         `` <No> , this is my friend Dr. Watson . ''
+       [c&j ranker]   `` <No> , this is my friend Dr. Watson . ''
+       [mrs crawler]  `` <No> , this is my friend Dr. Watson . ''
+
+    12144
+       [gold]         `` <No> , sir , no ; though I am happy to have had the opportunity of doing that as well .
+       [c&j ranker]   `` <No> , sir , no ; though I am happy to have had the opportunity of doing that as well .
+       [mrs crawler]  `` <No> , sir , no ; though I am happy to have had the opportunity of doing that as well .
+
+    12144
+       [gold]         `` No , sir , <no> ; though I am happy to have had the opportunity of doing that as well .
+       [c&j ranker]   `` No , sir , <no> ; though I am happy to have had the opportunity of doing that as well .
+       [mrs crawler]  `` No , sir , <no> ; though I am happy to have had the opportunity of doing that as well .
+
+    12153
+       [gold]         I trust , sir , that I have not <in>{advertently} -- ''
+       [c&j ranker]   I trust , sir , that {I have not} <in>{advertently} -- ''
+       [mrs crawler]  I trust , sir , that I have not <in>advertently -- ''
+
+    13014
+       [gold]         {He was} a strong-minded man , sir , shrewd , practical , and {as} <un>{imaginative as I am myself} .
+       [c&j ranker]   He was a strong-minded man , sir , shrewd , practical , and as <un>{imaginative} as I am myself .
+       [mrs crawler]  He was a strong-minded man , {sir , shrewd , practical , and as} <un>{imaginative as I am myself} .
+
+    13032
+       [gold]         Learn then from this story <not> {to fear the fruits of the past} , but rather to be circumspect in the future , that those foul passions whereby our family has suffered so grievously may not again be loosed to our undoing .
+       [c&j ranker]   Learn then from this story <not> {to fear the fruits of the past , but rather to be circumspect in the future} , that those foul passions whereby our family has suffered so grievously may not again be loosed to our undoing .
+       [mrs crawler]  Learn then from this story <not> to {fear the fruits of the past} , but rather to be circumspect in the future , that those foul passions whereby our family has suffered so grievously may not again be loosed to our undoing .
+
+    13033
+       [gold]         `` Know then that in the time of the Great Rebellion ( the history of which by the learned Lord Clarendon I most earnestly commend to your attention ) this Manor of Baskerville was held by Hugo of that name , <nor> {can it be gainsaid that he was a most wild , profane , and godless man} .
+       [c&j ranker]   `` {Know then that in the time of the Great Rebellion ( the history of which by the learned Lord Clarendon I most earnestly commend to your attention ) this Manor of Baskerville was held by Hugo of that name ,} <nor> {can it be gainsaid that he was a most wild , profane , and godless man} .
+       [mrs crawler]  `` Know then that in the time of the Great Rebellion ( the history of which by the learned Lord Clarendon I most earnestly commend to your attention ) this Manor of Baskerville was held by Hugo of that name , <nor> can it be gainsaid that he was a most wild , profane , and godless man .
+
+    13045
+       [gold]         `` Now , for some space the revellers stood agape , <un>{able to understand all that had been done in such haste} .
+       [c&j ranker]   `` Now , {for some space the revellers stood agape ,} <un>{able to understand all that had been done in such haste} .
+       [mrs crawler]  `` Now , for some space the revellers stood agape , <un>able to understand all that had been done in such haste .
+
+    13059
+       [gold]         {The most of them would} <by no means> {advance} , but three of them , the boldest , or it may be the most drunken , rode forward down the goyal .
+       [c&j ranker]   The most of them would <by no means> advance , but three of them , the boldest , or it may be the most drunken , rode forward down the goyal .
+       [mrs crawler]  The most of them would <by no means> advance , but three of them , the boldest , or it may be the most drunken , rode forward down the goyal .
+
+    13062
+       [gold]         But {it was} <not> {the sight of her body} , nor yet was it that of the body of Hugo Baskerville lying near her , {which raised the hair upon the heads of these three dare-devil roysterers} , but it was that , standing over Hugo , and plucking at his throat , there stood a foul thing , a great , black beast , shaped like a hound , yet larger than any hound that ever mortal eye has rested upon .
+       [c&j ranker]   But {it was} <not> {the sight of her body} , nor yet was it that of the body of Hugo Baskerville lying near her , which raised the hair upon the heads of these three dare-devil roysterers , but it was that , standing over Hugo , and plucking at his throat , there stood a foul thing , a great , black beast , shaped like a hound , yet larger than any hound that ever mortal eye has rested upon .
+       [mrs crawler]  But it was <not> the sight of her body , nor yet was it that of the body of Hugo Baskerville lying near her , which raised the hair upon the heads of these three dare-devil roysterers , but it was that , standing over Hugo , and plucking at his throat , there stood a foul thing , a great , black beast , shaped like a hound , yet larger than any hound that ever mortal eye has rested upon .
+
+    13062
+       [gold]         But it was not the sight of her body , <nor> yet {was it that of the body of Hugo Baskerville lying near her} , {which raised the hair upon the heads of these three dare-devil roysterers} , but it was that , standing over Hugo , and plucking at his throat , there stood a foul thing , a great , black beast , shaped like a hound , yet larger than any hound that ever mortal eye has rested upon .
+       [c&j ranker]   But {it was not the sight of her body ,} <nor> {yet was it that of the body of Hugo Baskerville lying near her} , which raised the hair upon the heads of these three dare-devil roysterers , but it was that , standing over Hugo , and plucking at his throat , there stood a foul thing , a great , black beast , shaped like a hound , yet larger than any hound that ever mortal eye has rested upon .
+       [mrs crawler]  But it was not the sight of her body , <nor> yet was it that of the body of Hugo Baskerville lying near her , which raised the hair upon the heads of these three dare-devil roysterers , but it was that , standing over Hugo , and plucking at his throat , there stood a foul thing , a great , black beast , shaped like a hound , yet larger than any hound that ever mortal eye has rested upon .
+
+    13067
+       [gold]         <Nor> {can it be denied that many of the family have been unhappy in their deaths , which have been sudden , bloody , and mysterious} .
+       [c&j ranker]   <Nor> {can it be denied that many of the family have been unhappy in their deaths} , which have been sudden , bloody , and mysterious .
+       [mrs crawler]  <Nor> can it be denied that many of the family have been unhappy in their deaths , which have been sudden , bloody , and mysterious .
+
+    13067
+       [gold]         Nor can it be denied that {many of the family have been} <un>{happy in their deaths , which have been sudden , bloody , and mysterious} .
+       [c&j ranker]   Nor can it be denied that many of the family have been <un>{happy} in their deaths , which have been sudden , bloody , and mysterious .
+       [mrs crawler]  Nor can it be denied that {many of the family have been} <un>{happy in their deaths} , which {have been sudden , bloody , and mysterious} .
+
+    13068
+       [gold]         Yet may we shelter ourselves in {the <in>finite goodness of Providence} , which would not forever punish the innocent beyond that third or fourth generation which is threatened in Holy Writ .
+       [c&j ranker]   Yet may we shelter ourselves in {the} <in>{finite goodness} of Providence , which would not forever punish the innocent beyond that third or fourth generation which is threatened in Holy Writ .
+       [mrs crawler]  Yet may we shelter ourselves in {the} <in>{finite goodness of Providence} , which {would not forever punish the innocent beyond that third or fourth generation which is threatened in Holy Writ} .
+
+    13094
+       [gold]         Their evidence , corroborated by that of several friends , tends to show that Sir Charles 's health has for some time been impaired , and points especially to some affection of the heart , manifesting itself in changes of colour , {breath}<less>ness , and acute attacks of nervous depression .
+       [c&j ranker]   Their evidence , corroborated by that of several friends , tends to show that Sir Charles 's health has for some time been impaired , and points especially to some affection of the heart , manifesting itself in changes of {colour , breath}<less>ness {, and acute attacks of nervous depression} .
+       [mrs crawler]  Their evidence , corroborated by that of several friends , tends to show that Sir Charles 's health has for some time been impaired , and points especially to some affection of the heart , manifesting itself in changes of colour , breath<less>ness , and acute attacks of nervous depression .
+
+    13110
+       [gold]         No signs of violence were to be discovered upon Sir Charles 's person , and though the doctor 's evidence pointed to an almost incredible facial distortion -- so great that Dr. Mortimer refused at first to believe that it was indeed his friend and patient who lay before him -- it was explained that that is a symptom which is not <un>{usual} in cases of dyspnoea and death from cardiac exhaustion .
+       [c&j ranker]   No signs of violence were to be discovered upon Sir Charles 's person , and though the doctor 's evidence pointed to an almost incredible facial distortion -- so great that Dr. Mortimer refused at first to believe that it was indeed his friend and patient who lay before him -- it was explained that that is a symptom {which is not} <un>{usual in cases of dyspnoea and death from cardiac exhaustion} .
+       [mrs crawler]  No signs of violence were to be discovered upon Sir Charles 's person , and though the doctor 's evidence pointed to an almost incredible facial distortion -- so great that Dr. Mortimer refused at first to believe that it was indeed his friend and patient who lay before him -- it was explained that that is a symptom which is not <un>usual in cases of dyspnoea and death from cardiac exhaustion .
+
+    13124
+       [gold]         `` In doing so , '' said Dr. Mortimer , who had begun to show signs of some strong emotion , `` I am telling that {which I have} <not> {confided to anyone} .
+       [c&j ranker]   `` In doing so , '' said Dr. Mortimer , who had begun to show signs of some strong emotion , `` I am telling that which {I have} <not> {confided to anyone} .
+       [mrs crawler]  `` In doing so , '' said Dr. Mortimer , who had begun to show signs of some strong emotion , `` I am telling that which {I have} <not> {confided to anyone} .
+
+    13127
+       [gold]         For both these reasons I thought that I was justified in telling rather less than I knew , since no practical good could result from it , but with you {there is} <no> {reason why I should not be perfectly frank} .
+       [c&j ranker]   For both these reasons I thought that I was justified in telling rather less than I knew , since no practical good could result from it , but {with you there is} <no> {reason why I should not be perfectly frank} .
+       [mrs crawler]  For both these reasons I thought that I was justified in telling rather less than I knew , since no practical good could result from it , but with you there is <no> reason why I should not be perfectly frank .
+
+    13127
+       [gold]         For both these reasons I thought that I was justified in telling rather less than I knew , since no practical good could result from it , but with you there is no reason {why I should} <not> {be perfectly frank} .
+       [c&j ranker]   For both these reasons I thought that I was justified in telling rather less than I knew , since no practical good could result from it , but with you there is no reason why {I should} <not> {be perfectly frank} .
+       [mrs crawler]  For both these reasons I thought that I was justified in telling rather less than I knew , since no practical good could result from it , but with you there is no reason why I should <not> be perfectly frank .
+
+    13134
+       [gold]         He had taken this legend which I have read you exceedingly to heart -- so much so that , {although he would walk in his own grounds ,} <nothing> {would induce him to go out upon the moor at night} .
+       [c&j ranker]   He had taken this legend {which I have read you exceedingly to heart -- so much so that , although he would walk in his own grounds ,} <nothing> {would induce him to go out upon the moor at night} .
+       [mrs crawler]  He had taken this legend which I have read you exceedingly to heart -- so much so that , although he would walk in his own grounds , <nothing> would {induce him to go out} upon the moor at night .
+
+    13135
+       [gold]         Incredible as it may appear to you , Mr. Holmes , he was honestly convinced that a dreadful fate overhung his family , and certainly {the records which he was able to give of his ancestors were} <not> {encouraging} .
+       [c&j ranker]   Incredible as it may appear to you , Mr. Holmes , he was honestly convinced that {a dreadful fate overhung his family , and} certainly {the records which he was able to give of his ancestors were} <not> {encouraging} .
+       [mrs crawler]  Incredible as it may appear to you , Mr. Holmes , he was honestly convinced that {a dreadful fate overhung his family , and certainly the records which he was able to give of his ancestors were} <not> {encouraging} .
+
+    14010
+       [gold]         I do n't suppose I should have done so {had I} <not> {known this legend} . ''
+       [c&j ranker]   I do n't suppose I should have done so had {I} <not> {known this legend} . ''
+       [mrs crawler]  I do n't suppose I should have done so had {I} <not> {known this legend} . ''
+
+    14016
+       [gold]         `` <No> . ''
+       [c&j ranker]   `` <No> . ''
+       [mrs crawler]  `` <No> . ''
+
+    14020
+       [gold]         `` <No> . ''
+       [c&j ranker]   `` <No> . ''
+       [mrs crawler]  `` <No> . ''
+
+    14029
+       [gold]         `` <None> . ''
+       [c&j ranker]   `` <None> . ''
+       [mrs crawler]  `` <None> . ''
+
+    14033
+       [gold]         `` <No> ; he lay about fifty yards from it . ''
+       [c&j ranker]   `` <No> ; he lay about fifty yards from it . ''
+       [mrs crawler]  `` <No> ; he lay about fifty yards from it . ''
+
+    14034
+       [gold]         `` Now , tell me , Dr. Mortimer -- and this is important -- {the marks} which you saw {were} on the path and <not> {on the grass} ? ''
+       [c&j ranker]   `` Now , tell me , Dr. Mortimer -- and {this is important -- the marks which you saw were} on the path and <not> {on the grass} ? ''
+       [mrs crawler]  `` Now , tell me , Dr. Mortimer -- and this is important -- {the marks which you saw} were on the path and <not> {on the grass} ? ''
+
+    14067
+       [gold]         `` {I could} <not> {call you in} , Mr. Holmes , {without disclosing these facts to the world} , and I have already given my reasons for not wishing to do so .
+       [c&j ranker]   `` {I could} <not> {call you in , Mr. Holmes , without disclosing these facts to the world} , and I have already given my reasons for not wishing to do so .
+       [mrs crawler]  `` {I could} <not> {call you in , Mr. Holmes , without disclosing these facts to the world} , and I have already given my reasons for not wishing to do so .
+
+    14073
+       [gold]         `` <No> , but you evidently think it . ''
+       [c&j ranker]   `` <No> , but you evidently think it . ''
+       [mrs crawler]  `` <No> , but you evidently think it . ''
+
+    14098
+       [gold]         {I speak now} <not> {as a medical man} but as a trustee and executor of Sir Charles 's will . ''
+       [c&j ranker]   {I speak now} <not> {as a medical man but as a trustee and executor of Sir Charles 's will} . ''
+       [mrs crawler]  I speak now <not> as a medical man but as a trustee and executor of Sir Charles 's will . ''
+
+    14100
+       [gold]         `` <None> .
+       [c&j ranker]   `` <None> .
+       [mrs crawler]  `` <None> .
+
+    14147
+       [gold]         `` <No> , my dear fellow , it is at the hour of action that I turn to you for aid .
+       [c&j ranker]   `` <No> , my dear fellow , it is at the hour of action that I turn to you for aid .
+       [mrs crawler]  `` <No> , my dear fellow , it is at the hour of action that I turn to you for aid .
+
+    14153
+       [gold]         I knew that seclusion and solitude were very necessary for my friend in those hours of intense mental concentration during which he weighed every particle of evidence , constructed alternative theories , balanced one against the other , and made up his mind as to which points were essential and which <im>{material} .
+       [c&j ranker]   I knew that seclusion and solitude were very necessary for my friend in those hours of intense mental concentration during which he weighed every particle of evidence , constructed alternative theories , balanced one against the other , and made up his mind as to which points were essential and {which} <im>{material} .
+       [mrs crawler]  I knew that seclusion and solitude were very necessary for my friend in those hours of intense mental concentration during which he weighed every particle of evidence , constructed alternative theories , balanced one against the other , and made up his mind as to which points were essential and which <im>material .
+
+    14161
+       [gold]         `` <No> , it 's this poisonous atmosphere . ''
+       [c&j ranker]   `` <No> , it 's this poisonous atmosphere . ''
+       [mrs crawler]  `` <No> , it 's this poisonous atmosphere . ''
+
+    14182
+       [gold]         `` <On the contrary> , I have been to Devonshire . ''
+       [c&j ranker]   `` <On the contrary> , I have been to Devonshire . ''
+       [mrs crawler]  `` <On the contrary> , I have been to Devonshire . ''
+
+    14202
+       [gold]         Between and around these scattered points extends {the} desolate , {life}<less> {moor} .
+       [c&j ranker]   Between and around these scattered points extends {the desolate , life}<less> {moor} .
+       [mrs crawler]  Between and around these scattered points extends the desolate , life<less> moor .
+
+    14236
+       [gold]         Then , again , whom was he waiting for that night , and why was {he waiting for him} in the yew alley <rather than> {in his own house} ? ''
+       [c&j ranker]   Then , again , whom was he waiting for that night , and why was he waiting for him in the yew alley <rather than> {in his own house} ? ''
+       [mrs crawler]  Then , again , whom was he waiting for that night , and why was he waiting for him in the yew alley <rather than> in his own house ? ''
+
+    14243
+       [gold]         <On the contrary> , the evidence is that he avoided the moor .
+       [c&j ranker]   <On the contrary> , the evidence is that he avoided the moor .
+       [mrs crawler]  <On the contrary> , the evidence is that he avoided the moor .
+
+    15020
+       [gold]         `` <No> , I had been staying with a friend , '' said the doctor .
+       [c&j ranker]   `` <No> , I had been staying with a friend , '' said the doctor .
+       [mrs crawler]  `` <No> , I had been staying with a friend , '' said the doctor .
+
+    15032
+       [gold]         You must allow that {there is} <nothing> {supernatural about this} , at any rate ? ''
+       [c&j ranker]   You must allow that {there is} <nothing> {supernatural about this , at any rate} ? ''
+       [mrs crawler]  You must allow that there is <nothing> supernatural about this , at any rate ? ''
+
+    15033
+       [gold]         `` <No> , sir , but it might very well come from someone who was convinced that the business is supernatural . ''
+       [c&j ranker]   `` <No> , sir , but it might very well come from someone who was convinced that the business is supernatural . ''
+       [mrs crawler]  `` <No> , {sir} , but it might very well come from someone who was convinced that the business is supernatural . ''
+
+    15052
+       [gold]         `` <No> , I confess that I see no connection . ''
+       [c&j ranker]   `` <No> , I confess that I see no connection . ''
+       [mrs crawler]  `` <No> , I confess that I see no connection . ''
+
+    15093
+       [gold]         On the whole I incline to the latter view , since the matter was evidently important , and it is unlikely that the composer of such a letter would be {care}<less> .
+       [c&j ranker]   On the whole I incline to the latter view , since the matter was evidently important , and it is unlikely that {the composer of such a letter would be care}<less> .
+       [mrs crawler]  On the whole I incline to the latter view , since the matter was evidently important , and it is unlikely that the composer of such a letter would be care<less> .
+
+    15111
+       [gold]         `` <Nothing> , '' said he , throwing it down .
+       [c&j ranker]   `` <Nothing> , '' said he , throwing it down .
+       [mrs crawler]  `` <Nothing> , '' said he , throwing it down .
+
+    15114
+       [gold]         `` Why , <no> , Mr. Holmes .
+       [c&j ranker]   `` Why , <no> , Mr. Holmes .
+       [mrs crawler]  `` Why , <no> , {Mr. Holmes} .
+
+    15115
+       [gold]         I think <not> . ''
+       [c&j ranker]   I think <not> . ''
+       [mrs crawler]  I think <not> . ''
+
+    15143
+       [gold]         You see , if I am to be squire down there I must dress the part , and it may be that {I have got a little care}<less> {in my ways out West} .
+       [c&j ranker]   You see , if I am to be squire down there I must dress the part , and it may be that I have got {a little care}<less> in my ways out West .
+       [mrs crawler]  You see , if I am to be squire down there I must dress the part , and it may be that I have got a little care<less> in my ways out West .
+
+    15145
+       [gold]         `` It seems {a singularly use}<less> {thing} to steal , '' said Sherlock Holmes .
+       [c&j ranker]   `` {It seems a singularly use}<less> {thing to steal} , '' said Sherlock Holmes .
+       [mrs crawler]  `` It seems a singularly use<less> thing to steal , '' said Sherlock Holmes .
+
+    15162
+       [gold]         `` And also , '' said Holmes , `` that {someone is} <not> {ill-disposed towards you} , since they warn you of danger . ''
+       [c&j ranker]   `` And also , '' said Holmes , `` {that someone is} <not> {ill-disposed towards you} , since they warn you of danger . ''
+       [mrs crawler]  `` And also , '' said Holmes , `` {that someone is} <not> {ill-disposed towards you} , since they warn you of danger . ''
+
+    15197
+       [gold]         `` <Not for the world> , my dear Watson .
+       [c&j ranker]   `` <Not for the world> , my dear Watson .
+       [mrs crawler]  `` <Not for the world> , my dear Watson .
+
+    15251
+       [gold]         `` <No> , sir , indeed I have not .
+       [c&j ranker]   `` <No> , sir , indeed I have not .
+       [mrs crawler]  `` <No> , sir , indeed I have not .
+
+    16012
+       [gold]         `` <No> , sir , this is Mr. Johnson , the coal-owner , a very active gentleman , not older than yourself . ''
+       [c&j ranker]   `` <No> , sir , this is Mr. Johnson , the coal-owner , a very active gentleman , not older than yourself . ''
+       [mrs crawler]  `` <No> , sir , this is Mr. Johnson , the coal-owner , a very active gentleman , not older than yourself . ''
+
+    16014
+       [gold]         `` <No> , sir ! he has used this hotel for many years , and he is very well known to us . ''
+       [c&j ranker]   `` <No> , sir ! he has used this hotel for many years , and he is very well known to us . ''
+       [mrs crawler]  `` <No> , sir ! he has used this hotel for many years , and he is very well known to us . ''
+
+    16047
+       [gold]         `` <No> , sir ; I have made inquiry all over the hotel , but I can hear no word of it . ''
+       [c&j ranker]   `` <No> , sir ; I have made inquiry all over the hotel , but I can hear no word of it . ''
+       [mrs crawler]  `` <No> , sir ; I have made inquiry all over the hotel , but I can hear no word of it . ''
+
+    16072
+       [gold]         {You did} <not> {know , Dr}. {Mortimer , that you were followed this morning from my house} ? ''
+       [c&j ranker]   {You did} <not> {know , Dr. Mortimer} , that you were followed this morning from my house ? ''
+       [mrs crawler]  {You did} <not> {know} , Dr. Mortimer , that you were followed this morning from my house ? ''
+
+    16076
+       [gold]         `` That , <un>{fortunately} , is what I can not tell you .
+       [c&j ranker]   `` That , <un>fortunately , is what I can not tell you .
+       [mrs crawler]  `` {That} , <un>{fortunately} , {is what I can not tell you} .
+
+    16078
+       [gold]         `` <No> -- or , let me see -- why , yes .
+       [c&j ranker]   `` <No> -- or , let me see -- why , yes .
+       [mrs crawler]  `` <No> -- or , let me see -- why , yes .
+
+    16099
+       [gold]         `` At the same time , '' said Baskerville , `` it 's clear enough that so long as there are none of the family at the Hall {these people have} a mighty fine home and <nothing> {to do} . ''
+       [c&j ranker]   `` At the same time , '' said Baskerville , `` it 's clear enough that so long {as there are none of the family at the Hall these people have a mighty fine} home and <nothing> to do . ''
+       [mrs crawler]  `` At the same time , '' said Baskerville , `` it 's clear enough that so long as there are none of the family at the Hall these people have a mighty fine home and <nothing> to {do} . ''
+
+    16134
+       [gold]         `` <No> , Mr. Holmes , I have not .
+       [c&j ranker]   `` <No> , Mr. Holmes , I have not .
+       [mrs crawler]  `` <No> , Mr. Holmes , I have not .
+
+    16146
+       [gold]         With all the goodwill in the world {he may be} <un>{able to help you} .
+       [c&j ranker]   {With all the goodwill in the world he may be} <un>{able to help you} .
+       [mrs crawler]  {With all the goodwill in the world he} may {be} <un>{able to help you} .
+
+    16147
+       [gold]         <No> , Sir Henry , you must take with you someone , a trusty man , who will be always by your side . ''
+       [c&j ranker]   <No> , Sir Henry , you must take with you someone , a trusty man , who will be always by your side . ''
+       [mrs crawler]  <No> , Sir Henry , you must take with you someone , a trusty man , who will be always by your side . ''
+
+    16149
+       [gold]         `` If matters came to a crisis I should endeavour to be present in person ; but you can understand that , with my extensive consulting practice and with the constant appeals which reach me from many quarters , {it is} <im>{possible for me to be absent from London for an indefinite time} .
+       [c&j ranker]   `` If matters came to a crisis I should endeavour to be present in person ; but you can understand that , {with my extensive consulting practice and with the constant appeals which reach me from many quarters , it is} <im>{possible for me to be absent from London for an indefinite time} .
+       [mrs crawler]  `` If matters came to a crisis I should endeavour to be present in person ; but you can understand that , with my extensive consulting practice and {with the constant appeals which reach me from many quarters , it is} <im>{possible for me to be absent from London for an indefinite time} .
+
+    16151
+       [gold]         You will see {how} <im>{possible it is for me to go to Dartmoor} . ''
+       [c&j ranker]   You will see {how} <im>{possible} it is for me to go to Dartmoor . ''
+       [mrs crawler]  You will see {how} <im>{possible it} is for me to go to Dartmoor . ''
+
+    16179
+       [gold]         Another item had been added to that constant and apparently {purpose}<less> {series of small mysteries} which had succeeded each other so rapidly .
+       [c&j ranker]   Another item had been added to {that} constant and {apparently purpose}<less> {series} of small mysteries which had succeeded each other so rapidly .
+       [mrs crawler]  Another item had been added to that constant and apparently purpose<less> series of small mysteries which had succeeded each other so rapidly .
+
+    16181
+       [gold]         Holmes sat in silence in the cab as we drove back to Baker Street , and I knew from his drawn brows and keen face that his mind , like my own , was busy in endeavouring to frame some scheme into which all these strange and {apparently} <dis>{connected episodes} could be fitted .
+       [c&j ranker]   Holmes sat in silence in the cab as we drove back to Baker Street , and I knew from his drawn brows and keen face that his mind , like my own , was busy in endeavouring to frame some scheme into which {all these} strange and {apparently} <dis>{connected episodes could be fitted} .
+       [mrs crawler]  Holmes sat in silence in the cab as we drove back to Baker Street , and I knew from his drawn brows and keen face that his mind , like my own , was busy in endeavouring to frame some scheme into which all {these strange and apparently} <dis>{connected episodes} could be fitted .
+
+    16188
+       [gold]         Visited twenty-three hotels as directed , but sorry , to report <un>{able to trace cut sheet of Times} .
+       [c&j ranker]   {Visited twenty-three hotels as directed , but sorry , to report} <un>{able to trace cut sheet of Times} .
+       [mrs crawler]  Visited twenty-three hotels as directed , but sorry , to report <un>{able to} trace cut sheet of Times .
+
+    16225
+       [gold]         <Never> {have} I {seen my friend more completely taken aback than by the cabman 's reply} .
+       [c&j ranker]   <Never> {have I seen my friend more completely taken aback than by the cabman 's reply} .
+       [mrs crawler]  <Never> have {I seen my friend more completely taken} aback {than by the cabman 's reply} .
+
+    16236
+       [gold]         He said that he was a detective , and he offered me two guineas if {I would} do exactly what he wanted all day and {ask} <no> {questions} .
+       [c&j ranker]   He said that he was a detective , and he offered me two guineas if I would do exactly what {he} wanted all day and {ask} <no> {questions} .
+       [mrs crawler]  He said that he was a detective , and he offered me two guineas if {I} would do exactly what he wanted all day and {ask} <no> {questions} .
+
+    16261
+       [gold]         `` <No> , I ca n't say that . ''
+       [c&j ranker]   `` <No> , I ca n't say that . ''
+       [mrs crawler]  `` <No> , I ca n't say that . ''
+
+    16263
+       [gold]         `` <No> , sir ; nothing . ''
+       [c&j ranker]   `` <No> , sir ; nothing . ''
+       [mrs crawler]  `` <No> , sir ; nothing . ''
+
+    16263
+       [gold]         `` No , sir ; <nothing> . ''
+       [c&j ranker]   `` No , sir ; <nothing> . ''
+       [mrs crawler]  `` No , sir ; <nothing> . ''
+
+    17011
+       [gold]         `` <By no means> .
+       [c&j ranker]   `` <By no means> .
+       [mrs crawler]  `` <By no means> .
+
+    17014
+       [gold]         <No> , no , we will preserve them upon our list of suspects .
+       [c&j ranker]   <No> , no , we will preserve them upon our list of suspects .
+       [mrs crawler]  <No> , no , we will preserve them upon our list of suspects .
+
+    17014
+       [gold]         No , <no> , we will preserve them upon our list of suspects .
+       [c&j ranker]   No , <no> , we will preserve them upon our list of suspects .
+       [mrs crawler]  No , <no> , we will preserve them upon our list of suspects .
+
+    17017
+       [gold]         There is our friend Dr. Mortimer , whom I believe to be entirely honest , and there is his wife , {of whom we know} <nothing> .
+       [c&j ranker]   There is our friend Dr. Mortimer , whom I believe to be entirely honest , and there is his wife , of whom {we know} <nothing> .
+       [mrs crawler]  There is our friend Dr. Mortimer , whom I believe to be entirely honest , and there is {his wife} , of whom {we know} <nothing> .
+
+    17027
+       [gold]         `` <No> , we have no news of any kind , '' said Dr. Mortimer in answer to my friend 's questions .
+       [c&j ranker]   `` <No> , we have no news of any kind , '' said Dr. Mortimer in answer to my friend 's questions .
+       [mrs crawler]  `` <No> , we have no news of any kind , '' said Dr. Mortimer in answer to my friend 's questions .
+
+    17035
+       [gold]         `` {It was} <im>{prudent} , all the same , '' said Holmes , shaking his head and looking very grave .
+       [c&j ranker]   `` {It was} <im>{prudent , all the same} , '' said Holmes , shaking his head and looking very grave .
+       [mrs crawler]  `` It {was} <im>{prudent} , {all the same} , '' said Holmes , shaking his head and looking very grave .
+
+    17039
+       [gold]         `` <No> , sir , it is gone forever . ''
+       [c&j ranker]   `` <No> , sir , it is gone forever . ''
+       [mrs crawler]  `` <No> , sir , it is gone forever . ''
+
+    17086
+       [gold]         {The farmers about here} do <n't> {like it} , sir , and that 's a fact . ''
+       [c&j ranker]   {The farmers about here do} <n't> {like it} , sir , and that 's a fact . ''
+       [mrs crawler]  {The farmers about here do} <n't> {like it} , sir , and that 's a fact . ''
+
+    17114
+       [gold]         `` <No> , no , the yew alley is on the other side . ''
+       [c&j ranker]   `` <No> , no , the yew alley is on the other side . ''
+       [mrs crawler]  `` <No> , no , the yew alley is on the other side . ''
+
+    17114
+       [gold]         `` No , <no> , the yew alley is on the other side . ''
+       [c&j ranker]   `` No , <no> , the yew alley is on the other side . ''
+       [mrs crawler]  `` No , <no> , the yew alley is on the other side . ''
+
+    17133
+       [gold]         `` <No> , I must go .
+       [c&j ranker]   `` <No> , I must go .
+       [mrs crawler]  `` <No> , I must go .
+
+    17168
+       [gold]         `` {I have} <no> {doubt} , sir , {that we shall succeed in establishing ourselves in some business} .
+       [c&j ranker]   `` {I have} <no> {doubt} , sir , that we shall succeed in establishing ourselves in some business .
+       [mrs crawler]  `` {I have} <no> {doubt , sir} , that we shall succeed in establishing ourselves in some business .
+
+    17193
+       [gold]         I found myself weary and yet wakeful , tossing {rest}<less>ly from side to side , seeking for the sleep which would not come .
+       [c&j ranker]   {I found myself weary and yet wakeful , tossing rest}<less>ly {from side to side} , seeking for the sleep which would not come .
+       [mrs crawler]  I found myself weary and yet wakeful , tossing rest<less>ly from side to side , seeking for the sleep which would not come .
+
+    18004
+       [gold]         `` I guess {it is} ourselves and <not> {the house} that {we have to blame} ! '' said the baronet .
+       [c&j ranker]   `` I guess {it is} ourselves and <not> {the house that we have to blame} ! '' said the baronet .
+       [mrs crawler]  `` I guess it is ourselves and <not> the house that we have to blame ! '' said the baronet .
+
+    18044
+       [gold]         `` <No> , sir ; I tell you he was in the loft . ''
+       [c&j ranker]   `` <No> , sir ; I tell you he was in the loft . ''
+       [mrs crawler]  `` <No> , sir ; I tell you he was in the loft . ''
+
+    18049
+       [gold]         It seemed hopeless to pursue the inquiry any farther , but it was clear that in spite of Holmes 's ruse {we had} <no> {proof that Barrymore had not been in London all the time} .
+       [c&j ranker]   It seemed hopeless to pursue the inquiry any farther , but it was clear that {in spite of Holmes 's ruse we had} <no> {proof that Barrymore had not been in London all the time} .
+       [mrs crawler]  It seemed hopeless to pursue the inquiry any farther , but {it was clear that in spite of Holmes 's ruse we had} <no> {proof that Barrymore had not been in London all the time} .
+
+    18057
+       [gold]         But surely such an explanation as that would be quite inadequate to account for the deep and subtle scheming which seemed to be weaving {an} <in>{visible net} round the young baronet .
+       [c&j ranker]   But surely such an explanation as that would be quite inadequate to account for the deep and subtle scheming which seemed to be weaving {an} <in>{visible net round} the young baronet .
+       [mrs crawler]  But surely such an explanation as that would be quite inadequate to account for the deep and subtle scheming which seemed to be weaving {an} <in>{visible net round the young baronet} .
+
+    18058
+       [gold]         Holmes himself had said that <no> {more complex case had come to him} in {all the long series of his sensational investigations} .
+       [c&j ranker]   Holmes himself had said that <no> {more complex case had come to him in all the long series of his sensational investigations} .
+       [mrs crawler]  Holmes himself had said that <no> {more complex case had come to him in all the long series of his sensational investigations} .
+
+    18065
+       [gold]         `` Here on the moor {we} are homely folk and {do} <not> {wait for formal introductions} .
+       [c&j ranker]   `` Here {on the moor we} are homely folk and {do} <not> {wait for formal introductions} .
+       [mrs crawler]  `` Here on the moor we are homely folk and do <not> wait for formal introductions .
+
+    18097
+       [gold]         {When Mortimer told me your name he could} <not> {deny your identity} .
+       [c&j ranker]   When Mortimer told me your name {he could} <not> {deny your identity} .
+       [mrs crawler]  When Mortimer told me your name {he could} <not> {deny your identity} .
+
+    18177
+       [gold]         {I 've heard it} once or twice before , but <never> {quite so loud} . ''
+       [c&j ranker]   {I 've heard it once or twice before} , but <never> {quite so loud} . ''
+       [mrs crawler]  I 've heard it once or twice before , but <never> {quite so loud} . ''
+
+    18179
+       [gold]         <Nothing> {stirred over the vast expanse save a pair of ravens , which croaked loudly from a tor behind us} .
+       [c&j ranker]   <Nothing> {stirred over the vast expanse save a pair of ravens} , which croaked loudly from a tor behind us .
+       [mrs crawler]  <Nothing> {stirred over the vast expanse save a pair of ravens} , which {croaked loudly from a tor behind us} .
+
+    18185
+       [gold]         `` <No> , no , that was a living voice . ''
+       [c&j ranker]   `` <No> , no , that was a living voice . ''
+       [mrs crawler]  `` <No> , no , that was a living voice . ''
+
+    18185
+       [gold]         `` No , <no> , that was a living voice . ''
+       [c&j ranker]   `` No , <no> , that was a living voice . ''
+       [mrs crawler]  `` No , <no> , that was a living voice . ''
+
+    18188
+       [gold]         `` <No> , I never did . ''
+       [c&j ranker]   `` <No> , I never did . ''
+       [mrs crawler]  `` <No> , I never did . ''
+
+    18198
+       [gold]         `` <No> , they are the homes of our worthy ancestors .
+       [c&j ranker]   `` <No> , they are the homes of our worthy ancestors .
+       [mrs crawler]  `` <No> , they are the homes of our worthy ancestors .
+
+    18214
+       [gold]         His gray clothes and jerky , zigzag , <ir>{regular progress} made him not unlike some huge moth himself .
+       [c&j ranker]   {His gray} clothes and {jerky , zigzag ,} <ir>{regular progress made him not unlike some huge moth himself} .
+       [mrs crawler]  His gray clothes and {jerky , zigzag} , <ir>{regular progress} made him not unlike some huge moth himself .
+
+    18220
+       [gold]         She had a proud , finely cut face , so regular that it might have seemed impassive {were it} <not> {for the sensitive mouth and the beautiful dark , eager eyes} .
+       [c&j ranker]   She had a proud , finely cut face , so regular that {it might have seemed impassive were it} <not> {for the sensitive mouth and the beautiful dark , eager eyes} .
+       [mrs crawler]  She had a proud , finely cut face , so regular that it might have seemed impassive were {it} <not> {for the sensitive mouth and the beautiful dark , eager eyes} .
+
+    18255
+       [gold]         `` <No> , no , '' said I .
+       [c&j ranker]   `` <No> , no , '' said I .
+       [mrs crawler]  `` <No> , no , '' said I .
+
+    18255
+       [gold]         `` No , <no> , '' said I .
+       [c&j ranker]   `` No , <no> , '' said I .
+       [mrs crawler]  `` No , <no> , '' said I .
+
+    18268
+       [gold]         As I looked from their windows at {the} <in>{terminable granite-flecked moor} rolling unbroken to the farthest horizon I could not but marvel at what could have brought this highly educated man and this beautiful woman to live in such a place .
+       [c&j ranker]   As I looked from their windows at {the} <in>{terminable granite-flecked moor rolling unbroken to the farthest horizon} I could not but marvel at what could have brought this highly educated man and this beautiful woman to live in such a place .
+       [mrs crawler]  As I looked from their windows at {the} <in>{terminable granite-flecked moor rolling unbroken to the farthest horizon} I could not but marvel at what could have brought this highly educated man and this beautiful woman to live in such a place .
+
+    18274
+       [gold]         {The work to a man of my temperament was} mechanical and <un>{interesting} , but the privilege of living with youth , of helping to mould those young minds , and of impressing them with one 's own character and ideals was very dear to me .
+       [c&j ranker]   The work to a man of my temperament was mechanical and <un>{interesting} , but the privilege of living with youth , of helping to mould those young minds , and of impressing them with one 's own character and ideals was very dear to me .
+       [mrs crawler]  {The work to a man of my temperament} was mechanical and <un>{interesting} , but the privilege of living with youth , of helping to mould those young minds , and of impressing them with one 's own character and ideals was very dear to me .
+
+    18277
+       [gold]         It never recovered from the blow , and {much of my capital was} <ir>{retrievably swallowed up} .
+       [c&j ranker]   It never recovered from the blow , and much {of my capital was} <ir>{retrievably swallowed up} .
+       [mrs crawler]  It never recovered from the blow , and {much of my capital was} <ir>{retrievably swallowed} up .
+
+    18281
+       [gold]         `` <No> , no , I am never dull , '' said she quickly .
+       [c&j ranker]   `` <No> , no , I am never dull , '' said she quickly .
+       [mrs crawler]  `` <No> , no , I am never dull , '' said she quickly .
+
+    18281
+       [gold]         `` No , <no> , I am never dull , '' said she quickly .
+       [c&j ranker]   `` No , <no> , I am never dull , '' said she quickly .
+       [mrs crawler]  `` No , <no> , I am never dull , '' said she quickly .
+
+    18309
+       [gold]         `` <No> , no .
+       [c&j ranker]   `` <No> , no .
+       [mrs crawler]  `` <No> , no .
+
+    18309
+       [gold]         `` No , <no> .
+       [c&j ranker]   `` No , <no> .
+       [mrs crawler]  `` No , <no> .
+
+    18334
+       [gold]         If {you meant} <no> {more than this when you first spoke to me} , why should you not wish your brother to overhear what you said ?
+       [c&j ranker]   If {you meant} <no> {more than this} when you first spoke to me , why should you not wish your brother to overhear what you said ?
+       [mrs crawler]  If you meant <no> more than this when you first spoke to me , why should you not wish your brother to overhear what you said ?
+
+    18334
+       [gold]         If you meant no more than this when you first spoke to me , why {should you} <not> {wish your brother to overhear what you said} ?
+       [c&j ranker]   If you meant no more than this {when you first spoke to me , why should you} <not> {wish your brother to overhear what you said} ?
+       [mrs crawler]  If you meant no more than this when you first spoke to me , {why should you} <not> {wish your brother to overhear what you said} ?
+
+    19011
+       [gold]         I am no antiquarian , but I could imagine that they were some unwarlike and harried race who were forced to accept that {which} <none> {other would occupy} .
+       [c&j ranker]   I am no antiquarian , but I could imagine that they were some unwarlike and harried race who were forced to accept that which <none> {other would occupy} .
+       [mrs crawler]  I am no antiquarian , but I could imagine that they were some unwarlike and harried race who were forced to accept that which <none> other would occupy .
+
+    19011
+       [gold]         I am no antiquarian , but I could imagine that {they were some} <un>{warlike} and harried {race who were forced to accept that which none other would occupy} .
+       [c&j ranker]   I am no antiquarian , but I could imagine that they were {some} <un>{warlike and harried race} who were forced to accept that which none other would occupy .
+       [mrs crawler]  I am no antiquarian , but I could imagine that they were some <un>warlike and harried race who were forced to accept that which none other would occupy .
+
+    19012
+       [gold]         {All this} , however , is foreign to the mission on which you sent me and {will} probably {be very} <un>{interesting to your severely practical mind} .
+       [c&j ranker]   {All this , however ,} is foreign to the mission on which you sent me and {will probably be very} <un>{interesting to your severely practical mind} .
+       [mrs crawler]  All this , however , is foreign to the mission on which {you} sent me and {will} probably {be very} <un>{interesting to your severely practical mind} .
+
+    19015
+       [gold]         If you have not had any report within the last few days it is because up to today {there was} <nothing> {of importance to relate} .
+       [c&j ranker]   If you have not had any report within the last few days it is because up {to today there was} <nothing> {of importance to relate} .
+       [mrs crawler]  If you have not had any report within the last few days it is because {up to today there was} <nothing> {of importance} to {relate} .
+
+    19029
+       [gold]         {They would be help}<less> {in the hands of a desperate fellow like this Notting Hill criminal} if he could once effect an entrance .
+       [c&j ranker]   {They would be help}<less> {in the hands of a desperate fellow like this Notting Hill criminal if he could once effect an entrance} .
+       [mrs crawler]  They would be help<less> in the hands of a desperate fellow like this Notting Hill criminal if he could once effect an entrance .
+
+    19033
+       [gold]         There is something tropical and exotic about her which forms a singular contrast to her cool and <un>{emotional brother} .
+       [c&j ranker]   There is something tropical and exotic about her which forms a singular contrast to {her} cool and <un>{emotional brother} .
+       [mrs crawler]  There is something tropical and exotic about her which forms a singular contrast to {her cool and} <un>{emotional brother} .
+
+    19055
+       [gold]         By the way , your instructions to me <never> {to allow Sir Henry to go out alone} will become very much more onerous if a love affair were to be added to our other difficulties .
+       [c&j ranker]   By the way , {your instructions to me} <never> {to allow Sir Henry to go out alone} will become very much more onerous if a love affair were to be added to our other difficulties .
+       [mrs crawler]  By the way , your instructions to me <never> {to allow Sir Henry} to {go} out {alone} will become very much more onerous if a love affair were to be added to our other difficulties .
+
+    19083
+       [gold]         He is said to have about seven lawsuits upon his hands at present , {which will} probably swallow up the remainder of his fortune and so draw his sting and {leave him harm}<less> {for the future} .
+       [c&j ranker]   He is said to have about seven lawsuits upon his hands at present , {which will probably} swallow up the remainder of his fortune and {so draw his sting and leave him harm}<less> {for the future} .
+       [mrs crawler]  He is said to have about seven lawsuits upon his hands at present , which will probably swallow up the remainder of his fortune and so draw his sting and leave him harm<less> for the future .
+
+    19086
+       [gold]         If he would confine his energies to this all would be well , but there are rumours that he intends to prosecute Dr. Mortimer for opening a grave <without> {the consent of the next of kin} because he dug up the Neolithic skull in the barrow on Long Down .
+       [c&j ranker]   If he would confine his energies to this all would be well , but there are rumours that he intends to prosecute Dr. Mortimer for opening a grave <without> {the consent of the next of kin because he dug up the Neolithic skull in the barrow on Long Down} .
+       [mrs crawler]  If he would confine his energies to this all would be well , but there are rumours that he intends to prosecute Dr. Mortimer for opening a grave <without> the consent of the next of kin because he dug up the Neolithic skull in the barrow on Long Down .
+
+    19095
+       [gold]         `` <No> , '' said he , `` I was in the box-room at the time , and my wife brought it up to me . ''
+       [c&j ranker]   `` <No> , '' said he , `` I was in the box-room at the time , and my wife brought it up to me . ''
+       [mrs crawler]  `` <No> , '' said he , `` I was in the box-room at the time , and my wife brought it up to me . ''
+
+    19097
+       [gold]         `` <No> ; I told my wife what to answer and she went down to write it . ''
+       [c&j ranker]   `` <No> ; I told my wife what to answer and she went down to write it . ''
+       [mrs crawler]  `` <No> ; I told my wife what to answer and she went down to write it . ''
+
+    19115
+       [gold]         He was in shirt and trousers , with <no> {covering to his feet} .
+       [c&j ranker]   {He was in shirt and trousers , with} <no> {covering to his feet} .
+       [mrs crawler]  He was in shirt and trousers , with <no> covering to his feet .
+
+    19117
+       [gold]         He walked very slowly and circumspectly , and there was something <in>{describably guilty and furtive} in his whole appearance .
+       [c&j ranker]   He walked very slowly and circumspectly , and {there was something} <in>{describably guilty and furtive in his whole appearance} .
+       [mrs crawler]  He walked very slowly and circumspectly , and there was {something} <in>{describably guilty and furtive in his whole appearance} .
+
+    19121
+       [gold]         Now , {all these rooms are} <un>{furnished} and unoccupied so that his expedition became more mysterious than ever .
+       [c&j ranker]   Now , {all these rooms are} <un>{furnished and unoccupied so that his expedition became more mysterious than ever} .
+       [mrs crawler]  Now , {all these rooms are} <un>{furnished and unoccupied so that his expedition became more mysterious than ever} .
+
+    19121
+       [gold]         Now , {all these rooms are} unfurnished and <un>{occupied} so that his expedition became more mysterious than ever .
+       [c&j ranker]   Now , {all these rooms are} unfurnished and <un>{occupied so that his expedition became more mysterious than ever} .
+       [mrs crawler]  Now , {all these rooms are unfurnished and} <un>{occupied so that his expedition became more mysterious than ever} .
+
+    19122
+       [gold]         The light shone steadily as if he were standing {motion}<less> .
+       [c&j ranker]   The light shone steadily as if {he were standing motion}<less> .
+       [mrs crawler]  The light shone steadily as if he were standing motion<less> .
+
+    19123
+       [gold]         I crept down the passage as {noise}<less>ly as I could and peeped round the corner of the door .
+       [c&j ranker]   {I crept down the passage as noise}<less>ly {as I could and peeped round the corner of the door} .
+       [mrs crawler]  I crept down the passage as noise<less>ly as I could and peeped round the corner of the door .
+
+    19130
+       [gold]         {What it all means I can} <not> {guess} , but there is some secret business going on in this house of gloom which sooner or later we shall get to the bottom of .
+       [c&j ranker]   What it all means {I can} <not> {guess} , but there is some secret business going on in this house of gloom which sooner or later we shall get to the bottom of .
+       [mrs crawler]  What it all means I can <not> guess , but there is some secret business going on in this house of gloom which sooner or later we shall get to the bottom of .
+
+    20035
+       [gold]         There have been decorators and furnishers up from Plymouth , and it is evident that our friend has large ideas and means to {spare} <no> {pains or expense} to restore the grandeur of his family .
+       [c&j ranker]   There have been decorators and furnishers up from Plymouth , and it is evident that {our friend} has large ideas and {means to spare} <no> {pains or expense to restore the grandeur of his family} .
+       [mrs crawler]  There have been decorators and furnishers up from Plymouth , and it is evident that {our friend} has large ideas and means to {spare} <no> {pains or expense to restore the grandeur of his family} .
+
+    20048
+       [gold]         `` My dear fellow , '' said he , `` {Holmes} , with all his wisdom , {did} <not> {foresee some things which have happened since I have been on the moor} .
+       [c&j ranker]   `` My dear fellow , '' said {he , `` Holmes , with all his wisdom , did} <not> {foresee some things which have happened since I have been on the moor} .
+       [mrs crawler]  `` My dear fellow , '' said {he , `` Holmes , with all his wisdom , did} <not> {foresee some things which have happened} since I have been on the moor .
+
+    20065
+       [gold]         To follow them and break into their intimate conversation seemed to be an outrage , and yet my clear duty was <never> {for an instant to let him out of my sight} .
+       [c&j ranker]   To follow them and break into their intimate conversation seemed to be an outrage , and yet {my clear duty was} <never> {for an instant to let him out of my sight} .
+       [mrs crawler]  To follow them and break into their intimate conversation seemed to be an outrage , and yet {my clear duty was} <never> {for an instant to let him out of my sight} .
+
+    20067
+       [gold]         Still , {I could see} <no> {better course than to observe him from the hill} , and to clear my conscience by confessing to him afterwards what I had done .
+       [c&j ranker]   Still , {I could see} <no> {better course than to observe him from the hill , and to clear my conscience by confessing to him afterwards what I had done} .
+       [mrs crawler]  Still , {I} could {see} <no> {better course than to observe him from the hill , and to clear my conscience by confessing to him afterwards what I had done} .
+
+    20080
+       [gold]         {What the scene meant I could} <not> {imagine} , but it seemed to me that Stapleton was abusing Sir Henry , who offered explanations , which became more angry as the other refused to accept them .
+       [c&j ranker]   What the scene meant {I could} <not> {imagine} , but it seemed to me that Stapleton was abusing Sir Henry , who offered explanations , which became more angry as the other refused to accept them .
+       [mrs crawler]  What the scene meant {I could} <not> {imagine} , but it seemed to me that Stapleton was abusing Sir Henry , who offered explanations , which became more angry as the other refused to accept them .
+
+    20085
+       [gold]         {What all this meant I could} <not> {imagine} , but I was deeply ashamed to have witnessed so intimate a scene without my friend 's knowledge .
+       [c&j ranker]   What all this meant {I could} <not> {imagine} , but I was deeply ashamed to have witnessed so intimate a scene without my friend 's knowledge .
+       [mrs crawler]  What all this meant {I could} <not> {imagine} , but I was deeply ashamed to have witnessed so intimate a scene without my friend 's knowledge .
+
+    20102
+       [gold]         `` I dare say <not> .
+       [c&j ranker]   `` I dare say <not> .
+       [mrs crawler]  `` I dare say <not> .
+
+    20108
+       [gold]         `` I should say <not> . ''
+       [c&j ranker]   `` I should say <not> . ''
+       [mrs crawler]  `` I should say <not> . ''
+
+    20111
+       [gold]         {I} <never> {hurt man or woman in my life} that I know of .
+       [c&j ranker]   {I} <never> {hurt man or woman in my life that I know of} .
+       [mrs crawler]  {I} <never> {hurt man} or woman in my life that I know of .
+
+    20118
+       [gold]         She was glad to meet me , but when she did {it was} <not> {love that she would talk about} , and she would n't have let me talk about it either if she could have stopped it .
+       [c&j ranker]   She was glad to meet me , but when she did it {was} <not> {love that she would talk about} , and she would n't have let me talk about it either if she could have stopped it .
+       [mrs crawler]  She was glad to meet me , but when she did {it was} <not> {love} that {she would talk about , and she would} n't {have let me talk about it either if she could have stopped it} .
+
+    20132
+       [gold]         Our friend 's title , his fortune , his age , his character , and his appearance are all in his favour , and {I know} <nothing> {against him} unless it be this dark fate which runs in his family .
+       [c&j ranker]   Our friend 's title , his fortune , his age , his character , and his appearance are all in his favour , and {I know} <nothing> {against him unless it be this dark fate which runs in his family} .
+       [mrs crawler]  Our friend 's title , his fortune , his age , his character , and his appearance are all in his favour , and I know <nothing> against him unless it be this dark fate which runs in his family .
+
+    20141
+       [gold]         {He had} <not> {understood} , he said , {that I was becoming attached to her} , but when he saw with his own eyes that it was really so , and that she might be taken away from him , it gave him such a shock that for a time he was not responsible for what he said or did .
+       [c&j ranker]   {He had} <not> {understood} , he said , that I was becoming attached to her , but when he saw with his own eyes that it was really so , and that she might be taken away from him , it gave him such a shock that for a time he was not responsible for what he said or did .
+       [mrs crawler]  He had <not> understood , he said , that I was becoming attached to her , but when he saw with his own eyes that it was really so , and that she might be taken away from him , it gave him such a shock that for a time he was not responsible for what he said or did .
+
+    20141
+       [gold]         He had not understood , he said , that I was becoming attached to her , but when he saw with his own eyes that it was really so , and that she might be taken away from him , it gave him such a shock that for a time {he was} <not> {responsible for what he said or did} .
+       [c&j ranker]   He had not understood , he said , that I was becoming attached to her , but when he saw with his own eyes that it was really so , and that she might be taken away from him , it gave him such a shock that {for a time he was} <not> {responsible for what he said or did} .
+       [mrs crawler]  He had not understood , he said , that I was becoming attached to her , but when he saw with his own eyes that it was really so , and that she might be taken away from him , it gave him such a shock that for a time he was <not> responsible for what he said or did .
+
+    20169
+       [gold]         {Sometimes it seemed} <im>{possible that he should fail to hear our approach} .
+       [c&j ranker]   Sometimes {it seemed} <im>{possible that he should fail to hear our approach} .
+       [mrs crawler]  Sometimes it seemed <im>{possible that he should fail to hear our approach} .
+
+    20176
+       [gold]         `` <Nothing> , sir . ''
+       [c&j ranker]   `` <Nothing> , sir . ''
+       [mrs crawler]  `` <Nothing> , sir . ''
+
+    20200
+       [gold]         `` <No> , no , sir , it is nothing -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+       [c&j ranker]   `` <No> , no , sir , it is nothing -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+       [mrs crawler]  `` <No> , no , sir , it is nothing -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+
+    20200
+       [gold]         `` No , <no> , sir , it is nothing -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+       [c&j ranker]   `` No , <no> , sir , it is nothing -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+       [mrs crawler]  `` No , <no> , sir , it is nothing -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+
+    20200
+       [gold]         `` No , no , sir , {it is} <nothing> -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+       [c&j ranker]   `` No , no , sir , {it is} <nothing> {-- nothing at all} ! '' the butler broke in ; `` I assure you , sir -- ''
+       [mrs crawler]  `` No , no , sir , it is <nothing> -- nothing at all ! '' the butler broke in ; `` I assure you , sir -- ''
+
+    20200
+       [gold]         `` No , no , sir , it is nothing -- <nothing at all> ! '' the butler broke in ; `` I assure you , sir -- ''
+       [c&j ranker]   `` No , no , sir , it is nothing -- <nothing at all> ! '' the butler broke in ; `` I assure you , sir -- ''
+       [mrs crawler]  `` No , no , sir , it is nothing -- <nothing at all> ! '' the butler broke in ; `` I assure you , sir -- ''
+
+    20207
+       [gold]         `` {It is} my business , and <not> {yours} .
+       [c&j ranker]   `` {It is my business} , and <not> {yours} .
+       [mrs crawler]  `` It is my business , and <not> yours .
+
+    20215
+       [gold]         `` <No> , no , sir ; no , not against you ! ''
+       [c&j ranker]   `` <No> , no , sir ; no , not against you ! ''
+       [mrs crawler]  `` <No> , no , sir ; no , not against you ! ''
+
+    20215
+       [gold]         `` No , <no> , sir ; no , not against you ! ''
+       [c&j ranker]   `` No , <no> , sir ; no , not against you ! ''
+       [mrs crawler]  `` No , <no> , sir ; no , not against you ! ''
+
+    20215
+       [gold]         `` No , no , sir ; <no> , not against you ! ''
+       [c&j ranker]   `` No , no , sir ; <no> , not against you ! ''
+       [mrs crawler]  `` No , no , sir ; <no> , not against you ! ''
+
+    20217
+       [gold]         Her bulky figure in a shawl and skirt might have been comic {were it} <not> {for the intensity of feeling upon her face} .
+       [c&j ranker]   {Her bulky figure in a shawl and skirt might have been comic were it} <not> {for the intensity of feeling upon her face} .
+       [mrs crawler]  Her bulky figure in a shawl and skirt might have been comic were {it} <not> {for the intensity of feeling upon her face} .
+
+    20272
+       [gold]         The man was a danger to the community , {an} <un>{mitigated scoundrel} for whom there was neither pity nor excuse .
+       [c&j ranker]   The man was a danger to the community , {an} <un>{mitigated scoundrel for whom there was neither pity} nor excuse .
+       [mrs crawler]  The man was a danger to the community , {an} <un>{mitigated scoundrel for} whom {there was neither pity nor excuse} .
+
+    20272
+       [gold]         The man was a danger to the community , an unmitigated scoundrel {for whom there was} <neither> {pity} <nor> {excuse} .
+       [c&j ranker]   {The man was a danger to the community , an unmitigated scoundrel for whom there was} <neither> {pity} <nor> {excuse} .
+       [mrs crawler]  The man was a danger to the community , an unmitigated scoundrel for whom there was <neither> pity <nor> excuse .
+
+    20323
+       [gold]         `` <No> , no , it was a hound .
+       [c&j ranker]   `` <No> , no , it was a hound .
+       [mrs crawler]  `` <No> , no , it was a hound .
+
+    20323
+       [gold]         `` No , <no> , it was a hound .
+       [c&j ranker]   `` No , <no> , it was a hound .
+       [mrs crawler]  `` No , <no> , it was a hound .
+
+    20327
+       [gold]         `` <No> , no . ''
+       [c&j ranker]   `` <No> , no . ''
+       [mrs crawler]  `` <No> , no . ''
+
+    20327
+       [gold]         `` No , <no> . ''
+       [c&j ranker]   `` No , <no> . ''
+       [mrs crawler]  `` No , <no> . ''
+
+    20339
+       [gold]         `` <No> , by thunder ; we have come out to get our man , and we will do it .
+       [c&j ranker]   `` <No> , by thunder ; we have come out to get our man , and we will do it .
+       [mrs crawler]  `` <No> , by thunder ; we have come out to get our man , and we will do it .
+
+    20346
+       [gold]         A guttering candle was stuck in a crevice of the rocks which flanked it on each side so as to keep the wind from it and also to <prevent> {it from being visible , save in the direction of Baskerville Hall} .
+       [c&j ranker]   A guttering candle was stuck in a crevice of the rocks {which flanked it on each side so as} to keep the wind from it and {also to} <prevent> {it from being visible} , save in the direction of Baskerville Hall .
+       [mrs crawler]  A guttering candle was stuck in a crevice of the rocks which flanked it on each side so as to keep the wind from it and also to <prevent> it from being visible , save in the direction of Baskerville Hall .
+
+    20358
+       [gold]         It may have been that Barrymore had some private signal {which we} had <neglected> {to give} , or the fellow may have had some other reason for thinking that all was not well , but I could read his fears upon his wicked face .
+       [c&j ranker]   It may have been that Barrymore had some private signal {which we had} <neglected> {to give} , or the fellow may have had some other reason for thinking that all was not well , but I could read his fears upon his wicked face .
+       [mrs crawler]  It may have been that Barrymore had some private signal which we had <neglected> to give , or the fellow may have had some other reason for thinking that all was not well , but I could read his fears upon his wicked face .
+
+    20365
+       [gold]         A lucky long shot of my revolver might have crippled him , but {I had brought it} only to defend myself if attacked and <not> {to shoot an unarmed man who was} running {away} .
+       [c&j ranker]   A lucky long shot of my revolver might have crippled him , but {I had brought it only} to defend myself if attacked and <not> {to shoot an unarmed man who was running away} .
+       [mrs crawler]  A lucky long shot of my revolver might have crippled him , but {I had brought it} only to defend myself if attacked and <not> {to shoot an unarmed man who was running away} .
+
+    20370
+       [gold]         And it was at this moment that there occurred {a} most strange and <un>{expected thing} .
+       [c&j ranker]   And it was at this moment that {there occurred a most} strange and <un>{expected thing} .
+       [mrs crawler]  And it was at this moment that there occurred a most strange and <un>expected thing .
+
+    20383
+       [gold]         There was the sharp pinnacle of granite still cutting the lower edge of the moon , but {its peak bore} <no> {trace} of {that silent and motionless figure} .
+       [c&j ranker]   There was the sharp pinnacle of granite still cutting the lower edge of the moon , but {its peak bore} <no> {trace of that silent and motionless figure} .
+       [mrs crawler]  There was the sharp pinnacle of granite still cutting the lower edge of the moon , but {its peak bore} <no> {trace of that silent and motionless figure} .
+
+    20383
+       [gold]         There was the sharp pinnacle of granite still cutting the lower edge of the moon , but its peak bore no trace of {that} silent and {motion}<less> figure .
+       [c&j ranker]   There was the sharp pinnacle of granite still cutting the lower edge of the moon , but its peak bore no trace of {that} silent and {motion}<less> {figure} .
+       [mrs crawler]  There was the sharp pinnacle of granite still cutting the lower edge of the moon , but its peak bore no trace of that silent and motion<less> figure .
+
+    20392
+       [gold]         {Much of what I tell you is} no doubt {quite} <ir>{relevant} , but still I feel that it is best that I should let you have all the facts and leave you to select for yourself those which will be of most service to you in helping you to your conclusions .
+       [c&j ranker]   Much of what I tell you is no doubt quite <ir>{relevant} , but still I feel that it is best that I should let you have all the facts and leave you to select for yourself those which will be of most service to you in helping you to your conclusions .
+       [mrs crawler]  Much of what I tell you is no doubt quite <ir>relevant , but still I feel that it is best that I should let you have all the facts and leave you to select for yourself those which will be of most service to you in helping you to your conclusions .
+
+    20395
+       [gold]         But the moor with its mysteries and its strange inhabitants remains as <in>{scrutable} as ever .
+       [c&j ranker]   But {the moor with its mysteries and its strange inhabitants remains as} <in>{scrutable as ever} .
+       [mrs crawler]  But {the moor with its mysteries and its strange inhabitants} remains {as} <in>{scrutable} as ever .
+
+    21015
+       [gold]         {It is} incredible , <im>{possible} , {that it should really be outside the ordinary laws of nature} .
+       [c&j ranker]   {It is incredible ,} <im>{possible} , that it should really be outside the ordinary laws of nature .
+       [mrs crawler]  {It is incredible} , <im>{possible} , {that it should really be outside the ordinary laws of nature} .
+
+    21015
+       [gold]         {It is} <in>{credible} , impossible , {that it should really be outside the ordinary laws of nature} .
+       [c&j ranker]   {It is} <in>{credible , impossible} , that it should really be outside the ordinary laws of nature .
+       [mrs crawler]  {It is} <in>{credible} , {impossible , that it should really be outside the ordinary laws of nature} .
+
+    21030
+       [gold]         {He} is <no> {one whom I have seen down here} , and I have now met all the neighbours .
+       [c&j ranker]   {He is} <no> {one whom I have seen down here} , and I have now met all the neighbours .
+       [mrs crawler]  {He is} <no> {one whom I have seen down here} , and I have now met all the neighbours .
+
+    21059
+       [gold]         `` {He 'll break into} <no> {house} , sir .
+       [c&j ranker]   `` He 'll break into <no> {house} , sir .
+       [mrs crawler]  `` {He 'll break into} <no> {house , sir} .
+
+    21066
+       [gold]         I beg you , sir , {to say} <nothing> {to the police} . ''
+       [c&j ranker]   I beg you , sir , to {say} <nothing> {to the police} . ''
+       [mrs crawler]  {I} beg you , sir , to {say} <nothing> {to the police} . ''
+
+    21088
+       [gold]         `` <No> , sir , I do n't know that . ''
+       [c&j ranker]   `` <No> , sir , I do n't know that . ''
+       [mrs crawler]  `` <No> , sir , I do n't know that . ''
+
+    21104
+       [gold]         `` Well , sir , {I thought} <no> {more of the matter} , and never would have done had it not been for my wife .
+       [c&j ranker]   `` Well , {sir , I thought} <no> {more of the matter} , and never would have done had it not been for my wife .
+       [mrs crawler]  `` Well , sir , I thought <no> more of the matter , and never would have done had it not been for my wife .
+
+    21110
+       [gold]         `` <No> , sir , it crumbled all to bits after we moved it . ''
+       [c&j ranker]   `` <No> , sir , it crumbled all to bits after we moved it . ''
+       [mrs crawler]  `` <No> , sir , it crumbled all to bits after we moved it . ''
+
+    21114
+       [gold]         `` And {you have} <no> {idea who L}. {L}. {is} ? ''
+       [c&j ranker]   `` And {you have} <no> {idea who L. L. is} ? ''
+       [mrs crawler]  `` And {you have} <no> {idea who L. L. is} ? ''
+
+    21115
+       [gold]         `` <No> , sir .
+       [c&j ranker]   `` <No> , sir .
+       [mrs crawler]  `` <No> , sir .
+
+    21118
+       [gold]         `` {I can} <not> {understand} , Barrymore , {how you came to conceal this important information} . ''
+       [c&j ranker]   `` {I can} <not> {understand , Barrymore} , how you came to conceal this important information . ''
+       [mrs crawler]  `` I can <not> understand , Barrymore , how you came to conceal this important information . ''
+
+    21125
+       [gold]         But now you have been kind to us , and I feel as if it would be {treating you} <un>{fairly} not to tell you all that I know about the matter . ''
+       [c&j ranker]   But now you have been kind to us , and I feel as if {it would be treating you} <un>{fairly not to tell you all that I know about the matter} . ''
+       [mrs crawler]  But now you have been kind to us , and I feel as if {it} would {be treating you} <un>{fairly} not to tell you all that I know about the matter . ''
+
+    21139
+       [gold]         It was evident to me that he had been very busy of late , for the notes which I had from Baker Street were few and short , with <no> {comments upon the information which I had supplied} and hardly any reference to my mission .
+       [c&j ranker]   It was evident to me that he had been very busy of late , for {the notes which I had from Baker Street were few and short , with} <no> {comments upon the information which I had supplied and hardly any reference to my mission} .
+       [mrs crawler]  It was evident to me that he had been very busy of late , for the notes which I had from Baker Street were few and short , with <no> {comments upon the information which I had supplied and hardly any reference to my mission} .
+
+    21145
+       [gold]         I thought of the convict out upon {the} bleak , cold , {shelter}<less> {moor} .
+       [c&j ranker]   I thought of the convict out upon {the bleak , cold , shelter}<less> {moor} .
+       [mrs crawler]  I thought of the convict out upon the bleak , cold , shelter<less> moor .
+
+    21163
+       [gold]         `` By the way , Mortimer , '' said I as we jolted along the rough road , `` I suppose there are few people living within driving distance of this {whom you do} <not> {know} ? ''
+       [c&j ranker]   `` By the way , Mortimer , '' said I as we jolted along the rough road , `` I suppose there are few people living within driving distance of this whom {you do} <not> {know} ? ''
+       [mrs crawler]  `` By the way , Mortimer , '' said I as we jolted along the rough road , `` I suppose there are few people living within driving distance of this whom you do <not> know ? ''
+
+    21167
+       [gold]         `` <No> , '' said he .
+       [c&j ranker]   `` <No> , '' said he .
+       [mrs crawler]  `` <No> , '' said he .
+
+    21168
+       [gold]         `` There are a few gipsies and labouring folk for whom I ca n't answer , but among the farmers or gentry {there is} <no> {one whose initials are those} .
+       [c&j ranker]   `` There are a few gipsies and labouring folk for whom I ca n't answer , but {among the farmers or gentry there is} <no> {one whose initials are those} .
+       [mrs crawler]  `` There are a few gipsies and labouring folk for whom I ca n't answer , but among the farmers or gentry there is <no> one whose initials are those .
+
+    21168
+       [gold]         `` There are a few gipsies and labouring folk {for whom I ca} <n't> {answer} , but among the farmers or gentry there is no one whose initials are those .
+       [c&j ranker]   `` There are a few gipsies and labouring folk for whom {I ca} <n't> {answer} , but among the farmers or gentry there is no one whose initials are those .
+       [mrs crawler]  `` There are a few gipsies and labouring folk for whom I ca <n't> answer , but among the farmers or gentry there is no one whose initials are those .
+
+    21179
+       [gold]         {Her father} <refused> {to have anything to do with her} because she had married without his consent and perhaps for one or two other reasons as well .
+       [c&j ranker]   {Her father} <refused> {to have anything to do with her because she had married without his consent and perhaps for one or two other reasons as well} .
+       [mrs crawler]  Her father <refused> to have anything to do with her because she had married without his consent and perhaps for one or two other reasons as well .
+
+    21188
+       [gold]         He wanted to know the object of my inquiries , but I managed to satisfy his curiosity <without> {telling him too much ,} for there is no reason why we should take anyone into our confidence .
+       [c&j ranker]   He wanted to know the object of my inquiries , but I managed to satisfy his curiosity <without> {telling him too much} , for there is no reason why we should take anyone into our confidence .
+       [mrs crawler]  He wanted to know the object of my inquiries , but I managed to satisfy his curiosity <without> telling him too much , for there is no reason why we should take anyone into our confidence .
+
+    21201
+       [gold]         `` <No> , sir , but the food was gone when next I went that way . ''
+       [c&j ranker]   `` <No> , sir , but the food was gone when next I went that way . ''
+       [mrs crawler]  `` <No> , sir , but the food was gone when next I went that way . ''
+
+    21208
+       [gold]         `` <No> , sir . ''
+       [c&j ranker]   `` <No> , sir . ''
+       [mrs crawler]  `` <No> , sir . ''
+
+    21215
+       [gold]         {I have} <no> {interest in this matter} but that of your master .
+       [c&j ranker]   {I have} <no> {interest in this matter but that of your master} .
+       [mrs crawler]  {I have} <no> {interest in this matter but that of your master} .
+
+    21216
+       [gold]         {I have come here with} <no> {object except to help him} .
+       [c&j ranker]   I have come here with <no> {object} except to help him .
+       [mrs crawler]  I have come here with <no> {object} except to help him .
+
+    21217
+       [gold]         Tell me , frankly , what it is {that you do} <n't> {like} . ''
+       [c&j ranker]   Tell me , frankly , what it is that {you do} <n't> {like} . ''
+       [mrs crawler]  Tell me , frankly , what it is that {you do} <n't> like . ''
+
+    21230
+       [gold]         {It means} <no> {good to anyone of the name of Baskerville} , and very glad I shall be to be quit of it all on the day that Sir Henry 's new servants are ready to take over the Hall . ''
+       [c&j ranker]   It means <no> {good to anyone of the name of Baskerville , and very glad I shall be to be quit of it all on the day that Sir Henry 's new servants are ready to take over the Hall} . ''
+       [mrs crawler]  It {means} <no> {good to anyone of the name of Baskerville , and very glad I shall be to be quit of it all on the day} that Sir Henry 's new servants are ready to take over the Hall . ''
+
+    21237
+       [gold]         A kind of gentleman he was , as far as he could see , but {what he was doing he could} <not> {make out} . ''
+       [c&j ranker]   A kind of gentleman he was , as far as he could see , but what he was doing {he could} <not> {make out} . ''
+       [mrs crawler]  {A kind of gentleman he was , as far as he could see , but what he was doing he could} <not> {make} out . ''
+
+    22005
+       [gold]         {I had} <no> {opportunity to tell the baronet what I had learned about Mrs}. {Lyons upon the evening before} , for Dr. Mortimer remained with him at cards until it was very late .
+       [c&j ranker]   {I had} <no> {opportunity to tell the baronet what I had learned about Mrs. Lyons upon the evening before} , for Dr. Mortimer remained with him at cards until it was very late .
+       [mrs crawler]  {I had} <no> {opportunity to tell the baronet what I had learned about Mrs. Lyons upon the evening before , for Dr. Mortimer remained with him at cards until it was very late} .
+
+    22009
+       [gold]         {I left Sir Henry behind} , therefore , <not> {without some prickings of conscience} , and drove off upon my new quest .
+       [c&j ranker]   {I left Sir Henry behind , therefore ,} <not> {without some prickings of conscience} , and drove off upon my new quest .
+       [mrs crawler]  {I left Sir Henry} behind , therefore , <not> {without some prickings of conscience} , and drove off upon my new quest .
+
+    22045
+       [gold]         `` <No> . ''
+       [c&j ranker]   `` <No> . ''
+       [mrs crawler]  `` <No> . ''
+
+    22059
+       [gold]         `` Then I answer , certainly <not> . ''
+       [c&j ranker]   `` Then I answer , certainly <not> . ''
+       [mrs crawler]  `` Then I answer , certainly <not> . ''
+
+    22067
+       [gold]         `` {Is there} <no> {such thing as a gentleman} ? '' she gasped .
+       [c&j ranker]   `` {Is there} <no> {such thing as a gentleman ? '' she gasped} .
+       [mrs crawler]  `` Is there <no> such thing as a gentleman ? '' she gasped .
+
+    22086
+       [gold]         `` <No> , I swear it to you on all I hold sacred .
+       [c&j ranker]   `` <No> , I swear it to you on all I hold sacred .
+       [mrs crawler]  `` <No> , I swear it to you on all I hold sacred .
+
+    22118
+       [gold]         `` Why then , {did you} <not> {write to Sir Charles} and explain this ? ''
+       [c&j ranker]   `` {Why then , did you} <not> {write to Sir Charles and explain this} ? ''
+       [mrs crawler]  `` Why then , did {you} <not> {write to Sir Charles} and explain this ? ''
+
+    22119
+       [gold]         `` So I should have done {had I} <not> {seen his death} in {the paper next morning} . ''
+       [c&j ranker]   `` So I should have done had {I} <not> {seen his death in the paper next morning} . ''
+       [mrs crawler]  `` So I should have done had {I} <not> {seen his death in the paper} next morning . ''
+
+    22155
+       [gold]         We 'll teach these magnates that {they can} <not> {ride roughshod over the rights of the commoners} , confound them !
+       [c&j ranker]   We 'll teach these magnates that {they can} <not> {ride roughshod over the rights of the commoners , confound them} !
+       [mrs crawler]  We 'll teach these magnates that they can <not> ride roughshod over the rights of the commoners , confound them !
+
+    22165
+       [gold]         `` <None> , sir , none .
+       [c&j ranker]   `` <None> , sir , none .
+       [mrs crawler]  `` <None> , sir , none .
+
+    22165
+       [gold]         `` None , sir , <none> .
+       [c&j ranker]   `` None , sir , <none> .
+       [mrs crawler]  `` None , sir , <none> .
+
+    22168
+       [gold]         {I have} <no> {doubt} , for example , {that the Fernworthy people will burn me in effigy tonight} .
+       [c&j ranker]   {I have} <no> {doubt , for example} , that the Fernworthy people will burn me in effigy tonight .
+       [mrs crawler]  {I have} <no> {doubt , for example , that the Fernworthy people will burn me in effigy tonight} .
+
+    22185
+       [gold]         He certainly seemed to be {getting} <un>{comfortably near the truth} .
+       [c&j ranker]   {He} certainly {seemed to be getting} <un>{comfortably near the truth} .
+       [mrs crawler]  {He} certainly seemed to {be getting} <un>{comfortably near the truth} .
+
+    22198
+       [gold]         {It was on} his track , and <not> {upon the convict 's} , that Frankland had stumbled .
+       [c&j ranker]   {It was on his track} , and <not> {upon the convict} 's , that Frankland had stumbled .
+       [mrs crawler]  It was on his track , and <not> upon the convict 's , that Frankland had stumbled .
+
+    22245
+       [gold]         Over the wide expanse {there was} <no> {sound} and no movement .
+       [c&j ranker]   {Over the wide expanse there was} <no> {sound and no movement} .
+       [mrs crawler]  Over the wide expanse there was <no> {sound} and no movement .
+
+    22245
+       [gold]         Over the wide expanse {there was} no sound and <no> {movement} .
+       [c&j ranker]   {Over the wide expanse there was} no sound and <no> {movement} .
+       [mrs crawler]  Over the wide expanse there was no sound and <no> {movement} .
+
+    22272
+       [gold]         {It was} I , then , and <not> {Sir Henry} , {who was being dogged by this secret man} .
+       [c&j ranker]   {It was I , then} , and <not> {Sir Henry} , who was being dogged by this secret man .
+       [mrs crawler]  It was I , then , and <not> Sir Henry , who was being dogged by this secret man .
+
+    22277
+       [gold]         {There was} <no> {trace} , however , {of anything of the kind} , nor could I discover any sign which might indicate the character or intentions of the man who lived in this singular place , save that he must be of Spartan habits and cared little for the comforts of life .
+       [c&j ranker]   {There was} <no> {trace , however , of anything of the kind} , nor could I discover any sign which might indicate the character or intentions of the man who lived in this singular place , save that he must be of Spartan habits and cared little for the comforts of life .
+       [mrs crawler]  {There was} <no> {trace , however , of anything of the kind} , nor could I discover any sign which might indicate the character or intentions of the man who lived in this singular place , save that he must be of Spartan habits and cared little for the comforts of life .
+
+    22277
+       [gold]         There was no trace , however , of anything of the kind , <nor> {could I discover any sign which might indicate the character or intentions of the man who lived in this singular place} , {save that he must be of Spartan habits and cared little for the comforts of life} .
+       [c&j ranker]   There was no trace , however , of anything of the kind , <nor> {could I discover any sign which might indicate the character or intentions of the man who lived in this singular place , save that he must be of Spartan habits and cared little for the comforts of life} .
+       [mrs crawler]  There was no trace , however , of anything of the kind , <nor> could I discover any sign which might indicate the character or intentions of the man who lived in this singular place , save that he must be of Spartan habits and cared little for the comforts of life .
+
+    22278
+       [gold]         When I thought of the heavy rains and looked at the gaping roof I understood how strong and <im>{mutable} must be the purpose which had kept him in that inhospitable abode .
+       [c&j ranker]   When I thought of the heavy rains and looked at the gaping roof I understood {how} strong and <im>{mutable must be the purpose which had kept him in that inhospitable abode} .
+       [mrs crawler]  When I thought of the heavy rains and looked at the gaping roof I understood how strong and <im>mutable must be the purpose which had kept him in that inhospitable abode .
+
+    23001
+       [gold]         {For a moment or two I sat breath}<less> , hardly able to believe my ears .
+       [c&j ranker]   {For a moment or two I sat breath}<less> {, hardly able to believe my ears} .
+       [mrs crawler]  For a moment or two I sat breath<less> , hardly able to believe my ears .
+
+    23013
+       [gold]         {I had} <no> {idea that you had found my occasional retreat , still less that you were inside it , until I was within twenty paces of the door} . ''
+       [c&j ranker]   {I had} <no> {idea that you had found my occasional retreat} , still less that you were inside it , until I was within twenty paces of the door . ''
+       [mrs crawler]  {I had} <no> {idea that you had found my occasional retreat , still less that you were inside it} , until I was within twenty paces of the door . ''
+
+    23015
+       [gold]         `` <No> , Watson , I fear that I could not undertake to recognize your footprint amid all the footprints of the world .
+       [c&j ranker]   `` <No> , Watson , I fear that I could not undertake to recognize your footprint amid all the footprints of the world .
+       [mrs crawler]  `` <No> , Watson , I fear that I could not undertake to recognize your footprint amid all the footprints of the world .
+
+    23028
+       [gold]         `` <No> , your boy had been observed , and that gave me a guide where to look . ''
+       [c&j ranker]   `` <No> , your boy had been observed , and that gave me a guide where to look . ''
+       [mrs crawler]  `` <No> , your boy had been observed , and that gave me a guide where to look . ''
+
+    23090
+       [gold]         In {that} impassive {colour}<less> {man} , with his straw hat and his butterfly-net , I seemed to see something terrible -- a creature of infinite patience and craft , with a smiling face and a murderous heart .
+       [c&j ranker]   In {that impassive colour}<less> {man} , with his straw hat and his butterfly-net , I seemed to see something terrible -- a creature of infinite patience and craft , with a smiling face and a murderous heart .
+       [mrs crawler]  In that impassive colour<less> man , with his straw hat and his butterfly-net , I seemed to see something terrible -- a creature of infinite patience and craft , with a smiling face and a murderous heart .
+
+    23144
+       [gold]         `` <No> , there ! ''
+       [c&j ranker]   `` <No> , there ! ''
+       [mrs crawler]  `` <No> , there ! ''
+
+    23158
+       [gold]         `` <No> , no , surely not ! ''
+       [c&j ranker]   `` <No> , no , surely not ! ''
+       [mrs crawler]  `` <No> , no , surely not ! ''
+
+    23158
+       [gold]         `` No , <no> , surely not ! ''
+       [c&j ranker]   `` No , <no> , surely not ! ''
+       [mrs crawler]  `` No , <no> , surely not ! ''
+
+    23158
+       [gold]         `` No , no , surely <not> ! ''
+       [c&j ranker]   `` No , no , surely <not> ! ''
+       [mrs crawler]  `` No , no , surely <not> ! ''
+
+    23165
+       [gold]         `` <Nothing> . ''
+       [c&j ranker]   `` <Nothing> . ''
+       [mrs crawler]  `` <Nothing> . ''
+
+    23170
+       [gold]         On its jagged face was spread-eagled {some} dark , <ir>{regular object} .
+       [c&j ranker]   On its jagged face was spread-eagled {some dark ,} <ir>{regular object} .
+       [mrs crawler]  On its jagged face was spread-eagled some dark , <ir>regular object .
+
+    23174
+       [gold]         <Not> {a whisper} , <not> {a rustle} , {rose now from the dark figure over which we stooped} .
+       [c&j ranker]   <Not> {a whisper ,} <not> {a rustle , rose now from the dark figure over which we stooped} .
+       [mrs crawler]  <Not> a whisper , <not> a rustle , rose now from the dark figure over which we stooped .
+
+    23178
+       [gold]         {There was} <no> {chance of either of us forgetting that peculiar ruddy tweed suit} -- the very one which he had worn on the first morning that we had seen him in Baker Street .
+       [c&j ranker]   {There was} <no> {chance of either of us forgetting that peculiar ruddy tweed suit -- the very one which he had worn on the first morning that we had seen him in Baker Street} .
+       [mrs crawler]  {There was} <no> {chance of either of us forgetting that peculiar ruddy tweed suit -- the very one which he had worn on the first morning that we had seen him in Baker Street} .
+
+    23188
+       [gold]         `` That we should have heard his screams -- my God , those screams ! -- and yet {have been} <un>{able to save him} !
+       [c&j ranker]   `` That {we should have} heard his screams -- my God , those screams ! -- and {yet have been} <un>{able to save him} !
+       [mrs crawler]  `` That we should have heard his screams -- my God , those screams ! -- and yet have been <un>able to save him !
+
+    23205
+       [gold]         `` {Our case} is <not> {complete} .
+       [c&j ranker]   `` {Our case is} <not> {complete} .
+       [mrs crawler]  `` {Our case is} <not> {complete} .
+
+    23227
+       [gold]         {There could be} <no> {doubt about the beetling forehead , the sunken animal eyes} .
+       [c&j ranker]   {There could be} <no> {doubt about the beetling forehead} , the sunken animal eyes .
+       [mrs crawler]  There could {be} <no> {doubt about the beetling forehead , the sunken animal eyes} .
+
+    23239
+       [gold]         `` To {hear a hound upon the moor would} <not> {work a hard man like this convict into such a paroxysm of terror that he would risk recapture by screaming wildly for help} .
+       [c&j ranker]   `` {To hear a hound upon the moor would} <not> {work a hard man like this convict into such a paroxysm of terror that he would risk recapture by screaming wildly for help} .
+       [mrs crawler]  `` To hear a hound upon the moor would <not> work a hard man like this convict into such a paroxysm of terror that he would risk recapture by screaming wildly for help .
+
+    23255
+       [gold]         <Not> {a word to show your suspicions} -- not a word , or my plans crumble to the ground . ''
+       [c&j ranker]   <Not> {a word to show your suspicions -- not a word , or my plans crumble to the ground} . ''
+       [mrs crawler]  <Not> a word to show your suspicions -- not a word , or my plans crumble to the ground . ''
+
+    23255
+       [gold]         Not a word to show your suspicions -- <not> {a word} , or my plans crumble to the ground . ''
+       [c&j ranker]   Not {a word to show your suspicions --} <not> {a word , or my plans crumble to the ground} . ''
+       [mrs crawler]  Not a word to show your suspicions -- <not> a word , or my plans crumble to the ground . ''
+
+    23263
+       [gold]         <Not> -- do n't tell me that it is our friend Sir Henry ! ''
+       [c&j ranker]   <Not> -- do n't tell me that it is our friend Sir Henry ! ''
+       [mrs crawler]  <Not> -- do n't tell me that it is our friend Sir Henry ! ''
+
+    23282
+       [gold]         `` <No> , '' said Holmes ; `` did you ? ''
+       [c&j ranker]   `` <No> , '' said Holmes ; `` did you ? ''
+       [mrs crawler]  `` <No> , '' said Holmes ; `` did you ? ''
+
+    23283
+       [gold]         `` <No> . ''
+       [c&j ranker]   `` <No> . ''
+       [mrs crawler]  `` <No> . ''
+
+    24017
+       [gold]         If he were acting through a human agent we could get some evidence , but {if we were to drag this great dog to the light of day it would} <not> {help us in putting a rope round the neck of its master} . ''
+       [c&j ranker]   If he were acting through a human agent we could get some evidence , but if we were to drag this great dog to the light of day {it would} <not> {help us in putting a rope round the neck of its master} . ''
+       [mrs crawler]  If he were acting through a human agent we could get some evidence , but if we were to drag this great dog to the light of day it would <not> help us in putting a rope round the neck of its master . ''
+
+    24022
+       [gold]         `` Found dead <without> {a mark upon him} .
+       [c&j ranker]   `` Found dead <without> {a mark} upon him .
+       [mrs crawler]  `` Found dead <without> a mark upon him .
+
+    24033
+       [gold]         {There is} a complete <absence> of {motive} .
+       [c&j ranker]   {There is a complete} <absence> {of motive} .
+       [mrs crawler]  There is a complete <absence> of motive .
+
+    24034
+       [gold]         <No> , my dear fellow ; we must reconcile ourselves to the fact that we have no case at present , and that it is worth our while to run any risk in order to establish one . ''
+       [c&j ranker]   <No> , my dear fellow ; we must reconcile ourselves to the fact that we have no case at present , and that it is worth our while to run any risk in order to establish one . ''
+       [mrs crawler]  <No> , my dear fellow ; we must reconcile ourselves to the fact that we have no case at present , and that it is worth our while to run any risk in order to establish one . ''
+
+    24059
+       [gold]         If {I had} <n't> {sworn not to go about alone} I might have had a more lively evening , for I had a message from Stapleton asking me over there . ''
+       [c&j ranker]   {If I had} <n't> {sworn not to go about alone I might have had a more lively evening} , for I had a message from Stapleton asking me over there . ''
+       [mrs crawler]  If {I had} <n't> {sworn not} to {go about alone} I might have had a more lively evening , for I had a message from Stapleton asking me over there . ''
+
+    24059
+       [gold]         If I had n't sworn <not> {to go about alone} I might have had a more lively evening , for I had a message from Stapleton asking me over there . ''
+       [c&j ranker]   If I had n't sworn <not> {to go about alone I might have had a more lively evening} , for I had a message from Stapleton asking me over there . ''
+       [mrs crawler]  If {I} had n't sworn <not> to {go about alone} I might have had a more lively evening , for I had a message from Stapleton asking me over there . ''
+
+    24061
+       [gold]         `` By the way , {I do} <n't> suppose {you appreciate that we have been mourning over you as having broken your neck} ? ''
+       [c&j ranker]   `` {By the way , I do} <n't> {suppose you appreciate that we have been mourning over you as having broken your neck} ? ''
+       [mrs crawler]  `` {By the way , I do} <n't> {suppose you appreciate that we have been mourning over you as having broken your neck} ? ''
+
+    24139
+       [gold]         We have him , Watson , we have him , and I dare swear that before tomorrow night he will be fluttering in our net as {help}<less> as one of his own butterflies .
+       [c&j ranker]   We have him , Watson , we have him , and I dare swear that {before tomorrow night he will be fluttering in our net as help}<less> {as one of his own butterflies} .
+       [mrs crawler]  We have him , Watson , we have him , and I dare swear that before tomorrow night he will be fluttering in our net as help<less> as one of his own butterflies .
+
+    24198
+       [gold]         {It had} <not> {crossed my mind however , that he would wish me to go with him} , nor could I understand how we could both be absent at a moment which he himself declared to be critical .
+       [c&j ranker]   {It had} <not> {crossed my mind however} , that he would wish me to go with him , nor could I understand how we could both be absent at a moment which he himself declared to be critical .
+       [mrs crawler]  {It had} <not> {crossed my mind however , that he would wish me to go with him , nor could I understand how we could both be absent at a moment which he himself declared to be critical} .
+
+    24214
+       [gold]         Now , Watson , I think that {we can} <not> {employ our time better than by calling upon your acquaintance , Mrs}. {Laura Lyons} . ''
+       [c&j ranker]   Now , Watson , I think that {we can} <not> {employ our time better than by calling upon your acquaintance} , Mrs. Laura Lyons . ''
+       [mrs crawler]  Now , Watson , I think that {we can} <not> {employ our time better than by calling upon your acquaintance , Mrs. Laura Lyons} . ''
+
+    24247
+       [gold]         It is indorsed ` Mr. and Mrs. Vandeleur , ' but {you will have} <no> {difficulty in recognizing him , and her also , if you know her by sight} .
+       [c&j ranker]   It is indorsed ` Mr. and Mrs. Vandeleur , ' but you will have <no> {difficulty} in recognizing him , and her also , if you know her by sight .
+       [mrs crawler]  It is indorsed ` Mr. and Mrs. Vandeleur , ' but you will have <no> difficulty in recognizing him , and her also , if you know her by sight .
+
+    24260
+       [gold]         One thing I swear to you , and that is that {when I wrote the letter I} <never> {dreamed of any harm to the old gentleman , who had been my kindest friend} . ''
+       [c&j ranker]   One thing I swear to you , and that is that when I wrote the letter {I} <never> {dreamed of any harm to the old gentleman} , who had been my kindest friend . ''
+       [mrs crawler]  One thing I swear to you , and that is that when I wrote the letter {I} <never> {dreamed of any harm to the old gentleman} , who {had been my kindest friend} . ''
+
+    24271
+       [gold]         `` <No> . ''
+       [c&j ranker]   `` <No> . ''
+       [mrs crawler]  `` <No> . ''
+
+    24272
+       [gold]         `` And he made you swear to {say} <nothing> {about your appointment with Sir Charles} ? ''
+       [c&j ranker]   `` And {he made you swear to say} <nothing> {about your appointment with Sir Charles} ? ''
+       [mrs crawler]  `` And he made {you} swear to {say} <nothing> {about your appointment with Sir Charles} ? ''
+
+    25003
+       [gold]         Partly also from his professional caution , which urged him <never> {to take any chances} .
+       [c&j ranker]   Partly also from his professional caution , {which urged him} <never> {to take any chances} .
+       [mrs crawler]  Partly also from {his professional caution} , which {urged him} <never> {to take any chances} .
+
+    25005
+       [gold]         {I had} often {suffered} under it , but <never> {more so than during that long drive in the darkness} .
+       [c&j ranker]   {I had often suffered under it , but} <never> {more so than during that long drive in the darkness} .
+       [mrs crawler]  {I} had often suffered under it , but <never> {more so than during that long drive in the darkness} .
+
+    25024
+       [gold]         I must request you to walk on tiptoe and <not> {to talk above a whisper} . ''
+       [c&j ranker]   {I must request you to walk on} tiptoe and <not> {to talk above a whisper} . ''
+       [mrs crawler]  I must request {you} to walk on tiptoe and <not> to {talk above a whisper} . ''
+
+    25039
+       [gold]         Creep forward quietly and see what they are doing -- but for heaven 's sake {do} <n't> {let them know that they are watched} ! ''
+       [c&j ranker]   {Creep forward quietly and see what they are doing -- but for heaven 's sake do} <n't> {let them know that they are watched} ! ''
+       [mrs crawler]  Creep forward quietly and see what they are doing -- but {for heaven 's sake do} <n't> {let them know that they are watched} ! ''
+
+    25055
+       [gold]         `` <No> . ''
+       [c&j ranker]   `` <No> . ''
+       [mrs crawler]  `` <No> . ''
+
+    25106
+       [gold]         A hound {it was} , an enormous coal-black hound , but <not> {such a hound as mortal eyes have ever seen} .
+       [c&j ranker]   A hound it was , an enormous coal-black hound , but <not> {such a hound as mortal eyes have ever seen} .
+       [mrs crawler]  A hound it was , an enormous coal-black hound , but <not> such a hound as mortal eyes have ever seen .
+
+    25113
+       [gold]         Far away on the path we saw Sir Henry looking back , his face white in the moonlight , his hands raised in horror , {glaring help}<less>ly at {the frightful thing which was hunting him down} .
+       [c&j ranker]   Far away on the path we saw Sir Henry looking back , his face white in the moonlight , his hands raised in horror , {glaring help}<less>ly {at the frightful thing which was hunting him down} .
+       [mrs crawler]  Far away on the path we saw Sir Henry looking back , his face white in the moonlight , his hands raised in horror , glaring help<less>ly at the frightful thing which was hunting him down .
+
+    25141
+       [gold]         {I was prepared} for a hound , but <not> {for such a creature as this} .
+       [c&j ranker]   {I was prepared for a hound} , but <not> {for such a creature as this} .
+       [mrs crawler]  I was prepared for a hound , but <not> for such a creature as this .
+
+    25162
+       [gold]         <No> , no , he 's gone by this time !
+       [c&j ranker]   <No> , no , he 's gone by this time !
+       [mrs crawler]  <No> , no , he 's gone by this time !
+
+    25162
+       [gold]         No , <no> , he 's gone by this time !
+       [c&j ranker]   No , <no> , he 's gone by this time !
+       [mrs crawler]  No , <no> , he 's gone by this time !
+
+    25165
+       [gold]         There was no light save in the dining-room , but Holmes caught up the lamp and left no corner of the house <un>{explored} .
+       [c&j ranker]   There was no light save in the dining-room , but Holmes caught up the lamp and left no corner of {the house} <un>{explored} .
+       [mrs crawler]  There was no light save in the dining-room , but Holmes caught up the lamp and left {no corner of the house} <un>{explored} .
+
+    25175
+       [gold]         Instead we were faced by {an object} so strange and so <un>{expected} that we stood for a moment staring at it in amazement .
+       [c&j ranker]   Instead we were faced by {an object} so strange and {so} <un>{expected} that we stood for a moment staring at it in amazement .
+       [mrs crawler]  Instead {we} were faced by an object so strange and {so} <un>{expected that we stood for a moment staring at it in amazement} .
+
+    25190
+       [gold]         `` {He can} <not> {escape us} , madam . ''
+       [c&j ranker]   `` {He can} <not> {escape us , madam} . ''
+       [mrs crawler]  `` He can <not> escape us , madam . ''
+
+    25191
+       [gold]         `` <No> , no , I did not mean my husband .
+       [c&j ranker]   `` <No> , no , I did not mean my husband .
+       [mrs crawler]  `` <No> , no , I did not mean my husband .
+
+    25191
+       [gold]         `` No , <no> , I did not mean my husband .
+       [c&j ranker]   `` No , <no> , I did not mean my husband .
+       [mrs crawler]  `` No , <no> , I did not mean my husband .
+
+    25203
+       [gold]         `` But this is nothing -- <nothing> !
+       [c&j ranker]   `` But this is nothing -- <nothing> !
+       [mrs crawler]  `` But this is nothing -- <nothing> !
+
+    25207
+       [gold]         `` {You bear him} <no> {good will} , madam , '' said Holmes .
+       [c&j ranker]   `` {You bear him} <no> {good will , madam} , '' said Holmes .
+       [mrs crawler]  `` You bear him <no> good will , madam , '' said Holmes .
+
+    25220
+       [gold]         `` {He may find his way} in , but <never> {out} , '' she cried .
+       [c&j ranker]   `` {He may find his way in} , but <never> {out} , '' she cried .
+       [mrs crawler]  `` He may find his way in , but <never> {out , '' she cried} .
+
+    25239
+       [gold]         Holmes sank to his waist as he stepped from the path to seize it , and {had we} <not> {been there to drag him out} he could never have set his foot upon firm land again .
+       [c&j ranker]   Holmes sank to his waist as he stepped from the path to seize it , and {had we} <not> {been there to drag him out he could never have set his foot upon firm land again} .
+       [mrs crawler]  Holmes sank to his waist as he stepped from the path to seize it , and had {we} <not> {been there} to drag him out he could never have set his foot upon firm land again .
+
+    25250
+       [gold]         But {more than that we were} <never> {destined to know} , though there was much which we might surmise .
+       [c&j ranker]   But more {than that we were} <never> {destined to know} , though there was much which we might surmise .
+       [mrs crawler]  But more than that {we were} <never> {destined to know} , though there was much which we might surmise .
+
+    25253
+       [gold]         {If the earth told a true story , then Stapleton} <never> {reached that island of refuge towards which he struggled through the fog upon that last night} .
+       [c&j ranker]   If the earth told a true story , then {Stapleton} <never> {reached that island of refuge towards which he struggled through the fog upon that last night} .
+       [mrs crawler]  If the earth told a true story , then {Stapleton} <never> {reached that island of refuge towards which he struggled through the fog upon that last night} .
+
+    25264
+       [gold]         He could hide his hound , but he could not hush its voice , and hence came those cries {which even in daylight were} <not> {pleasant to hear} .
+       [c&j ranker]   He could hide his hound , but he could not hush its voice , and hence came those cries which even {in daylight were} <not> {pleasant to hear} .
+       [mrs crawler]  He could hide his hound , but he could not hush its voice , and hence came those cries which even in daylight were <not> pleasant to hear .
+
 # MRS Crawler correct and C&J Ranker incorrect
 
     12097
