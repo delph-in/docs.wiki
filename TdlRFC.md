@@ -5,12 +5,13 @@ Formalism
 
 ### Case Sensitive
 
--   Things inside quotes (NB: strings passed from tfs world into MRS
-    will be treated as case insensitive in MRS processing)
+-   Things inside quotes (NB: strings passed from TFS world into MRS can
+    be treated as case insensitive in MRS processing (i.e. as predicate
+    symbols, but not CARGs)
 
 ### Case Insensitive
 
--   Everything in tdl not inside of quotes.
+-   Everything in TDL not inside of quotes.
 -   Lexicon look-up.
     -   Proper names?
     -   Acronyms?
