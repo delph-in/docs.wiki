@@ -168,6 +168,26 @@ operator subsumes the use of ! but additionally conditions on a specific
 variable type, so as to avoid inserting TENSE values into referential
 indices, say.
 
+## Merging VPM paths
+
+Some grammars may wish to merge information from multiple feature
+structure paths into a single multi-valued property in the VPM space:
+
+    E.ASPECT.SOON : TENSE
+       + <> fut
+
+    E.ASPECT.EVER : TENSE
+       + <> nonpresent
+
+    E.ASPECT.ALREADY : TENSE
+       + <> past
+
+In such a case, *agree* will continue evaluating sections in the order
+they appear in the file, possibly replacing variable property values
+that were previously set. In other words, the final result reflects the
+*last* successful application. This behavior can be changed; paramount
+would be consistency with other VPM processing engines.
+
 # Activating the VPM Machinery in the LKB and PET
 
 A grammar can include any number of VPMs; the function mt:read-vpm() can
