@@ -19,7 +19,7 @@ This project is an attempt at working towards an ‘encyclopedia’ of
 semantic analyses developed in the ERG. For more information see the
 [ErgSemantics](ErgSemantics) page.
 
-## Phenomena Corpus
+## Phenomenon Corpus
 
 This project is aiming to create a corpus annotated with linguistic
 phenomena independently of existing grammars for the purposes of
@@ -37,7 +37,7 @@ Engineering
 A dedicated page will be coming soon. Contact [NedLetcher](NedLetcher)
 for more information.
 
-## Phenomena Catalogue
+## Phenomenon Catalogue
 
 The idea behind this project was for grammar writers to choose 100
 phenomena covered by their grammar and provide illustrative examples in
