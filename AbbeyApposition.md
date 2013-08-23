@@ -242,3 +242,13 @@ anaphora?
 =&gt; Pinned it down to just one cat, back through the coref link.
 
 <img src="http://faculty.washington.edu/ebender/photos/everydog.jpg" title="http://faculty.washington.edu/ebender/photos/everydog.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/photos/everydog.jpg" />
+
+Later, at the Woods Cafe:
+
+    My brother, no great seaman, went out on the sailboat anyway.
+    My brother, who is no great seaman, went out on the sailboat anyway.
+
+=&gt; Intuition that appositives with *no* are really negated
+predictaives fits in with NRR paraphrase idea
+
+**Proposal: Parentheticals also do the GTOP thing.**
