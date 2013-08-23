@@ -1,7 +1,10 @@
 # Discussion of Apposition, Non-Restrictive Relatives, etc
 
-Location: the Abbey in Bellingham, WA Date: August 21, 2013 Present:
-Dan, Woodley, Emily
+Location: the Abbey in Bellingham, WA
+
+Date: August 21, 2013
+
+Present: Dan, Woodley, Emily
 
 ## Conclusions
 
@@ -43,6 +46,8 @@ GTOP of the main sentence, such that there is one structure with as many
 substructures as needed. This proposal is tentative not least because we
 felt it would probably require modifications to scoping machinery and
 the interpretation of MRS.
+
+<img src="http://faculty.washington.edu/ebender/photos/camper.jpg" title="http://faculty.washington.edu/ebender/photos/camper.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/photos/camper.jpg" />
 
 ## Notes
 
@@ -235,3 +240,5 @@ anaphora?
     Every dog chased some cat, the long tailed persian.
 
 =&gt; Pinned it down to just one cat, back through the coref link.
+
+<img src="http://faculty.washington.edu/ebender/photos/everydog.jpg" title="http://faculty.washington.edu/ebender/photos/everydog.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/photos/everydog.jpg" />
