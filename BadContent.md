@@ -749,6 +749,7 @@
     clophillac.org.uk
     closed-network.com
     club69.net
+    colonc\.pl
     cmeontv.de
     cmmdc.com.cn
     cn80051.1816.net
