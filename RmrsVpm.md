@@ -168,10 +168,19 @@ operator subsumes the use of ! but additionally conditions on a specific
 variable type, so as to avoid inserting TENSE values into referential
 indices, say.
 
-## Merging VPM paths
+## Corner Cases
+
+In certain situations, it may (or may not) be desirable to have multiple
+sets of rules that overlap in variable properties on one or both of the
+sides of the mapping (this situation was not foreseen in the original
+VMP design). It would seem that this situation could be avoided (at
+least for the example given by the *agree* developers below) by merging
+overlapping rule sets into a single rule set, operating on multiple
+variable properties (possibly on both sides) in parallel, and using
+wildcards as appropriate.
 
 Some grammars may wish to merge information from multiple feature
-structure paths into a single multi-valued property in the VPM space:
+structure paths into a single multi-valued property in the MRS space:
 
     E.ASPECT.SOON : TENSE
        + <> fut
@@ -272,11 +281,7 @@ their ARG0, say.
 
 Because of this interaction between the trigger rules (as a type of
 transfer rules) and the VPM, they must be loaded in the correct order in
-the script file: VPM first, then trigger rules.
-
-# Cross References
-
-There is a discussion of how to delete an attribute for only some
-predicates at [NoJa](NoJa).
+the script file: the :semi VPM must already be available when trigger
+rules are loaded.
 
 # ToDo
