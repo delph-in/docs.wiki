@@ -127,18 +127,15 @@ the sense index and a sense\_key the corresponding synset (via the
 synset\_offset) and [WordNet](/WordNet) sense number can easily be
 obtained.
 
-Not particularly beatutiful code to go from lemma, sense\_key, sense\_no
-to synset using nltk
+Code to go from lemma, sense\_key, sense\_no to synset using nltk
 
     import nltk
     from nltk.corpus import wordnet as ewn
 
-    def sc2ss(lemma,sensekey,senseno):
+    def sc2ss(sensekey):
         '''Look up a synset given the infomation from SemCor'''
         ### Assuming it is the same WN version (e.g. 3.0)
-        p = ['', 'n', 'v', 'a', 'r', 's']  ## pos mapping
-        return ewn.synset('%s.%s.%02d' % \
-                          (lemma, p[int(sensekey[0])], int(senseno)))
+          return ewn.lemma_from_key(sensekey).synset
      
-    ss = sc2ss('live', '2:42:06::', '2')
+    ss = sc2ss('live%2:42:06::')
     print ss, ss.definition, ss.lexname, '(%08d-%s)' % (ss.offset, ss.pos) 
