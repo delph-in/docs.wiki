@@ -173,14 +173,14 @@ indices, say.
 In certain situations, it may (or may not) be desirable to have multiple
 sets of rules that overlap in variable properties on one or both of the
 sides of the mapping (this situation was not foreseen in the original
-VMP design). It would seem that this situation could be avoided (at
-least for the example given by the *agree* developers below) by merging
-overlapping rule sets into a single rule set, operating on multiple
-variable properties (possibly on both sides) in parallel, and using
-wildcards as appropriate.
+VPM design). Such an approach might be used to merge information from
+multiple feature structure paths into a single multi-valued property in
+the MRS space.
 
-Some grammars may wish to merge information from multiple feature
-structure paths into a single multi-valued property in the MRS space:
+Alternatively, this design could be avoided (at least for the example
+given below) by merging overlapping rule sets into a single rule set,
+operating on multiple variable properties (possibly on both sides) in
+parallel, and using wildcards as appropriate.
 
     E.ASPECT.SOON : TENSE
        + <> fut
