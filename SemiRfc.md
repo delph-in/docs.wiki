@@ -12,3 +12,8 @@ have:
 And we'd like something like:
 
     def_q_rel (def_udef_a_q_rel) : ARG0 x, BODY h, RSTR h.
+
+There is also talk of linking preds that differ by sense (e.g. number of
+arguments, like "he ate" vs "he ate a banana"), or mass/count
+distinctions ("every paper" vs "all the paper"). This is not trying to
+recreate something like [WordNet](/WordNet).
