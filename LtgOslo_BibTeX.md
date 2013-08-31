@@ -93,9 +93,11 @@ of structuring a list of authors, for example:
 
       author = {Rosén, Victoria and De~Smedt, Koenraad and Meurer, Paul},
 
-We also recommend specifying names in the format "Family\_Name,
-Given\_Name" so that the family name is explicit, in anticipation of
-bibtex someday handling Asian-style names.
+We also recommend specifying names in the format ‘Flickinger, Dan’, i.e.
+letting the given name(s) follow the family name, separated by a comma.
+This way the part that is the family name is explicit, which means we
+encode more information (partly in anticipation of BibTeX someday
+handling Asian-style names).
 
 In terms of capitalization of (book) titles, again there will be
 different demands for different channels, and control should largely be
@@ -111,6 +113,13 @@ protect capital letters or acronyms that must never be spelled in lower
 case. For example:
 
       title = {Stochastic {HPSG} Parse Selection using the {R}edwoods Corpus}
+
+In accordance with the BibTeX manual (and the APA recommendations; see
+below) the address field for conference and workshop proceedings should
+record the location of the conference (not the business address of the
+publisher). In fact (contrary to many entries in the ACL Anthology)
+@inproceedings entries need not include the publisher field for
+‘pseudo-’publishers like the ACL, ELRA, EAMT, et al.
 
 # Recommended BibTeX Styles
 
