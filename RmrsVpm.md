@@ -170,17 +170,21 @@ indices, say.
 
 ## Corner Cases
 
-In certain situations, it may (or may not) be desirable to have multiple
-sets of rules that overlap in variable properties on one or both of the
-sides of the mapping (this situation was not foreseen in the original
-VPM design). Such an approach might be used to merge information from
-multiple feature structure paths into a single multi-valued property in
-the MRS space.
+VPM allows information from multiple feature structure paths to be
+merged into a single multi-valued property in the MRS space:
 
-Alternatively, this design could be avoided (at least for the example
-given below) by merging overlapping rule sets into a single rule set,
-operating on multiple variable properties (possibly on both sides) in
-parallel, and using wildcards as appropriate.
+    E.ASPECT.SOON E.ASPECT.EVER E.ASPECT.ALREADY  :  TENSE
+           bool          bool           +        <>   past
+           bool          +              bool     <>   nonpresent
+           +             bool           bool     <>   fut
+
+Although a technique which uses multiple VPM sections (as shown below)
+might seem to achieve a similar goal, the latter is discouraged as
+outside the original VPM design and possibly subject to inconsistent
+interpretation (as regards the final effective value in the case of
+duplicate target properties) by the various VPM processing engines.
+
+    ;;; this is an anti-example -- do not use
 
     E.ASPECT.SOON : TENSE
        + <> fut
@@ -190,12 +194,6 @@ parallel, and using wildcards as appropriate.
 
     E.ASPECT.ALREADY : TENSE
        + <> past
-
-In such a case, *agree* will continue evaluating sections in the order
-they appear in the file, possibly replacing variable property values
-that were previously set. In other words, the final result reflects the
-*last* successful application. This behavior can be changed; paramount
-would be consistency with other VPM processing engines.
 
 # Activating the VPM Machinery in the LKB and PET
 
