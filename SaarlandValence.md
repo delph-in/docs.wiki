@@ -30,13 +30,13 @@ have the same design:
 The file ‘SAS types No’ is an inventory of syntactic argument
 structures, in a format fairly easy to read, and similar to what some of
 the existing mono-lingual valence banks use. It was first made for use
-in [TypeCraft](/TypeCraft), by Dorothee and Lars, and slightly extended
+in [TypeCraft](/TypeCraft), by Dorothee and me, and slightly extended
 for the use in the valence demo.
 
 The file ‘funct types No’ supplements the SAS types file with
 traditional style labels like ‘intransitive’, ‘intransitiveWithOblique’,
-etc., being less detailed in information, but perhaps accessible to
-other people, and applicable across various styles of SAS-files, see
+etc., being less detailed in information, but perhaps better accessible
+to many people, and applicable across various styles of SAS-files, see
 below. ‘sit types No’ is a rudimentary assortment of situation type
 labels, a few of them listing ‘-arity’, others trying to give
 classifications in terms of ‘content’. The latter reflect labels
@@ -94,22 +94,23 @@ a grammar; it just is the enterprise considered presently. (Indeed, if
 filled in via some other route, a grammar might be partially
 constructible from the information there.) Among potentially interesting
 alternative provenance routes is the database of the ‘Leipzig Valency
-Class project’ (acronym ‘ValPaL’), which will be accessible to free
-download from coming October on; interoperability between the system has
-not been explored yet. Toolbox projects are another type of ‘sources’,
-also when not sifted via a grammar (as it is in the present case –
-Bender et al 2012 describe another Toolbox-LKB conversion that perhaps
-could be tried in the present setting of ‘being sifted through a
+Classes project’ (acronym ‘ValPaL’), which will be accessible to free
+download from coming October on; interoperability between the systems
+has not been explored yet. Toolbox projects are another type of
+‘sources’, also when not sifted via a grammar (as it is in the present
+case – Bender et al 2012 describe another Toolbox-LKB conversion that
+perhaps could be tried in the present setting of ‘being sifted through a
 grammar’).
 
 An additional thing that can be done, once valence codes of different
 grammars are mapped onto a common code:
 
--   Develop parallel testsuites, indexed according to the common code.
+-   Developing parallel testsuites, indexed according to the common
+    code.
 
 Something that perhaps could be done:
 
--   Use the valence-bank in MT, for instance via a strategy of first
+-   Using the valence-bank in MT, for instance via a strategy of first
     identifying possible meaning
 
 equivalents (via aligned [WordNet](/WordNet), for instance), then search
