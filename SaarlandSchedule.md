@@ -110,7 +110,7 @@ Contact Emily and Francis with suggestions for changes.
 |                                  Full forest treebanking (Woodley)                                   |                                                           [Vague, high-level, general formalism discussion](SaarlandFormalism) (Yi)                                                            |
 |                                       15:00-15:30 Coffee break                                       |                                                                                                                                                                                                |
 |                                      15:30-17:00 SIG Session 8                                       |                                                                                                                                                                                                |
-|                          Creation and coordination of valency frames (Lars)                          |                                                                         [Scope of negation SIG](SaarlandNegScope) (oe)                                                                         |
+|                [Creation and coordination of valency frames](SaarlandValence) (Lars)                 |                                                                         [Scope of negation SIG](SaarlandNegScope) (oe)                                                                         |
 
 ### SIGs
 
