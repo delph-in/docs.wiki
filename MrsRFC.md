@@ -82,6 +82,15 @@ Lisp symbols, often naming types in some hierarchy); this distinction is
 not meaningful either and arguably should be suppressed in MRS in- and
 output.
 
+**What are constant arguments?**
+
+The DTD for the XML format has &lt;var&gt; and &lt;constant&gt;
+elements, but how does one know when an argument value in Simple MRS (or
+Indexed MRS, etc.) is a constant versus a variable/handle/hole? Are
+constants always quoted? Do starred strings (e.g. \*top\*) count as
+constants? What does the Lisp symbol \*value-feats\* (mrs-value-feats in
+PET) have to do with constant arguments?
+
 **Variable properties on HCONS variables**
 
 The DTD seemingly allows variable properties on any var or label, which
