@@ -7,7 +7,7 @@ can be efficiently done with PET.
 
 There is an **[Online
 Demo](http://uakari.ling.washington.edu:8103/logon)** hosted at the
-University of Washington.
+University of Washington (which is currently down).
 
 The first application of the Japanese HPSG was the Verbmobil system, a
 spoken language machine translation project, where the Japanese HPSG was
