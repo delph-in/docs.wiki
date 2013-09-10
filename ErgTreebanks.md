@@ -30,11 +30,11 @@ spreadsheet](http://svn.delph-in.net/erg/tags/1212/etc/redwoods.xls).
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who jointly with [DanFlickinger](DanFlickinger) (the principal grammar
-engineer and benevolent ERG czar) maintains the ERG release and treebank
-maintenance cycle. Please do not make substantial changes to this page
-unless you are reasonably sure of the technical correctness of your
-revisions and expect your changes to be compatible with the goals of the
-ERG developers and of this page.
+engineer and benevolent ERG царь for life) maintains the ERG release and
+treebank maintenance cycle. Please do not make substantial changes to
+this page unless you are reasonably sure of the technical correctness of
+your revisions and expect your changes to be compatible with the goals
+of the ERG developers and of this page.
 
 # Obtaining the Treebanks and Supporting Software
 
