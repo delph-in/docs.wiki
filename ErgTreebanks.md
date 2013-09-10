@@ -90,8 +90,12 @@ execute the following:
 
       ./bin/dtm --grammar ./lingo/erg --data /tmp/cb --tok ptb --dtm /tmp
 
-The result should be a new tab-separated file in /tmp/, containing both
-syntactic and semantic bi-lexical dependencies in CoNLL-08 format.
+The result should be a new tab-separated file in /tmp/ (called
+cb.ptb.dtm, for our running example), containing both syntactic and
+semantic bi-lexical dependencies in CoNLL-08 format. While the ERG makes
+its own (linguistically motivated) internal tokenization assumptions,
+this final step also can convert to the venerable PTB-style tokenization
+conventions (see [ErgTokenization](ErgTokenization) for background).
 [Ivanova et al. (2012)](http://aclweb.org/anthology/W/W12/W12-3602.pdf)
 provides more background to this final conversion.
 
