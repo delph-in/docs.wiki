@@ -17,7 +17,12 @@ parse disambiguation ([Fujita, et al.,
 semantic parser evaluation ([Dridan & Oepen,
 2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); or further
 reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
-2012](http://faculty.washington.edu/fxia/LAWVI/proceedings/cdrom/pdf/LAWVI02.pdf)).
+2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)). Outside of
+DELPH-IN, applications of EDS (or its reduction into bi-lexical
+dependencies) like the experiments of [Jones, et al.
+(2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf) suggest a
+growing community interest in parsing into graph-shaped target
+representations.
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
