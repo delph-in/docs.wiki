@@ -14,7 +14,7 @@ Coordinated with the 1212 version of the ERG (released in mid-2013),
 there are two large collections of gold-standard ERG analyses: the
 Eighth Growth of the [Redwoods
 Treebank](http://www.delph-in.net/redwoods), and [DeepBank](DeepBank)
-1.0—the first release of the new HPSG annotation of (most of) the
+1.0—the first release of the new ERG annotation of (most of) the
 venerable WSJ text originally annotated in the Penn Treebank.
 
 Redwoods comprises some 400,000 tokens of annotated text from various
@@ -24,17 +24,17 @@ Redwoods web page for details). The 1.0 release of [DeepBank](DeepBank)
 encompasses WSJ Sections 00–21, for about 750,000 tokens of annotated
 text. An exact summary of the various sections in Redwoods and
 [DeepBank](DeepBank), recommendations for splitting out development and
-testing sections, and sentence and token counts is available in the form
-of an [on-line
+testing sections, and sentence and token counts are available in the
+form of an [on-line
 spreadsheet](http://svn.delph-in.net/erg/tags/1212/etc/redwoods.xls).
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who jointly with [DanFlickinger](DanFlickinger) (the principal grammar
-engineer and benevolent ERG царь for life) maintains the ERG release and
-treebank maintenance cycle. Please do not make substantial changes to
-this page unless you are reasonably sure of the technical correctness of
-your revisions and expect your changes to be compatible with the goals
-of the ERG developers and of this page.
+engineer and benevolent ERG царь for life) administers the ERG release
+and treebank maintenance cycle. Please do not make substantial changes
+to this page unless you are reasonably sure of the technical correctness
+of your revisions and expect your changes to be compatible with the
+goals of the ERG developers and of this page.
 
 # Obtaining the Treebanks and Supporting Software
 
@@ -42,13 +42,13 @@ Both the Redwoods and [DeepBank](DeepBank) annotations are natively
 recorded and distributed as what is called [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) profiles, essentially database
 snapshots that record exactly how the ERG parser arrived at the intended
-analysis and the annotator decisions (on discriminants) that led to its
-identification. These profiles can be exported and converted into a
-variety of formats using the DELPH-IN toolchain. These tools are easy to
-install and run on any reasonably recent Linux installation (32- or
-64-bit, on x86 architectures; 32-bit compatibility libraries need to be
-installed in a 64-bit environment), provided one has available some six
-gigabytes of disk space.
+analysis and the annotator decisions that led to its identification.
+These profiles can be exported and converted into a variety of formats
+using the DELPH-IN toolchain. These tools are easy to install and run on
+any reasonably recent Linux installation (on 32- or 64-bit x86
+architectures, where 32-bit compatibility libraries need to be installed
+in a 64-bit environment), provided one has available some six gigabytes
+of disk space.
 
 Technical details are available on the [LogonTop](LogonTop) and
 [LogonInstallation](LogonInstallation) pages, but it should just work to
@@ -64,24 +64,24 @@ might take between a few minutes and a couple of hours.
 
 # Export and Conversion of ERG Treebanks
 
-The LOGON tree includes a copy of the ERG, which in turn brings it the
-Redwoods [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles. The
-following command will invoke the DELPH-IN toolchain to export (into a
-textual format, aiming to balance human and machine readability) a range
-of derived representations for a given profile:
+The LOGON tree includes a copy of the ERG, which in turn brings with it
+the Redwoods [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles.
+The following command will invoke the DELPH-IN toolchain to export (into
+a textual format, aiming to balance human and machine readability) a
+range of derived representations for a given profile:
 
       cd logon
       ./redwoods --binary --erg --binary --target /tmp \
         --export input,derivation,tree,mrs,eds cb
 
 For a brief discussion of what the individual export formats are, please
-look towards the bottom of the [ErgProcessing](ErgProcessing) page, and
+look towards the bottom of the [ErgProcessing](ErgProcessing) page and
 links from there. The procedure above should create a new directory
 /tmp/cb/ (for the advocacy essay *The Cathedral and the Bazaar*, in this
 case, which is commonly used as out-of-domain test data with the ERG);
-this export directory contains a collection of compressed files, each
-providing the various syntactic and semantic views requested during the
-export on one sentence at a time.
+this export directory will contain a collection of compressed files,
+each providing the various syntactic and semantic views requested during
+the export of one sentence at a time.
 
 To further reduce a collection of exported ERG analyses into bi-lexical
 syntacto-semantic dependencies, a second step of conversion (and loss of
@@ -103,8 +103,10 @@ provides more background to this final conversion.
 
 Once [DeepBank](DeepBank) 1.0 is publicly released (which is imminent in
 September 2013), the same formats and procedures documented above will
-be applicable to the ERG WSJ annotations too. Please watch this page for
-updates.
+be applicable to the ERG WSJ annotations too. Furthermore,
+[DeepBank](DeepBank) will make available pre-packaged exports and
+conversion into bi-lexical syntactic and semantic dependencies. Please
+watch this page for updates.
 
 # Known Bugs and Caveats
 
