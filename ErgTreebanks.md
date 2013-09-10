@@ -68,7 +68,7 @@ The LOGON tree includes a copy of the ERG, which in turn brings it the
 Redwoods [\[incr tsdb()\]](http://www.delph-in.net/itsdb) profiles. The
 following command will invoke the DELPH-IN toolchain to export (into a
 textual format, aiming to balance human and machine readability) a range
-of derived representations:
+of derived representations for a given profile:
 
       cd logon
       ./redwoods --binary --erg --binary --target /tmp \
