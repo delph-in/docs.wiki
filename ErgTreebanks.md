@@ -11,11 +11,11 @@ what annotators judge are minimal contrasts between analyses, e.g.
 lexical choices, syntactic constructions, or attachment sites.
 
 Coordinated with the 1212 version of the ERG (released in mid-2013),
-there are two large collections of gold-standard ERG analyses: the Eigth
-Growth of the [Redwoods Treebank](http://www.delph-in.net/redwoods), and
-[DeepBank](DeepBank) 1.0—the first release of the new HPSG annotation of
-(most of) the venerable WSJ text originally annotated in the Penn
-Treebank.
+there are two large collections of gold-standard ERG analyses: the
+Eighth Growth of the [Redwoods
+Treebank](http://www.delph-in.net/redwoods), and [DeepBank](DeepBank)
+1.0—the first release of the new HPSG annotation of (most of) the
+venerable WSJ text originally annotated in the Penn Treebank.
 
 Redwoods comprises some 400,000 tokens of annotated text from various
 domains and genres (including transcribed dialogues, ecommerce email,
