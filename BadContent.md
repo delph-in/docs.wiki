@@ -1029,6 +1029,7 @@
     e-play-bingo.com
     epsystem.net
     erbium12.com
+    ero-stories\.net
     erosway.com
     erotic4free.net
     eroticalservers.net
@@ -1664,6 +1665,7 @@
     kangdachemical.online.sh.cn
     kangxin.com
     kantorg.h10.ru
+    karat-escort\.de
     karibubaskets.com
     karma.za.pl
     karmicdebtconsolidation.com
