@@ -22,3 +22,11 @@ into a guide.
 
         -   \|A1 [N2 N3\] \[A4 \[\[N5 N6\]
             N7](/N2%20N3%5D%20%5BA4%20%5B%5BN5%20N6%5D%20N7)\|
+
+## Notes from Dan
+
+-   \[[ErgTreebankingRules](ErgTreebankingRules)\|notes on rule
+    distinctions\]
+
+-   \[[ErgTreebankingGuidelines](ErgTreebankingGuidelines)\|general
+    guidelines\]
