@@ -25,8 +25,6 @@ into a guide.
 
 ## Notes from Dan
 
--   \[[ErgTreebankingRules](ErgTreebankingRules)\|notes on rule
-    distinctions\]
+-   [notes on rule distinctions](ErgTreebankingRules)
 
--   \[[ErgTreebankingGuidelines](ErgTreebankingGuidelines)\|general
-    guidelines\]
+-   [general guidelines](ErgTreebankingGuidelines)
