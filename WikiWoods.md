@@ -14,12 +14,12 @@ download from this site, in two different formats (see below).
 
 # Corpus Organization
 
-The WikiWoods corpus is extracted from a [Wikipedia
+The WikiWoods Corpus is extracted from a [Wikipedia
 snapshot](http://www.delph-in.net/wescience/enwiki-20080727-pages-articles.xml.bz2)
 of July 2008 (the version originally used for the manually treebanked
 [WeScience](WeScience) sub-corpus). As of mid-2010, the corpus comprises
 close to 1.3 million content articles, for a total of around 55 million
-'sentences' (or other types of root-level utterances). The corpus is
+‘sentences’ (or other types of root-level utterances). The corpus is
 available in two forms: (a) as a collection of [raw
 articles](http://ltr.uio.no/wikiwoods/1004/raw.tar) (4.4 gigabytes
 compressed), prior to preprocessing; and (b) as a set of preprocessed
@@ -34,10 +34,10 @@ comprised of 100 articles. Please see [Flickinger et al.
 As of May 2010, parsing the WikiWoods corpus is complete, and [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) profiles are available for
 [download](http://ltr.uio.no/wikiwoods/1004) (typically, one would
-extract the HPSG derivation from the 'result' relation, i.e. field \#11
+extract the HPSG derivation from the *result* relation, i.e. field \#11
 of the underlying tsdb(1) data files). Each archive contains [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) data files for about 1300
-WikiWoods segments, and the files are designed to 'plug into' the
+WikiWoods segments, and the files are designed to ‘plug into’ the
 directory structure of the so-called [LOGON](LogonTop) distribution.
 
 To simplify access to the derivation trees, and to readily make
@@ -50,13 +50,27 @@ archives, each containing compressed export files for about 1300
 segments. Due to technical issues in a few corner cases, some 30
 segments are currently still missing from these exports.
 
+# Subsequent Versions
+
+For each of the official ERG releases since April 2010, the full
+WikiWoods Corpus was re-parsed, re-exported, and packaged in the same
+set of formats as provided for the initial release. More in-depth
+instructions on how to utilize this data are, sadly, still pending. The
+[1111 release](http://ltr.uio.no/wikiwoods/1111) of WikiWoods has been
+stable for a while. As of mid-2013, a [1212
+pre-release](http://ltr.uio.no/wikiwoods/1212) is available, but we are
+working to move to a newer version of the underlying corpus, to take
+advantage of the advances in content extraction from Wikipedia and
+markup processing developed by [Solberg
+(2012)](https://www.duo.uio.no/handle/10852/34914).
+
 # Acknowledgements
 
 This work is in part funded by the University of Oslo, through its
 research partnership with the Center for the Study of Language and
 Information at Stanford University. Experimentation and engineering on
 the scale of Wikipedia is made possible through access to the
-[TITAN](http://hpc.uio.no) high-performance computing facilities at the
+[high-performance computing](http://www.uio.no/hpc) facilities at the
 University of Oslo, and we are grateful to the [Scientific Computation
 staff at UiO](http://www.usit.uio.no/suf/vd), as well as to the
 [Norwegian Metacenter for Computational Science](http://www.notur.no).
