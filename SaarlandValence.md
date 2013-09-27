@@ -13,8 +13,8 @@ be aligned, and useful for many purposes.
 A way of 'operationalizing' such an alignment may be the creation of a
 multilingual valence database; the link below leads to a newly created
 such (technically constructed by Tore Bruland and me, using
-independently created resources), so far with two members, Norwegian and
-Ga:
+independently created resources), so far with three members, Norwegian,
+Spanish and Ga:
 
 <http://regdili.idi.ntnu.no:8080/multilanguage_valence_demo/multivalence>
 
@@ -22,59 +22,19 @@ The best strategy for creating an aligned repository is presumably
 through the design of a ‘neutral’ notation, to which all the systems can
 map in equal fashion, and which is more friendly to the ‘human eye’ than
 many of the grammar internal codes; in particular it need not be
-restricted to the tdl format. The demo tries to implement this idea.
-Aside from the demo itself, the enclosed files illustrate one attempt at
-finding such codes; the enclosed files are for Norwegian – those for Ga
-have the same design:
-
-The file ‘SAS types No’ is an inventory of syntactic argument
-structures, in a format fairly easy to read, and similar to what some of
-the existing mono-lingual valence banks use. It was first made for use
-in [TypeCraft](/TypeCraft), by Dorothee and me, and slightly extended
-for the use in the valence demo.
-
-The file ‘funct types No’ supplements the SAS types file with
-traditional style labels like ‘intransitive’, ‘intransitiveWithOblique’,
-etc., being less detailed in information, but perhaps better accessible
-to many people, and applicable across various styles of SAS-files, see
-below. ‘sit types No’ is a rudimentary assortment of situation type
-labels, a few of them listing ‘-arity’, others trying to give
-classifications in terms of ‘content’. The latter reflect labels
-actually used in Norsource, but they are sparsely used, so here mainly
-providing a pre-taste of how such a system could be built.
-
-The file ‘sit types\_with\_hierarchy No’ present the same types as above
-in a mildly hierarchically ordered manner, and contains in addition a
-larger list used in Hellan and Dakubu 2010, which are candidates for
-inclusion in later developments.
-
-‘[CorrList](/CorrList)…’ shows the conversion from the grammar internal
-types, listed in ‘Lex-types\_No, to the format of ‘SAS’, ‘funct’, ‘sit’
-and – so far minimally employed, since it is not revealed in lexical
-type labels in Norsource - aspect.
-
-The demo is created from the conversions mentioned, together with the
-lexicon files of Norwegian. Similarly for Ga.
-
-For ‘new’ languages, these types of files are all that is needed. (To
-create the input for the demo itself, only the Corr-list for the
-language is actually needed, together with its lexicon file(s). From the
-Corr-list, the other files can be generated. However, in order to
-consistently build up the Corr-list, it is helpful to have the other
-lists already compiled.)
+restricted to the tdl format. The demo tries to implement this idea. An
+explanation of the demo, along with some of the material used in
+creating it, is found at
+<http://typecraft.org/tc2wiki/Multilingual_Verb_Valence_Lexicon>. In
+principle only one file has to be created, namely a conversion from the
+grammar's lexical type inventory to the labels corresponding to it in
+the database and web demo. Together with the lexicon of the grammar,
+this file is sufficient for populating the database.
 
 For ‘new’ languages, some code extensions will be called for – for
-instance, for Spanish, phenomena that immediately came up were
-‘pro-drop’, clitic doubling, and the use of ‘à’ as a marker of objects.
-Also not encountered in Norwegian and Ga is case, and free word order.
-Code for such parameters obviously has to be designed in connection with
-languages where they are substantially instantiated.
-
-(For instance, in the present SAS code, ‘”NP+NP+PP”’ reflects fixed word
-order in the sense that in its instantiations, the order could not be
-different. To represent that the order of the NP and PP were arbitrary,
-one could perhaps write “… NP, PP” – but that would need to be more
-closely considered.)
+instance, for Spanish, phenomena that immediately come up as distinct
+from Norwegian are ‘pro-drop’, clitic doubling, and the use of ‘à’ as a
+marker of objects.
 
 To be done:
 
@@ -119,4 +79,4 @@ transfer as a first choice.
 
 Well, these are possibilities, among many more …
 
-Lars 020913
+Lars 270913
