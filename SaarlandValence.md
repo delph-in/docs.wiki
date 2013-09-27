@@ -25,10 +25,11 @@ many of the grammar internal codes; in particular it need not be
 restricted to the tdl format. The demo tries to implement this idea. An
 explanation of the demo, along with some of the material used in
 creating it, is found at
-<http://typecraft.org/tc2wiki/Multilingual_Verb_Valence_Lexicon>. In
-principle only one file has to be created, namely a conversion from the
-grammar's lexical type inventory to the labels corresponding to it in
-the database and web demo. Together with the lexicon of the grammar,
+<http://typecraft.org/tc2wiki/Multilingual_Verb_Valence_Lexicon>.
+
+In principle only one file has to be created, namely a conversion from
+the grammar's lexical type inventory to the labels corresponding to it
+in the database and web demo. Together with the lexicon of the grammar,
 this file is sufficient for populating the database.
 
 For ‘new’ languages, some code extensions will be called for – for
