@@ -38,3 +38,7 @@ character and ▁ is a space; note that special characters may need to be
 escaped):
 
  !\[!"&'()\*+,\\-−./;&lt;=&gt;?@\[\\\]^\_\`{\|}\~。！？…．　○●◎＊☆★◇◆\]→   →       ▁ 
+
+-   **Does ACE use the maxent model for both parsing and generation?**
+
+Yes. If you want separate models, you can make two grammar images.
