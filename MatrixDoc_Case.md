@@ -13,8 +13,8 @@ can be found
 
 # Citing the Case Library
 
-The standard reference for the Tense, Aspect, and Mood Library and its
-implementations is [Drellishak
+The standard reference for the Case Library and its implementations is
+[Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 The full reference and .bib entry can be found
 [here](/MatrixDoc/Case#References).
