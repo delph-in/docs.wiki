@@ -82,11 +82,12 @@ analyses which should be documented. These, too, are noted on the
 
 # ERG Semantic Documentation (ESD) Test Suite
 
-One aspect of the documentation produced in this work is a test suite
-illustrating each identified phenomenon with a short, simple sentence,
-attempting to balance restricted vocabulary size with the clarity of the
-intended reading of each example. This test suite can be viewed as an
-extension of the [MRS Test Suite](MatrixMrsTestSuite).
+One aspect of the documentation produced in this work is a [test
+suite](http://svn.emmtee.net/trunk/uio/wesearch/esd.txt) illustrating
+each identified phenomenon with a short, simple sentence, attempting to
+balance restricted vocabulary size with the clarity of the intended
+reading of each example. This test suite can be viewed as an extension
+of the [MRS Test Suite](MatrixMrsTestSuite).
 
 # Semantic Fingerprints
 
@@ -94,12 +95,12 @@ In capturing semantic phenomena (and hopefully also in future work on
 automated regression testing) we often invoke a notion of *semantic
 fingerprints*, i.e. characteristics of the MRS configuration that
 identify the phenomenon. We utilize a compact template language for MRS
-fingerprints (similar in form to the MRS LaTeX style) that a makes the
+fingerprints (similar in form to the MRS LaTeX style) that makes the
 specification of labels and (characterization) links optional, and
-further allows wild-carding of predicate symbols (using ‘\_’, i.e. just
-an underscore). For plain N–N compounding, as in *garden dog*, for
-example, we take the semantic fingerprint to look something like the
-following:
+further allows wild-carding of predicate symbols and role labels (using
+‘\_’, i.e. just an underscore). For plain N–N compounding, as in *garden
+dog*, for example, we take the semantic fingerprint to look something
+like the following:
 
       h0:compound(ARG1 x1, ARG2 x2)
       h0:_(ARG0 x1)
@@ -112,10 +113,11 @@ another two EPs in the configuration indicated by the shared label h0
 (of the compound head and the two-place modifier relation) and the
 shared referential indices x1 and x2. We do not include the =q handle
 constraint holding between the udef\_q and the EP introducing x2
-(corresponding to *garden* in our example), because these follow from
-the analyses of separate phenomena (though ones that are typically
-co-present with this type of compounding), i.e. general ERG assumptions
-about the representations of common nouns and quantifiers.
+(corresponding to *garden* in our example), because this part of the
+semantic analysis of the compound construction follows from the analyses
+of separate phenomena (though ones that are typically co-present with
+this type of compounding), i.e. general ERG assumptions about the
+representations of common nouns and quantifiers.
 
 # gpred Index
 
