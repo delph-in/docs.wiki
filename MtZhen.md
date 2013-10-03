@@ -1,4 +1,4 @@
-# Chinese English Machine Translation
+# Chinese English Machine Translation (中英翻译)
 
 This page describes the Zhen MT system, an MT system based on the [LOGON
 architecture](LogonTop), using [MCG](http://mcg.opendfki.de/) for the
