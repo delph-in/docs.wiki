@@ -16,6 +16,8 @@ support for the ERG, Trunk ERG, Jacy, GG and HaG.
 The source for Typediff is available on
 [GitHub](http://github.com/ned2/typediff).
 
+        git clone https://github.com/ned2/typediff.git
+
 Typediff uses ACE for parsing, and should be compatible with any
 DELPH-IN grammar that has been configured to work with ACE. Many thanks
 to Woodley Packard for his assistance with extracting the required data
