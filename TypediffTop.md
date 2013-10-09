@@ -47,9 +47,8 @@ B: We relied on consultants and we hired consultants.
 Typediff is both a command line tool and also has a browser-based
 interface. The downside to the command line tool is that you are limited
 to either using the best parse returned by ACE or all of the best N
-parses. The web interface gives allows you to select which reading(s)
-you wish to use. Currently the web-interface has only been tested on
-Google Chrome and Firefox.
+parses. The web interface will not work on versions of Internet Explorer
+&lt; 9 and has currently only been tested on Google Chrome and Firefox.
 
 You can either use the live version of the web interface (hosted at The
 University of Melbourne) or [install it
