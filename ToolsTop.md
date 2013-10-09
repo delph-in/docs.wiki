@@ -84,3 +84,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
 
     -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
         grammars, supporting both parsing and generation.
+
+-   [Typediff](TypediffTop) (Ned Letcher)
+
+    -   A web app for exploring DELPH-IN grammar types used in the
+        processing of input.
