@@ -44,6 +44,20 @@ Input to explore the right-node-raising construction might be:
 A: We relied on and hired consultants.  
 B: We relied on consultants and we hired consultants.
 
+## Some Example Diffs
+
+Here are some examples of trying to pinpoint specific phenomena within
+the ERG:
+
+-   [The
+    passive](http://hum.csse.unimelb.edu.au/typediff/#count=10&mode=difference&Agrammar=terg&A=The%20dog%20was%20bitten%20by%20the%20man.&Bgrammar=terg&B=The%20man%20bit%20the%20dog.)
+
+-   [Right node
+    raising](http://hum.csse.unimelb.edu.au/typediff/#count=10&mode=difference&Agrammar=terg&A=We%20relied%20on%20and%20hired%20consultants.&Bgrammar=terg&B=We%20relied%20on%20consultants%20and%20we%20hired%20consultants.)
+
+-   [Subject relative
+    clause](http://hum.csse.unimelb.edu.au/typediff/#count=10&mode=difference&Agrammar=terg&A=I%20like%20the%20dog%20that%20ran.&Bgrammar=terg&B=I%20like%20the%20dog.%7C%7C%7CThe%20dog%20ran.)
+
 ## Using Typediff
 
 Typediff is both a command line tool and also has a browser-based
