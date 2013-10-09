@@ -11,7 +11,7 @@ would be very much desired.
 
 A live installation of Typediff can be found
 [here](http://hum.csse.unimelb.edu.au/typediff/), which currently has
-support for the ERG, Trunk ERG, Jacy and GG.
+support for the ERG, Trunk ERG, Jacy, GG and HaG.
 
 The source for Typediff is available on
 [GitHub](http://github.com/ned2/typediff).
