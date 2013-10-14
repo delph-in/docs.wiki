@@ -24,7 +24,7 @@ Inter-Constituent Dependencies
 
 ### Chart dependencies (Berthold)
 
-The mechanisms for checkeing chart dependencies (lexical entry that
+The mechanisms for checking chart dependencies (lexical entry that
 requires a particle + particle) function differently in LKB and PET. PET
 and LKB should be brought closer toghether. Chart Dependencies are
 checked in LKB before lexical rules apply. Maybe the chart dependencies
