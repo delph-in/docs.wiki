@@ -11,7 +11,7 @@ would be very much desired.
 
 A live installation of Typediff can be found
 [here](http://hum.csse.unimelb.edu.au/typediff/), which currently has
-support for the [ERG](http://www.delph-in.net/erg/), Trunk ERG,
+support for the [ERG](http://www.delph-in.net/erg/) (1212 and trunk),
 [Jacy](JacyTop), [GG](http://gg.opendfki.de), HaG and
 [NorSource](NorsourceTop).
 
