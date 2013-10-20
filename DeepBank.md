@@ -12,7 +12,8 @@ Contents
     1.  [Background](#Background)
     2.  [Development Methodology](#Development_Methodology)
     3.  [Stages of Development](#Stages_of_Development)
-    4.  [Available Formats](#Available_Formats)
+    4.  [Version 1.0: Available
+        Formats](#Version_1.0:_Available_Formats)
     5.  [Acknowledgements](#Acknowledgements)
     6.  [Publications](#Publications)
 
@@ -100,7 +101,7 @@ original [\[incr tsdb()\]](http://www.delph-in.net/itsdb) format.
 Further sections and other formats are included in the public release,
 v1.0, described below.
 
-## Available Formats
+## Version 1.0: Available Formats
 
 The public release (v1.0) of [DeepBank](DeepBank) includes annotation in
 multiple formats. The combination of the raw [\[incr
