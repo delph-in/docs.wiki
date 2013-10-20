@@ -30,7 +30,7 @@ Saarland University and the Language Technology Lab of the German
 Research Center for Artificial Intelligence in Saarbrücken, Germany, and
 in close collaboration with CSLI Stanford. Other institutes, including
 (but not limited to) Humboldt University of Berlin and University of
-Oslo have also contributed to the development and release of the
+Oslo, have also contributed to the development and release of the
 resource. In the long term, the [DeepBank](DeepBank) will be further
 supported by the DELPH-IN community with updates and maintenance.
 
@@ -40,7 +40,7 @@ The project is technically built on top of resources developed in the
 long-term grammar and software engineering effort maintained under the
 collaborative umbrella of DELPH-IN. Following earlier practice in the
 development of Redwoods treebanks, manual annotations are done using the
-discrimant-based treebanking environment provided by [\[incr
+discriminant-based treebanking environment provided by [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) to identify the correct full
 analysis among the candidate analyses proposed by the English Resource
 Grammar.
@@ -80,28 +80,28 @@ nature of the annotation method has kept them synchronized through the
 update cycles.
 
 By the summer of 2012, the development of [DeepBank](DeepBank) reached a
-mature stage where a significant amount of the data has gone through two
+mature stage where a significant amount of the data had gone through two
 rounds of careful annotation. The resource was made available for
 internal DELPH-IN review (alpha release) by several sites, including the
-University of Oslo, University of Washington, Melbourne University,
-University of Barcelona, Bulgarian Academy of Science, University of
-Lisbon, etc. Many suggestions and detailed feedback helped us prepare
-for the first full public release of [DeepBank](DeepBank).
+University of Oslo, the University of Washington, Melbourne University,
+the University of Barcelona, then Bulgarian Academy of Science, and the
+University of Lisbon. Many suggestions and detailed feedback helped in
+preparation for the first full public release of [DeepBank](DeepBank).
 
 At the end of November 2012, a substantial portion of
 [DeepBank](DeepBank) (WSJ sections 00-15) was made open for public
 preview through a beta release announced at TLT in Lisbon. The beta
-version (v0.9) is now available for per download per
+version (v0.9) is still available for download upon
 [request](http://www.coli.uni-saarland.de/projects/deepbank/request.cgi).
 This beta-release only includes annotation for WSJ sections 00-15 in the
 original [\[incr tsdb()\]](http://www.delph-in.net/itsdb) format.
-Further sections and other formats will be released in the final release
-(v1.0), which is expected to arrive in January 2013.
+Further sections and other formats are included in the public release,
+v1.0, described below.
 
 ## Available Formats
 
-The public release (v1.0) of [DeepBank](DeepBank) will include
-annotation in multiple formats. The combination of the raw [\[incr
+The public release (v1.0) of [DeepBank](DeepBank) includes annotation in
+multiple formats. The combination of the raw [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) profiles with a corresponding
 version of the ERG enables automatic reconstruction of all detailed
 analyses. The HPSG [derivations](ItsdbDerivations) and the
@@ -113,8 +113,8 @@ other representation formats (though not all details are preserved in
 the converted representations), including the (modified) Penn-style
 constituent tree representation with labeled brackets, and the
 CoNLL-style syntactic and semantic dependency representation with
-*tabbed* format. The conversion software will be available to the public
-and maintained collaboratively between Oslo and Saarbrücken.
+*tabbed* format. The conversion software is available to the public and
+maintained collaboratively between Oslo and Saarbrücken.
 
 For further information or feedback, please feel free to subscribe to
 the [mailing list](http://lists.delph-in.net/mailman/listinfo/deepbank),
@@ -122,9 +122,27 @@ or contact the developers.
 
 ## Acknowledgements
 
+The primary work on the development of this resource was initiated and
+carried out through [CoLi](/CoLi) and the DFKI in Saarbrücken, including
+project organization and management, the first rounds of treebank
+construction, the PCFG approximations for non-ERG-parsed items, and some
+exports to alternative formats. Additional contributions were made at
+the Center for the Study of Language and Information (CSLI) at Stanford
+University, for improvements to the ERG and a second round of treebank
+annotations; and at the University of Oslo in several enabling roles,
+including preparation of the raw text, tokenization technology and
+rules, parsing, support for the annotation tools, partial funding of the
+annotation effort at Stanford, and packaging of the resulting
+annotations. Ongoing support and expansion of this resource will be
+provided by these three institutions, together with Humboldt University
+as a participating institution in the ongoing QTLeap project.
+
 We are grateful to the [Erasmus Mundus European Masters Program in
 Language and Communication Technologies](http://lct-master.org/) (LCT,
-EM Grant Number: 2007-0060) for financial support of the project.
+EM Grant Number: 2007-0060) for financial support of the project in
+Saarbrucken, and to the [WeSearch: Language Technology for the
+Web](http://www.mn.uio.no/ifi/english/research/projects/wesearch/)
+project for support of the contributions made at the University of Oslo.
 
 We are equally grateful to the following student annotators for their
 diligent and patient work. All remaining errors in the treebank are of
