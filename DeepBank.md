@@ -1,8 +1,10 @@
 # DeepBank
 
-This page describes the [DeepBank](DeepBank) project. For more details
-about the beta-release of [DeepBank](DeepBank) (v0.9), please read
-[here](/Deepbank#beta).
+This page describes the [DeepBank](DeepBank) project, which has produced
+linguistically rich syntactic and semantic annotations of Wall Street
+Journal newspaper text, now available in several output formats, as
+version 1.0. For downloads and details of the output formats, please see
+this [MetaShare](/MetaShare) site: FIX.
 
 Contents
 
