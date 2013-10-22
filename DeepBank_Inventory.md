@@ -8,4 +8,6 @@ disambiguated
 all export successfull and convert to DTM (note, the converter picks the
 ‘first’ reading from the file in case of remaining ambiguity)
 
-6215 pseudo-derivations
+6215 pseudo-derivations, of these only 5103 succeed in exporting (not
+sure yet why exactly, but clearly there are many things that could go
+wrong in the robust universe)
