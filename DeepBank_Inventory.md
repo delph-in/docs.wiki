@@ -2,6 +2,10 @@
 
 37085 gold (36918 fully disambiguated)
 
-of these, 29 silver confidence (t-confidence == 2)
+of these, 27 silver confidence (t-confidence == 2), all fully
+disambiguated
 
-6215 pseudo-derivations.
+all export successfull and convert to DTM (note, the converter picks the
+‘first’ reading from the file in case of remaining ambiguity)
+
+6215 pseudo-derivations
