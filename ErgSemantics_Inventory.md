@@ -127,7 +127,8 @@ Besides phenomena that can be identified by looking for ‘interesting’
 constructions or lexical rules, the following is an emerging list of
 additional high-level semantic phenomena
 
--   Relative Clauses
+-   Relative Clauses: the only case where finite verbs (TENSE is not
+    untensed) share a label with a noun relation
 -   Resultatives (‘put the book in the box’, ‘make Abrams happy’, ‘have
     the report on my desk’)
 -   Semantically Vacuous Lexemes (i.e. In-Semantics)
