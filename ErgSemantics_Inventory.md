@@ -120,6 +120,7 @@ with identical (or very similar) synopses.
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 -   Proper Names:
 -   WH Words:
+-   Pro-verbs (do so):
 
 # Other Semantic Phenomena
 
