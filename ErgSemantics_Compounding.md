@@ -78,3 +78,5 @@ local dogs* \[3\]:
 Seeing that proper name heads in compound construction can be
 unambiguously identified by their (proper\_q) quantifier, distinguishing
 compound\_name from compound seems redundant.
+
+# Grammar Version
