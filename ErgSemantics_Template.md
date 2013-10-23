@@ -13,3 +13,8 @@
 # MRS Fingerprints
 
 # Open Questions
+
+# Grammar Version
+
+-   Note the grammar version (trunk + svn revision) consulted as this
+    was written or updated.
