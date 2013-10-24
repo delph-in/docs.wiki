@@ -9,11 +9,11 @@ successful application of the grammar it is important to understand and
 respect these assumptions. In early 2009, the ERG approach to
 tokenization has undergone a major revision, and this page aims to spell
 out some of the basic assumptions, specific decisions made, and
-technology used in preparing input text for parsing with the ERG. As a
-(to some users maybe unfortunate consequence), as of mid-2010 it is not
-possible to run the ERG with just PET, i.e. the traditional plain string
-input mode (using a built-in 'vanilla' tokenizer) will not yield
-satisfactory results for non-trivial inputs.
+technology used in preparing input text for parsing with the ERG. When
+using the ERG to parse ‘raw’ string inputs, for satisfactory results on
+non-vanilla inputs, it is necessary to apply the ERG tokenization rules,
+e.g. turn on support for [REPP](/wiki%3AReppTop) in engines like PET or
+ACE.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who jointly with [DanFlickinger](DanFlickinger) developed the current
