@@ -12,8 +12,7 @@ out some of the basic assumptions, specific decisions made, and
 technology used in preparing input text for parsing with the ERG. When
 using the ERG to parse ‘raw’ string inputs, for satisfactory results on
 non-vanilla inputs, it is necessary to apply the ERG tokenization rules,
-e.g. turn on support for [REPP](/wiki%3AReppTop) in engines like PET or
-ACE.
+e.g. turn on support for [REPP](ReppTop) in engines like PET or ACE.
 
 This page was predominantly authored by [StephanOepen](StephanOepen),
 who jointly with [DanFlickinger](DanFlickinger) developed the current
