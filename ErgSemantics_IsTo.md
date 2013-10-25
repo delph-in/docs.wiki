@@ -23,6 +23,11 @@ FIXME: How are we representing HCONS in the fingerprints?
 
 # Open Questions
 
+We list this as just the is-to construction on the inventory page, but I
+suspect that the phrase structure rule behind it is also used in other
+cases. In rules-with-ex.txt, we also turn up ‘The person to sleep is
+Sandy.’ Is this to be considered the same phenomenon, semantically?
+
 # Grammar Version
 
 ERG 1212
