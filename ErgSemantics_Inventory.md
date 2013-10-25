@@ -64,7 +64,7 @@ with identical (or very similar) synopses.
 
 -   Instrumental Relatives: ‘with\_p\_rel’
 
--   Is-To Construction: ‘eventuality’ (check H&P)
+-   [Is-To Construction](ErgSemantics_IsTo): ‘eventuality’
 
 -   Measure Phrases: ‘measure\_rel’ ‘udef\_q’
 
