@@ -12,6 +12,8 @@ meaning as ‘modal’, without further elaboration.
 
 # Motivating Examples
 
+Differentiate from instrumental relatives.
+
 # MRS Fingerprints
 
 FIXME: How are we representing HCONS in the fingerprints?
