@@ -42,6 +42,31 @@ analysis at all in [DeepBank](DeepBank).
 
 # The Master Index
 
+To keep track of the different levels of quality available for each
+sentence, the file ‘Items’ in the top-level directory provides a ‘master
+index’ of available annotations. For each sentence, the file contains
+one line, constituting a tab-separated triple with the fields *id*,
+*confidence*, and *active*. The first field is the unique sentence
+identifier (see above); the second field is a numerically coded
+indication of the quality of annotations available, distinguishing the
+following levels:
+
+-   3: gold-standard, manually validated
+
+-   2: silver-standard, manually validated
+
+-   1: robust, automatically parsed pseudo-derivation
+
+-   0: no available annotation.
+
+Finally, the third field, *active*, provides the number of HPSG analyses
+accepted during annotation, i.e. will be 1 for the vast majority of
+items and an integer greater than one for the small number of items that
+were not fully disambiguated. For the robust pseudo-derivations, the
+*active* field will always be 1 (as the parser was run in one-best
+mode); for unannoated items, the number of *active* analyses is by
+definition 0.
+
 # Available File Formats
 
 The native representation of the HPSG analyses in [DeepBank](DeepBank)
