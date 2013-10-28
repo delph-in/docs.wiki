@@ -33,6 +33,9 @@ are lost in the various derived formats, as with increasing degrees of
 inconsistency in the pseudo-derivations it may be impossible to convert
 to the other formats (see below).
 
+529 sentences (1.2%) from these 22 sections of the WSJ text have no
+analysis at all in [DeepBank](DeepBank).
+
 # Available File Formats
 
 The native representation of the HPSG analyses in [DeepBank](DeepBank)
@@ -42,5 +45,25 @@ flat-file relational databases. These reside inside the ‘tsdb/‘
 sub-directory and are usually processed using [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) and other components of the
 DELPH-IN toolchain.
+
+A flat-file, textual representation of various views on the full HPSG
+analyses is provided in the form of DELPH-IN export files, inside the
+‘export/’ directory. These files contain (a) the original ‘raw’ string;
+(b) the initial sequence of PTB-style tokens input to the parser; (c)
+the parser-internal lattice of ERG-style tokens; (d) the full HPSG
+derivation ([ItsdbDerivations](ItsdbDerivations)); (e) a simplified
+phrase structure tree, labeled with common category abbreviations
+([ErgTrees](/ErgTrees)); (f) a logical-form meaning representation in
+Minimal Recursion Semantics (MRS; [RmrsRfc](/RmrsRfc); and (g) a
+reduction of the MRS into a variable-free Elementary Dependency
+Structure (EDS; [RmrsEds](RmrsEds)). Please see the
+[ItsdbExport](/ItsdbExport) page for additional information on the
+format conventions used in these files.
+
+For immediate compatibility with much mainstream work, there is a
+conversion of the full HPSG analyses into bi-lexical syntactic and
+semantic dependencies, using a token-oriented, tab-separated file format
+inspired by the Shared Task of the 2008 Conference on Computational
+Language Learning (CoNLL), in the ‘conll/’ sub-directory.
 
 # Combining DeepBank with Other DELPH-IN Tools
