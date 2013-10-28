@@ -85,11 +85,11 @@ the parser-internal lattice of ERG-style tokens; (d) the full HPSG
 derivation ([ItsdbDerivations](ItsdbDerivations)); (e) a simplified
 phrase structure tree, labeled with common category abbreviations
 ([ErgTrees](/ErgTrees)); (f) a logical-form meaning representation in
-Minimal Recursion Semantics (MRS; [RmrsRfc](/RmrsRfc); and (g) a
-reduction of the MRS into a variable-free Elementary Dependency
-Structure (EDS; [RmrsEds](RmrsEds)). Please see the
-[ItsdbExport](/ItsdbExport) page for additional information on the
-format conventions used in these files.
+Minimal Recursion Semantics (MRS; [MrsRfc](MrsRfc); and (g) a reduction
+of the MRS into variable-free Elementary Dependency Structures (EDS;
+[RmrsEds](RmrsEds)). Please see the [ItsdbExport](/ItsdbExport) page for
+some additional background on the format conventions used in these
+files.
 
 For immediate compatibility with much mainstream work, there is a
 conversion of the full HPSG analyses into bi-lexical syntactic and
