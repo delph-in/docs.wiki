@@ -31,7 +31,7 @@ lexical entries for which the unification of the full HPSG constraints
 would fail. For these reasons, some percentage of these robust analyses
 are lost in the various derived formats, as with increasing degrees of
 inconsistency in the pseudo-derivations it may be impossible to convert
-to the other formats.
+to the other formats (see below).
 
 # Available File Formats
 
@@ -42,3 +42,5 @@ flat-file relational databases. These reside inside the ‘tsdb/‘
 sub-directory and are usually processed using [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) and other components of the
 DELPH-IN toolchain.
+
+# Combining DeepBank with Other DELPH-IN Tools
