@@ -2,11 +2,11 @@
 
 This page documents Version 1.0 of [DeepBank](DeepBank), released in
 October 2013. In this release, there are annotations for Sections 00–21
-of the venerable Wall Street Journal (WSJ) text from the Penn
-[TreeBank](/TreeBank) (PTB). The selection of sentences included in
-[DeepBank](DeepBank) is aligned with the PTB, but otherwise it is fully
-independent of the original PTB annotations, i.e. none of the linguistic
-information in [DeepBank](DeepBank) is derivative of the PTB.
+of the venerable Wall Street Journal (WSJ) text from the Penn Treebank
+(PTB). The selection of sentences included in [DeepBank](DeepBank) is
+aligned with the PTB, but otherwise it is fully independent of the
+original PTB annotations, i.e. none of the linguistic information in
+[DeepBank](DeepBank) is derivative of the PTB.
 
 # Tokenization Conventions
 
