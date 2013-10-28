@@ -1,13 +1,26 @@
-# Release 1.0 (October 2012)
+# Background
 
-37085 gold (36918 fully disambiguated)
+This page documents Version 1.0 of [DeepBank](DeepBank), released in
+October 2013. In this release, there are annotations for Sections 00–21
+of the venerable Wall Street Journal (WSJ) text from the Penn
+[TreeBank](/TreeBank) (PTB). The selection of sentences included in
+[DeepBank](DeepBank) is aligned with the PTB, but otherwise it is fully
+independent of the original PTB annotations, i.e. none of the linguistic
+information in [DeepBank](DeepBank) is derivative of the PTB.
 
-of these, 27 silver confidence (t-confidence == 2), all fully
-disambiguated
+# Treebank Counts
 
-all export successfull and convert to DTM (note, the converter picks the
-‘first’ reading from the file in case of remaining ambiguity)
+Sections 00–21 comprise a total of 43,541 sentences, of which 37,085 (or
+85.2%) have manually validated HPSG analyses. In a small number of cases
+(167 sentences), there is more than one gold-standard HPSG analysis; for
+another 27 sentences (not overlapping with the ambiguously annotated
+cases), the annotator has indicated a minor deficiency in the HPSG
+analysis. To reflect this latter distinction, we occassionally talk
+about gold- vs. silver-standard annotations.
 
-6215 pseudo-derivations, of these only 5103 succeed in exporting (not
-sure yet why exactly, but clearly there are many things that could go
-wrong in the robust universe)
+For the almost 15% of sentences for which the HPSG system either did not
+provide any candidate analyses (within certain bounds on time and
+memory), or where all available analyses were rejected during
+annotation, we seek to fill the resulting ‘coverage gap’ in the treebank
+through automated parsing with the robust, approximative parser of Zhang
+& Krieger (2011).
