@@ -8,6 +8,8 @@ of the venerable Wall Street Journal (WSJ) text from the Penn
 independent of the original PTB annotations, i.e. none of the linguistic
 information in [DeepBank](DeepBank) is derivative of the PTB.
 
+# Tokenization Conventions
+
 # Treebank Counts
 
 Sections 00–21 comprise a total of 43,541 sentences, of which 37,085 (or
