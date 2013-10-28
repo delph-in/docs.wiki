@@ -23,4 +23,22 @@ provide any candidate analyses (within certain bounds on time and
 memory), or where all available analyses were rejected during
 annotation, we seek to fill the resulting ‘coverage gap’ in the treebank
 through automated parsing with the robust, approximative parser of Zhang
-& Krieger (2011).
+& Krieger (2011). For another 5,927 sentences (or 13.6%), this release
+includes what Zhang & Krieger (2011) dub HPSG *pseudo-derivations*, i.e.
+a derivation tree similar in form and content to the ones produced by
+the full HPSG parser, but potentially combining constructions and
+lexical entries for which the unification of the full HPSG constraints
+would fail. For these reasons, some percentage of these robust analyses
+are lost in the various derived formats, as with increasing degrees of
+inconsistency in the pseudo-derivations it may be impossible to convert
+to the other formats.
+
+# Available File Formats
+
+The native representation of the HPSG analyses in [DeepBank](DeepBank)
+is in the form of what is called [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) *profiles*, essentially
+flat-file relational databases. These reside inside the ‘tsdb/‘
+sub-directory and are usually processed using [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) and other components of the
+DELPH-IN toolchain.
