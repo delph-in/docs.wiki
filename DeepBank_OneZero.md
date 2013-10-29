@@ -5,7 +5,7 @@ October 2013. In this release, there are annotations for Sections 00–21
 of the venerable Wall Street Journal (WSJ) text from the Penn Treebank
 (PTB). The selection of sentences included in [DeepBank](DeepBank) is
 aligned with the PTB, but otherwise it is fully independent of the
-original PTB annotations, i.e. none of the linguistic information in
+original PTB annotations; i.e. none of the linguistic information in
 [DeepBank](DeepBank) is derivative of the PTB.
 
 [DeepBank](DeepBank) annotations are distributed through the
@@ -29,8 +29,8 @@ Sections 00–21 comprise a total of 43,541 sentences, of which 37,085 (or
 (167 sentences), there is more than one gold-standard HPSG analysis; for
 another 27 sentences (not overlapping with the ambiguously annotated
 cases), the annotator has indicated a minor deficiency in the HPSG
-analysis. To reflect this latter distinction, we occassionally talk
-about gold- vs. silver-standard annotations.
+analysis. To reflect this latter distinction, we occasionally talk about
+gold- vs. silver-standard annotations.
 
 For the almost 15% of sentences for which the HPSG system either did not
 provide any candidate analyses (within certain bounds on time and
@@ -86,11 +86,11 @@ following levels:
 -   0: no available annotation.
 
 Finally, the third field, *active*, provides the number of HPSG analyses
-accepted during annotation, i.e. will be 1 for the vast majority of
+accepted during annotation; i.e. it will be 1 for the vast majority of
 items and an integer greater than one for the small number of items that
 were not fully disambiguated. For the robust pseudo-derivations, the
 *active* field will always be 1 (as the parser was run in one-best
-mode); for unannoated items, the number of *active* analyses is by
+mode); for unannotated items, the number of *active* analyses is by
 definition 0.
 
 # Available File Formats
@@ -101,7 +101,7 @@ tsdb()\]](http://www.delph-in.net/itsdb) *profiles*, essentially
 flat-file relational databases. These reside inside the ‘tsdb/‘
 sub-directory and are usually processed using [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) and other components of the
-DELPH-IN toolchain.
+DELPH-IN tool chain.
 
 A flat-file, textual representation of various views on the full HPSG
 analyses is provided in the form of DELPH-IN export files, inside the
