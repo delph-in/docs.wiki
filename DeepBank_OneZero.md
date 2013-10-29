@@ -8,6 +8,18 @@ aligned with the PTB, but otherwise it is fully independent of the
 original PTB annotations, i.e. none of the linguistic information in
 [DeepBank](DeepBank) is derivative of the PTB.
 
+[DeepBank](DeepBank) annotations are distributed through the
+[META-SHARE](http://www.meta-share.eu/) infrastructure, under the
+META-SHARE Commons Attribution Share-Alike license, which allows
+adaptation and re-distribution of the resource, provided that the use of
+[DeepBank](DeepBank) is appropriately acknowledged and its license terms
+preserved.
+
+For communication with [DeepBank](DeepBank) developers and users, there
+is an archived [mailing
+list](http://lists.delph-in.net/archives/deepbank/) at
+deepbank**'@delph-in.net\`.**
+
 # Tokenization Conventions
 
 # Treebank Counts
@@ -39,6 +51,15 @@ to the other formats (see below).
 analysis at all in [DeepBank](DeepBank).
 
 # Sentence Identifiers
+
+[DeepBank](DeepBank) follows the section division familiar from the PTB,
+and further sub-divides the data into sub-sections of at most 500
+sentences each, e.g. WSJ00a, WSJ00b, WSJ00c, and WSJ00d. Across all
+sections, sentences are assigned unique eight-digit identifiers, using
+the scheme 2SSAAIII, with a two-digit section code, two-digit article
+code (within each section), and three-digit item (within each article).
+For example, identifier 20200002 denotes the second item in the first
+file of Section 02, the classic *Ms. Haag plays Elianti.*
 
 # The Master Index
 
