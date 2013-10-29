@@ -61,6 +61,11 @@ code (within each section), and three-digit item (within each article).
 For example, identifier 20200002 denotes the second item in the first
 file of Section 02, the classic *Ms. Haag plays Elianti.*
 
+The not manually validated, robust analyses in [DeepBank](DeepBank) are
+kept separate from the gold- and silver-standard annotations, in files
+suffixed with an additional ‘.r’, e.g. ‘wsj00a.r’ for the robust
+complement to the first sub-section in the collection.
+
 # The Master Index
 
 To keep track of the different levels of quality available for each
@@ -116,6 +121,12 @@ For immediate compatibility with much mainstream work, there is a
 conversion of the full HPSG analyses into bi-lexical syntactic and
 semantic dependencies, using a token-oriented, tab-separated file format
 inspired by the Shared Task of the 2008 Conference on Computational
-Language Learning (CoNLL), in the ‘conll/’ sub-directory.
+Language Learning (CoNLL), in the ‘conll/’ sub-directory. [Ivanova et
+al. (2012)](http://aclweb.org/anthology/W/W12/W12-3602.pdf) coin the
+terms Derivation Tree–Derived (DT) and MRS-Derived (DM) for word-to-word
+syntactic and semantic dependencies, respectively. Both these dependency
+views on [DeepBank](DeepBank) annotations are combined in the files
+below ‘conll/’, providing for each sub-section two variants, one using
+native ERG tokenization conventions, another using PTB-style tokens.
 
 # Combining DeepBank with Other DELPH-IN Tools
