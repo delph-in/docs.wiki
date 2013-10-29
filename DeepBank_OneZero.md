@@ -18,7 +18,7 @@ preserved.
 For communication with [DeepBank](DeepBank) developers and users, there
 is an archived [mailing
 list](http://lists.delph-in.net/archives/deepbank/) at
-deepbank**'@delph-in.net\`.**
+deepbank@delph-in.net.
 
 # Tokenization Conventions
 
@@ -50,7 +50,7 @@ to the other formats (see below).
 529 sentences (1.2%) from these 22 sections of the WSJ text have no
 analysis at all in [DeepBank](DeepBank).
 
-# Sentence Identifiers
+# Corpus Organization
 
 [DeepBank](DeepBank) follows the section division familiar from the PTB,
 and further sub-divides the data into sub-sections of at most 500
