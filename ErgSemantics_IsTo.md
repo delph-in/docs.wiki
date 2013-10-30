@@ -10,7 +10,8 @@ Huddleston & Pullum (2002) describe this construction in terms of a
 ‘quasi-modal’ use of the verb *be* (p.113). This verb has all of the
 ordinary auxiliary properties, shares with the modals the further
 property of only appearing in finite forms. H&P further characterize its
-meaning as ‘modal’, without further elaboration. To check:
+meaning as ‘modal’, without further elaboration. To check: what do H&P
+say about the infinitival relative case?
 
 # Motivating Examples
 
