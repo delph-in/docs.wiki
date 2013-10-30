@@ -28,6 +28,9 @@ suspect that the phrase structure rule behind it is also used in other
 cases. In rules-with-ex.txt, we also turn up ‘The person to sleep is
 Sandy.’ Is this to be considered the same phenomenon, semantically?
 
+    This plumber is to fix the sink.
+    The plumber to fix the sink is coming at 10.
+
 # Grammar Version
 
 ERG 1212
