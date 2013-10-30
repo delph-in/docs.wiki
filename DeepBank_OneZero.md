@@ -98,18 +98,20 @@ definition 0.
 The native representation of the HPSG analyses in [DeepBank](DeepBank)
 is in the form of what is called [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) *profiles*, essentially
-flat-file relational databases. These reside inside the ‘tsdb/‘
-sub-directory and are usually processed using [\[incr
+flat-file relational databases. These are packaged in the download file
+‘deepbank\_tsdb-1.0.tgz‘, and reside inside the ‘tsdb/‘ sub-directory
+after unpacking, and are usually processed using [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) and other components of the
 DELPH-IN tool chain.
 
 A flat-file, textual representation of various views on the full HPSG
-analyses is provided in the form of DELPH-IN export files, inside the
-‘export/’ directory. These files contain (a) the original ‘raw’ string;
-(b) the initial sequence of PTB-style tokens input to the parser; (c)
-the parser-internal lattice of ERG-style tokens; (d) the full HPSG
-derivation ([ItsdbDerivations](ItsdbDerivations)); (e) a simplified
-phrase structure tree, labeled with common category abbreviations
+analyses is provided in the form of DELPH-IN export files
+(‘deepbank\_export-1.0.tgz‘), inside the ‘export/’ directory. These
+files contain (a) the original ‘raw’ string; (b) the initial sequence of
+PTB-style tokens input to the parser; (c) the parser-internal lattice of
+ERG-style tokens; (d) the full HPSG derivation
+([ItsdbDerivations](ItsdbDerivations)); (e) a simplified phrase
+structure tree, labeled with common category abbreviations
 ([ErgTrees](/ErgTrees)); (f) a logical-form meaning representation in
 Minimal Recursion Semantics (MRS; [MrsRfc](MrsRfc); and (g) a reduction
 of the MRS into variable-free Elementary Dependency Structures (EDS;
@@ -121,12 +123,14 @@ For immediate compatibility with much mainstream work, there is a
 conversion of the full HPSG analyses into bi-lexical syntactic and
 semantic dependencies, using a token-oriented, tab-separated file format
 inspired by the Shared Task of the 2008 Conference on Computational
-Language Learning (CoNLL), in the ‘conll/’ sub-directory. [Ivanova et
-al. (2012)](http://aclweb.org/anthology/W/W12/W12-3602.pdf) coin the
-terms Derivation Tree–Derived (DT) and MRS-Derived (DM) for word-to-word
-syntactic and semantic dependencies, respectively. Both these dependency
-views on [DeepBank](DeepBank) annotations are combined in the files
-below ‘conll/’, providing for each sub-section two variants, one using
-native ERG tokenization conventions, another using PTB-style tokens.
+Language Learning (CoNLL), packaged in the download file
+‘deepbank\_conll-1.0.tgz‘, and reside in the ‘conll/’ sub-directory.
+[Ivanova et al. (2012)](http://aclweb.org/anthology/W/W12/W12-3602.pdf)
+coin the terms Derivation Tree–Derived (DT) and MRS-Derived (DM) for
+word-to-word syntactic and semantic dependencies, respectively. Both
+these dependency views on [DeepBank](DeepBank) annotations are combined
+in the files below ‘conll/’, providing for each sub-section two
+variants, one using native ERG tokenization conventions, another using
+PTB-style tokens.
 
 # Combining DeepBank with Other DELPH-IN Tools
