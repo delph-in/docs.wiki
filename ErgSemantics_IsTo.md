@@ -1,6 +1,9 @@
 # ESD Test Suite Examples
 
     Abrams is to arrive.
+    This dog is guard the tobacco.
+    The dog who is to guard the tobacco arrived.
+    The dog to guard the tobacco arrived.
 
 # Linguistic Characterization
 
@@ -8,7 +11,7 @@ Huddleston & Pullum (2002) describe this construction in terms of a
 ‘quasi-modal’ use of the verb *be* (p.113). This verb has all of the
 ordinary auxiliary properties, shares with the modals the further
 property of only appearing in finite forms. H&P further characterize its
-meaning as ‘modal’, without further elaboration.
+meaning as ‘modal’, without further elaboration. To check:
 
 # Motivating Examples
 
