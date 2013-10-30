@@ -1,6 +1,5 @@
 # ESD Test Suite Examples
 
-    Abrams is to arrive.
     This dog is guard the tobacco.
     The dog who is to guard the tobacco arrived.
     The dog to guard the tobacco arrived.
