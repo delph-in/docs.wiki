@@ -28,8 +28,21 @@ suspect that the phrase structure rule behind it is also used in other
 cases. In rules-with-ex.txt, we also turn up ‘The person to sleep is
 Sandy.’ Is this to be considered the same phenomenon, semantically?
 
-    This plumber is to fix the sink.
+    The plumber coming at 10 is to fix the sink.
     The plumber to fix the sink is coming at 10.
+
+Akin to:
+
+    The small dog is angry.
+    The angry dog is small.
+
+Same in terms of bilexical dependencies, once we drop the info about
+labels/quantifiers.
+
+Clearer example (clear paraphrases):
+
+    The plumber to fix the sink is coming at 10.
+    The plumber who is to fix the sink is coming at 10.
 
 # Grammar Version
 
