@@ -18,10 +18,11 @@ second, modifying nominal. The LTOP of the whole NP is the label of the
 
 -   Parentheticals may be ambiguous: "Abrams (the dog) arrived" or "My
     dog (no joke) was on TV"
+
 -   Titles may look like apposition, but are not: contrast "professor
     Kim Smith" with "the professor Kim Smith", where the first is a
-    title construction (see Compounding), while the second is
-    apposition.
+    title construction (see [Compounding](ErgSemantics_Compounding)),
+    while the second is apposition.
 
 # MRS Fingerprints
 
