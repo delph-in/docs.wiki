@@ -62,6 +62,8 @@ with identical (or very similar) synopses.
 -   [Imperatives](ErgSemantics_Imperatives): ‘pronoun\_q’ ‘pron’ (plus
     SFORCE)
 
+-   Implicit Quantification (of singulars as well as plural/mass)
+
 -   Instrumental Relatives: ‘with\_p\_rel’
 
 -   [Is-To Construction](ErgSemantics_IsTo): ‘eventuality’
