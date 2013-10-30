@@ -39,7 +39,7 @@ linguistic examples, we distilled the following list of semantic
 phenomena, of which many correspond to one ‘cluster’ of grammar entities
 with identical (or very similar) synopses.
 
--   Apposition: ‘appos’, ‘appos’ ‘udef\_q’
+-   [Apposition](ErgSemantics_Apposition): ‘appos’, ‘appos’ ‘udef\_q’
 
 -   [Compounding](ErgSemantics_Compounding): ‘compound’,
     ‘compound\_name’, variants with zero or one extra ‘udef\_q’,
