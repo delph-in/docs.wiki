@@ -62,7 +62,9 @@ with identical (or very similar) synopses.
 -   [Imperatives](ErgSemantics_Imperatives): ‘pronoun\_q’ ‘pron’ (plus
     SFORCE)
 
--   Implicit Quantification (of singulars as well as plural/mass)
+-   Implicit Quantification (of singulars as well as plural/mass, also
+    names): Implemented by many separate cx which are also implementing
+    other phenomena (compounding, appos, ...)
 
 -   Instrumental Relatives: ‘with\_p\_rel’
 
