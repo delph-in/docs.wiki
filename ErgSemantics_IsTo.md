@@ -16,12 +16,10 @@ Differentiate from instrumental relatives.
 
 # MRS Fingerprints
 
-FIXME: How are we representing HCONS in the fingerprints?
-
     eventuality(ARG1: h1)
     h2:_(ARG0: e)
 
-    h1 qeq h2
+    { h1 =q h2 }
 
 # Open Questions
 
