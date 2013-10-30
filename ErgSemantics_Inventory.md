@@ -39,12 +39,11 @@ linguistic examples, we distilled the following list of semantic
 phenomena, of which many correspond to one ‘cluster’ of grammar entities
 with identical (or very similar) synopses.
 
--   [Apposition](ErgSemantics_Apposition): ‘appos’, ‘appos’ ‘udef\_q’
+-   [Apposition](ErgSemantics_Apposition): ‘appos’,
 
 -   [Compounding](ErgSemantics_Compounding): ‘compound’,
-    ‘compound\_name’, variants with zero or one extra ‘udef\_q’,
-    including titles and N-ed (J-N\_CRD-T\_C cuts across compounding and
-    coordination)
+    ‘compound\_name’, including titles and N-ed (J-N\_CRD-T\_C cuts
+    across compounding and coordination)
 
 -   Conditionals: ‘\_if\_x\_then’
 
@@ -57,24 +56,25 @@ with identical (or very similar) synopses.
 
 -   Foreign Expressions: ‘fw\_seq’
 
--   Fragments: ‘unknown’ (optional ‘udef\_q’)
+-   Fragments: ‘unknown’
 
 -   [Imperatives](ErgSemantics_Imperatives): ‘pronoun\_q’ ‘pron’ (plus
     SFORCE)
 
--   Implicit Quantification (of singulars as well as plural/mass, also
-    names): Implemented by many separate cx which are also implementing
-    other phenomena (compounding, appos, ...)
+-   Implicit Quantification:  ‘number\_q’, ‘proper\_q’, ‘udef\_q’ (of
+    singulars as well as plural/mass, also names): Implemented by many
+    separate cx which are also implementing other phenomena
+    (compounding, appos, ...), (including cardinal
+    adjectives: NUM\_DET\_C)
 
 -   Instrumental Relatives: ‘with\_p\_rel’
 
 -   [Is-To Construction](ErgSemantics_IsTo): ‘eventuality’
 
--   Measure Phrases: ‘measure\_rel’ ‘udef\_q’
+-   Measure Phrases: ‘measure\_rel’
 
--   Nominalization: ‘nominalization’ (optional ‘udef\_q’), including
-    some non-gerunds and WH nominalization (need to look at relation to
-    free relatives)
+-   Nominalization: ‘nominalization’, including some non-gerunds and
+    WH nominalization (need to look at relation to free relatives)
 
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
@@ -82,15 +82,13 @@ with identical (or very similar) synopses.
 -   NP Adverbials (‘today’, ‘three days’ ‘every time he arrives’):
     ‘loc\_nonsp’
 
--   Number Expressions: ‘num\_seq’ ‘udef\_q’ (for numeral juxtaposition)
+-   Number Expressions: ‘num\_seq’(for numeral juxtaposition)
 
--   One Anaphora: ‘generic\_entity’ (with or without ‘udef\_q’) (check
-    H&P)
+-   One Anaphora: ‘generic\_entity’ (check H&P)
 
--   Parentheticals: ‘parenthetical’ (with or without ‘udef\_q’)
+-   Parentheticals: ‘parenthetical’
 
--   Partitives: ‘part\_of’ (with or without ‘udef\_q’) (maybe related to
-    One Anaphora)
+-   Partitives: ‘part\_of’ (maybe related to One Anaphora)
 
 -   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
     e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
@@ -98,10 +96,6 @@ with identical (or very similar) synopses.
 
 -   Time Expressions: ‘of\_p’ ‘def\_explicit’ ‘def\_implicit’ (‘June
     third’, ‘Tuesday afternoon’)
-
--   Unexpressed Quantifiers: ‘number\_q’, ‘proper\_q’, ‘udef\_q’
-    (including ones introduced by coordination constructions) (including
-    cardinal adjectives: NUM\_DET\_C)
 
 -   Vocatives: ‘addressee’
 
