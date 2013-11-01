@@ -143,9 +143,10 @@ as a participating institution in the ongoing QTLeap project.
 We are grateful to the [Erasmus Mundus European Masters Program in
 Language and Communication Technologies](http://lct-master.org/) (LCT,
 EM Grant Number: 2007-0060) for financial support of the project in
-Saarbrucken, and to the [WeSearch: Language Technology for the
+Saarbrücken, and to the [WeSearch: Language Technology for the
 Web](http://www.mn.uio.no/ifi/english/research/projects/wesearch/)
-project for support of the contributions made at the University of Oslo.
+project for support of the contributions made at the University of Oslo
+and, in part, funding of work at Stanford.
 
 We are equally grateful to the following student annotators for their
 diligent and patient work. All remaining errors in the treebank are of
