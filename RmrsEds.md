@@ -22,7 +22,10 @@ DELPH-IN, applications of EDS (or its reduction into bi-lexical
 dependencies) like the experiments of [Jones, et al.
 (2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf) suggest a
 growing community interest in parsing into graph-shaped target
-representations.
+representations. For example, this is seen in the inclusion of
+EDS-derived bi-lexical dependencies in [Task
+8](http://alt.qcri.org/semeval2014/task8/) of the 2014 SemEval
+Conference.
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
