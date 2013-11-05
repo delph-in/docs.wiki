@@ -67,7 +67,8 @@ with identical (or very similar) synopses.
     (compounding, appos, ...), (including cardinal
     adjectives: NUM\_DET\_C)
 
--   Instrumental Relatives: ‘with\_p\_rel’
+-   [Instrumental
+    Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
 
 -   [Quasi-Modal Infinitival Construction](ErgSemantics_IsTo):
     ‘eventuality’
