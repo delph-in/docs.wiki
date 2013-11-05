@@ -69,8 +69,8 @@ with identical (or very similar) synopses.
 
 -   Instrumental Relatives: ‘with\_p\_rel’
 
--   [Quasi-Modal Infinitival
-    Construction](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
+-   [Quasi-Modal Infinitival Construction](ErgSemantics_IsTo):
+    ‘eventuality’
 
 -   Measure Phrases: ‘measure\_rel’
 
