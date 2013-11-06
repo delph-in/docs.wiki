@@ -70,9 +70,6 @@ with identical (or very similar) synopses.
 -   [Instrumental
     Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
 
--   [Quasi-Modal Infinitival
-    Construction](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
-
 -   Measure Phrases: ‘measure\_rel’
 
 -   Nominalization: ‘nominalization’, including some non-gerunds and
@@ -91,6 +88,9 @@ with identical (or very similar) synopses.
 -   Parentheticals: ‘parenthetical’
 
 -   Partitives: ‘part\_of’ (maybe related to One Anaphora)
+
+-   [Quasi-Modal Infinitival
+    Construction](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
 
 -   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
     e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
