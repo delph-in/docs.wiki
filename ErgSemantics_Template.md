@@ -12,6 +12,10 @@
 
 # MRS Fingerprints
 
+# Interactions
+
+-   Noteworthy interactions with other semantic phenomena
+
 # Open Questions
 
 # Grammar Version
