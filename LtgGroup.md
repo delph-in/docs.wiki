@@ -30,7 +30,7 @@
 
 -   [JonathonRead](/JonathonRead)
 
--   [ArneSkjarlholt](/ArneSkjarlholt)
+-   [ArneSkjarholt](/ArneSkjarholt)
 
 -   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
