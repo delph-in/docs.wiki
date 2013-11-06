@@ -30,12 +30,21 @@ complement of the copula. Quasi-modal infinitival examples:
 
 # MRS Fingerprints
 
-\[In progress\]
+    h0:with_p(ARG1: e2, ARG2: x3)
+    h0:_(ARG0: e2)
+    h0:_(ARG0: x3)
 
 # Open Questions
 
 -   Are there both wh- and non-wh variants of these?
 -   Is it true that we don't see these as complements of the copula?
+-   The fingerprints as written assert that the instrumental
+    relationship is always with respect to the highest clause in the
+    relative. I think this is true; is it?
+
+<!-- -->
+
+    Money to convince Kim to buy the dog arrive.
 
 # Grammar Version
 
