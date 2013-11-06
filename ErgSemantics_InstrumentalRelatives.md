@@ -46,6 +46,10 @@ complement of the copula. Quasi-modal infinitival examples:
 
     Money to convince Kim to buy the dog arrive.
 
+-   The label-sharing between head noun and verb is characteristic of
+    relative clauses in general. Does it belong as part of these
+    fingerprints?
+
 # Grammar Version
 
 ERG 1212
