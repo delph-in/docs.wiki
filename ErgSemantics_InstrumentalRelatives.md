@@ -1,0 +1,42 @@
+# ESD Test Suite Examples
+
+    Money to buy the dog arrived.
+
+# Linguistic Characterization
+
+Instrumental relative clauses are a subtype of infinitival relative
+clauses. Their distinguishing feature is in the connection between the
+head noun and the relative clause: in this construction, the head noun
+fills the role of an instrumental adjunct with respect to the relative
+clause. There is no lexical item carrying the instrumental semantics,
+however. This is provided by the construction (as **with\_p**).
+
+# Motivating Examples
+
+The treebanked examples for this phenomenon range from ones where
+**with\_p** seems a natural paraphrase to more subtle examples:
+
+    It's your turn to sing.
+    Give her time to miss you.
+
+This construction is distinguished from [quasi-modal
+infinitivals](ErgSemantics_QuasiModalInfinitivals) in the relationship
+between the head noun and the relative clause, and in that the
+quasi-modal infinitivals but not instrumental relatives can serve as the
+complement of the copula. Quasi-modal infinitival examples:
+
+    The plumber to fix the sink is coming at 10.
+    The plumber who is to fix the sink is coming at 10.
+
+# MRS Fingerprints
+
+\[In progress\]
+
+# Open Questions
+
+-   Are there both wh- and non-wh variants of these?
+-   Is it true that we don't see these as complements of the copula?
+
+# Grammar Version
+
+ERG 1212
