@@ -50,7 +50,8 @@ complement of the copula. Quasi-modal infinitival examples:
     relative clauses in general. Does it belong as part of these
     fingerprints?
 
--   Relationship between **with\_p** and **\_with\_p**
+-   Need a better label for **with\_p**, since not all of these can be
+    paraphrased with *with*.
 
 # Grammar Version
 
