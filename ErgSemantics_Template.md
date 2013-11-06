@@ -14,7 +14,8 @@
 
 # Interactions
 
--   Noteworthy interactions with other semantic phenomena
+-   Noteworthy interactions with other semantic phenomena (such as a
+    generator-input creator might need to know about)
 
 # Open Questions
 
