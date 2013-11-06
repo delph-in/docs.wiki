@@ -23,6 +23,8 @@ our version of them.\]
 
 -   Scopal Operators
 
+-   gpred v. realpred (convention or technical element?)
+
 # High-Level Phenomena
 
 The following list of candidate semantic phenomena originates from a
