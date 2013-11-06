@@ -15,7 +15,8 @@
 # Interactions
 
 -   Noteworthy interactions with other semantic phenomena (such as a
-    generator-input creator might need to know about)
+    generator-input creator might need to know about); interphenomenal
+    well-formedness constraints
 
 # Open Questions
 
