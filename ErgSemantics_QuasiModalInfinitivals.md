@@ -1,6 +1,6 @@
 # ESD Test Suite Examples
 
-    This dog is guard the tobacco.
+    This dog is to guard the tobacco.
     The dog who is to guard the tobacco arrived.
     The dog to guard the tobacco arrived.
 
