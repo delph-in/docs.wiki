@@ -119,7 +119,7 @@ with identical (or very similar) synopses.
     clausal right-hand side arguments), ‘\_be\_v\_do’, ‘cop\_id’,
     ‘\_colon\_v\_id’
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
--   Possessives
+-   Possessives:
 -   Proper Names:
 -   WH Words:
 -   Pro-verbs (do so):
