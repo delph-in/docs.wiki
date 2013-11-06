@@ -70,8 +70,8 @@ with identical (or very similar) synopses.
 -   [Instrumental
     Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
 
--   [Quasi-Modal Infinitival Construction](ErgSemantics_IsTo):
-    ‘eventuality’
+-   [Quasi-Modal Infinitival
+    Construction](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
 
 -   Measure Phrases: ‘measure\_rel’
 
