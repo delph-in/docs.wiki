@@ -92,8 +92,8 @@ with identical (or very similar) synopses.
 
 -   Partitives: ‘part\_of’ (maybe related to One Anaphora)
 
--   [Quasi-Modal Infinitival
-    Construction](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
+-   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
+    ‘eventuality’
 
 -   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
     e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
@@ -153,3 +153,9 @@ would lead to the expected representations.
 -   Relative Clause Extraposition: ‘relative\_mod’ (arguably should be
     fully parallel to non-extraposed relative clauses)
 -   Tag Questions: ‘ne\_x’ ‘id’
+
+# More Information
+
+-   [ErgSemantics](ErgSemantics) main page
+
+-   [How to cite this work](ErgSemantics_HowToCite)
