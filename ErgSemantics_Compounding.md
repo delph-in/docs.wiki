@@ -73,6 +73,8 @@ local dogs* \[3\]:
       h2:_and_c(L-HNDL h0, R-HNDL h1)
       h2:_(ARG0 x1)
 
+# Interactions
+
 # Open Questions
 
 Seeing that proper name heads in compound construction can be
@@ -80,3 +82,12 @@ unambiguously identified by their (proper\_q) quantifier, distinguishing
 compound\_name from compound seems redundant.
 
 # Grammar Version
+
+# More Information
+
+-   [ErgSemantics](ErgSemantics) main page
+
+-   [Inventory](ErgSemantics_Inventory) of semantic phenomena (to be)
+    documented
+
+-   [How to cite this work](ErgSemantics_HowToCite)
