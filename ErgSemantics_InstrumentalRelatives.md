@@ -34,6 +34,8 @@ complement of the copula. Quasi-modal infinitival examples:
     h0:_(ARG0: e2)
     h0:_(ARG0: x3)
 
+# Interactions
+
 # Open Questions
 
 -   Are there both wh- and non-wh variants of these?
@@ -56,3 +58,12 @@ complement of the copula. Quasi-modal infinitival examples:
 # Grammar Version
 
 ERG 1212
+
+# More Information
+
+-   [ErgSemantics](ErgSemantics) main page
+
+-   [Inventory](ErgSemantics_Inventory) of semantic phenomena (to be)
+    documented
+
+-   [How to cite this work](ErgSemantics_HowToCite)
