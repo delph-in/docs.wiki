@@ -45,6 +45,8 @@ index of the Nbar:
     udef_q(ARG0 x2)
     _(ARG0 x2)
 
+# Interactions
+
 # Open Questions
 
 This analysis introducing a two-place relation is problematic, since its
@@ -64,3 +66,12 @@ that of the appositive nominal.
 # Grammar Version
 
 -   1212
+
+# More Information
+
+-   [ErgSemantics](ErgSemantics) main page
+
+-   [Inventory](ErgSemantics_Inventory) of semantic phenomena (to be)
+    documented
+
+-   [How to cite this work](ErgSemantics_HowToCite)
