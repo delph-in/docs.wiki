@@ -125,6 +125,8 @@ TODO: Index phenomena descriptions by gpreds which appear in them.
 
 # How to Cite this Work
 
+-   [How to cite this work](ErgSemantics_HowToCite)
+
 # Links
 
 -   [The emerging inventory](ErgSemantics_Inventory)
