@@ -10,8 +10,11 @@ Main topics of this discussion:
 Domain and genre adaptation of PET parser is required.
 
 First of all, the clear definition of the terms domain and genre should
-be formulated. The next question is which part of the parser to adapt:
-statistical elements or the grammar?
+be formulated. One of the articles where authors operate with these
+terms is (Wolters and Kirsten, 1999).
+
+The next question is which part of the parser to adapt: statistical
+elements or the grammar?
 
 There is a related work about supertagging. However in the current
 implementation the supertagger is not used for disambiguation.
@@ -24,9 +27,11 @@ It is necessary to look at the errors on the in- and out-of-domain data
 separately and find out whether we have problems related to the lexical
 level or to the constructions.
 
-Related work: ØVRELID and SKJÆRHOLT (2012) looked at clustering (Brown
-clusters) for Web Data. Quatify the distinction between genre and
-domain. Another relevant research is reported in ["Large-Scale Syntactic
+ØVRELID and SKJÆRHOLT (2012) looked at clustering (Brown clusters) for
+Web Data.
+
+It would be beneficial to quantify the distinction between genre and
+domain. Some relevant research is reported in ["Large-Scale Syntactic
 Processing: Parsing the Web" 2009 JHU CLSP
 Workshop](http://www.cl.cam.ac.uk/~ah433/jhu09.pdf). How to define how
 different the domains are and the styles are? Plank and van Noord (2011)
@@ -58,3 +63,25 @@ Candidate statistical modules for adaptation:
 -   ubertagger
 -   dependency parser (for pruning the search space of HPSG parser)
 -   parse ranker
+
+# References
+
+-   Maria Wolters and Mathias Kirsten. Exploring the Use of Linguistic
+    Features in Domain and Genre Classification. EACL'99
+
+<http://acl.ldc.upenn.edu/E/E99/E99-1019.pdf>
+
+-   Baldwin et al. How Noisy Social Media Text, How Diffrnt Social Media
+    Sources?
+
+<http://aclweb.org/anthology//I/I13/I13-1041.pdf>
+
+-   Barbara Plank, Gertjan van Noord: Effective Measures of Domain
+    Similarity for Parsing. ACL 2011
+
+<http://aclweb.org/anthology//P/P11/P11-1157.pdf>
+
+-   Lilja ØVRELID and Arne SKJÆRHOLT. Lexical categories for improved
+    parsing of web data
+
+<http://aclweb.org/anthology/C/C12/C12-2088.pdf>
