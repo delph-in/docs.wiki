@@ -40,9 +40,12 @@ require different types of adaptations.
 
 Candidate types of adaptation:
 
-\* Grammar adaptation (e.g. in Foster's work about adaptation to
-football Tim lexi on lexical normalization trying to edit the text \*
-pre-processing (we must keep the raw text)
+-   Grammar adaptation (e.g. in Foster's work about adaptation to
+    football
+
+Tim lexi on lexical normalization trying to edit the text
+
+-   pre-processing (we must keep the raw text)
 
 In some cases grammar adaptation and preprocessing are close to each
 other and it does not matter where to make the change. For example,
@@ -54,5 +57,7 @@ then the statistical ranker decides which tree to choose.
 
 Candidate statistical modules for adaptation:
 
-\* PoS-tagger \* ubertagger \* dependency parser (for pruning the search
-space of HPSG parser) \* parse ranker
+-   PoS-tagger
+-   ubertagger
+-   dependency parser (for pruning the search space of HPSG parser)
+-   parse ranker
