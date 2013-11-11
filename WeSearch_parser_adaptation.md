@@ -40,11 +40,8 @@ require different types of adaptations.
 
 Candidate types of adaptation:
 
--   Grammar adaptation (e.g. in Foster's work about adaptation to
-    football
-
-Tim lexi on lexical normalization trying to edit the text
-
+-   Grammar adaptation (e.g. Foster et al. (2011); Baldwin et al.
+    (2013))
 -   pre-processing (we must keep the raw text)
 
 In some cases grammar adaptation and preprocessing are close to each
