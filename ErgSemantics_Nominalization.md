@@ -2,6 +2,7 @@
 
     To bark bothers Browne.
     Chasing the cat is old.
+    What the dog chased bothers Browne.
 
 # Linguistic Characterization
 
