@@ -18,6 +18,10 @@
     generator-input creator might need to know about); interphenomenal
     well-formedness constraints
 
+# Reflections
+
+-   Notes on composition or other further thoughts
+
 # Open Questions
 
 # Grammar Version
