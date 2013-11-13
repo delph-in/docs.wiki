@@ -123,6 +123,11 @@ common nouns and quantifiers.
 
 TODO: Index phenomena descriptions by gpreds which appear in them.
 
+# Open Questions
+
+-   Articulate the principle behind how many exemplars to include per
+    phenomenon
+
 # How to Cite this Work
 
 -   [How to cite this work](ErgSemantics_HowToCite)
