@@ -6,7 +6,7 @@ In an informal, grass-roots development (with partial support from the
 might call documentation of the downstream interface.
 
 This page and its descendants, for the time being at least, very much
-represent work in progress.
+represent work in progress. Read on at your risk.
 
 # Fundamentals
 
