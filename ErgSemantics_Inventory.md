@@ -74,9 +74,9 @@ with identical (or very similar) synopses.
 
 -   Measure Phrases: ‘measure\_rel’
 
--   Nominalization: ‘nominalization’, including verbal and nominal
-    gerunds as well as some non-gerunds and WH nominalization (need to
-    look at relation to free relatives)
+-   [Nominalization](ErgSemantics_Nominalization): ‘nominalization’,
+    including verbal and nominal gerunds as well as some non-gerunds and
+    WH nominalization (need to look at relation to free relatives)
 
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
