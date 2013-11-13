@@ -29,9 +29,8 @@ conjoined.
 The phenomenon can be sub-divided according to the (semantic) types of
 the head and modifier. The most basic instances, arguably, involve
 non-quantified or quantified modifiers to a nominal head, e.g. *garden
-dog* \[3\] and *Abrams picture* \[3\], respectively.
+dog* and *Abrams picture* \[3\], respectively.
 
-      [3]
       h0:compound(ARG1 x1, ARG2 x2)
       h0:_(ARG0 x1)
       _(ARG0 x2)
