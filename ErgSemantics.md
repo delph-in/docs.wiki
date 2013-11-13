@@ -104,20 +104,20 @@ like the following:
 
       h0:compound(ARG1 x1, ARG2 x2)
       h0:_(ARG0 x1)
-      udef_q(ARG0 x2)
       _(ARG0 x2)
 
 In other words, the phenomenon is characterized by the appearance of the
-two-place compound relation and a covert quantifier, linking together
-another two EPs in the configuration indicated by the shared label h0
-(of the compound head and the two-place modifier relation) and the
-shared referential indices x1 and x2. We do not include the =q handle
-constraint holding between the udef\_q and the EP introducing x2
-(corresponding to *garden* in our example), because this part of the
-semantic analysis of the compound construction follows from the analyses
-of separate phenomena (though ones that are typically co-present with
-this type of compounding), i.e. general ERG assumptions about the
-representations of common nouns and quantifiers.
+two-place compound relation, linking together another two EPs in the
+configuration indicated by the shared label h0 (of the compound head and
+the two-place modifier relation) and the shared referential indices x1
+and x2. We do not include the covert quantifier required when the
+modifier is a non-quantified nominal, or the =q handle constraint
+holding between the udef\_q and the EP introducing x2 (corresponding to
+*garden* in our example), because this part of the semantic analysis of
+the compound construction follows from the analyses of separate
+phenomena (though ones that are typically co-present with this type of
+compounding), i.e. general ERG assumptions about the representations of
+common nouns and quantifiers.
 
 # gpred Index
 
