@@ -31,11 +31,7 @@ the head and modifier. The most basic instances, arguably, involve
 non-quantified or quantified modifiers to a nominal head, e.g. *garden
 dog* \[3\] and *Abrams picture* \[3\], respectively.
 
-      h0:compound(ARG1 x1, ARG2 x2)
-      h0:_(ARG0 x1)
-      udef_q(ARG0 x2)
-      _(ARG0 x2)
-
+      [3]
       h0:compound(ARG1 x1, ARG2 x2)
       h0:_(ARG0 x1)
       _(ARG0 x2)
@@ -62,6 +58,8 @@ the ARG1 in the compound relation, e.g. for *tobacco-happy* \[3\]:
       udef_q(ARG0 x1)
       _(ARG0 x1)
 
+# Interactions
+
 When conjoining different types of modifiers (to a nominal head),
 compounding and coordination interact in syntactically subtle ways, but
 result in a comparatively straightfoward semantics, e.g. for *state and
@@ -72,8 +70,6 @@ local dogs* \[3\]:
       h1:_(ARG0 e1, ARG1 x1)
       h2:_and_c(L-HNDL h0, R-HNDL h1)
       h2:_(ARG0 x1)
-
-# Interactions
 
 # Open Questions
 
