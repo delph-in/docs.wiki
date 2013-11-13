@@ -60,8 +60,7 @@ with identical (or very similar) synopses.
 
 -   Fragments: ‘unknown’
 
--   [Imperatives](ErgSemantics_Imperatives): ‘pronoun\_q’ ‘pron’ (plus
-    SFORCE)
+-   Imperatives: ‘pronoun\_q’ ‘pron’ (plus SFORCE)
 
 -   Implicit Quantification:  ‘number\_q’, ‘proper\_q’, ‘udef\_q’ (of
     singulars as well as plural/mass, also names): Implemented by many
