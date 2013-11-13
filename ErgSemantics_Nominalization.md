@@ -1,6 +1,7 @@
 # ESD Test Suite Examples
 
-To bark bothers Browne. Chasing the cat is old.
+    To bark bothers Browne.
+    Chasing the cat is old.
 
 # Linguistic Characterization
 
@@ -35,9 +36,10 @@ to introduce the expected nominal entity.
 
 # MRS Fingerprints
 
-h0:nominalization(ARG0 x1, ARG1 h1) h2:\_(ARG0 e)
+    h0:nominalization(ARG0 x1, ARG1 h1)
+    h2:_(ARG0 e)
 
-{ h1 =q h2 }
+    { h1 =q h2 }
 
 # Interactions
 
