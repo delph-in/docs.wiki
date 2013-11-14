@@ -34,6 +34,8 @@ link RMRS to other annotations, including RMRS from different sources.
 
 And some [Frequently Asked Questions](RmrsFaq).
 
+And a compilation of [discussions](RmrsDiscussions).
+
 For computing equivalence (i.e. isomorphism) of two MRSs (note, not
 accounting for RMRS), please see [MrsIsomorphism](MrsIsomorphism).
 
