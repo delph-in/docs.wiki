@@ -41,13 +41,15 @@ them.
 -   [ErgSemantics](ErgSemantics)
 
 A seemingly wellformed MRS that doesn't correspond to any English
-syntax. Is it realizable in some other exotic language?
+syntax. Is it realizable in some other exotic language? (Note that with
+the second "\_chase\_v\_1\_rel" deleted, it generates successfully with
+the ERG).
 
-    [ LTOP: h1 INDEX: e2
-      RELS: < [ udef_q_rel LBL: h3 ARG0: x4 RSTR: h5 BODY: h6 ],
-      [ udef_q_rel LBL: h7 ARG0: x8 RSTR: h9 BODY: h10 ],
-      [ "_cat_n_rel" LBL: h11 ARG0: x4 ],
-      [ "_mouse_n_rel" LBL: h12 ARG0: x8 ],
-      [ "_chase_v_rel" LBL: h13 ARG0: e2 ARG1: x4 ARG2: x8 ],
-      [ "_chase_v_rel" LBL: h13 ARG0: e14 ARG1: x8 ARG2: x4 ] >
+    [ LTOP: h1 INDEX: e2 [ e SF: prop TENSE: pres MOOD: indicative ]
+      RELS: < [ udef_q_rel LBL: h3 ARG0: x4 RSTR: h5 BODY: h6 ]
+      [ udef_q_rel LBL: h7 ARG0: x8 RSTR: h9 BODY: h10 ]
+      [ "_cat_n_1_rel" LBL: h11 ARG0: x4 ]
+      [ "_mouse_n_1_rel" LBL: h12 ARG0: x8 ]
+      [ "_chase_v_1_rel" LBL: h13 ARG0: e2 ARG1: x4 ARG2: x8 ]
+      [ "_chase_v_1_rel" LBL: h13 ARG0: e14 ARG1: x8 ARG2: x4 ] >
       HCONS: < h1 qeq h13 h5 qeq h11 h9 qeq h12 > ]
