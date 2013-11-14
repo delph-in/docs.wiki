@@ -5,6 +5,8 @@ is probably only partial, and additional links are welcome.
 -   From the [Fefor Summit](FeforTop) ([FeforRmrs](FeforRmrs)), June
     2006:
 
+    -   [FeforRmrs](FeforRmrs)
+
     -   [FeforScopingConstraints](FeforScopingConstraints)
 
     -   [FeforQuantifiers](FeforQuantifiers)
