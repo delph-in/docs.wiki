@@ -110,6 +110,4 @@ is probably only partial, and additional links are welcome.
         MRS](SaarlandSententialArgument)
 
 -   [AbbeyApposition](AbbeyApposition): Discussion of appositives,
-    non-restrictive relatives and related phenomena August 2013
-
--   [RmrsWellformedness](RmrsWellformedness)
+    non-restrictive relatives and related phenomena, August 2013
