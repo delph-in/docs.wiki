@@ -43,7 +43,8 @@ them.
 A seemingly wellformed MRS that doesn't correspond to any English
 syntax. Is it realizable in some other exotic language? (Note that with
 the second "\_chase\_v\_1\_rel" deleted, it generates successfully with
-the ERG).
+the ERG). Is there some additional wellformedness constraint that could
+be articulated to rule this one out?
 
     [ LTOP: h1 INDEX: e2 [ e SF: prop TENSE: pres MOOD: indicative ]
       RELS: < [ udef_q_rel LBL: h3 ARG0: x4 RSTR: h5 BODY: h6 ]
