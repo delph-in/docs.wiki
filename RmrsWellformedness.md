@@ -11,7 +11,7 @@ them.
 -   [RmrsSemi](RmrsSemi)
 
 -   Optionality of arguments: need to know how many roles an EP expects,
-    and provide dummy variables (i37, etc) to fill unrealized roles
+    and provide dummy variables (u37, etc) to fill unrealized roles
 
 # Cross-linguistic Constraints
 
