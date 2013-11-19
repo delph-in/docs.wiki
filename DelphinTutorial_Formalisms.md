@@ -34,7 +34,20 @@ processing requirements, informed by much earlier work on computational
 efficiency.
 
 DELPH-IN grammars are encoded in the Type Definition Language (**TDL**),
-a textual specification of type inheritance and constraints.
+a textual specification of type inheritance and constraints. The
+canonical reference for the DELPH-IN joint reference formalism is the
+appendix of the volume *Collaborative Language Engineering*:
+
+    @incollection{Copestake:02:CLE,
+     author = {Copestake, Ann},
+     title = {Definitions of Typed Feature Structures},
+     booktitle = {Collaborative Language Engineering},
+     editor = {Oepen, Stephan and Flickinger, Dan and Tsujii, {Jun-ichi} and Uszkoreit, Hans},
+     year = 2002,
+     pages = {227--230},
+     address = {Stanford, CA},
+     publisher = {CSLI Publications}
+    }
 
 # MRS: Minimal-Recursion Semantics
 
