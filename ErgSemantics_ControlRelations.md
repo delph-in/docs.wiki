@@ -45,7 +45,9 @@ argument positions of the control predicate, and similarly the shared
 argument can have different roles (at least ARG1 or ARG2) in the
 embedded clause, we find a few different sub-phenomena here:
 
--   *Kim tried to leave.*, *Kim is anxious to leave.*
+-   *Kim tried to leave.*
+
+-   *Kim is anxious to leave.*
 
 <!-- -->
 
