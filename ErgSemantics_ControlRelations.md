@@ -94,7 +94,7 @@ embedded clause, we find a few different sub-phenomena here:
 
 <!-- -->
 
-    h0:_(ARG0:e1, ARG2:x2, ARG2:h3)
+    h0:_(ARG0:e1, ARG2:x2, ARG3:h3)
     h4:_(ARG0:e5, ARG2:x2)
 
     { h3 =q h4 }
