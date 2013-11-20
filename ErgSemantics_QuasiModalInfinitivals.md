@@ -13,9 +13,9 @@ relative clauses (p.1068). The *be* verb has all of the ordinary
 auxiliary properties, shares with the modals the further property of
 only appearing in finite forms. H&P further characterize its meaning as
 ‘modal’, without further elaboration. In the ERG, the modal semantics is
-modeled with the **eventuality** relation, and this is associated with
-the infinitival clause, which may appear as the complement of
-(semantically empty) *be*.
+modeled with the eventuality relation, and this is associated with the
+infinitival clause, which may appear as the complement of (semantically
+empty) *be*.
 
 # Motivating Examples
 
@@ -23,14 +23,15 @@ Treating these two phenomena as semantically equivalent is motivated by
 the following pair of examples, which we judge to be paraphrases of each
 other and to which we assign the same semantic representation.
 
-    The plumber to fix the sink is coming at 10.
-    The plumber who is to fix the sink is coming at 10.
+-   *The plumber to fix the sink is coming at 10.*
+
+-   *The plumber who is to fix the sink is coming at 10.*
 
 We differentiate this use of infinitival clauses from the superficially
 similar [instrumental relatives](ErgSemantics_InstrumentalRelatives)
 like the following:
 
-    Money to buy the dog arrived.
+-   *Money to buy the dog arrived.*
 
 In instrumental relatives, as opposed to quasi-modal infinitivals, the
 head noun fills an instrumental role with respect to the relative
@@ -47,8 +48,8 @@ clause.
 
 # Open Questions
 
-Is **eventuality** the right pred to use here, or should this be
-assimilated to something more clearly modal?
+Is eventuality the right pred to use here, or should this be assimilated
+to something more clearly modal?
 
 # Grammar Version
 
