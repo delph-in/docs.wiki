@@ -127,6 +127,8 @@ embedded clause, we find a few different sub-phenomena here:
     the shared argument is ARG2?
 -   Can we generalize ARG roles in fingerprints to ARGn? 20-nov-2013
     suggestion: ARG1+ to refer to ARGn except ARG0, ARG0+ for ARGn
+-   Controlled ARG4?
+    -   *A team member tried to be traded to the Giants for a pitcher.*
 
 # Grammar Version
 
