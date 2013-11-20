@@ -56,7 +56,9 @@ embedded clause, we find a few different sub-phenomena here:
 
     { h3 =q h4 }
 
--   *Kim tried to be seen.*, *Kim is anxious to be seen.*
+-   *Kim tried to be seen.*
+
+-   *Kim is anxious to be seen.*
 
 <!-- -->
 
