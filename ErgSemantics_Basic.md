@@ -17,3 +17,19 @@ are at times noted as a CARG pseudo-role.
 There are three types of variables in MRS, *eventualities* (of type
 *e*<sub>''i''</sub>), instances (of type *x*<sub>''j''</sub>) and labels
 or handles (of type *h*<sub>''k''</sub>).
+
+# Intrinsic Arguments
+
+# Parameterized Relations
+
+# Non-Scopal Arguments
+
+# Scopal Arguments
+
+# Quantification
+
+# Logical Conjunction
+
+# Scopal Operators
+
+# Different Types of Predicates
