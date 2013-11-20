@@ -24,19 +24,25 @@ H&P?, Ross?)
 
 Shared argument is subject/ARG1 of matrix clause:
 
-    Kim tried to leave.
-    Kim refrained from laughing.
-    Kim will try and find it. ;; Note that this use of ‘and’ is treated as semantically empty.
+-   *Kim tried to leave.*
+
+-   *Kim refrained from laughing.*
+
+-   *Kim will try and find it.* ;; Note that this use of ‘and’ is
+    treated as semantically empty.
 
 Shared argument is non-subject of matrix clause:
 
-    Kim invited Sandy to stay.
-    Kim imagined Sandy taller.
+-   *Kim invited Sandy to stay.*
+
+-   *Kim imagined Sandy taller.*
 
 Control adjectives:
 
-    Kim is anxious to leave. ;; Shared argument is ARG1
-    It is easy for Kim to leave. ;; Shared argument is ARG2, clausal argument is ARG1
+-   *Kim is anxious to leave.* ;; Shared argument is ARG1
+
+-   *It is easy for Kim to leave.* ;; Shared argument is ARG2, clausal
+    argument is ARG1
 
 # MRS Fingerprints
 
