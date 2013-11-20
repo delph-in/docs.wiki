@@ -16,8 +16,9 @@ however. This is provided by the construction (as with\_p).
 The treebanked examples for this phenomenon range from ones where
 with\_p seems a natural paraphrase to more subtle examples:
 
--   It's your turn to sing.
--   Give her time to miss you.
+-   *It's your turn to sing.*
+
+-   *Give her time to miss you.*
 
 This construction is distinguished from [quasi-modal
 infinitivals](ErgSemantics_QuasiModalInfinitivals) in the relationship
@@ -25,8 +26,9 @@ between the head noun and the relative clause, and in that the
 quasi-modal infinitivals but not instrumental relatives can serve as the
 complement of the copula. Quasi-modal infinitival examples:
 
--   The plumber to fix the sink is coming at 10.
--   The plumber who is to fix the sink is coming at 10.
+-   *The plumber to fix the sink is coming at 10.*
+
+-   *The plumber who is to fix the sink is coming at 10.*
 
 # MRS Fingerprints
 
@@ -45,7 +47,7 @@ complement of the copula. Quasi-modal infinitival examples:
 -   The fingerprints as written assert that the instrumental
     relationship is always with respect to the highest clause in the
     relative. I think this is true; is it?
-    -   Money to convince Kim to buy the dog arrive.
+    -   *Money to convince Kim to buy the dog arrive.*
 
 -   The label-sharing between head noun and verb is characteristic of
     relative clauses in general. Does it belong as part of these
