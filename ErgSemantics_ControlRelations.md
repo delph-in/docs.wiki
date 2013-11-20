@@ -45,6 +45,8 @@ argument positions of the control predicate, and similarly the shared
 argument can have different roles (at least ARG1 or ARG2) in the
 embedded clause, we find a few different sub-phenomena here:
 
+------------------------------------------------------------------------
+
 -   *Kim tried to leave.*
 
 -   *Kim is anxious to leave.*
@@ -55,6 +57,8 @@ embedded clause, we find a few different sub-phenomena here:
     h4:_(ARG0:e5, ARG1:x2)
 
     { h3 =q h4 }
+
+------------------------------------------------------------------------
 
 -   *Kim tried to be seen.*
 
@@ -67,6 +71,8 @@ embedded clause, we find a few different sub-phenomena here:
 
     { h3 =q h4 }
 
+------------------------------------------------------------------------
+
 -   *Kim invited Sandy to stay.*
 
 <!-- -->
@@ -75,6 +81,8 @@ embedded clause, we find a few different sub-phenomena here:
     h4:_(ARG0:e5, ARG1:x2)
 
     { h3 =q h4 }
+
+------------------------------------------------------------------------
 
 -   *Kim invited Sandy to be heard.*
 
@@ -85,9 +93,15 @@ embedded clause, we find a few different sub-phenomena here:
 
     { h3 =q h4 }
 
+------------------------------------------------------------------------
+
 -   *It is easy for Kim to leave.*
 
-TODO
+<!-- -->
+
+    TODO
+
+------------------------------------------------------------------------
 
 # Interactions
 
