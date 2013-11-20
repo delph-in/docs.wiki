@@ -115,9 +115,7 @@ embedded clause, we find a few different sub-phenomena here:
     lexical binding of a long-distance dependency (akin to
     *tough*-adjectives).
 
-<!-- -->
-
-    I have boxes to get rid of.
+    -   *I have boxes to get rid of.*
 
 # Reflections
 
