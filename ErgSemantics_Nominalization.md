@@ -50,30 +50,30 @@ nominalized to introduce the expected nominal entity.
     the possessive-marked NP as their external argument, and should not
     introduce the underspecified two-place *poss* relation (though the
     1212 version of the ERG erroneously still does). Thus in *his
-    playfully chasing the cat* the index for his *is the the subject
-    argument (ARG1) of the chasing event, while in his being chased by
-    the cat* the role for his *is the ARG2, the external argument of the
-    passive verb phrase.*
+    playfully chasing the cat* the index for *his* is the the subject
+    argument (ARG1) of the chasing event, while in *his being chased by
+    the cat* the role for *his* is the ARG2, the external argument of
+    the passive verb phrase.
 
 -   Clausal complements: The ERG normally treats verbal complements as
     scopal arguments, with the predication of the embedding verb taking
     the handle of the verbal complement as its argument, both for full
-    finite clausalcomplements as in they thought the dog barked and for
-    verb phrases as in they wanted the dog to bark*. However, these
+    finite clausalcomplements as in *they thought the dog barked* and
+    for verb phrases as in *they wanted the dog to bark*. However, these
     verbal constituents undergo nominalization either when they are
-    subjects, as in that they bark should not surprise anyone*, or when
+    subjects, as in *that they bark should not surprise anyone*, or when
     they are (interrogative clause) complements of prepositions, as in
-    it depends on what the cat finds*. This asymmetry can be defended,
-    but is the topic of ongoing discussion, as noted below.*
+    *it depends on what the cat finds*. This asymmetry can be defended,
+    but is the topic of ongoing discussion, as noted below.
 
 # Open Questions
 
 -   Asymmetrical treatment of clausal arguments in different positions:
     [SaarlandSententialArgument](SaarlandSententialArgument)
 
--   Spurious ambiguity with one-word gerunds, as in complaining annoys
-    him where the subject could be elaborated either as the nominal
-    gerund "constant complaining *or as the verbal gerund constantly
+-   Spurious ambiguity with one-word gerunds, as in *complaining annoys
+    him* where the subject could be elaborated either as the nominal
+    gerund *constant complaining* or as the verbal gerund *constantly
     complaining*.
 
 # Grammar Version
