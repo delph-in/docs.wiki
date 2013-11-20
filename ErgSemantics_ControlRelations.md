@@ -45,35 +45,43 @@ argument positions of the control predicate, and similarly the shared
 argument can have different roles (at least ARG1 or ARG2) in the
 embedded clause: we find a few different sub-phenomena here:
 
-\* *Kim tried to leave.*, *Kim is anxious to leave.*
+-   *Kim tried to leave.*, *Kim is anxious to leave.*
+
+<!-- -->
 
     h0:_(ARG0:e1, ARG1:x2, ARG2:h3)
     h4:_(ARG0:e5, ARG1:x2)
 
     { h3 =q h4 }
 
-\* *Kim tried to be seen.*, *Kim is anxious to be seen.*
+-   *Kim tried to be seen.*, *Kim is anxious to be seen.*
+
+<!-- -->
 
     h0:_(ARG0:e1, ARG1:x2, ARG2:h3)
     h4:_(ARG0:e5, ARG2:x2)
 
     { h3 =q h4 }
 
-\* *Kim invited Sandy to stay.*
+-   *Kim invited Sandy to stay.*
+
+<!-- -->
 
     h0:_(ARG0:e1, ARG2:x2, ARG2:h3)
     h4:_(ARG0:e5, ARG1:x2)
 
     { h3 =q h4 }
 
-\* *Kim invited Sandy to be heard.*
+-   *Kim invited Sandy to be heard.*
+
+<!-- -->
 
     h0:_(ARG0:e1, ARG2:x2, ARG2:h3)
     h4:_(ARG0:e5, ARG2:x2)
 
     { h3 =q h4 }
 
-\* *It is easy for Kim to leave.*
+-   *It is easy for Kim to leave.*
 
 TODO
 
@@ -91,8 +99,6 @@ TODO
 
 # Open Questions
 
--   Why did I see some examples where the lower clause is represented
-    via its event rather than its handle?
 -   Are there any three-place adjectives where the clausal argument is
     ARG3 and the shared argument is ARG2?
 -   Are there any two-place verbs where the clausal argument is ARG1 and
