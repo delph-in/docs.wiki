@@ -36,17 +36,11 @@ dog* and *Abrams picture* \[3\], respectively.
       _(ARG0 x2)
 
 When the head is a proper name, a variant (but still underspecified)
-two-place relation is used (as of mid-2013; but see below). Otherwise, a
-parallel sub-division arises according to the type of modifier, e.g.
-*Kim Browne* \[2\] vs. *Professor Browne* \[2\]:
+two-place relation is used (as of mid-2013; but see below), e.g. *Kim
+Browne* or *Professor Browne*: \[2\]
 
       h0:compound_name(ARG1 x1, ARG2 x2)
       h0:_(ARG0 x1)
-      _(ARG0 x2)
-
-      h0:compound_name(ARG1 x1, ARG2 x2)
-      h0:_(ARG0 x1)
-      udef_q(ARG0 x2)
       _(ARG0 x2)
 
 With event heads, the structure is very similar, except for the type of
