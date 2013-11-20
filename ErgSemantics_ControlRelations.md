@@ -125,7 +125,8 @@ embedded clause, we find a few different sub-phenomena here:
     ARG3 and the shared argument is ARG2?
 -   Are there any two-place verbs where the clausal argument is ARG1 and
     the shared argument is ARG2?
--   Can we generalize ARG roles in fingerprints to ARGn?
+-   Can we generalize ARG roles in fingerprints to ARGn? 20-nov-2013
+    suggestion: ARG1+ to refer to ARGn except ARG0, ARG0+ for ARGn
 
 # Grammar Version
 
