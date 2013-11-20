@@ -106,23 +106,37 @@ with identical (or very similar) synopses.
 # Approximation of Phenomenon Inventory from Lexical Types
 
 -   Cardinal Adjectives and Number Names:
+
 -   (Closed) Clausal Complements:
+
 -   Color Adjectives and Names:
+
 -   Comparatives:
+
 -   Compositional Number Names:
--   Control Relations:
+
+-   [Control Relations](ErgSemantics_ControlRelations)
+
 -   Degree Specification (of Quantifiers, e.g. ‘nearly all’, ‘almost but
     not quite every’): \[moved from high level concepts, because it
     seems more like a linguistic analysis\]
+
 -   Existentials: ‘\_be\_v\_there’
+
 -   Generalized Quantifiers:
+
 -   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
     clausal right-hand side arguments), ‘\_be\_v\_do’, ‘cop\_id’,
     ‘\_colon\_v\_id’
+
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
+
 -   Possessives:
+
 -   Proper Names:
+
 -   WH Words:
+
 -   Pro-verbs (do so):
 
 # Other Semantic Phenomena
