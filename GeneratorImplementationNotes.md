@@ -72,6 +72,8 @@ from the viewpoint of generating with the ERG.
     factor of 2 *faster* than head-driven generation, so the LKB may
     stand to gain a considerable speed-up from this trivial change.
 
+(Following notes added by [GlennSlayden](GlennSlayden))
+
 -   When generating from parser outputs, lookup of lexical entries by
     predicate name requires some care because, by design, VPM
     round-trips are lossy with regard to a grammar's type *vs.* string
