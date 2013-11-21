@@ -71,3 +71,14 @@ from the viewpoint of generating with the ERG.
     out. According to my experiments, key-driven generation is nearly a
     factor of 2 *faster* than head-driven generation, so the LKB may
     stand to gain a considerable speed-up from this trivial change.
+
+-   When generating from parser outputs, lookup of lexical entries by
+    predicate name requires some care because, by design, VPM
+    round-trips are lossy with regard to a grammar's type *vs.* string
+    distinction. For **predicate names**, reverse VPM should prefer the
+    string when both type and string are available (e.g.
+    *\_week\_n\_1\_rel* in the ERG), whereas for **substructure
+    values**, reverse VPM should prefer type values (e.g. *3* in the
+    ERG). Of course, values for any features listed in the
+    'mrs-value-feats' (LKB) configuration setting (e.g. CARG) must
+    always be instantiated as strings.
