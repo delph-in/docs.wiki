@@ -80,9 +80,9 @@ from the viewpoint of generating with the ERG.
     *\_week\_n\_1\_rel* in the ERG), whereas for **substructure
     values**, reverse VPM should prefer type values (e.g. *3* in the
     ERG). Of course, values for any features listed in the
-    'mrs-value-feats' (LKB) configuration setting (e.g. CARG) must
-    always be instantiated as strings. Note that there may be additional
-    edge cases depending on how strings are added to the grammar. For
+    \*value-feats\* (LKB) configuration setting (e.g. CARG) must always
+    be instantiated as strings. Note that there may be additional edge
+    cases depending on how strings are added to the grammar. For
     example, if parsing the sentence "I have a pronoun\_q\_rel." causes
     *pronoun\_q\_rel* to be added to the grammar as a string, then
     following the heuristic above means that the string version will
@@ -91,3 +91,12 @@ from the viewpoint of generating with the ERG.
     grammar in the course of parsing or generating: if runtime strings
     are persisted in a global grammar singleton, then they may introduce
     side-effects to subsequent operations.
+
+-   There is also an interaction between reverse VPM and the
+    \*sem-relation-suffix\* configuration setting. Consider for example
+    generating from the parse of "Cats eat dog food," where the input
+    MRS contains *compound\_rel*. Although "compound" will be found the
+    lexicon as a word, interpreting this discovery as sanctioning
+    "compound\_rel" as a string PRED is not the correct result; in this
+    case, (contrary to the above heuristic) the *compound\_rel* type
+    should have precedence.
