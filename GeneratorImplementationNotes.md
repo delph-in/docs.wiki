@@ -81,4 +81,13 @@ from the viewpoint of generating with the ERG.
     values**, reverse VPM should prefer type values (e.g. *3* in the
     ERG). Of course, values for any features listed in the
     'mrs-value-feats' (LKB) configuration setting (e.g. CARG) must
-    always be instantiated as strings.
+    always be instantiated as strings. Note that there may be additional
+    edge cases depending on how strings are added to the grammar. For
+    example, if parsing the sentence "I have a pronoun\_q\_rel." causes
+    *pronoun\_q\_rel* to be added to the grammar as a string, then
+    following the heuristic above means that the string version will
+    incorrectly be set as the PRED of the quantifier rel. Finally, this
+    also points to a general problem with adding new strings to the
+    grammar in the course of parsing or generating: if runtime strings
+    are persisted in a global grammar singleton, then they may introduce
+    side-effects to subsequent operations.
