@@ -17,6 +17,10 @@ operator characters
 
 -   / (slash), indicates (optional) pos property;
 
+-   ? (question mark), Lucene-style single-character wild card;
+
+-   \* (asterisk), Lucene-style arbitrary sub-string wild card.
+
 -   \\ (backslash), escape character, suppressing operator status for
     all of the above.
 
@@ -28,3 +32,13 @@ technical reason to enforce these conventions, we will try to be robust
 and even allow something like
 
       x : + terrible[ ARG1 y ]y:crisis[]
+
+# Logical Operators
+
+      (
+       _light_a_1[ARG1 x]
+      |
+       _light_n_1[ARG0 y]
+       x:compound[ARG1 y]
+      )
+      x:_bulb_n_1
