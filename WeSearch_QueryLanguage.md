@@ -19,3 +19,12 @@ operator characters
 
 -   \\ (backslash), escape character, suppressing operator status for
     all of the above.
+
+It is conventional to separate descriptions of different nodes by
+whitespace, in fact typically even linebreaks; furthermore, the node
+identifier prefix (indicated by :) is conventionally not separated by
+white space from the node description. However, unless we find a
+technical reason to enforce these conventions, we will try to be robust
+and even allow something like
+
+      x : + terrible[ ARG1 y ]y:crisis[]
