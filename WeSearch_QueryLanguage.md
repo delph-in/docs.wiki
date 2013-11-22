@@ -23,8 +23,8 @@ operator characters
 
 -   \| (vertical bar), logical disjunction (see below);
 
--   { and \`}' (left and right curly braces), grouping of
-    sub-expressions (see below);
+-   { and } (left and right curly braces), grouping of sub-expressions
+    (see below);
 
 -   \\ (backslash), escape character, suppressing operator status for
     all of the above.
@@ -39,6 +39,10 @@ and even allow something like
       x : + terrible[ ARG1 y ]y:crisis[]
 
 # Logical Operators
+
+There is support for logical disjunction and grouping of
+sub-expressions, to control the scope of disjunction; by default,
+disjunction scopes at the highest possible level.
 
       (
        _light_a_1[ARG1 x]
