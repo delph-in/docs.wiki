@@ -17,9 +17,14 @@ operator characters
 
 -   / (slash), indicates (optional) pos property;
 
--   ? (question mark), Lucene-style single-character wild card;
+-   ? (question mark), Lucene-style single-character wildcard;
 
--   \* (asterisk), Lucene-style arbitrary sub-string wild card.
+-   \* (asterisk), Lucene-style arbitrary sub-string wildcard;
+
+-   \| (vertical bar), logical disjunction (see below);
+
+-   { and \`}' (left and right curly braces), grouping of
+    sub-expressions (see below);
 
 -   \\ (backslash), escape character, suppressing operator status for
     all of the above.
