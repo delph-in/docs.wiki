@@ -80,7 +80,7 @@ following suffixes:
 | \_c    | syntactic construction           |
 
 The table below contains an exhaustive inventory of the rules used in
-the ERG:
+the ERG (as of its 1111 release):
 
 ## Complete inventory of ERG rules
 
