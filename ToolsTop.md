@@ -62,7 +62,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
         generates a modified version of the grammar based on the changes
         (and allows you to convert back)
 
--   \[\[\|Converter\|<http://moin.delph-in.net/ToolsTop/converter.html>\]\]
+-   [Converter](http://moin.delph-in.net/ToolsTop/converter.html)
     ([AngelinaIvanova](AngelinaIvanova))
 
     -   Converts ERG derivatino tree to bilexical syntactic
