@@ -57,8 +57,16 @@ inside or outside.
 
 # Open Questions
 
-Are the tense constraints actually enforced? What about *If you sing, I
-will dance.*, for example?
+-   Are the tense constraints actually enforced? What about *If you
+    sing, I will dance.*, for example?
+
+-   Should non-clausal variants of phrases introduced by *if* be coerced
+    to the same clausal semantics? Consider *If chased, the dog will
+    bark.* or *If the victim, the dog will bark.* The grammar currently
+    does this coercion, and it seems justified for the predicative
+    phrases like *chased*, since we also see *If being chased, the dog
+    will bark.* where the complement of *if* is clearly a proposition,
+    but it's less clear with the NP-complement case.
 
 # Grammar Version
 
