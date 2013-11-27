@@ -78,6 +78,10 @@ inside or outside.
     straightforward, as in *If the victim, it seems like the dog always
     barks.*
 
+-   Should the semantics of *when* clauses be made the same or similar?
+    Consider *When the dog is angry, it barks.* alongside If the dog is
+    angry, it barks.*.*
+
 # Grammar Version
 
 -   1212
