@@ -27,7 +27,26 @@ eventualities, and NUM(ber) or PERS(on) on instances. Variable
 properties range over a fixed inventory of possible values, organized in
 a multiple-inheritance hierarchy to allow underspecification.
 
+Finally, *handle constraints* are an element of the MRS mechanics of
+scope underspecification, expressing a binary relation between two
+handles. The ERG limits itself to only one type of handle constraints,
+called ‘qeq’ (or =q), representing handle equality modulo quantifier
+insertion.
+
 # Intrinsic Arguments
+
+In the ERG, all elementary predications have an ARG0 role, providing the
+*intrinsic argument* of a relation, e.g. the instance variable
+introduced by the semantics of a nominal expression, or the eventuality
+corresponding to the semantics of a verbal expression in a
+(Neo-)Davidsonian representation. This intrinsic argument is at times
+also refered to as the *distinguished variable* (Oepen & Lønning, 2006)
+or *characteristic variable* (Copestake 2009).
+
+For what is quite likely a blend of linguistic and technical reasons,
+the ERG also introduces intrinstic variables in the semantics of, among
+others, adjectives, adverbs, and prepositions–eventualities in all three
+cases.
 
 # Parameterized Relations
 
