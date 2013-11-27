@@ -2,6 +2,12 @@
 
 resa is a syntactic evaluation tool that does not require processing to
 have been carried out over fixed sentence segmentation and tokenisation.
+Evaluation is carried out over triples of (start\_char, end\_char,
+label) which identify a span within a document by inter-character
+positions, and the assigned label (which differs according to the level
+of annotation). When there are no segmentation differences, phrase
+structure evaluation produces the same scores as evalb, for the same
+parameter files.
 
 The canonica citation for resa is:
 
