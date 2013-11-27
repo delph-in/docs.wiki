@@ -57,9 +57,6 @@ inside or outside.
 
 # Open Questions
 
--   Are the tense constraints actually enforced? What about *If you
-    sing, I will dance.*, for example?
-
 -   Should non-clausal variants of phrases introduced by *if* be coerced
     to the same clausal semantics? Consider *If chased, the dog will
     bark.* or *If the victim, the dog will bark.* The grammar currently
