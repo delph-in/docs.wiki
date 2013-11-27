@@ -47,8 +47,7 @@ with identical (or very similar) synopses.
     ‘compound\_name’, including titles and N-ed (J-N\_CRD-T\_C cuts
     across compounding and coordination)
 
--   [ErgSemantics/Conditionals](ErgSemantics_Conditionals):
-    ‘\_if\_x\_then’
+-   [Conditionals](ErgSemantics_Conditionals): ‘\_if\_x\_then’
 
 -   Coordination: ‘implicit\_conj’+ (need to look for relevant internal
     sub-divisions); one relevant sub-type ‘my friend and colleague' with
