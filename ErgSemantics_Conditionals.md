@@ -46,12 +46,15 @@ inside or outside.
 
 # Interactions
 
-\* In the inverted clause variant, negation of the auxiliary verb is not
-possible: *\*Hadn't the dog been angry, it would not have barked.*
+-   In the inverted clause variant, negation of the auxiliary verb is
+    not possible:
 
-\* The subjunctive form of the syntactic head verb in the dependent
-clause (in both variants) is the morphological past-tense form, though
-the semantics of the verb is not constrained to be in the past.
+*\*Hadn't the dog been angry, it would not have barked.*
+
+-   The subjunctive form of the syntactic head verb in the dependent
+    clause (in both variants) is the morphological past-tense form,
+    though the semantics of the verb is not constrained to be in the
+    past.
 
 # Open Questions
 
