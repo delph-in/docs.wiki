@@ -15,7 +15,10 @@ characterized by part of speech (verbs and adjectives) and argument
 structure patterns. While most of the argument structure variation is
 only syntactic (e.g., PP v. NP complements; base form VP complements v.
 *to*-marked VP complement v. progressive VP complements), there is still
-some variation at the semantic level.
+some variation at the semantic level. Control is distinguished from
+other configurations in which the same individual appears as the
+argument of multiple predicates by the relationship between the
+predicates themselves.
 
 TODO: Citations (Chomsky 1965, Rosenbaum 1967, Sag and Pollard 1991,
 H&P?, Ross?)
@@ -48,66 +51,16 @@ Control adjectives:
 
 Because the shared argument and clausal argument can each fill different
 argument positions of the control predicate, and similarly the shared
-argument can have different roles (at least ARG1 or ARG2) in the
-embedded clause, we find a few different sub-phenomena here:
+argument can have different roles in the embedded clause, if the
+fingerprints had to specify precise argument roles (ARGn), we would have
+many different sub-phenomena here. Instead, we make use of
+underspecified argument positions (see
+[ErgSemantics/Conventions](ErgSemantics_Conventions)).
 
-------------------------------------------------------------------------
-
--   *Kim tried to leave.*
-
--   *Kim is anxious to leave.*
-
-<!-- -->
-
-    h0:_(ARG0:e1, ARG1:x2, ARG2:h3)
-    h4:_(ARG0:e5, ARG1:x2)
+    _(ARG0:e1,ARG1+:x2,ARG1+:h3)
+    h4:_(ARG0:e5,ARG1+:x2)
 
     { h3 =q h4 }
-
-------------------------------------------------------------------------
-
--   *Kim tried to be seen.*
-
--   *Kim is anxious to be seen.*
-
-<!-- -->
-
-    h0:_(ARG0:e1, ARG1:x2, ARG2:h3)
-    h4:_(ARG0:e5, ARG2:x2)
-
-    { h3 =q h4 }
-
-------------------------------------------------------------------------
-
--   *Kim invited Sandy to stay.*
-
-<!-- -->
-
-    h0:_(ARG0:e1, ARG2:x2, ARG3:h3)
-    h4:_(ARG0:e5, ARG1:x2)
-
-    { h3 =q h4 }
-
-------------------------------------------------------------------------
-
--   *Kim invited Sandy to be heard.*
-
-<!-- -->
-
-    h0:_(ARG0:e1, ARG2:x2, ARG3:h3)
-    h4:_(ARG0:e5, ARG2:x2)
-
-    { h3 =q h4 }
-
-------------------------------------------------------------------------
-
--   *It is easy for Kim to leave.*
-
-<!-- -->
-
-    TODO
-
-------------------------------------------------------------------------
 
 # Interactions
 
@@ -125,8 +78,6 @@ embedded clause, we find a few different sub-phenomena here:
     ARG3 and the shared argument is ARG2?
 -   Are there any two-place verbs where the clausal argument is ARG1 and
     the shared argument is ARG2?
--   Can we generalize ARG roles in fingerprints to ARGn? 20-nov-2013
-    suggestion: ARG1+ to refer to ARGn except ARG0, ARG0+ for ARGn
 -   Controlled ARG4?
     -   *A team member tried to be traded to the Giants for a pitcher.*
 
