@@ -39,8 +39,8 @@ instances mediated by a qeq relation to permit quantifiers to scope
 inside or outside.
 
     h0:_if_x_then(ARG1 h1, ARG2 h2)
-    _(LBL h3)
-    _(LBL h4)
+    h3:()
+    h4:()
 
     { h1 =q h3, h2 =q h4 }
 
