@@ -79,8 +79,8 @@ inside or outside.
     barks.*
 
 -   Should the semantics of *when* clauses be made the same or similar?
-    Consider *When the dog is angry, it barks.* alongside If the dog is
-    angry, it barks.*.*
+    Consider *When the dog is angry, it barks.* alongside *If the dog is
+    angry, it barks.*.
 
 # Grammar Version
 
