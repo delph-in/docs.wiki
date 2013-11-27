@@ -9,7 +9,7 @@ of annotation). When there are no segmentation differences, phrase
 structure evaluation produces the same scores as evalb, for the same
 parameter files.
 
-The canonica citation for resa is:
+The canonical citation for resa is:
 
 Rebecca Dridan and Stephan Oepen. 2013. Document parsing: Towards
 realistic syntactic analysis. In *Proceedings of the 13th International
