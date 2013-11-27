@@ -27,9 +27,9 @@ either indicative or subjunctive mood.
 
 -   Indicative mood in both clauses: *If the dog is angry, it barks.*
 
--   *if*-clause order variation: The dog would bark if it were angry.
+-   *if*-clause order variation: *The dog would bark if it were angry.*
 
--   Inverted clause order: The dog would bark, were it angry.
+-   Inverted clause order: *The dog would bark, were it angry.*
 
 # MRS Fingerprints
 
