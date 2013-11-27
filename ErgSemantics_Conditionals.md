@@ -66,7 +66,17 @@ inside or outside.
     does this coercion, and it seems justified for the predicative
     phrases like *chased*, since we also see *If being chased, the dog
     will bark.* where the complement of *if* is clearly a proposition,
-    but it's less clear with the NP-complement case.
+    but it's less clear with the NP-complement case. Even in the
+    predicative variant, the question remains about whether to try to
+    bind the external argument of the verbal predication; it is
+    tempting, but consider *If chased, I'm pretty sure the dog will
+    bark.* where there is no ready mechanism to provide the index to
+    unify with the XARG of *chase*. The same issue arises for the NP
+    complement variant, even if we choose to hallucinate an identity
+    relation where the overt NP is identified as the ARG2; binding that
+    relation's ARG1 to an index in the main clause is not
+    straightforward, as in *If the victim, it seems like the dog always
+    barks.*
 
 # Grammar Version
 
