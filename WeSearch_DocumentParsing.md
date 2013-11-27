@@ -18,8 +18,11 @@ Rule-based tokeniser, see [ReppTop](ReppTop).
 
 Rule-based sentence segmenter, downloaded from
 <http://www.cis.uni-muenchen.de/~wastl/misc/>. Since the webpage has
-since disappeared, and the code is GPL'd, we make available the
-downloaded tar file here.
+since disappeared, and the code is GPL'd, we make available the original
+sources (corresponding to the most recent release, tokenizer 1.0)
+through SVN
+
+      svn co -r 16422 http://svn.emmtee.net/trunk/cis/tokenizer
 
 ## Parsers
 
