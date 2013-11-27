@@ -57,6 +57,9 @@ inside or outside.
 
 # Open Questions
 
+Are the tense constraints actually enforced? What about *If you sing, I
+will dance.*, for example?
+
 # Grammar Version
 
 -   1212
