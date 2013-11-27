@@ -14,7 +14,7 @@ conjunction *if*, while in the other variant, the dependent clause
 exhibits the subject-auxiliary inversion used in yes-no questions, but
 with a constrained inventory of permissible auxiliary verbs in
 subjunctive mood. The only auxiliaries found in this construction are
-had, were, should, *and might*. In both variants, the dependent clause
+*had, were, should,* and *might*. In both variants, the dependent clause
 can appear either before or after the main clause, and the main clause
 can be optionally modified by an overt *then* adverb. In the variant
 introduced by *if*, the head verb of the dependent clause can be in
