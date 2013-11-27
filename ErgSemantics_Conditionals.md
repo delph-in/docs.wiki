@@ -16,23 +16,20 @@ with a constrained inventory of permissible auxiliary verbs in
 subjunctive mood. The only auxiliaries found in this construction are
 had, were, should, *and might*. In both variants, the dependent clause
 can appear either before or after the main clause, and the main clause
-can be optionally modified by an overt then *adverb. In the variant
-introduced by* if*, the head verb of the dependent clause can be in
-either indicative or subjunctive mood.*
+can be optionally modified by an overt *then* adverb. In the variant
+introduced by *if*, the head verb of the dependent clause can be in
+either indicative or subjunctive mood.
 
 # Motivating Examples
 
--   Subjunctive mood in both clauses:
+-   Subjunctive mood in both clauses: *If the dog were angry, it would
+    bark.*
 
-If the dog were angry, it would bark.
+-   Indicative mood in both clauses: *If the dog is angry, it barks.*
 
-Indicative mood in both clauses:
+-   *if*-clause order variation: The dog would bark if it were angry.
 
-If the dog is angry, it barks.
-
-if*-clause order variation: The dog would bark if it were angry.*
-
-Inverted clause order: The dog would bark, were it angry.
+-   Inverted clause order: The dog would bark, were it angry.
 
 # MRS Fingerprints
 
@@ -49,10 +46,10 @@ inside or outside.
 # Interactions
 
 \* In the inverted clause variant, negation of the auxiliary verb is not
-possible: \*Hadn't the dog been angry, it would not have barked. *\* The
-subjunctive form of the syntactic head verb in the dependent clause (in
-both variants) is the morphological past-tense form, though the
-semantics of the verb is not constrained to be in the past.*
+possible: *\*Hadn't the dog been angry, it would not have barked.* \*
+The subjunctive form of the syntactic head verb in the dependent clause
+(in both variants) is the morphological past-tense form, though the
+semantics of the verb is not constrained to be in the past.
 
 # Open Questions
 
