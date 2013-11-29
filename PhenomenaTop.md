@@ -48,19 +48,19 @@ for more information.
 
 = Typediff =
 
-[Typediff](/Typediff) is a tool for exploring the types employed in the
-processing of input to DELPH-IN grammars. Typediff works by extracting
-the type identifiers found in the final AVM of a successful parse and
-sorting this bag of types according to HPSG-theoretic type categories
-such as 'sign' and 'synsem'. This data (which is not otherwise readily
-available) can be further refined through two different means in order
-to identify types correlated with linguistic phenomena of interest. One
-is the ability to perform a 'diff' of the set of types extracted from
-two different sentences: a sentence exemplifying a phenomenon and an
-otherwise similar sentence not exhibiting this phenomenon. The other
-feature is that types can be sorted in ascending order of coverage over
-a treebank, with the assumption being that more phenomenon-specific
-types will occur less frequently in a corpus.
+[Typediff](TypediffTop) is a tool for exploring the types employed in
+the processing of input to DELPH-IN grammars. Typediff works by
+extracting the type identifiers found in the final AVM of a successful
+parse and sorting this bag of types according to HPSG-theoretic type
+categories such as 'sign' and 'synsem'. This data (which is not
+otherwise readily available) can be further refined through two
+different means in order to identify types correlated with linguistic
+phenomena of interest. One is the ability to perform a 'diff' of the set
+of types extracted from two different sentences: a sentence exemplifying
+a phenomenon and an otherwise similar sentence not exhibiting this
+phenomenon. The other feature is that types can be sorted in ascending
+order of coverage over a treebank, with the assumption being that more
+phenomenon-specific types will occur less frequently in a corpus.
 
 # Phenomenon Catalogue
 
