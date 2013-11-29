@@ -5,7 +5,8 @@ Contents
         summits](#Relevant_discussions_from_past_summits)
 2.  [ERG Semantic Documentation](#ERG_Semantic_Documentation)
 3.  [Phenomenon Corpus](#Phenomenon_Corpus)
-4.  [Phenomenon Catalogue](#Phenomenon_Catalogue)
+4.  [Typediff](#Typediff)
+5.  [Phenomenon Catalogue](#Phenomenon_Catalogue)
 
 # Overview
 
@@ -46,7 +47,7 @@ Engineering
 A dedicated page will be coming soon. Contact [NedLetcher](NedLetcher)
 for more information.
 
-= Typediff =
+# Typediff
 
 [Typediff](TypediffTop) is a tool for exploring the types employed in
 the processing of input to DELPH-IN grammars. Typediff works by
