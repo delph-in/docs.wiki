@@ -102,3 +102,10 @@ from the viewpoint of generating with the ERG.
     "compound\_rel" as a string PRED is not the correct result; in this
     case, (contrary to the above heuristic) the *compound\_rel* type
     should have precedence.
+
+-   With the ERG, PRED values can be further specialized by grammar
+    rules. For example: In the city, I slept. Here, lexical entry "in"
+    contributes *\_in\_p\_rel* which is later specialized to
+    *\_in\_p\_state\_rel*. This means that PRED lookup for generation
+    must include supertypes, or equivalently, that LEs be indexed not
+    just by their PREDs, but further by all of their subtypes.
