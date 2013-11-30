@@ -73,3 +73,7 @@
     example in German
 
 -   "Nothing rides on this except the empirical facts." --- Dan
+
+-   When you say "robust," do you mean that your system is robust over
+    linguistic inputs, or that language is robust over your system's
+    outputs?
