@@ -55,6 +55,7 @@
     0020.net
     0030.net
     00freehost\.com
+    007pcservice\.gr
     01-beltonen.com
     01-klingeltoene.at
     01-klingeltoene.de
