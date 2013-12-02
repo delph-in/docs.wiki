@@ -69,3 +69,7 @@ Organising my thoughts
     Parser Self-Training
 
     <http://aclweb.org/anthology//W/W11/W11-2925.pdf>
+
+-   Satoshi Sekine. 1997. The Domain Dependence of Parsing
+
+    [http://aclweb.org/anthology/A/A97/A97-1015.pdf‎](http://aclweb.org/anthology/A/A97/A97-1015.pdf‎)
