@@ -73,3 +73,27 @@ Organising my thoughts
 -   Satoshi Sekine. 1997. The Domain Dependence of Parsing
 
     [http://aclweb.org/anthology/A/A97/A97-1015.pdf‎](http://aclweb.org/anthology/A/A97/A97-1015.pdf‎)
+
+-   Adam Kilgarriff. 2001. Comparing Corpora.
+
+    [http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf‎](http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf‎)
+
+    -   Different ways of looking at corpora:
+    -   which words are characteristic of a text/corpus:
+        -   chi-squared
+        -   Mann-Whitney (Wilcoxon) ranks test
+        -   t-test
+        -   MI
+        -   log-likelihood
+        -   Fisher's exact test (what log-likelyhood is approximating?)
+        -   TF.IDF
+    -   how similar are two corpora? how homogeneous is a corpus?
+        -   uses known-similarity corpora to evaluate similarity
+            measures
+        -   Spearman rank correlation co-efficient
+        -   chi-squared
+        -   perplexity
+
+    Low-frequency and high-frequency (closed-class) words should
+    generally be treated separately, since they have very different
+    statistical properties.
