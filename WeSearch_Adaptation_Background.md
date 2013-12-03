@@ -15,6 +15,26 @@ Organising my thoughts
 
     <http://aclweb.org/anthology//P/P11/P11-1157.pdf>
 
+    -   Different granularity. For each test article, found 'most
+        similar' articles in training data and re-trained. Topic
+        modelling based representation (from MALLET) worked slightly
+        better than word based. Similarity functions tested:
+    -   Kullback-Leiber divergence
+    -   Jensen-Shannon divergence (smoothed, symmetric approximation of
+        KL divergence)
+    -   skew divergence
+    -   cosine
+    -   euclidean
+    -   variational (Manhattan)
+    -   Renyi divergence
+
+    Claim to show automatic selection better than human labelling, but
+    only over WSJ (ie not always obvious domain diffs). In domain
+    adaptation set-up, in-domain data does better than automatic
+    selection, up to the amount of data available (but not by much -
+    their selection works quite well). Similar accuracies from very
+    different selections of articles from WSJ.
+
 -   Lilja ØVRELID and Arne SKJÆRHOLT. Lexical categories for improved
     parsing of web data
 
