@@ -72,6 +72,17 @@ Organising my thoughts
 
     <http://aclweb.org/anthology//W/W01/W01-0521.pdf>
 
+    -   train WSJ, test WSJ: 86.35 F1, train WSJ, test Brown: 80.65 F1
+        (&lt;=40 words). Lexical bigrams take up largest part of model,
+        only add 0.5 F1 to WSJ, don't help Brown at all. Most
+        significant bigrams (as judged by the pruning mechansim) for WSJ
+        are very specific and all in NPs: New York, Stock Exchange, vice
+        president etc, but for Brown, very generic: It was, Of course,
+        had been. Pointer to earlier work (Roland & Jurafsky, 1998,
+        Roland et al, 2000) showing verb subcat varies much less in WSJ
+        than Brown. Conclusion: the standard WSJ task seems to be
+        simplified by its homogenous style.
+
 -   Tom Lippincott; Diarmuid Ó Séaghdha; Lin Sun; Anna Korhonen.
     Exploring variation across biomedical subdomains
 
