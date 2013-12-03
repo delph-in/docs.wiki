@@ -119,6 +119,10 @@ Organising my thoughts
 
     [http://aclweb.org/anthology/A/A97/A97-1015.pdf‎](http://aclweb.org/anthology/A/A97/A97-1015.pdf‎)
 
+    -   Looked at cross-entropy between Brown genres, using
+        probabilities of PCFG rules. Shows fairly wide variation in
+        frequent subtrees for each domain.
+
 -   Adam Kilgarriff. 2001. Comparing Corpora.
 
     [http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf‎](http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf‎)
