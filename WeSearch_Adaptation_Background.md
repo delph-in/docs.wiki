@@ -10,6 +10,20 @@ Organising my thoughts
 
     <http://aclweb.org/anthology//I/I13/I13-1041.pdf>
 
+    -   Use forum, blog and wiki, as in WDC, plus Twitter, comments and
+        BNC. All preprocessed with TweetNLP, which is probably not good
+        for the non-twitter data. Language mix not so relevant to us,
+        except as a footnote. OOV % against aspell, but not training
+        data. We could do both. Text normalisation (learning standard
+        forms and replacing) helped with OOV in twitter and comments,
+        but not much in the other text types. Grammaticality tested by
+        parsing with ERG, and looking at unparsed, root conditions and
+        full vs fragment. Unparsed seems much too high. Beauty and the
+        Beast style analysis for 100 unparseable sentences per corpus.
+        Says 59% of the 26% of unparsed from Wiki caused by grammar
+        gaps? Chi-squared and language models for intra and inter corpus
+        similarity.
+
 -   Barbara Plank, Gertjan van Noord: Effective Measures of Domain
     Similarity for Parsing. ACL 2011
 
