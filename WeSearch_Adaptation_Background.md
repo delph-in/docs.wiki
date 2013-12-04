@@ -146,3 +146,14 @@ Organising my thoughts
     Low-frequency and high-frequency (closed-class) words should
     generally be treated separately, since they have very different
     statistical properties.
+
+-   Hal Daume III. 2007. Frustratingly Easy Domain Adaptation
+
+    <http://aclweb.org/anthology//P/P07/P07-1033.pdf>
+
+    -   Use three variants of each feature: from target domain, source
+        domain and general. Allows learner to set weights separately.
+        Method leads to a regulariser term in the learner proportional
+        to the difference between source and target weights for a
+        feature, so we minimise this difference unless information says
+        otherwise.
