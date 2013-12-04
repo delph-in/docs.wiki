@@ -9,8 +9,8 @@
 
 # Fingerprints Conventions
 
--   There is\|is not any need to explicitly indicate the label of an EP
-    if that label is not identified with (or involved in a qeq with) any
+-   There is not any need to explicitly indicate the label of an EP if
+    that label is not identified with (or involved in a qeq with) any
     other label.
 -   ARG1+ is an underspecification of ARG1, ARG2, ARG3, ARG4
 -   ARG0+ is an underspecification of ARG0, ARG1, ARG2, ARG3, ARG4
