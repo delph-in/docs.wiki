@@ -39,8 +39,8 @@ clause.
 
 # MRS Fingerprints
 
-    eventuality(ARG1: h1)
-    h2:_(ARG0: e)
+    eventuality(ARG1 h1)
+    h2:_(ARG0 e)
 
     { h1 =q h2 }
 
