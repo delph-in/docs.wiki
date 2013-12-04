@@ -1,4 +1,4 @@
-Organising my thoughts
+Working out the lay of the land.
 
 -   Maria Wolters and Mathias Kirsten. Exploring the Use of Linguistic
     Features in Domain and Genre Classification. EACL'99
@@ -48,6 +48,11 @@ Organising my thoughts
     selection, up to the amount of data available (but not by much -
     their selection works quite well). Similar accuracies from very
     different selections of articles from WSJ.
+
+-   Laura Rimell and Stephen Clark. 2008. Adapting a Lexicalized-Grammar
+    Parser to Contrasting Domains.
+
+    <http://aclweb.org/anthology//D/D08/D08-1050.pdf>
 
 -   Lilja ØVRELID and Arne SKJÆRHOLT. Lexical categories for improved
     parsing of web data
@@ -157,3 +162,12 @@ Organising my thoughts
         to the difference between source and target weights for a
         feature, so we minimise this difference unless information says
         otherwise.
+
+-   Douglas Roland and Daniel Jurafsky. 1998. How Verb Subcategorization
+    Frequencies are Affected by Corpus Choice.
+
+    <http://aclweb.org/anthology//P/P98/P98-2184.pdf>
+
+    -   "The probabilistic relation between verbs and their arguments
+        plays an important role in modern statistical parsers and
+        supertaggers..."
