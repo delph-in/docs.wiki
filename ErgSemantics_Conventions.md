@@ -17,5 +17,5 @@
 -   When underspecified ARG positions appear, it is understood than in
     any given EP description each ARG position mentioned describes a
     different ARG value.
--   TODO: ARG\[12\] or similar to underspecifications between just two
+-   ARG1\|2 or similar to underspecifications between just two
     positions?
