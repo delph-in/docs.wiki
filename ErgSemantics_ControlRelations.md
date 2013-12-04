@@ -72,6 +72,11 @@ underspecified argument positions (see
 
 # Reflections
 
+-   What is interesting semantically about this
+-   Contrast to raising
+-   Tests for distinguishing
+-   Broad range of types
+
 # Open Questions
 
 -   Are there any three-place adjectives where the clausal argument is
