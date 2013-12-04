@@ -56,6 +56,8 @@ cases.
 
 # Quantification
 
+# Intersective Modification
+
 # Logical Conjunction
 
 # Scopal Operators
