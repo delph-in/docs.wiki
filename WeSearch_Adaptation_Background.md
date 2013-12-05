@@ -7,6 +7,12 @@ Working out the lay of the land.
 
     <http://acl.ldc.upenn.edu/E/E99/E99-1019.pdf>
 
+    -   "When it \[genre\] is not used synonymously with the terms
+        "register" or "style", genre is defined on the basis of
+        non-linguistic criteria." (eg, the author/speaker purpose). I
+        think we do want synonymy with register or style? They mostly
+        looked at differences in tag frequency (in German texts).
+
 -   Barbara Plank, Gertjan van Noord: Effective Measures of Domain
     Similarity for Parsing. ACL 2011
 
