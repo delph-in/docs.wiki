@@ -1,28 +1,11 @@
 Working out the lay of the land.
 
+## Corpus Differences
+
 -   Maria Wolters and Mathias Kirsten. Exploring the Use of Linguistic
     Features in Domain and Genre Classification. EACL'99
 
     <http://acl.ldc.upenn.edu/E/E99/E99-1019.pdf>
-
--   Baldwin et al. How Noisy Social Media Text, How Diffrnt Social Media
-    Sources?
-
-    <http://aclweb.org/anthology//I/I13/I13-1041.pdf>
-
-    -   Use forum, blog and wiki, as in WDC, plus Twitter, comments and
-        BNC. All preprocessed with TweetNLP, which is probably not good
-        for the non-twitter data. Language mix not so relevant to us,
-        except as a footnote. OOV % against aspell, but not training
-        data. We could do both. Text normalisation (learning standard
-        forms and replacing) helped with OOV in twitter and comments,
-        but not much in the other text types. Grammaticality tested by
-        parsing with ERG, and looking at unparsed, root conditions and
-        full vs fragment. Unparsed seems much too high. Beauty and the
-        Beast style analysis for 100 unparseable sentences per corpus.
-        Says 59% of the 26% of unparsed from Wiki caused by grammar
-        gaps? Chi-squared and language models for intra and inter corpus
-        similarity.
 
 -   Barbara Plank, Gertjan van Noord: Effective Measures of Domain
     Similarity for Parsing. ACL 2011
@@ -49,28 +32,31 @@ Working out the lay of the land.
     their selection works quite well). Similar accuracies from very
     different selections of articles from WSJ.
 
--   Laura Rimell and Stephen Clark. 2008. Adapting a Lexicalized-Grammar
-    Parser to Contrasting Domains.
+-   Bonnie Webber. **Genre distinctions for discourse in the Penn
+    TreeBank** <http://aclweb.org/anthology//P/P09/P09-1076.pdf>
 
-    <http://aclweb.org/anthology//D/D08/D08-1050.pdf>
+-   Tom Lippincott; Diarmuid Ó Séaghdha; Lin Sun; Anna Korhonen.
+    **Exploring variation across biomedical subdomains**
+    <http://aclweb.org/anthology//C/C10/C10-1078.pdf>
 
--   Lilja ØVRELID and Arne SKJÆRHOLT. Lexical categories for improved
-    parsing of web data
+-   Sujith Ravi; Kevin Knight; Radu Soricut. **Automatic Prediction of
+    Parser Accuracy** <http://aclweb.org/anthology//D/D08/D08-1093.pdf>
 
-    <http://aclweb.org/anthology/C/C12/C12-2088.pdf>
+-   Satoshi Sekine. 1997. The Domain Dependence of Parsing
 
--   Bonnie Webber. Genre distinctions for discourse in the Penn
-    [TreeBank](/TreeBank)
-    <http://aclweb.org/anthology//P/P09/P09-1076.pdf>
+    [http://aclweb.org/anthology/A/A97/A97-1015.pdf‎](http://aclweb.org/anthology/A/A97/A97-1015.pdf‎)
+
+    -   Looked at cross-entropy between Brown genres, using
+        probabilities of PCFG rules. Shows fairly wide variation in
+        frequent subtrees for each domain.
 
 -   Proceedings of the 2010 Workshop on Domain Adaptation for Natural
     Language Processing
 
     <http://aclweb.org/anthology//W/W10/W10-26.pdf>
 
-    -   particularly Vincent Van Asch; Walter Daelemans. Using Domain
-        Similarity for Performance Estimation
-
+    -   particularly Vincent Van Asch; Walter Daelemans. **Using Domain
+        Similarity for Performance Estimation**
         <http://aclweb.org/anthology//W/W10/W10-2605.pdf>
 
 -   Daniel Gildea. Corpus Variation and Parser Performance
@@ -88,45 +74,14 @@ Working out the lay of the land.
         than Brown. Conclusion: the standard WSJ task seems to be
         simplified by its homogenous style.
 
--   Tom Lippincott; Diarmuid Ó Séaghdha; Lin Sun; Anna Korhonen.
-    Exploring variation across biomedical subdomains
+-   Douglas Roland and Daniel Jurafsky. 1998. How Verb Subcategorization
+    Frequencies are Affected by Corpus Choice.
 
-    <http://aclweb.org/anthology//C/C10/C10-1078.pdf>
+    <http://aclweb.org/anthology//P/P98/P98-2184.pdf>
 
--   David [McClosky](/McClosky); Eugene Charniak; Mark Johnson.
-    Automatic Domain Adaptation for Parsing
-    <http://aclweb.org/anthology//N/N10/N10-1004.pdf>
-
--   Barbara Plank and Khalil Sima’an. Subdomain Sensitive Statistical
-    Parsing using Raw Corpora
-
-    <http://www.lrec-conf.org/proceedings/lrec2008/pdf/120_paper.pdf>
-
--   Sujith Ravi; Kevin Knight; Radu Soricut. Automatic Prediction of
-    Parser Accuracy
-
-    <http://aclweb.org/anthology//D/D08/D08-1093.pdf>
-
--   Jennifer Foster; Ozlem Cetinoglu; Joachim Wagner; Joseph Le Roux;
-    Joakim Nivre; Deirdre Hogan; Josef van Genabith. From News to
-    Comment: Resources and Benchmarks for Parsing the Language of Web
-    2.0
-
-    <http://aclweb.org/anthology//I/I11/I11-1100.pdf>
-
--   Jennifer Foster, Ozlem Cetinoglu, Joachim Wagner and Josef van
-    Genabith, 2011. Comparing the Use of Edited and Unedited Test in
-    Parser Self-Training
-
-    <http://aclweb.org/anthology//W/W11/W11-2925.pdf>
-
--   Satoshi Sekine. 1997. The Domain Dependence of Parsing
-
-    [http://aclweb.org/anthology/A/A97/A97-1015.pdf‎](http://aclweb.org/anthology/A/A97/A97-1015.pdf‎)
-
-    -   Looked at cross-entropy between Brown genres, using
-        probabilities of PCFG rules. Shows fairly wide variation in
-        frequent subtrees for each domain.
+    -   "The probabilistic relation between verbs and their arguments
+        plays an important role in modern statistical parsers and
+        supertaggers..."
 
 -   Adam Kilgarriff. 2001. Comparing Corpora.
 
@@ -152,6 +107,56 @@ Working out the lay of the land.
     generally be treated separately, since they have very different
     statistical properties.
 
+## UGC
+
+-   Baldwin et al. How Noisy Social Media Text, How Diffrnt Social Media
+    Sources?
+
+    <http://aclweb.org/anthology//I/I13/I13-1041.pdf>
+
+    -   Use forum, blog and wiki, as in WDC, plus Twitter, comments and
+        BNC. All preprocessed with TweetNLP, which is probably not good
+        for the non-twitter data. Language mix not so relevant to us,
+        except as a footnote. OOV % against aspell, but not training
+        data. We could do both. Text normalisation (learning standard
+        forms and replacing) helped with OOV in twitter and comments,
+        but not much in the other text types. Grammaticality tested by
+        parsing with ERG, and looking at unparsed, root conditions and
+        full vs fragment. Unparsed seems much too high. Beauty and the
+        Beast style analysis for 100 unparseable sentences per corpus.
+        Says 59% of the 26% of unparsed from Wiki caused by grammar
+        gaps? Chi-squared and language models for intra and inter corpus
+        similarity.
+
+-   Jennifer Foster; Ozlem Cetinoglu; Joachim Wagner; Joseph Le Roux;
+    Joakim Nivre; Deirdre Hogan; Josef van Genabith. **From News to
+    Comment: Resources and Benchmarks for Parsing the Language of Web
+    2.0** <http://aclweb.org/anthology//I/I11/I11-1100.pdf>
+
+-   Jennifer Foster, Ozlem Cetinoglu, Joachim Wagner and Josef van
+    Genabith, 2011. **Comparing the Use of Edited and Unedited Test in
+    Parser Self-Training**
+    <http://aclweb.org/anthology//W/W11/W11-2925.pdf>
+
+## Domain Adaptation
+
+-   Laura Rimell and Stephen Clark. 2008. **Adapting a
+    Lexicalized-Grammar Parser to Contrasting Domains.**
+    <http://aclweb.org/anthology//D/D08/D08-1050.pdf>
+
+-   Lilja ØVRELID and Arne SKJÆRHOLT. Lexical categories for improved
+    parsing of web data
+
+    <http://aclweb.org/anthology/C/C12/C12-2088.pdf>
+
+-   David McClosky; Eugene Charniak; Mark Johnson. **Automatic Domain
+    Adaptation for Parsing**
+    <http://aclweb.org/anthology//N/N10/N10-1004.pdf>
+
+-   Barbara Plank and Khalil Sima’an. **Subdomain Sensitive Statistical
+    Parsing using Raw Corpora**
+    <http://www.lrec-conf.org/proceedings/lrec2008/pdf/120_paper.pdf>
+
 -   Hal Daume III. 2007. Frustratingly Easy Domain Adaptation
 
     <http://aclweb.org/anthology//P/P07/P07-1033.pdf>
@@ -162,12 +167,3 @@ Working out the lay of the land.
         to the difference between source and target weights for a
         feature, so we minimise this difference unless information says
         otherwise.
-
--   Douglas Roland and Daniel Jurafsky. 1998. How Verb Subcategorization
-    Frequencies are Affected by Corpus Choice.
-
-    <http://aclweb.org/anthology//P/P98/P98-2184.pdf>
-
-    -   "The probabilistic relation between verbs and their arguments
-        plays an important role in modern statistical parsers and
-        supertaggers..."
