@@ -87,7 +87,26 @@ Working out the lay of the land.
 
     -   "The probabilistic relation between verbs and their arguments
         plays an important role in modern statistical parsers and
-        supertaggers..."
+        supertaggers..." There's a difference in verb subcat frequencies
+        between sentences elicited for psych experiments and those in
+        corpora. Most are due to discourse effects - single sentences
+        have different characteristics to those in running text. This
+        doesn't apply to most of our corpora, but possibly
+        [SemCor](SemCor). And Tanaka, if we ever go that way. Other
+        differences were often due to verb sense frequency differences.
+
+-   Roland et. al. 2000. Verb Subcategorization Frequency Differences
+    between Business-News and Balanced Corpora: The Role of Verb Sense
+
+    <http://aclweb.org/anthology//W/W00/W00-0905.pdf>
+
+    -   "...while the BNC uses include more weather uses... We are
+        investigating whether this is a result of the BNC discussing
+        weather more often, or..." Only looking at running text this
+        time, differences are mostly due to subtle verb sense
+        differences, even when controlling for majority (major) sense.
+        WSJ most often different in transivity (where differences exist)
+        to BNC and Brown, but there were some exceptions.
 
 -   Adam Kilgarriff. 2001. Comparing Corpora.
 
