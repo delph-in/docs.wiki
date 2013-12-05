@@ -159,9 +159,19 @@ Working out the lay of the land.
     Adaptation for Parsing**
     <http://aclweb.org/anthology//N/N10/N10-1004.pdf>
 
--   Barbara Plank and Khalil Sima’an. **Subdomain Sensitive Statistical
-    Parsing using Raw Corpora**
+-   Barbara Plank and Khalil Sima’an. Subdomain Sensitive Statistical
+    Parsing using Raw Corpora
+
     <http://www.lrec-conf.org/proceedings/lrec2008/pdf/120_paper.pdf>
+
+    -   Build a language model on a raw sub-domain corpus. Use the
+        statistics to weight the training corpus sentences to train
+        sub-domain specific corpora. Calculate divergence of each word
+        in sentence with respect to each sub-domain. Use to select
+        parser. Else, use on trees from each sub-domain, pick best tree.
+        Oracle selection gets small (1 point) improvement over always
+        using baseline parser. Parser selection gets miniscule
+        improvement.
 
 -   Hal Daume III. 2007. Frustratingly Easy Domain Adaptation
 
