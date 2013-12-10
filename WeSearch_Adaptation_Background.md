@@ -132,6 +132,15 @@ Working out the lay of the land.
     generally be treated separately, since they have very different
     statistical properties.
 
+-   Adam Kilgarriff. 2012. Getting to know your corpus
+    -   <http://www.sketchengine.co.uk/documentation/raw-attachment/wiki/AK/Papers/Kilgarriff_TSD2012.pdf>
+
+-   Adam Kilgarriff. 2005. Language is never, ever, ever random.
+    -   <http://rex.dridan.com/protected/Kilgarriff_2005.pdf>
+
+-   Stefan Th.Gries
+    -   <http://www.linguistics.ucsb.edu/faculty/stgries/research/2005_STG_NullHypSignTesting_CLLT.pdf>
+
 ## UGC
 
 -   Baldwin et al. How Noisy Social Media Text, How Diffrnt Social Media
