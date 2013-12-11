@@ -209,6 +209,13 @@ some additional commands, e.g.
 Note that the commands \\refx{} and \\sub{} are LOGON-specific
 extensions to the gb4e package.
 
+This package turns the \\automath feature on making symbols \_
+(underline) and ^ (caret) active. This means you can get sub- and
+super-scripting outside maths mode, e.g. write foo\_i instead of
+foo$\_i$. However this can cause errors such as ! TeX capacity exceeded,
+sorry \[parameter stack size=10000\]. You can turn off the \\automath
+feature by putting \\noautomath in your preamble.
+
 # Tables
 
 The default support for creating tables in LaTeX is not optimal and much
