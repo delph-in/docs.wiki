@@ -5,28 +5,31 @@ impact of changes made to DELPH-IN grammars by comparing parser output
 from two different states of a grammar. It can be thought of as
 functioning similar to a diff tool, allowing the comparison of two
 different versions of the same grammar, but rather than comparing the
-source code of the grammars it compares parser output from both versions
-run over the same profiles.
+source code it compares parser output from both versions run over the
+same test suites.
 
-**gDelta** makes use of a feature weighting algorithm for highlighting
-features in the grammar that have been strongly impacted by a
-modification to the grammar, as well as a technique for performing
-clustering over profile items, which is intended to locate related
-groups of change. These two techniques are used to build an HTML
-interface which can be viewed offline.
+**gDelta** makes use of an attribute weighting algorithm for
+highlighting grammar components (currently rule names and lexical types)
+whose distribution in the parser output have been strongly impacted by
+modifications to the grammar, as well as a technique for performing
+clustering over profile items intended to locate related groups of
+change. These two techniques are used to build an HTML interface which
+can be viewed offline.
 
 By providing a high-level picture of the impact that modifications to
 the grammar has had, the hope is that grammar engineers can use
 **gDelta** to more readily check if anything unexpected has happened as
 well as confirm that desired changes have taken effect, earlier rather
-than later in the grammar development cycle.
+than later in the grammar development cycle, before.
 
-Other applications of **gDelta** that have been suggested are:
+Other applications of **gDelta** that have been suggested but as of yet
+unexplored:
 
--   Grammar documentation and the exploration of linguistic phenomena
-    via investigating the impact of systematically switching off types.
--   A means of tracking uncaught regressions by comparing successive
-    previous version of a grammar.
+-   Tracking uncaught regressions by comparing successive versions of
+    grammars.
+-   Exploration of linguistic phenomena via investigating the impact of
+    systematically switching off types
+-   Grammar documentation
 
 **gDelta** was created by [NedLetcher](NedLetcher),
 [TimBaldwin](TimBaldwin) and [RebeccaDridan](RebeccaDridan).
@@ -40,11 +43,11 @@ License. You can get the latest version thusly:
 
 **gDelta** is intended to work for all DELPH-IN grammars. If your
 grammar is not working or you are having any difficulties running
-**gDelta** please contact [NedLetcher](NedLetcher).
+**gDelta**, contact [NedLetcher](NedLetcher).
 
 ## Installing gDelta
 
-For now, please see the README.txt file for installation notes.
+See the README.txt file for installation notes.
 
 ## Sample Output
 
