@@ -112,12 +112,10 @@ PTB-style tokens input to the parser; (c) the parser-internal lattice of
 ERG-style tokens; (d) the full HPSG derivation
 ([ItsdbDerivations](ItsdbDerivations)); (e) a simplified phrase
 structure tree, labeled with common category abbreviations
-([ErgTrees](/ErgTrees)); (f) a logical-form meaning representation in
-Minimal Recursion Semantics (MRS; [MrsRfc](MrsRfc); and (g) a reduction
-of the MRS into variable-free Elementary Dependency Structures (EDS;
-[RmrsEds](RmrsEds)). Please see the [ItsdbExport](/ItsdbExport) page for
-some additional background on the format conventions used in these
-files.
+([ErgTrees](/ErgTrees); to be documented); (f) a logical-form meaning
+representation in Minimal Recursion Semantics (MRS; [MrsRfc](MrsRfc));
+and (g) a reduction of the MRS into variable-free Elementary Dependency
+Structures (EDS; [RmrsEds](RmrsEds)).
 
 For immediate compatibility with much mainstream work, there is a
 conversion of the full HPSG analyses into bi-lexical syntactic and
@@ -126,11 +124,11 @@ inspired by the Shared Task of the 2008 Conference on Computational
 Language Learning (CoNLL), packaged in the download file
 ‘deepbank\_conll-1.0.tgz‘, and reside in the ‘conll/’ sub-directory.
 [Ivanova et al. (2012)](http://aclweb.org/anthology/W/W12/W12-3602.pdf)
-coin the terms Derivation Tree–Derived (DT) and MRS-Derived (DM) for
-word-to-word syntactic and semantic dependencies, respectively. Both
-these dependency views on [DeepBank](DeepBank) annotations are combined
-in the files below ‘conll/’, providing for each sub-section two
-variants, one using native ERG tokenization conventions, another using
-PTB-style tokens.
+coin the terms Derivation Tree–Derived (DT) and MRS-Derived (DM)
+bi-lexical dependencies for word-to-word syntactic and semantic
+dependency relations, respectively. Both these dependency views on
+[DeepBank](DeepBank) annotations are combined in the files below
+‘conll/’, providing for each sub-section two variants, one using native
+ERG tokenization conventions, another using PTB-style tokens.
 
 # Combining DeepBank with Other DELPH-IN Tools
