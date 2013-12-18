@@ -23,8 +23,10 @@ operator characters
 
 -   \| (vertical bar), logical disjunction (see below);
 
--   ( and ) (left and right curly braces), grouping of sub-expressions
+-   ( and ) (left and right parentheses), grouping of sub-expressions
     (see below);
+
+-   ! (exclamation mark), reserved for negation (to be defined);
 
 -   \\ (backslash), escape character, suppressing operator status for
     all of the above.
