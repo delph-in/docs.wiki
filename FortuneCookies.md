@@ -77,3 +77,6 @@
 -   When you say "robust," do you mean that your system is robust over
     linguistic inputs, or that language is robust over your system's
     outputs?
+
+-   "The best dissertation is the one that is written." --- (source:
+    <http://goo.gl/lfzE33>)
