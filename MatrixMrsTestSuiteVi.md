@@ -19,7 +19,7 @@ This is the [MRS Test Suite](MatrixMrsTestSuite) for Vietnamese.
 | 471     | Bây giờ con chó (đang) sủa.     | The dog is barking now.                                            |
 | 501     | Con mèo già.                    | The cat is old.                                                    |
 | 581     | Con chó đã sủa vào lúc nào vậy? | When did the dog barked?                                           |
-| 631     | hai mươi ba con chó sủa         | Twenty three dogs bark.                                            |
+| 631     | Hai mươi ba con chó sủa         | Twenty three dogs bark.                                            |
 | 1061    | Không sủa!                      | Don't Bark!                                                        |
 
 **Note:**
