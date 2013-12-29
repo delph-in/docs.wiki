@@ -18,12 +18,14 @@ through crowdsourcing.
 | 81  | Abrams knew that it rained.                   | <http://tatoeba.org/eng/sentences/show/2638312> |
 | 91  | Abrams intended to bark.                      | <http://tatoeba.org/eng/sentences/show/2638316> |
 | 101 | Abrams intended Browne to bark.               | <http://tatoeba.org/eng/sentences/show/2638320> |
+| 211 | Tobacco arrived.                              | <http://tatoeba.org/eng/sentences/show/2946378> |
 | 251 | The dog has been barking.                     | <http://tatoeba.org/eng/sentences/show/2509670> |
 | 351 | The dog is barking.                           | <http://tatoeba.org/eng/sentences/show/2482132> |
 | 371 | Did the dog bark?                             | <http://tatoeba.org/eng/sentences/show/2509656> |
 | 391 | The dog will bark.                            | <http://tatoeba.org/eng/sentences/show/2509579> |
 | 421 | The dog couldn't bark.                        | <http://tatoeba.org/eng/sentences/show/2489590> |
 | 431 | The old dog barked.                           | <http://tatoeba.org/eng/sentences/show/2509601> |
+| 441 | The dog barked softly.                        | <http://tatoeba.org/eng/sentences/show/2946298> |
 
 ## Issues
 
