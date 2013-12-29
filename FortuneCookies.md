@@ -80,3 +80,8 @@
 
 -   "The best dissertation is the one that is written." --- (source:
     <http://goo.gl/lfzE33>)
+
+-   Seriously, if you get less than 60% doing the obvious stuff, try
+    something radically different, as obvious won't do it. ---
+    \[<http://linguistics.stackexchange.com/users/119/kaleissin>
+    Kaleissin\]
