@@ -23,7 +23,7 @@ appears as the argument of multiple predicates by the relationship
 between the predicates themselves.
 
 TODO: Citations (Chomsky 1965, Rosenbaum 1967, Sag and Pollard 1991,
-H&P?, Ross?)
+Huddleston and Pullum 2002:Ch 14, Ross?)
 
 # Motivating Examples
 
