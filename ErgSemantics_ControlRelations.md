@@ -74,10 +74,52 @@ underspecified argument positions (see
 
 # Reflections
 
--   What is interesting semantically about this
--   Contrast to raising
--   Tests for distinguishing
--   Broad range of types
+At first glance, control relations are not obviously a semantic
+phenomenon in their own right, but rather a sub-case of
+predicate-argument linking (i.e. just part of the basic components of
+semantic analysis). What distinguishes control from other types of
+predicate argument linking is the particular configuration of argument
+sharing: the ‘matrix’ or ‘upstairs’ predicate takes both the
+‘downstairs’ predicate and one of its arguments as arguments. This is in
+contrast to the syntactically similar relation called ‘raising’. Raising
+predicates also relate one of their syntactic arguments to an argument
+position in another, but in this case the shared argument has no
+semantic role to play with respect to the matrix verb:
+
+-   *Kim seems to like sushi.*
+
+-   *Sandy expected Kim to like sushi.*
+
+In these examples the shared argument (*Kim*) is semantically only an
+argument of the embedded verb (*like*). In our MRS representations,
+there is no connection between *Kim* and *seems* or *expected*; from a
+semantic point of view, raising is unremarkable.
+
+Because raising and control are syntactically very similar, however, it
+is often not obvious which is in play in any given example. Sag et al
+(2003, Ch 12) list four tests for distinguishing them, all of which turn
+on the semantic difference (whether or not the shared argument has a
+role to play with respect to the matrix verb): (i, ii) Raising, but not
+control, predicates can accept the expletives *it* and *there* in the
+shared argument position provided the embedded predicate selects for
+that expletive; (iii) Raising, but not control, predicates can accept
+idiom chunks in the shared argument position, provided the embedded
+contains the rest of the idiom in an appropriate configuration; and (iv)
+It is possible to create paraphrases by passivizing the embedded
+predicate (and thus promoting a different argument into the shared
+position) with raising, but not control predicates. There is the added
+complication that any given lexical form might in fact represent more
+than one lexical entry (and thus be ambiguously both raising and
+control), although such cases of ambiguity appear to be rare.
+
+The ERG recognizes a very broad range of lexical types which involve
+control phenomena. The shared argument may appear as a subject, direct
+object or object of a preposition. The embedded predicate may be verbal
+or not, and may likewise fill different argument positions. Finally,
+both adjectives and verbs instantiate control relations.
+
+-   TODO: Fill in examples here.
+-   TODO: Any control prepositions?
 
 # Open Questions
 
