@@ -1560,6 +1560,7 @@
     innfg.de
     insatax\.com
     insatiablepussy.com
+    insightsupport\.com
     inspection-trips.com
     insurance.*\.go\.ro
     insurancehere.net
