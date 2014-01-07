@@ -115,8 +115,9 @@ control), although such cases of ambiguity appear to be rare.
 The ERG recognizes a very broad range of lexical types which involve
 control phenomena. The shared argument may appear as a subject, direct
 object or object of a preposition. The embedded predicate may be verbal
-or not, and may likewise fill different argument positions. Finally,
-both adjectives and verbs instantiate control relations.
+or not, if verbal a *to*-infinitive, a base form VP, an *-ing* form VP,
+or a passive, and may likewise fill different argument positions.
+Finally, both adjectives and verbs instantiate control relations.
 
 -   TODO: Fill in examples here.
 -   TODO: Any control prepositions?
