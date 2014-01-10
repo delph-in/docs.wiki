@@ -1209,6 +1209,7 @@
     furry-kinks-looking.com
     furry-kinks-looking.net
     futurenet.com.cn
+    fxproalert\.com
     fzrr.com
     gagnerargent.com
     gals4all.com
