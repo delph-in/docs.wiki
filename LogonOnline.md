@@ -122,8 +122,8 @@ A few other quirks we noted setting this up at UW:
 # LaTeX Style Files
 
 The LaTeX export from these demonstrators assumes a set of [custom
-macros](http://svn.emmtee.net/trunk/lingo/lkb/tex/mrs.sty) for MRS
-formatting (mrs.sty), and further the standard LaTeX package
+macros](http://svn.emmtee.net/ltg/tex/mrs.sty) for MRS formatting
+(mrs.sty), and further the standard LaTeX package
 [qtree.sty](http://www.ctan.org/tex-archive/macros/latex/contrib/qtree/),
 for the syntax trees. Note that mrs.sty assumes relsize.sty has been
 loaded, and qtree.sty requires pict2e.sty (which it will load
