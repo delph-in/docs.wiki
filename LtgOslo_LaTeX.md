@@ -166,16 +166,16 @@ the variable identifier of the handle, i.e. \\slep{0}{foo}{...}
 translates into \\sep{\\sh{0}}{foo}{...}. Likewise, \\sh{0} is an
 abbreviation of \\svar{h}{0}{}, i.e. a variable of type *h*, with
 identifier 0, and an empty set of variable properties. Please see the
-style file mrs.sty in the top-level book directory for more examples and
-the full inventory of MRS macros. Two boolean toggles control whether
-role labels (ARG0 et al.) and variable properties (e.g. TENSE) are
-included in the output. The defaults are \\rolesfalse and
-\\propertiestrue, but it is possible to change these at any point (note
-that such changes remain in effect until a later declaration, though the
-above defaults are restored upon entry to each chapter). For increased
-flexibility, please always include role labels in the LaTeX code for
-MRSs, even if you believe you never want to activate display of such
-labels in your chapter.
+style file [\`mrs.sty\`](http://svn.emmtee.net/ltg/tex/mrs.sty) in the
+top-level book directory for more examples and the full inventory of MRS
+macros. Two boolean toggles control whether role labels (ARG0 et al.)
+and variable properties (e.g. TENSE) are included in the output. The
+defaults are \\rolesfalse and \\propertiestrue, but it is possible to
+change these at any point (note that such changes remain in effect until
+a later declaration, though the above defaults are restored upon entry
+to each chapter). For increased flexibility, please always include role
+labels in the LaTeX code for MRSs, even if you believe you never want to
+activate display of such labels in your chapter.
 
 # Examples, Glosses, and Such
 
