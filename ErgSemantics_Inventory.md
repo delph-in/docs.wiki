@@ -139,6 +139,8 @@ with identical (or very similar) synopses.
 
 -   Pro-verbs (do so):
 
+-   Verb particle constructions:
+
 # Other Semantic Phenomena
 
 Besides phenomena that can be identified by looking for ‘interesting’
