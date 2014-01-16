@@ -4,7 +4,8 @@ This page describes the [DeepBank](DeepBank) project, which has produced
 linguistically rich syntactic and semantic annotations of Wall Street
 Journal newspaper text, now available in several output formats, as
 version 1.0. For downloads and details of the output formats, please see
-this [MetaShare](/MetaShare) site: FIX.
+this [MetaShare
+site](http://metashare.dfki.de/repository/browse/deepbank/d550713c0bd211e38e2e003048d082a41c57b04b11e146f1887ceb7158e2038c/).
 
 Contents
 
