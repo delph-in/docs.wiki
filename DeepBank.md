@@ -120,6 +120,9 @@ CoNLL-style syntactic and semantic dependency representation with
 *tabbed* format. The conversion software is available to the public and
 maintained collaboratively between Oslo and Saarbrücken.
 
+Downloads are available through [MetaShare](/MetaShare) at [this
+site](http://metashare.dfki.de/repository/browse/deepbank/d550713c0bd211e38e2e003048d082a41c57b04b11e146f1887ceb7158e2038c/).
+
 For further information or feedback, please feel free to subscribe to
 the [mailing list](http://lists.delph-in.net/mailman/listinfo/deepbank),
 or contact the developers.
