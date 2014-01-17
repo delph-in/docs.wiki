@@ -203,6 +203,12 @@ treebanking cycle.
 
 # Software Support in DELPH-IN Tools
 
+The reduction of MRSs to Elementary Dependency Structures is implemented
+as part of the Common Lisp MRS Library that is part of the LKB and can
+be linked into PET. In the LKB, EDS views can be requested for parsing
+and realization results from pop-up menues in several of the graphical
+viewers.
+
 # Semantic Wellformedness Testing
 
 # References
