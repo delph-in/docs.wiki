@@ -205,9 +205,37 @@ treebanking cycle.
 
 The reduction of MRSs to Elementary Dependency Structures is implemented
 as part of the Common Lisp MRS Library that is part of the LKB and can
-be linked into PET. In the LKB, EDS views can be requested for parsing
-and realization results from pop-up menues in several of the graphical
-viewers.
+be linked into PET (activated through the -mrs=eds command line option).
+Please look near the top of the EDS [source
+code](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/dependencies.lisp)
+for available parameters. Excessive use of comments in the function
+ed-select-representative() (in the same file) may also serve to clarify
+the disambiguation rules that apply in case a single variable (typically
+a handle) is associated with multiple elementary predications.
+
+In the LKB, EDS views can be requested for parsing and realization
+results from pop-up menues in several of the graphical viewers. Together
+with other views on syntactic and semantic aspects of parsing results, a
+LaTeX rendering of Elementary Dependency Structures can be obtained from
+the [ERG On-line Demonstrator](http://erg.delph-in.net). However,
+probably the easiest path to obtaining EDS outputs is through batch
+processing in [\[incr tsdb()\]](http://www.delph-in.net/itsdb) and its
+export facilities; please see the [ErgProcessing](ErgProcessing) page
+for instructions.
+
+For access to full EDS functionality, one can invoke the MRS-to-EDS
+reduction through Lisp function calls like the following:
+
+      MRS(48): (type-of mrs)
+      PSOA
+      MRS(49): (with-open-file (stream "/tmp/sample.eds" :direction :output
+                                :if-exists :supersede)
+                 (ed-output-psoa mrs :stream stream :format :ascii))
+      NIL
+
+Other valid formats include :triples, :latex, :html, and :lui, and
+various optional parameters to the function (and global variables) serve
+to customize the output in format-specific ways.
 
 # Semantic Wellformedness Testing
 
