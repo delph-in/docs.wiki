@@ -2520,6 +2520,7 @@
     shareint-store.com
     sheffield800.freeserve.co.uk
     shellbitumen.com.cn
+    shemaleforfun\.com
     shemalesex.biz
     shemalesland.com
     shemalezhost.com
