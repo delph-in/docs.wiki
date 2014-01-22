@@ -83,3 +83,5 @@
 
 -   Seriously, if you get less than 60% doing the obvious stuff, try
     something radically different, as obvious won't do it. --- Kaleissin
+
+-   "In general, I have nothing against rule based systems." -- Emily
