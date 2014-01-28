@@ -389,6 +389,7 @@
     autoversicherung-vergleichen.info
     autumn-jade.com
     avon-one.com
+    awarwiththeobvious\.com
     awxk.net
     ayamonte.to
     b-credit\.com
@@ -891,6 +892,7 @@
     desiraesworld.com
     destindia-internships\.com
     deutschlandweite-immobilienangebote.de
+    devilslaundry\.com
     devonanal.com
     devon-daniels.com
     diabetes-cn.com
@@ -1378,6 +1380,7 @@
     handytone.us
     hangchen.cn
     hangchen.com
+    hangglidewinnipeg\.com
     haole\.cn
     happyagency.com
     happy-shopping-online.com
@@ -2235,6 +2238,7 @@
     piercingx.com
     pill(-buy|blue|chart|hub|hunt|inc|tip).com
     pimp(fans|hop|hos|space)\.com
+    pinhongduart\.com
     pinkzoo.com
     pinnaclepeakrealty.com
     pj-city.com
