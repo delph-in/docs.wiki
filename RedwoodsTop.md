@@ -138,6 +138,10 @@ shell script. For (somewhat incomplete, sadly) instructions on exporting
 various views on the Redwoods data, please see the Section *Exporting
 Various Plain-Text Formats* on the [WeScience](WeScience) page.
 
+# History
+
+<http://www.delph-in.net/redwoods/ezra.jpg>
+
 # Bibliography
 
 Following is an incomplete selection of publications on the creation and
@@ -202,11 +206,13 @@ consultants on the overall design of the resource and representations,
 have greatly influenced the evolution of the treebank and pioneered its
 use for stochastic parse selection. Ezra Callahan was the first
 annotator, constructing what has been released as the First Growth
-during a ten-week summer internship. John Beavers did the annotations of
-the new ecommerce sections. Francis Bond and his colleagues at the [NTT
-Research Laboratory](http://www.kecl.ntt.co.jp/icl/mtg/) have been
-vigorous supporters, adapted the Redwoods approach for Japanese (dubbing
-their treebank
+during a ten-week summer internship (it appears Ezra then went on to
+become employee \#6 at Facebook and retired at age 31). John Beavers did
+the annotations of the new ecommerce sections (and later became a
+professor of linguistics in Texas). Francis Bond and his colleagues at
+the [NTT Research Laboratory](http://www.kecl.ntt.co.jp/icl/mtg/) have
+been vigorous supporters, adapted the Redwoods approach for Japanese
+(dubbing their treebank
 [Hinoki](http://www.kecl.ntt.co.jp/icl/mtg/bib/exp-nlu.php)), and thus
 helped a lot in scaling up the technology. Marty Mayberry, Jason
 Baldridge, Alex Lascarides, and Miles Osborne, as active users of the
