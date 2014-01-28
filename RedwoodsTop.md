@@ -140,7 +140,7 @@ Various Plain-Text Formats* on the [WeScience](WeScience) page.
 
 # History
 
-<http://www.delph-in.net/redwoods/ezra.jpg>
+<img src="http://www.delph-in.net/redwoods/ezra.jpg" title="http://www.delph-in.net/redwoods/ezra.jpg" class="external_image" alt="http://www.delph-in.net/redwoods/ezra.jpg" />
 
 # Bibliography
 
