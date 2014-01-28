@@ -186,8 +186,8 @@ use of the Redwoods treebank.
 
 An overview presentation on many of the methodological aspects of the
 Redwoods initiative is available from [an invited
-presentation](http://www.masda.vxu.se/~rics/TLT2003/doc/oepen.ps) at the
-2003 Treebanks and Linguistic Theories workshop.
+presentation](http://www.delph-in.net/redwoods/vaxjo.pdf) at the 2003
+Treebanks and Linguistic Theories workshop.
 
 # Acknowledgements
 
