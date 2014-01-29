@@ -51,22 +51,41 @@ its premium balance of human and computer readability):
         HCONS: < h1 qeq h2 h5 qeq h8 h9 qeq h21 h13 qeq h14 h18 qeq h20 > ]
 
 To establish some terminology, an MRS is a four-tuple comprised of a
-*top* handle, *index*, bag (i.e. multi-set) of *elementary predications*
-(EPs), and bag of *handle constraints*; each elementary predication has
-a *label*, *predicate*, set of *role–argument* pairs, and a set of
-(constant) parameters; predicates and role labels are case-insensitive
-strings; parameters are case-sensitive strings; labels and role
-arguments are *variables*, which come in three basic types: labels are
-of type ‘h’ (for handle or hole), events (prototypically associated with
-verbal semantics) are of type ‘e’, and instances (prototypically the
-semantics associated with nominals) are of type ‘x’. In addition to
-these most specific variable types, there are underspecifications as
-follows: ‘i’ (for individual) is a supertype of ‘e’ and ‘x’; ‘p’ (the
-half-way mark in the alphabet between ‘h’ and ‘x’) is a supertype of
-labels and instances; and ‘u’ (for unspecific or maybe unbound) is a
-supertype of all of the above.
+*top* handle, an *index*, a bag (i.e. multi-set) of *elementary
+predications* (EPs), and a bag of *handle constraints*; each elementary
+predication has a *label*, *predicate*, set of *role–argument* pairs,
+and a set of (constant) *parameters*. Predicates and role labels are
+case-insensitive strings; parameters are case-sensitive strings. Labels
+and role arguments are *variables*, which come in three basic types:
+labels are of type ‘h’ (for handle or hole), events (prototypically
+associated with verbal semantics) are of type ‘e’, and instances
+(prototypically the semantics associated with nominals) are of type ‘x’.
+In addition to these most specific variable types, there are
+underspecifications as follows: ‘i’ (for individual) is a supertype of
+‘e’ and ‘x’; ‘p’ (the half-way mark in the alphabet between ‘h’ and ‘x’)
+is a supertype of labels and instances; and ‘u’ (for unspecific or maybe
+unbound) is a supertype of all of the above. Variables can have
+*variable properties*, which have the form of property–value pairs;
+property labels are case-insensitive strings, and values are strings
+that draw on a small but language-specific pre-defined hierarchy.
+Finally, elementary predications can carry *link* information, relating
+pieces of semantics to pieces of the underlying utterance; in our
+example above, links are coded as so-called characterization ranges,
+i.e. sub-string indices.
 
 Consider the EP associated with the proper name *Kim*:
 
       [ named_rel<0:3>
         LBL: h8 ARG0: x6 CARG: "Kim" ]
+
+This elementary predication has label ‘h8’ and predicate ‘named’ (by
+convention, MRS-internally predicate symbols always have the suffix
+‘\_rel’, but this is most commonly stripped in downstream processing);
+its surface link is the character range ‘&lt;0:3&gt;’, i.e. the
+sub-string starting at character position zero, and ending before
+character position three. The EP has one argument, labeled ‘ARG0’, whose
+value is the variable ‘x6’, and one parameter, labeled ‘CARG’, with
+value ‘Kim’. As shown here, ‘x6’ appears to not carry variable property,
+but looking at the first occurence of the variable in the full example
+MRS above, it actually has three properties, labeled ‘NUM’, ‘PERS’, and
+‘IND’.
