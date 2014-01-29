@@ -89,3 +89,32 @@ value ‘Kim’. As shown here, ‘x6’ appears to not carry variable property,
 but looking at the first occurence of the variable in the full example
 MRS above, it actually has three properties, labeled ‘NUM’, ‘PERS’, and
 ‘IND’.
+
+Returning to the full MRS above, and completing our terminological
+walk-through ‘h1’ is designated as the top handle, and ‘e3’ as the
+index. Finally, there are five *handle constraints*, each a binary
+relation holding between two labels. The only type of constraint used in
+the ERG is ‘=q’ (equal modulo quantifier insertion), and handle
+constraints can only be expressed in terms of label-type variables that
+actually occur in the MRS.
+
+With several different types of components comprising the complete MRS,
+there are a number of design decisions to be made in mapping these
+structures onto an RDF ontology. Before turning to these choices,
+consider the following example query, which is taken from the on-going
+ERG Semantic Documentation project (see the pages
+[ErgSemantics](ErgSemantics) and
+[ErgSemantics/RelativeClauses](ErgSemantics_RelativeClauses)):
+
+      h:*(ARG0 x)
+      h:*(ARG0 e[TENSE tensed])
+
+This query (also called the ‘fingerprint’ of the semantics associated
+with relative clauses in the ERG) is meant to match MRSs where there are
+(at least) two EPs that have the same label (variable ‘h’), and where
+the first EP has (at least) a role ‘ARG0’, with a value of type ‘x’, and
+the second EP also has (at least) a role ‘ARG0’, but with its value
+constrained to be of type ‘e’ and containing (at least) the variable
+property ‘TENSE’ with a value compatible with ‘tensed’ (which in the ERG
+inventory of variable properties is a supertype of, among others,
+‘past’, ‘pres’(ent), ‘fut’(ure).
