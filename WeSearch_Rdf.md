@@ -19,10 +19,10 @@ interface](http://wesearch.delph-in.net/sdp/) for DM graphs.
 # MRS in RDF
 
 Following is an MRS example for the sentence *Kim promised his manager
-to sing.*. There are multiple exchange formats for MRS, and we use what
-is called the *simple* serialization (the format used in, among others,
-[WikiWoods](WikiWoods) and [DeepBank](DeepBank) distribution, because of
-its premium balance of human and computer readability):
+to sing.* There are multiple exchange formats for MRS, and here we use
+what is called the *simple* serialization (the format deployed by, among
+others, [WikiWoods](WikiWoods) and [DeepBank](DeepBank) distributions,
+owing to its premiere balance of human and computer readability):
 
       [ LTOP: h1
         INDEX: e3 [ e SF: PROP TENSE: PAST MOOD: INDICATIVE PROG: - PERF: - ]
