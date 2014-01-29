@@ -49,3 +49,24 @@ its premium balance of human and computer readability):
                 [ "_sing_v_1_rel"<29:34>
                   LBL: h21 ARG0: e22 [ e SF: PROP-OR-QUES TENSE: UNTENSED MOOD: INDICATIVE PROG: - PERF: - ] ARG1: x6 ARG2: p23 ] >
         HCONS: < h1 qeq h2 h5 qeq h8 h9 qeq h21 h13 qeq h14 h18 qeq h20 > ]
+
+To establish some terminology, an MRS is a four-tuple comprised of a
+*top* handle, *index*, bag (i.e. multi-set) of *elementary predications*
+(EPs), and bag of *handle constraints*; each elementary predication has
+a *label*, *predicate*, set of *role–argument* pairs, and a set of
+(constant) parameters; predicates and role labels are case-insensitive
+strings; parameters are case-sensitive strings; labels and role
+arguments are *variables*, which come in three basic types: labels are
+of type ‘h’ (for handle or hole), events (prototypically associated with
+verbal semantics) are of type ‘e’, and instances (prototypically the
+semantics associated with nominals) are of type ‘x’. In addition to
+these most specific variable types, there are underspecifications as
+follows: ‘i’ (for individual) is a supertype of ‘e’ and ‘x’; ‘p’ (the
+half-way mark in the alphabet between ‘h’ and ‘x’) is a supertype of
+labels and instances; and ‘u’ (for unspecific or maybe unbound) is a
+supertype of all of the above.
+
+Consider the EP associated with the proper name *Kim*:
+
+      [ named_rel<0:3>
+        LBL: h8 ARG0: x6 CARG: "Kim" ]
