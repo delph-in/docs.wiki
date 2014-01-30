@@ -11,12 +11,15 @@ Dependencies (DM). Of these, MRS is arguably the most interesting, both
 in terms of completeness (EDS and DM are derived, simplified
 representations) and design choices in mapping MRS elements to RDF.
 
-The DM format is part of the SemEval 2014 Task 8 on [Broad-Coverage
-Semantic Dependency Parsing](http://alt.qcri.org/semeval2014/task8/),
-where there is an exploratory [search
-interface](http://wesearch.delph-in.net/sdp/) for DM graphs.
+Unlike the full MRS, its reduction to the EDS level of representation
+(described in more detail on the [RmrsEds](RmrsEds) page) maps trivially
+onto RDF graphs. The same holds for the DM format, which is part of the
+SemEval 2014 Task 8 on [Broad-Coverage Semantic Dependency
+Parsing](http://alt.qcri.org/semeval2014/task8/), where there already is
+an exploratory [search interface](http://wesearch.delph-in.net/sdp/) for
+DM graphs.
 
-# MRS in RDF
+# MRS Terminology
 
 Following is an MRS example for the sentence *Kim promised his manager
 to sing.* There are multiple exchange formats for MRS, and here we use
@@ -120,3 +123,42 @@ constrained to be of type ‘e’ and containing (at least) the variable
 property ‘TENSE’ with a value compatible with ‘tensed’ (which in the ERG
 inventory of variable properties is a supertype of, among others,
 ‘past’, ‘pres’(ent), ‘fut’(ure).
+
+# MRSs in RDF
+
+Given different types of components in an MRS, an embedding into RDF
+will require different types of resources (classes), minimally (it would
+seem) *predication*, *variable*, and *property*. The MRS hierarchy of
+variable types we should be able to model as sub-classes, e.g.
+
+      @prefix mrs: <http://www.delph-in.net/rdf/mrs#>
+
+      mrs:predication a rdfs:Class.
+      mrs:variable a rdfs:Class.
+      mrs:property a rdfs:Class.
+
+      mrs:i a rdfs:Class; rdfs:subClassOf mrs:variable.
+      mrs:p a rdfs:Class; rdfs:subClassOf mrs:variable.
+      mrs:h a rdfs:Class; rdfs:subClassOf mrs:p.
+      mrs:x a rdfs:Class; rdfs:subClassOf mrs:i, mrs:p.
+      mrs:e a rdfs:Class; rdfs:subClassOf mrs:i
+
+Similar to the EDS and DM worlds, roles can be represented as properties
+of predications (seeing as there is a small and fixed inventory of role
+labels), and the same approach should hold for MRS variable properties.
+
+      mrs:LABEL a rdf:Property.
+      mrs:ARG0 a rdf:Property.
+      ...
+
+      mrs:LABEL rdfs:domain mrs:predication; rdfs:range mrs:h.
+      mrs:ARG0 rdfs:domain mrs:predication; rdfs:range mrs:variable.
+
+Finally, handle constraints may just map to properties (where there
+could in principle be room for other types of constraints than just
+‘=q’):
+
+      mrs:constraint a rdf:Property.
+      mrs:qeq a rdf:Property; rdfs:subPropertyOf mrs:constraint;
+
+      mrs:qeq rdfs:domain mrs:h; rdfs:range mrs:h.
