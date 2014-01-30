@@ -54,7 +54,9 @@ To establish some terminology, an MRS is a four-tuple comprised of a
 *top* handle, an *index*, a bag (i.e. multi-set) of *elementary
 predications* (EPs), and a bag of *handle constraints*; each elementary
 predication has a *label*, *predicate*, set of *role–argument* pairs,
-and a set of (constant) *parameters*. Predicates and role labels are
+and a set of (constant) *parameters*; although this is not exemplified
+in the above, multiple predications can share the same label, i.e. these
+do not function as unique identifiers. Predicates and role labels are
 case-insensitive strings; parameters are case-sensitive strings. Labels
 and role arguments are *variables*, which come in three basic types:
 labels are of type ‘h’ (for handle or hole), events (prototypically
