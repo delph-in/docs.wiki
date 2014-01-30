@@ -56,6 +56,8 @@ page.
 
 -   [SanaeFujita](/SanaeFujita)
 
+-   [ClaireGardent](/ClaireGardent)
+
 -   [MichaelGoodman](MichaelGoodman)
 
 -   [VaryaGracheva](VaryaGracheva)
