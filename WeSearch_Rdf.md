@@ -143,16 +143,22 @@ variable types we should be able to model as sub-classes, e.g.
       mrs:x a rdfs:Class; rdfs:subClassOf mrs:i, mrs:p.
       mrs:e a rdfs:Class; rdfs:subClassOf mrs:i
 
-Similar to the EDS and DM worlds, roles can be represented as properties
-of predications (seeing as there is a small and fixed inventory of role
-labels), and the same approach should hold for MRS variable properties.
+Similar to the EDS and DM worlds, roles and parameters can be
+represented as properties of predications (seeing as there is a small
+and fixed inventory of role labels), and the same approach should hold
+for MRS variable properties.
 
-      mrs:LABEL a rdf:Property.
-      mrs:ARG0 a rdf:Property.
+      mrs:role a rdf:Property.
+      mrs:LABEL a mrs:role.
+      mrs:ARG0 a mrs:role.
       ...
 
-      mrs:LABEL rdfs:domain mrs:predication; rdfs:range mrs:h.
-      mrs:ARG0 rdfs:domain mrs:predication; rdfs:range mrs:variable.
+      mrs:role rdfs:domain mrs:predication; rdfs:range mrs:variable.
+      mrs:LABEL rdfs:range mrs:h.
+
+      mrs:parameter a rdf:Property.
+      mrs:parameter rdfs:domain mrs:predication; rdfs:range rdfs:Literal.
+      mrs:CARG a mrs:parameter
 
 Finally, handle constraints may just map to properties (where there
 could in principle be room for other types of constraints than just
