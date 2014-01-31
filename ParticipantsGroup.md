@@ -128,8 +128,6 @@ page.
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
--   [MeganSchneider](/MeganSchneider)
-
 -   [MelanieSiegel](/MelanieSiegel)
 
 -   [JoaoSilva](JoaoSilva)
