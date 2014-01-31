@@ -2128,6 +2128,7 @@
     onlinesmoker.com
     online-texas-?hold-?em.(net|us)
     on-pok.com
+    opencartfan\.cf
     opensorcerer.org
     operazione-trionfo.net
     oraengel.com
