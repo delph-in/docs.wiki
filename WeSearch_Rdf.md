@@ -131,7 +131,7 @@ will require different types of resources (classes), minimally (it would
 seem) *predication*, *variable*, and *property*. The MRS hierarchy of
 variable types we should be able to model as sub-classes, e.g.
 
-      @prefix mrs: <http://www.delph-in.net/rdf/mrs#>
+      @prefix mrs: <http://www.delph-in.net/rdf/mrs#>.
 
       mrs:predication a rdfs:Class.
       mrs:variable a rdfs:Class.
@@ -141,7 +141,7 @@ variable types we should be able to model as sub-classes, e.g.
       mrs:p a rdfs:Class; rdfs:subClassOf mrs:variable.
       mrs:h a rdfs:Class; rdfs:subClassOf mrs:p.
       mrs:x a rdfs:Class; rdfs:subClassOf mrs:i, mrs:p.
-      mrs:e a rdfs:Class; rdfs:subClassOf mrs:i
+      mrs:e a rdfs:Class; rdfs:subClassOf mrs:i.
 
 Similar to the EDS and DM worlds, roles and parameters can be
 represented as properties of predications (seeing as there is a small
@@ -158,7 +158,7 @@ for MRS variable properties.
 
       mrs:parameter a rdf:Property.
       mrs:parameter rdfs:domain mrs:predication; rdfs:range rdfs:Literal.
-      mrs:CARG a mrs:parameter
+      mrs:CARG a mrs:parameter.
 
 Finally, handle constraints may just map to properties (where there
 could in principle be room for other types of constraints than just
