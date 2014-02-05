@@ -44,7 +44,7 @@ larger meetings.
     discussion;
 -   One or more other rooms for smaller meetings and breakout sessions;
 -   Good internet connectivity (there is a lot of live wikiing);
--   In hot or sticky environemnts, air conditioning preferred;
+-   In hot or sticky environments, air conditioning preferred;
 -   Access to nice coffee preferred.
 
 ### Timing
