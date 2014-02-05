@@ -1567,6 +1567,7 @@
     insatiablepussy.com
     insightsupport\.com
     inspection-trips.com
+    insure\.com
     insurance.*\.go\.ro
     insurancehere.net
     insurance-quotes-fast.com
@@ -1659,6 +1660,7 @@
     johnhowesatty.com
     join-2008.com
     joinin-cn.com
+    jointpaininfingers\.com
     jokeria.de
     jp114\.cn
     js-chenguang.com
@@ -1668,6 +1670,7 @@
     jungfrauen-sex.com
     junyuan.com.cn
     justasex.com
+    justfitcars\.com
     juziku.com
     jzhrb.com.cn
     jz-machine\.com
@@ -2594,6 +2597,7 @@
     sneakysleuth.com
     s-norco.fromru.com
     so18.cn
+    socalentertainmentsolutions\.com
     socoplan.org
     sofortkredit-tipps.de
     sofort-mitgewinnen.de
