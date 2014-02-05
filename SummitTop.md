@@ -41,10 +41,11 @@ larger meetings.
 ### Physical Requirements
 
 -   One room that seats everyone, preferably set up for talks and
-    discussion
--   One or more other rooms for smaller meetings and breakout sessions
--   Good internet connectivity (there is a lot of live wikiing)
--   Access to nice coffee preferred
+    discussion;
+-   One or more other rooms for smaller meetings and breakout sessions;
+-   Good internet connectivity (there is a lot of live wikiing);
+-   In hot or sticky environemnts, air conditioning preferred;
+-   Access to nice coffee preferred.
 
 ### Timing
 
