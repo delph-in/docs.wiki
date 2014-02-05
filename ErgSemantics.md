@@ -137,4 +137,6 @@ common nouns and quantifiers.
 
 -   [Documentation template](ErgSemantics_Template)
 
+-   [Notes on establishing terminology](ErgSemantics_Terminology)
+
 # References
