@@ -90,10 +90,10 @@ its surface link is the character range ‘&lt;0:3&gt;’, i.e. the
 sub-string starting at character position zero, and ending before
 character position three. The EP has one argument, labeled ‘ARG0’, whose
 value is the variable ‘x6’, and one parameter, labeled ‘CARG’, with
-value ‘Kim’. As shown here, ‘x6’ appears to not carry variable property,
-but looking at the first occurence of the variable in the full example
-MRS above, it actually has three properties, labeled ‘NUM’, ‘PERS’, and
-‘IND’.
+value ‘Kim’. As shown here, ‘x6’ appears to not carry variable
+properties, but looking at the first occurence of the variable in the
+full example MRS above, it actually has three properties, labeled ‘NUM’,
+‘PERS’, and ‘IND’.
 
 Returning to the full MRS above, and completing our terminological
 walk-through ‘h1’ is designated as the top handle, and ‘e3’ as the
@@ -111,8 +111,8 @@ ERG Semantic Documentation project (see the pages
 [ErgSemantics](ErgSemantics) and
 [ErgSemantics/RelativeClauses](ErgSemantics_RelativeClauses)):
 
-      h:*(ARG0 x)
-      h:*(ARG0 e[TENSE tensed])
+      h:*[ARG0 x]
+      h:*[ARG0 e {TENSE tensed}]
 
 This query (also called the ‘fingerprint’ of the semantics associated
 with relative clauses in the ERG) is meant to match MRSs where there are
