@@ -673,6 +673,8 @@
     certificationking.net
     certified-(new|used)-(autos|cars|suvs).com
     cfeenet.com
+    chabrafashion\.com
+    chanakya-research\.com
     changweia.cn
     chaosmagic.com/weblog/catastrophic
     chaseonlinebankingcom\.com
