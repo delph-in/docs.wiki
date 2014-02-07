@@ -1,5 +1,12 @@
 ## Regression Testing
 
+Now, regression testing works with ACE ([AceTop](AceTop)) for speed and
+handling ICONS. The usage is the same as that of the previous version.
+As of 6-Feb-2014, it takes about 10 minutes with 214 choices files.
+Regression testing with ACE requires about 2 GB free disk space on your
+machine. You can download the latest version of ACE
+[here](http://sweaglesw.org/linguistics/ace/download).
+
 Before any changes are committed to trunk or vivified to the live site,
 developers must verify the correctness of the system by running
 regression tests. These tests are a series of saved choices files, test
@@ -20,8 +27,9 @@ framework.
 ## Running Regression Tests
 
 Before you can run the regression tests, you must make sure the
-environment variable
-[CUSTOMIZATIONROOT](/MatrixDevTop#customizationroot) is set.
+environment variables
+[CUSTOMIZATIONROOT](/MatrixDevTop#customizationroot) and
+[ACEROOT](/MatrixDevTop#aceroot) are set.
 
 To run all tests, run the "regression-test" (short form: "r") command of
 matrix.py with no arguments:
@@ -32,29 +40,6 @@ To run a single test, run the "regression-test" command with the test
 name as the argument:
 
     python matrix.py regression-test infl-q-aux-verb
-
-You may also run a single test from a Lisp buffer:
-
--   From the lisp buffer (of a running LKB), first the steps that only
-    need to be done once per lkb session (again, with appropriate path
-    names):
-
-<!-- -->
-
-    :pa lkb
-    (setf *customization-root* "~/matrix/gmcs/")
-    (load "~/matrix/lisp/matrix-regression-tests.lsp")
-
--   Then to run a particular regression test:
-
-<!-- -->
-
-    (run-matrix-regression-test "lg-name")
-
--   This leaves you with the grammar loaded in the lkb so you can
-    explore the results. Some further instructions on what to do next
-    with [\[incr tsdb()\]](http://www.delph-in.net/itsdb) print out in
-    the lisp buffer.
 
 For each test, a result will be printed to STDOUT. A correct grammar
 will result in a "Success!" message, while a faulty one will result in a
@@ -106,60 +91,11 @@ committed.
 
 ## Adding Regression Tests
 
--   Develop choices files and corresponding txt-suites for regression
-    tests, and store them in gmcs/regression\_tests/scratch/
-    -   Make sure that there's no iso-code line in the choices file.
--   Run logon (M-x logon within emacs), and type the following commands
-    into the lisp buffer (substituting the actual path to your matrix
-    directory):
+Now you don't need to run logon to invoke
+create-matrix-regression-test() from within Lisp. You can create a new
+profile and add new regression test to the system just using:
 
-<!-- -->
-
-    :pa lkb
-    (setf *customization-root* "~/matrix/gmcs/")
-    (load "~/matrix/lisp/matrix-regression-tests.lsp")
-
--   Invoke create-matrix-regression-test() from within Lisp.
-    create-matrix-regression-test() takes the names of two files
-    (choices and txt-suite) and ends with an open dvi file showing a
-    summary of the results (typing 'q' will make this window go away).
-
-<!-- -->
-
-    (create-matrix-regression-test "choices-file" "txt-suite")
-
--   If you need to get rid of the files created by this process, you can
-    invoke clean-up-regression-test():
-
-<!-- -->
-
-    (clean-up-regression-test "lg-name")
-
--   Examine the results in [\[incr
-    tsdb()\]](http://www.delph-in.net/itsdb) to see if the grammar
-    behaved as expected. If the results are suitable, this profile will
-    become the initial gold standard for this new regression test. You
-    can examine the results from the [\[incr
-    tsdb()\]](http://www.delph-in.net/itsdb) podium as follows (assuming
-    your database root is set properly, i.e., to
-    \~/matrix/gmcs/regression\_tests/home/):
-
-    -   Options \| Update \| Database list
-    -   select the new profile
-    -   Browse \| Results
-
--   Use the "regression-test-add" command of matrix.py to add the new
-    regression test to the system (putting all of the files in the right
-    places). Be prepared to offer a descriptive comment for the test. Do
-    not use any quotation marks in your comment string. Here
-    "choices-file" and "txt-suite" should be relative paths (or just
-    filenames) to those files, starting from
-    gmcs/regression\_tests/scratch/. If successful, the files will be
-    added (but not committed) to SVN.
-
-<!-- -->
-
-    python matrix.py regression-test-add choices-file txt-suite
+    python matrix.py regression-test-add _PATH_OF_CHOICES_FILE_ _PATH_OF_TXT-SUITE_FILE_
 
 -   When you're finished adding all your regression tests:
 
@@ -178,7 +114,7 @@ versions so that we are routinely testing the up-rev code.
 
 ## Directory structure:
 
-    regression_tests/               
+    regression_tests/
             add_regression_test.py
             call-customize
             run_regression_tests.sh
