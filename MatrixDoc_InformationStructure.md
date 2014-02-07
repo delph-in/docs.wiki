@@ -12,10 +12,12 @@ can be found here.
 # Citing the Information Structure Library
 
 The standard reference for the Information Structure Library and its
-implementations is [Song and Bender
-2012](http://cslipublications.stanford.edu/HPSG/2012/song-bender.pdf).
-The full reference and .bib entry can be found
+implementations is Song 2014 (A Grammar Library for Information
+Structure). The full reference and .bib entry can be found
 [here](/MatrixDoc/InformationStructure#References).
+
+<span class="comment" style="display:none">[Song and Bender
+2012](http://cslipublications.stanford.edu/HPSG/2012/song-bender.pdf)</span>
 
 # Options
 
@@ -138,7 +140,7 @@ used as the non-head-daughter of topic-comment constructions.
     narrow-focus := focality &
       [ HEAD-DTR.SYNSEM.LOCAL.CAT.MKG non-fc ].
     wide-focus := focality.
-    topicless := topicality & 
+    topicless := topicality &
       [ NON-HEAD-DTR.SYNSEM.LOCAL.CAT.MKG non-tp ].
     topic-comment := topicality &
       [ SYNSEM.LOCAL.CAT.MKG tp,
@@ -163,10 +165,10 @@ much specified the information structural meaning of a constituent is.
         TARGET individual ].
 
     ; constraints on information structure
-    non-topic := info-str. 
-    contrast-or-focus := info-str. 
-    focus-or-topic := info-str. 
-    contrast-or-topic := info-str. 
+    non-topic := info-str.
+    contrast-or-focus := info-str.
+    focus-or-topic := info-str.
+    contrast-or-topic := info-str.
     non-focus := info-str.
 
     focus := non-topic & contrast-or-focus & focus-or-topic.
@@ -176,20 +178,15 @@ much specified the information structural meaning of a constituent is.
     bg := non-topic & non-focus.
 
     semantic-focus := focus.
-    contrast-focus := contrast & focus. 
-    contrast-topic := contrast & topic. 
-    aboutness-topic := topic. 
-    frame-setting-topic := topic.
+    contrast-focus := contrast & focus.
+    contrast-topic := contrast & topic.
+    aboutness-topic := topic.
 
-# Upcoming Work
+# NOTE
 
-The information structural values are represented in ICONS. Currently,
-only ACE can deal with ICONS among the delph-in processors. So MRSs
-coming from LKB/PET/AGREE do not have ICONS. Fortunately, the current
-version is totally compatible with the latest version of ACE. You can
-just compile the ACE data file using the customized grammar, and see
-information structural values in ICONS under MRS that ACE creates. The
-other processors will include ICONS into the formalism soon.
+The information structure values are represented in ICONS. Currently,
+ACE([AceTop](AceTop)) and AGREE([AgreeTop](AgreeTop)) fully process
+ICONS. So MRSes coming from LKB/PET do not have ICONS.
 
 In some languages, both focus and topic can occur in the clause-initial
 position. In that case, topic always precedes focus, and a
@@ -220,6 +217,9 @@ transfer. Tentatively, they are just filtered out in transfer.
 
 # References
 
+Song, Sanghoun. 2014. A Grammar Library for Information Structure.
+Doctoral Dissertation, University of Washington.
+
 Song, Sanghoun and Bender, Emily M. 2012. [Individual Constraints for
 Information
 Structure](http://cslipublications.stanford.edu/HPSG/2012/song-bender.pdf).
@@ -228,6 +228,13 @@ on Head-Driven Phrase Structure Grammar, pages 329-347, Stanford, CA:
 CSLI Publications.
 
 bibtex:
+
+@phdthesis{song:14,  
+author = {Song, Sanghoun},  
+title = {A Grammar Library for Information Structure},  
+school = {University of Washington},  
+year = {2014}  
+}
 
 @inproceedings{song:bender:12,  
 title = {Individual Constraints for Information Structure},  
