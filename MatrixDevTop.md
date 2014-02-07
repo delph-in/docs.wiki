@@ -82,6 +82,15 @@ or like this for a branch:
 
     export CUSTOMIZATIONROOT=~/matrix/branches/mybranch/gmcs
 
+Additionally, if you are using ACE ([AceTop](AceTop)) for regression
+testing or whatever, the variable may also be set with an export
+command. This export command may be placed in \~/.bashrc, too.
+
+    export ACEROOT=_YOUR_ACE_DIRECTORY_
+
+You can download the latest version of ACE
+[here](http://sweaglesw.org/linguistics/ace/download).
+
 ## Matrix.py
 
 matrix.py is a top-level script used mainly by developers to do a wide
