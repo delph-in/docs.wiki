@@ -82,6 +82,8 @@ or like this for a branch:
 
     export CUSTOMIZATIONROOT=~/matrix/branches/mybranch/gmcs
 
+## ACEROOT
+
 Additionally, if you are using ACE ([AceTop](AceTop)) for regression
 testing or whatever, the variable may also be set with an export
 command. This export command may be placed in \~/.bashrc, too.
