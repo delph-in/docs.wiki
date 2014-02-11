@@ -14,6 +14,23 @@ you), the following paragraphs provide some more background on using the
 LKB with *emacs*, including help on running a Lisp environment as a
 sub-process to *emacs* (so as to compile the LKB source code).
 
+Contents
+
+1.  [Overview](#Overview)
+2.  [About emacs](#About_emacs)
+3.  [After you have emacs installed](#After_you_have_emacs_installed)
+4.  [Simple way to load a grammar](#Simple_way_to_load_a_grammar)
+5.  [Working with other scripts in
+    Emacs](#Working_with_other_scripts_in_Emacs)
+    1.  [Proposal to Standardize Configuration
+        Settings](#Proposal_to_Standardize_Configuration_Settings)
+        1.  [Working with Greek
+            (UTF-8)](#Working_with_Greek_.28UTF-8.29)
+        2.  [Working with Japanese
+            (EUC)](#Working_with_Japanese_.28EUC.29)
+            1.  1.  [ACL 8.0](#ACL_8.0)
+                2.  [Other Components](#Other_Components)
+
 # About emacs
 
 See [Gnu emacs](http://www.gnu.org/software/emacs/emacs.html) or
@@ -50,9 +67,34 @@ unable to use this, or if something doesn't work, here are instructions:
 -   load TDL mode for syntax coloring and useful keybindings when
     dealing with TDL files.
 
+# Simple way to load a grammar
+
+Add this to your .emacs file and you can then call your grammar with
+M-x jacy.
+
+This starts the lkb, loads the grammar, sets the skeleton and home
+directories for itsdb and sets up the input encoding. You should change
+the paths to the ones for your grammar.
+
+    (defun jacy ()
+      (interactive)
+      ;; set up logon  (use  (lkb) for the MATRIX default set-up
+      (logon)
+      ;; put the path to your grammar here
+      (insert "(lkb::read-script-file-aux \"/home/bond/logon/dfki/jacy/lkb/script\")")
+      (fi:inferior-lisp-newline)
+      ;; skeletons
+      (insert "(tsdb:tsdb :skeletons  \"/home/bond/logon/dfki/jacy/tsdb/skeletons\")" )
+      (fi:inferior-lisp-newline)
+      ;; tsdb database (home)
+      (insert "(tsdb:tsdb :home  \"~/jacy-debug\")") 
+      (fi:inferior-lisp-newline)
+      ;; set up input method
+      (set-input-method "japanese-anthy"))
+
 # Working with other scripts in Emacs
 
-### Proposal to Standardize Configuration Settings
+## Proposal to Standardize Configuration Settings
 
 -   1\. **(Ensure Lisp/LKB reads grammar files using correct encoding)**
 
@@ -157,9 +199,7 @@ of the temporary lexicon files is problematic). We are investigating.
 ### Working with Japanese (EUC)
 
 The setting are similar for Japanese, although we typically do them
-slightly differently.
-
-#### Settings for Emacs
+slightly differently. OUTDATED
 
 Define a function to set a buffer's encoding japanify.
 
