@@ -20,3 +20,6 @@ grammar version):
 -   rule naming (recover the one case using an underscore in the first
     field)
 -   predicate name on not ... but
+
+n-nh\_j-cpd\_c =&gt; n-j\_j-cpd\_c n-nh\_j-t-cpd\_c =&gt;
+n-j\_j-t-cpd\_c n-nh\_v-cpd\_c =&gt; n-v\_j-cpd\_c
