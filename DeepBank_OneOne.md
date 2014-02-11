@@ -18,3 +18,4 @@ grammar version):
     splitting U.S. as sandwiched period).
 -   rule naming (recover the one case using an underscore in the first
     field)
+-   predicate name on not ... but
