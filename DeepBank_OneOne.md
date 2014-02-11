@@ -15,3 +15,5 @@ grammar version):
 -   ESD-related renaming (e.g. PT and its values)
 -   unknown\_card and its CARG
 -   known sources of systematic annotation consistency (if any)
+-   rule naming (recover the one case using an underscore in the first
+    field)
