@@ -8,6 +8,7 @@ to fix a handful of imperfections in the original release:
 -   benefit from bug fixes in EDS export
 -   corrections in head assignment for DT conversion
 -   pick up DM conversion improvements (from SDP release)
+-   include GML-based WDC profiles in release
 
 Candidate fixes to apply (which would require an increment of the
 grammar version):
