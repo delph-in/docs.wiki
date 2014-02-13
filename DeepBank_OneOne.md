@@ -21,8 +21,8 @@ grammar version):
     field)
 -   predicate name on not ... but
 -   integrate --DT percolations
--   cherry-pick from the trunk: SLASH blackholes; purge multi-word
-    names.
+-   cherry-pick from the trunk: ditch gapping analysis, plug SLASH
+    blackholes; purge multi-word names.
 
 n-nh\_j-cpd\_c =&gt; n-j\_j-cpd\_c n-nh\_j-t-cpd\_c =&gt;
 n-j\_j-t-cpd\_c n-nh\_v-cpd\_c =&gt; n-v\_j-cpd\_c
