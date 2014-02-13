@@ -1,1 +1,6 @@
-You can't see me.
+"The Abbey" is a colloquial term for the (thus far) informal
+organization of DELPH-IN participation from Bellingham, WA. See also:
+
+-   [AbbeyApposition](AbbeyApposition)
+
+-   TheAbbey/Chrysalis2014
