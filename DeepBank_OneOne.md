@@ -20,6 +20,7 @@ grammar version):
 -   rule naming (recover the one case using an underscore in the first
     field)
 -   predicate name on not ... but
+-   integrate --DT percolations
 -   cherry-pick from the trunk: SLASH blackholes; purge multi-word
     names.
 
