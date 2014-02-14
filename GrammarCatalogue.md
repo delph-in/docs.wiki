@@ -1,4 +1,6 @@
-Add metadata about your grammars here.
+Add metadata about your grammars here. See
+[below](/GrammarCatalogue#GeneratingMetadata) for instructions on
+generating metadata.
 
 |                                                         |                                                        |                                         |
 |---------------------------------------------------------|--------------------------------------------------------|-----------------------------------------|
@@ -354,3 +356,74 @@ Add metadata about your grammars here.
     analyses, not yet (big enough to be) used in applications.
 -   Experimental grammar: Small grammar fragment used for
     developing/testing one or a small set of linguistic analyses
+
+# Generating Metadata
+
+We have a script for automatically generating grammar metadata (even
+formatted as [MoinMoin](MoinMoin) or LaTeX tables). First, check out the
+script:
+
+    svn co svn://lemur.ling.washington.edu/shared/grammar-catalogue
+
+Run the script with -h to get a usage menu:
+
+    $ ./create-catalogue-entry.sh -h
+    Usage:
+      create-catalogue-entry.sh [OPTIONS] [PATH]
+    Options:
+      -h|--help  : display this help message
+      -d|--debug : print debug messages
+      -q|--quiet : suppress warning messages
+      -l|--latex : format output for LaTeX
+    Arguments:
+      PATH: (optional) create catalogue entry for grammar at PATH
+            or the current directory if unspecified
+
+As explained in the usage, you can either run the script from your
+grammar's directory, or give the grammar's directory as an argument.
+Some information will be pulled automatically from the grammar, but most
+should be stored in a file called METADATA. There is an template in the
+grammar-catalogue/ directory that you may use, or you can adapt ones
+created for other grammars (such as the ERG or Jacy). Once you have the
+METADATA file created, try running create-catalogue-entry.sh:
+
+    $ ./create-catalogue-entry.sh ../logon/dfki/jacy/
+    NOTE: Now attempting to extract data for the catalogue entry.
+          This could take several minutes, so please be patient.
+    || [#Jacy Jacy Japanese Grammar (Jacy)] || Japanese || FrancisBond ||
+
+    == Jacy Japanese Grammar (Jacy) ==
+    [[Anchor(Jacy)]]
+    ''Published 2014-02-14''
+    || maintainer                  || FrancisBond ||
+    || contributors                || MelanieSiegel; EmilyBender; ChikaraHashimoto; StephanOepen ||
+    || contact                     ||
+     ||
+    || website                     ||
+     ||
+    || demo                        ||
+     ||
+    || documentation               ||
+     ||
+    || issue tracker               ||
+     ||
+    || version control             || svn co
+     jacy ||
+    || latest revision             || 556 ||
+    || latest release              || 2013-01-01 ||
+    || canonical citation          || Siegel and Bender 2002 ([
+     .bib]) ([
+     .pdf]) ||
+    || license                     || MIT ||
+    || grammar type                || [#GrammarTypes Resource grammar] ||
+    || required external resources || ChaSen morphological analyzer ||
+    || associated resources        || parse ranking model; unknown word handling; Hinoki treebank ||
+    || lexical items               || 56914 ||
+    || lexical rules               || 69 ||
+    || grammar rules               || 51 ||
+    || features                    || 187 ||
+    || types (with glb)            || 2563 ||
+
+The first line is the link to put at the top of this wiki page, and the
+rest is to be copied below. The links and anchors will be configured for
+you (just check that the anchor name isn't already used).
