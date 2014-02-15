@@ -115,6 +115,9 @@ the restriction is linked to the predication ‘introducing’ the variable:
 
 # Intersective Modification
 
+predicated of an event or instance and sharing label (i.e. position in
+the scope hierarchy).
+
 # Logical Conjunction
 
 # Scopal Operators
