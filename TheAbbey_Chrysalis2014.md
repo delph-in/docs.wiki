@@ -12,7 +12,7 @@ Though we need not stick to any particular schedule, tentatively we have
 |          |               |                                     |
 |----------|---------------|-------------------------------------|
 | **Day**  | **Time**      | **Notes**                           |
-| Saturday | 9:00 - 11:00  | Morning session                     |
+| Saturday | 10:00 - 11:00 | Morning session                     |
 |          | 11:00 - 12:15 | Early lunch                         |
 |          | 12:15 - 14:45 | (Possibly) intercontinental session |
 |          | 14:45 - 15:30 | Coffee break / walk                 |
@@ -40,7 +40,7 @@ but not fully not constrained by syntax?**
 
 -   Complement vs. adjunct PPs:
     -   a PP that appears in complement position can usually also be an
-        adjunct.
+        adjunct. *I threw the chocolates on the table.*
 -   maybe: PP attachment more generally:
     -   syntax puts incomplete constraints on where a PP can attach
 -   proper name vs. definite noun:
