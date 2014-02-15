@@ -35,14 +35,11 @@ half-way mark in the alphabet between *h* and *z*) is a supertype of
 labels and instances; and *u* (for unspecific or maybe unbound) is a
 supertype of all of the above.
 
-Non-label variables
-
--   they can be ‘refined’ with what we call
-
-*variable properties*, e.g. TENSE or SF (sentence force) on
-eventualities, and NUM(ber) or PERS(on) on instances. Variable
-properties range over a fixed inventory of possible values, organized in
-a multiple-inheritance hierarchy to allow underspecification.
+Non-label variables can be ‘refined’ with what we call *variable
+properties*, e.g. TENSE or SF (sentence force) on eventualities, and
+NUM(ber) or PERS(on) on instances. Variable properties range over a
+fixed inventory of possible values, organized in a multiple-inheritance
+hierarchy to allow underspecification.
 
 # Intrinsic Arguments
 
