@@ -14,24 +14,35 @@ constructions). Role values (i.e. arguments) are variables. Predicates
 can be optionally parameterized by a constant argument, and these
 parameters are at times noted as a CARG pseudo-role.
 
-There are three types of variables in MRS, *eventualities* (of type
-*e<sub>i</sub>*), instances (of type *x<sub>j</sub>*) and labels or
-handles (of type *h<sub>k</sub>*). Of these, the latter serve a
-formalism-internal role (i.e. assuming a suitable variant of predicate
-logic as the object language, MRS handles do not map onto logical
-variables. Eventualities and instances, on the other hand,
-prototypically correspond to the semantics of verbal and nominal
-expressions, respectively; they can be ‘refined’ with what we call
-*variable properties*, e.g. TENSE or SF (sentence force) on
-eventualities, and NUM(ber) or PERS(on) on instances. Variable
-properties range over a fixed inventory of possible values, organized in
-a multiple-inheritance hierarchy to allow underspecification.
-
 Finally, *handle constraints* are an element of the MRS mechanics of
 scope underspecification, expressing a binary relation between two
 handles. The ERG limits itself to only one type of handle constraints,
 called ‘qeq’ (or =q), representing handle equality modulo quantifier
 insertion.
+
+# Variable Types
+
+There are three types of variables in MRS, *eventualities* (of type
+*e*), instances (of type *x*) and labels or handles (of type *h*). Of
+these, the latter serve a formalism-internal role, i.e. assuming a
+suitable variant of predicate logic as the object language, MRS handles
+do not map onto logical variables. Eventualities and instances, on the
+other hand, prototypically correspond to the semantics of verbal and
+nominal expressions, respectively. In addition to these most specific
+variable types, there are underspecifications as follows: *i* (for
+individual) is a supertype of eventualities and instances; *p* (the
+half-way mark in the alphabet between *h* and *z*) is a supertype of
+labels and instances; and *u* (for unspecific or maybe unbound) is a
+supertype of all of the above.
+
+Non-label variables
+
+-   they can be ‘refined’ with what we call
+
+*variable properties*, e.g. TENSE or SF (sentence force) on
+eventualities, and NUM(ber) or PERS(on) on instances. Variable
+properties range over a fixed inventory of possible values, organized in
+a multiple-inheritance hierarchy to allow underspecification.
 
 # Intrinsic Arguments
 
@@ -41,7 +52,8 @@ introduced by the semantics of a nominal expression, or the eventuality
 corresponding to the semantics of a verbal expression in a
 (Neo-)Davidsonian representation. This intrinsic argument is at times
 also refered to as the *distinguished variable* (Oepen & Lønning, 2006)
-or *characteristic variable* (Copestake 2009).
+or *characteristic variable* (Copestake 2009). We will at times say that
+a predication ‘introduces’ its intrinsic argument.
 
 For what is quite likely a blend of linguistic and technical reasons,
 the ERG also introduces intrinstic variables in the semantics of, among
@@ -50,18 +62,59 @@ cases.
 
 # Parameterized Relations
 
+To avoid proliferation of predicates, some relations are parameterized,
+i.e. include a parameter (which technically is distinct from the
+arguments of the predication and typically will correspond to a constant
+in an object-language logic). Parameters are represented as
+case-sensitive strings. In the ERG at least, no relation takes more than
+one parameter.
+
+For example, proper names are represented as follows in the fingerprint
+language:
+
+      named(Abrams)[ARG0 x]
+
+In the so-called *simple* MRS serialization, parameters are interspersed
+with regular arguments, using the pseudo-role label CARG:
+
+      named[ARG0 x, CARG "Abrams"]
+
+# Terminology of Convenience
+
+To refer to various types of MRS fragments, i.e. interconnected groups
+of predications, we will at times use the term *proposition* to refer to
+the semantics associated with a verbal projection, i.e. various types of
+clauses. The complete MRS associated with a (declarative) sentence, for
+example, denotes a proposition, as does the single predication
+associated with a participial attributive modifier, say in *He was a
+<span class="u">loving</span> husband.* Semi-formally, a proposition on
+this view includes (a) the ‘main’ predication (typically contributed by
+a verb); (b) the full semantics of all its arguments; and (c) the full
+semantics of all its intersective modifiers.
+
+We will call an *operator* any predication that takes at least one
+scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
+*probably*, modal operators, and the relation introduced by a verb like
+*doubt*. The scopal arguments of operators are propositions, and the
+operator together with its arguments denotes a new (complex)
+proposition.
+
 # Non-Scopal Arguments
 
 # Scopal Arguments
 
 # Quantification
 
-All quantifiers qeq the label of their bound variable's EP (ARG0) as
-their RSTR.
+The ERG assumes that all instance variables (of type *x*) are bound by a
+generalized quantifier, i.e. a predication whose ARG0 (or BV in some
+derived MRS views) is the instance variable, and whose restriction
+(RSTR) is the predication that has the variable as its intrinsic
+argument. To allow insertion of other quantifier in scope resolution,
+the restriction is linked to the predication ‘introducing’ the variable:
 
-    h0:_[ ARG0 x ]
-    _[ ARG0 x, RSTR h1 ]
-    { h1 =q h0 }
+      h0:*[ ARG0 x ]
+      [ ARG0 x, RSTR h1 ]
+      { h1 =q h0 }
 
 # Intersective Modification
 
