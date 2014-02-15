@@ -30,6 +30,9 @@ n-j\_j-t-cpd\_c n-nh\_v-cpd\_c =&gt; n-v\_j-cpd\_c
 Finally, a few aspects of ‘packaging’ that did not make it into the
 first version
 
+-   update [WeScience](WeScience) and WDC treebanks to GML versions
+
 -   export into MRG-style trees with PTB-style tokenization
+
 -   investigate relatively high failure percentage in robust meaning
     construction (and DM conversion)
