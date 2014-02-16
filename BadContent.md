@@ -752,6 +752,7 @@
     cleannbright.co.uk
     click\.hn\.org
     click-or-not.de
+    clixsense\.com
     clophillac.org.uk
     closed-network.com
     club69.net
