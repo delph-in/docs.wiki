@@ -78,7 +78,7 @@ welcome.
 ### Day 1
 
 -   [PP attachment
-    underspecification](/TheAbbey/Chrysalis2014PpAttachment%5D)
+    underspecification](TheAbbey_Chrysalis2014PpAttachment)
 
 -   [Arity underspecification](TheAbbey_Chrysalis2014Arity)
 
