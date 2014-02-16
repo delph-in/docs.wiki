@@ -1,5 +1,8 @@
 # A modest proposal for proper nouns
 
+-   Get a very large Gazetteer --- try to find something that updates
+    itself (LOD)
+    -   try to curate/treebank at least some of them
 -   Parse it with the ERG
     -   the ERG now only very nominally marks proper nouns
 
