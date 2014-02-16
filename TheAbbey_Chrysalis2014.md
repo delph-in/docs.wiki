@@ -72,3 +72,16 @@ incompatible with following the principle.
 
 We need not discuss every item on that list, and other topics are
 welcome.
+
+## Notes
+
+### Day 1
+
+-   [PP attachment
+    underspecification](/TheAbbey/Chrysalis2014PpAttachment%5D)
+
+-   [Arity underspecification](TheAbbey_Chrysalis2014Arity)
+
+-   [What's the Point?](TheAbbey_Chrysalis2014WhatsThePoint)
+
+-   [Proper Nouns](TheAbbey_Chrysalis2014ProperNouns)
