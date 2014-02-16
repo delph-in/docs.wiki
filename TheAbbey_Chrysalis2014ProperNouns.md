@@ -42,6 +42,11 @@ e.g.
 
     -   *Universities of Washington and Delaware*
 
+We need to think more about:
+
+-   how to get the gazetteer(s) FCB: maybe Babelnet for a start
+-   backup processing for NEs not in the gazetteer(s)
+
 ## The discussion that led up to this summary
 
 \[Minus the real science that got done over coffee, but as is summarized
@@ -265,7 +270,8 @@ slippery slope!
 oe: No, I think that's a lost cause.
 
 Francis: I can see the slippery slopes… it doesn't slow me down at all.
-I'm prepared to accept that we do that, but I'd like it to be
-acknowledge. I believe you can do things that proper nouns that you can
-interpret that you can't do to ones that you can't. We're losing
-something if we're not modeling it, but we're always losing something.
+\[straps on roller blades\] I'm prepared to accept that we do that, but
+I'd like it to be acknowledged. I believe you can do things that proper
+nouns that you can interpret that you can't do to ones that you can't.
+We're losing something if we're not modelling it, but we're always
+losing something.
