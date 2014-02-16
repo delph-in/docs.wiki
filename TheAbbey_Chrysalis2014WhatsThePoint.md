@@ -96,8 +96,8 @@ where the NLP application wants something that breaks what the block
 world wants --- more like sentiment analysis just doesn't care about
 those things.
 
-Emily: Don't you have the linguist's intuition that *A and B are cubes"
-mean something different from* Both A and B are cubes"?
+Emily: Don't you have the linguist's intuition that *A and B are cubes*
+means something different from *Both A and B are cubes*?
 
 Dan: No.
 
