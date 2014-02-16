@@ -39,3 +39,7 @@ constrained by the grammar**
 
 Woodley: You were hinting at another design principle a few minutes ago
 … but not remembering it now.
+
+Editor's note: This topic comes up again and is basically dismissed in
+\[[TheAbbey/Chrysais2014Arity](/TheAbbey/Chrysais2014Arity)\|the arity
+discussion\].
