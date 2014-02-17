@@ -52,9 +52,9 @@ but not fully not constrained by syntax?**
         giver or a recipient?
 -   binding theory:
     -   syntax can put constraints on anaphora, but doesn't always
--   Francis says: Another phenomena that may be of interested is topics
-    in Japanese, where we may know (or think we know) it is an argument
-    of a verb, but not be sure which argument.
+-   Francis says: Another phenomena that may be of interest is topics in
+    Japanese, where we may know (or think we know) it is an argument of
+    a verb, but not be sure which argument.
 
 A longstanding general design principle for MRS has been:
 
@@ -75,7 +75,7 @@ welcome.
 
 ## Notes
 
-### Day 1
+### Day 1: Foundational
 
 -   [PP attachment
     underspecification](TheAbbey_Chrysalis2014PpAttachment)
@@ -85,3 +85,7 @@ welcome.
 -   [What's the Point?](TheAbbey_Chrysalis2014WhatsThePoint)
 
 -   [Proper Nouns](TheAbbey_Chrysalis2014ProperNouns)
+
+### Day 2: Conceptual
+
+### Day 3: Phenomenal
