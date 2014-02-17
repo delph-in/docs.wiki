@@ -693,3 +693,60 @@ it through the parser for the case when it doesn't look like an NP (e.g.
 *On Gardening*).
 
 \[ Emily gone briefly \]
+
+\[ Topic picked up again towards the end of the day \]
+
+oe: Simpler examples to try to clarify where we are:
+
+-   *Bill arrived*: only the name
+
+-   *The bill arrived*: only common noun
+
+-   *The Bill Arrived*: could be either
+
+-   *Old Navy opened a new store.*
+
+-   *Very Old Navy opened a new store.* -- star?
+
+Dan: Not star. There's an entity named Navy (if it's capitalized), and
+I'm telling you it's very old. If not capitalized, then won't parse
+because it's a singular count noun (leaving aside the color name).
+Taking the crucial property of the mixed case as something I get to see,
+and it is involved in the licensing of that N' as an NP.
+
+Francis: And if we want to parse annoying text like Twitter?
+
+Dan: It's too expensive.
+
+Woodley: You might have to start a new project: The Twee RG.
+
+Francis: But they're short. Can we turn it on?
+
+Dan: It's an open-source grammar.
+
+oe: *I heard that very Old Navy opened a new store.* Should be star?
+
+Dan: *very sunny Pittsburgh*/*very Sunny Pittsburgh*: both impeccable,
+want to be able to parse that. What I wouldn't get was an entity called
+Old Navy that was very something.
+
+Emily/Woodley: Only Old Navy is in the gazetteer, but we build very Old
+Navy, and then only the Old Navy part of that subgraph gets projected
+out into the Schrödinger MRS.
+
+Dan: The incoming arc might be a way to block the named entity from
+firing.
+
+Emily: What about *very sunny New York*?
+
+Dan: Difference is that you can modify the main index, but not the
+modifier.
+
+Woodley: How does that work with coordination.
+
+Emily: Same way.
+
+Woodley: At least if it's top-level coordination, but what about
+Secretaries of State and War?
+
+Emily: We already have to do something special for those.
