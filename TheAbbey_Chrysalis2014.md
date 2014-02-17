@@ -91,4 +91,6 @@ welcome.
 -   [More on proper nouns, especially in generator
     inputs](TheAbbey_Chrysalis2014ProperNounsGeneration)
 
+-   [Dual representation MRS](TheAbbey_Chrysalis2014SchrodingerMrs)
+
 ### Day 3: Phenomenal
