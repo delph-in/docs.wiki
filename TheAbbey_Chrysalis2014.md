@@ -88,4 +88,7 @@ welcome.
 
 ### Day 2: Conceptual
 
+-   [More on proper nouns, especially in generator
+    inputs](TheAbbey_Chrysalis2014ProperNounsGeneration)
+
 ### Day 3: Phenomenal
