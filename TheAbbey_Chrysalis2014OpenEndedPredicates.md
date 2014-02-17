@@ -13,33 +13,23 @@ can change over time.
 
 Ann: That one I wasn't so worried about.
 
-oe: *Nearly but not quite every'; -?*
+oe: *Nearly but not quite every*; -?
 
 Ann: No there's some case I can't quite remember, where you get a that …
 
-Emily:
+Emily: *so surprising that everyone gasped*
 
-so surprising that everyone gasped
+Woodley: *so difficult to believe that everyone laughed*
 
-Woodley:
+Dan: *so nearly surprising that everyone laughed*
 
-so difficult to believe that everyone laughed
-
-Dan:
-
-so nearly surprising that everyone laughed
-
-Woodley: Isn't
-
-so *just a two-place predicate?*
+Woodley: Isn't *so* just a two-place predicate?
 
 Ann: Might be able to handle it.
 
-Dan:
-
-so*, like comparatives (*biggest book that I could find*) takes two
-arguments, rather than building an open-ended class of things like* so
-difficult*.*
+Dan: *so*, like comparatives (*biggest book that I could find*) takes
+two arguments, rather than building an open-ended class of things like
+*so difficult*.
 
 Woodley: How does it take them?
 
@@ -53,11 +43,9 @@ lexical item.
 Dan: I can believe that. But so far the great majority of these have
 morphological or lexical thingies that you can attach them too.
 
-Dan: If there were constructions like
-
-That John went to the store, I really smiled. *as a productive process
-of English, could be problematic. Not clear where you hang the LTOP for
-the clause.*
+Dan: If there were constructions like *That John went to the store, I
+really smiled.* as a productive process of English, could be
+problematic. Not clear where you hang the LTOP for the clause.
 
 Emily: Looks like you could just put in another EP contributed by the
 hypothetical construction that licenses that type of phrase.
@@ -69,9 +57,7 @@ Ann: No, GQs don't have to be a finite set. There are analyses of
 numbers like that. There is a thesis on this (can track down the name of
 person who wrote it). Within the last 10 years or so a formal
 semanticist has been finally working on the problem of complex
-quantifiers like
-
-almost but not quite every*.*
+quantifiers like *almost but not quite every*.
 
 Emily: Since Woodley's sticking his tongue out at me, if you can have a
 infinite set of those, but don't have the interpretive rules for them,
@@ -93,40 +79,30 @@ clue about how to do.
 
 Woodley: If you're willing to suspend the notion that we don't know what
 almost means, and we don't know what every means, but we might be able
-to do something about
+to do something about *almost but not every* in terms of what they mean.
+… or *at least 3*
 
-almost but not every *in terms of what they mean. … or* at least 3
+Ann: I'm not sure I can do *at least 3* compositionally, but I know what
+it should mean.
 
-Ann: I'm not sure I can do
+Woodley: Attacking *at least 3* would be easier to attack *almost but
+not every*, as a starting point.
 
-at least 3 *compositionally, but I know what it should mean.*
-
-Woodley: Attacking
-
-at least 3 *would be easier to attack* almost but not every*, as a
-starting point.*
-
-Ann: But we don't treat
-
-3 *(or* at least 3*) as a generalized quantifier.*
+Ann: But we don't treat *3* (or *at least 3*) as a generalized
+quantifier.
 
 Dan: And we don't have the GQ treatment because we're aiming for
-uniformity for
-
-3 *in the case of* these 3 books *and* at least 3 books*.*
+uniformity for *3* in the case of *these 3 books* and *at least 3
+books*.
 
 Ann: Assuming you all plural entities, it's fine to have an intersective
 modifier analysis.
 
-Woodley:
+Woodley: *These blue three books*?
 
-These blue three books*?*
-
-Dan: Adjective order is a separate and vexed problem.
-
-My three books and four records *--- don't need another quantifier.
-We're stuck in English with at least a usage of* 3 *and* 4 *as
-adjectives. That still leaves the question of whether there is an
-ambiguity.*
+Dan: Adjective order is a separate and vexed problem. *My three books
+and four records* --- don't need another quantifier. We're stuck in
+English with at least a usage of *3* and *4* as adjectives. That still
+leaves the question of whether there is an ambiguity.
 
 Ann: There's some issues about that, but it's nothing to do with GQs.
