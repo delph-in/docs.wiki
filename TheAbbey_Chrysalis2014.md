@@ -93,4 +93,7 @@ welcome.
 
 -   [Dual representation MRS](TheAbbey_Chrysalis2014SchrodingerMrs)
 
+-   [Seeking terminology for
+    subgraphs](TheAbbey_Chrysalis2014Terminology)
+
 ### Day 3: Phenomenal
