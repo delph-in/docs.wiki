@@ -85,3 +85,6 @@
     something radically different, as obvious won't do it. --- Kaleissin
 
 -   "In general, I have nothing against rule based systems." -- Emily
+
+-   "As long as the constraints you give me are correct, I won't ask
+    that they be complete." --- Woodley
