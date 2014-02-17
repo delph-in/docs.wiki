@@ -24,10 +24,10 @@ constraints than English -self forms.
 Francis: I'll be marking the reflexive pronouns in reflexive idioms so
 you don't have to worry about them in coreference resolution.
 
-oe: He shaved himself --- there's an x and a y. He bit his tongue, x, y,
-z possessor of tongue. Binding theory or account of possessive idioms
-might tell us that x and y are constrained to corefer another way of
-looking at that is that x and y.
+oe: He shaved himself --- we currently say there's an x and a y. He bit
+his tongue, x, y, z possessor of tongue. Binding theory or account of
+possessive idioms might tell us that x and y are constrained to corefer,
+or another way of looking at that is that there should be no y.
 
 Emily: For English, I'd want to keep separate pron\_rel for the \*self
 forms, but would be happy to see no extra pron\_rel in "he bit his
