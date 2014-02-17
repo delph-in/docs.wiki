@@ -96,4 +96,7 @@ welcome.
 -   [Seeking terminology for
     subgraphs](TheAbbey_Chrysalis2014Terminology)
 
+-   [Open-ended sets of scopal
+    predicates](TheAbbey_Chrysalis2014OpenEndedPredicates)
+
 ### Day 3: Phenomenal
