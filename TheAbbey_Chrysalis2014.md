@@ -99,6 +99,9 @@ welcome.
 -   [Open-ended sets of scopal
     predicates](TheAbbey_Chrysalis2014OpenEndedPredicates)
 
+-   [Possessive idioms and coreference resolution (rough
+    notes)](TheAbbey_Chrysalis2014PossessiveIdioms)
+
 -   [Binding theory (ew)](TheAbbey_Chrysalis2014BindingTheory)
 
 ### Day 3: Phenomenal
