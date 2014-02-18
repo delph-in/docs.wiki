@@ -1,3 +1,5 @@
+## Schrödinger's MRS
+
 Francis: Looking for one packed representation of the Secretary of State
 the compositional phrase and the entity.
 
@@ -132,3 +134,81 @@ doing in that we're saying not choosing between two, and keeping both.
 
 Ann: Yes, that's new, and that's why we want to think about it in those
 terms, before looking at how to implement.
+
+## A Modest Proposal
+
+By Ann (not an Elk). See also: [A modest Proposal for Proper
+Nouns](TheAbbey_Chrysalis2014ProperNouns)
+
+I believe there are some cases in the list where underspecification is
+not feasible. I can explain that in more detail if you like. The
+alternative is to think of something where multiple analyses may be
+packed into a single structure. Under some circumstances, both
+interpretations may genuinely be available, in others, there will be a
+potential for disambiguation.
+
+I've been thinking about this for some time - the case I've thought
+about most is semi-compositional MWEs. If we take an example like \`red
+deer'
+
+a\) an ideal lexicon should record it as a separate lexical item (cf
+\`elk')
+
+b\) when used of the particular species, it's still somewhat
+compositional - it's a species of deer, and is reddish-brown.
+
+c\) \`a red deer' could be used fully compositionally - e.g., to refer
+to a scarlet toy
+
+d\) \`a very red deer' could be said, but wouldn't be analysed in terms
+of the MWE semantics (one would have to say \`a very red red deer')
+
+e\) \`an albino red deer' can only involve the MWE - it isn't a
+contradiction, but does wipe out any implication of redness
+
+I don't see much wrong with having a dual structure - e.g., in DMRS
+terms, a representation containing both:
+
+red\_a\_rel --&gt; deer\_n\_rel
+
+-   ARG1/=
+
+red\_deer\_n\_rel
+
+One could perhaps mechanically achieve this in a grammar by having a
+dual semantics in a single lexical entry for \`red deer'. Aurelie
+mentions \`black key' on a piano as another case - they aren't
+necessarily black, but someone who didn't know the MWE would nearly
+always be able to treat this as compositional. However, it's an idiom of
+encoding - they could be called sharps and flats.
+
+Compositional but established compound nouns show a slightly different
+issue. If you believe that garbage man' has a use in context man made
+out of garbage' (analogous to \`snowman', as argued by someone - can't
+remember who at the moment) then we need both the established MWE and
+the fully compositional general compound\_rel reading. Here,
+underspecifying doesn't make sense - the general compound\_rel use is
+fully underspecified, but if we just use that, we have no way of
+recording the established use. I guess this doesn't matter so much for
+the current ERG, but it's a problem if you believe the system should be
+capable of representing facts about linguistic conventionality.
+
+Anyway, I don't see why one shouldn't extend this idea further and use
+it e.g., in cases like \`baked a cake for Kim'. If you want to represent
+the similarity with \`baked Kim a cake', then why not have both the ARG3
+and the preposition there?
+
+Having a distinction between:
+
+\`gave Kim a cake'
+
+and
+
+\`gave a cake to Kim'
+
+in that the latter has the preposition as well as the ARG3, might be
+useful for the
+
+\`gave Kim a headache'
+
+\*\`gave a headache to Kim' puzzle than Georgia Green wrote about
