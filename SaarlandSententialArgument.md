@@ -293,11 +293,12 @@ sentential subject is the corollary of the
 
 oe: Suggestion for homework from semantic documentation point of view to
 possibly both of you (= Dan + Ann?). At this point it seems like there
-is the possibly more parsimonious to use the underspecification
-mechanism also on ARG1s and say the choice of reification v. not happens
-later. You (Ann) said that there may also be literature on the
-difference between sentential subjects and complements, which might also
-inform us. So maybe we should turn to that next.
+is the possibly that it is more parsimonious to use the
+underspecification mechanism also on ARG1s and say the choice of
+reification v. not happens later. You (Ann) said that there may also be
+literature on the difference between sentential subjects and
+complements, which might also inform us. So maybe we should turn to that
+next.
 
 Ann: You would think that whether is okay with a nominalization or not?
 
