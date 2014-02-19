@@ -131,12 +131,15 @@ common nouns and quantifiers.
 
 # Links
 
--   [The emerging inventory](ErgSemantics_Inventory)
+-   [Terminology and Basic Building Blocks](ErgSemantics_Basics)
 
--   [Some rough notes](ErgSemantics_Notes)
+-   [The Emerging Inventory of Phenomena](ErgSemantics_Inventory)
 
--   [Documentation template](ErgSemantics_Template)
+-   [Some Rough Notes](ErgSemantics_Notes)
 
--   [Notes on establishing terminology](ErgSemantics_Terminology)
+-   [Documentation Template](ErgSemantics_Template)
+
+-   [High-Level Notes on (Missing)
+    Terminology](ErgSemantics_Terminology)
 
 # References
