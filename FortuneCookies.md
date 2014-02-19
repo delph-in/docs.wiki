@@ -88,3 +88,5 @@
 
 -   "As long as the constraints you give me are correct, I won't ask
     that they be complete." --- Woodley
+
+-   "First we both curtsy, then we both bow." Dancing Etiquette --- Mary
