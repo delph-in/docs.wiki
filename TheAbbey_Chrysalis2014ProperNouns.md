@@ -52,7 +52,7 @@ We need to think more about:
 
 ## The discussion that led up to this summary
 
-\[Minus the real science that got done over coffee, but as is summarized
+\[Minus the real science that got done over coffee, but is summarized
 above.\]
 
 Proper v. common nouns
