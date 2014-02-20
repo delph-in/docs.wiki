@@ -113,7 +113,7 @@ is probably only partial, and additional links are welcome.
     non-restrictive relatives and related phenomena, August 2013
 
 -   From the [Bellingham sub-group meeting](TheAbbey_Chrysalis2014),
-    February 2014
+    hosted by the Abbey, February 2014
 
     -   [Can RMRS be used to underspecify argument v. intersective
         modifier uses of PPs?](TheAbbey_Chrysalis2014PpAttachment)
