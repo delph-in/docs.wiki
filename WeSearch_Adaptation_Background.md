@@ -110,7 +110,7 @@ Working out the lay of the land.
 
 -   Adam Kilgarriff. 2001. Comparing Corpora.
 
-    [http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf‎](http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf‎)
+    <http://www.kilgarriff.co.uk/Publications/2001-K-CompCorpIJCL.pdf>
 
     -   Different ways of looking at corpora:
     -   which words are characteristic of a text/corpus:
