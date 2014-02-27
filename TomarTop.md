@@ -22,8 +22,10 @@ steps towards putting together the scientific programme.
 -   To Tomar: From Lisbon, you can reach Tomar by train (recommended) or
     bus. When you arrive at Lisbon's airport, we recommend you take the
     [underground trains](http://www.metrolisboa.pt/eng/), called Metro.
-    Beware that the Metro is closed between 1am and 6:30 am. Lisbon's
-    Metro stations are marked with a red M sign. In this [underground
+    Beware that the Metro is closed between 1am and 6:30 am. Also,
+    depending on a number of factors, you may need to wait up to 10
+    minutes for a train. Lisbon's Metro stations are marked with a red M
+    sign. In this [underground
     map](http://www.metrolisboa.pt/wp-content/uploads/DiagramaMetro_06_2013.pdf),
     the colored lines are Metro lines. The airport's station is the
     Aeroporto station at one of the ends of the red line.
@@ -55,10 +57,11 @@ steps towards putting together the scientific programme.
             and Inter-regional trains.
     -   By bus:
         -   The bus station in Lisbon is in Sete Rios. The nearest Metro
-            station is Jardim Zoológico, on the blue line. If you follow
-            the indications there you'll reach the bus station (1 or 2
-            minutes walking). From the Airport Metro station, it may
-            take you almost one hour to reach the Zoo station.
+            station is Jardim Zoológico, on the blue line. From the
+            Airport Metro station, it may take you almost one hour to
+            reach the Zoo station. If you follow the indications there
+            you'll reach the bus station (1 or 2 minutes walking), which
+            is just outside.
 
         -   This is [the bus company's Web
             site](http://www.rede-expressos.pt/default.aspx): click the
@@ -73,3 +76,13 @@ steps towards putting together the scientific programme.
     right next to each other. From there to the hotel, it's a 15-minute
     walk
     [map](https://maps.google.pt/maps?saddr=Tomar+esta%C3%A7%C3%A3o+comboios&daddr=Hotel+dos+Templ%C3%A1rios,+Tomar&hl=en&ie=UTF8&ll=39.600993,-8.411064&spn=0.005621,0.014613&sll=39.601621,-8.40909&sspn=0.011242,0.029225&geocode=FYg6XAId66J__yFnVcbUFzT3YSnJAkXGpn4YDTFnVcbUFzT3YQ%3BFZRbXAIdyp5__yG4MyT1ePLKKynhe2UgrH4YDTG4MyT1ePLKKw&oq=Tomar+hotel+dos+&dirflg=w&mra=ltm&t=m&z=16).
+
+## Climate
+
+[Weather forecast for Tomar,
+Portugal](http://www.weather.com/weather/tenday/Tomar+POXX0085:1:PO)
+
+## Participants
+
+If you plan to attend in the Summit, please leave a note in
+[TomarParticipants](TomarParticipants).
