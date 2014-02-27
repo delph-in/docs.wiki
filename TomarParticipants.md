@@ -1,0 +1,160 @@
+The following is the list of people invited for the 2014 DELPH-IN
+Summit, in Tomar, Portugal.
+
+-   [LarsAhrenberg](/LarsAhrenberg)
+
+-   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
+
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
+-   [TimBaldwin](TimBaldwin)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+-   [NuriaBel](/NuriaBel)
+
+-   [EmilyBender](EmilyBender)
+
+-   [FrancisBond](FrancisBond)
+
+-   [AntonioBranco](AntonioBranco)
+
+-   [DavidBrodbeck](/DavidBrodbeck)
+
+-   [UlrichCallmeier](/UlrichCallmeier)
+
+-   [JohnCarroll](JohnCarroll)
+
+-   [SérgioCastro](/S%C3%A9rgioCastro)
+
+-   [AnnCopestake](AnnCopestake)
+
+-   [FranciscoCosta](FranciscoCosta)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
+
+-   [BertholdCrysmann](BertholdCrysmann)
+
+-   [RebeccaDridan](RebeccaDridan)
+
+-   [LivEllingsen](/LivEllingsen)
+
+-   [GuyEmerson](GuyEmerson)
+
+-   [DanFlickinger](DanFlickinger)
+
+-   [LeaFrermann](/LeaFrermann)
+
+-   [AntskeFokkens](AntskeFokkens)
+
+-   [SanaeFujita](/SanaeFujita)
+
+-   [MichaelGoodman](MichaelGoodman)
+
+-   [VaryaGracheva](VaryaGracheva)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [FabiolaHenri](/FabiolaHenri)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [GordanaIlicHolen](/GordanaIlicHolen)
+
+-   [AngelinaIvanova](AngelinaIvanova)
+
+-   [WalterKasper](/WalterKasper)
+
+-   [MartinKay](/MartinKay)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [ValiaKordoni](ValiaKordoni)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [NedLetcher](NedLetcher)
+
+-   [ElisabethLien](/ElisabethLien)
+
+-   [JanToreLønning](/JanToreL%C3%B8nning)
+
+-   [AndrewMacKinlay](/AndrewMacKinlay)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [DavidMott](DavidMott)
+
+-   [MathieuMorey](/MathieuMorey)
+
+-   [EricNichols](/EricNichols)
+
+-   [StephanOepen](StephanOepen)
+
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [LiljaOvrelid](/LiljaOvrelid)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [JonathonRead](/JonathonRead)
+
+-   [IvanSag](/IvanSag)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MeganSchneider](/MeganSchneider)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KirilSimov](/KirilSimov)
+
+-   [IlianaSimova](/IlianaSimova)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [SanghounSong](SanghounSong)
+
+-   [MatsuzakiTakuya](/MatsuzakiTakuya)
+
+-   [LilingTan](LilingTan)
+
+-   [JesseTseng](JesseTseng)
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+-   [ErikVelldal](ErikVelldal)
+
+-   [BenjaminWaldron](BenjaminWaldron)
+
+-   [RuiWang](/RuiWang)
+
+-   [DavidWax](/DavidWax)
+
+-   [DominikusWetzel](DominikusWetzel)
+
+-   [JimWhite](JimWhite)
+
+-   [FeiyuXu](FeiyuXu)
+
+-   [JaehyungYang](/JaehyungYang)
+
+-   [JustinChunleiYang](JustinChunleiYang)
+
+-   [YiZhang](YiZhang)
