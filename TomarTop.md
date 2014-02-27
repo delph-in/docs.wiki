@@ -21,14 +21,26 @@ steps towards putting together the scientific programme.
 
 -   To Tomar: From Lisbon, you can reach Tomar by train or bus. When you
     arrive at Lisbon's airport, we recommend you take the [underground
-    trains](http://www.metrolisboa.pt/eng/), here called Metro. Beware
-    that the Metro is closed between 1am and 6:30 am). Lisbon's Metro
-    stations are marked with a red M sign. In this
+    trains](http://www.metrolisboa.pt/eng/), called Metro. Beware that
+    the Metro is closed between 1am and 6:30 am. Lisbon's Metro stations
+    are marked with a red M sign. In this
     [map](http://www.metrolisboa.pt/wp-content/uploads/DiagramaMetro_06_2013.pdf),
     the colored lines are Metro lines. The airport's station is the
     Aeroporto station at one of the ends of the red line.
 
-    -   By train
+    -   By train: you want to exit the Metro at the Oriente station,
+        which is also on the red line (third station after the airport).
+        Here you need to go upstairs to the train station. The train
+        trip to Tomar isn't direct. You need to change at Entroncamento.
+        A schedule of the trains is
+        [here](http://www.cp.pt/StaticFiles/CP/Imagens/PDF/Passageiros/horarios/regional/lisboa_tomar_lisboa.pdf).
+        The web site for the train company is
+        [this](http://www.cp.pt/cp/displayPage.do?vgnextoid=87cbd5abe2a74010VgnVCM1000007b01a8c0RCRD).
+        The three train stations in Lisbon are Oriente (Metro station:
+        red line, same name), Entrecampos (Metro station: yellow line,
+        Entre Campos), Santa Apolónia (Metro station: blue line, same
+        name).
+
     -   By bus
 
 -   To Hotel dos Templários: The bus station and the train station are
