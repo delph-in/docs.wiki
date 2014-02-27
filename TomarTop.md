@@ -14,8 +14,7 @@ June 12, room availabililty and these prices aren't guaranteed. In any
 case, the hotel say July isn't a very busy month for them, so late
 reservations might still be possible.
 
-Watch this space for updates regarding the venue, logistics, and next
-steps towards putting together the scientific programme.
+Watch this space for updates.
 
 ## Travel Info
 
@@ -78,10 +77,16 @@ steps towards putting together the scientific programme.
     walk
     [map](https://maps.google.pt/maps?saddr=Tomar+esta%C3%A7%C3%A3o+comboios&daddr=Hotel+dos+Templ%C3%A1rios,+Tomar&hl=en&ie=UTF8&ll=39.600993,-8.411064&spn=0.005621,0.014613&sll=39.601621,-8.40909&sspn=0.011242,0.029225&geocode=FYg6XAId66J__yFnVcbUFzT3YSnJAkXGpn4YDTFnVcbUFzT3YQ%3BFZRbXAIdyp5__yG4MyT1ePLKKynhe2UgrH4YDTG4MyT1ePLKKw&oq=Tomar+hotel+dos+&dirflg=w&mra=ltm&t=m&z=16).
 
-## Climate
+## Activities/Climate
 
 [Weather forecast for Tomar,
 Portugal](http://www.weather.com/weather/tenday/Tomar+POXX0085:1:PO)
+
+There will be a group activity, as usual. We will announce it soon.
+
+## Summit Schedule
+
+Coming soon.
 
 ## Participants
 
