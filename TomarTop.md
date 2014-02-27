@@ -19,12 +19,12 @@ steps towards putting together the scientific programme.
 
 ## Travel Info
 
--   To Tomar: From Lisbon, you can reach Tomar by train or bus. When you
-    arrive at Lisbon's airport, we recommend you take the [underground
-    trains](http://www.metrolisboa.pt/eng/), called Metro. Beware that
-    the Metro is closed between 1am and 6:30 am. Lisbon's Metro stations
-    are marked with a red M sign. In this
-    [map](http://www.metrolisboa.pt/wp-content/uploads/DiagramaMetro_06_2013.pdf),
+-   To Tomar: From Lisbon, you can reach Tomar by train (recommended) or
+    bus. When you arrive at Lisbon's airport, we recommend you take the
+    [underground trains](http://www.metrolisboa.pt/eng/), called Metro.
+    Beware that the Metro is closed between 1am and 6:30 am. Lisbon's
+    Metro stations are marked with a red M sign. In this [underground
+    map](http://www.metrolisboa.pt/wp-content/uploads/DiagramaMetro_06_2013.pdf),
     the colored lines are Metro lines. The airport's station is the
     Aeroporto station at one of the ends of the red line.
 
@@ -54,6 +54,20 @@ steps towards putting together the scientific programme.
             and Intercidades (long-distance) trains, not for Regional
             and Inter-regional trains.
     -   By bus:
+        -   The bus station in Lisbon is in Sete Rios. The nearest Metro
+            station is Jardim Zoológico, on the blue line. If you follow
+            the indications there you'll reach the bus station (1 or 2
+            minutes walking). From the Airport Metro station, it may
+            take you almost one hour to reach the Zoo station.
+
+        -   This is [the bus company's Web
+            site](http://www.rede-expressos.pt/default.aspx): click the
+            UK flag below the logo "Rede eXpressos" for the English
+            version.
+
+        -   There are two daily buses from Lisbon to Tomar; they leave
+            at 3:15pm and 6pm. There are a few more buses that don't
+            operate every day.
 
 -   To Hotel dos Templários: The bus station and the train station are
     right next to each other. From there to the hotel, it's a 15-minute
