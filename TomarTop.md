@@ -56,12 +56,12 @@ steps towards putting together the scientific programme.
             and Intercidades (long-distance) trains, not for Regional
             and Inter-regional trains.
     -   By bus:
-        -   The bus station in Lisbon is in Sete Rios. The nearest Metro
-            station is Jardim Zoológico, on the blue line. From the
-            Airport Metro station, it may take you almost one hour to
-            reach the Zoo station. If you follow the indications there
-            you'll reach the bus station (1 or 2 minutes walking), which
-            is just outside.
+        -   The bus station in Lisbon is in the Sete Rios area. The
+            nearest Metro station is Jardim Zoológico, on the blue line.
+            From the Airport Metro station, it may take you almost one
+            hour to reach the Zoo station. If you follow the indications
+            there you'll reach the bus station (1 or 2 minutes walking),
+            which is just outside.
 
         -   This is [the bus company's Web
             site](http://www.rede-expressos.pt/default.aspx): click the
