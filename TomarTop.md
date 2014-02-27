@@ -70,7 +70,8 @@ steps towards putting together the scientific programme.
 
         -   There are two daily buses from Lisbon to Tomar; they leave
             at 3:15pm and 6pm. There are a few more buses that don't
-            operate every day.
+            operate every day. Daily buses from Tomar to Lisbon leave at
+            7am and 10:15am.
 
 -   To Hotel dos Templários: The bus station and the train station are
     right next to each other. From there to the hotel, it's a 15-minute
