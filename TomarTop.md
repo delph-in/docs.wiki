@@ -80,7 +80,9 @@ Watch this space for updates.
 ## Activities/Climate
 
 [Weather forecast for Tomar,
-Portugal](http://www.weather.com/weather/tenday/Tomar+POXX0085:1:PO)
+Portugal](http://www.weather.com/weather/tenday/Tomar+POXX0085:1:PO).
+You should also check [the ultra-violet index
+map](http://www.ipma.pt/en/ambiente/uv/).
 
 There will be a group activity, as usual. We will announce it soon.
 
