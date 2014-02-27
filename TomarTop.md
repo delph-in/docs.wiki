@@ -84,5 +84,5 @@ Portugal](http://www.weather.com/weather/tenday/Tomar+POXX0085:1:PO)
 
 ## Participants
 
-If you plan to attend in the Summit, please leave a note in
+If you plan to attend the Summit, please leave a note in
 [TomarParticipants](TomarParticipants).
