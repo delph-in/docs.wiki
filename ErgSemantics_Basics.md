@@ -31,7 +31,7 @@ other hand, prototypically correspond to the semantics of verbal and
 nominal expressions, respectively. In addition to these most specific
 variable types, there are underspecifications as follows: *i* (for
 individual) is a supertype of eventualities and instances; *p* (the
-half-way mark in the alphabet between *h* and *z*) is a supertype of
+half-way mark in the alphabet between *h* and *x*) is a supertype of
 labels and instances; and *u* (for unspecific or maybe unbound) is a
 supertype of all of the above.
 
