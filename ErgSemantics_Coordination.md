@@ -31,8 +31,8 @@ to its right.
 Nominal coordination:
 
     conj(ARG0 x1, L-INDEX x2, R-INDEX x3)
-    h4:_(ARG0 x2)
-    h5:_(ARG0 x3)
+    _(ARG0 x2)
+    _(ARG0 x3)
 
 Non-nominal coordination:
 
