@@ -23,8 +23,8 @@ insertion.
 # Variable Types
 
 There are three types of variables in MRS, *eventualities* (of type
-*e*), instances (of type *x*) and labels or handles (of type *h*). Of
-these, the latter serve a formalism-internal role, i.e. assuming a
+*e*), *instances* (of type *x*) and *labels* or *handles* (of type *h*).
+Of these, the latter serve a formalism-internal role, i.e. assuming a
 suitable variant of predicate logic as the object language, MRS handles
 do not map onto logical variables. Eventualities and instances, on the
 other hand, prototypically correspond to the semantics of verbal and
