@@ -22,7 +22,7 @@ insertion.
 
 # Variable Types
 
-There are three types of variables in MRS, *eventualities* (of type
+There are three types of variables in MRS, *event(ualitie)s* (of type
 *e*), *instances* (of type *x*) and *labels* or *handles* (of type *h*).
 Of these, the latter serve a formalism-internal role, i.e. assuming a
 suitable variant of predicate logic as the object language, MRS handles
