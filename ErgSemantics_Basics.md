@@ -79,22 +79,22 @@ with regular arguments, using the pseudo-role label CARG:
 # Terminology of Convenience
 
 To refer to various types of MRS fragments, i.e. interconnected groups
-of predications, we will at times use the term *proposition* to refer to
+of predications, we will at times use the term *situation* to refer to
 the semantics associated with a verbal projection, i.e. various types of
 clauses. The complete MRS associated with a (declarative) sentence, for
-example, denotes a proposition, as does the single predication
-associated with a participial attributive modifier, say in *He was a
-<span class="u">loving</span> husband.* Semi-formally, a proposition on
-this view includes (a) the ‘main’ predication (typically contributed by
-a verb); (b) the full semantics of all its arguments; and (c) the full
+example, denotes a situation, as do the predications associated with a
+participial attributive modifier, say in *He was a <span
+class="u">loving husband</span>.* Semi-formally, a situation on this
+view includes (a) the ‘main’ predication (typically contributed by a
+verb); (b) the full semantics of all its arguments; and (c) the full
 semantics of all its intersective modifiers.
 
 We will call an *operator* any predication that takes at least one
 scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
-*probably*, modal operators, and the relation introduced by a verb like
-*doubt*. The scopal arguments of operators are propositions, and the
-operator together with its arguments denotes a new (complex)
-proposition.
+*probably*, modal operators like *must*, and the relations introduced by
+verbs like *doubt*. The scopal arguments of operators are situations,
+and the operator together with its argument(s) denotes a new (complex)
+situation.
 
 # Non-Scopal Arguments
 
@@ -121,6 +121,8 @@ the scope hierarchy).
 # Logical Conjunction
 
 # Scopal Operators
+
+# Variable Properties
 
 # Different Types of Predicates
 
