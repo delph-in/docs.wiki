@@ -64,7 +64,26 @@ Candidate statistical modules for adaptation:
 -   dependency parser (for pruning the search space of HPSG parser)
 -   parse ranker
 
+# Aims and Questions
+
+**Aim:** to use the WDC to explore differences and similarities between
+domains and genres, to find ways of automatically detecting domain or
+genre similarity, and to use this information to adapt the PET parser
+for better performance over a detected domain or genre.
+
+## Questions
+
+-   What is 'domain'? What is 'genre'? Can we quantify these concepts in
+    a way useful for parsing?
+-   What are useful ways of comparing corpora, for the purposes of
+    parsing?
+-   What are the common challenges for accurate parsing, and are these
+    distributed uniformly across text types?
+-   How do we measure parser accuracy?
+
 # References
+
+(see [WeSearch/Adaptation/Background](WeSearch_Adaptation_Background))
 
 -   Maria Wolters and Mathias Kirsten. Exploring the Use of Linguistic
     Features in Domain and Genre Classification. EACL'99
