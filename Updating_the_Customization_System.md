@@ -97,10 +97,8 @@ the changes.
 
 # Installing a Test Instance of the Customization System
 
--   You can install an instance of the Grammar Customization System in a
-    test location for local development using matrix.py
-
-<!-- -->
+You can install an instance of the Grammar Customization System in a
+test location for local development using matrix.py
 
     python matrix.py -C /path/to/local/gmcs install /path/to/install/location
 
