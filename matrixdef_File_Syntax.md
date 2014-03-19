@@ -67,14 +67,14 @@ Select (which creates drop-downs) may also have additional syntax. A
 in the drop-down. These values can be defined overtly as radio button
 values are defined above.
 
-[MultiSelect](/MultiSelect) creates drop-downs which allow for multiple
-choices to be checked. Otherwise, they are the same as Select.
+Multiselect creates drop-downs which allow for multiple choices to be
+checked. Otherwise, they are the same as Select.
 
-Alternatively, or in addition, Select and [MultiSelect](/MultiSelect)
-lines may be followed by 'fill' statements that can take zero or more
-arguments, e.g., fillregex p=number\[0-9\]+\_name n=1, where the
-arguments in this example are p=pattern and n=1. Possible arguments are
-defined in deffile.py.
+Alternatively, or in addition, Select and Multiselect lines may be
+followed by 'fill' statements that can take zero or more arguments,
+e.g., fillregex p=number\[0-9\]+\_name n=1, where the arguments in this
+example are p=pattern and n=1. Possible arguments are defined in
+deffile.py.
 
 **fill commands**
 
