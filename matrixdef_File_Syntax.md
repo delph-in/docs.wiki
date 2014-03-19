@@ -65,8 +65,13 @@ consistent. The definition above produces the following HTML:
 Select (which creates drop-downs) may also have additional syntax. A
 'select' line may be followed by one or more lines specifying the values
 in the drop-down. These values can be defined overtly as radio button
-values are defined above. Alternatively, or in addition, select lines
-may be followed by 'fill' statements that can take zero or more
+values are defined above.
+
+[MultiSelect](/MultiSelect) creates drop-downs which allow for multiple
+choices to be checked. Otherwise, they are the same as Select.
+
+Alternatively, or in addition, Select and [MultiSelect](/MultiSelect)
+lines may be followed by 'fill' statements that can take zero or more
 arguments, e.g., fillregex p=number\[0-9\]+\_name n=1, where the
 arguments in this example are p=pattern and n=1. Possible arguments are
 defined in deffile.py.
