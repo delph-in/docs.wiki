@@ -34,6 +34,8 @@ The last three parts of a form field definition are irrelevant for
 keywords Section and Label, and the last, Width, is only relevant only
 the Text keyword. Irrelevant parts of a definition are ignored.
 
+**Radio Buttons**
+
 Radio buttons have additional syntax associated with them. Whereas the
 other form field definitions consist of single lines separated by blank
 lines, radio button definitions consist of multiple lines: the first
@@ -61,6 +63,8 @@ consistent. The definition above produces the following HTML:
     verbs only  
     &lt;input type="radio" name="neg-infl-type" value="aux-main"&gt;any
     finite verb (main or auxiliary)&lt;br&gt;  
+
+**Select and Multiselect**
 
 Select (which creates drop-downs) may also have additional syntax. A
 'select' line may be followed by one or more lines specifying the values
