@@ -13,7 +13,8 @@ follows:
 
 Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
 
--   Keyword is one of { Section, Label, Check, Radio, Text, TextArea  }
+-   Keyword is one of {
+    Section, Label, Check, Radio, Select, MultiSelect, Text, TextArea  }
 
 -   Variable is the name of the form field, consisting of alphanumeric
     characters, \_, and -. Generally, variable names should consist of
