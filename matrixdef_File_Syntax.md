@@ -43,11 +43,11 @@ radio button definition appears below:
 
 -   Radio neg-infl-type "Negative inflection type" "On: " ""  
 
--   aux "Auxiliaries only" "" "auxiliaries only "  
+-   . aux "Auxiliaries only" "" "auxiliaries only "  
 
--   main "Main verbs only" "" "main verbs only "  
+-   . main "Main verbs only" "" "main verbs only "  
 
--   aux-main "Main or auxiliary verbs" "" "any finite verb (main or
+-   . aux-main "Main or auxiliary verbs" "" "any finite verb (main or
     auxiliary)&lt;br&gt;"  
 
 Notice that the radio button lines have a keyword of ".". This is a
@@ -74,10 +74,10 @@ An upcoming feature of Multiselect allows an option to be greyed out by
 putting an "x" flag after the option.
 
 -   Normal option:
-    -   ap "AP" "APs"
+    -   . ap "AP" "APs"
 
     Greyed out option:
-    -   pp "PP" "PPs" x
+    -   . pp "PP" "PPs" x
 
 Alternatively, or in addition, Select and Multiselect lines may be
 followed by 'fill' statements that can take zero or more arguments,
