@@ -29,17 +29,9 @@ conjoined.
 The phenomenon can be sub-divided according to the (semantic) types of
 the head and modifier. The most basic instances, arguably, involve
 non-quantified or quantified modifiers to a nominal head, e.g. *garden
-dog* and *Abrams picture* \[3\], respectively.
+dog* and *Abrams picture*, respectively.
 
       h0:compound(ARG1 x1, ARG2 x2)
-      h0:_(ARG0 x1)
-      _(ARG0 x2)
-
-When the head is a proper name, a variant (but still underspecified)
-two-place relation is used (as of mid-2013; but see below), e.g. *Kim
-Browne* or *Professor Browne*: \[2\]
-
-      h0:compound_name(ARG1 x1, ARG2 x2)
       h0:_(ARG0 x1)
       _(ARG0 x2)
 
@@ -56,7 +48,7 @@ the ARG1 in the compound relation, e.g. for *tobacco-happy* \[3\]:
 When conjoining different types of modifiers (to a nominal head),
 compounding and coordination interact in syntactically subtle ways, but
 result in a comparatively straightfoward semantics, e.g. for *state and
-local dogs* \[3\]:
+local dogs*:
 
       h0:compound(ARG1 x1, ARG2 x2)
       _(ARG0 x2)
@@ -66,11 +58,14 @@ local dogs* \[3\]:
 
 # Open Questions
 
-Seeing that proper name heads in compound construction can be
-unambiguously identified by their (proper\_q) quantifier, distinguishing
-compound\_name from compound seems redundant.
+Up until its 1214 release, the ERG made a distinction between compound
+and compound\_name relations, but seeing that proper name heads in a
+compound construction can be unambiguously identified by their
+(proper\_q) quantifier, this distinction was judged redundant.
 
 # Grammar Version
+
+1214
 
 # More Information
 
