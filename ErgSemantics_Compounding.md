@@ -15,13 +15,12 @@ of compounding there is a syntactic construction contributing an
 underspecified two-place relation. *Medicine delivery*, for example,
 could be paraphrased as *delivery of medicine*, whereas *home delivery*
 might be paraphrased as *delivery at home*. The phenomenon is
-characterized by the underspecified compound relation (and its
-compound\_name counterpart; but see below), whose shape and use are
-parallel to the semantics contributed by regular prepositions. While
-prototypical heads in compounds are nominals (introdcing a referential
-index), there can be exceptions: *tobacco-happy* is analyzed in terms of
-an event head. Compounding can interact with coordinate structures (e.g.
-in *state and local dogs*), when modifiers of the same head are
+characterized by the underspecified compound relation, whose shape and
+use are parallel to the semantics contributed by regular prepositions.
+While prototypical heads in compounds are nominals (introducing an
+instance), there can be exceptions: *tobacco-happy* is analyzed in terms
+of an event head. Compounding can interact with coordinate structures
+(e.g. in *state and local dogs*), when modifiers of the same head are
 conjoined.
 
 # MRS Fingerprints
@@ -36,11 +35,10 @@ dog* and *Abrams picture*, respectively.
       _(ARG0 x2)
 
 With event heads, the structure is very similar, except for the type of
-the ARG1 in the compound relation, e.g. for *tobacco-happy* \[3\]:
+the ARG1 in the compound relation, e.g. for *tobacco-happy*:
 
       h0:compound(ARG1 e1, ARG2 x1)
       h0:_(ARG0 e1)
-      udef_q(ARG0 x1)
       _(ARG0 x1)
 
 # Interactions
