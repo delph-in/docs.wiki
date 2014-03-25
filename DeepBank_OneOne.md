@@ -13,8 +13,12 @@ to fix a handful of imperfections in the original release:
 Candidate fixes to apply (which would require an increment of the
 grammar version):
 
+-   introduction of more idiom patterns
+-   automated flagged of invalid idiom fragments in gold results
 -   ESD-related renaming (e.g. PT and its values)
 -   unknown\_card and its CARG
+-   fix unbound ARG1 on ‘measure’ relation in ‘how quickly does he
+    arrive?’
 -   known sources of systematic annotation consistency (if any; e.g.
     splitting U.S. as sandwiched period).
 -   rule naming (recover the one case using an underscore in the first
@@ -34,5 +38,5 @@ first version
 
 -   export into MRG-style trees with PTB-style tokenization
 
--   investigate relatively high failure percentage in robust meaning
-    construction (and DM conversion)
+-   investigate high failure percentage in robust meaning construction
+    (and DM conversion)
