@@ -159,15 +159,6 @@ configure, e.g.:
 
       ./configure --with-ecl=/lingo/local
 
-After compiling ECL you must create the file rmrs.h which is needed to
-build PET. One way to do this is to chdir to your LKB root directory and
-then run the following:
-
-    ( echo "(load \"src/general/loadup.lisp\")"; echo "(compile-system \"mrs\" :force t
-    )"; ) | ecl
-    rm include/rmrs.h
-    ln -s mrs.h include/rmrs.h
-
 A note for Fedora users. There is a RPM package for fedora linux
 available at [Fedora Extra](http://fedoraproject.org/wiki/Extras).
 Unfortunately the package is currently compiled with "--with-cxx"
