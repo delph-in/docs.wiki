@@ -2315,6 +2315,7 @@
     psearch.163.com
     pseudobreccia60.tripod.com.ve
     psites.(biz|net|org|us)
+    public-insuranceadjuster\.info
     puertaumbria.to
     puertobanus.to
     puertoreal.to
