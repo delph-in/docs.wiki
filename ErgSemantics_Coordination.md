@@ -54,29 +54,29 @@ Non-nominal coordination:
 
 -   Right-node raising -- Another instance of this one-handle-two-holes
     problem presents itself in right-node-raising constructions such as
-    in **We ought to but probably won't visit Paris*, where each of the
+    in **We ought to but probably won't visit Paris**, where each of the
     modals need a handle argument, but there is only one supplied by the
-    rightward-moved verb phrase.***
+    rightward-moved verb phrase.
 
 # Reflections
 
 -   Implicit conjunction -- Lexical conjunctions each introduce a
     relation which serves for binary coordination, and in n-ary
-    coordination, an implicit\_conj *relation is used for each
-    additional conjunct.*
+    coordination, an *implicit\_conj* relation is used for each
+    additional conjunct.
 
 -   Identity in N-bar coordination -- One interpretation of N-bar
-    coordination as in my friend and colleague *has the two nouns
+    coordination as in *my friend and colleague* has the two nouns
     referring to the same individual; this is expressed in the
-    corresponding MRS by use of an additional* id *relation taking the
-    two referential indices as arguments.*
+    corresponding MRS by use of an additional *id* relation taking the
+    two referential indices as arguments.
 
 -   N-bar coordination -- Note that for each nominal conjunct, a
     separate quantifier relation is introduced to bind the instance
     which is the inherent argument of that conjunct, where for
     coordination of NPs, each NP supplies its own quantifier; in N-bar
-    coordination, the coordination construction introduces a udef\_q
-    *relation for each of the two conjuncts.*
+    coordination, the coordination construction introduces a *udef\_q*
+    relation for each of the two conjuncts.
 
 -   Subordination - While the subordination relations appear similar to
     clausal coordination, note that for subordination the ARG1 is always
@@ -93,9 +93,9 @@ Non-nominal coordination:
 -   The current analysis only accommodates constituent coordination,
     where each of the conjuncts is of the same broad syntactic category.
     So far, this does not extend to coordination of predicate nominals
-    with other predicative phrases, as in My friend is a Republican and
-    proud of it*, even though the current analysis does admit* My friend
-    is in Washington and proud of it*.*
+    with other predicative phrases, as in *My friend is a Republican and
+    proud of it*, even though the current analysis does admit *My friend
+    is in Washington and proud of it*.
 
 # Grammar Version
 
