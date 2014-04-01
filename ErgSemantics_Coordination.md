@@ -16,13 +16,13 @@
 # Linguistic Characterization
 
 Coordination of two phrases introduces a relation which takes two
-arguments; in coordination of nominal phrases these are the index of the
-left and right conjuncts, while in all other coordination the two
-arguments are the handles of the two conjuncts. N-ary coordination
-introduces an additional conjunction relation for each additional
-conjunct, working from right to left, in each step taking as arguments
-the index or handle of the new conjunct and that of the conjoined phrase
-to its right.
+arguments; in coordination of nominal phrases these are the instances
+(the ARG0) of the left and right conjuncts, while in all other
+coordination the two arguments are the handles (the LTOP) of each of the
+two conjuncts. N-ary coordination introduces an additional conjunction
+relation for each additional conjunct, working from right to left, in
+each step taking as arguments the instance or handle of the new conjunct
+and that of the conjoined phrase to its right.
 
 # Motivating Examples
 
@@ -59,8 +59,8 @@ Non-nominal coordination:
     two referential indices as arguments.
 
 -   N-bar coordination -- Note that for each nominal conjunct, a
-    separate quantifier relation is introduced to bind the referential
-    index which is the inherent argument of that conjunct, where for
+    separate quantifier relation is introduced to bind the instance
+    which is the inherent argument of that conjunct, where for
     coordination of NPs, each NP supplies its own quantifier; in N-bar
     coordination, the coordination construction introduces a *udef\_q*
     relation for each of the two conjuncts.
