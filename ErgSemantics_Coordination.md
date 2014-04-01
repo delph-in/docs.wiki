@@ -49,12 +49,12 @@ Non-nominal coordination:
     challenge for specifying the desired MRS in the extraction of scopal
     arguments, since the one filler of the unbounded dependency supplies
     (of course) only one handle, which should then be identified with
-    each of the two \`holes' in the two conjuncts. An example is **That
-    we won the game, nobody will believe or admit.**
+    each of the two *holes* in the two conjuncts. An example is *That we
+    won the game, nobody will believe or admit.*
 
 -   Right-node raising -- Another instance of this one-handle-two-holes
     problem presents itself in right-node-raising constructions such as
-    in **We ought to but probably won't visit Paris**, where each of the
+    in *We ought to but probably won't visit Paris*, where each of the
     modals need a handle argument, but there is only one supplied by the
     rightward-moved verb phrase.
 
