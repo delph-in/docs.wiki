@@ -30,13 +30,13 @@ to its right.
 
 Nominal coordination:
 
-    conj(ARG0 x1, L-INDEX x2, R-INDEX x3)
+    conj_c(ARG0 x1, ARG1 x2, ARG2 x3)
     _(ARG0 x2)
     _(ARG0 x3)
 
 Non-nominal coordination:
 
-    conj(ARG0 e1, L-HNDL h2, R-HNDL h3)
+    conj_c(ARG0 e1, ARG1 h2, ARG2 h3)
     h2:_(ARG0 e4)
     h3:_(ARG0 e5)
 
@@ -65,6 +65,16 @@ Non-nominal coordination:
     coordination, the coordination construction introduces a *udef\_q*
     relation for each of the two conjuncts.
 
+-   Subordination - While the subordination relations appear similar to
+    clausal coordination, note that for subordination the ARG1 is always
+    the handle of the main clause, independent of surface order of the
+    main and dependent clauses, while in coordination, the ARG1 is
+    always the handle of the left clausal conjunct in surface order.
+
+-   Nominal coordination - In the fingerprint, it may be unnecessary to
+    stipulate the second and third lines, since these might follow from
+    the more general inherent argument principle.
+
 # Open Questions
 
 -   The current analysis only accommodates constituent coordination,
@@ -76,7 +86,8 @@ Non-nominal coordination:
 
 # Grammar Version
 
--   1212\.
+-   1212, but forward-looking in naming conventions for the
+    fingerprints.
 
 # More Information
 
