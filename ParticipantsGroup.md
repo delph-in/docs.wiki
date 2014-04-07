@@ -90,6 +90,8 @@ page.
 
 -   [AlexLascarides](AlexLascarides)
 
+-   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
+
 -   [NedLetcher](NedLetcher)
 
 -   [ElisabethLien](/ElisabethLien)
@@ -103,6 +105,8 @@ page.
 -   [MontserratMarimon](/MontserratMarimon)
 
 -   [YusukeMiyao](/YusukeMiyao)
+
+-   [DavidMoeljadi](DavidMoeljadi)
 
 -   [MathieuMorey](/MathieuMorey)
 
@@ -158,7 +162,11 @@ page.
 
 -   [BenjaminWaldron](BenjaminWaldron)
 
+-   [HuiZhenWang](HuiZhenWang)
+
 -   [RuiWang](/RuiWang)
+
+-   [ShanWang](ShanWang)
 
 -   [DavidWax](/DavidWax)
 
