@@ -1,8 +1,6 @@
 ## Huizhen Wang
 
-Email: &lt;wanghznlp AT SPAMFREE gmail DOT com&gt;
-
-...
+Email: &lt;wanghznlp AT SPAMFREE gmail DOT com&gt;
 
 ------------------------------------------------------------------------
 
