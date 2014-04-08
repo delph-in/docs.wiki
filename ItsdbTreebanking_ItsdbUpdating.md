@@ -34,12 +34,11 @@ the annotator with any new decisions that need to be made).
 
 1.  Select the gold standard profile (middle button; if you don't have a
     middle button, click on Compare--Source Database to choose the gold
-    profile) \[&lt;font color="gold"&gt;something.n&lt;/font&gt;\]
+    profile) something.n
 
-2.  Select the target profile (Left button) \[&lt;font
-    color="lightblue"&gt;something/grammar&lt;/font&gt;\]
+2.  Select the target profile (Left button) something/grammar
 
-3.  Load the same grammar as the target profile \[(rsa "japanese")\]
+3.  Load the same grammar as the target profile (rsa "japanese")
 
 4.  Set *Trees \| Switches \| Automatic Update*, and nothing else.
 
