@@ -61,6 +61,14 @@ and compound\_name relations, but seeing that proper name heads in a
 compound construction can be unambiguously identified by their
 (proper\_q) quantifier, this distinction was judged redundant.
 
+The compound relation is also used in the Ned construction (e.g.
+*absent-minded professor*) to relate the noun with the *-ed* suffix to
+the head noun (or to its subject, when used predicatively). This is the
+only case where compound appears with its ARG1 as a syntactic subject. A
+deeper understanding of which nouns should be treated as relational may
+lead to revisions of this analysis. Possibly relevant here is [Payne et
+al 2014](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).
+
 # Grammar Version
 
 1214
