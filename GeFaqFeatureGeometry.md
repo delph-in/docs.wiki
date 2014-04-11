@@ -83,11 +83,11 @@ itself, or the SYNSEM of its ARGS). Inside SYNSEM, one finds:
     that this feature is usually used by selecting heads inside their
     valence features)
 
--   DEF-OPT a feature allowing lexical heads to specify how their
+-   OPT-CS a feature allowing lexical heads to specify how their
     arguments are to be interpreted (as definite or indefinite) when
     they are left unxpressed. This may be superseded by a Sem-I based
-    solution. Like OPT, signs don't specify their own DEF-OPT value, but
-    rather the DEF-OPT value of their dependents.
+    solution. Like OPT, signs don't specify their own OPT-CS value, but
+    rather the OPT-CS value of their dependents.
 
 -   LIGHT a feature useful for handling phenomena that distinguish words
     (or word-like small phrases) from phrases (see Abeille and Godard
