@@ -1,6 +1,6 @@
 # ESD Test Suite Examples
 
-    Didn't you?
+    Did you?
     There weren't.
     Abrams tried to.
 
@@ -22,7 +22,7 @@ from a prior sentence, including one uttered by a different speaker.
 A sample context that would support each of the test suite examples is
 given below:
 
-    I saw the movie.  Didn't you?
+    I saw the movie.  Did you?
     I thought there were dogs, but there weren't.
     Browne didn't want to go, but Abrams tried to.
 
