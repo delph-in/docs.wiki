@@ -60,14 +60,14 @@ This EP also has an ARG1 role, but it is not linked to anything.
 
 # Reflections
 
+-   I see two parses for *Weren't there?* One has be\_v\_there and one
+    doesn't. The first is the only one I expected: *I thought there were
+    going to be dogs, but there weren't.*
+
 # Open Questions
 
 -   I can't get ellipsis\_expl to show up with it, even in the example
     from the testsuite (1212).
-
--   I see two parses for *Weren't there?* One has be\_v\_there and one
-    doesn't. The first is the only one I expected: *I thought there were
-    going to be dogs, but there weren't.*
 
 -   Why would ellipsis\_expl need an ARG1?
 
