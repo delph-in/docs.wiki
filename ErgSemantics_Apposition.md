@@ -27,9 +27,9 @@ second, modifying nominal. The LTOP of the whole NP is the label of the
 # MRS Fingerprints
 
 When the modifying nominal is a full NP, the apposition construction
-simply introduces the two-place 'appos' relation, whose first argument
-is the index of the head NP, and whose second argument is the index of
-the second, appositive NP:
+simply introduces the two-place appos relation, whose first argument is
+the index of the head NP, and whose second argument is the index of the
+second, appositive NP:
 
     h0:appos(ARG1 x1, ARG2 x2)
     _(ARG0 x1)
