@@ -45,8 +45,8 @@ in such cases will be interpreted as playing some role within the
 reconstructed subgraph after the antecedent expression has been found.
 Second, it ensures that the MRS produced by the grammar in cases of
 ellipsis with contentful subjects will be connected graphs. Without that
-ARG1 position, the subject's semantic contribution would not be
-integrated.
+ARG1 position, the semantic contribution of the subject (of the head
+licensing the ellipsis) would not be integrated.
 
 The second characteristic EP appears when the subject is an expletive:
 
@@ -65,6 +65,13 @@ This EP also has an ARG1 role, but it is not linked to anything.
     going to be dogs, but there weren't.*
 
 # Open Questions
+
+-   ARG1 is meant as an underspecification over several possible roles
+    (at least ARG1 and ARG2, maybe ARG3). Should we choose here a
+    different symbol for that underspecification (ARGn, ARG)?
+    -   *Abrams wasn't hired, but Browne was.*
+
+    -   *Abrams wasn't given an assignment, but Browne was.*
 
 -   I can't get ellipsis\_expl to show up with it, even in the example
     from the testsuite (1212).
