@@ -1,7 +1,7 @@
 # ESD Test Suite Examples
 
     Did you?
-    There weren't.
+    There were.
     Abrams tried to.
 
 # Linguistic Characterization
@@ -23,7 +23,7 @@ A sample context that would support each of the test suite examples is
 given below:
 
     I saw the movie.  Did you?
-    I thought there were dogs, but there weren't.
+    I thought there weren't any dogs, but there were.
     Browne didn't want to go, but Abrams tried to.
 
 # MRS Fingerprints
@@ -55,6 +55,8 @@ The second characteristic EP appears when the subject is an expletive:
 This EP also has an ARG1 role, but it is not linked to anything.
 
 # Interactions
+
+-   Negation
 
 # Reflections
 
