@@ -1,7 +1,8 @@
 # ESD Test Suite Examples
 
     Didn't you?
-    It rained, didn't it?
+    There weren't.
+    Kim tried to.
 
 # Linguistic Characterization
 
@@ -17,6 +18,13 @@ from a prior sentence, including one uttered by a different speaker.
 \[FIXME: Citation Needed\]
 
 # Motivating Examples
+
+A sample context that would support each of the test suite examples is
+given below:
+
+    I saw the movie.  Didn't you?
+    I thought there were dogs, but there weren't.
+    Sandy didn't want to go, but Kim tried to.
 
 # MRS Fingerprints
 
@@ -56,7 +64,8 @@ This EP also has an ARG1 role, but it is not linked to anything.
     from the testsuite (1212).
 
 -   I see two parses for *Weren't there?* One has be\_v\_there and one
-    doesn't. The first is the only one I expected.
+    doesn't. The first is the only one I expected: *I thought there were
+    going to be dogs, but there weren't.*
 
 -   Why would ellipsis\_expl need an ARG1?
 
