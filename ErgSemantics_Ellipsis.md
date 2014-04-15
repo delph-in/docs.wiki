@@ -2,7 +2,7 @@
 
     Didn't you?
     There weren't.
-    Kim tried to.
+    Abrams tried to.
 
 # Linguistic Characterization
 
@@ -24,7 +24,7 @@ given below:
 
     I saw the movie.  Didn't you?
     I thought there were dogs, but there weren't.
-    Sandy didn't want to go, but Kim tried to.
+    Browne didn't want to go, but Abrams tried to.
 
 # MRS Fingerprints
 
