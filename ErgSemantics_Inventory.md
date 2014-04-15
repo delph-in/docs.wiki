@@ -51,8 +51,8 @@ with identical (or very similar) synopses.
 
 -   [Coordination](ErgSemantics_Coordination): ‘conj’
 
--   Ellipsis: ‘ellipsis\_ref’ (‘Can I?’), ‘ellipsis\_expl’ (‘There's
-    sun, isn't there?’)
+-   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
+    ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
 
 -   Foreign Expressions: ‘fw\_seq’
 
