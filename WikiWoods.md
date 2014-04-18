@@ -58,11 +58,21 @@ set of formats as provided for the initial release. More in-depth
 instructions on how to utilize this data are, sadly, still pending. The
 [1111 release](http://ltr.uio.no/wikiwoods/1111) of WikiWoods has been
 stable for a while. As of mid-2013, a [1212
-pre-release](http://ltr.uio.no/wikiwoods/1212) is available, but we are
-working to move to a newer version of the underlying corpus, to take
-advantage of the advances in content extraction from Wikipedia and
-markup processing developed by [Solberg
+release](http://ltr.uio.no/wikiwoods/1212) is available, moving to a
+newer version of the underlying corpus and taking advantage of the
+advances in content extraction from Wikipedia and markup processing
+developed by [Solberg
 (2012)](https://www.duo.uio.no/handle/10852/34914).
+
+# License Information
+
+The original Wikipedia content, i.e. the WikiWoods Corpus (as of 2008)
+is licensed under the
+\[\[<https://www.gnu.org/licenses/old-licenses/fdl-1.2.html%7CGNU> Free
+Documentation License\] (Version 1.2). HPSG annotations of the raw text,
+i.e. the WikiWoods Treecache, are made available under the terms of the
+[GNU Lesser General Public
+License](https://www.gnu.org/licenses/lgpl.html) (Version 3).
 
 # Acknowledgements
 
