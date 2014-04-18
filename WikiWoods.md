@@ -67,12 +67,11 @@ developed by [Solberg
 # License Information
 
 The original Wikipedia content, i.e. the WikiWoods Corpus (as of 2008)
-is licensed under the
-\[\[<https://www.gnu.org/licenses/old-licenses/fdl-1.2.html%7CGNU> Free
-Documentation License\] (Version 1.2). HPSG annotations of the raw text,
-i.e. the WikiWoods Treecache, are made available under the terms of the
-[GNU Lesser General Public
-License](https://www.gnu.org/licenses/lgpl.html) (Version 3).
+is licensed under the [GNU Free Documentation
+License](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html)
+(Version 1.2). HPSG annotations of the raw text, i.e. the WikiWoods
+Treecache, are made available under the terms of the [GNU Lesser General
+Public License](https://www.gnu.org/licenses/lgpl.html) (Version 3).
 
 # Acknowledgements
 
