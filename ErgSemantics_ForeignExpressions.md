@@ -1,6 +1,6 @@
 # ESD Test Suite Examples
 
-    [0350] |Abrams said, “Kiun libron vi volas?” ;; unverified.  Need italics?
+    Abrams said, “Kiun libron vi volas?” ;; unverified.  Need italics?
 
 # Linguistic Characterization
 
