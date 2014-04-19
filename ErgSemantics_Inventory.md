@@ -54,7 +54,7 @@ with identical (or very similar) synopses.
 -   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
     ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
 
--   Foreign Expressions: ‘fw\_seq’
+-   [Foreign Expressions](ErgSemantics_ForeignExpressions): ‘fw\_seq’
 
 -   Fragments: ‘unknown’
 
