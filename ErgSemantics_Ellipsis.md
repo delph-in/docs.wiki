@@ -56,13 +56,23 @@ This EP also has an ARG1 role, but it is not linked to anything.
 
 # Interactions
 
--   Negation
+-   When the auxiliary verb licensing the ellipsis is negated, as in
+    *They didn't.*, the ellipsis\_ref or ellipsis\_expl is represented
+    as the argument of neg (via a qeq constraint).
 
 # Reflections
 
--   I see two parses for *Weren't there?* One has be\_v\_there and one
-    doesn't. The first is the only one I expected: *I thought there were
-    going to be dogs, but there weren't.*
+-   The grammar provides two analyses for *Were there?*, one with two
+    predications (\_be\_v\_there and ellipsis\_expl, and one with just
+    ellipsis\_expl). On first glance, it might seem that the analysis
+    with \_be\_v\_there is the only plausible one, since something must
+    be licensing the expletive *there*. However, the second one, with
+    just ellipsis\_expl is motivated by examples like
+
+*I thought there were going to be dogs, but there weren't.* where one
+possible resolution of the ellided constituent is (the semantic
+representation of) *going to be dogs*. On that reading, the be\_v\_there
+predication is provided by the resolution.
 
 # Open Questions
 
@@ -79,6 +89,10 @@ This EP also has an ARG1 role, but it is not linked to anything.
 
 -   Why would ellipsis\_expl need an ARG1? \[No. To fix in the
     grammar.\]
+
+-   In the analysis of *There were* that does have \_be\_v\_there,
+    \_be\_v\_there and ellipsis\_expl share a LBL, which seems odd to
+    me.
 
 # Grammar Version
 
