@@ -69,9 +69,9 @@ and another one connecting the construction as a whole to its head noun
 (i.e. *dog*). As the N-ed construction allows predicative use, this is a
 rare case where compound can appear with its ARG1 realized as a
 syntactic subject. A deeper understanding of which nouns should be
-treated as relational may lead to revisions of this analysis. Possibly
-relevant here is [Payne et al
-2014](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).
+treated as relational may lead to revisions of this analysis. (For a
+dissenting view, arguing that no nouns are relational, see [Payne et al
+2014](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).)
 
 # Grammar Version
 
