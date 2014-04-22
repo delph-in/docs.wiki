@@ -89,6 +89,9 @@ This EP also has an ARG1 role, but it is not linked to anything.
 -   Why would ellipsis\_expl need an ARG1? \[No. To fix in the
     grammar.\]
 
+-   Possible case of conflicting desire for symmetry: VP ellipsis and
+    NP-taking auxiliaries (identity copula, there copula).
+
 # Grammar Version
 
 1212
