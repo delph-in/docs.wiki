@@ -71,7 +71,7 @@ This EP also has an ARG1 role, but it is not linked to anything.
     were going to be dogs, but there weren't.* where one possible
     resolution of the ellided constituent is (the semantic
     representation of) *going to be dogs*. On that reading, the
-    be\_v\_there predication is provided by the resolution.
+    \_be\_v\_there predication is provided by the resolution.
 
 -   Note that the predicative copula and then identity copula are not
     distinguished in ellipsis. The claim is that ellipsis\_ref could
