@@ -75,8 +75,8 @@ dissenting view, arguing that no nouns are relational, see [Payne et al
 
 The N-ed construction is not the only construction where the 'compound'
 relation can appear in predicative position, though it is the only one
-where the subject of the predication is an argument of the
-compound\_rel. In a sentence like 'The mountain is snow-covered', the
+where the subject of the predication is an argument of the 'compound'
+relation. In a sentence like 'The mountain is snow-covered', the
 relationship between '\_cover\_v' and '\_snow\_n' is expressed as a
 'compound', to express the underspecified relation between the event and
 the instance (here most naturally paraphrased by the preposition
