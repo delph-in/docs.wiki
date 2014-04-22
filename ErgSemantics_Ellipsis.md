@@ -73,6 +73,14 @@ This EP also has an ARG1 role, but it is not linked to anything.
     representation of) *going to be dogs*. On that reading, the
     be\_v\_there predication is provided by the resolution.
 
+-   Note that the predicative copula and then identity copula are not
+    distinguished in ellipsis. The claim is that ellipsis\_ref could
+    resolve to either antecedent.
+
+    -   *I'm hungry. Are you?*
+
+    -   *Who is Macbeth? Kim is.*
+
 # Open Questions
 
 -   ARG1 is meant as an underspecification over several possible roles
