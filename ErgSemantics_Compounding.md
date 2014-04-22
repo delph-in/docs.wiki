@@ -73,6 +73,26 @@ treated as relational may lead to revisions of this analysis. (For a
 dissenting view, arguing that no nouns are relational, see [Payne et al
 2013](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).)
 
+The N-ed construction is not the only construction where the 'compound'
+relation can appear in predicative position, though it is the only one
+where the subject of the predication is an argument of the
+compound\_rel. In a sentence like 'The mountain is snow-covered', the
+relationship between '\_cover\_v' and '\_snow\_n' is expressed as a
+'compound', to express the underspecified relation between the event and
+the instance (here most naturally paraphrased by the preposition
+'with'). The intent of the 'compound' with N-ed (used attributively or
+predicatively) is to provide the necessary underspecified relation that
+holds between the instance of the noun suffixed with '-ed' and the
+instance of the noun that is either modified or the subject of
+predication. Those two instances have to be linked together somehow, and
+the only clear alternative would be to have every N-ed noun introduce a
+two-place relation (as is the case in the ERG for kinship terms, for
+example), where the instance of the noun modified or predicated of would
+be the ARG1 of the N-ed noun's relation. This might be no more than a
+notational variant of the current \`compound' representation, since
+there would be a simple equivalence rule that converts from the one to
+the other.
+
 # Grammar Version
 
 1214
