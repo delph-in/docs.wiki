@@ -101,7 +101,9 @@ This EP also has an ARG1 role, but it is not linked to anything.
     NP-taking auxiliaries (identity copula, *there* copula, British
     possessive *have*).
 
-# Expert Commentary
+# External Expert Commentary
+
+\[To be solicited\]
 
 # Grammar Version
 
