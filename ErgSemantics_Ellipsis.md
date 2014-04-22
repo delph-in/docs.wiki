@@ -67,12 +67,11 @@ This EP also has an ARG1 role, but it is not linked to anything.
     ellipsis\_expl). On first glance, it might seem that the analysis
     with \_be\_v\_there is the only plausible one, since something must
     be licensing the expletive *there*. However, the second one, with
-    just ellipsis\_expl is motivated by examples like
-
-*I thought there were going to be dogs, but there weren't.* where one
-possible resolution of the ellided constituent is (the semantic
-representation of) *going to be dogs*. On that reading, the be\_v\_there
-predication is provided by the resolution.
+    just ellipsis\_expl is motivated by examples like *I thought there
+    were going to be dogs, but there weren't.* where one possible
+    resolution of the ellided constituent is (the semantic
+    representation of) *going to be dogs*. On that reading, the
+    be\_v\_there predication is provided by the resolution.
 
 # Open Questions
 
