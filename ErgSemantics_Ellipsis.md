@@ -90,7 +90,8 @@ This EP also has an ARG1 role, but it is not linked to anything.
     grammar.\]
 
 -   Possible case of conflicting desire for symmetry: VP ellipsis and
-    NP-taking auxiliaries (identity copula, there copula).
+    NP-taking auxiliaries (identity copula, *there* copula, British
+    possessive *have*).
 
 # Grammar Version
 
