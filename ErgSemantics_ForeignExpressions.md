@@ -25,7 +25,7 @@ This is what I think the fingerprints should be under the current
 analysis, but I can't find an example that actually illustrates it:
 \[NB: abusing/extending the wild card notation here.\]
 
-    h0:compound(ARG1 x1, ARG2, x2)
+    h0:compound(ARG1 x1, ARG2 x2)
     h0:_/fw_u_unknown(ARG0 x1)
     _/fw_u_unknown(ARG0 x2)
 
