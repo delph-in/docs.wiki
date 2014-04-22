@@ -31,6 +31,8 @@
 -   Note the grammar version (trunk + svn revision) consulted as this
     was written or updated.
 
+# References
+
 # More Information
 
 -   [ErgSemantics](ErgSemantics) main page
