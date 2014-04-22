@@ -71,11 +71,23 @@ rare case where compound can appear with its ARG1 realized as a
 syntactic subject. A deeper understanding of which nouns should be
 treated as relational may lead to revisions of this analysis. (For a
 dissenting view, arguing that no nouns are relational, see [Payne et al
-2014](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).)
+2013](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).)
 
 # Grammar Version
 
 1214
+
+# References
+
+Bender, E. M., Flickinger, D., Oepen, S., & Zhang, Y. (2011, July).
+Parser evaluation over local and non-local deep dependencies in a large
+corpus. In Proceedings of the Conference on Empirical Methods in Natural
+Language Processing (pp. 397-408). Association for Computational
+Linguistics.
+
+Payne, J. & Pullum, G. K. & Scholz, B. C. & Berlage, E.(2013). Anaphoric
+one and its implications. Language 89(4), 794-829. Linguistic Society of
+America. Retrieved April 22, 2014, from Project MUSE database.
 
 # More Information
 
