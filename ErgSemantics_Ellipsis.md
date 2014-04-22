@@ -89,10 +89,6 @@ This EP also has an ARG1 role, but it is not linked to anything.
 -   Why would ellipsis\_expl need an ARG1? \[No. To fix in the
     grammar.\]
 
--   In the analysis of *There were* that does have \_be\_v\_there,
-    \_be\_v\_there and ellipsis\_expl share a LBL, which seems odd to
-    me.
-
 # Grammar Version
 
 1212
