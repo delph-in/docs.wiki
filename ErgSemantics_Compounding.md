@@ -61,13 +61,16 @@ and compound\_name relations, but seeing that proper name heads in a
 compound construction can be unambiguously identified by their
 (proper\_q) quantifier, this distinction was judged redundant.
 
-The compound relation is also used in the Ned construction (e.g.
-*absent-minded professor*) to relate the noun with the *-ed* suffix to
-the head noun (or to its subject, when used predicatively). This is the
-only case where compound appears with its ARG1 as a syntactic subject. A
-deeper understanding of which nouns should be treated as relational may
-lead to revisions of this analysis. Possibly relevant here is [Payne et
-al 2014](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).
+The compound relation is also used in what Bender, et al. (2011) call
+the N-ed construction, as for example in *rabbit-eared dog*. Here, there
+are in fact two instances of the two-place compound relation, one
+relating the two elements of the N-ed construction (*ear* and *rabbit*),
+and another one connecting the construction as a whole to its head noun
+(i.e. *dog*). This is the only case where compound appears with its ARG1
+as a syntactic subject. A deeper understanding of which nouns should be
+treated as relational may lead to revisions of this analysis. Possibly
+relevant here is [Payne et al
+2014](http://muse.jhu.edu/journals/language/v089/89.4.payne.html).
 
 # Grammar Version
 
