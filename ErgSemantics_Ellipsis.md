@@ -105,6 +105,11 @@ This EP also has an ARG1 role, but it is not linked to anything.
 
 \[To be solicited\]
 
+# References
+
+Dalrymple, M., Shieber, S. M., & Pereira, F. C. (1991). Ellipsis and
+higher-order unification. Linguistics and philosophy, 14(4), 399-452.
+
 # Grammar Version
 
 1212
