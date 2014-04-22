@@ -1,0 +1,41 @@
+# ESD Test Suite Examples
+
+# Linguistic Characterization
+
+# Motivating Examples
+
+-   Clear examples in cases of constructions difficult to differentiate
+    in some cases, e.g. instrumental relatives v. purposives
+-   Include negative examples: strings that seem similar a priori but in
+    fact do not represent the phenomenon. Such examples should help
+    clarify the boundary of the phenomenon in question.
+
+# MRS Fingerprints
+
+# Interactions
+
+-   Noteworthy interactions with other semantic phenomena (such as a
+    generator-input creator might need to know about); interphenomenal
+    well-formedness constraints
+
+# Reflections
+
+-   Notes on composition or other further thoughts
+
+# Open Questions
+
+# External Expert Commentary
+
+# Grammar Version
+
+-   Note the grammar version (trunk + svn revision) consulted as this
+    was written or updated.
+
+# More Information
+
+-   [ErgSemantics](ErgSemantics) main page
+
+-   [Inventory](ErgSemantics_Inventory) of semantic phenomena (to be)
+    documented
+
+-   [How to cite this work](ErgSemantics_HowToCite)
