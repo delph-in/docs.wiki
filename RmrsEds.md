@@ -48,8 +48,8 @@ sentence *Abrams promised the dog to bark.*
       }
 
 Semi-formally, the above structure is a dependency graph where nodes are
-labelled (among other things) with semantic predicates (e.g. proper\_q
-or \_dog\_n\_1) and arcs are labelled with semantic argument roles (e.g.
+labeled (among other things) with semantic predicates (e.g. proper\_q or
+\_dog\_n\_1) and arcs are labeled with semantic argument roles (e.g.
 ARG1, ARG2, or BV). Node labels can optionally be suffixed with
 so-called *characterization* pointers, e.g. &lt;7:15&gt; on the
 \_promise\_v\_1 predicate; more on these below.
@@ -64,7 +64,7 @@ different (non-variable) status and could be uniquely renamed without
 any loss of information or generality.
 
 Consider our example above: the fourth line renders the node identified
-as e2 and labelled with the predicate \_promise\_v\_1 (at
+as e2 and labeled with the predicate \_promise\_v\_1 (at
 characterization &lt;7:15&gt;). This node has three outgoing dependency
 arcs, labeled ARG1, ARG2, and ARG3, pointing to nodes x5, x10, and e16,
 respectively. Outgoing arcs are depicted as a comma-separated list
@@ -97,7 +97,7 @@ of its own).
 Conversely, it is possible for multiple EDS nodes to correspond to a
 single input token; this is observed in nodes \_1 and x5 in our above
 example, making two statements about the interpretation of *Abrams*, of
-which one is a syntactically covert quantifier (labelled proper\_q) in
+which one is a syntactically covert quantifier (labeled proper\_q) in
 the underlying MRS.
 
 Finally, it is also possible for an EDS to contain dependency nodes that
@@ -123,12 +123,12 @@ In the above, nodes x5 (the nominalization of the *chase* event) and e17
 individual words of the input, but rather are pieces of semantics that
 are associated with larger phrases and the constructions used to build
 them (viz. nominalization and compounding). Arguably, the same holds for
-one of the nodes labelled udef\_q (to be read as definite in an
+one of the nodes labeled udef\_q (to be read as definite in an
 underspecified manner), i.e. node \_1, which corresponds to the covert
 quantifier (in the underlying MRS) assumed to bind the nominalization.
-Node \_3 in the above example (also labelled udef\_q, i.e. a
+Node \_3 in the above example (also labeled udef\_q, i.e. a
 syntactically covert quantifier), on the other hand, is similar to node
-\_1 (labelled proper\_q) in our initial example (i.e. corresponds to a
+\_1 (labeled proper\_q) in our initial example (i.e. corresponds to a
 single input word, viz. *garden*, as indicated by its characterization);
 in other words, this covert quantifier just binds the left, non-head
 element of the compound.
@@ -149,6 +149,8 @@ need to be re-associated with dependency nodes, more specifically the
 node (corresponding to the MRS elementary predication) for which a token
 variable served as the so-called *distinguished variable* (Oepen &
 Lønning, 2006).
+
+# On MRS Conversion to EDS Graphs
 
 # Breaking Up Things Further: EDS Triples
 
