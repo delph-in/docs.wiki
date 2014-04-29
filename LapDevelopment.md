@@ -41,11 +41,11 @@ data-intensive processing originally developed for applications in
 bio-informatics. Galaxy internally can be sub-divided into various
 components. Following are brief characteristics of some noteworthy ones:
 
--   *Galaxy System User*: The Galaxy instance runs as a non-priviliged
-    user called laportal (uid=226904) with its designed Unix group
-    laportal (gid=160632).
+-   *Galaxy System User*: Galaxy runs as a non-priviliged user laportal
+    (uid=226904) with Unix group laportal (gid=160632).
 
--   *Galaxy SQL Database*:
+-   *Galaxy SQL Database*: For internal storage, Galaxy uses a PostGres
+    database hpc\_lap hosted on dbpg-it-forskning.uio.no.
 
 -   *Galaxy Data Directory*:
 
