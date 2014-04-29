@@ -54,9 +54,10 @@ with identical (or very similar) synopses.
 -   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
     ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
 
--   [Foreign Expressions](ErgSemantics_ForeignExpressions): ‘fw\_seq’
+-   (2, oe) [Foreign Expressions](ErgSemantics_ForeignExpressions):
+    ‘fw\_seq’
 
--   (2, oe) [Fragments](ErgSemantics_Fragments): ‘unknown’
+-   (2, danf) [Fragments](ErgSemantics_Fragments): ‘unknown’
 
 -   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
     SFORCE)
