@@ -71,6 +71,11 @@ treated as a modifier and an argument, respectively:
 
 # Reflections
 
+-   Similar to [ellipsis](ErgSemantics_Ellipsis), in that the
+    characteristic EP serves as a stand-in for information to be filled
+    in in context while also maintaining wellformedness of the
+    compositionally created MRS.
+
 # Open Questions
 
 -   For verb phrase fragments, how do we distinguish between e.g. "Hired
