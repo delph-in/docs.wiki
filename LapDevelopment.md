@@ -7,6 +7,8 @@ repository](http://svn.emmtee.net/lap).
 
 # General Principles
 
+# LAP Hardware
+
 # LAP Ingredients
 
 LAP provides (language) processing services, e.g. segmenting a document
@@ -47,8 +49,17 @@ components. Following are brief characteristics of some noteworthy ones:
 -   *Galaxy SQL Database*: For internal storage, Galaxy uses a PostGres
     database hpc\_lap hosted on dbpg-it-forskning.uio.no.
 
--   *Galaxy Data Directory*:
+-   *Galaxy Data Directory*: Besides the database (which is primarily
+    used for metadata), Galaxy stores actual data files in the
+    filesystem; LAP has a designated project area /projects/lap/, which
+    is NFS-mounted on the LAP front-end node (ps.hpc) and all cluster
+    nodes; the so-called database directory of the Galaxy instance is
+    soft-linked to \`/projects/lap/data/galaxy/’.
 
--   *Galaxy Web Server*:
+-   *Galaxy Web Server*: Galaxy operates its own internal web server on
+    port 8080, but for better scalability and authentication support, we
+    wrap it behind an [Apache HTTP Server](http://httpd.apache.org/)
+    proxy.
 
--   *Galaxy Tool Descriptions*:
+-   *Galaxy Tool Descriptions*: In addition to global Galaxy
+    configuration,
