@@ -12,6 +12,12 @@ passwords) should not be posted here.
 
 # General Principles
 
+Ideally, all components beyond the basic operating system that determine
+LAP functionality (and configuration) should be version-controlled in
+UiO-hosted repositories. In practice, we are currently working to put
+all tools, the API library, tool descriptions, and the full Galaxy
+instance under SVN control (using the LAP repository).
+
 # LAP Hardware
 
 # LAP Ingredients
@@ -50,6 +56,15 @@ format and stored in a NoSQL [MongoDB
 database](https://www.mongodb.org/). This LAP-internal repository of
 annotation records is dubbed *LAP Store*.
 
+## LAP API
+
+For integration with LAP, tools must be ‘wrapped’ so as to (a)
+communicate (read and write annotations) with the LAP Store and (b)
+register with and execute under Galaxy control. Seeing that Galaxy
+proper is implemented in Python, these wrappers will typically be
+implemented in Python too (though a Java API, for example, might be
+considered in the future). For these purposes,
+
 ## Galaxy Instance
 
 The LAP heart, in a sense, is an instance of the [Galaxy
@@ -69,7 +84,7 @@ components. Following are brief characteristics of some noteworthy ones:
     filesystem; LAP has a designated project area /projects/lap/, which
     is NFS-mounted on the LAP front-end node (ps.hpc) and all cluster
     nodes; the so-called database/ sub-directory of the Galaxy instance
-    is soft-linked to \`/projects/lap/data/galaxy/’.
+    is soft-linked to /projects/lap/data/galaxy/.
 
 -   *Galaxy Web Server*: Galaxy operates its own internal web server on
     port 8080, but for better scalability and authentication support, we
