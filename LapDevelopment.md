@@ -5,6 +5,8 @@ among developers. As such, they complement the LAP [email
 list](https://sympa.uio.no/ifi.uio.no/info/lap-developers) and the [SVN
 repository](http://svn.emmtee.net/lap).
 
+# General Principles
+
 # LAP Ingredients
 
 LAP provides (language) processing services, e.g. segmenting a document
@@ -32,3 +34,8 @@ represented using the data model of the Linguistic Annotation Framework
 format and stored in a NoSQL [MongoDB
 database](https://www.mongodb.org/). This LAP-internal repository of
 annotation records is dubbed *LAP Store*.
+
+The LAP heart, in a sense, is an instance of the [Galaxy
+Framework](http://galaxyproject.org/), a software platform for
+data-intensive processing originally developed for applications in
+bio-informatics.
