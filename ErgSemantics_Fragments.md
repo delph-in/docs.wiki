@@ -82,6 +82,10 @@ treated as a modifier and an argument, respectively:
     in in context while also maintaining wellformedness of the
     compositionally created MRS.
 
+-   Form of utterance deviating from canonical S is part of the signal,
+    and what lets us know to search for the antecedent. Currently not
+    putting anything in in the case of VP fragments.
+
 # Open Questions
 
 -   For verb phrase fragments, how do we distinguish between e.g. *Hired
@@ -90,6 +94,10 @@ treated as a modifier and an argument, respectively:
 -   Intersective modifier case seems to maybe pin things down a bit too
     much --- two EPs corner the interpretation of unknown and its
     relation to x2.
+
+-   Easy to find clear examples of PP fragments interpreted as VP
+    modifiers; harder to think of Adj or PP fragments functioning as N'
+    modifiers.
 
 # Grammar Version
 
