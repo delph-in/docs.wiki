@@ -11,6 +11,10 @@ repository](http://svn.emmtee.net/lap).
 
 # LAP Ingredients
 
+Following is an attempt at breaking down LAP into component pieces.
+
+## LAP Tree
+
 LAP provides (language) processing services, e.g. segmenting a document
 into sentences and tokens, tagging parts of speech, and syntactic
 dependency parsing. We will refer to individual processing steps (e.g.
@@ -28,6 +32,8 @@ of absolute path names; instead, where necessary, tools can refer to
 relative locations below the root of the LAP Tree, which is recorded in
 an environment variable $LAPROOT.
 
+## LAP Store
+
 Tools in LAP typically receive some input to be processed and upon
 completion provide some result data, for example further analysis or
 annotation of the input. All input and output data to LAP tools is
@@ -36,6 +42,8 @@ represented using the data model of the Linguistic Annotation Framework
 format and stored in a NoSQL [MongoDB
 database](https://www.mongodb.org/). This LAP-internal repository of
 annotation records is dubbed *LAP Store*.
+
+## Galaxy Instance
 
 The LAP heart, in a sense, is an instance of the [Galaxy
 Framework](http://galaxyproject.org/), a software platform for
@@ -53,13 +61,21 @@ components. Following are brief characteristics of some noteworthy ones:
     used for metadata), Galaxy stores actual data files in the
     filesystem; LAP has a designated project area /projects/lap/, which
     is NFS-mounted on the LAP front-end node (ps.hpc) and all cluster
-    nodes; the so-called database directory of the Galaxy instance is
-    soft-linked to \`/projects/lap/data/galaxy/’.
+    nodes; the so-called database/ sub-directory of the Galaxy instance
+    is soft-linked to \`/projects/lap/data/galaxy/’.
 
 -   *Galaxy Web Server*: Galaxy operates its own internal web server on
     port 8080, but for better scalability and authentication support, we
     wrap it behind an [Apache HTTP Server](http://httpd.apache.org/)
-    proxy.
+    proxy (see below).
 
 -   *Galaxy Tool Descriptions*: In addition to global Galaxy
-    configuration,
+    configuration, each tool needs to be registered with Galaxy through
+    a tool description, an XML file that Galaxy expects to find in its
+    tools/ sub-directory.
+
+-   *Galaxy Job Sumission*:
+
+-   *Galaxy Accounting*:
+
+## (External) Web Server
