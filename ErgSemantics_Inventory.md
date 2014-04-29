@@ -43,7 +43,7 @@ with identical (or very similar) synopses.
 
 -   [Apposition](ErgSemantics_Apposition): ‘appos’,
 
--   [Compounding](ErgSemantics_Compounding): ‘compound’,
+-   \(3\) [Compounding](ErgSemantics_Compounding): ‘compound’,
     ‘compound\_name’, including titles and N-ed (J-N\_CRD-T\_C cuts
     across compounding and coordination)
 
@@ -56,9 +56,10 @@ with identical (or very similar) synopses.
 
 -   [Foreign Expressions](ErgSemantics_ForeignExpressions): ‘fw\_seq’
 
--   [Fragments](ErgSemantics_Fragments): ‘unknown’
+-   (2, oe) [Fragments](ErgSemantics_Fragments): ‘unknown’
 
--   [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus SFORCE)
+-   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
+    SFORCE)
 
 -   Implicit Quantification:  ‘number\_q’, ‘proper\_q’,
     ‘pronoun\_q’,‘udef\_q’ (of singulars as well as plural/mass, also
@@ -81,7 +82,7 @@ with identical (or very similar) synopses.
 -   NP Adverbials (‘today’, ‘three days’ ‘every time he arrives’):
     ‘loc\_nonsp’
 
--   Number Expressions: ‘num\_seq’(for numeral juxtaposition)
+-   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
 
 -   One Anaphora: ‘generic\_entity’ (check H&P)
 
@@ -89,8 +90,8 @@ with identical (or very similar) synopses.
 
 -   Partitives: ‘part\_of’ (maybe related to One Anaphora)
 
--   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
-    ‘eventuality’
+-   \(3\) [Quasi-Modal
+    Infinitivals](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
 
 -   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
     e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
