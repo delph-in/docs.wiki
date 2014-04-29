@@ -3,7 +3,12 @@
 These pages are intended for LAP-internal use, to aid communication
 among developers. As such, they complement the LAP [email
 list](https://sympa.uio.no/ifi.uio.no/info/lap-developers) and the [SVN
-repository](http://svn.emmtee.net/lap).
+repository](http://svn.emmtee.net/lap). At least initially, only
+registered members of the [LapGroup](LapGroup) can read and edit this
+page (and sub-pages, as long as we make sure to assign access rights
+correctly). In principle, we might choose to make these pages publicly
+viewable at a later point, so sensitive or private information (e.g.
+passwords) should not be posted here.
 
 # General Principles
 
