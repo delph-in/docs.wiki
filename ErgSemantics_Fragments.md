@@ -51,7 +51,7 @@ relation:
     { h2 =q h0 }
 
 Verb phrases are treated as propositions missing the argument that would
-have bee supplied by the subject:
+have been supplied by the subject:
 
     h0:_v(ARG0 e1)
 
