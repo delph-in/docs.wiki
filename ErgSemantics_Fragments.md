@@ -15,6 +15,8 @@ interpret as an argument or modifier of an implied eventuality we call
 
 # Motivating Examples
 
+-   *Maybe tomorrow, but probably not with Kim.*
+
 # MRS Fingerprints
 
 Nominal phrases are treated as an underspecified argument 'ARG' of the
