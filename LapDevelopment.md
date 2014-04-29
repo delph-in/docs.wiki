@@ -38,4 +38,17 @@ annotation records is dubbed *LAP Store*.
 The LAP heart, in a sense, is an instance of the [Galaxy
 Framework](http://galaxyproject.org/), a software platform for
 data-intensive processing originally developed for applications in
-bio-informatics.
+bio-informatics. Galaxy internally can be sub-divided into various
+components. Following are brief characteristics of some noteworthy ones:
+
+-   *Galaxy System User*: The Galaxy instance runs as a non-priviliged
+    user called laportal (uid=226904) with its designed Unix group
+    laportal (gid=160632).
+
+-   *Galaxy SQL Database*:
+
+-   *Galaxy Data Directory*:
+
+-   *Galaxy Web Server*:
+
+-   *Galaxy Tool Descriptions*:
