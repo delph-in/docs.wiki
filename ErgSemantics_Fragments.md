@@ -17,6 +17,9 @@ interpret as an argument or modifier of an implied eventuality we call
 
 -   *Maybe tomorrow, but probably not with Kim.*
 
+-   *Who's going to send out the announcement?*/*Maybe Kim, but not on
+    Tuesday.*
+
 # MRS Fingerprints
 
 Nominal phrases are treated as an underspecified argument 'ARG' of the
