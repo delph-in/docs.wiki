@@ -23,6 +23,9 @@ interpret as an argument or modifier of an implied eventuality we call
 -   *How was your milkshake?*/*Yummy.* -&gt; predicative adjective
     functioning like VP fragment.
 
+-   *How did John say that he reacted to his milkshake?*/*Yummy.* -&gt;
+    unknown stands in for possibly much larger structure.
+
 # MRS Fingerprints
 
 Nominal phrases are treated as an underspecified argument 'ARG' of the
@@ -81,8 +84,12 @@ treated as a modifier and an argument, respectively:
 
 # Open Questions
 
--   For verb phrase fragments, how do we distinguish between e.g. "Hired
-    Kim" and "Kim was hired"?
+-   For verb phrase fragments, how do we distinguish between e.g. *Hired
+    Kim* and *Kim was hired*?
+
+-   Intersective modifier case seems to maybe pin things down a bit too
+    much --- two EPs corner the interpretation of unknown and its
+    relation to x2.
 
 # Grammar Version
 
