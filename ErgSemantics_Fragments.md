@@ -20,6 +20,9 @@ interpret as an argument or modifier of an implied eventuality we call
 -   *Who's going to send out the announcement?*/*Maybe Kim, but not on
     Tuesday.*
 
+-   *How was your milkshake?*/*Yummy.* -&gt; predicative adjective
+    functioning like VP fragment.
+
 # MRS Fingerprints
 
 Nominal phrases are treated as an underspecified argument 'ARG' of the
