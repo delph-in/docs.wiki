@@ -68,8 +68,8 @@ treated as a modifier and an argument, respectively:
 
 # Open Questions
 
-\* For verb phrase fragments, how do we distinguish between e.g. "Hired
-Kim" and "Kim was hired"?
+-   For verb phrase fragments, how do we distinguish between e.g. "Hired
+    Kim" and "Kim was hired"?
 
 # Grammar Version
 
