@@ -13,7 +13,7 @@ Summit, in Tomar, Portugal.
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) (July 14-July 18, with bells on)
 
 -   [FrancisBond](FrancisBond)
 
