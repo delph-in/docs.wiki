@@ -131,7 +131,7 @@ Summit, in Tomar, Portugal.
 
 -   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
--   [LilingTan](LilingTan)
+-   [LilingTan](LilingTan) (14-18 July)
 
 -   [JesseTseng](JesseTseng)
 
