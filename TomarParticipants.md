@@ -7,7 +7,7 @@ Summit, in Tomar, Portugal.
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
--   [TimBaldwin](TimBaldwin)
+-   [TimBaldwin](TimBaldwin) (July 14-July 16)
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
