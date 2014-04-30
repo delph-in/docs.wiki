@@ -27,10 +27,8 @@ Summit, in Tomar, Portugal.
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
--   [AnnCopestake](AnnCopestake)
-
-(July 14-July 18, don't know about bells, but maybe staying a bit longer
-for port tasting purposes?)
+-   [AnnCopestake](AnnCopestake) (July 14-July 18, maybe a bit longer
+    for port tasting purposes?)
 
 -   [FranciscoCosta](FranciscoCosta)
 
