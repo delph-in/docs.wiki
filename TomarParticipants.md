@@ -29,6 +29,9 @@ Summit, in Tomar, Portugal.
 
 -   [AnnCopestake](AnnCopestake)
 
+(July 14-July 18, don't know about bells, but maybe staying a bit longer
+for port tasting purposes?)
+
 -   [FranciscoCosta](FranciscoCosta)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
