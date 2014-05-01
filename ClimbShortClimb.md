@@ -1,4 +1,6 @@
-# Overview
+# SHORT-CLIMB Documentation
+
+## Overview
 
 SHORT-CLIMB is a tool that can create metagrammar libraries for a larger
 resource grammar. It provides a practical set-up to flip back and forth
@@ -16,7 +18,7 @@ restricted version and a more robust version)
     provide a good starting point to go back to an old analysis after a
     long time
 
-# General Instructions
+## General Instructions
 
 -   SHORT-CLIMB can be downloaded
     [here](http://www.coli.uni-saarland.de/~afokkens/materials/short_climb.tar.gz)
@@ -25,9 +27,9 @@ restricted version and a more robust version)
     [AntskeFokkens](AntskeFokkens) by email (for bug reports: please
     include your library and the to-be-modified TDL file)
 
-# Creating a SHORT-CLIMB library
+## Creating a SHORT-CLIMB library
 
-## Running short-climb
+### Running short-climb
 
 First steps:
 
@@ -96,7 +98,7 @@ To change these defaults adapt the following lines in short\_climb.py:
 where gram\_path should lead to the directory of the grammar and path to
 the directory of CLIMB libraries.
 
-## CLIMB Library definitions
+### CLIMB Library definitions
 
 SHORT-CLIMB can insert and remove types, add new properties to types and
 remove properties from types. These operations are evoked from
@@ -111,7 +113,7 @@ process. Statements regarding types that are defined in tdl files that
 are not defined as input will be ignored. I will use the term *input
 files* to refer to files defined as input below.
 
-### removing types
+#### removing types
 
     remove=type_name
 
@@ -121,7 +123,7 @@ removes all type definitions with type\_name from the input files.
 
 removes all addenda to type with type\_name from the input files.
 
-### inserting new types
+#### inserting new types
 
     location=type_name
     my_new_type := supertype &
@@ -134,7 +136,7 @@ not occur in any of the input files, the statement will be ignored.
 location=type\_name followed by a tdl definition can also be used to
 insert addenda.
 
-### adding properties to types
+#### adding properties to types
 
     type_name := new_supertype &
      [ NEW_PROPERTY new_value ].
@@ -152,7 +154,7 @@ does not have an addendum yet, it will be created. If type\_name does
 not occur at all in the input files, this statement will be ignored. (A
 location must be defined to insert completely new definitions)
 
-### removing properties from types
+#### removing properties from types
 
     type_name :- old_supertype &
      [ OLD_PROPERTY old_value ]. 
@@ -188,7 +190,7 @@ type was given for it.
 NB. To change the number of elements on a list, use the complete
 replacement option (see below)
 
-### completely redefining a type
+#### completely redefining a type
 
     complete=on
     type_name := supertype &
