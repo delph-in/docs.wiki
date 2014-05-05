@@ -36,7 +36,8 @@ Summit, in Tomar, Portugal.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) (July 14 - July 18, although a port
+    extension sounds good...)
 
 -   [LivEllingsen](/LivEllingsen)
 
