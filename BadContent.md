@@ -2663,7 +2663,7 @@
     stellenangebote-l.de
     stevespoliceequipment.com
     stfc-isc.org
-    sting.cc
+    sting\.cc
     stock-cn.com
     stock-power.com
     stolb.net
@@ -4841,6 +4841,20 @@
     bhgalleries\.com
     repairpartstock\.com
     ashlagbaroch\.org
+    nedbankprivatewealth\.com
+    support\.cumbooks\.co\.za
+    ff119\.co\.kr
+    get-social-juice\.co\.uk
+    heroicoutcasts\.com
+    hayansalt\.co\.kr
+    apple-network\.in
+    wiki\.adstaxi\.com
+    beechbumm\.com
+    twitterwind\.com
+    freetwitterfollowerfast\.blogspot\.com
+    ensiadv\.com
+    myvideoministry\.com
+    socialrelation\.net
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
