@@ -43,7 +43,8 @@ Summit, in Tomar, Portugal.
 
 -   [GuyEmerson](GuyEmerson)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (July 14-18, with flexibility for
+    port)
 
 -   [LeaFrermann](/LeaFrermann)
 
