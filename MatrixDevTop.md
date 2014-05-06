@@ -18,6 +18,8 @@ Matrix developers.
 
 -   [matrixdef\_File\_Syntax](matrixdef_File_Syntax)
 
+-   [matrix.py](/MatrixDevTop#matrixpy) (main script for customization)
+
 -   [MatrixDevConventions](MatrixDevConventions) (Listing of global
     variables and other conventions)
 
