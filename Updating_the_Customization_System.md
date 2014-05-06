@@ -120,10 +120,9 @@ test location for local development using matrix.py
 
 7.  svn commit
 
-8.  Close any associated Trac tickets Vivify to the live site with the
-    following command:
+8.  Close any associated Trac tickets
 
-<!-- -->
+Vivify to the live site with the following command:
 
     python matrix.py vivify
 
