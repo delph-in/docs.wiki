@@ -19,7 +19,7 @@ instance variables as their ARG0, as indicated below. Each quantifier
 predication has three arguments: the bound variable instance, and the
 handles for its restrictor and body.
 
-The most commonly used implicit quantifier is *udef\_q*, which is
+The most commonly used implicit quantifier is udef\_q, which is
 introduced in the constructions for the following, many of which are
 discussed separately:
 
@@ -40,15 +40,15 @@ More specific implicit quantifiers are used in each of the following
 types of phrases, where the distinction is in each case drawn as well in
 the corresponding nominal predicate of the construction:
 
--   proper names: *proper\_q*
+-   proper names: proper\_q
 
--   pronouns: *pronoun\_q*
+-   pronouns: pronoun\_q
 
--   cardinal number names: *number\_q*
+-   cardinal number names: number\_q
 
 # Motivating Examples
 
--   For cardinal numbers: "Is two hundred nine a prime number?"
+-   For cardinal numbers: *Is two hundred nine a prime number?*
 
 # MRS Fingerprints
 
@@ -67,7 +67,7 @@ the corresponding nominal predicate of the construction:
 # Reflections
 
 -   It is tempting to consider changing the three more specialized
-    implicit quantifiers to just the one *udef\_q*.
+    implicit quantifiers to just the one udef\_q.
 
 # Open Questions
 
