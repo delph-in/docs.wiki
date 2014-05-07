@@ -114,7 +114,7 @@ with identical (or very similar) synopses.
 
 -   Compositional Number Names:
 
--   [Control Relations](ErgSemantics_ControlRelations)
+-   (3, emily) [Control Relations](ErgSemantics_ControlRelations)
 
 -   Degree Specification (of Quantifiers, e.g. ‘nearly all’, ‘almost but
     not quite every’): \[moved from high level concepts, because it
