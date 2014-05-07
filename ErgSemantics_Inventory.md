@@ -62,11 +62,8 @@ with identical (or very similar) synopses.
 -   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
     SFORCE)
 
--   Implicit Quantification:  ‘number\_q’, ‘proper\_q’,
-    ‘pronoun\_q’,‘udef\_q’ (of singulars as well as plural/mass, also
-    names): Implemented by many separate cx which are also implementing
-    other phenomena (compounding, appos, ...), (including cardinal
-    adjectives: NUM\_DET\_C)
+-   [Implicit Quantification](/ErgSemantics/Implicit%20Quantification):
+    'udef\_q', ‘proper\_q’, ‘pronoun\_q', 'number\_q'
 
 -   [Instrumental
     Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
