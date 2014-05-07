@@ -41,17 +41,17 @@ linguistic examples, we distilled the following list of semantic
 phenomena, of which many correspond to one ‘cluster’ of grammar entities
 with identical (or very similar) synopses.
 
--   [Apposition](ErgSemantics_Apposition): ‘appos’,
+-   (?) [Apposition](ErgSemantics_Apposition): ‘appos’,
 
--   \(3\) [Compounding](ErgSemantics_Compounding): ‘compound’,
+-   [Compounding](ErgSemantics_Compounding): ‘compound’,
     ‘compound\_name’, including titles and N-ed (J-N\_CRD-T\_C cuts
     across compounding and coordination)
 
 -   [Conditionals](ErgSemantics_Conditionals): ‘if\_x\_then’
 
--   [Coordination](ErgSemantics_Coordination): ‘conj’
+-   (2, dan) [Coordination](ErgSemantics_Coordination): ‘conj’
 
--   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
+-   \(2\) [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
     ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
 
 -   (2, oe) [Foreign Expressions](ErgSemantics_ForeignExpressions):
@@ -62,17 +62,19 @@ with identical (or very similar) synopses.
 -   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
     SFORCE)
 
--   [Implicit Quantification](ErgSemantics_ImplicitQuantification):
+-   (2, danf) [Implicit
+    Quantification](ErgSemantics_ImplicitQuantification):
     'udef\_q', ‘proper\_q’, ‘pronoun\_q', 'number\_q'
 
--   [Instrumental
+-   (3, emily) [Instrumental
     Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
 
 -   Measure Phrases: ‘measure\_rel’
 
--   [Nominalization](ErgSemantics_Nominalization): ‘nominalization’,
-    including verbal and nominal gerunds as well as some non-gerunds and
-    WH nominalization (need to look at relation to free relatives)
+-   (2, danf) [Nominalization](ErgSemantics_Nominalization):
+    ‘nominalization’, including verbal and nominal gerunds as well as
+    some non-gerunds and WH nominalization (need to look at relation to
+    free relatives)
 
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
@@ -88,7 +90,7 @@ with identical (or very similar) synopses.
 
 -   Partitives: ‘part\_of’ (maybe related to One Anaphora)
 
--   \(3\) [Quasi-Modal
+-   (3, emily) [Quasi-Modal
     Infinitivals](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
 
 -   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
@@ -119,6 +121,8 @@ with identical (or very similar) synopses.
     seems more like a linguistic analysis\]
 
 -   Existentials: ‘\_be\_v\_there’
+
+-   Free Relatives: ‘free\_relative\_q’, ‘free\_relative\_ever\_q’
 
 -   Generalized Quantifiers:
 
