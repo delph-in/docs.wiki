@@ -62,7 +62,7 @@ with identical (or very similar) synopses.
 -   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
     SFORCE)
 
--   [Implicit Quantification](/ErgSemantics/Implicit%20Quantification):
+-   [Implicit Quantification](ErgSemantics_ImplicitQuantification):
     'udef\_q', ‘proper\_q’, ‘pronoun\_q', 'number\_q'
 
 -   [Instrumental
