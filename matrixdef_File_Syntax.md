@@ -65,10 +65,10 @@ define the radio buttons and the values associated with them.
 -   Radio variable "Friendly-Name" "HTML-before" "HTML-after"  
 
 -   . choice-variable "Choice Friendly-Name" "Choice HTML-before"
-    "Choice HTML-after"  
+    "Choice HTML-after/Choice Text"  
 
 -   . choice-variable "Choice Friendly-Name" "Choice HTML-before"
-    "Choice HTML-after" disabled\_flag\_x  
+    "Choice HTML-after/Choice Text" disabled\_flag\_x  
 
 -   . etc...
 
@@ -89,7 +89,7 @@ consistent. The definition above produces the following HTML:
 
 -   On:  
     &lt;input type="radio" name="neg-infl-type"
-    value="aux"&gt;auxiliaries only  
+    value="aux"&gt;&lt;label&gt;auxiliaries only  
     &lt;input type="radio" name="neg-infl-type" value="main"&gt;main
     verbs only  
     &lt;input type="radio" name="neg-infl-type" value="aux-main"&gt;any
