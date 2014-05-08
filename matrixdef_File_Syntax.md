@@ -14,7 +14,7 @@ follows:
 Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
 
 -   Keyword is one of {
-    Section, Label, Check, Radio, Select, MultiSelect, Text, TextArea, Hidden, File, Button, BeginIter 
+    Section, Label, Check, Radio, Select, MultiSelect, Text, TextArea, Hidden, File, Button, BeginIter, Cache 
     }
 
 -   Variable is the name of the form field, consisting of alphanumeric
