@@ -14,7 +14,7 @@ follows:
 Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
 
 -   Keyword is one of {
-    Section, Label, Check, Radio, Select, MultiSelect, Text, TextArea, Hidden, File, Button, BeginIter, Cache 
+    Section, Label, Check, Separator, Radio, Select, MultiSelect, Text, TextArea, Hidden, File, Button, BeginIter, Cache 
     }
 
 -   Variable is the name of the form field, consisting of alphanumeric
@@ -36,10 +36,11 @@ The last three parts of a form field definition are irrelevant for
 keywords Section and Label, and the last, Width, is only relevant only
 the Text keyword. Irrelevant parts of a definition are ignored.
 
-**Section and Label**
+**Section, Label, and Separator**
 
 Section produces a heading in the HTML file. Label allows arbitrary HTML
-to be added to the page, such as notes or labels.
+to be added to the page, such as notes or labels. Separator adds a
+horizontal line across the page.
 
 **Check**
 
