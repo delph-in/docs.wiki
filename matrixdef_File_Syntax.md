@@ -89,13 +89,13 @@ consistent. The definition above produces the following HTML:
 
 -   On:  
     &lt;input type="radio" name="neg-infl-type" value="aux"
-    id="choiceID1"&gt;&lt;label id="choiceID1"&gt;auxiliaries only
+    id="choiceID1"&gt;&lt;label for="choiceID1"&gt;auxiliaries only
     &lt;/label&gt;  
     &lt;input type="radio" name="neg-infl-type" value="main"
-    id="choiceID2"&gt;&lt;label id="choiceID2"&gt;main verbs only
+    id="choiceID2"&gt;&lt;label for="choiceID2"&gt;main verbs only
     &lt;/label&gt;  
     &lt;input type="radio" name="neg-infl-type" value="aux-main"
-    id="choiceID3"&gt;&lt;label id="choiceID3"&gt;any finite verb (main
+    id="choiceID3"&gt;&lt;label for="choiceID3"&gt;any finite verb (main
     or auxiliary) &lt;br&gt;&lt;/label&gt;  
 
 **Select and Multiselect**
