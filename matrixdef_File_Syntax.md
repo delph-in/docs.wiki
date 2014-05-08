@@ -35,6 +35,19 @@ The last three parts of a form field definition are irrelevant for
 keywords Section and Label, and the last, Width, is only relevant only
 the Text keyword. Irrelevant parts of a definition are ignored.
 
+**Section**
+
+This keyword produces a heading in the HTML file.
+
+**Label**
+
+This keyword allows arbitrary HTML to be added to the page, such as
+notes or labels.
+
+**Check**
+
+Checkboxes are boolean (yes/no) choices for the user-linguist to choose.
+
 **Radio Buttons**
 
 Radio buttons have additional syntax associated with them. Whereas the
@@ -101,7 +114,16 @@ e.g., fillregex p=number\[0-9\]+\_name n=1, where the arguments in this
 example are p=pattern and n=1. Possible arguments are defined in
 deffile.py.
 
-**fill commands**
+**Text and [TextArea](/TextArea)**
+
+Text inserts a small text input box, while [TextArea](/TextArea) inserts
+a larger one. As noted above, these also support the special Width
+keyword, to specify the maximum length of the input. There is also an
+OnChange flag that allows [JavaScript](/JavaScript) to be associated
+with the [OnChange](/OnChange) event of the text field (that is, code
+that is executed when the text box changes).
+
+**Fill commands**
 
 The possible fill commands are as follows:
 
