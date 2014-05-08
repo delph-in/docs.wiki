@@ -41,8 +41,19 @@ Radio buttons have additional syntax associated with them. Whereas the
 other form field definitions consist of single lines separated by blank
 lines, radio button definitions consist of multiple lines: the first
 defines the name of the radio button group and the subsequent lines
-define the radio buttons and the values associated with them. A sample
-radio button definition appears below:
+define the radio buttons and the values associated with them.
+
+-   Radio variable "Friendly-Name" "HTML-before" "HTML-after"  
+
+-   . choice-variable "Choice Friendly-Name" "Choice HTML-before"
+    "Choice HTML-after"  
+
+-   . choice-variable "Choice Friendly-Name" "Choice HTML-before"
+    "Choice HTML-after" disabled\_flag\_x  
+
+-   . etc...
+
+A sample radio button definition appears below:
 
 -   Radio neg-infl-type "Negative inflection type" "On: " ""  
 
@@ -51,7 +62,7 @@ radio button definition appears below:
 -   . main "Main verbs only" "" "main verbs only "  
 
 -   . aux-main "Main or auxiliary verbs" "" "any finite verb (main or
-    auxiliary)&lt;br&gt;"  
+    auxiliary)&lt;br&gt;" x  
 
 Notice that the radio button lines have a keyword of ".". This is a
 placeholder that keeps the number of parts in all definitions
