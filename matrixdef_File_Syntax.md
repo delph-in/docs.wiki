@@ -14,7 +14,8 @@ follows:
 Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
 
 -   Keyword is one of {
-    Section, Label, Check, Radio, Select, MultiSelect, Text, TextArea  }
+    Section, Label, Check, Radio, Select, MultiSelect, Text, TextArea, Hidden, File, Button, BeginIter 
+    }
 
 -   Variable is the name of the form field, consisting of alphanumeric
     characters, \_, and -. Generally, variable names should consist of
@@ -35,18 +36,20 @@ The last three parts of a form field definition are irrelevant for
 keywords Section and Label, and the last, Width, is only relevant only
 the Text keyword. Irrelevant parts of a definition are ignored.
 
-**Section**
+**Section and Label**
 
-This keyword produces a heading in the HTML file.
-
-**Label**
-
-This keyword allows arbitrary HTML to be added to the page, such as
-notes or labels.
+Section produces a heading in the HTML file. Label allows arbitrary HTML
+to be added to the page, such as notes or labels.
 
 **Check**
 
 Checkboxes are boolean (yes/no) choices for the user-linguist to choose.
+
+**Iterables**
+
+Iterables define a section of choices that can be entered multiple times
+by a user. A button which copies the definition of choices within the
+iterable allows the user to define more choices.
 
 **Radio Buttons**
 
@@ -122,6 +125,19 @@ keyword, to specify the maximum length of the input. There is also an
 OnChange flag that allows [JavaScript](/JavaScript) to be associated
 with the [OnChange](/OnChange) event of the text field (that is, code
 that is executed when the text box changes).
+
+**Hidden**
+
+Add information to the HTML page hidden from the user, such as
+[JavaScript](/JavaScript).
+
+**File**
+
+Define a file.
+
+**Button**
+
+Define a button.
 
 **Fill commands**
 
