@@ -51,6 +51,9 @@ Iterables define a section of choices that can be entered multiple times
 by a user. A button which copies the definition of choices within the
 iterable allows the user to define more choices.
 
+Iterables are enclosed by the [BeginIter](/BeginIter) and
+[EndIter](/EndIter) keywords.
+
 **Radio Buttons**
 
 Radio buttons have additional syntax associated with them. Whereas the
