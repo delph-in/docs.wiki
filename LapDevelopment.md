@@ -56,7 +56,7 @@ format and stored in a NoSQL [MongoDB
 database](https://www.mongodb.org/). This LAP-internal repository of
 annotation records is dubbed *LAP Store*.
 
-## LAP API
+## LAP Library
 
 For integration with LAP, tools must be ‘wrapped’ so as to (a)
 communicate (read and write annotations) with the LAP Store and (b)
