@@ -4,10 +4,10 @@ These pages are intended for LAP-internal use, to aid communication
 among developers. As such, they complement the LAP [email
 list](https://sympa.uio.no/ifi.uio.no/info/lap-developers) and the [SVN
 repository](http://svn.emmtee.net/lap). At least initially, only
-registered members of the [LapGroup](LapGroup) can read and edit this
-page (and sub-pages, as long as we make sure to assign access rights
-correctly). In principle, we might choose to make these pages publicly
-viewable at a later point, so sensitive or private information (e.g.
+registered members of the [LapGroup](LapGroup) can edit this page (and
+sub-pages, as long as we make sure to assign access rights correctly).
+However, as these pages can be viewed by the public (including
+unregistered wiki users), sensitive or private information (e.g.
 passwords) should not be posted here.
 
 # General Principles
@@ -17,6 +17,13 @@ LAP functionality (and configuration) should be version-controlled in
 UiO-hosted repositories. In practice, we are currently working to put
 all tools, the API library, tool descriptions, and the full Galaxy
 instance under SVN control (using the LAP repository).
+
+Whereever possible, LAP services run as non-privileged users, typically
+laportal.
+
+Files that are only required on the LAP front-end node should be
+organized on its local disks (typically below /home/laportal/), rather
+than in the cluster-wide shared LAP directory (/projects/lap/).
 
 # LAP Hardware
 
