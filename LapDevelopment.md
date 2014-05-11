@@ -50,7 +50,7 @@ administrator support. To allow installation of tools from the LAP Tree
 into an arbitrary location, there cannot be any configuration in terms
 of absolute path names; instead, where necessary, tools can refer to
 relative locations below the root of the LAP Tree, which is recorded in
-an environment variable $LAPROOT.
+an environment variable $LAPTREE.
 
 ## LAP Store
 
