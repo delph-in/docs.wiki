@@ -56,6 +56,16 @@ of absolute path names; instead, where necessary, tools can refer to
 relative locations below the root of the LAP Tree, which is recorded in
 an environment variable $LAPTREE.
 
+Our design goals is to eventually allow users to request arbitrary
+versions of tools (or arbitrary combinations of tool versions) from the
+LAP tree, i.e. we anticipate that tool configuration in Galaxy can
+comprise version information, and that a custom copy of the LAP Tree can
+be created on demand (and transparently ‘behind the scenes’) for
+individual Galaxy users (and, in principle, individual workflows).
+Initially, however, experimentation is exclusively focused on the *head*
+revision of the LAP Tree *trunk* (no pun intended), which resides in a
+directory shared with the ABEL cluster nodes, /project/lap/tree/trunk/.
+
 ## LAP Store
 
 Tools in LAP typically receive some input to be processed and upon
@@ -67,6 +77,14 @@ format and stored in a NoSQL [MongoDB
 database](https://www.mongodb.org/). This LAP-internal repository of
 annotation records is dubbed *LAP Store*.
 
+The MongoDB server is installed on the LAP front-end node (ps.hpc),
+using the standard RHEL6 version of MongoDB (2.4.6); the database is
+configured (in /etc/mongodb.conf) to allow incoming connections on the
+loopback and ABEL-internal networks; Authentication is required to read
+or write the database. The standard database for LAP Store is called
+lapstore (i.e. by default, all tools share one database), which is
+writable by user lapstore.
+
 ## LAP Library
 
 For integration with LAP, tools must be ‘wrapped’ so as to (a)
@@ -75,7 +93,12 @@ register with and execute under Galaxy control. Seeing that Galaxy
 proper is implemented in Python, these wrappers will often be
 implemented in Python too (though a Java API, for example, might well be
 considered in the future). To avoid duplication of LAP-specific wrapper
-functionality, we designate
+functionality, there is an emerging layer of ‘glue’ code, dubbed the
+*LAP Library*. Because this code is only required on the front-end node
+(where it is executed by tool wrappers under Galaxy control) and
+(initially at least) contains clear-text MongoDB passwords, the default
+copy of the LAP Library is checked out from SVN into
+/home/laportal/library/.
 
 ## Galaxy Instance
 
@@ -106,7 +129,8 @@ components. Following are brief characteristics of some noteworthy ones:
 -   *Galaxy Tool Descriptions*: In addition to global Galaxy
     configuration, each tool needs to be registered with Galaxy through
     a tool description, an XML file that Galaxy expects to find in its
-    tools/ sub-directory.
+    tools/ sub-directory; LAP tools descriptions are separated from the
+    Galaxy instance, residing in /home/laportal/tools/.
 
 -   *Galaxy Job Sumission*:
 
