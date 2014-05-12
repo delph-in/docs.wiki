@@ -52,7 +52,7 @@ Summit, in Tomar, Portugal.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (looking likely; July 14--18)
 
 -   [VaryaGracheva](VaryaGracheva)
 
