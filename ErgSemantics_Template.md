@@ -24,10 +24,14 @@
 
 # Open Questions
 
+# Expert External Commentary
+
 # Grammar Version
 
 -   Note the grammar version (trunk + svn revision) consulted as this
     was written or updated.
+
+= References =
 
 # More Information
 
