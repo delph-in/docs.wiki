@@ -25,9 +25,15 @@ Files that are only required on the LAP front-end node should be
 organized on its local disks (typically below /home/laportal/), rather
 than in the cluster-wide shared LAP directory (/projects/lap/).
 
-No anonymous commits to SVN (or other activity that could not be traced
-to one individual). For example, laportal receives updates from SVN, but
-changes should only be checked in from real developer accounts.
+Anonymous commits to SVN (or other activity that could not be traced to
+one individual) should be avoided at all costs. For example, laportal
+receives updates from SVN, but changes should only be checked in from
+real developer accounts.
+
+All relevant steps in ‘building’ tools for the LAP Tree, configuration
+of the Galaxy instance, changes to the external web server, or
+non-vanilla updates to the front-end system should be recorded (either
+on separate wiki pages, see below, or in installation log files).
 
 # LAP Hardware
 
