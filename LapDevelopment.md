@@ -25,6 +25,10 @@ Files that are only required on the LAP front-end node should be
 organized on its local disks (typically below /home/laportal/), rather
 than in the cluster-wide shared LAP directory (/projects/lap/).
 
+No anonymous commits to SVN (or other activity that could not be traced
+to one individual). For example, laportal receives updates from SVN, but
+changes should only be checked in from real developer accounts.
+
 # LAP Hardware
 
 # LAP Ingredients
@@ -68,9 +72,10 @@ annotation records is dubbed *LAP Store*.
 For integration with LAP, tools must be ‘wrapped’ so as to (a)
 communicate (read and write annotations) with the LAP Store and (b)
 register with and execute under Galaxy control. Seeing that Galaxy
-proper is implemented in Python, these wrappers will typically be
-implemented in Python too (though a Java API, for example, might be
-considered in the future). For these purposes,
+proper is implemented in Python, these wrappers will often be
+implemented in Python too (though a Java API, for example, might well be
+considered in the future). To avoid duplication of LAP-specific wrapper
+functionality, we designate
 
 ## Galaxy Instance
 
