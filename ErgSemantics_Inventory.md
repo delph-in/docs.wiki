@@ -84,7 +84,8 @@ with identical (or very similar) synopses.
 
 -   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
 
--   (emily) One Anaphora: ‘generic\_entity’ (check H&P)
+-   (emily) [One Anaphora](ErgSemantics_OneAnaphora): ‘generic\_entity’
+    (check H&P)
 
 -   Parentheticals: ‘parenthetical’
 
