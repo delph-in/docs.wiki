@@ -79,8 +79,8 @@ with identical (or very similar) synopses.
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
 
--   (emily) NP Adverbials (‘today’, ‘three days’ ‘every time he
-    arrives’): ‘loc\_nonsp’
+-   (emily) [NP Adverbials](ErgSemantics_NpAdverbials): (‘today’, ‘three
+    days’ ‘every time he arrives’): ‘loc\_nonsp’
 
 -   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
 
