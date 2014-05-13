@@ -23,8 +23,12 @@ in a predication denoting an entity. Where Payne et al (2013) focus
 specifically on expressions involving the form *one* (e.g. *The dog
 chased that one.*) Nerbonne et al (1989) group these together with
 ‘null-head anaphora’ (e.g. *Browne's barked*) under the term ‘N-bar
-anaphora’. The ERG's semantic analysis further groups N-bar anaphora
-with various NP anaphora (*Three bark.*, *That is Kim.*).
+anaphora’. The ERG's semantic analysis further identifies expressions
+such as *Three* in *Three bark* and *Those* as in *Those disappeared* as
+members of this class. While at first glance the demonstratives in
+particular might seem like lexical NPs, examples like *Those from the
+park disappeared* motivate an analysis where the NP is built
+syntactically.
 
 # Motivating Examples
 
@@ -35,14 +39,19 @@ with various NP anaphora (*Three bark.*, *That is Kim.*).
 
 -   \[Looking at a display of chocolates:\] *I want one!*
 
+Note that one of the testsuite examples actually involves two instances
+of this phenomenon:
+
+-   *That's enough.*
+
+In this example, *that* and *enough* are both associated with (separate)
+instances of generic\_entity.
+
 # MRS Fingerprints
 
     generic_entity(ARG0 x1)
 
 # Interactions
-
--   Some, but not all, partitive expressions also involve
-    generic\_entity.
 
 # Reflections
 
@@ -59,6 +68,10 @@ with various NP anaphora (*Three bark.*, *That is Kim.*).
     be promoted via a type-shifting rule to a relational interpretation.
     I think we want to hold onto this observation, though, and just
     figure out where to put it.\]
+
+-   One and null head anaphora are to be distinguished from partitive
+    expressions (e.g. *Some of the books arrived.*), the latter being
+    characterized by part\_of predications.
 
 # Open Questions
 
@@ -81,10 +94,6 @@ with various NP anaphora (*Three bark.*, *That is Kim.*).
     what we can get from the quantifier EP. On the surface, this claim
     is a bit surprising to me, but I'm not sure what kind of evidence
     could be used to support or refute it.
-
--   Looking at the testsuite examples for partitives, I see
-    generic\_entity in one (*Who is the oldest of all?*), but not the
-    others. What is the pattern here?
 
 -   ‘subgraph rooted in a predication denoting an entity’ --- do we not
     have a more streamlined term for that yet? Also, I couldn't find
