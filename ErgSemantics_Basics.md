@@ -57,6 +57,17 @@ the ERG also introduces intrinstic variables in the semantics of, among
 others, adjectives, adverbs, and prepositions–eventualities in all three
 cases.
 
+# Predicate Types (And Naming Conventions)
+
+MRS predications are comprised of a relation symbol and a set of labeled
+arguments, e.g. something like
+
+      h:_see_v_1[ARG0 e, ARG1 x1, ARG2 x2]
+
+Here, \_see\_v\_1 names the two-place relation corresponding to the verb
+*see*, and the predicate name is by convention composed of three
+components, called *lemma*,
+
 # Parameterized Relations
 
 To avoid proliferation of predicates, some relations are parameterized,
@@ -67,68 +78,80 @@ case-sensitive strings. In the ERG at least, no relation takes more than
 one parameter.
 
 For example, proper names are represented as follows in the
-*fingerprint* language:
+
+fingerprint *language:*
 
       named(Abrams)[ARG0 x]
 
-In the so-called *simple* MRS serialization (which is *not* the
-fingerprint language), parameters are interspersed with regular
-arguments, using the pseudo-role label CARG:
+In the so-called
+
+simple *MRS serialization (which is* not *the fingerprint language),
+parameters are interspersed with regular arguments, using the
+pseudo-role label CARG:*
 
       named[ARG0 x, CARG "Abrams"]
 
 # Terminology of Convenience
 
 To refer to various types of MRS fragments, i.e. interconnected groups
-of predications, we will at times use the term *situation* to refer to
-the semantics associated with a verbal projection, i.e. various types of
-clauses. The complete MRS associated with a (declarative) sentence, for
-example, denotes a situation, as do the predications associated with a
-participial attributive modifier, say in *He was a <span
-class="u">loving husband</span>.* Semi-formally, a situation on this
-view includes (a) the ‘main’ predication (typically contributed by a
-verb); (b) the full semantics of all its arguments; and (c) the full
-semantics of all its intersective modifiers.
+of predications, we will at times use the term
 
-We will call an *operator* any predication that takes at least one
-scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
-*probably*, modal operators like *must*, and the relations introduced by
-verbs like *doubt*. The scopal arguments of operators are situations,
-and the operator together with its argument(s) denotes a new (complex)
-situation.
+situation *to refer to the semantics associated with a verbal
+projection, i.e. various types of clauses. The complete MRS associated
+with a (declarative) sentence, for example, denotes a situation, as do
+the predications associated with a participial attributive modifier, say
+in* He was a <span class="u">loving husband</span>. *Semi-formally, a
+situation on this view includes (a) the ‘main’ predication (typically
+contributed by a verb); (b) the full semantics of all its arguments; and
+(c) the full semantics of all its intersective modifiers.*
+
+We will call an
+
+operator *any predication that takes at least one scopal (i.e.
+label-valued) argument, e.g. negation, scopal adverbs like* probably*,
+modal operators like* must*, and the relations introduced by verbs like*
+doubt*. The scopal arguments of operators are situations, and the
+operator together with its argument(s) denotes a new (complex)
+situation.*
 
 The semantics corresponding to nominals prototypically involves an
 instance variable and a (generalized) quantifier, which jointly we take
-to denote a *set*, possibly of one of singleton cardinality (for
-quantifiers introduced by singular determiners, e.g. *a* or *this*) or
-even an empty set (for the *no* quantifier, as in for example *no dogs
-bark*).
+to denote a
+
+set*, possibly of one of singleton cardinality (for quantifiers
+introduced by singular determiners, e.g.* a *or* this*) or even an empty
+set (for the* no *quantifier, as in for example* no dogs bark*).*
 
 # Non-Scopal Arguments
 
 Beyond its intrinsic argument, a predication can take additional
 arguments, for example to encode the two ‘participants’ in the two-place
-‘eating’ relation corresponding to an utterance like *The girl ate an
-apple.* Here, the two nominal arguments will each introduce a quantified
-instance variable, call them x<sub>1</sub> and x<sub>2</sub>, which will
-be bound to the ARG1 and ARG2 roles in the predication introduced by
-*eat*. Non-label arguments (i.e. variables of types *x* or *e*, as well
-as of their underspecified supertype *i*) are called *non-scopal*, i.e.
-such variable bindings do not correspond to subordination (or a
-dominance relation) in the scope hierarchy.
+‘eating’ relation corresponding to an utterance like
+
+The girl ate an apple. *Here, the two nominal arguments will each
+introduce a quantified instance variable, call them x<sub>1</sub> and
+x<sub>2</sub>, which will be bound to the ARG1 and ARG2 roles in the
+predication introduced by* eat*. Non-label arguments (i.e. variables of
+types* x *or* e*, as well as of their underspecified supertype* i*) are
+called* non-scopal*, i.e. such variable bindings do not correspond to
+subordination (or a dominance relation) in the scope hierarchy.*
 
 # Scopal Arguments
 
-Arguments to predications that are of type *h* (i.e. a label)
+Arguments to predications that are of type
+
+h *(i.e. a label)*
 
 # Quantification
 
-The ERG assumes that all instance variables (of type *x*) are bound by a
-generalized quantifier, i.e. a predication whose ARG0 (or BV in some
-derived MRS views) is the instance variable, and whose restriction
-(RSTR) is the predication that has the variable as its intrinsic
-argument. To allow insertion of other quantifier in scope resolution,
-the restriction is linked to the predication ‘introducing’ the variable:
+The ERG assumes that all instance variables (of type
+
+x*) are bound by a generalized quantifier, i.e. a predication whose ARG0
+(or BV in some derived MRS views) is the instance variable, and whose
+restriction (RSTR) is the predication that has the variable as its
+intrinsic argument. To allow insertion of other quantifier in scope
+resolution, the restriction is linked to the predication ‘introducing’
+the variable:*
 
       h0:*[ ARG0 x ]
       [ ARG0 x, RSTR h1 ]
@@ -141,11 +164,7 @@ the scope hierarchy).
 
 # Logical Conjunction
 
-# Scopal Operators
-
 # Variable Properties
-
-# Different Types of Predicates
 
 # More Information
 
