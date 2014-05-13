@@ -39,4 +39,5 @@ From the very beginning, it will be important to account accurately for
 resource usage on ABEL: While jobs submitted through LAP will run as the
 laportal system user on ABEL, their resource consumption must be traced
 back to Galaxy users and LAP tools or workflows. For this purpose, LAP
-maintains its own accounting database, just like the LifePortal.
+will maintain its own accounting database, just like the LifePortal, and
+expects to make use of the same reporting system.
