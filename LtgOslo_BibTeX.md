@@ -34,6 +34,36 @@ concatenating all entries into a single file (for inclusion in a
 specific writing project), or using entries directly from the SVN
 database. Over time, we will have more to say an possible use cases.
 
+The most common patter of use so far appears to check out the LTG BibTeX
+database as a sub-directory called ltg with each writing project. Then,
+folks often use a Makefile as follows:
+
+    .PHONY: cat
+
+    submission.pdf: submission.tex cat
+            -/bin/rm submission.bbl
+            pdflatex submission
+            bibtex submission
+            pdflatex submission
+            pdflatex submission
+
+    cat:
+            cat ./ltg/bib/etc/general.bib ./ltg/bib/etc/conferences.bib \
+              ./ltg/bib/etc/journals.bib ./ltg/bib/etc/addresses.bib \
+              ./ltg/bib/?/*.bib > ltg.bib
+
+The above will concatenate the complete BibTeX database into a file
+ltg.bib, which can then be used in the actual paper (here, we are
+assuming that the master file is called submission.tex), e.g.
+
+      \usepackage{apacite}
+      ...
+      \bibliographystyle{apacite}
+      \bibliography{ltg,local}
+
+In the above, ltg.bib is (optionally) combined with an ad-hoc collection
+of BibTeX entries in a file called local.bib.
+
 # Naming Conventions for Citation Keys
 
 Please consult the files below ltg/bib/ (in the above SVN repository)
