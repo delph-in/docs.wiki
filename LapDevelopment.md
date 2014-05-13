@@ -42,7 +42,8 @@ log files).
 
 Following is an attempt at breaking down LAP into major component
 pieces. More in-depth discussion of individual pieces, should be
-delegated to sub-pages, for example the LapDevelopment/Tree page.
+delegated to sub-pages, for example the [LapDevelopment/Tree
+page](/LapDevelopment/Tree%20page).
 
 ## LAP Tree
 
