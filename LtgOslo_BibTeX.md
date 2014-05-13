@@ -56,6 +56,7 @@ The above will concatenate the complete BibTeX database into a file
 ltg.bib, which can then be used in the actual paper (here, we are
 assuming that the master file is called submission.tex), e.g.
 
+      \input{ltg/macros.tex}
       \usepackage{apacite}
       ...
       \bibliographystyle{apacite}
