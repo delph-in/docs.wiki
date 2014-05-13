@@ -140,7 +140,7 @@ components. Following are brief characteristics of some noteworthy ones:
 -   *Galaxy Tool Descriptions*: In addition to global Galaxy
     configuration, each tool needs to be registered with Galaxy through
     a tool description, an XML file that Galaxy expects to find in its
-    tools/ sub-directory; LAP tools descriptions are separated from the
+    tools/ sub-directory; LAP tool descriptions are separated from the
     Galaxy instance, residing in /home/laportal/tools/.
 
 -   *Galaxy Job Sumission*:
