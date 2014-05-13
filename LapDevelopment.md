@@ -26,14 +26,15 @@ organized on its local disks (typically below /home/laportal/), rather
 than in the cluster-wide shared LAP directory (/projects/lap/).
 
 Anonymous commits to SVN (or other activity that could not be traced to
-one individual) should be avoided at all costs. For example, laportal
-receives updates from SVN, but changes should only be checked in from
-real developer accounts.
+one individual) should be avoided. For example, the laportal user
+receives updates from SVN, but actual changes should only be checked in
+from real developer accounts (and then pulled by laportal).
 
 All relevant steps in ‘building’ tools for the LAP Tree, configuration
 of the Galaxy instance, changes to the external web server, or
-non-vanilla updates to the front-end system should be recorded (either
-on separate wiki pages, see below, or in installation log files).
+non-vanilla updates to the front-end system configuration should be
+recorded (either on separate wiki pages, see below, or in installation
+log files).
 
 # LAP Hardware
 
@@ -62,15 +63,15 @@ of absolute path names; instead, where necessary, tools can refer to
 relative locations below the root of the LAP Tree, which is recorded in
 an environment variable $LAPTREE.
 
-Our design goals is to eventually allow users to request arbitrary
+Our design goal is to eventually allow users to request arbitrary
 versions of tools (or arbitrary combinations of tool versions) from the
-LAP tree, i.e. we anticipate that tool configuration in Galaxy can
+LAP tree, i.e. we anticipate that tool configuration in Galaxy will
 comprise version information, and that a custom copy of the LAP Tree can
 be created on demand (and transparently ‘behind the scenes’) for
 individual Galaxy users (and, in principle, individual workflows).
 Initially, however, experimentation is exclusively focused on the *head*
 revision of the LAP Tree *trunk* (no pun intended), which resides in a
-directory shared with the ABEL cluster nodes, /project/lap/tree/trunk/.
+directory shared with the ABEL cluster nodes (/project/lap/tree/trunk/).
 
 ## LAP Store
 
@@ -86,11 +87,11 @@ annotation records is dubbed *LAP Store*.
 The MongoDB server is installed on the LAP front-end node (ps.hpc),
 using the standard RHEL6 version of MongoDB (2.4.6); the database is
 configured (in /etc/mongodb.conf) to allow incoming connections on the
-loopback and ABEL-internal networks; Authentication is required to read
-or write the database. The physical database storage is in
-/var/lib/mongodb/, which is a separate partition on the SSD Raid
+loopback and ABEL-internal network interfaces; authentication is
+required to read or write the database. The physical database storage is
+in /var/lib/mongodb/, which is a separate partition on the SSD Raid
 (currently configured with only 100 gbyte space, but there is remaining
-airspace in the underlying logical volume).
+air space in the underlying logical volume).
 
 The standard database for LAP Store is called lapstore (i.e. by default,
 all tools share one database), which is writable by user lapstore.
