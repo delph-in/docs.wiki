@@ -16,8 +16,8 @@ parameters are at times noted as a CARG pseudo-role.
 
 Finally, *handle constraints* are an element of the MRS mechanics of
 scope underspecification, expressing a binary relation between two
-handles. The ERG limits itself to only one type of handle constraints,
-called ‘qeq’ (or =q), representing handle equality modulo quantifier
+labels. The ERG limits itself to only one type of handle constraints,
+called ‘qeq’ (or =q), representing label equality modulo quantifier
 insertion.
 
 # Variable Types
@@ -25,7 +25,7 @@ insertion.
 There are three types of variables in MRS, *event(ualitie)s* (of type
 *e*), *instances* (of type *x*) and *labels* or *handles* (of type *h*).
 Of these, the latter serve a formalism-internal role, i.e. assuming a
-suitable variant of predicate logic as the object language, MRS handles
+suitable variant of predicate logic as the object language, MRS labels
 do not map onto logical variables. Eventualities and instances, on the
 other hand, prototypically correspond to the semantics of verbal and
 nominal expressions, respectively. In addition to these most specific
@@ -66,13 +66,14 @@ in an object-language logic). Parameters are represented as
 case-sensitive strings. In the ERG at least, no relation takes more than
 one parameter.
 
-For example, proper names are represented as follows in the fingerprint
-language:
+For example, proper names are represented as follows in the
+*fingerprint* language:
 
       named(Abrams)[ARG0 x]
 
-In the so-called *simple* MRS serialization, parameters are interspersed
-with regular arguments, using the pseudo-role label CARG:
+In the so-called *simple* MRS serialization (which is *not* the
+fingerprint language), parameters are interspersed with regular
+arguments, using the pseudo-role label CARG:
 
       named[ARG0 x, CARG "Abrams"]
 
@@ -96,9 +97,29 @@ verbs like *doubt*. The scopal arguments of operators are situations,
 and the operator together with its argument(s) denotes a new (complex)
 situation.
 
+The semantics corresponding to nominals prototypically involves an
+instance variable and a (generalized) quantifier, which jointly we take
+to denote a *set*, possibly of one of singleton cardinality (for
+quantifiers introduced by singular determiners, e.g. *a* or *this*) or
+even an empty set (for the *no* quantifier, as in for example *no dogs
+bark*).
+
 # Non-Scopal Arguments
 
+Beyond its intrinsic argument, a predication can take additional
+arguments, for example to encode the two ‘participants’ in the two-place
+‘eating’ relation corresponding to an utterance like *The girl ate an
+apple.* Here, the two nominal arguments will each introduce a quantified
+instance variable, call them x<sub>1</sub> and x<sub>2</sub>, which will
+be bound to the ARG1 and ARG2 roles in the predication introduced by
+*eat*. Non-label arguments (i.e. variables of types *x* or *e*, as well
+as of their underspecified supertype *i*) are called *non-scopal*, i.e.
+such variable bindings do not correspond to subordination (or a
+dominance relation) in the scope hierarchy.
+
 # Scopal Arguments
+
+Arguments to predications that are of type *h* (i.e. a label)
 
 # Quantification
 
