@@ -87,9 +87,13 @@ The MongoDB server is installed on the LAP front-end node (ps.hpc),
 using the standard RHEL6 version of MongoDB (2.4.6); the database is
 configured (in /etc/mongodb.conf) to allow incoming connections on the
 loopback and ABEL-internal networks; Authentication is required to read
-or write the database. The standard database for LAP Store is called
-lapstore (i.e. by default, all tools share one database), which is
-writable by user lapstore.
+or write the database. The physical database storage is in
+/var/lib/mongodb/, which is a separate partition on the SSD Raid
+(currently configured with only 100 gbyte space, but there is remaining
+airspace in the underlying logical volume).
+
+The standard database for LAP Store is called lapstore (i.e. by default,
+all tools share one database), which is writable by user lapstore.
 
 ## LAP Library
 
