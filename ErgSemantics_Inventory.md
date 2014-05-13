@@ -5,9 +5,10 @@ the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
 
 Some fundamental aspects of the MRS approach to meaning representation
 and its use in the ERG are independent of invididual semantic phenomena.
-The ErgSemantics/Basics page aims to define general terminology and
-introduce the relevant building blocks of ERG semantics, i.e. our
-version of things one might find in any logical representation language.
+The (2, oe) [ErgSemantics/Basics](ErgSemantics_Basics) page aims to
+define general terminology and introduce the relevant building blocks of
+ERG semantics, i.e. our version of things one might find in any logical
+representation language.
 
 # High-Level Phenomena
 
