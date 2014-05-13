@@ -98,8 +98,7 @@ with various NP anaphora (*Three bark.*, *That is Kim.*).
 
 # Grammar Version
 
--   Note the grammar version (trunk + svn revision) consulted as this
-    was written or updated.
+1212
 
 # References
 
