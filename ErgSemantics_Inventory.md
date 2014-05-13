@@ -3,27 +3,11 @@ the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
 
 # Basic Components of Semantic Analyses
 
-Should introduce all relevant pieces (and fundamental relations among
-them). \[Things you might find in any logical representation language;
-our version of them.\]
-
--   Types of Semantic Variables
-
--   Intrinsic Arguments
-
--   Parameterized Relations (e.g. CARG on proper nouns or numbers)
-
--   Non-Scopal Arguments
-
--   Scopal Arguments
-
--   Quantification
-
--   Logical Conjunction (e.g. Intersective Modifiers)
-
--   Scopal Operators
-
--   gpred v. realpred (convention or technical element?)
+Some fundamental aspects of the MRS approach to meaning representation
+and its use in the ERG are independent of invididual semantic phenomena.
+The ErgSemantics/Basics page aims to define general terminology and
+introduce the relevant building blocks of ERG semantics, i.e. our
+version of things one might find in any logical representation language.
 
 # High-Level Phenomena
 
