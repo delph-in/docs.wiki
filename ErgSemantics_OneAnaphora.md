@@ -101,7 +101,7 @@ with various NP anaphora (*Three bark.*, *That is Kim.*).
 -   Note the grammar version (trunk + svn revision) consulted as this
     was written or updated.
 
-= References =
+# References
 
 -   Baker, C. L. (1978). Introduction to generative-transformational
     syntax. Englewood Cliffs, NJ: Prentice-Hall.
