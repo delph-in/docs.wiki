@@ -21,7 +21,7 @@ pragmatically plausible expression of (in their terms) type &lt;e,t&gt;.
 In MRS terms, this means that the antecedent should be a subgraph rooted
 in a predication denoting an entity. Where Payne et al (2013) focus
 specifically on expressions involving the form *one* (e.g. *The dog
-chased that one.*) Nerbonne et al (1989) group these together with
+chased that one.*), Nerbonne et al (1989) group these together with
 ‘null-head anaphora’ (e.g. *Browne's barked*) under the term ‘N-bar
 anaphora’. The ERG's semantic analysis further identifies expressions
 such as *Three* in *Three bark* and *Those* as in *Those disappeared* as
@@ -49,25 +49,15 @@ instances of generic\_entity.
 
 # MRS Fingerprints
 
+This phenomenon is characterized by the appearance of generic\_entity in
+the MRS. This EP is meant to serve as a cue to further processing
+components that there is anaphora resolution to be carried out.
+
     generic_entity(ARG0 x1)
 
 # Interactions
 
 # Reflections
-
--   Payne et al (2013, 804) point out that phrases like *Mary's former
-    mansion* present an interesting puzzle for semantic compositionality
-    in that there are two interpretations of *former*: the phrase can
-    either refer to something of Mary's that used to be a mansion or
-    (more commonly) to a mansion that used to be Mary's. In the latter
-    interpretation, *former* has to be predicated of the relation
-    holding between *Mary* and *mansion*, which in the ERG isn't
-    introduced by *Mary*. \[FIXME: This note doesn't belong here; it's
-    relevant to Payne et al's analysis because they are trying to
-    establish that no nouns are inherently relational, and any noun can
-    be promoted via a type-shifting rule to a relational interpretation.
-    I think we want to hold onto this observation, though, and just
-    figure out where to put it.\]
 
 -   One and null head anaphora are to be distinguished from partitive
     expressions (e.g. *Some of the books arrived.*), the latter being
@@ -75,16 +65,39 @@ instances of generic\_entity.
 
 # Open Questions
 
--   *The dog chased that one.*/*The dog chased those ones.* both have a
-    card in them corresponding to *one*. The card for *ones* at least
-    has CARG 2+, but I wonder what information this is adding that the
-    NUM attribute isn't already capturing. In other words, why not have
-    *one* introduce generic\_entity only?
+-   In the current grammar, *one* introduces card analogously to other
+    numeral adjectives. In examples like the following, this seems
+    well-motivated:
 
--   Payne et al (2013) distinguish between one\_d and one\_ct, where the
-    former is a ‘determinative’ that stands in for an NP and the latter
-    is a count noun. Might it make sense to have one\_d introduce
-    card\_rel (and generic\_entity), but one\_ct only generic\_entity?
+    -   *Sandy saw three dogs, but Kim only saw one.*
+
+However, in other uses, it seems more surprising to see the card
+predication:
+
+-   *The dog chased the red one.*
+
+-   *The dog chased the red ones.*
+
+-   *I have the one I found yesterday.*
+
+Furthermore, the information provided by this predication (CARG 1 in the
+case of *one* and CARG 2+ in the case of *ones*) is redundant to the
+number information (sg v. pl) provided by the variable property NUM. It
+seems probable that there is actually a cline in usage here, where some
+examples clearly pattern with the other numeral adjectives, some clearly
+don't, and others are more muddled. One approach would be to ambiguate,
+creating two lexical entries for *one*, both of which would be able to
+participate in the analyses of the items above. (Presumably *ones* would
+be unambiguously non-card-introducing.) However, in the absence of any
+syntactic cues that could rule out one or the other of these *ones* in a
+given context, according to the design principle of minimizing
+unresolvable ambiguity, we opt to choose only one analysis to stand in
+for both. Given (a) the availability of the information that would be
+introduced by card (through CARG) in the NUM attribute and (b) the
+observation that an external source of MRSs for generation should not
+need to know to provide card in these cases, a likely future direction
+for the grammar is to drop card from *one* (except where it participates
+in larger number names, like *one thousand one hundred and twenty one*).
 
 -   The example *That's enough* has two generic\_entity EPs in it, one
     corresponding to *that* and one to *enough*. If generic\_entity is
