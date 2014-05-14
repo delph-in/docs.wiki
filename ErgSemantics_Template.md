@@ -31,7 +31,7 @@
 -   Note the grammar version (trunk + svn revision) consulted as this
     was written or updated.
 
-= References =
+# References
 
 # More Information
 
