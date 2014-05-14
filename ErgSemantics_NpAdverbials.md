@@ -30,11 +30,14 @@ today\_n or here\_n which directly take events as the value of their
 ARG1. The decomposition is motivated on the basis of the parallelism to
 examples with prepositions contributing EPs analogous to loc\_nonsp:
 
--   *The dog barked on Tuesday.*/*The dog barked every Tuesday.*
+-   *The dog barked <span class="u">on Tuesday</span>.*/*The dog barked
+    <span class="u">every Tuesday</span>.*
 
--   *The dog barks in the morning.*/*The dog barks every morning.*
+-   *The dog barks <span class="u">in the morning</span>.*/*The dog
+    barks <span class="u">every morning</span>.*
 
--   *The dog barked in the yard.*/*The dog barked there.*
+-   *The dog barked <span class="u">in the yard</span>.*/*The dog barked
+    <span class="u">there</span>.*
 
 Furthermore, while a lexical, non-decomposed analysis could in principle
 be given to forms such as *today*, this analysis does not scale to
@@ -43,7 +46,7 @@ examples:
 
 -   *We arrived <span class="u">the week after the storm</span>.*
 
--   *The day the dog barked arrived.*
+-   *<span class="u">The day</span> the dog barked arrived.*
 
 Examples like the following show that the modified element can also be
 an entity (not just an event):
@@ -69,6 +72,37 @@ an entity (not just an event):
 
 -   loc\_nonsp also appears in the decomposed meanings assigned to
     expressions such as *earlier* and *overseas*.
+
+-   Some temporal nouns can only appear in this construction when they
+    have a modifier or a deictic determiner:
+    -   *Our meeting this week was interesting.*
+
+    -   *\*Our meeting the/a week was interesting.*
+
+    -   *Our meeting the week after that was interesting.*
+
+-   However, the word *every* can seemingly turn any noun into one with
+    this property; this likely involves a special lexical entry for
+    *every*:
+
+    -   *\*Kim phoned Sandy the last freeway exit before the state
+        line.*
+
+    -   *Kim phoned Sandy every freeway exit.*
+
+-   The interpretation of *every*-marked temporal locatives modifying
+    entities involves something subtle about the interaction of the
+    quantifiers. However, this is not specific to implicit locatives but
+    is also found with explicitly marked locatives:
+
+    -   *The earthquake the day after the eruption was barely noticed.*
+
+    -   *The earthquakes every ten minutes got old quickly.*
+
+    -   *The earthquake on the day after the eruption was barely
+        noticed.*
+
+    -   *The earthquakes on every third Tuesday got old quickly.*
 
 # Open Questions
 
