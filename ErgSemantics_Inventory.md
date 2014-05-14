@@ -132,7 +132,8 @@ with identical (or very similar) synopses.
 
 Besides phenomena that can be identified by looking for ‘interesting’
 constructions or lexical rules, the following is an emerging list of
-additional high-level semantic phenomena
+additional high-level semantic phenomena. \[NB: Pages in this section
+are highly incomplete and may at this point contain only notes.\]
 
 -   [Relative Clauses](ErgSemantics_RelativeClauses)
 
@@ -140,6 +141,8 @@ additional high-level semantic phenomena
     the report on my desk’)
 
 -   Semantically Vacuous Lexemes (i.e. In-Semantics)
+
+-   [Relational nouns](ErgSemantics_RelationalNouns)
 
 # Quasi-Semantic Phenomena
 
