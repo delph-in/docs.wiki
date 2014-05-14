@@ -47,8 +47,8 @@ with identical (or very similar) synopses.
 -   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
     SFORCE)
 
--   \(2\) [Implicit Locatives](ErgSemantics_NpAdverbials): (‘today’,
-    ‘every time he arrives’): ‘loc\_nonsp’
+-   \(2\) [Implicit Locatives](ErgSemantics_ImplicitLocatives):
+    (‘today’, ‘every time he arrives’): ‘loc\_nonsp’
 
 -   (2, danf) [Implicit
     Quantification](ErgSemantics_ImplicitQuantification):
