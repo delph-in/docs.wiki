@@ -47,6 +47,9 @@ with identical (or very similar) synopses.
 -   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
     SFORCE)
 
+-   \(2\) [Implicit Locatives](ErgSemantics_NpAdverbials): (‘today’,
+    ‘every time he arrives’): ‘loc\_nonsp’
+
 -   (2, danf) [Implicit
     Quantification](ErgSemantics_ImplicitQuantification):
     'udef\_q', ‘proper\_q’, ‘pronoun\_q', 'number\_q'
@@ -64,13 +67,10 @@ with identical (or very similar) synopses.
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
 
--   (emily) [NP Adverbials](ErgSemantics_NpAdverbials): (‘today’, ‘three
-    days’ ‘every time he arrives’): ‘loc\_nonsp’
-
 -   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
 
--   (emily) [One Anaphora](ErgSemantics_OneAnaphora): ‘generic\_entity’
-    (check H&P)
+-   \(2\) [One and Null Head Anaphora](ErgSemantics_OneAnaphora):
+    ‘generic\_entity’
 
 -   Parentheticals: ‘parenthetical’
 
