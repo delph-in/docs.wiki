@@ -25,7 +25,7 @@
 
 # Grammar Version
 
-= References =
+# References
 
 -   Payne, J. & Pullum, G. K. & Scholz, B. C. & Berlage, E.(2013).
     Anaphoric one and its implications. Language 89(4), 794-829.
