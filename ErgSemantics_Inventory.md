@@ -69,7 +69,7 @@ with identical (or very similar) synopses.
 
 -   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
 
--   \(2\) [One and Null Head Anaphora](ErgSemantics_OneAnaphora):
+-   \(2\) [Implicit Nominals](ErgSemantics_ImplicitNominals):
     ‘generic\_entity’
 
 -   Parentheticals: ‘parenthetical’
