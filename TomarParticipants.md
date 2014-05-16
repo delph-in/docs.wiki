@@ -163,6 +163,6 @@ Summit, in Tomar, Portugal.
 
 -   [OlgaZamaraeva](OlgaZamaraeva)
 
--   [YiZhang](YiZhang)
+-   [YiZhang](YiZhang) (unfortunately i can't make it)
 
 -   [LuisMorgadoCosta](LuisMorgadoCosta) (July 14-July 18, sim ao porto)
