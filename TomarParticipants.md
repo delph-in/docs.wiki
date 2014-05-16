@@ -15,7 +15,8 @@ Summit, in Tomar, Portugal.
 
 -   [EmilyBender](EmilyBender) (July 14-July 18, with bells on)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (July 14-July 18, with my hair in a braid
+    and yes, yes, yes to port)
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -52,7 +53,7 @@ Summit, in Tomar, Portugal.
 
 -   [SanaeFujita](/SanaeFujita)
 
--   [MichaelGoodman](MichaelGoodman) (looking likely; July 14--18)
+-   [MichaelGoodman](MichaelGoodman) (July 14--18)
 
 -   [VaryaGracheva](VaryaGracheva)
 
@@ -163,3 +164,5 @@ Summit, in Tomar, Portugal.
 -   [OlgaZamaraeva](OlgaZamaraeva)
 
 -   [YiZhang](YiZhang)
+
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (July 14-July 18, sim ao porto)
