@@ -133,7 +133,7 @@ situation.
 
 The semantics corresponding to nominals prototypically involves an
 instance variable and a (generalized) quantifier, which jointly we take
-to denote a *set*, possibly of one of singleton cardinality (for
+to denote a *set*, possibly one of singleton cardinality (for
 quantifiers introduced by singular determiners, e.g. *a* or *this*) or
 even an empty set (for the *no* quantifier, as in for example *no dogs
 bark*).
