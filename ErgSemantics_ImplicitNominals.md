@@ -18,17 +18,17 @@ fact Payne et al (2013) convincingly argue that the constraints on the
 possible antecedent of *one* in this use are semantic rather than
 syntactic. In particular, they show that the antecedent can be any
 pragmatically plausible expression of (in their terms) type &lt;e,t&gt;.
-In MRS terms, this means that the antecedent should be a subgraph rooted
-in a predication denoting an entity. Where Payne et al (2013) focus
-specifically on expressions involving the form *one* (e.g. *The dog
-chased that one.*), Nerbonne et al (1989) group these together with
-‘null-head anaphora’ (e.g. *Browne's barked*) under the term ‘N-bar
-anaphora’. The ERG's semantic analysis further identifies expressions
-such as *Three* in *Three bark* and *Those* as in *Those disappeared* as
-members of this class. While at first glance the demonstratives in
-particular might seem like lexical NPs, examples like *Those from the
-park disappeared* motivate an analysis where the NP is built
-syntactically.
+In MRS terms, this means that the antecedent should be a connected
+fragment ‘headed’ by a predication introducing an instance and denoting
+a set. Where Payne et al (2013) focus specifically on expressions
+involving the form *one* (e.g. *The dog chased that one.*), Nerbonne et
+al (1989) group these together with ‘null-head anaphora’ (e.g. *Browne's
+barked*) under the term ‘N-bar anaphora’. The ERG's semantic analysis
+further identifies expressions such as *Three* in *Three bark* and
+*Those* as in *Those disappeared* as members of this class. While at
+first glance the demonstratives in particular might seem like lexical
+NPs, examples like *Those from the park disappeared* motivate an
+analysis where the NP is built syntactically.
 
 # Motivating Examples
 
