@@ -57,7 +57,8 @@ with identical (or very similar) synopses.
 -   (3, emily) [Instrumental
     Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
 
--   (danf) Measure Phrases: ‘measure\_rel’
+-   (danf) [Measure Phrases](ErgSemantics_MeasurePhrases):
+    ‘measure\_rel’
 
 -   (2, danf) [Nominalization](ErgSemantics_Nominalization):
     ‘nominalization’, including verbal and nominal gerunds as well as
