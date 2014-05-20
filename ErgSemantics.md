@@ -137,11 +137,4 @@ common nouns and quantifiers.
 
 -   [The Emerging Inventory of Phenomena](ErgSemantics_Inventory)
 
--   [Some Rough Notes](ErgSemantics_Notes)
-
--   [Documentation Template](ErgSemantics_Template)
-
--   [High-Level Notes on (Missing)
-    Terminology](ErgSemantics_Terminology)
-
 # References
