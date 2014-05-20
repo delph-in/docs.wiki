@@ -108,14 +108,6 @@ in larger number names, like *one thousand one hundred and twenty one*).
     is a bit surprising to me, but I'm not sure what kind of evidence
     could be used to support or refute it.
 
--   ‘subgraph rooted in a predication denoting an entity’ --- do we not
-    have a more streamlined term for that yet? Also, I couldn't find
-    ‘entity’ anywhere on the [Basics](ErgSemantics_Basics) page. Is it
-    meant to be there?
-
--   ‘subgraph rooted in a predication denoting an entity’ --- do we
-    expect these to always correspond to &lt;e,t&gt;?
-
 # Expert External Commentary
 
 # Grammar Version
