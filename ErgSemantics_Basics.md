@@ -11,8 +11,7 @@ the roles draw from a small, fixed inventory of role lables
 (ARG<sub>0</sub>, ..., ARG<sub>n</sub> for ‘regular’ arguments; RSTR and
 BODY on generalized quantifiers; and a few others in more specialized
 constructions). Role values (i.e. arguments) are variables. Predicates
-can be optionally parameterized by a constant argument, and these
-parameters are at times noted as a CARG pseudo-role.
+can be optionally parameterized by one or more constant arguments.
 
 Finally, *handle constraints* are an element of the MRS mechanics of
 scope underspecification, expressing a binary relation between two
@@ -39,7 +38,7 @@ Non-label variables can be ‘refined’ with what we call *variable
 properties*, e.g. TENSE or SF (sentence force) on eventualities, and
 NUM(ber) or PERS(on) on instances. Variable properties range over a
 fixed inventory of possible values, organized in a multiple-inheritance
-hierarchy to allow underspecification.
+hierarchy to allow underspecification (see below).
 
 # Intrinsic Arguments
 
@@ -68,21 +67,21 @@ Here, \_see\_v\_1 names the two-place relation corresponding to the verb
 *see*, and the predicate name is by convention composed of three
 components, called *lemma*, *pos*, and *sense*, where the *pos* field
 (despite its morpho-syntactic name) serves to make top-level semantic
-sense distinction that mostly alig with a coarse inventory of word
+sense distinctions that mostly align with a coarse inventory of word
 classes, e.g. ‘v’(erbal), ‘n’(ominal), ‘p’(repositional), or
 ‘q’(uantificational).
 
 This decomposition of predicate names, however, only applies to
 so-called *surface* predicates, i.e. ones that are part of the semantics
 of a lexical entry whose orthography includes the (possibly inflected)
-*lemma* value. All other predicates, e.g. those associated with the
-semantics of grammatical constructions or more specialized lexical
-entries (like the comparative use of *more*) we call *abstract*
-predicates. Related terminology, with subtle variation in definitions,
-that has been used in the context of MRS and DELPH-IN grammars
-throughout the years include *real* and *grammar*, as well as
-*object-level* and *meta-level* predicate, for *surface* and *abstract*
-predicates.
+*lemma* value; this is the default for the vast majority of lexical
+entries. All other predicates, e.g. those associated with the semantics
+of grammatical constructions or more specialized lexical entries (like
+the comparative use of *more*) we call *abstract* predicates. Related
+terminology, with subtle variation in definitions, that has been used in
+the context of MRS and DELPH-IN grammars throughout the years include
+*real* and *grammar*, as well as *object-level* and *meta-level*
+predicate, for *surface* and *abstract* predicates.
 
 Surface predicates, by convention, are marked by a leading underscore
 (‘\_’; U+005F); as the *sense* field is optional, this means that
