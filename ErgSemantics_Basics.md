@@ -66,7 +66,31 @@ arguments, e.g. something like
 
 Here, \_see\_v\_1 names the two-place relation corresponding to the verb
 *see*, and the predicate name is by convention composed of three
-components, called *lemma*,
+components, called *lemma*, *pos*, and *sense*, where the *pos* field
+(despite its morpho-syntactic name) serves to make top-level semantic
+sense distinction that mostly alig with a coarse inventory of word
+classes, e.g. ‘v’(erbal), ‘n’(ominal), ‘p’(repositional), or
+‘q’(uantificational).
+
+This decomposition of predicate names, however, only applies to
+so-called *surface* predicates, i.e. ones that are part of the semantics
+of a lexical entry whose orthography includes the (possibly inflected)
+*lemma* value. All other predicates, e.g. those associated with the
+semantics of grammatical constructions or more specialized lexical
+entries (like the comparative use of *more*) we call *abstract*
+predicates. Related terminology, with subtle variation in definitions,
+that has been used in the context of MRS and DELPH-IN grammars
+throughout the years include *real* and *grammar*, as well as
+*object-level* and *meta-level* predicate, for *surface* and *abstract*
+predicates.
+
+Surface predicates, by convention, are marked by a leading underscore
+(‘\_’; U+005F); as the *sense* field is optional, this means that
+surface predicates will contain between two and three underscores,
+including the initial one; abstract predicates, on the other hand, can
+include any number of underscores, but must start in a character other
+than the underscore. Predicate names are *not* case-sensitive and by
+convention typically rendered in all lowercase letters.
 
 # Parameterized Relations
 
