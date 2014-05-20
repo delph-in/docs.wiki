@@ -13,7 +13,8 @@ risk.
 
 We organize this documentation in terms of what we consider *semantic
 phenomena*; the emerging inventory of phenomena is available as the
-[ErgSemantics/Inventory](ErgSemantics_Inventory).
+[ErgSemantics/Inventory](ErgSemantics_Inventory), ordered
+lexicographically.
 
 # Fundamentals
 
