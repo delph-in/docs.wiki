@@ -11,6 +11,10 @@ This page and its descendants, for the time being at least, represent
 *work in progress*. Thus, read on with a grain of salt and at your own
 risk.
 
+We organize this documentation in terms of what we consider *semantic
+phenomena*; the emerging inventory of phenomena is available as the
+[ErgSemantics/Inventory](ErgSemantics_Inventory).
+
 # Fundamentals
 
 Part of our goals in documenting the ERG semantics is to make explicit
