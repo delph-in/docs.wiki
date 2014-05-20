@@ -2,8 +2,10 @@
 
 In an informal, grass-roots development (with partial support from the
 [WeSearch](WeSearch) project) this is an attempt at working towards an
-‘encyclopedia’ of semantic analyses developed in the ERG, i.e. what one
-might call documentation of the downstream interface.
+‘encyclopedia’ of semantic analyses developed in the [English Resource
+Grammar](http://www.delph-in.net/erg) (ERG), i.e. what one might call
+documentation of the downstream interface to the ERG parser, or input
+interface to its generator.
 
 This page and its descendants, for the time being at least, very much
 represent work in progress. Read on at your own risk.
