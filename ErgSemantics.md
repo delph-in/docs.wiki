@@ -7,8 +7,9 @@ Grammar](http://www.delph-in.net/erg) (ERG), i.e. what one might call
 documentation of the downstream interface to the ERG parser, or input
 interface to its generator.
 
-This page and its descendants, for the time being at least, very much
-represent work in progress. Read on at your own risk.
+This page and its descendants, for the time being at least, represent
+*work in progress*. Thus, read on with a grain of salt and at your own
+risk.
 
 # Fundamentals
 
