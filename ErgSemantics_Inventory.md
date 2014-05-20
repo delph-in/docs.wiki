@@ -50,6 +50,9 @@ with identical (or very similar) synopses.
 -   \(2\) [Implicit Locatives](ErgSemantics_ImplicitLocatives):
     (‘today’, ‘every time he arrives’): ‘loc\_nonsp’
 
+-   \(2\) [Implicit Nominals](ErgSemantics_ImplicitNominals):
+    ‘generic\_entity’
+
 -   (2, danf) [Implicit
     Quantification](ErgSemantics_ImplicitQuantification):
     'udef\_q', ‘proper\_q’, ‘pronoun\_q', 'number\_q'
@@ -69,9 +72,6 @@ with identical (or very similar) synopses.
     participial modifiers, maybe some absolutives, and probably others)
 
 -   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
-
--   \(2\) [Implicit Nominals](ErgSemantics_ImplicitNominals):
-    ‘generic\_entity’
 
 -   Parentheticals: ‘parenthetical’
 
