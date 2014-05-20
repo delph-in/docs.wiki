@@ -427,3 +427,17 @@ METADATA file created, try running create-catalogue-entry.sh:
 The first line is the link to put at the top of this wiki page, and the
 rest is to be copied below. The links and anchors will be configured for
 you (just check that the anchor name isn't already used).
+
+## Troubleshooting
+
+If you see
+
+     ls: cannot access /usr/bin/tempfile: No such file or directory
+
+Then change this line in create-catalogue-entry.sh:
+
+     grammar_metrics=$(tempfile -d ./)
+
+to this:
+
+     grammar_metrics=$(mktemp -p ./)
