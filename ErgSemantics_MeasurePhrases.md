@@ -10,8 +10,8 @@ introduces a phenomenon-specific semantic relation, when a measure
 phrase is used as a degree specifier of an adjective, as in the test
 suite example. The measure phrase supplies the extent or degree to which
 the property supplied by the adjective holds, and thus a two-place
-'measure' relation is introduced to express this link between the
-instance from the measure phrase and the ARG0 value from the adjective.
+measure relation is introduced to express this link between the instance
+from the measure phrase and the ARG0 value from the adjective.
 
 # Motivating Examples
 
@@ -29,20 +29,20 @@ instance from the measure phrase and the ARG0 value from the adjective.
 
 # Interactions
 
--   Most but not all measure phrases also include a 'card' relation that
-    modifies the measure noun, sharing its handle with that of the
+-   Most but not all measure phrases also include a card predication
+    that modifies the measure noun, sharing its handle with that of the
     noun's relation, and taking that relation's ARG0 as its ARG1.
 
 # Reflections
 
 -   Measure phrases that are not used as degree specifiers of adjectives
     simply make their lexically expected semantic contributions, and if
-    they appear directly as modifiers of nouns, as in 'the ten meter
-    pool', they are analyzed as a kind of nominal compound. This avoids
+    they appear directly as modifiers of nouns, as in *the ten meter
+    pool*, they are analyzed as a kind of nominal compound. This avoids
     the difficulty of having to hallucinate an unexpressed adjective
     relation such as for length or width or depth, but leaves us with an
-    asymmetry in the semantics of 'ten meter pool' and 'ten meter long
-    pool'.
+    asymmetry in the semantics of *ten meter pool* and *ten meter long
+    pool*.
 
 # Open Questions
 
