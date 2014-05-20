@@ -81,7 +81,7 @@ the comparative use of *more*) we call *abstract* predicates. Related
 terminology, with subtle variation in definitions, that has been used in
 the context of MRS and DELPH-IN grammars throughout the years include
 *real* and *grammar*, as well as *object-level* and *meta-level*
-predicate, for *surface* and *abstract* predicates.
+predicate, for *surface* and *abstract* predicates, respectively.
 
 Surface predicates, by convention, are marked by a leading underscore
 (‘\_’; U+005F); as the *sense* field is optional, this means that
