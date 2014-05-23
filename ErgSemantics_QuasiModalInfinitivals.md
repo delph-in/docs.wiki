@@ -55,6 +55,11 @@ clause.
 
 ERG 1212
 
+# References
+
+Huddleston, R., & Pullum, G. K. (eds) (2002). The Cambridge Grammar of
+the English Language. Cambridge: Cambridge University Press.
+
 # More Information
 
 -   [ErgSemantics](ErgSemantics) main page
