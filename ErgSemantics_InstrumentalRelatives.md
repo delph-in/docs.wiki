@@ -47,7 +47,7 @@ complement of the copula. Quasi-modal infinitival examples:
 -   The fingerprints as written assert that the instrumental
     relationship is always with respect to the highest clause in the
     relative. I think this is true; is it?
-    -   *Money to convince Kim to buy the dog arrive.*
+    -   *Money to convince Kim to buy the dog arrived.*
 
 -   The label-sharing between head noun and verb is characteristic of
     relative clauses in general. Does it belong as part of these
