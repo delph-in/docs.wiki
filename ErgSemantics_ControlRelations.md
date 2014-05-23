@@ -22,9 +22,6 @@ distinguished from other configurations in which the same individual
 appears as the argument of multiple predicates by the relationship
 between the predicates themselves.
 
-TODO: Citations (Chomsky 1965, Rosenbaum 1967, Sag and Pollard 1991,
-Huddleston and Pullum 2002:Ch 14, Ross?)
-
 # Motivating Examples
 
 Shared argument is subject/ARG1 of matrix clause:
@@ -119,9 +116,6 @@ or not, if verbal a *to*-infinitive, a base form VP, an *-ing* form VP,
 or a passive, and may likewise fill different argument positions.
 Finally, both adjectives and verbs instantiate control relations.
 
--   TODO: Fill in examples here.
--   TODO: Any control prepositions?
-
 # Open Questions
 
 -   Are there any three-place adjectives where the clausal argument is
@@ -134,6 +128,12 @@ Finally, both adjectives and verbs instantiate control relations.
 # Grammar Version
 
 -   1212
+
+# References
+
+-   Sag, I. A., Wasow, T., and Bender, E. M. (2003). Syntactic theory: A
+    formal introduction (Second edition). Stanford: Center for the Study
+    of Language and Information.
 
 # More Information
 
