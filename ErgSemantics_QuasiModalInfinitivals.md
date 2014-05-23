@@ -48,8 +48,8 @@ clause.
 
 # Open Questions
 
-Is eventuality the right pred to use here, or should this be assimilated
-to something more clearly modal?
+-   Is eventuality the right pred to use here, or should this be
+    assimilated to something more clearly modal?
 
 # Grammar Version
 
