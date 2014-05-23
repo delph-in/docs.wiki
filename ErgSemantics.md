@@ -26,17 +26,7 @@ revisions of earlier attempts); in other cases, there may be known minor
 deficiencies; and for yet another group of semantic phenomena, current
 analyses may be mere placeholders (‘tying things together’ somehow,
 without a deep commitment to the specifics of the analysis) or plain
-broken, i.e. formally not well-formed or otherwise ludicrous. For the
-time being, we will apply a four-level distinction:
-
--   \[0\] broken (formally illformed MRS, if there were any, e.g.
-    failure to scope)
--   \[1\] placeholder or stand-in (e.g. degree specifiers on
-    quantifiers, apposition)
--   \[2\] not thoroughly vetted but quite possibly just fine (maybe with
-    minor revisions)
--   \[3\] something to be proud of (carefully picked among alternatives;
-    tried and tested)
+broken, i.e. formally not well-formed or otherwise ludicrous.
 
 # Discovery Procedure
 
