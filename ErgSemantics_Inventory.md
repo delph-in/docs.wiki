@@ -5,9 +5,9 @@ the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
 
 Some fundamental aspects of the MRS approach to meaning representation
 and its use in the ERG are independent of invididual semantic phenomena.
-The (2, oe) [ErgSemantics/Basics](ErgSemantics_Basics) page aims to
-define general terminology and introduce the relevant building blocks of
-ERG semantics, i.e. our version of things one might find in any logical
+The [ErgSemantics/Basics](ErgSemantics_Basics) page aims to define
+general terminology and introduce the relevant building blocks of ERG
+semantics, i.e. our version of things one might find in any logical
 representation language.
 
 # High-Level Phenomena
@@ -26,7 +26,7 @@ linguistic examples, we distilled the following list of semantic
 phenomena, of which many correspond to one ‘cluster’ of grammar entities
 with identical (or very similar) synopses.
 
--   (?) [Apposition](ErgSemantics_Apposition): ‘appos’,
+-   [Apposition](ErgSemantics_Apposition): ‘appos’,
 
 -   [Compounding](ErgSemantics_Compounding): ‘compound’,
     ‘compound\_name’, including titles and N-ed (J-N\_CRD-T\_C cuts
@@ -34,39 +34,34 @@ with identical (or very similar) synopses.
 
 -   [Conditionals](ErgSemantics_Conditionals): ‘if\_x\_then’
 
--   (2, dan) [Coordination](ErgSemantics_Coordination): ‘conj’
+-   [Coordination](ErgSemantics_Coordination): ‘conj’
 
--   \(2\) [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
+-   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
     ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
 
--   (2, oe) [Foreign Expressions](ErgSemantics_ForeignExpressions):
-    ‘fw\_seq’
+-   [Foreign Expressions](ErgSemantics_ForeignExpressions): ‘fw\_seq’
 
--   (2, danf) [Fragments](ErgSemantics_Fragments): ‘unknown’
+-   [Fragments](ErgSemantics_Fragments): ‘unknown’
 
--   (2, oe) [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus
-    SFORCE)
+-   [Imperatives](ErgSemantics_Imperatives): ‘pron’ (plus SFORCE)
 
--   \(2\) [Implicit Locatives](ErgSemantics_ImplicitLocatives):
-    (‘today’, ‘every time he arrives’): ‘loc\_nonsp’
+-   [Implicit Locatives](ErgSemantics_ImplicitLocatives): (‘today’,
+    ‘every time he arrives’): ‘loc\_nonsp’
 
--   \(2\) [Implicit Nominals](ErgSemantics_ImplicitNominals):
+-   [Implicit Nominals](ErgSemantics_ImplicitNominals):
     ‘generic\_entity’
 
--   (2, danf) [Implicit
-    Quantification](ErgSemantics_ImplicitQuantification):
+-   [Implicit Quantification](ErgSemantics_ImplicitQuantification):
     'udef\_q', ‘proper\_q’, ‘pronoun\_q', 'number\_q'
 
--   (3, emily) [Instrumental
+-   [Instrumental
     Relatives](ErgSemantics_InstrumentalRelatives): ‘with\_p\_rel’
 
--   (danf) [Measure Phrases](ErgSemantics_MeasurePhrases):
-    ‘measure\_rel’
+-   [Measure Phrases](ErgSemantics_MeasurePhrases): ‘measure\_rel’
 
--   (2, danf) [Nominalization](ErgSemantics_Nominalization):
-    ‘nominalization’, including verbal and nominal gerunds as well as
-    some non-gerunds and WH nominalization (need to look at relation to
-    free relatives)
+-   [Nominalization](ErgSemantics_Nominalization): ‘nominalization’,
+    including verbal and nominal gerunds as well as some non-gerunds and
+    WH nominalization (need to look at relation to free relatives)
 
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
@@ -77,8 +72,8 @@ with identical (or very similar) synopses.
 
 -   Partitives: ‘part\_of’ (maybe related to One Anaphora)
 
--   (3, emily) [Quasi-Modal
-    Infinitivals](ErgSemantics_QuasiModalInfinitivals): ‘eventuality’
+-   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
+    ‘eventuality’
 
 -   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
     e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
@@ -101,7 +96,7 @@ with identical (or very similar) synopses.
 
 -   Compositional Number Names:
 
--   (3, emily) [Control Relations](ErgSemantics_ControlRelations)
+-   [Control Relations](ErgSemantics_ControlRelations)
 
 -   Degree Specification (of Quantifiers, e.g. ‘nearly all’, ‘almost but
     not quite every’): \[moved from high level concepts, because it
