@@ -30,9 +30,9 @@ broken, i.e. formally not well-formed or otherwise ludicrous.
 
 # Discovery Procedure
 
-We developed a discovery procedure which starts from **grammar
-entities** (phrase structure rules, lexical rules, and lexical types) in
-the current version of the ERG to enable a data-driven exploration of
+We developed a discovery procedure which starts from *grammar entities*
+(phrase structure rules, lexical rules, and lexical types) in the
+current version of the ERG to enable a data-driven exploration of
 semantic phenomena which have received treatments in the ERG to date.
 The discovery procedure starts by identifying grammar entities which are
 likely to contribute to the composition of semantic representations that
@@ -49,14 +49,14 @@ of the following properties:
 We plan to also look for (classes of) lexical entries with CARGs and
 grammar predicates (suggesting lexical decomposition), but this has yet
 to happen. Each extracted grammar entity is associated with a
-**signature**, for now just the (multi-)set of PRED values in the EPs in
+*signature*, for now just the (multi-)set of PRED values in the EPs in
 its RELS list.
 
-We then took the grammar entities and created rough **clusters** based
-on shared signatures, clustering only within broad grammar entity class
+We then took the grammar entities and created rough *clusters* based on
+shared signatures, clustering only within broad grammar entity class
 (phrase structure rules, lexical rules, or lexical types). While it
 might be more informative to extend the sets of EPs to a more proper
-semantic **signature**, this was not done in the first pass.
+semantic signature, this was not done in the first pass.
 
 Once the grammar entities and clusters were extracted, we indexed the
 existing collection of Redwoods treebanks (including
@@ -66,10 +66,10 @@ examples include the three shortest available across the Redwoods
 corpora, plus all examples from the MRS test suite. Working from the
 phrase structure and lexical rule clusters and their associated
 examples, we produced an initial set of proposed phenomena to document
-(on the [inventory](ErgSemantics_Inventory) page). Among the phenomena,
-we found a few types of information in the MRS which we believe to be
-MRS-based encodings of quasi-semantic or para-semantic phenomena. These
-are listed separately.
+(listed on the [inventory](ErgSemantics_Inventory) page). Among the
+phenomena, we found a few types of information in the MRS which we
+believe to be MRS-based encodings of quasi-semantic or para-semantic
+phenomena. These are listed separately.
 
 This procedure seems to have been effective for the rules, but less so
 for the lexical types. We looked some at the clusters and examples for
@@ -82,15 +82,15 @@ analyses which should be documented. These, too, are noted on the
 
 One aspect of the documentation produced in this work is a [test
 suite](http://svn.emmtee.net/trunk/uio/wesearch/esd.txt) illustrating
-each identified phenomenon with a short, simple sentence, attempting to
-balance restricted vocabulary size with the clarity of the intended
-reading of each example. This test suite can be viewed as an extension
-of the [MRS Test Suite](MatrixMrsTestSuite).
+each identified phenomenon with one or more short, simple sentences,
+attempting to balance restricted vocabulary size with the clarity of the
+intended reading of each example. This test suite can be viewed as an
+extension of the [MRS Test Suite](MatrixMrsTestSuite).
 
 # Semantic Fingerprints
 
 In capturing semantic phenomena (and hopefully also in future work on
-automated regression testing) we often invoke a notion of *semantic
+automated regression testing) we invoke a notion of *semantic
 fingerprints*, i.e. characteristics of the MRS configuration that
 identify the phenomenon. We utilize a compact template language for MRS
 fingerprints (similar in form to the MRS LaTeX style) that makes the
@@ -116,12 +116,6 @@ the compound construction follows from the analyses of separate
 phenomena (though ones that are typically co-present with this type of
 compounding), i.e. general ERG assumptions about the representations of
 common nouns and quantifiers.
-
-# Open Questions
-
--   Articulate the principle behind how many exemplars to include per
-    phenomenon
--   Range of labels (comments) in testsuite
 
 # How to Cite this Work
 
