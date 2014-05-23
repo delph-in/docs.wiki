@@ -126,5 +126,3 @@ common nouns and quantifiers.
 -   [Terminology and Basic Building Blocks](ErgSemantics_Basics)
 
 -   [The Emerging Inventory of Phenomena](ErgSemantics_Inventory)
-
-# References
