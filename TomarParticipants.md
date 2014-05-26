@@ -95,7 +95,7 @@ Summit, in Tomar, Portugal.
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMott](DavidMott)
+-   [DavidMott](DavidMott) (July 14--18)
 
 -   [MathieuMorey](/MathieuMorey)
 
