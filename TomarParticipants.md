@@ -24,7 +24,7 @@ Summit, in Tomar, Portugal.
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (I'm afraid I can't make it)
 
 -   [SérgioCastro](/S%C3%A9rgioCastro)
 
