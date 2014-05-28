@@ -42,7 +42,7 @@ Summit, in Tomar, Portugal.
 
 -   [LivEllingsen](/LivEllingsen)
 
--   [GuyEmerson](GuyEmerson)
+-   [GuyEmerson](GuyEmerson) (July 14-18, intrigued about port SIG)
 
 -   [DanFlickinger](DanFlickinger) (July 14-18, with flexibility for
     port)
