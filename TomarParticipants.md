@@ -103,7 +103,7 @@ Summit, in Tomar, Portugal.
 
 -   [StephanOepen](StephanOepen) (wouldn't miss it)
 
--   [PetyaOsenova](PetyaOsenova)
+-   [PetyaOsenova](PetyaOsenova) (July 14--18)
 
 -   [LiljaOvrelid](/LiljaOvrelid)
 
