@@ -166,3 +166,5 @@ Summit, in Tomar, Portugal.
 -   [YiZhang](YiZhang) (unfortunately i can't make it)
 
 -   [LuisMorgadoCosta](LuisMorgadoCosta) (July 14-July 18, sim ao porto)
+
+-   [DavidInman](/DavidInman)
