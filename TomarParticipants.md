@@ -161,7 +161,9 @@ Summit, in Tomar, Portugal.
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva)
+-   [OlgaZamaraeva](OlgaZamaraeva) (July 14-18, though I will be tasting
+    various things in various locations before and after; I do like
+    port).
 
 -   [YiZhang](YiZhang) (unfortunately i can't make it)
 
