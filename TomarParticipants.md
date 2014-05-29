@@ -67,7 +67,7 @@ Summit, in Tomar, Portugal.
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
--   [AngelinaIvanova](AngelinaIvanova)
+-   [AngelinaIvanova](AngelinaIvanova) (July 14 -- 18)
 
 -   [WalterKasper](/WalterKasper)
 
