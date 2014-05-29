@@ -114,6 +114,8 @@ page.
 
 -   [MathieuMorey](/MathieuMorey)
 
+-   [LuisMorgadoCosta](LuisMorgadoCosta)
+
 -   [DavidMott](DavidMott)
 
 -   [EricNichols](/EricNichols)
@@ -189,5 +191,3 @@ page.
 -   [YiZhang](YiZhang)
 
 -   [TestUser](/TestUser)
-
--   [LuisMorgadoCosta](LuisMorgadoCosta)
