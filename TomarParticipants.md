@@ -141,7 +141,7 @@ Summit, in Tomar, Portugal.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   T.J. Trimble (14-16 July)
+-   TJTrimble (14-16 July)
 
 -   [HansUszkoreit](HansUszkoreit)
 
