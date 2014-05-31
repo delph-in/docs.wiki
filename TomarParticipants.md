@@ -83,7 +83,7 @@ Summit, in Tomar, Portugal.
 
 -   [AlexLascarides](AlexLascarides)
 
--   [NedLetcher](NedLetcher) (cannot make it, regretfully; the port
+-   [NedLetcher](NedLetcher) (cannot make it regretfully; the port
     comments are not making me feel better about this)
 
 -   [ElisabethLien](/ElisabethLien)
