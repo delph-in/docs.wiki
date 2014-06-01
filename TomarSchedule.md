@@ -5,7 +5,9 @@
 
 # Site Updates
 
--   [PetyaOsenova](PetyaOsenova): Sofia
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [BertholdCrysmann](BertholdCrysmann)
 
 # Discussions
 
