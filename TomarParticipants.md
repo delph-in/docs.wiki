@@ -35,7 +35,7 @@ Summit, in Tomar, Portugal.
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   [BertholdCrysmann](BertholdCrysmann) (probably all week)
 
 -   [RebeccaDridan](RebeccaDridan) (July 14 - July 18, although a port
     extension sounds good...)
@@ -142,7 +142,7 @@ Summit, in Tomar, Portugal.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [TJTrimble](TJTrimble) (14-16 July)
+-   TJTrimble (14-16 July)
 
 -   [HansUszkoreit](HansUszkoreit)
 
