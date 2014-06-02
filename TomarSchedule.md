@@ -22,6 +22,8 @@
 -   [DavidInman](/DavidInman): Creating a Small DELPH-IN Grammar for
     Nanti
 
+-   [JoaoSilva](JoaoSilva): \[dissertation\]
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -33,6 +35,8 @@
 
 -   [EmilyBender](EmilyBender): UW (including MRS in Applications
     seminar recap)
+
+-   Lisbon
 
 # Discussions
 
