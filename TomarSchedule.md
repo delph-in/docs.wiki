@@ -1,5 +1,9 @@
 # Presentations
 
+-   [MilenKouylekov](/MilenKouylekov) and Stephan Oepen: RDF Triple
+    Stores and a Custom SPARQL Front-End for Searching Semantic Graphs
+    (Including Demonstration)
+
 -   [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
     NL Sentences
 
