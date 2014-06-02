@@ -22,7 +22,8 @@
 -   [DavidInman](/DavidInman): Creating a Small DELPH-IN Grammar for
     Nanti
 
--   [JoaoSilva](JoaoSilva): \[dissertation\]
+-   [JoaoSilva](JoaoSilva): Intrinsic and extrinsic evaluation of a deep
+    lexical type supertagger (tentative title; dissertation)
 
 # Site Updates
 
