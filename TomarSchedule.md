@@ -28,6 +28,14 @@
 -   TJTrimble, [WoodleyPackard](/WoodleyPackard), (with Emily?):
     Applications of MRS (UW course recap)
 
+-   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
+    grammars (what is used, what has been changed) (blitz, teaser for
+    SIG)
+
+-   [AntskeFokkens](AntskeFokkens): CLIMBING ON: short presentation
+    about future plans for CLIMB, discussion on making CLIMB (and
+    related tools) easier to use.
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -55,6 +63,10 @@
 -   [EmilyBender](EmilyBender) (+UW): MRS Well-formedness
     ([RmrsWellformedness](RmrsWellformedness))
 
+-   [GlennSlayden](GlennSlayden): MRS isomorphism: (bag-)equality,
+    subsumption, and/or similarity \[EMB: merge with MRS
+    Well-Formedness?\] \[Proposed as SIG, might be of general interest\]
+
 -   [OlgaZamaraeva](OlgaZamaraeva): Approaches to handling space/time
     challenges that occur with DELPH-IN software; possibility of running
     on EC2
@@ -62,7 +74,7 @@
 -   [GuyEmerson](GuyEmerson) (consumer): Recruitment and training of new
     grammarians. \[EMB: This could be a best practices discussion, but I
     think we were also thinking of a discussion about how to get more
-    people involved.\]
+    people involved. Guy is interested in both.\]
 
 -   TJTrimble (consumer): Developing small grammars into medium-sized
     ones. \[EMB: And medium-sized to broad-coverage; it would be nice to
@@ -81,3 +93,10 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
     NL Sentences
 
 -   TJTrimble (consumer): CLIMB
+
+-   [GlennSlayden](GlennSlayden): agree
+
+# SIG
+
+-   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
+    grammars (what is used, what has been changed).
