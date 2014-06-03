@@ -112,7 +112,7 @@ Summit, in Tomar, Portugal.
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (July 14--18, I hope!)
 
 -   [ZinaPozen](ZinaPozen)
 
