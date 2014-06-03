@@ -36,6 +36,9 @@
     about future plans for CLIMB, discussion on making CLIMB (and
     related tools) easier to use.
 
+-   [DanFlickinger](DanFlickinger): Logic to MRS mapping in the context
+    of [HyperProof](/HyperProof)
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -49,6 +52,8 @@
     seminar recap)
 
 -   Lisbon
+
+-   [DanFlickinger](DanFlickinger): CSLI, [RedBird](/RedBird)
 
 # Discussions
 
@@ -100,3 +105,5 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 -   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed).
+
+-   [DanFlickinger](DanFlickinger): Robust parsing with the ERG
