@@ -132,7 +132,7 @@ Summit, in Tomar, Portugal.
 
 -   [IlianaSimova](/IlianaSimova)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (July 14-July 18)
 
 -   [SanghounSong](SanghounSong) (July 14-July 18)
 
