@@ -26,7 +26,9 @@
     lexical type supertagger (tentative title; dissertation)
 
 -   TJTrimble, [WoodleyPackard](/WoodleyPackard), (with Emily?):
-    Applications of MRS (UW course recap)
+    Applications of MRS (UW course recap: 575 + 573)
+
+-   TJTrimble: Adjectives in the Grammar Matrix (brief)
 
 -   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed) (blitz, teaser for
