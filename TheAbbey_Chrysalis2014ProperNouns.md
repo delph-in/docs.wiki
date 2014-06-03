@@ -273,8 +273,9 @@ slippery slope!
 oe: No, I think that's a lost cause.
 
 Francis: I can see the slippery slopes… it doesn't slow me down at all.
-\[straps on roller blades\] I'm prepared to accept that we do that, but
-I'd like it to be acknowledged. I believe you can do things that proper
-nouns that you can interpret that you can't do to ones that you can't.
-We're losing something if we're not modelling it, but we're always
-losing something.
+\[straps on roller blades\]
+
+I'm prepared to accept that we do that, but I'd like it to be
+acknowledged. I believe you can do things to proper nouns that you can
+interpret that you can't do to ones that you can't. We're losing
+something if we're not modelling it, but we're always losing something.
