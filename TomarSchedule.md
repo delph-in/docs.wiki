@@ -25,6 +25,9 @@
 -   [JoaoSilva](JoaoSilva): Intrinsic and extrinsic evaluation of a deep
     lexical type supertagger (tentative title; dissertation)
 
+-   TJTrimble, [WoodleyPackard](/WoodleyPackard), (with Emily?):
+    Applications of MRS (UW course recap)
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -61,6 +64,10 @@
     think we were also thinking of a discussion about how to get more
     people involved.\]
 
+-   TJTrimble (consumer): Developing small grammars into medium-sized
+    ones. \[EMB: And medium-sized to broad-coverage; it would be nice to
+    collect some of the conventional wisdom here.\]
+
 -   [EmilyBender](EmilyBender): ‘Semantic parsing’ and how to talk to
     the rest of the world about what we do
 
@@ -72,3 +79,5 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 -   [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
     NL Sentences
+
+-   TJTrimble (consumer): CLIMB
