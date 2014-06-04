@@ -41,6 +41,9 @@
 -   [DanFlickinger](DanFlickinger): Logic to MRS mapping in the context
     of [HyperProof](/HyperProof)
 
+-   [MichaelGoodman](MichaelGoodman): Bilingual alignment of MRS
+    subgraphs (tentative)
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -99,9 +102,14 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 -   [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
     NL Sentences
 
--   TJTrimble (consumer): CLIMB
-
 -   [GlennSlayden](GlennSlayden): agree
+
+# Tutorials
+
+-   [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
+    format conversion, and batch processing
+
+-   TJTrimble (consumer): CLIMB
 
 # SIG
 
