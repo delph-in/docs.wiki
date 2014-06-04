@@ -166,7 +166,8 @@ Summit, in Tomar, Portugal.
 
 -   [JaehyungYang](/JaehyungYang)
 
--   [JustinChunleiYang](JustinChunleiYang)
+-   [JustinChunleiYang](JustinChunleiYang) (I cannot make it because of
+    teaching obligations :confused:
 
 -   [OlgaZamaraeva](OlgaZamaraeva) (July 14-18, though I will be tasting
     various things in various locations before and after; I do like
