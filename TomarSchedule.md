@@ -65,7 +65,9 @@
 -   [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
     Packing
 
--   [PetyaOsenova](PetyaOsenova) (consumer): Valency
+-   [PetyaOsenova](PetyaOsenova) (with input from
+    [LarsHellan](/LarsHellan) and
+    [MontserratMarimon](/MontserratMarimon)): Valency
 
 -   [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
     Related Languages
