@@ -44,6 +44,12 @@
 -   [MichaelGoodman](MichaelGoodman): Bilingual alignment of MRS
     subgraphs (tentative)
 
+-   [FrancisBond](FrancisBond): NTU Multi-lingual Corpus and
+    cross-lingual fun
+
+-   [LuisMorgadoCosta](LuisMorgadoCosta): Open Multilingual
+    [WordNet](/WordNet) (blitz?)
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -59,6 +65,8 @@
 -   Lisbon
 
 -   [DanFlickinger](DanFlickinger): CSLI, [RedBird](/RedBird)
+
+-   [FrancisBond](FrancisBond): NTU
 
 # Discussions
 
@@ -95,6 +103,13 @@
 -   [EmilyBender](EmilyBender): ‘Semantic parsing’ and how to talk to
     the rest of the world about what we do
 
+-   [FrancisBond](FrancisBond): Lexical semantics
+
+-   [FrancisBond](FrancisBond): Quantum MRS
+
+-   [FrancisBond](FrancisBond): corpus lookup tools and approaches,
+    integration with LTDB
+
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
 # Demonstrations
@@ -112,6 +127,8 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
     format conversion, and batch processing
 
 -   TJTrimble (consumer): CLIMB
+
+-   [FrancisBond](FrancisBond): setting up MT
 
 # SIG
 
