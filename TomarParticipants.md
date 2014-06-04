@@ -100,7 +100,8 @@ Summit, in Tomar, Portugal.
 
 -   [DavidMott](DavidMott) (July 14--18)
 
--   [MathieuMorey](/MathieuMorey)
+-   [MathieuMorey](/MathieuMorey) (cannot make it; will eat pasteis de
+    nata on my own)
 
 -   [EricNichols](/EricNichols)
 
