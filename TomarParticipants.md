@@ -59,7 +59,8 @@ Summit, in Tomar, Portugal.
 
 -   [PetterHaugereid](PetterHaugereid)
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (Cannot make it this year, unfortunately,
+    the dates were already committed.)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
