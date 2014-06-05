@@ -105,7 +105,8 @@
 
 -   [FrancisBond](FrancisBond): Lexical semantics
 
--   [FrancisBond](FrancisBond): Quantum MRS
+-   [FrancisBond](FrancisBond): Quantum MRS -- put after Chrysalis
+    update
 
 -   [FrancisBond](FrancisBond): corpus lookup tools and approaches,
     integration with LTDB
