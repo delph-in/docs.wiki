@@ -68,6 +68,9 @@
 
 -   [FrancisBond](FrancisBond): NTU
 
+-   [AnnCopestake](AnnCopestake): Cambridge (SMT using DMRS, initial
+    steps, proxy for Matic, 10 min)
+
 # Discussions
 
 -   [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
@@ -139,3 +142,6 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 -   [DanFlickinger](DanFlickinger): Robust parsing with the ERG
 
 -   mini-SIG (closed): ESD
+
+-   [AnnCopestake](AnnCopestake): Sharing resources for MT using
+    DELPH-IN technology
