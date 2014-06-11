@@ -131,6 +131,9 @@
 -   [SanghounSong](SanghounSong): Standardizing annotations over "The
     Adventure of the Speckled Band" \[sig?\]
 
+-   [StephanOepen](StephanOepen): HPSG Formalism Harmonization:
+    Implications, Relations, Macros?
+
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
 # Demonstrations
