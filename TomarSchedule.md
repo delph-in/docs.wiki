@@ -53,6 +53,9 @@
 -   [LilingTan](LilingTan): Shallow NLP tools (lemmatizer, tokenizer,
     chunker) with ACE and ERG
 
+-   [SanghounSong](SanghounSong): Verbal Polysemy and Multiword
+    Expressions
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -122,6 +125,9 @@
 
 -   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
     (wishlist)
+
+-   [SanghounSong](SanghounSong): Standardizing annotations over "The
+    Adventure of the Speckled Band" \[sig?\]
 
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
