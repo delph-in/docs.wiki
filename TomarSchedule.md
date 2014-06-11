@@ -77,6 +77,8 @@
 -   [AnnCopestake](AnnCopestake): Cambridge (SMT using DMRS, initial
     steps, proxy for Matic, 10 min)
 
+-   [TimBaldwin](TimBaldwin): Melbourne
+
 # Discussions
 
 -   [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
