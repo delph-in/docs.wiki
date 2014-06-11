@@ -50,6 +50,9 @@
 -   [LuisMorgadoCosta](LuisMorgadoCosta): Open Multilingual
     [WordNet](/WordNet) (blitz?)
 
+-   [LilingTan](LilingTan): Shallow NLP tools (lemmatizer, tokenizer,
+    chunker) with ACE and ERG
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -113,6 +116,12 @@
 
 -   [FrancisBond](FrancisBond): corpus lookup tools and approaches,
     integration with LTDB
+
+-   [LilingTan](LilingTan): Shallow tools, Deep Grammar -- overlap with
+    work by Francis and Michael
+
+-   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
+    (wishlist)
 
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
