@@ -56,6 +56,10 @@
 -   [SanghounSong](SanghounSong): Verbal Polysemy and Multiword
     Expressions
 
+-   [StephanOepen](StephanOepen): [DeepBank](DeepBank) and the ERG in
+    the [SemEval](/SemEval) 2014 Task on Broad-Coverage Semantic
+    Dependency Parsing
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -78,6 +82,8 @@
     steps, proxy for Matic, 10 min)
 
 -   [TimBaldwin](TimBaldwin): Melbourne
+
+-   [StephanOepen](StephanOepen)
 
 # Discussions
 
