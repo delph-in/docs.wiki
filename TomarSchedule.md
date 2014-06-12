@@ -104,9 +104,9 @@
     subsumption, and/or similarity \[EMB: merge with MRS
     Well-Formedness?\] \[Proposed as SIG, might be of general interest\]
 
--   [OlgaZamaraeva](OlgaZamaraeva): Approaches to handling space/time
-    challenges that occur with DELPH-IN software; possibility of running
-    on EC2
+-   [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
+    space/time challenges that occur with DELPH-IN software; possibility
+    of running on EC2
 
 -   [GuyEmerson](GuyEmerson) (consumer): Recruitment and training of new
     grammarians. \[EMB: This could be a best practices discussion, but I
