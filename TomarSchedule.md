@@ -60,6 +60,9 @@
     the [SemEval](/SemEval) 2014 Task on Broad-Coverage Semantic
     Dependency Parsing
 
+-   [GlennSlayden](GlennSlayden): Status and Goals for the Thai Grammar
+    (10min) -- lead in to toy grammar scale up discussion
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -113,9 +116,10 @@
     think we were also thinking of a discussion about how to get more
     people involved. Guy is interested in both.\]
 
--   TJTrimble (consumer): Developing small grammars into medium-sized
-    ones. \[EMB: And medium-sized to broad-coverage; it would be nice to
-    collect some of the conventional wisdom here.\]
+-   [GlennSlayden](GlennSlayden) (moderator) TJTrimble (consumer):
+    Developing small grammars into medium-sized ones. \[EMB: And
+    medium-sized to broad-coverage; it would be nice to collect some of
+    the conventional wisdom here.\]
 
 -   [EmilyBender](EmilyBender): ‘Semantic parsing’ and how to talk to
     the rest of the world about what we do
