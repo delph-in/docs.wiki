@@ -56,8 +56,8 @@
 -   [SanghounSong](SanghounSong): Verbal Polysemy and Multiword
     Expressions
 
--   [StephanOepen](StephanOepen): [DeepBank](DeepBank) and the ERG in
-    the [SemEval](/SemEval) 2014 Task on Broad-Coverage Semantic
+-   [StephanOepen](StephanOepen): SDP: [DeepBank](DeepBank) and the ERG
+    in the [SemEval](/SemEval) 2014 Task on Broad-Coverage Semantic
     Dependency Parsing
 
 -   [GlennSlayden](GlennSlayden): Status and Goals for the Thai Grammar
@@ -175,3 +175,6 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 -   [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
+
+-   [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
+    Dependencies (Towards [SemEval](/SemEval) 2015)
