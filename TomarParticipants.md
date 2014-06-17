@@ -106,7 +106,8 @@ Summit, in Tomar, Portugal.
 
 -   [EricNichols](/EricNichols)
 
--   [StephanOepen](StephanOepen) (wouldn't miss it)
+-   [StephanOepen](StephanOepen) (July 13, evening, to 18, late
+    afternoon)
 
 -   [PetyaOsenova](PetyaOsenova) (July 14--18)
 
