@@ -34,32 +34,33 @@
     grammars (what is used, what has been changed) (blitz, teaser for
     SIG)
 
--   [DanFlickinger](DanFlickinger): Logic to MRS mapping in the context
-    of [HyperProof](/HyperProof)
+-   20+10 [DanFlickinger](DanFlickinger): Logic to MRS mapping in the
+    context of [HyperProof](/HyperProof)
 
--   [MichaelGoodman](MichaelGoodman): Bilingual alignment of MRS
-    subgraphs (tentative)
+-   15/20+10 [MichaelGoodman](MichaelGoodman): Bilingual alignment of
+    MRS subgraphs (tentative)
 
--   [FrancisBond](FrancisBond): NTU Multi-lingual Corpus and
+-   15+10 [FrancisBond](FrancisBond): NTU Multi-lingual Corpus and
     cross-lingual fun
 
--   [LuisMorgadoCosta](LuisMorgadoCosta): Open Multilingual
+-   5+5 [LuisMorgadoCosta](LuisMorgadoCosta): Open Multilingual
     [WordNet](/WordNet) (blitz?)
 
--   [LilingTan](LilingTan): Shallow NLP tools (lemmatizer, tokenizer,
-    chunker) with ACE and ERG
+-   10+10 [LilingTan](LilingTan): Shallow NLP tools (lemmatizer,
+    tokenizer, chunker) with ACE and ERG
 
--   [SanghounSong](SanghounSong): Verbal Polysemy and Multiword
+-   10+10 [SanghounSong](SanghounSong): Verbal Polysemy and Multiword
     Expressions
 
--   [StephanOepen](StephanOepen): SDP: [DeepBank](DeepBank) and the ERG
-    in the [SemEval](/SemEval) 2014 Task on Broad-Coverage Semantic
-    Dependency Parsing
+-   20+10 [StephanOepen](StephanOepen): SDP: [DeepBank](DeepBank) and
+    the ERG in the [SemEval](/SemEval) 2014 Task on Broad-Coverage
+    Semantic Dependency Parsing; input on 2015 design
 
--   [GlennSlayden](GlennSlayden): Status and Goals for the Thai Grammar
-    (10min) -- lead in to toy grammar scale up discussion
+-   10+10 [GlennSlayden](GlennSlayden): Status and Goals for the Thai
+    Grammar (10min) -- lead in to toy grammar scale up discussion
 
--   [RebeccaDridan](RebeccaDridan): \[oe to decipher that message\]
+-   15+10 [RebeccaDridan](RebeccaDridan): \[oe to decipher that
+    message\]
 
 # Site Updates
 
