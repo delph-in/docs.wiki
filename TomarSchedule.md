@@ -1,42 +1,38 @@
 # Presentations
 
--   [MilenKouylekov](/MilenKouylekov) and [StephanOepen](StephanOepen):
-    RDF Triple Stores and a Custom SPARQL Front-End for Searching
-    Meaning Representations (including demonstration)
+-   15+10 [MilenKouylekov](/MilenKouylekov) and
+    [StephanOepen](StephanOepen): RDF Triple Stores and a Custom SPARQL
+    Front-End for Searching Meaning Representations (including
+    demonstration)
 
--   [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
-    NL Sentences (maybe including demonstration)
+-   20+10 [DavidMott](DavidMott): Extraction and Use of Domain Semantics
+    from NL Sentences (maybe including demonstration)
 
--   [WoodleyPackard](/WoodleyPackard): Simple Negation Scope Resolution
-    through Deep Parsing (maybe blitz; back up presenters available)
+-   5/10+5 [WoodleyPackard](/WoodleyPackard): Simple Negation Scope
+    Resolution through Deep Parsing (maybe blitz; back up presenters
+    available)
 
--   [WoodleyPackard](/WoodleyPackard): Interpreting Robot commands Using
-    MRS (maybe blitz; possibly including demonstration)
+-   5+5 [WoodleyPackard](/WoodleyPackard): Interpreting Robot commands
+    Using MRS (maybe blitz; possibly including demonstration)
 
--   [WoodleyPackard](/WoodleyPackard): Update on Full-Forest Treebank
-    and ‘Top-500 Loss Rate’ (maybe blitz)
+-   10+10 [WoodleyPackard](/WoodleyPackard): Update on Full-Forest
+    Treebank and ‘Top-500 Loss Rate’ (maybe blitz) -- check with Woodley
+    about all three?
 
--   [OlgaZamaraeva](OlgaZamaraeva): Focus Case in Yukaghir (HPSG paper
-    preview; Matrix-based grammar) 10min
+-   10+10 [OlgaZamaraeva](OlgaZamaraeva): Focus Case in Yukaghir (HPSG
+    paper preview; Matrix-based grammar) 10min
 
--   [DavidInman](/DavidInman): Creating a Small DELPH-IN Grammar for
-    Nanti
+-   10+10 [DavidInman](/DavidInman): Creating a Small DELPH-IN Grammar
+    for Nanti
 
--   [JoaoSilva](JoaoSilva): Intrinsic and extrinsic evaluation of a deep
-    lexical type supertagger (tentative title; dissertation)
+-   10+10 TJTrimble: Adjectives in the Grammar Matrix (brief)
 
--   TJTrimble, [WoodleyPackard](/WoodleyPackard), (with Emily?):
-    Applications of MRS (UW course recap: 575 + 573)
+-   20+10 [JoaoSilva](JoaoSilva): Intrinsic and extrinsic evaluation of
+    a deep lexical type supertagger (tentative title; dissertation)
 
--   TJTrimble: Adjectives in the Grammar Matrix (brief)
-
--   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
+-   5+5 [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed) (blitz, teaser for
     SIG)
-
--   [AntskeFokkens](AntskeFokkens): CLIMBING ON: short presentation
-    about future plans for CLIMB, discussion on making CLIMB (and
-    related tools) easier to use.
 
 -   [DanFlickinger](DanFlickinger): Logic to MRS mapping in the context
     of [HyperProof](/HyperProof)
@@ -149,6 +145,10 @@
 -   [RebeccaDridan](RebeccaDridan): Parse ranking, reliability/stability
     of eval metrics
 
+-   [AntskeFokkens](AntskeFokkens): CLIMBING ON: short presentation
+    about future plans for CLIMB, discussion on making CLIMB (and
+    related tools) easier to use.
+
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
 # Demonstrations
@@ -193,6 +193,7 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 -   Business meeting
 -   Standing committee meeting
 -   ?DELPH-IN tutorial
+-   SIG teaser session -- Wednesday
 
 # Schedule skeleton (tentative)
 
