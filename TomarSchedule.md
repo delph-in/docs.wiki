@@ -184,6 +184,8 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 -   [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
     Dependencies (Towards [SemEval](/SemEval) 2015)
 
+-   Treebanker conference (LPP)
+
 # Schedule skeleton (tentative)
 
 Total available plenary time (current schedule): 17.5 hours If we move
