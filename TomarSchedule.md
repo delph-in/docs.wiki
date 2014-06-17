@@ -186,6 +186,12 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 -   Treebanker conference (LPP)
 
+# Other
+
+-   Business meeting
+-   Standing committee meeting
+-   ?DELPH-IN tutorial
+
 # Schedule skeleton (tentative)
 
 Total available plenary time (current schedule): 17.5 hours If we move
