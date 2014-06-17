@@ -89,15 +89,15 @@
 
 # Discussions
 
--   [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
-    Packing
+-   SIG [WoodleyPackard](/WoodleyPackard): Parsing under
+    Non-Sumbsumptive Packing
 
 -   [PetyaOsenova](PetyaOsenova) (with input from
     [LarsHellan](/LarsHellan) and
     [MontserratMarimon](/MontserratMarimon)): Valency
 
--   [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
-    Related Languages
+-   SIG? [DavidInman](/DavidInman): Reusing or Modifying Grammars for
+    Closely Related Languages
 
 -   [EmilyBender](EmilyBender) (+UW): MRS Well-formedness
     ([RmrsWellformedness](RmrsWellformedness))
@@ -106,30 +106,40 @@
     subsumption, and/or similarity \[EMB: merge with MRS
     Well-Formedness?\] \[Proposed as SIG, might be of general interest\]
 
--   [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
-    space/time challenges that occur with DELPH-IN software; possibility
-    of running on EC2
+-   SIG (if interest) [OlgaZamaraeva](OlgaZamaraeva) (consumer?):
+    Approaches to handling space/time challenges that occur with
+    DELPH-IN software; possibility of running on EC2
 
--   [GuyEmerson](GuyEmerson) (consumer): Recruitment and training of new
-    grammarians. \[EMB: This could be a best practices discussion, but I
-    think we were also thinking of a discussion about how to get more
-    people involved. Guy is interested in both.\]
+-   Recruitment and training -- moderator?
+    -   [GuyEmerson](GuyEmerson) (consumer): Recruitment and training of
+        new grammarians. \[EMB: This could be a best practices
+        discussion, but I think we were also thinking of a discussion
+        about how to get more people involved. Guy is interested in
+        both.\]
+
+-   Outreach
+    -   [EmilyBender](EmilyBender): ‘Semantic parsing’ and how to talk
+        to the rest of the world about what we do
+
+    -   [StephanOepen](StephanOepen): HPSG Formalism Harmonization:
+        Implications, Relations, Macros?
 
 -   [GlennSlayden](GlennSlayden) (moderator) TJTrimble (consumer):
     Developing small grammars into medium-sized ones. \[EMB: And
     medium-sized to broad-coverage; it would be nice to collect some of
-    the conventional wisdom here.\]
+    the conventional wisdom here.\] Scaling up grammars.
 
--   [EmilyBender](EmilyBender): ‘Semantic parsing’ and how to talk to
-    the rest of the world about what we do
+    -   [FrancisBond](FrancisBond): corpus lookup tools and approaches,
+        integration with LTDB
+
+    -   [AntskeFokkens](AntskeFokkens): CLIMBING ON: short presentation
+        about future plans for CLIMB, discussion on making CLIMB (and
+        related tools) easier to use.
 
 -   [FrancisBond](FrancisBond): Lexical semantics
 
--   [FrancisBond](FrancisBond): Quantum MRS -- put after Chrysalis
+-   SIG? [FrancisBond](FrancisBond): Quantum MRS -- put after Chrysalis
     update
-
--   [FrancisBond](FrancisBond): corpus lookup tools and approaches,
-    integration with LTDB
 
 -   [LilingTan](LilingTan): Shallow tools, Deep Grammar -- overlap with
     work by Francis and Michael
@@ -137,18 +147,11 @@
 -   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
     (wishlist)
 
--   [SanghounSong](SanghounSong): Standardizing annotations over "The
-    Adventure of the Speckled Band" \[sig?\]
-
--   [StephanOepen](StephanOepen): HPSG Formalism Harmonization:
-    Implications, Relations, Macros?
+-   SIG [SanghounSong](SanghounSong): Standardizing annotations over
+    "The Adventure of the Speckled Band"
 
 -   [RebeccaDridan](RebeccaDridan): Parse ranking, reliability/stability
     of eval metrics
-
--   [AntskeFokkens](AntskeFokkens): CLIMBING ON: short presentation
-    about future plans for CLIMB, discussion on making CLIMB (and
-    related tools) easier to use.
 
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
