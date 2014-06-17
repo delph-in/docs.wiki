@@ -63,6 +63,8 @@
 -   [GlennSlayden](GlennSlayden): Status and Goals for the Thai Grammar
     (10min) -- lead in to toy grammar scale up discussion
 
+-   [RebeccaDridan](RebeccaDridan): \[oe to decipher that message\]
+
 # Site Updates
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -143,6 +145,9 @@
 
 -   [StephanOepen](StephanOepen): HPSG Formalism Harmonization:
     Implications, Relations, Macros?
+
+-   [RebeccaDridan](RebeccaDridan): Parse ranking, reliability/stability
+    of eval metrics
 
 Also add here: Ideas from the invite we sent to the LFG cousins?
 
