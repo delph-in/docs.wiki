@@ -196,7 +196,6 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 -   Business meeting
 -   Standing committee meeting
--   ?DELPH-IN tutorial
 -   SIG teaser session -- Wednesday
 
 # Schedule skeleton (tentative)
