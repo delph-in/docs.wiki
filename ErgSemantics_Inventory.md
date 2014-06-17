@@ -82,7 +82,7 @@ with identical (or very similar) synopses.
 -   Time Expressions: ‘of\_p’ ‘def\_explicit’ ‘def\_implicit’ (‘June
     third’, ‘Tuesday afternoon’)
 
--   Vocatives: ‘addressee’
+-   [Vocatives](ErgSemantics_Vocatives): ‘addressee’
 
 # Approximation of Phenomenon Inventory from Lexical Types
 
