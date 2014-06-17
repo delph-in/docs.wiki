@@ -64,28 +64,28 @@
 
 # Site Updates
 
--   [PetyaOsenova](PetyaOsenova)
+-   15+5 [PetyaOsenova](PetyaOsenova)
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   15+5 [BertholdCrysmann](BertholdCrysmann)
 
--   [WoodleyPackard](/WoodleyPackard): Chrysalis (backup presenters
+-   10+5 [WoodleyPackard](/WoodleyPackard): Chrysalis (backup presenters
     available)
 
--   [EmilyBender](EmilyBender): UW (including MRS in Applications
+-   10+5 [EmilyBender](EmilyBender): UW (including MRS in Applications
     seminar recap)
 
--   Lisbon
+-   15+5 Lisbon
 
--   [DanFlickinger](DanFlickinger): CSLI, [RedBird](/RedBird)
+-   10+5 [DanFlickinger](DanFlickinger): CSLI, [RedBird](/RedBird)
 
--   [FrancisBond](FrancisBond): NTU
+-   10+5 [FrancisBond](FrancisBond): NTU
 
--   [AnnCopestake](AnnCopestake): Cambridge (SMT using DMRS, initial
-    steps, proxy for Matic, 10 min)
+-   15+5 [AnnCopestake](AnnCopestake): Cambridge (SMT using DMRS,
+    initial steps, proxy for Matic, 10 min)
 
--   [TimBaldwin](TimBaldwin): Melbourne
+-   15+5 [TimBaldwin](TimBaldwin): Melbourne
 
--   [StephanOepen](StephanOepen)
+-   10+5 [StephanOepen](StephanOepen)
 
 # Discussions
 
