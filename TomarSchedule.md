@@ -186,6 +186,9 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 # Schedule skeleton (tentative)
 
+Total available plenary time (current schedule): 17.5 hours If we move
+the Tuesday excursion to Thursday: 19 hours
+
 |                       |                                         |
 |-----------------------|-----------------------------------------|
 | **Monday July 14**    |                                         |
