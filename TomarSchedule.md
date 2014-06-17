@@ -176,7 +176,7 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 
 -   [DanFlickinger](DanFlickinger): Robust parsing with the ERG
 
--   mini-SIG (closed): ESD -- redundant?
+-   mini-SIG (closed): ESD
 
 -   AMR reflection paper (closed)
 
