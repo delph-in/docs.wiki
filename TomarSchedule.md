@@ -203,46 +203,45 @@ Also add here: Ideas from the invite we sent to the LFG cousins?
 Total available plenary time (current schedule): 17.5 hours If we move
 the Tuesday excursion to Thursday: 19 hours
 
-|                       |                                         |
-|-----------------------|-----------------------------------------|
-| **Monday July 14**    |                                         |
-| 8:30-10:00            | Morning session I                       |
-| 10:00-10:30           | *Coffee break*                          |
-| 10:30-12:30           | Morning session II                      |
-| 12:30-13:30           | *Lunch*                                 |
-| 13:30-15:00           | Afternoon session I                     |
-| 15:00-15:30           | *Coffee break*                          |
-| 15:30-17:30           | Afternoon session II                    |
-| 18:00-                | Social activity                         |
-| **Tuesday July 15**   |                                         |
-| 8:30-10:00            | Morning session I                       |
-| 10:00-10:30           | *Coffee break*                          |
-| 10:30-12:30           | Morning session II                      |
-| 12:30-13:30           | *Lunch*                                 |
-| 13:30-14:30           | Afternoon session I                     |
-| 14:30-15:00           | *Coffee break*                          |
-| 15:00-16:00           | Afternoon session II                    |
-| 16:30-                | (proposed) Social activity: move to Th? |
-| **Wednesday July 16** |                                         |
-| 8:30-10:00            | Morning session I                       |
-| 10:00-10:30           | *Coffee break*                          |
-| 10:30-12:30           | Morning session II                      |
-| 12:30-13:30           | *Lunch*                                 |
-| 13:30-15:00           | Afternoon session I                     |
-| 15:30-                | Excursion                               |
-| **Thursday July 17**  |                                         |
-| 8:30-10:00            | Morning session I                       |
-| 10:00-10:30           | *Coffee break*                          |
-| 10:30-12:30           | Morning session II                      |
-| 12:30-13:30           | *Lunch*                                 |
-| 13:30-15:00           | Afternoon session I                     |
-| 15:00-15:30           | *Coffee break*                          |
-| 15:30-17:30           | Afternoon session II                    |
-| **Friday July 18**    |                                         |
-| 8:30-10:00            | Morning session I                       |
-| 10:00-10:30           | *Coffee break*                          |
-| 10:30-12:30           | Morning session II                      |
-| 12:30-13:30           | *Lunch*                                 |
-| 13:30-15:00           | Afternoon session I                     |
-| 15:00-15:30           | *Coffee break*                          |
-| 15:30-17:30           | Afternoon session II                    |
+|                       |                      |
+|-----------------------|----------------------|
+| **Monday July 14**    |                      |
+| 8:30-10:00            | Morning session I    |
+| 10:00-10:30           | *Coffee break*       |
+| 10:30-12:30           | Morning session II   |
+| 12:30-13:30           | *Lunch*              |
+| 13:30-15:00           | Afternoon session I  |
+| 15:00-15:30           | *Coffee break*       |
+| 15:30-17:00           | Afternoon session II |
+| 18:00-                | Social activity      |
+| **Tuesday July 15**   |                      |
+| 8:30-10:00            | Morning session I    |
+| 10:00-10:30           | *Coffee break*       |
+| 10:30-12:30           | Morning session II   |
+| 12:30-13:30           | *Lunch*              |
+| 13:30-15:00           | Afternoon session I  |
+| 15:00-15:30           | *Coffee break*       |
+| 15:30-17:30           | Afternoon session II |
+| **Wednesday July 16** |                      |
+| 8:30-10:00            | Morning session I    |
+| 10:00-10:30           | *Coffee break*       |
+| 10:30-12:30           | Morning session II   |
+| 12:30-13:30           | *Lunch*              |
+| 13:30-15:00           | Afternoon session I  |
+| 15:30-                | Excursion            |
+| **Thursday July 17**  |                      |
+| 8:30-10:00            | Morning session I    |
+| 10:00-10:30           | *Coffee break*       |
+| 10:30-12:30           | Morning session II   |
+| 12:30-13:30           | *Lunch*              |
+| 13:30-15:00           | Afternoon session I  |
+| 15:00-15:30           | *Coffee break*       |
+| 15:30-17:30           | Afternoon session II |
+| **Friday July 18**    |                      |
+| 8:30-10:00            | Morning session I    |
+| 10:00-10:30           | *Coffee break*       |
+| 10:30-12:30           | Morning session II   |
+| 12:30-13:30           | *Lunch*              |
+| 13:30-15:00           | Afternoon session I  |
+| 15:00-15:30           | *Coffee break*       |
+| 15:30-17:30           | Afternoon session II |
