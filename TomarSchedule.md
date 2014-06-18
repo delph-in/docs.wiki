@@ -94,6 +94,68 @@
 |             15:30-16:30 *Small Group Session 9*             |                                                                                                                                                                 |
 |            16:30-17:30 *Small Group Session 10*             |                                                                                                                                                                 |
 
+= Proposed SIG topics, including tutorials and demos =
+
+## SIG discussions
+
+-   [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
+    Packing
+
+-   [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
+    Related Languages
+
+-   [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
+    space/time challenges that occur with DELPH-IN software; possibility
+    of running on EC2
+
+-   [FrancisBond](FrancisBond): Quantum MRS
+
+-   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
+    (wishlist)
+
+-   [SanghounSong](SanghounSong): Standardizing annotations over "The
+    Adventure of the Speckled Band"
+
+-   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
+    grammars (what is used, what has been changed).
+
+-   [DanFlickinger](DanFlickinger): Robust parsing with the ERG
+
+-   [AnnCopestake](AnnCopestake): Sharing resources for MT using
+    DELPH-IN technology
+
+-   [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
+    Dependencies (Towards [SemEval](/SemEval) 2015)
+
+-   Treebanker conference (LPP)
+
+## Demonstrations
+
+-   [DavidInman](/DavidInman) (consumer): ACE
+
+-   [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
+    NL Sentences
+
+-   [GlennSlayden](GlennSlayden): agree
+
+## Tutorials
+
+-   [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
+    format conversion, and batch processing
+
+-   TJTrimble (consumer): CLIMB
+
+-   [FrancisBond](FrancisBond): setting up MT
+
+## Note to self: closed SIGs
+
+-   mini-SIG (closed): ESD
+-   AMR reflection paper (closed)
+
+------------------------------------------------------------------------
+
+\[ Old notes below here \]
+
 # Presentations
 
 -   15+10 [MilenKouylekov](/MilenKouylekov) and
