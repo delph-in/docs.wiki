@@ -94,7 +94,7 @@
 |             15:30-16:30 *Small Group Session 9*             |                                                                                                                                                                 |
 |            16:30-17:30 *Small Group Session 10*             |                                                                                                                                                                 |
 
-= Proposed SIG topics, including tutorials and demos =
+# Proposed SIG topics, including tutorials and demos
 
 ## SIG discussions
 
