@@ -82,7 +82,7 @@ Summit, in Tomar, Portugal.
 
 -   [ValiaKordoni](ValiaKordoni)
 
--   [MilenKouylekov](/MilenKouylekov) (July 14-July 16 yeeey)
+-   [MilenKouylekov](/MilenKouylekov) (July 14-July 18 yeeey)
 
 -   [AlexLascarides](AlexLascarides)
 
