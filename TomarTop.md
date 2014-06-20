@@ -88,7 +88,7 @@ There will be a group activity, as usual. We will announce it soon.
 
 ## Summit Schedule
 
-Coming soon.
+See [TomarSchedule](TomarSchedule).
 
 ## Participants
 
