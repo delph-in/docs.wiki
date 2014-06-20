@@ -69,7 +69,7 @@
 |                         10:05-10:30                         | RDF Triple Stores and a Custom SPARQL Front-End for Searching Meaning Representations (w/demo) (Milen & Stephan; 15+10) |
 |                 10:30-11:00 *Coffee Break*                  |                                                                                                                         |
 |        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                         |
-|                         11:00-11:30                         |                  Extraction and Use of Domain Semantics from NL Sentences (w/demo?) (David M.; 20+10)                   |
+|                         11:00-11:30                         |  Extraction and Use of Domain Semantics from NL Sentences using ITA Controlled English (w/mini demo) (David M.; 20+10)  |
 |                         11:30-12:00                         |                      Logic to MRS mapping in the context of [HyperProof](/HyperProof) (Dan; 20+10)                      |
 |                         12:00-12:25                         |                             NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10)                             |
 |                     12:30-13:30 *Lunch*                     |                                                                                                                         |
