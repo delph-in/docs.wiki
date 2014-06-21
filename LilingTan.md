@@ -2,7 +2,7 @@
 
 Email: <alvations@gmail.com>
 
-From more information, see <http://en.wikipedia.org/wiki/User:Alvations>
+From more information, see <http://alvations.bitbucket.org/>
 
 ------------------------------------------------------------------------
 
