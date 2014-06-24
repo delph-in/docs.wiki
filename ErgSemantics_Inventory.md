@@ -76,15 +76,8 @@ with identical (or very similar) synopses.
 -   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
     ‘eventuality’
 
--   [Run-On
-    Construction](ErgSemantics_RunOnConstruction): ‘implicit\_conj’
-    (overlaps with coordination, e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C);
-    plus ‘unknown’ overlaps with fragments
-
 -   Time Expressions: ‘of\_p’ ‘def\_explicit’ ‘def\_implicit’ (‘June
     third’, ‘Tuesday afternoon’)
-
--   [Vocatives](ErgSemantics_Vocatives): ‘addressee’
 
 # Approximation of Phenomenon Inventory from Lexical Types
 
@@ -150,12 +143,19 @@ to create connected MRSs in the absence of syntactic analyses which
 would lead to the expected representations.
 
 -   Idiomatic Determinerless PPs: ‘idiom\_q\_i’
+
 -   It-Clefts: ‘\_be\_v\_itcleft’
+
 -   Focus Movement: ‘focus\_d’
+
 -   Passivization: ‘p\_arg\_d’
+
 -   Relative Clause Extraposition: ‘relative\_mod’ (arguably should be
     fully parallel to non-extraposed relative clauses)
+
 -   Tag Questions: ‘ne\_x’ ‘id’
+
+-   [Vocatives](ErgSemantics_Vocatives): ‘addressee’
 
 # More Information
 
