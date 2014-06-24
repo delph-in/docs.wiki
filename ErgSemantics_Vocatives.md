@@ -37,7 +37,7 @@ can also be used as vocatives:
 # MRS Fingerprints
 
 Vocatives as analyzed by the ERG are characterized by the presence of
-the vocative predicate, linking the instance from the NP to the
+the addressee predicate, linking the instance from the NP to the
 situation denoted by the rest of the sentence:
 
     addressee(ARG1 x0, ARG2 e2)
