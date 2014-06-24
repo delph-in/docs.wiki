@@ -71,7 +71,7 @@ situation denoted by the rest of the sentence:
     characteristic of Sir Conan Doyle's representation of dialogue.
 
 -   For parallelism with other modifiers, should we switch ARG1 and
-    ARG2?
+    ARG2? =&gt; Yes, Dan will change.
 
 -   Leech doesn't consider imperative subjects to be vocatives, though
     he notes that the distinction is not clear. I couldn't get an
