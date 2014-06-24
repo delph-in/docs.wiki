@@ -76,9 +76,10 @@ with identical (or very similar) synopses.
 -   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
     ‘eventuality’
 
--   Run-On Construction: ‘implicit\_conj’ (overlaps with coordiation,
-    e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C); plus ‘unknown’ overlaps with
-    fragments
+-   [Run-On
+    Construction](ErgSemantics_RunOnConstruction): ‘implicit\_conj’
+    (overlaps with coordination, e.g. NP-CL\_INDEF\_C, CL-CL\_RUNON\_C);
+    plus ‘unknown’ overlaps with fragments
 
 -   Time Expressions: ‘of\_p’ ‘def\_explicit’ ‘def\_implicit’ (‘June
     third’, ‘Tuesday afternoon’)
