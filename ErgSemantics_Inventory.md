@@ -66,7 +66,8 @@ with identical (or very similar) synopses.
 -   Non-Adverbial Clausal Modifiers: ‘subord’ (including depictives,
     participial modifiers, maybe some absolutives, and probably others)
 
--   Number Expressions: ‘num\_seq’ (for numeral juxtaposition)
+-   [Number Sequences](ErgSemantics_NumberSequences): ‘num\_seq’ (for
+    numeral juxtaposition)
 
 -   Parentheticals: ‘parenthetical’
 
