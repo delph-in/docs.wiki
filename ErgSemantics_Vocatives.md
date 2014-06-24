@@ -47,8 +47,8 @@ situation denoted by the rest of the sentence:
 # Reflections
 
 -   Because vocatives don't contribute to truth conditions, but rather
-    serve pragmatic functions, this phenomenon might be better
-    classified as ‘quasi-semantic’.
+    serve pragmatic functions, this phenomenon is classified in our
+    pages as ‘quasi-semantic’.
 
 # Open Questions
 
