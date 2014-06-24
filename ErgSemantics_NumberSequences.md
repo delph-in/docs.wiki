@@ -63,6 +63,9 @@ part of a series numbered in order.
 -   Change the argument names in num\_seq, from L-INDEX and R-INDEX to
     ARG1 and ARG2?
 
+-   I changed the name of the phenomenon from *Number Expression* to
+    *Number Sequences*, since the former seemed too general.
+
 # Expert External Commentary
 
 # Grammar Version
