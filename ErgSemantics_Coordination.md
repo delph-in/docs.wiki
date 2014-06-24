@@ -58,6 +58,21 @@ Non-nominal coordination:
     modals need a handle argument, but there is only one supplied by the
     rightward-moved verb phrase.
 
+-   Run-On sentences -- The ERG returns one MRS representation per
+    analysis per input. That is, even if the input is linguistically
+    best analyzed as two separate sentences (or sentence fragments)
+    which have been stuck together, the ERG still needs to produce a
+    single, connected MRS representation for any analysis of the input.
+    In order to handle these cases, the ERG introduces an EP with the
+    predicate implicit\_conj, treating the run-on as the coordination of
+    two utterances (or recursively, of more). When part of a run-on
+    consists of a sentence fragment, the
+    [fragment](ErgSemantics_Fragments) rules are also invoked, leading
+    to unknown mediating between the implicit\_conj predication and the
+    internal semantics of the fragment constituent. It follows that the
+    coordination involved in run-on constructions is always non-nominal
+    coordination.
+
 # Reflections
 
 -   Implicit conjunction -- Lexical conjunctions each introduce a
