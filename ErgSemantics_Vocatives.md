@@ -63,7 +63,8 @@ situation denoted by the rest of the sentence:
     -   *Those of you who want to bring your pets along, please pay
         attention.*
 
--   ERG 1212 (demo) doesn't parse: *That one, Abrams!*
+-   ERG 1212 (demo) doesn't parse: *That one, Abrams!* =&gt; Works in
+    trunk
 
 -   The ERG currently allows for sentence-initial and -final vocatives,
     but not those that interrupt a sentence. The latter are, we found,
