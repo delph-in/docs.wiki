@@ -105,11 +105,18 @@ with identical (or very similar) synopses.
 
 -   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
     clausal right-hand side arguments), ‘\_be\_v\_do’, ‘cop\_id’,
-    ‘\_colon\_v\_id’
+    ‘\_colon\_v\_id’ (NB: consider other things under the class of
+    predicate nominals which we analyze with ‘\_be\_v\_id’ though others
+    may not.)
 
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 
+-   MWE Quantifiers: *any more* et al
+
 -   Possessives:
+
+-   Pre-verbal Modifiers: \[those that are syntactically analyzed as
+    attaching to the subject; what happens to them semantically?\]
 
 -   Proper Names:
 
