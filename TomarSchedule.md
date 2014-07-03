@@ -35,7 +35,7 @@
 | 9:00-10:30 *Plenary Session 5* (Chair: TBD)  |                                                                                                          |
 |                  9:00-9:20                   |                 Update on Full-Forest Treebank and ‘Top-500 Loss Rate’ (Woodley; 10+10)                  |
 |                  9:20-9:50                   |           Intrinsic and extrinsic evaluation of a deep lexical type supertagger (Joao; 20+10)            |
-|                  9:50-10:30                  |      Discussion: Parse ranking, reliability/stability of eval metrics (Moderator: Bec, Scribe: TBD)      |
+|                  9:50-10:30                  |   Discussion: Parse ranking, reliability/stability of eval metrics (Moderator: Bec, Scribe: Angelina)    |
 |          10:30-11:00 *Coffee Break*          |                                                                                                          |
 | 11:00-12:30 *Plenary Session 6* (Chair: TBD) |                                                                                                          |
 |                 11:00-11:20                  |                                   Focus Case in Yukaghir (Olga; 10+10)                                   |
