@@ -49,7 +49,7 @@ Summit, in Tomar, Portugal.
 
 -   [LeaFrermann](/LeaFrermann)
 
--   [AntskeFokkens](AntskeFokkens) (July 14-18)
+-   [AntskeFokkens](AntskeFokkens) (July 12 (late) - 20)
 
 -   [SanaeFujita](/SanaeFujita)
 
