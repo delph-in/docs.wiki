@@ -24,7 +24,7 @@
 |                     14:30-15:00                     |               Discussion: The Future of DELPH-IN (And the Larger Unification Underground): Recruitment and Outreach (Moderator: oe, Scribe: TBD)                |
 |             15:00-15:30 *Coffee Break*              |                                                                                                                                                                 |
 |    15:30-17:00 *Plenary Session 4* (Chair: TBD)     |                                                                                                                                                                 |
-|                     15:30-15:50                     |                                                       Bilingual alignment of MRS subgraphs (Mike; 15+10)                                                        |
+|                     15:30-15:50                     |                                                      Bilingual alignment of MRS subgraphs (Michael; 15+10)                                                      |
 |                     15:50-17:00                     |                  Discussion: MRS Well-formedness ([RmrsWellformedness](RmrsWellformedness)), MRS isomorphism (Moderator: Glenn, Scribe: Emily)                  |
 | 18:00-19:30 *Guided walking tour of medieval Tomar* |                                                                                                                                                                 |
 |                                                     |                                                                                                                                                                 |
@@ -52,7 +52,7 @@
 | 15:30-17:30 *Plenary Session 8* (Chair: TBD) |                                                                                                          |
 |                 15:00-15:20                  |                       Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                        |
 |                 15:20-15:30                  |                            Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                             |
-|                 15:30-16:15                  |    Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: TBD)    |
+|                 15:30-16:15                  |  Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)  |
 |                 16:15-16:45                  |                           Discussion: Valence (Moderator: Petya, Scribe: TBD)                            |
 |                 16:45-16:55                  |            Shallow NLP tools (lemmatizer, tokenizer, chunker) with ACE and ERG (Liling; 5+5)             |
 |                 16:55-17:30                  |                 Discussion Shallow tools, Deep grammar (Moderator: Liling, Scribe: TBD)                  |
