@@ -44,8 +44,8 @@
 |                 12:00-12:40                  |          Discussion: Scaling up grammars (small to medium, medium to large) (Moderator: Glenn, Scribe: Emily)           |
 |             12:40-13:40 *Lunch*              |                                                                                                                         |
 | 13:40-15:00 *Plenary Session 7* (Chair: TBD) |                                                                                                                         |
-|                 13:40-14:00                  |                                      Adjectives in the Grammar Matrix (TJ; 10+10)                                       |
-|                 14:00-14:10                  |                               Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                               |
+|                 13:40-14:00                  |                               Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                               |
+|                 14:00-14:10                  |                                      Adjectives in the Grammar Matrix (TJ; 10+10)                                       |
 |                 14:10-14:40                  |              The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)              |
 |                 14:40-15:00                  |                  Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)                   |
 |          15:00-15:30 *Coffee Break*          |                                                                                                                         |
