@@ -45,9 +45,9 @@
 |             12:40-13:40 *Lunch*              |                                                                                                                         |
 | 13:40-15:00 *Plenary Session 7* (Chair: TBD) |                                                                                                                         |
 |                 13:40-14:00                  |                               Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                               |
-|                 14:00-14:10                  |                                      Adjectives in the Grammar Matrix (TJ; 10+10)                                       |
-|                 14:10-14:40                  |              The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)              |
-|                 14:40-15:00                  |                  Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)                   |
+|                 14:00-14:20                  |                                      Adjectives in the Grammar Matrix (TJ; 10+10)                                       |
+|                 14:20-14:30                  |              The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)              |
+|                 14:30-15:00                  |                  Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)                   |
 |          15:00-15:30 *Coffee Break*          |                                                                                                                         |
 | 15:30-17:30 *Plenary Session 8* (Chair: TBD) |                                                                                                                         |
 |                 15:00-15:25                  | RDF Triple Stores and a Custom SPARQL Front-End for Searching Meaning Representations (w/demo) (Milen & Stephan; 15+10) |
