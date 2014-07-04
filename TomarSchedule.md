@@ -45,12 +45,12 @@
 |             12:40-13:40 *Lunch*              |                                                                                                          |
 | 13:40-15:00 *Plenary Session 7* (Chair: TBD) |                                                                                                          |
 |                 13:40-14:00                  |                               Adjectives in the Grammar Matrix (TJ; 10+10)                               |
-|                 14:00-14:10                  |      The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)       |
-|                 14:10-14:40                  |           Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)           |
-|                 14:40-15:00                  | Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: TBD) |
+|                 14:00-14:10                  |                       Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                        |
+|                 14:10-14:40                  |      The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)       |
+|                 14:40-15:00                  |           Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)           |
 |          15:00-15:30 *Coffee Break*          |                                                                                                          |
 | 15:30-17:30 *Plenary Session 8* (Chair: TBD) |                                                                                                          |
-|                 15:00-15:20                  |                       Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                        |
+|                 15:00-15:20                  | Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: TBD) |
 |                 15:20-15:30                  |                            Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                             |
 |                 15:30-16:15                  |  Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)  |
 |                 16:15-16:45                  |                           Discussion: Valence (Moderator: Petya, Scribe: TBD)                            |
