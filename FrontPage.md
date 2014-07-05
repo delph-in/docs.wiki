@@ -44,8 +44,10 @@ pages over time.
     -   [Redwoods](RedwoodsTop): HPSG Treebank Comprised of Analyses
         from the ERG
 
-    -   [RMRS](RmrsTop): (Robust) Minimal Recursion Semantics --- Theory
-        and Implementation
+    -   [MRS](RmrsTop): Minimal Recursion Semantics --- Theory and
+        Implementation (including extensions and variants such Robust
+        MRS (RMS), Elementary Dependency Structures (EDS) and Dependency
+        MRS (DMRS))
 
     -   Shared Corpora, Treebanks
         -   [MRS Test Suite](MatrixMrsTestSuite): Core Test Suite (\~100
