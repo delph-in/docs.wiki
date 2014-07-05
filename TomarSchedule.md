@@ -66,7 +66,7 @@
 |                          9:25-9:35                          |                         Simple Negation Scope Resolution through Deep Parsing (Woodley; 5+5)                          |
 |                          9:35-9:45                          |                                 Interpreting Robot commands Using MRS (Woodley; 5+5)                                  |
 |                         9:45-10:05                          |                                  Reflections on Variations in Text Type (Bec; 10+10)                                  |
-|                         10:05-10:30                         |       Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: TBD)        |
+|                         10:05-10:30                         |       Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)        |
 |                 10:30-11:00 *Coffee Break*                  |                                                                                                                       |
 |        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                       |
 |                         11:00-11:30                         | Extraction and Use of Domain Semantics from NL Sentences using ITA Controlled English (w/mini demo) (David M.; 20+10) |
