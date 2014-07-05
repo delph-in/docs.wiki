@@ -21,7 +21,7 @@
 |    13:30-15:00 *Plenary Session 3* (Chair: TBD)     |                                                                                                                                                                 |
 |                     13:30-14:00                     | SDP: [DeepBank](DeepBank) and the ERG in the [SemEval](/SemEval) 2014 Task on Broad-Coverage Semantic Dependency Parsing; input on 2015 design (Stephan; 20+10) |
 |                     14:00-14:30                     |                    Discussion: ‘Semantic Parsing’ and how to talk to the rest of the world about what we do (Moderator: Emily, Scribe: TBD)                     |
-|                     14:30-15:00                     |               Discussion: The Future of DELPH-IN (And the Larger Unification Underground): Recruitment and Outreach (Moderator: oe, Scribe: TBD)                |
+|                     14:30-15:00                     |              Discussion: The Future of DELPH-IN (And the Larger Unification Underground): Recruitment and Outreach (Moderator: oe, Scribe: Emily)               |
 |             15:00-15:30 *Coffee Break*              |                                                                                                                                                                 |
 |    15:30-17:00 *Plenary Session 4* (Chair: TBD)     |                                                                                                                                                                 |
 |                     15:30-15:50                     |                                                      Bilingual alignment of MRS subgraphs (Michael; 15+10)                                                      |
