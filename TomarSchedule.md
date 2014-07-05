@@ -63,9 +63,9 @@
 |                    **Wednesday 16 July**                    |                                                                                                                         |
 |         9:00-10:30 *Plenary Session 9* (Chair: TBD)         |                                                                                                                         |
 |                          9:00-9:25                          |                                                    Business meeting                                                     |
-|                          9:25-9:35                          |                          Simple Negation Scope Resolution through Deep Parsing (Woodley; 5+5)                           |
-|                          9:35-9:45                          |                                  Interpreting Robot commands Using MRS (Woodley; 5+5)                                   |
-|                         9:45-10:05                          |                                   Reflections on Variations in Text Type (Bec; 10+10)                                   |
+|                          9:25-9:45                          |                                   Reflections on Variations in Text Type (Bec; 10+10)                                   |
+|                          9:45-9:55                          |                          Simple Negation Scope Resolution through Deep Parsing (Woodley; 5+5)                           |
+|                         9:55-10:05                          |                                  Interpreting Robot commands Using MRS (Woodley; 5+5)                                   |
 |                         10:05-10:30                         | RDF Triple Stores and a Custom SPARQL Front-End for Searching Meaning Representations (w/demo) (Milen & Stephan; 15+10) |
 |                 10:30-11:00 *Coffee Break*                  |                                                                                                                         |
 |        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                         |
