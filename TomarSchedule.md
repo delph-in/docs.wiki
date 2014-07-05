@@ -29,57 +29,57 @@
 | 18:00-19:30 *Guided walking tour of medieval Tomar* |                                                                                                                                                                 |
 |                                                     |                                                                                                                                                                 |
 
-|                                              |                                                                                                                         |
-|:--------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------:|
-|             **Tuesday 15 July**              |                                                                                                                         |
-| 9:00-10:30 *Plenary Session 5* (Chair: TBD)  |                                                                                                                         |
-|                  9:00-9:20                   |                         Update on Full-Forest Treebank and ‘Top-500 Loss Rate’ (Woodley; 10+10)                         |
-|                  9:20-9:50                   |                   Intrinsic and extrinsic evaluation of a deep lexical type supertagger (Joao; 20+10)                   |
-|                  9:50-10:30                  |           Discussion: Parse ranking, reliability/stability of eval metrics (Moderator: Bec, Scribe: Angelina)           |
-|          10:30-11:00 *Coffee Break*          |                                                                                                                         |
-| 11:00-12:30 *Plenary Session 6* (Chair: TBD) |                                                                                                                         |
-|                 11:00-11:20                  |                                          Focus Case in Yukaghir (Olga; 10+10)                                           |
-|                 11:20-11:40                  |                              Creating a Small DELPH-IN Grammar for Nanti (David I.; 10+10)                              |
-|                 11:40-12:00                  |                                  Status and Goals for the Thai Grammar (Glenn; 10+10)                                   |
-|                 12:00-12:40                  |          Discussion: Scaling up grammars (small to medium, medium to large) (Moderator: Glenn, Scribe: Emily)           |
-|             12:40-13:40 *Lunch*              |                                                                                                                         |
-| 13:40-15:00 *Plenary Session 7* (Chair: TBD) |                                                                                                                         |
-|                 13:40-14:00                  |                               Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                               |
-|                 14:00-14:20                  |                                      Adjectives in the Grammar Matrix (TJ; 10+10)                                       |
-|                 14:20-14:30                  |              The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)              |
-|                 14:30-15:00                  |                  Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)                   |
-|          15:00-15:30 *Coffee Break*          |                                                                                                                         |
-| 15:30-17:30 *Plenary Session 8* (Chair: TBD) |                                                                                                                         |
-|                 15:00-15:25                  | RDF Triple Stores and a Custom SPARQL Front-End for Searching Meaning Representations (w/demo) (Milen & Stephan; 15+10) |
-|                 15:25-15:35                  |                                    Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                                    |
-|                 15:35-16:20                  |         Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)          |
-|                 16:20-16:50                  |                                   Discussion: Valence (Moderator: Petya, Scribe: TBD)                                   |
-|                 16:50-17:00                  |                    Shallow NLP tools (lemmatizer, tokenizer, chunker) with ACE and ERG (Liling; 5+5)                    |
-|                 17:00-17:30                  |                         Discussion Shallow tools, Deep grammar (Moderator: Liling, Scribe: TBD)                         |
-|                                              |                                                                                                                         |
+|                                              |                                                                                                        |
+|:--------------------------------------------:|:------------------------------------------------------------------------------------------------------:|
+|             **Tuesday 15 July**              |                                                                                                        |
+| 9:00-10:30 *Plenary Session 5* (Chair: TBD)  |                                                                                                        |
+|                  9:00-9:20                   |                Update on Full-Forest Treebank and ‘Top-500 Loss Rate’ (Woodley; 10+10)                 |
+|                  9:20-9:50                   |          Intrinsic and extrinsic evaluation of a deep lexical type supertagger (Joao; 20+10)           |
+|                  9:50-10:30                  |  Discussion: Parse ranking, reliability/stability of eval metrics (Moderator: Bec, Scribe: Angelina)   |
+|          10:30-11:00 *Coffee Break*          |                                                                                                        |
+| 11:00-12:30 *Plenary Session 6* (Chair: TBD) |                                                                                                        |
+|                 11:00-11:20                  |                                  Focus Case in Yukaghir (Olga; 10+10)                                  |
+|                 11:20-11:40                  |                     Creating a Small DELPH-IN Grammar for Nanti (David I.; 10+10)                      |
+|                 11:40-12:00                  |                          Status and Goals for the Thai Grammar (Glenn; 10+10)                          |
+|                 12:00-12:40                  |  Discussion: Scaling up grammars (small to medium, medium to large) (Moderator: Glenn, Scribe: Emily)  |
+|             12:40-13:40 *Lunch*              |                                                                                                        |
+| 13:40-15:00 *Plenary Session 7* (Chair: TBD) |                                                                                                        |
+|                 13:40-14:00                  |                      Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                       |
+|                 14:00-14:20                  |                              Adjectives in the Grammar Matrix (TJ; 10+10)                              |
+|                 14:20-14:30                  |     The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)      |
+|                 14:30-15:00                  |          Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: TBD)          |
+|          15:00-15:30 *Coffee Break*          |                                                                                                        |
+| 15:30-17:30 *Plenary Session 8* (Chair: TBD) |                                                                                                        |
+|                 15:00-15:25                  |        NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)         |
+|                 15:25-15:35                  |                           Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                            |
+|                 15:35-16:20                  | Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael) |
+|                 16:20-16:50                  |                          Discussion: Valence (Moderator: Petya, Scribe: TBD)                           |
+|                 16:50-17:00                  |           Shallow NLP tools (lemmatizer, tokenizer, chunker) with ACE and ERG (Liling; 5+5)            |
+|                 17:00-17:30                  |                Discussion Shallow tools, Deep grammar (Moderator: Liling, Scribe: TBD)                 |
+|                                              |                                                                                                        |
 
-|                                                             |                                                                                                                       |
-|:-----------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------:|
-|                    **Wednesday 16 July**                    |                                                                                                                       |
-|         9:00-10:30 *Plenary Session 9* (Chair: TBD)         |                                                                                                                       |
-|                          9:00-9:25                          |                                                   Business meeting                                                    |
-|                          9:25-9:35                          |                         Simple Negation Scope Resolution through Deep Parsing (Woodley; 5+5)                          |
-|                          9:35-9:45                          |                                 Interpreting Robot commands Using MRS (Woodley; 5+5)                                  |
-|                         9:45-10:05                          |                                  Reflections on Variations in Text Type (Bec; 10+10)                                  |
-|                         10:05-10:30                         |       Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)        |
-|                 10:30-11:00 *Coffee Break*                  |                                                                                                                       |
-|        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                       |
-|                         11:00-11:30                         | Extraction and Use of Domain Semantics from NL Sentences using ITA Controlled English (w/mini demo) (David M.; 20+10) |
-|                         11:30-12:00                         |                     Logic to MRS mapping in the context of [HyperProof](/HyperProof) (Dan; 20+10)                     |
-|                         12:00-12:25                         |                NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)                |
-|                     12:30-13:30 *Lunch*                     |                                                                                                                       |
-|        13:30-15:00 *Plenary Session 11* (Chair: TBD)        |                                                                                                                       |
-|                         13:30-14:30                         |     Discussion: HPSG Formalism Harmonization: Implications, Relations, Macros? (Moderator: Stephan, Scribe: TBD)      |
-|                         14:30-15:00                         |                                      SIG intro & organization (Moderator: Emily)                                      |
-|                    15:00-15:30 *Coffee*                     |                                                                                                                       |
-| 16:00-18:30 *Guided tour of the Templar Castle and Convent* |                                                                                                                       |
-|                      20:00- *Banquet*                       |                                                                                                                       |
-|                                                             |                                                                                                                       |
+|                                                             |                                                                                                                         |
+|:-----------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------:|
+|                    **Wednesday 16 July**                    |                                                                                                                         |
+|         9:00-10:30 *Plenary Session 9* (Chair: TBD)         |                                                                                                                         |
+|                          9:00-9:25                          |                                                    Business meeting                                                     |
+|                          9:25-9:35                          |                          Simple Negation Scope Resolution through Deep Parsing (Woodley; 5+5)                           |
+|                          9:35-9:45                          |                                  Interpreting Robot commands Using MRS (Woodley; 5+5)                                   |
+|                         9:45-10:05                          |                                   Reflections on Variations in Text Type (Bec; 10+10)                                   |
+|                         10:05-10:30                         | RDF Triple Stores and a Custom SPARQL Front-End for Searching Meaning Representations (w/demo) (Milen & Stephan; 15+10) |
+|                 10:30-11:00 *Coffee Break*                  |                                                                                                                         |
+|        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                         |
+|                         11:00-11:30                         |  Extraction and Use of Domain Semantics from NL Sentences using ITA Controlled English (w/mini demo) (David M.; 20+10)  |
+|                         11:30-12:00                         |                      Logic to MRS mapping in the context of [HyperProof](/HyperProof) (Dan; 20+10)                      |
+|                         12:00-12:25                         |        Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)         |
+|                     12:30-13:30 *Lunch*                     |                                                                                                                         |
+|        13:30-15:00 *Plenary Session 11* (Chair: TBD)        |                                                                                                                         |
+|                         13:30-14:30                         |      Discussion: HPSG Formalism Harmonization: Implications, Relations, Macros? (Moderator: Stephan, Scribe: TBD)       |
+|                         14:30-15:00                         |                                       SIG intro & organization (Moderator: Emily)                                       |
+|                    15:00-15:30 *Coffee*                     |                                                                                                                         |
+| 16:00-18:30 *Guided tour of the Templar Castle and Convent* |                                                                                                                         |
+|                      20:00- *Banquet*                       |                                                                                                                         |
+|                                                             |                                                                                                                         |
 
 |                                     |     |
 |:-----------------------------------:|:---:|
