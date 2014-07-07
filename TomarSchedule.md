@@ -71,7 +71,7 @@
 |        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                         |
 |                         11:00-11:30                         |  Extraction and Use of Domain Semantics from NL Sentences using ITA Controlled English (w/mini demo) (David M.; 20+10)  |
 |                         11:30-12:00                         |                      Logic to MRS mapping in the context of [HyperProof](/HyperProof) (Dan; 20+10)                      |
-|                         12:00-12:25                         |        Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)         |
+|                         12:00-12:30                         |        Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)         |
 |                     12:30-13:30 *Lunch*                     |                                                                                                                         |
 |        13:30-15:00 *Plenary Session 11* (Chair: TBD)        |                                                                                                                         |
 |                         13:30-14:30                         |      Discussion: HPSG Formalism Harmonization: Implications, Relations, Macros? (Moderator: Stephan, Scribe: TBD)       |
