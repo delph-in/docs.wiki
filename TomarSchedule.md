@@ -37,7 +37,7 @@
 |                   9:20-9:50                    |          Intrinsic and extrinsic evaluation of a deep lexical type supertagger (Joao; 20+10)           |
 |                   9:50-10:30                   |  Discussion: Parse ranking, reliability/stability of eval metrics (Moderator: Bec, Scribe: Angelina)   |
 |           10:30-11:00 *Coffee Break*           |                                                                                                        |
-|  11:00-12:30 *Plenary Session 6* (Chair: TBD)  |                                                                                                        |
+|  11:00-12:40 *Plenary Session 6* (Chair: Bec)  |                                                                                                        |
 |                  11:00-11:20                   |                                  Focus Case in Yukaghir (Olga; 10+10)                                  |
 |                  11:20-11:40                   |                     Creating a Small DELPH-IN Grammar for Nanti (David I.; 10+10)                      |
 |                  11:40-12:00                   |                          Status and Goals for the Thai Grammar (Glenn; 10+10)                          |
