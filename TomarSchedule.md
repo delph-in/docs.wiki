@@ -141,6 +141,9 @@
 
 -   Treebanker conference (LPP)
 
+-   [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
+    semantics of names
+
 ## Demonstrations
 
 -   [DavidInman](/DavidInman) (consumer): ACE
