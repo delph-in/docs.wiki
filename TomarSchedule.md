@@ -49,7 +49,7 @@
 |                  14:20-14:30                   |     The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)      |
 |                  14:30-15:00                   |         Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: Petya)         |
 |           15:00-15:30 *Coffee Break*           |                                                                                                        |
-|  15:30-17:30 *Plenary Session 8* (Chair: TBD)  |                                                                                                        |
+|  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                        |
 |                  15:00-15:25                   |        NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)         |
 |                  15:25-15:35                   |                           Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                            |
 |                  15:35-16:20                   | Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael) |
