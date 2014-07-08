@@ -82,7 +82,7 @@ Watch this space for updates.
 The fee is 270 EUR per person and covers all expenses (meeting rooms,
 coffee breaks, lunches at the hotel, admittance tickets to guided tour,
 on Monday, and to visiting the castle, on Wednesday) except the summit
-banquet of Wednesday evening, which costs 15 euros per person (welcome
+banquet of Wednesday evening, which costs 15 EUR per person (welcome
 drink, couvert, soup, 3 dishes, dessert, coffee, and drinks and wine
 included).
 
