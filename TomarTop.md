@@ -77,6 +77,19 @@ Watch this space for updates.
     walk
     [map](https://maps.google.pt/maps?saddr=Tomar+esta%C3%A7%C3%A3o+comboios&daddr=Hotel+dos+Templ%C3%A1rios,+Tomar&hl=en&ie=UTF8&ll=39.600993,-8.411064&spn=0.005621,0.014613&sll=39.601621,-8.40909&sspn=0.011242,0.029225&geocode=FYg6XAId66J__yFnVcbUFzT3YSnJAkXGpn4YDTFnVcbUFzT3YQ%3BFZRbXAIdyp5__yG4MyT1ePLKKynhe2UgrH4YDTG4MyT1ePLKKw&oq=Tomar+hotel+dos+&dirflg=w&mra=ltm&t=m&z=16).
 
+## Participant Fees
+
+The fee is 270 euros and cover all expenses (meeting rooms, coffee
+breaks, lunches at the hotel, admittance tickets to guided tour, on
+Monday, and to visiting the castle, on Wednesday) except the summit
+banquet of Wednesday evening, which costs 15 euros per person (welcome
+drink, couvert, soup, 3 dishes, dessert, coffee, and drinks and wine
+included).
+
+Fees are due in cash during the coffee break on Tuesday morning.
+Participants will be asked at that time to fill out a form which will be
+used to generate receipts and certificates of attendance.
+
 ## Activities/Climate
 
 [Weather forecast for Tomar,
