@@ -23,7 +23,7 @@
 |                     14:00-14:30                     |                     Discussion: ‘Semantic Parsing’ and how to talk to the rest of the world about what we do (Moderator: Emily, Scribe: oe)                     |
 |                     14:30-15:00                     |              Discussion: The Future of DELPH-IN (And the Larger Unification Underground): Recruitment and Outreach (Moderator: oe, Scribe: Emily)               |
 |             15:00-15:30 *Coffee Break*              |                                                                                                                                                                 |
-|    15:30-17:00 *Plenary Session 4* (Chair: TBD)     |                                                                                                                                                                 |
+|  15:30-17:00 *Plenary Session 4* (Chair: Sanghoun)  |                                                                                                                                                                 |
 |                     15:30-15:50                     |                                                      Bilingual alignment of MRS subgraphs (Michael; 15+10)                                                      |
 |                     15:50-17:00                     |                  Discussion: MRS Well-formedness ([RmrsWellformedness](RmrsWellformedness)), MRS isomorphism (Moderator: Glenn, Scribe: Emily)                  |
 | 18:00-19:30 *Guided walking tour of medieval Tomar* |                                                                                                                                                                 |
@@ -73,7 +73,7 @@
 |                         11:30-12:00                         |                      Logic to MRS mapping in the context of [HyperProof](/HyperProof) (Dan; 20+10)                      |
 |                         12:00-12:30                         |        Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)         |
 |                     12:30-13:30 *Lunch*                     |                                                                                                                         |
-|        13:30-15:00 *Plenary Session 11* (Chair: TBD)        |                                                                                                                         |
+|      13:30-15:00 *Plenary Session 11* (Chair: Francis)      |                                                                                                                         |
 |                         13:30-14:30                         |      Discussion: HPSG Formalism Harmonization: Implications, Relations, Macros? (Moderator: Stephan, Scribe: TBD)       |
 |                         14:30-15:00                         |                                       SIG intro & organization (Moderator: Emily)                                       |
 |                    15:00-15:30 *Coffee*                     |                                                                                                                         |
