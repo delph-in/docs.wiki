@@ -33,7 +33,7 @@ Summit, in Tomar, Portugal.
 
 -   [FranciscoCosta](FranciscoCosta)
 
--   [JoshuaCrowgey](JoshuaCrowgey)
+-   [JoshuaCrowgey](JoshuaCrowgey) (attending, didn't specify dates)
 
 -   [BertholdCrysmann](BertholdCrysmann) (probably all week)
 
