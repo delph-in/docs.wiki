@@ -53,8 +53,8 @@ modifiers is more readily seen.
 
 -   These non-lexicalized clausal modifier constructions are closely
     related to clausal modifiers with a prepositional head, including
-    *with* as in *with Abrams not speaking to Browne, the dinner was
-    awkward*, and *while* as in *while furious with Browne, he still had
+    *with* as in *With Abrams not speaking to Browne, the dinner was
+    awkward*, and *while* as in *While furious with Browne, he still had
     to be polite*. So the non-lexicalized modifiers introduce a generic
     *subord* relation which might be specialized to one of these
     lexically introduced ones.
@@ -63,7 +63,7 @@ modifiers is more readily seen.
 
 -   Another construction that one might think could be treated as
     subordination involves sentence modifying indefinite or definite
-    *frame-setting* noun phrases as in *a wealthy woman, she was admired
+    *frame-setting* noun phrases as in *A wealthy woman, she was admired
     for her generosity*. At present, the ERG introduces an implicit
     conjunction predication taking as arguments the instance of the
     modifying noun phrase and the modified clause's handle. Treating
