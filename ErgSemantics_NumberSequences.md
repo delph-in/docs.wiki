@@ -49,11 +49,9 @@ names, as in the testsuite example above or the following:
 # Reflections
 
 -   The example of year names shows that the choice to read a sequence
-    of
-
-digits as one larger number or a sequence of smaller onces does not
-correlate with whether the item identified by the sequence is saliently
-part of a series numbered in order.
+    of digits as one larger number or a sequence of smaller onces does
+    not correlate with whether the item identified by the sequence is
+    saliently part of a series numbered in order.
 
 # Open Questions
 
