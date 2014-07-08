@@ -24,21 +24,21 @@ modifiers is more readily seen.
 # Motivating Examples
 
 -   Depictives can be single-word modifiers or complex predicative
-    phrases: *furious, he stormed out*.
+    phrases: *Furious, he stormed out*.
 
 -   Depictives cannot always be interpreted as modifying the main clause
-    subject: *furious at Browne, there was nothing left (for me) to do
+    subject: *Furious at Browne, there was nothing left (for me) to do
     but storm out*
 
 -   In both absolutives and depictives, the daughter supplying the
     semantic head is predicative, whether headed by a verbal present or
     passive participle, an adjective, or a predicative nominal:
-    *singing, Browne departed*, *amused, she smiled*, *indifferent, he
-    yawned* *her friend a veterinarian, Browne's pets were well cared
+    *Singing, Browne departed*, *Amused, she smiled*, *Indifferent, he
+    yawned* *Her friend a veterinarian, Browne's pets were well cared
     for*.
 
 -   These modifiers may include negation or internal scopal modifiers:
-    *her friend not yet a licensed nurse, Browne had to get vaccinated
+    *Her friend not yet a licensed nurse, Browne had to get vaccinated
     elsewhere*.
 
 # MRS Fingerprints
