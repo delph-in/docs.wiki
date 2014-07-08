@@ -9,8 +9,8 @@
 Several types of sentence-level modifiers lacking a finite verbal head
 nonetheless project a clausal semantics which is related to the modified
 clause's semantics by a two-place subordinating predication. These
-modifiers include depictive phrases as in *angry at Browne, he stormed
-out*, and absolutives as in *his plans ruined, he despaired*. Like
+modifiers include depictive phrases as in *Angry at Browne, he stormed
+out*, and absolutives as in *His plans ruined, he despaired*. Like
 finite subordinate clause modifiers, these modifiers can appear either
 sentence-initial or sentence-final, and can also appear as VP modifiers
 particularly inside of conjoined VPs. For the depictives, the external
