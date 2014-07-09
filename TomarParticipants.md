@@ -18,7 +18,7 @@ Summit, in Tomar, Portugal.
 -   [FrancisBond](FrancisBond) (July 14-July 18, with my hair in a braid
     and yes, yes, yes to port)
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) (naturally)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
@@ -119,13 +119,15 @@ Summit, in Tomar, Portugal.
 
 -   [JonathonRead](/JonathonRead)
 
+-   [JoaoRodrigues](/JoaoRodrigues) (obviously)
+
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MeganSchneider](/MeganSchneider)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
--   [JoaoSilva](JoaoSilva)
+-   [JoaoSilva](JoaoSilva) (certainly)
 
 -   [KirilSimov](/KirilSimov)
 
