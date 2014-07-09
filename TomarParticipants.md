@@ -111,8 +111,6 @@ Summit, in Tomar, Portugal.
 
 -   [PetyaOsenova](PetyaOsenova) (July 14--18)
 
--   [LiljaOvrelid](/LiljaOvrelid)
-
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [WoodleyPackard](/WoodleyPackard) (July 14--18, I hope!)
@@ -120,8 +118,6 @@ Summit, in Tomar, Portugal.
 -   [ZinaPozen](ZinaPozen)
 
 -   [JonathonRead](/JonathonRead)
-
--   [IvanSag](/IvanSag)
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
