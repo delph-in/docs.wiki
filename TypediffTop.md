@@ -72,7 +72,7 @@ to either using the best parse returned by ACE or all of the best N
 parses. The web interface will not work on versions of Internet Explorer
 &lt; 9 and has currently only been tested on Google Chrome and Firefox.
 You can either use the [live
-version](http://hum.csse.unimelb.edu.au/typediff/) of the web interface
-(hosted at The University of Melbourne) or [install it
-locally](http://github.com/ned2/typediff). See the README.md file for
-installation instructions.
+version](http://hum.csse.unimelb.edu.au/grammalytics/typediff/) of the
+web interface (hosted at The University of Melbourne) or [install it
+locally](http://github.com/ned2/grammalytics). See the README.md file
+for installation instructions.
