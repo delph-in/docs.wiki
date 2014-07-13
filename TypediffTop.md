@@ -10,8 +10,8 @@ find Typediff useful, feedback on your particular use case and how you
 used Typediff would be very much appreciated.
 
 A live installation of Typediff can be found
-[here](http://hum.csse.unimelb.edu.au/typediff/), which currently
-supports the following grammars:
+[here](http://hum.csse.unimelb.edu.au/grammalytics/typediff), which
+currently supports the following grammars:
 
 -   [The ERG](http://www.delph-in.net/erg/)
 
@@ -24,9 +24,7 @@ supports the following grammars:
 -   [NorSource](NorsourceTop).
 
 The source for Typediff is available on
-[GitHub](http://github.com/ned2/typediff).
-
-        git clone https://github.com/ned2/typediff.git
+[GitHub](http://github.com/ned2/grammalytics).
 
 Typediff uses ACE for parsing, and should be compatible with any
 DELPH-IN grammar that has been configured to work with ACE. Many thanks
