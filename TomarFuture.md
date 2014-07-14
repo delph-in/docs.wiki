@@ -34,3 +34,5 @@ Moderator: [StephanOepen](StephanOepen); Scribe:
     applications.
 
 -   what's the point?
+
+# Discussion Notes
