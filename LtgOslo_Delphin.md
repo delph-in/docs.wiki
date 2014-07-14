@@ -33,6 +33,8 @@ Arne Skjærholt
 
 Norveig Eskelund
 
+NeIC
+
 # 2013 Site Update
 
 Two funded projects currently use and extend DELPH-IN technologies,
