@@ -40,10 +40,10 @@ determiner, as in the second reference example, the apposition
 construction introduces an implicit quantifier 'udef\_q' to bind the
 index of the Nbar:
 
-    h0:appos_rel(ARG1 x1, ARG2 x2)
-    _(ARG0 x1)
-    udef_q(ARG0 x2)
-    _(ARG0 x2)
+    appos[ARG1 x1, ARG2 x2]
+    [ARG0 x1]
+    udef_q[ARG0 x2]
+    [ARG0 x2]
 
 # Interactions
 
