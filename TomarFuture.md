@@ -15,6 +15,8 @@ Moderator: [StephanOepen](StephanOepen); Scribe:
 
 # Questions
 
+-   what's the point?
+
 -   recruitment and training of new grammarians;
 
 -   long-term maintenance of complex existing grammars;
