@@ -1,3 +1,18 @@
+# Discussion: The Future of DELPH-IN
+
+Moderator: [StephanOepen](StephanOepen); Scribe:
+[EmilyBender](EmilyBender)
+
+# Subjective Impressions
+
+-   a generation of ‘unification’ pioneers is leaving the scene;
+
+-   no (direct) contribution to current language technologies;
+
+-   interest in (and knowledge of) linguistics minimal in NLP circles;
+
+-   declining momentum in DELPH-IN (and HPSG, [ParGram](/ParGram), LFG).
+
 # Questions
 
 -   recruitment and training of new grammarians;
