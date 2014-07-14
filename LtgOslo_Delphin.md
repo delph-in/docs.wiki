@@ -8,6 +8,26 @@ overviews of (more or less) relevant developments at individual sites.
 This page is intended to develop into a stream of LTG updates related to
 DELPH-IN.
 
+# 2014 Site Update
+
+The
+[WeSearch](http://www.mn.uio.no/ifi/english/research/projects/wesearch/)
+project (on methods for parser adaptation to user-generated content) is
+wrapping up at the end of this year: Angelina is writing up her thesis;
+Bec will be moving on (and will present on domain variation later in the
+week).
+
+LAP about six months behind schedule; working prototype, but not yet
+publicly accessible; DELPH-IN technologies remain to be integrated.
+
+Angelina
+
+Milen Kouylekov
+
+Arne Skjærholt
+
+Norveig Eskelund
+
 # 2013 Site Update
 
 Two funded projects currently use and extend DELPH-IN technologies,
