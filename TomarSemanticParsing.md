@@ -23,8 +23,8 @@ Moderator: [EmilyBender](EmilyBender); Scribe:
 Emily is frustrated with the (poorly defined) term ‘semantic parsing’
 ... what else would be the goal of parsing?
 
-AMR aims to do for semantic parsing what the PTB did for syntactic
-parsing.
+Abstract Meaning Representation (AMR) aims to do for semantic parsing
+what the PTB did for syntactic parsing.
 
 Opportunity for DELPH-IN to make a contribution to a current development
 in the larger world.
