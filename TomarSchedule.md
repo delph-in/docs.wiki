@@ -1,4 +1,4 @@
-# Schedule (draft)
+# Schedule
 
 This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
