@@ -100,9 +100,9 @@ further allows wild-carding of predicate symbols and role labels (using
 dog*, for example, we take the semantic fingerprint to look something
 like the following:
 
-      h0:compound(ARG1 x1, ARG2 x2)
-      h0:_(ARG0 x1)
-      _(ARG0 x2)
+      h0:compound[ARG1 x1, ARG2 x2]
+      h0:[ARG0 x1]
+      [ARG0 x2]
 
 In other words, the phenomenon is characterized by the appearance of the
 two-place compound relation, linking together another two EPs in the
