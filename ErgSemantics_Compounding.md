@@ -48,11 +48,11 @@ compounding and coordination interact in syntactically subtle ways, but
 result in a comparatively straightfoward semantics, e.g. for *state and
 local dogs*:
 
-      h0:compound(ARG1 x1, ARG2 x2)
-      _(ARG0 x2)
-      h1:_(ARG0 e1, ARG1 x1)
-      h2:_and_c(L-HNDL h0, R-HNDL h1)
-      h2:_(ARG0 x1)
+      h0:compound[ARG1 x1, ARG2 x2]
+      [ARG0 x2]
+      h1:[ARG0 e1, ARG1 x1]
+      h2:_and_c[L-HNDL h0, R-HNDL h1]
+      h2:[ARG0 x1]
 
 # Open Questions
 
