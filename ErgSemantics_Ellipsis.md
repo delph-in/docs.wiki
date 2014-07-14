@@ -50,7 +50,7 @@ licensing the ellipsis) would not be integrated.
 
 The second characteristic EP appears when the subject is an expletive:
 
-    ellipsis_expl(ARG1 u0)
+      ellipsis_expl[ARG1 u0]
 
 This EP also has an ARG1 role, but it is not linked to anything.
 
