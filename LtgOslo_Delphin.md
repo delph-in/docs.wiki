@@ -19,6 +19,9 @@ week).
 
 LAP about six months behind schedule; working prototype, but not yet
 publicly accessible; DELPH-IN technologies remain to be integrated.
+Preparing to contribute to ToE initiative this fall: European Parliament
+proceedings with meta-information and (linguistic) annotation; all coded
+in RDF.
 
 Angelina
 
