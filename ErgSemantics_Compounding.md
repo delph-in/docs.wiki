@@ -30,16 +30,16 @@ the head and modifier. The most basic instances, arguably, involve
 non-quantified or quantified modifiers to a nominal head, e.g. *garden
 dog* and *Abrams picture*, respectively.
 
-      h0:compound(ARG1 x1, ARG2 x2)
-      h0:_(ARG0 x1)
-      _(ARG0 x2)
+      h0:compound[ARG1 x1, ARG2 x2]
+      h0:[ARG0 x1]
+      [ARG0 x2]
 
 With event heads, the structure is very similar, except for the type of
 the ARG1 in the compound relation, e.g. for *tobacco-happy*:
 
-      h0:compound(ARG1 e1, ARG2 x1)
-      h0:_(ARG0 e1)
-      _(ARG0 x1)
+      h0:compound[ARG1 e1, ARG2 x1]
+      h0:[ARG0 e1]
+      [ARG0 x1]
 
 # Interactions
 
