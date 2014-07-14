@@ -31,44 +31,44 @@ interpret as an argument or modifier of an implied eventuality we call
 Nominal phrases are treated as an underspecified argument 'ARG' of the
 'unknown' relation:
 
-    h0:unknown(ARG0 e1, ARG x2)
-    _(ARG0 x2)
+      h0:unknown[ARG0 e1, ARG x2]
+      _[ARG0 x2]
 
 Intersective adverbials and prepositional phrases are treated as
 intersective modifiers of the 'unknown' relation:
 
-    h0:unknown(ARG0 e1)
-    h0:_(ARG1 e1)
+      h0:unknown[ARG0 e1]
+      h0:[ARG1 e1]
 
 Adjectives are treated as intersective modifiers of some instance which
 is an argument of the 'unknown' relation, but for compactness, the
 adjective's relation identifies its handle with that of the 'unknown'
 relation, as an abbreviation for adding an 'unknown\_n' relation (FIX?):
 
-    h0:unknown(ARG0 e1, ARG x2)
-    h0:_(ARG1 x2)
+      h0:unknown[ARG0 e1, ARG x2]
+      h0:[ARG1 x2]
 
 Scopal adverbials are treated as scopal modifiers of the 'unknown'
 relation:
 
-    h0:unknown(ARG0 e1)
-    h1:_(ARG1 h2)
+      h0:unknown[ARG0 e1]
+      h1:[ARG1 h2]
 
-    { h2 =q h0 }
+      { h2 =q h0 }
 
 Verb phrases are treated as propositions missing the argument that would
 have been supplied by the subject:
 
-    h0:_v(ARG0 e1)
+      h0:_v[ARG0 e1]
 
 Sequences of an adverb and a nominal phrase like 'probably Kim' are
 treated as a modifier and an argument, respectively:
 
-    h0:unknown(ARG0 e1, ARG x2)
-    _(ARG0 x2)
-    h1:_(ARG1 h2)
+      h0:unknown[ARG0 e1, ARG x2]
+      [ARG0 x2]
+      h1:[ARG1 h2]
 
-    { h2 =q h0 }
+      { h2 =q h0 }
 
 # Interactions
 
