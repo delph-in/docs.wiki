@@ -38,9 +38,9 @@ first argument, and that of the dependent clause as its second, in both
 instances mediated by a qeq relation to permit quantifiers to scope
 inside or outside.
 
-    if_x_then(ARG1 h1, ARG2 h2)
-    h3:_(ARG0 e1)
-    h4:_(ARG0 e2)
+    if_x_then[ARG1 h1, ARG2 h2]
+    h3:[ARG0 e1]
+    h4:[ARG0 e2]
 
     { h1 =q h3, h2 =q h4 }
 
