@@ -52,8 +52,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                  14:30-15:00                   |         Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: Petya)         |
 |           15:00-15:30 *Coffee Break*           |                                                                                                        |
 |  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                        |
-|                  15:00-15:25                   |        NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)         |
-|                  15:25-15:35                   |                           Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                            |
+|                  15:00-15:10                   |                           Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                            |
+|                  15:10-15:35                   |        NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)         |
 |                  15:35-16:20                   | Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael) |
 |                  16:20-16:50                   |                         Discussion: Valence (Moderator: Petya, Scribe: Antske)                         |
 |                  16:50-17:00                   |           Shallow NLP tools (lemmatizer, tokenizer, chunker) with ACE and ERG (Liling; 5+5)            |
