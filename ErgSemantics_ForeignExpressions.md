@@ -21,9 +21,9 @@ integrated into the larger MRS structure.
 
 # MRS Fingerprints
 
-    h0:fw_seq(ARG1 i1, ARG2 i2)
-    h0:_(ARG0 i1)
-    h0:_(ARG0 i2)
+      h0:fw_seq[ARG1 i1, ARG2 i2]
+      h0:[ARG0 i1]
+      h0:[ARG0 i2]
 
 # Interactions
 
