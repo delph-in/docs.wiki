@@ -15,8 +15,6 @@ Moderator: [StephanOepen](StephanOepen); Scribe:
 
 # Questions
 
--   what's the point?
-
 -   recruitment and training of new grammarians;
 
 -   long-term maintenance of complex existing grammars;
@@ -34,3 +32,5 @@ Moderator: [StephanOepen](StephanOepen); Scribe:
 
 -   demonstrating the utility of deeper linguistic analysis in practical
     applications.
+
+-   what's the point?
