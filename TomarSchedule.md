@@ -43,7 +43,7 @@
 |                  11:40-12:00                   |                          Status and Goals for the Thai Grammar (Glenn; 10+10)                          |
 |                  12:00-12:40                   |  Discussion: Scaling up grammars (small to medium, medium to large) (Moderator: Glenn, Scribe: Emily)  |
 |              12:40-13:40 *Lunch*               |                                                                                                        |
-|  13:40-15:00 *Plenary Session 7* (Chair: TBD)  |                                                                                                        |
+|  13:40-15:00 *Plenary Session 7* (Chair: Dan)  |                                                                                                        |
 |                  13:40-14:00                   |                      Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                       |
 |                  14:00-14:20                   |                              Adjectives in the Grammar Matrix (TJ; 10+10)                              |
 |                  14:20-14:30                   |     The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)      |
@@ -68,7 +68,7 @@
 |                         9:55-10:05                          |                                  Interpreting Robot commands Using MRS (Woodley; 5+5)                                   |
 |                         10:05-10:30                         | RDF Triple Stores and a Custom SPARQL Front-End for Searching Meaning Representations (w/demo) (Milen & Stephan; 15+10) |
 |                 10:30-11:00 *Coffee Break*                  |                                                                                                                         |
-|        11:00-12:30 *Plenary Session 10* (Chair: TBD)        |                                                                                                                         |
+|        11:00-12:30 *Plenary Session 10* (Chair: Ann)        |                                                                                                                         |
 |                         11:00-11:30                         |  Extraction and Use of Domain Semantics from NL Sentences using ITA Controlled English (w/mini demo) (David M.; 20+10)  |
 |                         11:30-12:00                         |                      Logic to MRS mapping in the context of [HyperProof](/HyperProof) (Dan; 20+10)                      |
 |                         12:00-12:30                         |        Discussion: Corpus look up tools and approaches, integration with LTDB (Moderator: Francis, Scribe: Bec)         |
