@@ -38,7 +38,7 @@ rather a subgraph of some MRS from some utterance in context.
 The first, used when the subject is referential (non-expletive) has an
 ARG1 role.
 
-    ellipsis_ref(ARG1 x0)
+      ellipsis_ref[ARG1 x0]
 
 This serves two purposes: First, it reflects the fact that the subject
 in such cases will be interpreted as playing some role within the
