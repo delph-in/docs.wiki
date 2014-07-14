@@ -23,6 +23,8 @@ Preparing to contribute to ToE initiative this fall: European Parliament
 proceedings with meta-information and (linguistic) annotation; all coded
 in RDF.
 
+\[to be completed\]
+
 Angelina
 
 Milen Kouylekov
