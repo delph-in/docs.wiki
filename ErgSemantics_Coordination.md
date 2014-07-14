@@ -30,15 +30,15 @@ and that of the conjoined phrase to its right.
 
 Nominal coordination:
 
-    conj_c(ARG0 x1, ARG1 x2, ARG2 x3)
-    _(ARG0 x2)
-    _(ARG0 x3)
+      conj_c[ARG0 x1, ARG1 x2, ARG2 x3]
+      [ARG0 x2]
+      [ARG0 x3]
 
 Non-nominal coordination:
 
-    conj_c(ARG0 e1, ARG1 h2, ARG2 h3)
-    h2:_(ARG0 e4)
-    h3:_(ARG0 e5)
+      conj_c[ARG0 e1, ARG1 h2, ARG2 h3]
+      h2:[ARG0 e4]
+      h3:[ARG0 e5]
 
 # Interactions
 
