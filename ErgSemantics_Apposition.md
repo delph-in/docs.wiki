@@ -31,9 +31,9 @@ simply introduces the two-place appos relation, whose first argument is
 the index of the head NP, and whose second argument is the index of the
 second, appositive NP:
 
-    h0:appos(ARG1 x1, ARG2 x2)
-    _(ARG0 x1)
-    _(ARG0 x2)
+    appos[ARG1 x1, ARG2 x2]
+    [ARG0 x1]
+    [ARG0 x2]
 
 When the modifying nominal is a singular count Nbar lacking a
 determiner, as in the second reference example, the apposition
