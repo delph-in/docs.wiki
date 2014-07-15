@@ -85,10 +85,10 @@ Emily: Would that be a source of possible future grammar engineers?
 Bec: This whole presentation seems to be aimed at the good old days. How
 far back are you thinking? 10 years?
 
-oe: It was surely great 9 years ago. Back then what we did was put
-effort into documenting, packaging, reaching out to others, helping them
-get started, seek funding… Held tutorials with new grammarians to help
-them keep going.
+oe: It was surely great 9 years ago. Back then (and starting in the late
+1990s, actually) what we did was put effort into documenting, packaging,
+reaching out to others, helping them get started, seek funding… Held
+tutorials with new grammarians to help them keep going.
 
 Emily: The best place to start is with our students. I'd like to point
 to Sanghoun and Antske who have moved on and are still here.
@@ -107,18 +107,15 @@ genuine end applications, rather than parsing the PTB. I was actually
 going to ask you a question: I feel pessimistic about computational
 linguistics a community. Compare to that, we're doing quite well.
 
-oe: For my definition of computational linguistics, I worry to. I used
+oe: For my definition of computational linguistics, I worry too. I used
 to think we were a core part of the computational linguistics community
 that seeks to advance our understanding of language through
 computational mechanisms and possibly advance applications.
 
 Liling: Is the LOGON system in any of this future?
 
-oe: That's on the shelf.
-
-Liling: Is it going to stay there?
-
-oe: Oslo not currently working on MT; Francis was the other active user.
+oe: As an MT system? Oslo not currently working on MT; Francis was the
+other active user.
 
 Francis: We haven't in the recent past, but we will in the recent
 future.
@@ -132,7 +129,7 @@ semantics that comes out it very close to the linguistics, and I've got
 to go a long way to get to the domain representations.
 
 oe: Great that you're doing that, and great that you're here. For
-English, I'd agree with Ann that we're in a good place. But what about
+English, I'd agree with Ann that we have a good product. But what about
 other languages?
 
 Woodley: Before we leave English, a lot of progress in the last 10
@@ -213,9 +210,9 @@ that more explicit.
 Woodley: And I'm sure there was some sequence of applications for the
 ERG.
 
-oe: My observation as a bystander to the ERG is also a product of Dan
-being a member of the Unification Underground with the ability to meet
-weekly with Ivan Sag, Tom Wasow, Ann, Rob Malouf, Emily. This
+oe: My observation as a bystander to the ERG, it is also a product of
+Dan being a member of the Unification Underground with the ability to
+meet weekly with Ivan Sag, Tom Wasow, Ann, Rob Malouf, Emily. This
 configuration of people around Dan working together with him for more
 than a decade. Harder to pull off nowadays; part of my concern.
 
