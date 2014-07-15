@@ -32,9 +32,9 @@ complement of the copula. Quasi-modal infinitival examples:
 
 # MRS Fingerprints
 
-    h0:with_p(ARG1 e2, ARG2 x3)
-    h0:_(ARG0 e2)
-    h0:_(ARG0 x3)
+      h:with_p[ARG1 e, ARG2 x]
+      h:[ARG0 e]
+      h:[ARG0 x]
 
 # Interactions
 
