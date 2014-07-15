@@ -40,7 +40,7 @@ Vocatives as analyzed by the ERG are characterized by the presence of
 the addressee predicate, linking the instance from the NP to the
 situation denoted by the rest of the sentence:
 
-    addressee(ARG1 x0, ARG2 e1)
+      addressee[ARG1 x, ARG2 e]
 
 # Interactions
 
