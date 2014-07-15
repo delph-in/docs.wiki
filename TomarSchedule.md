@@ -31,34 +31,34 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 | 18:00-19:30 *Guided Walking Tour of Medieval Tomar* |                                                                                                                                                                                 |
 |                                                     |                                                                                                                                                                                 |
 
-|                                                |                                                                                                                                          |
-|:----------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------:|
-|              **Tuesday 15 July**               |                                                                                                                                          |
-| 9:00-10:30 *Plenary Session 5* (Chair: Antske) |                                                                                                                                          |
-|                   9:00-9:20                    |             [Update on Full-Forest Treebank and ‘Top-500 Loss Rate’](http://www.delph-in.net/2014/fftb.pdf) (Woodley; 10+10)             |
-|                   9:20-9:50                    |       [Intrinsic and Extrinsic Evaluation of a Deep Lexical Type Supertagger](http://www.delph-in.net/2014/joao.pdf) (Joao; 20+10)       |
-|                   9:50-10:30                   |                Discussion: Parse Ranking, Reliability/Stability of Evaluation Metrics (Moderator: Bec, Scribe: Angelina)                 |
-|           10:30-11:00 *Coffee Break*           |                                                                                                                                          |
-|  11:00-12:40 *Plenary Session 6* (Chair: Bec)  |                                                                                                                                          |
-|                  11:00-11:20                   |                              [Focus Case in Yukaghir](http://www.delph-in.net/2014/olga.pdf) (Olga; 10+10)                               |
-|                  11:20-11:40                   |                 [Creating a Small DELPH-IN Grammar for Nanti](http://www.delph-in.net/2014/david.pdf) (David I.; 10+10)                  |
-|                  11:40-12:00                   |                      [Status and Goals for the Thai Grammar](http://www.delph-in.net/2014/thai.pdf) (Glenn; 10+10)                       |
-|                  12:00-12:40                   |       Discussion: [Scaling up grammars (small to medium, medium to large)](TomarGrammarScaleUp) (Moderator: Glenn, Scribe: Emily)        |
-|              12:40-13:40 *Lunch*               |                                                                                                                                          |
-|  13:40-15:00 *Plenary Session 7* (Chair: Dan)  |                                                                                                                                          |
-|                  13:40-14:00                   |                 [Verbal Polysemy and Multiword Expressions](http://www.delph-in.net/2014/sanghoun.pdf) (Sanghoun; 10+10)                 |
-|                  14:00-14:20                   |                          [Adjectives in the Grammar Matrix](http://www.delph-in.net/2014/tj.pdf) (T.J.; 10+10)                           |
-|                  14:20-14:30                   | [The Grammar Matrix in Individual Grammars (What is Used, What has been Changed)](http://www.delph-in.net/2014/matrix.pdf) (Antske; 5+5) |
-|                  14:30-15:00                   |     [Discussion: CLIMBING ON: Making CLIMB Easier to Use](http://www.delph-in.net/2014/climb.pdf) (Moderator: Antske, Scribe: Petya)     |
-|           15:00-15:30 *Coffee Break*           |                                                                                                                                          |
-|  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                                                          |
-|                  15:00-15:10                   |                              [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                               |
-|                  15:10-15:35                   |                         NTU Multi-lingual Corpus and Cross-Lingual Fun (Francis; 15+10: Scribe if needed: Luis)                          |
-|                  15:35-16:20                   |                  Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                  |
-|                  16:20-16:50                   |                                          Discussion: Valence (Moderator: Petya, Scribe: Antske)                                          |
-|                  16:50-17:00                   |     [Shallow NLP Tools (Lemmatizer, Tokenizer, Chunker) with ACE and the ERG](http://www.delph-in.net/2014/liling.pdf) (Liling; 5+5)     |
-|                  17:00-17:30                   |                                Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe: Glenn)                                |
-|                                                |                                                                                                                                          |
+|                                                |                                                                                                                                                       |
+|:----------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------:|
+|              **Tuesday 15 July**               |                                                                                                                                                       |
+| 9:00-10:30 *Plenary Session 5* (Chair: Antske) |                                                                                                                                                       |
+|                   9:00-9:20                    |                   [Update on Full-Forest Treebank and ‘Top-500 Loss Rate’](http://www.delph-in.net/2014/fftb.pdf) (Woodley; 10+10)                    |
+|                   9:20-9:50                    |             [Intrinsic and Extrinsic Evaluation of a Deep Lexical Type Supertagger](http://www.delph-in.net/2014/joao.pdf) (Joao; 20+10)              |
+|                   9:50-10:30                   | [Discussion](http://www.delph-in.net/2014/metrics.pdf): Parse Ranking, Reliability/Stability of Evaluation Metrics (Moderator: Bec, Scribe: Angelina) |
+|           10:30-11:00 *Coffee Break*           |                                                                                                                                                       |
+|  11:00-12:40 *Plenary Session 6* (Chair: Bec)  |                                                                                                                                                       |
+|                  11:00-11:20                   |                                     [Focus Case in Yukaghir](http://www.delph-in.net/2014/olga.pdf) (Olga; 10+10)                                     |
+|                  11:20-11:40                   |                        [Creating a Small DELPH-IN Grammar for Nanti](http://www.delph-in.net/2014/david.pdf) (David I.; 10+10)                        |
+|                  11:40-12:00                   |                             [Status and Goals for the Thai Grammar](http://www.delph-in.net/2014/thai.pdf) (Glenn; 10+10)                             |
+|                  12:00-12:40                   |              Discussion: [Scaling up grammars (small to medium, medium to large)](TomarGrammarScaleUp) (Moderator: Glenn, Scribe: Emily)              |
+|              12:40-13:40 *Lunch*               |                                                                                                                                                       |
+|  13:40-15:00 *Plenary Session 7* (Chair: Dan)  |                                                                                                                                                       |
+|                  13:40-14:00                   |                       [Verbal Polysemy and Multiword Expressions](http://www.delph-in.net/2014/sanghoun.pdf) (Sanghoun; 10+10)                        |
+|                  14:00-14:20                   |                                 [Adjectives in the Grammar Matrix](http://www.delph-in.net/2014/tj.pdf) (T.J.; 10+10)                                 |
+|                  14:20-14:30                   |       [The Grammar Matrix in Individual Grammars (What is Used, What has been Changed)](http://www.delph-in.net/2014/matrix.pdf) (Antske; 5+5)        |
+|                  14:30-15:00                   |           [Discussion: CLIMBING ON: Making CLIMB Easier to Use](http://www.delph-in.net/2014/climb.pdf) (Moderator: Antske, Scribe: Petya)            |
+|           15:00-15:30 *Coffee Break*           |                                                                                                                                                       |
+|  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                                                                       |
+|                  15:00-15:10                   |                                     [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                                     |
+|                  15:10-15:35                   |                                NTU Multi-lingual Corpus and Cross-Lingual Fun (Francis; 15+10: Scribe if needed: Luis)                                |
+|                  15:35-16:20                   |                        Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                         |
+|                  16:20-16:50                   |                                                Discussion: Valence (Moderator: Petya, Scribe: Antske)                                                 |
+|                  16:50-17:00                   |           [Shallow NLP Tools (Lemmatizer, Tokenizer, Chunker) with ACE and the ERG](http://www.delph-in.net/2014/liling.pdf) (Liling; 5+5)            |
+|                  17:00-17:30                   |                                      Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe: Glenn)                                       |
+|                                                |                                                                                                                                                       |
 
 |                                                             |                                                                                                                         |
 |:-----------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------:|
