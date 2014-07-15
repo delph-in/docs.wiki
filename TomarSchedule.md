@@ -52,12 +52,12 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                  14:30-15:00                   |           [Discussion: CLIMBING ON: Making CLIMB Easier to Use](http://www.delph-in.net/2014/climb.pdf) (Moderator: Antske, Scribe: Petya)            |
 |           15:00-15:30 *Coffee Break*           |                                                                                                                                                       |
 |  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                                                                       |
-|                  15:00-15:10                   |                                     [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                                     |
-|                  15:10-15:35                   |                                NTU Multi-lingual Corpus and Cross-Lingual Fun (Francis; 15+10: Scribe if needed: Luis)                                |
-|                  15:35-16:20                   |                        Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                         |
-|                  16:20-16:50                   |                                                Discussion: Valence (Moderator: Petya, Scribe: Antske)                                                 |
-|                  16:50-17:00                   |           [Shallow NLP Tools (Lemmatizer, Tokenizer, Chunker) with ACE and the ERG](http://www.delph-in.net/2014/liling.pdf) (Liling; 5+5)            |
-|                  17:00-17:30                   |                                      Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe: Glenn)                                       |
+|                  15:30-15:40                   |                                     [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                                     |
+|                  15:40-16:05                   |                                NTU Multi-lingual Corpus and Cross-Lingual Fun (Francis; 15+10: Scribe if needed: Luis)                                |
+|                  16:05-16:50                   |                        Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                         |
+|                  16:50-17:20                   |                                                Discussion: Valence (Moderator: Petya, Scribe: Antske)                                                 |
+|                  17:20-17:30                   |           [Shallow NLP Tools (Lemmatizer, Tokenizer, Chunker) with ACE and the ERG](http://www.delph-in.net/2014/liling.pdf) (Liling; 5+5)            |
+|                  17:30-18:00                   |                                      Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe: Glenn)                                       |
 |                                                |                                                                                                                                                       |
 
 |                                                             |                                                                                                                         |
