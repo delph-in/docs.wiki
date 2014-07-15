@@ -1,5 +1,6 @@
-Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe:
-Glenn)
+# Discussion: Shallow Tools, Deep Grammar
+
+(Moderator: Liling, Scribe: Glenn)
 
 -   Other than parsing, how can DELPH-IN tools interact with the wider
     NLP task/application driven world?
