@@ -56,7 +56,7 @@ an entity (not just an event):
 
 # MRS Fingerprints
 
-    loc_nonsp(ARG1 i1, ARG2 x2)
+    loc_nonsp[ARG1 i, ARG2 x]
 
 # Interactions
 
