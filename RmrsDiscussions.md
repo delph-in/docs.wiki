@@ -152,4 +152,4 @@ is probably only partial, and additional links are welcome.
 -   From the [Tomar Summit](TomarSchedule), July 2014
 
     -   [A discussion of DELPH-IN MRS conventions and MRS formal
-        wellformedness constraints](/TomarRmrsWellformedness)
+        wellformedness constraints](TomarMrsWellformedness)
