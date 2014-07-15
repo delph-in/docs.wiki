@@ -52,10 +52,10 @@ the corresponding nominal predicate of the construction:
 
 # MRS Fingerprints
 
-    _:quant(ARG0 x1, RSTR h2, BODY h3)
-    h4:_(ARG0 x1)
+      quant[ARG0 x, RSTR h2, BODY h3]
+      h4:[ARG0 x]
 
-    { h2 =q h4 }
+      { h2 =q h4 }
 
 # Interactions
 
