@@ -64,7 +64,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |:-----------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 |                    **Wednesday 16 July**                    |                                                                                                                         |
 |      9:00-10:30 *Plenary Session 9* (Chair: Berthold)       |                                                                                                                         |
-|                          9:00-9:25                          |                                                    Business meeting                                                     |
+|                          9:00-9:25                          |                                                  Business meeting (oe)                                                  |
 |                          9:25-9:45                          |                                   Reflections on Variations in Text Type (Bec; 10+10)                                   |
 |                          9:45-9:55                          |                          Simple Negation Scope Resolution through Deep Parsing (Woodley; 5+5)                           |
 |                         9:55-10:05                          |                                  Interpreting Robot commands Using MRS (Woodley; 5+5)                                   |
