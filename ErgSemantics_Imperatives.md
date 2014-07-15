@@ -15,8 +15,8 @@ or requests, i.e. have a directive interpretation (which arguably is
 The eventuality introduced by the imperative verb has a marked sentence
 force and is further constrained to the present tense.
 
-      pron(ARG0 x [PERS 2])
-      _(ARG0 e [SF comm, TENSE pres], ARG1 x)
+      pron[ARG0 x {PERS 2}]
+      [ARG0 e {SF comm, TENSE pres}, ARG1 x]
 
 Unless the syntactic subject is overtly expressed, the ERG will insert a
 second-person ‘zero’ pronoun (marked as \[PRONTYPE zero\_pron\]). If we
