@@ -32,7 +32,7 @@ discussed under the heading \`Compositional Number Names.'
 Analyses of strings involving this phenomenon are characterized by the
 EP num\_seq.
 
-    num_seq(L-INDEX x1, R-INDEX x2)
+      num_seq[L-INDEX x1, R-INDEX x2]
 
 The variables x1 and x2 above are shared either with the ARG0 of card
 predicates or the ARG0 of another num\_seq; like with coordination,
