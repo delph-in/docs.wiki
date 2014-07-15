@@ -26,9 +26,9 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                     14:30-15:00                     |               Discussion: [The Future of DELPH-IN (And the Larger Unification Underground): Recruitment and Outreach](TomarFuture) (Moderator: oe, Scribe: Emily)               |
 |             15:00-15:30 *Coffee Break*              |                                                                                                                                                                                 |
 |  15:30-17:00 *Plenary Session 4* (Chair: Sanghoun)  |                                                                                                                                                                                 |
-|                     15:30-15:50                     |                                         [Bilingual alignment of MRS subgraphs](http://www.delph-in.net/2014/mike.pdf) (Michael; 15+10)                                          |
+|                     15:30-15:50                     |                                         [Bilingual Alignment of MRS Subgraphs](http://www.delph-in.net/2014/mike.pdf) (Michael; 15+10)                                          |
 |                     15:50-17:00                     |          Discussion: [MRS Well-Formedness, MRS Isomorphism](TomarMrsWellformedness) ([Slides](http://www.delph-in.net/2014/mrs.pdf)) (Moderator: Glenn, Scribe: Emily)          |
-| 18:00-19:30 *Guided walking tour of medieval Tomar* |                                                                                                                                                                                 |
+| 18:00-19:30 *Guided Walking Tour of Medieval Tomar* |                                                                                                                                                                                 |
 |                                                     |                                                                                                                                                                                 |
 
 |                                                |                                                                                                                                          |
@@ -36,8 +36,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |              **Tuesday 15 July**               |                                                                                                                                          |
 | 9:00-10:30 *Plenary Session 5* (Chair: Antske) |                                                                                                                                          |
 |                   9:00-9:20                    |             [Update on Full-Forest Treebank and ‘Top-500 Loss Rate’](http://www.delph-in.net/2014/fftb.pdf) (Woodley; 10+10)             |
-|                   9:20-9:50                    |       [Intrinsic and extrinsic evaluation of a deep lexical type supertagger](http://www.delph-in.net/2014/joao.pdf) (Joao; 20+10)       |
-|                   9:50-10:30                   |                   Discussion: Parse ranking, reliability/stability of eval metrics (Moderator: Bec, Scribe: Angelina)                    |
+|                   9:20-9:50                    |       [Intrinsic and Extrinsic Evaluation of a Deep Lexical Type Supertagger](http://www.delph-in.net/2014/joao.pdf) (Joao; 20+10)       |
+|                   9:50-10:30                   |                Discussion: Parse Ranking, Reliability/Stability of Evaluation Metrics (Moderator: Bec, Scribe: Angelina)                 |
 |           10:30-11:00 *Coffee Break*           |                                                                                                                                          |
 |  11:00-12:40 *Plenary Session 6* (Chair: Bec)  |                                                                                                                                          |
 |                  11:00-11:20                   |                              [Focus Case in Yukaghir](http://www.delph-in.net/2014/olga.pdf) (Olga; 10+10)                               |
@@ -53,11 +53,11 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |           15:00-15:30 *Coffee Break*           |                                                                                                                                          |
 |  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                                                          |
 |                  15:00-15:10                   |                              [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                               |
-|                  15:10-15:35                   |                         NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)                          |
+|                  15:10-15:35                   |                         NTU Multi-lingual Corpus and Cross-Lingual Fun (Francis; 15+10: Scribe if needed: Luis)                          |
 |                  15:35-16:20                   |                  Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                  |
 |                  16:20-16:50                   |                                          Discussion: Valence (Moderator: Petya, Scribe: Antske)                                          |
-|                  16:50-17:00                   |               [Shallow NLP tools (lemmatizer, tokenizer, chunker) with ACE and ERG](https://db.tt/7QaHVfjN) (Liling; 5+5)                |
-|                  17:00-17:30                   |                                Discussion Shallow tools, Deep grammar (Moderator: Liling, Scribe: Glenn)                                 |
+|                  16:50-17:00                   |     [Shallow NLP Tools (Lemmatizer, Tokenizer, Chunker) with ACE and the ERG](http://www.delph-in.net/2014/liling.pdf) (Liling; 5+5)     |
+|                  17:00-17:30                   |                                Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe: Glenn)                                |
 |                                                |                                                                                                                                          |
 
 |                                                             |                                                                                                                         |
