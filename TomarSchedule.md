@@ -57,7 +57,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                  15:35-16:20                   |                  Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                  |
 |                  16:20-16:50                   |                                          Discussion: Valence (Moderator: Petya, Scribe: Antske)                                          |
 |                  16:50-17:00                   |               [Shallow NLP tools (lemmatizer, tokenizer, chunker) with ACE and ERG](https://db.tt/7QaHVfjN) (Liling; 5+5)                |
-|                  17:00-17:30                   |                                 Discussion Shallow tools, Deep grammar (Moderator: Liling, Scribe: TBD)                                  |
+|                  17:00-17:30                   |                                Discussion Shallow tools, Deep grammar (Moderator: Liling, Scribe: Glenn)                                 |
 |                                                |                                                                                                                                          |
 
 |                                                             |                                                                                                                         |
