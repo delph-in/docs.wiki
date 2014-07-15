@@ -15,7 +15,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |             10:30-11:00 *Coffee Break*              |                                                                                                                                                                                 |
 |   11:00-12:30 *Plenary Session 2* (Chair: Petya)    |                                                                                                                                                                                 |
 |                     11:00-11:20                     |                                                 [Site Update: Lisbon](http://www.delph-in.net/2014/lisbon.pdf) (Antonio; 15+5)                                                  |
-|                     11:20-11:35                     |                                                                        Site Update: UiO (Stephan; 10+5)                                                                         |
+|                     11:20-11:35                     |                                                               [Site Update: UiO](LtgOslo_Delphin) (Stephan; 10+5)                                                               |
 |                     11:35-11:55                     |                                                [Site Update: Melbourne](http://www.delph-in.net/2014/melbourne.pdf) (Tim; 15+5)                                                 |
 |                     11:55-12:10                     |                                                [Site Update: The Abbey](http://www.delph-in.net/2014/abbey.pdf) (Woodley; 10+5)                                                 |
 |                     12:10-12:30                     |                                                                       Site Update: Cambridge (Ann; 15+5)                                                                        |
@@ -52,7 +52,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                  14:30-15:00                   |                    Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: Petya)                    |
 |           15:00-15:30 *Coffee Break*           |                                                                                                                              |
 |  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                                              |
-|                  15:00-15:10                   |                                      Open Multilingual [WordNet](/WordNet) (Luis; 5+5)                                       |
+|                  15:00-15:10                   |                        [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                         |
 |                  15:10-15:35                   |                   NTU Multi-lingual Corpus and cross-lingual fun (Francis; 15+10: Scribe if needed: Luis)                    |
 |                  15:35-16:20                   |            Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)            |
 |                  16:20-16:50                   |                                    Discussion: Valence (Moderator: Petya, Scribe: Antske)                                    |
