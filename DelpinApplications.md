@@ -12,3 +12,10 @@ code, where available, but not limited to work that has been published.
 -   Kramer, Jared and Clara Gordon. 2014. Improvement of a Naive Bayes
     Sentiment Classifier Using MRS-Based Features. Proceedings of
     Starsem 2014.
+
+## Coreference Resolution
+
+-   Trimble, T.J., with Ryan Aldrich. 2014. Towards Augmenting
+    Coreference Resolution with a Broad Coverage Precision Grammar.
+    Unpublished Manuscript.
+    <https://www.sharelatex.com/project/532496c42cea05d77600078a?r=025715bd&rs=ps&rm=d>
