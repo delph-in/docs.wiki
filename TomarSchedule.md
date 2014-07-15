@@ -160,6 +160,6 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 -   [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
 
--   TJTrimble (consumer): CLIMB
+-   [AntskeFokkens](AntskeFokkens): CLIMB
 
 -   [FrancisBond](FrancisBond): setting up MT
