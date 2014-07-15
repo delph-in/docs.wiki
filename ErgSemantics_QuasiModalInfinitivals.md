@@ -39,10 +39,10 @@ clause.
 
 # MRS Fingerprints
 
-    eventuality(ARG1 h1)
-    h2:_(ARG0 e)
+      eventuality[ARG1 h1]
+      h2:[ARG0 e]
 
-    { h1 =q h2 }
+      { h1 =q h2 }
 
 # Interactions
 
@@ -53,7 +53,7 @@ clause.
 
 # Grammar Version
 
-ERG 1212
+ERG 1212 (but there actually is no qeq there)
 
 # References
 
