@@ -13,11 +13,13 @@ DELPH-IN capitalizes on
 
 -   **linguistic precision**: DELPH-IN continues the tradition of
     declarative (unification- or constraint-based) formal grammar, with
-    a
+    deep roots in [Head-Driven Phrase Structure
+    Grammar](http://hpsg.stanford.edu) (HPSG).
 
--   **integrating syntax and semantics**:
+-   **integrating syntax and semantics**: DELPH-IN aims to
 
--   **scale** and **useability**:
+-   **scale** and **useability**: DELPH-IN targets ‘realistic’ language
+    data, enabling the analysis of running text
 
 -   **sustainability**:
 
