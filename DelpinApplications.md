@@ -6,3 +6,9 @@ resources in various applications, with links to publications and source
 code, where available, but not limited to work that has been published.
 
 # Applications
+
+## Sentiment Analysis
+
+-   Kramer, Jared and Clara Gordon. 2014. Improvement of a Naive Bayes
+    Sentiment Classifier Using MRS-Based Features. Proceedings of
+    Starsem 2014.
