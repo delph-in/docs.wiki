@@ -51,7 +51,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                  14:20-14:30                   |       [The Grammar Matrix in Individual Grammars (What is Used, What has been Changed)](http://www.delph-in.net/2014/matrix.pdf) (Antske; 5+5)        |
 |                  14:30-15:00                   |           [Discussion: CLIMBING ON: Making CLIMB Easier to Use](http://www.delph-in.net/2014/climb.pdf) (Moderator: Antske, Scribe: Petya)            |
 |           15:00-15:30 *Coffee Break*           |                                                                                                                                                       |
-|  15:30-17:30 *Plenary Session 8* (Chair: Tim)  |                                                                                                                                                       |
+|  15:30-18:00 *Plenary Session 8* (Chair: Tim)  |                                                                                                                                                       |
 |                  15:30-15:40                   |                                     [Open Multilingual WordNet](http://www.delph-in.net/2014/omw.pdf) (Luis; 5+5)                                     |
 |                  15:40-16:05                   |                                NTU Multi-lingual Corpus and Cross-Lingual Fun (Francis; 15+10: Scribe if needed: Luis)                                |
 |                  16:05-16:50                   |                        Discussion: Lexical Semantics, Connecting to 3rd Party Resources (Moderator: Francis, Scribe: Michael)                         |
