@@ -46,7 +46,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                  12:00-12:40                   |             Discussion: Scaling up grammars (small to medium, medium to large) (Moderator: Glenn, Scribe: Emily)             |
 |              12:40-13:40 *Lunch*               |                                                                                                                              |
 |  13:40-15:00 *Plenary Session 7* (Chair: Dan)  |                                                                                                                              |
-|                  13:40-14:00                   |                                 Verbal Polysemy and Multiword Expressions (Sanghoun; 10+10)                                  |
+|                  13:40-14:00                   |           [Verbal Polysemy and Multiword Expressions](http://www.delph-in.net/2014/sanghoun.pdf) (Sanghoun; 10+10)           |
 |                  14:00-14:20                   |                                         Adjectives in the Grammar Matrix (TJ; 10+10)                                         |
 |                  14:20-14:30                   |                The Grammar Matrix in individual grammars (what is used, what has been changed) (Antske; 5+5)                 |
 |                  14:30-15:00                   |                    Discussion: CLIMBING ON: Making CLIMB easier to use (Moderator: Antske, Scribe: Petya)                    |
