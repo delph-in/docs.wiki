@@ -53,7 +53,7 @@ This phenomenon is characterized by the appearance of generic\_entity in
 the MRS. This EP is meant to serve as a cue to further processing
 components that there is anaphora resolution to be carried out.
 
-    generic_entity(ARG0 x1)
+    generic_entity[ARG0 x]
 
 # Interactions
 
