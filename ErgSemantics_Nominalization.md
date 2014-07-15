@@ -37,10 +37,10 @@ nominalized to introduce the expected nominal entity.
 
 # MRS Fingerprints
 
-    h0:nominalization(ARG0 x1, ARG1 h1)
-    h2:_(ARG0 e)
+      h0:nominalization[ARG0 x, ARG1 h1]
+      h2:[ARG0 e]
 
-    { h1 =q h2 }
+      { h1 =q h2 }
 
 # Interactions
 
@@ -78,7 +78,8 @@ nominalized to introduce the expected nominal entity.
 
 # Grammar Version
 
--   1212
+-   1212 (but it appears there is no =q between the nominalization and
+    its argument)
 
 # More Information
 
