@@ -32,10 +32,15 @@
 
 -   Gautam Sengupta's courses, University of Hyderabad
 
--   [Francis Bond's course](http://www3.ntu.edu.sg/home/fcbond/hg7021/),
-    Nanyang Technological University
+-   [Francis Bond's
+    course](http://compling.hss.ntu.edu.sg/courses/hg7021/), Nanyang
+    Technological University (similar to Emily's)
 
 ## Syntactic Theory
 
-\* [Emily Bender's course](http://courses.washington.edu/ling566),
-University of Washington
+-   [Emily Bender's course](http://courses.washington.edu/ling566),
+    University of Washington
+
+-   [Francis Bond's
+    course](http://compling.hss.ntu.edu.sg/courses/hg4041/), Nanyang
+    Technological University (similar to Emily's)
