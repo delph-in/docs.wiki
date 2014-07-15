@@ -43,11 +43,11 @@ modifiers is more readily seen.
 
 # MRS Fingerprints
 
-    subord(ARG1 h1, ARG2 h2)
-    h3:_(ARG0 e1)
-    h4:_(ARG0 e2)
+      subord[ARG1 h1, ARG2 h2]
+      h3:[ARG0 e1]
+      h4:[ARG0 e2]
 
-    { h1 =q h3, h2 =q h4 }
+      { h1 =q h3 h2 =q h4 }
 
 # Interactions
 
