@@ -149,8 +149,7 @@ is probably only partial, and additional links are welcome.
     -   [Should deverbal nouns take an ARG1 corresponding to the
         verb's?](TheAbbey_Chrysalis2014DeverbalNouns)
 
--   From the \[\[[TomarSchedule](TomarSchedule)\|Tomar Summit\], July
-    2014
+-   From the [Tomar Summit](TomarSchedule), July 2014
 
     -   [A discussion of DELPH-IN MRS conventions and MRS formal
         wellformedness constraints](/TomarRmrsWellformedness)
