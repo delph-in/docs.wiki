@@ -27,7 +27,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |             15:00-15:30 *Coffee Break*              |                                                                                                                                                                                 |
 |  15:30-17:00 *Plenary Session 4* (Chair: Sanghoun)  |                                                                                                                                                                                 |
 |                     15:30-15:50                     |                                         [Bilingual alignment of MRS subgraphs](http://www.delph-in.net/2014/mike.pdf) (Michael; 15+10)                                          |
-|                     15:50-17:00                     |                 [Discussion: MRS Well-Formedness (RmrsWellformedness), MRS Isomorphism](http://www.delph-in.net/2014/mrs.pdf) (Moderator: Glenn, Scribe: Emily)                 |
+|                     15:50-17:00                     |          Discussion: [MRS Well-Formedness, MRS Isomorphism](TomarMrsWellformedness) ([Slides](http://www.delph-in.net/2014/mrs.pdf)) (Moderator: Glenn, Scribe: Emily)          |
 | 18:00-19:30 *Guided walking tour of medieval Tomar* |                                                                                                                                                                                 |
 |                                                     |                                                                                                                                                                                 |
 
