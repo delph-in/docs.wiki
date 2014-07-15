@@ -18,4 +18,4 @@ code, where available, but not limited to work that has been published.
 -   Trimble, T.J., with Ryan Aldrich. 2014. Towards Augmenting
     Coreference Resolution with a Broad Coverage Precision Grammar.
     Unpublished Manuscript.
-    <https://www.sharelatex.com/project/532496c42cea05d77600078a?r=025715bd&rs=ps&rm=d>
+    <http://www.trimbleworks.us/papers/coreference.pdf>
