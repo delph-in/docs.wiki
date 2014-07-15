@@ -23,9 +23,9 @@ from the measure phrase and the ARG0 value from the adjective.
 
 # MRS Fingerprints
 
-    h0:measure(ARG0 e1, ARG1 e2, ARG2 x3)
-    h0:_(ARG0 e2)
-    h1:_(ARG0 x3)
+      h0:measure[ARG0 e1, ARG1 e2, ARG2 x]
+      h0:[ARG0 e2]
+      h1:[ARG0 x]
 
 # Interactions
 
