@@ -2,7 +2,7 @@ See also: [RmrsWellformedness](RmrsWellformedness)
 
 Glenn intro: Are MRSs which correspond to fragmented graphs well-formed?
 Ex: *Nearly every dog barked*. (see
-\[\[\|[http://www.delph-in.net/2014/mrs.pdf\|slides…](http://www.delph-in.net/2014/mrs.pdf%7Cslides…)\]\])
+[slides…](http://www.delph-in.net/2014/mrs.pdf))
 
 Emily: This came in part from a discussion at UW where we wished for a
 checklist of things that can be asserted to be true of ERG-MRS or
