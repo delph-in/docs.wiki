@@ -1,11 +1,15 @@
 Discussion: Shallow Tools, Deep Grammar (Moderator: Liling, Scribe:
-Glenn) • Other than parsing, how can DELPH-IN tools interact with the
-wider NLP task/application driven world? • Using supertags/uebertags as
-feature sets for classification based NLP task? • Creating a super
-flattened / simplified token-annotation based parse output • Reviving
-LOGON, encouraging more DELPH-IN based MT system? • Using MRS as feature
-sets for semantic related task? • WSD, Entity linking, Knowledge Base
-Population with DELPH-IN?
+Glenn)
+
+-   Other than parsing, how can DELPH-IN tools interact with the wider
+    NLP task/application driven world?
+-   Using supertags/uebertags as feature sets for classification based
+    NLP task?
+-   Creating a super flattened / simplified token-annotation based parse
+    output
+-   Reviving LOGON, encouraging more DELPH-IN based MT system?
+-   Using MRS as feature sets for semantic related task?
+-   WSD, Entity linking, Knowledge Base Population with DELPH-IN?
 
 Bec: Ubertagging gives you full tag plus lexical type. It predicts a
 type of ERG tokenization. Stephan: Ubertagging is Supertagging++ in that
