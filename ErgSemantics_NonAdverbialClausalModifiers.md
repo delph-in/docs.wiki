@@ -47,7 +47,7 @@ modifiers is more readily seen.
       h3:[ARG0 e1]
       h4:[ARG0 e2]
 
-      { h1 =q h3 h2 =q h4 }
+      { h1 =q h3, h2 =q h4 }
 
 # Interactions
 
