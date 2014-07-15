@@ -94,7 +94,10 @@ Bec: Perhaps the problem is that we do not have a clear definition of a
 domain. The unsatisfiying definition of domain we arrive at in these
 experiments is sentence length.
 
-Emily: take out sentences beyond some sentence length.
+Emily: To play devil's advocate for a bit: You say you're looking for
+differences between domains, and it seems like you've found one in
+sentence length. Maybe what you want is a way to acknowledge that, and
+then take it out so you can see what other differences there are?
 
 Bec: is thinking to pick sentences of the same length from different
 domains and see results for them
