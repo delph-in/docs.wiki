@@ -3,7 +3,7 @@
 ## Grammar Engineering (with the Matrix)
 
 -   [Emily Bender's course](http://courses.washington.edu/ling567),
-    University of Washington
+    University of Washington, nearly annually since 2004
 
 -   [Petter Haugereid's
     course](http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html),
@@ -35,6 +35,16 @@
 -   [Francis Bond's
     course](http://compling.hss.ntu.edu.sg/courses/hg7021/), Nanyang
     Technological University (similar to Emily's)
+
+## Grammar Engineering (non-Matrix)
+
+-   Dan Flickinger (often with Stephan Oepen) at Stanford University:
+    [2003](http://lingo.stanford.edu/courses/03/ge/),
+    [2004](http://lingo.stanford.edu/courses/04/ge/),
+    [2005](http://lingo.stanford.edu/courses/05/ge/),
+    [2007](http://lingo.stanford.edu/courses/07/ge/),
+    [2008](http://lingo.stanford.edu/courses/08/ge/),
+    [2009](http://lingo.stanford.edu/courses/09/ge/)
 
 ## Syntactic Theory
 
