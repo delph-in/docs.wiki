@@ -37,7 +37,7 @@ devices are indenspensible:
 -   implications with complex antecedents
 -   cyclic feature structures
 -   macros (aka templates)
--   a more expressive morphological componet
+-   a more expressive morphological component
 
 From an in-depth discussion that Stephan had with Stefan, formalism
 differences are a major obstacle to collaboration with the CoreGram
