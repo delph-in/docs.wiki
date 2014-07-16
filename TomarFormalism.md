@@ -27,10 +27,10 @@ In comparison to [CoreGram](/CoreGram), several DELPH-IN grammars have
 much broader coverage, and can be processed magnitudes more efficiently.
 
 Stefan Mueller
-[argues](http://hpsg.fu-berlin.de/~stefan/Pub/coregram.pdf) that, in
-order to allow “rather direct implementation of analyses that are
-proposed by theoretical linguists”, the following descriptive devices
-are indenspensible:
+[argues](http://hpsg.fu-berlin.de/~stefan/Pub/coregram.pdf) (forcefully)
+that, in order to allow “rather direct implementation of analyses that
+are proposed by theoretical linguists”, the following descriptive
+devices are indenspensible:
 
 -   phonologically empty elements
 -   relational constraints
@@ -38,3 +38,18 @@ are indenspensible:
 -   cyclic feature structures
 -   macros (aka templates)
 -   a more expressive morphological componet
+
+From an in-depth discussion that Stephan had with Stefan, formalism
+differences are a major obstacle to collaboration with the CoreGram
+group and, possibly, also a barrier to establishing agreement within the
+larger HPSG community on the ‘standard’ approach and infrastructure for
+computational grammar engineering.
+
+Do we feel like revisiting the DELPH-IN reference formalism, presumably
+in a spirit of backwards-compatible, monotonic extension?
+
+Are any of the above devices (strongly) attractive to DELPH-IN members?
+
+Would we know how to implement them (with reasonable efficiency)?
+
+# Discussion Notes
