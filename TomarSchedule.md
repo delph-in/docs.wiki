@@ -119,7 +119,9 @@ absolutely won't work for you.**
 1.  [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
     Packing
 
-2.  [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
+2.  [AntskeFokkens](AntskeFokkens): CLIMB +
+    [MichaelGoodman](MichaelGoodman): [SinGram](/SinGram) +
+    [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
     Related Languages
 
 3.  [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
@@ -146,9 +148,15 @@ absolutely won't work for you.**
 10. [DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen):
     semantics of names
 
-11. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
-    towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
-    etc., likely using CLIMB
+11. [StephanOepen](StephanOepen): Formalism Revisions: Implications,
+    Relational Constraints
+
+12. [RebeccaDridan](RebeccaDridan): Ubertagging (Introduction)
+
+13. [GlennSlayden](GlennSlayden): Lagrange Multipliers
+
+14. [WoodleyPackard](/WoodleyPackard): Future Shared Tasks Winning
+    Alliances
 
 ## Demonstrations
 
@@ -169,18 +177,7 @@ absolutely won't work for you.**
 2.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
 
-3.  CLIMB ([AntskeFokkens](AntskeFokkens))
-
 ## Last-Minute Nominations
-
-1.  [StephanOepen](StephanOepen): Formalism Revisions: Implications,
-    Relational Constraints
-
-2.  [RebeccaDridan](RebeccaDridan): Ubertagging (Introduction)
-
-3.  Lagrange Multipliers
-
-4.  Future Shared Tasks Alliances
 
 ## SIG scheduling thoughts
 
