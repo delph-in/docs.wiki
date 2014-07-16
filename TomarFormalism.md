@@ -52,4 +52,8 @@ Are any of the above devices (strongly) attractive to DELPH-IN members?
 
 Would we know how to implement them (with reasonable efficiency)?
 
+As background, here are some slides from an earlier
+[discussion](http://www.delph-in.net/2006/formalism.pdf) in a similar
+spirit.
+
 # Discussion Notes
