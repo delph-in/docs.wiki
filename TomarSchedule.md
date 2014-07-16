@@ -163,7 +163,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
     -   Interested in participating:
 
-11. Treebanker conference (LPP)
+11. [EmilyBender](EmilyBender): Treebanker conference (LPP)
+
     -   Interested in participating:
 
 12. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
