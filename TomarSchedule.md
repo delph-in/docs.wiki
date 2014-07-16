@@ -141,7 +141,7 @@ absolutely won't work for you.**
 
 9.  [EmilyBender](EmilyBender): Treebanker conference (LPP)
 
-10. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
+10. [DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen):
     semantics of names
 
 11. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
