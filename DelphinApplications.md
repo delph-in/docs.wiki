@@ -19,3 +19,9 @@ code, where available, but not limited to work that has been published.
     Coreference Resolution with a Broad Coverage Precision Grammar.
     Unpublished Manuscript.
     <http://www.trimbleworks.us/papers/coreference.pdf>
+
+## MRS Alignment
+
+-   Glenn Slayden. 2013. Singular value decomposition (SVD) for MRS
+    isomorphism. (unpublished)
+    <http://www.computational-semantics.com/ling575/gslayden-575.pdf>
