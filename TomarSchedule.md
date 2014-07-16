@@ -149,11 +149,6 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 8.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
-    -   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
-        (wishlist)
-
-    -   Tutorial: Setting up MT ([FrancisBond](FrancisBond))
-
     -   Interested in participating:
 
 9.  [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
@@ -195,7 +190,12 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
 ## Tutorials
 
-1.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
+1.  Tutorial: Setting up MT ([FrancisBond](FrancisBond))
+
+    -   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
+        (wishlist)
+
+2.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
 
     -   Interested in participating:
