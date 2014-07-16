@@ -62,7 +62,7 @@ pages over time.
     -   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
         specifications)
 -   Applications
-    -   [DELPH-IN Applications](DelpinApplications)
+    -   [DELPH-IN Applications](DelphinApplications)
 
 # Further Information
 
