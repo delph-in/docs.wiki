@@ -146,6 +146,10 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 -   [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
     semantics of names
 
+-   [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
+    towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
+    etc., likely using CLIMB
+
 ## Demonstrations
 
 -   [DavidInman](/DavidInman) (consumer): ACE
