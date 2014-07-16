@@ -13,10 +13,12 @@
 -   WSD, Entity linking, Knowledge Base Population with DELPH-IN?
 
 Bec: Ubertagging gives you full tag plus lexical type. It predicts a
-type of ERG tokenization. Stephan: Ubertagging is Supertagging++ in that
-it operates over a lattice. Solves Lexical tokenization jointly with
-lexical category assignment. It does this by using lexical categories
-plus the tree of lexical types.
+type of ERG tokenization.
+
+Stephan: Ubertagging is Supertagging++ in that it operates over a
+lattice. Solves Lexical tokenization jointly with lexical category
+assignment. It does this by using lexical categories plus the tree of
+lexical types.
 
 Liling: Can you get that to us?
 
@@ -121,7 +123,7 @@ archived or catalogued?
 
 Woodley: Hear, hear.
 
-Guy: Are they on github.
+Guy: Are they on github?
 
 Glenn: Yes
 
@@ -130,15 +132,18 @@ Others: not necessarily.
 Guy: I took a course where the instructor required it to be posted
 publicly.
 
-Emily: I like the wiki page idea.
+Emily: I like the wiki page idea. (she creates
+[DelpinApplications](DelpinApplications))
 
 Milen: We used MRS for textual entailment. \*SEM evaluation on comparing
 distributional semantics. It was ok as an experience. Limited set of
 rules; matched to MRS structures. Good results. Not the top system but
 above the middle, with few rules only. Gave us a good feel for using MRS
 in the real world. It seemed like an obvious and viable match to the
-textual entailment task. David Mott: Useful to have a sample rule-based
-system into which MRS can be mapped. You’d be able to “just run it.” A
-live API for this would be more compelling than “just a file format.”
+textual entailment task.
+
+David Mott: Useful to have a sample rule-based system into which MRS can
+be mapped. You’d be able to “just run it.” A live API for this would be
+more compelling than “just a file format.”
 
 Moderator-Tim: conclude.
