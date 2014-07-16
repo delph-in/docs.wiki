@@ -18,8 +18,9 @@ goals, viz.
     Grammar](http://hpsg.stanford.edu) (HPSG).
 
 -   **syntax and semantics**: DELPH-IN studies syntactic structure and
-    the composition of sentence meaning jointly, suppoting
-    underspecified logical-form semantic interface representations
+    the composition of sentence meaning jointly, supporting
+    underspecified logical-form semantic interface representations in
+    Minimal Recursion Semantics (MRS).
 
 -   **scale** and **useability**: DELPH-IN targets ‘realistic’ language
     data, facilitating the analysis of running text; its resources are
