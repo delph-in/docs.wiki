@@ -132,47 +132,45 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
     -   Interested in participating:
 
-5.  [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
-    (wishlist)
-
-    -   Interested in participating:
-
-6.  [SanghounSong](SanghounSong): Standardizing annotations over "The
+5.  [SanghounSong](SanghounSong): Standardizing annotations over "The
     Adventure of the Speckled Band"
 
     -   Interested in participating:
 
-7.  [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
+6.  [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed).
 
     -   Interested in participating:
 
-8.  [DanFlickinger](DanFlickinger): Robust parsing with the ERG
+7.  [DanFlickinger](DanFlickinger): Robust parsing with the ERG
 
     -   Interested in participating:
 
-9.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
+8.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
+
+    -   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
+        (wishlist)
 
     -   Tutorial: Setting up MT ([FrancisBond](FrancisBond))
 
     -   Interested in participating:
 
-10. [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
+9.  [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
     Dependencies (Towards [SemEval](/SemEval) 2015)
 
     -   Interested in participating:
 
-11. [EmilyBender](EmilyBender): Treebanker conference (LPP)
+10. [EmilyBender](EmilyBender): Treebanker conference (LPP)
 
     -   Interested in participating:
 
-12. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
+11. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
     semantics of names
 
     -   Interested in participating:
 
-13. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
+12. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
     etc., likely using CLIMB
 
