@@ -138,6 +138,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 -   [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
+    -   Tutorial: Setting up MT ([FrancisBond](FrancisBond))
+
 -   [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
     Dependencies (Towards [SemEval](/SemEval) 2015)
 
@@ -149,6 +151,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 -   [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
     etc., likely using CLIMB
+
+    -   Tutorial: CLIMB ([AntskeFokkens](AntskeFokkens))
 
 ## Demonstrations
 
@@ -163,7 +167,3 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
 -   [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
-
--   [AntskeFokkens](AntskeFokkens): CLIMB
-
--   [FrancisBond](FrancisBond): setting up MT
