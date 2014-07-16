@@ -90,3 +90,6 @@
     that they be complete." --- Woodley
 
 -   "First we both curtsy, then we both bow." Dancing Etiquette --- Mary
+
+-   "My own personal views are not always the only ones that make
+    sense." --- Dan
