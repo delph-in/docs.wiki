@@ -176,10 +176,3 @@ absolutely won't work for you.**
 
 2.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
-
-## Last-Minute Nominations
-
-## SIG scheduling thoughts
-
--   ([MichaelGoodman](MichaelGoodman)) Can "Quantum MRS" and "Semantics
-    of Names" be combined?
