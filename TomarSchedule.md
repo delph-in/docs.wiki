@@ -112,43 +112,43 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
 ## SIG discussions
 
--   [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
+1.  [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
     Packing
 
--   [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
+2.  [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
     Related Languages
 
--   [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
+3.  [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
     space/time challenges that occur with DELPH-IN software; possibility
     of running on EC2
 
--   [FrancisBond](FrancisBond): Quantum MRS
+4.  [FrancisBond](FrancisBond): Quantum MRS
 
--   [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
+5.  [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
     (wishlist)
 
--   [SanghounSong](SanghounSong): Standardizing annotations over "The
+6.  [SanghounSong](SanghounSong): Standardizing annotations over "The
     Adventure of the Speckled Band"
 
--   [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
+7.  [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed).
 
--   [DanFlickinger](DanFlickinger): Robust parsing with the ERG
+8.  [DanFlickinger](DanFlickinger): Robust parsing with the ERG
 
--   [AnnCopestake](AnnCopestake): Sharing resources for MT using
+9.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
     -   Tutorial: Setting up MT ([FrancisBond](FrancisBond))
 
--   [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
+10. [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
     Dependencies (Towards [SemEval](/SemEval) 2015)
 
--   Treebanker conference (LPP)
+11. Treebanker conference (LPP)
 
--   [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
+12. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
     semantics of names
 
--   [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
+13. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
     etc., likely using CLIMB
 
@@ -156,14 +156,14 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
 ## Demonstrations
 
--   [DavidInman](/DavidInman) (consumer): ACE
+1.  [DavidInman](/DavidInman) (consumer): ACE
 
--   [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
+2.  [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
     NL Sentences
 
--   [GlennSlayden](GlennSlayden): agree
+3.  [GlennSlayden](GlennSlayden): agree
 
 ## Tutorials
 
--   [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
+1.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
