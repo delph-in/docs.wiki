@@ -115,38 +115,61 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 1.  [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
     Packing
 
+    -   Interested in participating:
+
 2.  [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
     Related Languages
+
+    -   Interested in participating:
 
 3.  [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
     space/time challenges that occur with DELPH-IN software; possibility
     of running on EC2
 
+    -   Interested in participating:
+
 4.  [FrancisBond](FrancisBond): Quantum MRS
+
+    -   Interested in participating:
 
 5.  [LilingTan](LilingTan) (consumer?): Reviving LOGON for ERG + GG
     (wishlist)
 
+    -   Interested in participating:
+
 6.  [SanghounSong](SanghounSong): Standardizing annotations over "The
     Adventure of the Speckled Band"
+
+    -   Interested in participating:
 
 7.  [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed).
 
+    -   Interested in participating:
+
 8.  [DanFlickinger](DanFlickinger): Robust parsing with the ERG
+
+    -   Interested in participating:
 
 9.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
     -   Tutorial: Setting up MT ([FrancisBond](FrancisBond))
 
+    -   Interested in participating:
+
 10. [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
     Dependencies (Towards [SemEval](/SemEval) 2015)
 
+    -   Interested in participating:
+
 11. Treebanker conference (LPP)
+    -   Interested in participating:
 
 12. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
     semantics of names
+
+    -   Interested in participating:
 
 13. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
@@ -154,16 +177,26 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
     -   Tutorial: CLIMB ([AntskeFokkens](AntskeFokkens))
 
+    -   Interested in participating:
+
 ## Demonstrations
 
 1.  [DavidInman](/DavidInman) (consumer): ACE
 
+    -   Interested in participating:
+
 2.  [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
     NL Sentences
 
+    -   Interested in participating:
+
 3.  [GlennSlayden](GlennSlayden): agree
+
+    -   Interested in participating:
 
 ## Tutorials
 
 1.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
+
+    -   Interested in participating:
