@@ -139,7 +139,9 @@ absolutely won't work for you.**
 8.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
-9.  [EmilyBender](EmilyBender): Treebanker conference (LPP)
+9.  [EmilyBender](EmilyBender), [DanFlickinger](DanFlickinger),
+    [StephanOepen](StephanOepen), [WoodleyPackard](/WoodleyPackard):
+    Treebanker conference (LPP)
 
 10. [DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen):
     semantics of names
