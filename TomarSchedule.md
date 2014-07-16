@@ -120,71 +120,43 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 2.  [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
     Related Languages
 
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
-
 3.  [OlgaZamaraeva](OlgaZamaraeva) (consumer?): Approaches to handling
     space/time challenges that occur with DELPH-IN software; possibility
     of running on EC2
 
-    -   Interested in participating:
-
 4.  [FrancisBond](FrancisBond): Quantum MRS
-
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
 
 5.  [SanghounSong](SanghounSong): Standardizing annotations over "The
     Adventure of the Speckled Band"
 
-    -   Interested in participating:
-
 6.  [AntskeFokkens](AntskeFokkens): The Grammar Matrix in individual
     grammars (what is used, what has been changed).
 
-    -   Interested in participating:
-
 7.  [DanFlickinger](DanFlickinger): Robust parsing with the ERG
-
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
 
 8.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
-
 9.  [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
     Dependencies (Towards [SemEval](/SemEval) 2015)
 
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
-
 10. [EmilyBender](EmilyBender): Treebanker conference (LPP)
-
-    -   Interested in participating:
 
 11. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
     semantics of names
-
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
 
 12. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
     etc., likely using CLIMB
 
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
-
 ## Demonstrations
 
 1.  [DavidInman](/DavidInman) (consumer): ACE
 
-    -   Interested in participating:
-
 2.  [DavidMott](DavidMott): Extraction and Use of Domain Semantics from
     NL Sentences
 
-    -   Interested in participating:
-
 3.  [GlennSlayden](GlennSlayden): agree
-
-    -   Interested in participating:
 
 ## Tutorials
 
@@ -196,16 +168,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 2.  [MichaelGoodman](MichaelGoodman): pyDelphin: MRS feature extraction,
     format conversion, and batch processing
 
-    -   Interested in participating:
-
 3.  CLIMB ([AntskeFokkens](AntskeFokkens))
-
-    -   Interested in participating: [MichaelGoodman](MichaelGoodman)
-
-## SIG schedule constraints
-
-If there are any discussion slots you will not be able to attend, please
-note that here.
 
 ## SIG scheduling thoughts
 
