@@ -110,6 +110,10 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 
 # Proposed SIG topics, including tutorials and demos
 
+**We will be using a Google Doc to collect preferences this year. Please
+do NOT list preferences on this page unless you find that Google doc
+absolutely won't work for you.**
+
 ## SIG discussions
 
 1.  [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
