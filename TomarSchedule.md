@@ -201,3 +201,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
     format conversion, and batch processing
 
     -   Interested in participating:
+
+## SIG schedule constraints
+
+If there are any discussion slots you will not be able to attend, please
+note that here.
