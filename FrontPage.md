@@ -62,7 +62,17 @@ pages over time.
     -   [DELPH-IN RFCs](DelphinRfcs) (Requests For Comments; formal
         specifications)
 -   Applications
+    -   [DELPH-IN Applications](DelphinApplications)
 
-------------------------------------------------------------------------
+# Further Information
 
-:warning:
+Additional information about the Deep Linguistic Processing with HPSG
+Initiative (DELPH-IN) is available from the [DELPH-IN home
+page](http://www.delph-in.net/), including pointers to on-line
+information for most of the DELPH-IN resources, a bibliography of select
+background publications, and links to electronic copies in most cases.
+
+There is a collection of [DELPH-IN mailings
+lists](http://lists.delph-in.net/) to which users can subscribe on-line
+and browse archives of previous postings through the [DELPH-IN mailing
+list](http://lists.delph-in.net/) manager.
