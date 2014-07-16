@@ -169,8 +169,6 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
     etc., likely using CLIMB
 
-    -   Tutorial: CLIMB ([AntskeFokkens](AntskeFokkens))
-
     -   Interested in participating:
 
 ## Demonstrations
@@ -199,6 +197,8 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
     format conversion, and batch processing
 
     -   Interested in participating:
+
+3.  CLIMB ([AntskeFokkens](AntskeFokkens))
 
 ## SIG schedule constraints
 
