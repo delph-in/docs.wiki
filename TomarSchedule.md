@@ -119,8 +119,6 @@ absolutely won't work for you.**
 1.  [WoodleyPackard](/WoodleyPackard): Parsing under Non-Sumbsumptive
     Packing
 
-    -   Interested in participating:
-
 2.  [DavidInman](/DavidInman): Reusing or Modifying Grammars for Closely
     Related Languages
 
@@ -141,15 +139,12 @@ absolutely won't work for you.**
 8.  [AnnCopestake](AnnCopestake): Sharing resources for MT using
     DELPH-IN technology
 
-9.  [StephanOepen](StephanOepen): Fine Points of DM Bi-Lexical Semantic
-    Dependencies (Towards [SemEval](/SemEval) 2015)
+9.  [EmilyBender](EmilyBender): Treebanker conference (LPP)
 
-10. [EmilyBender](EmilyBender): Treebanker conference (LPP)
-
-11. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
+10. [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard):
     semantics of names
 
-12. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
+11. [MichaelGoodman](MichaelGoodman) (consumer?): [SinGram](/SinGram)--
     towards a Sinitic core grammar for Mandarin, Min Nan, Cantonese,
     etc., likely using CLIMB
 
