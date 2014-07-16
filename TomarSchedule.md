@@ -171,6 +171,11 @@ absolutely won't work for you.**
 
 3.  CLIMB ([AntskeFokkens](AntskeFokkens))
 
+## Discussions
+
+1.  [StephanOepen](StephanOepen): Formalism Revisions: Implications,
+    Relational Constraints
+
 ## SIG scheduling thoughts
 
 -   ([MichaelGoodman](MichaelGoodman)) Can "Quantum MRS" and "Semantics
