@@ -171,10 +171,14 @@ absolutely won't work for you.**
 
 3.  CLIMB ([AntskeFokkens](AntskeFokkens))
 
-## Discussions
+## Last-Minute Nominations
 
 1.  [StephanOepen](StephanOepen): Formalism Revisions: Implications,
     Relational Constraints
+
+2.  [RebeccaDridan](RebeccaDridan): Ubertagging (Introduction)
+
+3.  Lagrange Multipliers
 
 ## SIG scheduling thoughts
 
