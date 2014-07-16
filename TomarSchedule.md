@@ -180,6 +180,8 @@ absolutely won't work for you.**
 
 3.  Lagrange Multipliers
 
+4.  Future Shared Tasks Alliances
+
 ## SIG scheduling thoughts
 
 -   ([MichaelGoodman](MichaelGoodman)) Can "Quantum MRS" and "Semantics
