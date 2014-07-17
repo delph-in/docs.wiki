@@ -119,13 +119,15 @@ with identical (or very similar) synopses.
 -   Pre-verbal Modifiers: \[those that are syntactically analyzed as
     attaching to the subject; what happens to them semantically?\]
 
--   Proper Names:
-
--   WH Words:
-
 -   Pro-verbs (do so):
 
+-   Proper Names:
+
+-   Scopal Adverbs: certain uses of *also*, i.a.
+
 -   Verb particle constructions:
+
+-   WH Words:
 
 # Other Semantic Phenomena
 
