@@ -96,17 +96,17 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 | 16:30-17:30 *Small Group Session 5* |     |                       | Treebanker Conference (Dan)   |
 |                                     |     |                       |                               |
 
-|                                      |     |
-|:------------------------------------:|:---:|
-|          **Friday 18 July**          |     |
-|  9:00-10:30 *Small Group Session 6*  |     |
-|      10:30-11:00 *Coffee Break*      |     |
-| 11:00-12:30 *Small Group Session 7*  |     |
-|         12:30-13:30 *Lunch*          |     |
-| 13:30-15:00 *Small Group Session 8*  |     |
-|      15:00-15:30 *Coffee Break*      |     |
-| 15:30-16:30 *Small Group Session 9*  |     |
-| 16:30-17:30 *Small Group Session 10* |     |
+|                                      |     |                                |                               |
+|:------------------------------------:|:---:|--------------------------------|-------------------------------|
+|          **Friday 18 July**          |     | Old Room                       | New Room                      |
+|  9:00-10:30 *Small Group Session 6*  |     | CLIMB & SinGRAM (Antske, Mike) | Over-Active Packing (Woodley) |
+|      10:30-11:00 *Coffee Break*      |     |                                |                               |
+| 11:00-12:30 *Small Group Session 7*  |     | Names (Dan, oe)                |                               |
+|         12:30-13:30 *Lunch*          |     |                                |                               |
+| 13:30-15:00 *Small Group Session 8*  |     | Formalism (oe)                 | MT Resources (Ann)            |
+|      15:00-15:30 *Coffee Break*      |     |                                |                               |
+| 15:30-16:30 *Small Group Session 9*  |     | ACE/agree (Woodley, Glenn)     | EC2 (Olga)                    |
+| 16:30-17:30 *Small Group Session 10* |     | ACE/agree (Woodley, Glenn)     |                               |
 
 # Proposed SIG topics, including tutorials and demos
 
