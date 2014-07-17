@@ -1,5 +1,9 @@
 # Notes from discussion on Corpus Look Up and LTDB integration
 
+Discussion at [Tomar](TomarTop) on how we can further extend the
+[Lexical Type database](LkbLtdb) with other resources for looking up
+results (led by Francis and scribed by Bec).
+
 **FCB:** LTDB intro pseudo xml in grammar to document, with examples
 from treebanks
 
