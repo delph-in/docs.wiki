@@ -533,3 +533,14 @@ by bear in the quantum MRS.
 Francis: Thank you all for the illuminating discussion. It took the cake
 (in the Dan polarity). Would like to discuss those interested more
 further..
+
+### During the coffee break
+
+Mike: what if you have "a brown black bear". With only the semantics,
+where you have brown(x) ^ black(x) ^ bear(x), how do you know if you
+have a "brown (black bear)" and not a "black (brown bear)"? The
+semantics do not give you the relative order of the modifiers unless you
+look at CFROM:CTO, which is unsatisfying.
+
+Dan/Francis: That's true if they're both adjectival modifiers, but it
+could be discernible if "black bear" is a noun-noun compound.
