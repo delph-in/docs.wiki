@@ -6,11 +6,11 @@ to 100% coverage. If nothing else, there will be resource constraints.
 There are linguistic constraints too. Yet our potential customers want a
 black box that works with minimal suspicion. It is reasonable to
 consider packaging our machinery as a non-suspicious black box. Indeed
-[DeepBank](DeepBank) 1.0 had a safety net such that it made some
-semantic (possibly suspicious) claim about everything it encountered
-(c.f. Zhang ‘Jigsaw’). This solution is unfortunately no longer
-available. Lacking a replacement, I’ve sought and considered
-grammar-internal solutions to the robustness problem.
+DeepBank 1.0 had a safety net such that it made some semantic (possibly
+suspicious) claim about everything it encountered (c.f. Zhang ‘Jigsaw’).
+This solution is unfortunately no longer available. Lacking a
+replacement, I’ve sought and considered grammar-internal solutions to
+the robustness problem.
 
 A possible solution: Whilst keeping as much machinery constant as
 possible, (i.e. creative use of start symbols), avoiding combinatorial
@@ -46,7 +46,7 @@ characterize the quality of these new spanning fragmentary analyses.
 Woodley: The notion that you can solve your problem by writing a 50-ary
 rule is not going to work. In theory yes, but with existing technology
 this would defeat selective unpacking. A spanning rule that takes even,
-say 10 daughters… 10^10 local ambiguity is not feasible.
+say 10 daughters… 10<sup>10</sup> local ambiguity is not feasible.
 
 Dan: What’s the maximum number of daughters you’ll let me have?
 
@@ -97,8 +97,8 @@ Woodley: How would your proposal differ from XLE skimming mode?
 
 Dan: I think it’s similar.
 
-Woodley: So you think you can get better precision (or what…?) by doing
-it yourself.
+Woodley: So you think you can get better precision (or what...?) by
+doing it yourself.
 
 Dan: Need to look at some cases. But the grammarian has the best
 knowledge of the relative competency of the various areas of his
@@ -129,7 +129,7 @@ Woodley: Maybe
 Ann: give me only the analyses that are consistent with..
 
 Dan: in this instance, the full forester is designed very easily for
-this, to highlight a span and the engine immediately gives me…
+this, to highlight a span and the engine immediately gives me...
 
 Ann: yes "rascal"...(?)
 
@@ -240,15 +240,14 @@ Dan: As per Stephan’s request, let’s move on to the Jigsaw issue?
 Stephan: I want to share some updates and thoughts to see whether it
 triggers. This is from Angelina’s work. I remember being surprised at
 the quality of Jigsaw results. It took 6 minutes to parse something and
-was only a few points below what I hope for. New [DeepBank](DeepBank)
-[ParseEval](/ParseEval) F score approaching 80. Yi reached around 85 on
-[WeScience](WeScience). Perhaps using an off-the-shelf PCFG parser might
-give us robust meaning composition.
+was only a few points below what I hope for. New DeepBank ParseEval F
+score approaching 80. Yi reached around 85 on WeScience. Perhaps using
+an off-the-shelf PCFG parser might give us robust meaning composition.
 
-Ann: Could we get a link to the export mechanism that is available…
+Ann: Could we get a link to the export mechanism that is available...
 
 Stephan: it’s part of the tsdb++ ecosystem. Angelina further reduced
-Berkley PCFG trees to DT, … (?) Robust unification and robust meaning
+Berkley PCFG trees to DT, ... (?) Robust unification and robust meaning
 composition. These correspond to directly to groups of existing ERG
 constructions. HEAD-COMP, SUBJ-HEAD, use these in robust unifications.
 
@@ -261,12 +260,12 @@ David Mott: Is there a way to use the lesser part to then inform the
 ERG?
 
 Dan: Aid in disambiguation: I’m going to prefer analyses from the deep
-engine that are congruent with the shallow…
+engine that are congruent with the shallow...
 
 Ann: It could be an aid in the case of time-out
 
 Stephan: What Angelina is doing, it’s similar to skimming, take some
-chances based on shallow opinions…
+chances based on shallow opinions...
 
 Bec: If it’s an aid to efficiency, not all of us have a terabyte.
 
