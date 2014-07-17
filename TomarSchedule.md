@@ -83,18 +83,18 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 | 20:00- *Banquet* at [Taverna Antigua](http://www.tavernaantiqua.com/) in the main square of Tomar |                                                                                                                                                                                                                                       |
 |                                                                                                   |                                                                                                                                                                                                                                       |
 
-|                                     |     |
-|:-----------------------------------:|:---:|
-|        **Thursday 17 July**         |     |
-| 9:00-10:30 *Small Group Session 1*  |     |
-|     10:30-11:00 *Coffee Break*      |     |
-| 11:00-12:30 *Small Group Session 2* |     |
-|         12:30-13:30 *Lunch*         |     |
-| 13:30-15:00 *Small Group Session 3* |     |
-|     15:00-15:30 *Coffee Break*      |     |
-| 15:30-16:30 *Small Group Session 4* |     |
-| 16:30-17:30 *Small Group Session 5* |     |
-|                                     |     |
+|                                     |     |                       |                               |
+|:-----------------------------------:|:---:|-----------------------|-------------------------------|
+|        **Thursday 17 July**         |     | Old Room              | New Room                      |
+| 9:00-10:30 *Small Group Session 1*  |     | Quantum MRS (Francis) |                               |
+|     10:30-11:00 *Coffee Break*      |     |                       |                               |
+| 11:00-12:30 *Small Group Session 2* |     | Robust Parsing (Dan)  | Speckled Band (Sanghoun)      |
+|         12:30-13:30 *Lunch*         |     |                       |                               |
+| 13:30-15:00 *Small Group Session 3* |     | Matrix (Antske)       | Domain Semantics Demo (David) |
+|     15:00-15:30 *Coffee Break*      |     |                       |                               |
+| 15:30-16:30 *Small Group Session 4* |     | pyDELPH-IN (Mike)     | Treebanker Conference (Dan)   |
+| 16:30-17:30 *Small Group Session 5* |     |                       | Treebanker Conference (Dan)   |
+|                                     |     |                       |                               |
 
 |                                      |     |
 |:------------------------------------:|:---:|
