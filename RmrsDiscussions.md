@@ -153,3 +153,6 @@ is probably only partial, and additional links are welcome.
 
     -   [A discussion of DELPH-IN MRS conventions and MRS formal
         wellformedness constraints](TomarMrsWellformedness)
+
+    -   [Quantum MRS, with a special focus on idioms and linking to
+        WordNet representation of lexical semantics](TomarQuantumMRS)
