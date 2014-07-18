@@ -106,7 +106,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |         12:30-13:30 *Lunch*          |     |                                                 |                               |
 | 13:30-15:00 *Small Group Session 8*  |     | Formalism (oe)                                  | MT Resources (Ann)            |
 |      15:00-15:30 *Coffee Break*      |     |                                                 |                               |
-| 15:30-16:30 *Small Group Session 9*  |     | ACE/agree (Woodley, Glenn)                      | EC2 (Olga)                    |
+| 15:30-16:30 *Small Group Session 9*  |     | ACE/agree (Woodley, Glenn)                      |                               |
 | 16:30-17:30 *Small Group Session 10* |     | ACE/agree (Woodley, Glenn)                      |                               |
 |                                      |     |                                                 |                               |
 
