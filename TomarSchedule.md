@@ -100,7 +100,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |                                      |     |                                                 |                               |
 |:------------------------------------:|:---:|-------------------------------------------------|-------------------------------|
 |          **Friday 18 July**          |     | Old Room                                        | New Room                      |
-|  9:00-10:30 *Small Group Session 6*  |     | [Names](TomarNames) (Dan, oe)                   |                               |
+|  9:00-10:30 *Small Group Session 6*  |     | [Names (Dan, oe)](TomarNames)                   |                               |
 |      10:30-11:00 *Coffee Break*      |     |                                                 |                               |
 | 11:00-12:30 *Small Group Session 7*  |     | CLIMB & SinGRAM technical issues (Antske, Mike) | Over-Active Packing (Woodley) |
 |         12:30-13:30 *Lunch*          |     |                                                 |                               |
