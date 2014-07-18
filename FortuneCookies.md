@@ -95,3 +95,5 @@
     sense." --- Dan
 
 -   "Also is still not not." --- Treebankers
+
+-   "Document as I say, not as I do." --- Antske, as paraphrased by EMB
