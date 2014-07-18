@@ -76,8 +76,7 @@ nominalized to introduce the expected nominal entity.
 
 # Grammar Version
 
--   1212 (but it appears there is no =q between the nominalization and
-    its argument)
+-   1212
 
 # More Information
 
