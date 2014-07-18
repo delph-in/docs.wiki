@@ -38,9 +38,7 @@ nominalized to introduce the expected nominal entity.
 # MRS Fingerprints
 
       h0:nominalization[ARG0 x, ARG1 h1]
-      h2:[ARG0 e]
-
-      { h1 =q h2 }
+      h1:[ARG0 e]
 
 # Interactions
 
