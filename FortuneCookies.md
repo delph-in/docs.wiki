@@ -99,6 +99,7 @@
 
 -   "Document as I say, not as I do." --- Antske, as paraphrased by EMB
 
--   "We were covered in bat guano; it was fantastic!"
+-   "We were covered in bat guano and it was fantastic!" --- Glenn
 
--   \[hiking through brambles outside of Tomar\] "Scythe matters." --FCB
+-   \[hiking through brambles outside of Tomar\] "Scythe matters." ---
+    FCB
