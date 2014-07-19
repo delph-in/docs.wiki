@@ -89,7 +89,8 @@
 -   "As long as the constraints you give me are correct, I won't ask
     that they be complete." --- Woodley
 
--   "First we both curtsy, then we both bow." Dancing Etiquette --- Mary
+-   "First we both curtsey, then we both bow." Dancing Etiquette ---
+    Mary
 
 -   "My own personal views are not always the only ones that make
     sense." --- Dan
@@ -97,3 +98,7 @@
 -   "Also is still not not." --- Treebankers
 
 -   "Document as I say, not as I do." --- Antske, as paraphrased by EMB
+
+-   "We were covered in bat guano; it was fantastic!"
+
+-   \[hiking through brambles outside of Tomar\] "Scythe matters." --FCB
