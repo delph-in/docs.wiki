@@ -97,18 +97,18 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |           Dinner & Drinks           |     | Future Shared Task Winning Alliances (Woodley)  |                               |
 |                                     |     |                                                 |                               |
 
-|                                      |     |                                                 |                               |
-|:------------------------------------:|:---:|-------------------------------------------------|-------------------------------|
-|          **Friday 18 July**          |     | Old Room                                        | New Room                      |
-|  9:00-10:30 *Small Group Session 6*  |     | [Names (Dan, oe)](TomarNames)                   |                               |
-|      10:30-11:00 *Coffee Break*      |     |                                                 |                               |
-| 11:00-12:30 *Small Group Session 7*  |     | CLIMB & SinGRAM technical issues (Antske, Mike) | Over-Active Packing (Woodley) |
-|         12:30-13:30 *Lunch*          |     |                                                 |                               |
-| 13:30-15:00 *Small Group Session 8*  |     | Formalism (oe)                                  | MT Resources (Ann)            |
-|      15:00-15:30 *Coffee Break*      |     |                                                 |                               |
-| 15:30-16:30 *Small Group Session 9*  |     | ACE/agree (Woodley, Glenn)                      |                               |
-| 16:30-17:30 *Small Group Session 10* |     | ACE/agree (Woodley, Glenn)                      |                               |
-|                                      |     |                                                 |                               |
+|                                      |     |                                                                                 |                               |
+|:------------------------------------:|:---:|---------------------------------------------------------------------------------|-------------------------------|
+|          **Friday 18 July**          |     | Old Room                                                                        | New Room                      |
+|  9:00-10:30 *Small Group Session 6*  |     | [Names (Dan, oe)](TomarNames)                                                   |                               |
+|      10:30-11:00 *Coffee Break*      |     |                                                                                 |                               |
+| 11:00-12:30 *Small Group Session 7*  |     | CLIMB & SinGRAM technical issues (Antske, Mike)                                 | Over-Active Packing (Woodley) |
+|         12:30-13:30 *Lunch*          |     |                                                                                 |                               |
+| 13:30-15:00 *Small Group Session 8*  |     | Formalism (oe)                                                                  | MT Resources (Ann)            |
+|      15:00-15:30 *Coffee Break*      |     |                                                                                 |                               |
+| 15:30-16:30 *Small Group Session 9*  |     | ACE/agree (Woodley, Glenn) [agree tutorial package](http://agree.codeplex.com/) |                               |
+| 16:30-17:30 *Small Group Session 10* |     | ACE/agree (Woodley, Glenn)                                                      |                               |
+|                                      |     |                                                                                 |                               |
 
 # Proposed SIG topics, including tutorials and demos
 
