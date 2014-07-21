@@ -375,6 +375,7 @@ Run the script with -h to get a usage menu:
       -d|--debug : print debug messages
       -q|--quiet : suppress warning messages
       -l|--latex : format output for LaTeX
+      -w|--www   : format output as HTML
     Arguments:
       PATH: (optional) create catalogue entry for grammar at PATH
             or the current directory if unspecified
