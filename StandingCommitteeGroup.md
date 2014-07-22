@@ -10,6 +10,4 @@
 
 -   [StephanOepen](StephanOepen)
 
--   [JunichiTsujii](/JunichiTsujii)
-
 -   [HansUszkoreit](HansUszkoreit)
