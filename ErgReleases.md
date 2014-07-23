@@ -37,7 +37,7 @@ will compare the head table on file (by default ‘etc/rules.hds’) to the
 grammar inventory of constructions:
 
       (in-package :tsdb)
-      (read-heads "~/src/logon/lingo/terg/etc/rules.hds" :test t)
+      (read-heads "~/src/logon/lingo/terg/etc/rules.hds" :test (list #'lkb::dt-test))
 
 # Validate the Mapping from Generic to Native Lexical Entries
 
