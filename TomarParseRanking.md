@@ -29,7 +29,7 @@ mean that results are meaningless.
 Joao: The ranking of the WS01 is very similar for PE and SA. Maybe the
 first split is easier.
 
-Fransis: could it be that the first WS01 was done with a more fixed
+Francis: could it be that the first WS01 was done with a more fixed
 grammar, e.g. more phenomena that occur in that fold was included in the
 grammar?
 
@@ -60,7 +60,7 @@ what kinds of things we get right?
 Woodley: I ran experiment taking WS profiles and breaking them down. The
 range of the exact match was 5%. It could be related to the model.
 
-Fransis: We used exact match. We also did (unlabeled) bracketing
+Francis: We used exact match. We also did (unlabeled) bracketing
 accuracy which was high and the differences were small. Bec: Sentence
 accuracy is more correlated with domain than bracketing metric. Can we
 have any confidence in difference in parsing performance of parser on
@@ -76,7 +76,7 @@ Guy: Maybe repetitivity is significant?
 Stephan: Sentence accuracy is more sensitive metric but it was usually
 applied to the in-domain results.
 
-Fransis: Have you tried normalization to sentence length?
+Francis: Have you tried normalization to sentence length?
 
 Bec: Does very badly on short sentences because they are not sentences.
 
