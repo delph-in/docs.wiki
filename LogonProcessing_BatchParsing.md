@@ -192,8 +192,8 @@ make sure the linebreaks are ^L (linefeed) and not ^M (carriage return).
 During batch parsing, a condensed summary of processing results for each
 input item is written to the standard output (and also to the log file,
 which is named after the specific configuration used and current date.
-Chapter 4 in the (draf) [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
-[Reference
+Chapter 4 in the (draft) [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) [Reference
 Manual](http://www.delph-in.net/itsdb/publications/index.html#itsdb)
 provides a discussion of the syntax (although some additional fields may
 have been added since the late 1990s).
