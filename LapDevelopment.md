@@ -72,7 +72,8 @@ be created on demand (and transparently ‘behind the scenes’) for
 individual Galaxy users (and, in principle, individual workflows).
 Initially, however, experimentation is exclusively focused on the *head*
 revision of the LAP Tree *trunk* (no pun intended), which resides in a
-directory shared with the ABEL cluster nodes (/project/lap/tree/trunk/).
+directory shared with the ABEL cluster nodes
+(/projects/lap/tree/trunk/).
 
 ## LAP Store
 
@@ -142,7 +143,8 @@ components. Following are brief characteristics of some noteworthy ones:
     configuration, each tool needs to be registered with Galaxy through
     a tool description, an XML file that Galaxy expects to find in its
     tools/ sub-directory; LAP tool descriptions are separated from the
-    Galaxy instance, residing in /home/laportal/tools/.
+    Galaxy instance and, jointly with the Galaxy-specific tool wrappers
+    reside in /projects/lap/tools/trunk/.
 
 -   *Galaxy Job Sumission*:
 
