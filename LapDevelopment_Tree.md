@@ -1,5 +1,10 @@
 # Background
 
+# Interpreters
+
+-   Python: validated
+-   Java: validated
+
 # Segmentation (Including Tokenization)
 
 -   NLTK Punkt: validated (twice)
