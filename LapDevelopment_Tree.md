@@ -2,10 +2,10 @@
 
 # Segmentation (Including Tokenization)
 
--   NLTK Punkt: validated
+-   NLTK Punkt: validated (twice)
 -   NLTK Tokenizer: wrapped (not validated)
 -   tokenizer Segmenter:
--   REPP Tokenizer: wrapped
+-   REPP Tokenizer: validated
 
 # Tagging
 
