@@ -16,3 +16,8 @@
 # Parsing
 
 -   Malt: wrapped (not validated)
+
+# Interfacing
+
+-   Corpus Import: to be revisited
+-   CoNLL Export: wrapped (not validated)
