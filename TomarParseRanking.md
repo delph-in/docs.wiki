@@ -23,7 +23,7 @@ The question is how to present results to a larger community?
 
 ------------------------------------------------------------------------
 
-Woodly: if the variation cross-fold is large, it does not necessarily
+Woodley: if the variation cross-fold is large, it does not necessarily
 mean that results are meaningless.
 
 Joao: The ranking of the WS01 is very similar for PE and SA. Maybe the
