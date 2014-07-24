@@ -4,10 +4,6 @@ private pages in the DELPH-IN Wiki, hence annotations to individual
 participants need to go on a separate line (and not be prefixed with an
 asterisk), so as to not interfere with access control.
 
-To sign up for the 2013 DELPH-IN Summit in St. Wendel (Saarland),
-Germany, please see the [SaarlandParticipants](SaarlandParticipants)
-page.
-
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
@@ -43,8 +39,6 @@ page.
 -   [BertholdCrysmann](BertholdCrysmann)
 
 -   [RebeccaDridan](RebeccaDridan)
-
--   [LivEllingsen](/LivEllingsen)
 
 -   [GuyEmerson](GuyEmerson)
 
@@ -100,8 +94,6 @@ page.
 
 -   [ElisabethLien](/ElisabethLien)
 
--   [JanToreLonning](/JanToreLonning)
-
 -   [JanToreLønning](/JanToreL%C3%B8nning)
 
 -   [AndrewMacKinlay](/AndrewMacKinlay)
@@ -124,8 +116,6 @@ page.
 
 -   [PetyaOsenova](PetyaOsenova)
 
--   [LiljaOvrelid](/LiljaOvrelid)
-
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [WoodleyPackard](/WoodleyPackard)
@@ -136,8 +126,6 @@ page.
 
 -   [JonathonRead](/JonathonRead)
 
--   [IvanSag](/IvanSag)
-
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MelanieSiegel](/MelanieSiegel)
@@ -147,6 +135,8 @@ page.
 -   [KirilSimov](/KirilSimov)
 
 -   [IlianaSimova](/IlianaSimova)
+
+-   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
 -   [GlennSlayden](GlennSlayden)
 
