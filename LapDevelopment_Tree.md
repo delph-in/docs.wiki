@@ -11,7 +11,7 @@
 
 -   NLTK Tagger: wrapped (not validated)
 
--   HunPos: wrapped (not validated)
+-   HunPos: validated
 
 # Parsing
 
@@ -20,4 +20,4 @@
 # Interfacing
 
 -   Corpus Import: to be revisited
--   CoNLL Export: wrapped (not validated)
+-   CoNLL Export: validated
