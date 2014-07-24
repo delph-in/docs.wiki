@@ -114,3 +114,6 @@ If you plan to attend the Summit, please leave a note on
     Password: Tomar
 
 -   sweaglesw.org slash delphin dash 2014 dash tomar (Woodley's photos)
+
+-   davidinman dot net(work) stroke portugal stroke tomar dot
+    hypertextmarkuplanguage
