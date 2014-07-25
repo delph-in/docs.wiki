@@ -75,6 +75,12 @@ revision of the LAP Tree *trunk* (no pun intended), which resides in a
 directory shared with the ABEL cluster nodes
 (/projects/lap/tree/trunk/).
 
+When creating temporary files (as can be necessary in wrapping tools
+that cannot be beaten into cooperation otherwise), it is important to
+consider parallelism, i.e. use adequate means to make sure that parallel
+processes can never operate on the same file names; also, all temporary
+files should be created relative to the environment variable $LAPTMP.
+
 ## LAP Store
 
 Tools in LAP typically receive some input to be processed and upon
