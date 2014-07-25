@@ -2,25 +2,25 @@
 
 # Interpreters
 
--   Python: validated
--   Java: validated
+-   Python (2.7.6): validated
+-   Java (7u65): validated
 
 # Segmentation (Including Tokenization)
 
 -   NLTK Punkt: validated (twice)
 -   NLTK Tokenizer: wrapped (not validated)
 -   tokenizer Segmenter:
--   REPP Tokenizer: validated
+-   REPP Tokenizer (trunk): validated
 
 # Tagging
 
 -   NLTK Tagger: wrapped (not validated)
 
--   HunPos: validated
+-   HunPos (1.0): validated
 
 # Parsing
 
--   Malt: wrapped (not validated)
+-   MaltParser (1.7.2): wrapped (not validated)
 
 # Interfacing
 
