@@ -90,7 +90,7 @@ This is the schedule for the Tenth DELPH-IN Summit, [Tomar](TomarTop).
 |     10:30-11:00 *Coffee Break*      |     |                                                 |                               |
 | 11:00-12:30 *Small Group Session 2* |     | [Robust Parsing (Dan)](TomarRobustParsing)      |                               |
 |         12:30-13:30 *Lunch*         |     |                                                 |                               |
-| 13:30-15:00 *Small Group Session 3* |     | Matrix (Antske)                                 | Domain Semantics Demo (David) |
+| 13:30-15:00 *Small Group Session 3* |     | [Matrix (Antske)](TomarMatrix)                  | Domain Semantics Demo (David) |
 |     15:00-15:30 *Coffee Break*      |     |                                                 |                               |
 | 15:30-16:30 *Small Group Session 4* |     | pyDELPH-IN (Mike)                               | Treebanker Conference (Dan)   |
 | 16:30-17:30 *Small Group Session 5* |     | SinGram Sinitic Grammar project planning (Mike) | Treebanker Conference (Dan)   |
