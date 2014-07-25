@@ -117,7 +117,7 @@ functionality, there is an emerging layer of ‘glue’ code, dubbed the
 (where it is executed by tool wrappers under Galaxy control) and
 (initially at least) contains clear-text MongoDB passwords, the default
 copy of the LAP Library is checked out from SVN into
-/home/laportal/library/.
+/projects/lap/library/trunk/.
 
 ## Galaxy Instance
 
