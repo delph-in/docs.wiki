@@ -20,7 +20,7 @@
 
 # Parsing
 
--   MaltParser (1.7.2): wrapped (not validated)
+-   MaltParser (1.7.2): validated
 
 # Interfacing
 
