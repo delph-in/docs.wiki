@@ -18,7 +18,8 @@ flip the order of branching. Korean too. There are languages which have
 similar problems for determiners. Maybe we need something more general
 than the Grammar Matrix.
 
-\# Emily: I want to decompose ... further instructions.
+Emily: I want to decompose these cases. We should give further
+instructions.
 
 Antske: Petya, did you cover wh-phrases and relatives?
 
@@ -102,23 +103,23 @@ produce messy structures with lots of flags.
 Antske: And the flags often have very long names.
 
 Emily: Provides infrastructure when starting, but might get in the way
-later. About customisation, not Matrix Core...
+later. About customisation, not Matrix Core... Is the frame thing you
+have in mind, a set of implemented and tested cross-linguistic
+hypotheses? Statements that are useful, and not necessarily true. Tested
+in a bottom-up fashion. Pretty-much any of these grammars could be built
+differently. We can't make strong claims, but can see how they've held
+up.
 
-\# Is the frame thing you have in mind, a set of implemented and tested
-cross-linguistic hypotheses (useful, not necessarily true). Testing
-bottom-up fashion. Pretty-much any of these could be built differently.
-Can't make strong claims, but can see how they've held up.
+Petya: What's your opinion about a smaller case, say Slavic or Chinese,
+combining related languages?
 
-\# Petya: Opinion about smaller course, Slavic or Chinese combining
-related languages?
+Emily: That would be interesting. With CLIMB, not by itself.
 
-\# Emily: Interesting. With CLIMB, not by itself.
-
-\# Antske: Interesting information coming back to the Matrix from this.
-For any language, question of comparing... Something that gets removed a
-lot of relations. Grammar engineers have a model for that in mind.
-Usually a hierarchy. Don't always have the lexical types. Tense
-hierarchies.
+Antske: There's interesting information coming back to the Matrix from
+this. For any language, there's the question of comparing it to
+others... Something that gets removed is a lot of relations. Grammar
+engineers have a model for that in mind, usually a hierarchy. Don't
+always have the lexical types. Tense hierarchies.
 
 Petya: Bulgarian grammar would share a lot with Spanish (but no clitics
 in Bulgarian).
@@ -173,10 +174,11 @@ helpful to ask the developers themselves.
 
 Petya: The Portuguese grammar is well-documented.
 
-\# Antske: Impossible to include. Fundamental things - Petr did things
-with valence and arguments. In GG, there's only one list. In German,
-raising is so important, and flexible word order, and this is more
-efficient - can't just make a few changes on the top..
+Antske: Some things are impossible to include. Fundamental things -
+Petter did things with valence and arguments. In GG, there's only one
+list - in German, raising is so important, and there's flexible word
+order, and this is more efficient - can't just make a few changes on the
+top.
 
 Emily: To ask for feedback, we should make sure there's a longer section
 in the documentation about making changes to the Grammar Matrix.
