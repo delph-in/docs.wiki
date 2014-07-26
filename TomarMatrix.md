@@ -1,3 +1,9 @@
+SIG discussion at [Tomar, 2014](TomarTop) on the [Grammar
+Matrix](MatrixDocTop) in individual grammars (what is used, what has
+been changed), led by [Antske](AntskeFokkens).
+
+------------------------------------------------------------------------
+
 Emily: In terms of collecting information, there's two pieces to
 consider:
 
