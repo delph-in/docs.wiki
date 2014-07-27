@@ -4,7 +4,7 @@ The so-called LOGON distribution (please see the [LogonTop](LogonTop)
 page, for general background) includes pre-compiled binaries of the
 [PET](http://www.delph-in.net/pet) parsing system. To support a variety
 of user needs, there are binaries for a range of different
-configurations, 'hidden' behind wrapper scripts that provide a
+configurations, ‘hidden’ behind wrapper scripts that provide a
 command-line option, to select a specific binary. Furthermore, the
 scripts prepare the run-time environment for the pre-compiled binaries,
 specifically set up the dynamic linker search path ($LD\_LIBRARY\_PATH)
@@ -21,20 +21,20 @@ search path (the $PATH environment variable) in a functional LOGON
 installation (please work through the
 [LogonInstallation](LogonInstallation) page, in case the above does not
 seem true in your case). In contrast to the standard PET binaries, the
-LOGON wrappers take one additional, one-character command-line option,
-which furthermore /must/ be provided as the very first option, right
-after the command name. When omitted, the wrapper will default on the
-current 'trunk' revision of the PET binaries (see below for details).
+LOGON wrappers take one additional command-line option, which
+furthermore /must/ be provided as the very first option, right after the
+command name. When omitted, the wrapper will default on the current
+‘trunk’ revision of the PET binaries (see below for details).
 
-For example, the following command will invoke the 'stable' (see below)
+For example, the following command will invoke the ‘stable’ (see below)
 version of the PET grammar compiler, *flop*:
 
-      flop -s english.tdl
+      flop --stable english.tdl
 
-Conversely, to run the bleeding-edge 'testing' (see below) version of
+Conversely, to run the bleeding-edge ‘testing’ (see below) version of
 the PET parser (*cheap*), one could issue a command like the following:
 
-      cheap -t -repp -tagger -cm -default-les=all english.grm
+      cheap --test -repp -tagger -cm -default-les=all english.grm
 
 In either case, all command-line arguments *but* the first are passed
 verbatim to the actual binary.
@@ -56,27 +56,24 @@ thus not actively supported (and likely to disappear in newer versions;
 please see the PET [mailing
 list](http://lists.delph-in.net/archive/developers/2010/001476.html) for
 details). Stable *flop* and *cheap* binaries, in the LOGON tree, are
-activated through the -s option to the wrapper scripts.
+activated through the --stable option to the wrapper scripts.
 
 Bleeding-edge *testing* versions, on the other hand, may not always be
-available and will typically target a small sub-community of 'power'
+available and will typically target a small sub-community of ‘power’
 users and PET or LOGON co-developers. It is typically compiled off an
 active branch (e.g. the *next generation*, or NG, branch in mid-2011)
 and should typically not be used for regular development, at least not
 without close communication with the PET developer(s) on the branch in
-question. Unlike the *stable* binaries, *testing* binaries will
-typically not include ECL. Testing *flop* and *cheap* binaries are
-activated through the -t command-line option.
+question. Unlike the *stable* binaries, *testing* binaries may or may
+not include ECL. Testing *flop* and *cheap* binaries are activated
+through the --test command-line option.
 
 Finally, the *default* binaries should be suitable for regular users;
 they are compiled off the PET development trunk (called *main*), with
 quality control by the LOGON developers (and users). Typically, these
 binaries will reflect the head revision of the trunk, although for
 practical (lack of time) or contentful reasons (a critical known issue,
-yet to be resolved) may lag behind trunk development some. In mid-2011,
-these binaries still include ECL, but seeing that ECL-based
-functionality is deprecated (and available in native alternatives, for
-all relevant cases) this will likely change later in 2011. Default
+yet to be resolved) may lag behind trunk development some. Default
 binaries are activated when the *flop* and *cheap* wrappers are called
 without an extra initial argument, e.g. (mirroring an earlier example):
 
@@ -86,8 +83,8 @@ without an extra initial argument, e.g. (mirroring an earlier example):
 
 In addition to the three configurations above, the LOGON *flop* and
 *cheap* wrapper scripts provide some limited support for running a
-user-provided (locally compiled) binary. These are activated by the -d
-(for DFKI) and -l (local) options; please see the [source
+user-provided (locally compiled) binary. These are activated by the
+--local option; please see the [source
 code](http://svn.emmtee.net/trunk/bin/cheap) for further information (or
 contact [StephanOepen](StephanOepen) directly). Furthermore, the
 selection of a specific *cheap* configuration can be short-circuited by
