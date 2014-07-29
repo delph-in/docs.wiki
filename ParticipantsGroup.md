@@ -28,8 +28,6 @@ asterisk), so as to not interfere with access control.
 
 -   [JohnCarroll](JohnCarroll)
 
--   [SérgioCastro](/S%C3%A9rgioCastro)
-
 -   [AnnCopestake](AnnCopestake)
 
 -   [FranciscoCosta](FranciscoCosta)
@@ -44,8 +42,6 @@ asterisk), so as to not interfere with access control.
 
 -   [DanFlickinger](DanFlickinger)
 
--   [LeaFrermann](/LeaFrermann)
-
 -   [AntskeFokkens](AntskeFokkens)
 
 -   [SanaeFujita](/SanaeFujita)
@@ -53,8 +49,6 @@ asterisk), so as to not interfere with access control.
 -   [ClaireGardent](/ClaireGardent)
 
 -   [MichaelGoodman](MichaelGoodman)
-
--   [VaryaGracheva](VaryaGracheva)
 
 -   [PetterHaugereid](PetterHaugereid)
 
@@ -69,8 +63,6 @@ asterisk), so as to not interfere with access control.
 -   [DavidInman](/DavidInman)
 
 -   [AngelinaIvanova](AngelinaIvanova)
-
--   [WalterKasper](/WalterKasper)
 
 -   [MartinKay](/MartinKay)
 
@@ -110,8 +102,6 @@ asterisk), so as to not interfere with access control.
 
 -   [DavidMott](DavidMott)
 
--   [EricNichols](/EricNichols)
-
 -   [StephanOepen](StephanOepen)
 
 -   [PetyaOsenova](PetyaOsenova)
@@ -148,8 +138,6 @@ asterisk), so as to not interfere with access control.
 
 -   TJTrimble
 
--   [JesseTseng](JesseTseng)
-
 -   [JunichiTsujii](/JunichiTsujii)
 
 -   [HansUszkoreit](HansUszkoreit)
@@ -163,10 +151,6 @@ asterisk), so as to not interfere with access control.
 -   [RuiWang](/RuiWang)
 
 -   [ShanWang](ShanWang)
-
--   [DavidWax](/DavidWax)
-
--   [DominikusWetzel](DominikusWetzel)
 
 -   [JimWhite](JimWhite)
 
