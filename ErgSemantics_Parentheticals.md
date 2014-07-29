@@ -96,14 +96,18 @@ attachment site.
 # References
 
 Blakemore, D. (2006). Divisions of labour: The analysis of
-parentheticals. *Lingua* 116(10):1670-1687. Haegeman, L. (1988).
-Parenthetical adverbials: the radical orphanage approach. In: Chiba, S.
-(Ed.), *Aspects of Modern English Linguistics*. Kaitakushi, Tokyo, pp.
-232–254. Potts, C., (2002). The syntax and semantics of
-as-parentheticals. *NLLT* 20:623–689. Potts, C., (2003). Conventional
-implicatures, a distinguished class of meanings. In: Ramchand, G.,
-Reiss, C. (Eds.), *The Oxford Handbook of Linguistic Interfaces*. Oxford
-University Press, Oxford.
+parentheticals. *Lingua* 116(10):1670-1687.
+
+Haegeman, L. (1988). Parenthetical adverbials: the radical orphanage
+approach. In: Chiba, S. (Ed.), *Aspects of Modern English Linguistics*.
+Kaitakushi, Tokyo, pp. 232–254.
+
+Potts, C., (2002). The syntax and semantics of as-parentheticals. *NLLT*
+20:623–689.
+
+Potts, C., (2003). Conventional implicatures, a distinguished class of
+meanings. In: Ramchand, G., Reiss, C. (Eds.), *The Oxford Handbook of
+Linguistic Interfaces*. Oxford University Press, Oxford.
 
 # More Information
 
