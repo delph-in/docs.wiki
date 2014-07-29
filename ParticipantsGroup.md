@@ -112,8 +112,6 @@ asterisk), so as to not interfere with access control.
 
 -   [ZinaPozen](ZinaPozen)
 
--   [SpencerRarrick](/SpencerRarrick)
-
 -   [JonathonRead](/JonathonRead)
 
 -   [UlrichSchaefer](UlrichSchaefer)
