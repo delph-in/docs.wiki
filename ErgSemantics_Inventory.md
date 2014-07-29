@@ -70,7 +70,7 @@ with identical (or very similar) synopses.
 -   [Number Sequences](ErgSemantics_NumberSequences): ‘num\_seq’ (for
     numeral juxtaposition)
 
--   Parentheticals: ‘parenthetical’
+-   [Parentheticals](ErgSemantics_Parentheticals): ‘parenthetical’
 
 -   Partitives: ‘part\_of’ (maybe related to One Anaphora)
 
