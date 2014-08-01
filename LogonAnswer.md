@@ -61,10 +61,6 @@ remains to be validated, though.
 
 # Known Issues
 
-Resource limit specifications through command-line options to the LOGON
-parse or generate scripts (i.e. --time, --memory, and --edges) are not
-communicated to the ACE parser-generator.
-
 Use of the Answer treebanking tool for updates from an existing ‘gold’
 profile presupposes prior normalization of the ‘gold’ profile, i.e. the
 treebanker will not honor in-profile versioning (through the ‘t-version’
