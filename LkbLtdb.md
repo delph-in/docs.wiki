@@ -1,12 +1,13 @@
-The Lexical Type Database is a web interface for grammars made with the
-[LKB](LkbTop).
+The ***Linguistic Type Database*** provides some documentation for
+grammars made with the [LKB](LkbTop).
 
 This page is a very rough initial introduction.
 
-The Lextype DB, describes lexical types of the grammar and treebank.
-Lexical types can be seen as de- tailed parts-of-speech and are the
+The **Linguistic Type Database** (LTDB, née Lextype DB), describes types
+and rules of the grammar with frequency information from the treebank.
+Lexical types can be seen as detailed parts-of-speech and are the
 essence for the two important points just mentioned. Information about a
-lexical type that the Lextype DB provides includes its linguistic
+lexical type that the LTDB provides includes its linguistic
 characteristics; examples of usage from a treebank; the way it is
 implemented in a grammar; and correspon- dences to major computational
 dictionaries. It consists of a database management system and a
@@ -18,9 +19,9 @@ The software was written by [ChikaraHashimoto](ChikaraHashimoto) and
 [FrancisBond](FrancisBond), and uses the html output provided by
 [StephanOepen](StephanOepen).
 
-The minimal Lexical Type Database offers the following:
+The minimal Linguistic Type Database offers the following:
 
--   a web interace to lexical types in a DELPH-IN grammar, including
+-   a web interace to types and rules in a DELPH-IN grammar, including
     examples from the lexicon.
 -   in-line documentation from the tdl file:
     -   human readable name
@@ -28,7 +29,7 @@ The minimal Lexical Type Database offers the following:
     -   example sentences
     -   todo
 -   links to treebanks
-    -   words and lexical types in context
+    -   words, rules and lexical types in context
 
 Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
