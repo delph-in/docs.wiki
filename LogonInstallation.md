@@ -88,7 +88,7 @@ add-ons (i.e. have a personal SVN user account), please read the
 start with the authenticated SVN access method from the beginning, i.e.
 already while installing the freely accessible *core* tree.
 
-# (1) Obtaining the Core Files — First-Time Configuration
+# (1) Obtaining the Core Files
 
 To obtain an initial copy of the LOGON core, decide on where you want
 the tree to reside (and make sure you have at least four gigabytes of
@@ -101,6 +101,8 @@ Depending on the quality of your Internet connection (and proximity to
 the University of Oslo), this initial download may take between ten
 minutes and a few hours. As SVN copies files from the repository into
 your local directory tree, it generously prints re-assuring messages.
+
+# (2) First-Time Configuration
 
 Once the download is complete, you will need to make two additions to
 your account configuration. This is a one-time step that will make sure
