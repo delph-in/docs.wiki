@@ -30,7 +30,7 @@ lexicon (recorded as ‘core.smi’):
 The master file ‘erg.smi’ is manually maintained and includes the
 auto-generated entries.
 
-# Validate and Update the Head Table
+# Validate and Update the (DT) Head Table
 
 To identify new rules (or ones deleted from the grammar), the following
 will compare the head table on file (by default ‘etc/rules.hds’) to the
@@ -67,6 +67,13 @@ into summary form (say for comparison to lexical entries defined in
                 do (format t "~a: ~a~%" type native)))
 
 # Re-Generate CTYPE Hierarchy and Abstractions
+
+For the various distinct configurations, maintaining the inventory of
+construction types requires some manual resoluton; to generate a point
+of reference (for the current grammar, e.g. including the speech
+extensions):
+
+      (generate-ctypes :file "/tmp/ctype.tdl")
 
 # Generate Maximum Entropy (and Optionally PCFG) Models
 
