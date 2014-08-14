@@ -43,7 +43,10 @@ log files).
 Following is an attempt at breaking down LAP into major component
 pieces. More in-depth discussion of individual pieces, should be
 delegated to sub-pages, for example the
-[LapDevelopment/Tree](LapDevelopment_Tree) page.
+[LapDevelopment/Tree](LapDevelopment_Tree),
+[LapDevelopment/Abel](LapDevelopment_Abel),
+[LapDevelopment/Tasks](LapDevelopment_Tasks), or
+[LapDevelopment/Tests](LapDevelopment_Tests) pages.
 
 ## LAP Tree
 
