@@ -121,11 +121,9 @@ proper is implemented in Python, these wrappers will often be
 implemented in Python too (though a Java API, for example, might well be
 considered in the future). To avoid duplication of LAP-specific wrapper
 functionality, there is an emerging layer of ‘glue’ code, dubbed the
-*LAP Library*. Because this code is only required on the front-end node
-(where it is executed by tool wrappers under Galaxy control) and
-(initially at least) contains clear-text MongoDB passwords, the default
-copy of the LAP Library is checked out from SVN into
-/projects/lap/library/trunk/.
+*LAP Library*. Because tool execution on ABEL utilizes library
+functionality to communicate with LAP Store, the default copy of the LAP
+Library is checked out from SVN into /projects/lap/library/trunk/.
 
 ## Galaxy Instance
 
