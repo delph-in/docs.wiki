@@ -36,12 +36,17 @@ non-vanilla updates to the front-end system configuration should be
 recorded (either on separate wiki pages, see below, or in installation
 log files).
 
+All parts of the LAP infrastructure must be designed for concurrent (or
+‘thread-safe’) execution, i.e. protect access to shared resources
+through locking or other synchronization means and ensure that temporary
+file names or identifiers are unique across processes and users.
+
 # LAP Hardware
 
 # LAP Ingredients
 
 Following is an attempt at breaking down LAP into major component
-pieces. More in-depth discussion of individual pieces, should be
+pieces. More in-depth discussion of individual pieces should be
 delegated to sub-pages, for example the
 [LapDevelopment/Tree](LapDevelopment_Tree),
 [LapDevelopment/Abel](LapDevelopment_Abel),
@@ -55,17 +60,17 @@ into sentences and tokens, tagging parts of speech, and syntactic
 dependency parsing. We will refer to individual processing steps (e.g.
 sentence segmentation) as *tools*, and to a (posibly singleton)
 configuration of tools (e.g. the above pipeline) as a *workflow*. All
-tools available through LAP are maintained in a version controlled
+tools available through LAP are maintained in a version-controlled
 repository, dubbed the *LAP Tree*. Tools in the LAP Tree are
 ready-to-run binaries for a reasonably recent 64-bit (x86) Linux
-environment; external dependencies beyond basic operating components and
-a small set of standard shared libraries are wrapped with each tool, to
-make it possible to run tools from the LAP Tree without system
-administrator support. To allow installation of tools from the LAP Tree
-into an arbitrary location, there cannot be any configuration in terms
-of absolute path names; instead, where necessary, tools can refer to
-relative locations below the root of the LAP Tree, which is recorded in
-an environment variable $LAPTREE.
+environment; external dependencies beyond basic operating-system
+components and a small set of standard shared libraries are wrapped with
+each tool, to make it possible to run tools from the LAP Tree without
+system administrator support. To allow installation of tools from the
+LAP Tree into an arbitrary location, there *cannot* be any configuration
+in terms of absolute path names; instead, where necessary, tools can
+refer to relative locations below the root of the LAP Tree, which is
+recorded in an environment variable $LAPTREE.
 
 Our design goal is to eventually allow users to request arbitrary
 versions of tools (or arbitrary combinations of tool versions) from the
