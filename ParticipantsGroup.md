@@ -6,8 +6,6 @@ asterisk), so as to not interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
--   [KatyaAlahverdzhieva](/KatyaAlahverdzhieva)
-
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
 -   [TimBaldwin](TimBaldwin)
@@ -29,8 +27,6 @@ asterisk), so as to not interfere with access control.
 -   [JohnCarroll](JohnCarroll)
 
 -   [AnnCopestake](AnnCopestake)
-
--   [FranciscoCosta](FranciscoCosta)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
@@ -72,8 +68,6 @@ asterisk), so as to not interfere with access control.
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [ValiaKordoni](ValiaKordoni)
-
 -   [MilenKouylekov](/MilenKouylekov)
 
 -   [AlexLascarides](AlexLascarides)
@@ -87,8 +81,6 @@ asterisk), so as to not interfere with access control.
 -   [ElisabethLien](/ElisabethLien)
 
 -   [JanToreLønning](/JanToreL%C3%B8nning)
-
--   [AndrewMacKinlay](/AndrewMacKinlay)
 
 -   [MontserratMarimon](/MontserratMarimon)
 
@@ -112,8 +104,6 @@ asterisk), so as to not interfere with access control.
 
 -   [ZinaPozen](ZinaPozen)
 
--   [JonathonRead](/JonathonRead)
-
 -   [UlrichSchaefer](UlrichSchaefer)
 
 -   [MelanieSiegel](/MelanieSiegel)
@@ -122,15 +112,11 @@ asterisk), so as to not interfere with access control.
 
 -   [KirilSimov](/KirilSimov)
 
--   [IlianaSimova](/IlianaSimova)
-
 -   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
 -   [GlennSlayden](GlennSlayden)
 
 -   [SanghounSong](SanghounSong)
-
--   [MatsuzakiTakuya](/MatsuzakiTakuya)
 
 -   [LilingTan](LilingTan)
 
@@ -142,8 +128,6 @@ asterisk), so as to not interfere with access control.
 
 -   [ErikVelldal](ErikVelldal)
 
--   [BenjaminWaldron](BenjaminWaldron)
-
 -   [HuiZhenWang](HuiZhenWang)
 
 -   [RuiWang](/RuiWang)
@@ -153,8 +137,6 @@ asterisk), so as to not interfere with access control.
 -   [JimWhite](JimWhite)
 
 -   [FeiyuXu](FeiyuXu)
-
--   [JaehyungYang](/JaehyungYang)
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
