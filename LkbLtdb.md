@@ -12,8 +12,8 @@ characteristics; examples of usage from a treebank; the way it is
 implemented in a grammar; and correspon- dences to major computational
 dictionaries. It consists of a database management system and a
 web-based interface, and is constructed semi- automatically. Currently,
-we have applied the Lextype DB to grammars and treebanks of Japanese and
-English.
+we have applied the LTDB to grammars and treebanks of English, Japanese
+and Spanish.
 
 The software was written by [ChikaraHashimoto](ChikaraHashimoto) and
 [FrancisBond](FrancisBond), and uses the html output provided by
@@ -30,6 +30,19 @@ The minimal Linguistic Type Database offers the following:
     -   todo
 -   links to treebanks
     -   words, rules and lexical types in context
+
+New in 2014 (coming soon):
+
+-   grammar rules (including number of children (**arity**) and position
+    of head (**head**).
+
+-   adds the information from the grammar catalogue
+
+-   faster cleaner python
+
+-   dependency on pydelphin
+
+-   approximate match for type lookup
 
 Earlier versions of the lexical type database also included links to
 external references and other lexicons. We hope to revive them at some
