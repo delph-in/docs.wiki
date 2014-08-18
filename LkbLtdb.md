@@ -34,13 +34,14 @@ The minimal Linguistic Type Database offers the following:
 New in 2014 (coming soon):
 
 -   grammar rules (including number of children (**arity**) and position
-    of head (**head**).
+    of head (**head**))
 
--   adds the information from the grammar catalogue
+-   adds the information from the [grammar
+    catalogue](/GrammarCatalogue#GeneratingMetadata)
 
 -   faster cleaner python
 
--   dependency on pydelphin
+-   dependency on [PyDelphin](https://github.com/goodmami/pydelphin)
 
 -   approximate match for type lookup
 
