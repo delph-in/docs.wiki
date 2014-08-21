@@ -37,4 +37,4 @@ database and user:
       mongo --verbose -u laportal -p '????????' admin
 
       use lapstore
-      db.addUser({ user: "lapstore", pwd: "l@pst0re", roles: [ "readWrite" ] })
+      db.addUser({ user: "lapstore", pwd: "????????", roles: [ "readWrite" ] })
