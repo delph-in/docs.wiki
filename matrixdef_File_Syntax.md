@@ -55,6 +55,69 @@ iterable allows the user to define more choices.
 Iterables are enclosed by the [BeginIter](/BeginIter) and
 [EndIter](/EndIter) keywords.
 
+e.g.
+
+        BeginIter forbid{k} "a Forbid constraint"
+        
+          Select others "Noun Position Class {i} Lexical Rule Type {j} forbids" "Lexical Rule Type {j} forbids the following: " ""
+          fillcache c=nouns
+          fillregex p=noun-pc[0-9]+(_lrt[0-9]+)?_name
+          . noun "Any noun" "any noun"
+        
+        EndIter forbid
+
+where the syntax of [BeginIter](/BeginIter) is as follows:
+
+-    BeginIter VariableName{counterVariable} "HTML" show\_hide:bool iter\_min:int 
+
+The above matrixdef definitions create HTML with appropriate javascript
+functions to generate an iterable select option. This can be viewed live
+by looking at the forbid constraints on lexical rules on the [Morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology).
+
+These options are defined as follows:
+
+-   VariableName Name of the iterable
+
+-   CounterVariable Variable to be defined and used in the iterable and
+    objects associated with it: for instance, in naming lexical rule
+    instances, there is a counter for the position class (i), lexical
+    rule type (j), and the lexical rule instance (k).
+
+-   "HTML" HTML value to show the user, akin to the "friendly name"
+
+-   show\_hide Boolean value represented as 0 or 1, where 1 adds the
+    show\_hide option to the iterable, allowing the iterable to be
+    collapsed using an arrow. 0 does not include this functionality for
+    this iterable.
+
+-   iter\_min Integer count for minimum/default number of iterables. For
+    instance, a choices file is deemed acceptable if one noun and two
+    verbs are defined. This is prompted to the user by setting the
+    iter\_min of the "noun" iterable to 1 and the iter\_min of the
+    "verb" iterable to 2.
+
+Forthcoming syntax allows iterables to be toggled given a choice on a
+different subpage. For instance, Incorporated Stem Lexical Rules are
+only available on nouns in the Morphology page if the "Some nouns in
+this language take adjectives as incorporated affixes:" checkbox is
+checked. The name of this Check option is "adj\_incorp", and so to
+create an iterable that is skipped if "adj\_incorp" is checked, the
+following syntax is used:
+
+-    BeginIter VariableName{counterVariable} "HTML" show\_hide:bool iter\_min:int "VariableNameToSwitchOn" 
+
+e.g.
+
+-    BeginIter is-lrt{j} "an Incorporated Stem Lexical Rule Type" 1 0 "adj\_incorp" 
+
+Using this syntax, if the choice named "adj\_incorp" has a value, the
+iterable will appear, else, it will not.
+
+Note that if an iterable is activated by some choice, filled out, and
+then the choice that it switches on is deactivated, the iterable and its
+data will be lost. This is intended behavior.
+
 **Radio Buttons**
 
 Radio buttons have additional syntax associated with them. Whereas the
@@ -63,41 +126,26 @@ lines, radio button definitions consist of multiple lines: the first
 defines the name of the radio button group and the subsequent lines
 define the radio buttons and the values associated with them.
 
--   Radio variable "Friendly-Name" "HTML-before" "HTML-after"  
-
--   . choice-variable "Choice Friendly-Name" "Choice HTML-before"
-    "Choice HTML-after/Choice Text"  
-
--   . choice-variable "Choice Friendly-Name" "Choice HTML-before"
-    "Choice HTML-after/Choice Text" disabled\_flag\_x  
-
--   . etc...
+        Radio variable "Friendly-Name" "HTML-before" "HTML-after"<<BR>>
+        . . choice-variable "Choice Friendly-Name" "Choice HTML-before" "Choice HTML-after/Choice Text"<<BR>>
+        . . choice-variable "Choice Friendly-Name" "Choice HTML-before" "Choice HTML-after/Choice Text" disabled_flag_x<<BR>>
+        . . etc...
 
 A sample radio button definition appears below:
 
--   Radio neg-infl-type "Negative inflection type" "On: " ""  
-
--   . aux "Auxiliaries only" "" "auxiliaries only "  
-
--   . main "Main verbs only" "" "main verbs only "  
-
--   . aux-main "Main or auxiliary verbs" "" "any finite verb (main or
-    auxiliary)&lt;br&gt;" x  
+        Radio neg-infl-type "Negative inflection type" "On: " ""<<BR>>
+        . . aux "Auxiliaries only" "" "auxiliaries only "<<BR>>
+        . . main "Main verbs only" "" "main verbs only "<<BR>>
+        . . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x<<BR>>
 
 Notice that the radio button lines have a keyword of ".". This is a
 placeholder that keeps the number of parts in all definitions
 consistent. The definition above produces the following HTML:
 
--   On:  
-    &lt;input type="radio" name="neg-infl-type" value="aux"
-    id="choiceID1"&gt;&lt;label for="choiceID1"&gt;auxiliaries only
-    &lt;/label&gt;  
-    &lt;input type="radio" name="neg-infl-type" value="main"
-    id="choiceID2"&gt;&lt;label for="choiceID2"&gt;main verbs only
-    &lt;/label&gt;  
-    &lt;input type="radio" name="neg-infl-type" value="aux-main"
-    id="choiceID3"&gt;&lt;label for="choiceID3"&gt;any finite verb (main
-    or auxiliary) &lt;br&gt;&lt;/label&gt;  
+        On: <<BR>>
+        <input type="radio" name="neg-infl-type" value="aux" id="choiceID1"><label for="choiceID1">auxiliaries only </label><<BR>>
+        <input type="radio" name="neg-infl-type" value="main" id="choiceID2"><label for="choiceID2">main verbs only </label><<BR>>
+        <input type="radio" name="neg-infl-type" value="aux-main" id="choiceID3"><label for="choiceID3">any finite verb (main or auxiliary) <br></label><<BR>>
 
 **Select and Multiselect**
 
@@ -113,10 +161,10 @@ An upcoming feature of Multiselect allows an option to be greyed out by
 putting an "x" flag after the option.
 
 -   Normal option:
-    -   . ap "AP" "APs"
+    -   . ap  "AP" "APs"
 
     Greyed out option:
-    -   . pp "PP" "PPs" x
+    -   . pp "PP" "PPs" x
 
 Alternatively, or in addition, Select and Multiselect lines may be
 followed by 'fill' statements that can take zero or more arguments,
@@ -165,7 +213,7 @@ A questionnaire page does not have direct access to the choices file or
 other questionnaire subpages, so if you need values from other pages you
 can use a Cache command to store them in a Javascript array.
 
-Cache CACHENAME REGEXPATTERN DISPLAYSUBKEY
+-   Cache CACHENAME REGEXPATTERN DISPLAYSUBKEY
 
 The Javascript variable will be called CACHENAME, and will include any
 items matching REGEXPATTERN. This regular expression must match the
