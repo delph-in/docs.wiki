@@ -127,16 +127,16 @@ defines the name of the radio button group and the subsequent lines
 define the radio buttons and the values associated with them.
 
         Radio variable "Friendly-Name" "HTML-before" "HTML-after"<<BR>>
-        . . choice-variable "Choice Friendly-Name" "Choice HTML-before" "Choice HTML-after/Choice Text"<<BR>>
-        . . choice-variable "Choice Friendly-Name" "Choice HTML-before" "Choice HTML-after/Choice Text" disabled_flag_x<<BR>>
-        . . etc...
+        . choice-variable "Choice Friendly-Name" "Choice HTML-before" "Choice HTML-after/Choice Text"<<BR>>
+        . choice-variable "Choice Friendly-Name" "Choice HTML-before" "Choice HTML-after/Choice Text" disabled_flag_x<<BR>>
+        . etc...
 
 A sample radio button definition appears below:
 
         Radio neg-infl-type "Negative inflection type" "On: " ""<<BR>>
-        . . aux "Auxiliaries only" "" "auxiliaries only "<<BR>>
-        . . main "Main verbs only" "" "main verbs only "<<BR>>
-        . . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x<<BR>>
+        . aux "Auxiliaries only" "" "auxiliaries only "<<BR>>
+        . main "Main verbs only" "" "main verbs only "<<BR>>
+        . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x<<BR>>
 
 Notice that the radio button lines have a keyword of ".". This is a
 placeholder that keeps the number of parts in all definitions
