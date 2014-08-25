@@ -66,6 +66,30 @@ into summary form (say for comparison to lexical entries defined in
                 for (type . native) in (sort result #'string< :key #'first)
                 do (format t "~a: ~a~%" type native)))
 
+In addition to the above, we should also confirm that there are ‘native’
+correspondences declared for all types instantiated by generic lexical
+entries (with possible exceptions, e.g. the generic type for ‘year of
+century’ named entities, for which there is no native equivalent):
+
+      (with-open-file (stream "~/src/logon/lingo/terg/gle.tdl")
+        (loop
+            for line = (read-line stream nil nil)
+            for i from 1
+            while line do
+              (multiple-value-bind (start end starts ends)
+                  (ppcre:scan ".+:=[ \\t]*([^ \\t]+)" line)
+                (when (and starts ends)
+                  (let* ((type (subseq line (aref starts 0) (aref ends 0)))
+                         (match
+                          (find type *tdl-all-contexts*
+                           :key #'(lambda (foo) (rest (assoc :type foo)))
+                           :test #'string=))
+                         (native (rest (assoc :native match))))
+                    (when (or (null native) (string= native ""))
+                      (format
+                       t "missing native declaration for `~(~a~)' (line ~d)~%"
+                       type i)))))))
+
 # Re-Generate CTYPE Hierarchy and Abstractions
 
 For the various distinct configurations, maintaining the inventory of
@@ -90,7 +114,7 @@ jobs must *not* run in parallel
         --redwoods --run train.redwoods.lisp
 
 Unlike in the 1111 release, no PCFG model (for chart pruning in PET) is
-included with the 1212 release.
+included with the 1212 release and onwards.
 
 # Update Summary Statistics of Redwoods Treebanks
 
