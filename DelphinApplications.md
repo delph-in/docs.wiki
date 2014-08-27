@@ -37,7 +37,8 @@ code, where available, but not limited to work that has been published.
 
 ## Robot Control
 
--   Packard, W. UW-MRS: Leveraging a Deep Grammar for Robotic Spatial
-    Commands. 2014. In Proceedings of [SemEval](/SemEval)-2014. Dublin,
-    Ireland. [Subversion
+-   Packard, W. 2014. UW-MRS: Leveraging a Deep Grammar for Robotic
+    Spatial Commands. In Proceedings of [SemEval](/SemEval)-2014.
+    Dublin, Ireland. [Paper
+    (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
