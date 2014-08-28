@@ -14,11 +14,37 @@ code, where available, but not limited to work that has been published.
     Unpublished Manuscript.
     <http://www.trimbleworks.us/papers/coreference.pdf>
 
+## Evaluating the Grammaticality of Social Media Text
+
+-   Baldwin, Timothy, Paul Cook, Marco Lui, Andrew
+    [MacKinlay](/MacKinlay) and Li Wang (2013) How Noisy Social Media
+    Text, How Diffrnt Social Media Sources?, In Proceedings of the 6th
+    International Joint Conference on Natural Language Processing
+    (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
+    (PDF)](http://www.aclweb.org/anthology/I13-1041).
+
+## Linguistic Exploration and Discovery
+
+-   Bender, Emily M., Sumukh Ghodke, Timothy Baldwin and Rebecca
+    Dridan (2012) From Database to Treebank: On Enhancing Hypertext
+    Grammars with Grammar Engineering and Treebank Search, In Nordhoff,
+    Sebastian (ed), Electronic Grammaticography, University of Hawai'i
+    Press, Honolulu, USA, pp. 179—206. [Paper
+    (PDF](http://scholarspace.manoa.hawaii.edu/handle/10125/4535).
+
 ## MRS Alignment
 
 -   Glenn Slayden. 2013. Singular value decomposition (SVD) for MRS
     isomorphism. (unpublished)
     <http://www.computational-semantics.com/ling575/gslayden-575.pdf>
+
+## Robot Control
+
+-   Packard, W. 2014. UW-MRS: Leveraging a Deep Grammar for Robotic
+    Spatial Commands. In Proceedings of [SemEval](/SemEval)-2014.
+    Dublin, Ireland. [Paper
+    (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
+    repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
 
 ## Scope of Negation (+ Speculation)
 
@@ -40,29 +66,3 @@ code, where available, but not limited to work that has been published.
 -   Kramer, Jared and Clara Gordon. 2014. Improvement of a Naive Bayes
     Sentiment Classifier Using MRS-Based Features. Proceedings of
     Starsem 2014.
-
-## Robot Control
-
--   Packard, W. 2014. UW-MRS: Leveraging a Deep Grammar for Robotic
-    Spatial Commands. In Proceedings of [SemEval](/SemEval)-2014.
-    Dublin, Ireland. [Paper
-    (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
-    repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
-
-## Evaluating the Grammaticality of Social Media Text
-
--   Baldwin, Timothy, Paul Cook, Marco Lui, Andrew
-    [MacKinlay](/MacKinlay) and Li Wang (2013) How Noisy Social Media
-    Text, How Diffrnt Social Media Sources?, In Proceedings of the 6th
-    International Joint Conference on Natural Language Processing
-    (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
-    (PDF)](http://www.aclweb.org/anthology/I13-1041).
-
-## Linguistic Exploration and Discovery
-
--   Bender, Emily M., Sumukh Ghodke, Timothy Baldwin and Rebecca
-    Dridan (2012) From Database to Treebank: On Enhancing Hypertext
-    Grammars with Grammar Engineering and Treebank Search, In Nordhoff,
-    Sebastian (ed), Electronic Grammaticography, University of Hawai'i
-    Press, Honolulu, USA, pp. 179—206. [Paper
-    (PDF](http://scholarspace.manoa.hawaii.edu/handle/10125/4535).
