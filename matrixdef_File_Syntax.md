@@ -3,15 +3,20 @@
 The file matrixdef defines the Matrix customization web interface,
 specifically the form fields that appear, their possible values, and the
 HTML surrounding and formatting them. It currently allows for sections,
-labels, check boxes, radio buttons, and text fields, and is broken up
-into sections, each of which corresponds to a different sub-page of our
-multi-page questionnaire.
+labels, check boxes, radio buttons, selects, files, buttons, and text
+fields. There are also two special, custom UI elements, Iterables and
+[MultiSelects](/MultiSelects). The file is broken up into sections, each
+of which corresponds to a different sub-page of our multi-page
+questionnaire.
+
+Note that this page uses square bracket syntax "\[\]" to denote optional
+definitions.
 
 The file consists of a series of form-field declarations, separated by
-blank lines. The syntax of a form-field definition in matrixdef is as
+blank lines. Most elements in matrixdef generally follow the syntax as
 follows:
 
-Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
+Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \["JavaScript-onChange"\]\]
 
 -   Keyword is one of {
     Section, Label, Check, Separator, Radio, Select, MultiSelect, Text, TextArea, Hidden, File, Button, BeginIter, Cache 
@@ -30,7 +35,9 @@ Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\
 
 -   HTML-after is the HTML that will appear after the form field
 
--   Width is the width, in characters, of a text field
+-   JavaScript-onChange is some [JavaScript](/JavaScript) code to place
+    in the "onChange" event. Depending on the keyword, this is also
+    sometimes "onClick". See below for details.
 
 The last three parts of a form field definition are irrelevant for
 keywords Section and Label, and the last, Width, is only relevant only
@@ -45,6 +52,16 @@ horizontal line across the page.
 **Check**
 
 Checkboxes are boolean (yes/no) choices for the user-linguist to choose.
+They are defined as follows:
+
+ Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick"\] 
+
+Forthcoming syntax allows a checkbox to be toggled given a choice on
+another subpage. This allows a checkbox to not be rendered unless a
+relevant choice is marked on a different subpage. The syntax for this is
+as follows:
+
+ Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick" \["VariableNameToSwitchOn"\]\] 
 
 **Iterables**
 
@@ -133,19 +150,26 @@ define the radio buttons and the values associated with them.
 
 A sample radio button definition appears below:
 
-        Radio neg-infl-type "Negative inflection type" "On: " ""<<BR>>
-        . aux "Auxiliaries only" "" "auxiliaries only "<<BR>>
-        . main "Main verbs only" "" "main verbs only "<<BR>>
-        . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x<<BR>>
+        Radio neg-infl-type "Negative inflection type" "On: " ""
+        . aux "Auxiliaries only" "" "auxiliaries only "
+        . main "Main verbs only" "" "main verbs only "
+        . aux-main "Main or auxiliary verbs" "" "any finite verb (main or auxiliary)<br>" x
 
 Notice that the radio button lines have a keyword of ".". This is a
 placeholder that keeps the number of parts in all definitions
 consistent. The definition above produces the following HTML:
 
-        On: <<BR>>
-        <input type="radio" name="neg-infl-type" value="aux" id="choiceID1"><label for="choiceID1">auxiliaries only </label><<BR>>
-        <input type="radio" name="neg-infl-type" value="main" id="choiceID2"><label for="choiceID2">main verbs only </label><<BR>>
-        <input type="radio" name="neg-infl-type" value="aux-main" id="choiceID3"><label for="choiceID3">any finite verb (main or auxiliary) <br></label><<BR>>
+        On:
+        <input type="radio" name="neg-infl-type" value="aux" id="choiceID1"><label for="choiceID1">auxiliaries only </label>
+        <input type="radio" name="neg-infl-type" value="main" id="choiceID2"><label for="choiceID2">main verbs only </label>
+        <input type="radio" name="neg-infl-type" value="aux-main" id="choiceID3" disabled><label for="choiceID3">any finite verb (main or auxiliary) <br></label>
+
+Forthcoming syntax allows a radio button form to be toggled given a
+choice on another subpage. This allows a radio button form to not be
+rendered unless a relevant choice is marked on a different subpage. The
+syntax for this is as follows:
+
+ Radio variable-name "friendly\_name" "HTML before" "HTML after" \["VariableNameToSwitchOn"\] 
 
 **Select and Multiselect**
 
@@ -175,11 +199,16 @@ deffile.py.
 **Text and [TextArea](/TextArea)**
 
 Text inserts a small text input box, while [TextArea](/TextArea) inserts
-a larger one. As noted above, these also support the special Width
-keyword, to specify the maximum length of the input. There is also an
-OnChange flag that allows [JavaScript](/JavaScript) to be associated
-with the [OnChange](/OnChange) event of the text field (that is, code
-that is executed when the text box changes).
+a larger one. The syntax is as follows:
+
+Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
+
+These also support the special Width keyword, to specify the maximum
+length, in characters, of the input.
+
+There is also an OnChange flag that allows [JavaScript](/JavaScript) to
+be associated with the [OnChange](/OnChange) event of the text field
+(that is, code that is executed when the text box changes).
 
 **Hidden**
 
