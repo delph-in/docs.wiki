@@ -20,7 +20,13 @@ code, where available, but not limited to work that has been published.
     isomorphism. (unpublished)
     <http://www.computational-semantics.com/ling575/gslayden-575.pdf>
 
-## Scope of Negation
+## Scope of Negation (+ Speculation)
+
+-   [MacKinlay](/MacKinlay), Andrew, David Martinez and Timothy
+    Baldwin (2012) Detecting modification of biomedical events using a
+    deep parsing approach, BMC Medical Informatics and Decision Making
+    2012, 12(Suppl 1):S4. [Paper
+    (PDF)](http://www.biomedcentral.com/1472-6947/12/S1/S4/).
 
 -   Packard, W., Bender, E. M., Read, J., Oepen, S., & Dridan, R. 2014.
     Simple Negation Scope Resolution Through Deep Parsing: A Semantic
@@ -42,3 +48,21 @@ code, where available, but not limited to work that has been published.
     Dublin, Ireland. [Paper
     (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
+
+## Evaluating the Grammaticality of Social Media Text
+
+-   Baldwin, Timothy, Paul Cook, Marco Lui, Andrew
+    [MacKinlay](/MacKinlay) and Li Wang (2013) How Noisy Social Media
+    Text, How Diffrnt Social Media Sources?, In Proceedings of the 6th
+    International Joint Conference on Natural Language Processing
+    (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
+    (PDF)](http://www.aclweb.org/anthology/I13-1041).
+
+## Linguistic Exploration and Discovery
+
+-   Bender, Emily M., Sumukh Ghodke, Timothy Baldwin and Rebecca
+    Dridan (2012) From Database to Treebank: On Enhancing Hypertext
+    Grammars with Grammar Engineering and Treebank Search, In Nordhoff,
+    Sebastian (ed), Electronic Grammaticography, University of Hawai'i
+    Press, Honolulu, USA, pp. 179—206. [Paper
+    (PDF](http://scholarspace.manoa.hawaii.edu/handle/10125/4535).
