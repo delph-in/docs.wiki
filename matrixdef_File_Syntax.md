@@ -61,7 +61,7 @@ another subpage. This allows a checkbox to not be rendered unless a
 relevant choice is marked on a different subpage. The syntax for this is
 as follows:
 
- Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick" \["VariableNameToSwitchOn"\]\] 
+ Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick" \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\]\] 
 
 **Iterables**
 
@@ -169,7 +169,7 @@ choice on another subpage. This allows a radio button form to not be
 rendered unless a relevant choice is marked on a different subpage. The
 syntax for this is as follows:
 
- Radio variable-name "friendly\_name" "HTML before" "HTML after" \["VariableNameToSwitchOn"\] 
+ Radio variable-name "friendly\_name" "HTML before" "HTML after" \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\] 
 
 **Select and Multiselect**
 
