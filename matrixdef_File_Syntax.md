@@ -58,7 +58,8 @@ They are defined as follows:
 
 Forthcoming syntax allows a checkbox to be toggled given a choice on
 another subpage. This allows a checkbox to not be rendered unless a
-relevant choice is marked on a different subpage. The syntax for this is
+relevant choice is marked on a different subpage. The choice can be
+marked with an exact string or a regex pattern. The syntax for this is
 as follows:
 
  Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick" \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\]\] 
@@ -115,14 +116,15 @@ These options are defined as follows:
     "verb" iterable to 2.
 
 Forthcoming syntax allows iterables to be toggled given a choice on a
-different subpage. For instance, Incorporated Stem Lexical Rules are
-only available on nouns in the Morphology page if the "Some nouns in
-this language take adjectives as incorporated affixes:" checkbox is
-checked. The name of this Check option is "adj\_incorp", and so to
-create an iterable that is skipped if "adj\_incorp" is checked, the
-following syntax is used:
+different subpage. The choice can be marked with an exact string or a
+regex pattern. For instance, Incorporated Stem Lexical Rules are only
+available on nouns in the Morphology page if the "Some nouns in this
+language take adjectives as incorporated affixes:" checkbox is checked.
+The name of this Check option is "adj\_incorp", and so to create an
+iterable that is skipped if "adj\_incorp" is checked, the following
+syntax is used:
 
--    BeginIter VariableName{counterVariable} "HTML" show\_hide:bool iter\_min:int "VariableNameToSwitchOn" 
+-    BeginIter VariableName{counterVariable} "HTML" show\_hide:bool iter\_min:int \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\] 
 
 e.g.
 
@@ -167,7 +169,8 @@ consistent. The definition above produces the following HTML:
 Forthcoming syntax allows a radio button form to be toggled given a
 choice on another subpage. This allows a radio button form to not be
 rendered unless a relevant choice is marked on a different subpage. The
-syntax for this is as follows:
+choice can be marked with an exact string or a regex pattern. The syntax
+for this is as follows:
 
  Radio variable-name "friendly\_name" "HTML before" "HTML after" \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\] 
 
