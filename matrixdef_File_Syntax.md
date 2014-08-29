@@ -2,7 +2,8 @@
 
 The file matrixdef defines the Matrix customization web interface,
 specifically the form fields that appear, their possible values, and the
-HTML surrounding and formatting them. It currently allows for sections,
+HTML surrounding and formatting them. The file is parsed server side in
+deffile.py, and outputs HTML. The syntax currently allows for sections,
 labels, check boxes, radio buttons, selects, files, buttons, and text
 fields. There are also two special, custom UI elements, Iterables and
 [MultiSelects](/MultiSelects). The file is broken up into sections, each
@@ -76,12 +77,12 @@ Iterables are enclosed by the [BeginIter](/BeginIter) and
 e.g.
 
         BeginIter forbid{k} "a Forbid constraint"
-        
+
           Select others "Noun Position Class {i} Lexical Rule Type {j} forbids" "Lexical Rule Type {j} forbids the following: " ""
           fillcache c=nouns
           fillregex p=noun-pc[0-9]+(_lrt[0-9]+)?_name
           . noun "Any noun" "any noun"
-        
+
         EndIter forbid
 
 where the syntax of [BeginIter](/BeginIter) is as follows:
@@ -257,3 +258,43 @@ displayed in the questionnaire. For instance, if you want to cache all
 nouns, but want them to be displayed by their name, use the following:
 
 Cache nouns noun\[0-9\]+$ name
+
+**Toggling an element on a choice**
+
+The following describes upcoming features of the matrixdef file and
+deffile.py
+
+As described above, several of the UI elements can automatically be
+toggled on or off given a choice on another subpage. The functionality
+of this is as follows: if any none empty value exists in this position,
+then the UI element is skipped, unless the UI element matches a choice
+on a different page as described below.
+
+While the syntax of where the switching string appears given a UI
+element (see specific sections for this syntax), the syntax is the same
+across sections. The syntax is as follows:
+
+ "VariableName1ToSwitchOn\|VariableName2ToSwitchOn\|VariableNameRegex\\dToSwitchOn\|VariableName3=SomeValue" 
+
+Some notes on matching values:
+
+-   Matching variable names: The string can be either a direct string
+    match, for choices that are relevant cross linguistically and not
+    associated with an iterable (such as "has-aux"), or the string can
+    be a regular expression to match iterables (such as
+    "adj\\d\_predcop").
+-   Matching values: If a particular value is required for the match,
+    then this can be specified with an "=". For instance,
+    "adj\\d\_predcop=opt" only matches if a choice matching the name
+    "adj\\d\_predcop" has the value "opt"
+-   Matching multiple names/values: The "\|" operator can be used to
+    string together multiple expressions to match. For instance, if a
+    value only appears when "choice1" and "noun\\d\_choice2" have some
+    value, the string "choice1\|noun\\d\_choice2" should match and
+    toggle this appropriately.
+
+Note that if a match is made, a UI element is rendered, and a choice is
+made, and then the original choice is unchecked, the dependent choices
+will be lost (**on loading the page they are from**). This is intended
+behavior. Ideally, the choice would be removed in any case, but this is
+future work.
