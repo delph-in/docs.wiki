@@ -8,7 +8,8 @@ best practice.
 ## Previous and Future Meetings
 
 -   2015 — 11th Summit: [Singapore](SingaporeTop) (sandwiched between
-    HPSG 2015 and [ACL-IJCNLP 2015](http://acl2015.org/))
+    HPSG 2015 (co-located) and [ACL-IJCNLP 2015](http://acl2015.org/) in
+    Beijing)
 
 -   2014 — 10th Summit: [Tomar](TomarTop) (near Lisbon)
 
