@@ -7,8 +7,6 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2016 — 12th Summit: [CSLI](/CsliTop) (almost certainly)
-
 -   2015 — 11th Summit: [Singapore](SingaporeTop) (sandwiched between
     HPSG 2015 and [ACL-IJCNLP 2015](http://acl2015.org/))
 
