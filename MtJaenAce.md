@@ -12,13 +12,13 @@ precompiled ACE binary.
 Note that you have to take notice of version. For example, if your ACE
 version is 0.9.19, you want to download
 \[erg-1212-x86-64-0.9.19.dat.bz2\]. Extract the data file of ERG into
-the same directory with the ACE binary.
+the same directory as the ACE binary.
 
 3\. Add your the ACE directory on the regular PATH variable (\~/.bashrc)
 
-== Compilation ==
+## Compilation
 
-1\. Compile the data file of Jacy. For example, on your Jacy folder,
+1\. Compile the data file of Jacy. For example,
 
     $ cd $LOGONROOT/dfki/jacy
     $ ace -g ace/config.tdl -G jacy.dat
@@ -27,6 +27,9 @@ the same directory with the ACE binary.
 
     $ cd $LOGONROOT/uio/tm/jaen
     $ ace -g ace/config.tdl -G jaen.dat
+
+Note that you have to compile one of these or both, when you make some
+changes.
 
 ## jaen+ace
 
