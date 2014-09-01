@@ -274,7 +274,7 @@ While the syntax of where the switching string appears given a UI
 element (see specific sections for this syntax), the syntax is the same
 across sections. The syntax is as follows:
 
- "VariableName1ToSwitchOn\|VariableName2ToSwitchOn\|VariableNameRegex\\dToSwitchOn\|VariableName3=SomeValue" 
+ "VariableName1ToSwitchOn\|VariableName2ToSwitchOn\|VariableNameRegex\\dToSwitchOn\|VariableName3=SomeValue\|VariableName4=(Value1,Value2)" 
 
 Some notes on matching values:
 
@@ -287,11 +287,13 @@ Some notes on matching values:
     then this can be specified with an "=". For instance,
     "adj\\d\_predcop=opt" only matches if a choice matching the name
     "adj\\d\_predcop" has the value "opt"
--   Matching multiple names/values: The "\|" operator can be used to
-    string together multiple expressions to match. For instance, if a
-    value only appears when "choice1" and "noun\\d\_choice2" have some
-    value, the string "choice1\|noun\\d\_choice2" should match and
-    toggle this appropriately.
+-   Matching multiple names: The "\|" operator can be used to string
+    together multiple expressions to match. For instance, if a value
+    only appears when "choice1" and "noun\\d\_choice2" have some value,
+    the string "choice1\|noun\\d\_choice2" should match and toggle this
+    appropriately.
+-   Matching multiple values: The system can match multiple values after
+    an "=" by listing the values in a comma separated list
 
 Note that if a match is made, a UI element is rendered, and a choice is
 made, and then the original choice is unchecked, the dependent choices
