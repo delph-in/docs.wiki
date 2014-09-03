@@ -40,9 +40,9 @@ overt determiner or adjective.
 # Interactions
 
 The variants of these partitive noun phrases where the of-PP is absent
-do not introduce a
-part\_of' relation (since there is no overt full set identified), but instead supply a generic\_entity'
-relation. Thus in the example
+do not introduce a part\_of relation (since there is no overt full set
+identified), but instead supply a generic\_entity relation. Thus in the
+example
 
 -   *Some arrived.*
 
