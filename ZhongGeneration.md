@@ -24,3 +24,14 @@ followings.
 Note that unwanted parse trees in parsing also cause problems in
 generation. For example, "\*狗 在 在 在 ... 叫" is ill-formed, and it
 should not be generated as well as parsed.
+
+## Questions
+
+1\. Can a plain sentence be used for expressing questions? (e.g. 张三 叫
+了 =&gt; 张三 叫 了 吗)
+
+2\. Can a sentence without 了 be generated into a sentence with 了?
+(e.g. 张三 叫 =&gt; 张三 叫 了)
+
+3\. Can a sentence with 了 be generated into a sentence without 了?
+(e.g. 张三 叫 了 =&gt; 张三 叫)
