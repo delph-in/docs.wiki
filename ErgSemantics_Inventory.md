@@ -10,7 +10,7 @@ general terminology and introduce the relevant building blocks of ERG
 semantics, i.e. our version of things one might find in any logical
 representation language.
 
-# High-Level Phenomena
+# Semantic Phenomena Inventory Derived from Non-Lexical Grammar Entities
 
 The following list of candidate semantic phenomena originates from a
 two-step process. First, grammar entities (rules or lexical entries)
