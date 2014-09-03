@@ -14,7 +14,7 @@ thousand three hundred and five*.
 
 # Motivating Examples
 
-The following are examples invovling this phenomenon:
+The following are examples involving this phenomenon:
 
 -   *Nine six seven five four oh nine.*
 
