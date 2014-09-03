@@ -16,10 +16,6 @@ followings.
     [ CONTEXT.RELS <! [ ARG0.E.ASPECT imperfective ] !>,
       FLAGS.TRIGGER "在_r" ].
 
-    正在_r_gr := arg0e_gtr &
-    [ CONTEXT.RELS <! [ ARG0.E.ASPECT imperfective ] !>,
-      FLAGS.TRIGGER "正在_r" ].
-
     被_v_gr_1 := arg0e_gtr &
     [ CONTEXT.RELS <! [ ARG1 individual & #i ] !>,
       FLAGS [ SUBSUME < #i >,
