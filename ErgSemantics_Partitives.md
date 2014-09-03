@@ -51,6 +51,9 @@ individuals of which some subset arrived.
 
 # Reflections
 
+There is a connection with one-anaphora as an overt variant, which
+should be elaborated on here.
+
 # Open Questions
 
 # Expert External Commentary
