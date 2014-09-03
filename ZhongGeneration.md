@@ -35,3 +35,11 @@ should not be generated as well as parsed.
 
 3\. Can a sentence with 了 be generated into a sentence without 了?
 (e.g. 张三 叫 了 =&gt; 张三 叫)
+
+4\. Are the following generated sentences all legal? Do they share the
+same meaning?
+
+    张三 把 李四 追赶 了
+    李四 张三 追赶 了
+    张三 追赶 了 李四
+    李四 被 张三 追赶 了
