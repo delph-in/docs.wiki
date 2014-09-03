@@ -1,3 +1,8 @@
+## Gender and Animacy
+
+PNG.GENDER and PNG.ANIMACY are neceesary especially for blocking
+overgeneration. For example, 他-he;她-she;它-it.
+
 ## Semantically Empty Items
 
 In order to create semantically void items in generation without
