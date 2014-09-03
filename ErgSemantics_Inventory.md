@@ -72,8 +72,8 @@ with identical (or very similar) synopses.
 
 -   [Parentheticals](ErgSemantics_Parentheticals): ‘parenthetical’
 
--   [Partitives\\](ErgSemantics_Partitives): ‘part\_of’ (maybe related
-    to One Anaphora)
+-   [Partitives](ErgSemantics_Partitives): ‘part\_of’ (maybe related to
+    One Anaphora)
 
 -   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
     ‘eventuality’
