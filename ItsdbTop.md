@@ -32,7 +32,9 @@ There is a slightly out of date but still useful [User Manual
 documentation for people looking to manipulate the 'raw' profiles (i.e.
 tsdb(1) databases) without the GUI (but not using cut and grep) can be
 found in the [TSNLP User Manual (Volume
-2)](http://www.delph-in.net/tsnlp/ftp/manual/volume2.ps.gz).
+2)](http://www.delph-in.net/tsnlp/ftp/manual/volume2.ps.gz). Some more
+(user-supplied) information about TSDB is available at
+[TsdbTop](TsdbTop).
 
 ## Installation
 
