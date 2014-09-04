@@ -50,7 +50,7 @@ Working out the lay of the land.
 
 -   Satoshi Sekine. 1997. The Domain Dependence of Parsing
 
-    [http://aclweb.org/anthology/A/A97/A97-1015.pdf‎](http://aclweb.org/anthology/A/A97/A97-1015.pdf‎)
+    <http://aclweb.org/anthology/A/A97/A97-1015.pdf>
 
     -   Looked at cross-entropy between Brown genres, using
         probabilities of PCFG rules. Shows fairly wide variation in
