@@ -12,9 +12,9 @@ developers must verify the correctness of the system by running
 regression tests. These tests are a series of saved choices files, test
 suites, and gold-standard parsing profiles. The testing framework uses
 the customization system to create a grammar from the choices file, then
-uses \[incr tsdb()\] and the LKB to parse the test suite with the
-grammar and verify the results are the same as those in the
-gold-standard profile.
+uses \[incr tsdb()\] and ACE to parse the test suite with the grammar
+and verify the results are the same as those in the gold-standard
+profile.
 
 See below for information on how to [run](/MatrixRegressionTesting#run),
 [update](/MatrixRegressionTesting#update),
