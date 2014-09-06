@@ -11,7 +11,7 @@ Below are instructions for
 [adding](/MatrixCustomizationWebTesting#add),
 [maintaining](/MatrixCustomizationWebTesting#maintain), and
 [removing](/MatrixCustomizationWebTesting#remove) web tests, information
-for understanding the[output](/MatrixCustomizationWebTesting#output),
+for understanding the [output](/MatrixCustomizationWebTesting#output),
 and a description of the [directory
 structure](/MatrixCustomizationWebTesting#directory) of web test
 modules.
