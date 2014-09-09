@@ -348,6 +348,19 @@ if need be), in this case the file sample.yy. See [PetInput](PetInput)
 for further discussion on how REPP outputs can be processed
 interactively in PET, for example for in-depth debugging.
 
+# REPP in PET and Stand-Alone
+
+A C++ implementation of REPP was developed by
+[RebeccaDridan](RebeccaDridan), and this code forms the basis for REPP
+support in the PET parser (see the [ReppPet](ReppPet) page for details)
+as well as for a stand-alone REPP utility. To obtain anb build the
+latter too, please try the following:
+
+      svn co http://svn.delph-in.net/repp/trunk repp
+      autoreconf -i
+      ./configure
+      make
+
 # REPP Regular Expression Syntax
 
 The LKB implementation of REPP is built using the [Portable
@@ -363,8 +376,7 @@ properties (using a syntax like /\\p{Script:Latin}+/). We expect to
 update the PPCRE bundle in the near future, but note that already now
 there is otherwise complete UniCode support.
 
-A native REPP implementation in PET is being prepared as of early 2009,
-which will build on the [Boost Regular
+The native REPP implementation in PET builds on the [Boost Regular
 Expression](http://www.boost.org/doc/libs/release/libs/regex/) library,
 which in turn is Perl-compatible (including Posix character classes
 *and* testing UniCode properties).
