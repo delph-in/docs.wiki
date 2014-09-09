@@ -353,8 +353,8 @@ interactively in PET, for example for in-depth debugging.
 A C++ implementation of REPP was developed by
 [RebeccaDridan](RebeccaDridan), and this code forms the basis for REPP
 support in the PET parser (see the [ReppPet](ReppPet) page for details)
-as well as for a stand-alone REPP utility. To obtain anb build the
-latter too, please try the following:
+as well as for a stand-alone REPP utility. To obtain and build the
+latter tool, please try the following:
 
       svn co http://svn.delph-in.net/repp/trunk repp
       autoreconf -i
