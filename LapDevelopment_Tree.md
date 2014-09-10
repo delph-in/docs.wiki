@@ -9,7 +9,7 @@
 
 -   NLTK Punkt: validated (twice)
 -   NLTK Tokenizer: wrapped (not validated)
--   tokenizer Segmenter:
+-   Tokenizer Segmenter: wrapped (not validated):
 -   REPP Tokenizer (trunk): validated
 
 # Tagging
@@ -26,3 +26,4 @@
 
 -   Corpus Import: to be revisited
 -   CoNLL Export: validated
+-   RESA Alignment: to be validated
