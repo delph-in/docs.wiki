@@ -95,27 +95,18 @@ any constraint on this choice, there would be a number of overgenerated
 sentences. For this purpose, there is a head feature for verb:
 LE-ZHE-GUO.
 
-    le-or-zhe-or-guo := avm & 
-     [ LE bool,
-       ZHE bool,
-       GUO bool ]. 
-    le+zhe+guo := le-or-zhe-or-guo & [ LE +, ZHE +, GUO + ].
-    le-or-zhe := le-or-zhe-or-guo & [ GUO - ]. 
-    le-or-guo := le-or-zhe-or-guo & [ ZHE - ]. 
-    zhe-or-guo := le-or-zhe-or-guo & [ LE - ].
-    le+zhe := le-or-zhe & [ LE +, ZHE + ].
-    le+guo := le-or-guo & [ LE +, GUO + ].
-    zhe+guo := zhe-or-guo & [ ZHE +, GUO + ].
-    le := le-or-zhe & le-or-guo.
-    zhe := le-or-zhe & zhe-or-guo.
-    guo := le-or-guo & zhe-or-guo.
-    le-only := le & [ LE + ].
-    zhe-only := zhe & [ ZHE + ].
-    guo-only := guo & [GUO + ].
-    no-le-zhe-guo := le-or-zhe & le-or-guo & zhe-or-guo.
+    lzg := avm. 
+    le := lzg.
+    zhe := lzg.
+    guo := lzg.
+    no-lzg := lzg.
+    le+zhe := le & zhe.
+    le+guo := le & guo.
+    zhe+guo := zhe & guo.
+    le+zhe+guo := le & zhe & guo.
 
     verb :+ 
-     [ LE-ZHE-GUO le-or-zhe-or-guo ].
+     [ LZG lzg ].
 
 Each marker is divided into two subtypes; one for an ordinary
 attachment, and the other for a robust parsing. For instance,
@@ -124,12 +115,12 @@ feature value is le+guo (i.e. 了 +, 着 -, 过 +).
 
     着_dur := adv-dur-v-post &
       [ STEM <"着">,
-        SYNSEM.LOCAL.CAT.HEAD.MOD < [ LOCAL.CAT.HEAD.LE-ZHE-GUO.ZHE + ] > ].
+        SYNSEM.LOCAL.CAT.HEAD.MOD < [ LOCAL.CAT.HEAD.LZG zhe ] > ].
 
     着_dur_robust := adv-dur-v-post &
       [ STEM <"着">,
         STYLE robust,
-        SYNSEM.LOCAL.CAT.HEAD.MOD < [ LOCAL.CAT.HEAD.LE-ZHE-GUO.ZHE - ] > ].
+        SYNSEM.LOCAL.CAT.HEAD.MOD < [ LOCAL.CAT.HEAD.LZG le+guo ] > ].
 
 Note that 着\_dur\_robust has \[STYLE robust\]. When we parse and
 generate sentence in a strict way, this item will be sorted out. In
