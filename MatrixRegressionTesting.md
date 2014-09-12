@@ -24,6 +24,13 @@ as a description of the [directory
 structure](/MatrixRegressionTesting#directory) of the regression test
 framework.
 
+## Setting Up a Regression Testing Environment
+
+Regression tests require a system with Ubuntu 12.04+, emacs23+, and
+other requirements. For a step by step guide to setting up a virtual
+machine that meets these requirements, see
+[MatrixRegressionTestingSetup](MatrixRegressionTestingSetup).
+
 ## Running Regression Tests
 
 Before you can run the regression tests, you must make sure the
