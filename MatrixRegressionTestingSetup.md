@@ -35,7 +35,7 @@ it is also advisable to increase the GPU RAM available to the VM
 instructions](http://www.wikihow.com/Install-Ubuntu-on-VirtualBox), [Mac
 instructions](http://www.tuaw.com/2013/09/06/running-linux-on-your-mac-2013-edition))
 
-4\) Make sure to install the VirtualBox Guest Additions:
+4\) Install the VirtualBox Guest Additions:
 (<https://help.ubuntu.com/community/VirtualBox/GuestAdditions>)
 
     sudo apt-get update
