@@ -98,7 +98,7 @@ committed.
 
 ## Adding Regression Tests
 
-Now you don't need to run logon to invoke
+Now you don't need to run LOGON to invoke
 create-matrix-regression-test() from within Lisp. You can create a new
 profile and add new regression test to the system just using:
 
