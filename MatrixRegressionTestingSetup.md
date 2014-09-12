@@ -69,8 +69,8 @@ compatibility modules):
 10\) Set the proper variables in \~/.bashrc (Make sure to customize the
 variable values to the location where these packages are actually stored
 on your system, and the proper branch if applicable) (also, make sure to
-reload your bashrc by either logging out/in, restarting your terminal,
-or source \~/.bashrc:
+reload your \~/.bashrc by either logging out/in, restarting your
+terminal, or source \~/.bashrc:
 
     export CUSTOMIZATIONROOT=~/delphin/matrix/trunk/gmcs # gmcs for the branch you’re working on
     export ACEROOT=~/delphin/ace # installation location of ACE
