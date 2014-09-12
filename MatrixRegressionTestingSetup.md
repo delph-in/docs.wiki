@@ -48,7 +48,7 @@ compatibility modules):
 
     sudo dpkg --add-architecture i386
     sudo apt-get update
-    sudo apt-get install libjpeg62 libx11-6:i386 libxext6:i386      libfontconfig1:i386
+    sudo apt-get install libjpeg62 libx11-6:i386 libxext6:i386 libfontconfig1:i386
     sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
     sudo apt-get install subversion
     sudo apt-get install emacs
