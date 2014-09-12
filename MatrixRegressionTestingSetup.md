@@ -53,7 +53,7 @@ compatibility modules):
     sudo apt-get install subversion
     sudo apt-get install emacs
 
-7\) Download the logon tree (typically into \~/delphin/):
+7\) Download the LOGON tree (typically into \~/delphin/):
 
     cd ~/delphin/
     svn checkout http://svn.emmtee.net/trunk logon
