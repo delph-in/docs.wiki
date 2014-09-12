@@ -93,7 +93,8 @@ re-opening the terminal, or logging out and back in.
        (if (file-exists-p (format "%s/dot.emacs" logon))
         (load (format "%s/dot.emacs" logon) nil t t))))
 
-13\) You should now be able to run the regression tests.:
+13\) You should now be able to run the regression tests
+([MatrixRegressionTesting](MatrixRegressionTesting)):
 
     cd ~/delphin/matrix/trunk/
     python matrix.py -C gmcs/ r
