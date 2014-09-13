@@ -114,7 +114,9 @@ item per line, negative (ungrammatical) items marked with an asterisk
 -   \*the boy play
 -   \*the dogs barks
 
-New regression tests are created using matrix.py:
+New regression tests are created using matrix.py. First, put your
+choices file and test suite file into
+mybranch/gmcs/regression\_tests/scratch/, and then do the following:
 
     python matrix.py regression-test-add _PATH_OF_CHOICES_FILE_ _PATH_OF_TXT-SUITE_FILE_
 
