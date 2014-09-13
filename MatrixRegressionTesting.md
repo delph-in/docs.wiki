@@ -107,8 +107,12 @@ each language appropriately). Test suites are text files with one test
 item per line, negative (ungrammatical) items marked with an asterisk
 (\*), such as:
 
-he likes her the boy plays the dog barks \*he likes she \*the boy play
-\*the dogs barks
+-   he likes her
+-   the boy plays
+-   the dog barks
+-   \*he likes she
+-   \*the boy play
+-   \*the dogs barks
 
 New regression tests are created using matrix.py:
 
