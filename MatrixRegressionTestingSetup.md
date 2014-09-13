@@ -73,7 +73,7 @@ reload your \~/.bashrc by either logging out/in, restarting your
 terminal, or source \~/.bashrc:
 
     export CUSTOMIZATIONROOT=~/delphin/matrix/trunk/gmcs # gmcs for the branch you’re working on
-    export ACEROOT=~/delphin/ace # installation location of ACE
+    export ACEROOT=~/delphin/ace/ # directory containing ACE binary
     export DELPHINHOME=~/delphin # installation location for DELPHIN stuff
     export LUI=yzlui # Set yzlui to be the default LUI for the LKB
     # include LOGON-specific settings
