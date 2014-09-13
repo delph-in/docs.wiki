@@ -88,7 +88,9 @@ or like this for a branch:
 
 Additionally, if you are using ACE ([AceTop](AceTop)) for regression
 testing or whatever, the variable may also be set with an export
-command. This export command may be placed in \~/.bashrc, too.
+command. This export command may be placed in \~/.bashrc, too. Make sure
+to point the ACEROOT to the **directory** where ACE is located, as
+opposed to the actual ACE binary.
 
     export ACEROOT=_YOUR_ACE_DIRECTORY_
 
