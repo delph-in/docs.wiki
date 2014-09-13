@@ -126,8 +126,9 @@ When you're finished adding all your regression tests:
 
     svn commit
 
-If you're having trouble, make sure your $ACEROOT is set up properly and
-take a look at
+If you're having trouble, make sure your
+[CUSTOMIZATIONROOT](/MatrixDevTop#customizationroot) and
+[ACEROOT](/MatrixDevTop#aceroot) are set up properly and take a look at
 [MatrixRegressionTestingSetup](MatrixRegressionTestingSetup)
 
 ## Maintaining regression tests
