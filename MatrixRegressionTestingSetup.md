@@ -81,6 +81,8 @@ terminal, or source \~/.bashrc:
     if [ -f ${LOGONROOT}/dot.bashrc ]; then
         . ${LOGONROOT}/dot.bashrc
     fi
+    # Add ACE to PATH # Not necessary, but nice
+    export PATH=$PATH:$ACEROOT
 
 11\) reload .bashrc, using either source \~/.bashrc, quitting and
 re-opening the terminal, or logging out and back in.
