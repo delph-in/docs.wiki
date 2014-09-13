@@ -98,17 +98,33 @@ committed.
 
 ## Adding Regression Tests
 
-Now you don't need to run LOGON to invoke
-create-matrix-regression-test() from within Lisp. You can create a new
-profile and add new regression test to the system just using:
+Whenever a new feature is added to the customization system, regression
+tests should be created to test this feature. Regression tests consist
+of a choices file and a test suite. Choices files can be any set of
+choices in the choices file format, but they must validate. Tests take
+their name from the choices file's language name (so make sure to name
+each language appropriately). Test suites are text files with one test
+item per line, negative (ungrammatical) items marked with an asterisk
+(\*), such as:
+
+he likes her the boy plays the dog barks \*he likes she \*the boy play
+\*the dogs barks
+
+New regression tests are created using matrix.py:
 
     python matrix.py regression-test-add _PATH_OF_CHOICES_FILE_ _PATH_OF_TXT-SUITE_FILE_
 
--   When you're finished adding all your regression tests:
+Make sure to test your regression test after you add it:
 
-<!-- -->
+    python matrix.py regression-test _NAME_OF_TEST_LANGUAGE_
+
+When you're finished adding all your regression tests:
 
     svn commit
+
+If you're having trouble, make sure your $ACEROOT is set up properly and
+take a look at
+[MatrixRegressionTestingSetup](MatrixRegressionTestingSetup)
 
 ## Maintaining regression tests
 
