@@ -101,11 +101,16 @@ committed.
 Whenever a new feature is added to the customization system, regression
 tests should be created to test this feature. Regression tests consist
 of a choices file and a test suite. Choices files can be any set of
-choices in the choices file format, but they must validate. Tests take
-their name from the choices file's language name (so make sure to name
-each language appropriately). Test suites are text files with one test
-item per line, negative (ungrammatical) items marked with an asterisk
-(\*), such as:
+choices in the choices file format, but they must validate.
+
+Tests take their name from the choices file's language name, so make
+sure to name each language appropriately. Generally, test/language names
+follow this general template: LIBRARY-PHENOMENON-INSTANCE; e.g.
+"neg-head-comp-vpauxbefore-compbefore". However, this is not an enforced
+standard.
+
+Test suites are text files with one test item per line, negative
+(ungrammatical) items marked with an asterisk (\*), such as:
 
 -   he likes her
 -   the boy plays
