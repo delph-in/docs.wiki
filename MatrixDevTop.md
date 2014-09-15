@@ -140,12 +140,9 @@ prints the following (as of 2011.04.26):
                       -c : customize and report errors
                       -p : customize and parse, report differences with gold
                     TESTS can be a single test name or a list of names.
-        regression-test-add (ra) CHOICES TXTSUITE
+        regression-test-add (ra) PATH/TO/CHOICES PATH/TO/TXTSUITE
                     Add CHOICES (a choices file) and TXTSUITE (a text file
-                    containing test sentences) as a new regression test. Both
-                    CHOICES and TXTSUITE are filenames, not paths, and the
-                    respective files should exist in the scratch directory
-                    (gmcs/regression_tests/scratch/).
+                    containing test sentences) as a new regression test.
         regression-test-update (ru) TEST
                     Update the gold standard of TEST to use the results of the
                     current system.
