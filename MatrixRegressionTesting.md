@@ -48,6 +48,11 @@ name as the argument:
 
     python matrix.py regression-test infl-q-aux-verb
 
+You can also run a suite of tests using the wildcard character. The
+following runs all of the tests beginning with "neg":
+
+    python matrix.py r neg*
+
 For each test, a result will be printed to STDOUT. A correct grammar
 will result in a "Success!" message, while a faulty one will result in a
 "DIFFS!" message. If you ran a single test, the items causing error
