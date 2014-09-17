@@ -169,6 +169,14 @@ would lead to the expected representations.
 
 # Semantically Vacuous Lexical Items
 
+Another class of design decisions required in constructing a set of
+compositional semantic representations is the determination of which
+lexical items are to be treated as semantically vacuous (in the sense
+not contributing any elementary predications; they may yet contribute
+variable properties and/or serve to pass information between items in
+the process of composition). This section will document the semantically
+vacuous lexical items in the ERG. Examples include:
+
 -   Predicative copulae
 
 -   Relative pronouns
