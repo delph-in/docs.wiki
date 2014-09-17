@@ -169,6 +169,15 @@ would lead to the expected representations.
 
 # Semantically Vacuous Lexical Items
 
+-   Predicative copulae
+
+-   Relative pronouns
+
+-   Complementizers
+
+-   Dependent elements (*both ... and*, particles in verb-particle
+    constructions)
+
 # More Information
 
 -   [ErgSemantics](ErgSemantics) main page
