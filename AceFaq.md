@@ -42,3 +42,19 @@ escaped):
 -   **Does ACE use the maxent model for both parsing and generation?**
 
 Yes. If you want separate models, you can make two grammar images.
+
+-   **I tried using the -l option for LUI display, and yzlui is on PATH,
+    but the display window closed immediately after opening.**
+
+The LUI window closes when ACE exits, and ACE exits when it reaches the
+end of its input stream. If you piped sentences to ACE at the command
+line (e.g. echo "Abrams chased Brown" \| ace -g erg.dat -l), ACE will
+close as soon as it finishes parsing those sentences, and thus the LUI
+window won't be open for long. Try using ACE without a pipe, such that
+it waits for input on STDIN:
+
+    $ ace -g erg.dat -l
+    Abrams chased Brown
+
+    # LUI window displayed here
+    # Ctrl-D exits ACE
