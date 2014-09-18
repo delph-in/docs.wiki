@@ -2,9 +2,9 @@
 
 Now, regression testing works with ACE ([AceTop](AceTop)) for speed and
 handling ICONS. The usage is the same as that of the previous version.
-As of 6-Feb-2014, it takes about 10 minutes with 214 choices files.
-Regression testing with ACE requires about 2 GB free disk space on your
-machine. You can download the latest version of ACE
+As of September 18th, 2014, it takes about 8 minutes with 276 choices
+files. Regression testing with ACE requires about 2 GB free disk space
+on your machine. You can download the latest version of ACE
 [here](http://sweaglesw.org/linguistics/ace/download).
 
 Before any changes are committed to trunk or vivified to the live site,
