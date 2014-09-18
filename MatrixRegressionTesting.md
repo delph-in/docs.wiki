@@ -1,12 +1,5 @@
 ## Regression Testing
 
-Now, regression testing works with ACE ([AceTop](AceTop)) for speed and
-handling ICONS. The usage is the same as that of the previous version.
-As of September 18th, 2014, it takes about 8 minutes with 276 choices
-files. Regression testing with ACE requires about 2 GB free disk space
-on your machine. You can download the latest version of ACE
-[here](http://sweaglesw.org/linguistics/ace/download).
-
 Before any changes are committed to trunk or vivified to the live site,
 developers must verify the correctness of the system by running
 regression tests. These tests are a series of saved choices files, test
@@ -24,11 +17,17 @@ as a description of the [directory
 structure](/MatrixRegressionTesting#directory) of the regression test
 framework.
 
+Regression testing works with ACE ([AceTop](AceTop)) for speed and
+handling ICONS. As of September 18th, 2014, it takes about 8 minutes
+with 276 choices files. Regression testing with ACE requires about 2 GB
+free disk space on your machine. You can download the latest version of
+ACE [here](http://sweaglesw.org/linguistics/ace/download).
+
 ## Setting Up a Regression Testing Environment
 
-Regression tests require a system with Ubuntu 12.04+, emacs23+, and
-other requirements. For a step by step guide to setting up a virtual
-machine that meets these requirements, see
+Regression tests require a system with Ubuntu 12.04+, emacs23+, LOGON,
+ACE, and other requirements. For a step by step guide to setting up a
+virtual machine that meets these requirements, see
 [MatrixRegressionTestingSetup](MatrixRegressionTestingSetup).
 
 ## Running Regression Tests
