@@ -1,5 +1,11 @@
 # Documentation for the Grammar Matrix Customization Lexicon Library
 
+### Note
+
+There are additions to this page that are a work in progress regarding
+the upcoming adjective library. Notes about the adjective library may
+not be live yet.
+
 # Introduction
 
 This document explains how to fill out the [Lexicon
@@ -24,7 +30,8 @@ Most of the work for the Lexicon Library and its implementations has
 been done as part of [Drellishak
 2009](http://depts.washington.edu/uwcl/matrix/sfd/Drellishak%20-%20Widespread%20but%20Not%20Universal.pdf).
 The full reference and .bib entry can be found
-[here](/MatrixDoc/Lexicon#References).
+[here](/MatrixDoc/Lexicon#References). The adjectives and copulas were
+added as part of Trimble 2014 (forthcoming).
 
 # Options
 
@@ -33,18 +40,21 @@ The full reference and .bib entry can be found
 The [Lexicon
 page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=lexicon)
 provides means to define grammatical properties of nouns, transitive and
-intransitive verbs, auxiliaries, determiners and case-marking
-adpositions. The page bears a red question mark when unfilled. This
-means that it is possible to create a grammar with an empty lexicon, but
-generally assumed that it makes sense to define at least a noun and two
-verb types (typically intransitive and transitive) so that the grammar
-will be able to parse something. The question mark disappears as soon as
-at least one noun type and two verb types are given. Nouns and verbs
-that partially share grammatical properties can be defined as a
-hierarchy, where a general supertype defines properties shared by more
-than one class of nouns or verbs. The noun or verb classes that exhibit
-these shared properties will inherit them from the supertype (see the
-specific documentation on noun and verb classes for details).
+intransitive verbs, adjectives, auxiliaries and copulas, determiners and
+case-marking adpositions. The page bears a red question mark when
+unfilled. This means that it is possible to create a grammar with an
+empty lexicon, but generally assumed that it makes sense to define at
+least a noun and two verb types (typically intransitive and transitive)
+so that the grammar will be able to parse something. The question mark
+disappears as soon as at least one noun type and two verb types are
+given.
+
+Nouns, verbs, adjectives, and copula types that partially share
+grammatical properties can be defined as a hierarchy, where a general
+supertype defines properties shared by more than one class of nouns or
+verbs. The noun or verb classes that exhibit these shared properties
+will inherit them from the supertype (see the specific documentation on
+noun and verb classes for details).
 
 ## Nouns
 
@@ -513,7 +523,274 @@ If you click on *Add a bipartite Stem* three boxes appear, one for the
 root, one for the affix and one for the predicate. As for regular stems,
 a predicate is suggested as soon as you enter the root:
 
-    Root spelling: myRoot       Affix spelling: myAffix        Predicate: _myroot_v_rel 
+    Root spelling: myRoot       Affix spelling: myAffix        Predicate: _myroot_v_rel
+
+### Morphotactic Constraints
+
+This part of the lexicon library allows you to define interactions with
+morphotactics, which morphemes are required and which are forbidden to
+combine with a given lexical type.
+
+When you click either of the buttons, a constraint description appears
+with a drop-down menu. The position classes and morphological rules
+defined for verbs on the [Morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+appear in the drop-down. Select a class to define the constraint. You
+can define as many constraints as necessary.
+
+A Require constraint makes sure the lexical item is only accepted as a
+word after combining with a morpheme belonging to the selected position
+class or an instance of the selected lexical rule (depending on whether
+a position class or lexical rule was selected).
+
+A Forbid constraint makes sure the lexical item cannot combine with a
+morpheme belonging to the selected position class or an instance of the
+selected lexical rule (depending on whether a position class or lexical
+rule was selected).
+
+## Adjectives
+
+The following information can be provided for each adjective type:
+
+-   Type name
+-   Supertypes
+-   Syntactic behavoir
+-   Features (name, value, specified on)
+-   Modification direction
+-   Unique modification
+-   Predicative behavoir
+-   Stems (Spelling Predicate)
+-   Morphotactic constraints
+
+A more detailed description of each of these properties follows below.
+
+### Type name
+
+Defines the name of the class of adjectives (similar to nouns and
+verbs). It should be noted that:
+
+-   The suffix *-adj-lex* will be added to the given name, e.g.
+    *regular* becomes *regular-adj-lex* and *regular-adjective*,
+    *regular-adjective-adj-lex*
+
+-   Adjective types without a type name will be numbered:
+    *adj1-adj-lex*, *adj2-adj-lex*, etc.
+
+-   Good engineering style: pick transparent names, such as
+    *regular-both*, *irregular-both*, *regular-attributive-posthead* or
+    *irregular-predicative-stative* rather than cryptic names like
+    *basic*.
+
+### Supertypes
+
+This dropbox allows you to select supertypes of the adjective-class. The
+dropbox will contain all other adjective types you have defined, the
+order is not relevant. You can select several supertypes. This is useful
+when defining agreement features, such as gender or number.
+
+An adjective inherits the feature values of its supertype. For instance:
+
+-   adj\_type1 has the feature value \[ GENDER masculine \] on both
+    positions
+-   adj\_type2 has the feature value \[ GENDER feminine \] on both
+    positions
+-   adj\_type3 has the feature value \[ NUMBER singular \] on both
+    positions
+-   adj\_type4 has the feature value \[ NUMBER plural \] on both
+    positions
+-   adj\_type5 has supertypes adj\_type1 and adj\_type3
+-   adj\_type6 has supertypes adj\_type2 and adj\_type3
+-   adj\_type7 has supertype adj\_type4
+
+In the resulting grammar, there will be three *leaf* adjective types,
+one for each of the possible combinations of the two two-valued
+features, which can easily have lexical instances (lexicon entries)
+added to. Doing this helps the grammar remain structured, and to easily
+place additional constraints on types, say if it is discovered that
+plural nouns are inherently feminine.
+
+Next to **Adjective Types**, you find a(n experimental) link saying
+*visualize adjective hierarchy*. It will display the supertype relations
+that are defined at that moment as a hierarchy.
+
+Cycles of inheritance are not allowed (and they do not make sense
+anyway). So if adj\_type2 is a supertype of adj\_type1, adj\_type1 may
+not be a supertype of adj\_type2. Note that the supertype-subtype
+relation is transitive, so if *a := b* indicates a supertype relation
+where *b* is supertype of *a*, the following is forbidden as well:
+
+    a := b.
+    b := c.
+    c := a.
+
+In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
+So *a* cannot be a supertype of *c*
+
+**CAREFUL!!!!!!**
+
+Validation does not check whether constraints on supertypes and subtypes
+are compatible. This means that grammars with such errors can be created
+by the customization system, **but they will not load in lkb and cannot
+be compiled to work with PET or ACE**. An example of this would be the
+following:
+
+    AdjType 1
+    Type name: regular-both
+    supertype: regular-attributive
+
+    NounType 2
+    Type name: regular-attributive
+    This adjective is attributive.
+
+The past verb will inherit the property Behavoir:attributive from the
+future verb, but have the additional property of Behavoir:both from its
+own definition. This results in an ill-defined type, and should be
+avoided.
+
+There is a bug report for this problem, but it is extremely hard to
+implement so that it works at the time of validation. So for now and the
+near future: **pay attention while defining inheritance!**
+
+### Syntactic behavoir
+
+### Features
+
+The Feature option for adjectives has three fields: *name*, *value*, and
+*specified on*. The name of the feature can be selected under *name*,
+its value(s) under *value* and where the feature-value pair applies to
+under *specified on*. Further explanation follows below.
+
+The first two drop-boxes will show features and values based on what was
+filled out at the pages
+[Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case),
+[Tense-Mood-Aspect](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-mood-aspect),
+and [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features).
+The first four libraries
+([Person](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=person),
+[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number),
+[Gender](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=gender),
+[Case](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=case))
+each define features typically appropriate for nouns.
+[Tense-Mood-Aspect](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=tense-mood-aspect)
+library provides the means to define typical predicate or 'verbal'
+features (including grammatical features such as finiteness). [Other
+Features](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=other-features)
+allows you to define customized features, which can be assigned to
+nouns, verbs or both. All features, regardless of whether they are
+defined for nouns, verbs, or both categories will appear in the
+drop-box.
+
+The third drop-box provides four options: *the modified noun*, *the
+subject*, *both positions*, and *the adjective*. Typical verbal
+properties such as Tense, Aspect, Mood and form should be assigned to
+*the adjective*. Agreement between adjectives and their modificand or
+subject can be modeled by assigning properties to one of the other
+options. Be careful to only assign properties that are defined for verbs
+or both categories to *the adjective* and only properties that are
+defined for nouns or both to the NPs.
+
+**Note** that *both positions* is typologically more common, and *both
+positions* can and **should** be used for attributive only or
+predicative only adjectives.
+
+Select the feature you want to specify from the left drop-box.
+Appropriate values will appear in the right drop-box. Each value is
+preceded by a check box. You can select as many values as you want for
+each feature (but note that selecting all values leads to the same
+behavior as not specifying a feature value pair at all). Assign the
+feature value pair to the appropriate element, keeping in mind the
+comments made above.
+
+If you select more than one value for a feature, the verb class will
+assign an underspecified value to the feature that may unify with any of
+the selected values. The customization system will adapt the type
+hierarchy of the feature value accordingly. See the [analysis
+section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
+impact on the type hierarchy.
+
+On the use of *the subject* and *the modified noun*, in order to enable
+this functionality, the system automatically does two things on the
+selection of one of these options:
+
+-   Sets the behavior of the adjective to *unspecified*
+
+-   Creates a new position class on the
+    [Morphology](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+    page with two lexical rule types that can be specified *attributive*
+    or *predicative*. Any features you have specified on the Lexicon
+    page are **moved** to the Morphology page upon saving or going to
+    another page. These lexical rule types are automatically set up with
+    the proper behavior and features, so you should not have to change
+    anything on the Morphology page after using this feature, but best
+    to check.
+
+### Modification direction
+
+This choice is only relevant for *attributive* or *both* adjectives, and
+specifies whether the adjective appears **before** or **after** the noun
+it modifies, or **either**. The configurations are as follows:
+
+    after the adjective: adj n
+    before the adjective: n adj
+    either position: adj n OR n adj
+
+While some free word order languages allow adjectives to appear in any
+discourse constrained position, the word order library does not
+currently support this.
+
+### Unique modification
+
+This choice is only relevant for *attributive* or *both* adjectives, and
+specifies whether the adjective can be the only modifier of the noun it
+modifies. That is, the string adj adj n is illegal in the target
+language because two adjectives modify the same noun.
+
+### Predicative behavior
+
+This choice is only relevant for *predicative* or *both* adjectives, and
+specifies whether an adjective *obligatorily*, *optionally*, or
+*impossibly* appears as a copula complement. These are described below:
+
+-   obligatory: the adjective **must** appear as a copula complement to
+    be grammatical. Currently, the order of adjective and copula is the
+    same as the order of Verb and Subject (VS/SV) on the [Word
+    Order](http://www.trimbleworks.us/matrix/web/matrix.cgi?subpage=word-order)
+    page. This choices requires a copula to be defined on the Lexicon
+    page.
+
+-   impossibly: the adjective is a stative predicate, and **never**
+    appears as a copula complement.
+
+-   optionally: the adjective can appear as a copula complement **or** a
+    stative predicate. This is facilitated through the use of a special
+    position class, which is created automatically on the
+    [Morphology](http://www.trimbleworks.us/matrix/web/matrix.cgi?subpage=morphology)
+    page upon **saving** this choice. On the Morphology page, users can
+    then define special morphology or other features of the copula
+    complement or stative predicate instances of this adjective.
+
+### Stems
+
+Here you can define the actual stems of verbs belonging to a given
+class. Note that classes that are meant to serve as a supertype for
+other verb classes should (in most cases) not have stems. You can add as
+many verb stems per class as you want. It is not the fastest way to
+define a large scale lexicon, so you probably want to limit it to a
+hand-full that allows you to build decent test suites.
+
+For each verb stem, spelling and a predicate must be provided. After you
+fill out the spelling and hit tab, a predicate name based on the stem
+and MRS standards is suggested. This has the following form:
+
+    Spelling: myStem     Predicate: _myStem_a_rel
+
+You can change the predicate if you like, but it is recommended to stick
+to the conventions of starting with \_ and ending adjectival relations
+by \_a\_rel.
 
 ### Morphotactic Constraints
 
@@ -729,6 +1006,10 @@ A Forbid constraint makes sure the lexical item cannot combine with a
 morpheme belonging to the selected position class or an instance of the
 selected lexical rule (depending on whether a position class or lexical
 rule was selected).
+
+## Copulas
+
+Coming soon!
 
 ## Determiners
 
@@ -974,7 +1255,7 @@ definition of *noun-lex* as follows (in partial structures of the
      [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det,
                                                OPT - ] >,
       .... ].
-      
+
     determiners are never allowed:
     noun-lex := ...
      [ SYNSEM.LOCAL [ CAT.VAL [ SPR < #spr & [ LOCAL.CAT.HEAD det,
@@ -1072,7 +1353,7 @@ assigned to the feature in this case.
 For each stem 'my\_stem' and predicate 'my\_pred' belonging to noun
 class 'my\_nclass' will be added to the lexicon:
 
-    my_stem := my_nclass & 
+    my_stem := my_nclass &
     [ STEM < "my_stem" >,
       SYNSEM.LKEYS.KEYREL.PRED "my_pred" ].
 
@@ -1093,7 +1374,7 @@ The following basic types for verbs are included:
     verb-lex := non-mod-lex-item &
                      [ SYNSEM.LOCAL.CAT.HEAD verb ].
 
-    main-verb-lex := verb-lex & basic-verb-lex &   
+    main-verb-lex := verb-lex & basic-verb-lex &
            [ SYNSEM.LOCAL [ CAT [ VAL [ SPR < >,
                                         SPEC < >,
                                         SUBJ < #subj > ],
@@ -1108,7 +1389,7 @@ The following basic types for verbs are included:
 
 Else, if there are no auxiliaries, only the following will be included:
 
-    verb-lex := verb-lex & basic-verb-lex &   
+    verb-lex := verb-lex & basic-verb-lex &
            [ SYNSEM.LOCAL [ CAT.VAL [ SPR < >,
                                       SPEC < >,
                                       SUBJ < #subj > ],
@@ -1125,7 +1406,7 @@ The basic types for intransitive and transitive verbs are the following
 (where mainorverbtype stands for *main-verb-lex* when the language has
 auxiliaries and *verb-lex* when it does not:
 
-    intransitive-verb-lex := mainorverbtype  & intransitive-lex-item & 
+    intransitive-verb-lex := mainorverbtype  & intransitive-lex-item &
            [ SYNSEM.LOCAL.CAT.VAL.COMPS < > ].
 
 
@@ -1197,7 +1478,7 @@ will be provided:
 
     sentential complements:
     aux-lex := basic-one-arg &
-                  [ SYNSEM.LOCAL.CAT.VAL [ SUBJ < >, 
+                  [ SYNSEM.LOCAL.CAT.VAL [ SUBJ < >,
                                            COMPS < #comps > ],
                     ARG-ST < #comps & [ LOCAL.CAT [ VAL [ SUBJ < >,
                                                           COMPS < >,
@@ -1207,7 +1488,7 @@ will be provided:
 
 
     vp complements:
-    aux-lex := trans-first-arg-raising-lex-item  & 
+    aux-lex := trans-first-arg-raising-lex-item  &
                          [ SYNSEM.LOCAL.CAT.VAL.COMPS < #comps >,
                            ARG-ST < [ ],
                                     #comps &
@@ -1220,7 +1501,7 @@ will be provided:
     v complements:
     aux-lex := basic-two-arg &
                  [ SYNSEM.LOCAL.CAT.VAL.COMPS < #comps . #vcomps >,
-                   ARG-ST < [ ], 
+                   ARG-ST < [ ],
                           #comps &
                           [ LIGHT +,
                             LOCAL [ CAT [ VAL [ SUBJ < [ ] >,
