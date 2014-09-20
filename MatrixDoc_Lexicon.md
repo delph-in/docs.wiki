@@ -653,6 +653,38 @@ near future: **pay attention while defining inheritance!**
 
 ### Syntactic behavoir
 
+There are four options for syntactic behavior:
+
+-   attributive
+-   predicative
+-   both
+-   unspecified
+
+Examples of attributive adjectives include:
+
+    English: a '''tall''' man
+    Apatani: Abraham 1985: 23
+      aki '''atu'''
+      dog small
+      'a small dog'
+    French:
+      le chien noir
+      DET.DEF dog black
+      'the black dog'
+
+Examples of predicative adjectives include:
+
+Many adjectives in many languages can be both attributive and
+predicative, such as in English:
+
+    the '''big''' dog barks
+    the dog is '''big'''
+
+The *unspecified* choice is for adjectives that either agree with only
+their subject or modificand (but not both), or are optionally the
+complement of a copula. The *unspecified* option is currently only
+useful for these situations, and should be avoided otherwise.
+
 ### Features
 
 The Feature option for adjectives has three fields: *name*, *value*, and
