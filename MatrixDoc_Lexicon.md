@@ -662,9 +662,9 @@ There are four options for syntactic behavior:
 
 Examples of attributive adjectives include:
 
-    English: a '''tall''' man
+    English: a tall man
     Apatani: Abraham 1985: 23
-      aki '''atu'''
+      aki atu
       dog small
       'a small dog'
     French:
@@ -677,8 +677,8 @@ Examples of predicative adjectives include:
 Many adjectives in many languages can be both attributive and
 predicative, such as in English:
 
-    the '''big''' dog barks
-    the dog is '''big'''
+    the big dog barks
+    the dog is big
 
 The *unspecified* choice is for adjectives that either agree with only
 their subject or modificand (but not both), or are optionally the
