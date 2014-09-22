@@ -1,5 +1,5 @@
-Matrix MRS Test Suite Indonesian: This content was created by Dave
-Milliard (<http://compling.hss.ntu.edu.sg/who/david/>).
+Matrix MRS Test Suite Indonesian: This content was created by David
+Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 
 |         |                                                         |                                          |             |     |
 |---------|---------------------------------------------------------|------------------------------------------|-------------|-----|
