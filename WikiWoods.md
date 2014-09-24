@@ -22,12 +22,18 @@ close to 1.3 million content articles, for a total of around 55 million
 ‘sentences’ (or other types of root-level utterances). The corpus is
 available in two forms: (a) as a collection of [raw
 articles](http://ltr.uio.no/wikiwoods/1004/raw.tar) (4.4 gigabytes
-compressed), prior to preprocessing; and (b) as a set of preprocessed
-and sentence-segmented [text
-files](http://ltr.uio.no/wikiwoods/1010/txt.tar) (2.2 gigabytes
-compressed). Both sets of files are organized by segments, each
-comprised of 100 articles. Please see [Flickinger et al.
-(2010)](http://www.delph-in.net/wikiwoods/lrec10.pdf) for details.
+compressed), prior to preprocessing; (b) as a set of preprocessed and
+sentence-segmented [text
+files](http://ltr.uio.no/wikiwoods/1010/txt.tar), including normalized
+wiki mark-up (2.2 gigabytes compressed); and (c) in a more recently and
+more thoroughly preprocessed [plain-text
+version](http://ltr.uio.no/wikiwoods/1212/gml.tar), using more
+normalized [GML mark-up](ErgGml).
+
+Both sets of files are organized by segments, each comprised of 100
+articles. Please see [Flickinger et al.
+(2010)](http://www.delph-in.net/wikiwoods/lrec10.pdf) and [Solberg
+(2012)](https://www.duo.uio.no/handle/10852/34914) for details.
 
 # First Release (1004)
 
@@ -80,7 +86,7 @@ research partnership with the Center for the Study of Language and
 Information at Stanford University. Experimentation and engineering on
 the scale of Wikipedia is made possible through access to the
 [high-performance computing](http://www.uio.no/hpc) facilities at the
-University of Oslo, and we are grateful to the [Scientific Computation
+University of Oslo, and we are grateful to the [Scientific Computing
 staff at UiO](http://www.usit.uio.no/suf/vd), as well as to the
 [Norwegian Metacenter for Computational Science](http://www.notur.no).
 Distribution of the WikiWoods data is supported by the national
