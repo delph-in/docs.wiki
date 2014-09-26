@@ -9,6 +9,10 @@ variables.
 
 -   LAPSTORE
 
+-   LAPLIBRARY
+
+-   LAPTOOLS
+
 -   LAPTMP
 
 -   LAPOS
