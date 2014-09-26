@@ -1,3 +1,5 @@
--   Ph.D. Student, Dept. of Linguistics, Univ. of Washington
+-   Research Fellow (Computational Linguistics Lab, Division of
+    Linguistics and Multilingual Studies, Nanyang Technological
+    University)
 
 -   <http://corpus.mireene.com>
