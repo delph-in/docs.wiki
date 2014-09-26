@@ -9,7 +9,7 @@ possible for there to be different (parallel) instances of the LAP Tree
 (and possibly also the Library and Tool wrappers, though obviously there
 will be dependencies among these).
 
-# List of Variables
+# Environment Variables
 
 -   LAPTREE
 
