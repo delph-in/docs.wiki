@@ -12,8 +12,8 @@ passwords) should not be posted here.
 
 # General Principles
 
-Ideally, all components beyond the basic operating system that determine
-LAP functionality (and configuration) should be version-controlled in
+All components beyond the basic operating system that determine LAP
+functionality (and configuration) should be version-controlled in
 UiO-hosted repositories. In practice, we are currently working to put
 all tools, the API library, tool descriptions, and the full Galaxy
 instance under SVN control (using the LAP repository).
@@ -24,6 +24,9 @@ laportal.
 Files that are only required on the LAP front-end node should be
 organized on its local disks (typically below /home/laportal/), rather
 than in the cluster-wide shared LAP directory (/projects/lap/).
+
+All LAP services and interfaces are fully Unicode-enabled; data is
+always serialized in UTF-8 encoding.
 
 Anonymous commits to SVN (or other activity that could not be traced to
 one individual) should be avoided. For example, the laportal user
