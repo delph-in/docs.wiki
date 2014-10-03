@@ -37,7 +37,7 @@ mitigate this issue can be starting each *sentence* on a line of its own
 in the LaTeX sources, e.g.
 
       Wikipedia is met with great interest by researchers in (computational)
-      linguistics. 
+      linguistics.
       It provides a massive and relatively high-quality collection of text
       and (predominantly unstructured) encyclopedic knowledge.
 
@@ -52,6 +52,9 @@ come, surely):
     \\emph{} over \\em is that it automatically inserts what is know as
     *italic correction*, i.e. what would otherwise have to be typeset as
     {\\em coverage\\/}.
+
+-   Similarly, use the macros \\textit{}, \\textsc{}, and \\textbf{}
+    instead of the deprecated \\it etc. macros.
 
 -   Avoid the use of bold face in running text; bold can be suitable in
     the keys of itemized definitions or table headings, but it should
