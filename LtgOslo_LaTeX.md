@@ -236,9 +236,9 @@ need additional spacing use \\addlinespace.)
         \begin{center}
         \begin{tabular}{@{}lcc@{}}
           \toprule
-          &\multicolumn{2}{c}{\bf{Judgement}}\\
+          &\multicolumn{2}{c}{\textbf{Judgement}}\\
           \cmidrule{2-3}
-          \bf{Element}     &\bf{Yay}&\bf{Nay}\\
+          \textbf{Element}     &\textbf{Yay}&\textbf{Nay}\\
           \midrule
           Vertical rules   &        & X \\
           Double rules     &        & X \\
@@ -262,9 +262,9 @@ becomes:
     label=tab:mytable,
     pos=t!]{@{}lcc@{}}{}{
          \FL
-          &\multicolumn{2}{c}{\bf{Judgement}}\NN
+          &\multicolumn{2}{c}{\textbf{Judgement}}\NN
           \cmidrule{2-3}
-          \bf{Element}     &\bf{Yay}&\bf{Nay}\ML
+          \textbf{Element}     &\textbf{Yay}&\textbf{Nay}\ML
           Vertical rules   &        & X \NN
           Double rules     &        & X \NN
           Horizontal rules &  X     &   \NN
