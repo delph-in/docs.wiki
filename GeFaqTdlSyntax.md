@@ -118,7 +118,7 @@ variations:
 <!-- -->
 
     chocolate := lex-type &
-      [ STEM < ! "chocolate" !>, 
+      [ STEM <! "chocolate" !>, 
         SYNSEM.LKEYS.KEYREL.PRED "_chocolate_n_rel" ].
 
     typo := parent-type &
