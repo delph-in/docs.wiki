@@ -246,7 +246,7 @@ need additional spacing use \\addlinespace.)
           \bottomrule
         \end{tabular}
         \caption{This is a simple table.}
-        \label{tab:mytable}
+        \label{tb:mytable}
       \end{center}
       \end{table}
 
@@ -258,7 +258,7 @@ becomes:
 
     \ctable[botcap,
     caption={This is a simple table},
-    label=tab:mytable,
+    label=tb:mytable,
     pos=t!]{@{}lcc@{}}{}{
          \FL
           &\multicolumn{2}{c}{\textbf{Judgement}}\NN
