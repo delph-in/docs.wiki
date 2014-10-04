@@ -21,9 +21,8 @@ font size are subject to adjustments, naturally):
       \usepackage[utf8]{inputenc}
       \usepackage{apacite}
 
-Limit lines to at most 79 characters (use auto-fill mode in editors that
-support such levels of sophistication, setting *fill-column* to 79 in
-emacs, for example).
+Limit lines to at most 79 characters. In emacs, use auto-fill mode and
+set *fill-column* to 79, in vim set *textwidth* to 79.
 
 When working on a shared set of LaTeX sources, avoid unnecessary, purely
 cosmetic edits. For example, to follow the above recommendation it may
