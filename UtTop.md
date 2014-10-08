@@ -81,3 +81,72 @@ cheap the option -ut=ut
     ut-mapgen := true.
 
 ## Training a model
+
+Code for training the ubertagging models (and also for running viterbi
+on lexical profiles) is available at <http://svn.delph-in.net/ut/trunk>.
+Training a model requires training data in the form of
+&lt;word&gt;\\t&lt;tag&gt; and can use the same configuration file as
+the parser, but requires some extra options:
+
+-   ut-tagtype - specifies the granularity of the tags. Currently, the
+    options defined are based on aspects of the ERG and are:
+    -   FULL - lexical type, plus all lexical rules including affixation
+        (punctuation) rules, concatenated with colon separators.
+    -   NOAFFIX - lexical type, plus all lexical rules except affixation
+        (punctuation) rules, concatenated with colon separators.
+    -   LETYPE - lexical type
+    -   MSCAFFIX - part of the lexical type before the first underscore
+        (major syntactic category), plus all lexical rules, concatenated
+        with colon separators.
+    -   MSC - part of the lexical type before the first underscore
+        (major syntactic category).
+-   ut-mapgen - set to true to map generic lexical types to their native
+    equivalent, as specified in the generics\_map file
+-   ut-caseclass\_separator - a special character that should not appear
+    in your text. This is a delimiter used to overcome a limitation of
+    the current parsing process that downcases most surface forms before
+    the point ubertagging takes place, while recording something about
+    the capitalisation patterns in the +CASECLASS feature. Ideally, this
+    sort of sequence tagging would use the actual surface form, but
+    since it is not available in the lexical lattice, we annotate the
+    surface form with the +CASECLASS feature, if it exists, using the
+    ut-caseclass\_separator as a delimiter. As such, the training data
+    also has to include this annotation, making the process a little
+    more brittle than we would like.
+
+In order to train a model, checkout the code and then run:
+
+    autoreconf -i
+    ./configure
+    make
+
+    cat redwoods-train.tt |./traintrigram -c ./etc/ut.set redwoods-train
+
+Training data can also be read from files given on the command line,
+instead of via stdin. An example of the training data used to create the
+models included with the grammar is shown below, with each token on a
+separate line, and items separated by blank lines.
+
+    well,▲non_capitalized+lower     av_-_s-cp-mc-pr_le:w_comma_plr
+    i▲capitalized+non_mixed n_-_pr-i_le
+    am▲non_capitalized+lower        v_prd_am_le
+    free▲non_capitalized+lower      aj_-_i_le
+    on▲non_capitalized+lower        p_np_i-tmp_le
+    monday▲capitalized+lower        n_-_c-dow_le:n_sg_ilr
+    except for▲non_capitalized+lower        p_np_i_le
+    ten▲non_capitalized+lower       n_-_pn-hour_le
+    to▲non_capitalized+lower        n_np_x-to-y-sg_le
+    twelve▲non_capitalized+lower    n_-_pn-hour_le
+    in▲non_capitalized+lower        p_np_i-tmp_le
+    the▲non_capitalized+lower       d_-_the_le
+    morning.▲non_capitalized+lower  n_-_c-dpt-df-sg_le:w_period_plr
+
+    and▲non_capitalized+lower       c_xp_and_le
+    i▲capitalized+non_mixed n_-_pr-i_le
+    am▲non_capitalized+lower        v_prd_am_le
+    free,▲non_capitalized+lower     aj_-_i_le:w_comma_plr
+    on▲non_capitalized+lower        p_np_i-tmp_le
+    tuesday▲capitalized+lower       n_-_c-dow_le:n_sg_ilr
+    in▲non_capitalized+lower        p_np_i-tmp_le
+    the▲non_capitalized+lower       d_-_the_le
+    afternoon.▲non_capitalized+lower        n_-_c-dpt-df-sg_le:w_period_plr
