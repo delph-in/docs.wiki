@@ -150,3 +150,27 @@ separate line, and items separated by blank lines.
     in▲non_capitalized+lower        p_np_i-tmp_le
     the▲non_capitalized+lower       d_-_the_le
     afternoon.▲non_capitalized+lower        n_-_c-dpt-df-sg_le:w_period_plr
+
+Code for extracting this training data is also included in the ut SVN
+repository:
+
+    ./leafextract -h
+    Usage: ./leafextract [options] grammar-file profile
+    Options:
+      -h [ --help ]             This usage information.
+      -c [ --config ] arg       Configuration file that sets caseclass separator
+      -g [ --goldonly ]         Only extract tags from 'gold' trees
+      -s [ --single ] arg (=-1) Select a specific item, default (-1): all
+      -r [ --result ] arg (=-1) Select a specific result number, default (-1): all.
+
+To extract training data from an annotated profile (single or virtual),
+run
+
+    /leafextract -c etc/ut.set -g $LOGONROOT/erg/english.tdl $LOGONROOT/erg/tsdb/gold/redwoods
+
+For unannotated data (for semi-self-training), leave off the -g option.
+If your profile has more than one result per item, and you only want to
+extract from the top result, use -r 0. For standardisation with the
+ubertagging code, leafextract takes the same configuration file as the
+other programs, but only reads the ut-caseclass\_separator option. If
+this is not given, the code defaults to using ▲.
