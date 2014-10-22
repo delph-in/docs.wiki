@@ -42,6 +42,10 @@ workflow.
 
 -   HunPos (1.0): validated
 
+-   HFST
+
+-   VislCG
+
 # Parsing
 
 -   MaltParser (1.7.2): validated
