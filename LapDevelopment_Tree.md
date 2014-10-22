@@ -1,15 +1,39 @@
 # Background
 
+The LAP Tree is a repository of *tools*, i.e. ready-to-run installations
+of processing components used by LAP. Key design desiderata are
+replicability (versioning) and relocatability (in terms of filesystem
+locations), such that central installation on compute nodes is
+completely avoided. Instead, the LAP Tree is realized as a
+version-controlled SVN repository, where (in principle) individual
+components can be checked out by an arbitrary user and into an abritrary
+location, for immediate use through Galaxy. The general philosophy is to
+include all ‘non-standard’ binaries and libraries in the LAP Tree,
+including command interpreters (like Perl, Python, and Java) that
+transcend the ‘basic’ operating system.
+
+At present, all users always use the *trunk* of the LAP tree, which is
+checked out to /projects/lap/tree/trunk/ and updated manually (on an
+as-need basis) by LAP developers. The mid-term goal is to enable users
+to request individual versions of components directly in Galaxy, and
+then dynamically populate a user-specific instance of (relevant parts
+of) the LAP Tree. To approach this vision (sometime in mid- to
+late-2015, hopefully), we will need to be more careful about making
+explicit the provenance of tool versions and inter-tool dependencies,
+such that we can statically ‘reason’ over requested versions in a give
+workflow.
+
 # Interpreters
 
--   Python (2.7.6): validated
+-   Perl (5.20.1): wrapped (not validated)
 -   Java (7u65): validated
+-   Python (2.7.6): validated
 
 # Segmentation (Including Tokenization)
 
 -   NLTK Punkt: validated (twice)
 -   NLTK Tokenizer: wrapped (not validated)
--   Tokenizer Segmenter: wrapped (not validated):
+-   Tokenizer Segmenter: validated
 -   REPP Tokenizer (trunk): validated
 
 # Tagging
