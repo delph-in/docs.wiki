@@ -44,3 +44,42 @@ LAP team proposed the following schedule revisions:
     | 8.4 | LAP first production version            | 2015 | 1   | 2015 | 3   |
     | 8.5 | LAP documentation, workshop, evaluation | 2015 | 4   | 2017 | 1   |
     | 8.6 | LAP Tuning and complete version         | 2017 | 2   | 2018 | 1   |
+
+# Description of Work (WP8)
+
+This work package comprises the following sub-tasks: (a) user
+requirements and technology survey (including the wider CLARIN and
+META-NET contexts); (b) architecture specification; (c) middleware
+design and implementation; (d) user interface design and implementation;
+(e) integration of language analysis components; (f) support and
+training to component providers and users (including documentation); (g)
+portal maintenance and operations; and (h) liaising with other CLARIN(O)
+participants.
+
+The analysis portal presupposes authentication and authorization
+services in WP3, access to the data in the repositories at the content
+providers, and access to compatible tools (WP9).
+
+\[...\]
+
+The CLARINO Language Analysis Portal (LAP) will provide web services for
+both interactive and batch processing, e.g. as plugins for language data
+resource services (such as Glossa or Corpuscle), providing on-the-fly
+annotations for short examples, \[...\]
+
+# Key Work Package Dependency (WP8)
+
+Existing grammars and taggers will be adapted so as to produce a CLARIN
+compatible format and become more easily integrated in pipelines within
+the LAP, as well as in other conformant platforms. This work will be
+carried out by tool providers in cooperation with IFI (UiO). Rule-based
+taggers for Norwegian Bokmål and Nynorsk (comprising a tokenizer,
+morphological analyser, guesser, and rule-based disambiguator), as well
+as statistical taggers for orthographically transcribed spoken
+Norwegian, Swedish, Danish, Icelandic, and Faroese will be adapted. The
+tagger adaptation will be carried out by the Text Laboratory (UiO),
+while some work on the Oslo-Bergen Tagger will be done in cooperation
+with Uni Research. Furthermore, the constraint grammars for Sami will be
+adapted and optimized by UiT. For the three Sami languages, there are
+efficient morphological transducers and, for one of them, grammatical
+and dependency parsers available.
