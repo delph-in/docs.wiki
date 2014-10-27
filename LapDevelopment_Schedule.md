@@ -62,12 +62,15 @@ providers, and access to compatible tools (WP9).
 
 \[...\]
 
-The CLARINO Language Analysis Portal (LAP) will provide web services for
-both interactive and batch processing, e.g. as plugins for language data
-resource services (such as Glossa or Corpuscle), providing on-the-fly
-annotations for short examples, \[...\]
+LAP will assist in license clarification, interface definitions for
+conversion from and to inter- change formats, ‘wrapping’ of tools for
+HPC use, general ‘hardening’ to improve scalability and
+interoperability, and on-line documentation. Technology developed (or
+currently used) in Norway will be complemented with standard language
+analysis tools available from inter- national players, with a bias
+towards general-purpose, open-source systems. \[...\]
 
-# Key Work Package Dependency (WP8)
+# Main Work Package Dependency: WP9
 
 Existing grammars and taggers will be adapted so as to produce a CLARIN
 compatible format and become more easily integrated in pipelines within
