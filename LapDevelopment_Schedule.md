@@ -53,14 +53,14 @@ whether and how the schedule should be adjusted there.
 
 # Description of Work (WP8)
 
-This work package comprises the following sub-tasks: (a) user
+*This work package comprises the following sub-tasks: (a) user
 requirements and technology survey (including the wider CLARIN and
 META-NET contexts); (b) architecture specification; (c) middleware
 design and implementation; (d) user interface design and implementation;
 (e) integration of language analysis components; (f) support and
 training to component providers and users (including documentation); (g)
 portal maintenance and operations; and (h) liaising with other CLARIN(O)
-participants.
+participants.*
 
 The analysis portal presupposes authentication and authorization
 services in WP3, access to the data in the repositories at the content
@@ -68,17 +68,17 @@ providers, and access to compatible tools (WP9).
 
 \[...\]
 
-LAP will assist in license clarification, interface definitions for
+*LAP will assist in license clarification, interface definitions for
 conversion from and to inter- change formats, ‘wrapping’ of tools for
 HPC use, general ‘hardening’ to improve scalability and
 interoperability, and on-line documentation. Technology developed (or
 currently used) in Norway will be complemented with standard language
 analysis tools available from inter- national players, with a bias
-towards general-purpose, open-source systems. \[...\]
+towards general-purpose, open-source systems.* \[...\]
 
 # Main Work Package Dependency: WP9
 
-Existing grammars and taggers will be adapted so as to produce a CLARIN
+*Existing grammars and taggers will be adapted so as to produce a CLARIN
 compatible format and become more easily integrated in pipelines within
 the LAP, as well as in other conformant platforms. This work will be
 carried out by tool providers in cooperation with IFI (UiO). Rule-based
@@ -91,4 +91,4 @@ while some work on the Oslo–Bergen Tagger will be done in cooperation
 with Uni Research. Furthermore, the constraint grammars for Sami will be
 adapted and optimized by UiT. For the three Sami languages, there are
 efficient morphological transducers and, for one of them, grammatical
-and dependency parsers available.
+and dependency parsers available.*
