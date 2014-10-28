@@ -87,7 +87,7 @@ morphological analyser, guesser, and rule-based disambiguator), as well
 as statistical taggers for orthographically transcribed spoken
 Norwegian, Swedish, Danish, Icelandic, and Faroese will be adapted. The
 tagger adaptation will be carried out by the Text Laboratory (UiO),
-while some work on the Oslo-Bergen Tagger will be done in cooperation
+while some work on the Oslo–Bergen Tagger will be done in cooperation
 with Uni Research. Furthermore, the constraint grammars for Sami will be
 adapted and optimized by UiT. For the three Sami languages, there are
 efficient morphological transducers and, for one of them, grammatical
