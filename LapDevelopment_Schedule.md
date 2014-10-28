@@ -25,8 +25,11 @@ LAP work effectively started in October 2012.
     | 8.4 | LAP first production version                | 2014 | 3   | 2015 | 1   |
     | 8.5 | LAP documentation, workshop, evaluation     | 2015 | 2   | 2016 | 3   |
     | 8.6 | LAP Tuning and complete version             | 2016 | 4   | 2017 | 3   |
-    | 9.1 | Tool adaptation, testable versions          | 2013 | 1   | 2014 | 3   |
-    | 9.2 | Tool testing and final versions             | 2014 | 2   | 2015 | 2   |
+
+    |     |                                    |      |     |      |     |
+    |-----|------------------------------------|------|-----|------|-----|
+    | 9.1 | Tool adaptation, testable versions | 2013 | 1   | 2014 | 3   |
+    | 9.2 | Tool testing and final versions    | 2014 | 2   | 2015 | 2   |
 
 # Revised Schedule
 
@@ -44,6 +47,9 @@ LAP team proposed the following schedule revisions:
     | 8.4 | LAP first production version            | 2015 | 1   | 2015 | 3   |
     | 8.5 | LAP documentation, workshop, evaluation | 2015 | 4   | 2017 | 1   |
     | 8.6 | LAP Tuning and complete version         | 2017 | 2   | 2018 | 1   |
+
+I remains to be determined where things stand regarding WP9, and whether
+and how the schedule should be adjusted there.
 
 # Description of Work (WP8)
 
