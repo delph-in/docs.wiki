@@ -5,7 +5,7 @@ proportion of 'obligatory work duties', i.e. the expectation for the
 fellow to contribute to tasks at the group or department that transcend
 the individual research project. The most common such tasks are related
 to teaching, but in principle any academic work that benefits the
-research group or department at large be considered work duties.
+research group or department at large can be considered work duties.
 
 The standard duration for a PhD in Norway (at present) is considered
 three years. Many PhD fellows have an employment contract for four
@@ -34,7 +34,7 @@ department (apparently dating back to around 1999) and (b) the terms of
 payment for student laboratory assistants, LTG permanent staff in early
 2012 landed on the following guidelines for hourly accounting of work
 duties. These guidelines are intended to both avoid under-reporting and
-over-engagement, but may of course be subject to review invididual
+over-engagement, but may of course be subject to review and invididual
 adjustments (in a dialogue with group management).
 
 Teaching a course is assumed to take up to *six* hours per lecture hour,
