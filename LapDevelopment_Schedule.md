@@ -48,8 +48,8 @@ LAP team proposed the following schedule revisions:
     | 8.5 | LAP documentation, workshop, evaluation | 2015 | 4   | 2017 | 1   |
     | 8.6 | LAP Tuning and complete version         | 2017 | 2   | 2018 | 1   |
 
-I remains to be determined where things stand regarding WP9, and whether
-and how the schedule should be adjusted there.
+It remains to be determined where things stand regarding WP9, and
+whether and how the schedule should be adjusted there.
 
 # Description of Work (WP8)
 
