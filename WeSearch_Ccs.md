@@ -1,6 +1,6 @@
 # Comparative Computational Semantics
 
-In collaboration with the Stanford University and the University of
+In collaboration with Stanford University and the University of
 Washington, the [WeSearch](WeSearch) project at the University of Oslo
 holds a three-day, by-invitation working meeting from November 13 to 15,
 2014, in Berlin. The meeting will be hosted at [Arcotel
