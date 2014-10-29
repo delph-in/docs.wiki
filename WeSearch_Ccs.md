@@ -36,3 +36,17 @@ processed by mid-December.
 We plan on starting the meeting at 10:00 (‘after breakfast’) on
 Thursday, November 13, and wrap up around 16:00 on Saturday, November
 15.
+
+# Participants
+
+-   Emily M. Bender, University of Washington
+-   Johan Bos, University of Groningen
+-   Silvie Cinkova, Charles University of Prague
+-   Ann Copestake, University of Cambridge
+-   Dick Crouch, Nuance Communications
+-   Dan Flickinger, Stanford University
+-   Alexander Koller, Potsdam University
+-   Alex Lascarides, University of Edinburgh
+-   Stephan Oepen, University of Oslo
+-   Tim O'Gorman, University of Colorado Boulder
+-   Woodley Packard, University of Washington
