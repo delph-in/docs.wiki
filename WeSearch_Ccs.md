@@ -37,6 +37,13 @@ We plan on starting the meeting at 10:00 (‘after breakfast’) on
 Thursday, November 13, and wrap up around 16:00 on Saturday, November
 15.
 
+# Homework
+
+Participants have been asked to prepare candidate analyses of [these
+items](http://svn.emmtee.net/trunk/uio/wesearch/ccs/berlin.txt),
+according to their preferred representation framework and/or pointers
+into the literature pertinent to these phenomena.
+
 # Participants
 
 -   Emily M. Bender, University of Washington
