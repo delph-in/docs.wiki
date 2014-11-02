@@ -1,9 +1,9 @@
 # Background
 
-This page provides some semi-formal and semi-technical background on the
-so-called *Elementary Dependency Structures* (EDS, or at times also
-EDs), a reduction of full MRS formulae to a variable-free form, i.e. a
-semantic dependency graph. The original motivation for this
+This page provides some semi-formal and semi-technical background on
+what are called *Elementary Dependency Structures* (EDS, or at times
+also EDs), a reduction of full MRS formulae to a variable-free form,
+i.e. a semantic dependency graph. The original motivation for this
 representation was ease of downstream processing (for an information
 extraction application, say), but EDS since its 2002 inception has found
 a number of DELPH-IN-internal applications, typically where it is
