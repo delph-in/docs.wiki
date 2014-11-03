@@ -100,13 +100,7 @@ mediating between the two NPs inside the absolutive modifier:
 
 -   *With Browne the manager, Abrams arrived.*
 
--   Noteworthy interactions with other semantic phenomena (such as a
-    generator-input creator might need to know about); interphenomenal
-    well-formedness constraints
-
 # Reflections
-
--   Notes on composition or other further thoughts
 
 # Open Questions
 
