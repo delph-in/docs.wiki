@@ -104,11 +104,7 @@ with identical (or very similar) synopses.
 
 -   Generalized Quantifiers:
 
--   Identity Copulae: ‘\_be\_v\_id’, ‘\_be\_v\_nv’ (for nominal or
-    clausal right-hand side arguments), ‘\_be\_v\_do’, ‘cop\_id’,
-    ‘\_colon\_v\_id’ (NB: consider other things under the class of
-    predicate nominals which we analyze with ‘\_be\_v\_id’ though others
-    may not.)
+-   [Identity Copulae](ErgSemantics_IdentityCopulae)
 
 -   Modal Operators: ‘neg’, ‘\_can\_v\_modal’, ‘\_probable\_a\_1’, etc.
 
