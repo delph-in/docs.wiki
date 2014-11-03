@@ -15,7 +15,7 @@ can be optionally parameterized by one or more constant arguments.
 
 Finally, *handle constraints* are an element of the MRS mechanics of
 scope underspecification, expressing a binary relation between two
-labels. The ERG limits itself to only one type of handle constraints,
+labels. The ERG limits itself to only one type of handle constraint,
 called ‘qeq’ (or =q), representing label equality modulo quantifier
 insertion.
 
