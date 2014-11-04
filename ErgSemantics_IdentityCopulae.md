@@ -31,8 +31,8 @@ second argument. We sometimes find punctuation (namely \`:') as the form
 of the copula, in both nominal and clausal complement cases as
 illustrated in the test suite examples.
 
-Finally, we have grouped the *do ... be* construction (Flickinger and
-Wasow, 2013) under this category:
+Finally, we have grouped the *do ... be* construction (Flickinger &
+Wasow, 2014) under this category:
 
 -   *All Browne could do was arrive.*
 
@@ -102,6 +102,46 @@ mediating between the two NPs inside the absolutive modifier:
 
 # Reflections
 
+Huddleston & Pullum (2002, p.266) distinguish ascriptive and specifying
+uses of the copula, where the specifying use (illustrated by the most
+salient reading of the first example below) ‘defines a variable and
+specifies its value.’ The ascriptive use in their terminology, on the
+other hand, relates a property (the complement) to a theme (the
+subject). They thus group together ascriptive uses of the copula with NP
+complements and the copula that takes adjectival or PP complements, as
+in the second example below.
+
+-   *The chief culprit was Kim.*
+
+-   *His daughter is very bright / a highly intelligent woman.*
+
+Huddleston & Pullum (2002, p.267) also note that while NP-complement
+uses of the copula are in general ambiguous between the ascriptive and
+specifying readings, it-clefts are unambiguously specifying:
+
+-   *His first proposal was a joke.*
+
+-   *It was a joke that he proposed first.*
+
+-   *What he proposed first was a joke.*
+
+Similarly, they note on p.270 that interrogative *who* can only be used
+to question specifying uses: *Who are they?* and on p.271 that personal
+pronouns as predicative complements of *be* are necessarily specifying
+and certain NPs with singular (count) noun heads but no determiner are
+necessarily ascriptive (*She is secretary of the bushwalking club.*).
+The fact that syntax disambiguates in these cases suggests that we might
+want to create finer-grained representations of the possible
+interpretation of the copula with an NP complement. On the other hand,
+assimilating ascriptive NP-complement copula uses to the AP/PP
+complement cases (where we treat the copula as semantically empty) seems
+unnecessary.
+
+In a later chapter, Huddleston & Pullum (2002, p.402, fn 35) note that
+the use of *be* in examples like *Max was Macbeth* is a special use
+‘that cannot be subsumed under either the specifying or the ascriptive
+use.’
+
 # Open Questions
 
 -   No examples in esd.txt yet --- I put together a list based on the
@@ -130,7 +170,13 @@ mediating between the two NPs inside the absolutive modifier:
 
 # References
 
--   FIXME: Flickinger & Wasow 2013
+Huddleston, R., & Pullum, G. K. (eds) (2002). *The Cambridge Grammar of
+the English Language.* Cambridge: Cambridge University Press.
+
+Flickinger, Dan and Wasow, Thomas. (2014). A Corpus-driven Analysis of
+the Do-Be Construction. In Hofmeister, P. and Norcliffe, E. (eds). *The
+Core and the Periphery Data-Driven Perspectives on Syntax inspired by
+Ivan A. Sag.* Stanford: CSLI Publications.
 
 # More Information
 
