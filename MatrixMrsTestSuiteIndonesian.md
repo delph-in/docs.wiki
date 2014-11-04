@@ -25,6 +25,7 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 171     | Kucing itu mengejar satu ekor.                          | The cat chased one.                      |             |     |
 | 172     | Kucingnya mengejar satu ekor.                           | The cat chased one.                      |             |     |
 | 181     | Punyaku menggonggong.                                   | Mine barked.                             |             |     |
+| 182     | Milikku menggonggong.                                   | Mine barked.                             |             |     |
 | 191     | Itu terbuka.                                            | That opened.                             |             |     |
 | 201     | Kucing-kucing menggonggong.                             | Cats bark.                               |             |     |
 | 211     | Rokok sudah sampai.                                     | Tobacco arrived.                         |             |     |
@@ -87,56 +88,73 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 512     | Kucingnya ada di taman.                                 | The cat is in the garden.                |             |     |
 | 521     | Anjing yang sedang menggonggong mengejar Budi.          | The barking dog chased Budi.             |             |     |
 | 531     | Anjing-anjing yang dikejar menggonggong.                | Chased dogs bark.                        |             |     |
-| 541     | Perbuatan mengejar kucing adalah kuno.                  | Chasing the cat is old.                  |             |     |
-| 551     | Bahwa kucing mengejar Budi adalah kuno.                 | That the cat chases Budi is old.         |             |     |
-| 561     | Anjing-anjing mengejar apa pun yang menggonggong        | Dogs chase whatever barks.               |             |     |
-| 571     | Anjing menggonggong setiap hari                         | The dog barked every day.                |             |     |
-| 572     | Anjingnya menggonggong setiap hari                      | The dog barked every day.                |             |     |
-| 581     | Kapan anjingnya menggonggong?                           | When did the dog bark?                   |             |     |
+| 541     | Tindakan mengejar kucing itu adalah kuno.               | Chasing the cat is old.                  |             |     |
+| 551     | Bahwa kucing itu mengejar Budi adalah kuno.             | That the cat chases Budi is old.         |             |     |
+| 561     | Anjing-anjing mengejar apa pun yang menggonggong.       | Dogs chase whatever barks.               |             |     |
+| 571     | Anjing itu menggonggong setiap hari.                    | The dog barked every day.                |             |     |
+| 572     | Anjingnya menggonggong setiap hari.                     | The dog barked every day.                |             |     |
+| 581     | Kapan anjing itu menggonggong?                          | When did the dog bark?                   |             |     |
+| 582     | Kapan anjingnya menggonggong?                           | When did the dog bark?                   |             |     |
 | 591     | Tiga dari anjing-anjing itu menggonggong.               | Three of the dogs bark.                  |             |     |
+| 592     | Tiga ekor dari anjing-anjing itu menggonggong.          | Three of the dogs bark.                  |             |     |
 | 601     | Tiga ekor menggonggong.                                 | Three bark.                              |             |     |
 | 611     | Anjing Budi menggonggong.                               | Budi’s dog barks.                        |             |     |
 | 621     | Punya Budi menggonggong.                                | Budi's barks.                            |             |     |
+| 622     | Milik Budi menggonggong.                                | Budi's barks.                            |             |     |
 | 631     | Dua puluh tiga anjing menggonggong.                     | Twenty three dogs bark.                  |             |     |
+| 632     | Dua puluh tiga ekor anjing menggonggong.                | Twenty three dogs bark.                  |             |     |
 | 641     | Dua ratus dua puluh anjing menggonggong.                | Two hundred twenty dogs bark.            |             |     |
+| 642     | Dua ratus dua puluh ekor anjing menggonggong.           | Two hundred twenty dogs bark.            |             |     |
 | 651     | Adi datang dengan mobil.                                | Adi arrived by car.                      |             |     |
 | 652     | Adi datang naik mobil.                                  | Adi arrived by car.                      |             |     |
 | 661     | Adi tetap menggonggong.                                 | Adi kept barking.                        |             |     |
-| 671     | Budi meremas kucing masuk.                              | Budi squeezed the cat in.                |             |     |
-| 681     | Budi meremas masuk kucing.                              | Budi squeezed in the cat.                |             |     |
+| 671     | Budi meremas kucing itu masuk.                          | Budi squeezed the cat in.                |             |     |
+| 672     | Budi meremas kucingnya masuk.                           | Budi squeezed the cat in.                |             |     |
+| 681     | Budi meremas masuk kucing itu.                          | Budi squeezed in the cat.                |             |     |
+| 682     | Budi meremas masuk kucingnya.                           | Budi squeezed in the cat.                |             |     |
 | 691     | Gambar Adi sampai.                                      | The picture of Adi arrived.              |             |     |
 | 692     | Gambar Adi sudah sampai.                                | The picture of Adi arrived.              |             |     |
-| 701     | Adi mengelap bersih meja.                               | Adi wiped the table clean.               |             |     |
-| 711     | Adi menaruh Budi di taman.                              | Adi put Budi in the garden.              |             |     |
-| 721     | Anjing akan menggonggong jika Budi datang.              | The dog will bark if Budi arrives.       |             |     |
+| 701     | Adi mengelap bersih meja itu.                           | Adi wiped the table clean.               |             |     |
+| 702     | Adi mengelap bersih mejanya.                            | Adi wiped the table clean.               |             |     |
+| 711     | Adi menaruh Budi di taman itu.                          | Adi put Budi in the garden.              |             |     |
+| 721     | Anjing itu akan menggonggong jika Budi datang.          | The dog will bark if Budi arrives.       |             |     |
+| 722     | Anjingnya akan menggonggong jika Budi datang.           | The dog will bark if Budi arrives.       |             |     |
 | 731     | Adi dan Budi datang.                                    | Adi and Budi arrived.                    |             |     |
-| 741     | Adi, Budi, dan anjing datang.                           | Adi, Budi and the dog arrived.           |             |     |
-| 751     | Anjing datang dan menggonggong.                         | The dog arrived and barked.              |             |     |
-| 761     | Anjing datang dan Budi menggonggong.                    | The dog arrived and Budi barked.         |             |     |
-| 771     | Anjingnya menggonggong, kan?                            | The dog barked, didn't it?               |             |     |
-| 781     | Jelas bahwa anjingnya menggonggong.                     | It is obvious that the dog barked.       |             |     |
+| 741     | Adi, Budi, dan anjing itu datang.                       | Adi, Budi and the dog arrived.           |             |     |
+| 742     | Adi, Budi, dan anjingnya datang.                        | Adi, Budi and the dog arrived.           |             |     |
+| 751     | Anjing itu datang dan menggonggong.                     | The dog arrived and barked.              |             |     |
+| 752     | Anjingnya datang dan menggonggong.                      | The dog arrived and barked.              |             |     |
+| 761     | Anjing itu datang dan Budi menggonggong.                | The dog arrived and Budi barked.         |             |     |
+| 762     | Anjingnya datang dan Budi menggonggong.                 | The dog arrived and Budi barked.         |             |     |
+| 771     | Anjing itu menggonggong, kan?                           | The dog barked, didn't it?               |             |     |
+| 772     | Anjingnya menggonggong, kan?                            | The dog barked, didn't it?               |             |     |
+| 781     | Jelas bahwa anjing itu menggonggong.                    | It is obvious that the dog barked.       |             |     |
+| 782     | Jelas bahwa anjingnya menggonggong.                     | It is obvious that the dog barked.       |             |     |
 | 791     | Adi berjanji kepada Budi untuk menggonggong.            | Adi promised Budi to bark.               |             |     |
 | 801     | Adi kelihatannya menggonggong.                          | Adi seems to bark.                       |             |     |
 | 811     | Adi percaya Budi sedang menggonggong.                   | Adi believes Budi to be barking.         |             |     |
 | 821     | Adi terganggu karena Budi menggonggong.                 | It bothered Adi that Budi barked.        |             |     |
 | 831     | Adi membutuhkan waktu sepuluh menit untuk datang.       | It took Adi ten minutes to arrive.       |             |     |
 | 841     | Adi membiarkan Budi menggonggong.                       | Adi left it to Budi to bark.             |             |     |
-| 851     | Adi merasa Budi kelihatan tua.                          | Adi strikes Budi as old.                 |             |     |
+| 851     | Budi terkejut melihat Adi kelihatan tua.                | Adi strikes Budi as old.                 |             |     |
 | 861     | Budi menganggap Adi tua.                                | Budi considers Adi old.                  |             |     |
 | 871     | Adi menyukai ide bahwa Budi bisa menggonggong.          | Adi liked the idea that Budi could bark. |             |     |
 | 881     | Adi menggonggong dari jam sepuluh sampai jam tiga.      | Adi barked from 10 to 3.                 |             |     |
 | 891     | Adi sangat tua.                                         | Adi was very old.                        |             |     |
 | 901     | Hampir setiap anjing menggonggong.                      | Nearly every dog barked.                 |             |     |
-| 911     | Adi menggonggong sangat pelan.                          | Adi barked very softly.                  |             |     |
-| 921     | Perbuatan Budi mengejar kucing-kucing mengganggu Adi.   | Budi's chasing of cats botherd Adi.      |             |     |
+| 911     | Adi menggonggong dengan sangat pelan.                   | Adi barked very softly.                  |             |     |
+| 912     | Adi menggonggong sangat pelan.                          | Adi barked very softly.                  |             |     |
+| 921     | Tindakan Budi mengejar kucing-kucing mengganggu Adi.    | Budi's chasing of cats botherd Adi.      |             |     |
 | 931     | Budi terganggu karena Adi mengejar kucing-kucing.       | It bothered Budi that Adi chased cats.   |             |     |
 | 941     | Tanggal tiga Juni datang.                               | June 3rd arrived.                        |             |     |
 | 951     | Adi datang pada jam tiga lewat dua puluh.               | Adi arrived at three twenty.             |             |     |
 | 961     | Budi datang pada hari Selasa pagi.                      | Budi arrived on Tuesday morning.         |             |     |
-| 971     | Kucing-kucing menemukan cara menggonggong.              | The cats found a way to bark.            |             |     |
+| 971     | Kucing-kucing itu menemukan cara menggonggong.          | The cats found a way to bark.            |             |     |
+| 972     | Kucing-kucingnya menemukan cara menggonggong.           | The cats found a way to bark.            |             |     |
 | 981     | Anjing yang lebih bahagia mengejar Budi.                | The happier dog chased Budi.             |             |     |
 | 991     | Ada kucing-kucing di taman.                             | There were cats in the garden.           |             |     |
 | 1001    | Anjing itu mengejar Budi.                               | That dog chased Budi.                    |             |     |
+| 1002    | Anjingnya mengejar Budi.                                | That dog chased Budi.                    |             |     |
 | 1011    | Seseorang mengejar Adi.                                 | Somebody chased Adi.                     |             |     |
 | 1021    | Seberapa bahagia Adi?                                   | How happy was Adi?                       |             |     |
 | 1031    | Nomor lima mengganggu Budi.                             | The number five bothers Budi.            |             |     |
@@ -144,4 +162,5 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 1042    | Adi dahulu bisa.                                        | Adi could.                               |             |     |
 | 1051    | Budi mencoba.                                           | Budi tried.                              |             |     |
 | 1061    | Jangan menggonggong!                                    | Don’t bark!                              |             |     |
-| 1071    | Anjing datang menggonggong.                             | The dog arrived barking.                 |             |     |
+| 1071    | Anjing itu datang menggonggong.                         | The dog arrived barking.                 |             |     |
+| 1072    | Anjingnya datang menggonggong.                          | The dog arrived barking.                 |             |     |
