@@ -25,11 +25,39 @@ viz.
     14).
 
 Participants are asked to make their own travel arrangements and email
-their arrival and departure times to [StephanOepen](StephanOepen).
-Please keep receipts and (if applicable) boarding passes, which you will
-have to submit for reimbursement to the University of Oslo after
-completion of your travels. With a bit of luck, reimbursements should be
-processed by mid-December.
+their arrival and departure times to [StephanOepen](StephanOepen), who
+will make hotel reservations. Please keep receipts and (if applicable)
+boarding passes, which you will have to submit for reimbursement to the
+University of Oslo after completion of your travels. With a bit of luck,
+reimbursements should be processed by mid-December.
+
+# Materials
+
+Participants have been asked to prepare candidate analyses (or general,
+high-level reflections) for a selection of some sixty [minimal
+exemplars](http://svn.emmtee.net/trunk/uio/wesearch/ccs/berlin.txt),
+instantiating ten broad semantic phenomena. The following
+representations are currently available for comparison:
+
+-   [Abstract Meaning
+    Representation](http://logon.emmtee.net/trunk/uio/wesearch/ccs/amr)
+    (AMR)
+
+-   [Boxer Discourse Representation
+    Structures](http://logon.emmtee.net/trunk/uio/wesearch/ccs/drs)
+    (DRS)
+
+-   [English Resource
+    Semantics](http://logon.emmtee.net/trunk/uio/wesearch/ccs/erg) (ERS)
+
+-   [Prague Functional Generative
+    Descriptions](http://logon.emmtee.net/trunk/uio/wesearch/ccs/fgd)
+    (FGD)
+
+Alex Lascarides has contributed a set of [high-level
+reflections](http://logon.emmtee.net/trunk/uio/wesearch/ccs/lascarides.pdf),
+relating compositional sentence semantics and desiderata originating in
+discourse-level analysis.
 
 # Schedule
 
@@ -37,23 +65,16 @@ We plan on starting the meeting at 10:00 (‘after breakfast’) on
 Thursday, November 13, and wrap up around 16:00 on Saturday, November
 15.
 
-# Homework
-
-Participants have been asked to prepare candidate analyses of [these
-items](http://svn.emmtee.net/trunk/uio/wesearch/ccs/berlin.txt),
-according to their preferred representation framework and/or pointers
-into the literature pertinent to these phenomena.
-
 # Participants
 
--   Emily M. Bender, University of Washington
--   Johan Bos, University of Groningen
--   Silvie Cinkova, Charles University of Prague
--   Ann Copestake, University of Cambridge
--   Dick Crouch, Nuance Communications
--   Dan Flickinger, Stanford University
+-   Emily M. Bender, University of Washington (Wednesday to Monday)
+-   Johan Bos, University of Groningen (Wednesday to Saturday)
+-   Silvie Cinkova, Charles University of Prague (Wednesday to Sunday)
+-   Ann Copestake, University of Cambridge (Wednesday to Saturday)
+-   Dick Crouch, Nuance Communications (Wednesday to Sunday)
+-   Dan Flickinger, Stanford University (Wednesday to Monday)
 -   Alexander Koller, Potsdam University
--   Alex Lascarides, University of Edinburgh
--   Stephan Oepen, University of Oslo
--   Tim O'Gorman, University of Colorado Boulder
--   Woodley Packard, University of Washington
+-   Alex Lascarides, University of Edinburgh (Wednesday to Sunday)
+-   Stephan Oepen, University of Oslo (Wednesday to Sunday)
+-   Tim O'Gorman, University of Colorado Boulder (Wednesday to Saturday)
+-   Woodley Packard, University of Washington (Wednesday to Sunday)
