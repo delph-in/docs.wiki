@@ -35,7 +35,7 @@ representations are currently available for comparison:
     notes](http://ufal.mff.cuni.cz/functional-generative-description)
 
 Alex Lascarides has contributed a set of [high-level
-reflections](http://logon.emmtee.net/trunk/uio/wesearch/ccs/lascarides.pdf),
+reflections](http://svn.emmtee.net/trunk/uio/wesearch/ccs/lascarides.pdf),
 relating compositional sentence semantics and desiderata originating in
 discourse-level analysis. There is still room for additional target
 representations, reflections, or pointers to relevant literature.
