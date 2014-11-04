@@ -67,6 +67,28 @@ We plan on starting the meeting at 10:00 (‘after breakfast’) on
 Thursday, November 13, and wrap up around 16:00 on Saturday, November
 15.
 
+|                           |                                 |
+|:-------------------------:|:-------------------------------:|
+| **Thursday, November 13** |                                 |
+|        10:00–12:30        | Control Relations (Calibration) |
+|        12:30–13:30        |              Lunch              |
+|        13:30–14:30        |        High-Level Goals         |
+|        14:30–15:30        |       Clausal Complements       |
+|        16:00–18:00        |       Clausal Complements       |
+|  **Friday, November 14**  |                                 |
+|        09:00–10:30        |        Third Phenomenon         |
+|        11:00–12:30        |        Third Phenomenon         |
+|        12:30–13:30        |              Lunch              |
+|        13:30–15:30        |        Fourth Phenomenon        |
+|        16:00–17:30        |        Fourth Phenomenon        |
+|           19:30           |          Joint Dinner           |
+| **Saturday, November 15** |                                 |
+|        09:00–10:30        |        Fifth Phenomenon         |
+|        11:00–12:30        |        Fifth Phenomenon         |
+|        12:30–13:30        |              Lunch              |
+|        13:30–15:30        |        Sixth Phenomenon         |
+|        15:30–16:00        |       Collective Wrap-Up        |
+
 # Participants
 
 -   Emily M. Bender, University of Washington (Wednesday to Monday)
