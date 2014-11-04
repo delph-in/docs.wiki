@@ -9,28 +9,6 @@ away from [Bahnhof
 Friedrichstraße](http://www.s-bahn-berlin.de/fahrplanundnetz/bahnhof/Friedrichstrasse/59),
 which is easily accessible from both airports.
 
-# Financial Support
-
-The project has available funds by the Norwegian Research council to
-cover (the bulk of) expenses related to participation in the meeting,
-viz.
-
--   travel costs, up to EUR 300 or EUR 800 for European or
-    US participants, respectively;
--   up to four overnight stays at the conference hotel (not including
-    breakfast);
--   lunches during the three days of the working meeting (Thursday to
-    Saturday);
--   a joint dinner for all participants, on Friday evening (November
-    14).
-
-Participants are asked to make their own travel arrangements and email
-their arrival and departure times to [StephanOepen](StephanOepen), who
-will make hotel reservations. Please keep receipts and (if applicable)
-boarding passes, which you will have to submit for reimbursement to the
-University of Oslo after completion of your travels. With a bit of luck,
-reimbursements should be processed by mid-December.
-
 # Materials
 
 Participants have been asked to prepare candidate analyses (or general,
@@ -63,9 +41,26 @@ discourse-level analysis.
 
 # Schedule
 
-We plan on starting the meeting at 10:00 (‘after breakfast’) on
-Thursday, November 13, and wrap up around 16:00 on Saturday, November
-15.
+The meeting starts at 10:00 (‘after breakfast’) on Thursday, November
+13, and we will wrap up around 16:00 on Saturday, November 15. The plan
+is to use the first session to ‘jump right in’, i.e. familiarize
+ourselves with the various representations and discuss design choices
+for a specific phenomenon, control relations (which we believe to be
+relatively well-understood and comparatively uncontroversial).
+Reflecting on this first joint calibration session, we plan on a brief
+high-level discussion, to exchange views about, for example, our
+specific goals in different approaches to meaning representation (and
+composition), known or anticipated commonalities and differences,
+notions of standing (or sentence) vs. occassion (or speaker) meaning,
+the role of grammar, or which sub-tasks to differentiate in semantic
+analysis (like, for example, predicate–argument analysis, sense
+disambiguation, named entity classification, resolving scope
+ambiguities, and coreference resolution). To prepare for an afternoon
+coffee break, we will not let theoretical arguments get out of hand and
+start discussing a second phenomenon in that same session. From there
+on, the meeting agenda is largely up to collective decision making, but
+we shall try to get through in-depth discussion of at least six of the
+phenomena on our shopping list.
 
 |                           |                                 |
 |:-------------------------:|:-------------------------------:|
@@ -74,16 +69,20 @@ Thursday, November 13, and wrap up around 16:00 on Saturday, November
 |        12:30–13:30        |              Lunch              |
 |        13:30–14:30        |        High-Level Goals         |
 |        14:30–15:30        |       Clausal Complements       |
+|        15:30–16:00        |             Coffee              |
 |        16:00–18:00        |       Clausal Complements       |
 |  **Friday, November 14**  |                                 |
 |        09:00–10:30        |        Third Phenomenon         |
+|        10:30–11:00        |             Coffee              |
 |        11:00–12:30        |        Third Phenomenon         |
 |        12:30–13:30        |              Lunch              |
 |        13:30–15:30        |        Fourth Phenomenon        |
+|        15:30–16:00        |             Coffee              |
 |        16:00–17:30        |        Fourth Phenomenon        |
 |           19:30           |          Joint Dinner           |
 | **Saturday, November 15** |                                 |
 |        09:00–10:30        |        Fifth Phenomenon         |
+|        10:30–11:00        |             Coffee              |
 |        11:00–12:30        |        Fifth Phenomenon         |
 |        12:30–13:30        |              Lunch              |
 |        13:30–15:30        |        Sixth Phenomenon         |
@@ -102,3 +101,25 @@ Thursday, November 13, and wrap up around 16:00 on Saturday, November
 -   Stephan Oepen, University of Oslo (Wednesday to Sunday)
 -   Tim O'Gorman, University of Colorado Boulder (Wednesday to Saturday)
 -   Woodley Packard, University of Washington (Wednesday to Sunday)
+
+# Financial Support
+
+The project has available funds by the Norwegian Research council to
+cover (the bulk of) expenses related to participation in the meeting,
+viz.
+
+-   travel costs, up to EUR 300 or EUR 800 for European or US
+    participants, respectively;
+-   up to four overnight stays at the conference hotel (not including
+    breakfast);
+-   lunches during the three days of the working meeting (Thursday to
+    Saturday);
+-   a joint dinner for all participants, on Friday evening (November
+    14).
+
+Participants are asked to make their own travel arrangements and email
+their arrival and departure times to [StephanOepen](StephanOepen), who
+will make hotel reservations. Please keep receipts and (if applicable)
+boarding passes, which you will have to submit for reimbursement to the
+University of Oslo after completion of your travels. With a bit of luck,
+reimbursements should be processed by mid-December.
