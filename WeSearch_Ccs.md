@@ -101,7 +101,7 @@ phenomena on our shopping list.
 -   Alex Lascarides, University of Edinburgh (Wednesday to Sunday)
 -   Stephan Oepen, University of Oslo (Wednesday to Sunday)
 -   Tim O'Gorman, University of Colorado Boulder (Wednesday to Saturday)
--   Woodley Packard, University of Washington (Wednesday to Sunday)
+-   Woodley Packard, University of Washington (Wednesday to Monday)
 
 # Financial Support
 
