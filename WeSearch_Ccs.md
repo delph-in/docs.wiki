@@ -40,19 +40,21 @@ instantiating ten broad semantic phenomena. The following
 representations are currently available for comparison:
 
 -   [Abstract Meaning
-    Representation](http://logon.emmtee.net/trunk/uio/wesearch/ccs/amr)
-    (AMR)
+    Representation](http://svn.emmtee.net/trunk/uio/wesearch/ccs/amr)
+    (AMR), with [background
+    notes](http://svn.emmtee.net/trunk/uio/wesearch/ccs/amr/notes.pdf);
 
 -   [Boxer Discourse Representation
-    Structures](http://logon.emmtee.net/trunk/uio/wesearch/ccs/drs)
-    (DRS)
+    Structures](http://svn.emmtee.net/trunk/uio/wesearch/ccs/drs) (DRS)
 
 -   [English Resource
-    Semantics](http://logon.emmtee.net/trunk/uio/wesearch/ccs/erg) (ERS)
+    Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg) (ERS),
+    with [background notes](http://moin.delph-in.net/ErgSemantics);
 
 -   [Prague Functional Generative
-    Descriptions](http://logon.emmtee.net/trunk/uio/wesearch/ccs/fgd)
-    (FGD)
+    Descriptions](http://svn.emmtee.net/trunk/uio/wesearch/ccs/fgd)
+    (FGD), with [background
+    notes](http://ufal.mff.cuni.cz/functional-generative-description)
 
 Alex Lascarides has contributed a set of [high-level
 reflections](http://logon.emmtee.net/trunk/uio/wesearch/ccs/lascarides.pdf),
