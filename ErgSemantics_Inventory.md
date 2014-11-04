@@ -1,5 +1,17 @@
-A collection of items that we believe should be described in documenting
-the ERG's semantic analyses (see [ErgSemantics](ErgSemantics)).
+# Background
+
+This page serves as the ‘table of contents’ (and to-do list), i.e.
+provides a collection of items that we believe should be described in
+documenting the semantic analyses of the ERG (see
+[ErgSemantics](ErgSemantics)). The initial list of candidate semantic
+phenomena originates from a two-step process. First, grammar entities
+(rules or lexical entries) were automatically inspected for indicators
+of ‘interesting’ semantic properties (via the discovery procedure
+described on the [ErgSemantics/Discovery
+page](/ErgSemantics/Discovery%20page)) and grouped by their semantic
+synopses, i.e. the EP or set of EPs they contribute. Second, this list
+was paired with examples from the Redwoods Treebank instantiating the
+grammar entities in question.
 
 # Basic Components of Semantic Analyses
 
@@ -10,16 +22,7 @@ general terminology and introduce the relevant building blocks of ERG
 semantics, i.e. our version of things one might find in any logical
 representation language.
 
-# Semantic Phenomena Inventory Derived from Non-Lexical Grammar Entities
-
-The following list of candidate semantic phenomena originates from a
-two-step process. First, grammar entities (rules or lexical entries)
-were automatically inspected for indicators of ‘interesting’ semantic
-properties (via the discovery procedure described on the
-[ErgSemantics](ErgSemantics) page) and grouped by their semantic
-synopses, i.e. the EP or set of EPs they contribute. Second, this list
-was paired with examples from the Redwoods Treebank instantiating the
-grammar entities in question.
+# Semantic Phenomena Derived from Constructions
 
 Reasoning over the grouping of grammar entities and corresponding
 linguistic examples, we distilled the following list of semantic
@@ -186,6 +189,6 @@ vacuous lexical items in the ERG. Examples include:
 
 # More Information
 
--   [ErgSemantics](ErgSemantics) main page
+-   [ErgSemantics](ErgSemantics) Main Page
 
--   [How to cite this work](ErgSemantics_HowToCite)
+-   [How to Cite this Work](ErgSemantics_HowToCite)
