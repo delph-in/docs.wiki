@@ -19,13 +19,17 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 111     | Setiap kucing menggonggong.                             | Every cat barked.                        |             |     |
 | 121     | Setiap kucing mengejar satu anjing.                     | Every cat chased some dog.               |             |     |
 | 131     | Kucingku menggonggong.                                  | My cat barked.                           |             |     |
+| 132     | Kucing saya menggonggong.                               | My cat barked.                           |             |     |
 | 141     | Itu menggonggong.                                       | It barked.                               |             |     |
+| 142     | Dia menggonggong.                                       | It barked.                               |             |     |
 | 151     | Kucing itu mengejarnya.                                 | The cat chased it.                       |             |     |
 | 161     | Kucing itu mengejar dirinya sendiri.                    | The cat chased itself.                   |             |     |
 | 171     | Kucing itu mengejar satu ekor.                          | The cat chased one.                      |             |     |
 | 172     | Kucingnya mengejar satu ekor.                           | The cat chased one.                      |             |     |
 | 181     | Punyaku menggonggong.                                   | Mine barked.                             |             |     |
 | 182     | Milikku menggonggong.                                   | Mine barked.                             |             |     |
+| 183     | Punya saya menggonggong.                                | Mine barked.                             |             |     |
+| 184     | Milik saya menggonggong.                                | Mine barked.                             |             |     |
 | 191     | Itu terbuka.                                            | That opened.                             |             |     |
 | 201     | Kucing-kucing menggonggong.                             | Cats bark.                               |             |     |
 | 211     | Rokok sudah sampai.                                     | Tobacco arrived.                         |             |     |
@@ -34,7 +38,8 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 231     | Beberapa kucing menggonggong.                           | Some of the cats bark.                   |             |     |
 | 232     | Beberapa ekor kucing menggonggong.                      | Some of the cats bark.                   |             |     |
 | 241     | Tidak ada kucing yang menggonggong.                     | No cat barked.                           |             |     |
-| 242     | Tidak ada seekor pun kucing yang menggonggong.          | No cat barked.                           |             |     |
+| 242     | Tidak ada seekor kucing pun yang menggonggong.          | No cat barked.                           |             |     |
+| 243     | Tidak ada seekor pun kucing yang menggonggong.          | No cat barked.                           |             |     |
 | 251     | Apakah anjingnya menggonggong?                          | Did the dog bark?                        |             |     |
 | 252     | Apakah anjing itu menggonggong?                         | Did the dog bark?                        |             |     |
 | 261     | Anjing mana yang menggonggong?                          | Which dog barked?                        |             |     |
@@ -89,8 +94,10 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 521     | Anjing yang sedang menggonggong mengejar Budi.          | The barking dog chased Budi.             |             |     |
 | 531     | Anjing-anjing yang dikejar menggonggong.                | Chased dogs bark.                        |             |     |
 | 541     | Tindakan mengejar kucing itu adalah kuno.               | Chasing the cat is old.                  |             |     |
+| 542     | Tindakan mengejar kucing itu kuno.                      | Chasing the cat is old.                  |             |     |
 | 551     | Bahwa kucing itu mengejar Budi adalah kuno.             | That the cat chases Budi is old.         |             |     |
 | 561     | Anjing-anjing mengejar apa pun yang menggonggong.       | Dogs chase whatever barks.               |             |     |
+| 562     | Anjing-anjing mengejar apa saja yang menggonggong.      | Dogs chase whatever barks.               |             |     |
 | 571     | Anjing itu menggonggong setiap hari.                    | The dog barked every day.                |             |     |
 | 572     | Anjingnya menggonggong setiap hari.                     | The dog barked every day.                |             |     |
 | 581     | Kapan anjing itu menggonggong?                          | When did the dog bark?                   |             |     |
@@ -136,7 +143,7 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 821     | Adi terganggu karena Budi menggonggong.                 | It bothered Adi that Budi barked.        |             |     |
 | 831     | Adi membutuhkan waktu sepuluh menit untuk datang.       | It took Adi ten minutes to arrive.       |             |     |
 | 841     | Adi membiarkan Budi menggonggong.                       | Adi left it to Budi to bark.             |             |     |
-| 851     | Budi terkejut melihat Adi kelihatan tua.                | Adi strikes Budi as old.                 |             |     |
+| 851     | Budi terkejut melihat Adi tua.                          | Adi strikes Budi as old.                 |             |     |
 | 861     | Budi menganggap Adi tua.                                | Budi considers Adi old.                  |             |     |
 | 871     | Adi menyukai ide bahwa Budi bisa menggonggong.          | Adi liked the idea that Budi could bark. |             |     |
 | 881     | Adi menggonggong dari jam sepuluh sampai jam tiga.      | Adi barked from 10 to 3.                 |             |     |
