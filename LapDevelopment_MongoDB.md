@@ -38,3 +38,20 @@ database and user:
 
       use lapstore
       db.addUser({ user: "lapstore", pwd: "????????", roles: [ "readWrite" ] })
+
+# Interactive Database Inspection and Manipulation
+
+To connect to the LAP Store using the MongoDB Shell:
+
+      mongo --verbose -u lapstore -p '????????' lapstore
+
+To inspect the contents of a specific collection (use show collections
+or db.getCollectionNames() for the selection):
+
+      db[db.getCollectionNames()[0]].find().pretty()
+
+To drop all collections, i.e. free up storage space; this will render
+all Galaxy files in all user histories (i.e. receipts, referring to
+collections) useless, thus must only be used on development instances:
+
+      db.getCollectionNames().forEach(function(foo) { if (foo.indexOf("system.") == -1) db[foo].drop(); })
