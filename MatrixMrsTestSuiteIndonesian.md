@@ -137,10 +137,13 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 772     | Anjingnya menggonggong, kan?                            | The dog barked, didn't it?               |             |     |
 | 781     | Jelas bahwa anjing itu menggonggong.                    | It is obvious that the dog barked.       |             |     |
 | 782     | Jelas bahwa anjingnya menggonggong.                     | It is obvious that the dog barked.       |             |     |
+| 783     | Adalah jelas bahwa anjing itu menggonggong.             | It is obvious that the dog barked.       |             |     |
+| 784     | Adalah jelas bahwa anjingnya menggonggong.              | It is obvious that the dog barked.       |             |     |
 | 791     | Adi berjanji kepada Budi untuk menggonggong.            | Adi promised Budi to bark.               |             |     |
 | 801     | Adi kelihatannya menggonggong.                          | Adi seems to bark.                       |             |     |
 | 811     | Adi percaya Budi sedang menggonggong.                   | Adi believes Budi to be barking.         |             |     |
 | 821     | Adi terganggu karena Budi menggonggong.                 | It bothered Adi that Budi barked.        |             |     |
+| 822     | Bahwa Budi menggonggong mengganggu Adi.                 | It bothered Adi that Budi barked.        |             |     |
 | 831     | Adi membutuhkan waktu sepuluh menit untuk datang.       | It took Adi ten minutes to arrive.       |             |     |
 | 841     | Adi membiarkan Budi menggonggong.                       | Adi left it to Budi to bark.             |             |     |
 | 851     | Budi terkejut melihat Adi tua.                          | Adi strikes Budi as old.                 |             |     |
@@ -153,6 +156,7 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 912     | Adi menggonggong sangat pelan.                          | Adi barked very softly.                  |             |     |
 | 921     | Tindakan Budi mengejar kucing-kucing mengganggu Adi.    | Budi's chasing of cats botherd Adi.      |             |     |
 | 931     | Budi terganggu karena Adi mengejar kucing-kucing.       | It bothered Budi that Adi chased cats.   |             |     |
+| 932     | Bahwa Adi mengejar kucing-kucing mengganggu Budi.       | It bothered Budi that Adi chased cats.   |             |     |
 | 941     | Tanggal tiga Juni datang.                               | June 3rd arrived.                        |             |     |
 | 951     | Adi datang pada jam tiga lewat dua puluh.               | Adi arrived at three twenty.             |             |     |
 | 961     | Budi datang pada hari Selasa pagi.                      | Budi arrived on Tuesday morning.         |             |     |
@@ -169,5 +173,6 @@ Moeljadi (<http://compling.hss.ntu.edu.sg/who/david/>).
 | 1042    | Adi dahulu bisa.                                        | Adi could.                               |             |     |
 | 1051    | Budi mencoba.                                           | Budi tried.                              |             |     |
 | 1061    | Jangan menggonggong!                                    | Don’t bark!                              |             |     |
+| 1062    | Janganlah menggonggong!                                 | Don’t bark!                              |             |     |
 | 1071    | Anjing itu datang menggonggong.                         | The dog arrived barking.                 |             |     |
 | 1072    | Anjingnya datang menggonggong.                          | The dog arrived barking.                 |             |     |
