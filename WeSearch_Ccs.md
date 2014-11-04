@@ -18,7 +18,7 @@ instantiating ten broad semantic phenomena. The following
 representations are currently available for comparison:
 
 -   [Abstract Meaning
-    Representation](http://svn.emmtee.net/trunk/uio/wesearch/ccs/amr)
+    Representation](http://svn.emmtee.net/trunk/uio/wesearch/ccs/amr/all.amr)
     (AMR), with [background
     notes](http://svn.emmtee.net/trunk/uio/wesearch/ccs/amr/notes.pdf);
 
