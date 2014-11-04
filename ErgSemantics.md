@@ -11,11 +11,6 @@ This page and its descendants, for the time being at least, represent
 *work in progress*. Thus, read on with a grain of salt and at your own
 risk.
 
-We organize this documentation in terms of what we consider *semantic
-phenomena*; the emerging inventory of phenomena is available as the
-[ErgSemantics/Inventory](ErgSemantics_Inventory), ordered
-lexicographically.
-
 # Fundamentals
 
 Part of our goals in documenting the ERG semantics is to make explicit
@@ -36,47 +31,15 @@ current version of the ERG to enable a data-driven exploration of
 semantic phenomena which have received treatments in the ERG to date.
 The discovery procedure starts by identifying grammar entities which are
 likely to contribute to the composition of semantic representations that
-go beyond the basics. In the case of phrase structure rules and lexical
-rules, we identified all instances with non-empty C-CONT.RELS values. In
-the case of lexical types, we found all those which exhibit at least one
-of the following properties:
+go beyond the basics. The details of what was considered ‘beyond the
+basics’ in the discovery of semantic phenomena are summarized on the
+[ErgSemantics/Discovery](ErgSemantics_Discovery) page, together with
+some reflections on the effectiveness of the current procedure.
 
--   More than one EP in CONT.RELS
-
--   At least one of the EPs in CONT.RELS has at least one scopal
-    argument
-
-We plan to also look for (classes of) lexical entries with CARGs and
-grammar predicates (suggesting lexical decomposition), but this has yet
-to happen. Each extracted grammar entity is associated with a
-*signature*, for now just the (multi-)set of PRED values in the EPs in
-its RELS list.
-
-We then took the grammar entities and created rough *clusters* based on
-shared signatures, clustering only within broad grammar entity class
-(phrase structure rules, lexical rules, or lexical types). While it
-might be more informative to extend the sets of EPs to a more proper
-semantic signature, this was not done in the first pass.
-
-Once the grammar entities and clusters were extracted, we indexed the
-existing collection of Redwoods treebanks (including
-[DeepBank](DeepBank)) for all grammar entity types. This enabled us to
-extract examples for each grammar entity of interest. These lists of
-examples include the three shortest available across the Redwoods
-corpora, plus all examples from the MRS test suite. Working from the
-phrase structure and lexical rule clusters and their associated
-examples, we produced an initial set of proposed phenomena to document
-(listed on the [inventory](ErgSemantics_Inventory) page). Among the
-phenomena, we found a few types of information in the MRS which we
-believe to be MRS-based encodings of quasi-semantic or para-semantic
-phenomena. These are listed separately.
-
-This procedure seems to have been effective for the rules, but less so
-for the lexical types. We looked some at the clusters and examples for
-lexical types, and from there were able to extract a non-exhaustive list
-of phenomena as well as a candidate set of basic components of semantic
-analyses which should be documented. These, too, are noted on the
-[inventory](ErgSemantics_Inventory) page.
+We organize this documentation in terms of what we consider *semantic
+phenomena*; the emerging inventory of phenomena is available as the
+[ErgSemantics/Inventory](ErgSemantics_Inventory), ordered
+lexicographically.
 
 # ERG Semantic Documentation (ESD) Test Suite
 
@@ -117,12 +80,20 @@ phenomena (though ones that are typically co-present with this type of
 compounding), i.e. general ERG assumptions about the representations of
 common nouns and quantifiers.
 
+There is search interface for ‘fingerprinting’ collections of ERG
+analyses, i.e. use the fingerprints (or variants) to search for
+instances of semantic phenomena, in either the [ESD Test
+Suite](http://wesearch.delph-in.net/esd) or the [DeepBank
+Treebank](http://wesearch.delph-in.net/deepbank).
+
 # How to Cite this Work
 
--   [How to cite this work](ErgSemantics_HowToCite)
+-   [How to Cite this Work](ErgSemantics_HowToCite)
 
 # Links
 
 -   [Terminology and Basic Building Blocks](ErgSemantics_Basics)
 
 -   [The Emerging Inventory of Phenomena](ErgSemantics_Inventory)
+
+# References
