@@ -87,11 +87,11 @@ with identical (or very similar) synopses.
 
 -   Cardinal Adjectives and Number Names:
 
--   [(Closed) Clausal Complements](ErgSemantics_ClausalComplements):
+-   [(Closed) Clausal Complements](ErgSemantics_ClausalComplements)
 
 -   Color Adjectives and Names:
 
--   [Comparatives](ErgSemantics_Comparatives):
+-   [Comparatives](ErgSemantics_Comparatives)
 
 -   Compositional Number Names:
 
