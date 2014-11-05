@@ -91,7 +91,7 @@ with identical (or very similar) synopses.
 
 -   Color Adjectives and Names:
 
--   Comparatives:
+-   [Comparatives](ErgSemantics_Comparatives):
 
 -   Compositional Number Names:
 
