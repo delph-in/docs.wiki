@@ -105,6 +105,10 @@ Non-nominal coordination:
 
 # Open Questions
 
+-   The general fingerprint above does not currently work in practise,
+    because we still have to add hierarchical relations among predicates
+    (i.e. predicate generalizations) to the ERG SEM-I.
+
 -   The current analysis only accommodates constituent coordination,
     where each of the conjuncts is of the same broad syntactic category.
     So far, this does not extend to coordination of predicate nominals
