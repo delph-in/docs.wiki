@@ -21,15 +21,15 @@ complements of selecting verbs, adjectives, and nouns (eg.
 *doubted/doubtful/doubt whether S*):
 
       [ARG* h1]
-      h2:[ARG0 e1]
+      h2:[ARG0 e]
 
       { h1 =q h2 }
 
 WH-clause subjects, WH-clause complements of prepositions, and nominal
 and verbal gerunds:
 
-      nominalization[ARG0 x1, ARG1 h1]
-      h1:[ARG0 e1]
+      nominalization[ARG0 x, ARG1 h]
+      h:[ARG0 e]
 
 # Interactions
 
@@ -47,9 +47,8 @@ and verbal gerunds:
 
 # More Information
 
--   [ErgSemantics](ErgSemantics) main page
+-   [ErgSemantics](ErgSemantics) Main Page
 
--   [Inventory](ErgSemantics_Inventory) of semantic phenomena (to be)
-    documented
+-   [Inventory of Semantic Phenomena](ErgSemantics_Inventory)
 
--   [How to cite this work](ErgSemantics_HowToCite)
+-   [How to Cite this Work](ErgSemantics_HowToCite)
