@@ -87,8 +87,6 @@ with identical (or very similar) synopses.
 
 -   Cardinal Adjectives and Number Names:
 
--   [(Closed) Clausal Complements](ErgSemantics_ClausalComplements)
-
 -   Color Adjectives and Names:
 
 -   [Comparatives](ErgSemantics_Comparatives)
@@ -117,6 +115,8 @@ with identical (or very similar) synopses.
 
 -   Pre-verbal Modifiers: \[those that are syntactically analyzed as
     attaching to the subject; what happens to them semantically?\]
+
+-   [Propositional Arguments](ErgSemantics_PropositionalArguments)
 
 -   Pro-verbs (do so):
 
