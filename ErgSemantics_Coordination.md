@@ -107,7 +107,10 @@ Non-nominal coordination:
 
 -   The general fingerprint above does not currently work in practise,
     because we still have to add hierarchical relations among predicates
-    (i.e. predicate generalizations) to the ERG SEM-I.
+
+    (i.e. predicate generalizations) to the ERG SEM-I; also, in 1214
+    what we call ARG1 and ARG2 above are still differentiated as L-iNDEX
+    and R-INDEX and L-HNDL and R-HNDL, respectively.
 
 -   The current analysis only accommodates constituent coordination,
     where each of the conjuncts is of the same broad syntactic category.
