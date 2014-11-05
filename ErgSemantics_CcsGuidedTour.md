@@ -29,4 +29,14 @@ Explore the phenomena in a larger corpus
 
 # Phenomena
 
-## 1.
+## 1. (Closed) Clausal Complements
+
+     [ARG* h1]
+      h2:[ARG0 e]
+
+      { h1 =q h2 }
+
+      nominalization[ARG0 x, ARG1 h]
+      h:[ARG0 e]
+
+[ERG Semantic Documentation](ErgSemantics_PropositionalArguments)
