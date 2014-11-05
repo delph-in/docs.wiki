@@ -49,8 +49,10 @@ we do not have one unified set of fingerprints for this phenomenon.
 Rather, any of the following represent identity copulae:
 
     _be_v_id[ARG1 x1, ARG2 x2]
-    [ARG0 x1]
-    [ARG0 x2]
+    h1:[ARG0 x1]
+    h2:[ARG0 x2]
+    !h1:[RSTR]
+    !h2:[RSTR]
 
     _colon_v_id[ARG1 x1, ARG2 x2]
     [ARG0 x1]
