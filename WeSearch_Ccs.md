@@ -101,6 +101,7 @@ at least two decent coffee shops in the immediate neighborhood.
 -   Ann Copestake, University of Cambridge (Wednesday to Saturday)
 -   Dick Crouch, Nuance Communications (Wednesday to Sunday)
 -   Dan Flickinger, Stanford University (Wednesday to Monday)
+-   Jan Hajič, Charles University of Prague (Saturday)
 -   Alexander Koller, Potsdam University
 -   Alex Lascarides, University of Edinburgh (Wednesday to Sunday)
 -   Stephan Oepen, University of Oslo (Wednesday to Sunday)
