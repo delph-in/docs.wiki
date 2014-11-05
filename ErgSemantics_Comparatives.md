@@ -14,7 +14,7 @@
 
 # MRS Fingerprints
 
-      h1:comp[ARG1 e1, ARG2 p1]
+      h1:comp[ARG1 e1]
       h1:*_a*[ARG0 e1]
 
 # Interactions
