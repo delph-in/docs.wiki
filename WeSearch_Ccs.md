@@ -26,11 +26,12 @@ representations are currently available for comparison:
     Structures](http://svn.emmtee.net/trunk/uio/wesearch/ccs/drs) (DRS)
 
 -   [English Resource
-    Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg) (ERS),
-    with [background notes](http://moin.delph-in.net/ErgSemantics);
+    Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg/mrs.pdf)
+    (ERS), with [background
+    notes](http://moin.delph-in.net/ErgSemantics);
 
 -   [Prague Functional Generative
-    Descriptions](http://svn.emmtee.net/trunk/uio/wesearch/ccs/fgd)
+    Descriptions](http://svn.emmtee.net/trunk/uio/wesearch/ccs/fgd/fgd.pdf)
     (FGD), with [background
     notes](http://ufal.mff.cuni.cz/functional-generative-description)
 
