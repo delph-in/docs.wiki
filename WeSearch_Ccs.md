@@ -48,20 +48,22 @@ is to use the first session to ‘jump right in’, i.e. familiarize
 ourselves with the various representations and discuss design choices
 for a specific phenomenon, control relations (which we believe to be
 relatively well-understood and comparatively uncontroversial).
+
 Reflecting on this first joint calibration session, we plan on a brief
-high-level discussion, to exchange views about, for example, our
-specific goals in different approaches to meaning representation (and
-composition), known or anticipated commonalities and differences,
+high-level discussion after lunch, to exchange views about, for example,
+our specific goals in different approaches to meaning representation
+(and composition), known or anticipated commonalities and differences,
 notions of standing (or sentence) vs. occassion (or speaker) meaning,
 the role of grammar, or which sub-tasks to differentiate in semantic
 analysis (like, for example, predicate–argument analysis, sense
 disambiguation, named entity classification, resolving scope
-ambiguities, and coreference resolution). To prepare for an afternoon
-coffee break, we will not let theoretical arguments get out of hand and
-start discussing a second phenomenon in that same session. From there
-on, the meeting agenda is largely up to collective decision making, but
-we shall try to get through in-depth discussion of at least six of the
-phenomena on our shopping list.
+ambiguities, and coreference resolution).
+
+To prepare for an afternoon coffee break, we will not let theoretical
+arguments get out of hand and start discussing a second phenomenon in
+that same session. From there on, the meeting agenda is largely up to
+collective decision making, but we shall try to get through in-depth
+discussion of at least six of the phenomena on our shopping list.
 
 |                           |                                 |
 |:-------------------------:|:-------------------------------:|
