@@ -16,8 +16,8 @@
 
 # MRS Fingerprints
 
-Non-WH finite clausal subjects and complements, and WH clausal
-non-subject complements of selecting verbs, adjectives, and nouns (eg.
+Non-WH finite propositional arguments, and WH clausal non-subject
+complements of selecting verbs, adjectives, and nouns (eg.
 *doubted/doubtful/doubt whether S*):
 
       [ARG* h1]
@@ -28,7 +28,7 @@ non-subject complements of selecting verbs, adjectives, and nouns (eg.
 WH-clause subjects, WH-clause complements of prepositions, and nominal
 and verbal gerunds:
 
-      nominalization[ARG0 x1 ARG1 h1]
+      nominalization[ARG0 x1, ARG1 h1]
       h1:[ARG0 e1]
 
 # Interactions
