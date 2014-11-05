@@ -20,7 +20,7 @@ Non-WH finite clausal subjects and complements, and WH clausal
 non-subject complements of selecting verbs, adjectives, and nouns (eg.
 *doubted/doubtful/doubt whether S*):
 
-      [ARGn h1]
+      [ARG* h1]
       h2:[ARG0 e1]
 
       { h1 =q h2 }
