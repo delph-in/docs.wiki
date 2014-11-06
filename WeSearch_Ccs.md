@@ -28,7 +28,7 @@ representations are currently available for comparison:
 -   [English Resource
     Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg/mrs.pdf)
     (ERS), with [background
-    notes](http://moin.delph-in.net/ErgSemantics);
+    notes](http://moin.delph-in.net/ErgSemantics/Ccs);
 
 -   [Prague Functional Generative
     Descriptions](http://svn.emmtee.net/trunk/uio/wesearch/ccs/fgd/fgd.pdf)
