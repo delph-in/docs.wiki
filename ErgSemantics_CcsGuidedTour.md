@@ -21,6 +21,9 @@ illustrate other phenomena.
     DeepBank](http://wesearch.delph-in.net/esd/search.jsp): Explore the
     phenomena in a larger corpus
 
+-   [ERS representations as a pdf
+    file](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg/mrs.pdf)
+
 -   [Working Meeting main page](WeSearch_Ccs)
 
 -   [ERG Semantic Documentation main page](ErgSemantics)
@@ -40,3 +43,22 @@ Primarily illustrated by items 101-109.
 
 [ERG Semantic Documentation: Propositional
 Arguments](ErgSemantics_PropositionalArguments)
+
+## 2. Coordination
+
+Primarily illustrated by items 201-208.
+
+Note: In this case the fingerprints we present on the ERG Semantic
+Documentation page are anticipating some changes in the analysis. Below
+are versions of the fingerprints that match the current grammar (and the
+annotations we prepared for the working meeting).
+
+    *_c[ARG0 x1, L-INDEX x2, R-INDEX x3]
+      [ARG0 x2]
+      [ARG0 x3]
+
+    *_c[ARG0 e1, L-HNDL h2, R-HNDL h3]
+      h2:[ARG0 e4]
+      h3:[ARG0 e5]
+
+[ERG Semantic Documentation: Coordination](ErgSemantics_Coordination)
