@@ -183,5 +183,7 @@ fingerprints below.
       h:[ARG0 x]
 
 [ERG Semantic Documentation: Relative
-Clauses](ErgSemantics_RelativeClauses) [ERG Semantic Documentation:
-Instrumental Relatives](ErgSemantics_InstrumentalRelatives)
+Clauses](ErgSemantics_RelativeClauses)
+
+[ERG Semantic Documentation: Instrumental
+Relatives](ErgSemantics_InstrumentalRelatives)
