@@ -180,12 +180,12 @@ fingerprints below.
 
     relative_mod
 
+[ERG Semantic Documentation: Relative
+Clauses](ErgSemantics_RelativeClauses)
+
     h:with_p[ARG1 e, ARG2 x]
       h:[ARG0 e]
       h:[ARG0 x]
-
-[ERG Semantic Documentation: Relative
-Clauses](ErgSemantics_RelativeClauses)
 
 [ERG Semantic Documentation: Instrumental
 Relatives](ErgSemantics_InstrumentalRelatives)
