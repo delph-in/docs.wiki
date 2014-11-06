@@ -124,3 +124,64 @@ Primarily illustrated by items 601-607.
     h:*_a*[ARG0 e]
 
 [ERG Semantic Documentation: Comparatives](ErgSemantics_Comparatives)
+
+## 7. Control Relations
+
+Primarily illustrated by items 701-706, but note that 704-506 are not
+analyzed as nominalization in this framework.
+
+Note: In this case the fingerprints we present on the ERG Semantic
+Documentation page are suggesting extensions to the fingerprint language
+that are not yet implemented in the search interface. Below is a
+versions of the fingerprints that works with the present interface.
+
+    [ARG0 e1, ARG* x2, ARG* h3]
+    h4:[ARG0 e5, ARG* x2]
+    { h3 =q h4 }
+
+[ERG Semantic Documentation: Control
+Relations](ErgSemantics_ControlRelations)
+
+## 8. Measure Phrases
+
+Primarily illustrated by items 801-802, however: Item 801 is not
+included in our annotations and 802 is not treated involving a measure
+phrase.
+
+    h0:measure[ARG0 e1, ARG1 e2, ARG2 x]
+    h0:[ARG0 e2]
+    h1:[ARG0 x]
+
+[ERG Semantic Documentation: Measure
+Phrases](ErgSemantics_MeasurePhrases)
+
+## 9. Parentheticals
+
+Primarily illustrated by items 901-903, but note that item 901 is
+analyzed as apposition instead.
+
+    h0:parenthetical[ARG1 i1, ARG2 h2]
+    h0:[ARG0 i1]
+
+[ERG Semantic Documentation:
+Parentheticals](ErgSemantics_Parentheticals)
+
+## 10. Relative Clauses
+
+Primarily illustrated by items 1001-1011, though note that 1010 and 1011
+are not treated as involving relative clauses on this analysis, and
+1003, as a reduced (untensed) relative, is not matched by the
+fingerprints below.
+
+    h:[ARG0 x]
+    h:[ARG0 e{TENSE tensed}]
+
+    relative_mod
+
+    h:with_p[ARG1 e, ARG2 x]
+      h:[ARG0 e]
+      h:[ARG0 x]
+
+[ERG Semantic Documentation: Relative
+Clauses](ErgSemantics_RelativeClauses) [ERG Semantic Documentation:
+Instrumental Relatives](ErgSemantics_InstrumentalRelatives)
