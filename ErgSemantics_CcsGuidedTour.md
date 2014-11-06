@@ -34,12 +34,12 @@ illustrate other phenomena.
 
 Primarily illustrated by items 101-109.
 
-     [ARG* h1]
-      h2:[ARG0 e]
-      { h1 =q h2 }
+    ARG* h1]
+    h2:[ARG0 e]
+    { h1 =q h2 }
 
-      nominalization[ARG0 x, ARG1 h]
-      h:[ARG0 e]
+    nominalization[ARG0 x, ARG1 h]
+    h:[ARG0 e]
 
 [ERG Semantic Documentation: Propositional
 Arguments](ErgSemantics_PropositionalArguments)
@@ -54,12 +54,12 @@ are versions of the fingerprints that match the current grammar (and the
 annotations we prepared for the working meeting).
 
     *_c[ARG0 x1, L-INDEX x2, R-INDEX x3]
-      [ARG0 x2]
-      [ARG0 x3]
+    [ARG0 x2]
+    [ARG0 x3]
 
     *_c[ARG0 e1, L-HNDL h2, R-HNDL h3]
-      h2:[ARG0 e4]
-      h3:[ARG0 e5]
+    h2:[ARG0 e4]
+    h3:[ARG0 e5]
 
 [ERG Semantic Documentation: Coordination](ErgSemantics_Coordination)
 
@@ -104,3 +104,23 @@ Primarily illustrated by items 401-407.
 
 [ERG Semantic Documentation: Identity
 Copulae](ErgSemantics_IdentityCopulae)
+
+## 5. Nominalization
+
+Primarily illustrated by items 501-506, but note that 503-506 are not
+analyzed as nominalization in this framework.
+
+    h0:nominalization[ARG0 x, ARG1 h1]
+    h1:[ARG0 e]
+
+[ERG Semantic Documentation:
+Nominalization](ErgSemantics_Nominalization)
+
+## 6. Comparatives
+
+Primarily illustrated by items 601-607.
+
+    h:comp[ARG1 e]
+    h:*_a*[ARG0 e]
+
+[ERG Semantic Documentation: Comparatives](ErgSemantics_Comparatives)
