@@ -56,9 +56,8 @@ many different sub-phenomena here. Instead, we make use of
 underspecified argument positions (see
 [ErgSemantics/Conventions](ErgSemantics_Conventions)).
 
-    _(ARG0 e1, ARG1+ x2, ARG1+ h3)
-    h4:_(ARG0 e5, ARG1+ x2)
-
+    [ARG0 e1, ARG1+ x2, ARG1+ h3]
+    h4:[ARG0 e5, ARG1+ x2]
     { h3 =q h4 }
 
 # Interactions
