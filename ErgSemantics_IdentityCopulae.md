@@ -78,12 +78,6 @@ Rather, any of the following represent identity copulae:
 
     { h2 =q h3 }
 
-    _colon_v_namely[ARG1 x1, ARG2 h2]
-    [ARG0 x1]
-    h3:[ARG0 e]
-
-    { h2 =q h3 }
-
 # Interactions
 
 While the identity copula predications are mostly introduce by lexical
