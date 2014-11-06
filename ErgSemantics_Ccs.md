@@ -35,7 +35,7 @@ phenomena.
 
 Primarily illustrated by items 101–109.
 
-    ARG* h1]
+    [ARG* h1]
     h2:[ARG0 e]
     { h1 =q h2 }
 
@@ -59,8 +59,8 @@ grammar (and the annotations we prepared for the working meeting).
     [ARG0 x3]
 
     *_c[ARG0 e1, L-HNDL h2, R-HNDL h3]
-    h2:[ARG0 e4]
-    h3:[ARG0 e5]
+    h2:[ARG0 e2]
+    h3:[ARG0 e3]
 
 [ERG Semantic Documentation: Coordination](ErgSemantics_Coordination)
 
@@ -68,9 +68,9 @@ grammar (and the annotations we prepared for the working meeting).
 
 Primarily illustrated by items 301–304.
 
-    ellipsis_ref[ARG1 x0]
+    ellipsis_ref[ARG1 x]
 
-    ellipsis_expl[ARG1 u0]
+    ellipsis_expl[ARG1 u]
 
 [ERG Semantic Documentation: Ellipsis](ErgSemantics_Ellipsis)
 
@@ -88,20 +88,20 @@ Primarily illustrated by items 401–407.
     h2:[ARG0 x2]
     { h3 =q h1, h4 =q h2 }
 
-    _be_v_nv[ARG1 x1, ARG2 h2]
+    _be_v_nv[ARG1 x1, ARG2 h1]
+    h2:[ARG0 x1]
+    h1:[ARG0 e]
+    { h3 =q h2 }
+
+    _be_v_do[ARG1 x1, ARG2 h1]
     h3:[ARG0 x1]
     h2:[ARG0 e]
-    { h4 =q h3 }
+    { h1 =q h2, h4 =q h3 }
 
-    _be_v_do[ARG1 x1, ARG2 h2]
-    h3:[ARG0 x1]
-    h4:[ARG0 e]
-    { h2 =q h4, h5 =q h3 }
-
-    _colon_nv[ARG1 x1, ARG2 h2]
-    h3:[ARG0 x1]
-    h2:[ARG0 e]
-    { h4 =q h3 }
+    _colon_nv[ARG1 x1, ARG2 h1]
+    h2:[ARG0 x1]
+    h1:[ARG0 e]
+    { h3 =q h2 }
 
 [ERG Semantic Documentation: Identity
 Copulae](ErgSemantics_IdentityCopulae)
@@ -111,8 +111,8 @@ Copulae](ErgSemantics_IdentityCopulae)
 Primarily illustrated by items 501–506, but note that 503–506 are not
 analyzed as nominalization in ERS (currently).
 
-    h0:nominalization[ARG0 x, ARG1 h1]
-    h1:[ARG0 e]
+    nominalization[ARG0 x, ARG1 h]
+    h:[ARG0 e]
 
 [ERG Semantic Documentation:
 Nominalization](ErgSemantics_Nominalization)
@@ -137,9 +137,9 @@ that are not currently supported in the search interface. Below is a
 generalized version of the fingerprints that works with the present
 interface.
 
-    [ARG0 e1, ARG* x2, ARG* h3]
-    h4:[ARG0 e5, ARG* x2]
-    { h3 =q h4 }
+    [ARG0 e1, ARG* x1, ARG* h1]
+    h1:[ARG0 e2, ARG* x1]
+    { h1 =q h2 }
 
 [ERG Semantic Documentation: Control
 Relations](ErgSemantics_ControlRelations)
@@ -150,9 +150,9 @@ Primarily illustrated by items 801–802; however, item 801 is not
 included in our annotations and 802 is not (currently) treated as
 involving a measure phrase.
 
-    h0:measure[ARG0 e1, ARG1 e2, ARG2 x]
-    h0:[ARG0 e2]
-    h1:[ARG0 x]
+    h:measure[ARG0 e1, ARG1 e2, ARG2 x]
+    h:[ARG0 e2]
+    [ARG0 x]
 
 [ERG Semantic Documentation: Measure
 Phrases](ErgSemantics_MeasurePhrases)
@@ -162,8 +162,8 @@ Phrases](ErgSemantics_MeasurePhrases)
 Primarily illustrated by items 901–903, but note that item 901 is
 analyzed as apposition instead.
 
-    h0:parenthetical[ARG1 i1, ARG2 h2]
-    h0:[ARG0 i1]
+    h1:parenthetical[ARG1 i1, ARG2 h2]
+    h1:[ARG0 i1]
 
 [ERG Semantic Documentation:
 Parentheticals](ErgSemantics_Parentheticals)
@@ -175,17 +175,17 @@ are not treated as involving relative clauses on this analysis, and
 1003, as a reduced (untensed) relative, is not matched by the
 fingerprints below.
 
-    h:[ARG0 x]
-    h:[ARG0 e{TENSE tensed}]
+    h1:[ARG0 x]
+    h1:[ARG0 e{TENSE tensed}]
 
     relative_mod
 
 [ERG Semantic Documentation: Relative
 Clauses](ErgSemantics_RelativeClauses)
 
-    h:with_p[ARG1 e, ARG2 x]
-      h:[ARG0 e]
-      h:[ARG0 x]
+    h1:with_p[ARG1 e1, ARG2 x1]
+    h1:[ARG0 e1]
+    h1:[ARG0 x1]
 
 [ERG Semantic Documentation: Instrumental
 Relatives](ErgSemantics_InstrumentalRelatives)
