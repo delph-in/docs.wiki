@@ -22,6 +22,10 @@ This will draw a distinction precisely between full tensed relative
 clauses and reduced relatives (which look like other intersective
 modifiers).
 
+For extraposed relatives:
+
+    relative_mod
+
 # Open Questions
 
 # Grammar Version
