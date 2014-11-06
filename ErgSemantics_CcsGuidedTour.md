@@ -24,7 +24,7 @@ illustrate other phenomena.
 -   [ERS representations as a pdf
     file](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg/mrs.pdf)
 
--   [Working Meeting main page](WeSearch_Ccs)
+-   [Working meeting main page](WeSearch_Ccs)
 
 -   [ERG Semantic Documentation main page](ErgSemantics)
 
