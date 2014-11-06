@@ -51,32 +51,32 @@ Rather, any of the following represent identity copulae:
     _be_v_id[ARG1 x1, ARG2 x2]
     h1:[ARG0 x1]
     h2:[ARG0 x2]
-    !h1:[RSTR]
-    !h2:[RSTR]
+    { h3 =q h1, h4 =q h2 }
 
     _colon_v_id[ARG1 x1, ARG2 x2]
-    [ARG0 x1]
-    [ARG0 x2]
+    h1:[ARG0 x1]
+    h2:[ARG0 x2]
+    { h3 =q h1, h4 =q h2 }
 
     id[ARG1 x1, ARG2 x2]
-    [ARG0 x1]
-    [ARG0 x2]
+    h1:[ARG0 x1]
+    h2:[ARG0 x2]
+    { h3 =q h1, h4 =q h2 }
 
     cop_id[ARG1 x1, ARG2 x2]
-    [ARG0 x1]
-    [ARG0 x2]
+    h1:[ARG0 x1]
+    h2:[ARG0 x2]
+    { h3 =q h1, h4 =q h2 }
 
     _be_v_nv[ARG1 x1, ARG2 h2]
-    [ARG0 x1]
-    h3:[ARG0 e]
-
-    { h2 =q h3 }
+    h3:[ARG0 x1]
+    h2:[ARG0 e]
+    { h4 =q h3 }
 
     _be_v_do[ARG1 x1, ARG2 h2]
-    [ARG0 x1]
-    h3:[ARG0 e]
-
-    { h2 =q h3 }
+    h3:[ARG0 x1]
+    h4:[ARG0 e]
+    { h2 =q h4, h5 =q h3 }
 
 # Interactions
 
