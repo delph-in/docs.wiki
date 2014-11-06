@@ -62,3 +62,45 @@ annotations we prepared for the working meeting).
       h3:[ARG0 e5]
 
 [ERG Semantic Documentation: Coordination](ErgSemantics_Coordination)
+
+## 3. Ellipsis
+
+Primarily illustrated by items 301-304.
+
+    ellipsis_ref[ARG1 x0]
+
+    ellipsis_expl[ARG1 u0]
+
+[ERG Semantic Documentation: Ellipsis](ErgSemantics_Ellipsis)
+
+## 4. ‘Identity’ Copulae
+
+Primarily illustrated by items 401-407.
+
+    _be_v_id[ARG1 x1, ARG2 x2]
+    h1:[ARG0 x1]
+    h2:[ARG0 x2]
+    { h3 =q h1, h4 =q h2 }
+
+    cop_id[ARG1 x1, ARG2 x2]
+    h1:[ARG0 x1]
+    h2:[ARG0 x2]
+    { h3 =q h1, h4 =q h2 }
+
+    _be_v_nv[ARG1 x1, ARG2 h2]
+    h3:[ARG0 x1]
+    h2:[ARG0 e]
+    { h4 =q h3 }
+
+    _be_v_do[ARG1 x1, ARG2 h2]
+    h3:[ARG0 x1]
+    h4:[ARG0 e]
+    { h2 =q h4, h5 =q h3 }
+
+    _colon_nv[ARG1 x1, ARG2 h2]
+    h3:[ARG0 x1]
+    h2:[ARG0 e]
+    { h4 =q h3 }
+
+[ERG Semantic Documentation: Identity
+Copulae](ErgSemantics_IdentityCopulae)
