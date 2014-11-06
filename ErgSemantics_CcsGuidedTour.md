@@ -14,14 +14,12 @@ illustrate other phenomena.
 # Links
 
 -   [Semantic Search Interface to the CCS
-    sentences](http://wesearch.delph-in.net/esd/search.jsp):
-
-Find the examples to be discussed at the working meeting here
+    sentences](http://wesearch.delph-in.net/esd/search.jsp): Find the
+    examples to be discussed at the working meeting here
 
 -   [Semantic Search Interface to
-    DeepBank](http://wesearch.delph-in.net/esd/search.jsp):
-
-Explore the phenomena in a larger corpus
+    DeepBank](http://wesearch.delph-in.net/esd/search.jsp): Explore the
+    phenomena in a larger corpus
 
 -   [Working Meeting main page](WeSearch_Ccs)
 
@@ -31,12 +29,14 @@ Explore the phenomena in a larger corpus
 
 ## 1. (Closed) Clausal Complements
 
+Primarily illustrated by items 101-109.
+
      [ARG* h1]
       h2:[ARG0 e]
-
       { h1 =q h2 }
 
       nominalization[ARG0 x, ARG1 h]
       h:[ARG0 e]
 
-[ERG Semantic Documentation](ErgSemantics_PropositionalArguments)
+[ERG Semantic Documentation: Propositional
+Arguments](ErgSemantics_PropositionalArguments)
