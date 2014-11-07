@@ -9,7 +9,7 @@ needed for application development.
 
 -   [Lexical Types](ErgLeTypes)
 
--   [Linguistc Type Database, with example sentences in Redwoods
+-   [Linguistic Type Database, with example sentences in Redwoods
     Treebank](http://compling.hss.ntu.edu.sg/ltdb/ERG_1214/ltypes.cgi)
 
 -   [Syntactic and Lexical Rules](ErgRules)
