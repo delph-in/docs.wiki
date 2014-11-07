@@ -10,7 +10,7 @@ needed for application development.
 -   [Lexical Types](ErgLeTypes)
 
 -   [Linguistic Type Database, with example sentences in Redwoods
-    Treebank](http://compling.hss.ntu.edu.sg/ltdb/ERG_1214/ltypes.cgi)
+    Treebank](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/ltypes.cgi)
 
 -   [Syntactic and Lexical Rules](ErgRules)
 
