@@ -23,7 +23,9 @@ representations are currently available for comparison:
     notes](http://svn.emmtee.net/trunk/uio/wesearch/ccs/amr/notes.pdf);
 
 -   [Boxer Discourse Representation
-    Structures](http://svn.emmtee.net/trunk/uio/wesearch/ccs/drs) (DRS)
+    Structures](http://svn.emmtee.net/trunk/uio/wesearch/ccs/drs) (DRS),
+    with [background
+    notes](http://svn.emmtee.net/trunk/uio/wesearch/ccs/drs/notes.pdf);
 
 -   [English Resource
     Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/erg/mrs.pdf)
