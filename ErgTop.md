@@ -1,21 +1,24 @@
-# ERG
+# ERG User Documentation
 
-The ERG (English Resource Grammar) has its home page
-[here](http://www.delph-in.net/erg); this page provides the entry point
-for documentation on the grammar, including some external specifications
-needed for application development.
+The [English Resource Grammar](http://www.delph-in.net/erg) (ERG) is a
+general-purpose computational grammar that, in combination with
+specialized processing tools, can map running English text to highly
+normalized logical-form representations of meaning.
 
-## External Interfaces
+Following are pointers to existing documentation on how to use the ERG,
+make sense of the syntactic and semantic analyses it provides, and
+interface to it for parsing or generation
+
+-   [Getting Started with Using the ERG](ErgProcessing)
+
+-   [The Semantics Produced by the ERG](ErgSemantics)
 
 -   [Lexical Types](ErgLeTypes)
 
--   [Linguistic Type Database, with example sentences in Redwoods
-    Treebank](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/ltypes.cgi)
+-   [Linguistic Type
+    Database](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/ltypes.cgi),
+    with example sentences in Redwoods Treebank
 
 -   [Syntactic and Lexical Rules](ErgRules)
 
 -   [Tokenization Assumptions](ErgTokenization)
-
--   [Getting Started with Using the ERG](ErgProcessing)
-
--   [The semantics produced by the ERG](ErgSemantics)
