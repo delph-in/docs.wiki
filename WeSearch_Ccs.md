@@ -103,6 +103,7 @@ at least two decent coffee shops in the immediate neighborhood.
 -   Emily M. Bender, University of Washington (Wednesday to Monday)
 -   Johan Bos, University of Groningen (Wednesday to Saturday)
 -   Silvie Cinkova, Charles University of Prague (Wednesday to Sunday)
+-   Cleo Condoravdi, Stanford University
 -   Ann Copestake, University of Cambridge (Wednesday to Saturday)
 -   Dick Crouch, Nuance Communications (Wednesday to Sunday)
 -   Dan Flickinger, Stanford University (Wednesday to Monday)
@@ -110,6 +111,7 @@ at least two decent coffee shops in the immediate neighborhood.
 -   Alexander Koller, Potsdam University
 -   Alex Lascarides, University of Edinburgh (Wednesday to Sunday)
 -   Stephan Oepen, University of Oslo (Wednesday to Sunday)
+-   Martha Palmer, University of Colorado Boulder
 -   Tim O'Gorman, University of Colorado Boulder (Wednesday to Saturday)
 -   Woodley Packard, University of Washington (Wednesday to Monday)
 
