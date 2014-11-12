@@ -27,3 +27,46 @@ we have at times suggested the following courses at our own department:
 # Thesis Submission
 
 # Thesis Review
+
+\(0\) Before the thesis is submitted, the supervisor suggests a
+reviewing commitee, comprised of one external and one internal reviewer.
+The external must be from outside UiO and can be from outside norway,
+but preferably not outside europe (or more specifically the ‘bologna
+area’). ideally, the external reviewer should have some experience in
+MSc-level thesis (supervision and) reviewing. The internal reviewer
+should typically be chosen from the faculty members of our group (erik,
+jan tore, lilja, oe). Neither reviewer needs to be specialized in the
+exact topic area of the MSc thesis, but both they should be able to
+judge the work, scholarly, technically, and practically; it may make
+sense to have the external and internal reviewers complement each other.
+Prior to the proposal, the supervisor should seeks to confirm that the
+reviewers are willing to participate in the committee.
+
+\(1\) The I:SK programme directory (currently jan tore) approves the
+proposed commitee; the group manager (currently oe) coordinates the
+allocation of internal reviewers among group members.
+
+\(2\) Once approved, the supervisor schedules emails the committee
+details to the study adminstration; see:
+
+-   <http://www.mn.uio.no/ifi/for-ansatte/arbeidsstotte/undervisning/veiledning-master/>
+
+\(3\) From there on, the study administration is responsible to send an
+appointment letter and the thesis to the external reviewer; however, the
+supervisor should make sure that both the external and internal
+reviewers receive the thesis as quickly as possible. Often, it may be
+good to send an electronic advance copy, for example.
+
+\(4\) Well in advance of the period allocated for oral presentations,
+the supervisor schedules the time for the presentation in agreement with
+the reviewers, supervisor(s), and maybe the candidate. A common
+procedure is to allow one hour for committee-internal discussion of the
+thesis, about one hour for the presentation by the candidate and
+discussion, and at least another half hour for final committee
+deliberation and paperwork.
+
+\(5\) The internal reviewer acts as the secretary of the committee, i.e.
+fills in the two forms (a grading summary and the official ‘exam’
+report) that the study administration provides (typically via the
+supervisor). The supervisor sees to it that these reports are signed and
+returned to the study administration in a timely manner.
