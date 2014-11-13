@@ -38,8 +38,8 @@ representations are currently available for comparison:
     notes](http://ufal.mff.cuni.cz/functional-generative-description)
 
 -   [Transfer-Based Flat
-    Semantics](http://svn.emmtee.net/trunk/uio/wesearch/xfr.txt) (XFR),
-    with in-line background notes
+    Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/xfr.txt)
+    (XFR), with in-line background notes
 
 Alex Lascarides has contributed a set of [high-level
 reflections](http://svn.emmtee.net/trunk/uio/wesearch/ccs/lascarides.pdf),
