@@ -102,6 +102,10 @@ All scheduled sessions will meet in Business Suite 616 on the top floor
 of the hotel. Coffee breaks are not served at the hotel, but there are
 at least two decent coffee shops in the immediate neighborhood.
 
+# Notes
+
+-   [Day 1](WeSearch_CcsDayOne)
+
 # Participants
 
 -   Emily M. Bender, University of Washington (Wednesday to Monday)
