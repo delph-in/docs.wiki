@@ -138,7 +138,7 @@ generalized version of the fingerprints that works with the present
 interface.
 
     [ARG0 e1, ARG* x1, ARG* h1]
-    h1:[ARG0 e2, ARG* x1]
+    h2:[ARG0 e2, ARG* x1]
     { h1 =q h2 }
 
 [ERG Semantic Documentation: Control
