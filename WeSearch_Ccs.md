@@ -106,7 +106,7 @@ at least two decent coffee shops in the immediate neighborhood.
 
 -   [Day 1](WeSearch_CcsDayOne)
 
--   [Day 2](WeSearch_CcsDayOne)
+-   [Day 2](WeSearch_CcsDayTwo)
 
 # Participants
 
