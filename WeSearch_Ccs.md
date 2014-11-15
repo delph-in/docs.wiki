@@ -117,6 +117,8 @@ email.
 
 -   [Day 2](WeSearch_CcsDayTwo)
 
+-   [Day 3](WeSearch_CcsDayThree)
+
 # Participants
 
 -   Emily M. Bender, University of Washington (Wednesday to Monday)
