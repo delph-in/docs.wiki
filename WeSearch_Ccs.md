@@ -155,3 +155,14 @@ will make hotel reservations. Please keep receipts and (if applicable)
 boarding passes, which you will have to submit for reimbursement to the
 University of Oslo after completion of your travels. With a bit of luck,
 reimbursements should be processed by mid-December.
+
+To request reimbursement, UiO will need your date of birth, home
+address, and [bank
+information](http://www.uio.no/for-ansatte/skjema/opa/vedlegg-utland.odt).
+In addition to the form, please mail receipt(s) for travel expenses to
+the address below. In case of electronic tickets and receipts, please
+include a boarding pass stub or similar, i.e. something that can be
+interpreted as an ‘original’ document.
+
+-   Stephan Oepen University of Oslo Department of Informatics Boks 1080
+    Blindern 0317 Oslo
