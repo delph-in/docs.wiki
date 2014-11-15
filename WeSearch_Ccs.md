@@ -104,6 +104,15 @@ at least two decent coffee shops in the immediate neighborhood.
 
 # Notes
 
+Thanks to Emily, there are transcripts from the sessions; please feel
+free to extend or correct the record as you see fit. To do so, you will
+need to register to the wiki using the exact user name listed on the
+[CcsGroup](CcsGroup) page. For those who do not have DELPH-IN wiki
+accounts from before, please create an account for yourself (following
+the naming conventions prescribed on the [CcsGroup](CcsGroup) page). You
+should have received the secret textcha required for account creation in
+email.
+
 -   [Day 1](WeSearch_CcsDayOne)
 
 -   [Day 2](WeSearch_CcsDayTwo)
