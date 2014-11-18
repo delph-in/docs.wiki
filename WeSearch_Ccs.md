@@ -34,8 +34,8 @@ representations are currently available for comparison:
 
 -   [Prague Functional Generative
     Descriptions](http://svn.emmtee.net/trunk/uio/wesearch/ccs/fgd/fgd.pdf)
-    (FGD), with [background
-    notes](http://ufal.mff.cuni.cz/functional-generative-description)
+    (FGD), with
+    [documentation](http://ufal.mff.cuni.cz/functional-generative-description)
 
 -   [Transfer-Based Flat
     Semantics](http://svn.emmtee.net/trunk/uio/wesearch/ccs/xfr.txt)
@@ -166,5 +166,5 @@ the address below. In case of electronic tickets and receipts, please
 include a boarding pass stub or similar, i.e. something that can be
 interpreted as an ‘original’ document.
 
--   Stephan Oepen University of Oslo Department of Informatics Boks 1080
-    Blindern 0317 Oslo
+-   Stephan Oepen, University of Oslo, Department of Informatics, Boks
+    1080 Blindern, 0317 Oslo
