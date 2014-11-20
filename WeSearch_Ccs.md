@@ -9,6 +9,9 @@ away from [Bahnhof
 Friedrichstraße](http://www.s-bahn-berlin.de/fahrplanundnetz/bahnhof/Friedrichstrasse/59),
 which is easily accessible from both airports.
 
+[A few photos](http://erbonzo.smugmug.com/Travel/CCS-Berlin/) of our
+lovely setting.
+
 # Materials
 
 Participants have been asked to prepare candidate analyses (or general,
