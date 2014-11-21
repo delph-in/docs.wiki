@@ -39,7 +39,7 @@ generating metadata.
 
 ## English Resource Grammar (ERG)
 
-[Anchor(ERG)](/Anchor%28ERG%29) *Published 2014-11-21*
+*Published 2014-11-21*
 
 |                             |                                                                                                                   |
 |-----------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -55,7 +55,7 @@ generating metadata.
 | latest release              | 1214                                                                                                              |
 | canonical citation          | Flickinger 2000 (\[<http://lingo.stanford.edu/danf/ergbib.txt> .bib\])                                            |
 | license                     | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                                               |
-| grammar type                | \[\#[GrammarTypes](/GrammarTypes) Resource grammar\]                                                              |
+| grammar type                | \[Resource grammar\]                                                                                              |
 | required external resources | TnT POS tagger (for unknown word handling)                                                                        |
 | associated resources        | parse ranking model; realization ranking model; unknown word handling; Redwoods treebank                          |
 | lexical items               | 38294                                                                                                             |
