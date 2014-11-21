@@ -1,5 +1,7 @@
 # (Out-of-date) Grammar Summary for ERG from 2006
 
+See <http://moin.delph-in.net/GrammarCatalogue> for current information.
+
 |                             |                                          |
 |:----------------------------|:-----------------------------------------|
 | **Grammar**                 | **English Resource Grammar (ERG)**       |
