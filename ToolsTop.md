@@ -27,7 +27,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
         appropriate MRSs: source language, transfer, target language,
         variational.
 
--   [Lexical Type Database](LkbLtdb)
+-   [Linguistic Type Database](LkbLtdb)
 
     -   A web interface for grammars made with the LKB that allows easy
         access to inline documentation and minimal corpus search.
