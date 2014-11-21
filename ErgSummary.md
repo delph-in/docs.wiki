@@ -1,4 +1,4 @@
-# Grammar Summary for ERG
+# (Out-of-date) Grammar Summary for ERG from 2006
 
 |                             |                                          |
 |:----------------------------|:-----------------------------------------|
