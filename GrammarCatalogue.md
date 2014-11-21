@@ -33,32 +33,36 @@ generating metadata.
 |                                                         | Georgian                                               | [IrinaBorisova](/IrinaBorisova)         |
 |                                                         | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)            |
 
+|                                          |         |                                |
+|------------------------------------------|---------|--------------------------------|
+| \[\#ERG English Resource Grammar (ERG)\] | English | [DanFlickinger](DanFlickinger) |
+
 ## English Resource Grammar (ERG)
 
-*Published Sat Jul 2 22:39:47 UTC 2011*
+[Anchor(ERG)](/Anchor%28ERG%29) *Published 2014-11-21*
 
-|                                |                                                                                                                   |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| maintainer                     | [DanFlickinger](DanFlickinger)                                                                                    |
-| contributors                   | [DanFlickinger](DanFlickinger); [RobMalouf](/RobMalouf); [EmilyBender](EmilyBender); [StephanOepen](StephanOepen) |
-| contact                        |                                                                                                                   |
-| website                        | <http://www.delph-in.net/erg>                                                                                     |
-| demo                           | <http://erg.delph-in.net/>                                                                                        |
-| documentation                  | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
-| version control                | svn co <http://svn.delph-in.net/erg/trunk>                                                                        |
-| latest revision (last changed) | 13515 (7018)                                                                                                      |
-| latest stable release          | 1212                                                                                                              |
-| stable release available       | svn co <http://svn.delph-in.net/erg/tags/1212> erg1212                                                            |
-| canonical citation             | Flickinger 2000 ([.bib](http://lingo.stanford.edu/danf/ergbib.txt))                                               |
-| license                        | [MIT](http://svn.delph-in.net/erg/trunk/LICENSE)                                                                  |
-| grammar type                   | Resource grammar                                                                                                  |
-| required external resources    | TnT POS tagger (for unknown word handling)                                                                        |
-| associated resources           | parse ranking model; realization ranking model; unknown word handling; Redwoods treebank                          |
-| lexical items                  | 38479                                                                                                             |
-| lexical rules                  | 81                                                                                                                |
-| grammar rules                  | 223                                                                                                               |
-| features                       | 217                                                                                                               |
-| types (with glb)               | 8938                                                                                                              |
+|                             |                                                                                                                   |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | [DanFlickinger](DanFlickinger)                                                                                    |
+| contributors                | [DanFlickinger](DanFlickinger); [RobMalouf](/RobMalouf); [EmilyBender](EmilyBender); [StephanOepen](StephanOepen) |
+| contact                     | <erg@delph-in.net>                                                                                                |
+| website                     | <http://www.delph-in.net/erg>                                                                                     |
+| demo                        | <http://erg.delph-in.net/>                                                                                        |
+| documentation               | <http://wiki.delph-in.net/moin/ErgTop>                                                                            |
+| issue tracker               |                                                                                                                   |
+| version control             | svn co <http://svn.delph-in.net/erg/trunk>                                                                        |
+| latest revision             | 20743                                                                                                             |
+| latest release              | 1214                                                                                                              |
+| canonical citation          | Flickinger 2000 (\[<http://lingo.stanford.edu/danf/ergbib.txt> .bib\])                                            |
+| license                     | \[<http://svn.delph-in.net/erg/trunk/LICENSE> MIT\]                                                               |
+| grammar type                | \[\#[GrammarTypes](/GrammarTypes) Resource grammar\]                                                              |
+| required external resources | TnT POS tagger (for unknown word handling)                                                                        |
+| associated resources        | parse ranking model; realization ranking model; unknown word handling; Redwoods treebank                          |
+| lexical items               | 38294                                                                                                             |
+| lexical rules               | 81                                                                                                                |
+| grammar rules               | 212                                                                                                               |
+| features                    | 215                                                                                                               |
+| types (with glb)            | 9086                                                                                                              |
 
 ## Jacy Japanese Grammar (Jacy)
 
