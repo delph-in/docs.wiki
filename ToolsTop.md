@@ -21,7 +21,7 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   Python library for scoping, first-order rewriting, and logical
         inference
 
--   \[[DelphinTools](DelphinTools)\]
+-   [DelphinTools](DelphinTools)
 
     -   Tools for automatically efficiently running LOGON to create
         appropriate MRSs: source language, transfer, target language,
