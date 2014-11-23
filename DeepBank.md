@@ -118,7 +118,8 @@ the converted representations), including the (modified) Penn-style
 constituent tree representation with labeled brackets, and the
 CoNLL-style syntactic and semantic dependency representation with
 *tabbed* format. The conversion software is available to the public and
-maintained collaboratively between Oslo and Saarbrücken.
+maintained collaboratively between Oslo and Saarbrücken. Please see
+[DeepBank/OneZero](DeepBank_OneZero) for further details.
 
 Downloads are available through [MetaShare](/MetaShare) at [this
 site](http://metashare.dfki.de/repository/browse/deepbank/d550713c0bd211e38e2e003048d082a41c57b04b11e146f1887ceb7158e2038c/).
