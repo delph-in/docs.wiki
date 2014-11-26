@@ -269,3 +269,43 @@ becomes:
           Horizontal rules &  X     &   \NN
           Single rules     &  X     &   \LL
     }
+
+## Tables of numbers
+
+In our line of work, tables of numbers are quite frequent. In
+particular, tables of decimal numbers are very common. Ideally, this
+kind of table should have the numbers aligned on the decimal point with
+either the widest number centered or right-aligned (according to CMS16,
+anyways). There are various hacks to get this right, but the best
+solution is to use the siunitx package. This package supports both ways
+of formatting columns. For a right-aligned column of numbers,
+automatically rounded to three significant digits, with a maximum of 1
+digit before the period and a maximum of 3 after, use the following:
+
+    % In the preamble:
+    \usepackage{siunitx}
+    \sisetup{table-number-alignment=right,                                  
+             table-text-alignment=right,
+             detect-mode=true}
+
+    % And then in the document:
+    \ctable{lS[table-figures-integer=1,table-figures-decimal=3,round-mode=figures,round-precision=3]}{}{
+        \FL
+    Header 1 & {Header 2} \ML
+    Label & 1.23456 \NN
+    Label & 12.3678
+       \LL
+    }
+
+Note the braces around the header of the numerical column. These are
+required to prevent siunitx from parsing the text as a number. This will
+result in a typeset value of "1.23" in the first row and "12.4" in the
+second. Since the S column specifier is rather verbose, I recommend
+wrapping it in a custom column type, like so:
+
+    \newcolumntype{R}[2]{S[table-figures-integer=#1,table-figures-decimal=#2,round-mode=figures,round-precision=3]}
+
+This lets the example above use the column spec lR{1}{3} instead of the
+overlong S\[...\] spec. For centered numbers, the table-\* options to
+\\sisetup and the S specifier can be omitted. For chapter and verse on
+this (and many other neat features), see the siunitx documentation.
