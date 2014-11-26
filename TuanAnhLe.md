@@ -6,6 +6,8 @@ Studies](http://www.ntu.edu.sg/HSS/Linguistics/Pages/default.aspx),
 
 Email: &lt;tuananh.ke AT SPAMFREE gmail DOT com&gt;
 
+Read my [Grammar Engineering tutorial here](TuanAnhLe_GramEng4Dummies).
+
 ------------------------------------------------------------------------
 
 [CategoryHomepage](CategoryHomepage)
