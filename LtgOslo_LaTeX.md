@@ -309,3 +309,36 @@ This lets the example above use the column spec lR{1}{3} instead of the
 overlong S\[...\] spec. For centered numbers, the table-\* options to
 \\sisetup and the S specifier can be omitted. For chapter and verse on
 this (and many other neat features), see the siunitx documentation.
+
+# Squeezing under the page limit
+
+A well-known tribulation in academia is the dreaded page limit.
+Sometimes, you just have too much to say and not quite enough space on
+the page to say it. The first thing to look for is paragraphs whose last
+lines are very short. Reword them so that you can squeeze them into one
+line less.
+
+If you still need to squeeze a bit, there are some slightly more naughty
+things that can be done:
+
+-   The amount of space between the title and author info and the start
+    of the text: \\titlebox3.5cm
+
+-   Spacing after a floating figure: \\setlength\\textfloatsep{2.5mm}
+
+-   If you have enumerations or itemizes, use the enumitem package
+    remove the spacing between items: \\setlist{nolistsep}
+
+The exact spacings above can be tweaked to taste; and remember to not
+make it *too* blatant that you're squeezing.
+
+**Warning! This last option is truly the nuclear option. It is more than
+a little shady, and if you're caught it can be grounds for outright
+rejection of your paper. Here be dragons, caveat emptor, cave canem,
+etc, etc, etc.**
+
+Finally, if you just can't get rid of those last few lines, you can
+reduce the amount of space between lines:
+\\renewcommand\\baselinestretch{0.95}. Note that this parameter is very
+sensitive, and can make your paper look very funny indeed. Use with
+care.
