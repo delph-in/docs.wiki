@@ -47,7 +47,7 @@ relevant rules enabled, it is possible to update the profile from a
 non-bridged one and continue annotating the rejected sentences with a
 command like this:
 
- fftb --suppress-bridges -g erg-1214-bridge.dat --gold path/to/previous-profile path/to/new-profile-with-bridging 
+ fftb --suppress-bridges --browser -g erg-1214-bridge.dat --gold path/to/previous-profile path/to/new-profile-with-bridging 
 
 The --suppress-bridges option causes FFTB to assume a discriminant has
 been selected for each sentence rejecting the bridging rule at the top
