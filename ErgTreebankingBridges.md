@@ -2,7 +2,7 @@ Heuristics developed in discussion amongst Dan, Woodley and Emily when
 comparing analyses on 12/10/14:
 
 1.  Make the biggest possible fragment with good dependencies. (MOAR
-    DEPENDNECIES)
+    DEPENDENCIES)
 2.  Pick the right lexical entries when available. (Using
     x\_-\_bridge\_le is tantamount to asserting that none of the options
     provided by the grammar is appropriate in its semantics.)
