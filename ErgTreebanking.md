@@ -28,3 +28,5 @@ into a guide.
 -   [notes on rule distinctions](ErgTreebankingRules)
 
 -   [general guidelines](ErgTreebankingGuidelines)
+
+-   [heuristics for treebanking with bridges](ErgTreebankingBridges)
