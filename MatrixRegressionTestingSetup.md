@@ -1,7 +1,8 @@
 # Matrix Regression Testing Setup
 
-This page describes setting up an environment to do Grammar Matrix
-Regression Testing (See [MatrixDevTop](MatrixDevTop),
+This page describes setting up a fresh [VirtualBox](/VirtualBox) virtual
+machine to do Grammar Matrix Regression Testing (See
+[MatrixDevTop](MatrixDevTop),
 [MatrixRegressionTesting](MatrixRegressionTesting)). The basic
 requirements to run the regression tests are:
 
