@@ -15,6 +15,8 @@ requirements to run the regression tests are:
 
 -   ACE ([AceTop](AceTop))
 
+This page is current as of 12-14-14 - TJT
+
 ## Setting up a VirtualBox virtual machine
 
 This section describes setting up a VirtualBox virtual machine to run
