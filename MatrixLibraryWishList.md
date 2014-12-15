@@ -1,7 +1,7 @@
 Libraries that it would be useful to have, in no particular order:
 
 -   <span class="strike">Adjectives (attributive and then
-    predicative)</span> current work by
+    predicative)</span> Done! by
     [TJTrimble](http://moin.delph-in.net/TJTrimble)
 
 -   Adverbs
@@ -16,7 +16,7 @@ Libraries that it would be useful to have, in no particular order:
 
 -   Light verbs
 
--   Open-class stem incorporation
+-   Open-class stem incorporation -- adjective incorporation done!
 
 -   Relative clauses
 
