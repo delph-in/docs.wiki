@@ -98,7 +98,8 @@ re-opening the terminal, or logging out and back in.
        (if (file-exists-p (format "%s/dot.emacs" logon))
         (load (format "%s/dot.emacs" logon) nil t t))))
 
-13\) Download the latest ISO table from SIL
+13\) Download the latest ISO table from SIL to your Grammar Matrix root
+directory (e.g. \~/delphin/matrix )
 
     wget http://www.sil.org/iso639-3/iso-639-3_20120206.tab -O iso.tab
 
