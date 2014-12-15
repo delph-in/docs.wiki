@@ -19,7 +19,7 @@ framework.
 
 Regression testing works with ACE ([AceTop](AceTop)) for speed and
 handling ICONS. As of September 18th, 2014, it takes about 8 minutes
-with 276 choices files. Regression testing with ACE requires about 2 GB
+with 273 choices files. Regression testing with ACE requires about 2 GB
 free disk space on your machine. You can download the latest version of
 ACE [here](http://sweaglesw.org/linguistics/ace/download).
 
