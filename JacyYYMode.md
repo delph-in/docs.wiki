@@ -45,8 +45,8 @@ dictionary, and (3) mecab python wrapper.
 You can run this script (under jacy/utils) independently, using the
 following pipeline.
 
-    $ echo "雨が降った．" | python jpn2yy.py
-    (0, 0, 1, <0:1>, 1, "雨", 0, "null", "名詞-一般:n-n" 1.0)(1, 1, 2, <1:2>, 1, "が", 0, "null", "助詞-格助詞-一般:n-n" 1.0)(2, 2, 3, <2:4>, 1, "降っ", 0, "null", "動詞-自立:五段・ラ行-連用タ接続" 1.0)(3, 3, 4, <4:5>, 1, "た", 0, "null", "助動詞:特殊・タ-基本形" 1.0)
+    $ echo "グッドマンが寝る。" | python utils/jpn2yy.py 
+    (0, 0, 1, <0:5>, 1, "グッドマン", 0, "null", "名詞-固有名詞-組織:n-n" 1.0)(1, 1, 2, <5:6>, 1, "が", 0, "null", "助詞-格助詞-一般:n-n" 1.0)(2, 2, 3, <6:8>, 1, "寝る", 0, "null", "動詞-自立:一段-基本形" 1.0)
 
 This YY code can be used as the input of ACE. Note that ACE uses the -y
 option for invoking the YY mode.
