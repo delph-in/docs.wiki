@@ -52,4 +52,12 @@ This YY code can be used as the input of ACE. Note that ACE uses the -y
 option for invoking the YY mode.
 
     $ ace -g ace/config.tdl -G jacy.dat
-    $ echo "雨が降った．" | python utils/jpn2yy.py | ace -g jacy.dat -y1Tf
+    $ echo "グッドマンが寝る。" | python utils/jpn2yy.py | ace -g jacy.dat -y1Tf 2>/dev/null
+    SENT: (yy mode)
+    [ LTOP: h0
+    INDEX: e2 [ e TENSE: pres MOOD: indicative PROG: - PERF: - ASPECT: default_aspect PASS: - SF: prop ]
+    RELS: < [ def_q_rel<0:5> LBL: h4 ARG0: x3 RSTR: h5 BODY: h6 ]
+     [ named_rel<0:5> LBL: h7 CARG: "グッドマン" ARG0: x3 ]
+     [ "_neru_v_rel"<6:8> LBL: h1 ARG0: e2 ARG1: x3 ] >
+    HCONS: < h0 qeq h1 h5 qeq h7 >
+    ICONS: < e2 non-topic x3 > ]
