@@ -4861,6 +4861,12 @@
     ensiadv\.com
     myvideoministry\.com
     socialrelation\.net
+    web-floors\.co\.uk/images/wholesalemacmakeup/
+    tobia\.ru/images/chaussuresbalenciaga/
+    ladylibertyflag\.com/images/monclerskijacket/
+    nombreenjapones\.org/images/hoganscarpeoutlet/
+    wineinmotionusa\.net/images/uggbootscanada/
+    bellaligna\.co\.il/images/wholesalemacmakeup/
 
     ## ===========================================================================================
     ## Please keep this comment at the end. Please note:
