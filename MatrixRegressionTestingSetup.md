@@ -31,7 +31,7 @@ downloadable [here](http://releases.ubuntu.com); or you can try the
 latest version [here](http://www.ubuntu.com/download/desktop))
 
 3\) Create an Ubuntu VirtualBox machine. Give it as much memory as you
-can, and you’ll need at least \~15GB of free space to get the right
+can, and you’ll need at least 15GB+ of free space to get the right
 software and run the regression tests. Once you have it ready, it is
 also advisable to increase the GPU RAM available to the VM (usually you
 can max this out). ([Windows
