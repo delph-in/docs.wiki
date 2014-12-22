@@ -36,11 +36,12 @@ bug, change the user limit to at least above 10,000. For instance, in
 Ubuntu, the limit can be changed by editing this file:
 /etc/security/limits.conf
 
-\* soft nofile 40000 \* hard nofile 40000
+    * soft nofile 40000
+    * hard nofile 40000
 
 Then, you can change it at the terminal:
 
-ulimit -n 40000
+    ulimit -n 40000
 
 ## Running Regression Tests
 
