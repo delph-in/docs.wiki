@@ -30,6 +30,18 @@ ACE, and other requirements. For a step by step guide to setting up a
 virtual machine that meets these requirements, see
 [MatrixRegressionTestingSetup](MatrixRegressionTestingSetup).
 
+Note if you try to run most or all of the tests in one command, a
+current bug results in all of the tests producing errors. To avoid this
+bug, change the user limit to at least above 10,000. For instance, in
+Ubuntu, the limit can be changed by editing this file:
+/etc/security/limits.conf
+
+\* soft nofile 40000 \* hard nofile 40000
+
+Then, you can change it at the terminal:
+
+ulimit -n 40000
+
 ## Running Regression Tests
 
 Before you can run the regression tests, you must make sure the
