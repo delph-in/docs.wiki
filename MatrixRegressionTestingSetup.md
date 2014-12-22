@@ -56,20 +56,33 @@ compatibility modules):
     sudo apt-get install subversion
     sudo apt-get install emacs
 
-7\) Download the LOGON tree (typically into \~/delphin/):
+7\) A bug in the current system causes regression tests to fail when
+running a certain number, about 260. To avoid this bug, the user limit
+can be increased to allow for more files to be open. In Ubuntu, the
+limit can be changed by appending the following to this file:
+/etc/security/limits.conf
+
+    * soft nofile 40000
+    * hard nofile 40000
+
+Then, you can change it at the terminal:
+
+    ulimit -n 40000
+
+8\) Download the LOGON tree (typically into \~/delphin/):
 
     cd ~/delphin/
     svn checkout http://svn.emmtee.net/trunk logon
 
-8\) Download [ACE](http://sweaglesw.org/linguistics/ace/)
+9\) Download [ACE](http://sweaglesw.org/linguistics/ace/)
 ([AceTop](AceTop))
 
-9\) Download the matrix:
+10\) Download the matrix:
 
     cd ~/delphin/
     svn co svn://lemur.ling.washington.edu/shared/matrix/(trunk|branches/my_branch)
 
-10\) Set the proper variables in \~/.bashrc (Make sure to customize the
+11\) Set the proper variables in \~/.bashrc (Make sure to customize the
 variable values to the location where these packages are actually stored
 on your system, and the proper branch if applicable) (also, make sure to
 reload your \~/.bashrc by either logging out/in, restarting your
@@ -87,10 +100,10 @@ terminal, or source \~/.bashrc:
     # Add ACE to PATH # Not necessary, but nice
     export PATH=$PATH:$ACEROOT
 
-11\) reload .bashrc, using either source \~/.bashrc, quitting and
+12\) reload .bashrc, using either source \~/.bashrc, quitting and
 re-opening the terminal, or logging out and back in.
 
-12\) Add the following to \~/.emacs to configure emacs:
+13\) Add the following to \~/.emacs to configure emacs:
 
     ;;; include LOGON-specific settings
     (if (getenv "LOGONROOT")
@@ -98,12 +111,12 @@ re-opening the terminal, or logging out and back in.
        (if (file-exists-p (format "%s/dot.emacs" logon))
         (load (format "%s/dot.emacs" logon) nil t t))))
 
-13\) Download the latest ISO table from SIL to your Grammar Matrix root
+14\) Download the latest ISO table from SIL to your Grammar Matrix root
 directory (e.g. \~/delphin/matrix )
 
     wget http://www.sil.org/iso639-3/iso-639-3_20120206.tab -O iso.tab
 
-14\) You should now be able to run the regression tests
+15\) You should now be able to run the regression tests
 ([MatrixRegressionTesting](MatrixRegressionTesting)):
 
     cd ~/delphin/matrix/trunk/
