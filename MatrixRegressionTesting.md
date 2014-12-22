@@ -43,6 +43,8 @@ Then, you can change it at the terminal:
 
     ulimit -n 40000
 
+Logout and login to initiate this change.
+
 ## Running Regression Tests
 
 Before you can run the regression tests, you must make sure the
