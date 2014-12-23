@@ -1,9 +1,10 @@
 # Overview
 
 The 11th DELPH-IN [Summit](SummitTop) will be held from Monday, August
-10, to Friday August 14, 2015, in or around NTU, Singapore (the week
-after HPSG 2015 (also in Singapore) and the week before [ACL
-2015](http://acl2015.org/) (in Beijing).
+3, to Friday August 7, 2015, in or around NTU, Singapore (the week after
+[ACL 2015](http://acl2015.org/) (in Beijing) and the week before [HPSG
+2015](http://compling.hss.ntu.edu.sg/events/2015-hpsg/) (also in
+Singapore). We encourage people to go to all three!
 
 ## Summit Program
 
