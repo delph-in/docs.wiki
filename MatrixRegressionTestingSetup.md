@@ -57,10 +57,10 @@ compatibility modules):
     sudo apt-get install emacs
 
 7\) A bug in the current system causes regression tests to fail when
-running a certain number, about 260. To avoid this bug, the user limit
-can be increased to allow for more files to be open. In Ubuntu, the
-limit can be changed by appending the following to this file:
-/etc/security/limits.conf
+running a certain number of tests consecutively, about 260. To avoid
+this bug, the user limit can be increased to allow for more files to be
+open at the same time. In Ubuntu, the limit can be changed by appending
+the following to this file: /etc/security/limits.conf
 
     * soft nofile 40000
     * hard nofile 40000
