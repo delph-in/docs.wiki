@@ -26,9 +26,9 @@ natively.
 
 1\) Install [VirtualBox](https://www.virtualbox.org)
 
-2\) Download the 64 bit Ubuntu (12.04 and 14.04 are good choices,
-downloadable [here](http://releases.ubuntu.com); or you can try the
-latest version [here](http://www.ubuntu.com/download/desktop))
+2\) Download a 64 bit version of Ubuntu 12.04+ (12.04 and 14.04 are good
+choices, downloadable [here](http://releases.ubuntu.com); or you can try
+the latest version [here](http://www.ubuntu.com/download/desktop))
 
 3\) Create an Ubuntu VirtualBox machine. Give it as much memory as you
 can, and you’ll need 20GB+ of storage space to get the right software
