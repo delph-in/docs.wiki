@@ -31,10 +31,10 @@ downloadable [here](http://releases.ubuntu.com); or you can try the
 latest version [here](http://www.ubuntu.com/download/desktop))
 
 3\) Create an Ubuntu VirtualBox machine. Give it as much memory as you
-can, and you’ll need at least 15GB+ of free space to get the right
-software and run the regression tests. Once you have it ready, it is
-also advisable to increase the GPU RAM available to the VM (usually you
-can max this out). ([Windows
+can, and you’ll need 20GB+ of storage space to get the right software
+and run the regression tests. Once you have it ready, it is also
+advisable to increase the GPU RAM available to the VM (usually you can
+max this out). ([Windows
 instructions](http://www.wikihow.com/Install-Ubuntu-on-VirtualBox), [Mac
 instructions](http://www.tuaw.com/2013/09/06/running-linux-on-your-mac-2013-edition))
 
