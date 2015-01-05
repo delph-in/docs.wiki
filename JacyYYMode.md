@@ -61,3 +61,26 @@ option for invoking the YY mode.
      [ "_neru_v_rel"<6:8> LBL: h1 ARG0: e2 ARG1: x3 ] >
     HCONS: < h0 qeq h1 h5 qeq h7 >
     ICONS: < e2 non-topic x3 > ]
+
+# YY Mode with ACE
+
+We can run jpn2yy.py with ACE and ART. In that case, the pipeline should
+be carefully described. The following is a sample
+(<http://stackoverflow.com/questions/1450393/how-do-you-read-from-stdin-in-python/7608205>).
+
+    if __name__ == '__main__':
+        import sys
+        while True:
+            line = ""
+            try:
+                line = sys.stdin.readline()
+            except (KeyboardInterrupt, IOError):
+                break
+            if not line: break
+            print line.strip()
+            sys.stdout.flush()
+
+Now, you can run the ART and ACE with the YY mode.
+
+    $ mkprof -s /path/to/skeleton /path/to/profile-to-write
+    $ art -Ya "python utils/jpn2yy.py | ace -g jacy.dat -y" /path/to/profile-to-write
