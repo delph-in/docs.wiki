@@ -36,8 +36,8 @@ The top level features on all signs are as follows:
     phrase structure rules, it is the daughters, for lexical rules, it
     is (logically) the input)
 
--   INFLECTED a binary feature which tracks whether a lexical item is
-    completely inflected.
+-   INFLECTED is a bundle of features ("FLAG" features) that track
+    whether required lexical rules have applied.
 
 In addition, phrases and lex-rules also have the following:
 
