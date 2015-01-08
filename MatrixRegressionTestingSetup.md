@@ -116,7 +116,7 @@ re-opening the terminal, or logging out and back in.
 14\) Download the latest ISO table from SIL to your Grammar Matrix root
 directory (e.g. \~/delphin/matrix )
 
-    wget http://www.sil.org/iso639-3/iso-639-3_20120206.tab -O iso.tab
+    wget http://www-01.sil.org/iso639-3/iso-639-3_20120206.tab -O iso.tab
 
 15\) You should now be able to run the regression tests
 ([MatrixRegressionTesting](MatrixRegressionTesting)):
