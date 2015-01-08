@@ -14,6 +14,14 @@ not have JAVA, you must install JAVA first (java1.7 or java1.8).
     $ sudo apt-get update
     $ sudo apt-get install oracle-java8-installer
 
+Please check out whether the java binary works on your machine.
+
+    $ which java
+    /usr/bin/java
+
+    $ java -version
+    java version "1.7.0_72"
+
 ## Stanford Word Segmenter
 
 <http://nlp.stanford.edu/software/segmenter.shtml#Download>
