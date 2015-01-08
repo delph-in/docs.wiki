@@ -5,9 +5,10 @@ POS-tagging the segmented sentences. These tools are not included in the
 Zhong repository, and users are responsible for downloading, installing,
 and setting up the tools.
 
-== java == The Stanford tools are all implemented in JAVA. So, if your
-machine does not have JAVA, you must install JAVA first (java1.7 or
-java1.8).
+## java
+
+The Stanford tools are all implemented in JAVA. So, if your machine does
+not have JAVA, you must install JAVA first (java1.7 or java1.8).
 
     $ sudo add-apt-repository ppa:webupd8team/java
     $ sudo apt-get update
