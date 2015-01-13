@@ -6,6 +6,8 @@ The Development Team for the Language Analysis Portal (LAP)
 
 -   [StephanOepen](StephanOepen)
 
+-   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
+
 -   [GardThomassen](/GardThomassen)
 
 -   [NikolayVazov](/NikolayVazov)
