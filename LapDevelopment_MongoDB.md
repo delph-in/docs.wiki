@@ -28,7 +28,7 @@ Finally, create a database user laportal with administrator rights:
       use admin
       db.addUser( { user: "laportal", pwd: "????????", roles: [ "userAdminAnyDatabase" ] } )
 
-# Starting, stopping and restarting the mongod process
+# Starting, Stopping, and Restarting the Database Server
 
       sudo /etc/init.d/mongod start|stop|restart
 
