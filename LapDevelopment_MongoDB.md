@@ -28,6 +28,10 @@ Finally, create a database user laportal with administrator rights:
       use admin
       db.addUser( { user: "laportal", pwd: "????????", roles: [ "userAdminAnyDatabase" ] } )
 
+# Starting, stopping and restarting the mongod process
+
+      sudo /etc/init.d/mongod start|stop|restart
+
 # LAP Store Configuration
 
 For the time being, at least, we assume that all annotations (by all LAP
