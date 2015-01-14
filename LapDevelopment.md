@@ -135,7 +135,9 @@ The LAP heart, in a sense, is an instance of the [Galaxy
 Framework](http://galaxyproject.org/), a software platform for
 data-intensive processing originally developed for applications in
 bio-informatics. Galaxy internally can be sub-divided into various
-components. Following are brief characteristics of some noteworthy ones:
+components. The LAP Galaxy instance resides in /home/laportal/galaxy/
+(on the front-end node, e.g. ps.hpc for development). Following are
+brief characteristics of some noteworthy ones:
 
 -   *Galaxy System User*: Galaxy runs as a non-priviliged user laportal
     (uid=226904) with Unix group laportal (gid=160632).
