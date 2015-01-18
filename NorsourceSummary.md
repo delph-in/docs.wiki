@@ -13,8 +13,8 @@
 | Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron, Tore Bruland, Elias Aamot, Mads Hustad |
 | Start date                  | 2002                                                                                |
 | Person-years to date        | 8                                                                                   |
-| Source available            | [NorsourceDownload](NorsourceDownload)                                              |
-| Documentation: publications | <http://www.ling.hf.ntnu.no/forskning/norsource/publications.html>                  |
+| Source available            |                                                                                     |
+| Documentation: publications | <http://www.typecraft.org/tc2wiki/Norwegian_HPSG_grammar_NorSource>                 |
 | Documentation online (link) | <http://www.typecraft.org/tc2wiki/Norwegian_HPSG_grammar_NorSource>                 |
 | Online demo (link)          | <http://regdili.hf.ntnu.no:8081/linguisticAce/parse>                                |
 | License                     | LGPLLR                                                                              |
