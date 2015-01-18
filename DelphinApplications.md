@@ -66,3 +66,10 @@ code, where available, but not limited to work that has been published.
 -   Kramer, Jared and Clara Gordon. 2014. Improvement of a Naive Bayes
     Sentiment Classifier Using MRS-Based Features. Proceedings of
     Starsem 2014.
+
+## Grammar Tutoring
+
+-   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
+    Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
+
+<http://regdili.hf.ntnu.no:8081/studentAce/parse>.
