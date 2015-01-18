@@ -80,6 +80,6 @@ code, where available, but not limited to work that has been published.
     lexicon. LREC 2014.
     <http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence>.
 
-## Simple lexically based POS-tagger
+## Simple lexically based POS-tagger for Norwegian
 
 -   <http://regdili.hf.ntnu.no:8081/webtagger/tagger>.
