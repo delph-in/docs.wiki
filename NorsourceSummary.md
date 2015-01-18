@@ -6,19 +6,19 @@
 
 # Grammar Summary for NorSource
 
-|                             |                                                                    |
-|:----------------------------|:-------------------------------------------------------------------|
-| **Grammar**                 | **Norwegian HPSG Resource Grammar**                                |
-| Language/Dialect            | Norwegian                                                          |
-| Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron                        |
-| Start date                  | 2002                                                               |
-| Person-years to date        | 3                                                                  |
-| Source available            | [NorsourceDownload](NorsourceDownload)                             |
-| Documentation: publications | <http://www.ling.hf.ntnu.no/forskning/norsource/publications.html> |
-| Documentation online (link) |                                                                    |
-| Online demo (link)          |                                                                    |
-| License                     | LGPLLR                                                             |
-| Version                     | CVS                                                                |
+|                             |                                                                                     |
+|:----------------------------|:------------------------------------------------------------------------------------|
+| **Grammar**                 | **Norwegian HPSG Resource Grammar**                                                 |
+| Language/Dialect            | Norwegian Bokmål                                                                    |
+| Authors                     | Lars Hellan, Dorothee Beermann, Ben Waldron, Tore Bruland, Elias Aamot, Mads Hustad |
+| Start date                  | 2002                                                                                |
+| Person-years to date        | 8                                                                                   |
+| Source available            | [NorsourceDownload](NorsourceDownload)                                              |
+| Documentation: publications | <http://www.ling.hf.ntnu.no/forskning/norsource/publications.html>                  |
+| Documentation online (link) | <http://www.typecraft.org/tc2wiki/Norwegian_HPSG_grammar_NorSource>                 |
+| Online demo (link)          | <http://regdili.hf.ntnu.no:8081/linguisticAce/parse>                                |
+| License                     | LGPLLR                                                                              |
+| Version                     | CVS                                                                                 |
 
 |                                  |       |
 |----------------------------------|------:|
