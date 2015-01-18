@@ -18,7 +18,7 @@
 | Documentation online (link) | <http://www.typecraft.org/tc2wiki/Norwegian_HPSG_grammar_NorSource>                 |
 | Online demo (link)          | <http://regdili.hf.ntnu.no:8081/linguisticAce/parse>                                |
 | License                     | LGPLLR                                                                              |
-| Version                     | CVS                                                                                 |
+| Version                     | 1.0                                                                                 |
 
 |                                  |       |
 |----------------------------------|------:|
