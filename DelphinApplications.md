@@ -79,3 +79,7 @@ code, where available, but not limited to work that has been published.
     Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
     lexicon. LREC 2014.
     <http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence>.
+
+## Simple lexically based POS-tagger
+
+-   <http://regdili.hf.ntnu.no:8081/webtagger/tagger>.
