@@ -13,7 +13,7 @@ generating metadata.
 | [LXGram](/GrammarCatalogue#LXGram)                      | Portuguese                                             | [AntonioBranco](AntonioBranco)          |
 | [KRG](/GrammarCatalogue#KRG)                            | Korean                                                 | [JongBokKim](JongBokKim)                |
 | [MGRG](/GrammarCatalogue#MGRG)                          | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
-| [NorSource](NorsourceTop)                               | Norwegian                                              | Lars Hellan                             |
+| [NorSource](NorsourceTop)                               | Norwegian                                              | [LarsHellan](/LarsHellan)               |
 | [G-CLIMB German](/GrammarCatalogue#GMC)                 | German                                                 | [AntskeFokkens](AntskeFokkens)          |
 | *Treebank-trained grammars*                             |                                                        |                                         |
 | [Cheetah](/GrammarCatalogue#Cheetah)                    | German                                                 | [BartCramer](BartCramer)                |
