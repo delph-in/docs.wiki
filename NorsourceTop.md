@@ -38,6 +38,83 @@ See web access at <http://regdili.hf.ntnu.no:8081/webtagger/tagger>.
 
 ## Some Papers
 
+2014: Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M. Marimon
+(2014) [MultiVal](/MultiVal): Towards a multilingual valence lexicon.
+LREC 2014.
+
+2013 Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
+Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
+
+2012: Hellan, L., D. Beermann. Semantics of Spatial Prepositions in the
+Grammar [NorSource](/NorSource). Paper presented at ‘Meaning of P’,
+Ruhr-Universität Bochum, Nov 2012.
+
+2008: Hellan, L. From Grammar-Independent Construction Enumeration to
+Lexical Types in Computational Grammars. Paper presented at COLING,
+Workshop on Grammar Engineering Across Frameworks (GEAF) Manchester,
+August 2008 (<http://www.aclweb.org/anthology-new/W/W08/#1700>).
+
+2007a: Hellan, L. On 'Deep Evaluation' for Individual Computational
+Grammars and for Cross-Framework Comparison. In: T.H. King and E. M.
+Bender (eds) Proceedings of the GEAF 2007 Workshop. CSLI Studies in
+Computational Linguistics ONLINE. CSLI Publications.
+<http://csli-publications.stanford.edu/>
+
+2007b: Hellan, L. Representing clause-internal binding in an HPSG/LKB
+grammar. In Branco, A. (ed) Proceedings from DARC 2007 (Discourse
+Anaphora Resolution Conference), Lagos.
+
+2006: Hellan, L. and Dorothee Beermann. Word Sense and Semantic
+Disambiguation of Constructions in a Deep Processing Grammar.
+Proceedings of the 5th International Conference on Language Resources
+and Evaluation (LREC 2006). Paris, France: European Language Resources
+Association 2006 ISBN 2-9517408-2-4.
+
+2005a: Hellan, L. and Dorothee Beermann. The\`specifier' in an HPSG
+grammar implementation of Norwegian.Proceedings of the 15th NODALIDA
+conference, Joensuu 2005 ed. by S. Werner Ling@JoY: University of
+Joensuu electronic publications in linguistics and language technology
+1. Joensuu 2006
+
+2005b. Hellan, L. Implementing Norwegian Reflexives in an HPSG Grammar.
+In St. Müller (ed) Proceedings of the 12th International Conference on
+Head-Driven Phrase Structure Grammar . CSLI Publications, Stanford.
+(<http://csli-publications.stanford.edu/>)
+
+2005c. Hellan, L. and Dorothee Beermann. Classification of Prepositional
+Senses for Deep Grammar Applications. In: Valia Kordoni and Aline
+Villavicencio (eds.): Proceedings of the 2nd ACL-Sigsem Workshop on The
+Linguistic Dimensions of Prepositions and their Use in Computational
+Linguistics Formalisms and Applications, Colchester, United Kingdom,
+ACL-Sigsem, 2005
+
+2004a: Dorothee Beermann, Jon Atle Gulla, Hellan, L., and Atle Prange.
+Trailfinder: a case study in extracting spatial information using deep
+language processing. In Ton van der Wouden, Michaela Poss, Hilke
+Reckman, and Crit Cremers (eds) Computational Linguistics in the
+Netherlands 2004: Selected papers from the fifteenth CLIN meeting, pp.
+121-131, Leiden, Netherlands, 2004.
+
+2004b: Dorothee Beermann and Hellan, L. A treatment of directionals in
+two implemented HPSG grammars. In Stefan Müller (ed) Proceedings of the
+HPSG04 Conference, Katholieke Universiteit Leuven. CSLI Publications,
+355-377. (<http://csli-publications.stanford.edu/>)
+
+2004c: Hellan, L., Dorothee Beermann, Berthold Crysmann, Petter
+Haugereid, Dario Gonella, Daniela Kurz, Giampaolo Mazzini, Oliver
+Plaehn, and Melanie Siegel. DEEPTHOUGHT deliverable 5.10. Technical
+report, The DEEPTHOUGHT consortium. 2003a. [NorSource](/NorSource): an
+introduction. Ms, NTNU.
+
+2003b: Hellan, L. and P. Haugereid. The [NorSource](/NorSource) Grammar
+- an excercise in the Matrix Grammar building design. In: Emily Bender,
+Dan Flickinger, Frederik Fouvry, and Melanie Siegel (eds) Proceedings of
+Workshop on Ideas and Strategies for Multilingual Grammar Engineering,
+ESSLLI 2003.
+
+1989, Hellan, L., L. Johnsen and A. Pitz. 1989. TROLL. Ms., Univ. of
+Trondheim.
+
 -   Lars Hellan (2005) [Implementing Norwegian Reflexives in an HPSG
     Grammar](http://csli-publications.stanford.edu/HPSG/6/hellan.pdf)
 
