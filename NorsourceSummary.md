@@ -1,8 +1,8 @@
 # Grammar Summary for NorSource
 
-|             |                                                                            |
-|:------------|:---------------------------------------------------------------------------|
-| **Grammar** | **[NorSource](http://www.ling.hf.ntnu.no/forskning/norsource/index.html)** |
+|             |     |
+|:------------|:----|
+| **Grammar** |     |
 
 # Grammar Summary for NorSource
 
