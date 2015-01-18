@@ -26,8 +26,9 @@ essence, the valence code used in verbal lexical types is expanded to
 alternative and more easily inspectable formats, and the verb lexicons
 of the languages involved are imported into a database organized
 according to the newer codes, and searchable in terms of these codes.
-See web access at Multilingual Verb Valence Lexicon, and for
-description, Hellan and Bruland 2013, and Hellan et al. 2014.
+See web access at
+<http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence>,
+and for description, Hellan and Bruland 2013, and Hellan et al. 2014.
 
 C. An initial version of a POS-tagger of Norwegian, reflecting the
 lexical inventory of the grammar, which amounts to appx. 85000 lexical
