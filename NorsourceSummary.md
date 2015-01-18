@@ -1,8 +1,8 @@
 # Grammar Summary for NorSource
 
-|             |                                                                         |
-|:------------|-------------------------------------------------------------------------|
-| **Grammar** | <http://regdili.hf.ntnu.no:8081/linguisticAce/parse%7C%7C%7C%7C%3C(%3E> |
+|             |                                                                   |
+|:------------|-------------------------------------------------------------------|
+| **Grammar** | <http://regdili.hf.ntnu.no:8081/linguisticAce/parse%7C%7C%3C(%3E> |
 
 # Grammar Summary for NorSource
 
