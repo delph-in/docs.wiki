@@ -5,7 +5,7 @@ Norsource is an HPSG-based grammar of Norwegian developed at NTNU.
 -   [Grammar Summary](NorsourceSummary)
 
 -   [External
-    Homepage](http://www.ling.hf.ntnu.no/forskning/norsource/index.html)
+    Homepage](http://www.typecraft.org/tc2wiki/Norwegian_HPSG_grammar_NorSource)
 
 -   Used in the Norwegian/Japanese MT system [Noja](NoJa)
 
