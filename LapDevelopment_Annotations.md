@@ -84,9 +84,19 @@ workflow (HunPos and MaltParser), the receipt comprises
 
 Each layer of annotations, as named by its ‘universally’ unique
 identifier (UUID), corresponds to a collection in the database. Using
-the interactive mongo shell, collections can be inspected:
+the mongo shell, collections can be inspected interactively.
 
-    > db["641b33be-a080-11e4-9fa2-00259074dbc0.graph"].find().pretty()
+According to the LAF philosophy, there are two distinct types of
+collections, *media* records and *graph* records:
+
+      > db["641b309e-a080-11e4-9fa2-00259074dbc0.media"].find().pretty()
+      {
+        "_id" : ObjectId("54be152a3ac8eb0487b71729"),
+        "data" : "The cat chased the dog.\nFido barked.\n",
+        "type" : "main"
+      }
+
+      > db["641b33be-a080-11e4-9fa2-00259074dbc0.graph"].find().pretty()
       {
         "_id" : ObjectId("54be152b3ac8eb0487b7172a"),
         "origin" : "tokenizer",
