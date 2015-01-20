@@ -20,7 +20,61 @@ of annotation records).
 Following are the annotation recorded in LAP Store when processing the
 default English Dependency Parsing workflow, which in January 2015
 comprised tokenizer, REPP, HunPos, and MaltParser. We assume the
-following toy input file
+following input file (toy.txt):
 
       The cat chased the dog.
       Fido barked.
+
+In general, each of the four components in the workflow will take one
+input file and one output files, where output files are *receipts* for
+annotation records added to LAP Store, and the output receipt of one
+component typically serves as the input specification for the following
+component in a pipeline workflow.
+
+Segmentation of toy.txt generates the following receipt:
+
+      {
+        "id": "641b309e-a080-11e4-9fa2-00259074dbc0",
+        "annotations": {
+          "sentence": {
+            "tokenizer": "641b33be-a080-11e4-9fa2-00259074dbc0"
+          }
+        }
+      }
+
+Tokenization of these segments, in turn, generates the following
+receipt:
+
+      {
+        "id": "641b309e-a080-11e4-9fa2-00259074dbc0",
+        "annotations": {
+          "token": {
+            "repp": "7508ae86-a080-11e4-baab-00259074dbc0"
+          },
+          "sentence": {
+            "tokenizer": "641b33be-a080-11e4-9fa2-00259074dbc0"
+          }
+        }
+      }
+
+as is evident from this example, layers of annotation accumlate in the
+receipts. After completion of the remaining two components in the
+workflow (HunPos and MaltParser), the receipt comprises
+
+      {
+        "id": "641b309e-a080-11e4-9fa2-00259074dbc0",
+        "annotations": {
+          "pos_tag": {
+            "hunpos": "88b980d6-a080-11e4-a9d8-00259074dbc0"
+          },
+          "token": {
+            "repp": "7508ae86-a080-11e4-baab-00259074dbc0"
+          },
+          "dep_parser": {
+            "maltparser": "aeaaa5a4-a080-11e4-83b5-00259074a29c"
+          },
+          "sentence": {
+            "tokenizer": "641b33be-a080-11e4-9fa2-00259074dbc0"
+          }
+        }
+      }
