@@ -87,60 +87,52 @@ identifier (UUID), corresponds to a collection in the database. Using
 the interactive mongo shell, collections can be inspected:
 
     > db["641b33be-a080-11e4-9fa2-00259074dbc0.graph"].find().pretty()
-    {
-      "_id" : ObjectId("54be152b3ac8eb0487b7172a"),
-      "origin" : "tokenizer",
-      "index" : 0,
-      "anchors" : [ 0, 23 ],
-      "type" : "region",
-      "id" : "tokenizer-r1"
-    }
-    {
-      "_id" : ObjectId("54be152b3ac8eb0487b7172b"),
-      "origin" : "tokenizer",
-      "index" : 0,
-      "out_edges" : [ ],
-      "links" : [ "tokenizer-r1" ],
-      "annotation_spaces" : [ "tokenizer" ],
-      "type" : "node",
-      "id" : "tokenizer-n1",
-            "in_edges" : [ ],
-            "annotations" : {
-                    "tokenizer" : {
-                            "class" : "sentence",
-                            "label" : "The cat chased the dog."
-                    }
-            }
-    }
-    {
-            "_id" : ObjectId("54be152b3ac8eb0487b7172c"),
-            "origin" : "tokenizer",
-            "index" : 1,
-            "anchors" : [
-                    24,
-                    36
-            ],
-            "type" : "region",
-            "id" : "tokenizer-r2"
-    }
-    {
-            "_id" : ObjectId("54be152b3ac8eb0487b7172d"),
-            "origin" : "tokenizer",
-            "index" : 1,
-            "out_edges" : [ ],
-            "links" : [
-                    "tokenizer-r2"
-            ],
-            "annotation_spaces" : [
-                    "tokenizer"
-            ],
-            "type" : "node",
-            "id" : "tokenizer-n2",
-            "in_edges" : [ ],
-            "annotations" : {
-                    "tokenizer" : {
-                            "class" : "sentence",
-                            "label" : "Fido barked."
-                    }
-            }
-    }
+      {
+        "_id" : ObjectId("54be152b3ac8eb0487b7172a"),
+        "origin" : "tokenizer",
+        "index" : 0,
+        "anchors" : [ 0, 23 ],
+        "type" : "region",
+        "id" : "tokenizer-r1"
+      }
+      {
+        "_id" : ObjectId("54be152b3ac8eb0487b7172b"),
+        "origin" : "tokenizer",
+        "index" : 0,
+        "out_edges" : [ ],
+        "links" : [ "tokenizer-r1" ],
+        "annotation_spaces" : [ "tokenizer" ],
+        "type" : "node",
+        "id" : "tokenizer-n1",
+        "annotations" : {
+          "tokenizer" : {
+            "class" : "sentence",
+            "label" : "The cat chased the dog."
+          }
+        }
+      }
+      {
+        "_id" : ObjectId("54be152b3ac8eb0487b7172c"),
+        "origin" : "tokenizer",
+        "index" : 1,
+        "anchors" : [ 24, 36 ],
+        "type" : "region",
+        "id" : "tokenizer-r2"
+      }
+      {
+        "_id" : ObjectId("54be152b3ac8eb0487b7172d"),
+        "origin" : "tokenizer",
+        "index" : 1,
+        "out_edges" : [ ],
+        "links" : [ "tokenizer-r2" ],
+        "annotation_spaces" : [ "tokenizer" ],
+        "type" : "node",
+        "id" : "tokenizer-n2",
+        "in_edges" : [ ],
+        "annotations" : {
+          "tokenizer" : {
+            "class" : "sentence",
+            "label" : "Fido barked."
+          }
+        }
+      }
