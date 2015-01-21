@@ -2,6 +2,11 @@ This guide assumes a checkout of <http://svn.emmtee.net/lap/trunk> to
 somewhere sensible. If your setup is different, some things will
 necessarily have to change.
 
+Users who prefer git can install git-svn (package git-svn on Ubuntu) and
+interact with the SVN using git with this command:
+
+      git svn clone --prefix=origin/ --no-minimize-url --stdlayout http://svn.emmtee.net/lap/
+
 # Bash setup
 
 Add the following to your .bashrc and re-source it (or start a fresh
