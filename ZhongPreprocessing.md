@@ -68,7 +68,7 @@ is build on NLTK.
 <!-- -->
 
     $ sudo easy_install pip
-    $ run sudo pip install -U nltk
+    $ sudo pip install -U nltk
 
 You can test installation, using
 
