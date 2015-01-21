@@ -10,6 +10,10 @@ However, as these pages can be viewed by the public (including
 unregistered wiki users), sensitive or private information (e.g.
 passwords) should not be posted here.
 
+Users who prefer git can install git-svn (package git-svn on Ubuntu) and
+interact with the SVN using git with this command:
+git svn clone --prefix=origin/ --no-minimize-url --stdlayout http://svn.emmtee.net/lap/
+
 # General Principles
 
 All components beyond the basic operating system that determine LAP
