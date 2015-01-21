@@ -48,7 +48,7 @@ example,
 Note that the sentences in \[item\] are assumed to be segmented. The
 segmetation can be carried out using the following command.
 
-    $ $STANFORD_SEGMENTER_PATH/segment.sh ctb PATH/OF/INPUT_FILE UTF-8 0 > PATH/OF/OUTPUT_FILE
+    $STANFORD_SEGMENTER_PATH/segment.sh ctb PATH/OF/INPUT_FILE UTF-8 0 > PATH/OF/OUTPUT_FILE
 
 You can create the basic profile using the output of the command above.
 
