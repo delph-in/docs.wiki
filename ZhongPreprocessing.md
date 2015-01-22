@@ -83,4 +83,7 @@ NLTK.
     $ python
     >>>  from nltk.tag.stanford import POSTagger
 
-You can install nltk.tag.stanford answering the query.
+You can install nltk.tag.stanford answering the query. In addition, you
+may want to register JAVAHOME in your bashrc, too. For example,
+
+    export JAVAHOME=/usr/bin/java
