@@ -27,6 +27,31 @@ The full reference and .bib entry can be found
 [here](/MatrixDoc/Lexicon#References). The adjectives and copulas were
 added as part of Trimble 2014 (forthcoming).
 
+# Table of Contents
+
+-   [Options](/MatrixDoc/Lexicon#Options)
+
+    -   [General Information](/MatrixDoc/Lexicon#General)
+
+    -   [Nouns](/MatrixDoc/Lexicon#Nouns)
+
+    -   [Verbs](/MatrixDoc/Lexicon#Verbs)
+
+    -   [Adjectives](/MatrixDoc/Lexicon#Adjectives)
+
+    -   [Auxiliaries](/MatrixDoc/Lexicon#Auxiliaries)
+
+    -   [Copulas](/MatrixDoc/Lexicon#Copulas)
+
+    -   [Determiners](/MatrixDoc/Lexicon#Determiners)
+
+    -   [Case Marking
+        Adpositions](/MatrixDoc/Lexicon#Case_Marking_Adpositions)
+
+-   [Analyses](/MatrixDoc/Lexicon#Analyses)
+
+-   [References](/MatrixDoc/Lexicon#References)
+
 # Options
 
 ## General
