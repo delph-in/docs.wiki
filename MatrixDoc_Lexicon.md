@@ -1744,11 +1744,6 @@ takes NPs (not Ns) as an argument. Note that these adpositions are pure
 case-markers, they do not assign CASE to their NP complement, but they
 share a CASE value with the noun they are combined with.
 
-# Upcoming Work
-
-The lexicon will soon be extended to cover modification. This will
-include adpositions, adjectives and possibly adverbs.
-
 # References
 
 Delancey, S. (2009). [Bipartite Verbs in Languages of Western North
