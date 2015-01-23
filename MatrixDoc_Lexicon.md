@@ -632,14 +632,14 @@ following:
     Type name: regular-both
     supertype: regular-attributive
 
-    NounType 2
+    AdjType 2
     Type name: regular-attributive
     This adjective is attributive.
 
-The past verb will inherit the property Behavoir:attributive from the
-future verb, but have the additional property of Behavoir:both from its
-own definition. This results in an ill-defined type, and should be
-avoided.
+The regular-both adjective will inherit the property
+Behavoir:attributive from the regular-attributive adjective, but have
+the additional property of Behavoir:both from its own definition. This
+results in an ill-defined type, and should be avoided.
 
 There is a bug report for this problem, but it is extremely hard to
 implement so that it works at the time of validation. So for now and the
@@ -824,6 +824,9 @@ to the conventions of starting with \_ and ending adjectival relations
 by \_a\_rel.
 
 ### Morphotactic Constraints
+
+**NOTE**: morphotactic constraints on adjectives are still under
+development and may not work as intended.
 
 This part of the lexicon library allows you to define interactions with
 morphotactics, which morphemes are required and which are forbidden to
@@ -1040,7 +1043,150 @@ rule was selected).
 
 ## Copulas
 
-Coming soon!
+**NOTE** Currently, the Grammar Matrix customization system only
+supports copulas with adjectival complements. However, if these sorts of
+copulas fit your needs for other complement types, you can use the
+Grammar Matrix customization system to define your copula types and
+lexical items, and then edit the output grammar.
+
+The following values can be defined on Copulas.
+
+-   Type name
+-   Supertypes
+-   Complement Types
+-   Features (name, value, specified on)
+-   Stems (Spelling Predicate)
+-   Morphotactic constraints
+
+Each of these is covered in detail below.
+
+### Type Name
+
+Defines the name of the class of copulas (similar to nouns and verbs).
+It should be noted that:
+
+-   The suffix *-cop-lex* will be added to the given name, e.g.
+    *regular* becomes *regular-cop-lex* and *regular-copula*,
+    *regular-copula-cop-lex*
+
+-   Copula types without a type name will be numbered: *cop1-cop-lex*,
+    *cop2-cop-lex*, etc.
+
+-   Good engineering style: pick transparent names, such as
+    *regular-adj-comp-1st-sg* or *irregular-2nd-pl*.
+
+### Supertypes
+
+This dropbox allows you to select supertypes of the copula-class. The
+dropbox will contain all other copula types you have defined, the order
+is not relevant. You can select several supertypes. This is useful when
+defining agreement features, such as gender or number.
+
+An adjective inherits the feature values of its supertype. For instance:
+
+-   cop\_type1 has the feature value \[ GENDER masculine \] on the
+    subject
+-   cop\_type2 has the feature value \[ GENDER feminine \] on the
+    subject
+-   cop\_type3 has the feature value \[ NUMBER singular \] on the
+    subject
+-   cop\_type4 has the feature value \[ NUMBER plural \] on the subject
+-   cop\_type5 has supertypes cop\_type1 and cop\_type3
+-   cop\_type6 has supertypes cop\_type2 and cop\_type3
+-   cop\_type7 has supertype cop\_type4
+
+In the resulting grammar, there will be three *leaf* copula types, one
+for each of the possible combinations of the two two-valued features,
+which can easily have lexical instances (lexicon entries) added to.
+Doing this helps the grammar remain structured, and to easily place
+additional constraints on types, say if it is discovered that plural
+nouns are inherently feminine.
+
+Next to **Copula Types**, you find a(n experimental) link saying
+*visualize copula hierarchy*. It will display the supertype relations
+that are defined at that moment as a hierarchy.
+
+Cycles of inheritance are not allowed (and they do not make sense
+anyway). So if cop\_type2 is a supertype of cop\_type1, cop\_type1 may
+not be a supertype of cop\_type2. Note that the supertype-subtype
+relation is transitive, so if *a := b* indicates a supertype relation
+where *b* is supertype of *a*, the following is forbidden as well:
+
+    a := b.
+    b := c.
+    c := a.
+
+In the supertype hierarchy above, *c* is a supertype of *a* through *b*.
+So *a* cannot be a supertype of *c*
+
+**CAREFUL!!!!!!**
+
+Validation does not check whether constraints on supertypes and subtypes
+are compatible. This means that grammars with such errors can be created
+by the customization system, **but they will not load in lkb and cannot
+be compiled to work with PET or ACE**. An example of this would be the
+following:
+
+    CopType 1
+    Type name: regular-adj-comp-pl
+    supertype: regular-adj-comp-sg
+
+    CopType 2
+    Type name: regular-adj-comp-sg
+    This copula constrains its subject to be singular.
+
+The regular-adj-comp-pl copula will inherit the property
+Feature:subject:singular from the regular-adj-comp-sg copula, but have
+the additional property of Feature:subject:plural from its own
+definition. This results in an ill-defined type, and should be avoided.
+
+There is a bug report for this problem, but it is extremely hard to
+implement so that it works at the time of validation. So for now and the
+near future: **pay attention while defining inheritance!**
+
+### Complement Type
+
+Choose the part of speech type that can appear as a complement to this
+copula type. Options are *NPs*, or Noun Phrases; *PPs*, or Prepositional
+Phrases; and *APs*, or Adjective Phrases. Currently, the only available
+option is *APs*, which generates a copula type in the output grammar
+with its complement constrained to be an adjective.
+
+### Features
+
+### Stems
+
+Here you can define the actual stems of copulas belonging to a given
+class. You can add as many stems per auxiliary class as you want.
+
+Copulas are analyzed as having empty semantics, so there is not an
+option for copula predicates.
+
+### Morphotactic Constraints
+
+**NOTE**: morphotactic constraints on copulas are still under
+development and may not work as intended.
+
+This part of the lexicon library allows you to define interactions with
+morphotactics, which morphemes are required and which are forbidden to
+combine with a given lexical type.
+
+When you click either of the buttons, a constraint description appears
+with a drop-down menu. The position classes and morphological rules
+defined for verbs on the [Morphology
+page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=morphology)
+appear in the drop-down. Select a class to define the constraint. You
+can define as many constraints as necessary.
+
+A Require constraint makes sure the lexical item is only accepted as a
+word after combining with a morpheme belonging to the selected position
+class or an instance of the selected lexical rule (depending on whether
+a position class or lexical rule was selected).
+
+A Forbid constraint makes sure the lexical item cannot combine with a
+morpheme belonging to the selected position class or an instance of the
+selected lexical rule (depending on whether a position class or lexical
+rule was selected).
 
 ## Determiners
 
