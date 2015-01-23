@@ -1,11 +1,5 @@
 # Documentation for the Grammar Matrix Customization Lexicon Library
 
-### Note
-
-There are additions to this page that are a work in progress regarding
-the upcoming adjective library. Notes about the adjective library may
-not be live yet.
-
 # Introduction
 
 This document explains how to fill out the [Lexicon
