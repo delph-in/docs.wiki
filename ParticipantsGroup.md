@@ -32,6 +32,8 @@ asterisk), so as to not interfere with access control.
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
+-   [ChrisCurtis](ChrisCurtis)
+
 -   [RebeccaDridan](RebeccaDridan)
 
 -   [GuyEmerson](GuyEmerson)
