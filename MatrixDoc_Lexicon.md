@@ -727,7 +727,12 @@ defined for nouns or both to the NPs.
 
 **Note** that *both positions* is typologically more common, and *both
 positions* can and **should** be used for attributive only or
-predicative only adjectives.
+predicative only adjectives. The options *the modified noun* and *the
+subject* are for cases where the adjective can appear in either position
+but only agrees with one position, or agrees differently with each
+argument. For instance, German adjectives only agree in attributive
+constructions, so they might be specified to agree with *the modified
+noun* as opposed to *both positions*.
 
 Select the feature you want to specify from the left drop-box.
 Appropriate values will appear in the right drop-box. Each value is
@@ -737,9 +742,9 @@ behavior as not specifying a feature value pair at all). Assign the
 feature value pair to the appropriate element, keeping in mind the
 comments made above.
 
-If you select more than one value for a feature, the verb class will
-assign an underspecified value to the feature that may unify with any of
-the selected values. The customization system will adapt the type
+If you select more than one value for a feature, the adjective class
+will assign an underspecified value to the feature that may unify with
+any of the selected values. The customization system will adapt the type
 hierarchy of the feature value accordingly. See the [analysis
 section](/MatrixDoc/Lexicon#A_Features_Analyses) for an example of the
 impact on the type hierarchy.
