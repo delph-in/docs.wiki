@@ -28,14 +28,30 @@ The full references can be found
 
 ## General
 
-The morphology page morphotactic properties for nouns, verbs and
-determiners can be defined. The library allows you to define the
-position of the morphemes and grammatical properties associated to it.
-It does not cover morphophonological phenomena.
+The morphology page morphotactic properties for nouns, verbs,
+adjectives, copulas, and determiners can be defined. The library allows
+you to define the position of the morphemes and grammatical properties
+associated to it. It does not cover morphophonological phenomena.
+
+The general analysis of inflection posits a stem defined on the Lexicon
+page, position classes which define a minimal set of affixes, a
+hierarchy of lexical rule types which define features, and a collection
+of affixes, known as lexical rule instances. Notably, different lexical
+rules might have homophonous lexical rule instances.
+
+For each of nouns, verbs, adjectives, copulas, and determiners, users
+can define multiple position classes, a hierarchy of lexical rule types
+for each position class, and lexical rules instances for each hierarchy.
+Different options are available for position classes and lexical rule
+types for each part of speech type. See below for details.
 
 ## Noun Inflection
 
 ## Verb Inflection
+
+## Adjective Inflection
+
+## Copula Inflection
 
 ## Determiner Inflection
 
