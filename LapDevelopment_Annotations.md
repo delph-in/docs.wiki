@@ -166,42 +166,42 @@ Some fields are common to all record types:
 
 -   **id**:*String* - The LAF record id that follows the strategy in the
     LAF literature: *&lt;annotator
-    name&gt;*-*&lt;r\|n\|e&gt;**'&lt;index&gt;***, e.g. tokenizer-r1
+    name&gt;*-*&lt;r\|n\|e&gt;*&lt;index&gt;*, e.g. tokenizer-r1*
 
--   index**:*int* - index used for sorting**
+-   **index**:int *- index used for sorting*
 
--   origin**:*string* - identifier for the LAP tool that produced the
-    annotation**
+-   **origin**:string *- identifier for the LAP tool that produced the
+    annotation*
 
 Region-specific:
 
--   anchors**:\[*int*, *int*\] - string offsets into the media record,
-    i.e. start and end offset**
+-   **anchors**:\[int*,* int*\] - string offsets into the media record,
+    i.e. start and end offset*
 
 Node-specific:
 
--   in\_edges**:\[\] - list of incoming edges**
+-   **in\_edges**:\[\] - list of incoming edges
 
--   out\_edges**:\[\] - list of outgoing edges**
+-   **out\_edges**:\[\] - list of outgoing edges
 
--   annotation\_spaces**:\[\] - list of annotations associated to this
+-   **annotation\_spaces**:\[\] - list of annotations associated to this
     node (never used internally yet, since we operate with one node
-    collection per annotator)**
+    collection per annotator)
 
--   annotations**:{} - dictionary of feature structures containing the
+-   **annotations**:{} - dictionary of feature structures containing the
     actual annotation and its class (Note that currently there is always
-    one annotation per node)**
+    one annotation per node)
 
--   links**:\[\] - a list of links to the region described by the
+-   **links**:\[\] - a list of links to the region described by the
     annotation in the node (where applicable, i.e. for ‘segmenting’
-    tools)**
+    tools)
 
 Edge-specific
 
--   from**:**id **- the id of the parent node**
+-   **from**:**id** - the id of the parent node
 
--   to**:**id **- the id of the child node**
+-   **to**:**id** - the id of the child node
 
--   Note that edges also have annotation\_spaces **and** annotations**,
-    though LAF maintains that these should not be used in the same way
-    as their node counterparts on nodes.**
+-   Note that edges also have **annotation\_spaces** and
+    **annotations**, though LAF maintains that these should not be used
+    in the same way as their node counterparts on nodes.
