@@ -96,123 +96,112 @@ collections, *media* records and *graph* records:
         "type" : "main"
       }
 
-Graph collections contain records of different *types*: regions, nodes
-and edges. *Tokenizer* is a segmenting tool, and produces both regions
-and nodes. Regions:
+Graph collections contain records of different types, viz. *regions*,
+*nodes*, and *edges*. Tokenizer is a segmenting tool and produces both
+regions and nodes, e.g. the following regions:
 
       > db["641b33be-a080-11e4-9fa2-00259074dbc0"]['graph'].find({'type': 'region'}).sort({"index": 1}).pretty()
-      {
-          "_id" : ObjectId("54be152b3ac8eb0487b7172a"),
-          "origin" : "tokenizer",
-          "index" : 0,
-          "anchors" : [
-              0,
-              23
-          ],
-          "type" : "region",
-          "id" : "tokenizer-r1"
+     {
+        "_id" : ObjectId("54be152b3ac8eb0487b7172a"),
+        "origin" : "tokenizer",
+        "index" : 0,
+        "anchors" : [ 0, 23 ],
+        "type" : "region",
+        "id" : "tokenizer-r1"
       }
       {
-          "_id" : ObjectId("54be152b3ac8eb0487b7172c"),
-          "origin" : "tokenizer",
-          "index" : 1,
-          "anchors" : [
-              24,
-              36
-          ],
-          "type" : "region",
-          "id" : "tokenizer-r2"
+        "_id" : ObjectId("54be152b3ac8eb0487b7172c"),
+        "origin" : "tokenizer",
+        "index" : 1,
+        "anchors" : [ 24, 36 ],
+        "type" : "region",
+        "id" : "tokenizer-r2"
       }
 
-Nodes:
+And, corresponding to each region (in this case), the following two
+nodes:
 
       > db["641b33be-a080-11e4-9fa2-00259074dbc0"]['graph'].find({'type': 'node'}).sort({"index": 1}).pretty()
       {
-          "_id" : ObjectId("54be152b3ac8eb0487b7172b"),
-          "origin" : "tokenizer",
-          "index" : 0,
-          "out_edges" : [ ],
-          "links" : [
-              "tokenizer-r1"
-          ],
-          "annotation_spaces" : [
-              "tokenizer"
-          ],
-          "type" : "node",
-          "id" : "tokenizer-n1",
-          "in_edges" : [ ],
-          "annotations" : {
-              "tokenizer" : {
-                  "class" : "sentence",
-                  "label" : "The cat chased the dog."
-              }
+        "_id" : ObjectId("54be152b3ac8eb0487b7172b"),
+        "origin" : "tokenizer",
+        "index" : 0,
+        "out_edges" : [ ],
+        "links" : [ "tokenizer-r1" ],
+        "annotation_spaces" : [ "tokenizer" ],
+        "type" : "node",
+        "id" : "tokenizer-n1",
+        "in_edges" : [ ],
+        "annotations" : {
+          "tokenizer" : {
+            "class" : "sentence",
+            "label" : "The cat chased the dog."
           }
+        }
       }
       {
-          "_id" : ObjectId("54be152b3ac8eb0487b7172d"),
-          "origin" : "tokenizer",
-          "index" : 1,
-          "out_edges" : [ ],
-          "links" : [
-              "tokenizer-r2"
-          ],
-          "annotation_spaces" : [
-              "tokenizer"
-          ],
-          "type" : "node",
-          "id" : "tokenizer-n2",
-          "in_edges" : [ ],
-          "annotations" : {
-              "tokenizer" : {
-                  "class" : "sentence",
-                  "label" : "Fido barked."
-              }
+        "_id" : ObjectId("54be152b3ac8eb0487b7172d"),
+        "origin" : "tokenizer",
+        "index" : 1,
+        "out_edges" : [ ],
+        "links" : [ "tokenizer-r2" ],
+        "annotation_spaces" : [ "tokenizer" ],
+        "type" : "node",
+        "id" : "tokenizer-n2",
+        "in_edges" : [ ],
+        "annotations" : {
+          "tokenizer" : {
+            "class" : "sentence",
+            "label" : "Fido barked."
           }
+        }
       }
 
-## Record fields
+## Record Structure
 
-Common to all record types:
+Some fields are common to all record types:
 
 -   **\_id**:*[ObjectId](/ObjectId)* - The id assigned by mongoDB
     internally
 
 -   **id**:*String* - The LAF record id that follows the strategy in the
-    LAF litterature: &lt;annotator name&gt;-&lt;r\|n\|e&gt;&lt;index&gt;
-    eg tokenizer-r1
+    LAF literature: *&lt;annotator
+    name&gt;*-*&lt;r\|n\|e&gt;**'&lt;index&gt;***, e.g. tokenizer-r1
 
--   **index**:*int* - index used for sorting
+-   index**:*int* - index used for sorting**
 
--   **origin**:*string* - identifier for the LAP tool that produced the
-    annotation
+-   origin**:*string* - identifier for the LAP tool that produced the
+    annotation**
 
 Region-specific:
 
--   **anchors**:\[*int*, *int*\] - the regions offsets
+-   anchors**:\[*int*, *int*\] - string offsets into the media record,
+    i.e. start and end offset**
 
 Node-specific:
 
--   **in\_edges**:\[\] - list of incoming edges
+-   in\_edges**:\[\] - list of incoming edges**
 
--   **out\_edges**:\[\] - list of outgoing edges
+-   out\_edges**:\[\] - list of outgoing edges**
 
--   **annotation\_spaces**:\[\] - list of annotations associated to this
-    node (Note that this is never used internally yet, since we operate
-    with one node collection per annotator)
+-   annotation\_spaces**:\[\] - list of annotations associated to this
+    node (never used internally yet, since we operate with one node
+    collection per annotator)**
 
--   **annotations**:{} - dictionary of feature structures containing the
+-   annotations**:{} - dictionary of feature structures containing the
     actual annotation and its class (Note that currently there is always
-    one annotation per node)
+    one annotation per node)**
 
--   **links**:\[\] - a list of links to the region described by the
-    annotation in the node (where applicable, ie *segmenting* tools)
+-   links**:\[\] - a list of links to the region described by the
+    annotation in the node (where applicable, i.e. for ‘segmenting’
+    tools)**
 
 Edge-specific
 
--   **from**:**id** - the id of the father node
+-   from**:**id **- the id of the parent node**
 
--   **to**:**id** - the id of the daughter node
+-   to**:**id **- the id of the child node**
 
--   Note that edges also have **annotation\_spaces** and
-    **annotations**, though LAF maintains that these should not be used
-    in the same way their node counterparts.
+-   Note that edges also have annotation\_spaces **and** annotations**,
+    though LAF maintains that these should not be used in the same way
+    as their node counterparts on nodes.**
