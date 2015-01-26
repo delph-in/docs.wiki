@@ -26,5 +26,3 @@ will be dependencies among these).
 -   LAPLOG
 
 -   LAPSVN
-
--   (LAPROOT ?)
