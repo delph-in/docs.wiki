@@ -34,7 +34,7 @@ layers:
 
     Dán skábma čuojaha Mari Boine ovttas Kai Sombyn ja Ája joavkkuin. Go beakkán artistta guovttos čuojaheaba oktasaš konsearttaid vuosttaš gearddi, de šaddaba garvit sámi báikkiid gos girkuin lea juoigangielddus. Dattetge illudeaba sakka ovttasbargui.
 
-# Sample Intermediate Output (After Step (b))
+# Sample Intermediate Output (After Morphological Analysis)
 
     "<Dán>"
              "dát" Pron Dem Sg Loc Attr
@@ -236,3 +236,33 @@ layers:
     "<ovttasbargui>"
             "ovttasbargu" N Sg Ill @<ADVL #4->2
     "<.>"
+
+# Design Decisions
+
+*Granularity*: Should steps (a) to (e) above be wrapped as a single
+(complex) component, or each individually. We opt for the latter, to
+enable users to only run parts of the pipeline and have access to the
+corresponding intermediate analyses layers.
+
+*Sequencing*: Unlike in analysis pipelines we have constructed earlier
+(e.g. English dependency parsing), sentence segmentation in Giellatekno
+only happens as a bi-product of step (c), i.e. morpho-syntactic
+disambiguation. This should not cause problems in the LAP context,
+however; step (a) only creates token regions and corresponding nodes;
+steps (b) and (c) receive as their inputs the token sequences for a full
+document (i.e. cannot expect to iterate over sentence regions); and step
+(c) inserts multiple layers of annotation into LAP Store: in addition to
+annotation nodes for morpho-syntactic analysis, it also creates regions
+and corresponding nodes for sentence segments.
+
+*Ambiguity*: Morphological analysis in Giellatekno (step (b), also often
+called multi-tagging) creates ambiguous outputs, i.e. multiple possible
+morpho-syntactic analyses per token. Because downstream processing may
+need to refer back to one specific analysis (i.e. the part of speech and
+morphological features used as the leaves of a parse tree), ambiguity
+must be represented as a set of nodes, i.e. each individual
+morpho-syntactic analysis establishes its own annotation node. This begs
+the question of how to represent the relations among alternatives, i.e.
+minimally an ordering relation (assuming an n-best list).
+
+*Interpretation*:
