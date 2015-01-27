@@ -288,3 +288,28 @@ components, it is tempting to make explicit those properties marked in
 italics (lemma, part of speech, function tag, dependency head), even
 more so as the latter two only originate from later layers of analysis
 (steps (d) and (e), respectively).
+
+How much interpretation to apply to the remaining tags is more of an
+open question, and possibly a ‘lazy’ approach is sufficient in LAP, viz.
+merely recording a list of additional tags on the annotation nodes
+created by step (b). This representation would seem somewhat parallel to
+CoNLL-style, token-oriented formats common in dependency parsing, where
+there is one column reserved for a list of feature–value pairs, where
+valid feature and value names need not be pre-defined. However, in the
+CG3 context, feature names are not spelled out, but presumably there is
+an unambiguous association from unique values to corresponding features;
+it seems undesirable to spell out such a component-specific mapping in
+the wrapper—instead, it should ideally be declared as part of the
+component metadata. Hence we will leave feature names implicit for now,
+unless we encounter a more specific need in the LAP context.
+
+Finally, we note what appears like ‘packed’ ambiguity in a single
+analysis, e.g. from the above:
+
+    "<čuojaheaba>"
+             "čuojahit" V TV Ind Prs Du3
+             "čuodjat" V* IV* Der/h V TV Ind Prs Du3
+
+We will need to consult with our Giellatekno colleagues to better
+understand the interpretation of the \* (asterisk) annotation on some
+parts of speech and tags.
