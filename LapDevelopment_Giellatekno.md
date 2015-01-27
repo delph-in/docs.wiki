@@ -34,7 +34,7 @@ layers:
 
     Dán skábma čuojaha Mari Boine ovttas Kai Sombyn ja Ája joavkkuin. Go beakkán artistta guovttos čuojaheaba oktasaš konsearttaid vuosttaš gearddi, de šaddaba garvit sámi báikkiid gos girkuin lea juoigangielddus. Dattetge illudeaba sakka ovttasbargui.
 
-# Sample Output
+# Sample Intermediate Output (After Step (b))
 
     "<Dán>"
              "dát" Pron Dem Sg Loc Attr
