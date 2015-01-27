@@ -307,9 +307,8 @@ Finally, we note what appears like ‘packed’ ambiguity in a single
 analysis, e.g. from the above:
 
     "<čuojaheaba>"
-             "čuojahit" V TV Ind Prs Du3
              "čuodjat" V* IV* Der/h V TV Ind Prs Du3
 
 We will need to consult with our Giellatekno colleagues to better
-understand the interpretation of the \* (asterisk) annotation on some
+understand the interpretation of the ‘\*’ (asterisk) annotation on some
 parts of speech and tags.
