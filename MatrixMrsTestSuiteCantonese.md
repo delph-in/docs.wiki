@@ -26,9 +26,9 @@ The content of this page was created by Joanna Sio Ut Seong.
 | 18      | 我 嘅 吠 咗 喇                      | Mine barked.                                     |     |
 | 19      | 嗰 個 打 開 咗 喇                   | That opened.                                     |     |
 | 20      | 猫 吠 嘅                            | Cats bark.                                       |     |
-| 21      | 啲 烟草 到 咗喇                     | Tobacco arrived.                                 |     |
-| 22      | 有 啲 吠                            | Some bark.                                       |     |
-| 23      | 有 啲 猫 吠                         | Some of the cats bark.                           |     |
+| 21      | 啲 烟草 到 咗 喇                    | Tobacco arrived.                                 |     |
+| 22      | 有啲 吠                             | Some bark.                                       |     |
+| 23      | 有啲 猫 吠                          | Some of the cats bark.                           |     |
 | 24      | 一 隻 猫 都 冇 吠                   | No cat barked.                                   |     |
 | 25      | 隻 狗 有 冇 吠 呀 ？                | Did the dog bark?                                |     |
 | 26      | 邊 隻 狗 吠 嚟 呀 ？                | Which dog barked?                                |     |
