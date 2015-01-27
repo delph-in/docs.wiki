@@ -37,6 +37,130 @@ layers:
 # Sample Output
 
     "<Dán>"
+             "dát" Pron Dem Sg Loc Attr
+             "dát" Pron Dem Sg Ill Attr
+             "dát" Pron Dem Sg Acc
+             "dát" Pron Dem Sg Gen
+    "<skábma>"
+             "skábma" N Sg Nom
+    "<čuojaha>"
+             "čuodjat" V* IV* Der/h V TV Ind Prs Sg3
+             "čuojahit" V TV Ind Prs Sg3
+    "<Mari>"
+             "Mari" N Prop Sem/Fem Sg Acc
+             "Mari" N Prop Sem/Fem Sg Nom
+             "Mari" N Prop Sem/Fem Attr
+             "Mari" N Prop Sem/Fem Sg Gen
+    "<Boine>"
+             "Boine" N Prop Sem/Sur Sg Gen
+             "Boine" N Prop Sem/Sur Sg Nom
+             "Boine" N Prop Sem/Sur Sg Acc
+    "<ovttas>"
+             "ovttas" N Coll Sg Nom
+             "ovttastit" V TV Imprt ConNeg
+             "ovttastit" V TV Ind Prs ConNeg
+             "ovttastit" V TV Imprt Sg2
+             "ovttas" Adv
+             "okta" Num Sg Loc
+             "ovttastit" V TV VGen
+    "<Kai>"
+             "Kai" N Prop Sem/Mal Sg Nom
+             "Kai" N Prop Sem/Mal Sg Gen
+             "Kai" N Prop Sem/Mal Attr
+             "Kai" N Prop Sem/Mal Sg Acc
+    "<Sombyn>"
+             "Somby" N Prop Sem/Sur Ess
+    "<ja>"
+             "ja" CC
+    "<Ája>"
+             "Ája" N Prop Sem/Org Sg Gen
+             "ája" N Sg Nom
+             "Ája" N Prop Sem/Org Sg Nom
+             "Ája" N Prop Sem/Org Sg Acc
+    "<joavkkuin>"
+             "joavku" N Pl Loc
+             "joavku" N Sg Com
+    "<.>"
+             "." CLB
+    "<Go>"
+             "go" Pcle Qst
+             "go" CS
+    "<beakkán>"
+             "beakkán" A Sg Gen
+             "beakkán" A Sg Nom
+             "beakkán" A Sg Acc
+             "beaggit" V IV Ind Prs Sg1
+             "beakkán" A Attr
+    "<artistta>"
+             "artista" N Sg Gen
+             "artista" N Sg Acc
+    "<guovttos>"
+             "guovttos" N Coll Sg Loc
+             "guovttos" N Coll Sg Gen PxSg3
+             "guovttos" N Coll Sg Nom
+             "guovttos" N Coll Sg Acc PxSg3
+    "<čuojaheaba>"
+             "čuojahit" V TV Ind Prs Du3
+             "čuodjat" V* IV* Der/h V TV Ind Prs Du3
+    "<oktasaš>"
+             "oktasaš" A Attr
+             "oktasaš" A Sg Nom
+    "<konsearttaid>"
+             "konsearta" N Pl Acc
+             "konsearta" N Pl Gen
+    "<vuosttaš>"
+             "vuosttaš" A Ord Sg Nom
+             "vuosttaš" A Ord Attr
+    "<gearddi>"
+             "gearddi" Adv
+             "geardi" N Sg Gen
+             "geardi" N Sg Acc
+    "<,>"
+             "," CLB
+    "<de>"
+             "de" Adv
+    "<šaddaba>"
+             "šaddat" V IV Ind Prs Du3
+    "<garvit>"
+             "garvit" V TV Inf
+             "garvit" V TV Ind Prs Pl1
+             "garvit" V* TV* Der/NomAg N Pl Nom
+             "garvit" V TV Imprt Pl2
+    "<sámi>"
+             "sápmi" N Sg Acc
+             "sápmi" N Sg Gen
+    "<báikkiid>"
+             "báiki" N Pl Gen
+             "báiki" N Pl Acc
+    "<gos>"
+             "gos" Adv
+    "<girkuin>"
+             "girku" N Sg Com
+             "girku" N Pl Loc
+    "<lea>"
+             "leat" V IV Ind Prs Sg3
+    "<juoigangielddus>"
+             "juoigan#gieldu" N Sg Acc PxSg3
+             "juoigan#gieldu" N Sg Loc
+             "juoigan#gieldu" N Sg Gen PxSg3
+             "juoigan#gielddus" N Sg Nom
+    "<.>"
+             "." CLB
+    "<Dattetge>"
+             "dattetge" Adv
+    "<illudeaba>"
+             "illudit" V IV Ind Prs Du3
+    "<sakka>"
+             "sakka" Adv
+    "<ovttasbargui>"
+             "ovttasbargu" N Sg Ill
+             "ovttasbargat" V* IV* Der/PassS V IV Ind Prt Sg3
+    "<.>"
+             "." CLB
+
+# Sample Output
+
+    "<Dán>"
             "dát" Pron Dem Sg Acc @OBJ> #1->3
     "<skábma>"
             "skábma" N Sg Nom @SUBJ> #2->3
