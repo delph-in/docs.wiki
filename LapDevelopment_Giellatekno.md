@@ -30,7 +30,7 @@ layers:
 
     \(f\) dependency parsing (dependency.cg3)
 
-# Sample Intermediate Outputs
+# Sample Output
 
     "<Dán>"
             "dát" Pron Dem Sg Acc @OBJ> #1->3
