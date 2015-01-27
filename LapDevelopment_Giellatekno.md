@@ -265,4 +265,26 @@ morpho-syntactic analysis establishes its own annotation node. This begs
 the question of how to represent the relations among alternatives, i.e.
 minimally an ordering relation (assuming an n-best list).
 
-*Interpretation*:
+A related open question is how to represent the result of
+disambiguation: Should the disambiguated layer of morpho-syntactic
+analysis be represented as a sequence of (a) nodes that copy the lemma,
+part of speech, and features from lower-level nodes; of (b) ‘meta’-nodes
+that refer to those lower-level nodes that remain after disambiguation;
+or (similarly) ‘meta’-nodes that mark lower-level nodes discarded in
+disambiguation as invalid (at this layer)?
+
+*Interpretation*: The CG3 output format appears designed for compactness
+more than for explicitness. In wrapping Giellatekno (and similar tools),
+we cannot avoid making explicit different types of annotation in LAP
+Store. To do so, we have to work out the right level of interpretation
+of the CG3 outputs, while not making explicit distinctions or additional
+interpretation that is not required in the LAP context. For example, the
+first two elements in each analysis represent the *lemma* and *part of
+speech*; also, it seems fairly clear that tags like Sg or Nom are to be
+interpreted as values for Number and Case, respectively; finally,
+@&lt;SUBJ and \#19-&gt;18 represent a *function tag* and *dependency
+head* assignment. Given parallelism to explicit distinctions in other
+components, it is tempting to make explicit those properties marked in
+italics (lemma, part of speech, function tag, dependency head), even
+more so as the latter two only originate from later layers of analysis
+(steps (d) and (e), respectively).
