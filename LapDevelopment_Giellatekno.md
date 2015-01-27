@@ -26,9 +26,13 @@ layers:
 
     \(c\) segmentation and morpho-syntactic tagging (disambiguation.cg3)
 
-    \(e\) grammatical function analysis (functions.cg3)
+    \(d\) grammatical function analysis (functions.cg3)
 
-    \(f\) dependency parsing (dependency.cg3)
+    \(e\) dependency parsing (dependency.cg3)
+
+# Sample Input
+
+    Dán skábma čuojaha Mari Boine ovttas Kai Sombyn ja Ája joavkkuin. Go beakkán artistta guovttos čuojaheaba oktasaš konsearttaid vuosttaš gearddi, de šaddaba garvit sámi báikkiid gos girkuin lea juoigangielddus. Dattetge illudeaba sakka ovttasbargui.
 
 # Sample Output
 
