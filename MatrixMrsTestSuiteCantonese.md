@@ -73,7 +73,7 @@ The content of this page was created by Joanna Sio Ut Seong.
 | 65      | 張三 搭 車 到 咗 喇                 | Zoengsaam arrived by car.                        |     |
 | 66      | 張三 不斷 吠                        | Zoengsaam kept barking.                          |     |
 | 67      | 張三 塞 咗 隻 貓 入 去              | Zoengsaam squeezed the cat in.                   |     |
-| 68      | 張三 塞 咗 隻 貓 入 去              | Zoengsaam squeezed the cat in.                   |     |
+| 68      | 張三 塞 咗 隻 貓 入 去              | Zoengsaam squeezed in the cat.                   |     |
 | 69      | 張三 幅 相 到 咗 喇                 | The picture of Zoengsaam arrived.                |     |
 | 70      | 張三 抹 乾淨 咗 張 枱               | Zoengsaam wiped the table clean.                 |     |
 | 71      | 張三 擺 咗 李四 喺 花園 度          | Zoengsaam put Leisei in the garden.              |     |
