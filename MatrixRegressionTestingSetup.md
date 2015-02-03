@@ -65,10 +65,6 @@ the following to this file: /etc/security/limits.conf
     * soft nofile 40000
     * hard nofile 40000
 
-Then, you can change it at the terminal:
-
-    ulimit -n 40000
-
 Logout and login to initiate this change.
 
 8\) Download the LOGON tree (typically into \~/delphin/):
