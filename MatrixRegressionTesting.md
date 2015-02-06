@@ -108,12 +108,16 @@ the current and gold profiles in \[incr tsdb()\] and verifying (by hand)
 that the current results are more desirable, you can update the gold
 standard to use the current results. This is done with the
 "regression-test-update" (short form: "ru") command of matrix.py, and
-with the name of the test as an argument:
+with the name of the test as an argument. This command is designed to be
+used after discovering a difference. It relies on the new gold standard
+file being stored in the testing environment
+(regression\_testing/home/current), so make sure to run the test first:
 
+    python matrix.py r test-to-update
     python matrix.py ru test-to-update
 
-Be sure to run svn commit such that any new gold standards are
-committed.
+This should add the new gold standard files to svn, so be sure to commit
+them!
 
 ## Adding Regression Tests
 
