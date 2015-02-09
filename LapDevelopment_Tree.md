@@ -20,7 +20,7 @@ then dynamically populate a user-specific instance of (relevant parts
 of) the LAP Tree. To approach this vision (sometime in mid- to
 late-2015, hopefully), we will need to be more careful about making
 explicit the provenance of tool versions and inter-tool dependencies,
-such that we can statically ‘reason’ over requested versions in a give
+such that we can statically ‘reason’ over requested versions in a given
 workflow.
 
 # Interpreters
@@ -32,8 +32,13 @@ workflow.
 # Segmentation (Including Tokenization)
 
 -   NLTK Punkt: validated (twice)
+
 -   NLTK Tokenizer: wrapped (not validated)
--   Tokenizer Segmenter: validated
+
+-   Tokenizer Segmenter [GPL
+    2.0](http://svn.emmtee.net/lap/trunk/tree/tokenizer/LICENSE):
+    validated
+
 -   REPP Tokenizer (trunk): validated
 
 # Tagging
