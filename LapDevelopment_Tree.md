@@ -51,13 +51,17 @@ information (mostly copying from the build directories).
 
 -   HunPos (1.0): validated
 
--   HFST
+-   HFST: wrapped
 
 -   VislCG
 
 # Parsing
 
 -   MaltParser (1.7.2): validated
+
+-   Bohnet & Nivre (2012):
+
+-   VislCG
 
 # Interfacing
 
