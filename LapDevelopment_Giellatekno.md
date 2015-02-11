@@ -270,7 +270,7 @@ disambiguation: Should the disambiguated layer of morpho-syntactic
 analysis be represented as a sequence of (a) nodes that copy the lemma,
 part of speech, and features from lower-level nodes; of (b) ‘meta’-nodes
 that refer to those lower-level nodes that remain after disambiguation;
-or (similarly) ‘meta’-nodes that mark lower-level nodes discarded in
+or (c), similarly, ‘meta’-nodes that mark lower-level nodes discarded in
 disambiguation as invalid (at this layer)?
 
 *Interpretation*: The CG3 output format appears designed for compactness
