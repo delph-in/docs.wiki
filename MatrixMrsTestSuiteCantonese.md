@@ -45,7 +45,7 @@ The content of this page was created by Joanna Sio Ut Seong.
 | 37      | 隻 狗 之前 吠 嚟                    | The dog has been barking.                        |     |
 | 38      | 隻 狗 之前 吠 過 嚟                 | The dog had been barking.                        |     |
 | 39      | 隻 狗 將會 吠                       | The dog will bark.                               |     |
-| 40      | 隻 狗 要 吠 啦                      | The dog is going to bark.                        |     |
+| 40      | 隻 狗 要 吠 喇                      | The dog is going to bark.                        |     |
 | 41      | 隻 狗 會 吠 嘅                      | The dog could bark.                              |     |
 | 42      | 隻 狗 唔 會 吠 嘅                   | The dog couldn’t bark.                           |     |
 | 43      | 隻 老 狗 吠 嚟                      | The old dog barked.                              |     |
