@@ -51,7 +51,8 @@ LUI-enabled LKB session will just fall back on the default, built-in
 display methods from the LKB.
 
 LUI browsers exhibit certain common interface characteristics, described
-on the [LuiUi](LuiUi) page.
+on the [LuiUi](LuiUi) page. [LuiUi](LuiUi) a introductory keyboard
+shortcut list.
 
 # Obtaining and Running LUI
 
