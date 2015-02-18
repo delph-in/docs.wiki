@@ -36,7 +36,8 @@ Contents
 10. [Trouble Shooting](#Trouble_Shooting)
     1.  [amd64 Version](#amd64_Version)
     2.  [libXm.so.4](#libXm.so.4)
-    3.  [uming font problem](#uming_font_problem)
+    3.  [libXpm.so.4](#libXpm.so.4)
+    4.  [uming font problem](#uming_font_problem)
 
 # Supported Hard- and Software Platforms
 
@@ -415,12 +416,27 @@ require sudo privileges):
 
 Thanks to Xuchen Yao for the solution (2010-04-18).
 
+## libXpm.so.4
+
+If you are running a modern (64-bit) Linux distribution, you may need to
+specify 32-bit architecture when installing libraries. This can be done
+by appending the string ":i386" to the library name. For instance, for
+the error:
+
+    Warning: Loading sys:climxm.so failed with error:
+            libXpm.so.4: cannot open shared object file: No such file or directory.
+
+The solution is to install the 32-bit libxpm package:
+
+    sudo apt-get install libxpm4:i386
+
+This can be iterated for each missing .so error.
+
 ## uming font problem
 
 There is a problem with CLIM and the Chinese Unicode
 [TrueType](/TrueType) font collection "AR PL UMing". The font does not
-returni one of its x-properties correctly, and that causes CLIM to
-crash.
+return one of its x-properties correctly, and that causes CLIM to crash.
 
 Removing ttf-arphic-uming is the easiest solution.
 
