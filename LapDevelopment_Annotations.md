@@ -180,10 +180,6 @@ Region-specific:
 
 Node-specific:
 
--   **in\_edges**:\[\] - list of incoming edges
-
--   **out\_edges**:\[\] - list of outgoing edges
-
 -   **annotation\_spaces**:\[\] - list of annotations associated to this
     node (never used internally yet, since we operate with one node
     collection per annotator)
