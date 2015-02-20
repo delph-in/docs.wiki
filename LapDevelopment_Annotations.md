@@ -166,17 +166,17 @@ Some fields are common to all record types:
 
 -   **id**:*String* - The LAF record id that follows the strategy in the
     LAF literature: *&lt;annotator
-    name&gt;*-*&lt;r\|n\|e&gt;*&lt;index&gt;*, e.g. tokenizer-r1*
+    name&gt;*-*&lt;r\|n\|e&gt;&lt;index&gt;*, e.g. tokenizer-r1
 
--   **index**:int *- index used for sorting*
+-   **index**:*int* - index used for sorting
 
--   **origin**:string *- identifier for the LAP tool that produced the
-    annotation*
+-   **origin**:*string* - identifier for the LAP tool that produced the
+    annotation
 
 Region-specific:
 
--   **anchors**:\[int*,* int*\] - string offsets into the media record,
-    i.e. start and end offset*
+-   **anchors**:\[*int*, *int*\] - string offsets into the media record,
+    i.e. start and end offset
 
 Node-specific:
 
