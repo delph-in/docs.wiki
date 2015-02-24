@@ -126,12 +126,10 @@ nodes:
         "_id" : ObjectId("54be152b3ac8eb0487b7172b"),
         "origin" : "tokenizer",
         "index" : 0,
-        "out_edges" : [ ],
         "links" : [ "tokenizer-r1" ],
         "annotation_spaces" : [ "tokenizer" ],
         "type" : "node",
         "id" : "tokenizer-n1",
-        "in_edges" : [ ],
         "annotations" : {
           "tokenizer" : {
             "class" : "sentence",
@@ -143,12 +141,10 @@ nodes:
         "_id" : ObjectId("54be152b3ac8eb0487b7172d"),
         "origin" : "tokenizer",
         "index" : 1,
-        "out_edges" : [ ],
         "links" : [ "tokenizer-r2" ],
         "annotation_spaces" : [ "tokenizer" ],
         "type" : "node",
         "id" : "tokenizer-n2",
-        "in_edges" : [ ],
         "annotations" : {
           "tokenizer" : {
             "class" : "sentence",
