@@ -916,10 +916,10 @@ alternations. Rather than using [VerbNet](/VerbNet) role names for that,
 we have a notion of logical subject, object. Currently for the CLEAR
 parser + XFR, we have access to Kathy Dahlgram Cognition with naive
 semantic axioms, like pilots fly planes. *John is a pilot. Does John fly
-planes? The deverbals (paper with Olya Gurevich)---she did a lot of work
-do pull out all nouns that seem to be related to verbs and then
+planes?* The deverbals (paper with Olya Gurevich)---she did a lot of
+work do pull out all nouns that seem to be related to verbs and then
 classified them according to patterns in behavior in compound nouns,
-possessives, etc. Four or five way classification.*
+possessives, etc. Four or five way classification.
 
 Alex: But that kind of info in compounds is defeasible at the discourse
 context level.
@@ -964,18 +964,15 @@ Dick: Like tense/aspect done by Cleo "in the KR"... it was a political
 not technical/theoretical distinction.
 
 Alex: Aktionsart (Munson/Steedman paper)---you can change run into an
-event in an appropriate discourse context:
-
-Max ran in four minutes this morning *if the context supports a regular
-distance interpretation. That's not the linguistic signal.*
+event in an appropriate discourse context: *Max ran in four minutes this
+morning* if the context supports a regular distance interpretation.
+That's not the linguistic signal.
 
 Dick: That's why I'm so down on compositionality now. You're driven by
 the structure of the parse.
 
-Alex:
-
-in four minutes *is looking for an event, and that is compositional, but
-marking* run *as an event is not.*
+Alex: *in four minutes* is looking for an event, and that is
+compositional, but marking *run* as an event is not.
 
 Dick: I still think of that as part of the semantics. There are a whole
 load of things that are not strictly driven by the structure of the
@@ -1032,23 +1029,18 @@ Some of the other ones, although there's an implicit governing event,
 are set up differently because it's so rarely needed. But even putting
 those in would not help with this case.
 
-Dan: But again back to the gerund form:
-
-the government's repealing of the law *would that put in the context
-because of the gerund form?*
+Dan: But again back to the gerund form: *the government's repealing of
+the law* would that put in the context because of the gerund form?
 
 Dick: No, the gerund wouldn't give you that context.
 
 Alex: Maybe you could finesse it because you are in an intensional
-framework, and with
-
-support *and because these refer to concepts not denotations there.*
+framework, and with *support* and because these refer to concepts not
+denotations there.
 
 Dick: The standard intensional verbs that actually take a nominal
-argument (
-
-seek*,* prevent*,* support*) need to put in context lexically, since
-it's not automatic for noun complements.*
+argument (*seek*, *prevent*, *support*) need to put in context
+lexically, since it's not automatic for noun complements.
 
 oe: Are you resolving the roles?
 
@@ -1056,15 +1048,12 @@ Dick: I'm being non-specific because it's a genitive.
 
 Dan: But you're also putting in the object relation.
 
-oe: How did you know that that was object and not subject?
+oe: How did you know that that was object and not subject? *The voter
+support the law's repeal* As in, how does your system?
 
-The voter support the law's repeal *As in, how does your system?*
-
-Dan:
-
-The government's repeal *--- what automation are you going to use to
-decide that one of those fills the subject role and one fills the object
-role?*
+Dan: *The government's repeal* --- what automation are you going to use
+to decide that one of those fills the subject role and one fills the
+object role?
 
 Dick: It's going to be in the semantic lexicon.
 
@@ -1076,9 +1065,8 @@ out the DB and see what it's got for repeal.
 Tim: We also do the govern and vote form voters and governments.
 
 Dan: And you worked out that the government is doing the repealing and
-the law is getting repealed in both cases. And if you had
-
-the government's appeal*?*
+the law is getting repealed in both cases. And if you had *the
+government's appeal*?
 
 Emily: Then he would have looked at the context and decided what's
 appropriate.
@@ -1106,13 +1094,11 @@ to map onto. For repeal it says both the genitive and the possessive map
 onto the object, but when you've got both one goes to subject and one
 goes to the object.
 
-Dan: So the presence of that
+Dan: So the presence of that *of* pushes you away from what you would
+otherwise do.
 
-of *pushes you away from what you would otherwise do.*
-
-oe/Dan: So then you got lucky with how we constructed the examples:
-
-The government's appeal *you'd treat as object only.*
+oe/Dan: So then you got lucky with how we constructed the examples: *The
+government's appeal* you'd treat as object only.
 
 Dick: Hard to compile this data if you're also going to try to catch the
 corner cases.
@@ -1131,39 +1117,30 @@ Johan: I assume that there's some role labeling that does that.
 Dan: Do you systematically expose the verb's relation when it's not a
 gerund, in either productive of fossilized derivation?
 
-Johan: I'd like to have the agent nouns, and e.g.
-
-victim *as patient of some crime, but I don't have that now.*
+Johan: I'd like to have the agent nouns, and e.g. *victim* as patient of
+some crime, but I don't have that now.
 
 Ann: It doesn't seem to make any sense to me to do it just for the -er
-ones. What about
+ones. What about *tutor* where it's clearly teach, and clearly not
+*tut*.
 
-tutor *where it's clearly teach, and clearly not* tut*.*
+Dan: Not really *teach* either.
 
-Dan: Not really
-
-teach *either.*
-
-Ann: It's
-
-to tutor*. There's something clearly agentive going on anyway. On the
-other hand, with some of the -er nominalizations, it's not the general
-verb. I don't really see a reason to put the established ones ... I
-think it's a cline.*
+Ann: It's *to tutor*. There's something clearly agentive going on
+anyway. On the other hand, with some of the -er nominalizations, it's
+not the general verb. I don't really see a reason to put the established
+ones ... I think it's a cline.
 
 Johan: I want to have this because it's useful for logical inference.
-
-The voter is the victim *--- voter(x) and victim(x), you get an ontology
-clash.*
+*The voter is the victim* --- voter(x) and victim(x), you get an
+ontology clash.
 
 Emily: That depends on your analysis of the identity copula too.
 
 Johan: Yeah. What I'd like to add is something that says person(x), so
 there isn't a clash.
 
-Dan:
-
-Your enemy is my friend *--- does that clash?*
+Dan: *Your enemy is my friend* --- does that clash?
 
 Emily: He wants them to both be expicitly persons.
 
@@ -1172,22 +1149,18 @@ Dan: Aren't voters and victims both persons?
 oe: To Johan making that explicit is the same thing as decomposing the
 agent role.
 
-Johan: In my automatically generated bg knowledge, I have info like
-
-a voter is not a teacher*.*
+Johan: In my automatically generated bg knowledge, I have info like *a
+voter is not a teacher*.
 
 Dick: Most ontologies do not do a very good job of specifying
 disjointness.
 
-Johan: For me
+Johan: For me *teacher* and *voter* is something like a role. Not just
+agent nouns, because *victim* is a patient now. I'd like to have an
+ontology that says these are roles a noun can play, not the person
+itself.
 
-teacher *and* voter *is something like a role. Not just agent nouns,
-because* victim *is a patient now. I'd like to have an ontology that
-says these are roles a noun can play, not the person itself.*
-
-Dan: Will that scale to
-
-friend or enemy *(no verb there)*
+Dan: Will that scale to *friend or enemy* (no verb there)
 
 Johan: Those are relational nouns---so there's a role there, too.
 
@@ -1206,25 +1179,16 @@ bad at putting in disjointness information.
 Johan: I need the disjointness. It's very important for me. But I'm
 still looking for an example.
 
-oe:
+oe: *For me, being tall, the best chairs are tables.*
 
-For me, being tall, the best chairs are tables.
+Dan: *Any pet is a burden.*
 
-Dan:
+Ann: *burden* is relational...
 
-Any pet is a burden.
+Ann: You can get the copula between singular and plural *A rugby union
+team is 15 players.*
 
-Ann:
-
-burden *is relational...*
-
-Ann: You can get the copula between singular and plural
-
-A rugby union team is 15 players.
-
-Dan:
-
-These guys are an utter failure.
+Dan: *These guys are an utter failure.*
 
 Johan: We're going to discuss the copula this afternoon?
 
@@ -1254,9 +1218,7 @@ oe: And ARG2-of ... that's the result?
 
 Tim: That's the result not the activity. \[corrected below\]
 
-Dan:
-
-The evaluation never ended.
+Dan: *The evaluation never ended.*
 
 Tim: We have a role within evaluate that is the conclusion. But that's
 different from the more general sense of the result of evaluation.
@@ -1264,9 +1226,8 @@ different from the more general sense of the result of evaluation.
 oe: A three place argument, where negative is the third argument (arg2)
 of evaluate.
 
-Emily/Tim:
-
-The evaluation never ended. *the argument of end is (e / evaluate).*
+Emily/Tim: *The evaluation never ended.* the argument of end is (e /
+evaluate).
 
 Silvie: evaluation is not shown as an event, so student is RSTR. If it
 were treated as an event, student would have been ACT. Without something
@@ -1298,9 +1259,7 @@ that it's the process that was negative.
 
 Alex: You're not sneaking in two negations then.
 
-Dan: No, that's the real word
-
-negative*.*
+Dan: No, that's the real word *negative*.
 
 \[rule breaking\]
 
@@ -1325,11 +1284,9 @@ Emily: Because we gave you no context?
 Tim: Yeah, because we have zero cotnext. AMR is supposed to be somewaht
 grounded in terms of what you can introcue, and there's no concepts
 here. The most bland things in our ontology is individual or event.
-AMR-unknown is just an interrogative component. When
-
-Who is? *is asking who is doing that action, it's event-01 with an ARG0
-for the wh. For equative clauses, then it's a nominal relationship,
-expressed by thing.*
+AMR-unknown is just an interrogative component. When *Who is?* is asking
+who is doing that action, it's event-01 with an ARG0 for the wh. For
+equative clauses, then it's a nominal relationship, expressed by thing.
 
 Woodley: You could have also represented the first version as :ARG0-of
 if you wanted to emphasize the person.
@@ -1372,10 +1329,9 @@ Johan: I look forward to your underspecification of this.
 
 Alex: David Schlangen's thesis.
 
-Alex: It's perfectly possible to have multiple derivations of
-
-Abrams is*, with underspecified predicates in all of them but hte copula
-doing different things.*
+Alex: It's perfectly possible to have multiple derivations of *Abrams
+is*, with underspecified predicates in all of them but hte copula doing
+different things.
 
 Johan: But what does 'Who is?' mean without context.
 
@@ -1385,9 +1341,7 @@ form is, then I don't understand your architecture.
 
 Johan: Here it's syntactic ellipsis.
 
-Alex: No:
-
-Where are you headed?*/*To buy an apple.
+Alex: No: *Where are you headed?*/*To buy an apple.*
 
 Emily: That's not ellipsis of this kind. Does it matter?
 
@@ -1416,11 +1370,9 @@ it.
 Alex: As in model-theoretic interpretations, where the models are what's
 going on in the domain? That's kind of mad.
 
-Johan: I could give you the lexical entry for
-
-Abrams, *and four different derviations with the different forms of* is
-*and even combine them with CCG, but that's not the final
-interpretation.*
+Johan: I could give you the lexical entry for *Abrams,* and four
+different derviations with the different forms of *is* and even combine
+them with CCG, but that's not the final interpretation.
 
 Dan: The first three seem fairly messy, I would have thought you could
 do something with the fourth one. You know where the missing
@@ -1452,47 +1404,33 @@ Emily: That's kind of scary.
 
 Dan: Everything about ellipsis, is.
 
-Woodley:
+Woodley: *Who was eaten?*/*Abrams tried to*
 
-Who was eaten?*/*Abrams tried to
-
-oe:
-
-Who tried to be eaten?*/*Abrams tried to
+oe: *Who tried to be eaten?*/*Abrams tried to*
 
 Emily: That's the controversy Alex was alluding to. There seems to be
 some syntactic constraints, but there are cases where it can't be
 syntactic copying.
 
-Alex: What do you do with
-
-me too*?*
+Alex: What do you do with *me too*?
 
 Dan: There's a me that fills some role in some underspecified
-eventuality, which is modified by
+eventuality, which is modified by *too*. Two fragment elements both
+linked to an implicit eventuality.
 
-too*. Two fragment elements both linked to an implicit eventuality.*
+Johan: Can I see Dan's *who is*?
 
-Johan: Can I see Dan's
+Dan: I on this view don't tell you whether that was *Kim is happy*, *Kim
+is singing*
 
-who is*?*
-
-Dan: I on this view don't tell you whether that was
-
-Kim is happy*,* Kim is singing
-
-Johan: Or
-
-Kim is a woman
+Johan: Or *Kim is a woman*
 
 Emily: Definitely not that one.
 
-Dan: Why not? Because
-
-be a woman *could be what the ellpisis\_ref\_rel resolves to.
-ellipsis\_ref\_rel says there is some eventuality supplied by the
-discourse and Kim plays some role. Named ARG1 here, but that doesn't
-mean it has to be ARG1 in the resolved role.*
+Dan: Why not? Because *be a woman* could be what the ellpisis\_ref\_rel
+resolves to. ellipsis\_ref\_rel says there is some eventuality supplied
+by the discourse and Kim plays some role. Named ARG1 here, but that
+doesn't mean it has to be ARG1 in the resolved role.
 
 Ann: Has anyone used these things after David?
 
@@ -1503,10 +1441,8 @@ Woodley: No.
 Alex: In the robot and settlers thing I'm doing we're using different
 grammars.
 
-oe: For
-
-there were *we left two analyses. The one case where we didn't fully
-resolve.*
+oe: For *there were* we left two analyses. The one case where we didn't
+fully resolve.
 
 Alex: THe one place where we are using these underspecified predicate
 symbols a lot is in gesture, where the form of the hand tells you
@@ -1515,9 +1451,7 @@ relates to the linguistic form that its cotemporal with, you do get some
 info about what part of the linguistic form comes into the meaning of
 the gesture...the equivalent of that x5.
 
-Woodley: For
-
-there were *can you explain why ARG1 is an event?*
+Woodley: For *there were* can you explain why ARG1 is an event?
 
 Dan: What we can say most positively about the interaction of ellipsis
 and presentational there is that the grammar has made a decision.
@@ -1550,16 +1484,13 @@ veridical?
 
 Dick: Only in a discourse context...
 
-Dan: In the case of
-
-did you *I'm quite surprised that you have a do.*
+Dan: In the case of *did you* I'm quite surprised that you have a do.
 
 Dick: A weird parse as well---not a question, and not the auxiliary do.
 And it might be the only.
 
-Emily: I'm very curious to see what you do with
-
-try to *because of the veridicality.*
+Emily: I'm very curious to see what you do with *try to* because of the
+veridicality.
 
 \[oe edits\]
 
@@ -1588,21 +1519,15 @@ Tim: AMR just doesn't have the null verb there. Just a trying situation.
 All null instantiations, with no antecedent in the sentence, are left
 out.
 
-Dan:
+Dan: *Here try some fish. \*No thanks, I already tried.* So transitive
+try is obligatorily transitive.
 
-Here try some fish. \*No thanks, I already tried. *So transitive try is
-obligatorily transitive.*
-
-Tim: Leaving a race:
-
-Well, I tried.
+Tim: Leaving a race: *Well, I tried.*
 
 Dan: Tried **to do** something.
 
-Alex: With the
-
-try *that takes a noun v. the one that takes a VP, is that one of your
-polymorphic guys.*
+Alex: With the *try* that takes a noun v. the one that takes a VP, is
+that one of your polymorphic guys.
 
 Dan: I probably make it polymorphic, but I suspect it's different
 senses.
@@ -1611,15 +1536,12 @@ Alex: When it appears with ellipsis, you should resolve the type of the
 ARG2 because it can't be x.
 
 Dan/Emily: The ERG does, because ellipsis\_rel is the ARG2. ... well for
+*Abrams tried to* but the grammar is currently wrong in treating *Abrams
+tried* as argument drop and not ellipsis. No ellipsis\_rel, ARG2 is p.
 
-Abrams tried to *but the grammar is currently wrong in treating* Abrams
-tried *as argument drop and not ellipsis. No ellipsis\_rel, ARG2 is p.*
-
-Dan: Curiously,
-
-I attempted *isn't good, even though* I tried *is fine, but has to have
-the VP complement reading. There should be a class of verbs like try
-that take a VP complement that do license VP ellipsis.*
+Dan: Curiously, *I attempted* isn't good, even though *I tried* is fine,
+but has to have the VP complement reading. There should be a class of
+verbs like try that take a VP complement that do license VP ellipsis.
 
 Woodley: And NP drop.
 
@@ -1627,14 +1549,11 @@ Emily: That could depend on the verb. And if there were a verb that
 could take either an NP or a VP and drop either, you'd need separate
 lexical entries.
 
-Alex:
+Alex: *Abrams tried* parsed with ARG2 p ... something should say that p
+can't be a noun thing.
 
-Abrams tried *parsed with ARG2 p ... something should say that p can't
-be a noun thing.*
-
-oe: Dan intends the MRS for
-
-Abrams tried *to be the same as* Abrams tried to*.*
+oe: Dan intends the MRS for *Abrams tried* to be the same as *Abrams
+tried to*.
 
 Alex: I don't want the grammar overgenerating the possible readings.
 
@@ -1642,10 +1561,8 @@ Emily: If the grammar should rule something out, you want it ruled out.
 
 Alex: Yes.
 
-Emily: But if
-
-try *actually allowed drop in either the NP or VP case, would you be
-happy with \[ARG2 p\]?*
+Emily: But if *try* actually allowed drop in either the NP or VP case,
+would you be happy with \[ARG2 p\]?
 
 Alex: Yes, because then I can decide.
 
@@ -1673,13 +1590,12 @@ Alex: That's what I was trying to say for Johan.
 
 Woodley: Even if it's not a fully-formed meaning...
 
-Alex: But it's not a free-for-all either. It can't mean
-
-Fido*. It's very useful to get the grammar to tell you what needs to be
-plugged to make the thing interpretable at all. There's a gap that needs
-to be filled, and you can't interpret the discourse at all until you
-fill it. This is about construction of the logical form that will give
-you an interpretation.*
+Alex: But it's not a free-for-all either. It can't mean *Fido*. It's
+very useful to get the grammar to tell you what needs to be plugged to
+make the thing interpretable at all. There's a gap that needs to be
+filled, and you can't interpret the discourse at all until you fill it.
+This is about construction of the logical form that will give you an
+interpretation.
 
 Woodley: Whereas in a theory where you're not trying to do things
 compositionally.
@@ -1692,18 +1608,14 @@ want to test your ellipsis component.
 [www.let.rug.nl/bos/vpe/corpus](http://www.let.rug.nl/bos/vpe/corpus)
 Looking at tv antecedent case.
 
-Do you think the British know something that we don't?
+*Do you think the British know something that we don't?*
 
-Johan: Do you link the
+Johan: Do you link the *something* to ellipsis\_rel as well?
 
-something *to ellipsis\_rel as well?*
-
-Dan: I don't even parse that. Happens in other modals:
-
-He does something that I can't. The British will say things that I
-won't. *There's a gap that's got to be filled, but there's no place for
-a gap. That would be a fancier construction with a missing VP with a
-hole in it*
+Dan: I don't even parse that. Happens in other modals: *He does
+something that I can't.* *The British will say things that I won't.*
+There's a gap that's got to be filled, but there's no place for a gap.
+That would be a fancier construction with a missing VP with a hole in it
 
 Johan: I tried to organize a [SemEval](/SemEval) task around this, but
 no one seemed interested. Must be because they can't do it.
@@ -1770,8 +1682,8 @@ resolved form? Manually? with a mechanism?
 
 Johan: Yeah, I can show them. gmb.let.rug.nl/webdemo/demo
 
-Every man loves a woman.*; run the pipeline, check syntax, semantics,
-then expand the derivation to see CCG and DRT bit.*
+*Every man loves a woman.*; run the pipeline, check syntax, semantics,
+then expand the derivation to see CCG and DRT bit.
 
 Alex: So you're doing higher-order unification on the lambda
 expressions...
@@ -1783,18 +1695,15 @@ Johan: I have something but it's experimental code, not integrated yet.
 Basically what Nicholas Asher did. Abstraction is applied to the missing
 stuff.
 
-Johan: If you try
-
-Every man does.
+Johan: If you try *Every man does.*
 
 oe: Then you have to do something; we have to make you do something.
 
 Johan: This is my representation, but I'm not happy with it.
 
-Alex: You'd need an interface to lexical semantics that says that
-
-do *is not intransitive,* might *is not intransitive. POS tagging puts
-intrans verb.*
+Alex: You'd need an interface to lexical semantics that says that *do*
+is not intransitive, *might* is not intransitive. POS tagging puts
+intrans verb.
 
 Dan: But POS taggers do discriminate between intransitives and
 auxiliaries.
@@ -1838,16 +1747,12 @@ like it, but don't see a better solution.
 
 Alex K: What problem?
 
-Johan: Distinguishing between
-
-Abrams is/was/used to be/will be Browne*.*
+Johan: Distinguishing between *Abrams is/was/used to be/will be Browne*.
 
 oe: One of these two boxes is there to have a place for the tense
 information.
 
-Dan:
-
-might be Browne
+Dan: *might be Browne*
 
 Johan: Then there's be a box for the modality.
 
@@ -1870,24 +1775,19 @@ In Boxer there is also an option 'copula true or false' if you don't
 like this and would prefer a being event.
 
 Johan: Copula adjective, copula PP aren't clearly the same. But it's the
-same problem. Or maybe you don't have that problem.
-
-Abrams is old *still need something to put the tense on.*
+same problem. Or maybe you don't have that problem. *Abrams is old*
+still need something to put the tense on.
 
 Dan: And you're not supplying any kind of situation for the adjectives.
 
 Johan: I do now, since a year. But I don't for the PP. Probably have to
 make that a three place relation. But I don't like it so much.
 
-Dan:
-
-Abrams is present *v.* Abrams is here *will be quite different.*
+Dan: *Abrams is present* v. *Abrams is here* will be quite different.
 
 Johan: No. In CCG that will be the same category...
 
-oe:
-
-Abrams is in the room*?*
+oe: *Abrams is in the room*?
 
 Dick: It gets to be really weird, prepositions having events if they are
 modifying events.
@@ -1911,9 +1811,8 @@ Ann: I think you should say eventuality, not event.
 
 Dan/oe: Right, that's what you mean.
 
-Johan:
-
-He was walking about in the room *--- you have an extra event there.*
+Johan: *He was walking about in the room* --- you have an extra event
+there.
 
 Dan: Yeah, but it can be inert.
 
@@ -1927,37 +1826,27 @@ Dan: What do you do with the adjectives?
 
 Johan: Always two-place (always with the extra argument slot).
 
-Dan: But you're not ready to do the very same thing for the PPs.
+Dan: But you're not ready to do the very same thing for the PPs. *The
+dog angry at the cat* v. *The dog in the park*?
 
-The dog angry at the cat *v.* The dog in the park*?*
+Johan: But that's a selected PP by *angry*
 
-Johan: But that's a selected PP by
-
-angry
-
-Dan: Okay,
-
-the dog happy yesterday*: The position of the intersective modifier
-isn't interesting. Some adjectives are post-nominal, if they end up
-phrasal.*
+Dan: Okay, *the dog happy yesterday*: The position of the intersective
+modifier isn't interesting. Some adjectives are post-nominal, if they
+end up phrasal.
 
 Dick: Is the additional eventuality only to hang tense off of?
 
 Dan: It supplies the convenient piece of combinatorics for modifiers:
+*right under the table*, *just in the park*
 
-right under the table*,* just in the park
-
-Alex:
-
-The dog in the park yesterday was out with my daughter last week.
-yesterday *has to modify the* in *eventuality.*
+Alex: *The dog in the park yesterday was out with my daughter last
+week.* *yesterday* has to modify the *in* eventuality.
 
 Alex K: It seems like the predicative copula is also interesting topic
 of discussion.
 
-Cleo: Isn't
-
-Browne is a manager *also predicative?*
+Cleo: Isn't *Browne is a manager* also predicative?
 
 oe: We consider that a borderline case. We were just discussing why we
 did not include adjective or PP examples which we consider a predicative
@@ -1970,9 +1859,7 @@ Dan/Cleo: It may not be a quantified expression. It may be a property.
 oe: We included it because we expected it to be a borderline case.
 
 Alex K: Should we ask people to give their opinions about the
-predicative one? Johan your position is that in
-
-Abrams is old *...*
+predicative one? Johan your position is that in *Abrams is old* ...
 
 Johan: Go to webdemo: there's a being old state (s1) where the tense is.
 but haven't added it for PPs, so there's an extra box (p1).
@@ -1984,11 +1871,9 @@ Johan: But just open any textbook on formal semantics...
 
 Alex: But that's because they don't think about these things.
 
-Dick:
-
-buttered the toast in the room *There's an event, and then a
+Dick: *buttered the toast in the room* There's an event, and then a
 prepositional event that connects the two. If we're going to semantics
-rather than syntax, what the hell does that second event mean?*
+rather than syntax, what the hell does that second event mean?
 
 Alex: The event of buttering the toast is in the state of being the
 room.
@@ -1997,10 +1882,8 @@ Dick: Can it change?
 
 Alex: It's got spatio-temporal extent.
 
-Dan:
-
-frequently in the room *--- what is frequently going to quantify if it
-doesn't have something to count.* The dog frequently in the room
+Dan: *frequently in the room* --- what is frequently going to quantify
+if it doesn't have something to count. *The dog frequently in the room*
 
 Dick: This is saying that all modification has to be done in a
 Davidsonian way. Predicate modifiers are completely out? Why is that?
@@ -2049,9 +1932,7 @@ and adverbs aren't that different...
 Dick: Temporal modification of an adjective, does that pick out a time
 different from the actual temporal reference of the clause?
 
-Ann:
-
-The once-green lawn is now brown.
+Ann: *The once-green lawn is now brown.*
 
 Alex: Are there any languages where you get time info on prep?
 
@@ -2072,18 +1953,15 @@ see it.
 Johan: Yeah. But I use this usually for the modal relation, not the
 copula.
 
-Alex: And you wouldn't want frequently modifying possible worlds.
-
-The dog is frequently in the room.
+Alex: And you wouldn't want frequently modifying possible worlds. *The
+dog is frequently in the room.*
 
 Johan: It's a usual possible world or something like that.
 
 Alex: Right. It's an abstract object, a discourse referent. Reified.
 Made salient. I'm not wildly happy with modifying that usually.
 
-Dick: In something like
-
-old man*, is it just man(x) and old(x)?*
+Dick: In something like *old man*, is it just man(x) and old(x)?
 
 Johan: Not anymore. Otherwise you don't get inferences.
 
@@ -2100,22 +1978,18 @@ Johan: In the formalism, yes. Linguistically, probably not.
 
 Dick: Another way of doing this is ... scope referent for everything
 other than function words. But they refer to concepts, not individuals.
-For
-
-very old man*, you'd actually have an amod from man to old, and then an
-amod of old to very. That's not the semantics introducing any kind of
-eventuality. You've just got the man. It's a little harder with PPs. I
-tried it at one point and backed out of it don't remember why. Right
-now, the prepositions are being treated more like function words:
+For *very old man*, you'd actually have an amod from man to old, and
+then an amod of old to very. That's not the semantics introducing any
+kind of eventuality. You've just got the man. It's a little harder with
+PPs. I tried it at one point and backed out of it don't remember why.
+Right now, the prepositions are being treated more like function words:
 in(x,y). Used to have pmod and parg. That's carrying no ontological
-commitment to having these additional eventualities.*
+commitment to having these additional eventualities.
 
-Dan:
-
-People in the room yesterday *... here* yesterday *is modifying the
-prepositional phrase. If I don't have the same shape for PPs as NOMs and
-verbs, then I've got to do something very different for the*
-yesterday*.*
+Dan: *People in the room yesterday* ... here *yesterday* is modifying
+the prepositional phrase. If I don't have the same shape for PPs as NOMs
+and verbs, then I've got to do something very different for the
+*yesterday*.
 
 Dick: That's where the pmod would be useful...
 
@@ -2136,28 +2010,21 @@ context, not the verb that's heading the clause.
 Emily: So you see a strong difference between predicative and
 attributive cases.
 
-Dan: So you're going to get very different representations for
-
-dog which is happy today *v.* dog happy today*.*
+Dan: So you're going to get very different representations for *dog
+which is happy today* v. *dog happy today*.
 
 Dick: Think of contexts and world-time pairs. If you've got a new time,
-you should have a new context. So
+you should have a new context. So *today* should trigger a context.
 
-today *should trigger a context.*
+Dan: *The dog happy in the room*/*The dog which is happy in the room*
 
-Dan:
-
-The dog happy in the room*/*The dog which is happy in the room
-
-Dick: Those are different, because you can also get
-
-The dog which was happy in the room. *If you're worried about that and
-aren't worried about being compositional, you can wipe out the separate
-context for* which is happy in the room *to make it look like* happy in
-the room*. But that's not what you're going to get if you're actually
-driving it from the structure of the sentence. I think if you're being
-fairly compositional, you're going to get fairly different
-representations.*
+Dick: Those are different, because you can also get *The dog which was
+happy in the room.* If you're worried about that and aren't worried
+about being compositional, you can wipe out the separate context for
+*which is happy in the room* to make it look like *happy in the room*.
+But that's not what you're going to get if you're actually driving it
+from the structure of the sentence. I think if you're being fairly
+compositional, you're going to get fairly different representations.
 
 Dan: No I'm not. One just has more info about the tense on the
 eventuality.
@@ -2170,13 +2037,10 @@ a joke, actually.
 Tim: For the 'is in the room' thing, AMR does this reification game that
 sort of gets to this having a location relation and then having a
 variable for is in a room. We aggressively don't have ident relations
-because we say everything identical is the same variable. For
+because we say everything identical is the same variable. For *Abrams is
+Browne* we have one node with two names hanging on it.
 
-Abrams is Browne *we have one node with two names hanging on it.*
-
-Dan: What about
-
-Abrams isn't Browne*.*
+Dan: What about *Abrams isn't Browne*.
 
 many: Polarity -.
 
@@ -2184,16 +2048,12 @@ Dan: on what?
 
 Tim: Could have a have-name relation.
 
-Dick: What if it's not named things?
-
-The dog is the cat.
+Dick: What if it's not named things? *The dog is the cat.*
 
 Tim: We have a loose use of the modifier relation, which I guess would
 probably be the closest thing which is really ugly.
 
-Dan: And for pronouns?
-
-You are him.
+Dan: And for pronouns? *You are him.*
 
 Tim: Probably you mod him or you domain him? The model in which identity
 things become one node breaks down when you're trying to talk about
@@ -2207,9 +2067,7 @@ identity. Abrams is Browne could be something like the identity of
 Abrams is the same as the identity of Browne, but we don't have a core
 identity relation.
 
-Dan: Likewise for modals, like
-
-Abrams is probably Browne.
+Dan: Likewise for modals, like *Abrams is probably Browne.*
 
 Tim: That's just a huge gap.
 
@@ -2226,9 +2084,7 @@ characteristics there. The thing that is the individual is the ACT and
 the category name is the PAT. Had to assume that the word order is
 fixed, and that Abrams here is the individual being described.
 
-Emily: And
-
-Abrams is old*?*
+Emily: And *Abrams is old*?
 
 Silvie: That would be the same. Same label, same topology.
 
@@ -2238,13 +2094,11 @@ Silvie: Convention. It would be redundant to the copular predicate.
 
 Johan: Why do you want an arrow there?
 
-oe: But in
+oe: But in *Abrams is old*, I wouldn't expect to interpret that as
+identity.
 
-Abrams is old*, I wouldn't expect to interpret that as identity.*
-
-Dan: You wouldn't be tempted to put in a blue arc there. So the
-
-be *can't be doing it by itself.*
+Dan: You wouldn't be tempted to put in a blue arc there. So the *be*
+can't be doing it by itself.
 
 Silvie: It wouldn't have occurred to me to make an arrow there, just
 couldn't quickly think of an argument.
@@ -2258,23 +2112,18 @@ oe: But that's not \#coref.
 Silvie: Any occurrence of a pronoun becomes an occurrence of this lemma.
 Not necessarily a generated node.
 
-Johan: (re ERS): So you basically stuck in the
-
-be*. I can do that too.*
+Johan: (re ERS): So you basically stuck in the *be*. I can do that too.
 
 Dan: There isn't much else I could have done. I don't have a way to put
 in the p1.
 
-Johan: This is what you get when you say
-
-copula -*. And so what about languages without copulas?*
+Johan: This is what you get when you say *copula -*. And so what about
+languages without copulas?
 
 Emily: You have to have some rule of syntax that either promotes one NP
 to predicate or joins the two. That rule can supply the predicate.
 
-oe: Brings up
-
-The theory is that Browne arrived.
+oe: Brings up *The theory is that Browne arrived.*
 
 Alex: Is this one polymorphic on the ARG2?
 
@@ -2294,14 +2143,11 @@ Dan: Did anyone else do that?
 Tim: AMR definitely being crazy did that. We verbalize things as much as
 possible, so theory and theorize is the semantic field.
 
-Dan:
+Dan: *The real disaster is that Browne arrived.* Are you going to have
+disaster being a sentential complement taking noun?
 
-The real disaster is that Browne arrived. *Are you going to have
-disaster being a sentential complement taking noun?*
-
-Tim: I don't think we have arguments for
-
-disaster*. It's just whatever arguments make sense.*
+Tim: I don't think we have arguments for *disaster*. It's just whatever
+arguments make sense.
 
 Dan: So what would it look like?
 
@@ -2317,40 +2163,28 @@ Woodley: I think that disaster does take a complement.
 
 Emily: I think you're letting your theory shape your judgments.
 
-oe:
-
-The disaster of John's arriving
+oe: *The disaster of John's arriving*
 
 Emily: That could be a modifier.
 
-Alex K:
+Alex K: *John's arriving is a disaster* ... why not say you're
+predicating disaster of it?
 
-John's arriving is a disaster *... why not say you're predicating
-disaster of it?*
+Dick: The *disaster* case convinced me that I don't want the more
+squashed representation.
 
-Dick: The
-
-disaster *case convinced me that I don't want the more squashed
-representation.*
-
-Emily:
-
-\*It would have been a disaster that Browne arrived. *... but that's
-probably just a tense problem.*
+Emily: *\*It would have been a disaster that Browne arrived.* ... but
+that's probably just a tense problem.
 
 Alex K: Is your point that you need a place to put tense?
 
 Dan: I need a place to put tense, but that's not different from before
-with
-
-Abrams is Browne*. The problem is that both* disaster *and the
+with *Abrams is Browne*. The problem is that both *disaster* and the
 preposition are inert, not looking for any arguments. Need a relation to
-join them.*
+join them.
 
 Woodley: I think that's right if you can come up with an example which
-is unequivocably non-relational, but we disagree on that for
-
-disaster*.*
+is unequivocably non-relational, but we disagree on that for *disaster*.
 
 Johan: DRS: additional box for x1 = p2 to put tense on p1, p2 is the
 theory.
@@ -2384,13 +2218,10 @@ Dick: I don't know. Just because it's a theory doesn't mean the theory
 is true. But it's nothing to do with the theory part of it, just that
 one half of the equality is a clause.
 
-Woodley:
+Woodley: *The misconception is that Browne arrived.*
 
-The misconception is that Browne arrived.
-
-Emily:
-
-The disaster is that Browne arrived.*? Is the clause veridical there?*
+Emily: *The disaster is that Browne arrived.*? Is the clause veridical
+there?
 
 Dick: It feels like that to me now.
 
@@ -2404,38 +2235,27 @@ Ann: I have never disagreed with you Woodley.
 
 Alex: It would at least solve that.
 
-Dan:
+Dan: *The real bonus is that Browne is going to be at the party*? Do you
+stop anywhere? Is there any noun that doesn't take a sentential
+complement?
 
-The real bonus is that Browne is going to be at the party*? Do you stop
-anywhere? Is there any noun that doesn't take a sentential complement?*
+Woodley: *apple*
 
-Woodley:
-
-apple
-
-Alex:
-
-The cherry on top is that Browne will be there.
+Alex: *The cherry on top is that Browne will be there.*
 
 Dick: It's not a sentential complement. It's that that noun applies to
 something. It's just what nouns and adjectives do---we don't say that
 adjectives have nouns as a complement. If you're prepared to allow free
 intermixing of regular objects and propositional objects, like you'll
-want for terms like
-
-theory *and* misconception*, they're just applying and describing those
-objects.*
+want for terms like *theory* and *misconception*, they're just applying
+and describing those objects.
 
 Dan: It's just predicational.
 
-Alex K:
+Alex K: *That Browne arrived is a disaster.*
 
-That Browne arrived is a disaster.
-
-Dan: Will you take it to
-
-Abrams is Browne *too? If you take the view that nouns can apply to
-whatever.*
+Dan: Will you take it to *Abrams is Browne* too? If you take the view
+that nouns can apply to whatever.
 
 Alex K: There's an =Browne predicate that you're applying to Abrams.
 
@@ -2453,9 +2273,8 @@ Dan: I'm not worried about that for theory, since it has a way of
 combining with a proposition.
 
 Woodley: Dan you've entertained the idea that proper nouns are pretty
-close to common nouns, so
-
-Browne is a manager *and* Browne is Abrams *can look similar.*
+close to common nouns, so *Browne is a manager* and *Browne is Abrams*
+can look similar.
 
 Dick: Starting to remember some of our discussions about copulas. When
 you've got a copula predicative, you're taking the intersection of two
@@ -2472,31 +2291,25 @@ with what to do with the tense information coming in from the sentence.
 Dick: Was there any problem with negation in that?
 
 Cleo: I don't think the negation would have been a problem --- they
-don't intersect. I thought more of the problem would be the
-
-Abrams is Browne*, because we couldn't get down to the individual
-level.*
+don't intersect. I thought more of the problem would be the *Abrams is
+Browne*, because we couldn't get down to the individual level.
 
 Dan: Let me help you with that bridge a little. You can certainly in
-talking about families say,
-
-John is obviously Browne*/*John is obviously a Browne *--- setting up a
-set of individuals using that phrasing. It's still a jump to say I've
-got two singleton sets and make one predicate over the over.*
+talking about families say, *John is obviously Browne*/*John is
+obviously a Browne* --- setting up a set of individuals using that
+phrasing. It's still a jump to say I've got two singleton sets and make
+one predicate over the over.
 
 Cleo: We didn't have easy resources to specify a single set.
 
-Dan:
-
-Abrams is the only Browne*: I've already told you they're singleton
-sets, but that's still impeccable.*
+Dan: *Abrams is the only Browne*: I've already told you they're
+singleton sets, but that's still impeccable.
 
 Emily: Why is there a problem with intersecting singleton sets? That
 just means they're the same set.
 
-Alex K: Are you asserting or presupposing that just now?
-
-Abrams is Browne *it's presupposed.*
+Alex K: Are you asserting or presupposing that just now? *Abrams is
+Browne* it's presupposed.
 
 Dan: Maybe that matters a lot.
 
@@ -2504,15 +2317,11 @@ Alex K: Names are weird.
 
 Johan: In the indefinite construction that means the same as named?
 
-Dan:
+Dan: *Abrams is a Browne* --- I assume that's doing a lot of the same
+work as in *Abrams is Browne*.
 
-Abrams is a Browne *--- I assume that's doing a lot of the same work as
-in* Abrams is Browne*.*
-
-Johan: Maybe
-
-Mary is Browne*, even though she's not named Browne at all. It means
-she's typical of the family.*
+Johan: Maybe *Mary is Browne*, even though she's not named Browne at
+all. It means she's typical of the family.
 
 Alex K: Earlier I proposed that you can say that 'is-equal-to-Browne' is
 predicated of Abrams.
@@ -2531,10 +2340,8 @@ Alex K: But then you get into these problems about single sets.
 
 Dick: Cleo and I wrote a paper on cardinality restrictions on concepts.
 
-Dan:
-
-Abrams are Brownes *isn't the same thing --- it's something radically
-different.*
+Dan: *Abrams are Brownes* isn't the same thing --- it's something
+radically different.
 
 Alex K: Because it's a subset.
 
@@ -2553,26 +2360,20 @@ Silvie: The focus here is the theory. What we name the theory now is the
 fact that Browne arrived --- it has the property of being the theory
 that we are concerned about.
 
-Dan:
-
-That Browne arrived was our theory *would be happier?*
+Dan: *That Browne arrived was our theory* would be happier?
 
 Silvie: The annotators are already used to identifying/finding what the
 individual and what the category is. If this were full-fledged
 annotation with topic/focus annotation, then theory would be to the
 right.
 
-Dan:
-
-Alex's exhaustion was that it's half past five
+Dan: *Alex's exhaustion was that it's half past five*
 
 Emily: Star.
 
 ALex K: Are there any examples that people are really interested in?
 
-Johan: What about definitionals, like
-
-A whale is a mammal.
+Johan: What about definitionals, like *A whale is a mammal.*
 
 Alex: That's generic. You've got to have another relation there.
 
@@ -2580,29 +2381,20 @@ Dan: I do nothing interesting.
 
 Tim: We do set-subset.
 
-Johan: Right, it's directional. You can't do
+Johan: Right, it's directional. You can't do *A mammal is a whale.*
 
-A mammal is a whale.
+Dan: *One mammal is a whale.* is better.
 
-Dan:
+Dick: *\*A manager is Browne.*/*Browne is a manger.*
 
-One mammal is a whale. *is better.*
-
-Dick:
-
-\*A manager is Browne.*/*Browne is a manger.
-
-Dan:
-
-One manger is Browne.
+Dan: *One manger is Browne.*
 
 Johan: In apposition, do you have the same identity relation?
 
 Dan: I call it something different. I call it appos\_rel. What I could
 prefer to do is use the new creatures in MRS called individual
-constraints (ICONS). I'm inclined to say that in
-
-John, the manager, just bought a boat. *it's an ICONS.*
+constraints (ICONS). I'm inclined to say that in *John, the manager,
+just bought a boat.* it's an ICONS.
 
 Alex: Careful with that. I like the fact that you've got a different
 predication because appositives are presupposed.
@@ -2619,33 +2411,25 @@ don't want the grammar to wash that out.
 Dick: What's really interesting from this discussion is that it's not an
 equality relation, but a directional subsetting relation.
 
-Dan:
+Dan: *Managers are idiots* -- there's some kind of subset relation.
+These guys are included in those guys.
 
-Managers are idiots *-- there's some kind of subset relation. These guys
-are included in those guys.*
+Dick: Even something like *Browns is old.* What's interesting about that
+is that if you take it as being subsetting rather than equality, that
+actually makes the adjective and PP complements look much more similar
+to the noun ones.
 
-Dick: Even something like
-
-Browns is old. *What's interesting about that is that if you take it as
-being subsetting rather than equality, that actually makes the adjective
-and PP complements look much more similar to the noun ones.*
-
-Dan: I agree with
-
-John is a manager *--- that really ought to be a predication. But* John
-is Browne *still feels different. We don't want predication in that
-case? And likewise,* The theory is... *you want that to be predication?*
+Dan: I agree with *John is a manager* --- that really ought to be a
+predication. But *John is Browne* still feels different. We don't want
+predication in that case? And likewise, *The theory is...* you want that
+to be predication?
 
 Johan: No identity.
 
-Dan:
+Dan: *My favorite theory is that there's more than one kind of copula.*
 
-My favorite theory is that there's more than one kind of copula.
-
-Emily: To Woodley: Do you want that to mean
-
-My theory is that there's more than one kind of copula *and* My theory
-is my favorite*.*
+Emily: To Woodley: Do you want that to mean *My theory is that there's
+more than one kind of copula* and *My theory is my favorite*.
 
 Dan: Favorite means one among of a set of theories, and if the
 proposition is already in that package, you can't then pick out the one
@@ -2654,31 +2438,24 @@ theory that is associated with the proposition.
 oe: We don't want that proposition in the RESTR of the quantifier. Isn't
 that what you mean?
 
-Dan: No... Woodley wants to treat it like
-
-The picture is of Bill.
+Dan: No... Woodley wants to treat it like *The picture is of Bill.*
 
 Woodley: Do you give it to me for that one?
 
-Dan: No:
-
-My favorite picture is of Bill. *I don't want it to be that way there.*
+Dan: No: *My favorite picture is of Bill.* I don't want it to be that
+way there.
 
 Emily: Isn't this what oe was saying about not wanting that in
 restriction of the quantifier.
 
 Woodley: I agree that might be a problem.
 
-Alex:
+Alex: *The only conviction was for burglary* v. *The only conviction for
+burglary* are very different. You've got to set up in the discourse
+context an alternative set.
 
-The only conviction was for burglary *v.* The only conviction for
-burglary *are very different. You've got to set up in the discourse
-context an alternative set.*
-
-Emily:
-
-The only conviction reversed was for burglary*/*The only conviction for
-burglary was reversed.
+Emily: *The only conviction reversed was for burglary*/*The only
+conviction for burglary was reversed.*
 
 Alex K: These are all definite descriptions --- these are things that
 happen in the presupposition, not the assertion, so Woodley doesn't have
@@ -2705,9 +2482,7 @@ that having the extra inference, it's not as lean.
 
 Woodley: I'd like the proposition to show up inside the scope of what I
 consider the relational noun and ideally only in its scope. Maybe it's
-better to say
-
-The theory is the theory that Browne arrived.
+better to say *The theory is the theory that Browne arrived.*
 
 Emily: What do you mean by "say"? You want the MRS to show that?
 
