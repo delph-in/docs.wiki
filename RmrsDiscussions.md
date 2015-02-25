@@ -156,3 +156,15 @@ is probably only partial, and additional links are welcome.
 
     -   [Quantum MRS, with a special focus on idioms and linking to
         WordNet representation of lexical semantics](TomarQuantumMRS)
+
+-   From the [Comparative Computational Semantics
+    Workshop](WeSearch_Ccs), November 2014 (not exclusively about MRS)
+
+    -   [First Day](WeSearch_CcsDayOne): Control, (Closed) Clausal
+        Complements/Propositional Arguments
+
+    -   [Second Day](WeSearch_CcsDayTwo): Gerunds (aka Closed Clausal
+        Complements, cont), Nominalization, (Identity) Copulae
+
+    -   [Third Day](WeSearch_CcsDayTwo): Identity Copulae (cont, \`:'
+        and others), Comparatives
