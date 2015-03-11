@@ -54,7 +54,8 @@ delegated to sub-pages, for example the
 [LapDevelopment/Tree](LapDevelopment_Tree),
 [LapDevelopment/MongoDB](LapDevelopment_MongoDB),
 [LapDevelopment/Abel](LapDevelopment_Abel),
-[LapDevelopment/Tasks](LapDevelopment_Tasks), or
+[LapDevelopment/Annotations](LapDevelopment_Annotations),
+[LapDevelopment/Giellatekno](LapDevelopment_Giellatekno), or
 [LapDevelopment/Tests](LapDevelopment_Tests) pages.
 
 ## LAP Tree
