@@ -312,3 +312,9 @@ analysis, e.g. from the above:
 We will need to consult with our Giellatekno colleagues to better
 understand the interpretation of the ‘\*’ (asterisk) annotation on some
 parts of speech and tags.
+
+# Workflow Simulation
+
+    /projects/lap/development/trunk/tree/python/lap/python /projects/lap/development/trunk/tools/data_source/upload_helper.py ~/src/lap/tree/gt/etc/test.txt /tmp/media.oe.sme.rpt
+    /projects/lap/development/trunk/tree/etc/driver ==tool gt ==process tokenize /tmp/media.oe.sme.rpt /tmp/gt_tokenize.oe.sme.rpt
+    /projects/lap/development/trunk/tree/etc/driver ==tool gt ==process disambiguate /tmp/gt_tokenize.oe.sme.rpt /tmp/gt_disambiguate.oe.sme.rpt
