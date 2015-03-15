@@ -16,8 +16,13 @@ network and require authentication:
       bind_ip = 127.0.0.1,10.110.0.132
       auth = true
 
-In /etc/init.d/mongod, declare NUMA policy (interleaving memory over all
-cpus) for the database daemon:
+Allow for larger namespace files (to avoid a limit of some 24,000
+collections):
+
+      nssize = 2048
+
+And declare NUMA policy (interleaving memory over all cpus) for the
+database daemon:
 
       daemon [...] "numactl --interleave=all $exec [...]"
 
