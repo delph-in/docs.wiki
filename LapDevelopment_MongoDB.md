@@ -19,7 +19,7 @@ network and require authentication:
 Allow for larger namespace files (to avoid a limit of some 24,000
 collections):
 
-      nssize = 2048
+      nssize = 512
 
 And declare NUMA policy (interleaving memory over all cpus) for the
 database daemon:
