@@ -16,7 +16,25 @@
 
 6.  **end-to-end**: \# of generated items / \# of input sentences
 
-## ab'''br'''eviations
+## numbers
+
+After using gTest, the numbers are described in the following format.
+Before that, only the total coverages are presented.
+
+**coverage (u) / readings (u)**
+
+For example, **4.94 (7.89) / 1.5 (2.6667)** means the coverage for
+grammatical items is 4.94%, the coverage for ungrammatical items is
+7.89%, the average number of readinfs for grammatical items is 1.5, and
+the average number of readings for ungrammatical items is 2.6667.
+
+Not all datasets have ungrammatical items. If there is no ungrammatical
+item in the dataset, () is missing.
+
+Note that with the numbers for grammatical items, the higher the better,
+while with those for ungrammatical ones the lower the better.
+
+## abbreviations
 
 1.  auto: lexical items automatically constructed from the Sinica
     treebank
