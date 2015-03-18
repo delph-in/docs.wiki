@@ -9,7 +9,8 @@
 
 3.  **br**: robust parsing with **br**idge rules
 
-4.  **unk+br**: **unk**nown word handling and robust parsing
+4.  **unk+br**: **unk**nown word handling and robust parsing with
+    **br**idge rules
 
 5.  **generation**: using the result of \[1\] as the input MRSes (\# of
     generated items / \# of parse items)
