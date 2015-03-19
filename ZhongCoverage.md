@@ -112,3 +112,7 @@ the tools below must be enrolled as PATH in \~/.bashrc (or whatever).
     generation.
 
 3.  **End-to-end Coverage**: Parsing Coverage \* Generation Coverage
+
+# History Of Coverage
+
+See [ZhongHistory](ZhongHistory)
