@@ -17,9 +17,11 @@ The default option values are as follows.
 
 3.  **timeout**: 5 (sec.)
 
-4.  **max-chart-megabyte**: 256 (mb)
+4.  **max-chart-megabyte**: 256 (mb) for parsing, 2048mb for generation
+    (fixed)
 
-5.  **max-unpack-megabyte**: 256 (mb)
+5.  **max-unpack-megabyte**: 256 (mb) for parsing, 2048mb for generation
+    (fixed)
 
 If you run the following script, it will test both the regression test
 with all testsuites for comparison and the coverage test with all the
