@@ -1,5 +1,6 @@
-Notes on Quantum MRS: places where we want access to both the original
-and literal meaning (or componential and combined meaning).
+Notes on Quantum (née Schrödinger) MRS: places where we want access to
+both the original and literal meaning (or componential and combined
+meaning).
 
 Various discussions at: [Tomar](TomarQuantumMRS),
 [Bellingham](TheAbbey_Chrysalis2014SchrodingerMrs).
@@ -7,3 +8,6 @@ Various discussions at: [Tomar](TomarQuantumMRS),
 *[A review of the Hispanic paradox: time to spill the
 beans?](http://err.ersjournals.com/content/23/134/439.full)* in this
 title, they are revealing the secret that beans are good for you.
+
+[Ob Cat
+Pic](https://aheinakroon.files.wordpress.com/2011/12/schrdi1.jpg?w=336&h=252).
