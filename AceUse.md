@@ -21,6 +21,13 @@ the output (one EP per line)
 
     NOTE: 1 readings, added 183 / 63 edges to chart (22 fully instantiated, 26 actives used, 11 passives used)      RAM: 1327k
 
+#### Batch Parsing
+
+With sensible limits and using tnt for POS tagging (which enables
+unknown word processing).
+
+    cat FILE | ace --max-chart-megabytes=1920 --max-unpack-megabytes=2048 --tnt-model wsj.tnt -g eng.dat -Tf -n 10 
+
 ## Paraphrasing
 
 Pipe parse output into generation:
