@@ -59,3 +59,15 @@ class="u">**NOT**</span> interchangable.
 To parse a sentence, use this:
 
     echo "chim bay." | ace -g virgo.dat -1Tf
+
+### Write HPSG papers with LaTeX
+
+-   Start ace with LUI mode:
+
+<!-- -->
+
+    ace -g erg.dat -l
+
+Click on any tree to open a bigger tree view and then press l (L)
+button. The tree LaTeX code will be written into /tmp/ folder. This
+method works for MRS diagrams as well.
