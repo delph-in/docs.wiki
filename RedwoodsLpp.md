@@ -1,9 +1,9 @@
 # Data/Software Companion for Layers of Interpretation: On Grammar and Compositionality
 
 *Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard and
-Ann Copestake. 2015. Layers of Interpretation: On Grammar and
-Compositionality. In Proceedings of the 11th International Conference on
-Computational Semantics (IWCS 2015), London.*
+Ann Copestake. 2015. [Layers of Interpretation: On Grammar and
+Compositionality](/FIXME). In Proceedings of the 11th International
+Conference on Computational Semantics (IWCS 2015), London.*
 
 ## Data
 
