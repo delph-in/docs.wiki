@@ -1,7 +1,7 @@
 Zhong \[\|\] is an HPSG/MRS-based DELPH-IN grammar for the Chinese
 languages, including Mandarin Chinese (simplified and traditional),
 Cantonese, Min, etc. This grammar is based off ManGO
-(<http://moin.delph-in.net/MandarinGrammarOnline>) created by Junstin
+(<http://moin.delph-in.net/MandarinGrammarOnline>) created by Justin
 Yang ([JustinChunleiYang](JustinChunleiYang)) and Dan Flickinger
 (<http://lingo.stanford.edu/dan/>).
 
@@ -56,3 +56,8 @@ service.
 ## Phenomena-based Testsuites
 
 <https://github.com/delph-in/zhong/tree/master/cmn/zhs/testsuites>
+
+# Contributors
+
+[FrancisBond](FrancisBond) [SanghounSong](SanghounSong)
+[JustinChunleiYang](JustinChunleiYang) [DanFlickinger](DanFlickinger)
