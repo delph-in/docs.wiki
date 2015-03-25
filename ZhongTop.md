@@ -50,3 +50,7 @@ service.
 -   [MatrixMrsTestSuiteCantonese](MatrixMrsTestSuiteCantonese)
 
 -   [MatrixMrsTestSuiteIndonesian](MatrixMrsTestSuiteIndonesian)
+
+## Phenomena-based Testsuites
+
+<https://github.com/delph-in/zhong/tree/master/cmn/zhs/testsuites>
