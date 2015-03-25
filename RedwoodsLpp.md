@@ -47,17 +47,17 @@ the treebanks for the [1214 release of the ERG](/FIXME).
 
 ## Guidelines
 
-We the following annotation guidelines in our IAA study. The versions
-linked here were refined on the basis of discussion of the 50-item trial
-set and then used in the annotation of the 150-item sample set. Note
-that this was done in two passes: One pass annotating and adjudicating
-the sample and then trial without any bridging rules and then a second
-pass (sample first, then trial) for the items that were rejected in the
-initial adjudicated gold standard with the bridging rules turned on. The
-guidelines for treebanking with bridges were initially developed in the
-course of this study; the other guidelines predate this study and have
-been developed in the context of [ErgTreebanking](ErgTreebanking) more
-generally.
+We adopted the following annotation guidelines in our IAA study. The
+versions linked here were refined on the basis of discussion of the
+50-item trial set and then used in the annotation of the 150-item sample
+set. Note that this was done in two passes: One pass annotating and
+adjudicating the sample and then trial without any bridging rules and
+then a second pass (sample first, then trial) for the items that were
+rejected in the initial adjudicated gold standard with the bridging
+rules turned on. The guidelines for treebanking with bridges were
+initially developed in the course of this study; the other guidelines
+predate this study and have been developed in the context of
+[ErgTreebanking](ErgTreebanking) more generally.
 
 -   [General heuristics for ERG
     Treebanking](http://moin.delph-in.net/ErgTreebankingGuidelines?action=recall&rev=2)
