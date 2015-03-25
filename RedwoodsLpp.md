@@ -1,9 +1,9 @@
 # Data/Software Companion for Layers of Interpretation: On Grammar and Compositionality
 
-Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard and Ann
-Copestake. 2015. Layers of Interpretation: On Grammar and
+*Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard and
+Ann Copestake. 2015. Layers of Interpretation: On Grammar and
 Compositionality. In Proceedings of the 11th International Conference on
-Computational Semantics (IWCS 2015), London.
+Computational Semantics (IWCS 2015), London.*
 
 ## Data
 
@@ -13,3 +13,68 @@ collections: a 50-item trial set, for annotator training and guidelines
 refinement, and a 150-item sample set for measuring IAA. For each of
 these, we provide the individual annotations of each of the three
 annotators and an adjudicated gold standard:
+
+|              |                       |                       |                       |                       |
+|--------------|-----------------------|-----------------------|-----------------------|-----------------------|
+| Trial (50)   | [Annotator A](/FIXME) | [Annotator B](/FIXME) | [Annotator C](/FIXME) | [Adjudicated](/FIXME) |
+| Sample (150) | [Annotator A](/FIXME) | [Annotator B](/FIXME) | [Annotator C](/FIXME) | [Adjudicated](/FIXME) |
+
+In addition, the combined set of 200 adjudicated items are included in
+the treebanks for the [1214 release of the ERG](/FIXME).
+
+## Software
+
+-   Grammar and parser: The profiles for treebanking were prepared with
+    the [English Resource Grammar](ErgTop), [1214 release](/FIXME), and
+    the [ace parser](/FIXME).
+
+-   Treebanking: The annotation was done with the [Full Forest
+    Treebanker](FftbTop), at tagged version
+    <http://sweaglesw.org/svn/treebank/tags/packard-2015/>
+
+-   Interannotator agreement: Our IAA code is in [iwcs-iaa.lisp](/FIXME)
+    and can be invoked as follows (assuming the [LOGON system](LogonTop)
+    is also [installed](LogonInstallation)):
+
+<!-- -->
+
+    logon --binary --tty < iwcs-iaa.lisp
+
+-   Export: In addition to the native representations, the analyses in
+    the annotated profiles can be [exported in different
+    formats](/FIXME).
+
+## Guidelines
+
+We the following annotation guidelines in our IAA study. The versions
+linked here were refined on the basis of discussion of the 50-item trial
+set and then used in the annotation of the 150-item sample set. Note
+that this was done in two passes: One pass annotating and adjudicating
+the sample and then trial without any bridging rules and then a second
+pass (sample first, then trial) for the items that were rejected in the
+initial adjudicated gold standard with the bridging rules turned on. The
+guidelines for treebanking with bridges were initially developed in the
+course of this study; the other guidelines predate this study and have
+been developed in the context of [ErgTreebanking](ErgTreebanking) more
+generally.
+
+-   [General heuristics for ERG
+    Treebanking](http://moin.delph-in.net/ErgTreebankingGuidelines?action=recall&rev=2)
+    (updated after sample adjudication without bridges)
+
+-   [Notes on rule
+    distinctions](http://moin.delph-in.net/ErgTreebankingRules?action=recall&rev=1)
+    (not updated during this study)
+
+-   [Heuristics for treebanking with
+    bridges](http://moin.delph-in.net/ErgTreebankingBridges?action=recall&rev=5)
+    (updated after sample adjudication with bridges)
+
+-   [Lexical type
+    database](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/ltypes.cgi)
+    (not updated during this study; automatically generated from
+    ERG 1214)
+
+-   [Notes on lexical
+    types](http://moin.delph-in.net/ErgLeTypes?action=recall&rev=11)
+    (not updated during this study)
