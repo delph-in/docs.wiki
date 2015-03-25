@@ -1,8 +1,52 @@
-This is the project page for the Zhong grammar (\[\|\]), including
-Mandarin Chinese, Cantonese, Min, etc. You can download the current
-grammar from the Github \[<https://github.com/delph-in/zhong>\].
+Zhong \[\|\] is an HPSG/MRS-based DELPH-IN grammar for the Chinese
+languages, including Mandarin Chinese (simplified and traditional),
+Cantonese, Min, etc. This grammar is based off ManGO
+(<http://moin.delph-in.net/MandarinGrammarOnline>) created by Junstin
+Yang ([JustinChunleiYang](JustinChunleiYang)) and Dan Flickinger
+(<http://lingo.stanford.edu/dan/>).
 
-The Zhong grammar is largely grounded upon the ManGO
-(<http://moin.delph-in.net/MandarinGrammarOnline>) grammar, which was
-created by Junstin Yang ([JustinChunleiYang](JustinChunleiYang)) and Dan
-Flickinger (<http://lingo.stanford.edu/dan/>).
+# Repository
+
+You can download the current grammar from the
+[Github](https://github.com/delph-in/zhong). You can get the grammar
+using the following command.
+
+    $ git clone https://github.com/delph-in/zhong.git
+
+# Demo
+
+The demo page for Simplified Mandarin Chinese
+[zhs](http://compling.hss.ntu.edu.sg/demophin/cgi/zhs.cgi) is now on
+service.
+
+# Specifications
+
+## Processing
+
+-   [ZhongPreprocessing](ZhongPreprocessing)
+
+-   [ZhongYYMode](ZhongYYMode)
+
+## Translating
+
+-   [ZhongGeneration](ZhongGeneration)
+
+-   [ZhongTranslation](ZhongTranslation)
+
+## Testing
+
+-   [ZhongRegressionTest](ZhongRegressionTest)
+
+-   [ZhongCoverage](ZhongCoverage)
+
+-   [ZhongHistory](ZhongHistory)
+
+## MRS Testsuites
+
+-   [MatrixMrsTestSuiteMandarin](MatrixMrsTestSuiteMandarin)
+
+-   [MatrixMrsTestSuiteZhTw](MatrixMrsTestSuiteZhTw)
+
+-   [MatrixMrsTestSuiteCantonese](MatrixMrsTestSuiteCantonese)
+
+-   [MatrixMrsTestSuiteIndonesian](MatrixMrsTestSuiteIndonesian)
