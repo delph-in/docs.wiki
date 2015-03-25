@@ -62,9 +62,7 @@ To parse a sentence, use this:
 
 ### Write HPSG papers with LaTeX
 
--   Start ace with LUI mode:
-
-<!-- -->
+Start ace with LUI mode:
 
     ace -g erg.dat -l
 
