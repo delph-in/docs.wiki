@@ -26,7 +26,8 @@ the treebanks for the [1214 release of the ERG](/FIXME).
 
 -   Grammar and parser: The profiles for treebanking were prepared with
     the [English Resource Grammar](ErgTop), [1214 release](/FIXME), and
-    the [ace parser](/FIXME).
+    the [ACE parser](AceTop), [0.9.19
+    release](http://sweaglesw.org/svn/ace/tags/ace-0.9.19/).
 
 -   Treebanking: The annotation was done with the [Full Forest
     Treebanker](FftbTop), at tagged version
