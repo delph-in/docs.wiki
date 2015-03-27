@@ -42,7 +42,7 @@ instructions](http://www.tuaw.com/2013/09/06/running-linux-on-your-mac-2013-edit
 (<https://help.ubuntu.com/community/VirtualBox/GuestAdditions>)
 
     sudo apt-get update
-    sudo apt-get install virtualbox-guest-x11
+    sudo apt-get install virtualbox-guest-x11 # This may not work anymore. Try using a different method in the above link.
 
 5\) Restart you Virtual Machine.
 
