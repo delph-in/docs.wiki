@@ -15,9 +15,9 @@ using the following command.
 
 # Demo
 
-The demo page for Simplified Mandarin Chinese
-[zhs](http://compling.hss.ntu.edu.sg/demophin/cgi/zhs.cgi) is now on
-service.
+You can try Zhong (for Simplified Mandarin Chinese) here:
+[zhs](http://compling.hss.ntu.edu.sg/demophin/cgi/zhs.cgi). You have to
+segment the sentences yourself.
 
 # Specifications
 
