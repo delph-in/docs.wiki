@@ -49,8 +49,8 @@ while with those for ungrammatical ones the lower the better.
 
 1.  nbest: 5
 2.  timeout: 5 sec.
-3.  max-chart-megabytes: 256mb
-4.  max-unpack-megabytes: 256mb
+3.  max-chart-megabytes: 256mb for parsing, 2048mb for generation
+4.  max-unpack-megabytes: 256mb, 2048mb for generation
 
 # Development Data
 
