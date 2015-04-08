@@ -24,26 +24,27 @@ the treebanks for the [1214 release of the ERG](/FIXME).
 
 ## Software
 
--   Grammar and parser: The profiles for treebanking were prepared with
-    the [English Resource Grammar](ErgTop), [1214 release](/FIXME), and
-    the [ACE parser](AceTop), [0.9.19
-    release](http://sweaglesw.org/svn/ace/tags/ace-0.9.19/).
+**Grammar and Parser** The profiles for treebanking were prepared with
+the [English Resource Grammar](ErgTop), in its [1214
+release](http://svn.delph-in.net/erg/tags/1214), and the [ACE
+parser](AceTop), [0.9.19
+release](http://sweaglesw.org/svn/ace/tags/ace-0.9.19/).
 
--   Treebanking: The annotation was done with the [Full Forest
-    Treebanker](FftbTop), at tagged version
-    <http://sweaglesw.org/svn/treebank/tags/packard-2015/>
+**Treebanking** The annotation was done with the [Full Forest
+Treebanker](FftbTop), at tagged version
+<http://sweaglesw.org/svn/treebank/tags/packard-2015/>
 
--   Interannotator agreement: Our IAA code is in [iwcs-iaa.lisp](/FIXME)
-    and can be invoked as follows (assuming the [LOGON system](LogonTop)
-    is also [installed](LogonInstallation)):
+**Inter-Annotator Agreement** IAA statistics were computed using the
+code in
+[iaa.lisp](http://svn.delph-in.net/snug/starsem14/iwcs15/public/iaa.lisp)
+and can be invoked in the [LOGON system](LogonTop) (see the
+[LogonInstallation](LogonInstallation) page for installation
+instructions\]\]) as follows:
 
-<!-- -->
+      $LOGONROOT/redwoods --binary --erg --run iaa.lisp
 
-    logon --binary --tty < iwcs-iaa.lisp
-
--   Export: In addition to the native representations, the analyses in
-    the annotated profiles can be [exported in different
-    formats](/FIXME).
+**Export** In addition to the native representations, the analyses in
+the annotated profiles can be [exported in different formats](/FIXME).
 
 ## Guidelines
 
