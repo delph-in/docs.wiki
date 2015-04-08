@@ -52,7 +52,7 @@ or *characteristic variable* (Copestake 2009). We will at times say that
 a predication ‘introduces’ its intrinsic argument.
 
 For what is quite likely a blend of linguistic and technical reasons,
-the ERG also introduces intrinstic variables in the semantics of, among
+the ERG also introduces intrinsic variables in the semantics of, among
 others, adjectives, adverbs, and prepositions–eventualities in all three
 cases.
 
