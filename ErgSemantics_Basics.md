@@ -7,7 +7,7 @@ set of *handle constraints*.
 
 Each elementary predication (EP) is comprised of a *predicate* (an
 identifier of the relation) and a set of *role*–*argument* pairs, where
-the roles draw from a small, fixed inventory of role lables
+the roles draw from a small, fixed inventory of role labels
 (ARG<sub>0</sub>, ..., ARG<sub>n</sub> for ‘regular’ arguments; RSTR and
 BODY on generalized quantifiers; and a few others in more specialized
 constructions). Role values (i.e. arguments) are variables. Predicates
