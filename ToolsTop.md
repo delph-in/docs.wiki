@@ -5,32 +5,12 @@ people have written to make it easier to work with various DELPH-IN
 systems and grammars. If you have a tool that you use regularly with the
 DELPH-IN systems and think might be worth sharing, list it here.
 
--   [Egad](EgadTop) ([MichaelGoodman](MichaelGoodman))
+## Parser/Generators
 
-    -   Error mining and grammar analysis through generation results.
+-   [ACE](AceTop) ([WoodleyPackard](/WoodleyPackard))
 
--   [Ruby delphin gem](http://rubyforge.org/projects/delphin)
-    ([BillMcNeill](BillMcNeill))
-
-    -   A [Ruby](http://www.ruby-lang.org) package for working with
-        DELPH-IN data and tools
-
--   [PyPES](http://www.semantilog.org/pypes.html)
-    ([RichardBergmair](RichardBergmair))
-
-    -   Python library for scoping, first-order rewriting, and logical
-        inference
-
--   [DelphinTools](DelphinTools)
-
-    -   Tools for automatically efficiently running LOGON to create
-        appropriate MRSs: source language, transfer, target language,
-        variational.
-
--   [Linguistic Type Database](LkbLtdb)
-
-    -   A web interface for grammars made with the LKB that allows easy
-        access to inline documentation and minimal corpus search.
+    -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
+        grammars, supporting both parsing and generation.
 
 -   ["Agree" grammar engineering environment](AgreeTop)
     ([GlennSlayden](GlennSlayden))
@@ -38,12 +18,25 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A project to develop a new grammar engineering environment for
         working with DELPH-IN style TDL grammars.
 
--   [Vista extraction](VistaExtractionTop) ([JoaoSilva](JoaoSilva))
+## Utilities
 
-    -   Tool for extracting vistas from the files exported by the
-        grammar. Vistas are grammatical representations that collect
-        only a part of the linguistic information encoded in the
-        fully-fledged hpsg grammatical representation.
+-   [Converter](http://moin.delph-in.net/ToolsTop/converter.html)
+    ([AngelinaIvanova](AngelinaIvanova))
+
+    -   Converts ERG derivatino tree to bilexical syntactic
+        dependencies, and ERG EDs to bilexical semantic dependencies
+        (see ${LOGONROOT}/uio/dtm/converter.py)
+
+-   [DelphinTools](DelphinTools)
+
+    -   Tools for automatically efficiently running LOGON to create
+        appropriate MRSs: source language, transfer, target language,
+        variational.
+
+-   [Egad](EgadTop) ([MichaelGoodman](MichaelGoodman))
+
+    -   Error mining and grammar analysis through generation results.
+        (unmaintained, but may still work)
 
 -   [gDelta](GDeltaTop) ([NedLetcher](NedLetcher))
 
@@ -56,18 +49,30 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   Tool that removes components of the grammar that are currently
         not used.
 
+-   [Linguistic Type Database](LkbLtdb)
+
+    -   A web interface for grammars made with the LKB that allows easy
+        access to inline documentation and minimal corpus search.
+
 -   [SHORT-CLIMB](ClimbShortClimb) ([AntskeFokkens](AntskeFokkens))
 
     -   Tool that allows you to define modifications to a grammar and
         generates a modified version of the grammar based on the changes
         (and allows you to convert back)
 
--   [Converter](http://moin.delph-in.net/ToolsTop/converter.html)
-    ([AngelinaIvanova](AngelinaIvanova))
+-   [Typediff](TypediffTop) (Ned Letcher)
 
-    -   Converts ERG derivatino tree to bilexical syntactic
-        dependencies, and ERG EDs to bilexical semantic dependencies
-        (see ${LOGONROOT}/uio/dtm/converter.py)
+    -   A web app for exploring DELPH-IN grammar types used in the
+        processing of input.
+
+-   [Vista extraction](VistaExtractionTop) ([JoaoSilva](JoaoSilva))
+
+    -   Tool for extracting vistas from the files exported by the
+        grammar. Vistas are grammatical representations that collect
+        only a part of the linguistic information encoded in the
+        fully-fledged hpsg grammatical representation.
+
+## Libraries
 
 -   [PyDelphin](https://github.com/goodmami/pydelphin)
     ([MichaelGoodman](MichaelGoodman))
@@ -75,18 +80,14 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   Python libraries (and some scripts) for working with DELPH-IN
         data
 
--   [Stag](https://github.com/goodmami/stag)
-    ([MichaelGoodman](MichaelGoodman))
+-   [PyPES](http://www.semantilog.org/pypes.html)
+    ([RichardBergmair](RichardBergmair))
 
-    -   Workflow management and provenance tracking for
-        parsing/generation/etc.
+    -   Python library for scoping, first-order rewriting, and logical
+        inference
 
--   [ACE](AceTop) ([WoodleyPackard](/WoodleyPackard))
+-   [Ruby delphin gem](https://rubygems.org/gems/delphin)
+    ([BillMcNeill](BillMcNeill))
 
-    -   ACE (the Answer Constraint Engine) is a processor for DELPH-IN
-        grammars, supporting both parsing and generation.
-
--   [Typediff](TypediffTop) (Ned Letcher)
-
-    -   A web app for exploring DELPH-IN grammar types used in the
-        processing of input.
+    -   A [Ruby](http://www.ruby-lang.org) package for working with
+        DELPH-IN data and tools
