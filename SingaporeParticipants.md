@@ -1,0 +1,146 @@
+The following is the list of people invited for the 2015 DELPH-IN Summit
+in Singapore:
+
+-   [LarsAhrenberg](/LarsAhrenberg)
+
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
+-   [TimBaldwin](TimBaldwin)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+-   [NuriaBel](/NuriaBel)
+
+-   [EmilyBender](EmilyBender)
+
+-   [FrancisBond](FrancisBond)
+
+-   [AntonioBranco](AntonioBranco)
+
+-   [DavidBrodbeck](/DavidBrodbeck)
+
+-   [UlrichCallmeier](/UlrichCallmeier)
+
+-   [JohnCarroll](JohnCarroll)
+
+-   [AnnCopestake](AnnCopestake)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
+
+-   [BertholdCrysmann](BertholdCrysmann)
+
+-   [ChrisCurtis](ChrisCurtis)
+
+-   [RebeccaDridan](RebeccaDridan)
+
+-   [GuyEmerson](GuyEmerson)
+
+-   [DanFlickinger](DanFlickinger)
+
+-   [AntskeFokkens](AntskeFokkens)
+
+-   [SanaeFujita](/SanaeFujita)
+
+-   [ClaireGardent](/ClaireGardent)
+
+-   [MichaelGoodman](MichaelGoodman)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [FabiolaHenri](/FabiolaHenri)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [GordanaIlicHolen](/GordanaIlicHolen)
+
+-   [DavidInman](/DavidInman)
+
+-   [AngelinaIvanova](AngelinaIvanova)
+
+-   [MartinKay](/MartinKay)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [MilenKouylekov](/MilenKouylekov)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
+
+-   [TuanAnhLe](TuanAnhLe)
+
+-   [NedLetcher](NedLetcher)
+
+-   [ElisabethLien](/ElisabethLien)
+
+-   [JanToreLønning](/JanToreL%C3%B8nning)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [DavidMoeljadi](DavidMoeljadi)
+
+-   [MathieuMorey](/MathieuMorey)
+
+-   [LuisMorgadoCosta](LuisMorgadoCosta)
+
+-   [DavidMott](DavidMott)
+
+-   [StephanOepen](StephanOepen)
+
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KirilSimov](/KirilSimov)
+
+-   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [SanghounSong](SanghounSong)
+
+-   [LilingTan](LilingTan)
+
+-   TJTrimble
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+-   [ErikVelldal](ErikVelldal)
+
+-   [HuiZhenWang](HuiZhenWang)
+
+-   [RuiWang](/RuiWang)
+
+-   [ShanWang](ShanWang)
+
+-   [JimWhite](JimWhite)
+
+-   [FeiyuXu](FeiyuXu)
+
+-   [JustinChunleiYang](JustinChunleiYang)
+
+-   [OlgaZamaraeva](OlgaZamaraeva)
+
+-   [YiZhang](YiZhang)
