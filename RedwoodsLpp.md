@@ -14,10 +14,10 @@ refinement, and a 150-item sample set for measuring IAA. For each of
 these, we provide the individual annotations of each of the three
 annotators and an adjudicated gold standard:
 
-|              |                       |                       |                       |                       |
-|--------------|-----------------------|-----------------------|-----------------------|-----------------------|
-| Trial (50)   | [Annotator A](/FIXME) | [Annotator B](/FIXME) | [Annotator C](/FIXME) | [Adjudicated](/FIXME) |
-| Sample (150) | [Annotator A](/FIXME) | [Annotator B](/FIXME) | [Annotator C](/FIXME) | [Adjudicated](/FIXME) |
+|              |                                                                            |                                                                            |                                                                            |                                                                               |
+|--------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| Trial (50)   | [Annotator A](/FIXME)                                                      | [Annotator B](/FIXME)                                                      | [Annotator C](/FIXME)                                                      | [Adjudicated](/FIXME)                                                         |
+| Sample (150) | [Annotator A](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/a) | [Annotator B](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/b) | [Annotator C](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/c) | [Adjudicated](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/gold) |
 
 In addition, the combined set of 200 adjudicated items are included in
 the treebanks for the [1214 release of the ERG](/FIXME).
@@ -27,7 +27,7 @@ the treebanks for the [1214 release of the ERG](/FIXME).
 **Grammar and Parser** The profiles for treebanking were prepared with
 the [English Resource Grammar](ErgTop), in its [1214
 release](http://svn.delph-in.net/erg/tags/1214), and the [ACE
-parser](AceTop), [0.9.19
+parser](AceTop), in its [0.9.19
 release](http://sweaglesw.org/svn/ace/tags/ace-0.9.19/).
 
 **Treebanking** The annotation was done with the [Full Forest
@@ -39,12 +39,17 @@ code in
 [iaa.lisp](http://svn.delph-in.net/snug/starsem14/iwcs15/public/iaa.lisp)
 and can be invoked in the [LOGON system](LogonTop) (see the
 [LogonInstallation](LogonInstallation) page for installation
-instructions\]\]) as follows:
+instructions) as follows:
 
       $LOGONROOT/redwoods --binary --erg --run iaa.lisp
 
 **Export** In addition to the native representations, the analyses in
-the annotated profiles can be [exported in different formats](/FIXME).
+the annotated profiles can be exported into different formats (see the
+[ErgProcessing](ErgProcessing) page for general background and further
+pointers), e.g.
+
+      $LOGONROOT/redwoods --binary --erg --home `pwd` --increment none \
+        --export input,derivation,tree,mrs,eds --target /tmp gold
 
 ## Guidelines
 
