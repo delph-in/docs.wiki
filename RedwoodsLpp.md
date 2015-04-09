@@ -19,8 +19,8 @@ annotators and an adjudicated gold standard:
 | Trial (50)   | [Annotator A](/FIXME)                                                      | [Annotator B](/FIXME)                                                      | [Annotator C](/FIXME)                                                      | [Adjudicated](/FIXME)                                                         |
 | Sample (150) | [Annotator A](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/a) | [Annotator B](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/b) | [Annotator C](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/c) | [Adjudicated](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/gold) |
 
-In addition, the combined set of 200 adjudicated items are included in
-the treebanks for the [1214 release of the ERG](/FIXME).
+In addition, the 150 adjudicated items are included in the treebanks for
+the 1214 release of the ERG (as ‘lpps’).
 
 ## Software
 
@@ -49,7 +49,14 @@ the annotated profiles can be exported into different formats (see the
 pointers), e.g.
 
       $LOGONROOT/redwoods --binary --erg --home `pwd` --increment none \
-        --export input,derivation,tree,mrs,eds --target /tmp gold
+        --export tree,mrs,eds --target /tmp gold
+
+Note, however, that some components of ‘classic’ ERG profiles are
+missing in this data for technical reasons, including for example an
+explicit account of input and internal tokens and sub-node identifiers
+in the recorded derivation trees; thus, not all [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) analysis and post-processing
+functionality will be applicable to these profiles.
 
 ## Guidelines
 
