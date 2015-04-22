@@ -10,17 +10,17 @@ Conference on Computational Semantics (IWCS 2015), London.*
 The inter-annotator agreement study in Bender et al 2015 draws its data
 from Antoine de Saint-Exupéry's *The Little Prince*. The data is in two
 collections: a 50-item trial set, for annotator training and guidelines
-refinement, and a 150-item sample set for measuring IAA. For each of
-these, we provide the individual annotations of each of the three
-annotators and an adjudicated gold standard:
+refinement, and a 150-item sample set for measuring IAA. The links below
+provide access to the individual and adjudicated profiles for the
+150-item sample set:
 
 |              |                                                                            |                                                                            |                                                                            |                                                                               |
 |--------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| Trial (50)   | [Annotator A](/FIXME)                                                      | [Annotator B](/FIXME)                                                      | [Annotator C](/FIXME)                                                      | [Adjudicated](/FIXME)                                                         |
 | Sample (150) | [Annotator A](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/a) | [Annotator B](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/b) | [Annotator C](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/c) | [Adjudicated](http://svn.delph-in.net/snug/starsem14/iwcs15/public/tsdb/gold) |
 
 In addition, the 150 adjudicated items are included in the treebanks for
-the 1214 release of the ERG (as ‘lpps’).
+the 1214 release of the ERG (as ‘lpps’). Those also interested in the
+50-item trial set should contact the authors for access.
 
 ## Software
 
