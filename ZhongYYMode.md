@@ -75,3 +75,12 @@ Here is an example.
     $ art -Ya "python utils/cmn2yy.py | ace -g hans.dat -y" tsdb/gold/chart-mapping/
     reading results for                1    1 results
     reading results for                2    1 results
+
+## Trouble Shooting
+
+If you are using the latest version of NLTK, cmn2yy.py may not work,
+because the data structure was slightly changed. If so, edit the
+following line (add *\[0\]* after *result*).
+
+    for w in result:
+       ...
