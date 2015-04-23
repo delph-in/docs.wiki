@@ -117,7 +117,7 @@ in Singapore:
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) (Aug. 3 - Aug. 7)
 
 -   [LilingTan](LilingTan)
 
