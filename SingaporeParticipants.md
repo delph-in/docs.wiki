@@ -12,7 +12,7 @@ in Singapore:
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) Aug 3-7, sticking around for HPSG
 
 -   [FrancisBond](FrancisBond)
 
