@@ -5,7 +5,8 @@ in Singapore:
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
--   [TimBaldwin](TimBaldwin)
+-   [TimBaldwin](TimBaldwin) ... will unfortunately have to decline this
+    year
 
 -   [DorotheeBeermann](/DorotheeBeermann)
 
