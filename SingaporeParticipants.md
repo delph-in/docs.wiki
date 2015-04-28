@@ -76,7 +76,7 @@ in Singapore:
 
 -   [TuanAnhLe](TuanAnhLe)
 
--   [NedLetcher](NedLetcher)
+-   [NedLetcher](NedLetcher) (Aug 3-7)
 
 -   [ElisabethLien](/ElisabethLien)
 
