@@ -12,12 +12,12 @@ include all ‘non-standard’ binaries and libraries in the LAP Tree,
 including command interpreters (like Perl, Python, and Java) that
 transcend the ‘basic’ operating system.
 
-At present, all users always use the *trunk* of the LAP tree, which is
-checked out to /projects/lap/tree/trunk/ and updated manually (on an
-as-need basis) by LAP developers. The mid-term goal is to enable users
-to request individual revisions of components directly in Galaxy, and
-then dynamically populate a user-specific instance of (relevant parts
-of) the LAP Tree. To approach this vision (sometime in mid- to
+At present, all users use the *trunk* of the LAP tree (which is checked
+out to /projects/lap/development/tree/trunk/) and updated manually (on
+an as-need basis) by LAP developers. The mid-term goal is to enable
+users to request individual revisions of components directly in Galaxy,
+and then dynamically populate a user-specific instance of (relevant
+parts of) the LAP Tree. To approach this vision (sometime in mid- to
 late-2015, hopefully), we will need to be more careful about making
 explicit the provenance of tool versions and inter-tool dependencies,
 such that we can statically ‘reason’ over requested versions in a given
