@@ -29,20 +29,23 @@ information (mostly copying from the build directories).
 
 # Interpreters
 
--   Perl (5.20.1): wrapped (not validated)
--   Java (7u65): validated
--   Python (2.7.6): validated
+-   Java (7u65); [OBCL](http://java.com/license): validated
+
+-   Perl (5.20.1);
+    [GPL 1.0](http://svn.emmtee.net/lap/trunk/tree/perl/LICENSE):
+    validated
+
+-   Python (2.7.6); [PSFL
+    2.0](http://svn.emmtee.net/lap/trunk/tree/python/LICENSE): validated
+
+-   Ruby (2.2.2);
+    [BSDL](http://svn.emmtee.net/lap/trunk/tree/ruby/LICENSE):
 
 # Segmentation (Including Tokenization)
 
 -   NLTK Punkt: validated (twice)
-
 -   NLTK Tokenizer: wrapped (not validated)
-
--   Tokenizer Segmenter [GPL
-    2.0](http://svn.emmtee.net/lap/trunk/tree/tokenizer/LICENSE):
-    validated
-
+-   Tokenizer Segmenter : validated
 -   REPP Tokenizer (trunk): validated
 
 # Tagging
