@@ -50,13 +50,17 @@ information (mostly copying from the build directories).
 
 # Tagging
 
--   NLTK Tagger: wrapped (not validated)
+-   NLTK Tagger: validated
 
 -   HunPos (1.0): validated
 
--   HFST: wrapped
+-   HFST: validated
 
--   VislCG
+-   VislCG: validated
+
+-   Giellatekno:
+
+-   Oslo-Bergen Tagger;
 
 # Parsing
 
@@ -64,10 +68,12 @@ information (mostly copying from the build directories).
 
 -   Bohnet & Nivre (2012):
 
--   VislCG
+-   VislCG: validated
 
 # Interfacing
 
+-   RESA Alignment: to be validated
 -   Corpus Import: to be revisited
 -   CoNLL Export: validated
--   RESA Alignment: to be validated
+-   RDF Export:
+-   CG3 Export:
