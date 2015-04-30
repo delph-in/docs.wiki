@@ -90,7 +90,7 @@ in Singapore:
 
 -   [MathieuMorey](/MathieuMorey)
 
--   [LuisMorgadoCosta](LuisMorgadoCosta)
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (Aug 3-7) + HPSG
 
 -   [DavidMott](DavidMott)
 
