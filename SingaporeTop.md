@@ -6,6 +6,9 @@ after [ACL 2015](http://acl2015.org/) (in Beijing) and the week before
 [HPSG 2015](http://compling.hss.ntu.edu.sg/events/2015-hpsg/)
 (co-located in Singapore). We encourage people to go to all three!
 
+If you intend to come, please register at
+[SingaporeParticipants](SingaporeParticipants).
+
 ## Summit Program
 
 The schedule will be available at
@@ -13,9 +16,15 @@ The schedule will be available at
 
 ## Local Information
 
-\* [Nanyang Executive
-Center](http://www.ntu.edu.sg/nec/Pages/default.aspx) (Recommended
-Hotel)
+### Hotels
+
+-   [Nanyang Executive
+    Center](http://www.ntu.edu.sg/nec/Pages/default.aspx) (Recommended
+    Hotel)
+
+-   [Genting Hotel
+    Jurong](http://www.rwsentosa.com/language/en-US/Homepage/HotelsAndSpa/GentingHotelJurong)
+    (Shiny New Hotel)
 
 ## Climate
 
