@@ -14,7 +14,7 @@ in Singapore:
 
 -   [EmilyBender](EmilyBender) Aug 3-7, sticking around for HPSG
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) Aug 3-7, sticking around for HPSG
 
 -   [AntonioBranco](AntonioBranco)
 
@@ -44,7 +44,7 @@ in Singapore:
 
 -   [ClaireGardent](/ClaireGardent)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) Aug 3-7, sticking around for HPSG
 
 -   [PetterHaugereid](PetterHaugereid)
 
@@ -72,7 +72,8 @@ in Singapore:
 
 -   [AlexLascarides](AlexLascarides)
 
--   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
+-   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA) Aug 3-7, sticking around for
+    HPSG
 
 -   [TuanAnhLe](TuanAnhLe)
 
@@ -86,7 +87,7 @@ in Singapore:
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMoeljadi](DavidMoeljadi)
+-   [DavidMoeljadi](DavidMoeljadi) Aug 3-7, sticking around for HPSG
 
 -   [MathieuMorey](/MathieuMorey)
 
