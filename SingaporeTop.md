@@ -11,6 +11,12 @@ after [ACL 2015](http://acl2015.org/) (in Beijing) and the week before
 The schedule will be available at
 [SingaporeSchedule](SingaporeSchedule).
 
+## Local Information
+
+\* [Nanyang Executive
+Center](http://www.ntu.edu.sg/nec/Pages/default.aspx) (Recommended
+Hotel)
+
 ## Climate
 
 [3 day forecast for
