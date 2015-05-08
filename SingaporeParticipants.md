@@ -66,7 +66,7 @@ in Singapore:
 
 -   [JongBokKim](JongBokKim)
 
--   [PrescottKlassen](/PrescottKlassen)
+-   [PrescottKlassen](/PrescottKlassen) (Aug 3-7)
 
 -   [MilenKouylekov](/MilenKouylekov)
 
