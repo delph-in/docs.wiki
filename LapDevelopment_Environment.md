@@ -11,18 +11,22 @@ will be dependencies among these).
 
 # Environment Variables
 
--   LAPTREE
+-   LAPTREE: root (top level) of the LAP Tree directory tree;
 
--   LAPSTORE
+-   LAPLIBRARY: root (top level) of the LAP Library directory tree;
 
--   LAPLIBRARY
+-   LAPTOOLS: root (top level) of the LAP Tools directory tree;
 
--   LAPTOOLS
+-   LAPSTORE: database address, port, user name, and password;
 
--   LAPTMP
+-   LAPOS:
 
--   LAPOS
+-   LAPCORES: number of available cores (for threads or processes);
 
--   LAPLOG
+-   LAPRAM: total memory allocation for all cores (in megabytes);
 
--   LAPSVN
+-   LAPLOG:
+
+-   LAPTMP:
+
+-   LAPSVN:
