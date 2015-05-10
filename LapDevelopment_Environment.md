@@ -17,13 +17,13 @@ will be dependencies among these).
 
 -   LAPTOOLS: root (top level) of the LAP Tools directory tree;
 
--   LAPSTORE: database address, port, user name, and password;
+-   LAPSTORE: LAP Store server address, port, user name, and password;
 
 -   LAPOS:
 
 -   LAPCORES: number of available cores (for threads or processes);
 
--   LAPRAM: total memory allocation for all cores (in megabytes);
+-   LAPMEMORY: total memory allocation for all cores (in megabytes);
 
 -   LAPLOG:
 
