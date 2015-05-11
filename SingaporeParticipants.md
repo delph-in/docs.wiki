@@ -30,7 +30,7 @@ in Singapore:
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ChrisCurtis](ChrisCurtis)
+-   [ChrisCurtis](ChrisCurtis) Aug 3-7, sticking around for HPSG
 
 -   [RebeccaDridan](RebeccaDridan)
 
