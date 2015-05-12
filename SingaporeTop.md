@@ -26,6 +26,10 @@ The schedule will be available at
     Jurong](http://www.rwsentosa.com/language/en-US/Homepage/HotelsAndSpa/GentingHotelJurong)
     (Shiny New Hotel)
 
+### Registration
+
+-   Registration will be 130 SGD, payable on arrival.
+
 ## Climate
 
 [3 day forecast for
