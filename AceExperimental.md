@@ -4,6 +4,22 @@ This page describes some features that have been added to [ACE](AceTop)
 over the course of minor revisions that are not well-tested enough to be
 considered robust, but may be of interest to some users.
 
+-   [Ubertagging](UtTop) -- as of 0.9.21, ACE can perform ubertagging to
+    prune unlikely lexemes / tokenizations. Adding the following block
+    to ace/config.tdl for (e.g. May 13th 2015 preview of) ERG 1214
+    enables usage of the --ubertagging=0.001 commandline option:
+
+<!-- -->
+
+    ;; übertagging settings
+    übertag-emission-path := "../ut/nanc_wsj_redwoods_noaffix.ex.gz".
+    übertag-transition-path := "../ut/nanc_wsj_redwoods_noaffix.tx.gz".
+    übertag-generic-map-path := "../ut/generics.cfg".
+
+Note that the PET implementation of UT has a lot more bells and whistles
+than the ACE implementation, at least for now (various tag types,
+whitelists...).
+
 -   The [LogonTransfer](LogonTransfer) system -- as of version 0.9.11,
     ACE has relatively complete support for this (see
     [AceTransfer](AceTransfer) for implementation details). To translate
