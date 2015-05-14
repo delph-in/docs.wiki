@@ -143,6 +143,6 @@ in Singapore:
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva) (Aug. 3 - Aug. 7)
+-   [OlgaZamaraeva](OlgaZamaraeva) (Aug. 3 - Aug. 7 + HPSG)
 
 -   [YiZhang](YiZhang)
