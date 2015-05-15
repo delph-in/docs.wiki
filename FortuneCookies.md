@@ -107,7 +107,6 @@
 -   If you're not treebanking, you're not doing grammar engineering. ---
     EMB
 
--   "TDL is not Tokyo [DisneyLand](/DisneyLand) -\_-\|\|\|" --- LL to
-    wife
+-   "TDL is not Tokyo DisneyLand -\_-\|\|\|" --- LL to wife
 
 -   There's a whole hive of bes in the ERG --- Woodley
