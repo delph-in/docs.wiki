@@ -22,3 +22,5 @@ interface to it for parsing or generation
 -   [Syntactic and Lexical Rules](ErgRules)
 
 -   [Tokenization Assumptions](ErgTokenization)
+
+An on-line demo of the ERG is available [here.](http://erg.delph-in.net)
