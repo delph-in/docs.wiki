@@ -20,7 +20,7 @@ The schedule will be available at
 
 -   [Nanyang Executive
     Center](http://www.ntu.edu.sg/nec/Pages/default.aspx) (Recommended
-    Hotel)
+    Hotel but currently no vacancies)
 
 -   [Genting Hotel
     Jurong](http://www.rwsentosa.com/language/en-US/Homepage/HotelsAndSpa/GentingHotelJurong)
