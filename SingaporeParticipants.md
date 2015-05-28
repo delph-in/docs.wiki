@@ -56,7 +56,7 @@ in Singapore:
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
--   [DavidInman](/DavidInman)
+-   [DavidInman](/DavidInman) Aug 3-7, sticking around for HPSG
 
 -   [AngelinaIvanova](AngelinaIvanova)
 
