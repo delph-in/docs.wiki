@@ -123,7 +123,7 @@ in Singapore:
 
 -   [LilingTan](LilingTan)
 
--   TJTrimble
+-   TJTrimble unfortunately not.
 
 -   [JunichiTsujii](/JunichiTsujii)
 
