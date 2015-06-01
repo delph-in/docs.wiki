@@ -46,7 +46,7 @@ in Singapore:
 
 -   [MichaelGoodman](MichaelGoodman) Aug 3-7, sticking around for HPSG
 
--   [PetterHaugereid](PetterHaugereid)
+-   [PetterHaugereid](PetterHaugereid) Aug 3-7, sticking around for HPSG
 
 -   [LarsHellan](/LarsHellan)
 
