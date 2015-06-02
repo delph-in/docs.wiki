@@ -95,7 +95,7 @@ in Singapore:
 
 -   [DavidMott](DavidMott)
 
--   [StephanOepen](StephanOepen)
+-   [StephanOepen](StephanOepen) (regretful)
 
 -   [PetyaOsenova](PetyaOsenova)
 
