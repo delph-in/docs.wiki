@@ -2,6 +2,9 @@
 
 # Processing Notes
 
+Download <http://purl.org/linkedpolitics/English> graph in Turtle format
+(June 3, 2015).
+
 # Linguistic Annotations
 
 Linguistic annotations of the text data available at
