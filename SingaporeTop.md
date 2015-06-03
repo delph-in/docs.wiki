@@ -19,12 +19,20 @@ The schedule will be available at
 ### Hotels
 
 -   [Nanyang Executive
-    Center](http://www.ntu.edu.sg/nec/Pages/default.aspx) (Recommended
-    Hotel but currently no vacancies)
+    Center](http://www.ntu.edu.sg/nec/Pages/default.aspx) Closest Hotel
+    but currently few vacancies. If a room opens up, when you book put
+    "DELPH-IN Summit at NTU" in the event slot of the booking form (at
+    the top) for a 10% discount. We recommend you try here first.
 
 -   [Genting Hotel
     Jurong](http://www.rwsentosa.com/language/en-US/Homepage/HotelsAndSpa/GentingHotelJurong)
-    (Shiny New Hotel)
+    Shiny New Hotel: they have reserved 30 rooms for us until July 19th.
+    When you book, if you use [this
+    form](http://compling.hss.ntu.edu.sg/events/2015-hpsg/genting.docx)
+    to &lt;callcentre.mice@RWSentosa.com&gt;, you will get a special
+    rate (from 150 SGD (plus 17% service+tax=175.50) w/o breakfast).
+    **If you stay here, let me (Francis) know, if there are enough
+    people I will try to run a shuttle bus direct to NTU**.
 
 ### Registration
 
