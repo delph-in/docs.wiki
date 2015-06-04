@@ -14,7 +14,7 @@
     Their voting early surprised me.
     Their early voting surprised me.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Non-WH finite propositional arguments, and WH clausal non-subject
 complements of selecting verbs, adjectives, and nouns (eg.
