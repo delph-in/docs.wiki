@@ -26,7 +26,7 @@ and that of the conjoined phrase to its right.
 
 # Motivating Examples
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Nominal coordination:
 
