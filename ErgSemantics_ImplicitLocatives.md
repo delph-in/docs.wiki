@@ -54,7 +54,7 @@ an entity (not just an event):
 -   *Exports increased 4% from the same period <span class="u">last
     year</span> to $50 billion.* \[Attested example, WSJ\]
 
-# MRS Fingerprints
+# ERS Fingerprints
 
     loc_nonsp[ARG1 i, ARG2 x]
 
