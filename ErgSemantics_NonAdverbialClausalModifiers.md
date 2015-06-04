@@ -41,7 +41,7 @@ modifiers is more readily seen.
     *Her friend not yet a licensed nurse, Browne had to get vaccinated
     elsewhere*.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       subord[ARG1 h1, ARG2 h2]
       h3:[ARG0 e1]
