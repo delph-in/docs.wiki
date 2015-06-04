@@ -26,7 +26,7 @@ interpret as an argument or modifier of an implied eventuality we call
 -   *How did John say that he reacted to his milkshake?*/*Yummy.* -&gt;
     unknown stands in for possibly much larger structure.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Nominal phrases are treated as an underspecified argument 'ARG' of the
 'unknown' relation:
