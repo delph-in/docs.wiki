@@ -30,7 +30,7 @@ complement of the copula. Quasi-modal infinitival examples:
 
 -   *The plumber who is to fix the sink is coming at 10.*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       h:with_p[ARG1 e, ARG2 x]
       h:[ARG0 e]
