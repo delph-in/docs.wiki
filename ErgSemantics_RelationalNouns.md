@@ -4,7 +4,7 @@
 
 # Motivating Examples
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 # Interactions
 
