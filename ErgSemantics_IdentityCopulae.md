@@ -42,7 +42,7 @@ takes as its second argument an instance variable representing what was
 done. This instance is then also the ARG1 of **\_be\_v\_do**, which like
 like **\_be\_v\_nv** takes a handle as its second argument.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 There are currently a wide variety of identity copula predications, so
 we do not have one unified set of fingerprints for this phenomenon.
