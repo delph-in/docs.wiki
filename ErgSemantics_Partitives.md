@@ -25,7 +25,7 @@ The following are examples involving this phenomenon:
 
 -   *Some of them arrived.*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Analyses of strings involving this phenomenon are characterized by the
 EP part\_of, which is a relation between two sets of individuals, one a
