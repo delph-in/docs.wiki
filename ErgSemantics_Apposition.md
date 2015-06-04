@@ -24,7 +24,7 @@ second, modifying nominal. The LTOP of the whole NP is the label of the
     title construction (see [Compounding](ErgSemantics_Compounding)),
     while the second is apposition.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 When the modifying nominal is a full NP, the apposition construction
 simply introduces the two-place appos relation, whose first argument is
