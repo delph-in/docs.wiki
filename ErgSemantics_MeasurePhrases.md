@@ -21,7 +21,7 @@ from the measure phrase and the ARG0 value from the adjective.
 
 -   *The dog is weeks old.*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       h0:measure[ARG0 e1, ARG1 e2, ARG2 x]
       h0:[ARG0 e2]
