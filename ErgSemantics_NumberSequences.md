@@ -27,7 +27,7 @@ discussed under the heading \`Compositional Number Names.'
 -   *The crate contained four thousand five hundred and seven rubber
     duckies.*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Analyses of strings involving this phenomenon are characterized by the
 EP num\_seq.
