@@ -47,7 +47,7 @@ of this phenomenon:
 In this example, *that* and *enough* are both associated with (separate)
 instances of generic\_entity.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 This phenomenon is characterized by the appearance of generic\_entity in
 the MRS. This EP is meant to serve as a cue to further processing
