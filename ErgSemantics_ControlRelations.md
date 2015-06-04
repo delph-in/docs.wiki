@@ -46,7 +46,7 @@ Control adjectives:
 -   *It is easy for Kim to leave.* ;; Shared argument is ARG2, clausal
     argument is ARG1
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Because the shared argument and clausal argument can each fill different
 argument positions of the control predicate, and similarly the shared
