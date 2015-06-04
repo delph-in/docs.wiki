@@ -36,7 +36,7 @@ in Singapore:
 
 -   [GuyEmerson](GuyEmerson)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) Aug 3-7, sticking around for HPSG
 
 -   [AntskeFokkens](AntskeFokkens)
 
