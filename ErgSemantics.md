@@ -56,12 +56,13 @@ In capturing semantic phenomena (and hopefully also in future work on
 automated regression testing) we invoke a notion of *semantic
 fingerprints*, i.e. characteristics of the MRS configuration that
 identify the phenomenon. We utilize a compact template language for MRS
-fingerprints (similar in form to the MRS LaTeX style) that makes the
-specification of labels and (characterization) links optional, and
-further allows wild-carding of predicate symbols and role labels (using
-‘\_’, i.e. just an underscore). For plain N–N compounding, as in *garden
-dog*, for example, we take the semantic fingerprint to look something
-like the following:
+fingerprints (similar in form to the MRS LaTeX style; called ERS
+fingerprints when specialized for the semantic analyses of the English
+Resource Grammar) that makes the specification of labels and
+(characterization) links optional, and further allows wild-carding of
+predicate symbols and role labels (using ‘\_’, i.e. just an underscore).
+For plain N–N compounding, as in *garden dog*, for example, we take the
+semantic fingerprint to look something like the following:
 
       h0:compound[ARG1 x1, ARG2 x2]
       h0:[ARG0 x1]
