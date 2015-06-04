@@ -10,7 +10,7 @@ Imperatives form a syntactically distinct type of clause, leaving the
 subject unexpressed, that are characteristically used to issue commands
 or requests, i.e. have a directive interpretation (which arguably is
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 The eventuality introduced by the imperative verb has a marked sentence
 force and is further constrained to the present tense.
