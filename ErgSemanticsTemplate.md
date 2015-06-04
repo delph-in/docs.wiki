@@ -10,7 +10,7 @@
     fact do not represent the phenomenon. Such examples should help
     clarify the boundary of the phenomenon in question.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 # Interactions
 
