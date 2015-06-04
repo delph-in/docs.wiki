@@ -26,7 +26,7 @@ given below:
     I thought there weren't any dogs, but there were.
     Browne didn't want to go, but Abrams tried to.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 From the point of view of the sentence-by-sentence processing done by
 the ERG, the interpretation is not given by the sentence itself.
