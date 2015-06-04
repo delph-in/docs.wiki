@@ -12,7 +12,7 @@
     It moved more slowly.
     I fear it more than my brother.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       h:comp[ARG1 e]
       h:*_a*[ARG0 e]
