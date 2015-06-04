@@ -5,6 +5,8 @@
 Download <http://purl.org/linkedpolitics/English> graph in Turtle format
 (June 3, 2015).
 
+      [oe@login-0-1 toe]$ python split.py english.ttl /work/users/oe/toe/txt
+
 # Linguistic Annotations
 
 Linguistic annotations of the text data available at
