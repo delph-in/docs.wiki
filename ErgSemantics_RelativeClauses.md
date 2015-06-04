@@ -10,7 +10,7 @@
     fact do not represent the phenomenon. Such examples should help
     clarify the boundary of the phenomenon in question.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Suggestion from Dan is rel with event variable whose TENSE value is not
 untensed sharing a label with a rel with an ARG0 that is individual.
