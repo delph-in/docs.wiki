@@ -50,7 +50,7 @@ the corresponding nominal predicate of the construction:
 
 -   For cardinal numbers: *Is two hundred nine a prime number?*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       quant[ARG0 x, RSTR h2, BODY h3]
       h4:[ARG0 x]
