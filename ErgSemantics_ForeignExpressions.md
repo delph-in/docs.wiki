@@ -19,7 +19,7 @@ integrated into the larger MRS structure.
 -   Would be nice to give some examples of different ways that they fit
     in.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       h0:fw_seq[ARG1 i1, ARG2 i2]
       h0:[ARG0 i1]
