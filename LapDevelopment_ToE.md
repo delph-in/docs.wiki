@@ -5,7 +5,10 @@
 Download <http://purl.org/linkedpolitics/English> graph in Turtle format
 (June 3, 2015).
 
-      [oe@login-0-1 toe]$ python split.py english.ttl /work/users/oe/toe/txt
+      python split.py english.ttl /work/users/oe/toe/txt
+      ( cd /work/users/oe/toe/;
+        for i in txt/*.txt; do basename ${i%%.txt}; done \
+        | split -l 300 -a 3 -d - batch.0; )
 
 # Linguistic Annotations
 
