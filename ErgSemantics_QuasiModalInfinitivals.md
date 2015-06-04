@@ -37,7 +37,7 @@ In instrumental relatives, as opposed to quasi-modal infinitivals, the
 head noun fills an instrumental role with respect to the relative
 clause.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       eventuality[ARG1 h1]
       h2:[ARG0 e]
