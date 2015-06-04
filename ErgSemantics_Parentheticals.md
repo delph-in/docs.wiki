@@ -19,7 +19,7 @@ integration is necessarily ‘loose’, reflecting their special status.
 
 # Motivating Examples
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 On our analysis, the parenthetical predication relates parenthetical
 clause (represented by the local top handle of the embedded clause) to
