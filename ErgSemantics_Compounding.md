@@ -23,7 +23,7 @@ of an event head. Compounding can interact with coordinate structures
 (e.g. in *state and local dogs*), when modifiers of the same head are
 conjoined.
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 The phenomenon can be sub-divided according to the (semantic) types of
 the head and modifier. The most basic instances, arguably, involve
