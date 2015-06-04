@@ -31,7 +31,7 @@ either indicative or subjunctive mood.
 
 -   Inverted clause order: *The dog would bark, were it angry.*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 The two-place relation takes the top handle of the main clause as its
 first argument, and that of the dependent clause as its second, in both
