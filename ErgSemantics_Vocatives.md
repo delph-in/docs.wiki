@@ -34,7 +34,7 @@ can also be used as vocatives:
 
 -   *Watch what you're doing, butterfingers.*
 
-# MRS Fingerprints
+# ERS Fingerprints
 
 Vocatives as analyzed by the ERG are characterized by the presence of
 the addressee predicate, linking the instance from the NP to the
