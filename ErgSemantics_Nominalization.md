@@ -35,7 +35,7 @@ nominalized to introduce the expected nominal entity.
 -   For him to say that would make his guilt obvious. \[Infinitival
     clausal subject\]
 
-# MRS Fingerprints
+# ERS Fingerprints
 
       h0:nominalization[ARG0 x, ARG1 h1]
       h1:[ARG0 e]
