@@ -127,7 +127,8 @@ in Singapore:
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit)
+-   [HansUszkoreit](HansUszkoreit) (Aug. 3 - Aug. 7 + HPSG until
+    Aug. 12)
 
 -   [ErikVelldal](ErikVelldal)
 
