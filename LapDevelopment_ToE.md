@@ -2,13 +2,28 @@
 
 # Processing Notes
 
-Download <http://purl.org/linkedpolitics/English> graph in Turtle format
-(June 3, 2015).
+Download the [English ToE Graph](http://purl.org/linkedpolitics/English)
+in Turtle format (June 3, 2015), a file of 421 megabytes, which we
+version as
+[english.ttl](http://svn.emmtee.net/lap/trunk/public/toe/english.ttl) in
+the public section of the LAP SVN repository.
+
+To simplify parallelization, we extract the transcribed text of each
+speach into a separate file, also expanding escaped newlines (‘\\n’),
+replacing non-breaking spaces with regular spaces, and stripping initial
+and trailing whitespace
+(‘[split.py](http://svn.emmtee.net/lap/trunk/public/toe/split.py)’):
 
       python split.py english.ttl /work/users/oe/toe/txt
-      ( cd /work/users/oe/toe/;
-        for i in txt/*.txt; do basename ${i%%.txt}; done \
-        | split -l 300 -a 3 -d - batch.0; )
+
+The June 2015 version of the data comprises 292,379 speeches (for some
+63 million whitespace-separated tokens). We create groups of 300
+speeches (files) each:
+
+      for i in txt/*.txt; do basename ${i%%.txt}; done \
+      | split -l 300 -a 3 -d - batch.0;
+
+And use the \[\[[LogonTop](LogonTop)\|LOGON\]
 
 # Linguistic Annotations
 
