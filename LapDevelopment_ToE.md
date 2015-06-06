@@ -23,7 +23,33 @@ speeches (files) each:
       for i in txt/*.txt; do basename ${i%%.txt}; done \
       | split -l 300 -a 3 -d - batch.0;
 
-And use the \[\[[LogonTop](LogonTop)\|LOGON\]
+Each of the groups can be processed sequentially (one speech at a time)
+using the ToE-specific
+‘[parse](http://svn.emmtee.net/lap/trunk/public/toe/parse)’ workflow,
+which comprises the following analysis steps:
+
+-   *CIS Tokenizer* for sentence segmentation;
+
+-   *REPP* for PTB-style tokenization;
+
+-   the *B&N* parser for PoS tagging and dependency parsing;
+
+-   export to RDF, using the LAP ontology (see below).
+
+Assuming the LOGON
+‘[trickle](http://logon.emmtee.net/trunk/uio/titan/trickle)’ script,
+parsing jobs can be submitted for processing on ABEL as follows:
+
+      for i in /work/users/oe/toe/batch.0???; do \
+        echo sbatch ~/src/lap/public/toe/parse "${i}"; 
+      done > ~/src/lap/public/toe/toe.0.job
+
+      cd log;
+      $LOGONROOT/uio/titan/trickle --start --limit 400 ../toe.0.job
+
+      while true; do $LOGONROOT/uio/titan/trickle --limit 400 ../toe.0.job; sleep 60; done
+
+Watching
 
 # Linguistic Annotations
 
