@@ -50,9 +50,10 @@ parsing jobs can be submitted for processing on ABEL as follows:
       while true; do $LOGONROOT/uio/titan/trickle --limit 400 ../toe.0.job; sleep 60; done
 
 After watching the first several hours of parsing, it appears that
-processing the complete corpus will take about 170,000 cpu hours, which
-seems unreasonably high—even with the relatively costly B&N parser in
-the picture.
+processing the complete corpus will take about 170,000 cpu hours (which
+seems unreasonably high—even for the relatively costly B&N parser and
+our wasteful strategy of re-initializing the parser for each speech) and
+will give rise to approximately 2.7 billion triples.
 
 # Linguistic Annotations
 
