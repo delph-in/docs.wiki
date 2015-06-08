@@ -109,7 +109,7 @@ in Singapore:
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
--   [MelanieSiegel](/MelanieSiegel)
+-   [MelanieSiegel](/MelanieSiegel), Aug 3-7
 
 -   [JoaoSilva](JoaoSilva)
 
