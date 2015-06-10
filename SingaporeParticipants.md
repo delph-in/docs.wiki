@@ -24,7 +24,8 @@ in Singapore:
 
 -   [JohnCarroll](JohnCarroll)
 
--   [AnnCopestake](AnnCopestake)
+-   [AnnCopestake](AnnCopestake) Unfortunately can't be there, but hope
+    to Skype in.
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
