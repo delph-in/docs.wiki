@@ -72,7 +72,7 @@ in Singapore:
 
 -   [MilenKouylekov](/MilenKouylekov)
 
--   [AlexLascarides](AlexLascarides)
+-   [AlexLascarides](AlexLascarides) (sorry I can't make it this time)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA) Aug 3-7, sticking around for
     HPSG
