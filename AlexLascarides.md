@@ -1,6 +1,6 @@
 Alex Lascarides
 
-Visit my \[\[<http://homepages/inf.ed.ac.uk/alex> \| homepage\]
+Visithttp://homepages/inf.ed.ac.uk/alex
 
 ------------------------------------------------------------------------
 
