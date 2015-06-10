@@ -1,6 +1,6 @@
 Alex Lascarides
 
-Visithttp://homepages/inf.ed.ac.uk/alex
+Visit <http://homepages/inf.ed.ac.uk/alex>
 
 ------------------------------------------------------------------------
 
