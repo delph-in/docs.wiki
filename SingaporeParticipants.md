@@ -38,7 +38,8 @@ in Singapore:
 
 -   [DanFlickinger](DanFlickinger) Aug 3-7, sticking around for HPSG
 
--   [AntskeFokkens](AntskeFokkens)
+-   [AntskeFokkens](AntskeFokkens) ... sad to miss the summit for the
+    first time since I joined delph-in
 
 -   [SanaeFujita](/SanaeFujita)
 
