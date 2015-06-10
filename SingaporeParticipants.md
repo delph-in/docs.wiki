@@ -119,7 +119,7 @@ in Singapore:
 
 -   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (Aug. 1 - Aug. 5)
 
 -   [SanghounSong](SanghounSong) (Aug. 3 - Aug. 7)
 
