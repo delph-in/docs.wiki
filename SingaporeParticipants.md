@@ -35,7 +35,7 @@ in Singapore:
 
 -   [RebeccaDridan](RebeccaDridan)
 
--   [GuyEmerson](GuyEmerson)
+-   [GuyEmerson](GuyEmerson) Aug 3-7, sticking around for HPSG
 
 -   [DanFlickinger](DanFlickinger) Aug 3-7, sticking around for HPSG
 
