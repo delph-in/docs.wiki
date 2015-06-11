@@ -144,7 +144,8 @@ in Singapore:
 
 -   [FeiyuXu](FeiyuXu)
 
--   [JustinChunleiYang](JustinChunleiYang)
+-   [JustinChunleiYang](JustinChunleiYang) (I can't make it this year
+    :confused:
 
 -   [OlgaZamaraeva](OlgaZamaraeva) (Aug. 3 - Aug. 7 + HPSG)
 
