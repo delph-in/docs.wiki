@@ -1,7 +1,7 @@
 The following is the list of people invited for the 2015 DELPH-IN Summit
 in Singapore:
 
--   [LarsAhrenberg](/LarsAhrenberg)
+-   [LarsAhrenberg](/LarsAhrenberg) ... will not attend
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
