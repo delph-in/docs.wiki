@@ -87,6 +87,8 @@ in Singapore:
 
 -   [MontserratMarimon](/MontserratMarimon)
 
+-   [NuritMelnik](NuritMelnik)
+
 -   [YusukeMiyao](/YusukeMiyao)
 
 -   [DavidMoeljadi](DavidMoeljadi) Aug 3-7, sticking around for HPSG
