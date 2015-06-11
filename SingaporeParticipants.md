@@ -149,4 +149,4 @@ in Singapore:
 
 -   [OlgaZamaraeva](OlgaZamaraeva) (Aug. 3 - Aug. 7 + HPSG)
 
--   [YiZhang](YiZhang)
+-   [YiZhang](YiZhang) (unfortunately can't make it)
