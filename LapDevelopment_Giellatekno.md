@@ -319,10 +319,10 @@ analysis, e.g. from the above:
 
 We will thus treat the sequence of tags suffixed with an asterisk as a
 separate component in the (newly generalized) morphology node type (and
-treat the Der/h as a separator).
+treat the Der/h tag as its right boundary).
 
 # Workflow Simulation
 
-    /projects/lap/development/trunk/tree/python/lap/python /projects/lap/development/trunk/tools/data_source/upload_helper.py ~/src/lap/tree/gt/etc/test.txt /tmp/media.oe.sme.rpt
-    /projects/lap/development/trunk/tree/etc/driver ==tool gt ==process tokenize /tmp/media.oe.sme.rpt /tmp/gt_tokenize.oe.sme.rpt
-    /projects/lap/development/trunk/tree/etc/driver ==tool gt ==process disambiguate /tmp/gt_tokenize.oe.sme.rpt /tmp/gt_disambiguate.oe.sme.rpt
+    $LAPTREE/etc/driver ==tool import ==process text $LAPTREE/gt/etc/test.txt /tmp/media.oe.sme.rpt
+    $LAPTREE/etc/driver ==tool gt ==process tokenize /tmp/media.oe.sme.rpt /tmp/gt_tokenize.oe.sme.rpt
+    $LAPTREE/etc/driver ==tool gt ==process disambiguate /tmp/gt_tokenize.oe.sme.rpt /tmp/gt_disambiguate.oe.sme.rpt
