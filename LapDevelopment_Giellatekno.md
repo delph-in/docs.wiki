@@ -324,5 +324,6 @@ treat the Der/h tag as its right boundary).
 # Workflow Simulation
 
     $LAPTREE/etc/driver ==tool import ==process text $LAPTREE/gt/etc/test.txt /tmp/media.oe.sme.rpt
-    $LAPTREE/etc/driver ==tool gt ==process tokenize /tmp/media.oe.sme.rpt /tmp/gt_tokenize.oe.sme.rpt
-    $LAPTREE/etc/driver ==tool gt ==process disambiguate /tmp/gt_tokenize.oe.sme.rpt /tmp/gt_disambiguate.oe.sme.rpt
+    $LAPTREE/etc/driver ==tool gt ==process tokenize /tmp/media.oe.sme.rpt /tmp/gt.tokenize.oe.sme.rpt
+    $LAPTREE/etc/driver ==tool gt ==process disambiguate /tmp/gt.tokenize.oe.sme.rpt /tmp/gt.disambiguate.oe.sme.rpt
+    $LAPTREE/etc/driver ==tool export ==process cg3 --style gt /tmp/gt.disambiguate.oe.sme.rpt
