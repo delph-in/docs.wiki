@@ -52,10 +52,9 @@ All parts of the LAP infrastructure must be designed for concurrent (or
 through locking or other synchronization means and ensure that temporary
 file names or identifiers are unique across processes and users.
 
-References to (natural) languages always use three-letter
-\[\[<http://www.loc.gov/standards/iso639-2/php/code_list.php%7CISO>
-639.2\] codes, e.g. ENG or NOB for English and Norwegian *Bokmål*,
-respectively.
+References to (natural) languages always use three-letter [ISO
+639.2](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes,
+e.g. ENG or NOB for English and Norwegian *Bokmål*, respectively.
 
 LAP documentation standardizes on American English, avoidance of
 contractions, and Oxford commas.
