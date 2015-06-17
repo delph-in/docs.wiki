@@ -66,10 +66,9 @@ As of mid-2015, LAP operates two dedicated front-end servers, one for
 the *development* instance (ps.hpc, aka lap.hpc.uio.no), another one for
 the (forthcoming) *production* instance (at.hpc, aka
 lap.clarino.uio.no). The development server is hosted on a gracefully
-aging [PowerEdge](/PowerEdge) R710 (donated by LTG) with 2 x 6C @ 2.66
-ghz, 144 gbytes of RAM, and 500 gbytes in SSD; the production server is
-a project-funded R730 with 2 x 10C @ 2.3 ghz, 192 gbytes of RAM, and 3.2
-tbytes in SDD.
+aging PowerEdge R710 (donated by LTG) with 2 x 6C @ 2.66 ghz, 144 gbytes
+of RAM, and 500 gbytes in SSD; the production server is a project-funded
+R730 with 2 x 10C @ 2.3 ghz, 192 gbytes of RAM, and 3.2 tbytes in SDD.
 
 # LAP Ingredients
 
@@ -100,7 +99,8 @@ system administrator support. To allow installation of tools from the
 LAP Tree into an arbitrary location, there *cannot* be any configuration
 in terms of absolute path names; instead, where necessary, tools can
 refer to relative locations below the root of the LAP Tree, which is
-recorded in an environment variable $LAPTREE.
+recorded in an environment variable $LAPTREE (for more background, see
+[LapDevelopment/Environment](LapDevelopment_Environment)).
 
 Our design goal is to eventually allow users to request arbitrary
 versions of tools (or arbitrary combinations of tool versions) from the
@@ -111,7 +111,7 @@ individual Galaxy users (and, in principle, individual workflows).
 Initially, however, experimentation is exclusively focused on the *head*
 revision of the LAP Tree *trunk* (no pun intended), which resides in a
 directory shared with the ABEL cluster nodes
-(/projects/lap/tree/trunk/).
+(/projects/lap/development/trunk/tree/).
 
 When creating temporary files (as can be necessary in wrapping tools
 that cannot be beaten into cooperation otherwise), it is important to
@@ -175,8 +175,8 @@ brief characteristics of some noteworthy ones:
     used for metadata), Galaxy stores actual data files in the
     filesystem; LAP has a designated project area /projects/lap/, which
     is NFS-mounted on the LAP front-end node (ps.hpc) and all cluster
-    nodes; the so-called database/ sub-directory of the Galaxy instance
-    is soft-linked to /projects/lap/data/galaxy/.
+    nodes; the so-called ‘database’ directory of the Galaxy instance is
+    configured to /projects/lap/development/data/galaxy/.
 
 -   *Galaxy Web Server*: Galaxy operates its own internal web server on
     port 8080, but for better scalability and authentication support, we
@@ -185,12 +185,11 @@ brief characteristics of some noteworthy ones:
 
 -   *Galaxy Tool Descriptions*: In addition to global Galaxy
     configuration, each tool needs to be registered with Galaxy through
-    a tool description, an XML file that Galaxy expects to find in its
-    tools/ sub-directory; LAP tool descriptions are separated from the
-    Galaxy instance and, jointly with the Galaxy-specific tool wrappers
-    reside in /projects/lap/tools/trunk/.
+    a tool description, an XML file registered with the list of
+    available tools; LAP tool descriptions are separated from the Galaxy
+    instance and reside in /projects/lap/tools/trunk/.
 
--   *Galaxy Job Sumission*:
+-   *Galaxy Job Submission*:
 
 -   *Galaxy Accounting*:
 
