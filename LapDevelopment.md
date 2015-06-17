@@ -2,7 +2,8 @@
 
 These pages are intended for LAP-internal use, to aid communication
 among developers. As such, they complement the LAP [email
-list](https://sympa.uio.no/ifi.uio.no/info/lap-developers) and the [SVN
+list](https://sympa.uio.no/ifi.uio.no/info/lap-developers), [ticket
+system](https://rt.uio.no), and [SVN
 repository](http://svn.emmtee.net/lap). At least initially, only
 registered members of the [LapGroup](LapGroup) can edit this page (and
 sub-pages, as long as we make sure to assign access rights correctly).
@@ -14,9 +15,12 @@ passwords) should not be posted here.
 
 All components beyond the basic operating system that determine LAP
 functionality (and configuration) should be version-controlled in
-UiO-hosted repositories. In practice, we are currently working to put
-all tools, the API library, tool descriptions, and the full Galaxy
-instance under SVN control (using the LAP repository).
+UiO-hosted repositories. In practice, we currently have all tools, the
+API library, tool descriptions, and the full Galaxy instance under
+SVN control (using the LAP repository). Some additional configuration
+files (e.g. for the front-end web server, authentication, and
+communication with the GOLD accounting database) and scripts remain to
+be integrated with LAP version control (as of May 2015).
 
 Whereever possible, LAP services run as non-privileged users, typically
 laportal.
@@ -24,6 +28,10 @@ laportal.
 Files that are only required on the LAP front-end node should be
 organized on its local disks (typically below /home/laportal/), rather
 than in the cluster-wide shared LAP directory (/projects/lap/).
+
+The shared LAP directory makes a top-level directory distinction between
+the development, test (currently dormant), and production instances;
+please avoid putting data into the /projects/lap/ top level.
 
 All LAP services and interfaces are fully Unicode-enabled; data is
 always serialized in UTF-8 encoding.
@@ -44,7 +52,24 @@ All parts of the LAP infrastructure must be designed for concurrent (or
 through locking or other synchronization means and ensure that temporary
 file names or identifiers are unique across processes and users.
 
+References to (natural) languages always use three-letter
+\[\[<http://www.loc.gov/standards/iso639-2/php/code_list.php%7CISO>
+639.2\] codes, e.g. ENG or NOB for English and Norwegian *Bokmål*,
+respectively.
+
+LAP documentation standardizes on American English, avoidance of
+contractions, and Oxford commas.
+
 # LAP Hardware
+
+As of mid-2015, LAP operates two dedicated front-end servers, one for
+the *development* instance (ps.hpc, aka lap.hpc.uio.no), another one for
+the (forthcoming) *production* instance (at.hpc, aka
+lap.clarino.uio.no). The development server is hosted on a gracefully
+aging [PowerEdge](/PowerEdge) R710 (donated by LTG) with 2 x 6C @ 2.66
+ghz, 144 gbytes of RAM, and 500 gbytes in SSD; the production server is
+a project-funded R730 with 2 x 10C @ 2.3 ghz, 192 gbytes of RAM, and 3.2
+tbytes in SDD.
 
 # LAP Ingredients
 
