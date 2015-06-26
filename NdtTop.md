@@ -3,7 +3,15 @@
 Internal (for the time being at least) notes on working with the
 Norwegian Dependency Treebank at LTG.
 
-# Compiling REPP and RESA
+# Initial Set-Up
+
+      svn co http://svn.emmtee.net/ltg/ndt
+
+The source code of the Regular Expression–Based Pre-Processor (REPP) and
+the toolkit for Robust Evaluation of Syntactic Analysis (RESA) is
+included as an external SVN dependency. As a first-time, preparatory
+step, both tools needs to be compiled. In tokenization/src/repp/ and
+tokenization/src/resa/, run:
 
       autoreconf -i
       ./configure
