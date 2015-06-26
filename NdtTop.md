@@ -26,10 +26,21 @@ tokenization/src/resa/, run:
         done \
       > ap001.t
 
+RESA compares two views on syntactic analysis—gold and test, in our
+case–and and aligns sentence end points and tokens to the original raw
+text (thus recovering character start and end points); ‘-b’ requests the
+use of sentence end boundaries (rather than spans); ‘-v’ means to output
+any mismatched triples; and ‘--interim’ will create additional files (in
+the current directory, but named after the gold and test inputs)
+containing all triples. Finally, the file descriptor magic serves to
+swap standard output and standard output, such that we can filter for
+sentence and token errors and record mismatches in yet another file.
+
       ./src/resa/src/resa \
         -r ../data/txt/nob/ap001.txt \
         -g ../data/conll/nob/ap001.conll -G CONLLX \
-        -t ap001.t -T TAB
+        -t ap001.t -T TAB \
+        -b -v --interim 3>&1 1>&2 2>&3 3>&- | egrep 'SENT|TOK' > ap001.e
 
 # Random Notes
 
