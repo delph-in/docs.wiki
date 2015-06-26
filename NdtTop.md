@@ -8,3 +8,12 @@ Norwegian Dependency Treebank at LTG.
       autoreconf -i
       ./configure
       make
+
+# Segmentation and Tokenization
+
+      cat ../data/txt/nob/ap001.txt \
+      | ./src/sentence-split_no.perl \
+      | while read line; do \
+          echo "$line" | ./src/repp/src/repp -c repp/nob.set --format line; \
+        done \
+      > ap001.t
