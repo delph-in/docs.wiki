@@ -17,3 +17,5 @@ Norwegian Dependency Treebank at LTG.
           echo "$line" | ./src/repp/src/repp -c repp/nob.set --format line; \
         done \
       > ap001.t
+
+      ./src/resa/src/resa -r ../data/txt/nob/ap001.txt -g ../data/conll/nob/ap001.conll -G TAB -t ap001.t -T TAB
