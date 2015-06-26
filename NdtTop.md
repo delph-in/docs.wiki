@@ -30,3 +30,14 @@ tokenization/src/resa/, run:
         -r ../data/txt/nob/ap001.txt \
         -g ../data/conll/nob/ap001.conll -G CONLLX \
         -t ap001.t -T TAB
+
+# Random Notes
+
+For comparison to the CIS tokenizer:
+
+      cat ../data/txt/nob/ap001.txt \
+      | ~/src/logon/cis/bin/linux.x86.32/tokenizer -L german-utf8 -S -p -P -E '' \
+      | while read line; do \
+          echo "$line" | ./src/repp/src/repp -c repp/nob.set --format line; \
+        done \
+      > ap001.t
