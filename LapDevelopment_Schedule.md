@@ -9,7 +9,7 @@
     | WP10 (Metadata Adaptation) | 2 PM       |
     | WP11 (Management)          | 2.5 PM     |
 
-# Original Schedule
+# Initial Schedule
 
 Compared to the proposed milestones from the project proposal, the
 project effectively started 18 months later than originally expected.
