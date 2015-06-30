@@ -75,6 +75,11 @@ proper\_q.
 
 # References
 
+Flickinger, Dan (1996). "English Time Expressions in an HPSG Grammar,"
+in T. Gunji, ed., *Studies on the Universality of Constraint-based
+Phrase Structure Grammars*, pp. 1--8. Ministry of Education, Science,
+and Culture, Japan.
+
 # More Information
 
 -   [ErgSemantics](ErgSemantics) main page
