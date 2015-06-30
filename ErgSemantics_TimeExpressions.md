@@ -15,20 +15,19 @@ variables of the name's predicate and the neighboring word's predicate,
 and also a two-place \`of\_p' relation linking the inherent arguments of
 these two predicates.
 
-One lexical rule, used in \|Tuesday morning\|, relates a lexical entry
-for the name of a day of the week to the derived entry supplying
-quantifiers and the
-of\_p' relation, so that when it combines with the word for a part of a day, such as morning'
-or 'night', a well-formed semantics emerges which is very similar to the
-less fluent but possible paraphrase in \|on the morning of Tuesday, the
-second\|.
+One lexical rule, used for e.g. *Tuesday* in *Tuesday morning*, relates
+a lexical entry for the name of a day of the week to the derived entry
+supplying quantifiers and the \`of\_p' relation, so that when it
+combines with the word for a part of a day, such as *morning* or
+*night*, a well-formed semantics emerges which is very similar to the
+paraphrase in *on the morning of Tuesday, the second*.
 
-Similarly, a second lexical rule, for \|June third\|, relates a lexical
-entry for the name of a month of the year to the derived entry supplying
-the quantifiers and the \`of\_p' relation, ready to combine with the
-semantics of the word for a day of the month, to produce a semantics
-which corresponds closely to the alternative phrasing \|the third of
-June\|.
+Similarly, a second lexical rule, for e.g. *June* in *June third*,
+relates a lexical entry for the name of a month of the year to the
+derived entry supplying the quantifiers and the \`of\_p' relation, ready
+to combine with the semantics of the word for a day of the month, to
+produce a semantics which corresponds closely to the alternative
+phrasing *the third of June*.
 
 # Motivating Examples
 
@@ -41,11 +40,10 @@ The following are examples involving this phenomenon:
 # ERS Fingerprints
 
 Analyses of these two types of time expressions are characterized by (1)
-the EP of\_p, which is a relation between two individuals, one for a
-named day or month, and the other for a day of the month or part of a
-day; and (2) two quantifiers, a
-def\_implicit\_q' for the named entity, and a def\_explicit\_q' for the
-day of month or part of a day.
+the EP
+of\_p', which is a relation between two individuals, one for a named day or month, and the other for a day of the month or part of a day; and (2) two quantifiers, a def\_implicit\_q'
+for the named entity, and a \`def\_explicit\_q' for the day of month or
+part of a day.
 
       of_p[ARG1 x1, ARG2 x2]
       dofm_or_mofy_rel(ARG0 x2)
@@ -65,7 +63,7 @@ variants with an overt of-PP, as illustrated above.
 
 It might be worthwhile to further minimize the differences between the
 pairs of paraphrases, by replacing the
-def\_implicit\_q' predicate with proper\_q".
+def\_implicit\_q' predicate with proper\_q'.
 
 # Open Questions
 
