@@ -80,8 +80,8 @@ with identical (or very similar) synopses.
 -   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
     ‘eventuality’
 
--   Time Expressions: ‘of\_p’ ‘def\_explicit’ ‘def\_implicit’ (‘June
-    third’, ‘Tuesday afternoon’)
+-   [Time Expressions](ErgSemantics_TimeExpressions): ‘of\_p’
+    ‘def\_explicit’ ‘def\_implicit’ (‘June third’, ‘Tuesday afternoon’)
 
 # Approximation of Phenomenon Inventory from Lexical Types
 
