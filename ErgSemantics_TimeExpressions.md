@@ -40,10 +40,11 @@ The following are examples involving this phenomenon:
 # ERS Fingerprints
 
 Analyses of these two types of time expressions are characterized by (1)
-the EP
-of\_p' which is a relation between two individuals, one for a named day or month, and the other for a day of the month or part of a day; and (2) two quantifiers, a def\_implicit\_q'
-for the named entity, and a \`def\_explicit\_q' for the day of month or
-part of a day.
+the EP of\_p which is a relation between two individuals, one for a
+named day or month, and the other for a day of the month or part of a
+day; and (2) two quantifiers, a
+def\_implicit\_q' for the named entity, and a def\_explicit\_q' for the
+day of month or part of a day.
 
       of_p[ARG1 x1, ARG2 x2]
       dofm_or_mofy_rel(ARG0 x2)
