@@ -50,8 +50,8 @@ part of a day.
       def_explicit_q(ARG0 x1)
       def_implicit_q(ARG0 x2)
 
-Note that the of\_p also identifies its label with that of the relation
-whose ARG0 is its ARG1, as with other intersective modifiers.
+Note that the \`of\_p' also identifies its label with that of the
+relation whose ARG0 is its ARG1, as with other intersective modifiers.
 
 # Interactions
 
