@@ -46,9 +46,9 @@ day; and (2) two quantifiers, a def\_implicit\_q for the named entity,
 and a def\_explicit\_q for the day of month or part of a day.
 
       of_p[ARG1 x1, ARG2 x2]
-      dofm_or_mofy_rel(ARG0 x2)
-      def_explicit_q(ARG0 x1)
-      def_implicit_q(ARG0 x2)
+      dofm_or_mofy[ARG0 x2]
+      def_explicit_q[ARG0 x1]
+      def_implicit_q[ARG0 x2]
 
 Note that the of\_p also identifies its label with that of the relation
 whose ARG0 is its ARG1, as with other intersective modifiers.
