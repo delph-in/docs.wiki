@@ -41,7 +41,7 @@ The following are examples involving this phenomenon:
 
 Analyses of these two types of time expressions are characterized by (1)
 the EP
-of\_p', which is a relation between two individuals, one for a named day or month, and the other for a day of the month or part of a day; and (2) two quantifiers, a def\_implicit\_q'
+of\_p' which is a relation between two individuals, one for a named day or month, and the other for a day of the month or part of a day; and (2) two quantifiers, a def\_implicit\_q'
 for the named entity, and a \`def\_explicit\_q' for the day of month or
 part of a day.
 
