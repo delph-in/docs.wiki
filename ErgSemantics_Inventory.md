@@ -81,7 +81,8 @@ with identical (or very similar) synopses.
     ‘eventuality’
 
 -   [Time Expressions](ErgSemantics_TimeExpressions): ‘of\_p’
-    ‘def\_explicit’ ‘def\_implicit’ (‘June third’, ‘Tuesday afternoon’)
+    ‘def\_explicit\_q’ ‘def\_implicit\_q’ (‘June third’, ‘Tuesday
+    afternoon’)
 
 # Approximation of Phenomenon Inventory from Lexical Types
 
