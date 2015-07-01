@@ -1,199 +1,272 @@
-# General Background
-
 This page documents the structure and form of annotations in LAP, i.e.
-the adptation of the Linguistic Annotation Framework (LAF) to LAP and
-serialization in JSON (in the LAP Store).
+the adaptation of the Linguistic Annotation Framework (LAF) to LAP and
+how it is stored in the database.
+
+In the following, we will use the following input file toy.txt as a
+running example:
+
+    The cat chased the dog.
+    Fido barked.
+
+# MongoDB Terminology
+
+MongoDB is a document database. This means that instead of storing
+records, as a traditional SQL database, it stores free-form JSON
+documents. Individual documents are grouped into *collections*,
+corresponding roughly to the table of an SQL database, and collections
+are grouped into databases.
+
+LAP stores output from tools in per-user databases, and the records
+created from a single run of a tool is stored in a single collection.
+Thus, there is a one-to-one correspondence between collections and tool
+invocations.
+
+All documents stored in MongoDB contain an attribute \_id, a globally
+unique identifier used internally by the database.
+
+## The receipt
+
+Metadata related to a sequence of processing steps in LAP is stored in a
+file called the *receipt*. This file contains the names of the
+collections created by previous processing steps and what kinds of
+annotations are present in the database, and it is stored as a JSON
+document. Tool scripts take the receipt as an input argument and produce
+a new, updated receipt reflecting the information added by the tool.
+
+For example, after uploading toy.txt and running it through the NLTK
+punkt sentence segmenter and the REPP tokenizer, we get this receipt:
+
+    {
+        "annotators": {
+            "nltk_punkt": "ff7fe1ce-1fe7-11e5-9573-8c705a6aa768",
+            "repp": "ff9fe12c-1fe7-11e5-90ae-8c705a6aa768"
+        },
+        "media": {
+            "text": "ff55d9d8-1fe7-11e5-9045-8c705a6aa768"
+        },
+        "annotations": {
+            "token": [
+                "repp"
+            ],
+            "sentence": [
+                "nltk_punkt"
+            ]
+        },
+        "receipt_origin": "repp"
+    }
+
+As we can see, there are four top-level fields in the document:
+receipt\_origin, media, annotators, and annotations. The receipt\_origin
+field is name of the tool that produced this receipt, in our case repp.
+The media field is a dictionary of media types linked to the name of the
+collection containing that medium. Currently, only text is supported.
+
+The annotators field is a dictionary whose keys are the tools run on the
+dataset so far and whose values are the names of the collections
+containing the records created by the tool, and annotations is a
+dictionary of annotation types (described in further detail later in
+this document) and the names of the tools that have added annotations of
+this type to the data.
+
+The LAP API provides functionality to parse the receipt and query the
+database in lap.store.
+
+# LAF and LAP Terminology
+
+LAF considers linguistic annotation to be annotations over a graph
+comprised of *nodes* and *edges* (collectively *graph elements*), with
+nodes possibly being linked to one or more *regions* in a *medium*. The
+LAF model is agnostic to media types (text, audio, video, etc.), but LAP
+currently only supports textual data.
+
+LAP stores individual nodes, edges and regions as individual records in
+the database.
+
+## Regions
+
+A *region* is a delimited subset of the media. For text, this is
+obviously character offsets into the raw input string. LAP stores these
+regions as (start, end) pairs, where start is the character offset of
+the first character in the region and end is the offset of the first
+character *not* in the region (that is, the region is the semi-open
+interval \[start, end)). The offsets are zero-indexed.
+
+For example, the region corresponding to the first sentence in our
+example text is the span 0, 23 and it is stored as the following
+document:
+
+    {
+            "_id" : ObjectId("5593d512b8c2543703f3cfe6"),
+            "origin" : "nltk_punkt",
+            "index" : 0,
+            "anchors" : [
+                    0,
+                    23
+            ],
+            "type" : "region",
+            "id" : "nltk_punkt-r1"
+    }
+
+## Nodes and Edges
+
+A *node* represents anything that can be annotated with linguistic
+information (tokens, sentences, PoS tags, etc.), while an *edge*
+represents links between these (for example, a node representing a PoS
+tag is linked by an edge to the node representing the tagged token).
+Both edges and nodes can have *annotations*, feature-structures
+containing the information in the node, but crucially *linguistic*
+information shall only be contained in annotations on nodes; annotations
+on edges can only for non-linguistic information.
+
+All graph elements share the attributes id, a unique identifier, index,
+a zero-indexed total ordering of the element relative to its sibling
+elements of the same kind (or -1 if not applicable), rank, the ordering
+of an element relative to other elements with the same index, and
+origin, containing the name of the tool that produced it. Finally, a
+graph element has an attribute annotations containing the feature
+structure with the annotation actually produced by the tool (for
+example, the PoS tag output by a tagger).
+
+Note that the index and rank attributes are currently under
+construction, and the exact details may change in the near future. In
+particular, these may move to a separate annotation in the lap
+namespace, which is likely to precipitate a change in the layout of the
+annotations attribute, which is currently not easily amenable to
+indexing by the database.
+
+Nodes may additionally have a list of links, each link being a list of
+ids of region objects relevant to the node (such as the region
+corresponding to a token output by a tokenizer), and edges have the
+additional attributes from and to, being the ids of the pair of nodes
+linked by the edge.
+
+For example, the first token created by REPP in our toy example is:
+
+    {
+            "_id" : ObjectId("5593d513b8c2543727c6fde6"),
+            "origin" : "repp",
+            "index" : 0,
+            "links" : [
+                    [
+                            "repp-r1"
+                    ]
+            ],
+            "rank" : 0,
+            "annotations" : {
+                    "repp" : {
+                            "class" : "token",
+                            "label" : "The"
+                    }
+            },
+            "type" : "node",
+            "id" : "repp-n1"
+    }
+
+This node is then linked to a sentence node (created by a different
+tool, and stored in a different collection) by the following edge:
+
+    {
+            "_id" : ObjectId("5593d513b8c2543727c6fde7"),
+            "origin" : "repp",
+            "index" : 0,
+            "from" : "repp-n1",
+            "annotations" : {
+                    "repp" : {
+                            "class" : "token-link"
+                    }
+            },
+            "to" : "nltk_punkt-n1",
+            "type" : "edge",
+            "id" : "repp-e1"
+    }
+
+The annotations field is a dictionary, currently with only a single
+entry with the same name as the origin field, containing a dictionary
+with the annotations produced. The exact structure of the annotation
+dictionary depends on the type of annotation, described further in the
+next section.
 
 # Types of Annotations
 
-# Database Terminology
+LAP supports a number of different kinds of annotation. The type of
+annotation is determined by the class entry in the annotation
+dictionary.
 
-The MongoDB storage distinguishes three types of entities that nest
-hierarchically: *databases*, *collections*, and *documents*. In January
-2015, all LAP annotations are stored in the same database (called
-lapstore), but we envision moving to a set-up where each Galaxy user has
-their own MogoDB database (which will make it easier to track ownership
-of annotation records). A collection is an unordered set of JSON
-Documents, i.e. a group of records representing invididual tokens.
+## The \`sentence\` and \`token\` classes
 
-# Running Example
+The sentence and token annotation classes contains information relevant
+to sentences and tokens, respectively. At present, these contain only
+the single attribute label, being the label produced by the tool. This
+label may or may not be the same as the raw substring in the media, as
+the tool may normalize whitespace or downcase sentence-initial tokens
+that are not proper names.
 
-Following are the annotation recorded in LAP Store when processing the
-default English Dependency Parsing workflow, which in January 2015
-comprised tokenizer, REPP, HunPos, and MaltParser. We assume the
-following input file (toy.txt):
+For example the token annotation for the first token in our example text
+is:
 
-      The cat chased the dog.
-      Fido barked.
+    {
+            "class" : "token",
+            "label" : "The"
+    }
 
-In general, each of the four components in the workflow will take one
-input file and one output files, where output files are *receipts* for
-annotation records added to LAP Store, and the output receipt of one
-component typically serves as the input specification for the following
-component in a pipeline workflow.
+## The \`morphology\` class
 
-Segmentation of toy.txt generates the following receipt:
+The morphology class of annotation contains information relevant to the
+morphology of a node. Annotations of this type *must* contain at least
+one of the attributes pos, the part-of-speech, or lemma, the lemma (the
+pos field is not required in order to allow for dedicated lemmatizers
+that only produce lemmata). The annotations may furthermore contain the
+fields features, tool and language specific morphological features, and
+derivation, containing information on derivational morphology.
 
-      {
-        "id": "641b309e-a080-11e4-9fa2-00259074dbc0",
-        "annotations": {
-          "sentence": {
-            "tokenizer": "641b33be-a080-11e4-9fa2-00259074dbc0"
-          }
-        }
-      }
+Note that this is currently hypothetical; currently, taggers and
+morphological analyzers only produce a field label whose structure is
+tool-specific.
 
-Tokenization of these segments, in turn, generates the following
-receipt:
+For example, the PoS annotation created by [HunPos](/HunPos) on the
+first token of our example is:
 
-      {
-        "id": "641b309e-a080-11e4-9fa2-00259074dbc0",
-        "annotations": {
-          "token": {
-            "repp": "7508ae86-a080-11e4-baab-00259074dbc0"
-          },
-          "sentence": {
-            "tokenizer": "641b33be-a080-11e4-9fa2-00259074dbc0"
-          }
-        }
-      }
+    {
+            "class" : "morphology",
+            "pos" : "DT"
+    }
 
-as is evident from this example, layers of annotation accumlate in the
-receipts. After completion of the remaining two components in the
-workflow (HunPos and MaltParser), the receipt comprises
+## The \`dependency\` class
 
-      {
-        "id": "641b309e-a080-11e4-9fa2-00259074dbc0",
-        "annotations": {
-          "pos_tag": {
-            "hunpos": "88b980d6-a080-11e4-a9d8-00259074dbc0"
-          },
-          "token": {
-            "repp": "7508ae86-a080-11e4-baab-00259074dbc0"
-          },
-          "dep_parser": {
-            "maltparser": "aeaaa5a4-a080-11e4-83b5-00259074a29c"
-          },
-          "sentence": {
-            "tokenizer": "641b33be-a080-11e4-9fa2-00259074dbc0"
-          }
-        }
-      }
+Annotations of the dependency class represent (parts of) dependency
+graphs. These are stored somewhat differently from token-level
+information. Since LAF prescribes that linguistic information *must* be
+attached to nodes and not edges, the intuitive approach of encoding
+dependencies solely as edges between token-level nodes is not possible.
+Instead, dependencies are encoded by a node and a pair of edges. The
+node, annotated with data in the dependency class, contains the
+linguistic information, while the edges link the head and dependent
+nodes to the dependency node.
 
-# Annotation Records
+Nodes in the dependency class contain the attribute label, being the
+dependency label of the arc, and the attribute head, the token index of
+the head token. This latter attribute is a convenience attribute used
+internally by the application to simplify conversion to CoNLL-like
+formats.
 
-Each layer of annotations, as named by its ‘universally’ unique
-identifier (UUID), corresponds to a collection in the database. Using
-the mongo shell, collections can be inspected interactively.
+## The \`token-link\` and \`morphology-link\` classes
 
-According to the LAF philosophy, there are two distinct types of
-collections, *media* records and *graph* records:
+Nodes in the token class are linked by edges to nodes in the sentence
+class, and nodes in the morphology class are linked to nodes in the
+token class. However, some tools produce both tokens and morphology at
+once, which will result in two sets of edges being stored in the same
+collection. To easily let us extract, for example, the edges linking the
+morphology nodes to token nodes, these edges are annotated with the
+morphology-link class and similarly for the token-link, on edges linking
+tokens to sentences.
 
-      > db["641b309e-a080-11e4-9fa2-00259074dbc0.media"].find().pretty()
-      {
-        "_id" : ObjectId("54be152a3ac8eb0487b71729"),
-        "data" : "The cat chased the dog.\nFido barked.\n",
-        "type" : "main"
-      }
+For example, the edge linking the first token of our example text to the
+first sentence is annotated with:
 
-Graph collections contain records of different types, viz. *regions*,
-*nodes*, and *edges*. Tokenizer is a segmenting tool and produces both
-regions and nodes, e.g. the following regions:
+    {
+            "class" : "token-link"
+    }
 
-      > db["641b33be-a080-11e4-9fa2-00259074dbc0"]['graph'].find({'type': 'region'}).sort({"index": 1}).pretty()
-     {
-        "_id" : ObjectId("54be152b3ac8eb0487b7172a"),
-        "origin" : "tokenizer",
-        "index" : 0,
-        "anchors" : [ 0, 23 ],
-        "type" : "region",
-        "id" : "tokenizer-r1"
-      }
-      {
-        "_id" : ObjectId("54be152b3ac8eb0487b7172c"),
-        "origin" : "tokenizer",
-        "index" : 1,
-        "anchors" : [ 24, 36 ],
-        "type" : "region",
-        "id" : "tokenizer-r2"
-      }
-
-And, corresponding to each region (in this case), the following two
-nodes:
-
-      > db["641b33be-a080-11e4-9fa2-00259074dbc0"]['graph'].find({'type': 'node'}).sort({"index": 1}).pretty()
-      {
-        "_id" : ObjectId("54be152b3ac8eb0487b7172b"),
-        "origin" : "tokenizer",
-        "index" : 0,
-        "links" : [ "tokenizer-r1" ],
-        "annotation_spaces" : [ "tokenizer" ],
-        "type" : "node",
-        "id" : "tokenizer-n1",
-        "annotations" : {
-          "tokenizer" : {
-            "class" : "sentence",
-            "label" : "The cat chased the dog."
-          }
-        }
-      }
-      {
-        "_id" : ObjectId("54be152b3ac8eb0487b7172d"),
-        "origin" : "tokenizer",
-        "index" : 1,
-        "links" : [ "tokenizer-r2" ],
-        "annotation_spaces" : [ "tokenizer" ],
-        "type" : "node",
-        "id" : "tokenizer-n2",
-        "annotations" : {
-          "tokenizer" : {
-            "class" : "sentence",
-            "label" : "Fido barked."
-          }
-        }
-      }
-
-## Record Structure
-
-Some fields are common to all record types:
-
--   **\_id**:*[ObjectId](/ObjectId)* - The id assigned by mongoDB
-    internally
-
--   **id**:*String* - The LAF record id that follows the strategy in the
-    LAF literature: *&lt;annotator
-    name&gt;*-*&lt;r\|n\|e&gt;&lt;index&gt;*, e.g. tokenizer-r1
-
--   **index**:*int* - index used for sorting
-
--   **origin**:*string* - identifier for the LAP tool that produced the
-    annotation
-
-Region-specific:
-
--   **anchors**:\[*int*, *int*\] - string offsets into the media record,
-    i.e. start and end offset
-
-Node-specific:
-
--   **annotation\_spaces**:\[\] - list of annotations associated to this
-    node (never used internally yet, since we operate with one node
-    collection per annotator)
-
--   **annotations**:{} - dictionary of feature structures containing the
-    actual annotation and its class (Note that currently there is always
-    one annotation per node)
-
--   **links**:\[\] - a list of links to the region described by the
-    annotation in the node (where applicable, i.e. for ‘segmenting’
-    tools)
-
-Edge-specific
-
--   **from**:**id** - the id of the parent node
-
--   **to**:**id** - the id of the child node
-
--   Note that edges also have **annotation\_spaces** and
-    **annotations**, though LAF maintains that these should not be used
-    in the same way as their node counterparts on nodes.
+We also hypothesize an edge class dependency-link on edges linking
+tokens and dependency arc information, but this is not currently
+implemented.
