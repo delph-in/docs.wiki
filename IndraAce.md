@@ -5,7 +5,7 @@ INDRA can be compiled using the following command.
 
     $ ace -g ace/config.tdl -G ind.dat
 
-When parsing sentences, the LUI (Linguistic User Interface) can be
+When parsing sentences, the Linguistic User Interface (LUI) can be
 invoked by using an option -l (see [AceOptions](AceOptions) and
 [LkbLui](LkbLui)).
 
