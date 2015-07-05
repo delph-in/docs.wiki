@@ -3,43 +3,43 @@
 This is the schedule for the Eleventh DELPH-IN Summit,
 [Singapore](SingaporeTop).
 
-|                                                        |                                                                    |
-|:------------------------------------------------------:|:------------------------------------------------------------------:|
-|                  **Monday, 3 August**                  |                                                                    |
-|             9:00-10:30 *Plenary Session 1*             |                                                                    |
-|                       9:00-9:30                        |         Opening remarks (Dan Flickinger & Hans Uszkoreit)          |
-|                       9:30-10:30                       |                   Site updates (10 minutes each)                   |
-|                                                        |                      Cambridge (Guy Emerson)                       |
-|                                                        |                    U. Washington (Emily Bender)                    |
-|                                                        |                     Bergen (Petter Haugereid)                      |
-|                                                        |                         NTU (Francis Bond)                         |
-|                                                        |                 Trondheim (Proxy for Lars Hellan)                  |
-|                                                        |                     Stanford (Dan Flickinger)                      |
-|               10:30-11:00 *Coffee Break*               |                                                                    |
-|            11:00-13:00 *Plenary Session 2*             |                                                                    |
-|                      11:00-12:00                       |                  Blitz presentations (5 min each)                  |
-|                                                        |        Descriptive/Computational methodology (Francis Bond)        |
-|                                                        |                  Zhong Chinese Grammar (Zhenzhen)                  |
-|                                                        |             Indra Indonesian Grammar (David Moeljadi)              |
-|                                                        |         IWCS paper: Semantic representation (Emily Bender)         |
-|                                                        |                         ISF (Tuan Anh Le)                          |
-|                                                        |      Pronouns (Francis Bond, David Moeljadi, and Luis Costa)       |
-|                                                        |   DELPH-IN applications in Second Language Learning (Luis Costa)   |
-|                                                        |  Demorphin: python + javascript based web demo (Michael Goodman)   |
-|                      12:00-13:00                       |   Discussion: DELPH-IN promotion & dissemination (Emily Bender)    |
-|                  13:00-14:00 *Lunch*                   |                                                                    |
-| 14:00-15:30 *Plenary Session 3: Presentations (20+10)* |                                                                    |
-|                      14:00-14:30                       |       Jacy grammar documentation: The book (Melanie Siegel)        |
-|                      14:30-15:00                       |   [HeGram](HeGram): Development of Hebrew grammar (Nurit Melnik)   |
-|                      15:00-15:30                       |   Matsigenka pronoun incorporation and resumption (David Inman)    |
-|               15:30-16:00 *Coffee Break*               |                                                                    |
-|            16:00-18:00 *Plenary Session 4*             |                                                                    |
-|                      16:00-17:00                       | Discussion: MRS representations (Michael Goodman and Emily Bender) |
-|                                                        |                        MRS well-formedness                         |
-|                                                        |                    Semantic algebra compliance                     |
-|                                                        |               (Un-)orthodoxy in use of HOOK features               |
-|                      17:00-18:00                       |  Discussion: Simplified (D)MRS: Methods and tools (Ann Copestake)  |
-|                                                        |                                                                    |
+|                                                        |                                                                  |
+|:------------------------------------------------------:|:----------------------------------------------------------------:|
+|                  **Monday, 3 August**                  |                                                                  |
+|             9:00-10:30 *Plenary Session 1*             |                                                                  |
+|                       9:00-9:30                        |         Opening remarks (Dan Flickinger, Hans Uszkoreit)         |
+|                       9:30-10:30                       |                  Site updates (10 minutes each)                  |
+|                                                        |                     Cambridge (Guy Emerson)                      |
+|                                                        |                   U. Washington (Emily Bender)                   |
+|                                                        |                    Bergen (Petter Haugereid)                     |
+|                                                        |                        NTU (Francis Bond)                        |
+|                                                        |                Trondheim (Proxy for Lars Hellan)                 |
+|                                                        |                    Stanford (Dan Flickinger)                     |
+|               10:30-11:00 *Coffee Break*               |                                                                  |
+|            11:00-13:00 *Plenary Session 2*             |                                                                  |
+|                      11:00-12:00                       |                 Blitz presentations (5 min each)                 |
+|                                                        |       Descriptive/Computational methodology (Francis Bond)       |
+|                                                        |               Zhong Chinese Grammar (Fan Zhenzhen)               |
+|                                                        |            Indra Indonesian Grammar (David Moeljadi)             |
+|                                                        |        IWCS paper: Semantic representation (Emily Bender)        |
+|                                                        |                        ISF (Tuan Anh Le)                         |
+|                                                        |     Pronouns (Francis Bond, David Moeljadi, and Luis Costa)      |
+|                                                        |  DELPH-IN applications in Second Language Learning (Luis Costa)  |
+|                                                        | Demorphin: python + javascript based web demo (Michael Goodman)  |
+|                      12:00-13:00                       |  Discussion: DELPH-IN promotion & dissemination (Emily Bender)   |
+|                  13:00-14:00 *Lunch*                   |                                                                  |
+| 14:00-15:30 *Plenary Session 3: Presentations (20+10)* |                                                                  |
+|                      14:00-14:30                       |      Jacy grammar documentation: The book (Melanie Siegel)       |
+|                      14:30-15:00                       |  [HeGram](HeGram): Development of Hebrew grammar (Nurit Melnik)  |
+|                      15:00-15:30                       |  Matsigenka pronoun incorporation and resumption (David Inman)   |
+|               15:30-16:00 *Coffee Break*               |                                                                  |
+|            16:00-18:00 *Plenary Session 4*             |                                                                  |
+|                      16:00-17:00                       | Discussion: MRS representations (Michael Goodman, Emily Bender)  |
+|                                                        |                       MRS well-formedness                        |
+|                                                        |                   Semantic algebra compliance                    |
+|                                                        |              (Un-)orthodoxy in use of HOOK features              |
+|                      17:00-18:00                       | Discussion: Simplified (D)MRS: Methods and tools (Ann Copestake) |
+|                                                        |                                                                  |
 
 |                                 |                                                                          |
 |:-------------------------------:|:------------------------------------------------------------------------:|
@@ -79,40 +79,40 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |     14:00-18:00 *Excursion*      |                                                                      |
 |                                  |                                                                      |
 
-|                                                                                   |     |     |     |
-|:---------------------------------------------------------------------------------:|:---:|-----|-----|
-|                              **Thursday, 6 August**                               |     |     |     |
-|                             *Special Interest Groups*                             |     |     |     |
-| Topics to be determined emerging from plenary sessions: see proposed topics below |     |     |     |
-|                            9:00-10:30 *SIG Session 1*                             |     |     |     |
-|                            10:30-11:00 *Coffee Break*                             |     |     |     |
-|                            11:00-12:30 *SIG Session 2*                            |     |     |     |
-|                                12:30-14:00 *Lunch*                                |     |     |     |
-|                            14:00-15:30 *SIG Session 3*                            |     |     |     |
-|                            15:30-16:00 *Coffee Break*                             |     |     |     |
-|                            16:00-17:30 *SIG Session 4*                            |     |     |     |
-|                                                                                   |     |     |     |
+|                                                                                    |     |     |     |
+|:----------------------------------------------------------------------------------:|:---:|-----|-----|
+|                               **Thursday, 6 August**                               |     |     |     |
+|                             *Special Interest Groups*                              |     |     |     |
+| Topics to be determined emerging from plenary sessions (see proposed topics below) |     |     |     |
+|                             9:00-10:30 *SIG Session 1*                             |     |     |     |
+|                             10:30-11:00 *Coffee Break*                             |     |     |     |
+|                            11:00-12:30 *SIG Session 2*                             |     |     |     |
+|                                12:30-14:00 *Lunch*                                 |     |     |     |
+|                            14:00-15:30 *SIG Session 3*                             |     |     |     |
+|                             15:30-16:00 *Coffee Break*                             |     |     |     |
+|                            16:00-17:30 *SIG Session 4*                             |     |     |     |
+|                                                                                    |     |     |     |
 
-|                                                                                   |     |     |     |
-|:---------------------------------------------------------------------------------:|:---:|-----|-----|
-|                               **Friday, 7 August**                                |     |     |     |
-|                             *Special Interest Groups*                             |     |     |     |
-| Topics to be determined emerging from plenary sessions: see proposed topics below |     |     |     |
-|                            9:00-10:30 *SIG Session 5*                             |     |     |     |
-|                            10:30-11:00 *Coffee Break*                             |     |     |     |
-|                            11:00-12:30 *SIG Session 6*                            |     |     |     |
-|                                12:30-14:00 *Lunch*                                |     |     |     |
-|                            14:00-15:30 *SIG Session 7*                            |     |     |     |
-|                            15:30-16:00 *Coffee Break*                             |     |     |     |
-|                            16:00-17:30 *SIG Session 8*                            |     |     |     |
-|                                                                                   |     |     |     |
+|                                                                                    |     |     |     |
+|:----------------------------------------------------------------------------------:|:---:|-----|-----|
+|                                **Friday, 7 August**                                |     |     |     |
+|                             *Special Interest Groups*                              |     |     |     |
+| Topics to be determined emerging from plenary sessions (see proposed topics below) |     |     |     |
+|                             9:00-10:30 *SIG Session 5*                             |     |     |     |
+|                             10:30-11:00 *Coffee Break*                             |     |     |     |
+|                            11:00-12:30 *SIG Session 6*                             |     |     |     |
+|                                12:30-14:00 *Lunch*                                 |     |     |     |
+|                            14:00-15:30 *SIG Session 7*                             |     |     |     |
+|                             15:30-16:00 *Coffee Break*                             |     |     |     |
+|                            16:00-17:30 *SIG Session 8*                             |     |     |     |
+|                                                                                    |     |     |     |
 
 # Proposed SIG topics
 
-|     |                                                                               |
-|-----|-------------------------------------------------------------------------------|
-|     | Linking LKB to external resources (Nurit Melnik)                              |
-|     | Teaching undergrad [CompLing](/CompLing) with LKB (Olga Zamaraeva)            |
-|     | Chinese languages (Guy Emerson)                                               |
-|     | ACE/LOGON transfer differences (Francis, Sanghoun, Woodley)                   |
-|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake) |
+|     |                                                                                |
+|-----|--------------------------------------------------------------------------------|
+|     | Linking LKB to external resources (Nurit Melnik)                               |
+|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva) |
+|     | Chinese languages (Guy Emerson)                                                |
+|     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)  |
+|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)  |
