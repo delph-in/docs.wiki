@@ -82,13 +82,15 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                      |     |     |     |
 |:------------------------------------:|:---:|-----|-----|
 |        **Thursday, 6 August**        |     |     |     |
-| 9:00-10:30 *Special Interest Groups* |     |     |     |
+| 9:00-17:00 *Special Interest Groups* |     |     |     |
+|              Topics TBD              |     |     |     |
 |                                      |     |     |     |
 
 |                                      |     |     |     |
 |:------------------------------------:|:---:|-----|-----|
 |         **Friday, 7 August**         |     |     |     |
-| 9:00-10:30 *Special Interest Groups* |     |     |     |
+| 9:00-17:00 *Special Interest Groups* |     |     |     |
+|              Topics TBD              |     |     |     |
 |                                      |     |     |     |
 
 # Proposed SIG topics
