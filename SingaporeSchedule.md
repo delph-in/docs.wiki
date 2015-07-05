@@ -23,7 +23,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                                        |             Indra Indonesian Grammar (David Moeljadi)              |
 |                                                        |         IWCS paper: Semantic representation (Emily Bender)         |
 |                                                        |                         ISF (Tuan Anh Le)                          |
-|                                                        |                     Pronouns (FCB/David/Luis)                      |
+|                                                        |      Pronouns (Francis Bond, David Moeljadi, and Luis Costa)       |
 |                                                        |   DELPH-IN applications in Second Language Learning (Luis Costa)   |
 |                                                        |  Demorphin: python + javascript based web demo (Michael Goodman)   |
 |                      12:00-13:00                       |   Discussion: DELPH-IN promotion & dissemination (Emily Bender)    |
