@@ -64,20 +64,20 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |        20:00- *Banquet*         |                                                                        |
 |                                 |                                                                        |
 
-|                                  |                                                                        |
-|:--------------------------------:|:----------------------------------------------------------------------:|
-|     **Wednesday, 5 August**      |                                                                        |
-|  9:00-10:30 *Plenary Session 9*  |                                                                        |
-|            9:00-9:30             |                            Business meeting                            |
-|            9:30-10:30            |              Discussion: Representing MWEs (Francis Bond)              |
-|    10:30-11:00 *Coffee Break*    |                                                                        |
-| 11:00-13:00 *Plenary Session 10* |                                                                        |
-|           11:00-12:00            | Discussion: Representation of pragmatics with DELPH-IN (Sanghoun Song) |
-|           12:00-12:30            |            Demo/Tutorial: Linguistic Type DB (Francis Bond)            |
-|           12:30-13:00            |           Planning Special Interest Groups (Dan Flickinger)            |
-|       13:00-14:00 *Lunch*        |                                                                        |
-|     14:00-18:00 *Excursion*      |                                                                        |
-|                                  |                                                                        |
+|                                  |                                                                       |
+|:--------------------------------:|:---------------------------------------------------------------------:|
+|     **Wednesday, 5 August**      |                                                                       |
+|  9:00-10:30 *Plenary Session 9*  |                                                                       |
+|            9:00-9:30             |                           Business meeting                            |
+|            9:30-10:30            |             Discussion: Representing MWEs (Francis Bond)              |
+|    10:30-11:00 *Coffee Break*    |                                                                       |
+| 11:00-13:00 *Plenary Session 10* |                                                                       |
+|           11:00-12:00            | Discussion: Representation of pragmatics for DELPH-IN (Sanghoun Song) |
+|           12:00-12:30            |           Demo/Tutorial: Linguistic Type DB (Francis Bond)            |
+|           12:30-13:00            |           Planning Special Interest Groups (Dan Flickinger)           |
+|       13:00-14:00 *Lunch*        |                                                                       |
+|     14:00-18:00 *Excursion*      |                                                                       |
+|                                  |                                                                       |
 
 |                                                                                        |     |     |     |
 |:--------------------------------------------------------------------------------------:|:---:|-----|-----|
