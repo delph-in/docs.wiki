@@ -14,8 +14,8 @@ invoked by using an option -l (see [AceOptions](AceOptions) and
 You can use the YY mode for your input of parsing.
 
 Option -T is used to show MRSes and option -f to format each EP on its
-own line when printing MRSes. For example, to see the MRSes for "anjing
-menggonggong":
+own line when printing MRSes. For example, to see the MRSes for *anjing
+menggonggong* "dogs bark":
 
     $ echo "anjing menggonggong" | ace -g ind.dat -Tf
 
