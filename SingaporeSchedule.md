@@ -7,8 +7,8 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |:------------------------------------------------------:|:------------------------------------------------------------------:|
 |                  **Monday, 3 August**                  |                                                                    |
 |             9:00-10:30 *Plenary Session 1*             |                                                                    |
-|                       9:00-9:30                        |         Opening Remarks (Dan Flickinger & Hans Uszkoreit)          |
-|                       9:30-10:30                       |                   Site Updates (10 minutes each)                   |
+|                       9:00-9:30                        |         Opening remarks (Dan Flickinger & Hans Uszkoreit)          |
+|                       9:30-10:30                       |                   Site updates (10 minutes each)                   |
 |                                                        |                      Cambridge (Guy Emerson)                       |
 |                                                        |                    U. Washington (Emily Bender)                    |
 |                                                        |                     Bergen (Petter Haugereid)                      |
@@ -29,7 +29,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                      12:00-13:00                       |   Discussion: DELPH-IN promotion & dissemination (Emily Bender)    |
 |                  13:00-14:00 *Lunch*                   |                                                                    |
 | 14:00-15:30 *Plenary Session 3: Presentations (20+10)* |                                                                    |
-|                      14:00-14:30                       |       Jacy grammar documentation: the book (Melanie Siegel)        |
+|                      14:00-14:30                       |       Jacy grammar documentation: The book (Melanie Siegel)        |
 |                      14:30-15:00                       |   [HeGram](HeGram): Development of Hebrew grammar (Nurit Melnik)   |
 |                      15:00-15:30                       |   Matsigenka pronoun incorporation and resumption (David Inman)    |
 |               15:30-16:00 *Coffee Break*               |                                                                    |
@@ -38,31 +38,31 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                                        |                        MRS well-formedness                         |
 |                                                        |                    Semantic algebra compliance                     |
 |                                                        |               (Un-)orthodoxy in use of HOOK features               |
-|                      17:00-18:00                       |  Discussion: Simplified (D)MRS: methods and tools (Ann Copestake)  |
+|                      17:00-18:00                       |  Discussion: Simplified (D)MRS: Methods and tools (Ann Copestake)  |
 |                                                        |                                                                    |
 
-|                                 |                                                                       |
-|:-------------------------------:|:---------------------------------------------------------------------:|
-|      **Tuesday, 4 August**      |                                                                       |
-| 9:00-10:30 *Plenary Session 5*  |                                                                       |
-|           9:00-10:00            |          Discussion: Grammar documentation (Melanie Siegel)           |
-|           10:00-10:30           |   Demo/Tutorial: agree grammar development platform (Glenn Slayden)   |
-|   10:30-11:00 *Coffee Break*    |                                                                       |
-| 11:00-13:00 *Plenary Session 6* |                                                                       |
-|           11:00-11:30           |                Semantic functions (Guy Emerson: 20+10)                |
-|           11:30-11:50           |            Thai grammar development (Glenn Slayden: 10+10)            |
-|           11:50-12:10           |     MOM morphological analyzer: Use case (Olga Zamaraeva: 10+10)      |
-|           12:10-13:00           |          Discussion: MRS Matrix test suites (Sanghoun Song)           |
-|       13:00-14:00 *Lunch*       |                                                                       |
-| 14:00-15:30 *Plenary Session 7* |                                                                       |
-|           14:00-15:00           |  Discussion: Phenomena challenging syntax assumptions (David Inman)   |
-|           15:00-15:30           |                 Demo/Tutorial: Typediff (Ned Letcher)                 |
-|   15:30-16:00 *Coffee Break*    |                                                                       |
-| 16:00-18:00 *Plenary Session 8* |                                                                       |
-|           16:00-16:30           |          Demo/Tutorial: pyDelphin + gTest (Michael Goodman)           |
-|           16:30-18:00           | Discussion: Machine translation, SMT model building (Michael Goodman) |
-|        20:00- *Banquet*         |                                                                       |
-|                                 |                                                                       |
+|                                 |                                                                          |
+|:-------------------------------:|:------------------------------------------------------------------------:|
+|      **Tuesday, 4 August**      |                                                                          |
+| 9:00-10:30 *Plenary Session 5*  |                                                                          |
+|           9:00-10:00            |            Discussion: Grammar documentation (Melanie Siegel)            |
+|           10:00-10:30           |    Demo/Tutorial: agree grammar development platform (Glenn Slayden)     |
+|   10:30-11:00 *Coffee Break*    |                                                                          |
+| 11:00-13:00 *Plenary Session 6* |                                                                          |
+|           11:00-11:30           |                 Semantic functions (Guy Emerson: 20+10)                  |
+|           11:30-11:50           |             Thai grammar development (Glenn Slayden: 10+10)              |
+|           11:50-12:10           |            MOM morphological analyzer (Olga Zamaraeva: 10+10)            |
+|           12:10-13:00           |            Discussion: MRS Matrix test suites (Sanghoun Song)            |
+|       13:00-14:00 *Lunch*       |                                                                          |
+| 14:00-15:30 *Plenary Session 7* |                                                                          |
+|           14:00-15:00           |  Discussion: Phenomena that challenge syntax assumptions (David Inman)   |
+|           15:00-15:30           |                  Demo/Tutorial: Typediff (Ned Letcher)                   |
+|   15:30-16:00 *Coffee Break*    |                                                                          |
+| 16:00-18:00 *Plenary Session 8* |                                                                          |
+|           16:00-16:30           |            Demo/Tutorial: pyDelphin + gTest (Michael Goodman)            |
+|           16:30-18:00           | Discussion: Machine translation and SMT model building (Michael Goodman) |
+|        20:00- *Banquet*         |                                                                          |
+|                                 |                                                                          |
 
 |                                  |                                                                      |
 |:--------------------------------:|:--------------------------------------------------------------------:|
@@ -73,7 +73,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |    10:30-11:00 *Coffee Break*    |                                                                      |
 | 11:00-13:00 *Plenary Session 10* |                                                                      |
 |           11:00-12:00            | Discussion: Representation of pragmatics in DELPH-IN (Sanghoun Song) |
-|           12:00-12:30            |  Demo/Tutorial: [LinguisticType](/LinguisticType) DB (Francis Bond)  |
+|           12:00-12:30            |           Demo/Tutorial: Linguistic Type DB (Francis Bond)           |
 |           12:30-13:00            |          Planning Special Interest Groups (Dan Flickinger)           |
 |       13:00-14:00 *Lunch*        |                                                                      |
 |     14:00-18:00 *Excursion*      |                                                                      |
