@@ -13,12 +13,12 @@ invoked by using an option -l (see [AceOptions](AceOptions) and
 
 You can use the YY mode for your input of parsing.
 
-The MRS can be seen using an option -T to show MRSes and -f to format
-each EP on its own line when printing MRSes. For example, to see the
-MRSes for "anjing menggonggong":
+Option -T is used to show MRSes and option -f to format each EP on its
+own line when printing MRSes. For example, to see the MRSes for "anjing
+menggonggong":
 
     $ echo "anjing menggonggong" | ace -g ind.dat -Tf
 
-Option -e is to generate all possible sentences from the MRSes.
+Option -e is used to generate all possible sentences from the MRSes.
 
     $ echo "anjing menggonggong" | ace -g ind.dat -Tf | ace -g ind.dat -e
