@@ -35,8 +35,69 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |               15:30-16:00 *Coffee Break*               |                                                                    |
 |            16:00-18:00 *Plenary Session 4*             |                                                                    |
 |                      16:00-17:00                       | Discussion: MRS Representations (Michael Goodman and Emily Bender) |
-|                           \-                           |                        MRS well-formedness                         |
-|                           \-                           |                    Semantic algebra compliance                     |
-|                           \-                           |               (Un-)orthodoxy in use of HOOK features               |
+|                                                        |                        MRS well-formedness                         |
+|                                                        |                    Semantic algebra compliance                     |
+|                                                        |               (Un-)orthodoxy in use of HOOK features               |
 |                      17:00-18:00                       |   Discussion: Simplified (D)MRS: methods and tools Ann Copestake   |
 |                                                        |                                                                    |
+
+|                                 |                                                                                                          |
+|:-------------------------------:|:--------------------------------------------------------------------------------------------------------:|
+|      **Tuesday, 4 August**      |                                                                                                          |
+| 9:00-10:30 *Plenary Session 5*  |                                                                                                          |
+|           9:00-10:00            |                            Discussion: Grammar documentation (Melanie Siegel)                            |
+|           10:00-10:30           |                    Demo/Tutorial: agree grammar development platform (Glenn Slayden)                     |
+|   10:30-11:00 *Coffee Break*    |                                                                                                          |
+| 11:00-12:10 *Plenary Session 6* |                                                                                                          |
+|           11:00-11:30           |                                 Semantic functions (Guy Emerson: 20+10)                                  |
+|           11:30-11:50           |                              Thai grammar development (Glenn Slayden: 10+10                              |
+|           11:50-12:10           |                           MOM morph analyzer: use case (Olga Zamaraeva: 10+10                            |
+|           12:10-13:00           |                            Discussion: MRS Matrix Test Suites (Sanghoun Song)                            |
+|       13:00-14:00 *Lunch*       |                                                                                                          |
+| 14:00-15:30 *Plenary Session 7* |                                                                                                          |
+|           13:40-14:00           | [Verbal Polysemy and Multiword Expressions](http://www.delph-in.net/2014/sanghoun.pdf) (Sanghoun; 10+10) |
+|           14:00-15:00           |                    Discussion: Phenomena challenging syntax assumptions (David Inman)                    |
+|           15:00-15:30           |                                  Demo/Tutorial: Typediff (Ned Letcher)                                   |
+|   15:30-16:00 *Coffee Break*    |                                                                                                          |
+| 16:00-18:00 *Plenary Session 8* |                                                                                                          |
+|           16:00-16:30           |                            Demo/Tutorial: pyDelphin + gTest (Michael Goodman)                            |
+|           16:30-18:00           |                           Discussion: Machine translation, SMT model building                            |
+|        20:00- *Banquet*         |                                                                                                          |
+|                                 |                                                                                                          |
+
+|                                  |                                                                    |
+|:--------------------------------:|:------------------------------------------------------------------:|
+|     **Wednesday, 5 August**      |                                                                    |
+|  9:00-10:30 *Plenary Session 9*  |                                                                    |
+|            9:00-9:30             |                          Business meeting                          |
+|            9:30-10:30            |            Discussion: Representing MWEs (Francis Bond)            |
+|    10:30-11:00 *Coffee Break*    |                                                                    |
+| 11:00-13:00 *Plenary Session 10* |                                                                    |
+|           11:00-12:00            |      Discussion: Representation of pragmatics (Sanghoun Song)      |
+|           12:00-12:30            | Demo/Tutorial: [LinguisticType](/LinguisticType) DB (Francis Bond) |
+|           12:30-13:00            |         Planning Special Interest Groups (Dan Flickinger)          |
+|       13:00-14:00 *Lunch*        |                                                                    |
+|     14:00-18:00 *Excursion*      |                                                                    |
+|                                  |                                                                    |
+
+|                                      |     |     |     |
+|:------------------------------------:|:---:|-----|-----|
+|        **Thursday, 6 August**        |     |     |     |
+| 9:00-10:30 *Special Interest Groups* |     |     |     |
+|                                      |     |     |     |
+
+|                                      |     |     |     |
+|:------------------------------------:|:---:|-----|-----|
+|         **Friday, 7 August**         |     |     |     |
+| 9:00-10:30 *Special Interest Groups* |     |     |     |
+|                                      |     |     |     |
+
+# Proposed SIG topics
+
+|     |                                                                               |
+|-----|-------------------------------------------------------------------------------|
+|     | Linking LKB to external resources (Nurit Melnik)                              |
+|     | Teaching undergrad [CompLing](/CompLing) with LKB (Olga Zamaraeva)            |
+|     | Chinese languages (Guy Emerson)                                               |
+|     | ACE/LOGON transfer differences (Francis, Sanghoun, Woodley)                   |
+|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake) |
