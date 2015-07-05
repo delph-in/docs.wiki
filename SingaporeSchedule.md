@@ -79,19 +79,33 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |     14:00-18:00 *Excursion*      |                                                                      |
 |                                  |                                                                      |
 
-|                                                    |     |     |     |
-|:--------------------------------------------------:|:---:|-----|-----|
-|               **Thursday, 6 August**               |     |     |     |
-|        9:00-17:00 *Special Interest Groups*        |     |     |     |
-| Topics to be determined: see proposed topics below |     |     |     |
-|                                                    |     |     |     |
+|                                                                                   |     |     |     |
+|:---------------------------------------------------------------------------------:|:---:|-----|-----|
+|                              **Thursday, 6 August**                               |     |     |     |
+|                             *Special Interest Groups*                             |     |     |     |
+| Topics to be determined emerging from plenary sessions: see proposed topics below |     |     |     |
+|                            9:00-10:30 *SIG Session 1*                             |     |     |     |
+|                            10:30-11:00 *Coffee Break*                             |     |     |     |
+|                            11:00-12:30 *SIG Session 2*                            |     |     |     |
+|                                12:30-14:00 *Lunch*                                |     |     |     |
+|                            14:00-15:30 *SIG Session 3*                            |     |     |     |
+|                            15:30-16:00 *Coffee Break*                             |     |     |     |
+|                            16:00-17:30 *SIG Session 4*                            |     |     |     |
+|                                                                                   |     |     |     |
 
-|                                                    |     |     |     |
-|:--------------------------------------------------:|:---:|-----|-----|
-|                **Friday, 7 August**                |     |     |     |
-|        9:00-17:00 *Special Interest Groups*        |     |     |     |
-| Topics to be determined: see proposed topics below |     |     |     |
-|                                                    |     |     |     |
+|                                                                                   |     |     |     |
+|:---------------------------------------------------------------------------------:|:---:|-----|-----|
+|                               **Friday, 7 August**                                |     |     |     |
+|                             *Special Interest Groups*                             |     |     |     |
+| Topics to be determined emerging from plenary sessions: see proposed topics below |     |     |     |
+|                            9:00-10:30 *SIG Session 5*                             |     |     |     |
+|                            10:30-11:00 *Coffee Break*                             |     |     |     |
+|                            11:00-12:30 *SIG Session 6*                            |     |     |     |
+|                                12:30-14:00 *Lunch*                                |     |     |     |
+|                            14:00-15:30 *SIG Session 7*                            |     |     |     |
+|                            15:30-16:00 *Coffee Break*                             |     |     |     |
+|                            16:00-17:30 *SIG Session 8*                            |     |     |     |
+|                                                                                   |     |     |     |
 
 # Proposed SIG topics
 
