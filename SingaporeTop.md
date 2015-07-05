@@ -11,8 +11,7 @@ If you intend to come, please register at
 
 ## Summit Program
 
-The schedule will be available at
-[SingaporeSchedule](SingaporeSchedule).
+The schedule is available at [SingaporeSchedule](SingaporeSchedule).
 
 ## Local Information
 
