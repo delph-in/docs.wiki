@@ -50,7 +50,7 @@ in Singapore:
 
 -   [PetterHaugereid](PetterHaugereid) Aug 3-7, sticking around for HPSG
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (not attending this year, with regrets)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
@@ -85,7 +85,8 @@ in Singapore:
 
 -   [JanToreLønning](/JanToreL%C3%B8nning)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) (not attending this year,
+    with regrets)
 
 -   [NuritMelnik](NuritMelnik) Aug 3-7, sticking around for HPSG
 
