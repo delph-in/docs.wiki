@@ -41,28 +41,28 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                      17:00-18:00                       |   Discussion: Simplified (D)MRS: Methods and tools (Ann Copestake)    |
 |                                                        |                                                                       |
 
-|                                 |                                                                          |
-|:-------------------------------:|:------------------------------------------------------------------------:|
-|      **Tuesday, 4 August**      |                                                                          |
-| 9:00-10:30 *Plenary Session 5*  |                                                                          |
-|           9:00-10:00            |            Discussion: Grammar documentation (Melanie Siegel)            |
-|           10:00-10:30           |    Demo/Tutorial: agree grammar development platform (Glenn Slayden)     |
-|   10:30-11:00 *Coffee Break*    |                                                                          |
-| 11:00-13:00 *Plenary Session 6* |                                                                          |
-|           11:00-11:30           |                 Semantic functions (Guy Emerson: 20+10)                  |
-|           11:30-11:50           |             Thai grammar development (Glenn Slayden: 10+10)              |
-|           11:50-12:10           |            MOM morphological analyzer (Olga Zamaraeva: 10+10)            |
-|           12:10-13:00           |            Discussion: MRS Matrix test suites (Sanghoun Song)            |
-|       13:00-14:00 *Lunch*       |                                                                          |
-| 14:00-15:30 *Plenary Session 7* |                                                                          |
-|           14:00-15:00           |    Discussion: Phenomena challenging syntax assumptions (David Inman)    |
-|           15:00-15:30           |            Demo/Tutorial: pyDelphin + gTest (Michael Goodman)            |
-|   15:30-16:00 *Coffee Break*    |                                                                          |
-| 16:00-18:00 *Plenary Session 8* |                                                                          |
-|           16:00-16:30           |                  Demo/Tutorial: Typediff (Ned Letcher)                   |
-|           16:30-18:00           | Discussion: Machine translation and SMT model building (Michael Goodman) |
-|        20:00- *Banquet*         |                                                                          |
-|                                 |                                                                          |
+|                                 |                                                                        |
+|:-------------------------------:|:----------------------------------------------------------------------:|
+|      **Tuesday, 4 August**      |                                                                        |
+| 9:00-10:30 *Plenary Session 5*  |                                                                        |
+|           9:00-10:00            |           Discussion: Grammar documentation (Melanie Siegel)           |
+|           10:00-10:30           |   Demo/Tutorial: agree grammar development platform (Glenn Slayden)    |
+|   10:30-11:00 *Coffee Break*    |                                                                        |
+| 11:00-13:00 *Plenary Session 6* |                                                                        |
+|           11:00-11:30           |                Semantic functions (Guy Emerson: 20+10)                 |
+|           11:30-11:50           |            Thai grammar development (Glenn Slayden: 10+10)             |
+|           11:50-12:10           |           MOM morphological analyzer (Olga Zamaraeva: 10+10)           |
+|           12:10-13:00           |           Discussion: MRS Matrix test suites (Sanghoun Song)           |
+|       13:00-14:00 *Lunch*       |                                                                        |
+| 14:00-15:30 *Plenary Session 7* |                                                                        |
+|           14:00-15:00           |   Discussion: Phenomena challenging syntax assumptions (David Inman)   |
+|           15:00-15:30           |           Demo/Tutorial: pyDelphin + gTest (Michael Goodman)           |
+|   15:30-16:00 *Coffee Break*    |                                                                        |
+| 16:00-18:00 *Plenary Session 8* |                                                                        |
+|           16:00-16:30           |                 Demo/Tutorial: Typediff (Ned Letcher)                  |
+|           16:30-18:00           | Discussion: Machine translation & SMT model building (Michael Goodman) |
+|        20:00- *Banquet*         |                                                                        |
+|                                 |                                                                        |
 
 |                                  |                                                                        |
 |:--------------------------------:|:----------------------------------------------------------------------:|
