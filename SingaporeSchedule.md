@@ -9,23 +9,23 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                 9:00-10:30 *Plenary Session 1*                 |                                                                    |
 |                           9:00-9:30                            |         Opening Remarks (Dan Flickinger & Hans Uszkoreit)          |
 |                           9:30-10:30                           |                   Site Updates (10 minutes each)                   |
-|                    Cambridge (Guy Emerson)                     |                                                                    |
-|                  U. Washington (Emily Bender)                  |                                                                    |
-|                   Bergen (Petter Haugereid)                    |                                                                    |
-|                       NTU (Francis Bond)                       |                                                                    |
-|               Trondheim (Proxy for Lars Hellan)                |                                                                    |
-|                   Stanford (Dan Flickinger)                    |                                                                    |
+|                               \-                               |                      Cambridge (Guy Emerson)                       |
+|                               \-                               |                    U. Washington (Emily Bender)                    |
+|                               \-                               |                     Bergen (Petter Haugereid)                      |
+|                               \-                               |                         NTU (Francis Bond)                         |
+|                               \-                               |                 Trondheim (Proxy for Lars Hellan)                  |
+|                               \-                               |                     Stanford (Dan Flickinger)                      |
 |                   10:30-11:00 *Coffee Break*                   |                                                                    |
 |                11:00-12:30 *Plenary Session 2*                 |                                                                    |
 |                          11:00-12:00                           |                  Blitz presentations (5 min each)                  |
-|      Descriptive/Computational methodology (Francis Bond)      |                                                                    |
-|                Zhong Chinese Grammar (Zhenzhen)                |                                                                    |
-|           Indra Indonesian Grammar (David Moeljadi)            |                                                                    |
-|       IWCS paper: semantic representation (Emily Bender)       |                                                                    |
-|                       ISF (Tuan Anh Le)                        |                                                                    |
-|                   Pronouns (FCB/David/Luis)                    |                                                                    |
-| DELPH-IN applications in Second Language Learning (Luis Costa) |                                                                    |
-| Demorphin:python + javascript based web demo (Michael Goodman) |                                                                    |
+|                               \-                               |        Descriptive/Computational methodology (Francis Bond)        |
+|                               \-                               |                  Zhong Chinese Grammar (Zhenzhen)                  |
+|                               \-                               |             Indra Indonesian Grammar (David Moeljadi)              |
+|                               \-                               |         IWCS paper: semantic representation (Emily Bender)         |
+|                               \-                               |                         ISF (Tuan Anh Le)                          |
+|                               \-                               |                     Pronouns (FCB/David/Luis)                      |
+|                               \-                               |   DELPH-IN applications in Second Language Learning (Luis Costa)   |
+|                               \-                               |   Demorphin:python + javascript based web demo (Michael Goodman)   |
 |                          12:00-13:00                           |   Discussion: DELPH-IN promotion & dissemination (Emily Bender)    |
 |                      13:00-14:00 *Lunch*                       |                                                                    |
 |                14:00-15:30 *Plenary Session 3*                 |                                                                    |
