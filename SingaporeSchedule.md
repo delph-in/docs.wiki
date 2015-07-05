@@ -21,16 +21,16 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                                        |        Descriptive/Computational methodology (Francis Bond)        |
 |                                                        |                  Zhong Chinese Grammar (Zhenzhen)                  |
 |                                                        |             Indra Indonesian Grammar (David Moeljadi)              |
-|                                                        |         IWCS paper: semantic representation (Emily Bender)         |
+|                                                        |         IWCS paper: Semantic representation (Emily Bender)         |
 |                                                        |                         ISF (Tuan Anh Le)                          |
 |                                                        |                     Pronouns (FCB/David/Luis)                      |
 |                                                        |   DELPH-IN applications in Second Language Learning (Luis Costa)   |
-|                                                        |   Demorphin:python + javascript based web demo (Michael Goodman)   |
+|                                                        |  Demorphin: python + javascript based web demo (Michael Goodman)   |
 |                      12:00-13:00                       |   Discussion: DELPH-IN promotion & dissemination (Emily Bender)    |
 |                  13:00-14:00 *Lunch*                   |                                                                    |
 | 14:00-15:30 *Plenary Session 3: Presentations (20+10)* |                                                                    |
 |                      14:00-14:30                       |       Jacy grammar documentation: the book (Melanie Siegel)        |
-|                      14:30-15:00                       |   [HeGram](HeGram): development of Hebrew grammar (Nurit Melnik)   |
+|                      14:30-15:00                       |   [HeGram](HeGram): Development of Hebrew grammar (Nurit Melnik)   |
 |                      15:00-15:30                       |        Matsigenka pronoun incorp & resumption (David Inman)        |
 |               15:30-16:00 *Coffee Break*               |                                                                    |
 |            16:00-18:00 *Plenary Session 4*             |                                                                    |
@@ -38,7 +38,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                                        |                        MRS well-formedness                         |
 |                                                        |                    Semantic algebra compliance                     |
 |                                                        |               (Un-)orthodoxy in use of HOOK features               |
-|                      17:00-18:00                       |   Discussion: Simplified (D)MRS: methods and tools Ann Copestake   |
+|                      17:00-18:00                       |  Discussion: Simplified (D)MRS: methods and tools (Ann Copestake)  |
 |                                                        |                                                                    |
 
 |                                 |                                                                       |
