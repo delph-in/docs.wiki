@@ -25,7 +25,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                                        |                           ISF (Tuan Anh Le)                           |
 |                                                        |        Pronouns (Francis Bond, David Moeljadi, and Luis Costa)        |
 |                                                        |    DELPH-IN applications in Second Language Learning (Luis Costa)     |
-|                                                        |    Demorphin: python + javascript based web demo (Michael Goodman)    |
+|                                                        |    Demophin: python + javascript based web demo (Michael Goodman)     |
 |                      12:00-13:00                       |     Discussion: DELPH-IN promotion & dissemination (Emily Bender)     |
 |                  13:00-14:00 *Lunch*                   |                                                                       |
 | 14:00-15:30 *Plenary Session 3: Presentations (20+10)* |                                                                       |
