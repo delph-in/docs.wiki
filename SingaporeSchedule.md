@@ -56,10 +56,10 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |       13:00-14:00 *Lunch*       |                                                                          |
 | 14:00-15:30 *Plenary Session 7* |                                                                          |
 |           14:00-15:00           |  Discussion: Phenomena that challenge syntax assumptions (David Inman)   |
-|           15:00-15:30           |                  Demo/Tutorial: Typediff (Ned Letcher)                   |
+|           15:00-15:30           |            Demo/Tutorial: pyDelphin + gTest (Michael Goodman)            |
 |   15:30-16:00 *Coffee Break*    |                                                                          |
 | 16:00-18:00 *Plenary Session 8* |                                                                          |
-|           16:00-16:30           |            Demo/Tutorial: pyDelphin + gTest (Michael Goodman)            |
+|           16:00-16:30           |                  Demo/Tutorial: Typediff (Ned Letcher)                   |
 |           16:30-18:00           | Discussion: Machine translation and SMT model building (Michael Goodman) |
 |        20:00- *Banquet*         |                                                                          |
 |                                 |                                                                          |
