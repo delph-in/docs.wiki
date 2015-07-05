@@ -16,7 +16,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                                                        |                 Trondheim (Proxy for Lars Hellan)                  |
 |                                                        |                     Stanford (Dan Flickinger)                      |
 |               10:30-11:00 *Coffee Break*               |                                                                    |
-|            11:00-12:30 *Plenary Session 2*             |                                                                    |
+|            11:00-13:00 *Plenary Session 2*             |                                                                    |
 |                      11:00-12:00                       |                  Blitz presentations (5 min each)                  |
 |                                                        |        Descriptive/Computational methodology (Francis Bond)        |
 |                                                        |                  Zhong Chinese Grammar (Zhenzhen)                  |
@@ -48,7 +48,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |           9:00-10:00            |          Discussion: Grammar documentation (Melanie Siegel)           |
 |           10:00-10:30           |   Demo/Tutorial: agree grammar development platform (Glenn Slayden)   |
 |   10:30-11:00 *Coffee Break*    |                                                                       |
-| 11:00-12:10 *Plenary Session 6* |                                                                       |
+| 11:00-13:00 *Plenary Session 6* |                                                                       |
 |           11:00-11:30           |                Semantic functions (Guy Emerson: 20+10)                |
 |           11:30-11:50           |            Thai grammar development (Glenn Slayden: 10+10)            |
 |           11:50-12:10           |         MOM morph analyzer: use case (Olga Zamaraeva: 10+10)          |
