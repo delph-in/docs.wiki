@@ -11,7 +11,7 @@ YY-mode.
 
 ## Setting Up
 
-1.  Describe gle.tdl for Indonesian from Indonesian POS Tagger
+1\. Describe gle.tdl for Indonesian from Indonesian POS Tagger
 
 For example, the tag VB is mapped to opt-tr-verb-lex in INDRA.
 
@@ -22,12 +22,13 @@ For example, the tag VB is mapped to opt-tr-verb-lex in INDRA.
                                 < [ +POS.+TAGS < "VB" >,
                                     +PRED #pred ] > ].
 
-1.  Edit indonesian-pet.tdl based on zhs-pet.tdl in Zhong
-2.  Copy tmr folder from Zhong
-3.  Edit yy.sh in \~/ind/utils
-4.  Edit .bashrc
+2\. Edit indonesian-pet.tdl based on zhs-pet.tdl in Zhong
 
-<!-- -->
+3\. Copy tmr folder from Zhong
+
+4\. Edit yy.sh in \~/ind/utils
+
+5\. Edit .bashrc
 
     $ gedit ~/.bashrc
 
@@ -35,11 +36,15 @@ add
 
     export INDONESIAN_TAGGER_PATH=PATH_TO_INDONESIAN_POS_TAGGER/tools/indonesian-postagger
 
-1.  Edit NER.pl in \~/tools/indonesian-postagger
-2.  Edit 1-1Tagging.pl in \~/tools/indonesian-postagger
-3.  Edit tag.sh in \~/tools/indonesian-postagger
-4.  Create ind2yy.py
-5.  Edit Indonesian lexicon.tdl
+6\. Edit NER.pl in \~/tools/indonesian-postagger
+
+7\. Edit 1-1Tagging.pl in \~/tools/indonesian-postagger
+
+8\. Edit tag.sh in \~/tools/indonesian-postagger
+
+9\. Create ind2yy.py
+
+10\. Edit Indonesian lexicon.tdl
 
 Add TRAITS native\_token\_list to each lexical item
 
