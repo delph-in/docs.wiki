@@ -22,12 +22,12 @@ lemmatization for a given surface word form.
 
     $ sudo apt-get install default-jre
 
-3\. Download foma: <https://code.google.com/p/foma/>
+3\. Download [foma](https://code.google.com/p/foma/)
 
 Please make sure foma was registered in your PATH environment variable.
 
-4\. Download [MorphInd](/MorphInd):
-<http://septinalarasati.com/work/morphind/>
+4\. Download [Indonesian Morphological Analyzer
+(MorphInd)](http://septinalarasati.com/work/morphind/)
 
 Please make sure to put it in morphind folder.
 
