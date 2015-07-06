@@ -75,3 +75,18 @@ For INDRA, we cloned the tm folder to grammar folder.
     udef_mtr := monotonic_mtr &
     [ INPUT.RELS < [ PRED "exist_q_rel" ] >,
       OUTPUT.RELS < [ PRED udef_q_rel ] > ].
+
+## Debugging
+
+If we find a problem in transferring and generating the translation, we
+should do debugging.
+
+1\. Check the want-to-be MRS in the target grammar ERG, save it in a
+file.
+
+2\. Compare with the MRS in the source grammar INDRA and in the transfer
+grammar inen.
+
+    $ echo "anjing menggonggong" | ace -g YOUR_INDRA_DIRECTORY/ind.dat -Tf -vv | less
+
+    $ echo "anjing menggonggong" | ace -g YOUR_INDRA_DIRECTORY/ind.dat | ace -g YOUR_INEN_DIRECTORY/inen.dat -Tf -vv | less
