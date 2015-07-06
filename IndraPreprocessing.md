@@ -11,3 +11,35 @@ Indonesian POS Tagger is based on the [Indonesian Morphological Analyzer
 (MorphInd)](http://septinalarasati.com/work/morphind/) (Larasati et al.,
 2011), a tool which handles both morphological analysis and
 lemmatization for a given surface word form.
+
+## java
+
+The version of java and javac have to be the same.
+
+    $ java -version
+    java version "1.7.0_80"
+
+    $ javac -version
+    javac 1.7.0_80
+
+If not, you have to svn up the logon.
+
+    $ cd ~/logon
+    $ svn up
+    $ rm -f bin/java
+    $ rm -f bin/chasen
+    $ rm -f naist/bin/linux.x86.32/chasen
+    $ svn cleanup *
+
+If it does not work, delete the logon tree and reinstall. Note that
+before deleting the logon tree, your own data such as tsdb have to be
+stored.
+
+    $ rm -rf logon
+    $ svn co http://svn.emmtee.net/trunk logon
+
+This takes a couple of hours, then remove the java in logon.
+
+    $rm -f logon/bin/java
+
+Reset up the FFTB for INDRA (see [IndraTreebanking](IndraTreebanking)).
