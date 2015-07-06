@@ -1,4 +1,4 @@
-# Treebanking INDRA with FFTB
+# Treebanking with FFTB
 
 1\. Make a testsuite
 
