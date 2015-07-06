@@ -15,19 +15,13 @@ grammar using the following command.
 
 ## Specifications
 
-### Processing
+-   Processing: [IndraAce](IndraAce)
 
--   [IndraAce](IndraAce)
+-   Machine Translation: [IndraTranslation](IndraTranslation)
 
-### Machine Translation
+-   Testing
 
--   [IndraTranslation](IndraTranslation)
-
-### Testing
-
-### Treebanking
-
--   [IndraTreebanking](IndraTreebanking)
+-   Treebanking: [IndraTreebanking](IndraTreebanking)
 
 ## Testsuites
 
