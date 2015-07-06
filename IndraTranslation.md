@@ -14,15 +14,15 @@ For INDRA, we cloned the tm folder to grammar folder.
 
 ## Machine Translation
 
-1\. update and compile the source grammar. In this case, INDRA.
+1\. update and compile the source grammar INDRA.
 
     ~/ind$ ace -g ace/config.tdl -G ind.dat
 
-2\. update and compile the target grammar. In this case, ERG.
+2\. update and compile the target grammar ERG.
 
     ~logon/lingo/erg$ ace -g ace/config.tdl -G erg.dat
 
-3\. update and compile the transfer grammar. In this case, inen.
+3\. update and compile the transfer grammar inen.
 
     ~/grammar/tm/inen$ ace -g ace/config.tdl -G inen.dat
 
@@ -32,7 +32,7 @@ For INDRA, we cloned the tm folder to grammar folder.
 
 ## Transfer Rules
 
-1\. Edit in.vpm under \~/grammar/tm/inen to transfer for example:
+1\. Edit in.vpm under \~/grammar/tm/inen to transfer e.g.:
 
 -   the underspecified tense in Indonesian into present tense in
     English,
