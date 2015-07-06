@@ -15,7 +15,8 @@ grammar using the following command.
 
 ## Specifications
 
--   Processing: [IndraAce](IndraAce)
+-   Processing: [IndraAce](IndraAce),
+    [IndraPreprocessing](IndraPreprocessing)
 
 -   Machine Translation: [IndraTranslation](IndraTranslation)
 
