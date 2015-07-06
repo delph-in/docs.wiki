@@ -20,7 +20,7 @@ grammar using the following command.
 
 -   Machine Translation: [IndraTranslation](IndraTranslation)
 
--   Testing
+-   Testing: [IndraRegressionTest](IndraRegressionTest)
 
 -   Treebanking: [IndraTreebanking](IndraTreebanking)
 
