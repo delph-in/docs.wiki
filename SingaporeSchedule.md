@@ -30,7 +30,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                  13:00-14:00 *Lunch*                   |                                                                       |
 | 14:00-15:30 *Plenary Session 3: Presentations (20+10)* |                                                                       |
 |                      14:00-14:30                       |         Jacy grammar documentation: The book (Melanie Siegel)         |
-|                      14:30-15:00                       |    [HeGram](HeGram): Development of Hebrew grammar (Nurit Melnik)     |
+|                      14:30-15:00                       |             Development of Hebrew grammar (Nurit Melnik)              |
 |                      15:00-15:30                       |     Matsigenka pronoun incorporation and resumption (David Inman)     |
 |               15:30-16:00 *Coffee Break*               |                                                                       |
 |            16:00-18:00 *Plenary Session 4*             |                                                                       |
