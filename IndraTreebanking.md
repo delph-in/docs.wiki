@@ -1,4 +1,4 @@
-# Treebanking with FFTB
+The following is a step-by-step instruction to do INDRA treebanking:
 
 1\. Make a testsuite
 
