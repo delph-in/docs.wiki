@@ -19,6 +19,16 @@ grammar using the following command.
 
 -   [IndraAce](IndraAce)
 
+### Machine Translation
+
+-   [IndraTranslation](IndraTranslation)
+
+### Testing
+
+### Treebanking
+
+-   [IndraTreebanking](IndraTreebanking)
+
 ## Testsuites
 
 -   MRS Testsuite:
