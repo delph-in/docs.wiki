@@ -2,36 +2,37 @@ Add metadata about your grammars here. See
 [below](/GrammarCatalogue#GeneratingMetadata) for instructions on
 generating metadata.
 
-|                                                         |                                                        |                                         |
-|---------------------------------------------------------|--------------------------------------------------------|-----------------------------------------|
-| Name                                                    | Language                                               | Maintainer                              |
-| *Resource Grammars*                                     |                                                        |                                         |
-| [English Resource Grammar (ERG)](/GrammarCatalogue#ERG) | English                                                | [DanFlickinger](DanFlickinger)          |
-| [Jacy Japanese Grammar (Jacy)](/GrammarCatalogue#Jacy)  | Japanese                                               | [FrancisBond](FrancisBond)              |
-| [GG](/GrammarCatalogue#GG)                              | German                                                 |                                         |
-| [SRG](/GrammarCatalogue#SRG)                            | Spanish                                                | [MontserratMarimon](/MontserratMarimon) |
-| [LXGram](/GrammarCatalogue#LXGram)                      | Portuguese                                             | [AntonioBranco](AntonioBranco)          |
-| [KRG](/GrammarCatalogue#KRG)                            | Korean                                                 | [JongBokKim](JongBokKim)                |
-| [MGRG](/GrammarCatalogue#MGRG)                          | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
-| [NorSource](NorsourceTop)                               | Norwegian                                              | [LarsHellan](/LarsHellan)               |
-| [G-CLIMB German](/GrammarCatalogue#GMC)                 | German                                                 | [AntskeFokkens](AntskeFokkens)          |
-| *Treebank-trained grammars*                             |                                                        |                                         |
-| [Cheetah](/GrammarCatalogue#Cheetah)                    | German                                                 | [BartCramer](BartCramer)                |
-| *Medium-sized linguistic grammars*                      |                                                        |                                         |
-| La Grenouille                                           | French                                                 | [JesseTseng](JesseTseng)                |
-| [MCG](/GrammarCatalogue#MCG)                            | Mandarin Chinese                                       | [YiZhang](YiZhang)                      |
-| [BURGER](/GrammarCatalogue#BURGER)                      | Bulgarian                                              | [PetyaOsenova](PetyaOsenova)            |
-| [wmb (wmb)](/GrammarCatalogue#wmb)                      | Wambaya                                                | Emily M. Bender                         |
-| HaG                                                     | Hausa                                                  | [BertholdCrysmann](BertholdCrysmann)    |
-| [RRG](/GrammarCatalogue#RRG)                            | Russian                                                | [TaniaAvgustinova](TaniaAvgustinova)    |
-| [G-CLIMB Dutch](/GrammarCatalogue#DMG)                  | Dutch                                                  | [AntskeFokkens](AntskeFokkens)          |
-| [ManGO](/GrammarCatalogue#MGO)                          | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)  |
-| [HeGram](/GrammarCatalogue#HeGram)                      | Hebrew                                                 | [PetterHaugereid](PetterHaugereid)      |
-| *Experimental grammars*                                 |                                                        |                                         |
-| [Min Nan Grammar](/GrammarCatalogue#Nan)                | Min Nan (specifically Taiwanese)                       | [MichaelGoodman](MichaelGoodman)        |
-|                                                         | Turkish                                                | [AntskeFokkens](AntskeFokkens)          |
-|                                                         | Georgian                                               | [IrinaBorisova](/IrinaBorisova)         |
-|                                                         | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)            |
+|                                                                |                                                        |                                         |
+|----------------------------------------------------------------|--------------------------------------------------------|-----------------------------------------|
+| Name                                                           | Language                                               | Maintainer                              |
+| *Resource Grammars*                                            |                                                        |                                         |
+| [English Resource Grammar (ERG)](/GrammarCatalogue#ERG)        | English                                                | [DanFlickinger](DanFlickinger)          |
+| [Jacy Japanese Grammar (Jacy)](/GrammarCatalogue#Jacy)         | Japanese                                               | [FrancisBond](FrancisBond)              |
+| [GG](/GrammarCatalogue#GG)                                     | German                                                 |                                         |
+| [SRG](/GrammarCatalogue#SRG)                                   | Spanish                                                | [MontserratMarimon](/MontserratMarimon) |
+| [LXGram](/GrammarCatalogue#LXGram)                             | Portuguese                                             | [AntonioBranco](AntonioBranco)          |
+| [KRG](/GrammarCatalogue#KRG)                                   | Korean                                                 | [JongBokKim](JongBokKim)                |
+| [MGRG](/GrammarCatalogue#MGRG)                                 | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
+| [NorSource](NorsourceTop)                                      | Norwegian                                              | [LarsHellan](/LarsHellan)               |
+| [G-CLIMB German](/GrammarCatalogue#GMC)                        | German                                                 | [AntskeFokkens](AntskeFokkens)          |
+| *Treebank-trained grammars*                                    |                                                        |                                         |
+| [Cheetah](/GrammarCatalogue#Cheetah)                           | German                                                 | [BartCramer](BartCramer)                |
+| *Medium-sized linguistic grammars*                             |                                                        |                                         |
+| La Grenouille                                                  | French                                                 | [JesseTseng](JesseTseng)                |
+| [MCG](/GrammarCatalogue#MCG)                                   | Mandarin Chinese                                       | [YiZhang](YiZhang)                      |
+| [BURGER](/GrammarCatalogue#BURGER)                             | Bulgarian                                              | [PetyaOsenova](PetyaOsenova)            |
+| [wmb (wmb)](/GrammarCatalogue#wmb)                             | Wambaya                                                | Emily M. Bender                         |
+| HaG                                                            | Hausa                                                  | [BertholdCrysmann](BertholdCrysmann)    |
+| [RRG](/GrammarCatalogue#RRG)                                   | Russian                                                | [TaniaAvgustinova](TaniaAvgustinova)    |
+| [G-CLIMB Dutch](/GrammarCatalogue#DMG)                         | Dutch                                                  | [AntskeFokkens](AntskeFokkens)          |
+| [ManGO](/GrammarCatalogue#MGO)                                 | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)  |
+| [HeGram](/GrammarCatalogue#HeGram)                             | Hebrew                                                 | [PetterHaugereid](PetterHaugereid)      |
+| *Experimental grammars*                                        |                                                        |                                         |
+| [Min Nan Grammar](/GrammarCatalogue#Nan)                       | Min Nan (specifically Taiwanese)                       | [MichaelGoodman](MichaelGoodman)        |
+|                                                                | Turkish                                                | [AntskeFokkens](AntskeFokkens)          |
+|                                                                | Georgian                                               | [IrinaBorisova](/IrinaBorisova)         |
+|                                                                | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)            |
+| [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA) | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)          |
 
 |                                          |         |                                |
 |------------------------------------------|---------|--------------------------------|
@@ -332,6 +333,27 @@ generating metadata.
 | grammar type                 | Medium-sized linguistic grammar                                                                     |
 | required external components |                                                                                                     |
 | associated resources         | the MILA morphological processor of Hebrew                                                          |
+
+## Indonesian Resource Grammar (INDRA)
+
+*Published 2015-07-06*
+
+|                             |                                                                                                                                                            |
+|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | [DavidMoeljadi](DavidMoeljadi)                                                                                                                             |
+| contributors                | [DavidMoeljadi](DavidMoeljadi); [FrancisBond](FrancisBond); [SanghounSong](SanghounSong); [DanFlickinger](DanFlickinger); [MichaelGoodman](MichaelGoodman) |
+| contact                     | <D001@ntu.edu.sg>                                                                                                                                          |
+| documentation               | <http://moin.delph-in.net/IndraTop>                                                                                                                        |
+| latest release              | 2015-05-17                                                                                                                                                 |
+| license                     | MIT                                                                                                                                                        |
+| grammar type                | [Experimental grammar](/GrammarCatalogue#GrammarTypes)                                                                                                     |
+| required external resources | [Indonesian POS Tagger](http://bahasa.cs.ui.ac.id/postag/tagger) (for unknown word handling)                                                               |
+| associated resources        | bridging rules, transfer grammars for machine translation, unknown word handling with YY-mode                                                              |
+| lexical items               | 1235                                                                                                                                                       |
+| lexical rules               | 6                                                                                                                                                          |
+| grammar rules               | 20                                                                                                                                                         |
+| features                    | 135                                                                                                                                                        |
+| types (with glb)            | 1596                                                                                                                                                       |
 
 ## Grammar Metadata Template
 
