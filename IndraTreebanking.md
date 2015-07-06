@@ -23,27 +23,27 @@ Rename that folder into ind
 -   \~/logon/dot.tsdbrc
 -   \~/logon/parse
 
-6\. Run this command in logon$
+7\. Run this command in logon$
 
     ~/logon$ ./parse --binary --ind --protocol 2 --best 1 --limit 0 --count 8 mrs
 
 -   8 is the number of CPU. It can be checked in System Monitor.
 -   mrs is the name of testsuite folder.
 
-7\. Run \[incr tsdb()\]
+8\. Run \[incr tsdb()\]
 
 -   Database: Home/logon/lingo/lkb/src/tsdb/home/ind
 -   Skeleton: Home/logon/lingo/lkb/src/tsdb/skeletons/ind
 
-8\. Activate external treebanking tool
+9\. Activate external treebanking tool
 
 Trees &gt; Switches &gt; External Treebanking Tool
 
-9\. To automatically update
+10\. To automatically update
 
 Trees &gt; Update : Automatic Update
 
-10\. To annotate:
+11\. To annotate:
 
 Trees &gt; Annotate
 
