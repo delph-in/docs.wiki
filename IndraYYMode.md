@@ -34,7 +34,7 @@ For example, the tag VB is mapped to opt-tr-verb-lex in INDRA.
 
 add
 
-    export INDONESIAN_TAGGER_PATH=/home/david/tools/indonesian-postagger
+    export INDONESIAN_TAGGER_PATH=PATH_TO_INDONESIAN_POS_TAGGER/tools/indonesian-postagger
 
 6\. Edit NER.pl in \~/tools/indonesian-postagger
 
