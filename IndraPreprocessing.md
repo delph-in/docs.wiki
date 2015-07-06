@@ -12,6 +12,25 @@ Indonesian POS Tagger is based on the [Indonesian Morphological Analyzer
 2011), a tool which handles both morphological analysis and
 lemmatization for a given surface word form.
 
+## Specifications
+
+0\. Unix Operating System
+
+1\. Install Perl
+
+2\. If your machine does not have java, install java.
+
+    $ sudo apt-get install default-jre
+
+3\. Download foma: <https://code.google.com/p/foma/>
+
+Please make sure foma was registered in your PATH environment variable.
+
+4\. Download [MorphInd](/MorphInd):
+<http://septinalarasati.com/work/morphind/>
+
+Please make sure to put it in morphind folder.
+
 ## java
 
 The version of java and javac have to be the same in order to run the
