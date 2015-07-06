@@ -14,7 +14,8 @@ lemmatization for a given surface word form.
 
 ## java
 
-The version of java and javac have to be the same.
+The version of java and javac have to be the same in order to run the
+Indonesian POS Tagger.
 
     $ java -version
     java version "1.7.0_80"
