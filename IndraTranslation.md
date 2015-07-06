@@ -90,3 +90,5 @@ grammar inen.
     $ echo "anjing menggonggong" | ace -g YOUR_INDRA_DIRECTORY/ind.dat -Tf -vv | less
 
     $ echo "anjing menggonggong" | ace -g YOUR_INDRA_DIRECTORY/ind.dat | ace -g YOUR_INEN_DIRECTORY/inen.dat -Tf -vv | less
+
+3\. Edit the grammar(s) or transfer rules
