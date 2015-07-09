@@ -124,7 +124,8 @@ in Singapore:
 
 -   [GlennSlayden](GlennSlayden) (Aug. 1 - Aug. 5)
 
--   [SanghounSong](SanghounSong) (Aug. 3 - Aug. 7)
+-   [SanghounSong](SanghounSong) (Aug. 3 - Aug. 7, sticking around for
+    HPSG)
 
 -   [LilingTan](LilingTan)
 
