@@ -55,12 +55,12 @@ Here are some example inputs attempting to pinpoint specific phenomena
 within the ERG:
 
 -   [Passive
-    clause](http://hum.csse.unimelb.edu.au/grammalytics/typediff/#count=10&treebank=redwoods1212&labels=short&tagger=ace&mode=difference&supers=false&fragments=true&Agrammar=erg&A=The%20dog%20was%20bitten%20by%20the%20catfish.&Bgrammar=erg&B=The%20catfish%20bit%20the%20dog.)
+    clause](http://hum.csse.unimelb.edu.au/typediff/#count=10&treebank=redwoods1212&labels=short&tagger=ace&mode=difference&supers=false&fragments=true&Agrammar=erg&A=The%20dog%20was%20bitten%20by%20the%20catfish.&Bgrammar=erg&B=The%20catfish%20bit%20the%20dog.)
 
--   [It-clefting](http://hum.csse.unimelb.edu.au/grammalytics/typediff/#count=10&treebank=redwoods1212&labels=short&tagger=ace&mode=difference&supers=false&fragments=false&Agrammar=erg&A=It%20was%20with%20considerable%20misgivings%20that%20they%20accepted%20the%20position.&Bgrammar=erg&B=They%20accepted%20the%20position%20with%20considerable%20misgivings.)
+-   [It-clefting](http://hum.csse.unimelb.edu.au/typediff/#count=10&treebank=redwoods1212&labels=short&tagger=ace&mode=difference&supers=false&fragments=false&Agrammar=erg&A=It%20was%20with%20considerable%20misgivings%20that%20they%20accepted%20the%20position.&Bgrammar=erg&B=They%20accepted%20the%20position%20with%20considerable%20misgivings.)
 
 -   [wh-infinitival relative
-    clause](http://hum.csse.unimelb.edu.au/grammalytics/typediff/#count=10&treebank=redwoods1212&labels=short&tagger=ace&mode=difference&supers=false&fragments=true&Agrammar=erg&A=Kim%20is%20the%20ideal%20person%20in%20whom%20to%20confide.&Bgrammar=erg&B=Kim%20is%20the%20ideal%20person.%7C%7C%7CTo%20confide%20in%20Kim.)
+    clause](http://hum.csse.unimelb.edu.au/typediff/#count=10&treebank=redwoods1212&labels=short&tagger=ace&mode=difference&supers=false&fragments=true&Agrammar=erg&A=Kim%20is%20the%20ideal%20person%20in%20whom%20to%20confide.&Bgrammar=erg&B=Kim%20is%20the%20ideal%20person.%7C%7C%7CTo%20confide%20in%20Kim.)
     (Note that you have to select the tree for the A item that
     corresponds to the relative clause )
 
