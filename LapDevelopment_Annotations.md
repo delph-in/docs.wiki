@@ -238,24 +238,23 @@ the head token. This latter attribute is a convenience attribute used
 internally by the application to simplify conversion to CoNLL-like
 formats.
 
-## The \`token-link\` and \`morphology-link\` classes
+## The \`linkage\` class
 
 Nodes in the token class are linked by edges to nodes in the sentence
 class, and nodes in the morphology class are linked to nodes in the
 token class. However, some tools produce both tokens and morphology at
 once, which will result in two sets of edges being stored in the same
 collection. To easily let us extract, for example, the edges linking the
-morphology nodes to token nodes, these edges are annotated with the
-morphology-link class and similarly for the token-link, on edges linking
-tokens to sentences.
+morphology nodes to token nodes, edges are annotated with the linkage
+class. Annotations in this class have the attributes domain and range,
+specifying what kind of node the edge is going from and what it's going
+to, respectively.
 
 For example, the edge linking the first token of our example text to the
 first sentence is annotated with:
 
     {
-            "class" : "token-link"
+            "class" : "linkage",
+            "domain" : "token",
+            "range" : "sentence"
     }
-
-We also hypothesize an edge class dependency-link on edges linking
-tokens and dependency arc information, but this is not currently
-implemented.
