@@ -127,13 +127,6 @@ graph element has an attribute annotations containing the feature
 structure with the annotation actually produced by the tool (for
 example, the PoS tag output by a tagger).
 
-Note that the index and rank attributes are currently under
-construction, and the exact details may change in the near future. In
-particular, these may move to a separate annotation in the lap
-namespace, which is likely to precipitate a change in the layout of the
-annotations attribute, which is currently not easily amenable to
-indexing by the database.
-
 Nodes may additionally have a list of links, each link being a list of
 ids of region objects relevant to the node (such as the region
 corresponding to a token output by a tokenizer), and edges have the
@@ -218,10 +211,6 @@ pos field is not required in order to allow for dedicated lemmatizers
 that only produce lemmata). The annotations may furthermore contain the
 fields features, tool and language specific morphological features, and
 derivation, containing information on derivational morphology.
-
-Note that this is currently hypothetical; currently, taggers and
-morphological analyzers only produce a field label whose structure is
-tool-specific.
 
 For example, the PoS annotation created by [HunPos](/HunPos) on the
 first token of our example is:
