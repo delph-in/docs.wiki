@@ -27,7 +27,8 @@ in Singapore:
 -   [AnnCopestake](AnnCopestake) Unfortunately can't be there, but hope
     to Skype in.
 
--   [JoshuaCrowgey](JoshuaCrowgey)
+-   [JoshuaCrowgey](JoshuaCrowgey) (not attending this year, with
+    regrets)
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
