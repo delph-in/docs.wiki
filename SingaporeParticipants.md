@@ -61,7 +61,8 @@ in Singapore:
 
 -   [DavidInman](/DavidInman) Aug 3-7, sticking around for HPSG
 
--   [AngelinaIvanova](AngelinaIvanova)
+-   [AngelinaIvanova](AngelinaIvanova) (I feel sad about not attending
+    the summit this year)
 
 -   [MartinKay](/MartinKay)
 
