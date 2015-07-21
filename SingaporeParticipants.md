@@ -146,7 +146,7 @@ in Singapore:
 
 -   [JimWhite](JimWhite)
 
--   [FeiyuXu](FeiyuXu)
+-   [FeiyuXu](FeiyuXu) (Aug 3-7) + HPSG
 
 -   [JustinChunleiYang](JustinChunleiYang) (I can't make it this year
     :confused:
