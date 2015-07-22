@@ -24,7 +24,7 @@ currently supports the following grammars:
 -   [NorSource](NorsourceTop).
 
 The source for Typediff is available on
-[GitHub](http://github.com/ned2/grammalytics).
+[GitHub](http://github.com/ned2/typediff).
 
 Typediff uses ACE for parsing, and should be compatible with any
 DELPH-IN grammar that has been configured to work with ACE. Many thanks
