@@ -39,6 +39,6 @@ The schedule is available at [SingaporeSchedule](SingaporeSchedule).
 
 ## Climate
 
-[3 day forecast for
-Singapore](http://app2.nea.gov.sg/weather-climate/forecasts/3-day-outlook)
+[4 day forecast for
+Singapore](http://www.nea.gov.sg/weather-climate/forecasts/4-day-outlook)
 It is pretty much always hot and sticky.
