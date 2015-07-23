@@ -16,7 +16,8 @@ grammar using the following command.
 ## Specifications
 
 -   Processing: [IndraAce](IndraAce),
-    [IndraPreprocessing](IndraPreprocessing), IndraYYMode
+    [IndraPreprocessing](IndraPreprocessing),
+    [IndraYYMode](http://moin.delph-in.net/IndraYYMode)
 
 -   Machine Translation: [IndraTranslation](IndraTranslation)
 
