@@ -154,6 +154,10 @@ functionality, there is an emerging layer of ‘glue’ code, dubbed the
 functionality to communicate with LAP Store, the default copy of the LAP
 Library is checked out from SVN into /projects/lap/library/trunk/.
 
+The Python code is documented using docstrings, formatted along the
+lines suggested at
+<http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html>.
+
 ## Galaxy Instance
 
 The LAP heart, in a sense, is an instance of the [Galaxy
