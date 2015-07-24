@@ -6,8 +6,8 @@ the primary grammar development environment, but the grammar processing
 can be efficiently done with PET.
 
 There is an **[Online
-Demo](http://uakari.ling.washington.edu:8103/logon)** hosted at the
-University of Washington (which is currently down).
+Demo](http://compling.hss.ntu.edu.sg/demophin/jacy/)** hosted at NTU (it
+assumes that the input is tokenized).
 
 The first application of the Japanese HPSG was the Verbmobil system, a
 spoken language machine translation project, where the Japanese HPSG was
@@ -64,12 +64,11 @@ EUC-JP byte offsets to Unicode character counts.
 
 # Download and Licensing
 
-The grammar sources are available at
-[jacy.opendfki.de](http://jacy.opendfki.de).
+The grammar sources are available at <https://github.com/delph-in/jacy>.
 
 Use
 
-    svn checkout https://jacy.opendfki.de/repos/trunk jacy
+    git clone https://github.com/delph-in/jacy.git
 
 This checks out the current stable version (trunk) to the local
 directory jacy.
