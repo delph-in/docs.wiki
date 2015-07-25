@@ -13,6 +13,10 @@ If you intend to come, please register at
 
 The schedule is available at [SingaporeSchedule](SingaporeSchedule).
 
+The venue is the [HSS Conference
+Room](http://maps.ntu.edu.sg/maps#q:HSS%20conference%20room) on level 5
+of the HSS building (HSS-05-57).
+
 ## Local Information
 
 ### Hotels
