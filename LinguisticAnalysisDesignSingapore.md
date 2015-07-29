@@ -1,8 +1,8 @@
 # Schedule
 
 This is the schedule for the Linguistic Analysis Design event to be held
-in connection with HPSG 2015 and
-\[\[[SingaporeTop](SingaporeTop)\|DELPH-IN 2015\] in Singapore.
+in connection with HPSG 2015 and [DELPH-IN 2015](SingaporeTop) in
+Singapore.
 
 The day will consist of a set of three sessions devoted to collaborative
 design of linguistic analyses that are theoretically grounded,
@@ -35,7 +35,7 @@ classifier may convey either universal quantifier meaning or
 distributive meaning. This is semantically similar to every in English
 (e.g. every student / every two days), but the reduplication of
 classifiers in Chinese has more to do with other grammatical structures.
-Similar issues arise with Indonesian.
+Similar issues arise with Indonesian.\|\|
 
 |             |       |
 |-------------|-------|
@@ -56,18 +56,18 @@ one for each of the notional conjuncts in the gapping construction. The
 developers of the DELPH-IN grammars for English and Spanish have
 implemented one analysis of gapping, but at least for English, this
 analysis has fallen short both in coverage and in efficiency. Hence a
-better analysis is desired.
+better analysis is desired.\|\|
 
 |             |              |
 |-------------|--------------|
 | 14:30-15:00 | Coffee break |
 
-\|\|15:00-16:30 \|\|Session 3: A-not\_A construction in Chinese
-\|\|\|\|The Chinese languages, including Mandarin and Cantonese, employ
-two syntactic operations of yes-no questions. One uses the sentence
-final particle, such as吗ma in Mandarin (MA questions), and the other
-uses a sequential form of A-not-A (A-not-A questions), in which 不 bu
-"not"and 没 mei "not" are used as the negative operator in Mandarin. For
+\|\|15:00-16:30 \|\|Session 3: A-not\_A construction in Chinese The
+Chinese languages, including Mandarin and Cantonese, employ two
+syntactic operations of yes-no questions. One uses the sentence final
+particle, such as吗ma in Mandarin (MA questions), and the other uses a
+sequential form of A-not-A (A-not-A questions), in which 不 bu "not"and
+没 mei "not" are used as the negative operator in Mandarin. For
 instance, “张三 高 不 高 ?” conveys a meaning like “Is Zhangsan tall or
 not tall?” A-not-A questions in Chinese functions similarly to tag
 questions in other languages, but syntactically, semantically, and
@@ -76,7 +76,7 @@ languages as well as MA questions in Chinese. There are several
 variations in the forms of A-not-A, and the implementation of the forms
 is apt to produce spurious overgeneration in terms of grammar
 engineering. In addition, it is possible to also repeat the object,
-A-O-not-A-O which very much complicates matters.
+A-O-not-A-O which very much complicates matters.\|\|
 
 |             |                       |
 |-------------|-----------------------|
