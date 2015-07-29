@@ -10,12 +10,12 @@ adequate implementable analysis for that grammar, and invite
 participants, both theoreticians and grammar engineers, to work together
 on the design of candidate analyses.
 
-|                      |                                     |
-|:--------------------:|:-----------------------------------:|
-| **Sunday, 9 August** |                                     |
-|     10:00-11:30      | Session 1: Reduplication in Chinese |
+|                                                                  |                                     |
+|:----------------------------------------------------------------:|:-----------------------------------:|
+|                       **Sunday, 9 August**                       |                                     |
+|                           10:00-11:30                            | Session 1: Reduplication in Chinese |
+| In the Chinese languages, the reduplicated forms are often used. |                                     |
 
-\|\|\|\|In the Chinese languages, the reduplicated forms are often used.
 The lexical types that can be reduplicated in the languages (e.g.
 Mandarin, Cantonese, etc.) include adjectives, verbs, and classifiers,
 and the reduplicated forms differ from each other syntactically and
