@@ -18,7 +18,7 @@ Room](http://maps.ntu.edu.sg/maps#q:HSS%20conference%20room) on level 5
 of the HSS building (HSS-05-57).
 
 Following the Summit, a one-day
-\[\[[LinguisticAnalysisDesignSingapore](LinguisticAnalysisDesignSingapore)\|Linguistic
+\[\[<http://moin.delph-in.net/LinguisticAnalysisDesignSingapore%7CLinguistic>
 Analysis Design (LAD)\] event will be held at NTU on Sunday, 9 August,
 jointly organized for DELPH-IN and HPSG attendees.
 
