@@ -1,41 +1,40 @@
 # Schedule
 
-This is the schedule for the Linguistic Analysis Design event to be held
-in connection with HPSG 2015 and [DELPH-IN 2015](SingaporeTop) in
-Singapore.
+The Linguistic Analysis Design event, to be held in connection with HPSG
+2015 and [DELPH-IN 2015](SingaporeTop) in Singapore, will consist of a
+set of three sessions devoted to collaborative design of linguistic
+analyses that are theoretically grounded, empirically justified, and
+amenable to implementation. In each of the sessions, a grammar developer
+will present a challenging linguistic phenomenon as yet lacking an
+adequate implementable analysis for that grammar, and invite
+participants, both theoreticians and grammar engineers, to work together
+on the design of candidate analyses.
 
-The day will consist of a set of three sessions devoted to collaborative
-design of linguistic analyses that are theoretically grounded,
-empirically justified, and amenable to implementation. In each of the
-sessions, a grammar developer will present a challenging linguistic
-phenomenon as yet lacking an adequate implementable analysis for that
-grammar, and invite participants, both theoreticians and grammar
-engineers, to work together on the design of candidate analyses.
+|                      |                                     |
+|:--------------------:|:-----------------------------------:|
+| **Sunday, 9 August** |                                     |
+|     10:00-11:30      | Session 1: Reduplication in Chinese |
 
-|                      |     |
-|:--------------------:|:---:|
-| **Sunday, 9 August** |     |
-
-\|\|10:00-11:30 \|\|Session 1: Reduplication in Chinese In the Chinese
-languages, the reduplicated forms are often used. The lexical types that
-can be reduplicated in the languages (e.g. Mandarin, Cantonese, etc.)
-include adjectives, verbs, and classifiers, and the reduplicated forms
-differ from each other syntactically and semantically. The reduplication
-of adjectives is an emphasis construction. For example, 干干净净
-ganganjingjing ‘clean:AABB’ share almost the same interpretation as 很
-干净 hen ganjing ‘very clean’ with an intensifier. If the adjective
-consists of two characters, there are four forms of reduplications, viz.
-AABB, ABAB, ABB, AAB. The reduplication of verbs involves a specific
-aspect: namely, tentative. Note that not all verbs can be necessarily
-reduplicated. This implies that the reduplication forms of verbs in
-Chinese needs to be treated like irregular inflectional forms in other
-languages. Classifiers can be reduplicated, and the reduplication
-imposes a semantic constraint on the head nouns. NPs with a reduplicated
-classifier may convey either universal quantifier meaning or
-distributive meaning. This is semantically similar to every in English
-(e.g. every student / every two days), but the reduplication of
-classifiers in Chinese has more to do with other grammatical structures.
-Similar issues arise with Indonesian.\|\|
+\|\|\|\|In the Chinese languages, the reduplicated forms are often used.
+The lexical types that can be reduplicated in the languages (e.g.
+Mandarin, Cantonese, etc.) include adjectives, verbs, and classifiers,
+and the reduplicated forms differ from each other syntactically and
+semantically. The reduplication of adjectives is an emphasis
+construction. For example, 干干净净 ganganjingjing ‘clean:AABB’ share
+almost the same interpretation as 很 干净 hen ganjing ‘very clean’ with
+an intensifier. If the adjective consists of two characters, there are
+four forms of reduplications, viz. AABB, ABAB, ABB, AAB. The
+reduplication of verbs involves a specific aspect: namely, tentative.
+Note that not all verbs can be necessarily reduplicated. This implies
+that the reduplication forms of verbs in Chinese needs to be treated
+like irregular inflectional forms in other languages. Classifiers can be
+reduplicated, and the reduplication imposes a semantic constraint on the
+head nouns. NPs with a reduplicated classifier may convey either
+universal quantifier meaning or distributive meaning. This is
+semantically similar to every in English (e.g. every student / every two
+days), but the reduplication of classifiers in Chinese has more to do
+with other grammatical structures. Similar issues arise with
+Indonesian.\|\|
 
 |             |       |
 |-------------|-------|
