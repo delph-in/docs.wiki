@@ -108,7 +108,7 @@ in Singapore:
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (Aug. 2-8)
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
