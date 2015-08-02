@@ -1,7 +1,8 @@
 # Schedule
 
 This is the schedule for the Eleventh DELPH-IN Summit,
-[Singapore](SingaporeTop).
+[Singapore](SingaporeTop), meeting at Nanyang Technological University,
+in the Humanities and Social Sciences (HSS) building.
 
 |                                                         |                                                                       |
 |:-------------------------------------------------------:|:---------------------------------------------------------------------:|
