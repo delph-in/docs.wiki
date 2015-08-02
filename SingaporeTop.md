@@ -69,25 +69,25 @@ NTU](http://www.hss.ntu.edu.sg/ContactUs/Pages/Home.aspx)**
 -   **By
     [train](http://www.changiairport.com/en/transport/public-transport.html/#train)
     and bus**: After your arrival in Changi Airport, please follow the
-    signs in the airport building to the MRT station. In Changi Station,
-    it will be convenient if you buy an [EZ-Link
+    signs in the airport building to the MRT station. In Changi MRT
+    Station, it will be convenient if you buy an [EZ-Link
     card](http://home.ezlink.com.sg/) to travel around Singapore by
     trains and buses. It takes around 1 hour 20 minutes from the station
     at Changi Airport to the NTU's closest station, Pioneer Station. Get
     off at Pioneer Station, then go to Exit B. Outside you will find a
     bus stop. Take a bus number 179 and get off at a bus stop outside
     Innovation Centre in NTU. It takes around 20 minutes from Pioneer
-    Station's bus stop to Innovation Centre bus stop in NTU.
-
-From Innovation Centre bus stop, please follow this
-[route](http://maps.ntu.edu.sg/maps#q:from%201.34232908118%2C103.683973929%20to%20HSS%20conference%20room)
-to the HSS Conference Room (HSS-05-57). Basically, if you see a building
-called ["The Hive"](https://twitter.com/NTUsg/status/625506725848707074)
-and a Chinese style building ["Chinese Heritage
-Centre"](http://chc.ntu.edu.sg/Pages/Home.aspx), the HSS building is
-located in between. After you find the HSS building, please go inside,
-take an elevator to 5th floor, turn right and go to the Conference Room
-(HSS-05-57).
+    Station's bus stop to Innovation Centre bus stop in NTU. From
+    Innovation Centre bus stop, please follow this
+    [route](http://maps.ntu.edu.sg/maps#q:from%201.34232908118%2C103.683973929%20to%20HSS%20conference%20room)
+    to the HSS Conference Room (HSS-05-57). Basically, if you see a
+    building called ["The
+    Hive"](https://twitter.com/NTUsg/status/625506725848707074) and a
+    Chinese style building ["Chinese Heritage
+    Centre"](http://chc.ntu.edu.sg/Pages/Home.aspx), the HSS building is
+    located in between. After you find the HSS building, please go
+    inside, take an elevator to 5th floor, turn right and go to the
+    Conference Room (HSS-05-57).
 
 Please check [gothere.sg](http://gothere.sg/maps) and
 [streetdirectory.com](http://www.streetdirectory.com/) for travelling
