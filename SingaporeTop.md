@@ -89,6 +89,11 @@ NTU](http://www.hss.ntu.edu.sg/ContactUs/Pages/Home.aspx)**
     inside, take an elevator to 5th floor, turn right and go to the
     Conference Room (HSS-05-57).
 
+-   NTU has various [shuttle
+    buses](http://www.ntu.edu.sg/has/Transportation/Pages/GettingAroundNTU.aspx)
+    for travelling inside the campus and to Pioneer and Jurong Point.
+    The closest bus stop to HSS is the innovation center.
+
 Please check [gothere.sg](http://gothere.sg/maps) and
 [streetdirectory.com](http://www.streetdirectory.com/) for travelling
 around Singapore.
