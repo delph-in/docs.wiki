@@ -2,7 +2,8 @@
 
 This is the schedule for the Eleventh DELPH-IN Summit,
 [Singapore](SingaporeTop), meeting at Nanyang Technological University,
-in the Humanities and Social Sciences (HSS) building.
+in the Humanities and Social Sciences (HSS) building, in the [HSS
+Conference Room](http://maps.ntu.edu.sg/maps#q:HSS%20conference%20room).
 
 |                                                         |                                                                       |
 |:-------------------------------------------------------:|:---------------------------------------------------------------------:|
