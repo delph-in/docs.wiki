@@ -44,3 +44,12 @@ grammar using the following command.
 -   [DanFlickinger](DanFlickinger)
 
 -   [MichaelGoodman](MichaelGoodman)
+
+## References
+
+Moeljadi, David, Francis Bond, and Sanghoun Song (2015) [Building an
+HPSG-based Indonesian Resource Grammar
+(INDRA)](http://aclweb.org/anthology/W/W15/W15-3302.pdf). In Proceedings
+of the Grammar Engineering Across Frameworks (GEAF) Workshop, 53rd
+Annual Meeting of the ACL and 7th IJCNLP, pages 9–16, Beijing, China,
+July 26-31, 2015.
