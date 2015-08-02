@@ -11,7 +11,7 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 |                       9:30-10:30                       |                   Site updates (5-10 minutes each)                    |
 |                                                        |                        Cambridge (Guy Emerson)                        |
 |                                                        |                     U. Washington (Emily Bender)                      |
-|                                                        |                   VUA (Anske Fokkens, proxy Emily)                    |
+|                                                        |                   VUA (Antske Fokkens, proxy Emily)                   |
 |                                                        |                       Bergen (Petter Haugereid)                       |
 |                                                        |                          NTU (Francis Bond)                           |
 |                                                        |                       Stanford (Dan Flickinger)                       |
