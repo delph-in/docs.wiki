@@ -345,6 +345,7 @@ generating metadata.
 | contact                     | <D001@ntu.edu.sg>                                                                                                                                          |
 | documentation               | <http://moin.delph-in.net/IndraTop>                                                                                                                        |
 | latest release              | 2015-05-17                                                                                                                                                 |
+| canonical citation          | [Moeljadi, Bond, and Song 2015](http://aclweb.org/anthology/W/W15/W15-3302.pdf)                                                                            |
 | license                     | MIT                                                                                                                                                        |
 | grammar type                | [Experimental grammar](/GrammarCatalogue#GrammarTypes)                                                                                                     |
 | required external resources | [Indonesian POS Tagger](http://bahasa.cs.ui.ac.id/postag/tagger) (for unknown word handling)                                                               |
