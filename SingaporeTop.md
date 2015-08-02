@@ -13,6 +13,9 @@ If you intend to come, please register at
 
 The schedule is available at [SingaporeSchedule](SingaporeSchedule).
 
+**News**: On Monday morning, Dan will act as guide those of you staying
+at NEC. Please meet in the lobby at 8:30am!
+
 The venue is the [HSS Conference
 Room](http://maps.ntu.edu.sg/maps#q:HSS%20conference%20room) on level 5
 of the HSS building (HSS-05-57).
