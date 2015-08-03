@@ -73,7 +73,7 @@ code, where available, but not limited to work that has been published.
     Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
     \[<http://regdili.hf.ntnu.no:8081/studentAce/parse>\]\].
 
-## Mulitilingual Valency Dictionary
+## Multilingual Valency Dictionary
 
 -   Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M.
     Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
