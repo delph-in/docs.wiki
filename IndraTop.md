@@ -15,6 +15,9 @@ grammar using the following command.
 
 ## Specifications
 
+-   [Grammar
+    Catalogue](http://moin.delph-in.net/GrammarCatalogue/#Indonesian_Resource_Grammar_.28INDRA.29)
+
 -   Processing: [IndraAce](IndraAce),
     [IndraPreprocessing](IndraPreprocessing),
     [IndraYYMode](http://moin.delph-in.net/IndraYYMode)
