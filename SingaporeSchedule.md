@@ -29,7 +29,7 @@ in the Humanities and Social Sciences (HSS) building.
 |                                                                                                                  |        Pronouns (Francis Bond, David Moeljadi, and Luis Costa)        |
 |                                                                                                                  |    DELPH-IN applications in Second Language Learning (Luis Costa)     |
 |                                                                                                                  |    Demophin: python + javascript based web demo (Michael Goodman)     |
-|                                                                                                                  |          Comparative Computational Semantics (Emily Bender)           |
+|                                                                                                                  |  [Comparative Computational Semantics](WeSearch_Ccs) (Emily Bender)   |
 |                                                   12:00-13:00                                                    |     Discussion: DELPH-IN promotion & dissemination (Emily Bender)     |
 |                                               13:00-14:00 *Lunch*                                                |                                                                       |
 |                              14:00-15:30 *Plenary Session 3: Presentations (20+10)*                              |                                                                       |
