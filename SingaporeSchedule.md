@@ -21,11 +21,11 @@ in the Humanities and Social Sciences (HSS) building.
 |                                            10:30-11:00 *Coffee Break*                                            |                                                                       |
 |                                         11:00-13:00 *Plenary Session 2*                                          |                                                                       |
 |                                                   11:00-12:00                                                    |                   Blitz presentations (5 min each)                    |
-|                                                                                                                  |         Descriptive/Computational methodology (Francis Bond)          |
 |                                                                                                                  |                 Zhong Chinese Grammar (Fan Zhenzhen)                  |
 |                                                                                                                  |               Indra Indonesian Grammar (David Moeljadi)               |
 |                                                                                                                  |          IWCS paper: Semantic representation (Emily Bender)           |
 |                                                                                                                  |                           ISF (Tuan Anh Le)                           |
+|                                                                                                                  |         Descriptive/Computational methodology (Francis Bond)          |
 |                                                                                                                  |        Pronouns (Francis Bond, David Moeljadi, and Luis Costa)        |
 |                                                                                                                  |    DELPH-IN applications in Second Language Learning (Luis Costa)     |
 |                                                                                                                  |    Demophin: python + javascript based web demo (Michael Goodman)     |
