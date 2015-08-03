@@ -65,23 +65,22 @@ in the Humanities and Social Sciences (HSS) building.
 | 16:00-18:00 *Plenary Session 8* |                                                                        |
 |           16:00-16:30           |                 Demo/Tutorial: Typediff (Ned Letcher)                  |
 |           16:30-18:00           | Discussion: Machine translation & SMT model building (Michael Goodman) |
-|        20:00- *Banquet*         |                                                                        |
 |                                 |                                                                        |
 
-|                                  |                                                                       |
-|:--------------------------------:|:---------------------------------------------------------------------:|
-|     **Wednesday, 5 August**      |                                                                       |
-|  9:00-10:30 *Plenary Session 9*  |                                                                       |
-|            9:00-9:30             |                           Business meeting                            |
-|            9:30-10:30            |             Discussion: Representing MWEs (Francis Bond)              |
-|    10:30-11:00 *Coffee Break*    |                                                                       |
-| 11:00-13:00 *Plenary Session 10* |                                                                       |
-|           11:00-12:00            | Discussion: Representation of pragmatics for DELPH-IN (Sanghoun Song) |
-|           12:00-12:30            |           Demo/Tutorial: Linguistic Type DB (Francis Bond)            |
-|           12:30-13:00            |           Planning Special Interest Groups (Dan Flickinger)           |
-|       13:00-14:00 *Lunch*        |                                                                       |
-|     14:00-18:00 *Excursion*      |                                                                       |
-|                                  |                                                                       |
+|                                                                                |                                                                       |
+|:------------------------------------------------------------------------------:|:---------------------------------------------------------------------:|
+|                            **Wednesday, 5 August**                             |                                                                       |
+|                         9:00-10:30 *Plenary Session 9*                         |                                                                       |
+|                                   9:00-9:30                                    |                           Business meeting                            |
+|                                   9:30-10:30                                   |             Discussion: Representing MWEs (Francis Bond)              |
+|                           10:30-11:00 *Coffee Break*                           |                                                                       |
+|                        11:00-13:00 *Plenary Session 10*                        |                                                                       |
+|                                  11:00-12:00                                   | Discussion: Representation of pragmatics for DELPH-IN (Sanghoun Song) |
+|                                  12:00-12:30                                   |           Demo/Tutorial: Linguistic Type DB (Francis Bond)            |
+|                                  12:30-13:00                                   |           Planning Special Interest Groups (Dan Flickinger)           |
+| 13:00-14:00 *Lunch Banquet* ([Bollywood Vegies](http://bollywoodveggies.com/)) |                                                                       |
+|    14:00-18:00 *Excursion* ([Sungei Buloh](https://www.nparks.gov.sg/sbwr))    |                                                                       |
+|                                                                                |                                                                       |
 
 |                                                                                        |     |     |     |
 |:--------------------------------------------------------------------------------------:|:---:|-----|-----|
