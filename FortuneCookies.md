@@ -110,3 +110,6 @@
 -   "TDL is not Tokyo DisneyLand -\_-\|\|\|" --- LL to wife
 
 -   There's a whole hive of bes in the ERG --- EMB
+
+-   "Science needs time to think. Science needs time to read, and time
+    to fail." --- slow-science.org
