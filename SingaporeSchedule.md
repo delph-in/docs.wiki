@@ -119,3 +119,4 @@ in the Humanities and Social Sciences (HSS) building.
 |     | Chinese languages (Guy Emerson)                                                |
 |     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)  |
 |     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)  |
+|     | Simplified and (near-) tree DMRS representations (Mike Goodman)                |
