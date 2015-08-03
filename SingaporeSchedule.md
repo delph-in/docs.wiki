@@ -50,13 +50,12 @@ in the Humanities and Social Sciences (HSS) building.
 |      **Tuesday, 4 August**      |                                                                        |
 | 9:00-10:30 *Plenary Session 5*  |                                                                        |
 |           9:00-10:00            |           Discussion: Grammar documentation (Melanie Siegel)           |
-|           10:00-10:30           |   Demo/Tutorial: agree grammar development platform (Glenn Slayden)    |
+|           10:00-10:30           |            Follow-up discussion from Monday's presentations            |
 |   10:30-11:00 *Coffee Break*    |                                                                        |
 | 11:00-13:00 *Plenary Session 6* |                                                                        |
 |           11:00-11:30           |                Semantic functions (Guy Emerson: 20+10)                 |
-|           11:30-11:50           |            Thai grammar development (Glenn Slayden: 10+10)             |
-|           11:50-12:10           |           MOM morphological analyzer (Olga Zamaraeva: 10+10)           |
-|           12:10-13:00           |           Discussion: MRS Matrix test suites (Sanghoun Song)           |
+|           11:30-12:00           |           MOM morphological analyzer (Olga Zamaraeva: 20+10)           |
+|           12:00-13:00           |           Discussion: MRS Matrix test suites (Sanghoun Song)           |
 |       13:00-14:00 *Lunch*       |                                                                        |
 | 14:00-15:30 *Plenary Session 7* |                                                                        |
 |           14:00-15:00           |   Discussion: Phenomena challenging syntax assumptions (David Inman)   |
