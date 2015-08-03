@@ -26,8 +26,8 @@ in the Humanities and Social Sciences (HSS) building.
 |                                                                                                                  |          IWCS paper: Semantic representation (Emily Bender)           |
 |                                                                                                                  |                           ISF (Tuan Anh Le)                           |
 |                                                                                                                  |         Descriptive/Computational methodology (Francis Bond)          |
-|                                                                                                                  |        Pronouns (Francis Bond, David Moeljadi, and Luis Costa)        |
-|                                                                                                                  |    DELPH-IN applications in Second Language Learning (Luis Costa)     |
+|                                                                                                                  |       Pronouns (Francis Bond, David Moeljadi, and Luis Morgado)       |
+|                                                                                                                  |   DELPH-IN applications in Second Language Learning (Luis Morgado)    |
 |                                                                                                                  |    Demophin: python + javascript based web demo (Michael Goodman)     |
 |                                                                                                                  |  [Comparative Computational Semantics](WeSearch_Ccs) (Emily Bender)   |
 |                                                   12:00-13:00                                                    |     Discussion: DELPH-IN promotion & dissemination (Emily Bender)     |
