@@ -84,7 +84,7 @@
 -   Seriously, if you get less than 60% doing the obvious stuff, try
     something radically different, as obvious won't do it. --- Kaleissin
 
--   "In general, I have nothing against rule based systems." -- Emily
+-   "In general, I have nothing against rule-based systems." -- EMB
 
 -   "As long as the constraints you give me are correct, I won't ask
     that they be complete." --- Woodley
