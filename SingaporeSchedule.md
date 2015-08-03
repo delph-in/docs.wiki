@@ -4,46 +4,46 @@ This is the schedule for the Eleventh DELPH-IN Summit,
 [Singapore](SingaporeTop), meeting at Nanyang Technological University,
 in the Humanities and Social Sciences (HSS) building.
 
-|                                                                                                                  |                                                                       |
-|:----------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------:|
-|                                               **Monday, 3 August**                                               |                                                                       |
-| 9:00-10:30 *Plenary Session 1* in [HSS-05-57](http://maps.ntu.edu.sg/maps#q:HSS%20conference%20room) (5th floor) |                                                                       |
-|                                                    9:00-9:30                                                     |           Opening remarks (Dan Flickinger, Hans Uszkoreit)            |
-|                                                    9:30-10:30                                                    |                   Site updates (5-10 minutes each)                    |
-|                                                                                                                  |                        Cambridge (Guy Emerson)                        |
-|                                                                                                                  |                     U. Washington (Emily Bender)                      |
-|                                                                                                                  |                   VUA (Antske Fokkens, proxy Emily)                   |
-|                                                                                                                  |                       Bergen (Petter Haugereid)                       |
-|                                                                                                                  |                          NTU (Francis Bond)                           |
-|                                                                                                                  |                       Stanford (Dan Flickinger)                       |
-|                                                                                                                  |                  Trondheim (Lars Hellan, proxy Dan)                   |
-|                                                                                                                  |                   Sofia (Petya Osenova, proxy Dan)                    |
-|                                            10:30-11:00 *Coffee Break*                                            |                                                                       |
-|                                         11:00-13:00 *Plenary Session 2*                                          |                                                                       |
-|                                                   11:00-12:00                                                    |                   Blitz presentations (5 min each)                    |
-|                                                                                                                  |                 Zhong Chinese Grammar (Fan Zhenzhen)                  |
-|                                                                                                                  |               Indra Indonesian Grammar (David Moeljadi)               |
-|                                                                                                                  |          IWCS paper: Semantic representation (Emily Bender)           |
-|                                                                                                                  |                           ISF (Tuan Anh Le)                           |
-|                                                                                                                  |         Descriptive/Computational methodology (Francis Bond)          |
-|                                                                                                                  |       Pronouns (Francis Bond, David Moeljadi, and Luis Morgado)       |
-|                                                                                                                  |   DELPH-IN applications in Second Language Learning (Luis Morgado)    |
-|                                                                                                                  |    Demophin: python + javascript based web demo (Michael Goodman)     |
-|                                                                                                                  |  [Comparative Computational Semantics](WeSearch_Ccs) (Emily Bender)   |
-|                                                   12:00-13:00                                                    |     Discussion: DELPH-IN promotion & dissemination (Emily Bender)     |
-|                                               13:00-14:00 *Lunch*                                                |                                                                       |
-|                              14:00-15:30 *Plenary Session 3: Presentations (20+10)*                              |                                                                       |
-|                                                   14:00-14:30                                                    |         Jacy grammar documentation: The book (Melanie Siegel)         |
-|                                                   14:30-15:00                                                    |             Development of Hebrew grammar (Nurit Melnik)              |
-|                                                   15:00-15:30                                                    |     Matsigenka pronoun incorporation and resumption (David Inman)     |
-|                                            15:30-16:00 *Coffee Break*                                            |                                                                       |
-|                                         16:00-18:00 *Plenary Session 4*                                          |                                                                       |
-|                                                   16:00-17:00                                                    | Discussion: MRS representation issues (Michael Goodman, Emily Bender) |
-|                                                                                                                  |                          MRS well-formedness                          |
-|                                                                                                                  |                      Semantic algebra compliance                      |
-|                                                                                                                  |                (Un-)orthodoxy in use of HOOK features                 |
-|                                                   17:00-18:00                                                    |   Discussion: Simplified (D)MRS: Methods and tools (Ann Copestake)    |
-|                                                                                                                  |                                                                       |
+|                                                                                                                  |                                                                                                 |
+|:----------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------:|
+|                                               **Monday, 3 August**                                               |                                                                                                 |
+| 9:00-10:30 *Plenary Session 1* in [HSS-05-57](http://maps.ntu.edu.sg/maps#q:HSS%20conference%20room) (5th floor) |                                                                                                 |
+|                                                    9:00-9:30                                                     |                        Opening remarks (Dan Flickinger, Hans Uszkoreit)                         |
+|                                                    9:30-10:30                                                    |                                Site updates (5-10 minutes each)                                 |
+|                                                                                                                  |                                     Cambridge (Guy Emerson)                                     |
+|                                                                                                                  |                                  U. Washington (Emily Bender)                                   |
+|                                                                                                                  |                                VUA (Antske Fokkens, proxy Emily)                                |
+|                                                                                                                  |                                    Bergen (Petter Haugereid)                                    |
+|                                                                                                                  |                                       NTU (Francis Bond)                                        |
+|                                                                                                                  |                                    Stanford (Dan Flickinger)                                    |
+|                                                                                                                  |                               Trondheim (Lars Hellan, proxy Dan)                                |
+|                                                                                                                  |                                Sofia (Petya Osenova, proxy Dan)                                 |
+|                                            10:30-11:00 *Coffee Break*                                            |                                                                                                 |
+|                                         11:00-13:00 *Plenary Session 2*                                          |                                                                                                 |
+|                                                   11:00-12:00                                                    |                                Blitz presentations (5 min each)                                 |
+|                                                                                                                  |                              Zhong Chinese Grammar (Fan Zhenzhen)                               |
+|                                                                                                                  |                            Indra Indonesian Grammar (David Moeljadi)                            |
+|                                                                                                                  |                       IWCS paper: Semantic representation (Emily Bender)                        |
+|                                                                                                                  |                                        ISF (Tuan Anh Le)                                        |
+|                                                                                                                  |                      Descriptive/Computational methodology (Francis Bond)                       |
+|                                                                                                                  |                    Pronouns (Francis Bond, David Moeljadi, and Luis Morgado)                    |
+|                                                                                                                  |                DELPH-IN applications in Second Language Learning (Luis Morgado)                 |
+|                                                                                                                  |                 Demophin: python + javascript based web demo (Michael Goodman)                  |
+|                                                                                                                  |               [Comparative Computational Semantics](WeSearch_Ccs) (Emily Bender)                |
+|                                                   12:00-13:00                                                    |   [Discussion: DELPH-IN promotion & dissemination](/SingaporeDelphinPromotion) (Emily Bender)   |
+|                                               13:00-14:00 *Lunch*                                                |                                                                                                 |
+|                              14:00-15:30 *Plenary Session 3: Presentations (20+10)*                              |                                                                                                 |
+|                                                   14:00-14:30                                                    |                      Jacy grammar documentation: The book (Melanie Siegel)                      |
+|                                                   14:30-15:00                                                    |                          Development of Hebrew grammar (Nurit Melnik)                           |
+|                                                   15:00-15:30                                                    |                  Matsigenka pronoun incorporation and resumption (David Inman)                  |
+|                                            15:30-16:00 *Coffee Break*                                            |                                                                                                 |
+|                                         16:00-18:00 *Plenary Session 4*                                          |                                                                                                 |
+|                                                   16:00-17:00                                                    |              Discussion: MRS representation issues (Michael Goodman, Emily Bender)              |
+|                                                                                                                  |                        [MRS well-formedness](SingaporeMrsWellformedness)                        |
+|                                                                                                                  |                                   Semantic algebra compliance                                   |
+|                                                                                                                  |                [(Un-)orthodoxy in use of HOOK features](SingaporeHookOrthodoxy)                 |
+|                                                   17:00-18:00                                                    | [Discussion: Simplified (D)MRS: Methods and tools](SingaporeDmrsSimplification) (Ann Copestake) |
+|                                                                                                                  |                                                                                                 |
 
 |                                 |                                                                        |
 |:-------------------------------:|:----------------------------------------------------------------------:|
