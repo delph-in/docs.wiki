@@ -122,7 +122,7 @@ in the Humanities and Social Sciences (HSS) building.
 |     | Enhancing grammar engineering workflow (Le Tuan Anh, Woodley Packard)                                                |
 |     | Abui morphology with MOM (Emily Bender)                                                                              |
 |     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender, Woodley Packard)               |
-|     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily)                                                           |
+|     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily, Kuribayashi)                                              |
 |     | ERG and non-native English learning (Melanie Siegel)                                                                 |
 |     | Online demonstration of the grammars (Melanie Siegel                                                                 |
 |     | Comparing MRSes from different sentences; pending sufficient interest (Woodley Packard)                              |
