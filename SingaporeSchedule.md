@@ -17,7 +17,7 @@ in the Humanities and Social Sciences (HSS) building.
 |                                                                                                                  |                                       NTU (Francis Bond)                                        |
 |                                                                                                                  |                                    Stanford (Dan Flickinger)                                    |
 |                                                                                                                  |                               Trondheim (Lars Hellan, proxy Dan)                                |
-|                                                                                                                  |                                Sofia (Petya Osenova, proxy Dan)                                 |
+|                                                                                                                  |   [Sofia](http://lingo.stanford.edu/delphin2015/Sofia-update.pdf) (Petya Osenova, proxy Dan)    |
 |                                            10:30-11:00 *Coffee Break*                                            |                                                                                                 |
 |                                         11:00-13:00 *Plenary Session 2*                                          |                                                                                                 |
 |                                                   11:00-12:00                                                    |                                Blitz presentations (5 min each)                                 |
