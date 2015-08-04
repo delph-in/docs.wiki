@@ -53,16 +53,16 @@ in the Humanities and Social Sciences (HSS) building.
 |           10:00-10:30           |                                                              Follow-up discussion from Monday's presentations                                                               |
 |   10:30-11:00 *Coffee Break*    |                                                                                                                                                                             |
 | 11:00-13:00 *Plenary Session 6* |                                                                                                                                                                             |
-|           11:00-11:30           |                                                                   Semantic functions (Guy Emerson: 20+10)                                                                   |
+|           11:00-11:30           |                                    [Semantic functions](http://lingo.stanford.edu/delphin2015/sem_fns_handout.pdf) (Guy Emerson: 20+10)                                     |
 |           11:30-12:00           |                              [MOM morphological analyzer](http://lingo.stanford.edu/delphin2015/DELPHIN-2015-olga.pdf) (Olga Zamaraeva: 20+10)                              |
 |           12:00-13:00           |            [Discussion: MRS Matrix test suites](MRSMatrixTestsuites) [Slides](http://lingo.stanford.edu/delphin2015/matrixmrstestsuites.pdf) (Sanghoun Song \]\]            |
 |       13:00-14:00 *Lunch*       |                                                                                                                                                                             |
 | 14:00-15:30 *Plenary Session 7* |                                                                                                                                                                             |
 |           14:00-15:00           |                                             [Discussion: Phenomena challenging syntax assumptions](TemporalPros) (David Inman)                                              |
-|           15:00-15:30           |                                                             Demo/Tutorial: pyDelphin + gTest (Michael Goodman)                                                              |
+|           15:00-15:30           |                             [Demo/Tutorial: pyDelphin + gTest](http://lingo.stanford.edu/delphin2015/pyDelphin-and-gTest.pdf) (Michael Goodman)                             |
 |   15:30-16:00 *Coffee Break*    |                                                                                                                                                                             |
 | 16:00-18:00 *Plenary Session 8* |                                                                                                                                                                             |
-|           16:00-16:30           |                                                                    Demo/Tutorial: Typediff (Ned Letcher)                                                                    |
+|           16:00-16:30           |                                         [Demo/Tutorial: Typediff](http://lingo.stanford.edu/delphin2015/typediff.pdf) (Ned Letcher)                                         |
 |           16:30-18:00           | [Discussion: Machine translation & SMT model building](http://lingo.stanford.edu/delphin2015/Discussion-Statistical-Machine-Translation-and-DELPH-IN.pdf) (Michael Goodman) |
 |                                 |                                                                                                                                                                             |
 
