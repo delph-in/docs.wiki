@@ -13,7 +13,7 @@ A live installation of Typediff can be found
 [here](http://hum.csse.unimelb.edu.au/grammalytics/typediff), which
 currently supports the following grammars:
 
--   [The ERG](http://www.delph-in.net/erg/)
+-   [ERG](http://www.delph-in.net/erg/)
 
 -   [Jacy](JacyTop)
 
@@ -21,7 +21,9 @@ currently supports the following grammars:
 
 -   HaG
 
--   [NorSource](NorsourceTop).
+-   [NorSource](NorsourceTop)
+
+-   [INDRA](IndraTop)
 
 The source for Typediff is available on
 [GitHub](http://github.com/ned2/typediff).
