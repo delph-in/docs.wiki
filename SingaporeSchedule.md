@@ -120,7 +120,7 @@ in the Humanities and Social Sciences (HSS) building.
 |     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)                                        |
 |     | Simplified and (near-) tree DMRS representations (Mike Goodman)                                                      |
 |     | Enhancing grammar engineering workflow (Le Tuan Anh, Woodley Packard)                                                |
-|     | Abui morphology with MOM (Emily Bender, Sanghoun Song)                                                               |
+|     | Abui morphology with MOM (Emily Bender, František Kratochvíl, Sanghoun Song)                                         |
 |     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender, Woodley Packard)               |
 |     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily, Kuribayashi)                                              |
 |     | ERG and non-native English learning (Melanie Siegel, Sanghoun Song)                                                  |
