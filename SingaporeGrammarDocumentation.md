@@ -93,7 +93,9 @@ web, preserving provenance.
 
 francis: for english??
 
-emily: well, no. only interesting languages.
+emily: well, no.
+
+dan: only interesting languages.
 
 hans: stefan müller would be interested in this linking stuff.
 
