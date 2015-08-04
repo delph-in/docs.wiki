@@ -122,3 +122,5 @@ in the Humanities and Social Sciences (HSS) building.
 |     | Enhancing grammar engineering workflow (Le Tuan Anh)                                  |
 |     | Abui morphology with MOM (Emily Bender)                                               |
 |     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender) |
+|     | Finish the Jacy book (Melanie Siegel)                                                 |
+|     | ERG and non-native English learning (Melanie Siegel)                                  |
