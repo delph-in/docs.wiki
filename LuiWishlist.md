@@ -3,8 +3,9 @@ This is the page to add wishlist items for the Lui interface
 
 ## Open
 
+-   show the provenance of feature values in an AVM (FCB)
 -   Add a latex output to the indexed-mrs (something like this output
-    (mrs::output-mrs1 mrs 'mrs::latex stream)) (FB)
+    (mrs::output-mrs1 mrs 'mrs::latex stream)) (FCB)
 -   2005-08-20 make the ordering of features in the avm display
     configurable (WP).
     -   I am not sure this needs to be configurable. I would rather have
