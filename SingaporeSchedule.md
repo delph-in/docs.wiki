@@ -114,17 +114,18 @@ in the Humanities and Social Sciences (HSS) building.
 |     |                                                                                                                      |
 |-----|----------------------------------------------------------------------------------------------------------------------|
 |     | Linking LKB to external resources (Nurit Melnik)                                                                     |
-|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva)                                       |
+|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva, Sanghoun Song)                        |
 |     | Chinese languages (Guy Emerson)                                                                                      |
 |     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)                                        |
 |     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)                                        |
 |     | Simplified and (near-) tree DMRS representations (Mike Goodman)                                                      |
 |     | Enhancing grammar engineering workflow (Le Tuan Anh, Woodley Packard)                                                |
-|     | Abui morphology with MOM (Emily Bender)                                                                              |
+|     | Abui morphology with MOM (Emily Bender, Sanghoun Song)                                                               |
 |     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender, Woodley Packard)               |
 |     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily, Kuribayashi)                                              |
-|     | ERG and non-native English learning (Melanie Siegel)                                                                 |
-|     | Online demonstration of the grammars (Melanie Siegel                                                                 |
+|     | ERG and non-native English learning (Melanie Siegel, Sanghoun Song)                                                  |
+|     | Online demonstration of the grammars (Melanie Siegel, Sanghoun Song)                                                 |
 |     | Comparing MRSes from different sentences; pending sufficient interest (Woodley Packard)                              |
-|     | Robust parsing -- bridging and beyond (Woodley Packard)                                                              |
+|     | Robust parsing -- bridging and beyond (Woodley Packard, Sanghoun Song)                                               |
 |     | Designing a \*ACL tutorial (note: signing up for this one signals willingness to do some of the work) (Emily Bender) |
+|     | Handling NON-LOCAL across languages (Sanghoun Song, Zhenzhen Fan, David Moeljadi, Francis Bond)                      |
