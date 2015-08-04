@@ -367,7 +367,7 @@ generating metadata.
 | contributors                |                                                        |
 | contact                     | <tuananh.ke@gmail.com>                                 |
 | website                     | <https://github.com/letuananh/virgo>                   |
-| demo                        |                                                        |
+| demo                        | <http://compling.hss.ntu.edu.sg/demophin/virgo/>       |
 | documentation               | <https://github.com/letuananh/virgo>                   |
 | issue tracker               | <https://github.com/letuananh/virgo/issues>            |
 | version control             | <https://github.com/letuananh/virgo>                   |
