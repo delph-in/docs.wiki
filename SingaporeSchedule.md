@@ -55,7 +55,7 @@ in the Humanities and Social Sciences (HSS) building.
 | 11:00-13:00 *Plenary Session 6* |                                                                                     |
 |           11:00-11:30           |                       Semantic functions (Guy Emerson: 20+10)                       |
 |           11:30-12:00           |                 MOM morphological analyzer (Olga Zamaraeva: 20+10)                  |
-|           12:00-13:00           |                 Discussion: MRS Matrix test suites (Sanghoun Song)                  |
+|           12:00-13:00           |      [Discussion: MRS Matrix test suites (Sanghoun Song)](MRSMatrixTestsuites)      |
 |       13:00-14:00 *Lunch*       |                                                                                     |
 | 14:00-15:30 *Plenary Session 7* |                                                                                     |
 |           14:00-15:00           |         Discussion: Phenomena challenging syntax assumptions (David Inman)          |
