@@ -115,7 +115,8 @@ in the Humanities and Social Sciences (HSS) building.
 |-----|--------------------------------------------------------------------------------|
 |     | Linking LKB to external resources (Nurit Melnik)                               |
 |     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva) |
-|     | Chinese languages (Guy Emerson, Luís Morgado)                                  |
+|     | Chinese languages (Guy Emerson)                                                |
 |     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)  |
 |     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)  |
 |     | Simplified and (near-) tree DMRS representations (Mike Goodman)                |
+|     | Enhancing grammar engineering workflow (Le Tuan Anh)                           |
