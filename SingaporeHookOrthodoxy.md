@@ -113,3 +113,28 @@ incrementally (L-to-R) processing a language like English and making
 that compositional, it's like Wambaya. It may well be the case that the
 algebra needs to expanded to accommodate this, e.g. with notion of
 deferred application of a function.
+
+#### Addendum from Tuesday
+
+\[Not scribed real time\]
+
+Francis: What is this shared notion of compositionality that people
+except me see to have?
+
+Dan/Emily: Not so shared --- bring together four formal semanticists and
+you'll get four different definitions.
+
+Guy: If the definition of the functions are unconstrained, then the
+claim that language is compositional is not compositional.
+
+Nurit: Raises example of phrasal verbs: If you know the meaning of
+*look* and the meaning of *after*, you still don't know the meaning of
+*look after*.
+
+Guy: You could write a very specialized function that looks for exactly
+those two and replaces them with *look\_v\_after*.
+
+Emily: That raises a second constraint that the algebra codifies:
+compositionality. So even if we have to go down the slippery slope of
+allowing more things in HOOK, we still have the constraint of
+monotonicity.
