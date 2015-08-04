@@ -124,3 +124,4 @@ in the Humanities and Social Sciences (HSS) building.
 |     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender) |
 |     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily)                            |
 |     | ERG and non-native English learning (Melanie Siegel)                                  |
+|     | Online demonstration of the grammars (Melanie Siegel                                  |
