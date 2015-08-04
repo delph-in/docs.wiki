@@ -111,12 +111,14 @@ in the Humanities and Social Sciences (HSS) building.
 
 # Proposed SIG topics
 
-|     |                                                                                |
-|-----|--------------------------------------------------------------------------------|
-|     | Linking LKB to external resources (Nurit Melnik)                               |
-|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva) |
-|     | Chinese languages (Guy Emerson)                                                |
-|     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)  |
-|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)  |
-|     | Simplified and (near-) tree DMRS representations (Mike Goodman)                |
-|     | Enhancing grammar engineering workflow (Le Tuan Anh)                           |
+|     |                                                                                       |
+|-----|---------------------------------------------------------------------------------------|
+|     | Linking LKB to external resources (Nurit Melnik)                                      |
+|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva)        |
+|     | Chinese languages (Guy Emerson)                                                       |
+|     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)         |
+|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)         |
+|     | Simplified and (near-) tree DMRS representations (Mike Goodman)                       |
+|     | Enhancing grammar engineering workflow (Le Tuan Anh)                                  |
+|     | Abui morphology with MOM (Emily Bender)                                               |
+|     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender) |
