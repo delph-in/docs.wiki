@@ -31,8 +31,9 @@ dan: like this:
 
 type := parent1 & parent2 & "documentation" \[ constraints \].
 
-mike: '&' has to be before doc-string? woodley: has to be nothing but
-documentation on a line?
+mike: '&' has to be before doc-string?
+
+woodley: has to be nothing but documentation on a line?
 
 dan and francis: yes, yes.
 
