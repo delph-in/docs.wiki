@@ -28,3 +28,5 @@ parentheses).
     [MichaelGoodman](MichaelGoodman))
 
 -   Generate unknown names
+
+-   Support for TDL doc-strings
