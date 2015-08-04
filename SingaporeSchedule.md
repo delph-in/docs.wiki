@@ -45,26 +45,26 @@ in the Humanities and Social Sciences (HSS) building.
 |                                                   17:00-18:00                                                    | [Discussion: Simplified (D)MRS: Methods and tools](SingaporeDmrsSimplification) (Ann Copestake) |
 |                                                                                                                  |                                                                                                 |
 
-|                                 |                                                                                                                                       |
-|:-------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|
-|      **Tuesday, 4 August**      |                                                                                                                                       |
-| 9:00-10:30 *Plenary Session 5*  |                                                                                                                                       |
-|           9:00-10:00            |                          [Discussion: Grammar documentation](SingaporeGrammarDocumentation) (Melanie Siegel)                          |
-|           10:00-10:30           |                                           Follow-up discussion from Monday's presentations                                            |
-|   10:30-11:00 *Coffee Break*    |                                                                                                                                       |
-| 11:00-13:00 *Plenary Session 6* |                                                                                                                                       |
-|           11:00-11:30           |                                                Semantic functions (Guy Emerson: 20+10)                                                |
-|           11:30-12:00           |                                          MOM morphological analyzer (Olga Zamaraeva: 20+10)                                           |
-|           12:00-13:00           |                               [Discussion: MRS Matrix test suites (Sanghoun Song)](MRSMatrixTestsuites)                               |
-|       13:00-14:00 *Lunch*       |                                                                                                                                       |
-| 14:00-15:30 *Plenary Session 7* |                                                                                                                                       |
-|           14:00-15:00           | [Discussion: Phenomena challenging syntax assumptions](/Discussion%3A%20Phenomena%20challenging%20syntax%20assumptions) (David Inman) |
-|           15:00-15:30           |                                          Demo/Tutorial: pyDelphin + gTest (Michael Goodman)                                           |
-|   15:30-16:00 *Coffee Break*    |                                                                                                                                       |
-| 16:00-18:00 *Plenary Session 8* |                                                                                                                                       |
-|           16:00-16:30           |                                                 Demo/Tutorial: Typediff (Ned Letcher)                                                 |
-|           16:30-18:00           |                                Discussion: Machine translation & SMT model building (Michael Goodman)                                 |
-|                                 |                                                                                                                                       |
+|                                 |                                                                                     |
+|:-------------------------------:|:-----------------------------------------------------------------------------------:|
+|      **Tuesday, 4 August**      |                                                                                     |
+| 9:00-10:30 *Plenary Session 5*  |                                                                                     |
+|           9:00-10:00            | [Discussion: Grammar documentation](SingaporeGrammarDocumentation) (Melanie Siegel) |
+|           10:00-10:30           |                  Follow-up discussion from Monday's presentations                   |
+|   10:30-11:00 *Coffee Break*    |                                                                                     |
+| 11:00-13:00 *Plenary Session 6* |                                                                                     |
+|           11:00-11:30           |                       Semantic functions (Guy Emerson: 20+10)                       |
+|           11:30-12:00           |                 MOM morphological analyzer (Olga Zamaraeva: 20+10)                  |
+|           12:00-13:00           |      [Discussion: MRS Matrix test suites (Sanghoun Song)](MRSMatrixTestsuites)      |
+|       13:00-14:00 *Lunch*       |                                                                                     |
+| 14:00-15:30 *Plenary Session 7* |                                                                                     |
+|           14:00-15:00           | [Discussion: Phenomena challenging syntax assumptions](TemporalPros) (David Inman)  |
+|           15:00-15:30           |                 Demo/Tutorial: pyDelphin + gTest (Michael Goodman)                  |
+|   15:30-16:00 *Coffee Break*    |                                                                                     |
+| 16:00-18:00 *Plenary Session 8* |                                                                                     |
+|           16:00-16:30           |                        Demo/Tutorial: Typediff (Ned Letcher)                        |
+|           16:30-18:00           |       Discussion: Machine translation & SMT model building (Michael Goodman)        |
+|                                 |                                                                                     |
 
 |                                                                                |                                                                       |
 |:------------------------------------------------------------------------------:|:---------------------------------------------------------------------:|
