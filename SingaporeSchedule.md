@@ -111,19 +111,20 @@ in the Humanities and Social Sciences (HSS) building.
 
 # Proposed SIG topics
 
-|     |                                                                                                        |
-|-----|--------------------------------------------------------------------------------------------------------|
-|     | Linking LKB to external resources (Nurit Melnik)                                                       |
-|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva)                         |
-|     | Chinese languages (Guy Emerson)                                                                        |
-|     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)                          |
-|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)                          |
-|     | Simplified and (near-) tree DMRS representations (Mike Goodman)                                        |
-|     | Enhancing grammar engineering workflow (Le Tuan Anh, Woodley Packard)                                  |
-|     | Abui morphology with MOM (Emily Bender)                                                                |
-|     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender, Woodley Packard) |
-|     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily)                                             |
-|     | ERG and non-native English learning (Melanie Siegel)                                                   |
-|     | Online demonstration of the grammars (Melanie Siegel                                                   |
-|     | Comparing MRSes from different sentences; pending sufficient interest (Woodley Packard)                |
-|     | Robust parsing -- bridging and beyond (Woodley Packard)                                                |
+|     |                                                                                                                      |
+|-----|----------------------------------------------------------------------------------------------------------------------|
+|     | Linking LKB to external resources (Nurit Melnik)                                                                     |
+|     | Teaching undergraduate computational linguistics with the LKB (Olga Zamaraeva)                                       |
+|     | Chinese languages (Guy Emerson)                                                                                      |
+|     | ACE/LOGON transfer differences (Francis Bond, Sanghoun Song, Woodley Packard)                                        |
+|     | (Statistical) Machine Translation (Mike Goodman, Francis Bond, Ann Copestake)                                        |
+|     | Simplified and (near-) tree DMRS representations (Mike Goodman)                                                      |
+|     | Enhancing grammar engineering workflow (Le Tuan Anh, Woodley Packard)                                                |
+|     | Abui morphology with MOM (Emily Bender)                                                                              |
+|     | Automatic checking of algebra compliance (pending sufficient interest) (Emily Bender, Woodley Packard)               |
+|     | Finish the Jacy book (closed SIG: Melanie, Francis, Emily)                                                           |
+|     | ERG and non-native English learning (Melanie Siegel)                                                                 |
+|     | Online demonstration of the grammars (Melanie Siegel                                                                 |
+|     | Comparing MRSes from different sentences; pending sufficient interest (Woodley Packard)                              |
+|     | Robust parsing -- bridging and beyond (Woodley Packard)                                                              |
+|     | Designing a \*ACL tutorial (note: signing up for this one signals willingness to do some of the work) (Emily Bender) |
