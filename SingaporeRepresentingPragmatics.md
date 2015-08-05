@@ -27,7 +27,8 @@ Representation of DELPH-IN Pragmatics
     "ACTIVATED" feature? and the PRESUP feature?
 
 -   \* Emily: this is code untouched in a long time (maybe needs to be
-    revised?); it had a use at one point...
+    revised?); I'm pretty sure I just copied it over from the ERG in
+    2001 when creating the initial version of matrix.tdl.
 
 -   \* Dan: "It, I like" vs "I like it", might cause \[ ACTIVATED + \]
 
