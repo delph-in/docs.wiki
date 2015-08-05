@@ -135,12 +135,12 @@ not dictate anything.
 Hans: there are other things that are Cantonese specific, why not make a
 monotonic extension
 
-DavidM: In descriptive linguistics, we often don’t get one-to0kne match
-of sentences
+Franciszek: In descriptive linguistics, we often don’t get one-to0kne
+match of sentences
 
 Dan: it is good to have context
 
-DavidM: Second testate that compensates
+Franciszek: Second testate that compensates
 
 Francis: some issues simply arise from taking one thing and using it
 with something else, maybe we should use another name
@@ -166,8 +166,8 @@ need to clutter the test suite just move away from proper names
 
 Francis: what are the most stable words across languages?
 
-DavidM: if you replace proper nouns with common nouns, then what about
-definiteness indefiniteness
+Franciszek: if you replace proper nouns with common nouns, then what
+about definiteness indefiniteness
 
 Dan: you change one problem to another
 
