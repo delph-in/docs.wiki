@@ -80,20 +80,20 @@ in the Humanities and Social Sciences (HSS) building.
 |    14:00-18:00 *Excursion* ([Sungei Buloh](https://www.nparks.gov.sg/sbwr))    |                                                                                                                                                                         |
 |                                                                                |                                                                                                                                                                         |
 
-|                                                                                        |     |     |     |
-|:--------------------------------------------------------------------------------------:|:---:|-----|-----|
-|                                 **Thursday, 6 August**                                 |     |     |     |
-|                               *Special Interest Groups*                                |     |     |     |
-| Topics to be determined emerging from the plenary sessions (see proposed topics below) |     |     |     |
-|                               9:00-10:30 *SIG Session 1*                               |     |     |     |
-|                               10:30-11:00 *Coffee Break*                               |     |     |     |
-|                              11:00-12:30 *SIG Session 2*                               |     |     |     |
-|                                  12:30-14:00 *Lunch*                                   |     |     |     |
-|                              14:00-15:30 *SIG Session 3*                               |     |     |     |
-|                               15:30-16:00 *Coffee Break*                               |     |     |     |
-|                              16:00-17:30 *SIG Session 4*                               |     |     |     |
-|        18:00-.. [Let's go to the Night Safari night zoo, maybe?..](NightSafari)        |     |     |     |
-|                                                                                        |     |     |     |
+|                                                                          |     |                                            |     |
+|:------------------------------------------------------------------------:|:---:|--------------------------------------------|-----|
+|                          **Thursday, 6 August**                          |     |                                            |     |
+|                        *Special Interest Groups*                         |     |                                            |     |
+|                        9:00-10:30 *SIG Session 1*                        |     |                                            |     |
+|              SIG 1: Linking Resources (Nurit) in HSS-05-57               |     | SIG 10: Semantic algebra (Emily) in Room B |     |
+|                        10:30-11:00 *Coffee Break*                        |     |                                            |     |
+|                       11:00-12:30 *SIG Session 2*                        |     |                                            |     |
+|                           12:30-14:00 *Lunch*                            |     |                                            |     |
+|                       14:00-15:30 *SIG Session 3*                        |     |                                            |     |
+|                        15:30-16:00 *Coffee Break*                        |     |                                            |     |
+|                       16:00-17:30 *SIG Session 4*                        |     |                                            |     |
+| 18:00-.. [Let's go to the Night Safari night zoo, maybe?..](NightSafari) |     |                                            |     |
+|                                                                          |     |                                            |     |
 
 |                                                                                        |     |     |     |
 |:--------------------------------------------------------------------------------------:|:---:|-----|-----|
