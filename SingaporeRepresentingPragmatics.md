@@ -224,7 +224,9 @@ Representation of DELPH-IN Pragmatics
     grammars)
 
 -   EMB: I challenge you to do it without the HEARER-KEY and
-    SPEAKER-KEY. You'll have the relevant info in the ICONS
+    SPEAKER-KEY. You'll have the relevant info in the ICONS.
+
+-   SS: If I drop CTXT, I don't need HEARER-KEY and SPEAKER-KEY.
 
 -   EMB: there's also the question of 2nd person pronouns... 1st person
     is tied to the addressor, 2nd to the addressee... but we shouldn't
