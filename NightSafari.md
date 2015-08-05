@@ -10,3 +10,9 @@ first and then go. It is open till midnight.
 
 Ned: According to Mike, the early (7:30pm) tickets are booked out (also
 for Friday), which means the remaining tickets are for 9:30pm.
+
+Olga: Oh, that's great that Mike checked that! I would still go, even at
+9:30. It does take some time to get there, and dinner also takes time,
+so it even makes sense to do it at 9:30. Although -- I thought there
+where just walking paths there, not only tram tours? But I guess they
+might just restrict the number of tickets anyway.
