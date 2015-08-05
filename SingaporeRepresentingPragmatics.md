@@ -227,7 +227,12 @@ Representation of DELPH-IN Pragmatics
     SPEAKER-KEY. You'll have the relevant info in the ICONS
 
 -   EMB: there's also the question of 2nd person pronouns... 1st person
-    is tied to the addressor, 2nd to the addressee..
+    is tied to the addressor, 2nd to the addressee... but we shouldn't
+    be trying to do that in the syntax; the info you'd need would be
+    there with the variable properties on the pronoun's indices plus the
+    info about which clause they belong to to link them up to the right
+    addressor/addressee in post-processing. (NB: also not identity in
+    the case of pronouns.)
 
 -   Hans: it seems dangerous to include presupposition, because the
     outside world needs to learn how to deal with it. It seems like an
