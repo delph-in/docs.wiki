@@ -98,19 +98,22 @@ in the Humanities and Social Sciences (HSS) building.
 | 18:00-.. [Let's go to the Night Safari night zoo, maybe?..](NightSafari) |                                            |     |     |
 |                                                                          |                                            |     |     |
 
-|                                                                                        |     |     |     |
-|:--------------------------------------------------------------------------------------:|:---:|-----|-----|
-|                                  **Friday, 7 August**                                  |     |     |     |
-|                               *Special Interest Groups*                                |     |     |     |
-| Topics to be determined emerging from the plenary sessions (see proposed topics below) |     |     |     |
-|                               9:00-10:30 *SIG Session 5*                               |     |     |     |
-|                               10:30-11:00 *Coffee Break*                               |     |     |     |
-|                              11:00-12:30 *SIG Session 6*                               |     |     |     |
-|                                  12:30-14:00 *Lunch*                                   |     |     |     |
-|                              14:00-15:30 *SIG Session 7*                               |     |     |     |
-|                               15:30-16:00 *Coffee Break*                               |     |     |     |
-|                              16:00-17:30 *SIG Session 8*                               |     |     |     |
-|                                                                                        |     |     |     |
+|                                             |                                                |                             |     |
+|:-------------------------------------------:|:----------------------------------------------:|-----------------------------|-----|
+|            **Friday, 7 August**             |                                                |                             |     |
+|          *Special Interest Groups*          |                                                |                             |     |
+|         9:00-10:30 *SIG Session 5*          |                                                |                             |     |
+| SIG 17: Machine learning (Guy) in HSS-05-57 | SIG 16: NON-LOCAL feature (Sanghoun) in Room B |                             |     |
+|         10:30-11:00 *Coffee Break*          |                                                |                             |     |
+|         11:00-12:30 *SIG Session 6*         |                                                |                             |     |
+|  SIG 15: ACL tutorial (Emily) in HSS-05-57  |      SIG 12: CALL (Melanie/Dan) in Room B      |                             |     |
+|             12:30-14:00 *Lunch*             |                                                |                             |     |
+|         14:00-15:30 *SIG Session 7*         |                                                |                             |     |
+|  SIG 3: Chinese grammar (Guy) in HSS-05-57  |   SIG 4: ACE/LOGON diffs (Francis) in Room B   | SIG 5: SMT (Mike) in Room C |     |
+|         15:30-16:00 *Coffee Break*          |                                                |                             |     |
+|         16:00-17:30 *SIG Session 8*         |                                                |                             |     |
+| SIG 6: Simplified DMRS (Mike) in HSS-05-57  |   SIG 7: Robust parsing (Woodley) in Room B    |                             |     |
+|                                             |                                                |                             |     |
 
 # Proposed SIG topics
 
