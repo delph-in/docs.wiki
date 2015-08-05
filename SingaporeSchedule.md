@@ -84,7 +84,7 @@ in the Humanities and Social Sciences (HSS) building.
 |:------------------------------------------------------------------------:|:------------------------------------------:|-----|-----|
 |                          **Thursday, 6 August**                          |                                            |     |     |
 |                        *Special Interest Groups*                         |                                            |     |     |
-|                        9:00-10:30 *SIG Session 1*                        |                                            |     |     |
+| 9:00-10:30 *SIG Session 1* (Francis will say which is Room :sunglasses:  |                                            |     |     |
 |              SIG 1: Linking Resources (Nurit) in HSS-05-57               | SIG 10: Semantic algebra (Emily) in Room B |     |     |
 |                        10:30-11:00 *Coffee Break*                        |                                            |     |     |
 |                       11:00-12:30 *SIG Session 2*                        |                                            |     |     |
