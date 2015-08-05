@@ -92,6 +92,7 @@ in the Humanities and Social Sciences (HSS) building.
 |                              14:00-15:30 *SIG Session 3*                               |     |     |     |
 |                               15:30-16:00 *Coffee Break*                               |     |     |     |
 |                              16:00-17:30 *SIG Session 4*                               |     |     |     |
+|        18:00-.. [Let's go to the Night Safari night zoo, maybe?..](NightSafari)        |     |     |     |
 |                                                                                        |     |     |     |
 
 |                                                                                        |     |     |     |
