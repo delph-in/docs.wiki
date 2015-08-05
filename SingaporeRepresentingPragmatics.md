@@ -32,8 +32,9 @@ Representation of DELPH-IN Pragmatics
 
 -   \* Dan: "It, I like" vs "I like it", might cause \[ ACTIVATED + \]
 
--   \* Emily: The "ACTIVATED" name suggests it's pragmatics, but it's in
-    CTXT....
+-   \* Emily: The "ACTIVATED" name suggests it's to do with information
+    structure, but it's in CTXT which means the connection to the index
+    involved is lost.
 
 -   \* Dan: I think these were added by Malouf from Pollard & Sag 1994,
     but hasn't been touched since
