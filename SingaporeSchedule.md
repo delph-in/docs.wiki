@@ -94,7 +94,7 @@ in the Humanities and Social Sciences (HSS) building.
 |                SIG 13: Online demos (Mike?) in HSS-05-57                 |    SIG 11: Jacy book (closed) in Room B    |     |     |
 |                        15:30-16:00 *Coffee Break*                        |                                            |     |     |
 |                       16:00-17:30 *SIG Session 4*                        |                                            |     |     |
-|            SIG 8: Enhance GE workflow (Tuan Anh) in HSS-05-57            |   SIG 9: Abui grammar (Emily) in Room B    |     |     |
+|            SIG 8: Enhance GE workflow (Tuan Anh) in HSS-05-57            |  SIG 9: Abui morphology (Emily) in Room B  |     |     |
 | 18:00-.. [Let's go to the Night Safari night zoo, maybe?..](NightSafari) |                                            |     |     |
 |                                                                          |                                            |     |     |
 
