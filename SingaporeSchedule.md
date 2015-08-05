@@ -88,10 +88,13 @@ in the Humanities and Social Sciences (HSS) building.
 |              SIG 1: Linking Resources (Nurit) in HSS-05-57               | SIG 10: Semantic algebra (Emily) in Room B |     |     |
 |                        10:30-11:00 *Coffee Break*                        |                                            |     |     |
 |                       11:00-12:30 *SIG Session 2*                        |                                            |     |     |
+|               SIG 2: Teaching with LKB (Olga) in HSS-05-57               | SIG 14: MRS comparison (Woodley) in Room B |     |     |
 |                           12:30-14:00 *Lunch*                            |                                            |     |     |
 |                       14:00-15:30 *SIG Session 3*                        |                                            |     |     |
+|                SIG 13: Online demos (Mike?) in HSS-05-57                 |    SIG 11: Jacy book (closed) in Room B    |     |     |
 |                        15:30-16:00 *Coffee Break*                        |                                            |     |     |
 |                       16:00-17:30 *SIG Session 4*                        |                                            |     |     |
+|            SIG 8: Enhance GE workflow (Tuan Anh) in HSS-05-57            |   SIG 9: Abui grammar (Emily) in Room B    |     |     |
 | 18:00-.. [Let's go to the Night Safari night zoo, maybe?..](NightSafari) |                                            |     |     |
 |                                                                          |                                            |     |     |
 
