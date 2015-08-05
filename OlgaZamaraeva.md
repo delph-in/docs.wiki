@@ -1,7 +1,7 @@
 ## Olga Zamaraeva
 
-[Please see
-http://students.washington.edu/olzama/](http://students.washington.edu/olzama/)
+Please see [my homepage](http://students.washington.edu/olzama/) on the
+University of Washington website.
 
 ...
 
