@@ -16,6 +16,5 @@ Processing.
     appliance](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB)
     from UW.
 
--   The \[[GrammarEngineeringFaq](/GrammarEngineeringFaq)\|Grammar
-    Engineering FAQ\] for grammar engineering with LKB and the LinGO
-    Grammar Matrix
+-   The [Grammar Engineering FAQ](/GrammarEngineeringFaq) for grammar
+    engineering with LKB and the LinGO Grammar Matrix
