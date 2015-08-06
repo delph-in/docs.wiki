@@ -84,22 +84,6 @@ will not work.
     the output, possibly with a more specific type. Extra ICONS elements
     on the generator output do not cause the test to fail.
 
-## Debugging Features in LUI mode
-
-The LUI mode can be activated with the -l option, assuming yzlui exists
-on PATH (also see [AceFaq](AceFaq)). While in LUI mode, lots of
-additional debugging features are available as "colon" commands:
-
--   |                   |                                                                                                                                                                                                                                                       |
-    |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | :c                | get the parse chart of the last processed item                                                                                                                                                                                                        |
-    | :r rule           | display the AVM of a grammar rule (e.g. :r sb-hd\_mc\_c)                                                                                                                                                                                              |
-    | :t type           | display the AVM of a grammar type (e.g. :t synsem)                                                                                                                                                                                                    |
-    | :l lex-entry      | display the AVM of a lexical entry (e.g. :l sleep\_v1)                                                                                                                                                                                                |
-    | :g one two        | compute the GLB of types *one* and *two* (e.g. :g + -); results will be shown as text, not in a GUI                                                                                                                                                   |
-    | :h type           | show the local supertypes and subtypes of *type* (e.g. :h head); also shown as text                                                                                                                                                                   |
-    | :trigger \[rule\] | in generation mode, show which trigger rules fired and why; when *rule* is provided (e.g. :trigger does1\_pos\_rule3) , it will show more information about the particular rule (including why an unused rule didn't fire); results are shown as text |
-
 ## Disclaimer
 
 There may not be enough information on this page to successfully try out
