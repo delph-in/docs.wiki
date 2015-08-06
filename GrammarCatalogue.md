@@ -12,7 +12,7 @@ generating metadata.
 | [SRG](/GrammarCatalogue#SRG)                                             | Spanish                                                | [MontserratMarimon](/MontserratMarimon) |
 | [LXGram](/GrammarCatalogue#LXGram)                                       | Portuguese                                             | [AntonioBranco](AntonioBranco)          |
 | [KRG](/GrammarCatalogue#KRG)                                             | Korean                                                 | [JongBokKim](JongBokKim)                |
-| [MGRG](/GrammarCatalogue#MGRG)                                           | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
+| MGRG                                                                     | Modern Greek                                           | [ValiaKordoni](ValiaKordoni)            |
 | [NorSource](NorsourceTop)                                                | Norwegian                                              | [LarsHellan](/LarsHellan)               |
 | [G-CLIMB German](/GrammarCatalogue#GMC)                                  | German                                                 | [AntskeFokkens](AntskeFokkens)          |
 | *Treebank-trained grammars*                                              |                                                        |                                         |
