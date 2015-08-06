@@ -18,3 +18,6 @@ Processing.
 
 -   The [Grammar Engineering FAQ](/GrammarEngineeringFaq) for grammar
     engineering with LKB and the LinGO Grammar Matrix
+
+-   Brief notes from the [discussion on teaching undergraduate courses
+    using LKB](TeachingWithLKB)
