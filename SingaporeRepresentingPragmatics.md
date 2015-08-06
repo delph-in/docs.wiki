@@ -1,24 +1,22 @@
 Representation of DELPH-IN Pragmatics
 
 -   Discourse can improve language processing
-
--   \* info str, honorification, questions, rhetoric qs, anaphora
-    resolution, ...
+    -   info str, honorification, questions, rhetoric qs, anaphora
+        resolution, ...
 
 -   Presupposition
+    -   *Kim has two children that study linguistics* (Kim can
+        have &gt;2 children)
 
--   \* "Kim has two children that study linguistics" (Kim can have &gt;2
-    children)
-
--   \* "Kim has two chilren, who study linguistics" (Kim only has 2
-    children)
+    -   *Kim has two chilren, who study linguistics* (Kim only has 2
+        children)
 
 -   Assertion/Denial (e.g. Chinese ma-questions vs A-not-A); rhetorical
     questions are different
 
 -   Speaker/hearer and inner/outer frame (w.r.t. quotes and things)
 
--   see moin.delph-in.net/JacyPragmatics for implementations in Jacy
+-   see [JacyPragmatics](JacyPragmatics) for implementations in Jacy
 
 -   some unresolved issues that, if resolved, could aid in things like
     MT and IE
@@ -26,222 +24,227 @@ Representation of DELPH-IN Pragmatics
 -   two questions regarding implementation: what is the purpose of
     "ACTIVATED" feature? and the PRESUP feature?
 
--   \* Emily: this is code untouched in a long time (maybe needs to be
-    revised?); I'm pretty sure I just copied it over from the ERG in
-    2001 when creating the initial version of matrix.tdl.
+Emily: this is code untouched in a long time (maybe needs to be
+revised?); I'm pretty sure I just copied it over from the ERG in 2001
+when creating the initial version of matrix.tdl.
 
--   \* Dan: "It, I like" vs "I like it", might cause \[ ACTIVATED + \]
+Dan: Used ACTIVATED to block *It, I like*.
 
--   \* Emily: The "ACTIVATED" name suggests it's to do with information
-    structure, but it's in CTXT which means the connection to the index
-    involved is lost.
+Emily: The "ACTIVATED" name suggests it's to do with information
+structure, but it's in CTXT which means the connection to the index
+involved is lost.
 
--   \* Dan: I think these were added by Malouf from Pollard & Sag 1994,
-    but hasn't been touched since
+Dan: I think these were added by Malouf from Pollard & Sag 1994, but
+hasn't been touched since
 
--   \* Sanghoun: PRESUP is not used in any current grammars, right? (Dan
-    and Emily: true)
+Sanghoun: PRESUP is not used in any current grammars, right? (Dan and
+Emily: true) I added "SPEAKER" and "HEARER" keys in C-INDICES, and 3 new
+HOOK features (ICONS-KEY, SPEAKER-KEY, HEARER-KEY). (Sanghoun explains
+implementation of ICONS for showing "addressor" and "addressee" in
+quotes)
 
--   I added "SPEAKER" and "HEARER" keys in C-INDICES, and 3 new HOOK
-    features (ICONS-KEY, SPEAKER-KEY, HEARER-KEY)
+-   "'You have been cruelly used,' said Holmes."
 
--   (Sanghoun explains implementation of ICONS for showing "addressor"
-    and "addressee" in quotes)
-    -   \- "'You have been cruelly used,' said Holmes."
+Emily: This looks like progress, but maybe we should use the INDEX
+instead of the TOP handle?
 
--   Emily: This looks like progress, but maybe we should use the INDEX
-    instead of the TOP handle?
+Sanghoun: yes, that's one of the problems
 
--   \* Sanghoun: yes, that's one of the problems
+(SS gives example of Japanese honorifics "ojiisan ga oyasumi ni
+narimasu": this example yields 4 ICONS: addressor, addressee, higher x
+2)
 
--   (SS gives example of Japanese honorifics "ojiisan ga oyasumi ni
-    narimasu")
+Guy: asks for clarification about the honorification
 
--   \* this example yields 4 ICONS: addressor, addressee, higher x 2
+SS: there's 2 honorifications here, toward the old man (ojiisan, oyasumi
+ni naru) and toward the hearer (narimasu)
 
--   \* Guy asks for clarification about the honorification
+EMB: I'm not too worried about not have the speaker in the RELS, but
+rather the IARG2 pointing to the INDEX vs LTOP
 
--   \*\* SS: there's 2 honorifications here, toward the old man
-    (ojiisan, oyasumi ni naru) and toward the hearer (narimasu)
+Dan: \[defends the current state\]
 
--   \* EMB: I'm not too worried about not have the speaker in the RELS,
-    but rather the IARG2 pointing to the INDEX vs LTOP
+Dan: concerning MSG, we had trouble deciding how many to put in; I'm
+concerned ICONS may be on a similar path
 
--   \*\* Dan defends the current state
+EMB: there's a limit: one for utterance, and one for verbs that embed
+the utterance (direct quotation), there's a small number of verbs that
+have these constraints
 
--   \* Dan: concerning MSG, we had trouble deciding how many to put in;
-    I'm concerned ICONS may be on a similar path
+Dan: where do I find this list of verbs?
 
--   \*\* EMB: there's a limit: one for utterance, and one for verbs that
-    embed the utterance (direct quotation), there's a small number of
-    verbs that have these constraints
+EMB: This is in the syntax literature, I think, in discussions of root
+phenomena. Also could look in [FrameNet](/FrameNet) for a list of
+"saying" verbs?
 
--   \*\* Dan: where do I find this list of verbs?
+Dan is skeptical of an exhaustive list or reliable diagnostic to find
+such verbs, Emily thinks that such verbs that don't involve quotation
+marks are of a small number, Dan points out that no one uses punctuation
+consistently.
 
--   \*\* EMB: (scribe didn't catch the first thing...) look in
-    [FrameNet](/FrameNet) for a list of "saying" verbs?
+Emily: Still, there's a distinction between direct and indirect
+quotation.
 
--   \*\* Dan is skeptical of an exhaustive list or reliable diagnostic
-    to find such verbs, Emily thinks that such verbs that don't involve
-    quotation marks are of a small number
+Dan: is this a cross-linguistic claim?
 
--   \*\* Dan: is this a cross-linguistic claim? Emily: yes, I think this
-    is like negation in that all languages do it in some way
+Emily: yes, I think this is like negation in that all languages do it in
+some way
 
--   \*\* EMB: I don't think this is the slippery slope of MSGs
+EMB: I don't think this is the slippery slope of MSGs
 
--   \*\* Guy: Whats the slope? Dan: the constructs that yielded MSGs
-    would explode, so you'd have an MRS with many MSGs floating around,
-    and nobody liked them. Instead we have a SF (sentential force)
-    feature on events.
+Guy: Whats the slope?
 
--   Petter: in the Norwegian grammar we have \~114 of these verbs.
+Dan: the constructs that yielded MSGs would explode, so you'd have an
+MRS with many MSGs floating around, and nobody liked them. Instead we
+have a SF (sentential force) feature on events.
 
--   SS: for 2nd person pronouns (honorific vs non-), I use the "higher"
-    relation, where the HEARER is coindexed with the higher
+Petter: in the Norwegian grammar we have \~114 of these verbs.
 
--   \* Melanie: I object to the term "higher" because in, say, Japanese,
-    it's more about social distance than hierarchical relations; it's
-    more formal. E.g. with my students I'd use "-masu" form, even though
-    they are not higher.
+SS: for 2nd person pronouns (honorific vs non-), I use the "higher"
+relation, where the HEARER is coindexed with the higher
 
--   \* EMB: it's also stylistic, rather than just logical assignment of
-    social standing
+Melanie: I object to the term "higher" because in, say, Japanese, it's
+more about social distance than hierarchical relations; it's more
+formal. E.g. with my students I'd use "-masu" form, even though they are
+not higher.
 
--   Guy: can't we add a "higher-or-lower" as opposed to the "int"
-    (intimate), in order to get, say, the German "sie"? (SS: I'm doing
-    that for Korean currently)
+EMB: it's also stylistic, rather than hard constraint, logical
+assignment of social standing
 
--   SS: I wonder: - if the representation I've given is plausible for
-    MT? - if ACTIVATED and PRESUP are still necessary for our
-    grammars? - if (something... didn't catch) - how to represent
-    pragmatic information in grammars?
+Guy: can't we add a "higher-or-lower" as opposed to the "int"
+(intimate), in order to get, say, the German "sie"? (SS: I'm doing that
+for Korean currently)
 
--   EMB: I don't know, but I hope, we can represent things solely in the
-    MRS, but maybe we also need the syntax?
+SS: I wonder:
 
--   Dan: I don't think we do enough to contrast (1a) and (1b), the ERG
-    fails to do this. I want to represent the intersective semantics,
-    but also include new information (e.g. the presupposition).
+-   if the representation I've given is plausible for MT?
+-   if ACTIVATED and PRESUP are still necessary for our grammars?
+-   if (something... didn't catch)
+-   how to represent pragmatic information in grammars?
 
--   EMB: Can we keep a separate list for these?
+EMB: I don't know, but I hope, we can represent things solely in the
+MRS, but maybe we also need the syntax?
 
--   Dan: I'd rather not keep other stuff outside of the RELS list...
+Dan: I don't think we do enough to contrast (1a) and (1b), the ERG fails
+to do this. I want to represent the intersective semantics, but also
+include new information (e.g. the presupposition).
 
--   Woodley: Remember the example about camper vans? There was a
-    proposal about how to do this.
+EMB: Can we keep a separate list for these?
 
--   Dan: but it didn't involve presupposition.
+Dan: I'd rather not keep other stuff outside of the RELS list...
 
--   EMB: do you think having a separate diff-list is better than
-    stamping some EPs as "presupposed" rather than "asserted"? The
-    tricky thing is (something about) different kinds of presupposition.
-    How much inference do we need to do to get this info?
+Woodley: Remember the example about camper vans? There was a proposal
+about how to do this. (see: [AbbeyApposition](AbbeyApposition))
 
--   Dan: It's not that you can't say (1b) where Kim has more than 2
-    children...
+Dan: but it didn't involve presupposition.
 
--   Hans: if you want this for MT, don't you need to keep the
-    parallelism? \[ scribe couldn't follow \].. if one does something
-    here, you need to make sure it's useful for other things...
+EMB: do you think having a separate diff-list is better than stamping
+some EPs as "presupposed" rather than "asserted"? The tricky thing is
+(something about) different kinds of presupposition. How much inference
+do we need to do to get this info?
 
--   Dan: This might help for apposition, like "My brother, the doctor,
-    makes a lot of money". Right now we don't do this well; it hardly
-    scopes. If this works out, it makes a case the presupposition may
-    work for other langs.
+Dan: It's not that you can't say (1b) where Kim has more than 2
+children...
 
--   David Inman: Can't you have a RELS value "presuppose\_rel" with ARG1
-    and ARG2?
+Hans: if you want this for MT, don't you need to keep the parallelism?
+\[ scribe couldn't follow \].. if one does something here, you need to
+make sure it's useful for other things...
 
--   Dan: you may be misreading the presupposition as part of the syntax;
-    it's not a sign or anything like that; it's context.
+Dan: This might help for apposition, like "My brother, the doctor, makes
+a lot of money". Right now we don't do this well; it hardly scopes. If
+this works out, it makes a case the presupposition may work for other
+langs.
 
--   FCB: what is it we're presupposing? That Kim exists. We're asserting
-    she has 2 children, and that they study linguistics.
+David Inman: Can't you have a RELS value "presuppose\_rel" with ARG1 and
+ARG2?
 
--   Dan: if I say "My brother, the doctor, is rich" and you contend
-    "he's not a doctor", that's a strange thing to contend...
+Dan: you may be misreading the presupposition as part of the syntax;
+it's not a sign or anything like that; it's context.
 
--   EMB: I don't know if these are the most relevant example... maybe
-    "When did you stop smoking", if you never smoked, there's a presupp
-    failure.
+FCB: what is it we're presupposing? That Kim exists. We're asserting she
+has 2 children, and that they study linguistics.
 
--   MWG: how about "Kim's two children study linguistics"? (others: yes,
-    that'd be presupp)
+Dan: if I say "My brother, the doctor, is rich" and you contend "he's
+not a doctor", that's a strange thing to contend...
 
--   EMB: if I say "both of Kim's children..." and you say "no, Kim has 3
-    children", there's a presupp failure; the goal is to capture this
-    presupp. The goal is to calculate all of these presuppositions by
-    looking at the semantics.
+EMB: I don't know if these are the most relevant example... maybe "When
+did you stop smoking", if you never smoked, there's a presupp failure.
 
--   Guy: for relative clauses, could you have a diff in the restriction
-    of "two", change it's scoping. So "children who study linguistics"
-    is in the restriction of the "two" quantifier.
+MWG: how about "Kim's two children study linguistics"? (others: yes,
+that'd be presupp)
 
--   Dan: then you say it's like anaphora, as if you'd said it in two
-    different sentences
+EMB: if I say "both of Kim's children..." and you say "no, Kim has 3
+children", there's a presupp failure; the goal is to capture this
+presupp. The goal is to calculate all of these presuppositions by
+looking at the semantics.
 
--   Woodly: I think it could be in BODY instead of RSTR
+Guy: for relative clauses, could you have a diff in the restriction of
+"two", change it's scoping. So "children who study linguistics" is in
+the restriction of the "two" quantifier.
 
--   SS: (changing subject) what about different usage of questions?
-    Chinese -ma vs A-not-A, rhetorical..
+Dan: then you say it's like anaphora, as if you'd said it in two
+different sentences
 
--   EMB: this connects to conventional implicatures vs ... something..
+Woodley: I think it could be in BODY instead of RSTR
 
--   Dan: I'm pretty sure we don't want to include things in the
-    semantics.. e.g. if I say "it's cold in here" to mean "turn off the
-    A/C", that kind of implicature is not something we should directly
-    model.
+SS: (changing subject) what about different usage of questions? Chinese
+-ma vs A-not-A, rhetorical..
 
--   EMB directs back to -ma vs A-not-A
+EMB: this connects to conventional implicatures vs ... something..
 
--   Wenjie: it has to do with speaker's bias. if I ask "you like
-    dogs-ma", I assume you like dogs. With A-not-A, I don't have the
-    bias (simple asking).
+Dan: I'm pretty sure we don't want to include things in the semantics..
+e.g. if I say "it's cold in here" to mean "turn off the A/C", that kind
+of implicature is not something we should directly model.
 
--   Zhenzhen: it also has to do with the focus. If you say "xihuan bu
-    xihuan" you are focusing on the verbs... "do you LIKE dogs?", or if
-    you say "xihuan gou haishi xihuan mao", you're focusing on the
-    object of the liking.
+EMB directs back to -ma vs A-not-A
 
--   Dan: this is like tag questions, "you like dogs, don't you?". So if
-    I ask "you like dogs ma?" can you respond "As you know, I do"
-    (others: no)
+Wenjie: it has to do with speaker's bias. if I ask "you like dogs-ma", I
+assume you like dogs. With A-not-A, I don't have the bias (simple
+asking).
 
--   Zhenzhen: more like a tag question is -ba ("ni xihuan gou ba?")
+Zhenzhen: it also has to do with the focus. If you say "xihuan bu
+xihuan" you are focusing on the verbs... "do you LIKE dogs?", or if you
+say "xihuan gou haishi xihuan mao", you're focusing on the object of the
+liking.
 
--   EMB: I think the A-not-A is harder; I think the difference is a
-    change in the focus rather than a strong presupposition. So it's not
-    your problem. (SS: \*phew\*)
+Dan: this is like tag questions, "you like dogs, don't you?". So if I
+ask "you like dogs ma?" can you respond "As you know, I do" (others: no)
 
--   EMB: what about the no\_rel (in German no, in Japanese ne; (Dan: in
-    English, "you'll do that, no?"))? ...
+Zhenzhen: more like a tag question is -ba ("ni xihuan gou ba?")
 
--   Zhenzhen: (slide 7) I think similar info is represented in CONT and
-    in ICONS... is it necessary to be so redundant?
+EMB: I think the A-not-A is harder; I think the difference is a change
+in the focus rather than a strong presupposition. So it's not your
+problem. (SS: \*phew\*)
 
--   EMB: I don't think SPEAKER and HEARER is doing much.
+EMB: what about the ne\_rel (in German ne, in Japanese ne; (Dan: in
+English, "you'll do that, no?")? ... that was a message rel. What is it
+now?
 
--   SS: So I think to remove CTXT (Dan: just ignore it, like other
-    grammars)
+Dan: Just an ordinary EP.
 
--   EMB: I challenge you to do it without the HEARER-KEY and
-    SPEAKER-KEY. You'll have the relevant info in the ICONS.
+Zhenzhen: (slide 7) I think similar info is represented in CONT and in
+ICONS... is it necessary to be so redundant?
 
--   SS: If I drop CTXT, I don't need HEARER-KEY and SPEAKER-KEY.
+EMB: I don't think SPEAKER and HEARER is doing much.
 
--   EMB: there's also the question of 2nd person pronouns... 1st person
-    is tied to the addressor, 2nd to the addressee... but we shouldn't
-    be trying to do that in the syntax; the info you'd need would be
-    there with the variable properties on the pronoun's indices plus the
-    info about which clause they belong to to link them up to the right
-    addressor/addressee in post-processing. (NB: also not identity in
-    the case of pronouns.)
+SS: So I think to remove CTXT (Dan: just ignore it, like other grammars)
 
--   Hans: it seems dangerous to include presupposition, because the
-    outside world needs to learn how to deal with it. It seems like an
-    appeal to involve other people in coming up with a uniform solution,
-    rather than implementing your own solution that others have to deal
-    with.
+EMB: I challenge you to do it without the HEARER-KEY and SPEAKER-KEY.
+You'll have the relevant info in the ICONS.
+
+SS: If I drop CTXT, I don't need HEARER-KEY and SPEAKER-KEY.
+
+EMB: there's also the question of 2nd person pronouns... 1st person is
+tied to the addressor, 2nd to the addressee... but we shouldn't be
+trying to do that in the syntax; the info you'd need would be there with
+the variable properties on the pronoun's indices plus the info about
+which clause they belong to to link them up to the right
+addressor/addressee in post-processing. (NB: also not identity in the
+case of pronouns.)
+
+Hans: it seems dangerous to include presupposition, because the outside
+world needs to learn how to deal with it. It seems like an appeal to
+involve other people in coming up with a uniform solution, rather than
+implementing your own solution that others have to deal with.
 
 -   \*applause\*\*
