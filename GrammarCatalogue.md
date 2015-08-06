@@ -78,7 +78,7 @@ generating metadata.
 | website                        | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                               |
 | demo                           | <http://jacy.delph-in.net/>                                                                                                                           |
 | documentation                  | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                               |
-| version control                | svn co <https://jacy.opendfki.de/repos/trunk> jacy                                                                                                    |
+| version control                | git clone <https://github.com/delph-in/jacy.git>                                                                                                      |
 | latest revision (last changed) | 9348 (6997)                                                                                                                                           |
 | latest release                 | 4 September 2009                                                                                                                                      |
 | canonical citation             | Siegel and Bender 2002 ([.bib](http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt)) ([.pdf](http://www.dfki.de/~siegel/Siegel-Bender.pdf)) |
