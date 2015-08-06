@@ -62,13 +62,11 @@ release updates regularly.
 
 ## On other Linux distributions:
 
-Open
-[\[http://lingua.bash.info/trollet/](/%5Bhttp%3A//lingua.bash.info/trollet/)\]
-and get the latest version (normally in a file called
-trollet-NNN.tar.bz2, where NNN is the version number). You can unpack
-that file anywhere and you'll get a directory called trollet-NNN. Run
-the trollet file in that directory (e.g. type ./trollet from within the
-directory).
+Open <http://lingua.bash.info/trollet/> and get the latest version
+(normally in a file called trollet-NNN.tar.bz2, where NNN is the version
+number). You can unpack that file anywhere and you'll get a directory
+called trollet-NNN. Run the trollet file in that directory (e.g. type
+./trollet from within the directory).
 
 Most probably you will need to install the Perl modules Gtk2 and
 IPC::Run (available standardly in most newer Linux distributions). Ask
