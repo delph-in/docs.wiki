@@ -75,4 +75,5 @@ background publications, and links to electronic copies in most cases.
 There is a collection of [DELPH-IN mailings
 lists](http://lists.delph-in.net/) to which users can subscribe on-line
 and browse archives of previous postings through the [DELPH-IN mailing
-list](http://lists.delph-in.net/) manager.
+list](http://lists.delph-in.net/) manager. If you click on a list, there
+is a link to the archive near the top of the page.
