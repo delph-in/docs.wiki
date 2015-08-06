@@ -16,8 +16,8 @@ using the following command.
 # Demo
 
 You can try Zhong (for Simplified Mandarin Chinese) here:
-[zhs](http://compling.hss.ntu.edu.sg/demophin/cgi/zhs.cgi). You have to
-segment the sentences yourself.
+[zhs](http://compling.hss.ntu.edu.sg/demophin/zhs/). You have to segment
+the sentences yourself.
 
 # Specifications
 
