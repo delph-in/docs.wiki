@@ -5,6 +5,10 @@ within the framework of Head Driven Phrase Structure Grammar (HPSG)
 (Pollard and Sag, 1994) and Minimal Recursion Semantics (MRS) (Copestake
 et al., 2005).
 
+## Online Demo
+
+Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra).
+
 ## Repository
 
 You can download the current grammar from the
