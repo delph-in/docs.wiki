@@ -6,7 +6,7 @@
     University of Washington, nearly annually since 2004
 
 -   [Petter Haugereid's
-    course](http://www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html),
+    course](http://www.hf.ntnu.no/isk/petterha/www.hf.ntnu.no/hf/isk/Ansatte/petter.haugereid/grammar-course.html),
     NTNU and U. Saarlandes
 
 -   [Yi Zhang's course](http://www.coli.uni-saarland.de/~yzhang/ge/), U.
