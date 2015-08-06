@@ -24,3 +24,11 @@ hour and a half for the tram), and just do the walking trails. It seems
 like going there after 9 pm is still a good idea, as there may be fewer
 people. Looks like maybe Melanie and I are going today after dinner, so
 join us!
+
+Further (final?..) update from Olga:
+
+In the end, I think we're not going this time... I called them, and the
+person on the phone actually said she doesn't recommend that we come
+until the 10th, because it is going to be extremely crowded and the wait
+will be 2-3 hours (!). So... I think we should do something else
+tonight, like go to the city.
