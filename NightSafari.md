@@ -16,3 +16,11 @@ Olga: Oh, that's great that Mike checked that! I would still go, even at
 so it even makes sense to do it at 9:30. Although -- I thought there
 where just walking paths there, not only tram tours? But I guess they
 might just restrict the number of tickets anyway.
+
+Update from Olga: I suspect that the online tickets are for the show. I
+would OK with not watching the show or with not doing the tram ride, for
+that matter (people write in reviews they had to stand in line for an
+hour and a half for the tram), and just do the walking trails. It seems
+like going there after 9 pm is still a good idea, as there may be fewer
+people. Looks like maybe Melanie and I are going today after dinner, so
+join us!
