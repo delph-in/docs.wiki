@@ -4,9 +4,10 @@ Mike doing a demo of demophin.py
 
 -   Instructions on how to install.
 -   Discussion on assumptions regarding setup.
--   \* Eg ace version must match that the grammar was compiled with.
--   \* Improvements to demophin.py (and other tools that use ACE) is
-    passing on this kind of error message to the user for robustness.
+    -   Eg ace version must match that the grammar was compiled with.
+    -   Improvements to demophin.py (and other tools that use ACE) is
+        passing on this kind of error message to the user for
+        robustness.
 
 ## Discussion
 
