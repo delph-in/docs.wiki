@@ -15,6 +15,9 @@ following pages:
 
 -   [AceOptions](AceOptions) details the command-line option syntax.
 
+-   [AceLui](AceLui) shows how to run ACE with LUI for interactive
+    grammar debugging.
+
 -   [AceWishlist](AceWishlist) hosts a brainstorm list of features or
     bugfixes that someone wants ACE to incorporate.
 
