@@ -91,7 +91,7 @@ in the Humanities and Social Sciences (HSS) building.
 |                           SIG 1: Linking Resources (Nurit) in HSS-05-57                           | SIG 10: [Semantic algebra](SingaporeSemanticAlgebraCompliance) (Emily) in Room B |     |     |
 |                                    10:30-11:00 *Coffee Break*                                     |                                                                                  |     |     |
 |                                    11:00-12:30 *SIG Session 2*                                    |                                                                                  |     |     |
-|              SIG 2: \[\[\|TeachingWithLKB\|Teaching with LKB (Olga)\]\] in HSS-05-57              |                    SIG 14: MRS comparison (Woodley) in Room B                    |     |     |
+|                  SIG 2: [Teaching with LKB (Olga)](TeachingWithLKB) in HSS-05-57                  |                    SIG 14: MRS comparison (Woodley) in Room B                    |     |     |
 |                                        12:30-14:00 *Lunch*                                        |                                                                                  |     |     |
 |                                    14:00-15:30 *SIG Session 3*                                    |                                                                                  |     |     |
 |                             SIG 13: Online demos (Mike?) in HSS-05-57                             |                       SIG 11: Jacy book (closed) in Room B                       |     |     |
