@@ -7,7 +7,7 @@ et al., 2005).
 
 ## Online Demo
 
-Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra).
+Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra/).
 
 ## Repository
 
