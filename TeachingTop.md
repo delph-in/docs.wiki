@@ -9,7 +9,11 @@ Processing.
 
 -   [Completed Theses](/TeachingTheses)
 
-For getting students set up with the LKB, consider using the [Ubuntu+LKB
-Virtual Box
+== Miscellaneous Resources
+
+\* For getting students set up with the LKB, consider using the
+[Ubuntu+LKB Virtual Box
 appliance](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB)
-from UW.
+from UW. \* The
+\[[GrammarEngineeringFaq](/GrammarEngineeringFaq)\|Grammar Engineering
+FAQ\] for grammar engineering with LKB and the LinGO Grammar Matrix
