@@ -54,3 +54,9 @@
 -   [Francis Bond's
     course](http://compling.hss.ntu.edu.sg/courses/hg4041/), Nanyang
     Technological University (similar to Emily's)
+
+## Other courses using DELPH-IN technology
+
+-   [MRS in
+    Applications](http://faculty.washington.edu/ebender/2014_575/),
+    Emily Bender, UW, 2014
