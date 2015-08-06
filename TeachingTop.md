@@ -9,7 +9,7 @@ Processing.
 
 -   [Completed Theses](/TeachingTheses)
 
-== Miscellaneous Resources
+## Miscellaneous Resources
 
 \* For getting students set up with the LKB, consider using the
 [Ubuntu+LKB Virtual Box
