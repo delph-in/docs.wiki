@@ -310,9 +310,8 @@ just external users.
         anaphora resolution
 -   Links to documentation
     -   Include something searchable especially for gpreds
-
-Guy: Volunteers to be the aesthetic consultant on slide design
-
 -   Using the black box, getting the Treebanks
 -   Applications: Focus on how you could use it, not what you need to do
     to make it useful.
+
+Guy: Volunteers to be the aesthetic consultant on slide design
