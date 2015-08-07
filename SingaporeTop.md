@@ -106,3 +106,8 @@ around Singapore.
 [4 day forecast for
 Singapore](http://www.nea.gov.sg/weather-climate/forecasts/4-day-outlook)
 It is pretty much always hot and sticky.
+
+## Photos
+
+[Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2015/)
+Password: nanyang
