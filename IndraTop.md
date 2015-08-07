@@ -9,8 +9,9 @@ et al., 2005).
 
 Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra/).
 
-Compare INDRA with other grammars using [TypediffTop](TypediffTop)
-([online version](http://hum.csse.unimelb.edu.au/typediff/)).
+Compare INDRA with other DELPH-IN HPSG grammars using
+[TypediffTop](TypediffTop) ([online
+version](http://hum.csse.unimelb.edu.au/typediff/)).
 
 ## Repository
 
