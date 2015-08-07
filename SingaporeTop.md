@@ -109,8 +109,12 @@ It is pretty much always hot and sticky.
 
 ## Photos
 
-[Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2015/)
-Password: nanyang
+-   [Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2015/)
+    Password: nanyang
 
-Short clips of [the waves](https://vimeo.com/135652690) and [the
-lizard](https://vimeo.com/135652691) from the excursion.
+    Short clips of [the waves](https://vimeo.com/135652690) and [the
+    lizard](https://vimeo.com/135652691) from the excursion.
+
+-   [David Moeljadi's
+    photos](http://davidmoeljadi.smugmug.com/DELPH-IN2015/n-cqjKm2)
+    Password: nanyang
