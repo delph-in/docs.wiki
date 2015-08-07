@@ -56,7 +56,7 @@
 
 *Present: Emily, Woodley, Guy, Ned, Mike, Tuan Anh, David M., Chris*
 
-*Present in spirit: Dan, Francis*
+*Present in spirit: Dan, Francis, Luís*
 
 Mike: Some folks have deep-resource allergy; maybe downplay the
 hand-built nature in favor of the comprehensiveness and detail of the
