@@ -279,7 +279,8 @@ Chris: That's kind of similar to a docker image.
 Woodley: I think an ami image would be useful for DELPH-INites too, not
 just external users.
 
-\[Looking at AMR tutorial slides\]
+\[Looking at AMR tutorial slides from
+<https://github.com/nschneid/amr-tutorial/blob/master/slides/AMR-TUTORIAL-FULL.pdf>\]
 
 -   Need snappy marketing line for first slide.
 -   Link on first slide to something to try out.
