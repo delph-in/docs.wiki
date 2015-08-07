@@ -282,6 +282,7 @@ just external users.
 -   Formalism section, applications/algorithms section.
 -   Manual input + machine provided consistency. Need catchy question
     for the top. "Weren't all the linguists fired in the 1980s?"
+    -   Include IAA numbers from IWCS paper (or other?)
 -   Explanation of formalism.
 -   Depending on interest of the audience could highlight differences to
     AMR.
