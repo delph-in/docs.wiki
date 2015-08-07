@@ -112,6 +112,10 @@ It is pretty much always hot and sticky.
 -   [Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2015/)
     Password: nanyang
 
+-   [Eating
+    Durian](https://erbonzo.smugmug.com/Travel/DELPH-IN-2015-Durian/)
+    Password: nanyang
+
     Short clips of [the waves](https://vimeo.com/135652690) and [the
     lizard](https://vimeo.com/135652691) from the excursion.
 
