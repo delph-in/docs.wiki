@@ -36,7 +36,7 @@ S-level coordination (aka conjunction reduction)
     \[NP \[V NP PP\]\] and \[NP \_ NP PP\]
     -   She gives books to kids and we magazines to parents.
 
-# Corpora
+# Corpus examples
 
 Brown
 
