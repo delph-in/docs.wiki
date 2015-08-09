@@ -17,13 +17,16 @@ currently supports the following grammars:
 
 -   [Jacy](JacyTop)
 
--   [GG](http://gg.opendfki.de)
+-   [GG](http://gg.opendfki.de) (although tokenisation is currently
+    broken with ACE)
 
 -   HaG
 
 -   [NorSource](NorsourceTop)
 
 -   [INDRA](IndraTop)
+
+-   The three [Zhong grammars](ZhongTop)
 
 The source for Typediff is available on
 [GitHub](http://github.com/ned2/typediff).
