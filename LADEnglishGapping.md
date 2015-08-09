@@ -185,11 +185,12 @@ Francis: I believe CCG often over-generates.
 
 Guy: give: ((S\\NP)/NP)/NP)
 
--   Bill/books: NP type raised to: ((S\\NP)/NP)(((S\\NP)/NP)/NP) Bill +
-    books: (S\\NP)\\(((S\\NP)/NP)/NP)
+-   Bill: NP type raised to: ((S\\NP)/NP)\\(((S\\NP)/NP)/NP) books: NP
+    type raised to: (S\\NP)\\((S\\NP)/NP) Bill + books:
+    (S\\NP)\\(((S\\NP)/NP)/NP)
 
 Emily: Ah: Building *Bill books* and *Sandy magazines* as things looking
-fora ditransitive verb to the left, then coordinating those, and then
+for a ditransitive verb to the left, then coordinating those, and then
 they together find one ditransitive verb to the left.
 
 Guy: Wouldn't allow *I gave Mary a book and magazines to Kim.*
