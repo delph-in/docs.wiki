@@ -14,7 +14,7 @@ implemented one analysis of gapping, but at least for English, this
 analysis has fallen short both in coverage and in efficiency. Hence a
 better analysis is desired.
 
-Data
+# Data
 
 VP-level coordination with shared subject
 
