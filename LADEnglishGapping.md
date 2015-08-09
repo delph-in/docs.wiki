@@ -19,8 +19,9 @@ better analysis is desired.
 VP-level coordination with shared subject
 
 -   \[V NP PP\] and \_ NP PP
-    -   We gave books to Kim and magazines to Chiang. We visited Tokyo
-        on Monday and Kyoto on Wednesday.
+    -   *We gave books to Kim and magazines to Chiang.*
+
+        *We visited Tokyo on Monday and Kyoto on Wednesday.*
 
     \[V NP NP\] and \_ NP NP
     -   We gave Kim books and Chiang magazines. We bet Kim a dollar that
@@ -117,7 +118,7 @@ projections
 3\. Impedes efficient processing, since it blocks packing of VPs or Ss
 with differing internal structure.
 
-= Candidate analysis 2 =
+# Candidate analysis 2
 
 Always propose a VP whenever you see "and XP YP (ZP) ..."
 
