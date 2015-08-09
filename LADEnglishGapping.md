@@ -64,8 +64,9 @@ better analysis is desired.
     -   *She gives books to kids and we magazines to parents.*
 
     Nonfinite coordination
-    -   *I saw Kim leave the canteen, and Sandy the library* *I want Kim
-        to leave the canteen, and Sandy the library*
+    -   *I saw Kim leave the canteen, and Sandy the library*
+
+        *I want Kim to leave the canteen, and Sandy the library*
 
 # Corpus examples
 
