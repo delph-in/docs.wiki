@@ -16,7 +16,7 @@ better analysis is desired.
 
 # Data
 
-VP-level coordination with shared subject
+**VP-level coordination** with shared subject
 
 -   \[V NP PP\] and \_ NP PP
     -   *We gave books to Kim and magazines to Chiang.*
@@ -38,7 +38,7 @@ VP-level coordination with shared subject
     -   *Which message did you send to Kim on Tuesday and to Chiang on
         Friday?*
 
-S-level coordination (aka conjunction reduction)
+**S-level coordination** (aka conjunction reduction)
 
 -   \[NP \[V NP\]\] and \[NP \_ NP\]
     -   *He admires Paris and she Oslo.*
@@ -48,7 +48,7 @@ S-level coordination (aka conjunction reduction)
 
 # Corpus examples
 
-Brown
+**Brown**
 
 *You've already sent your daughter to Miss X's select academy for girls
 and your son to Mr. Y's select academy for boys, ...*
@@ -56,7 +56,7 @@ and your son to Mr. Y's select academy for boys, ...*
 *Once again, he shook his head, kept his face expressionless and his
 voice very calm, and had a strongly supported alibi ready.*
 
-Wall Street Journal (18 items in 22 sections)
+**Wall Street Journal** (18 items in 22 sections)
 
 *When the Germans lost World War I, they lost Namibia to South Africa
 and the diamonds to Ernest Oppenheimer, patriarch of Anglo American
@@ -74,7 +74,7 @@ wsj13/21312027 wsj13/21315016 wsj13/21366008 wsj15/21522001
 wsj16/21678003 wsj17/21778087 wsj18/21867016 wsj19/21950027
 wsj19/21996006 wsj21/22162011
 
-Conjunction reduction
+**Conjunction reduction**
 
 *Whenever the place was cleaned or a meal served it was Precious who did
 the work.*
