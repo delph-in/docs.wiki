@@ -113,3 +113,5 @@
 
 -   "Science needs time to think. Science needs time to read, and time
     to fail." --- slow-science.org
+
+-   "Coerce everything; type nothing." --- FCB
