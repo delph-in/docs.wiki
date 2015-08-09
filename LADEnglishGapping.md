@@ -18,22 +18,15 @@ Data
 
 VP-level coordination with shared subject
 
-\[V NP PP\] and \_ NP PP
+-   \[V NP PP\] and \_ NP PP
+    -   We gave books to Kim and magazines to Chiang. We visited Tokyo
+        on Monday and Kyoto on Wednesday.
 
-We gave books to Kim and magazines to Chiang.
-
-We visited Tokyo on Monday and Kyoto on Wednesday.
-
-\[V NP NP\] and \_ NP NP
-
-We gave Kim books and Chiang magazines.
-
-We bet Kim a dollar that he would win and Chiang a dollar that he would
-lose.
-
-We gave books to Kim, magazines to Chiang, and letters to Devito.
-
-Which message did you send to Kim on Tuesday and to Chiang on Friday?
+    \[V NP NP\] and \_ NP NP
+    -   We gave Kim books and Chiang magazines. We bet Kim a dollar that
+        he would win and Chiang a dollar that he would lose. We gave
+        books to Kim, magazines to Chiang, and letters to Devito. Which
+        message did you send to Kim on Tuesday and to Chiang on Friday?
 
 S-level coordination (aka conjunction reduction)
 
