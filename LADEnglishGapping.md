@@ -26,7 +26,7 @@ better analysis is desired.
     \[V NP NP\] and \_ NP NP
     -   *We gave Kim books and Chiang magazines.*
 
-    \[V NP NP S\] and NP NP S
+    \[V NP NP S\] and \_ NP NP S
     -   *We bet Kim a dollar that he would win and Chiang a dollar that
         he would lose.*
 
@@ -38,6 +38,23 @@ better analysis is desired.
     -   *Which message did you send to Kim on Tuesday and to Chiang on
         Friday?*
 
+    One shared argument
+    -   *I saw Kim in the canteen on Tuesday and in the library on
+        Wednesday*
+
+    Different numbers of modifiers
+    -   *I saw Kim in the canteen on Tuesday and Sam on Wednesday*
+
+    Preverbal modifiers
+    -   *They probably hired Kim, and possibly Sandy, too*
+
+    Combined with right-node raising
+    -   *I bet Kim one dollar and Sandy two dollars, that we'd win*
+
+    Nested VP-level gapping
+    -   *I bet Kim one dollar we'd win and two dollars we'd lose, and
+        Sandy three dollars it'd be a draw*
+
 **S-level coordination** (aka conjunction reduction)
 
 -   \[NP \[V NP\]\] and \[NP \_ NP\]
@@ -45,6 +62,10 @@ better analysis is desired.
 
     \[NP \[V NP PP\]\] and \[NP \_ NP PP\]
     -   *She gives books to kids and we magazines to parents.*
+
+    Nonfinite coordination
+    -   *I saw Kim leave the canteen, and Sandy the library* *I want Kim
+        to leave the canteen, and Sandy the library*
 
 # Corpus examples
 
