@@ -26,13 +26,16 @@ VP-level coordination with shared subject
     \[V NP NP\] and \_ NP NP
     -   *We gave Kim books and Chiang magazines.*
 
-        *We bet Kim a dollar that he would win and Chiang a dollar that
+    \[V NP NP S\] and NP NP S
+    -   *We bet Kim a dollar that he would win and Chiang a dollar that
         he would lose.*
 
-        *We gave books to Kim, magazines to Chiang, and letters to
-        Devito.*
+    More than two top-level conjuncts
+    -   *We gave books to Kim, magazines to Chiang, and letters to
+        Devito*
 
-        *Which message did you send to Kim on Tuesday and to Chiang on
+    Extraction from within gapped conjunct
+    -   *Which message did you send to Kim on Tuesday and to Chiang on
         Friday?*
 
 S-level coordination (aka conjunction reduction)
