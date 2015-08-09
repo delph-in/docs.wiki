@@ -36,7 +36,7 @@ S-level coordination (aka conjunction reduction)
     \[NP \[V NP PP\]\] and \[NP \_ NP PP\]
     -   She gives books to kids and we magazines to parents.
 
-Corpora
+# Corpora
 
 Brown
 
@@ -92,7 +92,7 @@ wsj12/21218010 wsj12/21281009 wsj13/21320035 wsj13/21391019
 wsj15/21528009 wsj16/21654023 wsj18/21870039 wsj19/21924004
 wsj20/22033014 wsj21/22106012
 
-Candidate analysis 1:
+# Candidate analysis 1
 
 Record the VALENCE and the lexical predicate in each verb's HEAD, and
 use a set of specific four-dtr constructions to admit these sequences:
@@ -117,7 +117,7 @@ projections
 3\. Impedes efficient processing, since it blocks packing of VPs or Ss
 with differing internal structure.
 
-Candidate analysis 2:
+= Candidate analysis 2 =
 
 Always propose a VP whenever you see "and XP YP (ZP) ..."
 
