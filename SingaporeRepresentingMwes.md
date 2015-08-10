@@ -1,4 +1,5 @@
-Francis: \[Presents from slides\]
+Francis: \[Presents from slides, which can be found from
+[SingaporeSchedule](SingaporeSchedule)\]
 
 Emily: \[Expresses skepticism about program of finding
 [WordNet](/WordNet) senses of components of idioms.\]
