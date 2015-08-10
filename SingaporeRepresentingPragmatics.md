@@ -1,3 +1,5 @@
+\[For link to slides, see [SingaporeSchedule](SingaporeSchedule)\]
+
 Representation of DELPH-IN Pragmatics
 
 -   Discourse can improve language processing
