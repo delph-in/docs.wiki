@@ -90,6 +90,11 @@ better analysis is desired.
     -   \**We gave books to Kim and Sandy magazines to Chiang, and
         letters to Devito* (intended: we gave magazines to Chiang)
 
+    \*\[NP V NP NP\] \[NP \_ NP NP\] and \[\_ NP NP\]
+
+    -   \**We gave books to Kim, Sandy magazines to Chiang, and letters
+        to Devito*
+
 # Corpus examples
 
 **Brown**
