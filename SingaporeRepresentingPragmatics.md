@@ -234,6 +234,16 @@ SS: So I think to remove CTXT (Dan: just ignore it, like other grammars)
 EMB: I challenge you to do it without the HEARER-KEY and SPEAKER-KEY.
 You'll have the relevant info in the ICONS.
 
+EMB: \[Added afterwards, I think this comment was about here in the
+sequence:\] The CTXT feature reflects an older conception of how
+pragmatic information is gathered during linguistic processing, namely,
+that it is done on the backbone of the syntax tree as the semantics is.
+I wonder if it would be possible instead to use the MRS (i.e. the
+compositionally constructed semantics) as the basis for computing the
+semantics (together with lexical information, i.e. about predicates). Or
+is there some info required from the syntax that is not reflected in the
+MRS.
+
 SS: If I drop CTXT, I don't need HEARER-KEY and SPEAKER-KEY.
 
 EMB: there's also the question of 2nd person pronouns... 1st person is
@@ -249,4 +259,4 @@ world needs to learn how to deal with it. It seems like an appeal to
 involve other people in coming up with a uniform solution, rather than
 implementing your own solution that others have to deal with.
 
--   \*applause\*\*
+\*\*applause\*\*
