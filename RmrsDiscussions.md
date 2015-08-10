@@ -168,3 +168,23 @@ is probably only partial, and additional links are welcome.
 
     -   [Third Day](WeSearch_CcsDayTwo): Identity Copulae (cont, \`:'
         and others), Comparatives
+
+-   From the [Singapore Summit](SingaporeSchedule), August 2015
+
+    -   [Exploring constraints on MRS
+        Wellformedness](SingaporeMrsWellformedness)
+
+    -   [Exploring apparently off-algebra analyses in current
+        grammars](SingaporeHookOrthodoxy)
+
+    -   [DMRS simplification](SingaporeDmrsSimplification)
+
+    -   [MT and SMT model building over (D)MRS](SingaporeSmtModel)
+
+    -   [Representation of MWEs](SingaporeRepresentingMwes)
+
+    -   [Representation of Pragmatic
+        information](SingaporeRepresentingPragmatics)
+
+    -   [SIG on testing for semantic algebra
+        compliance](SingaporeSemanticAlgebraCompliance)
