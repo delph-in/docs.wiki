@@ -1,3 +1,5 @@
+\[See [SingaporeSchedule](SingaporeSchedule) for link to slides\]
+
 Francis: Can you recite Jabberwocky or something?
 
 Ann: \[Recites a truly impressive amount of Jabberwocky.\] (The whole
