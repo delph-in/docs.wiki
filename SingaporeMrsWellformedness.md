@@ -1,3 +1,5 @@
+\[See [SingaporeSchedule](SingaporeSchedule) page for link to slides.\]
+
 Mike: \[Introduces topic of surprising MRSs---cases where his code
 failed because the MRSs it encountered were unexpected.\]
 
