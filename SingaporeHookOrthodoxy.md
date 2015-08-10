@@ -1,3 +1,5 @@
+\[See [SingaporeSchedule](SingaporeSchedule) for link to slides\]
+
 Emily (questions from slides):
 
 -   Are these analyses in fact consistent with the algebra as developed
