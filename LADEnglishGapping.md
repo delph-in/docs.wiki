@@ -68,6 +68,28 @@ better analysis is desired.
 
         *I want Kim to leave the canteen, and Sandy the library*
 
+**Combined VP- and S-level coordination**
+
+-   \[NP \[V NP NP\] and \[\_ NP NP\]\] and \[NP \_ NP NP\]
+
+    -   *We gave books to Kim and magazines to Chiang, and Sandy letters
+        to Devito*
+
+    \*\[NP \[V NP NP\] \[\_ NP NP\]\] and \[NP \_ NP NP\]
+
+    -   \**We gave books to Kim, magazines to Chiang, and Sandy letters
+        to Devito*
+
+    \[NP V NP NP\] and \[NP \[\_ NP NP\] and \[\_ NP NP\]\]
+
+    -   *We gave books to Kim, and Sandy magazines to Chiang and letters
+        to Devito*
+
+    \*\[NP V NP NP\] and \[NP \_ NP NP\] and \[\_ NP NP\]
+
+    -   \**We gave books to Kim and Sandy magazines to Chiang, and
+        letters to Devito* (intended: we gave magazines to Chiang)
+
 # Corpus examples
 
 **Brown**
