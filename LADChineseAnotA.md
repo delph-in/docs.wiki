@@ -123,22 +123,33 @@ Wenjie+Zhenzhen: Okay.
 Zhenzhen: Luis has come up with a rare thing which I hate, as always.
 Sort of okay, but rare.
 
-Luis: 吃过没吃? (chī-guo-meí-chī, eat-past-not-eat) \[different aspect
-marker\]
+Luis: Suggests example with different aspect marker:
+
+    吃过没吃? 
+    chī-guo-meí-chī
+    eat-past-not-ea
 
 Wenjie+Zhenzhen: No.
 
-Zhenzhen: For 吃了没吃 (chī-le-meí-chī, first example), the le is
-redundant.
+Zhenzhen: For the first example:
+
+    吃了没吃 
+    chī-le-meí-chī
+
+the 了 le is redundant.
 
 Dan: I'd be inclined to go with Luis. When we're deciding how powerful
-the machinery should be, the rare examples are informative. Guy: Le and
-mei have the same aspect, but guo is different.
+the machinery should be, the rare examples are informative.
+
+Guy: Le and mei have the same aspect, but guo is different.
 
 Francis: More of the aspectual marking has to be done by lexical rules.
 
-Luis: 吃过没吃过? (chī-guo-meí-chī-guo, eat-past-not-eat-past) \[second
-marker above, repeated\]
+Luis: How about \[second marker above, repeated\]:
+
+    吃过没吃过
+    chī-guo-meí-chī-guo 
+    eat-past-not-eat-past
 
 Wenjie+Zhenzhen: Okay.
 
@@ -165,41 +176,48 @@ Wenjie: Only with mei.
 
 Zhenzhen:
 
-  
-吃过榴莲还是没吃过榴莲？ (chī-guo-liú=lián-haí=shì-meí-chī-guo-liú=lián)
-(eat-past-durian-or?-not-eat-past-durian)
+    吃过榴莲还是没吃过榴莲？ 
+    chī-guo-liú=lián-haí=shì-meí-chī-guo-liú=lián
+    eat-past-durian-or?-not-eat-past-durian
 
-  
-吃过还是没吃过榴莲？ (chī-guo-haí=shì-meí-chī-guo-liú=lián)
-(eat-past-or?-not-eat-past-durian)
+    吃过还是没吃过榴莲？
+    chī-guo-haí=shì-meí-chī-guo-liú=lián 
+    eat-past-or?-not-eat-past-durian
 
-  
-吃过没吃过榴莲？ (chī-guo-meí-chī-guo-liú=lián)
-(eat-past-not-eat-past-durian)
+    吃过没吃过榴莲？ 
+    chī-guo-meí-chī-guo-liú=lián
+    eat-past-not-eat-past-durian
 
-  
-吃没吃过榴莲？ (chī-meí-chī-guo-liú=lián) (eat-not-eat-past-durian)
+    吃没吃过榴莲？ 
+    chī-meí-chī-guo-liú=lián
+    eat-not-eat-past-durian
 
-  
-吃没吃榴莲？ (chī-meí-chī-liú=lián) (eat-not-eat-durian)
+    吃没吃榴莲？ 
+    chī-meí-chī-liú=lián
+    eat-not-eat-durian
 
-  
-吃了没？ (chī-le-meí) (eat-past-not)
+    吃了没？ 
+    chī-le-meí
+    eat-past-not
 
-  
-吃过了没？ (chī-guo-le-meí) (eat-past-LE-not) \[could be sentence-final
-rather than aspectual LE...\]
+    吃过了没？ 
+    chī-guo-le-meí
+    eat-past-LE-not [could be sentence-final rather than aspectual LE...]
 
-  
-\*吃过没吃？ (\*chī-guo-meí-chī) (\*eat-past-not-eat)
+    *吃过没吃？
+    *chī-guo-meí-chī
+    *eat-past-not-eat
 
 ... someone raises 没 (meí, not) vs. 没有 (meí-yoǔ, not-have).
 
-Emily: Asynthetic disjunctive coordination. There is also a tag question
+Emily: Asyndetic disjunctive coordination. There is also a tag question
 mei-you.
 
-Luis: 吃过榴莲吃过没有? (chī-guo-liú=lián-chī-guo-meí-yoǔ)
-(eat-past-durian-eat-past-not-have)
+Luis: How about:
+
+    吃过榴莲吃过没有? 
+    chī-guo-liú=lián-chī-guo-meí-yoǔ 
+    eat-past-durian-eat-past-not-have
 
 Zhenzhen: No.
 
@@ -224,7 +242,7 @@ Zhenzhen: Yes.
 
 Guy: 是 (shì) can also be for focus.
 
-Emily: A cleft sentence.
+Emily: Analogous to cleft sentences.
 
 Zhenzhen: Chinese tend to contract more and more the terms that are
 commonly used.
@@ -259,7 +277,7 @@ daughters' predicates, but there is only one copy in its own RELS list.
 We can deal with the 'lexical' case because we only have one
 re-entrancy, rather than re-entrancies between all pairs of predicates.
 
-Emily: special bu for this construction? We still have another predicate
+Emily: Special bu for this construction? We still have another predicate
 there. Even stepping back from the implementation, any EP that comes
 through in a word gets accounted for up the tree.
 
@@ -276,7 +294,8 @@ Petter: I compare it with Dan's analysis of selected prepositions.
 
 Dan: I used to do that.
 
-Emily: Phrasal case? multiple EPs?
+Emily: What about the phrasal case (AB-not-AB)? Or even verbs which
+introduce multiple EPs on their own (lexical decomposition)?
 
 Dan: Causatives?
 
