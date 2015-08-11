@@ -117,7 +117,8 @@ It is pretty much always hot and sticky.
     (photos by Luis) Password: nanyang
 
     Short clips of [the waves](https://vimeo.com/135652690) and [the
-    lizard](https://vimeo.com/135652691) from the excursion.
+    lizard](https://vimeo.com/135652691) from the excursion and [frog
+    song](https://vimeo.com/135931689) from Clean Tech Park (near NEC)
 
 -   [David Moeljadi's
     photos](http://davidmoeljadi.smugmug.com/DELPH-IN2015/n-cqjKm2)
