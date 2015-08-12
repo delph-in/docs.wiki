@@ -6,6 +6,9 @@ maintained by [WoodleyPackard](/WoodleyPackard), and is distributed as
 free software under the MIT license. This page serves to link to the
 following pages:
 
+-   [AceInstall](AceInstall) offers a few tips for those not familiar
+    with Unix terminal commands
+
 -   [AceUse](AceUse) gives some examples of common use cases.
 
 -   [AceFaq](AceFaq) gives answers to frequently asked questions.
