@@ -51,7 +51,7 @@ sudo cp yzlui /usr/local/bin
 
 sudo cp \*.dylib /usr/local/lib
 
-sudo cp yzlui.app /Applications
+sudo cp -r yzlui.app /Applications
 
 If the last stop doesn't work, this maybe because Mac hides the
 extension of the file. In this case, note which file appears in the
