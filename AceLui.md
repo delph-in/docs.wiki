@@ -45,11 +45,13 @@ cd yzlui-for-osx
 
 Then to follow the instructions:
 
-cp yzlui /usr/local/bin
+sudo cp yzlui /usr/local/bin
 
-cp \*.dylib /usr/local/lib
+(it will prompt you to enter your administrator's passowrd)
 
-cp yzlui.app /Applications
+sudo cp \*.dylib /usr/local/lib
+
+sudo cp yzlui.app /Applications
 
 If the last stop doesn't work, this maybe because Mac hides the
 extension of the file. In this case, note which file appears in the
