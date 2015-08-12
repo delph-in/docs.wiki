@@ -28,3 +28,30 @@ On MacOSX, the situation is slightly more complex and much less tested.
 Download yzlui for OSX
 [here](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz), and follow
 the INSTALL instructions. Good luck!
+
+A few further tips for those not too familiar with Unix systems and
+terminal commands:
+
+Suppose you downloaded the archive to your Desktop. You can typically
+expand it by double-clicking on it, but an alternative way is to open
+the Terminal application (use Search if you can't locate it immediately:
+the looking glass icon in the upper right corner) and type:
+
+cd \~/Desktop
+
+tar xzf yzlui-for-osx.tgz
+
+cd yzlui-for-osx
+
+Then to follow the instructions:
+
+cp yzlui /usr/local/bin
+
+cp \*.dylib /usr/local/lib
+
+cp yzlui.app /Applications
+
+If the last stop doesn't work, this maybe because Mac hides the
+extension of the file. In this case, note which file appears in the
+Finder as type "Application" and move it to the Applications folder
+manually.
