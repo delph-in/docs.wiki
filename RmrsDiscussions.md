@@ -188,3 +188,7 @@ is probably only partial, and additional links are welcome.
 
     -   [SIG on testing for semantic algebra
         compliance](SingaporeSemanticAlgebraCompliance)
+
+    -   Some discussion of the idea of unifying EPs (to effectively
+        suppress a second copy) in [Chinese A-not-A
+        questions](LADChineseAnotA)
