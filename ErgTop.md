@@ -23,4 +23,5 @@ interface to it for parsing or generation
 
 -   [Tokenization Assumptions](ErgTokenization)
 
-An on-line demo of the ERG is available [here.](http://erg.delph-in.net)
+An on-line demo of the ERG is available [here](http://erg.delph-in.net)
+and [here](http://compling.hss.ntu.edu.sg/demophin/erg/).
