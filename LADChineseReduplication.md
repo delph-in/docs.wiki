@@ -97,7 +97,7 @@ them uniform. In Chinese we now have ‘first character’ as a feature
 GuyE: Can orthography be a list of characters?
 
 FCB/EB/DF: we could have it as a list of characters. EB: But Im pretty
-sure the lib morphology is only looking at one item in that list.
+sure the lkb morphology is only looking at one item in that list.
 
 DanF: If we can list them (all the reduplicated lexical entries), we can
 spend our time doing some more exciting. We lose some generalisation,
@@ -163,7 +163,7 @@ FCB: I feel we’re breaking something if we do that. We’re taking
 something of the RELS list. By definition is the RELS list of the mother
 is the sum of the daughter’s
 
-EB: I would be pleasantly surprised if the morphology machine allows
+EB: I would be pleasantly surprised if the morphology machinery allows
 this.
 
 FCB: If the morphology machinery does’t allow, there are other ways…
@@ -203,7 +203,7 @@ FCB: What we would like to do is if we’re translating into Chinese, if
 we have ‘very + adj’, the the intensifier in Chinese would be either 很
 hen (very) or reduplication.
 
-EB: But isn’t 很 hen (very) sometimes introduces without introducing the
+EB: But isn’t 很 hen (very) sometimes used without introducing the
 semantics of ‘very’?
 
 FCB: We probably need something else do differentiate the dummy 很 and
