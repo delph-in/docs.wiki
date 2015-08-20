@@ -279,9 +279,9 @@ system. People want to see examples.
 Emily: Defining linguistic phenomena is one of those impossbilities.
 Extensional provisional definition. Spanish phenomena catalogue. Get
 engineers to list 100 phenomena that their grammar handles. Did this
-(ish) for Mombaya. Started from notes, categorised them, put in example
+(ish) for Wambaya. Started from notes, categorised them, put in example
 sentences. Named phenomena either with category names, or sometimes just
-Mombaya words. Finally, put in IGTs. The baseline is a list of
+Wambaya words. Finally, put in IGTs. The baseline is a list of
 phenomena, then put in strings, then put in IGTs. Could be prompted to
 do this again. Could try to compare across them. Would need to find an
 interesting granularity for phenomena. e.g. which grammars have done
@@ -313,7 +313,7 @@ Emily: But that's semantic, not syntactic.
 
 Petya: It was a good starting point for me.
 
-Emily: It's a good starting point, but more semantic. For Mombaya, I
+Emily: It's a good starting point, but more semantic. For Wambaya, I
 listed valence types as separate phenomena. (With some phenomena, I have
 a note saying it was broken.)
 
