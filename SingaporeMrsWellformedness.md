@@ -137,10 +137,10 @@ Dan: Seems like Parsons-style representation in RMRS. chase(e),
 arg1(e,x), arg2(e,y). If Joshua wants to think of what he's doing with
 these transitive markers as doing that, we know how to talk about that.
 We've even been tempted to suggest pushing that into the ERG and the
-Matrix, because having that decomposition easier to talk about later
-because you can underspecify argument relations. Maybe we oughta sent
-Joshua off into Parsons-land for a while and see if he goes away and
-just doesn't come back.
+Matrix, because having that decomposition easier to talk about later is
+appealing because you can underspecify argument relations. Maybe we
+oughta send Joshua off into Parsons-land for a while and see if he goes
+away and just doesn't come back.
 
 Hans: *He dreamt himself into an office*, but can't do *He went himself
 into an office* isn't good because go already has an ARG2.
