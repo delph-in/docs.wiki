@@ -134,4 +134,7 @@ the Redwoods Treebank. The raw data for addition to the file
           for name = (get-field :database db)
           do (analyze-trees name :append "/tmp/redwoods.csv" :format :csv))
 
-# Populate the Lexical Type Database
+# Populate the Linguistic Type Database
+
+Instructions on invoking the relevant script to populate the type
+database can be found at [LkbLtdb](LkbLtdb).
