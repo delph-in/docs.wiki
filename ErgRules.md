@@ -66,97 +66,92 @@ the ERG (as of the 1214 release):
 
 ## Complete inventory of ERG rules
 
-|                        |                                    |                  |
-|------------------------|------------------------------------|------------------|
-| Rule type              | Annotations                        | Example          |
-| **Inflectional rules** |                                    |                  |
-| n\_pl\_olr             | Plural noun with \|-s\| suffix     | cats             |
-| n\_sg\_ilr             | Singular noun                      | cat              |
-| n\_ms\_ilr             | Mass noun                          | rice             |
-| n\_ms-cnt\_ilr         | Mass or count noun                 | \[unknown noun\] |
-| n\_pl-cur\_ilr         | Plural of currency noun: no \|-s\| | $                |
-| v\_3s-fin\_olr         | Third-singular present verb        | admires          |
-| v\_n3s-bse\_ilr        | Non-3sing or base form verb        | admire           |
-| v\_pst\_olr            | Past tense verb                    | admired          |
-| v\_psp\_olr            | Past particple verb                | admired          |
-| v\_prp\_olr            | Present participle verb            | admiring         |
-| v\_prp-nf\_olr         | Present participle verb,nonformal  | admirin          |
-|                        |                                    |                  |
-| v\_pas\_odlr           | Passive verb                       | admired          |
-| v\_pas-p\_odlr         | Prepositional passive verb         | referred to      |
-| v\_pas-p-t\_odlr       | Prep. passive of trans. verb       | added to         |
-| v\_pas-prt-t\_odlr     | Passive of verb + selected PP      | relied on        |
-| v\_pas-dat\_odlr       | Passive of dative shift verb       | given            |
-| v\_pas-cp\_odlr        | Passive of cp-complement verb      | said             |
-
-|                       |                                    |                                |
-|-----------------------|------------------------------------|--------------------------------|
-| v\_aux-sb-inv\_dlr    | Subject-auxiliary inversion        | Did they arrive?               |
-| v\_aux-advadd\_dlr    | Addition of adverb as complement   | They did not arrive.           |
-| v\_aux-tag\_dlr       | Tag question auxiliary             | He arrived, didn't he?         |
-| v\_aux-ell-ref\_dlr   | Elided VP compl, referentl subj    | He did.                        |
-| v\_aux-ell-xpl\_dlr   | Elided VP compl, expletive subj    | It did.                        |
-| v\_cond-inv\_dlr      | Conditional inversion              | Had he left, we'd have left.   |
-| v\_dat\_dlr           | Dative shift alternation           | They gave the book to him.     |
-| v\_np-prtcl\_dlr      | Particle-NP reordering             | He looked the answer up.       |
-| v\_inv-quot\_dlr      | Main verb inversion for quoting    | He left, said Kim.             |
-| v\_nger-intr\_dlr     | Nominal gerund of intrans verb     | Leaving was easy.              |
-| v\_nger-pp\_dlr       | Nominal gerund of PP-comp verb     | Relying on Kim was wrong.      |
-| v\_nger-tr\_dlr       | Nominal gerund of trans verb       | The hiring of Kim was OK.      |
-| det\_prt-of-agr\_dlr  | Partitive NP, PP-of, num agrmt     | Some of us are ready.          |
-| det\_prt-of-nagr\_dlr | Partitive NP, PP-of, no agrmt      | Each of us is ready            |
-| det\_prt-nocmp\_dlr   | Partitive NP, no PP complement     | Most arrived. part\_nocomp     |
-| n\_bipart\_dlr        | Relax bipartite constraint         | The scissors isn't sharp.      |
-| n\_n-ed\_odlr         | Noun with \|-ed\| suffix as adj    | Long-eared sheep slept.        |
-| v\_v-re\_dlr          | Verb with \|re-\| prefix           | He re-tied his shoe.           |
-| v\_v-pre\_dlr         | Verb with \|pre-\| prefix          | He pre-signed the check.       |
-| v\_v-mis\_dlr         | Verb with \|mis-\| prefix          | He mis-tied his shoe.          |
-| v\_v-co\_dlr          | Verb with \|co-\| prefix           | He co-wrote the paper.         |
-| v\_v-un\_dlr          | Verb with \|un-\| prefix           | He untied his shoes.           |
-| v\_v-counter\_dlr     | Verb with \|counter-\| prefix      | He counter-signed the bill.    |
-| n\_det-mnth\_dlr      | Month name as determiner           | July tenth arrived.            |
-| n\_det-wkdy\_dlr      | Weekday name as determiner         | We arrived Sunday morning.     |
-| j\_n-minut\_dlr       | Integer as minute name             | Ten sixteen is too late.       |
-| j\_att\_dlr           | Attrib adj from trans pred adj     | A similar cat arrived.         |
-| j\_enough\_dlr        | Adj intr plus enough-complement    | A big enough cat arrived.      |
-| j\_enough-wc\_dlr     | Adj w/comps plus enough-complmnt   | A happy enough cat arrived.    |
-| j\_n-pre\_odlr        | Adj from noun plus prefix          | The pre-war period endured.    |
-| v\_j-nb-intr\_dlr     | Attrib adj from intrans verb       | The sleeping cat stirred.      |
-| v\_j-nb-prp-tr\_dlr   | Attr adj from trans prp verb       | The admiring crowd ran.        |
-| v\_j-nb-pas-tr\_dlr   | Attr adj from trans passive verb   | The hired consultant left.     |
-| v\_j-nb-pas-ptcl\_dlr | Attr adj from passiveV+selected PP | The hoped for consultant left. |
-| v\_j-nme-intr\_dlr    | Attr adj from intr verb, nme mod   | The smiling Abrams won.        |
-| v\_j-nme-tr\_dlr      | Attr adj from trns verb, nme mod   | Our winning Abrams smiled.     |
-| w\_italics\_dlr       | Italicized word made into NP       | Some say /windshield/.         |
-
-|                         |                                  |        |
-|-------------------------|----------------------------------|--------|
-| w\_period\_plr          | Period affixed to end of word    | cat.   |
-| w\_qmark\_plr           | Question mark affixed to word    | cat?   |
-| w\_qqmark\_plr          | Double question mark affixed     | cat??  |
-| w\_qmark-bang\_plr      | Qmark and exclam point affixed   | cat?!  |
-| w\_comma\_plr           | Comma affixed                    | cat,   |
-| w\_bang\_plr            | Exclamation point affixed        | cat!   |
-| w\_semicol\_plr         | Semicolon affixed                | cat;   |
-| w\_double\_semicol\_plr | Robust double semicolon          | cat;;  |
-| w\_rparen\_plr          | Right parenthesis affixed        | cat)   |
-| w\_comma-rp\_plr        | Comma wrongly before right paren | cat,)  |
-| w\_lparen\_plr          | Left parenthesis prefixed        | (cat   |
-| w\_rbrack\_plr          | Right square bracket affixed     | cat\]  |
-| w\_lbrack\_plr          | Left square bracket prefixed     | \[cat  |
-| w\_dqright\_plr         | Double quote affixed to end      | cat"   |
-| w\_dqleft\_plr          | Double quote prefixed            | "cat   |
-| w\_sqright\_plr         | Single quote affixed to end      | cat'   |
-| w\_sqleft\_plr          | Single quote prefixed            | 'cat   |
-| w\_hyphen\_plr          | Hyphen affixed to end            | cat-   |
-| w\_threedot\_plr        | Three dots affixed to end        | cat... |
-| w\_asterisk\_plr        | Asterisk affixed to end          | cat\*  |
-| w\_asterisk-pre\_plr    | Asterisk prefixed to word        | \*cat  |
-| w\_comma-nf\_plr        | Nonformal comma affixed          | cat,   |
-| w\_italright\_plr       | Italics mark \|iยฆ\| affixed     | catiยฆ |
-| w\_italleft\_plr        | Italics mark \|ยฆi\| prefixed    | ยฆicat |
-| w\_drop-ileft\_plr      | Ignored italics mark affixed     | catiยฆ |
-| w\_drop-iright\_plr     | Ignored italics mark prefixed    | catiยฆ |
+|                                |                                    |                                |
+|--------------------------------|------------------------------------|--------------------------------|
+| Rule type                      | Annotations                        | Example                        |
+| **Inflectional rules**         |                                    |                                |
+| n\_pl\_olr                     | Plural noun with \|-s\| suffix     | cats                           |
+| n\_sg\_ilr                     | Singular noun                      | cat                            |
+| n\_ms\_ilr                     | Mass noun                          | rice                           |
+| n\_ms-cnt\_ilr                 | Mass or count noun                 | \[unknown noun\]               |
+| n\_pl-cur\_ilr                 | Plural of currency noun: no \|-s\| | $                              |
+| v\_3s-fin\_olr                 | Third-singular present verb        | admires                        |
+| v\_n3s-bse\_ilr                | Non-3sing or base form verb        | admire                         |
+| v\_pst\_olr                    | Past tense verb                    | admired                        |
+| v\_psp\_olr                    | Past particple verb                | admired                        |
+| v\_prp\_olr                    | Present participle verb            | admiring                       |
+| v\_prp-nf\_olr                 | Present participle verb,nonformal  | admirin                        |
+| **Derivational lexical rules** |                                    |                                |
+| v\_pas\_odlr                   | Passive verb                       | admired                        |
+| v\_pas-p\_odlr                 | Prepositional passive verb         | referred to                    |
+| v\_pas-p-t\_odlr               | Prep. passive of trans. verb       | added to                       |
+| v\_pas-prt-t\_odlr             | Passive of verb + selected PP      | relied on                      |
+| v\_pas-dat\_odlr               | Passive of dative shift verb       | given                          |
+| v\_pas-cp\_odlr                | Passive of cp-complement verb      | said                           |
+| v\_aux-sb-inv\_dlr             | Subject-auxiliary inversion        | Did they arrive?               |
+| v\_aux-advadd\_dlr             | Addition of adverb as complement   | They did not arrive.           |
+| v\_aux-tag\_dlr                | Tag question auxiliary             | He arrived, didn't he?         |
+| v\_aux-ell-ref\_dlr            | Elided VP compl, referentl subj    | He did.                        |
+| v\_aux-ell-xpl\_dlr            | Elided VP compl, expletive subj    | It did.                        |
+| v\_cond-inv\_dlr               | Conditional inversion              | Had he left, we'd have left.   |
+| v\_dat\_dlr                    | Dative shift alternation           | They gave the book to him.     |
+| v\_np-prtcl\_dlr               | Particle-NP reordering             | He looked the answer up.       |
+| v\_inv-quot\_dlr               | Main verb inversion for quoting    | He left, said Kim.             |
+| v\_nger-intr\_dlr              | Nominal gerund of intrans verb     | Leaving was easy.              |
+| v\_nger-pp\_dlr                | Nominal gerund of PP-comp verb     | Relying on Kim was wrong.      |
+| v\_nger-tr\_dlr                | Nominal gerund of trans verb       | The hiring of Kim was OK.      |
+| det\_prt-of-agr\_dlr           | Partitive NP, PP-of, num agrmt     | Some of us are ready.          |
+| det\_prt-of-nagr\_dlr          | Partitive NP, PP-of, no agrmt      | Each of us is ready            |
+| det\_prt-nocmp\_dlr            | Partitive NP, no PP complement     | Most arrived. part\_nocomp     |
+| n\_bipart\_dlr                 | Relax bipartite constraint         | The scissors isn't sharp.      |
+| n\_n-ed\_odlr                  | Noun with \|-ed\| suffix as adj    | Long-eared sheep slept.        |
+| v\_v-re\_dlr                   | Verb with \|re-\| prefix           | He re-tied his shoe.           |
+| v\_v-pre\_dlr                  | Verb with \|pre-\| prefix          | He pre-signed the check.       |
+| v\_v-mis\_dlr                  | Verb with \|mis-\| prefix          | He mis-tied his shoe.          |
+| v\_v-co\_dlr                   | Verb with \|co-\| prefix           | He co-wrote the paper.         |
+| v\_v-un\_dlr                   | Verb with \|un-\| prefix           | He untied his shoes.           |
+| v\_v-counter\_dlr              | Verb with \|counter-\| prefix      | He counter-signed the bill.    |
+| n\_det-mnth\_dlr               | Month name as determiner           | July tenth arrived.            |
+| n\_det-wkdy\_dlr               | Weekday name as determiner         | We arrived Sunday morning.     |
+| j\_n-minut\_dlr                | Integer as minute name             | Ten sixteen is too late.       |
+| j\_att\_dlr                    | Attrib adj from trans pred adj     | A similar cat arrived.         |
+| j\_enough\_dlr                 | Adj intr plus enough-complement    | A big enough cat arrived.      |
+| j\_enough-wc\_dlr              | Adj w/comps plus enough-complmnt   | A happy enough cat arrived.    |
+| j\_n-pre\_odlr                 | Adj from noun plus prefix          | The pre-war period endured.    |
+| v\_j-nb-intr\_dlr              | Attrib adj from intrans verb       | The sleeping cat stirred.      |
+| v\_j-nb-prp-tr\_dlr            | Attr adj from trans prp verb       | The admiring crowd ran.        |
+| v\_j-nb-pas-tr\_dlr            | Attr adj from trans passive verb   | The hired consultant left.     |
+| v\_j-nb-pas-ptcl\_dlr          | Attr adj from passiveV+selected PP | The hoped for consultant left. |
+| v\_j-nme-intr\_dlr             | Attr adj from intr verb, nme mod   | The smiling Abrams won.        |
+| v\_j-nme-tr\_dlr               | Attr adj from trns verb, nme mod   | Our winning Abrams smiled.     |
+| w\_italics\_dlr                | Italicized word made into NP       | Some say /windshield/.         |
+| **Syntactic constructions**    |                                    |                                |
+| w\_period\_plr                 | Period affixed to end of word      | cat.                           |
+| w\_qmark\_plr                  | Question mark affixed to word      | cat?                           |
+| w\_qqmark\_plr                 | Double question mark affixed       | cat??                          |
+| w\_qmark-bang\_plr             | Qmark and exclam point affixed     | cat?!                          |
+| w\_comma\_plr                  | Comma affixed                      | cat,                           |
+| w\_bang\_plr                   | Exclamation point affixed          | cat!                           |
+| w\_semicol\_plr                | Semicolon affixed                  | cat;                           |
+| w\_double\_semicol\_plr        | Robust double semicolon            | cat;;                          |
+| w\_rparen\_plr                 | Right parenthesis affixed          | cat)                           |
+| w\_comma-rp\_plr               | Comma wrongly before right paren   | cat,)                          |
+| w\_lparen\_plr                 | Left parenthesis prefixed          | (cat                           |
+| w\_rbrack\_plr                 | Right square bracket affixed       | cat\]                          |
+| w\_lbrack\_plr                 | Left square bracket prefixed       | \[cat                          |
+| w\_dqright\_plr                | Double quote affixed to end        | cat"                           |
+| w\_dqleft\_plr                 | Double quote prefixed              | "cat                           |
+| w\_sqright\_plr                | Single quote affixed to end        | cat'                           |
+| w\_sqleft\_plr                 | Single quote prefixed              | 'cat                           |
+| w\_hyphen\_plr                 | Hyphen affixed to end              | cat-                           |
+| w\_threedot\_plr               | Three dots affixed to end          | cat...                         |
+| w\_asterisk\_plr               | Asterisk affixed to end            | cat\*                          |
+| w\_asterisk-pre\_plr           | Asterisk prefixed to word          | \*cat                          |
+| w\_comma-nf\_plr               | Nonformal comma affixed            | cat,                           |
+| w\_italright\_plr              | Italics mark \|iยฆ\| affixed       | catiยฆ                         |
+| w\_italleft\_plr               | Italics mark \|ยฆi\| prefixed      | ยฆicat                         |
+| w\_drop-ileft\_plr             | Ignored italics mark affixed       | catiยฆ                         |
+| w\_drop-iright\_plr            | Ignored italics mark prefixed      | catiยฆ                         |
 
 |                       |                                           |                                             |
 |-----------------------|-------------------------------------------|---------------------------------------------|
