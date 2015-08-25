@@ -29,7 +29,7 @@ whitelists...).
 
     $ ace -G jacy.dat -g logon/dfki/jacy/ace/config.tdl
     [various output...]
-    $ ace -G erg.dat -g erg-1111/ace/config.tdl
+    $ ace -G erg.dat -g erg-1214/ace/config.tdl
     [various output...]
     $ ace -G jaen.dat -g logon/uio/tm/jaen/ace/config.tdl
     [various output...]
