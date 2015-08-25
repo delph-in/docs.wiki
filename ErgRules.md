@@ -2,7 +2,9 @@
 
 The grammar contains several types of rules, including inflectional and
 derivational lexical rules, affixation rules for punctuation, and
-syntactic constructions.
+syntactic constructions. Example analyses illustrating the use of these
+rules from the Redwoods treebank can be found
+[here.](http://compling.hss.ntu.edu.sg/ltdb/cgi/ERG_1214/rules.cgi)
 
 ## Names of rules
 
