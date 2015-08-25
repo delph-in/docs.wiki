@@ -76,6 +76,6 @@ prepositional phrase and a verb phrase) as well as an expletive "it"
 subject.
 
 Documentation on each lexical type for the most recent stable version of
-the ERG (currently "1212"), along with examples from manually-annotated
+the ERG (currently "1214"), along with examples from manually-annotated
 treebanks, can be found
 [here.](http://lingo.stanford.edu/~danf/cgi-bin/ERG_1212/list.cgi)
