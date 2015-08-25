@@ -66,33 +66,28 @@ the ERG (as of the 1214 release):
 
 ## Complete inventory of ERG rules
 
-|           |             |         |
-|-----------|-------------|---------|
-| Rule type | Annotations | Example |
-
-|                |                                    |                  |
-|----------------|------------------------------------|------------------|
-| n\_pl\_olr     | Plural noun with \|-s\| suffix     | cats             |
-| n\_sg\_ilr     | Singular noun                      | cat              |
-| n\_ms\_ilr     | Mass noun                          | rice             |
-| n\_ms-cnt\_ilr | Mass or count noun                 | \[unknown noun\] |
-| n\_pl-cur\_ilr | Plural of currency noun: no \|-s\| | $                |
-
-|                    |                                   |             |
-|--------------------|-----------------------------------|-------------|
-| v\_3s-fin\_olr     | Third-singular present verb       | admires     |
-| v\_n3s-bse\_ilr    | Non-3sing or base form verb       | admire      |
-| v\_pst\_olr        | Past tense verb                   | admired     |
-| v\_psp\_olr        | Past particple verb               | admired     |
-| v\_prp\_olr        | Present participle verb           | admiring    |
-| v\_prp-nf\_olr     | Present participle verb,nonformal | admirin     |
-|                    |                                   |             |
-| v\_pas\_odlr       | Passive verb                      | admired     |
-| v\_pas-p\_odlr     | Prepositional passive verb        | referred to |
-| v\_pas-p-t\_odlr   | Prep. passive of trans. verb      | added to    |
-| v\_pas-prt-t\_odlr | Passive of verb + selected PP     | relied on   |
-| v\_pas-dat\_odlr   | Passive of dative shift verb      | given       |
-| v\_pas-cp\_odlr    | Passive of cp-complement verb     | said        |
+|                      |                                    |                  |
+|----------------------|------------------------------------|------------------|
+| Rule type            | Annotations                        | Example          |
+| *Inflectional rules* |                                    |                  |
+| n\_pl\_olr           | Plural noun with \|-s\| suffix     | cats             |
+| n\_sg\_ilr           | Singular noun                      | cat              |
+| n\_ms\_ilr           | Mass noun                          | rice             |
+| n\_ms-cnt\_ilr       | Mass or count noun                 | \[unknown noun\] |
+| n\_pl-cur\_ilr       | Plural of currency noun: no \|-s\| | $                |
+| v\_3s-fin\_olr       | Third-singular present verb        | admires          |
+| v\_n3s-bse\_ilr      | Non-3sing or base form verb        | admire           |
+| v\_pst\_olr          | Past tense verb                    | admired          |
+| v\_psp\_olr          | Past particple verb                | admired          |
+| v\_prp\_olr          | Present participle verb            | admiring         |
+| v\_prp-nf\_olr       | Present participle verb,nonformal  | admirin          |
+|                      |                                    |                  |
+| v\_pas\_odlr         | Passive verb                       | admired          |
+| v\_pas-p\_odlr       | Prepositional passive verb         | referred to      |
+| v\_pas-p-t\_odlr     | Prep. passive of trans. verb       | added to         |
+| v\_pas-prt-t\_odlr   | Passive of verb + selected PP      | relied on        |
+| v\_pas-dat\_odlr     | Passive of dative shift verb       | given            |
+| v\_pas-cp\_odlr      | Passive of cp-complement verb      | said             |
 
 |                       |                                    |                                |
 |-----------------------|------------------------------------|--------------------------------|
