@@ -3,11 +3,13 @@
 The [English Resource Grammar](http://www.delph-in.net/erg) (ERG) is a
 general-purpose computational grammar that, in combination with
 specialized processing tools, can map running English text to highly
-normalized logical-form representations of meaning.
+normalized logical-form representations of meaning. An on-line demo of
+the ERG is available [here](http://erg.delph-in.net) and
+[here](http://compling.hss.ntu.edu.sg/demophin/erg/).
 
 Following are pointers to existing documentation on how to use the ERG,
 make sense of the syntactic and semantic analyses it provides, and
-interface to it for parsing or generation
+interface to it for parsing or generation:
 
 -   [Getting Started with Using the ERG](ErgProcessing)
 
@@ -22,6 +24,3 @@ interface to it for parsing or generation
 -   [Syntactic and Lexical Rules](ErgRules)
 
 -   [Tokenization Assumptions](ErgTokenization)
-
-An on-line demo of the ERG is available [here](http://erg.delph-in.net)
-and [here](http://compling.hss.ntu.edu.sg/demophin/erg/).
