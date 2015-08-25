@@ -62,7 +62,7 @@ following suffixes:
 | \_c    | syntactic construction           |
 
 The table below contains an exhaustive inventory of the rules used in
-the ERG (as of the 1214 release):
+the ERG (as of the 1214 release).
 
 ## Complete inventory of ERG rules
 
