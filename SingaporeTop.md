@@ -123,3 +123,7 @@ It is pretty much always hot and sticky.
 -   [David Moeljadi's
     photos](http://davidmoeljadi.smugmug.com/DELPH-IN2015/n-cqjKm2)
     Password: nanyang
+
+-   [David Inman's
+    photos](https://davidinman.smugmug.com/Singapore-DELPHIN/) Password:
+    nanyang
