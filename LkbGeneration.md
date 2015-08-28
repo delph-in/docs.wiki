@@ -10,8 +10,9 @@ Contents
     1.  [How to list semantically empty lexical
         entries](#How_to_list_semantically_empty_lexical_entries)
     2.  [ToDo](#ToDo)
-3.  [Blocking Generation
-    (globals.lisp)](#Blocking_Generation_.28globals.lisp.29)
+3.  [Selective Generation
+    (globals.lisp)](#Selective_Generation_.28globals.lisp.29)
+    1.  1.  1.  [In Ace](#In_Ace)
 4.  [Other Notes](#Other_Notes)
     1.  [Make generation faster
         (globals.lsp)](#Make_generation_faster_.28globals.lsp.29)
@@ -111,13 +112,17 @@ version of the grammar) you should:
 -   It would be nice to be able to access the grammar's type hierarchy
     when writing trigger rules.
 
-# Blocking Generation (globals.lisp)
+# Selective Generation (globals.lisp)
 
-You can block generation of non-empty predicate by putting it in the
-list \*duplicate-lex-ids\* in globals.lisp. [Jacy](JacyTop) currently
-does this to block informal and variant forms for which we have no
-available filter. Note that this is a list of lex-ids, not predicate
-names.
+You can block generation of some non-empty predicates by putting it in
+the list \*duplicate-lex-ids\* in globals.lisp. [Jacy](JacyTop)
+currently does this to block informal and variant forms for which we
+have no available filter. Note that this is a list of lex-ids, not
+predicate names.
+
+**Note**: If you want this list to also be seen by [ace](AceTop), you
+need to move it to a separate file (see a recent ERG for examples of how
+to do this).
 
     (setf *duplicate-lex-ids*
       '(;; s-end1-decl-lex - emphatic sentence enders
@@ -140,6 +145,11 @@ You can also block rules from being used in generation by adding them to
 
     (setf *gen-ignore-rules*
       '(punct_bang_orule)
+
+#### In Ace
+
+    generation-ignore-lexemes := "../lkb/nogen-lex.set".
+    generation-ignore-rules   := "../lkb/nogen-rules.set".
 
 # Other Notes
 
