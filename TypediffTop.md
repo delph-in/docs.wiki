@@ -10,8 +10,8 @@ find Typediff useful, feedback on your particular use case and how you
 used Typediff would be very much appreciated.
 
 A live installation of Typediff can be found
-[here](http://hum.csse.unimelb.edu.au/grammalytics/typediff), which
-currently supports the following grammars:
+[here](http://hum.csse.unimelb.edu.au/typediff/), which currently
+supports the following grammars:
 
 -   [ERG](http://www.delph-in.net/erg/)
 
