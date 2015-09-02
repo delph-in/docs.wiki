@@ -218,6 +218,10 @@ foo$\_i$. However this can cause errors such as ! TeX capacity exceeded,
 sorry \[parameter stack size=10000\]. You can turn off the \\automath
 feature by putting \\noautomath in your preamble.
 
+The gb4e package is incompatible with the beamer class. A more modern
+package providing the same features as gb4e, but also compatible with
+beamer, is expex.
+
 # Tables
 
 The default support for creating tables in LaTeX is not optimal and much
