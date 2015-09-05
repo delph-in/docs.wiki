@@ -274,7 +274,7 @@ becomes:
           Single rules     &  X     &   \LL
     }
 
-## Tables of numbers
+## Tables of Numbers
 
 In our line of work, tables of numbers are quite frequent. In
 particular, tables of decimal numbers are very common. Ideally, this
@@ -314,7 +314,7 @@ overlong S\[...\] spec. For centered numbers, the table-\* options to
 \\sisetup and the S specifier can be omitted. For chapter and verse on
 this (and many other neat features), see the siunitx documentation.
 
-# Squeezing under the page limit
+# Squeezing under the Page Limit
 
 A well-known tribulation in academia is the dreaded page limit.
 Sometimes, you just have too much to say and not quite enough space on
