@@ -144,6 +144,8 @@ are highly incomplete and may at this point contain only notes.\]
 
 -   [Relational nouns](ErgSemantics_RelationalNouns)
 
+-   Idioms
+
 # Quasi-Semantic Phenomena
 
 These are phenomena which are (currently) reflected in the MRS, but
