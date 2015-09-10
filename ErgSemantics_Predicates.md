@@ -15,6 +15,8 @@ E.g. compound, unspec\_loc, etc. ... somehow, all the way down to the
 prepositions, e.g. directional vs. stative readings of *She jumped in
 the water.*
 
+# Modal Operators
+
 # More Information
 
 -   [ErgSemantics](ErgSemantics) main page
