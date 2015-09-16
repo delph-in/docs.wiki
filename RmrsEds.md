@@ -15,7 +15,9 @@ treebanking ([Oepen & Lønning,
 2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
 for example; features encoding co-occurence of semantic predicates in
 parse disambiguation ([Fujita, et al.,
-2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); granular
+2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); generative
+probability models for semantic transfer ([Oepen, et al.,
+2007](http://www.velldal.net/erik/pubs/OepVelLon07.pdf)); granular
 semantic parser evaluation ([Dridan & Oepen,
 2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); further
 reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
@@ -23,9 +25,10 @@ reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
 in Wikipedia-scale semantic networks ([Kouylekov & Oepen,
 2014](http://www.aclweb.org/anthology/C14-2020)); or inference-based
 textual entailment ([Lien & Kouylekov,
-2015](http://www.aclweb.org/anthology/W15-2205)). Outside of DELPH-IN,
-applications of EDS (or its reduction into bi-lexical dependencies) like
-the experiments of [Jones, et al.
+2015](http://www.aclweb.org/anthology/W15-2205)).
+
+Outside of DELPH-IN, applications of EDS (or its reduction into
+bi-lexical dependencies) like the experiments of [Jones, et al.
 (2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf) suggest a
 growing community interest in parsing into graph-shaped target
 representations. For example, this is seen in the inclusion of
