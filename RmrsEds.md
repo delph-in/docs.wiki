@@ -4,12 +4,14 @@ This page provides some semi-formal and semi-technical background on
 what are called *Elementary Dependency Structures* (EDS, or at times
 also EDs), a reduction of full MRS formulae to a variable-free form,
 i.e. a semantic dependency graph. The original motivation for this
-representation was ease of downstream processing (for an information
-extraction application, say), but EDS since its 2002 inception has found
-a number of DELPH-IN-internal applications, typically where it is
-desirable to 'break down' a full meaning representation into relevant,
-variable-free component pieces: designing so-called discriminants for
-semantics-based treebanking ([Oepen & Lønning,
+representation was ease of downstream processing, for an information
+extraction application, say.
+
+EDS since its 2002 inception has found a broader range of
+DELPH-IN-internal applications, typically where it is desirable to
+'break down' a full meaning representation into relevant, variable-free
+component pieces: designing so-called discriminants for semantics-based
+treebanking ([Oepen & Lønning,
 2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
 for example; features encoding co-occurence of semantic predicates in
 parse disambiguation ([Fujita, et al.,
@@ -17,8 +19,10 @@ parse disambiguation ([Fujita, et al.,
 semantic parser evaluation ([Dridan & Oepen,
 2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); further
 reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
-2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)); or
-inference-based textual entailment ([Lien & Kouylekov,
+2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)); efficient search
+in Wikipedia-scale semantic networks ([Kouylekov & Oepen,
+2014](http://www.aclweb.org/anthology/C14-2020)); or inference-based
+textual entailment ([Lien & Kouylekov,
 2015](http://www.aclweb.org/anthology/W15-2205)). Outside of DELPH-IN,
 applications of EDS (or its reduction into bi-lexical dependencies) like
 the experiments of [Jones, et al.
