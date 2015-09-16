@@ -34,6 +34,8 @@ asterisk), so as to not interfere with access control.
 
 -   [ChrisCurtis](ChrisCurtis)
 
+-   [LaurieDermer](/LaurieDermer)
+
 -   [RebeccaDridan](RebeccaDridan)
 
 -   [GuyEmerson](GuyEmerson)
