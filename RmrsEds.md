@@ -15,17 +15,20 @@ for example; features encoding co-occurence of semantic predicates in
 parse disambiguation ([Fujita, et al.,
 2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); granular
 semantic parser evaluation ([Dridan & Oepen,
-2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); or further
+2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); further
 reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
-2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)). Outside of
-DELPH-IN, applications of EDS (or its reduction into bi-lexical
-dependencies) like the experiments of [Jones, et al.
+2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)); or
+inference-based textual entailment ([Lien & Kouylekov,
+2015](http://www.aclweb.org/anthology/W15-2205)). Outside of DELPH-IN,
+applications of EDS (or its reduction into bi-lexical dependencies) like
+the experiments of [Jones, et al.
 (2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf) suggest a
 growing community interest in parsing into graph-shaped target
 representations. For example, this is seen in the inclusion of
 EDS-derived bi-lexical dependencies in [Task
-8](http://alt.qcri.org/semeval2014/task8/) of the 2014 SemEval
-Conference.
+8](http://alt.qcri.org/semeval2014/task8/) and [Task
+18](http://alt.qcri.org/semeval2015/task18/) at the 2014 and 2015
+SemEval Conferences, respectively.
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
