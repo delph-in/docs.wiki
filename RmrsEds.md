@@ -23,7 +23,9 @@ semantic parser evaluation ([Dridan & Oepen,
 reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
 2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)); efficient search
 in Wikipedia-scale semantic networks ([Kouylekov & Oepen,
-2014](http://www.aclweb.org/anthology/C14-2020)); or inference-based
+2014](http://www.aclweb.org/anthology/C14-2020)); estimating
+inter-annotator agreement ([Bender, et al.,
+2015](http://www.aclweb.org/anthology/W15-0128)); or inference-based
 textual entailment ([Lien & Kouylekov,
 2015](http://www.aclweb.org/anthology/W15-2205)).
 
