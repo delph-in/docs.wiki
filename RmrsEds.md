@@ -18,9 +18,14 @@ parse disambiguation ([Fujita, et al.,
 2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); generative
 probability models for semantic transfer ([Oepen, et al.,
 2007](http://www.velldal.net/erik/pubs/OepVelLon07.pdf)); granular
-semantic parser evaluation ([Dridan & Oepen,
-2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf)); further
-reduction into bi-lexical semantic dependencies ([Ivanova, et al.,
+semantic parser evaluation ([Dridan,
+2009](http://www.dridan.com/research/papers/dridan-phdthesis.pdf);
+[Dridan & Oepen,
+2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf); [MacKinlay,
+et al., 2011](http://www.dridan.com/research/papers/rolc-xd.pdf);
+[MacKinlay, et al., 2012](http://www.aclweb.org/anthology/S12-1031);
+inter alios); further reduction into bi-lexical semantic dependencies
+([Ivanova, et al.,
 2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)); efficient search
 in Wikipedia-scale semantic networks ([Kouylekov & Oepen,
 2014](http://www.aclweb.org/anthology/C14-2020)); estimating
