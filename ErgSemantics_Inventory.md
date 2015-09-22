@@ -89,13 +89,13 @@ lexical types).
 
 -   Passive: ‘parg\_d’
 
--   Prefixes expressing intersective modifiers: ‘\_co-\_a\_with’,
+-   Intersective-Modifier Prefixes: ‘\_co-\_a\_with’,
     ‘\_counter-\_a\_anti’, ‘\_mis-\_a\_error’, ‘\_pre-\_a\_ante’,
     ‘\_re-\_a\_again’, ‘\_un-\_a\_rvrs’
 
--   Prefixes expressing scopal modifiers:
+-   Scopal-Modifier Prefixes:
 
--   Tag questions: ‘id’, ‘ne\_x’
+-   Tag Questions: ‘id’, ‘ne\_x’
 
 -   [Time Expressions](ErgSemantics_TimeExpressions): ‘of\_p’
     ‘def\_explicit\_q’ ‘def\_implicit\_q’ (‘June third’, ‘Tuesday
