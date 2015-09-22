@@ -38,9 +38,6 @@ with identical (or very similar) synopses.
 
 -   [Coordination](ErgSemantics_Coordination): ‘conj’
 
--   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
-    ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
-
 -   [Foreign Expressions](ErgSemantics_ForeignExpressions): ‘fw\_seq’
 
 -   [Fragments](ErgSemantics_Fragments): ‘unknown’
@@ -85,11 +82,16 @@ with identical (or very similar) synopses.
 
 # Semantic Phenomena Derived from Lexical Rules
 
--   Tag questions: ‘id’, ‘ne\_x’
+-   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
+    ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
+
+-   Passive: ‘parg\_d’
+
 -   Semantically adverbial verbal prefixes: ‘\_co-\_a\_with’,
     ‘\_counter-\_a\_anti’, ‘\_mis-\_a\_error’, ‘\_pre-\_a\_ante’,
     ‘\_re-\_a\_again’, ‘\_un-\_a\_rvrs’
--   Passive: ‘parg\_d’
+
+-   Tag questions: ‘id’, ‘ne\_x’
 
 # Approximation of Phenomenon Inventory from Lexical Types
 
