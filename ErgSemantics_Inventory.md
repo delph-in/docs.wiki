@@ -89,9 +89,11 @@ lexical types).
 
 -   Passive: ‘parg\_d’
 
--   Semantically adverbial verbal prefixes: ‘\_co-\_a\_with’,
+-   Prefixes expressing intersective modifiers: ‘\_co-\_a\_with’,
     ‘\_counter-\_a\_anti’, ‘\_mis-\_a\_error’, ‘\_pre-\_a\_ante’,
     ‘\_re-\_a\_again’, ‘\_un-\_a\_rvrs’
+
+-   Prefixes expressing scopal modifiers:
 
 -   Tag questions: ‘id’, ‘ne\_x’
 
