@@ -7,13 +7,21 @@
 
 Time expressions in English exhibit a wide range of idiosyncracies, both
 lexical and syntactic, but also conform to several sub-regularities
-which the grammar captures in the form of lexical rules. Two of these
-lexical rules have semantic effects, illustrated in the examples above.
-Both rules relate a lexical entry for a name of a month or a day-of-week
-to a derived entry which supplies two quantifiers, to bind the instance
-variables of the name's predicate and the neighboring word's predicate,
-and also a two-place of\_p relation linking the inherent arguments of
-these two predicates.
+which the grammar captures and normalizes to a high degree. Time
+expressions in the ERG encompass, among others, day and month names
+(*Tuesday*, *June*), days of the month (*the third*), season and holiday
+names (*Spring*, *Easter*), times of day (*morning*), and numbered hours
+and minutes (*ten past four*, *four fifty*). From these building blocks,
+complex time expressions can be derived in a number of ways, where the
+grammar aims to assign parallel semantics to different syntactic
+constructions where they are close parapraphses
+
+Two of these lexical rules have semantic effects, illustrated in the
+examples above. Both rules relate a lexical entry for a name of a month
+or a day-of-week to a derived entry which supplies two quantifiers, to
+bind the instance variables of the name's predicate and the neighboring
+word's predicate, and also a two-place of\_p relation linking the
+inherent arguments of these two predicates.
 
 One lexical rule, used for e.g. *Tuesday* in *Tuesday morning*, relates
 a lexical entry for the name of a day of the week to the derived entry
@@ -64,6 +72,12 @@ variants with an overt of-PP, as illustrated above.
 It might be worthwhile to further minimize the differences between the
 pairs of paraphrases, by replacing the def\_implicit\_q predicate with
 proper\_q.
+
+I believe we should greatly extend our test suite for this phenomenon;
+time expressions are well worked out in the ERG, and there is a
+non-trivial price we pay for (almost) always aiming to disambiguate
+different usages of, for example, numbers. At the same time, normalizing
+time expressions is important to many applications.
 
 # Open Questions
 
