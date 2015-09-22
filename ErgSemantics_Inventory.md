@@ -76,11 +76,13 @@ with identical (or very similar) synopses.
 -   [Quasi-Modal Infinitivals](ErgSemantics_QuasiModalInfinitivals):
     ‘eventuality’
 
--   [Time Expressions](ErgSemantics_TimeExpressions): ‘of\_p’
-    ‘def\_explicit\_q’ ‘def\_implicit\_q’ (‘June third’, ‘Tuesday
-    afternoon’)
-
 # Semantic Phenomena Derived from Lexical Rules
+
+Some of the phenomena listed under ‘Semantic Phenomena Derived from
+Constructions’ above are also instantiated, in some instances, by
+lexical rules. This section list those phenomena that are instantiated
+by lexical rules and not phrasal constructions (though possibly also by
+lexical types).
 
 -   [Ellipsis](ErgSemantics_Ellipsis): ‘ellipsis\_ref’ (‘Can I?’),
     ‘ellipsis\_expl’ (‘There's sun, isn't there?’)
@@ -92,6 +94,10 @@ with identical (or very similar) synopses.
     ‘\_re-\_a\_again’, ‘\_un-\_a\_rvrs’
 
 -   Tag questions: ‘id’, ‘ne\_x’
+
+-   [Time Expressions](ErgSemantics_TimeExpressions): ‘of\_p’
+    ‘def\_explicit\_q’ ‘def\_implicit\_q’ (‘June third’, ‘Tuesday
+    afternoon’)
 
 # Approximation of Phenomenon Inventory from Lexical Types
 
