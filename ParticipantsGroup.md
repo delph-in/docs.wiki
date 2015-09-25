@@ -6,6 +6,8 @@ asterisk), so as to not interfere with access control.
 
 -   [LarsAhrenberg](/LarsAhrenberg)
 
+-   [TaliAradGreshler](TaliAradGreshler)
+
 -   [TaniaAvgustinova](TaniaAvgustinova)
 
 -   [TimBaldwin](TimBaldwin)
@@ -57,6 +59,8 @@ asterisk), so as to not interfere with access control.
 -   [FabiolaHenri](/FabiolaHenri)
 
 -   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
