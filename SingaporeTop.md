@@ -127,3 +127,6 @@ It is pretty much always hot and sticky.
 -   [David Inman's
     photos](https://davidinman.smugmug.com/Singapore-DELPHIN/) Password:
     nanyang
+
+-   [Chris Curtis's
+    photos](https://www.flickr.com/photos/135722802@N07/albums)
