@@ -1,8 +1,7 @@
 This page contains some notes on the lexical types used in Jacy.
 
 There is also an [on-line
-database](/%5Bhttp%3A//pc1.ku-ntt-unet.ocn.ne.jp/%7Ehashimoto/lextypedb/)\].
-The password protection will be removed as soon as we can.
+database](http://compling.hss.ntu.edu.sg/ltdb/Jacy_1301/).
 
 ## Postpositions
 
