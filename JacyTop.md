@@ -51,7 +51,9 @@ EUC-JP byte offsets to Unicode character counts.
 -   A presentation explaining grammar fundamentals can be downloaded
     (<http://www.delph-in.net/jacy/jacy.pdf>).
 
--   There is some on-line documentation available at [JacyDoc](JacyDoc).
+-   There is some on-line documentation available at [JacyDoc](JacyDoc)
+    (including the [linguistic type database
+    (LTDB)](http://compling.hss.ntu.edu.sg/ltdb/Jacy_1301/)).
 
 -   Instructions for installation are at
     [JacyInstallation](JacyInstallation).
