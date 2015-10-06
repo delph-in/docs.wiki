@@ -1,0 +1,12 @@
+In light of the success of the
+[LinguistisAnalaysisDesignSingapore](/LinguistisAnalaysisDesignSingapore)
+sessions between the Summit and HPSG this year, some of us from the
+Pacific Rim are proposing to see whether that same lively discussion can
+be achieved using online video chat (Google Hangouts). This page will
+serve as a central location for links to problem statements and notes
+from the LAD sessions.
+
+-   1st session: RMRS in the Lushootseed grammar, led by
+    [JoshuaCrowgey](JoshuaCrowgey)
+
+    -   Wednesday, October 21st 23:00 UTC/GMT
