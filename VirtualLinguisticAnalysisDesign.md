@@ -1,5 +1,5 @@
 In light of the success of the
-[LinguisticAnalaysisDesignSingapore](/LinguisticAnalaysisDesignSingapore)
+[LinguisticAnalysisDesignSingapore](LinguisticAnalysisDesignSingapore)
 sessions between the Summit and HPSG this year, some of us from the
 Pacific Rim are proposing to see whether that same lively discussion can
 be achieved using online video chat (Google Hangouts). This page will
