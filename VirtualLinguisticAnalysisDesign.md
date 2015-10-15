@@ -6,7 +6,8 @@ be achieved using online video chat (Google Hangouts). This page will
 serve as a central location for links to problem statements and notes
 from the LAD sessions.
 
--   1st session: RMRS in the Lushootseed grammar, led by
+-   1st session: [RMRS in the Lushootseed
+    grammar](LADLushootseedSemantics), led by
     [JoshuaCrowgey](JoshuaCrowgey)
 
     -   Wednesday, October 21st 23:00 UTC/GMT
