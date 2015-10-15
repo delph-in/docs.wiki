@@ -10,19 +10,22 @@ The grammar will be available for download soon.
 
 Here is a good introduction to HeGram:
 
-<http://lingo.stanford.edu/delphin2015/HeGram_DELPH-IN_slides.pdf>
+[Introducing
+HeGram](http://lingo.stanford.edu/delphin2015/HeGram_DELPH-IN_slides.pdf)
 
 HeGram also covers a variety of verbal multi-word expressions:
 
-<http://typo.uni-konstanz.de/parseme/images/Meeting/2015-03-19-Malta-meeting/WG1-WG2-HERZIG-MELNIK-WINTNER-poster.pdf>
+[HeGram MWEs
+poster](http://typo.uni-konstanz.de/parseme/images/Meeting/2015-03-19-Malta-meeting/WG1-WG2-HERZIG-MELNIK-WINTNER-poster.pdf)
 
-<http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/hamw.pdf>.
+[HeGram MWEs in HPSG
+proceedings](http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/hamw.pdf)
 
 [AraGram](AraGram) is an HPSG grammar of Modern Standard Arabic which is
 being developed in parallel to HeGram:
 
-<http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/ahmw.pdf>
-.
+[Parallel development of HeGram and AraGram in HPSG
+proceedings](http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/ahmw.pdf)
 
 Current developers of HeGram are:
 
