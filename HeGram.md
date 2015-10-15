@@ -29,6 +29,7 @@ proceedings](http://web.stanford.edu/group/cslipublications/cslipublications/HPS
 
 Current developers of HeGram are:
 
+-   Shuly Wintner
 -   Nurit Melnik
 -   Livnat Herzig Sheinfux
 -   Tali Arad Greshler
