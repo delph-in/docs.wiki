@@ -1,7 +1,3 @@
--   [AsbjornBrandeland](/AsbjornBrandeland)
-
--   [AsbjørnBrændeland](/Asbj%C3%B8rnBr%C3%A6ndeland)
-
 -   [RebeccaDridan](RebeccaDridan)
 
 -   [DanFlickinger](DanFlickinger)
@@ -13,6 +9,8 @@
 -   [AngelinaIvanova](AngelinaIvanova)
 
 -   [MilenKouylekov](/MilenKouylekov)
+
+-   [AndreyKutuzov](/AndreyKutuzov)
 
 -   [EmanueleLapponi](/EmanueleLapponi)
 
@@ -37,7 +35,3 @@
 -   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
 -   [ErikVelldal](ErikVelldal)
-
--   [GisleYtrestol](/GisleYtrestol)
-
--   [GisleYtrestøl](/GisleYtrest%C3%B8l)
