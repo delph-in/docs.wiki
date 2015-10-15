@@ -1,0 +1,3 @@
+Coming soon ...
+
+data and notes for Lushootseed Semantics LAD session.
