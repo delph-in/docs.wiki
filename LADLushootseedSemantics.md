@@ -19,3 +19,16 @@ data and notes for Lushootseed Semantics LAD session.
 -   Beck, David. (1996). [Transitivity and causation in Lushootseed
     morphology](http://www.ualberta.ca/~dbeck/CAUS.pdf). Canadian
     Journal of Linguistics 41, 109–140.
+
+-   Dowty, David (1989). "On the Semantic Content of the Notion of
+    'Thematic Role'" In Gennaro Chierchia, Barbara H. Partee, and
+    Raymond Tuner (eds.), *Properties, Types and Meaning, II*. pp
+    69--129
+
+-   Dowty, David (1990). 1990. ["Thematic Proto-Roles and Argument
+    Selection"](http://www.ling.ohio-state.edu//~dowty/trld-pdf/).
+    Language. Vol. 67, No. 3, pp. 547--619
+
+-   Parsons, Parsons, Terrence (1995). [Thematic Relations and
+    Arguments](http://www.jstor.org/stable/4178917?seq=1#page_scan_tab_contents).
+    Linguistic Inquiry. Vol. 26, No. 4 (Autumn, 1995), pp. 635-662
