@@ -20,6 +20,10 @@ data and notes for Lushootseed Semantics LAD session.
     morphology](http://www.ualberta.ca/~dbeck/CAUS.pdf). Canadian
     Journal of Linguistics 41, 109–140.
 
+-   Davidson, Donald. (1967). "The Logical Form of Action Sentences". In
+    Nicholas Rescher (ed.), *The Logic of Decision and Action*.
+    University of Pittsburgh Press, pp. 81--95.
+
 -   Dowty, David (1989). "On the Semantic Content of the Notion of
     'Thematic Role'" In Gennaro Chierchia, Barbara H. Partee, and
     Raymond Tuner (eds.), *Properties, Types and Meaning, II*. pp
