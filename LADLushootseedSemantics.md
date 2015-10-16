@@ -1,8 +1,22 @@
-Coming soon ...
+## All Transitives are Derived
 
-data and notes for Lushootseed Semantics LAD session.
+Lushootseed is a Central Salishan language spoken in the Puget Sound
+region of what is now Washington State, USA. One hypothesis about
+Salishan languages is that all verb roots are intransitive
+(Intransitivity Hypothesis; Davis and Matthewson, 2009), the corollary
+is that all transitive verbs are derived. This phenomenon brings up
+questions about how to perspicaciously model the semantic reflexion of
+such transitivization processes: should we provide structures which
+build up transitive predicates hand-in-hand with the morphological rules
+which derive them from intransitive bases? Or should we "swap out" one
+predicate for another in the application of transitivizing lexical
+rules? RMRS (CITATION NEEDED) may provide a way to model the
+compositional structure of transitivizing lexical rules in a
+typed-feature structure based grammar. The purpose of this session is to
+present some data which motivate the use of RMRS and to discuss the
+application of RMRS principles in this context.
 
----
+## RMRS
 
 ## References
 
@@ -24,6 +38,9 @@ data and notes for Lushootseed Semantics LAD session.
     Nicholas Rescher (ed.), *The Logic of Decision and Action*.
     University of Pittsburgh Press, pp. 81--95.
 
+-   Davis, Henry and Matthewson, Lisa. (2009). TITLE OF ARTICLE HERE.
+    'Language and Linguistics Compass' REST OF CITATION HERE
+
 -   Dowty, David (1989). "On the Semantic Content of the Notion of
     'Thematic Role'" In Gennaro Chierchia, Barbara H. Partee, and
     Raymond Tuner (eds.), *Properties, Types and Meaning, II*. pp
@@ -32,6 +49,12 @@ data and notes for Lushootseed Semantics LAD session.
 -   Dowty, David (1990). 1990. ["Thematic Proto-Roles and Argument
     Selection"](http://www.ling.ohio-state.edu//~dowty/trld-pdf/).
     Language. Vol. 67, No. 3, pp. 547--619
+
+-   Hess, Thom. (1993) "A schema for the presentation of Lushootseed
+    verb stems". 'American Indian Linguistics and Ethnography in Honor
+    of Laurence C. Thompson', University of Montana Occasional Papers on
+    Linguistics no. 10, ed. by Anthony Mattina, and Timothy Montler,
+    113–27. Missoula, MT: University of Montana.
 
 -   Parsons, Parsons, Terrence (1995). [Thematic Relations and
     Arguments](http://www.jstor.org/stable/4178917?seq=1#page_scan_tab_contents).
