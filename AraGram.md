@@ -14,7 +14,9 @@ proceedings](http://web.stanford.edu/group/cslipublications/cslipublications/HPS
 
 AraGram was developed based on [HeGram](HeGram), an HPSG grammar of
 Modern Hebrew, and the two grammars are currently being developed in
-parallel. Here is a good introduction to [HeGram](HeGram):
+parallel.
+
+Here is a good introduction to [HeGram](HeGram):
 
 [Introducing
 HeGram](http://lingo.stanford.edu/delphin2015/HeGram_DELPH-IN_slides.pdf)
