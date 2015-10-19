@@ -16,7 +16,16 @@ typed-feature structure based grammar. The purpose of this session is to
 present some data which motivate the use of RMRS and to discuss the
 application of RMRS principles in this context.
 
+Quoting Beck (2009):
+
+-   What are transitive verbs in most languages are derived from a large
+    set of monovalent patient-oriented (Hess 1995) radicals whose
+    syntactic subject expresses the semantic PATIENT or ENDPOINT of an
+    event rather than the AGENT. Consider (1):
+
 ## RMRS
+
+## Data
 
 ## References
 
