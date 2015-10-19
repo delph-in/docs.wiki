@@ -23,18 +23,24 @@ Quoting Beck (2009):
     syntactic subject expresses the semantic PATIENT or ENDPOINT of an
     event rather than the AGENT. Consider (1):
 
-<!-- -->
+          1. a. ʔuɬič̓ čəd.
+                ʔu-ɬič̓ čəd
+                PFV-be.cut 1SG.SUB
+                `I got cut with a knife.'
+             b. ʔuɬič̓id čəd tə sqʷiqʷali
+                ʔu-ɬič̓i-t čəd tə sqʷiqʷali
+                PFV-be.cut-ICS 1SG.SUB INDEF hay
+                ‘I started to cut hay (with a blade)’
 
-    1. a. ʔuɬič̓ čəd.
-          ʔu-ɬič̓ čəd
-          PFV-be.cut 1SG.SUB
-          `I got cut with a knife.'
-       b. ʔuɬič̓id čəd tə sqʷiqʷali
-          ʔu-ɬič̓i-t čəd tə sqʷiqʷali
-          PFV-be.cut-ICS 1SG.SUB INDEF hay
-          ‘I started to cut hay (with a blade)’
+    (Bates, Hess & Hilbert 1994: 146)
 
--   (Bates, Hess & Hilbert 1994: 146)
+-   √ɬic̓ ‘be cut (with a knife)’—in spite of expressing an event high on
+    the scale of semantic transitivity (Hopper & Thompson 1980)—can take
+    only a single syntactic argument, a subject expressing the PATIENT
+    of the event
+
+-   to express an AGENT, it is necessary to apply a valency-increasing
+    suffix such as the internal causative -t
 
 ## RMRS
 
