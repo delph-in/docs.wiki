@@ -23,11 +23,27 @@ Quoting Beck (2009):
     syntactic subject expresses the semantic PATIENT or ENDPOINT of an
     event rather than the AGENT. Consider (1):
 
+<!-- -->
+
+    1. a. ʔuɬič̓ čəd.
+          ʔu-ɬič̓ čəd
+          PFV-be.cut 1SG.SUB
+          `I got cut with a knife.'
+       b. ʔuɬič̓id čəd tə sqʷiqʷali
+          ʔu-ɬič̓i-t čəd tə sqʷiqʷali
+          PFV-be.cut-ICS 1SG.SUB INDEF hay
+          ‘I started to cut hay (with a blade)’
+
+-   (Bates, Hess & Hilbert 1994: 146)
+
 ## RMRS
 
 ## Data
 
 ## References
+
+-   Bates, Dawn and Hess, Thom and Hilbert, Vi (1994). Lushootseed
+    Dictionary
 
 -   Beck, David. (2009). [A taxonomy and typology of Lushootseed
     valency-increasing
