@@ -126,26 +126,38 @@ Parsons-style decomposition of the arity such that:
 
 Under this sort of system, (1a) looks like this:
 
-\[ \_ɬič̓\_v\_rel,
+-   \[ \_ɬič̓\_v\_rel,
+    -   ARG0 e0 \],
 
--   ARG0 e0
-
-\], \[ \_patient\_rel,
-
--   ARG0 e0, ARG1 x0 \[ PNG 1sg \]
-
-\]
+    \[ \_patient\_rel,
+    -   ARG0 e0, ARG1 x0 \[ PNG 1sg \] \]
 
 And (1b) looks almost exactly the same, but with the x0 being 3sg (some
 hay), and with one further REL added:
 
-\[ \_agent\_rel
+-   \[ \_agent\_rel
+    -   ARG0 e0, ARG1 x1 \[ PNG 1sg \] \]
 
--   ARG0 e0, ARG1 x1 \[ PNG 1sg \]
-
-\]
+In fact, our DELPH-IN formalism already has a precident for treating
+argument relations as predicates a la Parsons, this is called
+R(obust)MRS (\[<http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf>\]).
 
 ## RMRS
+
+Copestake motivates RMRS as an MRS variant which is amenable to encoding
+the output of shallow processing (such as POS tagging) in a notion which
+is compatible with information from a deep grammar. The idea is that if
+you can write default rules which map POS tags onto semantic types, but
+one of the principle things you're missing in that scenario is the arity
+of the predicate for a given item. Parsons-style reification of argument
+relations as predicate names allows bare predicate names to be monads,
+predicated of an event variable and nothing more. RMRS then allows for
+syntactic depenedencies to further predicate syntactic argument
+relations on that event, just in case you have a tool for finding them.
+Essentially, RMRS allows for underspecification of predicate-arity in
+this way. Although the motivation is different here, for Lushootseed, an
+underspecification of predicate arity allows that intransitive roots can
+their derived transitive variants share a predicate type.
 
 ## Data
 
