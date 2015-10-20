@@ -18,6 +18,8 @@ application of RMRS principles in this context.
 
 Quoting Beck (2009):
 
+"""
+
 -   What are transitive verbs in most languages are derived from a large
     set of monovalent patient-oriented (Hess 1995) radicals whose
     syntactic subject expresses the semantic PATIENT or ENDPOINT of an
@@ -41,6 +43,107 @@ Quoting Beck (2009):
 
 -   to express an AGENT, it is necessary to apply a valency-increasing
     suffix such as the internal causative -t
+
+"""
+
+So, the Lushootseed lexicon has many such pairs of alternants where an
+underived verb has a single argument which seems to correspond most
+closely with what Dowty called proto-patient, and a derived transitive
+where both an argument in correspondence with proto-agent appears as
+well as one corresponding to proto-patient. This leads to questions
+about representations in MRS. One choice is to list the two verbs
+separately in a lexicon which is based on stems after derviational
+suffixes have applied:
+
+    ɬič̓=: intransitive-lex-item &
+      [ STEM < "ɬič̓">,
+        SYNSEM.LKEYS.KEYREL.PRED "_ɬič̓_v_be.cut_rel" ].
+
+    ɬič̓id =: transitive-lex-item & 
+      [ STEM < "ɬič̓id">,
+        SYNSEM.LKEYS.KEYREL.PRED "_ɬič̓id_v_be.cut_rel" ].
+
+where
+
+    intransitive-lex-item := basic-one-arg-no-hcons & basic-icons-lex-item &
+      [ ARG-ST < [ LOCAL.CONT.HOOK [ INDEX ref-ind & #ind,
+                                     ICONS-KEY.IARG1 #clause ] ] >,
+        SYNSEM [ LKEYS.KEYREL.ARG1 #ind,
+        LOCAL.CONT.HOOK.CLAUSE-KEY #clause ] ].
+
+    transitive-lex-item := basic-two-arg-no-hcons & basic-icons-lex-item &
+       [ ARG-ST < [ LOCAL.CONT.HOOK [ INDEX ref-ind & #ind1,
+                                      ICONS-KEY.IARG1 #clause ] ],
+                  [ LOCAL.CONT.HOOK [ INDEX ref-ind & #ind2,
+                                      ICONS-KEY.IARG1 #clause ] ] >,
+         SYNSEM [ LKEYS.KEYREL [ ARG1 #ind1,
+                                 ARG2 #ind2 ],
+                  LOCAL.CONT.HOOK.CLAUSE-KEY #clause ] ].
+
+But this misses the generalization that the event-type denoted by
+\_ɬič̓\_v\_be.cut\_rel and \_ɬič̓id\_v\_be.cut\_rel are linguistically the
+same, we have two predicate strings which refer to the same event type
+but with different argument structures, ie, we've packed a syntactic
+dependency into a semantic predicate name.
+
+Another option would be to treat the transitivizer in a way similar to
+the ERG's treatment of periphrastic causatives. In this scenario, the
+transitivizing lex rules add a \_cause\_x\_rel. Traditionally, this
+\_cause\_x\_rel has its own characteristic variable, and then takes two
+further args, one corresponding to the CAUSER (perhaps something like a
+proto-agent), the other will be the characteristic (event) variable of
+the root. Under this sort of analysis, a verb like ɬič̓id would have
+semantics:
+
+RELS:
+
+-   \[ \_ɬič̓\_v\_be.cut\_rel,
+    -   ARG0 e0 ARG1 x0 \],
+
+    \[ \_cause\_x\_rel,
+    -   ARG0 e1 ARG1 e0 ARG2 x1 \]
+
+We want this to mean something like x1 cut x0 with a knife.
+
+One thing that stands out to me about this analysis is the "extra" e
+variable on the cause rel. That is, I don't yet see the motivation for
+this. I think one of the characteristics of the AGENT prototype is
+acting as a causer of an event. For example, the English verb "fell"
+means to cut down, but someone might argue that this is a morphological
+causative variant of "fall". The ERG demo gives \_fell\_v\_rel(e,x0,x1)
+for fell in "Sandy felled the tree". If we are happy to analyze English
+transitives as denoting a single event, I'm not convinced that the
+presence of a derivational affix in Lushootseed is motivation enough to
+warrant a proliferation of event variables in the Lushootseed grammar.
+
+A third idea for representing these structures comes from using
+Parsons-style decomposition of the arity such that:
+
+1.  RELS which introduce event variables are always monadic, they
+    predicate a string-label for the event and nothing more
+2.  RELS for AGENT,PATIENT,GOAL,etc are bivalent, their signatures being
+    something like this: REL-NAME(e,x).
+
+Under this sort of system, (1a) looks like this:
+
+\[ \_ɬič̓\_v\_rel,
+
+-   ARG0 e0
+
+\], \[ \_patient\_rel,
+
+-   ARG0 e0, ARG1 x0 \[ PNG 1sg \]
+
+\]
+
+And (1b) looks almost exactly the same, but with the x0 being 3sg (some
+hay), and with one further REL added:
+
+\[ \_agent\_rel
+
+-   ARG0 e0, ARG1 x1 \[ PNG 1sg \]
+
+\]
 
 ## RMRS
 
