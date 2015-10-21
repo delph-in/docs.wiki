@@ -138,9 +138,17 @@ hay), and with one further REL added:
 -   \[ \_agent\_rel
     -   ARG0 e0, ARG1 x1 \[ PNG 1sg \] \]
 
-In fact, our DELPH-IN formalism already has a precident for treating
+In fact, our DELPH-IN formalism already has a precedent for treating
 argument relations as predicates a la Parsons, this is called
 R(obust)MRS (\[<http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf>\]).
+In RMRS, thematic role names aren't used such as \_agent\_rel, but
+instead the predicate names which are used are the familiar ARGN types,
+a la Dowty's ordered-argument/proto-role (Dowty 1989, 1990). Here I
+hasten to comment that in interpreting these ordered argument relations,
+the lexical class of the verb has to be taken into account, Lushootseed
+also has unergative monovalent roots (Hess' agent-oriented radicals) in
+addition to the unaccusative ones like ɬič̓. There are few more examples
+down below.
 
 ## RMRS
 
@@ -152,12 +160,14 @@ one of the principle things you're missing in that scenario is the arity
 of the predicate for a given item. Parsons-style reification of argument
 relations as predicate names allows bare predicate names to be monads,
 predicated of an event variable and nothing more. RMRS then allows for
-syntactic depenedencies to further predicate syntactic argument
-relations on that event, just in case you have a tool for finding them.
+syntactic dependencies to further predicate syntactic argument relations
+on that event, just in case you have a tool for finding them.
 Essentially, RMRS allows for underspecification of predicate-arity in
 this way. Although the motivation is different here, for Lushootseed, an
 underspecification of predicate arity allows that intransitive roots can
 their derived transitive variants share a predicate type.
+
+With respect to descriptions of RMRS, I know of the manuscript
 
 ## Data
 
@@ -179,6 +189,12 @@ their derived transitive variants share a predicate type.
 -   Beck, David. (1996). [Transitivity and causation in Lushootseed
     morphology](http://www.ualberta.ca/~dbeck/CAUS.pdf). Canadian
     Journal of Linguistics 41, 109–140.
+
+-   Copestake, Ann (2009). Invited Talk: [Slacker Semantics: Why
+    Superficiality, Dependency and Avoidance of Commitment can be the
+    Right Way to Go](http://www.aclweb.org/anthology/E09-1001). In:
+    Proceedings of the 12th Conference of the European Chapter of the
+    ACL (EACL 2009), pages 1-9. Athens, Greece.
 
 -   Davidson, Donald. (1967). "The Logical Form of Action Sentences". In
     Nicholas Rescher (ed.), *The Logic of Decision and Action*.
