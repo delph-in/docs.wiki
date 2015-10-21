@@ -140,24 +140,29 @@ hay), and with one further REL added:
 
 In fact, our DELPH-IN formalism already has a precedent for treating
 argument relations as predicates a la Parsons, this is called
-R(obust)MRS (\[<http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf>\]).
-In RMRS, thematic role names aren't used such as \_agent\_rel, but
-instead the predicate names which are used are the familiar ARGN types,
-a la Dowty's ordered-argument/proto-role (Dowty 1989, 1990). Here I
-hasten to comment that in interpreting these ordered argument relations,
-the lexical class of the verb has to be taken into account, Lushootseed
-also has unergative monovalent roots (Hess' agent-oriented radicals) in
-addition to the unaccusative ones like ɬič̓. There are few more examples
-down below.
+R(obust)MRS. In RMRS, thematic role names aren't used such as
+\_agent\_rel, but instead the predicate names which are used are the
+familiar ARGN types, a la Dowty's ordered-argument/proto-role (Dowty
+1989, 1990). Here I hasten to comment that in interpreting these ordered
+argument relations, the lexical class of the verb has to be taken into
+account, Lushootseed also has unergative monovalent roots (Hess'
+agent-oriented radicals) in addition to the unaccusative ones like ɬič̓.
+There are few more examples down below. EDIT: the more I think about
+this, the less sure I am of the previous comment---perhaps independent
+of verb class, ARG1,2,3 should be proto-agent, proto-patient,
+proto-goal/location, etc. In this case, there will be verb which can
+only select for an ARG2, for example.
 
 ## RMRS
 
-Copestake motivates RMRS as an MRS variant which is amenable to encoding
-the output of shallow processing (such as POS tagging) in a notion which
-is compatible with information from a deep grammar. The idea is that if
-you can write default rules which map POS tags onto semantic types, but
-one of the principle things you're missing in that scenario is the arity
-of the predicate for a given item. Parsons-style reification of argument
+Copestake motivates RMRS (Draft on
+website:(\[<http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf>\],
+Copestake 2009) as an MRS variant which is amenable to encoding the
+output of shallow processing (such as POS tagging) in a notion which is
+compatible with information from a deep grammar. The idea is that if you
+can write default rules which map POS tags onto semantic types, but one
+of the principle things you're missing in that scenario is the arity of
+the predicate for a given item. Parsons-style reification of argument
 relations as predicate names allows bare predicate names to be monads,
 predicated of an event variable and nothing more. RMRS then allows for
 syntactic dependencies to further predicate syntactic argument relations
@@ -167,9 +172,131 @@ this way. Although the motivation is different here, for Lushootseed, an
 underspecification of predicate arity allows that intransitive roots can
 their derived transitive variants share a predicate type.
 
-With respect to descriptions of RMRS, I know of the manuscript
+Beyond the decomposition of predicate arity, yet connected to it, one
+thing which is different between the "standard" MRS and RMRS is that
+labels are required to be unique for each relation. Instead of using
+labels for conjunction at a particular node of the scope tree, RMRS adds
+explicit conjunction constraints to the representation. Each label,
+then, is used as the first argument to the ARGN\_REL predicates. Keeping
+with the idea that argNs are to be interpreted with respect to verb
+class (so arg1 on unaccusatives refers to a proto-patient) and
+continuing the example above using ɬič̓id, it seems like we'd have
+something like the following for "ɬič̓id čəd tə sqʷiqʷali" (I cut the hay
+(with a knife).)
 
-## Data
+    a0:_ɬič̓_v_rel(e1)
+    a2:_arg1_rel(a0, x3 [PNG 3sg])
+    a4:_arg2_rel(a0, x5 [PNG 1sg])
+
+One question which pops out to me here, is why should I use the label
+a0, as the thing passed into the first argument of the ARGN rels rather
+than the actual event variable 'e1' in the example directly above? It
+would seem that using the e variable would allow us to bring back in the
+explicit coordination using labels, as it's the fact that each label has
+to stand in for its predicate's argument as a reference point which
+forces the requirement that labels be unique.
+
+## Previous Work
+
+Beyond the descriptions of the RASP system in the Copestake papers and
+references therein, I would like to know if there are typed-feature
+structure grammars which have implemented RMRS. I've heard talk of an
+ERG branch which was using RMRS. Is this just an apocryphal tale? Are
+there versions of the LKB or PET which know what to do with in-g
+constraints when calculating the scope-machinery? For me, seeing some of
+this stuff in use would be very interesting and useful.
+
+## Further morphosyntax of Lushootseed transitives
+
+In addition to the "patient-oriented" roots discussed above, Lushootseed
+has agent-oriented roots. These can be used a base for deriving
+transitives with applicative morphology. Transitives derived from either
+type of root can only take a single full NP argument (termed the "direct
+argument" in Salishan studies), Lushootseed is notable for completely
+disallowing two direct NP arguments even for transitives. Thus:
+
+-   one argument or the other of a transitive is either null marked or
+    marked via morphology (object-marking suffixes) or marked via a
+    subject-clitic (the čəd seen in the examples above is such a clitic)
+
+Some further facts of the system are that
+
+-   third person singular is null in the subject-clitic series and in
+    the object-marking suffix series.
+-   if there is a full NP argument, and there is no object marking, the
+    NP argument is interpreted as the more PATIENT-like of two args
+-   if there is a full NP argument, and there is object marking, the NP
+    argument is interpreted as the more AGENT-like of the two args
+-   passivization reverses the interpretation
+
+Thus there are no sentences such as (two full NPs, even in a transitive
+verb):
+
+\*ʔuʔux̌ʷ-c ti č̓ač̓as tsi č̓ač̓as (intended: the boy went after the girl)
+
+But there are (subject marked with clitic):
+
+ʔuʔux̌ʷ-c čəxʷ ti č̓ač̓as I went after the girl
+
+And (object marked with morphology):
+
+ʔuʔux̌ʷ-c-bš ti č̓ač̓as The girl went after me
+
+Here are some further examples from Hess which show something of how
+causatives and applicatives are built from a couple of underlying root
+classes.
+
+From Hess (1973, 89--90)
+
+    ʔuʔux̌ʷ ti č̓ač̓as
+    The boy went
+
+    ʔugʷədil ti č̓ač̓as
+    The boy sat.
+
+    --
+
+    ʔuǰiq̓ ti č̓ač̓as
+    The boy drowned.
+
+    ʔubəč ti č̓ač̓as
+    The boy fell.
+
+    ʔuč̓axʷ ti č̓ač̓as
+    The boy got hit (by a branch while going through thick brush).
+
+    --
+    ʔuʔux̌ʷ-c
+    He went after someone.
+
+    ʔugʷədil-s
+    He sat next to someone
+    --
+
+    ʔuǰiq̓i-t
+    He immersed something.
+
+    ʔubəča-t
+    He set something down
+
+    --
+
+    ʔuč̓axʷa-t ti č̓ač̓as
+    He clubbed the boy.
+
+    ʔuʔux̌ʷ-c ti č̓ač̓as
+    He went after the boy.
+
+    ʔuʔux̌ʷ-c-bš
+    The boy went after me.
+
+A further note is that there are quite a few more types of causatives
+and applicatives which aren't discussed here. The language has a robust
+system in its lexicon for building out types of transitives in what
+seems to be an obviously grammaticised way. The fact that this system
+stands out so readily when looking at Lushootseed verb structure is one
+of the principle motivations for finding a semantic representation which
+can capture the combinatorics exhibited here.
 
 ## References
 
