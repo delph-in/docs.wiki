@@ -16,7 +16,7 @@ typed-feature structure based grammar. The purpose of this session is to
 present some data which motivate the use of RMRS and to discuss the
 application of RMRS principles in this context.
 
-Quoting Beck (2009):
+Quoting Beck (2009, 1--2):
 
 """
 
@@ -338,6 +338,9 @@ can capture the combinatorics exhibited here.
 -   Dowty, David (1990). 1990. ["Thematic Proto-Roles and Argument
     Selection"](http://www.ling.ohio-state.edu//~dowty/trld-pdf/).
     Language. Vol. 67, No. 3, pp. 547--619
+
+-   Hess, Thom (1973) "Agent in a Coast Salish Language". IJAL. Volume
+    39, No. 2.
 
 -   Hess, Thom. (1993) "A schema for the presentation of Lushootseed
     verb stems". 'American Indian Linguistics and Ethnography in Honor
