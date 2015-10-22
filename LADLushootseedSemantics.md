@@ -10,8 +10,8 @@ such transitivization processes: should we provide structures which
 build up transitive predicates hand-in-hand with the morphological rules
 which derive them from intransitive bases? Or should we "swap out" one
 predicate for another in the application of transitivizing lexical
-rules? RMRS (CITATION NEEDED) may provide a way to model the
-compositional structure of transitivizing lexical rules in a
+rules? RMRS (Copestake n.d.,Copestake 2009) may provide a way to model
+the compositional structure of transitivizing lexical rules in a
 typed-feature structure based grammar. The purpose of this session is to
 present some data which motivate the use of RMRS and to discuss the
 application of RMRS principles in this context.
@@ -155,22 +155,21 @@ only select for an ARG2, for example.
 
 ## RMRS
 
-Copestake motivates RMRS (Draft on
-website:(\[<http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf>\],
-Copestake 2009) as an MRS variant which is amenable to encoding the
-output of shallow processing (such as POS tagging) in a notion which is
-compatible with information from a deep grammar. The idea is that if you
-can write default rules which map POS tags onto semantic types, but one
-of the principle things you're missing in that scenario is the arity of
-the predicate for a given item. Parsons-style reification of argument
-relations as predicate names allows bare predicate names to be monads,
-predicated of an event variable and nothing more. RMRS then allows for
-syntactic dependencies to further predicate syntactic argument relations
-on that event, just in case you have a tool for finding them.
-Essentially, RMRS allows for underspecification of predicate-arity in
-this way. Although the motivation is different here, for Lushootseed, an
-underspecification of predicate arity allows that intransitive roots can
-their derived transitive variants share a predicate type.
+Copestake motivates RMRS (Copestake n.d., 2009) as an MRS variant which
+is amenable to encoding the output of shallow processing (such as POS
+tagging) in a notion which is compatible with information from a deep
+grammar. The idea is that if you can write default rules which map POS
+tags onto semantic types, but one of the principle things you're missing
+in that scenario is the arity of the predicate for a given item.
+Parsons-style reification of argument relations as predicate names
+allows bare predicate names to be monads, predicated of an event
+variable and nothing more. RMRS then allows for syntactic dependencies
+to further predicate syntactic argument relations on that event, just in
+case you have a tool for finding them. Essentially, RMRS allows for
+underspecification of predicate-arity in this way. Although the
+motivation is different here, for Lushootseed, an underspecification of
+predicate arity allows that intransitive roots can their derived
+transitive variants share a predicate type.
 
 Beyond the decomposition of predicate arity, yet connected to it, one
 thing which is different between the "standard" MRS and RMRS is that
@@ -316,6 +315,10 @@ can capture the combinatorics exhibited here.
 -   Beck, David. (1996). [Transitivity and causation in Lushootseed
     morphology](http://www.ualberta.ca/~dbeck/CAUS.pdf). Canadian
     Journal of Linguistics 41, 109–140.
+
+-   Copestake, Ann (n.d.) Draft on
+    website:(\[<http://www.cl.cam.ac.uk/~aac10/papers/rmrsdraft.pdf>\],
+    accessed 19 Oct 2015.
 
 -   Copestake, Ann (2009). Invited Talk: [Slacker Semantics: Why
     Superficiality, Dependency and Avoidance of Commitment can be the
