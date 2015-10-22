@@ -192,3 +192,6 @@ is probably only partial, and additional links are welcome.
     -   Some discussion of the idea of unifying EPs (to effectively
         suppress a second copy) in [Chinese A-not-A
         questions](LADChineseAnotA)
+
+-   [Virtual Linguistic Analysis Design session regarding Lushootseed
+    and RMRS](LADLushootseedSemantics), October 2015
