@@ -220,7 +220,7 @@ this stuff in use would be very interesting and useful.
     doesn't enforce label uniqueness (perhaps by passing around eNs
     rather than labels as predicate arguments)?
 
-=== Theoretical ==
+=== Theoretical ===
 
 1.  What's the \*semantic\* difference between an "e" and an "x"? Is a
     tacit assumption about the relationship of morphosyntax to semantics
