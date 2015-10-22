@@ -205,6 +205,36 @@ there versions of the LKB or PET which know what to do with in-g
 constraints when calculating the scope-machinery? For me, seeing some of
 this stuff in use would be very interesting and useful.
 
+## Summary of Questions for this Session
+
+### Practical
+
+1.  What collection of previous DELPH-IN work should I download and look
+    at for previous RMRS work?
+2.  What DELPH-IN tools are compatible with RMRS format?
+    1.  What subfeatures of particular DELPH-IN tools do or don't work
+        when using RMRS in Typed Feature Structures
+3.  Depending on the answers to the above, how do we actually write down
+    RMRS in TFS using TDL?
+4.  Is there any motivation to construct an MRS representation which
+    doesn't enforce label uniqueness (perhaps by passing around eNs
+    rather than labels as predicate arguments)?
+
+=== Theoretical ==
+
+1.  What's the \*semantic\* difference between an "e" and an "x"? Is a
+    tacit assumption about the relationship of morphosyntax to semantics
+    taken when saying that words of a given morphosyntactic class
+    introduce xs vs introducing es.
+2.  Given different classes of intransitive roots (unergatives whose
+    single arg is something like a proto-agent, and unacccusatives whose
+    single arg is something like proto-patient) does ARGN always map to
+    the same proto-role type or is interpretation verb-stem dependent?
+    If the former, ARGN seems like a shorthand for the
+    proto-role-labels, if the latter ARGN starts to seem like a stand-in
+    for the grammatical relation of SUBJ vs OBJ (or COMPS.FIRST).
+3.  ..
+
 ## Further morphosyntax of Lushootseed transitives
 
 In addition to the "patient-oriented" roots discussed above, Lushootseed
