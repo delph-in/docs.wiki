@@ -455,7 +455,16 @@ relation doesn't have its own *e*.
 Dan: Agree that there is a close connection between the two choices, but
 they do have consequences.
 
-Emily: We have examples in Japanese: FIXME
+Emily: We have examples in Japanese, from Manning, Sag and Iida 1998
+where adverbial modifiers can be interpreted as either modifying the
+cause relation or the embedded predicate. (And the Japanese causative is
+arguably morphological, not periphrastic, though in Jacy we treat it as
+a type of auxiliary.)
+
+    紀子  が  勝  に  学校  で  走ら せ た
+    Noriko  ga  Masaru  ni  gakkou  de  hashira-se-ta 
+    Noriko  NOM  Masaru  DAT  school LOC   run-CAUS-PST
+    ``Masaru made Noriko run at school.'' 
 
 Dan: If you have two separate events, then you expect modifiers to be
 able to modify either of the events (ambiguity). If that's the case,
