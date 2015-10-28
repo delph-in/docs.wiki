@@ -13,7 +13,7 @@ at Stanford University:
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender) -- June 16-20
+-   [EmilyBender](EmilyBender) - June 16-20
 
 -   [FrancisBond](FrancisBond)
 
@@ -133,7 +133,7 @@ at Stanford University:
 
 -   [LilingTan](LilingTan)
 
--   [TJTrimble](http://moin.delph-in.net/TJTrimble) - June 16-20
+-   TJTrimble - June 16-20
 
 -   [JunichiTsujii](/JunichiTsujii)
 
