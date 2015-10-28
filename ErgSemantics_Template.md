@@ -24,6 +24,9 @@
 
 # Notes on Generation
 
+-   Place to record observations about wellformedness requirements from
+    the generator's POV should we happen across any. (Optional section!)
+
 # Open Questions
 
 # Expert External Commentary
