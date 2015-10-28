@@ -129,7 +129,7 @@ at Stanford University:
 
 -   [LilingTan](LilingTan)
 
--   TJTrimble
+-   TJTrimble - June 16-20
 
 -   [JunichiTsujii](/JunichiTsujii)
 
