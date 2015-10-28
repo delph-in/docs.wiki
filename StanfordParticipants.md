@@ -75,6 +75,8 @@ at Stanford University:
 
 -   [MilenKouylekov](/MilenKouylekov)
 
+-   [AlexanderKuhnle](/AlexanderKuhnle)
+
 -   [AlexLascarides](AlexLascarides)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
