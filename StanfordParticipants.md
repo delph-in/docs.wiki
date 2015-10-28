@@ -101,56 +101,6 @@ at Stanford University:
 
 -   [DavidMott](DavidMott)
 
--   [StephanOepen](StephanOepen)
+------------------------------------------------------------------------
 
--   [PetyaOsenova](PetyaOsenova)
-
--   [LiljaØvrelid](/Lilja%C3%98vrelid)
-
--   [WoodleyPackard](/WoodleyPackard)
-
--   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
-
--   [ZinaPozen](ZinaPozen)
-
--   [UlrichSchaefer](UlrichSchaefer)
-
--   [MelanieSiegel](/MelanieSiegel)
-
--   [JoaoSilva](JoaoSilva)
-
--   [KirilSimov](/KirilSimov)
-
--   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
-
--   [GlennSlayden](GlennSlayden)
-
--   [SanghounSong](SanghounSong)
-
--   [LilingTan](LilingTan)
-
--   TJTrimble - June 16-20
-
--   [JunichiTsujii](/JunichiTsujii)
-
--   [HansUszkoreit](HansUszkoreit)
-
--   [ErikVelldal](ErikVelldal)
-
--   [HuiZhenWang](HuiZhenWang)
-
--   [RuiWang](/RuiWang)
-
--   [ShanWang](ShanWang)
-
--   [JimWhite](JimWhite)
-
--   [FeiyuXu](FeiyuXu)
-
--   [PingXue](/PingXue)
-
--   [JustinChunleiYang](JustinChunleiYang)
-
--   [OlgaZamaraeva](OlgaZamaraeva)
-
--   [YiZhang](YiZhang)
+:warning:
