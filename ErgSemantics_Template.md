@@ -22,6 +22,8 @@
 
 -   Notes on composition or other further thoughts
 
+# Notes on Generation
+
 # Open Questions
 
 # Expert External Commentary
