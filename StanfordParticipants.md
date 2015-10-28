@@ -39,7 +39,7 @@ at Stanford University:
 
 -   [GuyEmerson](GuyEmerson)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) - June 16-20
 
 -   [AntskeFokkens](AntskeFokkens)
 
