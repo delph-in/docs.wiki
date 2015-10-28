@@ -13,7 +13,7 @@ at Stanford University:
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) -- June 16-20
 
 -   [FrancisBond](FrancisBond)
 
