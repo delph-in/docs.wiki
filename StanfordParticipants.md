@@ -131,7 +131,7 @@ at Stanford University:
 
 -   [LilingTan](LilingTan)
 
--   TJTrimble - June 16-20
+-   [TJTrimble](http://moin.delph-in.net/TJTrimble) - June 16-20
 
 -   [JunichiTsujii](/JunichiTsujii)
 
