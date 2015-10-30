@@ -127,7 +127,7 @@ at Stanford University:
 
 -   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) - June 16-20
 
 -   [SanghounSong](SanghounSong)
 
