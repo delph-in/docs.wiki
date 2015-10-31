@@ -111,7 +111,8 @@ at Stanford University:
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) - June 16-20 with the exception of
+    the evening of the 17th
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
