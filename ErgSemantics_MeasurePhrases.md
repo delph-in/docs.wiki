@@ -40,9 +40,13 @@ from the measure phrase and the ARG0 value from the adjective.
     they appear directly as modifiers of nouns, as in *the ten meter
     pool*, they are analyzed as a kind of nominal compound. This avoids
     the difficulty of having to hallucinate an unexpressed adjective
-    relation such as for length or width or depth, but leaves us with an
-    asymmetry in the semantics of *ten meter pool* and *ten meter long
-    pool*.
+    relation to represent the property associated with length or width
+    or depth, but it leaves us with an asymmetry in the semantics of
+    *ten meter pool* and *ten meter long pool*. A similar asymmetry can
+    be seen in the pair *a tree of five meters* and *a tree of five
+    meters in height* (cf. *a tree of five meters in girth*), where the
+    dimension being measured is optionally expressed with a
+    prepositional phrase modifying the measure phrase.
 
 # Open Questions
 
