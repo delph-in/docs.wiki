@@ -11,3 +11,10 @@ from the LAD sessions.
     [JoshuaCrowgey](JoshuaCrowgey)
 
     -   Wednesday, October 21st 23:00 UTC/GMT
+
+-   2nd Session [Argument Change and Reduplication in
+    Indonesian](LADIndonesianMorphology), led by
+    [DavidMoeljadi](DavidMoeljadi)
+
+    -   Monday, November 23, 2015 at 23:00:00 UTC/GMT (Seattle 3pm,
+        Singapore 7am)
