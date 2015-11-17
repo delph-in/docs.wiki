@@ -24,4 +24,6 @@ interface to it for parsing or generation:
 
 -   [Syntactic and Lexical Rules](ErgRules)
 
+-   [Lexical and Phrasal Distinctions](ErgTreebankingRules)
+
 -   [Tokenization Assumptions](ErgTokenization)
