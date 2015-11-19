@@ -12,7 +12,7 @@ in terms of completeness (EDS and DM are derived, simplified
 representations) and design choices in mapping MRS elements to RDF.
 
 Unlike the full MRS, its reduction to the EDS level of representation
-(described in more detail on the [RmrsEds](RmrsEds) page) maps trivially
+(described in more detail on the [EdsTop](EdsTop) page) maps trivially
 onto RDF graphs. The same holds for the DM format, which is part of the
 SemEval 2014 Task 8 on [Broad-Coverage Semantic Dependency
 Parsing](http://alt.qcri.org/semeval2014/task8/), where there already is
