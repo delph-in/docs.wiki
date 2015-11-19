@@ -8,12 +8,12 @@ language family, spoken mainly in the Republic of Indonesia. Indonesian
 is a mildly agglutinative language with a rich affixation system,
 including a variety of prefixes, suffixes, circumfixes, and
 reduplication. Most of the affixes are derivational. Two important
-inflectional affixes are the prefix meN- which marks active voice and
-di- which denotes passive voice (Sneddon et al. 2010: 29, 72). There is
-no agreement in Indonesian. In general, grammatical relations are only
-distinguished in terms of word order. Indonesian has a SVO basic word
-order. Argument alternations are triggered by passive and applicative
-constructions.
+inflectional affixes are the prefix *meN-* which marks active voice and
+*di-* which denotes passive voice (Sneddon et al. 2010: 29, 72). There
+is no agreement in Indonesian. In general, grammatical relations are
+only distinguished in terms of word order. Indonesian has a SVO basic
+word order. Argument alternations are triggered by passive and
+applicative constructions.
 
 The purpose of this session is to show what we are currently doing with
 reduplication in Indonesian and to discuss the connection and complexity
