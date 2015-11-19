@@ -32,10 +32,13 @@ The following topics will be presented:
 
 According to Sneddon et al. (2010: 71), verb bases can occur with
 *ber-*, *meN-*\*, or without affixation unpredictably. There is no
-explanation for the following forms other than usage: (without
-affixation) *mandi* "bathe" (with *ber-*) *berbaring* (*ber-*+*baring*)
-"lie down" (with *meN-*) *menginap* (*meN-*+*inap*) "stay, spend the
-night"
+explanation for the following forms other than usage:
+
+-   (without affixation) *mandi* "bathe"
+
+-   (with *ber-*) *berbaring* (*ber-*+*baring*) "lie down"
+
+-   (with *meN-*) *menginap* (*meN-*+*inap*) "stay, spend the night"
 
 \* When *meN-* combines with bases, a number of nasalization (sound
 changes) or morphology process occur. Moeljadi, Bond and Song (2015)
@@ -43,9 +46,11 @@ discuss the implementation of this morphology process in INDRA.
 
 If the base is other than verb, either *ber-* or *meN-* must occur to
 derive verb. Here also there is sometimes no predictability about which
-affix will occur. For example, (with *ber-*) *berteriak*
-(*ber-*+*teriak*) "yell, shout" (with *meN-*) *memekik* (*meN-*+*pekik*)
-"scream"
+affix will occur. For example,
+
+-   (with *ber-*) *berteriak* (*ber-*+*teriak*) "yell, shout"
+
+-   (with *meN-*) *memekik* (*meN-*+*pekik*) "scream"
 
 In this session, due to time constraints, *ber-* will not be discussed.
 
@@ -53,25 +58,42 @@ In this session, due to time constraints, *ber-* will not be discussed.
 
 According to Sneddon et al. (2010: 69-70), Some intransitive verbs with
 *meN-* have verbal bases. *meN-* is required to produce a well-formed
-verb. For example, *mengungsi* (*meN-*+*ungsi*) "flee" *meledak*
-(*meN-*+*ledak*) "explode" *menyanyi* (*meN-*+*nyanyi*) "sing"
-*menginap* (*meN-*+*inap*) "spend the night" *meluncur*
-(*meN-*+*luncur*) "slide"
+verb. For example,
+
+-   *mengungsi* (*meN-*+*ungsi*) "flee"
+
+-   *meledak* (*meN-*+*ledak*) "explode"
+
+-   *menyanyi* (*meN-*+*nyanyi*) "sing"
+
+-   *menginap* (*meN-*+*inap*) "spend the night"
+
+-   *meluncur* (*meN-*+*luncur*) "slide"
 
 Many intransitive verbs with *meN-* have noun bases. A number of
-different meanings can be identified. - Some verbs mean "go to
-\[location-base\]". For example, *mendarat* (*meN-*+*darat* land) "(go
-to) land" - Some verbs mean "produce \[sound-base\]". For example,
-*mengeong* (*meN-*+*ngeong* meow) "meouw" - Some verbs mean "become
-like, resemble \[base\]". For example, *menggunung* (*meN-*+*gunung*
-mount) "pile up, mount up" (lit. "become like a mount")
+different meanings can be identified.
+
+-   Some verbs mean "go to \[location-base\]". For example, *mendarat*
+    (*meN-*+*darat* land) "(go to) land"
+
+-   Some verbs mean "produce \[sound-base\]". For example, *mengeong*
+    (*meN-*+*ngeong* meow) "meouw"
+
+-   Some verbs mean "become like, resemble \[base\]". For example,
+    *menggunung* (*meN-*+*gunung* mount) "pile up, mount up" (lit.
+    "become like a mount")
 
 With adjective bases, the meaning is "become \[base\], take on the
 characteristic of \[base\]". The number of such forms is limited and
 unpredictable, although there is some degree of productivity. For
-example, *menghebat* (*meN-*+*hebat* intense) "intensify" (lit. "become
-intense") *menghangat* (*meN-*+*hangat* warm) "warm up" (lit. "become
-warm") *memerah* (*meN-*+*merah* red) "redden" (lit. "become red")
+example,
+
+-   *menghebat* (*meN-*+*hebat* intense) "intensify" (lit. "become
+    intense")
+
+-   *menghangat* (*meN-*+*hangat* warm) "warm up" (lit. "become warm")
+
+-   *memerah* (*meN-*+*merah* red) "redden" (lit. "become red")
 
 #### Intransitive verbs in INDRA
 
@@ -93,14 +115,22 @@ pronoun agent. Voice is discussed in the next section.
 
 #### Transitive verbs with ''meN-''
 
-Most transitive verbs have verb bases. For example, *membuka*
-(*meN-*+*buka*) "open" *mengejar* (*meN-*+*kejar*) "chase" *mencuri*
-(*meN-*+*curi*) "steal"
+Most transitive verbs have verb bases. For example,
+
+-   *membuka* (*meN-*+*buka*) "open"
+
+-   *mengejar* (*meN-*+*kejar*) "chase"
+
+-   *mencuri* (*meN-*+*curi*) "steal"
 
 Some transitive verbs have noun bases and mean "use \[base\] on the
-object, apply \[base\] to the object". For example, *menggunting*
-(*meN-*+*gunting* scissors) "cut with scissors" *mengecat* (*meN-*+*cat*
-paint) "paint" *menggergaji* (*meN-*+*gergaji* saw) "saw"
+object, apply \[base\] to the object". For example,
+
+-   *menggunting* (*meN-*+*gunting* scissors) "cut with scissors"
+
+-   *mengecat* (*meN-*+*cat* paint) "paint"
+
+-   *menggergaji* (*meN-*+*gergaji* saw) "saw"
 
 #### Transitive verbs in INDRA
 
@@ -280,22 +310,34 @@ Indonesian.
 
 **Purposelessness** The base can be intransitive or transitive verb. The
 reduplication results in an action done in casual or leisurely way or
-randomness, lack of specific purpose. For example, *duduk* "sit" &gt;
-*duduk*+REDUP &gt; *duduk-duduk* "sit about" *lihat* "see" &gt;
-*meN-*+*lihat* &gt; *melihat* "see" &gt; +REDUP &gt; *melihat-lihat*
-"have a look around" *tulis* "write" &gt; *meN-*+*tulis* &gt; *menulis*
-"write" &gt; +REDUP &gt; *menulis-nulis* "write randomly"
+randomness, lack of specific purpose. For example,
+
+-   *duduk* "sit" &gt; *duduk*+REDUP &gt; *duduk-duduk* "sit about"
+
+-   *lihat* "see" &gt; *meN-*+*lihat* &gt; *melihat* "see" &gt;
+    +REDUP &gt; *melihat-lihat* "have a look around"
+
+-   *tulis* "write" &gt; *meN-*+*tulis* &gt; *menulis* "write" &gt;
+    +REDUP &gt; *menulis-nulis* "write randomly"
 
 **Repetition or plurality** The base can be intransitive or transitive
 verb. The reduplication results in an action performed repeatedly. For
-example, *pijit* &gt; *meN-*+*pijit* &gt; *memijit* "massage" &gt;
-+REDUP &gt; *memijit-mijit* "massage repeatedly" *bagi* &gt;
-*meN-*+*bagi* &gt; *membagi* "divide" &gt; +REDUP &gt; *membagi-bagi*
-"distribute, divide to many people" *cek* &gt; *meN-*+*cek* &gt;
-*mengecek* "check" &gt; +REDUP &gt; *mengecek-ngecek* "check repeteadly"
-*amat* &gt; +*-i* &gt; *amati* "observe" &gt; *meN-*+ &gt; *mengamati*
-"observe" &gt; +REDUP &gt; *mengamat-amati* "keep observing, observe
-repeatedly"
+example,
+
+-   *pijit* &gt; *meN-*+*pijit* &gt; *memijit* "massage" &gt;
+    +REDUP &gt; *memijit-mijit* "massage repeatedly"
+
+-   *bagi* &gt; *meN-*+*bagi* &gt; *membagi* "divide" &gt; +REDUP &gt;
+    *membagi-bagi* "distribute, divide to many people"
+
+-   *cek* &gt; *meN-*+*cek* &gt; *mengecek* "check" &gt; +REDUP &gt;
+    *mengecek-ngecek* "check repeteadly"
+
+-   *amat* &gt; +*-i* &gt; *amati* "observe" &gt; *meN-*+ &gt;
+    *mengamati* "observe" &gt; +REDUP &gt; *mengamat-amati* "keep
+    observing, observe repeatedly"
+
+<!-- -->
 
     9. a. Budi mengamat-amati orang itu.
           Budi ACT-observe-REDUP-i person that
@@ -311,12 +353,19 @@ repeatedly"
 
 **Reciprocals** The base is transitive verb and the reduplication makes
 it to intransitive verb denoting a reciprocal action. The subject must
-be plural as in example (9). For example, *pukul* "hit" &gt; +REDUP &gt;
-*pukul-pukul* &gt; *meN-*+ &gt; *pukul-memukul* "hit each other" *harga*
-"value" &gt; +*-i* &gt; *hargai* "respect" &gt; +REDUP &gt;
-*harga-hargai* &gt; *meN-*+ &gt; *harga-menghargai* "respect each other"
-*panas* "hot" &gt; +*-i* &gt; *panasi* "heat" &gt; +REDUP &gt;
-*panas-panasi* &gt; *meN-*+ &gt; *panas-memanasi* "heat each other"
+be plural as in example (9). For example,
+
+-   *pukul* "hit" &gt; +REDUP &gt; *pukul-pukul* &gt; *meN-*+ &gt;
+    *pukul-memukul* "hit each other"
+
+-   *harga* "value" &gt; +*-i* &gt; *hargai* "respect" &gt; +REDUP &gt;
+    *harga-hargai* &gt; *meN-*+ &gt; *harga-menghargai* "respect each
+    other"
+
+-   *panas* "hot" &gt; +*-i* &gt; *panasi* "heat" &gt; +REDUP &gt;
+    *panas-panasi* &gt; *meN-*+ &gt; *panas-memanasi* "heat each other"
+
+<!-- -->
 
     10. a. *Anak itu pukul-memukul.
             child that hit-ACT-hit
