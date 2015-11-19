@@ -193,18 +193,18 @@ polysemy. At least four types are identified.
 
 -   **Type 1 (Intransitive -&gt; Monotransitive)**
 
-    -   Type 1 involves derived monotransitive *-i* verbs undergoing a
-        valence-changing applicativisation effect. The base is an
-        intransitive verb with an optional goal/locative PP
-        (v\_pp\*\_dir\_le in ERG and INDRA). For example,
+Type 1 involves derived monotransitive *-i* verbs undergoing a
+valence-changing applicativisation effect. The base is an intransitive
+verb with an optional goal/locative PP (v\_pp\*\_dir\_le in ERG and
+INDRA). For example,
 
-               2. a. Mangga jatuh ke rumah.
-                     mango fall to house
-                     "A mango falls onto a house."
+    2. a. Mangga jatuh ke rumah.
+          mango fall to house
+          "A mango falls onto a house."
 
-                  b. Mangga menjatuhi rumah.
-                     mango ACT-fall-i house
-                     "A mango falls onto a house."
+       b. Mangga menjatuhi rumah.
+          mango ACT-fall-i house
+          "A mango falls onto a house."
 
 Other examples are: *datang ke* "come to" &gt; *mendatangi* *masuk ke*
 "go.in to" &gt; *memasuki* "enter"
