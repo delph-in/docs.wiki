@@ -209,9 +209,11 @@ INDRA). For example,
 Other examples are: *datang ke* "come to" &gt; *mendatangi* *masuk ke*
 "go.in to" &gt; *memasuki* "enter"
 
-**Type 2 (Monotransitive -&gt; Ditransitive, Three-place
-Monotransitive)** Type 2 is associated with ditransitive taking two
-objects with the displaced theme being the second object. For example,
+-   **Type 2 (Monotransitive -&gt; Ditransitive, Three-place
+    Monotransitive)**
+
+Type 2 is associated with ditransitive taking two objects with the
+displaced theme being the second object. For example,
 
     3. a. Budi mengirim surat kepada Adi.
           Budi ACT-send letter to Adi
@@ -240,9 +242,11 @@ monotransitive as in (4c).
           Budi ACT-serve Adi with drink
           "Budi serves Adi a drink."
 
-**Type 3 (Monotransitive -&gt; Monotransitive with repetition or
-plurality)** Type 3 shows no valence change in *-i* derivation. *-i*
-signifies repetition or intensification. For example,
+-   **Type 3 (Monotransitive -&gt; Monotransitive with repetition or
+    plurality)**
+
+Type 3 shows no valence change in *-i* derivation. *-i* signifies
+repetition or intensification. For example,
 
     5. a. Budi memukul Adi.
           Budi ACT-hit Adi
@@ -267,8 +271,9 @@ object. For example,
           Budi ACT-kill-i animal that
           "Budi kills that animal one by one."
 
-**Type 4 (Intransitive -&gt; Monotransitive)** Type 4 of *-i* results in
-causativisation. For example,
+-   **Type 4 (Intransitive -&gt; Monotransitive)**
+
+Type 4 of *-i* results in causativisation. For example,
 
     7. a. Air memanas.
           water ACT-hot
