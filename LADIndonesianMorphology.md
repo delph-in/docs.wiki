@@ -19,8 +19,12 @@ The purpose of this session is to show what we are currently doing with
 reduplication in Indonesian and to discuss the connection and complexity
 with voice and valence changing/applicatives.
 
-The following topics will be presented: 1. Intransitive and transitive
-verbs 2. Voice 3. Applicative constructions 4. Verb reduplication
+The following topics will be presented:
+
+1.  Intransitive and transitive verbs
+2.  Voice
+3.  Applicative constructions
+4.  Verb reduplication
 
 ## Verbs
 
@@ -324,8 +328,9 @@ be plural as in example (9). For example, *pukul* "hit" &gt; +REDUP &gt;
 
 ## Questions
 
-1\. What DELPH-IN tools can be used to deal with reduplication and
-morphology for Indonesian? 2. Semantics representation for applicative
-constructions and reduplication
+1.  What DELPH-IN tools can be used to deal with reduplication and
+    morphology for Indonesian?
+2.  Semantics representation for applicative constructions and
+    reduplication
 
 ## References
