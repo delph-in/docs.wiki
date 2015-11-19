@@ -97,7 +97,7 @@ morphosyntactic differences between lexical entries.
 
 While MRSs are the primary objects of meaning representation in
 DELPH-IN grammars, a number of variants have been defined throughout the
-years. [Elementary Dependency Structures](RmrsEds) (**EDS**) reduce the
+years. [Elementary Dependency Structures](EdsTop) (**EDS**) reduce the
 bag of EPs and argument structure to a variable-free dependency graph.
 Robust Minimal Recursion Semantics (**RMRS**) further decomposes
 individual EPs (into sets of predications, one per argument in the
