@@ -50,7 +50,7 @@ beautiful.
 
 Dan: Whew!
 
-Glenn: [RmrsEds](RmrsEds) page on the wiki.
+Glenn: [EdsTop](EdsTop) page on the wiki.
 
 oe: The phenomenon we're looking at here is degree specification of
 quantifiers. For as long as I can remember, we've always said we don't
