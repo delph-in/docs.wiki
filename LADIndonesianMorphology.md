@@ -416,4 +416,4 @@ be plural as in example (9). For example,
 
 -   Sneddon, James Neil, Alexander Adelaar, Dwi Noverini Djenar, and
     Michael C. Ewing (2010) Indonesian Reference Grammar. Allen & Unwin,
-    New [SouthWales](/SouthWales), 2 edition.
+    New South Wales, 2 edition.
