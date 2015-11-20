@@ -188,7 +188,7 @@ due to time constraints, only *-i* is presented.
 
 In INDRA, applicative constructions have not been implemented yet.
 
-Arka (2012: 23) states that *-i* shows applicative and causative
+Arka et al. (2009) states that *-i* shows applicative and causative
 polysemy. At least four types are identified.
 
 -   **Type 1 (Intransitive -&gt; Monotransitive)**
@@ -401,7 +401,7 @@ be plural as in example (9). For example,
     analysis for the applicative -i in Indonesian. In The Proceedings of
     the LFG 09 Conference, edited by M. Butt and T. H. King. Cambridge
 
--   Meladel, M., I W. Arka, T Baldwin, and A Andrews (2009) Double
+-   Mistica, Meladel, I W. Arka, T Baldwin, and A Andrews (2009) Double
     Double, Morphology and Trouble: Looking into Reduplication in
     Indonesian. In Proceedings of the Australasian Language Technology
     Workshop (ALTW 2009) Sydney, Australia, edited by L. Pizzato and R.
