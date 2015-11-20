@@ -206,8 +206,11 @@ INDRA). For example,
           mango ACT-fall-i house
           "A mango falls onto a house."
 
-Other examples are: \* *datang ke* "come to" &gt; *mendatangi* \* *masuk
-ke* "go.in to" &gt; *memasuki* "enter"
+Other examples are:
+
+-   *datang ke* "come to" &gt; *mendatangi*
+
+-   *masuk ke* "go.in to" &gt; *memasuki* "enter"
 
 -   **Type 2 (Monotransitive -&gt; Ditransitive, Three-place
     Monotransitive)**
