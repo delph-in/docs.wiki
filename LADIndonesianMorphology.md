@@ -297,7 +297,9 @@ Type 4 of *-i* results in causativisation. For example,
           "Budi covers a book."
           (lit. "Budi causes a book to be covered")
 
-## Verb reduplication
+## Reduplication
+
+### Noun and adjective reduplication in INDRA
 
 We have not implemented a rule for verb reduplication but we have
 successfully implemented a rule for noun reduplication in INDRA. We
@@ -316,6 +318,8 @@ two square (²), apply the lexical rule redup-noun-lex-rule.
 However, the rule we have implemented for noun reduplication (using
 regular expression) may be difficult to implement for verb
 reduplication.
+
+### Verb reduplication
 
 Mistica et al. (2009) describes three functions of verb reduplication in
 Indonesian.
