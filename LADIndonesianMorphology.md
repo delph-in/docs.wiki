@@ -206,8 +206,8 @@ INDRA). For example,
           mango ACT-fall-i house
           "A mango falls onto a house."
 
-Other examples are: *datang ke* "come to" &gt; *mendatangi* *masuk ke*
-"go.in to" &gt; *memasuki* "enter"
+Other examples are: \* *datang ke* "come to" &gt; *mendatangi* \* *masuk
+ke* "go.in to" &gt; *memasuki* "enter"
 
 -   **Type 2 (Monotransitive -&gt; Ditransitive, Three-place
     Monotransitive)**
@@ -281,15 +281,18 @@ Type 4 of *-i* results in causativisation. For example,
 
        b. Budi memanasi air.
           Budi ACT-hot-i water
-          "Budi heats the water." (lit. "Budi causes the water to become hot.")
+          "Budi heats the water."
+          (lit. "Budi causes the water to become hot.")
 
     8. a. Budi menguliti kambing.
           Budi ACT-skin-i goat
-          "Budi peels the goat skin." (lit. "Budi causes the goat to be skinned.")
+          "Budi peels the goat skin."
+          (lit. "Budi causes the goat to be skinned.")
 
        b. Budi menguliti buku.
           Budi ACT-skin-i book
-          "Budi covers a book." (lit. "Budi causes a book to be covered")
+          "Budi covers a book."
+          (lit. "Budi causes a book to be covered")
 
 ## Verb reduplication
 
