@@ -345,11 +345,12 @@ kecil* is underspecified for number. Both the reduplicated adjective
 plurality. The reduplicated form *batu-batu kecil-kecil* is considered
 not standard.
 
-=== Noun and adjective reduplication in INDRA=== We employ regular
-expression in handling noun and adjective reduplication. In
-repp/vanilla.rpp a rule stating that any strings reduplicated with a
-hyphen in between is changed to the string itself with an iteration mark
-two square (²).
+### Noun and adjective reduplication in INDRA
+
+We employ regular expression in handling noun and adjective
+reduplication. In repp/vanilla.rpp a rule stating that any strings
+reduplicated with a hyphen in between is changed to the string itself
+with an iteration mark two square (²).
 
     !(.+)-\1                                \1²
 
