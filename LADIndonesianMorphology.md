@@ -376,13 +376,18 @@ Try to parse and generate these sentences in demophin:
 -   [mata-mata itu sedang melempar batu
     kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil.)
 
-    1.  "The spy is throwing a small stone." b. "The spy is throwing
-        small stones." c. "The spies are throwing a small stones." d.
-        "The spies are throwing small stones." e. "The eyes are throwing
-        a small stone." f. "The eyes are throwing small stones."
+    1.  "That spy is throwing a small stone." b. "That spy is throwing
+        small stones." c. "Those spies are throwing a small stones." d.
+        "Those spies are throwing small stones." e. "Those eyes are
+        throwing a small stone." f. "Those eyes are throwing small
+        stones."
 
 -   [mata-mata itu sedang melempar batu
     kecil-kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil-kecil.)
+
+    1.  "That spy is throwing small stones." b. "Those spies are
+        throwing small stones." c. "Those eyes are throwing small
+        stones."
 
 -   [mata-mata itu sedang melempar batu-batu
     kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu-batu%20kecil.)
