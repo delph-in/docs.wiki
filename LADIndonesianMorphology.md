@@ -257,7 +257,7 @@ repetition or intensification. For example,
 
        b. Budi memukuli Adi.
           Budi ACT-hit-i Adi
-          "Budi hits Adi repeteadly."
+          "Budi hits Adi repeatedly."
 
 Arka et al. (2009: 97) notes that the object is semantically linked to a
 locative-goal role and the action is applied to a surface of an object.
@@ -299,25 +299,88 @@ Type 4 of *-i* results in causativisation. For example,
 
 ## Reduplication
 
-### Noun and adjective reduplication in INDRA
+Nouns, adjectives, and verbs can be reduplicated in Indonesian. We have
+not implemented a rule for verb reduplication but we have successfully
+implemented rules for noun and adjective reduplication in INDRA.
 
-We have not implemented a rule for verb reduplication but we have
-successfully implemented a rule for noun reduplication in INDRA. We
-employ regular expression in handling noun reduplication. In
+### Noun and adjective reduplication
+
+Reduplicated forms can have unreduplicated or no unreduplicated
+counterparts (treated as single bases) (Sneddon et al. 2010: 19). For
+example,
+
+-   *batu* "stone" &gt; *batu-batu* "stones"
+
+-   *es krim* "ice cream" &gt; *es krim-es krim* "ice creams"
+
+-   *mata* "eye" &gt; *mata-mata* "spy", "eyes"
+
+-   *sia* &gt; *sia-sia* "futile"
+
+Sneddon et al. (2010: 20, 22) notes that the major function of noun
+reduplication is to indicate plurality as illustrated in the examples
+above. The non-reduplicated forms of nouns are underspecified for number
+(can be singular or plural). The adjective reduplication occurs when the
+noun it describes is plural. For example,
+
+    9. a. Budi melempar batu kecil.
+          Budi meN-throw stone small
+          "Budi throws a small stone."
+          "Budi throws small stones."
+
+       b. Budi melempar batu kecil-kecil.
+          Budi meN-throw stone small-REDUP
+          "Budi throws small stones."
+
+       c. Budi melempar batu-batu kecil.
+          Budi meN-throw stone-REDUP small
+          "Budi throws small stones."
+
+       d. ?Budi melempar batu-batu kecil-kecil.
+          "Budi throws small stones."
+
+The above example illustrates that the non-reduplicated form *batu
+kecil* is underspecified for number. Both the reduplicated adjective
+*batu kecil-kecil* and the reduplicated noun *batu-batu kecil* denote
+plurality. The reduplicated form *batu-batu kecil-kecil* is considered
+not standard.
+
+=== Noun and adjective reduplication in INDRA=== We employ regular
+expression in handling noun and adjective reduplication. In
 repp/vanilla.rpp a rule stating that any strings reduplicated with a
 hyphen in between is changed to the string itself with an iteration mark
 two square (²).
 
     !(.+)-\1                                \1²
 
-Because noun reduplication mades a singular/plural underspecified noun
-lemma become a plural noun lemma, the reduplication rule is written in
-lrules.tdl. The rule states that for any strings with the iteration mark
-two square (²), apply the lexical rule redup-noun-lex-rule.
+Because noun/adjective reduplication mades a singular/plural
+underspecified noun/adjective become a plural noun/adjective, the
+reduplication rules is written in lrules.tdl. The rules state that for
+any strings with the iteration mark two square (²), apply the lexical
+rules redup-noun-lex-rule or redup-adj-lex-rule.
 
-However, the rule we have implemented for noun reduplication (using
-regular expression) may be difficult to implement for verb
-reduplication.
+    redup-noun-suffix :=
+    %suffix (* ²)
+    redup-noun-lex-rule.
+
+    redup-adj-suffix :=
+    %suffix (* ²)
+    redup-adj-lex-rule.
+
+redup-noun-lex-rule makes the number plural (PNG.PERNUM pl) and
+redup-adj-lex-rule states that the reduplicated adjective should unify
+with a plural head noun.
+
+Try to parse and generate these sentences in demophin:
+
+-   [mata-mata itu sedang melempar batu
+    kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil.)
+
+-   [mata-mata itu sedang melempar batu
+    kecil-kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil-kecil.)
+
+-   [mata-mata itu sedang melempar batu-batu
+    kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu-batu%20kecil.)
 
 ### Verb reduplication
 
@@ -347,7 +410,7 @@ example,
     *membagi-bagi* "distribute, divide to many people"
 
 -   *cek* &gt; *meN-*+*cek* &gt; *mengecek* "check" &gt; +REDUP &gt;
-    *mengecek-ngecek* "check repeteadly"
+    *mengecek-ngecek* "check repeatedly"
 
 -   *amat* &gt; +*-i* &gt; *amati* "observe" &gt; *meN-*+ &gt;
     *mengamati* "observe" &gt; +REDUP &gt; *mengamat-amati* "keep
