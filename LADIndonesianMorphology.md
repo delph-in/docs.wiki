@@ -323,21 +323,21 @@ above. The non-reduplicated forms of nouns are underspecified for number
 (can be singular or plural). The adjective reduplication occurs when the
 noun it describes is plural. For example,
 
-    9. a. Budi melempar batu kecil.
-          Budi meN-throw stone small
-          "Budi throws a small stone."
-          "Budi throws small stones."
+    9. a. Budi sedang melempar batu kecil.
+          Budi PROG meN-throw stone small
+          "Budi is throwing a small stone."
+          "Budi is throwing small stones."
 
-       b. Budi melempar batu kecil-kecil.
-          Budi meN-throw stone small-REDUP
-          "Budi throws small stones."
+       b. Budi sedang melempar batu kecil-kecil.
+          Budi PROG meN-throw stone small-REDUP
+          "Budi is throwing small stones."
 
-       c. Budi melempar batu-batu kecil.
-          Budi meN-throw stone-REDUP small
-          "Budi throws small stones."
+       c. Budi sedang melempar batu-batu kecil.
+          Budi PROG meN-throw stone-REDUP small
+          "Budi is throwing small stones."
 
-       d. ?Budi melempar batu-batu kecil-kecil.
-          "Budi throws small stones."
+       d. ?Budi sedang melempar batu-batu kecil-kecil.
+          "Budi is throwing small stones."
 
 The above example illustrates that the non-reduplicated form *batu
 kecil* is underspecified for number. Both the reduplicated adjective
@@ -388,12 +388,17 @@ Try to parse and generate these sentences in demophin:
     kecil-kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil-kecil.)
 
     -   can mean:
-    -   "That spy is throwing small stones." b. "Those spies are
-        throwing small stones." c. "Those eyes are throwing small
-        stones."
+    -   "That spy is throwing small stones."
+    -   "Those spies are throwing small stones."
+    -   "Those eyes are throwing small stones."
 
 -   [mata-mata itu sedang melempar batu-batu
     kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu-batu%20kecil.)
+
+    -   can mean:
+    -   "That spy is throwing small stones."
+    -   "Those spies are throwing small stones."
+    -   "Those eyes are throwing small stones."
 
 ### Verb reduplication
 
