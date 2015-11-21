@@ -377,11 +377,12 @@ Try to parse and generate these sentences in demophin:
     kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil.)
 
     -   can mean:
-    -   "That spy is throwing a small stone." b. "That spy is throwing
-        small stones." c. "Those spies are throwing a small stones." d.
-        "Those spies are throwing small stones." e. "Those eyes are
-        throwing a small stone." f. "Those eyes are throwing small
-        stones."
+    -   "That spy is throwing a small stone."
+    -   "That spy is throwing small stones."
+    -   "Those spies are throwing a small stones."
+    -   "Those spies are throwing small stones."
+    -   "Those eyes are throwing a small stone."
+    -   "Those eyes are throwing small stones."
 
 -   [mata-mata itu sedang melempar batu
     kecil-kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-mata%20itu%20sedang%20melempar%20batu%20kecil-kecil.)
