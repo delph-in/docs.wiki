@@ -21,9 +21,12 @@ with voice and valence changing/applicatives.
 
 The following topics will be presented:
 
-1.  Intransitive and transitive verbs
+1.  [Intransitive and transitive verbs](/LADIndonesianMorphology#Verb)
+
 2.  Voice
+
 3.  Applicative constructions
+
 4.  Verb reduplication
 
 ## Verbs
