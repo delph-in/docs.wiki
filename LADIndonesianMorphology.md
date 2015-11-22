@@ -80,7 +80,7 @@ different meanings can be identified.
     (*meN-*+*darat* land) "(go to) land"
 
 -   Some verbs mean "produce \[sound-base\]". For example, *mengeong*
-    (*meN-*+*ngeong* meow) "meouw"
+    (*meN-*+*ngeong* meow) "meow"
 
 -   Some verbs mean "become like, resemble \[base\]". For example,
     *menggunung* (*meN-*+*gunung* mount) "pile up, mount up" (lit.
@@ -108,6 +108,21 @@ listed together with *meN-* in the lexicon. For example, for the verb
     mengeong := intr-verb-lex &
       [ STEM < "mengeong" >,
         SYNSEM.LKEYS.KEYREL.PRED "_mengeong_v_rel" ].
+
+Try parse and generate the following sentence in demophin!
+
+-   [Kucingnya akan
+    mengeong.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=Kucingnya%20akan%20mengeong.)
+
+You will get these two results:
+
+    1. a. Kucingnya akan mengeong.
+          cat=DEF FUT meow
+          "The cat will meow."
+
+       b. Kucingnya akan mengeong.
+          cat=3SG FUT meow
+          "His/her cat will meow."
 
 ### Transitive verbs
 
@@ -153,6 +168,17 @@ We apply lexical rules for transitive verbs.
 
     act-lex-rule := voice-lex-rule-super.
 
+Try parse and generate the following sentence in demophin!
+
+-   [Adi sedang mengejar
+    Budi.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=Adi%20sedang%20mengejar%20Budi.)
+
+You will get this result:
+
+    2. Adi sedang mengejar Budi.
+       Adi PROG ACT-chase Budi
+       "Adi is chasing Budi."
+
 ## Voice
 
 Consider this example:
@@ -168,6 +194,10 @@ Consider this example:
        c. Budi saya kejar.
           Budi 1SG chase
           "Budi is chased by me."
+
+       d. Kejar Budi!
+          chase Budi
+          "Chase Budi!"
 
 (Moeljadi, Bond and Song 2015)
 
@@ -209,6 +239,18 @@ INDRA). For example,
           mango ACT-fall-i house
           "A mango falls onto a house."
 
+       c. Rumah itu dijatuhi mangga.
+          house that PASS-fall-i mango
+          "That house is fallen onto by a mango."
+
+       d. Rumah itu saya jatuhi.
+          house that 1SG fall-i
+          "That house is fallen onto by me."
+
+       e. Jatuhi rumah itu!
+          fall-i house that
+          "Fall onto that house!"
+
 Other examples are:
 
 -   *datang ke* "come to" &gt; *mendatangi*
@@ -229,6 +271,18 @@ displaced theme being the second object. For example,
           Budi ACT-send-i Adi letter
           "Budi sends Adi a letter."
 
+       c. Adi dikirimi (Budi) surat.
+          Adi PASS-send-i (Budi) letter
+          "Adi is sent (by Budi) a letter."
+
+       d. Adi saya kirimi surat.
+          Adi 1SG send-i letter
+          "Adi is sent a letter by me."
+
+       e. Kirimi Adi surat!
+          send-i Adi letter
+          "Send Adi a letter!"
+
 A bound verb root can also appear in this type. For this type of root,
 *-i* is obligatory.
 
@@ -237,16 +291,40 @@ A bound verb root can also appear in this type. For this type of root,
            FOR "Budi serves a drink to Adi."
 
        b. Budi menyuguhi Adi minuman.
-          Budi ACT-serve Adi drink
+          Budi ACT-serve-i Adi drink
           "Budi serves Adi a drink."
+
+       c. Adi disuguhi (Budi) minuman.
+          Adi PASS-serve-i (Budi) drink
+          "Adi is served (by Budi) a drink."
+
+       d. Adi saya suguhi minuman.
+          Adi 1SG serve-i drink
+          "Adi is served a drink by me."
+
+       e. Suguhi Adi minuman!
+          serve-i Adi drink
+          "Serve Adi a drink!"
 
 The displaced theme can be non-core and surfaces as oblique (PP). For
 example, the verb *menyuguhi* "serve" can be ditransitive as in (4b) or
 monotransitive as in (4c).
 
-    4. c. Budi menyuguhi Adi dengan minuman.
+    4. f. Budi menyuguhi Adi dengan minuman.
           Budi ACT-serve Adi with drink
           "Budi serves Adi a drink."
+
+       g. Adi disuguhi (Budi) dengan minuman.
+          Adi PASS-serve-i (Budi) with drink
+          "Adi is served (by Budi) a drinl."
+
+       h. Adi saya suguhi dengan minuman.
+          Adi 1SG serve-i with drink
+          "Adi is served a drink by me."
+
+       i. Suguhi Adi dengan minuman!
+          serve-i Adi with drink
+          "Serve Adi a drink!"
 
 -   **Type 3 (Monotransitive -&gt; Monotransitive with repetition or
     plurality)**
@@ -262,6 +340,18 @@ repetition or intensification. For example,
           Budi ACT-hit-i Adi
           "Budi hits Adi repeatedly."
 
+       c. Adi dipukuli (Budi).
+          Adi PASS-hit-i (Budi)
+          "Adi is hit (by Budi) repeatedly."
+
+       d. Adi saya pukuli.
+          Adi 1SG hit-i
+          "Adi is hit by me repeatedly."
+
+       e. Pukuli Adi!
+          hit-i Adi
+          "Hit Adi repeatedly!"
+
 Arka et al. (2009: 97) notes that the object is semantically linked to a
 locative-goal role and the action is applied to a surface of an object.
 For inherently punctual verbs like "hit", actions are given a repetitive
@@ -275,7 +365,7 @@ object. For example,
 
        b. Budi membunuhi binatang itu.
           Budi ACT-kill-i animal that
-          "Budi kills that animal one by one."
+          "Budi kills those animals one by one."
 
 -   **Type 4 (Intransitive -&gt; Monotransitive)**
 
@@ -440,17 +530,20 @@ example,
 
 <!-- -->
 
-    9. a. Budi mengamat-amati orang itu.
-          Budi ACT-observe-REDUP-i person that
-          "Budi observes that person."
+    10. a. Budi mengamat-amati orang itu.
+           Budi ACT-observe-REDUP-i person that
+           "Budi observes that person."
 
-       b. Orang itu diamat-amati ( (oleh) Budi ).
-          person that PASS-observe-REDUP-i ( (by) Budi )
-          "That person is observed (by Budi)."
+        b. Orang itu diamat-amati ( (oleh) Budi ).
+           person that PASS-observe-REDUP-i ( (by) Budi )
+           "That person is observed (by Budi)."
 
-       c. Orang itu saya amat-amati.
-          person that 1SG observe-REDUP-i
-          "That person is observed by me."
+        c. Orang itu saya amat-amati.
+           person that 1SG observe-REDUP-i
+           "That person is observed by me."
+
+        d. Amat-amati orang itu!
+           "Observe that person!"
 
 **Reciprocals** The base is transitive verb and the reduplication makes
 it to intransitive verb denoting a reciprocal action. The subject must
@@ -468,7 +561,7 @@ be plural as in example (9). For example,
 
 <!-- -->
 
-    10. a. *Anak itu pukul-memukul.
+    11. a. *Anak itu pukul-memukul.
             child that hit-ACT-hit
             FOR "Those children hit each other."
 
