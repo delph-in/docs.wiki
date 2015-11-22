@@ -23,11 +23,11 @@ The following topics will be presented:
 
 1.  [Intransitive and transitive verbs](/LADIndonesianMorphology#Verb)
 
-2.  Voice
+2.  [Voice](/LADIndonesianMorphology#Voice)
 
-3.  Applicative constructions
+3.  [Applicative constructions](/LADIndonesianMorphology#App)
 
-4.  Verb reduplication
+4.  [Verb reduplication](/LADIndonesianMorphology#Redup)
 
 ## Verbs
 
