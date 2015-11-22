@@ -109,7 +109,7 @@ listed together with *meN-* in the lexicon. For example, for the verb
       [ STEM < "mengeong" >,
         SYNSEM.LKEYS.KEYREL.PRED "_mengeong_v_rel" ].
 
-Try parse and generate the following sentence in demophin!
+Try to parse and generate the following sentence in demophin!
 
 -   [Kucingnya akan
     mengeong.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=Kucingnya%20akan%20mengeong.)
@@ -168,7 +168,7 @@ We apply lexical rules for transitive verbs.
 
     act-lex-rule := voice-lex-rule-super.
 
-Try parse and generate the following sentence in demophin!
+Try to parse and generate the following sentence in demophin!
 
 -   [Adi sedang mengejar
     Budi.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=Adi%20sedang%20mengejar%20Budi.)
