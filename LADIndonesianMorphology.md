@@ -183,7 +183,7 @@ You will get this result:
 
 Consider this example:
 
-    1. a. Adi mengejar Budi.
+    3. a. Adi mengejar Budi.
           Adi ACT-chase Budi
           "Adi chases Budi."
 
@@ -231,7 +231,7 @@ valence-changing applicativisation effect. The base is an intransitive
 verb with an optional goal/locative PP (v\_pp\*\_dir\_le in ERG and
 INDRA). For example,
 
-    2. a. Mangga jatuh ke rumah.
+    4. a. Mangga jatuh ke rumah.
           mango fall to house
           "A mango falls onto a house."
 
@@ -263,7 +263,7 @@ Other examples are:
 Type 2 is associated with ditransitive taking two objects with the
 displaced theme being the second object. For example,
 
-    3. a. Budi mengirim surat kepada Adi.
+    5. a. Budi mengirim surat kepada Adi.
           Budi ACT-send letter to Adi
           "Budi sends a letter to Adi."
 
@@ -286,7 +286,7 @@ displaced theme being the second object. For example,
 A bound verb root can also appear in this type. For this type of root,
 *-i* is obligatory.
 
-    4. a. *Budi menyuguh minuman kepada Adi.
+    6. a. *Budi menyuguh minuman kepada Adi.
            Budi ACT-serve drink to Adi
            FOR "Budi serves a drink to Adi."
 
@@ -310,7 +310,7 @@ The displaced theme can be non-core and surfaces as oblique (PP). For
 example, the verb *menyuguhi* "serve" can be ditransitive as in (4b) or
 monotransitive as in (4c).
 
-    4. f. Budi menyuguhi Adi dengan minuman.
+    6. f. Budi menyuguhi Adi dengan minuman.
           Budi ACT-serve Adi with drink
           "Budi serves Adi a drink."
 
@@ -332,7 +332,7 @@ monotransitive as in (4c).
 Type 3 shows no valence change in *-i* derivation. *-i* signifies
 repetition or intensification. For example,
 
-    5. a. Budi memukul Adi.
+    7. a. Budi memukul Adi.
           Budi ACT-hit Adi
           "Budi hits Adi."
 
@@ -359,7 +359,7 @@ interpretation. For verbs where the object measures event completion
 like "kill", *-i* gives rise to pluralisation or individuation of the
 object. For example,
 
-    6. a. Budi membunuh binatang itu.
+    8. a. Budi membunuh binatang itu.
           Budi ACT-kill animal that
           "Budi kills that animal."
 
@@ -367,28 +367,52 @@ object. For example,
           Budi ACT-kill-i animal that
           "Budi kills those animals one by one."
 
+       c. Binatang itu dibunuhi (Budi).
+          animal that PASS-kill-i (Budi)
+          "Those animals are killed one by one (by Budi)."
+
+       d. Binatang itu saya bunuhi.
+          animal that 1SG kill-i
+          "Those animals are killed one by one by me."
+
+       e. Bunuhi binatang itu!
+          kill-i animal that
+          "Kill those animals one by one!"
+
 -   **Type 4 (Intransitive -&gt; Monotransitive)**
 
 Type 4 of *-i* results in causativisation. For example,
 
-    7. a. Air memanas.
-          water ACT-hot
-          "Water becomes hot."
+    9. a. Airnya memanas.
+          water=DEF ACT-hot
+          "The water becomes hot."
 
-       b. Budi memanasi air.
-          Budi ACT-hot-i water
+       b. Budi memanasi airnya.
+          Budi ACT-hot-i water=DEF
           "Budi heats the water."
           (lit. "Budi causes the water to become hot.")
 
-    8. a. Budi menguliti kambing.
-          Budi ACT-skin-i goat
-          "Budi peels the goat skin."
-          (lit. "Budi causes the goat to be skinned.")
+       c. Airnya dipanasi (Budi).
+          water=DEF PASS-hot-i (Budi)
+          "The water is heated (by Budi)."
 
-       b. Budi menguliti buku.
-          Budi ACT-skin-i book
-          "Budi covers a book."
-          (lit. "Budi causes a book to be covered")
+       d. Airnya saya panasi.
+          water=DEF 1SG hot-i
+          "The water is heated by me."
+
+       e. Panasi airnya!
+          hot-i water=DEF
+          "Heat the water!"
+
+    10. a. Budi menguliti kambing.
+           Budi ACT-skin-i goat
+           "Budi peels the goat skin."
+           (lit. "Budi causes the goat to be skinned.")
+
+        b. Budi menguliti buku.
+           Budi ACT-skin-i book
+           "Budi covers a book."
+           (lit. "Budi causes a book to be covered")
 
 ## Reduplication
 
@@ -416,21 +440,21 @@ above. The non-reduplicated forms of nouns are underspecified for number
 (can be singular or plural). The adjective reduplication occurs when the
 noun it describes is plural. For example,
 
-    9. a. Budi sedang melempar batu kecil.
-          Budi PROG meN-throw stone small
-          "Budi is throwing a small stone."
-          "Budi is throwing small stones."
+    11. a. Budi sedang melempar batu kecil.
+           Budi PROG meN-throw stone small
+           "Budi is throwing a small stone."
+           "Budi is throwing small stones."
 
-       b. Budi sedang melempar batu kecil-kecil.
-          Budi PROG meN-throw stone small-REDUP
-          "Budi is throwing small stones."
+        b. Budi sedang melempar batu kecil-kecil.
+           Budi PROG meN-throw stone small-REDUP
+           "Budi is throwing small stones."
 
-       c. Budi sedang melempar batu-batu kecil.
-          Budi PROG meN-throw stone-REDUP small
-          "Budi is throwing small stones."
+        c. Budi sedang melempar batu-batu kecil.
+           Budi PROG meN-throw stone-REDUP small
+           "Budi is throwing small stones."
 
-       d. ?Budi sedang melempar batu-batu kecil-kecil.
-          "Budi is throwing small stones."
+        d. ?Budi sedang melempar batu-batu kecil-kecil.
+           "Budi is throwing small stones."
 
 The above example illustrates that the non-reduplicated form *batu
 kecil* is underspecified for number. Both the reduplicated adjective
@@ -530,7 +554,7 @@ example,
 
 <!-- -->
 
-    10. a. Budi mengamat-amati orang itu.
+    12. a. Budi mengamat-amati orang itu.
            Budi ACT-observe-REDUP-i person that
            "Budi observes that person."
 
@@ -561,7 +585,7 @@ be plural as in example (9). For example,
 
 <!-- -->
 
-    11. a. *Anak itu pukul-memukul.
+    13. a. *Anak itu pukul-memukul.
             child that hit-ACT-hit
             FOR "Those children hit each other."
 
