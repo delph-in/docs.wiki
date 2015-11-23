@@ -177,8 +177,9 @@ object, apply \[base\] to the object". For example,
 #### Transitive verbs in INDRA
 
 Because the verbs appear without affixes in imperative constructions and
-in passive constructions with a pronoun agent, only the bases are listed
-in the lexicon. For example, for the verb base *kejar* "chase",
+in passive constructions with a pronoun agent (see
+[Voice](/LADIndonesianMorphology#Voice)), only the bases are listed in
+the lexicon. For example, for the verb base *kejar* "chase",
 
     kejar := tr-verb-lex &
       [ STEM < "kejar" >,
