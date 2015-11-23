@@ -258,8 +258,8 @@ polysemy. At least four types are identified.
 
 Type 1 involves derived monotransitive *-i* verbs undergoing a
 valence-changing applicativisation effect. The base is an intransitive
-verb with an optional goal/locative PP (v\_pp\*\_dir\_le in ERG and
-INDRA). For example,
+verb with an optional goal/locative PP (similar to v\_pp\*\_dir\_le in
+ERG and INDRA). For example,
 
     4. a. Mangga jatuh ke rumah.
           mango fall to house
@@ -575,6 +575,17 @@ Try to parse and generate these sentences in demophin:
     -   "That spy is throwing small stones."
     -   "Those spies are throwing small stones."
     -   "Those eyes are throwing small stones."
+
+-   [mata-matanya sedang melempar batu-batu
+    kecil.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=mata-matanya%20sedang%20melempar%20batu-batu%20kecil.)
+
+    -   can mean:
+    -   "The spy is throwing small stones."
+    -   "The spies are throwing small stones."
+    -   "The eyes are throwing small stones."
+    -   "His/her spy is throwing small stones."
+    -   "His/her spies are throwing small stones."
+    -   "His/her eyes are throwing small stones."
 
 ### Verb reduplication
 
