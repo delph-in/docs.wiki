@@ -79,12 +79,26 @@ different meanings can be identified.
 -   Some verbs mean "go to \[location-base\]". For example, *mendarat*
     (*meN-*+*darat* land) "(go to) land"
 
--   Some verbs mean "produce \[sound-base\]". For example, *mengeong*
-    (*meN-*+*ngeong* meow) "meow"
-
 -   Some verbs mean "become like, resemble \[base\]". For example,
     *menggunung* (*meN-*+*gunung* mount) "pile up, mount up" (lit.
     "become like a mount")
+
+-   Some verbs mean "produce \[sound-base\]". For example, *mengeong*
+    (*meN-*+*ngeong* meow) "meow"
+
+<!-- -->
+
+    1. a. Kucingnya akan mengeong.
+          cat=DEF FUT meow
+          "The cat will meow."
+
+       b. Kucingnya akan mengeong.
+          cat=3SG FUT meow
+          "His/her cat will meow."
+
+       c. Mengeong!
+          meow
+          "Meow!"
 
 With adjective bases, the meaning is "become \[base\], take on the
 characteristic of \[base\]". The number of such forms is limited and
@@ -101,9 +115,8 @@ example,
 #### Intransitive verbs in INDRA
 
 Because *meN-* is required to produce a well-formed verb in the
-declarative, interrogative and imperative constructions, the verbs are
-listed together with *meN-* in the lexicon. For example, for the verb
-*mengeong* "meow",
+declarative and imperative constructions, the verbs are listed together
+with *meN-* in the lexicon. For example, for the verb *mengeong* "meow",
 
     mengeong := intr-verb-lex &
       [ STEM < "mengeong" >,
@@ -113,16 +126,6 @@ Try to parse and generate the following sentence in demophin!
 
 -   [Kucingnya akan
     mengeong.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=Kucingnya%20akan%20mengeong.)
-
-You will get these two results:
-
-    1. a. Kucingnya akan mengeong.
-          cat=DEF FUT meow
-          "The cat will meow."
-
-       b. Kucingnya akan mengeong.
-          cat=3SG FUT meow
-          "His/her cat will meow."
 
 ### Transitive verbs
 
@@ -137,9 +140,15 @@ Most transitive verbs have verb bases. For example,
 
 -   *membuka* (*meN-*+*buka*) "open"
 
+-   *mencuri* (*meN-*+*curi*) "steal"
+
 -   *mengejar* (*meN-*+*kejar*) "chase"
 
--   *mencuri* (*meN-*+*curi*) "steal"
+<!-- -->
+
+    2. Adi sedang mengejar Budi.
+       Adi PROG ACT-chase Budi
+       "Adi is chasing Budi."
 
 Some transitive verbs have noun bases and mean "use \[base\] on the
 object, apply \[base\] to the object". For example,
@@ -172,12 +181,6 @@ Try to parse and generate the following sentence in demophin!
 
 -   [Adi sedang mengejar
     Budi.](http://compling.hss.ntu.edu.sg/demophin/indra/parse?sentence=Adi%20sedang%20mengejar%20Budi.)
-
-You will get this result:
-
-    2. Adi sedang mengejar Budi.
-       Adi PROG ACT-chase Budi
-       "Adi is chasing Budi."
 
 ## Voice
 
