@@ -293,10 +293,10 @@ Other examples are:
 
     -   (roughly has the same meaning as *masuk ke* "go.in to")
 
--   *hadir* "present" &gt; +*-i* &gt; *hadiri* "attend" &gt;
+-   *hadir* "be.present" &gt; +*-i* &gt; *hadiri* "attend" &gt;
     *meN-*+ &gt; *menghadiri* "attend"
 
-    -   (roughly has the same meaning as *hadir di* "present at")
+    -   (roughly has the same meaning as *hadir di* "be.present at")
 
 -   *duduk* "sit" &gt; +*-i* &gt; *duduki* "sit.on, occupy" &gt;
     *meN-*+ &gt; *menduduki* "sit.on, occupy"
@@ -687,6 +687,10 @@ part is how we can build the reduplicated form
 
 1.  What DELPH-IN tools can be used to deal with reduplication and
     morphology for Indonesian?
+
+    In particular, **meN-+\[base\]-N-+\[base\](+-i)** for repetition and
+    **\[base\]-meN-+\[base\](+-i)** for reciprocals.
+
 2.  Semantics representation for applicative constructions and
     reduplication
 
