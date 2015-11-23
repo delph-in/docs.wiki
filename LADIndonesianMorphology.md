@@ -47,7 +47,20 @@ explanation for the following forms other than usage:
 \* When *meN-* combines with bases, a number of nasalization (sound
 changes) or morphology process occur. [Moeljadi, Bond and Song
 (2015)](http://aclweb.org/anthology/W/W15/W15-3302.pdf) discuss the
-implementation of this morphology process in INDRA.
+implementation of this morphology process in INDRA. In irules.tdl, the
+rules are listed as follows:
+
+    act-prefix :=
+    %prefix (p mem) (b memb) (m mem) (f memf) (v memv) (w mew) (t men) (d mend) (n men) (r mer) (s meny) (z menz) (l mel) (c menc) (j menj) (ny meny) (y mey) (k meng) (kh mengkh) (g mengg) (ng meng) (q mengq) (h mengh) (a menga) (i mengi) (u mengu) (e menge) (o mengo)
+    act-lex-rule &
+      [ SYNSEM.LOCAL.CAT.VAL.COMPS.FIRST.OPT - ].
+
+The rules for the irregular sound changes (e.g. with one-syllable base)
+are listed in irregs.tab, for example:
+
+    mengecek act-prefix cek
+    mengebel act-prefix bel
+    mengebom act-prefix bom
 
 If the base is other than verb, either *ber-* or *meN-* must occur to
 derive verb. Here also there is sometimes no predictability about which
@@ -271,12 +284,27 @@ INDRA). For example,
 Other examples are:
 
 -   *datang* "come" &gt; +*-i* &gt; *datangi* "come to" &gt;
-    *meN-*+ &gt; *mendatangi* "come to" (roughly has the same meaning as
-    *datang ke* "come to")
+    *meN-*+ &gt; *mendatangi* "come to"
+
+    -   (roughly has the same meaning as *datang ke* "come to")
 
 -   *masuk* "go.in" &gt; +*-i* &gt; *masuki* "enter" &gt; *meN-*+ &gt;
-    *memasuki* "enter" (roughly has the same meaning as *masuk ke*
-    "go.in to")
+    *memasuki* "enter"
+
+    -   (roughly has the same meaning as *masuk ke* "go.in to")
+
+-   *hadir* "present" &gt; +*-i* &gt; *hadiri* "attend" &gt;
+    *meN-*+ &gt; *menghadiri* "attend"
+
+    -   (roughly has the same meaning as *hadir di* "present at")
+
+-   *duduk* "sit" &gt; +*-i* &gt; *duduki* "sit.on, occupy" &gt;
+    *meN-*+ &gt; *menduduki* "sit.on, occupy"
+
+    -   (roughly has the same meaning as *duduk di* "sit on/at")
+
+The MRS of the derived monotransitive verbs should be the same as the
+corresponding intransitive verbs with locative PP.
 
 -   **Type 2 (Monotransitive -&gt; Ditransitive, Three-place
     Monotransitive)**
@@ -304,47 +332,47 @@ displaced theme being the second object. For example,
           send-i Adi letter
           "Send Adi a letter!"
 
+The MRS of this type should be similar with the one in ERG for
+ditransitive verbs. For example,
+
+-   [John handed Mary a
+    letter.](http://compling.hss.ntu.edu.sg/demophin/erg/parse?sentence=John%20handed%20Mary%20a%20letter.)
+    can generate:
+
+    -   John handed Mary a letter.
+    -   John handed a letter to Mary.
+
+-   [John handed a letter to
+    Mary.](http://compling.hss.ntu.edu.sg/demophin/erg/parse?sentence=John%20handed%20a%20letter%20to%20Mary.)
+    can generate:
+
+    -   John handed a letter to Mary.
+    -   John handed Mary a letter.
+
 A bound verb root can also appear in this type. For this type of root,
-*-i* is obligatory.
+*-i* is obligatory. The displaced theme can be non-core and surfaces as
+oblique (PP). For example, the verb *menyuguhi* "serve" can be
+ditransitive (without *dengan* "with") or monotransitive (with *dengan*
+"with").
 
     6. a. *Budi menyuguh minuman kepada Adi.
            Budi ACT-serve drink to Adi
            FOR "Budi serves a drink to Adi."
 
-       b. Budi menyuguhi Adi minuman.
-          Budi ACT-serve-i Adi drink
+       b. Budi menyuguhi Adi (dengan) minuman.
+          Budi ACT-serve-i Adi (with) drink
           "Budi serves Adi a drink."
 
-       c. Adi disuguhi (Budi) minuman.
-          Adi PASS-serve-i (Budi) drink
+       c. Adi disuguhi (Budi) (dengan) minuman.
+          Adi PASS-serve-i (Budi) (with) drink
           "Adi is served (by Budi) a drink."
 
-       d. Adi saya suguhi minuman.
-          Adi 1SG serve-i drink
+       d. Adi saya suguhi (dengan) minuman.
+          Adi 1SG serve-i (with) drink
           "Adi is served a drink by me."
 
-       e. Suguhi Adi minuman!
-          serve-i Adi drink
-          "Serve Adi a drink!"
-
-The displaced theme can be non-core and surfaces as oblique (PP). For
-example, the verb *menyuguhi* "serve" can be ditransitive as in (4b) or
-monotransitive as in (4c).
-
-    6. f. Budi menyuguhi Adi dengan minuman.
-          Budi ACT-serve Adi with drink
-          "Budi serves Adi a drink."
-
-       g. Adi disuguhi (Budi) dengan minuman.
-          Adi PASS-serve-i (Budi) with drink
-          "Adi is served (by Budi) a drinl."
-
-       h. Adi saya suguhi dengan minuman.
-          Adi 1SG serve-i with drink
-          "Adi is served a drink by me."
-
-       i. Suguhi Adi dengan minuman!
-          serve-i Adi with drink
+       e. Suguhi Adi (dengan) minuman!
+          serve-i Adi (with) drink
           "Serve Adi a drink!"
 
 -   **Type 3 (Monotransitive -&gt; Monotransitive with repetition or
@@ -372,6 +400,9 @@ repetition or intensification. For example,
        e. Pukuli Adi!
           hit-i Adi
           "Hit Adi repeatedly!"
+
+A new predicate, e.g. \_repeatedly\_a\_rel can be added in the MRS of
+this type.
 
 Arka et al. (2009: 97) notes that the object is semantically linked to a
 locative-goal role and the action is applied to a surface of an object.
@@ -566,18 +597,34 @@ randomness, lack of specific purpose. For example,
 verb. The reduplication results in an action performed repeatedly. For
 example,
 
--   *pijit* &gt; *meN-*+ &gt; *memijit* "massage" &gt; +REDUP &gt;
-    *memijit-mijit* "massage repeatedly"
+-   *pijit* "massage" &gt; *meN-*+ &gt; *memijit* "massage" &gt;
+    +REDUP &gt; *memijit-mijit* "massage repeatedly"
 
--   *bagi* &gt; *meN-*+ &gt; *membagi* "divide" &gt; +REDUP &gt;
-    *membagi-bagi* "distribute, divide to many people"
+-   *bagi* "divide" &gt; *meN-*+ &gt; *membagi* "divide" &gt;
+    +REDUP &gt; *membagi-bagi* "distribute, divide to many people"
 
--   *cek* &gt; *meN-*+ &gt; *mengecek* "check" &gt; +REDUP &gt;
+-   *cek* "check" &gt; *meN-*+ &gt; *mengecek* "check" &gt; +REDUP &gt;
     *mengecek-ngecek* "check repeatedly"
 
 -   *amat* &gt; +*-i* &gt; *amati* "observe" &gt; *meN-*+ &gt;
     *mengamati* "observe" &gt; +REDUP &gt; *mengamat-amati* "keep
     observing, observe repeatedly"
+
+-   *masuk* "go.in" &gt; +*-i* &gt; *masuki* "enter" &gt; *meN-*+ &gt;
+    *memasuki* "enter" &gt; +REDUP &gt; *memasuk-masuki* "enter
+    repeatedly"
+
+-   *kirim* "send" &gt; +*-i* &gt; *kirimi* "send" &gt; *meN-*+ &gt;
+    *mengirimi* "send" &gt; +REDUP &gt; *mengirim-ngirimi* "send
+    repeatedly"
+
+-   *pukul* "hit" &gt; +*-i* &gt; *pukuli* "hit repeatedly" &gt;
+    *meN-*+ &gt; *memukuli* "hit repeatedly" &gt; +REDUP &gt;
+    *memukul-mukuli* "hit repeatedly"
+
+-   *panas* "hot" &gt; +*-i* &gt; *panasi* "heat" &gt; *meN-*+ &gt;
+    *memanasi* "heat" &gt; +REDUP &gt; *memanas-manasi* "heat
+    repeatedly"
 
 <!-- -->
 
@@ -596,12 +643,24 @@ example,
         d. Amat-amati orang itu!
            "Observe that person!"
 
+Similar to type 3 of the applicative *-i* mentioned above, a new
+predicate, e.g. \_repeatedly\_a\_rel can be added in the MRS. The
+difficult part is how we can build the reduplicated form
+**meN-+\[base\]-N-+\[base\](+-i)** from the base.
+
 **Reciprocals** The base is transitive verb and the reduplication makes
 it to intransitive verb denoting a reciprocal action. The subject must
 be plural as in example (9). For example,
 
+-   *kirim* "send" &gt; +*-i* &gt; *kirimi* "send" &gt; +REDUP &gt;
+    *kirim-kirimi* &gt; *meN-*+ &gt; *kirim-mengirimi* "send each other"
+
 -   *pukul* "hit" &gt; +REDUP &gt; *pukul-pukul* &gt; *meN-*+ &gt;
     *pukul-memukul* "hit each other"
+
+-   *pukul* "hit" &gt; +*-i* &gt; *pukuli* "hit repeatedly" &gt;
+    +REDUP &gt; *pukul-pukuli* &gt; *meN-*+ &gt; *pukul-memukuli* "hit
+    each other repeatedly"
 
 -   *harga* "value" &gt; +*-i* &gt; *hargai* "respect" &gt; +REDUP &gt;
     *harga-hargai* &gt; *meN-*+ &gt; *harga-menghargai* "respect each
@@ -619,6 +678,10 @@ be plural as in example (9). For example,
         b. Anak-anak itu pukul-memukul.
            child-REDUP that hit-ACT-hit
            "Those children hit each other."
+
+In the MRS, we can add recip-pronoun and pronoun\_q\_rel. The difficult
+part is how we can build the reduplicated form
+**\[base\]-meN-+\[base\](+-i)** from the base.
 
 ## Questions
 
