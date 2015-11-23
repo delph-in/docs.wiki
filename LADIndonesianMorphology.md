@@ -16,8 +16,8 @@ word order. Argument alternations are triggered by passive and
 applicative constructions.
 
 The purpose of this session is to show what we are currently doing with
-reduplication in Indonesian and to discuss the connection and complexity
-with voice and valence changing/applicatives.
+**reduplication** in Indonesian and to discuss the connection and
+complexity with voice and valence changing/applicatives.
 
 The following topics will be presented:
 
@@ -27,7 +27,7 @@ The following topics will be presented:
 
 3.  [Applicative constructions](/LADIndonesianMorphology#App)
 
-4.  [Verb reduplication](/LADIndonesianMorphology#Redup)
+4.  [Reduplication](/LADIndonesianMorphology#Redup)
 
 ## Verbs
 
@@ -39,21 +39,25 @@ explanation for the following forms other than usage:
 
 -   (without affixation) *mandi* "bathe"
 
--   (with *ber-*) *berbaring* (*ber-*+*baring*) "lie down"
+-   (with *ber-*) *baring* &gt; *ber-*+ &gt; *berbaring* "lie down"
 
--   (with *meN-*) *menginap* (*meN-*+*inap*) "stay, spend the night"
+-   (with *meN-*) *inap* &gt; *meN-*+ &gt; *menginap* "stay, spend the
+    night"
 
 \* When *meN-* combines with bases, a number of nasalization (sound
-changes) or morphology process occur. Moeljadi, Bond and Song (2015)
-discuss the implementation of this morphology process in INDRA.
+changes) or morphology process occur. [Moeljadi, Bond and Song
+(2015)](http://aclweb.org/anthology/W/W15/W15-3302.pdf) discuss the
+implementation of this morphology process in INDRA.
 
 If the base is other than verb, either *ber-* or *meN-* must occur to
 derive verb. Here also there is sometimes no predictability about which
 affix will occur. For example,
 
--   (with *ber-*) *berteriak* (*ber-*+*teriak*) "yell, shout"
+-   (with *ber-*) *teriak* "yell, shout" (noun) &gt; *ber-*+ &gt;
+    *berteriak* "yell, shout" (verb)
 
--   (with *meN-*) *memekik* (*meN-*+*pekik*) "scream"
+-   (with *meN-*) *pekik* "scream" (noun) &gt; *meN-*+ &gt; *memekik*
+    "scream" (verb)
 
 In this session, due to time constraints, *ber-* will not be discussed.
 
@@ -63,28 +67,31 @@ According to Sneddon et al. (2010: 69-70), Some intransitive verbs with
 *meN-* have verbal bases. *meN-* is required to produce a well-formed
 verb. For example,
 
--   *mengungsi* (*meN-*+*ungsi*) "flee"
+-   *ungsi* &gt; *meN-*+ &gt; *mengungsi* "flee"
 
--   *meledak* (*meN-*+*ledak*) "explode"
+-   *ledak* &gt; *meN-*+ &gt; *meledak* "explode"
 
--   *menyanyi* (*meN-*+*nyanyi*) "sing"
+-   *nyanyi* &gt; *meN-*+ &gt; *menyanyi* "sing"
 
--   *menginap* (*meN-*+*inap*) "spend the night"
+-   *inap* &gt; *meN-*+ &gt; *menginap* "spend the night"
 
--   *meluncur* (*meN-*+*luncur*) "slide"
+-   *luncur* &gt; *meN-*+ &gt; *meluncur* "slide"
 
 Many intransitive verbs with *meN-* have noun bases. A number of
 different meanings can be identified.
 
--   Some verbs mean "go to \[location-base\]". For example, *mendarat*
-    (*meN-*+*darat* land) "(go to) land"
+-   Some verbs mean "go to \[location-base\]". For example,
+
+    *darat* "land" &gt; *meN-*+ &gt; *mendarat* "(go to) land"
 
 -   Some verbs mean "become like, resemble \[base\]". For example,
-    *menggunung* (*meN-*+*gunung* mount) "pile up, mount up" (lit.
-    "become like a mount")
 
--   Some verbs mean "produce \[sound-base\]". For example, *mengeong*
-    (*meN-*+*ngeong* meow) "meow"
+    *gunung* "mount" &gt; *meN-*+ &gt; *menggunung* "pile up, mount up"
+    (lit. "become like a mount")
+
+-   Some verbs mean "produce \[sound-base\]". For example,
+
+    *ngeong* "meow" (noun) &gt; *meN-*+ &gt; *mengeong* "meow" (verb)
 
 <!-- -->
 
@@ -105,12 +112,14 @@ characteristic of \[base\]". The number of such forms is limited and
 unpredictable, although there is some degree of productivity. For
 example,
 
--   *menghebat* (*meN-*+*hebat* intense) "intensify" (lit. "become
-    intense")
+-   *hebat* "intense" &gt; *meN-*+ &gt; *menghebat* "intensify" (lit.
+    "become intense")
 
--   *menghangat* (*meN-*+*hangat* warm) "warm up" (lit. "become warm")
+-   *hangat* "warm" &gt; *meN-*+ &gt; *menghangat* "warm up" (lit.
+    "become warm")
 
--   *memerah* (*meN-*+*merah* red) "redden" (lit. "become red")
+-   *merah* "red" &gt; *meN-*+ &gt; *memerah* "redden" (lit. "become
+    red")
 
 #### Intransitive verbs in INDRA
 
@@ -121,6 +130,10 @@ with *meN-* in the lexicon. For example, for the verb *mengeong* "meow",
     mengeong := intr-verb-lex &
       [ STEM < "mengeong" >,
         SYNSEM.LKEYS.KEYREL.PRED "_mengeong_v_rel" ].
+
+We do not specify the meanings in detail, e.g. "go to \[base\]",
+"resemble \[base\]", "produce \[sound-base\]", and "become
+\[adjective-base\]".
 
 Try to parse and generate the following sentence in demophin!
 
@@ -138,11 +151,11 @@ pronoun agent. Voice is discussed in the next section.
 
 Most transitive verbs have verb bases. For example,
 
--   *membuka* (*meN-*+*buka*) "open"
+-   *buka* "open" &gt; *meN-*+ &gt; *membuka* "open"
 
--   *mencuri* (*meN-*+*curi*) "steal"
+-   *curi* "steal" &gt; *meN-*+ &gt; *mencuri* "steal"
 
--   *mengejar* (*meN-*+*kejar*) "chase"
+-   *kejar* "chase" &gt; *meN-*+ &gt; *mengejar* "chase"
 
 <!-- -->
 
@@ -153,11 +166,12 @@ Most transitive verbs have verb bases. For example,
 Some transitive verbs have noun bases and mean "use \[base\] on the
 object, apply \[base\] to the object". For example,
 
--   *menggunting* (*meN-*+*gunting* scissors) "cut with scissors"
+-   *gunting* "scissors" &gt; *meN-*+ &gt; *menggunting* "cut with
+    scissors"
 
--   *mengecat* (*meN-*+*cat* paint) "paint"
+-   *cat* "paint" (noun) &gt; *meN-*+ &gt; *mengecat* "paint" (verb)
 
--   *menggergaji* (*meN-*+*gergaji* saw) "saw"
+-   *gergaji* "saw" (noun) &gt; *meN-*+ &gt; *menggergaji* "saw" (verb)
 
 #### Transitive verbs in INDRA
 
@@ -204,15 +218,15 @@ Consider this example:
 
 (Moeljadi, Bond and Song 2015)
 
-In Example (1a), the verb *mengejar* is formed from *meN-* and the base
-*kejar* and takes two arguments. *MeN-* is changed to *di-* in passive
-type one (Sneddon et al. 2010: 256-257) and takes one argument with
-optional agent as in Example (1b) and without prefixes in passive type
-two (Sneddon et al. 2010: 257-258) and takes two arguments with the
-agent preceding the verb as in Example (1c). Sneddon et al. (2010:
-256-257) states that in passive type one, the actor is third person or a
-noun, while in passive two, the agent is a pronoun or pronoun substitute
-and it comes before the unprefixed verb.
+In the above example (a), the verb *mengejar* is formed from *meN-* and
+the base *kejar* and takes two arguments. *MeN-* is changed to *di-* in
+passive type one (Sneddon et al. 2010: 256-257) and takes one argument
+with optional agent as in (b) and without prefixes in passive type two
+(Sneddon et al. 2010: 257-258) and takes two arguments with the agent
+preceding the verb as in (c). Sneddon et al. (2010: 256-257) states that
+in passive type one, the actor is third person or a noun, while in
+passive two, the agent is a pronoun or pronoun substitute and it comes
+before the unprefixed verb.
 
 In INDRA, passive constructions have not been implemented yet.
 
@@ -256,9 +270,13 @@ INDRA). For example,
 
 Other examples are:
 
--   *datang ke* "come to" &gt; *mendatangi*
+-   *datang* "come" &gt; +*-i* &gt; *datangi* "come to" &gt;
+    *meN-*+ &gt; *mendatangi* "come to" (roughly has the same meaning as
+    *datang ke* "come to")
 
--   *masuk ke* "go.in to" &gt; *memasuki* "enter"
+-   *masuk* "go.in" &gt; +*-i* &gt; *masuki* "enter" &gt; *meN-*+ &gt;
+    *memasuki* "enter" (roughly has the same meaning as *masuk ke*
+    "go.in to")
 
 -   **Type 2 (Monotransitive -&gt; Ditransitive, Three-place
     Monotransitive)**
@@ -425,17 +443,23 @@ implemented rules for noun and adjective reduplication in INDRA.
 
 ### Noun and adjective reduplication
 
-Reduplicated forms can have unreduplicated or no unreduplicated
-counterparts (treated as single bases) (Sneddon et al. 2010: 19). For
+According to Sneddon et al. (2010: 19), reduplicated forms can have
+unreduplicated counterparts. For example,
+
+-   *batu* "stone(s)" &gt; +REDUP &gt; *batu-batu* "stones"
+
+-   *es krim* "ice cream(s)" &gt; +REDUP &gt; *es krim-es krim* "ice
+    creams"
+
+-   *mata* "eye(s)" &gt; +REDUP &gt; *mata-mata* "eyes"
+
+In addition, reduplicated forms can have no unreduplicated counterparts
+(treated as single bases) which cannot be further reduplicated. For
 example,
 
--   *batu* "stone" &gt; *batu-batu* "stones"
+-   *mata-mata* "spy, spies"
 
--   *es krim* "ice cream" &gt; *es krim-es krim* "ice creams"
-
--   *mata* "eye" &gt; *mata-mata* "spy", "eyes"
-
--   *sia* &gt; *sia-sia* "futile"
+-   \**mata-mata-mata-mata* FOR "spies"
 
 Sneddon et al. (2010: 20, 22) notes that the major function of noun
 reduplication is to indicate plurality as illustrated in the examples
@@ -530,25 +554,25 @@ Indonesian.
 reduplication results in an action done in casual or leisurely way or
 randomness, lack of specific purpose. For example,
 
--   *duduk* "sit" &gt; *duduk*+REDUP &gt; *duduk-duduk* "sit about"
+-   *duduk* "sit" &gt; +REDUP &gt; *duduk-duduk* "sit about"
 
--   *lihat* "see" &gt; *meN-*+*lihat* &gt; *melihat* "see" &gt;
-    +REDUP &gt; *melihat-lihat* "have a look around"
+-   *lihat* "see" &gt; *meN-*+ &gt; *melihat* "see" &gt; +REDUP &gt;
+    *melihat-lihat* "have a look around"
 
--   *tulis* "write" &gt; *meN-*+*tulis* &gt; *menulis* "write" &gt;
-    +REDUP &gt; *menulis-nulis* "write randomly"
+-   *tulis* "write" &gt; *meN-*+ &gt; *menulis* "write" &gt; +REDUP &gt;
+    *menulis-nulis* "write randomly"
 
 **Repetition or plurality** The base can be intransitive or transitive
 verb. The reduplication results in an action performed repeatedly. For
 example,
 
--   *pijit* &gt; *meN-*+*pijit* &gt; *memijit* "massage" &gt;
-    +REDUP &gt; *memijit-mijit* "massage repeatedly"
+-   *pijit* &gt; *meN-*+ &gt; *memijit* "massage" &gt; +REDUP &gt;
+    *memijit-mijit* "massage repeatedly"
 
--   *bagi* &gt; *meN-*+*bagi* &gt; *membagi* "divide" &gt; +REDUP &gt;
+-   *bagi* &gt; *meN-*+ &gt; *membagi* "divide" &gt; +REDUP &gt;
     *membagi-bagi* "distribute, divide to many people"
 
--   *cek* &gt; *meN-*+*cek* &gt; *mengecek* "check" &gt; +REDUP &gt;
+-   *cek* &gt; *meN-*+ &gt; *mengecek* "check" &gt; +REDUP &gt;
     *mengecek-ngecek* "check repeatedly"
 
 -   *amat* &gt; +*-i* &gt; *amati* "observe" &gt; *meN-*+ &gt;
