@@ -20,16 +20,17 @@ semantics to succeed in generation, the above wellformedness constraints
 to ‘deviant’ input structures; underspecification of the label topology
 is often not possible.
 
-Generation from (formally less complex) EDS inputs, thus, might in all
+Generation from (formally less complex) EDS inputs, thus, would in all
 likelihood lower the burden for creators of semantics for ERG
-generation. For the above reason, however, conversion from EDSs to full
-MRSs will require some additional (scope-related) information, beyond
-what is explicit in the EDS. It is an open question whether and to what
-degree this information can be automatically added to an input EDS or,
-in other words, how much of the scope underspecification mechanisms of
-the ERG can be predicted from basic predicate–argument dependencies and
-static information about the grammar (which can in principle include
-lexical information about individual predicates).
+generation. For the above reasons, however, conversion from EDSs to full
+MRSs will require insertion of some additional (scope-related)
+information, beyond what is explicit in the EDS. It is an open question
+whether and to what degree this information can be automatically added
+to an input EDS or, in other words, how much of the scope
+underspecification mechanisms of the ERG can be predicted from basic
+predicate–argument dependencies and static information about the grammar
+(which may in principle include lexical information about individual
+predicates).
 
 This page documents an ongoing experiment in this direction, aiming for
 a tiny target audience of ERG insiders in its present form.
@@ -40,8 +41,8 @@ As of mid-November 2015, the LOGON infrastructure includes code to
 mechanically rewrite an EDS into an incomplete ‘pseud’-MRS, with one EP
 per node, logical variables introduced according to the ‘distinguished
 variable’ notion of Oepen & Lønning (2006), and one role per dependency
-edge. Assuming that the ERG SEM-I is available, this format conversion
-can be invoked as follows:
+edge. Assuming that the ERG SEM-I is available, format conversion can be
+invoked as follows:
 
       MRS(23): (lkb::do-parse-tty "she didn't sing.")
       MRS(24): (setf eds (ed-convert-edge (first *parse-record*)))
@@ -63,16 +64,16 @@ default in the LOGON code now is to show node properties, optionally
 prefixed with type a designator, enclosed between curly braces inbetween
 the node label, (optional) surface link, and the list of outgoing
 dependency edges (to revert EDS textual serialization to the old
-default, set \*eds-show-properties-p\* to nil).
+behavior, set \*eds-show-properties-p\* to nil).
 
 In the MRS above, the argument of the negation is an eventuality, and
-the quantifier lacks its restrictor. To extend this structure into an
-ERG-compliant MRS (where the argument of the negation is scopal, for
-example), there is an emerging set of MRS rewrite rules, bundled as a
-stand-alone transfer grammar with the forthcoming 1214 release candidate
-of the ERG (see the sub-directory ‘eds/’ and, specifically, comments in
-the files ‘mark.mtr’ and ‘scope.mtr’ for the general approach). At
-present,
+the quantifier lacks its restrictor (which would prevent successful
+generation). To extend this structure into an ERG-compliant MRS (where
+the argument of the negation is scopal, for example), there is an
+emerging set of MRS rewrite rules, bundled as a stand-alone transfer
+grammar with the forthcoming 1214 release candidate of the ERG (see the
+sub-directory eds/ and, specifically, comments in the files mark.mtr and
+scope.mtr for the general approach). At present,
 
 # Interactive Experimentation
 
@@ -84,7 +85,7 @@ EDSs via [\[incr tsdb()\]](http://www.delph-in.net/itsdb), apply the EDS
 transfer rules from the multi-MRS browser, and send transfer results to
 generation afterwards.
 
-For step (a), the following command will generate a new profile ‘mrs.d’
+For step (a), the following command will generate a new profile mrs.d
 from the treebanked version of the MRS test suite included with the ERG:
 
       $LOGONROOT/redwoods --erg --thin --semantics eds --target mrs.d mrs
@@ -104,15 +105,15 @@ use the following:
       (lmt)
       (rsa :eds)
 
-Once [\[incr tsdb()\]](http://www.delph-in.net/itsdb) has recorded the
-‘mrs.d’ profile, use *Browse \| Results* (in the second LOGON instance,
+Once [\[incr tsdb()\]](http://www.delph-in.net/itsdb) has registered the
+mrs.d profile, use *Browse \| Results* (in the second LOGON instance,
 i.e. the one loaded with the EDS transfer grammar) to obtain a summary
 of exemplars and associated syntactic and semantic analyses.
 Double-clicking on the red numbers in the *MRS* column will retrieve the
 recorded EDSs for that exemplar and invoke the multi-MRS browser on
-them; when given an EDS input structure, the browser will automatically
-invoke the conversion to pseudo-MRS. Much like in interactive
-development for MT (see Step (5) on the
+them; when given an EDS input structure, the browser will (now)
+automatically invoke the conversion to pseudo-MRS. Much like in
+interactive development for MT (see Step (5) on the
 [LogonInstallation](LogonInstallation) page), the *Transfer* button will
 invoke the EDS transfer grammar and display the result (*Debug \|
 Indexed* will show a more readable view; *Debug \| Step* supports
@@ -125,8 +126,9 @@ instance providing the generation server).
 # Known Limitations
 
 The code for serialization of EDSs including node properties, for
-reading EDSs back in, and for conversion from EDS to MRS was added to
-the LOGON Tree in late November 2015 and will likely undergo further
+reading EDSs back in, for conversion from EDS to MRS, and for the new
+type of flow control in the EDS transfer grammar was added to the
+LOGON Tree in late November 2015 and will likely undergo further
 refinement; at present, generation from EDSs requires that the LOGON
 tree is run from source code.
 
