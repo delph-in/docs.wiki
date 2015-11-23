@@ -512,7 +512,7 @@ rules redup-noun-lex-rule or redup-adj-lex-rule.
     %suffix (* ²)
     redup-adj-lex-rule.
 
-redup-noun-lex-rule makes the number plural (PNG.PERNUM pl) and
+redup-noun-lex-rule makes the number plural (PNG.PERNUM pl) and
 redup-adj-lex-rule states that the reduplicated adjective should unify
 with a plural head noun.
 
@@ -631,22 +631,23 @@ be plural as in example (9). For example,
 
 -   Arka, I W., M. Dalrymple, M. Mistica, S. Mofu, A. Andrews, and J.
     Simpson (2009) A linguistic and computational morphosyntactic
-    analysis for the applicative -i in Indonesian. In The Proceedings of
-    the LFG 09 Conference, edited by M. Butt and T. H. King. Cambridge
+    analysis for the applicative -i in Indonesian. In *The Proceedings
+    of the LFG 09 Conference*, edited by M. Butt and T. H. King.
+    Cambridge
 
 -   Mistica, Meladel, I W. Arka, T Baldwin, and A Andrews (2009) Double
     Double, Morphology and Trouble: Looking into Reduplication in
-    Indonesian. In Proceedings of the Australasian Language Technology
-    Workshop (ALTW 2009) Sydney, Australia, edited by L. Pizzato and R.
+    Indonesian. In *Proceedings of the Australasian Language Technology
+    Workshop (ALTW 2009)* Sydney, Australia, edited by L. Pizzato and R.
     Schwitter, 44—52. UNSW, Sydney.
 
 -   Moeljadi, David, Francis Bond, and Sanghoun Song (2015) [Building an
     HPSG-based Indonesian Resource Grammar
     (INDRA)](http://aclweb.org/anthology/W/W15/W15-3302.pdf). In
-    Proceedings of the Grammar Engineering Across Frameworks (GEAF)
-    Workshop, 53rd Annual Meeting of the ACL and 7th IJCNLP, pages 9–16,
-    Beijing, China, July 26-31, 2015.
+    *Proceedings of the Grammar Engineering Across Frameworks (GEAF)
+    Workshop, 53rd Annual Meeting of the ACL and 7th IJCNLP*, pages
+    9–16, Beijing, China, July 26-31, 2015.
 
 -   Sneddon, James Neil, Alexander Adelaar, Dwi Noverini Djenar, and
-    Michael C. Ewing (2010) Indonesian Reference Grammar. Allen & Unwin,
-    New South Wales, 2 edition.
+    Michael C. Ewing (2010) *Indonesian Reference Grammar*. Allen &
+    Unwin, New South Wales, 2 edition.
