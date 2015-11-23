@@ -47,20 +47,8 @@ explanation for the following forms other than usage:
 \* When *meN-* combines with bases, a number of nasalization (sound
 changes) or morphology process occur. [Moeljadi, Bond and Song
 (2015)](http://aclweb.org/anthology/W/W15/W15-3302.pdf) discuss the
-implementation of this morphology process in INDRA. In irules.tdl, the
-rules are listed as follows:
-
-    act-prefix :=
-    %prefix (p mem) (b memb) (m mem) (f memf) (v memv) (w mew) (t men) (d mend) (n men) (r mer) (s meny) (z menz) (l mel) (c menc) (j menj) (ny meny) (y mey) (k meng) (kh mengkh) (g mengg) (ng meng) (q mengq) (h mengh) (a menga) (i mengi) (u mengu) (e menge) (o mengo)
-    act-lex-rule &
-      [ SYNSEM.LOCAL.CAT.VAL.COMPS.FIRST.OPT - ].
-
-The rules for the irregular sound changes (e.g. with one-syllable base)
-are listed in irregs.tab, for example:
-
-    mengecek act-prefix cek
-    mengebel act-prefix bel
-    mengebom act-prefix bom
+implementation of this morphology process in INDRA. See also [Transitive
+verbs in INDRA](/LADIndonesianMorphology#Trans).
 
 If the base is other than verb, either *ber-* or *meN-* must occur to
 derive verb. Here also there is sometimes no predictability about which
@@ -203,6 +191,21 @@ We apply lexical rules for transitive verbs.
         DTR tr-verb-lex ].
 
     act-lex-rule := voice-lex-rule-super.
+
+Regarding the sound changes or morphological process of *meN-*, in
+irules.tdl, the rules are listed as follows:
+
+    act-prefix :=
+    %prefix (p mem) (b memb) (m mem) (f memf) (v memv) (w mew) (t men) (d mend) (n men) (r mer) (s meny) (z menz) (l mel) (c menc) (j menj) (ny meny) (y mey) (k meng) (kh mengkh) (g mengg) (ng meng) (q mengq) (h mengh) (a menga) (i mengi) (u mengu) (e menge) (o mengo)
+    act-lex-rule &
+      [ SYNSEM.LOCAL.CAT.VAL.COMPS.FIRST.OPT - ].
+
+The rules for the irregular sound changes (e.g. with one-syllable base)
+are listed in irregs.tab, for example:
+
+    mengecek act-prefix cek
+    mengebel act-prefix bel
+    mengebom act-prefix bom
 
 Try to parse and generate the following sentence in demophin!
 
