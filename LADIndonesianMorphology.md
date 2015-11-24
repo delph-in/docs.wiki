@@ -460,6 +460,11 @@ Type 4 of *-i* results in causativisation. For example,
           hot-i water=DEF
           "Heat the water!"
 
+       f. Budi membuat airnya memanas.
+          Budi make    water  hot.
+          "Budi makes the water hot." 
+
+
     10. a. Budi menguliti kambing.
            Budi ACT-skin-i goat
            "Budi peels the goat skin."
