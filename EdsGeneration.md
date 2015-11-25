@@ -72,8 +72,10 @@ generation). To extend this structure into an ERG-compliant MRS (where
 the argument of the negation is scopal, for example), there is an
 emerging set of MRS rewrite rules, bundled as a stand-alone transfer
 grammar with the forthcoming 1214 release candidate of the ERG (see the
-sub-directory eds/ and, specifically, comments in the files mark.mtr and
-scope.mtr for the general approach). At present,
+sub-directory eds/ and, specifically, comments in the files
+[mark.mtr](http://svn.delph-in.net/erg/tags/1214/eds/mark.mtr) and
+[scope.mtr](http://svn.delph-in.net/erg/tags/1214/eds/scope.mtr) for the
+general approach). At present,
 
 # Interactive Experimentation
 
@@ -132,10 +134,11 @@ LOGON Tree in late November 2015 and will likely undergo further
 refinement; at present, generation from EDSs requires that the LOGON
 tree is run from source code.
 
-To date, the EDS transfer grammar makes no attempt to treat coordinate
-structures, is known to drop CARG values in intersective modifiers (e.g.
-cardinal adjectives), does not deal with sub-ordinated relative clauses
-(‘the dog that i think is fierce barked.’), and fails to resolve
+To date, the EDS transfer grammar (probably) has only limited coverage
+of coordinate structures; is known to drop CARG values in intersective
+modifiers (e.g. cardinal adjectives); does not deal with sub-ordinated
+relative clauses (‘the dog that i think is fierce barked.’), the
+existential ‘be’ construction, and tag questions; and fails to resolve
 predicate names that (arguably illegitimately) appear as both types and
 strings in the ERG (e.g. \_now\_a\_1). With these limitations (and
 doubtlessly others), nevertheless, generation is possible for a large
