@@ -738,3 +738,435 @@ part is how we can build the reduplicated form
 -   Sneddon, James Neil, Alexander Adelaar, Dwi Noverini Djenar, and
     Michael C. Ewing (2010) *Indonesian Reference Grammar*. Allen &
     Unwin, New South Wales, 2 edition.
+
+# Notes from VLAD
+
+David: We want to discuss the morphology of reduplication, and the
+complexity with voice and valence, and sound change in Indonesian.
+
+Indonesian intransitive verbs require the prefix meN to produce a
+well-formed sentence. But in transitive verbs this is optional, and must
+be left out in passive voice and imperative constructions.
+
+(3b), (3c) and (3d) are not implemented yet.
+
+Guy: Is meN required for all intransitive verbs?
+
+David: Yes. But meN is usually left out in spoken Indonedian for
+transitive verbs.
+
+Guy: So what is the meaning of the base 'ungsi', if you need to use meN?
+
+Francis/David: It's just the standard way of listing verbs in
+dictionaries.
+
+Guy: Are there any intransitive verbs with optional meN?
+
+David: No... You always need it.
+
+David: Concerning valence, both 'i' and 'kaN' are applicatives that
+change the valence. I'll only present 'i'. There are 4 types.
+
+We want to have the MRS for (4a) and (4b) be the same.
+
+Emily: I'm worried about the claim that the MRS for (4a) and (4b) should
+be the same. Is it that the preposition is semantically empty?
+
+Guy: How about if the 'A mango falls into a bucket'? Can it use the same
+preposition?
+
+David: Yes.
+
+Emily: How about 'A mango falls next to the bucket'? Can it use the same
+preposition?
+
+David: I would still use 'ke' but I also need to use something else.
+
+Emily: And can you still have the form 'i'?
+
+David: No.
+
+Guy: So is it \[that something else?\] more a noun or a preposition?
+
+David: I'd say noun, like a prepositional noun.
+
+Francis: Like Japanese. How productive is it in Indonesian?
+
+David: I don't know. This is not very well accounted for in reference
+grammars. Maybe 50, at most.
+
+Francis: Would you expect any intransitive verb with an optional pp
+could undergo this?
+
+David: No, not all....
+
+Emily: The point of this discussion was to think about if these 2
+examples should have the same MRS. Perhaps we now have more data to
+think about this, for later.
+
+David : For type 2, (5b) shows that Indonesian is similar to English. So
+this should be similar to how the ERG handles "Jonh handed Marry a
+letter", and should also generate "Marry was handed a letter by John".
+
+In (6b) 'with' is optional. I know it is a bit weird, but the examples
+in (6) are actually not very productive.
+
+Emily: In any case (6) doesn't look like it needs a rule. So you can set
+these aside as you are designing the rules for the examples in (5).
+
+Guy: How do you know that (6) is using the 'i' suffice and that 'i' is
+not just part of the root?
+
+David: Because you can have the applicative construction 'kaN' as well,
+and I can use the suffix 'kaN' instead of 'i'.
+
+For the MRS of Type 3, I can make the MRS have a \_repeatedly\_a\_rel
+inserted. But In number (8), you can see that there is also another
+sense of plurality for the object. But comparing to number (7), the
+sense in (8) is much less productive.
+
+Francis: Do you think these need to have a different semantics? Or that
+the interpretation can be left for later, and not part of the MRS?
+
+David: Yes, maybe left for later is fine.
+
+Guy: In (8b) does it have 2 meanings? If you use the hit verb, can you
+have the two readings 'repeatedly' and 'one by one'. (e.g. you have lots
+of animals and you hit one by one)
+
+David: My reading is that repeatedly (one animal).
+
+Guy: How if you had the animals pluralised?
+
+David: I think it's possible. It's ambiguous, and that's why Arka also
+classifies these two as the same type.
+
+Francis: Good that's a simpler analysis.
+
+David: For Type 4, I think the MRS should be close to causatives. Like
+'hit cause v2'. It's also possible to say 'Budi makes the water hot'
+(e.g. Budi mambuat water hot)
+
+Emily: In the ERG this is encoded by separate predicates, but it doesn't
+mean you can't make it through affixes...
+
+Guy: Can you use an intransitive verb that can NOT be used as an
+adjective?
+
+David: I don't think so...
+
+Guy: Couldn't you do something like 'Budi makes the goat fall'
+
+David: Yes, but with the suffix 'kaN', not with 'i'.
+
+Guy: I meant 'fall', not 'full'.
+
+David: Ahh, then no! You need to say 'makes Adi fall'. But it has a
+metaphorical sense...
+
+Guy: What if you wanted to make it literate?
+
+David: In that case you can't use that 'i', you need to use membuat (to
+make).
+
+Francis: And for something like 'He walked the dog' as in 'He makes the
+dog walk.'
+
+David: Then I can't use 'i' either. I'll say 'makes the dog walk'.
+
+Francis: And do you need 'meN' in this case?
+
+David: No...
+
+Francis: How productive is this? Can I 'table the wood' (i.e. make the
+wood into to table)?
+
+David: No....
+
+Francis: Because, currently. we don't allow you to verb any noun in
+English, although that can be done.
+
+David: Yes I agree, not all noun can have this 'i' or 'kaN'.
+
+Emily: The difficult thing is the triage between productivity and what
+what you need to include in the lexicon. But I think you're on the right
+track. In the cases were you can have both 'i' or 'kan' it's a bit
+weirder, but you include the 'i' form in the lexicon and have a rule
+strip it before applying 'kaN'.
+
+David: But between 'kaN' and 'i' there are also slight changes in
+meaning. Like "trying to boil the water" would use 'kaN', it can mean
+unaccomplishment.
+
+Dan: in (10a) and (10b) how do you get the magic interpretation of skin?
+Both positive and negative?
+
+David: Right! For (10b) we don't expect the book to have cover, so it
+covers the book. But maybe it's only for this special case.
+
+Francis: And interstitially enough, we also get this in English. we have
+examples were skin means to peal, and to add skin.
+
+Dan/Emily: Examples???
+
+Francis: Can I skin the application to put my cat picture on it? I'm
+fairly sure I've heard it used.
+
+Emily: But also fairly different senses for the noun too...
+
+Dan: How about covering with skin someone that has been burned? Can this
+be cover with skin?
+
+Emily: In 3D modelling there is also a sense of putting a skins on.
+
+Francis: Well, if they are both reasonably common in Indonesian, should
+we (Dan) have 2 single predicates or one ambiguous predicate?
+
+Dan: If you have an ambiguous predicates, you can't predict the argument
+structure.
+
+Emily: You seem to be arguing in favour of some kind of selection
+restriction? Do we want to model that?
+
+Dan: I don't know. Maybe?
+
+Francis: I think you're right we don't know what to do, but I think we
+can have 2 different predicates.
+
+David: Now the main part -- reduplication! Nouns, adjectives and verbs
+can be reduplicated in Indonesian. We currently have only noun and
+adjective reduplication implemented.
+
+In (11d), if you reduplicate both the noun and the adjective is possible
+but not very standard, and it's not in reference grammars. It happens
+often enough. So far we have implemented this with regular expressions.
+and also have in l-rules.tdl, and these make the number plural for both
+the noun and the adjective.
+
+Emily: I'm using Demophin and batu is appearing as single, and I thought
+it should be plural, for what you are saying.
+
+Francis: Right, we decided to set the default to 3rd person singlugar,
+to avoid over generation. And \[for fun\] one of the reasons we use this
+superscript 2 is that, in Indonesian, people actually use 'mata2' to
+mean 'mata-mata' when chatting or texting.
+
+Emily: You might want to have a look to Berthold's paper, where he
+explains how to treat the reduplication in Hausa.
+
+Francis: Yes, we know. But I think he is doing stuff with chart
+mapping... =(
+
+David. The last example is also nice to see the interaction between
+rules. We can have, for example. the enclitic nya (the / 3rd person
+singular). So this is 'the spy' or 'his/her spy', and it still works
+fine.
+
+But even though we could implement this for nouns and adjectives, verbs
+are more difficult. In verbs, reduplication can have the meaning of
+purposelessness, or of repetition/plurality, The first sense is kind of
+ambiguous, and it can relate to the second sense...
+
+The difficulty we have concerns the sound change and the morphological
+processes can co-occur with reduplication. See, for example, cek
+"check". In the MRS, we can add the repeatedly relation.
+
+Guy: Is this the same as the previous sense of 'repeatedly'?
+
+David: In the reference grammars it's just written repeatedly... For me
+the meaning is the same.
+
+Emily: Can the verb from (7) go through the same process to mean
+repeatedly?
+
+David: Yes, pukul is there, you can add the suffix 'i', and and then
+'menN' (memukul-mukuli).
+
+Emily: So what's the 'i' doing there?
+
+David: In Arka's paper, this is not mentioned, but this 'i' is sometimes
+bounded, just like 'amati' for 'amat' does not mean repeatedly. In this
+case 'amat' is the base, but it cannot be used standalone, even in
+imperative!
+
+There also another way of reciprocating verbs (i.e. each-other) through
+reduplication. See the examples for pukul again.
+
+Also, in (13a), even though 'anak' can mean mean both child or children,
+I can't have the non-reduplicated form.
+
+Emily: Is this only for animate nouns, or it also occurs for inanimate
+(e.g. rocks hit each other).
+
+David: I prefer with reduplicated form with the plural reading, but you
+can find the not-reduplicated on google.
+
+Guy: In the previous cases you handled these with [RegExp](/RegExp), I
+think they could also work here.
+
+Francis: You can write regular expressions, but you have to have gone
+through the sound changes... and REPP happens before you go through the
+LKB. It's the reciprocals verbs that are a challenging. For example from
+pukul to pukul-mukuli.
+
+Guy: I think this could still be done with [RegExp](/RegExp) though...
+
+Francis: Yes, but then we would be applying the sound changes twice. I
+think chart mapping could allows us to do this better, and I was hoping
+to find some help here.
+
+Emily: I think this could be done best with a combination of chart
+mapping and morphology rules. Have you seen Berthold's paper (and
+grammar)?
+
+Dan: There is another radical strategy, which is to use syntactic rules.
+You can have something like a compound rule to act at the lexical level
+but as syntax. Then you'd be doing some of this composition
+syntactically.
+
+Francis: And treat some of these as semantically empty?
+
+Dan: Well, you would have to keep agnostic until later, yes.
+
+Guy: On this note, I would like to bring back the topic I raised on the
+last DELPH-IN. But this could be a very simpler case of that.
+
+Francis: I fear I lack the technical skill to implement it, but if you
+implement it I'm happy to play with it.
+
+Guy: It could be quite possible that I don't have the technical skill
+either.
+
+\[The scribe apologises, but he missed out on technical parts of this
+bit of the discussion\]
+
+Dan: We could say that the RELS list are underspecitfied, and keep
+filling it in as necessary to accommodate these changes?
+
+Emily: It seems as this would cause problems with the generator. do you
+have this in ERG?
+
+Dan: I don't see why it would be a problem, because you can still fix up
+things on the generation side.
+
+Francis: So this is similar to Petter's approach? To keep agnostic about
+the semantics until it unifies further up?
+
+Dan: Are there cases of ambiguity, where it looks like reduplicated but
+it's actualy 2 predicates.
+
+Emily: Why is this problematic?
+
+Dan: If this never occurs, then you could easily predict that they would
+always be reduplication, and if can have ambiguity you will need to
+decide.
+
+David: head 'kepala' can have both the body's head and department's head
+senses. But this would use no hyphen. So 'kepala kepala department' can
+mean head of the head of department. But with hyphen (kepala-kepala
+department), it has to mean 'heads of department'.
+
+Dan: So since there is a consistent orthographic pattern, you don't need
+to be vague about it.
+
+Francis: Ok, so far the suggestions are to play with things that don't
+introduce a predicted until we know more about it, to play further with
+regular expressions and to look at Hausa's grammar and play with chart
+mapping.
+
+Francis: Dan, does that mean that for every noun, we would need to have
+2 in the lexicon?
+
+Dan: You can create it on the fly, using chart mapping. There is no
+point into listing them all. And it would still allow the LKB to do the
+phonology
+
+Francis: So can chart mapping see more than one token at a time? If so,
+why not just say 'add something on the right and get rid of having to
+decide later?
+
+Dan: Because you gave a good argument why you needed this, to allow the
+LKB take care of the morphology later.
+
+Francis/Dan: David, tell me about the hyphen usage, can you also see it
+inside a non-reduplicated word?
+
+David: yeah you can also use it inside words, but I can't think of a
+good example now.
+
+Dan: You need the over generation of the chart.
+
+Francis: Ok, and the magical thing about using the chart is that it
+forks things, so I can say that if some things match then I can get rid
+of the other things.
+
+Also, do people have any wisdom about how to put these relations into
+the MRS? I think we could use something like a \_repeatedly\_ predicate
+that forms a small hierarchy with the word that means actually
+repeatidly, but we probably should not want to give them identical
+semantics.
+
+David: But you should be able to paraphrase them...
+
+Francis: Can 'can' and 'be able to' be paraphrased in English? I suspect
+its about the same level of sameness as that! Currently what we do is to
+say they are very similar, by giving them a super type, but don't
+collapse them. if you can give me a good test.
+
+Emily: I thought you were saying that it should have an under-bar
+because it was introduced by the morphology, but that's not a strong
+enough case.
+
+Guy: In 'membunuhi' with reduplication, does it have the same meaning? I
+mean, if they can have the repetition from the 'i' and the purposeless
+of the reduplication?
+
+Francis: Saying you're in a world where you're raising the same globin
+and repeatedly killing it.
+
+Guy: My example was bit different, but that's also a good...
+
+David: I think it's the same.
+
+Emily: This sounds like it could be interacting with aspect. Is there
+other aspect marking?
+
+David: Yes.... we have some aspectual markers.
+
+Emily: And can they co-occur with reduplication and 'i'?
+
+David: Yes, they can. It's fine...
+
+Emily: It sounds like a separate EP should be a good choice, in a
+interactive manner. And then the question is if the 'repeatedly'
+introduced the same 'repeatedly' as the regular word.
+
+Luis: Where should we go to get help with chart mapping?
+
+Francis: Peter Adolphs!
+
+Emily: I suspect that chart mapping and morphology change is Berthold.
+These LAD meetings are designed to last 90 minutes, and we have extended
+ourselves... So we should wrap up soon.
+
+Francis: One other question, for this changing something to causative...
+Should we use a lexical rule to put in the causative relation? For the
+the hot and heat relation, for example, we have a heat and make 'cause
+'to cause hot'. In this case should the ARG2 of the cause be QEQed to
+the state of being hot? I force myself to always put this in, but I'm
+unsure.
+
+Emily: Putting one in is the same as to think about a quantifier making
+scope. And I don't know what that would mean in this case.
+
+Dan/Francis: Can you say 'to cause water becomes not hot'?
+
+Emily: Well, for negation it's enough to make it a scopal argument, but
+if you have negation you can possibly have other things...
+
+Dan/Emily: The bottom line is to put the QEQ unless you have reason to
+believe otherwise.
+
+Francis: OK thanks! we'll do that!
+
+All: See you all soon!
