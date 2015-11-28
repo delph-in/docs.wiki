@@ -920,7 +920,7 @@ Emily: But also fairly different senses for the noun too...
 Dan: How about covering with skin someone that has been burned? Can this
 be cover with skin?
 
-Emily: In 3D modelling there is also a sense of putting a skins on.
+Wenjie: In 3D modelling there is also a sense of putting a skins on.
 
 Francis: Well, if they are both reasonably common in Indonesian, should
 we (Dan) have 2 single predicates or one ambiguous predicate?
@@ -928,7 +928,7 @@ we (Dan) have 2 single predicates or one ambiguous predicate?
 Dan: If you have an ambiguous predicates, you can't predict the argument
 structure.
 
-Emily: You seem to be arguing in favour of some kind of selection
+Emily: You seem to be arguing in favour of some kind of selectional
 restriction? Do we want to model that?
 
 Dan: I don't know. Maybe?
