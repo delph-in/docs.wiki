@@ -770,7 +770,10 @@ change the valence. I'll only present 'i'. There are 4 types.
 We want to have the MRS for (4a) and (4b) be the same.
 
 Emily: I'm worried about the claim that the MRS for (4a) and (4b) should
-be the same. Is it that the preposition is semantically empty?
+be the same. I think I see three possible ways of doing that: (i) The
+preposition is semantically empty; (ii) the applicative morphology adds
+an EP that matches that of the preposition; or (iii) they're not
+actually the same. Is it that the preposition is semantically empty?
 
 Guy: How about if the 'A mango falls into a bucket'? Can it use the same
 preposition?
@@ -804,8 +807,8 @@ Emily: The point of this discussion was to think about if these 2
 examples should have the same MRS. Perhaps we now have more data to
 think about this, for later.
 
-David : For type 2, (5b) shows that Indonesian is similar to English. So
-this should be similar to how the ERG handles "Jonh handed Marry a
+David: For type 2, (5b) shows that Indonesian is similar to English. So
+this should be similar to how the ERG handles "John handed Marry a
 letter", and should also generate "Marry was handed a letter by John".
 
 In (6b) 'with' is optional. I know it is a bit weird, but the examples
