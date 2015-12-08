@@ -62,6 +62,8 @@ asterisk), so as to not interfere with access control.
 
 -   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
 
+-   [KristenHowell](/KristenHowell)
+
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
 -   [DavidInman](/DavidInman)
