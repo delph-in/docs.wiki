@@ -116,3 +116,23 @@ DELPH-IN developers for about one decade, but so far they have not been
 subjected to testing by a more diverse user community. When in doubt,
 please contact [DanFlickinger](DanFlickinger) and
 [StephanOepen](StephanOepen) for assistance.
+
+# Querying Treebanks
+
+-   Some of the ERG treebank data can be searched via semantic
+    \`fingerprints'
+
+using the
+[http://wesearch.delph-in.net/deepbank/search.jsp](/Semantic%20Search%20Interface).
+For more on semantic fingerprints, see the documentation
+[ErgSemantics](ErgSemantics).
+
+-   [Fangorn](http://hum.csse.unimelb.edu.au/ts/index) provides a
+    syntactic
+
+search interface to a subset of Redwoods.
+
+-   \[\[[TreebankQueryIdeas](TreebankQueryIdeas)\|Some further thoughts
+    on kinds of searches
+
+to enable\]\]
