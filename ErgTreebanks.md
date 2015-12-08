@@ -120,13 +120,17 @@ please contact [DanFlickinger](DanFlickinger) and
 # Querying Treebanks
 
 -   Some of the ERG treebank data can be searched via semantic
-    \`fingerprints' using the
-    [http://wesearch.delph-in.net/deepbank/search.jsp](/Semantic%20Search%20Interface).
-    For more on semantic fingerprints, see the documentation
-    [ErgSemantics](ErgSemantics).
+    ‘fingerprints’ using the [WeSearch
+    Interface](http://wesearch.delph-in.net); for information on
+    fingerprinting, please see the [ErgSemantics](ErgSemantics)
+    documentation.
 
 -   [Fangorn](http://hum.csse.unimelb.edu.au/ts/index) provides a
     syntactic search interface to a subset of Redwoods.
+
+-   The [INESS Treebank Infrastructure](http://clarino.uib.no/iness)
+    also facilitates search over syntactic derivations and labeled
+    constituent trees of Redwoods and [DeepBank](DeepBank).
 
 -   [Some further thoughts on kinds of searches to
     enable](TreebankQueryIdeas)
