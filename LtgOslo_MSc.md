@@ -43,9 +43,9 @@ sense to have the external and internal reviewers complement each other.
 Prior to the proposal, the supervisor should seeks to confirm that the
 reviewers are willing to participate in the committee.
 
-\(1\) The I:SK programme directory (currently jan tore) approves the
-proposed commitee; the group manager (currently oe) coordinates the
-allocation of internal reviewers among group members.
+\(1\) The I:SK programme head (currently jan tore) approves the proposed
+commitee; the group manager (currently oe) coordinates the allocation of
+internal reviewers among group members.
 
 \(2\) Once approved, the supervisor schedules emails the committee
 details to the study adminstration; see:
