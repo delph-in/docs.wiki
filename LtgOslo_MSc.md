@@ -21,7 +21,17 @@ BSc studies), this seems like a plausible recommendation. Furthermore,
 we have at times suggested the following courses at our own department:
 
 -   INF4580: Semantic Technologies
--   INF3490: Biologically inspired computing
+
+-   INF3490: Biologically-Inspired Computing
+
+-   [SPR4106: Syntax and Semantics in Formal
+    Terms](http://www.uio.no/studier/emner/hf/ilos/SPR4106/index-eng.html)
+
+-   [INF4350: Introductory Course in
+    Bioinformatics](http://www.uio.no/studier/emner/matnat/ifi/INF4350/index-eng.html)
+
+-   [INF4380: Introduction to
+    Robotics](http://www.uio.no/studier/emner/matnat/ifi/INF4380/index-eng.html)
 
 # Scientific Essay
 
@@ -43,12 +53,12 @@ sense to have the external and internal reviewers complement each other.
 Prior to the proposal, the supervisor should seeks to confirm that the
 reviewers are willing to participate in the committee.
 
-\(1\) The I:SK programme head (currently jan tore) approves the proposed
-commitee; the group manager (currently oe) coordinates the allocation of
-internal reviewers among group members.
+\(1\) The director of the I:SK Programme Board (currently jan tore)
+approves the proposed commitee; the group manager (currently oe)
+coordinates the allocation of internal reviewers among group members.
 
-\(2\) Once approved, the supervisor schedules emails the committee
-details to the study adminstration; see:
+\(2\) Once approved, the supervisor emails the committee details to the
+study adminstration; see:
 
 -   <http://www.mn.uio.no/ifi/for-ansatte/arbeidsstotte/undervisning/veiledning-master/>
 
@@ -60,7 +70,7 @@ good to send an electronic advance copy, for example.
 
 \(4\) Well in advance of the period allocated for oral presentations,
 the supervisor schedules the time for the presentation in agreement with
-the reviewers, supervisor(s), and maybe the candidate. A common
+the reviewers, supervisor(s), and maybe even the candidate. A common
 procedure is to allow one hour for committee-internal discussion of the
 thesis, about one hour for the presentation by the candidate and
 discussion, and at least another half hour for final committee
