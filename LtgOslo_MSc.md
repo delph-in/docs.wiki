@@ -21,6 +21,7 @@ BSc studies), this seems like a plausible recommendation. Furthermore,
 we have at times suggested the following courses at our own department:
 
 -   INF4580: Semantic Technologies
+-   INF3490: Biologically inspired computing
 
 # Scientific Essay
 
