@@ -124,6 +124,11 @@ Other examples?)
     doesn't have a role in the top EP of the modifier but also doesn't
     have a role of any EP further down inside?
 
+-   TODO: Look for grounding in the semantics literature around the
+    notion of intersective modification, starting with Dowty, Wall &
+    Peters 1981 \[2012\], also chapter on Quantification in the
+    Encyclopedia of Linguistics, Barwise & Cooper 1981.
+
 # Expert External Commentary
 
 # Grammar Version
