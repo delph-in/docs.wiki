@@ -15,7 +15,7 @@ automated wellformedness tests on the MRSs, for example:
 # Optimize the Set of Quick-Check Paths
 
      cheap -limit=100000 -repp -cm -packing \
-       -qc-unif=0 -compute-qc-unif=pet/qc.tdl -packing english.grm < lkb/checkpaths.items 
+       -qc-unif=0 -compute-qc-unif=pet/qc.tdl english.grm < lkb/checkpaths.items 
 
 # Re-Generate the Core SEM-I
 
