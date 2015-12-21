@@ -62,8 +62,8 @@ quantifiers, giving two readings in cases such as:
 
 # ERS Fingerprints
 
-    h:[ARG0 e]
-    h:[ARG0 i]
+    h0:
+    h0:[ARG0 i]
 
 # Interactions
 
