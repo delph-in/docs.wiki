@@ -83,8 +83,8 @@ common nouns and quantifiers.
 
 There is search interface for ‘fingerprinting’ collections of ERG
 analyses, i.e. use the fingerprints (or variants) to search for
-instances of semantic phenomena, in either the [ESD Test
-Suite](http://wesearch.delph-in.net/esd) or the [DeepBank
+instances of semantic phenomena, in either the [CCS Test
+Suite](http://wesearch.delph-in.net/ccs) or the [DeepBank
 Treebank](http://wesearch.delph-in.net/deepbank).
 
 # How to Cite this Work
