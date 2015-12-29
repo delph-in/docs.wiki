@@ -7,11 +7,12 @@ i.e. a semantic dependency graph. The original motivation for this
 representation was ease of downstream processing, for an information
 extraction application, say.
 
-EDS since its 2002 inception has found a broader range of
-DELPH-IN-internal applications, typically where it is desirable to
-'break down' a full meaning representation into relevant, variable-free
-component pieces: designing so-called discriminants for semantics-based
-treebanking ([Oepen & Lønning,
+EDS since its 2002 inception ([Oepen, et al.,
+2002)](http://bultreebank.org/proceedings/paper10.pdf) has found a
+broader range of DELPH-IN-internal applications, typically where it is
+desirable to 'break down' a full meaning representation into relevant,
+variable-free component pieces: designing so-called discriminants for
+semantics-based treebanking ([Oepen & Lønning,
 2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
 for example; features encoding co-occurence of semantic predicates in
 parse disambiguation ([Fujita, et al.,
@@ -41,8 +42,13 @@ growing community interest in parsing into graph-shaped target
 representations. For example, this is seen in the inclusion of
 EDS-derived bi-lexical dependencies in [Task
 8](http://alt.qcri.org/semeval2014/task8/) and [Task
-18](http://alt.qcri.org/semeval2015/task18/) at the 2014 and 2015
-SemEval Conferences, respectively.
+18](http://alt.qcri.org/semeval2015/task18/) (on *Broad-Coverage
+Semantic Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval
+Conferences, respectively. EDS-derived bi-lexical semantic dependencies
+continue to be used for data-driven semantic parsing work beyond SemEval
+2015, and the [full SDP data sets](http://sdp.delph-in.net) are becoming
+publicly available through the Linguistic Data Consortium (LDC) in early
+2016.
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
@@ -165,7 +171,31 @@ Seeing that EDS is a variable-free representation, variable properties
 need to be re-associated with dependency nodes, more specifically the
 node (corresponding to the MRS elementary predication) for which a token
 variable served as the so-called *distinguished variable* (Oepen &
-Lønning, 2006).
+Lønning, 2006). Thus, each EDS node can be optionally annotated with a
+variable type and a set of property–value pairs (enclosed in curly
+braces, inbetween the node label and outgoing arcs), for example *the
+dog barked.*
+
+      {e3:
+       _1:_the_q<0:3>[BV x6]
+       x6:_dog_n_1<4:7>{x NUM sg, IND +}[]
+       e3:_bark_v_1<8:15>{e SF prop, TENSE past}[ARG1 x6]
+      }
+
+In this serialization of node properties pertaining to the underlying
+distinguished variable, the variable type (e.g. ‘x’ for instances and
+‘e’ for eventualities) is optional and, when present, needs to occupy
+the first position in the list (in which case there will in total be an
+odd number of expressions between the pair of curly braces). Empty sets
+of node properties can be omitted, as was the case in our introductory
+examples above.
+
+Serialization of node properties is enabled by the boolean configuration
+option \*eds-show-properties-p\*, which until late 2015 used to default
+to false; with emerging use of EDS for generation (see the
+[EdsGeneration](EdsGeneration) page for background) more recently, it
+seemed convenient to toggle the default behavior, in a sense trading a
+bit of compactness and readability for additional information content.
 
 # On MRS Conversion to EDS Graphs
 
@@ -182,7 +212,7 @@ Lønning, 2006).
 
 # Graph Connectivity
 
-By default, the EDS code will test for graph connectivity, i.e.
+Optionally, the EDS code can test for graph connectivity, i.e.
 reachability of nodes from the root. In the default textual EDS
 serialization format, graphs that contain sub-graphs (which can be
 individual nodes) that are not connected to the root will be flagged as
@@ -255,6 +285,8 @@ reduction through Lisp function calls like the following:
 Other valid formats include :triples, :latex, :html, and :lui, and
 various optional parameters to the function (and global variables) serve
 to customize the output in format-specific ways.
+
+# EDS Configuration Options
 
 # Semantic Wellformedness Testing
 
