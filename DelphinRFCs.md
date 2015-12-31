@@ -3,10 +3,12 @@ DELPH-IN specifications.
 
 1.  [MRS](MrsRfc)
 
-2.  [TDL](TdlRfc)
+2.  [Semantic Predicates](PredicateRfc)
 
-3.  [Version.lsp](GrammarVersionRfc)
+3.  [TDL](TdlRfc)
 
-4.  [Icons](/IconsRfc)
+4.  [Version.lsp](GrammarVersionRfc)
 
-5.  [SEM-I](SemiRfc)
+5.  [Icons](/IconsRfc)
+
+6.  [SEM-I](SemiRfc)
