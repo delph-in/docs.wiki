@@ -63,7 +63,9 @@ used (e.g., all+too\_rel, \_a+bit\_a\_1\_rel, "\_act\_v\_seem+to\_rel").
 The - character is used where it appears in the original word, or to
 show alternates in the sense (e.g., "\_tri-state\_a\_1\_rel",
 "\_ally\_v\_to-with\_rel", \_from\_p\_place-in\_rel). Other non-word
-characters sometimes in the lemma (e.g., / in "\_24/7\_a\_1\_rel").
+characters sometimes appear in the lemma (e.g., / in
+"\_24/7\_a\_1\_rel"). Unicode characters are not a problem (e.g.,
+"\_魚つり\_n\_1\_g\_rel").
 
 ## Type vs String
 
@@ -74,7 +76,11 @@ type-hierarchy means that predicates used in an MRS may unify with other
 predicates (e.g., via underspecification or a common subtype). Preds
 specified as a string are atomic types that do not exist in a hierarchy,
 and are not required to be specified in a grammar except by their
-lexical entries or lexical types.
+lexical entries or lexical types. Quoted string preds may only use
+surrounding double quotes (e.g., "\_quote\_n\_1\_rel"). An
+open-single-quoted variant (e.g., 'null\_coord\_rel) used to be
+available, but it has been deprecated and modern tools will warn the
+user upon encountering one.
 
 **Note for Developers**
 
@@ -112,9 +118,7 @@ are called **real** predicates and are contrasted with **string**
 predicates that use the underscore-delimited form discussed above. For
 example, in the XML format for MRS:
 
-```
-   1 <realpred lemma="dog" pos="n" sense="1" />
-```
+    <realpred lemma="dog" pos="n" sense="1" />
 
 **Note for Developers**
 
@@ -149,8 +153,8 @@ Therefore the following predicates are equivalent:
 
     _dog_n_1_rel
     _DOG_N_1_REL
-    '_dog_n_1_rel
     "_dog_n_1_rel"
+    '_dog_n_1_rel  ; NB: this single-quoted form is deprecated; do not use it
 
 Furthermore, a surface predicate and its corresponding decomposed "real"
 pred (see the [Real vs String](/PredicateRfc#real-vs-string) section
