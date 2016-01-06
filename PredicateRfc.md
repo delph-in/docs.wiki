@@ -110,11 +110,11 @@ sense field is just a number (e.g, "\_angstrom\_n\_1\_rel"), but it may
 be more descriptive (e.g., "\_argue\_v\_about\_rel" vs
 "\_argue\_v\_for\_rel", etc.).
 
-### Serialization: Real vs String
+### Serialization: Real vs Surface
 
 When \*MRS representations are serialized, surface predicates may appear
 decomposed to their lemma, pos, and sense values. In this context, they
-are called **real** predicates and are contrasted with **string**
+are called **real** predicates and are contrasted with **surface**
 predicates that use the underscore-delimited form discussed above. For
 example, in the XML format for MRS:
 
@@ -122,12 +122,12 @@ example, in the XML format for MRS:
 
 **Note for Developers**
 
-Real and string predicates represent the same kinds of information
+Real and surface predicates represent the same kinds of information
 (lemma, pos, sense), but for compatibility it is suggested that tools
-note whether a predicate was specified as a real or string predicate, as
-well as note the presence of quotation marks in string preds. By doing
-this, a round trip (reading then writing a predicate) can maintain the
-original form.
+note whether a predicate was specified as a real or surface predicate,
+as well as note the presence of quotation marks in string preds. By
+doing this, a round trip (reading then writing a predicate) can maintain
+the original form.
 
 ## Abstract Predicates
 
@@ -157,7 +157,7 @@ Therefore the following predicates are equivalent:
     '_dog_n_1_rel  ; NB: this single-quoted form is deprecated; do not use it
 
 Furthermore, a surface predicate and its corresponding decomposed "real"
-pred (see the [Real vs String](/PredicateRfc#real-vs-string) section
+pred (see the [Real vs Surface](/PredicateRfc#real-vs-surface) section
 above) are equivalent:
 
     _dog_n_1_rel
