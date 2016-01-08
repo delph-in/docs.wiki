@@ -15,9 +15,10 @@ variable-free component pieces: designing so-called discriminants for
 semantics-based treebanking ([Oepen & Lønning,
 2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
 for example; features encoding co-occurence of semantic predicates in
-parse disambiguation ([Fujita, et al.,
-2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf)); generative
-probability models for semantic transfer ([Oepen, et al.,
+parse disambiguation ([Toutanova, et al.,
+2002](http://bultreebank.org/proceedings/paper17.pdf); [Fujita, et al.,
+2007](http://aclweb.org/anthology-new/W/W07/W07-1204.pdf); inter alios);
+generative probability models for semantic transfer ([Oepen, et al.,
 2007](http://www.velldal.net/erik/pubs/OepVelLon07.pdf)); granular
 semantic parser evaluation ([Dridan,
 2009](http://www.dridan.com/research/papers/dridan-phdthesis.pdf);
