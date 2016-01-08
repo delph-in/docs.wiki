@@ -10,7 +10,7 @@ extraction application, say.
 EDS since its 2002 inception ([Oepen, et al.,
 2002)](http://bultreebank.org/proceedings/paper10.pdf) has found a
 broader range of DELPH-IN-internal applications, typically where it is
-desirable to 'break down' a full meaning representation into relevant,
+desirable to ‘break down’ a full meaning representation into relevant,
 variable-free component pieces: designing so-called discriminants for
 semantics-based treebanking ([Oepen & Lønning,
 2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
@@ -111,7 +111,7 @@ line), i.e. in our running example node e2 is the root of the graph.
 Note that (unlike many flavours of syntactic dependency graphs now in
 common use) EDS need not be tree-shaped, i.e. dependency nodes can have
 more than one incoming arc. In the above example, node x5 is an argument
-of both node e2 and node e16 (as the ARG1, i.e. 'deep subject' in both
+of both node e2 and node e16 (as the ARG1, i.e. ‘deep subject’ in both
 cases). Furthermore, some of the input tokens from the underlying
 utterance may not be reflected in the semantic dependency graph. In the
 above, this is true of the infinitival marker *to*, for example, which
@@ -170,8 +170,8 @@ see the [RmrsVpm](RmrsVpm) page.
 
 Seeing that EDS is a variable-free representation, variable properties
 need to be re-associated with dependency nodes, more specifically the
-node (corresponding to the MRS elementary predication) for which a token
-variable served as the so-called *distinguished variable* (Oepen &
+node (corresponding to the MRS elementary predication) for which the
+variable served as its so-called *distinguished variable* (Oepen &
 Lønning, 2006). Thus, each EDS node can be optionally annotated with a
 variable type and a set of property–value pairs (enclosed in curly
 braces, inbetween the node label and outgoing arcs), for example *the
