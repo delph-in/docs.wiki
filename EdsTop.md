@@ -71,7 +71,7 @@ sentence *Abrams promised the dog to bark.*
        e16:_bark_v_1<27:32>[ARG1 x5]
       }
 
-Semi-formally, the above structure is a dependency graph where nodes are
+Semi-formally, the above structure is a directed graph where nodes are
 labeled (among other things) with semantic predicates (e.g. proper\_q or
 \_dog\_n\_1) and arcs are labeled with semantic argument roles (e.g.
 ARG1, ARG2, or BV). Node labels can optionally be suffixed with
