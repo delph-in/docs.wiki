@@ -81,3 +81,21 @@ fills in the two forms (a grading summary and the official ‘exam’
 report) that the study administration provides (typically via the
 supervisor). The supervisor sees to it that these reports are signed and
 returned to the study administration in a timely manner.
+
+\(6\) The standard schedule for reviews is as follows:
+
+-   the reviewing committee meets for one hour, to discuss the strengths
+    and weaknesses of the thesis and set a grade; the supervisor(s)
+    participate in this meeting initially, to provide background
+    information on the genesis of the thesis, but then leaves the room
+    to let the reviewers discuss among themselves;
+-   the candidate, supervisor(s), and public audience join the reviewing
+    committee; the candidate provides an oral summary of the main
+    research results in the thesis of between 30 and 45 minutes;
+    afterwards, the reviewers engage the candidate in a scientific
+    discussion of the research, typically for around at least another
+    half hour;
+-   upon completion of the presentation and discusssion, the reviewing
+    committee deliberates in private on the grade for the oral
+    presentation and then inform the candidate, including brief oral
+    feedback on the thesis and presentation.
