@@ -9,6 +9,9 @@
 milen & nikolay on the technical side; oe (with input from francesca)
 driving the legal side
 
+for the time being, standardize on mail attribute, since Galaxy requires
+user ids to be valid email addresses.
+
 # Certification
 
 -   enroll in Type A Service trial
