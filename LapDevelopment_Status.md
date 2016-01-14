@@ -12,6 +12,9 @@ driving the legal side
 for the time being, standardize on mail attribute, since Galaxy requires
 user ids to be valid email addresses.
 
+once we have the production service working, look into more
+sophisticated IdP discovery, e.g. discojuice.
+
 # Certification
 
 -   enroll in Type A Service trial
