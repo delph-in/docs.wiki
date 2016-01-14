@@ -6,6 +6,9 @@
 
 -   CLARIN SPF
 
+milen & nikolay on the technical side; oe (with input from francesca)
+driving the legal side
+
 # Certification
 
 -   enroll in Type A Service trial
