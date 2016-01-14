@@ -25,6 +25,12 @@ be integrated with LAP version control (as of May 2015).
 Whereever possible, LAP services run as non-privileged users, typically
 laportal.
 
+Physical host and path names shall not be exposed to users; for example,
+all references to public LAP instances should be by way of symbolic
+(alias) names, e.g. lap.clarino.uio.no (production) and lap.hpc.uio.no
+(development), including in URLs and such that are part of LAP-related
+metadata or documentation.
+
 Files that are only required on the LAP front-end node should be
 organized on its local disks (typically below /home/laportal/), rather
 than in the cluster-wide shared LAP directory (/projects/lap/).
