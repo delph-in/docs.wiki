@@ -202,7 +202,6 @@ brief characteristics of some noteworthy ones:
 
 -   *Galaxy Accounting*:
 
-Instructions for setting up a local Galazy instance for development are
-at [LapDevelopment/LocalGalaxy](LapDevelopment_LocalGalaxy).
+## Accounting Database
 
 ## (External) Web Server
