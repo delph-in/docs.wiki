@@ -61,3 +61,5 @@ first invocation in a virtualenv:
 
 The server should now start, and subsequent runs should not require the
 virtualenv.
+
+And what about our custom data types (oe, 14-jan-16)?
