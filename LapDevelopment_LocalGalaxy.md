@@ -14,6 +14,9 @@ shell):
 
 # MongoDB
 
+Some notes on how MongoDB is configured on the LAP servers is available
+on the LapDevelopment/MongoDB.
+
 -   Install MongoDB via your package manager (or from source, whatever
     floats your boat); on Ubuntu, the package is simply called mongodb.
 
@@ -22,6 +25,9 @@ shell):
 -   Start the server: mongodb --dbpath \~/mongodb. If disk space is at a
     premium (by default, MongoDB wants to create 3GB of stuff initially)
     the --smallfiles option is your friend.
+
+**[ToDo](/ToDo)** Once LAPSTORE is unset, how will LAP know how to talk
+to the annotation database (oe; 14-jan-15)?
 
 # Galaxy
 
@@ -62,4 +68,4 @@ first invocation in a virtualenv:
 The server should now start, and subsequent runs should not require the
 virtualenv.
 
-And what about our custom data types (oe, 14-jan-16)?
+**[ToDo](/ToDo)** And what about our custom data types (oe; 14-jan-16)?
