@@ -2,6 +2,8 @@ The Development Team for the Language Analysis Portal (LAP)
 
 -   [HansEide](/HansEide)
 
+-   [MilenKouylekov](/MilenKouylekov)
+
 -   [EmanueleLapponi](/EmanueleLapponi)
 
 -   [StephanOepen](StephanOepen)
