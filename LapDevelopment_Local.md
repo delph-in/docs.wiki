@@ -57,6 +57,17 @@ be different.
 
 -   In the galaxy-dist directory, run the file run.sh
 
+On Debian Sid the first run fails with the following message:
+
+    WebError 0.8a couldn't be downloaded automatically.  You can try
+    building it by hand with:
+      python scripts/scramble.py -e WebError
+    Fetch failed.
+
+-   Run the indicated command python scripts/scramble.py -e WebError
+
+-   Run run.sh again
+
 On Ubuntu 14.04, the first run of run.sh fails when downloading eggs.
 This seems to be a version conflict between the system Python's version
 of some library and what Galaxy wants. It can be fixed by doing the
