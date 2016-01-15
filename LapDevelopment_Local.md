@@ -26,7 +26,7 @@ on the LapDevelopment/MongoDB.
 
 -   Create a directory for MongoDB's files. I use \~/mongodb
 
--   Start the server: mongodb --dbpath \~/mongodb. If disk space is at a
+-   Start the server: mongod --dbpath \~/mongodb. If disk space is at a
     premium (by default, MongoDB wants to create 3GB of stuff initially)
     the --smallfiles option is your friend.
 
