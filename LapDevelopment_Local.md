@@ -47,7 +47,7 @@ be different.
     hg clone -r 5c789ab4144a http://bitbucket.org/galaxy/galaxy-dist
 
 -   Copy the tool config from the production instance to your checkout:
-    cp galaxy/tool\_conf.xml\* galaxy-dist/
+    cp trunk/development/galaxy/tool\_conf.xml\* galaxy-dist/
 
 -   Remove the default tools: rm -r galaxy-dist/tools
 
