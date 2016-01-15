@@ -1,5 +1,7 @@
 # Polish and Commit Wroclaw Extensions
 
+-   remove adhoc\_tool
+
 # Authentication
 
 -   simplesaml metadata (for Feide)
