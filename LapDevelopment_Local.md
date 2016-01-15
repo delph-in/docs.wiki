@@ -53,7 +53,7 @@ be different.
 
 -   Remove the default tools: rm -r galaxy-dist/tools
 
--   Symlink in the LAP tools: ln -s $PWD/tools galaxy-dist/tools
+-   Symlink in the LAP tools: ln -s trunk/tools galaxy-dist/tools
 
 -   In the galaxy-dist directory, run the file run.sh
 
