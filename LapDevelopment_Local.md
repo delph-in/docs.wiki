@@ -1,4 +1,6 @@
-This guide assumes a checkout of <http://svn.emmtee.net/lap/trunk> to
+# Download Lap
+
+Checkout the lap source code from <http://svn.emmtee.net/lap/trunk> to
 somewhere sensible. If your setup is different, some things will
 necessarily have to change.
 
