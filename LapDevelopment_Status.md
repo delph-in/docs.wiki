@@ -2,6 +2,12 @@
 
 -   remove adhoc\_tool
 
+# House Cleaning
+
+-   standardize option names and provide sensible defaults in all tools
+-   review annotation structures and ‘finalize’ (for now)
+-   consider use of RT instead of this page
+
 # Authentication
 
 -   simplesaml metadata (for Feide)
