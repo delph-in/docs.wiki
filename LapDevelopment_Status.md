@@ -1,3 +1,5 @@
+# Polish and Commit Wroclaw Extensions
+
 # Authentication
 
 -   simplesaml metadata (for Feide)
@@ -34,4 +36,13 @@ sophisticated IdP discovery, e.g. discojuice.
 
 # Interoperability with Other CLARINO Centers
 
+# Data Collections & Parallelization
+
+-   import archive (of document collection)
+-   tool to iterate through the datasets in a collection and parallelize
+
 # LAP Library in Java
+
+# Explicit Modeling of Tool Ontology
+
+-   data types and metadata
