@@ -4,6 +4,8 @@
 
 # House Cleaning
 
+-   update import tool (adding media to LAP Store) for latest Galaxy
+    version (production)
 -   standardize option names and provide sensible defaults in all tools
 -   review annotation structures and ‘finalize’ (for now)
 -   consider use of RT instead of this page
