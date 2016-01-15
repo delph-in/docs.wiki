@@ -10,7 +10,7 @@ shell):
     export LAPTREE=/path/to/lap/tree
     export LAPLIBRARY=/path/to/lap/library
 
-    ## Activate this if you want to run galaxy in lappython only
+    ### Activate this if you want to run galaxy in lappython only
     #. $LAPTREE/etc/dot.bashrc
 
     ### Address to MongoDB to the local host 
