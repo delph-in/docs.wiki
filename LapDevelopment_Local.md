@@ -30,8 +30,8 @@ on the LapDevelopment/MongoDB.
     premium (by default, MongoDB wants to create 3GB of stuff initially)
     the --smallfiles option is your friend.
 
-**[ToDo](/ToDo)** Once LAPSTORE is unset, how will LAP know how to talk
-to the annotation database (oe; 14-jan-15)?
+-   You can start the server as a demon with the following command:
+    mongod --fork --logpath mongodb.log --dbpath \~/mongodb
 
 # Galaxy
 
