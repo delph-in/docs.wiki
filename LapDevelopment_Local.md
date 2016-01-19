@@ -113,6 +113,8 @@ first all the preprocessing tools needed by the POS tagger, then a tool
 that depends on it, and finally an export tool so that we can make sure
 we are getting sane output.
 
+The file example.t will look like this:
+
     from lap.test import TestContext
     from lap.utils import laptree
 
@@ -148,3 +150,18 @@ we are getting sane output.
                        sentence='any', 
                        token='any', 
                        format='CoNLL-X')
+
+Notice how the parameter of the [TestContext](/TestContext)() object is
+equal to the number of tests: 6 for 6 check\_tool() calls. Also note
+that check\_tool() calls return LAP receipts, which are then used as
+input for downstream tools.
+
+We can now run make from the trunk directory and the test will be run
+together with the rest of the tests in trunk/tree/tests/function/.
+However, when debugging we should run the verbose version of the tests,
+which prints all output (stdout, stderr, receipts and exported files) to
+stdout.
+
+Running the verbose version of example.t from trunk/:
+
+    LAP_TESTS_VERBOSE=1 tree/python/lap/python tree/tests/function/example.t
