@@ -86,3 +86,13 @@ The server should now start, and subsequent runs should not require the
 virtualenv.
 
 **[ToDo](/ToDo)** And what about our custom data types (oe; 14-jan-16)?
+
+# Test Suite
+
+Relevant parts of the repository:
+
+    trunk/library/python/lap/test.py
+    /home/emanuel/work/lap/trunk/tree/tests/function/{eng.t|eng.txt|...}
+
+Before committing changes, developers must make sure that all tests
+pass. To run all tests, from the top level trunk directory, run:
