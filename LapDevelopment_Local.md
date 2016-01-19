@@ -105,13 +105,13 @@ test:
     touch tree/tests/function/{example.t,example.txt}
 
 First we need to populate example.txt we some text to process (in the
-appropriate language). Then we can write the test that will be invoked
-by trunk/library/python/lap/test.py. Say that we have just implemented a
-new POS tagger, hunpos, and we want to make sure that it plays nicely
-with the rest of the tools in LAP; a good test workflow is going to run
-first all the preprocessing tools needed by the POS tagger, then a tool
-that depends on it, and finally an export tool so that we can make sure
-we are getting sane output.
+appropriate language). Then we can write the actual test in example.t.
+
+Say that we have just implemented a new POS tagger, hunpos, and we want
+to make sure that it plays nicely with the rest of the tools in LAP; a
+good test workflow is going to run first all the preprocessing tools
+needed by the POS tagger, then a tool that depends on it, and finally an
+export tool so that we can make sure we are getting sane output.
 
 The file example.t will look like this:
 
