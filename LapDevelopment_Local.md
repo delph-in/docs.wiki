@@ -97,53 +97,6 @@ Relevant parts of the repository:
 Before committing changes, developers must make sure that all tests
 pass. To run all tests, from the top level trunk directory, run:
 
-    make
+------------------------------------------------------------------------
 
-Each test in trunk/tree/tests/function/ runs a workflow. To create a new
-test:
-
-    touch tree/tests/function/{example.t,example.txt}
-
-First we need to populate example.txt we some text to process (in the
-appropriate language). Then we can write the test that will be invoked
-by trunk/library/python/lap/test.py. Say that we have just implemented a
-new POS tagger, hunpos, and we want to make sure that it plays nicely
-with the rest of the tools in LAP; a good test workflow is going to run
-first all the preprocessing tools needed by the POS tagger, then a tool
-that depends on it, and finally an export tool so that we can make sure
-we are getting sane output.
-
-    from lap.test import TestContext
-    from lap.utils import laptree
-
-    # Notice how the parameter of the TestContext() object is equal to the
-    # number of tests; 6 for 6 check_tool() calls.
-    with TestContext(6) as ctx:
-        # the check tool function returns a LAP receipt that is then used 
-        # as input for the next processing step
-        upload = ctx.check_python('import/lap/text.py', 
-                                  [laptree('tests/function/eng.txt'), None])
-        segmented = ctx.check_tool('nltk', 
-                                   upload, 
-                                   __process__='punkt')
-        repp = ctx.check_tool('repp', 
-                              segmented, 
-                              segmenter="nltk_punkt", 
-                              style="ptb")
-        tagged = ctx.check_tool('hunpos', 
-                                repp, 
-                                model='eng_wsj.model',
-                                segmenter='nltk_punkt', 
-                                tokenizer='repp')
-        parsed = ctx.check_tool('maltparser', 
-                                tagged, 
-                                segmenter="nltk_punkt",
-                                tokenizer="repp", 
-                                pos="hunpos", 
-                                model="bm_sp_opt.mco")
-        ctx.check_tool('export', 
-                       parsed, 
-                       __process__='tsv', 
-                       sentence='any', 
-                       token='any', 
-                       format='CoNLL-X')
+:warning:
