@@ -25,6 +25,12 @@ the time of writing).
     (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
     (PDF)](http://www.aclweb.org/anthology/I13-1041).
 
+## Grammar Tutoring
+
+-   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
+    Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
+    <http://regdili.hf.ntnu.no:8081/studentAce/parse>.
+
 ## Linguistic Exploration and Discovery
 
 -   Bender, Emily M., Sumukh Ghodke, Timothy Baldwin and Rebecca
@@ -40,10 +46,14 @@ the time of writing).
     isomorphism. (unpublished)
     <http://www.computational-semantics.com/ling575/gslayden-575.pdf>
 
+## POS tagging
+
+-   Norwegian: <http://regdili.hf.ntnu.no:8081/webtagger/tagger>.
+
 ## Robot Control
 
 -   Packard, W. 2014. UW-MRS: Leveraging a Deep Grammar for Robotic
-    Spatial Commands. In Proceedings of [SemEval](/SemEval)-2014.
+    Spatial Commands.\* In Proceedings of [SemEval](/SemEval)-2014.
     Dublin, Ireland. [Paper
     (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
@@ -82,19 +92,9 @@ the time of writing).
     Conference on Parsing Technologies (p. 40–49). Bilbao, Spain. [Paper
     (pdf)](http://aclweb.org/anthology/W/W15/W15-2205.pdf)
 
-## Grammar Tutoring
-
--   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
-    Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
-    <http://regdili.hf.ntnu.no:8081/studentAce/parse>.
-
 ## Multilingual Valency Dictionary
 
 -   Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M.
     Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
     lexicon. LREC 2014.
     <http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence>.
-
-## Simple lexically based POS-tagger for Norwegian
-
--   <http://regdili.hf.ntnu.no:8081/webtagger/tagger>.
