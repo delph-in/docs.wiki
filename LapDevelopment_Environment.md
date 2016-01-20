@@ -11,6 +11,8 @@ will be dependencies among these).
 
 # Environment Variables
 
+-   LAPINSTANCE: production, development, or local (set automatically);
+
 -   LAPTREE: root (top level) of the LAP Tree directory tree;
 
 -   LAPLIBRARY: root (top level) of the LAP Library directory tree;
@@ -19,7 +21,7 @@ will be dependencies among these).
 
 -   LAPSTORE: LAP Store server address, port, user name, and password;
 
--   LAPOS:
+-   LAPOS: linux.x86.64 or linux.x86.32, but currently always the first;
 
 -   LAPCORES: number of available cores (for threads or processes);
 
