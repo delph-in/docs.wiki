@@ -62,6 +62,12 @@ quantifiers, giving two readings in cases such as:
     h0:
     h0:[ARG0 i]
 
+We believe it to be a property of the grammar that the ARG0 of the
+modifier EP (the first h0 in the fingerprints above) is always of type
+*eventuality* (*e*). However, since adding this constraint to the
+fingerprints does not change the ERSs that they match, we suppress it
+here.
+
 # Interactions
 
 As noted, this is a very broad category, which subsumes several other
@@ -106,13 +112,15 @@ clause modifiers of nouns, we find an analogous case with the so-called
 ARG0 as an argument.
 
 Note, too, that certain elements can be syntactic complements but
-semantic modifiers. This happens, for example, in the analysis of the
-following:
+semantic modifiers. This happens, for example, in the analysis of
+adverbial-complement taking verbs such as (certain senses of) *behave*,
+*do* and *go*, as well as verbs of motion taking directional
+complements:
 
 -   Kim behaved badly.
-
-(At least, I thought it did, but that's not what I see in the demo.
-Other examples?)
+-   Kim did well.
+-   It went well.
+-   Kim walked to the store.
 
 # Notes on Generation
 
