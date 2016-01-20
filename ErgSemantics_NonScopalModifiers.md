@@ -37,13 +37,12 @@ following examples:
 -   All white cats are deaf.
 -   All deaf cats are white.
 
-Though the ARG0 of **\_cat\_n\_1** is the ARG1 of both **\_deaf\_a\_1**
-and **\_white\_a\_1** in both of these examples, they do not mean the
-same thing. This, in turn, is because the modifier, but not the
-predicate, shares its label with **\_cat\_n\_1** and thus ends up in the
-same place in the scope tree (inside the restriction of the quantifier,
-as opposed to its body). A similar contrast can be built with relative
-clauses:
+Though the ARG0 of \_cat\_n\_1 is the ARG1 of both \_deaf\_a\_1 and
+\_white\_a\_1 in both of these examples, they do not mean the same
+thing. This, in turn, is because the modifier, but not the predicate,
+shares its label with \_cat\_n\_1 and thus ends up in the same place in
+the scope tree (inside the restriction of the quantifier, as opposed to
+its body). A similar contrast can be built with relative clauses:
 
 -   All cats that are white are deaf.
 -   All cats that are deaf are white.
@@ -98,14 +97,14 @@ There is a semantic distinction within intersective modifiers that
 cross-cuts the relative clause/other modifier distinction, namely,
 whether or not the head being modified plays a role in the predication
 sharing its label. For example in *The dog Abrams bought barked*,
-**\_buy\_v\_1** shares its label with **\_dog\_n\_1** and the ARG0 of
-**\_dog\_n\_1** is also the ARG2 of **\_buy\_v\_1**. However, in *The
-dog Kim told Abrams to buy barked*, **\_dog\_n\_1**, despite sharing its
-label with **\_tell\_v\_1** has no role to play in that predication. For
-non-relative clause modifiers of nouns, we find an analogous case with
-the so-called *tough* adjectives, as in *Abrams is an easy editor to
-impress*, where **\_easy\_a\_for** shares a label with
-**\_editor\_n\_1** but does not take its ARG0 as an argument.
+\_buy\_v\_1 shares its label with \_dog\_n\_1 and the ARG0 of
+\_dog\_n\_1 is also the ARG2 of \_buy\_v\_1. However, in *The dog Kim
+told Abrams to buy barked*, \_dog\_n\_1, despite sharing its label with
+\_tell\_v\_1 has no role to play in that predication. For non-relative
+clause modifiers of nouns, we find an analogous case with the so-called
+*tough* adjectives, as in *Abrams is an easy editor to impress*, where
+\_easy\_a\_for shares a label with \_editor\_n\_1 but does not take its
+ARG0 as an argument.
 
 Note, too, that certain elements can be syntactic complements but
 semantic modifiers. This happens, for example, in the analysis of the
