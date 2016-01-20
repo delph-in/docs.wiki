@@ -122,6 +122,10 @@ complements:
 -   It went well.
 -   Kim walked to the store.
 
+Similarly, degree specifiers such as *very* in *Kim is very happy* are
+syntactically combined as specifiers (not modifiers) but appear in the
+ERS as intersective modifiers.
+
 # Notes on Generation
 
 # Open Questions
