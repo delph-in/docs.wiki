@@ -86,9 +86,8 @@ the ACL-2012 special workshop on rediscovering 50 years of discoveries
 
 -   Herbelot, Aurélie, & Copestake, Ann. (2006). Acquiring Ontological
     Relationships from Wikipedia Using RMRS. In Proceedings of the ISWC
-    2006 workshop on web content.
-
-[Paper (pdf)](https://www.cl.cam.ac.uk/~ah433/athens.pdf)
+    2006 workshop on web content. [Paper
+    (pdf)](https://www.cl.cam.ac.uk/~ah433/athens.pdf)
 
 ## POS Tagging
 
