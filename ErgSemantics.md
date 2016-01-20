@@ -95,6 +95,8 @@ Treebank](http://wesearch.delph-in.net/deepbank).
 
 -   [Terminology and Basic Building Blocks](ErgSemantics_Basics)
 
+-   [Linguistic Design of ERSs](ErgSemantics_Design)
+
 -   [The Emerging Inventory of Phenomena](ErgSemantics_Inventory)
 
 # References
