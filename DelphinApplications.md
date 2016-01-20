@@ -75,7 +75,7 @@ the time of writing).
     Starsem 2014. [Paper
     (pdf](http://aclweb.org/anthology/S/S14/S14-1003.pdf)
 
-== Textual Entailment --
+## Textual Entailment
 
 -   Lien, Elisabeth & Kouylekov, Milen. (2015). Semantic parsing for
     textual entailment.\* In Proceedings of the 14th International
