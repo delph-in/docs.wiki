@@ -4,6 +4,8 @@ Following a discussion at the 2014 DELPH-IN Summit in Tomar, the purpose
 of this page is to collect links to work that uses DELPH-IN tools and
 resources in various applications, with links to publications and source
 code, where available, but not limited to work that has been published.
+Papers marked with an asterisk describe state-of-the-art results (as of
+the time of writing).
 
 # Applications
 
@@ -46,17 +48,22 @@ code, where available, but not limited to work that has been published.
     (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
 
-## Scope of Negation (+ Speculation)
+## Scope of Negation, Speculation, Hedges
+
+-   Velldal, Erik; Øvrelid, Lilja; Read, Jonathon & Oepen, Stephan
+    (2012). Speculation and Negation: Rules, Rankers, and the Role of
+    Syntax.\* Computational linguistics. 38(2):369-410. [Paper
+    (PDF)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00126)
 
 -   [MacKinlay](/MacKinlay), Andrew, David Martinez and Timothy
     Baldwin (2012) Detecting modification of biomedical events using a
-    deep parsing approach, BMC Medical Informatics and Decision Making
-    2012, 12(Suppl 1):S4. [Paper
+    deep parsing approach, BMC Medical Informatics and Decision
+    Making.\* 2012, 12(Suppl 1):S4. [Paper
     (PDF)](http://www.biomedcentral.com/1472-6947/12/S1/S4/).
 
 -   Packard, W., Bender, E. M., Read, J., Oepen, S., & Dridan, R. 2014.
     Simple Negation Scope Resolution Through Deep Parsing: A Semantic
-    Solution to a Semantic Problem. In Proceedings of the 52nd Meeting
+    Solution to a Semantic Problem.\* In Proceedings of the 52nd Meeting
     of the Association for Computational Linguistics. Baltimore, MD.
     [Paper (PDF)](http://aclweb.org/anthology/P/P14/P14-1007.pdf) and
     [Website](http://www.delph-in.net/crawler/).
@@ -65,7 +72,15 @@ code, where available, but not limited to work that has been published.
 
 -   Kramer, Jared and Clara Gordon. 2014. Improvement of a Naive Bayes
     Sentiment Classifier Using MRS-Based Features. Proceedings of
-    Starsem 2014.
+    Starsem 2014. [Paper
+    (pdf](http://aclweb.org/anthology/S/S14/S14-1003.pdf)
+
+== Textual Entailment --
+
+-   Lien, Elisabeth & Kouylekov, Milen. (2015). Semantic parsing for
+    textual entailment.\* In Proceedings of the 14th International
+    Conference on Parsing Technologies (p. 40–49). Bilbao, Spain. [Paper
+    (pdf)](http://aclweb.org/anthology/W/W15/W15-2205.pdf)
 
 ## Grammar Tutoring
 
