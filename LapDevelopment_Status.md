@@ -6,7 +6,10 @@
 
 -   update import tool (adding media to LAP Store) for latest Galaxy
     version (production)
--   standardize option names and provide sensible defaults in all tools
+-   standardize option names (e.g. ‘--sentence’, ‘--token’, and such;
+    following annotation types); provide sensible defaults in all tools
+-   review and harmonize ‘==process’ (and tool) naming in GT and OBT
+    stacks;
 -   review annotation structures and ‘finalize’ (for now)
 -   consider use of RT instead of this page
 
@@ -25,7 +28,7 @@ for the time being, standardize on mail attribute, since Galaxy requires
 user ids to be valid email addresses.
 
 once we have the production service working, look into more
-sophisticated IdP discovery, e.g. discojuice.
+sophisticated IdP discovery, e.g. discojuice or discopower.
 
 # Certification
 
@@ -33,7 +36,7 @@ sophisticated IdP discovery, e.g. discojuice.
 
 # Visualization
 
--   in-browser rendering of tagged and parsed text
+-   in-browser rendering of tagged and parsed text, using brat
 
 # DELPH-IN Integration
 
