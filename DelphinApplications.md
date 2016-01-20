@@ -4,8 +4,8 @@ Following a discussion at the 2014 DELPH-IN Summit in Tomar, the purpose
 of this page is to collect links to work that uses DELPH-IN tools and
 resources in various applications, with links to publications and source
 code, where available, but not limited to work that has been published.
-Papers marked with an asterisk describe state-of-the-art results (as of
-the time of writing).
+Papers marked with an asterisk at the end of the title describe
+state-of-the-art results (as of the time of writing).
 
 # Applications
 
@@ -13,8 +13,8 @@ the time of writing).
 
 -   Trimble, T.J., with Ryan Aldrich. 2014. Towards Augmenting
     Coreference Resolution with a Broad Coverage Precision Grammar.
-    Unpublished Manuscript.
-    <http://www.trimbleworks.us/papers/coreference.pdf>
+    Unpublished Manuscript. [Paper
+    (pdf)](http://www.trimbleworks.us/papers/coreference.pdf)
 
 ## Evaluating the Grammaticality of Social Media Text
 
@@ -29,7 +29,7 @@ the time of writing).
 
 -   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
     Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
-    <http://regdili.hf.ntnu.no:8081/studentAce/parse>.
+    [Paper (pdf)](http://regdili.hf.ntnu.no:8081/studentAce/parse)
 
 ## Linguistic Exploration and Discovery
 
@@ -38,13 +38,13 @@ the time of writing).
     Grammars with Grammar Engineering and Treebank Search, In Nordhoff,
     Sebastian (ed), Electronic Grammaticography, University of Hawai'i
     Press, Honolulu, USA, pp. 179—206. [Paper
-    (PDF](http://scholarspace.manoa.hawaii.edu/handle/10125/4535).
+    (pdf)](http://scholarspace.manoa.hawaii.edu/handle/10125/4535).
 
 ## MRS Alignment
 
 -   Glenn Slayden. 2013. Singular value decomposition (SVD) for MRS
-    isomorphism. (unpublished)
-    <http://www.computational-semantics.com/ling575/gslayden-575.pdf>
+    isomorphism. (unpublished) [Paper
+    (pdf)](http://www.computational-semantics.com/ling575/gslayden-575.pdf)
 
 ## POS tagging
 
@@ -55,7 +55,7 @@ the time of writing).
 -   Packard, W. 2014. UW-MRS: Leveraging a Deep Grammar for Robotic
     Spatial Commands.\* In Proceedings of [SemEval](/SemEval)-2014.
     Dublin, Ireland. [Paper
-    (PDF)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
+    (pdf)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
 
 ## Scope of Negation, Speculation, Hedges
@@ -63,19 +63,19 @@ the time of writing).
 -   Velldal, Erik; Øvrelid, Lilja; Read, Jonathon & Oepen, Stephan
     (2012). Speculation and Negation: Rules, Rankers, and the Role of
     Syntax.\* Computational linguistics. 38(2):369-410. [Paper
-    (PDF)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00126)
+    (pdf)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00126)
 
 -   [MacKinlay](/MacKinlay), Andrew, David Martinez and Timothy
     Baldwin (2012) Detecting modification of biomedical events using a
     deep parsing approach, BMC Medical Informatics and Decision
     Making.\* 2012, 12(Suppl 1):S4. [Paper
-    (PDF)](http://www.biomedcentral.com/1472-6947/12/S1/S4/).
+    (pdf)](http://www.biomedcentral.com/1472-6947/12/S1/S4/).
 
 -   Packard, W., Bender, E. M., Read, J., Oepen, S., & Dridan, R. 2014.
     Simple Negation Scope Resolution Through Deep Parsing: A Semantic
     Solution to a Semantic Problem.\* In Proceedings of the 52nd Meeting
     of the Association for Computational Linguistics. Baltimore, MD.
-    [Paper (PDF)](http://aclweb.org/anthology/P/P14/P14-1007.pdf) and
+    [Paper (pdf)](http://aclweb.org/anthology/P/P14/P14-1007.pdf) and
     [Website](http://www.delph-in.net/crawler/).
 
 ## Sentiment Analysis
@@ -96,5 +96,7 @@ the time of writing).
 
 -   Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M.
     Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
-    lexicon. LREC 2014.
-    <http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence>.
+    lexicon. LREC 2014. [Paper
+    (pdf)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1179_Paper.pdf)
+    and
+    [Demo](http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence)
