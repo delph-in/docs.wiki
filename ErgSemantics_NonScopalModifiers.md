@@ -93,8 +93,8 @@ phenomena discussed in this documentation, including at least:
 Some previous descriptions of ERS have used the term ‘intersective
 modifiers’ for this phenomenon, but here we prefer ‘non-scopal
 modifiers’ since we give the same treatment in ERS to intersective,
-subsective and private adjectives (Kamp & Partee 1993). At the level of
-MRS representations, we argue that it is appropriate to treat these
+subsective and privative adjectives (Kamp & Partee 1993). At the level
+of MRS representations, we argue that it is appropriate to treat these
 equivalently, as they all share the property of disallowing intervening
 quantifiers.
 
@@ -124,7 +124,7 @@ complements:
 
 Similarly, degree specifiers such as *very* in *Kim is very happy* are
 syntactically combined as specifiers (not modifiers) but appear in the
-ERS as intersective modifiers.
+ERS as non-scopal modifiers.
 
 # Notes on Generation
 
