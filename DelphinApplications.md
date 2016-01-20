@@ -23,7 +23,7 @@ state-of-the-art results (as of the time of writing).
     Text, How Diffrnt Social Media Sources?, In Proceedings of the 6th
     International Joint Conference on Natural Language Processing
     (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
-    (PDF)](http://www.aclweb.org/anthology/I13-1041).
+    (pdf)](http://www.aclweb.org/anthology/I13-1041).
 
 ## Grammar Tutoring
 
@@ -45,6 +45,15 @@ state-of-the-art results (as of the time of writing).
 -   Glenn Slayden. 2013. Singular value decomposition (SVD) for MRS
     isomorphism. (unpublished) [Paper
     (pdf)](http://www.computational-semantics.com/ling575/gslayden-575.pdf)
+
+## Multilingual Valency Dictionary
+
+-   Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M.
+    Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
+    lexicon. LREC 2014. [Paper
+    (pdf)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1179_Paper.pdf)
+    and
+    [Demo](http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence)
 
 ## POS tagging
 
@@ -91,12 +100,3 @@ state-of-the-art results (as of the time of writing).
     textual entailment.\* In Proceedings of the 14th International
     Conference on Parsing Technologies (p. 40–49). Bilbao, Spain. [Paper
     (pdf)](http://aclweb.org/anthology/W/W15/W15-2205.pdf)
-
-## Multilingual Valency Dictionary
-
--   Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M.
-    Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
-    lexicon. LREC 2014. [Paper
-    (pdf)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1179_Paper.pdf)
-    and
-    [Demo](http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence)
