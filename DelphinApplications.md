@@ -9,6 +9,15 @@ state-of-the-art results (as of the time of writing).
 
 # Applications
 
+## ACL Anthology Searchbench
+
+-   Schäfer, Ulrich, Kiefer, Bernt, Spurk, Christian, Steffen, Jörg, &
+    Wang, Rui. (2011). The ACL Anthology Searchbench. In Proceedings of
+    the ACL-HLT 2011 system demonstrations (pp. 7–13). Portland, Oregon:
+    Association for Computational Linguistics. [Paper
+    (pdf)](http://aclweb.org/anthology/P/P11/P11-4002.pdf) and
+    [Searchbench](http://aclasb.dfki.de/?)
+
 ## Coreference Resolution
 
 -   Trimble, T.J., with Ryan Aldrich. 2014. Towards Augmenting
@@ -25,6 +34,15 @@ state-of-the-art results (as of the time of writing).
     (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
     (pdf)](http://www.aclweb.org/anthology/I13-1041).
 
+## Glossary Sentence Extraction
+
+\* Reiplinger, Melanie, Schäer, Ulrich, & Wolska, Magdalena. (2012).
+Extracting glossary sentences from scholarly articles: A comparative
+evaluation of pattern bootstrapping and deep analysis. In Proceedings of
+the ACL-2012 special workshop on rediscovering 50 years of discoveries
+(pp. 55–65). Jeju Island, Korea. [Paper
+(pdf)](/Extracting%20glossary%20sentences%20from%20scholarly%20articles)
+
 ## Grammar Tutoring
 
 -   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
@@ -39,6 +57,15 @@ state-of-the-art results (as of the time of writing).
     Sebastian (ed), Electronic Grammaticography, University of Hawai'i
     Press, Honolulu, USA, pp. 179—206. [Paper
     (pdf)](http://scholarspace.manoa.hawaii.edu/handle/10125/4535).
+
+## Machine Translation
+
+-   Oepen, Stephan, Velldal, Erik, Lønning, Jan Tore, Meurer, Paul,
+    Rosén, Victoria, & Flickinger, Dan. (2007). Towards hybrid
+    quality-oriented machine translation: On linguistics and
+    probabilities in MT. In Proceedings of 11th conference on
+    theoretical and methodological issues in machine translation (p. 144
+    – 153). Skvde, Sweden.
 
 ## MRS Alignment
 
@@ -55,9 +82,24 @@ state-of-the-art results (as of the time of writing).
     and
     [Demo](http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence)
 
-## POS tagging
+## Ontology Acquisition
+
+-   Herbelot, Aurélie, & Copestake, Ann. (2006). Acquiring Ontological
+    Relationships from Wikipedia Using RMRS. In Proceedings of the ISWC
+    2006 workshop on web content.
+
+[Paper (pdf)](https://www.cl.cam.ac.uk/~ah433/athens.pdf)
+
+## POS Tagging
 
 -   Norwegian: <http://regdili.hf.ntnu.no:8081/webtagger/tagger>.
+
+## Question Generation
+
+-   Yao, Xuchen, Bouma, Gosse, & Zhang, Yi. (2012). Semantics-based
+    question generation and implementation.\* Dialogue & Discourse,
+    3(2):11–42. [Paper
+    (pdf)](http://journals.linguisticsociety.org/elanguage/dad/article/download/1439/1439-5842-1-PB.pdf)
 
 ## Robot Control
 
