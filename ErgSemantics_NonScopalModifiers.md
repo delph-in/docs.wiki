@@ -1,7 +1,5 @@
 # ESD Test Suite Examples
 
-\[Proposed\]
-
     The dog barked loudly.
     The fierce dog barked.
     The dog in the garden barked.
