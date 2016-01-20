@@ -92,7 +92,7 @@ state-of-the-art results (as of the time of writing).
 -   Kramer, Jared and Clara Gordon. 2014. Improvement of a Naive Bayes
     Sentiment Classifier Using MRS-Based Features. Proceedings of
     Starsem 2014. [Paper
-    (pdf](http://aclweb.org/anthology/S/S14/S14-1003.pdf)
+    (pdf)](http://aclweb.org/anthology/S/S14/S14-1003.pdf)
 
 ## Textual Entailment
 
