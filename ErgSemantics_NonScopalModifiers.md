@@ -11,20 +11,20 @@
 
 # Linguistic Characterization
 
-The term ‘intersective modifiers’ here is used to include all non-scopal
-modifiers, i.e. those which combine with their modifiee in such a way
-that quantifiers cannot take scope in between. This is a very broad
-phenomenon, including both modifiers of EPs with instance-type ARG0s and
-of EPs with event-type ARG0s. Among nominal (instance-type) intersective
-modifiers, we find that the semantic category includes subtypes that are
-syntactically quite distinct, viz., relative clauses (which involve a
-long-distance dependency) on the one hand, and non-relative clause
-modifiers (adjectives, PPs, etc.) on the other.
+The term ‘non-scopal modifiers’ includes all those which combine with
+their modifiee in such a way that quantifiers cannot take scope in
+between. This is a very broad phenomenon, including both modifiers of
+EPs with instance-type ARG0s and of EPs with event-type ARG0s. Among
+nominal (instance-type) non-scopal modifiers, we find that the semantic
+category includes subtypes that are syntactically quite distinct, viz.,
+relative clauses (which involve a long-distance dependency) on the one
+hand, and non-relative clause modifiers (adjectives, PPs, etc.) on the
+other.
 
-The key property of intersective modification is the sharing of labels
+The key property of non-scopal modification is the sharing of labels
 between the modifier and modifiee. This in turn means that the two EPs
 will necessarily occupy the same node in the scope tree, and
-differentiates intersective modification from other predicate-argument
+differentiates non-scopal modification from other predicate-argument
 relations.
 
 # Motivating Examples
@@ -45,7 +45,7 @@ its body). A similar contrast can be built with relative clauses:
 -   All cats that are white are deaf.
 -   All cats that are deaf are white.
 
-The shared scopal position between intersective modifiers and modified
+The shared scopal position between non-scopal modifiers and modified
 verbs can be observed with respect to quantifier scope. A modifier like
 *loudly* does not provide any additional slots for quantifiers to scope
 into, such that the following example is unambiguous:
@@ -84,14 +84,15 @@ phenomena discussed in this documentation, including at least:
 
 # Reflections
 
-Perhaps a better term for this category would be ‘non-scopal modifiers’,
-since we give the same treatment in MRS to intersective, subsective and
-private adjectives (Kamp & Partee 1993). At the level of MRS
-representations, we argue that it is appropriate to treat these
+Some previous descriptions of ERS have used the term ‘intersective
+modifiers’ for this phenomenon, but here we prefer ‘non-scopal
+modifiers’ since we give the same treatment in ERS to intersective,
+subsective and private adjectives (Kamp & Partee 1993). At the level of
+MRS representations, we argue that it is appropriate to treat these
 equivalently, as they all share the property of disallowing intervening
 quantifiers.
 
-There is a semantic distinction within intersective modifiers that
+There is a semantic distinction within non-scopal modifiers that
 cross-cuts the relative clause/other modifier distinction, namely,
 whether or not the head being modified plays a role in the predication
 sharing its label. For example in *The dog Abrams bought barked*,
