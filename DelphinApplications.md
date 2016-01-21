@@ -47,7 +47,9 @@ the ACL-2012 special workshop on rediscovering 50 years of discoveries
 
 -   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
     Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
-    [Paper (pdf)](http://regdili.hf.ntnu.no:8081/studentAce/parse)
+    [Paper
+    (pdf)](http://stp.lingfil.uu.se/nodalida/2013/pdf/NODALIDA40.pdf)
+    and [Web app](http://regdili.hf.ntnu.no:8081/studentAce/parse)
 
 ## Linguistic Exploration and Discovery
 
