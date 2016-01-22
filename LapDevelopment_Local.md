@@ -1,4 +1,4 @@
-# Download Lap
+# Download LAP
 
 Checkout the lap source code from <http://svn.emmtee.net/lap/trunk> to
 somewhere sensible. If your setup is different, some things will
@@ -98,6 +98,9 @@ The server should now start, and subsequent runs should not require the
 virtualenv.
 
 **[ToDo](/ToDo)** And what about our custom data types (oe; 14-jan-16)?
+
+**[ToDo](/ToDo):** tool\_conf and tool\_path in config/galaxy.ini; pick
+up datatypes
 
 # Test Suite
 
