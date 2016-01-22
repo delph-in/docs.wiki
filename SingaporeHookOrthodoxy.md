@@ -39,7 +39,7 @@ complement (with variably accepted examples).
 Dan: Sounds slippery.
 
 Ann: "The algebra" is a whole question that's in the semantic community
-about waht the constraints are on composition. If we do need an
+about what the constraints are on composition. If we do need an
 indefinitely large number of these things, then that's an interesting
 question for formal semantics. It's the sort of thing where one would
 need to do careful argumentation and research. Adding one thing to XARG,
@@ -79,7 +79,7 @@ questions on the slides.
 -   Otherwise, look for new analyses, but if we can't find them, bring
     it to the attention of the semanticists.
 
-Dan: Even just one more is slippery. As usually I have to agree with Ann
+Dan: Even just one more is slippery. As usual I have to agree with Ann
 that if we can't do this consistent with the algebra, then it's a
 problem for compositionality.
 
@@ -137,6 +137,6 @@ Guy: You could write a very specialized function that looks for exactly
 those two and replaces them with *look\_v\_after*.
 
 Emily: That raises a second constraint that the algebra codifies:
-compositionality. So even if we have to go down the slippery slope of
+monotonicity. So even if we have to go down the slippery slope of
 allowing more things in HOOK, we still have the constraint of
 monotonicity.
