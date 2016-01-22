@@ -1,16 +1,73 @@
+# Background
+
+Most LAP development happens on locally installed instances, e.g.
+‘private’ laptop or desktop. The instructions on this page are intended
+to support developers in creating their own instance. Over time, we hope
+the same recipe will be applicable for the ‘deployment’ (on a new
+system) requirement that is part of certification as a CLARIN ‘A
+Service’.
+
+# Environment
+
+It appears that most Galaxy development is done on RedHat Enterprise
+Linux (RHEL) installations, its ‘clones’ like CentOS, and its community
+look-alike Fedora. In principle, there should be no major obstacles to
+getting everything working in other Linux distributions, for example
+ArchLinux, Debian, or Ubuntu, but we have at times encountered
+distribution-related obstacles, for example in the ‘mix’ of versions
+that results from the automated downloading of Python eggs by Galaxy.
+Whenever possible, we recommend as the path of least resistance an
+environment compatible with RHEL6. In early 2016, LAP is only available
+for the 64-bit x86 architectures.
+
+To maximally isolate LAP development from other activities, we recommend
+creation of a separate account; in the notes below, we assume the user
+laportal with its home directory in /home/laportal/. When installing
+into a different target directory, some of the path names given below
+*and* coded into the LAP-customized Galaxy code will need to be adapted.
+Alternatively, it might be possible to ‘mimic’ the directory structure
+below through a set of symbolic links in /home/laportal/.
+
+# MongoDB
+
+As a prerequisite to LAP installation, there must be a MongoDB database
+available for access by the LAP user. Some notes on how MongoDB is
+configured on the LAP servers is available on the
+LapDevelopment/MongoDB, but for local installations
+
+-   Install MongoDB via your package manager, e.g.
+
+          yum -y install mongodb-server
+
+-   Confirm that the database directory (/var/lib/mongodb/ by default)
+    is available;
+
+-   Optionally, review MongoDB settings (e.g. in /etc/mongodb.conf and
+    /etc/sysconfig/mongod);
+
+-   Start the server and optionally enable automated start-up, e.g.
+
+          systemctl start mongod
+          systemctl enable mongod
+
+By default, MongoDB initially allocates database space relatively
+generously (at around three gigabytes, it appears). If disk space is at
+a premium (as can be the case on a laptop :-), consider adding the
+--smallfiles option to the start-up sequence of the MongoDB server.
+
 # Download LAP
 
-Checkout the lap source code from <http://svn.emmtee.net/lap/trunk> to
-somewhere sensible. If your setup is different, some things will
-necessarily have to change.
+On the (non-Galaxy) LAP side, the following components are required: the
+LAP Tree, Library, tool descriptions, and (optionally) operational
+scripts.
 
       cd /home/laportal
-      svn co http://svn.emmtee.net/lap/trunk/tools
       svn co http://svn.emmtee.net/lap/trunk/tree
       svn co http://svn.emmtee.net/lap/trunk/library
+      svn co http://svn.emmtee.net/lap/trunk/tools
       svn co http://svn.emmtee.net/lap/trunk/operation
 
-# Bash setup
+# Shell Set-Up
 
 Add the following to your .bashrc and re-source it (or start a fresh
 shell):
@@ -23,23 +80,6 @@ shell):
 
     ### Address to MongoDB to the local host 
     export LAPSTORE=mongodb://127.0.0.1:27017/lapstore
-
-# MongoDB
-
-Some notes on how MongoDB is configured on the LAP servers is available
-on the LapDevelopment/MongoDB.
-
--   Install MongoDB via your package manager (or from source, whatever
-    floats your boat); on Ubuntu, the package is simply called mongodb.
-
--   Create a directory for MongoDB's files. I use \~/mongodb
-
--   Start the server: mongod --dbpath \~/mongodb. If disk space is at a
-    premium (by default, MongoDB wants to create 3GB of stuff initially)
-    the --smallfiles option is your friend.
-
--   You can start the server as a demon with the following command:
-    mongod --fork --logpath mongodb.log --dbpath \~/mongodb
 
 # Galaxy
 
@@ -68,6 +108,8 @@ be different.
       git clone https://github.com/galaxyproject/galaxy/
       cd galaxy
       git checkout release_15.03
+
+# Troubleshooting
 
 On Debian Sid the first run fails with the following message:
 
