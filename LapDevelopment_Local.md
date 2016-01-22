@@ -67,47 +67,58 @@ scripts.
       svn co http://svn.emmtee.net/lap/trunk/tools
       svn co http://svn.emmtee.net/lap/trunk/operation
 
-# Shell Set-Up
-
-Add the following to your .bashrc and re-source it (or start a fresh
-shell):
-
-    export LAPTREE=/home/laportal/tree
-    export LAPLIBRARY=/home/laportal/library
-
-    ### Activate this if you want to run galaxy in lappython only
-    #. $LAPTREE/etc/dot.bashrc
-
-    ### Address to MongoDB to the local host 
-    export LAPSTORE=mongodb://127.0.0.1:27017/lapstore
-
 # Galaxy
 
-We also need a clean Galaxy, as the production instance has some changes
-to make things work nice with Abel and such.
+In early 2016, there are several versions of Galaxy in use with LAP.
+However, development focus now shifts towards the 2015.03 release, and
+there is a pre-configured snapshot available in SVN with local
+extensions (e.g. custom datatypes) and the basic configuration to use
+the LAP Tool descriptions (assuming the above locations):
 
-This assumes you install galaxy side-by-side with the production
-instance (that is, in the root of the SVN checkout). If you want
-something else, the file manipulation commands will necessarily have to
-be different.
+      cd /home/laportal
+      svn co http://svn.emmtee.net/lap/trunk/local/galaxy
 
--   Check out the appropriate revision of Galaxy:
-    hg clone -r 5c789ab4144a http://bitbucket.org/galaxy/galaxy-dist
+When using this version, no symbolic links should be required (assuming
+the LAP components reside in the recommended location), i.e.
+config/galaxy.ini already points to the LAP tool configuration:
 
--   Copy the tool config from the production instance to your checkout:
-    cp trunk/development/galaxy/tool\_conf.xml\* galaxy-dist/
+      tool_config_file = /home/laportal/tools/config.xml
+      tool_path = /home/laportal/tools
 
--   Remove the default tools: rm -r galaxy-dist/tools
+To start Galaxy:
 
--   Symlink in the LAP tools: ln -s trunk/tools galaxy-dist/tools
+      cd /home/laportal/galaxy
+      ./run.sh > main.log
 
--   In the galaxy-dist directory, run the file run.sh
+At this point, with a bit of luck, the built-in Galaxy web server will
+be listening at http://localhost:8080.
 
-<!-- -->
+Except for (currently, a small number of) LAP-specific extensions, this
+Galaxy version corresponds to the following release:
 
       git clone https://github.com/galaxyproject/galaxy/
       cd galaxy
       git checkout release_15.03
+
+# Shell Set-Up
+
+Add the following to .bashrc (in your home directory) and re-source it,
+or start a fresh shell, for the changes to take effect:
+
+      export LAPTREE=/home/laportal/tree
+      export LAPLIBRARY=/home/laportal/library
+      export LAPSTORE=mongodb://127.0.0.1:27017/lapstore
+
+In principle, it might seem desirable to enable the full LAP set-up,
+i.e. source dot.bashrc from the LAP Tree. However, we believe it is
+desirable to keep separate the Python interpreters used to run Galaxy
+vs. the one in the LAP Tree (all LAP tools will always run with the
+LAP-internal Python interpreter). As things stand currently, sourcing
+dot.bashrc from the LAP tree will prepend the LAP binaries to the search
+PATH environment variable, so one would first have to take additional
+measures to make sure Galaxy executes using the system version of
+Python. Maybe a virtual Python environment would help and, if so, should
+be mandated?
 
 # Troubleshooting
 
