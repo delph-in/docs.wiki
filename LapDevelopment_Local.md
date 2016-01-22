@@ -57,6 +57,12 @@ be different.
 
 -   In the galaxy-dist directory, run the file run.sh
 
+<!-- -->
+
+      git clone https://github.com/galaxyproject/galaxy/
+      cd galaxy
+      git checkout release_15.03
+
 On Debian Sid the first run fails with the following message:
 
     WebError 0.8a couldn't be downloaded automatically.  You can try
