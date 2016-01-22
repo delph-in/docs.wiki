@@ -4,13 +4,19 @@ Checkout the lap source code from <http://svn.emmtee.net/lap/trunk> to
 somewhere sensible. If your setup is different, some things will
 necessarily have to change.
 
+      cd /home/laportal
+      svn co http://svn.emmtee.net/lap/trunk/tools
+      svn co http://svn.emmtee.net/lap/trunk/tree
+      svn co http://svn.emmtee.net/lap/trunk/library
+      svn co http://svn.emmtee.net/lap/trunk/operation
+
 # Bash setup
 
 Add the following to your .bashrc and re-source it (or start a fresh
 shell):
 
-    export LAPTREE=/path/to/lap/tree
-    export LAPLIBRARY=/path/to/lap/library
+    export LAPTREE=/home/laportal/tree
+    export LAPLIBRARY=/home/laportal/library
 
     ### Activate this if you want to run galaxy in lappython only
     #. $LAPTREE/etc/dot.bashrc
