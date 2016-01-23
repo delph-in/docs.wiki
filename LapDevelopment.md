@@ -47,6 +47,11 @@ one individual) should be avoided. For example, the laportal user
 receives updates from SVN, but actual changes should only be checked in
 from real developer accounts (and then pulled by laportal).
 
+Invasive changes to third-party modules (e.g. Galaxy, GOLD, SLRUM) are
+minimized and localized to the largest extent possible. Non-trivial
+pieces of USIT- or LAP-specific code are kept in separate files and
+versioned indepently.
+
 All relevant steps in ‘building’ tools for the LAP Tree, configuration
 of the Galaxy instance, changes to the external web server, or
 non-vanilla updates to the front-end system configuration should be
@@ -64,6 +69,27 @@ e.g. ENG or NOB for English and Norwegian *Bokmål*, respectively.
 
 LAP documentation standardizes on American English, avoidance of
 contractions, and Oxford commas.
+
+# See Also
+
+Following is a list of LAP wiki pages that are more or less actively
+maitained, i.e. expected to provide up-to-date information (there are
+more pages in the LapDevelopment sub-hierarchy, many of which are only
+of internal or historic significance):
+
+-   [LapDevelopment/Accounting](LapDevelopment_Accounting)
+
+-   [LapDevelopment/Annotations](LapDevelopment_Annotations)
+
+-   [LapDevelopment/Deployment](LapDevelopment_Deployment)
+
+-   [LapDevelopment/Environment](LapDevelopment_Environment)
+
+-   [LapDevelopment/MongoDB](LapDevelopment_MongoDB)
+
+-   [LapDevelopment/ToE](LapDevelopment_ToE)
+
+-   [LapDevelopment/Tree](LapDevelopment_Tree)
 
 # LAP Hardware
 
