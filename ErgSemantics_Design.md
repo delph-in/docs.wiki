@@ -30,16 +30,15 @@ nominal phrases, more explanation is in order for extending this
 assumption to the predications introduced by adjectives and even
 adverbs.
 
-One design decision for the ERG is that the same predicative copula
-**be** is used both for present participles as in **the cat is
-sleeping**and for predicative adjectives as in **the cat is happy**.
-Since we only want one EP for the verb phrase **is sleeping**, the
-copula **be** does not introduce an EP of its own, but rather constrains
-variable properties (tense and aspect) of the semantics introduced by
-its verbal complement. Hence predicative adjectives need to supply the
-eventuality that the copula will so constrain, and this variable is
-unsurprisingly the intrinsic argument of the EP introduced by the
-adjective.
+One design decision for the ERG is that the same predicative copula *be*
+is used both for present participles as in *the cat is sleeping* and for
+predicative adjectives as in *the cat is happy*. Since we only want one
+EP for the verb phrase *is sleeping*, the copula *be* does not introduce
+an EP of its own, but rather constrains variable properties (tense and
+aspect) of the semantics introduced by its verbal complement. Hence
+predicative adjectives need to supply the eventuality that the copula
+will so constrain, and this variable is unsurprisingly the intrinsic
+argument of the EP introduced by the adjective.
 
 A second design decision is that the same lexical entry is used both for
 predicative and attributive uses of adjectives, rather than either
@@ -50,11 +49,11 @@ argument present even when the entry is used as an attributive
 adjective, where nothing else in the structure will constrain its
 variable properties. The grammar makes use of this ARG0 when the
 adjective itself is modified by a non-scopal word or phrase, as in
-**extremely happy**, with **extremely** introducing an EP which takes
-the ARG0 of the adjective it modifies as its ARG1. Without an intrinsic
+*extremely happy*, with *extremely* introducing an EP which takes the
+ARG0 of the adjective it modifies as its ARG1. Without an intrinsic
 argument present in the EPs of attributive adjectives, all modifiers of
 adjectives would have to be treated as scopal, but this would create an
-unwanted asymmetry for **consistently won** and **consistently happy**,
+unwanted asymmetry for *consistently won* and *consistently happy*,
 where we expect manner adverbs to be non-scopal modifiers of verbs.
 
 A third design decision is that morphologically related adjective-adverb
@@ -64,13 +63,13 @@ will turn out to be an instance for adjectives but an eventuality for
 adverbs. Given the prior design decisions, even adverbs therefore have
 an intrinsic eventuality argument in their EPs, and this ARG0 is again
 employed by the ERG in composing the semantics of adverbial phrases
-containing a non-scopal modifier of the adverb, as in **consistently
-victoriously**. Here again, if **victoriously** lacked an intrinsic
-argument, then **consistently** would have to be treated as a scopal
-modifier taking the label of **victoriously** as its argument, leading
-to a similarly undesirable asymmetry between **consistently won** and
-**consistently victoriously**, assuming that the adverb modifying the
-verb here is non-scopal.
+containing a non-scopal modifier of the adverb, as in *consistently
+victoriously*. Here again, if *victoriously* lacked an intrinsic
+argument, then *consistently* would have to be treated as a scopal
+modifier taking the label of *victoriously* as its argument, leading to
+a similarly undesirable asymmetry between *consistently won* and
+*consistently victoriously*, assuming that the adverb modifying the verb
+here is non-scopal.
 
 The presence of these intrinsic arguments in the predications for
 adverbs and attribute adjectives is thus motivated by the desires to
