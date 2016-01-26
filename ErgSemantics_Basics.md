@@ -157,9 +157,9 @@ the semantic contribution of *car* and *that*.
 We will call an *operator* any predication that takes at least one
 scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
 *probably*, modal operators like *must*, and the relations introduced by
-verbs like *doubt*. The scopal arguments of operators are situations,
-and the operator together with its argument(s) denotes a new (complex)
-situation.
+verbs like *doubt*. The scopal arguments of operators are always
+situations (in the current ERG), and the operator together with its
+argument(s) denotes a new (complex) situation.
 
 # Non-Scopal Arguments
 
@@ -172,11 +172,16 @@ be bound to the ARG1 and ARG2 roles in the predication introduced by
 *eat*. Non-label arguments (i.e. variables of types *x* or *e*, as well
 as of their underspecified supertype *i*) are called *non-scopal*, i.e.
 such variable bindings do not correspond to subordination (or a
-dominance relation) in the scope hierarchy.
+dominance relation) in the scope tree.
 
 # Scopal Arguments
 
-Arguments to predications that are of type *h* (i.e. a label)
+Arguments to predications that are of type *h* (i.e. a label) are called
+scopal arguments. These appear across a range of predication types,
+including quantifier predications which have scopal arguments for both
+the restriction (RSTR) and body (BODY) positions, verbs such as
+*believe* or *ask* which can embed clauses, other one- or two-place
+scopal operators such as *not*, *probably*, *before*, *because*, etc.
 
 # Quantification
 
@@ -191,10 +196,10 @@ the restriction is linked to the predication ‘introducing’ the variable:
       [ ARG0 x, RSTR h1 ]
       { h1 =q h0 }
 
-# Intersective Modification
+# Non-Scopal Modification
 
 predicated of an event or instance and sharing label (i.e. position in
-the scope hierarchy).
+the scope tree).
 
 # Logical Conjunction
 
