@@ -122,16 +122,37 @@ arguments, using the pseudo-role label CARG:
 
 # Terminology of Convenience
 
-To refer to various types of MRS fragments, i.e. interconnected groups
-of predications, we will at times use the term *situation* to refer to
-the semantics associated with a verbal projection, i.e. various types of
-clauses. The complete MRS associated with a (declarative) sentence, for
-example, denotes a situation, as do the predications associated with a
-participial attributive modifier, say in *He was a <span
-class="u">loving husband</span>.* Semi-formally, a situation on this
-view includes (a) the ‘main’ predication (typically contributed by a
-verb); (b) the full semantics of all its arguments; and (c) the full
-semantics of all its intersective modifiers.
+In describing the analyses in ERS, we sometimes find a need to refer to
+MRS fragments, i.e. interconnected groups of predications that don't
+necessarily constitute the full ERS for an item. In doing so, we wish to
+differentiate between groups of predications centered on an EP with an
+intrinsic variable of type *e* and those centered on an EP with an
+intrinsic variable of type *x*. As an informal terminology of
+convenience, we introduce the terms *situation* and *group* for these
+respectively. Semi-formally, a situation on this view includes (a) the
+‘main’ predication (typically contributed by a verb, but in other cases
+by an adjective, preposition, etc.); (b) the full semantics of all its
+arguments; and (c) the full semantics of all its non-scopal modifiers.
+For example, in the semantic representation associated with *Kim
+believes that Sandy probably left early.*, the situation centered on the
+EP contributed by *believes* would include the entire ERS, that centered
+on the EP from *probably* the semantic contribution of *probably*,
+*left*, *early* and *Sandy*, and that centered on the EP from *left*
+only the semantic contribution of *left*, *early* and *Sandy*.
+Similarly, in the ERS for *He was a loving husband.* we can identify a
+situation centered on the EP contributed by *loving* which includes the
+contributions of *loving*, *husband* and *a*.
+
+Nearly analogously, and still semi-formally, a *group* includes (a) the
+‘main’ predication (here typically contributed by a noun); (b) the full
+semantics of any modifiers of the noun (including complex ones, like
+relative clauses); (c) the quantifier predication which ‘binds’ the
+intrinsic variable of the ‘main’ predication; (d) the full semantics any
+arguments of the ‘main’ predication, in case of relational nouns. For
+example, in *The dog that barked at that car slept.*, the group centered
+on *dog* includes the full ERS with the exception of the semantic
+contribution of *slept*, while the group centered on *car* includes only
+the semantic contribution of *car* and *that*.
 
 We will call an *operator* any predication that takes at least one
 scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
@@ -139,13 +160,6 @@ scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
 verbs like *doubt*. The scopal arguments of operators are situations,
 and the operator together with its argument(s) denotes a new (complex)
 situation.
-
-The semantics corresponding to nominals prototypically involves an
-instance variable and a (generalized) quantifier, which jointly we take
-to denote a *set*, possibly one of singleton cardinality (for
-quantifiers introduced by singular determiners, e.g. *a* or *this*) or
-even an empty set (for the *no* quantifier, as in for example *no dogs
-bark*).
 
 # Non-Scopal Arguments
 
