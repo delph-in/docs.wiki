@@ -110,7 +110,7 @@ case-sensitive strings. In the ERG at least, no relation takes more than
 one parameter.
 
 For example, proper names are represented as follows in the
-*fingerprint* language:
+[''fingerprint'' language](/ErgSemantics#fingerprints):
 
       named(Abrams)[ARG0 x]
 
@@ -183,8 +183,6 @@ predicated of an event or instance and sharing label (i.e. position in
 the scope hierarchy).
 
 # Logical Conjunction
-
-# Variable Properties
 
 # More Information
 
