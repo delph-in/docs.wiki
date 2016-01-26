@@ -153,9 +153,6 @@ constructions or lexical rules, the following is an emerging list of
 additional high-level semantic phenomena. \[NB: Pages in this section
 are highly incomplete and may at this point contain only notes.\]
 
--   [Non-Scopal Modifiers, including Relative
-    Clauses](ErgSemantics_NonScopalModifiers)
-
 -   Resultatives (‘put the book in the box’, ‘make Abrams happy’, ‘have
     the report on my desk’)
 
