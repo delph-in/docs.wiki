@@ -1,17 +1,20 @@
 # Terminology
 
 ERG meaning representations are couched in Minimal Recursion Semantics
-(MRS) and formally are triples 〈*T*, *R*, *C*〉, with *T* being the
-(global) *top handle*, *R* a set of *elementary predications*, and *C* a
-set of *handle constraints*.
+(MRS; Copestake et al 2005), which in turn is conceptualized as a
+metalanguage for describing logical forms in some suitable object
+language. Formally, the meaning representations are triples 〈*T*, *R*,
+*C*〉, with *T* being the (global) *top handle*, *R* a set of
+*elementary predications*, and *C* a set of *handle constraints*.
 
-Each elementary predication (EP) is comprised of a *predicate* (an
-identifier of the relation) and a set of *role*–*argument* pairs, where
-the roles draw from a small, fixed inventory of role labels
-(ARG<sub>0</sub>, ..., ARG<sub>n</sub> for ‘regular’ arguments; RSTR and
-BODY on generalized quantifiers; and a few others in more specialized
-constructions). Role values (i.e. arguments) are variables. Predicates
-can be optionally parameterized by one or more constant arguments.
+Each elementary predication (EP) is comprised of a *predicate symbol*
+(henceforth simply *predicate*; an identifier of the predication) and a
+set of *role*–*argument* pairs, where the roles draw from a small, fixed
+inventory of role labels (ARG<sub>0</sub>, ..., ARG<sub>n</sub> for
+‘regular’ arguments; RSTR and BODY on generalized quantifiers; and a few
+others in more specialized constructions). Role values (i.e. arguments)
+are variables. Predicates can be optionally parameterized by one or more
+constant arguments.
 
 Finally, *handle constraints* are an element of the MRS mechanics of
 scope underspecification, expressing a binary relation between two
@@ -26,19 +29,22 @@ There are three types of variables in MRS, *event(ualitie)s* (of type
 Of these, the latter serve a formalism-internal role, i.e. assuming a
 suitable variant of predicate logic as the object language, MRS labels
 do not map onto logical variables. Eventualities and instances, on the
-other hand, prototypically correspond to the semantics of verbal and
-nominal expressions, respectively. In addition to these most specific
-variable types, there are underspecifications as follows: *i* (for
-individual) is a supertype of eventualities and instances; *p* (the
-half-way mark in the alphabet between *h* and *x*) is a supertype of
-labels and instances; and *u* (for unspecific or maybe unbound) is a
-supertype of all of the above.
+other hand, prototypically correspond to verbal and nominal expressions,
+respectively. In addition to these most specific variable types, there
+are underspecifications as follows: *i* (called *individual*) is a
+supertype of eventualities and instances; *p* (the half-way mark in the
+alphabet between *h* and *x*) is a supertype of labels and instances;
+and *u* (for unspecific or maybe unbound) is a supertype of all of the
+above. Note that Copestake et al (2001) use the term *individual* where
+we use *instance*. As there is no previously established term for the
+abstraction over *e* and *x*, we have reclaimed *individual* for that
+purpose.
 
 Non-label variables can be ‘refined’ with what we call *variable
 properties*, e.g. TENSE or SF (sentence force) on eventualities, and
 NUM(ber) or PERS(on) on instances. Variable properties range over a
 fixed inventory of possible values, organized in a multiple-inheritance
-hierarchy to allow underspecification (see below).
+hierarchy to allow underspecification.
 
 # Intrinsic Arguments
 
@@ -185,3 +191,14 @@ the scope hierarchy).
     documented
 
 -   [How to cite this work](ErgSemantics_HowToCite)
+
+# References
+
+Copestake, A., Flickinger, D., Pollard, C., & Sag, I. A. (2005). Minimal
+recursion semantics: An introduction. Research on Language and
+Computation, 3(2-3), 281-332.
+
+Copestake, A., Lascarides, A., & Flickinger, D. (2001, July). An algebra
+for semantic construction in constraint-based grammars. In Proceedings
+of the 39th Annual Meeting on Association for Computational Linguistics
+(pp. 140-147). Association for Computational Linguistics.
