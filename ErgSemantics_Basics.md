@@ -223,7 +223,7 @@ includes the sub-structure
 where x1 is the intrinsic argument of \_cat\_n and the ARG1 of
 \_white\_a, and \_cat\_n and \_white\_a share their labels. This type of
 configuration and its role in our analyses are described further on the
-[ErgSemantics/Design](/ErgSemantics/Design#NonScopalModification) page.
+[ErgSemantics Design page](/ErgSemantics/Design#NonScopalModification).
 
 We note here that scopal operators, whether introduced as heads or
 modifiers in the syntax are indistinguishable in the semantics, and so
