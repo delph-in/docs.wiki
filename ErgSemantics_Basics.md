@@ -114,8 +114,8 @@ For example, proper names are represented as follows in the
 
       named(Abrams)[ARG0 x]
 
-In the so-called *simple* MRS serialization (which is *not* the
-fingerprint language), parameters are interspersed with regular
+In the so-called [''simple'' MRS serialization](MrsRfc) (which is *not*
+the fingerprint language), parameters are interspersed with regular
 arguments, using the pseudo-role label CARG:
 
       named[ARG0 x, CARG "Abrams"]
