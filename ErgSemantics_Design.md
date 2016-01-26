@@ -22,6 +22,8 @@ during the Hankø meeting:
 
 cf. Copestake et al 2005 and "Slacker Semantics" (Copestake 2009)
 
+[\#adjadv](/ErgSemantics/Design#adjadv)
+
 # Intrinsic Arguments on Adjectives and Adverbs
 
 While the assumption of an intrinsic argument should be
