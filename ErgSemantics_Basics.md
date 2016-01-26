@@ -50,51 +50,54 @@ hierarchy to allow underspecification.
 
 In the ERG, all elementary predications have an ARG0 role, providing the
 *intrinsic argument* of a relation, e.g. the instance variable
-introduced by the semantics of a nominal expression, or the eventuality
-corresponding to the semantics of a verbal expression in a
-(Neo-)Davidsonian representation. This intrinsic argument is at times
-also refered to as the *distinguished variable* (Oepen & Lønning, 2006)
-or *characteristic variable* (Copestake 2009). We will at times say that
-a predication ‘introduces’ its intrinsic argument.
+corresponding to a nominal expression, or the eventuality corresponding
+to a verbal expression in a (Neo-)Davidsonian representation. This
+intrinsic argument is at times also referred to as the *distinguished
+variable* (Oepen & Lønning, 2006) or *characteristic variable*
+(Copestake 2009). We will at times say that a predication ‘introduces’
+its intrinsic argument.
 
 For what is quite likely a blend of linguistic and technical reasons,
 the ERG also introduces intrinsic variables in the semantics of, among
 others, adjectives, adverbs, and prepositions–eventualities in all three
-cases.
+cases (see the [ErgSemantics Design page](/ErgSemantics/Design#adjadv)).
 
-# Predicate Types (And Naming Conventions)
+# Surface v. Abstract Predicates (and Naming Conventions)
 
-MRS predications are comprised of a relation symbol and a set of labeled
-arguments, e.g. something like
+ERS predications are comprised of a predicate symbol and a set of
+labeled arguments, e.g. something like
 
       h:_see_v_1[ARG0 e, ARG1 x1, ARG2 x2]
 
-Here, \_see\_v\_1 names the two-place relation corresponding to the verb
-*see*, and the predicate name is by convention composed of three
-components, called *lemma*, *pos*, and *sense*, where the *pos* field
-(despite its morpho-syntactic name) serves to make top-level semantic
-sense distinctions that mostly align with a coarse inventory of word
-classes, e.g. ‘v’(erbal), ‘n’(ominal), ‘p’(repositional), or
-‘q’(uantificational).
+The predicate symbols can be divided into two classes: *surface*
+predicates and *abstract* predicates. (Related terminology, with subtle
+variation in definitions, that has been used in the context of MRS and
+DELPH-IN grammars throughout the years include *real* and *grammar*, as
+well as *object-level* and *meta-level* predicate, for *surface* and
+*abstract* predicates, respectively.)
 
-This decomposition of predicate names, however, only applies to
-so-called *surface* predicates, i.e. ones that are part of the semantics
-of a lexical entry whose orthography includes the (possibly inflected)
-*lemma* value; this is the default for the vast majority of lexical
-entries. All other predicates, e.g. those associated with the semantics
-of grammatical constructions or more specialized lexical entries (like
-the comparative use of *more*) we call *abstract* predicates. Related
-terminology, with subtle variation in definitions, that has been used in
-the context of MRS and DELPH-IN grammars throughout the years include
-*real* and *grammar*, as well as *object-level* and *meta-level*
-predicate, for *surface* and *abstract* predicates, respectively.
+Surface predicates follow a naming convention where the symbol is
+composed of three components, called *lemma*, *pos*, and *sense*, and
+the *pos* field (despite its morpho-syntactic name) serves to make
+top-level semantic sense distinctions that mostly align with a coarse
+inventory of word classes, e.g. ‘v’(erbal), ‘n’(ominal),
+‘p’(repositional), or ‘q’(uantificational). Surface predicates, by
+convention, are marked by a leading underscore (‘\_’; U+005F); as the
+*sense* field is optional, this means that surface predicates will
+contain between two and three underscores, including the initial one.
+Surface predicates all have corresponding lexical entries whose
+orthography is a (possibly inflected) form of the lemma field in the
+predicate. Conversely, the vast majority of lexical entries introduce
+surface predicates.
 
-Surface predicates, by convention, are marked by a leading underscore
-(‘\_’; U+005F); as the *sense* field is optional, this means that
-surface predicates will contain between two and three underscores,
-including the initial one; abstract predicates, on the other hand, can
-include any number of underscores, but must start in a character other
-than the underscore. Predicate names are *not* case-sensitive and by
+Abstract predicates, on the other hand, constitute a smaller class. They
+are used to represent the semantic contribution of grammatical
+constructions or more specialized lexical entries (such as the
+comparative use of *more*). By convention abstract predicates much start
+with a character other than the underscore (but may include any number
+of underscores).
+
+Predicate symbols (surface or abstract) are *not* case-sensitive and by
 convention typically rendered in all lowercase letters.
 
 # Parameterized Relations
