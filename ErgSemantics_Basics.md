@@ -189,8 +189,21 @@ The ERG assumes that all instance variables (of type *x*) are bound by a
 generalized quantifier, i.e. a predication whose ARG0 (or BV in some
 derived MRS views) is the instance variable, and whose restriction
 (RSTR) is the predication that has the variable as its intrinsic
-argument. To allow insertion of other quantifier in scope resolution,
-the restriction is linked to the predication ‘introducing’ the variable:
+argument. As Copestake et al (2005) argue, the syntax of English leaves
+the restriction and body of quantifiers largely underconstrained. The
+exception to this is the constraint that the semantic contribution of
+the nominal constituent that a determiner
+(quantifier-predicate-introducing element) attaches to in the syntax is
+required to be within the restriction of the quantifier, so that for
+example *All white cats are deaf* does not mean the same thing as *All
+deaf cats are white*. Nonetheless, even within the RSTR value of
+quantifiers there is still some underspecification, as illustrated by
+the example *Every nephew of some politician ran*, where the semantic
+contribution of *politician* is necessarily in the restriction of both
+*every* and *some*, but those two can be interpreted with either scoping
+order. Thus in the ERG, the BODY of quantifier predications is left
+unconstrained, while the RSTR is linked to the semantic contribution of
+the N-bar, via a qeq cosntraint:
 
       h0:*[ ARG0 x ]
       [ ARG0 x, RSTR h1 ]
@@ -198,8 +211,24 @@ the restriction is linked to the predication ‘introducing’ the variable:
 
 # Non-Scopal Modification
 
-predicated of an event or instance and sharing label (i.e. position in
-the scope tree).
+Among non-scopal argument relations there is a distinguished class where
+the argument-taking predication shares its label (i.e. position it the
+scope tree) with the predication that introduces the argument as its
+intrinsic argument. For example, the ERS for *Every white cat is deaf*
+includes the sub-structure
+
+      h0:_cat_n[ARG0 x1]
+      h0:_white_a[ARG0 e2, ARG1 x1]
+
+where x1 is the intrinsic argument of \_cat\_n and the ARG1 of
+\_white\_a, and \_cat\_n and \_white\_a share their labels. This type of
+configuration and its role in our analyses are described further on the
+[ErgSemantics/Design](/ErgSemantics/Design#NonScopalModification) page.
+
+We note here that scopal operators, whether introduced as heads or
+modifiers in the syntax are indistinguishable in the semantics, and so
+from a semantic representation point of view, there is no such thing as
+a scopal modifier.
 
 # Logical Conjunction
 
