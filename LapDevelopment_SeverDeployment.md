@@ -174,12 +174,14 @@ posgres should have an enabled ssl.
 # Enable SSL in Galaxy
 
 The following commands are used to enable SSL connection in Galaxy. This
-connection is required by the Hotell database servers.
+connection is required by the Hotell database servers. To do this you
+must recompile the module psycopg2. The recompilation is done with the
+following procedure.
 
 1\. Install the postgresql client and server (we need the server only to
 compile the postgresql ssl module!! Don't start the server)
 
-    yum install postgresql-server.x86_64 postgresql-devel.x86_64 postgresql91.x86_64
+    yum install postgresql-server.x86_64 postgresql-devel.x86_64 postgresql.x86_64
 
 2\. If missing install gcc and redhat-rpm-config
 
@@ -239,4 +241,7 @@ file scramble\_lib.py
 
 10\. The generated psycopg egg put in default Galaxy egg directory.
 
-    cp dist/psycopg2-2.0.13_8.4.2_static-py2.7-linux-x86_64-ucs4.egg ../../eggs/
+    cp dist/psycopg2-2.0.13_<POSTGRES_VERSION>_static-py2.7-linux-x86_64-ucs4.egg ../../eggs/
+
+11\. Update the file egs.ini with the correct versions of psycopg2 and
+postres
