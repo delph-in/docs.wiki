@@ -149,86 +149,153 @@ output. More information is available at [PredicateRfc](PredicateRfc).
 
 ## Serialization Formats
 
-##### Simple MRS
+#### Simple MRS
+
+This is a BNF for the commonly used v1.0 form of SimpleMRS:
 
 ```
-   1 MRS = "[" Top Index Rels Hcons "]"
+   1 MRS := "[" Top Index Rels Hcons "]"
    2 Top := "LTOP" ":" Handle
-   3 Var = /[A-Za-z][^\d\s]*\d+/
+   3 Index := "INDEX" ":" Var
+   4 Handle := Variable
+   5 Var := Variable VarProps?
+   6 Variable := /[A-Za-z][-A-Za-z]*\d+/
+   7 VarProps := "[" VarSort ExtraPair* "]"
+   8 VarSort := /[A-Za-z][-A-Za-z]*/
+   9 ExtraPair := Path ":" Value
+  10 Path := /[A-Za-z]\w+/
+  11 Value := Token | QuotedString
+  12 Token := /[^:\]>\s]+/
+  13 QuotedString := /"[^"\\]*(?:\\.[^"\\]*)*"/
+  14 Rels := "RELS" ":" "<" EP* ">"
+  15 EP := "[" Pred Lnk? Label Rarg* Carg? "]"
+  16 Pred := StringPred | TypePred
+  17 StringPred := QuotedString
+  18 TypePred := /_?([^_\s]+_)*(_rel)?/
+  19 Lnk := "<" /-?\d+/ ":" /-?\d+/ ">"
+  20 Label := "LBL" ":" Handle
+  21 Rarg := RargName ":" Var
+  22 RargName := Token
+  23 Carg := "CARG" ":" Value
+  24 Hcons := "HCONS" ":" "<" Hcon* ">"
+  25 Hcon := Var HconReln Handle
+  26 HconReln := "qeq" | "lheq" | "outscopes"
 ```
 
--   *&lt;mrs&gt;* ::= "\[" "LTOP:" *&lt;var&gt;* "INDEX:" *&lt;var&gt;*
-    \[ "\[" *&lt;vtype&gt;*
-    *&lt;proplist&gt;* "\]" \] "RELS:" "&lt;" *&lt;eplist&gt;* "&gt;" "HCONS:" "&lt;" *&lt;hconss&gt;* "&gt;" "\]"
+The newer v1.1 format redefines some symbols to allow SimpleMRS to
+encode nearly all the same information as the XML format, including
+MRS-level Lnk values and surface strings. It also changes "LTOP" to
+"TOP" and includes ICONS. The following are just the redefined and
+additional symbols from the v1.0 BNF.
 
-    *&lt;var&gt;* ::= /\[A-Za-z\]\[^\\d\\s\]\*\\d+/
+```
+   1 MRS := "[" Lnk? Surface? Top Index Rels Hcons Icons? "]"
+   2 Top := "TOP" ":" Handle
+   3 EP := "[" Pred Lnk? Surface? Label Rarg* Carg? "]"
+   4 Surface := QuotedString
+   5 Icons := "ICONS" ":" "<" Icon ">"
+   6 Icon := Var IconReln Var
+   7 IconReln := Token
+```
 
-    *&lt;vtype&gt;* ::= /\[A-Za-z\]\[^\\d\\s\]\*/
+##### Other notes
 
-    *&lt;proplist&gt;* ::= (*&lt;prop&gt;* *&lt;val&gt;*)\*
+The BNFs above are strict in some places, but robust in others. It also
+leaves out possible variations.
 
-    *&lt;prop&gt;* ::= /\[^\\s\]+:/
+-   Variable, VarSort, and Path (variable property key) are perhaps too
+    strict
 
-    *&lt;val&gt;* ::= /\[^\\s\]+/
+-   Token, StringPred, and TypePred are perhaps too permissive
 
-    *&lt;eplist&gt;* ::= *&lt;ep&gt;*\*
+-   IconReln and RargName (and even Path) could be more specifically
+    defined, but they depend on the grammar
 
-    *&lt;ep&gt;* ::= "\[" *&lt;pred&gt;* *&lt;roles&gt;* "\]"
+-   Lnk only includes the character-span lnk type, but there are 3 other
+    (uncommon and less-supported) types: chart-span, edge-number, and
+    token-list
 
-    *&lt;pred&gt;*
-    ::= (*&lt;realpred&gt;*\|*&lt;grammarpred&gt;*)\[*&lt;span&gt;*\]
+#### XML MRS (aka MRX)
 
-    *&lt;realpred&gt;* ::= /^"\_((\\\\")\|\[^"\]\*)\*\_rel"/
+This [RelaxNG](http://relaxng.org/) compact schema defines the XML
+format for MRS. Note that this version includes ICONS, while the
+[original DTD](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/mrs.dtd)
+does not.
 
-    *&lt;grammarpred&gt;* ::= /\\w+\_rel/
+```
+   1 start = MrsList
+   2 MrsList = element mrs-list { Mrs* }
+   3 Mrs = element mrs {
+   4   Label,
+   5   Var,
+   6   (EP|Hcons|Icons)*,
+   7   attribute cfrom { xsd:int }?,
+   8   attribute cto { xsd:int }?,
+   9   attribute surface { text }?,
+  10   attribute ident { text }?
+  11 }
+  12 EP = element ep {
+  13   (Pred|SPred|RealPred),
+  14   Label,
+  15   FVPair*,
+  16   attribute cfrom { xsd:int }?,
+  17   attribute cto { xsd:int }?,
+  18   attribute surface { text }?,
+  19   attribute base { text }?
+  20 }
+  21 Pred = element pred { text }
+  22 SPred = element spred { text }
+  23 RealPred = element realpred {
+  24   attribute lemma { text },
+  25   attribute pos { xsd:string { pattern="[nvajrscpqxud]" } },
+  26   attribute sense { text }?
+  27 }
+  28 Label = element label {
+  29   ExtraPair*,
+  30   attribute vid { xsd:int }
+  31 }
+  32 Var = element var {
+  33   ExtraPair*,
+  34   attribute vid { xsd:int },
+  35   attribute sort { text }
+  36 }
+  37 ExtraPair = element extrapair {
+  38   element path { text },
+  39   element value { text }
+  40 }
+  41 FVPair = element fvpair {
+  42   element rargname { text },
+  43   ( Var | element constant { text } )
+  44 }
+  45 Hcons = element hcons {
+  46   element hi { Var },
+  47   element lo { ( Label | Var ) },
+  48   attribute hreln { "qeq" | "lheq" | "outscopes" }
+  49 }
+  50 Icons = element icons {
+  51   element iarg1 { Var },
+  52   element iarg2 { Var },
+  53   attribute ireln { text }
+  54 }
+```
 
-    *&lt;span&gt;* ::= /&lt;(-)?\\d+:(-)?\\d+&gt;/
+#### Indexed MRS
 
-    *&lt;roles&gt;* ::= *&lt;role&gt;*\*
+Mostly for historical interest, here is an incompete BNF for the Indexed
+MRS format, adapted from comments in the [LKB
+source](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/basemrs.lisp):
 
-    *&lt;role&gt;* ::= "LBL:" *&lt;var&gt;* \| "CARG:" *&lt;string&gt;*
-    \| *&lt;rolename&gt;* *&lt;var&gt;* \["\[" *&lt;vtype&gt;*
-    *&lt;proplist&gt;* "\]"\]
-
-    *&lt;rolename&gt;* ::= /\[^\\s\]+:/
-
-    *&lt;string&gt;* ::= "string" \| *&lt;starredstring&gt;* \|
-    *&lt;quotedstring&gt;*
-
-    *&lt;starredstring&gt;* ::= /\\\*\\w\*\\\*/
-
-    *&lt;quotedstring&gt;* ::= /"((\\\\")\|\[^"\]\*)\*"/
-
-    *&lt;hconss&gt;* ::= *&lt;hcons&gt;*\*
-
-    *&lt;hcons&gt;* ::= *&lt;var&gt;* *&lt;relation&gt;* *&lt;var&gt;*
-
-    *&lt;relation&gt;* ::= "qeq" \| "lheq" \| "outscopes"
-
-##### Indexed MRS
-
--   *&lt;mrs&gt;* ::= "&lt;" &lt;ltop&gt; "," &lt;index&gt; ","
-    &lt;rels&gt; "," &lt;hcons&gt; "&gt;"
-
-    *&lt;ltop&gt;* ::= &lt;var&gt;
-
-    *&lt;index&gt;* ::= &lt;var&gt;
-
-    *&lt;rels&gt;* ::= "{" "}" \| "{" \[&lt;rel&gt; ","\]\* &lt;rel&gt;
-    "}"
-
-    *&lt;rel&gt;* ::=
-    &lt;varname&gt;":"&lt;predname&gt;"("\[&lt;arg&gt;","\]\*
-    &lt;arg&gt;")"
-
-    *&lt;arg&gt;* ::= &lt;var&gt; \| &lt;string&gt; \| &lt;constname&gt;
-
-    *&lt;var&gt;* ::= &lt;varname&gt;\[":"&lt;constname&gt;\]\*
-
-    *&lt;hcons&gt;* ::= "{" "}" \| "{" \[&lt;qeq&gt; ","\]\* &lt;qeq&gt;
-    "}"
-
-    *&lt;qeq&gt;* ::= &lt;varname&gt; &lt;relnname&gt; &lt;varname&gt;
+```
+   1 MRS := "<" Ltop "," Index "," Rels "," Hcons ">"
+   2 Ltop := Var
+   3 Index := Var
+   4 Rels := "{" ( Rel ( "," Rel )* )? "}"
+   5 Hcons := "{" ( Qeq ( "," Qeq )* )? "}"
+   6 Rel := VarName ":" PredName "(" Arg ( "," Arg )* ")"
+   7 Arg := Var | QuotedString | ConstName
+   8 Var := VarName (":" ConstName)*
+   9 Qeq := VarName RelnName VarName
+```
 
 ------------------------------------------------------------------------
 
