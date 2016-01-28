@@ -164,8 +164,79 @@ provided by UIO DB Hotell
 
 To install Postgres on Fedora/Redhat use the following command:
 
-    dnf install postgresql postgresql-server postgresql-devel
+    dnf install postgresql postgresql-server postgresql-devel postgresql-contrib
 
-For test purposes the following commands initialize postgres server on
-local machine that can be used by galaxy. This server will be replaced
-in the production and development version of LAP
+For test purposes you can initialize postgres server on local machine
+that can be used by galaxy. This server will be replaced in the
+production and development version of LAP. The local installation of
+posgres should have an enabled ssl.
+
+# Enable SSL in Galaxy
+
+The following commands are used to enable SSL connection in Galaxy. This
+connection is required by the Hotell database servers.
+
+1\. Install the postgresql client and server (we need the server only to
+compile the postgresql ssl module!! Don't start the server)
+
+    yum install postgresql-server.x86_64 postgresql-devel.x86_64 postgresql91.x86_64
+
+2\. If missing install gcc and redhat-rpm-config
+
+    yum install gcc redhat-rpm-config
+
+3\. Install Python devel
+
+    yum install python-devel.x86_64
+
+4\. Create a directory for all additional eggs/packs for galaxy
+
+    cd /home/laportal/galaxy
+    mkdir additional_packs
+    cd additional_packs
+
+5\. Download the python pack needed for the SSL connection with the DB.
+It might already exist but it is not compiled for SSL.
+
+The Galaxy developers insisted on this particular version of psycopg2 as
+it is working fine. The newer ones might be working as well but I
+haven't tested them, so we better stick to this one.
+
+    wget http://eggs.g2.bx.psu.edu/psycopg2/psycopg2-2.0.13.tar.gz
+
+6\. Unpack the tar, cd into it
+
+    tar xvzf psycopg2-2.0.13.tar.gz 
+    cd psycopg2-2.0.13  
+
+Modify the setup.py as follows: just before the line
+
+    from distutils.core import setup, Extension
+
+add
+
+    import pkg_resources
+    from scramble_lib import *
+
+7\. Before you scramble, prepare ez\_setup.py file needed by the
+setup.py in the next step. Download ez\_setup.py
+
+    wget http://peak.telecommunity.com/dist/ez_setup.py
+
+Put the file in /home/laportal/galaxy/scripts/scramble/lib/ next to the
+file scramble\_lib.py
+
+    cp ez_setup.py ../../scripts/scramble/lib/
+
+8\. Scramble the egg.
+
+    PYTHONPATH=/home/laportal/galaxy/scripts/scramble/lib python setup.py egg_info --tag-build=_<POSTGRES_VERSION>_static bdist_egg
+
+9\. The egg must be placed in Galaxy default egg directory. If
+/home/laportal/galaxy/eggs directory does not exist make it:
+
+    mkdir /home/laportal/galaxy/eggs
+
+10\. The generated psycopg egg put in default Galaxy egg directory.
+
+    cp dist/psycopg2-2.0.13_8.4.2_static-py2.7-linux-x86_64-ucs4.egg ../../eggs/
