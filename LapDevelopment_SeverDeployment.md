@@ -246,7 +246,7 @@ file scramble\_lib.py
 11\. Update the file egs.ini with the correct versions of psycopg2 and
 postres
 
-= Install Apache ==
+# Install Apache
 
 The Apache server serves as a proxy and aggregate for both galaxy and
 gold interfaces. It is used also from the module for Feide
