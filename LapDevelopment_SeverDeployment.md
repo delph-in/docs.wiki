@@ -1,1 +1,0 @@
-This page must be deleted
