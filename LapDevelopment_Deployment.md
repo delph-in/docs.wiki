@@ -88,7 +88,7 @@ config/galaxy.ini already points to the LAP tool configuration:
 To start Galaxy:
 
       cd /home/laportal/galaxy
-      ./run.sh > main.log
+      ./run.sh 2>&1 | tee main.log
 
 At this point, with a bit of luck, the built-in Galaxy web server will
 be listening at http://localhost:8080.
