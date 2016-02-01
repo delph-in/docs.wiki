@@ -27,8 +27,7 @@ LapDevelopment/MongoDB, but for local installations
 
 -   Start the server and optionally enable automated start-up, e.g.
 
-          systemctl start mongod
-          systemctl enable mongod
+          /etc/init.d/mongodb start
 
 By default, MongoDB initially allocates database space relatively
 generously (at around three gigabytes, it appears). If disk space is at
