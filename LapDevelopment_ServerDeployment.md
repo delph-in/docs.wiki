@@ -47,10 +47,10 @@ scripts.
       svn co http://svn.emmtee.net/lap/trunk/tools
       svn co http://svn.emmtee.net/lap/trunk/operation
 
-= Create Environment Variables file =
+# Create Environment Variables File
 
-Create a file with the name env.sh that contains all the environment
-variables needed to run LAP
+Create a file with the name env.sh in /home/laportal that contains all
+the environment variables needed to run LAP
 
       export LAPTREE=/home/laportal/tree
       export LAPLIBRARY=/home/laportal/library
