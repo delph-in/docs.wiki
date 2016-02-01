@@ -47,6 +47,15 @@ scripts.
       svn co http://svn.emmtee.net/lap/trunk/tools
       svn co http://svn.emmtee.net/lap/trunk/operation
 
+= Create Environment Variables file =
+
+Create a file with the name env.sh that contains all the environment
+variables needed to run LAP
+
+      export LAPTREE=/home/laportal/tree
+      export LAPLIBRARY=/home/laportal/library
+      export LAPSTORE=mongodb://127.0.0.1:27017/lapstore
+
 # Galaxy
 
 In early 2016, there are several versions of Galaxy in use with LAP.
