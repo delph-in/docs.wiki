@@ -164,14 +164,13 @@ authentication.
       RewriteRule ^/(.*) https://%{HTTP_HOST}/$1 [NC,R,L]
     </VirtualHost>
 
-Allow static pages to be loaded by apache
+Allow static pages to be loaded by apache.
 
-&lt;Directory /home/laportal/galaxy/static/&gt;
-
--   Options Indexes [FollowSymLinks](/FollowSymLinks)
-    [AllowOverride](/AllowOverride) None Require all granted
-
-&lt;/Directory&gt;
+    <Directory /home/laportal/galaxy/static/>
+            Options Indexes FollowSymLinks
+            AllowOverride None
+            Require all granted
+    </Directory>
 
 Update the CGI section.
 
