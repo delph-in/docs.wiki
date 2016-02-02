@@ -114,63 +114,36 @@ compile the postgresql ssl module!! Don't start the server)
 
     yum install postgresql-server.x86_64 postgresql-devel.x86_64 postgresql.x86_64
 
-2\. If missing install gcc and redhat-rpm-config
+2\. Install also the following libraries to in order to compile the
+module
 
-    yum install gcc redhat-rpm-config
+    yum install gcc redhat-rpm-config python-devel.x86_64 python27-python-setuptools.noarch
 
-3\. Install Python devel
-
-    yum install python-devel.x86_64
-
-4\. Create a directory for all additional eggs/packs for galaxy
-
-    cd /home/laportal/galaxy
-    mkdir additional_packs
-    cd additional_packs
-
-5\. Download the psycog python pack needed for the SSL connection with
+3\. Download the psycog python pack needed for the SSL connection with
 the DB. It might already exist but it is not compiled for SSL. The
-package is available at: <http://initd.org/psycopg>. }}}
+package is available at: <http://initd.org/psycopg>. (Verified version
+is 2.6.1. the current release)
 
-6\. Unpack the tar, cd into it
-
-    tar xvzf psycopg2-2.0.13.tar.gz 
-    cd psycopg2-2.0.13  
-
-Modify the setup.py as follows: just before the line
+4\. Modify the setup.py as follows: just before the line
 
     from distutils.core import setup, Extension
 
-add
+add the following lines
 
     import pkg_resources
     from scramble_lib import *
 
-7\. Before you scramble, prepare ez\_setup.py file needed by the
-setup.py in the next step. Download ez\_setup.py
+5\. Compile the package.
 
-    wget http://peak.telecommunity.com/dist/ez_setup.py
+    #Indicates the path of the scaramble lib
+    export PYTHONPATH=/home/laportal/galaxy/scripts/scramble/lib python
+    setup.py bdist_egg
 
-Put the file in /home/laportal/galaxy/scripts/scramble/lib/ next to the
-file scramble\_lib.py
+6\. The compilation creates an pscyog2-&lt;VERSION-ARCH&gt;.egg in the
+dist folder. The egg must be placed in Galaxy default egg directory
+galaxy/eggs/.
 
-    cp ez_setup.py ../../scripts/scramble/lib/
-
-8\. Scramble the egg.
-
-    PYTHONPATH=/home/laportal/galaxy/scripts/scramble/lib python setup.py egg_info --tag-build=_<POSTGRES_VERSION>_static bdist_egg
-
-9\. The egg must be placed in Galaxy default egg directory. If
-/home/laportal/galaxy/eggs directory does not exist make it:
-
-    mkdir /home/laportal/galaxy/eggs
-
-10\. The generated psycopg egg put in default Galaxy egg directory.
-
-    cp dist/psycopg2-2.0.13_<POSTGRES_VERSION>_static-py2.7-linux-x86_64-ucs4.egg ../../eggs/
-
-11\. Update the file egs.ini with the correct versions of psycopg2 and
-postres
+7\. Update the file egs.ini with the correct versions of psycopg2
 
 # Install Apache
 
