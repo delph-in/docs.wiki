@@ -128,14 +128,9 @@ compile the postgresql ssl module!! Don't start the server)
     mkdir additional_packs
     cd additional_packs
 
-5\. Download the python pack needed for the SSL connection with the DB.
-It might already exist but it is not compiled for SSL.
-
-The Galaxy developers insisted on this particular version of psycopg2 as
-it is working fine. The newer ones might be working as well but I
-haven't tested them, so we better stick to this one.
-
-    wget http://eggs.g2.bx.psu.edu/psycopg2/psycopg2-2.0.13.tar.gz
+5\. Download the psycog python pack needed for the SSL connection with
+the DB. It might already exist but it is not compiled for SSL. The
+package is available at: <http://initd.org/psycopg>. }}}
 
 6\. Unpack the tar, cd into it
 
