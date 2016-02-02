@@ -182,8 +182,25 @@ Update the CGI section.
         Allow from all
     </Directory>
 
-4\. Generate SSL keys for the certificate check if mod\_ssl and
-open\_ssl are installed, if not install them.
+3\. Add the following rewrite rules to the virtual host in
+/etc/httpd/conf.d/ssl.conf
+
+    <VirtualHost _default_:443>
+
+    ...
+
+    RewriteEngine on
+    RewriteRule ^/static/style/(.*) /home/laportal/galaxy/static/june_2007_style/blue/$1 [L]
+    RewriteRule ^/static/scripts/(.*) /home/laportal/galaxy/static/scripts/packed/$1 [L]
+    RewriteRule ^/static/(.*) /home/laportal/galaxy/static/$1 [L]
+    RewriteRule ^/favicon.ico /home/laportal/galaxy/static/favicon.ico [L]
+    RewriteRule ^/robots.txt /home/laportal/galaxy/static/robots.txt [L]
+    RewriteRule ^(.*) http://127.0.0.1:8080$1 [P]
+
+    ...
+
+5\. Optionaly you can generate SSL keys for the certificate check if
+mod\_ssl and open\_ssl are installed, if not install them.
 
     yum install mod_ssl
     yum install openssl.x86_64
@@ -204,33 +221,4 @@ Create keys and certificates
     cp ca.key /etc/pki/tls/private/galaxy.server.key
     cp ca.csr /etc/pki/tls/private/galaxy.server.csr
 
-5\. Create Virtual Host for galaxy in /etc/httpd/conf.d/ssl.conf
-
-    NameVirtualHost *:443
-
-    LoadModule ssl_module modules/mod_ssl.so
-    LoadModule mod_auth_memcookie_module modules/mod_auth_memcookie.so
-
-    <VirtualHost *:443>
-      ServerName hyperbole.uio.no
-
-       <Proxy balancer://balancer_lap_clarino>
-           BalancerMember http://localhost:8080
-       </Proxy>
-
-      SSLEngine on
-      SSLProtocol all -SSLv2 -SSLv3
-      SSLCertificateFile /etc/pki/tls/certs/galaxy.server.crt
-      SSLCertificateKeyFile /etc/pki/tls/private/galaxy.server.key
-
-      # SSL stuff goes here, check with your security guy at the Tech Dept.
-
-      RewriteEngine on
-      RewriteRule ^/static/style/(.*) /home/laportal/galaxy/static/june_2007_style/blue/$1 [L]
-      RewriteRule ^/static/scripts/(.*) /home/laportal/galaxy/static/scripts/packed/$1 [L]
-      RewriteRule ^/static/(.*) /home/laportal/galaxy/static/$1 [L]
-      RewriteRule ^/favicon.ico /home/laportal/galaxy/static/favicon.ico [L]
-      RewriteRule ^/robots.txt /home/laportal/galaxy/static/robots.txt [L]
-
-
-    </VirtualHost>
+To use them appropriately modify the ssl.conf file.
