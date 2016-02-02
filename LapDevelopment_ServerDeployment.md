@@ -153,6 +153,8 @@ authentication.
 
 1\. Install apache server and appropriate mods.
 
+    yum install httpd mod_ssl mod_auth_kerb mod_nss mod_proxy_html
+
 2\. Edit the file /etc/httpd/conf/httpd.conf. Redirect the root to SSL
 443 port.
 
