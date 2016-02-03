@@ -189,16 +189,10 @@ derived MRS views) is the instance variable, and whose restriction
 (RSTR) is the predication that has the variable as its intrinsic
 argument. As Copestake et al (2005) argue, the syntax of English leaves
 the body of quantifiers unconstrained and provides a partial constraint
-on the restriction. The semantic contribution of the nominal constituent
-that a quantifier-predicate-introducing element attaches to in the
-syntax is required to be within the restriction of the quantifier, so
-that for example *All white cats are deaf* does not mean the same thing
-as *All deaf cats are white*. Nonetheless, even within the RSTR value of
-quantifiers there is still some underspecification, as illustrated by
-the example *Every nephew of some politician ran*, where the semantic
-contribution of *politician* is necessarily in the restriction of both
-*every* and *some*, but those two can be interpreted with either scoping
-order. Thus in the ERG, the BODY of quantifier predications is left
+on the restriction, while the semantic contribution of the nominal
+constituent that a quantifier-predicate-introducing element attaches to
+in the syntax is required to be within the restriction of the
+quantifier. Thus in the ERG, the BODY of quantifier predications is left
 unconstrained, while the RSTR is linked to the semantic contribution of
 the nominal constituent, via a qeq cosntraint:
 
