@@ -1,15 +1,15 @@
 # Terminology
 
 ERG meaning representations are couched in Minimal Recursion Semantics
-(MRS; Copestake et al 2005), which in turn is conceptualized as a
-metalanguage for describing logical forms in some suitable object
+(MRS; Copestake et al., 2005), which is conceptualized as a
+meta-language for the description of logical forms in a suitable object
 language. Formally, the meaning representations are triples 〈*T*, *R*,
 *C*〉, with *T* being the (global) *top handle*, *R* a set of
 *elementary predications*, and *C* a set of *handle constraints*.
 
 Each elementary predication (EP) is comprised of a *predicate symbol*
-(henceforth simply *predicate*; an identifier of the predication) and a
-set of *role*–*argument* pairs, where the roles draw from a small, fixed
+(henceforth simply *predicate*; an identifier of the relation) and a set
+of *role*–*argument* pairs, where the roles draw from a small, fixed
 inventory of role labels (ARG<sub>0</sub>, ..., ARG<sub>n</sub> for
 ‘regular’ arguments; RSTR and BODY on generalized quantifiers; and a few
 others in more specialized constructions). Role values (i.e. arguments)
@@ -31,16 +31,14 @@ suitable variant of predicate logic as the object language, MRS labels
 do not map onto logical variables. Eventualities and instances, on the
 other hand, prototypically correspond to verbal and nominal expressions,
 respectively. In addition to these most specific variable types, there
-are underspecifications as follows: *i* (called *individual*) is a
-supertype of eventualities and instances; *p* (the half-way mark in the
-alphabet between *h* and *x*) is a supertype of labels and instances;
-and *u* (for unspecific or maybe unbound) is a supertype of all of the
-above. Note that Copestake et al (2001) use the term *individual* where
-we use *instance*. As there is no previously established term for the
-abstraction over *e* and *x*, we have reclaimed *individual* for that
-purpose.
+are underspecifications as follows: *i* (for *individual*) is a
+generalization over eventualities and instances; *p* (the half-way mark
+in the alphabet between *h* and *x*) is a generalization over labels and
+instances; and *u* (for unspecific or maybe unbound) generalizes over
+all of the above. Note that Copestake et al. (2001) use *individual* for
+what is called *instance* here.
 
-Non-label variables can be ‘refined’ with what we call *variable
+Non-label variables can be ‘refined’ with what is called *variable
 properties*, e.g. TENSE or SF (sentence force) on eventualities, and
 NUM(ber) or PERS(on) on instances. Variable properties range over a
 fixed inventory of possible values, organized in a multiple-inheritance
@@ -70,11 +68,11 @@ labeled arguments, e.g. something like
       h:_see_v_1[ARG0 e, ARG1 x1, ARG2 x2]
 
 The predicate symbols can be divided into two classes: *surface*
-predicates and *abstract* predicates. (Related terminology, with subtle
+predicates and *abstract* predicates. Related terminology, with subtle
 variation in definitions, that has been used in the context of MRS and
-DELPH-IN grammars throughout the years include *real* and *grammar*, as
-well as *object-level* and *meta-level* predicate, for *surface* and
-*abstract* predicates, respectively.)
+DELPH-IN grammars throughout the years include *real* vs. *grammar*, as
+well as *object-level* vs. *meta-level* predicates, for *surface* and
+*abstract* predicates, respectively.
 
 Surface predicates follow a naming convention where the symbol is
 composed of three components, called *lemma*, *pos*, and *sense*, and
@@ -93,7 +91,7 @@ surface predicates.
 Abstract predicates, on the other hand, constitute a smaller class. They
 are used to represent the semantic contribution of grammatical
 constructions or more specialized lexical entries (such as the
-comparative use of *more*). By convention abstract predicates much start
+comparative use of *more*). By convention abstract predicates must start
 with a character other than the underscore (but may include any number
 of underscores).
 
