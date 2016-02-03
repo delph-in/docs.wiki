@@ -7,7 +7,7 @@ best practice.
 
 ## Previous and Future Meetings
 
--   2016 — 13th Summit: Stanford (June 16-20)
+-   2016 — 13th Summit: [Stanford](StanfordTop) (June 16-20)
 
 -   2015 — 11th Summit: [Singapore](SingaporeTop) (sandwiched between
     [ACL-IJCNLP 2015](http://acl2015.org/) in Beijing and [HPSG
