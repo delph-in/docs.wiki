@@ -34,12 +34,14 @@ unexplored:
 **gDelta** was created by [NedLetcher](NedLetcher),
 [TimBaldwin](TimBaldwin) and [RebeccaDridan](RebeccaDridan).
 
+The git repository for gDelta can be obtained
+[here](https://github.com/ned2/gdelta).
+
 ## How to get it
 
-**gDelta** is freely available under the [MIT](http://mit-license.org/)
-License. You can get the latest version thusly:
-
-    svn checkout http://svn.nedned.net/gdelta
+Visit the **gDelta** is freely available under the
+[MIT](http://mit-license.org/) License. You can get the latest version
+thusly:
 
 **gDelta** is intended to work for all DELPH-IN grammars. If your
 grammar is not working or you are having any difficulties running
