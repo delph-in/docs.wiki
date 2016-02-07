@@ -26,6 +26,12 @@ database daemon:
 
       daemon [...] "numactl --interleave=all $exec [...]"
 
+Activate the service by default (i.e. at boot(7) time) and start the
+database:
+
+      chkconfig mongod on
+      /etc/init.d/mongod start
+
 Finally, create a database user laportal with administrator rights:
 
       mongo --authenticationDatabase admin
