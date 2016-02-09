@@ -50,7 +50,7 @@ In the ERG, all elementary predications have an ARG0 role, providing the
 *intrinsic argument* of a relation, e.g. the instance variable
 corresponding to a nominal expression, or the eventuality corresponding
 to a verbal expression in a (Neo-)Davidsonian representation. This
-intrinsic argument is at times also referred to as the *distinguished
+intrinsic argument has also been referred to as the *distinguished
 variable* (Oepen & Lønning, 2006) or *characteristic variable*
 (Copestake 2009). We will at times say that a predication ‘introduces’
 its intrinsic argument.
@@ -58,21 +58,21 @@ its intrinsic argument.
 For what is quite likely a blend of linguistic and technical reasons,
 the ERG also introduces intrinsic variables in the semantics of, among
 others, adjectives, adverbs, and prepositions–eventualities in all three
-cases (see the [ErgSemantics Design page](/ErgSemantics/Design#adjadv)).
+cases (for further background, see the
+[ErgSemantics/Design](/ErgSemantics/Design#IntrinsicArguments) page).
 
 # Surface v. Abstract Predicates (and Naming Conventions)
 
-ERS predications are comprised of a predicate symbol and a set of
-labeled arguments, e.g. something like
+ERS predications are comprised of a predicate and a set of labeled
+arguments, e.g. something like
 
       h:_see_v_1[ARG0 e, ARG1 x1, ARG2 x2]
 
 The predicate symbols can be divided into two classes: *surface*
-predicates and *abstract* predicates. Related terminology, with subtle
-variation in definitions, that has been used in the context of MRS and
-DELPH-IN grammars throughout the years include *real* vs. *grammar*, as
-well as *object-level* vs. *meta-level* predicates, for *surface* and
-*abstract* predicates, respectively.
+predicates and *abstract* predicates (where related terminology, with
+subtle variation in definitions, used throughout the years include
+*real* vs. *grammar*, as well as *object-level* vs. *meta-level*
+predicates, respectively).
 
 Surface predicates follow a naming convention where the symbol is
 composed of three components, called *lemma*, *pos*, and *sense*, and
@@ -83,20 +83,20 @@ inventory of word classes, e.g. ‘v’(erbal), ‘n’(ominal),
 convention, are marked by a leading underscore (‘\_’; U+005F); as the
 *sense* field is optional, this means that surface predicates will
 contain between two and three underscores, including the initial one.
-Surface predicates all have corresponding lexical entries whose
+Surface predicates are exclusively introduced by lexical entries, whose
 orthography is a (possibly inflected) form of the lemma field in the
 predicate. Conversely, the vast majority of lexical entries introduce
 surface predicates.
 
 Abstract predicates, on the other hand, constitute a smaller class. They
 are used to represent the semantic contribution of grammatical
-constructions or more specialized lexical entries (such as the
-comparative use of *more*). By convention abstract predicates must start
-with a character other than the underscore (but may include any number
-of underscores).
+constructions or more specialized lexical entries (such as compounding
+or the comparative use of *more*, respectively). By convention abstract
+predicates must start with a character other than the underscore (but
+may include any number of underscores).
 
 Predicate symbols (surface or abstract) are *not* case-sensitive and by
-convention typically rendered in all lowercase letters.
+convention typically rendered in all lower-case letters.
 
 # Parameterized Relations
 
@@ -104,53 +104,59 @@ To avoid proliferation of predicates, some relations are parameterized,
 i.e. include a parameter (which technically is distinct from the
 arguments of the predication and typically will correspond to a constant
 in an object-language logic). Parameters are represented as
-case-sensitive strings. In the ERG at least, no relation takes more than
-one parameter.
+*case-sensitive* strings. In the ERG at least, no relation takes more
+than one parameter.
 
-For example, proper names are represented as follows in the
-[''fingerprint'' language](/ErgSemantics#fingerprints):
+For example, proper names are represented as follows in the ‘fingerprint
+language’ (see the [ErgSemantics](/ErgSemantics#SemanticFingerprints)
+page for background):
 
       named(Abrams)[ARG0 x]
 
-In the so-called [''simple'' MRS serialization](MrsRfc) (which is *not*
-the fingerprint language), parameters are interspersed with regular
-arguments, using the pseudo-role label CARG:
+Conversely, in a popular serialization format for complete MRSs (the
+so-called *simple* MRS serialization; see the [MrsRfc](MrsRfc) page),
+parameters are interspersed with regular arguments, using the (strictly
+speaking ERG-specific) pseudo-role label CARG:
 
       named[ARG0 x, CARG "Abrams"]
 
 # Terminology of Convenience
 
-In describing the analyses in ERS, we sometimes find a need to refer to
-MRS fragments, i.e. interconnected groups of predications that don't
-necessarily constitute the full ERS for an item. In doing so, we wish to
-differentiate between groups of predications centered on an EP with an
-intrinsic variable of type *e* and those centered on an EP with an
-intrinsic variable of type *x*. As an informal terminology of
-convenience, we introduce the terms *situation* and *group* for these
-respectively. Semi-formally, a situation on this view includes (a) the
-‘main’ predication (typically contributed by a verb, but in other cases
-by an adjective, preposition, etc.); (b) the full semantics of all its
-arguments; and (c) the full semantics of all its non-scopal modifiers.
-For example, in the semantic representation associated with *Kim
-believes that Sandy probably left early.*, the situation centered on the
-EP contributed by *believes* would include the entire ERS, that centered
-on the EP from *probably* the semantic contribution of *probably*,
-*left*, *early* and *Sandy*, and that centered on the EP from *left*
-only the semantic contribution of *left*, *early* and *Sandy*.
-Similarly, in the ERS for *He was a loving husband.* we can identify a
-situation centered on the EP contributed by *loving* which includes the
-contributions of *loving*, *husband* and *a*.
+In describing the analyses in ERS, it is often convenient to refer to
+well-defined MRS fragments, i.e. interconnected groups of predications
+that do not necessarily constitute the full ERS for an utterance. In
+doing so, we differentiate between groups of predications ‘centered’ on
+an EP with an intrinsic variable of type *e* vs. those centered on an EP
+with an intrinsic variable of type *x*. As an informal terminology of
+convenience, we introduce the terms *situation* and *group* for these,
+respectively.
 
-Nearly analogously, and still semi-formally, a *group* includes (a) the
-‘main’ predication (here typically contributed by a noun); (b) the full
-semantics of any modifiers of the noun (including complex ones, like
+Semi-formally, a situation on this view includes (a) the ‘main’
+predication (prototypically contributed by a verb, but possibly by a
+preposition, adjective, adverb, or other syntactic category); (b) the
+full semantics of all its arguments; and (c) the full semantics of all
+its non-scopal modifiers. For example, in the semantic representation
+associated with *Kim believes that Sandy probably left early.*, the
+situation centered on the *believe* EP includes the entire ERS; the one
+centered on the EP corresponding to *probably* the semantic
+contributions of *probably*, *left*, *early*, and *Sandy*; and that
+centered on the *leave* EP only the semantic contributions of *left*,
+*early*, and *Sandy*. Similarly, in the ERS for *He was a loving
+husband.* we can identify a situation centered on the EP contributed by
+*loving* which includes the predications associated with *loving*,
+*husband*, and *a*.
+
+Nearly analogously (and still quite informally), a *group* includes (a)
+the ‘main’ predication, introducing an intrinsic instance variable (here
+typically contributed by a noun); (b) the full semantics of any
+(non-scopal) modifiers of the noun (including complex ones, like
 relative clauses); (c) the quantifier predication which ‘binds’ the
 intrinsic variable of the ‘main’ predication; (d) the full semantics any
 arguments of the ‘main’ predication, in case of relational nouns. For
 example, in *The dog that barked at that car slept.*, the group centered
 on *dog* includes the full ERS with the exception of the semantic
-contribution of *slept*, while the group centered on *car* includes only
-the semantic contribution of *car* and *that*.
+contribution of *slept*; while the group centered on *car* includes only
+the semantic contributions of *car* and *that*.
 
 We will call an *operator* any predication that takes at least one
 scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
@@ -163,7 +169,7 @@ argument(s) denotes a new (complex) situation.
 
 Beyond its intrinsic argument, a predication can take additional
 arguments, for example to encode the two ‘participants’ in the two-place
-‘eating’ relation corresponding to an utterance like *The girl ate an
+*eat*(ing) relation corresponding to an utterance like *The girl ate an
 apple.* Here, the two nominal arguments will each introduce a quantified
 instance variable, call them x<sub>1</sub> and x<sub>2</sub>, which will
 be bound to the ARG1 and ARG2 roles in the predication introduced by
@@ -177,9 +183,10 @@ dominance relation) in the scope tree.
 Arguments to predications that are of type *h* (i.e. a label) are called
 scopal arguments. These appear across a range of predication types,
 including quantifier predications which have scopal arguments for both
-the restriction (RSTR) and body (BODY) positions, verbs such as
-*believe* or *ask* which can embed clauses, other one- or two-place
-scopal operators such as *not*, *probably*, *before*, *because*, etc.
+their restriction (RSTR) and body (BODY) positions, verbs such as
+*believe* or *ask* which can embed situations, and other one- or
+two-place scopal operators such as *not*, *probably*, *before*,
+*because*, etc.
 
 # Quantification
 
@@ -214,14 +221,12 @@ includes the sub-structure
 where x1 is the intrinsic argument of \_cat\_n and the ARG1 of
 \_white\_a, and \_cat\_n and \_white\_a share their labels. This type of
 configuration and its role in our analyses are described further on the
-[ErgSemantics Design page](/ErgSemantics/Design#NonScopalModification).
+[ErgSemantics/Design](/ErgSemantics/Design#NonScopalModification) page.
 
 We note here that scopal operators, whether introduced as heads or
 modifiers in the syntax are indistinguishable in the semantics, and so
 from a semantic representation point of view, there is no such thing as
 a scopal modifier.
-
-# Logical Conjunction
 
 # More Information
 
