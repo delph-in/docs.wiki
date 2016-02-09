@@ -29,7 +29,11 @@ make it smaller by following these steps:
     one word is enough).
 -   Set the edge limit low by typing the following command at the LKB
     prompt in emacs:
-    -   (setf \*maximum-number-of-edges\* 25)
+
+<!-- -->
+
+    (setf *maximum-number-of-edges* 25)
+
 -   Try parsing and examining the parse chart again.
 
 Chances are the issue is to do with the grammar entity (lexical entry,
