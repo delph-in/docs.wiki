@@ -10,13 +10,15 @@ requirements to run the regression tests are:
 
 -   emacs23+
 
+-   gcc
+
 -   The Grammar Matrix ([MatrixTop](MatrixTop))
 
 -   LOGON ([LogonTop](LogonTop))
 
 -   ACE ([AceTop](AceTop))
 
-This page is current as of 12-14-14 - TJT
+This page is current as of 02-10-16 - CMC
 
 ## Setting up a VirtualBox virtual machine
 
@@ -55,6 +57,7 @@ compatibility modules):
     sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
     sudo apt-get install subversion
     sudo apt-get install emacs
+    sudo apt-get install gcc
 
 7\) A bug in the current system causes regression tests to fail when
 running a certain number of tests consecutively, about 260. To avoid
