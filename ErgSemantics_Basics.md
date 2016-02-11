@@ -55,7 +55,7 @@ variable* (Oepen & Lønning, 2006) or *characteristic variable*
 (Copestake 2009). We will at times say that a predication ‘introduces’
 its intrinsic argument. Moreover, no variable will appear as the
 intrinsic argument of more than one predication in the semantic
-representation of a sentence.
+representation of an utterance.
 
 For a blend of linguistic and technical reasons, the ERG also introduces
 intrinsic variables in the semantics of, among others, adjectives,
@@ -82,9 +82,9 @@ the *pos* field (despite its morpho-syntactic name) serves to make
 top-level semantic sense distinctions that mostly align with a coarse
 inventory of word classes, e.g. ‘v’(erbal), ‘n’(ominal), or
 ‘q’(uantificational). Surface predicates, by convention, are marked by a
-leading underscore (‘\_’; U+005F); as the *sense* field is optional,
-this means that surface predicates will contain between two and three
-underscores, including the initial one. Surface predicates are
+leading underscore (‘\_’; U+005F); as the finer-grained *sense* field is
+optional, this means that surface predicates will contain between two
+and three underscores, including the initial one. Surface predicates are
 exclusively introduced by lexical entries, whose orthography is a
 (possibly inflected) form of the lemma field in the predicate.
 Conversely, the vast majority of lexical entries introduce surface
@@ -98,7 +98,7 @@ predicates must start with a character other than the underscore (but
 may include any number of underscores).
 
 Predicate symbols (surface or abstract) are *not* case-sensitive and by
-convention typically rendered in all lower-case letters.
+convention are typically rendered in all lower-case letters.
 
 # Parameterized Relations
 
@@ -130,42 +130,41 @@ that do not necessarily constitute the full ERS for an utterance. In
 doing so, we differentiate between groups of predications ‘centered’ on
 an EP with an intrinsic variable of type *e* vs. those centered on an EP
 with an intrinsic variable of type *x*. As an informal terminology of
-convenience, we introduce the terms *situation* and *group* for these,
+convenience, we employ the terms *situation* and *group* for these,
 respectively.
 
 Semi-formally, a situation on this view includes (a) the ‘main’
 predication (prototypically contributed by a verb, but possibly by a
 preposition, adjective, adverb, or other syntactic category); (b) the
-full semantics of all its arguments; and (c) the full semantics of all
-its non-scopal modifiers. For example, in the semantic representation
-associated with *Kim believes that Sandy probably left early.*, the
-situation centered on the *believe* EP includes the entire ERS; the one
-centered on the EP corresponding to *probably* the semantic
+full semantics of all of its arguments; and (c) the full semantics of
+all of its non-scopal modifiers. For example, in the semantic
+representation associated with *Kim believes that Sandy probably left
+early.*, the situation centered on the *believe* EP includes the entire
+ERS; the one centered on the EP corresponding to *probably* the semantic
 contributions of *probably*, *left*, *early*, and *Sandy*; and that
 centered on the *leave* EP only the semantic contributions of *left*,
 *early*, and *Sandy*. Similarly, in the ERS for *He was a loving
-husband.* we can identify a situation centered on the EP contributed by
-*loving* which includes the predications associated with *loving*,
-*husband*, and *a*.
+husband.* we can identify a situation centered on the *love* EP which
+includes the predications associated with *loving*, *husband*, and *a*.
 
 Nearly analogously (and still quite informally), a *group* includes (a)
 the ‘main’ predication, introducing an intrinsic instance variable (here
 typically contributed by a noun); (b) the full semantics of any
 (non-scopal) modifiers of the noun (including complex ones, like
 relative clauses); (c) the quantifier predication which ‘binds’ the
-intrinsic variable of the ‘main’ predication; (d) the full semantics any
-arguments of the ‘main’ predication, in case of relational nouns. For
-example, in *The dog that barked at that car slept.*, the group centered
-on *dog* includes the full ERS with the exception of the semantic
-contribution of *slept*; while the group centered on *car* includes only
-the semantic contributions of *car* and *that*.
+intrinsic variable of the ‘main’ predication; (d) the full semantics of
+any arguments of the ‘main’ predication, in the case of relational
+nouns. For example, in *The dog that barked at that car slept.*, the
+group centered on *dog* includes the full ERS with the exception of the
+semantic contribution of *slept*; while the group centered on *car*
+includes only the semantic contributions of *car* and *that*.
 
 We will call an *operator* any predication that takes at least one
-scopal (i.e. label-valued) argument, e.g. negation, scopal adverbs like
-*probably*, modal operators like *must*, and the relations introduced by
-verbs like *doubt*. The scopal arguments of operators are always
-situations (in the current ERG), and the operator together with its
-argument(s) denotes a new (complex) situation.
+scopal (i.e. label-valued) argument, e.g. negation, and the relations
+introduced by scopal adverbs like *probably*, modal operators like
+*must*, and verbs like *doubt*. The scopal arguments of operators are
+always situations (in the current ERG), and the operator together with
+its argument(s) denotes a new (complex) situation.
 
 # Non-Scopal Arguments
 
@@ -178,16 +177,16 @@ be bound to the ARG1 and ARG2 roles in the predication introduced by
 *eat*. Non-label arguments (i.e. variables of types *x* or *e*, as well
 as of their underspecified supertype *i*) are called *non-scopal*, i.e.
 such variable bindings do not correspond to subordination (or a
-dominance relation) in the scope tree.
+dominance relation) in the scope tree for an utterance.
 
 # Scopal Arguments
 
 Arguments to predications that are of type *h* (i.e. a label) are called
 scopal arguments. These appear across a range of predication types,
 including quantifier predications which have scopal arguments for both
-their restriction (RSTR) and body (BODY) positions, verbs such as
-*believe* or *ask* which can embed situations, and other one- or
-two-place scopal operators such as *not*, *probably*, *before*,
+their restriction (RSTR) and body (BODY) positions, and predications for
+verbs such as *believe* or *ask* which can embed situations, and other
+one- or two-place scopal operators such as *not*, *probably*, *before*,
 *because*, etc.
 
 # Quantification
@@ -203,7 +202,7 @@ constituent that a quantifier-predicate-introducing element attaches to
 in the syntax is required to be within the restriction of the
 quantifier. Thus in the ERG, the BODY of quantifier predications is left
 unconstrained, while the RSTR is linked to the semantic contribution of
-the nominal constituent, via a qeq cosntraint:
+the nominal constituent, via a qeq constraint:
 
       h0:*[ ARG0 x ]
       [ ARG0 x, RSTR h1 ]
@@ -212,8 +211,8 @@ the nominal constituent, via a qeq cosntraint:
 # Non-Scopal Modification
 
 Among non-scopal argument relations there is a distinguished class where
-the argument-taking predication shares its label (i.e. position it the
-scope tree) with the predication that introduces the argument as its
+the argument-taking predication shares its label (i.e. its position in
+the scope tree) with the predication that introduces the argument as its
 intrinsic argument. For example, the ERS for *Every white cat is deaf*
 includes the sub-structure
 
@@ -226,7 +225,7 @@ configuration and its role in our analyses are described further on the
 [ErgSemantics/Design](/ErgSemantics/Design#NonScopalModification) page.
 
 We note here that scopal operators, whether introduced as heads or
-modifiers in the syntax are indistinguishable in the semantics, and so
+modifiers in the syntax, are indistinguishable in the semantics, and so
 from a semantic representation point of view, there is no such thing as
 a scopal modifier.
 
