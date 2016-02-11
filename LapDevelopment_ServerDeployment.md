@@ -222,3 +222,102 @@ Create keys and certificates
     cp ca.csr /etc/pki/tls/private/galaxy.server.csr
 
 To use them appropriately modify the ssl.conf file.
+
+# Gold Instalation
+
+Download the local copy of modified Gold software from:
+<https://bitbucket.usit.uio.no/scm/ft/gold-usit-repository.git>.
+
+1\. Compile Gold.
+
+    ./create-empty-dirs.sh
+
+    ./configure --prefix=/opt/gold --with-db=Pg --with-log-dir=/opt/gold/log --with-perl-libs=local --with-gold-libs=local --with-cgi-bin=/var/www/cgi-bin/gold
+
+    make
+
+2\. Install Gold. Supper User account is required.
+
+sudo su
+
+make deps
+
+make gui
+
+make install make install gui
+
+3\. Edit the configuration files. Go to the directory /etc/gold/etc/. In
+the file goldd.conf:
+
+    super.user = root    
+
+    database.datasource = DBI:Pg:dbname=<DATABASE_NAME>;host=<DATABASE_HOST>
+    database.user = <USERNAME>
+    database.password = <PASSWORD>
+
+In file gold.conf. Un comment the following fragment.
+
+    # account.show = Id,Name,Amount,Projects,Users,Machines,Description
+    # allocation.show = Id,Account,Active,StartTime,EndTime,Amount,CreditLimit,Deposited
+    # balance.show = Id,Name,Amount,Reserved,Balance,CreditLimit,Available
+    # job.show = Id,JobId,User,Project,Machine,Queue,QualityOfService,Stage,Charge,Processors,Nodes,WallDuration,StartTime,EndTime,Description
+    # machine.show = Name,Active,Architecture,OperatingSystem,Description
+    # project.show = Name,Active,Users,Machines,Description
+    # quotations.show = Id,Amount,Job,Project,User,Machine,StartTime,EndTime,WallDuration,Uses,ChargeRates,Description
+    # reservation.show = Id,Name,Amount,StartTime,EndTime,Job,User,Project,Machine,Accounts,Description
+    # transaction.show = Id,Object,Action,Actor,Name,Child,JobId,Amount,Delta,Account,Project,User,Machine,Allocation,Count,Description
+    # user.show = Name,Active,CommonName,PhoneNumber,EmailAddress,DefaultProject,Description
+
+4\. Initialize the database
+
+    psql -d <DATABASE> -h <DBHOSTNAME> -U <DBUSERNAME> < /installation-path/bank.sql
+
+5\. Create virtual host for gold in httpd. Make Gold authentication
+keys.
+
+    make auth_key 
+
+
+    # Generate private key 
+    openssl genrsa -out ca.key 1024
+
+    # Generate CSR 
+    openssl req -new -key ca.key -out ca.csr
+
+    # Generate Self Signed Key
+    openssl x509 -req -days 365 -in ca.csr -signkey ca.key -out ca.crt
+
+    # Move the files to the correct locations
+    mkdir /etc/httpd/conf.d/gold_keys/
+
+    mv ca.crt /etc/httpd/conf.d/gold_keys/gold.crt
+    mv ca.key /etc/httpd/conf.d/gold_keys/gold.key
+
+Open ssl.conf and add the following fragment:
+
+    <VirtualHost *:443>
+             DocumentRoot /var/www/cgi-bin/gold/
+             DirectoryIndex index.cgi
+             ServerName gold.<HOSTNAME>
+             ServerAdmin <YOUR EMAIL>
+             ErrorLog logs/gold-error_log
+             TransferLog logs/gold-access_log
+             SSLEngine on
+             SSLCertificateFile /etc/httpd/conf.d/gold_keys/gold-server.crt
+             SSLCertificateKeyFile /etc/httpd/conf.d/gold_keys/gold-server.key
+             SetEnvIf User-Agent ".*MSIE.*" nokeepalive ssl-unclean-shutdown
+    </VirtualHost>
+
+Open httpd.conf and add the following fragment:
+
+    ScriptAlias /cgi-bin/ "/var/www/cgi-bin/"
+
+    Alias /cgi-bin/gold "/var/www/cgi-bin/gold"
+
+    <Directory "/var/www/cgi-bin">
+        AllowOverride None
+        Options  +ExecCGI
+        AddHandler cgi-script .cgi .pl
+        Order allow,deny
+        Allow from all
+    </Directory>
