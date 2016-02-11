@@ -53,12 +53,14 @@ to a verbal expression in a (Neo-)Davidsonian representation. This
 intrinsic argument has also been referred to as the *distinguished
 variable* (Oepen & Lønning, 2006) or *characteristic variable*
 (Copestake 2009). We will at times say that a predication ‘introduces’
-its intrinsic argument.
+its intrinsic argument. Moreover, no variable will appear as the
+intrinsic argument of more than one predication in the semantic
+representation of a sentence.
 
-For what is quite likely a blend of linguistic and technical reasons,
-the ERG also introduces intrinsic variables in the semantics of, among
-others, adjectives, adverbs, and prepositions–eventualities in all three
-cases (for further background, see the
+For a blend of linguistic and technical reasons, the ERG also introduces
+intrinsic variables in the semantics of, among others, adjectives,
+adverbs, and prepositions–eventualities in all three cases (for further
+background, see the
 [ErgSemantics/Design](/ErgSemantics/Design#IntrinsicArguments) page).
 
 # Surface v. Abstract Predicates (and Naming Conventions)
