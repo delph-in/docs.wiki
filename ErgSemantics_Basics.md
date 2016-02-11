@@ -80,15 +80,15 @@ Surface predicates follow a naming convention where the symbol is
 composed of three components, called *lemma*, *pos*, and *sense*, and
 the *pos* field (despite its morpho-syntactic name) serves to make
 top-level semantic sense distinctions that mostly align with a coarse
-inventory of word classes, e.g. ‘v’(erbal), ‘n’(ominal),
-‘p’(repositional), or ‘q’(uantificational). Surface predicates, by
-convention, are marked by a leading underscore (‘\_’; U+005F); as the
-*sense* field is optional, this means that surface predicates will
-contain between two and three underscores, including the initial one.
-Surface predicates are exclusively introduced by lexical entries, whose
-orthography is a (possibly inflected) form of the lemma field in the
-predicate. Conversely, the vast majority of lexical entries introduce
-surface predicates.
+inventory of word classes, e.g. ‘v’(erbal), ‘n’(ominal), or
+‘q’(uantificational). Surface predicates, by convention, are marked by a
+leading underscore (‘\_’; U+005F); as the *sense* field is optional,
+this means that surface predicates will contain between two and three
+underscores, including the initial one. Surface predicates are
+exclusively introduced by lexical entries, whose orthography is a
+(possibly inflected) form of the lemma field in the predicate.
+Conversely, the vast majority of lexical entries introduce surface
+predicates.
 
 Abstract predicates, on the other hand, constitute a smaller class. They
 are used to represent the semantic contribution of grammatical
