@@ -72,9 +72,9 @@ arguments, e.g. something like
 
 The predicate symbols can be divided into two classes: *surface*
 predicates and *abstract* predicates (where related terminology, with
-subtle variation in definitions, used throughout the years include
-*real* vs. *grammar*, as well as *object-level* vs. *meta-level*
-predicates, respectively).
+subtle variation in definitions used throughout the years, includes
+*real* vs. *grammar* predicates, as well as *object-level* vs.
+*meta-level* predicates, respectively).
 
 Surface predicates follow a naming convention where the symbol is
 composed of three components, called *lemma*, *pos*, and *sense*, and
