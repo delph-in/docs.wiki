@@ -310,8 +310,6 @@ Open ssl.conf and add the following fragment:
 
 Open httpd.conf and add the following fragment:
 
-    ScriptAlias /cgi-bin/ "/var/www/cgi-bin/"
-
     Alias /cgi-bin/gold "/var/www/cgi-bin/gold"
 
     <Directory "/var/www/cgi-bin">
@@ -321,3 +319,16 @@ Open httpd.conf and add the following fragment:
         Order allow,deny
         Allow from all
     </Directory>
+
+6\. Scripts for starting and stopping Gold can be found in the folder
+usit/bin/
+
+7\. Allow the default user for Galaxy to run GOLD scripts. Create the
+file /etc/sudoers.d/lap
+
+    #
+    # the LAP system user can issue GOLD commands without password and tty
+    #
+    Defaults:<USER> !requiretty
+    Cmnd_Alias GOLD = /opt/gold/bin/*
+    laportal <HOSTNAME>=(root) NOPASSWD: GOLD
