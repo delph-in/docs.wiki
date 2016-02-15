@@ -15,12 +15,13 @@ passwords) should not be posted here.
 
 All components beyond the basic operating system that determine LAP
 functionality (and configuration) should be version-controlled in
-UiO-hosted repositories. In practice, we currently have all tools, the
-API library, tool descriptions, and the full Galaxy instance under
-SVN control (using the LAP repository). Some additional configuration
-files (e.g. for the front-end web server, authentication, and
-communication with the GOLD accounting database) and scripts remain to
-be integrated with LAP version control (as of May 2015).
+UiO-hosted repositories, accessible to the LAP development team. In
+practice, we currently have all tools, the API library, tool
+descriptions, and the full Galaxy instance under SVN control (using the
+LAP repository). Some additional configuration files (e.g. for the
+front-end web server, authentication, and communication with the GOLD
+accounting database) and scripts remain to be integrated with LAP
+version control (as of May 2015).
 
 Whereever possible, LAP services run as non-privileged users, typically
 laportal.
