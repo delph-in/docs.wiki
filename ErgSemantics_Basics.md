@@ -204,8 +204,8 @@ quantifier. Thus in the ERG, the BODY of quantifier predications is left
 unconstrained, while the RSTR is linked to the semantic contribution of
 the nominal constituent, via a qeq constraint:
 
-      h0:*[ ARG0 x ]
-      [ ARG0 x, RSTR h1 ]
+      h0:*[ARG0 x]
+      [ARG0 x, RSTR h1]
       { h1 =q h0 }
 
 # Non-Scopal Modification
@@ -216,13 +216,16 @@ the scope tree) with the predication that introduces the argument as its
 intrinsic argument. For example, the ERS for *Every white cat is deaf*
 includes the sub-structure
 
-      h0:_cat_n[ARG0 x1]
-      h0:_white_a[ARG0 e2, ARG1 x1]
+      h:_cat_n_1[ARG0 x]
+      h:_white_a_1[ARG0 e, ARG1 x]
 
 where x1 is the intrinsic argument of \_cat\_n and the ARG1 of
 \_white\_a, and \_cat\_n and \_white\_a share their labels. This type of
 configuration and its role in our analyses are described further on the
 [ErgSemantics/Design](/ErgSemantics/Design#NonScopalModification) page.
+When mapped to an object language, label sharing will typically
+correspond to logical conjunction, e.g. for the above something akin to
+*cat(x) ∧ white(e, x)*.
 
 We note here that scopal operators, whether introduced as heads or
 modifiers in the syntax, are indistinguishable in the semantics, and so
