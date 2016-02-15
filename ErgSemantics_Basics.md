@@ -243,11 +243,11 @@ a scopal modifier.
 
 # References
 
-Copestake, A., Flickinger, D., Pollard, C., & Sag, I. A. (2005). Minimal
-recursion semantics: An introduction. Research on Language and
-Computation, 3(2-3), 281-332.
+Copestake, A., Flickinger, D., Pollard, C., & Sag, I. A. (2005).
+*Minimal Recursion Semantics. An introduction*. Research on Language and
+Computation, 3(2-3), pp. 281–332.
 
-Copestake, A., Lascarides, A., & Flickinger, D. (2001, July). An algebra
-for semantic construction in constraint-based grammars. In Proceedings
-of the 39th Annual Meeting on Association for Computational Linguistics
-(pp. 140-147). Association for Computational Linguistics.
+Copestake, A., Lascarides, A., & Flickinger, D. (2001). An algebra for
+semantic construction in constraint-based grammars. In *Proceedings of
+the 39th Annual Meeting of the Association for Computational
+Linguistics* (pp. 140–147). Toulouse, France.
