@@ -14,9 +14,8 @@ Resource Grammar](ErgTop) are:
 
 These predicates are used in **predications** (a predicate with its
 semantic arguments and other constraints), as in the following MRS for
-*The cake was eaten by a dog* (see [the MRS
-specification](http://moin.delph-in.net/MrsRfc) for more explanation of
-MRS semantics):
+*The cake was eaten by a dog* (see the MRS specification at
+[MrsRfc](MrsRfc) for more explanation of MRS semantics):
 
     [ LTOP: h0
       INDEX: e2 [ e SF: prop TENSE: past MOOD: indicative PROG: - PERF: - ]
