@@ -58,3 +58,94 @@ it waits for input on STDIN:
 
     # LUI window displayed here
     # Ctrl-D exits ACE
+
+-   **What does "Lexemes do not span position ... " message means when
+    ACE is run to parse sentences?**
+
+This message means ACE couldn’t find any appropriate feature structure
+to use for that word for the bottom of a derivation tree, so it couldn’t
+even try to build the rest of the derivation. Position N (0,1...) means
+it was the N-1 word in the sentence (0 means 1st).
+
+Given a surface form, ACE has to apply all the morphological rules you
+supplied (in reverse, so to speak) to hypothesize every conceivable stem
+that might give rise to that form, and then check the lexicon to see if
+any of those stems actually exist. If none of them do, that error crops
+up. It can also happen when a lexeme does exist whose stem form would
+inflect to the observed surface form but the required lexical rules fail
+to unify. Either way, the basic content of the error message is that ACE
+thinks the surface form in question is unanalyzeable according to your
+grammar. The most likely explanation is you are missing a lexeme or
+missing a morpheme / orthographemic rule.
+
+If you find the error surprising, you can check what hypotheses were
+generated with something like this:
+
+echo "my sentence" \| ace -g mygrammar.dat -vvv \| less
+
+The section of the output that you’re interested in is after "finished
+token mapping" and before "finished lexical lookup". When I try the
+following:
+
+echo "eatinginging" \| ./ace -g erg-1214.dat -vvv \| less
+
+the section of the output that talks about these hypotheses is something
+like this:
+
+eatinginging -&gt; eatinginging \[2 ways\]
+
+-   non\_third\_sg\_fin\_v\_rbst
+
+eatinginging -&gt; eatinginge \[1 ways\]
+
+-   v\_prp\_olr
+
+eatinginging -&gt; eatinging \[1 ways\]
+
+-   v\_prp\_olr
+
+eatinginging -&gt; eatinge \[0 ways\] eatinginging -&gt; eating \[0
+ways\] eatinginging -&gt; eate \[0 ways\] eatinginging -&gt; eat \[0
+ways\] .......
+
+-   lexical lookup found lexeme 'eat\_in\_v1' lexical lookup found
+    lexeme 'eat\_of\_v1' lexical lookup found lexeme 'eat\_out\_v1'
+    lexical lookup found lexeme 'eat\_up\_v1' lexical lookup found
+    lexeme 'eat1'
+
+If you actually try it you’ll see the list of hypotheses is triplicated,
+because the ERG posits 3 tokens for the single input word. After each
+hypothesis is the list of rule sequences that arrive at that hypothesis,
+already somewhat filtered by rule unifiability considerations. For a
+healthy analysis, you would want to see something like the following:
+
+pre-stem-suf1-suf2 -&gt; sten \[1 way\]
+
+-   rule-a-prefix rule-a-suffix rule-k-suffix rule-a-suffix2
+    rule-ce-suffix rule-e-suffix
+
+<!-- -->
+
+-   **I am fairly sure I have all the lexemes and morphemes in the
+    grammar, but ACE fails to parse the sentence and gives the "lexemes
+    do not span position ..." message. Why could that be?**
+
+A problem may arise with polysynthetic languages. By default ACE is
+willing to entertain the possibility of up to 7 orthographemic rules
+applying to a stem before giving up. This is to protect the unwary from
+large search spaces.
+
+You should then see something like:
+
+WARNING: ran up against orthographemic rule chain limit (configured at
+7) during orthographemic analysis
+
+when you try to parse, although if you are parsing with art rather than
+directly with ace from the commandline, that warning will likely be
+silently ignored.
+
+It can be changed in your ace/config.tdl as follows:
+
+ortho-max-rules := 500.
+
+or whatever number you like.
