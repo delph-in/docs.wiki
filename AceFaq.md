@@ -119,10 +119,9 @@ hypothesis is the list of rule sequences that arrive at that hypothesis,
 already somewhat filtered by rule unifiability considerations. For a
 healthy analysis, you would want to see something like the following:
 
-pre-stem-suf1-suf2 -&gt; sten \[1 way\]
+pre1-stem-suf1-suf2 -&gt; sten \[1 way\]
 
--   rule-a-prefix rule-a-suffix rule-k-suffix rule-a-suffix2
-    rule-ce-suffix rule-e-suffix
+-   rule-pre1-prefix rule-suf1-suffix rule-suf2-suffix
 
 <!-- -->
 
