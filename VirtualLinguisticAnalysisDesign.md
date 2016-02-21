@@ -22,4 +22,5 @@ from the LAD (VLAD) sessions.
 -   3rd Session [Some issues raised in analysing Chinese Relative
     Clauses](LADChineseRelatives), led by [ZhenzhenFan](/ZhenzhenFan)
 
-    -   March 1/2
+    -   Wednesday, March 1, 2016 at 00:00:00 UTC/GMT (Seattle 4pm (Tue),
+        Singapore 8am, Berlin 1am)
