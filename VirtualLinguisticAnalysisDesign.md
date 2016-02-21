@@ -4,7 +4,7 @@ sessions between the Summit and HPSG this year, some of us from the
 Pacific Rim are proposing to see whether that same lively discussion can
 be achieved using online video chat (Google Hangouts). This page will
 serve as a central location for links to problem statements and notes
-from the LAD sessions.
+from the LAD (VLAD) sessions.
 
 -   1st session: [RMRS in the Lushootseed
     grammar](LADLushootseedSemantics), led by
@@ -18,3 +18,8 @@ from the LAD sessions.
 
     -   Monday, November 23, 2015 at 23:00:00 UTC/GMT (Seattle 3pm,
         Singapore 7am)
+
+-   3rd Session [Some issues raised in analysing Chinese Relative
+    Clauses](LADChineseRelatives), led by [ZhenzhenFan](/ZhenzhenFan)
+
+    -   March 1/2
