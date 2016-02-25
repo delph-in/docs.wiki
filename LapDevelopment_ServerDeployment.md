@@ -332,3 +332,27 @@ file /etc/sudoers.d/lap
     Defaults:<USER> !requiretty
     Cmnd_Alias GOLD = /opt/gold/bin/*
     laportal <HOSTNAME>=(root) NOPASSWD: GOLD
+
+# Slurm
+
+The slurm library is used to send jobs to the cluster.
+
+1\. Download and install the latest libraries provided by USIT admins.
+Go to the nh machine. Get the following rpms:
+
+    #In the direcotory /export/rocks/install/contrib/
+
+    munge-<version>.x86_64.rpm
+    munge-libs-<version>.x86_64.rpm
+    munge-devel-<version>.x86_64.rpm
+
+    slurm-<version>.x86_64.rpm
+    slurm-munge-<version>.x86_64.rpm
+    slurm-plugins-<version>.x86_64.rpm
+    slurm-perlapi-<version>.x86_64.rpm
+
+N.B. I think that maybe you should have an USIT account to do this. I
+will verify this. If needed this libraries can be put in our SVN.
+
+2\. Get the key munge.key for accessing the server and store it in the
+/work/projects/ folder.
