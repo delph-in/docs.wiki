@@ -102,9 +102,9 @@ predicate (the label of dependency node x5), which shows its parameter
 enclosed in a pair of parentheses, following the predicate and
 characterization (if any).
 
-Finally, the root node of the dependency graph is identified by the node
+Finally, the top node of the dependency graph is identified by the node
 identifier immediately following the opening curly brace (on the first
-line), i.e. in our running example node e2 is the root of the graph.
+line), i.e. in our running example node e2 is the top of the graph.
 
 # Reflections on Selected Phenomena
 
@@ -211,16 +211,48 @@ bit of compactness and readability for additional information content.
         _bark_v_1<27:32> ARG1 named<0:6>(Abrams)  
       }
 
+# Serialization in AMR Syntax
+
+The EDS graphs are formally (if not necessarily linguistically) very
+similar to [Abstract Meaning Representation](http://amr.isi.edu/) (AMR),
+and it is straightforward to serialize the bulk of the information in an
+EDS in AMR syntax. For cross-framework interoperability, the EDS
+implementation in Common Lisp supports (trivial) conversion of EDS
+graphs into the tree-like format (with node re-entrancies, as needed)of
+AMRs, where the top node is at the root of the tree, and inverse roles
+(like, for example, ARG1-of) serve to indicate incoming edges to nodes:
+
+      # ::id 20209013
+      # ::snt A similar technique is almost impossible to apply to other crops.
+      (e12 / _almost_a_1 :lnk "<23:29>"
+       :ARG1 (e3 / _impossible_a_for :lnk "<30:40>"
+              :ARG1 (e18 / _apply_v_to :lnk "<44:49>"
+                     :ARG2 (x6 / _technique_n_1 :lnk "<10:19>"
+                            :ARG1-of (e9 / _similar_a_to :lnk "<2:9>"
+                                      :ARG1-of (e11 / comp :lnk "<2:9>"))
+                            :BV-of (_1 / _a_q :lnk "<0:1>"))
+                     :ARG3 (x19 / _crop_n_1 :lnk "<59:65>"                        
+                            :ARG1-of (e24 / _other_a_1 :lnk "<53:58>")
+                            :BV-of (_2 / udef_q :lnk "<53:100>")))))
+
+Note that in AMR serialization the characterization pointers are
+rendered as a pseudo-role :lnk, and the variable property information
+(e.g. tense and number) is lost. Furthermore, the ‘inlining’ of nodes
+into a tree-shaped dominance structure is similar in nature to the test
+for graph connectivity discussed above; graph fragments not reachable
+from the top node will not be included in AMR-style serialization.
+
 # Graph Connectivity
 
 Optionally, the EDS code can test for graph connectivity, i.e.
-reachability of nodes from the root. In the default textual EDS
+reachability of nodes from the top. In the default textual EDS
 serialization format, graphs that contain sub-graphs (which can be
-individual nodes) that are not connected to the root will be flagged as
-*fragmented*, and non-connected nodes will be indicated by an annotation
-(using the ‘\|’ symbol) in the first column of each affected line.
-Following is the EDS for the input *Nearly every dog barked.* (from the
-MRS test suite, using the 1111 release of the ERG), for example:
+individual nodes) that are not connected to the top node will be flagged
+as *fragmented*, and non-connected nodes will be indicated by an
+annotation (using the ‘\|’ symbol) in the first column of each affected
+line. Following is the EDS for the input *Nearly every dog barked.*
+(from the MRS test suite, using the 1111 release of the ERG), for
+example:
 
       {e2: (fragmented)
       |e4:_nearly_x_deg<0:6>[]
@@ -229,9 +261,9 @@ MRS test suite, using the 1111 release of the ERG), for example:
        e2:_bark_v_1<17:24>[ARG1 x7]
       }
 
-In this example, node e4 is not reachable from the root node e2, i.e.
+In this example, node e4 is not reachable from the top node e2, i.e.
 there is no path through the graph leading to e4. In this case,
-non-connectivity is owed to a known limitation in the analysis of degree
+non-connectivity is owed to a limitation in the analysis of degree
 specifiers on quantifiers in the ERG (or, arguably, in the more general
 MRS framework, as a candidate analysis for this phenomenon would call
 for the composition of predicates). In current ERG analyses, the degree
@@ -244,12 +276,30 @@ variant of predicate calculus as the object language), it is only
 natural that the ‘missing’ link between the quantifier and its degree
 specifier is exposed in EDS.
 
-While degree specification of quantifiers is a known source of
+To work around this frequent source of EDS fragmentation, an additional
+mechanism was added to the conversion from MRSs sometime around 2012:
+Optionally, so-called ‘predicate modifiers’ can be recognized (using a
+combination of pattern matching on their predicate symbol and inspection
+of the label and argument topology) and converted to regular predicates.
+For degree modification of quantifiers, this additional step in EDS
+construction will lead to parallelism with other usages of (typically
+the same general range of) degree specifiers, i.e. the above example of
+fragmentation (using the default settings in the 1214 release of the
+ERG) will result in the fully connected graph:
+
+      {e3:
+       e5:_nearly_x_deg<0:6>[ARG1 _1]
+       _1:_every_q<7:12>[BV x8]
+       x8:_dog_n_1<13:16>[]
+       e3:_bark_v_1<17:24>[ARG1 x8]
+      }
+
+While degree specification of quantifiers used to be a known source of
 non-connectivity in ERG-derived EDSs, there is no principled or
-technical reason to prevent other instances of non-connectivity—which
-typically would correspond to ill-formed MRSs. Thus, EDS connectivity is
-at times used as a wellformedness test in the grammar engineering and
-treebanking cycle.
+technical reason in ERG-internal meaning composition to prevent other
+instances of non-connectivity—which typically would correspond to
+ill-formed MRSs. Thus, EDS connectivity is at times used as a
+wellformedness test in the grammar engineering and treebanking cycle.
 
 # Software Support in DELPH-IN Tools
 
@@ -283,7 +333,7 @@ reduction through Lisp function calls like the following:
                  (ed-output-psoa mrs :stream stream :format :ascii))
       NIL
 
-Other valid formats include :triples, :latex, :html, and :lui, and
+Other valid formats include :triples, :latex, :amr, :html, and :lui, and
 various optional parameters to the function (and global variables) serve
 to customize the output in format-specific ways.
 
