@@ -42,7 +42,7 @@ scripts.
 
       cd /home/laportal
       svn co http://user@svn.emmtee.net/lap/trunk/tree
-      svn co http://user@svn.emmtee.net/lap/trunk/library
+      cd 
       svn co http://user@svn.emmtee.net/lap/trunk/tools
       svn co http://user@svn.emmtee.net/lap/trunk/operation
 
@@ -136,8 +136,8 @@ add the following lines
 5\. Compile the package.
 
     #Indicates the path of the scaramble lib
-    export PYTHONPATH=/home/laportal/galaxy/scripts/scramble/lib python
-    setup.py bdist_egg
+    export PYTHONPATH=/home/laportal/galaxy/scripts/scramble/lib
+    python setup.py bdist_egg
 
 6\. The compilation creates an pscyog2-&lt;VERSION-ARCH&gt;.egg in the
 dist folder. The egg must be placed in Galaxy default egg directory
