@@ -238,13 +238,15 @@ Download the local copy of modified Gold software from:
 
 2\. Install Gold. Supper User account is required.
 
-sudo su
+    sudo su
 
-make deps
+    make deps
 
-make gui
+    make gui
 
-make install make install gui
+    make install
+
+    make install gui
 
 3\. Edit the configuration files. Go to the directory /etc/gold/etc/. In
 the file goldd.conf:
