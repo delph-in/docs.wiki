@@ -17,7 +17,7 @@ LapDevelopment/MongoDB, but for local installations
 
 -   Install MongoDB via your package manager, e.g.
 
-          yum -y install mongodb-server
+          yum install mongodb-server
 
 -   Confirm that the database directory (/var/lib/mongodb/ by default)
     is available;
@@ -41,10 +41,10 @@ LAP Tree, Library, tool descriptions, and (optionally) operational
 scripts.
 
       cd /home/laportal
-      svn co http://svn.emmtee.net/lap/trunk/tree
-      svn co http://svn.emmtee.net/lap/trunk/library
-      svn co http://svn.emmtee.net/lap/trunk/tools
-      svn co http://svn.emmtee.net/lap/trunk/operation
+      svn co http://user@svn.emmtee.net/lap/trunk/tree
+      svn co http://user@svn.emmtee.net/lap/trunk/library
+      svn co http://user@svn.emmtee.net/lap/trunk/tools
+      svn co http://user@svn.emmtee.net/lap/trunk/operation
 
 # Create Environment Variables File
 
