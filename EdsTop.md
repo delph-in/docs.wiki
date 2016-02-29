@@ -198,8 +198,6 @@ to false; with emerging use of EDS for generation (see the
 seemed convenient to toggle the default behavior, in a sense trading a
 bit of compactness and readability for additional information content.
 
-# On MRS Conversion to EDS Graphs
-
 # Breaking Up Things Further: EDS Triples
 
       {
@@ -239,7 +237,7 @@ Note that in AMR serialization the characterization pointers are
 rendered as a pseudo-role :lnk, and the variable property information
 (e.g. tense and number) is lost. Furthermore, the ‘inlining’ of nodes
 into a tree-shaped dominance structure is similar in nature to the test
-for graph connectivity discussed above; graph fragments not reachable
+for graph connectivity discussed below; graph fragments not reachable
 from the top node will not be included in AMR-style serialization.
 
 # Graph Connectivity
@@ -287,11 +285,11 @@ the same general range of) degree specifiers, i.e. the above example of
 fragmentation (using the default settings in the 1214 release of the
 ERG) will result in the fully connected graph:
 
-      {e3:
-       e5:_nearly_x_deg<0:6>[ARG1 _1]
-       _1:_every_q<7:12>[BV x8]
-       x8:_dog_n_1<13:16>[]
-       e3:_bark_v_1<17:24>[ARG1 x8]
+      {e2:
+       e4:_nearly_x_deg<0:6>[ARG1 _1]
+       _1:_every_q<7:12>[BV x7]
+       x7:_dog_n_1<13:16>[]
+       e2:_bark_v_1<17:24>[ARG1 x7]
       }
 
 While degree specification of quantifiers used to be a known source of
@@ -340,5 +338,7 @@ to customize the output in format-specific ways.
 # EDS Configuration Options
 
 # Semantic Wellformedness Testing
+
+# On MRS Conversion to EDS Graphs
 
 # References
