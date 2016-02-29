@@ -357,9 +357,14 @@ as well as for a stand-alone REPP utility. To obtain and build the
 latter tool, please try the following:
 
       svn co http://svn.delph-in.net/repp/trunk repp
+      cd repp
       autoreconf -i
       ./configure
       make
+
+Note: if configure fails with
+"configure: error: invalid value: boost\_major\_version=", try running
+this instead: ./configure CPPFLAGS=-P
 
 # REPP Regular Expression Syntax
 
