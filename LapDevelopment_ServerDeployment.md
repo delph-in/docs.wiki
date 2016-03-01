@@ -337,7 +337,9 @@ file /etc/sudoers.d/lap
 
 # Slurm
 
-The slurm library is used to send jobs to the cluster.
+The slurm library is used to send jobs to the cluster. Prerequisites:
+your server should have a network card with the appropriate submit
+network.
 
 1\. Download and install the latest libraries provided by USIT admins.
 Go to the nh machine. Get the following rpms:
@@ -356,9 +358,58 @@ Go to the nh machine. Get the following rpms:
 N.B. I think that maybe you should have an USIT account to do this. I
 will verify this. If needed this libraries can be put in our SVN.
 
-2\. Get the key munge.key for accessing the server and store it in the
-/work/projects/ folder.
+2\. Download configuration files from /etc/munge and /etc/slurm. And
+start munge
 
-------------------------------------------------------------------------
+    service munge start
 
-:warning:
+3\. Ensure that the lap user and the slurm user have the same UID and
+GUD as on Abel. The easy way is to copy the corresponding lines from
+/etc/shadow
+
+4\. Download and install drma-slurm. This version is modified to include
+additional parameter working directory.
+
+    yum install gperf
+
+    git clone https://<username>@bitbucket.usit.uio.no/scm/ft/drmaa.git
+
+    cd drmaa
+
+    yum install  ragel-6.6-2.3.x86_64.rpm
+
+    cd  slurm-drmaa-1.0.6
+
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/slurm/lib64
+
+
+    ./configure --with-slurm-inc=/opt/slurm/include/  --with-slurm-lib=/opt/slurm/lib64/ --prefix=/site/drmaa/ --enable-debug
+
+    make 
+    make installl
+
+5\. Modify the network resolve files
+
+In resolve.conf add:
+
+    nameserver 10.110.1.1
+
+In hosts add:
+
+    10.110.1.1      nielshenrik.local nielshenrik
+
+6\. Test the connection with the following script:
+
+    #cat test.pl
+    #!/usr/bin/perl -w
+
+
+    open (OUT, ">$ARGV[0]");
+
+    system("sleep 60");
+    my $time = localtime();
+    print OUT  "The time is $time\n";
+
+    close( OUT );
+
+    # End of script
