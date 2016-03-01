@@ -95,7 +95,7 @@ provided by UIO DB Hotell
 
 To install Postgres on Fedora/Redhat use the following command:
 
-    dnf install postgresql postgresql-server postgresql-devel postgresql-contrib
+    yum install postgresql postgresql-server postgresql-devel postgresql-contrib
 
 For test purposes you can initialize postgres server on local machine
 that can be used by galaxy. This server will be replaced in the
@@ -358,3 +358,7 @@ will verify this. If needed this libraries can be put in our SVN.
 
 2\. Get the key munge.key for accessing the server and store it in the
 /work/projects/ folder.
+
+------------------------------------------------------------------------
+
+:warning:
