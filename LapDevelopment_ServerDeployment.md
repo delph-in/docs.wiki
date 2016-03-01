@@ -400,10 +400,6 @@ In hosts add:
 
 6\. Test the connection with the following script:
 
-    #cat test.pl
-    #!/usr/bin/perl -w
-
-
     open (OUT, ">$ARGV[0]");
 
     system("sleep 60");
@@ -413,3 +409,17 @@ In hosts add:
     close( OUT );
 
     # End of script
+
+In order the test to work create the following file
+/etc/slurm\_drmaa.conf
+
+    job_categories: {
+                           default: "--account=staff --time=00:01:00 --mem-per-cpu=1000 --comment=hello",
+
+                    },
+
+Run the test:
+
+    export SLURM_DRMAA_CONF=/etc/slurm_drmaa.conf
+
+    /site/drmaa/bin/drmaa-run test.pl output
