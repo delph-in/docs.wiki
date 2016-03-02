@@ -386,7 +386,7 @@ additional parameter working directory.
     ./configure --with-slurm-inc=/opt/slurm/include/  --with-slurm-lib=/opt/slurm/lib64/ --prefix=/site/drmaa/ --enable-debug
 
     make 
-    make installl
+    make install
 
 5\. Modify the network resolve files
 
@@ -423,3 +423,5 @@ Run the test:
     export SLURM_DRMAA_CONF=/etc/slurm_drmaa.conf
 
     /site/drmaa/bin/drmaa-run test.pl output
+
+7\. Configure Galaxy
