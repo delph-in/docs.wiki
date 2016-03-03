@@ -195,7 +195,7 @@ Inside CONT as well as C-CONT, one finds the following:
 -   RELS list of elementary predications (difference list to facilitate
     append)
 
--   HCONS list of handle constraints (diffrence list to facilitate
+-   HCONS list of handle constraints (difference list to facilitate
     append)
 
 -   MSG pointer to message on RELS list.
