@@ -4,6 +4,7 @@
 -   splash screen on production \[oe\]
 -   activate custom data types
 -   try to have eduGAIN authentication active by NCN meeting
+-   do a little more testing
 -   move production instance into trial mode
 -   update user documentation: in-galaxy bug report, emphasize valid
     input formats, don't look at receipts
