@@ -20,7 +20,8 @@
     stacks;
 -   review annotation structures and ‘finalize’ (for now)
 -   investigate name mismatches observed by milen
--   
+
+# History and LAP Store Cleaning
 
 # Authentication
 
