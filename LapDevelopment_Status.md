@@ -1,11 +1,18 @@
 # House Cleaning
 
+-   OBT debugging
+-   splash screen on production
+-   update user documentation: in-galaxy bug report, emphasize valid
+    input formats, don't look at receipts
+-   move production instance into trial mode
+-   activate custom data types
 -   standardize option names (e.g. ‘--sentence’, ‘--token’, and such;
     following annotation types); provide sensible defaults in all tools
 -   review and harmonize ‘==process’ (and tool) naming in GT and OBT
     stacks;
 -   review annotation structures and ‘finalize’ (for now)
 -   investigate name mismatches observed by milen
+-   
 
 # Authentication
 
@@ -34,6 +41,8 @@ sophisticated IdP discovery, e.g. discojuice or discopower.
 
 # DELPH-IN Integration
 
+# Collaboration with DSS
+
 # Tool Integration
 
 -   constituent structure parsing
@@ -46,11 +55,14 @@ sophisticated IdP discovery, e.g. discojuice or discopower.
 # Data Collections & Parallelization
 
 -   import archive (of document collection)
--   chunking: tool to iterate through the datasets in a collection and
-    parallelize
+-   ‘chunking’: break up processing (e.g. set of sentences) internally
+    and paralleize
+-   tool to iterate through the datasets in a collection and parallelize
 
 # LAP Library in Java
 
 # Explicit Modeling of Tool Ontology
 
 -   data types and metadata
+
+# Clean Re-Installation Procedure
