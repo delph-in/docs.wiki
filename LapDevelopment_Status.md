@@ -2,14 +2,14 @@
 
 -   OBT debugging
 -   splash screen on production \[oe\]
--   LAP icon on production
--   activate custom data types
--   try to have eduGAIN authentication active by NCN meeting
--   hide ‘Genome Set’ from Import Tool
--   hide ‘Apply for Project’ in top-level menu
--   make ‘Help’ menu entries point to LAP documentation
--   user and time stamps in receipts
--   import history should be disabled
+-   LAP icon on production \[eman\]
+-   activate custom data types \[all\]
+-   try to have eduGAIN authentication active by NCN meeting \[oe\]
+-   hide ‘Genome Set’ from Import Tool \[milen\]
+-   hide ‘Apply for Project’ in top-level menu \[milen\]
+-   make ‘Help’ menu entries point to LAP documentation \[oe\]
+-   user and time stamps in receipts \[eman, milen\]
+-   import history should be disabled \[milen\]
 -   do a little more testing
 -   move production instance into trial mode
 -   update user documentation: in-galaxy bug report, emphasize valid
