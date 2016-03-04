@@ -19,6 +19,8 @@
 -   review and harmonize ‘==process’ (and tool) naming in GT and OBT
     stacks;
 -   review annotation structures and ‘finalize’ (for now)
+-   harmonize tokenization styles (Unicode) and tagging and parsing
+    models
 
 # History and LAP Store Cleaning
 
@@ -46,6 +48,8 @@ sophisticated IdP discovery, e.g. discojuice or discopower.
 # Visualization
 
 -   in-browser rendering of tagged and parsed text, using brat
+-   use of metadata, e.g. language, specific types of annotations (e.g.
+    PoS set)
 
 # DELPH-IN Integration
 
@@ -54,23 +58,29 @@ sophisticated IdP discovery, e.g. discojuice or discopower.
 # Tool Integration
 
 -   constituent structure parsing
+-   semantic dependency parsing
 -   language identification
 -   lemmatization
 -   classification
 
-# Interoperability with Other CLARINO Centers
+# Data Import, Collections, and Parallelization
 
-# Data Collections & Parallelization
-
+-   protect against import of obviously illformed data (?)
 -   import archive (of document collection)
 -   ‘chunking’: break up processing (e.g. set of sentences) internally
     and paralleize
 -   tool to iterate through the datasets in a collection and parallelize
+-   import structured data, e.g. sentence-segmented, tokenized, tagged,
+    or class label–bearing
 
-# LAP Library in Java
-
-# Explicit Modeling of Tool Ontology
+# Explicit Modeling of Annotation and Tool Ontology
 
 -   data types and metadata
 
 # Clean Re-Installation Procedure
+
+# Interoperability with Other CLARINO Centers
+
+# LAP Library in Java
+
+# Get a Life after ABEL
