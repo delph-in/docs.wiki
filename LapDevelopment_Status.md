@@ -1,11 +1,12 @@
 # House Cleaning
 
 -   OBT debugging
--   splash screen on production
+-   splash screen on production \[oe\]
+-   activate custom data types
+-   try to have eduGAIN authentication active by NCN meeting
+-   move production instance into trial mode
 -   update user documentation: in-galaxy bug report, emphasize valid
     input formats, don't look at receipts
--   move production instance into trial mode
--   activate custom data types
 -   standardize option names (e.g. ‘--sentence’, ‘--token’, and such;
     following annotation types); provide sensible defaults in all tools
 -   review and harmonize ‘==process’ (and tool) naming in GT and OBT
