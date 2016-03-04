@@ -1,17 +1,11 @@
-# Polish and Commit Wroclaw Extensions
-
--   remove adhoc\_tool
-
 # House Cleaning
 
--   update import tool (adding media to LAP Store) for latest Galaxy
-    version (production)
 -   standardize option names (e.g. ‘--sentence’, ‘--token’, and such;
     following annotation types); provide sensible defaults in all tools
 -   review and harmonize ‘==process’ (and tool) naming in GT and OBT
     stacks;
 -   review annotation structures and ‘finalize’ (for now)
--   consider use of RT instead of this page
+-   investigate name mismatches observed by milen
 
 # Authentication
 
@@ -52,7 +46,8 @@ sophisticated IdP discovery, e.g. discojuice or discopower.
 # Data Collections & Parallelization
 
 -   import archive (of document collection)
--   tool to iterate through the datasets in a collection and parallelize
+-   chunking: tool to iterate through the datasets in a collection and
+    parallelize
 
 # LAP Library in Java
 
