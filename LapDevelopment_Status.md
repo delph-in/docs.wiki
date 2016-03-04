@@ -2,6 +2,7 @@
 
 -   OBT debugging
 -   splash screen on production \[oe\]
+-   LAP icon on production
 -   activate custom data types
 -   try to have eduGAIN authentication active by NCN meeting
 -   hide ‘Genome Set’ from Import Tool
