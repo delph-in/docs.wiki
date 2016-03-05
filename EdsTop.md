@@ -328,12 +328,13 @@ reduction through Lisp function calls like the following:
       PSOA
       MRS(49): (with-open-file (stream "/tmp/sample.eds" :direction :output
                                 :if-exists :supersede)
-                 (ed-output-psoa mrs :stream stream :format :ascii))
+                 (eds-output-psoa mrs :stream stream :format :ascii))
       NIL
 
 Other valid formats include :triples, :latex, :amr, :html, and :lui, and
-various optional parameters to the function (and global variables) serve
-to customize the output in format-specific ways.
+various optional parameters to the function (and global variables, e.g.
+\*eds-show-lnk-p\* and \*eds-show-properties-p\*) serve to customize the
+output in format-specific ways.
 
 # EDS Configuration Options
 
