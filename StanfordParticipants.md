@@ -157,6 +157,6 @@ at Stanford University:
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva)
+-   [OlgaZamaraeva](OlgaZamaraeva) - June 16-20
 
 -   [YiZhang](YiZhang)
