@@ -1,4 +1,4 @@
-; Version 1111
+This is the version from 10.03.2016
 
 # Background
 
@@ -9,8 +9,6 @@ installation of a lap+galaxy instance with:
 -   FEIDE Authetification
 -   POSTGRES Data Storage
 -   Gold Accounting
-
-= Prepa
 
 # MongoDB
 
