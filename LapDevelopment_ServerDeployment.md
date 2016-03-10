@@ -10,6 +10,37 @@ installation of a lap+galaxy instance with:
 -   POSTGRES Data Storage
 -   Gold Accounting
 
+# Server Preparation
+
+In this section I will briefly describe the preparation of the server in
+term of additional services that are not related to Galaxy and LAP. This
+services must be present in order to do various actions like HTTP Proxy
+and connection to Abel.
+
+## Installing Postgres
+
+PostgresSQL is the database used to store users data. The database is
+provided by UIO DB Hotell
+
+To install Postgres on Fedora/Redhat use the following command:
+
+    yum install postgresql postgresql-server postgresql-devel postgresql-contrib
+
+For test purposes you can initialize postgres server on local machine
+that can be used by galaxy. This server will be replaced in the
+production and development version of LAP. The local installation of
+posgres should have an enabled ssl.
+
+## Install Apache
+
+The Apache server serves as a proxy and aggregate for both galaxy and
+gold interfaces. It is used also from the module for Feide
+authentication.
+
+1\. Install apache server and appropriate mods.
+
+    yum install httpd mod_ssl mod_auth_kerb mod_nss mod_proxy_html
+
 # MongoDB
 
 As a prerequisite to LAP installation, there must be a MongoDB database
@@ -90,20 +121,6 @@ Galaxy version corresponds to the following release:
       cd galaxy
       git checkout release_15.03
 
-# Installing Postgres
-
-PostgresSQL is the database used to store users data. The database is
-provided by UIO DB Hotell
-
-To install Postgres on Fedora/Redhat use the following command:
-
-    yum install postgresql postgresql-server postgresql-devel postgresql-contrib
-
-For test purposes you can initialize postgres server on local machine
-that can be used by galaxy. This server will be replaced in the
-production and development version of LAP. The local installation of
-posgres should have an enabled ssl.
-
 # Enable SSL in Galaxy
 
 The following commands are used to enable SSL connection in Galaxy. This
@@ -147,17 +164,13 @@ galaxy/eggs/.
 
 7\. Update the file egs.ini with the correct versions of psycopg2
 
-# Install Apache
+# Configure Apache for Galaxy
 
 The Apache server serves as a proxy and aggregate for both galaxy and
 gold interfaces. It is used also from the module for Feide
 authentication.
 
-1\. Install apache server and appropriate mods.
-
-    yum install httpd mod_ssl mod_auth_kerb mod_nss mod_proxy_html
-
-2\. Edit the file /etc/httpd/conf/httpd.conf. Redirect the root to SSL
+1\. Edit the file /etc/httpd/conf/httpd.conf. Redirect the root to SSL
 443 port.
 
     <VirtualHost _default_:80>
@@ -184,7 +197,7 @@ Update the CGI section.
         Allow from all
     </Directory>
 
-3\. Add the following rewrite rules to the virtual host in
+2\. Add the following rewrite rules to the virtual host in
 /etc/httpd/conf.d/ssl.conf
 
     <VirtualHost _default_:443>
@@ -201,7 +214,7 @@ Update the CGI section.
 
     ...
 
-5\. Optionaly you can generate SSL keys for the certificate check if
+4\. Optionaly you can generate SSL keys for the certificate check if
 mod\_ssl and open\_ssl are installed, if not install them.
 
     yum install mod_ssl
