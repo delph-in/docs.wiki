@@ -1,3 +1,5 @@
+; Version 1111
+
 # Background
 
 The instructions on this page are intended to provide a step by step
@@ -7,6 +9,8 @@ installation of a lap+galaxy instance with:
 -   FEIDE Authetification
 -   POSTGRES Data Storage
 -   Gold Accounting
+
+= Prepa
 
 # MongoDB
 
