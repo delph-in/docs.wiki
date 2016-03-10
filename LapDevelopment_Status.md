@@ -10,7 +10,7 @@
 -   make ‘Help’ menu entries point to LAP documentation \[oe\]
 -   user and time stamps in receipts \[eman, milen\] OK Commited in
     public only. Installed in lap.test
--   import history should be disabled \[milen\]
+-   import history should be disabled \[milen\] OK
 -   do a little more testing
 -   move production instance into trial mode
 -   update user documentation: in-galaxy bug report, emphasize valid
