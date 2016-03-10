@@ -254,7 +254,7 @@ file /etc/sudoers.d/lap
     Cmnd_Alias GOLD = /opt/gold/bin/*
     laportal <HOSTNAME>=(root) NOPASSWD: GOLD
 
-# MongoDB
+## MongoDB
 
 As a prerequisite to LAP installation, there must be a MongoDB database
 available for access by the LAP user. Some notes on how MongoDB is
