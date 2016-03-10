@@ -41,6 +41,219 @@ authentication.
 
     yum install httpd mod_ssl mod_auth_kerb mod_nss mod_proxy_html
 
+## Install Node.js
+
+Node.js is the library used by Galaxy to compile Javascript files. The
+library verifies the dependencies downloads javascripts and creates a
+compact version of the scripts in the /static folder of Galaxy.
+
+    sudo yum install npm 
+
+    sudo npm install 
+
+    sudo npm install -g grunt grunt-cli
+
+## Slurm
+
+The slurm library is used to send jobs to the cluster. Prerequisites:
+your server should have a network card with the appropriate submit
+network.
+
+1\. Download and install the latest libraries provided by USIT admins.
+Go to the nh machine. Get the following rpms:
+
+    #In the directory /export/rocks/install/contrib/
+
+    munge-<version>.x86_64.rpm
+    munge-libs-<version>.x86_64.rpm
+    munge-devel-<version>.x86_64.rpm
+
+    slurm-<version>.x86_64.rpm
+    slurm-munge-<version>.x86_64.rpm
+    slurm-plugins-<version>.x86_64.rpm
+    slurm-perlapi-<version>.x86_64.rpm
+
+N.B. I think that maybe you should have an USIT account to do this. I
+will verify this. If needed this libraries can be put in our SVN.
+
+2\. Download configuration files from /etc/munge and /etc/slurm. And
+start munge
+
+    service munge start
+
+3\. Ensure that the lap user and the slurm user have the same UID and
+GUD as on Abel. The easy way is to copy the corresponding lines from
+/etc/shadow
+
+4\. Download and install drma-slurm. This version is modified to include
+additional parameter working directory.
+
+    yum install gperf
+
+    git clone https://<username>@bitbucket.usit.uio.no/scm/ft/drmaa.git
+
+    cd drmaa
+
+    yum install  ragel-6.6-2.3.x86_64.rpm
+
+    cd  slurm-drmaa-1.0.6
+
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/slurm/lib64
+
+
+    ./configure --with-slurm-inc=/opt/slurm/include/  --with-slurm-lib=/opt/slurm/lib64/ --prefix=/site/drmaa/ --enable-debug
+
+    make 
+    make install
+
+5\. Modify the network resolve files
+
+In resolve.conf add:
+
+    nameserver 10.110.1.1
+
+In hosts add:
+
+    10.110.1.1      nielshenrik.local nielshenrik
+
+6\. Test the connection with the following script:
+
+    open (OUT, ">$ARGV[0]");
+
+    system("sleep 60");
+    my $time = localtime();
+    print OUT  "The time is $time\n";
+
+    close( OUT );
+
+    # End of script
+
+In order the test to work create the following file
+/etc/slurm\_drmaa.conf
+
+    job_categories: {
+                           default: "--account=staff --time=00:01:00 --mem-per-cpu=1000 --comment=hello",
+
+                    },
+
+Run the test:
+
+    export SLURM_DRMAA_CONF=/etc/slurm_drmaa.conf
+
+    /site/drmaa/bin/drmaa-run test.pl output
+
+## Gold Instalation
+
+Download the local copy of modified Gold software from:
+<https://bitbucket.usit.uio.no/scm/ft/gold-usit-repository.git>.
+
+1\. Compile Gold.
+
+    ./create-empty-dirs.sh
+
+    ./configure --prefix=/opt/gold --with-db=Pg --with-log-dir=/opt/gold/log --with-perl-libs=local --with-gold-libs=local --with-cgi-bin=/var/www/cgi-bin/gold
+
+    make
+
+2\. Install Gold. Supper User account is required.
+
+    sudo su
+
+    make deps
+
+    make gui
+
+    make install
+
+    make install gui
+
+3\. Edit the configuration files. Go to the directory /etc/gold/etc/. In
+the file goldd.conf:
+
+    super.user = root    
+
+    database.datasource = DBI:Pg:dbname=<DATABASE_NAME>;host=<DATABASE_HOST>
+    database.user = <USERNAME>
+    database.password = <PASSWORD>
+
+In file gold.conf. Un comment the following fragment.
+
+    # account.show = Id,Name,Amount,Projects,Users,Machines,Description
+    # allocation.show = Id,Account,Active,StartTime,EndTime,Amount,CreditLimit,Deposited
+    # balance.show = Id,Name,Amount,Reserved,Balance,CreditLimit,Available
+    # job.show = Id,JobId,User,Project,Machine,Queue,QualityOfService,Stage,Charge,Processors,Nodes,WallDuration,StartTime,EndTime,Description
+    # machine.show = Name,Active,Architecture,OperatingSystem,Description
+    # project.show = Name,Active,Users,Machines,Description
+    # quotations.show = Id,Amount,Job,Project,User,Machine,StartTime,EndTime,WallDuration,Uses,ChargeRates,Description
+    # reservation.show = Id,Name,Amount,StartTime,EndTime,Job,User,Project,Machine,Accounts,Description
+    # transaction.show = Id,Object,Action,Actor,Name,Child,JobId,Amount,Delta,Account,Project,User,Machine,Allocation,Count,Description
+    # user.show = Name,Active,CommonName,PhoneNumber,EmailAddress,DefaultProject,Description
+
+4\. Initialize the database
+
+    psql -d <DATABASE> -h <DBHOSTNAME> -U <DBUSERNAME> < /installation-path/bank.sql
+
+5\. Create virtual host for gold in httpd. Make Gold authentication
+keys.
+
+    make auth_key 
+
+
+    # Generate private key 
+    openssl genrsa -out ca.key 1024
+
+    # Generate CSR 
+    openssl req -new -key ca.key -out ca.csr
+
+    # Generate Self Signed Key
+    openssl x509 -req -days 365 -in ca.csr -signkey ca.key -out ca.crt
+
+    # Move the files to the correct locations
+    mkdir /etc/httpd/conf.d/gold_keys/
+
+    mv ca.crt /etc/httpd/conf.d/gold_keys/gold.crt
+    mv ca.key /etc/httpd/conf.d/gold_keys/gold.key
+
+Open ssl.conf and add the following fragment:
+
+    <VirtualHost *:443>
+             DocumentRoot /var/www/cgi-bin/gold/
+             DirectoryIndex index.cgi
+             ServerName gold.<HOSTNAME>
+             ServerAdmin <YOUR EMAIL>
+             ErrorLog logs/gold-error_log
+             TransferLog logs/gold-access_log
+             SSLEngine on
+             SSLCertificateFile /etc/httpd/conf.d/gold_keys/gold-server.crt
+             SSLCertificateKeyFile /etc/httpd/conf.d/gold_keys/gold-server.key
+             SetEnvIf User-Agent ".*MSIE.*" nokeepalive ssl-unclean-shutdown
+    </VirtualHost>
+
+Open httpd.conf and add the following fragment:
+
+    Alias /cgi-bin/gold "/var/www/cgi-bin/gold"
+
+    <Directory "/var/www/cgi-bin">
+        AllowOverride None
+        Options  +ExecCGI
+        AddHandler cgi-script .cgi .pl
+        Order allow,deny
+        Allow from all
+    </Directory>
+
+6\. Scripts for starting and stopping Gold can be found in the folder
+usit/bin/
+
+7\. Allow the default user for Galaxy to run GOLD scripts. Create the
+file /etc/sudoers.d/lap
+
+    #
+    # the LAP system user can issue GOLD commands without password and tty
+    #
+    Defaults:<USER> !requiretty
+    Cmnd_Alias GOLD = /opt/gold/bin/*
+    laportal <HOSTNAME>=(root) NOPASSWD: GOLD
+
 # MongoDB
 
 As a prerequisite to LAP installation, there must be a MongoDB database
@@ -189,10 +402,14 @@ Allow static pages to be loaded by apache.
 
 Update the CGI section.
 
+    Alias /cgi-bin/gold "/var/www/cgi-bin/gold"
+
+    ScriptAlias /cgi-bin/ "/var/www/cgi-bin/"
+
     <Directory "/var/www/cgi-bin">
         AllowOverride None
         Options  +ExecCGI
-        AddHandler cgi-script .cgi .pl 
+        AddHandler cgi-script .cgi .pl
         Order allow,deny
         Allow from all
     </Directory>
@@ -214,7 +431,7 @@ Update the CGI section.
 
     ...
 
-4\. Optionaly you can generate SSL keys for the certificate check if
+4\. Optionally you can generate SSL keys for the certificate check if
 mod\_ssl and open\_ssl are installed, if not install them.
 
     yum install mod_ssl
@@ -238,205 +455,34 @@ Create keys and certificates
 
 To use them appropriately modify the ssl.conf file.
 
-# Gold Instalation
+# LAP Specific Configuration
 
-Download the local copy of modified Gold software from:
-<https://bitbucket.usit.uio.no/scm/ft/gold-usit-repository.git>.
+## MongoDB
 
-1\. Compile Gold.
+### LAP Store Configuration
 
-    ./create-empty-dirs.sh
+For the time being, at least, we assume that all annotations (by all LAP
+users) share one database and one database user; to initially create the
+database and user:
 
-    ./configure --prefix=/opt/gold --with-db=Pg --with-log-dir=/opt/gold/log --with-perl-libs=local --with-gold-libs=local --with-cgi-bin=/var/www/cgi-bin/gold
+      mongo --verbose -u laportal -p '????????' admin
 
-    make
+      use lapstore
+      db.addUser({ user: "lapstore", pwd: "????????", roles: [ "readWrite" ] })
 
-2\. Install Gold. Supper User account is required.
+### Interactive Database Inspection and Manipulation
 
-    sudo su
+To connect to the LAP Store using the MongoDB Shell:
 
-    make deps
+      mongo --verbose -u lapstore -p '????????' lapstore
 
-    make gui
+To inspect the contents of a specific collection (use show collections
+or db.getCollectionNames() for the selection):
 
-    make install
+      db[db.getCollectionNames()[0]].find().pretty()
 
-    make install gui
+To drop all collections, i.e. free up storage space; this will render
+all Galaxy files in all user histories (i.e. receipts, referring to
+collections) useless, thus must only be used on development instances:
 
-3\. Edit the configuration files. Go to the directory /etc/gold/etc/. In
-the file goldd.conf:
-
-    super.user = root    
-
-    database.datasource = DBI:Pg:dbname=<DATABASE_NAME>;host=<DATABASE_HOST>
-    database.user = <USERNAME>
-    database.password = <PASSWORD>
-
-In file gold.conf. Un comment the following fragment.
-
-    # account.show = Id,Name,Amount,Projects,Users,Machines,Description
-    # allocation.show = Id,Account,Active,StartTime,EndTime,Amount,CreditLimit,Deposited
-    # balance.show = Id,Name,Amount,Reserved,Balance,CreditLimit,Available
-    # job.show = Id,JobId,User,Project,Machine,Queue,QualityOfService,Stage,Charge,Processors,Nodes,WallDuration,StartTime,EndTime,Description
-    # machine.show = Name,Active,Architecture,OperatingSystem,Description
-    # project.show = Name,Active,Users,Machines,Description
-    # quotations.show = Id,Amount,Job,Project,User,Machine,StartTime,EndTime,WallDuration,Uses,ChargeRates,Description
-    # reservation.show = Id,Name,Amount,StartTime,EndTime,Job,User,Project,Machine,Accounts,Description
-    # transaction.show = Id,Object,Action,Actor,Name,Child,JobId,Amount,Delta,Account,Project,User,Machine,Allocation,Count,Description
-    # user.show = Name,Active,CommonName,PhoneNumber,EmailAddress,DefaultProject,Description
-
-4\. Initialize the database
-
-    psql -d <DATABASE> -h <DBHOSTNAME> -U <DBUSERNAME> < /installation-path/bank.sql
-
-5\. Create virtual host for gold in httpd. Make Gold authentication
-keys.
-
-    make auth_key 
-
-
-    # Generate private key 
-    openssl genrsa -out ca.key 1024
-
-    # Generate CSR 
-    openssl req -new -key ca.key -out ca.csr
-
-    # Generate Self Signed Key
-    openssl x509 -req -days 365 -in ca.csr -signkey ca.key -out ca.crt
-
-    # Move the files to the correct locations
-    mkdir /etc/httpd/conf.d/gold_keys/
-
-    mv ca.crt /etc/httpd/conf.d/gold_keys/gold.crt
-    mv ca.key /etc/httpd/conf.d/gold_keys/gold.key
-
-Open ssl.conf and add the following fragment:
-
-    <VirtualHost *:443>
-             DocumentRoot /var/www/cgi-bin/gold/
-             DirectoryIndex index.cgi
-             ServerName gold.<HOSTNAME>
-             ServerAdmin <YOUR EMAIL>
-             ErrorLog logs/gold-error_log
-             TransferLog logs/gold-access_log
-             SSLEngine on
-             SSLCertificateFile /etc/httpd/conf.d/gold_keys/gold-server.crt
-             SSLCertificateKeyFile /etc/httpd/conf.d/gold_keys/gold-server.key
-             SetEnvIf User-Agent ".*MSIE.*" nokeepalive ssl-unclean-shutdown
-    </VirtualHost>
-
-Open httpd.conf and add the following fragment:
-
-    Alias /cgi-bin/gold "/var/www/cgi-bin/gold"
-
-    <Directory "/var/www/cgi-bin">
-        AllowOverride None
-        Options  +ExecCGI
-        AddHandler cgi-script .cgi .pl
-        Order allow,deny
-        Allow from all
-    </Directory>
-
-6\. Scripts for starting and stopping Gold can be found in the folder
-usit/bin/
-
-7\. Allow the default user for Galaxy to run GOLD scripts. Create the
-file /etc/sudoers.d/lap
-
-    #
-    # the LAP system user can issue GOLD commands without password and tty
-    #
-    Defaults:<USER> !requiretty
-    Cmnd_Alias GOLD = /opt/gold/bin/*
-    laportal <HOSTNAME>=(root) NOPASSWD: GOLD
-
-# Slurm
-
-The slurm library is used to send jobs to the cluster. Prerequisites:
-your server should have a network card with the appropriate submit
-network.
-
-1\. Download and install the latest libraries provided by USIT admins.
-Go to the nh machine. Get the following rpms:
-
-    #In the direcotory /export/rocks/install/contrib/
-
-    munge-<version>.x86_64.rpm
-    munge-libs-<version>.x86_64.rpm
-    munge-devel-<version>.x86_64.rpm
-
-    slurm-<version>.x86_64.rpm
-    slurm-munge-<version>.x86_64.rpm
-    slurm-plugins-<version>.x86_64.rpm
-    slurm-perlapi-<version>.x86_64.rpm
-
-N.B. I think that maybe you should have an USIT account to do this. I
-will verify this. If needed this libraries can be put in our SVN.
-
-2\. Download configuration files from /etc/munge and /etc/slurm. And
-start munge
-
-    service munge start
-
-3\. Ensure that the lap user and the slurm user have the same UID and
-GUD as on Abel. The easy way is to copy the corresponding lines from
-/etc/shadow
-
-4\. Download and install drma-slurm. This version is modified to include
-additional parameter working directory.
-
-    yum install gperf
-
-    git clone https://<username>@bitbucket.usit.uio.no/scm/ft/drmaa.git
-
-    cd drmaa
-
-    yum install  ragel-6.6-2.3.x86_64.rpm
-
-    cd  slurm-drmaa-1.0.6
-
-    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/opt/slurm/lib64
-
-
-    ./configure --with-slurm-inc=/opt/slurm/include/  --with-slurm-lib=/opt/slurm/lib64/ --prefix=/site/drmaa/ --enable-debug
-
-    make 
-    make install
-
-5\. Modify the network resolve files
-
-In resolve.conf add:
-
-    nameserver 10.110.1.1
-
-In hosts add:
-
-    10.110.1.1      nielshenrik.local nielshenrik
-
-6\. Test the connection with the following script:
-
-    open (OUT, ">$ARGV[0]");
-
-    system("sleep 60");
-    my $time = localtime();
-    print OUT  "The time is $time\n";
-
-    close( OUT );
-
-    # End of script
-
-In order the test to work create the following file
-/etc/slurm\_drmaa.conf
-
-    job_categories: {
-                           default: "--account=staff --time=00:01:00 --mem-per-cpu=1000 --comment=hello",
-
-                    },
-
-Run the test:
-
-    export SLURM_DRMAA_CONF=/etc/slurm_drmaa.conf
-
-    /site/drmaa/bin/drmaa-run test.pl output
-
-7\. Configure Galaxy
+      db.getCollectionNames().forEach(function(foo) { if (foo.indexOf("system.") == -1) db[foo].drop(); })
