@@ -60,8 +60,6 @@ at Stanford University:
 
 -   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
 
--   [GordanaIlicHolen](/GordanaIlicHolen)
-
 -   [DavidInman](/DavidInman)
 
 -   [AngelinaIvanova](AngelinaIvanova)
@@ -106,7 +104,7 @@ at Stanford University:
 
 -   [EwaMuszynska](/EwaMuszynska)
 
--   [StephanOepen](StephanOepen)
+-   [StephanOepen](StephanOepen) wouldn't miss it!
 
 -   [PetyaOsenova](PetyaOsenova)
 
