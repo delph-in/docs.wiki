@@ -5,10 +5,11 @@
 -   LAP icon on production \[eman\]
 -   activate custom data types \[all\]
 -   try to have eduGAIN authentication active by NCN meeting \[oe\]
--   hide ‘Genome Set’ from Import Tool \[milen\]
--   hide ‘Apply for Project’ in top-level menu \[milen\]
+-   hide ‘Genome Set’ from Import Tool \[milen\] OK
+-   hide ‘Apply for Project’ in top-level menu \[milen\] OK
 -   make ‘Help’ menu entries point to LAP documentation \[oe\]
--   user and time stamps in receipts \[eman, milen\]
+-   user and time stamps in receipts \[eman, milen\] OK Commited in
+    public only. Installed in lap.test
 -   import history should be disabled \[milen\]
 -   do a little more testing
 -   move production instance into trial mode
