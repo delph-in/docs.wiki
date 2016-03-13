@@ -1,18 +1,33 @@
 # House Cleaning
 
 -   OBT debugging
--   LAP icon on production \[eman\]
+
 -   activate custom data types \[all\]
+
 -   make ‘Help’ menu entries point to LAP documentation \[milen\]
+
+-   ‘Workflow Instructions’ give NELS error
+
+-   activate nativeSpecification and per-tool job resource defaults
+    (more memory and cores for B&N)
+
+-   where are the job resources when running a workflow?
+
 -   do a little more testing
+
 -   move production instance into trial mode
+
 -   update user documentation: in-galaxy bug report, emphasize valid
     input formats, don't look at receipts
+
 -   standardize option names (e.g. ‘--sentence’, ‘--token’, and such;
     following annotation types); provide sensible defaults in all tools
+
 -   review and harmonize ‘==process’ (and tool) naming in GT and OBT
     stacks;
+
 -   review annotation structures and ‘finalize’ (for now)
+
 -   harmonize tokenization styles (Unicode) and tagging and parsing
     models
 
