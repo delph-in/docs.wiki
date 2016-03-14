@@ -13,6 +13,8 @@
 
 -   where are the job resources when running a workflow?
 
+-   expose nynorsk in OBT
+
 -   TSV export fails when requesting non-existing annotations
 
 -   do a little more testing
