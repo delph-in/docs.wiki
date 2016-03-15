@@ -25,11 +25,12 @@ of determiner (SPR) in NP 3. Can we adopt a different approach? - Allow
 unspecified NP and use transfer rule to fix the semantics 4.
 Clarification seeking: LIGHT +/- as constraint to indicate word/phrase
 
-**2. Chinese Relative Clauses  
-2.1 Brief Overview** One of the elements that can occur before a noun in
-a Chinese NP is a relative clause, which is a nominalized clause placed
-in front of the head noun, connected by the particle DE. The head noun
-refers to an omitted argument in the nominalized clause (subject or
+**2. Chinese Relative Clauses**
+
+**2.1 Brief Overview** One of the elements that can occur before a noun
+in a Chinese NP is a relative clause, which is a nominalized clause
+placed in front of the head noun, connected by the particle DE. The head
+noun refers to an omitted argument in the nominalized clause (subject or
 direct object). Some examples are shown below.
 
 **Gapped Object:** The head noun refers to the omitted direct object of
