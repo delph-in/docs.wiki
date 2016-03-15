@@ -12,3 +12,7 @@ March 1, 2016 at 00:00:00 UTC/GMT (Seattle 4pm (Tue), Singapore 8am,
 Berlin 1am)
 
 Details on [Overleaf](https://www.overleaf.com/4475340bfjkny).
+
+**Notes from the Session**
+
+Test
