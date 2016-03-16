@@ -149,7 +149,12 @@ Download the local copy of modified Gold software from:
 
 1\. Compile Gold.
 
-    ./create-empty-dirs.sh
+    cd  gold-usit-repository
+
+    chmod +x usit/bin/*
+
+
+    usit_bin/create-empty-dirs.sh
 
     ./configure --prefix=/opt/gold --with-db=Pg --with-log-dir=/opt/gold/log --with-perl-libs=local --with-gold-libs=local --with-cgi-bin=/var/www/cgi-bin/gold
 
