@@ -172,7 +172,7 @@ Download the local copy of modified Gold software from:
 
     make install gui
 
-3\. Edit the configuration files. Go to the directory /etc/gold/etc/. In
+3\. Edit the configuration files. Go to the directory /opt/gold/etc/. In
 the file goldd.conf:
 
     super.user = root    
