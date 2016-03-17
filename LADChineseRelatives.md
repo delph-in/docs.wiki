@@ -13,9 +13,7 @@ Berlin 1am)
 
 Details on [Overleaf](https://www.overleaf.com/4475340bfjkny).
 
-**Notes from the Session**
-
-Thanks to our transcriber, Wang Wenjie!
+**Notes from the Session** \[ Thanks to our transcriber, Wang Wenjie! \]
 
 **LEGEND:**
 
@@ -682,7 +680,7 @@ concept, like "the problem of assigning this feature to grammar", where
 the whole thing.
 
 So, strictly, this should not be treated the same as the other examples,
-as we don't so any SLASHING here, and we shouldn't link them together.
+as we don't do any SLASHing here, and we shouldn't link them together.
 So that's why we need a separate rule or lexical type.
 
 EMB: So I think there might be three different things that might be
@@ -719,64 +717,6 @@ do it similar to the extracted argument?
 
 EMB: That's what I would suggest with this one, yes.
 
-Guy: Then the other question would be, can we do this with topic-comment
-structure?
-
-EMB: For example, "in that room, Zhangsan is reading a book".
-
-ZZ: (那个房间，张三在里面读书 that room, Zhangsan is reading a book) So
-that's a topic-comment structure.
-
-EMB: And it's just a noun-phrase in the topic position.
-
-Guy: \[audio distortion\]
-
-ZZ: na ge fang jian, ...
-
-Shouldn't appear in the clause itself.
-
-I still need a ZAI, but that's the aspect marker.
-
-EMB: Can you change it to "has read a book"?
-
-ZZ: "那个房间，张三读过书" (that room, Zhangsan has read a book)? It's
-weird.
-
-EMB: How about putting ZAI in the extracted element then?
-
-ZZ: 在那个房间，他读了很多书 (in that room, Zhangsan read a lot of
-books)
-
-Woodley(?)/Guy(?): That's ok?
-
-??: In Chinese, complex NP and relative clause does allow extraction out
-of the relative clause.
-
-EMB: I think that's not the issue. We are looking for topic-comment
-examples, where "room" is the topic and there's no spot for it in the
-rest of the sentence in the comment.
-
-??: Oh, I see. Yeah.
-
-Guy: ZZ, can you repeat what you have said?
-
-ZZ: 那个房间，张三读了很多书 (that room, Zhangsan has read a lot of
-books)
-
-Guy: That's ok?
-
-ZZ: Yes. That's the topic-comment structure, but I would have preferred
-在那个房间，张三读了很多书 (in that room, Zhangsan has read a lot of
-books)
-
-LL(?): But that sentence wouldn't work without the 很多 (very many)?
-
-??: Yeah, I wouldn't allow that sentence.
-
-ZZ: Yes. Then it's no longer topic-comment. It's just a normal adjunct.
-
-LL(?), ??: Yah.
-
 FCB: Currently, we give it the semantics that looks very much like
 topic-comment, or an adjunct. We basically say there is some relation
 between "Zhangsan" and "(...)", and we don't very much about what that
@@ -806,136 +746,6 @@ compelling that you have to stay and watch. No role for "commericals" in
 that embedded clause/relative clause. So if you have those, it becomes
 less appealing to create separate analyses for the abstracted adjunct
 one and because you'll probably always going to get that ambiguity.
-
-ZZ: Yes. That's what we don't like.
-
-Guy: Can you translate that example in to Chinese? Does it work?
-
-Luis: The idea is that of a commerical that is so nice, you won't go to
-the bathroom.
-
-ZZ: Shebude qu cesuo de guanggao
-舍不得去厕所的广告；让人舍不得去厕所的广告
-
-Luis: Isn't this the same associative DE? It's the same one.
-
-ZZ: No. So it's essentially "let people not willing to go to toilet DE
-commercial", so commercial (广告) is the subject in the relative clause.
-
-Guy: Oh, ok.
-
-EMB: So you can't do that particular thing in Chinese, then? There are
-other examples of this, but...
-
-??: "让人不愿意去厕所的广告"?
-
-Guy: What if you got rid of that 让 (let)? Is that bad?
-
-ZZ: It's like the commercial that's not going to the toilet.
-
-??: My interpretation is that the ads will discourage you from going to
-the toilet.
-
-Luis: That's only with 让人 (allow people), right? If we take away "rang
-ren", what is your reading?
-
-LL: If you take away the rang ren, it will be a commerical that doesn't
-want to go to the toilet.
-
-Luis: That's the only reading, basically?
-
-??: Yes, it has a totally different meaning here.
-
-Luis: But is it ambiguous? Or is it just a commercial that doesn't want
-to go to the toilet?
-
-??: My immediate reading is that, yes. But if you think hard, it does
-allow the interpretation where somebody doesn't want to go to the
-washroom because of the commercial, so it's ambiguous. But that's kind
-of far-fetched.
-
-FCB: Could it also be a commercial about people not wanting to go to the
-toilet?
-
-WJ: \[WJ did not actually say anything, but yes, he gets this reading
-too\]
-
-??: No, I wouldn't say this.
-
-ZZ: Any good transaltion will have to put in "rang ren", to avoid that
-ambiguity.
-
-FCB: I think that Japanese also has that interpretation, that the
-commercial doesn't want to go to the toilet. And that, if without
-context, people will get that as the first reading, although it's not so
-hard to get the other reading.
-
-??: Yes, this is true in Chinese too.
-
-FCB: To make it clear, you can say \[Japanese\]
-
-ZZ: If you change 广告 (commercial) to 问题 (problems), then the
-ambiguity is no longer there. So the semantics play a very large role
-with the ambiguity.
-
-FCB: So "problem" is a good idea of one of the ones which Emily says
-possibly takes a complement.
-
-??: Yes, this is more like a complement clause rather than a relative
-clause.
-
-FCB: That's another structure we haven't looked into yet.
-
-ZZ: Yes. Structurally, they are exactly the same.
-
-Guy: I think Emily's trying to say structurally they are not the same.
-The second one has a complement.
-
-ZZ: Syntactically; the surface structure.
-
-EMB: If we look at the constituent structure, they are the same. But if
-you look at the rules that are licensing that constituent structure, I
-think they are different, because you end up with different semantics.
-
-??: They are different, yes.
-
-EMB: So, you are going to get the same groupings, but what's putting
-together the clause marked with DE and "wenti" is going to be different,
-and is not going to be the relative clause head-adj rule.
-
-??: Right. so basically, if you have a compl. clause, then the S
-structure doesn't have a gap. Unless you have some omission there. Like
-pro-drop.
-
-Guy: Returning to topic-comment, are you currently doing that with
-ICONS?
-
-FCB: Luis muttered that we are not doing it. I think we are doing it as
-an extra rel. ZZ, do you remember?
-
-ZZ: No. We haven't looked at topic-comment structure for some time.
-
-SS: In ZHONG, topic-comment construction is implemented as filler-head
-construction, but only for the complement. Like direct objec or indirect
-object. But as far as I know, I implemented nothing at that time.
-
-The relative clause is partially related to information structure, which
-is related to ICONS. But for Chinese, I have no clear idea about how the
-topic is realised in relative clause. I think you can look at the
-Chinese sytax book, but personally, I'm not fully agreeing with their
-argument in the book.
-
-If you want to add something in the ICONS, you can start with "Chinese
-Syntax" by James Huang
-
-ZZ: So, Sanghoun, you're saying that for a sentence like "Guanggao wo
-bukan 广告 我 不 看 (commercial I NEG watch)", where the topic is part
-of the argument, we can already handle that?
-
-SSH: Yup.
-
-EMB: I'll need to leave soon. Call will fall apart because I started it.
-Time to wrap up?
 
 ### Question 4: when using bare-nominal-phrase to implement nominalising DE, (where we can have a relative clause referring to an non-existing noun in the structure, or we can also have an associative DE being nominalised in that way) we found adding in "p" to head causes prepositional phrases to be pushed up to be NPs. What's a better approach?
 
@@ -1017,4 +827,4 @@ Dan: You might be right.
 
 FCB: So we need to complicate our type hierarchy a little bit.
 
-**Thanks to everyone who participated in this VLAD! :-)**
+**\[ Thanks to everyone who participated in this VLAD! :smiley:**
