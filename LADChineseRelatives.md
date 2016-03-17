@@ -19,8 +19,9 @@ Thanks to our transcriber, Wang Wenjie!
 
 **LEGEND:**
 
-ZZ: Zhenzhen; FCB: Francis; EMB: Emily; LL: Liling; Ping: Ping Xue;
-Luis: Luis; Joanna: Joanna; Woodley: Woodley
+Dan: Dan Flickinger; EMB: Emily Bender; FCB: Francis Bond; Guy: Guy
+Emerson Joanna: Joanna Sio; LL: Liling Tan; Luis: Luis Morgado Costa;
+Ping: Ping Xue; Woodley: Woodley Packard; ZZ: Zhenzhen Fan
 
 ### Question 1: Is there a neater way to allow the head noun (modified by the relative clause) to be non-specified? Our existing implementation requires changes in many places with "SPR olist" constraint on the noun.
 
@@ -559,12 +560,17 @@ Do people still have enough energy to discuss One More Thing?
 
 Ping: Missed much of discussion due to connection.
 
--   One thing which occurs to me about Chinese NP structure: keep in
-    mind that NP structure allows classifiers. So, when we think about
-    NP structures and also quantifiers, we have always to keep that in
-    mind, and reserve some syntactic position for classifers, overt or
-    not. FCB: Ok, thanks. Guy: Is that already currently happening in
-    the numeral classifier phrase? Ping: Yeah.
+One thing which occurs to me about Chinese NP structure: keep in mind
+that NP structure allows classifiers. So, when we think about NP
+structures and also quantifiers, we have always to keep that in mind,
+and reserve some syntactic position for classifers, overt or not.
+
+FCB: Ok, thanks.
+
+Guy: Is that already currently happening in the numeral classifier
+phrase?
+
+Ping: Yeah.
 
 FCB: Yeah. Currently, we treat the classifier, at least for sortal
 classifier, as that specifier positon in the noun phrase.
@@ -607,14 +613,14 @@ into pre-noun position.
 There are also other places where, depending on the head, the head-comp
 phrase still counts as \[LIGHT +\], and so in the matrix, borrowing from
 the ERG (version of 2001), we say the LIGHT value of the head-complement
-phrase's mother comes from this other featured called the HC-LIGHT of
-the head daughter, where the head DTR gets to basically say what it is
+phrase's mother comes from this other feature called HC-LIGHT of the
+head daughter, where the head DTR gets to basically say what it is
 doing.
 
-Generally, whenever we want to use LIGHT in other grammars in 567, I
-find myself tweaking things. So far, I haven't had to make modifications
-to matrix.tdl, but that's just because we haven't got as big as Zwhat
-you are doing with ZHONG
+Generally, whenever we want to use LIGHT in other grammars, I find
+myself tweaking things. So far, I haven't had to make modifications to
+matrix.tdl, but that's just because we haven't got as big as what you
+are doing with ZHONG
 
 ZZ: What is the difference between HC-LIGHT and LIGHT?
 
@@ -626,36 +632,31 @@ in the ERG, there are head-complement structures that count as \[LIGHT
 suppose you could search the ERG for \[HC-LIGHT +\] and then find
 examples.
 
-?? (LL?): Any example where this LIGHT feature is used in Chinese
-sentences?
+Ping: Any example where this LIGHT feature is used in Chinese sentences?
 
 ZZ: We have some places where we want to say that this rule shouldn't
 apply to the phrases. It should only apply to the lexeme. And then, we
 use \[LIGHT +\] to indicate that. For example, for resultative verbs in
-Chinese. So, we want to say the two verbs we're combining must not be
+Chinese. We want to say the two verbs we're combining must not be
 phrases already. So, we use \[LIGHT +\] to say that this node must be a
 word, and that it hasn't formed any phrase yet.
 
-For example: Chi-bao 吃饱 "eat full". You were eating and you are now
-full. So this is the resultative structure combining two verbs "eat" and
-"full". When we do this, we shouldn't allow the first or second verbs to
-already be some phrase formed by some other rules. We only allow the
-minimal verbs.
+For example: Chi-bao 吃饱 "eat full". This is the resultative structure
+combining two verbs "eat" and "full". When we do this, we shouldn't
+allow the first or second verbs to be some phrase already formed by some
+other rules.
 
-So the rule I have put as an example, the rslt-compound-phrase, we want
+So in the rule I have put as an example, rslt-compound-phrase, we want
 to make use of this feature to say that its head daughter is \[LIGHT +\]
 — it's a word — and its non-head daughter is also \[LIGHT +\] — another
-word. And then, after we have formed this, we don't have to say anything
-about the parent here.
-
-But in some rules, after we have done the combining, we want to put in a
-\[LIGHT -\] there so that they will not go through the same rule,
-recursively, again.
+word. And then, in other rules, after we have done the combining, we
+want to put in a \[LIGHT -\] there so that they will not go through the
+same rule, recursively, again.
 
 LL: Is this problem caused by tokenizer, where the tokenizer did not
 understand whether it is a phrase or not?
 
-ZZ: No, it shouldn't be a tokenized together, because you can have
+ZZ: No, it shouldn't be tokenized together, because you can have
 something in between. You can have 吃不饱 ("eat not full").
 
 LL: Ok. Does the same feature occur in Japanese then?
@@ -676,9 +677,9 @@ ZZ: In a strict sense, not the same example as 1, 2, 3, because the noun
 there is not one of the subject, object or indirect object. In this, we
 are saying "room" is the place where this event happen. In some other
 examples, we can even have a head noun which is referring to an abstract
-concept, like "the problem we are discussing right now". No, like "the
-problem of assigning this feature to grammar", where "the problem" is
-not an argument in the sentence, but actually refers to the whole thing.
+concept, like "the problem of assigning this feature to grammar", where
+"the problem" is not an argument in the sentence, but actually refers to
+the whole thing.
 
 So, strictly, this should not be treated the same as the other examples,
 as we don't so any SLASHING here, and we shouldn't link them together.
@@ -690,13 +691,13 @@ adjunct. Maybe what's a little surprising about that is that, if it were
 not extracted, it would need some sort of adposition like ZAI 在. But
 you get this in other languages, so I won't be surprised if there were
 some languages that don't like or want you to relativise on adjuncts.
-But English does, and I won't be surprised be Chinese does.
+But English does, and I won't be surprised that Chinese does.
 
 So, if you look in matrix.tdl, it probably has an extracted adjunct
 rule; I probably saved that from the ERG. And then, the interesting
 question becomes how you will link the SLASH value of DE with "room", in
-this cae, because if the extracted adjunct — this is the place where you
-might want to look ahead to topic-comment structure, and see what
+this case, because if the extracted adjunct — this is the place where
+you might want to look ahead to topic-comment structure, and see what
 happens there and if you can do adjunct extraction. And what shape is of
 the filler, as opposed to the gap.
 
@@ -781,15 +782,14 @@ topic-comment, or an adjunct. We basically say there is some relation
 between "Zhangsan" and "(...)", and we don't very much about what that
 relation is. That's why we call it associative; that there is some
 association between "room" and "write". I don't know how to extract an
-adjunct. Can you say a little more about that? (...) I go to a comp-list
-and I pull something off, (... \[audio distortion\])?
+adjunct. Can you say a little more about that?
 
 EMB: If we look at matrix.tdl, there is a type called
-abstracted-adj-phrase, and it basically says the non-branching rule
-again, it says the Mother has a non-empty SLASH value, and that
-non-empty SLASH value has its MOD value hooked up with the various bits
-of the Mother, so we're basically say we can put onto the SLASH list of
-this element something that semantically is supposed to be a modifier.
+extracted-adj-phrase, and it basically is a non-branching rule again, it
+says the Mother has a non-empty SLASH value, and that non-empty SLASH
+value has its MOD value hooked up with the various bits of the Mother,
+so we're basically saying we can put onto the SLASH list of this element
+something that semantically is supposed to be a modifier.
 
 Now in English, the example \[\], since we have a special kind of
 relative pronoun that says the noun that it is modifying here is going
@@ -801,7 +801,7 @@ especially if you also get the topic-comment ones that are akin to the
 ones in Japanese.
 
 "トイレ に 行けない CM" (toile ni ikenai CM) \["Commercials that you
-can't go to the bathroom." It measn the commercials that are so
+can't go to the bathroom." It means the commercials that are so
 compelling that you have to stay and watch. No role for "commericals" in
 that embedded clause/relative clause. So if you have those, it becomes
 less appealing to create separate analyses for the abstracted adjunct
@@ -810,22 +810,6 @@ one and because you'll probably always going to get that ambiguity.
 ZZ: Yes. That's what we don't like.
 
 Guy: Can you translate that example in to Chinese? Does it work?
-
-ZZ: guang gao shijian bukeyiqu cesuo 广告时间不可以去厕所, and 广告時間
-can be a time phrase, or it can be an adjunct.
-
-EMB: But there's no time here.
-
-Luis: Translation will be "not-go-to bathroom DE commercial"
-
-FCB: We are saying a commercial so interesting, you can't go to the
-bathroom.
-
-Luis: Something like "不会去厕所的commercial"
-
-ZZ: Oh, so it's modifying "that commercial"?
-
-FCB: Yah.
 
 Luis: The idea is that of a commerical that is so nice, you won't go to
 the bathroom.
@@ -953,25 +937,7 @@ SSH: Yup.
 EMB: I'll need to leave soon. Call will fall apart because I started it.
 Time to wrap up?
 
-ZZ: I put a final question at the end: Q4
-
-In 5.2.3: when we were trying to implement nominalising DE, where we can
-have a relative clause referring to an non-existing noun in the
-structure, or we can also have an associative DE being nominalised in
-that way. We found we can't use one rule to do both. What will be a
-neater solution, instead of fixing it here and there, all over the
-plaec?
-
-EMB: Should you have one N DE phrase, like you have in \#17, that
-applies to all kinds of DE phrases, or should you make multiple lexical
-entries for DE?
-
-ZZ: We try to re-use the bare nominal phrase to push the structure up to
-be a noun phrase. This was originally designed for CL phrase. I tried to
-add in P, which is used for all kinds of prepositions. The side effect
-was that all the PPs were pushed to become NPs. Disaster! Maybe we
-should create aother rule doing the same thing, but it is only for DE,
-the preposition which is appearing after its complement?
+### Question 4: when using bare-nominal-phrase to implement nominalising DE, (where we can have a relative clause referring to an non-existing noun in the structure, or we can also have an associative DE being nominalised in that way) we found adding in "p" to head causes prepositional phrases to be pushed up to be NPs. What's a better approach?
 
 EMB: A goodmodel would be... Dan has a non-branching rule that takes a
 certain kind of noun and turns them into adverbial modifiers, and so
@@ -982,11 +948,11 @@ the rules are not quite the same, but the way he picks out certain class
 of heads down inside those phrases is maybe akin to what you need here.
 
 FCB: We can have this feature possibly for multiple POS classes. We want
-to do it with classifier phrases, with DE, we mayb want to do it with
+to do it with classifier phrases, with DE, we maybe want to do it with
 demonstratives. They all have this feature "bare noun".
 
 EMB: Yes, provided they fit in semantically the same way with the
-generic N Rel that you are adding, that shouldn't be a problem.
+generic\_n\_rel that you are adding, that shouldn't be a problem.
 
 FCB: Dan, do you know what that feature is called?
 
@@ -1009,12 +975,12 @@ So I call it a partitive, or some kind of pre-nominal, or something
 or phrases that you want to undergo that conversion rule, those head
 values could be of this particular subtype, and nobody else could be.
 
-So by introducing multiple inheritance into the \[?\]head hierarchy, you
-can group a collection of head values, of whatever you sort you like
-\[muffled\]. And then a new rule can say that my daughter is something
-of that headtype, whatever unifies with that guy can come into this
-rule. And I do that rather than adding another feature into the feature
-structure, which I think (...)
+So by introducing multiple inheritance into the head type hierarchy, you
+can group a collection of head values, of whatever you like \[muffled\].
+And then a new rule can say that my daughter is something of that head
+type, whatever unifies with that guy can come into this rule. And I do
+that rather than adding another feature into the feature structure,
+which I think (...)
 
 ZZ: Similar to what Francis has suggested.
 
@@ -1043,7 +1009,7 @@ prepositions and post-positions, which might have a shared mother "AdP"
 or something.
 
 ZZ: Actually they are there. There is a PrepP and PostP. So maybe we
-should use PostP instead of PrepP.
+should use PostP instead of PrepP for DE.
 
 EMB: Yah.
 
@@ -1051,17 +1017,4 @@ Dan: You might be right.
 
 FCB: So we need to complicate our type hierarchy a little bit.
 
-Dan: Yah, you might be doing a little more specialising, but
-\[distortion\] playing with the type hierarchy both at the top level and
-\[...\] specialise \[...\]
-
-FCB: Thank you.
-
-ZZ: Ok, maybe we can wrap up now. Thank you everybody for spending so
-much time in discussing the issues that we have encountered, and there
-are a lot of very helpful suggestions, and definitely I have a lot to
-digest. So we will go back and implement the suggestion. Definitely, we
-are going to have more issues to be discussed later on as we continue
-with the phenomena in our list.
-
-FCB: That in no way constitutes volunteering to do the next VLAD. :wink:
+**Thanks to everyone who participated in this VLAD! :-)**
