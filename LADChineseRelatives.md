@@ -22,7 +22,7 @@ Thanks to our transcriber, Wang Wenjie!
 ZZ: Zhenzhen; FCB: Francis; EMB: Emily; LL: Liling; Ping: Ping Xue;
 Luis: Luis; Joanna: Joanna; Woodley: Woodley
 
-# Question 1: Is there a neater way to allow the head noun (modified by the relative clause) to be non-specified? Our existing implementation requires changes in many places with "SPR olist" constraint on the noun.
+### Question 1: Is there a neater way to allow the head noun (modified by the relative clause) to be non-specified? Our existing implementation requires changes in many places with "SPR olist" constraint on the noun.
 
 EMB: Regarding question you are posing. I would expect that the easier
 example is where the Rel. Cl. is closer to the head noun. So I'm
