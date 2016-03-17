@@ -13,7 +13,9 @@ broader range of DELPH-IN-internal applications, typically where it is
 desirable to ‘break down’ a full meaning representation into relevant,
 variable-free component pieces: designing so-called discriminants for
 semantics-based treebanking ([Oepen & Lønning,
-2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf)),
+2006](http://www.lrec-conf.org/proceedings/lrec2006/pdf/364_pdf.pdf);
+[Branco, et al.,
+2010](http://www.lrec-conf.org/proceedings/lrec2010/pdf/154_Paper.pdf)),
 for example; features encoding co-occurence of semantic predicates in
 parse disambiguation ([Toutanova, et al.,
 2002](http://bultreebank.org/proceedings/paper17.pdf); [Fujita, et al.,
