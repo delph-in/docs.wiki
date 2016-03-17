@@ -350,23 +350,21 @@ FCB: Ok. So that's a possible solution. It sort of saddens me, because
 the next thing is that we were trying to get rid of is the pumping rule,
 so...
 
-**Question 2**: can we remove bare-np-phrase rule and leave the
-referential indices unspecified? We might use ACE cleanup transfer rules
-to add quantifiers to nouns that did not have them.
+### Question 2: can we remove bare-np-phrase rule and leave the referential indices unspecified? We might use ACE cleanup transfer rules to add quantifiers to nouns that did not have them.
 
-EMB: Seems to be pushing something in the core compositonal semantics
+EMB: Seems to be pushing something in the core compositional semantics
 out into another process that has very powerful machinery.
 
 Dan: Play devil's advocate. Oepen has been playing a little bit with
-this stategy, to look for parts where this isn't true. I think it's at
-least worth exploring, Francis. You are making a very strong pediction
-that syntax will not tell you anything about what that bare quantifer
+this strategy, to look for parts where this isn't true. I think it's at
+least worth exploring, Francis. You are making a very strong prediction
+that syntax will not tell you anything about what that bare quantifier
 should be. But I think for the most part that is going to be true.
 
 What you're saying is, I'm going to hand you an MRS structure that isn't
 yet a real MRS, because it's still missing a number of quantifiers. And
 then you would say you know exactly what to do about those. Grab
-outermoot handle, and then attach the quantifier.
+outermost handle, and then attach the quantifier.
 
 Risky if you allow yourself to have scopal modifiers as adjectives.
 Something like "the alleged cat", or "the fake senator". If those build
@@ -384,7 +382,7 @@ with its quantifier. You take the label of that noun and put it into the
 QEQ into the restricter for its quantifier.
 
 That will work in the current grammar, where I don't allow scopal
-modifer over nominal phrases. But I really don't know it that's going to
+modifer over nominal phrases. But I really don't know if that's going to
 be defensible in the long run.
 
 Guy: What's the difficulty with saying "the alleged" or "the fake"?
@@ -398,7 +396,7 @@ the QEQ \[... overlapping voices\]
 
 If you only can do that if you know exactly how to get from the ARG0 to
 the handle. It's fine as long as it is inside single predication of the
-noum. But as soon as you allow other guys to intervene, how would you
+noun. But as soon as you allow other guys to intervene, how would you
 know what is your local information, say, I'm going to find out how far
 up that chain I have to go before I find the thing that's going to be in
 the restrictor of the quantifier?
@@ -408,7 +406,7 @@ I feel like I may be making it harder for people who...
 Guy: But can't you go from the ARG0 to find the predicate, and that has
 a label? Is it not enough?
 
-Dan: That's not the one that's going to be the in restrictor of a
+Dan: That's not the one that's going to be in the restrictor of a
 quantifier for something like "alleged cat", because it's "alledged"
 that outscopes the label of "cat", and \[audio distortion\]
 
@@ -416,7 +414,7 @@ Guy: Is this an analysis which is currently not in the ERG?
 
 Dan: That's correct. \[audio distortion\]
 
-Woodley(?): ERG will not handle "there was some alledged cat?"
+Woodley: ERG will not handle "there was some alledged cat?"
 
 Dan: I don't yet believe that that "alledged" is demonstrably a scopal
 modifier. I think there is a more interesting semantic effect going on
@@ -425,7 +423,7 @@ it's not just the same as what happens with the adverbs which have
 morphological similarity.
 
 EMB: I think a more compelling example of scopal nominal modifiers is
-things like "likely". The example I try to convince peoeple sometimes
+things like "likely". The example I try to convince people sometimes
 with is "The most likely winner of every medal was disqualified". And I
 think I can construct scope ambiguity that have "every" from "every
 medal" going between "likely" and "winner"
@@ -457,7 +455,7 @@ it's not really a syntactic phenomenon, almost.
 
 That's why doing it as a rule, where we are saying we have, as Dan said,
 a not quite complete MRS. We need quantifiers everywhere, and so I'm
-stepping into the nteresting issue of scopal modification.
+stepping into the interesting issue of scopal modification.
 
 Emily, you think it should be done by the core grammar.
 
@@ -468,8 +466,8 @@ monotonic composition.
 Guy: Why is it not monotonic if it is completely predictable?
 
 EMB: It's a sort of general HPSG thing where we do this in one
-processing step, from the string to the semantic representaion, so maybe
-"monotonic" is the wrong modifier there.
+processing step, from the string to the semantic representation, so
+maybe "monotonic" is the wrong modifier there.
 
 Guy: In a sense, this is what happens for events as well, because event
 variables are not quantified. And even if we want to map this onto
@@ -479,12 +477,12 @@ EMB: That's true. So we are already sort of occupying a half-way
 position here, so we could be filling them for the X-type (?) indices
 when they don't have a quantifier.
 
-Woodley(?): Is there any claim that MRSes for this langugae, in fact,
-have no need or right for it to have quantification in there, in the
-final MRS?
+Woodley: Is there any claim that MRSes for this langugae, in fact, have
+no need or right for it to have quantification in there, in the final
+MRS?
 
 FCB: It depends on what you consider the MRS to be. If we think of MRS
-as an underspcified representation of the semantics, then we could say,
+as an underspecified representation of the semantics, then we could say,
 maybe for Chinese, we would want to be able to specify the semantics
 even more. And if I was purely parsing Chinese and then generating
 Chinese again, I could probably go without filling in those quantifiers
@@ -492,17 +490,17 @@ at all.
 
 On the other hand, if you think of the MRS as something that should form
 a net, we have an idea of a well-formed MRS having these properties,
-then what we'd be creating when not well-formed MRS, so maybe we then
+then what we'd be creating are not well-formed MRS, so maybe we then
 need to distinguish between the super-underspecified MRS and the
 underspecified-to-this-level MRS. I don't know if we have names for
 those already.
 
--   EMB: We have been in this phase before, talking about
-    underspecification, and trying to come up with a name for it.
+EMB: We have been in this phase before, talking about
+underspecification, and trying to come up with a name for it.
 
 So, if it's just aesthetics, it seems to come down to whether you have a
 greater negative reaction to spindly trees or post-processing MRSes.
-Since I have no particular no attachment to the shape of trees, I am not
+Since I have no particular attachment to the shape of trees, I am not
 troubled by seeing the non-branching NP over N productions.
 
 FCB: I think we have colleagues who don't like them, I must admit. I
@@ -519,19 +517,19 @@ people who argued that the specifier is optional, and the grammar should
 reflect that. And I think we are not really reflecting that. We are
 saying, lots and lots of times, putting in the specifier is completely
 predictable and not very interesting, it's the second-most common rule
-in JACY. It doesn't seem to do anything interesitng. But all of these
-are aesthetic judgements, in a sense.
+in JACY. It doesn't seem to do anything interesing. But all of these are
+aesthetic judgements, in a sense.
 
-Woodley: Have you had the feeling that long sentneces cannot be parsed
+Woodley: Have you had the feeling that long sentences cannot be parsed
 because of its presence?
 
-FCB: No, it's not a very expensive rule. I feel we are doing somwthing
+FCB: No, it's not a very expensive rule. I feel we are doing something
 which is not very useful from the POV of representing Japanese. I guess
 a representation without these quantifiers is actually a better one in
 some sense.
 
 EMB: I think the discussion gets more interesting when we are talking
-about the more interestign quantifier predications. "Every", "some" and
+about the more interesting quantifier predications. "Every", "some" and
 "most" in the ESD(?) discussion, where we were trying to look into the
 inventory of what's the ERG, and there was quite a few, some of which I
 think are not actually species of quantifier, but some of them are.
@@ -554,28 +552,31 @@ FCB: Right. OK, then we'll go back and think.
 Partly, we'll need to do this before when we were co-indexing all the
 slash to get the right analysis. If we don't do that anymore, and there
 is less urgency, we may still play with it. One of these places where it
-would be nice ot have KLIN... lots of small changes in lots of places.
+would be nice to have cleaned... lots of small changes in lots of
+places.
 
 Do people still have enough energy to discuss One More Thing?
 
-??: Missed much of discussion due to connection.
+Ping: Missed much of discussion due to connection.
 
--   One thing which occurs to me about Chinese NP strucutre: keep in
+-   One thing which occurs to me about Chinese NP structure: keep in
     mind that NP structure allows classifiers. So, when we think about
     NP structures and also quantifiers, we have always to keep that in
     mind, and reserve some syntactic position for classifers, overt or
     not. FCB: Ok, thanks. Guy: Is that already currently happening in
-    the numeral classifier phrase? ??: Yeah.
+    the numeral classifier phrase? Ping: Yeah.
 
 FCB: Yeah. Currently, we treat the classifier, at least for sortal
 classifier, as that specifier positon in the noun phrase.
 
-??: Classifier will be filling that specifier position? Yes, I'll need
+Ping: Classifier will be filling that specifier position? Yes, I'll need
 to take a closer look and see.
 
 FCB: Yes. I'm sorry, this fragment we prepared today does not discuss
 that in a lot of detail. Maybe in the paper in HPSG, we put a bit more
 detail in that.
+
+### Question 3: can we use feature "LIGHT +" and "LIGHT -" to differentiate words and phrases?
 
 EMB: About feature LIGHT: the use of LIGHT is meant to distinguish those
 that can function as if they were just words, in the context of
