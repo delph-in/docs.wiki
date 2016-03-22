@@ -24,3 +24,9 @@ from the LAD (VLAD) sessions.
 
     -   Wednesday, March 1, 2016 at 00:00:00 UTC/GMT (Seattle 4pm (Tue),
         Singapore 8am, Berlin 1am)
+
+-   4th Session [Valence Change in the Grammar Matrix Customization
+    System](LADValenceChange), led by [ChrisCurtis](ChrisCurtis)
+
+    -   Wednesday, March 23, 2016 at 23:00:00 UTC/GMT (Seattle 4pm,
+        Singapore 7am (Thu), Berlin 12am (Thu))
