@@ -129,7 +129,7 @@ causative:
                   [ "_cause_v_2_rel" LBL: h14 ARG0: e15 ARG1: x16 [ PNG 2sg ] ARG2: x12 ARG3: h17 ] >
           HCONS: < h6 qeq h3 h1 qeq h14 h13 qeq h8 h17 qeq 11 > ]
 
-### Building Blocks
+## Building Blocks
 
 Given this data, it appears that to implement the causative in Lakota we
 need two operations (and so two implementing rules):
