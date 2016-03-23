@@ -152,7 +152,7 @@ For Japanese, we need same two elements needed for Lakota, plus a third:
 
 -   Addition of a subject argument
 
--   Addition of a copal predication
+-   Addition of a scopal predication
 
 -   **Change of case frame**
 
