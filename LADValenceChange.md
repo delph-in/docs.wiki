@@ -1,10 +1,10 @@
 ## Preliminaries
 
 My current work is on adding a valence change library to the Grammar
-matrix customization system. The approach I'm investigating is providing
-rule components (building blocks) that are applicable
-cross-linguistically, which the grammar engineer can assemble into full
-rules using the customization system.
+Matrix customization system (Bender et al., 2010). The approach I'm
+investigating is providing rule components (building blocks) that are
+applicable cross-linguistically, which the grammar engineer can assemble
+into full rules using the customization system.
 
 Ultimately the library will support valence-decreasing operations and
 valence-increasing operations; for the purpose of this session I'm
@@ -57,6 +57,8 @@ corresponding MRSes:
                   ["_cause_v_2_rel" LBL: h11 ARG0: e10 ARG1: x12 [ PNG 2sg ] ARG2: x9 ARG3: h13 ] >
           HCONS: < h6 qeq h3 h1 qeq h11 h13 qeq h8> ]
 
+(Ullrich, 2011)
+
 (NB. For convenience in this discussion I use English lemmas for PRED
 values.)
 
@@ -94,6 +96,8 @@ affix *-yA*, as here:
                   [ "_cause_v_1_rel" LBL: h11 ARG0: e10 ARG1: x12 [ PNG 1sg ] ARG2: h13 ] >
           HCONS: < h6 qeq h3 h1 qeq h11 h13 qeq h8 > ]
 
+(Van Valin, 1977)
+
 *-yA* exists in mostly-complementary distribution with the "instrumental
 causative" (Rood and Taylor, 1996) prefix *yu-*:
 
@@ -110,6 +114,8 @@ instances, both forms are possible, giving contrastive meanings:
         Ø-ská                 Ø-Ø-ská-yA                             Ø-Ø-yu-ská
         3SG.P-be.white        3SG.P-3SG.A-be.white-CAUS.INTR         3SG.P-3SG.A-CAUS.INTR-be.white
         "It is white"         "He painted it white"                  "He cleansed it" 
+
+(Ullrich, 2011)
 
 #### All Together Now
 
@@ -147,6 +153,8 @@ in Japanese:
      b. Aoki-ga  Suzuki-ni  keeki-o  tabesaseta
         Aoki-NOM Suzuki-DAT cake-ACC eat.CAUS.PST 
         "Aoki made Suzuki eat the cake."
+
+(Sag et al., 2003)
 
 For Japanese, we need same two elements needed for Lakota, plus a third:
 
@@ -301,3 +309,23 @@ matter?
 **Q6:** In my implemented Lakota grammar, statives inherit from
 intransitive-lex-item (and therefore basic-one-arg-no-hcons); given the
 possibility of transitivization, does this analysis make sense?
+
+### References
+
+-   Bender, E. M., Drellishak, S., Fokkens, A., Poulson, L., &
+    Saleem, S. (2010) Grammar customization. *Research on Language &
+    Computation*, *8*(1), 23-72.
+
+-   Rood, D. S., & Taylor, A. R. (1996) Sketch of Lakhota, a Siouan
+    language. In *Handbook of North American Indians* (Vol. 17, pp.
+    440-82). Washington, DC: Smithsonian Institution.
+
+-   Sag, I. A., Wasow, T., and Bender, E.M. (2003) *Syntactic Theory: A
+    Formal Introduction.* Stanford, CA: CSLI.
+
+-   Ullrich, J. (2011) *New Lakota Dictionary* (2nd ed.). Bloomington,
+    IN: Lakota Language Consortium.
+
+-   Van Valin, R. D. (1977) Aspects of Lakhota Syntax: A Study of
+    Lakhota (Teton Dakota) Syntax and Its Implications for Universal
+    Grammar (Doctoral dissertation). University of California, Berkeley.
