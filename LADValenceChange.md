@@ -15,7 +15,7 @@ from Lakota.
 
 Lakota is a language in the Siouan family, spoken in conjunction with
 its mutually-intelligible siblings Eastern Dakota (Santee-Sisseton) and
-Western Dakota (Yankton-Yakntonai) dialects, by approximately 2,000
+Western Dakota (Yankton-Yanktonai) dialects, by approximately 2,000
 speakers in the United States and Canada, with the largest populations
 in North and South Dakota.
 
