@@ -76,7 +76,8 @@ at Stanford University:
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
--   [AlexLascarides](AlexLascarides)
+-   [AlexLascarides](AlexLascarides) June 16-20, probably, but will need
+    to miss some sessions
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
 
