@@ -211,7 +211,7 @@ bit of compactness and readability for additional information content.
         _bark_v_1<27:32> ARG1 named<0:6>(Abrams)  
       }
 
-# Serialization in AMR Syntax
+# Alternative Serializations
 
 The EDS graphs are formally (if not necessarily linguistically) very
 similar to [Abstract Meaning Representation](http://amr.isi.edu/) (AMR),
@@ -237,10 +237,31 @@ AMRs, where the top node is at the root of the tree, and inverse roles
 
 Note that in AMR serialization the characterization pointers are
 rendered as a pseudo-role :lnk, and the variable property information
-(e.g. tense and number) is lost. Furthermore, the ‘inlining’ of nodes
-into a tree-shaped dominance structure is similar in nature to the test
-for graph connectivity discussed below; graph fragments not reachable
-from the top node will not be included in AMR-style serialization.
+(e.g. tense and number) is (currently) omitted. Furthermore, the
+‘inlining’ of nodes into a tree-shaped dominance structure is similar in
+nature to the test for graph connectivity discussed below; graph
+fragments not reachable from the top node will not be included in
+AMR-style serialization.
+
+Finally, EDS graphs can also be serialized in JSON (to support an
+emerging RESTful interface to the ERG on-line demonstrator), where the
+top-level structure is an object (i.e. associative array) with
+properties top and nodes. The set of nodes, in turn, is encoded as an
+object indexed by node identifiers. Each node has properties label,
+(optional) lnk, (optional carg) and edges; outgoing edges, finally, are
+encoded as an object indexed by role names (i.e. edge labels), with node
+identifiers as their values. Variable properties originally contributed
+by the distinguished variable corresponding to each node are (currently)
+not rendered in the JSON serialization. For example (for the input
+*Abrams snored.*):
+
+      {"top": "e3",
+       "nodes": {
+         "_1": {"label": "proper_q", "lnk": "<0:6>", "edges": {"BV": "x6"}},
+         "x6": {"label": "named", "lnk": "<0:6>", "carg": "Abrams", "edges": {}},
+         "e3": {"label": "_snore_v_1", "lnk": "<7:14>", "edges": {"ARG1": "x6"
+
+}}}}
 
 # Graph Connectivity
 
