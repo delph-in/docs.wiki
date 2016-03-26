@@ -52,3 +52,14 @@ pieces of information:
 -   derivation: json (default), udf, or null
 
 -   eds: json (default), native, or null
+
+# Usage Example in Python
+
+The following code snippets exemplify how to connect to the RESTful
+parsing service using Python 2.6 or upwards.
+
+    import urllib, json
+    base = "http://erg.delph-in.net/rest/0.9/parse"
+    input = urllib.quote("Have her report on my desk!")
+    fd = urllib.urlopen("%s?nresults=5&derivation=null&input=%s" % (base, input))
+    json.load(fd)
