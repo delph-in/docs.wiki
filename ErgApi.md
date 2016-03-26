@@ -27,7 +27,7 @@ number of distinct readings and overall parsing time), as well as an
 array of *result* structures. At present, two perspectives on each
 parsing result are provided by default: its *derivation* tree (e.g. the
 full recipe for deriving this analysis; see the
-[ItsdbDerivation](/ItsdbDerivation) page) and a simplification of the
+[ItsdbDerivations](ItsdbDerivations) page) and a simplification of the
 associated semantics as an *Elementary Dependency Structure* (EDS; see
 the [EdsTop](EdsTop) page for background).
 
@@ -49,6 +49,6 @@ pieces of information:
 
 -   nresults: *integer* (default: 1)
 
--   derivation: json (default), tsdb, or null
+-   derivation: json (default), udf, or null
 
 -   eds: json (default), native, or null
