@@ -259,9 +259,7 @@ not rendered in the JSON serialization. For example (for the input
        "nodes": {
          "_1": {"label": "proper_q", "lnk": "<0:6>", "edges": {"BV": "x6"}},
          "x6": {"label": "named", "lnk": "<0:6>", "carg": "Abrams", "edges": {}},
-         "e3": {"label": "_snore_v_1", "lnk": "<7:14>", "edges": {"ARG1": "x6"
-
-}}}}
+         "e3": {"label": "_snore_v_1", "lnk": "<7:14>", "edges": {"ARG1": "x6"}}​}}
 
 # Graph Connectivity
 
