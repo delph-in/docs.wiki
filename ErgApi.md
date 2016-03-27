@@ -47,11 +47,13 @@ pieces of information:
 
 # Parameterizing the Parser
 
--   nresults: *integer* (default: 1)
+-   results: *integer* (default: 1)
 
 -   derivation: json (default), udf, or null
 
 -   eds: json (default), native, or null
+
+-   filter:
 
 # Usage Example in Python
 
