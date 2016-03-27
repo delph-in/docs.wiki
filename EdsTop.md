@@ -244,16 +244,17 @@ fragments not reachable from the top node will not be included in
 AMR-style serialization.
 
 Finally, EDS graphs can also be serialized in JSON (to support an
-emerging RESTful interface to the ERG on-line demonstrator), where the
-top-level structure is an object (i.e. associative array) with
-properties top and nodes. The set of nodes, in turn, is encoded as an
-object indexed by node identifiers. Each node has properties label,
-(optional) lnk, (optional carg) and edges; outgoing edges, finally, are
-encoded as an object indexed by role names (i.e. edge labels), with node
-identifiers as their values. Variable properties originally contributed
-by the distinguished variable corresponding to each node are (currently)
-not rendered in the JSON serialization. For example (for the input
-*Abrams snored.*):
+emerging RESTful interface to the ERG on-line demonstrator; see the
+[ErgApi](ErgApi) page), where the top-level structure is an object (i.e.
+associative array) with properties top and nodes. The set of nodes, in
+turn, is encoded as an object indexed by node identifiers. Each node has
+properties label, (optional) lnk, (optional carg) and edges; outgoing
+edges, finally, are encoded as an object indexed by role names (i.e.
+edge labels), with node identifiers as their values. Variable properties
+and the variable type originally contributed by the distinguished
+variable corresponding to each node are rendered as type and properties
+components in the JSON serialization. For example (for the input *Abrams
+snored.*):
 
       {"top": "e3",
        "nodes": {
