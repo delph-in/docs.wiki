@@ -32,12 +32,13 @@ associated semantics as an *Elementary Dependency Structure* (EDS; see
 the [EdsTop](EdsTop) page for background).
 
 For example, the query
-<http://erg.delph-in.net/rest/0.9/parse?input=Abrams%20arrived.> will
-request the on-line service to parse the string *Abrams arrived.* (note
-how some special characters, including whitespace, in the input need to
-be [percent-encoded](https://en.wikipedia.org/wiki/Percent-encoding)).
-The JSON document returned for this query will include the following
-pieces of information:
+<http://erg.delph-in.net/rest/0.9/parse?derivation=json&input=Abrams%20arrived.>
+will request the on-line service to parse the string *Abrams arrived.*
+Note how some special characters, including whitespace, in the input
+need to be
+[percent-encoded](https://en.wikipedia.org/wiki/Percent-encoding). The
+JSON document returned for this query will include the following pieces
+of information:
 
       {"readings": 1, "tcpu": 0.05,
        "results":
@@ -47,21 +48,24 @@ pieces of information:
 
 # Parameterizing the Parser
 
--   results: *integer* (default: 1)
+-   results: *integer* (default: 1) [Usage
+    Example](http://erg.delph-in.net/rest/0.9/parse?results=2&input=Abrams%20ate%20pizza%20with%20tuna.)
 
 -   time (tbd)
 
 -   roots (tbd)
 
--   derivation: json (default), udf, or null
+-   derivation: json, udf, or null (default)
 
 -   mrs (tbd)
 
 -   eds: json (default), native, latex, or null
 
--   properties (tbd)
+-   properties json (default) or null [Usage
+    Example](http://erg.delph-in.net/rest/0.9/parse?properties=null&input=Abrams%20arrived.)
 
--   filter:
+-   filter: *regular expression* (default: null) [Usage
+    Example](http://erg.delph-in.net/rest/0.9/parse?filter=%5E%5B%5E_%5D.%2A_q%24%7C%5Efocus_d%24%7C%5Eparg_d%24&input=Pizza,%20Abrams%20ate.)
 
 # Usage Example in Python
 
