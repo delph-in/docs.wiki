@@ -25,8 +25,8 @@ to analyze. The HTTP response will be of type application/json and will
 contain some high-level statistics about the parsing process (e.g. the
 number of distinct readings and overall parsing time), as well as an
 array of *result* structures. At present, two perspectives on each
-parsing result are provided by default: its *derivation* tree (e.g. the
-full recipe for deriving this analysis; see the
+parsing result are available (with more in the making): its *derivation*
+tree (e.g. the full recipe for deriving this analysis; see the
 [ItsdbDerivations](ItsdbDerivations) page) and a simplification of the
 associated semantics as an *Elementary Dependency Structure* (EDS; see
 the [EdsTop](EdsTop) page for background).
