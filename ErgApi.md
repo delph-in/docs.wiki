@@ -49,9 +49,17 @@ pieces of information:
 
 -   results: *integer* (default: 1)
 
+-   time (tbd)
+
+-   roots (tbd)
+
 -   derivation: json (default), udf, or null
 
--   eds: json (default), native, or null
+-   mrs (tbd)
+
+-   eds: json (default), native, latex, or null
+
+-   properties (tbd)
 
 -   filter:
 
