@@ -19,9 +19,9 @@ creating their own installation of the DELPH-IN software stack.
 # A First Example
 
 In a nutshell, the API is accessed through HTTP GET requests to the
-following base URI: <http://erg.delph-in.net/rest/0.9/parse>. There is
-one required parameter, named input, to provide a string for the parser
-to analyze. The HTTP response will be of type application/json and will
+following base URI: http://erg.delph-in.net/rest/0.9/parse. There is one
+required parameter, named input, to provide a string for the parser to
+analyze. The HTTP response will be of type application/json and will
 contain some high-level statistics about the parsing process (e.g. the
 number of distinct readings and overall parsing time), as well as an
 array of *result* structures. At present, two perspectives on each
