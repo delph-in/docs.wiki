@@ -79,3 +79,15 @@ parsing service using Python 2.6 or upwards.
     item = json.load(fd)
     eds = item["results"][0]["eds"]
     eds["nodes"][eds["top"]]["label"]
+
+# Known Limitations
+
+As of Easter 2016, there are still a few necessary pieces missing in the
+interface, including (a) the ability to return full MRS structures (in
+JSON); error reporting in case of parse failures (e.g. due to resource
+limitations or lexical gaps); and (c) more control over resource usage
+(and sensible ceilings) and the choice of grammar start symbols (and
+maybe the use of generic lexical entries). Once these basic additions
+are in place, one could speculate about provding additional methods, for
+example POSTing a structure (like an MRS or EDS) to convert to
+additional output views, or of course invoking sentence realization.
