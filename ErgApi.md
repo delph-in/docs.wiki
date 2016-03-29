@@ -11,10 +11,10 @@ Oslo](http://www.mn.uio.no/ifi/english/research/groups/ltg/), and
 processing results will be returned in machine-readable form to the
 requester.
 
-As of Easter 2016, this service is still under development and has not
-been broadly tested. The following terse sections aim to provide minimal
-documentation to users who might want to obtain ERG parses without
-creating their own installation of the DELPH-IN software stack.
+This service is still under development and has not been broadly tested.
+The following terse sections aim to provide minimal documentation to
+users who might want to obtain ERG parses without creating their own
+installation of the DELPH-IN software stack.
 
 # A First Example
 
