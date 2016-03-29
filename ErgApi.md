@@ -84,13 +84,15 @@ parsing service using Python 2.6 or upwards.
 
 As of Easter 2016, there are still a few necessary pieces missing in the
 interface, including (a) the ability to return full MRS structures (in
-JSON); error reporting in case of parse failures (e.g. due to resource
-limitations or lexical gaps); and (c) more control over resource usage
-(and sensible ceilings) and the choice of grammar start symbols (and
-maybe the use of generic lexical entries). Once these basic additions
-are in place, it would be nice if user uptake were to call for bandwidth
-limitation mechanisms (which would be easy to enforce in the proxy
-server). More contentfully, one could also speculate about providing
-additional methods, for example POSTing a structure (like an MRS or EDS)
-for conversion to additional output views, or of course invoking
-sentence realization.
+JSON); (b) inclusion of abbreviatory syntactic category labels (from the
+templates provided by the grammar); (c) exposing LaTeX serializations
+where applicable (and available today); (d) error reporting in case of
+parse failures (e.g. due to resource limitations or lexical gaps); and
+(e) more control over resource usage (and sensible ceilings) and the
+choice of grammar start symbols (and maybe the use of generic lexical
+entries). Once these basic additions are in place, it would be nice if
+user uptake were to call for bandwidth limitation mechanisms (which
+would be easy to enforce in the proxy server). More contentfully, one
+could also speculate about providing additional methods, for example
+POSTing a structure (like an MRS or EDS) for conversion to additional
+output views, or of course invoking sentence realization.
