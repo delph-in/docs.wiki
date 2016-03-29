@@ -49,8 +49,6 @@ compact version of the scripts in the /static folder of Galaxy.
 
     sudo yum install npm 
 
-    sudo npm install 
-
     sudo npm install -g grunt grunt-cli
 
 ## Slurm
@@ -94,7 +92,7 @@ additional parameter working directory.
 
     cd drmaa
 
-    yum install  ragel-6.6-2.3.x86_64.rpm
+    yum install ragel-6.6-2.3.x86_64.rpm
 
     cd  slurm-drmaa-1.0.6
 
