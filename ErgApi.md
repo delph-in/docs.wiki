@@ -55,6 +55,8 @@ of information:
 
 -   roots (tbd)
 
+-   generics: all (default) or null
+
 -   derivation: json, udf, or null (default)
 
 -   mrs (tbd)
