@@ -47,8 +47,8 @@ at Stanford University:
 
 -   [ClaireGardent](/ClaireGardent)
 
--   [MichaelGoodman](MichaelGoodman) - June 16-20 (I hope.. Will there
-    be shade in this spot in 7 months?)
+-   [MichaelGoodman](MichaelGoodman) - June 16-20 (unsure about the
+    16th)
 
 -   [PetterHaugereid](PetterHaugereid)
 
