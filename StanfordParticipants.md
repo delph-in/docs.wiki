@@ -159,3 +159,5 @@ at Stanford University:
 -   [OlgaZamaraeva](OlgaZamaraeva) - June 16-20
 
 -   [YiZhang](YiZhang)
+
+-   [LaurieDermer](/LaurieDermer) - June 16-20
