@@ -48,6 +48,8 @@ of information:
 
 # Parameterizing the Parser
 
+-   analyses: *integer* (default 100)
+
 -   results: *integer* (default: 1) [Usage
     Example](http://erg.delph-in.net/rest/0.9/parse?results=2&input=Abrams%20ate%20pizza%20with%20tuna.)
 
@@ -59,9 +61,9 @@ of information:
 
 -   derivation: json, udf, or null (default)
 
--   mrs (tbd)
+-   mrs: json, simple, latex, or null (default)
 
--   eds: json (default), native, latex, or null
+-   eds: json, native, latex, or null (default)
 
 -   properties json (default) or null [Usage
     Example](http://erg.delph-in.net/rest/0.9/parse?properties=null&input=Abrams%20arrived.)
