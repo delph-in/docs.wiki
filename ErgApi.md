@@ -65,7 +65,7 @@ of information:
 
 -   eds: json, native, latex, or null (default)
 
--   properties json (default) or null [Usage
+-   properties: json (default) or null [Usage
     Example](http://erg.delph-in.net/rest/0.9/parse?properties=null&input=Abrams%20arrived.)
 
 -   filter: *regular expression* (default: null) [Usage
