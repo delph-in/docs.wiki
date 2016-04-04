@@ -90,11 +90,13 @@ As of Easter 2016, there are still a few necessary pieces missing in the
 interface, including (a) inclusion of abbreviatory syntactic category
 labels (from the templates provided by the grammar); (b) error reporting
 in case of parse failures (e.g. due to resource limitations or lexical
-gaps); and (c) more control over resource usage (and sensible ceilings)
-and the choice of grammar start symbols. Once these basic additions are
-in place, it would be nice if user uptake were to call for bandwidth
-limitation mechanisms (which will be easy to enforce in the proxy
-server). More contentfully, one could also speculate about providing
-additional methods, for example POSTing a structure (like an MRS or EDS)
-for conversion to additional output views, or of course invoking
-sentence realization.
+gaps); (c) more control over resource usage (and sensible ceilings) and
+the choice of grammar start symbols; and (d) inclusion of additional
+information from the [\[incr tsdb()\]](http://www.delph-in.net/itsdb)
+result structure, for example initial and internal tokenization. Once
+these basic additions are in place, it would be nice if user uptake were
+to call for bandwidth limitation mechanisms (which will be easy to
+enforce in the proxy server). More contentfully, one could also
+speculate about providing additional methods, for example POSTing a
+structure (like an MRS or EDS) for conversion to additional output
+views, or of course invoking sentence realization.
