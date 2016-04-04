@@ -7,7 +7,9 @@ et al., 2005).
 
 ## Online Demo
 
-Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra/). You
+Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra/)
+(temporary server:
+[Demophin](http://chimpanzee.ling.washington.edu/demophin/indra/)). You
 can parse simple sentences such as "Adi tidur di sini" (*Adi sleeps
 here*) and "Adi mengejar Budi" (*Adi chases Budi*).
 
