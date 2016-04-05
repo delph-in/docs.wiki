@@ -24,12 +24,14 @@ required parameter, named input, to provide a string for the parser to
 analyze. The HTTP response will be of type application/json and will
 contain some high-level statistics about the parsing process (e.g. the
 number of distinct readings and overall parsing time), as well as an
-array of *result* structures. At present, two perspectives on each
+array of *result* structures. At present, three perspectives on each
 parsing result are available (with more in the making): its *derivation*
 tree (e.g. the full recipe for deriving this analysis; see the
-[ItsdbDerivations](ItsdbDerivations) page) and a simplification of the
-associated semantics as an *Elementary Dependency Structure* (EDS; see
-the [EdsTop](EdsTop) page for background).
+[ItsdbDerivations](ItsdbDerivations) page), an underspecified
+logical-form meaning representation in *Minimal Recursion Semantics*
+(MRS; see the [ErgSemantics](ErgSemantics) page for background), and a
+simplification of the semantics as an *Elementary Dependency Structure*
+(EDS; see the [EdsTop](EdsTop) page for background).
 
 For example, the query
 <http://erg.delph-in.net/rest/0.9/parse?derivation=json&input=Abrams%20arrived.>
@@ -43,8 +45,7 @@ of information:
       {"readings": 1, "tcpu": 0.05,
        "results":
        [{"result-id": 0,
-         "derivation": [...]
-         "eds": [...]}]}
+         "derivation": { … }}]}
 
 # Parameterizing the Parser
 
