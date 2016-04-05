@@ -31,7 +31,7 @@ at Stanford University:
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ChrisCurtis](ChrisCurtis)
+-   [ChrisCurtis](ChrisCurtis) - June 16-20
 
 -   [LaurieDermer](/LaurieDermer)
 
