@@ -99,15 +99,21 @@ differentiates non-scopal modification from other predicate-argument
 relations. However, label sharing between two predications is not a
 sufficient condition to determine non-scopal modification: although it
 is rare in current ERG analyses, it is possible for a predicate to take
-a non-scopal, non-quantified argument, as is the case, for example, in
-the 1214 analysis of a complex temporal expression like *\[at\] four
+a non-scopal, unquantified argument, as is the case, for example, in the
+1214 analysis of a complex temporal expression like *\[at\] four
 thirty*:
 
       h:numbered_hour(4)[ARG0 x, ARG1 i]
       h:card(30)[ARG0 i]
 
-The shared scopal position is illustrated by the contrast between the
-following examples:
+A similar configuration would arise if nominal arguments like pronouns
+or proper names were analyzed as unquantified (and the rules of MRS
+composition mandate the label sharing between the semantic head and its
+argument in such cases).
+
+The shared scopal position (of non-scopal modifiers as well as
+non-scopal, unquantified arguments) is illustrated by the contrast
+between the following examples:
 
 -   All white cats are deaf.
 -   All deaf cats are white.
