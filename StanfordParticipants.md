@@ -15,7 +15,7 @@ at Stanford University:
 
 -   [EmilyBender](EmilyBender) - June 16-20
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) - June 16-20
 
 -   [AntonioBranco](AntonioBranco)
 
