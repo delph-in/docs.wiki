@@ -1,7 +1,7 @@
 # Background
 
 Most LAP development happens on locally installed instances, e.g.
-‘private’ laptop or desktop. The instructions on this page are intended
+‘private’ laptops or desktop. The instructions on this page are intended
 to support developers in creating their own instance. Over time, we hope
 the same recipe will be applicable for the ‘deployment’ (on a new
 system) requirement that is part of certification as a CLARIN ‘A
@@ -24,9 +24,9 @@ To maximally isolate LAP development from other activities, we recommend
 creation of a separate account; in the notes below, we assume the user
 laportal with its home directory in /home/laportal/. When installing
 into a different target directory, some of the path names given below
-*and* coded into the LAP-customized Galaxy code will need to be adapted.
-Alternatively, it might be possible to ‘mimic’ the directory structure
-below through a set of symbolic links in /home/laportal/.
+*and* coded into the LAP-customized Galaxy configuration will need to be
+adapted. Alternatively, it might be possible to ‘mimic’ the directory
+structure below through a set of symbolic links in /home/laportal/.
 
 # MongoDB
 
