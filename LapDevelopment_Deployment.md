@@ -33,22 +33,21 @@ structure below through a set of symbolic links in /home/laportal/.
 As a prerequisite to LAP installation, there must be a MongoDB database
 available for access by the LAP user. Some notes on how MongoDB is
 configured on the LAP servers is available on the
-LapDevelopment/MongoDB, but for local installations
+[LapDevelopment/MongoDB](LapDevelopment_MongoDB) page, but for local
+installations the following might just work
 
--   Install MongoDB via your package manager, e.g.
+Install MongoDB via your package manager, e.g.
 
-          yum -y install mongodb-server
+      yum -y install mongodb-server
 
--   Confirm that the database directory (/var/lib/mongodb/ by default)
-    is available;
+Confirm that the database directory (/var/lib/mongodb/ by default) is
+available and, optionally, review MongoDB settings (e.g. in
+/etc/mongodb.conf and /etc/sysconfig/mongod).
 
--   Optionally, review MongoDB settings (e.g. in /etc/mongodb.conf and
-    /etc/sysconfig/mongod);
+Start the server and optionally enable automated start-up, e.g.
 
--   Start the server and optionally enable automated start-up, e.g.
-
-          systemctl start mongod
-          systemctl enable mongod
+      /etc/init.d/mongod start
+      chkconfig mongod on
 
 By default, MongoDB initially allocates database space relatively
 generously (at around three gigabytes, it appears). If disk space is at
