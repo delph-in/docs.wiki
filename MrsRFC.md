@@ -273,11 +273,75 @@ does not.
   48   attribute hreln { "qeq" | "lheq" | "outscopes" }
   49 }
   50 Icons = element icons {
-  51   element iarg1 { Var },
-  52   element iarg2 { Var },
+  51   element left { Var },
+  52   element right { Var },
   53   attribute ireln { text }
   54 }
 ```
+
+#### MRS-JSON
+
+The development of the [REST API](ErgApi) called for JSON serializations
+of many formats. Here is the JSON serialization of MRS. Since there is
+not a good schema format for JSON data, the following is an example JSON
+instance for "It is Abrams that the dog barked at.".
+
+**Non-final**
+
+The MRS-JSON is currently being discussed and this definition should not
+be taken as final (including the name).
+
+```
+   1 {
+   2   "top": "h0",
+   3   "index": "e2",
+   4   "relations": [
+   5     {"predicate": "proper_q", "label": "h4", "lnk": {"from": 6, "to": 12},
+   6       "ARG0": "x5", "BODY": "h7", "RSTR": "h6"},
+   7     {"predicate": "named", "label": "h8", "lnk": {"from": 6, "to": 12},
+   8       "ARG0": "x5", "CARG": "\"Abrams\""},
+   9     {"predicate": "_the_q", "label": "h10", "lnk": {"from": 13, "to": 16},
+  10       "ARG0": "x11", "BODY": "h13", "RSTR": "h12"},
+  11     {"predicate": "_dog_n_1", "label": "h14", "lnk": {"from": 17, "to": 20},
+  12       "ARG0": "x11"},
+  13     {"predicate": "_bark_v_1", "label": "h1", "lnk": {"from": 21, "to": 27},
+  14       "ARG0": "e15", "ARG1": "x11"},
+  15     {"predicate": "_at_p_temp", "label": "h1", "lnk": {"from": 28, "to": 31},
+  16       "ARG0": "e16", "ARG1": "e15", "ARG2": "x5"}
+  17   ],
+  18   "constraints": [
+  19     {"relation": "qeq", "high": "h0", "low": "h1"},
+  20     {"relation": "qeq", "high": "h6", "low": "h8"},
+  21     {"relation": "qeq", "high": "h12", "low": "h14"},
+  22     {"relation": "focus", "left": "e15", "right": "x5"}
+  23   ]
+  24   "variables": {
+  25     "h0": {"type": "h"},
+  26     "h1": {"type": "h"},
+  27     "e2": {"type": "e", "PROG": "-", "SF": "prop", "TENSE": "pres", "PERF": "-", "MOOD": "indicative"},
+  28     "h4": {"type": "h"},
+  29     "x5": {"NUM": "sg", "IND": "+", "type": "x", "PERS": "3"},
+  30     "h6": {"type": "h"},
+  31     "h7": {"type": "h"},
+  32     "h8": {"type": "h"},
+  33     "h10": {"type": "h"},
+  34     "x11": {"NUM": "sg", "IND": "+", "type": "x", "PERS": "3"},
+  35     "h12": {"type": "h"},
+  36     "h13": {"type": "h"},
+  37     "h14": {"type": "h"},
+  38     "e15": {"MOOD": "indicative", "SF": "prop", "type": "e", "TENSE": "past"},
+  39     "e16": {"type": "e", "PROG": "-", "SF": "prop", "TENSE": "untensed", "PERF": "-", "MOOD": "indicative"},
+  40   },
+  41 }
+```
+
+Note the following:
+
+-   the short-form of predicates is used
+-   variable sort and properties are in a mapping called "variables"
+-   HCONS and ICONS are combined in a "constraints" list
+-   both properties and arguments are distinguished from structural
+    elements in the same context by the use of upper-case keys
 
 #### Indexed MRS
 
