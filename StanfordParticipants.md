@@ -27,7 +27,7 @@ at Stanford University:
 
 -   [AnnCopestake](AnnCopestake)
 
--   [JoshuaCrowgey](JoshuaCrowgey)
+-   [JoshuaCrowgey](JoshuaCrowgey) - June 16-19
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
