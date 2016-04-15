@@ -216,11 +216,13 @@ bit of compactness and readability for additional information content.
 The EDS graphs are formally (if not necessarily linguistically) very
 similar to [Abstract Meaning Representation](http://amr.isi.edu/) (AMR),
 and it is straightforward to serialize the bulk of the information in an
-EDS in AMR syntax. For cross-framework interoperability, the EDS
-implementation in Common Lisp supports (trivial) conversion of EDS
-graphs into the tree-like format (with node re-entrancies, as needed) of
-AMRs, where the top node is at the root of the tree, and inverse roles
-(like, for example, ARG1-of) serve to indicate incoming edges to nodes:
+EDS in AMR syntax (we are grateful to [MichaelGoodman](MichaelGoodman),
+who inspired this serialization option). For cross-framework
+interoperability, the EDS implementation in Common Lisp supports
+(trivial) conversion of EDS graphs into the tree-like format (with node
+re-entrancies, as needed) of AMRs, where the top node is at the root of
+the tree, and inverse roles (like, for example, ARG1-of) serve to
+indicate incoming edges to nodes:
 
       # ::id 20209013
       # ::snt A similar technique is almost impossible to apply to other crops.
