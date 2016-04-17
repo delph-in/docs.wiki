@@ -161,3 +161,5 @@ at Stanford University:
 -   [YiZhang](YiZhang)
 
 -   [LaurieDermer](/LaurieDermer) - June 16-20
+
+-   [DavidInman](/DavidInman) - June 16-19
