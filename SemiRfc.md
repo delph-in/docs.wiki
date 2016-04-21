@@ -12,31 +12,32 @@ structures output by the grammar, and may include a number of sections:
 -   (ges?)
 -   (types?)
 
-Additionally, a variable property mapping (VPM) is a component
-considered part of the SEM-I.
-
 SEM-Is can be useful for validating the semantic output of grammars
 without having to load the entire grammar.
 
+Although the variable property mapping(s) (VPM) defined by a grammar are
+not technically part of the SEM-I, there is a strong connection,
+nevertheless, seeing as the default VPM should map into the property
+names and values defined in the SEM-I.
+
 ## .smi file syntax
 
-The .smi files (e.g. erg.smi, core.smi) are pseudo-TDL files. Here's a
-descriptive example:
+The .smi files (e.g. erg.smi, hierarchy.smi etc.) use a simplified
+(non-TDL) syntax to characterize notions of inheritance (e.g.
+specializations of predicates) and appropriateness (e.g. the frame of
+arguments and associated value constraints associated with each
+predicate). Here's a descriptive example:
 
 ```
    1 ; comments begin with semicolons
    2 
    3 signature:  ; sections begin at column 0 and are followed by a colon
-   4   ; definitions are indented by 2 spaces
-   5   u := top.  ; definition syntax depends on the section
+   4   ; definitions (by convention) are indented
+   5   i < u.  ; definition syntax depends on the section
    6   ;...
    7 
-   8 properties:  ; the next section begins at column 0 again
-   9   DIV [x] : bool
-  10   ;...
-  11 
-  12 include: core.smi  ; external files can be included
-  13 ; sections in included files are merged with sections in the main file
+   8 include: core.smi  ; external files can be included
+   9 ; sections in included files are merged with sections in the main file
 ```
 
 ## Proposal based on discussion at the Abbey on 2013-08-28
