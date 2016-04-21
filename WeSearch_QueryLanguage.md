@@ -59,8 +59,8 @@ The logical operators can only be used *between* nodes, i.e. not
 
 # Open Questions
 
-What to do about parameterized predicates, e.g. named("Abrams");
-possibly we can re-purpose the parentheses within the node description.
+What to do about parameterized predicates, e.g. named(Abrams); possibly
+we can re-purpose the parentheses within the node description.
 
 What to do about case distinctions? Ideally, we would like matching of
 node and role labels to not be case-sensitive (but parameters like
