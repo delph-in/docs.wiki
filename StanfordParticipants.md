@@ -41,7 +41,7 @@ at Stanford University:
 
 -   [DanFlickinger](DanFlickinger) - June 16-20
 
--   [AntskeFokkens](AntskeFokkens) - June 16-20 (probably)
+-   [AntskeFokkens](AntskeFokkens) - June 16-20
 
 -   [SanaeFujita](/SanaeFujita)
 
