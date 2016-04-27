@@ -130,7 +130,8 @@ at Stanford University:
 
 -   [GlennSlayden](GlennSlayden) - June 16-20
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) - will unfortunately can't be there,
+    but hope to Skype in.
 
 -   [LilingTan](LilingTan)
 
