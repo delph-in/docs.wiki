@@ -60,6 +60,8 @@ at Stanford University:
 
 -   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
 
+-   [KristenHowell](/KristenHowell)
+
 -   [DavidInman](/DavidInman)
 
 -   [AngelinaIvanova](AngelinaIvanova)
