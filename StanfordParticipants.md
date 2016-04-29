@@ -60,7 +60,7 @@ at Stanford University:
 
 -   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
 
--   [KristenHowell](/KristenHowell)
+-   [KristenHowell](/KristenHowell) - June 16-20
 
 -   [DavidInman](/DavidInman)
 
