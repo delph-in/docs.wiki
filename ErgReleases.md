@@ -23,12 +23,56 @@ The bulk of the semantic interface (SEM-I) is auto-generated from the
 lexicon (recorded as ‘core.smi’):
 
       (in-package :mt)
-      (with-open-file (stream "~/src/logon/lingo/terg/etc/core.smi"
-                       :direction :output :if-exists :supersede)
-        (print-semi (construct-semi) :format :compact :stream stream))
+      (setf semi
+        (construct-semi       
+         :ids t :rules t :descendp t :embedp t
+         :semi (read-semi
+                "~/src/logon/lingo/erg/etc/erg.smi"
+                :includep nil :finalizep nil :recordp nil)
+         :patches "~/src/logon/lingo/erg/etc/patches.lisp"
+         :finalizep t))
+      (print-semi
+       semi :stream "~/src/logon/lingo/erg/etc/hierarchy.smi"
+       :format :hierarchy)
+      (print-semi
+       semi :stream "~/src/logon/lingo/erg/etc/abstract.smi"
+       :format :compact :filter "^[^_]")
+      (print-semi
+       semi :stream "~/src/logon/lingo/erg/etc/surface.smi"
+       :format :compact :filter "^_")
 
 The master file ‘erg.smi’ is manually maintained and includes the
-auto-generated entries.
+auto-generated entries; the separate ‘patches.lisp’ will hopefully
+become unnecessary after the 1214 release.
+
+# Validate the Predicates Used in Transfer Rules
+
+Transfer rules operate on MRSs, hence should be compatible with the
+specifications of the Semantic Interface (SEM-I):
+
+    (loop
+          for mtrs in *transfer-rule-sets*
+          do
+            (format t "~%~a:~%" (mtrs-id mtrs))
+            (loop
+                for mtr in (mtrs-mtrs mtrs)
+                for eps
+                = (append
+                   (test-semi-compliance (mtr-filter mtr))
+                   (test-semi-compliance (mtr-context mtr))
+                   (test-semi-compliance (mtr-input mtr))
+                   (test-semi-compliance (mtr-output mtr)))
+                for preds
+                = (loop
+                      for ep in eps
+                      for pred = (mrs:rel-pred ep)
+                      when (and pred
+                                (or (stringp pred) (symbolp pred))
+                                (not (equal pred "never_unify")))
+                      collect pred)
+                when preds
+                do
+                  (format t "  ~a: ~{~s~^ ~}~%" (mtr-id mtr) preds)))
 
 # Validate and Update the (DT) Head Table
 
