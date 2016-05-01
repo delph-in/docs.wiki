@@ -35,7 +35,7 @@ at Stanford University:
 
 -   [LaurieDermer](/LaurieDermer)
 
--   [RebeccaDridan](RebeccaDridan)
+-   [RebeccaDridan](RebeccaDridan) - June 16-20
 
 -   [GuyEmerson](GuyEmerson) - June 16-20 (probably)
 
