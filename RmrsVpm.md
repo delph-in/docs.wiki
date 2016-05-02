@@ -44,13 +44,13 @@ compatibility check).
 As of early 2009, variable type correspondences can be encoded as part
 of the VPM too. The ERG, for example, now includes in its semi.vpm:
 
-      event          <> e
-      ref-ind        <> x
-      individual     <> i
-      handle         <> h
-      non_event      <> p
-      *              >> u
-      semarg         << u
+      event      <> e
+      ref-ind    <> x
+      individual <> i
+      handle     <> h
+      non_event  <> p
+      *          >> u
+      semarg     << u
 
 This section has to precede all variable property mappings (see below)
 in the file. To make VPM-based variable type mapping replace
@@ -171,29 +171,19 @@ indices, say.
 ## Corner Cases
 
 VPM allows information from multiple feature structure paths to be
-merged into a single multi-valued property in the MRS space:
+merged into a single multi-valued property in the MRS space; for
+example:
 
-    E.ASPECT.SOON E.ASPECT.EVER E.ASPECT.ALREADY  :  TENSE
-           bool          bool           +        <>   past
-           bool          +              bool     <>   nonpresent
-           +             bool           bool     <>   fut
+      E.ASPECT.SOON E.ASPECT.EVER E.ASPECT.ALREADY : TENSE
+        bool bool +    <> past
+        bool +    bool <> nonpresent
+        +    bool bool <> fut
 
-Although a technique which uses multiple VPM sections (as shown below)
-might seem to achieve a similar goal, the latter is discouraged as
-outside the original VPM design and possibly subject to inconsistent
-interpretation (as regards the final effective value in the case of
-duplicate target properties) by the various VPM processing engines.
-
-    ;;; this is an anti-example -- do not use
-
-    E.ASPECT.SOON : TENSE
-       + <> fut
-
-    E.ASPECT.EVER : TENSE
-       + <> nonpresent
-
-    E.ASPECT.ALREADY : TENSE
-       + <> past
+Although a technique which uses multiple VPM sections (one per ‘input’
+path) might seem to achieve a similar goal, the latter is discouraged as
+it might be subject to inconsistent interpretation (as regards the final
+effective value in the case of duplicate target properties) by various
+VPM processing engines.
 
 # Activating the VPM Machinery in the LKB and PET
 
@@ -238,7 +228,7 @@ corresponding to source and target language in transfer.
 
 But this vision is not yet implemented in the LKB MRS core and transfer
 machinery, and hence the current technology (as of early 2009) takes
-some 'short-cuts' in the creation and application of transfer rules, as
+some ‘short-cuts’ in the creation and application of transfer rules, as
 well as in MRS-related parts of the generator. In debugging, it may be
 necessary to understand in detail the duality of MRS naming conventions,
 and the following paragraph provides a brief summary of the current
