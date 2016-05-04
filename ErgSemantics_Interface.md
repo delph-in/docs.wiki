@@ -39,3 +39,24 @@ listing the inventory of *abstract* predicates; and
 spelling out the (much larger) inventory of *surface* predicates. For
 the distinction between abstract vs. surface predicates, please see the
 [ErgSemantics/Basics](ErgSemantics_Basics) page.
+
+    variables:
+
+      u.
+      i < u.
+      e < i : PERF bool, PROGR bool, MOOD bool, TENSE tense, SF sf.
+
+    properties:
+
+     tense.
+      tensed < tense.
+      past < tensed.
+      pres < tensed.
+      fut < tensed.
+      untensed < tense.
+
+    predicates:
+
+      abstract_q : ARG0 x, BODY h, RSTR h.
+      existential_q < abstract_q.
+      universal_q < abstract_q.
