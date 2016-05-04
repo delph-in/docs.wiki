@@ -103,7 +103,7 @@ at Stanford University:
 
 -   [LuisMorgadoCosta](LuisMorgadoCosta)
 
--   [DavidMott](DavidMott)
+-   [DavidMott](DavidMott) -sorry, cant make it
 
 -   [EwaMuszynska](/EwaMuszynska)
 
