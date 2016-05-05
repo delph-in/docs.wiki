@@ -60,3 +60,17 @@ the distinction between abstract vs. surface predicates, please see the
       abstract_q : ARG0 x, BODY h, RSTR h.
       existential_q < abstract_q.
       universal_q < abstract_q.
+
+# ‘Upward’ Extensions of the Predicate Hierarchy
+
+# Reflections on SEM-I Construction
+
+When creating the files hierarchy.smi, abstract.smi, and surface.smi
+automatically from the grammar-internal type hierarchy, a set of
+heuristics is applied to decide which predicates to expose in the
+external interface. In the 1214 release, the set of abstract SEM-I
+predicates comprises some 120 entries, whereas there are some 500
+abstract, non-glb types in the grammar-internal predicate hierarchy. In
+other words, the SEM-I is masking a large number of distinctions that
+the ERG makes internally (often for reasons of controlling syntactic
+combination and composition).
