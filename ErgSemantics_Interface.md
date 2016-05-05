@@ -74,3 +74,24 @@ abstract, non-glb types in the grammar-internal predicate hierarchy. In
 other words, the SEM-I is masking a large number of distinctions that
 the ERG makes internally (often for reasons of controlling syntactic
 combination and composition).
+
+note that we take advantage of this new separation of church and state
+(i.e. the SEM-I vs. grammar-internal hierarchy, or maybe the other way
+around) to not only (a) hide many of the grammar-internal predicate
+distinctions, but also to (b) introduce additional abstractions not
+present in the grammar, and to (c) add some parent–child links between
+predicates that are ‘missing’ in the grammar. an example of (b) is the
+sub-division of quantifiers into broad classes of existentials vs.
+universals and the (playful) addition of an abstraction over different
+ways of realizing an underspecified relation between two nominals, e.g.
+(from ‘nn.mrs’):
+
+      A jungle lion arrived.
+      A jungle's lion arrived.
+      A lion of a jungle arrived.
+
+an example of (c), finally, is making the temporal senses of
+prepositions like ‘at’, ‘in’, and ‘on’ specializations of the ‘general’
+predicates associated with these prepositions, e.g.
+
+      _in_p_temp < temp_loc_sp & _in_p.
