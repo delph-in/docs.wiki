@@ -80,4 +80,10 @@ far:
     result from the interactive unification as input to the next
     expected lex rule.
 
+-   You have fixed a problem in your grammar that was preventing
+    unification, but you are selecting "Redisplay parse" instead of
+    actually re-parsing the sentence. This will display the old parse
+    chart, but the problematic edges will unify during interactive
+    unification.
+
 [Back to the Grammar Engineering FAQ](/GrammarEngineeringFaq).
