@@ -61,8 +61,6 @@ the distinction between abstract vs. surface predicates, please see the
       existential_q < abstract_q.
       universal_q < abstract_q.
 
-# ‘Upward’ Extensions of the Predicate Hierarchy
-
 # Reflections on SEM-I Construction
 
 When creating the files hierarchy.smi, abstract.smi, and surface.smi
@@ -75,23 +73,54 @@ other words, the SEM-I is masking a large number of distinctions that
 the ERG makes internally (often for reasons of controlling syntactic
 combination and composition).
 
-note that we take advantage of this new separation of church and state
-(i.e. the SEM-I vs. grammar-internal hierarchy, or maybe the other way
-around) to not only (a) hide many of the grammar-internal predicate
-distinctions, but also to (b) introduce additional abstractions not
-present in the grammar, and to (c) add some parent–child links between
-predicates that are ‘missing’ in the grammar. an example of (b) is the
-sub-division of quantifiers into broad classes of existentials vs.
-universals and the (playful) addition of an abstraction over different
-ways of realizing an underspecified relation between two nominals, e.g.
-(from ‘nn.mrs’):
+In a nutshell, there are three main reasons for including predicates in
+the SEM-I, viz. (a) observing a predicate in the semantics associated
+with a grammar entity (lexical items and rules); (b) specializing a
+predicate from (a) in the grammar-internal hierarchy; and (c) manual
+stipulation in either the top-level SEM-I file (erg.smi) or a small set
+of manual patches (maintained in 1214 as patches.lisp in the same
+directory). Quantitatively, the vast majority of predicates are
+associated with grammar entities, and of these, in turn, the by far
+largest part are surface predicates. Inclusion of type (b) predicates is
+motivated by the grammar at times specializing predicate (sub-)senses
+during parsing (i.e. in a process one might call co-composition); for
+example, verbs of motion can take an optional complement which has to be
+interpreted as a directional, e.g. *She jumped in the lake in Berlin.*
+
+Note that (in the 1214 release of the ERG) we take advantage of the
+conceptual separation of the SEM-I predicate hierarchy vs. the
+grammar-internal type hierarchy, to not only (a) hide many of the
+grammar-internal predicate distinctions; but also to (b) introduce
+additional abstractions not present in the grammar; and to (c) add some
+parent–child links between predicates that are ‘missing’ in the grammar.
+An example of (b) is the sub-division of quantifiers into broad classes
+of existentials vs. universals (see above) and the (playful) addition of
+a predicate abstraction (called nn) over different ways of realizing an
+underspecified relation between two nominals, e.g. (generated from the
+sample input in
+[nn.mrs](http://svn.delph-in.net/erg/tags/1214/mrs/nn.mrs)):
 
       A jungle lion arrived.
       A jungle's lion arrived.
       A lion of a jungle arrived.
 
-an example of (c), finally, is making the temporal senses of
-prepositions like ‘at’, ‘in’, and ‘on’ specializations of the ‘general’
+An example of (c) above, finally, is making the temporal senses of
+prepositions like *at*, *in*, and *on* specializations of the ‘general’
 predicates associated with these prepositions, e.g.
 
       _in_p_temp < temp_loc_sp & _in_p.
+
+Such additional parent links arguably violate an assumption made
+grammar-internally, viz. that the ‘general’ predicates for prepositions
+like \_on\_p exclude the temporal usage, i.e. correspond to
+spatio-locative (e.g. stative or directional) usages only. However, an
+empty sub-sense field in predicates (as is the case in plain \_on\_p)
+conventionally interpreted much like a wildcard (i.e. sub-sense
+underspecification), and hence it seems likely that providers of
+generator inputs might expect a predicate like \_on\_p to enable
+realization of a temporal relation, as for example in *on Monday*.
+Without modification of the grammar-internal hierarchy, this expectation
+can be satisfied by including the additional parent link in the SEM-I
+predicate hierarchy.
+
+# ‘Upward’ Extensions of the Predicate Hierarchy
