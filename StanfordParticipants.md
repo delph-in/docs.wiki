@@ -157,7 +157,7 @@ at Stanford University:
 
 -   [FeiyuXu](FeiyuXu)
 
--   [PingXue](/PingXue)
+-   [PingXue](/PingXue) - June 16-20
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
