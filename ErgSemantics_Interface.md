@@ -40,6 +40,9 @@ spelling out the (much larger) inventory of *surface* predicates. For
 the distinction between abstract vs. surface predicates, please see the
 [ErgSemantics/Basics](ErgSemantics_Basics) page.
 
+Syntactically, the SEM-I implements a relatively lightweight syntax that
+aims to balance readability for both humans and machines.
+
     variables:
 
       u.
