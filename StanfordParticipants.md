@@ -37,7 +37,7 @@ at Stanford University:
 
 -   [RebeccaDridan](RebeccaDridan) - June 16-20
 
--   [GuyEmerson](GuyEmerson) - June 16-20 (probably)
+-   [GuyEmerson](GuyEmerson) - June 16-20
 
 -   [DanFlickinger](DanFlickinger) - June 16-20
 
