@@ -14,8 +14,9 @@ time and date expressions, conditionals, comparatives, and [many
 others](ErgSemantics_Inventory). ERS can be expressed in various ways,
 including a logic-based syntax using predicates and arguments,
 dependency graphs and dependency triples. In addition, the
-representations can be obtained either from existing manually produced
-annotations over texts from a variety of genres (the Redwoods Treebank,
+representations can be obtained either from existing large collections
+(&gt; 1.25 million tokens) of manually curated annotations over texts
+from a wide variety of genres (the [Redwoods Treebank](RedwoodsTop),
 Oepen et al 2004) and [DeepBank](DeepBank) (Wall Street Journal corpus:
 Flickinger et al 2012) or by processing new text with the ERG and its
 associated parsing and parse selection algorithms.
@@ -46,7 +47,7 @@ provide the interface to parsing and generation using the ERG. While ERG
 meaning representations abstract to a large degree from semantically
 irrelevant surface variation, it can at times be challenging to
 interpret (and appreciate) the nuances of particular semantic analyses.
-The EDS pages seek to provide an ever-growing ‘encyclopedia’ of semantic
+The ESD pages seek to provide an ever-growing ‘encyclopedia’ of semantic
 analyses available from the ERG.
 
 Additional background information is provided by [Flickinger, et al.
