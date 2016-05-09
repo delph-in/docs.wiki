@@ -3,7 +3,7 @@
 The ERG assumes that all instance variables (of type *x*) are bound by a
 generalized quantifier, i.e. a predication whose ARG0 (or BV in some
 derived MRS views) is the instance variable, and whose restriction
-(RSTR) is the predication that has the variable as its intrinsic
+(RSTR) includes the predication that has the variable as its intrinsic
 argument. As Copestake et al (2005) argue, the syntax of English leaves
 the body of quantifiers unconstrained and provides a partial constraint
 on the restriction, while the semantic contribution of the nominal
