@@ -16,9 +16,9 @@ toolchain is through the so-called LOGON distribution (see the page
 distribution (running on 32- or 64-bit x86 derivatives, where 32-bit
 compatibility libraries need to be available on natively 64-bit
 environments), do the following (note that the full installation
-requires several gigabytes of available disk space, and the process of
-downloading the full tree can take between ten minutes and a couple of
-hours):
+requires a couple of gigabytes in available disk space, and the process
+of downloading the full tree can take between ten minutes and a couple
+of hours):
 
       svn co http://svn.emmtee.net/trunk logon
 
