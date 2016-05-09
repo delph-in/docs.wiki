@@ -11,7 +11,7 @@ synopsis (‘argument frame’).
 The notion of the SEM-I in the ERG continues a tradition of explicit
 interface specification (that can be interpreted independent of the core
 of the grammar) dating back to at least the
-[Verbmobil](http://verbmobil.dfki.de/) project (in the last decade of
+[Verbmobil](http://verbmobil.dfki.de/) project (in the closing decade of
 the past century). In DELPH-IN, this concept was further developed in
 the [DeepThought](http://www.dfki.de/deepthought) and
 [LOGON](http://www.emmtee.net) projects, among others, and some
