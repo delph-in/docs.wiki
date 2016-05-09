@@ -2,16 +2,19 @@
 
 The ERG assumes that all instance variables (of type *x*) are bound by a
 generalized quantifier, i.e. a predication whose ARG0 (or BV in some
-derived MRS views) is the instance variable, and whose restriction
-(RSTR) includes the predication that has the variable as its intrinsic
-argument. As Copestake et al (2005) argue, the syntax of English leaves
-the body of quantifiers unconstrained and provides a partial constraint
-on the restriction, while the semantic contribution of the nominal
-constituent that a quantifier-predicate-introducing element attaches to
-in the syntax is required to be within the restriction of the
-quantifier. Thus in the ERG, the BODY of quantifier predications is left
-unconstrained, while the RSTR is linked to the semantic contribution of
-the nominal constituent, via a qeq constraint:
+derived MRS views) is the instance variable, and whose RSTR and BODY
+arguments can be resolved in a fully-scoped MRS such that all instances
+of that variable are included within them. The representations output by
+the ERG are not fully scoped, but in fact underspecified, providing
+partial constraints on scope only as motivated by the syntax of the
+language. In particular, as Copestake et al (2005) argue, the syntax of
+English leaves the body of quantifiers unconstrained and provides a
+partial constraint on the restriction, where the semantic contribution
+of the nominal constituent that a quantifier-predicate-introducing
+element attaches to in the syntax is required to be within the
+restriction of the quantifier. Thus in the ERG, the BODY of quantifier
+predications is left unconstrained, while the RSTR is linked to the
+semantic contribution of the nominal constituent, via a qeq constraint:
 
       h0:*[ARG0 x]
       [ARG0 x, RSTR h1]
