@@ -153,6 +153,8 @@ at Stanford University:
 
 -   [ShanWang](ShanWang)
 
+-   [TomWasow](/TomWasow)
+
 -   [JimWhite](JimWhite)
 
 -   [FeiyuXu](FeiyuXu)
