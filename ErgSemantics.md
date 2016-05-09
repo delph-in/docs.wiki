@@ -20,6 +20,11 @@ Oepen et al 2004) and [DeepBank](DeepBank) (Wall Street Journal corpus:
 Flickinger et al 2012) or by processing new text with the ERG and its
 associated parsing and parse selection algorithms.
 
+As an example, below is the ‘Simple MRS’ view of the ERS for the
+sentence *The garden dog tried not to bark.*
+
+{{ FIXME: Some nicely formatted version of that here. }}
+
 With high parsing accuracy with rich semantic representations, English
 Resource Semantics is a valuable source of information for many
 semantically-sensitive NLP tasks. ERS-based systems have achieved
@@ -74,7 +79,7 @@ for this collection is available through the
 
 -   [High-Level Linguistic Design Decisions](ErgSemantics_Design)
 
--   [Inventory of Invididual Phenomena](ErgSemantics_Inventory)
+-   [Inventory of Individual Phenomena](ErgSemantics_Inventory)
 
 # Semantic Fingerprints
 
