@@ -2,7 +2,7 @@
 
 The *Semantic Interface* (SEM-I) is a specification of the ‘vocabulary’
 and associated wellformedness constraints used in ERG meaning
-representations. In particular, the SEM-I inventorizes (a) the hierarchy
+representations. In particular, the SEM-I inventories (a) the hierarchy
 of *variable types*; (b) the range of *variable properties*, associated
 value constraints, and appropriateness relative to variable types; and
 (c) the hierarchy of *semantic predicates*, each paired with its
@@ -11,9 +11,9 @@ synopsis (‘argument frame’).
 The notion of the SEM-I in the ERG continues a tradition of explicit
 interface specification (that can be interpreted independent of the core
 of the grammar) dating back to at least the
-[Verbmobil](http://verbmobil.dfki.de/) project (in the 1990s of the past
-century). In DELPH-IN, this concept was further developed in the
-[DeepThought](http://www.dfki.de/deepthought) and
+[Verbmobil](http://verbmobil.dfki.de/) project (in the last decade of
+the past century). In DELPH-IN, this concept was further developed in
+the [DeepThought](http://www.dfki.de/deepthought) and
 [LOGON](http://www.emmtee.net) projects, among others, and some
 foundational reflections have been published by [Flickinger et al.
 (2005)](http://www.mt-archive.info/MTS-2005-Flickinger.pdf). At about
@@ -127,3 +127,5 @@ can be satisfied by including the additional parent link in the SEM-I
 predicate hierarchy.
 
 # ‘Upward’ Extensions of the Predicate Hierarchy
+
+# References
