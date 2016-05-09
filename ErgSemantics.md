@@ -120,18 +120,6 @@ a fresh re-annotation, dubbed
 [DeepBank](http://wesearch.delph-in.net/deepbank), of the venerable WSJ
 Corpus annotated in the Penn Treebank.
 
-# Fundamentals
-
-Part of our goals in documenting the ERG semantics is to make explicit
-remaining differences in our degrees of commitment to (or confidence in)
-individual analyses. In many cases, current semantic analyses reflect a
-careful design process (possibly building on supporting background
-literature or revisions of earlier attempts); in other cases, there may
-be known minor deficiencies; and for yet another, hopefully minor group
-of phenomena, current analyses may be mere placeholders (‘tying things
-together’ somehow, without a deep commitment to the specifics of the
-analysis).
-
 # ESD Test Suite
 
 One aspect of the documentation produced in this work is a [test
