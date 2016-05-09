@@ -26,20 +26,6 @@ sentence *The garden dog tried not to bark.*
 
     FIXME: Some nicely formatted version of that here.
 
-With high parsing accuracy with rich semantic representations, English
-Resource Semantics is a valuable source of information for many
-semantically-sensitive NLP tasks. ERS-based systems have achieved
-state-of-the-art results in various tasks, including the identification
-of speculative or negated event mentions in biomedical text (MacKinlay
-et al 2011), question generation (Yao et al 2012), detecting the scope
-of negation (Packard et al 2014), relating natural language to robot
-control language (Packard 2014), and recognizing textual entailment
-(PETE task; Lien & Kouylekov 2015). ERS representations have also been
-beneficial in semantic transfer-based MT (Oepen et al 2007, Bond et al
-2011), ontology acquisition (Herbelot & Copestake 2006), extraction of
-glossary sentences (Reiplinger et al 2012), sentiment analysis (Kramer &
-Gordon 2014), and the ACL Anthology Searchbench (Schäfer et al 2011).
-
 The ERG Semantic Documentation (ESD) initiative is an ongoing effort to
 provide ‘end-user’ documentation on the meaning representations that
 provide the interface to parsing and generation using the ERG. While ERG
