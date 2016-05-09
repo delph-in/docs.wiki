@@ -72,9 +72,12 @@ linguistic design decisions, for example assumptions regarding
 quantification, or the notion of eventualities assumed. For first-time
 consumers of ERG meaning representations, these pages aim to establish
 the ‘scaffolding’ for the core of the ESD pages, viz. a collection of
-pages that present individual semantic phenomena. The ‘table of content’
-for this collection is available through the
-[ErgSemantics/Inventory](ErgSemantics_Inventory) page.
+pages that present individual semantic phenomena. The ‘table of
+contents’ for this collection is available through the
+[ErgSemantics/Inventory](ErgSemantics_Inventory) page and the process we
+followed for selecting phenomena to document is described on the
+[ErgSemantics/Discovery](ErgSemantics_Discovery) page. We recommend
+starting the exploration of this resources with the following links:
 
 -   [Semi-Formal and Terminological Basics](ErgSemantics_Basics)
 
@@ -128,24 +131,6 @@ be known minor deficiencies; and for yet another, hopefully minor group
 of phenomena, current analyses may be mere placeholders (‘tying things
 together’ somehow, without a deep commitment to the specifics of the
 analysis).
-
-# Discovery Procedure
-
-We developed a discovery procedure which starts from *grammar entities*
-(phrase structure rules, lexical rules, and lexical types) in the
-current version of the ERG to enable a data-driven exploration of
-semantic phenomena which have received treatments in the ERG to date.
-The discovery procedure starts by identifying grammar entities which are
-likely to contribute to the composition of semantic representations that
-go beyond the basics. The details of what was considered ‘beyond the
-basics’ in the discovery of semantic phenomena are summarized on the
-[ErgSemantics/Discovery](ErgSemantics_Discovery) page, together with
-some reflections on the effectiveness of the current procedure.
-
-We organize this documentation in terms of what we consider *semantic
-phenomena*; the emerging inventory of phenomena is available as the
-[ErgSemantics/Inventory](ErgSemantics_Inventory), ordered
-lexicographically.
 
 # ESD Test Suite
 
