@@ -17,7 +17,7 @@ at Stanford University:
 
 -   [FrancisBond](FrancisBond) - June 16-20
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) - will unfortunately can't be there
 
 -   [DavidBrodbeck](/DavidBrodbeck)
 
