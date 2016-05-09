@@ -1,27 +1,55 @@
 # Background
 
-In an informal, grass-roots development (with partial support from the
-[WeSearch](WeSearch) project) this is an attempt at working towards an
-‘encyclopedia’ of semantic analyses developed in the [English Resource
-Grammar](http://www.delph-in.net/erg) (ERG), i.e. what one might call
-documentation of the downstream interface to the ERG parser, or input
-interface to its generator.
+The ERG Semantic Documentation (ESD) initiative is an ongoing effort to
+provide ‘end-user’ documentation on the meaning representations that
+provide the interface to parsing and generation using the [English
+Resource Grammar](http://www.delph-in.net/erg) (ERG). The ERG has been
+under continuous development for more than two decades and provides
+fine-grained syntactico-semantic analyses at the utterance (i.e.
+‘sentence’) level. While ERG meaning representations abstract to a large
+degree from semantically irrelevant surface variation, it can at times
+be challenging to interpret (and appreciate) the nuances of particular
+semantic analyses. The EDS pages seek to provide an ever-growing
+‘encyclopedia’ of semantic analyses available from the ERG.
 
-This page and its descendants, for the time being at least, represent
-*work in progress*. Thus, read on with a grain of salt and at your own
-risk.
+Additional background information is provided by [Flickinger, et al.
+(2014)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/562_Paper.pdf).
+These pages are jointly maintained by Emily M. Bender, Dan Flickinger,
+and Stephan Oepen, with inputs and feedback from, among others, Francis
+Bond, Ann Copestake, and Alex Lascarides.
+
+# Structure of the Documentation
+
+The ESD pages are organized as a hyper-linked collection of smaller
+documents, each typically discussing a specific semantic phenomenon or
+particular set of higher-level considerations. ERG meaning
+representations take the form of underspecified logical forms, adopting
+the framework of Minimal Recursion Semantics (MRS; [Copestake, et al.
+(2005)](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) An informal
+introduction to MRS, its use by the ERG, and basic terminology is
+provided by the \[ErgSemantics/Basics\] page. Beyond these more
+technical foundations, the \[ErgSemantics/Design\] pages discuss broader
+linguistic design decisions, for example assumptions regarding
+quantification, or the notion of eventualities assumed. For first-time
+consumers of ERG meaning representations, these pages aim to establish
+the ‘scaffolding’ for the core of the ESD pages, viz. a collection of
+pages that present individual semantic phenomena. The ‘table of content’
+for this collection is available through the \[ErgSemantics/Inventory\]
+page.
 
 # Fundamentals
 
 Part of our goals in documenting the ERG semantics is to make explicit
-important differences in our degrees of confidence in individual
-analyses. In some cases, current semantic analyses reflect a careful
-design process (possibly building on supporting background literature or
-revisions of earlier attempts); in other cases, there may be known minor
-deficiencies; and for yet another group of semantic phenomena, current
-analyses may be mere placeholders (‘tying things together’ somehow,
-without a deep commitment to the specifics of the analysis) or plain
-broken, i.e. formally not well-formed or otherwise ludicrous.
+remaining differences in our degrees of commitment to (or confidence in)
+individual analyses. In many cases, current semantic analyses reflect a
+careful design process (possibly building on supporting background
+literature or revisions of earlier attempts); in other cases, there may
+be known minor deficiencies; and for yet another, hopefully minor group
+of phenomena, current analyses may be mere placeholders (‘tying things
+together’ somehow, without a deep commitment to the specifics of the
+analysis).
+
+# Links
 
 # Discovery Procedure
 
@@ -90,13 +118,5 @@ Treebank](http://wesearch.delph-in.net/deepbank).
 # How to Cite this Work
 
 -   [How to Cite this Work](ErgSemantics_HowToCite)
-
-# Links
-
--   [Terminology and Basic Building Blocks](ErgSemantics_Basics)
-
--   [Linguistic Design of ERSs](ErgSemantics_Design)
-
--   [The Emerging Inventory of Phenomena](ErgSemantics_Inventory)
 
 # References
