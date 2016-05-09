@@ -87,6 +87,8 @@ universal\_q
 -   every\_q - This predicate subsumes the two surface predicates
     *\_every\_q* and *\_each+and+every\_q*.
 
+= Additional Information =
+
 -   [ErgSemantics](ErgSemantics) Main Page
 
 -   [How to Cite this Work](ErgSemantics_HowToCite)
