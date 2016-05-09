@@ -63,7 +63,7 @@ documents, each typically discussing a specific semantic phenomenon or
 particular set of higher-level considerations. ERG meaning
 representations take the form of underspecified logical forms, adopting
 the framework of Minimal Recursion Semantics (MRS; [Copestake, et al.
-(2005)](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) An informal
+(2005))](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) An informal
 introduction to MRS, its use by the ERG, and basic terminology is
 provided by the [ErgSemantics/Basics](ErgSemantics_Basics) page. Beyond
 these more technical foundations, the
