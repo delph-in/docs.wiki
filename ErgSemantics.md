@@ -26,21 +26,6 @@ sentence *The garden dog tried not to bark.*
 
     FIXME: Some nicely formatted version of that here.
 
-The ERG Semantic Documentation (ESD) initiative is an ongoing effort to
-provide ‘end-user’ documentation on the meaning representations that
-provide the interface to parsing and generation using the ERG. While ERG
-meaning representations abstract to a large degree from semantically
-irrelevant surface variation, it can at times be challenging to
-interpret (and appreciate) the nuances of particular semantic analyses.
-The ESD pages seek to provide an ever-growing ‘encyclopedia’ of semantic
-analyses available from the ERG.
-
-Additional background information is provided by [Flickinger, et al.
-(2014)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/562_Paper.pdf).
-These pages are jointly maintained by Emily M. Bender, Dan Flickinger,
-and Stephan Oepen, with input and feedback from, among others, Francis
-Bond, Ann Copestake, and Alex Lascarides.
-
 # Structure of the Documentation
 
 The ESD pages are organized as a hyper-linked collection of smaller
@@ -114,15 +99,28 @@ attempting to balance restricted vocabulary size with the clarity of the
 intended reading of each example. This test suite can be viewed as an
 extension of the [MRS Test Suite](MatrixMrsTestSuite).
 
+# Summary
+
+The ERG Semantic Documentation (ESD) initiative is an ongoing effort to
+provide ‘end-user’ documentation on the meaning representations that
+provide the interface to parsing and generation using the ERG. While ERG
+meaning representations abstract to a large degree from semantically
+irrelevant surface variation, it can at times be challenging to
+interpret (and appreciate) the nuances of particular semantic analyses.
+The ESD pages seek to provide an ever-growing ‘encyclopedia’ of semantic
+analyses available from the ERG.
+
+Additional background information is provided by [Flickinger, et al.
+(2014)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/562_Paper.pdf).
+These pages are jointly maintained by Emily M. Bender, Dan Flickinger,
+and Stephan Oepen, with input and feedback from, among others, Francis
+Bond, Ann Copestake, and Alex Lascarides.
+
 # How to Cite this Work
 
 -   [How to Cite this Work](ErgSemantics_HowToCite)
 
 # References
-
-Bond, F., Oepen, S., Nichols, E., Flickinger, D., Velldal, E., &
-Haugereid, P. (2011). Deep open-sourc emachine translation. Machine
-Translation , 25 , 87-105. doi: 10.1007/s10590-011-9099-4
 
 Copestake, A., Flickinger, D., Pollard, C., & Sag, I. A. (2005). Minimal
 Recursion Semantics. An introduction. Research on Language and
@@ -147,57 +145,6 @@ Flickinger, D., Zhang, Y., & Kordoni, V. (2012). [DeepBank](DeepBank). A
 dynamically annotated treebank of the Wall Street Journal. In (p.
 85-96). Lisbon, Portugal: Edições Colibri.
 
-Herbelot, A., & Copestake, A. (2006). Acquiring Ontological
-Relationships from Wikipedia Using RMRS. In Proceedings of the ISWC 2006
-workshop on web content.
-
-Kramer, J., & Gordon, C. (2014). Improvement of a naive bayes sentiment
-classifier using mrs-based features. In Proceedings of the third joint
-conference on lexical and computational semantics (\*SEM 2014) (pp.
-22-29). Dublin, Ireland: Association for Computational Linguistics and
-Dublin City University.
-
-Lien, E., & Kouylekov, M. (2015). Semantic parsing for textual
-entailment. In Proceedings of the 14th International Conference on
-Parsing Technologies (p. 40-49). Bilbao, Spain.
-
-MacKinlay, A., Martinez, D., & Baldwin, T. (2011). A parser-based
-approach to detecting modification of biomedical events. In Proceedings
-of the acm fifth international workshop on data and text mining in
-biomedical informatics (pp. 51-58). New York, NY, USA: ACM.
-
 Oepen, S., Flickinger, D., Toutanova, K., & Manning, C. D. (2004). LinGO
 Redwoods. A rich and dynamic treebank for HPSG. Research on Language and
 Computation, 2(4), 575-596.
-
-Oepen, S., Velldal, E., Lnning, J. T., Meurer, P., Rosn, V., &
-Flickinger, D. (2007). Towards hybrid quality-oriented machine
-translation: On linguistics and probabilities in MT. In Proceedings of
-11th conference on theoretical and methodological issues in machine
-translation (p. 144-153). Skvde, Sweden.
-
-Packard, W. (2014). UW-MRS: Leveraging a deep grammar for robotic
-spatial commands. In Proceedings of the 8th international workshop on
-semantic evaluation (semeval 2014) (pp. 812-816). Dublin, Ireland:
-Association for Computational Linguistics and Dublin City University.
-
-Packard, W., Bender, E. M., Read, J., Oepen, S., & Dridan, R. (2014).
-Simple negation scope resolution through deep parsing: A semantic
-solution to a semantic problem. In Proceedings of the 52nd annual
-meeting of the association for computational linguistics (volume 1: Long
-papers) (pp. 69-78). Baltimore, Maryland: Association for Computational
-Linguistics.
-
-Reiplinger, M., Schäfer, U., & Wolska, M. (2012). Extracting glossary
-sentences from scholarly articles: A comparative evaluation of pattern
-bootstrapping and deep analysis. In Proceedings of the ACL-2012 special
-workshop on rediscovering 50 years of discoveries (pp. 55-65). Jeju
-Island, Korea.
-
-Schäfer, U., Kiefer, B., Spurk, C., Steffen, J., & Wang, R. (2011). The
-ACL Anthology Searchbench. In Proceedings of the ACL-HLT 2011 system
-demonstrations (pp. 7-13). Portland, Oregon: Association for
-Computational Linguistics.
-
-Yao, X., Bouma, G., & Zhang, Y. (2012). Semantics-based question
-generation and implementation. Dialogue & Discourse, 3(2), 11-42.
