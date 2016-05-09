@@ -23,7 +23,7 @@ associated parsing and parse selection algorithms.
 As an example, below is the ‘Simple MRS’ view of the ERS for the
 sentence *The garden dog tried not to bark.*
 
-{{ FIXME: Some nicely formatted version of that here. }}
+    FIXME: Some nicely formatted version of that here.
 
 With high parsing accuracy with rich semantic representations, English
 Resource Semantics is a valuable source of information for many
@@ -103,14 +103,9 @@ In other words, the phenomenon is characterized by the appearance of the
 two-place compound relation, linking together another two EPs in the
 configuration indicated by the shared label h (of the compound head and
 the two-place modifier relation) and the shared referential indices x1
-and x2. We do not include the covert quantifier required when the
-modifier is a non-quantified nominal, or the =q handle constraint
-holding between the udef\_q and the EP introducing x2 (corresponding to
-*garden* in our example), because this part of the semantic analysis of
-the compound construction follows from the analyses of separate
-phenomena (though ones that are typically co-present with this type of
-compounding), i.e. general ERG assumptions about the representations of
-common nouns and quantifiers.
+and x2. These fingerprints will match the example given above, as well
+all other examples in the collection being searched analyzed as
+involving N-N compounding.
 
 There is a [search interface](http://wesearch.delph-in.net) for
 ‘fingerprinting’ collections of ERG analyses, i.e. use patterns provided
