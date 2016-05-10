@@ -7,10 +7,10 @@ linguistically motivated precision grammar for English, associating
 richly detailed semantic representations with input sentences. These
 representations, dubbed English Resource Semantics or ERS, are in the
 formalism of Minimal Recursion Semantics (MRS; Copestake et al 2005).
-They include not only semantic roles, but also information about the
-scope of quantifiers and scopal operators including negation, as well as
-semantic representations of linguistically complex phenomena such as
-time and date expressions, conditionals, comparatives, and [many
+They include not only semantic roles, but also information such as the
+distinction between scopal and non-scopal arguments as well as semantic
+representations of linguistically complex phenomena including time and
+date expressions, conditionals, comparatives, and [many
 others](ErgSemantics_Inventory). ERS can be expressed in various ways,
 including a logic-based syntax using predicates and arguments,
 dependency graphs and dependency triples. In addition, the
