@@ -24,7 +24,7 @@ associated parsing and parse selection algorithms.
 As an example, below is the ‘Simple MRS’ view of the ERS for the
 sentence *The garden dog tried not to bark.*
 
-    FIXME: Some nicely formatted version of that here.
+<img src="http://faculty.washington.edu/ebender/dogbarks.jpg" title="http://faculty.washington.edu/ebender/dogbarks.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/dogbarks.jpg" />
 
 # Structure of the Documentation
 
