@@ -23,7 +23,8 @@ at Stanford University:
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) - sorry no, will try hard to come next
+    year
 
 -   [AnnCopestake](AnnCopestake)
 
