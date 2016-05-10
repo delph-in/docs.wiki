@@ -93,7 +93,7 @@ at Stanford University:
 
 -   [MontserratMarimon](/MontserratMarimon)
 
--   [NuritMelnik](NuritMelnik)
+-   [NuritMelnik](NuritMelnik) - very sorry to miss it
 
 -   [YusukeMiyao](/YusukeMiyao)
 
