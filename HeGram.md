@@ -6,7 +6,8 @@ expanded via a script that generates a lexicon of about 32,000 lexical
 entries from the morphological processor of Hebrew ([Itai & Wintner
 2008](http://cs.haifa.ac.il/~shuly/publications/lre4h.pdf)).
 
-The grammar will be available for download soon.
+The grammar is available for download
+[here](http://cl.haifa.ac.il/projects/HeGram/index.shtml).
 
 Here is a good introduction to HeGram:
 
