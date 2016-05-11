@@ -34,7 +34,7 @@ at Stanford University:
 
 -   [ChrisCurtis](ChrisCurtis) - June 16-20
 
--   [LaurieDermer](/LaurieDermer)
+-   [LaurieDermer](/LaurieDermer) - June 16-20
 
 -   [RebeccaDridan](RebeccaDridan) - June 16-20
 
@@ -63,7 +63,7 @@ at Stanford University:
 
 -   [KristenHowell](/KristenHowell) - June 16-20
 
--   [DavidInman](/DavidInman)
+-   [DavidInman](/DavidInman) - June 16-19
 
 -   [AngelinaIvanova](AngelinaIvanova)
 
@@ -167,7 +167,3 @@ at Stanford University:
 -   [OlgaZamaraeva](OlgaZamaraeva) - June 16-20
 
 -   [YiZhang](YiZhang)
-
--   [LaurieDermer](/LaurieDermer) - June 16-20
-
--   [DavidInman](/DavidInman) - June 16-19
