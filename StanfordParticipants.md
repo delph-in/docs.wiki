@@ -86,7 +86,7 @@ at Stanford University:
 
 -   [TuanAnhLe](TuanAnhLe)
 
--   [NedLetcher](NedLetcher)
+-   [NedLetcher](NedLetcher) - June 16-20
 
 -   [ElisabethLien](/ElisabethLien)
 
