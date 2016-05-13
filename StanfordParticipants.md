@@ -123,7 +123,8 @@ at Stanford University:
 
 -   [UlrichSchaefer](UlrichSchaefer)
 
--   [MelanieSiegel](/MelanieSiegel)
+-   [MelanieSiegel](/MelanieSiegel) - June 16-20 (arriving at noon on
+    June 16)
 
 -   [JoaoSilva](JoaoSilva)
 
