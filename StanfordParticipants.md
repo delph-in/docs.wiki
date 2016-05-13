@@ -102,7 +102,7 @@ at Stanford University:
 
 -   [MathieuMorey](/MathieuMorey)
 
--   [LuisMorgadoCosta](LuisMorgadoCosta)
+-   [LuisMorgadoCosta](LuisMorgadoCosta) - June 16-20
 
 -   [DavidMott](DavidMott) -sorry, cant make it
 
