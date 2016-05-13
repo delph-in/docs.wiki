@@ -98,7 +98,7 @@ at Stanford University:
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMoeljadi](DavidMoeljadi)
+-   [DavidMoeljadi](DavidMoeljadi) - June 16-20
 
 -   [MathieuMorey](/MathieuMorey)
 
