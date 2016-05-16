@@ -20,7 +20,7 @@ Here are the steps to get started with the VirtualBox appliance:
 3.  Launch VirtualBox and choose "Import Appliance..." from the File
     menu.
 
-4.  Select the .ova file and follow the remaining instructions; default
+4.  Select the .ova file and follow the onscreen instructions; default
     options are fine. You will need at least 2GB of additional RAM
     beyond what your OS and other running programs require, and 8GB of
     hard disk space.
