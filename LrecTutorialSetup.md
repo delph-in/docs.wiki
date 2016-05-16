@@ -10,12 +10,12 @@ portions of the tutorial.
 Here are the steps to get started with the VirtualBox appliance:
 
 1.  Install the VirtualBox installer, either from
-    [virtualbox.org](/virtualbox.org) or from the tutorial USB key. You
-    may be prompted to (automatically) install drivers or be warned that
+    <http://virtualbox.org> or from the tutorial USB key. You may be
+    prompted to (automatically) install drivers or be warned that
     Microsoft has not tested the software.
 
-2.  Obtain the LREC-appliance.ova file, either from [here](/where%3F) or
-    from the tutorial USB key.
+2.  Obtain the LREC-appliance.ova file, either from
+    [here](http://where?) or from the tutorial USB key.
 
 3.  Launch VirtualBox and choose "Import Appliance..." from the File
     menu.
