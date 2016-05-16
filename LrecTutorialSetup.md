@@ -53,4 +53,4 @@ The above instructions for setting up VirtualBox are largely inspired by
 [these
 instructions](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKBVboxApp)
 for KnoppixLKB. Our thanks go to David Brodbeck for his assistance in
-preparing the tutorial [VirtualBox](/VirtualBox) appliance.
+preparing the tutorial VirtualBox appliance.
