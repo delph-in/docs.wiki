@@ -1,16 +1,16 @@
 # Ulrich Schäfer
 
-Ulrich Schäfer is Senior Software Engineer at [DFKI Language Technology
-Lab](http://www.dfki.de/lt)
+Ulrich Schäfer is Professor for Media Informatics and Mobile Computing
+at [Ostbayerische Technische Hochschule
+Amberg-Weiden](http://www.oth-aw.de/)
 
-He is working on a middleware for deep-shallow integration [(Heart of
+At DFKI, he has worked on robust deep and hybrid parsing [(Heart of
 Gold)](http://www.delph-in.net/heartofgold), shallow processing with
 typed feature structures [(SProUT)](http://sprout.dfki.de), question
 answering [(Quetal)](http://quetal.dfki.de), and the [ACL Anthology
 Searchbench](http://take.dfki.de#Systems).
 
-email: \[<Ulrich.Schaefer@dfki.de>\]
+email: \[<u.schaefer@oth-aw.de>\]
 
-phone: +49 681 85775 5154
-
-homepage: [Uli's DFKI Homepage](http://www.dfki.de/~uschaefer)
+homepage: [OTH Homepage](http://www.oth-aw.de/schaefer_ulrich) [DFKI
+Homepage](http://www.dfki.de/~uschaefer)
