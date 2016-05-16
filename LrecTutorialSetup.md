@@ -32,17 +32,18 @@ Here are the steps to get started with the VirtualBox appliance:
 
 ## Other Options
 
-If you use Linux or MacOS X, you can install ACE natively on your
-machine (i.e. without using VirtualBox); however, file names and support
-software may not be configured as assumed for the tutorial. The [ACE
+If you use Linux or MacOS X, you can install the ACE parser/generator
+and the English Resource Grammar natively on your machine (i.e. without
+using VirtualBox); however, file names and support software may not be
+configured as assumed for the tutorial. The [ACE
 homepage](http://sweaglesw.org/linguistics/ace/) has the relevant links
 and some instructions; you may also find [AceTop](AceTop) (in particular
 [AceInstall](AceInstall) and [AceLui](AceLui)) useful.
 
 Serious users will also find the so-called LOGON tree of interest. This
 collection of software includes tools for grammar engineering,
-converting between formats, inspecting and annotating treebanks, parsing
-and generating, and more. See [ErgProcessing](ErgProcessing) and
+converting between output formats, inspecting and annotating treebanks,
+parsing and generating, and more. See [ErgProcessing](ErgProcessing) and
 [LogonTop](LogonTop) (especially [LogonInstallation](LogonInstallation))
 for instructions and more details.
 
