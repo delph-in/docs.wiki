@@ -41,7 +41,11 @@ Rename that folder into ind
 
 Trees &gt; Switches &gt; External Treebanking Tool
 
-10\. To automatically update
+10\. To automatically update:
+
+Compare &gt; Source Database and choose a previously annotated file
+
+then
 
 Trees &gt; Update : Automatic Update
 
