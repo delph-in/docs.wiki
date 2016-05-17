@@ -7,7 +7,7 @@ General guidelines and formatting:
 
 2\. The testsuite should be placed in \~/ind/tsdb/skeletons
 
-3\. Add testsuite information in \~/ind/tsdb/skeletons/ind/index.lisp
+3\. Add testsuite information in \~/ind/tsdb/skeletons/index.lisp
 
 At the end of index.lisp: ((:path . "nameoftestsuite") (:content .
 "explanation"))
