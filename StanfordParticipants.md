@@ -155,6 +155,8 @@ at Stanford University:
 
 -   [ShanWang](ShanWang)
 
+-   [WenjieWang](WenjieWang)
+
 -   [TomWasow](/TomWasow) - June 16-20
 
 -   [JimWhite](JimWhite)
