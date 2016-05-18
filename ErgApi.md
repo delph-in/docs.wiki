@@ -14,7 +14,11 @@ requester.
 This service is still under development and has not been broadly tested.
 The following terse sections aim to provide minimal documentation to
 users who might want to obtain ERG parses without creating their own
-installation of the DELPH-IN software stack.
+installation of the DELPH-IN software stack. Michael Goodman and
+[NedLetcher](NedLetcher) have contributed substantially to the design
+and testing of the interface; [StephanOepen](StephanOepen) maintains the
+server-side implementation based on the LKB and [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) environments.
 
 # A First Example
 
@@ -60,16 +64,18 @@ of information:
 
 -   generics: all (default) or null
 
+-   tokens: json or yy (default: none)
+
 -   derivation: json, udf, or null (default)
 
 -   mrs: json, simple, latex, or null (default)
 
--   eds: json, native, latex, or null (default)
+-   eds: json, native, amr, latex, or null (default)
 
 -   properties: json (default) or null [Usage
     Example](http://erg.delph-in.net/rest/0.9/parse?properties=null&input=Abrams%20arrived.)
 
--   filter: *regular expression* (default: null) [Usage
+-   filter: *regular expression* (default: none) [Usage
     Example](http://erg.delph-in.net/rest/0.9/parse?filter=%5E%5B%5E_%5D.%2A_q%24%7C%5Efocus_d%24%7C%5Eparg_d%24&input=Pizza,%20Abrams%20ate.)
 
 # Usage Example in Python
