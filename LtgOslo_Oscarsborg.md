@@ -28,3 +28,16 @@ by Friday, May 20.
 | Erik Velldal         | yes | pesco-vegetarian    |
 | Aleksander Øhrn      | ?   |                     |
 | Lilja Øvrelid        | yes |                     |
+
+# Programme
+
+As at previous occasions, we will seek to combine scholarly and social
+aspects in setting up our meeting programme. As regards the former, all
+group members are invited to prepare an informal, high-level reflection
+on their current and anticipated academic interests, and on the larger
+group or even our field. We will discuss how to best make use of our
+time on the island jointly at our next group meeting, on June 2.
+
+Regarding the social programme, this aspect too is a shared opportunity
+(or responsibility, some might say :-). Any suggestions for joint
+activities outside the scholarly programme would be much appreciated!
