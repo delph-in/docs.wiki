@@ -94,7 +94,7 @@ at Stanford University:
 
 -   [JanToreLønning](/JanToreL%C3%B8nning)
 
--   [MontserratMarimon](/MontserratMarimon)
+-   [MontserratMarimon](/MontserratMarimon) - June 16-20
 
 -   [NuritMelnik](NuritMelnik) - very sorry to miss it
 
