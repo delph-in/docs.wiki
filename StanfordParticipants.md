@@ -79,6 +79,8 @@ at Stanford University:
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
+-   [TakayukiKuribayashi](/TakayukiKuribayashi)
+
 -   [AlexLascarides](AlexLascarides) June 16-20, but will need to miss
     some sessions
 
