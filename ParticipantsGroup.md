@@ -84,6 +84,8 @@ asterisk), so as to not interfere with access control.
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
+-   [TakayukiKuribayashi](/TakayukiKuribayashi)
+
 -   [AlexLascarides](AlexLascarides)
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
