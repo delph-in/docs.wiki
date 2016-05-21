@@ -27,8 +27,13 @@ Here are the steps to get started with the VirtualBox appliance:
 
 5.  Select the new virtual machine and start it up.
 
-6.  Once the VM has booted, select "Terminal Emulator" from the menu
-    (blue icon) in the upper left corner.
+6.  Once the VM has booted (be patient - you may see a black screen in
+    the VM for a minute or two on first startup), select "Terminal
+    Emulator" from the menu (blue icon) in the upper left corner.
+
+Known issues: Windows users who have Hyper-V will have to uninstall it
+(or maybe just disable it) to run the VM. coreinfo.exe may be useful in
+checking what is happening.
 
 ## Other Options
 
