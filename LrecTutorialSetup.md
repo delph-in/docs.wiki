@@ -31,9 +31,15 @@ Here are the steps to get started with the VirtualBox appliance:
     the VM for a minute or two on first startup), select "Terminal
     Emulator" from the menu (blue icon) in the upper left corner.
 
-Known issues: Windows users who have Hyper-V will have to uninstall it
-(or maybe just disable it) to run the VM. coreinfo.exe may be useful in
-checking what is happening.
+Known issues: Windows users who have Hyper-V/Hypervision will have to
+uninstall it (or maybe just disable it) to run the VM (coreinfo.exe may
+be useful in checking what is happening). If you obtain an error about
+USB 2.0 support, install the [VirtualBox](/VirtualBox) extensions (just
+download and launch the extensions, no need to reimport the appliance).
+If you get an error about 64-bit mode, you may need to enable
+virtualization in the BIOS of your laptop (a symptom of this is that the
+Acceleration Tab is greyed out in Settings / System in
+[VirtualBox](/VirtualBox)).
 
 ## Other Options
 
