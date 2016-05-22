@@ -49,6 +49,12 @@
 
 -   10+10 \[Guy Emerson\]
 
+-   site update: [UlrichSchaefer](UlrichSchaefer)
+
+-   Discussion: Use of DELPH-IN Resources in Teaching
+    \[[UlrichSchaefer](UlrichSchaefer),
+    [MelanieSiegel](/MelanieSiegel)\]
+
 # SIGs
 
 -   Integrating \*MRS with external projects (wordnet,
@@ -58,10 +64,11 @@
 
 -   Lexical development for small grammars \[Packard\]
 
--   university teaching using DELPH-IN resources \[Siegel\]
-
 -   Setting up everything to start a new grammar using the Matrix
     \[requestor: Siegel\]
 
 -   the delphin-viz library as well as other applications of the new
     restful API \[[NedLetcher](NedLetcher)\]
+
+-   tutorial on LUI and ACE \[requestor:
+    [UlrichSchaefer](UlrichSchaefer)\]
