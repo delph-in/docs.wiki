@@ -26,7 +26,8 @@ at Stanford University:
 -   [JohnCarroll](JohnCarroll) - sorry no, will try hard to come next
     year
 
--   [AnnCopestake](AnnCopestake)
+-   [AnnCopestake](AnnCopestake) - don't expect to be physically present
+    but would like to Skype
 
 -   [JoshuaCrowgey](JoshuaCrowgey) - June 16-19
 
