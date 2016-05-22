@@ -3,7 +3,65 @@
 -   Olga Zamaraeva (20+10): Huge morphological grammars with ACE and
     LKB: the challenges of huge search spaces and parse charts, on the
     example of automatically generated grammars of Chintang.
+
 -   Stephan Oepen (20+10): Updates on the ERG Semantic Interface: Making
     Dreams Come True
+
 -   Stephan Oepen (20+10): Taking out Scope: Generation from Semantic
     Dependency Graphs
+
+-   UW Site Update \[Bender\]
+
+-   Discussion: Calculating Alternative Sets for Focus Sensitive
+    Operators \[Howell\]
+
+-   20+10 Recent Developments in Statistical Transfer \[Goodman\]
+
+-   10+10 Modular HPSG for scaling DELPH-IN grammars \[Slayden\]
+
+-   10+10 Thesis proposal: Agreement & Coordination in Grammar
+    Customization \[Dermer\]
+
+-   10+10 Thesis proposal: Valence-changing Morphology in Grammar
+    Customization \[Curtis\]
+
+-   20+10 Reconsidering the Characteristic Variable Principle
+    \[Crowgey\]
+
+-   Blitz demo Generalized Quantifiers to SQL \[Packard\]
+
+-   10+10 Integration of Robust Processing into ace \[Packard\]
+
+-   Blitz ERS Tutorial Recap \[Flickinger, Bender, Copestake, Packard\]
+
+-   10+10 Development of a small corpus of syntactic phenomena, focusing
+    in particular on investigating means of evaluating inter-annotator
+    agreement on this somewhat novel annotation task
+    \[[NedLetcher](NedLetcher)\]
+
+-   demonstration/walkthrough of the new delphin-viz library, which
+    provides tools for creating browser-based visualisations of
+    different DELPH-IN data structures \[[NedLetcher](NedLetcher),
+    [MichaelGoodman](MichaelGoodman)\]
+
+-   10+10 pydmrs in more detail and work (in progress) on a DMRS graph
+    description language \[Alex Kuhnle\]
+
+-   10+10 \[Guy Emerson\]
+
+# SIGs
+
+-   Integrating \*MRS with external projects (wordnet,
+    [FrameNet](/FrameNet), etc.) \[Goodman\]
+
+-   Getting DELPH-IN processing into the NLTK \[Goodman\]
+
+-   Lexical development for small grammars \[Packard\]
+
+-   university teaching using DELPH-IN resources \[Siegel\]
+
+-   Setting up everything to start a new grammar using the Matrix
+    \[requestor: Siegel\]
+
+-   the delphin-viz library as well as other applications of the new
+    restful API \[[NedLetcher](NedLetcher)\]
