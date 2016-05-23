@@ -7,9 +7,21 @@ maintain it over time. Seeing that it will be important for the
 information provided here to be accurate and up-to-date, please be both
 pedantic and conservative in making (non-trivial) revisions.
 
-# Installation
+# Choice of Run-Time Environment
 
 To parse running text using the ERG, a number of tools are required.
+Basically, there are three possible paths towards a software environment
+supporting the ERG: (a) a ‘full-blown’ DELPH-IN distribution for Linux;
+(b) the stand-alone ACE or PET parsers, which can be compiled in various
+operating environments; and (c) a ‘thin’, portable client against the
+RESTful on-line application programming interface. Each of these choices
+has distinct advantages and limitations, but all three are regularly
+used and, thus, ‘suported’ by the ERG developers, who will be happy to
+try and assist with installation and usage questions. Please contact
+lingo@delph-in.net for support.
+
+# (A) The LOGON Distribution: Installation
+
 Probably the most straightforward way of installing a full DELPH-IN
 toolchain is through the so-called LOGON distribution (see the page
 [LogonTop](LogonTop) for background). On any reasonably recent Linux
@@ -20,7 +32,7 @@ requires a couple of gigabytes in available disk space, and the process
 of downloading the full tree can take between ten minutes and a couple
 of hours):
 
-      svn co http://svn.emmtee.net/trunk logon
+      svn export http://svn.emmtee.net/trunk logon
 
 In case you do not have access to a suitable Linux installation, are
 critically short on disk space, or lack the network bandwidth to
@@ -39,15 +51,14 @@ sequence of sentences, it should work to directly move on to just
 running the system, from the command line:
 
       cd logon
-      ./parse --binary --erg+tnt --best 1 --text /tmp/test.txt
+      ./parse --binary --erg+tnt --best 1 --text ./lingo/erg/etc/test.txt
 
-Here, the assumption is that the file ‘/tmp/test.txt’ provides a
-newline-separated list of strings (using Un\*x-style line break
-conventions), where each line will be fed to the parser individually for
-syntactic analysis (with a standard configuration, handling unknown
-words on the basis of a PoS tagging pre-processing step and lightweight
-RE-based named entity detection; for details, see the
-[PetInput](/PetInput#ChartMapping) page).
+Here, the file ‘test.txt’ provides a newline-separated list of strings
+(using Un\*x-style line break conventions), where each line will be fed
+to the parser individually for syntactic analysis (with a standard
+configuration, handling unknown words on the basis of a PoS tagging
+pre-processing step and lightweight RE-based named entity detection; for
+details, see the [PetInput](/PetInput#ChartMapping) page).
 
 If all goes well (as it should), the above command will produce tracing
 outputs somewhat like the following:
@@ -129,9 +140,9 @@ more detailed syntacto-semantic information is available from the full
 HPSG analyses delivered by the grammar than what is exposed through the
 four interface representations shown in the above.
 
-# Generation
+# (B) Stand-Alone Parsing (and Generation) with ACE or PET
 
-# Alternate Deployment Methods
+# (C) RESTful Interactions with the On-Line ERG Service
 
 # Validation
 
