@@ -44,12 +44,14 @@
     different DELPH-IN data structures \[[NedLetcher](NedLetcher),
     [MichaelGoodman](MichaelGoodman)\]
 
--   10+10 pydmrs in more detail and work (in progress) on a DMRS graph
-    description language \[Alex Kuhnle\]
+-   10+10 pydmrs, with demo, and work (in progress) on a DMRS graph
+    description language \[Alex Kuhnle + Guy Emerson\]
 
--   10+10 \[Guy Emerson\]
+-   10+10 Functional Distributional Semantics \[Guy Emerson\]
 
--   site update: [UlrichSchaefer](UlrichSchaefer)
+-   Cambridge site update \[Emerson\]
+
+-   site update \[[UlrichSchaefer](UlrichSchaefer)\]
 
 -   Discussion: Use of DELPH-IN Resources in Teaching
     \[[UlrichSchaefer](UlrichSchaefer),
