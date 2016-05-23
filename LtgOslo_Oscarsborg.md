@@ -25,8 +25,8 @@ by Friday, May 20.
 | Jan Tore Lønning     | yes |                     |
 | Farhad Nooralahzadeh | yes |                     |
 | Stephan Oepen        | yes | allergic to seafood |
-| Erik Velldal         | yes | pesco-vegetarian    |
-| Aleksander Øhrn      | ?   |                     |
+| Erik Velldal         | yes | vegetarian          |
+| Aleksander Øhrn      | no  |                     |
 | Lilja Øvrelid        | yes |                     |
 
 # Programme
