@@ -110,7 +110,7 @@ course):
 
       ./redwoods --binary --erg --default --composite --target /tmp \
         --export derivation,tree,mrs,eds --active all \
-        erg/1111/test/12-01-17/pet
+        erg/1214/test/16-05-23/pet
 
 This command asks to export four distinct views on each analysis: (a)
 the so-called derivation tree (i.e. the exact HPSG recipe); (b) a
@@ -153,3 +153,5 @@ the *trunk*; more testers would be welcome):
 -   2013/03/30: \#13162 @ patas.ling.washington.edu \[oe\]
 
 -   2013/02/14: \#12918 @ login.coli.uni-saarland.de \[oe\]
+
+-   2016/05/23: \#12918 @ login.coli.uni-saarland.de \[oe\]
