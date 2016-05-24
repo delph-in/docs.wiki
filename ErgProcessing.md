@@ -11,25 +11,25 @@ pedantic and conservative in making (non-trivial) revisions.
 
 To parse running text using the ERG, a number of tools are required.
 Basically, there are three possible paths towards a software environment
-supporting the ERG: (a) a ‘full-blown’ DELPH-IN [distribution for
-Linux](/ErgProcessing#logon); (b) [the stand-alone ACE or PET
+supporting the ERG: (a) a [‘full-blown’ DELPH-IN distribution
+for](/ErgProcessing#logon) Linux; (b) [the stand-alone ACE or PET
 parsers](/ErgProcessing#standalone), which can be compiled in various
 operating environments; and (c) a ‘thin’, portable client against the
-RESTful [on-line application programming
-interface](/ErgProcessing#restful). Each of these choices has distinct
-advantages and limitations—discussed briefly in the individual sections
-below. All three are regularly used and, thus, ‘suported’ by the ERG
-developers, who will be happy to try and assist with installation and
-usage questions. Please contact lingo@delph-in.net for support.
+[REST\`\`ful on-line interface](/ErgProcessing#restful). Each of these
+choices has distinct advantages and limitations—discussed briefly in the
+individual sections below. All three are regularly used and, thus,
+‘suported’ by the ERG developers, who will be happy to try and assist
+with installation and usage questions. Please contact lingo@delph-in.net
+for support.
 
 # (A) The LOGON Distribution: Installation
 
-Probably the most straightforward way of installing a full DELPH-IN
-toolchain is through the so-called LOGON distribution (see the pages
-[LogonTop](LogonTop) and [LogonInstallation](LogonInstallation) for
-background). On any reasonably recent Linux distribution (running on 32-
-or 64-bit x86 derivatives, where 32-bit compatibility libraries need to
-be available on natively 64-bit environments), do the following (note
+For Linux users, the most straightforward way of installing the full
+DELPH-IN toolchain is through the so-called LOGON distribution (see the
+pages [LogonTop](LogonTop) and [LogonInstallation](LogonInstallation)
+for background). On any reasonably recent Linux distribution (running on
+32- or 64-bit x86 derivatives, where 32-bit compatibility libraries need
+to be available on natively 64-bit environments), do the following (note
 that the full installation requires a little more than one gigabyte in
 available disk space, and the process of downloading the full tree can
 take between ten minutes and a couple of hours):
@@ -185,9 +185,9 @@ For emerging documentation on this interface, please see the
 
 # Validation
 
-The basic functionality of the LOGON tree, as exmplified in the examples
-above is periodically validated (as long as we recommend everyone use
-the *trunk*; more testers would be welcome):
+The basic functionality of the LOGON tree, as exemplified in the
+examples above is periodically validated (as long as we recommend
+everyone use the *trunk*; more testers would be welcome):
 
 -   2013/03/30: \#13162 @ patas.ling.washington.edu \[oe\]
 
