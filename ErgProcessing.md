@@ -181,7 +181,7 @@ As of mid-2016, a programmatic RESTful on-line interface to ERG parsing
 is available, including a sample ‘thin’ client in Python and integration
 in the [pyDelphin](https://github.com/delph-in/pydelphin) environment.
 For emerging documentation on this interface, please see the
-[ErgApri](/ErgApri) page.
+[ErgApi](ErgApi) page.
 
 # Validation
 
