@@ -11,34 +11,39 @@ pedantic and conservative in making (non-trivial) revisions.
 
 To parse running text using the ERG, a number of tools are required.
 Basically, there are three possible paths towards a software environment
-supporting the ERG: (a) a ‘full-blown’ DELPH-IN distribution for Linux;
-(b) the stand-alone ACE or PET parsers, which can be compiled in various
+supporting the ERG: (a) a ‘full-blown’ DELPH-IN [distribution for
+Linux](/ErgProcessing#logon); (b) [the stand-alone ACE or PET
+parsers](/ErgProcessing#standalone), which can be compiled in various
 operating environments; and (c) a ‘thin’, portable client against the
-RESTful on-line application programming interface. Each of these choices
-has distinct advantages and limitations, but all three are regularly
-used and, thus, ‘suported’ by the ERG developers, who will be happy to
-try and assist with installation and usage questions. Please contact
-lingo@delph-in.net for support.
+RESTful [on-line application programming
+interface](/ErgProcessing#restful). Each of these choices has distinct
+advantages and limitations—discussed briefly in the individual sections
+below. All three are regularly used and, thus, ‘suported’ by the ERG
+developers, who will be happy to try and assist with installation and
+usage questions. Please contact lingo@delph-in.net for support.
 
 # (A) The LOGON Distribution: Installation
 
 Probably the most straightforward way of installing a full DELPH-IN
-toolchain is through the so-called LOGON distribution (see the page
-[LogonTop](LogonTop) for background). On any reasonably recent Linux
-distribution (running on 32- or 64-bit x86 derivatives, where 32-bit
-compatibility libraries need to be available on natively 64-bit
-environments), do the following (note that the full installation
-requires a couple of gigabytes in available disk space, and the process
-of downloading the full tree can take between ten minutes and a couple
-of hours):
+toolchain is through the so-called LOGON distribution (see the pages
+[LogonTop](LogonTop) and [LogonInstallation](LogonInstallation) for
+background). On any reasonably recent Linux distribution (running on 32-
+or 64-bit x86 derivatives, where 32-bit compatibility libraries need to
+be available on natively 64-bit environments), do the following (note
+that the full installation requires a little more than one gigabyte in
+available disk space, and the process of downloading the full tree can
+take between ten minutes and a couple of hours):
 
       svn export http://svn.emmtee.net/trunk logon
 
 In case you do not have access to a suitable Linux installation, are
 critically short on disk space, or lack the network bandwidth to
 download multiple gigabytes (but are so fortunate as to have access to a
-computer and the Internet)—please consider the web-accessible [on-line
-demonstration](http://erg.delph-in.net/); note, however, that
+computer and the Internet)—please consider one of the processing options
+(B) or (C) below (i.e. the stand-alone ACE or PET parsers, or the
+RESTful on-line interface). Finally, the web-accessible [on-line
+demonstration](http://erg.delph-in.net/) allows inspection of ERG
+parsing outputs without software installation; note, however, that
 comparatively tight limits are imposed on time and memory usage in this
 interface.
 
@@ -140,9 +145,43 @@ more detailed syntacto-semantic information is available from the full
 HPSG analyses delivered by the grammar than what is exposed through the
 four interface representations shown in the above.
 
+# ACE and FFTB in the LOGON Distribution
+
+Pre-compiled binaries of the Answer Constraint Engine (ACE)
+parser–generator and its Full-Forest Treebanker (FFTB) are bundled with
+the LOGON distribution. As an alternatively to the parsing command
+suggested above, one can for example provide --erg+tnt/ace as the first
+argument to the parse script, to invoke the ACE parser. Among the
+distinctive features of ACE is its efficient implementation of chart
+realization (i.e. surface generation). Further instructions on how to
+invoke the ACE parser and full-forest treebanker from within the
+integrated LOGON distribution are available on the
+[LogonAnswer](LogonAnswer) page.
+
 # (B) Stand-Alone Parsing (and Generation) with ACE or PET
 
+The LOGON distribution bundles several of the DELPH-IN tools and
+grammars, including various interfaces for data in- and output. For
+‘core’ parsing or realization functionality using the ERG, the
+stand-alone Answer Constraint Engine (ACE) parser–generator (implemented
+in ANSI C), or the PET parser (implemented in ANSI C++) may be
+sufficient. These tools can in principle be compiled for a wide range of
+operating environments (with known success stories on Linux and MacOS
+for ACE, and Linux and Windows for PET), but are also available in
+pre-compiled form. Furthermore, the stand-alone parsers provide a more
+light-weight software installation and make available both a
+command-line and programmatic interface.
+
+For instructions on how to obtain and run ACE, including pre-compiled
+snapshots of recent ERG releases, please see the [AceTop](AceTop) page.
+
 # (C) RESTful Interactions with the On-Line ERG Service
+
+As of mid-2016, a programmatic RESTful on-line interface to ERG parsing
+is available, including a sample ‘thin’ client in Python and integration
+in the [pyDelphin](https://github.com/delph-in/pydelphin) environment.
+For emerging documentation on this interface, please see the
+[ErgApri](/ErgApri) page.
 
 # Validation
 
