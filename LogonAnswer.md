@@ -15,13 +15,13 @@ thus as a first-time, preparatory step, one needs to invoke the ACE
 grammar compiler, e.g. (using the answer wrapper script to ACE,
 available only in the LOGON environment):
 
-      answer --terg --compile
+      answer --erg --compile
 
 Once the above has completed (successfully), a command like the
 following will invoke the ACE parser in a mode that will prepare
 profiles for full-forest treebanking:
 
-      $LOGONROOT/parse --binary --terg+tnt/ace --protocol 2 --best 1 --limit 0 --count 8 cb
+      $LOGONROOT/parse --binary --erg+tnt/ace --protocol 2 --best 1 --limit 0 --count 8 cb
 
 # Full-Forest Treebanking
 
