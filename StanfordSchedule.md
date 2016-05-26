@@ -64,10 +64,6 @@
     \[[DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard),
     [MichaelGoodman](MichaelGoodman)\]
 
--   10+10 Report on ERS Tutorials at LREC and NAACL
-    \[[DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard),
-    [EmilyBender](EmilyBender)\]
-
 -   Discussion: Use of DELPH-IN Resources in Teaching
     \[[UlrichSchaefer](UlrichSchaefer),
     [MelanieSiegel](/MelanieSiegel)\]
