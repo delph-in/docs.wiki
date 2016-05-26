@@ -140,7 +140,7 @@ at Stanford University:
 -   [SanghounSong](SanghounSong) - will unfortunately can't be there,
     but hope to Skype in.
 
--   [WeiweiSun](WeiweiSun)
+-   [WeiweiSun](WeiweiSun) - June 16-20
 
 -   [LilingTan](LilingTan)
 
