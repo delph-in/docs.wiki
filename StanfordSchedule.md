@@ -39,8 +39,8 @@
     agreement on this somewhat novel annotation task
     \[[NedLetcher](NedLetcher)\]
 
--   demonstration/walkthrough of the new delphin-viz library, which
-    provides tools for creating browser-based visualisations of
+-   10+10 demonstration/walkthrough of the new delphin-viz library,
+    which provides tools for creating browser-based visualisations of
     different DELPH-IN data structures \[[NedLetcher](NedLetcher),
     [MichaelGoodman](MichaelGoodman)\]
 
