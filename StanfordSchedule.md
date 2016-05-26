@@ -72,7 +72,23 @@
 
 -   NTU Site Update \[[FrancisBond](FrancisBond)\]
 
--   
+-   Discussion: Mal-Rules \[Luis\]
+
+-   10+10 Grammar Update for Indra \[David\]
+
+-   10+10 Grammar Update for Zhong \[[FrancisBond](FrancisBond)\]
+
+-   20+10 Connecting the SEM-I and External Hierarchies \[Stephan,
+    Woodley, Francis\]
+
+-   Discussion: Deciding the word sense inventory (for a grammar like
+    the ERG)
+
+-   Discussion: sharing resources: lexica, test suites, ...
+
+-   Discussion: nominalizations, alternations, and role assignment
+
+-   VLAD: phenomenon to be decided
 
 # SIGs
 
@@ -91,3 +107,6 @@
 
 -   tutorial on LUI and ACE \[requestor:
     [UlrichSchaefer](UlrichSchaefer)\]
+
+-   Matrix feedback from grammar development
+    \[[AntskeFokkens](AntskeFokkens)\]
