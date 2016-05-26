@@ -90,6 +90,8 @@
 
 -   VLAD: phenomenon to be decided
 
+-   Business Meeting
+
 # SIGs
 
 -   Integrating \*MRS with external projects (wordnet,
