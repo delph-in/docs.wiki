@@ -72,6 +72,8 @@
     \[[UlrichSchaefer](UlrichSchaefer),
     [MelanieSiegel](/MelanieSiegel)\]
 
+-   VUA Site Update \[[AntskeFokkens](AntskeFokkens)\]
+
 # SIGs
 
 -   Integrating \*MRS with external projects (wordnet,
