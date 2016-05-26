@@ -51,9 +51,22 @@
 -   20+10 Functional Distributional Semantics
     \[[GuyEmerson](GuyEmerson)\]
 
+-   20+10 Revisiting Compositionality \[[AnnCopestake](AnnCopestake);
+    remotely\]
+
 -   Cambridge site update \[Emerson\]
 
--   site update \[[UlrichSchaefer](UlrichSchaefer)\]
+-   site update [UlrichSchaefer](UlrichSchaefer)
+
+-   LingO Site Update \[[DanFlickinger](DanFlickinger)\]
+
+-   20+10 Report on AESW Shared Task Results
+    \[[DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard),
+    [MichaelGoodman](MichaelGoodman)\]
+
+-   10+10 Report on ERS Tutorials at LREC and NAACL
+    \[[DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard),
+    [EmilyBender](EmilyBender)\]
 
 -   Discussion: Use of DELPH-IN Resources in Teaching
     \[[UlrichSchaefer](UlrichSchaefer),
