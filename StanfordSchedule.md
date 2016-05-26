@@ -90,6 +90,9 @@
 
 -   VLAD: phenomenon to be decided
 
+-   10+20 (short discussion): Robust Parsing with the ERG \[Woodley,
+    Dan\]
+
 -   Business Meeting
 
 # SIGs
