@@ -95,12 +95,16 @@
 
 -   Business Meeting
 
+-   20+10 Tools updates: pyDelphin v0.5.0 and gTest v0.1.0
+    \[[MichaelGoodman](MichaelGoodman)\]
+
 # SIGs
 
 -   Integrating \*MRS with external projects (wordnet,
-    [FrameNet](/FrameNet), etc.) \[Goodman\]
+    [FrameNet](/FrameNet), etc.) \[[MichaelGoodman](MichaelGoodman)\]
 
--   Getting DELPH-IN processing into the NLTK \[Goodman\]
+-   Getting DELPH-IN processing into the NLTK
+    \[[MichaelGoodman](MichaelGoodman)\]
 
 -   Lexical development for small grammars \[Packard\]
 
@@ -115,3 +119,6 @@
 
 -   Matrix feedback from grammar development
     \[[AntskeFokkens](AntskeFokkens)\]
+
+-   Singly-rooted dependency graphs (DMRS, EDS) and other graph
+    transformations \[[MichaelGoodman](MichaelGoodman)\]
