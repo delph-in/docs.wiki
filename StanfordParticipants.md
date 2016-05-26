@@ -80,7 +80,7 @@ at Stanford University:
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
--   [TakayukiKuribayashi](/TakayukiKuribayashi)
+-   [TakayukiKuribayashi](/TakayukiKuribayashi) - June 16-20
 
 -   [AlexLascarides](AlexLascarides) June 16-20, but will need to miss
     some sessions
