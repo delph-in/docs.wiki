@@ -104,7 +104,8 @@
     [FrameNet](/FrameNet), etc.) \[[MichaelGoodman](MichaelGoodman)\]
 
 -   Getting DELPH-IN processing into the NLTK
-    \[[MichaelGoodman](MichaelGoodman)\]
+    \[[MichaelGoodman](MichaelGoodman),
+    [UlrichSchaefer](UlrichSchaefer)\]
 
 -   Lexical development for small grammars \[Packard\]
 
