@@ -1,3 +1,29 @@
+# Tentative Timetable
+
+|                                |                                                                                          |
+|:------------------------------:|:----------------------------------------------------------------------------------------:|
+|     **June 16, Thursday**      |                                                                                          |
+| 9:00-10:30 *Plenary Session 1* |                                                                                          |
+|           9:30-10:30           |                             Site updates (5-10 minutes each)                             |
+|                                |   [Cambridge](http://lingo.stanford.edu/delphin2016/sitereport-cam.pdf) (Guy Emerson)    |
+|                                | [U. Washington](http://lingo.stanford.edu/delphin2016/UW-site-update.pdf) (Emily Bender) |
+|                                |    [VUA](http://lingo.stanford.edu/delphin2016/VUA-site-update.pdf) (Antske Fokkens)     |
+|                                |                                    NTU (Francis Bond)                                    |
+|                                |                                Stanford (Dan Flickinger)                                 |
+|                                |                                  DFKI (Ulrich Schaefer)                                  |
+|                                |    [Oslo](http://lingo.stanford.edu/delphin2016/OSLO-site-update.pdf) (Stephen Oepen)    |
+|   10:30-11:00 *Coffee Break*   |                                                                                          |
+|                                |                                                                                          |
+|      **June 17, Friday**       |                                                                                          |
+|                                |                                                                                          |
+|     **June 18, Saturday**      |                                                                                          |
+|    15:00-22:00 *BBQ Party*     |                                                                                          |
+|                                |                                                                                          |
+|      **June 19, Sunday**       |                                                                                          |
+|                                |                                                                                          |
+|      **June 20, Monday**       |                                                                                          |
+|                                |                                                                                          |
+
 # Emerging Programme for the 2016 Summit
 
 -   Olga Zamaraeva (20+10): Huge morphological grammars with ACE and
