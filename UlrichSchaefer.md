@@ -12,5 +12,5 @@ Searchbench](http://take.dfki.de#Systems).
 
 email: \[<u.schaefer@oth-aw.de>\]
 
-homepage: [OTH Homepage](http://www.oth-aw.de/schaefer_ulrich) [DFKI
-Homepage](http://www.dfki.de/~uschaefer)
+homepage: [OTH Homepage](http://www.oth-aw.de/schaefer_ulrich) , former
+[DFKI Homepage](http://www.dfki.de/~uschaefer)
