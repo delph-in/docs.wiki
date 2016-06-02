@@ -1,28 +1,28 @@
 # Tentative Timetable
 
-|                                |                                                                                          |
-|:------------------------------:|:----------------------------------------------------------------------------------------:|
-|     **June 16, Thursday**      |                                                                                          |
-| 9:00-10:30 *Plenary Session 1* |                                                                                          |
-|           9:30-10:30           |                             Site updates (5-10 minutes each)                             |
-|                                |   [Cambridge](http://lingo.stanford.edu/delphin2016/sitereport-cam.pdf) (Guy Emerson)    |
-|                                | [U. Washington](http://lingo.stanford.edu/delphin2016/UW-site-update.pdf) (Emily Bender) |
-|                                |    [VUA](http://lingo.stanford.edu/delphin2016/VUA-site-update.pdf) (Antske Fokkens)     |
-|                                |                                    NTU (Francis Bond)                                    |
-|                                |                                Stanford (Dan Flickinger)                                 |
-|                                |                                 Amberg (Ulrich Schaefer)                                 |
-|                                |    [Oslo](http://lingo.stanford.edu/delphin2016/OSLO-site-update.pdf) (Stephen Oepen)    |
-|   10:30-11:00 *Coffee Break*   |                                                                                          |
-|                                |                                                                                          |
-|      **June 17, Friday**       |                                                                                          |
-|                                |                                                                                          |
-|     **June 18, Saturday**      |                                                                                          |
-|    15:00-22:00 *BBQ Party*     |                                                                                          |
-|                                |                                                                                          |
-|      **June 19, Sunday**       |                                                                                          |
-|                                |                                                                                          |
-|      **June 20, Monday**       |                                                                                          |
-|                                |                                                                                          |
+|                                |                                  |
+|:------------------------------:|:--------------------------------:|
+|     **June 16, Thursday**      |                                  |
+| 9:00-10:30 *Plenary Session 1* |                                  |
+|           9:30-10:30           | Site updates (5-10 minutes each) |
+|                                |     Cambridge (Guy Emerson)      |
+|                                |   U. Washington (Emily Bender)   |
+|                                |     VUA\]\] (Antske Fokkens)     |
+|                                |        NTU (Francis Bond)        |
+|                                |    Stanford (Dan Flickinger)     |
+|                                |     Amberg (Ulrich Schaefer)     |
+|                                |                                  |
+|   10:30-11:00 *Coffee Break*   |                                  |
+|                                |                                  |
+|      **June 17, Friday**       |                                  |
+|                                |                                  |
+|     **June 18, Saturday**      |                                  |
+|    15:00-22:00 *BBQ Party*     |                                  |
+|                                |                                  |
+|      **June 19, Sunday**       |                                  |
+|                                |                                  |
+|      **June 20, Monday**       |                                  |
+|                                |                                  |
 
 # Emerging Programme for the 2016 Summit
 
@@ -30,20 +30,18 @@
     LKB: the challenges of huge search spaces and parse charts, on the
     example of automatically generated grammars of Chintang.
 
--   Stephan Oepen (20+10): Updates on the ERG Semantic Interface: Making
-    Dreams Come True
+-   Stephan Oepen, Woodley Packard, Francis Bond (20+10): Updates on the
+    ERG Semantic Interface: Making Dreams Come True
 
 -   Stephan Oepen (20+10): Taking out Scope: Generation from Semantic
     Dependency Graphs
-
--   UW Site Update \[Bender\]
 
 -   Discussion: Calculating Alternative Sets for Focus Sensitive
     Operators \[Howell\]
 
 -   20+10 Recent Developments in Statistical Transfer \[Goodman\]
 
--   10+10 Modular HPSG for scaling DELPH-IN grammars \[Slayden\]
+-   10+10 Modular HPSG for Scaling DELPH-IN Grammars \[Slayden\]
 
 -   10+10 Thesis proposal: Agreement & Coordination in Grammar
     Customization \[Dermer\]
@@ -80,12 +78,6 @@
 -   20+10 Revisiting Compositionality \[[AnnCopestake](AnnCopestake);
     remotely\]
 
--   Cambridge site update \[Emerson\]
-
--   site update [UlrichSchaefer](UlrichSchaefer)
-
--   LingO Site Update \[[DanFlickinger](DanFlickinger)\]
-
 -   20+10 Report on AESW Shared Task Results
     \[[DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard),
     [MichaelGoodman](MichaelGoodman)\]
@@ -94,18 +86,11 @@
     \[[UlrichSchaefer](UlrichSchaefer),
     [MelanieSiegel](/MelanieSiegel)\]
 
--   VUA Site Update \[[AntskeFokkens](AntskeFokkens)\]
-
--   NTU Site Update \[[FrancisBond](FrancisBond)\]
-
 -   Discussion: Mal-Rules \[Luis\]
 
 -   10+10 Grammar Update for Indra \[David\]
 
 -   10+10 Grammar Update for Zhong \[[FrancisBond](FrancisBond)\]
-
--   20+10 Connecting the SEM-I and External Hierarchies \[Stephan,
-    Woodley, Francis\]
 
 -   Discussion: Deciding the word sense inventory (for a grammar like
     the ERG)
