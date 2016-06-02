@@ -10,7 +10,7 @@
 |                                |    [VUA](http://lingo.stanford.edu/delphin2016/VUA-site-update.pdf) (Antske Fokkens)     |
 |                                |                                    NTU (Francis Bond)                                    |
 |                                |                                Stanford (Dan Flickinger)                                 |
-|                                |                                  DFKI (Ulrich Schaefer)                                  |
+|                                |                                 Amberg (Ulrich Schaefer)                                 |
 |                                |    [Oslo](http://lingo.stanford.edu/delphin2016/OSLO-site-update.pdf) (Stephen Oepen)    |
 |   10:30-11:00 *Coffee Break*   |                                                                                          |
 |                                |                                                                                          |
