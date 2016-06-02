@@ -10,7 +10,6 @@
 |                                |     VUA\]\] (Antske Fokkens)     |
 |                                |        NTU (Francis Bond)        |
 |                                |    Stanford (Dan Flickinger)     |
-|                                |     Amberg (Ulrich Schaefer)     |
 |                                |                                  |
 |   10:30-11:00 *Coffee Break*   |                                  |
 |                                |                                  |
