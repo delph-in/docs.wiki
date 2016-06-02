@@ -124,7 +124,8 @@ at Stanford University:
 
 -   [ZinaPozen](ZinaPozen)
 
--   [UlrichSchaefer](UlrichSchaefer) - June 16-20
+-   [UlrichSchaefer](UlrichSchaefer) - June 16-20 (arriving at noon on
+    June 16)
 
 -   [MelanieSiegel](/MelanieSiegel) - June 16-20 (arriving at noon on
     June 16)
