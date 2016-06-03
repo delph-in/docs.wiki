@@ -1,6 +1,8 @@
 The following is the list of people invited for the 2016 DELPH-IN Summit
 at Stanford University:
 
+-   [EliasAamodt](/EliasAamodt)
+
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [TaliAradGreshler](TaliAradGreshler)
@@ -20,6 +22,8 @@ at Stanford University:
 -   [AntonioBranco](AntonioBranco) - unfortunately cant make it
 
 -   [DavidBrodbeck](/DavidBrodbeck)
+
+-   [ToreBruland](/ToreBruland)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
