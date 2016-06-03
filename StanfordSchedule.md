@@ -1,27 +1,28 @@
 # Tentative Timetable
 
-|                                |                                  |
-|:------------------------------:|:--------------------------------:|
-|     **June 16, Thursday**      |                                  |
-| 9:00-10:30 *Plenary Session 1* |                                  |
-|           9:30-10:30           | Site updates (5-10 minutes each) |
-|                                |     Cambridge (Guy Emerson)      |
-|                                |   U. Washington (Emily Bender)   |
-|                                |     VUA\]\] (Antske Fokkens)     |
-|                                |        NTU (Francis Bond)        |
-|                                |    Stanford (Dan Flickinger)     |
-|                                |                                  |
-|   10:30-11:00 *Coffee Break*   |                                  |
-|                                |                                  |
-|      **June 17, Friday**       |                                  |
-|                                |                                  |
-|     **June 18, Saturday**      |                                  |
-|    15:00-22:00 *BBQ Party*     |                                  |
-|                                |                                  |
-|      **June 19, Sunday**       |                                  |
-|                                |                                  |
-|      **June 20, Monday**       |                                  |
-|                                |                                  |
+|                                |                                          |
+|:------------------------------:|:----------------------------------------:|
+|     **June 16, Thursday**      |                                          |
+| 9:00-10:30 *Plenary Session 1* |                                          |
+|           9:30-10:30           |     Site updates (5-10 minutes each)     |
+|                                |         Cambridge (Guy Emerson)          |
+|                                |       U. Washington (Emily Bender)       |
+|                                |           VUA (Antske Fokkens)           |
+|                                |            NTU (Francis Bond)            |
+|                                |        Stanford (Dan Flickinger)         |
+|                                | NTNU (Lars Hellan, proxy Dan Flickinger) |
+|                                |                                          |
+|   10:30-11:00 *Coffee Break*   |                                          |
+|                                |                                          |
+|      **June 17, Friday**       |                                          |
+|                                |                                          |
+|     **June 18, Saturday**      |                                          |
+|    15:00-22:00 *BBQ Party*     |                                          |
+|                                |                                          |
+|      **June 19, Sunday**       |                                          |
+|                                |                                          |
+|      **June 20, Monday**       |                                          |
+|                                |                                          |
 
 # Emerging Programme for the 2016 Summit
 
