@@ -4,6 +4,8 @@ private pages in the DELPH-IN Wiki, hence annotations to individual
 participants need to go on a separate line (and not be prefixed with an
 asterisk), so as to not interfere with access control.
 
+-   [EliasAamodt](/EliasAamodt)
+
 -   [LarsAhrenberg](/LarsAhrenberg)
 
 -   [TaliAradGreshler](TaliAradGreshler)
@@ -23,6 +25,8 @@ asterisk), so as to not interfere with access control.
 -   [AntonioBranco](AntonioBranco)
 
 -   [DavidBrodbeck](/DavidBrodbeck)
+
+-   [ToreBruland](/ToreBruland)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
