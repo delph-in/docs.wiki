@@ -14,8 +14,10 @@ Here are the steps to get started with the VirtualBox appliance:
     prompted to (automatically) install drivers or be warned that
     Microsoft has not tested the software.
 
-2.  Obtain the LREC appliance OVA file, either from
-    [here](http://uakari.ling.washington.edu/knoppixlkb/lrec/old/LREC_Appliance_Test_Build.ova)
+2.  Obtain the LREC appliance OVA file, either from [here
+    (64-bit)](http://uakari.ling.washington.edu/knoppixlkb/lrec/lrec_appliance_v1-x86_64.ova)
+    or [here
+    (32-bit)](http://uakari.ling.washington.edu/knoppixlkb/lrec/lrec_appliance_v1-i686.ova)
     or from the tutorial USB key.
 
 3.  Launch VirtualBox and choose "Import Appliance..." from the File
