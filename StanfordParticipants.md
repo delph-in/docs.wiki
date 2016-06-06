@@ -30,10 +30,14 @@ at Stanford University:
 -   [JohnCarroll](JohnCarroll) - sorry no, will try hard to come next
     year
 
+-   [CleoCondoravdi](/CleoCondoravdi) - interested
+
 -   [AnnCopestake](AnnCopestake) - don't expect to be physically present
     but would like to Skype
 
 -   [JoshuaCrowgey](JoshuaCrowgey) - June 16-19
+
+-   [DickCrouch](/DickCrouch) - yes
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
@@ -66,13 +70,19 @@ at Stanford University:
 
 -   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
 
+-   [TracyHollowayKing](/TracyHollowayKing) - yes
+
 -   [KristenHowell](/KristenHowell) - June 16-20
 
 -   [DavidInman](/DavidInman) - June 16-19
 
 -   [AngelinaIvanova](AngelinaIvanova)
 
+-   [RonKaplan](/RonKaplan) - interested
+
 -   [MartinKay](/MartinKay)
+
+-   [PaulKay](/PaulKay) - interested
 
 -   [BerndKiefer](BerndKiefer)
 
@@ -124,6 +134,8 @@ at Stanford University:
 -   [WoodleyPackard](/WoodleyPackard) - June 16-20 with the exception of
     the evening of the 17th
 
+-   [ChristopherPotts](/ChristopherPotts) - regretful
+
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
 -   [ZinaPozen](ZinaPozen)
@@ -174,6 +186,8 @@ at Stanford University:
 -   [PingXue](/PingXue) - June 16-20
 
 -   [JustinChunleiYang](JustinChunleiYang)
+
+-   [AnnieZaenen](/AnnieZaenen) - yes
 
 -   [OlgaZamaraeva](OlgaZamaraeva) - June 16-20
 
