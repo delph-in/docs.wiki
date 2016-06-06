@@ -43,7 +43,7 @@
 | 15:00–22:00 *BBQ Party (On-Campus)* |     |
 |                                     |     |
 
-# Presentations and Dicussions Proposed
+# Presentations and Discussions Proposed
 
 -   Olga Zamaraeva (20+10): Huge morphological grammars with ACE and
     LKB: the challenges of huge search spaces and parse charts, on the
