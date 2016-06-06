@@ -1,3 +1,6 @@
+This page gives information for the ERS tutorials at LREC and
+[NAACL](http://naacl.org/naacl-hlt-2016/t1.html) 2016.
+
 # English Resource Semantics: Getting Started
 
 This page describes how to get the support software for the ERS tutorial
@@ -14,7 +17,7 @@ Here are the steps to get started with the VirtualBox appliance:
     prompted to (automatically) install drivers or be warned that
     Microsoft has not tested the software.
 
-2.  Obtain the LREC appliance OVA file, either from [here
+2.  Obtain the tutorial appliance OVA file, either from [here
     (64-bit)](http://uakari.ling.washington.edu/knoppixlkb/lrec/lrec_appliance_v1-x86_64.ova)
     or [here
     (32-bit)](http://uakari.ling.washington.edu/knoppixlkb/lrec/lrec_appliance_v1-i686.ova)
