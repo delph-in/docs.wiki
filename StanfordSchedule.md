@@ -87,8 +87,7 @@
     [MichaelGoodman](MichaelGoodman)\]
 
 -   20+10 pydmrs, with demo, and work (in progress) on a DMRS graph
-    description language \[potentially split this in two\] \[Alex
-    Kuhnle + Guy Emerson\]
+    description language \[Alex Kuhnle, Guy Emerson\]
 
 -   20+10 Functional Distributional Semantics
     \[[GuyEmerson](GuyEmerson)\]
