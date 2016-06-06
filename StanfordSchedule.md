@@ -15,7 +15,7 @@
 |   11:00–11:30 *Coffee Break*    |                                          |
 | 11:30–13:00 *Plenary Session 2* |                                          |
 |  13:00–14:00 *Lunch (On-Site)*  |                                          |
-| 14:30–16:00 *Plenary Session 3* |                                          |
+| 14:00–16:00 *Plenary Session 3* |                                          |
 |   16:00–16:30 *Coffee Break*    |                                          |
 | 16:30–18:00 *Plenary Session 4* |                                          |
 
@@ -27,7 +27,7 @@
 |   11:00–11:30 *Coffee Break*    |     |
 | 11:30–13:00 *Plenary Session 6* |     |
 |  13:00–14:00 *Lunch (On-Site)*  |     |
-| 14:30–16:00 *Plenary Session 7* |     |
+| 14:00–16:00 *Plenary Session 7* |     |
 |   16:00–16:30 *Coffee Break*    |     |
 | 16:30–18:30 *Plenary Session 8* |     |
 
