@@ -42,7 +42,7 @@
 | 15:00–22:00 *BBQ Party (On-Campus)* |     |
 |                                     |     |
 
-# Emerging Programme for the 2016 Summit
+# Presentations and Dicussions Proposed
 
 -   Olga Zamaraeva (20+10): Huge morphological grammars with ACE and
     LKB: the challenges of huge search spaces and parse charts, on the
@@ -127,7 +127,7 @@
 -   20+10 Tools updates: pyDelphin v0.5.0 and gTest v0.1.0
     \[[MichaelGoodman](MichaelGoodman)\]
 
-# SIGs
+# Proposed Special-Interest Groups (Sunday and Monday)
 
 -   Integrating \*MRS with external projects (wordnet,
     [FrameNet](/FrameNet), etc.) \[[MichaelGoodman](MichaelGoodman)\]
