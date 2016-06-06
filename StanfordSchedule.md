@@ -1,28 +1,46 @@
 # Tentative Timetable
 
-|                                |                                          |
-|:------------------------------:|:----------------------------------------:|
-|     **June 16, Thursday**      |                                          |
-| 9:00-10:30 *Plenary Session 1* |                                          |
-|           9:30-10:30           |     Site updates (5-10 minutes each)     |
-|                                |         Cambridge (Guy Emerson)          |
-|                                |       U. Washington (Emily Bender)       |
-|                                |           VUA (Antske Fokkens)           |
-|                                |            NTU (Francis Bond)            |
-|                                |        Stanford (Dan Flickinger)         |
-|                                | NTNU (Lars Hellan, proxy Dan Flickinger) |
-|                                |                                          |
-|   10:30-11:00 *Coffee Break*   |                                          |
-|                                |                                          |
-|      **June 17, Friday**       |                                          |
-|                                |                                          |
-|     **June 18, Saturday**      |                                          |
-|    15:00-22:00 *BBQ Party*     |                                          |
-|                                |                                          |
-|      **June 19, Sunday**       |                                          |
-|                                |                                          |
-|      **June 20, Monday**       |                                          |
-|                                |                                          |
+|                                 |                                          |
+|:-------------------------------:|:----------------------------------------:|
+|      **June 16, Thursday**      |                                          |
+| 09:00–11:00 *Plenary Session 1* |                                          |
+|           09:00–10:30           | Site Updates (Five to Ten Minutes Each)  |
+|                                 |         Cambridge (Guy Emerson)          |
+|                                 |       U. Washington (Emily Bender)       |
+|                                 |           VUA (Antske Fokkens)           |
+|                                 |            NTU (Francis Bond)            |
+|                                 |        Stanford (Dan Flickinger)         |
+|                                 | NTNU (Lars Hellan, proxy Dan Flickinger) |
+|   11:00–11:30 *Coffee Break*    |                                          |
+| 11:30–13:00 *Plenary Session 2* |                                          |
+|  13:00–14:00 *Lunch (On-Site)*  |                                          |
+| 14:30–16:00 *Plenary Session 3* |                                          |
+|   16:00–16:30 *Coffee Break*    |                                          |
+| 16:30–18:00 *Plenary Session 4* |                                          |
+
+|                                 |     |
+|:-------------------------------:|:---:|
+|                                 |     |
+|       **June 17, Friday**       |     |
+| 09:00–11:00 *Plenary Session 5* |     |
+|   11:00–11:30 *Coffee Break*    |     |
+| 11:30–13:00 *Plenary Session 6* |     |
+|  13:00–14:00 *Lunch (On-Site)*  |     |
+| 14:30–16:00 *Plenary Session 7* |     |
+|   16:00–16:30 *Coffee Break*    |     |
+| 16:30–18:30 *Plenary Session 8* |     |
+
+|                                     |     |
+|:-----------------------------------:|:---:|
+|                                     |     |
+|        **June 18, Saturday**        |     |
+|   09:00–10:30 *Plenary Session 9*   |     |
+|     10:30–11:00 *Coffee Break*      |     |
+|  11:00–12:30 *Plenary Session 10*   |     |
+|    12:30–13:30 *Lunch (On-Site)*    |     |
+|  13:30–15:00 *Plenary Session 11*   |     |
+| 15:00–22:00 *BBQ Party (On-Campus)* |     |
+|                                     |     |
 
 # Emerging Programme for the 2016 Summit
 
