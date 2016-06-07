@@ -59,6 +59,20 @@ Regarding the social programme, this aspect too is a shared opportunity
 | **Thursday, June 9** |       |                       |
 |        09:00         | 11:00 |   Plenary Session 3   |
 |        11:30         | 12:30 |         Lunch         |
-|        13:30         | 15:15 |   Plenary Session 4   |
-|        15:15         | 15:45 |        Waffles        |
-|                      | 16:00 | Ferry to Civilization |
+|        13:30         | 15:00 |   Plenary Session 4   |
+|        15:00         | 15:30 |        Waffles        |
+|                      | 15:45 | Ferry to Civilization |
+
+# Candidate Topics
+
+-   individual research statements: ten to twenty minutes each,
+    including question time
+
+-   looking back and ahead: strategic and practical goals for LTG
+
+-   (re-)designing our MSc programme in Informatcs: Language Technology
+
+-   reviewing and extending the ‘LTG Handbook’ (wiki pages; search for
+    LtgOslo)
+
+-   review of public web pages for the group: action plan for updates
