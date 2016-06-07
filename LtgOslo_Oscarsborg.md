@@ -40,13 +40,21 @@ time on the island jointly at our next group meeting, on June 2.
 Regarding the social programme, this aspect too is a shared opportunity
 (or responsibility, some might say :-).
 
-|                   |       |                     |
-|:-----------------:|:-----:|:-------------------:|
-| Wednesday, June 8 |       |                     |
-|                   | 09:30 | Departure from Oslo |
-|                   | 10:45 | Ferry to the Island |
-|       11:30       | 12:30 |        Lunch        |
-|       12:30       | 14:30 |  Plenary Session 1  |
-|       16:00       | 18:00 |  Plenary Session 2  |
+|                       |       |                     |
+|:---------------------:|:-----:|:-------------------:|
+| **Wednesday, June 8** |       |                     |
+|                       | 09:30 | Departure from Oslo |
+|                       | 10:45 | Ferry to the Island |
+|         11:30         | 12:30 |        Lunch        |
+|         12:30         | 14:30 |  Plenary Session 1  |
+|         16:00         | 18:00 |  Plenary Session 2  |
+|         19:00         | 21:00 |       Dinner        |
 
-\|\| 19:00 \|\| 21:00 \|\| Dinner
+|                      |       |                       |
+|:--------------------:|:-----:|:---------------------:|
+| **Thursday, June 9** |       |                       |
+|        09:00         | 11:00 |   Plenary Session 3   |
+|        11:30         | 12:30 |         Lunch         |
+|        13:30         | 15:15 |   Plenary Session 4   |
+|        15:15         | 15:45 |        Waffles        |
+|                      | 16:00 | Ferry to Civilization |
