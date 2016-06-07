@@ -3,9 +3,13 @@
 On Wednesday and Thursday, June 8 and 9, 2016, LTG staff will convene at
 [Oscarsborg Hotell](http://www.oscarsborghotel.no/) for an off-site
 retreat. The plan is to leave Oslo at 9:30 in the morning of June 8, so
-that we can take a ferry onto the island leaving at 10:45. We will need
-three cars, with Emanuele, Jan Tore, Pierre, and Stephan as possible
-drivers. On June 9, we will finish (possibly with waffles) in the
+that we can take a ferry from Drøbak onto the island leaving at 10:45
+(just now the web site for the ferry service appears down, but the hotel
+assures me the ferry runs). We will have four cars, with Emanuele, Jan
+Tore, Pierre, and Stephan as drivers. There should be a pay-for-use
+parking lot near the ferry terminal, and each driver should pay their
+transfer-related expenses and submit for reimbursement after the
+retreat. On June 9, we will finish (possibly with waffles) in the
 afternoon and plan to leave the island no later than 16:00.
 
 # Participants
