@@ -2,11 +2,11 @@
 
 On Wednesday and Thursday, June 8 and 9, 2016, LTG staff will convene at
 [Oscarsborg Hotell](http://www.oscarsborghotel.no/) for an off-site
-retreat. The plan is to leave Oslo in the morning of June 8, so that we
-can take a ferry onto the island leaving at 10:45. We will need three
-cars, with Emanuele, Jan Tore, Pierre, and Stephan as possible drivers.
-On June 9, we will finish (possibly with waffles) in the afternoon and
-plan to leave the island no later than 16:00.
+retreat. The plan is to leave Oslo at 9:30 in the morning of June 8, so
+that we can take a ferry onto the island leaving at 10:45. We will need
+three cars, with Emanuele, Jan Tore, Pierre, and Stephan as possible
+drivers. On June 9, we will finish (possibly with waffles) in the
+afternoon and plan to leave the island no later than 16:00.
 
 # Participants
 
@@ -37,7 +37,16 @@ group members are invited to prepare an informal, high-level reflection
 on their current and anticipated academic interests, and on the larger
 group or even our field. We will discuss how to best make use of our
 time on the island jointly at our next group meeting, on June 2.
-
 Regarding the social programme, this aspect too is a shared opportunity
-(or responsibility, some might say :-). Any suggestions for joint
-activities outside the scholarly programme would be much appreciated!
+(or responsibility, some might say :-).
+
+|                   |       |                     |
+|:-----------------:|:-----:|:-------------------:|
+| Wednesday, June 8 |       |                     |
+|                   | 09:30 | Departure from Oslo |
+|                   | 10:45 | Ferry to the Island |
+|       11:30       | 12:30 |        Lunch        |
+|       12:30       | 14:30 |  Plenary Session 1  |
+|       16:00       | 18:00 |  Plenary Session 2  |
+
+\|\| 19:00 \|\| 21:00 \|\| Dinner
