@@ -39,7 +39,7 @@ at Stanford University:
 
 -   [DickCrouch](/DickCrouch) - yes
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   [BertholdCrysmann](BertholdCrysmann) - yes
 
 -   [ChrisCurtis](ChrisCurtis) - June 16-20
 
