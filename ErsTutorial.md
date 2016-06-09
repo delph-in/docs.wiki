@@ -33,15 +33,26 @@ Here are the steps to get started with the VirtualBox appliance:
 
 5.  Select the new virtual machine and start it up.
 
-6.  To test that things are working correctly, try parsing a sentence,
-    by issuing the following command in the terminal window, and then
-    typing in a sample sentence:
+#### Running the parser interactively
 
-<!-- -->
+1.  In the terminal window in [VirtualBox](/VirtualBox), start the
+    parser:  ace -g erg/erg-1214.dat -1l 
 
-    ace -g erg/erg-1214.dat -1l
+2.  Type a simple test sentence, and hit Enter: *Most fierce dogs chase
+    cats.*
 
-=== Known issues ===
+3.  A separate parse tree window pops up.
+
+4.  Right-click within the parse tree window, and choose “Indexed MRS”
+    to see a compressed view of the ERS.
+
+5.  Alternatively, to get the ERS as a string written to the terminal,
+    start the parser without LUI:  ace -g erg/erg-1214.dat -1Tf 
+
+6.  Type a simple test sentence and hit Enter: *Most fierce dogs chase
+    cats.*
+
+### Known issues
 
 Windows users who have Hyper-V/Hypervision will have to uninstall it (or
 maybe just disable it) to run the VM (coreinfo.exe may be useful in
