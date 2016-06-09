@@ -70,7 +70,7 @@ Regarding the social programme, this aspect too is a shared opportunity
 
 -   looking back and ahead: strategic and practical goals for LTG
 
--   (re-)designing our MSc programme in Informatcs: Language Technology
+-   (re-)designing our MSc programme in Informatics: Language Technology
 
 -   reviewing and extending the ‘LTG Handbook’ (wiki pages; search for
     LtgOslo)
