@@ -1,5 +1,6 @@
 This page gives information for the ERS tutorials at LREC and
-[NAACL](http://naacl.org/naacl-hlt-2016/t1.html) 2016.
+[NAACL](http://naacl.org/naacl-hlt-2016/t1.html) 2016. Slides will be
+posted here once the tutorials are complete.
 
 # English Resource Semantics: Getting Started
 
