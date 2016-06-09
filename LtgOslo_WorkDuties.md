@@ -104,3 +104,5 @@ Finally, fellows can assist in the grading of student exams, where they
 should keep track of the actual hours used.
 
 # Candidate Non-Teaching Work Duties
+
+-   web page maintenance
