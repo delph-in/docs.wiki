@@ -183,8 +183,8 @@ at Stanford University:
 
 -   [FeiyuXu](FeiyuXu)
 
--   [PingXue](/PingXue) - June 16-19 (arriving early afternoon on
-    June 16)
+-   [PingXue](/PingXue) - June 16-19 (arriving early afternoon on June
+    16; will miss some evening sessions)
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
