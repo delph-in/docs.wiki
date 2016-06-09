@@ -18,9 +18,9 @@ Here are the steps to get started with the VirtualBox appliance:
     Microsoft has not tested the software.
 
 2.  Obtain the tutorial appliance OVA file, either from [here
-    (64-bit)](http://uakari.ling.washington.edu/knoppixlkb/naacl/naacl_appliance_v1-x86_64.ova)
+    (64-bit)](http://uakari.ling.washington.edu/knoppixlkb/naacl/naacl_appliance_v2-x86_64.ova)
     or [here
-    (32-bit)](http://uakari.ling.washington.edu/knoppixlkb/naacl/naacl_appliance_v1-i686.ova)
+    (32-bit)](http://uakari.ling.washington.edu/knoppixlkb/naacl/naacl_appliance_v2-i686.ova)
     or from the tutorial USB key.
 
 3.  Launch VirtualBox and choose "Import Appliance..." from the File
