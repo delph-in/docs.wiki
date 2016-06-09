@@ -39,7 +39,8 @@ at Stanford University:
 
 -   [DickCrouch](/DickCrouch) - yes
 
--   [BertholdCrysmann](BertholdCrysmann) - yes
+-   [BertholdCrysmann](BertholdCrysmann) - June 16-20 (flight back by
+    17h55 from SFO)
 
 -   [ChrisCurtis](ChrisCurtis) - June 16-20
 
