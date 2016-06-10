@@ -17,11 +17,6 @@ coffee, tea, and rolls available in the courtyard starting at 8:30am.
 Lunches will be provided in the courtyard every day of the summit, along
 with morning and afternoon coffee/tea.
 
-# Registration fee
-
-We will collect a registration fee of $100 per person during the summit,
-to help cover the costs of the meals, coffee breaks, etc.
-
 # What to bring
 
 The weather during the summit promises to be the usual ideal for our
@@ -93,4 +88,6 @@ much more expensive:
 # Registration
 
 Please register for the 2016 DELPH-IN Summit on the
-[StanfordParticipants](StanfordParticipants) page.
+[StanfordParticipants](StanfordParticipants) page. We will collect a
+registration fee of $100 per person during the summit, to help cover the
+costs of the meals, coffee breaks, etc.
