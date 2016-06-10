@@ -49,7 +49,9 @@ hour, and more frequently during morning and evening commute hours.
 From the University Avenue Caltrain station, you can walk the four
 blocks to the Cardinal Hotel. At that station, you can also hop on the
 free Stanford campus bus (called the Marguerite) which will take you
-close to CSLI.
+close to CSLI. Take the "X" line from the bus stop on the
+south-direction side of the station, and get off at the stop called
+"[Y2E2](/Y2E2)", a five-minute walk from Cordura Hall.
 
 If you are driving, you can get good advice from our nearby neighbor
 Google on the best way to get to Cordura Hall. You can park in the large
