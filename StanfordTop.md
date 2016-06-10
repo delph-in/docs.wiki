@@ -66,7 +66,7 @@ nearby Los Altos Hills. Silicon Valley was once famed for its vast fruit
 orchards, only a few of which remain, so it will be a rare delight to
 enjoy apricots right from the trees. The pool will also be a welcome
 treat. Transportation will be provided, returning us to CSLI in time for
-the barbecue banquet at 6:30pm.
+the barbeque banquet at 6:30pm.
 
 # Summer Barbeque Banquet
 
