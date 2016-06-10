@@ -158,3 +158,5 @@
 
 -   Singly-rooted dependency graphs (DMRS, EDS) and other graph
     transformations \[[MichaelGoodman](MichaelGoodman)\]
+
+-   resumption and of reduplication
