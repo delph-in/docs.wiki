@@ -141,6 +141,8 @@ at Stanford University:
 
 -   [ZinaPozen](ZinaPozen)
 
+-   [SusanneRiehemann](/SusanneRiehemann) - likely Saturday only
+
 -   [UlrichSchaefer](UlrichSchaefer) - June 16-20 (arriving at noon on
     June 16)
 
