@@ -30,21 +30,21 @@ and suntan lotion for our Saturday afternoon excursion (see below).
 The summit will be held at the Center for the Study of Language and
 Information (CSLI) located in Cordura Hall, in Room 100, which opens
 onto the courtyard in front of the building. You can find it on the
-campus map [here](/campus-map.stanford.edu/%3Fsrch%3Dcordura).
+campus map [here](https://campus-map.stanford.edu/?srch=cordura).
 
 From the San Francisco airport, you can get to the Cardinal Hotel in
 Palo Alto rather easily on public transportation. In the International
-terminal, you will find the [BART](/www.bart.gov) (Bay Area Rapid
+terminal, you will find the [BART](https://www.bart.gov) (Bay Area Rapid
 Transit) train station, where you should buy a ticket to the Millbrae
 Caltrain station (cost $4.40). During the week, there is not a direct
 link, so you need to take BART to the San Bruno station (the first one
 after leaving the airport), get off and cross the platform to catch the
 train to Millbrae (also just one stop). At the Millbrae train station,
-go upstairs, exit the BART gate, and buy a [Caltrain](/www.caltrain.com)
-ticket to Palo Alto (University Avenue), for $3.75 (the cost for
-traveling one \`zone'). BART trains run about every ten minutes, while
-Caltrain trains run at least once an hour, and more frequently during
-morning and evening commute hours.
+go upstairs, exit the BART gate, and buy a
+[Caltrain](https://www.caltrain.com) ticket to Palo Alto (University
+Avenue), for $3.75 (the cost for traveling one \`zone'). BART trains run
+about every ten minutes, while Caltrain trains run at least once an
+hour, and more frequently during morning and evening commute hours.
 
 From the University Avenue Caltrain station, you can walk the four
 blocks to the Cardinal Hotel. At that station, you can also hop on the
