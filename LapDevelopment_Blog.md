@@ -8,3 +8,26 @@ way of testing these is via the new ‘driver’ tool in the ‘test’
 category, which simply invokes the top-level LAP driver and makes it
 report the run-time environment, e.g. LAP and SLURM environment
 variables.
+
+## OBT Action Plan
+
+We (milen and eman) have met and decided on action plan in order to
+investigate the errors in OBT due to wrong and strange input. The goal
+of this plan is to pinpoint failures in one or more of the following
+components:
+
+1\) MTag 2) MTag wrapper 3) Rule Based Disambiguator 4) Rule Based
+Disambiguator wrapper 5) Statistical Disambiguator 6) Statistical
+Disambiguator wrapper.
+
+To do so we have decided to use the Sturting Data and parts of AVIS
+corpus as a test data. We have discussed also the possibility of using
+Norwegian Wikipedia as a source of more strange text input but decided
+to postpone this step till the moment that all of the test
+infrastructure in place and we have processed the other corpora. The
+action plan consists of the following steps:
+
+1\) Export to CG3 the input and output of each of the aforementioned
+components. 2) Log the output and error messages corresponding to each
+step. 3) Customize the lap script in order to handle a more verbose
+output of relevant information.
