@@ -22,9 +22,10 @@ variables.
 ## OBT Action Plan
 
 We (milen and eman) have met and decided on action plan in order to
-investigate the errors in OBT due to wrong and strange input. The goal
-of this plan is to pinpoint failures in one or more of the following
-components:
+investigate the [errors in
+OBT](https://rt.uio.no/Ticket/Display.html?id=2097066) due to wrong and
+strange input. The goal of this plan is to pinpoint failures in one or
+more of the following components:
 
 1\) MTag 2) MTag wrapper 3) Rule Based Disambiguator 4) Rule Based
 Disambiguator wrapper 5) Statistical Disambiguator 6) Statistical
