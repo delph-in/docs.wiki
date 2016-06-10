@@ -51,11 +51,11 @@ blocks to the Cardinal Hotel. At that station, you can also hop on the
 free Stanford campus bus (called the Marguerite) which will take you
 close to CSLI.
 
-If you are driving, I'm sure you can get good advice from our nearby
-neighbor Google on the best way to get to Cordura Hall. You can park in
-the large \`C' parking lot across Campus Drive from Cordura Hall, and
-then come to CSLI to pick up a parking permit for the day, which you
-will need to hang in the window of your car.
+If you are driving, you can get good advice from our nearby neighbor
+Google on the best way to get to Cordura Hall. You can park in the large
+\`C' parking lot across Campus Drive from Cordura Hall, and then come to
+CSLI to pick up a parking permit for the day, which you will need to
+hang in the window of your car.
 
 # Excursion on Saturday, June 18
 
