@@ -11,6 +11,7 @@
 |                                 |           VUA (Antske Fokkens)           |
 |                                 |            NTU (Francis Bond)            |
 |                                 |        Stanford (Dan Flickinger)         |
+|                                 |         LLF (Berthold Crysmann)          |
 |                                 | NTNU (Lars Hellan, proxy Dan Flickinger) |
 |   11:00–11:30 *Coffee Break*    |                                          |
 | 11:30–13:00 *Plenary Session 2* |                                          |
@@ -126,6 +127,11 @@
 
 -   20+10 Tools updates: pyDelphin v0.5.0 and gTest v0.1.0
     \[[MichaelGoodman](MichaelGoodman)\]
+
+-   Discussion
+
+-   20+10: Resumption and Reduplication in HaG
+    \[[BertholdCrysmann](BertholdCrysmann)\]
 
 # Proposed Special-Interest Groups (Sunday and Monday)
 
