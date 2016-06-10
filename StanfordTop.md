@@ -41,7 +41,7 @@ link, so you need to take BART to the San Bruno station (the first one
 after leaving the airport), get off and cross the platform to catch the
 train to Millbrae (also just one stop). At the Millbrae train station,
 go upstairs, exit the BART gate, and buy a
-[Caltrain](https://www.caltrain.com) ticket to Palo Alto (University
+[Caltrain](http://www.caltrain.com) ticket to Palo Alto (University
 Avenue), for $3.75 (the cost for traveling one \`zone'). BART trains run
 about every ten minutes, while Caltrain trains run at least once an
 hour, and more frequently during morning and evening commute hours.
