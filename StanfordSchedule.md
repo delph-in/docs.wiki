@@ -1,24 +1,30 @@
 # Tentative Timetable
 
-|                                 |                                          |
-|:-------------------------------:|:----------------------------------------:|
-|                                 |                                          |
-|      **June 16, Thursday**      |                                          |
-| 09:00–11:00 *Plenary Session 1* |                                          |
-|           09:00–10:30           | Site Updates (Five to Ten Minutes Each)  |
-|                                 |         Cambridge (Guy Emerson)          |
-|                                 |       U. Washington (Emily Bender)       |
-|                                 |           VUA (Antske Fokkens)           |
-|                                 |            NTU (Francis Bond)            |
-|                                 |        Stanford (Dan Flickinger)         |
-|                                 |         LLF (Berthold Crysmann)          |
-|                                 | NTNU (Lars Hellan, proxy Dan Flickinger) |
-|   11:00–11:30 *Coffee Break*    |                                          |
-| 11:30–13:00 *Plenary Session 2* |                                          |
-|  13:00–14:00 *Lunch (On-Site)*  |                                          |
-| 14:00–16:00 *Plenary Session 3* |                                          |
-|   16:00–16:30 *Coffee Break*    |                                          |
-| 16:30–18:00 *Plenary Session 4* |                                          |
+|                                 |                                                                                                                                      |
+|:-------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------:|
+|                                 |                                                                                                                                      |
+|      **June 16, Thursday**      |                                                                                                                                      |
+| 09:00–11:00 *Plenary Session 1* |                                                                                                                                      |
+|           09:00–10:00           |                                               Site Updates (Five to Ten Minutes Each)                                                |
+|                                 |                                                 Cambridge ([GuyEmerson](GuyEmerson))                                                 |
+|                                 |                                              U. Washington ([EmilyBender](EmilyBender))                                              |
+|                                 |                                                 VUA ([AntskeFokkens](AntskeFokkens))                                                 |
+|                                 |                                                   NTU ([FrancisBond](FrancisBond))                                                   |
+|                                 |                                              Stanford ([DanFlickinger](DanFlickinger))                                               |
+|                                 |                                              LLF ([BertholdCrysmann](BertholdCrysmann))                                              |
+|                                 |                                               NTNU (Lars Hellan, proxy Dan Flickinger)                                               |
+|           10:00–10:20           |                                                   Grammar Update for Indra (David)                                                   |
+|           10:20–10:40           |                                        Grammar Update for Zhong ([FrancisBond](FrancisBond))                                         |
+|           10:40–11:00           |                              Modular HPSG for Scaling DELPH-IN Grammars ([GlennSlayden](GlennSlayden))                               |
+|   11:00–11:30 *Coffee Break*    |                                                                                                                                      |
+| 11:30–13:00 *Plenary Session 2* |                                                                                                                                      |
+|           11:30–12:00           |                            Recent Developments in Statistical Transfer ([MichaelGoodman](MichaelGoodman))                            |
+|           12:00–12:30           | PyDMRS (with Demo) and Work (in Progress) on a DMRS Graph Description Language ([AlexKuhnle](/AlexKuhnle), [GuyEmerson](GuyEmerson)) |
+|           12:30–13:00           |                                                                                                                                      |
+|  13:00–14:00 *Lunch (On-Site)*  |                                                                                                                                      |
+| 14:00–16:00 *Plenary Session 3* |                                                                                                                                      |
+|   16:00–16:30 *Coffee Break*    |                                                                                                                                      |
+| 16:30–18:00 *Plenary Session 4* |                                                                                                                                      |
 
 |                                 |     |
 |:-------------------------------:|:---:|
