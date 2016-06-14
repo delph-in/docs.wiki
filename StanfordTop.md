@@ -10,14 +10,15 @@ working group meetings, concluding mid-afternoon on Monday, the 20th.
 
 # Program
 
-The program schedule for the Summit is [here](StanfordSchedule), with
-thanks to the program committee (Francis Bond and Stephan Oepen). The
-first session of the summit starts at 9:00am on Thursday, June 16, with
-coffee, tea, and rolls available in the courtyard starting at 8:30am.
-Lunches will be provided in the courtyard every day of the summit, along
-with morning and afternoon coffee/tea.
+The program schedule for the Summit is coming together on the
+[StanfordSchedule](StanfordSchedule) page, with thanks to the program
+committee (Francis Bond and Stephan Oepen). The first session of the
+summit starts at 9:00am on Thursday, June 16, with coffee, tea, and
+rolls available in the courtyard starting at 8:30am. Lunches will be
+provided in the courtyard every day of the summit, along with morning
+and afternoon coffee/tea.
 
-# What to bring
+# What to Bring
 
 The weather during the summit promises to be the usual ideal for our
 summers, sunny and warm but not hot, so bring suitably light clothing.
@@ -25,7 +26,7 @@ If you're planning to spend any time up in San Francisco during your
 visit, bring a warm jacket for the evenings there. Also bring a swimsuit
 and suntan lotion for our Saturday afternoon excursion (see below).
 
-# How to get to CSLI
+# How to Get to CSLI
 
 The summit will be held at the Center for the Study of Language and
 Information (CSLI) located in Cordura Hall, in Room 100, which opens
