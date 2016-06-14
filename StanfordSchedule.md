@@ -7,15 +7,16 @@
 | 09:00–11:00 *Plenary Session 1* |                                                                                                                                                  |
 |           09:00–10:10           |                                                     Site Updates (Five to Ten Minutes Each)                                                      |
 |                                 |                                                       Cambridge ([GuyEmerson](GuyEmerson))                                                       |
-|                                 |                                                    U. Washington ([EmilyBender](EmilyBender))                                                    |
-|                                 |                                                       VUA ([AntskeFokkens](AntskeFokkens))                                                       |
-|                                 |                                                         NTU ([FrancisBond](FrancisBond))                                                         |
+|                                 |                                                     Washington ([EmilyBender](EmilyBender))                                                      |
+|                                 |                                                    Amsterdam ([AntskeFokkens](AntskeFokkens))                                                    |
+|                                 |                                                      Singapore ([FrancisBond](FrancisBond))                                                      |
 |                                 |                                                    Stanford ([DanFlickinger](DanFlickinger))                                                     |
-|                                 |                                                    LLF ([BertholdCrysmann](BertholdCrysmann))                                                    |
-|                                 |                                                     NTNU (Lars Hellan, proxy Dan Flickinger)                                                     |
-|           10:10–10:20           | ERS Tutorial Recap ([DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender), [AnnCopestake](AnnCopestake), [WoodleyPackard](/WoodleyPackard)) |
-|           10:20–10:40           |                                            Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                             |
-|           10:40–11:00           |                                              Grammar Update for Zhong ([FrancisBond](FrancisBond))                                               |
+|                                 |                                                   Paris ([BertholdCrysmann](BertholdCrysmann))                                                   |
+|                                 |                                                   Trondheim (Lars Hellan, via Dan Flickinger)                                                    |
+|                                 |                                                       Oslo ([StephanOepen](StephanOepen))                                                        |
+|           10:10–10:20           |                                            Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                             |
+|           10:20–10:40           |                                              Grammar Update for Zhong ([FrancisBond](FrancisBond))                                               |
+|           10:40–11:00           | ERS Tutorial Recap ([DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender), [AnnCopestake](AnnCopestake), [WoodleyPackard](/WoodleyPackard)) |
 |   11:00–11:30 *Coffee Break*    |                                                                                                                                                  |
 | 11:30–13:00 *Plenary Session 2* |                                                                                                                                                  |
 |           11:30–12:00           |                                  Recent Developments in Statistical Transfer ([MichaelGoodman](MichaelGoodman))                                  |
