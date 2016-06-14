@@ -128,7 +128,7 @@ at Stanford University:
 
 -   [StephanOepen](StephanOepen) wouldn't miss it!
 
--   [PetyaOsenova](PetyaOsenova)
+-   [PetyaOsenova](PetyaOsenova) - regretful
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
@@ -151,7 +151,7 @@ at Stanford University:
 
 -   [JoaoSilva](JoaoSilva)
 
--   [KirilSimov](/KirilSimov)
+-   [KirilSimov](/KirilSimov) - regretful
 
 -   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
 
@@ -166,7 +166,7 @@ at Stanford University:
 
 -   [JunichiTsujii](/JunichiTsujii)
 
--   [HansUszkoreit](HansUszkoreit)
+-   [HansUszkoreit](HansUszkoreit) - regretful
 
 -   [ErikVelldal](ErikVelldal)
 
@@ -182,7 +182,7 @@ at Stanford University:
 
 -   [JimWhite](JimWhite)
 
--   [FeiyuXu](FeiyuXu)
+-   [FeiyuXu](FeiyuXu) - regretful
 
 -   [PingXue](/PingXue) - June 16-19 (arriving early afternoon on June
     16; will miss some evening sessions)
