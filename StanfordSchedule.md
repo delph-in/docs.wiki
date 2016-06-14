@@ -14,7 +14,7 @@
 |                                 |                                                                    LLF ([BertholdCrysmann](BertholdCrysmann))                                                                     |
 |                                 |                                                                     NTNU (Lars Hellan, proxy Dan Flickinger)                                                                      |
 |           10:10–10:20           |                 ERS Tutorial Recap ([DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender), [AnnCopestake](AnnCopestake), [WoodleyPackard](/WoodleyPackard))                  |
-|           10:20–10:40           |                                                                         Grammar Update for Indra (David)                                                                          |
+|           10:20–10:40           |                                                             Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                                             |
 |           10:40–11:00           |                                                               Grammar Update for Zhong ([FrancisBond](FrancisBond))                                                               |
 |   11:00–11:30 *Coffee Break*    |                                                                                                                                                                                   |
 | 11:30–13:00 *Plenary Session 2* |                                                                                                                                                                                   |
