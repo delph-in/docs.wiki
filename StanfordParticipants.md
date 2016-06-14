@@ -160,9 +160,7 @@ at Stanford University:
 -   [SanghounSong](SanghounSong) - will unfortunately can't be there,
     but hope to Skype in.
 
--   [WeiweiSun](WeiweiSun) - June 16-20
-
--   [LilingTan](LilingTan)
+-   [WeiweiSun](WeiweiSun) - regretful
 
 -   TJTrimble - June 18-19
 
