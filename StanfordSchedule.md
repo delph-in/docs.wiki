@@ -1,68 +1,82 @@
 # Tentative Timetable
 
-|                                 |                                                                                                                                                                                   |
-|:-------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|                                 |                                                                                                                                                                                   |
-|      **June 16, Thursday**      |                                                                                                                                                                                   |
-| 09:00–11:00 *Plenary Session 1* |                                                                                                                                                                                   |
-|           09:00–10:10           |                                                                      Site Updates (Five to Ten Minutes Each)                                                                      |
-|                                 |                                                                       Cambridge ([GuyEmerson](GuyEmerson))                                                                        |
-|                                 |                                                                    U. Washington ([EmilyBender](EmilyBender))                                                                     |
-|                                 |                                                                       VUA ([AntskeFokkens](AntskeFokkens))                                                                        |
-|                                 |                                                                         NTU ([FrancisBond](FrancisBond))                                                                          |
-|                                 |                                                                     Stanford ([DanFlickinger](DanFlickinger))                                                                     |
-|                                 |                                                                    LLF ([BertholdCrysmann](BertholdCrysmann))                                                                     |
-|                                 |                                                                     NTNU (Lars Hellan, proxy Dan Flickinger)                                                                      |
-|           10:10–10:20           |                 ERS Tutorial Recap ([DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender), [AnnCopestake](AnnCopestake), [WoodleyPackard](/WoodleyPackard))                  |
-|           10:20–10:40           |                                                             Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                                             |
-|           10:40–11:00           |                                                               Grammar Update for Zhong ([FrancisBond](FrancisBond))                                                               |
-|   11:00–11:30 *Coffee Break*    |                                                                                                                                                                                   |
-| 11:30–13:00 *Plenary Session 2* |                                                                                                                                                                                   |
-|           11:30–12:00           |                                                  Recent Developments in Statistical Transfer ([MichaelGoodman](MichaelGoodman))                                                   |
-|           12:00–12:30           |                       PyDMRS (with Demo) and Work (in Progress) on a DMRS Graph Description Language ([AlexKuhnle](/AlexKuhnle), [GuyEmerson](GuyEmerson))                        |
-|           12:30–13:00           |                   Huge Morphological Grammars with ACE and LKB: on the Example of Automatically Generated Grammars of Chintang ([OlgaZamaraeva](OlgaZamaraeva))                   |
-|  13:00–14:00 *Lunch (On-Site)*  |                                                                                                                                                                                   |
-| 14:00–16:00 *Plenary Session 3* |                                                                                                                                                                                   |
-|           14:00–14:30           |                                     Discussion: Calculating Alternative Sets for Focus-Sensitive Operators ([KristenHowell](/KristenHowell))                                      |
-|           14:30–14:50           |                                        Thesis proposal: Agreement & Coordination in Grammar Customization ([LaurieDermer](/LaurieDermer))                                         |
-|           14:50–15:10           |                                        Thesis proposal: Valence-Changing Morphology in Grammar Customization ([ChrisCurtis](ChrisCurtis))                                         |
-|           15:10–15:40           |                                               Reconsidering the Characteristic Variable Principle ([JoshuaCrowgey](JoshuaCrowgey))                                                |
-|           15:40–16:00           |                                                     Modular HPSG for Scaling DELPH-IN Grammars ([GlennSlayden](GlennSlayden))                                                     |
-|   16:00–16:30 *Coffee Break*    |                                                                                                                                                                                   |
-| 16:30–18:00 *Plenary Session 4* |                                                                                                                                                                                   |
-|           16:30–17:10           |                                                   Resumption (and Reduplication) in HaG ([BertholdCrysmann](BertholdCrysmann))                                                    |
-|           17:10–17:30           |                     Report on AESW Shared Task Results ([DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard), [MichaelGoodman](MichaelGoodman))                      |
-|           17:30–18:00           | The ERG Semantic Interface: Making Dreams Come True ([StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard), [FrancisBond](FrancisBond)) |
+|                                 |                                                                                                                                                  |
+|:-------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------:|
+|                                 |                                                                                                                                                  |
+|      **June 16, Thursday**      |                                                                                                                                                  |
+| 09:00–11:00 *Plenary Session 1* |                                                                                                                                                  |
+|           09:00–10:10           |                                                     Site Updates (Five to Ten Minutes Each)                                                      |
+|                                 |                                                       Cambridge ([GuyEmerson](GuyEmerson))                                                       |
+|                                 |                                                    U. Washington ([EmilyBender](EmilyBender))                                                    |
+|                                 |                                                       VUA ([AntskeFokkens](AntskeFokkens))                                                       |
+|                                 |                                                         NTU ([FrancisBond](FrancisBond))                                                         |
+|                                 |                                                    Stanford ([DanFlickinger](DanFlickinger))                                                     |
+|                                 |                                                    LLF ([BertholdCrysmann](BertholdCrysmann))                                                    |
+|                                 |                                                     NTNU (Lars Hellan, proxy Dan Flickinger)                                                     |
+|           10:10–10:20           | ERS Tutorial Recap ([DanFlickinger](DanFlickinger), [EmilyBender](EmilyBender), [AnnCopestake](AnnCopestake), [WoodleyPackard](/WoodleyPackard)) |
+|           10:20–10:40           |                                            Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                             |
+|           10:40–11:00           |                                              Grammar Update for Zhong ([FrancisBond](FrancisBond))                                               |
+|   11:00–11:30 *Coffee Break*    |                                                                                                                                                  |
+| 11:30–13:00 *Plenary Session 2* |                                                                                                                                                  |
+|           11:30–12:00           |                                  Recent Developments in Statistical Transfer ([MichaelGoodman](MichaelGoodman))                                  |
+|           12:00–12:30           |       PyDMRS (with Demo) and Work (in Progress) on a DMRS Graph Description Language ([AlexKuhnle](/AlexKuhnle), [GuyEmerson](GuyEmerson))       |
+|           12:30–13:00           |  Huge Morphological Grammars with ACE and LKB: on the Example of Automatically Generated Grammars of Chintang ([OlgaZamaraeva](OlgaZamaraeva))   |
+|  13:00–14:00 *Lunch (On-Site)*  |                                                                                                                                                  |
+| 14:00–16:00 *Plenary Session 3* |                                                                                                                                                  |
+|           14:00–14:30           |                     Discussion: Calculating Alternative Sets for Focus-Sensitive Operators ([KristenHowell](/KristenHowell))                     |
+|           14:30–14:50           |                        Thesis proposal: Agreement & Coordination in Grammar Customization ([LaurieDermer](/LaurieDermer))                        |
+|           14:50–15:10           |                        Thesis proposal: Valence-Changing Morphology in Grammar Customization ([ChrisCurtis](ChrisCurtis))                        |
+|           15:10–15:40           |                               Reconsidering the Characteristic Variable Principle ([JoshuaCrowgey](JoshuaCrowgey))                               |
+|           15:40–16:00           |                                    Modular HPSG for Scaling DELPH-IN Grammars ([GlennSlayden](GlennSlayden))                                     |
+|   16:00–16:30 *Coffee Break*    |                                                                                                                                                  |
+| 16:30–18:00 *Plenary Session 4* |                                                                                                                                                  |
+|           16:30–17:10           |                                   Resumption (and Reduplication) in HaG ([BertholdCrysmann](BertholdCrysmann))                                   |
+|           17:10–18:00           |              Discussion: Use of DELPH-IN Resources in Teaching ([UlrichSchaefer](UlrichSchaefer), [MelanieSiegel](/MelanieSiegel))               |
 
-|                                 |     |
-|:-------------------------------:|:---:|
-|                                 |     |
-|       **June 17, Friday**       |     |
-| 09:00–11:00 *Plenary Session 5* |     |
-|   11:00–11:30 *Coffee Break*    |     |
-| 11:30–13:00 *Plenary Session 6* |     |
-|  13:00–14:00 *Lunch (On-Site)*  |     |
-| 14:00–16:00 *Plenary Session 7* |     |
-|   16:00–16:30 *Coffee Break*    |     |
-| 16:30–18:30 *Plenary Session 8* |     |
+|                                 |                                                                                                                                                                                              |
+|:-------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|                                 |                                                                                                                                                                                              |
+|       **June 17, Friday**       |                                                                                                                                                                                              |
+| 09:00–11:00 *Plenary Session 5* |                                                                                                                                                                                              |
+|           09:00–09:20           |                                                              Generalized Quantifiers to SQL ([WoodleyPackard](/WoodleyPackard))                                                              |
+|           09:20–09:50           |                                                 Taking out Scope: Generation from Semantic Dependency Graphs ([StephanOepen](StephanOepen))                                                  |
+|           09:50–10:30           |                                                                 Discussion: Mal-Rules ([LuisMorgadoCosta](LuisMorgadoCosta))                                                                 |
+|           10:30–11:00           |                                                                                       Business Meeting                                                                                       |
+|   11:00–11:30 *Coffee Break*    |                                                                                                                                                                                              |
+| 11:30–13:00 *Plenary Session 6* |                                                                                                                                                                                              |
+|           11:30–12:00           |                                                            Revisiting Compositionality ([AnnCopestake](AnnCopestake); via Skype)                                                             |
+|           12:00–12:30           |                           Report on AESW Shared Task Results ([DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard), [MichaelGoodman](MichaelGoodman))                           |
+|           12:30–13:00           | Updates on the ERG Semantic Interface: Making Dreams Come True ([StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard), [FrancisBond](FrancisBond)) |
+|  13:00–14:00 *Lunch (On-Site)*  |                                                                                                                                                                                              |
+| 14:00–16:00 *Plenary Session 7* |                                                                                                                                                                                              |
+|           14:00–14:30           |                                               Tools Updates: [PyDelphin](PyDelphin) v0.5.0 and gTest v0.1.0 ([MichaelGoodman](MichaelGoodman))                                               |
+
+\|\|14:30–15:00 \|\|The Delphin-Viz Library: RESTful API and
+Browser-Based Visualisations of Different DELPH-IN Data Structures
+([NedLetcher](NedLetcher), [MichaelGoodman](MichaelGoodman),
+[StephanOepen](StephanOepen))
 
 |                                       |                                                                                                                                                 |
-|:-------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------:|
+|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| 14:50–16:00                           | Discussion:                                                                                                                                     |
+| 16:00–16:30 *Coffee Break*            |                                                                                                                                                 |
+| 16:30–18:00 *Plenary Session 8*       |                                                                                                                                                 |
+| 16:30–18:00                           | (Non-Virtual) Linguistic Analysis Design: Phenomenon to be Decided ([FrancisBond](FrancisBond))                                                 |
 |                                       |                                                                                                                                                 |
-|         **June 18, Saturday**         |                                                                                                                                                 |
-|    09:00–10:30 *Plenary Session 9*    |                                                                                                                                                 |
-|              09:00–09:30              |                                         Functional Distributional Semantics ([GuyEmerson](GuyEmerson))                                          |
-|              09:30–10:00              |                                       Discussion: Deciding on Word Sense Inventories for ‘Deep’ Grammars                                        |
-|              10:00–10:30              |                                      Discussion: Nominalizations, Valence Alterations, and Role Assignment                                      |
-|      10:30–11:00 *Coffee Break*       |                                                                                                                                                 |
-|   11:00–12:30 *Plenary Session 10*    |                                                                                                                                                 |
-|              11:00–11:30              | Development of a Small Corpus of Syntactic Phenomena, Focusing in Particular on Evaluating Inter-Annotator Agreement ([NedLetcher](NedLetcher)) |
-|              11:30–12:30              |                                    Maintenance, Sharing, and Re-Use of Resources: Lexica, Test Suites, etc.                                     |
-|     12:30–13:30 *Lunch (On-Site)*     |                                                                                                                                                 |
-|   13:30–15:00 *Plenary Session 11*    |                                                                                                                                                 |
-|              13:30–13:50              |                                   Integration of Robust Parsing into ACE ([WoodleyPackard](/WoodleyPackard))                                    |
-|              13:50–14:20              |                   Discussion: Robust Parsing with the ERG ([WoodleyPackard](/WoodleyPackard), [DanFlickinger](DanFlickinger))                   |
-|              14:20–15:00              |                                      Discussion: Demonstrating the Utility of ‘Deep’ Linguistic Processing                                      |
+| **June 18, Saturday**                 |                                                                                                                                                 |
+| 09:00–10:30 *Plenary Session 9*       |                                                                                                                                                 |
+| 09:00–09:30                           | Functional Distributional Semantics ([GuyEmerson](GuyEmerson))                                                                                  |
+| 09:30–10:00                           | Discussion: Deciding on Word Sense Inventories for ‘Deep’ Grammars                                                                              |
+| 10:00–10:30                           | Discussion: Nominalizations, Valence Alterations, and Role Assignment                                                                           |
+| 10:30–11:00 *Coffee Break*            |                                                                                                                                                 |
+| 11:00–12:30 *Plenary Session 10*      |                                                                                                                                                 |
+| 11:00–11:30                           | Development of a Small Corpus of Syntactic Phenomena, Focusing in Particular on Evaluating Inter-Annotator Agreement ([NedLetcher](NedLetcher)) |
+| 11:30–12:30                           | Maintenance, Sharing, and Re-Use of Resources: Lexica, Test Suites, etc.                                                                        |
+| 12:30–13:30 *Lunch (On-Site)*         |                                                                                                                                                 |
+| 13:30–15:00 *Plenary Session 11*      |                                                                                                                                                 |
+| 13:30–13:50                           | Integration of Robust Parsing into ACE ([WoodleyPackard](/WoodleyPackard))                                                                      |
+| 13:50–14:20                           | Discussion: Robust Parsing with the ERG ([WoodleyPackard](/WoodleyPackard), [DanFlickinger](DanFlickinger))                                     |
+| 14:20–15:00                           | Discussion: Demonstrating the Utility of ‘Deep’ Linguistic Processing                                                                           |
 | 15:00–22:00 *Excursion and BBQ Party* |                                                                                                                                                 |
 |                                       |                                                                                                                                                 |
 
