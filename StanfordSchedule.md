@@ -7,7 +7,7 @@
 | 09:00–11:00 *Plenary Session 1* |                                                                                                                                                  |
 |           09:00–10:10           |                                                     Site Updates (Five to Ten Minutes Each)                                                      |
 |                                 |                                                       Cambridge ([GuyEmerson](GuyEmerson))                                                       |
-|                                 |                                                     Washington ([EmilyBender](EmilyBender))                                                      |
+|                                 |                                                       Seattle ([EmilyBender](EmilyBender))                                                       |
 |                                 |                                                    Amsterdam ([AntskeFokkens](AntskeFokkens))                                                    |
 |                                 |                                                      Singapore ([FrancisBond](FrancisBond))                                                      |
 |                                 |                                                    Stanford ([DanFlickinger](DanFlickinger))                                                     |
