@@ -4,7 +4,7 @@ This page gives information for the ERS tutorials at LREC and
 [NAACL](http://naacl.org/naacl-hlt-2016/t1.html) 2016.
 
 -   [Final version of
-    slides](http://faculty.washington.edu/ebender/ERS-tutorial.pdf)
+    slides](http://faculty.washington.edu/ebender/papers/ERS-tutorial.pdf)
     (from NAACL)
 
 # English Resource Semantics: Getting Started
