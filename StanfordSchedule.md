@@ -12,7 +12,7 @@
 |                                 |                                                      Singapore ([FrancisBond](FrancisBond))                                                      |
 |                                 |                                                    Stanford ([DanFlickinger](DanFlickinger))                                                     |
 |                                 |                                                   Paris ([BertholdCrysmann](BertholdCrysmann))                                                   |
-|                                 |                                                   Trondheim (Lars Hellan, via Dan Flickinger)                                                    |
+|                                 |                                    Trondheim ([LarsHellan](/LarsHellan), via [DanFlickinger](DanFlickinger))                                     |
 |                                 |                                                       Oslo ([StephanOepen](StephanOepen))                                                        |
 |           10:10–10:20           |                                            Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                             |
 |           10:20–10:40           |                                              Grammar Update for Zhong ([FrancisBond](FrancisBond))                                               |
