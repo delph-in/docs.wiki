@@ -141,7 +141,7 @@ at Stanford University:
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
--   [ZinaPozen](ZinaPozen)
+-   [ZinaPozen](ZinaPozen) - June 18 only
 
 -   [SusanneRiehemann](/SusanneRiehemann) - likely Saturday only
 
