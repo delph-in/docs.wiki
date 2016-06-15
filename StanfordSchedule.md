@@ -31,7 +31,7 @@
 |           15:40–16:00           |                                    Modular HPSG for Scaling DELPH-IN Grammars ([GlennSlayden](GlennSlayden))                                     |
 |   16:00–16:30 *Coffee Break*    |                                                                                                                                                  |
 | 16:30–18:00 *Plenary Session 4* |                                                                                                                                                  |
-|           16:30–17:10           |                                   Resumption (and Reduplication) in HaG ([BertholdCrysmann](BertholdCrysmann))                                   |
+|           16:30–17:10           |                                   Reduplication (and Resumption) in HaG ([BertholdCrysmann](BertholdCrysmann))                                   |
 |           17:10–18:00           |              Discussion: Use of DELPH-IN Resources in Teaching ([UlrichSchaefer](UlrichSchaefer), [MelanieSiegel](/MelanieSiegel))               |
 
 |                                       |                                                                                                                                                                                                        |
@@ -100,7 +100,7 @@
 -   Singly-Rooted Dependency Graphs (DMRS, EDS) and Other Graph
     Transformations ([MichaelGoodman](MichaelGoodman))
 
--   Implementing Resumption and Reduplication in the DELPH-IN Formalism
+-   Implementing Resumption in the DELPH-IN Formalism
     ([BertholdCrysmann](BertholdCrysmann))
 
 -   Use of Default Inheritance in Lexical Signs and Constructions
