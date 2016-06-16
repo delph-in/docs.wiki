@@ -33,7 +33,7 @@ dependencies. The code is [available](http://svn.delph-in.net/wsi/)
 under an open-source license.
 
 New, work-in-progress RESTful
-\[<http://erg.delph-in.net/rest/0.9/parse?derivation=json&input=Abrams%20arrived.%7C%5Binterface>\]\]
+[interface](http://erg.delph-in.net/rest/0.9/parse?derivation=json&input=Abrams%20arrived.)
 to ERG on-line parser; see [ErgApi](ErgApi) page.
 
 ERG 1214 release, finally official (as of June 15, 2016).
