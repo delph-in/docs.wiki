@@ -118,3 +118,6 @@
 
 -   "... that way you don't have to have a glass in your hand." --- FCB
     "I'm fine with that." --- RD
+
+-   Q: Why did you let a stranger modify your BIOS in the middle of a
+    demo? A: We're both from Cambridge.
