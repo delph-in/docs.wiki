@@ -88,6 +88,9 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 -   Lexical Development for Small Grammars
     ([WoodleyPackard](/WoodleyPackard))
 
+-   “*agree*” roadmap: discussion, demo, development, demands,
+    distribution, dissemination ([GlennSlayden](GlennSlayden))
+
 -   Setting up Everything to Start a New Grammar Using the Matrix
     (Requestor: [MelanieSiegel](/MelanieSiegel))
 
