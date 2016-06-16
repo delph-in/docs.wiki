@@ -8,7 +8,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 |      **June 16, Thursday**      |                                                                                                                                                    |
 | 09:00–11:00 *Plenary Session 1* |                                                                                                                                                    |
 |           09:00–10:10           |                                                      Site Updates (Five to Ten Minutes Each)                                                       |
-|                                 |                                                        Cambridge ([GuyEmerson](GuyEmerson))                                                        |
+|                                 |                                 [Cambridge](http://www.delph-in.net/2016/cambridge.pdf) ([GuyEmerson](GuyEmerson))                                 |
 |                                 |                                    [Seattle](http://www.delph-in.net/2016/uw.pdf) ([EmilyBender](EmilyBender))                                     |
 |                                 |                                 [Amsterdam](http://www.delph-in.net/2016/vua.pdf) ([AntskeFokkens](AntskeFokkens))                                 |
 |                                 |                                                     Stanford ([DanFlickinger](DanFlickinger))                                                      |
