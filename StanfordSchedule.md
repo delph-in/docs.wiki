@@ -107,3 +107,6 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 
 -   Use of Default Inheritance in Lexical Signs and Constructions
     ([DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen))
+
+-   100 things sem & prag (Closed SIG: [AlexLascarides](AlexLascarides),
+    [EmilyBender](EmilyBender))
