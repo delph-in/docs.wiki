@@ -182,7 +182,7 @@ at Stanford University:
 
 -   [TomWasow](/TomWasow) - June 16-20
 
--   [JimWhite](JimWhite)
+-   [JimWhite](JimWhite) - June 18-19
 
 -   [FeiyuXu](FeiyuXu) - regretful
 
