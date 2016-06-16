@@ -1,5 +1,5 @@
-The following is the list of people invited for the 2016 DELPH-IN Summit
-at Stanford University:
+The following is the list of people invited for the [2016 DELPH-IN
+Summit at Stanford University](StanfordTop):
 
 -   [EliasAamodt](/EliasAamodt)
 
