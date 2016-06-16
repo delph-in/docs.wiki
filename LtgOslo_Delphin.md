@@ -67,7 +67,7 @@ coming together in the ERG *trunk*; in a first instance, it will be
 validated in in-house projects at LTG.
 
 In the LAP context, there now is a [live pilot
-portal](http://lap-test.hpc.uio.no) providing Web access to
+portal](http://lap.clarino.uio.no) providing Web access to
 pre-configured tokenization, PoS tagging, and syntactic dependency
 parsing tools for English and Norwegian (running on a Norwegian national
 supercomputer, i.e. potentially making available high-performance
