@@ -29,7 +29,17 @@ for public download.
 
 [WeSearch services](http://wesearch.delph-in.net) re-worked recently;
 now client-side visualization (generic JavaScript packages) and semantic
-dependency
+dependencies. The code is [available](http://svn.delph-in.net/wsi/)
+under an open-source license.
+
+New, work-in-progress RESTful
+\[<http://erg.delph-in.net/rest/0.9/parse?derivation=json&input=Abrams%20arrived.%7C%5Binterface>\]\]
+to ERG on-line parser; see [ErgApi](ErgApi) page.
+
+ERG 1214 release, finally official (as of June 15, 2016).
+
+Ongoing work on generation from Elementary Dependency Structures (later
+on the programme).
 
 # 2014 Site Update
 
