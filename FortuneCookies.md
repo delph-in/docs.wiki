@@ -115,3 +115,6 @@
     to fail." --- slow-science.org
 
 -   "Coerce everything; type nothing." --- FCB
+
+-   "... that way you don't have to have a glass in your hand." --- FCB
+    "I'm fine with that." --- RD
