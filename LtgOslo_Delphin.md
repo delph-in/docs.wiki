@@ -8,6 +8,29 @@ overviews of (more or less) relevant developments at individual sites.
 This page is intended to develop into a stream of LTG updates related to
 DELPH-IN.
 
+# 2016 Site Update
+
+Currently not much funded project activity with near-exclusive focus on
+DELPH-IN technologies; Linguistic Analysis Portal (LAP) now (almost) [in
+production](http://lap.clarino.uio.no); ERG parsing stack to be
+integrated in the next twelve months.
+
+Angelina Ivanova has defended her [doctoral
+thesis](https://www.duo.uio.no/handle/10852/48673), which contains some
+encouraging results for grammar-based parsing; in-depth summary of
+parser comparison recently published in [Journal of Language
+Modelling](http://jlm.ipipan.waw.pl/index.php/JLM/article/view/101).
+
+[Semantic Dependency Parsing](http://sdp.delph-in.net) tasks at
+[SemEval](/SemEval) 2014 and 2015 attracted some 15 teams; emerging
+visibility of ERG-derived (bi-lexical) semantic dependencies. All target
+representations now available via the LDC; open-source sub-set available
+for public download.
+
+[WeSearch services](http://wesearch.delph-in.net) re-worked recently;
+now client-side visualization (generic JavaScript packages) and semantic
+dependency
+
 # 2014 Site Update
 
 The
