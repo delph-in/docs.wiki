@@ -11,9 +11,9 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 |                                 |                                                       Cambridge ([GuyEmerson](GuyEmerson))                                                       |
 |                                 |                                   [Seattle](http://www.delph-in.net/2016/uw.pdf) ([EmilyBender](EmilyBender))                                    |
 |                                 |                                                    Amsterdam ([AntskeFokkens](AntskeFokkens))                                                    |
-|                                 |                                  [Singapore](http://www.delph-in.net/2016/ntu.pdf) ([FrancisBond](FrancisBond))                                  |
 |                                 |                                                    Stanford ([DanFlickinger](DanFlickinger))                                                     |
 |                                 |                                    Trondheim ([LarsHellan](/LarsHellan), via [DanFlickinger](DanFlickinger))                                     |
+|                                 |                                  [Singapore](http://www.delph-in.net/2016/ntu.pdf) ([FrancisBond](FrancisBond))                                  |
 |                                 |                                                   Paris ([BertholdCrysmann](BertholdCrysmann))                                                   |
 |                                 |                                 [Oslo](http://moin.delph-in.net/LtgOslo/Delphin) ([StephanOepen](StephanOepen))                                  |
 |           10:10–10:20           |                                            Grammar Update for Indra ([DavidMoeljadi](DavidMoeljadi))                                             |
