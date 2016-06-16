@@ -10,9 +10,9 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 |           09:00–10:10           |                                                     Site Updates (Five to Ten Minutes Each)                                                      |
 |                                 |                                                       Cambridge ([GuyEmerson](GuyEmerson))                                                       |
 |                                 |                                   [Seattle](http://www.delph-in.net/2016/uw.pdf) ([EmilyBender](EmilyBender))                                    |
-|                                 |                                                    Amsterdam ([AntskeFokkens](AntskeFokkens))                                                    |
+|                                 |                                [Amsterdam](http://www.delph-in.net/2016/vua.pdf) ([AntskeFokkens](AntskeFokkens))                                |
 |                                 |                                                    Stanford ([DanFlickinger](DanFlickinger))                                                     |
-|                                 |                                    Trondheim ([LarsHellan](/LarsHellan), via [DanFlickinger](DanFlickinger))                                     |
+|                                 |                [Trondheim](http://www.delph-in.net/2016/ntnu.pdf) ([LarsHellan](/LarsHellan), via [DanFlickinger](DanFlickinger))                |
 |                                 |                                  [Singapore](http://www.delph-in.net/2016/ntu.pdf) ([FrancisBond](FrancisBond))                                  |
 |                                 |                                                   Paris ([BertholdCrysmann](BertholdCrysmann))                                                   |
 |                                 |                                 [Oslo](http://moin.delph-in.net/LtgOslo/Delphin) ([StephanOepen](StephanOepen))                                  |
