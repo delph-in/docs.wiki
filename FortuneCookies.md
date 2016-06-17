@@ -121,3 +121,6 @@
 
 -   Q: Why did you let a stranger modify your BIOS in the middle of a
     demo? A: We're both from Cambridge.
+
+-   All models are wrong; some models are useful --- [George
+    Box](http://en.wikipedia.org/wiki/All_models_are_wrong)
