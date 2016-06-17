@@ -115,5 +115,5 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 -   100 things sem & prag (Closed SIG: [AlexLascarides](AlexLascarides),
     [EmilyBender](EmilyBender))
 
--   Easier TDL editing, syntax highlighting; version control; in-browser
-    editing (Requestor: [LuisMorgadoCosta](LuisMorgadoCosta))
+-   Metagrammar issues; version control; browser-based CLIMB (Requestor:
+    [LuisMorgadoCosta](LuisMorgadoCosta))
