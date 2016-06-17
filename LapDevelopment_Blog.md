@@ -32,7 +32,7 @@ more of the following components:
 Disambiguator wrapper 5) Statistical Disambiguator 6) Statistical
 Disambiguator wrapper.
 
-To do so we have decided to use the Sturting Data and parts of AVIS
+To do so we have decided to use the Storting Data and parts of AVIS
 corpus as a test data. We have discussed also the possibility of using
 Norwegian Wikipedia as a source of more strange text input but decided
 to postpone this step till the moment that all of the test
@@ -43,3 +43,22 @@ action plan consists of the following steps:
 components. 2) Log the output and error messages corresponding to each
 step. 3) Customize the lap script in order to handle a more verbose
 output of relevant information.
+
+# Week 24
+
+Eman and Milen worked jointly on the OBT debugging sketched in week 23.
+We ran a full OBT workflow on some 15000 input files from the storting
+dataset and were able to find a new feature of OBT: for closing
+parentheses at the end of a sentence, the pos tag occupies the slot
+usually reserved for features, tricking LAP into thinking that the
+end-of-sentence symbol "&lt;&lt;&lt;" is a pos and breaking sentence /
+token alignment.
+
+LAP is now patched to work with this feature, with several improvements
+both in the obt wrappers and the Library (see commit messages for info).
+
+We also started discussing avenues for overcoming the single mongodb
+bottleneck in LAP/Galaxy proper. For our backdoor LAP runs, we have now
+decided to launch N mongos (for instance 10) to improve performance.
+Milen is launching a new batch of jobs as I am writing this, we are
+hopeful we won't discover new OBT features on Monday.
