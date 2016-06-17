@@ -52,7 +52,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 |                                   12:30–13:00                                    |      Updates on the ERG Semantic Interface: Making Dreams Come True ([StephanOepen](StephanOepen), [DanFlickinger](DanFlickinger), [WoodleyPackard](/WoodleyPackard), [FrancisBond](FrancisBond))      |
 |                          13:00–14:00 *Lunch (On-Site)*                           |                                                                                                                                                                                                        |
 |     14:00–16:00 *Plenary Session 7* (Chair: [AntskeFokkens](AntskeFokkens))      |                                                                                                                                                                                                        |
-|                                   14:00–14:30                                    |                                                    Tools Updates: [PyDelphin](PyDelphin) v0.5.0 and gTest v0.1.0 ([MichaelGoodman](MichaelGoodman))                                                    |
+|                                   14:00–14:30                                    |                                                          Tools Updates: PyDelphin v0.5.0 and gTest v0.1.0 ([MichaelGoodman](MichaelGoodman))                                                           |
 |                                   14:30–15:00                                    | The Delphin-Viz Library: RESTful API and Browser-Based Visualisations of Different DELPH-IN Data Structures ([NedLetcher](NedLetcher), [MichaelGoodman](MichaelGoodman), [StephanOepen](StephanOepen)) |
 |                                   14:50–15:20                                    |                                         Standardizing Interface Representations for Downstream Tasks like Entailment or Reasoning ([DickCrouch](/DickCrouch))                                          |
 |                                   15:20–16:00                                    |                                   Discussion: Meaning Representations for Entailment or Reasoning ([CleoCondoravdi](/CleoCondoravdi), [StephanOepen](StephanOepen))                                    |
@@ -94,7 +94,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 -   Setting up Everything to Start a New Grammar Using the Matrix
     (Requestor: [MelanieSiegel](/MelanieSiegel))
 
--   The Delphin-Viz Library and Other Applications of the New Restful
+-   The Delphin-Viz Library and Other Applications of the New RESTful
     API ([NedLetcher](NedLetcher))
 
 -   Tutorial on LUI and ACE (Requestor:
