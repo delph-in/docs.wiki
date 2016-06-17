@@ -31,7 +31,7 @@ Woodley: it would be good to collect these examples.
 Oe: the charts might be fuller than you would like, but they actually
 might be needed.
 
-Dan: Re the Chintang grammar: how did we get to 54 pos classses from the
+Dan: Re the Chintang grammar: how did we get to 54 pos classes from the
 initial 13 or so
 
 Emily: I took the 13 or so and allowed them to apply three times and got
@@ -39,7 +39,9 @@ to 54.
 
 Woodley: 13\*3 = 54?!
 
-Emily: not all of them are allowed to iterate, ...
+Emily: not all of them are allowed to iterate, and not all things
+treated as one position class in a prose grammar come out that way in an
+implemented grammar
 
 Woodley: is this due to an issue with how Grammar Matrix does morphology
 or is this a formalism problem?
