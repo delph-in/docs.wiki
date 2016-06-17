@@ -80,7 +80,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 # Proposed Special-Interest Groups (Sunday and Monday)
 
 -   Integrating \*MRS with External Projects (WordNet, FrameNet, etc.)
-    \[[MichaelGoodman](MichaelGoodman)\]
+    ([MichaelGoodman](MichaelGoodman))
 
 -   Getting DELPH-IN Processing into the NLTK
     ([MichaelGoodman](MichaelGoodman), [UlrichSchaefer](UlrichSchaefer))
@@ -114,3 +114,6 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 
 -   100 things sem & prag (Closed SIG: [AlexLascarides](AlexLascarides),
     [EmilyBender](EmilyBender))
+
+-   Easier TDL editing, syntax highlighting; version control; in-browser
+    editing (Requestor: [LuisMorgadoCosta](LuisMorgadoCosta))
