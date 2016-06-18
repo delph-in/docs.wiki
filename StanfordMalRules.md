@@ -52,7 +52,7 @@ Emily:
     to come up with the configuration with the error is better or worse
     than "here's one weird rule that handles this case".
 
-Luis
+Luis:
 
 -   I think I may not have been clear about this. The idea would be to
     strip down the grammar, building in an on-off switch. Ultimately, we
