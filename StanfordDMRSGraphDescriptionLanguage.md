@@ -13,10 +13,12 @@ Scribe: Wenjie (apologies for roughness of notes!)
 
 **\[Mid-presentation questions\]**
 
-Alex **L**ascarides: With this string, that you are converting these
-DMRS-es to, how will control work? Will you get a given noun, with (of
-one? ARG1) relation to more than one thing coming along? So, you sort of
-mean, two right arrows coming out of that string? What happens there?
+Alex **L**ascarides:
+
+-   With this string, that you are converting these DMRS-es to, how will
+    control work? Will you get a given noun, with (of one? ARG1)
+    relation to more than one thing coming along? So, you sort of mean,
+    two right arrows coming out of that string? What happens there?
 
 Alex **K**unhle:
 
