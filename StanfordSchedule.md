@@ -93,7 +93,8 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
     distribution, dissemination ([GlennSlayden](GlennSlayden))
 
 -   Setting up Everything to Start a New Grammar Using the Matrix
-    (Requestor: [MelanieSiegel](/MelanieSiegel))
+    (Requestor: [MelanieSiegel](/MelanieSiegel)): see
+    <http://courses.washington.edu/ling567/lab1.html>
 
 -   The Delphin-Viz Library and Other Applications of the New RESTful
     API ([NedLetcher](NedLetcher), [StephanOepen](StephanOepen))
