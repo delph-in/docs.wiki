@@ -216,13 +216,13 @@ bit of compactness and readability for additional information content.
 The EDS graphs are formally (if not necessarily linguistically) very
 similar to [Abstract Meaning Representation](http://amr.isi.edu/) (AMR),
 and it is straightforward to serialize the bulk of the information in an
-EDS in AMR syntax (we are grateful to [MichaelGoodman](MichaelGoodman),
-who inspired this serialization option). For cross-framework
-interoperability, the EDS implementation in Common Lisp supports
-(trivial) conversion of EDS graphs into the tree-like format (with node
-re-entrancies, as needed) of AMRs, where the top node is at the root of
-the tree, and inverse roles (like, for example, ARG1-of) serve to
-indicate incoming edges to nodes:
+EDS in AMR-like PenMan syntax (we are grateful to
+[MichaelGoodman](MichaelGoodman), who inspired this serialization
+option). For cross-framework interoperability, the EDS implementation in
+Common Lisp supports (trivial) conversion of EDS graphs into the
+tree-like format (with node re-entrancies, as needed) of AMRs, where the
+top node is at the root of the tree, and inverse roles (like, for
+example, ARG1-of) serve to indicate incoming edges to nodes:
 
       # ::id 20209013
       # ::snt A similar technique is almost impossible to apply to other crops.
@@ -237,7 +237,7 @@ indicate incoming edges to nodes:
                             :ARG1-of (e24 / _other_a_1 :lnk "<53:58>")
                             :BV-of (_2 / udef_q :lnk "<53:100>")))))
 
-Note that in AMR serialization the characterization pointers are
+Note that in AMR-like serialization the characterization pointers are
 rendered as a pseudo-role :lnk, and the variable property information
 (e.g. tense and number) is (currently) omitted. Furthermore, the
 ‘inlining’ of nodes into a tree-shaped dominance structure is similar in
