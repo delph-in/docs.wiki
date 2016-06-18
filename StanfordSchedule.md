@@ -96,7 +96,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
     (Requestor: [MelanieSiegel](/MelanieSiegel))
 
 -   The Delphin-Viz Library and Other Applications of the New RESTful
-    API ([NedLetcher](NedLetcher))
+    API ([NedLetcher](NedLetcher), [StephanOepen](StephanOepen))
 
 -   Tutorial on LUI and ACE (Requestor:
     [UlrichSchaefer](UlrichSchaefer))
@@ -105,7 +105,8 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
     ([AntskeFokkens](AntskeFokkens))
 
 -   Singly-Rooted Dependency Graphs (DMRS, EDS) and Other Graph
-    Transformations ([MichaelGoodman](MichaelGoodman))
+    Transformations ([MichaelGoodman](MichaelGoodman),
+    [StephanOepen](StephanOepen))
 
 -   Implementing Resumption in the DELPH-IN Formalism
     ([BertholdCrysmann](BertholdCrysmann))
