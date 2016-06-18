@@ -23,8 +23,9 @@ Alex **L**ascarides:
 Alex **K**unhle:
 
 -   It will be in the next example. So (referring to slide), here,
-    instead of "Kim eats cake", we have "Kim likes to eat cake". \[...
-    presentation continues...\]
+    instead of "Kim eats cake", we have "Kim likes to eat cake".
+
+\[... presentation continues...\]
 
 Alex**L**:
 
