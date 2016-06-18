@@ -109,7 +109,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
     Transformations ([MichaelGoodman](MichaelGoodman),
     [StephanOepen](StephanOepen))
 
--   Implementing Resumption in the DELPH-IN Formalism
+-   Implementing Reduplication in the DELPH-IN Formalism
     ([BertholdCrysmann](BertholdCrysmann))
 
 -   Use of Default Inheritance in Lexical Signs and Constructions
