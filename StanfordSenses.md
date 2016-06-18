@@ -73,8 +73,8 @@ relations?
 -   (9c) \[I heard\] the performance of the song.
 -   (9d) \[I heard\] the performance of the choir.
 
-—For the unlikely event that the discussion runs out of steam, compare
-to
+—For the unlikely event that the discussion runs out of steam, also
+consider:
 
 -   \(10\) He was charged with public intoxication and resisting arrest.
 
