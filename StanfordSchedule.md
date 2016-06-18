@@ -122,3 +122,6 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 -   Algebra replacement ([AnnCopestake](AnnCopestake),
     [AlexLascarides](AlexLascarides), [EmilyBender](EmilyBender))
     (Monday morning please; small room to facilitate skype)
+
+-   Jacy the book (Closed SIG: [MelanieSiegel](/MelanieSiegel),
+    [EmilyBender](EmilyBender), [FrancisBond](FrancisBond))
