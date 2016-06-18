@@ -34,7 +34,7 @@ might seem indicative of a grammaticized sense distinction.
 
 The current ERG makes comparatively few sense distinctions, often even
 affording itself predicate polymorphism in argument positions that can
-alternate between scopal and non-scopal values. For example
+alternate between scopal and non-scopal values, for example:
 
 -   (1a) I watched her arrival.
 -   (1b) I watched her arrive.
@@ -44,3 +44,18 @@ alternate between scopal and non-scopal values. For example
 -   (3b) I believe you.
 -   (3c) I believe that you didn't cheat.
 -   (3d) I believe in deep analysis.
+
+Do we have strong intuitions about these? Can we articulate criteria
+(operationalizable tests) for when to assume sense distinctions? Closely
+related to these, we have scarcely attempted to relate ERG predicates to
+external resources like VerbNet, FrameNet, or WordNet. Of these, the
+latter seems least concerned with grammatical contrasts, but what
+benefits would be obtain from spelling out such relations?
+
+-   (4a) She heard me attempt to sing.
+-   (4b) She heard my attempt to sing.
+-   (4c) She heard my attempt at singing.
+-   (5a) \[I heard\] the choir perform the song.
+-   (5b) \[I heard\] the performance of the song by the choir.
+-   (5c) \[I heard\] the performance of the song.
+-   (5d) \[I heard\] the performance of the choir.
