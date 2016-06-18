@@ -81,7 +81,7 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 # Proposed Special-Interest Groups (Sunday and Monday)
 
 -   Integrating \*MRS with External Projects (WordNet, FrameNet, etc.)
-    ([MichaelGoodman](MichaelGoodman))
+    ([MichaelGoodman](MichaelGoodman), [StephanOepen](StephanOepen))
 
 -   Getting DELPH-IN Processing into the NLTK
     ([MichaelGoodman](MichaelGoodman), [UlrichSchaefer](UlrichSchaefer))
