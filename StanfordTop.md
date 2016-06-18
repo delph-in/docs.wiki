@@ -1,3 +1,5 @@
+<http://www.delph-in.net/2016/group.s.jpg>
+
 # Overview
 
 The 12th DELPH-IN [Summit](SummitTop) will be held at Stanford
