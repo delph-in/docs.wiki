@@ -104,8 +104,8 @@ A:
 
 Stephan:
 
--   Have you looked a lot into the relationship of this custom graph
-    developing? In the RDF\* universe? (\*Resource Description
+-   Have you looked into the relationship of this custom graph
+    description language to the RDF\* universe? (\*Resource Description
     Framework)
 
 AlexK:
@@ -115,14 +115,13 @@ AlexK:
 
 S:
 
--   We did something in similar spirit, mapping MRSes and (DDSes??) into
-    an RDF serialisation, and there are a number of tools to query and
-    re-write \[graphs?\] in that language. One property it does \*not\*
-    have is compactness. It has very scalable, industry-standard tools,
-    that are used by many people. But even in its most compact graph,
-    various serialisations, our deployment — our XML — even in its most
-    compact form it is still more verbose, more characters, than what
-    you are doing here.
+-   We did something in similar spirit, mapping MRSs and (EDSs) into RDF
+    triples, and there are a number of tools to query and re-write
+    graphs in that language. One property it does \*not\* have is
+    compactness. It has very scalable, industry-standard tools, that are
+    used by many people. But even in its most compact notation (Turtle
+    or TriG, probably), it is still more verbose, more characters, than
+    what you are doing here.
 
 A:
 
