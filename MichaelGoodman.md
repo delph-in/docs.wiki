@@ -1,1 +1,1 @@
-Please see <http://goodmami.org>
+Please see <http://www.goodmami.org>
