@@ -2,6 +2,9 @@
 
 for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 
+[Please add your SIG preferences and restrictions
+here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNosiDhWxomDg/edit?usp=sharing)
+
 |                                                                               |                                                                                                                                                                                                                               |
 |:-----------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |                                                                               |                                                                                                                                                                                                                               |
@@ -79,6 +82,9 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 |                                                                                  |                                                                                                                                                                                                                                                |
 
 # Proposed Special-Interest Groups (Sunday and Monday)
+
+[Please add your SIG preferences and restrictions
+here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNosiDhWxomDg/edit?usp=sharing)
 
 -   Integrating \*MRS with External Projects (WordNet, FrameNet, etc.)
     ([MichaelGoodman](MichaelGoodman), [StephanOepen](StephanOepen))
