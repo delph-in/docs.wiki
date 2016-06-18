@@ -120,6 +120,9 @@ for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
 -   Metagrammar issues; version control; browser-based CLIMB (Requestor:
     [LuisMorgadoCosta](LuisMorgadoCosta))
 
+-   DELPH-IN in Language Education (Requestor:
+    [LuisMorgadoCosta](LuisMorgadoCosta))
+
 -   Algebra replacement ([AnnCopestake](AnnCopestake),
     [AlexLascarides](AlexLascarides), [EmilyBender](EmilyBender))
     (Monday morning please; small room to facilitate skype)
