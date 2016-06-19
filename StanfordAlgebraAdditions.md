@@ -85,13 +85,14 @@ exceptions.
 4.  In terms of the semantics, we have the following components, much as
     in the original algebra:
     1.  INDEX b. LTOP c. XARG d. EPs and closed links between them e.
-        open links (= slots) The most basic principle is that nothing
-        can happen to things in category d. other than via the other
-        categories. This is guaranteed in the TFS implementation by
-        never having paths into lists and by not proliferating features
-        beyond LTOP, INDEX, XARG. BUT we may have to modify this
-        (possibly depending on what we assume about the syntax-semantics
-        interface).
+        open links (= slots)
+
+    The most basic principle is that nothing can happen to things in
+    category d. other than via the other categories. This is guaranteed
+    in the TFS implementation by never having paths into lists and by
+    not proliferating features beyond LTOP, INDEX, XARG. BUT we may have
+    to modify this (possibly depending on what we assume about the
+    syntax-semantics interface).
 
 5.  Hook is retained in the dmrscomp grammar but has limited utility,
     since INDEX and LTOP no longer always go together. This would also
@@ -103,19 +104,18 @@ exceptions.
     wiggle room in the syntax-semantics interface in grammars where
     there are n-ary rules with n &gt; 2. Specifically X -&gt; X1 X2 X3
     could be treated as X' -&gt; X1 X2, X -&gt; X' X3 or as X' -&gt; X2
-    X3, X -&gt; X1 X'
+    X3, X -&gt; X1 X' This is as in the old algebra. Whether we want to
+    take this to the point where we (for algebra purposes) analyse
+    examples like make him angry' as make (him angry)' despite the ERG
+    binary branching, I am not sure.
 
-This is as in the old algebra. Whether we want to take this to the point
-where we (for algebra purposes) analyse examples like
-make him angry' as make (him angry)' despite the ERG binary branching, I
-am not sure.
-
-1.  INDEX always comes from the syntactic head (see comments at top of
+7.  INDEX always comes from the syntactic head (see comments at top of
     page about ambiguity in terminology in DMRS). LTOP normally comes
     from the syntactic head, but comes from the modifier in scopal
     modifier examples (\`probably sleeps') in the dmrscomp grammar and I
     expect there are other cases where this will be necessary.
-2.  Syntax chooses the constituents, says which one is the syntactic
+
+8.  Syntax chooses the constituents, says which one is the syntactic
     head and chooses an open arc. The arc is typed for LTOP or INDEX,
     hence can choose its target.
 
