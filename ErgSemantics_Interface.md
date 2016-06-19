@@ -128,4 +128,24 @@ predicate hierarchy.
 
 # ‘Upward’ Extensions of the Predicate Hierarchy
 
+# Software Support in DELPH-IN Processors
+
+In June 2016, ACE provides full support for MRS comparison and
+manipulation in terms of the SEM-I hierarchies; this ‘modern’ mode is
+enabled by configuring a 2016-style SEM-I, e.g. (in the 1214 release of
+the ERG):
+
+      semantic-interface-2016    := "../etc/erg.smi".
+
+At the same time, the LKB has migrated predicate processing (e.g. in MRS
+comparison, transfer, and indexing grammar entities by semantic
+contributions) to optionally be based on the SEM-I, whereas comparison
+of variable types and properties in pure SEM-I terms has yet to be
+implemented. This (semi-)‘modern’ mode in the LKB is closely tied to the
+recent rationalization of predicate serialization (see the Spring 2016
+discussions on the ‘developers’ mailing list) and is thus activated as
+follows (e.g. in lkb/mrsglobals.lsp in the ERG):
+
+      (setf *normalize-predicates-p* t)
+
 # References
