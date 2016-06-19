@@ -5,6 +5,7 @@ selection of an arbitrary tree from the "full forest" without
 enumerating/unpacking all analyses in the parsing stage. FFTB is partly
 integrated with \[incr tsdb()\] and the LOGON tree; for details on using
 FFTB through that toolchain, please see [LogonAnswer](LogonAnswer).
+There is a [wishlist](FftbWishlist).
 
 # FFTB on OSX
 
