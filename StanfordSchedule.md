@@ -1,7 +1,7 @@
-# Tentative Timetable
+# Effective Timetable
 
-Following is the tentative schedule for the [2016 DELPH-IN
-Summit](StanfordTop) at Stanford University.
+Following is the schedule for the [2016 DELPH-IN Summit](StanfordTop) at
+Stanford University.
 
 |                                                                               |                                                                                                                                                                                                                               |
 |:-----------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
