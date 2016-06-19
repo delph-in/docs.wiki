@@ -123,6 +123,12 @@ am not sure.
 
 for clarity, XARG omitted except when it's needed. Similarly /= and /neq
 
+This is all DMRS-like, but the abstract MRS TFS graph can be obtained by
+adding nodes. There may be things we could do with that that we can't do
+with the DMRS-like representation, but (I think) not vice versa.
+
+I hope the intuition is clear, but the notation needs some thought.
+
 #### I like bagels
 
 like &lt;-ARG1.SUBJ- like -ARG2.COMP1-&gt;
@@ -140,7 +146,7 @@ labels on the open arcs are changed.
 
 #### Bagels, I like
 
-like &lt;-ARG1.COMP1- like -ARG2.SLASH-&gt;
+like + topicalization &lt;-ARG1.COMP1- like -ARG2.SLASH-&gt;
 
 Again, the syntactic labels on the open arcs are changed.
 
@@ -150,8 +156,6 @@ go -ARG1.SUBJ.XARG -&gt;
 
 \[1\]&lt;-ARG1.SUBJ.XARG- try -ARG2.COMP1/h-&gt; &lt;target&gt;
 -XARG-&gt;\[1\]
-
-I hope the intuition is clear, but the notation needs some thought
 
 #### Kim seemed to go (raising)
 
