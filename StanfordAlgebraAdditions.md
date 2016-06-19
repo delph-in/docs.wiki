@@ -115,6 +115,9 @@ am not sure.
     from the syntactic head, but comes from the modifier in scopal
     modifier examples (\`probably sleeps') in the dmrscomp grammar and I
     expect there are other cases where this will be necessary.
+2.  Syntax chooses the constituents, says which one is the syntactic
+    head and chooses an open arc. The arc is typed for LTOP or INDEX,
+    hence can choose its target.
 
 ### Examples
 
@@ -122,14 +125,14 @@ for clarity, XARG omitted except when it's needed. Similarly /= and /neq
 
 #### I like bagels
 
-like &lt;-ARG1.SUBJ- like -ARG2.COMP-&gt;
+like &lt;-ARG1.SUBJ- like -ARG2.COMP1-&gt;
 
 both arguments select for INDEX. In DMRS, both links are /neq. In MRS,
 the NP LTOP is unconnected.
 
 #### Bagels are liked by me
 
-like + passive &lt;-ARG1.COMP- like -ARG2.SUBJ-&gt;
+like + passive &lt;-ARG1.COMP1- like -ARG2.SUBJ-&gt;
 
 in terms of the old algebra (Copestake 2007 paper) the slots are
 transformed by the passive operation. In this notation, the syntactic
@@ -137,7 +140,7 @@ labels on the open arcs are changed.
 
 #### Bagels, I like
 
-like &lt;-ARG1.COMP- like -ARG2.SLASH-&gt;
+like &lt;-ARG1.COMP1- like -ARG2.SLASH-&gt;
 
 Again, the syntactic labels on the open arcs are changed.
 
@@ -145,4 +148,54 @@ Again, the syntactic labels on the open arcs are changed.
 
 go -ARG1.SUBJ.XARG -&gt;
 
-&lt;-ARG1.SUBJ.XARG- try -ARG2
+\[1\]&lt;-ARG1.SUBJ.XARG- try -ARG2.COMP1/h-&gt; &lt;target&gt;
+-XARG-&gt;\[1\]
+
+I hope the intuition is clear, but the notation needs some thought
+
+#### Kim seemed to go (raising)
+
+go -ARG1.SUBJ.XARG -&gt;
+
+\[1\] &lt;-SUBJ- seem -ARG1.COMP1/h-&gt; &lt;target&gt; -SUBJ-&gt;\[1\]
+
+When a node with a syntax only specification comes out of a target, the
+idea is that it may unify with an open link on the target. When it comes
+out of the main EP, a syntax only specification implies there is no
+semantic argument.
+
+#### Kim made him angry
+
+If we take the option of reconfiguring the syntax (see above), there is
+nothing unusual here. him angry' has the same semantics as he is angry'
+and \`make' takes it as a scopal argument. If we don't do that, we may
+need to constrain this sort of pattern somehow.
+
+&lt;-ARG1.SUBJ- make -ARG2.COMP2-&gt; &lt;target&gt; -XARG-&gt; \[1\]
+
+-   -COMP1-&gt; \[1\]
+
+#### easy editor to try to impress
+
+rather a guess here, since I haven't looked at its actual analysis in
+the ERG in any detail
+
+to try to impress
+
+\[ 1 \] &lt;-ARG1- try -ARG2/H-&gt; impress -ARG1-&gt;\[1\]
+
+-   -ARG2-&gt; &lt;target1&gt;
+
+easy editor (INDEX is editor)
+
+easy -MOD/=-&gt; editor
+
+-   -ARG1/H-&gt; &lt;target2&gt; -XARG-&gt;\[2\] -ARG2-&gt;\[2\]
+
+This illustrates two things. Firstly, this is an example where we need
+to retain \`open' links in an English DMRS - we'd already decided to do
+this for ICONS purposes but here we need it in the same way as some of
+the other grammars. Secondly, we have two open links being
+simultaneously instantiated. This wasn't allowed for in the original
+algebra. Assuming we want to allow this, we need to work out how to
+constrain it.
