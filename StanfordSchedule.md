@@ -91,7 +91,7 @@ here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNo
 |     09:30–11:00     |      ACE       |      Algebra       |   AGREE    |
 |     11:30–13:00     |     Matrix     |       Graph        |            |
 |     14:00–15:30     |      WEB       |     Jacy Book      |            |
-|     16:00–17:30     |      Viz       |   Reduplication    |            |
+|     16:00–17:30     |    API/Viz     |   Reduplication    |            |
 |                     |                |                    |            |
 | **June 20, Monday** |                |                    |            |
 |        Time         |   Downstairs   |     Upstairs 1     | Upstairs 2 |
@@ -121,8 +121,9 @@ here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNo
     (Requestor: [MelanieSiegel](/MelanieSiegel)): see
     <http://courses.washington.edu/ling567/lab1.html>
 
--   **Viz** The Delphin-Viz Library and Other Applications of the New
-    RESTful API ([NedLetcher](NedLetcher), [StephanOepen](StephanOepen))
+-   **API/Viz** The Delphin-Viz Library and Other Applications of the
+    New RESTful API ([NedLetcher](NedLetcher),
+    [StephanOepen](StephanOepen))
 
 -   **ACE** Tutorial on LUI and ACE (Requestor:
     [UlrichSchaefer](UlrichSchaefer))
