@@ -83,56 +83,77 @@ here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNo
 
 # Proposed Special-Interest Groups (Sunday and Monday)
 
+|                     |                |                    |            |
+|:-------------------:|:--------------:|:------------------:|:----------:|
+|                     |                |                    |            |
+| **June 19, Sunday** |                |                    |            |
+|        Time         |   Downstairs   |     Upstairs 1     | Upstairs 2 |
+|     09:30–11:00     |      ACE       |      Algebra       |   AGREE    |
+|     11:30–13:00     |     Matrix     |       Graph        |            |
+|     14:00–15:30     |      WEB       |     Jacy Book      |            |
+|     16:00–17:30     |      Viz       |   Reduplication    |            |
+|                     |                |                    |            |
+| **June 20, Monday** |                |                    |            |
+|        Time         |   Downstairs   |     Upstairs 1     | Upstairs 2 |
+|     09:30–11:00     |      NLTK      |      Lexicon       |  100 Prag  |
+|     11:30–13:00     |    Defaults    | External Resources |            |
+|     14:00–15:30     |   Education    |                    |            |
+|     16:00–17:30     | Other Business |                    |            |
+|                     |                |                    |            |
+
 [Please add your SIG preferences and restrictions
 here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNosiDhWxomDg/edit?usp=sharing)
 
--   Integrating \*MRS with External Projects (WordNet, FrameNet, etc.)
-    ([MichaelGoodman](MichaelGoodman), [StephanOepen](StephanOepen))
+-   **External** Integrating \*MRS with External Projects (WordNet,
+    FrameNet, etc.) ([MichaelGoodman](MichaelGoodman),
+    [StephanOepen](StephanOepen))
 
--   Getting DELPH-IN Processing into the NLTK
+-   **NLTK** Getting DELPH-IN Processing into the NLTK
     ([MichaelGoodman](MichaelGoodman), [UlrichSchaefer](UlrichSchaefer))
 
--   Lexical Development for Small Grammars
+-   **Lexicon** Lexical Development for Small Grammars
     ([WoodleyPackard](/WoodleyPackard))
 
--   “*agree*” roadmap: discussion, demo, development, demands,
+-   **AGREE** “*agree*” roadmap: discussion, demo, development, demands,
     distribution, dissemination ([GlennSlayden](GlennSlayden))
 
 -   Setting up Everything to Start a New Grammar Using the Matrix
     (Requestor: [MelanieSiegel](/MelanieSiegel)): see
     <http://courses.washington.edu/ling567/lab1.html>
 
--   The Delphin-Viz Library and Other Applications of the New RESTful
-    API ([NedLetcher](NedLetcher), [StephanOepen](StephanOepen))
+-   **Viz** The Delphin-Viz Library and Other Applications of the New
+    RESTful API ([NedLetcher](NedLetcher), [StephanOepen](StephanOepen))
 
--   Tutorial on LUI and ACE (Requestor:
+-   **ACE** Tutorial on LUI and ACE (Requestor:
     [UlrichSchaefer](UlrichSchaefer))
 
--   Matrix Feedback from Grammar Development
+-   **Matrix** Matrix Feedback from Grammar Development
     ([AntskeFokkens](AntskeFokkens))
 
--   Singly-Rooted Dependency Graphs (DMRS, EDS) and Other Graph
-    Transformations ([MichaelGoodman](MichaelGoodman),
+-   **Graph** Singly-Rooted Dependency Graphs (DMRS, EDS) and Other
+    Graph Transformations ([MichaelGoodman](MichaelGoodman),
     [StephanOepen](StephanOepen))
 
--   Implementing Reduplication in the DELPH-IN Formalism
-    ([BertholdCrysmann](BertholdCrysmann))
+-   **Reduplication** Implementing Reduplication in the DELPH-IN
+    Formalism ([BertholdCrysmann](BertholdCrysmann))
 
--   Use of Default Inheritance in Lexical Signs and Constructions
-    ([DanFlickinger](DanFlickinger), [StephanOepen](StephanOepen))
+-   **Default** Use of Default Inheritance in Lexical Signs and
+    Constructions ([DanFlickinger](DanFlickinger),
+    [StephanOepen](StephanOepen))
 
--   100 things sem & prag (Closed SIG: [AlexLascarides](AlexLascarides),
-    [EmilyBender](EmilyBender))
+-   **100 prag** 100 things sem & prag (Closed SIG:
+    [AlexLascarides](AlexLascarides), [EmilyBender](EmilyBender))
 
--   Metagrammar issues; version control; browser-based CLIMB (Requestor:
+-   **WEB** Metagrammar issues; version control; browser-based CLIMB
+    (Requestor: [LuisMorgadoCosta](LuisMorgadoCosta))
+
+-   **Edu** DELPH-IN in Language Education (Requestor:
     [LuisMorgadoCosta](LuisMorgadoCosta))
 
--   DELPH-IN in Language Education (Requestor:
-    [LuisMorgadoCosta](LuisMorgadoCosta))
-
--   Algebra replacement ([AnnCopestake](AnnCopestake),
+-   **Algebra** Algebra replacement ([AnnCopestake](AnnCopestake),
     [AlexLascarides](AlexLascarides), [EmilyBender](EmilyBender))
     (Monday morning please; small room to facilitate skype)
 
--   Jacy the book (Closed SIG: [MelanieSiegel](/MelanieSiegel),
-    [EmilyBender](EmilyBender), [FrancisBond](FrancisBond))
+-   **Jacy Book** Jacy the book (Closed SIG:
+    [MelanieSiegel](/MelanieSiegel), [EmilyBender](EmilyBender),
+    [FrancisBond](FrancisBond))
