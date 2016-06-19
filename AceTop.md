@@ -28,7 +28,10 @@ following pages:
     unstable) features
 
 -   The [ACE website](http://sweaglesw.org/linguistics/ace/) hosts more
-    information and the downloadables.
+    information and the downloadable.
+
+-   [libtsdb and art](http://sweaglesw.org/linguistics/libtsdb/) can be
+    used to process TSDB profiles with ACE.
 
 Read-only public SVN access to the ACE source code is available to
 interested parties, e.g. the (unstable) development trunk:
