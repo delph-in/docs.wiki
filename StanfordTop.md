@@ -1,4 +1,4 @@
-<http://www.delph-in.net/2016/group.s.jpg>
+<img src="http://www.delph-in.net/2016/group.s.jpg" title="http://www.delph-in.net/2016/group.s.jpg" class="external_image" alt="http://www.delph-in.net/2016/group.s.jpg" />
 
 # Overview
 
