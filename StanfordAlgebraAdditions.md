@@ -194,7 +194,9 @@ easy editor (INDEX is editor)
 
 easy -MOD/=-&gt; editor
 
--   -ARG1/H-&gt; &lt;target2&gt; -XARG-&gt;\[2\] -ARG2-&gt;\[2\]
+-   -ARG1/H-&gt; &lt;target2&gt; -SLASH-&gt;\[2\]
+
+    -ARG2-&gt;\[2\]
 
 This illustrates two things. Firstly, this is an example where we need
 to retain \`open' links in an English DMRS - we'd already decided to do
