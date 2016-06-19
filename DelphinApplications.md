@@ -11,7 +11,7 @@ state-of-the-art results (as of the time of writing).
 
 ## ACL Anthology Searchbench
 
--   Schäfer, Ulrich, Kiefer, Bernt, Spurk, Christian, Steffen, Jörg, &
+-   Schäfer, Ulrich, Kiefer, Bernd, Spurk, Christian, Steffen, Jörg, &
     Wang, Rui. (2011). The ACL Anthology Searchbench. In Proceedings of
     the ACL-HLT 2011 system demonstrations (pp. 7–13). Portland, Oregon:
     Association for Computational Linguistics. [Paper
@@ -36,7 +36,7 @@ state-of-the-art results (as of the time of writing).
 
 ## Glossary Sentence Extraction
 
-\* Reiplinger, Melanie, Schäer, Ulrich, & Wolska, Magdalena. (2012).
+\* Reiplinger, Melanie, Schäfer, Ulrich, & Wolska, Magdalena. (2012).
 Extracting glossary sentences from scholarly articles: A comparative
 evaluation of pattern bootstrapping and deep analysis. In Proceedings of
 the ACL-2012 special workshop on rediscovering 50 years of discoveries
