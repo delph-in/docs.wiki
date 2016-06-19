@@ -56,8 +56,10 @@ exceptions.
 1.  We think of the algebra in terms of graphs (DAGs), since this is
     anyway what we're dealing with natively, and since it allows us to
     see the relationship of DMRS and other forms of MRS more clearly.
+    Formalising in terms of graphs is possible but not done here,
+    because it doesn't seem to me to improve clarity.
 
-2.  The TFS graphs really have the following type of structure:
+2.  The TFS graphs have the following type of structure (abstractly):
     -   \[ SYN \[ SYNROLE1 \[1\]
         -   SYNROLE2 \[2\] \]
 
@@ -69,13 +71,13 @@ exceptions.
 
                 SEMROLE \[2\] \] &gt; \]
 
-    where \[1\], \[2\] indicates reentrancy. In what follows, for the
-    purposes of the algebra, I'm going to try writing the semantic
-    graphs with additional syntactic annotations. I expect this to go
-    wrong, but it gives us the idea that syntax and semantics usually go
-    together and we have to do something to disconnect them. (The hope
-    is that what we do is less violent/unconstrained than with
-    alternative approaches. )
+    where \[1\], \[2\] indicates reentrancy. In what follows, however,
+    for the purposes of the algebra, I'm going to try writing the
+    semantic graphs with additional syntactic annotations rather than
+    keeping the graphs distinct. I expect this to go wrong, but it gives
+    us the idea that syntax and semantics usually go together and we
+    have to do something to disconnect them. (The hope is that what we
+    do is less violent/unconstrained than with alternative approaches. )
 
 3.  As in the presentation, I will treat construction semantics as
     though it were lexical in what follows.
@@ -114,4 +116,33 @@ am not sure.
     modifier examples (\`probably sleeps') in the dmrscomp grammar and I
     expect there are other cases where this will be necessary.
 
-=== Examples ===
+### Examples
+
+for clarity, XARG omitted except when it's needed. Similarly /= and /neq
+
+#### I like bagels
+
+like &lt;-ARG1.SUBJ- like -ARG2.COMP-&gt;
+
+both arguments select for INDEX. In DMRS, both links are /neq. In MRS,
+the NP LTOP is unconnected.
+
+#### Bagels are liked by me
+
+like + passive &lt;-ARG1.COMP- like -ARG2.SUBJ-&gt;
+
+in terms of the old algebra (Copestake 2007 paper) the slots are
+transformed by the passive operation. In this notation, the syntactic
+labels on the open arcs are changed.
+
+#### Bagels, I like
+
+like &lt;-ARG1.COMP- like -ARG2.SLASH-&gt;
+
+Again, the syntactic labels on the open arcs are changed.
+
+#### Kim tried to go
+
+go -ARG1.SUBJ.XARG -&gt;
+
+&lt;-ARG1.SUBJ.XARG- try -ARG2
