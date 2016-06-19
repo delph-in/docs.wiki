@@ -36,12 +36,12 @@ state-of-the-art results (as of the time of writing).
 
 ## Glossary Sentence Extraction
 
-\* Reiplinger, Melanie, Schäfer, Ulrich, & Wolska, Magdalena. (2012).
-Extracting glossary sentences from scholarly articles: A comparative
-evaluation of pattern bootstrapping and deep analysis. In Proceedings of
-the ACL-2012 special workshop on rediscovering 50 years of discoveries
-(pp. 55–65). Jeju Island, Korea. [Paper
-(pdf)](/Extracting%20glossary%20sentences%20from%20scholarly%20articles)
+-   Reiplinger, Melanie, Schäfer, Ulrich, & Wolska, Magdalena. (2012).
+    Extracting glossary sentences from scholarly articles: A comparative
+    evaluation of pattern bootstrapping and deep analysis. In
+    Proceedings of the ACL-2012 special workshop on rediscovering 50
+    years of discoveries (pp. 55–65). Jeju Island, Korea. [Paper
+    (pdf)](http://aclweb.org/anthology/W12-3206.pdf)
 
 ## Grammar Tutoring
 
