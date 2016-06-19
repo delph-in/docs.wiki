@@ -1,9 +1,7 @@
 # Tentative Timetable
 
-for the [2016 DELPH-IN Summit at Stanford University](StanfordTop)
-
-[Please add your SIG preferences and restrictions
-here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNosiDhWxomDg/edit?usp=sharing)
+Following is the tentative schedule for the [2016 DELPH-IN
+Summit](StanfordTop) at Stanford University.
 
 |                                                                               |                                                                                                                                                                                                                               |
 |:-----------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -37,7 +35,7 @@ here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNo
 |                          16:00–16:30 *Coffee Break*                           |                                                                                                                                                                                                                               |
 |   16:30–18:00 *Plenary Session 4* (Chair: [AlexLascarides](AlexLascarides))   |                                                                                                                                                                                                                               |
 |                                  16:30–17:10                                  |                                                             [Resumption in HaG](http://www.delph-in.net/2016/crysmann.pdf) ([BertholdCrysmann](BertholdCrysmann))                                                             |
-|                                  17:10–18:00                                  |                                                     Discussion: Use of DELPH-IN Resources in Teaching ([UlrichSchaefer](UlrichSchaefer), [MelanieSiegel](/MelanieSiegel))                                                     |
+|                                  17:10–18:00                                  |                              [Discussion: Use of DELPH-IN Resources in Teaching](http://www.delph-in.net/2016/teaching.pdf) ([UlrichSchaefer](UlrichSchaefer), [MelanieSiegel](/MelanieSiegel))                               |
 
 |                                                                                  |                                                                                                                                                                                                                                                |
 |:--------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
