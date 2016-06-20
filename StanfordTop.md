@@ -96,3 +96,8 @@ Please register for the 2016 DELPH-IN Summit on the
 [StanfordParticipants](StanfordParticipants) page. We will collect a
 registration fee of $100 per person during the summit, to help cover the
 costs of the meals, coffee breaks, etc.
+
+# Photos
+
+[Emily's photos](https://erbonzo.smugmug.com/Travel/DELPHjIN-2016/)
+password: stanford
