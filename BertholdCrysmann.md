@@ -8,7 +8,7 @@ salle 545, bâtiment Olympe de Gouges, rue Albert Einstein, 75013 Paris
 
 Email: &lt;crysmann AT SPAMFREE linguist DOT jussieu DOT fr&gt;
 
-Homepage: <http://www.llf.cnrs.fr/Gens/Crysmann/index-fr.php>
+Homepage: <http://www.llf.cnrs.fr/Gens/Crysmann/>
 
 Resources:
 
