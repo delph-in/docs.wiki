@@ -263,35 +263,35 @@ file /etc/sudoers.d/lap
 
 Create a default machine
 
-    gmkmachine -d "Linux Cluster at UiO" Abel-Galaxy
+    ./gmkmachine -d "Linux Cluster at UiO" Abel-Galaxy
 
 Create the Organization (project owner) for the default Galaxy project -
 root@laporal
 
-    goldsh Organization Create Name='root@laportal'
+    ./goldsh Organization Create Name='root@laportal'
 
 Create the default project - gx\_default
 
-    gmkproject -d "Galaxy Default Project" gx_default --createAccount=False -o root@laportal
+    ./gmkproject -d "Galaxy Default Project" gx_default --createAccount=False -o root@laportal
 
 Crate a test user
 
-    gmkuser -u kouylekov@gmail.com -d "test user" -p gx_default
+    ./gmkuser -u kouylekov@gmail.com -d "test user" -p gx_default
 
 N.B. The user must have the same email as the user in galaxy.
 
 Add the created user to the default project gx\_default
 
-    gchproject --addUsers kouylekov@gmail.com -p gx_default
+    ./gchproject --addUsers kouylekov@gmail.com -p gx_default
 
 Create an account for the user
 
-    gmkaccount -p gx_default -u kouylekov@gmail.com
+    ./gmkaccount -p gx_default -u kouylekov@gmail.com
 
 Deposit 200 hours in the account. The a parameter is determined by the
 output of the previous command.
 
-    gdeposit -a 1 -h 200
+    ./gdeposit -a 1 -h 200
 
 ## MongoDB
 
