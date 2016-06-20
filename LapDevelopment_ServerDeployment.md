@@ -145,6 +145,8 @@ Run the test:
 Download the local copy of modified Gold software from:
 <https://bitbucket.usit.uio.no/scm/ft/gold-usit-repository.git>.
 
+yum install perl-DBD-Pg.x86\_64
+
 1\. Compile Gold.
 
     cd  gold-usit-repository
