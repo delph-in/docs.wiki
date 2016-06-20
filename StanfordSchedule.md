@@ -89,7 +89,7 @@ Stanford University.
 |     09:30–11:00     |                  ACE                   |      Algebra       |   AGREE    |
 |     11:30–13:00     |                 Matrix                 |       Graph        |            |
 |     14:00–15:30     | [WEB/Metagrammar](StanfordMetagrammar) |     Jacy Book      |            |
-|     16:00–17:30     |        [StanfordAPI](/API/Viz)         |   Reduplication    |            |
+|     16:00–17:30     |         [API/Viz](StanfordAPI)         |   Reduplication    |            |
 |     18:00–19:00     |            Game of Thrones             |                    |            |
 |                     |                                        |                    |            |
 | **June 20, Monday** |                                        |                    |            |
