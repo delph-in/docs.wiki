@@ -270,7 +270,7 @@ talking about", withough millions of if-then, if-then, if-then.
 code. These only use the on-off switches. With declarative CLIMB, people
 can really just write TDL. It also gives you abbreviated paths, if you
 want that. Glenn has indicated that that is not a part of his system.
-And finally, "short CLIMB" just pulls things out of the existing grammar
+And finally, "Short CLIMB" just pulls things out of the existing grammar
 and lets you define deltas over it based on choices, via type extraction
 ":-"
 
@@ -311,22 +311,20 @@ editing.
 **Stephan**: There may be existing code to use for in-browser editing of
 TDL, etc.
 
-**Luis**: [CodeMirror](/CodeMirror) for example. We could write a TDL
-syntax checker for it.
+**Luis**: CodeMirror for example. We could write a TDL syntax checker
+for it.
 
-**JimW**: [LightTable](/LightTable) is a fast-response IDE in the
-browser.
+**JimW**: LightTable is a fast-response IDE in the browser.
 
 **Chris**: That one is somewhat moribund.
 
 **Luis**: Yes, we might be able to manage the TDL editing in distributed
 folders via existing 3rd party tools.
 
-**Stephan**: [OverLeaf](/OverLeaf), there's one called Ace, used by
-Github and wikipedia.
+**Stephan**: OverLeaf, there's one called Ace, used by Github and
+Wikipedia.
 
-**JimW** You can also integrate your backend into
-[GoogleDocs](/GoogleDocs)?
+**JimW** You can also integrate your backend into GoogleDocs?
 
 **Stephan**: Doesn't sound attractive.
 
