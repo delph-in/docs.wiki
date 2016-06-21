@@ -344,3 +344,9 @@ that you can give the illusion of the full thing. If you can re-load a
 grammar from scratch (TDL) within less than \~1.5 seconds its
 indistinguishable from, and surely just as good as, the bona-fide
 incremental mutation of a loaded grammar, which is much harder.
+
+\[post-SIG note\] **Glenn**: Expanding on this last point, they are not
+entirely indistinguishable insofar as the latter necessarily exposes the
+side-effect of identifying the precise extent of each incremental
+change, which is useful for the purposes of fine-grained version control
+and efficient "undo/redo" operations.
