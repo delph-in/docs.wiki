@@ -124,3 +124,7 @@
 
 -   All models are wrong; some models are useful --- [George
     Box](http://en.wikipedia.org/wiki/All_models_are_wrong)
+
+-   "Here is a wonderful variety of... cactuses" "Cacti?" "Cactopodes?"
+    (helpful plural suggestions while touring Stanford's [Arizona Cactus
+    Garden](http://bgm.stanford.edu/groups/grounds/special/arizona))
