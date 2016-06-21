@@ -87,7 +87,7 @@ Stanford University.
 | **June 19, Sunday** |                                        |                                     |            |
 |        Time         |               Downstairs               |             Upstairs 1              | Upstairs 2 |
 |     09:30–11:00     |                  ACE                   | [Algebra](StanfordAlgebraAdditions) |   AGREE    |
-|     11:30–13:00     |                 Matrix                 |                Graph                |            |
+|     11:30–13:00     |    [Matrix](StanfordMatrixFeedback)    |                Graph                |            |
 |     14:00–15:30     | [WEB/Metagrammar](StanfordMetagrammar) |              Jacy Book              |            |
 |     16:00–17:30     |         [API/Viz](StanfordAPI)         |            Reduplication            |            |
 |     18:00–19:00     |            Game of Thrones             |                                     |            |
