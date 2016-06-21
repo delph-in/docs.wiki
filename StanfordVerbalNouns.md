@@ -12,14 +12,18 @@ mentioned. I.e. English, and especially Chinese.
 Francis: These things are borrowed from Chinese. They have a verb with a
 light verb
 
-\[see Slide \#?\] "I Study-Japanese-do" 1. Wrap it (in a
-nominalization-rel)? 2. It's really a noun, sometimes we'll make it
-verb-y 3. Underspecify, allowing follow-on app to treat according to
-greater context.
+\[see Slide \#?\] "I Study-Japanese-do"
 
-\[see Slide \#3\] (You can be more or less verby) Tanaka NOM Japanese
-ACC \[study do\] Tanaka NOM Japanese ACC \[study\] Tanaka NOM Japanese
-ADN study ACC do
+1.  Wrap it (in a nominalization-rel)?
+2.  It's really a noun, sometimes we'll make it verb-y
+3.  Underspecify, allowing follow-on app to treat according to greater
+    context.
+
+\[see Slide \#3\] (You can be more or less verby)
+
+1.  Tanaka NOM Japanese ACC \[study do\]
+2.  Tanaka NOM Japanese ACC \[study\]
+3.  Tanaka NOM Japanese ADN study ACC do
 
 Dan: "Tanaka does Japanese studying" for the third?
 
@@ -163,7 +167,7 @@ Luis: can you have (speaking japanese)?
 
 Emily: Yes
 
-Guy: You don't have the ;'wo *here*
+Guy: You don't have the *wo* here
 
 Rebecca: It is there, but it's marking something else
 
@@ -172,10 +176,9 @@ frame...
 
 Luis: You'll find many cases where a noun can be a noun unless...
 
-Francis/Luis/Emily: Side discussion of
-
--na *adjectives in Japanese, which are in fact adjectives and not
-adj-noun hybrids (according to Francis and Emily).*
+Francis/Luis/Emily: Side discussion of *-na* adjectives in Japanese,
+which are in fact adjectives and not adj-noun hybrids (according to
+Francis and Emily).
 
 Dan: Can we at least visit the 3rd proposal, which is by far the most
 interesting: Lexent says I don't have an opinion about all this, I
@@ -183,18 +186,14 @@ supply a CASE frame.
 
 Emily: I think that brings us to bullet point 6 on "things to discuss"
 
-Dan: Nominalization doesn't come into the picture.
+Dan: Nominalization doesn't come into the picture. *suru* just "does
+what it does."
 
-suru *just "does what it does."*
-
-Francis: when it's behaving,
-
-no *can behave like ARG2 of a noun?*
+Francis: when it's behaving, *no* can behave like ARG2 of a noun?
 
 Emily: So they get a verb-y case frame, nominalization rule doesn't put
-in the rel, instead specializes to 'x'; alternatively
-
-suru *combines and "I see your case frame"...*
+in the rel, instead specializes to 'x'; alternatively *suru* combines
+and "I see your case frame"...
 
 Dan: Yeah that's all part of the general process that happens with verbs
 
@@ -285,10 +284,9 @@ clear that you want to wrap that in an existential context. The latter
 should really be \*not\* introducing any context or you'll be landed in
 no end of trouble.
 
-Valeria: Weren't there practical reasons for wanting
-
-destruction *to be related to* destroy*? Why shouldn't the ERG do this?
-Is there a philosophical argument...?*
+Valeria: Weren't there practical reasons for wanting *destruction* to be
+related to *destroy*? Why shouldn't the ERG do this? Is there a
+philosophical argument...?
 
 Dick: A lot will be "identity criteria" for events. They have weird
 properties with regard to time. A individual can change properties over
@@ -327,18 +325,14 @@ forms they may absorb.
 Guy: If there's gonna be separate nominalization rel, there should be
 some kind of scope inserted.
 
-Emily: Yes the rel puts a place to hang the quantifier.
+Emily: Yes the rel puts a place to hang the quantifier. *Going the the
+creamery every night is not a bad idea*. If there's a reading where
+*every* has to be able to scope down into the nominalization, we need a
+qeq there and nominalization\_rel is giving it to us. (Not sure if this
+example is the right one to motivate that, though.)
 
-Going the the creamery every night is not a bad idea*. If there's a
-reading where* every *has to be able to scope down into the
-nominalization, we need a qeq there and nominalization\_rel is giving it
-to us. (Not sure if this example is the right one to motivate that,
-though.)*
-
-Dan:
-
-Not swimming pleases me". "Not" combines with e. Swimming is doomed to
-be an e.
+Dan: *Not swimming pleases me*. *Not* combines with e. Swimming is
+doomed to be an e.
 
 Emily: I think that's separate and interesting, but not my argument.
 
