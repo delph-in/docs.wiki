@@ -6,7 +6,7 @@ Requestor: [LuisMorgadoCosta](LuisMorgadoCosta)
 
 Scribe: [GlennSlayden](GlennSlayden)
 
-**Luis**: we'll try to be brief. The idea that we are trying to
+**Luis**: We'll try to be brief. The idea that we are trying to
 implement in Singapore is a grammar that will need some kind of
 procedure to turn on/off parts of the grammar for an education grammar,
 a Chinese grammar in particular, and it's being developed by a few
@@ -24,9 +24,11 @@ dream would be for it to be a web service.
 that?
 
 **Stephan**: Walking in here I had the expectation that there might be 3
-dimensions. 1. Metagrammar; how to break up the totality of grammar into
-statments 2. In-browser tools 3. Grammar development methodolgy, climb
-vs. classic.
+dimensions:
+
+1.  Metagrammar; how to break up the totality of grammar into statements
+2.  In-browser tools
+3.  Grammar development methodolgy, CLIMB vs. classic/traditional.
 
 **Antske**: CLIMB is a methodology; the customization system is a
 specific way of doing CLIMB.
@@ -42,9 +44,11 @@ it has to do with breaking down the table into atoms.
 
 **Antske**: Metagrammar definition: there are different ways to do it.
 
-**Chris**: There is a continuum of meta-nesss. 1. Turning TDL code off
-and on. 2. Turning analyses (customization system) off and on. 3. How do
-these things interrelate
+**Chris**: There is a continuum of meta-ness.
+
+1.  Turning TDL code off and on.
+2.  Turning analyses (customization system) off and on.
+3.  How do these things interrelate
 
 **Stephan**: atomic constraints versus notion of grouping them.
 Constraint modules.
@@ -53,9 +57,11 @@ Constraint modules.
 
 **All**: Absolutely
 
-**Chris**: The art of the metaobject protocol. How the object system in
-Common Lisp is implemented. What is meant by "make me a new class". It's
-all about working at a higher level of abstraction.
+**Chris**: *[The Art of the Metaobject
+Protocol](https://en.wikipedia.org/wiki/The_Art_of_the_Metaobject_Protocol)*.
+How the object system in Common Lisp is implemented. What is meant by
+"make me a new class". It's all about working at a higher level of
+abstraction.
 
 **JimW** Historically, though, note that there's only been one actual
 implementation of that: the Common Lisp object system.
@@ -103,7 +109,7 @@ point is it's harmonizing across all machines, Linux and Windoze alike.
 see the lexicon only, and they don't even need to know anything about
 ubuntu or unix or whathaveyou.
 
-**Stephan**: I share your sentimnet about browser as GUI; it has many
+**Stephan**: I share your sentiment about browser as GUI; it has many
 attractions. As much as possible we should focus on systems where
 services are architected independent of the GUI.
 
@@ -150,10 +156,11 @@ end such that it can...
 subsetting/extracting/partitioning them.
 
 **Stephan**: Let's proceed assuming the database, with arbitrarily
-cross-cutting groupings, activated by i.e. bit-vector.
+cross-cutting groupings, activated by i.e. bit-vector, similar to what
+Glenn proposed.
 
-**Glenn**: Ok, so what's associated with each. To start, commenting
-and/or version history, per atom
+**Glenn**: And then you can discuss what's associated with each/any such
+grouping. To start, commenting and/or version history, per partition
 
 **Luis**: Well could those version control logs be in [GitHub](/GitHub)
 
@@ -264,7 +271,7 @@ really want my browser front end. I can't be forcing people to write
 Python, if procedural CLIMB requires that.
 
 **Chris**: Well I'm talking about having access to "what is this TDL
-talking about", withough millions of if-then, if-then, if-then.
+talking about", withough millions of *if-then*, *if-then*, *if-then*.
 
 **Antske**: well there are two versions that don't require any Python
 code. These only use the on-off switches. With declarative CLIMB, people
@@ -334,6 +341,6 @@ Wikipedia.
 
 **Glenn**: This gets into the pie-in-the-sky of "live editing". But note
 that you can give the illusion of the full thing. If you can re-load a
-grammar from scratch within less that 1.5 seconds its surely just as
-good as the bona-fide incremental mutation of a loaded grammar, which is
-much harder, and indistinguishable.
+grammar from scratch (TDL) within less than \~1.5 seconds its
+indistinguishable from, and surely just as good as, the bona-fide
+incremental mutation of a loaded grammar, which is much harder.
