@@ -32,7 +32,7 @@ becomes fluid.
 \[oe gets up\]
 
 oe: For several years we've said we should talk more with our close
-cousins (from [ParGram](/ParGram)) no we're here and we're excited to
+cousins (from [ParGram](/ParGram)); now we're here and we're excited to
 have you join us. Big questions to be discussed tomorrow!
 
 Ron: Do you do Deep Learning?
@@ -112,10 +112,10 @@ call that an accomplishment of our community.
 Dick: Not everyone's convinced you even need that.
 
 oe: Many more today than 10 years ago. And the bilexical dependencies
-are easier to get used than even the PTB. Credit to Nivre, Stanford NLP,
-etc. Would we be in a good position to talk about doing something at a
-more abstract level? There's one project already trying to do that --
-not AKR, A\*M\*R.
+are easier to get used to than even the PTB. Credit to Nivre, Stanford
+NLP, etc. Would we be in a good position to talk about doing something
+at a more abstract level? There's one project already trying to do that
+-- not AKR, A\*M\*R.
 
 Ron: I asked them about this -- how do they decide what goes into AMR
 and what doesn't? Whatever KK thinks would be useful for English
@@ -223,7 +223,7 @@ Ron: The objects we build are complex, and require deep understanding.
 If you try to move them into a different environment that doesn't have
 the highly trained people. Can't maintain and support it can't extend --
 maybe that's why people back off to weaker systems. If you don't like
-what the clear system is doing, get some other data, retrain it.
+what the CLEAR system is doing, get some other data, retrain it.
 
 oe: And hope.
 
@@ -258,10 +258,11 @@ the way to go.
 
 oe: It was Ryan [MacDonald](/MacDonald). He also reported that in their
 work on doing morphology they ended up seeing that it was beneficial to
-write down the rules of morphology rather than annotate large amounts of
-data. So two glimpses of that observation.
+write down the rules of morphology rather than annotate larger amounts
+of data. So two glimpses of that observation.
 
-Woodley: That sounds almost novel enough to publish. \[sarcasm mark\]
+Woodley: That sounds almost novel enough to publish. \[sarcasm mark:
+flag waving\]
 
 Francis: Several steps back to how we should be more Chomskyan. One
 issue that is sometimes lost in these discussions is
@@ -305,7 +306,7 @@ trying to be controversial.
 Ron: She asked if Linguistics is a science. I say: What's the X such
 that deep learning studies X?
 
-Matrin: There was a reading group here at Stanford a few years ago. The
+Martin: There was a reading group here at Stanford a few years ago. The
 grad students got together to decide what to read, and one small voice
 from the back said "Maybe we should look at what linguists do" ---
 someone else: "Why would you want to do that???"
@@ -332,7 +333,8 @@ world.
 
 Dan: And even if you needed to, it would be over the bounded domain.
 
-oe/Dick: RTE as a task. Also STS.
+oe/Dick: RTE (or its future variant: Entailment and Contradiction
+Detection; ECD) as a task. Also STS.
 
 Emily: STS is a really weird task and it has the world knowledge
 problem.
