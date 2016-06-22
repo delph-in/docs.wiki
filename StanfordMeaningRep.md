@@ -67,6 +67,8 @@ put in in such a way that leaves you asking "Why this?" Why can't we
 start with a cleaner interface than bad dependency graphs. I'm baffled
 by the way the field goes from a social point of view.
 
+Emily: Just so everyone knows, I'm taking notes...
+
 Ron: The service we've provided community is to create these
 intelligent, complex artifacts, so that the field can dumb them down.
 
