@@ -195,3 +195,16 @@ is probably only partial, and additional links are welcome.
 
 -   [Virtual Linguistic Analysis Design session regarding Lushootseed
     and RMRS](LADLushootseedSemantics), October 2015
+
+-   From the [Stanford Summit](StanfordSchedule), June 2016
+
+    -   [Alternative Sets](StanfordAlternativeSets): Is the info in MRS
+        sufficient? Role of information structure?
+
+    -   [Intrinsic Variable
+        Principle](StanfordCrowgeyIntrinsicVariableNotes): What happens
+        if we drop insistence on unique EP for each intrinsic variable?
+
+    -   [Revisiting Compositionality](StanfordAlgebraAdditions):
+        Discussion following up on Ann's presentation [Revisiting
+        Compositionality](http://www.delph-in.net/2016/compositionality.pdf)
