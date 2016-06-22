@@ -69,7 +69,7 @@ Stanford University.
 |                            10:30–11:00 *Coffee Break*                            |                                                                                                                                                                                                                                                |
 |    11:00–12:30 *Plenary Session 10* (Chair: [MelanieSiegel](/MelanieSiegel))     |                                                                                                                                                                                                                                                |
 |                                   11:00–11:30                                    |                          [Development of a Small Corpus of Syntactic Phenomena, Focusing in Particular on Evaluating Inter-Annotator Agreement](http://www.delph-in.net/2016/letcher.pdf) ([NedLetcher](NedLetcher))                           |
-|                                   11:30–12:20                                    |                                                            Discussion: Maintenance, Sharing, and Re-Use of Resources: Lexica, Test Suites, and Others ([FrancisBond](FrancisBond))                                                             |
+|                                   11:30–12:20                                    |                                      [Discussion: Maintenance, Sharing, and Re-Use of Resources: Lexica, Test Suites, and Others](http://www.delph-in.net/2016/sharing.pdf) ([FrancisBond](FrancisBond))                                       |
 |                                   12:20–12:30                                    |                                                                                            Quick Round-the-Table: Pitching Special Interest Groups                                                                                             |
 |                          12:30–13:30 *Lunch (On-Site)*                           |                                                                                                                                                                                                                                                |
 |      13:30–15:00 *Plenary Session 11* (Chair: [GlennSlayden](GlennSlayden))      |                                                                                                                                                                                                                                                |
@@ -81,24 +81,24 @@ Stanford University.
 
 # Proposed Special-Interest Groups (Sunday and Monday)
 
-|                     |                                        |                                     |            |
-|:-------------------:|:--------------------------------------:|:-----------------------------------:|:----------:|
-|                     |                                        |                                     |            |
-| **June 19, Sunday** |                                        |                                     |            |
-|        Time         |               Downstairs               |             Upstairs 1              | Upstairs 2 |
-|     09:30–11:00     |                  ACE                   | [Algebra](StanfordAlgebraAdditions) |   AGREE    |
-|     11:30–13:00     |    [Matrix](StanfordMatrixFeedback)    |                Graph                |            |
-|     14:00–15:30     | [WEB/Metagrammar](StanfordMetagrammar) |              Jacy Book              |            |
-|     16:00–17:30     |         [API/Viz](StanfordAPI)         |            Reduplication            |            |
-|     18:00–19:00     |            Game of Thrones             |                                     |            |
-|                     |                                        |                                     |            |
-| **June 20, Monday** |                                        |                                     |            |
-|        Time         |               Downstairs               |             Upstairs 1              | Upstairs 2 |
-|     09:30–11:00     |                  NLTK                  |               Lexicon               |  100 Prag  |
-|     11:30–13:00     |                Defaults                |         External Resources          |            |
-|     14:00–15:30     |               Education                |                                     |            |
-|     16:00–17:30     |             Other Business             |                                     |            |
-|                     |                                        |                                     |            |
+|                     |                                        |                                                     |            |
+|:-------------------:|:--------------------------------------:|:---------------------------------------------------:|:----------:|
+|                     |                                        |                                                     |            |
+| **June 19, Sunday** |                                        |                                                     |            |
+|        Time         |               Downstairs               |                     Upstairs 1                      | Upstairs 2 |
+|     09:30–11:00     |                  ACE                   |         [Algebra](StanfordAlgebraAdditions)         |   AGREE    |
+|     11:30–13:00     |    [Matrix](StanfordMatrixFeedback)    |                        Graph                        |            |
+|     14:00–15:30     | [WEB/Metagrammar](StanfordMetagrammar) |                      Jacy Book                      |            |
+|     16:00–17:30     |         [API/Viz](StanfordAPI)         |                    Reduplication                    |            |
+|     18:00–19:00     |            Game of Thrones             |                                                     |            |
+|                     |                                        |                                                     |            |
+| **June 20, Monday** |                                        |                                                     |            |
+|        Time         |               Downstairs               |                     Upstairs 1                      | Upstairs 2 |
+|     09:30–11:00     |                  NLTK                  | [Lexicon](http://www.delph-in.net/2016/lexicon.jpg) |  100 Prag  |
+|     11:30–13:00     |                Defaults                |                 External Resources                  |            |
+|     14:00–15:30     |               Education                |                                                     |            |
+|     16:00–17:30     |             Other Business             |                                                     |            |
+|                     |                                        |                                                     |            |
 
 [Please add your SIG preferences and restrictions
 here.](https://docs.google.com/spreadsheets/d/1Yb1z47Jg_EWXKxgiN2Xxv9cUWWZLOuYNosiDhWxomDg/edit?usp=sharing)
