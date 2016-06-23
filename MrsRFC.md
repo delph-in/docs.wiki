@@ -1,5 +1,17 @@
 # Request For Comments: MRS
 
+Contents
+
+1.  [Request For Comments: MRS](#Request_For_Comments:_MRS)
+    1.  [Overview](#Overview)
+    2.  [Formal Properties](#Formal_Properties)
+    3.  [General Remarks](#General_Remarks)
+    4.  [Serialization Formats](#Serialization_Formats)
+        1.  [Simple](#Simple)
+        2.  [XML](#XML)
+        3.  [JSON](#JSON)
+        4.  [Indexed](#Indexed)
+
 ## Overview
 
 Minimal Recursion Semantics (MRS; see Copestake et al., 2005) is a
@@ -20,16 +32,16 @@ Here is an example in the Simple-MRS serialization of the sentence "The
 road rises from there."
 
 ```
-   1 [ LTOP: h1
-   2   INDEX: e2 [ e SF: PROP TENSE: PRES MOOD: INDICATIVE PROG: - PERF: - ]
-   3   RELS: < [ _the_q_rel<0:3> LBL: h3 ARG0: x5 [ x PERS: 3 NUM: SG IND: + ] RSTR: h6 BODY: h4 ]
-   4           [ "_road_n_1_rel"<4:8> LBL: h7 ARG0: x5 ]
-   5           [ "_rise_v_1_rel"<9:14> LBL: h8 ARG0: e2 ARG1: x5 ]
-   6           [ _from_p_dir_rel<15:19> LBL: h8 ARG0: e9 [ e SF: PROP TENSE: UNTENSED MOOD: INDICATIVE PROG: - PERF: - ] ARG1: e2 ARG2: x10 [ x PERS: 3 NUM: SG ] ]
-   7           [ place_n_rel<20:26> LBL: h11 ARG0: x10 ]
-   8           [ def_implicit_q_rel<20:26> LBL: h12 ARG0: x10 RSTR: h13 BODY: h14 ]
-   9           [ _there_a_1_rel<20:26> LBL: h11 ARG0: e15 [ e SF: PROP TENSE: UNTENSED MOOD: INDICATIVE PROG: - PERF: - ] ARG1: x10 ] >
-  10   HCONS: < h6 qeq h7 h13 qeq h11 > ]
+[ LTOP: h1
+  INDEX: e2 [ e SF: PROP TENSE: PRES MOOD: INDICATIVE PROG: - PERF: - ]
+  RELS: < [ _the_q_rel<0:3> LBL: h3 ARG0: x5 [ x PERS: 3 NUM: SG IND: + ] RSTR: h6 BODY: h4 ]
+          [ "_road_n_1_rel"<4:8> LBL: h7 ARG0: x5 ]
+          [ "_rise_v_1_rel"<9:14> LBL: h8 ARG0: e2 ARG1: x5 ]
+          [ _from_p_dir_rel<15:19> LBL: h8 ARG0: e9 [ e SF: PROP TENSE: UNTENSED MOOD: INDICATIVE PROG: - PERF: - ] ARG1: e2 ARG2: x10 [ x PERS: 3 NUM: SG ] ]
+          [ place_n_rel<20:26> LBL: h11 ARG0: x10 ]
+          [ def_implicit_q_rel<20:26> LBL: h12 ARG0: x10 RSTR: h13 BODY: h14 ]
+          [ _there_a_1_rel<20:26> LBL: h11 ARG0: e15 [ e SF: PROP TENSE: UNTENSED MOOD: INDICATIVE PROG: - PERF: - ] ARG1: x10 ] >
+  HCONS: < h6 qeq h7 h13 qeq h11 > ]
 ```
 
 ## Formal Properties
@@ -149,37 +161,37 @@ output. More information is available at [PredicateRfc](PredicateRfc).
 
 ## Serialization Formats
 
-#### Simple MRS
+### Simple
 
 This is a BNF for the commonly used v1.0 form of SimpleMRS:
 
 ```
-   1 MRS := "[" Top Index Rels Hcons "]"
-   2 Top := "LTOP" ":" Handle
-   3 Index := "INDEX" ":" Var
-   4 Handle := Variable
-   5 Var := Variable VarProps?
-   6 Variable := /[A-Za-z][-A-Za-z]*\d+/
-   7 VarProps := "[" VarSort ExtraPair* "]"
-   8 VarSort := /[A-Za-z][-A-Za-z]*/
-   9 ExtraPair := Path ":" Value
-  10 Path := /[A-Za-z]\w+/
-  11 Value := Token | QuotedString
-  12 Token := /[^:\]>\s]+/
-  13 QuotedString := /"[^"\\]*(?:\\.[^"\\]*)*"/
-  14 Rels := "RELS" ":" "<" EP* ">"
-  15 EP := "[" Pred Lnk? Label Rarg* Carg? "]"
-  16 Pred := StringPred | TypePred
-  17 StringPred := QuotedString
-  18 TypePred := /_?([^_\s]+_)*(_rel)?/
-  19 Lnk := "<" /-?\d+/ ":" /-?\d+/ ">"
-  20 Label := "LBL" ":" Handle
-  21 Rarg := RargName ":" Var
-  22 RargName := Token
-  23 Carg := "CARG" ":" Value
-  24 Hcons := "HCONS" ":" "<" Hcon* ">"
-  25 Hcon := Var HconReln Handle
-  26 HconReln := "qeq" | "lheq" | "outscopes"
+MRS := "[" Top Index Rels Hcons "]"
+Top := "LTOP" ":" Handle
+Index := "INDEX" ":" Var
+Handle := Variable
+Var := Variable VarProps?
+Variable := /[A-Za-z][-A-Za-z]*\d+/
+VarProps := "[" VarSort ExtraPair* "]"
+VarSort := /[A-Za-z][-A-Za-z]*/
+ExtraPair := Path ":" Value
+Path := /[A-Za-z]\w+/
+Value := Token | QuotedString
+Token := /[^:\]>\s]+/
+QuotedString := /"[^"\\]*(?:\\.[^"\\]*)*"/
+Rels := "RELS" ":" "<" EP* ">"
+EP := "[" Pred Lnk? Label Rarg* Carg? "]"
+Pred := StringPred | TypePred
+StringPred := QuotedString
+TypePred := /_?([^_\s]+_)*(_rel)?/
+Lnk := "<" /-?\d+/ ":" /-?\d+/ ">"
+Label := "LBL" ":" Handle
+Rarg := RargName ":" Var
+RargName := Token
+Carg := "CARG" ":" Value
+Hcons := "HCONS" ":" "<" Hcon* ">"
+Hcon := Var HconReln Handle
+HconReln := "qeq" | "lheq" | "outscopes"
 ```
 
 The newer v1.1 format redefines some symbols to allow SimpleMRS to
@@ -189,13 +201,13 @@ MRS-level Lnk values and surface strings. It also changes "LTOP" to
 additional symbols from the v1.0 BNF.
 
 ```
-   1 MRS := "[" Lnk? Surface? Top Index Rels Hcons Icons? "]"
-   2 Top := "TOP" ":" Handle
-   3 EP := "[" Pred Lnk? Surface? Label Rarg* Carg? "]"
-   4 Surface := QuotedString
-   5 Icons := "ICONS" ":" "<" Icon ">"
-   6 Icon := Var IconReln Var
-   7 IconReln := Token
+MRS := "[" Lnk? Surface? Top Index Rels Hcons Icons? "]"
+Top := "TOP" ":" Handle
+EP := "[" Pred Lnk? Surface? Label Rarg* Carg? "]"
+Surface := QuotedString
+Icons := "ICONS" ":" "<" Icon ">"
+Icon := Var IconReln Var
+IconReln := Token
 ```
 
 ##### Other notes
@@ -215,124 +227,123 @@ leaves out possible variations.
     (uncommon and less-supported) types: chart-span, edge-number, and
     token-list
 
-#### XML MRS (aka MRX)
+### XML
 
 This [RelaxNG](http://relaxng.org/) compact schema defines the XML
-format for MRS. Note that this version includes ICONS, while the
-[original DTD](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/mrs.dtd)
-does not.
+format for MRS (aka *MRX*). Note that this version includes ICONS, while
+the [original
+DTD](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/mrs.dtd) does not.
 
 ```
-   1 start = MrsList
-   2 MrsList = element mrs-list { Mrs* }
-   3 Mrs = element mrs {
-   4   Label,
-   5   Var,
-   6   (EP|Hcons|Icons)*,
-   7   attribute cfrom { xsd:int }?,
-   8   attribute cto { xsd:int }?,
-   9   attribute surface { text }?,
-  10   attribute ident { text }?
-  11 }
-  12 EP = element ep {
-  13   (Pred|SPred|RealPred),
-  14   Label,
-  15   FVPair*,
-  16   attribute cfrom { xsd:int }?,
-  17   attribute cto { xsd:int }?,
-  18   attribute surface { text }?,
-  19   attribute base { text }?
-  20 }
-  21 Pred = element pred { text }
-  22 SPred = element spred { text }
-  23 RealPred = element realpred {
-  24   attribute lemma { text },
-  25   attribute pos { xsd:string { pattern="[nvajrscpqxud]" } },
-  26   attribute sense { text }?
-  27 }
-  28 Label = element label {
-  29   ExtraPair*,
-  30   attribute vid { xsd:int }
-  31 }
-  32 Var = element var {
-  33   ExtraPair*,
-  34   attribute vid { xsd:int },
-  35   attribute sort { text }
-  36 }
-  37 ExtraPair = element extrapair {
-  38   element path { text },
-  39   element value { text }
-  40 }
-  41 FVPair = element fvpair {
-  42   element rargname { text },
-  43   ( Var | element constant { text } )
-  44 }
-  45 Hcons = element hcons {
-  46   element hi { Var },
-  47   element lo { ( Label | Var ) },
-  48   attribute hreln { "qeq" | "lheq" | "outscopes" }
-  49 }
-  50 Icons = element icons {
-  51   element left { Var },
-  52   element right { Var },
-  53   attribute ireln { text }
-  54 }
+start = MrsList
+MrsList = element mrs-list { Mrs* }
+Mrs = element mrs {
+  Label,
+  Var,
+  (EP|Hcons|Icons)*,
+  attribute cfrom { xsd:int }?,
+  attribute cto { xsd:int }?,
+  attribute surface { text }?,
+  attribute ident { text }?
+}
+EP = element ep {
+  (Pred|SPred|RealPred),
+  Label,
+  FVPair*,
+  attribute cfrom { xsd:int }?,
+  attribute cto { xsd:int }?,
+  attribute surface { text }?,
+  attribute base { text }?
+}
+Pred = element pred { text }
+SPred = element spred { text }
+RealPred = element realpred {
+  attribute lemma { text },
+  attribute pos { xsd:string { pattern="[nvajrscpqxud]" } },
+  attribute sense { text }?
+}
+Label = element label {
+  ExtraPair*,
+  attribute vid { xsd:int }
+}
+Var = element var {
+  ExtraPair*,
+  attribute vid { xsd:int },
+  attribute sort { text }
+}
+ExtraPair = element extrapair {
+  element path { text },
+  element value { text }
+}
+FVPair = element fvpair {
+  element rargname { text },
+  ( Var | element constant { text } )
+}
+Hcons = element hcons {
+  element hi { Var },
+  element lo { ( Label | Var ) },
+  attribute hreln { "qeq" | "lheq" | "outscopes" }
+}
+Icons = element icons {
+  element left { Var },
+  element right { Var },
+  attribute ireln { text }
+}
 ```
 
-#### MRS-JSON
-
-The development of the [REST API](ErgApi) called for JSON serializations
-of many formats. Here is the JSON serialization of MRS. Since there is
-not a good schema format for JSON data, the following is an example JSON
-instance for "It is Abrams that the dog barked at.".
+### JSON
 
 **Non-final**
 
-The MRS-JSON is currently being discussed and this definition should not
-be taken as final (including the name).
+This format is largely decided, but it is not explicitly finalized and
+may change in the future.
+
+The development of the [REST API](RestfulTop) called for JSON
+serializations of many formats. Here is an example JSON serialization of
+MRS for "It is Abrams that the dog barked at.".
 
 ```
-   1 {
-   2   "top": "h0",
-   3   "index": "e2",
-   4   "relations": [
-   5     {"predicate": "proper_q", "label": "h4", "lnk": {"from": 6, "to": 12},
-   6       "ARG0": "x5", "BODY": "h7", "RSTR": "h6"},
-   7     {"predicate": "named", "label": "h8", "lnk": {"from": 6, "to": 12},
-   8       "ARG0": "x5", "CARG": "\"Abrams\""},
-   9     {"predicate": "_the_q", "label": "h10", "lnk": {"from": 13, "to": 16},
-  10       "ARG0": "x11", "BODY": "h13", "RSTR": "h12"},
-  11     {"predicate": "_dog_n_1", "label": "h14", "lnk": {"from": 17, "to": 20},
-  12       "ARG0": "x11"},
-  13     {"predicate": "_bark_v_1", "label": "h1", "lnk": {"from": 21, "to": 27},
-  14       "ARG0": "e15", "ARG1": "x11"},
-  15     {"predicate": "_at_p_temp", "label": "h1", "lnk": {"from": 28, "to": 31},
-  16       "ARG0": "e16", "ARG1": "e15", "ARG2": "x5"}
-  17   ],
-  18   "constraints": [
-  19     {"relation": "qeq", "high": "h0", "low": "h1"},
-  20     {"relation": "qeq", "high": "h6", "low": "h8"},
-  21     {"relation": "qeq", "high": "h12", "low": "h14"},
-  22     {"relation": "focus", "left": "e15", "right": "x5"}
-  23   ]
-  24   "variables": {
-  25     "h0": {"type": "h"},
-  26     "h1": {"type": "h"},
-  27     "e2": {"type": "e", "PROG": "-", "SF": "prop", "TENSE": "pres", "PERF": "-", "MOOD": "indicative"},
-  28     "h4": {"type": "h"},
-  29     "x5": {"NUM": "sg", "IND": "+", "type": "x", "PERS": "3"},
-  30     "h6": {"type": "h"},
-  31     "h7": {"type": "h"},
-  32     "h8": {"type": "h"},
-  33     "h10": {"type": "h"},
-  34     "x11": {"NUM": "sg", "IND": "+", "type": "x", "PERS": "3"},
-  35     "h12": {"type": "h"},
-  36     "h13": {"type": "h"},
-  37     "h14": {"type": "h"},
-  38     "e15": {"MOOD": "indicative", "SF": "prop", "type": "e", "TENSE": "past"},
-  39     "e16": {"type": "e", "PROG": "-", "SF": "prop", "TENSE": "untensed", "PERF": "-", "MOOD": "indicative"},
-  40   },
-  41 }
+{
+  "top": "h0",
+  "index": "e2",
+  "relations": [
+    {"predicate": "proper_q", "label": "h4", "lnk": {"from": 6, "to": 12},
+      "arguments": {"ARG0": "x5", "BODY": "h7", "RSTR": "h6"}},
+    {"predicate": "named", "label": "h8", "lnk": {"from": 6, "to": 12},
+      "arguments": {"ARG0": "x5", "CARG": "Abrams"}},
+    {"predicate": "_the_q", "label": "h10", "lnk": {"from": 13, "to": 16},
+      "arguments": {"ARG0": "x11", "BODY": "h13", "RSTR": "h12"}},
+    {"predicate": "_dog_n_1", "label": "h14", "lnk": {"from": 17, "to": 20},
+      "arguments": {"ARG0": "x11"}},
+    {"predicate": "_bark_v_1", "label": "h1", "lnk": {"from": 21, "to": 27},
+      "arguments": {"ARG0": "e15", "ARG1": "x11"}},
+    {"predicate": "_at_p_temp", "label": "h1", "lnk": {"from": 28, "to": 31},
+      "arguments": {"ARG0": "e16", "ARG1": "e15", "ARG2": "x5"}}
+  ],
+  "constraints": [
+    {"relation": "qeq", "high": "h0", "low": "h1"},
+    {"relation": "qeq", "high": "h6", "low": "h8"},
+    {"relation": "qeq", "high": "h12", "low": "h14"},
+    {"relation": "focus", "left": "e15", "right": "x5"}
+  ]
+  "variables": {
+    "h0": {"type": "h"},
+    "h1": {"type": "h"},
+    "e2": {"type": "e", "properties": {"PROG": "-", "SF": "prop", "TENSE": "pres", "PERF": "-", "MOOD": "indicative"}},
+    "h4": {"type": "h"},
+    "x5": {"type": "x", "properties": {"NUM": "sg", "IND": "+", "PERS": "3"}},
+    "h6": {"type": "h"},
+    "h7": {"type": "h"},
+    "h8": {"type": "h"},
+    "h10": {"type": "h"},
+    "x11": {"type": "x", "properties": {"NUM": "sg", "IND": "+", "PERS": "3"}},
+    "h12": {"type": "h"},
+    "h13": {"type": "h"},
+    "h14": {"type": "h"},
+    "e15": {"type": "e", "properties": {"MOOD": "indicative", "SF": "prop", "TENSE": "past"}},
+    "e16": {"type": "e", "properties": {"PROG": "-", "SF": "prop", "TENSE": "untensed", "PERF": "-", "MOOD": "indicative"}}
+  },
+}
 ```
 
 Note the following:
@@ -340,25 +351,171 @@ Note the following:
 -   the short-form of predicates is used
 -   variable sort and properties are in a mapping called "variables"
 -   HCONS and ICONS are combined in a "constraints" list
--   both properties and arguments are distinguished from structural
-    elements in the same context by the use of upper-case keys
 
-#### Indexed MRS
+There is no official schema format for JSON, but [JSON
+Schema](http://json-schema.org) seems to be gaining traction. Here is a
+schema that validates the above JSON format (see
+[here](http://json-schema.org/implementations.html) for software that
+can be used to validate documents with JSON Schema).
+
+```
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "MRS",
+  "description": "Minimal Recursion Semantics",
+  "type": "object",
+  "required": ["relations", "constraints", "variables"],
+  "properties": {
+    "top": {
+      "description": "The scopal TOP of the MRS",
+      "$ref": "#/definitions/handle"
+    },
+    "index": {
+      "description": "The semantic INDEX of the MRS",
+      "$ref": "#/definitions/variable"
+    },
+    "relations": {
+      "description": "A collection of elementary predications (EPs)",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["predicate", "label", "arguments"],
+        "properties": {
+          "predicate": {
+            "oneOf": [
+              {
+                "description": "A surface predicate",
+                "type": "string",
+                "pattern": "^_[^_]+_[a-z](_[^_]+)?$"
+              },
+              {
+                "description": "An abstract predicate",
+                "type": "string",
+                "pattern": "^[^_][^ ]*$"
+              },
+              {
+                "description": "A real (i.e. composite) predicate",
+                "type": "object",
+                "required": ["lemma", "pos"],
+                "properties": {
+                  "lemma": {"type": "string"},
+                  "pos": {
+                    "type": "string",
+                    "pattern": "^[a-z]$"
+                  },
+                  "sense": {"type": "string"}
+                }
+              }
+            ]
+          },
+          "label": {"$ref": "#/definitions/handle"},
+          "lnk": {"$ref": "#/definitions/lnk"},
+          "arguments": {
+            "type": "object",
+            "patternProperties": {
+              "^[^ ]+$": {
+                "anyOf": [
+                  {"$ref": "#/definitions/variable"},
+                  {"type": "string"}
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "constraints": {
+      "description": "A collection of variable constraints",
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+              "description": "A handle constraint (HCONS)",
+              "type": "object",
+              "required": ["relation", "high", "low"],
+              "properties": {
+                "relation": {"enum": ["qeq", "lheq", "outscopes"]},
+                "high": {"$ref": "#/definitions/handle"},
+                "low": {"$ref": "#/definitions/handle"}
+              }
+          },
+          {
+              "description": "An individual constraint (ICONS)",
+              "type": "object",
+              "required": ["relation", "left", "right"],
+              "properties": {
+                "relation": {"enum": ["qeq", "lheq", "outscopes"]},
+                "left": {"$ref": "#/definitions/variable"},
+                "right": {"$ref": "#/definitions/variable"}
+              }
+          }
+        ]
+      }
+    },
+    "variables": {
+      "patternProperties": {
+        "^(h|handle)[0-9]+$": {
+          "type": "object",
+          "required": ["type"],
+          "properties": {
+            "type": {"$ref": "#/definitions/variable-type"}
+          }
+        },
+        "^([-a-zA-Z0-9_]*[-a-zA-Z_])([0-9]+)$": {
+          "type": "object",
+          "required": ["type"],
+          "properties": {
+            "type": {"$ref": "#/definitions/variable-type"},
+            "patternProperties": {
+              "^[^ ]+$": {"type": "string"}
+            }
+          }
+        }
+      }
+
+    }
+  },
+  "definitions": {
+    "lnk": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": {"type": "integer"},
+        "to": {"type": "integer"}
+      }
+    },
+    "handle": {
+      "type": "string",
+      "pattern": "^(h|handle)[0-9]+$"
+    },
+    "variable": {
+      "type": "string",
+      "pattern": "^([-a-zA-Z0-9_]*[-a-zA-Z_])([0-9]+)$"
+    },
+    "variable-type": {
+      "type": "string",
+      "pattern": "^([-a-zA-Z0-9_]*[-a-zA-Z_])$"
+    }
+  }
+}
+```
+
+### Indexed
 
 Mostly for historical interest, here is an incompete BNF for the Indexed
 MRS format, adapted from comments in the [LKB
 source](http://svn.emmtee.net/trunk/lingo/lkb/src/mrs/basemrs.lisp):
 
 ```
-   1 MRS := "<" Ltop "," Index "," Rels "," Hcons ">"
-   2 Ltop := Var
-   3 Index := Var
-   4 Rels := "{" ( Rel ( "," Rel )* )? "}"
-   5 Hcons := "{" ( Qeq ( "," Qeq )* )? "}"
-   6 Rel := VarName ":" PredName "(" Arg ( "," Arg )* ")"
-   7 Arg := Var | QuotedString | ConstName
-   8 Var := VarName (":" ConstName)*
-   9 Qeq := VarName RelnName VarName
+MRS := "<" Ltop "," Index "," Rels "," Hcons ">"
+Ltop := Var
+Index := Var
+Rels := "{" ( Rel ( "," Rel )* )? "}"
+Hcons := "{" ( Qeq ( "," Qeq )* )? "}"
+Rel := VarName ":" PredName "(" Arg ( "," Arg )* ")"
+Arg := Var | QuotedString | ConstName
+Var := VarName (":" ConstName)*
+Qeq := VarName RelnName VarName
 ```
 
 ------------------------------------------------------------------------
