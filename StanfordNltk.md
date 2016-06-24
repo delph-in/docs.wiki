@@ -8,9 +8,11 @@ the NLTK
 -   Francis: I don't think we need to map our tokenization to others but
     we should note it in the corpus
 
--   OE: We've put work into mapping our tokenization
+-   OE: We've put work into mapping our tokenization, for compatibility
+    with PTB ‘de facto’ standard.
 
--   OE: Our horse in this race is DM.
+-   OE: For example, SDP graphs (in SemEval tasks) all used PTB-style
+    tokenization.
 
 -   Mike: OE you would want to include just DM?
 
@@ -23,7 +25,7 @@ the NLTK
 -   OE: We should embrace plurality
 
 -   OE: IT's going to be hard to explain to someone why in the MRS for
-    "fierce angry dog" angry and fierce are different predicate
+    "angry dog is fierce" angry and fierce are different predicate
     arguments
 
 -   Guy: MRS and DMRS could go in different versions
