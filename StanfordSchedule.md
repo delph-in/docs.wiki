@@ -75,7 +75,7 @@ Stanford University.
 |      13:30–15:00 *Plenary Session 11* (Chair: [GlennSlayden](GlennSlayden))      |                                                                                                                                                                                                                                                |
 |                                   13:30–13:50                                    |                                                             [Integration of Robust Parsing into ACE](http://www.delph-in.net/2016/packard.pdf) ([WoodleyPackard](/WoodleyPackard))                                                             |
 |                                   13:50–14:20                                    |                                                                  Discussion: Robust Parsing with the ERG ([WoodleyPackard](/WoodleyPackard), [DanFlickinger](DanFlickinger))                                                                   |
-|                                   14:20–15:00                                    |                                                 [Discussion: Demonstrating the Utility of ‘Deep’ Linguistic Processing](http://www.delph-in.net/2016/utility.pdf) ([EmilyBender](EmilyBender))                                                 |
+|                                   14:20–15:00                                    |                               [Discussion: Demonstrating the Utility of ‘Deep’ Linguistic Processing](http://www.delph-in.net/2016/utility.pdf) ([EmilyBender](EmilyBender)) [(scribed notes)](StanfordUtility)                                |
 |                      15:00–22:00 *Excursion and BBQ Party*                       |                                                                                                                                                                                                                                                |
 |                                                                                  |                                                                                                                                                                                                                                                |
 
@@ -87,7 +87,7 @@ Stanford University.
 | **June 19, Sunday** |                                        |                                                     |            |
 |        Time         |               Downstairs               |                     Upstairs 1                      | Upstairs 2 |
 |     09:30–11:00     |                  ACE                   |         [Algebra](StanfordAlgebraAdditions)         |   AGREE    |
-|     11:30–13:00     |    [Matrix](StanfordMatrixFeedback)    |                        Graph                        |            |
+|     11:30–13:00     |    [Matrix](StanfordMatrixFeedback)    |               [Graph](StanfordGraph)                |            |
 |     14:00–15:30     | [WEB/Metagrammar](StanfordMetagrammar) |                      Jacy Book                      |            |
 |     16:00–17:30     |         [API/Viz](StanfordAPI)         |                    Reduplication                    |            |
 |     18:00–19:00     |            Game of Thrones             |                                                     |            |
@@ -95,7 +95,7 @@ Stanford University.
 | **June 20, Monday** |                                        |                                                     |            |
 |        Time         |               Downstairs               |                     Upstairs 1                      | Upstairs 2 |
 |     09:30–11:00     |          [NLTK](StanfordNltk)          | [Lexicon](http://www.delph-in.net/2016/lexicon.jpg) |  100 Prag  |
-|     11:30–13:00     |                Defaults                |                 External Resources                  |            |
+|     11:30–13:00     |      [Defaults](StanfordDefaults)      |                 External Resources                  |            |
 |     14:00–15:30     |               Education                |                                                     |            |
 |     16:00–17:30     |             Other Business             |                                                     |            |
 |                     |                                        |                                                     |            |
