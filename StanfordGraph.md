@@ -4,8 +4,15 @@ SIG at [Stanford 2016 summit](StanfordSchedule)
 
 ===
 
-Mike Goodman: DMRS is still not tree-like enough. Notation like
-Stephan's, but with POST. "-of" means an inverted edge
+Mike Goodman: \[edited\] DMRS and EDS already simplify MRS graph
+structure, but the result is still a multi-rooted DAG, which leads to
+complexity in serialization and graph analysis. I propose using a more
+tree-like structure, which makes interesting and "cohesive" graph
+structures (a) more intuitive to human readers and (b) easier for
+computers to notice. Furthermore, EDS and DMRS look very similar in this
+notation, with the exception of POST labels. Inverted edges (evidenced
+by "-of" suffix on edge labels) allow the non-primary roots become
+descendants.
 
 Guy Emerson: There are two things we could be talking about here: a
 different notation for DMRS, or a rooted graph - different theoretical
@@ -101,6 +108,23 @@ So do we care about making these look the same?
 Mike: I can imagine I would like these to be the same, but it's nice to
 know that they're different. I'd like to transform them to be the same
 (could be useful for MT), but as default, they would be different.
+
+-   \[Note from Mike: this transcription is accurate, and my apparently
+    inconsistent stance induced some laughter, so let me rephrase:
+    Ideally, "Kim, who left, slept" and "Kim, who slept, left" would
+    have structurally different, but consistent, serializations (i.e.
+    even ignoring DMRS POST edge labels; where \_leave\_v\_1 is inverted
+    in the former, and \_sleep\_v\_1 is inverted in the latter).
+    However, for some applications (e.g. graph similarity metrics,
+    subgraph extraction for MT), it is useful to know the original
+    directions, too (e.g. to avoid model sparsity). In AMR the choice of
+    top node encodes something like focus, so the interpretation of
+    "(Kim :ARG1-of \_leave\_v\_1)" is something like "Kim, who left"
+    while (\_leave\_v\_1 :ARG1 Kim) is more like "Kim left". Also, the
+    direction of the edge may be more important in EDS than DMRS,
+    because DMRS can use the POST labels to encode the same information
+    (e.g. in "Kim, who left", the edge has a /EQ POST, where in "Kim
+    left" it doesn't).\]
 
 Guy: This comes back to whether we are serialising DMRS graphs or
 modifying them...
