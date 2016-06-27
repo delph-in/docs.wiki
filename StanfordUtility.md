@@ -198,12 +198,13 @@ the person who's just arrived doesn't want to spend their time getting
 to grips with them. Perhaps we need to make these corpora available in
 easy-to-consume formats.
 
-Emily: Like Stephan's work? There's also a high level of consistency
-before we might feel comfortable publishing
+Emily: Like Stephan's work? If we're going to publish corpora with 'our'
+annotations, it's important to ensure a high level of consistency before
+doing so.
 
 Luis: But even the top parse is useful.
 
-Emily: For a resourse like [WikiWoods](WikiWoods), we should clearly
+Emily: For a resource like [WikiWoods](WikiWoods), we should clearly
 label. Formats?
 
 ...
