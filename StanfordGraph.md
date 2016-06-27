@@ -15,16 +15,17 @@ by "-of" suffix on edge labels) allow the non-primary roots become
 descendants.
 
 Guy Emerson: There are two things we could be talking about here: a
-different notation for DMRS, or a rooted graph - different theoretical
-status.
+different notation for EDS/DMRS, or a rooted graph - different
+theoretical status.
 
-Stephan Oepen: At the outset, two types of dependency graph: ED, and
-DMRS. POST, and undirected edges (being addressed). And occasional
-creative differences, like "nearly every". Issue is to convert these
-graphs to singly-rooted DAGs, either based on what constitutes a
-non-scopal modifier, and the other by walking the graph. Is there is a
-unique solution for either method? It's possible that the order in which
-order you reach nodes changes the output.
+Stephan Oepen: At the outset, two (slightly different) types of
+dependency graph: EDS, and DMRS. Main differences: POST overlays, and
+some undirected edges (being addressed). And occasional creative
+differences, like "nearly every". Issue is to convert these graphs to
+singly-rooted DAGs, either based on what constitutes a non-scopal
+modifier, and the other by walking the graph. Is there is a unique
+solution for either method? It's possible that the order in which order
+you reach nodes changes the output.
 
 Guy: An undirected cycle?
 
@@ -47,8 +48,8 @@ Various options discussed during SIG:
 
     3 \[\]
 
-Same DMRS as (1), but different if considering 1-of as a directed edge
-in the other direction
+Same EDS/DMRS as (1), but different if considering 1-of as a directed
+edge in the other direction
 
 \(3\) persuade
 
@@ -57,7 +58,7 @@ in the other direction
 
     2 \[\]
 
-Same DMRS as (1), and also the same when "-of" links are considered
+Same EDS/DMRS as (1), and also the same when "-of" links are considered
 flipped; different serialisation from (1)
 
 \(4\) Kim \[\]
@@ -126,7 +127,7 @@ know that they're different. I'd like to transform them to be the same
     (e.g. in "Kim, who left", the edge has a /EQ POST, where in "Kim
     left" it doesn't).\]
 
-Guy: This comes back to whether we are serialising DMRS graphs or
+Guy: This comes back to whether we are serialising EDS/DMRS graphs or
 modifying them...
 
 Woodley: but we have "leaves" in the serialisation. So why are we
@@ -147,11 +148,12 @@ Woodley: serialisation singly-rooted or graph singly-rooted... see (5)
 
 Mike: Another possible transformation is to change some nodes to arcs.
 
-Guy: Like Stephan's bilexical dependencies (DM)
+Guy: Like bilexical dependencies of Angelina et al. (DM)
 
-Stephan: Similar to what we did for abstract predicates. Also Stanford
-dependencies. Won't be lossless if the preposition is modified or
-conjoined (nearly in / in or on)
+Stephan: Yes, seems similar to what we did for (some) abstract
+predicates there, e.g. compound relations. Also Stanford dependencies.
+Won't be lossless if the preposition is modified or conjoined (nearly in
+/ in or on)
 
 Mike: still lossless if we don't convert those cases...
 
@@ -173,21 +175,23 @@ easier, without losing important information
 
 Mike: Can we unify our representations?
 
-"nearly all" - EDS, add in ARG1; DMRS EQ link
+"nearly all" - EDS, add in ARG1; DMRS: MOD/EQ link
 
-Stephan: I like that we agree on the topology; Ann has given a
-principled way of arriving at this result
+Stephan: I like that proposed revision in DMRS arrives at same topology
+as ‘predicate modification’ treatment in EDS.
 
 Mike: Any other distinctions? Both solved scopal arguments.
 
-Stephan: Not a theoretical distinction, but the EDS code is more robust,
-to deal with ill-formed MRSs.
+Stephan: Not a theoretical distinction, but EDS appears to have more
+‘disambiguation’ heuristics for shared labels, and code may be more
+robust, to deal with ill-formed MRSs.
 
 ===
 
 Mike: Compare algorithms?
 
-Stephan: use depth-first traversal with canonical order (unprincipled)
+Stephan: use depth-first traversal with canonical order (no principled
+assumptions about headedness)
 
 ===
 
