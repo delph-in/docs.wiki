@@ -183,14 +183,14 @@ test suites. I don't think that's an expensive enterprise.
 Ann: Didn't we try this in the YGG (Young Gentlemen's Grammar)?
 
 Stephan Oepen: An implementation of Sag and Wasow by Chris
-Callison-Burch and Scott...
+Callison-Burch and Scott Guffey ...
 
-Dan: The kiddies' grammar. Upgraded to the young gentlemen's grammar.
+Dan: The ‘kiddies' grammar’. Upgraded to the young gentlemen's grammar.
 That survives somewhere? I'll look for them.
 
-Stephan: Yes
-
 Ann: Not sure but I think so
+
+Stephan: Yes: ‘src/data/textbook/’ in the main LKB repository.
 
 Ann: also exporting the version without defaults to another system. Not
 sure if that still works.
