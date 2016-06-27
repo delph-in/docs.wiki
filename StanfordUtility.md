@@ -198,9 +198,9 @@ the person who's just arrived doesn't want to spend their time getting
 to grips with them. Perhaps we need to make these corpora available in
 easy-to-consume formats.
 
-Emily: Like Stephan's work? If we're going to publish corpora with 'our'
-annotations, it's important to ensure a high level of consistency before
-doing so.
+Emily: Like Stephan's SemEval and [SDP](http://sdp.delph-in.net) work?
+If we're going to publish corpora with 'our' annotations, it's important
+to ensure a high level of consistency before doing so.
 
 Luis: But even the top parse is useful.
 
