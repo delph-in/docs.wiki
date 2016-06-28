@@ -15,7 +15,8 @@ relation (used in tag questions and some coordinate structures). These
 relations are generally dis-preferred (and are likely to be recast in
 terms of ‘indvidual constraints’ in forthcoming versions of the MRS
 framework), and there is a grammar-specific ‘black list’ of these
-predicate names (called \*eds-non-representatives\* in the LKB).
+predicate names (called \*eds-non-representatives\* in the Lisp
+implementation).
 
 The most common cause of one-to-many correspondences between a variable
 and a set of predications are labels shared with (non-scopal) modifiers,
@@ -40,7 +41,33 @@ proposition embedded by the \_be\_v\_itcleft relation shares its label
 with the two-place poss(essor) relation holding between *Browne* and his
 *manager*. To disambiguate cases like these, there is a dis-preference
 for relations whose intrinsic variable is ‘untensed’ (where a
-grammar-specific parameter \*eds-untensed\* provides an appropriate
-test, as a pair of a variable property and ‘untensed’ value).
+grammar-specific parameter—\*eds-untensed\* in the Lisp
+implementation—provides an appropriate test, as a pair of a variable
+property and ‘untensed’ value).
 
 # Predicate Modification
+
+The [EdsTop](EdsTop) pages discusses the relatively common cases of
+‘fragmented’ EDS graphs owing to the incomplete ERG analysis of degree
+specification on quantifiers, as for example *nearly every*. In no small
+part to address these imperfections, conversion to EDS provides an
+optional mechanism akin to semantic *predicate modification*, i.e.
+mapping the actual ERG analysis of the above to something more like
+nearly(every).
+
+Predicate modification is triggered by certain classes of predicates who
+‘lack’ an argument, i.e. conceptually the triggers are pairs of a
+predicate pattern and an argument label, e.g. something like
+〈/\_x\_deg$\|^\_quite\_x$ /, ARG1〉 for the ERG (in the Lisp
+implementation the trigger patterns are configured as
+\*eds-predicate-modifiers\*, while in mid-2016 the corresponding
+argument labels are sadly hard-wired as ARG1). When there is an MRS
+predication whose predicate matches one of the triggers, the conversion
+procedure (a) checks that the corresponding argument (e.g. ARG1) is not
+present or unbound (of type u), and that (b) there is at least one other
+predication sharing the same label. Where this is the case, the argument
+will be specified to become that label (in a sense creating what would
+look like a self-referential structure if intepreted as an MRS), such
+that the EDS node corresponding to the degree specifier (e.g. *nearly*)
+will end up with an argument edge pointing to the node of the quantifier
+(*all*, say).
