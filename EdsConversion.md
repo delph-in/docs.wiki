@@ -4,6 +4,19 @@
 
 # Disambiguation Heuristics
 
+Up until the 1214 release of the ERG at least, there are some
+predications that encode aspects of information structure rather than
+core predicate–argument relations. These include the ‘discourse’
+relations introduced by the grammatical constructions of passivization
+and topicalization, as well as two-place relations that effectively
+express an identity relation between two (distinct) instance variables.
+The latter class includes the appos(ition) relation and the id(entity)
+relation (used in tag questions and some coordinate structures). These
+relations are generally dis-preferred (and are likely to be recast in
+terms of ‘indvidual constraints’ in forthcoming versions of the MRS
+framework), and there is a grammar-specific ‘black list’ of these
+predicate names (called \*eds-non-representatives\* in the LKB).
+
 The most common cause of one-to-many correspondences between a variable
 and a set of predications are labels shared with (non-scopal) modifiers,
 e.g. in a structure like *she arrived very quickly*. Here, the degree
