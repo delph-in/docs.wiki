@@ -34,6 +34,13 @@ sharing their label but lacking argument relations among them. In the
 rise to such configuration, e.g. in *there were cats in the garden*
 (mrs/991). Here, the preposition shares its label with the
 \_be\_v\_there, but its external argument (ARG1) is the *cats* instance
-variable.
+variable. Similar configurations can arise with ‘it clefts’, e.g. *it
+was Browne whose manager interviewed Abrams* (csli/977). Here, the
+proposition embedded by the \_be\_v\_itcleft relation shares its label
+with the two-place poss(essor) relation holding between *Browne* and his
+*manager*. To disambiguate cases like these, there is a dis-preference
+for relations whose intrinsic variable is ‘untensed’ (where a
+grammar-specific parameter \*eds-untensed\* provides an appropriate
+test, as a pair of a variable property and ‘untensed’ value).
 
 # Predicate Modification
