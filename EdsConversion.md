@@ -47,17 +47,17 @@ property and ‘untensed’ value).
 
 # Predicate Modification
 
-The [EdsTop](EdsTop) pages discusses the relatively common cases of
+The [EdsTop](EdsTop) page discusses the somewhat common instances of
 ‘fragmented’ EDS graphs owing to the incomplete ERG analysis of degree
 specification on quantifiers, as for example *nearly every*. In no small
 part to address these imperfections, conversion to EDS provides an
-optional mechanism akin to semantic *predicate modification*, i.e.
-mapping the actual ERG analysis of the above to something more like
-nearly(every).
+optional, semi-declarative mechanism akin to semantic *predicate
+modification*, i.e. mapping the actual ERG analysis of the above to
+something that one might interpret as nearly(every).
 
 Predicate modification is triggered by certain classes of predicates who
 ‘lack’ an argument, i.e. conceptually the triggers are pairs of a
-predicate pattern and an argument label, e.g. something like
+predicate pattern and an argument label, for example something like
 〈/\_x\_deg$\|^\_quite\_x$ /, ARG1〉 for the ERG (in the Lisp
 implementation the trigger patterns are configured as
 \*eds-predicate-modifiers\*, while in mid-2016 the corresponding
