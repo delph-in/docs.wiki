@@ -1,5 +1,21 @@
 # Background
 
+For the first ten or so years of EDS support, there used to be only one
+implementation of the conversion procedure, maintained by
+[StephanOepen](StephanOepen) as part of the Common Lisp MRS support
+software (which is typically loaded as part of the LKB, but is at times
+also compiled stand-alone, for example to link it into the PET parser).
+Starting around 2014, [RebeccaDridan](RebeccaDridan) has developed a C++
+implementation of basic MRS manipulation, incuding conversion to EDS;
+and in 2016 [MichaelGoodman](MichaelGoodman) is adding EDS support to
+the pyDelphin tools. Although the basic conversion procedure (see below)
+is straightforward, there are some ‘disambiguation heuristics’ involved
+that need to be synchronized across EDS implementations. The purpose of
+this page is to spell out in semi-formal terms all the relevant
+parameters and heuristics to enable a deterministic result when
+converting a (possibly ill-formed) MRS to an EDS graph, no matter which
+implementation of the conversion is used.
+
 # Basic Procedure
 
 # Disambiguation Heuristics
