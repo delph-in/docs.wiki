@@ -43,12 +43,13 @@ textual entailment ([Lien & Kouylekov,
 Outside of DELPH-IN, applications of EDS (or its reduction into
 bi-lexical dependencies) like the experiments of [Jones, et al.
 (2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf), [Agić, et al.
-(2015)](http://aclweb.org/anthology/W/W15/W15-0126.pdf), or [Ribeyre, et
-al. (2015)](http://aclweb.org/anthology/N/N15/N15-1007.pdf) suggest
-growing community interest in parsing into graph-shaped target
-representations. For example, this is seen in the inclusion of
-EDS-derived bi-lexical dependencies in [Task
-8](http://sdp.delph-in.net/2014/) and [Task
+(2015)](http://aclweb.org/anthology/W/W15/W15-0126.pdf), [Ribeyre, et
+al. (2015)](http://aclweb.org/anthology/N/N15/N15-1007.pdf), or
+[Kuhlmann & Jonsson
+(2016)](http://aclweb.org/anthology/Q/Q15/Q15-1040.pdf) suggest growing
+community interest in parsing into graph-shaped target representations.
+For example, this is seen in the inclusion of EDS-derived bi-lexical
+dependencies in [Task 8](http://sdp.delph-in.net/2014/) and [Task
 18](http://sdp.delph-in.net/2015/) (on *Broad-Coverage Semantic
 Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval Conferences,
 respectively. EDS-derived bi-lexical semantic dependencies continue to
