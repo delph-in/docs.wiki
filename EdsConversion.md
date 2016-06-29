@@ -28,9 +28,16 @@ relations introduced by the grammatical constructions of passivization
 and topicalization, as well as two-place relations that effectively
 express an identity relation between two (distinct) instance variables.
 The latter class includes the appos(ition) relation and the id(entity)
-relation (used in tag questions and some coordinate structures). These
-relations are generally dis-preferred (and are likely to be recast in
-terms of ‘indvidual constraints’ in forthcoming versions of the MRS
+relation (used in tag questions and some coordinate structures); for
+example in *Browne, the manager, arrived.*
+
+      h:_arrive_v_1[ARG1 x0]
+      named[ARG0 x0]
+      _manager_n_of[ARG0 x1]
+      h:appos[ARG1 x0, ARG2 x1]
+
+These relations are generally dis-preferred (and are likely to be recast
+in terms of ‘indvidual constraints’ in forthcoming versions of the MRS
 framework), and there is a grammar-specific ‘black list’ of these
 predicate names (called \*eds-non-representatives\* in the Lisp
 implementation).
