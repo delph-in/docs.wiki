@@ -2,10 +2,11 @@
 
 This page provides some semi-formal and semi-technical background on
 what are called *Elementary Dependency Structures* (EDS, or at times
-also EDs), a reduction of full MRS formulae to a variable-free form,
-i.e. a semantic dependency graph. The original motivation for this
-representation was ease of downstream processing, for an information
-extraction application, say.
+also EDs), a reduction of full MRS (underspecified) logical forms to a
+variable-free form, i.e. a semantic dependency graph (or ‘semantic
+network’ or ‘conceptual graph’). The original motivation for this
+representation was ease of downstream processing, for information
+extraction applications, say.
 
 EDS since its 2002 inception ([Oepen, et al.,
 2002)](http://bultreebank.org/proceedings/paper10.pdf) has found a
@@ -30,9 +31,10 @@ et al., 2011](http://www.dridan.com/research/papers/rolc-xd.pdf);
 [MacKinlay, et al., 2012](http://www.aclweb.org/anthology/S12-1031);
 inter alios); further reduction into bi-lexical semantic dependencies
 ([Ivanova, et al.,
-2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf)); efficient search
-in Wikipedia-scale semantic networks ([Kouylekov & Oepen,
-2014](http://www.aclweb.org/anthology/C14-2020)); estimating
+2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf); [Oepen, et al.,
+2016](http://www.lrec-conf.org/proceedings/lrec2016/pdf/887_Paper.pdf));
+efficient search in Wikipedia-scale semantic networks ([Kouylekov &
+Oepen, 2014](http://www.aclweb.org/anthology/C14-2020)); estimating
 inter-annotator agreement ([Bender, et al.,
 2015](http://www.aclweb.org/anthology/W15-0128)); or inference-based
 textual entailment ([Lien & Kouylekov,
@@ -40,18 +42,19 @@ textual entailment ([Lien & Kouylekov,
 
 Outside of DELPH-IN, applications of EDS (or its reduction into
 bi-lexical dependencies) like the experiments of [Jones, et al.
-(2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf) suggest a
+(2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf), [Agić, et al.
+(2015)](http://aclweb.org/anthology/W/W15/W15-0126.pdf), or [Ribeyre, et
+al. (2015)](http://aclweb.org/anthology/N/N15/N15-1007.pdf) suggest
 growing community interest in parsing into graph-shaped target
 representations. For example, this is seen in the inclusion of
 EDS-derived bi-lexical dependencies in [Task
-8](http://alt.qcri.org/semeval2014/task8/) and [Task
-18](http://alt.qcri.org/semeval2015/task18/) (on *Broad-Coverage
-Semantic Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval
-Conferences, respectively. EDS-derived bi-lexical semantic dependencies
-continue to be used for data-driven semantic parsing work beyond SemEval
-2015, and the [full SDP data sets](http://sdp.delph-in.net) are becoming
-publicly available through the Linguistic Data Consortium (LDC) in early
-2016.
+8](http://sdp.delph-in.net/2014/) and [Task
+18](http://sdp.delph-in.net/2015/) (on *Broad-Coverage Semantic
+Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval Conferences,
+respectively. EDS-derived bi-lexical semantic dependencies continue to
+be used for data-driven semantic parsing work beyond SemEval 2015, and
+the [full SDP data sets](http://sdp.delph-in.net) are becoming publicly
+available through the Linguistic Data Consortium (LDC) in early 2016.
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
