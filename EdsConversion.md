@@ -38,11 +38,17 @@ implementation).
 The most common cause of one-to-many correspondences between a variable
 and a set of predications are labels shared with (non-scopal) modifiers,
 e.g. in a structure like *she arrived very quickly*. Here, the degree
-specifier is a non-scopla modifier on the adverb, which in turn is a
+specifier is a non-scopal modifier on the adverb, which in turn is a
 non-scopal modifier on the arriving event; thus, all three share one
 label, and *arrive* is the ARG1 of *quickly*, which is the ARG1 of
-*very*. To pick out *arrive* in this scenario, we dis-prefer candidates
-that take any of the other candidates as their argument. This is a sound
+*very*.
+
+      h:_very_x_deg[ARG1 e0]
+      h:_quick_a_1[ARG0 e0, ARG1 e1]
+      h:_arrive_v_1[ARG0 e1]
+
+To pick out *arrive* in this scenario, we dis-prefer candidates that
+take any of the other candidates as their argument. This is a sound
 topological heuristic, essentially operationalizing a notion of semantic
 heads in groups of (logically) conjoined predications.
 
@@ -52,15 +58,31 @@ sharing their label but lacking argument relations among them. In the
 rise to such configuration, e.g. in *there were cats in the garden*
 (mrs/991). Here, the preposition shares its label with the
 \_be\_v\_there, but its external argument (ARG1) is the *cats* instance
-variable. Similar configurations can arise with ‘it clefts’, e.g. *it
-was Browne whose manager interviewed Abrams* (csli/977). Here, the
-proposition embedded by the \_be\_v\_itcleft relation shares its label
-with the two-place poss(essor) relation holding between *Browne* and his
+variable.
+
+      _cat_n_1[ARG0 x]
+      h:_be_v_there[ARG1 x]
+      h:_in_p[ARG1 x]
+
+Similar configurations can arise with ‘it clefts’, e.g. *it was Browne
+whose manager interviewed Abrams* (csli/977). Here, the proposition
+embedded by the \_be\_v\_itcleft relation shares its label with the
+two-place poss(essor) relation holding between *Browne* and his
 *manager*. To disambiguate cases like these, there is a dis-preference
 for relations whose intrinsic variable is ‘untensed’ (where a
 grammar-specific parameter—\*eds-untensed\* in the Lisp
 implementation—provides an appropriate test, as a pair of a variable
 property and ‘untensed’ value).
+
+Finally (for the time being), another systematic ambiguous class was
+identified when comparing EDS conversion across different code bases,
+viz. non-scopal modification of scopal predications, for example in
+*Browne merely doesn't work.* (csli/795).
+
+      h0:neg[ARG1 h1]
+      h0:_mere_a_1[ARG1 e]
+      h2:_work_v_1[ARG0 e]
+      { h1 =q h2 }
 
 # Predicate Modification
 
