@@ -62,3 +62,67 @@ bottleneck in LAP/Galaxy proper. For our backdoor LAP runs, we have now
 decided to launch N mongos (for instance 10) to improve performance.
 Milen is launching a new batch of jobs as I am writing this, we are
 hopeful we won't discover new OBT features on Monday.
+
+# Week 25
+
+During this week the efforts were concentrated in 3 lines 1) OBT
+Debugging; 2) Implementing Monitoring tools; 3) Visualization
+
+## OBT Action Plan
+
+We have finished the obt testing and concluded the following:
+
+1\) OBT does not report correctly the EOS tag in cases when the POS tag
+is missing. A bug fix for this problem was implemented and tested. It is
+not yet uploaded to the SVN until the other problem is fixed as well.
+
+2\) OBT stubles when processing the symbol U+85. Bug for this problem is
+not yet implemented. Milen and Stephan decided that we should replace it
+with the CR symbol before giving the text to OBT as input.
+
+Overall we are satisfied with OBT robustness. The first bug was the
+cause of most of the errors in Storting corpus. On 15,000 examples it
+appeared around 300 times mainly due to the nature of the text. The
+second appeared seldom only 4 times out of 200,000 examples.
+
+## Monitoring Services
+
+With the assistance of USIT-gid group we have managed to setup the
+monitoring infrastructure on at.hpc and lap-test.hpc.
+
+Milen have created a template called "Monitor LAP" a template for
+monitoring a LAP installation. Inside this template we have created an
+Item called "Galaxy Server" that reports the presence of the Galaxy
+service by requesting an output when accessing the port 8080 on the
+corresponding machine. Accordingly a trigger "Galaxy Status" was set to
+produce an error in case the item reports that the server is not
+responding and an email notification "Galaxy Server is Down" was created
+in case there are failures. The whole procedure was tested on lap-test.
+The work proceeds here according to the plan set in [Monitoring
+task](https://rt.uio.no/Ticket/Display.html?id=2161812)
+
+## Visualization
+
+The visualization of receipts has moved forward.
+
+1\) We have integrated brat in the Galaxy infrastructure
+
+2\) We have created a template page file that resides in the
+library/python/lap/visualization/ folder.
+
+3\) We have ported various CSS styles scripts from [WESearch
+Infrastructure](http://wesearch.delph-in.net/)
+
+4\) We have visualized the morphology using BRAT.
+
+5\) We have decided to use CONLL-X style brat visualization for the
+morphology and dependency layers.
+
+6\) We have decided to use export similar style of creating the CONLL-X
+export of the structures in the mongo DB.
+
+7\) Fixed various bugs in lafdb.py. The bugs were in legacy code and did
+not influence the lap performance.
+
+The action plan for this task was created in this rt thread [Receipt
+Visualization](https://rt.uio.no/Ticket/Display.html?id=1839456)
