@@ -94,14 +94,14 @@ viz. non-scopal modification of scopal predications, for example in
 For parallelism with, say, *Browne doesn't work* (and *Browne merely
 works*), it is desirable to select neg in the above as the
 representative node. To accomplish this, an extension (or maybe
-generalization) of the initial ‘modifier’ heuristic is applied, where
-for each of the candidates two sets of predications are determined, viz.
-(a) the transitive set of *scopal* arguments and (b) the immediate set
-of non-scopal arguments (in determining both sets, the standard
-assumptions for conversion to EDS are applied, viz. selection of one
-distinguished variable per predication and interpretation of =q handle
-constraints as identity). For the example above, set (a) contains the
-\_work\_v\_1 predication for neg and is empty for \_mere\_a\_1;
+generalization) of the initial ‘modifier’ heuristic (see above) is
+applied, where for each of the candidates two sets of predications are
+determined, viz. (a) the transitive set of *scopal* arguments and (b)
+the immediate set of non-scopal arguments (in determining both sets, the
+standard assumptions for conversion to EDS are applied, viz. selection
+of one distinguished variable per predication and interpretation of =q
+handle constraints as identity). For the example above, set (a) contains
+the \_work\_v\_1 predication for neg and is empty for \_mere\_a\_1;
 conversely, set (b) is empty for neg and contains the \_work\_v\_1
 predication for \_mere\_a\_1. Given these argument relations, candidate
 representatives are dis-preferred for which there is a non-empty
