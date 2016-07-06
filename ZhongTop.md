@@ -71,14 +71,14 @@ the sentences yourself.
 
 -   [MichaelGoodman](MichaelGoodman)
 
--   Bo Chen
+-   [BoChen](/BoChen)
 
--   Huizhen Wang
+-   [HuiZhenWang](HuiZhenWang)
 
--   Joanna Sio
+-   [JoannaSio](/JoannaSio)
 
--   Luis Mortado Da Costa
+-   [LuisMorgadoCosta](LuisMorgadoCosta)
 
--   Shan Wang
+-   [ShanWang](ShanWang)
 
--   Wenjie Wang,
+-   [WenjieWang](WenjieWang)
