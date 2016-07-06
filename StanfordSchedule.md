@@ -95,7 +95,7 @@ Stanford University.
 | **June 20, Monday** |                                        |                                                     |            |
 |        Time         |               Downstairs               |                     Upstairs 1                      | Upstairs 2 |
 |     09:30–11:00     |          [NLTK](StanfordNltk)          | [Lexicon](http://www.delph-in.net/2016/lexicon.jpg) |  100 Prag  |
-|     11:30–13:00     |      [Defaults](StanfordDefaults)      |                 External Resources                  |            |
+|     11:30–13:00     |      [Defaults](StanfordDefaults)      |   [External Resources](StanfordExternalResources)   |            |
 |     14:00–15:30     |               Education                |                                                     |            |
 |     16:00–17:30     |             Other Business             |                                                     |            |
 |                     |                                        |                                                     |            |
