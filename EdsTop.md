@@ -29,7 +29,8 @@ semantic parser evaluation ([Dridan,
 2011](http://aclweb.org/anthology-new/W/W11/W11-2927.pdf); [MacKinlay,
 et al., 2011](http://www.dridan.com/research/papers/rolc-xd.pdf);
 [MacKinlay, et al., 2012](http://www.aclweb.org/anthology/S12-1031);
-inter alios); further reduction into bi-lexical semantic dependencies
+[Packard, 2012](http://aclweb.org/anthology/N/N12/N12-2006.pdf); inter
+alios); further reduction into bi-lexical semantic dependencies
 ([Ivanova, et al.,
 2012](http://aclweb.org/anthology/W/W12/W12-3602.pdf); [Oepen, et al.,
 2016](http://www.lrec-conf.org/proceedings/lrec2016/pdf/887_Paper.pdf));
