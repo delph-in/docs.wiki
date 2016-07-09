@@ -2,22 +2,49 @@
 
 For the first ten or so years of EDS support, there used to be only one
 implementation of the conversion procedure, maintained by
-[StephanOepen](StephanOepen) as part of the Common Lisp MRS support
-software (which is typically loaded as part of the LKB, but is at times
-also compiled stand-alone, for example to link it into the PET parser).
-Starting around 2014, [RebeccaDridan](RebeccaDridan) has developed a C++
-implementation of basic MRS manipulation, incuding conversion to EDS;
+[StephanOepen](StephanOepen) as part of the Common Lisp MRS library
+(which is typically loaded as part of the LKB, but is at times also
+compiled stand-alone, for example to link with the PET parser). Starting
+around 2014, [RebeccaDridan](RebeccaDridan) has developed a C++
+implementation of basic MRS manipulation, including conversion to EDS;
 and in 2016 [MichaelGoodman](MichaelGoodman) is adding EDS support to
 the [pyDelphin](https://github.com/delph-in/pydelphin) libraries.
 Although the basic conversion procedure (see below) is straightforward,
 there are some ‘disambiguation heuristics’ involved that need to be
 synchronized across EDS implementations. The purpose of this page is to
 spell out in semi-formal terms all the relevant parameters and
-heuristics to enable a deterministic result when converting a (possibly
-ill-formed) MRS to an EDS graph, no matter which implementation of the
-conversion is used.
+heuristics that enable a deterministic result when converting a
+(possibly mildly ill-formed) MRS to an EDS graph, no matter which
+implementation of the conversion is used.
 
 # Basic Procedure
+
+# Predicate Modification
+
+The [EdsTop](EdsTop) page discusses the somewhat common instances of
+‘fragmented’ EDS graphs owing to the incomplete ERG analysis of degree
+specification on quantifiers, as for example *nearly every*. In no small
+part to address these imperfections, conversion to EDS provides an
+optional, semi-declarative mechanism akin to semantic *predicate
+modification*, i.e. mapping the actual ERG analysis of the above to
+something that one might interpret as nearly(every).
+
+Predicate modification is triggered by certain classes of predicates who
+‘lack’ an argument, i.e. conceptually the triggers are pairs of a
+predicate pattern and an argument label, for example something like
+〈/\_x\_deg$\|^\_quite\_x$ /, ARG1〉 for the ERG (in the Lisp
+implementation the trigger patterns are configured as
+\*eds-predicate-modifiers\*, while in mid-2016 the corresponding
+argument labels are sadly hard-wired as ARG1). When there is an MRS
+predication whose predicate matches one of the triggers, the conversion
+procedure (a) checks that the corresponding argument (e.g. ARG1) is not
+present or unbound (of type u), and that (b) there is at least one other
+predication sharing the same label. Where this is the case, the argument
+will be specified to become that label (in a sense creating what would
+look like a self-referential structure if intepreted as an MRS), such
+that the EDS node corresponding to the degree specifier (e.g. *nearly*)
+will end up with an argument edge pointing to the node of the quantifier
+(*all*, say).
 
 # Disambiguation Heuristics
 
@@ -77,7 +104,7 @@ embedded by the \_be\_v\_itcleft relation shares its label with the
 two-place poss(essor) relation holding between *Browne* and his
 *manager*. To disambiguate cases like these, there is a dis-preference
 for relations whose intrinsic variable is ‘untensed’ (where a
-grammar-specific parameter—\*eds-untensed\* in the Lisp
+grammar-specific parameter—called \*eds-untensed\* in the Lisp
 implementation—provides an appropriate test, as a pair of a variable
 property and ‘untensed’ value).
 
@@ -108,29 +135,12 @@ representatives are dis-preferred for which there is a non-empty
 intersection of their set (b) with the set (a) for any of the other
 candidates.
 
-# Predicate Modification
+# Open Questions
 
-The [EdsTop](EdsTop) page discusses the somewhat common instances of
-‘fragmented’ EDS graphs owing to the incomplete ERG analysis of degree
-specification on quantifiers, as for example *nearly every*. In no small
-part to address these imperfections, conversion to EDS provides an
-optional, semi-declarative mechanism akin to semantic *predicate
-modification*, i.e. mapping the actual ERG analysis of the above to
-something that one might interpret as nearly(every).
-
-Predicate modification is triggered by certain classes of predicates who
-‘lack’ an argument, i.e. conceptually the triggers are pairs of a
-predicate pattern and an argument label, for example something like
-〈/\_x\_deg$\|^\_quite\_x$ /, ARG1〉 for the ERG (in the Lisp
-implementation the trigger patterns are configured as
-\*eds-predicate-modifiers\*, while in mid-2016 the corresponding
-argument labels are sadly hard-wired as ARG1). When there is an MRS
-predication whose predicate matches one of the triggers, the conversion
-procedure (a) checks that the corresponding argument (e.g. ARG1) is not
-present or unbound (of type u), and that (b) there is at least one other
-predication sharing the same label. Where this is the case, the argument
-will be specified to become that label (in a sense creating what would
-look like a self-referential structure if intepreted as an MRS), such
-that the EDS node corresponding to the degree specifier (e.g. *nearly*)
-will end up with an argument edge pointing to the node of the quantifier
-(*all*, say).
+Systematic comparison across three independent implementations of the
+conversion procedure to EDS has uncovered a number of interesting
+‘corner cases’. As can at times be the case, one might ask whether the
+underlying ERG analyses are ‘well-formed’ (e.g. in the sense of meeting
+the algebraic constraints assumed for MRS composition) or whether they
+are linguistically fully adequate (in the sense of capturing strong
+generalizations).
