@@ -180,3 +180,10 @@ a non-scopal modifier on an instance variable ends up sharing its label
 not with predication introducing that variable (the cooordination
 conjunction or the *bookcase* predication, respectively), but rather
 with a predication that takes the instance as its (non-scopal) argument.
+
+As a last disambiguation resort, EDS conversion might have to resort to
+surface order, i.e. prefer representative nodes that linearly precede
+their ‘competition’. Seeing as the relevant sets of modifiers in these
+constructions (in English) tend to be post-head, such a simple heuristic
+might actually come to the right result. However, it does not quite seem
+linguistically very well founded ...
