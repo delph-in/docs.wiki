@@ -91,7 +91,7 @@ sharing their label but lacking argument relations among them. In the
 1214 release of the ERG, the ‘existential be’ constructions can give
 rise to such configuration, e.g. in *there were cats in the garden*
 (mrs/991). Here, the preposition shares its label with the
-\_be\_v\_there, but its external argument (ARG1) is the *cats* instance
+\_be\_v\_there, but its external argument (ARG1) is the *cat* instance
 variable.
 
       _cat_n_1[ARG0 x]
@@ -143,4 +143,40 @@ conversion procedure to EDS has uncovered a number of interesting
 underlying ERG analyses are ‘well-formed’ (e.g. in the sense of meeting
 the algebraic constraints assumed for MRS composition) or whether they
 are linguistically fully adequate (in the sense of capturing strong
-generalizations).
+generalizations). However, the EDS philosophy tends to aim for
+robustness to a broad range of MRSs, hence disambiguation heuristics
+that lead to a deterministic result should be available for any such
+cases, either way.
+
+One complication is related to non-scopal modification of noun phrase
+coordination Presumably for algebra-related reasons, the ERG does not
+have access to the label of the group-forming conjunction relation
+(which is embedded below a covert quantifier), and hence the modifier
+ends up sharing its label with whatever predicate takes the group
+instance variable as its argument. For example, for (a simplification of
+csli/577) *A programmer and an engineer from Berlin were hired.*:
+
+      h0:_and_c[ARG0 x]
+      h1:_from_p[ARG1 x]
+      h1:_hire_v_1[ARG2 x]
+
+Obviously, the *hire* node should become the top of the corresponding
+EDS graph, but it is not immediately obvious how to derive this result
+in terms of observable MRS properties. The Common Lisp EDS conversion
+has long used to resort to comparing ‘incoming’ and (transitive)
+‘outgoing’ link counts to break ties between multiple candidate
+representative nodes, like in the above. However, while higher degrees
+of ‘connectivity’ with the graph at large may seem an intuitive notion,
+links counts may of course still leave remaining ambiguity, and they may
+also give unwanted results, for example if a non-scopal modifier in a
+construction like the above had a rich internal structure.
+
+Another unresolved corner case calls into question the general nature of
+the above ‘untensed’ heuristic, as at least the existential *be*
+construction can invoked in an untensed context, for example *There fail
+to be bookcases in the office* (csli/217). Abstractly, this example
+gives rise to a similar topology to the noun phrase coordination above:
+a non-scopal modifier on an instance variable ends up sharing its label
+not with predication introducing that variable (the cooordination
+conjunction or the *bookcase* predication, respectively), but rather
+with a predication that takes the instance as its (non-scopal) argument.
