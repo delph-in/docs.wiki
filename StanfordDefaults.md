@@ -62,7 +62,8 @@ inherit from the more general type.
 
 Alex: Using defaults avoids exploding the number of types.
 
-Emily Bender: basic, reg, norm types not in the Matrix.
+Emily Bender: Matrix inherited this naming scheme (basic, reg, norm) but
+I can't claim we've applied it consistently.
 
 Dan: basic\_unary\_phrase - there again, a complex set of constraints,
 oh and norm\_unary\_phrase. Almost always true (punctuation and
