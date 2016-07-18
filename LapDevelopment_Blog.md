@@ -134,8 +134,8 @@ during this time.
 
 # Week 27
 
-Milen was in vacation. I assume less effort was dedicated on the project
-during this time.
+Milen was still in vacation. I assume less effort was dedicated on the
+project during this time.
 
 # Week 28
 
