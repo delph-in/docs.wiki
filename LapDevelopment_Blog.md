@@ -137,7 +137,7 @@ during this time.
 Milen was in vacation. I assume less effort was dedicated on the project
 during this time.
 
-= Week 28
+# Week 28
 
 The graphical representation of the Tickets was completed during this
 period. Though still up for testing most of the code was finished during
