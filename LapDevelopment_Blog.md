@@ -127,12 +127,7 @@ not influence the lap performance.
 The action plan for this task was created in this rt thread [Receipt
 Visualization](https://rt.uio.no/Ticket/Display.html?id=1839456)
 
-= Week 26 =
-
-Milen was in vacation. I assume less effort was dedicated on the project
-during this time.
-
-# Week 27
+# Week 26-27
 
 Milen was still in vacation. I assume less effort was dedicated on the
 project during this time.
