@@ -126,3 +126,45 @@ not influence the lap performance.
 
 The action plan for this task was created in this rt thread [Receipt
 Visualization](https://rt.uio.no/Ticket/Display.html?id=1839456)
+
+= Week 26 =
+
+Milen was in vacation. I assume less effort was dedicated on the project
+during this time.
+
+# Week 27
+
+Milen was in vacation. I assume less effort was dedicated on the project
+during this time.
+
+= Week 28
+
+The graphical representation of the Tickets was completed during this
+period. Though still up for testing most of the code was finished during
+this week. Some considerations:
+
+-   The implementation followed the export module code in most of the
+    case. It is worth noting that it does select the first annotation
+    available and does not consider different
+    -   annotations. Adding them as a choice after is something to
+        consider.
+-   The morphological layer is visualized only if the dependency layer
+    is missing because it is redundant.
+-   The tokenization layer is visualized only of the morphology and
+    dependency layers are missing because it is redundant
+-   The sentence segmentation layer is shown hidden if higher layers are
+    present.
+-   The original ticket is present hidden
+-   Brat does not completely support CONLL-X in the version I have now
+    (maybe the release is complete. Mine has only one function and not
+    an entire js file dedicated).
+    -   For example the lemma representation is missing. I used in the
+        current implementation of CONLL-U to represent the structures.
+-   While creating the represention I noticed that the output of the
+    HUNPOS is only pos and not cpos. I have switched the positions in
+    the TSV export inside the visualization page
+    -   (BRAT uses cpos and ignores pos). Should we consider to extend
+        HUNPOS by providing cpos based on the pos?
+
+If we consider this version a good approximation we can push it to
+production.
