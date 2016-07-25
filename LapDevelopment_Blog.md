@@ -164,7 +164,7 @@ this week. Some considerations:
 If we consider this version a good approximation we can push it to
 production.
 
-=Week 29=;
+=Week 29=
 
 During this week Milen worked on service monitoring, diff and some code
 review.
