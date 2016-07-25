@@ -163,3 +163,53 @@ this week. Some considerations:
 
 If we consider this version a good approximation we can push it to
 production.
+
+= Week 29 =
+
+During this week Milen worked on service monitoring, diff and some code
+review.
+
+== Service Monitoring ==
+
+We have implemented the following monitoring items: 1) Apache; 2)
+Galaxy; 3) Gold; 4) Memcached(Memcookie); 5) Mongo and 6) Mount of
+/projects
+
+The first 5 are implemented by requesting their presence on the assigned
+ports. I have thought about some functional tests and started
+implementing them. The mount test is done by accessing the following
+file:
+
+/projects/lap/production/galaxy/database/info.txt
+
+I have investigated the issue of automatically restarting the services
+by sending commands to the server. This is a standard functionality of
+zabbix. But it is disabled by default by the zabbix administrators for
+security reasons. When I tried to enable it on lap-test the admin daemon
+turned it off. Overall I consider this a good safeguard. If a person
+gain access to the web interface he can control remotely the server
+using this functionality. If we consider that it is a good functionality
+to have I will explore other options.
+
+== Diff ==
+
+I have made another diff of the version of Galaxy at at.hpc and Vanila
+Galaxy. The details is in email with subject "Diff of Changes in Galaxy"
+
+== AT.HPC Reboot ==
+
+On Wednesday 20/07 I have executed a reboot of at.hpc to verify the
+fitness of our service scripts. The reboot went smoothly all the
+services came back online without problems.
+
+== Code Consolidation ==
+
+I have looked at the task of unifying the code of the export (tsv.py)
+and visualization (receipt.py) though they are essentially performing
+similar task I have found that sufficient changes exists in order not to
+merge them in a common code for now. The main differences are: 1)
+Visualization uses CONLL-U vs export CONLL-X; 2) Handing the pos tags;
+3) handing the head column (conll-x is \_ conll-u is 0). 4) Stopping
+visualization after the 5th structure.The unification can happen but it
+will complicate the code more at this time. This will change once the
+final version of the visualization is in place.
