@@ -164,12 +164,12 @@ this week. Some considerations:
 If we consider this version a good approximation we can push it to
 production.
 
-=Week 29=
+=Week 29=;
 
 During this week Milen worked on service monitoring, diff and some code
 review.
 
-== Service Monitoring ==
+## Service Monitoring
 
 We have implemented the following monitoring items: 1) Apache; 2)
 Galaxy; 3) Gold; 4) Memcached(Memcookie); 5) Mongo and 6) Mount of
@@ -191,18 +191,18 @@ gain access to the web interface he can control remotely the server
 using this functionality. If we consider that it is a good functionality
 to have I will explore other options.
 
-== Diff ==
+## Diff
 
 I have made another diff of the version of Galaxy at at.hpc and Vanila
 Galaxy. The details is in email with subject "Diff of Changes in Galaxy"
 
-== AT.HPC Reboot ==
+## AT.HPC Reboot
 
 On Wednesday 20/07 I have executed a reboot of at.hpc to verify the
 fitness of our service scripts. The reboot went smoothly all the
 services came back online without problems.
 
-== Code Consolidation ==
+## Code Consolidation
 
 I have looked at the task of unifying the code of the export (tsv.py)
 and visualization (receipt.py) though they are essentially performing
