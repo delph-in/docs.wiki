@@ -134,9 +134,9 @@ project during this time.
 
 # Week 28
 
-The graphical representation of the Tickets was completed during this
-period. Though still up for testing most of the code was finished during
-this week. Some considerations:
+Stephan and Eman in vacation. The graphical representation of the
+Tickets was completed during this period. Though still up for testing
+most of the code was finished during this week. Some considerations:
 
 -   The implementation followed the export module code in most of the
     case. It is worth noting that it does select the first annotation
@@ -167,7 +167,7 @@ production.
 # Week 29
 
 During this week Milen worked on service monitoring, diff and some code
-review.
+review. Stephan and Eman in vacation
 
 ## Service Monitoring
 
@@ -213,3 +213,23 @@ Visualization uses CONLL-U vs export CONLL-X; 2) Handing the pos tags;
 visualization after the 5th structure.The unification can happen but it
 will complicate the code more at this time. This will change once the
 final version of the visualization is in place.
+
+# Week 30
+
+Stephan and Eman in vacation. No major events this week. Milen have done
+some code review and finally fixed the issue with OBT and the malicious
+character 85. The USIT specific galaxy code is now under git. Note to
+self I must grant Stephan access to it.
+
+Nikolay was installing Lifeportal with Galaxy 16.01 on the new machine
+and I witness a bit of his struggle with it. Some notes:
+
+\* The 10.110.0.\* network is not required for access to Abel. What you
+need is the host to see nilshenrik (nh.hpc). \* Galaxy 16.01 was a major
+release with a lot of changes and a lot of problems (python path, new
+drmaa implementation). I would stay away from it in the future. If we
+upgrade galaxy I would go for the later releases this year.
+
+On the monitoring side. I have made some functional tests (not only
+checking if the service is on but if it responds correctly) that will
+add to the others.
