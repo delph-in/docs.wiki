@@ -1,5 +1,8 @@
 # House Cleaning
 
+-   add Language Identification and expose NNO in OBT (and maybe other
+    languages in GT)
+
 -   OBT debugging
 
 -   activate custom data types \[all\]
