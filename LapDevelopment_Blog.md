@@ -233,3 +233,21 @@ upgrade galaxy I would go for the later releases this year.
 On the monitoring side. I have made some functional tests (not only
 checking if the service is on but if it responds correctly) that will
 add to the others.
+
+# Week 31
+
+Stephan and Eman are back from vacation. Milen have done some code
+review. The production version of the system was patched with the obt
+changes. Some coding changes were done to the receipt visualization. The
+monitoring interface had web request added to it. The week was full
+about what to do of discussions:
+
+\*) We have decided to retire the development server ps.hpc (old
+production) and once the new production comes online in September
+replace it with a new installation. \*) In the mean time the ps.hpc will
+be used by Eman and Milen for test aimed at understanding the
+performance limitation of collections. \*) Basic review of the
+visualization was performed. It was decided to visualize everything with
+brat except sentence (maybe). No decision was taken for what to
+visualize instead of pos when token are the only annotation. When lemmas
+are available and pos are not the lemmas will be visualized.
