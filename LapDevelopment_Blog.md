@@ -251,3 +251,28 @@ visualization was performed. It was decided to visualize everything with
 brat except sentence (maybe). No decision was taken for what to
 visualize instead of pos when token are the only annotation. When lemmas
 are available and pos are not the lemmas will be visualized.
+
+# Week 32
+
+Emanuele has been working on language identification.
+
+-   ) setup a shiny new laptop for LAP development.
+-   ) langid.py wrapper, currently adds a record of class language to a
+    receipt. Currently has lap0 receipts on both input and outputs.
+    -   The tool name handle in the lapstore is 'langid' rather than
+        'langid.py', since (py)mongo complained about '.' in dict keys.
+-   ) added a 'get\_language' function in tool.py in the LAP library, so
+    that all wrappers have a unified way to determine language.
+-   ) updated xml descriptions and wrappers of most tools that have more
+    than one language model (currently hammering away at OBT)
+-   ) tested with LAP tests and local galaxy installation
+
+Milen has worked on the the graphical representation:
+
+\*) Worked on several implementation of the Brat integration \*) We
+ended up updating to the latest version of Brat and Annodoc \*) We
+decided to use per element styling of annotation nodes.
+
+Milen has also started studying the resa aligning code following a
+performance issue reported by Stephan in: [RT
+Ticket](https://rt.uio.no/Ticket/Display.html?id=2233501)
