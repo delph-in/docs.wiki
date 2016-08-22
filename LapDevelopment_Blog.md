@@ -269,10 +269,17 @@ Emanuele has been working on language identification.
 
 Milen has worked on the the graphical representation:
 
-\*) Worked on several implementation of the Brat integration \*) We
-ended up updating to the latest version of Brat and Annodoc \*) We
-decided to use per element styling of annotation nodes.
+-   ) Worked on several implementation of the Brat integration
+-   ) We ended up updating to the latest version of Brat and Annodoc
+-   ) We decided to use per element styling of annotation nodes.
 
 Milen has also started studying the resa aligning code following a
 performance issue reported by Stephan in: [RT
 Ticket](https://rt.uio.no/Ticket/Display.html?id=2233501)
+
+= Week 33 =
+
+Milen has continued his work on visualization. The new version of Brat
+with per element style visualization is now integrated. The performance
+issue of resa that we mentioned last week was investigated in the
+begging if this week and postpone as not a priority.
