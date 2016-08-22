@@ -282,4 +282,10 @@ Ticket](https://rt.uio.no/Ticket/Display.html?id=2233501)
 Milen has continued his work on visualization. The new version of Brat
 with per element style visualization is now integrated. The performance
 issue of resa that we mentioned last week was investigated in the
-begging if this week and postpone as not a priority.
+beginning if this week and postpone as not a priority.
+
+eman:
+
+-   worked on langid in the OBT stack - we learned that the statistical
+    disambiguator at the end of the pipeline is not trained on nyynorsk
+-   LAP Store and Library demystification support for visualization.
