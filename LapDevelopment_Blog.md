@@ -277,7 +277,7 @@ Milen has also started studying the resa aligning code following a
 performance issue reported by Stephan in: [RT
 Ticket](https://rt.uio.no/Ticket/Display.html?id=2233501)
 
-= Week 33 =
+# Week 33
 
 Milen has continued his work on visualization. The new version of Brat
 with per element style visualization is now integrated. The performance
