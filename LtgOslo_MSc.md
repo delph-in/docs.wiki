@@ -33,6 +33,26 @@ we have at times suggested the following courses at our own department:
 -   [INF4380: Introduction to
     Robotics](http://www.uio.no/studier/emner/matnat/ifi/INF4380/index-eng.html)
 
+# Mailing List Management
+
+All active MSc students should be subscribed to the mailing list
+[https://sympa.uio.no/ifi.uio.no/info/ltg-msc
+ltg-msc@ifi.uio.no](https://sympa.uio.no/ifi.uio.no/info/ltg-msc%20ltg-msc@ifi.uio.no)
+throughout the duration of their studies. It is the responsibility of
+the supervisor(s) to add student emails (preferably using their official
+UiO address) to the mailing list, and to unsubscribe students when they
+complete their degree or otherwise are no longer supervised at the
+group.
+
+As students enter their second MSc semester, i.e. once they start work
+on their scientific essay (see below), they are more than welcome to
+participate in the LTG research seminar. Even though there will always
+be some presentations (or maybe even most, in some semesters) that will
+be difficult for MSc students to relate to in full depth, the exposure
+to research presentations by itself will often have a beneficial,
+‘horizon-widening’ effect. The supervisor(s) gauge the expected benefits
+of seminar participation and encourage students to engage as they fit.
+
 # Scientific Essay
 
 # Thesis Submission
