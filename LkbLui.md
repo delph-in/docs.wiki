@@ -56,15 +56,18 @@ shortcut list.
 
 # Obtaining and Running LUI
 
-Recent LUI binaries for Linux (x86 in 32- and 64-bit mode) and Mac OS X
-are part of the LinGO LKB CVS repository. As of August 2005, LUI support
-is also included in LKB binary builds (see the
-[LkbInstallation](LkbInstallation) pages). During an initial testing
-phase, LUI support is *not* turned on by default. There are multiple
-ways of activating LUI, e.g. (a) manually within a running LKB session,
-(b) from within the \`.lkbrc' user-specific LKB configuration file, or
-(c) by means of a shell environment variable. You can customize LUI by
-means of a per-user .luirc file ([LuiRc](LuiRc)).
+Recent LUI binaries for [Linux(x86 64-bit
+mode)](http://sweaglesw.org/linguistics/yzlui.x86-64) and [Mac OS
+X](http://sweaglesw.org/linguistics/yzlui-for-osx.tgz) are available.
+
+You can also get binaries through a full release such as
+[LOGON](LogonTop) or the [LinGO LKB CVS repository](LkbInstallation)
+(since August 2005). During an initial testing phase, LUI support is
+*not* turned on by default. There are multiple ways of activating LUI,
+e.g. (a) manually within a running LKB session, (b) from within the
+\`.lkbrc' user-specific LKB configuration file, or (c) by means of a
+shell environment variable. You can customize LUI by means of a per-user
+.luirc file ([LuiRc](LuiRc)).
 
 ### Activating (or Deactivating) LUI Support
 
