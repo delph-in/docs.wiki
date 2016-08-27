@@ -36,8 +36,7 @@ we have at times suggested the following courses at our own department:
 # Mailing List Management
 
 All active MSc students should be subscribed to the mailing list
-[https://sympa.uio.no/ifi.uio.no/info/ltg-msc
-ltg-msc@ifi.uio.no](https://sympa.uio.no/ifi.uio.no/info/ltg-msc%20ltg-msc@ifi.uio.no)
+[ltg-msc@ifi.uio.no](https://sympa.uio.no/ifi.uio.no/info/ltg-msc)
 throughout the duration of their studies. It is the responsibility of
 the supervisor(s) to add student emails (preferably using their official
 UiO address) to the mailing list, and to unsubscribe students when they
