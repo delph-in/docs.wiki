@@ -287,5 +287,17 @@ beginning if this week and postpone as not a priority.
 eman:
 
 -   worked on langid in the OBT stack - we learned that the statistical
-    disambiguator at the end of the pipeline is not trained on nyynorsk
+    disambiguator at the end of the pipeline is not trained on nynorsk
 -   LAP Store and Library demystification support for visualization.
+
+# Week 33
+
+eman:
+
+-   Got a clearer idea of how OBT stat is implemented and what possible
+    steps could be taken in order to enable a full nno pipeline in OBT.
+    For the immediate LAP future, we decided to just run nob statistical
+    disambiguation on nno cg3-disambiguated input.
+-   Thanks to Milen's visualization effort, we realized that dependency
+    parsing in LAP got broken during the last run of refactoring,
+    emitting a malformed LAP Store graph. This is now fixed.
