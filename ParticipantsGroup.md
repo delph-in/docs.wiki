@@ -166,8 +166,6 @@ asterisk), so as to not interfere with access control.
 
 -   [TomWasow](/TomWasow)
 
--   [JimWhite](JimWhite)
-
 -   [FeiyuXu](FeiyuXu)
 
 -   [PingXue](/PingXue)
