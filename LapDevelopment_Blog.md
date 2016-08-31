@@ -290,7 +290,7 @@ eman:
     disambiguator at the end of the pipeline is not trained on nynorsk
 -   LAP Store and Library demystification support for visualization.
 
-# Week 33
+# Week 34
 
 eman:
 
@@ -301,3 +301,29 @@ eman:
 -   Thanks to Milen's visualization effort, we realized that dependency
     parsing in LAP got broken during the last run of refactoring,
     emitting a malformed LAP Store graph. This is now fixed.
+
+milen:
+
+Milen have completed the visualization (except the dependency
+relations). The new visualization is based on traversing the LAF graf.
+The procedure is the following:
+
+-   ) For each sentence segmenter in the lap receipt we extract all
+    sentence annotations from the graph.
+-   ) We identify the sentence border from the range nodes and extract
+    the sentence text.
+-   ) The sentence text is normalized by replacing newlines and tabs
+    with spaces
+-   ) Using the LAF Graph we extract for each tokenizer in the lap
+    receipt the corresponding tokens.
+-   ) Using the LAF Graph we extract for each morphpoology analyser the
+    annotation attached to the tokens.
+-   ) Each morphological annotation is displayed as brat annotation. For
+    each annotation a color is selected. If there is more than one
+    analysis per token the annotation receive multiple brat annotations.
+    This is valid case only for OBT. The OBT produces POS and LEMMA at
+    the same time. That is why the lemma is introduced in the comment.
+
+A day was wasted in discovering the aforementioned by Eman bug. But I a
+can safely declare that now I have a full understanding of the laf
+objects.
