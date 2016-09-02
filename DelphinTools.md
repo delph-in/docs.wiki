@@ -1,8 +1,8 @@
 Delphin Tools: scripts for automating parsing, translation, and
 generation within the Delphin HPSG framework
 
-Author: Eric Nichols &lt;<ericnichols79@gmail.com>&gt; Nara Institute of
-Science and Technology
+Author: Eric Nichols &lt; <ericnichols79@gmail.com> &gt;, created while
+a student at the Nara Institute of Science and Technology (NAIST)
 
 ------------------------------------------------------------------------
 
