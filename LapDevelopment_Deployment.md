@@ -119,6 +119,24 @@ measures to make sure Galaxy executes using the system version of
 Python. Maybe a virtual Python environment would help and, if so, should
 be mandated?
 
+# LAP-Specific Web Content
+
+LAP provides some modifications to Galaxy JavaScript code as well as
+additional non-Galaxy web content (e.g. brat), which need to be
+accessible through the web server. For first-time installation:
+
+      cd /home/laportal
+      svn co http://svn.emmtee.net/lap/trunk/www
+      cd www/client
+      npm install
+      grunt
+
+The grunt command will copy the modified files into the Galaxy static/
+directory. To also make the non-Galaxy content available, add a
+RewriteRule to the web server, as follows:
+
+      RewriteRule ^/lap/(.*) /home/laportal/www/lap/$1 [L]
+
 # Troubleshooting
 
 On Debian Sid the first run fails with the following message:
