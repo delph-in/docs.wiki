@@ -2,6 +2,18 @@ There are some emacs lisp extensions to make life easier when you are
 running the [LKB](LkbTop) from within [emacs](LkbEmacs) in the file
 lkb.el.
 
+Install with:
+
+    ;;; load it
+    (load-file "/path/to/tdl-mode.el")
+    ;;; use it for .tdl and .mtr files
+    (add-to-list 'auto-mode-alist '("\\.tdl\\'" . tdl-mode))
+    (add-to-list 'auto-mode-alist '("\\.mtf\\'" . tdl-mode))
+    ;;; make a menu of types in this file
+    (add-hook 'tdl-mode-hook
+              (function (lambda ()
+                          (imenu-add-to-menubar "Types"))))
+
 It sets up a menu, which is fairly self explanatory, and some
 keybindings to save precious key strokes.
 
