@@ -327,3 +327,20 @@ The procedure is the following:
 A day was wasted in discovering the aforementioned by Eman bug. But I a
 can safely declare that now I have a full understanding of the laf
 objects.
+
+# Week 35
+
+Eman:
+
+-   Rework of the language identification system. All tools that can use
+    models/settings to deal with different language now provide a
+    'language' variable, with a unified way of dealing with dynamic
+    language selection, either picking the "mapped" language from a
+    detector tool or falling back to a user-selected default if the
+    retrieved language label is not one that the tool supports.
+-   Langid.py adds the following feature structure to the lapstore:
+    {"class": "language", "original": "eng", "mapped": "nob"}. Users can
+    define custom language mappings.
+-   Puny two-letter language codes are now translated into ISO 639-3
+    three-letter codes by way of the to\_three\_letter\_code() function
+    in lap.utils
