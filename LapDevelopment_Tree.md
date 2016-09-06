@@ -41,7 +41,11 @@ information (mostly copying from the build directories).
 -   Ruby (2.2.2);
     [BSDL](http://svn.emmtee.net/lap/trunk/tree/ruby/LICENSE):
 
-# Segmentation (Including Tokenization)
+# Labeling
+
+-   langid.py
+
+# Segmentation (Sentences and Tokens)
 
 -   NLTK Punkt: validated (twice)
 -   NLTK Tokenizer: wrapped (not validated)
