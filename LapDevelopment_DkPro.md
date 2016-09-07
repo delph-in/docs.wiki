@@ -19,7 +19,7 @@
     JSON strings
 -   hide ‘head’ on dependency nodes
 -   hide ‘annotations’ on edges
--   
+-   include --threads and --identifier as command line options
 -   pass tool identifier as parameter into adaptor
 
 # Hypothetical (For Now)
