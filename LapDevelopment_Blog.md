@@ -344,3 +344,12 @@ Eman:
 -   Puny two-letter language codes are now translated into ISO 639-3
     three-letter codes by way of the to\_three\_letter\_code() function
     in lap.utils
+
+Milen:
+
+-   The visualization reached maturity during this week. Thus with
+    Stephan we integrated it into the production server.
+-   The dependency annotation BUG of the last week was finally squashed.
+    The bugfix was also introduced to the production server.
+-   We spend small amount of time into exploring the integration of
+    DKPRO before the meeting with . I have create a small run project.
