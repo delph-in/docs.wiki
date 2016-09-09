@@ -74,8 +74,6 @@ asterisk), so as to not interfere with access control.
 
 -   [DavidInman](/DavidInman)
 
--   [AngelinaIvanova](AngelinaIvanova)
-
 -   [MartinKay](/MartinKay)
 
 -   [BerndKiefer](BerndKiefer)
