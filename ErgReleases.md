@@ -182,3 +182,14 @@ the Redwoods Treebank. The raw data for addition to the file
 
 Instructions on invoking the relevant script to populate the type
 database can be found at [LkbLtdb](LkbLtdb).
+
+# Create tar(1) Ball for Download
+
+In addition to being able to directly obtain tagged releases from the
+DELPH-IN SVN repository, there is a collection of compressed archives,
+one for each release, for direct download available at
+<http://www.delph-in.net/ftp/erg/> (hosted on the main DELPH-IN server
+in Oslo, though one could easily re-direct this to the LinGO server). A
+soft link current.tgz in the download directory is what selects which
+version will be accessed by the *Download* button on the [main ERG
+page](http://www.delph-in.net/erg).
