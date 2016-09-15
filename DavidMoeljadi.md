@@ -5,7 +5,7 @@ University
 
 Website: <http://compling.hss.ntu.edu.sg/who/david/>
 
-Email: &lt;davidmoeljadi AT google DOT com&gt;
+Email: &lt;davidmoeljadi AT gmail DOT com&gt;
 
 ...
 
