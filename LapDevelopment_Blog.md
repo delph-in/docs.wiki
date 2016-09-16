@@ -353,3 +353,28 @@ Milen:
     The bugfix was also introduced to the production server.
 -   We spend small amount of time into exploring the integration of
     DKPRO before the meeting with . I have create a small run project.
+
+# Week 36
+
+This week LAP group had a visitor: Richard Eckart de Castilho that
+presented the world of DKPro to us. DKPro is a community of projects
+focussing on re-usable Natural Language Processing software. We had two
+days meeting during which we discussed a cooperation between LAP and
+DKPro. We established the following:
+
+-   We created a format called Lap Exchange Format (LXF) that will be
+    used to send to and retrieve data from DKPro. The format is based on
+    the graph representation of LAF (LAP Annotation Format) Objects
+    serialized in JSON. Richard helped us in converting the LXF to JCAS
+    (UIMA).
+-   We decided to collaborate with the DKPRO community by sharing the
+    LXF implementation and all of the future extensions.
+-   We started implementation of DKPRO LAP wrapper in order to integrate
+    DKPro as a tool in LAP. The wrapper will export LAF object from our
+    mongo database in LXF json file and call DKPro. The LXF file created
+    by DKPRO as an output will be returned to the mongo database.
+-   We decided to crate as a first step CoreNLP toolkit in DKPro and
+    implement as tools the sentence splitter, tokenizer and dependency
+    parser.
+
+# Week 37
