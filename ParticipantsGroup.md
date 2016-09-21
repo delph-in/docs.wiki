@@ -6,8 +6,6 @@ asterisk), so as to not interfere with access control.
 
 -   [EliasAamodt](/EliasAamodt)
 
--   [LarsAhrenberg](/LarsAhrenberg)
-
 -   [TaliAradGreshler](TaliAradGreshler)
 
 -   [TaniaAvgustinova](TaniaAvgustinova)
@@ -82,8 +80,6 @@ asterisk), so as to not interfere with access control.
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [MilenKouylekov](/MilenKouylekov)
-
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
@@ -95,10 +91,6 @@ asterisk), so as to not interfere with access control.
 -   [TuanAnhLe](TuanAnhLe)
 
 -   [NedLetcher](NedLetcher)
-
--   [ElisabethLien](/ElisabethLien)
-
--   [JanToreLønning](/JanToreL%C3%B8nning)
 
 -   [MontserratMarimon](/MontserratMarimon)
 
@@ -136,8 +128,6 @@ asterisk), so as to not interfere with access control.
 
 -   [KirilSimov](/KirilSimov)
 
--   [ArneSkjærholt](/ArneSkj%C3%A6rholt)
-
 -   [GlennSlayden](GlennSlayden)
 
 -   [SanghounSong](SanghounSong)
@@ -152,13 +142,7 @@ asterisk), so as to not interfere with access control.
 
 -   [HansUszkoreit](HansUszkoreit)
 
--   [ErikVelldal](ErikVelldal)
-
--   [HuiZhenWang](HuiZhenWang)
-
 -   [RuiWang](/RuiWang)
-
--   [ShanWang](ShanWang)
 
 -   [WenjieWang](WenjieWang)
 
