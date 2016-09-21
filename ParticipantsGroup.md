@@ -24,8 +24,6 @@ asterisk), so as to not interfere with access control.
 
 -   [AntonioBranco](AntonioBranco)
 
--   [DavidBrodbeck](/DavidBrodbeck)
-
 -   [ToreBruland](/ToreBruland)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
@@ -57,6 +55,8 @@ asterisk), so as to not interfere with access control.
 -   [ClaireGardent](/ClaireGardent)
 
 -   [MichaelGoodman](MichaelGoodman)
+
+-   [BrandonGraves](/BrandonGraves)
 
 -   [PetterHaugereid](PetterHaugereid)
 
