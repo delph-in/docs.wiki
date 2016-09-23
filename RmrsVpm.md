@@ -273,3 +273,14 @@ the script file: the :semi VPM must already be available when trigger
 rules are loaded.
 
 # ToDo
+
+# Questions
+
+-   Can ! appear in variable type mappings? If not, should it be a
+    syntax error?
+
+-   Can \* appear in the target side of one-to-many, many-to-one, or
+    many-to-many property mappings? If so, what exactly is copied over?
+
+-   With the new SEM-I infrastructure, should we revisit the question of
+    backward-application of variable type mappings?
