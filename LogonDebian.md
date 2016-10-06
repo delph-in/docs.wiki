@@ -35,3 +35,6 @@ After sudo apt-get install libpng12-0, logon functionality is restored.
 This mailing list thread contains some discussion including the error
 logs observed:
 <http://lists.delph-in.net/archives/developers/2016/002334.html>
+
+Update 06-10-2016: oe added libpng12-0 and a handful of other shared
+libs to the logon tree, so this issue may not exist anymore.
