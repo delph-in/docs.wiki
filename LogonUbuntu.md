@@ -35,3 +35,5 @@ other components):
       sudo apt-get install libxpm4 libxt6 libxmu6 libxft2 libjpeg62 libpng12-0
 
 On Precise Pangolin (12.04) you may only need libjpeg62.
+
+Possibly also see [LogonDebian](LogonDebian)
