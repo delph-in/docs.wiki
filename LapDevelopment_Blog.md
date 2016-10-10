@@ -400,18 +400,13 @@ This week we worked on following activities:
 
 -   Fixed problems with visualization. We have realized that the
     visualization became sluggish on big datasets. The reason for this
-    is the large number of nodes created for
-
-each dataset. We solved the problem by adding an index on the node types
-and to ids. This boosted the speed significantly.
-
+    is the large number of nodes created for each dataset. We solved the
+    problem by adding an index on the node types and to ids. This
+    boosted the speed significantly.
 -   Created a Visualization of language identification tools. We have
     created a prototype for the language identification visualization.
-    We have encountered the problem of
-
-multiple access to map files. We solved it by using global python
-variables.
-
+    We have encountered the problem of multiple access to map files. We
+    solved it by using global python variables.
 -   Started creating the DKPro integration tests.
 
 # Week 40
@@ -423,16 +418,12 @@ This week we worked on following activities:
     but more relevant to the Milen's old exports.
 -   Milen have studied a bit github. We have tried to make a pull
     request on Friday but it failed. Richard did not receive data. He
-    suggested the github project pull request. Milen will
-
-crate a fork project on GITHUB and will send it to Richard for pull
-request.
-
+    suggested the github project pull request. Milen will create a fork
+    project on GITHUB and will send it to Richard for pull request.
 -   While creating the integration tests we have stumbled on the
     following minor bug: DKPro lap library exporter makes a double
-    export of the edges and ranges in a receipt as they
-
-do not contain annotation type. This bug did not influence the system as
-the java LXF reader allowed repetition by overwriting the same
-information. A patch is available on LAP test (approved by Eman) and
-will be committed on next integration.
+    export of the edges and ranges in a receipt as they do not contain
+    annotation type. This bug did not influence the system as the java
+    LXF reader allowed repetition by overwriting the same information. A
+    patch is available on LAP test (approved by Eman) and will be
+    committed on next integration.
