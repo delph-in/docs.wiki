@@ -377,7 +377,7 @@ DKPro. We established the following:
     implement as tools the sentence splitter, tokenizer and dependency
     parser.
 
-# Week 37
+# Week 37 & 38
 
 This week our effort was focused on two major tasks:
 
@@ -386,40 +386,53 @@ DKPro in LAP.
 
 The work is summarized as follows:
 
-\*) Added counting to the visualization interface as well as some minor
-tweaks. \*) Creating a DKPro tool backabone in LAP \*) Standartazing LXF
-(Lap eXhange format) \*) Integrated DKPro Sentence Splitter and
-Tokenizer \*) Integrated DKPro POS Tagger and Parser \*) Reset the Mongo
-and Galaxy Databases
-
-# Week 38
-
-This week we worked on following activities:
-
-\*) Fixed problems with visualization. We have realized that the
-visualization became sluggish on big datasets. The reason for this is
-the large number of nodes created for each dataset. We solved the
-problem by adding an index on the node types and to ids. This boosted
-the speed significantly. \*) Created a Visualization of language
-identification tools. We have created a prototype for the language
-identification visualization. We have encountered the problem of
-multiple access to map files. We solved it by using global python
-variables. \*) Started creating the DKPro integration tests.
+-   Added counting to the visualization interface as well as some minor
+    tweaks.
+-   Creating a DKPro tool backabone in LAP
+-   Standartazing LXF (Lap eXhange format)
+-   Integrated DKPro Sentence Splitter and Tokenizer
+-   Integrated DKPro POS Tagger and Parser
+-   Reset the Mongo and Galaxy Databases before thr launch
 
 # Week 39
 
 This week we worked on following activities:
 
-\*) Finished the DKPro integration tests. We have modified completely
-the original Richard tests as they were not adapt to the agreed LXF but
-more relevant to the Milen's old exports. \*) Milen have studied a bit
-github. We have tried to make a pull request on Friday but it failed.
-Richard did not receive data. He suggested the github project pull
-request. Milen will crate a fork project on GITHUB and will send it to
-Richard for pull request. \*) While creating the integration tests we
-have stumbled on the following minor bug: DKPro lap library exporter
-makes a double export of the edges and ranges in a receipt as they do
-not contain annotation type. This bug did not influence the system as
+-   Fixed problems with visualization. We have realized that the
+    visualization became sluggish on big datasets. The reason for this
+    is the large number of nodes created for
+
+each dataset. We solved the problem by adding an index on the node types
+and to ids. This boosted the speed significantly.
+
+-   Created a Visualization of language identification tools. We have
+    created a prototype for the language identification visualization.
+    We have encountered the problem of
+
+multiple access to map files. We solved it by using global python
+variables.
+
+-   Started creating the DKPro integration tests.
+
+# Week 40
+
+This week we worked on following activities:
+
+-   Finished the DKPro integration tests. We have modified completely
+    the original Richard tests as they were not adapt to the agreed LXF
+    but more relevant to the Milen's old exports.
+-   Milen have studied a bit github. We have tried to make a pull
+    request on Friday but it failed. Richard did not receive data. He
+    suggested the github project pull request. Milen will
+
+crate a fork project on GITHUB and will send it to Richard for pull
+request.
+
+-   While creating the integration tests we have stumbled on the
+    following minor bug: DKPro lap library exporter makes a double
+    export of the edges and ranges in a receipt as they
+
+do not contain annotation type. This bug did not influence the system as
 the java LXF reader allowed repetition by overwriting the same
 information. A patch is available on LAP test (approved by Eman) and
 will be committed on next integration.
