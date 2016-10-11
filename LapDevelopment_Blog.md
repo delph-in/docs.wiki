@@ -394,6 +394,17 @@ The work is summarized as follows:
 -   Integrated DKPro POS Tagger and Parser
 -   Reset the Mongo and Galaxy Databases before thr launch
 
+Eman:
+
+-   dkpc in the lap library: design and implementation of a tool
+    superclass to deal with input and output of LXF data
+-   dkpc tools: implementation of LAP wrappers for the dkpc coreNLP
+    segmenter/tokenizer and tagger/dependency parser
+-   implementation of unix linefeed normalization at text import time in
+    LAP
+-   implementation of quote, parenthesis and dash de-normalization for
+    models trained on PTB conventions
+
 # Week 39
 
 This week we worked on following activities:
