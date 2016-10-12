@@ -25,7 +25,7 @@ we have at times suggested the following courses at our own department:
 -   INF3490: Biologically-Inspired Computing
 
 -   [SPR4106: Syntax and Semantics in Formal
-    Terms](http://www.uio.no/studier/emner/hf/ilos/SPR4106/index-eng.html)
+    Terms](http://www.uio.no/studier/emner/hf/ilos/SPR4106/)
 
 -   [INF4350: Introductory Course in
     Bioinformatics](http://www.uio.no/studier/emner/matnat/ifi/INF4350/index-eng.html)
