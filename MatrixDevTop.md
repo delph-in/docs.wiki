@@ -45,6 +45,8 @@ Matrix developers.
 -   [MatrixDevBlueprints](MatrixDevBlueprints) (Ideas and proposals for
     Matrix development)
 
+-   [MatrixLibraryDevelopment](MatrixLibraryDevelopment)
+
 -   [MatrixLibraryWishList](MatrixLibraryWishList)
 
 # Matrix Repository
