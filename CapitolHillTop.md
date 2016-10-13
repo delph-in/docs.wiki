@@ -1,4 +1,4 @@
-# DELPH-IN mini-meeting
+# DELPH-IN mini-meeting - Capitol Hill
 
 This page contains some information about the DELPH-IN mini-meeting to
 be held in Seattle, WA January 2-6 2017.
@@ -20,7 +20,8 @@ Participants
 
 Contents
 
-1.  [DELPH-IN mini-meeting](#DELPH-IN_mini-meeting)
+1.  [DELPH-IN mini-meeting - Capitol
+    Hill](#DELPH-IN_mini-meeting_-_Capitol_Hill)
     1.  [Proposed Timetable](#Proposed_Timetable)
     2.  [Topics](#Topics)
 
