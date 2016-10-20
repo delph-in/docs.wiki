@@ -1,6 +1,8 @@
 This page records discussions from the grammar engineering meetings at
 UW in 2016/2017.
 
+Held on Thursdays at 11am Seattle local time.
+
 [2016-10-13](LadUW20161013) Chinese Clefts and Long Distance
 Dependencies (continued)
 
