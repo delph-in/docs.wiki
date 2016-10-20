@@ -1,4 +1,13 @@
 This page records discussions from the grammar engineering meetings at
 UW in 2016/2017.
 
-[2016-10-13](LadUW20161013)
+[2016-10-13](LadUW20161013) Chinese Clefts and Long Distance
+Dependencies (continued)
+
+-   making sure non-local lists are always defined, ...
+
+[2016-10-20](LadUW20161020) Chinese Clefts and Long Distance
+Dependencies (continued)
+
+-   a slash list of length two? and how far can we reach into grab
+    something (locality reconsidered)
