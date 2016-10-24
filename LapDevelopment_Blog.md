@@ -438,3 +438,32 @@ This week we worked on following activities:
     LXF reader allowed repetition by overwriting the same information. A
     patch is available on LAP test (approved by Eman) and will be
     committed on next integration.
+
+# Week 41
+
+Milen completed the integration of LXF in DKPRO codebase:
+
+-   Created a git repository
+    <https://github.com/kouylekov-usit/dkpro-core> which is a clone of
+    the dkpro.
+
+-   Commited the changes to the aforementioned repository and created
+    Pull Request
+
+-   Richard pulled the changes to the main dkpro repository
+
+-   Separated the DKPRO - LXF exchange part from the DKPRO call part by
+    request from Richard
+
+Milen have also worked on [RT
+Ticket](https://rt.uio.no/Ticket/Display.html?id=1716704). The following
+language identifier was used and produced reasonable results.
+
+de.tudarmstadt.ukp.dkpro.core.langdetect.[LangDetectLanguageIdentifier](/LangDetectLanguageIdentifier)
+
+# Week 42
+
+Milen have create a presentation for Gruppe for datafangst og
+samlingsforvaltning (DS). Their interest was in our usage of mongo
+inside LAP. Milen have also downloaded and started studying the
+metawrapper provided by Richard.
