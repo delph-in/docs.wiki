@@ -9,9 +9,10 @@ et al., 2005).
 
 Using [Demophin](http://compling.hss.ntu.edu.sg/demophin/indra/)
 (temporary server:
-[Demophin](http://chimpanzee.ling.washington.edu/demophin/indra/)). You
-can parse simple sentences such as "Adi tidur di sini" (*Adi sleeps
-here*) and "Adi mengejar Budi" (*Adi chases Budi*).
+[Demophin](http://chimpanzee.ling.washington.edu/demophin/indra/)) or
+[delphin-viz Demo](http://delph-in.github.io/delphin-viz/demo/). You can
+parse simple sentences such as "Adi tidur di sini" (*Adi sleeps here*)
+and "Adi mengejar Budi" (*Adi chases Budi*).
 
 Compare INDRA with other DELPH-IN HPSG grammars using
 [TypediffTop](TypediffTop) ([online
