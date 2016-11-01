@@ -7,6 +7,20 @@ This page gives information for the ERS tutorials at LREC and
     slides](http://faculty.washington.edu/ebender/papers/ERS-tutorial.pdf)
     (from NAACL)
 
+# Recording
+
+The NAACL tutorial was recorded and is now available (in three parts) at
+Techtalks.tv:
+
+-   [Part
+    1](http://techtalks.tv/talks/english-resource-semantics-part-1/62872/)
+
+-   [Part
+    2](http://techtalks.tv/talks/english-resource-semantics-part-2/62873/)
+
+-   [Part
+    3](http://techtalks.tv/talks/english-resource-semantics-part-3/62874/)
+
 # English Resource Semantics: Getting Started
 
 This page describes how to get the support software for the ERS tutorial
