@@ -23,6 +23,9 @@ Participants
 
 -   [MichaelGoodman](MichaelGoodman) (maybe not every day)
 
+-   [OlgaZamaraeva](OlgaZamaraeva) (I can also provide crash space for
+    someone)
+
     -   (add your name here)
 
 Contents
