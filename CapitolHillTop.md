@@ -19,7 +19,11 @@ Host
 [GlennSlayden](GlennSlayden)
 
 Participants  
--   (add your name here)
+-   Emily Bender (in and out, according to other obligations)
+
+-   [MichaelGoodman](MichaelGoodman) (maybe not every day)
+
+    -   (add your name here)
 
 Contents
 
