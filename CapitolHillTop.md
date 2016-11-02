@@ -4,7 +4,7 @@ This page contains some information about the Grammar Engineering
 mini-meeting to be held in Seattle, WA January 2-6 2017.
 
 Theme  
-Upsizing grammars
+Upsizing Grammars and Cross-lingual Learning.
 
 Dates  
 January 2 - 6 2017
