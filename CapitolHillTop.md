@@ -28,6 +28,8 @@ Participants
 
     -   (add your name here)
 
+-   [SanghounSong](SanghounSong) (probably everyday 2-6)
+
 Contents
 
 1.  [Grammar Engineering
