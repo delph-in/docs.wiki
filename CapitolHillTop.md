@@ -26,9 +26,9 @@ Participants
 -   [OlgaZamaraeva](OlgaZamaraeva) (I can also provide crash space for
     someone)
 
-    -   (add your name here)
-
 -   [SanghounSong](SanghounSong) (probably everyday 2-6)
+
+    -   (add your name here)
 
 Contents
 
