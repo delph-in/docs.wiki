@@ -28,6 +28,12 @@ Participants
 
 -   [SanghounSong](SanghounSong) (probably everyday 2-6)
 
+-   [FrancisBond](FrancisBond) (every day)
+
+-   Fan Zhenzhen (every day)
+
+-   [DanFlickinger](DanFlickinger)
+
     -   (add your name here)
 
 Contents
