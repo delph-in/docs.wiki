@@ -3,7 +3,8 @@
 See [JacyTop](JacyTop) for a general discussion and installation
 instructions.
 
--   JacyYYMode: automatically segment input
+-   [YY Mode](http://moin.delph-in.net/JacyYYMode): automatically
+    segment input
 
 -   [JacyValence](JacyValence): Information on verb subcategorization.
 
