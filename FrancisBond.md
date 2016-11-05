@@ -19,7 +19,16 @@ Email: &lt;bond AT SPAMFREE ieee DOT org&gt;
 You can now see the demo at localhost/delphin-viz/demo/ (assuming you
 have apache and the dependencies installed).
 
-Then adjust delphin-viz/demo/demo.js
+Then adjust delphin-viz/demo/index.html:
+
+      <div class="input-line">
+        Grammar:
+        <select id="input-grammar">
+           <option value="zhs-local">Zhong-zhs (local)</option>
+           ...
+        </select>
+
+Then adjust delphin-viz/demo/demo.js:
 
     var RESOURCES = {
     ...
