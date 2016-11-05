@@ -1,46 +1,19 @@
-# MeCab
+# Segmenting and Tagging Japanese
 
-In order to use the YY mode as the input pipeline of Jacy, three items
-need to be installed on your machine; viz. (1) mecab, (2) mecab
-dictionary, and (3) mecab python wrapper.
+You can run Japanese through a script, to get segmented tagged input,
+which is then used by the parser to help deal with unknown words.
 
-## mecab binary
+Contents
 
-    wget https://mecab.googlecode.com/files/mecab-0.996.tar.gz
-    tar xvf mecab-0.996.tar.gz 
-    mv mecab-0.996 mecab
-    cd mecab
-    ./configure 
-    sudo make
-    sudo make check
-    sudo make install
+1.  [Segmenting and Tagging Japanese](#Segmenting_and_Tagging_Japanese)
+    1.  [jpn2yy.py](#jpn2yy.py)
+        1.  [YY Mode with ACE](#YY_Mode_with_ACE)
+    2.  [Install](#Install)
+        1.  [mecab binary](#mecab_binary)
+        2.  [mecab python wrapper](#mecab_python_wrapper)
+        3.  [test](#test)
 
-## mecab dictionary
-
-    wget https://mecab.googlecode.com/files/mecab-ipadic-2.7.0-20070801.tar.gz
-    tar xvf mecab-ipadic-2.7.0-20070801.tar.gz 
-    mv mecab-ipadic-2.7.0-20070801 mecab-ipadic
-    cd mecab-ipadic
-    ./configure --with-charset=utf8
-    make
-    make install
-
-## mecab python wrapper
-
-    wget https://mecab.googlecode.com/files/mecab-python-0.996.tar.gz
-    tar xvf mecab-python-0.996.tar.gz 
-    mv mecab-python-0.996 mecab-python
-    cd mecab-python
-    sudo python setup.py build
-    sudo python setup.py install
-
-## test
-
-    >>> import MeCab
-    >>> m = MeCab.Tagger('-Ochasen')
-    >>> print m.parse('私は昨日、引っ越ししました。')
-
-# jpn2yy.py
+## jpn2yy.py
 
 You can run this script (under jacy/utils) independently, using the
 following pipeline.
@@ -62,7 +35,7 @@ option for invoking the YY mode.
     HCONS: < h0 qeq h1 h5 qeq h7 >
     ICONS: < e2 non-topic x3 > ]
 
-# YY Mode with ACE
+### YY Mode with ACE
 
 We can run jpn2yy.py with ACE and ART. In that case, the pipeline should
 be carefully described. The following is a sample
@@ -84,3 +57,52 @@ Now, you can run the ART and ACE with the YY mode.
 
     $ mkprof -s /path/to/skeleton /path/to/profile-to-write
     $ art -Ya "python utils/jpn2yy.py | ace -g jacy.dat -y" /path/to/profile-to-write
+
+## Install
+
+In order to use the YY mode as the input pipeline of Jacy, three items
+need to be installed on your machine; viz. (1) mecab, (2) mecab
+dictionary, and (3) mecab python wrapper.
+
+For ubuntu
+
+    sudo apt-get install python-mecab
+    sudo apt-get install mecab-ipadic-utf8
+
+### mecab binary
+
+From source:
+
+    wget https://mecab.googlecode.com/files/mecab-0.996.tar.gz
+    tar xvf mecab-0.996.tar.gz 
+    mv mecab-0.996 mecab
+    cd mecab
+    ./configure 
+    sudo make
+    sudo make check
+    sudo make install
+
+=== mecab dictionary == =
+
+    wget https://mecab.googlecode.com/files/mecab-ipadic-2.7.0-20070801.tar.gz
+    tar xvf mecab-ipadic-2.7.0-20070801.tar.gz 
+    mv mecab-ipadic-2.7.0-20070801 mecab-ipadic
+    cd mecab-ipadic
+    ./configure --with-charset=utf8
+    make
+    make install
+
+### mecab python wrapper
+
+    wget https://mecab.googlecode.com/files/mecab-python-0.996.tar.gz
+    tar xvf mecab-python-0.996.tar.gz 
+    mv mecab-python-0.996 mecab-python
+    cd mecab-python
+    sudo python setup.py build
+    sudo python setup.py install
+
+### test
+
+    >>> import MeCab
+    >>> m = MeCab.Tagger('-Ochasen')
+    >>> print m.parse('私は昨日、引っ越ししました。')
