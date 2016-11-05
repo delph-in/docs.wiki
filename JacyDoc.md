@@ -3,6 +3,8 @@
 See [JacyTop](JacyTop) for a general discussion and installation
 instructions.
 
+-   JacyYYMode: automatically segment input
+
 -   [JacyValence](JacyValence): Information on verb subcategorization.
 
 -   [JacyMorphology](JacyMorphology): Some notes on the Jacy
