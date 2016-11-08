@@ -467,3 +467,18 @@ Milen have create a presentation for Gruppe for datafangst og
 samlingsforvaltning (DS). Their interest was in our usage of mongo
 inside LAP. Milen have also downloaded and started studying the
 metawrapper provided by Richard.
+
+# Week 43
+
+Milen have worked on testing additional tools of DKPro and investigated
+their representation. Created a test for
+[StanfordLammatizer](/StanfordLammatizer) in lap DKPro script. Fixed a
+bug in the DKPRO2LXF representation of LAP. Milen have started studying
+Groovy a python based language used by Richard in the dkpro-meta
+project.
+
+# Week 44
+
+Milen have worked on meta representation creating the first dump of the
+Metadata for DKPro tools using the dkpro-meta project provided by
+Richard.
