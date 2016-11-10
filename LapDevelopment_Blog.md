@@ -479,6 +479,8 @@ project.
 
 # Week 44
 
-Milen have worked on meta representation creating the first dump of the
+Milen has worked on meta representation creating the first dump of the
 Metadata for DKPro tools using the dkpro-meta project provided by
 Richard.
+
+Eman: \* Design and implementation of a word cloud-generator tool
