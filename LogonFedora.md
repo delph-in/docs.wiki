@@ -35,15 +35,15 @@ You may try to update libpng 64-bit version
 
     dnf update libpng
 
-If you can't use ACE with yzlui, it means that yzlui binary is not in
-the PATH, try adding this to your \~/.bashrc file, logout and login
-again:
+If you can't use answer (built-in version of ACE) with yzlui, it means
+that yzlui binary is not in the PATH, try adding this to your \~/.bashrc
+file, logout and login again:
 
     export PATH=$PATH:~/logon/lingo/lkb/bin/linux.x86.64
 
 Now try
 
-    ace -g erg.dat -l
+    answer -g erg.dat -l
 
 With this, you will have most of the logon running, including TSDB++ and
 Emacs' [LkbMode](LkbMode). However, some menus in LKB are still not
