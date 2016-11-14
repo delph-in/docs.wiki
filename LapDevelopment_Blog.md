@@ -484,3 +484,22 @@ Metadata for DKPro tools using the dkpro-meta project provided by
 Richard.
 
 Eman: \* Design and implementation of a word cloud-generator tool
+
+# Week 45
+
+Milen has worked on meta representation. Some testing of the new export
+tool was done conclusions:
+
+-   We probably need more memory possibly for the DKPro Part of Speech
+    Tagger and Parser
+-   We need to think about writing the output of the DKPRO straight away
+    (as the nodes are generated) in order to reduce the memory imprint.
+
+Stephan and Milen met and discussed the Meta Data representation of
+DKPRO and decided we will use temporary Milen's Solution for handling
+dependencies:
+
+-   Create a common sets of the jars from which the DKPro script
+    depends.
+-   For each tool the dependencies will be exported in a separate folder
+    using the complete classpath name.
