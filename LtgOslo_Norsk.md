@@ -19,6 +19,18 @@ morpho-syntactic analysis of Norwegian text.
 
 -   UDPipe
 
+# Data
+
+LTG maintains its own copy of NDT in SVN:
+
+      svn co http://svn.emmtee.net/ltg/ndt
+
+Main differences in this version are an organization of the directory
+and file structure that makes explicit the correspondences between raw
+text files and the annotated versions. Furthermore
+[FredrikJørgensen](/FredrikJ%C3%B8rgensen) has provided a version of the
+raw texts aligned to the sentence segmentation in the gold standard.
+
 # Segmentation
 
 Segmentation of raw, running text into (a) *splitting* into ‘sentences’
