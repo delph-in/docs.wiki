@@ -166,7 +166,7 @@ repository:
 To extract training data from an annotated profile (single or virtual),
 run
 
-    /leafextract -c etc/ut.set -g $LOGONROOT/erg/english.tdl $LOGONROOT/erg/tsdb/gold/redwoods
+    /leafextract -c etc/ut.set -g $LOGONROOT/lingo/erg/english.tdl $LOGONROOT/lingo/erg/tsdb/gold/redwoods > redwoods-train.tt
 
 For unannotated data (for semi-self-training), leave off the -g option.
 If your profile has more than one result per item, and you only want to
