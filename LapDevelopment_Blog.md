@@ -504,6 +504,43 @@ dependencies:
 -   For each tool the dependencies will be exported in a separate folder
     using the complete classpath name.
 
-------------------------------------------------------------------------
+# Week 46
 
-:warning:
+Milen created a new dump of the metadata and sent report to Richard
+(Richard responded on Sunday).
+
+Mongo performance. Milen looked at Mongo performance in the current
+version. The mongo default profiler was used. It work in the following
+way:
+
+1\) The profile is activated on the database. 2) It logs all the queries
+that took longer than 100 milliseconds to execute.
+
+Milen have exported the 277625 tokens corpus with the profiler on using
+lap-test. The conclusions are the following:
+
+Few queries went above this threshold. I will give their performance
+problem more on garbage collection than performance problems. A new
+variant of the export tool should be created that does not inquire the
+database so often. Milen is preparing a new version of the export tool
+that loads all the data in the memory.
+
+Recurrent dependency analysis. Milen have investigated the recurrent
+analysis and created a small patch of the receipt visualization to
+abiltate it. A working version is on lap-test. The DKPRO interface
+delivered correctly the analysis. And lafdb did not have problems
+storing them. Test sentence:
+
+Bills on ports and immigration were submitted by Senator Brownback,
+Republican of Kansas.
+
+A new format for export is required for such analysis as discussed the
+previous week with Stephan.
+
+Milen have started studying the metadata in DKPro but at the moment is
+more confused by it. Will try to formulate decent set of questions to
+Richard today.
+
+Milen have fixed a bug in the drmaa usit script that did not handle
+correctly user request for resources above the allowed limit. We should
+probably have this limit visible in some way.
