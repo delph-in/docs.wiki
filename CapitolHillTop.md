@@ -34,6 +34,8 @@ Participants
 
 -   [DanFlickinger](DanFlickinger)
 
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (every day)
+
     -   (add your name here)
 
 Contents
