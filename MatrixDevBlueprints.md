@@ -3,6 +3,33 @@ improvements/changes to the Grammar Matrix codebase before they are
 implemented. If they get implemented, the blueprints should be removed
 or deprecated somewhere.
 
+## Use a web framework
+
+The Matrix has a custom web-serving solution, which has to be learned by
+developers and these skills don't port easily to other projects.
+Instead, consider using something like [Flask](http://flask.pocoo.org/)
+or [Bottle](http://bottlepy.org) (my favorite). There would be
+significant work involved in such a rewrite, but it would offer many
+benefits:
+
+-   developers would learn portable skills
+-   Matrix codebase would be greatly simplified
+-   Web frontend of the Matrix should be more robust and
+    standards-compliant (by virtue of the web framework's well-tested
+    implementation)
+-   Adding new subpages would be easier
+
+If a web-framework is used, the JSON-based choices files would make a
+lot of sense (see below).
+
+## Use gTest for regression testing
+
+The regression testing framework could be largely replaced with a
+solution like [gTest](https://github.com/goodmami/gtest). This would
+simplify the code and make it easier to keep track of the tests that
+were added. It also would make available other kinds of tests (e.g.
+coverage, semantic validity).
+
 ## Choices File Data Structures
 
 Currently we have a system where choices are filled into a data
