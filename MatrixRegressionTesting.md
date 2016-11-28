@@ -126,6 +126,35 @@ tests should be created to test this feature. Regression tests consist
 of a choices file and a test suite. Choices files can be any set of
 choices in the choices file format, but they must validate.
 
+Ensure that the Grammar Matrix produces the grammar you expect given the
+choices file **before** adding the test. Here is a general workflow:
+
+1.  Create txtsuite file with the sentences for the testsuite
+
+2.  Create the corresponding choices file
+
+3.  Use the current customization system version to create a grammar
+    from the choices file
+
+4.  Start up the lkb & \[incr tsdb()\]
+
+5.  Load the grammar into the lkb
+
+6.  In \[incr tsdb()\] use "import test items" to create a test suite
+    profile from the txtsuite file
+
+7.  In \[incr tsdb()\] use "process \| all items" to parse the test
+    items with the grammar
+
+8.  In \[incr tsdb()\] use "browse \| results" to **manually** explore
+    both grammaticality and MRSs for each test item
+
+9.  Adjust the customization system until the previous step yields the
+    desired result
+
+10. For each change to the customization system, ensure that all other
+    regression tests continue to pass
+
 Tests take their name from the choices file's language name, so make
 sure to name each language appropriately. Generally, test/language names
 follow this general template: LIBRARY-PHENOMENON-INSTANCE; e.g.
@@ -146,11 +175,14 @@ New regression tests are created using matrix.py. First, put your
 choices file and test suite file into
 mybranch/gmcs/regression\_tests/scratch/, and then do the following:
 
-    python matrix.py regression-test-add _PATH_OF_CHOICES_FILE_ _PATH_OF_TXT-SUITE_FILE_
+    python matrix.py regression-test-add CHOICES_FILENAME TXT-SUITE_FILENAME
+
+CHOICES\_FILENAME and TXT-SUITE\_FILENAME are just the filenames (not
+the full paths) of the files you added into the scratch/ directory.
 
 Make sure to test your regression test after you add it:
 
-    python matrix.py regression-test _NAME_OF_TEST_LANGUAGE_
+    python matrix.py regression-test NAME_OF_TEST_LANGUAGE
 
 When you're finished adding all your regression tests:
 
