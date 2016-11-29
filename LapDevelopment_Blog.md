@@ -544,3 +544,15 @@ Richard today.
 Milen have fixed a bug in the drmaa usit script that did not handle
 correctly user request for resources above the allowed limit. We should
 probably have this limit visible in some way.
+
+= Week 47 =
+
+Milen have worked on the dkpro metadata. Based on the discussion with
+Stephan from week 45 the tools were separated in directories with the
+corresponding jars.
+
+Milen worked also on TSV export. Milen created a graph traversal common
+API. The API is used by both the visualization interface and the new tsv
+headless export. Two implementations of this interface were added: 1)
+Direct mongo access using queries. 2) Memory access - all the data from
+the receipt is loaded in the memory and stored in hashes.
