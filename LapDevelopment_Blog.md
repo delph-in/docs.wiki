@@ -545,7 +545,7 @@ Milen have fixed a bug in the drmaa usit script that did not handle
 correctly user request for resources above the allowed limit. We should
 probably have this limit visible in some way.
 
-= Week 47 =
+# Week 47
 
 Milen have worked on the dkpro metadata. Based on the discussion with
 Stephan from week 45 the tools were separated in directories with the
