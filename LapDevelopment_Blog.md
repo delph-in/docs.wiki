@@ -555,4 +555,5 @@ Milen worked also on TSV export. Milen created a graph traversal common
 API. The API is used by both the visualization interface and the new tsv
 headless export. Two implementations of this interface were added: 1)
 Direct mongo access using queries. 2) Memory access - all the data from
-the receipt is loaded in the memory and stored in hashes.
+the receipt is loaded in the memory and stored in hashes. Preliminary
+inconclusive tests were made about performance.
