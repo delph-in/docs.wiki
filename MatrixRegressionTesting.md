@@ -127,18 +127,33 @@ of a choices file and a test suite. Choices files can be any set of
 choices in the choices file format, but they must validate.
 
 Ensure that the Grammar Matrix produces the grammar you expect given the
-choices file **before** adding the test. Here is a general workflow: 1.
-Create txtsuite file with the sentences for the testsuite 1. Create the
-corresponding choices file 1. Use the current customization system
-version to create a grammar from the choices file 1. Start up the lkb &
-\[incr tsdb()\] 1. Load the grammar into the lkb 1. In \[incr tsdb()\]
-use "import test items" to create a test suite profile from the txtsuite
-file 1. In \[incr tsdb()\] use "process \| all items" to parse the test
-items with the grammar 1. In \[incr tsdb()\] use "browse \| results" to
-**manually** explore both grammaticality and MRSs for each test item 1.
-Adjust the customization system until the previous step yields the
-desired result 1. For each change to the customization system, ensure
-that all other regression tests continue to pass
+choices file **before** adding the test. Here is a general workflow:
+
+1.  Create txtsuite file with the sentences for the testsuite
+
+2.  Create the corresponding choices file
+
+3.  Use the current customization system version to create a grammar
+    from the choices file
+
+4.  Start up the lkb & \[incr tsdb()\]
+
+5.  Load the grammar into the lkb
+
+6.  In \[incr tsdb()\] use "import test items" to create a test suite
+    profile from the txtsuite file
+
+7.  In \[incr tsdb()\] use "process \| all items" to parse the test
+    items with the grammar
+
+8.  In \[incr tsdb()\] use "browse \| results" to **manually** explore
+    both grammaticality and MRSs for each test item
+
+9.  Adjust the customization system until the previous step yields the
+    desired result
+
+10. For each change to the customization system, ensure that all other
+    regression tests continue to pass
 
 Tests take their name from the choices file's language name, so make
 sure to name each language appropriately. Generally, test/language names
@@ -166,14 +181,24 @@ CHOICES\_FILENAME and TXT-SUITE\_FILENAME are just the filenames (not
 the full paths) of the files you added into the scratch/ directory.
 
 This is what regression-test-add does under the bonnet (paths relative
-to gmcs/regression\_tests: 1. Customizes a grammar from the choices file
-1. Compiles the grammar with ACE 1. Copies the choices file to choices/
-and test suite to txt-suites/ 1. Adds the regression test to
-regression-test-index 1. Creates an unparsed profile 1. Parses the
-profile with ACE and art 1. Uses the parsed profile as gold (in
-home/gold/lang-name/), and the item and relations files for a skeleton
-(in skeletons/lang-name) 1. Updates the skeletons index
-(skeletons/Index.lisp)
+to gmcs/regression\_tests):
+
+1.  Customizes a grammar from the choices file
+
+2.  Compiles the grammar with ACE
+
+3.  Copies the choices file to choices/ and test suite to txt-suites/
+
+4.  Adds the regression test to regression-test-index
+
+5.  Creates an unparsed profile
+
+6.  Parses the profile with ACE and art
+
+7.  Uses the parsed profile as gold (in home/gold/lang-name/), and the
+    item and relations files for a skeleton (in skeletons/lang-name)
+
+8.  Updates the skeletons index (skeletons/Index.lisp)
 
 Make sure to test your regression test after you add it:
 
