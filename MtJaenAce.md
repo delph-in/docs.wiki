@@ -23,6 +23,9 @@ the same directory as the ACE binary.
     $ cd $LOGONROOT/dfki/jacy
     $ ace -g ace/config.tdl -G jacy.dat
 
+Or get the latest [Jacy](JacyTop) which has fewer errors but is subtly
+incompatible with the transfer grammar, ...
+
 2\. Compile the data file of Jaen. For instance,
 
     $ cd $LOGONROOT/uio/tm/jaen
