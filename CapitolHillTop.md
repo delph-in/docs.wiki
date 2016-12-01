@@ -36,7 +36,8 @@ Participants
 
 -   [LuisMorgadoCosta](LuisMorgadoCosta) (every day)
 
--   David Moeljadi (every day)
+-   [DavidMoeljadi](DavidMoeljadi) (every day)
+
     -   (add your name here)
 
 Contents
