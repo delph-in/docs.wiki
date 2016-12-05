@@ -558,7 +558,7 @@ Direct mongo access using queries. 2) Memory access - all the data from
 the receipt is loaded in the memory and stored in hashes. Preliminary
 inconclusive tests were made about performance.
 
-= Week 48 =
+# Week 48
 
 Milen have studied in more details how models are created in DKPRO.
 Milen have worked created Metadata and a model for Norwegian in UDIPipe.
