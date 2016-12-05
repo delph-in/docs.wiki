@@ -1,3 +1,8 @@
+# Local Build Instructions
+
+Recipe for Stephan to obtain a collection of JAR files in the right
+directory structure to populate the LAP Tree.
+
 # Conventions Assumed
 
 -   no discontinuous regions
