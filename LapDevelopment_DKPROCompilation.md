@@ -3,11 +3,9 @@ Create a directory for the tools and for the result
     mkdir dkpro
     mkdir dkpro/tools
     mkdir dkpro/result
-    }}
 
-    Download the code:
+Download the code:
 
-    {{{
     cd dkpro/tools
 
     git pull git@github.com:dkpro/dkpro-core.git
@@ -17,10 +15,7 @@ Create a directory for the tools and for the result
 
     svn co http://svn.emmtee.net/ltg/snug/milen/dkpro-lap
 
-    }}
+Execute the script in the "lap-jar-builder" folder
 
-    Execute the script in the "lap-jar-builder" folder
-
-    {{{
     cd dkpro
     tools/lap-jar-builder/lap-jar-builder/jarbuild.sh dkpro/tools dkpro/result
