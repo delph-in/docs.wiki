@@ -32,7 +32,7 @@ Participants
 
 -   Fan Zhenzhen (every day)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (Monday afternoon to Thursday)
 
 -   [LuisMorgadoCosta](LuisMorgadoCosta) (every day)
 
