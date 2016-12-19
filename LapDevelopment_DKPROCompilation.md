@@ -8,8 +8,8 @@ Download the code:
 
     cd dkpro/tools
 
-    git pull git@github.com:dkpro/dkpro-core.git
-    git pull git@github.com:dkpro/dkpro-meta.git
+    git pull https://github.com/kouylekov-usit/dkpro-core.git
+    git pull https://github.com/dkpro/dkpro-meta.git
 
     svn co http://svn.emmtee.net/ltg/snug/milen/lap-jar-builder
 
