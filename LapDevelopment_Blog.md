@@ -565,3 +565,13 @@ Milen have worked created Metadata and a model for Norwegian in UDIPipe.
 The change was committed together with some bug fixes to the DKPro git
 and approved by Richard. Milen started building a compile script for
 dkpro tools into laptree.
+
+# Week 47
+
+Milen have finished the compile script for DKPro tools. Milen have
+prepared and submitted a pull request to dkpro for bugfixes in the DKPro
+build scripts of the tree-tagger models.
+
+= Week 48 =
+
+Milen have worked on some refactoring of the UDIPipe models.
