@@ -572,6 +572,8 @@ Milen have finished the compile script for DKPro tools. Milen have
 prepared and submitted a pull request to dkpro for bugfixes in the DKPro
 build scripts of the tree-tagger models.
 
-= Week 48 =
+# Week 48
 
-Milen have worked on some refactoring of the UDIPipe models.
+Milen have worked on some refactoring of the UDIPipe model and updates
+to the compile script in order to accept the recent changes of the
+dkpro-meta.
