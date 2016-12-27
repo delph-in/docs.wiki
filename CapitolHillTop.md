@@ -58,4 +58,12 @@ Contents
 | Thursday  |                |           |
 | Friday    |                |           |
 
+Saturday Evening (19:00-21:00): Karaoke at **Rock Box**,1603 Nagle Pl,
+Seattle, Washington 98122; Drinks beforehand at Tintagel
+
 ## Topics
+
+-   Revision of long distance dependencies
+    -   discussion of asymmetries in S/O
+-   Indonesian POS and tokenization
+-   Chart mapping and reduplication
