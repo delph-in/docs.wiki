@@ -38,6 +38,7 @@ Participants
 
 -   [DavidMoeljadi](DavidMoeljadi) (every day)
 
+-   Ping Xue
     -   (add your name here)
 
 Contents
