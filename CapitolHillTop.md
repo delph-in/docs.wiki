@@ -68,3 +68,4 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
     -   discussion of asymmetries in S/O
 -   Indonesian POS and tokenization
 -   Chart mapping and reduplication
+-   Treebanking tips
