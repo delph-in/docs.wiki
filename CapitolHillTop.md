@@ -23,8 +23,8 @@ Participants
 
 -   [MichaelGoodman](MichaelGoodman) (maybe not every day)
 
--   [OlgaZamaraeva](OlgaZamaraeva) (I can also provide crash space for
-    someone)
+-   [OlgaZamaraeva](OlgaZamaraeva) (mostly for evening fun/social and to
+    offer help as a local; I can also provide crash space for someone)
 
 -   [SanghounSong](SanghounSong) (probably everyday 2-6)
 
