@@ -69,3 +69,13 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
 -   Indonesian POS and tokenization
 -   Chart mapping and reduplication
 -   Treebanking tips
+-   Language Learning
+    -   NLP tools for analyzing learner's corpora
+    -   Using ERG for understanding non-native speakers' texts
+    -   How to create the mal-rules
+-   Experimental Syntax and Grammar Engineering
+-   Zhong
+    -   definiteness
+    -   subjecthood
+    -   clefts (she ... de)
+    -   multiple GAPs
