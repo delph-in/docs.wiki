@@ -79,3 +79,10 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
     -   subjecthood
     -   clefts (she ... de)
     -   multiple GAPs
+-   INDRA
+    -   PP
+    -   clitics as DET
+    -   number, classifiers, quantifiers
+    -   passive voice
+    -   relative clause
+    -   Existential ada
