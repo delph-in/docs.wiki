@@ -69,6 +69,10 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
 -   Indonesian POS and tokenization
 -   Chart mapping and reduplication
 -   Treebanking tips
+    -   web interface
+    -   interface with sense disambiguation
+-   Generation testing
+    -   how to incorporate that more easily
 -   Language Learning
     -   NLP tools for analyzing learner's corpora
     -   Using ERG for understanding non-native speakers' texts
