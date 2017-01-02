@@ -83,7 +83,7 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
 -   Zhong
     -   definiteness
     -   subjecthood
-    -   clefts (she ... de)
+    -   clefts (shi ... de)
     -   multiple GAPs
     -   Discourse "yes, ...."
 -   INDRA
@@ -98,6 +98,6 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
 -   Transmitting Knowledge
     -   constructions
     -   other levels
--   going from small to medium tolarge
+-   going from small to medium to large
     -   techniques for deciding what to work on next
     -   what corpus to work on
