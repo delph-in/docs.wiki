@@ -77,6 +77,8 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
     -   NLP tools for analyzing learner's corpora
     -   Using ERG for understanding non-native speakers' texts
     -   How to create the mal-rules
+        -   how to learn from language corpora
+        -   how to group by learner-type
 -   Experimental Syntax and Grammar Engineering
 -   Zhong
     -   definiteness
