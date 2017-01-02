@@ -94,3 +94,9 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
     -   Existential ada
 -   Robustness
     -   making c-saw run
+-   Transmitting Knowledge
+    -   constructions
+    -   other levels
+-   going from small to medium tolarge
+    -   techniques for deciding what to work on next
+    -   what corpus to work on
