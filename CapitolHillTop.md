@@ -95,9 +95,16 @@ Seattle, Washington 98122; Drinks beforehand at Tintagel
     -   Existential ada
 -   Robustness
     -   making c-saw run
+    -   quickcheck
 -   Transmitting Knowledge
     -   constructions
     -   other levels
 -   going from small to medium to large
     -   techniques for deciding what to work on next
     -   what corpus to work on
+    -   effective use of testsuites
+    -   how to identify phenomena
+-   PhD around a grammar
+    -   how to build a certain scale (NTU)
+        -   not the same as building a sketch grammar
+    -   model a phenomenon (UW)
