@@ -50,14 +50,14 @@ Contents
 
 ## Proposed Timetable
 
-|           |                                           |                                                      |                                       |
-|-----------|-------------------------------------------|------------------------------------------------------|---------------------------------------|
-|           | Morning 1                                 | Afternoon 1                                          | Afternoon 2                           |
-| Monday    | Agenda Setting                            | Long Distance Dependencies (FCB,FZZ)                 | [Small2Large](/Small2Large) (FCB,LMC) |
-| Tuesday   | [ChartMap](/ChartMap) and Redup (FCB,DVM) | [LangLearning](/LangLearning) and Malrules (SSH,FCB) | Treebank (FCB,SSH)                    |
-| Wednesday | Definiteness (SSH,EMB)                    | Passives (DVM,FCB)                                   | Discoursey Things (FZZ,EMB)           |
-| Thursday  | Lexicon Building (GCS,FZZ)                | Generation Testing (MWG,DPF)                         | Performance Robustness (DPF,FCB)      |
-| Friday    | PhD Design (EMB,MWG)                      | Afternoon Underspecification                         | Afternoon Underspecification          |
+|           |                                           |                                                      |                                                 |
+|-----------|-------------------------------------------|------------------------------------------------------|-------------------------------------------------|
+|           | Morning 1                                 | Afternoon 1                                          | Afternoon 2                                     |
+| Monday    | Agenda Setting                            | Long Distance Dependencies (FCB,FZZ)                 | [Small2Large](CapitolHillSmall2Large) (FCB,LMC) |
+| Tuesday   | [ChartMap](/ChartMap) and Redup (FCB,DVM) | [LangLearning](/LangLearning) and Malrules (SSH,FCB) | Treebank (FCB,SSH)                              |
+| Wednesday | Definiteness (SSH,EMB)                    | Passives (DVM,FCB)                                   | Discoursey Things (FZZ,EMB)                     |
+| Thursday  | Lexicon Building (GCS,FZZ)                | Generation Testing (MWG,DPF)                         | Performance Robustness (DPF,FCB)                |
+| Friday    | PhD Design (EMB,MWG)                      | Afternoon Underspecification                         | Afternoon Underspecification                    |
 
 Friday Evening (19:00-21:00): Karaoke at **Rock Box**,1603 Nagle Pl,
 Seattle, Washington 98122; Drinks beforehand at Tintagel
