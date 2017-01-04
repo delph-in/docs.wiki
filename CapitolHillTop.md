@@ -62,8 +62,13 @@ Contents
 | Thursday  | Lexicon Building (GCS,FZZ)                | Generation Testing (MWG,DPF)                         | Performance Robustness (DPF,FCB)                |
 | Friday    | PhD Design (EMB,MWG)                      | Afternoon Underspecification                         | Afternoon Underspecification                    |
 
-Friday Evening (19:00-21:00): Karaoke at **Rock Box**,1603 Nagle Pl,
-Seattle, Washington 98122; Drinks beforehand at Tintagel
+Friday Evening (19:15-21:15): Karaoke at **Rock Box**,1603 Nagle Pl,
+Seattle, Washington 98122; Drinks beforehand at Tintagel We have a room
+for 8 people (a 9th can cram in, if possible, but 10+ is not allowed).
+Please add your name below if you plan to go:
+
+1.  Michael
+2.  (add name here)
 
 ## Topics
 
