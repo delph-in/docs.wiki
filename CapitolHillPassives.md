@@ -164,6 +164,10 @@ Some examples:
           Budi NEG ter-chase
           "Budi cannot be chased."
 
+       d. Perampok itu ditembak berkali-kali, tetapi tidak tertembak.
+          robber that PASS-shoot repeatedly but NEG ter-shoot
+          "That robber was shot at repeatedly but (he) was not successfully shot."
+
 ### Passives with circumfix ke-...-an
 
 With a few exceptions these constructions are adversatives; they
