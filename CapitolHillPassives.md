@@ -105,8 +105,8 @@ Some examples:
           Budi PROG 1SG chase
           "Budi is being chased by me."
 
-       b. Budi sedang ku=kejar.
-          Budi PROG 1SG-chase
+       b. Budi sedang kukejar.
+          Budi PROG 1SG=chase
           "Budi is being chased by me."
 
        c. Budi sedang engkau kejar.
@@ -114,7 +114,7 @@ Some examples:
           "Budi is being chased by you."
 
        d. Budi sedang kaukejar.
-          Budi PROG 2SG-chase
+          Budi PROG 2SG=chase
           "Budi is being chased by you."
 
        e. Budi sedang dia kejar.
