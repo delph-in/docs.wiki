@@ -39,6 +39,9 @@ Participants
 -   [DavidMoeljadi](DavidMoeljadi) (every day)
 
 -   Ping Xue
+
+-   [JoshuaCrowgey](JoshuaCrowgey) (Tuesday and Thursday)
+
     -   (add your name here)
 
 Contents
