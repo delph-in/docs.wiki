@@ -43,6 +43,36 @@ Some examples:
           Budi PROG PASS-chase by=3SG
           "Budi is being chased by him/her."
 
+       f. *Budi sedang dikejar oleh saya.
+           Budi PROG PASS-chase by 1SG
+           intended meaning: "Budi is being chased by me."
+
+Ditransitives
+
+    2. a. Budi membeli buku untuk saya.
+          Budi ACT-buy book for 1SG
+          "Budi bought a book for me."
+
+       b. Budi membelikan saya buku.
+          Budi ACT-buy-APP 1SG book
+          "Budi bought me a book."
+
+       c. Buku dibeli (oleh) Budi untuk saya.
+          book PASS-buy (by) Budi for 1SG
+          "A book was bought by Budi for me."
+
+       d. Saya dibelikan Budi buku.
+          1SG PASS-buy-APP Budi book
+          "I was bought a book by Budi."
+
+       e. *Saya dibelikan buku Budi.
+           1SG PASS-buy-APP book Budi
+           Intended meaning: "I was bought a book by Budi."
+
+       f. Saya dibelikan buku oleh Budi.
+          1SG PASS-buy-APP book by Budi
+          "I was bought a book by Budi."
+
 ### Passive imperatives
 
 An imperative with a transitive verb can be expressed in the passive,
@@ -50,7 +80,7 @@ with prefix *di-* (Sneddon et al. 2010: 334-335).
 
 Some examples:
 
-    2. a. Tolong dibuka jendela ini!
+    3. a. Tolong dibuka jendela ini!
           please PASS-open window this
           "Please have this window opened!"
 
@@ -71,7 +101,7 @@ The structure: Patient + Agent + base
 
 Some examples:
 
-    3. a. Budi sedang aku kejar.
+    4. a. Budi sedang aku kejar.
           Budi PROG 1SG chase
           "Budi is being chased by me."
 
@@ -99,6 +129,20 @@ Some examples:
           Budi PROG David chase
           "Budi is being chased by me/you (David)."
 
+       h. *Budi dia sedang kejar.
+           Budi 3SG PROG chase
+           intended meaning: "Budi is being chased by him."
+
+       i. *Budi sedang David kejar.
+           Budi PROG David chase
+           intended meaning: "Budi is being chased by David."
+
+This is different from topicalization.
+
+    Budi, saya sedang mengejarnya.
+    Budi 1SG PROG ACT-chase=3SG
+    "Speaking about Budi, I am chasing him."
+
 ## Other passive constructions
 
 The structure is similar to passive type one above.
@@ -115,7 +159,7 @@ which refer to an action.
 
 Some examples:
 
-    4. a. Pintu itu terbuka. (cf. Pintu itu dibuka)
+    5. a. Pintu itu terbuka. (cf. Pintu itu dibuka)
           door that ter-open
           "That door was opened."
 
@@ -133,7 +177,7 @@ such as ‘unintended’, ‘unexpected’, ‘agentless’, ‘involuntary’, 
 
 Some examples:
 
-    5. a. Bukumu terbawa olehku. (cf. Bukumu kubawa)
+    6. a. Bukumu terbawa olehku. (cf. Bukumu kubawa)
           book=2SG ter-bring by=1SG
           "Your book was taken by me (by mistake)."
 
@@ -152,7 +196,7 @@ abilitative constructions are transitive and passive.
 
 Some examples:
 
-    6. a. Mobil mahal itu terbeli oleh saya. (cf. Mobil mahal itu saya beli)
+    7. a. Mobil mahal itu terbeli oleh saya. (cf. Mobil mahal itu saya beli)
           car expensive that ter-buy by 1SG
           "That expensive car can be bought by me/I can afford to buy that expensive car."
 
@@ -181,7 +225,7 @@ et al. 2010: 124).
 
 Some examples:
 
-    7. a. Budi kehilangan uang.
+    8. a. Budi kehilangan uang.
           Budi ke-lost-an money
           "Budi has suffered the loss of his money."
 
@@ -193,7 +237,7 @@ Some examples:
 
 Some examples:
 
-    8. a. Budi kecurian mobil. (cf. Mobil Budi dicuri)
+    9. a. Budi kecurian mobil. (cf. Mobil Budi dicuri)
           Budi ke-steal-an car
           "Budi suffered the stealing of his car/Budi had his car stolen/Budi was robbed of his car."
 
@@ -205,19 +249,19 @@ Some examples:
 
 Some examples:
 
-    9. a. Budi kehujanan.
-          Budi ke-rain-an
-          "Budi was caught in the rain."
+    10. a. Budi kehujanan.
+           Budi ke-rain-an
+           "Budi was caught in the rain."
 
-       b. Rumah itu kebanjiran.
-          house that ke-flood-an
-          "That house was flooded."
+        b. Rumah itu kebanjiran.
+           house that ke-flood-an
+           "That house was flooded."
 
 -   Derive from adjectives
 
 Some examples:
 
-    10. a. Budi kedinginan.
+    11. a. Budi kedinginan.
            Budi ke-cold-an
            "Budi suffers extremely from cold."
 
