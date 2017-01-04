@@ -57,7 +57,7 @@ Contents
 |-----------|-------------------------------------------|------------------------------------------------------|-------------------------------------------------|
 |           | Morning 1                                 | Afternoon 1                                          | Afternoon 2                                     |
 | Monday    | Agenda Setting                            | Long Distance Dependencies (FCB,FZZ)                 | [Small2Large](CapitolHillSmall2Large) (FCB,LMC) |
-| Tuesday   | [ChartMap](/ChartMap) and Redup (FCB,DVM) | [LangLearning](/LangLearning) and Malrules (SSH,FCB) | Treebank (FCB,SSH)                              |
+| Tuesday   | [ChartMap](/ChartMap) and Redup (FCB,DVM) | [LangLearning](/LangLearning) and Malrules (SSH,FCB) | [Treebank](CapitolHillTreebank) (FCB,SSH)       |
 | Wednesday | Definiteness (SSH,EMB)                    | [Passives](CapitolHillPassives) (DVM,FCB)            | Discoursey Things (FZZ,EMB)                     |
 | Thursday  | Lexicon Building (GCS,FZZ)                | Generation Testing (MWG,DPF)                         | Performance Robustness (DPF,FCB)                |
 | Friday    | PhD Design (EMB,MWG)                      | Afternoon Underspecification                         | Afternoon Underspecification                    |
