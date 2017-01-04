@@ -68,7 +68,8 @@ for 8 people (a 9th can cram in, if possible, but 10+ is not allowed).
 Please add your name below if you plan to go:
 
 1.  Michael
-2.  (add name here)
+2.  Luis
+3.  (add name here)
 
 ## Topics
 
