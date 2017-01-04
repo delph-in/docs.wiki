@@ -69,7 +69,8 @@ Please add your name below if you plan to go:
 
 1.  Michael
 2.  Luis
-3.  (add name here)
+3.  David
+4.  (add name here)
 
 ## Topics
 
