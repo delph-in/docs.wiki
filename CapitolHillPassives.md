@@ -101,10 +101,124 @@ Some examples:
 
 ## Other passive constructions
 
-The structure is the same as passive type one above.
+The structure is similar to passive type one above.
 
-### Passive with prefix ter-
+### Passives with prefix ter-
 
-### Passive with circumfix ke-...-an
+Most *ter-* verbs fit one of three categories: stative, accidental,
+abilitative (Sneddon et al. 2010: 116).
+
+-   **Stative ter- verbs**
+
+no agent, refer to a state of affairs, contrast with *di-* passive verbs
+which refer to an action.
+
+Some examples:
+
+    4. a. Pintu itu terbuka. (cf. Pintu itu dibuka)
+          door that ter-open
+          "That door was opened."
+
+       b. Surat itu tertulis dalam bahasa Inggris. (cf. Surat itu ditulis dalam bahasa Inggris)
+          letter that ter-write in language English
+          "That letter is written in English."
+
+-   **Accidental ter-**
+
+The word ‘accidental’ is a cover term for a variety of uncontrolled
+actions and it is not appropriate in all cases; depending on the
+particular verb and the context other terms may be more appropriate,
+such as ‘unintended’, ‘unexpected’, ‘agentless’, ‘involuntary’, ‘sudden’
+(Sneddon et al. 2010: 117).
+
+Some examples:
+
+    5. a. Bukumu terbawa olehku. (cf. Bukumu kubawa)
+          book=2SG ter-bring by=1SG
+          "Your book was taken by me (by mistake)."
+
+       b. Obat itu terminum anak saya. (cf. Obat itu diminum anak saya)
+          medicine that ter-drink child 1SG
+          "The medicine was drunk by my child (accidentally)."
+
+       c. Dia ditembak atau tertembak polisi.
+          3SG PASS-shoot or ter-shoot police
+          "He was shot deliberately or accidentally by the police."
+
+-   **Abilitative ter- verbs**
+
+indicate that the agent has the ability to perform the action. All
+abilitative constructions are transitive and passive.
+
+Some examples:
+
+    6. a. Mobil mahal itu terbeli oleh saya. (cf. Mobil mahal itu saya beli)
+          car expensive that ter-buy by 1SG
+          "That expensive car can be bought by me/I can afford to buy that expensive car."
+
+       b. Suara guru itu tidak terdengar. (cf. Suara guru itu tidak didengar)
+          voice teacher that NEG ter-hear
+          "That teacher's voice cannot be heard."
+
+       c. Budi tidak terkejar. (cf. Budi tidak dikejar)
+          Budi NEG ter-chase
+          "Budi cannot be chased."
+
+### Passives with circumfix ke-...-an
+
+With a few exceptions these constructions are adversatives; they
+indicate that the subject undergoes an unpleasant or undesired
+experience or event. Adversative verbs explicitly focus attention on the
+adverse effect of the event on the subject. There is only a limited
+number of adversative verbs and new formations are not common (Sneddon
+et al. 2010: 124).
+
+-   Derive from intransitive verbs
+
+Some examples:
+
+    7. a. Budi kehilangan uang.
+          Budi ke-lost-an money
+          "Budi has suffered the loss of his money."
+
+       b. Mereka kematian ayah.
+          3PL ke-die-an father
+          "They have suffered the death of their father."
+
+-   Derive from transitive verbs
+
+Some examples:
+
+    8. a. Budi kecurian mobil. (cf. Mobil Budi dicuri)
+          Budi ke-steal-an car
+          "Budi suffered the stealing of his car/Budi had his car stolen/Budi was robbed of his car."
+
+       b. Saya kecopetan (dompet) di bus.
+          1SG ke-pickpocket-an (wallet) in bus
+          "I was pickpocketed (of my wallet) on the bus."
+
+-   Derive from nouns
+
+Some examples:
+
+    9. a. Budi kehujanan.
+          Budi ke-rain-an
+          "Budi was caught in the rain."
+
+       b. Rumah itu kebanjiran.
+          house that ke-flood-an
+          "That house was flooded."
+
+-   Derive from adjectives
+
+Some examples:
+
+    10. a. Budi kedinginan.
+           Budi ke-cold-an
+           "Budi suffers extremely from cold."
+
+        b. Budi kehausan.
+           Budi ke-thirsty-an
+           "Budi suffers from severe thirst."
 
 # Discussion
