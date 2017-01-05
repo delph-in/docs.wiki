@@ -71,7 +71,8 @@ Please add your name below if you plan to go:
 2.  Luis
 3.  David
 4.  Zhenzhen
-5.  (add name here)
+5.  Francis
+6.  (add name here)
 
 ## Topics
 
