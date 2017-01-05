@@ -78,8 +78,8 @@ Post-coord nya: clitic, not affix, even though written without space
 
 Imperative with passive:
 
--   \- imperative force - unusual word order - demoted subject can't be
-    realized - demoted subject is 2nd person
+-   -- imperative force -- unusual word order -- demoted subject can't
+    be realized -- demoted subject is 2nd person
 
 Emily suggests an analysis with separate di- passive lexical rule to
 directly make an imperative passive with the above properties, and where
