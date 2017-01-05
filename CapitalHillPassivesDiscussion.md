@@ -40,9 +40,9 @@ on both conjuncts, so conclude that it is an affix, not a clitic.
 -   Makanan kumasak dan kumakan
     -   Food was cooked by me and eaten by me
 
-but
+but not
 
--   Makanan kumasak dan makan
+-   \[ungrammatical\] Makanan kumasak dan makan
 
 For ter-passive, similar to type 1 passive, but can occur with
 \`accidently'
