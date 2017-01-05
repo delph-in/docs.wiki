@@ -52,34 +52,29 @@ For ter-passive, similar to type 1 passive, but can occur with
 So propose
 
 -   one ter- for V-to-Adj, and one ter- for passive V with optional
-    overt agent, but add intersective modif.
-    -   for \`accidentally'
+    overt agent, but add intersective modif. for \`accidentally'
 
 There is also an interpretation for 'potentially' (which is probably
-scopal),
-
--   but maybe leave underspecified for now, even though might be tempted
-    to treat \`potentially' reading by adding scopal modifier.
+scopal), but maybe leave underspecified for now, even though might be
+tempted to treat \`potentially' reading by adding scopal modifier.
 
 Might also try to derive passives from nouns or adjectives with
-\|ke-...-an\|, but
+\|ke-...-an\|, but perhaps not treat as passive.
 
--   perhaps not treat as passive. - not fully productive; only one word
-    possible - but somewhat productive: Francis -- \|ke-oreore-an\|
-    where \|oreore\| is a
-    -   recent lexical addition to Indonesian.
+-   \- not fully productive; only one word possible - but somewhat
+    productive: Francis -- \|ke-oreore-an\| where \|oreore\| is a recent
+    lexical addition to Indonesian.
 
 Information structure effects?
 
 -   \- not clear whether passive in Indonesian should add an ICONS
-    (analogous to
-    -   English), so perhaps leave alone for now, especially since use
-        of passive for relative clauses is syntactically motivated,
-        perhaps with no effect on information structure.
+    (analogous to English), so perhaps leave alone for now, especially
+    since use of passive for relative clauses is syntactically
+    motivated, perhaps with no effect on information structure.
 
 Post-coord nya: clitic, not affix, even though written without space
 
--   Bude menasak dan memakannya Budi ACT-cook and ACT-eat=2SG
+-   Budi menasak dan memakannya Budi ACT-cook and ACT-eat=2SG
 
 Imperative with passive:
 
@@ -91,15 +86,9 @@ directly make an imperative passive with the above properties, and where
 the deep object is still a complement, not on the SUBJ list.
 
 -   Then to predict the absence of reflexives in these passive
-    imperatives (in
-
-contrast to active imperatives), perhaps say that there is a constraint
-on argument structure in Indonesian that the first item on ARG-ST cannot
-be reflexive.
-
--   Maybe a temptation to also have a syntactic rule for head-subject
-    just for
-
-these passive imperatives, but this seems unecessary since already need
-a lexical rule for these, and it can treat the deep object as still an
-object.
+    imperatives (in contrast to active imperatives), perhaps say that
+    there is a constraint on argument structure in Indonesian that the
+    first item on ARG-ST cannot be reflexive. Maybe a temptation to also
+    have a syntactic rule for head-subject just for these passive
+    imperatives, but this seems unecessary since already need a lexical
+    rule for these, and it can treat the deep object as still an object.
