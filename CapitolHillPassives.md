@@ -143,6 +143,43 @@ This is different from topicalization.
     Budi 1SG PROG ACT-chase=3SG
     "Speaking about Budi, I am chasing him."
 
+Ditransitives
+
+    Buku saya beli untuk Budi.
+    book 1SG buy for Budi
+    "A book was bought by me for Budi."
+
+    Budi saya belikan buku.
+    Budi 1SG buy-APP book
+    "Budi was bought a book by me."
+
+Coordination
+
+    Makanan saya masak dan makan.
+    food 1SG cook and eat
+    "Food was cooked and eaten by me."
+
+    Makanan kumasak dan kumakan.
+    food 1SG=cook and 1SG=eat
+    "Food was cooked and eaten by me."
+
+    *??Makanan kumasak dan makan.
+    Intended meaning: "Food was cooked and eaten by me."
+
+    Makanan kumasak dan kaumakan.
+    food 1SG=cook and 2SG=eat
+    "Food was cooked by me and eaten by you"
+
+cf. coordination in active sentences
+
+    Budi memasak dan memakannya.
+    Budi ACT-cook and ACT-eat=3SG
+    "Budi cooked and ate him/her/it."
+
+    Budi memasak dan memakanmu.
+    Budi ACT-cook and ACT-eat=2SG
+    "Budi cooked and ate you."
+
 ## Other passive constructions
 
 The structure is similar to passive type one above.
