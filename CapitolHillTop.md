@@ -72,7 +72,8 @@ Please add your name below if you plan to go:
 3.  David
 4.  Zhenzhen
 5.  Francis
-6.  (add name here)
+6.  Sanghoun
+7.  Ran
 
 ## Topics
 
