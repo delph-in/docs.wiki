@@ -149,11 +149,11 @@ in English.
 DPF/GCS: So why is it easier to start a discourse with a possessive NP
 than a definite one?
 
-EMB: With reference to
-[http://link.springer.com/article/10.1007/BF00258436](/%E2%80%9CScore%20keeping%20in%20a%20language%20game%E2%80%9D)
-— it’s not that you already have the shared knowledge, but that you’re
-asking the hearer to accommodate it, and that’s easier with possessives
-because you’re provided more information.
+EMB: With reference to [“Score keeping in a language
+game”](http://link.springer.com/article/10.1007/BF00258436) — it’s not
+that you already have the shared knowledge, but that you’re asking the
+hearer to accommodate it, and that’s easier with possessives because
+you’re provided more information.
 
 DPF: *My dog and a large cat just walked into the room.* Can I say,
 *Which one?*
