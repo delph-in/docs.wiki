@@ -1,6 +1,8 @@
 # Definiteness
 
-## A Discussion at the \[\[CapitolHillTop\|Capitol Hill meeting\]\], January 2017
+## A Discussion at the Capitol Hill meeting, January 2017
+
+[CapitolHillTop](CapitolHillTop)
 
 FZZ: *This one dog cried* (in Chinese) — doesn’t parse, because of
 previous analysis of COG-ST.
