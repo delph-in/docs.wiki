@@ -305,3 +305,6 @@ Some examples:
         b. Budi kehausan.
            Budi ke-thirsty-an
            "Budi suffers from severe thirst."
+
+Link to [discussion notes](CapitalHillPassivesDiscussion) as transcribed
+by [DanFlickinger](DanFlickinger).
