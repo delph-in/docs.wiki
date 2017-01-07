@@ -49,6 +49,12 @@ grammar using the following command.
 -   Phenomena-based Testsuites:
     <https://github.com/davidmoeljadi/INDRA/tree/master/testsuites>
 
+## Phenomena in Indonesian
+
+-   LADIndonesianMorphology
+
+-   [CapitolHillPassives](CapitolHillPassives)
+
 ## Contributors
 
 -   [DavidMoeljadi](DavidMoeljadi)
