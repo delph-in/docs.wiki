@@ -51,9 +51,9 @@ grammar using the following command.
 
 ## Phenomena in Indonesian
 
--   LADIndonesianMorphology
+-   [Verb reduplication](LADIndonesianMorphology)
 
--   [CapitolHillPassives](CapitolHillPassives)
+-   [Passive voice](CapitolHillPassives)
 
 ## Contributors
 
