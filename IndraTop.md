@@ -51,7 +51,8 @@ grammar using the following command.
 
 ## Phenomena in Indonesian
 
--   [Verb reduplication](LADIndonesianMorphology)
+-   [Intransitive and transitive verbs, Applicative -i constructions,
+    Verb reduplication](LADIndonesianMorphology)
 
 -   [Passive voice](CapitolHillPassives)
 
