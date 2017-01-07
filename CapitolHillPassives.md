@@ -180,6 +180,10 @@ cf. coordination in active sentences
     Budi ACT-cook and ACT-eat=2SG
     "Budi cooked and ate you."
 
+See [Zwicky and Pullum
+(1983)](http://lingo.stanford.edu/sag/papers/zw-pul83.pdf) about
+cliticization vs inflection
+
 ## Other passive constructions
 
 The structure is similar to passive type one above.
