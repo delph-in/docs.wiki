@@ -53,14 +53,14 @@ Contents
 
 ## Proposed Timetable
 
-|           |                                                   |                                                                                       |                                                     |
-|-----------|---------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------|
-|           | Morning 1                                         | Afternoon 1                                                                           | Afternoon 2                                         |
-| Monday    | Agenda Setting                                    | Long Distance Dependencies (FCB,FZZ)                                                  | [Small2Large](CapitolHillSmall2Large) (FCB,LMC)     |
-| Tuesday   | [ChartMap](/ChartMap) and Redup (FCB,DVM)         | [LangLearning](/LangLearning) and Malrules (SSH,FCB)                                  | [Treebank](CapitolHillTreebank) (FCB,SSH)           |
-| Wednesday | [Definiteness](CapitolHillDefiniteness) (SSH,EMB) | [Passives](CapitolHillPassives) [Discussion](CapitalHillPassivesDiscussion) (DVM,FCB) | [Discoursey Things](CapitolHillDiscourse) (FZZ,EMB) |
-| Thursday  | Lexicon Building (GCS,FZZ)                        | Performance Robustness (DPF,FCB)                                                      | Excursion (Chocolate Factory)                       |
-| Friday    | [PhD Design](CapitolHillPhDDesign) (EMB,MWG)      | Generation Testing (MWG,DPF)                                                          | Afternoon Discussion                                |
+|           |                                                     |                                                                                       |                                                     |
+|-----------|-----------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------|
+|           | Morning 1                                           | Afternoon 1                                                                           | Afternoon 2                                         |
+| Monday    | Agenda Setting                                      | Long Distance Dependencies (FCB,FZZ)                                                  | [Small2Large](CapitolHillSmall2Large) (FCB,LMC)     |
+| Tuesday   | [ChartMap and Redup](CapitolHillChartMap) (FCB,DVM) | [LangLearning](/LangLearning) and Malrules (SSH,FCB)                                  | [Treebank](CapitolHillTreebank) (FCB,SSH)           |
+| Wednesday | [Definiteness](CapitolHillDefiniteness) (SSH,EMB)   | [Passives](CapitolHillPassives) [Discussion](CapitalHillPassivesDiscussion) (DVM,FCB) | [Discoursey Things](CapitolHillDiscourse) (FZZ,EMB) |
+| Thursday  | Lexicon Building (GCS,FZZ)                          | Performance Robustness (DPF,FCB)                                                      | Excursion (Chocolate Factory)                       |
+| Friday    | [PhD Design](CapitolHillPhDDesign) (EMB,MWG)        | Generation Testing (MWG,DPF)                                                          | Afternoon Discussion                                |
 
 Friday Evening (19:15-21:15): Karaoke at **Rock Box**,1603 Nagle Pl,
 Seattle, Washington 98122; Drinks beforehand at Tintagel We have a room
