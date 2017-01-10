@@ -2,6 +2,29 @@
 
 ## Lead by: Francis Bond
 
+\[summary by Francis\]
+
+-   use testsuites from early on ---
+    -   they give you peace of mind to experiment
+
+    <!-- -->
+
+    -   phenomenal test suites (which you should treebank)
+        -   add new phenomena as you deal with them
+    -   naturally occurring text for sanity checks
+        -   try to choose text that is not to far out of your grasp
+        -   e.g. learner text, dictionary definitions, short sentences
+-   when you want to look at more unrestricted text
+    -   it can be useful to add words from other resources
+        -   NTU is trying to identify syntactically interesting words
+            through wordnet
+    -   it can be useful to add unknown word handling
+        -   if you have a POS tagger you are satisfied with
+-   try to find an application that can work with the grammar you have
+    -   Woodley's robot world
+    -   extracting relations from dictionary definitions
+    -   language corpora
+
 \[scribed by Luis\]
 
 FCB: “Small to Large” sounds like a spam title… Ahem…
@@ -44,8 +67,8 @@ go and check them all the time. But I also have profiles that I know in
 a very detailed way (the CSLI ones), that I want to track every change
 that happens.
 
-FCB: But going from medium to large, we’re also in the timing of adding
-phenomena. Do you still do that?
+FCB: But going from medium to large, we should also thinking of adding
+phenomena to the testsuites. Do you still do that?
 
 DPF: No, but some very sensible grammarians do that. As long as you
 don’t mess around with the numbering scheme. Just add to the bottom and
@@ -59,9 +82,10 @@ graph must have the same structure.
 
 Glen: So you’re just looking at the topography in detail?
 
-Mike: Yeah. And if you’re gain analysis, or lost analysis… I will let
+Mike: Yeah. And if you've gained analyses, or lost analyses… I will let
 you know. It’s a graph comparison, not a string comparison. I can
-explain it in more detail later. \[derailing on graph isomorphism…\]
+explain it in more detail later. \[redacted discussion on graph
+isomorphism\]
 
 LMC: Then do you need to treebank?
 
@@ -90,10 +114,12 @@ LMC: Maybe I’m wrong, but even if that is true, it could be a feature
 request. \[Update: Luis was wrong! But this could still be a feature
 request.\]
 
-FCB: Ok, more regression testing, with curated test suites and naturally
-occurring text. Also something Glen brought up earlier… About the
-motivation or ‘depression’. You start off, make a change and there are
-still 5 other wrong things with the sentence.
+FCB: Ok, so the recommendation is both more regression testing, with
+curated test suites and naturally occurring text.
+
+What about something Glen brought up earlier… About the motivation or
+‘depression’. You start off, make a change and there are still 5 other
+wrong things with the sentence.
 
 DPF: Within Verbmobil, we spent most of the first couple of years in a
 closed set where we controlled everything. We knew what the next target
@@ -103,11 +129,11 @@ work with naturally occurring test.
 EMB: Or you could do what Francis said, about working with the short
 sentences before.
 
-Glen: Also we need to be careful about what we think it’s a simple
+Glen: Also we need to be careful about what we think is a simple
 sentence. We can be naive to think that children’s stories are simple
 language…
 
-FCB: I think we found that going for a corpus of learners was pleasing.
+FCB: We found that going for a corpus of text for learners was pleasing.
 When we started with Zhenzhen and David’s PhD we said we were aiming at
 60% of the NTUMC, but looking back it was possibly not the best
 decision…
@@ -125,7 +151,7 @@ Mike: I was quietly suggesting that we did less lexicon work, and focus
 more about unknown word handling.
 
 DPF: Yes. I agree… But I think that won’t work until you did some verb
-and adverb building. After a year of working in Saarland of
+and adverb building. After a year of working in Saarland on
 subcategorisation, the POS taggers will fail you. Over time you will
 have an inventory of lexical types. The first time you encounter a 4
 argument verb you will have to spend some time to build it.
@@ -144,17 +170,17 @@ DPF: Absolutely! When I understood that no POS tagger would give me
 subcategorisation info for verbs in English I started work on that
 hierarchy. You’re also lucky that for the languages you’re working with
 have open source resources. That was not the case for English. We had to
-do it from scratch.
+do it from scratch. \[and walk uphill to school in the snow, FCB\]
 
 Glen: I noticed you were very careful in your advice that saying this
 high quality lexical dumps are not detrimental. But are they useful?
 
 DPF: Yes, they can be useful. If the lexicon you import has high quality
-information that someone has done you can benefit from it. But It’s
+information that someone has done you can benefit from it. But it’s
 likely that HPSG will require things that lexicographers have not
 thought about (e.g. some control verbs).
 
-FCB: On this control verbs, we actually used the ERG control verbs,
+FCB: On control verbs, we actually used the ERG control verbs,
 translated them into Indonesian with the wordnet and hand checked what
 we got and it turned out that more than 50% were actually control verbs.
 But if you ask someone to list all the control verbs in their language
@@ -170,16 +196,16 @@ to the idea of pivoting things, it would be interesting to see what
 grammars are actually undergoing development, so some work can be
 shared.
 
-Glen: I think it’s a either-or situation, wither you get to maximize the
-pivoting for one language, or to generalising to multiple languages. You
-assume that the Wordnet is modelling the same kind of content as the
+Glen: I think it’s a either-or situation, whether you get to maximize
+the pivoting for one language, or to generalising to multiple languages.
+You assume that the Wordnet is modelling the same kind of content as the
 ERG.
 
 FCB & LMC: It’s not either-or, you can have both.
 
 FCB: The final thing that I wanted to discuss what we did with JACY,
 which was try to find small worlds to work on — like the learner corpus.
-We should try to identify tasks that are contained and easy to boots
+We should try to identify tasks that are contained and easy to boost
 work. Like David has the dictionary example sentences, that you can
 possibly show progress on more easily.
 
