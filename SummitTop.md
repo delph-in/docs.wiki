@@ -7,6 +7,8 @@ best practice.
 
 ## Previous and Future Meetings
 
+-   2017 — 13th Summit: In or near Oslo (Aug 7-11)
+
 -   2016 — 12th Summit: [Stanford](StanfordTop) (June 16-20)
 
 -   2015 — 11th Summit: [Singapore](SingaporeTop) (sandwiched between
