@@ -9,17 +9,17 @@ Contents
 1.  [Things to tweak for overall
     performance](#Things_to_tweak_for_overall_performance)
     1.  [Quick Check](#Quick_Check)
-    2.  [PET](#PET)
-    3.  [ACE](#ACE)
-    4.  [LKB](#LKB)
-        1.  [ToDo](#ToDo)
-    5.  [Key Arguments](#Key_Arguments)
+        1.  [PET](#PET)
+        2.  [ACE](#ACE)
+        3.  [LKB](#LKB)
+        4.  [ToDo](#ToDo)
+    2.  [Key Arguments](#Key_Arguments)
         1.  [ToDo](#ToDo-1)
-    6.  [Spanning Only Rules](#Spanning_Only_Rules)
-    7.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
-    8.  [Don't copy things you won't
+    3.  [Spanning Only Rules](#Spanning_Only_Rules)
+    4.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
+    5.  [Don't copy things you won't
         use](#Don.27t_copy_things_you_won.27t_use)
-    9.  [Ubertagging](#Ubertagging)
+    6.  [Ubertagging](#Ubertagging)
 2.  [Things to do to reduce noise during grammar
     engineering](#Things_to_do_to_reduce_noise_during_grammar_engineering)
 3.  [Things that magically just
@@ -44,7 +44,7 @@ Stephan Oepen, Dan Flickinger, Jun-ichi Tsujii and Hans Uszkoreit
 editors, Collaborative Language Engineering. A Case Study in Efficient
 Grammar-based Processing, CSLI Publications, Stanford, 2002.
 
-## PET
+### PET
 
 The file is read in flop.set:
 
@@ -87,7 +87,7 @@ The file is read in when you flop, so add the following to flop.set
       $qc_unif_trad $qc_unif_set $qc_subs_trad $qc_subs_set
       $qc_unif_trad_pack $qc_unif_set_pack $qc_subs_trad_pack $qc_subs_set_pack.
 
-## ACE
+### ACE
 
 The PET quickcheck file can also be used by ACE.
 
@@ -95,7 +95,7 @@ ACE also has a native quickcheck format, which is read with:
 
     quickcheck-code           := "../ace/ace-erg-qc.txt".
 
-## LKB
+### LKB
 
 See Copestake (2002: pp 196--197).
 
@@ -128,10 +128,10 @@ from within the \*common-lisp\* buffer:
 
 You can gain some performance increase by setting the order in which the
 daughters of rules are checked (Oepen & Carroll 2002: pp 204--206). The
-order can be specified in the grammar or in the configuation files for
-the lkb and pet.
+order can be specified in the grammar (used by the LKB, ACE and PET) or
+in the configuration files for the LKB and PET.
 
-\* In the grammar
+\* In the grammar :
 
 -   You can use KEY-ARG and specify it per rule in the grammar.
 
@@ -139,6 +139,10 @@ the lkb and pet.
 
     binary_rule_left_to_right := rule &
       [ ARGS < [ KEY-ARG + ] , [ KEY-ARG bool ] > ].
+
+This can then be combined with a rule:
+
+    hcomp_rule := binary_rule_left_to_right & head_comp_phrase.
 
 \* In the LKB (**lkb/globals.lsp**)
 
