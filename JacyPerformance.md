@@ -1,6 +1,9 @@
 There are several ways to increase the performance of the grammar during
 parsing and generation.
 
+This page is now superseded by the
+[GrammarPerformance](GrammarPerformance) page.
+
 Contents
 
 1.  [Quick Check](#Quick_Check)
