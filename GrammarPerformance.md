@@ -4,6 +4,25 @@ during parsing and generation.
 This page attempts to give a rough idea of how to tweak your grammar for
 better performance. As people add new techniques, please link them here.
 
+Contents
+
+1.  [Things to tweak for overall
+    performance](#Things_to_tweak_for_overall_performance)
+    1.  [Quick Check](#Quick_Check)
+    2.  [PET](#PET)
+    3.  [LKB](#LKB)
+        1.  [ToDo](#ToDo)
+    4.  [Key Arguments](#Key_Arguments)
+        1.  [ToDo](#ToDo-1)
+    5.  [Spanning Only Rules](#Spanning_Only_Rules)
+    6.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
+2.  [Things to do to reduce noise during grammar
+    engineering](#Things_to_do_to_reduce_noise_during_grammar_engineering)
+3.  [Things that magically just
+    happen](#Things_that_magically_just_happen)
+    1.  [Ambiguity Packing](#Ambiguity_Packing)
+4.  [To Do](#To_Do)
+
 # Things to tweak for overall performance
 
 ## Quick Check
@@ -170,10 +189,6 @@ In PET only, you can set rules to only apply over the entire span.
 Making the rules spanning only for Jacy once reduced the number of tasks
 by 7.2%, and speeded things up by 5.1%.
 
-# Restrictions on the application of morphological rules
-
-(Deprecated)
-
 ## Trigger Rules for Generation
 
 You can control when to add lexical entries with empty semantics to the
@@ -182,11 +197,6 @@ then the chart would get too big.
 
 See [LkbGeneration](LkbGeneration) for more discussion (note that
 trigger rules also work with [Ace](AceTop)).
-
-# Current Issues
-
--   The Idiom optimizations don't seem to be working
--   It would be nice to use supertagging
 
 # Things to do to reduce noise during grammar engineering
 
