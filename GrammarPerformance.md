@@ -4,29 +4,6 @@ during parsing and generation.
 This page attempts to give a rough idea of how to tweak your grammar for
 better performance. As people add new techniques, please link them here.
 
-Contents
-
-1.  [Things to tweak for overall
-    performance](#Things_to_tweak_for_overall_performance)
-    1.  [Quick Check](#Quick_Check)
-    2.  [PET](#PET)
-    3.  [LKB](#LKB)
-        1.  [ToDo](#ToDo)
-    4.  [Key Arguments](#Key_Arguments)
-        1.  [ToDo](#ToDo-1)
-    5.  [Spanning Only Rules](#Spanning_Only_Rules)
-2.  [Restrictions on the application of morphological
-    rules](#Restrictions_on_the_application_of_morphological_rules)
-    1.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
-3.  [Current Issues](#Current_Issues)
-4.  [Things to do to reduce noise during grammar
-    engineering](#Things_to_do_to_reduce_noise_during_grammar_engineering)
-5.  [Things that magically just
-    happen](#Things_that_magically_just_happen)
-    1.  [Ambiguity Packing](#Ambiguity_Packing)
-6.  [To Do](#To_Do)
-    1.  1.  1.  1.  [Postface](#Postface)
-
 # Things to tweak for overall performance
 
 ## Quick Check
