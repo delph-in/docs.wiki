@@ -250,6 +250,36 @@ training over a corpus.
 
 # Things to do to reduce noise during grammar engineering
 
+You can have too many rules, some of which can be annoying if you are
+focusing on a different phenomenon. In that case, comment them out and
+recompile/reload the grammar.
+
+-   e.g. comment out the fragment rules if you only care for full
+    sentences.
+
+You can also do this with a masking file (so you can have sets of things
+you want to ignore):
+
+e.g. cl-cl\_runon\_c := never\_unify\_rule. (from the ERG)
+
+    never_unify_rule := rule &
+      [ SYNSEM.LOCAL.CAT.HEAD no_head & [ MINORS.MIN never_unify_rel,
+                                          PRD + ],
+        ARGS < [ SYNSEM.LOCAL.CAT.HEAD no_head & 
+                                       [ MINORS.MIN never_unify_rel,
+                                         PRD - ] ] > ].
+
+It is worth checking your chart occasionally for chunks you don't ever
+want, and see if you can get rid of unnecessary edges (dark matter).
+Removing these will make your life easier and make things run faster.
+You need to not be afraid of the chart! It can help to get another
+person to look together. Testing with generation is another good way to
+spot these.
+
+Also, don't be afraid of taking some low frequency very ambiguous things
+out (e.g. letter *I* for English, Hiragana *は* "tooth" for Japanese)
+until you are really trying for very high coverage.
+
 # Things that magically just happen
 
 ## Ambiguity Packing
