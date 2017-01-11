@@ -6,9 +6,26 @@ better performance. As people add new techniques, please link them here.
 
 Contents
 
-1.  [ToDo](#ToDo)
-2.  [ToDo](#ToDo-1)
-    1.  1.  [Postface](#Postface)
+1.  [Things to tweak for overall
+    performance](#Things_to_tweak_for_overall_performance)
+    1.  [Quick Check](#Quick_Check)
+    2.  [PET](#PET)
+    3.  [LKB](#LKB)
+        1.  [ToDo](#ToDo)
+    4.  [Key Arguments](#Key_Arguments)
+        1.  [ToDo](#ToDo-1)
+    5.  [Spanning Only Rules](#Spanning_Only_Rules)
+2.  [Restrictions on the application of morphological
+    rules](#Restrictions_on_the_application_of_morphological_rules)
+    1.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
+3.  [Current Issues](#Current_Issues)
+4.  [Things to do to reduce noise during grammar
+    engineering](#Things_to_do_to_reduce_noise_during_grammar_engineering)
+5.  [Things that magically just
+    happen](#Things_that_magically_just_happen)
+    1.  [Ambiguity Packing](#Ambiguity_Packing)
+6.  [To Do](#To_Do)
+    1.  1.  1.  1.  [Postface](#Postface)
 
 # Things to tweak for overall performance
 
@@ -81,7 +98,7 @@ from within the \*common-lisp\* buffer:
           "~/delphin/grammars/japanese/testsuites/hinoki-test-a.100" 
           "~/delphin/grammars/japanese/testsuites/hinoki-test-a.100.results"))
 
-### 1. ToDo
+### ToDo
 
 -   This would be nice to automate
 -   It would be nice to share the config between PET and the LKB (or
@@ -159,7 +176,7 @@ Then \[Analyze:rule table\] for both profiles and you want to check the
 daughter with the least number of active edges (the passive edges should
 be the same modulo memory overflow errors).
 
-### 1. ToDo
+### ToDo
 
 -   This would be nice to automate
 -   It would be nice to share the config between PET and the LKB (or
@@ -204,7 +221,7 @@ See [PetSelectiveUnpacking](PetSelectiveUnpacking).
 
 # To Do
 
-##### 0.0.1. Postface
+##### Postface
 
 This page aims to document DELPH-IN techniques. It was started by
 [Francis](FrancisBond), inspired by the [Capitol Hill Grammar
