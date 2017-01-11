@@ -19,6 +19,8 @@ parentheses).
 -   Unknown word handling with lemmatization (2017-01-10: FCB, ZZF, DVM,
     DPF)
 -   Unknown word generation (2017-01-10: FCB, ZZF, DVM, DPF)
+-   Documentation on how to train a parsing/realization model
+    (2017-01-10: FCB, ZZF, DVM)
 
 ### Done
 
