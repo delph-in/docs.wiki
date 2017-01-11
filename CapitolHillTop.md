@@ -1,77 +1,35 @@
 # Grammar Engineering mini-meeting
 
 This page contains some information about the Grammar Engineering
-mini-meeting to be held in Seattle, WA January 2-6 2017.
+mini-meeting in Seattle, WA January 2-6 2017. As well as the discussion
+linked below, it led to a new page on [Grammar
+Development](GrammarDevelopment).
 
 Theme  
 Upsizing Grammars and Cross-lingual Learning.
 
-Dates  
-January 2 - 6 2017
-
 Place  
-Capitol Hill neighborhood, near the University of Washington, Seattle
-
-Organizer  
-[FrancisBond](FrancisBond)
-
-Host  
-[GlennSlayden](GlennSlayden)
-
-Participants  
--   Emily Bender (in and out, according to other obligations)
-
--   [MichaelGoodman](MichaelGoodman) (maybe not every day)
-
--   [OlgaZamaraeva](OlgaZamaraeva) (mostly for evening fun/social and to
-    offer help as a local; I can also provide crash space for someone)
-
--   [SanghounSong](SanghounSong) (probably everyday 2-6)
-
--   [FrancisBond](FrancisBond) (every day)
-
--   Fan Zhenzhen (every day)
-
--   [DanFlickinger](DanFlickinger) (Monday afternoon to Thursday)
-
--   [LuisMorgadoCosta](LuisMorgadoCosta) (every day)
-
--   [DavidMoeljadi](DavidMoeljadi) (every day)
-
--   Ping Xue
-
--   [JoshuaCrowgey](JoshuaCrowgey) (Tuesday and Thursday)
-
-    -   (add your name here)
+Glenn's house, Capitol Hill, Seattle.
 
 Contents
 
 1.  [Grammar Engineering
     mini-meeting](#Grammar_Engineering_mini-meeting)
-    1.  [Proposed Timetable](#Proposed_Timetable)
+    1.  [Program](#Program)
     2.  [Topics](#Topics)
+    3.  [Participants](#Participants)
+    4.  [Social Program](#Social_Program)
 
-## Proposed Timetable
+## Program
 
 |           |                                                     |                                                                                       |                                                     |
 |-----------|-----------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------|
-|           | Morning 1                                           | Afternoon 1                                                                           | Afternoon 2                                         |
+| Day       | Morning 1                                           | Afternoon 1                                                                           | Afternoon 2                                         |
 | Monday    | Agenda Setting                                      | [Long Distance Dependencies](CapitolHillDependencies)(FCB,FZZ)                        | [Small2Large](CapitolHillSmall2Large) (FCB,LMC)     |
 | Tuesday   | [ChartMap and Redup](CapitolHillChartMap) (FCB,DVM) | [LangLearning](/LangLearning) and Malrules (SSH,FCB)                                  | [Treebank](CapitolHillTreebank) (FCB,SSH)           |
 | Wednesday | [Definiteness](CapitolHillDefiniteness) (SSH,EMB)   | [Passives](CapitolHillPassives) [Discussion](CapitalHillPassivesDiscussion) (DVM,FCB) | [Discoursey Things](CapitolHillDiscourse) (FZZ,EMB) |
 | Thursday  | Lexicon Building (GCS,FZZ)                          | Performance Robustness (DPF,FCB)                                                      | Excursion (Chocolate Factory)                       |
 | Friday    | [PhD Design](CapitolHillPhDDesign) (EMB,MWG)        | Generation Testing (MWG,DPF)                                                          | Afternoon Discussion                                |
-
-Friday Evening (19:15-21:15): Karaoke at **Rock Box**,1603 Nagle Pl,
-Seattle, Washington 98122; Drinks beforehand at Tintagel We have a room
-for 8 people (a 9th can cram in, if possible, but 10+ is not allowed).
-Please add your name below if you plan to go:
-
-1.  Michael
-2.  Luis
-3.  David
-4.  Zhenzhen
-5.  Francis
 
 ## Topics
 
@@ -119,3 +77,52 @@ Please add your name below if you plan to go:
     -   how to build a certain scale (NTU)
         -   not the same as building a sketch grammar
     -   model a phenomenon (UW)
+
+## Participants
+
+Organizer  
+[FrancisBond](FrancisBond)
+
+Host  
+[GlennSlayden](GlennSlayden)
+
+Participants  
+-   Emily Bender (in and out, according to other obligations)
+
+-   [MichaelGoodman](MichaelGoodman) (maybe not every day)
+
+-   [OlgaZamaraeva](OlgaZamaraeva) (mostly for evening fun/social and to
+    offer help as a local; I can also provide crash space for someone)
+
+-   [SanghounSong](SanghounSong) (probably everyday 2-6)
+
+-   [FrancisBond](FrancisBond) (every day)
+
+-   Fan Zhenzhen (every day)
+
+-   [DanFlickinger](DanFlickinger) (Monday afternoon to Thursday)
+
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (every day)
+
+-   [DavidMoeljadi](DavidMoeljadi) (every day)
+
+-   Ping Xue
+
+-   [JoshuaCrowgey](JoshuaCrowgey) (Tuesday and Thursday)
+
+    -   (add your name here)
+
+## Social Program
+
+Wednesday Evening, dinner at Olga's.
+
+Friday Evening (19:15-21:15): Karaoke at **Rock Box**,1603 Nagle Pl,
+Seattle, Washington 98122; Drinks beforehand at Tintagel We have a room
+for 8 people (a 9th can cram in, if possible, but 10+ is not allowed).
+Please add your name below if you plan to go:
+
+1.  Michael
+2.  Luis
+3.  David
+4.  Zhenzhen
+5.  Francis
