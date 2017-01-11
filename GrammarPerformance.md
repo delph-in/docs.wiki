@@ -10,31 +10,34 @@ Contents
     performance](#Things_to_tweak_for_overall_performance)
     1.  [Quick Check](#Quick_Check)
     2.  [PET](#PET)
-    3.  [LKB](#LKB)
+    3.  [ACE](#ACE)
+    4.  [LKB](#LKB)
         1.  [ToDo](#ToDo)
-    4.  [Key Arguments](#Key_Arguments)
+    5.  [Key Arguments](#Key_Arguments)
         1.  [ToDo](#ToDo-1)
-    5.  [Spanning Only Rules](#Spanning_Only_Rules)
-    6.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
+    6.  [Spanning Only Rules](#Spanning_Only_Rules)
+    7.  [Trigger Rules for Generation](#Trigger_Rules_for_Generation)
+    8.  [Don't copy things you won't
+        use](#Don.27t_copy_things_you_won.27t_use)
+    9.  [Ubertagging](#Ubertagging)
 2.  [Things to do to reduce noise during grammar
     engineering](#Things_to_do_to_reduce_noise_during_grammar_engineering)
 3.  [Things that magically just
     happen](#Things_that_magically_just_happen)
     1.  [Ambiguity Packing](#Ambiguity_Packing)
+    2.  [Packing under Generalization](#Packing_under_Generalization)
 4.  [To Do](#To_Do)
 
 # Things to tweak for overall performance
 
 ## Quick Check
 
-Make sure the two quick-check files are kept up to date.
-
--   LKB: ${JACY}/lkb/checkpaths.lsp PET: ${JACY}/pet/qc.tdl
-
 Quick check is a method where paths where unifications likely to fail
 are checked first, for efficiency. Which unifications are likely to fail
 are found by preprocessing a text and seeing which points of failure are
-common. It is described in, e,g,:
+common.
+
+It is described in, e,g,:
 
 Ulrich Callmeier. *Preprocessing and Encoding Techniques in PET*. In
 Stephan Oepen, Dan Flickinger, Jun-ichi Tsujii and Hans Uszkoreit
@@ -43,19 +46,23 @@ Grammar-based Processing, CSLI Publications, Stanford, 2002.
 
 ## PET
 
-Make sure:
+The file is read in flop.set:
+
+       postload-files := "pet/qc".
+
+To make the file, ensure:
 
 -   \- you are using compatible versions of flop and cheap - your
     grammar is up-to-date:
 
-See ${JACY}/utils/make-qc.bash
+See e.g., ${JACY}/utils/make-qc.bash
 
     mv pet/qc.tdl pet/qc.tdl.old
     flop japanese
     cat testfile | cheap -limit=100000 -packing -compute-qc=pet/qc.tdl japanese;
     flop japanese
 
--   The testfile must be segmented
+-   The testfile must be segmented (for Japanese)
 
 <!-- -->
 
@@ -80,11 +87,25 @@ The file is read in when you flop, so add the following to flop.set
       $qc_unif_trad $qc_unif_set $qc_subs_trad $qc_subs_set
       $qc_unif_trad_pack $qc_unif_set_pack $qc_subs_trad_pack $qc_subs_set_pack.
 
+## ACE
+
+The PET quickcheck file can also be used by ACE.
+
+ACE also has a native quickcheck format, which is read with:
+
+    quickcheck-code           := "../ace/ace-erg-qc.txt".
+
 ## LKB
 
 See Copestake (2002: pp 196--197).
 
-    mv lkb/checkpaths.lsp pet/checkpaths.lsp.old
+The file is read in lk/script
+
+       (lkb-load-lisp (this-directory) "checkpaths.lsp" t)
+
+It is made as follows:
+
+    mv lkb/checkpaths.lsp lkb/checkpaths.lsp.old
 
 from within the \*common-lisp\* buffer:
 
@@ -96,11 +117,12 @@ from within the \*common-lisp\* buffer:
 
 ### ToDo
 
--   This would be nice to automate
--   It would be nice to share the config between PET and the LKB (or
+-   It would be nice to share the format between PET, LKB and ACE (or
     convert)
 -   It may be worth doing a grid search to optimize how many quick-check
-    paths should actually be checkd.
+    paths should actually be checked.
+    -   around 50-60 seems to be ideal
+    -   ACE does something like this
 
 ## Key Arguments
 
@@ -198,6 +220,34 @@ then the chart would get too big.
 See [LkbGeneration](LkbGeneration) for more discussion (note that
 trigger rules also work with [Ace](AceTop)).
 
+## Don't copy things you won't use
+
+In general, you do not want to copy up all the information from lower
+nodes in the tree to upper nodes (unless they are specifically linked
+with a re-entrancy). You can control what is **not** copied wiht
+deleted daughters. The Matrix sets this to
+ARGS HEAD-DTR NON-HEAD-DTR DTR. If you add any more daughters, you
+should list them here.
+
+Some examples from the ERG's ACE config:
+
+    deleted-daughters := 
+      ARGS HD-DTR NH-DTR LCONJ-DTR RCONJ-DTR DTR DTR1 DTR2 DTRA DTRB.
+
+    parsing-packing-restrictor := 
+       RELS HCONS ICONS RNAME +TI +LL +TG.
+
+## Ubertagging
+
+Ubertagging is the process of supertagging over ambiguous tokenisation.
+This process filters the lexical lattice prior to full parsing according
+to a statistical model. It is especially sueful for long sentences.
+
+See the [Uber Tagging](UtTop) page for more details.
+
+Ubertagging is available for PET and ACE, but needs some set up and
+training over a corpus.
+
 # Things to do to reduce noise during grammar engineering
 
 # Things that magically just happen
@@ -205,6 +255,18 @@ trigger rules also work with [Ace](AceTop)).
 ## Ambiguity Packing
 
 See [PetSelectiveUnpacking](PetSelectiveUnpacking).
+
+## Packing under Generalization
+
+ACE extends packing under subsumption to allow two edges to pack even
+when neither subsumes the other, under some circumstances. Woodley calls
+this packing under **generalization** (i.e. an AVM is constructed that
+subsumes both).
+
+This can lead to confusing edges in the chart, so it can be a good idea
+to turn it off when debugging:
+
+     --disable-generalization
 
 # To Do
 
