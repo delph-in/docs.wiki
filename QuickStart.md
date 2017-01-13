@@ -84,6 +84,12 @@ instructions to get the develop branch):
 }
 ```
 
+The -T option to ACE suppresses the output of derivation trees, and -q
+suppresses the printing of the input sentence, and together they allow
+pyDelphin to read a stream of MRS data for conversion. However, the -q
+option should not be considered a core functionality of ACE and it may
+be removed in future builds.
+
 ## Install art
 
 The [art](http://sweaglesw.org/linguistics/libtsdb/art) utility is
