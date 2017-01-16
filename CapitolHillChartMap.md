@@ -44,6 +44,18 @@ open sources of tokens where you just can't list them all, you can
 pretty well list all of the dates in English but it is annoying to do
 it: 31 days of the month and the variations: European encoding of the
 dates etc., and for currency, units of measure, there's a lot of real
-things that happen that are annoying to deal with inside a grammar. Now
-for the reduplication case, I think you want to make the machine to do
-some more kind of tokenization, ...
+things that happen that are annoying to deal with inside a grammar. This
+chart mapping squeezes into a more predictable or regular. Now for the
+reduplication case, I think you want to make the machine to do some more
+kind of tokenization, where there is no help from the conventional
+regex, so there is a bigger thing here, you want to see what the root
+is, you need an engine which can run over that sequence of characters
+and find the pattern there or sets of patterns and abstract away from
+the sequence of characters. It does not seem like an impossible request
+for this engine because that chart mapping is supposed to be able to
+manipulate and discover the regularity hidden inside the sequences of
+the surface characters.
+
+Glenn: You worked on surface strings not tree structures, so this is
+before the syntax starts or deals with morphology. the grammar to be the
+first priority, not make it polluted or impure with all of this.
