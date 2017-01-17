@@ -3,11 +3,12 @@
 ## Overview
 
 SHORT-CLIMB is a tool that can create metagrammar libraries for a larger
-resource grammar. It provides a practical set-up to flip back and forth
-between different versions of a grammar. The approach can be used to
-(temporarily) maintain and explore an alternative analyses, or to
-collect standard differences between versions of a grammar (e.g. a more
-restricted version and a more robust version)
+resource grammar, following the ideas in [CLIMB](ClimbTop). It provides
+a practical set-up to flip back and forth between different versions of
+a grammar. The approach can be used to (temporarily) maintain and
+explore an alternative analyses, or to collect standard differences
+between versions of a grammar (e.g. a more restricted version and a more
+robust version)
 
 -   Definitions related to a specific (alternative) analysis are located
     at one spot (clear overview of related properties)
