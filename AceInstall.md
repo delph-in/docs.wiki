@@ -1,3 +1,6 @@
+First download ACE from its [home
+page](http://sweaglesw.org/linguistics/ace/).
+
 When you download ACE, you can typically expand the archive by simply
 double clicking on it.
 
