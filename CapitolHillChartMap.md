@@ -132,11 +132,15 @@ that sometimes there are words that are lexically reduplicated such as
 "eye-eye" which means "spy". If we go through regex all the time, we
 have to put in our dictionary "eye²" to be "spy" which is a bit
 confusing and in fact, it's ambiguous. So, "mata-mata" ("eye-eye") could
-mean "spy" or "plurality of eyes". ... FCB: In Indonesian and Chinese,
-the reduplication interacts with other things like clitics or inflection
-of the verb, so you can get things inflecting before or after the
-reduplicated. In Chinese you can have the reduplication just the first
-character of the first word and various combinations.
+mean "spy" or "plurality of eyes".
+
+...
+
+FCB: In Indonesian and Chinese, the reduplication interacts with other
+things like clitics or inflection of the verb, so you can get things
+inflecting before or after the reduplicated. In Chinese you can have the
+reduplication just the first character of the first word and various
+combinations.
 
 SSH: Is it possible to have triple reduplication in Chinese and
 Indonesian? If so, I think this may not be a good solution.
@@ -153,24 +157,37 @@ parse, and one after the parse. The instance after the parse is actually
 called lexical ... and it has all the rules of the standard token
 mapping machinery ... you can only delete.
 
-FZZ: Which files are actually used in the chart mapping? ... Glenn: The
-fundamental way to think about is essentially, first of all, you are
-going to break the surface string into whatever pieces you want, so you
-have a bunch of pieces and you can basically do the two to one, you can
-do the one to two, you can do three to one etc. The rules, basically
-there's two-one rule, there's one-two rule, there's all the schemata
-already done by Dan or all the different scenarios. One of the most
-important things that the token mapping does for ERG is to actually take
-every word and split it into two: the unknown word and the lexicon
+FZZ: Which files are actually used in the chart mapping?
+
+...
+
+Glenn: The fundamental way to think about is essentially, first of all,
+you are going to break the surface string into whatever pieces you want,
+so you have a bunch of pieces and you can basically do the two to one,
+you can do the one to two, you can do three to one etc. The rules,
+basically there's two-one rule, there's one-two rule, there's all the
+schemata already done by Dan or all the different scenarios. One of the
+most important things that the token mapping does for ERG is to actually
+take every word and split it into two: the unknown word and the lexicon
 lookup. So, this is before the lexicon, you don't know if the word is
 going to be found in the lexicon. They have to create two parallel
-paths. ... (chart mapping rule in Zhong using regex) try: ^(十)\\1日$
-try: ^(.)\\1日$ try: ^(.+)\\1日$ try: ^(.)\\1(.)日$ ... [Reduplication
-in Indonesian](LADIndonesianMorphology) ... FCB: summarizing, chart
-mapping a bit better, for Chinese which has a lot less in the way of
-inflection/morphology, chart mapping does what we want, it's pretty much
-good, for Indonesian we have a look at XFST, chart mapping for telephone
-numbers, web addresses, I prefer not to add more machinery, varieties of
-ways, Japanese does not productively reduplicate. Depends how much
-morphology we have: Indonesian has more than Chinese. in the short term,
-we are ok with square
+paths.
+
+...
+
+(chart mapping rule in Zhong using regex) try: ^(十)\\1日$ try:
+^(.)\\1日$ try: ^(.+)\\1日$ try: ^(.)\\1(.)日$
+
+...
+
+[Reduplication in Indonesian](LADIndonesianMorphology)
+
+...
+
+FCB: summarizing, chart mapping a bit better, for Chinese which has a
+lot less in the way of inflection/morphology, chart mapping does what we
+want, it's pretty much good, for Indonesian we have a look at XFST,
+chart mapping for telephone numbers, web addresses, I prefer not to add
+more machinery, varieties of ways, Japanese does not productively
+reduplicate. Depends how much morphology we have: Indonesian has more
+than Chinese. in the short term, we are ok with square
