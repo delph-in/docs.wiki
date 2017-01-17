@@ -21,11 +21,12 @@ more clarification about what you are going to achieve here.
 FCB: What we want to do is solve the concrete problem. I want to get
 feedback. Dan has done most in his grammar with the chart mapping. I am
 hoping Dan can tell us it is possible or not. I think we have at least
-three grammars in this room wo would like to have reduplication working.
+three grammars in this room who would like to have reduplication
+working.
 
-Dan: I could do a two-minute talk. The intend of that pipeline is to
+Dan: I could do a two-minute talk. The intent of that pipeline is to
 normalize ordinary running text so that the parser deals with the more
-simplified problem. For example, you can use various unicode characters
+simplified problem. For example, you can use various Unicode characters
 to mark an apostrophe in English writing. It is annoying to have all of
 those apostrophes inside the lexicon. It is convenient to have a piece
 of those normalizing which says whenever you see any of those
@@ -42,7 +43,7 @@ apostrophe ('s)s or possessives but not for any other thing. We also
 used the token mapping for expressions that involved numbers or other
 open sources of tokens where you just can't list them all, you can
 pretty well list all of the dates in English but it is annoying to do
-it: 31 days of the month and the variations: European encoding of the
+it: 31 days of the month and the variations: European encoding for that
 dates etc., and for currency, units of measure, there's a lot of real
 things that happen that are annoying to deal with inside a grammar. This
 chart mapping squeezes into a more predictable or regular. Now for the
@@ -57,5 +58,78 @@ manipulate and discover the regularity hidden inside the sequences of
 the surface characters.
 
 Glenn: You worked on surface strings not tree structures, so this is
-before the syntax starts or deals with morphology. the grammar to be the
-first priority, not make it polluted or impure with all of this.
+before the syntax starts or deals with morphology. how we hold the
+grammar to be the first priority, not make it polluted or impure with
+all of this.
+
+Dan: I think we have an intuition that there is somewhat elegant
+generalization in certain corners of language. You can look at the date
+expressions or units of measure and say, that's units of measure, that's
+a date expression but not a telephone number. There are regularities,
+they can give a pretty good guess, a nice thing about a chart mapping
+machinery is you can say this sequence of characters could be this or
+could be one of these other options and those are both encoded in the
+chart. So you don't have to decide early, you just give the machine some
+more information about the explicit possibilities.
+
+Glenn: the input has to be a single surface string with one tokenization
+hypothesis or infinite or zero tokenization, it's a string characters.
+What comes out can actually be multiple hypothesis in parallel. You
+don't have to actually resolve, you can't resolve because you don't have
+access to syntactic upper information. You can actually feed as many
+overlapping, non-contiguous, non-consuming, any possibility, you can
+actually scramble as well. It's really powerful but a little bit unruly,
+I think. It's certainly far beyond regex.
+
+Dan: We do use regex for the detection mechanism, pattern matching, say,
+does that thing look like a measure unit, does it look like a date
+expression, or something like a telephone number. You are building
+essentially a pipeline rule, each which can produce an optional output
+or deterministic output, you control whether the rule throws away what
+is known before and only gives a new stuff or preserves what you started
+with and adds some new information into the chart and you can create
+feeding mechanism.
+
+Glenn: The way the formalism works is essentially you can break your
+string into fragments and everything goes into this melting pot. What I
+mean by the melting pot is everything stays in there for potentially
+being consumed later, it's up to you to completely design those phases,
+you can take something from phase one and process in phase five if you
+want.
+
+Dan: But there's an ordering for those rules and there's some recursion,
+iteration in that.
+
+Glenn: That's the tricky part. The ordering in the file is in fact,
+results of the ordering in which rules turned out to apply based on a
+given input. The machinery does the extremely expensive work for you of
+making sure that there's never a duplicate token in the melting pot.
+Unlike TFS or TDL, where you can spin a rule. Without that, you really
+have too much power.
+
+Dan: It's hard to control all those interactions.
+
+FCB: We look at reduplication. Why we have to go to chart mapping? In
+Indonesian and similar phenomena in Chinese, you can have something like
+"anjing-anjing" which means "a plurality or a variety of dogs". Not
+exactly the same as dogs in English but close enough. You can also have
+reduplicated adjectives which means the subject of the adjectives is
+plural or has the same plurality thing. In Chinese, reduplicated
+adjective means it's like "very something", if you reduplicate a verb it
+means it's "a little bit." The difference depends on the parts of
+speech. Basically, the reduplication takes the meaning and does
+something to it, if we try to do that in syntax we take "dog" and "dog"
+and we have two dog predicates. Because our syntax is strictly
+compositional, we can't get rid of one of them. The semantic we would
+like to have is not "dog and dog" but dog with some extra feature
+plural. Currently we are doing it in the preprocessor because I know how
+to do simple regex, which means every time we see "dog-dog" we rewrite
+it to "dog²" which is how Indonesians write (a shorthand) on the phone
+or something, and then we have an inflectional rule that says look at
+the affix superscript two (²) and triggers the inflectional rule that
+does whatever we want to do on reduplication. The drawback from this is
+that sometimes there are words that are lexically reduplicated such as
+"eye-eye" which means "spy". If we go through regex all the time, we
+have to put in our dictionary "eye²" to be "spy" which is a bit
+confusing and in fact, it's ambiguous. So, "mata-mata" ("eye-eye") could
+mean "spy" or "plurality of eyes".
