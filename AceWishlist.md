@@ -21,6 +21,7 @@ parentheses).
 -   Unknown word generation (2017-01-10: FCB, ZZF, DVM, DPF)
 -   Documentation on how to train a parsing/realization model
     (2017-01-10: FCB, ZZF, DVM)
+-   Right clicking on the Macintosh ACE-LUI interface
 
 ### Done
 
