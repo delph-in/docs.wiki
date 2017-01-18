@@ -175,19 +175,50 @@ paths.
 
 ...
 
-(chart mapping rule in Zhong using regex) try: ^(十)\\1日$ try:
+FZZ: (chart mapping rule in Zhong using regex) try: ^(十)\\1日$ try:
 ^(.)\\1日$ try: ^(.+)\\1日$ try: ^(.)\\1(.)日$
 
 ...
 
-[Reduplication in Indonesian](LADIndonesianMorphology)
+DVM: [Reduplication in Indonesian](LADIndonesianMorphology)
 
 ...
 
-FCB: summarizing, chart mapping a bit better, for Chinese which has a
-lot less in the way of inflection/morphology, chart mapping does what we
-want, it's pretty much good, for Indonesian we have a look at XFST,
-chart mapping for telephone numbers, web addresses, I prefer not to add
-more machinery, varieties of ways, Japanese does not productively
-reduplicate. Depends how much morphology we have: Indonesian has more
-than Chinese. in the short term, we are ok with square
+FCB: Using XFST, I don't know how, not every morphological thing deals
+with reduplication, but on the other hand, if it did work, we could
+predictably give it things and could give us the root plus something ...
+I don't know XFST.
+
+Joshua: So, the way you do it is you have a series of network you are
+going to compile together, I build a network that says ... I have to
+defind something like C for consonants and V for vowels ... there's an
+operator called \_eq and you can filter that network ... I didn't have
+any trouble with what I was dealing with. My forms were mapped to +RED1
+or +RED2 and that's what I passed to the syntactic grammar, like you did
+with the inflectional rule. I can have multiple reduplications with the
+same stem e.g. root+RED1+RED2, one is diminutive and the other one is
+distributive ... I have a database of roots, I want to press a button
+over here to export into my XFST database, press a button over here to
+build my DELPH-IN style lexicon for my HPSG grammar. So the idea is they
+do share some resource ... I can show you some of the files I used for
+reduplications in Lushootseed.
+
+FCB: We are coming to the end of this session, just summarizing, thanks
+everyone, I believe I understand chart mapping a little bit better. It
+looks for Chinese which has a lot less in the way of
+inflection/morphology, the chart maping does what we want for the things
+we can put the stuffs together, it's pretty much good. For Indonesian,
+it is not entirely clear whether we should have a quick look at XFST. If
+on the other hand, we can do tiny bit of chart mapping on the output as
+well, I'd rather..we almost certainly want to use the chart mapping
+machinery for mapping telephone numbers, web addresses, and various
+other things. If we are using it anyway, I prefer not to add yet another
+submachinery, if I can avoid it. That's what the LFG people did, they
+use an external morphological analyzer and then pipe it in and out.
+There's varieties of ways, Japanese does not productively reduplicate.
+Thai does, so I believe there's interest there. Depends on how much
+morphology we have to some extent: Indonesian has slightly more than
+Chinese. In the short term, we have been ok with just using square. We
+will try to, if we produce something with the Chinese thing in Zhong, we
+will put a little note somewhere in Zhong this is how we did this is how
+it worked.
