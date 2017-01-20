@@ -114,7 +114,7 @@ Siegel, Melanie, Bender, Emily M. and Francis Bond (2016). [Jacy: An
 Implemented Grammar of
 Japanese](https://web.stanford.edu/group/cslipublications/cslipublications/site/9781684000180.shtml).
 CLSI Studies in Computational Linguistics. CSLI Publications, Stanford
-University.
+University. (**Canonical Citation**)
 
 Siegel, Melanie (2006): [JACY - A Grammar for Annotating Syntax,
 Semantics and Pragmatics of Written and Spoken Japanese for NLP
@@ -127,8 +127,8 @@ of
 Japanese](http://acl.ldc.upenn.edu/coling2002/workshops/data/w02/w02-10.pdf).
 In Proceedings of the 3rd Workshop on Asian Language Resources and
 International Standardization. Coling 2002 Post-Conference Workshop.
-Taipei, Taiwan. (**Canonical Citation**;
-[.bib](http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt))
+Taipei, Taiwan.
+([.bib](http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt))
 
 Oepen, Stephan, Emily M. Bender, Uli Callmeier, Dan Flickinger and
 Melanie Siegel (2002): Parallel Distributed Grammar Engineering for
