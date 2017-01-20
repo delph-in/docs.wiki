@@ -26,6 +26,17 @@ corpus analysed with the revised grammar. As a methodological results,
 part of the Redwoods data are now regularly maintained as part of the
 grammar regression cycle with each new release of the ERG.
 
+Contents
+
+1.  [Overview](#Overview)
+2.  [Current Development Status](#Current_Development_Status)
+3.  [Data Format](#Data_Format)
+4.  [Expanding and Exporting](#Expanding_and_Exporting)
+5.  [Train/Test split](#Train.2FTest_split)
+6.  [History](#History)
+7.  [Bibliography](#Bibliography)
+8.  [Acknowledgements](#Acknowledgements)
+
 # Current Development Status
 
 As of October 2011, we are in the process of releasing the
@@ -137,6 +148,11 @@ collection of plain text files can be fully automated by virtue of a
 shell script. For (somewhat incomplete, sadly) instructions on exporting
 various views on the Redwoods data, please see the Section *Exporting
 Various Plain-Text Formats* on the [WeScience](WeScience) page.
+
+# Train/Test split
+
+A standard training-development-test split can be found in
+erg/etc/redwoods.xls.
 
 # History
 
