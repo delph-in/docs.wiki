@@ -110,6 +110,10 @@ version available.
 
 # References
 
+Siegel, Melanie, Bender, Emily M. and Francis Bond (2016). Jacy: An
+Implemented Grammar of Japanese. CLSI Studies in Computational
+Linguistics. CSLI Publications, Stanford University.
+
 Siegel, Melanie (2006): [JACY - A Grammar for Annotating Syntax,
 Semantics and Pragmatics of Written and Spoken Japanese for NLP
 Application
