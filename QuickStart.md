@@ -72,11 +72,10 @@ git installed) and switching to the develop branch:
 ~$ git checkout develop
 ```
 
-Confirm it works (the following is available if you followed the
-instructions to get the develop branch):
+Confirm it works (the following is available if you installed via pip):
 
 ```
-~$ ace -g ~/grammars/erg-1214-x86-64-0.9.24.dat -Tq1 <<< "The dog barks." | ~/pydelphin/delphin.sh convert -t eds --pretty-print
+~$ ace -g ~/grammars/erg-1214-x86-64-0.9.24.dat -Tq1 <<< "The dog barks." | delphin convert -t eds --pretty-print
 {e2:
  _1:_the_q<0:3>[BV x3]
  x3:_dog_n_1<4:7>[]
