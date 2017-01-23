@@ -577,3 +577,35 @@ build scripts of the tree-tagger models.
 Milen have worked on some refactoring of the UDIPipe model and updates
 to the compile script in order to accept the recent changes of the
 dkpro-meta.
+
+============================================================================================================================================================
+Happy 2017
+============================================================================================================================================================
+
+# Week 3
+
+Milen has worked not DKPRO Meta Data. An extension was made that
+associated a model to more than one class. This increased the correctly
+recognized tool model pairs.
+
+With the updated meta scripts Milen have managed to make the link
+between dkpro\_splitter-tokenizer and the dkpro tools. The prototype is
+running on lap-test. The compile scripts runs smoothly though a download
+of groovy package binary is needed as the one provided by
+[RedHat](/RedHat) 6 did not behaved in the expected manner and milen did
+not manage to make it behave. Milen will study the ways of Maven Groovy
+interaction to discover the secret ways in order to avoid the RH6
+groovy.
+
+The new Notur project N9452k for LAP is configured on lap-test. FYI the
+lap user is given access to project based on set of hack scripts that
+make a exception for it. The procedure is similar for the galaxy user
+(the lifeportal user) but the galaxy user is configured using a little
+bit more complicated sets of scripts as the it runs some of the user
+projects.
+
+Milen have also investigated the trans object available for
+visualization of receipts. The trans object as pointed out by Stephan
+contains a various data inside (I assume even all of it). The names of
+the tools corresponding to tool\_ids was extracted and updated in the
+visualization.
