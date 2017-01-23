@@ -17,7 +17,7 @@ Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 | [CleoCondoravdi](/CleoCondoravdi)                     |                         |                           |                   |                      |                     |
 | [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     |                     |
 | [HelgeDyvik](/HelgeDyvik)                             |                         |                           | Sunday, dinner    | Wednesday, lunch     |                     |
-| [JanHajič](/JanHaji%C4%8D)                            |                         |                           |                   |                      |                     |
+| [JanHajič](/JanHaji%C4%8D)                            | Sunday                  | Wednesday                 |                   | Wednesday, breakfast |                     |
 | [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                     |
 | Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                     |
 | [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                     |
