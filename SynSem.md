@@ -2,4 +2,5 @@
 
 # Meetings
 
--   [Planning Meeting](/wiki%3ASynSem/Planning), February 2017
+-   [Planning Meeting](http://moin.delph-in.net/SynSem/Planning);
+    February 2017; near Oslo.
