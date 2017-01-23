@@ -10,7 +10,7 @@ Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 |                                                       |                         |                           |                   |                  |                     |
 |-------------------------------------------------------|-------------------------|---------------------------|-------------------|------------------|---------------------|
 | **Name**                                              | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**    | **Preferences**     |
-| [EmilyBender](EmilyBender)                            |                         |                           |                   |                  |                     |
+| [EmilyBender](EmilyBender)                            | Sunday, 08:45 (KL1141)  | Friday, 06:30 (KL1140)    |                   |                  |                     |
 | [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch |                     |
 | [MiriamButt](/MiriamButt)                             |                         |                           |                   |                  |                     |
 | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch |                     |
