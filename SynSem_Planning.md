@@ -7,26 +7,26 @@ Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 
 # Participants
 
-|                                                       |                         |                           |                   |                  |                     |
-|-------------------------------------------------------|-------------------------|---------------------------|-------------------|------------------|---------------------|
-| **Name**                                              | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**    | **Preferences**     |
-| [EmilyBender](EmilyBender)                            | Sunday, 08:45 (KL1141)  | Friday, 06:30 (KL1140)    |                   |                  |                     |
-| [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch |                     |
-| [MiriamButt](/MiriamButt)                             |                         |                           |                   |                  |                     |
-| [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch |                     |
-| [CleoCondoravdi](/CleoCondoravdi)                     |                         |                           |                   |                  |                     |
-| [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch |                     |
-| [HelgeDyvik](/HelgeDyvik)                             |                         |                           |                   |                  |                     |
-| [JanHajič](/JanHaji%C4%8D)                            |                         |                           |                   |                  |                     |
-| [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                  |                     |
-| Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch |                     |
-| [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch |                     |
-| [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch |                     |
-| [JoakimNivre](/JoakimNivre)                           |                         |                           |                   |                  |                     |
-| [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch | allergic to seafood |
-| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  |                   |                  |                     |
-| [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                  |                     |
-| [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch |                     |
+|                                                       |                         |                           |                   |                      |                     |
+|-------------------------------------------------------|-------------------------|---------------------------|-------------------|----------------------|---------------------|
+| **Name**                                              | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**        | **Preferences**     |
+| [EmilyBender](EmilyBender)                            | Sunday, 08:45 (KL1141)  | Friday, 06:30 (KL1140)    | Sunday, dinner    | Wednesday, lunch     |                     |
+| [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch     |                     |
+| [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                     |
+| [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                     |
+| [CleoCondoravdi](/CleoCondoravdi)                     |                         |                           |                   |                      |                     |
+| [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     |                     |
+| [HelgeDyvik](/HelgeDyvik)                             |                         |                           | Sunday, dinner    | Wednesday, lunch     |                     |
+| [JanHajič](/JanHaji%C4%8D)                            |                         |                           |                   |                      |                     |
+| [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                     |
+| Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                     |
+| [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                     |
+| [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                     |
+| [JoakimNivre](/JoakimNivre)                           |                         |                           | Sunday, dinner    | Wednesday, lunch     |                     |
+| [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood |
+| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  |                   |                      |                     |
+| [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                     |
+| [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                     |
 
 # Readings
 
