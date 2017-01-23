@@ -14,7 +14,6 @@ Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 | [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch     |                     |
 | [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                     |
 | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                     |
-| [CleoCondoravdi](/CleoCondoravdi)                     |                         |                           |                   |                      |                     |
 | [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     |                     |
 | [HelgeDyvik](/HelgeDyvik)                             |                         |                           | Sunday, dinner    | Wednesday, lunch     |                     |
 | [JanHajič](/JanHaji%C4%8D)                            | Sunday                  | Wednesday                 |                   | Wednesday, breakfast |                     |
