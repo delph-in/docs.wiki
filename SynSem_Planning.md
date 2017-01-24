@@ -44,6 +44,9 @@ those arriving on Sunday already.
 | その 試験 は 思った より やさしかった。                                                              | [EmilyBender](EmilyBender)                     |
 | Which problem would a greater man than John have liked to solve?                                     | [HelgeDyvik](/HelgeDyvik)                      |
 
+\|\| It was Mary who solved the problem.
+\|\| [JoakimNivre](/JoakimNivre)
+
 IGT for non-English sentences:
 
     その  試験   は   思った    より  やさしかった。
@@ -74,3 +77,11 @@ IGT for non-English sentences:
 -   A van Cranenburgh, R Bod [A Data-Oriented Model of Literary
     Language](https://arxiv.org/pdf/1701.03329.pdf), EACL2017
     \[[GosseBouma](/GosseBouma)\]
+
+-   William Croft, Dawn Nordquist, Katherine Looney and Michael
+    Regan. 2017. [Linguistic Typology meets Universal
+    Dependencies](http://ceur-ws.org/Vol-1779/05croft.pdf). In
+    *Proceedings of the 15th International Workshop on Treebanks and
+    Linguistic Theories (TLT15)*, 63-75.
+
+URL: <http://ceur-ws.org/Vol-1779/05croft.pdf>
