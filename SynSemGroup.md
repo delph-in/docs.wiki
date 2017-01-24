@@ -12,13 +12,13 @@
 
 -   [HelgeDyvik](/HelgeDyvik)
 
--   [JanHajič](/JanHaji%C4%8D)
-
 -   [MurhafFares](/MurhafFares)
 
 -   Dan Flickinger
 
 -   [MatthewGotham](MatthewGotham)
+
+-   [JanHajič](/JanHaji%C4%8D)
 
 -   [DagHaug](/DagHaug)
 
