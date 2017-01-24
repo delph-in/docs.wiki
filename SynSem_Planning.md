@@ -44,4 +44,11 @@ those arriving on Sunday already.
 | その 試験 は 思った より やさしかった。                                                              | [EmilyBender](EmilyBender)                     |
 | Which problem would a greater man than John have liked to solve?                                     | [HelgeDyvik](/HelgeDyvik)                      |
 
+IGT for non-English sentences:
+
+    その  試験   は   思った    より  やさしかった。
+    Sono shiken wa  omot-ta   yori yasashikat-ta.
+    DEM  exam   TOP think-PST than easy-PST.
+    `The exam was easier than I thought.' [jpn] Source: Makino & Tsutsui 1986:567
+
 # Readings
