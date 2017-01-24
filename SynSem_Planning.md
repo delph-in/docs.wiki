@@ -70,3 +70,7 @@ IGT for non-English sentences:
     In Ide, N. and J. Pustejovsky (edss). *Handbook of Linguistic
     Annotation Science.* Berlin, Germany: Springer.
     \[[EmilyBender](EmilyBender)\]
+
+-   A van Cranenburgh, R Bod [A Data-Oriented Model of Literary
+    Language](https://arxiv.org/pdf/1701.03329.pdf), EACL2017
+    \[[GosseBouma](/GosseBouma)\]
