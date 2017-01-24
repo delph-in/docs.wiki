@@ -35,5 +35,3 @@
 -   [MarkSteedman](/MarkSteedman)
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
-
--   [EmanueleLapponi](/EmanueleLapponi)
