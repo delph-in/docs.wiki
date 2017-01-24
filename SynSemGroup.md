@@ -18,6 +18,8 @@
 
 -   [MatthewGotham](MatthewGotham)
 
+-   [JanHajic](/JanHajic)
+
 -   [JanHajič](/JanHaji%C4%8D)
 
 -   [DagHaug](/DagHaug)
