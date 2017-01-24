@@ -30,3 +30,10 @@ Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 # Readings
 
 # Sentences
+
+|                                                                                                      |                                                |
+|------------------------------------------------------------------------------------------------------|------------------------------------------------|
+| A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice. | [StephanOepen](StephanOepen)                   |
+| What and where did Mary and her friends eat or drink?                                                | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski) |
+| その 試験 は 思った より やさしかった。                                                              | [EmilyBender](EmilyBender)                     |
+| Which problem would a greater man than John have liked to solve?                                     | [HelgeDyvik](/HelgeDyvik)                      |
