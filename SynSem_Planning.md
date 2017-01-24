@@ -25,7 +25,7 @@ those arriving on Sunday already.
 | Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                         |
 | [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                         |
 | [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                         |
-| [JoakimNivre](/JoakimNivre)                           |                         |                           | Sunday, dinner    | Wednesday, lunch     |                         |
+| [JoakimNivre](/JoakimNivre)                           | Sunday, 16:30 (SK491)   | Wednesday, 16:00 (SK882)  | Sunday, dinner    | Wednesday, lunch     |                         |
 | [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood     |
 | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     |                         |
 | [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                         |
