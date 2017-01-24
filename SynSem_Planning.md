@@ -19,7 +19,7 @@ those arriving on Sunday already.
 | [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                         |
 | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                         |
 | [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     |                         |
-| [HelgeDyvik](/HelgeDyvik)                             |                         |                           | Sunday, dinner    | Wednesday, lunch     |                         |
+| [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday                 | Sunday, dinner    | Wednesday, lunch     |                         |
 | [JanHajič](/JanHaji%C4%8D)                            | Sunday                  | Wednesday                 |                   | Wednesday, breakfast |                         |
 | [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                         |
 | Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                         |
