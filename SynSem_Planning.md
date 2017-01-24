@@ -52,3 +52,21 @@ IGT for non-English sentences:
     `The exam was easier than I thought.' [jpn] Source: Makino & Tsutsui 1986:567
 
 # Readings
+
+-   Bender, E.M., D. Flickinger, S. Oepen, W. Packard, and A. Copestake
+    (2015). [Layers of Interpretation: On Grammar and
+    Compositionality](http://aclweb.org/anthology/W/W15/W15-0128.pdf).
+    In *Proceedings of the 11th International Conference on
+    Computational Semantics*. London, UK. pp. 239–249.
+    \[[EmilyBender](EmilyBender)\]
+
+-   Champollion, L. (2016). *Ten Men and Women Got Married Today. Noun
+    Coordination and the Intersective Theory of Conjunction.* Journal of
+    Semantics 33(3). \[[AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)\]
+
+-   Flickinger, D., S. Oepen and E.M. Bender (In Press). [Sustainable
+    Development and Refinement of Complex Linguistic Annotations at
+    Scale](http://www.mn.uio.no/ifi/english/people/aca/oe/handbook.pdf).
+    In Ide, N. and J. Pustejovsky (edss). *Handbook of Linguistic
+    Annotation Science.* Berlin, Germany: Springer.
+    \[[EmilyBender](EmilyBender)\]
