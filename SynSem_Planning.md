@@ -31,9 +31,9 @@ those arriving on Sunday already.
 | [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                     |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                     |
 
-# Schedule
+# Transportation
 
-# Readings
+# Schedule
 
 # Sentences
 
@@ -43,3 +43,5 @@ those arriving on Sunday already.
 | What and where did Mary and her friends eat or drink?                                                | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski) |
 | その 試験 は 思った より やさしかった。                                                              | [EmilyBender](EmilyBender)                     |
 | Which problem would a greater man than John have liked to solve?                                     | [HelgeDyvik](/HelgeDyvik)                      |
+
+# Readings
