@@ -14,7 +14,7 @@ those arriving on Sunday already.
 |                                                       |                         |                           |                   |                      |                         |
 |-------------------------------------------------------|-------------------------|---------------------------|-------------------|----------------------|-------------------------|
 | **Name**                                              | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**        | **Preferences**         |
-| [EmilyBender](EmilyBender)                            | Sunday, 08:45 (KL1141)  | Friday, 06:30 (KL1140)    | Sunday, dinner    | Wednesday, lunch     | No invertebrate seafood |
+| [EmilyBender](EmilyBender)                            | Sunday, 11:55 (DL9268)  | Friday, 06:30 (DL9285)    | Sunday, dinner    | Wednesday, lunch     | No invertebrate seafood |
 | [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch     |                         |
 | [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                         |
 | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                         |
