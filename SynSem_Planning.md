@@ -5,6 +5,10 @@ all-hands [SynSem](SynSem) meeting, from Monday, February 6, to
 Wednesday, February 8. The meeting will be hosted at [Lyseby
 Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 
+The programme will start at 10:00 in the morning of February 6, but
+there will be a social dinner (probably starting at 19:00 or 19:30) for
+those arriving on Sunday already.
+
 # Participants
 
 |                                                       |                         |                           |                   |                      |                     |
@@ -26,6 +30,8 @@ Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  |                   |                      |                     |
 | [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                     |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                     |
+
+# Schedule
 
 # Readings
 
