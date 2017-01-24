@@ -43,9 +43,7 @@ those arriving on Sunday already.
 | What and where did Mary and her friends eat or drink?                                                | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski) |
 | その 試験 は 思った より やさしかった。                                                              | [EmilyBender](EmilyBender)                     |
 | Which problem would a greater man than John have liked to solve?                                     | [HelgeDyvik](/HelgeDyvik)                      |
-
-\|\| It was Mary who solved the problem.
-\|\| [JoakimNivre](/JoakimNivre)
+| It was Mary who solved the problem.                                                                  |  [JoakimNivre](/JoakimNivre)                   |
 
 IGT for non-English sentences:
 
@@ -83,5 +81,3 @@ IGT for non-English sentences:
     Dependencies](http://ceur-ws.org/Vol-1779/05croft.pdf). In
     *Proceedings of the 15th International Workshop on Treebanks and
     Linguistic Theories (TLT15)*, 63-75.
-
-URL: <http://ceur-ws.org/Vol-1779/05croft.pdf>
