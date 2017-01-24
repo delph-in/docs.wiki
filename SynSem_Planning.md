@@ -27,7 +27,7 @@ those arriving on Sunday already.
 | [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                     |
 | [JoakimNivre](/JoakimNivre)                           |                         |                           | Sunday, dinner    | Wednesday, lunch     |                     |
 | [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood |
-| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  |                   |                      |                     |
+| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     |                     |
 | [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                     |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                     |
 
