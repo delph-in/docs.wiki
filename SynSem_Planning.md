@@ -45,6 +45,7 @@ those arriving on Sunday already.
 | Which problem would a greater man than John have liked to solve?                                                                                        | [HelgeDyvik](/HelgeDyvik)                             |
 | It was Mary who solved the problem.                                                                                                                     |  [JoakimNivre](/JoakimNivre)                          |
 | It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
+| Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [DanFlickinger](DanFlickinger)                        |
 
 IGT for non-English sentences:
 
@@ -101,3 +102,9 @@ IGT for non-English sentences:
     *Proceedings of the 15th International Workshop on Treebanks and
     Linguistic Theories (TLT15)*, pp. 63-75.
     \[[JoakimNivre](/JoakimNivre)\]
+
+-   Copestake, A. (2009). Slacker Semantics. Why Superficiality,
+    Dependency and Avoidance of Commitment Can be the Right Way to Go.
+    In *Proceedings of the 12th Meeting of the European Association for
+    Computational Linguistics*, pp. 1–9. Athens, Greece.
+    \[[DanFlickinger](DanFlickinger)\]
