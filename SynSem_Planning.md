@@ -37,13 +37,14 @@ those arriving on Sunday already.
 
 # Sentences
 
-|                                                                                                      |                                                |
-|------------------------------------------------------------------------------------------------------|------------------------------------------------|
-| A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice. | [StephanOepen](StephanOepen)                   |
-| What and where did Mary and her friends eat or drink?                                                | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski) |
-| その 試験 は 思った より やさしかった。                                                              | [EmilyBender](EmilyBender)                     |
-| Which problem would a greater man than John have liked to solve?                                     | [HelgeDyvik](/HelgeDyvik)                      |
-| It was Mary who solved the problem.                                                                  |  [JoakimNivre](/JoakimNivre)                   |
+|                                                                                                                                                         |                                                       |
+|---------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice.                                                    | [StephanOepen](StephanOepen)                          |
+| What and where did Mary and her friends eat or drink?                                                                                                   | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        |
+| その 試験 は 思った より やさしかった。                                                                                                                 | [EmilyBender](EmilyBender)                            |
+| Which problem would a greater man than John have liked to solve?                                                                                        | [HelgeDyvik](/HelgeDyvik)                             |
+| It was Mary who solved the problem.                                                                                                                     |  [JoakimNivre](/JoakimNivre)                          |
+| It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
 
 IGT for non-English sentences:
 
@@ -58,12 +59,24 @@ IGT for non-English sentences:
     (2015). [Layers of Interpretation: On Grammar and
     Compositionality](http://aclweb.org/anthology/W/W15/W15-0128.pdf).
     In *Proceedings of the 11th International Conference on
-    Computational Semantics*. London, UK. pp. 239–249.
+    Computational Semantics*, pp. 239–249. London, UK.
     \[[EmilyBender](EmilyBender)\]
 
 -   Champollion, L. (2016). *Ten Men and Women Got Married Today. Noun
     Coordination and the Intersective Theory of Conjunction.* Journal of
     Semantics 33(3). \[[AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)\]
+
+-   Chatzikyriakidis, S., and Z. Luo (2014). *[Natural Language
+    Inference in
+    Coq.](https://www.cs.rhul.ac.uk/home/zhaohui/JOLLIAuthor.pdf)*
+    Journal of Logic, Language and Information, 23(4).
+    \[[StergiosChatzikyriakidis](/StergiosChatzikyriakidis)\]
+
+-   Cooper, R., S. Dobnik, S. Lappin, and S. Larsson (2015).
+    *[Probabilistic Type Theory and Natural Language
+    Semantics](http://csli-lilt.stanford.edu/ojs/index.php/LiLT/article/view/53/41)*.
+    Linguistic Issues in Language Technology 10, pp. 1–43.
+    \[[StergiosChatzikyriakidis](/StergiosChatzikyriakidis)\]
 
 -   Flickinger, D., S. Oepen and E.M. Bender (In Press). [Sustainable
     Development and Refinement of Complex Linguistic Annotations at
@@ -72,12 +85,19 @@ IGT for non-English sentences:
     Annotation Science.* Berlin, Germany: Springer.
     \[[EmilyBender](EmilyBender)\]
 
--   A van Cranenburgh, R Bod [A Data-Oriented Model of Literary
-    Language](https://arxiv.org/pdf/1701.03329.pdf), EACL2017
+-   Han Lau, J., A. Clark, and S. Lappin (2016). *[Grammaticality,
+    Acceptability, and Probability: A Probabilistic View of Linguistic
+    Knowledge](http://clasp.gu.se/digitalAssets/1608/1608538_lau-clark-lappin2016_cognitive_science.pdf)*.
+    Cognitive Science.
+    \[[StergiosChatzikyriakidis](/StergiosChatzikyriakidis)\]
+
+-   van Cranenburgh, A., and R. Bod (2017). [A Data-Oriented Model of
+    Literary Language](https://arxiv.org/pdf/1701.03329.pdf). EACL2017
     \[[GosseBouma](/GosseBouma)\]
 
--   William Croft, Dawn Nordquist, Katherine Looney and Michael
-    Regan. 2017. [Linguistic Typology meets Universal
+-   Croft, W., D. Nordquist, K. Looney, and M. Regan (2017). [Linguistic
+    Typology meets Universal
     Dependencies](http://ceur-ws.org/Vol-1779/05croft.pdf). In
     *Proceedings of the 15th International Workshop on Treebanks and
-    Linguistic Theories (TLT15)*, 63-75.
+    Linguistic Theories (TLT15)*, pp. 63-75.
+    \[[JoakimNivre](/JoakimNivre)\]
