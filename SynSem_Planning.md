@@ -63,6 +63,16 @@ IGT for non-English sentences:
     Computational Semantics*, pp. 239–249. London, UK.
     \[[EmilyBender](EmilyBender)\]
 
+-   Bresnan, J. (2016). *[Linguistics: The Garden and the
+    Bush](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00260)*.
+    Computational Linguistics 42(4), pp. 599–617.
+    \[[StephanOepen](StephanOepen)\]
+
+-   Bos, J. (2016). *[Expressive Power of Abstract Meaning
+    Representation](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00257)*.
+    Computational Linguistics 42(3), pp. 527–535.
+    \[[StephanOepen](StephanOepen)\]
+
 -   Champollion, L. (2016). *Ten Men and Women Got Married Today. Noun
     Coordination and the Intersective Theory of Conjunction.* Journal of
     Semantics 33(3). \[[AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)\]
