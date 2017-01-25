@@ -46,6 +46,7 @@ those arriving on Sunday already.
 | It was Mary who solved the problem.                                                                                                                     |  [JoakimNivre](/JoakimNivre)                          |
 | It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
 | Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [DanFlickinger](DanFlickinger)                        |
+| They are as dependent on government contracts for winning votes as their industrial and military colleagues are for profit and prestige, respectively.  | [MatthewGotham](MatthewGotham)                        |
 
 IGT for non-English sentences:
 
