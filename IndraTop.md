@@ -76,3 +76,11 @@ HPSG-based Indonesian Resource Grammar
 of the Grammar Engineering Across Frameworks (GEAF) Workshop, 53rd
 Annual Meeting of the ACL and 7th IJCNLP, pages 9–16, Beijing, China,
 July 26-31, 2015.
+
+Moeljadi, David, Francis Bond, and Luís Morgado da Costa (2016) [Basic
+copula clauses in
+Indonesian](http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2016/headlex2016-mbm.pdf).
+In [Proceedings of the Joint 2016 Conference on Head-driven Phrase
+Structure Grammar and Lexical Functional
+Grammar](https://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2016/),
+pages 442–456, Warsaw, Poland.
