@@ -46,6 +46,7 @@ those arriving on Sunday already.
 | It was Mary who solved the problem.                                                                                                                     |  [JoakimNivre](/JoakimNivre)                          |
 | It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
 | Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [DanFlickinger](DanFlickinger)                        |
+| The linguist and philosopher tried to talk to me and my wife.                                                                                           | [MaryDalrymple](/MaryDalrymple)                       |
 
 IGT for non-English sentences:
 
@@ -101,6 +102,12 @@ IGT for non-English sentences:
     Knowledge](http://clasp.gu.se/digitalAssets/1608/1608538_lau-clark-lappin2016_cognitive_science.pdf)*.
     Cognitive Science.
     \[[StergiosChatzikyriakidis](/StergiosChatzikyriakidis)\]
+
+-   Partee, B.H. (2014). *[A Brief History of the Syntax-Semantics
+    Interface in Western Formal
+    Linguistics.](http://semantics-syntax.ut.ac.ir/downloads/BHPartee.SS1(1)I.2014.pdf)*
+    Semantics-Syntax Interface 1(1), pp. 1–20.
+    \[[MaryDalrymple](/MaryDalrymple)\]
 
 -   van Cranenburgh, A., and R. Bod (2017). [A Data-Oriented Model of
     Literary Language](https://arxiv.org/pdf/1701.03329.pdf). EACL2017
