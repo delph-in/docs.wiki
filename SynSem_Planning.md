@@ -11,25 +11,25 @@ those arriving on Sunday already.
 
 # Participants
 
-|                                                       |                         |                           |                   |                      |                         |
-|-------------------------------------------------------|-------------------------|---------------------------|-------------------|----------------------|-------------------------|
-| **Name**                                              | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**        | **Preferences**         |
-| [EmilyBender](EmilyBender)                            | Sunday, 11:55 (DL9268)  | Friday, 06:30 (DL9285)    | Sunday, dinner    | Wednesday, lunch     | No invertebrate seafood |
-| [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch     |                         |
-| [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                         |
-| [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                         |
-| [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     |                         |
-| [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday                 | Sunday, dinner    | Wednesday, lunch     |                         |
-| [JanHajič](/JanHaji%C4%8D)                            | Sunday                  | Wednesday                 |                   | Wednesday, breakfast |                         |
-| [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                         |
-| Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                         |
-| [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                         |
-| [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                         |
-| [JoakimNivre](/JoakimNivre)                           | Sunday, 16:30 (SK491)   | Wednesday, 16:00 (SK882)  | Sunday, dinner    | Wednesday, lunch     |                         |
-| [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood     |
-| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     |                         |
-| [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                         |
-| [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                         |
+|                                                       |                         |                           |                   |                      |                          |
+|-------------------------------------------------------|-------------------------|---------------------------|-------------------|----------------------|--------------------------|
+| **Name**                                              | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**        | **Preferences**          |
+| [EmilyBender](EmilyBender)                            | Sunday, 11:55 (DL9268)  | Friday, 06:30 (DL9285)    | Sunday, dinner    | Wednesday, lunch     | no invertebrate seafood  |
+| [GosseBouma](/GosseBouma)                             | Sunday, 20:50 (SK828)   | Wednesday, 16:20 (SK4745) | Monday, breakfast | Wednesday, lunch     |                          |
+| [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                          |
+| [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                          |
+| [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     | gluten-free, no red meat |
+| [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday                 | Sunday, dinner    | Wednesday, lunch     |                          |
+| [JanHajič](/JanHaji%C4%8D)                            | Sunday                  | Wednesday                 |                   | Wednesday, breakfast |                          |
+| [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                          |
+| Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                          |
+| [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
+| [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
+| [JoakimNivre](/JoakimNivre)                           | Sunday, 16:30 (SK491)   | Wednesday, 16:00 (SK882)  | Sunday, dinner    | Wednesday, lunch     |                          |
+| [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood      |
+| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     |                          |
+| [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                          |
+| [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                          |
 
 # Transportation
 
