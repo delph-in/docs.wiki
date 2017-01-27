@@ -62,6 +62,14 @@ changes.
     The dogs eat cats.
     Dogs eat cats.
 
+#### Complete Transfer Dictionaries
+
+If you are having trouble loading all the lexicons (some are commented
+out by default), increase the value of freezer-megabytes in
+jaen/ace/config.tdl and recompile the transfer grammar.
+
+    freezer-megabytes := 1024.
+
 ## underspecified generation
 
 The subsumption check of ACE has two different version: grammar-internal
