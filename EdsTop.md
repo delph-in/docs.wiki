@@ -55,8 +55,12 @@ dependencies in [Task 8](http://sdp.delph-in.net/2014/) and [Task
 Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval Conferences,
 respectively. EDS-derived bi-lexical semantic dependencies continue to
 be used for data-driven semantic parsing work beyond SemEval 2015, and
-the [full SDP data sets](http://sdp.delph-in.net) are becoming publicly
-available through the Linguistic Data Consortium (LDC) in early 2016.
+the [full SDP data sets](http://sdp.delph-in.net) have been publicly
+available through the Linguistic Data Consortium (LDC) since early 2016.
+A structural comparison of EDS to bi-lexical semantic dependencies, on
+the one hand, and Abstract Meaning Representation, on the other hand, is
+provided by [Kuhlmann & Oepen
+(2016)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00268).
 
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
