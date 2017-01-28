@@ -57,9 +57,10 @@ IGT for non-English sentences:
 
 # Selected readings
 
--   Champollion, L. (2016). *<https://doi.org/10.1093/jos/ffv008>\|Ten
-    Men and Women Got Married Today. Noun Coordination and the
-    Intersective Theory of Conjunction.* Journal of Semantics 33(3).
+-   Champollion, L. (2016). *[Ten Men and Women Got Married Today. Noun
+    Coordination and the Intersective Theory of
+    Conjunction.](https://doi.org/10.1093/jos/ffv008)* Journal of
+    Semantics 33(3).
 
 -   Han Lau, J., A. Clark, and S. Lappin (2016). *[Grammaticality,
     Acceptability, and Probability: A Probabilistic View of Linguistic
