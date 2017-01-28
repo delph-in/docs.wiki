@@ -28,7 +28,7 @@ those arriving on Sunday already.
 | [JoakimNivre](/JoakimNivre)                           | Sunday, 16:30 (SK491)   | Wednesday, 16:00 (SK882)  | Sunday, dinner    | Wednesday, lunch     |                          |
 | [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood      |
 | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     |                          |
-| [MarkSteedman](/MarkSteedman)                         |                         |                           |                   |                      |                          |
+| [MarkSteedman](/MarkSteedman)                         | Sunday, 16:25           | Tuesday, 17:25            | Sunday, dinner    | Tuesday, lunch       |                          |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                          |
 
 # Transportation
@@ -54,6 +54,26 @@ IGT for non-English sentences:
     Sono shiken wa  omot-ta   yori yasashikat-ta.
     DEM  exam   TOP think-PST than easy-PST.
     `The exam was easier than I thought.' [jpn] Source: Makino & Tsutsui 1986:567
+
+= Selected readings =
+
+-   Champollion, L. (2016). <https://doi.org/10.1093/jos/ffv008>*Ten Men
+    and Women Got Married Today. Noun Coordination and the Intersective
+    Theory of Conjunction.* Journal of Semantics 33(3).
+
+-   Han Lau, J., A. Clark, and S. Lappin (2016). *[Grammaticality,
+    Acceptability, and Probability: A Probabilistic View of Linguistic
+    Knowledge](http://clasp.gu.se/digitalAssets/1608/1608538_lau-clark-lappin2016_cognitive_science.pdf)*.
+    Cognitive Science.
+
+-   van Cranenburgh, A., and R. Bod (2017). [A Data-Oriented Model of
+    Literary Language](https://arxiv.org/pdf/1701.03329.pdf). EACL2017
+
+-   Croft, W., D. Nordquist, K. Looney, and M. Regan (2017). [Linguistic
+    Typology meets Universal
+    Dependencies](http://ceur-ws.org/Vol-1779/05croft.pdf). In
+    *Proceedings of the 15th International Workshop on Treebanks and
+    Linguistic Theories (TLT15)*, pp. 63-75.
 
 # Readings
 
