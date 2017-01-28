@@ -55,7 +55,7 @@ IGT for non-English sentences:
     DEM  exam   TOP think-PST than easy-PST.
     `The exam was easier than I thought.' [jpn] Source: Makino & Tsutsui 1986:567
 
-= Selected readings =
+# Selected readings
 
 -   Champollion, L. (2016). <https://doi.org/10.1093/jos/ffv008>*Ten Men
     and Women Got Married Today. Noun Coordination and the Intersective
