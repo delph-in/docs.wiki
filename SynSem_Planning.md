@@ -22,7 +22,7 @@ those arriving on Sunday already.
 | [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday                 | Sunday, dinner    | Wednesday, lunch     |                          |
 | [JanHajič](/JanHaji%C4%8D)                            | Sunday, 16:25 (KL1147)  | Wednesday, 09:30 (DY1502) |                   | Wednesday, breakfast |                          |
 | [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                          |
-| Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                          |
+| Dan Flickinger                                        | Sunday, 15:40 (SK4608)  | Friday                    | Sunday, dinner    | Wednesday, lunch     |                          |
 | [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
 | [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
 | [JoakimNivre](/JoakimNivre)                           | Sunday, 16:30 (SK491)   | Wednesday, 16:00 (SK882)  | Sunday, dinner    | Wednesday, lunch     |                          |
