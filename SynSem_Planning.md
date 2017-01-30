@@ -20,7 +20,7 @@ those arriving on Sunday already.
 | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                          |
 | [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     | gluten-free, no red meat |
 | [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday                 | Sunday, dinner    | Wednesday, lunch     |                          |
-| [JanHajič](/JanHaji%C4%8D)                            | Sunday                  | Wednesday                 |                   | Wednesday, breakfast |                          |
+| [JanHajič](/JanHaji%C4%8D)                            | Sunday, 16:25 (KL1147)  | Wednesday, 09:30 (DY1502) |                   | Wednesday, breakfast |                          |
 | [MurhafFares](/MurhafFares)                           | —                       | —                         |                   |                      |                          |
 | Dan Flickinger                                        | Sunday, 15:40 (SK4608)  |                           | Sunday, dinner    | Wednesday, lunch     |                          |
 | [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
