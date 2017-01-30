@@ -37,18 +37,17 @@ those arriving on Sunday already.
 
 # Sentences
 
-|                                                                                                                                                         |                                                       |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice.                                                    | [StephanOepen](StephanOepen)                          |
-| What and where did Mary and her friends eat or drink?                                                                                                   | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        |
-| その 試験 は 思った より やさしかった。                                                                                                                 | [EmilyBender](EmilyBender)                            |
-| Which problem would a greater man than John have liked to solve?                                                                                        | [HelgeDyvik](/HelgeDyvik)                             |
-| It was Mary who solved the problem.                                                                                                                     |  [JoakimNivre](/JoakimNivre)                          |
-| It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
-| Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [DanFlickinger](DanFlickinger)                        |
-| The linguist and philosopher tried to talk to me and my wife.                                                                                           | [MaryDalrymple](/MaryDalrymple)                       |
+|     |                                                                                                                                                         |                                                       |
+|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| \#1 | The linguist and philosopher tried to talk to me and my wife.                                                                                           | [MaryDalrymple](/MaryDalrymple)                       |
+| \#2 | What and where did Mary and her friends eat or drink?                                                                                                   | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        |
+| \#3 | Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [DanFlickinger](DanFlickinger)                        |
+| \#4 | A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice.                                                    | [StephanOepen](StephanOepen)                          |
+| \#5 | Which problem would a greater man than John have liked to solve?                                                                                        | [HelgeDyvik](/HelgeDyvik)                             |
+| \#6 | It was Mary who solved the problem.                                                                                                                     |  [JoakimNivre](/JoakimNivre)                          |
+| \#7 | It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
 
-IGT for non-English sentences:
+Non-English sentence \[[EmilyBender](EmilyBender)\]
 
     その  試験   は   思った    より  やさしかった。
     Sono shiken wa  omot-ta   yori yasashikat-ta.
