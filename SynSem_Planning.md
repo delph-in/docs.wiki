@@ -6,8 +6,8 @@ Wednesday, February 8. The meeting will be hosted at [Lyseby
 Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 
 The programme will start at 10:00 in the morning of February 6, but
-there will be a social dinner (probably starting at 19:00 or 19:30) for
-those arriving on Sunday already.
+there will be a social dinner (probably starting at 19:30) for those
+arriving early enough on Sunday evening.
 
 # Participants
 
@@ -72,9 +72,9 @@ At the *Voksenkollen* stop you leave the platform in the direction
 train, and slightly right again onto the countryside road that runs past
 the T-bane stop. There are signs towards *Lysebu hotell* at the road,
 and after walking around a gentle curve and past the *Lysebu* bus stop,
-you turn right onto an even smaller, dead-end road towards the hotel. In
-case you want to look for on-line assistance, the address of the hotel
-is *[Lysebuveien 12, 0790
+one turns right onto an even smaller, dead-end road towards the hotel.
+In case you want to look for on-line assistance, the address of the
+hotel is *[Lysebuveien 12, 0790
 Oslo](https://www.google.no/maps/place/Lysebuveien+12,+0790+Oslo/@59.9784574,10.6575152,17z/data=!4m5!3m4!1s0x4641729aba77cc3d:0xe21c2196e2d0294!8m2!3d59.9772362!4d10.6555089?hl=en)*.
 
 *[Voksenkollen](https://en.wikipedia.org/wiki/Voksenkollen_%28station%29)*
@@ -82,9 +82,51 @@ is situated many hundred meters above Oslo and well beyond the bounds of
 civilization; please prepare adequately for your trip and observe the
 [mountain code](https://english.dnt.no/the-norwegian-mountain-code/). In
 case of an emergency (or other needs for assistance), please call
-Stephan at +47 4546 6632.
+Stephan at +47 4546 6632.
 
 # Schedule
+
+There will be five basic types of programme elements: (a) plenary
+discussion of ‘grand’ research questions; (b) an [open
+space](http://www.mindviewinc.com/Conferences/OpenSpaces.html)
+experiment; (c) two parallel reading groups; (d) contrastive
+syntactico-semantic analysis of nominated sentences; and (e) social and
+‘downtime’ activities. While we suggest an outline below, we expect that
+the group will be free to collaboratively adjust and re-prioritize as we
+see fit.
+
+|                        |       |                                                        |
+|:----------------------:|:-----:|:------------------------------------------------------:|
+| **Monday, February 6** |       |                                                        |
+|         10:00          | 11:00 | Round-the-Table Introductions & Expectation Management |
+|         11:00          | 12:30 |    Keeping me Awake at Night: Gosse, Miriam, Joakim    |
+|         12:30          | 13:30 |                         Lunch                          |
+|         13:30          | 14:30 |             Excursion into the Wilderness              |
+|         14:30          | 16:30 |  Sleepless Curious Minds: Emily, Jan, Mary, Stergios   |
+|         16:30          | 17:00 |                         Coffee                         |
+|         17:00          | 18:00 |                Open Space Preparations                 |
+|         18:00          | 18:30 |            Sentence \#4 (Maybe Over Drinks)            |
+
+|                         |       |                                                              |
+|:-----------------------:|:-----:|:------------------------------------------------------------:|
+| **Tuesday, February 7** |       |                                                              |
+|          09:30          | 10:30 |                Awake at Night: Mark, Matthew                 |
+|          10:30          | 11:00 |                            Coffee                            |
+|          11:00          | 12:00 | Readings Groups: Croft et al. (2017); van Cranenburgh (2017) |
+|          12:00          | 13:00 |                            Lunch                             |
+|          13:00          | 14:00 |                       More Wilderness                        |
+|          14:00          | 15:30 |                          Open Space                          |
+|          15:30          | 16:00 |              Sentence \#5 (Over Coffee & Fruit)              |
+|          16:00          | 17:00 |  Reading Groups: Champollion (2016); Han Lau et al. (2016)   |
+|          17:00          | 18:00 |            Researchers Rarely Sleep: Adam, Helge             |
+|          18:00          | 18:30 |                     Wrapping Up the Day                      |
+
+|                           |       |                                                     |
+|:-------------------------:|:-----:|:---------------------------------------------------:|
+| **Wednesday, February 8** |       |                                                     |
+|           09:30           | 11:30 | Sleepless for a Full Year: Dag, Dan, Lilja, Stephan |
+|           11:30           | 12:30 |        Moving On: Plans for [SynSem](SynSem)        |
+|           12:30           | 13:30 |                        Lunch                        |
 
 # Sentences
 
