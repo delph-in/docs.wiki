@@ -6,8 +6,8 @@ Wednesday, February 8. The meeting will be hosted at [Lyseby
 Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 
 The programme will start at 10:00 in the morning of February 6, but
-there will be a social dinner (probably starting at 19:30) for those
-arriving early enough on Sunday evening.
+there will be a social dinner (starting at 19:30) for those arriving
+early enough on Sunday evening.
 
 # Participants
 
