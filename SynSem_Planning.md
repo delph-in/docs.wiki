@@ -26,7 +26,7 @@ early enough on Sunday evening.
 | [DagHaug](/DagHaug)                                   | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
 | [JoakimNivre](/JoakimNivre)                           | Sunday, 16:30 (SK491)   | Wednesday, 16:00 (SK882)  | Sunday, dinner    | Wednesday, lunch     |                          |
 | [StephanOepen](StephanOepen)                          | —                       | —                         | Sunday, dinner    | Wednesday, lunch     | allergic to seafood      |
-| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     |                          |
+| [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        | Sunday, 12:35 (DY1021)  | Thursday, 11:00 (DY1020)  | Sunday, dinner    | Wednesday, lunch     | no red meat              |
 | [MarkSteedman](/MarkSteedman)                         | Sunday, 16:25 (KL1147)  | Tuesday, 17:25 (KL1148)   | Sunday, dinner    | Tuesday, lunch       |                          |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                          |
 
