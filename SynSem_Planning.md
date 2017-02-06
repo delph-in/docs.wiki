@@ -95,17 +95,17 @@ syntactico-semantic analysis of nominated sentences; and (e) social and
 the group will be free to collaboratively adjust and re-prioritize as we
 see fit.
 
-|                        |       |                                                        |
-|:----------------------:|:-----:|:------------------------------------------------------:|
-| **Monday, February 6** |       |                                                        |
-|         10:00          | 11:00 | Round-the-Table Introductions & Expectation Management |
-|         11:00          | 12:30 |    Keeping me Awake at Night: Gosse, Miriam, Joakim    |
-|         12:30          | 13:30 |                         Lunch                          |
-|         13:30          | 14:30 |             Excursion into the Wilderness              |
-|         14:30          | 16:30 |  Sleepless Curious Minds: Emily, Jan, Mary, Stergios   |
-|         16:30          | 17:00 |                         Coffee                         |
-|         17:00          | 18:00 |                Open Space Preparations                 |
-|         18:00          | 18:30 |            Sentence \#4 (Maybe Over Drinks)            |
+|                        |       |                                                                                                                                                                                                                   |
+|:----------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Monday, February 6** |       |                                                                                                                                                                                                                   |
+|         10:00          | 11:00 |                                                                              Round-the-Table Introductions & Expectation Management                                                                               |
+|         11:00          | 12:30 | Keeping me Awake at Night: [Gosse](http://www.delph-in.net/synsem/planning/gosse.pdf), [Miriam](http://www.delph-in.net/synsem/planning/miriam.pdf), [Joakim](http://www.delph-in.net/synsem/planning/joakim.pdf) |
+|         12:30          | 13:30 |                                                                                                       Lunch                                                                                                       |
+|         13:30          | 14:30 |                                                                                           Excursion into the Wilderness                                                                                           |
+|         14:30          | 16:30 |                                                                                Sleepless Curious Minds: Emily, Jan, Mary, Stergios                                                                                |
+|         16:30          | 17:00 |                                                                                                      Coffee                                                                                                       |
+|         17:00          | 18:00 |                                                                                              Open Space Preparations                                                                                              |
+|         18:00          | 18:30 |                                                                                         Sentence \#4 (Maybe Over Drinks)                                                                                          |
 
 |                         |       |                                                             |
 |:-----------------------:|:-----:|:-----------------------------------------------------------:|
