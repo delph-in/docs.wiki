@@ -110,7 +110,7 @@ see fit.
 |                         |       |                                                             |
 |:-----------------------:|:-----:|:-----------------------------------------------------------:|
 | **Tuesday, February 7** |       |                                                             |
-|          09:30          | 10:30 |                Awake at Night: Mark, Matthew                |
+|          09:30          | 10:30 |                 Awake at Night: Mark, Adam                  |
 |          10:30          | 11:00 |                           Coffee                            |
 |          11:00          | 12:00 | Readings Groups: Croft et al. (2017); Han Lau et al. (2016) |
 |          12:00          | 13:00 |                            Lunch                            |
@@ -118,7 +118,7 @@ see fit.
 |          14:00          | 15:30 |                         Open Space                          |
 |          15:30          | 16:00 |             Sentence \#5 (Over Coffee & Fruit)              |
 |          16:00          | 17:00 | Reading Groups: Champollion (2016); van Cranenburgh (2017)  |
-|          17:00          | 18:00 |            Researchers Rarely Sleep: Adam, Helge            |
+|          17:00          | 18:00 |          Researchers Rarely Sleep: Helge, Matthew           |
 |          18:00          | 18:30 |                     Wrapping Up the Day                     |
 
 |                           |       |                                                     |
