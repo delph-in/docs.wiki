@@ -117,9 +117,9 @@ see fit.
 |          13:00          | 14:00 | More Wilderness ([photos by EMB](https://erbonzo.smugmug.com/Travel/Lysebu-excursion-2/)) |
 |          14:00          | 15:30 |                                        Open Space                                         |
 |          15:30          | 16:00 |                            Sentence \#5 (Over Coffee & Fruit)                             |
-|          16:00          | 17:00 |                Reading Groups: Champollion (2016); van Cranenburgh (2017)                 |
-|          17:00          | 18:00 |                         Researchers Rarely Sleep: Helge, Matthew                          |
-|          18:00          | 18:30 |                                    Wrapping Up the Day                                    |
+|          16:15          | 17:15 |                Reading Groups: Champollion (2016); van Cranenburgh (2017)                 |
+|          17:15          | 18:15 |                         Researchers Rarely Sleep: Helge, Matthew                          |
+|          18:15          | 18:30 |                                    Wrapping Up the Day                                    |
 
 |                           |       |                                                     |
 |:-------------------------:|:-----:|:---------------------------------------------------:|
