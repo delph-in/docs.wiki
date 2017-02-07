@@ -30,6 +30,9 @@ for those arriving early enough on Sunday evening.
 | [MarkSteedman](/MarkSteedman)                         | Sunday, 16:25 (KL1147)  | Tuesday, 17:25 (KL1148)   | Sunday, dinner    | Tuesday, lunch       |                          |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                          |
 
+[Still more photos by
+EMB](https://erbonzo.smugmug.com/Travel/Lysebu-other/)
+
 # Transportation
 
 The hotel is accessible by [public
