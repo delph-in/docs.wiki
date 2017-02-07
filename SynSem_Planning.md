@@ -19,7 +19,7 @@ for those arriving early enough on Sunday evening.
 | [MiriamButt](/MiriamButt)                             | Sunday, 19:00 (LX1216)  | Wednesday, 13:20 (LX1211) | Monday, breakfast | Wednesday, breakfast |                          |
 | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) | —                       | —                         | Sunday, dinner    | Wednesday, lunch     |                          |
 | [MaryDalrymple](/MaryDalrymple)                       | Saturday, 06:50 (TG945) | Thursday, 13:30 (TG955)   | Sunday, dinner    | Wednesday, lunch     | gluten-free, no red meat |
-| [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday                 | Sunday, dinner    | Wednesday, lunch     |                          |
+| [HelgeDyvik](/HelgeDyvik)                             | Sunday                  | Wednesday, 17:00 (SK277)  | Sunday, dinner    | Wednesday, lunch     |                          |
 | [JanHajič](/JanHaji%C4%8D)                            | Sunday, 16:25 (KL1147)  | Wednesday, 09:30 (DY1502) | Sunday, dinner    | Wednesday, breakfast |                          |
 | Dan Flickinger                                        | Sunday, 15:40 (SK4608)  | Friday                    | Sunday, dinner    | Wednesday, lunch     |                          |
 | [MatthewGotham](MatthewGotham)                        | —                       | —                         | Monday, lunch     | Wednesday, lunch     |                          |
@@ -101,25 +101,25 @@ see fit.
 |         10:00          | 11:00 |                                                                              Round-the-Table Introductions & Expectation Management                                                                               |
 |         11:00          | 12:30 | Keeping me Awake at Night: [Gosse](http://www.delph-in.net/synsem/planning/gosse.pdf), [Miriam](http://www.delph-in.net/synsem/planning/miriam.pdf), [Joakim](http://www.delph-in.net/synsem/planning/joakim.pdf) |
 |         12:30          | 13:30 |                                                                                                       Lunch                                                                                                       |
-|         13:30          | 14:30 |                                                    Excursion into the ‘Wilderness’ ([photos by EMB](https://erbonzo.smugmug.com/Travel/Lysebu-I-excursion-I/))                                                    |
+|         13:30          | 14:30 |                                                Excursion into the ‘Wilderness’ ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-I-excursion-I/))                                                |
 |         14:30          | 16:30 |                           Sleepless Curious Minds: [Emily](http://www.delph-in.net/synsem/planning/emily.pdf), Jan, [Mary](http://www.delph-in.net/synsem/planning/mary.pdf), Stergios                            |
 |         16:30          | 17:00 |                                                                                                      Coffee                                                                                                       |
 |         17:00          | 18:00 |                                                                                              Open Space Preparations                                                                                              |
 |         18:00          | 18:30 |                                                                                         Sentence \#4 (Maybe Over Drinks)                                                                                          |
 
-|                         |       |                                                                                           |
-|:-----------------------:|:-----:|:-----------------------------------------------------------------------------------------:|
-| **Tuesday, February 7** |       |                                                                                           |
-|          09:30          | 10:30 |                                Awake at Night: Mark, Adam                                 |
-|          10:30          | 11:00 |                                          Coffee                                           |
-|          11:00          | 12:00 |                Reading Groups: Croft et al. (2017); Han Lau et al. (2016)                 |
-|          12:00          | 13:00 |                                           Lunch                                           |
-|          13:00          | 14:00 | More Wilderness ([photos by EMB](https://erbonzo.smugmug.com/Travel/Lysebu-excursion-2/)) |
-|          14:00          | 15:30 |                                        Open Space                                         |
-|          15:30          | 16:00 |                            Sentence \#5 (Over Coffee & Fruit)                             |
-|          16:15          | 17:15 |                Reading Groups: Champollion (2016); van Cranenburgh (2017)                 |
-|          17:15          | 18:15 |                         Researchers Rarely Sleep: Helge, Matthew                          |
-|          18:15          | 18:30 |                                    Wrapping Up the Day                                    |
+|                         |       |                                                                                                   |
+|:-----------------------:|:-----:|:-------------------------------------------------------------------------------------------------:|
+| **Tuesday, February 7** |       |                                                                                                   |
+|          09:30          | 10:30 |                                    Awake at Night: Mark, Adam                                     |
+|          10:30          | 11:00 |                                              Coffee                                               |
+|          11:00          | 12:00 |                    Reading Groups: Croft et al. (2017); Han Lau et al. (2016)                     |
+|          12:00          | 13:00 |                                               Lunch                                               |
+|          13:00          | 14:00 | More Wilderness ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-excursion-2/)) |
+|          14:00          | 15:30 |                                            Open Space                                             |
+|          15:30          | 16:00 |                                Sentence \#5 (Over Coffee & Fruit)                                 |
+|          16:15          | 17:15 |                    Reading Groups: Champollion (2016); van Cranenburgh (2017)                     |
+|          17:15          | 18:15 |                             Researchers Rarely Sleep: Helge, Matthew                              |
+|          18:15          | 18:30 |                                        Wrapping Up the Day                                        |
 
 |                           |       |                                                     |
 |:-------------------------:|:-----:|:---------------------------------------------------:|
