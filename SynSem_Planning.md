@@ -115,7 +115,7 @@ see fit.
 |          11:00          | 12:00 |                    Reading Groups: Croft et al. (2017); Han Lau et al. (2016)                     |
 |          12:00          | 13:00 |                                               Lunch                                               |
 |          13:00          | 14:00 | More Wilderness ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-excursion-2/)) |
-|          14:00          | 15:30 |                                            Open Space                                             |
+|          14:00          | 15:30 |                   Open Space: [SynSem/LysebuResources](SynSem_LysebuResources)                    |
 |          15:30          | 16:00 |                                Sentence \#5 (Over Coffee & Fruit)                                 |
 |          16:15          | 17:15 |                    Reading Groups: Champollion (2016); van Cranenburgh (2017)                     |
 |          17:15          | 18:15 |  Researchers Rarely Sleep: Helge, [Matthew](http://www.delph-in.net/synsem/planning/matthew.pdf)  |
