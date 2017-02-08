@@ -121,7 +121,7 @@ see fit.
 |          14:00          | 15:30 |                                            Open Space                                             |
 |          15:30          | 16:00 |                                Sentence \#5 (Over Coffee & Fruit)                                 |
 |          16:15          | 17:15 |                    Reading Groups: Champollion (2016); van Cranenburgh (2017)                     |
-|          17:15          | 18:15 |                             Researchers Rarely Sleep: Helge, Matthew                              |
+|          17:15          | 18:15 |  Researchers Rarely Sleep: Helge, [Matthew](http://www.delph-in.net/synsem/planning/matthew.pdf)  |
 |          18:15          | 18:30 |                                        Wrapping Up the Day                                        |
 
 |                           |       |                                                     |
@@ -133,16 +133,16 @@ see fit.
 
 # Sentences
 
-|     |                                                                                                                                                         |                                                          |                                                       |
-|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-------------------------------------------------------|
-| \#1 | The linguist and philosopher tried to talk to me and my wife.                                                                                           | [FGD](http://www.delph-in.net/synsem/planning/fgd/1.svg) | [MaryDalrymple](/MaryDalrymple)                       |
-| \#2 | What and where did Mary and her friends eat or drink?                                                                                                   | [FGD](http://www.delph-in.net/synsem/planning/fgd/2.svg) | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        |
-| \#3 | Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [FGD](http://www.delph-in.net/synsem/planning/fgd/3.svg) | [DanFlickinger](DanFlickinger)                        |
-| \#4 | A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice.                                                    | [FGD](http://www.delph-in.net/synsem/planning/fgd/4.svg) | [StephanOepen](StephanOepen)                          |
-| \#5 | Which problem would a greater man than John have liked to solve?                                                                                        | [FGD](http://www.delph-in.net/synsem/planning/fgd/5.svg) | [HelgeDyvik](/HelgeDyvik)                             |
-| \#6 | It was Mary who solved the problem.                                                                                                                     | [FGD](http://www.delph-in.net/synsem/planning/fgd/6.svg) |  [JoakimNivre](/JoakimNivre)                          |
-| \#7 | It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [FGD](http://www.delph-in.net/synsem/planning/fgd/7.svg) | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
-| \#8 | But Joseph did not.                                                                                                                                     | [FGD](http://www.delph-in.net/synsem/planning/fgd/8.svg) | [JanHajic](/JanHajic)                                 |
+|     |                                                                                                                                                         |                                                                                                                    |                                                       |
+|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| \#1 | The linguist and philosopher tried to talk to me and my wife.                                                                                           | [FGD](http://www.delph-in.net/synsem/planning/fgd/1.svg)                                                           | [MaryDalrymple](/MaryDalrymple)                       |
+| \#2 | What and where did Mary and her friends eat or drink?                                                                                                   | [FGD](http://www.delph-in.net/synsem/planning/fgd/2.svg)                                                           | [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)        |
+| \#3 | Once again, he shook his head, kept his face expressionless and his voice very calm, and had a strongly supported alibi ready.                          | [FGD](http://www.delph-in.net/synsem/planning/fgd/3.svg)                                                           | [DanFlickinger](DanFlickinger)                        |
+| \#4 | A similar technique is almost impossible to apply to other crops, such as cotton, soybeans and rice.                                                    | [FGD](http://www.delph-in.net/synsem/planning/fgd/4.svg), [LFG](http://www.delph-in.net/synsem/planning/lfg/4.pdf) | [StephanOepen](StephanOepen)                          |
+| \#5 | Which problem would a greater man than John have liked to solve?                                                                                        | [FGD](http://www.delph-in.net/synsem/planning/fgd/5.svg), [LFG](http://www.delph-in.net/synsem/planning/lfg/5.pdf) | [HelgeDyvik](/HelgeDyvik)                             |
+| \#6 | It was Mary who solved the problem.                                                                                                                     | [FGD](http://www.delph-in.net/synsem/planning/fgd/6.svg)                                                           |  [JoakimNivre](/JoakimNivre)                          |
+| \#7 | It is the earliest Hemingway work to employ his iceberg theory of writing, in which the underlying meaning is hinted at, rather than explicitly stated. | [FGD](http://www.delph-in.net/synsem/planning/fgd/7.svg)                                                           | [StergiosChatzikyriakidis](/StergiosChatzikyriakidis) |
+| \#8 | But Joseph did not.                                                                                                                                     | [FGD](http://www.delph-in.net/synsem/planning/fgd/8.svg)                                                           | [JanHajic](/JanHajic)                                 |
 
 Non-English sentence \[[EmilyBender](EmilyBender)\]
 
