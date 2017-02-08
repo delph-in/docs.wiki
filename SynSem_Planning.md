@@ -30,9 +30,6 @@ for those arriving early enough on Sunday evening.
 | [MarkSteedman](/MarkSteedman)                         | Sunday, 16:25 (KL1147)  | Tuesday, 17:25 (KL1148)   | Sunday, dinner    | Tuesday, lunch       |                          |
 | [LiljaØvrelid](/Lilja%C3%98vrelid)                    | —                       | —                         | Monday, dinner    | Wednesday, lunch     |                          |
 
-[Still more photos by
-EMB](https://erbonzo.smugmug.com/Travel/Lysebu-other/)
-
 # Transportation
 
 The hotel is accessible by [public
@@ -130,6 +127,9 @@ see fit.
 |           09:30           | 11:30 | Sleepless for a Full Year: Dag, Dan, Lilja, Stephan |
 |           11:30           | 12:30 |        Moving On: Plans for [SynSem](SynSem)        |
 |           12:30           | 13:30 |                        Lunch                        |
+
+[Still more photos by
+EMB](https://erbonzo.smugmug.com/Travel/Lysebu-other/)
 
 # Sentences
 
