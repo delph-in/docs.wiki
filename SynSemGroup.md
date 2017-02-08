@@ -32,6 +32,8 @@
 
 -   [AdamPrzepiórkowski](/AdamPrzepi%C3%B3rkowski)
 
+-   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
+
 -   [PerErikSolberg](/PerErikSolberg)
 
 -   [MarkSteedman](/MarkSteedman)
