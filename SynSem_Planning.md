@@ -1,3 +1,5 @@
+<img src="http://www.delph-in.net/synsem/planning/group.jpg" title="width=800" class="external_image" alt="width=800" />
+
 # Background
 
 This page collects logistical and contentful information on the first
@@ -121,12 +123,12 @@ see fit.
 |          17:15          | 18:15 |  Researchers Rarely Sleep: Helge, [Matthew](http://www.delph-in.net/synsem/planning/matthew.pdf)  |
 |          18:15          | 18:30 |                                        Wrapping Up the Day                                        |
 
-|                           |       |                                                     |
-|:-------------------------:|:-----:|:---------------------------------------------------:|
-| **Wednesday, February 8** |       |                                                     |
-|           09:30           | 11:30 | Sleepless for a Full Year: Dag, Dan, Lilja, Stephan |
-|           11:30           | 12:30 |        Moving On: Plans for [SynSem](SynSem)        |
-|           12:30           | 13:30 |                        Lunch                        |
+|                           |       |                                                                                                       |
+|:-------------------------:|:-----:|:-----------------------------------------------------------------------------------------------------:|
+| **Wednesday, February 8** |       |                                                                                                       |
+|           09:30           | 11:30 | Sleepless for a Full Year: Dag, Dan, Lilja, [Stephan](http://www.delph-in.net/synsem/planning/oe.pdf) |
+|           11:30           | 12:30 |                                 Moving On: Plans for [SynSem](SynSem)                                 |
+|           12:30           | 13:30 |                                                 Lunch                                                 |
 
 [Still more photos by
 EMB](https://erbonzo.smugmug.com/Travel/Lysebu-other/)
