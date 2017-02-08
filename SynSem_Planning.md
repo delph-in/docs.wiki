@@ -1,4 +1,4 @@
-<img src="http://www.delph-in.net/synsem/planning/group.jpg" title="width=800px" class="external_image" alt="width=800px" />
+<img src="http://www.delph-in.net/synsem/planning/group.png" title="width=800" class="external_image" alt="width=800" />
 
 # Background
 
