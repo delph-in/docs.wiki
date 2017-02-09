@@ -18,6 +18,8 @@ DELPH-IN systems and think might be worth sharing, list it here.
     -   A project to develop a new grammar engineering environment for
         working with DELPH-IN style TDL grammars.
 
+-   [LKB](LkbInstallation)
+
 ## Utilities
 
 -   [Converter](http://moin.delph-in.net/ToolsTop/converter.html)
