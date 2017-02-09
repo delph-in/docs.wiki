@@ -97,38 +97,38 @@ syntactico-semantic analysis of nominated sentences; and (e) social and
 the group will be free to collaboratively adjust and re-prioritize as we
 see fit.
 
-|                        |       |                                                                                                                                                                                                                   |
-|:----------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| **Monday, February 6** |       |                                                                                                                                                                                                                   |
-|         10:00          | 11:00 |                                                                              Round-the-Table Introductions & Expectation Management                                                                               |
-|         11:00          | 12:30 | Keeping me Awake at Night: [Gosse](http://www.delph-in.net/synsem/planning/gosse.pdf), [Miriam](http://www.delph-in.net/synsem/planning/miriam.pdf), [Joakim](http://www.delph-in.net/synsem/planning/joakim.pdf) |
-|         12:30          | 13:30 |                                                                                                       Lunch                                                                                                       |
-|         13:30          | 14:30 |                                                Excursion into the ‘Wilderness’ ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-I-excursion-I/))                                                |
-|         14:30          | 16:30 |                           Sleepless Curious Minds: [Emily](http://www.delph-in.net/synsem/planning/emily.pdf), Jan, [Mary](http://www.delph-in.net/synsem/planning/mary.pdf), Stergios                            |
-|         16:30          | 17:00 |                                                                                                      Coffee                                                                                                       |
-|         17:00          | 18:00 |                                                                                              Open Space Preparations                                                                                              |
-|         18:00          | 18:30 |                                                                                         Sentence \#4 (Maybe Over Drinks)                                                                                          |
+|                        |       |                                                                                                                                                                                                                                                                         |
+|:----------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Monday, February 6** |       |                                                                                                                                                                                                                                                                         |
+|         10:00          | 11:00 |                                                                                                         Round-the-Table Introductions & Expectation Management                                                                                                          |
+|         11:00          | 12:30 |                            Keeping me Awake at Night: [Gosse](http://www.delph-in.net/synsem/planning/gosse.pdf), [Miriam](http://www.delph-in.net/synsem/planning/miriam.pdf), [Joakim](http://www.delph-in.net/synsem/planning/joakim.pdf)                            |
+|         12:30          | 13:30 |                                                                                                                                  Lunch                                                                                                                                  |
+|         13:30          | 14:30 |                                                                           Excursion into the ‘Wilderness’ ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-I-excursion-I/))                                                                           |
+|         14:30          | 16:30 | Sleepless Curious Minds: [Emily](http://www.delph-in.net/synsem/planning/emily.pdf), [Jan](http://www.delph-in.net/synsem/planning/jan.pdf), [Mary](http://www.delph-in.net/synsem/planning/mary.pdf), [Stergios](http://www.delph-in.net/synsem/planning/stergios.pdf) |
+|         16:30          | 17:00 |                                                                                                                                 Coffee                                                                                                                                  |
+|         17:00          | 18:00 |                                                                                                                         Open Space Preparations                                                                                                                         |
+|         18:00          | 18:30 |                                                                                                                    Sentence \#4 (Maybe Over Drinks)                                                                                                                     |
 
-|                         |       |                                                                                                   |
-|:-----------------------:|:-----:|:-------------------------------------------------------------------------------------------------:|
-| **Tuesday, February 7** |       |                                                                                                   |
-|          09:30          | 10:30 |                                    Awake at Night: Mark, Adam                                     |
-|          10:30          | 11:00 |                                              Coffee                                               |
-|          11:00          | 12:00 |                    Reading Groups: Croft et al. (2017); Han Lau et al. (2016)                     |
-|          12:00          | 13:00 |                                               Lunch                                               |
-|          13:00          | 14:00 | More Wilderness ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-excursion-2/)) |
-|          14:00          | 15:30 |                   Open Space: [SynSem/LysebuResources](SynSem_LysebuResources)                    |
-|          15:30          | 16:00 |                                Sentence \#5 (Over Coffee & Fruit)                                 |
-|          16:15          | 17:15 |                    Reading Groups: Champollion (2016); van Cranenburgh (2017)                     |
-|          17:15          | 18:15 |  Researchers Rarely Sleep: Helge, [Matthew](http://www.delph-in.net/synsem/planning/matthew.pdf)  |
-|          18:15          | 18:30 |                                        Wrapping Up the Day                                        |
+|                         |       |                                                                                                                                                      |
+|:-----------------------:|:-----:|:----------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Tuesday, February 7** |       |                                                                                                                                                      |
+|          09:30          | 10:30 |                                                              Awake at Night: Mark, Adam                                                              |
+|          10:30          | 11:00 |                                                                        Coffee                                                                        |
+|          11:00          | 12:00 |                                              Reading Groups: Croft et al. (2017); Han Lau et al. (2016)                                              |
+|          12:00          | 13:00 |                                                                        Lunch                                                                         |
+|          13:00          | 14:00 |                          More Wilderness ([Photos by EmilyBender](https://erbonzo.smugmug.com/Travel/Lysebu-excursion-2/))                           |
+|          14:00          | 15:30 |                                             Open Space: [SynSem/LysebuResources](SynSem_LysebuResources)                                             |
+|          15:30          | 16:00 |                                                          Sentence \#5 (Over Coffee & Fruit)                                                          |
+|          16:15          | 17:15 |                                              Reading Groups: Champollion (2016); van Cranenburgh (2017)                                              |
+|          17:15          | 18:15 | Researchers Rarely Sleep: [Helge](http://www.delph-in.net/synsem/planning/helge.pdf), [Matthew](http://www.delph-in.net/synsem/planning/matthew.pdf) |
+|          18:15          | 18:30 |                                                                 Wrapping Up the Day                                                                  |
 
-|                           |       |                                                                                                       |
-|:-------------------------:|:-----:|:-----------------------------------------------------------------------------------------------------:|
-| **Wednesday, February 8** |       |                                                                                                       |
-|           09:30           | 11:30 | Sleepless for a Full Year: Dag, Dan, Lilja, [Stephan](http://www.delph-in.net/synsem/planning/oe.pdf) |
-|           11:30           | 12:30 |                                 Moving On: Plans for [SynSem](SynSem)                                 |
-|           12:30           | 13:30 |                                                 Lunch                                                 |
+|                           |       |                                                                                                                                                                                                               |
+|:-------------------------:|:-----:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Wednesday, February 8** |       |                                                                                                                                                                                                               |
+|           09:30           | 11:30 | Sleepless for a Full Year: Dag, [Dan](http://www.delph-in.net/synsem/planning/dan.pdf), [Lilja](http://www.delph-in.net/synsem/planning/lilja.pdf), [Stephan](http://www.delph-in.net/synsem/planning/oe.pdf) |
+|           11:30           | 12:30 |                                                                                     Moving On: Plans for [SynSem](SynSem)                                                                                     |
+|           12:30           | 13:30 |                                                                                                     Lunch                                                                                                     |
 
 [Still more photos by
 EMB](https://erbonzo.smugmug.com/Travel/Lysebu-other/)
