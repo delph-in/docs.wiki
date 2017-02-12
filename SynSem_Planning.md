@@ -7,6 +7,12 @@ all-hands [SynSem](SynSem) meeting, from Monday, February 6, to
 Wednesday, February 8. The meeting will be hosted at [Lysebu
 Hotel](http://www.lysebu.no/en/), just outside of Oslo.
 
+To help calibrate expectations, we have posted a copy of the original
+[project proposal](http://www.delph-in.net/synsem/proposal.pdf) (which
+is now two years out of date) and [some
+impressions](http://moin.delph-in.net/SynSem/Impressions) from at and
+near the Oslo Center for Advanced Research.
+
 The programme will start at 10:00 in the morning of February 6 in
 meeting room *Fyn*. There will be a social dinner (starting at 19:30)
 for those arriving early enough on Sunday evening.
