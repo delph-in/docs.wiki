@@ -118,7 +118,7 @@ see fit.
 |                         |       |                                                                                                                                                      |
 |:-----------------------:|:-----:|:----------------------------------------------------------------------------------------------------------------------------------------------------:|
 | **Tuesday, February 7** |       |                                                                                                                                                      |
-|          09:30          | 10:30 |                                                              Awake at Night: Mark, Adam                                                              |
+|          09:30          | 10:30 |                                    Awake at Night: [Mark](http://www.delph-in.net/synsem/planning/mark.pdf), Adam                                    |
 |          10:30          | 11:00 |                                                                        Coffee                                                                        |
 |          11:00          | 12:00 |                                              Reading Groups: Croft et al. (2017); Han Lau et al. (2016)                                              |
 |          12:00          | 13:00 |                                                                        Lunch                                                                         |
