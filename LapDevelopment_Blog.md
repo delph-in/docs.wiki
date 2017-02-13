@@ -579,7 +579,9 @@ to the compile script in order to accept the recent changes of the
 dkpro-meta.
 
 ============================================================================================================================================================
+
 Happy 2017
+
 ============================================================================================================================================================
 
 # Week 3
@@ -609,3 +611,22 @@ visualization of receipts. The trans object as pointed out by Stephan
 contains a various data inside (I assume even all of it). The names of
 the tools corresponding to tool\_ids was extracted and updated in the
 visualization.
+
+= Week 4 & Week 5 =
+
+Fixing issues in the DKPro Scripts.
+
+# Week 6
+
+There has been a new version of the database schema in the making,
+developed by eman in a private branch. we would like to merge back these
+changes and put them into production during the scheduled Abel
+maintenance on february 27 and 28.
+
+\* Eman has identified necessary change in calling pyMongo and mergeed
+into the trunk \* Milen has upgraded MongoDB on ‘lap-test’ to the Wired
+Tiger \* Eman completeed library revisions and updates to all tool
+wrappers in the branch \* Milen have made changes are required to
+visualization and exporting \* All changes are put together in a version
+running on lap-test. \* Consider development status on separate ticket
+for receipt revisions;
