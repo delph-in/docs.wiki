@@ -612,9 +612,10 @@ contains a various data inside (I assume even all of it). The names of
 the tools corresponding to tool\_ids was extracted and updated in the
 visualization.
 
-= Week 4 & Week 5 =
+# Week 4 and Week 5
 
-Fixing issues in the DKPro Scripts.
+Fixing issues in the DKPro Scripts as well worked on the issues
+described in the previous weeks.
 
 # Week 6
 
