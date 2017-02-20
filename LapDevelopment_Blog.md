@@ -632,7 +632,32 @@ visualization and exporting \* All changes are put together in a version
 running on lap-test. \* Consider development status on separate ticket
 for receipt revisions;
 
-= Week 7=
+# Week 7
 
 Milen have worked on the DKPro integration. More than 30 new tools were
-installed and tested on lap-test.
+installed and tested on lap-test. The following issues came in view:
+
+1\) [TreeTagger](/TreeTagger) is not working because of the kernel in
+RHEL6 is too old. Maybe I can find an older version or recompile the
+tree tagger binnary if i find a sorce
+
+2\) The tools from the following languages are used:
+
+en no sv fi da de es it bg nl el hu ru sh pl pt ro cs hr sa tr sk
+
+3\) Tools like [UdipPipe](/UdipPipe) poss tagger provide both course
+tags and simple tags. At the moment we do not use the course tags. I
+assume some of it is needed for the parser although it worked without
+it. I propose to add the extra annotation to the morphology annotation.
+
+4\) [ClearNlpPraser](/ClearNlpPraser) and [UdPipe](/UdPipe) parser
+require that the tagger have produced lemma as well. In the moment the
+data that we pass to DKPro is the morphology node. If the lemma is in a
+separate node it will not be passed. I know from the metadata that this
+tools require lemma. So I can make the wrappers with special treatment
+for these two parsers. We must discuss.
+
+5\) What are we going to do with [UdPipeSegmenter](/UdPipeSegmenter). In
+DKpro it is not finished as it does not contain offsets. Should I try to
+implement some aligner in DKPro ? The tool is assigned to me from
+Richard so we are supposed to propose a solution sooner or later.
