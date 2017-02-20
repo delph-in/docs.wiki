@@ -631,3 +631,8 @@ wrappers in the branch \* Milen have made changes are required to
 visualization and exporting \* All changes are put together in a version
 running on lap-test. \* Consider development status on separate ticket
 for receipt revisions;
+
+= Week 7=
+
+Milen have worked on the DKPro integration. More than 30 new tools were
+installed and tested on lap-test.
