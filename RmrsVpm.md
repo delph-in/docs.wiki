@@ -185,6 +185,18 @@ it might be subject to inconsistent interpretation (as regards the final
 effective value in the case of duplicate target properties) by various
 VPM processing engines.
 
+A grammar may make use of variable properties that are not meant to be
+exported in the external-facing MRS. These properties are conventionally
+prefixed with double hyphens (e.g., --PSV in the German grammar GG).
+They should be removed, or at least renamed, because in some XML formats
+(e.g., DMRX), they will result in ill-formed XML (because attribute
+names may not start with a hyphen; see
+[here](https://www.w3.org/TR/REC-xml/#NT-NameStartChar)). Here is an
+example mapping to remove the --PSV property.
+
+    --PSV : --PSV
+      * >> !
+
 # Activating the VPM Machinery in the LKB and PET
 
 A grammar can include any number of VPMs; the function mt:read-vpm() can
