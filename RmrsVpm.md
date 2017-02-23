@@ -105,9 +105,11 @@ match: at that point, output values are inserted into the result set of
 properties. Processing of subsequent rules continues against the
 original properties, so that there could be multiple matches: the PNG.PN
 to PERS and NUM decomposition, thus, could also be done in two separate
-rule sets. At the end of the day, however, only properties resulting
-from successful matches will be included in the output MRS, i.e.
-everything not explicitly carried over will be suppressed.
+rule sets.
+
+At the end of the day, however, only properties resulting from
+successful matches will be included in the output MRS, i.e. **everything
+not explicitly carried over will be suppressed.**
 
 # The General Syntax
 
@@ -184,18 +186,6 @@ path) might seem to achieve a similar goal, the latter is discouraged as
 it might be subject to inconsistent interpretation (as regards the final
 effective value in the case of duplicate target properties) by various
 VPM processing engines.
-
-A grammar may make use of variable properties that are not meant to be
-exported in the external-facing MRS. These properties are conventionally
-prefixed with double hyphens (e.g., --PSV in the German grammar GG).
-They should be removed, or at least renamed, because in some XML formats
-(e.g., DMRX), they will result in ill-formed XML (because attribute
-names may not start with a hyphen; see
-[here](https://www.w3.org/TR/REC-xml/#NT-NameStartChar)). Here is an
-example mapping to remove the --PSV property.
-
-    --PSV : --PSV
-      * >> !
 
 # Activating the VPM Machinery in the LKB and PET
 
