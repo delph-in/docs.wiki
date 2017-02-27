@@ -9,9 +9,6 @@ Don't know where to start? Try to start here!
 Setup development environment can be a tricky tasks. Here are a few
 useful pages:
 
--   [Install Logon](LogonInstallation) (you will have everything you
-    need to develop a grammar)
-
 -   Install Emacs  
     For Fedora (Redhat, etc.)  
 
@@ -21,8 +18,12 @@ useful pages:
 
         sudo apt-get install emacs
 
--   Try to run logon by pressing \[ESC\] then \[x\] then type "logon"
-    then hit \[ENTER\]
+-   [Install Logon](LogonInstallation) (you will have everything you
+    need to develop a grammar). If you use Fedora, read this guide
+    [LogonFedora](LogonFedora).
+
+-   Start Emacs and try to run logon by pressing \[ESC\] then \[x\] then
+    type "logon" then hit \[ENTER\]
 
 -   Some useful keyboard shortcut for [Emacs/LKB](LkbMode)
 
@@ -36,10 +37,12 @@ generating a toy grammar so you can play with it quickly.
 ## Make use of your grammars
 
 If you want to use your grammar in production, you should use ACE. See
-[this page](AceTop) for everything about ACE.Basically what you want is
+[this page](AceTop) for everything about ACE. Basically what you want is
 to download a copy of ACE from
 [here](http://sweaglesw.org/linguistics/ace/), and then see [this
-page](AceUse) to know how to use it.
+page](AceUse) to know how to use it. A version of ACE (may be older) is
+included with logon under the name answer and can be found at
+\~/logon/bin/answer.
 
 ### Compile your grammar with ACE
 
@@ -68,4 +71,7 @@ Start ace with LUI mode:
 
 Click on any tree to open a bigger tree view and then press l (L)
 button. The tree LaTeX code will be written into /tmp/ folder. This
-method works for MRS diagrams as well.
+method works for MRS diagrams as well. LUI mode can be used to debug
+grammars as well. For example after LUI is started, :l bay can be used
+to display lexical information of the intransitive verb "bay". More
+information can be found in the page [AceLui](AceLui)
