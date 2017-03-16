@@ -185,8 +185,8 @@ values are defined above.
 Multiselect creates drop-downs which allow for multiple choices to be
 checked. Otherwise, they are the same as Select.
 
-An upcoming feature of Multiselect allows an option to be greyed out by
-putting an "x" flag after the option.
+Multiselect allows an option to be greyed out by putting an "x" flag
+after the option.
 
 -   Normal option:
     -   . ap  "AP" "APs"
@@ -239,6 +239,18 @@ The possible fill commands are as follows:
     | fillverbpat                    | (No arguments) Fill with verb patterns (currently "intransitive" and "transitive")                                                                                             |
     | fillnumbers                    | (No arguments) Fill with the number features                                                                                                                                   |
     | fillcache c=CACHENAME          | Fill with items in the cache CACHENAME. The cache is created with a Cache command (see below)                                                                                  |
+
+One can use fill commands as well as additional choices in both Select
+and [MultiSelect](/MultiSelect) blocks:
+
+    MultiSelect inputs "Verb Position Class {i} Input" "<br/>Possible inputs:" ""
+      fillcache c=verbs
+      fillcache c=auxes
+      fillregex p=verb-pc[0-9]+(_lrt[0-9]+)?_name
+      . verb "Any verb" "any verb"
+      . iverb "Any intransitive verb" "any intransitive verb"
+      . tverb "Any transitive verb" "any transitive verb"
+      . aux "Any auxiliary verb" "any auxiliary verb"
 
 **Choice Caching**
 
