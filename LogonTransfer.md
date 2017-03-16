@@ -33,6 +33,13 @@ Contents
     2.  [Limit the effort in transfer](#Limit_the_effort_in_transfer)
 7.  [Loading the rules](#Loading_the_rules)
 8.  [Setting up an MT system](#Setting_up_an_MT_system)
+9.  [Other uses](#Other_uses)
+    1.  [Clean Up (post parsing)](#Clean_Up_.28post_parsing.29)
+    2.  [Fix Up (pre-generation)](#Fix_Up_.28pre-generation.29)
+    3.  [Trigger Rules (for
+        generation)](#Trigger_Rules_.28for_generation.29)
+    4.  [Idiom Rules](#Idiom_Rules)
+    5.  [Paraphrase Rules](#Paraphrase_Rules)
 
 # Basic Structure
 
@@ -230,3 +237,60 @@ Rules are loaded using mt:read-transfer-rules. For example, from
 # Setting up an MT system
 
 See [MtSetup](MtSetup) for instructions on how to set up an MT system.
+
+# Other uses
+
+Transfer rules are used in several other places.
+
+## Clean Up (post parsing)
+
+An MTR file defining transfer rules to massage MRSes read off of TFSes.
+It must be
+
+-   ambiguity-free, i.e. must not contain optional rules.
+
+<!-- -->
+
+    cleanup-rules    := "../cleanup.mtr".
+
+## Fix Up (pre-generation)
+
+An optional transfer grammar invoked to massage MRSes generator inputs
+prior to lexical lookup. It must be
+
+-   ambiguity-free, i.e. must not contain optional rules. See
+    [LkbGeneration](LkbGeneration) for more on generation.
+
+<!-- -->
+
+    generation-fixup-rules     := "../gen-fixup.mtr".
+
+## Trigger Rules (for generation)
+
+Used to add lexical entries with empty semantics to the generator chart.
+See [Trigger
+Rules](/LkbGeneration#Generating_Semantically_Empty_Lexical_Entries_.28trigger.mtr.29)
+for details.
+
+## Idiom Rules
+
+MTR file defining idiom-checking rules for parsing (see
+[IdiomTop](/IdiomTop)).
+
+    idiom-rules
+
+These rules only license idioms, they do not have output.
+
+## Paraphrase Rules
+
+Only supported by the LKB, not ACE (2017-03-15).
+
+     (list
+      (lkb-pathname (parent-directory) "paraphraser.mtr")
+      )
+     "Paraphraser"
+     :filter nil :task :paraphrase)
+
+Activated by the **rephrase** menu on the LKB: these rules allow simple
+paraphrasing (and can include optional rules). (See
+[RmrsParaphrasing](RmrsParaphrasing))
