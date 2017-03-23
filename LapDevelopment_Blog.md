@@ -661,3 +661,41 @@ for these two parsers. We must discuss.
 DKpro it is not finished as it does not contain offsets. Should I try to
 implement some aligner in DKPro ? The tool is assigned to me from
 Richard so we are supposed to propose a solution sooner or later.
+
+# Week 8
+
+A preliminary version of the new reciept was implemented by Milen. It
+was a bit pointless as we decided later to change it so ... Anyway. Some
+improvements were done on the tools from the previous days. Mainly
+bugtesting. A new version of the export tool was officially installed on
+the production server. The new version does not require head annotation
+on the dependency nodes. The new version is sharing the same library
+with the visualization interface. Milen Stephan and Emanuele met. It was
+decided to overhaul the receipts to support multiple annotations from
+the same tool. More details later.
+
+# Week 9
+
+Milen worked on DKPro. A new version of the of the DKPro
+[UdipipeSegmenter](/UdipipeSegmenter) wrapper was created inspired by
+some of the code of Richard. The code for now resides in the Milen's
+repository waiting for the rest of the DKPro changes. Milen started
+working on the reporting tool
+
+# Week 10
+
+Milen installed the Nikolay reporting tool and started the galaxy
+reporting tools on lap-test. Both of them worked seamlessly. Some time
+was send in trying to correctly configure it as it was particular
+difficult between the version of postgrsql, python and pgsql. Milen
+tired to create his own reporting server. The idea is to use the
+reporting code to in order to use the Galaxy library in order to access
+information about jobs and users.
+
+# Week 11
+
+Milen has switched his efforts from the reporting server to the real
+galaxy api.
+(<https://docs.galaxyproject.org/en/latest/lib/galaxy.webapps.galaxy.api.html>)
+The api allows you to access basic information from Galaxy through
+instantiation of objects and get requests.
