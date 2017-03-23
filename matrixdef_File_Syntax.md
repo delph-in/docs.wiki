@@ -6,9 +6,8 @@ HTML surrounding and formatting them. The file is parsed server side in
 deffile.py, and outputs HTML. The syntax currently allows for sections,
 labels, check boxes, radio buttons, selects, files, buttons, and text
 fields. There are also two special, custom UI elements, Iterables and
-[MultiSelects](/MultiSelects). The file is broken up into sections, each
-of which corresponds to a different sub-page of our multi-page
-questionnaire.
+MultiSelects. The file is broken up into sections, each of which
+corresponds to a different sub-page of our multi-page questionnaire.
 
 Note that this page uses square bracket syntax "\[\]" to denote optional
 definitions.
@@ -37,8 +36,8 @@ Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \["JavaS
 -   HTML-after is the HTML that will appear after the form field
 
 -   JavaScript-onChange is some [JavaScript](/JavaScript) code to place
-    in the "onChange" event. Depending on the keyword, this is also
-    sometimes "onClick". See below for details.
+    in the onChange event. Depending on the keyword, this is also
+    sometimes onClick. See below for details.
 
 The last three parts of a form field definition are irrelevant for
 keywords Section and Label, and the last, Width, is only relevant only
@@ -57,22 +56,22 @@ They are defined as follows:
 
  Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick"\] 
 
-Forthcoming syntax allows a checkbox to be toggled given a choice on
-another subpage. This allows a checkbox to not be rendered unless a
-relevant choice is marked on a different subpage. The choice can be
-marked with an exact string or a regex pattern. The syntax for this is
-as follows:
+Additionally, a choices on one page can affect choices on other pages.
+This allows, for instance, a checkbox to not be rendered unless a
+relevant choice is marked on a different subpage, or vice versa. The
+choice can be marked with an exact string or a regex pattern. Multiple
+variables can be joined via \| to form a set of variables. The syntax
+for this is as follows:
 
- Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick" \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\]\] 
+ Check variable-name "friendly\_name" "HTML before" "HTML after" \["Javascript onclick" \["VariableName1ToSwitchOn"\[\|"VariableName2ToSwitchOn"\]\]\] 
 
 **Iterables**
 
 Iterables define a section of choices that can be entered multiple times
-by a user. A button which copies the definition of choices within the
+by a user. A button which copies the definition of choices within an
 iterable allows the user to define more choices.
 
-Iterables are enclosed by the [BeginIter](/BeginIter) and
-[EndIter](/EndIter) keywords.
+Iterables are enclosed by the BeginIter and EndIter keywords.
 
 e.g.
 
@@ -85,7 +84,7 @@ e.g.
 
         EndIter forbid
 
-where the syntax of [BeginIter](/BeginIter) is as follows:
+where the syntax of BeginIter is as follows:
 
 -    BeginIter VariableName{counterVariable} "HTML" show\_hide:bool iter\_min:int 
 
@@ -121,8 +120,8 @@ different subpage. The choice can be marked with an exact string or a
 regex pattern. For instance, Incorporated Stem Lexical Rules are only
 available on nouns in the Morphology page if the "Some nouns in this
 language take adjectives as incorporated affixes:" checkbox is checked.
-The name of this Check option is "adj\_incorp", and so to create an
-iterable that is skipped if "adj\_incorp" is checked, the following
+The name of this Check option is adj\_incorp, and so to create an
+iterable that is skipped if the adj\_incorp is checked, the following
 syntax is used:
 
 -    BeginIter VariableName{counterVariable} "HTML" show\_hide:bool iter\_min:int \["VariableName1ToSwitchOn"\|"VariableName2ToSwitchOn"\] 
@@ -131,7 +130,7 @@ e.g.
 
 -    BeginIter is-lrt{j} "an Incorporated Stem Lexical Rule Type" 1 0 "adj\_incorp" 
 
-Using this syntax, if the choice named "adj\_incorp" has a value, the
+Using this syntax, if the choice named adj\_incorp has a value, the
 iterable will appear, else, it will not.
 
 Note that if an iterable is activated by some choice, filled out, and
@@ -177,13 +176,13 @@ for this is as follows:
 
 **Select and Multiselect**
 
-Select (which creates drop-downs) may also have additional syntax. A
-'select' line may be followed by one or more lines specifying the values
-in the drop-down. These values can be defined overtly as radio button
-values are defined above.
+Select creates drop-downs via HTML select elements. A Select element
+must be followed by one or more lines specifying the values in the
+drop-down. These values can be defined overtly as radio button values as
+described above.
 
-Multiselect creates drop-downs which allow for multiple choices to be
-checked. Otherwise, they are the same as Select.
+Multiselect creates custom drop-downs which allow for multiple choices
+to be checked. Otherwise, they are the same as Select.
 
 Multiselect allows an option to be greyed out by putting an "x" flag
 after the option.
@@ -196,52 +195,53 @@ after the option.
 
 Alternatively, or in addition, Select and Multiselect lines may be
 followed by 'fill' statements that can take zero or more arguments,
-e.g., fillregex p=number\[0-9\]+\_name n=1, where the arguments in this
+e.g., fillregex p=number\[0-9\]+\_name n=1, where the arguments in this
 example are p=pattern and n=1. Possible arguments are defined in
 deffile.py.
 
 **Text and [TextArea](/TextArea)**
 
-Text inserts a small text input box, while [TextArea](/TextArea) inserts
-a larger one. The syntax is as follows:
+Text inserts a small text input box, while TextArea inserts a larger
+one. The syntax is as follows:
 
-Keyword Variable-Name "Friendly-Name" \["HTML-before" "HTML-after" \[Width\]\]
+        Keyword Variable-Name "Friendly-Name" ["HTML-before" "HTML-after" [Width]]
 
 These also support the special Width keyword, to specify the maximum
 length, in characters, of the input.
 
 There is also an OnChange flag that allows [JavaScript](/JavaScript) to
-be associated with the [OnChange](/OnChange) event of the text field
-(that is, code that is executed when the text box changes).
+be associated with the OnChange event of the text field (that is, code
+that is executed when the text box changes).
 
 **Hidden**
 
-Add information to the HTML page hidden from the user, such as
+Add information to the HTML page hidden from the user, such as text to
+be shown via some [JavaScript](/JavaScript) interactivity or
 [JavaScript](/JavaScript).
 
 **File**
 
-Define a file.
+Define a file to be uploaded.
 
 **Button**
 
-Define a button.
+Define a button with a [JavaScript](/JavaScript) handler attached.
 
 **Fill commands**
 
 The possible fill commands are as follows:
 
--   |                                |                                                                                                                                                                                |
-    |--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    | fillregex p=REGEXPATTERN (n=1) | Searches item on current page matching the regular expression REGEXPATTERN. If n=1 is given, only the variable name will be displayed, rather than "variable (friendly)" names |
-    | fillnames c=CATEGORY           | Fill with feature names from CATEGORY                                                                                                                                          |
-    | fillvalues p=PATTERN (l=1)     | Fill with values from PATTERN. If l=1 is given, PATTERN is just a feature name. Otherwise it is a key specifying an element on the page                                        |
-    | fillverbpat                    | (No arguments) Fill with verb patterns (currently "intransitive" and "transitive")                                                                                             |
-    | fillnumbers                    | (No arguments) Fill with the number features                                                                                                                                   |
-    | fillcache c=CACHENAME          | Fill with items in the cache CACHENAME. The cache is created with a Cache command (see below)                                                                                  |
+-   |                                  |                                                                                                                                                                                |
+    |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+    | fillregex p=REGEXPATTERN \[n=1\] | Searches item on current page matching the regular expression REGEXPATTERN. If n=1 is given, only the variable name will be displayed, rather than "variable (friendly)" names |
+    | fillnames c=CATEGORY             | Fill with feature names from CATEGORY                                                                                                                                          |
+    | fillvalues p=PATTERN \[l=1\]     | Fill with values from PATTERN. If l=1 is given, PATTERN is just a feature name. Otherwise it is a key specifying an element on the page                                        |
+    | fillverbpat                      | (No arguments) Fill with verb patterns (currently "intransitive" and "transitive")                                                                                             |
+    | fillnumbers                      | (No arguments) Fill with the number features                                                                                                                                   |
+    | fillcache c=CACHENAME            | Fill with items in the cache CACHENAME. The cache is created with a Cache command (see below)                                                                                  |
 
 One can use fill commands as well as additional choices in both Select
-and [MultiSelect](/MultiSelect) blocks:
+and MultiSelect blocks:
 
     MultiSelect inputs "Verb Position Class {i} Input" "<br/>Possible inputs:" ""
       fillcache c=verbs
@@ -256,20 +256,22 @@ and [MultiSelect](/MultiSelect) blocks:
 
 A questionnaire page does not have direct access to the choices file or
 other questionnaire subpages, so if you need values from other pages you
-can use a Cache command to store them in a Javascript array.
+can use a Cache command to store them in a [JavaScript](/JavaScript)
+array.
 
--   Cache CACHENAME REGEXPATTERN DISPLAYSUBKEY
+       Cache CACHENAME REGEXPATTERN DISPLAYSUBKEY
 
-The Javascript variable will be called CACHENAME, and will include any
-items matching REGEXPATTERN. This regular expression must match the
-beginning of the choice key, but is not required to match the end of the
-key. Thus, if you want to get non-terminal choices (e.g. noun1, but not
-noun1\_name, noun1\_feat1\_name, etc), use a $ at the end of the
-pattern. DISPLAYSUBKEY, if provided, is used to get the choice value
-displayed in the questionnaire. For instance, if you want to cache all
-nouns, but want them to be displayed by their name, use the following:
+The [JavaScript](/JavaScript) variable will be called CACHENAME, and
+will include any items matching REGEXPATTERN. This regular expression
+must match the beginning of the choice key, but is not required to match
+the end of the key. Thus, if you want to get non-terminal choices (e.g.
+noun1, but not noun1\_name, noun1\_feat1\_name, etc.), use a $ at the
+end of the pattern. DISPLAYSUBKEY, if provided, is used to get the
+choice value displayed in the questionnaire. For instance, if you want
+to cache all nouns, but want them to be displayed by their name, use the
+following:
 
-Cache nouns noun\[0-9\]+$ name
+        Cache nouns noun[0-9]+$ name
 
 **Toggling an element on a choice**
 
@@ -292,20 +294,22 @@ Some notes on matching values:
 
 -   Matching variable names: The string can be either a direct string
     match, for choices that are relevant cross linguistically and not
-    associated with an iterable (such as "has-aux"), or the string can
-    be a regular expression to match iterables (such as
-    "adj\\d\_predcop").
+    associated with an iterable (such as has-aux), or the string can be
+    a regular expression to match iterables (such as adj\\d\_predcop).
+
 -   Matching values: If a particular value is required for the match,
-    then this can be specified with an "=". For instance,
+    then this can be specified with an =. For instance,
     "adj\\d\_predcop=opt" only matches if a choice matching the name
-    "adj\\d\_predcop" has the value "opt"
--   Matching multiple names: The "\|" operator can be used to string
+    adj\\d\_predcop has the value opt.
+
+-   Matching multiple names: The \| operator can be used to string
     together multiple expressions to match. For instance, if a value
-    only appears when "choice1" and "noun\\d\_choice2" have some value,
-    the string "choice1\|noun\\d\_choice2" should match and toggle this
+    only appears when choice1 and noun\\d\_choice2 have some value, the
+    string choice1\|noun\\d\_choice2 should match and toggle this
     appropriately.
+
 -   Matching multiple values: The system can match multiple values after
-    an "=" by listing the values in a comma separated list
+    an = by listing the values in a comma separated list.
 
 Note that if a match is made, a UI element is rendered, and a choice is
 made, and then the original choice is unchecked, the dependent choices
