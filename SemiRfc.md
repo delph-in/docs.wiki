@@ -1,5 +1,21 @@
 # SEM-I
 
+Contents
+
+1.  [SEM-I](#SEM-I)
+    1.  [Sections](#Sections)
+        1.  [variables](#variables)
+        2.  [properties](#properties)
+        3.  [roles](#roles)
+        4.  [predicates](#predicates)
+    2.  [.smi file syntax](#A.smi_file_syntax)
+    3.  [Including Files](#Including_Files)
+2.  [Implementation](#Implementation)
+    1.  [Redefined Predicate
+        Hierarchies](#Redefined_Predicate_Hierarchies)
+3.  [Proposal based on discussion at the Abbey on
+    2013-08-28](#Proposal_based_on_discussion_at_the_Abbey_on_2013-08-28)
+
 A SEM-I, or SEMantic-Interface, is a description of the semantic
 structures output by the grammar, and may include entries for variables,
 properties, predicates, and roles. SEM-Is can be useful for validating
@@ -23,7 +39,7 @@ in the primary text of this wiki.
 
 There are four sections in a SEM-I:
 
-#### variables
+### variables
 
 Define variable type, their hierarchical relations, and allowed
 properties. E.g.:
@@ -34,7 +50,7 @@ properties. E.g.:
    3 e < i : PERF bool, PROGR bool, MOOD bool, TENSE tense, SF sf.
 ```
 
-#### properties
+### properties
 
 Define allowed property values and value hierarchies. E.g.:
 
@@ -44,7 +60,7 @@ Define allowed property values and value hierarchies. E.g.:
    3 - < bool.
 ```
 
-#### roles
+### roles
 
 Define allowed predicate roles and constraints on values. E.g.:
 
@@ -54,7 +70,7 @@ Define allowed predicate roles and constraints on values. E.g.:
    3 CARG : string.
 ```
 
-#### predicates
+### predicates
 
 Define the predicate hierarchy and predicate synopses (required and
 optional roles and constraints on role values). E.g.:
@@ -164,7 +180,44 @@ And then a1.smi can subsequently include a2.smi like this:
    1 include: a2.smi
 ```
 
-## Proposal based on discussion at the Abbey on 2013-08-28
+# Implementation
+
+Details concerning the implementation of SEM-Is in a grammar processor
+go here.
+
+## Redefined Predicate Hierarchies
+
+When a predicate's hierarchical relationship is redefined (with the &lt;
+operator), subsequent definitions should completely override previous
+definitions. This allows users of a grammar to dynamically make changes
+to a SEM-I (e.g., for use in some application) without having to rewrite
+the grammar.
+
+For example, with the ERG 1214 release, there is a quantifier hierarchy
+that has existential\_q as a relatively high-level node with many
+subtypes. In translation, one may use such a type for an underspecified
+quantifier, but this type may be too broad (e.g. for an MRS about dogs
+barking, you might get "Dogs bark.", "The dogs bark.", "Those dogs
+bark.", "Some dogs bark.", "Many a dog barks.", etc.). To restrict the
+hierarchy so there's a quantifier predicate that only generates "The
+dogs bark.", "The dog barks.", "A dog barks.", and "Dogs bark.", one
+could rewrite the hierarchy by including an additional SEM-I file as
+follows:
+
+```
+   1  predicates:
+   2    def_udef_a_q < existential_q.
+   3    def_explicit_q < def_udef_a_q.
+   4    def_implicit_q < def_udef_a_q.
+   5    udef_q < def_udef_a_q.
+   6    _the_q < def_udef_a_q.
+   7    _a_q < def_udef_a_q.
+```
+
+Here, def\_udef\_a\_q is the supertype that will generate those 4
+sentences.
+
+# Proposal based on discussion at the Abbey on 2013-08-28
 
 \* <span class="strike">Predicate hierarchies</span> done
 
