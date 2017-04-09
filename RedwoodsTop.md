@@ -64,10 +64,10 @@ In ongoing work, a forthcoming [Ninth
 Growth](http://svn.delph-in.net/erg/tags/1214/tsdb/gold/) of the
 Redwoods Treebank will also include an improved and moderately enlarged
 version of [DeepBank](DeepBank). The grammar and treebanks have been
-stable since August 2016, and the semantic graphs from
-[DeepBank](DeepBank) 1.1 have been [released in a variety of
-formats](http://sdp.delph-in.net). The corresponding 1214 release of the
-[WikiWoods](WikiWoods) Treecache is expected by the summer of 2017.
+stable since August 2016, and the semantic graphs from DeepBank 1.1 have
+been [released in a variety of formats](http://sdp.delph-in.net). The
+corresponding 1214 release of the [WikiWoods](WikiWoods) Treecache is
+expected by the summer of 2017.
 
 Earlier relevant Redwoods revisions include the [Second
 Growth](http://redwoods.stanford.edu/ftp/2nd/), [Third
@@ -81,15 +81,15 @@ Like the previous Redwoods Fifth Growth revision, the Seventh Growth is
 distributed in \[incr tsdb()\] profile form exclusively (see below for
 instructions on how to expand the data into a textual export format),
 but we have limited the number of dispreferred analyses per item to a
-maximum of the 500 *best* analyses according to our [MaxEnt](/MaxEnt)
-model trained on an interim version of this treebank. In principle,
-Redwoods users could use the PET or ACE parsers to obtain the complete
-set of analyses and then use the \[incr tsdb()\] update facility to
-automatically produce a version of the treebank against the unrestricted
-profile. However, we expect that the reduced distribution provides a
-sufficiently large portion of the dispreferred analyses for high-quality
-stochastic modelling and that the substantial reduction in overall size
-will actually benefit experimentation.
+maximum of the 500 *best* analyses according to our MaxEnt model trained
+on an interim version of this treebank. In principle, Redwoods users
+could use the PET or ACE parsers to obtain the complete set of analyses
+and then use the \[incr tsdb()\] update facility to automatically
+produce a version of the treebank against the unrestricted profile.
+However, we expect that the reduced distribution provides a sufficiently
+large portion of the dispreferred analyses for high-quality stochastic
+modelling and that the substantial reduction in overall size will
+actually benefit experimentation.
 
 # Expanding and Exporting
 
