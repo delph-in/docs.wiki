@@ -56,15 +56,24 @@ ERG 1212. An
 the individual segments and sentence and token counts is available as
 part of the ERG.
 
-For reasons of attribution, the WSJ-subset of the Eigth Growth is
+For reasons of attribution, the WSJ-subset of the Eigth Growth was first
 released as a separate package dubbed [DeepBank
 1.0](http://moin.delph-in.net/DeepBank/OneZero).
+
+In ongoing work, a forthcoming [Ninth
+Growth](http://svn.delph-in.net/erg/tags/1214/tsdb/gold/) of the
+Redwoods Treebank will also include an improved and moderately enlarged
+version of [DeepBank](DeepBank). The grammar and treebanks have been
+stable since August 2016, and the semantic graphs from
+[DeepBank](DeepBank) 1.1 have been [released in a variety of
+formats](http://sdp.delph-in.net). The corresponding 1214 release of the
+[WikiWoods](WikiWoods) Treecache is expected by the summer of 2017.
 
 Earlier relevant Redwoods revisions include the [Second
 Growth](http://redwoods.stanford.edu/ftp/2nd/), [Third
 Growth](http://redwoods.stanford.edu/ftp/3rd/), [Fifth
 Growth](http://redwoods.stanford.edu/ftp/5th/), and [Seventh
-Growth](/C/tsdb/gold/).
+Growth](http://svn.delph-in.net/erg/tags/1111/tsdb/gold//tsdb/gold/).
 
 # Data Format
 
