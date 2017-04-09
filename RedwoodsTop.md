@@ -41,7 +41,7 @@ grammar regression cycle with each new release of the ERG.
 
 The latest public release of the Redwoods Treebank (and the associated
 [WikiWoods](WikiWoods) Treecache, i.e. a very large collection of ERG
-parses) was made in September 2013, viz. the 85,000-sentence [Eigth
+parses) was made in September 2013, viz. the 85,000-sentence [Eighth
 Growth](http://svn.delph-in.net/erg/tags/1212/tsdb/gold/), a
 substantially enlarged new revision of Redwoods, consisting of data sets
 from several distinct domains, including not only (a) the Verbmobil and
