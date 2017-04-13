@@ -126,6 +126,10 @@ Vivify to the live site with the following command:
 
     python matrix.py vivify
 
+**Caution:** The vivify command doesn't know about svn, and uploads
+whatever is in your $CUSTOMIZATIONROOT directory. Make sure to vivify
+from a clean trunk!
+
 # Regarding Trac and SVN
 
 We use [a Trac instance](https://lemur.ling.washington.edu/trac/matrix/)
