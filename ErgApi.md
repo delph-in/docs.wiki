@@ -72,6 +72,8 @@ of information:
 
 -   eds: json, native, amr, latex, or null (default)
 
+-   dm: sdp, latex, or null (default)
+
 -   properties: json (default) or null [Usage
     Example](http://erg.delph-in.net/rest/0.9/parse?properties=null&input=Abrams%20arrived.)
 
@@ -96,35 +98,24 @@ parsing service using Python 2.6 or upwards.
 As of Easter 2016, there are still a few necessary pieces missing in the
 interface, including
 
-1.  <span class="strike">inclusion of abbreviatory syntactic category
-    labels (from the templates provided by the grammar)</span> (done
-    with derivation=json);
-
-2.  error reporting in case of parse failures (e.g. due to resource
+1.  error reporting in case of parse failures (e.g. due to resource
     limitations or lexical gaps);
 
-3.  more control over resource usage (and sensible ceilings) and the
+2.  more control over resource usage (and sensible ceilings) and the
     choice of grammar start symbols; and
 
-4.  inclusion of additional information from the [\[incr
-    tsdb()\]](http://www.delph-in.net/itsdb) result structure, for
-    example <span class="strike">initial and internal
-    tokenization</span> (this part is done with tokens=json or
-    tokens=yy).
+3.  inclusion of additional information from the [\[incr
+    tsdb()\]](http://www.delph-in.net/itsdb) result structure.
 
 Once these basic additions are in place, it would be nice if user uptake
 were to call for bandwidth limitation mechanisms (which will be easy to
 enforce in the proxy server). More contentfully, one could also
-speculate about providing additional methods, for example POSTing a
+speculate about providing additional methods, for example POST-ing a
 structure (like an MRS or EDS) for conversion to additional output
 views, or of course invoking sentence realization.
 
 There are occasionally issues with the non-JSON format requests (e.g.
 mrs=simple, eds=native, derivation=udf, etc.):
-
--   <span class="strike">badly formatted response results in a Proxy
-    Error</span> (fixed; but the fix possibly introduced the following
-    bug...)
 
 -   newlines are doubley-escaped, so after the client decodes the JSON
     response, the string data contains a literal \\ followed by an n,
