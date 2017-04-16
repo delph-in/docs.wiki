@@ -4,7 +4,7 @@ To provide a programmatic interface to the [ERG on-line
 demonstrator](http://erg.delph-in.net/), a sub-set of its functionality
 is available via a
 [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer)
-(HTTP-based) application programming interface (API). Through this
+(HTTP-based) application program interface (API). Through this
 interface, parsing requests can be submitted anonymously to a server at
 the [University of
 Oslo](http://www.mn.uio.no/ifi/english/research/groups/ltg/), and
@@ -112,11 +112,4 @@ were to call for bandwidth limitation mechanisms (which will be easy to
 enforce in the proxy server). More contentfully, one could also
 speculate about providing additional methods, for example POST-ing a
 structure (like an MRS or EDS) for conversion to additional output
-views, or of course invoking sentence realization.
-
-There are occasionally issues with the non-JSON format requests (e.g.
-mrs=simple, eds=native, derivation=udf, etc.):
-
--   newlines are doubley-escaped, so after the client decodes the JSON
-    response, the string data contains a literal \\ followed by an n,
-    instead of a newline character.
+views, querying the SEM-I, or of course invoking sentence realization.
