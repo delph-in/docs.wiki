@@ -44,17 +44,53 @@ default setting for [NoEn](/NoEn).
 
 ### How to dump a SEM-I
 
-First load the grammar whose SEM-I you want. Then evaluate the following
-command:
+Many [sections of the SEM-I](/SemiRfc#Sections) need to written
+manually, such as for variables, roles, and properties. These sections
+generally go in a top-level file (analogous to 'erg.smi' in the ERG).
+The predicates section can be dumped from a grammar loaded by the LKB.
 
-     (with-open-file (stream "~/tmp/core.smi"
-                       :direction :output :if-exists :supersede)
-        (mt:print-semi (mt:construct-semi) :format :compact :stream stream))
+In order to dump the predicates, first load the grammar with the LKB,
+then evaluate the following commands in the Emacs lisp buffer. The
+following assume the top-level SEM-I is etc/matrix.smi, and the
+resulting files go under the etc/ grammar subdirectory.
 
-Note that this will create the bulk of the SEM-I, but you'll still need
-a manually created file for your grammar, analogous to the file
-'erg.smi' in the ERG, which at its end includes the dumped file
-'core.smi'.
+1.  Turn on predicate normalization. This is probably necessary for
+    creating modern (since 2016) SEM-Is. It can also be placed more
+    permanently in lkb/mrsglobals.lsp.
+
+    -   ```
+           1 (setf *normalize-predicates-p* t)
+        ```
+
+2.  Load the top-level SEM-I file:
+    -   ```
+           1 (setf semi
+           2   (mt::construct-semi       
+           3    :ids t :rules t :descendp t :embedp t
+           4    :semi (mt::read-semi
+           5           "etc/matrix.smi"
+           6           :includep nil :finalizep nil :recordp nil)
+           7    :patches "etc/patches.lisp"
+           8    :finalizep t))
+        ```
+
+3.  Dump the predicate hierarchy:
+    -   ```
+           1 (with-open-file
+           2     (stream "etc/hierarchy.smi" :direction :output :if-exists :supersede)
+           3   (mt::print-semi semi :stream stream :format :hierarchy))
+        ```
+
+4.  Dump the predicates (below they have been separately dumped for
+    abstract and surface predicates)
+    -   ```
+           1 (with-open-file
+           2     (stream "etc/abstract.smi" :direction :output :if-exists :supersede)
+           3   (mt::print-semi semi :stream stream :format :compact :filter "^[^_]"))
+           4 (with-open-file
+           5     (stream "etc/surface.smi" :direction :output :if-exists :supersede)
+           6   (mt::print-semi semi :stream stream :format :compact :filter "^_"))
+        ```
 
 You can control what information about variables gets dumped with the
 abstract.vpm. This is loaded in the script file:
