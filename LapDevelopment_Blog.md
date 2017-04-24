@@ -699,3 +699,78 @@ galaxy api.
 (<https://docs.galaxyproject.org/en/latest/lib/galaxy.webapps.galaxy.api.html>)
 The api allows you to access basic information from Galaxy through
 instantiation of objects and get requests.
+
+# Week 12-14
+
+Milen have worked on development of a script for reporting. The script
+is installed in /home/laportal/report/generate-report.py
+
+The script has the following options:
+
+usage: reporting script \[-h\] \[--start START\] \[--end END\] \[--date
+DATE\]
+
+-   \[--month MONTH\] \[--week WEEK\] \[--output OUTPUT\] \[--config
+    CONFIG\]
+
+optional arguments:
+
+-   -h, --help show this help message and exit --start START Start Date
+    --end END End Date --date DATE Reference Date --month MONTH Display
+    current month --week WEEK Display current week --output OUTPUT
+    Output file --config CONFIG Configuration file
+
+--config - Configuration file that gives the basic parameters: api\_key
+and galaxy\_key. The first key corresponds to the key of the
+administrator that will run the script. The second key corresponds to
+the key used by galaxy to encrypt the ids of the returned by the api. We
+need the second key to align the job ids returned by the api with the
+job ids stored in gold. There is a default config file that is stored in
+/home/laportal/report/config.ini. This file is accessible only to the
+laportal user.
+
+--output specifies the file in which the report is written. If none is
+specified the system out is used.
+
+The period for which a report is generated is determined by the --start,
+--end and --date options. If --start and --end are specified the report
+will be generated for the explicit period defined by them:
+
+Example Queries:
+
+'python generate\_report.py' - generates the report for today.
+
+'python generate\_report.py --week=true' - generates the report for the
+current week
+
+'python generate\_report.py --month=true' - generates the report for the
+current month
+
+'python generate\_report.py --week=true --date=2017-03-1'- generates the
+report for the week that contains 1st of March 2017.
+
+'python generate\_report.py --month=true --date=2017-03-1'- generates
+the report for the month that contains 1st of March 2017.
+
+'python generate\_report.py --start=2017-03-1 --end=2017-03-5'-
+generates the report for the period from 1st of March 2017 to 5th of
+March 2017.
+
+'python generate\_report.py -month= true --end=2017-03-15'- generates
+the report for the period from 1st of March 2017 to 15th of March 2017.
+
+# Week 15
+
+Small refinements of the report script was done. As well some minor
+tweaks on at.hpc to fix bugs:
+
+1\) The newly introduced export script did not correctly function on
+OBT. 2) The visualization interface did not correctly visualize a
+message when the job was in progress.
+
+The patch for both bugs is done on at.hpc. They should be included in
+the version control.
+
+= Week 16 =
+
+Milen worked on integrating the new version of UDIPipe in DKpro.
