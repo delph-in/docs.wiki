@@ -765,12 +765,14 @@ Small refinements of the report script was done. As well some minor
 tweaks on at.hpc to fix bugs:
 
 1\) The newly introduced export script did not correctly function on
-OBT. 2) The visualization interface did not correctly visualize a
-message when the job was in progress.
+OBT.
+
+2\) The visualization interface did not correctly visualize a message
+when the job was in progress.
 
 The patch for both bugs is done on at.hpc. They should be included in
 the version control.
 
-= Week 16 =
+# Week 16
 
 Milen worked on integrating the new version of UDIPipe in DKpro.
