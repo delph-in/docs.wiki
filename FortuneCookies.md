@@ -128,3 +128,5 @@
 -   "Here is a wonderful variety of... cactuses" "Cacti?" "Cactopodes?"
     (helpful plural suggestions while touring Stanford's [Arizona Cactus
     Garden](http://bgm.stanford.edu/groups/grounds/special/arizona))
+
+-   "Our grammars are the ultimate interpretable models" --- GCS
