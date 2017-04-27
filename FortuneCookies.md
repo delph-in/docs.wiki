@@ -130,3 +130,6 @@
     Garden](http://bgm.stanford.edu/groups/grounds/special/arizona))
 
 -   "Our grammars are the ultimate interpretable models" --- GCS
+
+-   "There's some lack of information that the grammar should be giving
+    us." -- EMB
