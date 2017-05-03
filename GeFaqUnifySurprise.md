@@ -50,8 +50,9 @@ far:
     affix) but defined it so that it doesn't in fact add one. As well as
     processing the irules.tdl and lrules.tdl files differently (as
     instructed by lkb/script), the LKB also uses the NEEDS-AFFIX
-    feature. Inflecting rules should inherit from inflecting-lex-rule,
-    while non-inflecting rules should inherit from constant-lex-rule.
+    feature. Inflecting rules should inherit from inflecting-lex-rule
+    and be instantiated in irules.tdl, while non-inflecting rules should
+    inherit from constant-lex-rule and be instantiated in lrules.tdl.
 
 -   The word in question is misspelled or the lexical rules are buggy
     such that the morphophonological rules produce only analyses of the
