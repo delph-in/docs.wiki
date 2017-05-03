@@ -8,20 +8,21 @@ some particular feature supported in ACE (estimated priorities are in
 parentheses).
 
 -   Easier access to ACE's quickcheck skeleton generator (low --- is
-    this the same as quickcheck file generation?)
+    this the same as quickcheck file generation? (for me, the ability to
+    generate a quickcheck file from ACE is sufficient -MWG))
 -   Time profiling for generation -- rule by rule? (low)
 -   More complete YY mode support:
     -   multiple POS tags, with probabilities (???)
     -   rule chain specification (???)
--   Generate unknown names
 -   Easy generation of quickcheck files without recompilation
     (2017-01-10: FCB, ZZF, DVM)
 -   Unknown word handling with lemmatization (2017-01-10: FCB, ZZF, DVM,
-    DPF)
--   Unknown word generation (2017-01-10: FCB, ZZF, DVM, DPF)
+    DPF, MWG)
+-   Unknown word generation (2017-01-10: FCB, ZZF, DVM, DPF, MWG)
 -   Documentation on how to train a parsing/realization model
-    (2017-01-10: FCB, ZZF, DVM)
+    (2017-01-10: FCB, ZZF, DVM, MWG)
 -   Right clicking on the Macintosh ACE-LUI interface
+-   Unicode support for 2016-style SEM-Is (2017-05-02: MWG)
 
 ### Done
 
@@ -35,6 +36,8 @@ parentheses).
     -   this is supported by the external 'art' program, to be released
         some time soon hopefully
 
--   Timeouts for parsing/generation (???; requested by
+-   0.9.25 Timeouts for parsing/generation (???; requested by
     [DanFlickinger](DanFlickinger), added by
     [MichaelGoodman](MichaelGoodman))
+
+-   0.9.25 Generate unknown names
