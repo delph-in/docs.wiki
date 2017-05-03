@@ -47,8 +47,11 @@ far:
 
 -   If the rule that is not firing is a lexical rule, it's possible that
     you've said it's an inflecting lexical rule (i.e., one that adds an
-    affix) but defined it (in irules.tdl or lrules.tdl) so that it
-    doesn't in fact add one.
+    affix) but defined it so that it doesn't in fact add one. As well as
+    processing the irules.tdl and lrules.tdl files differently (as
+    instructed by lkb/script), the LKB also uses the NEEDS-AFFIX
+    feature. Inflecting rules should inherit from inflecting-lex-rule,
+    while non-inflecting rules should inherit from constant-lex-rule.
 
 -   The word in question is misspelled or the lexical rules are buggy
     such that the morphophonological rules produce only analyses of the
