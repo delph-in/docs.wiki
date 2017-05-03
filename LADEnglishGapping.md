@@ -88,7 +88,7 @@ better analysis is desired.
     \*\[NP V NP NP\] and \[NP \_ NP NP\] and \[\_ NP NP\]
 
     -   \**We gave books to Kim and Sandy magazines to Chiang, and
-        letters to Devito* (intended: we gave magazines to Chiang)
+        letters to Devito* (intended: we gave letters to Devito)
 
     \*\[NP V NP NP\] \[NP \_ NP NP\] and \[\_ NP NP\]
 
