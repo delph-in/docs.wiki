@@ -56,6 +56,8 @@ asterisk), so as to not interfere with access control.
 
 -   [BrandonGraves](/BrandonGraves)
 
+-   [DagHaug](/DagHaug)
+
 -   [PetterHaugereid](PetterHaugereid)
 
 -   [LarsHellan](/LarsHellan)
@@ -159,5 +161,7 @@ asterisk), so as to not interfere with access control.
 -   [OlgaZamaraeva](OlgaZamaraeva)
 
 -   [YiZhang](YiZhang)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [TestUser](/TestUser)
