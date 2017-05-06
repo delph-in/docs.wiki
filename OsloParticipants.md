@@ -1,5 +1,5 @@
 The following is the list of people invited for the [2017 DELPH-IN
-Summit](/wiki%3AOsloTop).
+Summit](http://moin.delph-in.net/OsloTop).
 
 -   [EliasAamodt](/EliasAamodt)
 
