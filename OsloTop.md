@@ -1,0 +1,40 @@
+# Background
+
+The 2017 DELPH-IN Summit will be hosted by [StephanOepen](StephanOepen)
+at the [University of
+Oslo](http://www.mn.uio.no/ifi/english/about/getting-around/) from
+Monday, August 7, to Friday, August 11, 2017. Following the ‘classic’
+format for these meetings, the first three days (Monday through
+Wednesday) will be organized as one plenary session, with updates from
+DELPH-IN member sites, discussions, demonstrations, and more. The
+programme for these days will be constructed collectively beforehand,
+with NN1 and NN2 acting as the 2017 Programme Chairs. The final two days
+(Thursday and Friday) will be (even) more informal in nature and provide
+opportunities for more specialized ‘sub-group’ discussions, typically
+with two parallel sessions and three to five meeting slots spread out
+through the day.
+
+# Accomodation
+
+August in Norway remains prime tourist season, and it is advisable to
+make accomodation arrangements as early as possible. The University of
+Oslo has made a bulk reservation for Summmit participants at a hotel
+that is located in walking distance both to the university campus and to
+downtown Oslo, the [Hotel
+Gyldenløve](https://www.thonhotels.com/our-hotels/norway/oslo/thon-hotel-gyldenlove/).
+Until July 17, the hotel guarantees availability at a disounted rate of
+NOK 1042 per day, for a single room including breakfast, network access,
+and unlimited toilet paper. To take advantage of this offer, please
+email their booking department at <gyldenlove.booking@thonhotels.no> and
+use Block Code 070817UNIV and reference 24740243.
+
+For other accommodation options, please see the [Official Travel
+Guide](https://www.visitoslo.com/en/) to Oslo, in particular its [Budget
+Accommodation
+Summary](https://www.visitoslo.com/en/your-oslo/on-a-budget/accommodation/).
+
+# Travel
+
+# Social Event
+
+# Coffee Breaks and Lunches
