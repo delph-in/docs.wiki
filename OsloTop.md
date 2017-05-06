@@ -26,7 +26,7 @@ Until July 17, the hotel guarantees availability at a disounted rate of
 NOK 1042 per day, for a single room including breakfast, network access,
 and unlimited toilet paper. To take advantage of this offer, please
 email their booking department at <gyldenlove.booking@thonhotels.no> and
-use Block Code 070817UNIV and reference 24740243.
+use Block Code 070817UNIV and booking reference 24740243.
 
 For other accommodation options, please see the [Official Travel
 Guide](https://www.visitoslo.com/en/) to Oslo, in particular its [Budget
