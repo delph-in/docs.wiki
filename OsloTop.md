@@ -19,10 +19,10 @@ keep track of invitations and likely participation; please self-register
 by editing that page, adding your arrival and departure days on the line
 following your name.
 
-# Accomodation
+# Accommodation
 
 August in Norway remains prime tourist season, and it is advisable to
-make accomodation arrangements as early as possible. The University of
+make accommodation arrangements as early as possible. The University of
 Oslo has made a bulk reservation for Summmit participants at a hotel
 that is located in walking distance both to the university campus and to
 downtown Oslo, the [Hotel
