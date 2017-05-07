@@ -116,8 +116,6 @@ asterisk), so as to not interfere with access control.
 
 -   [PetyaOsenova](PetyaOsenova)
 
--   [LiljaØvrelid](/Lilja%C3%98vrelid)
-
 -   [WoodleyPackard](/WoodleyPackard)
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
