@@ -8,11 +8,11 @@ format for these meetings, the first three days (Monday through
 Wednesday) will be organized as one plenary session, with updates from
 DELPH-IN member sites, discussions, demonstrations, and more. The
 programme for these days will be constructed collectively beforehand,
-with NN1 and NN2 acting as the 2017 Programme Chairs. The final two days
-(Thursday and Friday) will be (even) more informal in nature and provide
-opportunities for more specialized ‘sub-group’ discussions, typically
-with two parallel sessions and three to five meeting slots spread out
-through the day.
+with [DanFlickinger](DanFlickinger) and NN2 acting as the 2017 Programme
+Chairs. The final two days (Thursday and Friday) will be (even) more
+informal in nature and provide opportunities for more specialized
+‘sub-group’ discussions, typically with two parallel sessions and three
+to five meeting slots spread out through the day.
 
 We will be using the [OsloParticipants](OsloParticipants) wiki page to
 keep track of invitations and likely participation; please self-register
