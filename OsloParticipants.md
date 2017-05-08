@@ -13,7 +13,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [NuriaBel](/NuriaBel)
 
--   [EmilyBender](EmilyBender)
+-   [EmilyBender](EmilyBender) (gerne; Aug 7-11, possibly leaving
+    mid-afternoon on Friday)
 
 -   [FrancisBond](FrancisBond)
 
