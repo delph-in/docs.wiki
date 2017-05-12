@@ -133,3 +133,6 @@
 
 -   "There's some lack of information that the grammar should be giving
     us." --- EMB
+
+-   "The nice thing about rule-based systems is, there is blame." ---
+    Gina
