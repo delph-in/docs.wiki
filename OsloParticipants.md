@@ -130,7 +130,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [KirilSimov](/KirilSimov)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (Monday 8/7 - Friday 8/11)
 
 -   [SanghounSong](SanghounSong)
 
