@@ -86,7 +86,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
--   [AlexLascarides](AlexLascarides)
+-   [AlexLascarides](AlexLascarides) I'm sorry I can't come this time;
+    I'm sure it will be a fantastic meeting!
 
 -   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
 
