@@ -1,5 +1,4 @@
--   Research Fellow (Computational Linguistics Lab, Division of
-    Linguistics and Multilingual Studies, Nanyang Technological
-    University)
+-   Assistant Professor (Dept. of English Language & Literature, Incheon
+    National University)
 
 -   <http://corpus.mireene.com>
