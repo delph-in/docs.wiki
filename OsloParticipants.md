@@ -133,7 +133,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [GlennSlayden](GlennSlayden) (Monday 8/7 - Friday 8/11)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) (Monday to Friday, with my family)
 
 -   [WeiweiSun](WeiweiSun)
 
