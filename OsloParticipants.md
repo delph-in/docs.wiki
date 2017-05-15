@@ -16,7 +16,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 -   [EmilyBender](EmilyBender) (gerne; Aug 7-11, possibly leaving
     mid-afternoon on Friday)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (Mon-Fri)
 
 -   [AntonioBranco](AntonioBranco)
 
