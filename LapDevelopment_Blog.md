@@ -776,3 +776,186 @@ the version control.
 # Week 16
 
 Milen worked on integrating the new version of UDIPipe in DKpro.
+
+# Week 17-19
+
+Milen continue to work on the reporting system. The new script was
+separated into two scripts:
+
+The reporting/fail script:
+
+usage: reporting script \[-h\] \[--start START\] \[--end END\] \[--date
+DATE\]
+
+-   \[--month\] \[--week\] \[--output OUTPUT\] \[--fail\]
+
+optional arguments:
+
+-   -h, --help show this help message and exit --output OUTPUT Output
+    file --fail Report failed jobs
+
+period:
+
+-   Period Selection --start START Start Date --end END End Date
+
+reference:
+
+-   Reference date selection --date DATE Reference date/today --month
+    Display the month of the reference --week Display the week of the
+    reference
+
+If the script is used with the fail option will give a report of the
+failed jobs. The period for which the report is generated is the either
+selected by a start date and end date (the default end date is the day
+the script is called), or by a period related to a reference date where
+the (the default reference date is the day the script is called). The
+output of the report script is a json file that contains a set of all
+users and their activity in the reference period. Example data for an
+user is the fallowing json fragment:
+
+"<Gunn.Lyse@nsd.no>": {
+
+-   "create\_time": "2016-10-20T10:49:00.334892", "update\_time":
+    "2016-10-20T10:59:40.907942"
+
+    "email": "<Gunn.Lyse@nsd.no>", "id": 31, "gold": {
+
+    -   "jobs": {
+        -   "<185.Gunn.Lyse@nsd.no>": {
+
+            -   "amount": 9, "cpus": 1, "project": "gx\_default"
+
+            <!-- -->
+
+            -   }
+
+    <!-- -->
+
+    -   }
+
+    }
+
+    -   "jobs": {
+        -   "local": \[
+            -   { "create\_time": "2016-10-20T10:56:05.683958",
+                "duration": 7, "job\_runner\_name": "local", "state":
+                "ok", "tool\_id": "langid.py", "update\_time":
+                "2016-10-20T10:56:12.946793" }
+
+            \], "slurm": \[
+            -   { "create\_time": "2016-10-20T10:57:01.067035",
+                "duration": 81, "job\_runner\_name": "drmaa", "slurm": {
+                -   "amount": 9, "cpus": 1, "project": "gx\_default"
+
+                }, "state": "ok", "tool\_id": "obt\_tokenizer",
+                "update\_time": "2016-10-20T10:58:22.336679" },
+
+            \]
+
+        },
+
+}
+
+The record contains the basic information when the user was created and
+when his last activity was performed. The information of the slurm jobs
+performed by the user is stored into the gold part of the fragment. N.B.
+This list is the comprehensive list of all jobs submitted by the user.
+This is stored only for logging purposes and can be removed in the
+future. The jobs part of the fragment is separated into local and slurm
+jobs. The jobs here are only relevant to the period selected by the user
+of the reporting script.
+
+If the reporting script is used with the --fail option it will output a
+list of fail jobs for the selected period. The output is similar to the
+default one but the jobs have additional "dump" field that contains the
+output/error log of the job.
+
+The summary script works on the output of the report script. It
+generates a txt summaries about the tools and users in selected period.
+
+usage: summary script \[-h\] \[--start START\] \[--end END\] \[--date
+DATE\] \[--month\]
+
+-   \[--week\] \[--users\] \[--jobs\] \[--tools\] \[--output OUTPUT\]
+    file
+
+positional arguments:
+
+-   file Portal json report file
+
+optional arguments:
+
+-   -h, --help show this help message and exit --users Generate users
+    info --tools Generate tools info --output OUTPUT Output file
+
+period:
+
+-   Period Selection --start START Start Date --end END End Date
+
+reference:
+
+-   Reference date selection --date DATE Reference date/today --month
+    Display the month of the reference --week Display the week of the
+    reference
+
+The script have the same period/reference specification of the period of
+interest. The idea is that the reporting script will generate an
+information for an extended period for example the last year and the
+summary script will give summary for each month/week etc. The summary
+script gives information about the users and the tools used in the
+reference period. An example activity report is the following text
+fragment.
+
+id: 1 email: <oe@ifi.uio.no> last login: 2017-03-10T16:10:45.127999
+created on: 2016-09-23T12:31:27.121080 This is a new user! For project
+gx\_default Used time: 9:25:46(68 jobs) Remaining time: 416 days,
+6:34:14 Local Jobs:
+
+-   For tool obt\_stat Used time: 0:04:19(2 jobs) For tool tokenizer
+    Used time: 0:00:33(8 jobs) For tool export\_tsv Used time: 0:15:49(9
+    jobs) For tool langid.py Used time: 0:00:31(6 jobs) For tool
+    langid\_py Used time: 0:00:17(2 jobs) For tool repp Used time:
+    0:01:33(7 jobs) For tool obt\_disambiguator Used time: 0:00:01(1
+    jobs) For tool wordcloud Used time: 0:01:03(2 jobs) For tool
+    export\_cg3 Used time: 0:05:08(3 jobs) For tool upload1 Used time:
+    0:00:32(7 jobs) For tool obt\_tokenizer Used time: 0:00:02(2 jobs)
+
+Remote Jobs:
+
+-   --- gx\_default ---
+    -   Total slurm time: 3:56:21(29 jobs, 64 cpus). Total job time: 3
+        days, 21:53:25 For tool obt\_stat slurm time: 0:00:14(2 jobs, 2
+        cpus). Job time: 0:03:50 For tool core\_nlp\_parser slurm time:
+        0:02:12(1 jobs, 6 cpus). Job time: 3 days, 20:44:32 For tool bn
+        slurm time: 3:48:54(6 jobs, 36 cpus). Job time: 0:41:49 For tool
+        driver slurm time: 0:00:09(3 jobs, 3 cpus). Job time: 0:04:30
+        For tool obt\_disambiguator slurm time: 0:00:14(2 jobs, 2 cpus).
+        Job time: 0:02:27 For tool maltparser slurm time: 0:01:18(3
+        jobs, 3 cpus). Job time: 0:04:07 For tool obt\_tokenizer slurm
+        time: 0:02:14(7 jobs, 7 cpus). Job time: 0:07:40 For tool hunpos
+        slurm time: 0:01:06(5 jobs, 5 cpus). Job time: 0:04:30
+
+------------------------------------------------------------------------
+
+The jobs are grouped by tool and are separated between the local and
+remote jobs. Th remote jobs are organized by project. In Lap we have the
+default project 'gx\_default' only. There are two reports of the
+project. One from gold jobs and one from the jobs in the period
+according to galaxy. This is the reason why the two number are
+different. In the file attached they are also different as some of the
+jobs in the gold database come from ps.hpc.
+
+An example for a summary for tools is the following text fragment:
+
+tool: obt\_disambiguator jobs: 119 users: 9 Local Jobs:
+
+-   jobs: 6 time: 2:03:56
+
+Remote Jobs:
+
+-   jobs: 113 time: 14:15:44 slurm time: 0:46:35 cpus: 113
+
+The usage of the tool is summarized from all the jobs recorded for all
+the users. N.B. the two times reported for the remote jobs correspond to
+the total time used. This shows that often the users will wait more time
+for their job to start than the job execution itself.
