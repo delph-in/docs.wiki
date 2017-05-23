@@ -32,7 +32,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [BertholdCrysmann](BertholdCrysmann)
 
--   [ChrisCurtis](ChrisCurtis)
+-   [ChrisCurtis](ChrisCurtis) (Mon-Fri, tentatively)
 
 -   [LaurieDermer](/LaurieDermer)
 
