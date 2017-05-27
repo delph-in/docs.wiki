@@ -157,6 +157,10 @@ variations:
     -   A difference list with exactly one element:
         \[ FEATURE &lt;! foo !&gt; \]
 
+    -   A dot indicates the rest of the list, rather than the next
+        element:
+        \[ FEATURE &lt; first-element, second-element . rest-of-list &gt; \]
+
     -   etc.
 
 ### Related topics
