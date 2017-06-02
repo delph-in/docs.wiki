@@ -58,50 +58,51 @@ of seminar participation and encourage students to engage as they fit.
 
 # Thesis Review
 
-\(0\) Before the thesis is submitted, the supervisor suggests a
-reviewing commitee, comprised of one external and one internal reviewer.
-The external must be from outside UiO and can be from outside norway,
-but preferably not outside europe (or more specifically the ‘bologna
-area’). ideally, the external reviewer should have some experience in
-MSc-level thesis (supervision and) reviewing. The internal reviewer
-should typically be chosen from the faculty members of our group (erik,
-jan tore, lilja, oe). Neither reviewer needs to be specialized in the
+Before the thesis is submitted, the supervisor(s) suggest(s) a reviewing
+commitee, comprised of one external and one internal reviewer. The
+external must be from outside UiO and can be from outside Norway, but
+preferably not outside Europe (or more specifically the ‘Bologna area’).
+Ideally, the external reviewer should have some experience in MSc-level
+thesis (supervision and) reviewing. The internal reviewer should
+typically be chosen from the faculty members of our group (Erik, Jan
+Tore, Lilja, Stephan). Neither reviewer needs to be specialized in the
 exact topic area of the MSc thesis, but both they should be able to
 judge the work, scholarly, technically, and practically; it may make
 sense to have the external and internal reviewers complement each other.
-Prior to the proposal, the supervisor should seeks to confirm that the
-reviewers are willing to participate in the committee.
+Prior to the proposal, the supervisor(s) should seeks to confirm that
+the reviewers are willing to participate in the committee.
 
-\(1\) The director of the I:SK Programme Board (currently jan tore)
-approves the proposed commitee; the group manager (currently oe)
-coordinates the allocation of internal reviewers among group members.
+The director of the I:SK Programme Board (currently Jan Tore) approves
+the proposed commitee; the group manager (currently Stephan) coordinates
+the allocation of internal reviewers among group members (aiming to
+load-balance over time). Once approved, the supervisor emails the
+committee details to the study adminstration.
 
-\(2\) Once approved, the supervisor emails the committee details to the
-study adminstration; see:
-
--   <http://www.mn.uio.no/ifi/for-ansatte/arbeidsstotte/undervisning/veiledning-master/>
-
-\(3\) From there on, the study administration is responsible to send an
+From there on, the study administration is responsible to send an
 appointment letter and the thesis to the external reviewer; however, the
 supervisor should make sure that both the external and internal
 reviewers receive the thesis as quickly as possible. Often, it may be
-good to send an electronic advance copy, for example.
+good to send an electronic advance copy, for example. Additionally, the
+supervisor(s) should make sure that the committee is aware of the ‘new’
+faculty-wide procedures for grade usage:
 
-\(4\) Well in advance of the period allocated for oral presentations,
-the supervisor schedules the time for the presentation in agreement with
-the reviewers, supervisor(s), and maybe even the candidate. A common
+-   <https://www.uio.no/for-ansatte/arbeidsstotte/sta/enheter/mn/eksamen/karaktersetting/>
+
+Well in advance of the period allocated for oral presentations, the
+supervisor schedules the time for the presentation in agreement with the
+reviewers, supervisor(s), and maybe even the candidate. A common
 procedure is to allow one hour for committee-internal discussion of the
 thesis, about one hour for the presentation by the candidate and
 discussion, and at least another half hour for final committee
 deliberation and paperwork.
 
-\(5\) The internal reviewer acts as the secretary of the committee, i.e.
-fills in the two forms (a grading summary and the official ‘exam’
-report) that the study administration provides (typically via the
-supervisor). The supervisor sees to it that these reports are signed and
-returned to the study administration in a timely manner.
+The internal reviewer acts as the secretary of the committee, i.e. fills
+in the official ‘exam’ report) that the study administration provides
+(typically via the supervisor). The supervisor sees to it that these
+reports are signed and returned to the study administration in a timely
+manner.
 
-\(6\) The standard schedule for reviews is as follows:
+The standard schedule for reviews is as follows:
 
 -   the reviewing committee meets for one hour, to discuss the strengths
     and weaknesses of the thesis and set a grade; the supervisor(s)
