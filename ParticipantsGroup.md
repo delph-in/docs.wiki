@@ -56,6 +56,8 @@ asterisk), so as to not interfere with access control.
 
 -   [BrandonGraves](/BrandonGraves)
 
+-   [MichaelHaeger](/MichaelHaeger)
+
 -   [DagHaug](/DagHaug)
 
 -   [PetterHaugereid](PetterHaugereid)
