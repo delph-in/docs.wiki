@@ -98,6 +98,8 @@ asterisk), so as to not interfere with access control.
 
 -   [MontserratMarimon](/MontserratMarimon)
 
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
+
 -   [NuritMelnik](NuritMelnik)
 
 -   [YusukeMiyao](/YusukeMiyao)
