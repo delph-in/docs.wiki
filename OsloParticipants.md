@@ -54,6 +54,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [BrandonGraves](/BrandonGraves)
 
+-   [MichaelHaeger](/MichaelHaeger)
+
 -   [DagHaug](/DagHaug)
 
 -   [PetterHaugereid](PetterHaugereid)
@@ -96,6 +98,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 -   [NedLetcher](NedLetcher)
 
 -   [MontserratMarimon](/MontserratMarimon)
+
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
 
 -   [NuritMelnik](NuritMelnik)
 
