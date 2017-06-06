@@ -95,11 +95,18 @@ ACE also has a native quickcheck format, which is read with:
 
     quickcheck-code           := "../ace/ace-erg-qc.txt".
 
-If you recompile ace with quickcheck compilation turned on (set
-gen\_qc = 1 in chart.c).
+ACE can also produce its quickcheck paths, but currently it is not made
+available as a run-time option. In order to produce quickcheck files
+from ACE, recompile the ACE code with the gen\_qc in 'chart.c' option
+set to 1, then use that grammar to parse some sentences. At the end, the
+quickcheck lines will be printed to stderr.
 
-Then use it to parse some sentences, at the end it will output the ace
-quickcheck code.
+Note that ACE wants to parse with the same version of the software that
+was used to compile a grammar, and the quickcheck producer (being a very
+experimental feature) does not work well with grammar compilation, so
+you can compile first with gen\_qc=0 to produce a version of ACE for
+compiling your grammar, then again with gen\_qc=1 to produce the version
+of ACE used for parsing.
 
 ### LKB
 
