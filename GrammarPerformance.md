@@ -95,8 +95,8 @@ ACE also has a native quickcheck format, which is read with:
 
     quickcheck-code           := "../ace/ace-erg-qc.txt".
 
-If you recompile ace with quickcheck compilation turned on (set gen\_qc
-= 1) in chart.c {{ int trace = 0, gen\_qc = 0; }}
+If you recompile ace with quickcheck compilation turned on (set
+gen\_qc = 1 in chart.c).
 
 Then use it to parse some sentences, at the end it will output the ace
 quickcheck code.
