@@ -68,6 +68,33 @@ generating metadata.
 
 ## Jacy Japanese Grammar (Jacy)
 
+[Anchor(Jacy)](/Anchor%28Jacy%29) *Published 2017-06-08*
+
+|                             |                                                                                                                                                                                                 |
+|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | [FrancisBond](FrancisBond)                                                                                                                                                                      |
+| contributors                | [MelanieSiegel](/MelanieSiegel); [EmilyBender](EmilyBender); [ChikaraHashimoto](ChikaraHashimoto); [StephanOepen](StephanOepen); [SanghounSong](SanghounSong); [MichaelGoodman](MichaelGoodman) |
+| contact                     | <bond@ieee.org>                                                                                                                                                                                 |
+| website                     | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                                                                         |
+| demo                        | <http://delph-in.github.io/delphin-viz/demo/>                                                                                                                                                   |
+| documentation               | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                                                                         |
+| issue tracker               | <https://github.com/delph-in/jacy/issues>                                                                                                                                                       |
+| version control             | git clone <https://github.com/delph-in/jacy.git>                                                                                                                                                |
+| latest revision             |                                                                                                                                                                                                 |
+| latest release              | See <https://github.com/delph-in/jacy/releases>                                                                                                                                                 |
+| canonical citation          | Siegel, Bender, and Bond 2016 ([.bib](https://github.com/delph-in/jacy/blob/master/citation.bib)) ([.pdf](http://www.aclweb.org/anthology/W/W02/W02-1210.pdf))                                  |
+| license                     | MIT                                                                                                                                                                                             |
+| grammar type                | [Resource grammar](/GrammarCatalogue#GrammarTypes)                                                                                                                                              |
+| required external resources | [ChaSen](/ChaSen) or [MeCab](https://github.com/taku910/mecab/) morphological analyzer                                                                                                          |
+| associated resources        | parse ranking model; unknown word handling; Hinoki treebank                                                                                                                                     |
+| lexical items               | 56,912                                                                                                                                                                                          |
+| lexical rules               | 69                                                                                                                                                                                              |
+| grammar rules               | 51                                                                                                                                                                                              |
+| features                    | 189                                                                                                                                                                                             |
+| types (with glb)            | 2,569                                                                                                                                                                                           |
+
+## Jacy Japanese Grammar (Jacy)
+
 *Published Sat Jul 2 22:15:57 UTC 2011*
 
 |                                |                                                                                                                                                       |
