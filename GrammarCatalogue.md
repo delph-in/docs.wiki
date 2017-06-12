@@ -28,7 +28,6 @@ generating metadata.
 | [ManGO](/GrammarCatalogue#MGO)                                           | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)       |
 | [HeGram](/GrammarCatalogue#HeGram)                                       | Hebrew                                                 | [LivnatHerzigSheinfux](LivnatHerzigSheinfux) |
 | *Experimental grammars*                                                  |                                                        |                                              |
-| [Min Nan Grammar](/GrammarCatalogue#Nan)                                 | Min Nan (specifically Taiwanese)                       | [MichaelGoodman](MichaelGoodman)             |
 |                                                                          | Turkish                                                | [AntskeFokkens](AntskeFokkens)               |
 |                                                                          | Georgian                                               | [IrinaBorisova](/IrinaBorisova)              |
 |                                                                          | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)                 |
@@ -68,7 +67,7 @@ generating metadata.
 
 ## Jacy Japanese Grammar (Jacy)
 
-[Anchor(Jacy)](/Anchor%28Jacy%29) *Published 2017-06-08*
+*Published 2017-06-08*
 
 |                             |                                                                                                                                                                                                 |
 |-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -92,32 +91,6 @@ generating metadata.
 | grammar rules               | 51                                                                                                                                                                                              |
 | features                    | 189                                                                                                                                                                                             |
 | types (with glb)            | 2,569                                                                                                                                                                                           |
-
-## Jacy Japanese Grammar (Jacy)
-
-*Published Sat Jul 2 22:15:57 UTC 2011*
-
-|                                |                                                                                                                                                       |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| maintainer                     | [FrancisBond](FrancisBond)                                                                                                                            |
-| contributors                   | [MelanieSiegel](/MelanieSiegel); [EmilyBender](EmilyBender); [ChikaraHashimoto](ChikaraHashimoto); [StephanOepen](StephanOepen)                       |
-| contact                        |                                                                                                                                                       |
-| website                        | <http://wiki.delph-in.net/moin/JacyTop>                                                                                                               |
-| demo                           | <http://jacy.delph-in.net/>                                                                                                                           |
-| documentation                  | <http://wiki.delph-in.net/moin/JacyDoc>                                                                                                               |
-| version control                | git clone <https://github.com/delph-in/jacy.git>                                                                                                      |
-| latest revision (last changed) | 9348 (6997)                                                                                                                                           |
-| latest release                 | 4 September 2009                                                                                                                                      |
-| canonical citation             | Siegel and Bender 2002 ([.bib](http://faculty.washington.edu/ebender/bibtex/SieBen02.bib.txt)) ([.pdf](http://www.dfki.de/~siegel/Siegel-Bender.pdf)) |
-| license                        | MIT                                                                                                                                                   |
-| grammar type                   | Resource grammar                                                                                                                                      |
-| required external resources    | [ChaSen](/ChaSen) morphological analyzer                                                                                                              |
-| associated resources           | parse ranking model; unknown word handling; Hinoki treebank                                                                                           |
-| lexical items                  | 56277                                                                                                                                                 |
-| lexical rules                  | 69                                                                                                                                                    |
-| grammar rules                  | 51                                                                                                                                                    |
-| features                       | 183                                                                                                                                                   |
-| types (with glb)               | 2519                                                                                                                                                  |
 
 ## LXGram
 
@@ -186,20 +159,6 @@ generating metadata.
 | grammar type                 | Treebank-derived grammar                                                |
 | required external components | For grammar improvement: Tiger treebank.                                |
 | associated resources         | The Savannah treebank (25k sentences); PCFG model; Disambiguation model |
-
-## Min Nan Grammar
-
-|                    |                                  |
-|--------------------|----------------------------------|
-| maintainer         | [MichaelGoodman](MichaelGoodman) |
-| latest release     | ??                               |
-| website            | none yet                         |
-| vcs                | none yet                         |
-| demo               | none yet                         |
-| documentation      | none yet                         |
-| canonical citation |                                  |
-| license            |                                  |
-| grammar type       | experimental                     |
 
 ## Spanish Resource Grammar
 
@@ -445,7 +404,7 @@ We have a script for automatically generating grammar metadata (even
 formatted as [MoinMoin](MoinMoin) or LaTeX tables). First, check out the
 script:
 
-    svn co svn://lemur.ling.washington.edu/shared/grammar-catalogue
+    git clone https://github.com/delph-in/grammar-catalogue.git
 
 Run the script with -h to get a usage menu:
 
