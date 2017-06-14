@@ -18,7 +18,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [FrancisBond](FrancisBond) (Mon-Fri)
 
--   [AntonioBranco](AntonioBranco)
+-   [AntonioBranco](AntonioBranco) (sorry, can't attend this year)
 
 -   [ToreBruland](/ToreBruland)
 
