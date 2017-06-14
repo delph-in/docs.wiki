@@ -161,7 +161,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva)
+-   [OlgaZamaraeva](OlgaZamaraeva) (Monday - Friday)
 
 -   [YiZhang](YiZhang)
 
