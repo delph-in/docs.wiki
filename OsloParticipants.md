@@ -121,7 +121,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [WoodleyPackard](/WoodleyPackard)
+-   [WoodleyPackard](/WoodleyPackard) (Monday to Friday, tentatively)
 
 -   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
 
