@@ -219,11 +219,19 @@ be the same modulo memory overflow errors).
 
 ## Spanning Only Rules
 
-In PET only, you can set rules to only apply over the entire span.
+In PET and ACE, you can set rules to only apply over the entire span.
+The configuration file syntax for PET is:
 
     spanning-only-rules := $frg-np $frg-pp $frg-s-adv $frg-i-adv
                            $frg-pp-np $frg-i-adv-np $frg-pp-int 
                            $runon_s.
+
+In the ACE config file, a similar option has the same effect (note the
+lack of $'s):
+
+    spanning-only-rules :=
+      aj-r_frg_c np-aj_frg_c np-aj_rorp-frg_c
+      pp-aj_frg_c j-aj_frg_c np_nb-frg_c np-cl_numitem_c.
 
 Making the rules spanning only for Jacy once reduced the number of tasks
 by 7.2%, and speeded things up by 5.1%.
