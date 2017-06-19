@@ -157,7 +157,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [FeiyuXu](FeiyuXu)
 
--   [PingXue](/PingXue)
+-   [PingXue](/PingXue) (Monday through Wednesday)
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
