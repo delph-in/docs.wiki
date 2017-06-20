@@ -1,3 +1,5 @@
+\#format wiki
+
 The following is the list of people invited for the [2017 DELPH-IN
 Summit](http://moin.delph-in.net/OsloTop).
 
@@ -38,7 +40,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [RebeccaDridan](RebeccaDridan)
 
--   [GuyEmerson](GuyEmerson)
+-   [GuyEmerson](GuyEmerson) (Mon-Fri)
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
