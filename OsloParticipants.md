@@ -74,7 +74,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [GordanaIlicHolen](/GordanaIlicHolen)
 
--   [DavidInman](/DavidInman)
+-   [DavidInman](/DavidInman) (Mon-Fri)
 
 -   [MartinKay](/MartinKay)
 
