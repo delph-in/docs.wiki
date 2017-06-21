@@ -167,6 +167,4 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
--   [DavidInman](/DavidInman)
-
 -   [TestUser](/TestUser)
