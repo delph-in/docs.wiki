@@ -159,7 +159,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [PingXue](/PingXue) (Monday through Wednesday)
 
--   [JustinChunleiYang](JustinChunleiYang)
+-   [JustinChunleiYang](JustinChunleiYang) (Sorry, I cannot make it this
+    time; Enjoy this event!)
 
 -   [OlgaZamaraeva](OlgaZamaraeva) (Monday - Friday)
 
