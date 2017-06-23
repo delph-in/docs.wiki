@@ -34,10 +34,6 @@ generating metadata.
 | [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
 | [Vietnamese Resource Grammar Obviously (VIRGO)](/GrammarCatalogue#VIRGO) | Vietnamese                                             | [TuanAnhLe](TuanAnhLe)                       |
 
-|                                          |         |                                |
-|------------------------------------------|---------|--------------------------------|
-| \[\#ERG English Resource Grammar (ERG)\] | English | [DanFlickinger](DanFlickinger) |
-
 ## English Resource Grammar (ERG)
 
 *Published 2014-11-21*
