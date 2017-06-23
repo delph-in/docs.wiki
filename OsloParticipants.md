@@ -50,7 +50,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [ClaireGardent](/ClaireGardent)
 
--   [MichaelGoodman](MichaelGoodman)
+-   [MichaelGoodman](MichaelGoodman) (Mon-Fri)
 
 -   [BrandonGraves](/BrandonGraves)
 
