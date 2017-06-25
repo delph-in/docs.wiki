@@ -113,7 +113,7 @@ re-opening the terminal, or logging out and back in.
         (load (format "%s/dot.emacs" logon) nil t t))))
 
 14\) Download the latest ISO table from SIL to your Grammar Matrix root
-directory (e.g. \~/delphin/matrix )
+directory (e.g. \~/delphin/matrix/trunk/ )
 
     wget http://www-01.sil.org/iso639-3/iso-639-3_20120206.tab -O iso.tab
 
