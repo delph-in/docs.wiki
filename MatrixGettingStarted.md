@@ -17,6 +17,20 @@ now with minimal password protection because of spammers:
 Most of the libraries in the Grammar Matrix have at least some
 documentation on the [MatrixDoc](MatrixDocTop) pages.
 
+Note that filling out the questionnaire is an iterative process. To get
+as much as possible out of the customization system, you should develop
+a test suite illustrating the phenomena covered by the questionnaire in
+the language you are modeling and then develop different versions of
+your ‘choices’ file (the file containing your answers to the
+questionnaire), iteratively testing the resulting grammar on your test
+suite. Furthermore, it is always wise to start small and extend
+incrementally. Even with morphologically complex languages, your very
+first version of your grammar should have a full-form lexicon. Once you
+see that working (and parsing a few sentences), you can go back and do
+the morphology. If you have a lot of morphological rules to add, for
+example, try one or two and see how they work before fleshing out full
+paradigms.
+
 In addition, [EmilyBender](EmilyBender)'s course pages for
 [Ling567](http://courses.washington.edu/ling567) at UW may be helpful.
 These course pages are updated each time the course is taught (roughly
@@ -24,7 +38,7 @@ annually), but typically follow the same schedule:
 
 -   Lab 1 is an exercise about getting familiar with the LKB and doesn't
     really relate to the Matrix.
--   Labs 2-4 walk students through creating testsuites on the one hand
+-   Labs 2-4 walk students through creating test suites on the one hand
     and filling out the customization system on the other.
 -   Labs 5-8 are about extending the grammars through tdl editing.
 
