@@ -14,8 +14,11 @@ now with minimal password protection because of spammers:
 
 ## Where can I find instructions on filling out the questionnaire?
 
-The most thorough instructions are in [EmilyBender](EmilyBender)'s
-course pages for [Ling567](http://courses.washington.edu/ling567) at UW.
+Most of the libraries in the Grammar Matrix have at least some
+documentation on the [MatrixDoc](MatrixDocTop) pages.
+
+In addition, [EmilyBender](EmilyBender)'s course pages for
+[Ling567](http://courses.washington.edu/ling567) at UW may be helpful.
 These course pages are updated each time the course is taught (roughly
 annually), but typically follow the same schedule:
 
@@ -24,9 +27,6 @@ annually), but typically follow the same schedule:
 -   Labs 2-4 walk students through creating testsuites on the one hand
     and filling out the customization system on the other.
 -   Labs 5-8 are about extending the grammars through tdl editing.
-
-In addition, most of the libraries in the Grammar Matrix have at least
-some documentation on the [MatrixDoc](/MatrixDoc) pages.
 
 ## What other software do I need?
 
