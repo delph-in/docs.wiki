@@ -54,7 +54,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [BrandonGraves](/BrandonGraves)
 
--   [MichaelHaeger](/MichaelHaeger)
+-   [MichaelHaeger](/MichaelHaeger) (Mon-Fri)
 
 -   [DagHaug](/DagHaug)
 
@@ -99,7 +99,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [MontserratMarimon](/MontserratMarimon)
 
--   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor) (Mon-Fri)
 
 -   [NuritMelnik](NuritMelnik)
 
