@@ -72,3 +72,8 @@ The key references for the Grammar Matrix are the following two papers:
 
 A complete list of publications from the Grammar Matrix project is
 available on the [project home page](http://www.delph-in.net/matrix/).
+
+## What else might be helpful?
+
+Once you are working with tdl editing, the
+[GrammarEngineeringFaq](/GrammarEngineeringFaq) pages may be helpful.
