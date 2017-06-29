@@ -192,18 +192,19 @@ generating metadata.
 
 ## Mandarin Grammar Online
 
-|                    |                                                                                                   |
-|--------------------|---------------------------------------------------------------------------------------------------|
-| maintainer         | [JustinChunleiYang](JustinChunleiYang)                                                            |
-| contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang) |
-| latest release     | July 2011                                                                                         |
-| website            | <http://wiki.delph-in.net/moin/MandarinGrammarOnline>                                             |
-| vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                                            |
-| demo               | none yet                                                                                          |
-| documentation      | none yet                                                                                          |
-| canonical citation |                                                                                                   |
-| license            | [MIT](http://svn.delph-in.net/erg/trunk/LICENSE)                                                  |
-| grammar type       | medium-sized linguistic grammar                                                                   |
+|                    |                                                                                                                                                                  |
+|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer         | [JustinChunleiYang](JustinChunleiYang)                                                                                                                           |
+| contributors       | [NatHillard](/NatHillard), [DanFlickinger](DanFlickinger), [JustinChunleiYang](JustinChunleiYang)                                                                |
+| latest release     | July 2011                                                                                                                                                        |
+| website            | <http://wiki.delph-in.net/moin/MandarinGrammarOnline>                                                                                                            |
+| vcs                | svn co svn://lemur.ling.washington.edu/shared/mandarin                                                                                                           |
+| demo               | none yet                                                                                                                                                         |
+| documentation      | none yet                                                                                                                                                         |
+| canonical citation | Yang, Chunlei & Dan Flickinger. 2014. ManGO: grammar engineering for deep linguistic processing. New Technology of Library and Information Service 30 (3):57-64. |
+| canonical citation |                                                                                                                                                                  |
+| license            | [MIT](http://svn.delph-in.net/erg/trunk/LICENSE)                                                                                                                 |
+| grammar type       | medium-sized linguistic grammar                                                                                                                                  |
 
 ## BURGER
 
