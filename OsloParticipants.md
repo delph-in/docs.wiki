@@ -44,7 +44,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [DanFlickinger](DanFlickinger)
 
--   [AntskeFokkens](AntskeFokkens)
+-   [AntskeFokkens](AntskeFokkens) (can't make it this time; have a
+    great summit!)
 
 -   [SanaeFujita](/SanaeFujita)
 
