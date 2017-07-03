@@ -59,7 +59,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [DagHaug](/DagHaug)
 
--   [PetterHaugereid](PetterHaugereid)
+-   [PetterHaugereid](PetterHaugereid) (Mon-Fri)
 
 -   [LarsHellan](/LarsHellan)
 
