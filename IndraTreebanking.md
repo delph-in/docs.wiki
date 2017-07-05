@@ -58,3 +58,18 @@ Trees &gt; Update : Automatic Update
 Trees &gt; Annotate
 
 The profile will be saved in \~/logon/lingo/lkb/src/tsdb/home/ind/
+
+# New way
+
+Based on [CapitolHillTreebank](CapitolHillTreebank)
+
+1\. Compile the grammar
+
+    ~/grammar/ind$ ace -g ace/config.tdl -G ind.dat
+
+2\. Step-by-step command line to FFTB
+
+    ~/grammar/ind$ mkprof -s tsdb/skeletons/(name of testsuite) /tmp/(name of testsuite)-demo
+    ~/grammar/ind$ art -f -a 'ace --disable-generalization -g ind.dat -O' /tmp/(name of testsuite)-demo/
+    ~/grammar/ind$ vi /tmp/(name of testsuite)-demo/edge
+    ~/grammar/ind$ fftb -g ind.dat --browser --webdir=$LOGONROOT/lingo/answer/fftb /tmp/(name of testsuite)-demo/
