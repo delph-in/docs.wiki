@@ -110,7 +110,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [MathieuMorey](/MathieuMorey)
 
--   [LuisMorgadoCosta](LuisMorgadoCosta)
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (Monday to Friday)
 
 -   [DavidMott](DavidMott)
 
