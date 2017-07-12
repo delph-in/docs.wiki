@@ -1,0 +1,26 @@
+# HPSG Introduction & Implementation
+
+### A Tutorial at HPSG 2017
+
+### Emily M. Bender & Dan Flickinger
+
+## Slides
+
+-   [Emily's slides
+    (theory)](http://faculty.washington.edu/ebender/papers/HPSG_2017_tutorial.pdf)
+
+-   Dan's slides (implementation)
+
+## Video Recordings
+
+-   [Part I](https://youtu.be/-LLpq5rCQuc) (Theory)
+
+-   [Part II](https://youtu.be/16G46s-qNJU) (Theory)
+
+-   [Part III](https://youtu.be/BbXV81AvT3M) (Theory)
+
+-   [Part IV](https://youtu.be/LnGZxRI1vb0) (Implementation)
+
+-   \[\[\|Part V\]\] (Implementation)
+
+-   \[\[\|Part VI\]\] (Implementatation)
