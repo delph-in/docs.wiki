@@ -21,6 +21,6 @@
 
 -   [Part IV](https://youtu.be/LnGZxRI1vb0) (Implementation)
 
--   \[\[\|Part V\]\] (Implementation)
+-   [Part V](https://fixme) (Implementation)
 
--   \[\[\|Part VI\]\] (Implementatation)
+-   [Part VI](https://fixme) (Implementatation)
