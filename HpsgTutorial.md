@@ -26,4 +26,4 @@ separate video files:
 
 -   [Part V](https://fixme) (Implementation)
 
--   [Part VI](https://fixme) (Implementatation)
+-   [Part VI](https://youtu.be/JksQ26ieECU) (Implementatation)
