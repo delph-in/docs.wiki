@@ -9,7 +9,8 @@
 -   [Emily's slides
     (theory)](http://faculty.washington.edu/ebender/papers/HPSG_2017_tutorial.pdf)
 
--   Dan's slides (implementation)
+-   \[\[<http://lingo.stanford.edu/danf/HPSG-implementation.pdf%7CDan's>
+    slides (implementation)
 
 ## Video Recordings
 
