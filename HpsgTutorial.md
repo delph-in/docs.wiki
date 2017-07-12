@@ -13,6 +13,9 @@
 
 ## Video Recordings
 
+The recording of this 3-hour long tutorial is broken up into six
+separate video files:
+
 -   [Part I](https://youtu.be/-LLpq5rCQuc) (Theory)
 
 -   [Part II](https://youtu.be/16G46s-qNJU) (Theory)
