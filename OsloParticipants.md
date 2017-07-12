@@ -42,7 +42,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (Mon-Fri)
 
 -   [AntskeFokkens](AntskeFokkens) (can't make it this time; have a
     great summit!)
