@@ -85,7 +85,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   [AlexanderKuhnle](/AlexanderKuhnle)
+-   [AlexanderKuhnle](/AlexanderKuhnle) (Mon-Fri)
 
 -   [TakayukiKuribayashi](/TakayukiKuribayashi)
 
