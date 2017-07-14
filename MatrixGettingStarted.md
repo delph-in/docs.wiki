@@ -79,3 +79,9 @@ Once you are working with tdl editing, the
 [GrammarEngineeringFaq](/GrammarEngineeringFaq) pages may be helpful.
 The feature geometry cheat sheets at the bottom of
 [GeFaqFeatureGeometry](GeFaqFeatureGeometry) are particularly popular.
+
+## Where can I send questions?
+
+Please join the [matrix mailing
+list](http://lists.delph-in.net/mailman/listinfo/matrix) and post
+questions there.
