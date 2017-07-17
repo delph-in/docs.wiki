@@ -1,2 +1,1 @@
-Please see my homepage
-<http://www.informatics.sussex.ac.uk/research/groups/nlp/carroll/>
+Please see my homepage <http://users.sussex.ac.uk/~johnca/>
