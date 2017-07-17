@@ -24,7 +24,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (Mon-Fri)
 
 -   [AnnCopestake](AnnCopestake)
 
