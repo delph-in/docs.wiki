@@ -117,3 +117,6 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 
 -   Discussion: Technological Enhanced Learning (Luis Morgado da Costa
     and Francis Bond)
+
+-   Discussion: Efficient algorithms for parsing/generation (John
+    Carroll)
