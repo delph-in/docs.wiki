@@ -61,7 +61,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [PetterHaugereid](PetterHaugereid) (Mon-Fri)
 
--   [LarsHellan](/LarsHellan)
+-   [LarsHellan](/LarsHellan) (Mon-Wed - offering Dan a break as
+    ghostpresenter for Trondheim)
 
 -   [FabiolaHenri](/FabiolaHenri)
 
