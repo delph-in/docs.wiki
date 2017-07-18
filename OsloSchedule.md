@@ -76,7 +76,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 | 11:00-13:00 *Plenary Session 10: Presentations* |                                                                                                                                 |
 |                   11:00-11:30                   | A DELPH-IN grammar of Thai and a new metagrammar approach which facilitates DELPH-IN grammar engineering (Glenn Slayden (20+10) |
 |                   11:30-12:00                   |                                            List appends in TDL (Guy Emerson: 20+10)                                             |
-|                   12:00-12:30                   |                 Implementing numerical expressions in Mandarin Chinese (Justin yang and Dan Flickinger: 20+10)                  |
+|                   12:00-12:30                   |                 Implementing numerical expressions in Mandarin Chinese (Justin Yang and Dan Flickinger: 20+10)                  |
 |                   12:30-13:00                   |                                        Planning Special Interest Groups (Dan Flickinger)                                        |
 |               13:00-14:00 *Lunch*               |                                                                                                                                 |
 |             14:00-18:00 *Excursion*             |                                                                                                                                 |
