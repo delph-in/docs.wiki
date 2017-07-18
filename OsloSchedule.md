@@ -115,4 +115,5 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 
 -   Discussion: Machine translation (Francis Bond, Michael Goodman)
 
--   Discussion: Technological Enhanced Learning (Luis and Francis)
+-   Discussion: Technological Enhanced Learning (Luis Morgado da Costa
+    and Francis Bond)
