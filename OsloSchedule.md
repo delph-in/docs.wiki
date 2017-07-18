@@ -21,7 +21,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |                                                |                                               Trondheim (Lars Hellan)                                                |
 |                                                |                                              Stanford (Dan Flickinger)                                               |
 |           10:45-11:15 *Coffee Break*           |                                                                                                                      |
-|        11:00-13:00 *Plenary Session 2*         |                                                                                                                      |
+|        11:15-13:00 *Plenary Session 2*         |                                                                                                                      |
 |                  11:15-12:00                   |                                           Blitz presentations (5 min each)                                           |
 |                                                |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
 |                                                |                               Automatic glossing using DELPH-IN tools (Olga Zamaraeva)                               |
