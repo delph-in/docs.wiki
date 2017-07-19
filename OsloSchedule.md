@@ -63,7 +63,6 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |                  16:00-16:45                   |                Tutorial request (Alexander Kuhnle): The SEM-I: current status and future role                |
 |                  16:45-17:15                   |           Comparing grammatical analysis of commercial product Grammarly and ERG (Ping Xue 20+10)            |
 |                  17:15-18:00                   |                          Discussion: [WordNet](/WordNet) integration (Francis Bond)                          |
-|                20:00- *Banquet*                |                                                                                                              |
 |                                                |                                                                                                              |
 
 |                                                 |                                                                                                                                 |
@@ -80,6 +79,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |                   12:30-13:00                   |                                        Planning Special Interest Groups (Dan Flickinger)                                        |
 |               13:00-14:00 *Lunch*               |                                                                                                                                 |
 |             14:00-18:00 *Excursion*             |                                                                                                                                 |
+|                20:00- *Banquet*                 |                                                                                                                                 |
 |                                                 |                                                                                                                                 |
 
 |                                      |     |     |     |
