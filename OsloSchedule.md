@@ -3,43 +3,48 @@
 This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 [Oslo](OsloTop), still very much under construction.
 
+|                                 |                                                           |
+|:-------------------------------:|:---------------------------------------------------------:|
+|      **Monday, 7 August**       |                                                           |
+| 9:00-10:30 *Plenary Session 1*  |                                                           |
+|            9:00-9:30            |    DELPH-IN Tutorial (Emily Bender and Stephan Oepen)     |
+|           9:30-10:45            |       Introductions & Site Updates (7 minutes each)       |
+|                                 |                       Introductions                       |
+|                                 |               Singapore NTU (Francis Bond)                |
+|                                 |               Incheon-Seoul (Sanghoun Song)               |
+|                                 |                  Cambridge (Guy Emerson)                  |
+|                                 |                   Sussex (John Carroll)                   |
+|                                 |                 Paris (Berthold Crysmann)                 |
+|                                 |            University of Oslo (Stephan Oepen)             |
+|                                 |          University of Washington (Emily Bender)          |
+|                                 |                 Bergen (Petter Haugereid)                 |
+|                                 |                  Trondheim (Lars Hellan)                  |
+|                                 |                 Stanford (Dan Flickinger)                 |
+|   10:45-11:15 *Coffee Break*    |                                                           |
+| 11:15-13:00 *Plenary Session 2* |                                                           |
+|           11:15-11:45           |             Blitz presentations (5 min each)              |
+|                                 | Technologically Enhanced Learning (Luis Morgado da Costa) |
+|                                 | Automatic glossing using DELPH-IN tools (Olga Zamaraeva)  |
+|                                 |           Zhong Chinese Grammar (Zhenzhen Fan)            |
+|                                 |   Neural parsing/generation with MRS (Michael Goodman)    |
+|                                 |         Indra Indonesian Grammar (David Moeljadi)         |
+|                                 |     Functional Distributional Semantics (Guy Emerson)     |
+
+\|\|11:45-12:05 \|\|Demo: Fully Open Source LKB (John Carroll) \|\|
+
 |                                                |                                                                                                                      |
-|:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
-|              **Monday, 7 August**              |                                                                                                                      |
-|         9:00-10:30 *Plenary Session 1*         |                                                                                                                      |
-|                   9:00-9:30                    |                                  DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                  |
-|                   9:30-10:45                   |                                    Introductions & Site Updates (7 minutes each)                                     |
-|                                                |                                                    Introductions                                                     |
-|                                                |                                             Singapore NTU (Francis Bond)                                             |
-|                                                |                                            Incheon-Seoul (Sanghoun Song)                                             |
-|                                                |                                               Cambridge (Guy Emerson)                                                |
-|                                                |                                                Sussex (John Carroll)                                                 |
-|                                                |                                              Paris (Berthold Crysmann)                                               |
-|                                                |                                          University of Oslo (Stephan Oepen)                                          |
-|                                                |                                       University of Washington (Emily Bender)                                        |
-|                                                |                                              Bergen (Petter Haugereid)                                               |
-|                                                |                                               Trondheim (Lars Hellan)                                                |
-|                                                |                                              Stanford (Dan Flickinger)                                               |
-|           10:45-11:15 *Coffee Break*           |                                                                                                                      |
-|        11:15-13:00 *Plenary Session 2*         |                                                                                                                      |
-|                  11:15-12:00                   |                                           Blitz presentations (5 min each)                                           |
-|                                                |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
-|                                                |                               Automatic glossing using DELPH-IN tools (Olga Zamaraeva)                               |
-|                                                |                                         Zhong Chinese Grammar (Zhenzhen Fan)                                         |
-|                                                |                                 Neural parsing/generation with MRS (Michael Goodman)                                 |
-|                                                |                                      Indra Indonesian Grammar (David Moeljadi)                                       |
-|                                                |                                  Functional Distributional Semantics (Guy Emerson)                                   |
-|                  12:00-13:00                   |             Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)              |
-|              13:00-14:00 *Lunch*               |                                                                                                                      |
+|------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| 12:05-13:00                                    | Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)                          |
+| 13:00-14:00 *Lunch*                            |                                                                                                                      |
 | 14:00-15:30 *Plenary Session 3: Presentations* |                                                                                                                      |
-|                  14:00-14:30                   |                                  Extrinsic parser evaluation (Stephan Oepen: 20+10)                                  |
-|                  14:30-15:00                   |                        Mal-rules and treebanking of EFL leaners' texts (Sanghoun Song: 20+10)                        |
-|                  15:00-15:30                   | DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10) |
-|           15:30-16:00 *Coffee Break*           |                                                                                                                      |
-|        16:00-18:00 *Plenary Session 4*         |                                                                                                                      |
-|                  16:00-17:00                   |                               Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                               |
-|                  17:00-17:30                   |                          Learning transfer rules without templates (Michael Goodman: 20+10)                          |
-|                  17:30-18:00                   |              Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)              |
+| 14:00-14:30                                    | Extrinsic parser evaluation (Stephan Oepen: 20+10)                                                                   |
+| 14:30-15:00                                    | Mal-rules and treebanking of EFL leaners' texts (Sanghoun Song: 20+10)                                               |
+| 15:00-15:30                                    | DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10) |
+| 15:30-16:00 *Coffee Break*                     |                                                                                                                      |
+| 16:00-18:00 *Plenary Session 4*                |                                                                                                                      |
+| 16:00-17:00                                    | Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                                                             |
+| 17:00-17:30                                    | Learning transfer rules without templates (Michael Goodman: 20+10)                                                   |
+| 17:30-18:00                                    | Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)                           |
 |                                                |                                                                                                                      |
 
 |                                                |                                                                                                              |
