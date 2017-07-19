@@ -48,7 +48,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |             **Tuesday, 8 August**              |                                                                                                              |
 |         9:00-10:30 *Plenary Session 5*         |                                                                                                              |
 |                   9:00-9:45                    |              Discussion: Robust unknown word handling for parsing and generation (Francis Bond)              |
-|                   9:45-10:30                   |            Discussion: Automatic language generation in a closed-world domain (Alexander Kuhnle)             |
+|                   9:45-10:30                   |     Discussion: Shapeworld for automatic language generation in a closed-world domain (Alexander Kuhnle)     |
 |           10:30-11:00 *Coffee Break*           |                                                                                                              |
 | 11:00-13:00 *Plenary Session 6: Presentations* |                                                                                                              |
 |                  11:00-11:30                   | Applying data-driven methods to build graph-structured syntacto-semantic representations (Weiwei Sun: 20+10) |
@@ -109,6 +109,9 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
     treebanks (Woodley Packard)
 
 -   Demo/Tutorial: pyDelphin and GTest (Michael Goodman)
+
+-   Demo/Tutorial: Shapeworld for automatic generation in multiple
+    languages (Alexander Kuhnle)
 
 -   Discussion: EDS and DMRS (Michael Goodman)
 
