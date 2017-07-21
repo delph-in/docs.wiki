@@ -154,7 +154,7 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [RuiWang](/RuiWang)
 
--   [WenjieWang](WenjieWang)
+-   [WenjieWang](WenjieWang) (Mon-Fri)
 
 -   [TomWasow](/TomWasow)
 
