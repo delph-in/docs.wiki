@@ -110,8 +110,8 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 
 -   Demo/Tutorial: pyDelphin and GTest (Michael Goodman)
 
--   Demo/Tutorial: Shapeworld for automatic generation in multiple
-    languages (Alexander Kuhnle)
+-   Hackathon: Shapeworld for automatic generation in multiple languages
+    (Alexander Kuhnle)
 
 -   Discussion: EDS and DMRS (Michael Goodman)
 
