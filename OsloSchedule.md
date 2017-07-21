@@ -39,7 +39,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |           15:30-16:00 *Coffee Break*           |                                                                                                                      |
 |        16:00-18:00 *Plenary Session 4*         |                                                                                                                      |
 |                  16:00-17:00                   |                               Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                               |
-|                  17:00-17:30                   |                          Learning transfer rules without templates (Michael Goodman: 20+10)                          |
+|                  17:00-17:30                   |                  String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                  |
 |                  17:30-18:00                   |              Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)              |
 |                                                |                                                                                                                      |
 
@@ -52,7 +52,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |           10:30-11:00 *Coffee Break*           |                                                                                                              |
 | 11:00-13:00 *Plenary Session 6: Presentations* |                                                                                                              |
 |                  11:00-11:30                   | Applying data-driven methods to build graph-structured syntacto-semantic representations (Weiwei Sun: 20+10) |
-|                  11:30-12:00                   |              String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)              |
+|                  11:30-12:00                   |                      Learning transfer rules without templates (Michael Goodman: 20+10)                      |
 |                  12:00-12:30                   |                        Numerical results from robust parsing (Woodley Packard: 20+10)                        |
 |                  12:30-13:00                   |            Continuous and differentiable feature structures and unification (Guy Emerson: 20+10)             |
 |              13:00-14:00 *Lunch*               |                                                                                                              |
