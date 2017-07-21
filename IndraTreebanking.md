@@ -67,9 +67,17 @@ Based on [CapitolHillTreebank](CapitolHillTreebank)
 
     ~/grammar/ind$ ace -g ace/config.tdl -G ind.dat
 
+Check by parsing sentences
+
+    ~/grammar/ind$ ace -g ind.dat -l
+
 2\. Step-by-step command line to FFTB
 
     ~/grammar/ind$ mkprof -s tsdb/skeletons/(name of testsuite) /tmp/(name of testsuite)-demo
     ~/grammar/ind$ art -f -a 'ace --disable-generalization -g ind.dat -O' /tmp/(name of testsuite)-demo/
     ~/grammar/ind$ vi /tmp/(name of testsuite)-demo/edge
     ~/grammar/ind$ fftb -g ind.dat --browser --webdir=$LOGONROOT/lingo/answer/fftb /tmp/(name of testsuite)-demo/
+
+Save the result to the gold folder and update
+
+    ~/grammar/ind$ fftb -g ind.dat /tmp/(name of testsuite)-demo/ --browser --gold tsdb/gold/(name of testsuite)
