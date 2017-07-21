@@ -80,7 +80,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [MartinKay](/MartinKay)
 
--   [BerndKiefer](BerndKiefer)
+-   [BerndKiefer](BerndKiefer) (would love to come, unfortunately can't
+    make it)
 
 -   [JongBokKim](JongBokKim)
 
