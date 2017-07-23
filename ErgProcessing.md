@@ -15,7 +15,7 @@ supporting the ERG: (a) a [‘full-blown’ DELPH-IN distribution
 for](/ErgProcessing#logon) Linux; (b) [the stand-alone ACE or PET
 parsers](/ErgProcessing#standalone), which can be compiled in various
 operating environments; and (c) a ‘thin’, portable client against the
-[REST\`\`ful on-line interface](/ErgProcessing#restful). Each of these
+[RESTful on-line interface](/ErgProcessing#restful). Each of these
 choices has distinct advantages and limitations—discussed briefly in the
 individual sections below. All three are regularly used and, thus,
 ‘suported’ by the ERG developers, who will be happy to try and assist
