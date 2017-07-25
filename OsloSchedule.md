@@ -124,3 +124,5 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 
 -   Discussion: Efficient algorithms for parsing/generation (John
     Carroll)
+
+-   Discussion: On-line forum for DELPH-IN Q&A (Olga Zamaraeva)
