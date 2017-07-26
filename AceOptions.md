@@ -44,7 +44,7 @@ Complete Reference:
 | --disable-subsumption-test | Turn off the subsumption check in generation (underspecified generation)                                                                       |         |
 | --disable-generalization   | Turn off subsumption under generalization (useful for debugging)                                                                               | 0.9.17  |
 | --ubertagging=0.001        | enable [ubertagging](UtTop)                                                                                                                    | 0.9.21  |
-| --pcfg pcfg                | use a pcfg approximation to parse (c-saw) and combine its results with the HPSG                                                                |         |
+| --pcfg=pcfg                | use a pcfg approximation to parse (c-saw) and combine its results with the HPSG                                                                |         |
 | --rooted-derivations       | include the root in the derivation (if multiple roots apply, the first listed in roots.tdl will be used)                                       |         |
 | --udx(=all)                | decorate lexeme nodes with their type; "--udx=all" decorates rule nodes too                                                                    | 0.9.24  |
 | --tsdb-stdout              | produce structured output as expected by tsdb                                                                                                  | 0.9.24  |
