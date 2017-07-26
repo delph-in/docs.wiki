@@ -277,7 +277,7 @@ following:
 
 As described above, several of the UI elements can automatically be
 toggled on or off given a choice on another subpage. The functionality
-of this is as follows: if any none empty value exists in this position,
+of this is as follows: if any non empty value exists in this position,
 then the UI element is skipped, unless the UI element matches a choice
 on a different page as described below.
 
