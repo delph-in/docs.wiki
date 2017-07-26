@@ -275,9 +275,6 @@ following:
 
 **Toggling an element on a choice**
 
-The following describes upcoming features of the matrixdef file and
-deffile.py
-
 As described above, several of the UI elements can automatically be
 toggled on or off given a choice on another subpage. The functionality
 of this is as follows: if any none empty value exists in this position,
