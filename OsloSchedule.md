@@ -11,7 +11,6 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |                   9:30-10:45                   |                                    Introductions & Site Updates (7 minutes each)                                     |
 |                                                |                                                    Introductions                                                     |
 |                                                |                                             Singapore NTU (Francis Bond)                                             |
-|                                                |                                            Incheon-Seoul (Sanghoun Song)                                             |
 |                                                |                                               Cambridge (Guy Emerson)                                                |
 |                                                |                                                Sussex (John Carroll)                                                 |
 |                                                |                                              Paris (Berthold Crysmann)                                               |
@@ -34,13 +33,12 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |              13:00-14:00 *Lunch*               |                                                                                                                      |
 | 14:00-15:30 *Plenary Session 3: Presentations* |                                                                                                                      |
 |                  14:00-14:30                   |                                  Extrinsic parser evaluation (Stephan Oepen: 20+10)                                  |
-|                  14:30-15:00                   |                        Mal-rules and treebanking of EFL leaners' texts (Sanghoun Song: 20+10)                        |
+|                  14:30-15:00                   |                  String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                  |
 |                  15:00-15:30                   | DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10) |
 |           15:30-16:00 *Coffee Break*           |                                                                                                                      |
 |        16:00-18:00 *Plenary Session 4*         |                                                                                                                      |
-|                  16:00-17:00                   |                               Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                               |
-|                  17:00-17:30                   |                  String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                  |
-|                  17:30-18:00                   |              Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)              |
+|                  16:00-16:30                   |              Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)              |
+|                  16:30-17:30                   |                               Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                               |
 |                                                |                                                                                                                      |
 
 |                                                |                                                                                                              |
