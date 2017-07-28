@@ -59,7 +59,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |                  14:45-15:30                   |                         Discussion: Information-based Morphology (Berthold Crysmann)                         |
 |           15:30-16:00 *Coffee Break*           |                                                                                                              |
 |        16:00-18:00 *Plenary Session 8*         |                                                                                                              |
-|                  16:00-16:45                   |                Tutorial request (Alexander Kuhnle): The SEM-I: current status and future role                |
+|                  16:00-16:45                   |                     Tutorial: The SEM-I: current status and future role (Stephan Oepen)                      |
 |                  16:45-17:15                   |           Comparing grammatical analysis of commercial product Grammarly and ERG (Ping Xue 20+10)            |
 |                  17:15-18:00                   |                          Discussion: [WordNet](/WordNet) integration (Francis Bond)                          |
 |                                                |                                                                                                              |
