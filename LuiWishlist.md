@@ -31,6 +31,11 @@ This is the page to add wishlist items for the Lui interface
         distribution in the logon tree? can someone provide an example
         that renders incorrectly (their .luirc or .pangoluirc and also
         /tmp/pangolui.debug.\*)? (WP 2013-07-02)
+-   2017-07-31 Feature structure diff - could be separated into two
+    steps: interactive generalization, and interactive comparison (of a
+    more general structure with a more specific structure). Comparison
+    could highlight the constraints that are only in the more specific
+    structure. (GE)
 
 ## Closed
 
