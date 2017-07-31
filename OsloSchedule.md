@@ -1,7 +1,31 @@
-# Schedule
+# Background
 
 This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 [Oslo](OsloTop), still very much under construction.
+
+# Location
+
+The meeting will be held at the [Department of
+Informatics](http://www.mn.uio.no/ifi/english/) (IFI) at the [University
+of Oslo](http://www.uio.no) (UiO). The venue is easily accessible by
+public transport from the city center and reachable by foot from the
+*Gyldenløve* hotel in a good thirty-minute walk. Please see the
+[instructions for how to reach the
+department](http://www.mn.uio.no/ifi/english/about/getting-around/).
+
+Meetings, coffee breaks, and lunches will all be at the IFI ‘faculty
+club’ (*Informatikklubben*) on the fifth floor in Section D of the
+building; this is the ‘tower’ end of the building, where there should be
+ten floors on building signs and in the elevators. It is impossible to
+reach the fifth floor from other sections of the building, hence please
+make sure to find the correct elevators or staircase first. When
+reaching the department by metro (*t-bane*) or tram (*trikk*), it is but
+a few steps from the *Forskningsparken* stop to the IFI building. Enter
+via the black foot bridge that crosses a little artificial creek and
+feeds onto a passageway through the building; from that path, take the
+entrace to the right into Section D and proceed to the fifth floor.
+
+# Monday to Wednesday: Plenary
 
 |                                                |                                                                                                                      |
 |:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
@@ -81,6 +105,8 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 |                20:00- *Banquet*                 |                                                                                                                                 |
 |                                                 |                                                                                                                                 |
 
+# Thursday and Friday: Sub-Group Meetings
+
 |                                      |     |     |     |
 |:------------------------------------:|:---:|-----|-----|
 |       **Thursday, 10 August**        |     |     |     |
@@ -93,7 +119,7 @@ This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
 | 9:00-10:30 *Special Interest Groups* |     |     |     |
 |                                      |     |     |     |
 
-# Proposed SIG topics
+# Proposed SIG Topics
 
 -   LAD: The clitic or non-clitic nature of the copula in Kazakh
     (Angelina [McMillan](/McMillan)-Major and Mike Haeger)
