@@ -1,7 +1,7 @@
 # Background
 
 This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
-[Oslo](OsloTop), still very much under construction.
+[Oslo](OsloTop).
 
 # Location
 
