@@ -23,6 +23,9 @@ parentheses).
     (2017-01-10: FCB, ZZF, DVM, MWG)
 -   Right clicking on the Macintosh ACE-LUI interface
 -   Unicode support for 2016-style SEM-Is (2017-05-02: MWG)
+-   Handling () inside of lexical items: e.g., I have lexical items with
+    disappearing segments, traditionally marked in ()s: -(y)a, -(č)iił,
+    etc. (2017-08-02: DAI)
 
 ### Done
 
