@@ -30,7 +30,8 @@ Summit](http://moin.delph-in.net/OsloTop).
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   [BertholdCrysmann](BertholdCrysmann) (Mon morning-Fri early
+    afternoon)
 
 -   [ChrisCurtis](ChrisCurtis) (Mon-Fri)
 
