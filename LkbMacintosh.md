@@ -24,12 +24,12 @@ machine.
 # LKB MacOS Version
 
 The macOS version of the LKB uses X Windows graphics, which requires
-*XQuartz*. If you don't already have this, download it from
+*XQuartz*. If you don't already have this application, download it from
 <https://www.xquartz.org> and install it. Then follow the 'Manual
 Installation' instructions on the [LkbInstallation](LkbInstallation)
 page. The file lkb\_macos.tgz contains an LKB precompiled binary,
 lkb.command. You can run this binary by typing its name in the Terminal
-application or in an xterm hosted by XQuartz. Alternatively, you can
+application or in an xterm hosted by *XQuartz*. Alternatively, you can
 just double-click it.
 
 There is built-in support for the Linguistic User Interface (LUI): see
@@ -97,11 +97,11 @@ keyboard layouts or select input methods. A workaround is to copy the
 text to the clipboard and then paste it into the parse dialog. See the
 [GeFaqUnicodeInput](GeFaqUnicodeInput) page for further suggestions.
 
-Suitable Unicode fonts for output are DejaVu Sans (attractive, with
-reasonable coverage of many scripts), Code2000 (less attractive, but
-excellent coverage), or WenQuanYi Zen Hei (reasonably attractive, with
-full CJK coverage). These are not standard macOS fonts, so you will have
-to download them yourself and install them - a suitable location on your
+Suitable Unicode fonts for output are DejaVu Sans (attractive and
+covering many scripts), Code2000 (less attractive, but with excellent
+coverage), or WenQuanYi Zen Hei (reasonably attractive, with full CJK
+coverage). These are not standard macOS fonts, so you will have to
+download them yourself and install them - a suitable location on your
 machine is /opt/X11/share/fonts/TTF/. Once installed, you can use the
 following Unix command to select DejaVu Sans:
 
@@ -128,7 +128,9 @@ The output of this command should be
 
     DejaVuSans.ttf: "DejaVu Sans" "Book"
 
-You can then start up the LKB and it will use this font.
+You can then start up the LKB and it will use this font. Note that if
+you want to input or output non-ASCII characters, you should make sure
+you are using a Unicode *locale* such as en\_US.UTF-8.
 
 ### Problems
 
