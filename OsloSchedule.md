@@ -150,3 +150,6 @@ entrace to the right into Section D and proceed to the fifth floor.
     Carroll)
 
 -   Discussion: On-line forum for DELPH-IN Q&A (Olga Zamaraeva)
+
+-   Documentation Party: Organize info already on the wiki, create
+    'start here' page (Chris Curtis)
