@@ -1,93 +1,142 @@
-# Running recent versions of the LKB on MacOS
+# Running the LKB on MacOS
 
-Currently (December 2006) there is no binary distribution of the LKB for
-MacOS in the "latest" tree. This is because the LKB developers don't
-have a Lisp licence for the Mac that would allow them to redistribute
-the binary.
+Currently (August 2017) there is an experimental version of the LKB for
+macOS, which looks and behaves similarly to the long-established version
+built in Allegro CL. At present, the code is very fluid so the changes
+to the LKB source code required for this version have not yet been
+committed to the central code repository. Until that happens, you can
+download a binary archive for macOS,
+[lkb\_macos.tgz](http://users.sussex.ac.uk/~johnca/lkb_macos.tgz). See
+the following sections for installation and usage instructions.
 
-One way to run LKB on the Mac is to buy your own Lisp licence and
-compile from source. (But I have not tried this myself, perhaps someone
-can confirm it.)
+An alternative approach is to run a Linux or Windows version of the LKB
+in a virtual machine. You can install Windows on the Mac using
+[Parallels Desktop](http://www.parallels.com/en/products/desktop/). This
+will let you run a virtual Windows machine in a window on your running
+macOS system. Then you can install the Windows binary of LKB into
+Parallels. This seems to work well. One caveat is that the virtual
+Windows machine will want to allocate its own chunk of memory when it is
+started, in order to emulate physical memory for Windows. You can
+control how much memory you want it to take; note that you will need
+substantially more physical memory than you allocate to the virtual
+machine.
 
-If you have an Intel Mac with lots of memory, you have another
-alternative. First, install Windows on the Mac using [Parallels
-Desktop](http://www.parallels.com/en/products/desktop/). This will let
-you run a virtual Windows machine in a window on your running MacOS
-system. Then you can install the Windows binary of LKB into Parallels.
-This seems to work flawlessly and quite efficiently. One caveat is that
-the virtual Windows machine will want to allocate its own chunk of
-memory when it is started, in order to emulate physical memory for
-Windows. You can control how much memory you want it to take; 512 MB has
-worked well for me. But of course this means that Parallels will use a
-bit over 512 MB on your computer, i.e. you'd better have 1 GB or more of
-physical memory if you want to do this.
+# LKB MacOS Version
 
-# Differences from the LKB Documentation
+The macOS version of the LKB uses X Windows graphics, so first install
+!XQuartz from <https://www.xquartz.org> if you don't already have it.
+Then follow the 'Manual Installation' instructions on the
+[LkbInstallation](LkbInstallation) page. The archive contains an LKB
+precompiled binary, lkb.command. You can run it by typing its name in
+the Terminal application or in an xterm hosted by XQuartz.
+Alternatively, you can just double-click the file.
 
-On the Macintosh, the LKB does not use CLIM for graphics but instead
-uses native OS X graphics. The Macintosh LKB graphics code base is
-different from the CLIM code base, and the facilities available are
-slightly more limited than those documented for the Linux/Solaris and
-Windows versions. The main differences are:
+There is built-in support for the Linguistic User Interface (LUI): see
+the [LkbLui](LkbLui) pages for information on installing and using the
+LUI. Type (lui-initialize) and (lui-shutdown) to enable and disable it,
+respectively. Unfortunately the current macOS version of the LUI has
+usability problems; to mitigate some of these, the LKB overrides the
+LUI's phrase structure tree display facilities.
 
--   The LKB menus are not displayed across the top of the Lkb Top
-    window, but are instead under the Lkb menu in the menu bar at the
-    top of the screen.
--   Windows do not have Close, Close All and Print buttons. Windows can
-    be closed the standard way, using the leftmost button in the title
-    bar. Holding the option key down while doing this closes all windows
-    of the same type. In the absence of a print button, a reasonable
-    alternative is to make a screen shot of the visible part of a
-    window, using the built-in OS X Grab application (located in
-    Applications/Utilities). See the Grab Help topic "Taking a picture
-    of a window".
--   When parsing a sentence, each parse tree is displayed in a separate
-    window. A command to show the parse chart is available in the Parse
-    menu, not in the parse result window.
--   The MRS windows that can be obtained from parse windows contain just
-    a simple textual display, so type names within them are not
-    clickable.
+# Features and Enhancements
 
-When it starts up, the LKB tries to allocate around 400MB for itself --
-this should be plenty to work with the LinGO ERG (but be aware that if
-your machine has only 512MB memory installed then you might see
-significant slow-downs if you try to run other applications at the same
-time). Smaller grammars will require less than 400MB, and if you find
-that your machine doesn't have enough memory or swap space to start up
-the LKB you can reduce its memory allocation by doing "Get Info" on it,
-selecting the check box "Open in the Classic environment", clicking on
-the "Memory" triangle, changing the minimum and preferred sizes, and
-finally unselecting the "Open in the Classic environment" check box.
+Porting the LKB to macOS has provided an opportunity to make some
+improvements to the LKB code base. In addition, the use of a different
+underlying Lisp system (SBCL with McCLIM rather than Allegro CL and its
+native CLIM implementation) gives advantages in the areas of efficiency,
+multilingual support, and visual appearance. Moreover, SBCL and McCLIM
+are open source, which means that this version of the LKB will be
+completely open source when it is fully released. Improved features
+include:
 
-There is only minimal support for this version, so do not expect quick
-fixes for any bugs you might find.
+-   Dialogs: these have been reimplemented to improve their appearance,
+    and a user-friendly file selector dialog has been added.
+-   Parser local ambiguity packing: this was previously turned off by
+    default, resulting in even moderately long or ambiguous sentences
+    over-running the chart edge limit. A couple of minor
+    packing/unpacking issues have been resolved and packing is now
+    turned on by default.
+-   Multilingual support: SBCL has excellent support for Unicode and
+    McCLIM works well for Unicode output, so the LKB can work with
+    grammars using any language script.
 
-# Legal Stuff
+Experienced LKB users might notice further refinements:
 
-This version of the LKB is built with Macintosh Common Lisp ("MCL")
-under the terms of a "redistribution" licence, so to use it you do not
-need to buy a licence for MCL. DIGITOOL holds the copyright to MCL.
+-   Aesthetic window placement, using intelligent cascading.
+-   Responsive window resizing (file selector dialogs and parse tree
+    windows reformat their contents when they are resized).
+-   More informative window titles.
+-   Info line in tree windows, showing details of the currently selected
+    tree or tree node.
+-   More intelligent defaults for view commands.
+-   Much faster type hierarchy and chart window display.
 
-DIGITOOL, INC. ("DIGITOOL") AND ITS LICENSOR MAKE NO WARRANTIES, EXPRESS
-OR IMPLIED, INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF
-MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, REGARDING MCL.
-DIGITOOL AND ITS LICENSOR DO NOT WARRANT, GUARANTEE OR MAKE ANY
-REPRESENTATIONS REGARDING THE USE OR THE RESULTS OF THE USE OF MCL IN
-TERMS OF ITS CORRECTNESS, ACCURACY, RELIABILITY, CURRENTNESS OR
-OTHERWISE. THE ENTIRE RISK AS TO THE RESULTS AND PERFORMANCE OF MCL IS
-ASSUMED BY YOU. THE EXCLUSION OF IMPLIED WARRANTIES IS NOT PERMITTED BY
-SOME STATES. THE ABOVE EXCLUSION MAY NOT APPLY TO YOU.
+# Practical Hints and Tips
 
-IN NO EVENT WILL DIGITOOL, ITS LICENSOR, THEIR DIRECTORS, OFFICERS,
-EMPLOYEES OR AGENTS BE LIABLE TO YOU FOR ANY CONSEQUENTIAL, INCIDENTAL
-OR INDIRECT DAMAGES (INCLUDING DAMAGES FOR LOSS OF BUSINESS PROFITS,
-BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, AND THE LIKE)
-ARISING OUT OF THE USE OR INABILITY TO USE MCL EVEN IF DIGITOOL AND/OR
-ITS LICENSOR HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+Text fields in dialogs do not respond to mouse or trackpad gestures
+(clicking / dragging), but expect keyboard commands using the arrow
+keys, backspace key and standard Emacs key bindings. Useful commands in
+this context are:
 
-BECAUSE SOME STATES DO NOT ALLOW THE EXCLUSION OR LIMITATION OF
-LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES, THE ABOVE LIMITATIONS
-MAY NOT APPLY TO YOU. Digitool's and its licensor's liability to you for
-actual damages for any cause whatsoever, and regardless of the form of
-the action (whether in contract, tort (including negligence), product
-liability or otherwise), will be limited to $50.
+      Ctrl-space: set mark
+      Alt-B / Alt-F: go backwards / forwards one word
+      Alt-Backspace / Alt-D: delete previous / next word
+
+In addition, the following commands access the macOS clipboard:
+
+      Ctrl-C: copy to clipboard the text between cursor and mark
+      Ctrl-X: cut to clipboard the text between cursor and mark
+      Ctrl-V: paste from clipboard at cursor
+      Ctrl-Z: undo the last change
+
+The LKB can output characters in any Unicode font. However, there is no
+font substitution: all characters to be displayed have to be in the
+(single) selected font. For input, at present there is no way to switch
+keyboard layouts or select input methods. A workaround is to copy the
+text to the clipboard and then paste it into the parse dialog. See the
+[GeFaqUnicodeInput](GeFaqUnicodeInput) page for further suggestions.
+
+Suitable Unicode fonts for output are DejaVu Sans (attractive, with
+reasonable coverage of many scripts), Code2000 (less attractive, but
+excellent coverage), or WenQuanYi Zen Hei (reasonably attractive, with
+good coverage of CJK scripts). These are not standard macOS fonts, so
+you will have to download them yourself and install them - a suitable
+location on your machine is /opt/X11/share/fonts/TTF/. You can use the
+following Unix command to select DejaVu Sans:
+
+      cat > ~/.fonts.conf <<!
+      <?xml version="1.0"?>
+      <fontconfig>
+       <dir>/opt/X11/share/fonts/TTF</dir>
+       <alias>
+       <family>sans-serif</family>
+       <prefer>
+       <family>DejaVu Sans</family>
+       <family>Code2000</family>
+       <family>WenQuanYi Zen Hei</family>
+       </prefer>
+       </alias>
+      </fontconfig>
+      !
+
+You can check that DejaVu Sans is selected by running the Unix command
+
+      fc-match Sans:
+
+The output of this command should be
+
+      DejaVuSans.ttf: "DejaVu Sans" "Book"
+
+You can then start up the LKB and it will use this font.
+
+# Problems
+
+Unanticipated errors may cause the LKB graphical interface to become
+unresponsive. This is because the underlying Lisp system is expecting
+the user to enter the debugger for that thread. To enter the debugger,
+execute (sb-thread::release-foreground) at the Lisp prompt. You can then
+type backtrace to inspect the context of the error, and Ctrl-D to kill
+the thread. The interface should then start responding again.
+
+If you encounter problems using the macOS LKB, please email the support
+address for the LKB (and other LinGO resources): lingo@delph-in.net.
