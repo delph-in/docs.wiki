@@ -1,14 +1,15 @@
 # Overview
 
-This pages summarizes the procedure of obtaining and installing the LKB
+This page summarizes the procedure for obtaining and installing the LKB
 software. The LKB is available as either a precompiled binary (for
-select platforms) or as Common-Lisp source code. Unless users do not
+select platforms) or as Common Lisp source code.
+
+We recommend you start out with a binary installation unless you do not
 have access to one of the hard- and software configurations for which
-ready-to-run binaries are provided or need to compile the sources
-because they have code of their own that requires interation with the
-LKB, we recommend you start out with a binary installation. It will be
-easier to set up and run. The complete LKB software is [Open
-Source](http://www.opensource.org/), see the
+ready-to-run binaries are provided, or if you need to compile the
+sources because you have code of their own that needs to be integrated
+with the LKB. The complete LKB software is [open
+source](http://www.opensource.org/); see the
 [LkbCopyright](LkbCopyright) page for details. Users running a
 precompiled binary may choose to install the source code too, of course,
 for example when trying to decide how to customize LKB behavior, or
@@ -41,17 +42,19 @@ Contents
 
 # Supported Hard- and Software Platforms
 
-We recommend the use of Linux. However Windows users can run recent
-versions of the LKB via [Live CD: Knoppix
-LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB)
+Our recommended platform is Linux; however, there are options for
+running the LKB on Windows and Macintosh.
 
-The latest working binary of the LKB for [MicroSoft](/MicroSoft) Windows
-is the version at http://lingo.delph-in.net/builds/2004-09-17/. There
-are no newer binary versions due to unresolved licensing issues.
+Windows users can run recent versions of the LKB via [Live CD: Knoppix
+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
+The latest working binary of the LKB for Microsoft Windows is the
+version at http://lingo.delph-in.net/builds/2004-09-17/. There are no
+newer binary versions due to unresolved licensing issues.
 
-There is only limited support from the LKB developers for the Macintosh
-version; see [LkbMacintosh](LkbMacintosh) for differences between this
-version and the LKB documentation.
+For the Macintosh, there are two alternatives: a new, native macOS
+binary of the LKB (which is under active development), or running a
+Windows or Linux version of the LKB in a virtual machine. See the
+[LkbMacintosh](LkbMacintosh) page for details.
 
 # Automated Installation
 
@@ -150,21 +153,21 @@ resides in $DELPHINHOME/lkb/windows) and double-clicking on it.
 
 # Which Version to Use: Stable vs. Latest
 
-The LKB system evolves constantly. On-going development adds new
+The LKB system is constantly evolving. On-going development adds new
 features and makes bug fixes as problems are discovered. Aiming to (i)
 make both the latest functionality and fixes available to all users and
 (ii) guarantee a functional baseline system at all times, the LKB
 developers team maintains the system in two versions, *stable* and
 *latest*. The *stable* version, usually, has been more thoroughly tested
 than later code snapshots but may lack newer functionality or support
-for recent versions of some operating systems (notably Linux). As of
-June 2005, the current LKB *stable* release was frozen in November 2002
-and will likely not work on recent Linux distributions; this version of
-the LKB is available for download from
-<http://lingo.delph-in.net/stable/>. Also available from the download
-site are regular code snapshots of the current head revision in the LKB
-source code repository (versioned according to build dates); the most
-recent snapshot of these can be retrieved from
+for recent versions of some operating systems (notably Linux). The
+current LKB *stable* release was frozen in November 2002 and will likely
+not work on recent Linux distributions; this version of the LKB is
+available for download from <http://lingo.delph-in.net/stable/>. Also
+available from the download site are regular code snapshots of the
+current head revision in the LKB source code repository (versioned
+according to build dates); the most recent snapshot of these (from
+October 2014 or later) can be retrieved from
 <http://lingo.delph-in.net/latest/>. While the LKB team is preparing an
 updated *stable* release, right now, we recommend that all new users
 consider using the *latest* version. The automated installer by default
@@ -212,15 +215,14 @@ lkb\_linux.x86.32.tgz) or (ii) the LKB source code as lkb\_source.tgz.
 Getting all three is fine too, of course. Unpack all archives into the
 DELPHINHOME, e.g. using a tool like
 [PowerArchiver](http://www.powerarchiver.com) or
-[WinZip](http://www.winzip.com) on Windows, [Stuffit
-Expander](http://www.stuffit.com/mac/downloads.html) on Macintosh, or
-the Unix *gzip* and *tar* shell commands (which are also included in the
-free CygWin package for Windows), e.g.
+[WinZip](http://www.winzip.com) on Windows, or the Unix *gzip* and *tar*
+shell commands (which are also included in the free CygWin package for
+Windows), e.g.
 
       gunzip -c lkb_data.tgz | tar xvf -
 
 If doing a binary install, at this point, you should be able to locate
-the LKB precompiled binary (lkb.exe in Windows and lkb on Unix/Mac OS X;
+the LKB precompiled binary (lkb.exe in Windows and lkb.command on macOS;
 also see the automated install section above) and just execute it.
 Confirm that the *LKB Top* window pops up and is functional and then
 proceed to adding settings to your .emacs and .bashrc (or .tcshrc)
@@ -302,25 +304,24 @@ LKB](https://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
 # Development and Supported Lisp Environments
 
 The main development environment for the LKB is
-[Franz](http://www.franz.com) Allegro CL and CLIM. The source code is
-known to work in Allegro CL on MacOS X and will likely compile with ease
-on other platforms for which Allegro CL and CLIM are available. Most
-current development targets Allegro CL versions 8.0 and 7.0 primarily,
-but older versions back to, at least, Allegro CL and CLIM 5.0 should
-still work. The current LKB user interface is built atop CLIM (the
-Common-Lisp Interface Manager), such that graphical interactions and
-visualization will only be available with Allegro CLIM; there is partial
-support for [LispWorks](http://www.lispworks.com) CLIM. The Macintosh
-binary is built using [Macintosh Common Lisp](http://www.digitool.com),
-with native OS X graphics; note that this only runs on PowerPC-based
-platforms, not the newer x86. The core of the LKB is ANSI Common-Lisp
-and is known to compile in a variety of free Lisp implementations,
-including
+[Franz](http://www.franz.com) Allegro CL and CLIM. Most development work
+has been in Allegro CL on Linux, but the code will likely compile with
+ease on other platforms for which Allegro CL and CLIM are available.
+Most current development targets Allegro CL versions 8.0 and 7.0
+primarily, but older versions back to, at least, Allegro CL and CLIM 5.0
+should still work. The current LKB user interface is built atop CLIM
+(the Common-Lisp Interface Manager), such that graphical interactions
+and visualization will only be available with Allegro CLIM; there is
+partial support for [LispWorks](http://www.lispworks.com) CLIM. The user
+interface has also recently been ported to
+[McCLIM](https://common-lisp.net/project/mcclim/), an open source
+implementation of CLIM. The core of the LKB is ANSI Common Lisp and is
+known to compile in a variety of free Lisp implementations, including
 
 -   [Steel Bank Common Lisp](http://sbcl.sourceforge.net/) on Linux (x86
-    and PPC), possibly others;
+    and PPC) and macOS (x86);
 
--   [OpenMCL](http://openmcl.clozure.com/) on MacOS X and Linux (PPC);
+-   [Clozure CL](https://ccl.clozure.com/) on macOS (x86);
 
 -   [CMUCL](http://www.cons.org/cmucl/) on Linux (x86) and Solaris
     (sparc), possibly others;
@@ -328,9 +329,9 @@ including
 -   [CLISP](http://clisp.cons.org/) on Linux (x86) and probably others.
 
 The above list is ordered according to recent experience of LKB
-developers. These free, open-source Lisp implementations typically vary
+developers. These free, open source Lisp implementations typically vary
 in which features are available on which platforms (e.g. native code
-compilation, UniCode support, multi-threading, or socket support), and
+compilation, Unicode support, multi-threading, or socket support), and
 users may need to experiment a little. The LKB provides a non-graphical
 mode of interactions (called *tty mode*; see the [LkbTty](/LkbTty) page)
 that enables basic grammar writing or deployment of an existing grammar.
@@ -360,8 +361,7 @@ see:
 -   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional);
     and
 
--   [LkbMacintosh](LkbMacintosh): Additional documentation for the Mac
-    version of the LKB;
+-   [LkbMacintosh](LkbMacintosh): Running the LKB on Macintosh;
 
 -   other Lkb pages - use the wiki search facilities to find them.
 
