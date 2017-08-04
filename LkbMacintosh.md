@@ -1,11 +1,11 @@
 # Running the LKB on MacOS
 
-Currently (August 2017) there is an experimental version of the LKB for
+Currently (August 2017) there is a new, native version of the LKB for
 macOS, which looks and behaves similarly to the long-established version
-built in Allegro CL. At present, the code is very fluid so the changes
-to the LKB source code required for this version have not yet been
-committed to the central code repository. Until that happens, you can
-download a binary archive for macOS,
+developed in Allegro CL. At present, the code is very fluid, so the
+changes to the LKB source code required for this version have not yet
+been committed to the central code repository. Until that happens, you
+can download a binary for macOS,
 [lkb\_macos.tgz](http://users.sussex.ac.uk/~johnca/lkb_macos.tgz). See
 the following sections for installation and usage instructions.
 
@@ -23,13 +23,14 @@ machine.
 
 # LKB MacOS Version
 
-The macOS version of the LKB uses X Windows graphics, so first install
-!XQuartz from <https://www.xquartz.org> if you don't already have it.
-Then follow the 'Manual Installation' instructions on the
-[LkbInstallation](LkbInstallation) page. The archive contains an LKB
-precompiled binary, lkb.command. You can run it by typing its name in
-the Terminal application or in an xterm hosted by XQuartz.
-Alternatively, you can just double-click the file.
+The macOS version of the LKB uses X Windows graphics, which requires
+*XQuartz*. If you don't already have this, download it from
+<https://www.xquartz.org> and install it. Then follow the 'Manual
+Installation' instructions on the [LkbInstallation](LkbInstallation)
+page. The file lkb\_macos.tgz contains an LKB precompiled binary,
+lkb.command. You can run this binary by typing its name in the Terminal
+application or in an xterm hosted by XQuartz. Alternatively, you can
+just double-click it.
 
 There is built-in support for the Linguistic User Interface (LUI): see
 the [LkbLui](LkbLui) pages for information on installing and using the
@@ -38,7 +39,7 @@ respectively. Unfortunately the current macOS version of the LUI has
 usability problems; to mitigate some of these, the LKB overrides the
 LUI's phrase structure tree display facilities.
 
-# Features and Enhancements
+### Features and Enhancements
 
 Porting the LKB to macOS has provided an opportunity to make some
 improvements to the LKB code base. In addition, the use of a different
@@ -71,23 +72,23 @@ Experienced LKB users might notice further refinements:
 -   More intelligent defaults for view commands.
 -   Much faster type hierarchy and chart window display.
 
-# Practical Hints and Tips
+### Practical Hints and Tips
 
 Text fields in dialogs do not respond to mouse or trackpad gestures
 (clicking / dragging), but expect keyboard commands using the arrow
 keys, backspace key and standard *emacs* key bindings. Useful commands
 in this context are:
 
-      Ctrl-space: set mark
-      Alt-B / Alt-F: go backwards / forwards one word
-      Alt-Backspace / Alt-D: delete previous / next word
+    Ctrl-space: set mark
+    Alt-B / Alt-F: go backwards / forwards one word
+    Alt-Backspace / Alt-D: delete previous / next word
 
 In addition, the following commands access the macOS clipboard:
 
-      Ctrl-C: copy to clipboard the text between cursor and mark
-      Ctrl-X: cut to clipboard the text between cursor and mark
-      Ctrl-V: paste from clipboard at cursor
-      Ctrl-Z: undo the last change
+    Ctrl-C: copy to clipboard the text between cursor and mark
+    Ctrl-X: cut to clipboard the text between cursor and mark
+    Ctrl-V: paste from clipboard at cursor
+    Ctrl-Z: undo the last change
 
 The LKB can output characters in any Unicode font. However, there is no
 font substitution: all characters to be displayed have to be in the
@@ -99,37 +100,37 @@ text to the clipboard and then paste it into the parse dialog. See the
 Suitable Unicode fonts for output are DejaVu Sans (attractive, with
 reasonable coverage of many scripts), Code2000 (less attractive, but
 excellent coverage), or WenQuanYi Zen Hei (reasonably attractive, with
-good coverage of CJK scripts). These are not standard macOS fonts, so
-you will have to download them yourself and install them - a suitable
-location on your machine is /opt/X11/share/fonts/TTF/. You can use the
+full CJK coverage). These are not standard macOS fonts, so you will have
+to download them yourself and install them - a suitable location on your
+machine is /opt/X11/share/fonts/TTF/. Once installed, you can use the
 following Unix command to select DejaVu Sans:
 
-      cat > ~/.fonts.conf <<!
-      <?xml version="1.0"?>
-      <fontconfig>
-       <dir>/opt/X11/share/fonts/TTF</dir>
-       <alias>
-       <family>sans-serif</family>
-       <prefer>
-       <family>DejaVu Sans</family>
-       <family>Code2000</family>
-       <family>WenQuanYi Zen Hei</family>
-       </prefer>
-       </alias>
-      </fontconfig>
-      !
+    cat > ~/.fonts.conf <<!
+    <?xml version="1.0"?>
+    <fontconfig>
+     <dir>/opt/X11/share/fonts/TTF</dir>
+     <alias>
+     <family>sans-serif</family>
+     <prefer>
+     <family>DejaVu Sans</family>
+     <family>Code2000</family>
+     <family>WenQuanYi Zen Hei</family>
+     </prefer>
+     </alias>
+    </fontconfig>
+    !
 
 You can verify that DejaVu Sans is selected by running the Unix command
 
-      fc-match Sans:
+    fc-match Sans:
 
 The output of this command should be
 
-      DejaVuSans.ttf: "DejaVu Sans" "Book"
+    DejaVuSans.ttf: "DejaVu Sans" "Book"
 
 You can then start up the LKB and it will use this font.
 
-# Problems
+### Problems
 
 Unanticipated errors may cause the LKB graphical interface to become
 unresponsive. This is because the underlying Lisp system is expecting
