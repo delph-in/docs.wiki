@@ -75,8 +75,8 @@ Experienced LKB users might notice further refinements:
 
 Text fields in dialogs do not respond to mouse or trackpad gestures
 (clicking / dragging), but expect keyboard commands using the arrow
-keys, backspace key and standard Emacs key bindings. Useful commands in
-this context are:
+keys, backspace key and standard *emacs* key bindings. Useful commands
+in this context are:
 
       Ctrl-space: set mark
       Alt-B / Alt-F: go backwards / forwards one word
@@ -119,7 +119,7 @@ following Unix command to select DejaVu Sans:
       </fontconfig>
       !
 
-You can check that DejaVu Sans is selected by running the Unix command
+You can verify that DejaVu Sans is selected by running the Unix command
 
       fc-match Sans:
 
