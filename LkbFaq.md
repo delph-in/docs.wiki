@@ -1,5 +1,5 @@
 These FAQs concern software issues. For grammar writing issues, see the
-Links section at the end.
+Further FAQs section at the end.
 
 # Linux
 
@@ -22,7 +22,7 @@ problems.
     Lisp system expects them to be. Please see
     [LkbInstallation](LkbInstallation) (Trouble Shooting).
 
-1.1 If you have an incompatiable version of the Motif libraries, (which
+1.1 If you have an incompatible version of the Motif libraries, (which
 currently happens for some people on AMD64: 2007-05-08) you may get a
 message like:
 
@@ -103,11 +103,11 @@ prohibitive to LKB users.
 
 # Windows
 
-1.  [WinZip/PowerArchiver](/WinZip/PowerArchiver) won't unpack the lkb
-    .tgz archive correctly. We have made two versions of the Windows
-    archive available: one .zip for [WinZip](/WinZip) (and
-    [PowerArchiver](/PowerArchiver)), one .tgz for tar/gzip. This
-    problem only affects the LKB and not the grammar files.
+[WinZip/PowerArchiver](/WinZip/PowerArchiver) won't unpack the lkb .tgz
+archive correctly. We have made two versions of the Windows archive
+available: one .zip for [WinZip](/WinZip) (and
+[PowerArchiver](/PowerArchiver)), one .tgz for tar/gzip. This problem
+only affects the LKB and not the grammar files.
 
 # General LKB problems
 
@@ -271,10 +271,11 @@ serious problems.
 
 # Compilation
 
-When trying to compile with Allegro Common Lisp, the following error
-appears: Error: "COMMON-LISP" is not the name of a package.
+When trying to compile with Allegro Common Lisp, the following error may
+appear:
 
--   \[condition type: package-error\]
+    Error: "COMMON-LISP" is not the name of a package.
+      [condition type: package-error]
 
 This problem arises when one inadvertently uses a case-sensitive version
 of Allegro CL. Starting with 6.0 you get two versions of each binary,
@@ -302,13 +303,6 @@ repeated three times. This repetition may be benign.
 
     noun-type := *null* & *null* & < >.
 
-# Problems compiling on a Macintosh
-
-The LKB source files have the standard \*nix end of line. If you want to
-compile them on a Macintosh, you may need to convert the files so that
-the end of line is Macintosh like. There are generally settings on ftp
-programs to do this.
-
-## Links
+# Further FAQs
 
 <http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/GrammarEngineeringFAQ>
