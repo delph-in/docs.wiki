@@ -56,7 +56,7 @@ entrace to the right into Section D and proceed to the fifth floor.
 |                  12:05-13:00                   |             Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)              |
 |              13:00-14:00 *Lunch*               |                                                                                                                      |
 | 14:00-15:30 *Plenary Session 3: Presentations* |                                                                                                                      |
-|                  14:00-14:30                   |                                  Extrinsic parser evaluation (Stephan Oepen: 20+10)                                  |
+|                  14:00-14:30                   |                                       List appends in TDL (Guy Emerson: 20+10)                                       |
 |                  14:30-15:00                   |                  String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                  |
 |                  15:00-15:30                   | DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10) |
 |           15:30-16:00 *Coffee Break*           |                                                                                                                      |
@@ -97,7 +97,7 @@ entrace to the right into Section D and proceed to the fifth floor.
 |           10:30-11:00 *Coffee Break*            |                                                                                                                                 |
 | 11:00-13:00 *Plenary Session 10: Presentations* |                                                                                                                                 |
 |                   11:00-11:30                   |                 Implementing numerical expressions in Mandarin Chinese (Justin Yang and Dan Flickinger: 20+10)                  |
-|                   11:30-12:00                   |                                            List appends in TDL (Guy Emerson: 20+10)                                             |
+|                   11:30-12:00                   |                                       Extrinsic parser evaluation (Stephan Oepen: 20+10)                                        |
 |                   12:00-12:30                   | A DELPH-IN grammar of Thai and a new metagrammar approach which facilitates DELPH-IN grammar engineering (Glenn Slayden: 20+10) |
 |                   12:30-13:00                   |                                        Planning Special Interest Groups (Dan Flickinger)                                        |
 |               13:00-14:00 *Lunch*               |                                                                                                                                 |
