@@ -94,10 +94,11 @@ The LKB can output characters in any Unicode font. However, there is no
 font substitution: all characters to be displayed have to be in the
 (single) selected font. For input, at present there is no way to switch
 keyboard layouts or select input methods. A workaround is to copy the
-text to the clipboard and then paste it into the parse dialog. See the
-[GeFaqUnicodeInput](GeFaqUnicodeInput) page for further suggestions.
+text to the clipboard and then paste it into the parse dialog. The
+[GeFaqUnicodeInput](GeFaqUnicodeInput) page suggests further
+workarounds.
 
-Suitable Unicode fonts for output are DejaVu Sans (attractive and
+Suitable Unicode fonts for output are DejaVu Sans (attractive, and
 covering many scripts), Code2000 (less attractive, but with excellent
 coverage), or WenQuanYi Zen Hei (reasonably attractive, with full CJK
 coverage). These are not standard macOS fonts, so you will have to
