@@ -99,7 +99,7 @@ text to the clipboard and then paste it into the parse dialog. The
 workarounds.
 
 Suitable Unicode fonts for output are DejaVu Sans (attractive, and
-covering many scripts), Code2000 (less attractive, but with excellent
+covering many scripts), Code2000 (less attractive, but with even better
 coverage), or WenQuanYi Zen Hei (reasonably attractive, with full CJK
 coverage). These are not standard macOS fonts, so you will have to
 download them yourself and install them - a suitable location on your
