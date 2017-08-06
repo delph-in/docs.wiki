@@ -98,7 +98,7 @@ morphosyntactic differences between lexical entries.
 
 The **Semantic Interface** (SEM-I) is an optional component in DELPH-IN
 grammars that spells out the inventory of valid predicates, roles,
-variable types, variable properties, and such. The \[\[
+variable types, variable properties, and such.
 
 While MRSs are the primary objects of meaning representation in
 DELPH-IN grammars, a number of variants have been defined throughout the
