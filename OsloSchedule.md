@@ -23,7 +23,7 @@ reaching the department by metro (*t-bane*) or tram (*trikk*), it is but
 a few steps from the *Forskningsparken* stop to the IFI building. Enter
 via the black foot bridge that crosses a little artificial creek and
 feeds onto a passageway through the building; from that path, take the
-entrace to the right into Section D and proceed to the fifth floor.
+entrance to the right into Section D and proceed to the fifth floor.
 
 # Monday to Wednesday: Plenary
 
