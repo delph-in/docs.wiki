@@ -73,27 +73,32 @@ see below). An MRS consists of:
 Each EP has a **label** (aka **handle**), a **predicate symbol** (or
 **pred** or **relation**) and a list of **arguments**. In many EPs (and
 in some grammars increasingly in all EPs), one of those arguments can be
-considered a **distinguished variable** (or **characteristic
-variable**). Depending on the type of the EP, this can be either an
-**event** variable or a **referential index** . The value of the other
+considered an **inherent variable** (or ‘distinguished’ or
+‘characteristic’ variable). Depending on the type of the EP, this can be
+either an **event** or **instance** variable. The value of the other
 arguments may be either a handle or a variable. Handle-valued arguments
 are typically either the label of another EP or related via a handle
 constraint to the label of another EP. Variable-valued arguments are
-typically distinguished variables of other EPs within the same MRS.
+typically inherent variables of other EPs within the same MRS.
 
-The [formatting conventions](RmrsPos) for predicate symbols allow them
-to encode **lemma**, **part of speech**, and additional **coarse sense
-distinctions** as well as distinguishing between **lexical predicates**
+The [naming conventions](RmrsPos) for predicate symbols allow them to
+encode **lemma**, **part of speech**, and additional **coarse sense
+distinctions** as well as distinguishing between **surface predicates**
 (typically associated with particular lexical entries, where the
-lemmatized surface form occurs in the predicate symbol) and **grammar
-predicates** (or **gpreds**) introduced by grammatical rules or
-semantically decomposed lexical entries.
+lemmatized surface form occurs in the predicate symbol) and **abstract
+predicates** (which at times have been called ‘grammar predicates’)
+introduced by grammatical rules or semantically decomposed lexical
+entries.
 
 Note that DELPH-IN grammars typically do not make sense distinctions in
 MRS predicate symbols unless the sense distinction correlates with
 morphosyntactic differences between lexical entries.
 
 <img src="http://faculty.washington.edu/ebender/dogbarks.jpg" title="http://faculty.washington.edu/ebender/dogbarks.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/dogbarks.jpg" />
+
+The **Semantic Interface** (SEM-I) is an optional component in DELPH-IN
+grammars that spells out the inventory of valid predicates, roles,
+variable types, variable properties, and such. The \[\[
 
 While MRSs are the primary objects of meaning representation in
 DELPH-IN grammars, a number of variants have been defined throughout the
