@@ -14,7 +14,7 @@ public transport from the city center and reachable by foot from the
 department](http://www.mn.uio.no/ifi/english/about/getting-around/).
 
 Meetings, coffee breaks, and lunches will all be at the IFI ‘faculty
-club’ (*Informatikklubben*) on the fifth floor in Section D of the
+club’ (*Informatikksalen*) on the fifth floor in Section D of the
 building; this is the ‘tower’ end of the building, where there should be
 ten floors on building signs and in the elevators. It is impossible to
 reach the fifth floor from other sections of the building, hence please
