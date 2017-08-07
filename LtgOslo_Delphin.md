@@ -8,6 +8,25 @@ overviews of (more or less) relevant developments at individual sites.
 This page is intended to develop into a stream of LTG updates related to
 DELPH-IN.
 
+# 2017 Site Update
+
+Continuous, if sometimes low-energy: ERG Semantic Documentation,
+MRS-derived dependencies (in 2017 so far, SDP about as popular as the
+PCEDT; four papers and one keynote at ACL use ERG-based dependencies),
+1214 [WikiWoods](WikiWoods) release imminent: new, ‘atomic’ export
+format.
+
+Ongoing doctoral project (Murhaf Fares): Joint learning for the
+identification, bracketing, and thematic interpretation of nominal
+compounds.
+[Comparison](http://folk.uio.no/murhaff/nnbracketing/bracketing.html) of
+bracketing in [DeepBank](DeepBank), PCEDT, and PTB.
+
+Completed MSc project (Kjetil Bugge Kristoffersen): Extract
+‘high-quality’ corpus from Common Crawl: 130 billion tokens of English.
+
+New initiative: Nordic Language Processing Laboratory (NLPL).
+
 # 2016 Site Update
 
 Currently not much funded project activity with near-exclusive focus on
