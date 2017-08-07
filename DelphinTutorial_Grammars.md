@@ -65,12 +65,12 @@ structure rules).
 ## Structures
 
 The structures licensed by DELPH-IN grammars are attribute-value
-matrices, which tend to be very large. The LKB (see
-[LKB](DelphinTutorial_Processing)) provides support for interactively
-exploring these structures. In general, the most commonly used display
-formats are CFG-like trees, with node labels abbreviating the feature
-structures at the nodes and the various formats for displaying the MRS
-associated with a node (usually the root).
+matrices, which tend to be very large. The LKB and to some degree ACE
+(see [LKB](DelphinTutorial_Processing)) provide support for
+interactively exploring these structures. In general, the most commonly
+used display formats are CFG-like trees, with node labels abbreviating
+the feature structures at the nodes and the various formats for
+displaying the MRS associated with a node (usually the root).
 
 ## Treebanks
 
@@ -82,7 +82,7 @@ The result of processing an input string in the analysis direction with
 a DELPH-IN grammar and one of the associated processors, if successful,
 is a **parse forest** giving all or a subset of the analyses licensed by
 the grammar. The **treebanking tools**
-([ItsdbTreebanking](ItsdbTreebanking) and the new full-forest
+([ItsdbTreebanking](ItsdbTreebanking) and the newer full-forest
 treebanker) calculate **discriminants** (syntactic or semantic) each of
 which divide the parse forest in two. Annotators select trees by
 choosing among these discriminants. Treebanks are important for training
