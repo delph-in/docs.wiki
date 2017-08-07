@@ -32,7 +32,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |               **Monday, 7 August**                |                                                                                                                                               |
 |          9:00-10:45 *Plenary Session 1*           |                                                                                                                                               |
 |                     9:00-9:30                     |                                              DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                               |
-|                    9:30-10:45                     |                                                 Introductions & Site Updates (7 minutes each)                                                 |
+|                    9:30-10:45                     |                                               **Introductions & Site Updates** (7 Minutes Each)                                               |
 |                                                   |                                                                 Introductions                                                                 |
 |                                                   |                                       [Singapore](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                                        |
 |                                                   |                                                            Cambridge (Guy Emerson)                                                            |
@@ -45,7 +45,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                                                   |                                                           Stanford (Dan Flickinger)                                                           |
 |            10:45-11:15 *Coffee Break*             |                                                                                                                                               |
 | 11:15-13:00 *Plenary Session 2 -- Chair: Francis* |                                                                                                                                               |
-|                    11:15-11:45                    |                                                       Blitz presentations (5 min each)                                                        |
+|                    11:15-11:45                    |                                                     **Blitz Presentations** (5 min each)                                                      |
 |                                                   |                       [Technologically Enhanced Learning](http://www.delph-in.net/2017/tel.pdf) (Luis Morgado da Costa)                       |
 |                                                   |                       [Automatic Glossing Using DELPH-IN Tools](http://www.delph-in.net/2017/olga.pdf) (Olga Zamaraeva)                       |
 |                                                   |                                [Zhong Chinese Grammar](http://www.delph-in.net/2017/zhong.pdf) (Zhenzhen Fan)                                 |
