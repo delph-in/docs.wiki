@@ -34,12 +34,12 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                   9:00-9:30                    |                                  DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                  |
 |                   9:30-10:45                   |                                    Introductions & Site Updates (7 minutes each)                                     |
 |                                                |                                                    Introductions                                                     |
-|                                                |                         [Singapore NTU](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                         |
+|                                                |                           [Singapore](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                           |
 |                                                |                                               Cambridge (Guy Emerson)                                                |
 |                                                |                                                Sussex (John Carroll)                                                 |
 |                                                |                                              Paris (Berthold Crysmann)                                               |
-|                                                |                                          University of Oslo (Stephan Oepen)                                          |
-|                                                |                    [University of Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                    |
+|                                                |                        <http://moin.delph-in.net/LtgOslo/Delphin%7COslo>\]\] (Stephan Oepen)                         |
+|                                                |                           [Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                           |
 |                                                |                         [Bergen](http://www.delph-in.net/2017/bergen.pdf) (Petter Haugereid)                         |
 |                                                |                        [Trondheim](http://www.delph-in.net/2017/trondheim.pdf) (Lars Hellan)                         |
 |                                                |                                              Stanford (Dan Flickinger)                                               |
