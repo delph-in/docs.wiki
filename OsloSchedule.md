@@ -27,43 +27,43 @@ entrance to the right into Section D and proceed to the fifth floor.
 
 # Monday to Wednesday: Plenary
 
-|                                                |                                                                                                                      |
-|:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
-|              **Monday, 7 August**              |                                                                                                                      |
-|         9:00-10:45 *Plenary Session 1*         |                                                                                                                      |
-|                   9:00-9:30                    |                                  DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                  |
-|                   9:30-10:45                   |                                    Introductions & Site Updates (7 minutes each)                                     |
-|                                                |                                                    Introductions                                                     |
-|                                                |                           [Singapore](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                           |
-|                                                |                                               Cambridge (Guy Emerson)                                                |
-|                                                |                           [Sussex](http://www.delph-in.net/2017/sussex.pdf) (John Carroll)                           |
-|                                                |                                              Paris (Berthold Crysmann)                                               |
-|                                                |                           [Oslo](http://moin.delph-in.net/LtgOslo/Delphin) (Stephan Oepen)                           |
-|                                                |                           [Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                           |
-|                                                |                         [Bergen](http://www.delph-in.net/2017/bergen.pdf) (Petter Haugereid)                         |
-|                                                |                           [Trondheim](http://www.delph-in.net/2017/ntnu.pdf) (Lars Hellan)                           |
-|                                                |                                              Stanford (Dan Flickinger)                                               |
-|           10:45-11:15 *Coffee Break*           |                                                                                                                      |
-|        11:15-13:00 *Plenary Session 2*         |                                                                                                                      |
-|                  11:15-11:45                   |                                           Blitz presentations (5 min each)                                           |
-|                                                |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
-|                                                |          [Automatic Glossing Using DELPH-IN Tools](http://www.delph-in.net/2017/olga.pdf) (Olga Zamaraeva)           |
-|                                                |                                         Zhong Chinese Grammar (Zhenzhen Fan)                                         |
-|                                                |           [Neural Parsing/Generation with MRS](http://www.delph-in.net/2017/neural.pdf) (Michael Goodman)            |
-|                                                |                                      Indra Indonesian Grammar (David Moeljadi)                                       |
-|                                                |                                  Functional Distributional Semantics (Guy Emerson)                                   |
-|                  11:45-12:05                   |                  [Demo: Fully Open Source LKB](http://www.delph-in.net/2017/lkb.pdf) (John Carroll)                  |
-|                  12:05-13:00                   |             Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)              |
-|              13:00-14:00 *Lunch*               |                                                                                                                      |
-| 14:00-15:30 *Plenary Session 3: Presentations* |                                                                                                                      |
-|                  14:00-14:30                   |                                       List appends in TDL (Guy Emerson: 20+10)                                       |
-|                  14:30-15:00                   |                  String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                  |
-|                  15:00-15:30                   | DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10) |
-|           15:30-16:00 *Coffee Break*           |                                                                                                                      |
-|        16:00-18:00 *Plenary Session 4*         |                                                                                                                      |
-|                  16:00-16:30                   |              Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)              |
-|                  16:30-17:30                   |                               Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                               |
-|                                                |                                                                                                                      |
+|                                                   |                                                                                                                      |
+|:-------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
+|               **Monday, 7 August**                |                                                                                                                      |
+|          9:00-10:45 *Plenary Session 1*           |                                                                                                                      |
+|                     9:00-9:30                     |                                  DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                  |
+|                    9:30-10:45                     |                                    Introductions & Site Updates (7 minutes each)                                     |
+|                                                   |                                                    Introductions                                                     |
+|                                                   |                           [Singapore](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                           |
+|                                                   |                                               Cambridge (Guy Emerson)                                                |
+|                                                   |                           [Sussex](http://www.delph-in.net/2017/sussex.pdf) (John Carroll)                           |
+|                                                   |                                              Paris (Berthold Crysmann)                                               |
+|                                                   |                           [Oslo](http://moin.delph-in.net/LtgOslo/Delphin) (Stephan Oepen)                           |
+|                                                   |                           [Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                           |
+|                                                   |                         [Bergen](http://www.delph-in.net/2017/bergen.pdf) (Petter Haugereid)                         |
+|                                                   |                           [Trondheim](http://www.delph-in.net/2017/ntnu.pdf) (Lars Hellan)                           |
+|                                                   |                                              Stanford (Dan Flickinger)                                               |
+|            10:45-11:15 *Coffee Break*             |                                                                                                                      |
+| 11:15-13:00 *Plenary Session 2 -- Chair: Francis* |                                                                                                                      |
+|                    11:15-11:45                    |                                           Blitz presentations (5 min each)                                           |
+|                                                   |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
+|                                                   |          [Automatic Glossing Using DELPH-IN Tools](http://www.delph-in.net/2017/olga.pdf) (Olga Zamaraeva)           |
+|                                                   |                                         Zhong Chinese Grammar (Zhenzhen Fan)                                         |
+|                                                   |           [Neural Parsing/Generation with MRS](http://www.delph-in.net/2017/neural.pdf) (Michael Goodman)            |
+|                                                   |                                      Indra Indonesian Grammar (David Moeljadi)                                       |
+|                                                   |                                  Functional Distributional Semantics (Guy Emerson)                                   |
+|                    11:45-12:05                    |                  [Demo: Fully Open Source LKB](http://www.delph-in.net/2017/lkb.pdf) (John Carroll)                  |
+|                    12:05-13:00                    |             Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)              |
+|                13:00-14:00 *Lunch*                |                                                                                                                      |
+|  14:00-15:30 *Plenary Session 3: Presentations*   |                                                                                                                      |
+|                    14:00-14:30                    |                                       List appends in TDL (Guy Emerson: 20+10)                                       |
+|                    14:30-15:00                    |                  String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                  |
+|                    15:00-15:30                    | DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10) |
+|            15:30-16:00 *Coffee Break*             |                                                                                                                      |
+|          16:00-18:00 *Plenary Session 4*          |                                                                                                                      |
+|                    16:00-16:30                    |              Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)              |
+|                    16:30-17:30                    |                               Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                               |
+|                                                   |                                                                                                                      |
 
 |                                                |                                                                                                              |
 |:----------------------------------------------:|:------------------------------------------------------------------------------------------------------------:|
