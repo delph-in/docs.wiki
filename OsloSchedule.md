@@ -30,7 +30,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                                                |                                                                                                                      |
 |:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------:|
 |              **Monday, 7 August**              |                                                                                                                      |
-|         9:00-10:30 *Plenary Session 1*         |                                                                                                                      |
+|         9:00-10:45 *Plenary Session 1*         |                                                                                                                      |
 |                   9:00-9:30                    |                                  DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                  |
 |                   9:30-10:45                   |                                    Introductions & Site Updates (7 minutes each)                                     |
 |                                                |                                                    Introductions                                                     |
