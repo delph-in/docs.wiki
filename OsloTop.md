@@ -51,6 +51,11 @@ sea, with daily connections to Gothenburg (Sweden), Copenhagen
 somewhat mis-leadingly nicknamed ‘Oslo Torp’ by some low-cost airlines.
 It is connected to the city of Oslo by a two-hour bus ride.
 
+# Schedule
+
+The schedule for this Summit (updated as the week proceeds) can be found
+on the [OsloSchedule](OsloSchedule) page.
+
 # Social Event
 
 # Coffee Breaks and Lunches
