@@ -73,13 +73,13 @@ Logic; see below). An MRS consists of:
 Each EP has a **label** (aka **handle**), a **predicate symbol** (or
 **pred** or **relation**) and a list of **arguments**. In many EPs (and
 in some grammars increasingly in all EPs), one of those arguments can be
-considered an **inherent variable** (or ‘distinguished’ or
+considered an **intrinsic variable** (or ‘distinguished’ or
 ‘characteristic’ variable). Depending on the type of the EP, this can be
 either an **event** or **instance** variable. The value of the other
 arguments may be either a handle or a variable. Handle-valued arguments
 are typically either the label of another EP or related via a handle
 constraint to the label of another EP. Variable-valued arguments are
-typically inherent variables of other EPs within the same MRS.
+typically intrinsic variables of other EPs within the same MRS.
 
 The [naming conventions](RmrsPos) for predicate symbols allow them to
 encode **lemma**, **part of speech**, and additional **coarse sense
