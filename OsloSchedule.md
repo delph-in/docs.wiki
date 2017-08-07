@@ -36,7 +36,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                                                |                                                    Introductions                                                     |
 |                                                |                           [Singapore](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                           |
 |                                                |                                               Cambridge (Guy Emerson)                                                |
-|                                                |                                                Sussex (John Carroll)                                                 |
+|                                                |                           [Sussex](http://www.delph-in.net/2017/sussex.pdf) (John Carroll)                           |
 |                                                |                                              Paris (Berthold Crysmann)                                               |
 |                                                |                           [Oslo](http://moin.delph-in.net/LtgOslo/Delphin) (Stephan Oepen)                           |
 |                                                |                           [Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                           |
@@ -49,10 +49,10 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                                                |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
 |                                                |                               Automatic glossing using DELPH-IN tools (Olga Zamaraeva)                               |
 |                                                |                                         Zhong Chinese Grammar (Zhenzhen Fan)                                         |
-|                                                |                                 Neural parsing/generation with MRS (Michael Goodman)                                 |
+|                                                |           [Neural Parsing/Generation with MRS](http://www.delph-in.net/2017/neural.pdf) (Michael Goodman)            |
 |                                                |                                      Indra Indonesian Grammar (David Moeljadi)                                       |
 |                                                |                                  Functional Distributional Semantics (Guy Emerson)                                   |
-|                  11:45-12:05                   |                                      Demo: Fully Open Source LKB (John Carroll)                                      |
+|                  11:45-12:05                   |                  [Demo: Fully Open Source LKB](http://www.delph-in.net/2017/lkb.pdf) (John Carroll)                  |
 |                  12:05-13:00                   |             Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)              |
 |              13:00-14:00 *Lunch*               |                                                                                                                      |
 | 14:00-15:30 *Plenary Session 3: Presentations* |                                                                                                                      |
