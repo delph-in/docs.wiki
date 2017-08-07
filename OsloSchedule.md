@@ -60,7 +60,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                           14:30-15:00                           |                              String unification machinery for reduplication in Hausa (Berthold Crysmann: 20+10)                               |
 |                           15:00-15:30                           |             DMRS composition for non-scopal modifiers attaching underneath scopal modifiers and quantifiers (Guy Emerson: 20+10)              |
 |                   15:30-16:00 *Coffee Break*                    |                                                                                                                                               |
-|                 16:00-18:00 *Plenary Session 4*                 |                                                                                                                                               |
+|                 16:00-17:30 *Plenary Session 4*                 |                                                                                                                                               |
 |                           16:00-16:30                           |                          Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)                           |
 |                           16:30-17:30                           |                                           Discussion: Scopal vs non-scopal modifiers (Guy Emerson)                                            |
 |                                                                 |                                                                                                                                               |
