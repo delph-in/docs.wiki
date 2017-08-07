@@ -110,13 +110,13 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                                      |     |     |     |
 |:------------------------------------:|:---:|-----|-----|
 |       **Thursday, 10 August**        |     |     |     |
-| 9:00-10:30 *Special Interest Groups* |     |     |     |
+| 9:00-18:00 *Special Interest Groups* |     |     |     |
 |                                      |     |     |     |
 
 |                                      |     |     |     |
 |:------------------------------------:|:---:|-----|-----|
 |        **Friday, 11 August**         |     |     |     |
-| 9:00-10:30 *Special Interest Groups* |     |     |     |
+| 9:00-18:00 *Special Interest Groups* |     |     |     |
 |                                      |     |     |     |
 
 # Proposed SIG Topics
