@@ -48,9 +48,9 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                    11:15-11:45                    |                                           Blitz presentations (5 min each)                                           |
 |                                                   |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
 |                                                   |          [Automatic Glossing Using DELPH-IN Tools](http://www.delph-in.net/2017/olga.pdf) (Olga Zamaraeva)           |
-|                                                   |                                         Zhong Chinese Grammar (Zhenzhen Fan)                                         |
+|                                                   |                    [Zhong Chinese Grammar](http://www.delph-in.net/2017/zhong.pdf) (Zhenzhen Fan)                    |
 |                                                   |           [Neural Parsing/Generation with MRS](http://www.delph-in.net/2017/neural.pdf) (Michael Goodman)            |
-|                                                   |                                      Indra Indonesian Grammar (David Moeljadi)                                       |
+|                                                   |                 [Indra Indonesian Grammar](http://www.delph-in.net/2017/indra.pdf) (David Moeljadi)                  |
 |                                                   |                                  Functional Distributional Semantics (Guy Emerson)                                   |
 |                    11:45-12:05                    |                  [Demo: Fully Open Source LKB](http://www.delph-in.net/2017/lkb.pdf) (John Carroll)                  |
 |                    12:05-13:00                    |             Discussion: Repositioning DELPH-IN resources as annotated data for others (Michael Goodman)              |
