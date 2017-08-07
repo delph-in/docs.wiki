@@ -57,11 +57,11 @@ scope**. Such underspecified representations can be taken as a
 description language for other kinds of semantic representations, e.g.,
 predicate logic with generalized quantifiers.
 
-The semantic information associated with an HPSG sign is called **an
-MRS**. While typically constructed through unification of typed feature
-structures (in parsing or generation), MRSs formally are not feature
-structures (or objects in the DELPH-IN Typed Feature Structure Logic;
-see below). An MRS consists of:
+The semantic information associated with an HPSG sign is called an
+**MRS**. While typically constructed through unification of typed
+feature structures (in parsing or generation), MRSs formally are not
+feature structures (or objects in the DELPH-IN Typed Feature Structure
+Logic; see below). An MRS consists of:
 
 -   a distinguished label, called the top handle
 
@@ -102,15 +102,19 @@ variable types, variable properties, and such.
 
 While MRSs are the primary objects of meaning representation in
 DELPH-IN grammars, a number of variants have been defined throughout the
-years. [Elementary Dependency Structures](EdsTop) (**EDS**) reduce the
-bag of EPs and argument structure to a variable-free dependency graph.
-Robust Minimal Recursion Semantics (**RMRS**) further decomposes
+years. Robust Minimal Recursion Semantics (**RMRS**) further decomposes
 individual EPs (into sets of predications, one per argument in the
 original EP, linked together through a unique **anchor** assumed for
-each EP), to also allow underspecification of argument roles. Dependency
-MRS (**DRMS**) overlays the EDS graph with additional information about
-label (in)equalities among EPs, to allow interconversion between the
-original MRS and its variable-free form.
+each EP), to also allow underspecification of argument roles.
+[Elementary Dependency Structures](EdsTop) (**EDS**) reduce the bag of
+EPs and argument structure to a variable-free dependency graph. EDS can
+be further simplified into strictly **bi-lexical semantic
+dependencies**, dubbed [DELPH-IN MRS
+Dependencies](http://sdp.delph-in.net) (**DM**), for compatibility with
+standard data-driven dependency parsing. To allow interconversion
+between an original MRS and a variable-free dependency graph, Dependency
+MRS (**DRMS**) overlays the EDS graph with additional scope-related
+information about label (in)equalities among EPs,
 
 While MRS in the first instance is a formalism, the name can also be
 taken to refer to the collection of analyses that have been developed
@@ -141,7 +145,7 @@ bidirectional facility to map between naming conventions for MRS
 elements employed grammar-internally (i.e. in the DTFS description of
 MRSs built compositionally during parsing or generation) and actual,
 grammar-independent MRS objectss, as specified in the **Semantic
-Interface** (SEMI). VPM documentation is available from the
+Interface** (SEM-I). VPM documentation is available from the
 [RmrsVpm](RmrsVpm) page.
 
 # LOGON Machine Translation (In)Formalism
