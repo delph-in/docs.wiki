@@ -25,7 +25,11 @@ bracketing in [DeepBank](DeepBank), PCEDT, and PTB.
 Completed MSc project (Kjetil Bugge Kristoffersen): Extract
 ‘high-quality’ corpus from Common Crawl: 130 billion tokens of English.
 
-New initiative: Nordic Language Processing Laboratory (NLPL).
+Sabbatical Syndrome Recovery:
+[SynSem](https://cas.oslo.no/research-groups/synsem-from-form-to-meaning-integrating-linguistics-and-computing-article1805-827.html)
+
+New initiative: [Nordic Language Processing
+Laboratory](http://vectors.nlpl.eu) (NLPL).
 
 # 2016 Site Update
 
