@@ -49,9 +49,13 @@ al. (2015)](http://aclweb.org/anthology/N/N15/N15-1007.pdf), [Kuhlmann &
 Jonsson (2016)](http://aclweb.org/anthology/Q/Q15/Q15-1040.pdf), [Zhang,
 et al.
 (2016)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00252),
+[Axelsson
+(2017)](http://www.diva-portal.org/smash/get/diva2:1111896/FULLTEXT01.pdf),
 [Buys & Blunsom (2017)](http://aclweb.org/anthology/P/P17/P17-1112.pdf),
 [Peng, et al. (2017)](http://aclweb.org/anthology/P/P17/P17-1186.pdf),
-or [Sun, et al. (2017)](http://aclweb.org/anthology/K/K17/K17-1005.pdf)
+[Cao, et al. (2017)](http://aclweb.org/anthology/P/P17/P17-1193.pdf),
+[Sun, et al. (2017a)](http://aclweb.org/anthology/P/P17/P17-1077.pdf),
+or [Sun, et al. (2017b)](http://aclweb.org/anthology/K/K17/K17-1005.pdf)
 show growing community interest in parsing into graph-shaped target
 representations. This development owes in part to the inclusion of
 EDS-derived bi-lexical dependencies in [Task
