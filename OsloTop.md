@@ -1,3 +1,5 @@
+<img src="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" title="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" class="external_image" alt="http://www.computational-semantics.com/webshare/20170808-delphin-oslo.jpg" />
+
 # Background
 
 The 2017 DELPH-IN Summit will be hosted by [StephanOepen](StephanOepen)
