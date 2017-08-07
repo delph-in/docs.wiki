@@ -38,7 +38,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                                                |                                               Cambridge (Guy Emerson)                                                |
 |                                                |                                                Sussex (John Carroll)                                                 |
 |                                                |                                              Paris (Berthold Crysmann)                                               |
-|                                                |                        <http://moin.delph-in.net/LtgOslo/Delphin%7COslo>\]\] (Stephan Oepen)                         |
+|                                                |                           [Oslo](http://moin.delph-in.net/LtgOslo/Delphin) (Stephan Oepen)                           |
 |                                                |                           [Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                           |
 |                                                |                         [Bergen](http://www.delph-in.net/2017/bergen.pdf) (Petter Haugereid)                         |
 |                                                |                        [Trondheim](http://www.delph-in.net/2017/trondheim.pdf) (Lars Hellan)                         |
