@@ -47,7 +47,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |        11:15-13:00 *Plenary Session 2*         |                                                                                                                      |
 |                  11:15-11:45                   |                                           Blitz presentations (5 min each)                                           |
 |                                                |                              Technologically Enhanced Learning (Luis Morgado da Costa)                               |
-|                                                |                               Automatic glossing using DELPH-IN tools (Olga Zamaraeva)                               |
+|                                                |          [Automatic Glossing Using DELPH-IN Tools](http://www.delph-in.net/2017/olga.pdf) (Olga Zamaraeva)           |
 |                                                |                                         Zhong Chinese Grammar (Zhenzhen Fan)                                         |
 |                                                |           [Neural Parsing/Generation with MRS](http://www.delph-in.net/2017/neural.pdf) (Michael Goodman)            |
 |                                                |                                      Indra Indonesian Grammar (David Moeljadi)                                       |
