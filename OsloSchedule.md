@@ -34,14 +34,14 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                   9:00-9:30                    |                                  DELPH-IN Tutorial (Emily Bender and Stephan Oepen)                                  |
 |                   9:30-10:45                   |                                    Introductions & Site Updates (7 minutes each)                                     |
 |                                                |                                                    Introductions                                                     |
-|                                                |                                             Singapore NTU (Francis Bond)                                             |
+|                                                |                         [Singapore NTU](http://www.delph-in.net/2017/ntu.pdf) (Francis Bond)                         |
 |                                                |                                               Cambridge (Guy Emerson)                                                |
 |                                                |                                                Sussex (John Carroll)                                                 |
 |                                                |                                              Paris (Berthold Crysmann)                                               |
 |                                                |                                          University of Oslo (Stephan Oepen)                                          |
-|                                                |                                       University of Washington (Emily Bender)                                        |
-|                                                |                                              Bergen (Petter Haugereid)                                               |
-|                                                |                                               Trondheim (Lars Hellan)                                                |
+|                                                |                    [University of Washington](http://www.delph-in.net/2017/uw.pdf) (Emily Bender)                    |
+|                                                |                         [Bergen](http://www.delph-in.net/2017/bergen.pdf) (Petter Haugereid)                         |
+|                                                |                        [Trondheim](http://www.delph-in.net/2017/trondheim.pdf) (Lars Hellan)                         |
 |                                                |                                              Stanford (Dan Flickinger)                                               |
 |           10:45-11:15 *Coffee Break*           |                                                                                                                      |
 |        11:15-13:00 *Plenary Session 2*         |                                                                                                                      |
