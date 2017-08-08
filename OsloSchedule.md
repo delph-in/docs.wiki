@@ -62,7 +62,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                   15:30-16:00 *Coffee Break*                    |                                                                                                                                               |
 |       16:00-17:30 *Plenary Session 4 -- Chair: Berthold*        |                                                                                                                                               |
 |                           16:00-16:30                           |                          Using ERG for feature extraction for clinical notes classification (Olga Zamaraeva: 20+10)                           |
-|                           16:30-17:30                           |                                           Discussion: Scopal vs. Non-Scopal Modifiers (Guy Emerson)                                           |
+|                           16:30-17:30                           |                            Discussion: Scopal vs. Non-Scopal Modifiers (Guy Emerson) [OsloScopalNonScopal](notes)                             |
 |                                                                 |                                                                                                                                               |
 
 |                                                |                                                                                                              |
