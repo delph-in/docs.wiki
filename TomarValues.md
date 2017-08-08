@@ -35,7 +35,7 @@ goals, viz.
     formalism enables sustained, incremental development over time and
     cross-component interoperability.
 
--   **collaboration and re-use**: DELPH-IN develops and maintains a
+-   **collaboration** and **re-use**: DELPH-IN develops and maintains a
     shared, open-source repository of interoperable tools and grammars,
     capitalizing on transparency of the development process and
     mechanisms for community involvement.
