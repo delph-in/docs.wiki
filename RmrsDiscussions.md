@@ -208,3 +208,14 @@ is probably only partial, and additional links are welcome.
     -   [Revisiting Compositionality](StanfordAlgebraAdditions):
         Discussion following up on Ann's presentation [Revisiting
         Compositionality](http://www.delph-in.net/2016/compositionality.pdf)
+
+-   Form the \[\[[OsloSchedule](OsloSchedule)\|Oslo Summit\], August
+    2017
+
+    -   [OsloScopalNonScopal](OsloScopalNonScopal): What is the
+        difference between scopal and non-scopal modifiers, and how do
+        we tell which is which?
+
+    -   [OsloEventsInstances](OsloEventsInstances): What is the
+        difference between events and instances, and do we have to keep
+        them distinct?
