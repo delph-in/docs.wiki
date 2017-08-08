@@ -124,8 +124,6 @@ entrance to the right into Section D and proceed to the fifth floor.
 -   LAD: The clitic or non-clitic nature of the copula in Kazakh
     (Angelina [McMillan](/McMillan)-Major and Mike Haeger)
 
--   LAD: Implementation of ellipsis constructions (Sanghoun Song)
-
 -   LAD: Identifying modifiers with heads across intervening material
     (David Inman)
 
@@ -150,6 +148,8 @@ entrance to the right into Section D and proceed to the fifth floor.
     Carroll)
 
 -   Discussion: On-line forum for DELPH-IN Q&A (Olga Zamaraeva)
+
+-   Discussion: More on Scopal and Non-Scopal modifiers (Stephan Oepen)
 
 -   Documentation Party: Organize info already on the wiki, create
     'start here' page (Chris Curtis)
