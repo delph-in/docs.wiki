@@ -85,7 +85,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |      16:00-18:00 *Plenary Session 8 -- Chair: Zhen Zhen*      |                                                                                                                                                                             |
 |                          16:00-16:45                          |                   Tutorial: [The SEM-I: Current Status and Future Role](http://moin.delph-in.net/ErgSemantics/Interface) (Stephan Oepen & Dan Flickinger)                   |
 |                          16:45-17:15                          |                                           Comparing grammatical analysis of commercial product Grammarly and ERG (Ping Xue 20+10)                                           |
-|                          17:15-18:00                          |                                                         Discussion: [WordNet](/WordNet) integration (Francis Bond)                                                          |
+|                          17:15-18:00                          |                                    Discussion: [WordNet](/WordNet) integration (Francis Bond) [OsloWordnet\]Notes](/OsloWordnet%5DNotes)                                    |
 |                                                               |                                                                                                                                                                             |
 
 |                                                                   |                                                                                                                                 |
