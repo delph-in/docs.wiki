@@ -206,7 +206,7 @@ David: The article. It's optional except when making verbs arguments.
 Chris: I don't have that in Lakota.
 
 Glenn: We leave quantifiers for events off because they're not
-interested in most languages. Is it the case that you want them
+interesting in most languages. Is it the case that you want them
 explicitly in this language for all?
 
 David: Not sure -- except maybe for **xe**s.
