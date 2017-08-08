@@ -51,7 +51,7 @@ aims to balance readability for both humans and machines.
 
     properties:
 
-     tense.
+      tense.
       tensed < tense.
       past < tensed.
       pres < tensed.
