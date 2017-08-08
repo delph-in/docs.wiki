@@ -47,7 +47,7 @@ BC: of non-recursive feature structures. equivalent to atoms?
 WP: if it is small inventory of atoms then it is similar to a large type
 hierarchy
 
-EB: size would be bound by \[???\]
+EB: size of the set would be bound by number of atoms in the inventory
 
 BC dont want to do closure operation by hand.
 
@@ -58,21 +58,22 @@ e.g. 30K of \[???\] in Koenig's work. With reasonable preprocessing we
 can get close to \[???\]. In parsing, can split rules but that has to
 factor in what you done in the inheritance because ... that's a hunch.
 
-EB: what is the problem with processing this on the textual lvl?
+EB: what is the problem with processing this on the textual level?
 
 BC spot which rule specifies something replace by two rules; a rule can
 introduce two exponents. Problem with doing it textually: constraints
 can come from two diff dimensions,
 
 EB: constraints on what is being expressed? no harm in having both rules
-say "case nom". we are doing it in the customiz. system.
+say "case nom". we are doing it in the customization system.
 
 BC: you dont have all the info on the textual level about the leaves
 
 EB: why does that matter? we can spit out a modified grammar
 
 BC: once you have done the \[expansion?\] e.g. run the korean grammar
-with \[???\] dump out the tdl and then \[???\]
+with YADU dump out the tdl and then \[???\] ... but this didn't happen
+and Jong-Bok removed defaults from his grammar.
 
 EB: Fokkens manipulates read-in in tdl in "spring cleaning". at the end
 what we are manipulating are grammar entities
@@ -85,12 +86,12 @@ BC: if I have no way of establishing of \[???\] to inflect this, I need
 e.g. agreement information.
 
 EB: we have the FLAG feature (Goodman & Bender), it's an unordered set
-of the same type other feature structues are. and you can check the
-inflections are satisfied
+features of the same type just like other feature structures are. and
+you can check the inflections are satisfied
 
 BC: but we also have other sets
 
-MG: one rule can satisfy any numer of requirements
+MG: one rule can satisfy any number of requirements
 
 BC: accumulation or any fusion would quality for that. common property
 of any inflectional systems, even in agglutinating langs.
