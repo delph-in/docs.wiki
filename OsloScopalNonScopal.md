@@ -189,7 +189,7 @@ intersecting with the rain predicate. We're intersecting the things that
 are raining events and the set of things that have an associated heavy
 event.
 
-Glenn: Would it be better to say the set of things that are heavy?
+Glenn: Would it be better to say the set of events that are heavy?
 
 Guy: That's not what we have in the MRS. We have two events --- raining
 and heavy. We have the second variable in case we need to modify it
@@ -351,8 +351,8 @@ Woodley: So what's the alternative?
 
 Guy: Yeahs, seems like a shame to get rid of info that we have.
 
-Glenn: If there's a vilage of stone lions and there's one who sells
-stone, he'd be the stone lion ... and he actually is a lion.
+Glenn: If there's a vilage of lions and there's one who sells stone,
+he'd be the stone lion ... and he actually is a lion.
 
 Guy: On the second question --- we agree that we want two readings for
 *Kim didn't speak for a long time* but not yet sure whether we want to
