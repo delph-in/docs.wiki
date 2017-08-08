@@ -209,8 +209,7 @@ is probably only partial, and additional links are welcome.
         Discussion following up on Ann's presentation [Revisiting
         Compositionality](http://www.delph-in.net/2016/compositionality.pdf)
 
--   Form the \[\[[OsloSchedule](OsloSchedule)\|Oslo Summit\], August
-    2017
+-   Form the [Oslo Summit](OsloSchedule), August 2017
 
     -   [OsloScopalNonScopal](OsloScopalNonScopal): What is the
         difference between scopal and non-scopal modifiers, and how do
