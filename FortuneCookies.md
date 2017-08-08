@@ -136,3 +136,9 @@
 
 -   "The nice thing about rule-based systems is, there is blame." ---
     Gina
+
+-   "Let’s pause at this point for questions." --- Guy. "What?!?!" ---
+    David I.
+
+-   "You can find a significance test that will make that difference go
+    away." --- oe
