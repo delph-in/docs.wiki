@@ -88,22 +88,22 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                          17:15-18:00                          |                                                         Discussion: [WordNet](/WordNet) integration (Francis Bond)                                                          |
 |                                                               |                                                                                                                                                                             |
 
-|                                                 |                                                                                                                                 |
-|:-----------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|
-|             **Wednesday, 9 August**             |                                                                                                                                 |
-|         9:00-10:30 *Plenary Session 9*          |                                                                                                                                 |
-|                   9:00-10:00                    |                               LAD: Discontinuous coordination in Ancient Greek (Woodley Packard)                                |
-|                   10:00-10:30                   |                                                        Business meeting                                                         |
-|           10:30-11:00 *Coffee Break*            |                                                                                                                                 |
-| 11:00-13:00 *Plenary Session 10: Presentations* |                                                                                                                                 |
-|                   11:00-11:30                   |                 Implementing numerical expressions in Mandarin Chinese (Justin Yang and Dan Flickinger: 20+10)                  |
-|                   11:30-12:00                   | A DELPH-IN grammar of Thai and a new metagrammar approach which facilitates DELPH-IN grammar engineering (Glenn Slayden: 20+10) |
-|                   12:00-12:30                   |                                       Extrinsic parser evaluation (Stephan Oepen: 20+10)                                        |
-|                   12:30-13:00                   |                                        Planning Special Interest Groups (Dan Flickinger)                                        |
-|               13:00-14:00 *Lunch*               |                                                                                                                                 |
-|             14:00-18:00 *Excursion*             |                                                                                                                                 |
-|                20:00- *Banquet*                 |                                                                                                                                 |
-|                                                 |                                                                                                                                 |
+|                                                                   |                                                                                                                                 |
+|:-----------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|
+|                      **Wednesday, 9 August**                      |                                                                                                                                 |
+|         9:00-10:30 *Plenary Session 9 -- Chair: David M.*         |                                                                                                                                 |
+|                            9:00-10:00                             |                               LAD: Discontinuous coordination in Ancient Greek (Woodley Packard)                                |
+|                            10:00-10:30                            |                                                        Business meeting                                                         |
+|                    10:30-11:00 *Coffee Break*                     |                                                                                                                                 |
+| 11:00-13:00 *Plenary Session 10: Presentations -- Chair: Woodley* |                                                                                                                                 |
+|                            11:00-11:30                            |                 Implementing numerical expressions in Mandarin Chinese (Justin Yang and Dan Flickinger: 20+10)                  |
+|                            11:30-12:00                            | A DELPH-IN grammar of Thai and a new metagrammar approach which facilitates DELPH-IN grammar engineering (Glenn Slayden: 20+10) |
+|                            12:00-12:30                            |                                       Extrinsic parser evaluation (Stephan Oepen: 20+10)                                        |
+|                            12:30-13:00                            |                                        Planning Special Interest Groups (Dan Flickinger)                                        |
+|                        13:00-14:00 *Lunch*                        |                                                                                                                                 |
+|                      14:00-18:00 *Excursion*                      |                                                                                                                                 |
+|                         20:00- *Banquet*                          |                                                                                                                                 |
+|                                                                   |                                                                                                                                 |
 
 # Thursday and Friday: Sub-Group Meetings
 
