@@ -1,6 +1,6 @@
 # Background
 
-This is the preliminary schedule for the Thirteenth DELPH-IN Summit,
+This is the schedule for the Thirteenth DELPH-IN Summit,
 [Oslo](OsloTop).
 
 # Location
