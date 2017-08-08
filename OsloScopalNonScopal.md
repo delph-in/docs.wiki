@@ -368,7 +368,7 @@ Kim spoke at least once. But they seem like they're very close. Do we
 suddenly flip to a different type of modifier. Is *rarely* a different
 kind of modifier from *not*.
 
-oe: These are all scopal.
+oe: These could all be scopal.
 
 Dan: But what about *frequently* --- where in the cline are you going to
 make that cut.
@@ -409,7 +409,7 @@ Emily: The silence was deafening.
 
 Dan: I'm sure that's what that sentence means.
 
-oe: But we're in the habit of giving more scoped readings that are
+oe: But we're in the habit of giving more scoped readings than are
 easily teased out in the world.
 
 Emily: Just a few...
