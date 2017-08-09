@@ -110,6 +110,12 @@ state-of-the-art results (as of the time of writing).
     (pdf)](http://www.aclweb.org/anthology/S14-2144) and [Subversion
     repository](http://sweaglesw.org/svn/semeval-2014-task6/tags/dublin).
 
+-   Hristov, Y, S. Penkov, A. Lascarides and S. Ramamoorthy (2017)
+    Grounding Symbols in Multimodal Instructions, Proceedings of the ACL
+    workshop on Language Grounding for Robotics, Vancouver, Canada.
+    [Paper
+    (pdf)](http://aclanthology.coli.uni-saarland.de/pdf/W/W17/W17-2807.pdf)
+
 ## Scope of Negation, Speculation, Hedges
 
 -   Velldal, Erik; Øvrelid, Lilja; Read, Jonathon & Oepen, Stephan
