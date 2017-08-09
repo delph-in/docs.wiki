@@ -1,7 +1,7 @@
 # Background
 
 Ever since we re-launched the public [DELPH-IN web
-pages](http://www.delph-in.net) (in 1214), several of us (in the
+pages](http://www.delph-in.net) (in 2014), several of us (in the
 Standing Committee, and beyond) have felt we should try to produce a
 *mission statement* for DELPH-IN, i.e. a comparatively short, concise
 text that spells out the most important, high-level (defining, in a
