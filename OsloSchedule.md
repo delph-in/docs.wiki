@@ -135,8 +135,8 @@ entrance to the right into Section D and proceed to the fifth floor.
 
 -   Demo/Tutorial: pyDelphin and GTest (Michael Goodman)
 
--   Hackathon: Shapeworld for automatic generation in multiple languages
-    (Alexander Kuhnle)
+-   Hackathon: [Shapeworld for automatic generation in multiple
+    languages](MultilingualShapeworld) (Alexander Kuhnle)
 
 -   Discussion: EDS and DMRS (Michael Goodman)
 
