@@ -92,7 +92,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |:-----------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|-----|-----|
 |                      **Wednesday, 9 August**                      |                                                                                                                                 |     |     |
 |         9:00-10:30 *Plenary Session 9 -- Chair: David M.*         |                                                                                                                                 |     |     |
-|                            9:00-10:00                             |                               LAD: Discontinuous coordination in Ancient Greek (Woodley Packard)                                |     |     |
+|                            9:00-10:00                             |            LAD: Discontinuous coordination in Ancient Greek (Woodley Packard) [Notes](OsloAncientGreekCoordination)             |     |     |
 |                            10:00-10:30                            |                                                        Business meeting                                                         |     |     |
 |                    10:30-11:00 *Coffee Break*                     |                                                                                                                                 |     |     |
 | 11:00-13:00 *Plenary Session 10: Presentations -- Chair: Woodley* |                                                                                                                                 |     |     |
