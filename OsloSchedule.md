@@ -134,6 +134,12 @@ entrance to the right into Section D and proceed to the fifth floor.
 
 # Proposed SIG Topics
 
+Please [register interest
+on-line](https://docs.google.com/a/uw.edu/spreadsheets/d/1Nok9gyiU9aCeR23QX1Y1AA2ZEYRK-0BSYVzIEWRVh8c/edit?usp=sharing)
+before lunch on Wednesday, so Dan and Emily can do their scheduling
+magic. To make that remotely possible, please abstain from trying to
+attend more than *six* sub-groups.
+
 -   LAD: The clitic or non-clitic nature of the copula in Kazakh
     (Angelina [McMillan](/McMillan)-Major and Mike Haeger)
 
