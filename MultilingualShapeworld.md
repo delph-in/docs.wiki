@@ -1,4 +1,4 @@
-# Multi-lingual Shapeworld
+# Multilingual Shapeworld
 
 The language file for the ERG (trunk version) can be found
 [here](https://github.com/AlexKuhnle/ShapeWorld/blob/master/shapeworld/realizers/dmrs/languages/english.json).
