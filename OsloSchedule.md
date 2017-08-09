@@ -129,7 +129,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |         11:00-11:30 *break*          |     |     |     |
 |      11:30-13:00 SIG session 7       |     |     |     |
 |         13:00-14:00 *lunch*          |     |     |     |
-|      14:30-15:30 SIG session 8       |     |     |     |
+|      14:00-15:30 SIG session 8       |     |     |     |
 |                                      |     |     |     |
 
 # Proposed SIG Topics
