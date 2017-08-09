@@ -1,5 +1,5 @@
 Mike: Background - [NeuGen](/NeuGen) results for AMR which benefit from
-paired training Konstas & Goodman experimented with MRS and Redwoods,
+paired training. Konstas & Goodman experimented with MRS and Redwoods,
 adding accommodation of NER handling and compressed variable properties,
 among other steps.
 
@@ -24,10 +24,10 @@ Is such a shift useful? If so, what could be done for support?
     tokenization) - decrease learning curve of data
 
 Stephan: Very sympathetic. Extreme simplification to bilexical
-dependencies has been successful for bringing in consumers Semantics is
+dependencies has been successful for bringing in consumers. Semantics is
 currently trendy, a good opportunity for us. Caution on MRS/AMR
 comparison: parsing/generation much more closely constrained with MRS
-than with AMR. Better support for alighing tokenization
+than with AMR. Better support for aligning tokenization.
 
 Francis: Good that people are using the data. Our experiments with
 generation were sometimes awkward (system crashes, etc). People want to
