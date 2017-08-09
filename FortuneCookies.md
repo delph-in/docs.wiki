@@ -142,3 +142,5 @@
 
 -   "You can find a significance test that will make that difference go
     away." --- oe
+
+-   "Keep the haplology to yourself!" --- Dan
