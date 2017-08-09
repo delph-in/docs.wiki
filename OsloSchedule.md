@@ -166,3 +166,6 @@ entrance to the right into Section D and proceed to the fifth floor.
 
 -   Documentation Party: Organize info already on the wiki, create
     'start here' page (Chris Curtis)
+
+-   Tutorial: Getting set up for robust parsing (Woodley Packard, Dan
+    Flickinger)
