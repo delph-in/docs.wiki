@@ -2,9 +2,9 @@
 
 The language file for the ERG (trunk version) can be found
 [here](https://github.com/AlexKuhnle/ShapeWorld/blob/master/shapeworld/realizers/dmrs/languages/english.json).
-Below an incomplete list of words/constructions required for another
-language. Not all of the entries are required for all of the data
-generators.
+Below an incomplete list of words and constructions required for another
+language. Note that not all of the entries are required for each data
+generator.
 
 Attributes:
 
