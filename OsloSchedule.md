@@ -114,23 +114,23 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                      9:00-14:00 *Special Interest Groups*                       |     |
 | 9:00-10:30 SIG session 3: Rep of Qs (orange), [ShapeWorld](/ShapeWorld) (black) |     |
 |                               10:30-11:00 *break*                               |     |
-|                            11:00-12:30 SIG session 4                            |     |
+|                  11:00-12:30 SIG session 4: Doc party (black)                   |     |
 |                               12:30-13:30 *lunch*                               |     |
 |        13:30-15:00 SIG session 5: FFTB models (orange), EDS/DMRS (black)        |     |
 |                             15:00-19:00 *Excursion*                             |     |
 |                                19:00- *Banquet*                                 |     |
 |                                                                                 |     |
 
-|                                              |     |     |     |
-|:--------------------------------------------:|:---:|-----|-----|
-|            **Friday, 11 August**             |     |     |     |
-|     9:30-15:30 *Special Interest Groups*     |     |     |     |
-| 9:30-11:00 SIG session 6: Robustness (black) |     |     |     |
-|             11:00-11:30 *break*              |     |     |     |
-|          11:30-13:00 SIG session 7           |     |     |     |
-|             13:00-14:00 *lunch*              |     |     |     |
-|          14:00-15:30 SIG session 8           |     |     |     |
-|                                              |     |     |     |
+|                                                         |     |     |     |
+|:-------------------------------------------------------:|:---:|-----|-----|
+|                  **Friday, 11 August**                  |     |     |     |
+|          9:30-15:30 *Special Interest Groups*           |     |     |     |
+|      9:30-11:00 SIG session 6: Robustness (black)       |     |     |     |
+|                   11:00-11:30 *break*                   |     |     |     |
+| 11:30-13:00 SIG session 7: CALL (orange), Scope (black) |     |     |     |
+|                   13:00-14:00 *lunch*                   |     |     |     |
+|  14:00-15:30 SIG session 8: DELPH-IN overflow (black)   |     |     |     |
+|                                                         |     |     |     |
 
 # Proposed SIG Topics
 
