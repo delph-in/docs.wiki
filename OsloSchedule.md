@@ -106,6 +106,15 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                            16:00-17:30                            |                                                             SIG session 2: LAD: Kazakh (orange), MT (black)                                                              |     |     |
 |                                                                   |                                                                                                                                                                          |     |     |
 
+Wednesday evening late meeting, from 7pm hosted by NTU at: [Eckersbergs
+gate 2, Oslo,
+Norway](https://www.google.com/maps/place/Eckersbergs+gate+2,+0266+Oslo,+Norway/@59.9199537,10.7024957,17z/data=!3m1!4b1!4m5!3m4!1s0x46416dcdbfb7c4df:0x2d97dba2865bd914!8m2!3d59.919951!4d10.7046897).
+
+Beer, bread, sausage and ketchup prepared, please bring something else
+if you would like it. It is on the 4th floor, please ring (or email or
+gchat) us so we can let you in: Francis +1-206-981-9575 or Luis +351 925
+653 439.
+
 # Thursday and Friday: Sub-Group Meetings
 
 |                                                                                 |     |
