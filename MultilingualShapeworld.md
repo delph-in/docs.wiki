@@ -1,10 +1,10 @@
-# Multilingual Shapeworld
+# Multi-lingual Shapeworld
 
-The language file for the ERG-1214 can be found
-[here](https://github.com/AlexKuhnle/ShapeWorld/blob/master/shapeworld/realizers/dmrs/languages/english-1214.json).
-Below an incomplete list of items required for another language, as
-guidance for which words are required in another language. Not all of
-the entries are required for all of the data generators.
+The language file for the ERG (trunk version) can be found
+[here](https://github.com/AlexKuhnle/ShapeWorld/blob/master/shapeworld/realizers/dmrs/languages/english.json).
+Below an incomplete list of words/constructions required for another
+language. Not all of the entries are required for all of the data
+generators.
 
 Attributes:
 
