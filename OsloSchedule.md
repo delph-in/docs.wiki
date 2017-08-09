@@ -121,7 +121,7 @@ gchat) us so we can let you in: Francis +1-206-981-9575 or Luis +351 925
 |                                                                                 |     |
 |:-------------------------------------------------------------------------------:|:---:|
 |                             **Thursday, 10 August**                             |     |
-|                      9:00-14:00 *Special Interest Groups*                       |     |
+|                      9:00-15:00 *Special Interest Groups*                       |     |
 | 9:00-10:30 SIG session 3: Rep of Qs (orange), [ShapeWorld](/ShapeWorld) (black) |     |
 |                               10:30-11:00 *break*                               |     |
 |        11:00-12:30 SIG session 4: Doc party (orange), Efficiency (black)        |     |
