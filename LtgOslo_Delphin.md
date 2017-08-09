@@ -10,9 +10,10 @@ DELPH-IN.
 
 # 2017 Site Update
 
-Continuous, if sometimes low-energy: ERG Semantic Documentation,
-MRS-derived dependencies (in 2017 so far, SDP about as popular as the
-PCEDT; four papers and one keynote at ACL use ERG-based dependencies),
+Continuous, if sometimes low-energy: [ERG Semantic
+Documentation](ErgSemantics); [MRS-derived dependencies](EdsTop) (in
+2017 so far, [SDP](http://sdp.delph-in.net) about as popular as the
+PCEDT; four papers and one keynote at ACL use ERG-based dependencies);
 1214 [WikiWoods](WikiWoods) release imminent: new, ‘atomic’ export
 format.
 
@@ -27,9 +28,15 @@ Completed MSc project (Kjetil Bugge Kristoffersen): Extract
 
 Sabbatical Syndrome Recovery:
 [SynSem](https://cas.oslo.no/research-groups/synsem-from-form-to-meaning-integrating-linguistics-and-computing-article1805-827.html)
+umbrella will bring together DELPH-IN and [ParGram](/ParGram) folks with
+other NLP researchers in the academic year 2017–18 (as well as sponsor
+the 2017 DELPH-IN Summit).
 
 New initiative: [Nordic Language Processing
-Laboratory](http://vectors.nlpl.eu) (NLPL).
+Laboratory](http://vectors.nlpl.eu) (NLPL). Among other things:
+repository of very large corpora and re-usable word embeddings; on-line
+explorer for semantic similarity and analogy; generic infrastructure for
+[Extrinsic Parser Evaluation](http://epe.nlpl.eu) (EPE).
 
 # 2016 Site Update
 
