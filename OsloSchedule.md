@@ -114,7 +114,7 @@ entrance to the right into Section D and proceed to the fifth floor.
 |                      9:00-14:00 *Special Interest Groups*                       |     |
 | 9:00-10:30 SIG session 3: Rep of Qs (orange), [ShapeWorld](/ShapeWorld) (black) |     |
 |                               10:30-11:00 *break*                               |     |
-|                  11:00-12:30 SIG session 4: Doc party (black)                   |     |
+|        11:00-12:30 SIG session 4: Doc party (orange), Efficiency (black)        |     |
 |                               12:30-13:30 *lunch*                               |     |
 |        13:30-15:00 SIG session 5: FFTB models (orange), EDS/DMRS (black)        |     |
 |                             15:00-19:00 *Excursion*                             |     |
