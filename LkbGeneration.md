@@ -10,10 +10,11 @@ Contents
     1.  [How to list semantically empty lexical
         entries](#How_to_list_semantically_empty_lexical_entries)
     2.  [ToDo](#ToDo)
-3.  [Selective Generation
+3.  [Generating Unknown Words](#Generating_Unknown_Words)
+4.  [Selective Generation
     (globals.lisp)](#Selective_Generation_.28globals.lisp.29)
     1.  1.  1.  [In Ace](#In_Ace)
-4.  [Other Notes](#Other_Notes)
+5.  [Other Notes](#Other_Notes)
     1.  [Make generation faster
         (globals.lsp)](#Make_generation_faster_.28globals.lsp.29)
     2.  [Fixup MRS (mrsglobals.lsp)](#Fixup_MRS_.28mrsglobals.lsp.29)
@@ -22,7 +23,7 @@ Contents
     4.  [MRS Semantic Equivalence
         Check](#MRS_Semantic_Equivalence_Check)
     5.  [Checking the Generator Index](#Checking_the_Generator_Index)
-5.  [Trouble Shooting](#Trouble_Shooting)
+6.  [Trouble Shooting](#Trouble_Shooting)
     1.  [Morphology](#Morphology)
     2.  [C-CONT](#C-CONT)
     3.  [Loading and Activating a Generation
@@ -111,6 +112,12 @@ version of the grammar) you should:
 
 -   It would be nice to be able to access the grammar's type hierarchy
     when writing trigger rules.
+
+# Generating Unknown Words
+
+You can trigger the generation of unknown words in the LKB by
+instantiating \*generic-lexical-entries\*. There is an example of this
+in the ERG's global.lsp file.
 
 # Selective Generation (globals.lisp)
 
