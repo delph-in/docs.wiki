@@ -4,11 +4,9 @@ adding accommodation of NER handling and compressed variable properties,
 among other steps.
 
 The MRS approach achieved higher BLEU score, but not directly
-comparable:
-
--   \- more MRS gold data - MRS compositional - MRS no coref
-    resolution - parsing/generation much more closely constrained with
-    MRS than with AMR
+comparable: more MRS gold data, MRS compositional, MRS has no coref
+resolution, parsing/generation much more closely constrained with MRS
+than with AMR
 
 Pitching DELPH-IN resources is more difficult, partly because the
 metrics for evaluation are not designed for us, and because we lack full
@@ -17,11 +15,10 @@ robustness, etc, so we have to add caveats and hedges.
 Why not push DELPH-IN resources as annotated data, rather than as
 parsing methodology, following the recent success of SDP?
 
-Is such a shift useful? If so, what could be done for support?
-
--   \- package scripts for inspection, transformation - simpler
-    train/dev/test split - compatibility with external tools (NER,
-    tokenization) - decrease learning curve of data
+Is such a shift useful? If so, what could be done for support? E.g.
+package scripts for inspection, transformation; simpler train/dev/test
+split; compatibility with external tools (NER, tokenization); decrease
+learning curve of data
 
 Stephan: Very sympathetic. Extreme simplification to bilexical
 dependencies has been successful for bringing in consumers. Semantics is
