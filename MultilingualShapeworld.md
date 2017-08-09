@@ -37,7 +37,7 @@ Constructions (incomplete):
 
 -   attribute to relation (e.g., *"square"* --&gt; *"is a square"*)
 
--   relation to modifier (e.g., *"is above a square"* --&gt; *"which is
+-   relation to attribute (e.g., *"is above a square"* --&gt; *"which is
     above a square"*)
 
 More to come...
