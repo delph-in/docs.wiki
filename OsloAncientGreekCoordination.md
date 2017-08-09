@@ -110,7 +110,10 @@
     plural marking on the follow (Matthew 9:19 example)
 
 -   EMB: we'll need a rule for the bottom of the extraposition dep., and
-    say agreement comes from ... Laurie Dermer has an analysis of ...
+    say agreement comes from the daughter launching the dependency.
+    Laurie Dermer has an analysis of agreement in coordination and in
+    her reading about closest conjunct agreement she found it's actually
+    more generally distinguished conjunct agreement.
 
 -   BC: this is dealing with traces then?
 
@@ -259,14 +262,18 @@
 -   W: yes, so some extraposition for noun phrases, throw in the towel
     with anaphora for other cases
 
--   EMB: but you're gonna get that anyway for ...
+-   EMB: but you're gonna get that analysis (the pro-drop one) anyway
+    for these analyses, once you do pro-drop in your grammar.
 
 -   W: Revelations 18:24, we get this too?
 
 -   Dan: we get some ambiguity here, do you launch the anchor of
     prophets, or saints, or all?
 
--   EMB: ...
+-   EMB: Maybe we can just say that the coordination rule suppresses all
+    anchors beneath it.
+
+-   Dan: That sounds dangerous.
 
 -   BC: question for Dan, how to handle "faithful is the word and worthy
     of acceptance"
