@@ -79,9 +79,9 @@ re-producing it. It also lets you port to a different language or a
 different domain. e.g. Clipart scenes, not just shapes, but other
 objects like "girl", "boy", "tree".
 
-Emily: There are 12 languages in the room (only 2 Indo-European), and
-the phenomena are also covered by Ling-567 (just need the lexicon) - it
-would be exciting to test this.
+Emily: There are 12 (edit: 13!) languages in the room (only 2
+Indo-European), and many of the phenomena are also covered by Ling-567
+(just need the lexicon) - it would be exciting to test this.
 
 Alex: Yes!
 
