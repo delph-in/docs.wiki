@@ -112,8 +112,13 @@ entrance to the right into Section D and proceed to the fifth floor.
 |:------------------------------------:|:---:|
 |       **Thursday, 10 August**        |     |
 | 9:00-14:00 *Special Interest Groups* |     |
-|       14:00-18:00 *Excursion*        |     |
-|           18:00- *Banquet*           |     |
+|       9:00-10:30 SIG session 3       |     |
+|         10:30-11:00 *break*          |     |
+|      11:30-13:00 SIG session 4       |     |
+|         13:00-14:00 *lunch*          |     |
+|      14:00-15:30 SIG session 5       |     |
+|       15:30-19:00 *Excursion*        |     |
+|           19:00- *Banquet*           |     |
 |                                      |     |
 
 |                                      |     |     |     |
