@@ -78,7 +78,11 @@ provided by [Kuhlmann & Oepen
 This page was initiated and is maintained by
 [StephanOepen](StephanOepen), who is also the original developer of the
 EDS design and supporting Lisp code (which is part of the LKB, as well
-as of the stand-alone Lisp MRS library).
+as of the stand-alone Lisp MRS library). Additional details of the
+conversion process from MRS are discussed on the
+[EdsConversion](EdsConversion) page, and experimental documentation on
+using EDS as an input representation to generation with the ERG is
+provided on the [EdsGeneration](EdsGeneration) page.
 
 # A First Example
 
@@ -385,7 +389,5 @@ output in format-specific ways.
 # EDS Configuration Options
 
 # Semantic Wellformedness Testing
-
-# On MRS Conversion to EDS Graphs
 
 # References
