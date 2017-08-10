@@ -61,8 +61,8 @@ data from Mandarin:
 
 With *ma* -- only means 'Did Kim say who saw who?'
 
-Without *ma* -- ambiguous: 'Who did Kim say <span class="u"> saw who?'
-or 'Who did Kim say who saw </span>?' or 'Kim said who saw who'
+Without *ma* -- ambiguous: 'Who did Kim say \_ saw who?' or 'Who did Kim
+say who saw \_?' or 'Kim said who saw who'
 
 Guy: So it's a strength of the current analysis for Mandarin that it's
 all underspecified?
