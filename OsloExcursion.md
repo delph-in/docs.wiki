@@ -24,7 +24,7 @@ This is a comparatively informal (and not too expensive) plance in a
 nice location; it will offer us a choice of hamburgers, including a
 vegetarian option. Diners will need to pay their own food and drink.
 
-= Landmarks
+# Landmarks
 
 The waterfront walk leading us towards the restaurant will start on the
 opposite end of the Oslo Bay, in the
