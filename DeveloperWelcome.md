@@ -26,7 +26,10 @@ Several processing engines available...
 ### How to get started
 
 -   Picking an engine
+
 -   TDL Formatting (Emacs, VIM, etc)
+
+-   [Grammar Matrix](MatrixGettingStarted)
 
 ### Useful tips
 
@@ -39,4 +42,6 @@ Several processing engines available...
 
 So you want to write a TDL processor....
 
-== License Selection ==
+## License Selection
+
+So you're ready to distribute your resources....
