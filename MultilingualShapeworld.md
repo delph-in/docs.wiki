@@ -44,8 +44,6 @@ More to come...
 
 # Translations with Open Multilingual Wordnet
 
-# Translations with Open Multilingual Wordnet
-
 [bigger](http://compling.hss.ntu.edu.sg/omw/cgi-bin/wn-gridx.cgi?gridmode=gridx&lang=eng&lang2=eng&synset=01383756-a)
 large or big relative to something else
 
