@@ -349,11 +349,11 @@ generating metadata.
 | grammar type                | [Experimental grammar](/GrammarCatalogue#GrammarTypes)                                                                                                     |
 | required external resources | [Indonesian POS Tagger](http://bahasa.cs.ui.ac.id/postag/tagger) (for unknown word handling)                                                               |
 | associated resources        | bridging rules, transfer grammars for machine translation, unknown word handling with YY-mode                                                              |
-| lexical items               | 1235                                                                                                                                                       |
-| lexical rules               | 6                                                                                                                                                          |
-| grammar rules               | 20                                                                                                                                                         |
-| features                    | 135                                                                                                                                                        |
-| types (with glb)            | 1596                                                                                                                                                       |
+| lexical items               | 15990                                                                                                                                                      |
+| lexical rules               | 9                                                                                                                                                          |
+| grammar rules               | 29                                                                                                                                                         |
+| features                    | 164                                                                                                                                                        |
+| types (with glb)            | 1885                                                                                                                                                       |
 
 ## Vietnamese Resource Grammar (Obviously) (VIRGO)
 
