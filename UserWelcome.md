@@ -15,6 +15,8 @@ variety of export formats.
 
 ### Export Formats
 
+-   [ErsTutorial](ErsTutorial)
+
 ### Treebank Processing Software
 
 ## Processing Stacks
@@ -25,8 +27,17 @@ pre-processing tools.
 
 ### Distributions
 
--   Links to descriptions/downloads of complete processing stacks.
+-   [ACE](http://sweaglesw.org/linguistics/ace/) for parsing and
+    generation, with associated compiled versions of the English
+    Resource Grammar; recommended for quick start
+
+-   The comprehensive [LOGON](LogonInstallation) distribution for
+    parsing, generation and machine translation
 
 ### Grammars
+
+Details about the full range of DELPH-IN grammars, including many small
+experimental grammars, can be found on the
+[GrammarCatalogue](GrammarCatalogue) page.
 
 ### Parsing, Generation, and Pre-processing Software
