@@ -18,7 +18,7 @@ case you need to get in contact with me, send email or WhatsApp me at
 
 We hold a reservation for a table at 19:30 in a [restaurant by the
 Fjord](http://bunsburger.no/) in the new
-\[\[[https://www.visitoslo.com/en/product/?TLp=1113304\|Sørenga](https://www.visitoslo.com/en/product/?TLp=1113304%7CSørenga)\]
+[Sørenga](https://www.visitoslo.com/en/product/?TLp=1113304)
 neighborhood (where one could take a quick dip in the water beforehand).
 This is a comparatively informal (and not too expensive) plance in a
 nice location; it will offer us a choice of hamburgers, including a
