@@ -42,6 +42,10 @@ mailing list (e.g., non-ascii encodings).
     -   currently some support in linux with trollet, doesn't work in
         windows for some (most?) encodings
 
+-   **Support for multibyte encodings in the error messages**: currently
+    errors are given in byte position --- character position (or line
+    number) would be more useful
+
 -   **Linear precedence constraints**: see
     [LkbLpconstraints](LkbLpconstraints) for a discussion document.
 
