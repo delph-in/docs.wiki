@@ -127,7 +127,7 @@ generating metadata.
 | lexical rules                | 453                                                             |
 | grammar rules                | 158                                                             |
 | features                     | 320                                                             |
-| types (with glb)             | 97222                                                           |
+| types (with glb)             | 9,722                                                           |
 
 ## KRG
 
@@ -177,6 +177,11 @@ generating metadata.
 | grammar type                 | resource grammar                                                                                             |
 | required external components | [FreeLing](/FreeLing)                                                                                        |
 | associated resources         | parse ranking model, Tibidabo treebank                                                                       |
+| lexical items                | 54,503                                                                                                       |
+| lexical rules                | 497                                                                                                          |
+| grammar rules                | 224                                                                                                          |
+| features                     | 141                                                                                                          |
+| types (with glb)             | 6,076                                                                                                        |
 
 ## Russian Resource Grammar
 
