@@ -123,6 +123,11 @@ generating metadata.
 | grammar type                 | Resource grammar                                                |
 | required external components | None                                                            |
 | associated resources         | (if applicable)                                                 |
+| lexical items                | 64,047                                                          |
+| lexical rules                | 453                                                             |
+| grammar rules                | 158                                                             |
+| features                     | 320                                                             |
+| types (with glb)             | 97222                                                           |
 
 ## KRG
 
