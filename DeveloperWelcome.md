@@ -11,19 +11,27 @@ So you want to write a grammar...
 
 ### Formalisms
 
-\* TDL/HPSG \* MRS
+-   TDL/HPSG
+-   MRS
 
 ### Processing Engines
 
-Several processing engines available... \* LKB \* ACE \* PET \* AGREE
+Several processing engines available...
+
+-   LKB
+-   ACE
+-   PET
+-   AGREE
 
 ### How to get started
 
-\* Picking an engine \* TDL Formatting (Emacs, VIM, etc)
+-   Picking an engine
+-   TDL Formatting (Emacs, VIM, etc)
 
 ### Useful tips
 
-\* Chart mapping \* Unknown word handling
+-   Chart mapping
+-   Unknown word handling
 
 ### Libraries and Tools
 
