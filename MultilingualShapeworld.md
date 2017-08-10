@@ -173,3 +173,12 @@ in or to a place that is lower
 
 [lowest](http://compling.hss.ntu.edu.sg/omw/cgi-bin/wn-gridx.cgi?gridmode=gridx&lang=eng&lang2=eng&synset=00393240-r)
 in the lowest position; nearest the ground
+
+## Trouble Shooting
+
+With Jacy we have issues that the generator expects \_pred\_x\_0\_rel
+and the interface seems to strip off \_rel, and it distinguished between
+strings and types.
+
+Moving to semantic-interface-2016   := "../jacy.smi". fixes the
+string/type issue, I don't know how to deal with the \_rel issue.
