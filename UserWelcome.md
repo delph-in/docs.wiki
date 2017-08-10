@@ -15,7 +15,7 @@ variety of export formats.
 
 ### Export Formats
 
--   [ErsTutorial](ErsTutorial)
+For more information, see [ErsTutorial](ErsTutorial) (slides, video)
 
 ### Treebank Processing Software
 
@@ -34,10 +34,15 @@ pre-processing tools.
 -   The comprehensive [LOGON](LogonInstallation) distribution for
     parsing, generation and machine translation
 
+TODO add links for:
+
+-   Recommended configurations for processing open domain text
+-   Information about input and output formats
+
 ### Grammars
 
 Details about the full range of DELPH-IN grammars, including many small
 experimental grammars, can be found on the
 [GrammarCatalogue](GrammarCatalogue) page.
 
-### Parsing, Generation, and Pre-processing Software
+### Parsing, Generation, and Pre-/Post-processing Software
