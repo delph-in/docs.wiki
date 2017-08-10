@@ -127,8 +127,8 @@ gchat) us so we can let you in: Francis +1-206-981-9575 or Luis +351 925
 |                       11:00-12:30 SIG session 4: Doc party (orange), Efficiency (black)                       |     |
 |                                              12:30-13:30 *lunch*                                              |     |
 |                       13:30-15:00 SIG session 5: FFTB models (orange), EDS/DMRS (black)                       |     |
-|                                            15:00-19:00 *Excursion*                                            |     |
-|                                               19:00- *Banquet*                                                |     |
+|                                    15:00-19:00 [Excursion](OsloExcursion)                                     |     |
+|                                               19:30- *Banquet*                                                |     |
 |                                                                                                               |     |
 
 |                                                         |     |     |     |
