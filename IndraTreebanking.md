@@ -105,3 +105,5 @@ Try parsing a sentence:
 or
 
     ~/grammar/ind$ ace -g ind.dat -1Tf --maxent=mrs-gp0.mem -l
+
+# Make a new profile based on the Maximum Entropy Model Trainer
