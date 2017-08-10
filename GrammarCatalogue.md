@@ -143,6 +143,11 @@ generating metadata.
 | canonical citation | [Kim and Yang 2003](http://web.khu.ac.kr/~jongbok/research/final-papers/paclic17.pdf), [Song et al. 2010](http://www.aclweb.org/anthology/W/W10/W10-3219.pdf) |
 | license            | MIT                                                                                                                                                           |
 | grammar type       | resource grammar                                                                                                                                              |
+| lexical items      | 39,942                                                                                                                                                        |
+| lexical rules      | 289                                                                                                                                                           |
+| grammar rules      | 63                                                                                                                                                            |
+| features           | 150                                                                                                                                                           |
+| types (with glb)   | 2,343                                                                                                                                                         |
 
 ## Cheetah
 
