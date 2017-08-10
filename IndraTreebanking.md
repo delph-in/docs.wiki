@@ -97,4 +97,11 @@ Save the result to the gold folder and update
     ~/grammar/ind$ art -a "ace -g ind.dat -O" -f mrs-ff
     ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffmaster 1 mrs-gp0.mem &
     ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffworker ind.dat mrs-ff tsdb/gold/mrs localhost
+
+Try parsing a sentence:
+
     ~/grammar/ind$ echo "Kucing mengejar anjing." | ace -g ind.dat -1Tf --maxent=mrs-gp0.mem
+
+or
+
+    ~/grammar/ind$ ace -g ind.dat -1Tf --maxent=mrs-gp0.mem -l
