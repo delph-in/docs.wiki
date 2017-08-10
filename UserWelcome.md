@@ -6,8 +6,27 @@ processing engines.
 
 ## Annotated Corpora
 
+DELPH-IN resources include corpora for English and other languages which
+have been annotated with elaborated syntactico-semantic structures via
+the Redwoods treebanking methodology. These resources are available in a
+variety of export formats.
+
+### Treebanks
+
+### Export Formats
+
+### Treebank Processing Software
+
 ## Processing Stacks
 
-### Computational Grammars
+In order to parse or generate further text with DELPH-IN resources, you
+will need (a) a grammar, (b) a processing engine, and (c) associated
+pre-processing tools.
 
-### Processing Engines
+### Distributions
+
+-   Links to descriptions/downloads of complete processing stacks.
+
+### Grammars
+
+### Parsing, Generation, and Pre-processing Software
