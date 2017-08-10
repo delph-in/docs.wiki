@@ -44,6 +44,10 @@ Constructions (incomplete):
 
 More to come...
 
+    shapeworld/realizers/dmrs/resources/ace -g ~/git/jacy/ace/config.tdl -G shapeworld/realizers/dmrs/resources/japanese.dat
+
+    python3 generate.py -d /home/bond/tmp/shape -t agreement -n oneshape_simple -l japanese
+
 # Translations with Open Multilingual Wordnet
 
 [bigger](http://compling.hss.ntu.edu.sg/omw/cgi-bin/wn-gridx.cgi?gridmode=gridx&lang=eng&lang2=eng&synset=01383756-a)
