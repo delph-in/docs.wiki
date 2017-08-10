@@ -59,7 +59,7 @@ Trees &gt; Annotate
 
 The profile will be saved in \~/logon/lingo/lkb/src/tsdb/home/ind/
 
-# New way
+# Treebanking with ACE
 
 Based on [CapitolHillTreebank](CapitolHillTreebank)
 
@@ -75,9 +75,26 @@ Check by parsing sentences
 
     ~/grammar/ind$ mkprof -s tsdb/skeletons/(name of testsuite) /tmp/(name of testsuite)-demo
     ~/grammar/ind$ art -f -a 'ace --disable-generalization -g ind.dat -O' /tmp/(name of testsuite)-demo/
-    ~/grammar/ind$ vi /tmp/(name of testsuite)-demo/edge
+
+\~/grammar/ind$ vi /tmp/(name of testsuite)-demo/edge
+
     ~/grammar/ind$ fftb -g ind.dat --browser --webdir=$LOGONROOT/lingo/answer/fftb /tmp/(name of testsuite)-demo/
 
 Save the result to the gold folder and update
 
     ~/grammar/ind$ fftb -g ind.dat /tmp/(name of testsuite)-demo/ --browser --gold tsdb/gold/(name of testsuite)
+
+# Feature Forest-based Maximum Entropy Model Trainer
+
+1\. Download fftrain-0.9.25-linux-x86.tar.gz from
+[http://sweaglesw.org/linguistics/](/Woodley%27s%20Website)
+
+2\. Extract and put the folder fftrain-0.9.25 into any folder
+
+3\. Command lines (e.g. mrs gold profile), choose a name e.g. mrs-ff:
+
+    ~/grammar/ind$ mkprof -s tsdb/gold/mrs mrs-ff
+    ~/grammar/ind$ art -a "ace -g ind.dat -O" -f mrs-ff
+    ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffmaster 1 mrs-gp0.mem &
+    ~/grammar/ind$ FFGRANDPARENT=0 ~/tools/fftrain-0.9.25/ffworker ind.dat mrs-ff tsdb/gold/mrs localhost
+    ~/grammar/ind$ echo "Kucing mengejar anjing." | ace -g ind.dat -1Tf --maxent=mrs-gp0.mem
