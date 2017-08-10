@@ -40,4 +40,14 @@ Hall](https://en.wikipedia.org/wiki/Oslo_City_Hall) (with its impressive
 time piece on the front tower) and through the ancient [Akershus
 Fortress](https://en.wikipedia.org/wiki/Akershus_Fortress). We will not
 have a lot of time to appreciate the historic wealth of the place, i.e.
-will not visit any of the exhibitions.
+will not visit any of the exhibitions; but there will be nice views from
+on top of the Fortress walls.
+
+The next destination on the waterfront walk may leave the Fjord
+temporarily and head straight through the (dull) financial district
+towards the [Oslo Opera
+House](https://en.wikipedia.org/wiki/Oslo_Opera_House), which we plan to
+reach around 18:15. For cardiovascular exercise, we will climb up onto
+the roof of the Opera and may briefly peak inside (to appreciate the
+iceberg metaphor). From there, we continue towards the most recent
+addition to downtown Oslo, across the waters to
