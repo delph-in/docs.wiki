@@ -16,13 +16,16 @@ by Yi Zhong, Stephan Oepen, and others.
 
 You can use this in a stand alone csaw, or together with ace.
 
+    export CSAW_USE_ACE_TAGGER=true 
     echo "My sentence." | ./csaw path/to/my/grammar.dat treebank.pcfg
 
-    export CSAW_USE_ACE_TAGGER=true 
     echo "My sentence." | .ace -g path/to/my/grammar.dat --pcfg=treebank.pcfg
 
-Note: I am not sure if you need CSAW\_USE\_ACE\_TAGGER if you explicitly
-specify a model.
+The CSAW\_USE\_ACE\_TAGGER setting is only relevant when using CSAW
+separately from ACE. CSAW's default is to invoke TNT with the WSJ model,
+from the presumed-to-be-installed LOGON tree. If you don't want that
+(e.g. using a non-English language, or prefer the ACE tagger), use
+CSAW\_USE\_ACE\_TAGGER=true.
 
 ## Training the PCFG
 
@@ -37,7 +40,7 @@ arguments are grammar, profile, server host, level of grandparenting
     ./exworker ../path/to/grammar.dat ../path/to/profile/ localhost 0
 
 When all the workers have finished their profiles, go back to the master
-and kill is ^C. It will then write out the pcfg.
+and kill it with ^C. It will then write out the pcfg.
 
 Note, you can train on parsed, but non-treebanked profiles, in this case
 parse and store only the top one.
