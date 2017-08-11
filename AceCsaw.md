@@ -1,5 +1,6 @@
-This page describes how to use and train models for C-saw in combination
-with ace.
+This page describes how to use and train models for **csaw** in
+combination with [ACE](AceTop). **csaw** was written by and is
+maintained by [WoodleyPackard](/WoodleyPackard).
 
 There is more information at the [upstream
 page](http://sweaglesw.org/linguistics/csaw/). You can download the
@@ -15,8 +16,10 @@ by Yi Zhong, Stephan Oepen, and others.
 
 You can use this in a stand alone csaw, or together with ace.
 
+    echo "My sentence." | ./csaw path/to/my/grammar.dat treebank.pcfg
+
     export CSAW_USE_ACE_TAGGER=true 
-    ace -g grammar.dat --pcfg=treebank.pcfg
+    echo "My sentence." | .ace -g path/to/my/grammar.dat --pcfg=treebank.pcfg
 
 Note: I am not sure if you need CSAW\_USE\_ACE\_TAGGER if you explicitly
 specify a model.
