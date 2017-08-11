@@ -107,3 +107,7 @@ or
     ~/grammar/ind$ ace -g ind.dat -1Tf --maxent=mrs-gp0.mem -l
 
 # Make a new profile based on the Maximum Entropy Model Trainer
+
+    ~/grammar/ind$ mkprof -s tsdb/skeletons/mrs /tmp/mrs-demo
+    ~/grammar/ind$ art -a 'ace -g ind.dat --maxent=mrs-gp0.mem' /tmp/mrs-demo/
+    ~/grammar/ind$ ~/tools/fftrain-0.9.25/mrs-scorer-linux-x86.static ~/grammar/ind/tsdb/gold/mrs /tmp/mrs-demo
