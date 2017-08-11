@@ -131,16 +131,16 @@ gchat) us so we can let you in: Francis +1-206-981-9575 or Luis +351 925
 |                                               19:30- *Banquet*                                                |     |
 |                                                                                                               |     |
 
-|                                                         |     |     |     |
-|:-------------------------------------------------------:|:---:|-----|-----|
-|                  **Friday, 11 August**                  |     |     |     |
-|          9:30-15:30 *Special Interest Groups*           |     |     |     |
-|      9:30-11:00 SIG session 6: Robustness (black)       |     |     |     |
-|                   11:00-11:30 *break*                   |     |     |     |
-| 11:30-13:00 SIG session 7: CALL (orange), Scope (black) |     |     |     |
-|                   13:00-14:00 *lunch*                   |     |     |     |
-|  14:00-15:30 SIG session 8: DELPH-IN overflow (black)   |     |     |     |
-|                                                         |     |     |     |
+|                                                                                |     |     |     |
+|:------------------------------------------------------------------------------:|:---:|-----|-----|
+|                             **Friday, 11 August**                              |     |     |     |
+|                      9:30-15:30 *Special Interest Groups*                      |     |     |     |
+| 9:30-11:00 SIG session 6: Robustness (black) Documentation: [AceCsaw](AceCsaw) |     |     |     |
+|                              11:00-11:30 *break*                               |     |     |     |
+|            11:30-13:00 SIG session 7: CALL (orange), Scope (black)             |     |     |     |
+|                              13:00-14:00 *lunch*                               |     |     |     |
+|              14:00-15:30 SIG session 8: DELPH-IN overflow (black)              |     |     |     |
+|                                                                                |     |     |     |
 
 # Proposed SIG Topics
 
