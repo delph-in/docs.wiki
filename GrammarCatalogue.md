@@ -261,9 +261,9 @@ generating metadata.
 | associated resources        |                                                                                                                                       |
 | lexical items               | 1528                                                                                                                                  |
 | lexical rules               | 161                                                                                                                                   |
-| grammar rules               | 88                                                                                                                                    |
-| features                    | 136                                                                                                                                   |
-| types (with glb)            | 3434                                                                                                                                  |
+| grammar rules               | 87                                                                                                                                    |
+| features                    | 150                                                                                                                                   |
+| types (with glb)            | 3430                                                                                                                                  |
 
 ## MCG
 
