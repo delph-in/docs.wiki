@@ -1,6 +1,6 @@
 This page describes how to use and train models for **csaw** in
-combination with [ACE](AceTop). **csaw** was written by and is
-maintained by [WoodleyPackard](/WoodleyPackard).
+combination with [ACE](AceTop). **csaw** was written and is maintained
+by [WoodleyPackard](/WoodleyPackard).
 
 There is more information at the [upstream
 page](http://sweaglesw.org/linguistics/csaw/). You can download the
