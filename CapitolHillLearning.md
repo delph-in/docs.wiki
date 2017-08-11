@@ -106,24 +106,4 @@ compare results from csaw with typediff
     command-line option
     --pcfg=something.pcfg 
 
-## Training
-
-Start a master
-
-    ./exmaster treebank.pcfg
-
-In a different terminal, start a worker for each treebanked profile. The
-arguments are grammar, profile, server host, level of grandparenting
-(default is 2).
-
-    ./exworker ../path/to/grammar.dat ../path/to/profile/ localhost 0
-
-When all the workers have finished their profiles, go back to the master
-and kill is ^C. It will then write out the pcfg.
-
-Note, you can train on parsed, but non-treebanked profiles, in this case
-parse and store only the top one.
-
-You can use this in a stand alone csaw, or together with ace.
-
-    ace -g grammar.dat --pcfg=treebank.pcfg
+See [AceCsaw](AceCsaw) for more information.
