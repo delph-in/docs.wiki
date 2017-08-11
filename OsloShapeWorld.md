@@ -103,7 +103,7 @@ be to add time. So far it's only 2D.
 
 ... examples on slide ...
 
-David: It would be good to have the lexical items, and phenomena
+David M: It would be good to have the lexical items, and phenomena
 (comparatives, quantifiers, etc.)
 
 Alex: Will provide, will be ongoing.
