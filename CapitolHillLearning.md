@@ -121,6 +121,9 @@ arguments are grammar, profile, server host, level of grandparenting
 When all the workers have finished their profiles, go back to the master
 and kill is ^C. It will then write out the pcfg.
 
+Note, you can train on parsed, but non-treebanked profiles, in this case
+parse and store only the top one.
+
 You can use this in a stand alone csaw, or together with ace.
 
     ace -g grammar.dat --pcfg=treebank.pcfg
