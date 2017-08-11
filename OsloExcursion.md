@@ -48,7 +48,7 @@ temporarily and head straight through the (dull) financial district
 towards the [Oslo Opera
 House](https://en.wikipedia.org/wiki/Oslo_Opera_House), which we plan to
 reach around 18:15. For cardiovascular exercise, we will climb up onto
-the roof of the Opera and may briefly peak inside (to appreciate the
+the roof of the Opera and may briefly peek inside (to appreciate the
 iceberg metaphor). From there, we continue towards the most recent
 addition to downtown Oslo, across the waters towards *Sørenga*, the
 beach, and dinner.
