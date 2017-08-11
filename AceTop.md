@@ -21,6 +21,9 @@ following pages:
 -   [AceLui](AceLui) shows how to run ACE with LUI for interactive
     grammar debugging.
 
+-   [AceCsaw](AceCsaw) describes an extension to back off to a pcfg
+    approximation.
+
 -   [AceWishlist](AceWishlist) hosts a brainstorm list of features or
     bugfixes that someone wants ACE to incorporate.
 
