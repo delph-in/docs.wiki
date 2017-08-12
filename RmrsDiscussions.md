@@ -218,3 +218,7 @@ is probably only partial, and additional links are welcome.
     -   [OsloEventsInstances](OsloEventsInstances): What is the
         difference between events and instances, and do we have to keep
         them distinct?
+
+    -   [OsloQuestionRepresentation](OsloQuestionRepresentation): How
+        can we capture the info that was lost when we dropped messages
+        and thus the PARAMS list?
