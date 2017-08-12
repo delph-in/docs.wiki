@@ -56,6 +56,7 @@ It is connected to the city of Oslo by a two-hour bus ride.
 The schedule for this Summit (updated as the week proceeds) can be found
 on the [OsloSchedule](OsloSchedule) page.
 
-# Social Event
+# Photos
 
-# Coffee Breaks and Lunches
+[Emily's photos](https://erbonzo.smugmug.com/Travel/DELPH-IN-2017/)
+Password: Akershus
