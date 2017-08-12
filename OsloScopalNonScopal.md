@@ -413,3 +413,250 @@ oe: But we're in the habit of giving more scoped readings than are
 easily teased out in the world.
 
 Emily: Just a few...
+
+------------------------------------------------------------------------
+
+Continued as SIG on Friday:
+
+oe: Examples like *I'm happy to discuss*/*We happily discuss*: These are
+very close, do we want them to be so different in the ERS?
+
+Emily/oe: Both attribute to each other the thought experiment of
+treating all adverbial modfiers uniformly, as scopal.
+
+oe: If someone is trying to give us an MRS to generate from, this can be
+hard to predict if we can't describe the distinction.
+
+Emily: Isn't this info in the SEM-I?
+
+oe: Currently we have modifiers that have both scopal and non-scopal
+entries.
+
+oe: Haven't paid enough attention to Guy's third item from last time.
+There's a syntactic perspective/folk wisdom that only one of the two
+types extracts.
+
+*Happily, I understand the dog is barking.* -- ambiguous.
+
+Guy: *Quickly, I understand the dog is running* -- odd.
+
+Emily: *Yesterday, I understand the dog went running.* ok
+
+oe: But we know that the time ones are scopal: *Kim didn't speak for a
+long time*
+
+Emily: Scopal vs. non-scopal is different from high vs. low.
+
+Guy: High attachment of non-scopal is not algebra-compliant.
+
+Woodley: Possible coincidence about the adverbs that we've been looking
+at. The ones that we seem to want to be non-scopal typically have the
+property that they can be interpreted as referring to the subject.
+
+Emily: In what sense does *yesterday* refer to the subject?
+
+Woodley: Not talking about those yet. Take *happily*. *Happily, I will
+eat chocolate.*
+
+David: But *Happily, my dog wasn't sick.*
+
+Emily: Here's an example where we probably need two entries. *Happily*
+the speaker stance adverb (probably scopal, on current distinction) and
+the one that you say refers to the subject.
+
+Woodley: So maybe there are three.
+
+Emily: Three?? That was one of two for me.
+
+Woodley: *Happily, the dog didn't get sick.*, *The dog was happy to not
+get sick.*. *The dog happily did not get sick.*
+
+Emily: Only two of those are *happily*
+
+Woodley: But maybe they're the same predicate.
+
+Guy: Try a different word with less ambiguity: *fortunately*.
+*Fortunately, it didn't happen.* *It was fortunate that...*
+
+Woodley: *Quick* is unambiguous the other way. *I was quick to eat
+chocolate.*
+
+Emily: But for *happily* you're trying to merge a non-scopal use with a
+raising or maybe control predicate, which must take its argument as qeq.
+
+Woodley: I'm saying that in *I'm happy to eat chocolate*, it's happy(x)
+/\\ and eat(x,chocolate).
+
+Emily/David: That's not what that meants!
+
+Woodley: Test.
+
+Guy: *I'm happy to eat chocolate, but I didn't get to.*
+
+Woodley: But we have other irrealis things: *I would eat chocolate.*
+
+Guy: But there's a modal there.
+
+Emily: Also not a test, but it would be unusual to find a VP complement
+that is not a semantic argument of the (semantically contentful) thing
+it's a complement to.
+
+Guy: What was the original intuition?
+
+Woodley: The non-scopal ones seem to be the ones that are predicated-ish
+of the subject, so maybe that's a test?
+
+Emily: The canonical non-scopal ones are manner, place, time, and then
+maybe secondary predicates.
+
+Woodley: Not sure about time, but can't manner and place be about the
+subject.
+
+\[ Work on finding a plausible example to pull apart the cases where the
+subject and the event are not necessarily in the same place. \]
+
+*Emily hit Stephan with a ball over there.* *Object-oriented programming
+was invented over there.*
+
+David: And with expletive subjects:
+
+*It rained yesterday over there.* *It annoyed Kim in Oslo that the
+trains were late.* *It was beaten to death at DELPH-IN that...*
+
+Emily: So I think it was a red herring to try to have the non-scopal
+modifiers attach to the subjects.
+
+oe: Guy was effective in the earlier session at getting us to focus on
+models, and not get tangled in the syntax/semantics interface.
+
+oe: But back to syntax, you had another test?
+
+Guy: The position of the adverb in the clause. *The dog barked,
+probably* (pause required). Dan currently doesn't allow that in the ERG
+with or without the comma.
+
+oe: So *The dog barked never* shouldn't parse. And this is the case.
+
+Emily: Is that bad? Maybe archaic or poetic.
+
+oe: Even higher agreement for \**Never the dog barked.*
+
+Emily: There's some special things going on with negation. *not* is very
+special, negative inversion: *Never did the dog bark.*
+
+Guy/David: But: *Quickly did the dog bark.*
+
+Emily: So maybe the negative ones require inversion, while the others
+allow it optionally (if archaically)
+
+oe: Create table for testing positions, using set of adverbs ranging
+from pretty certainly scopal to pretty certainly non-scopal.
+
+    ___ Kim knows that ___ the dog ___ will ___ bark ___
+     0                  1           2        3        4
+
+    0 1 2 3 4  adverb
+    - - - - -  not
+    - - + + ?  never
+    - + + + ?  probably
+    - - + + ?  almost
+    - + + + ?  allegedly
+    ? + + + +  rarely
+               often
+    ? + - - +  for a long time
+    + + - - +  in Paris
+    + + - - +  here, 
+    + + + + +  now
+    ? ? ? + +  quickly
+    ? ? ? + +  loudly
+
+
+    NB: 0 is + only if the adverb can be intepreted as modifying bark.
+
+Woodley: How about *In Paris, Berthold proposed that we hold the 14th
+summit.*
+
+David/oe: False! It was in Olso!
+
+Emily: This is the kind of construction that is very
+discourse-sensitive, so easy to star something that then turns up the
+corpus.
+
+David: Contrast can help.
+
+Woodley: *Emily proposed that ACL be in Paris. Berthold wanted ACL to be
+in Madrid. In Paris, Berthold suggested we have DELPH-IN.*
+
+All: Yeah, that's fine.
+
+Guy: Can we play the same game for the scopal ones?
+
+Woodley: *Rarely, Woodley claimed that would adverbs not modify their
+subject. Other people disagreed. Others suggested that this ws in fact
+common. Rarely, they said/maintained adverbs would modify their
+subjects.* ... hard to tell with the quotative in there.
+
+All: Less convincing.
+
+Guy: *Emily thought that the dog probably yowled. But Berthold thought
+the dog certainly yowled and probably Berthold thought the cat yowled.*
+... only getting high attachment, so here's a contrast.
+
+oe: *Emily wanted to discuss scope for a long time. Berthold wanted to
+discuss scope briefly. For a long time, Berhold wanted to discuss
+Hausa.*
+
+oe: *Kim likes to foxtrot slowly. Sandy likes to foxtrot quickly.
+Slowly, Sandy likes to waltz.* That's pretty good!
+
+Woodley: You want it to be good.
+
+Guy: It's understandable...
+
+Guy: *here, now, in Paris* are just placing the event, where *quickly*,
+*loudly*, *for a long time* are adding to the description of the event.
+
+David: *Kim knows that probably here the dog will bark.* Must be \[
+probably here \]
+
+Emily: So if there's only one slot there in position 1, that gives us an
+argument for it to be extraction.
+
+Guy: *Kim knows that now here the dog will bark.*
+
+oe: That's spatio-temporal clumping, a known phenomenon: *On the bed in
+the afternoon is a good hiding place.*
+
+oe: So at least we've gathered some ... facts. I expect that H&P will
+talk about scopal and non-scopal.
+
+Emily: I don't. I expect them to have 6-7 categories, but it's worth
+looking at those cateogeries and trying to align them with our
+scopal/non-scopal.
+
+Woodley: Most robust distinction seems to be position 4 being available
+for putative non-scopal only.
+
+David/Woodley: \**Kim knows that the dog will bark never.* *Kim knows
+that the dog will bark almost never.* ??*Kim knows that here rarely the
+dog will bark.* *Kim knows that here rarely will the dog bark.*
+
+Emily: Is *rarely* temporal enough to participate in the spatio-temporal
+clumping?
+
+------------------------------------------------------------------------
+
+Guy: Example where EDS has lost too much info reconstruct:
+
+*I met the person whose happy dog is healthy* vs. *I met the person
+whose healthy dog is happy*
+
+oe: The only remaining difference is that one is tensed and the other
+one isn't.
+
+Woodley: So do it with verbs:
+
+*I met the person whose dog that barked smiled.* vs. *I met the person
+whose dog that smiled barked.*
+
+\[ This didn't parse in 1214, but does parse in trunk. \]
