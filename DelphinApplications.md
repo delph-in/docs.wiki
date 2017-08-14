@@ -59,6 +59,12 @@ state-of-the-art results (as of the time of writing).
     (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
     (pdf)](http://www.aclweb.org/anthology/I13-1041).
 
+## Generation
+
+-   Ewa Muszyńska and Ann Copestake. 2017. Realization of long sentences
+    using chunking. In Proceedings of the 10th International Conference
+    on Natural Language Generation (INLG).
+
 ## Glossary Sentence Extraction
 
 -   Reiplinger, Melanie, Schäfer, Ulrich, & Wolska, Magdalena. (2012).
@@ -182,3 +188,13 @@ state-of-the-art results (as of the time of writing).
     textual entailment.\* In Proceedings of the 14th International
     Conference on Parsing Technologies (p. 40–49). Bilbao, Spain. [Paper
     (pdf)](http://aclweb.org/anthology/W/W15/W15-2205.pdf)
+
+## Visual Question Answering
+
+-   Alexander Kuhnle and Ann Copestake. 2017. [ShapeWorld](/ShapeWorld):
+    A new test methodology for multimodal language understanding. [Paper
+    (pdf)](https://arxiv.org/pdf/1704.04517.pdf)
+
+-   Alexander Kuhnle and Ann Copestake. 2017. Deep learning evaluation
+    using deep linguistic processing. [Paper
+    (pdf)](https://arxiv.org/pdf/1706.01322.pdf)
