@@ -959,3 +959,25 @@ The usage of the tool is summarized from all the jobs recorded for all
 the users. N.B. the two times reported for the remote jobs correspond to
 the total time used. This shows that often the users will wait more time
 for their job to start than the job execution itself.
+
+# Week 20-33
+
+Milen and Stephan met and discussed some of the objectives for the
+summer. The following is the summary of the activities and results:
+
+1\) Fixed a bug - There was a bug that cause a wrong interpretation of
+the the dataset input in a tools that allowed LAP6 as input. As the
+class was missing from library/python/lap/galaxy/datatypes.py it was not
+correctly interpreted.
+
+2\) Added a more complete support of LXF as input and output format.
+Milen have added the LXF as a valid dataset format in LAP. A tool was
+added to export dataset in LXF. An import hack was added to upload.py on
+lap-test that allows to load data in LXF format as a lap-dataset. The
+i/o functions for LXF are separated from other code in the file:
+library/python/lap/tools/lxf.py During this I have noticed a bug in the
+old version of the lap-to-dkpro export that is not impacting the results
+but generates a repetition in the LXF outputs.
+
+3\) The report script is integrated in the LAPSVN as well as some last
+minute bugfixes were added.
