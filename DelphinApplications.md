@@ -25,6 +25,31 @@ state-of-the-art results (as of the time of writing).
     Unpublished Manuscript. [Paper
     (pdf)](http://www.trimbleworks.us/papers/coreference.pdf)
 
+## Disambiguation
+
+-   Guy Emerson and Ann Copestake. 2015. Leveraging a Semantically
+    Annotated Corpus to Disambiguate Prepositional Phrase Attachment. In
+    Proceedings of the 11th International Conference on Computational
+    Semantics (IWCS). [Paper
+    (pdf)](http://iwcs2015.github.io/static/proceedings/main/pdf/IWCS201501.pdf),
+    <https://ess.q-review.qmul.ac.uk/ess/echo/presentation/0f607ef9-19d6-4536-8e41-1cae7c7d3619>.
+
+## Distributional Semantics
+
+-   Guy Emerson and Ann Copestake. 2016. Functional Distributional
+    Semantics. Proceedings of the ACL 2016 Workshop on Representation
+    Learning for NLP. [Paper
+    (pdf)](http://www.aclweb.org/anthology/W/W16/W16-1605.pdf), [Poster
+    (pdf)](http://www.aclweb.org/anthology/attachments/W/W16/W16-1605.Poster.pdf)
+
+-   Guy Emerson and Ann Copestake. 2017. Variational Inference for
+    Logical Inference. In Proceedings of the 2017 Conference on Logic
+    and Machine Learning for Natural Language (LaML).
+
+-   Guy Emerson and Ann Copestake. 2017. Semantic Composition via
+    Probabilistic Model Theory. In Proceedings of the 12th International
+    Conference on Computational Semantics (IWCS).
+
 ## Evaluating the Grammaticality of Social Media Text
 
 -   Baldwin, Timothy, Paul Cook, Marco Lui, Andrew
@@ -142,6 +167,14 @@ state-of-the-art results (as of the time of writing).
     Sentiment Classifier Using MRS-Based Features. Proceedings of
     Starsem 2014. [Paper
     (pdf)](http://aclweb.org/anthology/S/S14/S14-1003.pdf)
+
+## Summarisation
+
+-   Yimai Fang, Haoyue Zhu, Ewa Muszyńska, Alexander Kuhnle, & Simone
+    Teufel. A proposition-based abstractive summariser. In Proceedings
+    of COLING 2016, the 26th International Conference on Computational
+    Linguistics. [Paper
+    (pdf)](http://www.aclweb.org/anthology/C/C16/C16-1055.pdf)
 
 ## Textual Entailment
 
