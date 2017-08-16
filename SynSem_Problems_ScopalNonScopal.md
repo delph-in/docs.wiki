@@ -39,6 +39,17 @@ head they combine with:
 
 -   *Kim left quickly.*
 
+## Problem Statement
+
+While we feel that some items are fairly clearly in one category (scopal
+modifiers) or the other, we find it difficult to categorize many other
+times. Accordingly, we have the following questions:
+
+1.  Is this distinction in fact well-defined?
+2.  If so, what tests can we use to classify particular predicates?
+3.  If not, what representation should we use? (Underspecification,
+    assimilate all modifiers to one type, other?)
+
 ## Key Examples
 
 ## Possible Tests
