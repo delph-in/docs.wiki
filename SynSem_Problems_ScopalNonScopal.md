@@ -52,4 +52,41 @@ times. Accordingly, we have the following questions:
 
 ## Key Examples
 
-## Possible Tests
+The modifiers *for a long time* and *deliberately* seem like good
+candidates for non-scopal modifiers, but then it is not clear to us what
+it means for them to modify negated clauses:
+
+-   *Kim didn't speak for a long time.*
+
+-   *Kim deliberately didn't speak.*
+
+Note also close semantic similarity between negation and *fail*, where
+we are more comfortable having non-scopal modification of failing
+events:
+
+-   *Kim failed to speak for a long time.*
+
+-   *Kim deliberately failed to speak.*
+
+We can also pair likely non-scopal modifiers with verbs that seem to be
+close paraphrases, and which (as verbs) we expect to take verbal
+projections as clausal arguments:
+
+-   *Kim successfully barked.* / *Kim succeeded in barking.*
+    \[Nominalization might make this one moot.\]
+
+-   *I'm happy to discuss scope.* / *We happily discussed scope.*
+
+What about when a (putative) scopal modifier appears to modify only a
+(putative) non-scopal modifier but not the head?
+
+-   *Kim probably baked a cake for Sandy.* / *Kim baked a cake probably
+    for Sandy.*
+
+## Possible Semantic Tests
+
+-   Entailment
+
+## Possible Syntactic Correlates
+
+-   Syntactic position
