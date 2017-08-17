@@ -95,8 +95,43 @@ What about when a (putative) scopal modifier appears to modify only a
 
 ## Possible Semantic Tests
 
--   Entailment
+-   Entailment: This is a one-directional test, where the lack of
+    entailment shows that the modifier must be scopal, but availability
+    of entailment doesn't tell us anything.
+    -   *It's raining heavily* ⇒ *It's raining*
+
+    -   *It's probably raining* !⇒ *It's raining*
+
+    -   *It's not raining* !⇒ *It's raining*
+-   Scope ambiguities: This test is difficult to apply!
+    -   *Every dog barked* (one reading)
+
+    -   *Every dog barked loudly* (one reading)
+
+    -   *Every dog didn't bark* (two readings)
 
 ## Possible Syntactic Correlates
 
--   Syntactic position
+-   Hypothesis regarding syntactic position: Non-scopal modifiers (but
+    not scopal ones) can appear in sentence final position without an
+    intonation break before them.
+    -   \**The dog will bark probably/almost/allegedly*
+
+    -   *The dog will bark loudly/quickly/here/now/in Paris/for a long
+        time*
+-   Hypothesis regarding extraction: Non-scopal modifiers (but not
+    scopal ones) can appear at the left edge of a matrix clause while be
+    interpreted as a modifier of an embedded verb. These too are hard to
+    provide interpretable contexts for.
+    -   *Emily proposed that ACL be in Paris. Berthold wanted ACL to be
+        in Madrid. In Paris, Berthold suggested we have DELPH-IN.*
+
+        -   Note: *In Paris* is interpreted as modifying *have*, not
+            *suggest*, in this (somewhat forced) context.
+
+    -   *Emily thought that the dog probably yowled. But Berthold
+        thought the dog certainly yowled and probably Berthold thought
+        the cat yowled.*
+
+        -   Note: Even with the forced context, *probably* isn't
+            interpreted as modifying *yowled*.
