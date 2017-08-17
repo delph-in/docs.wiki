@@ -31,7 +31,7 @@ goals, viz.
     capitalizing on transparency of the development process, community
     involvement, and re-use.
 
--   **scale** and **useability**: DELPH-IN targets ‘realistic’ language
+-   **scale** and **usability**: DELPH-IN targets ‘realistic’ language
     data, facilitating the processing of running text; its resources are
     engineered to a degree that enables practical applications,
     including commercial ones.
