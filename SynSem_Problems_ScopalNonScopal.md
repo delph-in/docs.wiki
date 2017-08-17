@@ -4,7 +4,7 @@
 
 We take it as given (for now) that certain predicates have scopal
 argument positions, i.e. contribute to the articulation of the scope
-tree. Examples are the sole argument of *seem* and *not* and the second
+tree. Examples are the sole arguments of *seem* and *not* and the second
 argument of *deny* in the examples below:
 
 -   *It seems that Kim left.*
@@ -30,8 +30,8 @@ Currently, in the English Resource Grammar (and DELPH-IN grammars more
 generally), we distinguish two types of elements which are adverbial
 modifiers syntactically and predicates (operators/scopal predicates or
 non-scopal predicates) semantically, which we call *scopal* and
-*non-scopal* modifiers. The former take the syntactic head they combine
-with as a scopal argument:
+*non-scopal* modifiers. The former take the (semantics of the) syntactic
+head they combine with as a scopal argument:
 
 -   *Kim never left.*
 
@@ -44,10 +44,10 @@ While what we construct in the ERG are *meaning representations* (and
 not *logical forms*), for the subset of expressions which can be handled
 in some suitable object language, there is meant to be a mapping from
 each meaning representation produced by the ERG to one or more
-expressions in that object language. Assuming something like
-higher-order predicate logic, we imagine that our non-scopal modifiers
-correspond to ordinary predicates while our scopal modifiers correspond
-to operators.
+expressions in that object language. Assuming something like (a suitable
+variant of) higher-order predicate logic, we imagine that our non-scopal
+modifiers correspond to ordinary predicates while our scopal modifiers
+would likely have operator status.
 
 ## Problem Statement
 
@@ -57,8 +57,8 @@ times. Accordingly, we have the following questions:
 
 1.  Is this distinction in fact well-defined?
 2.  If so, what tests can we use to classify particular predicates?
-3.  If not, what representation should we use? (Underspecification,
-    assimilate all modifiers to one type, other?)
+3.  If not, what representation should we use? (Underspecification;
+    assimilating all modifiers to one type; others?)
 
 ## Key Examples
 
