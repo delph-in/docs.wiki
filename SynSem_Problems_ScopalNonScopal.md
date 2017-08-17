@@ -121,8 +121,13 @@ What about when a (putative) scopal modifier appears to modify only a
         time*
 -   Hypothesis regarding extraction: Non-scopal modifiers (but not
     scopal ones) can appear at the left edge of a matrix clause while be
-    interpreted as a modifier of an embedded verb. These too are hard to
-    provide interpretable contexts for.
+    interpreted as a modifier of an embedded verb.
+    -   *In Paris, my guidebook suggests that we try the escargot, but
+        in Berlin, it suggests that we try the pastries.*
+
+        -   Note: *in Paris* and *in Berlin* are interpreted as
+            modifying *try*, not *suggests* in both clauses.
+
     -   *Emily proposed that ACL be in Paris. Berthold wanted ACL to be
         in Madrid. In Paris, Berthold suggested we have DELPH-IN.*
 
