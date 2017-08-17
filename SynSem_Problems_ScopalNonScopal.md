@@ -28,9 +28,10 @@ least the following claims:
 
 Currently, in the English Resource Grammar (and DELPH-IN grammars more
 generally), we distinguish two types of elements which are adverbial
-modifiers syntactically and functors semantically, which we call
-*scopal* and *non-scopal* modifiers. The former take the syntactic head
-they combine with as a scopal argument:
+modifiers syntactically and predicates (operators/scopal predicates or
+non-scopal predicates) semantically, which we call *scopal* and
+*non-scopal* modifiers. The former take the syntactic head they combine
+with as a scopal argument:
 
 -   *Kim never left.*
 
@@ -38,6 +39,15 @@ While the latter instead are predicated of the event variable of the
 head they combine with:
 
 -   *Kim left quickly.*
+
+While what we construct in the ERG are *meaning representations* (and
+not *logical forms*), for the subset of expressions which can be handled
+in some suitable object language, there is meant to be a mapping from
+each meaning representation produced by the ERG to one or more
+expressions in that object language. Assuming something like
+higher-order predicate logic, we imagine that our non-scopal modifiers
+correspond to ordinary predicates while our scopal modifiers correspond
+to operators.
 
 ## Problem Statement
 
@@ -75,7 +85,7 @@ projections as clausal arguments:
 -   *Kim successfully barked.* / *Kim succeeded in barking.*
     \[Nominalization might make this one moot.\]
 
--   *I'm happy to discuss scope.* / *We happily discussed scope.*
+-   *We were happy to discuss scope.* / *We happily discussed scope.*
 
 What about when a (putative) scopal modifier appears to modify only a
 (putative) non-scopal modifier but not the head?
