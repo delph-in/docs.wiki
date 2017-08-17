@@ -120,8 +120,8 @@ What about when a (putative) scopal modifier appears to modify only a
     -   *The dog will bark loudly/quickly/here/now/in Paris/for a long
         time*
 -   Hypothesis regarding extraction: Non-scopal modifiers (but not
-    scopal ones) can appear at the left edge of a matrix clause while be
-    interpreted as a modifier of an embedded verb.
+    scopal ones) can appear at the left edge of a matrix clause while
+    being interpreted as a modifier of an embedded verb.
     -   *In Paris, my guidebook suggests that we try the escargot, but
         in Berlin, it suggests that we try the pastries.*
 
