@@ -53,13 +53,13 @@ et al.
 (2017)](http://www.diva-portal.org/smash/get/diva2:1111896/FULLTEXT01.pdf),
 [Buys & Blunsom (2017)](http://aclweb.org/anthology/P/P17/P17-1112.pdf),
 [Peng, et al. (2017)](http://aclweb.org/anthology/P/P17/P17-1186.pdf),
-[Cao, et al. (2017)](http://aclweb.org/anthology/P/P17/P17-1193.pdf),
+[Cao, et al. (2017a)](http://aclweb.org/anthology/P/P17/P17-1193.pdf),
 [Sun, et al. (2017a)](http://aclweb.org/anthology/P/P17/P17-1077.pdf),
-or [Sun, et al. (2017b)](http://aclweb.org/anthology/K/K17/K17-1005.pdf)
-show growing community interest in parsing into graph-shaped target
-representations. This development owes in part to the inclusion of
-EDS-derived bi-lexical dependencies in [Task
-8](http://sdp.delph-in.net/2014/) and [Task
+[Sun, et al. (2017b)](http://aclweb.org/anthology/K/K17/K17-1005.pdf),
+Cao, et al. (2017b), or Kurtz & Kuhlmann (2017) show growing community
+interest in parsing into graph-shaped target representations. This
+development owes in part to the inclusion of EDS-derived bi-lexical
+dependencies in [Task 8](http://sdp.delph-in.net/2014/) and [Task
 18](http://sdp.delph-in.net/2015/) (on *Broad-Coverage Semantic
 Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval Conferences,
 respectively. EDS-derived bi-lexical semantic dependencies continue to
