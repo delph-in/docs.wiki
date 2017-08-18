@@ -141,7 +141,7 @@ What about when a (putative) scopal modifier appears to modify only a
         -   Note: Even with the forced context, *probably* isn't
             interpreted as modifying *yowled*.
 
-## Notes from discussion
+## Notes from Discussion (2017/08/18)
 
 Mary: Are these all of the places where quantifiers can scope? There are
 others.
@@ -187,19 +187,18 @@ before, but for the moment we're pretending we don't know about it.
 
 oe: And yes, we are assuming a variant of a neo-Davidsonian event
 semantics, where we are relatively generous with our use of
-eventualities. I think Krifka also argued for at least some of them. For
+eventualities. I think Krifka has argued for at least some of them. For
 *he baked the cakes slowly*, we'd have one meaning representation, with
-a bake(e,x,y) and essentially slowly(e)
+bake(e,x,y) and essentially slow(e)
 
-Emily: Actually slowly(e',e), which is what Stephan meant by
+Emily: Actually slow(e',e), which is part of what Stephan meant by
 'generous'...
 
-oe: We don't want to ambiguate those two distinct readings
-(distributive/collective) or subevents or ... we don't explicitly
-quantify our events, just assume appropriately scoped existential
-quantification.
+oe: We don't want to ambiguate those two distinct readings or spell out
+subevents or ... we don't explicitly quantify our events, just assume
+appropriately scoped existential quantification.
 
-Dag: So *usually* doesn't not quantify over events?
+Dag: So *usually* doesn't quantify over events?
 
 Dan: We don't have any event quantifiers --- haven't tried to unpack
 *always*, *never* etc. We have left those event quantifying adverbs as
@@ -208,7 +207,7 @@ if they wanted to unpack. We're not particularly proud of that
 laziness...
 
 oe: *Frequently* would be a candidate where we would have to ask. We
-picked *not* and *quickly* as non-scopal.
+picked *not* and *quickly* as scopal vs. non-scopal, respectively.
 
 ------------------------------------------------------------------------
 
@@ -242,7 +241,7 @@ about *rarely* v. *almost never*? Shouldn't they mean the same thing?
 
 oe: Non-scopal ones correspond to the vanilla, motivating cases in
 Davidson's presentation of events. Things you can predicate of the
-eventuality and don't modulate veridicality and don't require that you
+eventuality, that don't modulate veridicality, and don't require that we
 open a position for a quantifier to scope there. Then we're left with
 ... the other type.
 
@@ -292,7 +291,7 @@ negation).
 
 oe: Here's the meaning representation we currently provide.
 
-    neg[speak(e,Kim) /\ for-a-long-time(e)]
+    neg[speak(e,Kim) ∧ for-a-long-time(e)]
 
 Emily: Just the one?
 
@@ -338,7 +337,7 @@ eventuality?
 Dan: Still a little embarassed; we still want *arise* to give the main
 eventuality for
 
-oe: Did you must make that example up?
+oe: Did you just make up that example?
 
 Dag: No, it's from \_The Generic Book\_ (Krifka, ed).
 
@@ -379,7 +378,7 @@ Dan: No, for *every dog happily chased a cat*, I'd get *happily* as the
 outermost quantification, taking *chase* as its argument. But that seems
 to predict more possible scopings for the quantifiers.
 
-oe: If *happily* we scopal, on our current standard assumptions about
+oe: If *happily* were scopal, on our current standard assumptions about
 where quantifiers go, you'd get some more.
 
 Dan: I get more than two already with *Every dog didn't chase a cat*.
@@ -459,7 +458,8 @@ Mary: Happy about different things?
 
 oe: I wanted to get back to that, because we haven't explicitly
 discussed that property of *happily*. You seem to be assuming that if
-it's attaching as a modifier, it's also predicated of the subject.
+it's attaching as a modifier, it's also predicated of the subject or
+maybe agent.
 
 Mary: *The horrible man happily beats his dog.* --- it's the subject.
 
@@ -507,7 +507,7 @@ Dan: But now you're asking me to make another distinction, because you
 don't want *slow* to take two arguments do you?
 
 oe: What about *The child slowly ate the apple*/*The child was slow to
-eat the apple*
+eat the apple*/*My daughter is slow to eat dinner*
 
 Dan: Not clearly the same sense --- VP\[to\] complement taking *slow*
 seems to mean something like "hesitant".
@@ -600,8 +600,8 @@ oe: And what would it mean if grammatical?
 
 Emily: I'm a scientist!
 
-oe: So making *merely* scopal would over predict scope ambiguities.
-Also, making everything scopal would undermine our reason for having
+oe: So making *merely* scopal would overpredict scope ambiguities. Also,
+making everything scopal would undermine our reason for having
 Davidsonian events.
 
 Dan: But we also need to be able to count them (quantification over
@@ -679,7 +679,7 @@ one-place?
 
 Dan: No -- things like if-then can be two place.
 
-Emily: And we were happy to be convinced that *happily* is two place.
+Emily: And we were happy to be convinced that *happily* is two-place.
 (Pun not intended.)
 
 oe: So were we about to decide that *on Tuesday* is scopal?
