@@ -596,9 +596,6 @@ dog barked on Tuesday.*
 
 Mary: Cumulative event v. separate ones.
 
-Mary: Back to the orthogonal scope problems, I think that was about
-temporal operators, not adjuncts v. scope.
-
 Dag: With *The dog barked on Tuesday*, there's a containment relation
 between event and topic time. You see it much more clearly with
 negation.
