@@ -8,6 +8,19 @@ To cite this project in general, please use the following reference:
     International Conference on Language Resources and Evaluation
     (LREC-2014).
 
+@inproceedings{Fli:Ben:Oep:14,  
+
+-   title={Towards an Encyclopedia of Compositional Semantics:
+    Documenting the Interface of the {E}nglish {R}esource {G}rammar},  
+    author={Flickinger, Dan and Bender, Emily M. and Oepen, Stephan},  
+    booktitle={Proceedings of the Ninth International Conference on
+    Language Resources and Evaluation (LREC-2014)},  
+    pages={875--881},  
+    year={2014},  
+    publisher={European Language Resources Association (ELRA)}  
+
+}
+
 To cite this resource (ERG Semantic Documentation), please use the
 following reference:
 
@@ -15,7 +28,7 @@ following reference:
     Semantic Documentation. Available online at
     <http://www.delph-in.net/esd>. Accessed on 2021-05-10.
 
-@misc{Fli:Oep:Ben:13,  
+@misc{Fli:Ben:Oep:14,  
 
 -   authors = {Flickinger, Dan and Bender, Emily M. and Oepen,
     Stephan},  
