@@ -518,26 +518,6 @@ oe: But you were getting around to improving the grammar by making
 Dan: I'm not yet sure I want the ARG2 to be the proposition rather than
 the eventuality.
 
-Mary: You're going to get scope paradoxes --- the adjunct scope can be
-orthogonal to the quantifier scope.
-
-Dan: Say more?
-
-Mary: My memory is that things will go wrong if you're tring to build a
-single representation where you are trying to do adjunct scope and
-quantifier scope. But can't remember the examples.
-
-Dan: Are you saying I shouldn't try to harmonize the semantics of *The
-dog happily barked* and *The dog was happy to bark*?
-
-Mary: I would think that you could have a consistent scope
-representation for *The dog was happy to bark*.
-
-Dan: There we do. So you're saying there might be some kind of caution
-about cheerfully doing that for the adverbs.
-
-Mary: \[Goes to get computer to Google it.\]
-
 Dag: There's literature on this type of participant-oriented adverbials.
 
 Emily/Dan: That's a good search term?
