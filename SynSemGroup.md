@@ -14,7 +14,7 @@
 
 -   [MurhafFares](/MurhafFares)
 
--   Dan Flickinger
+-   [DanFlickinger](DanFlickinger)
 
 -   [MatthewGotham](MatthewGotham)
 
