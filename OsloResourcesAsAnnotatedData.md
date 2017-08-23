@@ -13,7 +13,8 @@ metrics for evaluation are not designed for us, and because we lack full
 robustness, etc, so we have to add caveats and hedges.
 
 Why not push DELPH-IN resources as annotated data, rather than as
-parsing methodology, following the recent success of SDP?
+parsing methodology, following the recent success of SDP
+(<http://sdp.delph-in.net>)?
 
 Is such a shift useful? If so, what could be done for support? E.g.
 package scripts for inspection, transformation; simpler train/dev/test
