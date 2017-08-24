@@ -4,6 +4,9 @@ There are several [steps](/Updating_the_Customization_System#steps) to
 updating the customization system, although you won't necessarily do all
 of them for every change. We also have some instructions for [committing
 or vivifying](/Updating_the_Customization_System#committing) changes.
+There are also a few [basic
+examples](/Updating_the_Customization_System#examples) of things to play
+with if you are starting out.
 
 # Steps to Update the System
 
@@ -176,3 +179,29 @@ These properties can be removed as follows:
 
 Be sure to remove the properties from all branches that copied them, or
 it might get copied back again.
+
+# Basic things to try
+
+You can extend the subpages form with a placeholder for your new
+subpage.
+
+Suppose you are adding a Library called MyLibrary. In deffile.py, you
+will find the class MatrixDefFile's definition, with two dictionaries,
+called "sections" and "doclinks". Add a key-value pair for your library
+to each:
+
+'arg-opt':'Argument Optionality', 'mylib':'My Library', ...
+
+Then, open web/matrixdef (it may look like a binary file but go ahead
+and open it in a text editor). There, add placeholder content between
+some existing sections. E.g.:
+
+... Section mylib "My Library"
+
+This is a placeholder.
+
+Section arg-opt "Argument Optionality" ...
+
+If you now deploy the updated files to the test location and renew the
+main matrix.cgi page, you should see "My Library" in the Sections form
+and should be able to click on the link and see the placeholder content.
