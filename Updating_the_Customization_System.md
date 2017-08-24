@@ -183,24 +183,24 @@ it might get copied back again.
 # Basic things to try
 
 You can extend the subpages form with a placeholder for your new
-subpage.
+subpage. That's an easy and fun way to start making changes.
 
 Suppose you are adding a Library called MyLibrary. In deffile.py, you
 will find the class MatrixDefFile's definition, with two dictionaries,
 called "sections" and "doclinks". Add a key-value pair for your library
 to each:
 
-'arg-opt':'Argument Optionality', 'mylib':'My Library', ...
+    'mylib':'My Library',
+    ...
 
 Then, open web/matrixdef (it may look like a binary file but go ahead
 and open it in a text editor). There, add placeholder content between
 some existing sections. E.g.:
 
-... Section mylib "My Library"
-
-This is a placeholder.
-
-Section arg-opt "Argument Optionality" ...
+    ...
+    Section mylib "My Library"
+    This is a placeholder.
+    ...
 
 If you now deploy the updated files to the test location and renew the
 main matrix.cgi page, you should see "My Library" in the Sections form
