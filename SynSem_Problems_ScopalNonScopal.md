@@ -173,7 +173,7 @@ Dan: Correct.
 
 Mary: We're just looking at things that are arguments of things for now.
 
-Emily: You look sckeptical of the claim that *quickly* is not scopal.
+Emily: You look skeptical of the claim that *quickly* is not scopal.
 
 Mary: There are exmaples like *he made the cakes slowly*. You have to
 introduce event variables for these to make sense. Could mean: Each cake
