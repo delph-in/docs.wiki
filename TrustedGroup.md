@@ -5,3 +5,5 @@
 -   [LtgStudentsGroup](LtgStudentsGroup)
 
 -   [ParticipantsGroup](ParticipantsGroup)
+
+-   [SynSemGroup](SynSemGroup)
