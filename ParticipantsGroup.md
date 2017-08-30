@@ -68,8 +68,6 @@ asterisk), so as to not interfere with access control.
 
 -   [AurelieHerbelot](/AurelieHerbelot)
 
--   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
-
 -   [MaticHorvat](/MaticHorvat)
 
 -   [KristenHowell](/KristenHowell)
