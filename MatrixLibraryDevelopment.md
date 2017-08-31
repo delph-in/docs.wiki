@@ -1,4 +1,4 @@
-From <http://courses.washington.edu/ling567/0308.pdf> (slide 11).
+From <http://courses.washington.edu/ling567/2016/0308.pdf> (slide 11).
 
 -   Delineate a phenomenon
 -   Survey the typological literature: How is this phenomenon expressed
