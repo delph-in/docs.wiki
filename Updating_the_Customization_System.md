@@ -109,8 +109,8 @@ Make sure there is a sessions directory where you install the matrix; if
 there is not, create it yourself and make writeable. It seems like
 without it, you can't run matrix.cgi from localhost. E.g. install the
 instance to a directory called matrix, and inside that directory, also
-create a directory sessions, and make it writealbe (e.g. chmod a+w
-sessions).
+create a directory sessions, and make it writealbe (e.g.
+chmod a+w sessions).
 
 # Committing and Vivifying Changes
 
