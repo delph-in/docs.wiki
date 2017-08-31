@@ -72,8 +72,6 @@ asterisk), so as to not interfere with access control.
 
 -   [KristenHowell](/KristenHowell)
 
--   [GordanaIlicHolen](/GordanaIlicHolen)
-
 -   [DavidInman](/DavidInman)
 
 -   [MartinKay](/MartinKay)
