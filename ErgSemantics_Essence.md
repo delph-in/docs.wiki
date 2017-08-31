@@ -25,15 +25,14 @@ approaches to natural language semantics.
 
 ERS provides partially-specified information about the scope of
 quantifiers (and scopal operators, see below). Our representation is
-underspecified in the sense that we give just one ERS for:
+underspecified in the sense that we give just one ERS for the following
+example, even though there are two readings, depending on the relative
+scope of the quantifiers:
 
     Every dog chases a cat.
 
-even though there are two readings, depending on the relative scope of
-the quantifiers:
-
-    ∀x dog(x) ∃y cat(y) chase (x,y)
-    ∃y cat(y) ∀x dog(x) chase (x,y)
+    ∀x dog(x) ∃y cat(y) chase(x,y)
+    ∃y cat(y) ∀x dog(x) chase(x,y)
 
 Nonetheless our representations do give partial information about scope,
 in keeping with the facts of English. There are two primary ways in
@@ -57,6 +56,30 @@ predications.
 
 <img src="http://faculty.washington.edu/ebender/funnyshort.jpg" title="http://faculty.washington.edu/ebender/funnyshort.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/funnyshort.jpg" />
 <img src="http://faculty.washington.edu/ebender/shortfunny.jpg" title="http://faculty.washington.edu/ebender/shortfunny.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/shortfunny.jpg" />
+
+The second primary way that English syntax (and the ERG) puts hard
+constraints on the scope is that scopal operators are constrained by
+their position in the syntax tree. This is discussed further below.
+
+One constraint on well-formed ERSs is that every instance variable must
+be bound by a quantifier. Furthermore, there is an instance variable
+uniquely associated to every nominal predicate in an ERS. Accordingly,
+ERSs provide generous quantifiers, one corresponding to each noun in the
+surface string, as well as additional quantifiers in case the semantic
+contribution of a construction includes a further nominal relation.
+Where there is an overt determiner (*all*, *none*, *the*, *a*, *this*,
+etc) the quantifier will reflect the semantic contribution of that
+determiner. Where there is not, the quantifier will be one of a
+collection of abstract predicates, most frequently udef\_q. See the page
+on [Implicit Quantifiers](ErgSemantics_ImplicitQuantifiers) for further
+details.
+
+For many applications, we expect that most quantifier predicates can be
+safely ignored (though some, notably the negative quantifier \_no\_q,
+should not be dropped). However as NLP approaches more involved and
+sensitive question answering and other dialogue related tasks, this
+aspect of meaning representation will gain importance (see also Steedman
+2012).
 
 # Negation, Modality, Operators
 
