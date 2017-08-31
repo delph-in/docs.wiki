@@ -84,7 +84,8 @@ In addition, the following commands access the macOS clipboard:
     Ctrl-Z: undo the last change
 
 For interactive input, the macOS *Input Sources* menu can be used to
-switch between keyboard layouts. For output, the LKB requires a
+switch between language scripts, and the *Keyboard Viewer* provides
+convenient multilingual text entry. For output, the LKB requires a
 Unicode-compatible font. There is no font substitution: all characters
 to be displayed have to be in the selected sans-serif and monospace
 fonts.
