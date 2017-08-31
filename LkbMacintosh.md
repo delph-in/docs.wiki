@@ -9,17 +9,11 @@ can download a binary for macOS,
 [lkb\_macos.tgz](http://users.sussex.ac.uk/~johnca/lkb_macos.tgz). See
 the following sections for installation and usage instructions.
 
-An alternative approach is to run a Linux or Windows version of the LKB
-in a virtual machine. You can install Windows on the Mac using
-[Parallels Desktop](http://www.parallels.com/en/products/desktop/). This
-will let you run a virtual Windows machine in a window on your running
-macOS system. Then you can install the Windows binary of LKB into
-Parallels. This seems to work well. One caveat is that the virtual
-Windows machine will want to allocate its own chunk of memory when it is
-started, in order to emulate physical memory for Windows. You can
-control how much memory you want it to take; note that you will need
-substantially more physical memory than you allocate to the virtual
-machine.
+An alternative approach is to run a Linux version of the LKB in a
+virtual machine. The most convenient way to to this is with
+[Ubuntu+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
+This is a [VirtualBox](http://www.virtualbox.org/) appliance based on
+Ubuntu Linux.
 
 # LKB MacOS Version
 
@@ -35,9 +29,7 @@ just double-click it.
 There is built-in support for the Linguistic User Interface (LUI): see
 the [LkbLui](LkbLui) pages for information on installing and using the
 LUI. Type (lui-initialize) and (lui-shutdown) to enable and disable it,
-respectively. Unfortunately the current macOS version of the LUI has
-usability problems; to mitigate some of these, the LKB overrides the
-LUI's phrase structure tree display facilities.
+respectively.
 
 ### Features and Enhancements
 
@@ -66,7 +58,8 @@ Experienced LKB users might notice further refinements:
 -   Aesthetic window placement, using intelligent cascading.
 -   Responsive window resizing (file selector dialogs and parse tree
     windows reformat their contents when they are resized).
--   More informative window titles.
+-   More informative window titles, able to display any Unicode
+    character.
 -   Info line in tree windows, showing details of the currently selected
     tree or tree node.
 -   More intelligent defaults for view commands.
@@ -90,16 +83,14 @@ In addition, the following commands access the macOS clipboard:
     Ctrl-V: paste from clipboard at cursor
     Ctrl-Z: undo the last change
 
-The LKB can output characters in any Unicode font. However, there is no
-font substitution: all characters to be displayed have to be in the
-(single) selected font. For input, at present there is no way to switch
-keyboard layouts or select input methods. A workaround is to copy the
-text to the clipboard and then paste it into the parse dialog. The
-[GeFaqUnicodeInput](GeFaqUnicodeInput) page suggests further
-workarounds.
+For interactive input, the macOS *Input Sources* menu can be used to
+switch between keyboard layouts. For output, the LKB requires a
+Unicode-compatible font. There is no font substitution: all characters
+to be displayed have to be in the selected sans-serif and monospace
+fonts.
 
-Suitable Unicode fonts for output are DejaVu Sans (attractive, and
-covering many scripts), Code2000 (less attractive, but with even better
+Suitable Unicode fonts are DejaVu Sans (attractive, and covering many
+language scripts), Code2000 (less attractive, but with even better
 coverage), or WenQuanYi Zen Hei (reasonably attractive, with full CJK
 coverage). These are not standard macOS fonts, so you will have to
 download them yourself and install them - a suitable location on your
@@ -118,18 +109,28 @@ following Unix command to select DejaVu Sans:
      <family>WenQuanYi Zen Hei</family>
      </prefer>
      </alias>
+     <alias>
+     <family>monospace</family>
+     <prefer>
+     <family>DejaVu Sans Mono</family>
+     <family>Code2000</family>
+     <family>WenQuanYi Zen Hei</family>
+     </prefer>
+     </alias>
     </fontconfig>
     !
 
-You can verify that DejaVu Sans is selected by running the Unix command
+You can verify that DejaVu Sans is selected by running the Unix commands
 
-    fc-match Sans:
+    fc-match sans
+    fc-match mono
 
-The output of this command should be
+The output of these commands should be
 
     DejaVuSans.ttf: "DejaVu Sans" "Book"
+    DejaVuSansMono.ttf: "DejaVu Sans Mono" "Book"
 
-You can then start up the LKB and it will use this font. Note that if
+You can then start up the LKB and it will use these fonts. Note that if
 you want to input or output non-ASCII characters, you should make sure
 you are using a Unicode *locale* such as en\_US.UTF-8.
 
