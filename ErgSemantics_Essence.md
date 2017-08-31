@@ -1,6 +1,25 @@
 # ERS: High-Level Characterization
 
+In a nutshell, English Resource Semantics (ERS; see
+[ErgSemantics](ErgSemantics)) captures *sentence meaning* in an
+underspecified representation that is compatible with logic-based
+approaches to natural language semantics.
+
 # Predicate–Argument Structure
+
+      Kim gave Sandy a book.
+      Kim gave a book to Sandy.
+      Sandy was given a book by Kim.
+      A book was given to Sandy by Kim.
+
+      This technique is impossible to apply.
+      It is impossible to apply this technique.
+      [To apply this technique is impossible.]
+      [Applying this technique is impossible.]
+
+      The barking dog arrived.
+      The dog that was barking arrived.
+      The dog barking [in the basement] arrived.
 
 # Quantification and Scope
 
