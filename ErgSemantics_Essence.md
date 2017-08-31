@@ -23,6 +23,41 @@ approaches to natural language semantics.
 
 # Quantification and Scope
 
+ERS provides partially-specified information about the scope of
+quantifiers (and scopal operators, see below). Our representation is
+underspecified in the sense that we give just one ERS for:
+
+    Every dog chases a cat.
+
+even though there are two readings, depending on the relative scope of
+the quantifiers:
+
+    ∀x dog(x) ∃y cat(y) chase (x,y)
+    ∃y cat(y) ∀x dog(x) chase (x,y)
+
+Nonetheless our representations do give partial information about scope,
+in keeping with the facts of English. There are two primary ways in
+which English syntax puts hard constraints on quantifier scope. The
+first is that the restriction of a quantifier must include the rest of
+the (non-quantificational) material in the noun phrase. This is why the
+two following sentences are not true in all the same situations:
+
+    All funny jokes are short.
+    All short jokes are funny.
+
+This difference is captured in the ERS by constraining the restriction
+(second argument) of each quantifier, as can be seen in our
+representations for these two examples. The quantifier expressed by
+*all*, when viewed as a generalized quantifier, expresses a subset
+relation: For sentences with *all* to be true, the set described by its
+restriction must be a subset of the set described by its body. The
+handles and associated handle constraints shown in red in these ERSs
+relate the restriction argument of *all* to the appropriate elementary
+predications.
+
+<img src="http://faculty.washington.edu/ebender/funnyshort.jpg" title="http://faculty.washington.edu/ebender/funnyshort.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/funnyshort.jpg" />
+<img src="http://faculty.washington.edu/ebender/shortfunny.jpg" title="http://faculty.washington.edu/ebender/shortfunny.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/shortfunny.jpg" />
+
 # Negation, Modality, Operators
 
 # Sense Distinctions and Argument Identification
