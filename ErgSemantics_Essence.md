@@ -100,7 +100,7 @@ corresponding to each noun in the surface string, as well as additional
 quantifiers in case the semantic contribution of a construction includes
 a further *x*-variable introducing predication (such as
 [Coordination](ErgSemantics_Coordination),
-\[ErgSemantics/Nominalization\|Nominalization\]\], or
+[Nominalization](ErgSemantics_Nominalization), or
 [Partitives](ErgSemantics_Partitives)) . Where there is an overt
 determiner (*all*, *none*, *the*, *a*, *this*, etc) the quantifier will
 reflect the semantic contribution of that determiner. Where there is
