@@ -39,6 +39,8 @@ clauses):
 
       (1) The cheerful child wanted to sing and dance.
 
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" />
+
       (4a) Kim gave Sandy a book.
       (4b) Kim gave a book to Sandy.
       (4c) Sandy was given a book by Kim.
