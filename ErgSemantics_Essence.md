@@ -22,23 +22,24 @@ linked together by (typed) variables. Thus, argument sharing across
 predicates will be captured through variable equality, as for example in
 control constructions, relative clauses, or coordinate structures:
 
-      Kim wanted to sing.
-      Kim who sang danced.
-      Kim sang and danced.
+      (1) Kim wanted to sing.
+      (2) Kim who sang danced.
+      (3) Kim sang and danced.
 
-      Kim gave Sandy a book.
-      Kim gave a book to Sandy.
-      Sandy was given a book by Kim.
-      A book was given to Sandy by Kim.
+      (4a) Kim gave Sandy a book.
+      (4b) Kim gave a book to Sandy.
+      (4c) Sandy was given a book by Kim.
+      (4d) A book was given to Sandy by Kim.
 
-      This technique is impossible to apply.
-      It is impossible to apply this technique.
-      [To apply this technique is impossible.]
-      [Applying this technique is impossible.]
+      (5a) This technique is impossible to apply.
+      (5b) It is impossible to apply this technique.
 
-      The barking dog arrived.
-      The dog that was barking arrived.
-      The dog barking [in the basement] arrived.
+      (6a) To apply this technique is impossible.
+      (6b) Applying this technique is impossible.
+
+      The barking dog scared me.
+      The dog that was barking scared me.
+      The dog barking (behind the fence) scared me.
 
 # Quantification and Scope
 
