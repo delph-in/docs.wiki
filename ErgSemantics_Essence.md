@@ -75,6 +75,7 @@ relate the restriction argument of *all* to the appropriate elementary
 predications.
 
 <img src="http://faculty.washington.edu/ebender/funnyshort.png" title="http://faculty.washington.edu/ebender/funnyshort.png" class="external_image" alt="http://faculty.washington.edu/ebender/funnyshort.png" />
+
 <img src="http://faculty.washington.edu/ebender/shortfunny.png" title="http://faculty.washington.edu/ebender/shortfunny.png" class="external_image" alt="http://faculty.washington.edu/ebender/shortfunny.png" />
 
 The second primary way that English syntax (and the ERG) puts hard
