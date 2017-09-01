@@ -190,11 +190,7 @@ we aren't gloating with pride.
 -   Politeness \[Probably not worth saying much about, since English
     doesn't really grammaticize this --EMB\]
 
-= Extra-Grammatical Aspects of Meaning =
-
-Here we'll talk about why we don't try to do these things in the
-grammar, and how our representations can nonetheless serve as an
-interface.
+# Extra-Grammatical Aspects of Meaning
 
 ## Below the level of composition
 
@@ -222,7 +218,13 @@ interface.
 
 # References
 
+Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard, and
+Ann A. Copestake. "Layers of Interpretation: On Grammar and
+Compositionality." In *IWCS,* pp. 239-249. 2015.
+
 Lee, Sunyoung. *Interpreting scope ambiguity in first and second
 language processing: Universal quantifiers and negation.* University of
-Hawaii at Manoa, 2009. Steedman, Mark. Taking scope: The natural
-semantics of quantifiers. Mit Press, 2012.
+Hawaii at Manoa, 2009.
+
+Steedman, Mark. *Taking scope: The natural semantics of quantifiers.*
+MIT Press, 2012.
