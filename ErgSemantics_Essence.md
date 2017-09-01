@@ -99,8 +99,9 @@ quantifier. Accordingly, ERSs provide generous quantifiers, one
 corresponding to each noun in the surface string, as well as additional
 quantifiers in case the semantic contribution of a construction includes
 a further *x*-variable introducing predication (such as
-[Coordination](ErgSemantics_Coordination),[Nominalization](ErgSemantics_Nominalization),
-or [Partitives](ErgSemantics_Partitives)) . Where there is an overt
+[Coordination](ErgSemantics_Coordination),
+\[ErgSemantics/Nominalization\|Nominalization\]\], or
+[Partitives](ErgSemantics_Partitives)) . Where there is an overt
 determiner (*all*, *none*, *the*, *a*, *this*, etc) the quantifier will
 reflect the semantic contribution of that determiner. Where there is
 not, the quantifier will be one of a collection of abstract predicates,
@@ -202,4 +203,5 @@ operators and the elements they out-scope because of examples such as:
 
 Lee, Sunyoung. *Interpreting scope ambiguity in first and second
 language processing: Universal quantifiers and negation.* University of
-Hawaii at Manoa, 2009.
+Hawaii at Manoa, 2009. Steedman, Mark. Taking scope: The natural
+semantics of quantifiers. Mit Press, 2012.
