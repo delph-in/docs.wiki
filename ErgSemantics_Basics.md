@@ -63,7 +63,7 @@ adverbs, and prepositions–eventualities in all three cases (for further
 background, see the
 [ErgSemantics/Design](/ErgSemantics/Design#IntrinsicArguments) page).
 
-# Surface v. Abstract Predicates (and Naming Conventions)
+# Surface vs. Abstract Predicates (and Naming Conventions)
 
 ERS predications are comprised of a predicate and a set of labeled
 arguments, e.g. something like
