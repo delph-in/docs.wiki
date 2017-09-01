@@ -127,6 +127,7 @@ operators and the elements they out-scope because of examples such as:
 
 ## Something to offer
 
+-   Plurality, generics, partitives
 -   Names
 -   Information structure
 
