@@ -138,8 +138,7 @@ elements sometimes treated as quantifiers in the literature (notably
 to the predicates introduced by attributive adjectives in the ERG.
 
 <span class="comment" style="display:none">Note: Link to number names
-page when it is available.</span> <span class="comment"
-style="display:none">Same predicate--argument structure</span>
+page when it is available.</span>
 
 # Negation, Modality, Operators
 
@@ -192,7 +191,29 @@ we aren't gloating with pride.
 
 # Extra-Grammatical Aspects of Meaning
 
+There are many additional layers of meaning representation that are of
+interest to NLP, but which fall outside the scope of grammar-based
+processing, because they are not grammatically constrained. Here we
+outline some of these and describe how ERS can serve as a useful
+interface for systems or projects annotating (manually or automatically)
+these additional layers. For more discussion, see Bender et al 2015.
+
 ## Below the level of composition
+
+On the one hand, there are layers of meaning representation that the
+grammar does not constrain because they concern only atoms within the
+composition. Two prominent examples are fine-grained word sense
+distinctions and named entity types. Regarding the former, ERS only
+marks those sense distinctions that are morphosyntactically marked (as
+described [above](/ErgSemantics/Essence#SenseDistinctions)). Since
+further sense distinctions could never be disambiguated based on
+grammatical structure alone, ERS instead provides predicate symbols
+intended to be underspecified representations of a range of more
+specific word senses. Word sense annotation or disambiguation efforts
+should find the ERS a useful starting point (as opposed to surface
+strings), however, both for the coarse-grained sense distinctions that
+are provided and for the normalization across different inflected forms
+of the same lemma.
 
 -   Fine-grained word sense distinctions
 -   Named entity types
