@@ -37,9 +37,9 @@ equality, as for example in non-scopal modification, control
 constructions, coordinate structures, and others (like relative
 clauses):
 
-      (1) The cheerful child wanted to sing and dance.
+      (1) The cheerful children wanted to sing and dance.
 
-<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" />
 
       (4a) Kim gave Sandy the book.
       (4b) Kim gave the book to Sandy.
@@ -49,6 +49,8 @@ clauses):
       (4f) Sandy, Kim gave the book to.
       (4g) The book, Sandy was given by Kim.
       ...
+
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" />
 
       (5a) This technique is impossible to apply.
       (5b) It is impossible to apply this technique.
