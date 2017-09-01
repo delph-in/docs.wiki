@@ -15,12 +15,12 @@ elaborated.
 
 # Predicate–Argument Structure
 
-The gist of ERS meaning representation is predicate–argument structure
-(often characterized as a record of *Who did what to whom?*), which is
-expressed in a collection of *n*-ary predicates (or relations) linked
-together by (typed) variables. Thus, argument sharing across predicates
-will be captured through variable equality, as for example in control
-constructions, relative clauses, or coordinate structures:
+The skeleton of ERS meaning representation is predicate–argument
+structure (often characterized as a record of *Who did what to whom?*),
+which is expressed in a collection of *n*-ary predicates (or relations)
+linked together by (typed) variables. Thus, argument sharing across
+predicates will be captured through variable equality, as for example in
+control constructions, relative clauses, or coordinate structures:
 
       Kim wanted to sing.
       Kim who sang danced.
