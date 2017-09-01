@@ -83,6 +83,8 @@ aspect of meaning representation will gain importance (see also Steedman
 
 # Negation, Modality, Operators
 
+<img src="http://faculty.washington.edu/ebender/say-not-rain.jpg" title="http://faculty.washington.edu/ebender/say-not-rain.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.jpg" />
+
 # Sense Distinctions and Argument Identification
 
 # Composition and Sentence Meaning
