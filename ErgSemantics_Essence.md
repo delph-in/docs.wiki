@@ -102,6 +102,16 @@ likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and neg.
 
 <img src="http://faculty.washington.edu/ebender/say-not-rain.jpg" title="http://faculty.washington.edu/ebender/say-not-rain.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.jpg" />
 
+We leave open the possibility of quantifiers coming in between scopal
+operators and the elements they out-scope because of examples such as:
+
+    Every child didn't feed the doves in the park.
+    Cindy didn't light every candle last night.
+    That team will probably win every medal.
+
+<span class="small">\[The first two examples in this set are due to Lee
+2009.\]</span>
+
 # Sense Distinctions and Argument Identification
 
 # Composition and Sentence Meaning
@@ -148,3 +158,9 @@ likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and neg.
 -   Presupposition projection
 -   Coherence relations/rhetorical structure
 -   Discourse moves/adjacency pairs
+
+# References
+
+Lee, Sunyoung. *Interpreting scope ambiguity in first and second
+language processing: Universal quantifiers and negation.* University of
+Hawaii at Manoa, 2009.
