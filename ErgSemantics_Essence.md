@@ -41,10 +41,14 @@ clauses):
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essense/the-cheerful-children-wanted-to-sing-and-dance.png" />
 
-      (4a) Kim gave Sandy a book.
-      (4b) Kim gave a book to Sandy.
-      (4c) Sandy was given a book by Kim.
-      (4d) A book was given to Sandy by Kim.
+      (4a) Kim gave Sandy the book.
+      (4b) Kim gave the book to Sandy.
+      (4c) Sandy was given the book by Kim.
+      (4d) The book was given to Sandy by Kim.
+      (4e) The book, Kim gave Sandy.
+      (4f) Sandy, Kim gave the book to.
+      (4g) The book, Sandy was given by Kim.
+      ...
 
       (5a) This technique is impossible to apply.
       (5b) It is impossible to apply this technique.
