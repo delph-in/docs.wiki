@@ -81,9 +81,10 @@ arguments. While *technique* in (3a) is the syntactic subject of the
 predicative copula, the paraphrase invoking so-called (expletive) *it*
 extraposition in (3b) demonstrates that *technique* is not a semantic
 argument of *impossible* (intuitively, there is no lack of possibility
-attributed to the *technique* instance). Instead, there is a long-range
-dependency with the unexpressed syntactic complement of *apply* in (3a),
-which variable *x<sub>6</sub>* in the ERS adequately captures.
+attributed to the *technique* instance). Instead, there is a
+long-distance dependency with the unexpressed syntactic complement of
+*apply* in (3a), which variable *x<sub>6</sub>* in the ERS makes
+explicit.
 
       (3a) This technique is impossible to apply.
       (3b) It is impossible to apply this technique.
