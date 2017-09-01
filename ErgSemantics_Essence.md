@@ -64,10 +64,10 @@ clauses):
 
 ERS makes explicit which parts of the linguistic signal express
 quantification and provides partially-specified information about the
-scope of quantifiers (and ‘ operators’, see below). Our representation
-is underspecified in the sense that we give just one ERS for the
-following example, even though there are two readings, depending on the
-relative scope of the quantifiers:
+scope of quantifiers (and ‘operators’, see below). Our representation is
+underspecified in the sense that we give just one ERS for the following
+example, even though there are two readings, depending on the relative
+scope of the quantifiers:
 
     (1) All dogs chased a cat.
 
@@ -137,14 +137,16 @@ style="display:none">Same predicate--argument structure</span>
 # Negation, Modality, Operators
 
 The second primary way in which English syntax places constraints on
-scope involves scopal operators. Here, we illustrate this with *say*,
-*probably*, and *not*, all analyzed by the ERG as scopal operators.
-Their scope relative to each other (and to the main verb in the
-sentence) is fixed by their position in the syntax, and this is recorded
-in the ERS via the qeq constraints highlighted in the figure below.
-These constraints say that \_probable\_a\_1 will be within the scope of
-\_say\_v\_to (with perhaps a quantifier taking scope in between), and
-likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and neg.
+scope involves scopal operators (see
+[ErgSemantics/Design](/ErgSemantics/Design#Convenience)). Here, we
+illustrate this with *say*, *probably*, and *not*, all analyzed by the
+ERG as scopal operators. Their scope relative to each other (and to the
+main verb in the sentence) is fixed by their position in the syntax, and
+this is recorded in the ERS via the qeq constraints highlighted in the
+figure below. These constraints say that \_probable\_a\_1 will be within
+the scope of \_say\_v\_to (with perhaps a quantifier taking scope in
+between), and likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and
+neg.
 
     The meteorologist says it probably won't rain.
 
