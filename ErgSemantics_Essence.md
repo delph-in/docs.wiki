@@ -1,17 +1,23 @@
 # ERS: High-Level Characterization
 
 In a nutshell, English Resource Semantics (ERS; see
-[ErgSemantics](ErgSemantics)) captures *sentence meaning* in a
+[ErgSemantics](ErgSemantics)) captures *sentence meaning* in an abstract
 representation that is compatible with logic-based approaches to natural
 language semantics. Here, we interpret ‘sentence meaning’ (in contrast
-to what is at times called ‘speaker’ or ‘occassion meaning’) as the
+to what is at times called ‘speaker’ or ‘occasion meaning’) as the
 contribution to semantic interpretation that is wholly determined by the
-linguistic signal and its grammatical structure. In the following
-sections, we walk through several core aspects (or ‘layers’) of ERS
-meaning representation, provide motivating examples and pointers to
-related sections of the ERG Semantic Documentation, and also seek to
-reflect on which ERS layers are more fully developed and which remain to
-be elaborated.
+linguistic signal and its grammatical structure.
+
+ERS is finely calibrated as an easy-to-use interface representation for
+parsing and generation, because it abstracts from semantically
+irrelevant surface variation and avoids making semantic distinctions
+that are not constrained by the grammar of English.
+
+In the following sections, we walk through several core aspects (or
+‘layers’) of ERS meaning representation, provide motivating examples and
+pointers to related sections of the ERG Semantic Documentation, and also
+seek to reflect on which ERS layers are more fully developed and which
+remain to be elaborated.
 
 # Predicate–Argument Structure
 
