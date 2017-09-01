@@ -74,8 +74,8 @@ handles and associated handle constraints shown in red in these ERSs
 relate the restriction argument of *all* to the appropriate elementary
 predications.
 
-<img src="http://faculty.washington.edu/ebender/funnyshort.jpg" title="http://faculty.washington.edu/ebender/funnyshort.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/funnyshort.jpg" />
-<img src="http://faculty.washington.edu/ebender/shortfunny.jpg" title="http://faculty.washington.edu/ebender/shortfunny.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/shortfunny.jpg" />
+<img src="http://faculty.washington.edu/ebender/funnyshort.png" title="http://faculty.washington.edu/ebender/funnyshort.png" class="external_image" alt="http://faculty.washington.edu/ebender/funnyshort.png" />
+<img src="http://faculty.washington.edu/ebender/shortfunny.png" title="http://faculty.washington.edu/ebender/shortfunny.png" class="external_image" alt="http://faculty.washington.edu/ebender/shortfunny.png" />
 
 The second primary way that English syntax (and the ERG) puts hard
 constraints on the scope is that scopal operators are constrained by
@@ -115,7 +115,7 @@ likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and neg.
 
     The meteorologist says it probably won't rain.
 
-<img src="http://faculty.washington.edu/ebender/say-not-rain.jpg" title="http://faculty.washington.edu/ebender/say-not-rain.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.jpg" />
+<img src="http://faculty.washington.edu/ebender/say-not-rain.png" title="http://faculty.washington.edu/ebender/say-not-rain.png" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.png" />
 
 We leave open the possibility of quantifiers coming in between scopal
 operators and the elements they out-scope because of examples such as:
