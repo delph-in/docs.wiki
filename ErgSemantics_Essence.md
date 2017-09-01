@@ -34,12 +34,17 @@ Predicate–argument structure is expressed in a collection of *n*-ary
 predicates (or relations) linked together by (typed) variables. Thus,
 argument sharing across predicates will be captured through variable
 equality, as for example in non-scopal modification, control
-constructions, coordinate structures, and others (like relative
-clauses):
+constructions, coordinate structures, and others (like relative clauses
+and certain types of comparatives):
 
       (1) The cheerful children wanted to sing and dance.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" />
+
+In this example, the instance variable x5 is the first argument of both
+the (semantics of the) attribute adjective *cheerful*, the subject
+control predicate *try*, and both predications corresponding to the
+coordinated verb phrase.
 
       (4a) Kim gave Sandy the book.
       (4b) Kim gave the book to Sandy.
@@ -58,9 +63,9 @@ clauses):
       (6a) To apply this technique is impossible.
       (6b) Applying this technique is impossible.
 
-      The barking dog scared me.
-      The dog that was barking scared me.
-      The dog barking (behind the fence) scared me.
+      (7a) The barking dog scared me.
+      (7b) The dog that was barking scared me.
+      (7c) The dog barking (behind the fence) scared me.
 
 # Quantification and Scope
 
