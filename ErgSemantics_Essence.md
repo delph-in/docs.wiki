@@ -22,8 +22,8 @@ remain to be elaborated.
 # Predicate–Argument Structure
 
 At the heart of ERS meaning representation is predicate–argument
-structure, (often characterized as a record of *Who did what to whom?*).
-ERS predicate–argument structures go well beyond common target
+structure, which is often characterized as a record of *Who did what to
+whom?* ERS predicate–argument structures go well beyond common target
 representations in semantic role labeling (SRL), in that ERS accounts
 for the contributions of *all* content words as well as those of
 syntactic constructions as for example
@@ -46,26 +46,50 @@ the (semantics of the) attribute adjective *cheerful*, the subject
 control predicate *try*, and both predications corresponding to the
 coordinated verb phrase.
 
-      (4a) Kim gave Sandy the book.
-      (4b) Kim gave the book to Sandy.
-      (4c) Sandy was given the book by Kim.
-      (4d) The book was given to Sandy by Kim.
-      (4e) The book, Kim gave Sandy.
-      (4f) Sandy, Kim gave the book to.
-      (4g) The book, Sandy was given by Kim.
+There are many syntactically distinct ways of expressing the same
+underlying predicate–argument structure, as exemplified in Examples
+(2a)–(2h) below. So-called diathesis alternations like the dative shift
+(2b), passivization ((2c) and (2d)), or focus movement ((2e) and (2f))
+can lead to stark differences in syntactic structure but have no
+observable effect on predicate–argument structure (and would be expected
+to exhibit identical truth conditions). Such surface variation is
+abstracted away at the level of ERS meaning representations, i.e.
+examples (2a) through (2h) are all analyzed as semantically equivalent
+close paraphrases. This abstraction is one of the properties of ERS that
+makes it well-suited as the interface representation to parsing and
+generation (which we interpret as processing that requires grammatical
+knowledge), in that downstream processing is expected to be independent
+of (language-specific) syntax.
+
+      (2a) Kim gave Sandy the book.
+      (2b) Kim gave the book to Sandy.
+      (2c) Sandy was given the book by Kim.
+      (2d) The book was given to Sandy by Kim.
+      (2e) The book, Kim gave Sandy.
+      (2f) Sandy, Kim gave the book to.
+      (2g) The book, Sandy was given by Kim.
+      (2h) To Sandy, the book was given by Kim.
       ...
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" />
 
-      (5a) This technique is impossible to apply.
-      (5b) It is impossible to apply this technique.
+Similar normalization effects are obtained in other constructions, for
+example in (3) and (4) below. Lexical knowledge in the ERS enables the
+distinction between so-called referential vs. expletive usages of some
+pronouns, of which only the former will correspond to semantic
+arguments.
 
-      (6a) To apply this technique is impossible.
-      (6b) Applying this technique is impossible.
+      (3a) This technique is impossible to apply.
+      (3b) It is impossible to apply this technique.
 
-      (7a) The barking dog scared me.
-      (7b) The dog that was barking scared me.
-      (7c) The dog barking (behind the fence) scared me.
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/this-technique-is-impossible-to-apply.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/this-technique-is-impossible-to-apply.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/this-technique-is-impossible-to-apply.png" />
+
+      (4a) The barking dog scared me.
+      (4b) The dog that was barking scared me.
+      (4c) The dog barking (behind the fence) scared me.
+
+      (5a) To apply this technique is impossible.
+      (5b) Applying this technique is impossible.
 
 # Quantification and Scope
 
