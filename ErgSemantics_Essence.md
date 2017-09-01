@@ -239,6 +239,20 @@ strings), however, both for the coarse-grained sense distinctions that
 are provided and for the normalization across different inflected forms
 of the same lemma.
 
+For example, the ERS represents both *drew* and *drawing* in (1) with
+the predicate \_draw\_v\_1. Clearly, for hand annotation, an interface
+relating ERS elementary predications to surface strings would be
+required, but this is facilitated by the existence of the
+‘characterization’ (character offsets) information associated to each
+predicate symbol. For automatic word sense disambiguation, the explicit
+identification of arguments (the horse is the ARG2 of \_draw\_v\_1
+meaning ‘make a picture’ and ARG1 of \_draw\_v\_2 meaning ‘pull’) is
+more helpful than flat word strings.
+
+    (1) They drew a horse drawing a wagon.
+
+<img src="http://faculty.washington.edu/ebender/draw-draw.png" title="http://faculty.washington.edu/ebender/draw-draw.png" class="external_image" alt="http://faculty.washington.edu/ebender/draw-draw.png" />
+
 -   Fine-grained word sense distinctions
 -   Named entity types
 
