@@ -33,12 +33,11 @@ syntactic constructions as for example
 Predicate–argument structure is expressed in a collection of *n*-ary
 predicates (or relations) linked together by (typed) variables. Thus,
 argument sharing across predicates will be captured through variable
-equality, as for example in control constructions, relative clauses, or
-coordinate structures:
+equality, as for example in non-scopal modification, control
+constructions, coordinate structures, and others (like relative
+clauses):
 
-      (1) Kim wanted to sing.
-      (2) Kim who sang danced.
-      (3) Kim sang and danced.
+      (1) The cheerful child wanted to sing and dance.
 
       (4a) Kim gave Sandy a book.
       (4b) Kim gave a book to Sandy.
