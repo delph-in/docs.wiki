@@ -177,7 +177,7 @@ operators and the elements they out-scope because of examples such as:
 -   Distributive v. collective readings of coordination
 -   Scope islands
 -   Event quantification
--   Restrictive v. non-restrictive modification
+-   Restrictive v. non-restrictive modification (perhaps could be)
 
 # Further computation being done
 
