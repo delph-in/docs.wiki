@@ -35,7 +35,7 @@ predicates (or relations) linked together by (typed) variables. Thus,
 argument sharing across predicates will be captured through variable
 equality, as for example in [non-scopal
 modification](/ErgSemantics/Design#NonScopalModification), [control
-constructions](/ErgSemantics/Control), [coordinate
+constructions](ErgSemantics_ControlRelations), [coordinate
 structures](ErgSemantics_Coordination), and others (like relative
 clauses and certain types of comparatives):
 
