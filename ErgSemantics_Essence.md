@@ -41,10 +41,10 @@ and certain types of comparatives):
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" />
 
-In this example, the instance variable x5 is the first argument of both
-the (semantics of the) attribute adjective *cheerful*, the subject
-control predicate *try*, and both predications corresponding to the
-coordinated verb phrase.
+In this example, the instance variable *x<sub>5</sub>* is the first
+argument of both the (semantics of the) attribute adjective *cheerful*,
+the subject control predicate *try*, and both predications corresponding
+to the coordinated verb phrase.
 
 There are many syntactically distinct ways of expressing the same
 underlying predicate–argument structure, as exemplified in Examples
@@ -77,7 +77,13 @@ Similar normalization effects are obtained in other constructions, for
 example in (3) and (4) below. Lexical knowledge in the ERS enables the
 distinction between so-called referential vs. expletive usages of some
 pronouns, of which only the former will correspond to semantic
-arguments.
+arguments. While *technique* in (3a) is the syntactic subject of the
+predicative copula, the paraphrase invoking so-called (expletive) *it*
+extraposition in (3b) demonstrates that *technique* is not a semantic
+argument of *impossible* (intuitively, there is no lack of possibility
+attributed to the *technique* instance). Instead, there is a long-range
+dependency with the unexpressed syntactic complement of *apply* in (3a),
+which variable *x<sub>6</sub>* in the ERS adequately captures.
 
       (3a) This technique is impossible to apply.
       (3b) It is impossible to apply this technique.
@@ -95,10 +101,10 @@ arguments.
 
 ERS makes explicit which parts of the linguistic signal express
 quantification and provides partially-specified information about the
-scope of quantifiers (and ‘operators’, see below). Our representation is
-underspecified in the sense that we give just one ERS for the following
-example, even though there are two readings, depending on the relative
-scope of the quantifiers:
+scope of quantifiers (and ‘operators’, see below). The representation is
+*underspecified* in the sense that we give just one ERS for the
+following type of examples, even though there are two readings,
+depending on the relative scope of the quantifiers:
 
     (1) All dogs chased a cat.
 
@@ -120,16 +126,17 @@ of the set described by its body.
 
 This difference is captured in the ERS by constraining the restriction
 (second argument) of each quantifier, as can be seen in our
-representations for these two examples. The handles and associated
-handle constraints shown in red (h6 and h8) in these ERSs relate the
-restriction argument of *all* to the appropriate elementary
-predications.
+representations for these two examples, where handle equality
+corresponds to logical conjunction of predications. The handles and
+associated handle constraints shown in red (*h<sub>6</sub>* and
+*h<sub>8</sub>*) in these ERSs relate the restriction argument of *all*
+to the appropriate elementary predications.
 
 <img src="http://faculty.washington.edu/ebender/funny-short.png" title="http://faculty.washington.edu/ebender/funny-short.png" class="external_image" alt="http://faculty.washington.edu/ebender/funny-short.png" />
 <img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
 
 In fact, the handle identities are the only difference between these two
-ERSs---they are identical in predicate–argument structure, as it
+ERSs—they are identical in predicate–argument structure, as it
 appropriate to the meaning of the sentences they represent.
 
 One constraint on well-formed ERSs is that every instance variable (i.e.
@@ -138,10 +145,10 @@ every variable of type *x*; see
 quantifier. Accordingly, ERSs provide generous quantifiers, one
 corresponding to each noun in the surface string, as well as additional
 quantifiers in case the semantic contribution of a construction includes
-a further *x*-variable introducing predication (such as
+a further *x*-type variable introducing predication (such as
 [Coordination](ErgSemantics_Coordination),
 [Nominalization](ErgSemantics_Nominalization), or
-[Partitives](ErgSemantics_Partitives)) . Where there is an overt
+[Partitives](ErgSemantics_Partitives)). Where there is an overt
 determiner (*all*, *none*, *the*, *a*, *this*, etc) the quantifier will
 reflect the semantic contribution of that determiner. Where there is
 not, the quantifier will be one of a collection of abstract predicates,
