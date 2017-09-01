@@ -118,13 +118,13 @@ proper treatment of quantifiers, but as NLP approaches more involved and
 sensitive question answering and other dialogue related tasks, we expect
 this aspect of meaning representation to gain importance (see also
 Steedman 2012). For applications where some or all of the quantifiers
-provided by the ERS are not necessary, they can be easily identified. A
-full inventory of the quantifier predicates provided by the grammar can
-be found in the [SEM-I](ErgSemantics_Interface) (semantic interface).
-Note that certain elements sometimes treated as quantifiers in the
-literature (notably *many* and the semantic contribution of number
-names) are treated akin to the predicates introduced by attributive
-adjectives in the ERG.
+provided by the ERS are not necessary, they can be easily identified and
+handled according to the needs of the application. A full inventory of
+the quantifier predicates provided by the grammar can be found in the
+[SEM-I](ErgSemantics_Interface) (semantic interface). Note that certain
+elements sometimes treated as quantifiers in the literature (notably
+*many* and the semantic contribution of number names) are treated akin
+to the predicates introduced by attributive adjectives in the ERG.
 
 <span class="comment" style="display:none">Note: Link to number names
 page when it is available.</span> <span class="comment"
