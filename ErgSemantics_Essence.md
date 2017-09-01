@@ -83,6 +83,18 @@ aspect of meaning representation will gain importance (see also Steedman
 
 # Negation, Modality, Operators
 
+The second primary way in which English syntax places constraints on
+scope involves scopal operators. Here, we illustrate this with *say*,
+*probably*, and *not*, all analyzed by the ERG as scopal operators.
+Their scope relative to each other (and to the main verb in the
+sentence) is fixed by their position in the syntax, and this is recorded
+in the ERS via the qeq constraints highlighted in the figure below.
+These constraints say that \_probable\_a\_1 will be within the scope of
+\_say\_v\_to (with perhaps a quantifier taking scope in between), and
+likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and neg.
+
+    The meteorologist says it probably won't rain.
+
 <img src="http://faculty.washington.edu/ebender/say-not-rain.jpg" title="http://faculty.washington.edu/ebender/say-not-rain.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.jpg" />
 
 # Sense Distinctions and Argument Identification
