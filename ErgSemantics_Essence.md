@@ -6,11 +6,25 @@ underspecified representation that is compatible with logic-based
 approaches to natural language semantics. Here, we interpret sentence
 meaning (in contrast to what is at times called ‘speaker’ or ‘occassion
 meaning’) as the contribution to semantic interpretation that is wholly
-determined by the linguistic signal and its grammatical structure.
+determined by the linguistic signal and its grammatical structure. In
+the following sections, we walk through several core aspects (or
+‘layers’) of ERS meaning representation, provide examples and pointers
+to related sections of the ERG Semantic Documentation, and seek to
+reflect on which aspects are more fully developed and which remain to be
+elaborated.
 
 # Predicate–Argument Structure
 
-The gist of ERS
+The gist of ERS meaning representation is predicate–argument structure
+(often characterized as a record of **Who did what to whom?**), which is
+expressed in a collection of *n*-ary predicates (or relations) linked
+together by (typed) variables. Thus, argument sharing across predicates
+will be captured through variable equality, as for example in control
+constructions, relative clauses, or coordinate structures:
+
+      Kim wanted to sing.
+      Kim who sang danced.
+      Kim sang and danced.
 
       Kim gave Sandy a book.
       Kim gave a book to Sandy.
