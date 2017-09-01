@@ -138,7 +138,7 @@ style="display:none">Same predicate--argument structure</span>
 
 The second primary way in which English syntax places constraints on
 scope involves scopal operators (see
-[ErgSemantics/Design](/ErgSemantics/Design#Convenience)). Here, we
+[ErgSemantics/Basics](/ErgSemantics/Basics#Convenience)). Here, we
 illustrate this with *say*, *probably*, and *not*, all analyzed by the
 ERG as scopal operators. Their scope relative to each other (and to the
 main verb in the sentence) is fixed by their position in the syntax, and
