@@ -210,6 +210,9 @@ we aren't gloating with pride.
 -   Event types/Akionsart
 -   Presupposition
 -   Discourse status
+-   Scope islands
+-   Restrictive v. non-restrictive modification (rarely grammatically
+    constrained, but constrained in some cases)
 -   Politeness \[Probably not worth saying much about, since English
     doesn't really grammaticize this --EMB\]
 
@@ -246,7 +249,7 @@ required, but this is facilitated by the existence of the
 ‘characterization’ (character offsets) information associated to each
 predicate symbol. For automatic word sense disambiguation, the explicit
 identification of arguments (the horse is the ARG2 of \_draw\_v\_1
-meaning ‘make a picture’ and ARG1 of \_draw\_v\_2 meaning ‘pull’) is
+meaning ‘make a picture’ and ARG1 of \_draw\_v\_1 meaning ‘pull’) is
 more helpful than flat word strings.
 
     (1) They drew a horse drawing a wagon.
@@ -256,9 +259,7 @@ more helpful than flat word strings.
 ## Never grammatically disambiguated
 
 -   Distributive v. collective readings of coordination
--   Scope islands
 -   Event quantification
--   Restrictive v. non-restrictive modification (perhaps could be)
 
 ## Further computation being done
 
