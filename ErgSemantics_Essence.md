@@ -162,48 +162,50 @@ operators and the elements they out-scope because of examples such as:
 
 # Sense Distinctions and Argument Identification
 
-# Composition and Sentence Meaning
+# Further ERS Contents
 
-## Gloating with pride
+This section should provide quick pointers to what the ERS has to say
+about these aspects of meaning, but in less detail, since perhaps here
+we aren't gloating with pride.
 
--   Predicate-argument structure
-    -   Distinguishing between expletive and 'real' pronouns
--   Scope
--   Negation, modality (and other scopal operators)
--   Grammaticized sense distinctions
 -   Tense, aspect
-
-## Something to offer
-
 -   Plurality, generics, partitives
 -   Names
 -   Information structure
 
-## Some embarassment
+# Future Work
 
 -   Event types/Akionsart
 -   Presupposition
 -   Discourse status
--   Politeness
+-   Politeness \[Probably not worth saying much about, since English
+    doesn't really grammaticize this --EMB\]
 
-# Below the level of composition
+= Extra-Grammatical Aspects of Meaning =
+
+Here we'll talk about why we don't try to do these things in the
+grammar, and how our representations can nonetheless serve as an
+interface.
+
+## Below the level of composition
 
 -   Fine-grained word sense distinctions
 -   Named entity types
 
-# Never grammatically disambiguated
+## Never grammatically disambiguated
 
 -   Distributive v. collective readings of coordination
 -   Scope islands
 -   Event quantification
 -   Restrictive v. non-restrictive modification (perhaps could be)
 
-# Further computation being done
+## Further computation being done
 
 -   Quantifier scope resolution
 -   Coreference resolution
+-   Focus of negation and other focus-sensitive operators
 
-# Discourse processing
+## Discourse processing
 
 -   Presupposition projection
 -   Coherence relations/rhetorical structure
