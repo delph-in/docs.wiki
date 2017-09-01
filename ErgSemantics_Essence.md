@@ -62,57 +62,63 @@ underspecified in the sense that we give just one ERS for the following
 example, even though there are two readings, depending on the relative
 scope of the quantifiers:
 
-    Every dog chases a cat.
+    (1) All dogs chased a cat.
 
     ∀x dog(x): ∃y cat(y): chase(x,y)
     ∃y cat(y): ∀x dog(x): chase(x,y)
 
 Nonetheless our representations do give partial information about scope,
-in keeping with the facts of English. There are two primary ways in
-which English syntax puts hard constraints on quantifier scope. The
-first is that the restriction of a quantifier must include the rest of
-the (non-quantificational) material in the noun phrase. This is why the
-two following sentences are not true in all the same situations:
+in keeping with the facts of English. Of particular interest here is the
+allocation of predications into the *restriction* and *body* of
+quantifiers, which is critical to the correct modeling of their
+interpretation. For example, the two sentences in (2) differ precisely
+in this allocation. The quantifier expressed by *all*, when viewed as a
+generalized quantifier, expresses a subset relation: For sentences with
+*all* to be true, the set described by its restriction must be a subset
+of the set described by its body.
 
-    All funny jokes are short.
-    All short jokes are funny.
+    (2a) All funny jokes are short.
+    (2b) All short jokes are funny.
 
 This difference is captured in the ERS by constraining the restriction
 (second argument) of each quantifier, as can be seen in our
-representations for these two examples. The quantifier expressed by
-*all*, when viewed as a generalized quantifier, expresses a subset
-relation: For sentences with *all* to be true, the set described by its
-restriction must be a subset of the set described by its body. The
-handles and associated handle constraints shown in red in these ERSs
-relate the restriction argument of *all* to the appropriate elementary
+representations for these two examples. The handles and associated
+handle constraints shown in red (h6 and h8) in these ERSs relate the
+restriction argument of *all* to the appropriate elementary
 predications.
 
 <img src="http://faculty.washington.edu/ebender/funny-short.png" title="http://faculty.washington.edu/ebender/funny-short.png" class="external_image" alt="http://faculty.washington.edu/ebender/funny-short.png" />
 <img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
 
-The second primary way that English syntax (and the ERG) puts hard
-constraints on the scope is that scopal operators are constrained by
-their position in the syntax tree. This is discussed further below.
+One constraint on well-formed ERSs is that every instance variable (i.e.
+every variable of type *x*; see ErgSemantics/Basics) must be bound by a
+quantifier. Accordingly, ERSs provide generous quantifiers, one
+corresponding to each noun in the surface string, as well as additional
+quantifiers in case the semantic contribution of a construction includes
+a further *x*-variable introducing predication (such as
+[Coordination](ErgSemantics_Coordination),[Nominalization](ErgSemantics_Nominalization),
+or [Partitives](ErgSemantics_Partitives)) . Where there is an overt
+determiner (*all*, *none*, *the*, *a*, *this*, etc) the quantifier will
+reflect the semantic contribution of that determiner. Where there is
+not, the quantifier will be one of a collection of abstract predicates,
+most frequently udef\_q. See the page on [Implicit
+Quantifiers](ErgSemantics_ImplicitQuantifiers) for further details.
 
-One constraint on well-formed ERSs is that every instance variable must
-be bound by a quantifier. Furthermore, there is an instance variable
-uniquely associated to every nominal predicate in an ERS. Accordingly,
-ERSs provide generous quantifiers, one corresponding to each noun in the
-surface string, as well as additional quantifiers in case the semantic
-contribution of a construction includes a further nominal relation.
-Where there is an overt determiner (*all*, *none*, *the*, *a*, *this*,
-etc) the quantifier will reflect the semantic contribution of that
-determiner. Where there is not, the quantifier will be one of a
-collection of abstract predicates, most frequently udef\_q. See the page
-on [Implicit Quantifiers](ErgSemantics_ImplicitQuantifiers) for further
-details.
+Current NLP tasks rarely exercise the kind of inference enabled by the
+proper treatment of quantifiers, but as NLP approaches more involved and
+sensitive question answering and other dialogue related tasks, we expect
+this aspect of meaning representation to gain importance (see also
+Steedman 2012). For applications where some or all of the quantifiers
+provided by the ERS are not necessary, they can be easily identified by
+the \_q suffix. A full inventory of the quantifier predicates provided
+by the grammar can be found in the SEM-I (semantic interface). Note that
+certain elements sometimes treated as quantifiers in the literature
+(notably *many* and the semantic contribution of number names) are
+treated akin to the predicates introduced by attributive adjectives in
+the ERG.
 
-For many applications, we expect that most quantifier predicates can be
-safely ignored (though some, notably the negative quantifier \_no\_q,
-should not be dropped). However as NLP approaches more involved and
-sensitive question answering and other dialogue related tasks, this
-aspect of meaning representation will gain importance (see also Steedman
-2012).
+<span class="comment" style="display:none">Note: Link to number names
+page when it is available.</span>
 
 # Negation, Modality, Operators
 
