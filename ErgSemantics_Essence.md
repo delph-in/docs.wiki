@@ -21,12 +21,20 @@ remain to be elaborated.
 
 # Predicate–Argument Structure
 
-The skeleton of ERS meaning representation is predicate–argument
-structure (often characterized as a record of *Who did what to whom?*),
-which is expressed in a collection of *n*-ary predicates (or relations)
-linked together by (typed) variables. Thus, argument sharing across
-predicates will be captured through variable equality, as for example in
-control constructions, relative clauses, or coordinate structures:
+At the heart of ERS meaning representation is predicate–argument
+structure, (often characterized as a record of *Who did what to whom?*).
+ERS predicate–argument structures go well beyond common target
+representations in semantic role labeling (SRL), in that ERS accounts
+for the contributions of *all* content words as well as those of
+syntactic constructions as for example
+[compounding](ErgSemantics_Compounding) or
+[conditionals](ErgSemantics_Conditionals).
+
+Predicate–argument structure is expressed in a collection of *n*-ary
+predicates (or relations) linked together by (typed) variables. Thus,
+argument sharing across predicates will be captured through variable
+equality, as for example in control constructions, relative clauses, or
+coordinate structures:
 
       (1) Kim wanted to sing.
       (2) Kim who sang danced.
