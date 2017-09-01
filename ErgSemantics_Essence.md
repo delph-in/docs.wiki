@@ -97,6 +97,10 @@ predications.
 <img src="http://faculty.washington.edu/ebender/funny-short.png" title="http://faculty.washington.edu/ebender/funny-short.png" class="external_image" alt="http://faculty.washington.edu/ebender/funny-short.png" />
 <img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
 
+In fact, the handle identities are the only difference between these two
+ERSs---they are identical in predicate–argument structure, as it
+appropriate to the meaning of the sentences they represent.
+
 One constraint on well-formed ERSs is that every instance variable (i.e.
 every variable of type *x*; see
 [ErgSemantics/Basics](ErgSemantics_Basics)) must be bound by a
