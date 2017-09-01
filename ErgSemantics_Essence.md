@@ -3,9 +3,14 @@
 In a nutshell, English Resource Semantics (ERS; see
 [ErgSemantics](ErgSemantics)) captures *sentence meaning* in an
 underspecified representation that is compatible with logic-based
-approaches to natural language semantics.
+approaches to natural language semantics. Here, we interpret sentence
+meaning (in contrast to what is at times called ‘speaker’ or ‘occassion
+meaning’) as the contribution to semantic interpretation that is wholly
+determined by the linguistic signal and its grammatical structure.
 
 # Predicate–Argument Structure
+
+The gist of ERS
 
       Kim gave Sandy a book.
       Kim gave a book to Sandy.
