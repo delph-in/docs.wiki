@@ -253,9 +253,6 @@ more helpful than flat word strings.
 
 <img src="http://faculty.washington.edu/ebender/draw-draw.png" title="http://faculty.washington.edu/ebender/draw-draw.png" class="external_image" alt="http://faculty.washington.edu/ebender/draw-draw.png" />
 
--   Fine-grained word sense distinctions
--   Named entity types
-
 ## Never grammatically disambiguated
 
 -   Distributive v. collective readings of coordination
