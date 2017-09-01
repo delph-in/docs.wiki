@@ -62,11 +62,12 @@ clauses):
 
 # Quantification and Scope
 
-ERS provides partially-specified information about the scope of
-quantifiers (and scopal operators, see below). Our representation is
-underspecified in the sense that we give just one ERS for the following
-example, even though there are two readings, depending on the relative
-scope of the quantifiers:
+ERS makes explicit which parts of the linguistic signal express
+quantification and provides partially-specified information about the
+scope of quantifiers (and ‘ operators’, see below). Our representation
+is underspecified in the sense that we give just one ERS for the
+following example, even though there are two readings, depending on the
+relative scope of the quantifiers:
 
     (1) All dogs chased a cat.
 
@@ -117,16 +118,17 @@ proper treatment of quantifiers, but as NLP approaches more involved and
 sensitive question answering and other dialogue related tasks, we expect
 this aspect of meaning representation to gain importance (see also
 Steedman 2012). For applications where some or all of the quantifiers
-provided by the ERS are not necessary, they can be easily identified by
-the \_q suffix. A full inventory of the quantifier predicates provided
-by the grammar can be found in the SEM-I (semantic interface). Note that
-certain elements sometimes treated as quantifiers in the literature
-(notably *many* and the semantic contribution of number names) are
-treated akin to the predicates introduced by attributive adjectives in
-the ERG.
+provided by the ERS are not necessary, they can be easily identified. A
+full inventory of the quantifier predicates provided by the grammar can
+be found in the [SEM-I](ErgSemantics_Interface) (semantic interface).
+Note that certain elements sometimes treated as quantifiers in the
+literature (notably *many* and the semantic contribution of number
+names) are treated akin to the predicates introduced by attributive
+adjectives in the ERG.
 
 <span class="comment" style="display:none">Note: Link to number names
-page when it is available.</span>
+page when it is available.</span> <span class="comment"
+style="display:none">Same predicate--argument structure</span>
 
 # Negation, Modality, Operators
 
