@@ -64,7 +64,7 @@ scope of the quantifiers:
 
     Every dog chases a cat.
 
-    ∀x [dog(x), [∃y cat(y) chase(x,y)]]
+    ∀x [dog(x), ∃y [cat(y) chase(x,y)]]
     ∃y cat(y): ∀x dog(x): chase(x,y)
 
 Nonetheless our representations do give partial information about scope,
