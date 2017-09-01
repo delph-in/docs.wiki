@@ -91,7 +91,8 @@ predications.
 <img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
 
 One constraint on well-formed ERSs is that every instance variable (i.e.
-every variable of type *x*; see ErgSemantics/Basics) must be bound by a
+every variable of type *x*; see
+[ErgSemantics/Basics](ErgSemantics_Basics)) must be bound by a
 quantifier. Accordingly, ERSs provide generous quantifiers, one
 corresponding to each noun in the surface string, as well as additional
 quantifiers in case the semantic contribution of a construction includes
