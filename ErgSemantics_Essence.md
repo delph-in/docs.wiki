@@ -33,9 +33,11 @@ syntactic constructions as for example
 Predicate–argument structure is expressed in a collection of *n*-ary
 predicates (or relations) linked together by (typed) variables. Thus,
 argument sharing across predicates will be captured through variable
-equality, as for example in non-scopal modification, control
-constructions, coordinate structures, and others (like relative clauses
-and certain types of comparatives):
+equality, as for example in [non-scopal
+modification](/ErgSemantics/Design#NonScopalModification), [control
+constructions](/ErgSemantics/Control), [coordinate
+structures](ErgSemantics_Coordination), and others (like relative
+clauses and certain types of comparatives):
 
       (1) The cheerful children wanted to sing and dance.
 
