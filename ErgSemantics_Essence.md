@@ -74,9 +74,8 @@ handles and associated handle constraints shown in red in these ERSs
 relate the restriction argument of *all* to the appropriate elementary
 predications.
 
-<img src="http://faculty.washington.edu/ebender/funnyshort.png" title="http://faculty.washington.edu/ebender/funnyshort.png" class="external_image" alt="http://faculty.washington.edu/ebender/funnyshort.png" />
-
-<img src="http://faculty.washington.edu/ebender/shortfunny.png" title="http://faculty.washington.edu/ebender/shortfunny.png" class="external_image" alt="http://faculty.washington.edu/ebender/shortfunny.png" />
+<img src="http://faculty.washington.edu/ebender/funny-short.png" title="http://faculty.washington.edu/ebender/funny-short.png" class="external_image" alt="http://faculty.washington.edu/ebender/funny-short.png" />
+<img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
 
 The second primary way that English syntax (and the ERG) puts hard
 constraints on the scope is that scopal operators are constrained by
