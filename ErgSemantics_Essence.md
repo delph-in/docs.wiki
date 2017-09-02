@@ -107,6 +107,7 @@ example:
       (4d) The dog I think Kim told to bark scared me.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" />
+
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" />
 
       (5a) To apply this technique is impossible.
