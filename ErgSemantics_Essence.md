@@ -45,10 +45,10 @@ clauses and certain types of comparatives):
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-cheerful-children-wanted-to-sing-and-dance.png" />
 
-In this example, the instance variable *x<sub>5</sub>* is the first
-argument of both the (semantics of the) attribute adjective *cheerful*,
-the subject control predicate *try*, and both predications corresponding
-to the coordinated verb phrase.
+In this example, the instance variable *x<sub>5</sub>* (highlighted in
+red) is the first argument of both the (semantics of the) attribute
+adjective *cheerful*, the subject control predicate *try*, and both
+predications corresponding to the coordinated verb phrase.
 
 There are many syntactically distinct ways of expressing the same
 underlying predicate–argument structure, as exemplified in Examples
@@ -95,9 +95,19 @@ explicit.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/this-technique-is-impossible-to-apply.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/this-technique-is-impossible-to-apply.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/this-technique-is-impossible-to-apply.png" />
 
+Another frequent variation in syntactic structure that is normalized at
+the level of ERS pertains to what at times are called restrictive
+modifiers, which can take the form of pre- or post-nominal attributive
+adjectives or relative clauses (i.e. non-local dependencies), for
+example:
+
       (4a) The barking dog scared me.
       (4b) The dog that was barking scared me.
       (4c) The dog barking (behind the fence) scared me.
+      (4d) The dog I think Kim told to bark scared me.
+
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" />
 
       (5a) To apply this technique is impossible.
       (5b) Applying this technique is impossible.
