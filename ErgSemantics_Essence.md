@@ -135,12 +135,12 @@ associated handle constraints shown in red (*h<sub>6</sub>* and
 *h<sub>8</sub>*) in these ERSs relate the restriction argument of *all*
 to the appropriate elementary predications.
 
-<img src="http://faculty.washington.edu/ebender/funny-short.png" title="http://faculty.washington.edu/ebender/funny-short.png" class="external_image" alt="http://faculty.washington.edu/ebender/funny-short.png" />
-<img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/all-funny-jokes-are-short.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/all-funny-jokes-are-short.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/all-funny-jokes-are-short.png" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/all-short-jokes-are-funny.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/all-short-jokes-are-funny.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/all-short-jokes-are-funny.png" />
 
 In fact, the handle topology is the only difference between these two
-ERSs—they are identical in predicate–argument structure but differ in
-scopal properties: In the semantics of (2a), *funny* and *joke* are
+ERSs: They are identical in predicate–argument structure but differ in
+scopal properties. In the semantics of (2a), *funny* and *joke* are
 conjoined in the restrictor of the quantifier (shown as *h<sub>8</sub>*
 in red), while *short* is the top-level predication, as indicated by =q
 equality between its handle *h<sub>2</sub>* and the top handle
