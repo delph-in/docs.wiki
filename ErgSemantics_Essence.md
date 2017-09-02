@@ -11,7 +11,9 @@ linguistic signal and its grammatical structure.
 ERS is finely calibrated as an easy-to-use interface representation for
 parsing and generation, because it abstracts from semantically
 irrelevant surface variation, is rich and detailed, yet avoids semantic
-distinctions that are not constrained by the grammar of English.
+distinctions that are not constrained by the grammar of English. For a
+semi-formal summary of the ERS meaning representation language, please
+see [ErgSemantics/Basics](ErgSemantics_Basics).
 
 In the following sections, we walk through several core aspects (or
 ‘layers’) of ERS meaning representation, provide motivating examples and
@@ -26,12 +28,12 @@ structure, which is often characterized as a record of *Who did what to
 whom?* ERS predicate–argument structures go well beyond common target
 representations in semantic role labeling (SRL), in that ERS accounts
 for the contributions of *all* content words as well as those of
-syntactic constructions as for example
+syntactic *constructions* as for example
 [compounding](ErgSemantics_Compounding) or
 [conditionals](ErgSemantics_Conditionals).
 
 Predicate–argument structure is expressed in a collection of *n*-ary
-predicates (or relations) linked together by (typed) variables. Thus,
+predications (or relations) linked together by (typed) variables. Thus,
 argument sharing across predicates will be captured through variable
 equality, as for example in [non-scopal
 modification](/ErgSemantics/Design#NonScopalModification), [control
