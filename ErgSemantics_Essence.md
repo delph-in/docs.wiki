@@ -10,8 +10,8 @@ linguistic signal and its grammatical structure.
 
 ERS is finely calibrated as an easy-to-use interface representation for
 parsing and generation, because it abstracts from semantically
-irrelevant surface variation and avoids making semantic distinctions
-that are not constrained by the grammar of English.
+irrelevant surface variation, is rich and detailed, yet avoids semantic
+distinctions that are not constrained by the grammar of English.
 
 In the following sections, we walk through several core aspects (or
 ‘layers’) of ERS meaning representation, provide motivating examples and
