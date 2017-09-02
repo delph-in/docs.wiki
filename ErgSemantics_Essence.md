@@ -109,10 +109,10 @@ scope of quantifiers (and ‘operators’, see below). The representation is
 following type of examples, even though there are two readings,
 depending on the relative scope of the quantifiers:
 
-    (1) All dogs chased a cat.
+      (1) All dogs chased a cat.
 
-    ∀x dog(x): ∃y cat(y): chase(x,y)
-    ∃y cat(y): ∀x dog(x): chase(x,y)
+      (a) ∀x dog(x): ∃y cat(y): chase(x,y)
+      (b) ∃y cat(y): ∀x dog(x): chase(x,y)
 
 Nonetheless our representations do give partial information about scope,
 in keeping with the facts of English. Of particular interest here is the
@@ -124,11 +124,11 @@ generalized quantifier, expresses a subset relation: For sentences with
 *all* to be true, the set described by its restriction must be a subset
 of the set described by its body.
 
-    (2a) All funny jokes are short.
-    (2b) All short jokes are funny.
+      (2a) All funny jokes are short.
+      (2b) All short jokes are funny.
 
 This difference is captured in the ERS by constraining the restriction
-(second argument) of each quantifier, as can be seen in our
+(second argument) of each quantifier predication, as can be seen in our
 representations for these two examples, where handle equality
 corresponds to logical conjunction of predications. The handles and
 associated handle constraints shown in red (*h<sub>6</sub>* and
@@ -138,9 +138,14 @@ to the appropriate elementary predications.
 <img src="http://faculty.washington.edu/ebender/funny-short.png" title="http://faculty.washington.edu/ebender/funny-short.png" class="external_image" alt="http://faculty.washington.edu/ebender/funny-short.png" />
 <img src="http://faculty.washington.edu/ebender/short-funny.png" title="http://faculty.washington.edu/ebender/short-funny.png" class="external_image" alt="http://faculty.washington.edu/ebender/short-funny.png" />
 
-In fact, the handle identities are the only difference between these two
-ERSs—they are identical in predicate–argument structure, as it
-appropriate to the meaning of the sentences they represent.
+In fact, the handle topology is the only difference between these two
+ERSs—they are identical in predicate–argument structure but differ in
+scopal properties: In the semantics of (2a), *funny* and *joke* are
+conjoined in the restrictor of the quantifier (shown as *h<sub>8</sub>*
+in red), while *short* is the top-level predication, as indicated by =q
+equality between its handle *h<sub>2</sub>* and the top handle
+*h<sub>1</sub>* (in blue). Conversely, the scopal constraints on *funny*
+and *short* are reversed in the semantics for (2a).
 
 One constraint on well-formed ERSs is that every instance variable (i.e.
 every variable of type *x*; see
