@@ -24,8 +24,8 @@ remain to be elaborated.
 # Predicate–Argument Structure
 
 At the heart of ERS meaning representation is predicate–argument
-structure, which is often characterized as a record of *Who did what to
-whom?* ERS predicate–argument structures go well beyond common target
+structure, which is often characterized as a record of *who did what to
+whom.* ERS predicate–argument structures go well beyond common target
 representations in semantic role labeling (SRL), in that ERS accounts
 for the contributions of *all* content words as well as those of
 syntactic *constructions* as for example
@@ -38,8 +38,9 @@ argument sharing across predicates will be captured through variable
 equality, as for example in [non-scopal
 modification](/ErgSemantics/Design#NonScopalModification), [control
 constructions](ErgSemantics_ControlRelations), [coordinate
-structures](ErgSemantics_Coordination), and others (like relative
-clauses and certain types of comparatives):
+structures](ErgSemantics_Coordination), as illustrated in example (1),
+as well as others (like relative clauses and certain types of
+comparatives):
 
       (1) The cheerful children wanted to sing and dance.
 
@@ -59,11 +60,11 @@ observable effect on predicate–argument structure (and would be expected
 to exhibit identical truth conditions). Such surface variation is
 abstracted away at the level of ERS meaning representations, i.e.
 examples (2a) through (2h) are all analyzed as semantically equivalent
-close paraphrases. This abstraction is one of the properties of ERS that
-makes it well-suited as the interface representation to parsing and
-generation (which we interpret as processing that requires grammatical
-knowledge), in that downstream processing is expected to be independent
-of (language-specific) syntax.
+close paraphrases and thus all associated with the ERS shown below. This
+abstraction is one of the properties of ERS that makes it well-suited as
+the interface representation to parsing and generation, in that
+downstream processing is expected to be independent of
+(language-specific) syntax.
 
       (2a) Kim gave Sandy the book.
       (2b) Kim gave the book to Sandy.
@@ -77,8 +78,8 @@ of (language-specific) syntax.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-gave-sandy-the-book.png" />
 
-Similar normalization effects are obtained in other constructions, for
-example in (3) and (4) below. Lexical knowledge in the ERS enables the
+Similar normalization effects are obtained for other constructions, for
+example in (3) and (4) below. Lexical knowledge in the ERG enables the
 distinction between so-called referential vs. expletive usages of some
 pronouns, of which only the former will correspond to semantic
 arguments. While *technique* in (3a) is the syntactic subject of the
@@ -117,6 +118,9 @@ properties on its eventuality variable), where the *dog* variable
 
       (5a) To apply this technique is impossible.
       (5b) Applying this technique is impossible.
+
+<span class="comment" style="display:none">To do, say something about
+(5a,b) and possibly move up closer to (3); or drop</span>
 
 # Quantification and Scope
 
@@ -184,17 +188,18 @@ most frequently udef\_q (an underspecified definite). See the page on
 details.
 
 Current NLP tasks rarely exercise the kind of inference enabled by the
-proper treatment of quantifiers, but as NLP approaches more involved and
-sensitive question answering and other dialogue related tasks, we expect
-this aspect of meaning representation to gain importance (see also
-Steedman, 2012). For applications where some or all of the quantifiers
-provided by the ERS are not necessary, they can be easily identified and
-handled according to the needs of the application. A full inventory of
-the quantifier predicates provided by the grammar can be found in the
-[SEM-I](ErgSemantics_Interface) (semantic interface). Note that certain
-elements sometimes treated as quantifiers in the literature (notably
-*many* and the semantic contribution of number names) are treated akin
-to the predicates introduced by attributive adjectives in the ERG.
+proper treatment of quantifiers, but as NLP as a field approaches more
+involved and sensitive question answering and other dialogue related
+tasks, we expect this aspect of meaning representation to gain
+importance (see also Steedman, 2012). For applications where some or all
+of the quantifiers provided by the ERS are not necessary, they can be
+easily identified and handled according to the needs of the application.
+A full inventory of the quantifier predicates provided by the grammar
+can be found in the [SEM-I](ErgSemantics_Interface) (semantic
+interface). Note that certain elements sometimes treated as quantifiers
+in the literature (notably *many* and the semantic contribution of
+number names) are treated akin to the predicates introduced by
+attributive adjectives in the ERG.
 
 <span class="comment" style="display:none">Note: Link to number names
 page when it is available.</span>
@@ -218,8 +223,9 @@ and neg, respectively.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-metereologist-said-it-probably-wont-rain.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-metereologist-said-it-probably-wont-rain.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-metereologist-said-it-probably-wont-rain.png" />
 
-We leave open the possibility of quantifiers coming in between scopal
-operators and the elements they out-scope because of examples such as:
+By using =q constraints rather than direct handle equality, we leave
+open the possibility of quantifiers coming in between scopal operators
+and the elements they out-scope because of examples such as:
 
       (2) Every child didn't feed the doves in the park.
       (3) Cindy didn't light every candle last night.
@@ -300,7 +306,7 @@ interest to NLP, but which fall outside the scope of grammar-based
 processing, because they are not grammatically constrained. Here we
 outline some of these and describe how ERS can serve as a useful
 interface for systems or projects annotating (manually or automatically)
-these additional layers. For more discussion, see Bender, et al. (2015).
+these additional layers. For more discussion, see Bender, et al., 2015.
 
 ## Below the Level of Composition
 
@@ -315,9 +321,9 @@ grammatical structure alone, ERS instead provides predicate symbols
 intended to be underspecified representations of a range of more
 specific word senses. Word sense annotation or disambiguation efforts
 should find the ERS a useful starting point (as opposed to surface
-strings), however, both for the coarse-grained sense distinctions that
-are provided and for the normalization across different inflected forms
-of the same lemma.
+strings), however, both because of the coarse-grained sense distinctions
+that are provided and because of the normalization across different
+inflected forms of the same lemma.
 
 For example, the ERS represents both *drew* and *drawing* in (1) with
 the predicate \_draw\_v\_1. Clearly, for hand annotation, an interface
@@ -353,12 +359,12 @@ more helpful than flat word strings.
 # References
 
 Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard, and
-Ann A. Copestake. "Layers of Interpretation: On Grammar and
-Compositionality." In *IWCS,* pp. 239-249. 2015.
+Ann A. Copestake. 2015. "Layers of Interpretation: On Grammar and
+Compositionality." In *IWCS,* pp. 239-249.
 
-Lee, Sunyoung. *Interpreting scope ambiguity in first and second
+Lee, Sunyoung. 2009. *Interpreting scope ambiguity in first and second
 language processing: Universal quantifiers and negation.* University of
-Hawaii at Manoa, 2009.
+Hawaii at Manoa.
 
-Steedman, Mark. *Taking scope: The natural semantics of quantifiers.*
-MIT Press, 2012.
+Steedman, Mark. 2012. *Taking scope: The natural semantics of
+quantifiers.* MIT Press.
