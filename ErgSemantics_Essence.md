@@ -218,7 +218,7 @@ and neg, respectively.
 
       (1) The meteorologist says it probably won't rain.
 
-<img src="http://faculty.washington.edu/ebender/say-not-rain.png" title="http://faculty.washington.edu/ebender/say-not-rain.png" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.png" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-metereologist-said-it-probably-wont-rain.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-metereologist-said-it-probably-wont-rain.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-metereologist-said-it-probably-wont-rain.png" />
 
 We leave open the possibility of quantifiers coming in between scopal
 operators and the elements they out-scope because of examples such as:
