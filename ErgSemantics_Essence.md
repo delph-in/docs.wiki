@@ -121,7 +121,8 @@ instance of the \_bark\_v\_1 relation with the *dog* variable
 
 ERS makes explicit which parts of the linguistic signal express
 quantification and provides partially-specified information about the
-scope of quantifiers (and ‘operators’, see below). The representation is
+scope of quantifiers (and other ‘operator-like’ predications; see
+[below](/ErgSemantics/Essence#SenseDistinctions)). The representation is
 *underspecified* in the sense that we give just one ERS for the
 following type of examples, even though there are two readings,
 depending on the relative scope of the quantifiers:
@@ -164,27 +165,28 @@ equality between its handle *h<sub>2</sub>* and the top handle
 *h<sub>1</sub>* (in blue). Conversely, the scopal constraints on *funny*
 and *short* are reversed in the semantics for (2a).
 
-One constraint on well-formed ERSs is that every instance variable (i.e.
-every variable of type *x*; see
+One well-formedness constraint in ERS is that every instance variable
+(i.e. every variable of type *x*; see
 [ErgSemantics/Basics](ErgSemantics_Basics)) must be bound by a
-quantifier. Accordingly, ERSs provide generous quantifiers, one
-corresponding to each noun in the surface string, as well as additional
-quantifiers in case the semantic contribution of a construction includes
-a further *x*-type variable introducing predication (such as
+quantifier. Accordingly, ERSs provide quantifiers somewhat ‘generously’,
+one corresponding to each nominal expression in the surface signal, as
+well as additional quantifiers in case the semantic contribution of a
+construction introduces further *x*-type variables (such as
 [Coordination](ErgSemantics_Coordination),
 [Nominalization](ErgSemantics_Nominalization), or
 [Partitives](ErgSemantics_Partitives)). Where there is an overt
-determiner (*all*, *none*, *the*, *a*, *this*, etc) the quantifier will
+determiner (*all*, *none*, *the*, *a*, *this*, etc.) the quantifier will
 reflect the semantic contribution of that determiner. Where there is
 not, the quantifier will be one of a collection of abstract predicates,
-most frequently udef\_q. See the page on [Implicit
-Quantifiers](ErgSemantics_ImplicitQuantifiers) for further details.
+most frequently udef\_q (an underspecified definite). See the page on
+[Implicit Quantifiers](ErgSemantics_ImplicitQuantifiers) for further
+details.
 
 Current NLP tasks rarely exercise the kind of inference enabled by the
 proper treatment of quantifiers, but as NLP approaches more involved and
 sensitive question answering and other dialogue related tasks, we expect
 this aspect of meaning representation to gain importance (see also
-Steedman 2012). For applications where some or all of the quantifiers
+Steedman, 2012). For applications where some or all of the quantifiers
 provided by the ERS are not necessary, they can be easily identified and
 handled according to the needs of the application. A full inventory of
 the quantifier predicates provided by the grammar can be found in the
@@ -196,33 +198,37 @@ to the predicates introduced by attributive adjectives in the ERG.
 <span class="comment" style="display:none">Note: Link to number names
 page when it is available.</span>
 
+<span
+title="Cannot load macro anchor">&lt;&lt;anchor(NegationModalityOperators)&gt;&gt;</span>
+
 # Negation, Modality, Operators
 
 The second primary way in which English syntax places constraints on
-scope involves scopal operators (see
+scope involves what we call scopal operators (see
 [ErgSemantics/Basics](/ErgSemantics/Basics#Convenience)). Here, we
-illustrate this with *say*, *probably*, and *not*, all analyzed by the
-ERG as scopal operators. Their scope relative to each other (and to the
-main verb in the sentence) is fixed by their position in the syntax, and
-this is recorded in the ERS via the qeq constraints highlighted in the
+illustrate this with *say*, *probably*, and *not*, all analyzed in ERS
+as predications that take scopal (i.e. handle-value) arguments. Their
+scope relative to each other (and to the main predication with which
+they co-occur) is fixed by their position in the syntax, and this is
+recorded in the ERS via the =q handle constraints highlighted in the
 figure below. These constraints say that \_probable\_a\_1 will be within
-the scope of \_say\_v\_to (with perhaps a quantifier taking scope in
-between), and likewise for neg and \_probable\_a\_1 and \_rain\_v\_1 and
-neg.
+the scope of \_say\_v\_to (with perhaps a quantifier taking scope
+inbetween), and likewise for neg and \_probable\_a\_1, and \_rain\_v\_1
+and neg, respectively.
 
-    The meteorologist says it probably won't rain.
+      (1) The meteorologist says it probably won't rain.
 
 <img src="http://faculty.washington.edu/ebender/say-not-rain.png" title="http://faculty.washington.edu/ebender/say-not-rain.png" class="external_image" alt="http://faculty.washington.edu/ebender/say-not-rain.png" />
 
 We leave open the possibility of quantifiers coming in between scopal
 operators and the elements they out-scope because of examples such as:
 
-    Every child didn't feed the doves in the park.
-    Cindy didn't light every candle last night.
-    That team will probably win every medal.
+      (2) Every child didn't feed the doves in the park.
+      (3) Cindy didn't light every candle last night.
+      (4) That team will probably win every medal.
 
-<span class="small">\[The first two examples in this set are due to Lee
-2009.\]</span>
+<span class="small">\[Examples (2) and (3) are due to Lee
+(2009).\]</span>
 
 # Sense Distinctions and Argument Identification
 
@@ -239,7 +245,7 @@ we aren't gloating with pride.
 
 # Future Work
 
--   Event types/Akionsart
+-   Event types/Aktionsart
 -   Presupposition
 -   Discourse status
 -   Scope islands
@@ -255,9 +261,9 @@ interest to NLP, but which fall outside the scope of grammar-based
 processing, because they are not grammatically constrained. Here we
 outline some of these and describe how ERS can serve as a useful
 interface for systems or projects annotating (manually or automatically)
-these additional layers. For more discussion, see Bender et al 2015.
+these additional layers. For more discussion, see Bender, et al. (2015).
 
-## Below the level of composition
+## Below the Level of Composition
 
 On the one hand, there are layers of meaning representation that the
 grammar does not constrain because they concern only atoms within the
@@ -284,22 +290,22 @@ identification of arguments (the horse is the ARG2 of \_draw\_v\_1
 meaning ‘make a picture’ and ARG1 of \_draw\_v\_1 meaning ‘pull’) is
 more helpful than flat word strings.
 
-    (1) They drew a horse drawing a wagon.
+      (1) They drew a horse drawing a wagon.
 
 <img src="http://faculty.washington.edu/ebender/draw-draw.png" title="http://faculty.washington.edu/ebender/draw-draw.png" class="external_image" alt="http://faculty.washington.edu/ebender/draw-draw.png" />
 
-## Never grammatically disambiguated
+## Never Grammatically Disambiguated
 
 -   Distributive v. collective readings of coordination
 -   Event quantification
 
-## Further computation being done
+## Further Semantic Computation Required
 
 -   Quantifier scope resolution
 -   Coreference resolution
 -   Focus of negation and other focus-sensitive operators
 
-## Discourse processing
+## Discourse Processing
 
 -   Presupposition projection
 -   Coherence relations/rhetorical structure
