@@ -236,8 +236,15 @@ operators and the elements they out-scope because of examples such as:
       (1b) Kim looked the answer up.
       (1c) Kim looked up the chimney.
 
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-answer.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-answer.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-answer.png" />
+
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-chimney.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-chimney.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-chimney.png" />
+
       (2a) Kim broke the window.
       (2b) The window broke.
+
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" />
 
 # Further ERS Contents
 
