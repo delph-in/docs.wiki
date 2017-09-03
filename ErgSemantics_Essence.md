@@ -112,7 +112,7 @@ example:
 
 In the ERS analyses for (4a) through (4d), there will always be the an
 instance of the \_bark\_v\_1 relation with the *dog* variable
-(*<sub>x</sub>6*) as its first argument.
+(*x<sub>6</sub>*) as its first argument.
 
       (5a) To apply this technique is impossible.
       (5b) Applying this technique is impossible.
