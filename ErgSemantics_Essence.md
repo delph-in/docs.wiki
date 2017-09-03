@@ -84,11 +84,11 @@ pronouns, of which only the former will correspond to semantic
 arguments. While *technique* in (3a) is the syntactic subject of the
 predicative copula, the paraphrase invoking so-called (expletive) *it*
 extraposition in (3b) demonstrates that *technique* is not a semantic
-argument of *impossible* (intuitively, there is no lack of possibility
-attributed to the *technique* instance). Instead, there is a
+argument of *impossible*: Intuitively, there is no lack of possibility
+attributed to the *technique* instance. Instead, there is a
 long-distance dependency with the unexpressed syntactic complement of
-*apply* in (3a), which variable *x<sub>6</sub>* in the ERS makes
-explicit.
+*apply* in (3a), which is made explicit by variable *x<sub>6</sub>* in
+the ERS (in red).
 
       (3a) This technique is impossible to apply.
       (3b) It is impossible to apply this technique.
@@ -109,6 +109,10 @@ example:
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-barking-dog-scared-me.png" />
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" />
+
+In the ERS analyses for (4a) through (4d), there will always be the an
+instance of the \_bark\_v\_1 relation with the *dog* variable
+(*<sub>x</sub>6*) as its first argument.
 
       (5a) To apply this technique is impossible.
       (5b) Applying this technique is impossible.
