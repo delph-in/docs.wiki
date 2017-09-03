@@ -237,9 +237,9 @@ below, for example, there is a distinction between the verb–particle
 construction, which allows greater flexibility in placement of the *up*
 particle, in contrast to the ‘standard’ use of *up* as a directional
 preposition. This contrast is reflected in different choices for the
-verbal predicate, \_look\_v\_up, meaning ‘locate’ for (1a) and (1b), vs.
-‘plain’ \_look\_v\_1 combined with a two-place directional *up*
-predication:
+verbal predicate: two-place \_look\_v\_up, meaning ‘locate’ for (1a) and
+(1b), vs. ‘plain’ on-place \_look\_v\_1 combined with a two-place
+directional *up* predication:
 
       (1a) Kim looked up the answer.
       (1b) Kim looked the answer up.
@@ -261,12 +261,12 @@ ERS provides unique argument *identification* but not thematic
 interpretation; for each distinct predicate (or set of predicates from
 related lexical classes), there is a uniform assignment of semantic
 roles on the basis of positional argument identification. For example,
-the systematic predicate alternation between \_break\_v\_cause vs.
-\_break\_v\_1 makes it transparent that the ‘theme’ of the *break*
-eventuality is expressed as the second argument to the causative and
-first argument to the inchoative variant, respectively; while the
+the systematic predicate alternation between two-place \_break\_v\_cause
+vs. one-place \_break\_v\_1 makes it transparent that the ‘theme’ of the
+*break* eventuality is expressed as the second argument to the causative
+and first argument to the inchoative variant, respectively; while the
 ‘agent’ argument is expressed as the first argument in the causative
-predicate and unexpressed in its inchoative counterpart.
+predicate and necessarily unexpressed in its inchoative counterpart.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" />
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" />
