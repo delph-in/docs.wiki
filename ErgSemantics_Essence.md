@@ -110,9 +110,10 @@ example:
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-dog-i-think-kim-told-to-bark-scared-me.png" />
 
-In the ERS analyses for (4a) through (4d), there will always be the an
-instance of the \_bark\_v\_1 relation with the *dog* variable
-(*x<sub>6</sub>*) as its first argument.
+In the ERS analyses for (4a) through (4d), there will always be an
+instance of the \_bark\_v\_1 relation (albeit with different tense
+properties on its eventuality variable), where the *dog* variable
+(*x<sub>6</sub>*) serves as its first argument.
 
       (5a) To apply this technique is impossible.
       (5b) Applying this technique is impossible.
@@ -229,6 +230,17 @@ operators and the elements they out-scope because of examples such as:
 
 # Predicates and Argument Identification
 
+ERS does not differentiate lexical semantics beyond what correlates with
+grammaticized distinctions, e.g. predicate distinctions that co-vary
+with clearly distinguised variation in argument frames and types. In (1)
+below, for example, there is a distinction between the verb–particle
+construction, which allows greater flexibility in placement of the *up*
+particle, in contrast to the ‘standard’ use of *up* as a directional
+preposition. This contrast is reflected in different choices for the
+verbal predicate, \_look\_v\_up meaning ‘locate’ for (1a) and (1b) vs.
+‘plain’ \_look\_v\_1 combined with a two-place directional *up*
+predication:
+
       (1a) Kim looked up the answer.
       (1b) Kim looked the answer up.
       (1c) Kim looked up the chimney.
@@ -237,8 +249,24 @@ operators and the elements they out-scope because of examples such as:
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-chimney.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-chimney.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-looked-up-the-chimney.png" />
 
+Similarly, the so-called causative–inchoative alternation gives rise to
+systematic predicate distinctions, corresponding to different usages of,
+for example, *accumulate*, *age*, *break*, *burn*, and some other 400
+verbs in the ERG lexicon:
+
       (2a) Kim broke the window.
       (2b) The window broke.
+
+ERS provides unique argument *identification* but not thematic
+interpretation; for each distinct predicate (or set of predicates from
+related lexical classes), there is a uniform assignment of semantic
+roles on the basis of positional argument identification. For example,
+the systematic predicate alternation between \_break\_v\_cause vs.
+\_break\_v\_1 makes it transparent that the ‘theme’ of the *break*
+eventuality is expressed as the second argument to the causative and
+first argument to the inchoative variant, respectively; while the
+‘agent’ argument is expressed as the first argument in the causative
+predicate and unexpressed in its inchoative counterpart.
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" />
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" />
