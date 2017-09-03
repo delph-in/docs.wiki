@@ -198,9 +198,6 @@ to the predicates introduced by attributive adjectives in the ERG.
 <span class="comment" style="display:none">Note: Link to number names
 page when it is available.</span>
 
-<span
-title="Cannot load macro anchor">&lt;&lt;anchor(NegationModalityOperators)&gt;&gt;</span>
-
 # Negation, Modality, Operators
 
 The second primary way in which English syntax places constraints on
@@ -230,7 +227,7 @@ operators and the elements they out-scope because of examples such as:
 <span class="small">\[Examples (2) and (3) are due to Lee
 (2009).\]</span>
 
-# Sense Distinctions and Argument Identification
+# Predicates and Argument Identification
 
       (1a) Kim looked up the answer.
       (1b) Kim looked the answer up.
@@ -284,7 +281,7 @@ grammar does not constrain because they concern only atoms within the
 composition. Two prominent examples are fine-grained word sense
 distinctions and named entity types. Regarding the former, ERS only
 marks those sense distinctions that are morphosyntactically marked (as
-described [above](/ErgSemantics/Essence#SenseDistinctions)). Since
+described [above](/ErgSemantics/Essence#ArgumentIdentification)). Since
 further sense distinctions could never be disambiguated based on
 grammatical structure alone, ERS instead provides predicate symbols
 intended to be underspecified representations of a range of more
