@@ -113,7 +113,7 @@ example:
 
 In the ERS analyses for (4a) through (4d), there will always be an
 instance of the \_bark\_v\_1 relation (albeit with different tense
-properties on its eventuality variable), where the *dog* variable
+properties on its eventuality variable), where the *dog* instance
 (*x<sub>6</sub>*) serves as its first argument.
 
       (5a) To apply this technique is impossible.
@@ -244,7 +244,7 @@ construction, which allows greater flexibility in placement of the *up*
 particle, in contrast to the ‘standard’ use of *up* as a directional
 preposition. This contrast is reflected in different choices for the
 verbal predicate: two-place \_look\_v\_up, meaning ‘locate’ for (1a) and
-(1b), vs. ‘plain’ on-place \_look\_v\_1 combined with a two-place
+(1b), vs. ‘plain’ one-place \_look\_v\_1 combined with a two-place
 directional *up* predication:
 
       (1a) Kim looked up the answer.
