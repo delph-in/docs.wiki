@@ -230,14 +230,14 @@ operators and the elements they out-scope because of examples such as:
 
 # Predicates and Argument Identification
 
-ERS does not differentiate lexical semantics beyond what correlates with
-grammaticized distinctions, e.g. predicate distinctions that co-vary
-with clearly distinguised variation in argument frames and types. In (1)
+ERS does not make explicit lexical semantics beyond what correlates with
+grammaticized contrasts, e.g. predicate distinctions that co-vary with
+clearly distinguished variation in argument frames and types. In (1)
 below, for example, there is a distinction between the verb–particle
 construction, which allows greater flexibility in placement of the *up*
 particle, in contrast to the ‘standard’ use of *up* as a directional
 preposition. This contrast is reflected in different choices for the
-verbal predicate, \_look\_v\_up meaning ‘locate’ for (1a) and (1b) vs.
+verbal predicate, \_look\_v\_up, meaning ‘locate’ for (1a) and (1b), vs.
 ‘plain’ \_look\_v\_1 combined with a two-place directional *up*
 predication:
 
