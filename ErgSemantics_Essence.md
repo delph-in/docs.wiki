@@ -60,11 +60,11 @@ observable effect on predicate–argument structure (and would be expected
 to exhibit identical truth conditions). Such surface variation is
 abstracted away at the level of ERS meaning representations, i.e.
 examples (2a) through (2h) are all analyzed as semantically equivalent
-close paraphrases and thus all associated with the ERS shown below. This
-abstraction is one of the properties of ERS that makes it well-suited as
-the interface representation to parsing and generation, in that
-downstream processing is expected to be independent of
-(language-specific) syntax.
+close paraphrases and thus all associated with the predicate–argument
+structure shown below. This abstraction is one of the properties of ERS
+that makes it well-suited as the interface representation to parsing and
+generation, in that downstream processing is expected to be independent
+of (language-specific) syntax.
 
       (2a) Kim gave Sandy the book.
       (2b) Kim gave the book to Sandy.
