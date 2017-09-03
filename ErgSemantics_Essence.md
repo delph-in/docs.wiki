@@ -232,6 +232,13 @@ operators and the elements they out-scope because of examples such as:
 
 # Sense Distinctions and Argument Identification
 
+      (1a) Kim looked up the answer.
+      (1b) Kim looked the answer up.
+      (1c) Kim looked up the chimney.
+
+      (2a) Kim broke the window.
+      (2b) The window broke.
+
 # Further ERS Contents
 
 This section should provide quick pointers to what the ERS has to say
