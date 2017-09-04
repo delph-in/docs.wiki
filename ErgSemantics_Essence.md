@@ -38,7 +38,7 @@ argument sharing across predicates will be captured through variable
 equality, as for example in [non-scopal
 modification](/ErgSemantics/Design#NonScopalModification), [control
 constructions](ErgSemantics_ControlRelations), [coordinate
-structures](ErgSemantics_Coordination), as illustrated in example (1),
+structures](ErgSemantics_Coordination), as illustrated in Example (1),
 as well as others (like relative clauses and certain types of
 comparatives):
 
@@ -59,7 +59,7 @@ can lead to stark differences in syntactic structure but have no
 observable effect on predicate–argument structure (and would be expected
 to exhibit identical truth conditions). Such surface variation is
 abstracted away at the level of ERS meaning representations, i.e.
-examples (2a) through (2h) are all analyzed as semantically equivalent
+Examples (2a) through (2h) are all analyzed as semantically equivalent
 close paraphrases and thus all associated with the predicate–argument
 structure shown below. This abstraction is one of the properties of ERS
 that makes it well-suited as the interface representation to parsing and
