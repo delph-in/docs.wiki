@@ -13,18 +13,18 @@ representations of linguistically complex phenomena including time and
 date expressions, conditionals, comparatives, and [many
 others](ErgSemantics_Inventory). ERS can be expressed in various ways,
 including a logic-based syntax using predicates and arguments,
-dependency graphs and dependency triples. In addition, the
+dependency graphs, and dependency triples. In addition, the
 representations can be obtained either from existing large collections
-(&gt; 1.25 million tokens) of manually curated annotations over texts
-from a wide variety of genres (the [Redwoods Treebank](RedwoodsTop),
-Oepen et al 2004) and [DeepBank](DeepBank) (Wall Street Journal corpus:
-Flickinger et al 2012) or by processing new text with the ERG and its
+(of close to 1.5 million tokens) of manually curated annotations over
+texts from a wide variety of genres (the [Redwoods
+Treebank](RedwoodsTop); Oepen, et al., 2004; Flickinger, et al., 2012)
+or by [processing new text](ErgProcessing) with the ERG and its
 associated parsing and parse selection algorithms.
 
 As an example, below is the ‘Simple MRS’ view of the ERS for the
 sentence *The garden dog tried not to bark.*
 
-<img src="http://faculty.washington.edu/ebender/gardendog.jpg" title="http://faculty.washington.edu/ebender/gardendog.jpg" class="external_image" alt="http://faculty.washington.edu/ebender/gardendog.jpg" />
+<img src="http://svn.delph-in.net/erg/tags/1214/www/esd/the-garden-dog-tried-not-to-bark.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/the-garden-dog-tried-not-to-bark.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/the-garden-dog-tried-not-to-bark.png" />
 
 # Structure of the Documentation
 
@@ -32,8 +32,8 @@ The ESD pages are organized as a hyper-linked collection of smaller
 documents, each typically discussing a specific semantic phenomenon or
 particular set of higher-level considerations. ERG meaning
 representations take the form of underspecified logical forms, adopting
-the framework of Minimal Recursion Semantics (MRS; [Copestake, et al.
-(2005))](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) An informal
+the framework of Minimal Recursion Semantics (MRS; [Copestake, et al.,
+2005)](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) An informal
 introduction to MRS, its use by the ERG, and basic terminology is
 provided by the [ErgSemantics/Basics](ErgSemantics_Basics) page. Beyond
 these more technical foundations, the
@@ -44,10 +44,10 @@ consumers of ERG meaning representations, these pages aim to establish
 the ‘scaffolding’ for the core of the ESD pages, viz. a collection of
 pages that present individual semantic phenomena. The ‘table of
 contents’ for this collection is available through the
-[ErgSemantics/Inventory](ErgSemantics_Inventory) page and the process we
-followed for selecting phenomena to document is described on the
+[ErgSemantics/Inventory](ErgSemantics_Inventory) page, and the process
+we followed for selecting phenomena to document is described on the
 [ErgSemantics/Discovery](ErgSemantics_Discovery) page. We recommend
-starting the exploration of this resources with the following links:
+starting the exploration of these resources via the following links:
 
 -   [Semi-Formal and Terminological Basics](ErgSemantics_Basics)
 
