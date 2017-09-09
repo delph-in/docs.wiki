@@ -13,18 +13,18 @@ The first application of the Japanese HPSG was the Verbmobil system, a
 spoken language machine translation project, where the Japanese HPSG was
 used in deep processing of appointment scheduling and travel reservation
 dialogues. The grammar was also used in an industrial application of
-automatic email response. Recently, the grammar contributes to the EU
-project [DeepThought](/DeepThought), where the main focus is on building
+automatic email response. It was then used in the EU project
+[DeepThought](/DeepThought), where the main focus is on building
 applications for combined shallow and deep natural language processing.
 This project is multilingually oriented, such that much effort is put on
 multilingual approaches to grammatical phenomena and building a matrix
 grammar that can be used as the basis for the development of further
-grammars.
+grammars. After that, it has been used in research on parse ranking with
+lexical semantics and [machine translation](MtJaen).
 
 Current development is mainly being done by [FrancisBond](FrancisBond)
 ([NTU](http://www3.ntu.edu.sg/home/fcbond/)), with help from Takayuki
-Kuribayashi and Chikara Hashimoto
-([NiCT](http://www2.nict.go.jp/x/x161/index-e.html)).
+Kuribayashi.
 
 [Melanie Siegel](http://www.melaniesiegel.de) (Hochschule Darmstadt) is
 the original principal JACY developer. Major contributions came from
@@ -46,7 +46,10 @@ lexicon entries. [UlrichSchaefer](UlrichSchaefer) integrated
 [PET](http://wiki.delph-in.net/moin/PetTop) with the Jacy grammar into
 the [Heart of Gold](http://heartofgold.dfki.de) middleware for robust
 parsing of Japanese text, adding automatic translations of Chasen's
-EUC-JP byte offsets to Unicode character counts.
+EUC-JP byte offsets to Unicode character counts. Woodley Packard has
+helped with making things work with ACE. [GlennSlayden](GlennSlayden)
+tested with AGREE. [Michael Goodman](http://www.goodmami.org/) helped
+move to github and many enhancements.
 
 -   A presentation explaining grammar fundamentals can be downloaded
     (<http://www.delph-in.net/jacy/jacy.pdf>).
