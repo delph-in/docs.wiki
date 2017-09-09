@@ -6,8 +6,8 @@ the primary grammar development environment, but the grammar processing
 can be efficiently done with PET.
 
 There is an **[Online
-Demo](http://compling.hss.ntu.edu.sg/demophin/jacy/)** hosted at NTU (it
-assumes that the input is tokenized).
+Demo](http://delph-in.github.io/delphin-viz/demo/)** (select "Jacy (UW)"
+for the grammar; it assumes that the input is tokenized).
 
 The first application of the Japanese HPSG was the Verbmobil system, a
 spoken language machine translation project, where the Japanese HPSG was
