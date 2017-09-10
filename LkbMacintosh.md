@@ -11,9 +11,9 @@ the following sections for installation and usage instructions.
 
 An alternative approach is to run a Linux version of the LKB in a
 virtual machine. The most convenient way to to this is with
-[Ubuntu+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
-This is a [VirtualBox](http://www.virtualbox.org/) appliance based on
-Ubuntu Linux.
+[Ubuntu+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB),
+a [VirtualBox](http://www.virtualbox.org/) appliance based on Ubuntu
+Linux.
 
 # LKB MacOS Version
 
@@ -62,8 +62,10 @@ Experienced LKB users might notice further refinements:
     character.
 -   Info line in tree windows, showing details of the currently selected
     tree or tree node.
--   More intelligent defaults for view commands.
--   Much faster type hierarchy and chart window display.
+-   No redundant edges in type hierarchy display.
+-   Faster type hierarchy and chart window display.
+-   Much faster GLB computation for large type hierarchies that cannot
+    be partitioned into smaller components.
 
 ### Practical Hints and Tips
 
