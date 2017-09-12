@@ -228,6 +228,10 @@ simply on your localhost):
 
 -   hit "debug" in [PyCharm](/PyCharm)
 
+-   insert the import pydevd and the settrace statements (see the guide
+    above) in the code (before the beginning of the main script part is
+    fine)
+
 -   reload the webpage
 
 -- You should see the debugger attach successfully and should be able to
