@@ -212,3 +212,23 @@ some existing sections. E.g.:
 If you now deploy the updated files to the test location and renew the
 main matrix.cgi page, you should see "My Library" in the Sections form
 and should be able to click on the link and see the placeholder content.
+
+# Preliminary notes about attaching a debugger
+
+In general,
+[this](https://stackoverflow.com/questions/6989965/how-do-i-start-up-remote-debugging-with-pycharm)
+seems to be a good guide. In practice, what you need to do in, say,
+[PyCharm](/PyCharm) is this (assuming your copy of the Matrix webpage is
+simply on your localhost):
+
+-   append the location of pycharm-debug.egg to your PYTHONPATH
+
+-   create a remote-debug running configuration in [PyCharm](/PyCharm)
+    (note that you do need professional edition for this)
+
+-   hit "debug" in [PyCharm](/PyCharm)
+
+-   reload the webpage
+
+-- You should see the debugger attach successfully and should be able to
+set breakpoints and step through the execution.
