@@ -7,28 +7,10 @@ development and should not be considered useable. For instructions on
 the stable setup for Ubuntu, see
 [MatrixRegressionTestingSetup](MatrixRegressionTestingSetup)
 
-1\. Download a 64 bit version of Ubuntu 12.04+ (12.04 and 14.04 are good
-choices, downloadable [here](http://releases.ubuntu.com); or you can try
-the latest version [here](http://www.ubuntu.com/download/desktop))
+## Mac setup instructions (under development)
 
-1\. Create an Ubuntu VirtualBox machine. Give it as much memory as you
-can, and you’ll need \~20GB of storage space to get the right software
-and run the regression tests. Once you have it ready, it is also
-advisable to increase the GPU RAM available to the VM (usually you can
-max this out). ([Windows
-instructions](http://www.wikihow.com/Install-Ubuntu-on-VirtualBox), [Mac
-instructions](http://www.tuaw.com/2013/09/06/running-linux-on-your-mac-2013-edition))
-
-1\. Install the VirtualBox Guest Additions:
-(<https://help.ubuntu.com/community/VirtualBox/GuestAdditions>)
-
-    sudo apt-get update
-    sudo apt-get install virtualbox-guest-x11 # This may not work anymore. Try using a different method in the above link.
-
-1\. Restart you Virtual Machine.
-
-1\. Get necessary additions for the LOGON tree (including 32-bit
-compatibility modules):
+NOTE: This probably won't work and may not be needed 1. Get necessary
+additions for the LOGON tree (including 32-bit compatibility modules):
 
     sudo dpkg --add-architecture i386
     sudo apt-get update
@@ -38,18 +20,8 @@ compatibility modules):
     sudo apt-get install emacs
     sudo apt-get install gcc
 
-1\. A bug in the current system causes regression tests to fail when
-running a certain number of tests consecutively, about 260. To avoid
-this bug, the user limit can be increased to allow for more files to be
-open at the same time. In Ubuntu, the limit can be changed by appending
-the following to this file: /etc/security/limits.conf
-
-    * soft nofile 40000
-    * hard nofile 40000
-
-Logout and login to initiate this change.
-
-1\. Download the LOGON tree (typically into \~/delphin/):
+NOTE: Probably need to replace this with Woodley's code 1. Download the
+LOGON tree (typically into \~/delphin/):
 
     cd ~/delphin/
     svn checkout http://svn.emmtee.net/trunk logon
@@ -62,16 +34,16 @@ Logout and login to initiate this change.
     cd ~/delphin/
     svn co svn://lemur.ling.washington.edu/shared/matrix/(trunk|branches/my_branch)
 
-1\. Set the proper variables in \~/.bashrc (Make sure to customize the
-variable values to the location where these packages are actually stored
-on your system, and the proper branch if applicable) (also, make sure to
-reload your \~/.bashrc by either logging out/in, restarting your
-terminal, or source \~/.bashrc:
+NOTE: Probably don't need LOGON variables here 1. Set the proper
+variables in \~/.bashrc (Make sure to customize the variable values to
+the location where these packages are actually stored on your system,
+and the proper branch if applicable) (also, make sure to reload your
+\~/.bashrc by either logging out/in, restarting your terminal, or
+source \~/.bashrc:
 
     export CUSTOMIZATIONROOT=~/delphin/matrix/trunk/gmcs # gmcs for the branch you’re working on
     export ACEROOT=~/delphin/ace/ # directory containing ACE binary
     export DELPHINHOME=~/delphin # installation location for DELPHIN stuff
-    export LUI=yzlui # Set yzlui to be the default LUI for the LKB
     # include LOGON-specific settings
     export LOGONROOT=~/delphin/logon # installation location for LOGON
     if [ -f ${LOGONROOT}/dot.bashrc ]; then
@@ -82,14 +54,6 @@ terminal, or source \~/.bashrc:
 
 1\. reload .bashrc, using either source \~/.bashrc, quitting and
 re-opening the terminal, or logging out and back in.
-
-1\. Add the following to \~/.emacs to configure emacs:
-
-    ;;; include LOGON-specific settings
-    (if (getenv "LOGONROOT")
-      (let ((logon (substitute-in-file-name "$LOGONROOT")))
-       (if (file-exists-p (format "%s/dot.emacs" logon))
-        (load (format "%s/dot.emacs" logon) nil t t))))
 
 1\. Download the latest ISO table from SIL to your Grammar Matrix root
 directory (e.g. \~/delphin/matrix/trunk/ )
