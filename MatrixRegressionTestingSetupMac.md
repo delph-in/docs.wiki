@@ -9,8 +9,10 @@ the stable setup for Ubuntu, see
 
 ## Mac setup instructions (under development)
 
-NOTE: This probably won't work and may not be needed 1. Get necessary
-additions for the LOGON tree (including 32-bit compatibility modules):
+NOTE: This probably won't work and may not be needed
+
+1\) Get necessary additions for the LOGON tree (including 32-bit
+compatibility modules):
 
     sudo dpkg --add-architecture i386
     sudo apt-get update
@@ -20,26 +22,26 @@ additions for the LOGON tree (including 32-bit compatibility modules):
     sudo apt-get install emacs
     sudo apt-get install gcc
 
-NOTE: Probably need to replace this with Woodley's code 1. Download the
-LOGON tree (typically into \~/delphin/):
+2\) Download the LOGON tree (typically into \~/delphin/):
 
     cd ~/delphin/
     svn checkout http://svn.emmtee.net/trunk logon
 
-1\. Download [ACE](http://sweaglesw.org/linguistics/ace/)
+3\) Download [ACE](http://sweaglesw.org/linguistics/ace/)
 ([AceTop](AceTop))
 
-1\. Download the matrix:
+4\) Download the matrix:
 
     cd ~/delphin/
     svn co svn://lemur.ling.washington.edu/shared/matrix/(trunk|branches/my_branch)
 
-NOTE: Probably don't need LOGON variables here 1. Set the proper
-variables in \~/.bashrc (Make sure to customize the variable values to
-the location where these packages are actually stored on your system,
-and the proper branch if applicable) (also, make sure to reload your
-\~/.bashrc by either logging out/in, restarting your terminal, or
-source \~/.bashrc:
+NOTE: Probably don't need LOGON variables here
+
+5\) Set the proper variables in \~/.bashrc (Make sure to customize the
+variable values to the location where these packages are actually stored
+on your system, and the proper branch if applicable) (also, make sure to
+reload your \~/.bashrc by either logging out/in, restarting your
+terminal, or source \~/.bashrc:
 
     export CUSTOMIZATIONROOT=~/delphin/matrix/trunk/gmcs # gmcs for the branch you’re working on
     export ACEROOT=~/delphin/ace/ # directory containing ACE binary
@@ -52,15 +54,15 @@ source \~/.bashrc:
     # Add ACE to PATH # Not necessary, but nice
     export PATH=$PATH:$ACEROOT
 
-1\. reload .bashrc, using either source \~/.bashrc, quitting and
-re-opening the terminal, or logging out and back in.
+6\) reload .bash\_profile, using either source \~/.bash\_profile,
+quitting and re-opening the terminal, or logging out and back in.
 
-1\. Download the latest ISO table from SIL to your Grammar Matrix root
+7\) Download the latest ISO table from SIL to your Grammar Matrix root
 directory (e.g. \~/delphin/matrix/trunk/ )
 
     wget http://www-01.sil.org/iso639-3/iso-639-3_20120206.tab -O iso.tab
 
-1\. You should now be able to run the regression tests
+8\) You should now be able to run the regression tests
 ([MatrixRegressionTesting](MatrixRegressionTesting)):
 
     cd ~/delphin/matrix/trunk/
