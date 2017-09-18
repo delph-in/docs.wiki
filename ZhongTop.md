@@ -57,7 +57,7 @@ the sentences yourself.
 
 <https://github.com/delph-in/zhong/tree/master/cmn/zhs/testsuites>
 
-# Contributors
+## Contributors
 
 -   [FrancisBond](FrancisBond)
 
@@ -82,3 +82,11 @@ the sentences yourself.
 -   [ShanWang](ShanWang)
 
 -   [WenjieWang](WenjieWang)
+
+This grammar was supported in part by
+
+-   MOE Tier 2 grant *That's what you meant: a Rich Representation for
+    Manipulation of Meaning* (MOE ARC41/13)
+
+-   MOE Tier 2 grant *Grammar Matrix Reloaded: Syntax and Semantics of
+    Affectedness* (MOE ARC21/13)
