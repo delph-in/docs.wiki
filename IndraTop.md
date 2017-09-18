@@ -87,3 +87,13 @@ In [Proceedings of the Joint 2016 Conference on Head-driven Phrase
 Structure Grammar and Lexical Functional
 Grammar](https://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2016/),
 pages 442–456, Warsaw, Poland.
+
+## Acknowledgments
+
+This grammar was supported in part by
+
+-   MOE Tier 2 grant *That's what you meant: a Rich Representation for
+    Manipulation of Meaning* (MOE ARC41/13)
+
+-   MOE Tier 2 grant *Grammar Matrix Reloaded: Syntax and Semantics of
+    Affectedness* (MOE ARC21/13)
