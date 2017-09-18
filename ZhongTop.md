@@ -1,6 +1,7 @@
 Zhong \[\|\] is an HPSG/MRS-based DELPH-IN grammar for the Chinese
 languages, including Mandarin Chinese (simplified and traditional),
-Cantonese, Min, etc. This grammar is based off ManGO
+Cantonese, Min, etc. Currently Simplified Mandarin is the best supported
+language. This grammar is based off ManGO
 (<http://moin.delph-in.net/MandarinGrammarOnline>) created by Justin
 Yang ([JustinChunleiYang](JustinChunleiYang)) and Dan Flickinger
 (<http://lingo.stanford.edu/dan/>).
@@ -83,7 +84,7 @@ the sentences yourself.
 
 -   [WenjieWang](WenjieWang)
 
-This grammar was supported in part by
+This grammar was supported in part by:
 
 -   MOE Tier 2 grant *That's what you meant: a Rich Representation for
     Manipulation of Meaning* (MOE ARC41/13)
