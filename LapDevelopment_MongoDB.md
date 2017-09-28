@@ -4,8 +4,11 @@ The database is stored on a dedicated partition (on the SSD RAID); to
 prepare and mount the filesystem:
 
       mkfs.ext4 /dev/datavg/mongo
-      mount /var/lib/mongodb
+      mount /var/lib/mongo
 
+To install the WiredTiger version of the database, enable the MongoDB
+[community
+edition](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/).
 Install the server, client, and libraries:
 
       yum -y install mongodb mongodb-server libmongodb libmongodb-devel
