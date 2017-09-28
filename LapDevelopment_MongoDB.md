@@ -3,7 +3,7 @@
 The database is stored on a dedicated partition (on the SSD RAID); to
 prepare and mount the filesystem:
 
-      mkfs.ext4 /dev/datavg/mongo
+      mkfs.ext4 /dev/ssdvg/mongo
       mount /var/lib/mongo
 
 To install the WiredTiger version of the database, enable the MongoDB
