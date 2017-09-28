@@ -39,7 +39,7 @@ Finally, create a database user laportal with administrator rights:
       mongo --authenticationDatabase admin
 
       use admin
-      db.addUser( { user: "laportal", pwd: "????????", roles: [ "userAdminAnyDatabase" ] } )
+      db.createUser( { user: "laportal", pwd: "????????", roles: [ "userAdminAnyDatabase" ] } )
 
 # Starting, Stopping, and Restarting the Database Server
 
@@ -54,7 +54,7 @@ database and user:
       mongo --verbose -u laportal -p '????????' admin
 
       use lapstore
-      db.addUser({ user: "lapstore", pwd: "????????", roles: [ "readWrite" ] })
+      db.createUser({ user: "lapstore", pwd: "????????", roles: [ "readWrite" ] })
 
 # Interactive Database Inspection and Manipulation
 
