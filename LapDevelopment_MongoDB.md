@@ -23,11 +23,6 @@ require authentication:
     security:
       authorization: enabled
 
-And declare NUMA policy (interleaving memory over all cpus) for the
-database daemon:
-
-      daemon [...] "numactl --interleave=all $exec [...]"
-
 Activate the service by default (i.e. at boot(7) time) and start the
 database:
 
@@ -72,3 +67,9 @@ all Galaxy files in all user histories (i.e. receipts, referring to
 collections) useless, thus must only be used on development instances:
 
       db.getCollectionNames().forEach(function(foo) { if (foo.indexOf("system.") == -1) db[foo].drop(); })
+
+# Rotating Log Files
+
+It appears that the community edition (in version 3.0 and upwards) does
+not rotate log files itself; look into how to regularly issue the
+logRotate command or send a USR1 signal.
