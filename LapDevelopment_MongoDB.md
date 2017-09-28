@@ -11,18 +11,17 @@ To install the WiredTiger version of the database, enable the MongoDB
 edition](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/).
 Install the server, client, and libraries:
 
-      yum -y install mongodb mongodb-server libmongodb libmongodb-devel
+      yum -y install mongodb-org
 
-In /etc/mongodb.conf, enable incoming connections from the ABEL-internal
-network and require authentication:
+In /etc/mongod.conf, enable incoming connections from the ABEL-internal
+network address of the portal node (e.g. 10.110.0.158 for at.local) and
+require authentication:
 
-      bind_ip = 127.0.0.1,10.110.0.132
-      auth = true
+    net:
+      bindIp: 127.0.0.1,10.110.0.158
 
-Allow for larger namespace files (to avoid a limit of some 24,000
-collections):
-
-      nssize = 512
+    security:
+      authorization: enabled
 
 And declare NUMA policy (interleaving memory over all cpus) for the
 database daemon:
