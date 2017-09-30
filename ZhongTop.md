@@ -26,9 +26,9 @@ using the following command.
 
 # Demo
 
-You can try Zhong (for Simplified Mandarin Chinese) here:
-[zhs](http://compling.hss.ntu.edu.sg/demophin/zhs/). You have to segment
-the sentences yourself.
+You can try Zhong (for Simplified Mandarin Chinese) here: [Delphin-Viz
+Demo](http://delph-in.github.io/delphin-viz/demo/). Select "Zhong (UW)"
+as the grammar. Currently you have to segment the sentences yourself.
 
 # Specifications
 
@@ -67,6 +67,20 @@ the sentences yourself.
 ## Phenomena-based Testsuites
 
 <https://github.com/delph-in/zhong/tree/master/cmn/zhs/testsuites>
+
+## Publications
+
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. Building Zhong
+    \[\|\], a Chinese HPSG Meta-Grammar, The 22nd International
+    Conference on Head-Driven Phrase Structure Grammar. 2015.
+-   Wang, Wenjie, Sanghoun Song, and Francis Bond. A Constraint-based
+    Analysis of A-NOT-A Questions in Mandarin Chinese, The 22nd
+    International Conference on Head-Driven Phrase Structure
+    Grammar. 2015.
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. An HPSG-based
+    Shared-Grammar for the Chinese Languages: Zhong \[\|\], Grammar
+    Engineering Across Frameworks 2015 (in conjunction with ACL 2015).
+    Beijing, China. 2015.
 
 ## Contributors
 
