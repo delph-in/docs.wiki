@@ -8,7 +8,7 @@ Yang ([JustinChunleiYang](JustinChunleiYang)) and Dan Flickinger
 
 #### Note on naming
 
-The grammar's name is frequently written "Zhong \[\|\]", where the final
+The grammar's name is frequently written "Zhong \[∣\]", where the final
 three characters are an ASCII approximation of the Chinese character 中.
 In some fonts this looks better, with the middle pipe character
 extending above and below the brackets. You can approximate this in
@@ -70,15 +70,20 @@ as the grammar. Currently you have to segment the sentences yourself.
 
 ## Publications
 
--   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. Building Zhong
-    \[\|\], a Chinese HPSG Meta-Grammar, The 22nd International
-    Conference on Head-Driven Phrase Structure Grammar. 2015.
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [Building Zhong
+    \[❘\], a Chinese HPSG
+    Meta-Grammar](http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/fsb.pdf),
+    The 22nd International Conference on Head-Driven Phrase Structure
+    Grammar. 2015.
+
 -   Wang, Wenjie, Sanghoun Song, and Francis Bond. A Constraint-based
     Analysis of A-NOT-A Questions in Mandarin Chinese, The 22nd
     International Conference on Head-Driven Phrase Structure
     Grammar. 2015.
--   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. An HPSG-based
-    Shared-Grammar for the Chinese Languages: Zhong \[\|\], Grammar
+
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [An HPSG-based
+    Shared-Grammar for the Chinese Languages: Zhong
+    \[❘](http://www.aclweb.org/anthology/W15-3303)\], Grammar
     Engineering Across Frameworks 2015 (in conjunction with ACL 2015).
     Beijing, China. 2015.
 
