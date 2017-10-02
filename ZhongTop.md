@@ -70,8 +70,18 @@ as the grammar. Currently you have to segment the sentences yourself.
 
 ## Publications
 
+##### Canonical Citation
+
+-   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [An HPSG-based
+    Shared-Grammar for the Chinese Languages: Zhong
+    \[∣\]](http://www.aclweb.org/anthology/W15-3303), Grammar
+    Engineering Across Frameworks 2015 (in conjunction with ACL 2015).
+    Beijing, China. 2015.
+
+##### Other Publications
+
 -   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [Building Zhong
-    \[❘\], a Chinese HPSG
+    \[∣\], a Chinese HPSG
     Meta-Grammar](http://web.stanford.edu/group/cslipublications/cslipublications/HPSG/2015/fsb.pdf),
     The 22nd International Conference on Head-Driven Phrase Structure
     Grammar. 2015.
@@ -80,12 +90,6 @@ as the grammar. Currently you have to segment the sentences yourself.
     Analysis of A-NOT-A Questions in Mandarin Chinese, The 22nd
     International Conference on Head-Driven Phrase Structure
     Grammar. 2015.
-
--   Fan, Zhenzhen, Sanghoun Song, and Francis Bond. [An HPSG-based
-    Shared-Grammar for the Chinese Languages: Zhong
-    \[❘](http://www.aclweb.org/anthology/W15-3303)\], Grammar
-    Engineering Across Frameworks 2015 (in conjunction with ACL 2015).
-    Beijing, China. 2015.
 
 ## Contributors
 
