@@ -41,11 +41,13 @@ inter-annotator agreement ([Bender, et al.,
 textual entailment ([Lien & Kouylekov,
 2015](http://www.aclweb.org/anthology/W15-2205)).
 
-Outside of DELPH-IN, applications of EDS (or its reduction into
-bi-lexical dependencies) like the experiments of [Jones, et al.
-(2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf), [Agić, et al.
-(2015)](http://aclweb.org/anthology/W/W15/W15-0126.pdf), [Ribeyre, et
-al. (2015)](http://aclweb.org/anthology/N/N15/N15-1007.pdf), [Kuhlmann &
+Outside of DELPH-IN, applications of EDS or its reduction into
+bi-lexical dependencies show growing community interest in parsing into
+graph-shaped target representations—for example in the experiments of
+[Jones, et al. (2013)](http://aclweb.org/anthology/W/W13/W13-1810.pdf),
+[Agić, et al. (2015)](http://aclweb.org/anthology/W/W15/W15-0126.pdf),
+[Ribeyre, et al.
+(2015)](http://aclweb.org/anthology/N/N15/N15-1007.pdf), [Kuhlmann &
 Jonsson (2016)](http://aclweb.org/anthology/Q/Q15/Q15-1040.pdf), [Zhang,
 et al.
 (2016)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00252),
@@ -56,9 +58,11 @@ et al.
 [Cao, et al. (2017a)](http://aclweb.org/anthology/P/P17/P17-1193.pdf),
 [Sun, et al. (2017a)](http://aclweb.org/anthology/P/P17/P17-1077.pdf),
 [Sun, et al. (2017b)](http://aclweb.org/anthology/K/K17/K17-1005.pdf),
-Cao, et al. (2017b), or Kurtz & Kuhlmann (2017) show growing community
-interest in parsing into graph-shaped target representations. This
-development owes in part to the inclusion of EDS-derived bi-lexical
+[Cao, et al. (2017b)](http://aclweb.org/anthology/D/D17/D17-1003.pdf),
+Schuster, et al. (2017), Kurtz & Kuhlmann (2017), or Gildea, et al.
+(2017).
+
+This development owes in part to the inclusion of EDS-derived bi-lexical
 dependencies in [Task 8](http://sdp.delph-in.net/2014/) and [Task
 18](http://sdp.delph-in.net/2015/) (on *Broad-Coverage Semantic
 Dependency Parsing*, or SDP) at the 2014 and 2015 SemEval Conferences,
