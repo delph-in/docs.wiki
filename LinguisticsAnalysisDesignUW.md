@@ -7,16 +7,25 @@ Volunteers to bring problems are welcome! My plan is to use Zoom for the
 remote connection (hosted by UW).
 
 -   Tuesday Oct 3 5-6pm Seattle (PDT) / Wednesday Oct 4, 12-1am (UTC) :
-    Nominalization (Olga)
+    [Nominalization (Olga)](LadUW20171003)
+
 -   Thursday Oct 12 9-10am Seattle (PDT) / Thursday Oct 12, 4-5pm (UTC)
     : Evidentials (Mike H)
+
 -   Tuesday Oct 17 5-6pm Seattle (PDT) / Wednesday Oct 4, 12-1am (UTC)
+
 -   Thursday Oct 26 9-10am Seattle (PDT) / Thursday Oct 26, 4-5pm (UTC)
+
 -   Tuesday Oct 31 5-6pm Seattle (PDT) / Wednesday Nov 1, 12-1am (UTC)
+
 -   Thursday Nov 9 9-10am Seattle (PST) / Thursday Nov 9, 5-6pm (UTC)
+
 -   Tuesday Nov 14 5-6pm Seattle (PST) / Wednesday Nov 15, 1-2am (UTC)
+
 -   Tuesday Nov 28 5-6pm Seattle (PST) / Wednesday Nov 29, 1-2am (UTC)
+
 -   Thursday Dec 7 9-10am Seattle (PST) / Thursday Dec 7, 5-6pm (UTC)
+
 -   Tuesday Dec 12 5-6pm Seattle (PST) / Wednesday Dec 13, 1-2am (UTC)
 
 AY 2016-2017
