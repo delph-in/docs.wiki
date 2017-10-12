@@ -10,7 +10,7 @@ remote connection (hosted by UW).
     [Nominalization (Olga)](LadUW20171003)
 
 -   Thursday Oct 12 9-10am Seattle (PDT) / Thursday Oct 12, 4-5pm (UTC)
-    : Evidentials (Mike H)
+    : [Evidentials (Mike H)](LadUW20171012)
 
 -   Tuesday Oct 17 5-6pm Seattle (PDT) / Wednesday Oct 4, 12-1am (UTC)
 
