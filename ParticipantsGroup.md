@@ -52,6 +52,8 @@ asterisk), so as to not interfere with access control.
 
 -   [ClaireGardent](/ClaireGardent)
 
+-   [AjdaGokcen](/AjdaGokcen)
+
 -   [MichaelGoodman](MichaelGoodman)
 
 -   [BrandonGraves](/BrandonGraves)
@@ -81,6 +83,8 @@ asterisk), so as to not interfere with access control.
 -   [JongBokKim](JongBokKim)
 
 -   [PrescottKlassen](/PrescottKlassen)
+
+-   František Kratochvíl
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
@@ -131,6 +135,8 @@ asterisk), so as to not interfere with access control.
 -   [JoaoSilva](JoaoSilva)
 
 -   [KirilSimov](/KirilSimov)
+
+-   [JoannaSio](/JoannaSio)
 
 -   [GlennSlayden](GlennSlayden)
 
