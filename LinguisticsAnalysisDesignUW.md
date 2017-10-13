@@ -12,9 +12,11 @@ remote connection (hosted by UW).
 -   Thursday Oct 12 9-10am Seattle (PDT) / Thursday Oct 12, 4-5pm (UTC)
     : [Evidentials (Mike H)](LadUW20171012)
 
--   Tuesday Oct 17 5-6pm Seattle (PDT) / Wednesday Oct 4, 12-1am (UTC)
+-   Tuesday Oct 17 5-6pm Seattle (PDT) / Wednesday Oct 17, 12-1am (UTC)
+    : [Paired Subordinators (Kristen)](LadUW20171017)
 
 -   Thursday Oct 26 9-10am Seattle (PDT) / Thursday Oct 26, 4-5pm (UTC)
+    : [Possessives and Case (Elizabeth)](/LadUW20171026)
 
 -   Tuesday Oct 31 5-6pm Seattle (PDT) / Wednesday Nov 1, 12-1am (UTC)
 
