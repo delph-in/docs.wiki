@@ -313,3 +313,10 @@ made, and then the original choice is unchecked, the dependent choices
 will be lost (**on loading the page they are from**). This is intended
 behavior. Ideally, the choice would be removed in any case, but this is
 future work.
+
+### Examples
+
+ fillvalues p=nominalization l=1 
+
+(this will give you a dropdown with only values from the Nominalization
+page).
