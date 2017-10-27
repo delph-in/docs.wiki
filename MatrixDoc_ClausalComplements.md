@@ -137,9 +137,6 @@ universals" 1 (2001): 63.
 Asarina, Alya, and Jeremy Hartman. "Genitive subject licensing in Uyghur
 subordinate clauses." WAFL VII (2011).
 
-Dryer, M. 2008. "Expression of Pronominal Subjects." WALS.
-<http://wals.info/feature/description/101>
-
 Noonan, Michael. "Complementation". Language typology and syntactic
 description, vol. 2: Complex constructions, ed. by Timothy Shopen,
 42-140. (1985).
