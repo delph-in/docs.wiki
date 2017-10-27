@@ -14,8 +14,9 @@ case markers after that. The verb's subject takes genitive case:
 Ali-nin gecen aksam nehr-in kenar-in-da kos-tug-un-u gor-dum
 
 Ali-GEN past evening river-GEN shore-3.SG-LOC run-FN-3.SG-ACC
-see-PAST.1.SG I saw that Ali was running along the river the other
-evening (Kornfilt).
+see-PAST.1.SG
+
+I saw that Ali was running along the river the other evening (Kornfilt).
 
 There are different kinds of nominalization. In particular, some
 nominalized verbs can be modified by adverbs (like regular verbs):
