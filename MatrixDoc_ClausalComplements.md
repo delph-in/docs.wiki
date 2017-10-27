@@ -1,4 +1,4 @@
-# Clausal Complements
+## Clausal Complements
 
 In most languages, verbs like *think*, *believe*, "know" (and many
 others, e.g. *fear*, *annoy*) can take predicates as arguments. For
@@ -127,3 +127,19 @@ V2, clausal complements exhibit OV order.
 
 Es ist war dass er schalu ist It is true that he cunning is It is true
 that he is cunning (Noonan).
+
+### References
+
+Kornfilt, Jaklin. "On the syntax and morphology of clausal complements
+and adjuncts in the Turkic languages. Aspects of typology and
+universals" 1 (2001): 63.
+
+Asarina, Alya, and Jeremy Hartman. "Genitive subject licensing in Uyghur
+subordinate clauses." WAFL VII (2011).
+
+Dryer, M. 2008. "Expression of Pronominal Subjects." WALS.
+<http://wals.info/feature/description/101>
+
+Noonan, Michael. "Complementation". Language typology and syntactic
+description, vol. 2: Complex constructions, ed. by Timothy Shopen,
+42-140. (1985).
