@@ -7,6 +7,8 @@ best practice.
 
 ## Previous and Future Meetings
 
+-   2018 — 14th Summit: Paris (June 18-22)
+
 -   2017 — 13th Summit: [Oslo](OsloTop) (Aug 7-11)
 
 -   2016 — 12th Summit: [Stanford](StanfordTop) (June 16-20)
