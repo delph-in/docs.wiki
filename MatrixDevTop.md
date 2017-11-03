@@ -127,6 +127,10 @@ prints the following (as of 2011.04.26):
                     Customize the grammar at PATH, with the output written to
                     DEST or the directory at PATH. PATH points to a choices
                     file or a directory that contains a choices file.
+        customize-to-destination (cd) PATH DEST
+                    Customize the grammar at PATH, with the output written directly to
+                    DEST. PATH points to a choices
+                    file or a directory that contains a choices file.
         customize-and-flop (cf) PATH [DEST]
                     Customize and flop the grammar at PATH, with the output
                     written to DEST or the directory at PATH. PATH points to a
@@ -165,12 +169,8 @@ prints the following (as of 2011.04.26):
                     Remove a Selenium test.
         install (i) PATH
                     Install a custom instance of the Grammar Matrix
-                    Customization System and Questionnaire at PATH (PATH may
-                    be a URL for remote installs).
-        install-homer (ih) PATH
-                    Install a custom instance of the Grammar Matrix
-                    Customization System and Questionnaire at the PATH
-                    specified on the default server (Homer).
+                    Customization System and Questionnaire at PATH (PATH is
+                    generally a URL on the uakari server accessible via the patas server).
         vivify (v)
                     Install a new version of the Grammar Matrix Customization
                     System and Questionnaire to the live site after verifying
@@ -190,9 +190,7 @@ prints the following (as of 2011.04.26):
       matrix.py -C gmcs/ ru Cree
       matrix.py -C gmcs/ rr tiniest
       matrix.py -C gmcs/ rn sujb-drop subj-drop
-      matrix.py -C gmcs install local/dir
-      matrix.py -C gmcs/ --lkb i uwcl@homer.u.washington.edu:~/public_html/my_matrix
-      matrix.py -C gmcs/ install-homer my_matrix
+      matrix.py -C gmcs install username@patas.ling.washington.edu/home/www-matrix/html/username
       matrix.py -C gmcs/ --lkb ih my_matrix
       matrix.py -C gmcs/ vivify
 
