@@ -125,7 +125,8 @@ prints the following (as of 2011.04.26):
     COMMANDS:
         customize (c) PATH [DEST]
                     Customize the grammar at PATH, with the output written to
-                    DEST or the directory at PATH. PATH points to a choices
+                    DEST/iso or the directory named as the isocode at PATH. 
+                    PATH points to a choices
                     file or a directory that contains a choices file.
         customize-to-destination (cd) PATH DEST
                     Customize the grammar at PATH, with the output written directly to
