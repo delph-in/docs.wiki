@@ -22,7 +22,7 @@ remote connection (hosted by UW).
     no meeting
 
 -   Thursday Nov 9 9-10am Seattle (PST) / Thursday Nov 9, 5-6pm (UTC) :
-    [TBD (Dan)](LadUW20171109)
+    [Extraction from NPs (Dan)](LadUW20171109)
 
 -   Tuesday Nov 14 5-6pm Seattle (PST) / Wednesday Nov 15, 1-2am (UTC)
 
