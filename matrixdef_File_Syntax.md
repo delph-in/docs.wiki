@@ -320,3 +320,10 @@ future work.
 
 (this will give you a dropdown with only values from the Nominalization
 page).
+
+### Common mistakes
+
+Using the same loop name for [BeginInter/EndIter](/BeginInter/EndIter)
+will lead to an error. If you see an internal server error message when
+switching between subpages after adding a new loop, check that you used
+a unique name.
