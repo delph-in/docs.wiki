@@ -24,7 +24,8 @@ remote connection (hosted by UW).
 -   Thursday Nov 9 9-10am Seattle (PST) / Thursday Nov 9, 5-6pm (UTC) :
     [Extraction from NPs (Dan)](LadUW20171109)
 
--   Tuesday Nov 14 5-6pm Seattle (PST) / Wednesday Nov 15, 1-2am (UTC)
+-   Tuesday Nov 14 5-6pm Seattle (PST) / Wednesday Nov 15, 1-2am (UTC) :
+    no meeting
 
 -   Tuesday Nov 28 5-6pm Seattle (PST) / Wednesday Nov 29, 1-2am (UTC)
 
