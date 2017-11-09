@@ -65,11 +65,16 @@ compatibility modules):
     sudo apt-get install emacs
     sudo apt-get install gcc
 
-7\) A bug in the current system causes regression tests to fail when
-running a certain number of tests consecutively, about 260. To avoid
-this bug, the user limit can be increased to allow for more files to be
-open at the same time. In Ubuntu, the limit can be changed by appending
-the following to this file: /etc/security/limits.conf
+7\) Note: before performing the following step, open emacs normally (not
+with sudo). If the first time emacs is opened is with sudo, it does not
+work normally for the normal user. After you've opened emacs normally,
+you can open it with sudo and perform the next step.
+
+A bug in the current system causes regression tests to fail when running
+a certain number of tests consecutively, about 260. To avoid this bug,
+the user limit can be increased to allow for more files to be open at
+the same time. In Ubuntu, the limit can be changed by appending the
+following to this file: /etc/security/limits.conf
 
     * soft nofile 40000
     * hard nofile 40000
