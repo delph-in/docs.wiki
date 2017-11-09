@@ -34,7 +34,9 @@ natively.
 2\) Download a 64 bit version of Ubuntu 12.04+ (12.04 and 14.04 are good
 choices, downloadable [here](http://releases.ubuntu.com); or you can try
 the latest version [here](http://www.ubuntu.com/download/desktop),
-though the setup steps below have not been tested on e.g. 16)
+though the setup steps below have not been verified for 16. In
+particular, logon installation using the steps below does not seem to be
+successful: libXp and libdb packages are missing.)
 
 3\) Create an Ubuntu VirtualBox machine. Give it as much memory as you
 can, and you’ll need \~20GB of storage space to get the right software
