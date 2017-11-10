@@ -37,18 +37,21 @@ state-of-the-art results (as of the time of writing).
 ## Distributional Semantics
 
 -   Guy Emerson and Ann Copestake. 2016. Functional Distributional
-    Semantics. Proceedings of the ACL 2016 Workshop on Representation
+    Semantics. In Proceedings of the ACL 2016 Workshop on Representation
     Learning for NLP. [Paper
     (pdf)](http://www.aclweb.org/anthology/W/W16/W16-1605.pdf), [Poster
     (pdf)](http://www.aclweb.org/anthology/attachments/W/W16/W16-1605.Poster.pdf)
+    [GitHub repository](https://github.com/guyemerson/sem-func)
 
 -   Guy Emerson and Ann Copestake. 2017. Variational Inference for
-    Logical Inference. In Proceedings of the 2017 Conference on Logic
-    and Machine Learning for Natural Language (LaML).
+    Logical Inference.\* In Proceedings of the 2017 Conference on Logic
+    and Machine Learning for Natural Language (LaML). [Paper
+    (pdf)](https://arxiv.org/pdf/1709.00224.pdf)
 
 -   Guy Emerson and Ann Copestake. 2017. Semantic Composition via
-    Probabilistic Model Theory. In Proceedings of the 12th International
-    Conference on Computational Semantics (IWCS).
+    Probabilistic Model Theory.\* In Proceedings of the 12th
+    International Conference on Computational Semantics (IWCS). [Paper
+    (pdf)](http://aclweb.org/anthology/W17-6806)
 
 ## Evaluating the Grammaticality of Social Media Text
 
@@ -166,6 +169,14 @@ state-of-the-art results (as of the time of writing).
     of the Association for Computational Linguistics. Baltimore, MD.
     [Paper (pdf)](http://aclweb.org/anthology/P/P14/P14-1007.pdf) and
     [Website](http://www.delph-in.net/crawler/).
+
+## Semantic Parsing
+
+-   Jan Buys and Phil Blunsom. 2017. Robust Incremental Neural Semantic
+    Graph Parsing.\* In Proceedings of the 55th Annual Meeting of the
+    Association for Computational Linguistics. [Paper
+    (pdf)](http://aclweb.org/anthology/P17-1112) [GitHub
+    repository](https://github.com/janmbuys/DeepDeepParser)
 
 ## Sentiment Analysis
 
