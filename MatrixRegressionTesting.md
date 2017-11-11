@@ -244,6 +244,9 @@ versions so that we are routinely testing the up-rev code.
 
 ## Notes
 
+A typical reason for all tests failing is using a wrong customization
+root.
+
 Everything in the home/current/, grammars/, and logs/ subdirectories is
 placed there and named by the scripts.
 
