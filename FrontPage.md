@@ -79,5 +79,4 @@ list](http://lists.delph-in.net/) manager. If you click on a list, there
 is a link to the archive near the top of the page.
 
 There is also an [experimental stack-exchange style
-forum](https://delphinqa.ling.washington.edu/) that was started in
-November 2017.
+forum](http://discourse.delph-in.net).
