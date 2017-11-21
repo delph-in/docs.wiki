@@ -1,7 +1,7 @@
 This page is for listing wishlist items in the lkb. Just because they
 are here doesn't, of course, mean that anyone will implement them for
 you. In some cases, there has been relevant discussion on the developers
-mailing list (e.g., non-ascii encodings).
+mailing list (e.g., non-ASCII encodings).
 
 -   **Comments in TDL**: it would aid grammar debugging if it were
     possible to comment out sections with a TDL defintion.
@@ -34,17 +34,24 @@ mailing list (e.g., non-ascii encodings).
      SYNSEM.LOCAL.CAT.HEAD i-adj_head & [MARK < [LOCAL.CAT.HEAD.H-TENSE te] > ],
      J-NEEDS-AFFIX +].
 
--   **Proper support in the display/entry for non-ascii encodings**
+-   **Proper support in the display/entry for non-ASCII encodings**
 
     -   entering text in the parse window
     -   sentence display in the window-name
     -   correct display in trees/feature structures
-    -   currently some support in linux with trollet, doesn't work in
+    -   currently some support in Linux with Trollet, doesn't work in
         windows for some (most?) encodings
+
+    These points are (mostly) implemented in LKB-FOS, although some work
+    is required to pre-select the Unicode fonts to be used.
 
 -   **Support for multibyte encodings in the error messages**: currently
     errors are given in byte position --- character position (or line
-    number) would be more useful
+    number) would be more useful. Unfortunately the LKB code for reading
+    type files is structured in a way that makes it difficult to keep
+    track of character positions. The best approach would probably be to
+    define a wrapper class for character input streams using the Gray
+    streams API.
 
 -   **Linear precedence constraints**: see
     [LkbLpconstraints](LkbLpconstraints) for a discussion document.
