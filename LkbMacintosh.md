@@ -1,42 +1,43 @@
 # The Fully Open Source version of the LKB
 
 A new, fully open source version of the LKB ('LKB-FOS' for short) is
-currently under development. This looks and behaves similarly to the
-long-established version developed in Allegro CL, but is not dependent
-on any proprietary compilers, runtime environments or code libraries. At
-present, the code is very fluid, so the changes to the LKB source code
+currently under development. This is based on the version of the LKB
+that has been developed over the past several years in Allegro CL, but
+with the important difference that it is not dependent on any
+proprietary compilers, runtime environments or code libraries. At
+present, the code is very fluid, so the changes to the source code
 required for this version have not yet been committed to the main
-DELPH-IN code repository. Until that happens, you can download binaries
-for macOS and Linux from
+DELPH-IN code repository. Until that happens, pre-built binaries for
+macOS and Linux can be downloaded from
 [lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz).
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
-*McCLIM*, and *SLIME* (replacing Franz Allegro CL, Franz CLIM, and Franz
-ELI). See the following sections for installation and usage
+*McCLIM*, and *SLIME* (replacing Franz Allegro CL, Allegro CLIM, and
+Franz ELI). See the following sections for installation and usage
 instructions.
 
 # LKB-FOS on macOS and Linux
 
 To install LKB-FOS, follow the 'Manual Installation' instructions on the
 [LkbInstallation](LkbInstallation) page. You should unpack the files
-inside your directory $DELPHINHOME, creating a new directory
+inside your directory $DELPHINHOME, which will create a new directory
 $DELPHINHOME/lkb\_fos. Note that on macOS, for the environment variable
 DELPHINHOME to be correctly set when you start *emacs* or the LKB by
 double clicking, you should set this variable in your \~/.bash\_profile
 file, not in \~/.bashrc.
 
-On macOS, the LKB requires *XQuartz*. If you don't already have this
+On macOS, LKB-FOS requires *XQuartz*. If you don't already have this
 application, download it from <https://www.xquartz.org> and install it.
-The LKB-FOS download contains a precompiled LKB binary, lkb.command. You
-can run this binary by typing its name in the *Terminal* application or
-in an *xterm* hosted by *XQuartz*. Alternatively, you can just
-double-click the file. *Aquamacs* <http://aquamacs.org> works well for
-running LKB-FOS as a process inside *emacs*.
+The LKB-FOS binary for macOS is lkb.command. You can run this binary by
+typing its name in the *Terminal* application or in an *xterm* hosted by
+*XQuartz*. Alternatively, you can just double-click the file. *Aquamacs*
+<http://aquamacs.org> works well for running LKB-FOS as a process inside
+*emacs*.
 
 On Linux, LKB-FOS requires the Unix application *xclip*, which is not
 installed by default in all Linux distributions. To download and install
-it, run the following command sudo aptitude install clip. The
-precompiled binary of LKB-FOS is called lkb.linux\_x86\_64
+it, run the following command sudo aptitude install clip. The LKB-FOS
+binary for Linux is lkb.linux\_x86\_64
 
 LKB-FOS supports the Linguistic User Interface (LUI): see the
 [LkbLui](LkbLui) pages for information on installing and using the LUI.
@@ -91,7 +92,8 @@ Experienced LKB users might notice further refinements:
 
 -   Much faster GLB computation for large type hierarchies.
 
--   The type hierarchy processing bug in [LkbBugs](LkbBugs) is fixed.
+-   The type hierarchy processing bug described in [LkbBugs](LkbBugs) is
+    fixed.
 
 -   Major speed improvements across the whole interface.
 
