@@ -10,7 +10,7 @@ DELPH-IN code repository. Until that happens, you can download binaries
 for macOS and Linux from
 [lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz).
 
-LKB-FOS has been developed using the following packages: *SBCL*,
+LKB-FOS has been developed using the tools and libraries *SBCL*,
 *McCLIM*, and *SLIME* (replacing Franz Allegro CL, Franz CLIM, and Franz
 ELI). See the following sections for installation and usage
 instructions.
