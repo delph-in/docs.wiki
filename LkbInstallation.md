@@ -43,7 +43,7 @@ Contents
 # Supported Hard- and Software Platforms
 
 Our recommended platform is Linux; however, there are options for
-running the LKB on Windows and Macintosh.
+running the LKB on Windows and macOS.
 
 Windows users can run recent versions of the LKB via [Live CD: Knoppix
 LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
@@ -51,10 +51,10 @@ The latest working binary of the LKB for Microsoft Windows is the
 version at http://lingo.delph-in.net/builds/2004-09-17/. There are no
 newer binary versions due to unresolved licensing issues.
 
-For the Macintosh, there are two alternatives: a new, native macOS
-binary of the LKB (which is under active development), or running a
-Windows or Linux version of the LKB in a virtual machine. See the
-[LkbMacintosh](LkbMacintosh) page for details.
+For macOS, there are two alternatives. One is to run the new, fully open
+source version of the LKB ('LKB-FOS'); see the
+[LkbMacintosh](LkbMacintosh) page for details. The other alternative is
+to run a Linux version of the LKB in a virtual machine.
 
 # Automated Installation
 
@@ -65,10 +65,10 @@ DELPHINHOME), download the installer, and then have everything
 downloaded and installed for them. This procedure will also work in
 Windows environments when the free [CygWin](http://www.cygwin.com)
 environment is installed, but note that the *wget* utility must be
-requested explicity when installing CygWin. For Macintosh users, and
-Windows users without CygWin (or ones who cannot work out how to re-run
-the CygWin installer in order to add *wget*), please see the
-instructions for manual installation below.
+requested explicity when installing CygWin. For macOS users, and Windows
+users without CygWin (or ones who cannot work out how to re-run the
+CygWin installer in order to add *wget*), please see the instructions
+for manual installation below.
 
 Assuming you want all DELPH-IN tools and resources in a sub-directory
 delphin/ to your own home directory, try the following:
@@ -174,7 +174,7 @@ consider using the *latest* version. The automated installer by default
 picks the *latest* snapshot, thus can be run repeatedly to obtain
 updates.
 
-Note that there will not always be a Windows or Macintosh version of the
+Note that there will not always be a Windows or macOS version of the
 latest release and that you may have to work backwards to find it.
 
 # Manual Installation
@@ -200,14 +200,14 @@ LKB installation.
 
 For the following, we will refer to the top-level directory as
 DELPHINHOME. Good choices for this directory could be c:\\delphin\\ in
-Windows, \~/delphin/ on Unix systems, or \~/Documents/delphin/ on
-Macintosh. Decide on where you want your DELPH-IN files and make sure
-the target directory exists (and is writable to you). Also, for
-successful operation, the LKB will need a writable directory to store
-its temporary files. In Windows, make sure that the environment variable
-TEMP (or TMP) points to a valid and writable directory, or create a new
-directory c:\\tmp. For Unix, make sure a directory called \~/tmp/ exists
-in your home directory (or \~/Documents/tmp/ on the Macintosh).
+Windows, \~/delphin/ on Unix systems, or \~/Documents/delphin/ on macOS.
+Decide on where you want your DELPH-IN files and make sure the target
+directory exists (and is writable to you). Also, for successful
+operation, the LKB will need a writable directory to store its temporary
+files. In Windows, make sure that the environment variable TEMP (or TMP)
+points to a valid and writable directory, or create a new directory
+c:\\tmp. For Unix, make sure a directory called \~/tmp/ exists in your
+home directory (or \~/Documents/tmp/ on the macOS).
 
 Next, download the archive lkb\_data.tgz plus either (i) a binary
 archive for your hardware (e.g. lkb\_windows.zip or
@@ -277,7 +277,7 @@ be created in a sensible place for every user on every system. For Unix
 and Linux, the default location for the files is in a directory tmp in
 the user's home directory. For Windows, the default location is
 whereever the environment variable TEMP or TMP points or if that is not
-a valid directory C:\\tmp. For Macintosh, the default location is
+a valid directory C:\\tmp. For macOS, the default location is
 \~/Documents/tmp. If it is possible to use these locations, then simply
 create the requisite directory before loading the first grammar. If it
 is not convenient to have these directories, and you are using a binary,
@@ -312,11 +312,13 @@ primarily, but older versions back to, at least, Allegro CL and CLIM 5.0
 should still work. The current LKB user interface is built atop CLIM
 (the Common-Lisp Interface Manager), such that graphical interactions
 and visualization will only be available with Allegro CLIM; there is
-partial support for [LispWorks](http://www.lispworks.com) CLIM. The user
-interface has also recently been ported to
-[McCLIM](https://common-lisp.net/project/mcclim/), an open source
-implementation of CLIM. The core of the LKB is ANSI Common Lisp and is
-known to compile in a variety of free Lisp implementations, including
+partial support for [LispWorks](http://www.lispworks.com) CLIM.
+
+A new, fully open source version of the LKB is currently under
+development, using [McCLIM](https://common-lisp.net/project/mcclim/), an
+open source implementation of CLIM. The core of the LKB is ANSI Common
+Lisp and is known to compile in a variety of free Lisp implementations,
+including
 
 -   [Steel Bank Common Lisp](http://sbcl.sourceforge.net/) on Linux (x86
     and PPC) and macOS (x86);
@@ -361,7 +363,8 @@ see:
 -   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional);
     and
 
--   [LkbMacintosh](LkbMacintosh): Running the LKB on Macintosh;
+-   [LkbMacintosh](LkbMacintosh): Running the fully open source version
+    of the LKB;
 
 -   other Lkb pages - use the wiki search facilities to find them.
 
