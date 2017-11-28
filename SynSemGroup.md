@@ -40,6 +40,8 @@
 
 -   [MarkSteedman](/MarkSteedman)
 
+-   [DanZeman](/DanZeman)
+
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [CasTest](/CasTest)
