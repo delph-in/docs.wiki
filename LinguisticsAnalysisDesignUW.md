@@ -30,7 +30,8 @@ remote connection (hosted by UW).
 -   Tuesday Nov 28 5-6pm Seattle (PST) / Wednesday Nov 29, 1-2am (UTC) :
     [V2/V-final word order (Olga, Kristen)](LadUW20171128)
 
--   Thursday Dec 7 9-10am Seattle (PST) / Thursday Dec 7, 5-6pm (UTC)
+-   Thursday Dec 7 9-10am Seattle (PST) / Thursday Dec 7, 5-6pm (UTC) :
+    [Matsigenka Resumptive Pronouns (David)](LadUW20171207)
 
 -   Tuesday Dec 12 5-6pm Seattle (PST) / Wednesday Dec 13, 1-2am (UTC)
 
