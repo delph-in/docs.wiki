@@ -27,7 +27,8 @@ remote connection (hosted by UW).
 -   Tuesday Nov 14 5-6pm Seattle (PST) / Wednesday Nov 15, 1-2am (UTC) :
     no meeting
 
--   Tuesday Nov 28 5-6pm Seattle (PST) / Wednesday Nov 29, 1-2am (UTC)
+-   Tuesday Nov 28 5-6pm Seattle (PST) / Wednesday Nov 29, 1-2am (UTC) :
+    [V2/V-final word order (Olga, Kristen)](LadUW20171128)
 
 -   Thursday Dec 7 9-10am Seattle (PST) / Thursday Dec 7, 5-6pm (UTC)
 
