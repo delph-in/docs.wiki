@@ -306,9 +306,10 @@ specific interpretations, this allows us to differentiate the ARG1 of
 
 # Further ERS Contents
 
-This section should provide quick pointers to what the ERS has to say
-about these aspects of meaning, but in less detail, since perhaps here
-we aren't gloating with pride.
+<span class="comment" style="display:none">This section should provide
+quick pointers to what the ERS has to say about these aspects of
+meaning, but in less detail, since perhaps here we aren't gloating with
+pride.</span>
 
 -   Tense, aspect
 -   Plurality, generics, partitives
@@ -323,8 +324,8 @@ we aren't gloating with pride.
 -   Scope islands
 -   Restrictive v. non-restrictive modification (rarely grammatically
     constrained, but constrained in some cases)
--   Politeness \[Probably not worth saying much about, since English
-    doesn't really grammaticize this --EMB\]
+-   Politeness /\*\[Probably not worth saying much about, since English
+    doesn't really grammaticize this --EMB\]\*/
 
 # Extra-Grammatical Aspects of Meaning
 
