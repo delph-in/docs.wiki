@@ -116,11 +116,31 @@ instance of the \_bark\_v\_1 relation (albeit with different tense
 properties on its eventuality variable), where the *dog* instance
 (*x<sub>6</sub>*) serves as its first argument.
 
+Two variants of the examples in (3a,b) are given in (5), but neither is
+assigned the same semantics as for the examples in (3).
+
       (5a) To apply this technique is impossible.
       (5b) Applying this technique is impossible.
 
-<span class="comment" style="display:none">To do, say something about
-(5a,b) and possibly move up closer to (3); or drop</span>
+Instead, for each of (5a,b) the grammar introduces a nominalization EP
+which takes the semantics of the subject VP as its argument. For (5b)
+this is perhaps less surprising, since the grammar uniformly adds such
+an EP for all deverbal gerunds, and this distinct treatment of (5b) is
+consistent with the lack of full parallelism with (3b), as shown by the
+ungrammaticality of (6): adjectives such as *impossible* with an
+expletive subject take an infinitival VP complement, but not an -ing VP.
+Thus (5b) is treated as more closed related to *Application of this
+technique is impossible.*
+
+      (6) *It is impossible applying this technique.
+
+With distinct semantics for (3b) and (5b), a choice must be made for
+(5a), either to give it a semantics similar or identical to (3b), or
+rather to (5b). At present, the ERG opts for the latter, but the highly
+regular availability of both variants (3b) and (5a) for adjectives like
+*impossible* (e.g. *difficult, fun, convenient, surprising, disastrous*)
+suggests that the decision to add a nominalization EP for the semantics
+of (5a) may need revisiting.
 
 # Quantification and Scope
 
