@@ -319,13 +319,19 @@ pride.</span>
 # Future Work
 
 -   Event types/Aktionsart
+
 -   Presupposition
+
 -   Discourse status
+
 -   Scope islands
+
 -   Restrictive v. non-restrictive modification (rarely grammatically
     constrained, but constrained in some cases)
--   Politeness /\*\[Probably not worth saying much about, since English
-    doesn't really grammaticize this --EMB\]\*/
+
+-   Politeness <span class="comment" style="display:none">\[Probably not
+    worth saying much about, since English doesn't really grammaticize
+    this --EMB\]</span>
 
 # Extra-Grammatical Aspects of Meaning
 
