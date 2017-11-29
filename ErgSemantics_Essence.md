@@ -26,8 +26,10 @@ remain to be elaborated.
 # Predicate–Argument Structure
 
 At the heart of ERS meaning representation is predicate–argument
-structure, which is often characterized as a record of *who did what to
-whom.* ERS predicate–argument structures go well beyond common target
+structure, <span class="comment" style="display:none">We should add a
+citation for the notion of PAS. What's the canonical cite?</span> which
+is often characterized as a record of *who did what to whom.* ERS
+predicate–argument structures go well beyond common target
 representations in semantic role labeling (SRL), in that ERS accounts
 for the contributions of *all* content words as well as those of
 syntactic *constructions* as for example
@@ -205,7 +207,7 @@ construction introduces further *x*-type variables (such as
 determiner (*all*, *none*, *the*, *a*, *this*, etc.) the quantifier will
 reflect the semantic contribution of that determiner. Where there is
 not, the quantifier will be one of a collection of abstract predicates,
-most frequently udef\_q (an underspecified definite). See the page on
+most frequently udef\_q (an underspecified quantifier). See the page on
 [Implicit Quantifiers](ErgSemantics_ImplicitQuantifiers) for further
 details.
 
@@ -232,7 +234,7 @@ The second primary way in which English syntax places constraints on
 scope involves what we call scopal operators (see
 [ErgSemantics/Basics](/ErgSemantics/Basics#Convenience)). Here, we
 illustrate this with *say*, *probably*, and *not*, all analyzed in ERS
-as predications that take scopal (i.e. handle-value) arguments. Their
+as predications that take scopal (i.e. handle-valued) arguments. Their
 scope relative to each other (and to the main predication with which
 they co-occur) is fixed by their position in the syntax, and this is
 recorded in the ERS via the =q handle constraints highlighted in the
@@ -260,14 +262,17 @@ and the elements they out-scope because of examples such as:
 
 ERS does not make explicit lexical semantics beyond what correlates with
 grammaticized contrasts, e.g. predicate distinctions that co-vary with
-clearly distinguished variation in argument frames and types. In (1)
-below, for example, there is a distinction between the verb–particle
-construction, which allows greater flexibility in placement of the *up*
-particle, in contrast to the ‘standard’ use of *up* as a directional
-preposition. This contrast is reflected in different choices for the
-verbal predicate: two-place \_look\_v\_up, meaning ‘locate’ for (1a) and
-(1b), vs. ‘plain’ one-place \_look\_v\_1 combined with a two-place
-directional *up* predication:
+clear differences in argument frames and types. For example, in the ERS
+for *The bank with the shortest atm lines is near the river bank*, both
+instances of *bank* will be represented by \_bank\_n\_of. On the other
+hand, the examples in (1) show how the distinction between the
+verb–particle construction, which allows greater flexibility in
+placement of the *up* particle, and the ‘standard’ use of *up* as a
+directional preposition lead to different ERS representations. This
+contrast is reflected in different choices for the verbal predicate:
+two-place \_look\_v\_up, meaning ‘locate’ for (1a) and (1b), vs. ‘plain’
+one-place \_look\_v\_1 combined with a two-place directional *up*
+predication:
 
       (1a) Kim looked up the answer.
       (1b) Kim looked the answer up.
@@ -279,7 +284,7 @@ directional *up* predication:
 
 Similarly, the so-called causative–inchoative alternation gives rise to
 systematic predicate distinctions, corresponding to different usages of,
-for example, *accumulate*, *age*, *break*, *burn*, and some other 400
+for example, *accumulate*, *age*, *break*, *burn*, and roughly 400 other
 verbs in the ERG lexicon:
 
       (2a) Kim broke the window.
@@ -289,12 +294,12 @@ ERS provides unique argument *identification* but not thematic
 interpretation; for each distinct predicate (or set of predicates from
 related lexical classes), there is a uniform assignment of semantic
 roles on the basis of positional argument identification. For example,
-the systematic predicate alternation between two-place \_break\_v\_cause
-vs. one-place \_break\_v\_1 makes it transparent that the ‘theme’ of the
-*break* eventuality is expressed as the second argument to the causative
-and first argument to the inchoative variant, respectively; while the
-‘agent’ argument is expressed as the first argument in the causative
-predicate and necessarily unexpressed in its inchoative counterpart.
+the ERG provides a systematic predicate alternation between two-place
+\_break\_v\_cause vs. one-place \_break\_v\_1. Because the bland
+semantic roles labels (ARG1, etc) are intended to have predicate
+specific interpretations, this allows us to differentiate the ARG1 of
+\_break\_v\_cause (roughly, ‘agent’) from ARG1 of \_break\_v\_1
+(roughly, ‘theme’).
 
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/kim-broke-the-window.png" />
 <img src="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" title="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" class="external_image" alt="http://svn.delph-in.net/erg/tags/1214/www/esd/essence/the-window-broke.png" />
