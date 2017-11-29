@@ -396,7 +396,8 @@ Lee, Sunyoung. 2009. *Interpreting scope ambiguity in first and second
 language processing: Universal quantifiers and negation.* University of
 Hawaii at Manoa.
 
-Quine, W. V. O. (1960). Word and Object. Cambridge, MA, USA: MIT Press.
+Quine, W. V. O. (1960). *Word and Object*. Cambridge, MA, USA: MIT
+Press.
 
 Steedman, Mark. 2012. *Taking scope: The natural semantics of
 quantifiers.* MIT Press.
