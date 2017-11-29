@@ -386,8 +386,8 @@ more helpful than flat word strings.
 # References
 
 Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard, and
-Ann A. Copestake. 2015. "Layers of Interpretation: On Grammar and
-Compositionality." In *IWCS,* pp. 239-249.
+Ann A. Copestake. 2015. Layers of Interpretation: On Grammar and
+Compositionality. In *IWCS,* pp. 239-249.
 
 Grice, H. P. (1968). Utterer’s meaning, sentence-meaning, and
 word-meaning. Foundations of Language 4(3), 225 – 242.
