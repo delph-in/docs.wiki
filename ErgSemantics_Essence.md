@@ -6,7 +6,9 @@ representation that is compatible with logic-based approaches to natural
 language semantics. Here, we interpret ‘sentence meaning’ (in contrast
 to what is at times called ‘speaker’ or ‘occasion meaning’) as the
 contribution to semantic interpretation that is wholly determined by the
-linguistic signal and its grammatical structure.
+linguistic signal and its grammatical structure. (On ‘speaker’ vs.
+‘sentence’ meaning, see Quine 1960 and Grice 1968; for a discussion of
+these ideas and how they relate to the ERG, see Bender et al 2015.)
 
 ERS is finely calibrated as an easy-to-use interface representation for
 parsing and generation, because it abstracts from semantically
@@ -382,9 +384,14 @@ Bender, Emily M., Dan Flickinger, Stephan Oepen, Woodley Packard, and
 Ann A. Copestake. 2015. "Layers of Interpretation: On Grammar and
 Compositionality." In *IWCS,* pp. 239-249.
 
+Grice, H. P. (1968). Utterer’s meaning, sentence-meaning, and
+word-meaning. Foundations of Language 4(3), 225 – 242.
+
 Lee, Sunyoung. 2009. *Interpreting scope ambiguity in first and second
 language processing: Universal quantifiers and negation.* University of
 Hawaii at Manoa.
+
+Quine, W. V. O. (1960). Word and Object. Cambridge, MA, USA: MIT Press.
 
 Steedman, Mark. 2012. *Taking scope: The natural semantics of
 quantifiers.* MIT Press.
