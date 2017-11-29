@@ -23,7 +23,7 @@ pointers to related sections of the ERG Semantic Documentation, and also
 seek to reflect on which ERS layers are more fully developed and which
 remain to be elaborated.
 
-# Predicate–Argument Structure
+# Semantic Predicate–Argument Structure
 
 At the heart of ERS meaning representation is predicate–argument
 structure, <span class="comment" style="display:none">We should add a
