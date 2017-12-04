@@ -142,3 +142,12 @@ I don't see any reason why we couldn't do both Proposals 1 & 2. Use the
 json module to load JSON-formatted choices files, then have some kind of
 wrapper that simulates the complex interactions. The implementer would
 still need to be mindful of performance, though.
+
+### Matrix code: dependencies and control flow
+
+Find a tool which determines dependencies between python functions,
+inspect the graph and, ideally, eliminate circular dependencies (via
+further modularization).
+
+The code is plagued by if-else blocks (understandably). We could find
+duplicating if-else blocks within each function and eliminate them.
