@@ -151,3 +151,10 @@ further modularization).
 
 The code is plagued by if-else blocks (understandably). We could find
 duplicating if-else blocks within each function and eliminate them.
+
+Currently the linguistic logic in the code is not sufficiently separated
+from utility functions. E.g. Customizing the order of auxiliaries and
+their complements is linguistic logic, while checking if something is in
+the choices dictionary or adding a chunk of text to a list is less so.
+While it may not be possible to separate these entirely, we could
+perhaps do a better job and provide better guildelines.
