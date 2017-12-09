@@ -3,7 +3,7 @@ other information of use to Matrix developers. These global variables
 should be used rather than repeating the information (for
 maintainability).
 
-## Coding Style
+## Coding style
 
 The indentation is 4 spaces, per [the Python
 styleguide](https://www.python.org/dev/peps/pep-0008/).
