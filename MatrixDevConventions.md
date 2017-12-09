@@ -3,6 +3,15 @@ other information of use to Matrix developers. These global variables
 should be used rather than repeating the information (for
 maintainability).
 
+## Coding Stype
+
+The indentation is 4 spaces, per [the Python
+styleguide](https://www.python.org/dev/peps/pep-0008/).
+
+Please make sure to maintain the consistent indentation when you add
+anything. Otherwise, no strict requirements but the hope is that, for
+the sake of consistency, people will try to follow the PEP.
+
 ## Lexical types
 
 In gmcs.linglib.lexbase:
