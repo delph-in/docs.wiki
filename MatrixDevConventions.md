@@ -9,8 +9,8 @@ The indentation is 4 spaces, per [the Python
 styleguide](https://www.python.org/dev/peps/pep-0008/).
 
 Please make sure to maintain the consistent indentation when you add
-anything. Otherwise, no strict requirements but the hope is that, for
-the sake of consistency, people will try to follow the PEP.
+anything. Otherwise no strict requirements but the hope is that, for the
+sake of consistency, people will try to follow the PEP.
 
 ## Lexical types
 
