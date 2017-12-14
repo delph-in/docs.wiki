@@ -11,9 +11,8 @@ parentheses).
     this the same as quickcheck file generation? (for me, the ability to
     generate a quickcheck file from ACE is sufficient -MWG))
 -   Time profiling for generation -- rule by rule? (low)
--   More complete YY mode support:
-    -   multiple POS tags, with probabilities (???)
-    -   rule chain specification (???)
+-   YY mode: support multiple POS tags, with probabilities (requested by
+    ???)
 -   Easy generation of quickcheck files without recompilation
     (2017-01-10: FCB, ZZF, DVM)
 -   Unknown word handling with lemmatization (2017-01-10: FCB, ZZF, DVM,
@@ -21,10 +20,9 @@ parentheses).
 -   Unknown word generation (2017-01-10: FCB, ZZF, DVM, DPF, MWG)
 -   Documentation on how to train a parsing/realization model
     (2017-01-10: FCB, ZZF, DVM, MWG)
--   Right clicking on the Macintosh ACE-LUI interface
 -   Unicode support for 2016-style SEM-Is (2017-05-02: MWG)
 -   Handling () inside of lexical items: e.g., I have lexical items with
-    disappearing segments, traditionally marked in ()s: -(y)a, -(č)iił,
+    disappearing segments, traditionally marked in ()s: -(y)a, -(č)iił,
     etc. (2017-08-02: DAI)
 
 ### Done
@@ -44,3 +42,8 @@ parentheses).
     [MichaelGoodman](MichaelGoodman))
 
 -   0.9.25 Generate unknown names
+
+-   rule chain specification for YY input
+
+-   Right clicking on the Macintosh ACE-LUI interface (as of August
+    2017-ish; anyone still having trouble? WP)
