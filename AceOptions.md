@@ -49,3 +49,4 @@ Complete Reference:
 | --udx(=all)                | decorate lexeme nodes with their type; "--udx=all" decorates rule nodes too                                                                    | 0.9.24  |
 | --tsdb-stdout              | produce structured output as expected by tsdb                                                                                                  | 0.9.24  |
 | --report-labels            | add a tree with the labels (e.g., DT, VP as specified in labels.tdl)                                                                           | 0.9.24  |
+| --yy-rules                 | when in YY mode, require input tokens to undergo specific lexical rules                                                                        |         |
