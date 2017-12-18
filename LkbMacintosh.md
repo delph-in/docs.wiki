@@ -12,7 +12,7 @@ pre-built native binaries of LKB-FOS for macOS and Linux. See
 
 An alternative approach is to run a Linux version of the LKB in a
 virtual machine. The most convenient way to to this is with
-[Ubuntu+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB),
+[Ubuntu+LKB](https://wiki.ling.washington.edu/bin/view.cgi/Main/KnoppixLKB),
 a [VirtualBox](http://www.virtualbox.org/) appliance based on Ubuntu
 Linux.
 
@@ -20,12 +20,12 @@ If you want to run the full [LOGON](http://www.emmtee.net/) software
 infrastructure, including the LKB, [\[incr
 tsdb()\]](http://www.delph-in.net/itsdb) and associated tools, you
 should use a different virtual machine approach. This is based on
-[Docker](http://www.docker.com). Since Docker VMs are minimal and
-headless, the graphical display needs to be redirected to an X11 server
-(*XQuartz*) on the macOS host. Lluís Padró has kindly created a Linux
-image with all LOGON requirements (which are basically *emacs*, plus
-some X11 and rendering libraries) and a script that takes care of the
-needed display redirections and volume mappings. The
+*Docker*. Since Docker VMs are minimal and headless, the graphical
+display needs to be redirected to an X11 server (*XQuartz*) on your
+macOS machine. Lluís Padró has kindly created a Linux image with all
+LOGON requirements (which are basically *emacs*, plus some X11 and
+rendering libraries) and a script that takes care of the needed display
+redirections and volume mappings. The
 [download](http://www.cs.upc.edu/~padro/docker-logon.tgz) contains the
 Linux image, the dockerfile to re-create it (not needed, but helpful if
 you want to re-create the image yourself), the script to launch the VM,
