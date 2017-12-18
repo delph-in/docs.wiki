@@ -68,6 +68,10 @@ the following topics:
 -   [Lexical Type Database](LkbLtdb): Web interface to the lexicon (and
     treebanks) - an add-on to the main LKB.
 
+-   [GrammarEngineeringFaq](/GrammarEngineeringFaq): Frequently Asked
+    Questions about grammar engineering with the LKB and the Grammar
+    Matrix
+
 Other pages can be found by entering 'Lkb' in the wiki search box.
 Please check this site regularly to see the LKB wiki grow. Or, if you
 are a knowledgeable LKB user, consider some volunteer work in creating
