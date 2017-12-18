@@ -30,7 +30,7 @@ Contents
 6.  [First-Time Use](#First-Time_Use)
     1.  [Directory for LKB Temporary
         Files](#Directory_for_LKB_Temporary_Files)
-7.  [Live CD](#Live_CD)
+7.  [Virtual Machine Image](#Virtual_Machine_Image)
 8.  [Development and Supported Lisp
     Environments](#Development_and_Supported_Lisp_Environments)
 9.  [Further Pointers](#Further_Pointers)
@@ -45,16 +45,17 @@ Contents
 Our recommended platform is Linux; however, there are options for
 running the LKB on Windows and macOS.
 
-Windows users can run recent versions of the LKB via [Live CD: Knoppix
-LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
-The latest working binary of the LKB for Microsoft Windows is the
-version at http://lingo.delph-in.net/builds/2004-09-17/. There are no
-newer binary versions due to unresolved licensing issues.
+Windows users can run recent versions of the LKB using
+[Ubuntu+LKB](https://wiki.ling.washington.edu/bin/view.cgi/Main/KnoppixLKB).
+The latest 'native' binary of the LKB for Microsoft Windows is available
+at http://lingo.delph-in.net/builds/2004-09-17/. There are no newer
+binary versions due to unresolved licensing issues.
 
-For macOS, there are two alternatives. One is to run the new, fully open
-source version of the LKB ('LKB-FOS'); see the
-[LkbMacintosh](LkbMacintosh) page for details. The other alternative is
-to run a Linux version of the LKB in a virtual machine.
+For macOS there are two main alternatives, outlined on the
+[LkbMacinotsh](/LkbMacinotsh) page. One is to run the new, fully open
+source version of the LKB ('LKB-FOS'); see the [LkbFos](LkbFos) page for
+details. Another is to run a Linux version of the LKB in a virtual
+machine.
 
 # Automated Installation
 
@@ -174,12 +175,12 @@ consider using the *latest* version. The automated installer by default
 picks the *latest* snapshot, thus can be run repeatedly to obtain
 updates.
 
-Note that there will not always be a Windows or macOS version of the
-latest release and that you may have to work backwards to find it.
+Note that there will not always be a Windows or macOS binary for the
+latest release, and that you may have to work backwards to find it.
 
 # Manual Installation
 
-For users who cannot use the automated installer for some reason,
+For users who cannot use the automated installer for some reason, the
 following is a step-by-step account of what needs to be done for a full
 LKB installation.
 
@@ -295,11 +296,12 @@ function lkb-tmp-dir() identifies a more suitable directory, rather than
 change it in every grammar. Or you may want to add the function
 definition to a file that you use to load the LKB.
 
-# Live CD
+# Virtual Machine Image
 
-There is a live CD, which boots you into linux with the LKB from the
-University of Washington: [Knoppix
-LKB](https://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB).
+There is a !Virtualbox virtual machine image built by researchers at the
+University of Washington, which boots you into Linux with the LKB:
+[Ubuntu+LKB](https://wiki.ling.washington.edu/bin/view.cgi/Main/KnoppixLKB);
+this may be useful for Windows and macOS users.
 
 # Development and Supported Lisp Environments
 
@@ -314,11 +316,10 @@ should still work. The current LKB user interface is built atop CLIM
 and visualization will only be available with Allegro CLIM; there is
 partial support for [LispWorks](http://www.lispworks.com) CLIM.
 
-A new, fully open source version of the LKB is currently under
-development, using [McCLIM](https://common-lisp.net/project/mcclim/), an
-open source implementation of CLIM. The core of the LKB is ANSI Common
-Lisp and is known to compile in a variety of free Lisp implementations,
-including
+A fully open source version of the LKB is also available, using
+[McCLIM](https://common-lisp.net/project/mcclim/), an open source
+implementation of CLIM. The core of the LKB is ANSI Common Lisp and is
+known to compile in a variety of free Lisp implementations, including
 
 -   [Steel Bank Common Lisp](http://sbcl.sourceforge.net/) on Linux (x86
     and PPC) and macOS (x86);
@@ -348,23 +349,22 @@ In case of problems, please see the [LkbFaq](LkbFaq) page. For
 additional information on obtaining, installing, and running the LKB,
 see:
 
--   [LkbEmacs](LkbEmacs): Instructions on Interfacing the LKB to the
-    emacs(1) Editor;
+-   [LkbEmacs](LkbEmacs): Instructions on interfacing the LKB to the
+    emacs(1) editor;
 
--   [LkbCompilation](LkbCompilation): Compiling the LKB Source Code (in
-    Various Lisps);
+-   [LkbFos](LkbFos): Running the fully open source version of the LKB;
 
--   [LkbFaq](LkbFaq): Frequently Asked Questions Related to Using the
+-   [LkbCompilation](LkbCompilation): Compiling the LKB source code (in
+    various lisps);
+
+-   [LkbFaq](LkbFaq): Frequently Asked Questions related to using the
     LKB;
 
--   [LkbLexDb](/LkbLexDb): Setting up and Using a Lexical Database
-    (optional); and
+-   [LkbLexDb](/LkbLexDb): Setting up and using a lexical database
+    (optional);
 
--   [LkbLui](LkbLui): Linguistic User Interface (LUI) Mode (optional);
+-   [LkbLui](LkbLui): Linguistic User Interface (LUI) mode (optional);
     and
-
--   [LkbMacintosh](LkbMacintosh): Running the fully open source version
-    of the LKB;
 
 -   other Lkb pages - use the wiki search facilities to find them.
 
