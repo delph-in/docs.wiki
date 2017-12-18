@@ -26,7 +26,7 @@ DELPHINHOME to be correctly set when you start *emacs* or the LKB by
 double clicking, you should set this variable in your \~/.bash\_profile
 file, not in \~/.bashrc.
 
-On macOS, LKB-FOS require the open source application *XQuartz*. If you
+On macOS, LKB-FOS requires the open source application *XQuartz*. If you
 don't already have *XQuartz*, download it from <https://www.xquartz.org>
 and install it. The LKB-FOS binary for macOS is lkb.command. You can run
 this binary by typing its name in the *Terminal* application or in an
@@ -37,7 +37,7 @@ LKB-FOS as a process inside *emacs*.
 On Linux, LKB-FOS requires the Unix application *xclip*, which is not
 installed by default in all Linux distributions. To download and install
 it, run the following command sudo aptitude install clip. The LKB-FOS
-binary for Linux is lkb.linux\_x86\_64
+binary for Linux is lkb.linux\_x86\_64.
 
 LKB-FOS supports the Linguistic User Interface (LUI): see the
 [LkbLui](LkbLui) pages for information on installing and using the LUI.
