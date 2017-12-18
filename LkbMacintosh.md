@@ -1,185 +1,34 @@
-# The Fully Open Source version of the LKB
+# Running the LKB on macOS
 
-A new, fully open source version of the LKB ('LKB-FOS' for short) is
-currently under development. This is based on the version of the LKB
-that has been developed over the past several years in Allegro CL, but
-with the important difference that it is not dependent on any
-proprietary compilers, runtime environments or code libraries. At
-present, the code is very fluid, so the changes to the source code
-required for this version have not yet been committed to the main
-DELPH-IN code repository. Until that happens, pre-built binaries for
-macOS and Linux can be downloaded from
-[lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz).
+There are three recommended ways of running the LKB on macOS: the first
+is to use 'LKB-FOS' (the fully open source version of the LKB); the
+other two involve running a Linux version of the LKB in a virtual
+machine.
 
-LKB-FOS has been developed using the tools and libraries *SBCL*,
-*McCLIM*, and *SLIME* (replacing Franz Allegro CL, Allegro CLIM, and
-Franz ELI). See the following sections for installation and usage
-instructions.
+LKB-FOS is based on the version of the LKB that has been developed over
+the past several years in Allegro CL on Linux. There are currently
+pre-built native binaries of LKB-FOS for macOS and Linux. See
+[LkbFos](LkbFos) for more information and installation instructions.
 
-# LKB-FOS on macOS and Linux
+An alternative approach is to run a Linux version of the LKB in a
+virtual machine. The most convenient way to to this is with
+[Ubuntu+LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB),
+a [VirtualBox](http://www.virtualbox.org/) appliance based on Ubuntu
+Linux.
 
-To install LKB-FOS, follow the 'Manual Installation' instructions on the
-[LkbInstallation](LkbInstallation) page. You should unpack the files
-inside your directory $DELPHINHOME, which will create a new directory
-$DELPHINHOME/lkb\_fos. Note that on macOS, for the environment variable
-DELPHINHOME to be correctly set when you start *emacs* or the LKB by
-double clicking, you should set this variable in your \~/.bash\_profile
-file, not in \~/.bashrc.
-
-On macOS, LKB-FOS requires *XQuartz*. If you don't already have this
-application, download it from <https://www.xquartz.org> and install it.
-The LKB-FOS binary for macOS is lkb.command. You can run this binary by
-typing its name in the *Terminal* application or in an *xterm* hosted by
-*XQuartz*. Alternatively, you can just double-click the file. *Aquamacs*
-<http://aquamacs.org> works well for running LKB-FOS as a process inside
-*emacs*.
-
-On Linux, LKB-FOS requires the Unix application *xclip*, which is not
-installed by default in all Linux distributions. To download and install
-it, run the following command sudo aptitude install clip. The LKB-FOS
-binary for Linux is lkb.linux\_x86\_64
-
-LKB-FOS supports the Linguistic User Interface (LUI): see the
-[LkbLui](LkbLui) pages for information on installing and using the LUI.
-Type (lui-initialize) and (lui-shutdown) to enable and disable it,
-respectively; alternatively set the environment variable LUI.
-
-To run LKB-FOS inside *emacs*, put the following block of lines in the
-file \~/.emacs in your home directory.
-
-    (let ((root (or (getenv "DELPHINHOME") "~/delphin")))
-      (load (format "%s/lkb_fos/emacs/dot.emacs" root) nil t t))
-
-Then, when *emacs* has started up, the following keystrokes will start
-LKB-FOS.
-
-      Meta-x lkb RET
-
-### Features and Enhancements
-
-Porting the LKB to an open source foundation has provided an opportunity
-to make some improvements to its code base. In addition, the use of a
-different underlying Lisp system (SBCL with McCLIM rather than Allegro
-CL and its native CLIM implementation) gives advantages in the areas of
-speed of processing, multilingual support, and visual appearance.
-Improved features include:
-
--   Dialogs: these have been reimplemented to improve their appearance,
-    and a user-friendly file selector dialog has been added.
--   Parser local ambiguity packing: this was previously turned off by
-    default, resulting in even moderately long or ambiguous sentences
-    over-running the chart edge limit. A couple of minor
-    packing/unpacking issues have been resolved and packing is now
-    turned on by default.
--   Multilingual support: SBCL has excellent support for Unicode and
-    McCLIM works well for Unicode output, so LKB-FOS can work with
-    grammars using any language script.
-
-Experienced LKB users might notice further refinements:
-
--   Responsive window resizing (file selector dialogs and parse tree
-    windows reformat their contents when they are resized).
-
--   More informative window titles, able to display any Unicode
-    character.
-
--   Info line in tree windows, showing details of the currently selected
-    tree or tree node.
-
--   Type hierarchy display that includes a target type's ancestors as
-    well as descendants, can be zoomed in and out, and can also show
-    type constraints.
-
--   Much faster GLB computation for large type hierarchies.
-
--   The type hierarchy processing bug described in [LkbBugs](LkbBugs) is
-    fixed.
-
--   Major speed improvements across the whole interface.
-
-LKB-FOS contains all functions of the established version of the LKB
-except for the PSQL and LM packages. These will be added soon. Refer to
-the README file for a more detailed, up-to-date list of bug fixes and
-new features.
-
-### Practical Hints and Tips
-
-Text fields in dialogs do not respond to mouse or trackpad gestures
-(clicking / dragging), but expect keyboard commands using the arrow
-keys, backspace key and standard *emacs* key bindings. Useful commands
-for text fields are:
-
-    Ctrl-space: set mark
-    Meta-B / Meta-F: go backwards / forwards one word
-    Meta-Backspace / Meta-D: delete previous / next word
-
-In addition, the following commands access the OS clipboard:
-
-    Ctrl-C: copy to clipboard the text between cursor and mark
-    Ctrl-X: cut to clipboard the text between cursor and mark
-    Ctrl-V: paste from clipboard at cursor
-    Ctrl-Z: undo the last change
-
-For interactive input, on macOS the *Input Sources* menu can be used to
-switch between language scripts, and the *Keyboard Viewer* provides
-convenient multilingual text entry. For output, the LKB requires a
-Unicode-compatible font. There is no font substitution: all characters
-to be displayed have to be in the selected sans-serif and monospace
-fonts.
-
-Suitable Unicode fonts are DejaVu Sans (attractive, and covering many
-language scripts), Code2000 (less attractive, but with even better
-coverage), or WenQuanYi Zen Hei (reasonably attractive, with full CJK
-coverage). These are not standard macOS fonts, so you will have to
-download them yourself and install them - a suitable location on your
-machine is /opt/X11/share/fonts/TTF/. Once installed, you can use the
-following Unix command to select DejaVu Sans:
-
-    cat > ~/.fonts.conf <<!
-    <?xml version="1.0"?>
-    <fontconfig>
-     <dir>/opt/X11/share/fonts/TTF</dir>
-     <alias>
-     <family>sans-serif</family>
-     <prefer>
-     <family>DejaVu Sans</family>
-     <family>Code2000</family>
-     <family>WenQuanYi Zen Hei</family>
-     </prefer>
-     </alias>
-     <alias>
-     <family>monospace</family>
-     <prefer>
-     <family>DejaVu Sans Mono</family>
-     <family>Code2000</family>
-     <family>WenQuanYi Zen Hei</family>
-     </prefer>
-     </alias>
-    </fontconfig>
-    !
-
-You can verify that DejaVu Sans is selected by running the Unix commands
-
-    fc-match sans
-    fc-match mono
-
-The output of these commands should be
-
-    DejaVuSans.ttf: "DejaVu Sans" "Book"
-    DejaVuSansMono.ttf: "DejaVu Sans Mono" "Book"
-
-You can then start up the LKB and it will use these fonts. Note that if
-you want to input or output non-ASCII characters, you should make sure
-you are using a Unicode *locale* such as en\_US.UTF-8.
-
-### Problems
-
-Unanticipated errors may cause the LKB graphical interface to become
-unresponsive. This is because the underlying Lisp system is expecting
-the user to enter the debugger for that thread. To enter the debugger,
-execute (sb-thread::release-foreground) at the Lisp prompt. You can then
-type backtrace to inspect the context of the error, and Ctrl-D to kill
-the thread. The interface should then start responding again.
-
-If you encounter problems using LKB-FOS, please email the support
-address for the LKB (and other LinGO resources): lingo@delph-in.net.
+If you want to run the full [LOGON](http://www.emmtee.net/) software
+infrastructure, including the LKB, [\[incr
+tsdb()\]](http://www.delph-in.net/itsdb) and associated tools, you
+should use a different virtual machine approach. This is based on
+[Docker](http://www.docker.com). Since Docker VMs are minimal and
+headless, the graphical display needs to be redirected to an X11 server
+(*XQuartz*) on the macOS host. Lluís Padró has kindly created a Linux
+image with all LOGON requirements (which are basically *emacs*, plus
+some X11 and rendering libraries) and a script that takes care of the
+needed display redirections and volume mappings. The
+[download](http://www.cs.upc.edu/~padro/docker-logon.tgz) contains the
+Linux image, the dockerfile to re-create it (not needed, but helpful if
+you want to re-create the image yourself), the script to launch the VM,
+and a README explaining it all. Although this approach works quite well,
+note that the VM session often does not survive if the machine running
+it goes to sleep.
