@@ -19,9 +19,9 @@ These pages are intended to provide documentation for aspects of the LKB
 not covered by the book, including recent developments. The use of a
 wiki forum is intended to enable LKB developers and users alike to
 contribute to the available on-line documentation. If you are new to the
-wiki paradigm, please familiarize yourself with some of the etiquettes
-and formatting guidelines before you start editing pages, create a wiki
-user name for yourself, and register on the server.
+wiki paradigm, please first familiarize yourself with the etiquette and
+formatting guidelines, then create a wiki user name for yourself,
+register on the server, and start editing pages.
 
 # Background
 
@@ -29,69 +29,67 @@ The LKB has been in active use since around 1991, with a substantially
 new version in use from about 1997. These pages include documentation on
 the following topics:
 
--   [LkbCopyright](LkbCopyright): Copyright and Licensing;
+-   [LkbCopyright](LkbCopyright): Copyright and licensing;
 
--   [LkbInstallation](LkbInstallation): Obtaining, Installing and
-    Running the LKB; ([Live CD: Knoppix
-    LKB](http://depts.washington.edu/uwcl/twiki/bin/view.cgi/Main/KnoppixLKB))
+-   [LkbInstallation](LkbInstallation): Obtaining, installing and
+    running the LKB;
 
--   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) Editor;
+-   [LkbEmacs](LkbEmacs): Interfacing the LKB to the emacs(1) editor;
 
 -   [LkbLexDb](/LkbLexDb): Using the lexical database machinery to build
     and maintain large lexicons;
 
+-   [LkbFos](LkbFos): Fully open source version of the LKB with a more
+    modern and user-friendly interface;
+
 -   [LkbTrollet](LkbTrollet): Trollet, a wrapper around LKB providing
-    better multilingual support and a cleaner interface
+    better multilingual support and a cleaner interface;
 
--   [LkbUserGroup](LkbUserGroup): Communication with LKB Developers and
-    Other Users;
+-   [LkbUserGroup](LkbUserGroup): Communication with LKB developers and
+    other users;
 
--   [LkbCourses](LkbCourses): Information on the Use of the LKB in
-    Teaching;
+-   [LkbCourses](LkbCourses): Information on the use of the LKB in
+    teaching;
 
--   [LkbFaq](LkbFaq): Frequently Asked Questions Related to Using the
+-   [LkbFaq](LkbFaq): Frequently Asked Questions related to using the
     LKB;
 
--   [LkbUpdates](LkbUpdates): Changes in Recent Versions of the LKB; and
+-   [LkbWishlist](LkbWishlist): Suggestions/requests for extensions to
+    the LKB;
 
--   [LkbWishlist](LkbWishlist): suggestions/request for extensions to
-    the LKB.
-
--   [LkbBugs](LkbBugs): known issues with incorrect behavior in the LKB.
+-   [LkbBugs](LkbBugs): Known issues with incorrect behavior in the LKB;
 
 -   [LkbConventions](LkbConventions): Conventions followed by many
-    grammar writers.
+    grammar writers;
 
 -   [LkbGeneration](LkbGeneration): Information and notes on generating
-    with the LKB
+    with the LKB; and
 
--   [Lexical Type Database](LkbLtdb): A web interface to the lexicon
-    (and treebanks). Thia is an add-on to the main LKB.
+-   [Lexical Type Database](LkbLtdb): Web interface to the lexicon (and
+    treebanks) - an add-on to the main LKB.
 
-Other pages can be found by entering Lkb in the wiki search box. Please
-check this site regularly to see the LKB wiki grow. Or, if you are a
-knowledgeable LKB user, consider some volunteer work in creating
+Other pages can be found by entering 'Lkb' in the wiki search box.
+Please check this site regularly to see the LKB wiki grow. Or, if you
+are a knowledgeable LKB user, consider some volunteer work in creating
 up-to-date on-line documentation.
 
 # Grammars
 
 Small sample grammars are downloadable as described in
-[LkbInstallation](LkbInstallation). Larger scale resources which may be
+[LkbInstallation](LkbInstallation). Larger scale resources which are
 freely downloadable include:
 
 -   The [Matrix](http://www.delph-in.net/matrix/): a starter kit for
     developing HPSG grammars.
 
--   The [English Resource Grammar](http://www.delph-in.net/erg/) (ERG).
-    Note that it requires at least 500 MBytes of RAM to run with the
-    LKB. The latest version of the ERG may require the latest version of
-    the LKB and not run on earlier versions.
+-   The [English Resource Grammar](http://www.delph-in.net/erg/) (ERG):
+    a large-scale HPSG of English.
 
 -   The [JACY](http://www.delph-in.net/jacy/) grammar: a broad-coverage
     HPSG implementation for Japanese.
 
 -   The [Modern Greek Resource Grammar](http://www.delph-in.net/mgrg/):
-    a medium-size grammar at this point (August 2005).
+    a medium-size grammar of Greek.
 
 # Projects
 
@@ -104,7 +102,7 @@ Projects which have made extensive use of the LKB include:
 -   [Korean Resource
     Grammar](http://web.khu.ac.kr/~jongbok/projects/krg.html)
 
--   [COGENT](http://www.informatics.susx.ac.uk/research/nlp/cogent/)
+-   [COGENT](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=GR/S24497/01)
 
 -   [Robust Semantic Interpretation
     (ROSIE)](http://www.hcrc.ed.ac.uk/stanford/project-data2.cgi?datafile=data-28-03-03.tab&project=6)
@@ -135,7 +133,7 @@ sources, including:
     Telephone Corporation (through joint research with CSLI);
 
 -   Engineering and Physical Sciences Research Council (EPSRC, UK).
-    COGENT: Controlled generation of text and [SciBorg](/SciBorg):
+    COGENT: Controlled Generation of Text, and [SciBorg](/SciBorg):
     Extracting the Science from Scientific Publications;
 
 -   The Norwegian Research Council through the LOGON initiative;
