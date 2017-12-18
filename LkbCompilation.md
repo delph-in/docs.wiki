@@ -1,19 +1,18 @@
 # Overview
 
-This page details the procedure for compiling LKB source code in Franz
-Allegro Common Lisp with CLIM. To be able to do this, you will need to
-buy a license from Franz Inc. Using a range of other Common Lisp
-implementations is possible too (see the list on the
-[LkbInstallation](LkbInstallation) page), but in those cases the
-'native' graphical user interface will not be available. However, you
-may be able to use the non-CLIM Linguistic User Interface
-([LkbLui](LkbLui)) to get graphics capabilities in these Lisp
-implementations.
+Below are instructions for compiling LKB source code in Franz Allegro
+Common Lisp with Allegro CLIM. To be able to do this, you will need to
+buy a license from Franz Inc. The LKB may also be compiled in other
+Common Lisp implementations (see the section on open source Lisps
+below), but to get a 'native' graphical user interface requires a
+substitute for Allegro CLIM, such as McCLIM. In the absence of the
+latter, you may be able to use the non-CLIM Linguistic User Interface
+([LkbLui](LkbLui)) to get graphics capabilities.
 
 When compiling the LKB in a Lisp without CLIM, the system will operate
-in what is called *tty* mode, an ASCII-only environment that still
-allows access to most basic functionality. See the [LkbTty](/LkbTty)
-page for more information on *tty* mode.
+in what is called *tty* mode, a command-line based environment that
+still allows access to most basic functionality. See the
+[LkbTty](/LkbTty) page for more information on *tty* mode.
 
 # Building the LKB in Allegro CL
 
@@ -99,11 +98,10 @@ development image.
 
 # Open Source Lisps and McCLIM
 
-A fully open source version of the LKB is under development, which uses
-SBCL and McCLIM, both of which are open source. At present this version
-only runs on macOS, but it will eventually run on other platforms. See
-the [LkbMacintosh](LkbMacintosh) page for the current status of this
-version.
+A fully open source version of the LKB is available, which uses SBCL and
+McCLIM, both of which are open source. Pre-built binaries are available
+for Linux and macOS. See the [LkbFos](LkbFos) page for the current
+status of this version.
 
 # Public Source Code Repository
 
