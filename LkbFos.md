@@ -35,9 +35,9 @@ the file. *Aquamacs* <http://aquamacs.org> works well for running
 LKB-FOS as a process inside *emacs*.
 
 On Linux, LKB-FOS requires the Unix application *xclip*, which is not
-installed by default in all Linux distributions. To download and install
-it, run the following command sudo aptitude install clip. The LKB-FOS
-binary for Linux is lkb.linux\_x86\_64.
+installed by default in all Linux distributions. In Ubuntu, to download
+and install it you can run the command sudo apt-get install xclip. The
+LKB-FOS binary for Linux is lkb.linux\_x86\_64.
 
 LKB-FOS supports the Linguistic User Interface (LUI): see the
 [LkbLui](LkbLui) pages for information on installing and using the LUI.
