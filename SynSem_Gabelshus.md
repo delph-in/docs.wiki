@@ -10,25 +10,36 @@ in Oslo.
 
 # Participants
 
-|                |            |              |                |               |                 |
-|----------------|------------|--------------|----------------|---------------|-----------------|
-| **Name**       | **At OSL** | **From OSL** | **First Meal** | **Last Meal** | **Preferences** |
-| Johan Bos      |            |              |                |               |                 |
-| Gosse Bouma    |            |              |                |               |                 |
-| Marie Candito  |            |              |                |               |                 |
-| Dan Flickinger |            |              |                |               |                 |
-| Jan Hajic      |            |              |                |               |                 |
-| Dag Haug       |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
-|                |            |              |                |               |                 |
+|                     |            |              |                |               |                 |
+|---------------------|------------|--------------|----------------|---------------|-----------------|
+| **Name**            | **At OSL** | **From OSL** | **First Meal** | **Last Meal** | **Preferences** |
+| Johan Bos           |            |              |                |               |                 |
+| Gosse Bouma         |            |              |                |               |                 |
+| Marie Candito       |            |              |                |               |                 |
+| Dan Flickinger      |            |              |                |               |                 |
+| Matthew Gotham      |            |              |                |               |                 |
+| Jan Hajic           |            |              |                |               |                 |
+| Dag Haug            |            |              |                |               |                 |
+| Matt Lamm           |            |              |                |               |                 |
+| Marie de Marneffe   |            |              |                |               |                 |
+| Joakim Nivre        |            |              |                |               |                 |
+| Stephan Oepen       |            |              |                |               |                 |
+| Adam Przepiórkowski |            |              |                |               |                 |
+| Siva Reddy          |            |              |                |               |                 |
+| Djamé Seddah        |            |              |                |               |                 |
+| Sebastian Schuster  |            |              |                |               |                 |
+| Dan Zeman           |            |              |                |               |                 |
+| Lilja Øvrelid       |            |              |                |               |                 |
+
+# Logistics
+
+Participants are expected to make their own travel arrangements to Oslo
+and submit transportation receipts for reimbursement upon completion of
+the meeting. [SynSem](SynSem) has earmarked up to EUR 1000 per
+participant traveling from outside Europe and up to EUR 400 per
+participant from within Europe; in case you find it impossible to make
+travel arrangements to Oslo within these limits, please make contact
+with Dag and Stephan as soon as possible. Accomodation and meals while
+in Oslo will be covered by [SynSem](SynSem) directly.
+
+# Programme
