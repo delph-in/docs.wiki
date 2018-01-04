@@ -493,6 +493,19 @@ nominative-nominative case marking for copula verbs), you can select the
 option *case unspecified*. You can then specify the case marking on
 subject and object using 'features'.
 
+For verbs that will undergo nominalization, choose "case unspecified"
+and then constrain the output of the morphological rule associated with
+nominalization appropriately.
+
+For verbs that will take clausal complements, you have three options: \*
+Choose case unspecified and use the Feature button to constrain subject
+or object case, where appropriate. \* Choose normal case marking. This
+will only work for verbs taking nominalized complements, since only they
+will have case. \* Specify the subject case but not the object case. It
+is expected that the subject case will be the same as for other verbs in
+most cases. Object case will not be appropriate for non-nominalized
+clausal complements.
+
 Argument structure is obligatory for all verb classes.
 
 ### Stems
