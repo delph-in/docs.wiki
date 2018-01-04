@@ -14,22 +14,22 @@ in Oslo.
 |---------------------|------------|--------------|----------------|---------------|-----------------|
 | **Name**            | **At OSL** | **From OSL** | **First Meal** | **Last Meal** | **Preferences** |
 | Johan Bos           |            |              |                |               |                 |
-| Gosse Bouma         |            |              |                |               |                 |
+| Gosse Bouma         | —          | —            |                |               |                 |
 | Marie Candito       |            |              |                |               |                 |
-| Dan Flickinger      |            |              |                |               |                 |
-| Matthew Gotham      |            |              |                |               |                 |
+| Dan Flickinger      | —          | —            |                |               |                 |
+| Matthew Gotham      | —          | —            |                |               |                 |
 | Jan Hajic           |            |              |                |               |                 |
-| Dag Haug            |            |              |                |               |                 |
+| Dag Haug            | —          | —            |                |               |                 |
 | Matt Lamm           |            |              |                |               |                 |
 | Marie de Marneffe   |            |              |                |               |                 |
 | Joakim Nivre        |            |              |                |               |                 |
-| Stephan Oepen       |            |              |                |               |                 |
-| Adam Przepiórkowski |            |              |                |               |                 |
+| Stephan Oepen       | —          | —            |                |               | seafood allergy |
+| Adam Przepiórkowski | —          | —            |                |               |                 |
 | Siva Reddy          |            |              |                |               |                 |
 | Djamé Seddah        |            |              |                |               |                 |
 | Sebastian Schuster  |            |              |                |               |                 |
 | Dan Zeman           |            |              |                |               |                 |
-| Lilja Øvrelid       |            |              |                |               |                 |
+| Lilja Øvrelid       | —          | —            |                |               |                 |
 
 # Logistics
 
@@ -43,3 +43,11 @@ with Dag and Stephan as soon as possible. Accomodation and meals while
 in Oslo will be covered by [SynSem](SynSem) directly.
 
 # Programme
+
+We expect to prepare the programme collectively, with presentation (or
+maybe demonstration) and discussion slots as obvious building blocks.
+All participants are invited to (though not required) to present on
+their ongoing work, possibly in collaborating teams (e.g. Dag and
+Matthew on glue semantics for UD). In a first instance, we welcome
+suggestions for programme elements (of any type, not limited to the
+above examples), which we will collect incrementally.
