@@ -6,10 +6,11 @@ Universal Dependencies (UD), to discuss meaning construction on top of
 UD syntax. The meeting will be held from Monday, March 19, to Wednesday,
 March 21, 2018, at [Hotel
 Gabelshus](https://www.nordicchoicehotels.no/hotell/norge/oslo/clarion-collection-hotel-gabelshus/?gclid=EAIaIQobChMIofbQ5_G72AIVHYuyCh3UpQKcEAAYASAAEgKUnfD_BwE)
-in Oslo. We expect to start the programme on Monday morning, i.e.
-encourage everyone to travel to Oslo on Sunday already; on Wednesday, we
-will wrap up the meeting at lunch time (say 13:00), so that for most
-people it should be possible to still catch flights back home that day.
+in Oslo. We expect to start the programme on Monday morning after
+breakfast, i.e. encourage everyone to travel to Oslo on Sunday already;
+on Wednesday, we will wrap up the meeting at lunch time (say 13:00), so
+that for most people it should be possible to still catch flights back
+home that day.
 
 # Participants
 
