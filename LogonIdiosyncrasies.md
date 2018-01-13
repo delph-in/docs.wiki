@@ -87,7 +87,7 @@ start-up file:
 
 However, note that the various LOGON batch processing scripts (see the
 [LogonProcessing](LogonProcessing) page for details) will adjust the
-skeleton directory appropriately, i.e. reflecting the choise of grammar
+skeleton directory appropriately, i.e. reflecting the choice of grammar
 or language pair.
 
 # Language Modeling and MRS Ranking
