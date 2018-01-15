@@ -14,26 +14,26 @@ home that day.
 
 # Participants
 
-|                     |            |              |                |               |                 |
-|---------------------|------------|--------------|----------------|---------------|-----------------|
-| **Name**            | **At OSL** | **From OSL** | **First Meal** | **Last Meal** | **Preferences** |
-| Johan Bos           |            |              |                |               |                 |
-| Gosse Bouma         | —          | —            |                |               |                 |
-| Marie Candito       |            |              |                |               |                 |
-| Dan Flickinger      | —          | —            |                |               |                 |
-| Matthew Gotham      | —          | —            |                |               |                 |
-| Jan Hajic           |            |              |                |               |                 |
-| Dag Haug            | —          | —            |                |               |                 |
-| Matt Lamm           |            |              |                |               |                 |
-| Marie de Marneffe   |            |              |                |               |                 |
-| Joakim Nivre        |            |              |                |               |                 |
-| Stephan Oepen       | —          | —            |                |               | seafood allergy |
-| Adam Przepiórkowski | —          | —            |                |               |                 |
-| Siva Reddy          |            |              |                |               |                 |
-| Djamé Seddah        |            |              |                |               |                 |
-| Sebastian Schuster  |            |              |                |               |                 |
-| Dan Zeman           |            |              |                |               |                 |
-| Lilja Øvrelid       | —          | —            |                |               |                 |
+|                     |                       |                         |                |               |                 |
+|---------------------|-----------------------|-------------------------|----------------|---------------|-----------------|
+| **Name**            | **At OSL**            | **From OSL**            | **First Meal** | **Last Meal** | **Preferences** |
+| Johan Bos           |                       |                         |                |               |                 |
+| Gosse Bouma         | —                     | —                       |                |               |                 |
+| Marie Candito       |                       |                         |                |               |                 |
+| Dan Flickinger      | —                     | —                       |                |               |                 |
+| Matthew Gotham      | —                     | —                       |                |               |                 |
+| Jan Hajic           |                       |                         |                |               |                 |
+| Dag Haug            | —                     | —                       |                |               |                 |
+| Matt Lamm           |                       |                         |                |               |                 |
+| Marie de Marneffe   | Sunday, 14:00         | Thursday                |                |               |                 |
+| Joakim Nivre        | Sunday, 15:00 (SK867) | Thursday, 17:50 (SK884) |                |               |                 |
+| Stephan Oepen       | —                     | —                       |                |               | seafood allergy |
+| Adam Przepiórkowski | —                     | —                       |                |               |                 |
+| Siva Reddy          |                       |                         |                |               |                 |
+| Djamé Seddah        |                       |                         |                |               |                 |
+| Sebastian Schuster  |                       |                         |                |               |                 |
+| Dan Zeman           |                       |                         |                |               |                 |
+| Lilja Øvrelid       | —                     | —                       |                |               |                 |
 
 # Logistics
 
@@ -55,3 +55,9 @@ their ongoing work, possibly in collaborating teams (e.g. Dag and
 Matthew on glue semantics for UD). In a first instance, we welcome
 suggestions for programme elements (of any type, not limited to the
 above examples), which we will collect incrementally.
+
+-   universal semantic tagging (a sort of POS-tagging for semanticist)
+    \[johan\]
+-   the groningen parallel meaning bank \[johan\]
+-   working towards ‘standards’ in symbolic meaning representations
+    \[johan\]
