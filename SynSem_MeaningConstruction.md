@@ -25,7 +25,7 @@ home that day.
 | Jan Hajic           |                       |                         |                |               |                 |
 | Dag Haug            | —                     | —                       |                |               |                 |
 | Matt Lamm           |                       |                         |                |               |                 |
-| Marie de Marneffe   | Sunday, 14:00         | Thursday                |                |               |                 |
+| Marie de Marneffe   | Sunday, 14:00         | Thursday, 17:55         |                |               |                 |
 | Joakim Nivre        | Sunday, 15:00 (SK867) | Thursday, 17:50 (SK884) |                |               |                 |
 | Stephan Oepen       | —                     | —                       |                |               | seafood allergy |
 | Adam Przepiórkowski | —                     | —                       |                |               |                 |
