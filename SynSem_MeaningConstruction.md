@@ -2,9 +2,9 @@
 
 The [SynSem](SynSem) research group at the Oslo Center for Advanced
 Study (CAS) holds a working meeting with parts of the (enhanced)
-Universal Dependencies (UD), to discuss meaning construction on top of
-UD syntax. The meeting will be held from Monday, March 19, to Wednesday,
-March 21, 2018, at [Hotel
+Universal Dependencies (UD) initiative, to discuss meaning construction
+on top of UD syntax. The meeting will be held from Monday, March 19, to
+Wednesday, March 21, 2018, at [Hotel
 Gabelshus](https://www.nordicchoicehotels.no/hotell/norge/oslo/clarion-collection-hotel-gabelshus/?gclid=EAIaIQobChMIofbQ5_G72AIVHYuyCh3UpQKcEAAYASAAEgKUnfD_BwE)
 in Oslo. We expect to start the programme on Monday morning after
 breakfast, i.e. encourage everyone to travel to Oslo on Sunday already;
