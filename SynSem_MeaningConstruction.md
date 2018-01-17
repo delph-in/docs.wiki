@@ -30,6 +30,7 @@ home that day.
 | Stephan Oepen       | —                     | —                       |                |               | seafood allergy |
 | Adam Przepiórkowski | —                     | —                       |                |               |                 |
 | Siva Reddy          |                       |                         |                |               |                 |
+| Vijay Saraswat      |                       |                         |                |               |                 |
 | Djamé Seddah        |                       |                         |                |               |                 |
 | Sebastian Schuster  |                       |                         |                |               |                 |
 | Dan Zeman           |                       |                         |                |               |                 |
