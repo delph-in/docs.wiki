@@ -14,27 +14,27 @@ home that day.
 
 # Participants
 
-|                     |                       |                         |                |               |                 |
-|---------------------|-----------------------|-------------------------|----------------|---------------|-----------------|
-| **Name**            | **At OSL**            | **From OSL**            | **First Meal** | **Last Meal** | **Preferences** |
-| Johan Bos           |                       |                         |                |               |                 |
-| Gosse Bouma         | —                     | —                       |                |               |                 |
-| Marie Candito       |                       |                         |                |               |                 |
-| Dan Flickinger      | —                     | —                       |                |               |                 |
-| Matthew Gotham      | —                     | —                       |                |               |                 |
-| Jan Hajic           |                       |                         |                |               |                 |
-| Dag Haug            | —                     | —                       |                |               |                 |
-| Matt Lamm           |                       |                         |                |               |                 |
-| Marie de Marneffe   | Sunday, 14:00         | Thursday, 17:55         |                |               |                 |
-| Joakim Nivre        | Sunday, 15:00 (SK867) | Thursday, 17:50 (SK884) |                |               |                 |
-| Stephan Oepen       | —                     | —                       |                |               | seafood allergy |
-| Adam Przepiórkowski | —                     | —                       |                |               |                 |
-| Siva Reddy          |                       |                         |                |               |                 |
-| Vijay Saraswat      |                       |                         |                |               |                 |
-| Djamé Seddah        |                       |                         |                |               |                 |
-| Sebastian Schuster  |                       |                         |                |               |                 |
-| Dan Zeman           |                       |                         |                |               |                 |
-| Lilja Øvrelid       | —                     | —                       |                |               |                 |
+|                     |                        |                           |                |               |                 |
+|---------------------|------------------------|---------------------------|----------------|---------------|-----------------|
+| **Name**            | **At OSL**             | **From OSL**              | **First Meal** | **Last Meal** | **Preferences** |
+| Johan Bos           |                        |                           |                |               |                 |
+| Gosse Bouma         | —                      | —                         |                |               |                 |
+| Marie Candito       | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
+| Dan Flickinger      | —                      | —                         |                |               |                 |
+| Matthew Gotham      | —                      | —                         |                |               |                 |
+| Jan Hajic           |                        |                           |                |               |                 |
+| Dag Haug            | —                      | —                         |                |               |                 |
+| Matt Lamm           |                        |                           |                |               |                 |
+| Marie de Marneffe   | Sunday, 14:00          | Thursday, 17:55           |                |               |                 |
+| Joakim Nivre        | Sunday, 15:00 (SK867)  | Thursday, 17:50 (SK884)   |                |               |                 |
+| Stephan Oepen       | —                      | —                         |                |               | seafood allergy |
+| Adam Przepiórkowski | —                      | —                         |                |               |                 |
+| Siva Reddy          |                        |                           |                |               |                 |
+| Vijay Saraswat      |                        |                           |                |               |                 |
+| Djamé Seddah        |                        |                           |                |               |                 |
+| Sebastian Schuster  | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
+| Dan Zeman           |                        |                           |                |               |                 |
+| Lilja Øvrelid       | —                      | —                         |                |               |                 |
 
 # Logistics
 
