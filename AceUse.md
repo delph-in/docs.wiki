@@ -44,3 +44,19 @@ Pipe parse output into generation:
 This produces the compiled grammar.
 
     $ ace -G grammar.dat -g path-to/config.tdl
+
+When you compile a grammar, ace gives you a brief summary:
+
+    2057 types (601 glb), 16751 lexemes, 63 rules, 12 orules, 52 instances, 22622 strings, 168 features
+
+These refer to (FCB thinks):
+
+|           |                          |                                                  |
+|-----------|--------------------------|--------------------------------------------------|
+| types     | number of non-leaf types | of which X are created by ace as glbs            |
+| lexemes   | lexical items            |                                                  |
+| rules     | grammar rules            |                                                  |
+| orules    | inflectional rules       | ?both with and without orthographic effect       |
+| instances | ???                      | everything else: roots, chart-mapping rules, ??? |
+| string    | distinct strings         |                                                  |
+| features  | distinct features        |                                                  |
