@@ -21,11 +21,19 @@ more like a modifier of the possessum. Ancient Greek is an example of
 this kind of language. As seen below, the possessum can take an article
 irrespective of whether or not the possessor appears:
 
-he: \[ toû patros \] oikia the.F.SG.NOM \[ the.M.SG.GEN father(M).SG.GEN
-\] house(F)Sg.NOM the father's house \[gre\]
+he: \[ toû patros \] oikia
+
+the.F.SG.NOM \[ the.M.SG.GEN father(M).SG.GEN \] house(F)Sg.NOM
+
+'the father's house' \[gre\]
 
 Modifier-like possessors are also able to appear in varying orders
 relative to other modifiers.
 
 **NB: if you don't have data that suggests one analysis over another,
 the specifier-like analysis is a recommended default.**
+
+**The specifier/modifier distinction in possessor pronouns:**
+
+Like full NP possessors, possessor pronouns can also act either like
+specifiers or modifiers.
