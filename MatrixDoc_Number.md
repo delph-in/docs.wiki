@@ -22,7 +22,7 @@ The full reference and .bib entry can be found
 # Options
 
 On the
-[Number](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=number)
+[Number](http://matrix.ling.washington.edu/customize/matrix.cgi?subpage=number)
 page in Matrix Customization you are asked to describe number marking in
 your language (e.g. singular, dual, plural). This can be defined as a
 hierarchy. The number library allows you to specify the range of values
