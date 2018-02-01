@@ -2,18 +2,19 @@
 
 # Introduction
 
-This document presents background information on the Grammar Matrix
-Customization System (Bender et al., 2002; Bender and Flickinger, 2005;
-Bender et al., 2010). As more phenomena are added to the system, filling
-out the questionnaire becomes a less and less trivial task. In addition,
-the system allows users to create more complex grammars increasing the
-necessary effort to require a good understanding of the grammar. This
-documentation is intended to reduce these efforts and thereby facilitate
-the grammar engineering start-up process. It is a first stab at
-providing feedback to users of the customization system. Several
-researchers have contributed to the development of the LinGO Grammar
-Matrix Customization System: *we* and *us* in this document refers to
-the grammar matrix developers.
+This document presents background information on the [Grammar Matrix
+Customization
+System](http://matrix.ling.washington.edu/customize/matrix.cgi) (Bender
+et al., 2002; Bender and Flickinger, 2005; Bender et al., 2010). As more
+phenomena are added to the system, filling out the questionnaire becomes
+a less and less trivial task. In addition, the system allows users to
+create more complex grammars increasing the necessary effort to require
+a good understanding of the grammar. This documentation is intended to
+reduce these efforts and thereby facilitate the grammar engineering
+start-up process. It is a first stab at providing feedback to users of
+the customization system. Several researchers have contributed to the
+development of the LinGO Grammar Matrix Customization System: *we* and
+*us* in this document refers to the grammar matrix developers.
 
 # Developers and contact
 
