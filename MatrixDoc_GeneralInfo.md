@@ -4,7 +4,7 @@
 
 This document provides background information on how to fill out the
 [General Information
-page](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=general)
+page](http://matrix.ling.washington.edu/customize/matrix.cgi?subpage=general)
 of the customization system.
 
 # Options
