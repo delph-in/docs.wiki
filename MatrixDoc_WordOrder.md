@@ -22,7 +22,7 @@ implementations is Fokkens (2010). The full reference can be found
 # Word Order Options
 
 This section provides basic guidelines to help users fill out the [Word
-Order](http://www.delph-in.net/matrix/customize/matrix.cgi?subpage=word-order)
+Order](http://matrix.ling.washington.edu/customize/matrix.cgi?subpage=word-order)
 page of the customization system.
 
 ## Pattern of basic main clause word order
