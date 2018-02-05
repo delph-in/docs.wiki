@@ -2,19 +2,18 @@
 
 A new, fully open source version of the LKB ('LKB-FOS' for short) is
 currently under development. This is based on the version of the LKB
-that has been developed over the past several years in Allegro CL, but
-with the major difference that it is not dependent on any proprietary
-compilers, runtime environments or code libraries. At present, the code
-is very fluid, so the changes to the source code required for this
-version have not yet been committed to the main DELPH-IN code
-repository. Until that happens, pre-built binaries for macOS and Linux
-can be downloaded from
+that has been developed over the past several years in Franz Allegro CL,
+but with the major difference that it is not dependent on any
+proprietary compilers, runtime environments or code libraries. At
+present, the code is very fluid, so the changes to the source code
+required for this version have not yet been committed to the main
+DELPH-IN code repository. Until that happens, pre-built binaries for
+macOS and Linux can be downloaded from
 [lkb\_fos.tgz](http://users.sussex.ac.uk/~johnca/lkb_fos.tgz).
 
 LKB-FOS has been developed using the tools and libraries *SBCL*,
-*McCLIM*, and *SLIME* (replacing Franz Allegro CL, Allegro CLIM, and
-Franz ELI). See the following sections for installation and usage
-instructions.
+*McCLIM* and *SLIME* (replacing Franz Allegro CL, CLIM and ELI). See the
+following sections for installation and usage instructions.
 
 # LKB-FOS on macOS and Linux
 
@@ -24,7 +23,8 @@ inside your directory $DELPHINHOME, which will create a new directory
 $DELPHINHOME/lkb\_fos. Note that on macOS, for the environment variable
 DELPHINHOME to be correctly set when you start *emacs* or the LKB by
 double clicking, you should set this variable in your \~/.bash\_profile
-file, not in \~/.bashrc.
+file, not in \~/.bashrc. If you use the pre-built binary version of
+LKB-FOS, you do not need to install SBCL, McCLIM or SLIME.
 
 On macOS, LKB-FOS requires the open source application *XQuartz*. If you
 don't already have *XQuartz*, download it from <https://www.xquartz.org>
@@ -42,7 +42,8 @@ LKB-FOS binary for Linux is lkb.linux\_x86\_64.
 LKB-FOS supports the Linguistic User Interface (LUI): see the
 [LkbLui](LkbLui) pages for information on installing and using the LUI.
 Type (lui-initialize) and (lui-shutdown) to enable and disable it,
-respectively; alternatively set the environment variable LUI.
+respectively; alternatively set the environment variable LUI. The LUI
+executable is expected to be on the user's PATH.
 
 To run LKB-FOS inside *emacs*, put the following block of lines in the
 file \~/.emacs in your home directory.
