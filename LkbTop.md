@@ -63,14 +63,14 @@ the following topics:
     grammar writers;
 
 -   [LkbGeneration](LkbGeneration): Information and notes on generating
-    with the LKB; and
+    with the LKB;
 
 -   [Lexical Type Database](LkbLtdb): Web interface to the lexicon (and
-    treebanks) - an add-on to the main LKB.
+    treebanks) - an add-on to the main LKB; and
 
 -   [GrammarEngineeringFaq](/GrammarEngineeringFaq): Frequently Asked
     Questions about grammar engineering with the LKB and the Grammar
-    Matrix
+    Matrix.
 
 Other pages can be found by entering 'Lkb' in the wiki search box.
 Please check this site regularly to see the LKB wiki grow. Or, if you
@@ -101,7 +101,7 @@ Projects which have made extensive use of the LKB include:
 
 -   [LOGON](http://www.emmtee.net/)
 
--   [SciBorg](http://www.sciborg.org.uk)
+-   [SciBorg](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/C010035/1)
 
 -   [Korean Resource
     Grammar](http://web.khu.ac.kr/~jongbok/projects/krg.html)
@@ -113,7 +113,7 @@ Projects which have made extensive use of the LKB include:
 
 -   [DeepThought](http://www.project-deepthought.net/)
 
--   [!VerbMobil](http://verbmobil.dfki.de/)
+-   [VerbMobil](http://verbmobil.dfki.de/)
 
 -   ACQUILEX I and II
 
@@ -137,8 +137,8 @@ sources, including:
     Telephone Corporation (through joint research with CSLI);
 
 -   Engineering and Physical Sciences Research Council (EPSRC, UK).
-    COGENT: Controlled Generation of Text, and [SciBorg](/SciBorg):
-    Extracting the Science from Scientific Publications;
+    COGENT: Controlled Generation of Text, and SciBorg: Extracting the
+    Science from Scientific Publications;
 
 -   The Norwegian Research Council through the LOGON initiative;
 
