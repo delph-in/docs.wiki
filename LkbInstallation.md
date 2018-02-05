@@ -52,7 +52,7 @@ at http://lingo.delph-in.net/builds/2004-09-17/. There are no newer
 binary versions due to unresolved licensing issues.
 
 For macOS there are two main alternatives, outlined on the
-[LkbMacinotsh](/LkbMacinotsh) page. One is to run the new, fully open
+[LkbMacintosh](LkbMacintosh) page. One is to run the new, fully open
 source version of the LKB ('LKB-FOS'); see the [LkbFos](LkbFos) page for
 details. Another is to run a Linux version of the LKB in a virtual
 machine.
@@ -310,7 +310,7 @@ The main development environment for the LKB is
 has been in Allegro CL on Linux, but the code will likely compile with
 ease on other platforms for which Allegro CL and CLIM are available.
 Most current development targets Allegro CL versions 8.0 and 7.0
-primarily, but older versions back to, at least, Allegro CL and CLIM 5.0
+primarily, but older versions back to, at least, Allegro CL version 5.0
 should still work. The current LKB user interface is built atop CLIM
 (the Common-Lisp Interface Manager), such that graphical interactions
 and visualization will only be available with Allegro CLIM; there is
@@ -336,12 +336,13 @@ developers. These free, open source Lisp implementations typically vary
 in which features are available on which platforms (e.g. native code
 compilation, Unicode support, multi-threading, or socket support), and
 users may need to experiment a little. The LKB provides a non-graphical
-mode of interactions (called *tty mode*; see the [LkbTty](/LkbTty) page)
-that enables basic grammar writing or deployment of an existing grammar.
-Also, there is experimental support to provide graphical tools without
-CLIM for select platforms; see the [LkbLui](LkbLui) pages. For
-instructions on compiling the LKB source code, please see the
-[LkbCompilation](LkbCompilation) pages.
+mode of interactions (called *tty mode*; see the
+[GeFaqLispPromptTips](GeFaqLispPromptTips) page) that enables basic
+grammar writing or deployment of an existing grammar. Also, there is
+experimental support to provide graphical tools without CLIM for select
+platforms; see the [LkbLui](LkbLui) pages. For instructions on compiling
+the LKB source code, please see the [LkbCompilation](LkbCompilation)
+pages.
 
 # Further Pointers
 
@@ -437,9 +438,9 @@ This can be iterated for each missing .so error.
 
 ## uming font problem
 
-There is a problem with CLIM and the Chinese Unicode
-[TrueType](/TrueType) font collection "AR PL UMing". The font does not
-return one of its x-properties correctly, and that causes CLIM to crash.
+There is a problem with CLIM and the Chinese Unicode TrueType font
+collection "AR PL UMing". The font does not return one of its
+x-properties correctly, and that causes CLIM to crash.
 
 Removing ttf-arphic-uming is the easiest solution.
 
