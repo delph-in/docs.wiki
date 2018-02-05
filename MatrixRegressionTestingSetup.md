@@ -98,7 +98,6 @@ on your system, and the proper branch if applicable) (also, make sure to
 reload your \~/.bashrc by either logging out/in, restarting your
 terminal, or source \~/.bashrc:
 
-    export CUSTOMIZATIONROOT=~/delphin/matrix/trunk/gmcs # gmcs for the branch you’re working on
     export ACEROOT=~/delphin/ace/ # directory containing ACE binary
     export DELPHINHOME=~/delphin # installation location for DELPHIN stuff
     export LUI=yzlui # Set yzlui to be the default LUI for the LKB
@@ -130,4 +129,11 @@ directory (e.g. \~/delphin/matrix/trunk/ )
 ([MatrixRegressionTesting](MatrixRegressionTesting)):
 
     cd ~/delphin/matrix/trunk/
-    python matrix.py -C gmcs/ r
+    python matrix.py r
+
+By default, this will run the regression tests using the customization
+system under the current directory (\~/delphin/matrix/trunk/gmcs in this
+example). You can also override the default to use a different
+customization system installation, either by using the -C argument (e.g.
+python matrix.py -C gmcs/ r) or by setting the CUSTOMIZATIONROOT
+environment variable.
