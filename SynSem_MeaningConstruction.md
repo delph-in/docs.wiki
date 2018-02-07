@@ -59,6 +59,16 @@ above examples), which we will collect incrementally.
 
 -   universal semantic tagging (a sort of POS-tagging for semanticist)
     \[johan\]
+
 -   the groningen parallel meaning bank \[johan\]
+
 -   working towards ‘standards’ in symbolic meaning representations
     \[johan\]
+
+-   getting a corpus together that reflects some of the real-world
+    challenges of deep understanding of professional level text
+    \[vijay\]
+
+-   Glue Semantics for Universal Dependencies \[dag & matthew\]
+
+-   Holes in the MRS Composition Algebra \[dan & stephan\]
