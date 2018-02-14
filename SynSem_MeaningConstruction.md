@@ -17,7 +17,7 @@ home that day.
 |                     |                        |                           |                |               |                 |
 |---------------------|------------------------|---------------------------|----------------|---------------|-----------------|
 | **Name**            | **At OSL**             | **From OSL**              | **First Meal** | **Last Meal** | **Preferences** |
-| Johan Bos           |                        |                           |                |               |                 |
+| Johan Bos           | Sunday, 18:20          | Wednesday, 17:00          |                |               |                 |
 | Gosse Bouma         | —                      | —                         |                |               |                 |
 | Marie Candito       | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
 | Dan Flickinger      | —                      | —                         |                |               |                 |
