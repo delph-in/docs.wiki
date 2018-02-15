@@ -9,57 +9,61 @@ possessor pronoun) indicated.
 
 #### Examples of possessive strategies:
 
--   Neither argument may be a pronoun:
+**Case 1: Neither argument may be a pronoun:**
 
-English ('s-possessive) the cat's paw \*I's paw
+English ('s-possessive)
 
--   The possessor can be a pronoun, but the pronoun is not distinct from
-    non-possessive pronouns:
+|     |       |     |
+|-----|-------|-----|
+| the | cat's | paw |
+
+|       |     |
+|-------|-----|
+| \*I's | paw |
+
+**Case 2: The possessor can be a pronoun, but the pronoun is not
+distinct from non-possessive pronouns:**
 
 Japanese (possessor marked by a clitic)
 
-|         |      |      |
-|---------|------|------|
-| sensee  | no   | hon  |
-| teacher | POSS | book |
+|                      |      |      |
+|----------------------|------|------|
+| sensee               | no   | hon  |
+| teacher              | POSS | book |
+| ‘the teacher's book’ |      |      |
 
-‘the teacher's book’
-
-|         |      |        |
-|---------|------|--------|
-| watashi | no   | ofisu  |
-| 1SG     | POSS | office |
-
-‘my office’
+|             |      |        |
+|-------------|------|--------|
+| watashi     | no   | ofisu  |
+| 1SG         | POSS | office |
+| ‘my office’ |      |        |
 
 \[Nazikian, F., Hudson, M. (2014). Modern Japanese Grammar. London:
 Routledge.\]
 
--   Fijian (possessum marked by adposition; possessor unmarked)
+Fijian (possessum marked by adposition; possessor unmarked)a
 
-|     |          |      |
-|-----|----------|------|
-| a   | mata-i   | Jone |
-| a   | eye-POSS | John |
+|              |          |      |
+|--------------|----------|------|
+| a            | mata-i   | Jone |
+| a            | eye-POSS | John |
+| ‘John’s eye’ |          |      |
 
-‘John’s eye’
-
-|     |           |          |
-|-----|-----------|----------|
-| a   | liga-i    | ‘eirau   |
-| art | hand-POSS | 1DU.EXCL |
-
-‘our hand(s)’
+|               |           |          |
+|---------------|-----------|----------|
+| a             | liga-i    | ‘eirau   |
+| art           | hand-POSS | 1DU.EXCL |
+| ‘our hand(s)’ |           |          |
 
 \[Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. The World Atlas of
 Language Structures Online. Leipzig: Max Planck Institute for
 Evolutionary Anthropology. (Available online at <http://wals.info>,
 Accessed on 2018-02-14.) \]
 
-====Examples of possessor pronouns:====
+#### Examples of possessor pronouns:
 
--   The possessor pronoun is entirely different from non-possessive
-    pronouns
+**Case 1: The possessor pronoun is entirely different from
+non-possessive pronouns:**
 
 English
 
@@ -67,24 +71,25 @@ English
 |----------|-----|
 | my       | hat |
 | 1SG.POSS | hat |
+| ‘my hat’ |     |
 
-‘my hat’
-
--   The possessor pronoun is an affix on the possessum
+**Case 2: The possessor pronoun is an affix on the possessum:**
 
 Hungarian:
 
-|     |              |
-|-----|--------------|
-| a   | kalap-unk    |
-| the | hat-1PL.POSS |
+|           |              |     |
+|-----------|--------------|-----|
+| a         | kalap-unk    |     |
+| the       | hat-1PL.POSS |     |
+| ‘our hat’ |              |     |
 
-‘our hat’ (Szabolcsi, 1994)
+\[Szabolcsi, Anna. 1994. The noun phrase. In The Syntactic Structure of
+Hungarian, ed. by Kiefer and Kiss. pp. 179-275. Academic Press.\]
 
--   The possessor pronoun can be analyzed as pronoun+possessive affix.
-    NOTE: though it might be more sensible to call this a possessive
-    strategy, currently, these cases are analyzed as single, atomic
-    possessive pronouns, with no internal morphology.
+**Case 3: The possessor pronoun can be analyzed as pronoun+possessive
+affix. NOTE: though it might be more sensible to call this a possessive
+strategy, currently, these cases are analyzed as single, atomic
+possessive pronouns, with no internal morphology.**
 
 ## On the specifier/modifier distinction:
 
