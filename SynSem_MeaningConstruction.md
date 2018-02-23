@@ -33,7 +33,7 @@ home that day.
 | Adam Przepiórkowski | —                      | —                         |                |               |                 |
 | Siva Reddy          |                        |                           |                |               |                 |
 | Vijay Saraswat      |                        |                           |                |               |                 |
-| Djamé Seddah        |                        |                           |                |               |                 |
+| Djamé Seddah        | Sunday                 | Wednesday                 |                |               |                 |
 | Sebastian Schuster  | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
 | Dan Zeman           |                        | Wednesday, 16:30 (QR176)  |                |               |                 |
 | Lilja Øvrelid       | —                      | —                         |                |               |                 |
@@ -74,3 +74,5 @@ above examples), which we will collect incrementally.
 -   Glue Semantics for Universal Dependencies \[dag & matthew\]
 
 -   Holes in the MRS Composition Algebra \[dan & stephan\]
+
+-   Building Deep Syntax Structures for User-Generated Content \[djamé\]
