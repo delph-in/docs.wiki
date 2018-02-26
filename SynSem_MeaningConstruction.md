@@ -32,7 +32,7 @@ home that day.
 | Stephan Oepen       | —                      | —                         |                |               | seafood allergy |
 | Adam Przepiórkowski | —                      | —                         |                |               |                 |
 | Siva Reddy          |                        |                           |                |               |                 |
-| Vijay Saraswat      |                        |                           |                |               |                 |
+| Vijay Saraswat      | Sunday, 8:15 (SK908)   | Thursday, 11:00 (SK907)   |                |               |                 |
 | Djamé Seddah        | Sunday                 | Wednesday                 |                |               |                 |
 | Sebastian Schuster  | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
 | Dan Zeman           |                        | Wednesday, 16:30 (QR176)  |                |               |                 |
