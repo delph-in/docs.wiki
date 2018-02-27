@@ -39,5 +39,6 @@ following reference:
 
 }
 
-To cite a particular subpage, use the reference above, but include
-instead the URL for the subpage in question.
+To cite a particular subpage, use the reference above, but augment the
+title field with the sub-title page (e.g. *ERG Semantic Documentation:
+Compounding*) and include instead the URL for the subpage in question.
