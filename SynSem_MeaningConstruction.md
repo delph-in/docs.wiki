@@ -59,12 +59,12 @@ Matthew on glue semantics for UD). In a first instance, we welcome
 suggestions for programme elements (of any type, not limited to the
 above examples), which we will collect incrementally.
 
--   universal semantic tagging (a sort of POS-tagging for semanticist)
+-   Universal Semantic Tagging (a sort of POS-tagging for semanticist)
     \[johan\]
 
--   the groningen parallel meaning bank \[johan\]
+-   The Groningen Parallel Meaning bank \[johan\]
 
--   working towards ‘standards’ in symbolic meaning representations
+-   Working towards ‘Standards’ in Symbolic Meaning Representations
     \[johan\]
 
 -   getting a corpus together that reflects some of the real-world
@@ -76,3 +76,5 @@ above examples), which we will collect incrementally.
 -   Holes in the MRS Composition Algebra \[dan & stephan\]
 
 -   Building Deep Syntax Structures for User-Generated Content \[djamé\]
+
+-   Conversion from Alpino to Dutch Enhanced Dependencies \[gosse\]
