@@ -23,7 +23,7 @@ home that day.
 | Dan Flickinger      | —                      | —                         |                |               |                 |
 | Matthew Gotham      | —                      | —                         |                |               |                 |
 | Jonas Groschwitz    |                        |                           |                |               |                 |
-| Jan Hajic           |                        |                           |                |               |                 |
+| Jan Hajič           |                        |                           |                |               |                 |
 | Dag Haug            | —                      | —                         |                |               |                 |
 | Alexander Koller    |                        |                           |                |               |                 |
 | Matt Lamm           |                        |                           |                |               |                 |
