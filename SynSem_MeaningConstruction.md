@@ -35,7 +35,7 @@ home that day.
 | Vijay Saraswat      | Sunday, 8:15 (SK908)   | Thursday, 11:00 (SK907)   |                |               |                 |
 | Djamé Seddah        | Sunday                 | Wednesday                 |                |               |                 |
 | Sebastian Schuster  | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
-| Dan Zeman           |                        | Wednesday, 16:30 (QR176)  |                |               |                 |
+| Dan Zeman           | Sunday, 13:30 (DY1503) | Wednesday, 16:30 (QR176)  |                |               |                 |
 | Lilja Øvrelid       | —                      | —                         |                |               |                 |
 
 # Logistics
