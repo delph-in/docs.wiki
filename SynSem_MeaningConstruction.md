@@ -78,3 +78,5 @@ above examples), which we will collect incrementally.
 -   Building Deep Syntax Structures for User-Generated Content \[djamé\]
 
 -   Conversion from Alpino to Dutch Enhanced Dependencies \[gosse\]
+
+-   Enhancing UD Treebanks \[Joakim, Sebastian\]
