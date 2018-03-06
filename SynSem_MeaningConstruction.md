@@ -24,7 +24,7 @@ home that day.
 | Meaghan Fowlie      |                        |                           |                |               |                 |
 | Matthew Gotham      | —                      | —                         |                |               |                 |
 | Jonas Groschwitz    |                        |                           |                |               |                 |
-| Jan Hajič           |                        |                           |                |               |                 |
+| Jan Hajič           | Sunday, 18:20 (KL1149) | Wednesday, 17:00 (KL1148) |                |               |                 |
 | Dag Haug            | —                      | —                         |                |               |                 |
 | Alexander Koller    |                        |                           |                |               |                 |
 | Matt Lamm           |                        |                           |                |               |                 |
