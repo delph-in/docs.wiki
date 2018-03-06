@@ -14,30 +14,29 @@ home that day.
 
 # Participants
 
-|                     |                        |                           |                |               |                 |
-|---------------------|------------------------|---------------------------|----------------|---------------|-----------------|
-| **Name**            | **At OSL**             | **From OSL**              | **First Meal** | **Last Meal** | **Preferences** |
-| Johan Bos           | Sunday, 18:20          | Wednesday, 17:00          |                |               |                 |
-| Gosse Bouma         | —                      | —                         |                |               |                 |
-| Marie Candito       | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
-| Dan Flickinger      | —                      | —                         |                |               |                 |
-| Meaghan Fowlie      |                        |                           |                |               |                 |
-| Matthew Gotham      | —                      | —                         |                |               |                 |
-| Jonas Groschwitz    |                        |                           |                |               |                 |
-| Jan Hajič           | Sunday, 18:20 (KL1149) | Wednesday, 17:00 (KL1148) |                |               |                 |
-| Dag Haug            | —                      | —                         |                |               |                 |
-| Alexander Koller    |                        |                           |                |               |                 |
-| Matt Lamm           |                        |                           |                |               |                 |
-| Marie de Marneffe   | Sunday, 14:00          | Thursday, 17:55           |                |               |                 |
-| Joakim Nivre        | Sunday, 15:00 (SK867)  | Thursday, 17:50 (SK884)   |                |               |                 |
-| Stephan Oepen       | —                      | —                         |                |               | seafood allergy |
-| Adam Przepiórkowski | —                      | —                         |                |               |                 |
-| Siva Reddy          | Sunday, 16:10 (BA766)  | Wednesday, 20:10 (BA769)  |                |               | no red meat     |
-| Vijay Saraswat      | Sunday, 8:15 (SK908)   | Thursday, 11:00 (SK907)   |                |               |                 |
-| Djamé Seddah        | Sunday                 | Wednesday                 |                |               |                 |
-| Sebastian Schuster  | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
-| Dan Zeman           | Sunday, 13:30 (DY1503) | Wednesday, 16:30 (QR176)  |                |               |                 |
-| Lilja Øvrelid       | —                      | —                         |                |               |                 |
+|                    |                        |                           |                |               |                 |
+|--------------------|------------------------|---------------------------|----------------|---------------|-----------------|
+| **Name**           | **At OSL**             | **From OSL**              | **First Meal** | **Last Meal** | **Preferences** |
+| Johan Bos          | Sunday, 18:20          | Wednesday, 17:00          |                |               |                 |
+| Gosse Bouma        | —                      | —                         |                |               |                 |
+| Marie Candito      | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
+| Dan Flickinger     | —                      | —                         |                |               |                 |
+| Meaghan Fowlie     |                        |                           |                |               |                 |
+| Matthew Gotham     | —                      | —                         |                |               |                 |
+| Jonas Groschwitz   |                        |                           |                |               |                 |
+| Jan Hajič          | Sunday, 18:20 (KL1149) | Wednesday, 17:00 (KL1148) |                |               |                 |
+| Dag Haug           | —                      | —                         |                |               |                 |
+| Alexander Koller   |                        |                           |                |               |                 |
+| Matt Lamm          |                        |                           |                |               |                 |
+| Marie de Marneffe  | Sunday, 14:00          | Thursday, 17:55           |                |               |                 |
+| Joakim Nivre       | Sunday, 15:00 (SK867)  | Thursday, 17:50 (SK884)   |                |               |                 |
+| Stephan Oepen      | —                      | —                         |                |               | seafood allergy |
+| Siva Reddy         | Sunday, 16:10 (BA766)  | Wednesday, 20:10 (BA769)  |                |               | no red meat     |
+| Vijay Saraswat     | Sunday, 8:15 (SK908)   | Thursday, 11:00 (SK907)   |                |               |                 |
+| Djamé Seddah       | Sunday                 | Wednesday                 |                |               |                 |
+| Sebastian Schuster | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
+| Dan Zeman          | Sunday, 13:30 (DY1503) | Wednesday, 16:30 (QR176)  |                |               |                 |
+| Lilja Øvrelid      | —                      | —                         |                |               |                 |
 
 # Logistics
 
