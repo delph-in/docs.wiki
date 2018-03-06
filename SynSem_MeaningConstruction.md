@@ -21,6 +21,7 @@ home that day.
 | Gosse Bouma         | —                      | —                         |                |               |                 |
 | Marie Candito       | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
 | Dan Flickinger      | —                      | —                         |                |               |                 |
+| Meaghan Fowlie      |                        |                           |                |               |                 |
 | Matthew Gotham      | —                      | —                         |                |               |                 |
 | Jonas Groschwitz    |                        |                           |                |               |                 |
 | Jan Hajič           |                        |                           |                |               |                 |
@@ -31,7 +32,7 @@ home that day.
 | Joakim Nivre        | Sunday, 15:00 (SK867)  | Thursday, 17:50 (SK884)   |                |               |                 |
 | Stephan Oepen       | —                      | —                         |                |               | seafood allergy |
 | Adam Przepiórkowski | —                      | —                         |                |               |                 |
-| Siva Reddy          |                        |                           |                |               |                 |
+| Siva Reddy          | Sunday, 16:10 (BA766)  | Wednesday, 20:10 (BA769)  |                |               | no red meat     |
 | Vijay Saraswat      | Sunday, 8:15 (SK908)   | Thursday, 11:00 (SK907)   |                |               |                 |
 | Djamé Seddah        | Sunday                 | Wednesday                 |                |               |                 |
 | Sebastian Schuster  | Sunday, 18:55 (LX1216) | Wednesday, 17:55 (SN2284) |                |               |                 |
@@ -60,23 +61,25 @@ suggestions for programme elements (of any type, not limited to the
 above examples), which we will collect incrementally.
 
 -   Universal Semantic Tagging (a sort of POS-tagging for semanticist)
-    \[johan\]
+    \[Johan\]
 
--   The Groningen Parallel Meaning bank \[johan\]
+-   The Groningen Parallel Meaning bank \[Johan\]
 
 -   Working towards ‘Standards’ in Symbolic Meaning Representations
-    \[johan\]
+    \[Johan\]
 
 -   getting a corpus together that reflects some of the real-world
     challenges of deep understanding of professional level text
-    \[vijay\]
+    \[Vijay\]
 
--   Glue Semantics for Universal Dependencies \[dag & matthew\]
+-   Glue Semantics for Universal Dependencies \[Dag & Matthew\]
 
--   Holes in the MRS Composition Algebra \[dan & stephan\]
+-   Holes in the MRS Composition Algebra \[Stephan & Dan\]
 
--   Building Deep Syntax Structures for User-Generated Content \[djamé\]
+-   Building Deep Syntax Structures for User-Generated Content \[Djamé\]
 
--   Conversion from Alpino to Dutch Enhanced Dependencies \[gosse\]
+-   Conversion from Alpino to Dutch Enhanced Dependencies \[Gosse\]
 
 -   Enhancing UD Treebanks \[Joakim, Sebastian\]
+
+-   Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]
