@@ -89,7 +89,7 @@ above examples), which we will collect incrementally.
 
 -   AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas\]
 
--   Semantic Roles for a Universal Semantics built atop UD. \[Matt,
-    Siva\]
+-   Semantic Roles for a Universal Semantics built atop UD. \[Siva,
+    Matt\]
 
 -   Meaning Representations for Quantitative Facts (30 minutes) \[Matt\]
