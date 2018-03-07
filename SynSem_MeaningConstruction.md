@@ -20,14 +20,15 @@ home that day.
 | Johan Bos          | Sunday, 18:20          | Wednesday, 17:00          |                |               |                 |
 | Gosse Bouma        | —                      | —                         |                |               |                 |
 | Marie Candito      | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
+| Helge Dyvik        | —                      | —                         |                |               |                 |
 | Dan Flickinger     | —                      | —                         |                |               |                 |
-| Meaghan Fowlie     |                        |                           |                |               |                 |
+| Meaghan Fowlie     | Sunday, 14:00          | Wednesday, 16:10          |                |               |                 |
 | Matthew Gotham     | —                      | —                         |                |               |                 |
-| Jonas Groschwitz   |                        |                           |                |               |                 |
+| Jonas Groschwitz   | Sunday, 14:00          | Wednesday, 16:10          |                |               |                 |
 | Jan Hajič          | Sunday, 18:20 (KL1149) | Wednesday, 17:00 (KL1148) |                |               |                 |
 | Dag Haug           | —                      | —                         |                |               |                 |
-| Alexander Koller   |                        |                           |                |               |                 |
-| Matt Lamm          |                        |                           |                |               |                 |
+| Alexander Koller   | Sunday, 14:00          | Wednesday, 16:10          |                |               |                 |
+| Matt Lamm          | Sunday, 18:05          | Thursday, 9:00            |                |               |                 |
 | Marie de Marneffe  | Sunday, 14:00          | Thursday, 17:55           |                |               |                 |
 | Joakim Nivre       | Sunday, 15:00 (SK867)  | Thursday, 17:50 (SK884)   |                |               |                 |
 | Stephan Oepen      | —                      | —                         |                |               | seafood allergy |
@@ -82,3 +83,13 @@ above examples), which we will collect incrementally.
 -   Enhancing UD Treebanks \[Joakim, Sebastian\]
 
 -   Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]
+
+-   A Constrained Graph Algebra for Semantic Parsing (with AMRs)
+    \[Meaghan\]
+
+-   AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas\]
+
+-   Semantic Roles for a Universal Semantics built atop UD. \[Matt,
+    Siva\]
+
+-   Meaning Representations for Quantitative Facts (30 minutes) \[Matt\]
