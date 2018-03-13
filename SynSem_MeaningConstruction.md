@@ -18,13 +18,12 @@ home that day.
 |--------------------|------------------------|---------------------------|----------------|---------------|-----------------|
 | **Name**           | **At OSL**             | **From OSL**              | **First Meal** | **Last Meal** | **Preferences** |
 | Johan Bos          | Sunday, 18:20          | Wednesday, 17:00          |                |               |                 |
-| Gosse Bouma        | —                      | —                         |                |               |                 |
 | Marie Candito      | Sunday, 22:30          | Wednesday, 16:45          |                |               |                 |
 | Helge Dyvik        | —                      | —                         |                |               |                 |
 | Dan Flickinger     | —                      | —                         |                |               |                 |
-| Meaghan Fowlie     | Sunday, 14:00          | Wednesday, 16:10          |                |               |                 |
+| Meaghan Fowlie     | Sunday, 14:00          | Wednesday, 16:10          |                |               | vegetarian      |
 | Matthew Gotham     | —                      | —                         |                |               |                 |
-| Jonas Groschwitz   | Sunday, 14:00          | Wednesday, 16:10          |                |               |                 |
+| Jonas Groschwitz   | Sunday, 14:00          | Wednesday, 16:10          |                |               | vegetarian      |
 | Jan Hajič          | Sunday, 18:20 (KL1149) | Wednesday, 17:00 (KL1148) |                |               |                 |
 | Dag Haug           | —                      | —                         |                |               |                 |
 | Alexander Koller   | Sunday, 14:00          | Wednesday, 16:10          |                |               |                 |
@@ -93,3 +92,5 @@ above examples), which we will collect incrementally.
     Matt\]
 
 -   Meaning Representations for Quantitative Facts (30 minutes) \[Matt\]
+
+-   Deep Syntactic Graphs for French \[Marie, Djamé\]
