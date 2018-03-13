@@ -7,3 +7,7 @@
 
 -   [Kick-Off Meeting](http://moin.delph-in.net/SynSem/Launch); August
     2017; in Oslo.
+
+-   [Working meeting on meaning construction for UD
+    syntax](http://moin.delph-in.net/SynSem/MeaningConstruction); March
+    2018; in Oslo.
