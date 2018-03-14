@@ -49,6 +49,8 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ClaireGardent](/ClaireGardent)
 
+-   [AjdaGokcen](/AjdaGokcen)
+
 -   [MichaelGoodman](MichaelGoodman)
 
 -   [BrandonGraves](/BrandonGraves)
@@ -65,8 +67,6 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [AurelieHerbelot](/AurelieHerbelot)
 
--   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
-
 -   [MaticHorvat](/MaticHorvat)
 
 -   [KristenHowell](/KristenHowell)
@@ -80,6 +80,8 @@ Summit](http://moin.delph-in.net/DiderotTop).
 -   [JongBokKim](JongBokKim)
 
 -   [PrescottKlassen](/PrescottKlassen)
+
+-   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
@@ -130,6 +132,8 @@ Summit](http://moin.delph-in.net/DiderotTop).
 -   [JoaoSilva](JoaoSilva)
 
 -   [KirilSimov](/KirilSimov)
+
+-   [JoannaSio](/JoannaSio)
 
 -   [GlennSlayden](GlennSlayden)
 
