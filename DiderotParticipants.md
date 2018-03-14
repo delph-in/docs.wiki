@@ -1,0 +1,166 @@
+The following is the list of people invited for the [2018 DELPH-IN
+Summit](http://moin.delph-in.net/DiderotTop).
+
+-   [EliasAamodt](/EliasAamodt)
+
+-   [TaliAradGreshler](TaliAradGreshler)
+
+-   [TaniaAvgustinova](TaniaAvgustinova)
+
+-   [TimBaldwin](TimBaldwin)
+
+-   [DorotheeBeermann](/DorotheeBeermann)
+
+-   [NuriaBel](/NuriaBel)
+
+-   [EmilyBender](EmilyBender)
+
+-   [FrancisBond](FrancisBond)
+
+-   [AntonioBranco](AntonioBranco)
+
+-   [ToreBruland](/ToreBruland)
+
+-   [UlrichCallmeier](/UlrichCallmeier)
+
+-   [JohnCarroll](JohnCarroll)
+
+-   [AnnCopestake](AnnCopestake)
+
+-   [JoshuaCrowgey](JoshuaCrowgey)
+
+-   [BertholdCrysmann](BertholdCrysmann)
+
+-   [ChrisCurtis](ChrisCurtis)
+
+-   [LaurieDermer](/LaurieDermer)
+
+-   [RebeccaDridan](RebeccaDridan)
+
+-   [GuyEmerson](GuyEmerson)
+
+-   [ZhenzhenFan](/ZhenzhenFan)
+
+-   [DanFlickinger](DanFlickinger)
+
+-   [AntskeFokkens](AntskeFokkens)
+
+-   [SanaeFujita](/SanaeFujita)
+
+-   [ClaireGardent](/ClaireGardent)
+
+-   [MichaelGoodman](MichaelGoodman)
+
+-   [BrandonGraves](/BrandonGraves)
+
+-   [MichaelHaeger](/MichaelHaeger)
+
+-   [DagHaug](/DagHaug)
+
+-   [PetterHaugereid](PetterHaugereid)
+
+-   [LarsHellan](/LarsHellan)
+
+-   [FabiolaHenri](/FabiolaHenri)
+
+-   [AurelieHerbelot](/AurelieHerbelot)
+
+-   [LivnatHerzigSheinfux](LivnatHerzigSheinfux)
+
+-   [MaticHorvat](/MaticHorvat)
+
+-   [KristenHowell](/KristenHowell)
+
+-   [DavidInman](/DavidInman)
+
+-   [MartinKay](/MartinKay)
+
+-   [BerndKiefer](BerndKiefer)
+
+-   [JongBokKim](JongBokKim)
+
+-   [PrescottKlassen](/PrescottKlassen)
+
+-   [AlexanderKuhnle](/AlexanderKuhnle)
+
+-   [TakayukiKuribayashi](/TakayukiKuribayashi)
+
+-   [AlexLascarides](AlexLascarides)
+
+-   [TuấnAnhLê](/Tu%E1%BA%A5nAnhL%C3%AA)
+
+-   [TuanAnhLe](TuanAnhLe)
+
+-   [NedLetcher](NedLetcher)
+
+-   [MontserratMarimon](/MontserratMarimon)
+
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor)
+
+-   [NuritMelnik](NuritMelnik)
+
+-   [YusukeMiyao](/YusukeMiyao)
+
+-   [DavidMoeljadi](DavidMoeljadi)
+
+-   [MathieuMorey](/MathieuMorey)
+
+-   [LuisMorgadoCosta](LuisMorgadoCosta)
+
+-   [DavidMott](DavidMott)
+
+-   [EwaMuszynska](/EwaMuszynska)
+
+-   [StephanOepen](StephanOepen) (Monday through Wednesday, at least)
+
+-   [PetyaOsenova](PetyaOsenova)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
+
+-   [WoodleyPackard](/WoodleyPackard)
+
+-   [AdamPrzepiorkowski](/AdamPrzepiorkowski)
+
+-   [ZinaPozen](ZinaPozen)
+
+-   [UlrichSchaefer](UlrichSchaefer)
+
+-   [MelanieSiegel](/MelanieSiegel)
+
+-   [JoaoSilva](JoaoSilva)
+
+-   [KirilSimov](/KirilSimov)
+
+-   [GlennSlayden](GlennSlayden)
+
+-   [SanghounSong](SanghounSong)
+
+-   [WeiweiSun](WeiweiSun)
+
+-   [LilingTan](LilingTan)
+
+-   TJTrimble
+
+-   [JunichiTsujii](/JunichiTsujii)
+
+-   [HansUszkoreit](HansUszkoreit)
+
+-   [RuiWang](/RuiWang)
+
+-   [WenjieWang](WenjieWang)
+
+-   [TomWasow](/TomWasow)
+
+-   [FeiyuXu](FeiyuXu)
+
+-   [PingXue](/PingXue)
+
+-   [JustinChunleiYang](JustinChunleiYang)
+
+-   [OlgaZamaraeva](OlgaZamaraeva)
+
+-   [YiZhang](YiZhang)
+
+-   [LiljaØvrelid](/Lilja%C3%98vrelid)
+
+-   [TestUser](/TestUser)
