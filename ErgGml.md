@@ -8,10 +8,10 @@ current official version is GML 1.0 (see below).
 To not steal 'common' characters, GML utilizes three graphic characters,
 the left and right floor symbols and the broken vertical bar. The left
 and right delimiters always need to be paired with a one-character
-‘element’ name, e.g. ‘/’ for italics; in case To not only allow nesting
-but partially overlapping spans (as we expect might be seen in HTML or
-LaTeX sources, for example), there is both an opening and matching
-closing tag; both carry their name, e.g
+‘element’ name, e.g. ‘/’ for italics. To not only allow nesting but
+partially overlapping spans (as we expect might be seen in HTML or LaTeX
+sources, for example), there is both an opening and matching closing
+tag; both carry their name, e.g
 
       ⌊/text/⌋
 
