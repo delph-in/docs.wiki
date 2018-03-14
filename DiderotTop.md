@@ -15,5 +15,5 @@ Please register your intention to participate on the
 The meeting will be divided (as is customary) in three days of plenary
 sessions and two days of parallel, smaller-group sessions. The programme
 will be constructed collectively using the
-[DiderotSchedule](DiderotSchedule) page. Johan Carrol and Stephan Oepen
+[DiderotSchedule](DiderotSchedule) page. Johan Carroll and Stephan Oepen
 serve as the programme chairs for the 2018 Summit.
