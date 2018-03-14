@@ -84,7 +84,7 @@ asterisk), so as to not interfere with access control.
 
 -   [PrescottKlassen](/PrescottKlassen)
 
--   František Kratochvíl
+-   [FrantišekKratochvíl](/Franti%C5%A1ekKratochv%C3%ADl)
 
 -   [AlexanderKuhnle](/AlexanderKuhnle)
 
