@@ -149,6 +149,16 @@ which offers a seven day pass for 15 EUR
 take out 5 bikes simultaneously.To find available bikes and drop offs
 you will need a smartphone app.
 
+# Coffee breaks and lunches
+
+Coffee and viennoiseries will kindly be provided by the U Chicago Center
+on the first three days (a great many thanks again to Sébastien Greppo).
+On Thu and Fri, our lab will provide for the coffee breaks.
+
+There is a good selection of restaurants in walking distance of the
+venue. Therefore, there will be no lunch offered on site, but on the
+upside, there will be no registration fee either.
+
 # Schedule
 
 The meeting will be divided (as is customary) in three days of plenary
