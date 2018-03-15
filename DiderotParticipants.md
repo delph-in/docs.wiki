@@ -23,7 +23,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
--   [JohnCarroll](JohnCarroll)
+-   [JohnCarroll](JohnCarroll) (Mon-Fri)
 
 -   [AnnCopestake](AnnCopestake)
 
