@@ -60,6 +60,22 @@ too far from the venue.
     Bastille (11ème), tel. : 01 47 00 91 50 Rooms: 1-135 euros, 2-225
     euros
 
+Here are some general hotel sites:
+
+-   Ibis (several locations in Paris with usually reasonable rates and
+    decent accommodations):
+    <http://www.ibishotel.com/%3C%3CBR%3E%3EThere> are three Ibis hotels
+    in the vicinity: Bercy Villages (just across the river),
+    Bibliothèque and Place d'Italie.
+
+-   <http://www.hotels-paris.com>
+
+-   <http://www.hotels-paris-france-hotels.com>
+
+-   <http://www.parisattitude.com> (Appartements)
+
+-   <http://www.placestostay.com>
+
 # Travel
 
 ## To Paris
