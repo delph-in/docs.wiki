@@ -19,7 +19,7 @@ Please register your intention to participate on the
 Paris is served by two international airports, Roissy (CDG) in the North
 and Orly (ORY) in the South.
 
-==== Roissy (Aéroport Charles de Gaulle) to central Paris
+**Roissy (Aéroport Charles de Gaulle) to central Paris**
 
 The best way to travel into Paris from Roissy is by RER B. There are
 stations at Terminal 1 and 2. If you arrive at Terminal 3, you can
@@ -31,11 +31,18 @@ There are also bus services to Opéra, Gare du Nord/Gare de l'Est and
 Nation. For details, see
 <https://www.ratp.fr/en/plans-lignes/acces-aeroports>
 
-Taxis to Paris have a flat rate. Official taxis can be found at the taxi
-rank outside the terminals and are recognisable by the sign TAXI
-Parisien on the roof. Do avoid
+Taxis from the airports to Paris have a flat rate. Official taxis can be
+found at the taxi rank outside the terminals and are recognisable by the
+sign TAXI Parisien on the roof. Do avoidany offers by unofficial "taxi
+drivers" who may approach you in the terminal building or near the
+exits.
 
-==== Orly to Paris
+**Orly to Paris**
+
+For Orly, there are several options: the easiest is to take the Orlybus
+to M°/RER Denfert-Rochereau. Alternatively you can take the Orlyval
+shuttle to Antony and carry on by RER B, or else (Orly Sud only) you may
+take Tram 7 to Villejuif Louis Aragon, where you can transfer to M° 7.
 
 ### By rail
 
