@@ -3,12 +3,23 @@
 The 2018 DELPH-IN Summit will be hosted by Berthold Crysmann
 (Laboratoire de linguistique formelle, CNRS & U Paris Diderot) from
 Monday, June 18, to Friday, June 22, 2018. The summit will be held on
-the Campus Rive Gauche in the 13th arrodissement of Paris.
+the Campus Rive Gauche in the 13th arrondissement of Paris.
 
 Please register your intention to participate on the
 [DiderotParticipants](DiderotParticipants) page.
 
 # Accomodation
+
+For reasons unclear to me (I come here to work), Paris is a tourist
+destination almost all year round. The 13th and neighbouring 12th and
+14th are probably less touristy than other arrondissements, e.g. the 5th
+(Quartier latin) or 6th (St Germain). In order to choose a place to
+stay, best have a look at metro connections first. M° 14 is probably the
+fastest metro, so if you stay anywhere on that line you should be able
+to get to the summit quickly.
+
+Here is a list of affordable hotels (prices have not been updated) that
+are not too far from the venue.
 
 # Travel
 
@@ -31,9 +42,10 @@ There are also bus services to Opéra, Gare du Nord/Gare de l'Est and
 Nation. For details, see
 <https://www.ratp.fr/en/plans-lignes/acces-aeroports>
 
-Taxis from the airports to Paris have a flat rate. Official taxis can be
-found at the taxi rank outside the terminals and are recognisable by the
-sign TAXI Parisien on the roof. Do avoidany offers by unofficial "taxi
+Taxis from the airports to Paris have a flat rate
+(<https://www.g7.fr/en/paris-taxi-fares>). Official taxis can be found
+at the taxi rank outside the terminals and are recognisable by the sign
+TAXI Parisien on the roof. Do avoid any offers by unofficial "taxi
 drivers" who may approach you in the terminal building or near the
 exits.
 
@@ -43,6 +55,13 @@ For Orly, there are several options: the easiest is to take the Orlybus
 to M°/RER Denfert-Rochereau. Alternatively you can take the Orlyval
 shuttle to Antony and carry on by RER B, or else (Orly Sud only) you may
 take Tram 7 to Villejuif Louis Aragon, where you can transfer to M° 7.
+
+Taxis from the airports to Paris have a flat rate
+(<https://www.g7.fr/en/paris-taxi-fares>). Official taxis can be found
+at the taxi rank outside the terminals and are recognisable by the sign
+TAXI Parisien on the roof. Do avoid any offers by unofficial "taxi
+drivers" who may approach you in the terminal building or near the
+exits.
 
 ### By rail
 
@@ -62,10 +81,10 @@ main building.
 
 You can get there using the following public transport:
 
--   M° 14 Bibliothèque François Mitterand
+-   M° 14/RER C Bibliothèque François Mitterand
 -   Tram 3b Avenue de France
--   M° 6 Quaie de la Gare (15min on foot)
--   Several bus lines (Porte de France)
+-   M° 6 Quai de la Gare (15min on foot along the river)
+-   Several bus lines (Porte de France/Bibliothèque François Mitterand)
 
 For bus, metro, tram and inner-city RER you can use the same tickets.
 Best buy them in batches of 10 (carnet). You can take as many
