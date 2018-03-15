@@ -20,7 +20,8 @@ fastest metro, so if you stay anywhere on that line you should be able
 to get to the summit quickly.
 
 Here is a list of affordable hotels (last updated in 2012) that are not
-too far from the venue.
+too far from the venue. I shall also see if we can pre-reserve a number
+of rooms in one of the nearby hotels.
 
 -   [Hôtel Cantagrel](http://www.hotelcantagrel.com/). M°: Bibliothèque
     François Mitterrand, tel. : 01 53 82 84 84 Rooms: 1-2 100 euros
