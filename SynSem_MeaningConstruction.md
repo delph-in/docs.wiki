@@ -71,16 +71,16 @@ above examples), which we will collect incrementally.
 |        17:00         | 18:00 | Real-World Challenges of Deep Understanding of Professional Level Text \[Vijay\] |
 |        19:00         |       |                              Dinner: Jewel of India                              |
 
-|                       |       |                                                                          |
-|:---------------------:|:-----:|:------------------------------------------------------------------------:|
-| **Tuesday, March 20** |       |                                                                          |
-|         9:00          | 10:00 |        Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]        |
-|         10:00         | 11:00 |       Glue Semantics for Universal Dependencies \[Dag & Matthew\]        |
-|         11:30         | 12:30 |          Holes in the MRS Composition Algebra \[Stephan & Dan\]          |
-|         13:30         | 14:30 | A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan\] |
-|         14:30         | 15:30 |      AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas\]      |
-|         16:00         | 17:00 |                   Universal Semantic Tagging \[Johan\]                   |
-|         19:00         |       |                     Dinner: Bølgen og Moi Tjuvholmen                     |
+|                       |       |                                                                                     |
+|:---------------------:|:-----:|:-----------------------------------------------------------------------------------:|
+| **Tuesday, March 20** |       |                                                                                     |
+|         9:00          | 10:00 |             Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]              |
+|         10:00         | 11:00 |             Glue Semantics for Universal Dependencies \[Dag & Matthew\]             |
+|         11:30         | 12:30 |               Holes in the MRS Composition Algebra \[Stephan & Dan\]                |
+|         13:30         | 14:30 | A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\] |
+|         14:30         | 15:30 |      AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]      |
+|         16:00         | 17:00 |                        Universal Semantic Tagging \[Johan\]                         |
+|         19:00         |       |                          Dinner: Bølgen og Moi Tjuvholmen                           |
 
 |                        |       |                                                                        |
 |:----------------------:|:-----:|:----------------------------------------------------------------------:|
