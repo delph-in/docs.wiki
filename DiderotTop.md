@@ -46,12 +46,42 @@ take Tram 7 to Villejuif Louis Aragon, where you can transfer to M° 7.
 
 ### By rail
 
+Different directions are served by different train stations. Travels
+from/to the UK, Belgium, the Netherlands and Northern Germany
+arrive/depart at Gare du Nord, those from the South of Germany at nearby
+Gare de l'Est.
+
 ## To Campus Rive Gauche (U Chicago Center and U Paris Diderot)
+
+Our campus is located in the 13th arrondissement fo Paris, close to the
+Seine and the Boulevard périphérique.
+
+During the first three days we shall be at the University of Chicago
+Center in Paris (6 rue Thomas Mann), right opposite the Paris Diderot
+main building.
+
+You can get there using the following public transport:
+
+-   M° 14 Bibliothèque François Mitterand
+-   Tram 3b Avenue de France
+-   M° 6 Quaie de la Gare (15min on foot)
+-   Several bus lines (Porte de France)
+
+For bus, metro, tram and inner-city RER you can use the same tickets.
+Best buy them in batches of 10 (carnet). You can take as many
+connections between metro lines within Paris on a single ticket, but you
+need a new ticket if you change between metro/rer or bus or tram.
+
+Paris also has an excellent bike hire service Velib, run by the city,
+which offers a seven day pass for 15 EUR
+(<https://www.velib-metropole.fr/en_GB/offers/pass>) that permits to
+take out 5 bikes simultaneously.
 
 # Schedule
 
 The meeting will be divided (as is customary) in three days of plenary
-sessions and two days of parallel, smaller-group sessions. The programme
-will be constructed collectively using the
-[DiderotSchedule](DiderotSchedule) page. John Carroll and Stephan Oepen
-serve as the programme chairs for the 2018 Summit.
+sessions (at U Chicago Center Paris) and two days of parallel,
+smaller-group sessions (location to be determined). The programme will
+be constructed collectively using the [DiderotSchedule](DiderotSchedule)
+page. John Carroll and Stephan Oepen serve as the programme chairs for
+the 2018 Summit.
