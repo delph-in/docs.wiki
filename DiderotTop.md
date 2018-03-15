@@ -21,42 +21,41 @@ to get to the summit quickly.
 Here is a list of affordable hotels (last updated in 2012) that are not
 too far from the venue.
 
--   [Hôtel Cantagrel](http://www.hotelcantagrel.com/). Subway:
-    Bibliothèque François Mitterrand, tel. : 01 53 82 84 84 Rooms: 1-2
-    100 euros
+-   [Hôtel Cantagrel](http://www.hotelcantagrel.com/). M°: Bibliothèque
+    François Mitterrand, tel. : 01 53 82 84 84 Rooms: 1-2 100 euros
 
 -   [Hôtel
     Picard](http://www.france-hotel-guide.com/france/75003-picard-paris.php?langue=en).
-    Subway: République, tel. : 01 48 87 53 82 Rooms: 1-52 euros, 2-58
-    euros, 3-123 euros
+    M°: République, tel. : 01 48 87 53 82 Rooms: 1-52 euros, 2-58 euros,
+    3-123 euros
 
--   [Hôtel de la Porte Dorée](http://www.hoteldelaportedoree.com/).
-    Subway Porte dorée (12ème), tel. : 01 47 00 54 05 Rooms: 1-55 euros,
-    2-75 euros, 3-93 euros
+-   [Hôtel de la Porte Dorée](http://www.hoteldelaportedoree.com/). M°
+    Porte dorée (12ème), tel. : 01 47 00 54 05 Rooms: 1-55 euros, 2-75
+    euros, 3-93 euros
 
--   [Hôtel villa du Maine](http://www.hotel-paris-villadumaine.com/).
-    Subway Plaisance (14ème), tel. : 01 47 00 91 50 Rooms: 1-60 euros,
-    2-65 euros, 3-85 euros, 4-120 euros
+-   [Hôtel villa du Maine](http://www.hotel-paris-villadumaine.com/). M°
+    Plaisance (14ème), tel. : 01 47 00 91 50 Rooms: 1-60 euros, 2-65
+    euros, 3-85 euros, 4-120 euros
 
--   [Hôtel Leonard de Vinci](http://www.hotelleonarddevinci.com/en/).
-    Subway Parmentier (11ème)Rooms: 1-65 euros, 2-85 euros, 3-99 euros
+-   [Hôtel Leonard de Vinci](http://www.hotelleonarddevinci.com/en/). M°
+    Parmentier (11ème)Rooms: 1-65 euros, 2-85 euros, 3-99 euros
 
 -   [Hôtel de la Herse
     d'or](http://www.parishotelherseor.com/rates-hotel-herse-dor-paris/).
-    Subway St Paul (4ème), tel. : 01 48 87 84 09 Rooms: 1-69 euros, 2-79
+    M° St Paul (4ème), tel. : 01 48 87 84 09 Rooms: 1-69 euros, 2-79
     euros, 3-139 euros
 
 -   [Hôtel du Square d'Anvers](http://www.hotel-paris-montmartre.com/).
-    Subway Square d'Anvers (9ème) rooms: 1-2-3 71 euros
+    M° Square d'Anvers (9ème) rooms: 1-2-3 71 euros
 
--   [Hôtel des trois Nations](http://hotel3nations.online.fr/). Subway
+-   [Hôtel des trois Nations](http://hotel3nations.online.fr/). M°
     Jacques Bonsergent (10ème) rooms: 1-79 euros, 2-98 euros, 3-105
     euros
 
--   [Hôtel du Printemps](http://www.hotel-paris-printemps.com/). Subway
+-   [Hôtel du Printemps](http://www.hotel-paris-printemps.com/). M°
     Picpus (12ème), tel. :01 43 43 62 31 Rooms: 1-90 euros, 2-104 euros
 
--   [Hôtel Original Paris](http://www.hoteloriginalparis.com/). Subway
+-   [Hôtel Original Paris](http://www.hoteloriginalparis.com/). M°
     Bastille (11ème), tel. : 01 47 00 91 50 Rooms: 1-135 euros, 2-225
     euros
 
