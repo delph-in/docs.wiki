@@ -4,7 +4,9 @@ The 2018 DELPH-IN Summit will be hosted by Berthold Crysmann
 (Laboratoire de linguistique formelle, CNRS & U Paris Diderot) from
 Monday, June 18, to Friday, June 22, 2018. The summit will be held on
 the Campus Rive Gauche, Paris 13e. Plenary sessions from Monday to
-Friday
+Friday will take place at the University of Chicago Center opposite the
+Paris Diderot main building (Grands Moulins). Lab sessions on Friday
+will
 
 Please register your intention to participate on the
 [DiderotParticipants](DiderotParticipants) page.
@@ -13,13 +15,13 @@ Please register your intention to participate on the
 
 # Travel
 
-== To Paris ==
+## To Paris
 
 ### By air
 
 Par
 
-=== By rail ===
+### By rail
 
 ## To Campus Rive Gauche
 
