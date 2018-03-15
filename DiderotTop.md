@@ -17,7 +17,25 @@ Please register your intention to participate on the
 ### By air
 
 Paris is served by two international airports, Roissy (CDG) in the North
-and Orly (ORY) inthe South.
+and Orly (ORY) in the South.
+
+==== Roissy (Aéroport Charles de Gaulle) to central Paris
+
+The best way to travel into Paris from Roissy is by RER B. There are
+stations at Terminal 1 and 2. If you arrive at Terminal 3, you can
+easily walk over to the RER at Terminal 1. Travel time to Châtelet is
+about 40min. The ticket is valid for any connecting metro or RER within
+Paris.
+
+There are also bus services to Opéra, Gare du Nord/Gare de l'Est and
+Nation. For details, see
+<https://www.ratp.fr/en/plans-lignes/acces-aeroports>
+
+Taxis to Paris have a flat rate. Official taxis can be found at the taxi
+rank outside the terminals and are recognisable by the sign TAXI
+Parisien on the roof. Do avoid
+
+==== Orly to Paris
 
 ### By rail
 
