@@ -59,38 +59,38 @@ Matthew on glue semantics for UD). In a first instance, we welcome
 suggestions for programme elements (of any type, not limited to the
 above examples), which we will collect incrementally.
 
--   Universal Semantic Tagging (a sort of POS-tagging for semanticist)
-    \[Johan\]
+|                      |       |                                                                      |
+|:--------------------:|:-----:|:--------------------------------------------------------------------:|
+| **Monday, March 19** |       |                                                                      |
+|         9:30         | 10:30 |          Deep Syntactic Graphs for French \[Marie, Djamé\]           |
+|        10:30         | 11:30 |             Enhancing UD Treebanks \[Joakim, Sebastian\]             |
+|        12:00         | 13:00 |              Homework Review: CCS Enhanced Dependencies              |
+|        14:00         | 15:00 | Building Deep Syntax Structures for User-Generated Content \[Djamé\] |
+|        15:00         | 16:00 |            The Groningen Parallel Meaning Bank \[Johan\]             |
+|        16:30         | 17:00 |       Meaning Representations for Quantitative Facts \[Matt\]        |
 
--   The Groningen Parallel Meaning bank \[Johan\]
+\|\| 17:00 \|\| 18:00 \|\| Real-World Challenges of Deep Understanding
+of Professional Level Text \[Vijay\] \\\\
 
--   Working towards ‘Standards’ in Symbolic Meaning Representations
-    \[Johan\]
+|       |     |                        |
+|-------|-----|------------------------|
+| 19:00 |     | Dinner: Jewel of India |
 
--   getting a corpus together that reflects some of the real-world
-    challenges of deep understanding of professional level text
-    \[Vijay\]
+|                       |       |                                                                          |
+|:---------------------:|:-----:|:------------------------------------------------------------------------:|
+| **Tuesday, March 20** |       |                                                                          |
+|         9:00          | 10:00 |        Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]        |
+|         10:00         | 11:00 |       Glue Semantics for Universal Dependencies \[Dag & Matthew\]        |
+|         11:30         | 12:30 |          Holes in the MRS Composition Algebra \[Stephan & Dan\]          |
+|         13:30         | 14:30 | A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan\] |
+|         14:30         | 15:30 |      AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas\]      |
+|         16:00         | 17:00 |                   Universal Semantic Tagging \[Johan\]                   |
+|         19:00         |       |                     Dinner: Bølgen og Moi Tjuvholmen                     |
 
--   Glue Semantics for Universal Dependencies \[Dag & Matthew\]
-
--   Holes in the MRS Composition Algebra \[Stephan & Dan\]
-
--   Building Deep Syntax Structures for User-Generated Content \[Djamé\]
-
--   Conversion from Alpino to Dutch Enhanced Dependencies \[Gosse\]
-
--   Enhancing UD Treebanks \[Joakim, Sebastian\]
-
--   Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]
-
--   A Constrained Graph Algebra for Semantic Parsing (with AMRs)
-    \[Meaghan\]
-
--   AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas\]
-
--   Semantic Roles for a Universal Semantics built atop UD. \[Siva,
-    Matt\]
-
--   Meaning Representations for Quantitative Facts (30 minutes) \[Matt\]
-
--   Deep Syntactic Graphs for French \[Marie, Djamé\]
+|                        |       |                                                                        |
+|:----------------------:|:-----:|:----------------------------------------------------------------------:|
+| **Wenesday, March 21** |       |                                                                        |
+|          9:00          | 10:00 | Semantic Roles for a Universal Semantics built atop UD. \[Siva, Matt\] |
+|         10:30          | 11:00 |   Towards ‘Standards’ in Symbolic Meaning Representations \[Johan\]    |
+|         11:00          | 12:30 |                               Discussion                               |
+|         13:00          |       |                     Lunch: Villa Paradiso Frogner                      |
