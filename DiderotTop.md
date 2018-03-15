@@ -59,10 +59,10 @@ of rooms in one of the nearby hotels.
 Here are some general hotel sites:
 
 -   Ibis (several locations in Paris with usually reasonable rates and
-    decent accommodations):
-    <http://www.ibishotel.com/%3C%3CBR%3E%3EThere> are three Ibis hotels
-    in the vicinity: Bercy Villages (just across the river),
-    Bibliothèque and Place d'Italie.
+    decent accommodations): <http://www.ibishotel.com/>
+
+    -   There are three Ibis hotels in the vicinity: Bercy Villages
+        (just across the river), Bibliothèque and Place d'Italie.
 
 -   <http://www.hotels-paris.com>
 
