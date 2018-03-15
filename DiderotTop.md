@@ -1,7 +1,10 @@
 # Background
 
-The 2018 DELPH-IN Summit will be hosted by Berthold Crysmann at the
-Université Paris Diderot from Monday, June 18, to Friday, June 22, 2018.
+The 2018 DELPH-IN Summit will be hosted by Berthold Crysmann
+(Laboratoire de linguistique formelle, CNRS & U Paris Diderot) from
+Monday, June 18, to Friday, June 22, 2018. The summit will be held on
+the Campus Rive Gauche, Paris 13e. Plenary sessions from Monday to
+Friday
 
 Please register your intention to participate on the
 [DiderotParticipants](DiderotParticipants) page.
@@ -9,6 +12,16 @@ Please register your intention to participate on the
 # Accomodation
 
 # Travel
+
+== To Paris ==
+
+### By air
+
+Par
+
+=== By rail ===
+
+## To Campus Rive Gauche
 
 # Schedule
 
