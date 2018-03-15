@@ -13,7 +13,8 @@ Please register your intention to participate on the
 For reasons unclear to me (I come here to work), Paris is a tourist
 destination almost all year round. The 13th and neighbouring 12th and
 14th are probably less touristy than other arrondissements, e.g. the 5th
-(Quartier latin) or 6th (St Germain). In order to choose a place to
+(Quartier latin) or 6th (St Germain). The 11th and 20th are not far
+either and should be affordable as well. In order to choose a place to
 stay, best have a look at metro connections first. M° 14 is probably the
 fastest metro, so if you stay anywhere on that line you should be able
 to get to the summit quickly.
@@ -23,11 +24,6 @@ too far from the venue.
 
 -   [Hôtel Cantagrel](http://www.hotelcantagrel.com/). M°: Bibliothèque
     François Mitterrand, tel. : 01 53 82 84 84 Rooms: 1-2 100 euros
-
--   [Hôtel
-    Picard](http://www.france-hotel-guide.com/france/75003-picard-paris.php?langue=en).
-    M°: République, tel. : 01 48 87 53 82 Rooms: 1-52 euros, 2-58 euros,
-    3-123 euros
 
 -   [Hôtel de la Porte Dorée](http://www.hoteldelaportedoree.com/). M°
     Porte dorée (12ème), tel. : 01 47 00 54 05 Rooms: 1-55 euros, 2-75
@@ -143,12 +139,14 @@ You can get there using the following public transport:
 For bus, metro, tram and inner-city RER you can use the same tickets.
 Best buy them in batches of 10 (carnet). You can take as many
 connections between metro lines within Paris on a single ticket, but you
-need a new ticket if you change between metro/rer or bus or tram.
+need a new ticket if you change between metro/rer or bus or tram. See
+<http://www.ratp.fr> for connections and schedules.
 
 Paris also has an excellent bike hire service Velib, run by the city,
 which offers a seven day pass for 15 EUR
 (<https://www.velib-metropole.fr/en_GB/offers/pass>) that permits to
-take out 5 bikes simultaneously.
+take out 5 bikes simultaneously.To find available bikes and drop offs
+you will need a smartphone app.
 
 # Schedule
 
