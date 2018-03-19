@@ -92,6 +92,6 @@ above examples), which we will collect incrementally.
 
 # Open Issues
 
-\* Should additional argument relations in enhanced dependencies be
-limited to obligatory cases (like control) or should we also include
-non-obligatory cases (like adjunct participles and infinitives)?
+-   Should additional argument relations in enhanced dependencies be
+    limited to obligatory cases (like control) or should we also include
+    non-obligatory cases (like adjunct participles and infinitives)?
