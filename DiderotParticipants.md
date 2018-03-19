@@ -107,7 +107,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [MathieuMorey](/MathieuMorey)
 
--   [LuisMorgadoCosta](LuisMorgadoCosta)
+-   [LuisMorgadoCosta](LuisMorgadoCosta) (Mon-Fri)
 
 -   [DavidMott](DavidMott)
 
