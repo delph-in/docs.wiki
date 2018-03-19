@@ -15,7 +15,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [EmilyBender](EmilyBender) (lundi à vendredi)
 
--   [FrancisBond](FrancisBond)
+-   [FrancisBond](FrancisBond) (Mon-Fri)
 
 -   [AntonioBranco](AntonioBranco)
 
