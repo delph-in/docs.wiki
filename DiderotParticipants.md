@@ -37,7 +37,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [RebeccaDridan](RebeccaDridan)
 
--   [GuyEmerson](GuyEmerson)
+-   [GuyEmerson](GuyEmerson) (Mon-Fri)
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
