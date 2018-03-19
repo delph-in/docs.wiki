@@ -69,7 +69,7 @@ above examples), which we will collect incrementally.
 |        15:00         | 16:00 |                     Building Deep Syntax Structures for User-Generated Content \[Djamé\]                     |
 |        16:30         | 17:00 |                           Meaning Representations for Quantitative Facts \[Matt\]                            |
 |        17:00         | 18:00 |               Real-World Challenges of Deep Understanding of Professional Level Text \[Vijay\]               |
-|        19:00         |       |                                            Dinner: Jewel of India                                            |
+|        19:00         |       |                              Dinner: [Jewel of India](http://jewelofindia.no/)                               |
 
 |                       |       |                                                                                     |
 |:---------------------:|:-----:|:-----------------------------------------------------------------------------------:|
@@ -80,7 +80,7 @@ above examples), which we will collect incrementally.
 |         13:30         | 14:30 | A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\] |
 |         14:30         | 15:30 |      AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]      |
 |         16:00         | 17:00 |                        Universal Semantic Tagging \[Johan\]                         |
-|         19:00         |       |                          Dinner: Bølgen og Moi Tjuvholmen                           |
+|         19:00         |       | Dinner: [Bølgen og Moi Tjuvholmen](https://bolgenogmoi.no/restauranter/tjuvholmen/) |
 
 |                        |       |                                                                        |
 |:----------------------:|:-----:|:----------------------------------------------------------------------:|
@@ -88,7 +88,7 @@ above examples), which we will collect incrementally.
 |          9:00          | 10:00 | Semantic Roles for a Universal Semantics built atop UD. \[Siva, Matt\] |
 |         10:30          | 11:00 |   Towards ‘Standards’ in Symbolic Meaning Representations \[Johan\]    |
 |         11:00          | 12:30 |                               Discussion                               |
-|         13:00          |       |                     Lunch: Villa Paradiso Frogner                      |
+|         13:00          |       | Lunch: [Villa Paradiso Frogner](https://www.villaparadisofrogner.no/)  |
 
 # Open Issues
 
