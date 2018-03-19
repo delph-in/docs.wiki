@@ -89,3 +89,9 @@ above examples), which we will collect incrementally.
 |         10:30          | 11:00 |   Towards ‘Standards’ in Symbolic Meaning Representations \[Johan\]    |
 |         11:00          | 12:30 |                               Discussion                               |
 |         13:00          |       |                     Lunch: Villa Paradiso Frogner                      |
+
+# Open Issues
+
+\* Should additional argument relations in enhanced dependencies be
+limited to obligatory cases (like control) or should we also include
+non-obligatory cases (like adjunct participles and infinitives)?
