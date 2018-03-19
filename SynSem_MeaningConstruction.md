@@ -65,8 +65,8 @@ above examples), which we will collect incrementally.
 |         9:30         | 10:30 |                Deep Syntactic Graphs for French \[Marie, Djamé\]                 |
 |        10:30         | 11:30 |                   Enhancing UD Treebanks \[Joakim, Sebastian\]                   |
 |        12:00         | 13:00 |                    Homework Review: CCS Enhanced Dependencies                    |
-|        14:00         | 15:00 |       Building Deep Syntax Structures for User-Generated Content \[Djamé\]       |
-|        15:00         | 16:00 |                  The Groningen Parallel Meaning Bank \[Johan\]                   |
+|        15:00         | 16:00 |                (More) Homework Review: CCS Enhanced Dependencies                 |
+|        15:00         | 16:00 |       Building Deep Syntax Structures for User-Generated Content \[Djamé\]       |
 |        16:30         | 17:00 |             Meaning Representations for Quantitative Facts \[Matt\]              |
 |        17:00         | 18:00 | Real-World Challenges of Deep Understanding of Professional Level Text \[Vijay\] |
 |        19:00         |       |                              Dinner: Jewel of India                              |
