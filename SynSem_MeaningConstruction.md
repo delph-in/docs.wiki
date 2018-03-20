@@ -75,7 +75,7 @@ above examples), which we will collect incrementally.
 |:---------------------:|:-----:|:------------------------------------------------------------------------------------------------------------------------:|
 | **Tuesday, March 20** |       |                                                                                                                          |
 |         9:00          | 10:00 |                                Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]                                |
-|         10:00         | 11:00 |                               Glue Semantics for Universal Dependencies \[Dag & Matthew\]                                |
+|         10:00         | 11:00 | [Glue Semantics for Universal Dependencies](http://svn.emmtee.net/trunk/cas/udmc/0318/gotham+haug.pdf) \[Dag & Matthew\] |
 |         11:30         | 12:30 | [Holes in the MRS Composition Algebra](http://svn.emmtee.net/trunk/cas/udmc/0318/oepen+flickinger.pdf) \[Stephan & Dan\] |
 |         14:15         | 15:00 |              (Even More) Homework Review: [CCS Enhanced Dependencies](http://svn.emmtee.net/trunk/cas/udmc)              |
 |         15:00         | 16:00 |                   A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\]                    |
