@@ -77,9 +77,9 @@ above examples), which we will collect incrementally.
 |         9:00          | 10:00 |                    Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]                    |
 |         10:00         | 11:00 |                   Glue Semantics for Universal Dependencies \[Dag & Matthew\]                    |
 |         11:30         | 12:30 |                      Holes in the MRS Composition Algebra \[Stephan & Dan\]                      |
-|         13:30         | 14:30 | (Even More) Homework Review: [CCS Enhanced Dependencies](http://logon.emmtee.net/trunk/cas/udmc) |
-|         14:30         | 15:30 |       A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\]        |
-|         16:00         | 17:00 |            AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]             |
+|         14:15         | 15:00 | (Even More) Homework Review: [CCS Enhanced Dependencies](http://logon.emmtee.net/trunk/cas/udmc) |
+|         15:00         | 16:00 |       A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\]        |
+|         16:30         | 17:30 |            AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]             |
 |         19:00         |       |       Dinner: [Bølgen og Moi Tjuvholmen](https://bolgenogmoi.no/restauranter/tjuvholmen/)        |
 
 |                        |       |                                                                        |
