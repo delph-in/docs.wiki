@@ -65,22 +65,22 @@ above examples), which we will collect incrementally.
 |         9:30         | 10:30 |                                             Deep Syntactic Graphs for French \[Marie, Djamé\]                                              |
 |        10:30         | 11:30 |                [Enhancing UD Treebanks](http://svn.emmtee.net/trunk/cas/udmc/0318/nivre+schuster.pdf) \[Joakim, Sebastian\]                |
 |        12:00         | 13:00 |                            Homework Review: [CCS Enhanced Dependencies](http://logon.emmtee.net/trunk/cas/udmc)                            |
-|        15:00         | 16:00 |                        (More) Homework Review: [CCS Enhanced Dependencies](http://logon.emmtee.net/trunk/cas/udmc)                         |
+|        15:00         | 16:00 |                         (More) Homework Review: [CCS Enhanced Dependencies](http://svn.emmtee.net/trunk/cas/udmc)                          |
 |        15:00         | 16:00 |                                    Building Deep Syntax Structures for User-Generated Content \[Djamé\]                                    |
 |        16:30         | 17:00 |                                          Meaning Representations for Quantitative Facts \[Matt\]                                           |
 |        17:00         | 18:00 | [Real-World Challenges of Deep Understanding of Professional Level Text](http://svn.emmtee.net/trunk/cas/udmc/0318/saraswat.pdf) \[Vijay\] |
 |        19:00         |       |                                             Dinner: [Jewel of India](http://jewelofindia.no/)                                              |
 
-|                       |       |                                                                                                  |
-|:---------------------:|:-----:|:------------------------------------------------------------------------------------------------:|
-| **Tuesday, March 20** |       |                                                                                                  |
-|         9:00          | 10:00 |                    Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]                    |
-|         10:00         | 11:00 |                   Glue Semantics for Universal Dependencies \[Dag & Matthew\]                    |
-|         11:30         | 12:30 |                      Holes in the MRS Composition Algebra \[Stephan & Dan\]                      |
-|         14:15         | 15:00 | (Even More) Homework Review: [CCS Enhanced Dependencies](http://logon.emmtee.net/trunk/cas/udmc) |
-|         15:00         | 16:00 |       A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\]        |
-|         16:30         | 17:30 |            AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]             |
-|         19:00         |       |       Dinner: [Bølgen og Moi Tjuvholmen](https://bolgenogmoi.no/restauranter/tjuvholmen/)        |
+|                       |       |                                                                                                                          |
+|:---------------------:|:-----:|:------------------------------------------------------------------------------------------------------------------------:|
+| **Tuesday, March 20** |       |                                                                                                                          |
+|         9:00          | 10:00 |                                Universal Typed Semantic Parsing \[Siva, Matt, Sebastian\]                                |
+|         10:00         | 11:00 |                               Glue Semantics for Universal Dependencies \[Dag & Matthew\]                                |
+|         11:30         | 12:30 | [Holes in the MRS Composition Algebra](http://svn.emmtee.net/trunk/cas/udmc/0318/oepen+flickinger.pdf) \[Stephan & Dan\] |
+|         14:15         | 15:00 |              (Even More) Homework Review: [CCS Enhanced Dependencies](http://svn.emmtee.net/trunk/cas/udmc)              |
+|         15:00         | 16:00 |                   A Constrained Graph Algebra for Semantic Parsing (with AMRs) \[Meaghan, Alexander\]                    |
+|         16:30         | 17:30 |                        AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]                         |
+|         19:00         |       |                   Dinner: [Bølgen og Moi Tjuvholmen](https://bolgenogmoi.no/restauranter/tjuvholmen/)                    |
 
 |                        |       |                                                                        |
 |:----------------------:|:-----:|:----------------------------------------------------------------------:|
