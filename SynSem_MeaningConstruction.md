@@ -97,6 +97,11 @@ not limited to the above examples), which we will collect incrementally.
 
 # Open Issues
 
+-   Where is the dividing line (and relevant literature) between
+    grammaticized (‘obligatory’) control and anaphoric coreference? Some
+    phenomena mentioned: Bare relatives, non-finite ‘relatives’,
+    participial adjuncts, purpose infinitivals, ‘without paying’,
+    pronoun resolution.
 -   Should additional argument relations in enhanced dependencies be
     limited to obligatory cases (like control) or should we also include
     non-obligatory cases (like adjunct participles and infinitives)?
@@ -104,11 +109,6 @@ not limited to the above examples), which we will collect incrementally.
     (universal) dependencies; what is the relation to semantics;
     parallelism to, say, LFG f-structures? Distinguish ‘localizing’
     extant information vs. adding additional information.
--   Where is the dividing line (and relevant literature) between
-    grammaticized (‘obligatory’) control and anaphoric coreference? Some
-    phenomena mentioned: Bare relatives, non-finite ‘relatives’,
-    participial adjuncts, purpose infinitivals, ‘without paying’,
-    pronoun resolution.
 -   Design choices when adding information: Additional edges vs. more
     empty nodes; see the image below.
 -   Revise, extend, and annotate a (preferably multi-lingual) test suite
