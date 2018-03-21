@@ -95,5 +95,8 @@ above examples), which we will collect incrementally.
 -   Should additional argument relations in enhanced dependencies be
     limited to obligatory cases (like control) or should we also include
     non-obligatory cases (like adjunct participles and infinitives)?
+-   How to articulate the objectives for and nature of enhanced
+    (universal) dependencies; what is the relation to semantics;
+    parallelism to, say, LFG f-structures?
 
 <img src="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" title="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" class="external_image" alt="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" />
