@@ -110,6 +110,8 @@ not limited to the above examples), which we will collect incrementally.
     pronoun resolution.
 -   Design choices when adding information: Additional edges vs. more
     empty nodes; see the image below.
+-   Revise, extend, and annotate a (preferably multi-lingual) test suite
+    test suite of relevant examplars?
 -   Different approaches to (thematic) argument identification:
     predicate-specific (argument identification or proto-roles) vs.
     ‘full-fledged’ role inventory (that, possibly, can be interpreted
