@@ -50,9 +50,10 @@ with Dag and Stephan as soon as possible. Accomodation and meals while
 in Oslo will be covered by [SynSem](SynSem) directly.
 
 Please submit your receipts for travel (airfare and airport transfers)
-for
-[reimbursement](https://cas.oslo.no/expense-reimbursement-for-guests/)
-on-line no later than mid-April.
+for [reimbursement
+on-line](https://cas.oslo.no/expense-reimbursement-for-guests/) no later
+than mid-April. After Sunday, April 15, 2018, the Norwegian tax payer
+can no longer guarantee reimbursements.
 
 # Programme
 
