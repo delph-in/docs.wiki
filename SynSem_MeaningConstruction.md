@@ -114,9 +114,10 @@ not limited to the above examples), which we will collect incrementally.
 -   Revise, extend, and annotate a (preferably multi-lingual) test suite
     test suite of relevant examplars?
 -   Which layers of analysis should one expect in (domain- and
-    task-independent) ‘linguistic semantics’, e.g. predicate–argument
-    structure, argument labeling, scope, word senses, presuppositions,
-    information structure, (anaphoric) coreference, etc.
+    task-independent) (sentence-level) ‘linguistic semantics’, e.g.
+    predicate–argument structure, argument labeling, scope, word senses,
+    presuppositions, information structure, (anaphoric) coreference,
+    etc.
 -   Different approaches to (thematic) argument identification:
     predicate-specific (argument identification or proto-roles) vs.
     ‘full-fledged’ role inventory (that, possibly, can be interpreted
