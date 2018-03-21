@@ -54,10 +54,9 @@ in Oslo will be covered by [SynSem](SynSem) directly.
 We expect to prepare the programme collectively, with presentation (or
 maybe demonstration) and discussion slots as obvious building blocks.
 All participants are invited to (though not required) to present on
-their ongoing work, possibly in collaborating teams (e.g. Dag and
-Matthew on glue semantics for UD). In a first instance, we welcome
-suggestions for programme elements (of any type, not limited to the
-above examples), which we will collect incrementally.
+their ongoing work, possibly in collaborating teams. In a first
+instance, we welcome suggestions for programme elements (of any type,
+not limited to the above examples), which we will collect incrementally.
 
 |                      |       |                                                                                                                                             |
 |:--------------------:|:-----:|:-------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -97,10 +96,12 @@ above examples), which we will collect incrementally.
     non-obligatory cases (like adjunct participles and infinitives)?
 -   How to articulate the objectives for and nature of enhanced
     (universal) dependencies; what is the relation to semantics;
-    parallelism to, say, LFG f-structures?
+    parallelism to, say, LFG f-structures? Distinguish ‘localizing’
+    extant information vs. adding additional information.
 -   Where is the dividing line (and relevant literature) between
     grammaticized (‘obligatory’) control and anaphoric coreference? Some
-    phenomena mentioned: Bare relatives, non-finite ‘relatives’, purpose
-    infinitivals, ‘without paying’, pronoun resolution.
+    phenomena mentioned: Bare relatives, non-finite ‘relatives’,
+    participial adjuncts, purpose infinitivals, ‘without paying’,
+    pronoun resolution.
 
 <img src="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" title="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" class="external_image" alt="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" />
