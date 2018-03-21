@@ -82,13 +82,13 @@ above examples), which we will collect incrementally.
 |         16:30         | 17:30 |                        AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]                         |
 |         19:00         |       |                   Dinner: [Bølgen og Moi Tjuvholmen](https://bolgenogmoi.no/restauranter/tjuvholmen/)                    |
 
-|                        |       |                                                                        |
-|:----------------------:|:-----:|:----------------------------------------------------------------------:|
-| **Wenesday, March 21** |       |                                                                        |
-|          9:00          | 10:00 | Semantic Roles for a Universal Semantics built atop UD. \[Siva, Matt\] |
-|         10:30          | 11:00 |   Towards ‘Standards’ in Symbolic Meaning Representations \[Johan\]    |
-|         11:00          | 12:30 |                               Discussion                               |
-|         13:00          |       | Lunch: [Villa Paradiso Frogner](https://www.villaparadisofrogner.no/)  |
+|                        |       |                                                                                  |
+|:----------------------:|:-----:|:--------------------------------------------------------------------------------:|
+| **Wenesday, March 21** |       |                                                                                  |
+|          9:00          | 10:00 |      Semantic Roles for a Universal Semantics built atop UD. \[Siva, Matt\]      |
+|         10:30          | 11:00 | Reflections on Syntactico-Semantic Representation (and Maybe Processing) \[Jan\] |
+|         11:00          | 12:30 |                                    Discussion                                    |
+|         13:00          |       |      Lunch: [Villa Paradiso Frogner](https://www.villaparadisofrogner.no/)       |
 
 # Open Issues
 
