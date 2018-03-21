@@ -98,5 +98,7 @@ above examples), which we will collect incrementally.
 -   How to articulate the objectives for and nature of enhanced
     (universal) dependencies; what is the relation to semantics;
     parallelism to, say, LFG f-structures?
+-   Where is the dividing line (and relevant literature) between
+    grammaticized (‘obligatory’) control and anaphoric coreference?
 
 <img src="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" title="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" class="external_image" alt="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" />
