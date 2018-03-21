@@ -99,6 +99,8 @@ above examples), which we will collect incrementally.
     (universal) dependencies; what is the relation to semantics;
     parallelism to, say, LFG f-structures?
 -   Where is the dividing line (and relevant literature) between
-    grammaticized (‘obligatory’) control and anaphoric coreference?
+    grammaticized (‘obligatory’) control and anaphoric coreference? Some
+    phenomena mentioned: Bare relatives, non-finite ‘relatives’, purpose
+    infinitivals, ‘without paying’, pronoun resolution.
 
 <img src="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" title="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" class="external_image" alt="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" />
