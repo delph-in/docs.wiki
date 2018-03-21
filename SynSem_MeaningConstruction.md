@@ -49,6 +49,11 @@ travel arrangements to Oslo within these limits, please make contact
 with Dag and Stephan as soon as possible. Accomodation and meals while
 in Oslo will be covered by [SynSem](SynSem) directly.
 
+Please submit your receipts for travel (airfare and airport transfers)
+for
+[reimbursement](https://cas.oslo.no/expense-reimbursement-for-guests/)
+on-line no later than mid-April.
+
 # Programme
 
 We expect to prepare the programme collectively, with presentation (or
