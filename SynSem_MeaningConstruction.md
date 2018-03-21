@@ -116,7 +116,7 @@ not limited to the above examples), which we will collect incrementally.
 -   Which layers of analysis should one expect in (domain- and
     task-independent) ‘linguistic semantics’, e.g. predicate–argument
     structure, argument labeling, scope, word senses, presuppositions,
-    (anaphoric) coreference, etc.
+    information structure, (anaphoric) coreference, etc.
 -   Different approaches to (thematic) argument identification:
     predicate-specific (argument identification or proto-roles) vs.
     ‘full-fledged’ role inventory (that, possibly, can be interpreted
