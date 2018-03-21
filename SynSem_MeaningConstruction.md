@@ -104,6 +104,10 @@ not limited to the above examples), which we will collect incrementally.
     participial adjuncts, purpose infinitivals, ‘without paying’,
     pronoun resolution.
 -   Design choices when adding information: Additional edges vs. more
-    empty nodes; e.g.
+    empty nodes; see the image below.
+-   Different approaches to (thematic) argument identification:
+    predicate-specific (argument identification or proto-roles) vs.
+    ‘full-fledged’ role inventory (that, possibly, can be interpreted
+    across predicates and languages)?
 
 <img src="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" title="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" class="external_image" alt="http://svn.emmtee.net/trunk/cas/udmc/0318/relatives.jpg" />
