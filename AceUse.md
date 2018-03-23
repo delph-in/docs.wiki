@@ -60,3 +60,14 @@ These refer to (FCB thinks):
 | instances | ???                      | everything else: roots, chart-mapping rules, ??? |
 | string    | distinct strings         |                                                  |
 | features  | distinct features        |                                                  |
+
+### YY input mode
+
+The YY input mode (see the corresponding section in
+[PetInput](PetInput)) allows you to pass information such as POS tags.
+
+    cat yy.txt | ace -g erg1214.dat -y
+
+where yy.txt contains inputs like:
+
+    (42, 0, 1, <0:11>, 1, "Tokenization", 0, "null", "NNP" 0.7677 "NN" 0.2323)
