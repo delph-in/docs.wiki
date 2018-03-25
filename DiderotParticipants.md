@@ -127,7 +127,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ZinaPozen](ZinaPozen)
 
--   [UlrichSchaefer](UlrichSchaefer)
+-   [UlrichSchaefer](UlrichSchaefer) (Mon-Wed)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
