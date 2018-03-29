@@ -84,7 +84,7 @@ not limited to the above examples), which we will collect incrementally.
 |         11:30         | 12:30 |          [Holes in the MRS Composition Algebra](http://svn.emmtee.net/trunk/cas/udmc/0318/oepen+flickinger.pdf) \[Stephan & Dan\]           |
 |         14:15         | 15:00 |                       (Even More) Homework Review: [CCS Enhanced Dependencies](http://svn.emmtee.net/trunk/cas/udmc)                        |
 |         15:00         | 16:00 | [A Constrained Graph Algebra for Semantic Parsing (with AMRs)](http://svn.emmtee.net/trunk/cas/udmc/0318/fowlie.pdf) \[Meaghan, Alexander\] |
-|         16:30         | 17:30 |                                  AMR Dependency Parsing with a Typed Semantic Algebra \[Jonas, Alexander\]                                  |
+|         16:30         | 17:30 |    [AMR Dependency Parsing with a Typed Semantic Algebra](http://svn.emmtee.net/trunk/cas/udmc/0318/groschwitz.pdf) \[Jonas, Alexander\]    |
 |         19:00         |       |                             Dinner: [Bølgen og Moi Tjuvholmen](https://bolgenogmoi.no/restauranter/tjuvholmen/)                             |
 
 |                        |       |                                                                                                                  |
