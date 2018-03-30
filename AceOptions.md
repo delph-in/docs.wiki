@@ -1,7 +1,7 @@
 # ACE Command-line Options
 
-Below are the most common command-line usages of ACE, followed by a
-complete reference for all the command-line options.
+Below are the most common command-line usages of [ACE](AceTop), followed
+by a complete reference for all the command-line options.
 
 Parsing (input is one sentence per line): *ace -g grammar.dat
 \[input-file\] \[-1 \| -n count\]*
