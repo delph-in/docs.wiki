@@ -3,9 +3,9 @@
 The [SynSem research
 group](https://cas.oslo.no/research-groups/synsem-from-form-to-meaning-integrating-linguistics-and-computing-article1805-827.html)
 at the Oslo Center for Advanced Study (CAS) holds a working meeting on
-broad-coverage meaning representation. The meeting will be held from
-Monday, May 28, to Wednesday, May 30, 2018, most likely at [Quality
-Hotel
+design decisions in broad-coverage meaning representation. The meeting
+will be held from Monday, May 28, to Wednesday, May 30, 2018, most
+likely at [Quality Hotel
 Leangkollen](https://www.nordicchoicehotels.no/hotell/norge/asker/quality-hotel-leangkollen/?utm_source=googlemybusiness&utm_medium=organic&utm_campaign=regular-pictures)
 just outside Oslo. We expect to start the programme on Monday morning
 after breakfast, i.e. encourage everyone to travel to Oslo on Sunday
