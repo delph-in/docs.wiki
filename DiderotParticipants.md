@@ -31,7 +31,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
--   [BertholdCrysmann](BertholdCrysmann)
+-   [BertholdCrysmann](BertholdCrysmann) (Mon-Fri)
 
 -   [ChrisCurtis](ChrisCurtis)
 
