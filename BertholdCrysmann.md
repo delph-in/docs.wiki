@@ -1,4 +1,4 @@
-## Berthold Crysmann
+## Berthold Crysmann (Mon-Fri, who would have guessed;-)
 
 CNRS, Laboratoire de linguistique formelle (UMR 7110), Paris-Diderot
 
