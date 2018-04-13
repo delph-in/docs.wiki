@@ -30,6 +30,8 @@ grammar using the following command.
 
 -   [Grammar
     Catalogue](http://moin.delph-in.net/GrammarCatalogue/#Indonesian_Resource_Grammar_.28INDRA.29)
+    (check INDRA/METADATA, ./create-catalogue-entry.sh \~/grammar/INDRA/
+    -w for html or -l for latex)
 
 -   Processing: [IndraAce](IndraAce),
     [IndraPreprocessing](IndraPreprocessing),
