@@ -27,11 +27,11 @@ generating metadata.
 | [G-CLIMB Dutch](/GrammarCatalogue#DMG)                                   | Dutch                                                  | [AntskeFokkens](AntskeFokkens)               |
 | [ManGO](/GrammarCatalogue#MGO)                                           | Mandarin Chinese                                       | [JustinChunleiYang](JustinChunleiYang)       |
 | [HeGram](/GrammarCatalogue#HeGram)                                       | Hebrew                                                 | [LivnatHerzigSheinfux](LivnatHerzigSheinfux) |
+| [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
 | *Experimental grammars*                                                  |                                                        |                                              |
 |                                                                          | Turkish                                                | [AntskeFokkens](AntskeFokkens)               |
 |                                                                          | Georgian                                               | [IrinaBorisova](/IrinaBorisova)              |
 |                                                                          | [Thai](http://www.thai-language.com/testsuite-results) | [GlennSlayden](GlennSlayden)                 |
-| [Indonesian Resource Grammar (INDRA)](/GrammarCatalogue#INDRA)           | Indonesian                                             | [DavidMoeljadi](DavidMoeljadi)               |
 | [Vietnamese Resource Grammar Obviously (VIRGO)](/GrammarCatalogue#VIRGO) | Vietnamese                                             | [TuanAnhLe](TuanAnhLe)                       |
 
 ## English Resource Grammar (ERG)
@@ -341,19 +341,23 @@ generating metadata.
 |-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | maintainer                  | [DavidMoeljadi](DavidMoeljadi)                                                                                                                             |
 | contributors                | [DavidMoeljadi](DavidMoeljadi); [FrancisBond](FrancisBond); [SanghounSong](SanghounSong); [DanFlickinger](DanFlickinger); [MichaelGoodman](MichaelGoodman) |
-| contact                     | <D001@ntu.edu.sg>                                                                                                                                          |
+| contact                     | <davidmoeljadi@gmail.com>                                                                                                                                  |
+| website                     | <http://moin.delph-in.net/IndraTop>                                                                                                                        |
+| demo                        | <http://chimpanzee.ling.washington.edu/demophin/indra/>                                                                                                    |
 | documentation               | <http://moin.delph-in.net/IndraTop>                                                                                                                        |
-| latest release              | 2015-05-17                                                                                                                                                 |
+| issue tracker               | <https://github.com/davidmoeljadi/INDRA>                                                                                                                   |
+| version control             | <https://github.com/davidmoeljadi/INDRA>                                                                                                                   |
+| latest release              | 2018-01-23                                                                                                                                                 |
 | canonical citation          | [Moeljadi, Bond, and Song 2015](http://aclweb.org/anthology/W/W15/W15-3302.pdf)                                                                            |
 | license                     | MIT                                                                                                                                                        |
-| grammar type                | [Experimental grammar](/GrammarCatalogue#GrammarTypes)                                                                                                     |
+| grammar type                | [Medium-sized linguistic grammar](/GrammarCatalogue#GrammarTypes)                                                                                          |
 | required external resources | [Indonesian POS Tagger](http://bahasa.cs.ui.ac.id/postag/tagger) (for unknown word handling)                                                               |
 | associated resources        | bridging rules, transfer grammars for machine translation, unknown word handling with YY-mode                                                              |
-| lexical items               | 15990                                                                                                                                                      |
-| lexical rules               | 9                                                                                                                                                          |
-| grammar rules               | 29                                                                                                                                                         |
+| lexical items               | 16751                                                                                                                                                      |
+| lexical rules               | 19                                                                                                                                                         |
+| grammar rules               | 44                                                                                                                                                         |
 | features                    | 164                                                                                                                                                        |
-| types (with glb)            | 1885                                                                                                                                                       |
+| types (with glb)            | 2066                                                                                                                                                       |
 
 ## Vietnamese Resource Grammar (Obviously) (VIRGO)
 
