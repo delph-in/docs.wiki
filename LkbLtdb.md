@@ -42,6 +42,8 @@ New in 2014 (coming soon):
 -   adds the information from the [grammar
     catalogue](/GrammarCatalogue#GeneratingMetadata)
 
+-   \* you have to have installed the Grammar Catalogue
+
 -   faster cleaner python
 
 -   dependency on [PyDelphin](https://github.com/goodmami/pydelphin)
