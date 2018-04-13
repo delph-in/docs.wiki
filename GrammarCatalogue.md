@@ -337,27 +337,27 @@ generating metadata.
 
 *Published 2015-07-06*
 
-|                             |                                                                                                                                                            |
-|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| maintainer                  | [DavidMoeljadi](DavidMoeljadi)                                                                                                                             |
-| contributors                | [DavidMoeljadi](DavidMoeljadi); [FrancisBond](FrancisBond); [SanghounSong](SanghounSong); [DanFlickinger](DanFlickinger); [MichaelGoodman](MichaelGoodman) |
-| contact                     | <davidmoeljadi@gmail.com>                                                                                                                                  |
-| website                     | <http://moin.delph-in.net/IndraTop>                                                                                                                        |
-| demo                        | <http://chimpanzee.ling.washington.edu/demophin/indra/>                                                                                                    |
-| documentation               | <http://moin.delph-in.net/IndraTop>                                                                                                                        |
-| issue tracker               | <https://github.com/davidmoeljadi/INDRA>                                                                                                                   |
-| version control             | <https://github.com/davidmoeljadi/INDRA>                                                                                                                   |
-| latest release              | 2018-01-23                                                                                                                                                 |
-| canonical citation          | [Moeljadi, Bond, and Song 2015](http://aclweb.org/anthology/W/W15/W15-3302.pdf)                                                                            |
-| license                     | MIT                                                                                                                                                        |
-| grammar type                | [Medium-sized linguistic grammar](/GrammarCatalogue#GrammarTypes)                                                                                          |
-| required external resources | [Indonesian POS Tagger](http://bahasa.cs.ui.ac.id/postag/tagger) (for unknown word handling)                                                               |
-| associated resources        | bridging rules, transfer grammars for machine translation, unknown word handling with YY-mode                                                              |
-| lexical items               | 16751                                                                                                                                                      |
-| lexical rules               | 19                                                                                                                                                         |
-| grammar rules               | 44                                                                                                                                                         |
-| features                    | 164                                                                                                                                                        |
-| types (with glb)            | 2066                                                                                                                                                       |
+|                             |                                                                                                                                                                                                  |
+|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| maintainer                  | [DavidMoeljadi](DavidMoeljadi)                                                                                                                                                                   |
+| contributors                | [DavidMoeljadi](DavidMoeljadi); [FrancisBond](FrancisBond); [SanghounSong](SanghounSong); [DanFlickinger](DanFlickinger); [MichaelGoodman](MichaelGoodman); [LuisMorgadoCosta](LuisMorgadoCosta) |
+| contact                     | <davidmoeljadi@gmail.com>                                                                                                                                                                        |
+| website                     | <http://moin.delph-in.net/IndraTop>                                                                                                                                                              |
+| demo                        | <http://chimpanzee.ling.washington.edu/demophin/indra/>                                                                                                                                          |
+| documentation               | <http://moin.delph-in.net/IndraTop>                                                                                                                                                              |
+| issue tracker               | <https://github.com/davidmoeljadi/INDRA>                                                                                                                                                         |
+| version control             | <https://github.com/davidmoeljadi/INDRA>                                                                                                                                                         |
+| latest release              | 2018-01-23                                                                                                                                                                                       |
+| canonical citation          | [Moeljadi, Bond, and Song 2015](http://aclweb.org/anthology/W/W15/W15-3302.pdf)                                                                                                                  |
+| license                     | MIT                                                                                                                                                                                              |
+| grammar type                | [Medium-sized linguistic grammar](/GrammarCatalogue#GrammarTypes)                                                                                                                                |
+| required external resources | [Indonesian POS Tagger](http://bahasa.cs.ui.ac.id/postag/tagger) (for unknown word handling)                                                                                                     |
+| associated resources        | bridging rules, transfer grammars for machine translation, unknown word handling with YY-mode                                                                                                    |
+| lexical items               | 16751                                                                                                                                                                                            |
+| lexical rules               | 19                                                                                                                                                                                               |
+| grammar rules               | 44                                                                                                                                                                                               |
+| features                    | 164                                                                                                                                                                                              |
+| types (with glb)            | 2066                                                                                                                                                                                             |
 
 ## Vietnamese Resource Grammar (Obviously) (VIRGO)
 
