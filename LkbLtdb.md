@@ -1,7 +1,10 @@
 The ***Linguistic Type Database*** provides some documentation for
 grammars made with the [LKB](LkbTop).
 
-This page is a very rough initial introduction.
+The code can be found on github: <https://github.com/fcbond/ltdb>
+
+This page is a very rough initial introduction and is somewhat out of
+date, the github is more up to date.
 
 The **Linguistic Type Database** (LTDB, née Lextype DB), describes types
 and rules of the grammar with frequency information from the treebank.
