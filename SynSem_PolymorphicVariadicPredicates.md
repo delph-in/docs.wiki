@@ -16,8 +16,8 @@
 
 -   Grimshaw
 
--   Something from formal literature on why predicates shouldn't be
-    polymorphic or variadic
+-   [Koller & Lascarides
+    2009](http://aclweb.org/anthology/E/E09/E09-1052.pdf)
 
 # Resources to Review
 
