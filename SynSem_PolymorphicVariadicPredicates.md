@@ -2,8 +2,9 @@
 
 # Reading List
 
--   \[\[<https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/1866/1638%7CFillmore>
-    1986\] Pragmatically controlled zero anaphora
+-   [Fillmore
+    1986](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/1866/1638)
+    Pragmatically controlled zero anaphora
 
 -   [Fillmore2007](https://books.google.no/books?hl=en&lr=&id=2iiLDr9FJJYC&oi=fnd&pg=PA129&dq=fillmore+definite+null+instantiation&ots=mFM3r34jH5&sig=nBccOt1vplGN-uqMK8d_EjwNs4c&redir_esc=y#v=onepage&q=fillmore%20definite%20null%20instantiation&f=false)
     Valency Issues in FrameNet
@@ -30,6 +31,14 @@
 
 -   Levin, B. (1993) English Verb Classes and Alternations: A
     Preliminary Investigation, University of Chicago Press, Chicago, IL.
+
+# Clear Cases
+
+-   Argument still there semantically even when dropped: *eat*
+
+-   Argument gone semantically if not satisfied syntactically: *kick*
+
+-   Accepts clausal complement only: *contend*
 
 # Other Wiki Pages
 
