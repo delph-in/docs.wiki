@@ -2,10 +2,16 @@
 
 # Reading List
 
--   Fillmore 1986
+-   \[\[<https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/1866/1638%7CFillmore>
+    1986\] Pragmatically controlled zero anaphora
 
 -   [Fillmore2007](https://books.google.no/books?hl=en&lr=&id=2iiLDr9FJJYC&oi=fnd&pg=PA129&dq=fillmore+definite+null+instantiation&ots=mFM3r34jH5&sig=nBccOt1vplGN-uqMK8d_EjwNs4c&redir_esc=y#v=onepage&q=fillmore%20definite%20null%20instantiation&f=false)
     Valency Issues in FrameNet
+
+-   [Johnson and Fillmore
+    2000](http://delivery.acm.org/10.1145/980000/974313/p56-johnson.pdf?ip=193.157.118.135&id=974313&acc=OPEN&key=4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35%2E6D218144511F3437&__acm__=1523876575_25770daa723fe7d7737cea01327f479f)
+    The FrameNet tagset for frame-semantic and syntactic coding of
+    predicate-argument structure
 
 -   Grimshaw
 
@@ -21,6 +27,9 @@
 -   [VerbNet](/VerbNet)
 
 -   FrameNet
+
+-   Levin, B. (1993) English Verb Classes and Alternations: A
+    Preliminary Investigation, University of Chicago Press, Chicago, IL.
 
 # Other Wiki Pages
 
