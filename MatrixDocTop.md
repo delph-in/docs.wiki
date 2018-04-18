@@ -81,6 +81,8 @@ including an access date:
 
 -   [Argument Optionality](MatrixDoc_ArgumentOptionality)
 
+-   [Clausal Modifiers](MatrixDoc_ClausalModifiers)
+
 -   [Lexicon](MatrixDoc_Lexicon)
 
 -   [Morphology](MatrixDoc_Morphology)
