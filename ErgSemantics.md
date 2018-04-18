@@ -33,21 +33,25 @@ documents, each typically discussing a specific semantic phenomenon or
 particular set of higher-level considerations. ERG meaning
 representations take the form of underspecified logical forms, adopting
 the framework of Minimal Recursion Semantics (MRS; [Copestake, et al.,
-2005)](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) An informal
-introduction to MRS, its use by the ERG, and basic terminology is
-provided by the [ErgSemantics/Basics](ErgSemantics_Basics) page. Beyond
-these more technical foundations, the
-[ErgSemantics/Design](ErgSemantics_Design) pages discuss broader
-linguistic design decisions, for example assumptions regarding
-quantification, or the notion of eventualities assumed. For first-time
-consumers of ERG meaning representations, these pages aim to establish
-the ‘scaffolding’ for the core of the ESD pages, viz. a collection of
-pages that present individual semantic phenomena. The ‘table of
-contents’ for this collection is available through the
+2005)](https://www.cl.cam.ac.uk/~aac10/papers/mrs.pdf) The
+[ErgSemantics/Essence](ErgSemantics_Essence) page provides a high-level
+characterization of what you can expect to find in these meaning
+representations. An informal introduction to MRS, its use by the ERG,
+and basic terminology is provided by the
+[ErgSemantics/Basics](ErgSemantics_Basics) page. Beyond these more
+technical foundations, the [ErgSemantics/Design](ErgSemantics_Design)
+pages discuss broader linguistic design decisions, for example
+assumptions regarding quantification, or the notion of eventualities
+assumed. For first-time consumers of ERG meaning representations, these
+pages aim to establish the ‘scaffolding’ for the core of the ESD pages,
+viz. a collection of pages that present individual semantic phenomena.
+The ‘table of contents’ for this collection is available through the
 [ErgSemantics/Inventory](ErgSemantics_Inventory) page, and the process
 we followed for selecting phenomena to document is described on the
 [ErgSemantics/Discovery](ErgSemantics_Discovery) page. We recommend
 starting the exploration of these resources via the following links:
+
+-   [High-Level Characterization](ErgSemantics_Essence)
 
 -   [Semi-Formal and Terminological Basics](ErgSemantics_Basics)
 
