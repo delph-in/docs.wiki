@@ -1,0 +1,17 @@
+Over tapas on 17 April 2018, the discussion of arguments v. adjuncts
+turned up an interesting avenue to explore: How do the degrees of
+freedom in ERG lexical entries relate to the various tests for the
+argument/adjunct distinction. This page is meant as a place to collect
+(a) those degrees of freedom/dimensions of variation, (b) work towards
+understanding how they do and don't cross-classify (surely some of the
+cells in that multidimensional matrix are empty) and (c) how they relate
+to the various tests in the literature.
+
+## Dimensions of variation
+
+-   Syntactically selected or not (aka "argument" v. "adjunct", in ERG
+    terms)
+-   Semantic role: none (e.g. in raising constructions), semantic
+    argument, semantic functor
+    -   Subdimension for semantic functor: scopal or non-scopal
+-   Obligatory or not
