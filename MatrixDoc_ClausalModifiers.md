@@ -15,29 +15,35 @@ instructions for using the questionnaire can be found
 
 # Citing the Clausal Modifier Library
 
-= Adverbial Clausal Modifiers = Drawing from the typological survey of
-Thompson et al. (2007) and description in Li and Thompson (1989), we
-divide adverbial clausal modifiers into three syntactic categories:
-Those marked by a free subordinator morpheme (1), those marked by a free
-subordinator morpheme pair (one in the subordinate clause and one in the
-matrix clause) (2), and those marked by special verbal morphology (3).
+= Adverbial Clausal Modifiers =
+
+Drawing from the typological survey of Thompson et al. (2007) and
+description in Li and Thompson (1989), we divide adverbial clausal
+modifiers into three syntactic categories: Those marked by a free
+subordinator morpheme (1), those marked by a free subordinator morpheme
+pair (one in the subordinate clause and one in the matrix clause) (2),
+and those marked by special verbal morphology (3).
 
 \(1\) Ame ga agaru to, Gon wa hotto shite ana kara haidemashita
 
--   rain NOM stop when Gon TOP relief performing hole from snuck.out
-    \`When the rain stopped, Gon got relieved and came out of the hole'
-    \[jpn\] (Thompson et al., 2007)
+rain NOM stop when Gon TOP relief performing hole from snuck.out
+
+\`When the rain stopped, Gon got relieved and came out of the hole'
+\[jpn\] (Thompson et al., 2007)
 
 \(2\) Yīnwèi tiān hēi le, suǒyǐ wǒ méi chǖ-qu
 
--   because sky black CRS so I no exit-go \`Because it had gotten dark,
-    I didn't go out.' \[cmn\] (Li and Thompson, 1989)
+because sky black CRS so I no exit-go
+
+\`Because it had gotten dark, I didn't go out.' \[cmn\] (Li and
+Thompson, 1989)
 
 \(3\) Yaʔáʃ ŋéŋi $uŋá-l kí-ʃ pu-wá-qi-pi
 
--   man leave.remote woman house.ACC her-sweep-PURP\\\\ \`The man left
-    in order for the woman to sweep the house' \[lui\] (Thompson et
-    al., 2007)
+man leave.remote woman house.ACC her-sweep-PURP
+
+\`The man left in order for the woman to sweep the house' \[lui\]
+(Thompson et al., 2007)
 
 # Options
 
