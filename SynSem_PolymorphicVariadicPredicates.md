@@ -26,7 +26,7 @@
 
 -   Prague valency lexicon
 
--   [VerbNet](/VerbNet)
+-   VerbNet
 
 -   FrameNet
 
