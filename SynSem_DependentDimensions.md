@@ -7,7 +7,7 @@ understanding how they do and don't cross-classify (surely some of the
 cells in that multidimensional matrix are empty) and (c) how they relate
 to the various tests in the literature.
 
-## Dimensions of variation
+## ERG Dimensions of variation
 
 -   Syntactically selected or not (aka "argument" v. "adjunct", in ERG
     terms)
@@ -15,3 +15,5 @@ to the various tests in the literature.
     argument, semantic functor
     -   Subdimension for semantic functor: scopal or non-scopal
 -   Obligatory or not
+
+## Stable(r) tests in the literature
