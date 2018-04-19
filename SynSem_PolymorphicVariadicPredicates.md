@@ -39,7 +39,9 @@
 
 -   Argument gone semantically if not satisfied syntactically: *kick*
 
--   Accepts clausal complement only: *contend*
+-   Accepts clausal complement only: *contend* ... but FrameNet provides
+    an example with *and X contends the latter*, so we need a better
+    example here.
 
 # Other Wiki Pages
 
