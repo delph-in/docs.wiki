@@ -39,6 +39,8 @@
 
 -   Argument gone semantically if not satisfied syntactically: *kick*
 
+-   Argument can be NP or CP/S: *report*
+
 -   Accepts clausal complement only: *contend* ... but FrameNet provides
     an example with *and X contends the latter*, so we need a better
     example here.
