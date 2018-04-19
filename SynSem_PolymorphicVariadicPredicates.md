@@ -20,9 +20,9 @@
 -   [Koller & Lascarides
     2009](http://aclweb.org/anthology/E/E09/E09-1052.pdf)
 
--   [Kilgariff
+-   ([Kilgariff
     1997](https://link.springer.com/article/10.1023/A:1000583911091) I
-    don't believe in word senses
+    don't believe in word senses)
 
 # Resources to Review
 
