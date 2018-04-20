@@ -222,6 +222,18 @@ which was having 9 planets.
 *Mom denied my sister her green peas* -- not okay if said sister hates
 peas.
 
+Attempting to get just one sense for request/rumor cases, with all
+differences following from unsettled v. settled:
+
+|                                                    |                                              |
+|----------------------------------------------------|----------------------------------------------|
+| request type                                       | rumor type                                   |
+| prop content *p* through coercion from NP          | prop content *p* directly or through package |
+| unsettled                                          | settled                                      |
+| for some agent it's a good thing that p (become) + | communicative event asserts p -&gt; +        |
+| rights? attempts? states?                          |                                              |
+| flips potential for + to -                         | flips + to - by asserting                    |
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
