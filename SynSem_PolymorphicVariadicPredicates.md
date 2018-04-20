@@ -144,6 +144,23 @@ semantics?
 Are gerundive VPs similar in semantic type to CPs and nouns like
 *rumor*?
 
+-   *I resent that he sang that song.*
+
+-   *I resent his singing of that song.*
+
+Is *rumor* something like a proposition in its semantics? But:
+
+-   *I deny most rumors that circulate about me.* -- clearly quantified
+
+-   *Kim denied every annoying rumor.* -- what is *annoying* modifying?
+    Is it the content that's annoying? The frequency of the repetition?
+
+-   *I deny every false rumor.* -- clearly the content is false.
+
+-   *The whispered rumors of his affairs*
+
+-   *The frequent rumors of his affair*
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
