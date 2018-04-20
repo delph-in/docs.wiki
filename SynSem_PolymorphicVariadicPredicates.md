@@ -1,5 +1,12 @@
 # Problem Statement
 
+In the ERG meaning representations (and in logic-based semantics, more
+generally), how to deal with variation in the number and types of
+semantic arguments?
+
+Survey what other broad-coverage initiatives do, e.g.
+[EngValLex](/EngValLex),
+
 # Reading List
 
 -   [Fillmore
