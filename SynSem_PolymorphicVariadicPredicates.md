@@ -234,7 +234,15 @@ differences following from unsettled v. settled:
 | rights? attempts? states?                          |                                              |
 | flips potential for + to -                         | flips + to - by asserting                    |
 
-*request* type takes a much broader range of nouns.
+*request* type takes a much broader range of nouns, but can get that
+from "p (become) +" being good for agent A.
+
+The only thing that doesn't fall out is the lack of communicative event
+on the unsettled/request side.
+
+Antonym: *grant*, seems to work in both cases. *I grant you that belief*
+--&gt; only works in the unsettled case, which is predicted. *I grant
+you the ability to hold that belief.*
 
 # Other Wiki Pages
 
