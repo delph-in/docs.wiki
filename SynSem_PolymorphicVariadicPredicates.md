@@ -227,12 +227,14 @@ differences following from unsettled v. settled:
 
 |                                                    |                                              |
 |----------------------------------------------------|----------------------------------------------|
-| request type                                       | rumor type                                   |
+| **request type**                                   | **rumor type**                               |
 | prop content *p* through coercion from NP          | prop content *p* directly or through package |
 | unsettled                                          | settled                                      |
 | for some agent it's a good thing that p (become) + | communicative event asserts p -&gt; +        |
 | rights? attempts? states?                          |                                              |
 | flips potential for + to -                         | flips + to - by asserting                    |
+
+*request* type takes a much broader range of nouns.
 
 # Other Wiki Pages
 
