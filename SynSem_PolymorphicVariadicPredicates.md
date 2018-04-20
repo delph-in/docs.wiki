@@ -172,6 +172,33 @@ Are there predicates that just want the propositional content in their
 complements and can't take individuals? *hope*, *insist*, ... Dan has
 created a list.
 
+Deny seems to want to take as its complement a proposition that has been
+asserted to be true --- some nouns carry this for the propositions they
+package, some don't. So one can deny a rumor, a claim, a conclusion but
+not a hypothesis, theory, hope or suspicion. The nouns that deny can
+take denote a communicative event with a truth value assigned. Deny
+asserts the opposite of that truth value. *belief* can't be a complement
+because it's an attitude about truth but not communicative. Deficient in
+both ways: *wager*, *likelihood*.
+
+*Deny* with a CP complement presupposes that someone believes that the
+CP is true.
+
+*Deny a request* similarly involves one actor pushing for one state of
+affairs (that they request) and the other pushing back the opposite
+(denying the request). Both *rumor* and *request* case involve flipping
+like this.
+
+Request case also has the communicative act property: *Kim denied Sandy
+a kiss* suggests that Kim knew Sandy wanted a kiss.
+
+*The supervisor denied the employee a raise* in the case where the
+person who put in the request was HR (and the employee never knew).
+
+*The guard denied the prisoner his 10 minutes in the sun.* Allowed every
+day, standing request/expectation. Guard prevents it happening one day;
+*deny* is still good here even if prisoner said nothing.
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
