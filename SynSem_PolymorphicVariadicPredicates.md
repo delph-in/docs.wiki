@@ -86,7 +86,7 @@ With example arguments:
 |       | disavow (1,3)     | decline (2)                              |
 | V-ing | cheating          |                                          |
 | S\|CP | that they cheated |                                          |
-| NP    | the claim         |                                          |
+| NP    | the rumor         |                                          |
 | NP NP |                   | the petitioners; the request; Kim a kiss |
 | NP PP |                   | a kiss to Kim                            |
 
@@ -114,7 +114,7 @@ in deny\_v\_2, how would we know which way to specialize *NP denies NP*?
 Alternatively, how do we know when to put in ARG3, especially given that
 in *NP denies NP*, the second NP could be either ARG2 or ARG3?
 
--   *Kim denied the claim.*
+-   *Kim denied the rumor.*
 
 -   *Kim denied the request.*
 
