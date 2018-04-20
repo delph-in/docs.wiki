@@ -244,6 +244,11 @@ Antonym: *grant*, seems to work in both cases. *I grant you that belief*
 --&gt; only works in the unsettled case, which is predicted. *I grant
 you the ability to hold that belief.*
 
+More ex from [FrameNet](/FrameNet): *deny any wrong-doing* *deny any
+mistakes* ... interpreted as charges/claims that there had been
+wrong-doing or mistakes. Needs to be coerced into proposition with
+presupposed communicative event.
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
