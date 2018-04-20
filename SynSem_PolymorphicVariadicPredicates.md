@@ -120,6 +120,16 @@ in *NP denies NP*, the second NP could be either ARG2 or ARG3?
 
 -   *Kim denied the petitioners.*
 
+More data:
+
+-   *Kim denied to Sandy that Pat arrived.*
+
+-   %*Kim denied the rumor to Sandy.* -- corpus study needed
+
+-   \**Kim denied to Sandy cheating.*
+
+-   \**Kim denied cheating to Sandy.*
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
