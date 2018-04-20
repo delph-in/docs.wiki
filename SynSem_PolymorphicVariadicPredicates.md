@@ -66,7 +66,7 @@ Survey what other broad-coverage initiatives do, e.g. EngValLex,
 FrameNet lists two frames for *deny*,
 [Affirm\_or\_deny](https://framenet2.icsi.berkeley.edu/fnReports/data/lu/lu18238.xml?mode=lexentry)
 and
-[Prevent\_or\_allow\_possessionf](https://framenet2.icsi.berkeley.edu/fnReports/data/lu/lu14972.xml?mode=lexentry).
+[Prevent\_or\_allow\_possession](https://framenet2.icsi.berkeley.edu/fnReports/data/lu/lu14972.xml?mode=lexentry).
 On examining the annotated data, we found the following valence frames,
 and aligned them with the *disavow* and *decline* like senses:
 
@@ -198,6 +198,10 @@ person who put in the request was HR (and the employee never knew).
 *The guard denied the prisoner his 10 minutes in the sun.* Allowed every
 day, standing request/expectation. Guard prevents it happening one day;
 *deny* is still good here even if prisoner said nothing.
+
+In basketball --- player A goes up to make a shot which player B blocks
+at the basket: Denied! *Cleo was on her way to Oslo. She had even gotten
+on the plane. And then: Denied!*
 
 # Other Wiki Pages
 
