@@ -120,6 +120,9 @@ in *NP denies NP*, the second NP could be either ARG2 or ARG3?
 
 -   *Kim denied the petitioners.*
 
+This entails two separate lexical entries, which could then have
+different PRED values.
+
 More data:
 
 -   *Kim denied to Sandy that Pat arrived.*
