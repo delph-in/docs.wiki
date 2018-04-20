@@ -222,3 +222,8 @@ is probably only partial, and additional links are welcome.
     -   [OsloQuestionRepresentation](OsloQuestionRepresentation): How
         can we capture the info that was lost when we dropped messages
         and thus the PARAMS list?
+
+-   From [SynSem](SynSem) at CAS, 2017-2018
+
+    -   [SynSem/PolymorphicVariadicPredicates](SynSem_PolymorphicVariadicPredicates)
+        (April 2018)
