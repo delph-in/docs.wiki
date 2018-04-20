@@ -201,7 +201,26 @@ day, standing request/expectation. Guard prevents it happening one day;
 
 In basketball --- player A goes up to make a shot which player B blocks
 at the basket: Denied! *Cleo was on her way to Oslo. She had even gotten
-on the plane. And then: Denied!*
+on the plane. And then: Denied!* That *denied* is passive not past
+tense.
+
+*I denied him his rights.* *I denied her the privilege.* Again: Standing
+expectations?
+
+@*The deputy president said for those such as [MaMbeki](/MaMbeki), the
+struggle against apartheid was inherently a struggle to reclaim their
+birthright as a people, as successive racist regimes denied them their
+citizenship, dignity and identity.*
+([source](https://mg.co.za/article/2014-06-14-mambeki-a-heroine-of-peace))
+--- what's being denied is the ability to claim or benefit from
+citizenship, dignity and identity.
+
+*NdT denied the solar system its 9th planet*: What's being denied is the
+community's shared belief in 9 planets, but also the thing we enjoyed
+which was having 9 planets.
+
+*Mom denied my sister her green peas* -- not okay if said sister hates
+peas.
 
 # Other Wiki Pages
 
