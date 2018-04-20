@@ -5,6 +5,7 @@ generally), how to deal with variation in the number and types of
 semantic arguments?
 
 Survey what other broad-coverage initiatives do, e.g. EngValLex,
+PropBank, FrameNet, OntoNotes, AMR, etc.
 
 # Reading List
 
