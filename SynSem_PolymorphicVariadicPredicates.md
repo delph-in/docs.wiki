@@ -63,9 +63,12 @@ Survey what other broad-coverage initiatives do, e.g. EngValLex,
 
 ## deny
 
-FrameNet lists two frames for *deny*, \[\[\|\]\] and \[\[\|\]\]. On
-examining the annotated data, we found the following valence frames, and
-aligned them with the *disavow* and *decline* like senses:
+FrameNet lists two frames for *deny*,
+[Affirm\_or\_deny](https://framenet2.icsi.berkeley.edu/fnReports/data/lu/lu18238.xml?mode=lexentry)
+and
+[Prevent\_or\_allow\_possessionf](https://framenet2.icsi.berkeley.edu/fnReports/data/lu/lu14972.xml?mode=lexentry).
+On examining the annotated data, we found the following valence frames,
+and aligned them with the *disavow* and *decline* like senses:
 
 |       |               |             |
 |-------|---------------|-------------|
