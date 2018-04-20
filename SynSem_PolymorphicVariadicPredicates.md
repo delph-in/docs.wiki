@@ -249,6 +249,14 @@ mistakes* ... interpreted as charges/claims that there had been
 wrong-doing or mistakes. Needs to be coerced into proposition with
 presupposed communicative event.
 
+In settled case *denied the rumor to everyone* : everyone can include
+people who didn't assert the rumor in the first place; addressee of
+second assertion, not speaker of first. In unsettled case *denied x y*
+or *denied y to x* : y has to be the person for whom "p (become) +" is
+beneficial.
+
+Would we see the same thing for *grant*?
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
