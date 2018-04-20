@@ -98,8 +98,6 @@ has the disavow senses. We think this is probably an annotation error.
     deny_v_3(e,x,x)
     deny_v_2(e,x,x,x)                    deny_v_2(e,x,x,x)
 
-}
-
 Observations: In this case at least, the analysis is consistent with the
 approach to having the Sem-I do the refining, since the information
 needed to distinguish between the predicate symbols is all apparent in
