@@ -4,8 +4,7 @@ In the ERG meaning representations (and in logic-based semantics, more
 generally), how to deal with variation in the number and types of
 semantic arguments?
 
-Survey what other broad-coverage initiatives do, e.g.
-[EngValLex](/EngValLex),
+Survey what other broad-coverage initiatives do, e.g. EngValLex,
 
 # Reading List
 
@@ -30,6 +29,10 @@ Survey what other broad-coverage initiatives do, e.g.
 -   ([Kilgariff
     1997](https://link.springer.com/article/10.1023/A:1000583911091) I
     don't believe in word senses)
+
+-   [Flickinger et al
+    2005](https://pdfs.semanticscholar.org/57e3/8ae47e81824a74f8af46e8d90c0d4c540211.pdf)
+    Sem-I Rational MT
 
 # Resources to Review
 
