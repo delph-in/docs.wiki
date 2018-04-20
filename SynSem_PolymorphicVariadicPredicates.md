@@ -133,6 +133,17 @@ More data:
 
 -   \**Kim denied cheating to Sandy.*
 
+Interesting that the addressee is available for CP complement but not
+the VP one. Necessarily unexpressed in VP frame, but still there in the
+semantics?
+
+-   ?*He denied my having received any bribes.*
+
+-   \**He denied me having received any bribes.*
+
+Are gerundive VPs similar in semantic type to CPs and nouns like
+*rumor*?
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
