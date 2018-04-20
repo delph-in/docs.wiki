@@ -207,10 +207,10 @@ tense.
 *I denied him his rights.* *I denied her the privilege.* Again: Standing
 expectations?
 
-@*The deputy president said for those such as [MaMbeki](/MaMbeki), the
-struggle against apartheid was inherently a struggle to reclaim their
-birthright as a people, as successive racist regimes denied them their
-citizenship, dignity and identity.*
+@*The deputy president said for those such as MaMbeki, the struggle
+against apartheid was inherently a struggle to reclaim their birthright
+as a people, as successive racist regimes denied them their citizenship,
+dignity and identity.*
 ([source](https://mg.co.za/article/2014-06-14-mambeki-a-heroine-of-peace))
 --- what's being denied is the ability to claim or benefit from
 citizenship, dignity and identity.
