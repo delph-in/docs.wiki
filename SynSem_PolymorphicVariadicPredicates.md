@@ -59,6 +59,61 @@ Survey what other broad-coverage initiatives do, e.g. EngValLex,
     an example with *and X contends the latter*, so we need a better
     example here.
 
+# Examples
+
+## deny
+
+FrameNet lists two frames for *deny*, \[\[\|\]\] and \[\[\|\]\]. On
+examining the annotated data, we found the following valence frames, and
+aligned them with the *disavow* and *decline* like senses:
+
+|       |               |             |
+|-------|---------------|-------------|
+|       | disavow (1,3) | decline (2) |
+| V-ing | ✓             |             |
+| S\|CP | ✓             |             |
+| NP    | ✓             |             |
+| NP NP |               | ✓           |
+| NP PP |               | ✓           |
+
+With example arguments:
+
+|       |                   |                                          |
+|-------|-------------------|------------------------------------------|
+|       | disavow (1,3)     | decline (2)                              |
+| V-ing | cheating          |                                          |
+| S\|CP | that they cheated |                                          |
+| NP    | the claim         |                                          |
+| NP NP |                   | the petitioners; the request; Kim a kiss |
+| NP PP |                   | a kiss to Kim                            |
+
+Note1: In the NP, NP frame, either of the NPs can go missing, but not
+both at once: \*Kim denied. Note2: FrameNet has one instance of
+something like *deny a request* classified with the frame that otherwise
+has the disavow senses. We think this is probably an annotation error.
+
+### Options
+
+    deny_v_1(e,x,h)                      deny_v_1(e,x,p)
+    deny_v_3(e,x,x)
+    deny_v_2(e,x,x,x)                    deny_v_2(e,x,x,x)
+
+}
+
+Observations: In this case at least, the analysis is consistent with the
+approach to having the Sem-I do the refining, since the information
+needed to distinguish between the predicate symbols is all apparent in
+the ERS. Exception: Since both ARG2 and ARG3 are syntactically optional
+in deny\_v\_2, how would we know which way to specialize *NP denies NP*?
+Alternatively, how do we know when to put in ARG3, especially given that
+in *NP denies NP*, the second NP could be either ARG2 or ARG3?
+
+-   *Kim denied the claim.*
+
+-   *Kim denied the request.*
+
+-   *Kim denied the petitioners.*
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
