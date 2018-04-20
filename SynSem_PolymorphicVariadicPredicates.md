@@ -141,8 +141,7 @@ semantics?
 
 -   \**He denied me having received any bribes.*
 
-Are gerundive VPs similar in semantic type to CPs and nouns like
-*rumor*?
+Are gerunds similar in semantic type to CPs and nouns like *rumor*?
 
 -   *I resent that he sang that song.*
 
@@ -159,7 +158,7 @@ Is *rumor* something like a proposition in its semantics? But:
 
 -   *The whispered rumors of his affairs*
 
--   *The frequent rumors of his affair*
+-   *The frequent rumors of his affairs*
 
 # Other Wiki Pages
 
