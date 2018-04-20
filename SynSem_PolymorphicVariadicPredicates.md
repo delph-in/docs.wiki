@@ -160,6 +160,18 @@ Is *rumor* something like a proposition in its semantics? But:
 
 -   *The frequent rumors of his affairs*
 
+The word *rumor* requires something above the content, that the story
+had been passed from person to person --- but what *deny* targets is the
+content.
+
+-   *It was frequently rumored that Kim would quit.* -- Suggests that
+    *the frequent rumors* has *frequent* modifying the event of
+    rumoring.
+
+Are there predicates that just want the propositional content in their
+complements and can't take individuals? *hope*, *insist*, ... Dan has
+created a list.
+
 # Other Wiki Pages
 
 -   [FeforDroppedArguments](FeforDroppedArguments)
