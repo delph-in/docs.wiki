@@ -363,8 +363,13 @@ latter tool, please try the following:
       make
 
 Note: if configure fails with
-"configure: error: invalid value: boost\_major\_version=", try running
-this instead: ./configure CPPFLAGS=-P
+"configure: error: invalid value: boost\_major\_version=", try replacing
+m4/boost.m4 with an updated version from
+<https://github.com/tsuna/boost.m4>. If configure then fails with
+messages like
+"configure: error: cannot find the flags to link with Boost system",
+then make sure you have all Boost libraries installed (e.g., on Ubuntu
+install libboost-system-dev, etc.).
 
 # REPP Regular Expression Syntax
 
