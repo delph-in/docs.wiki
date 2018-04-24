@@ -17,7 +17,7 @@ to the various tests in the literature.
 -   Control relation or not
 -   Obligatory or not
 
-## Stable(r) tests in the literature
+## Persistent tests in the literature
 
 -   Iterability: But maybe not with manner?
 
@@ -31,3 +31,7 @@ to the various tests in the literature.
     somebody else's wife. \#And I did so pizza.* Not just about do so
     not being able to combine with an NP. \**Kim relied on Chris on
     Tuesday and Sandy did so on Pat on Wednesday.*
+
+## Less stable/more debunked tests
+
+-   Extraction only from arguments, not adjuncts
