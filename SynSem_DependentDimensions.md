@@ -18,3 +18,16 @@ to the various tests in the literature.
 -   Obligatory or not
 
 ## Stable(r) tests in the literature
+
+-   Iterability: But maybe not with manner?
+
+-   Obligatoriness
+
+-   Specificity: Appears with only a few verbs, then it's probably an
+    argument of those verbs. (Converse of universality or flexibility)
+    Ex: selected PPs *wait for somebody*
+
+-   *Do so* test: *Dan ate sushi with Stephan's wife and I did so with
+    somebody else's wife. \#And I did so pizza.* Not just about do so
+    not being able to combine with an NP. \**Kim relied on Chris on
+    Tuesday and Sandy did so on Pat on Wednesday.*
