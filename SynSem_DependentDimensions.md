@@ -14,6 +14,7 @@ to the various tests in the literature.
 -   Semantic role: none (e.g. in raising constructions), semantic
     argument, semantic functor
     -   Subdimension for semantic functor: scopal or non-scopal
+-   Control relation or not
 -   Obligatory or not
 
 ## Stable(r) tests in the literature
