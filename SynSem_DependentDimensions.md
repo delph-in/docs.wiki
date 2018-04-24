@@ -21,7 +21,12 @@ to the various tests in the literature.
 
 -   Iterability: But maybe not with manner?
 
--   Obligatoriness
+-   Obligatoriness: Syntactically required
+
+-   Dialogue test: Semantically required
+
+-   Ontological obligatoriness: every event described by this verb
+    requires a certain role
 
 -   Specificity: Appears with only a few verbs, then it's probably an
     argument of those verbs. (Converse of universality or flexibility)
