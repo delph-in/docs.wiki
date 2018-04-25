@@ -22,7 +22,7 @@ PropBank, FrameNet, OntoNotes, AMR, etc.
     The FrameNet tagset for frame-semantic and syntactic coding of
     predicate-argument structure
 
--   Grimshaw
+-   Grimshaw -- Dan to fill in which paper this is
 
 -   [Koller & Lascarides
     2009](http://aclweb.org/anthology/E/E09/E09-1052.pdf)
@@ -34,6 +34,9 @@ PropBank, FrameNet, OntoNotes, AMR, etc.
 -   [Flickinger et al
     2005](https://pdfs.semanticscholar.org/57e3/8ae47e81824a74f8af46e8d90c0d4c540211.pdf)
     Sem-I Rational MT
+
+-   Asher 2011 *Lexical Meaning in Context: A Web of Words* (Recommended
+    by Alex L. as an example of flexible types in lexical semantics)
 
 # Resources to Review
 
