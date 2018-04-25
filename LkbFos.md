@@ -98,10 +98,10 @@ Experienced LKB users might notice further refinements:
 
 -   Major speed improvements across the whole interface.
 
-LKB-FOS contains all functions of the established version of the LKB
-except for the PSQL and LM packages. These will be added soon. Refer to
-the README file for a more detailed, up-to-date list of bug fixes and
-new features.
+LKB-FOS contains all functionality of the established version of the LKB
+except for [\[incr tsdb()\]](http://www.delph-in.net/itsdb) integration
+and the language model package. Refer to the README file for a more
+detailed, up-to-date list of bug fixes and new features.
 
 ### Practical Hints and Tips
 
