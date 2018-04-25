@@ -750,3 +750,28 @@ Dag: There's a big debate about that.
 
 Dag: And as Adam said, it's tempting to make some of these denote
 events.
+
+## Emily's notes on Levin 1993
+
+She explicitly only looks at NP & PP arguments, not clausal complements,
+but does include diathesis alternations that change the arity.
+
+The project is very much framed in terms of understanding the meaning
+components that predict the possibility of the various alternations
+(plus the meaning of derived nominals and adjectives) and she argues
+(briefly) for decomposing predicates, which seems to fly past our notion
+of predicate symbols. She also talks about alternations (at least in the
+intro) that involve predictable changes in verb meaning --- e.g. verbs
+like whistle can be used as verbs of motion, but not bark (I'm assuming
+that the X's way construction is something different still; she doesn't
+mention it), and concludes that in something like *The train whistled
+past the station* that sense of *whistle* is better treated as a verb of
+motion (with an accompanying sound) than as a verb of sound emission
+(with an accompanying motion). All this to say that she sees these
+different uses as the same verb (at some level of abstraction), but sees
+them as having different meanings, presumably differentiated by specific
+meaning components.
+
+In sum, I don't think the question "Does Levin think that predicate
+symbols should have fixed arity?" is usefully answered in that book, but
+it does provide interesting further context for our discussion.
