@@ -167,7 +167,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [JustinChunleiYang](JustinChunleiYang)
 
--   [OlgaZamaraeva](OlgaZamaraeva)
+-   [OlgaZamaraeva](OlgaZamaraeva) (Monday - Friday noon)
 
 -   [YiZhang](YiZhang)
 
