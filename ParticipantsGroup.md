@@ -30,6 +30,8 @@ asterisk), so as to not interfere with access control.
 
 -   [JohnCarroll](JohnCarroll)
 
+-   [CleoCondoravdi](/CleoCondoravdi)
+
 -   [AnnCopestake](AnnCopestake)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
