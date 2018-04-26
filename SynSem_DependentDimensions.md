@@ -66,9 +66,10 @@ to the various tests in the literature.
 
 #### Tests
 
-\* Iterability -- assigned by different theories: HPSG, LFG, FGD (FGD
-uses it to decide whether to put it in the valence lexicon) \*
-Obligatoriness \* Specificity
+-   Iterability -- assigned by different theories: HPSG, LFG, FGD (FGD
+    uses it to decide whether to put it in the valence lexicon)
+-   Obligatoriness
+-   Specificity
 
 Misalignment between dialogue test & ontological obligatoriness --- time
 & place mostly ontologically required, but won't pass the dialogue the
