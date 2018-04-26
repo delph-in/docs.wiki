@@ -172,6 +172,18 @@ state-of-the-art results (as of the time of writing).
 
 ## Semantic Parsing
 
+-   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Dan
+    Flickinger, Jan Hajič, Angelina Ivanova, and Yi Zhang. 2014.
+    [SemEval](/SemEval) 2014 Task 8: Broad-Coverage Semantic Dependency
+    Parsing. [Paper (pdf)](http://aclweb.org/anthology/S14-2008) [Task
+    Website](http://alt.qcri.org/semeval2014/task8/)
+
+-   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Silvie
+    Cinková, Dan Flickinger, Jan Hajič, and Zdeňka Urešová. 2015.
+    [SemEval](/SemEval) 2015 Task 18: Broad-Coverage Semantic Dependency
+    Parsing. [Paper (pdf)](http://www.aclweb.org/anthology/S15-2153)
+    [Task Website](http://alt.qcri.org/semeval2015/task18/)
+
 -   Jan Buys and Phil Blunsom. 2017. Robust Incremental Neural Semantic
     Graph Parsing.\* In Proceedings of the 55th Annual Meeting of the
     Association for Computational Linguistics. [Paper
