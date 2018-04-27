@@ -21,7 +21,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ToreBruland](/ToreBruland)
 
--   [JanBuys](JanBuys)
+-   [JanBuys](JanBuys) (Mon-Fri)
 
 -   [UlrichCallmeier](/UlrichCallmeier)
 
