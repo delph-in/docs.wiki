@@ -55,14 +55,20 @@ state-of-the-art results (as of the time of writing).
 
 ## Evaluating the Grammaticality of Social Media Text
 
--   Baldwin, Timothy, Paul Cook, Marco Lui, Andrew
-    [MacKinlay](/MacKinlay) and Li Wang (2013) How Noisy Social Media
-    Text, How Diffrnt Social Media Sources?, In Proceedings of the 6th
-    International Joint Conference on Natural Language Processing
-    (IJCNLP 2013), Nagoya, Japan, pp. 356—364. [Paper
-    (pdf)](http://www.aclweb.org/anthology/I13-1041).
+-   Baldwin, Timothy, Paul Cook, Marco Lui, Andrew MacKinlay and Li
+    Wang (2013) How Noisy Social Media Text, How Diffrnt Social Media
+    Sources?, In Proceedings of the 6th International Joint Conference
+    on Natural Language Processing (IJCNLP 2013), Nagoya, Japan, pp.
+    356—364. [Paper (pdf)](http://www.aclweb.org/anthology/I13-1041).
 
 ## Generation
+
+-   Cahill, L., J. Carroll, R. Evans, D. Paiva, R. Power, D. Scott
+    and K. van Deemter (2001) From RAGS to RICHES: exploiting the
+    potential of a flexible generation architecture. In Proceedings of
+    the 39th Annual Meeting of the Association for Computational
+    Linguistics, Toulouse, France, pp. 98-105. [Paper
+    (pdf)](http://www.aclweb.org/anthology/P01-1015)
 
 -   Ewa Muszyńska and Ann Copestake. 2017. Realization of long sentences
     using chunking. In Proceedings of the 10th International Conference
@@ -80,8 +86,7 @@ state-of-the-art results (as of the time of writing).
 ## Grammar Tutoring
 
 -   Hellan, L., Tore Bruland, Elias Aamot, Mads H. Sandøy: A Grammar
-    Sparrer for Norwegian. Proceedings of [NoDaLiDa](/NoDaLiDa) 2013.
-    [Paper
+    Sparrer for Norwegian. Proceedings of NoDaLiDa 2013. [Paper
     (pdf)](http://stp.lingfil.uu.se/nodalida/2013/pdf/NODALIDA40.pdf)
     and [Web app](http://regdili.hf.ntnu.no:8081/studentAce/parse)
 
@@ -112,8 +117,8 @@ state-of-the-art results (as of the time of writing).
 ## Multilingual Valency Dictionary
 
 -   Hellan, L., D. Beermann, T. Bruland, M.E.K. Dakubu, and M.
-    Marimon (2014) [MultiVal](/MultiVal): Towards a multilingual valence
-    lexicon. LREC 2014. [Paper
+    Marimon (2014) MultiVal: Towards a multilingual valence lexicon.
+    LREC 2014. [Paper
     (pdf)](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1179_Paper.pdf)
     and
     [Demo](http://regdili.hf.ntnu.no:8081/multilanguage_valence_demo/multivalence)
@@ -157,10 +162,10 @@ state-of-the-art results (as of the time of writing).
     Syntax.\* Computational linguistics. 38(2):369-410. [Paper
     (pdf)](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00126)
 
--   [MacKinlay](/MacKinlay), Andrew, David Martinez and Timothy
-    Baldwin (2012) Detecting modification of biomedical events using a
-    deep parsing approach, BMC Medical Informatics and Decision
-    Making.\* 2012, 12(Suppl 1):S4. [Paper
+-   MacKinlay, Andrew, David Martinez and Timothy Baldwin (2012)
+    Detecting modification of biomedical events using a deep parsing
+    approach, BMC Medical Informatics and Decision Making.\* 2012,
+    12(Suppl 1):S4. [Paper
     (pdf)](http://www.biomedcentral.com/1472-6947/12/S1/S4/).
 
 -   Packard, W., Bender, E. M., Read, J., Oepen, S., & Dridan, R. 2014.
@@ -214,8 +219,8 @@ state-of-the-art results (as of the time of writing).
 
 ## Visual Question Answering
 
--   Alexander Kuhnle and Ann Copestake. 2017. [ShapeWorld](/ShapeWorld):
-    A new test methodology for multimodal language understanding. [Paper
+-   Alexander Kuhnle and Ann Copestake. 2017. ShapeWorld: A new test
+    methodology for multimodal language understanding. [Paper
     (pdf)](https://arxiv.org/pdf/1704.04517.pdf)
 
 -   Alexander Kuhnle and Ann Copestake. 2017. Deep learning evaluation
