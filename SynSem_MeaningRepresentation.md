@@ -15,26 +15,26 @@ flights back home that day.
 
 # Participants
 
-|                     |            |              |                |               |                 |
-|---------------------|------------|--------------|----------------|---------------|-----------------|
-| **Name**            | **At OSL** | **From OSL** | **First Meal** | **Last Meal** | **Preferences** |
-| Gosse Bouma         |            |              |                |               |                 |
-| Johan Bos           |            |              |                |               |                 |
-| Cleo Condoravdi     | —          | —            |                |               |                 |
-| Dick Crouch         |            |              |                |               |                 |
-| Mary Dalrymple      |            |              |                |               |                 |
-| Helge Dyvik         | —          | —            |                |               |                 |
-| Dan Flickinger      | —          | —            |                |               |                 |
-| Jerry Hobbs         |            |              |                |               |                 |
-| Jan Hajič           | —          | —            |                |               |                 |
-| Dag Haug            | —          | —            |                |               |                 |
-| Joakim Nivre        |            |              |                |               |                 |
-| Stephan Oepen       | —          | —            |                |               | seafood allergy |
-| Valeria de Paiva    |            |              |                |               |                 |
-| Agnieska Patejuk    | —          | —            |                |               |                 |
-| Martha Palmer       | —          | —            |                |               |                 |
-| Adam Przepiórkowski | —          | —            |                |               |                 |
-| Lilja Øvrelid       | —          | —            |                |               |                 |
+|                     |             |              |                |               |                 |
+|---------------------|-------------|--------------|----------------|---------------|-----------------|
+| **Name**            | **At OSL**  | **From OSL** | **First Meal** | **Last Meal** | **Preferences** |
+| Gosse Bouma         |             |              |                |               |                 |
+| Johan Bos           |             |              |                |               |                 |
+| Cleo Condoravdi     | —           | —            |                |               |                 |
+| Dick Crouch         |             |              |                |               |                 |
+| Mary Dalrymple      |             |              |                |               |                 |
+| Helge Dyvik         | —           | —            |                |               |                 |
+| Dan Flickinger      | —           | —            |                |               |                 |
+| Jerry Hobbs         |             |              |                |               |                 |
+| Jan Hajič           | 15th, 18:35 | 30th, 17:20  | 27th, dinner   | 30th, lunch   | N/A             |
+| Dag Haug            | —           | —            |                |               |                 |
+| Joakim Nivre        |             |              |                |               |                 |
+| Stephan Oepen       | —           | —            |                |               | seafood allergy |
+| Valeria de Paiva    |             |              |                |               |                 |
+| Agnieska Patejuk    | —           | —            |                |               |                 |
+| Martha Palmer       | —           | —            |                |               |                 |
+| Adam Przepiórkowski | —           | —            |                |               |                 |
+| Lilja Øvrelid       | —           | —            |                |               |                 |
 
 # Logistics
 
