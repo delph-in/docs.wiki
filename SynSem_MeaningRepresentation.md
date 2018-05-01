@@ -22,7 +22,6 @@ flights back home that day.
 | Johan Bos           |             |              |                |               |                 |
 | Cleo Condoravdi     | —           | —            |                |               |                 |
 | Dick Crouch         |             |              |                |               |                 |
-| Mary Dalrymple      |             |              |                |               |                 |
 | Helge Dyvik         | —           | —            |                |               |                 |
 | Dan Flickinger      | —           | —            |                |               |                 |
 | Jerry Hobbs         |             |              |                |               |                 |
