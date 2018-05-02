@@ -27,7 +27,6 @@ flights back home that day.
 | Jerry Hobbs         |             |              |                |               |                 |
 | Jan Hajič           | 15th, 18:35 | 30th, 17:20  | 27th, dinner   | 30th, lunch   | N/A             |
 | Dag Haug            | —           | —            |                |               |                 |
-| Joakim Nivre        |             |              |                |               |                 |
 | Stephan Oepen       | —           | —            |                |               | seafood allergy |
 | Valeria de Paiva    |             |              |                |               |                 |
 | Agnieska Patejuk    | —           | —            |                |               |                 |
