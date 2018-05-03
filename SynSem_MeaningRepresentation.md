@@ -24,7 +24,7 @@ flights back home that day.
 | Dick Crouch         |                         |                           |                   |                  |                 |
 | Helge Dyvik         | —                       | —                         |                   |                  |                 |
 | Dan Flickinger      | —                       | —                         |                   |                  |                 |
-| Jerry Hobbs         | Saturday, 12:40 (SK822) | —                         | Sunday, dinner    | Wednesday, lunch |                 |
+| Jerry Hobbs         | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast | Wednesday, lunch |                 |
 | Jan Hajič           | —                       | Wednesday, 17:20          | Sunday, dinner    | Wednesday, lunch |                 |
 | Dag Haug            | —                       | —                         | Monday, lunch     | Wednesday, lunch |                 |
 | Stephan Oepen       | —                       | —                         | Sunday, dinner    | Wednesday, lunch | seafood allergy |
@@ -33,6 +33,7 @@ flights back home that day.
 | Martha Palmer       | —                       | —                         |                   |                  |                 |
 | Adam Przepiórkowski | —                       | —                         |                   |                  |                 |
 | Lilja Øvrelid       | —                       | —                         |                   |                  |                 |
+| Vigdis Broch Due    | —                       | —                         | Sunday, dinner    | Wednesday, lunch |                 |
 
 # Logistics
 
