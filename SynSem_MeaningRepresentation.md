@@ -15,24 +15,24 @@ flights back home that day.
 
 # Participants
 
-|                     |                        |                           |                   |                  |                 |
-|---------------------|------------------------|---------------------------|-------------------|------------------|-----------------|
-| **Name**            | **At OSL**             | **From OSL**              | **First Meal**    | **Last Meal**    | **Preferences** |
-| Gosse Bouma         | Sunday, 20:15 (SK1470) | Wednesday, 17:15 (SK1465) | Monday, breakfast | Wednesday, lunch |                 |
-| Johan Bos           |                        |                           |                   |                  |                 |
-| Cleo Condoravdi     | —                      | —                         |                   |                  |                 |
-| Dick Crouch         |                        |                           |                   |                  |                 |
-| Helge Dyvik         | —                      | —                         |                   |                  |                 |
-| Dan Flickinger      | —                      | —                         |                   |                  |                 |
-| Jerry Hobbs         |                        |                           |                   |                  |                 |
-| Jan Hajič           | —                      | Wednesday, 17:20          | Sunday, dinner    | Wednesday, lunch |                 |
-| Dag Haug            | —                      | —                         | Monday, lunch     | Wednesday, lunch |                 |
-| Stephan Oepen       | —                      | —                         | Sunday, dinner    | Wednesday, lunch | seafood allergy |
-| Valeria de Paiva    |                        |                           |                   |                  |                 |
-| Agnieska Patejuk    | —                      | —                         |                   |                  |                 |
-| Martha Palmer       | —                      | —                         |                   |                  |                 |
-| Adam Przepiórkowski | —                      | —                         |                   |                  |                 |
-| Lilja Øvrelid       | —                      | —                         |                   |                  |                 |
+|                     |                         |                           |                   |                  |                 |
+|---------------------|-------------------------|---------------------------|-------------------|------------------|-----------------|
+| **Name**            | **At OSL**              | **From OSL**              | **First Meal**    | **Last Meal**    | **Preferences** |
+| Gosse Bouma         | Sunday, 20:15 (SK1470)  | Wednesday, 17:15 (SK1465) | Monday, breakfast | Wednesday, lunch |                 |
+| Johan Bos           |                         |                           |                   |                  |                 |
+| Cleo Condoravdi     | —                       | —                         |                   |                  |                 |
+| Dick Crouch         |                         |                           |                   |                  |                 |
+| Helge Dyvik         | —                       | —                         |                   |                  |                 |
+| Dan Flickinger      | —                       | —                         |                   |                  |                 |
+| Jerry Hobbs         | Saturday, 12:40 (SK822) | —                         | Sunday, dinner    | Wednesday, lunch |                 |
+| Jan Hajič           | —                       | Wednesday, 17:20          | Sunday, dinner    | Wednesday, lunch |                 |
+| Dag Haug            | —                       | —                         | Monday, lunch     | Wednesday, lunch |                 |
+| Stephan Oepen       | —                       | —                         | Sunday, dinner    | Wednesday, lunch | seafood allergy |
+| Valeria de Paiva    |                         |                           |                   |                  |                 |
+| Agnieska Patejuk    | —                       | —                         |                   |                  |                 |
+| Martha Palmer       | —                       | —                         |                   |                  |                 |
+| Adam Przepiórkowski | —                       | —                         |                   |                  |                 |
+| Lilja Øvrelid       | —                       | —                         |                   |                  |                 |
 
 # Logistics
 
