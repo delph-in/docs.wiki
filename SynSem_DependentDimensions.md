@@ -105,3 +105,12 @@ But:
 
 Prague folks have a hard time picking which one is the argument and
 which is the adjunct.
+
+# Notes from ERG Walk-Through
+
+More fine-grained bar-levels than ‘classic’ HPSG: MODIFIED feature (with
+internal structure) allows adjuncts to leave a mark on their head. Used
+for grammaticality contrasts in \**We arrived the day* vs. *We arrived
+the first day.* Also used to control spurious ambiguity with pre- and
+post-head modification. Maybe also used to block iteration, e.g. with
+multiple cardinal adjectives.
