@@ -33,7 +33,7 @@ flights back home that day.
 | Martha Palmer       | —                       | —                         |                   |                  |                 |
 | Adam Przepiórkowski | —                       | —                         |                   |                  |                 |
 | Lilja Øvrelid       | —                       | —                         |                   |                  |                 |
-| Vigdis Broch Due    | —                       | —                         | Sunday, dinner    | Wednesday, lunch |                 |
+| Vigdis Broch Due    | —                       | —                         |                   |                  |                 |
 
 # Logistics
 
