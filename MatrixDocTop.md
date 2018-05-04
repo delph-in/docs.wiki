@@ -83,6 +83,8 @@ including an access date:
 
 -   [Clausal Modifiers](MatrixDoc_ClausalModifiers)
 
+-   [Clausal Complements](MatrixDoc_ClausalComplements)
+
 -   [Lexicon](MatrixDoc_Lexicon)
 
 -   [Morphology](MatrixDoc_Morphology)
