@@ -145,7 +145,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [GlennSlayden](GlennSlayden)
 
--   [SanghounSong](SanghounSong)
+-   [SanghounSong](SanghounSong) (Mon-Fri)
 
 -   [WeiweiSun](WeiweiSun)
 
