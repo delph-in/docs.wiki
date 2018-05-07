@@ -72,8 +72,8 @@ different traditions and frameworks
     facilitate inference?
 -   What kinds of inferential relations are essential for textual
     inference?
--   How is ambiguity and underspecification of, e.g. scope, word senses,
-    anaphora, factored in?
+-   How is ambiguity and underspecification factored in, e.g. of scope,
+    word senses, anaphora, factored in?
 -   Can we have ‘robust inference’? Does the notion even make sense?
 
 # Examples of Textual Inference Patterns
