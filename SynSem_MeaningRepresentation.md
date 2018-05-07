@@ -78,6 +78,16 @@ different traditions and frameworks
 
 # Examples of Textual Inference Patterns
 
+From the so-called SICK dataset, used for Task 1 at [SemEval](/SemEval)
+2014:
+
+-   \[T\] A woman is slicing an onion.
+-   \[H\] An onion is being sliced by a woman. \[entailment\]
+-   \[T\] There is no woman slicing an onion.
+-   \[H\] A woman is slicing an onion. \[contradiction\]
+-   \[T\] The woman is dicing a carrot.
+-   \[H\] A woman is slicing an onion. \[neutral\]
+
 # Candidate Presentations
 
 # Open Issues
