@@ -61,4 +61,22 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
+# High-Level Questions
+
+Some of the central questions we want to engage with are:
+
+-   What properties should meaning representations have in order to
+    facilitate inference?
+-   What kind of information should lexical resources encode to
+    facilitate inference?
+-   What kinds of inferential relations are essential for textual
+    inference?
+-   How is ambiguity and underspecification of, e.g. scope, word senses,
+    anaphora, factored in?
+-   Can we have ‘robust inference’? Does the notion even make sense?
+
+# Examples of Textual Inference Patterns
+
+# Candidate Presentations
+
 # Open Issues
