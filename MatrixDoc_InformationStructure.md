@@ -217,9 +217,10 @@ transfer. Tentatively, they are just filtered out in transfer.
 
 # References
 
-Song, Sanghoun. 2017.
-[http://langsci-press.org/catalog/book/111](/Modeling%20information%20structure%20in%20a%20cross-linguistic%20perspective).
-Language Science Press.
+Song, Sanghoun. 2017. [Modeling information structure in a
+cross-linguistic
+perspective](http://langsci-press.org/catalog/book/111). Language
+Science Press.
 
 Song, Sanghoun. 2014. A Grammar Library for Information Structure.
 Doctoral Dissertation, University of Washington.
