@@ -63,7 +63,8 @@ not limited to the above examples), which we will collect incrementally.
 
 # High-Level Questions
 
-Some of the central questions we want to engage with are:
+Some of the central questions we want to engage with are, across
+different traditions and frameworks
 
 -   What properties should meaning representations have in order to
     facilitate inference?
