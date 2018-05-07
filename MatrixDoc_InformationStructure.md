@@ -239,7 +239,7 @@ author = {Song, Sanghoun},
 title = {Modeling information structure in a cross-linguistic
 perspective},  
 series = {Topics at the Grammar-Discourse Interface},  
-year = {2014},  
+year = {2017},  
 publisher = {Language Science Press}  
 }
 
