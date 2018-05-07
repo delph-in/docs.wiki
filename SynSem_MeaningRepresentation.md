@@ -61,6 +61,35 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
+|                    |     |     |
+|:------------------:|:---:|:---:|
+| **Monday, May 28** |     |     |
+
+\|\| 9:30 \|\| 10:30 \|\| Welcome, Self-Introductions, Problem Statement
+\|\|
+
+|       |       |                                     |
+|-------|-------|-------------------------------------|
+| 11:00 | 12:30 | Session 1                           |
+| 13:30 | 14:30 | Short Hike (Daylight and Fresh Air) |
+| 14:30 | 16:00 | Session 2                           |
+| 16:30 | 18:30 | Session 3                           |
+
+|                     |       |                                     |
+|:-------------------:|:-----:|:-----------------------------------:|
+| **Tuesday, May 29** |       |                                     |
+|        9:00         | 10:30 |              Session 4              |
+|        11:00        | 12:30 |              Session 5              |
+|        13:30        | 14:30 | Short Hike (Daylight and Fresh Air) |
+|        14:30        | 16:00 |              Session 6              |
+|        16:30        | 18:30 |              Session 7              |
+
+|                       |       |           |
+|:---------------------:|:-----:|:---------:|
+| **Wednesday, May 30** |       |           |
+|         9:00          | 10:30 | Session 8 |
+|         11:00         | 12:30 | Session 9 |
+
 # High-Level Questions
 
 Some of the central questions we want to engage with are, across
