@@ -217,6 +217,10 @@ transfer. Tentatively, they are just filtered out in transfer.
 
 # References
 
+Song, Sanghoun. 2017.
+[http://langsci-press.org/catalog/book/111](/Modeling%20information%20structure%20in%20a%20cross-linguistic%20perspective).
+Language Science Press.
+
 Song, Sanghoun. 2014. A Grammar Library for Information Structure.
 Doctoral Dissertation, University of Washington.
 
@@ -228,6 +232,15 @@ on Head-Driven Phrase Structure Grammar, pages 329-347, Stanford, CA:
 CSLI Publications.
 
 bibtex:
+
+@book{song:17,  
+author = {Song, Sanghoun},  
+title = {Modeling information structure in a cross-linguistic
+perspective},  
+series = {Topics at the Grammar-Discourse Interface},  
+year = {2014},  
+publisher = {Language Science Press}  
+}
 
 @phdthesis{song:14,  
 author = {Song, Sanghoun},  
@@ -245,5 +258,5 @@ booktitle = {Proceedings of the 19th International Conference on
 Head-Driven Phrase Structure Grammar},  
 address = {Stanford, CA},  
 publisher = {CSLI Publications},  
-year = 2012  
+year = {2012}  
 }
