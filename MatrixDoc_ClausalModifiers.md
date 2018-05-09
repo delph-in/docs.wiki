@@ -17,7 +17,7 @@ instructions for using the questionnaire can be found
 
 \[This section is currently under construction.\]
 
-= Adverbial Clausal Modifiers =
+# Clausal Modifiers
 
 Drawing from the typological survey of Thompson et al. (2007) and
 description in Li and Thompson (1989), we divide adverbial clausal
