@@ -27,26 +27,17 @@ pair (one in the subordinate clause and one in the matrix clause) (2),
 and those marked by special verbal morphology (but no free subordinator)
 (3).
 
-\(1\) Ame ga agaru to, Gon wa hotto shite ana kara haidemashita
+    (1) Ame  ga  agaru to,  Gon wa  hotto  shite      ana  kara haidemashita
+        rain NOM stop  when Gon TOP relief performing hole from snuck.out
+        `When the rain stopped, Gon got relieved and came out of the hole' [jpn] (Thompson et al., 2007)
 
-rain NOM stop when Gon TOP relief performing hole from snuck.out
+    (2) Yīnwèi  tiān hēi   le, suǒyǐ wǒ méi chǖ-qu
+        because sky  black CRS so    I  no  exit-go
+        `Because it had gotten dark, I didn't go out.' [cmn] (Li and Thompson, 1989)
 
-\`When the rain stopped, Gon got relieved and came out of the hole'
-\[jpn\] (Thompson et al., 2007)
-
-\(2\) Yīnwèi tiān hēi le, suǒyǐ wǒ méi chǖ-qu
-
-because sky black CRS so I no exit-go
-
-\`Because it had gotten dark, I didn't go out.' \[cmn\] (Li and
-Thompson, 1989)
-
-\(3\) Yaʔáʃ ŋéŋi $uŋá-l kí-ʃ pu-wá-qi-pi
-
-man leave.remote woman house.ACC her-sweep-PURP
-
-\`The man left in order for the woman to sweep the house' \[lui\]
-(Thompson et al., 2007)
+    (3) Yaʔáʃ ŋéŋi         $uŋá-l kí-ʃ      pu-wá-qi-pi
+        man   leave.remote woman  house.ACC her-sweep-PURP
+        `The man left in order for the woman to sweep the house' [lui] (Thompson et al., 2007)
 
 Further variation among clausal modifier strategies is described under
 Options.
