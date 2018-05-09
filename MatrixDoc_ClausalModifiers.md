@@ -281,6 +281,109 @@ rules to constrain the strategy according to the user's choices. These
 are specified on the lexical type or unary rule as detailed in the
 following chart.
 
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><p>Constraints</p></td>
+<td><p>Adposition Subordinator</p></td>
+<td><p>Adverb Subordinator</p></td>
+<td><p>No Subordinator</p></td>
+</tr>
+<tr class="even">
+<td><p>Clause<br />
+Position</p></td>
+<td><p>POSTHEAD +,-,bool<br />
+(lexical item)</p></td>
+<td><p>POSTHEAD +,-,bool<br />
+(unary rule)</p></td>
+<td><p>POSTHEAD +,-,bool<br />
+(unary rule)</p></td>
+</tr>
+<tr class="odd">
+<td><p>Clause<br />
+Attachment</p></td>
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+(lexical item)</p></td>
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+(unary rule)</p></td>
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+(unary rule)</p></td>
+</tr>
+<tr class="even">
+<td><p>Subordinator<br />
+Position</p></td>
+<td><p>INIT +,-<br />
+(lexical item)</p></td>
+<td><p>POSTHEAD +,-,bool<br />
+(unary rule)</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Subordinator<br />
+Attachment</p></td>
+<td><p>COMPS.SUBJ &lt; &gt;<br />
+(lexical item)</p></td>
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+(lexical item)</p></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><p>Matrix<br />
+Pair</p></td>
+<td><p>SUBPAIR<br />
+(lexical item)</p></td>
+<td><p>SUBPAIR<br />
+(lexical item)</p></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><p>Special<br />
+Morphology</p></td>
+<td><p>COMPS.FEATURE<br />
+(lexical item)</p></td>
+<td><p>MOD.FEATURE<br />
+(lexical item)</p></td>
+<td><p>DTR.FEATURE<br />
+(unary rule)</p></td>
+</tr>
+<tr class="even">
+<td><p>Nominalization</p></td>
+<td><p>COMPS.NMZ +<br />
+(lexical item)</p></td>
+<td></td>
+<td><p>DTR.NMZ +<br />
+(unary rule)</p></td>
+</tr>
+<tr class="odd">
+<td><p>Shared<br />
+Subject</p></td>
+<td><p>COMPS.SUBJ #subj &lt; unexpressed &gt;<br />
+MOD.SUBJ #subj<br />
+(lexical item)</p></td>
+<td><p>DTR.SUBJ #subj &lt; unexpressed &gt;<br />
+MOD.SUBJ #subj<br />
+(unary rule)</p></td>
+<td><p>DTR.SUBJ #subj &lt; unexpressed &gt;<br />
+MOD.SUBJ #subj<br />
+(unary rule)</p></td>
+</tr>
+</tbody>
+</table>
+
+We add the SUBPAIR feature to associate subordinators with their matrix
+pair. basic-head-mod-phrase-simple passes SUBPAIR up from the
+non-head-daughter, while the head-subject and head-complement rules pass
+it up through the head-daughter. The item on the subordinate clause's
+MOD list is specified to have a particular SUBPAIR value and the root
+symbol must be SUBPAIR none to ensure that matrix pairs don't occur
+without a subordinate clause.
+
 # References
 
 Charles N Li and Sandra A Thompson. 1989. Mandarin Chinese: A functional
