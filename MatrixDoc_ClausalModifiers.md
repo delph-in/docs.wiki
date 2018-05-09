@@ -20,24 +20,23 @@ instructions for using the questionnaire can be found
 # Clausal Modifiers
 
 Drawing from the typological survey of Thompson et al. (2007) and
-description in Li and Thompson (1989), we divide adverbial clausal
-modifiers into three basic strategies: Those marked by a free
-subordinator morpheme (1), those marked by a free subordinator morpheme
-pair (one in the subordinate clause and one in the matrix clause) (2),
-and those marked by special verbal morphology (but no free subordinator)
-(3).
+description in Li and Thompson (1989), we divide clausal modifiers into
+three basic strategies: Those marked by a free subordinator morpheme
+(1), those marked by a free subordinator morpheme pair (one in the
+subordinate clause and one in the matrix clause) (2), and those marked
+by special verbal morphology (but no free subordinator) (3).
 
     (1) Ame  ga  agaru to,  Gon wa  hotto  shite      ana  kara haidemashita
         rain NOM stop  when Gon TOP relief performing hole from snuck.out
-        `When the rain stopped, Gon got relieved and came out of the hole' [jpn] (Thompson et al., 2007)
+        `When the rain stopped, Gon got relieved and came out of the hole' Japanese [jpn] (Thompson et al., 2007)
 
     (2) Yīnwèi  tiān hēi   le, suǒyǐ wǒ méi chǖ-qu
         because sky  black CRS so    I  no  exit-go
-        `Because it had gotten dark, I didn't go out.' [cmn] (Li and Thompson, 1989)
+        `Because it had gotten dark, I didn't go out.' Mandarin [cmn] (Li and Thompson, 1989)
 
     (3) Yaʔáʃ ŋéŋi         $uŋá-l kí-ʃ      pu-wá-qi-pi
         man   leave.remote woman  house.ACC her-sweep-PURP
-        `The man left in order for the woman to sweep the house' [lui] (Thompson et al., 2007)
+        `The man left in order for the woman to sweep the house' Luiseño [lui] (Thompson et al., 2007)
 
 Further variation among clausal modifier strategies is described under
 Options.
@@ -56,7 +55,7 @@ before or after the constituent it modifies.
 
 ## Clausal Modifier Attachment
 
-The clausal modifier can attach to a verb phrases, sentences or either.
+The clausal modifier can attach to verb phrases, sentences or either.
 
 ## Subordinate Predication
 
@@ -70,13 +69,12 @@ correspond to the three basic subordinator types described above:
 
 If the strategy uses a free subordinator morpheme or free subordinator
 morpheme pair, the user may add any number subordinators and their
-corresponding predication. If there is no free subordinator the user may
-only add one predication for that strategy.
+corresponding predications. If there is no free subordinator, the user
+may only add one predication for that strategy.
 
 The free subordinator morpheme pair includes a subordinator in the
-clausal modifier, that has the same options as a free subordinator, and
-a \`pair' morpheme in the matrix clause which has it's own set of
-options.
+clausal modifier, which has the same options as a free subordinator, and
+a 'pair' morpheme in the matrix clause which has its own set of options.
 
 ## Subordinator Position
 
@@ -87,11 +85,11 @@ below.
 
 ## Subordinator Type
 
-The user may choose to analyze the subordinator as the head of it's
+The user may choose to analyze the subordinator as the head of its
 clause (as an adposition) or as an adverb. Typically we recommend that
 the user treat the subordinator as a head unless there is evidence
 otherwise. Such evidence includes attaching at the VP level or occurring
-both at the beginning or end of the clause.
+at both the beginning and end of the clause.
 
 ## Subordinator Attachment
 
@@ -119,25 +117,25 @@ supported features include:
 
 -   MOOD
 
--   Syntactic features (under HEAD) defined on the Other Features
-    subpage)
+-   Syntactic features (under HEAD) defined on the
+    [MatrixDoc/OtherFeatures](MatrixDoc_OtherFeatures) subpage)
 
 Some common examples include:
 
 -   A non-finite verb is required: check the box to add FORM on the
     Other Features page. Then click "Add a feature" in the clausal
-    modifier strategy and select FORM non-finite.
+    modifier strategy and select FORM non-finite.
 
 -   Subjunctive mood is required: define the values for MOOD on the
     [Tense, Aspect, Mood](MatrixDoc_TenseAspectMood) Subpage. Then
-    Select MOOD subjunctive for the clausal modifier strategy.
+    select MOOD subjunctive for the clausal modifier strategy.
 
 -   The subordinate clause must be nominalized: Define a nominalization
     strategy on the [Nominalized Clauses](MatrixDoc_NominalizedClauses)
-    subpage. Then add nominalization "your strategy" to the clausal
+    subpage. Then add nominalization "your strategy" to the clausal
     modifier strategy. If the language uses different nominalization
     morphemes in different clausal modifier strategies, we recommend
-    creating a feature on the other features page (under HEAD) that is
+    creating a feature on the Other Features page (under HEAD) that is
     for both nominal and verbal categories. Associate this feature with
     the morphological rule that adds the nominalization feature and with
     the appropriate clausal modifier strategy.
@@ -201,14 +199,8 @@ lexical supertype:
                                                 [ CAT [ MC -,
                                                         HEAD verb ] ] ] > ] ] ].
 
-For adverbs subordinators and clausal modifier strategies with no free
-subordinator (subordination is morphological), a we define unary rules
-to add the subordinate predication and to add the matrix clause to the
-subordinate clauses MOD list. The unary rule is associated with a clause
-that has the appropriate adverb or morphological form via the
-SUBORDINATED feature.
-
-For adverb subordinators:
+We define a unary rule to add the subordinate predication and to add the
+matrix clause to the subordinate clauses MOD list.
 
     adv-marked-subord-clause-phrase := unary-phrase &
       [ SYNSEM.LOCAL [ CAT [ MC -,
@@ -242,12 +234,15 @@ For adverb subordinators:
                                 CONT.HOOK.LTOP #scl,
                                 COORD - ] ] > ].
 
+Subtypes of this rule contain a PRED value and are associated with a
+clause that has the appropriate adverb via the SUBORDINATED feature.
+
 ### Morphologically marked subordination
 
 For morphological subordination, the customization system adds a unary
-phrase structure rule sensitive to the relevant morphological property.
-Abstracting away from the constraints specifying that property, the rule
-is as follows:
+phrase structure rule similar to adv-marked-subord-clause-phrase, that
+is sensitive to the relevant morphological property. Abstracting away
+from the constraints specifying that property, the rule is as follows:
 
     morphological-subord-clause-phrase := unary-phrase &
       [ SYNSEM.LOCAL [ CAT [ MC -,
@@ -278,12 +273,15 @@ is as follows:
                                 CONT.HOOK.LTOP #scl,
                                 COORD - ] ] > ].
 
+Subtypes of this rule contain a PRED value and the appropriate feature
+constraints for the morphological property.
+
 ### Combined strategies
 
 For each strategy, we create subtypes of the lexical types and unary
 rules to constrain the strategy according to the user's choices. These
 are specified on the lexical type or unary rule as detailed in the
-following chart.
+following table.
 
 <table>
 <colgroup>
@@ -302,38 +300,38 @@ following chart.
 <tr class="even">
 <td><p>Clause<br />
 Position</p></td>
-<td><p>POSTHEAD +,-,bool<br />
+<td><p>POSTHEAD +,-,bool<br />
 (lexical item)</p></td>
-<td><p>POSTHEAD +,-,bool<br />
+<td><p>POSTHEAD +,-,bool<br />
 (unary rule)</p></td>
-<td><p>POSTHEAD +,-,bool<br />
+<td><p>POSTHEAD +,-,bool<br />
 (unary rule)</p></td>
 </tr>
 <tr class="odd">
 <td><p>Clause<br />
 Attachment</p></td>
-<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
 (lexical item)</p></td>
-<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
 (unary rule)</p></td>
-<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
 (unary rule)</p></td>
 </tr>
 <tr class="even">
 <td><p>Subordinator<br />
 Position</p></td>
-<td><p>INIT +,-<br />
+<td><p>INIT +,-<br />
 (lexical item)</p></td>
-<td><p>POSTHEAD +,-,bool<br />
+<td><p>POSTHEAD +,-,bool<br />
 (unary rule)</p></td>
 <td></td>
 </tr>
 <tr class="odd">
 <td><p>Subordinator<br />
 Attachment</p></td>
-<td><p>COMPS.SUBJ &lt; &gt;<br />
+<td><p>COMPS.SUBJ &lt; &gt;<br />
 (lexical item)</p></td>
-<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
+<td><p>MOD.SUBJ &lt; &gt;, &lt; [ ] &gt;, none<br />
 (lexical item)</p></td>
 <td></td>
 </tr>
@@ -358,23 +356,22 @@ Morphology</p></td>
 </tr>
 <tr class="even">
 <td><p>Nominalization</p></td>
-<td><p>COMPS.NMZ +<br />
+<td><p>COMPS.NMZ +<br />
 (lexical item)</p></td>
 <td></td>
-<td><p>DTR.NMZ +<br />
+<td><p>DTR.NMZ +<br />
 (unary rule)</p></td>
 </tr>
 <tr class="odd">
 <td><p>Shared<br />
 Subject</p></td>
-<td><p>COMPS.SUBJ #subj &lt; unexpressed &gt;<br />
-MOD.SUBJ #subj<br />
-(lexical item)</p></td>
-<td><p>DTR.SUBJ #subj &lt; unexpressed &gt;<br />
-MOD.SUBJ #subj<br />
+<td><p>COMPS.SUBJ #subj &lt; unexpressed &gt;<br />
+MOD.SUBJ #subj&lt;&lt;BR&gt;&gt;(lexical item)</p></td>
+<td><p>DTR.SUBJ #subj &lt; unexpressed &gt;<br />
+MOD.SUBJ #subj<br />
 (unary rule)</p></td>
-<td><p>DTR.SUBJ #subj &lt; unexpressed &gt;<br />
-MOD.SUBJ #subj<br />
+<td><p>DTR.SUBJ #subj &lt; unexpressed &gt;<br />
+MOD.SUBJ #subj<br />
 (unary rule)</p></td>
 </tr>
 </tbody>
@@ -389,6 +386,13 @@ through the head-daughter. The item on the subordinate clause's MOD list
 is specified to have a particular SUBPAIR value and the root symbol must
 be \[SUBPAIR none\] to ensure that matrix pairs don't occur without a
 subordinate clause.
+
+Note: when adding morpheme pairs to the customization page, if the
+matrix adverb is added first, the predicate for the subordinate adverb
+will be auto-populated with \_adverb+subordinator\_subord\_rel. This
+follows from the if+then construction in the English Resource Grammar.
+For example, if 'then' is the matrix adverb and 'if' is the
+subordinator, the predication will be \_if+then\_subord\_rel.
 
 # References
 
