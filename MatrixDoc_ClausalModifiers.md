@@ -15,6 +15,8 @@ instructions for using the questionnaire can be found
 
 # Citing the Clausal Modifier Library
 
+\[This section is currently under construction.\]
+
 = Adverbial Clausal Modifiers =
 
 Drawing from the typological survey of Thompson et al. (2007) and
@@ -51,7 +53,7 @@ Options.
 
 # Options
 
-\[This section is currently under construction.\] The [Clausal
+The [Clausal
 Modifiers](http://matrix.ling.washington.edu/customize/matrix.cgi?subpage=clausalmods)
 page allows users to define any number of clausal modifier strategies,
 which may vary in the following ways.
