@@ -101,8 +101,8 @@ the user may select VP or S attachment (or both).
 
 ## Subordinator Pair Adverb
 
-Under the subordinate pair analysis, the adverb in the matrix clause has
-the same position and attachment choices as the adverb subordinator.
+Under the subordinator pair analysis, the adverb in the matrix clause
+has the same position and attachment choices as the adverb subordinator.
 
 ## Special Morphology
 
@@ -110,34 +110,37 @@ Whether or not the strategy has a free subordinator, the user can add
 special morphological constraints on the subordinate verb. Current
 supported features include:
 
--Form
+-   FORM
 
--NMZ
+-   NMZ (see
+    [MatrixDoc/NominalizedClauses](MatrixDoc_NominalizedClauses))
 
--Aspect
+-   ASPECT
 
--Mood
+-   MOOD
 
--Syntactic features (under HEAD) defined on the Other Features subpage)
+-   Syntactic features (under HEAD) defined on the Other Features
+    subpage)
 
 Some common examples include:
 
--A non-finite verb is required: check the box to add FORM on the Other
-Features page. Then click "Add a feature" in the clausal modifier
-strategy and select FORM non-finite.
+-   A non-finite verb is required: check the box to add FORM on the
+    Other Features page. Then click "Add a feature" in the clausal
+    modifier strategy and select FORM non-finite.
 
--Subjunctive mood is required: define the Mood on the Tense, Aspect,
-Mood Subpage. Then Select Mood subjunctive for the clausal modifier
-strategy.
+-   Subjunctive mood is required: define the values for MOOD on the
+    [Tense, Aspect, Mood](MatrixDoc_TenseAspectMood) Subpage. Then
+    Select MOOD subjunctive for the clausal modifier strategy.
 
--The subordinate clause must be nominalized: Define a nominalization
-strategy on the Nominalized Clauses subpage. Then add nominalization
-"your strategy" to the clausal modifier strategy. If the language uses
-different nominalization morphemes in different clausal modifier
-strategies, we recommend creating a feature on the other features page
-(under HEAD) that is for both nominal and verbal categories. Associate
-this feature with the morphological rule that adds the nominalization
-feature and with the appropriate clausal modifier strategy.
+-   The subordinate clause must be nominalized: Define a nominalization
+    strategy on the [Nominalized Clauses](MatrixDoc_NominalizedClauses)
+    subpage. Then add nominalization "your strategy" to the clausal
+    modifier strategy. If the language uses different nominalization
+    morphemes in different clausal modifier strategies, we recommend
+    creating a feature on the other features page (under HEAD) that is
+    for both nominal and verbal categories. Associate this feature with
+    the morphological rule that adds the nominalization feature and with
+    the appropriate clausal modifier strategy.
 
 ## Subject Sharing
 
@@ -147,10 +150,10 @@ for subject sharing.
 
 # Analyses
 
-We add lexical supertypes for adposition and adverb subordinators as
-follows:
+### Adposition subordinators
 
-If the subordinator is an adposition:
+If the subordinator is an adposition, the customization system will add
+this lexical supertype:
 
     adposition-subord-lex-item := single-rel-lex-item & norm-ltop-lex-item &
       [ SYNSEM.LOCAL.CAT [ MC -,
@@ -183,7 +186,10 @@ subordinate clause is nominalized)
                  LKEYS.KEYREL [ ARG1 #h1,
                                 ARG2 #h2 ] ] ].
 
-If the subordinator is an adverb:
+### Adverb subordinators
+
+If the subordinator is an adverb, the customization system will add this
+lexical supertype:
 
     adverb-subord-lex-item := no-rels-hcons-lex-item &
       [ SYNSEM.LOCAL.CAT [ VAL [ SUBJ < >,
@@ -236,7 +242,12 @@ For adverb subordinators:
                                 CONT.HOOK.LTOP #scl,
                                 COORD - ] ] > ].
 
-For morphological subordination:
+### Morphologically marked subordination
+
+For morphological subordination, the customization system adds a unary
+phrase structure rule sensitive to the relevant morphological property.
+Abstracting away from the constraints specifying that property, the rule
+is as follows:
 
     morphological-subord-clause-phrase := unary-phrase &
       [ SYNSEM.LOCAL [ CAT [ MC -,
@@ -266,6 +277,8 @@ For morphological subordination:
                                             COMPS < > ] ],
                                 CONT.HOOK.LTOP #scl,
                                 COORD - ] ] > ].
+
+### Combined strategies
 
 For each strategy, we create subtypes of the lexical types and unary
 rules to constrain the strategy according to the user's choices. These
@@ -367,13 +380,15 @@ MOD.SUBJ #subj<br />
 </tbody>
 </table>
 
+### Paired subordinators
+
 We add the SUBPAIR feature to associate subordinators with their matrix
-pair. basic-head-mod-phrase-simple passes SUBPAIR up from the
-non-head-daughter, while the head-subject and head-complement rules pass
-it up through the head-daughter. The item on the subordinate clause's
-MOD list is specified to have a particular SUBPAIR value and the root
-symbol must be SUBPAIR none to ensure that matrix pairs don't occur
-without a subordinate clause.
+pair. basic-head-mod-phrase-simple passes SUBPAIR up from the non-head
+daughter, while the head-subject and head-complement rules pass it up
+through the head-daughter. The item on the subordinate clause's MOD list
+is specified to have a particular SUBPAIR value and the root symbol must
+be \[SUBPAIR none\] to ensure that matrix pairs don't occur without a
+subordinate clause.
 
 # References
 
