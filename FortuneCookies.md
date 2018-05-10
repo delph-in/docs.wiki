@@ -1,6 +1,10 @@
 -   Edit the FortuneCookies page to display randomly selected wisdom
     here.
 
+-   "...for language is not merely a bag of words but a tool with
+    particular properties which have been fashioned in the course of its
+    use." (Harris 1954:156)
+
 -   "Since we expect that the source language informant will not be
     well-versed in computational linguistics ... the generation of the
     morphological analyzer component has to be accomplished almost
