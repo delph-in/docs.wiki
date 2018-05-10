@@ -37,7 +37,7 @@
     the convenience." --- Mitch Hedberg
 
 -   "Telepathy is just the limiting case of ambiguity resolution." ---
-    EMB; "I'm in two minds about that." --- FCB
+    EMB
 
 -   "Modern science is indeed almost completely dependent on grants,
     which means results don’t really matter. What really matters is
