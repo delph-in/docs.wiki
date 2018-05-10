@@ -131,7 +131,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ZinaPozen](ZinaPozen)
 
--   [AlexandreRademaker](AlexandreRademaker)
+-   [AlexandreRademaker](AlexandreRademaker) (Mon-Fri)
 
 -   [UlrichSchaefer](UlrichSchaefer) (Mon-Wed)
 
