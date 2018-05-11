@@ -73,7 +73,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [MaticHorvat](/MaticHorvat)
 
--   [KristenHowell](/KristenHowell)
+-   [KristenHowell](/KristenHowell) (Mon-Fri)
 
 -   [DavidInman](/DavidInman)
 
