@@ -27,6 +27,7 @@ flights back home that day.
 | Jerry Hobbs         | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast | Wednesday, lunch |                 |
 | Jan Hajič           | —                       | Wednesday, 17:20          | Sunday, dinner    | Wednesday, lunch |                 |
 | Dag Haug            | —                       | —                         | Monday, lunch     | Wednesday, lunch |                 |
+| Alexander Koller    |                         |                           | Sunday, dinner    | Wednesday, lunch |                 |
 | Stephan Oepen       | —                       | —                         | Sunday, dinner    | Wednesday, lunch | seafood allergy |
 | Valeria de Paiva    |                         |                           |                   |                  |                 |
 | Agnieska Patejuk    | —                       | —                         |                   |                  |                 |
