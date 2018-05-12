@@ -176,3 +176,5 @@ Summit](http://moin.delph-in.net/DiderotTop).
 -   [LiljaØvrelid](/Lilja%C3%98vrelid)
 
 -   [TestUser](/TestUser)
+
+-   [AngelinaMcMillanMajor](/AngelinaMcMillanMajor) (Monday - Friday)
