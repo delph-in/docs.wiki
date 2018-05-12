@@ -29,7 +29,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [CleoCondoravdi](/CleoCondoravdi)
 
--   [AnnCopestake](AnnCopestake)
+-   [AnnCopestake](AnnCopestake) (Weds-Fri, maybe)
 
 -   [JoshuaCrowgey](JoshuaCrowgey)
 
