@@ -19,7 +19,7 @@ flights back home that day.
 |---------------------|-------------------------|---------------------------|--------------------|------------------|-----------------|
 | **Name**            | **At OSL**              | **From OSL**              | **First Meal**     | **Last Meal**    | **Preferences** |
 | Gosse Bouma         | Sunday, 20:15 (SK1470)  | Wednesday, 17:15 (SK1465) | Monday, breakfast  | Wednesday, lunch |                 |
-| Johan Bos           |                         |                           |                    |                  |                 |
+| Johan Bos           | Sunday, 18:40           | Thursday, 19:20           | Sunday, dinner     | Wednesday, lunch |                 |
 | Cleo Condoravdi     | —                       | —                         |                    |                  |                 |
 | Dick Crouch         | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
 | Dan Flickinger      | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
