@@ -22,7 +22,6 @@ flights back home that day.
 | Johan Bos           |                         |                           |                    |                  |                 |
 | Cleo Condoravdi     | —                       | —                         |                    |                  |                 |
 | Dick Crouch         | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
-| Helge Dyvik         | —                       | —                         |                    |                  |                 |
 | Dan Flickinger      | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
 | Jerry Hobbs         | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast  | Wednesday, lunch |                 |
 | Jan Hajič           | —                       | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
