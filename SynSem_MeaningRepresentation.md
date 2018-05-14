@@ -49,8 +49,8 @@ in Oslo will be covered by [SynSem](SynSem) directly.
 Please submit your receipts for travel (airfare and airport transfers)
 for [reimbursement
 on-line](https://cas.oslo.no/expense-reimbursement-for-guests/) no later
-than mid-April. After Sunday, April 15, 2018, the Norwegian tax payer
-can no longer guarantee reimbursements.
+than mid-June. After Friday, June 15, 2018, it will be impossible to
+process reimbursement requests.
 
 # Programme
 
