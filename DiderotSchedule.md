@@ -25,7 +25,7 @@
 -   Short: Neural networks for transducing between DMRS graphs in
     English and Japanese \[JanBuys\]
 
--   Short: Error analysis of a neural MRS parser \[JanBuys &
+-   Short/long?: Error analysis of a neural MRS parser \[JanBuys &
     [EmilyBender](EmilyBender)\]
 
 -   Discussion: Applications of MRS to downstream NLP tasks, in
@@ -45,9 +45,6 @@
 -   Short: Raising/control safari: How the ERG's inventory compares to
     what's studied in the theoretical literature
     \[[EmilyBender](EmilyBender) & [DanFlickinger](DanFlickinger)\]
-
--   Long: Error analysis of MRS from a neural parser
-    \[[EmilyBender](EmilyBender) & JanBuys\]
 
 -   Long: Scope of temporal modifiers: Or how I learned to stop worrying
     and love the MRS scoping machinery \[[GuyEmerson](GuyEmerson)\]
