@@ -1,21 +1,91 @@
+# Site Updates
+
+-   UW \[[EmilyBender](EmilyBender)\]
+
+-   Cambridge \[[GuyEmerson](GuyEmerson)\]
+
+-   Sussex \[[JohnCarroll](JohnCarroll)\]
+
+-   NTU \[[FrancisBond](FrancisBond)\]
+
 # Suggestions for Plenary Slots
 
--   Short: DMRS to text generation with neural networks
-    \[[JanBuys](JanBuys)\]
+-   Discussion: How could the HPSG and University Dependencies
+    communities benefit each other for some integration?
+    \[[AlexandreRademaker](AlexandreRademaker)\]
+
+-   Short: Information extraction in the oil & gas domain using the IBM
+    English Slot Grammar \[[AlexandreRademaker](AlexandreRademaker)\]
+
+-   Short: Recent partnership for the development of BrGram
+    \[[AlexandreRademaker](AlexandreRademaker)\]
+
+-   Short: DMRS to text generation with neural networks \[JanBuys\]
 
 -   Short: Neural networks for transducing between DMRS graphs in
-    English and Japanese \[[JanBuys](JanBuys)\]
+    English and Japanese \[JanBuys\]
 
--   Short: Error analysis of a neural MRS parser \[[JanBuys](JanBuys) &
+-   Short: Error analysis of a neural MRS parser \[JanBuys &
     [EmilyBender](EmilyBender)\]
 
--   Discussion: Applications of MRS to Downstream NLP Tasks, in
-    Particular for Language Generation \[[JanBuys](JanBuys)\]
+-   Discussion: Applications of MRS to downstream NLP tasks, in
+    particular for language generation \[JanBuys\]
+
+-   Blitz: Nominalized clauses in the Grammar Matrix \[KristenHowell\]
+
+-   Blitz/Short/Long: Clausal complements in the Grammar Matrix
+    \[[OlgaZamaraeva](OlgaZamaraeva)\]
+
+-   Long/Discussion: WH-questions in the Grammar Matrix: A start
+    \[[OlgaZamaraeva](OlgaZamaraeva)\]
+
+-   Short: Using the DELPH-IN resources for second language acquisition
+    studies \[[SanghounSong](SanghounSong)\]
+
+-   Short: Raising/control safari: How the ERG's inventory compares to
+    what's studied in the theoretical literature
+    \[[EmilyBender](EmilyBender) & [DanFlickinger](DanFlickinger)\]
+
+-   Long: Error analysis of MRS from a neural parser
+    \[[EmilyBender](EmilyBender) & JanBuys\]
+
+-   Long: Scope of temporal modifiers: Or how I learned to stop worrying
+    and love the MRS scoping machinery \[[GuyEmerson](GuyEmerson)\]
+
+-   Long: Improved type hierarchy processing and display
+    \[[JohnCarroll](JohnCarroll)\]
+
+-   Blitz/Short: Indra update \[[DavidMoeljadi](DavidMoeljadi)\]
+
+-   Blitz/Short: Technologically enhanced learning
+    \[[LuisMorgadoCosta](LuisMorgadoCosta)\]
+
+-   Blitz/Short: Integrated semantic framework
+    \[[FrancisBond](FrancisBond)\]
 
 # Suggestions for Subgroup Activities
 
--   Machine learning / neural network methods for deep linguistic
-    representations \[[JanBuys](JanBuys)\]
+-   Tutorial request: The ERG - how to use it and how to contribute to
+    improving results with technical/scientific texts
+    \[[AlexandreRademaker](AlexandreRademaker)\]
 
--   mini-tutorial: deep learning for parsing and generation with MRS or
-    related representations \[[JanBuys](JanBuys)\]
+-   Tutorial request: Introduction to HPSG grammar development starting
+    from an existing grammar (e.g. LxGram) and/or from the Grammar
+    Matrix \[[AlexandreRademaker](AlexandreRademaker)\]
+
+-   SIG: Unifying lexical resources (e.g. using WordNet or PARC's UL)
+    \[[AlexandreRademaker](AlexandreRademaker)\]
+
+-   SIG: Machine learning / neural network methods for deep linguistic
+    representations \[JanBuys\]
+
+-   Mini-tutorial offer: Deep learning for parsing and generation with
+    MRS or related representations \[JanBuys\]
+
+-   SIG: How to teach grammar engineering
+    \[[SanghounSong](SanghounSong)\]
+
+-   SIG: Noun incorporation \[AngelinaMcMillanMajor\]
+
+-   SIG/Discussion: Pragmatic reasoning in the Rational Speech Acts
+    framework \[[GuyEmerson](GuyEmerson)\]
