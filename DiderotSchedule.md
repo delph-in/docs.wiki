@@ -10,7 +10,7 @@
 
 # Suggestions for Plenary Slots
 
--   Discussion: How could the HPSG and University Dependencies
+-   Discussion: How could the HPSG and Universal Dependencies
     communities benefit each other for some integration?
     \[[AlexandreRademaker](AlexandreRademaker)\]
 
