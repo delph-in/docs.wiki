@@ -31,11 +31,11 @@
 -   Discussion: Applications of MRS to downstream NLP tasks, in
     particular for language generation \[JanBuys\]
 
--   Blitz: Nominalized clauses in the Grammar Matrix \[KristenHowell &
-    [OlgaZamaraeva](OlgaZamaraeva)\]
+-   Blitz: Nominalized clauses in the Grammar Matrix \[KristenHowell,
+    [OlgaZamaraeva](OlgaZamaraeva) & [EmilyBender](EmilyBender)\]
 
--   Blitz/Short/Long: Clausal complements in the Grammar Matrix
-    \[[OlgaZamaraeva](OlgaZamaraeva) & KristenHowell\]
+-   Blitz: Clausal modifiers in the LinGO Grammar Matrix \[KristenHowell
+    & [OlgaZamaraeva](OlgaZamaraeva)\]
 
 -   Long/Discussion: WH-questions in the Grammar Matrix: A start
     \[[OlgaZamaraeva](OlgaZamaraeva)\]
