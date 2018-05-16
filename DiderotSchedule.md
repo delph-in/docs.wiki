@@ -25,16 +25,17 @@
 -   Short: Neural networks for transducing between DMRS graphs in
     English and Japanese \[JanBuys\]
 
--   Short/long?: Error analysis of a neural MRS parser \[JanBuys &
+-   Short/Long?: Error analysis of a neural MRS parser \[JanBuys &
     [EmilyBender](EmilyBender)\]
 
 -   Discussion: Applications of MRS to downstream NLP tasks, in
     particular for language generation \[JanBuys\]
 
--   Blitz: Nominalized clauses in the Grammar Matrix \[KristenHowell\]
+-   Blitz: Nominalized clauses in the Grammar Matrix \[KristenHowell &
+    [OlgaZamaraeva](OlgaZamaraeva)\]
 
 -   Blitz/Short/Long: Clausal complements in the Grammar Matrix
-    \[[OlgaZamaraeva](OlgaZamaraeva)\]
+    \[[OlgaZamaraeva](OlgaZamaraeva) & KristenHowell\]
 
 -   Long/Discussion: WH-questions in the Grammar Matrix: A start
     \[[OlgaZamaraeva](OlgaZamaraeva)\]
