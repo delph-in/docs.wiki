@@ -37,7 +37,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ChrisCurtis](ChrisCurtis)
 
--   [PaulaCzarnowska](/PaulaCzarnowska)
+-   [PaulaCzarnowska](/PaulaCzarnowska) (Mon-Thu)
 
 -   [LaurieDermer](/LaurieDermer)
 
