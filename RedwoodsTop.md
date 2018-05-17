@@ -176,6 +176,12 @@ use of the Redwoods treebank.
     *Language from a cognitive perspective: Grammar, usage, and
     processing*, pages 31-50.
 
+-   Dan Flickinger, Valia Kordoni and Yi Zhang (2012).
+    [DeepBank](DeepBank): A Dynamically Annotated Treebank of the Wall
+    Street Journal. In [Proceedings of
+    TLT-11](http://tlt11.clul.ul.pt/ProceedingsTLT11.tgz), Lisbon,
+    Portugal.
+
 -   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Silvie
     Cinková, Dan Flickinger, Jan Hajič, and Zdeňka Urešová (2015).
     [SemEval 2015 Task 18: Broad-Coverage Semantic Dependency
