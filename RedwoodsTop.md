@@ -171,8 +171,8 @@ use of the Redwoods treebank.
     HPSG](http://www.springerlink.com/content/t851781443373812/).
     *Research on Language and Computation* 2(4):575-596.
 
--   Flickinger, Dan (2011).
-    [http://lists.delph-in.net/archives/developers/attachments/20180514/ffe9ae3d/attachment-0001.pdf](/Accuracy%20vs.%20Robustness%20in%20Grammar%20Engineering)
+-   Flickinger, Dan (2011). [Accuracy vs. Robustness in Grammar
+    Engineering](http://lists.delph-in.net/archives/developers/attachments/20180514/ffe9ae3d/attachment-0001.pdf)
     *Language from a cognitive perspective: Grammar, usage, and
     processing*, pages 31-50.
 
