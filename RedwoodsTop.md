@@ -172,9 +172,17 @@ use of the Redwoods treebank.
     *Research on Language and Computation* 2(4):575-596.
 
 -   Flickinger, Dan (2011). [Accuracy vs. Robustness in Grammar
-    Engineering](http://lists.delph-in.net/archives/developers/attachments/20180514/ffe9ae3d/attachment-0001.pdf)
+    Engineering](http://lists.delph-in.net/archives/developers/attachments/20180514/ffe9ae3d/attachment-0001.pdf).
     *Language from a cognitive perspective: Grammar, usage, and
     processing*, pages 31-50.
+
+-   Stephan Oepen, Marco Kuhlmann, Yusuke Miyao, Daniel Zeman, Silvie
+    Cinková, Dan Flickinger, Jan Hajič, and Zdeňka Urešová (2015).
+    [SemEval 2015 Task 18: Broad-Coverage Semantic Dependency
+    Parsing](http://www.aclweb.org/anthology/S15-2153). In *Proceedings
+    of the 9th International Workshop on Semantic Evaluation
+    ([SemEval](/SemEval) 2015)*, pages 915–92. [Task
+    Website](http://alt.qcri.org/semeval2015/task18/)
 
 An overview presentation on many of the methodological aspects of the
 Redwoods initiative is available from [an invited
