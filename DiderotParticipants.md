@@ -81,7 +81,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [MartinKay](/MartinKay)
 
--   [BerndKiefer](BerndKiefer)
+-   [BerndKiefer](BerndKiefer) (Mon-Fri)
 
 -   [JongBokKim](JongBokKim)
 
