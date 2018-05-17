@@ -61,6 +61,9 @@
 -   Blitz/Short: Integrated semantic framework
     \[[FrancisBond](FrancisBond)\]
 
+-   Blitz: Linguistic type database update
+    \[[FrancisBond](FrancisBond)\]
+
 # Suggestions for Subgroup Activities
 
 -   Tutorial request: The ERG - how to use it and how to contribute to
@@ -87,3 +90,5 @@
 
 -   SIG/Discussion: Pragmatic reasoning in the Rational Speech Acts
     framework \[[GuyEmerson](GuyEmerson)\]
+
+-   SIG: Constraining composition \[[AnnCopestake](AnnCopestake)\]
