@@ -8,6 +8,8 @@
 
 -   NTU \[[FrancisBond](FrancisBond)\]
 
+-   LLF \[[BertholdCrysmann](BertholdCrysmann)\]
+
 # Suggestions for Plenary Slots
 
 -   Discussion: How could the HPSG and Universal Dependencies
@@ -63,6 +65,9 @@
 
 -   Blitz: Linguistic type database update
     \[[FrancisBond](FrancisBond)\]
+
+-   Long: Feature Resolution via lists \[Gabriel Aguila-Multner &
+    [BertholdCrysmann](BertholdCrysmann)\]
 
 # Suggestions for Subgroup Activities
 
