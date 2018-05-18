@@ -27,7 +27,7 @@ flights back home that day.
 | Jan Hajič           | —                       | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
 | Dag Haug            | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
 | Alexander Koller    |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
-| Jan Tore Lønning    | —                       | —                         |                    | Wednesday, lunch |                 |
+| Jan Tore Lønning    | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
 | Stephan Oepen       | —                       | —                         | Sunday, dinner     | Wednesday, lunch | seafood allergy |
 | Valeria de Paiva    |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
 | Martha Palmer       | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
