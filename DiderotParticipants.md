@@ -119,7 +119,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [EwaMuszynska](/EwaMuszynska)
 
--   [ElizabethNielsen](/ElizabethNielsen)
+-   [ElizabethNielsen](/ElizabethNielsen) (Mon-Fri)
 
 -   [StephanOepen](StephanOepen) (Monday through Wednesday, at least)
 
