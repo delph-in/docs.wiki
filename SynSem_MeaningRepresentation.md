@@ -85,6 +85,7 @@ not limited to the above examples), which we will collect incrementally.
 | **Wednesday, May 30** |       |           |
 |         9:00          | 10:30 | Session 8 |
 |         11:00         | 12:30 | Session 9 |
+|         12:30         | 13:30 |   Lunch   |
 
 # High-Level Questions
 
