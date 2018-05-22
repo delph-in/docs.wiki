@@ -114,6 +114,34 @@ From the so-called SICK dataset, used for Task 1 at [SemEval](/SemEval)
 -   \[T\] The woman is dicing a carrot.
 -   \[H\] A woman is slicing an onion. \[neutral\]
 
+Collected by Cleo Condoravdi:
+
+-   \[T\] Romano Prodi will meet the US President George Bush in his
+    capacity as the president of the European commission.
+-   \[H\] George Bush is the president of the European commission. \[NYT
+    of April 1, 2005\]
+-   \[T\] ABC News revealed today that Ted Koppel, the host of Nightline
+    for 25 years, would leave the network before his contract expired in
+    December.
+-   \[H\] Ted Koppel left ABC before December 2005.
+-   \[T\] ABC News revealed today that Ted Koppel, the host of Nightline
+    for 25 years, left the network before his contract expired in
+    December.
+-   \[H\] Ted Koppel left ABC before December 2004.
+
 # Candidate Presentations
+
+-   The State of Affairs in MRI \[Cleo Condoravdi
+-   Standards for Meaning Representation \[Johan Bos, tbc\]
+-   Scope and Underspecification: What's the Point? \[Alexander Koller,
+    tbc\]
+-   What Syntax Contributes to Meaning, and its Limits \[Dan
+    Flickinger/Stephan Oepen, tbc\]
+-   Natural Language Inference \[Stergios Chatzikyriakidis, tbc\]
+-   What to Expect from Compositional Semantics? \[Jerry Hobbs, tbc\]
+-   Towards a Uniform Meaning Representation? \[Martha Palmer/Jan Hajic,
+    tbc\]
+-   A Critical Assessment of NLI Datasets \[Valeria de Paiva, tbc\]
+-   Unifying Lexical Semantic Resources \[Valeria de Paiva, tbc\]
 
 # Open Issues
