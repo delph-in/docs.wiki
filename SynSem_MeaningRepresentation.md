@@ -33,7 +33,7 @@ flights back home that day.
 | Valeria de Paiva          |                         |                           | Sunday, dinner    | Wednesday, lunch |                 |
 
 \|\| Martha Palmer \|\| — \|\| — \|\| Sunday, dinner \|\| Wednesday,
-lunch \|\| \|\| lactose, gluten, shellfish, etc.
+lunch \|\| lactose, gluten, shellfish, etc. \|\|
 
 |                     |     |     |                    |                  |     |
 |---------------------|-----|-----|--------------------|------------------|-----|
