@@ -131,22 +131,4 @@ Collected by Cleo Condoravdi:
 
 # Candidate Presentations
 
--   Introduction: The State of Affairs in MRI \[Cleo Condoravdi/Dag
-    Haug, Stephan Oepen, tbc\]
--   Standards for Meaning Representation \[Johan Bos, tbc\]
--   Scope and Underspecification: What's the Point? \[Alexander Koller,
-    tbc\]
--   What Syntax Contributes to Meaning, and its Limits \[Dan
-    Flickinger/Stephan Oepen, tbc\]
--   Natural Language Inference \[Stergios Chatzikyriakidis, tbc\]
--   What to Expect from Compositional Semantics? \[Jerry Hobbs, tbc\]
--   Towards a Uniform Meaning Representation? \[Martha Palmer/Jan Hajic,
-    tbc\]
--   A Critical Assessment of NLI Datasets \[Valeria de Paiva, tbc\]
--   Unifying Lexical Semantic Resources \[Valeria de Paiva, tbc\]
--   Description Logics for Natural Language Inference? \[Dick Crouch,
-    tbc\]
--   Formal Semantics: What is your Relevance to NLP? \[Jan Tore Lønning,
-    tbc\]
-
 # Open Issues
