@@ -143,5 +143,9 @@ Collected by Cleo Condoravdi:
     tbc\]
 -   A Critical Assessment of NLI Datasets \[Valeria de Paiva, tbc\]
 -   Unifying Lexical Semantic Resources \[Valeria de Paiva, tbc\]
+-   Description Logics for Natural Language Inference? \[Dick Crouch,
+    tbc\]
+-   Formal Semantics: What is your Relevance to NLP? \[Jan Tore Lønning,
+    tbc\]
 
 # Open Issues
