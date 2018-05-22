@@ -62,14 +62,14 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
-|                    |       |                                                |
-|:------------------:|:-----:|:----------------------------------------------:|
-| **Monday, May 28** |       |                                                |
-|        9:30        | 10:30 | Welcome, Self-Introductions, Problem Statement |
-|       11:00        | 12:30 |                   Session 1                    |
-|       13:30        | 14:30 |      Short Hike (Daylight and Fresh Air)       |
-|       14:30        | 16:00 |                   Session 2                    |
-|       16:30        | 18:30 |                   Session 3                    |
+|                    |       |                                                           |
+|:------------------:|:-----:|:---------------------------------------------------------:|
+| **Monday, May 28** |       |                                                           |
+|        9:30        | 10:30 | Welcome, Problem Statement, Self-Introductions, Logistics |
+|       11:00        | 12:30 |                         Session 1                         |
+|       13:30        | 14:30 |            Short Hike (Daylight and Fresh Air)            |
+|       14:30        | 16:00 |                         Session 2                         |
+|       16:30        | 18:30 |                         Session 3                         |
 
 |                     |       |                                     |
 |:-------------------:|:-----:|:-----------------------------------:|
@@ -131,7 +131,8 @@ Collected by Cleo Condoravdi:
 
 # Candidate Presentations
 
--   The State of Affairs in MRI \[Cleo Condoravdi
+-   Introduction: The State of Affairs in MRI \[Cleo Condoravdi/Dag
+    Haug, Stephan Oepen, tbc\]
 -   Standards for Meaning Representation \[Johan Bos, tbc\]
 -   Scope and Underspecification: What's the Point? \[Alexander Koller,
     tbc\]
