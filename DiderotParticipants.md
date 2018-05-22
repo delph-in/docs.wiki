@@ -135,7 +135,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [AlexandreRademaker](AlexandreRademaker) (Mon-Fri)
 
--   [UlrichSchaefer](UlrichSchaefer) (Mon-Wed)
+-   [UlrichSchaefer](UlrichSchaefer) (Mon-Thu)
 
 -   [MelanieSiegel](/MelanieSiegel)
 
