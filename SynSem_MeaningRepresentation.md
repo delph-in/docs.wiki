@@ -21,7 +21,7 @@ flights back home that day.
 | Gosse Bouma               | Sunday, 20:15 (SK1470)  | Wednesday, 17:15 (SK1465) | Monday, breakfast  | Wednesday, lunch |                 |
 | Johan Bos                 | Sunday, 18:40           | Thursday, 19:20           | Sunday, dinner     | Wednesday, lunch |                 |
 | Stergios Chatzikyriakidis |                         |                           |                    |                  |                 |
-| Cleo Condoravdi           | —                       | —                         |                    |                  |                 |
+| Cleo Condoravdi           | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
 | Dick Crouch               | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
 | Dan Flickinger            | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
 | Jerry Hobbs               | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast  | Wednesday, lunch |                 |
@@ -33,7 +33,7 @@ flights back home that day.
 | Valeria de Paiva          |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
 | Martha Palmer             | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
 | Adam Przepiórkowski       | —                       | —                         | Tuesday, breakfast | Wednesday, lunch |                 |
-| Lilja Øvrelid             | —                       | —                         |                    |                  |                 |
+| Lilja Øvrelid             | —                       | —                         | Monday, lunch      | Tuesday, lunch   |                 |
 | Vigdis Broch Due          | —                       | —                         | Sunday, dinner     | Tuesday, lunch   |                 |
 
 # Logistics
