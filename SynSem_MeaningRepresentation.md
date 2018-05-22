@@ -118,8 +118,10 @@ Collected by Cleo Condoravdi:
 
 -   \[T\] Romano Prodi will meet the US President George Bush in his
     capacity as the president of the European commission.
--   \[H\] George Bush is the president of the European commission. \[NYT
-    of April 1, 2005\]
+-   \[H\] George Bush is the president of the European commission.
+
+\[NYT of April 1, 2005\]
+
 -   \[T\] ABC News revealed today that Ted Koppel, the host of Nightline
     for 25 years, would leave the network before his contract expired in
     December.
