@@ -113,8 +113,11 @@ From the so-called SICK dataset, used for Task 1 at [SemEval](/SemEval)
 -   \[H\] A woman is slicing an onion. \[contradiction\]
 -   \[T\] The woman is dicing a carrot.
 -   \[H\] A woman is slicing an onion. \[neutral\]
+-   \[T\] A bride in a white dress is running.
+-   \[H\] A girl in a white dress is running. \[entailment\]
 
-Collected by Cleo Condoravdi:
+Some aguably more challenging instances, collected by Cleo Condoravdi
+(the first from RTE):
 
 -   \[T\] Romano Prodi will meet the US President George Bush in his
     capacity as the president of the European commission.
@@ -132,5 +135,19 @@ Collected by Cleo Condoravdi:
 -   \[H\] Ted Koppel left ABC before December 2004.
 
 # Candidate Presentations
+
+-   (30+15) What Compositional Semantics Should and Should not do
+    \[Jerry Hobbs\]
+-   (30+60) Standards for Meaning Representation, Really? \[Johan Bos\]
+-   (30+15) Scope and Underspecification: What is the Point? \[Alexander
+    Koller\]
+-   (30+15) A Critical Review of Natural Language Inference Data Sets
+    \[Valeria de Paiva\]
+-   (30+60) On the Interface between Grammatical Analysis and Semantic
+    Interpretation \[Dan Flickinger\]
+-   (30+15) Representation of Various Layers of Meaning in a Dependency
+    Tradition \[Jan Hajic\]
+-   (30+60) Unifying Broad-Coverage Lexical Resources and Logical
+    Reasoning \[Martha Palmer\]
 
 # Open Issues
