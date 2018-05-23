@@ -109,7 +109,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [YusukeMiyao](/YusukeMiyao)
 
--   [DavidMoeljadi](DavidMoeljadi)
+-   [DavidMoeljadi](DavidMoeljadi) (Mon-Fri)
 
 -   [MathieuMorey](/MathieuMorey)
 
