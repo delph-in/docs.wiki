@@ -149,5 +149,7 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
     Tradition \[Jan Hajic\]
 -   (30+60) Unifying Broad-Coverage Lexical Resources and Logical
     Reasoning \[Martha Palmer\]
+-   (20+25) Description Logics for Natural Language Inference \[Dick
+    Crouch\]
 
 # Open Issues
