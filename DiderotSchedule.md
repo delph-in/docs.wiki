@@ -39,6 +39,10 @@
 -   Blitz: Clausal modifiers in the LinGO Grammar Matrix \[KristenHowell
     & [OlgaZamaraeva](OlgaZamaraeva)\]
 
+-   Short/Long?: Clausal complements in the Grammar Matrix
+    \[[OlgaZamaraeva](OlgaZamaraeva), KristenHowell &
+    [EmilyBender](EmilyBender)\]
+
 -   Long/Discussion: WH-questions in the Grammar Matrix: A start
     \[[OlgaZamaraeva](OlgaZamaraeva)\]
 
