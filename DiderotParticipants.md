@@ -47,7 +47,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [ZhenzhenFan](/ZhenzhenFan)
 
--   [DanFlickinger](DanFlickinger)
+-   [DanFlickinger](DanFlickinger) (Mon-Fri)
 
 -   [AntskeFokkens](AntskeFokkens)
 
