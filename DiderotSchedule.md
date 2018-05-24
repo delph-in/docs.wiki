@@ -73,11 +73,8 @@
 -   Long: Feature Resolution via lists \[Gabriel Aguila-Multner &
     [BertholdCrysmann](BertholdCrysmann)\]
 
--   Short/Long?: Dialogue management framework for virtual agents
+-   Long: Dialogue management framework for virtual agents
     \[BerndKiefer\]
-
--   Discussion: Use of DELPH-IN technology and resources for flexible
-    dialogue systems \[BerndKiefer\]
 
 -   Discussion: ERG Semantic Documentation (ESD) focus group
     \[DanFlickinger, StephanOepen & [EmilyBender](EmilyBender)\]
@@ -110,3 +107,6 @@
     framework \[[GuyEmerson](GuyEmerson)\]
 
 -   SIG: Constraining composition \[[AnnCopestake](AnnCopestake)\]
+
+-   SIG: Use of DELPH-IN technology and resources for flexible dialogue
+    systems \[BerndKiefer\]
