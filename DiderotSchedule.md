@@ -69,6 +69,15 @@
 -   Long: Feature Resolution via lists \[Gabriel Aguila-Multner &
     [BertholdCrysmann](BertholdCrysmann)\]
 
+-   Short/Long?: Dialogue management framework for virtual agents
+    \[BerndKiefer\]
+
+-   Discussion: Use of DELPH-IN technology and resources for flexible
+    dialogue systems \[BerndKiefer\]
+
+-   Discussion: ERG Semantic Documentation (ESD) focus group
+    \[DanFlickinger, StephanOepen & [EmilyBender](EmilyBender)\]
+
 # Suggestions for Subgroup Activities
 
 -   Tutorial request: The ERG - how to use it and how to contribute to
