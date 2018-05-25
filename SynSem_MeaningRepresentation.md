@@ -62,14 +62,16 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
-|                    |       |                                                           |
-|:------------------:|:-----:|:---------------------------------------------------------:|
-| **Monday, May 28** |       |                                                           |
-|        9:30        | 10:30 | Welcome, Problem Statement, Self-Introductions, Logistics |
-|       11:00        | 12:30 |                         Session 1                         |
-|       13:30        | 14:30 |            Short Hike (Daylight and Fresh Air)            |
-|       14:30        | 16:00 |                         Session 2                         |
-|       16:30        | 18:30 |                         Session 3                         |
+|                    |       |                                                                                    |
+|:------------------:|:-----:|:----------------------------------------------------------------------------------:|
+| **Monday, May 28** |       |                                                                                    |
+|        9:30        | 10:30 |             Welcome, Problem Statement, Self-Introductions, Logistics              |
+|       11:00        | 12:30 |       What Compositional Semantics Should and Should not do \[Jerry Hobbs\]        |
+|       13:30        | 14:30 |                        Short Hike (Daylight and Fresh Air)                         |
+|       14:30        | 16:00 |            Standards for Meaning Representation, Really? \[Johan Bos\]             |
+|       16:30        | 17:15 |   A Critical Review of Natural Language Inference Data Sets \[Valeria de Paiva\]   |
+|       17:15        | 18:00 | On Textual Entailment and Natural Language Inference \[Stergios Chatzikyriakidis\] |
+|       19:30        |       |                                       Dinner                                       |
 
 |                     |       |                                     |
 |:-------------------:|:-----:|:-----------------------------------:|
@@ -79,6 +81,7 @@ not limited to the above examples), which we will collect incrementally.
 |        13:30        | 14:30 | Short Hike (Daylight and Fresh Air) |
 |        14:30        | 16:00 |              Session 6              |
 |        16:30        | 18:30 |              Session 7              |
+|        19:00        |       |               Dinner                |
 
 |                       |       |           |
 |:---------------------:|:-----:|:---------:|
@@ -136,11 +139,9 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
 
 # Candidate Presentations
 
--   (30+60) What Compositional Semantics Should and Should not do
-    \[Jerry Hobbs\]
--   (30+60) Standards for Meaning Representation, Really? \[Johan Bos\]
--   (30+15) A Critical Review of Natural Language Inference Data Sets
-    \[Valeria de Paiva\]
+-   (30+60)
+-   (30+60)
+-   (30+15)
 -   (30+60) On the Interface between Grammatical Analysis and Semantic
     Interpretation \[Dan Flickinger\]
 -   (30+15) Representation of Various Layers of Meaning in a Dependency
@@ -151,7 +152,7 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
     Reasoning \[Martha Palmer\]
 -   (20+25) Description Logics for Natural Language Inference \[Dick
     Crouch\]
--   (30+15) Natural Language Inference \[Stergios Chatzikyriakidis\]
+-   (30+15)
 -   (30+15) The Groningen Parallel Meaning Bank \[Johan Bos\]
 -   (30+15) Universal Semantic Tagging \[Lasha Abzianidze\]
 
