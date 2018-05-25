@@ -136,7 +136,7 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
 
 # Candidate Presentations
 
--   (30+15) What Compositional Semantics Should and Should not do
+-   (30+60) What Compositional Semantics Should and Should not do
     \[Jerry Hobbs\]
 -   (30+60) Standards for Meaning Representation, Really? \[Johan Bos\]
 -   (30+15) A Critical Review of Natural Language Inference Data Sets
@@ -145,6 +145,8 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
     Interpretation \[Dan Flickinger\]
 -   (30+15) Representation of Various Layers of Meaning in a Dependency
     Tradition \[Jan Hajic\]
+-   (30+15) Towards Uniform Meaning Representation: Refining AMR (Martha
+    Palmer)
 -   (30+60) Unifying Broad-Coverage Annotation and Logical Reasoning
     \[Martha Palmer\]
 -   (20+25) Description Logics for Natural Language Inference \[Dick
