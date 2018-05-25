@@ -18,6 +18,7 @@ flights back home that day.
 |                           |                         |                           |                    |                  |                 |
 |---------------------------|-------------------------|---------------------------|--------------------|------------------|-----------------|
 | **Name**                  | **At OSL**              | **From OSL**              | **First Meal**     | **Last Meal**    | **Preferences** |
+| Lasha Abzianidze          | Sunday, 18:40           |                           | Sunday, dinner     | Wednesday, lunch |                 |
 | Gosse Bouma               | Sunday, 20:15 (SK1470)  | Wednesday, 17:15 (SK1465) | Monday, breakfast  | Wednesday, lunch |                 |
 | Johan Bos                 | Sunday, 18:40           | Thursday, 19:20           | Sunday, dinner     | Wednesday, lunch |                 |
 | Stergios Chatzikyriakidis |                         | Sunday, dinner            | Wednesday, lunch   |                  |                 |
