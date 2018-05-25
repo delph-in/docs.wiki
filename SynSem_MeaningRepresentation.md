@@ -66,22 +66,24 @@ not limited to the above examples), which we will collect incrementally.
 |:------------------:|:-----:|:----------------------------------------------------------------------------------:|
 | **Monday, May 28** |       |                                                                                    |
 |        9:30        | 10:30 |             Welcome, Problem Statement, Self-Introductions, Logistics              |
-|       11:00        | 12:30 |       What Compositional Semantics Should and Should not do \[Jerry Hobbs\]        |
+|       11:00        | 12:30 | Discussion: What Compositional Semantics Should and Should not do \[Jerry Hobbs\]  |
 |       13:30        | 14:30 |                        Short Hike (Daylight and Fresh Air)                         |
-|       14:30        | 16:00 |            Standards for Meaning Representation, Really? \[Johan Bos\]             |
+|       14:30        | 16:00 |      Discussion: Standards for Meaning Representation, Really? \[Johan Bos\]       |
 |       16:30        | 17:15 |   A Critical Review of Natural Language Inference Data Sets \[Valeria de Paiva\]   |
 |       17:15        | 18:00 | On Textual Entailment and Natural Language Inference \[Stergios Chatzikyriakidis\] |
 |       19:30        |       |                                       Dinner                                       |
 
-|                     |       |                                     |
-|:-------------------:|:-----:|:-----------------------------------:|
-| **Tuesday, May 29** |       |                                     |
-|        9:00         | 10:30 |              Session 4              |
-|        11:00        | 12:30 |              Session 5              |
-|        13:30        | 14:30 | Short Hike (Daylight and Fresh Air) |
-|        14:30        | 16:00 |              Session 6              |
-|        16:30        | 18:30 |              Session 7              |
-|        19:00        |       |               Dinner                |
+|                     |       |                                                                                                          |
+|:-------------------:|:-----:|:--------------------------------------------------------------------------------------------------------:|
+| **Tuesday, May 29** |       |                                                                                                          |
+|        9:00         | 10:30 | Discussion: On the Interface between Grammatical Analysis and Semantic Interpretation \[Dan Flickinger\] |
+|        11:00        | 11:45 |                            The Groningen Parallel Meaning Bank \[Johan Bos\]                             |
+|        11:45        | 12:30 |                             Universal Semantic Tagging \[Lasha Abzianidze\]                              |
+|        13:30        | 14:30 |                                   Short Hike (Daylight and Fresh Air)                                    |
+|        14:30        | 15:15 |           Representation of Various Layers of Meaning in a Dependency Tradition \[Jan Hajic\]            |
+|        15:15        | 16:00 |                   Towards Uniform Meaning Representation: Refining AMR (Martha Palmer)                   |
+|        16:30        | 18:30 |                                                Session 7                                                 |
+|        19:00        |       |                                                  Dinner                                                  |
 
 |                       |       |           |
 |:---------------------:|:-----:|:---------:|
@@ -142,18 +144,15 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
 -   (30+60)
 -   (30+60)
 -   (30+15)
--   (30+60) On the Interface between Grammatical Analysis and Semantic
-    Interpretation \[Dan Flickinger\]
--   (30+15) Representation of Various Layers of Meaning in a Dependency
-    Tradition \[Jan Hajic\]
--   (30+15) Towards Uniform Meaning Representation: Refining AMR (Martha
-    Palmer)
+-   (30+60)
+-   (30+15)
+-   (30+15)
 -   (30+60) Unifying Broad-Coverage Lexical Resources and Logical
     Reasoning \[Martha Palmer\]
 -   (20+25) Description Logics for Natural Language Inference \[Dick
     Crouch\]
 -   (30+15)
--   (30+15) The Groningen Parallel Meaning Bank \[Johan Bos\]
--   (30+15) Universal Semantic Tagging \[Lasha Abzianidze\]
+-   (30+15)
+-   (30+15)
 
 # Open Issues
