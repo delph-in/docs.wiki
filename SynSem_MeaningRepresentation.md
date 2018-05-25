@@ -27,7 +27,6 @@ flights back home that day.
 | Jerry Hobbs               | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast  | Wednesday, lunch |                 |
 | Jan Hajič                 | —                       | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
 | Dag Haug                  | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
-| Alexander Koller          |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
 | Jan Tore Lønning          | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
 | Stephan Oepen             | —                       | —                         | Sunday, dinner     | Wednesday, lunch | seafood allergy |
 | Valeria de Paiva          |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
@@ -139,17 +138,18 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
 -   (30+15) What Compositional Semantics Should and Should not do
     \[Jerry Hobbs\]
 -   (30+60) Standards for Meaning Representation, Really? \[Johan Bos\]
--   (30+15) Scope and Underspecification: What is the Point? \[Alexander
-    Koller\]
 -   (30+15) A Critical Review of Natural Language Inference Data Sets
     \[Valeria de Paiva\]
 -   (30+60) On the Interface between Grammatical Analysis and Semantic
     Interpretation \[Dan Flickinger\]
 -   (30+15) Representation of Various Layers of Meaning in a Dependency
     Tradition \[Jan Hajic\]
--   (30+60) Unifying Broad-Coverage Lexical Resources and Logical
-    Reasoning \[Martha Palmer\]
+-   (30+60) Unifying Broad-Coverage Annotation and Logical Reasoning
+    \[Martha Palmer\]
 -   (20+25) Description Logics for Natural Language Inference \[Dick
     Crouch\]
+-   (30+15) Natural Language Inference \[Stergios Chatzikyriakidis\]
+-   (30+15) The Groningen Parallel Meaning Bank \[Johan Bos\]
+-   (30+15) Universal Semantic Tagging \[Lasha Abzianidze\]
 
 # Open Issues
