@@ -147,8 +147,8 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
     Tradition \[Jan Hajic\]
 -   (30+15) Towards Uniform Meaning Representation: Refining AMR (Martha
     Palmer)
--   (30+60) Unifying Broad-Coverage Annotation and Logical Reasoning
-    \[Martha Palmer\]
+-   (30+60) Unifying Broad-Coverage Lexical Resources and Logical
+    Reasoning \[Martha Palmer\]
 -   (20+25) Description Logics for Natural Language Inference \[Dick
     Crouch\]
 -   (30+15) Natural Language Inference \[Stergios Chatzikyriakidis\]
