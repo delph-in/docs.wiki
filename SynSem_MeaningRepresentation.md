@@ -7,11 +7,14 @@ design decisions in broad-coverage meaning representation and inference.
 The meeting will be held from Monday, May 28, to Wednesday, May 30,
 2018, at [Quality Hotel
 Leangkollen](https://www.nordicchoicehotels.no/hotell/norge/asker/quality-hotel-leangkollen/?utm_source=googlemybusiness&utm_medium=organic&utm_campaign=regular-pictures)
-just outside Oslo. We expect to start the programme on Monday morning
-after breakfast, i.e. encourage everyone to travel to Oslo on Sunday
-already; on Wednesday, we will wrap up the meeting at lunch time (say
-13:00), so that for most people it should be possible to still catch
-flights back home that day.
+just outside Oslo. Please note that the hotel web site is available in
+English, including instructions on how to get there from the airport;
+look towards the bottom of the page for the *language* selection. We
+expect to start the programme on Monday morning after breakfast, i.e.
+encourage everyone to travel to Oslo on Sunday already; on Wednesday, we
+will wrap up the meeting over lunch time (no later than 13:30), so that
+for most people it should be possible to still catch flights back home
+that day.
 
 # Participants
 
@@ -141,13 +144,5 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
     for 25 years, left the network before his contract expired in
     December.
 -   \[H\] Ted Koppel left ABC before December 2004.
-
-# Candidate Presentations
-
--   (30+60)
--   (20+25)
--   (30+15)
--   (30+15)
--   (30+15)
 
 # Open Issues
