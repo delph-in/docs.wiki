@@ -62,36 +62,38 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
-|                    |       |                                                                                    |
-|:------------------:|:-----:|:----------------------------------------------------------------------------------:|
-| **Monday, May 28** |       |                                                                                    |
-|        9:30        | 10:30 |             Welcome, Problem Statement, Self-Introductions, Logistics              |
-|       11:00        | 12:30 | Discussion: What Compositional Semantics Should and Should not do \[Jerry Hobbs\]  |
-|       13:30        | 14:30 |                        Short Hike (Daylight and Fresh Air)                         |
-|       14:30        | 16:00 |      Discussion: Standards for Meaning Representation, Really? \[Johan Bos\]       |
-|       16:30        | 17:15 |   A Critical Review of Natural Language Inference Data Sets \[Valeria de Paiva\]   |
-|       17:15        | 18:00 | On Textual Entailment and Natural Language Inference \[Stergios Chatzikyriakidis\] |
-|       19:30        |       |                                       Dinner                                       |
+|                    |       |                                                                                  |
+|:------------------:|:-----:|:--------------------------------------------------------------------------------:|
+| **Monday, May 28** |       |                                                                                  |
+|        9:30        | 10:30 |            Welcome, Problem Statement, Self-Introductions, Logistics             |
+|       11:00        | 12:30 | Discussion: What Compositional Semantics Should and Should not do (Jerry Hobbs)  |
+|       13:30        | 14:30 |                       Short Hike (Daylight and Fresh Air)                        |
+|       14:30        | 16:00 |      Discussion: Standards for Meaning Representation, Really? (Johan Bos)       |
+|       16:30        | 17:15 |   A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)   |
+|       17:15        | 18:00 | On Textual Entailment and Natural Language Inference (Stergios Chatzikyriakidis) |
+|       19:30        |       |                                      Dinner                                      |
 
-|                     |       |                                                                                                          |
-|:-------------------:|:-----:|:--------------------------------------------------------------------------------------------------------:|
-| **Tuesday, May 29** |       |                                                                                                          |
-|        9:00         | 10:30 | Discussion: On the Interface between Grammatical Analysis and Semantic Interpretation \[Dan Flickinger\] |
-|        11:00        | 11:45 |                            The Groningen Parallel Meaning Bank \[Johan Bos\]                             |
-|        11:45        | 12:30 |                             Universal Semantic Tagging \[Lasha Abzianidze\]                              |
-|        13:30        | 14:30 |                                   Short Hike (Daylight and Fresh Air)                                    |
-|        14:30        | 15:00 |                    A brief Overview of Abstract Meaning Represetation (Martha Palmer)                    |
-|        15:00        | 15:30 |              Various Layers of Meaning Representation in a Dependency Tradition (Jan Hajic)              |
-|        15:30        | 16:00 |                   Towards Uniform Meaning Representation: Refining AMR (Martha Palmer)                   |
-|        16:30        | 18:30 |                                                Session 7                                                 |
-|        19:00        |       |                                                  Dinner                                                  |
+|                     |       |                                                                                                        |
+|:-------------------:|:-----:|:------------------------------------------------------------------------------------------------------:|
+| **Tuesday, May 29** |       |                                                                                                        |
+|        9:00         | 10:30 | Discussion: On the Interface between Grammatical Analysis and Semantic Interpretation (Dan Flickinger) |
+|        11:00        | 11:45 |                            The Groningen Parallel Meaning Bank (Johan Bos)                             |
+|        11:45        | 12:30 |                             Universal Semantic Tagging (Lasha Abzianidze)                              |
+|        13:30        | 14:30 |                                  Short Hike (Daylight and Fresh Air)                                   |
+|        14:30        | 15:00 |                   A brief Overview of Abstract Meaning Represetation (Martha Palmer)                   |
+|        15:00        | 15:30 |             Various Layers of Meaning Representation in a Dependency Tradition (Jan Hajic)             |
+|        15:30        | 16:00 |                  Towards Uniform Meaning Representation: Refining AMR (Martha Palmer)                  |
+|        16:30        | 17:15 |                    Description Logics for Natural Language Inference (Dick Crouch)                     |
+|        17:15        | 18:00 |                         Review of Individual Text–Hypothesis Pairs (Everyone)                          |
+|        19:00        |       |                                                 Dinner                                                 |
 
-|                       |       |           |
-|:---------------------:|:-----:|:---------:|
-| **Wednesday, May 30** |       |           |
-|         9:00          | 10:30 | Session 8 |
-|         11:00         | 12:30 | Session 9 |
-|         12:30         | 13:30 |   Lunch   |
+|                       |       |                                                                                    |
+|:---------------------:|:-----:|:----------------------------------------------------------------------------------:|
+| **Wednesday, May 30** |       |                                                                                    |
+|         9:00          | 9:45  |               Review of Individual Text–Hypothesis Pairs (Everyone)                |
+|         9:45          | 10:30 | Discussion: Broad-Coverage Lexical Resources and Logical Reasoning (Martha Palmer) |
+|         11:00         | 12:30 |            Conclusions: Answering Our Five Central Questions (Everyone)            |
+|         12:30         | 13:30 |                                       Lunch                                        |
 
 # High-Level Questions
 
@@ -143,15 +145,7 @@ Some aguably more challenging instances, collected by Cleo Condoravdi
 # Candidate Presentations
 
 -   (30+60)
--   (30+60)
--   (30+15)
--   (30+60)
--   (30+15)
--   (30+15)
--   (30+60) Unifying Broad-Coverage Lexical Resources and Logical
-    Reasoning \[Martha Palmer\]
--   (20+25) Description Logics for Natural Language Inference \[Dick
-    Crouch\]
+-   (20+25)
 -   (30+15)
 -   (30+15)
 -   (30+15)
