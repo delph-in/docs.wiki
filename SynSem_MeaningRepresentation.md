@@ -115,19 +115,39 @@ different traditions and frameworks
 
 # Examples of Textual Inference Patterns
 
-From the so-called SICK dataset, used for Task 1 at [SemEval](/SemEval)
-2014:
+A selection of different types of ‘basic’ patterns from the so-called
+[SICK dataset](http://clic.cimec.unitn.it/composes/sick.html) (used for
+Task 1 at [SemEval](/SemEval) 2014), by Jan, Martha, and Stephan:
 
 -   \[T\] A woman is slicing an onion.
 -   \[H\] An onion is being sliced by a woman. \[entailment\]
+-   \[T\] A woman is slicing an eggplant.
+-   \[H\] A woman is slicing a vegetable. \[entailment\]
 -   \[T\] There is no woman slicing an onion.
 -   \[H\] A woman is slicing an onion. \[contradiction\]
 -   \[T\] The woman is dicing a carrot.
 -   \[H\] A woman is slicing an onion. \[neutral\]
 -   \[T\] A bride in a white dress is running.
 -   \[H\] A girl in a white dress is running. \[entailment\]
+-   \[T\] People are looking at some costumes gathered in the vicinity
+    of the forest.
+-   \[H\] People wearing costumes are gathering in a forest and are
+    looking in the same direction. \[neutral\]
+-   \[T\] A group of scouts are hiking through the grass.
+-   \[H\] Some people are walking. \[entailment\]
+-   \[T\] The brown horse is near a red barrel at the rodeo.
+-   \[H\] The brown horse is far from a red barrel at the rodeo.
+    \[contradiction\]
+-   \[T\] A man who is playing is running with the ball in his hands.
+-   \[H\] A player is running with the ball. \[entailment\]
+-   The guitar is being played by the man.
+-   The man is a guitar player. \[entailment\]
+-   A man, a woman and two girls are walking on the beach.
+-   Four people are walking on the beach. \[entailment\]
+-   A man, a woman and two girls are walking on the beach.
+-   A group of people is on a beach. \[entailment\]
 
-Some aguably more challenging instances, collected by Cleo Condoravdi
+Some arguably more challenging instances, collected by Cleo Condoravdi
 (the first from RTE):
 
 -   \[T\] Romano Prodi will meet the US President George Bush in his
