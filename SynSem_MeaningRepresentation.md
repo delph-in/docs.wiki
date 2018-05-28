@@ -50,6 +50,9 @@ travel arrangements to Oslo within these limits, please make contact
 with Dag and Stephan as soon as possible. Accomodation and meals while
 in Oslo will be covered by [SynSem](SynSem) directly.
 
+Our meeting room is called *Steilene*, on one of the lower (cooler)
+floors of the newer, ‘grey’ building.
+
 Please submit your receipts for travel (airfare and airport transfers)
 for [reimbursement
 on-line](https://cas.oslo.no/expense-reimbursement-for-guests/) no later
