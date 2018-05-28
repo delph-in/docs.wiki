@@ -65,16 +65,16 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
-|                    |       |                                                                                  |
-|:------------------:|:-----:|:--------------------------------------------------------------------------------:|
-| **Monday, May 28** |       |                                                                                  |
-|        9:30        | 10:30 |            Welcome, Problem Statement, Self-Introductions, Logistics             |
-|       11:00        | 12:30 | Discussion: What Compositional Semantics Should and Should not do (Jerry Hobbs)  |
-|       13:30        | 14:30 |                       Short Hike (Daylight and Fresh Air)                        |
-|       14:30        | 16:00 |      Discussion: Standards for Meaning Representation, Really? (Johan Bos)       |
-|       16:30        | 17:15 |   A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)   |
-|       17:15        | 18:00 | On Textual Entailment and Natural Language Inference (Stergios Chatzikyriakidis) |
-|       19:30        |       |                                      Dinner                                      |
+|                    |       |                                                                                                                                  |
+|:------------------:|:-----:|:--------------------------------------------------------------------------------------------------------------------------------:|
+| **Monday, May 28** |       |                                                                                                                                  |
+|        9:30        | 10:30 | Welcome, Problem Statement, Self-Introductions, Logistics (Vigdis Broch Due, Cleo Condoravdi, Dag Haug, Stephan Oepen, Everyone) |
+|       11:00        | 12:30 |                         Discussion: What Compositional Semantics Should and Should not do (Jerry Hobbs)                          |
+|       13:30        | 14:30 |                                               Short Hike (Daylight and Fresh Air)                                                |
+|       14:30        | 16:00 |                           Discussion: Really Difficult Natural Language Inference Problems (Johan Bos)                           |
+|       16:30        | 17:15 |                           A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)                           |
+|       17:15        | 18:00 |                         On Textual Entailment and Natural Language Inference (Stergios Chatzikyriakidis)                         |
+|       19:30        |       |                                                              Dinner                                                              |
 
 |                     |       |                                                                                                        |
 |:-------------------:|:-----:|:------------------------------------------------------------------------------------------------------:|
