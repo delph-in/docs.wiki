@@ -71,10 +71,10 @@ not limited to the above examples), which we will collect incrementally.
 | **Monday, May 28** |       |                                                                                                                                                                                    |
 |        9:30        | 10:30 | [Welcome, Problem Statement, Self-Introductions](http://svn.emmtee.net/trunk/cas/mri/0518/introduction.pdf) (Vigdis Broch Due, Cleo Condoravdi, Dag Haug, Stephan Oepen, Everyone) |
 |       11:00        | 12:30 |                       [Discussion: What Compositional Semantics Should and Should not do](http://svn.emmtee.net/trunk/cas/mri/0518/hobbs.pdf) (Jerry Hobbs)                        |
-|       13:30        | 14:30 |                                                                        Short Hike (Daylight and Fresh Air)                                                                         |
+|       13:30        | 14:30 |                                                                *Kubb* Tournament: Try-Ons (Daylight and Fresh Air)                                                                 |
 |       14:30        | 16:00 |                          [Discussion: Really Difficult Natural Language Inference Problems](http://svn.emmtee.net/trunk/cas/mri/0518/bos.pdf) (Johan Bos)                          |
 |       16:30        | 17:15 |                                                    A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)                                                    |
-|       17:15        | 18:00 |                                                  On Textual Entailment and Natural Language Inference (Stergios Chatzikyriakidis)                                                  |
+|       17:30        | 19:15 |                                                                              Excursion to Konglungoya                                                                              |
 |       19:30        |       |                                                                                       Dinner                                                                                       |
 
 |                     |       |                                                                                                        |
