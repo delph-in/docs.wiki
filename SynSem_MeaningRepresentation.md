@@ -18,26 +18,24 @@ that day.
 
 # Participants
 
-|                           |                         |                           |                    |                  |                 |
-|---------------------------|-------------------------|---------------------------|--------------------|------------------|-----------------|
-| **Name**                  | **At OSL**              | **From OSL**              | **First Meal**     | **Last Meal**    | **Preferences** |
-| Lasha Abzianidze          | Sunday, 17:15           | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
-| Gosse Bouma               | Sunday, 20:15 (SK1470)  | Wednesday, 17:15 (SK1465) | Monday, breakfast  | Wednesday, lunch |                 |
-| Johan Bos                 | Sunday, 18:40           | Thursday, 19:20           | Sunday, dinner     | Wednesday, lunch |                 |
-| Stergios Chatzikyriakidis |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
-| Cleo Condoravdi           | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
-| Dick Crouch               | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
-| Dan Flickinger            | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
-| Jerry Hobbs               | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast  | Wednesday, lunch |                 |
-| Jan Hajič                 | —                       | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
-| Dag Haug                  | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
-| Jan Tore Lønning          | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
-| Stephan Oepen             | —                       | —                         | Sunday, dinner     | Wednesday, lunch | seafood allergy |
-| Valeria de Paiva          |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
-| Martha Palmer             | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
-| Adam Przepiórkowski       | —                       | —                         | Tuesday, breakfast | Wednesday, lunch |                 |
-| Lilja Øvrelid             | —                       | —                         | Monday, lunch      | Tuesday, lunch   |                 |
-| Vigdis Broch Due          | —                       | —                         | Sunday, dinner     | Tuesday, lunch   |                 |
+|                     |                         |                           |                    |                  |                 |
+|---------------------|-------------------------|---------------------------|--------------------|------------------|-----------------|
+| **Name**            | **At OSL**              | **From OSL**              | **First Meal**     | **Last Meal**    | **Preferences** |
+| Lasha Abzianidze    | Sunday, 17:15           | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
+| Gosse Bouma         | Sunday, 20:15 (SK1470)  | Wednesday, 17:15 (SK1465) | Monday, breakfast  | Wednesday, lunch |                 |
+| Johan Bos           | Sunday, 18:40           | Thursday, 19:20           | Sunday, dinner     | Wednesday, lunch |                 |
+| Cleo Condoravdi     | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
+| Dick Crouch         | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
+| Dan Flickinger      | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
+| Jerry Hobbs         | Saturday, 12:40 (SK822) | —                         | Sunday, breakfast  | Wednesday, lunch |                 |
+| Jan Hajič           | —                       | Wednesday, 17:20          | Sunday, dinner     | Wednesday, lunch |                 |
+| Dag Haug            | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
+| Jan Tore Lønning    | —                       | —                         | Monday, lunch      | Wednesday, lunch |                 |
+| Stephan Oepen       | —                       | —                         | Sunday, dinner     | Wednesday, lunch | seafood allergy |
+| Valeria de Paiva    |                         |                           | Sunday, dinner     | Wednesday, lunch |                 |
+| Martha Palmer       | —                       | —                         | Sunday, dinner     | Wednesday, lunch |                 |
+| Adam Przepiórkowski | —                       | —                         | Tuesday, breakfast | Wednesday, lunch |                 |
+| Vigdis Broch Due    | —                       | —                         | Sunday, dinner     | Tuesday, lunch   |                 |
 
 # Logistics
 
@@ -68,16 +66,16 @@ their ongoing work, possibly in collaborating teams. In a first
 instance, we welcome suggestions for programme elements (of any type,
 not limited to the above examples), which we will collect incrementally.
 
-|                    |       |                                                                                                                                  |
-|:------------------:|:-----:|:--------------------------------------------------------------------------------------------------------------------------------:|
-| **Monday, May 28** |       |                                                                                                                                  |
-|        9:30        | 10:30 | Welcome, Problem Statement, Self-Introductions, Logistics (Vigdis Broch Due, Cleo Condoravdi, Dag Haug, Stephan Oepen, Everyone) |
-|       11:00        | 12:30 |                         Discussion: What Compositional Semantics Should and Should not do (Jerry Hobbs)                          |
-|       13:30        | 14:30 |                                               Short Hike (Daylight and Fresh Air)                                                |
-|       14:30        | 16:00 |                           Discussion: Really Difficult Natural Language Inference Problems (Johan Bos)                           |
-|       16:30        | 17:15 |                           A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)                           |
-|       17:15        | 18:00 |                         On Textual Entailment and Natural Language Inference (Stergios Chatzikyriakidis)                         |
-|       19:30        |       |                                                              Dinner                                                              |
+|                    |       |                                                                                                                                                                                    |
+|:------------------:|:-----:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Monday, May 28** |       |                                                                                                                                                                                    |
+|        9:30        | 10:30 | [Welcome, Problem Statement, Self-Introductions](http://svn.emmtee.net/trunk/cas/mri/0518/introduction.pdf) (Vigdis Broch Due, Cleo Condoravdi, Dag Haug, Stephan Oepen, Everyone) |
+|       11:00        | 12:30 |                       [Discussion: What Compositional Semantics Should and Should not do](http://svn.emmtee.net/trunk/cas/mri/0518/hobbs.pdf) (Jerry Hobbs)                        |
+|       13:30        | 14:30 |                                                                        Short Hike (Daylight and Fresh Air)                                                                         |
+|       14:30        | 16:00 |                                                    Discussion: Really Difficult Natural Language Inference Problems (Johan Bos)                                                    |
+|       16:30        | 17:15 |                                                    A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)                                                    |
+|       17:15        | 18:00 |                                                  On Textual Entailment and Natural Language Inference (Stergios Chatzikyriakidis)                                                  |
+|       19:30        |       |                                                                                       Dinner                                                                                       |
 
 |                     |       |                                                                                                        |
 |:-------------------:|:-----:|:------------------------------------------------------------------------------------------------------:|
