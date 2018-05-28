@@ -73,7 +73,7 @@ not limited to the above examples), which we will collect incrementally.
 |       11:00        | 12:30 |                       [Discussion: What Compositional Semantics Should and Should not do](http://svn.emmtee.net/trunk/cas/mri/0518/hobbs.pdf) (Jerry Hobbs)                        |
 |       13:30        | 14:30 |                                                                *Kubb* Tournament: Try-Ons (Daylight and Fresh Air)                                                                 |
 |       14:30        | 16:00 |                          [Discussion: Really Difficult Natural Language Inference Problems](http://svn.emmtee.net/trunk/cas/mri/0518/bos.pdf) (Johan Bos)                          |
-|       16:30        | 17:15 |                                                    A Critical Review of Natural Language Inference Data Sets (Valeria de Paiva)                                                    |
+|       16:30        | 17:15 |                               [A Critical Review of the SICK NLI Data Set](http://svn.emmtee.net/trunk/cas/mri/0518/depaiva.pdf) (Valeria de Paiva)                                |
 |       17:30        | 19:15 |                                                                              Excursion to Konglungoya                                                                              |
 |       19:30        |       |                                                                                       Dinner                                                                                       |
 
