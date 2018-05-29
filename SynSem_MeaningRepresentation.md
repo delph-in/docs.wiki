@@ -166,4 +166,11 @@ Some arguably more challenging instances, collected by Cleo Condoravdi
     December.
 -   \[H\] Ted Koppel left ABC before December 2004.
 
+Candidate analyses for the above in [Abstract Meaning
+Representation](http://svn.emmtee.net/trunk/cas/mri/0518/leangkollen.amr)
+(courtesy of Julia Bonn and Martha Palmer) and [Simplified
+Tectogrammatical
+Trees](http://svn.emmtee.net/trunk/cas/mri/0518/leangkollen.fgd)
+(courtesy of Jan Hajič)
+
 # Open Issues
