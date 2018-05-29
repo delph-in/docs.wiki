@@ -87,7 +87,7 @@ not limited to the above examples), which we will collect incrementally.
 |        14:30        | 15:00 |                                                A brief Overview of Abstract Meaning Represetation (Martha Palmer)                                                 |
 |        15:00        | 15:30 |               [Various Layers of Meaning Representation in a Dependency Tradition](http://svn.emmtee.net/trunk/cas/mri/0518/hajic.pdf) (Jan Hajic)                |
 |        15:30        | 16:00 |                                               Towards Uniform Meaning Representation: Refining AMR (Martha Palmer)                                                |
-|        16:30        | 17:15 |                                                  Description Logics for Natural Language Inference (Dick Crouch)                                                  |
+|        16:30        | 17:15 |                      [Description Logics for Natural Language Inference](http://svn.emmtee.net/trunk/cas/mri/0518/crouch.pdf) (Dick Crouch)                       |
 |        17:15        | 18:00 |                                                       Review of Individual Text–Hypothesis Pairs (Everyone)                                                       |
 |        19:00        |       |                                                                              Dinner                                                                               |
 
