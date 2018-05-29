@@ -77,19 +77,19 @@ not limited to the above examples), which we will collect incrementally.
 |       17:30        | 19:15 |                                                                              Excursion to Konglungoya                                                                              |
 |       19:30        |       |                                                                                       Dinner                                                                                       |
 
-|                     |       |                                                                                                        |
-|:-------------------:|:-----:|:------------------------------------------------------------------------------------------------------:|
-| **Tuesday, May 29** |       |                                                                                                        |
-|        9:00         | 10:30 | Discussion: On the Interface between Grammatical Analysis and Semantic Interpretation (Dan Flickinger) |
-|        11:00        | 11:45 |                            The Groningen Parallel Meaning Bank (Johan Bos)                             |
-|        11:45        | 12:30 |                             Universal Semantic Tagging (Lasha Abzianidze)                              |
-|        13:30        | 14:30 |                                  Short Hike (Daylight and Fresh Air)                                   |
-|        14:30        | 15:00 |                   A brief Overview of Abstract Meaning Represetation (Martha Palmer)                   |
-|        15:00        | 15:30 |             Various Layers of Meaning Representation in a Dependency Tradition (Jan Hajic)             |
-|        15:30        | 16:00 |                  Towards Uniform Meaning Representation: Refining AMR (Martha Palmer)                  |
-|        16:30        | 17:15 |                    Description Logics for Natural Language Inference (Dick Crouch)                     |
-|        17:15        | 18:00 |                         Review of Individual Text–Hypothesis Pairs (Everyone)                          |
-|        19:00        |       |                                                 Dinner                                                 |
+|                     |       |                                                                                                                                                                   |
+|:-------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| **Tuesday, May 29** |       |                                                                                                                                                                   |
+|        9:00         | 10:30 | [Discussion: On the Interface between Grammatical Analysis and Semantic Interpretation](http://svn.emmtee.net/trunk/cas/mri/0518/flickinger.pdf) (Dan Flickinger) |
+|        11:00        | 11:45 |                                                          The Groningen Parallel Meaning Bank (Johan Bos)                                                          |
+|        11:45        | 12:30 |                                                           Universal Semantic Tagging (Lasha Abzianidze)                                                           |
+|        13:30        | 14:30 |                                                                Short Hike (Daylight and Fresh Air)                                                                |
+|        14:30        | 15:00 |                                                A brief Overview of Abstract Meaning Represetation (Martha Palmer)                                                 |
+|        15:00        | 15:30 |               [Various Layers of Meaning Representation in a Dependency Tradition](http://svn.emmtee.net/trunk/cas/mri/0518/hajic.pdf) (Jan Hajic)                |
+|        15:30        | 16:00 |                                               Towards Uniform Meaning Representation: Refining AMR (Martha Palmer)                                                |
+|        16:30        | 17:15 |                                                  Description Logics for Natural Language Inference (Dick Crouch)                                                  |
+|        17:15        | 18:00 |                                                       Review of Individual Text–Hypothesis Pairs (Everyone)                                                       |
+|        19:00        |       |                                                                              Dinner                                                                               |
 
 |                       |       |                                                                                    |
 |:---------------------:|:-----:|:----------------------------------------------------------------------------------:|
