@@ -81,7 +81,7 @@ not limited to the above examples), which we will collect incrementally.
 |:-------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | **Tuesday, May 29** |       |                                                                                                                                                                   |
 |        9:00         | 10:30 | [Discussion: On the Interface between Grammatical Analysis and Semantic Interpretation](http://svn.emmtee.net/trunk/cas/mri/0518/flickinger.pdf) (Dan Flickinger) |
-|        11:00        | 11:45 |                                                          The Groningen Parallel Meaning Bank (Johan Bos)                                                          |
+|        11:00        | 11:45 |                                [The Groningen Parallel Meaning Bank](http://svn.emmtee.net/trunk/cas/mri/0518/pmb.pdf) (Johan Bos)                                |
 |        11:45        | 12:30 |                                                           Universal Semantic Tagging (Lasha Abzianidze)                                                           |
 |        13:30        | 14:30 |                                                                Short Hike (Daylight and Fresh Air)                                                                |
 |        14:30        | 15:00 |                                                A brief Overview of Abstract Meaning Represetation (Martha Palmer)                                                 |
