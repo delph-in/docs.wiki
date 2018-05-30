@@ -91,13 +91,13 @@ not limited to the above examples), which we will collect incrementally.
 |        17:15        | 18:00 |                                                       Review of Individual Text–Hypothesis Pairs (Everyone)                                                       |
 |        19:00        |       |                                                                              Dinner                                                                               |
 
-|                       |       |                                                                                    |
-|:---------------------:|:-----:|:----------------------------------------------------------------------------------:|
-| **Wednesday, May 30** |       |                                                                                    |
-|         9:00          | 9:45  |               Review of Individual Text–Hypothesis Pairs (Everyone)                |
-|         9:45          | 10:30 | Discussion: Broad-Coverage Lexical Resources and Logical Reasoning (Martha Palmer) |
-|         11:00         | 12:30 |            Conclusions: Answering Our Five Central Questions (Everyone)            |
-|         12:30         | 13:30 |                                       Lunch                                        |
+|                       |       |                                                                                                                                           |
+|:---------------------:|:-----:|:-----------------------------------------------------------------------------------------------------------------------------------------:|
+| **Wednesday, May 30** |       |                                                                                                                                           |
+|         9:00          | 10:30 |                                       In-Depth Review of Selected Text–Hypothesis Pairs (Everyone)                                        |
+|         11:00         | 11:30 | [Discussion: Broad-Coverage Lexical Resources and Logical Reasoning](http://svn.emmtee.net/trunk/cas/mri/0518/palmer.pdf) (Martha Palmer) |
+|         11:30         | 12:30 |                                       Conclusions: Answering Our Five Central Questions (Everyone)                                        |
+|         12:30         | 13:30 |                                                                   Lunch                                                                   |
 
 # High-Level Questions
 
