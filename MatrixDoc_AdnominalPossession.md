@@ -232,19 +232,19 @@ specifiers or modifiers.
 ### Modeling possessors marked with genitive case
 
 A genitive case affix cannot be simply identical to the possessive
-affix. If the genitive case affix were to the possessive semantics would
-mean that the genitive case could only be used in adnominal possessive
-constructions, while many languages use the genitive case in a host of
-other contexts as well. One possible analysis would be to have the
+affix. If the genitive case affix were to carry the necessary possessive
+semantics, then the genitive case could only be used in adnominal
+possessive constructions, while many languages use the genitive case in
+a host of other contexts as well. One possible analysis is to have the
 genitive case affix simply be homophonous with but distinct from the
 possessor marking. Though this would cover the facts, it would overlook
-the fact that the genitive affix coincides with the possessive affix.
-Instead, it is recommended that the user analyze the possessive
-construction as an unmarked construction wherein the possessor is
-constrained to have the case value *genitive*. This allows the genitive
-case affix to be identical to the affix that appears on the possessor
-without needing to carry the possessive semantics into contexts where
-they would not be appropriate.
+the fact that the genitive affix coincides completely with the
+possessive affix. Instead, it is recommended that the user analyze the
+possessive construction as an unmarked construction wherein the
+possessor is constrained to have the case value *genitive*. This allows
+the genitive case affix to be identical to the affix that appears on the
+possessor without needing to carry the possessive semantics into
+contexts where they would not be appropriate.
 
 The user can implement this analysis as follows: on the Case subpage,
 enter the name of the case that marks possessors (e.g. *genitive*).
