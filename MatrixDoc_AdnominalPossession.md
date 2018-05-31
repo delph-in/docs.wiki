@@ -12,7 +12,7 @@ verb. This is often a verb that is roughly equivalent to the English
 verbs "have" or "belong". Alternatively, in some cases, possession may
 be expressed by constructions where the possessor is marked by an
 oblique case or an adposition and the verb is an existential verb of
-some kind, as in the Latin example below.
+some kind, as in the Latin (lat) example below.
 
 |                                          |             |          |
 |------------------------------------------|-------------|----------|
@@ -163,7 +163,7 @@ pronoun class or not.
 **Case 1: The possessor pronoun is entirely different from
 non-possessive pronouns:**
 
-English
+English (eng)
 
 |          |     |
 |----------|-----|
@@ -173,7 +173,7 @@ English
 
 **Case 2: The possessor pronoun is an affix on the possessum:**
 
-Hungarian:
+Hungarian )hun)
 
 |           |              |     |
 |-----------|--------------|-----|
@@ -204,16 +204,16 @@ Pat's blue book \*blue Pat's book (where the book is the thing that is
 blue)
 
 **Modifier-like possessors.** In some strategies the possessor functions
-more like a modifier of the possessum. Ancient Greek is an example of
-this kind of language. As seen below, the possessum can take an article
-irrespective of whether or not the possessor appears:
+more like a modifier of the possessum. Ancient Greek (grc) is an example
+of this kind of language. As seen below, the possessum can take an
+article irrespective of whether or not the possessor appears:
 
 |              |              |                  |                |
 |--------------|--------------|------------------|----------------|
 | he:          | toû          | patros           | oikia          |
 | the.F.SG.NOM | the.M.SG.GEN | father(M).SG.GEN | house(F)Sg.NOM |
 
-'the father's house' \[gre\]
+'the father's house'
 
 \[William W. Goodwin. A Greek Grammar. Macmillan & Co., London, 1894.\]
 
