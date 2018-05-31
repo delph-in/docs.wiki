@@ -68,8 +68,10 @@ pronouns adds the lexical items corresponding to the possessor pronouns,
 or the inflectional rules that add affixal possessor pronouns. In both
 cases, any necessary phrase types are added as well.
 
-In order to determine how best to model the constructions found in your
-language, please see the following sections on the distinction between
+Though the questionnaire is intended to be largely self-explanatory
+(contact the matrix-dev mailing list with any questions), some
+instruction is given here on how best to model the constructions found
+in your language. Topics covered include the distinction between
 possessive strategies and possessor pronouns, the difference between
 specifier-like and modifier-like possessor pronouns, the recommended way
 to model constructions that are traditionally analyzed genitive case
@@ -243,6 +245,14 @@ constrained to have the case value *genitive*. This allows the genitive
 case affix to be identical to the affix that appears on the possessor
 without needing to carry the possessive semantics into contexts where
 they would not be appropriate.
+
+The user can implement this analysis as follows: on the Case subpage,
+enter the name of the case that marks possessors (e.g. *genitive*).
+Next, create a possessive strategy where no marking appears on either
+the possessor or the possessum. When prompted, indicate that the
+possessor is required to satisfy the constraint that it have the value
+*genitive* for the feature *case*. Finally, ensure that the genitive
+affixes are defined on the Morphology subpage.
 
 ### Inalienable possession
 
