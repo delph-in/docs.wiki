@@ -173,7 +173,7 @@ English (eng)
 
 **Case 2: The possessor pronoun is an affix on the possessum:**
 
-Hungarian )hun)
+Hungarian (hun)
 
 |           |              |     |
 |-----------|--------------|-----|
