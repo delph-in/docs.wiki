@@ -208,12 +208,11 @@ more like a modifier of the possessum. Ancient Greek (grc) is an example
 of this kind of language. As seen below, the possessum can take an
 article irrespective of whether or not the possessor appears:
 
-|              |              |                  |                |
-|--------------|--------------|------------------|----------------|
-| he:          | toû          | patros           | oikia          |
-| the.F.SG.NOM | the.M.SG.GEN | father(M).SG.GEN | house(F)Sg.NOM |
-
-'the father's house'
+|                      |              |                  |                |
+|----------------------|--------------|------------------|----------------|
+| he:                  | toû          | patros           | oikia          |
+| the.F.SG.NOM         | the.M.SG.GEN | father(M).SG.GEN | house(F)Sg.NOM |
+| 'the father's house' |              |                  |                |
 
 \[William W. Goodwin. A Greek Grammar. Macmillan & Co., London, 1894.\]
 
