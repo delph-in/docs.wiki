@@ -68,14 +68,18 @@ pronouns adds the lexical items corresponding to the possessor pronouns,
 or the inflectional rules that add affixal possessor pronouns. In both
 cases, any necessary phrase types are added as well.
 
-Though the questionnaire is intended to be largely self-explanatory
-(contact the matrix-dev mailing list with any questions), some
+The questionnaire prompts the user to supply information that is needed
+to model a given possessive strategy or class of pronouns. This
+information includes the order of constituents, how and where they are
+marked, and the syntactic relationship between them. Though the
+questionnaire is intended to be largely self-explanatory, some
 instruction is given here on how best to model the constructions found
 in your language. Topics covered include the distinction between
 possessive strategies and possessor pronouns, the difference between
 specifier-like and modifier-like possessor pronouns, the recommended way
 to model constructions that are traditionally analyzed genitive case
 marking on the possessor, and the coverage of inalienable possession.
+Should questions remain, please contact the matrix-dev mailing list.
 
 ### Possessive strategies vs. possessor pronouns
 
@@ -272,7 +276,7 @@ affix. In order to fully model these languages, the user will have to
 directly edit the grammar. The best approach to modeling such a language
 would be to begin by defining noun classes on the Lexicon page that
 delineate the different classes of possessum. Each noun class should
-share some distinguishing syntactic feature (e.g. INALIENABLE), as
-defined on the Other Features subpage. The user can then easily add
-constraints to the lexical items, lexical rules, and phrase structure
-rules that are added by the library currently.
+share some distinguishing syntactic feature (e.g. a boolean type called
+*inalienable*), as defined on the Other Features subpage. The user can
+then easily add constraints to the lexical items, lexical rules, and
+phrase structure rules that are added by the library currently.
