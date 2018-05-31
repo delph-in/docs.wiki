@@ -254,9 +254,9 @@ The user can implement this analysis as follows: on the Case subpage,
 enter the name of the case that marks possessors (e.g. *genitive*).
 Next, create a possessive strategy where no marking appears on either
 the possessor or the possessum. When prompted, indicate that the
-possessor is required to satisfy the constraint that it have the value
-*genitive* for the feature *case*. Finally, ensure that the genitive
-affixes are defined on the Morphology subpage.
+possessor is required to have the value *genitive* for the feature
+*case*. Finally, ensure that the genitive affixes are defined on the
+Morphology subpage.
 
 ### Inalienable possession
 
