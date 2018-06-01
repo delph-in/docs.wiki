@@ -79,6 +79,9 @@
 -   Discussion: ERG Semantic Documentation (ESD) focus group
     \[DanFlickinger, StephanOepen & [EmilyBender](EmilyBender)\]
 
+-   Blitz: Modeling adnominal possession in multilingual grammar
+    engineering \[ElizabethNielsen\]
+
 # Suggestions for Subgroup Activities
 
 -   Tutorial request: The ERG - how to use it and how to contribute to
