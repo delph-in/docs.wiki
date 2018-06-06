@@ -49,9 +49,15 @@
 -   Short: Using the DELPH-IN resources for second language acquisition
     studies \[[SanghounSong](SanghounSong)\]
 
+-   Long: Towards a New Release of the ERG
+    \[[DanFlickinger](DanFlickinger)\]
+
 -   Short: Raising/control safari: How the ERG's inventory compares to
     what's studied in the theoretical literature
     \[[EmilyBender](EmilyBender) & [DanFlickinger](DanFlickinger)\]
+
+-   Discussion: ERG Semantic Documentation (ESD) focus group
+    \[DanFlickinger, StephanOepen & [EmilyBender](EmilyBender)\]
 
 -   Long: Scope of temporal modifiers: Or how I learned to stop worrying
     and love the MRS scoping machinery \[[GuyEmerson](GuyEmerson)\]
@@ -75,9 +81,6 @@
 
 -   Long: Dialogue management framework for virtual agents
     \[BerndKiefer\]
-
--   Discussion: ERG Semantic Documentation (ESD) focus group
-    \[DanFlickinger, StephanOepen & [EmilyBender](EmilyBender)\]
 
 -   Blitz: Modeling adnominal possession in multilingual grammar
     engineering \[ElizabethNielsen\]
