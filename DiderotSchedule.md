@@ -1,3 +1,15 @@
+# Schedule Outline (Draft)
+
+|                     |       |                                                                                                                                |
+|:-------------------:|:-----:|:------------------------------------------------------------------------------------------------------------------------------:|
+| **Monday, June 18** |       |                                                                                                                                |
+|        9:30         | 11:00 |                                      *Session 1* (Chair: [DanFlickinger](DanFlickinger))                                       |
+|        9:30         | 10:30 |                                                          Site Updates                                                          |
+|        10:30        | 11:00 | Information Extraction in the Oil & Gas Domain Using the IBM English Slot Grammar \[[AlexandreRademaker](AlexandreRademaker)\] |
+|        11:00        | 12:30 |                                                          *Session 2*                                                           |
+|        14:30        | 16:00 |                                                          *Session 3*                                                           |
+|        16:30        | 18:00 |                                                          *Session 4*                                                           |
+
 # Site Updates
 
 -   UW \[[EmilyBender](EmilyBender)\]
