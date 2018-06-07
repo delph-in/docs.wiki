@@ -145,7 +145,7 @@ Summit](http://moin.delph-in.net/DiderotTop).
 
 -   [JoannaSio](/JoannaSio)
 
--   [GlennSlayden](GlennSlayden)
+-   [GlennSlayden](GlennSlayden) (regrets)
 
 -   [SanghounSong](SanghounSong) (Mon-Fri)
 
