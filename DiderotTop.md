@@ -12,7 +12,10 @@ Please register your intention to participate on the
 
 On Sun 17, we are going to have a warming up in Belleville, including a
 guided tour on street art (15 €) followed by drinks and food in the best
-neighbourhood of Paris. Anyone intersted in the excur
+neighbourhood of Paris.
+
+Anyone interested in the street art excursion should quickly register on
+<https://doodle.com/poll/nxxk2ct2vz65t7hz> Price is 15€ per person.
 
 # Accomodation
 
