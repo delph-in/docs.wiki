@@ -8,6 +8,8 @@ the Campus Rive Gauche in the 13th arrondissement of Paris.
 Please register your intention to participate on the
 [DiderotParticipants](DiderotParticipants) page.
 
+# Warming Up
+
 # Accomodation
 
 For reasons unclear to me (I come here to work), Paris is a tourist
