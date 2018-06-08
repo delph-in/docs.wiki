@@ -39,7 +39,7 @@
 -   Short: Neural networks for transducing between DMRS graphs in
     English and Japanese \[JanBuys\]
 
--   Short/Long?: Error analysis of a neural MRS parser \[JanBuys &
+-   Long: Error analysis of a neural MRS parser \[JanBuys &
     [EmilyBender](EmilyBender)\]
 
 -   Discussion: Applications of MRS to downstream NLP tasks, in
