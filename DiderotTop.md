@@ -10,6 +10,10 @@ Please register your intention to participate on the
 
 # Warming Up
 
+On Sun 17, we are going to have a warming up in Belleville, including a
+guided tour on street art (15 €) followed by drinks and food in the best
+neighbourhood of Paris. Anyone intersted in the excur
+
 # Accomodation
 
 For reasons unclear to me (I come here to work), Paris is a tourist
