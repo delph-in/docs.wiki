@@ -34,7 +34,7 @@
 -   Short: Recent partnership for the development of BrGram
     \[[AlexandreRademaker](AlexandreRademaker)\]
 
--   Short: DMRS to text generation with neural networks \[JanBuys\]
+-   Long: DMRS to text generation with neural networks \[JanBuys\]
 
 -   Short: Neural networks for transducing between DMRS graphs in
     English and Japanese \[JanBuys\]
