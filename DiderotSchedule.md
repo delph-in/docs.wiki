@@ -18,8 +18,8 @@
 |                     11:30                     |       Nominalized clauses in the Grammar Matrix (Kristen Howell, Olga Zamaraeva & Emily Bender: 5 Blitz)       |
 |                                               |            Clausal modifiers in the LinGO Grammar Matrix (Kristen Howell & Olga Zamaraeva: 5 Blitz)            |
 |                                               |         Modeling adnominal possession in multilingual grammar engineering (Elizabeth Nielsen: 5 Blitz)         |
-|                                               |                Feature resolution via lists (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                |
 |                                               |        Clausal complements in the Grammar Matrix (Olga Zamaraeva, Kristen Howell & Emily Bender: 20+10)        |
+|                                               |                     Dialogue management framework for virtual agents (Bernd Kiefer: 20+10)                     |
 |              13:00-14:30 *Lunch*              |                                                                                                                |
 | 14:30-16:00 *Plenary Session 3 -- Chair: TBA* |                                                                                                                |
 |                  14:30-16:00                  |   Discussion: Applications of MRS to downstream NLP tasks, in particular for language generation (Jan Buys)    |
@@ -58,8 +58,8 @@
 |  9:30-11:00 *Plenary Session 9 -- Chair: TBA*  |                                                                                                                                      |
 |                      9:30                      |                                    Technologically enhanced learning (Luis Morgado da Costa: 5+5)                                    |
 |                                                |                     Using the DELPH-IN resources for second language acquisition studies (Sanghoun Song: 10+10)                      |
-|                                                |                                Dialogue management framework for virtual agents (Bernd Kiefer: 20+10)                                |
-|                                                |                                                    **Business meeting** (All: 30)                                                    |
+|                                                |                           Feature resolution via lists (Gabriel Aguila-Multner & Berthold Crysmann: 20+10)                           |
+|                                                |                                                    **Business Meeting** (All: 30)                                                    |
 |           11:00-11:30 *Coffee Break*           |                                                                                                                                      |
 | 11:30-13:00 *Plenary Session 10 -- Chair: TBA* |                                                                                                                                      |
 |                  11:30-12:30                   | Discussion: How could the HPSG and Universal Dependencies communities benefit each other for some integration? (Alexandre Rademaker) |
